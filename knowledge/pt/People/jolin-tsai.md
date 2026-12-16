@@ -1,11 +1,11 @@
 ---
-title: 'Jolin Tsai (蔡依林)'
-description: 'Vencedora do concurso "New Voice Battle" em 1998, tornou-se uma diva do pop mandarim através de seus álbuns e turnês; "Rose Boy" rendeu-lhe o terceiro prêmio de Canção do Ano no Golden Melody Awards.'
+title: 'Jolin Tsai'
+description: 'Cantora cujo nome de batismo é Tsai Yi-ling, ela conquistou o título na categoria de canto do programa New Singer Battle em 1998 e lançou seu primeiro álbum, 1019, em 1999. Desde álbuns como Watch Me 72 Changes, Dancing Diva e Play, até Ugly Beauty e Pleasure, sua carreira musical e turnês mundiais abrangem mais de duas décadas; ela chegou a participar de competições de confeitaria e foi premiada por seu amor a bolos de pasta americana. Ao longo de sua trajetória, conquistou nove Golden Melody Awards: as canções Hoje Você Vai se Casar Comigo, Grande Artista e Rose Boy garantiram a ela três vezes o prêmio de Canção do Ano; além disso, foi indicada cinco vezes e venceu duas vezes na categoria de Melhor Cantora de Mandarim — em 2007 com Dancing Diva e novamente em 2026 com Pleasure.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
-    'Pessoas',
+    'Personalidade',
     'Cantora',
     'Entretenimento',
     'Direitos LGBTQ+',
@@ -19,10 +19,10 @@ lastVerified: 2026-10-23
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/蔡依林.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:398062ea81af2d60'
 sourceBodyHash: 'sha256:d5c1056d26e4744b'
-translatedAt: '2026-11-23T08:46:44+08:00'
+translatedAt: '2026-12-16T12:08:29.082237+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 1998, ela venceu a categoria de canto no concurso "New Voice Battle". No ano seguinte, assinou com a Universal Music e lançou seu álbum de estreia, _1019_. Nos mais de vinte anos seguintes, lançou sucessivos álbuns e realizou turnês que foram desde a _J1_ até a _Pleasure_. Em 2019, a canção "Rose Boy" (玫瑰少年) rendeu-lhe o seu terceiro prêmio de Canção do Ano no Golden Melody Awards.

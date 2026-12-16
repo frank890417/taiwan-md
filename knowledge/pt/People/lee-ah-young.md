@@ -1,14 +1,14 @@
 ---
-title: 'Lee A-yeong'
-description: 'Uma das representantes do tipo "longa permanência" entre as cheerleaders coreanas, ela transformou alta exposição em alta estabilidade no sistema Fubon, tornando-se duplo núcleo de estádio e conteúdo comercial.'
+title: 'Lee Ya-young'
+description: 'Membro de cheerleading de origem coreana que se juntou ao Fubon Angels trazendo experiência do profissionalismo sul-coreano. Com sua permanência entre temporadas e alta frequência de aparições, ela é um caso de apoio coreano em Taiwan que "sempre esteve presente" em vez de apenas "ficar famosa de repente". Na temporada de 2026, o Fubon utilizou os cinco pilares coreanos como narrativa de abertura; na coletiva de imprensa de março, ela apareceu no palco com vários outros membros coreanos, apresentando-se em chinês e discutindo a divisão de funções do "grupo internacional". Com ritmo de performance limpo e rápida reação à câmera, sua relação com os fãs é do tipo de acompanhamento de longo prazo. Seu valor não reside em um único momento de impacto, mas na estabilidade repetível: o apoio coreano passando de ser apenas observado para ser institucionalizado.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Figuras populares',
-    'Lee A-yeong',
-    'Coreia',
-    'cheerleaders',
+    'Personalidades Populares',
+    'Lee Ya-young',
+    'Coreia do Sul',
+    'Cheerleading',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/李雅英.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T12:03:40.358116+00:00'
 ---
 
 > **Resumo em 30 segundos:** Lee A-yeong em Taiwan não é um caso de "sucesso repentino", mas de "presença constante". Sua permanência transversal no Fubon, mantendo alta frequência e alto reconhecimento, transformou as cheerleaders coreanas de figuras de assunto passageiro em estrutura fixa do conteúdo de estádio.

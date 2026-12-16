@@ -1,6 +1,6 @@
 ---
 title: 'Jody Chiang: A cantora de Hokkien originária do Nakasi de Beitou'
-description: 'Jody Chiang (nome real Jiang Shu-hui, nascida em Kaohsiung em 1961) mudou-se para Taipei com a família aos 9 anos e começou a cantar nos locais de Nakasi em Beitou. Em 1992, o álbum "Confissões após o álcool" vendeu 1,16 milhão de cópias em Taiwan, sendo o único álbum em língua Hokkien a ultrapassar um milhão de vendas segundo os registos oficiais. Venceu quatro vezes consecutivas o prémio de Melhor Cantora de Hokkien no Golden Melody Awards entre 2000 e 2003; aposentou-se em 2015 e regressou em 2024 na celebração do Dia Nacional no Taipei Dome.'
+description: 'Cantora de música Hokkien originária do Nakasi de Beitou, começou a cantar nas ruas em Taipei com a família aos 9 anos. Em 1992, o álbum "Sussurros após o álcool" vendeu 1,16 milhão de cópias em Taiwan e mais de 3 milhões em todo o mundo, sendo o único álbum em dialeto taiwanês a ultrapassar um milhão de cópias nos registros oficiais. Entre 2000 e 2003, venceu quatro vezes consecutivas o prêmio de Melhor Cantora de Dialeto ou Hokkien no Golden Melody Awards; sua canção "Depois da Casa" teve mais de 7 milhões de pedidos em KTV. Em 2015, ela se aposentou dos palcos, selando seu microfone em uma caixa de cristal, e apenas em 2024 confirmou ter sido diagnosticada com câncer pouco antes de um show, retornando ao palco no grande evento de celebração nacional no Taipei Dome em outubro do mesmo ano.'
 date: 2026-03-28
 category: 'People'
 tags:
@@ -9,7 +9,7 @@ tags:
     'música pop de Hokkien',
     'Golden Melody Awards',
     'Nakasi de Beitou',
-    'cultura de Taiwan',
+    'cultura taiwanesa',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 3
 curation: 'incubating'
 translatedFrom: 'People/江蕙.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:96851634cab2df15'
 sourceBodyHash: 'sha256:2198acf02b5a4cd9'
-translatedAt: '2026-11-02T03:32:18.521574+00:00'
+translatedAt: '2026-12-16T12:01:48.032981+00:00'
 ---
 
 # Jiang Hui: nascida no nakashi de Beitou, cantou o único álbum em taiwanês a ultrapassar um milhão de cópias

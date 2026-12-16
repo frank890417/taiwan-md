@@ -1,12 +1,12 @@
 ---
 title: 'Jam Hsiao'
-description: 'Aos 17 anos, começou a cantar em restaurantes de música folk; em 2007, ganhou fama no segmento de desafio do "Super Star Avenue"; em 2008, lançou o primeiro álbum. Em 2013, ganhou o Golden Melody Award de Melhor Cantor Mandarim com "To Love"; depois desenvolveu-se também em banda, cinema/TV e palcos dos dois lados do estreito.'
+description: "Cantor natural de Hualien que começou a cantar em restaurantes de música folk aos 17 anos. Tornou-se viral em 2007 no segmento de convidados do programa 'Super Star Avenue'. No ano seguinte, lançou o seu primeiro álbum e foi indicado a Melhor Artista Revelação no Golden Melody Awards. Em 2013, venceu o prémio de Melhor Cantor de Mandarim do 24º Golden Melody Awards com 'In the Name of Love'. Posteriormente, formou a banda LION, que foi indicada a Melhor Banda, protagonizou um filme que lhe rendeu o prémio de Melhor Ator Revelação no Hong Kong Film Awards e realizou diversas digressões de concertos entre as duas marges do Estreito; entre 2021 e 2024, fez várias declarações relacionadas com a identidade chinesa, gerando debate em ambos os lados do Estreito."
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'Música',
-    'Música pop',
+    'Música Pop',
     'Jazz',
     'Super Star Avenue',
     'Golden Melody Awards',
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T08:46:44+08:00'
+translatedAt: '2026-12-16T12:05:45.193134+00:00'
 ---
 
 > **Resumo em 30 segundos:** Jam Hsiao nasceu em 1987 em Hualien; aos 17 anos começou a cantar em restaurantes de música folk; em 2007 ganhou fama no segmento de desafio do "Super Star Avenue"; no ano seguinte assinou com a Warner Records e lançou o primeiro álbum. Em 2013, ganhou o Golden Melody Award de Melhor Cantor Mandarim com "To Love"; depois formou banda, atuou em filmes, foi mentor de programas e realizou turnês de longa duração nos dois lados do estreito.

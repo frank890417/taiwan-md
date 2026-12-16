@@ -1,9 +1,9 @@
 ---
-title: 'Sylvia Chang (張艾嘉)'
-description: 'Sylvia Chang (張艾嘉, nascida em 1953), DJ de rádio aos 16 anos, cantora e apresentadora aos 17, primeiro filme em 1972, venceu o Golden Horse de Melhor Atriz Coadjuvante em 1976 com "The Autumn Love Song", e três vezes Melhor Atriz Principal em 1981, 1986 e 2022. Estreou na direção em 1981 e dirigiu dezasseis obras, mantendo em paralelo as carreiras de cantora, atriz e realizadora há mais de cinquenta anos.'
+title: 'Sylvia Chang'
+description: 'Três vezes vencedora do prêmio de Melhor Atriz no Golden Horse. Aos 16 anos foi DJ de rádio, aos 17 cantou e apresentou programas. Em 1976, venceu como Melhor Atriz Coadjuvante em "Blue Sky". Em 1981 com "My Grandpa", em 1986 com "Love" (que ela escreveu, dirigiu e protagonizou) e em 2022 com "The Last Lantern", conquistou o prêmio de Melhor Atriz. Desde a direção de "One Day, One Month, One Year" em 1981, dirigiu dezesseis obras, incluindo "The Price of Love" em 1992, com música e letra de Jonathan Lee. De 2014 a 2018, atuou como presidente do comitê executivo do Taipei Golden Horse Film Festival. Em 2025, recebeu o prêmio de Carreira do Far East Film Festival e o prêmio Camellia do Busan International Film Festival; um intervalo de quarenta e um anos entre seus três títulos de Melhor Atriz.'
 date: 2026-03-19
 category: 'People'
-tags: ['Cinema', 'Direção', 'Atuação', 'Canto', 'Roteiro']
+tags: ['Cinema', 'Diretora', 'Atriz', 'Cantora', 'Roteirista']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 4
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張艾嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:dbc2c1b2c29bf2f4'
 sourceBodyHash: 'sha256:5c090902060df973'
-translatedAt: '2026-10-23T06:08:50+08:00'
+translatedAt: '2026-12-16T11:55:20.796021+00:00'
 ---
 
 # Sylvia Chang: três vezes Melhor Atriz no Golden Horse, e realizadora de dezasseis obras

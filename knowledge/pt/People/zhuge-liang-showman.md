@@ -1,9 +1,10 @@
 ---
 title: 'Zhu Ge Liang'
-description: 'Zhu Ge Liang (1946–2017, nome de nascimento Xie Xin-da) nasceu em Zuoying, Kaohsiung; aos 14 anos juntou-se a uma companhia de teatro, aos 31 tornou-se apresentador no Sapphire Grand Cabaret e nos anos 1980 tornou-se uma estrela de Taiwan com as suas fitas de vídeo "Zhu Ge Liang Cabaret Show". Após dez anos de hiato devido a dívidas de jogo, regressou em 2009 com a frase "fui estudar no estrangeiro", vencendo o Golden Bell Award no ano seguinte.'
+description: 'Apresentador de variedades em taiwanês originário de companhias de teatro. Aos 14 anos, deixou Zuoying, em Kaohsiung, para se juntar a uma nova companhia teatral e, aos 31, estreou como apresentador substituto no Sapphire Grand Ballroom. Foi comparado a Chang Fei e Xing Feng, formando o trio conhecido como "Zhu do Sul, Chang do Norte e Xing Feng". Na década de 1980, tornou-se famoso em toda Taiwan com as fitas de vídeo do "Zhu Ge Liang Show". Em 1993, fugiu devido a dívidas de jogo e permaneceu afastado por dez anos; retornou em 2009 alegando que iria "estudar no exterior" e, no ano seguinte, venceu o prêmio de Melhor Apresentador de Programas de Variedades no Golden Bell Awards com o "Zhu Ge Company". Em seus últimos anos, seus filmes de celebração do Ano Novo Lunar arrecadaram sucessivamente mais de NT$ 100 milhões. Dos vídeos VHS ao Golden Bell e aos filmes de Ano Novo, ele foi uma figura assistida em três eras distintas.'
 date: 2026-03-19
 category: 'People'
-tags: ['Zhu Ge Liang', 'cabaré', 'comédia', 'entretenimento', 'taiwanês']
+tags:
+  ['Zhu Ge Liang', 'Show de variedades', 'Comédia', 'Variedades', 'Taiwanês']
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/豬哥亮.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:207c26e5b764aafa'
 sourceBodyHash: 'sha256:e8b115a1f996f620'
-translatedAt: '2026-10-23T02:24:48+08:00'
+translatedAt: '2026-12-16T11:54:01.278237+00:00'
 ---
 
 # Zhu Ge Liang: do palco dos cabarés ao rei dos filmes de Ano Novo em taiwanês

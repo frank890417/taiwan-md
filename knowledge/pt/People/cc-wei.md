@@ -1,6 +1,6 @@
 ---
-title: 'C.C. Wei: 1953, de Engenharia Eletrônica da Chiao Tung ao Doutorado em Yale à Presidência e CEO da TSMC'
-description: 'Nascido em 1953. Bacharelado e mestrado em Engenharia Eletrônica pela Universidade Chiao Tung, doutorado em Engenharia Elétrica pela Universidade Yale. Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing (Singapura) → entrou na TSMC em 1998. Em 2012, tornou-se COO da TSMC junto com Mark Liu. Em 5/6/2018, assumiu como vice-presidente do conselho e CEO. Em 4/6/2024, sucedeu Mark Liu como presidente do conselho, servindo atualmente como presidente do conselho e CEO da TSMC.'
+title: 'C.C. Wei: De Engenharia Eletrônica na Chiao Tung em 1953 ao Doutorado em Yale e Presidente da TSMC'
+description: 'Presidente da TSMC com formação de engenheiro de semicondutores, possui bacharelado e mestrado em Engenharia Eletrônica pela Chiao Tung e doutorado em Engenharia Elétrica pela Universidade Yale. Passou por empresas como Texas Instruments, STMicroelectronics e Chartered Semiconductor, ingressando na TSMC em 1998, onde liderou o desenvolvimento de processos de 90 nm a 3 nm. Em 2012, assumiu como COO junto com Mark Liu; após a aposentadoria de Morris Chang em junho de 2018, tornou-se Vice-Presidente e Presidente; em junho de 2024, após a aposentadoria de Mark Liu, assumiu como Presidente do Conselho e CEO. Assumiu o comando após 26 anos de serviço, justamente quando a construção de fábricas nos EUA, Japão e Alemanha avança simultaneamente. Com uma base de engenheiro, seu estilo de liderança é focado em decisões técnicas internas.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Tecnologia e Empresas',
     'TSMC',
     'Semicondutores',
-    'Fundição de Wafers',
+    'Fundição de Semicondutores',
     'Tecnologia de Processo',
   ]
 subcategory: '科技與企業'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/魏哲家.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: '2026-11-04T23:20:43.522204+00:00'
+translatedAt: '2026-12-16T11:57:38.638520+00:00'
 ---
 
 # C.C. Wei: 1953, de Engenharia Eletrônica da Chiao Tung ao Doutorado em Yale à Presidência e CEO da TSMC

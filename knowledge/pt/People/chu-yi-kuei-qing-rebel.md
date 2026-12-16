@@ -1,15 +1,15 @@
 ---
-title: 'Chu I-kuei, o Rei das Patas: o primeiro líder rebelde a proclamar-se rei em Taiwan'
-description: 'Explora o desenrolar do incidente Chu I-kuei de 1721, da lenda de um criador de patos à proclamação real, e o seu impacto profundo nas políticas de governação de Taiwan sob os Qing.'
+title: 'Zhu Yigui, o Rei dos Patos: O primeiro líder rebelde a ser coroado em Taiwan'
+description: 'Um líder rebelde de origem criadora de patos, natural de Zhangzhou, Fujian. Ele vivia de criar patos em Neimen, Kaohsiung, e diz a lenda que conseguia comandar bandos de patos, sendo respeitosamente chamado de "Rei dos Patos". Em 1721, devido à exploração fiscal excessiva do magistrado Wang Zhen, ele se juntou a Du Junying sob o estandarte da "Restauração da Dinastia Ming". Em apenas 13 dias, capturaram a capital de Taiwan (Tainan), sendo proclamado o "Rei da Restauração" com a era "Yonghe". Devido a conflitos internos entre as facções de Fujian e Guangdong que enfraqueceram seu poderio militar, seu regime durou apenas 2 meses. O governo Qing enviou Lan Tingzhen e Shi Shibiao para suprimir a revolta através do mar; Zhu foi derrotado, capturado e executado por meio de morte lenta (lingchi) em Pequim aos 32 anos. Esta batalha representou a maior crise de governança desde que a Dinastia Qing assumiu o controle de Taiwan, levando ao desenvolvimento de defesas urbanas e plantando as sementes para futuros conflitos entre grupos de Fujian e Guangdong.'
 date: 2026-03-24
 category: 'People'
 tags:
   [
     'História de Taiwan',
-    'Período Qing',
-    'Revolta popular',
-    'Chu I-kuei',
-    'Rei das Patas',
+    'Período de Domínio Qing',
+    'Revoltas Populares',
+    'Zhu Yigui',
+    'Rei dos Patos',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -17,16 +17,16 @@ readingTime: 6
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: 'incubating'
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-08-04T17:42:35+08:00'
+translatedAt: '2026-12-16T12:04:41.009404+00:00'
 ---
 
 # Chu I-kuei, o Rei das Patas: o primeiro líder rebelde a proclamar-se rei em Taiwan
