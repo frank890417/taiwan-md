@@ -1,14 +1,14 @@
 ---
-title: 'Park Seong-eun (朴星垠)'
-description: 'De invitada de intercambio a integrante oficial de los Fubon Angels, su rápida adaptación y estabilidad en el escenario la han convertido en una nueva representante de los cinco pilares coreanos de Fubon.'
+title: 'Park Seong-eun'
+description: 'Animadora de origen surcoreano que se unió oficialmente a las Fubon Angels en 2026, formando parte del grupo de cinco extranjeras coreanas al inicio de la temporada junto a Lee Ah-young, Lee Ju-geun, Nam Min-jeong y Lee Ho-jung. Antes de su incorporación oficial, ya había ganado familiaridad mediante actividades de intercambio; este enfoque de "intercambio previo a la formalización" redujo la sensación de extrañeza durante su debut oficial. En la conferencia de prensa de inicio de temporada, asistió con un parche en el ojo derecho debido a un orzuelo; en el partido inaugural en el estadio de Xinzhuang en abril, se presentó por primera vez y confesó antes del encuentro que "estaba temblando en cada etapa". Su importancia no radica en una fama repentina, sino en haber sido vista primero para luego ser institucionalizada, lo cual es una señal de que el ecosistema de jugadores coreanos en el béisbol profesional de Taiwán está pasando de una fase experimental a una etapa de normalidad.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Personalidades populares',
     'Park Seong-eun',
-    'Corea',
-    'animadoras (cheerleaders)',
+    'Corea del Sur',
+    'Animadoras',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴星垠.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:887b51489bb209f2'
 sourceBodyHash: 'sha256:f656fc0bb3872e67'
-translatedAt: '2026-08-04T14:00:17+08:00'
+translatedAt: '2026-12-16T11:54:53.514715+00:00'
 ---
 
 > **Resumen en 30 segundos:** Park Seong-eun se unió oficialmente a los Fubon Angels en 2026, convirtiéndose en uno de los cinco pilares coreanos de Fubon. Su trayectoria sigue una línea clara: primero fue reconocida por los aficionados taiwaneses y luego integrada formalmente como parte principal de la plantilla del equipo. Una breve biografía también se encuentra disponible en el artículo de Wikipedia sobre «Park Seong-eun».[^4]

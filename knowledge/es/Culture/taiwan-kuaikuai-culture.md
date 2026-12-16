@@ -1,14 +1,14 @@
 ---
-title: 'Cultura del Guai-guai en Taiwán: cómo un snack verde se convirtió en el guardián de la industria tecnológica'
-description: 'Desde los ordenadores de estudiantes de posgrado hasta las máquinas de TSMC, ¿por qué los taiwaneses creen que el Guai-guai verde hace que las máquinas funcionen correctamente?'
+title: 'La cultura de los snacks Guai Guai en Taiwán: Cómo los dulces verdes se convirtieron en el amuleto de la industria tecnológica'
+description: 'Amuletos verdes en las salas de servidores; desde computadoras hasta cajeros automáticos, siempre hay un paquete verde de Guai Guai para pedir que las máquinas «funcionen correctamente». La costumbre se remonta a la Universidad de Ciencia y Tecnología antes de 1998, y fue registrada públicamente por China Times en 2003. Las reglas son estrictas: solo se acepta el empaque verde sabor coco con mantequilla, no debe estar caducado y está prohibido comerlo. En 2009, cuando los sistemas del aeropuerto de Taoyuan fallaron durante 36 horas, los internautas culparon a un proveedor por haberse comido los Guai Guai de la sala de servidores. En 2021, incluso la BBC dedicó un reportaje especial al tema. El credo de los ingenieros es: «Aunque solo tenga una posibilidad entre diez mil de funcionar, vale la pena intentarlo»; mientras existan fallos informáticos sin explicación, el dios Guai Guai seguirá existiendo.'
 date: 2026-03-21
 category: 'Culture'
 tags:
   [
-    'Cultura de Taiwán',
+    'Cultura taiwanesa',
     'Creencias populares',
     'Industria tecnológica',
-    'Leyendas urbanas',
+    'Leyenda urbana',
   ]
 subcategory: '庶民文化'
 author: 'Taiwan.md'
@@ -17,10 +17,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-08-04T17:47:30+08:00'
+translatedAt: '2026-12-16T11:46:07.280501+00:00'
 ---
 
 > **Resumen en 30 segundos**: En Taiwán, desde la instrumentación de precisión en los hospitales hasta los cajeros automáticos de los bancos, siempre que haya una máquina, es posible encontrar un paquete de "Guai-guidad" verde. Esta cultura única comenzó a finales de la década de 1990; los ingenieros creen que el juego de palabras con "Guai-guai" (que significa obediente o bien portado) puede hacer que el equipo "funcione correctamente". Hoy en día, incluso la BBC ha realizado reportajes especiales sobre este fenómeno taiwanés.

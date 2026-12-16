@@ -1,16 +1,16 @@
 ---
 title: 'Park Min-seo'
-description: 'Bajo el nombre de «Mingo», se unió a las Wing Stars del equipo TSG Spiders, asumiendo el papel de directora de actuaciones y jugadora extranjera en el sistema de estadios del sur, representando una vía alternativa hacia la «institucionalización de extranjeras» en las animadoras de la CPBL.'
+description: 'La animadora de origen coreano que se unió a los Wing Stars de los TSG Hawks bajo el nombre de "Mingo". El equipo anunció su incorporación durante la conferencia de prensa de formación, y los informes mencionaron aspectos como la estructura del equipo y el entrenamiento en Corea, lo que demuestra que las jugadoras extranjeras no son solo una exposición individual, sino parte de un conjunto de procesos de escenario y entrenamiento. Sus declaraciones fueron descritas como una declaración de debut con gran confianza. Su importancia radica en integrar a las animadoras coreanas en la narrativa de los equipos del sur de Taiwán, sin copiar el modelo de popularidad del norte, sino reconstruyendo la confianza y el recuerdo del público hacia las jugadoras extranjeras en un entorno local diferente.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Personalidades populares',
+    'Personajes populares',
     'Park Min-seo',
     'Mingo',
-    'Corea del Sur',
-    'animadoras',
-    'TSG Spiders',
+    'Corea',
+    'Animadoras',
+    'TSG Hawks',
     'Wing Stars',
     'CPBL',
   ]
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-08-04T14:00:17+08:00'
+translatedAt: '2026-12-16T12:05:17.864797+00:00'
 ---
 
 > **Resumen en 30 segundos:** Los medios y los datos oficiales del club suelen presentar a esta integrante surcoreana como «Mingo / Park Min-seo». Debutó como parte de la estrategia de contratación de extranjeras tras la formación de las Wing Stars, el grupo de animadoras de los TSG Spiders, junto a figuras como An Ji-hyeon, conformando un despliegue de actuaciones de alto impacto para el equipo.

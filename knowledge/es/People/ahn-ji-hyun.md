@@ -1,20 +1,30 @@
 ---
 title: 'Ahn Ji-hyun'
-description: 'De la animación profesional en Corea del Sur a refuerzo extranjero principal de las Wing Stars de Tsgri, llevó su experiencia transnacional al estadio de Kaohsiung; la temporada de 2026 en el Taipei Dome también se convirtió en un punto público para observar sus ajustes por lesión y su papel desde la banda.'
+description: 'Animadora de origen surcoreano que se unió a las Wing Stars cuando los TSG Hawks ingresaron a la CPBL en 2023. Ha estado constantemente en la primera línea de apoyo, creciendo junto al equipo desde la pretemporada hasta la temporada regular; los informes de la conferencia de prensa de formación la describieron con un rol de liderazgo como "directora de animación". Debido a una luxación en su hombro derecho, no pudo animar de la forma habitual durante las fechas en el Taipei Dome en mayo de 2026, ajustando su actuación a presentaciones junto al campo y conciertos después de los partidos. Ella ejemplifica el modelo de largo plazo para los animadores coreanos en Taiwán: estadios fijos, marcas fijas y un ritmo de exposición constante, asumiendo costos físicos cuando aumenta la densidad de los eventos.'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
 category: 'People'
+tags:
+  [
+    'Personajes populares',
+    'Ahn Ji-hyun',
+    'Corea del Sur',
+    'Animadoras',
+    'TSG Hawks',
+    'Wing Stars',
+    'Kaohsiung',
+  ]
 subcategory: '流行人物'
-tags: ['流行人物', '安芝儇', '韓國', '啦啦隊', '台鋼雄鷹', 'Wing Stars', '高雄']
+author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 9
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/安芝儇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: '2026-05-17T05:33:00Z'
+translatedAt: '2026-12-16T12:02:35.564589+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 2023, Tsgri ingresó a la Liga Profesional de Béisbol de Taiwán (CPBL) y Ahn Ji-hyun entró al sistema de las Wing Stars, donde se ha mantenido durante mucho tiempo al frente. En mayo de 2026, durante el traslado de Tsgri al Taipei Dome, los medios cubrieron su ajuste con narrativas de lesión como una «luxación del hombro derecho» para describir sus presentaciones desde la banda y después del partido, mostrando que incluso un refuerzo extranjero de alta popularidad debe enfrentar riesgos físicos y la presión del calendario.

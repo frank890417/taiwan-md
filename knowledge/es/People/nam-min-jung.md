@@ -1,29 +1,30 @@
 ---
-title: 'Nam Min-jung'
-description: 'Representante surcoreana que renovó su contrato en el sistema Fubon por varias temporadas, transformando el «hype efímero» en un modelo profesional de animación con apariciones previsibles.'
+title: 'Nam Min-jeong'
+description: 'Animadora de nacionalidad surcoreana que, junto a Lee Ah-young y Lee Ju-eun, constituye el núcleo de apoyo coreano de las Fubon Angels. Su palabra clave no es la popularidad repentina, sino la permanencia: para 2026, cuando Fubon mantenga su configuración central de apoyo coreano, ella seguirá en el equipo principal, lo que indica que su función se ha institucionalizado en lugar de ser un experimento de mercado a corto plazo. En la conferencia de prensa de inicio de temporada, varios miembros coreanos saludaron en chino y ella se presentó en taiwanés. Ella ha logrado que el concepto de "apoyo coreano" pierda su sensación de temporalidad para ganar una sensación de rutina profesional: si la primera ola de apoyo coreano fue una novedad, la suya es la normalidad, y la normalidad es la fuerza que realmente cambia las estructuras culturales.'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
 category: 'People'
-subcategory: '流行人物'
 tags:
   [
-    'Figuras populares',
-    'Nam Min-jung',
+    'Personalidades populares',
+    'Nam Min-jeong',
     'Corea del Sur',
-    'Porristas',
-    'Guardias Fubon',
-    'Ángeles Fubon',
-    'Liga Profesional de Béisbol de China',
+    'Animadoras',
+    'Fubon Guardians',
+    'Fubon Angels',
+    'CPBL',
   ]
-readingTime: 8
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 8
+curation: 'incubating'
 translatedFrom: 'People/南珉貞.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-05-17T06:00:00Z'
-featured: false
+translatedAt: '2026-12-16T11:59:12.221290+00:00'
 ---
 
 > **Resumen en 30 segundos:** Las palabras clave de Nam Min-jung no son «fama repentina», sino «permanencia». Ha ocupado posiciones de alta visibilidad de forma consecutiva en Fubon, permitiendo que las animadoras surcoreanas en Taiwán pasen de ser temas de un solo uso a convertirse en una rutina profesional previsible.

@@ -1,29 +1,30 @@
 ---
-title: 'Byun Ha-yul'
-description: 'Desde ser representante de las animadoras surcoreanas contratadas por los Chinatrust Brothers hasta su permanencia entre temporadas, más allá de su gran popularidad también ha reconocido en entrevistas públicas el impacto emocional de los problemas de salud familiar, mostrando la presión real de las trabajadoras de la animación deportiva.'
+title: 'Byun Ha-ryul'
+description: "Una de las integrantes principales de origen coreano de las Passion Sisters de los CTBC Brothers. Seguía figurando en la lista de titulares cuando se anunció la nueva alineación antes de la temporada 2026, siendo parte fija de la rotación intertrimestral. En la conferencia de prensa previa a la temporada, habló sobre el Clásico Mundial de Béisbol y mencionó que, tras vivir un tiempo en Taiwán, ha desarrollado un profundo afecto por esta tierra; también confesó sentirse desanimada debido al delicado estado de salud de su abuelo y la preocupación de su madre. Mientras el mundo espera que las animadoras sean siempre positivas, ella decidió expresar claramente cuando 'no se siente bien', permitiendo que los aficionados comprendan el costo emocional del trabajo de animación bajo un escrutinio constante."
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
 category: 'People'
-subcategory: '流行人物'
 tags:
   [
-    'Figuras populares',
-    'Byun Ha-yul',
-    'Corea del Sur',
+    'Personajes populares',
+    'Byun Ha-ryul',
+    'Corea',
     'Animadoras',
-    'Chinatrust Brothers',
+    'CTBC Brothers',
     'Passion Sisters',
-    'Liga Profesional de Béisbol de China',
+    'CPBL',
   ]
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 9
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/邊荷律.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: '2026-05-17T05:33:00Z'
+translatedAt: '2026-12-16T12:01:20.625556+00:00'
 ---
 
 > **Resumen en 30 segundos:** Byun Ha-yul es una de las animadoras coreanas principales de las Passion Sisters de los Chinatrust Brothers. En torno a la temporada 2026, en entrevistas públicas no solo habló del Clásico Mundial de Béisbol y de sus sentimientos en Taiwán, sino que también explicó cómo el estado de salud de sus familiares afecta sus emociones, extendiendo la conversación del «encanto escénico» a la «tensión entre trabajo y familia».

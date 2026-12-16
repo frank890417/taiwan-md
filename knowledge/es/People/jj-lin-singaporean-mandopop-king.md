@@ -1,16 +1,16 @@
 ---
-title: 'JJ Lin: nacido en Singapur en 1981, el rey de la composición en mandarín desde «Jiangnan» hasta JJ20'
-description: 'Nacido en Singapur en 1981, debutó tras formarse en Hype Record en 1999. Sus álbumes «Music Walker» (2003) y «Second Heaven» (2004) vendieron más de 1,2 y 1,8 millones de copias en Asia, respectivamente; ha ganado el Golden Melody Award como Mejor Artista Revelación y dos veces como Mejor Artista Masculino de Mandarín. Su gira mundial JJ20 realizó 77 conciertos entre 2022 y 2024.'
+title: 'JJ Lin: De Singapur 1981, el rey de la composición en chino desde «Jiangnan» hasta JJ20'
+description: 'Cantautor originario de Singapur que destacó en el programa de entrenamiento de Hype Music en 1999 y debutó oficialmente tras cumplir con el servicio militar. Sus dos primeros álbumes, «Music Journey» y «Second Heaven», vendieron más de 1.2 millones y 1.8 millones de copias respectivamente en Asia; ha ganado los premios Golden Melody como Mejor Artista Revelación y dos veces como Mejor Artista Masculino de Mandarín, además de obtener el premio a Mejor Compositor por la canción «Una canción que no es para nadie». Su gira mundial JJ20 entre 2022 y 2024 recorrió 40 ciudades con 77 conciertos y una asistencia de 2.6 millones de espectadores; en 2024 fue diagnosticado con problemas cardíacos que requiere medicación diaria.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'música',
     'cantautor',
-    'pop en mandarín',
+    'pop en chino',
     'Singapur',
     'música pop',
-    'Golden Melody Awards',
+    'Premios Golden Melody',
   ]
 subcategory: '音樂'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 3
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林俊傑.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a01fa45bb35a9917'
 sourceBodyHash: 'sha256:405fd1941af460ea'
-translatedAt: '2026-10-24T08:46:16+08:00'
+translatedAt: '2026-12-16T12:04:26.016752+00:00'
 ---
 
 # JJ Lin: nacido en Singapur en 1981, el rey de la composición en mandarín desde «Jiangnan» hasta JJ20

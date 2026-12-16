@@ -1,26 +1,26 @@
 ---
-title: 'Cultura de las calles históricas y distritos comerciales de Taiwán'
-description: 'Desde la prosperidad portuaria de la dinastía Qing hasta las mansiones barrocas del período colonial japonés, las calles históricas de Taiwán son una historia popular escrita en ladrillos y tejas'
+title: 'Cultura de las calles antiguas y distritos comerciales de Taiwán'
+description: "Una historia popular escrita con ladrillos y tejas. Hay más de 30 calles antiguas bien conservadas en todo Taiwán: durante la dinastía Qing, el auge de los puertos dio lugar al desarrollo de 'Yifu, Erlu y Sanmaga'; durante la ocupación japonesa, las reformas urbanas permitieron que las casas tradicionales del sur de China adoptaran fachadas barrocas, creando el 'Barroco taiwanés'; la calle Dihua comenzó su actividad comercial en 1851, más de treinta años antes de la fundación de Taipei; y la decadente Jiufen renació tras ganar el León de Oro en Venecia con la película 'A City of Sadness' en 1989. El mayor desafío es la homogeneización comercial: con las salchichas y calamares a la parrilla presentes en todo el país, las calles antiguas corren el riesgo de convertirse en mercados nocturnos con una cáscara histórica; la verdadera preservación no consiste en congelar el tiempo, sino en permitir que los distritos sigan siendo lugares habitados."
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '老街與商圈'
 tags:
   [
-    'calles históricas',
-    'zonas históricas',
+    'calles antiguas',
+    'distritos históricos',
     'preservación cultural',
     'turismo',
     'arquitectura',
   ]
+subcategory: '老街與商圈'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-05-20T05:08:32+08:00'
+translatedAt: '2026-12-16T11:48:44.395854+00:00'
 ---
 
 # Cultura de las calles históricas y distritos comerciales de Taiwán

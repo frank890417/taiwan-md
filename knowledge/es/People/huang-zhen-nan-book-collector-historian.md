@@ -1,15 +1,15 @@
 ---
 title: 'Huang Zhen-nan'
-description: 'Huang Zhen-nan es investigador de historia y cultura taiwanesa, bibliófilo y escritor. A través de su página «Huó Shuǐ Lái Cè Fáng» comparte la historia de Taiwán y la cultura del libro antiguo, y es autor de obras como *La historia de Taiwán más divertida de la historia de Taiwán*.'
+description: 'Bibliófilo y escritor de historia y cultura de Taiwán. Nacido en 1980 en la comuna de Liujiao, condado de Chiayi, forma un modelo complementario con su padre, Huang Zhe-yong, conocido como "padre en el sur, hijo en el norte". En 2009 fundó la página "Huoshui Lai Books" para promover la historia de Taiwán y la cultura de los libros antiguos con un tono humorístico. Es autor de obras como "La historia de Taiwán más divertida de todos los tiempos" y "El hogar de los coleccionistas de libros". En 2017, coescribió con Tsai Hui-pin "Voces que se niegan a ser olvidadas: Memorias orales de las huelgas en RCA", extendiendo sus métodos historiográficos hacia la historia laboral. Su colección abarca desde libros de la Ilustración de la dinastía Qing hasta ediciones de lujo de Nishikawa Mitsuru, manteniendo siempre el principio de "intercambio puro, sin préstamos externos". Se especializa en traducir documentos antiguos y olvidados en historias de Taiwán accesibles para todo el mundo.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'Historia y cultura taiwanesa',
+    'Historia y cultura de Taiwán',
     'Bibliófilo',
     'Huang Zhen-nan',
     'Historia de Taiwán',
-    'Huó Shuǐ Lái Cè Fáng',
+    'Huoshui Lai Books',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/黃震南.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:97d6b82d28404593'
 sourceBodyHash: 'sha256:0c3024d2af149e55'
-translatedAt: '2026-11-04T21:32:41.313891+00:00'
+translatedAt: '2026-12-16T11:52:54.503294+00:00'
 ---
 
 # Huang Zhen-nan: raíces de una familia de bibliófilos y manantial vivo de la historia y la cultura taiwanesas
