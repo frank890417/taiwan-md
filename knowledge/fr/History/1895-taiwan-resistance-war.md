@@ -21,16 +21,16 @@ featured: true
 lastVerified: 2026-04-12
 lastHumanReview: false
 image: '/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp'
-curation: 'incubating'
-curationReason: 'unverified'
 imageCredit: '林高志 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Flag_of_the_Republic_of_Formosa_in_National_Taiwan_Museum_20180123.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/乙未之役.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:fc7bac7e7a555233'
-sourceBodyHash: 'sha256:6abb82a8cf5a2a95'
-translatedAt: '2026-11-19T01:12:14+08:00'
+sourceCommitSha: 'a2fcf4fbee'
+sourceContentHash: 'sha256:6dd48b99c1028485'
+sourceBodyHash: 'sha256:9ecd68f2c12a8eef'
+translatedAt: '2026-12-16T01:41:51.062272+00:00'
 ---
 
 # La guerre d'Iwei : les 148 jours de la République démocratique de Taïwan
@@ -107,29 +107,30 @@ Le 21 octobre, l'armée japonaise entre dans Tainan. La République démocratiqu
 
 ## Un drapeau, une question
 
-Ce drapeau bleu au tigre jaune est aujourd'hui conservé au Musée national de Taïwan[^20]. C'est l'un des drapeaux les plus célèbres de l'histoire de Taïwan, représentant un État qui n'a existé que 148 jours.
+Ce drapeau au tigre jaune sur fond bleu est aujourd'hui conservé au Musée national de Taïwan[^20]. C'est l'un des drapeaux les plus célèbres de l'histoire de Taïwan, représentant un État qui n'a existé que pendant 148 jours.
 
-Qiu Feng-jia s'est ensuite installé dans le Guangdong, où il a fondé des écoles et est devenu un réformateur de l'éducation à la fin de la dynastie Qing. Après la révolution de Xinhai en 1911, il est devenu directeur de l'éducation du Guangdong. Il n'est jamais retourné à Taïwan[^21].
+Qiu Feng-jia s'est ensuite installé dans le Guangdong, où il a fondé des écoles et est devenu un réformateur de l'éducation à la fin de la dynastie Qing. Après la Révolution de Xinhai en 1911, il a occupé le poste de directeur de l'éducation du Guangdong. Il n'est jamais retourné à Taïwan[^21].
 
-Le consul américain à Tamsui, James W. Davidson, a vécu de près les événements de la République et a écrit plus tard _The Island of Formosa, Past and Present_ (1903), qui constitue le témoignage primaire en anglais le plus complet de cette période[^22].
-
----
-
-L'ère régnante de la République démocratique de Taïwan était nommée _Yongqing_. Une république qui a utilisé le nom d'un empire. Le président s'est enfui, le poète s'est enfui, et le général s'est enfui aussi.
-
-Ceux qui sont restés sont un jeune Hakka de dix-neuf ans et les quatre vers qu'il a écrits en prison.
-
-Le drapeau au tigre jaune est dans une vitrine du musée. Il est très silencieux. L'histoire de ces 148 jours est entièrement contenue dans ce morceau de tissu. Personne ne sait si l'issue aurait été différente si Tang Jing-song n'avait pas fui. Mais l'enfant né après la mort de Jiang Shao-zu a grandi et est devenu un leader local à Beipu pendant la [/fr/history/japanese-colonial-era/](période coloniale japonaise[^23]). L'histoire de certains ne s'arrête pas avec la fin de la guerre.
+James W. Davidson, consul des États-Unis à Tamsui, fut le témoin direct de la naissance et de la chute de cette république démocratique. Il a plus tard écrit 《The Island of Formosa, Past and Present》 (1903), qui constitue le témoignage primaire en anglais le plus complet sur cette période historique[^22].
 
 ---
 
-**Lectures complémentaires :**
+L'ère de la République démocratique de Taïwan était nommée « Yongqing ». Une république qui a emprunté le nom d'un empire. Le président s'est enfui, le poète s'est enfui, et le général s'est également enfui.
 
-- [Trois étrangers regardent Iwei : l'album d'un photographe, les notes d'un journaliste, le journal d'un pasteur](/history/三個外國人看乙未) — Série D-2. Endo Makoto (photographe japonais), Davidson (journaliste américain) et Hosokawa Ryu (pasteur japonais) : trois témoignages étrangers essentiels sur la guerre d'Iwei, ainsi que les limites de leurs perspectives respectives.
-- [/fr/history/qing-dynasty-rule/](La période Qing) — La guerre d'Iwei marque la fin de l'administration Qing à Taïwan ; essentiel pour comprendre le contexte des deux siècles de gouvernance.
-- [/fr/history/japanese-colonial-era/](La période coloniale japonaise) — Après la disparition de la République, le début des cinquante ans de domination japonaise sur Taïwan.
-- [Guerre franco-chinoise](/history/清法戰爭) — Dix ans plus tôt, les Français attaquaient Taïwan et Liu Ming-chuan défendait Keelung. Dix ans après, la province qu'il avait bâtie était cédée.
-- [Shi Wenhou](/people/史溫侯) — Trente ans auparavant, un consul britannique enregistrait l'histoire naturelle sur cette même île ; le monde de la guerre d'Iwei était déjà bien différent.
+Ceux qui sont restés sont un jeune Hakka de dix-neuf ans et les quatre vers de poésie qu'il a écrits en prison.
+
+Le drapeau au tigre jaune repose dans une vitrine de musée. Il est très silencieux. Toute l'histoire de ces 148 jours est contenue dans ce morceau de tissu. Personne ne sait si l'issue aurait été différente si Tang Jing-song n'était pas parti en exil. Mais le fils posthume de Jiang Shao-zu a grandi et est devenu un leader local à Beipu pendant la période de domination japonaise[^23]. L'histoire de certaines personnes ne s'achève pas avec la fin de la guerre.
+
+---
+
+**Lectures complémentaires** :
+
+- [Trois étrangers face à l'ère Yìwèi : l'album d'un photographe, les notes d'un journaliste, le journal d'un pasteur](/fr/history/three-foreigners-witness-1895-taiwan) — Série D-2. Le photographe japonais Endo Makoto, le journaliste américain Davidson et le pasteur japonais Hosokawa Ryu — trois documents de témoignage en langues étrangères essentiels sur la bataille de Yìwèi, ainsi que les limites de leurs perspectives respectives.
+- [Période de domination Qing](/fr/history/qing-dynasty-rule) — La bataille de Yìwèi marque la fin de l'ère Qing ; pour comprendre le contexte de deux siècles de gouvernance à Taïwan.
+- [Traité de Shimonoseki](/fr/history/treaty-of-shimonoseki) — La signature, l'intervention des trois puissances pour le retour du Liaodong et les clauses de cession de Taïwan.
+- [Période de domination japonaise](/fr/history/japanese-colonial-era) — Le point de départ des cinquante ans de contrôle japonais sur Taïwan après la disparition de la République démocratique.
+- [Guerre franco-chinoise](/fr/history/sino-french-war-in-taiwan) — Dix ans plus tôt, l'armée française attaquait Taïwan et Liu Ming-chuan défendait Keelung. Dix ans plus tard, la province qu'il avait bâtie était cédée.
+- [Swinhoe](/fr/people/robert-swinhoe-naturalist) — Trente ans auparavant, un consul britannique enregistrait l'histoire naturelle sur cette même île ; au moment de la bataille de Yìwèi, ce monde avait déjà disparu.
 
 ## Références
 

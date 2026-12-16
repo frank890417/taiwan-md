@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+sourceCommitSha: 'bc7732be27'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-11-17T17:33:10.008645+00:00'
+translatedAt: '2026-12-16T01:09:31.474734+00:00'
 ---
 
 # Histoire de la littérature taïwanaise
@@ -185,15 +185,16 @@ Comme le poète Yu Guangzhong l'a dit : « Ce qu'il y a de plus beau à Taïwan,
 
 ---
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-- [Littérature de la période coloniale japonaise](/fr/art/taiwanese-literature-during-japanese-rule) — 1895-1945 : l'ère du japonais pour Lai He, Yang Kui, Lü Heruo et Zhang Wenhuan
-- [Littérature taïwanaise d'après-guerre](/fr/art/postwar-taiwanese-literature) — 1945-1987 : 42 ans entre mutisme, modernisme, querelle nativiste et éveil féminin sous la loi martiale
-- [Littérature taïwanaise après la levée de la loi martiale](/fr/art/post-martial-law-taiwanese-literature) — 1987-2000 : l'ère intermédiaire de l'explosion pluraliste du politique, du genre et des langues maternelles
-- [Littérature taïwanaise contemporaine](/fr/art/contemporary-taiwanese-literature) — 21e siècle : internationalisation, Lin Yihan, littérature numérique
-- [Lin Liang](/fr/people/lin-liang-childrens-literature) — Fondateur de la littérature jeunesse taïwanaise d'après-guerre, 1948-2019, qui a défini par « l'art du langage simple » le fait « d'écrire pour les enfants » comme un travail sérieux
-
----
+- [《臺灣漫遊錄》](/fr/art/taiwan-travelogue) — roman « pseudo-traduit » de Yang Shuang-zi, première œuvre littéraire taïwanaise à remporter le National Book Award américain 2024 et le International Booker Prize 2026, portant la « quête centennale de la littérature taïwanaise » évoquée par Yang Shuang-zi dans son discours
+- [Littérature de l'époque coloniale japonaise](/fr/art/taiwanese-literature-during-japanese-rule) — 1895-1945 : l'ère de langue japonaise de Lai Ho, Yang Kui, Lu Ho-jo et Chang Wen-huan
+- [Mouvement pour la nouvelle littérature taïwanaise](/fr/culture/taiwan-new-literature-movement) — 1920-1945 : les trois conflits linguistiques entre le chinois vernaculaire, l'écriture en taïwanais et le japonais
+- [《Orphelin de l'Asie》](/fr/culture/orphan-of-asia) — roman achevé en 1945 par Wu Cho-liu, « l'orphelin » est devenu par la suite une métaphore de la condition identitaire à Taïwan
+- [Littérature taïwanaise d'après-guerre](/fr/art/postwar-taiwanese-literature) — 1945-1987 : 42 ans sous la loi martiale, du mutisme au modernisme, en passant par la polémique nativiste et l'éveil féminin
+- [Littérature taïwanaise après la levée de la loi martiale](/fr/art/post-martial-law-taiwanese-literature) — 1987-2000 : génération charnière marquée par l'explosion du politique, du genre et du multilinguisme maternel
+- [Littérature taïwanaise contemporaine](/fr/art/contemporary-taiwanese-literature) — 21e siècle : internationalisation, Lin Yi-han, littérature numérique
+- [Lin Liang](/fr/people/lin-liang-childrens-literature) — fondateur de la littérature pour enfants taïwanaise d'après-guerre, 1948-2019, a défini par « l'art du langage simple » que « écrire pour les enfants » est un travail sérieux
 
 ## Références
 

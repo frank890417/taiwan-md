@@ -2,9 +2,7 @@
 title: 'La littérature taïwanaise durant la période coloniale japonaise'
 description: "L'évolution de la littérature taïwanaise entre 1895 et 1945, sous la domination japonaise : du chinois classique au mouvement de la nouvelle littérature, exploration de l'identité culturelle et de l'éveil national dans un contexte colonial."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Art'
-subcategory: '文學'
 tags:
   [
     'Littérature',
@@ -13,20 +11,22 @@ tags:
     'Nouvelle littérature taïwanaise',
     'Identité culturelle',
   ]
+subcategory: '文學'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A5%E8%8C%B6%E8%A1%8C%E5%85%A7%E5%B1%95%E7%A4%BA%E7%9A%84%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:ddd002a147d6d0f3'
-sourceBodyHash: 'sha256:e76df226350c4a5f'
-translatedAt: '2026-05-24T05:06:33+08:00'
+sourceCommitSha: '3514d2e772'
+sourceContentHash: 'sha256:8550a0e96ec63328'
+sourceBodyHash: 'sha256:cdac52d716f6cddc'
+translatedAt: '2026-12-16T01:24:44.713973+00:00'
 ---
 
 # La littérature taïwanaise durant la période coloniale japonaise
@@ -47,21 +47,21 @@ Durant l'année 1895, une abondante littérature de résistance anti-japonaise v
 
 Cependant, de nombreux lettrés choisirent le « retour en Chine continentale ». Cette fuite massive de talents culturels provoqua une rupture temporaire dans le développement de la littérature taïwanaise. Les lettrés restés à Taïwan durent soit se taire progressivement sous la politique culturelle japonaise, soit lutter douloureusement dans les conflits entre tradition et modernité, entre identité locale et influences étrangères.
 
-## La querelle des anciens et des nouveaux : le baptême de la modernité
+## Débat entre littérature ancienne et nouvelle : le baptême de la modernité
 
-### Zhang Wojun : le pionnier du mouvement de la nouvelle littérature
+### Chang Wo-chun : pionnier du mouvement de la nouvelle littérature
 
-En 1924, un article intitulé « Lettre aux jeunes de Taïwan » parut dans le _Taïwan Minbao_ (Journal populaire de Taïwan). Son auteur, Zhang Wojun, venait de revenir de Pékin. L'article critiquait violemment la poésie et la prose traditionnelles taïwanaises, qualifiées de « dépassées et insupportables », et prônait l'adoption de la nouvelle littérature défendue par Hu Shi et d'autres, en utilisant le chinois vernaculaire pour la création.
+En 1924, un article intitulé « Lettre aux jeunes Taïwanais » fut publié dans le _Taïwan Minbao_. L'auteur était Chang Wo-chun, qui poursuivait alors ses études à Pékin. Cet article critiquait violemment la poésie et la prose traditionnelles de Taïwan, les jugeant « d'une vétusté insupportable », et préconisait l'apprentissage de la nouvelle littérature prônée par des figures telles que Hu Shih, en utilisant le _baihuawen_ (langue vernaculaire) pour la création littéraire.
 
-Les thèses de Zhang Wojun suscitèrent un débat acharné. Les lettrés traditionnels, représentés par Lian Heng, s'y opposèrent fermement, estimant que le chinois vernaculaire était « superficiel et insipide » et portait atteinte à la profondeur de la culture chinoise. Les partisans de la nouvelle littérature, menés par Zhang Wojun, soutenaient quant à eux que seul le chinois vernaculaire pouvait exprimer les pensées et les sentiments des êtres modernes et permettre à la littérature de véritablement atteindre le peuple.
+Les points de vue de Chang Wo-chun suscitèrent un débat intense. Les lettrés traditionnels, représentés par Lien Ya-tang, s'y opposèrent fermement, estimant que la langue vernaculaire était « superficielle et insipide », nuisant ainsi à la profondeur de la culture chinoise. À l'inverse, le courant de la nouvelle littérature, mené par Chang Wo-chun, soutenait que seul l'usage du _baihuawen_ permettrait d'exprimer les pensées et les sentiments de l'homme moderne et de permettre à la littérature de s'ancrer véritablement dans le peuple.
 
-L'enjeu de cette querelle dépassait largement le cadre littérail. Il s'agissait en réalité d'un débat fondamental sur l'orientation du développement culturel de Taïwan : l'île devait-elle s'en tenir à la tradition ou embrasser la modernité ? Maintenir une culture élitiste ou se tourner vers une culture populaire ? Insister sur la « langue nationale » (le chinois) ou accepter la « langue nationale » (le japonais) ?
+La portée de ce débat dépassait largement le cadre littéraire. Il s'agissait en réalité d'une discussion fondamentale sur l'orientation du développement culturel de Taïwan : Taïwan devait-il s'accrocher à la tradition ou embrasser la modernité ? Devait-il maintenir une culture d'élite ou évoluer vers une culture de masse ? Devait-il persévérer dans la « langue nationale » (le chinois) ou accepter la « langue nationale » (le japonais) ?
 
-### Le _Taïwan Minbao_ : berceau de la nouvelle littérature
+### _Taïwan Minbao_ : le berceau de la nouvelle littérature
 
-Fondé en 1923, le _Taïwan Minbao_ fut le bastion central du mouvement de la nouvelle littérature. Ce journal ne se contentait pas de publier des nouvelles politiques : il offrait aussi un espace de publication à la nouvelle littérature taïwanaise. De nombreuses œuvres de jeunesse d'écrivains qui deviendraient célèbres par la suite parurent dans ce journal.
+Fondé en 1923, le _Taïwan Minbao_ [^1] fut le bastion central du mouvement de la nouvelle littérature. Ce journal ne se contentait pas de publier l'actualité politique ; il offrait également un espace d'expression pour la nouvelle littérature taïwanaise. Les premières œuvres de nombreux écrivains devenus célèbres par la suite furent publiées dans ce journal.
 
-Les pages littéraires du _Taïwan Minbao_ présentaient des caractéristiques typiques de l'époque : d'un côté, de la poésie, des nouvelles et des essais en chinois vernaculaire ; de l'autre, des pages réservées à la poésie classique, reflétant la nature de transition de cette coexistence entre ancien et nouveau. Il est à noter que ce journal commença à s'intéresser à la réalité sociale locale de Taïwan, ouvrant la voie à la littérature réaliste.
+Les pages littéraires du _Taïwan Minbao_ présentaient les caractéristiques marquées de l'époque : d'une part, elles publiaient de la poésie nouvelle, des romans et des essais en langue vernaculaire ; d'autre part, elles conservaient des sections dédiées à la poésie traditionnelle, illustrant ainsi une phase de transition où coexistaient l'ancien et le nouveau. Il est remarquable de constater que ce journal commença à porter une attention particulière aux réalités sociales locales de Taïwan, ouvrant ainsi la voie à une littérature réaliste.
 
 ## Lai He : le père de la nouvelle littérature taïwanaise
 
@@ -159,14 +159,16 @@ La littérature taïwanaise de cette période a fourni des accumulations substan
 
 ---
 
-## Pour aller plus loin
+## Lectures complémentaires
 
-- [Promenade à Taïwan](/fr/art/taiwan-travelogue) — Roman de « pseudo-traduction » de Yang Shuangzi paru en 2020, qui retrace un voyage en 1938-39 sur le chemin de fer transinsulaire taïwanais durant la période coloniale japonais, transformant le périple en un récit de nourriture et de pouvoir entre deux femmes ; double reconnaissance internationale en 2024 (National Book Award) et 2026 (International Booker Prize)
-- [La littérature taïwanaise d'après-guerre](/fr/art/postwar-taiwanese-literature) — Comment la filiation de la période coloniale (Lai He, Lü Heruo, Zhang Wenhuan) s'est poursuivie après la rupture linguistique de 1945 : la page blanche de Ye Shitao, le modernisme, la querrière sur la littérature natale, l'éveil féminin
-- [La littérature taïwanaise après la levée de la loi martiale](/fr/art/post-martial-law-taiwanese-literature) — L'explosion de diversité après la fin de la loi martiale en 1987
-- [La littérature taïwanaise contemporaine](/fr/art/contemporary-taiwanese-literature) — Internationalisation au XXIe siècle, Wu Ming-yi, littérature numérique
-- [Histoire de la littérature taïwanaise](/fr/art/history-of-taiwanese-literature) — La trajectoire globale de la période hollandaise aux dynasties Ming et Qing, puis à la période coloniale japonaise jusqu'à l'époque contemporaine
-- [Lin Liang](/fr/people/lin-liang-childrens-literature) — Pionnier de la littérature jeunesse, arrivé de Xiamen après la guerre, offrant un contraste avec la position linguistique de la littérature de la période coloniale japonaise
+- [Le mouvement de la nouvelle littérature taïwanaise](/fr/culture/taiwan-new-literature-movement) — Ce mouvement entre 1920 et 1945 : revues, débats, alliances et le choix de la langue pour écrire sur Taïwan.
+- [L'Orphelin de l'Asie](/fr/culture/orphan-of-asia) — Roman en japonais écrit par Wu Zhuoli à partir de manuscrits cachés à la fin de la guerre ; l'histoire d'un homme qui devient un étranger à Taïwan, au Japon et en Chine.
+- [Chroniques de voyage à Taïwan](/fr/art/taiwan-travelogue) — Roman de Yang Shuang-tzu (2020) présenté comme une fausse traduction, relatant un voyage sur la ligne ferroviaire transversale de Taïwan en 1938-39 sous l'occupation japonaise ; une histoire de nourriture et de pouvoir entre deux femmes, saluée par le prix NBA 2024 et le prix International Booker 2026.
+- [La littérature taïwanaise d'après-guerre](/fr/art/postwar-taiwanese-literature) — Comment la lignée de l'époque coloniale japonaise (Lai He, Lü Heruo, Chang Wen-huan) s'est poursuivie après la rupture linguistique de 1945 : la page blanche de Ye Shitao, le modernisme, les débats sur le _xiangtu_ (littérature du terroir) et l'éveil des femmes.
+- [La littérature taïwanaise après la levée de la loi martiale](/fr/art/post-martial-law-taiwanese-literature) — L'explosion de la diversité après la fin de la loi martiale en 1987.
+- [La littérature taïwanaise contemporaine](/fr/art/contemporary-taiwanese-literature) — Internationalisation au XXIe siècle, Wu Ming-yi et littérature numérique.
+- [Histoire de la littérature taïwanaise](/fr/art/history-of-taiwanese-literature) — Le contexte global, de l'époque de l'occupation hollandaise et des dynasties Ming et Qing à l'ère japonaise jusqu'à l'époque contemporaine.
+- [Lin Liang](/fr/people/lin-liang-childrens-literature) — Pionnier de la littérature de jeunesse arrivé à Taïwan depuis Xiamen après la guerre ; son œuvre offre un contraste avec la période coloniale japonaise concernant les politiques linguistiques d'avant et d'après-guerre.
 
 ---
 
@@ -174,12 +176,12 @@ La littérature taïwanaise de cette période a fourni des accumulations substan
 
 [^1]: Le _Taïwan Minbao_ fut fondé en 1923, initialement publié à Tokyo puis transféré à Taïwan. Voir : Kawahara Isao, _L'Essor du mouvement de la nouvelle littérature taïwanaise_ (Taipei : Qianwei, 1997). https://www.books.com.tw/products/0010268540
 
-[^2]: Yang Kui, _Taïwan Xin Wenxue_, 1935-1937. Voir : Nakajima Toshirō (éd.), _Répertoire général et index des personnes des revues littéraires taïwanaises sous l'occupation japonaise_ (1995) et les collections associées du [catalogue.digitalarchives.tw](https://catalog.digitalarchives.tw/). https://www.books.com.tw/products/0010028221
+[^2]: [catalogue.digitalarchives.tw](https://catalog.digitalarchives.tw/) — Yang Kui, _Taïwan Xin Wenxue_, 1935-1937. Voir : Nakajima Toshirō (éd.), _Répertoire général et index des personnes des revues littéraires taïwanaises sous l'occupation japonaise_ (1995) et les collections associées du. https://www.books.com.tw/products/0010028221
 
 [^3]: Pour les biographies de Lai He, voir : Ye Shitao, _Précis d'histoire de la littérature taïwanaise_ (Kaohsiung : Wenxie Zazhishe, 1987). https://books.google.com/books/about/%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1.html?id=8fURAAAAYAAJ
 
 [^4]: Sur les études de Lü Heruo, voir : Chen Fangming, _Taïwan coloniale : histoire des mouvements politiques de gauche_ (Taipei : Maitian, 1998). https://www.books.com.tw/products/0010751439
 
-[^5]: La revue _Taïwan Wenxue_ (1941-1943), dirigée par Zhang Wenhuan, était publiée en japonais. Voir : Nakajima Toshirō (éd.), _Répertoire général et index des personnes des revues littéraires taïwanaises sous l'occupation japonaise_ (1995) et les collections associées du [catalogue.digitalarchives.tw](https://catalog.digitalarchives.tw/). https://www.books.com.tw/products/0010028221
+[^5]: [catalogue.digitalarchives.tw](https://catalog.digitalarchives.tw/) — La revue _Taïwan Wenxue_ (1941-1943), dirigée par Zhang Wenhuan, était publiée en japonais. Voir : Nakajima Toshirō (éd.), _Répertoire général et index des personnes des revues littéraires taïwanaises sous l'occupation japonaise_ (1995) et les collections associées du. https://www.books.com.tw/products/0010028221
 
 [^6]: Ye Shitao, _Précis d'histoire de la littérature taïwanaise_ (Kaohsiung : Wenxie Zazhishe, 1987), pp. 1-50. https://books.google.com/books/about/%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8%E5%8F%B2%E7%B6%B1.html?id=8fURAAAAYAAJ
