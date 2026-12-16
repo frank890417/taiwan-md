@@ -1,209 +1,216 @@
 ---
-title: 'Le système de la CEC : une conception contre-intuitive de double contrôle exécutif-législatif'
-description: "La Commission électorale centrale est nommée par le Premier ministre et approuvée par le Yuan législatif. Lorsque la majorité parlementaire appartient à l'opposition, la confirmation des nominations peut s'avérer difficile. Ce mécanisme, qui impose un contrôle mutuel entre les deux branches politiques, constitue la dernière assurance structurelle de l'intégrité électorale à Taïwan — non pas un dysfonctionnement, mais une caractéristique délibérée."
+title: 'Le système de la CEC : une conception contre-intuitive de double contrôle exécutif et législatif'
+description: "L'organisme indépendant chargé des élections à Taïwan, fondé en 1980 et structuré par la loi de 2009. Composé de 9 à 11 membres nommés par le président de l'Exécutif avec l'accord du Législatif, sans reconduction possible."
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
+tags:
+  [
+    'CEC',
+    'Commission électorale centrale',
+    'système électoral',
+    'organisme indépendant',
+    'élections 2026',
+  ]
 subcategory: '選舉制度'
-tags: ['中選會', '中央選舉委員會', '選舉制度', '獨立機關', '2026選舉']
-readingTime: 12
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/中選會制度.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: '2026-05-28T05:08:35+08:00'
+translatedAt: '2026-12-17T00:05:32+08:00'
 ---
 
-Trois mois après la vacance de sièges à la Commission électorale centrale (CEC), les élections taïwanaises ont failli ne pas pouvoir se tenir.
+Si les postes de commissaires de la CEC restaient vacants pendant trois mois, les élections à Taïwan pourraient ne pas pouvoir avoir lieu.
 
-Après l'élection présidentielle de 2024, Taïwan est entrée dans une configuration de « gouvernement minoritaire » (朝小野大) : le Yuan législatif a tardé à confirmer les nouveaux membres de la CEC. Le Premier ministre nomme conformément à la loi, le Yuan législatif exerce son droit de confirmation conformément à la loi — nomination → rejet → nouvelle nomination, un bras de fer politique qui a duré plusieurs mois. Des voix se sont élevées : si l'organisme chargé d'organiser les élections ne parvient même pas à être constitué, comment tenir les 九合一選舉是什麼 (zh) de 2026 ?
+Après les élections générales de 2024, Taïwan est entrée dans une configuration de « gouvernement minoritaire » (le parti au pouvoir ne contrôlant pas le Législatif), et le Législatif a tardé à finaliser la procédure d'approbation des nouveaux commissaires de la Commission électorale centrale (CEC). Le Premier ministre a nommé les candidats conformément à la loi, tandis que le Législatif a exercé son droit de veto ; ce bras de fer politique entre nomination, rejet et nouvelle nomination a duré plusieurs mois. L'opinion publique a commencé à s'inquiéter : si l'institution même chargée d'organiser les élections ne peut être constituée, qu'adviendra-t-il des élections locales (九合一選舉, _jiǔhéyī xuǎnjǔ_) de 2026 ?
 
-Paradoxalement, cette impasse n'est pas un dysfonctionnement du système — c'est le système qui fonctionne exactement comme il a été conçu.
+Paradoxalement, cette impasse n'est pas un dysfonctionnement du système, mais plutôt le signe que le système fonctionne exactement comme il a été conçu.
 
-Les membres de la CEC sont nommés par le Premier ministre et confirmés par le Yuan législatif. Ce mécanisme, depuis les premières ébauches de la CEC en 1980 jusqu'à l'adoption de la _Loi organique de la Commission électorale centrale_ en 2009[^1], a été régulièrement critiqué par les universitaires pour sa « propension aux blocages » et son « risque de retarder les élections » — mais il n'a jamais été remplacé par une version plus « efficace ».
+Le mode de désignation des commissaires de la CEC — nomination par le président de l'Exécutif et approbation par le Législatif — est une structure qui, depuis la création embryonnaire de la CEC en 1980 jusqu'à la promulgation de la _Loi sur l'organisation de la Commission électorale centrale_ en 2009[^1], a été critiquée par les universitaires pour sa propension à « bloquer » ou à « retarder les élections ». Pourtant, elle n'a jamais été modifiée pour une version plus « efficace ».
 
-Parce qu'il constitue la dernière assurance structurelle de la qualité démocratique. L'intégrité électorale tout entière repose sur ce principe contre-intuitive de double contrôle exécutif-législatif, conçu pour empêcher un seul parti de contrôler seul l'organisme électoral — mieux vaut un blocage que la mainmise d'une seule branche politique sur l'organisation des élections.
+Car elle constitue l'ultime assurance structurelle de la qualité démocratique. L'intégrité de l'ensemble du processus électoral repose sur cette conception contre-intuitive d'un « double contrôle exécutif et législatif pour empêcher qu'un seul parti ne contrôle tout » — il vaut mieux un blocage qu'une prise de contrôle totale de l'organe électoral par une seule branche politique.
 
 ## Fondements juridiques et cadre institutionnel de la CEC
 
-La Commission électorale centrale est un **organe indépendant** placé sous l'autorité du Yuan exécutif[^2]. Un organe indépendant signifie qu'il relève de la structure organisationnelle du Yuan exécutif, mais que l'exercice de ses fonctions n'est pas soumis à la direction ni à la supervision du Premier ministre — à l'instar de la Commission nationale des communications (NCC), du Conseil de la concurrence (公平會) et de la Commission d'enquête sur la sécurité des transports (運安會).
+La Commission électorale centrale est un **organisme indépendant**[^2] relevant de l'Exécutif. Par « organisme indépendant », on entend que, bien qu'elle soit intégrée au système organisationnel de l'Exécutif, elle n'est pas soumise aux ordres ou à la supervision directe du Premier ministre — tout comme la Commission des communications (NCC), le Conseil de la concurrence ou la Commission d'enquête sur la sécurité des transports.
 
-La _Loi organique de la Commission électorale centrale_ a été adoptée en 2009[^3], consolidant dans un texte de loi unique les réglementations jusqu'alors dispersées dans divers décrets administratifs. La loi dispose que :
+La _Loi sur l'organisation de la Commission électorale centrale_ a été promulguée en 2009[^3], consolidant les réglementations auparavant dispersées dans divers décrets administratifs en une loi formelle. La loi stipule :
 
-- **Nombre de membres** : 9 à 11, dont un président et un vice-président
-- **Mandat** : 4 ans, **non renouvelable à l'expiration**
-- **Mode de désignation** : nomination par le Premier ministre, puis nomination formelle après confirmation par le Yuan législatif
-- **Clause de proportion partisane** : les membres affiliés à un même parti politique ne doivent **pas dépasser un tiers du total des membres**
+- **Nombre de commissaires** : de 9 à 11 membres, comprenant un président et un vice-président.
+- **Mandat** : 4 ans, **sans possibilité de reconduction**.
+- **Mode de désignation** : nomination par le Premier ministre, suivie d'une approbation par le Législatif avant la nomination officielle.
+- **Clause de proportionnalité partisane** : les commissaires appartenant au même parti politique **ne peuvent excéder un tiers du nombre total de membres**.
 
-La clause de non-renewabilité mérite une attention particulière. La plupart des organes indépendants autorisent un renouvellement unique (comme les membres de la NCC), mais la CEC impose un départ obligatoire à l'expiration du motif. La raison est d'éviter qu'un membre, en fin de mandat, ne cherche à complaire au parti au pouvoir pour obtenir sa reconduction — quitte à accepter le « coût de la perte d'expérience institutionnelle », afin d'éliminer cette variable d'« incitation structurelle ».
+La clause « sans possibilité de reconduction » est particulièrement notable. Alors que la plupart des organismes indépendants permettent une reconduction (comme pour les membres de la NCC), les commissaires de la CEC doivent quitter leurs fonctions à la fin de leur mandat. L'objectif est d'éviter qu'un commissaire, dans l'espoir d'être reconduit, ne cherche à plaire au parti au pouvoir en fin de mandat — on préfère accepter le coût de la « perte d'expérience institutionnelle » pour éliminer la variable des « incitations structurelles ».
 
-## Procédure de désignation des membres : le contrôle mutuel entre deux branches politiques
+## Procédure de désignation : un équilibre entre deux pouvoirs
 
-La procédure de désignation semble simple :
+La procédure semble simple :
 
-1. Le Premier ministre propose 9 à 11 candidats
-2. Le Yuan législatif exerce son droit de confirmation (majorité requise)
-3. Les candidats confirmés sont nommés par le Président de la République
-4. Le mandat de 4 ans prend effet
+1. Le Premier ministre propose 9 à 11 candidats.
+2. Le Législatif exerce son droit d'approbation (nécessite une majorité absolue).
+3. Les candidats approuvés sont nommés par le Président de la République.
+4. Le mandat de 4 ans commence.
 
-En pratique, la tension politique de cette procédure est bien plus dense que ne le suggèrent les textes.
+En pratique, la tension politique est bien plus intense que ce que suggèrent les textes.
 
-**En configuration de « gouvernement majoritaire »** (le parti au pouvoir contrôle à la fois le Yuan exécutif et le Yuan législatif) : les nominations passent facilement, mais le parti au pouvoir fait l'objet d'un examen extérieur — « les candidats proposés sont-ils trop proches du parti ? » La clause du « tiers maximum pour un même parti » devient alors une contrainte clé. Historiquement, sous l'administration Ma Ying-jeou en 2008 comme sous celle de Tsai Ing-wen en 2016, des listes de nomination ont été contestées pour leur « représentativité insuffisante au-delà des lignes partisanes »[^4].
+**En période de domination majoritaire du parti au pouvoir** (le parti contrôle à la fois l'Exécutif et le Législatif) : les nominations sont facilement approuvées, mais le gouvernement est scruté pour savoir s'il ne nomme pas « trop de membres du même parti ». C'est alors que la règle du « maximum 1/3 » devient une contrainte cruciale. Historiquement, sous le gouvernement de Ma Ying-jeou en 2008 ou celui de Tsai Ing-wen en 2016, les listes de nomination ont fait l'objet de controverses concernant un manque de représentativité multipartite[^4].
 
-**En configuration de « gouvernement minoritaire »** (le Yuan exécutif et le Yuan législatif sont dominés par des partis différents) : le blocage des nominations devient la norme. Le Premier ministre propose des candidats que le Yuan législatif rejette ; le Yuan législatif souhaite des candidats que le Premier ministre ne propose pas. Nominations, rejets et contre-propositions peuvent s'étaler sur plusieurs mois. La situation post-électorale de 2024, où le Yuan législatif a tardé à confirmer les nouveaux membres, en est un exemple typique.
+**En période de gouvernement minoritaire** (l'Exécutif et le Législatif sont dominés par des partis différents) : l'impasse devient la norme. Le Premier ministre propose des noms que le Législatif rejette, et le Législatif souhaite des profils que l'Exécutif ne propose pas. Le cycle nomination / rejet / nouvelle nomination peut durer des mois. La situation actuelle après les élections de 2024 est un cas d'école.
 
-Il est facile de décrire le blocage de la CEC en période de gouvernement minoritaire comme « tel parti fait obstruction, tel autre impose ses candidats » — mais du point de vue de la conception institutionnelle, ce blocage fait partie intégrante du design. Si le Premier ministre pouvait nommer seul les membres de la CEC et que le Yuan législatif n'avait qu'à entériner, la CEC deviendrait un instrument du parti au pouvoir ; inversement, si la majorité parlementaire pouvait décider seule, elle deviendrait l'instrument de la majorité législative. C'est l'obligation pour les deux branches de trouver un compromis sur la liste qui constitue le cœur de ce mécanisme.
+Il est facile pour les observateurs de décrire cette impasse comme « un sabotage par tel parti » ou « une imposition par tel autre » — mais du point de vue de la conception institutionnelle, l'impasse fait partie intégrante du système. Si le Premier ministre pouvait décider seul des membres de la CEC et que le Législatif n'avait qu'à apposer son sceau, la CEC deviendrait un outil de l'Exécutif ; inversement, si la majorité parlementaire décidait seule, elle deviendrait un outil du Législatif. Forcer les deux branches politiques à négocier une liste commune est le cœur même de ce dispositif.
 
-Le coût est « le risque de blocage » — et Taïwan a choisi de l'assumer.
+Le prix à payer est le risque de blocage — et Taïwan a choisi d'assumer ce coût.
 
 ## De 1980 à 2009 : trente ans d'évolution institutionnelle
 
-La CEC n'est pas apparue ex nihilo en 1980. Ses origines remontent à la structure des « commissions électorales » de la période de la loi martiale.
+La CEC n'est pas apparue ex nihilo en 1980 ; ses racines remontent aux structures des « commissions électorales » de l'ère de la loi martiale.
 
-**Avant 1980** : les élections locales (maires, conseillers municipaux) étaient organisées par les gouvernements locaux ; les élections de niveau central (députés supplémentaires, membres de l'Assemblée nationale) relevaient du ministère de l'Intérieur. Le système électoral était profondément imbriqué dans le système parti-État — ceux qui organisaient les élections appartenaient au même appareil que le parti au pouvoir. La question de la « neutralité » ne se posait pas, car la « neutralité » était définie par la communauté parti-État.
+**Avant 1980** : Les élections locales (maires, conseillers) étaient gérées par les gouvernements locaux, tandis que les élections nationales (législatives complémentaires, Assemblée nationale) étaient supervisées par le Ministère de l'Intérieur. Le système électoral était profondément imbriqué dans le régime du parti-État — ceux qui organisaient les élections faisaient partie du système du parti au pouvoir ; la notion de « neutralité » n'existait pas telle qu'on l'entend aujourd'hui.
 
-**1980** : la Commission électorale centrale est officiellement créée, mais reste rattachée au ministère de l'Intérieur et ses membres sont pour la plupart nommés par l'appareil du parti au pouvoir. Cette version de la CEC ressemble davantage à un « organe de coordination administrative électorale » qu'à un « organe électoral indépendant » au sens contemporain.
+**1980** : Création officielle de la Commission électorale centrale, mais elle restait sous la tutelle du Ministère de l'Intérieur et ses membres étaient majoritairement nommés par le système du parti au pouvoir. Cette version de la CEC ressemblait davantage à un « organe de coordination administrative » qu'à l'« institution électorale indépendante » actuelle.
 
-**Années 1990** : la levée de la loi martiale (1987), les révisions constitutionnelles (1991-2000) et l'élection présidentielle au suffrage universel direct (1996) — cette série de processus de [démocratisation](/fr/history/taiwan-democratization-history/) a contraint la structure de la CEC à s'adapter progressivement[^5]. À partir des années 1990, la procédure de désignation des membres a commencé à intégrer des exigences « transpartisanes », mais sans base juridique claire.
+**Années 1990** : La série de processus de démocratisation (levée de la loi martiale en 1987, révisions constitutionnelles entre 1991 et 2000, élection directe du Président en 1996) a forcé une restructuration progressive de la CEC[^5]. Dès les années 1990, des exigences de « multipartisme » ont commencé à être introduites dans la désignation des membres, bien que sans base juridique claire.
 
-**2009** : adoption de la _Loi organique de la Commission électorale centrale_[^6]. La CEC passe du statut d'« organe de coordination au niveau réglementaire » à celui d'« organe indépendant consacré par la loi », dont les membres doivent être confirmés par le Yuan législatif, avec la clause du « tiers maximum pour un même parti » et l'interdiction de renouvellement. C'est la CEC telle que nous la connaissons aujourd'hui.
+**2009** : Promulgation de la _Loi sur l'organisation de la Commission électorale centrale_[^6]. La CEC est passée du statut d'organe de coordination par décret à celui d'organisme indépendant défini par la loi, avec approbation législative, clause de limitation partisane et interdiction de reconduction. C'est la CEC que nous connaissons aujourd'hui.
 
-Cette évolution, du partage du pouvoir parti-État au double contrôle, a pris près de trente ans.
+Cette évolution, passant d'une gestion partagée avec le parti-État à un système de double contrôle, a pris près de trente ans.
 
-## Ce que fait la la CEC : 99 % technique, 1 % politique
+## Le rôle de la CEC : 99 % technique, 1 % politique
 
-Le travail concret de la CEC est à une écrasante majorité **technique** et **juridique**, avec une part infime de jugement politique. Si vous n'avez jamais entendu parler de l'activité de la CEC en dehors de la soirée du dépouillement, c'est précisément parce que son travail ne devrait pas faire régulièrement la une de l'actualité.
+Le travail réel de la CEC est majoritairement **technique** et **juridique** ; les jugements politiques n'y sont que très rares. Si vous n'entendez jamais parler de l'activité de la CEC en dehors des soirs de dépouillement, c'est parce que son travail ne devrait pas faire la une des journaux.
 
-Ses principales attributions incluent[^7] :
+Ses principales prérogatives incluent[^7] :
 
-- **Publication du calendrier électoral** : conformément à la _Loi sur l'élection et la révocation des titulaires de fonctions publiques_, la CEC publie l'avis d'élection un nombre défini de jours avant le scrutin
-- **Vérification de l'éligibilité des candidats** : examen légal de la conformité des candidats inscrits (âge, domicile, niveau d'éducation, absence de privation de droits civiques, etc.)
-- **Élaboration des 選舉公報是什麼 (zh)** : compilation des profils et programmes des candidats, impression et distribution à chaque foyer
-- **Configuration des bureaux de vote** : coordination avec les bureaux des affaires civiles des gouvernements locaux pour les lieux de vote et la répartition des bulletins
-- **Dépouillement et proclamation des résultats** : compilation des résultats nationaux le soir du scrutin, proclamation des élus
-- **Examen des propositions de référendum** : conformément aux révisions de la _Loi sur le référendum_ (2017, 2019, 2022), examen des seuils de signatures et des dates de référendum
-- **Examen des procédures de révocation** : contrôle procédural des propositions, signatures et dates de vote pour les motions de révocation
+- **Annonce des dates électorales** : conformément à la _Loi sur l'élection et le rappel des fonctionnaires_, la CEC publie les avis d'élection un certain nombre de jours avant le scrutin.
+- **Vérification de l'éligibilité des candidats** : examen juridique pour vérifier si les candidats remplissent les conditions (âge, domicile, niveau d'études, absence de privation de droits civiques, etc.).
+- **Production du bulletin d'information électoral** (_xuǎnjǔ gōngbào_) : compilation des données et programmes des candidats, impression et envoi à chaque foyer.
+- **Configuration des bureaux de vote** : coordination avec les bureaux de l'administration civile des comtés et municipalités pour le choix des lieux et la répartition du matériel.
+- **Dépouillement et annonce des résultats** : compilation des voix au niveau national et proclamation des élus.
+- **Examen des propositions de référendum** : suite aux réformes de la _Loi sur le référendum_ (2017, 2019, 2022), elle est responsable de l'examen des seuils de collecte de signatures et des dates de scrutin.
+- **Examen des procédures de rappel** : vérification des procédures pour les propositions de rappel, la collecte de signatures et le jour du vote.
 
-Chacune de ces tâches repose sur une épaisseur considérable de réglementations et de spécifications techniques, mais aucune n'implique de jugement de valeur sur « qui serait le meilleur élu ». Prenons un exemple concret : la taille des caractères, l'interligne, les dimensions des photos des candidats et le nombre maximal de caractères pour les programmes dans un 選舉公報是什麼 (zh) sont tous strictement réglementés — le rôle de la CEC est de veiller à ce que chaque candidat bénéficie exactement du même espace, et non de juger quel programme est « meilleur ». De même, la distance d'implantation des bureaux de vote, le plafond de bulletins par bureau (généralement 3 000), le processus de dépouillement (répartiteurs, greffiers, assesseurs) sont tous régis par des procédures opérationnelles standardisées — le travail de la CEC est de garantir que ces procédures fonctionnent simultanément et correctement dans plus de 17 000 bureaux de vote, ce qui constitue en soi un défi de coordination considérable.
+Chacune de ces tâches repose sur une réglementation et des normes techniques denses, mais aucune ne porte de jugement de valeur sur « qui est le meilleur candidat ». Par exemple, la taille de la police, l'interligne, les dimensions des photos des candidats ou la limite de mots pour les programmes dans un bulletin d'information sont strictement réglementés — la CEC doit s'assurer que chaque candidat bénéficie de la même mise en page, sans juger quel programme est « meilleur ». De même, la distance entre les bureaux de vote, le plafond de votants par bureau (généralement 3 000 personnes) et le processus de dépouillement (affectation du personnel : scrutateurs, secrétaires, observateurs) suivent des procédures opérationnelles standard (SOP). Le défi de la CEC est de faire fonctionner ces SOP correctement dans plus de 17 000 bureaux simultanément.
 
-## La répartition des tâches entre la CEC et les autres organismes
+## Répartition des tâches avec les autres institutions
 
 La CEC n'organise pas les élections seule. Le système électoral est un réseau de coordination interministériel[^8] :
 
-- **Bureau des affaires civiles du ministère de l'Intérieur** : listes électorales (qui peut voter et où)
-- **Agence nationale de police du ministère de l'Intérieur** : sécurité des bureaux de vote (déploiement policier le jour du scrutin, prévention des incidents électoraux)
-- **Bureau d'enquêtes du ministère de la Justice** : fraude électorale (détection de la corruption électorale, collecte de preuves pour les poursuites)
-- **Yuan de contrôle** : transparence des contributions politiques (déclaration et vérification selon la _Loi sur les contributions politiques_)
-- **Bureaux des affaires civiles des gouvernements locaux** : gestion opérationnelle des bureaux de vote (directeurs, administrateurs et assesseurs de chaque bureau)
+- **Département de l'Administration de l'État civil (Ministère de l'Intérieur)** : listes électorales (qui peut voter et où).
+- **Département de la Police (Ministère de l'Intérieur)** : sécurité des bureaux de vote (déploiement policier, gestion des troubles).
+- **Bureau d'enquête du Ministère de la Justice** : fraude électorale (corruption, preuves pour litiges électoraux).
+- **Conseil d'État (Control Yuan)** : financement politique (déclaration et vérification selon la _Loi sur le financement politique_).
+- **Bureaux de l'administration civile des comtés et municipalités** : exécution opérationnelle (directeurs, gestionnaires et observateurs de chaque bureau de vote).
 
-Dans ce réseau, la CEC joue le rôle de « législateur et arbitre » : elle établit les règles, vérifie les qualifications et proclame les résultats, mais n'exécute pas directement les opérations électorales. Le personnel travaillant effectivement dans les bureaux de vote est constitué de fonctionnaires détachés par les bureaux des affaires civiles des gouvernements locaux.
+Dans ce réseau, la CEC joue le rôle de « législateur et arbitre » : elle fixe les règles, vérifie l'éligibilité et annonce les résultats, mais n'exécute pas directement les opérations sur le terrain. Ceux qui travaillent réellement dans les bureaux de vote sont des fonctionnaires détachés par les administrations civiles locales.
 
-## Controverses structurelles : un cycle qui se répète tous les quatre ans
+## Controverses structurelles : un cycle de quatre ans
 
-La conception institutionnelle de la CEC fait l'objet de controverses structurelles récurrentes depuis sa création :
+Le design institutionnel de la CEC soulève plusieurs controverses structurelles récurrentes depuis sa création :
 
-**1. La clause de proportion partisane (même parti ≤ 1/3) est-elle efficace ?**
+**1. La clause de proportionnalité partisane (≤ 1/3) est-elle efficace ?**
 
-Bien que les membres affiliés à un même parti ne puissent dépasser un tiers, l'orientation politique des membres « sans affiliation partisane » reste difficile à quantifier. Les critiques estiment que cette clause n'est qu'un équilibre de façade — le Premier ministre peut nommer des candidats « formellement sans affiliation mais dont la position politique est claire ». Les partisans rétorquent qu'au moins la loi trace une ligne, ce qui vaut mieux que l'absence de toute limite.
+Bien que les commissaires ne puissent pas être majoritairement issus du même parti, l'orientation politique des membres « sans étiquette » est difficile à quantifier. Les critiques soutiennent que cette clause n'est qu'un équilibre de façade — le Premier ministre pourrait nommer des personnes qui sont formellement indépendantes mais politiquement alignées. Les partisans rétorquent qu'au moins, une ligne juridique est tracée, ce qui est préférable à l'absence de règles.
 
-**2. Le blocage des nominations en période de gouvernement minoritaire**
+**2. L'impasse des nominations en période de gouvernement minoritaire**
 
-Sous Ma Ying-jeou en 2008, la configuration penchait vers la domination du camp bleu ; sous Tsai Ing-wen en 2016, vers la domination du camp vert ; après 2024, le blocage des nominations en période de gouvernement minoritaire — ce schéma n'est pas le fruit du hasard d'un mandat particulier, mais la preuve que le système lui-même est sensible à la structure politique.
+Le schéma observé sous le gouvernement Ma Ying-jeou (dominance bleue), sous le gouvernement Tsai Ing-wen (dominance verte) et maintenant après 2024 n'est pas un accident isolé, mais la preuve que le système est sensible à la structure politique.
 
-Lorsque le blocage survient et que les sièges vacants dépassent un certain seuil, la CEC peut continuer à fonctionner avec les membres restants (la loi organique prévoit un seuil minimal de membres), mais la légitimité des décisions sera remise en question. Dans un scénario extrême, si le blocage persistait jusqu'à la date limite de publication de l'avis d'élection, le calendrier électoral pourrait théoriquement être affecté. Historiquement, Taïwan n'a jamais atteint ce point extrême, mais ce risque extrême (tail risk) demeure.
+Lorsque l'impasse survient et que le nombre de commissaires vacants dépasse un certain seuil, la CEC peut continuer à fonctionner avec les membres restants (la loi prévoit des dispositions de secours), mais la légitimité de ses décisions peut être contestée. Dans un scénario extrême, si l'impasse persiste jusqu'à la date d'annonce officielle des élections, cela pourrait théoriquement affecter le calendrier électoral. Taïwan n'est jamais allé jusque-là, mais ce risque résiduel existe.
 
-**3. Où se situe la limite de la « proactivité » de la CEC ?**
+**3. Où se situe la limite de « proactivité » de la CEC ?**
 
-Lorsque des controverses électorales surviennent (désinformation, deepfake IA, ingérence étrangère), la CEC doit-elle « intervenir de manière proactive » ou « transmettre passivement aux organismes compétents » ? La pratique actuelle penche vers la seconde option — la CEC transmet les problèmes détectés aux autorités judiciaires, à la NCC ou au ministère de la Justice, sans elle-même exercer de vérification des faits ni de retrait de contenu. Cette approche conservatrice réduit le risque de politisation de la CEC, mais implique une vitesse de réponse plus lente et un transfert de la responsabilité du jugement vers d'autres organismes[^9].
+En cas de litige électoral (fausses informations, _deepfakes_ par IA, ingérence étrangère), la CEC doit-elle « intervenir activement » ou « transmettre le dossier aux autorités compétentes » ? La pratique actuelle penche vers la seconde option — la CEC identifie le problème et le transmet à la police, à la NCC ou au ministère de la Justice. Cette approche conservatrice réduit le risque de politisation de la CEC, mais signifie qu'elle peut réagir plus lentement que l'opinion publique ne l'attend face aux nouvelles formes d'ingérence[^9].
 
-**4. L'interdiction de renouvellement : le coût de l'expérience institutionnelle**
+**4. L'interdiction de reconduction : le coût de l'expérience institutionnelle**
 
-L'interdiction de renouvellement garantit que les incitations structurelles sont coupées, mais au prix d'une perte d'expérience institutionnelle. Un membre de la CEC met quatre ans à maîtriser le calcul des seuils de signatures pour les référendums, le traitement des litiges entre candidats de différents partis et les subtilités du processus de dépouillement — puis doit quitter ses fonctions. Le nouveau membre suivant doit tout réapprendre. Ce compromis fait l'objet d'un débat permanent dans le monde académique : un système de « renouvellement unique, soumis à une confirmation transpartisante majoritaire » ne serait-il pas préférable ? Aucun consensus ne s'est encore dégagé.
+L'absence de reconduction garantit la rupture des incitations structurelles, mais au prix d'une perte de mémoire institutionnelle. Un commissaire met quatre ans à maîtriser tous les détails techniques (calcul des seuils de référendum, gestion des litiges multipartites, processus de dépouillement) ; dès que son mandat finit, il doit partir, et la nouvelle équipe doit tout réapprendre. Ce compromis fait débat : serait-il préférable d'autoriser une seule reconduction sous réserve d'un accord majoritaire multipartite ? Aucun consensus n'est encore établi.
 
-## Comparaison internationale : la position de la CEC taïwanaise en Asie
+## Comparaison internationale : la place de la CEC de Taïwan en Asie
 
-Placée dans une perspective internationale, la conception de la CEC taïwanaise apparaît comme relativement sophistiquée en Asie.
+Placée dans un contexte international, la conception de la CEC de Taïwan apparaît comme relativement sophistiquée pour l'Asie.
 
-**La FEC américaine (Federal Election Commission)** : 6 membres, légalement répartis à parts égales entre les deux grands partis (3 chacun), nommés par le Président et confirmés par le Sénat. Le problème est que la répartition « 3 contre 3 » rend les décisions majeures nécessitant 4 votes → la commission tombe régulièrement dans des impasses 3-3, ce qui lui vaut la réputation d'être « conçue pour être paralysée »[^10]. Au cours de la dernière décennie, la FEC a été à plusieurs reprises incapable de statuer sur des affaires majeures de financement électoral en raison de sièges vacants et de blocages non résolus — conséquence extrême d'une conception de « symétrie équilibrée » poussée à son paroxysme. La CEC taïwanaise a choisi la voie asymmatique de « nomination exécutive + confirmation législative » précisément pour éviter ce type de blocage symétrique.
+**États-Unis (FEC - Federal Election Commission)** : 6 commissaires, répartis équitablement entre les deux grands partis (3 chacun), nommés par le Président et approuvés par le Sénat. Le problème est que ce design « 3 contre 3 » mène souvent à des blocages lors de votes cruciaux, nécessitant 4 voix pour une décision majeure. La FEC a été critiquée à plusieurs reprises pour son incapacité à trancher des dossiers de financement électoral importants en raison d'impasses, illustrant les limites extrêmes d'un système de « contre-poids symétrique ». Taïwan a choisi une voie asymétrique (« nomination exécutive + approbation législative ») précisément pour éviter ce type de paralysie.
 
-**Le Japon** : **il n'existe pas de commission électorale centrale**. Les élections nationales sont coordonnées par la « Division des élections » (選挙部) du ministère des Affaires intérieures et des Communications (総務省), tandis que les opérations électorales concrètes relèvent des commissions électorales préfectorales (都道府県選挙管理委員会)[^11]. Les membres de ces commissions sont élus par les assemblées préfectorales, ce qui rend le système japonais encore plus décentralisé que celui de Taïwan. L'avantage est la décentralisation, qui réduit le risque de politisation d'un organe unique ; l'inconvénient est la difficulté de coordination inter-préfectures et la faible uniformité des normes électorales nationales, obligeant le 総務省 à un travail de coordination transversale considérable à chaque élection nationale.
+**Japon** : **Il n'existe pas de commission électorale centrale unique**. Les élections nationales sont coordonnées par le département des élections du ministère des Affaires intérieures, mais l'exécution est décentralisée au niveau des commissions électorales préfectorales[^11]. L'avantage est la décentralisation qui limite le risque de politisation d'un organe central ; l'inconvénient est la difficulté de coordination inter-préfectorale et une moindre uniformité des normes nationales.
 
-**La Corée du Sud** : la Commission électorale centrale (중앙선거관리위원회) compte 9 membres, **3 nommés par le Président, 3 par le président de la Cour suprême et 3 par le Parlement**[^12]. Cette répartition « un tiers pour chacun des trois pouvoirs » est plus sophistiquée en termes de séparation des pouvoirs — les sources exécutive, législative et judiciaire garantissent qu'aucune branche politique ne peut dominer seule. Mais en pratique, les nominations issues du système judiciaire sont également contestées quant à leur « véritable neutralité politique », le président de la Cour suprême étant lui-même nommé par le Président et confirmé par le Parlement, et donc indirectement soumis à l'influence politique.
+**Corée du Sud** : La Commission électorale centrale comprend 9 membres, **nommés par répartition égale entre le Président, le Président de la Cour suprême et l'Assemblée nationale**[^12]. Ce design est encore plus précis dans son équilibre entre les trois pouvoirs (exécutif, législatif, judiciaire). Cependant, en pratique, la neutralité des nominations issues du système judiciaire est parfois questionnée car le président de la Cour est lui-même nommé par le Président de la République.
 
-**L'Inde** : la Commission électorale (Election Commission of India) jouit d'une indépendance extrême, avec un budget autonome et une autonomie du personnel telle que « même le Président ne peut intervenir dans le fonctionnement quotidien »[^13]. La Commission électorale indienne a progressivement élargi ses pouvoirs depuis les années 1990, allant jusqu'à ordonner la suspension de ministres en période électorale ou le redploiement de fonctionnaires — l'un des organes électoraux les plus puissants au monde. L'avantage est la résistance aux ingérences politiques ; l'inconvénient est qu'une indépendance excessive engendre un « excès de pouvoir de la commission elle-même et un déficit de responsabilité » — comment contrôler un organisme qui contrôle tout le monde ?
+**Inde** : La Commission électorale de l'Inde possède une indépendance extrême, avec un budget et un personnel si autonomes que « même le Président ne peut interférer dans ses opérations quotidiennes »[^13]. C'est l'une des institutions électorales les plus puissantes au monde. L'avantage est la protection contre l'ingérence politique ; l'inconvénient est qu'une indépendance trop grande peut mener à des débats sur un manque de responsabilité (_accountability_) de l'institution elle-même.
 
-La formule de la CEC taïwanaise — « nomination exécutive + confirmation législative + clause de proportion partisane + interdiction de renouvellement » — représente un chemin intermédiaire entre la propension au blocage de la FEC américaine et l'indépendance excessive de l'Inde. Elle n'est pas parfaite, mais dans le paysage des démocraties asiatiques, elle résulte d'un processus d'arbitrage répété — garantissant une indépendance relative tout en laissant le pouvoir de désignation finale aux deux branches politiques investies de la légitimité démocratique.
+Le modèle de Taïwan — « nomination exécutive + approbation législative + clause de proportionnalité + interdiction de reconduction » — se situe sur une voie médiane entre la paralysie potentielle de la FEC américaine et l'indépendance quasi absolue de l'Inde. Ce n'est pas un système parfait, mais c'est un design équilibré qui préserve l'indépendance tout en laissant le pouvoir de nomination final aux deux branches dotées de légitimité démocratique.
 
-## Élections 2026 : le calendrier de travail de la CEC
+## Élections 2026 : calendrier de travail de la CEC
 
-La date du scrutin des 2026 九合一選舉 (zh) est fixée au 28 novembre 2026. Le calendrier de travail de la CEC se déroule approximativement comme suit[^14] :
+Le jour du vote pour les élections locales de 2026 est le 28 novembre. Le calendrier prévisionnel de la CEC est approximativement le suivant[^14] :
 
-- **20/08/2026** : publication de l'avis d'élection
-- **29/08-04/09/2026** : période d'inscription des candidats (avec des variations selon les catégories de fonctions)
-- **Avant le 16/10/2026** : validation de la liste des candidats
-- **23/10/2026** : tirage au sort des numéros d'ordre des candidats
-- **Début novembre 2026** : impression et distribution des 選舉公報是什麼 (zh)
-- **28/11/2026** : jour du scrutin
-- **Nuit du 28/11/2026** : dépouillement et proclamation des élus
-- **À partir de décembre 2026** : réception des recours électoraux (la CEC ne juge pas, mais traite les procédures administratives)
+- **20/08/2026** : Publication de l'avis d'élection.
+- **29/08 au 04/09/2026** : Période d'enregistrement des candidats (avec des variations selon les fonctions).
+- **Avant le 16/10/2026** : Validation de la liste des candidats.
+- **23/10/2026** : Tirage au sort des numéros de candidats.
+- **Début novembre 2026** : Impression et envoi des bulletins d'information électoraux.
+- **28/11/2026** : Jour du vote.
+- **Nuit du 28/11/2026** : Dépouillement, statistiques et annonce des élus.
+- **À partir de décembre 2026** : Traitement des litiges électoraux (la CEC ne juge pas, mais gère la procédure administrative).
 
-Ce calendrier semble d'une régularité presque ennuyeuse — et c'est précisément là que réside la valeur de la CEC. Lorsque le calendrier électoral peut être établi des mois à l'avance, avec une précision au jour près ; lorsque chaque candidat sait à l'avance ce qui va se passer ; lorsque chaque électeur reçoit le même bulletin officiel et entre dans un bureau de vote aux mêmes normes — la légitimité de l'élection est soutenue par ce qui se cache derrière cette monotonie.
+Ce calendrier semble d'une régularité presque ennuyeuse — et c'est précisément là réside la valeur de la CEC. Quand le calendrier électoral peut être fixé avec précision des mois à l'avance, quand chaque candidat sait ce qui va suivre, et quand chaque électeur reçoit le même bulletin et entre dans un bureau de vote aux normes identiques, la légitimité de l'élection est soutenue par cette apparente monotonie.
 
-## La CEC à l'ère du deepfake IA et de la désinformation
+## L'ère des _deepfakes_ par IA et de la désinformation
 
-Lors de l'élection présidentielle de 2024, les vidéos deepfake de candidats générées par intelligence artificielle sont devenues pour la première fois un enjeu électoral[^15]. La stratégie de réponse de la CEC reste principalement axée sur le « renvoi aux organismes compétents » : les deepfake détectés sont signalés à la NCC et aux autorités judiciaires, les ingérences étrangères au Bureau d'enquêtes du ministère de la Justice — la CEC elle-même ne procède ni à la vérification des faits ni au retrait de contenu.
+Lors des élections de 2024, les vidéos _deepfake_ générées par IA sont devenues un sujet électoral majeur[^15]. La stratégie actuelle de la CEC reste celle du « transfert aux autorités compétentes » : elle signale les _deepfakes_ à la NCC ou à la police, et les ingérences étrangères au Bureau d'enquête du ministère de la Justice, sans effectuer elle-même le _fact-checking_ ou le retrait des contenus.
 
-Cette approche conservatrice repose sur une logique institutionnelle — si la CEC se mettait à juger « qu'est-ce qui constitue une fausse information », elle serait immédiatement exposée à l'attaque politique : « la CEC ne sert-elle pas un parti pour réprimer l'expression d'un autre ? » Mais le coût est une lenteur de réaction et un transfert de la responsabilité du jugement vers d'autres organismes.
+Cette approche conservatrice a sa logique institutionnelle : si la CEC commençait à définir ce qui est une « fausse information », elle serait immédiatement accusée par les partis politiques de censurer la parole d'un adversaire. Le coût est cependant une réactivité plus lente et un transfert de responsabilité vers d'autres unités.
 
-Trouver un nouvel équilibre entre « maintenir la neutralité » et « répondre en temps réel aux nouvelles formes d'ingérence électorale » constitue le plus grand défi institutionnel de la CEC pour les années à venir.
+Trouver un nouvel équilibre entre le maintien de la neutralité et la réponse immédiate aux nouvelles formes d'ingérence sera le défi majeur de la CEC dans les années à venir.
 
-## Conclusion : mieux vaut un blocage qu'une mainmise
+## Conclusion : mieux vaut l'impasse que le monopole
 
-S'il ne faut retenir qu'une chose : la conception institutionnelle de la CEC n'a jamais eu pour but d'« organiser les élections le plus efficacement possible », mais plutôt de « rendre aussi difficile que possible la mainmise d'une seule force politique sur l'organisation des élections ».
+Si vous ne devez retenir qu'une chose, c'est celle-ci : la conception du système de la CEC n'a jamais été pensée pour « organiser les élections le plus efficacement possible », mais pour « organiser les élections de manière à ce qu'aucun pouvoir politique ne puisse s'en emparer ».
 
-Nomination par le Premier ministre, confirmation par le Yuan législatif, pas plus d'un tiers du même parti, interdiction de renouvellement — ces quatre clauses se contrôlent mutuellement, obligeant toute force politique souhaitant manipuler la CEC à franchir simultanément les lignes de défense exécutive et législative. Ce mécanisme a été contesté sans depuis les premières ébauches de la CEC en 1980, mais n'a jamais été modifié.
+Nomination par l'Exécutif, approbation par le Législatif, limitation à 1/3 par parti et interdiction de reconduction — ces quatre clauses se neutralisent mutuellement, forçant toute force politique souhaitant manipuler la CEC à franchir deux lignes de défense : l'exécutif et le législatif. Ce design, bien que contesté depuis 1980, n'a jamais été modifié.
 
-Parce qu'il constitue la dernière assurance structurelle de la qualité démocratique. Dans le scénario post-2024 de gouvernement minoritaire et de blocage des nominations, le coût de cette assurance est clairement visible : oui, il y a des impasses ; oui, il y a des bras de fer politiques ; oui, l'efficacité n'est pas au rendez-vous. Mais comparé au risque de voir l'organisme chargé des élections contrôlé par un seul parti, ce coût en vaut la peine.
+Car il constitue l'ultime assurance structurelle de la qualité démocratique. Dans le contexte actuel de gouvernement minoritaire et d'impasse des nominations, le coût de cette assurance est clair : oui, il y aura des blocages ; oui, il y aura des tensions politiques ; oui, l'efficacité ne sera pas optimale. Mais comparé au risque qu'un seul parti contrôle l'institution chargée de mener les élections, ce prix est largement justifié.
 
-L'intégrité électorale n'est pas un vain mot — elle est soutenue par ces mécanismes contre-intuitifs, mutuellement contraignants, qui préfèrent le blocage à la mainmise.
-
----
-
-[Hub politique](/politics) · 2026 九合一選舉 (zh) · 政治獻金透明度 (zh) · 九合一選舉是什麼 (zh) · 選舉公報 (zh) · [Démocratisation](/fr/history/taiwan-democratization-history/)
+L'intégrité électorale n'est pas un vain mot ; elle est portée par ces conceptions institutionnelles contre-intuitives, qui préfèrent le blocage à la capture politique.
 
 ---
 
-[^1]: [中央選舉委員會組織法](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — Base de données nationale des réglementations, version de 2009
+[Hub Politique](/politics) · [Élections locales 2026](/fr/politics/2026-local-elections-taiwan/) · [Transparence du financement politique](/fr/politics/political-donation-transparency/) · [Qu'est-ce que les élections locales ?](/fr/politics/nine-in-one-elections-explained/) · [Bulletin d'information électoral](/fr/politics/election-bulletin-system/) · [Démocratisation](/fr/history/taiwan-democratization-history/)
 
-[^2]: [中央選舉委員會官網](https://web.cec.gov.tw/) — Page de présentation de l'organisme, précisant son statut d'organe indépendant
+---
 
-[^3]: [立法院公報 第 98 卷第 30 期](https://lis.ly.gov.tw/) — Compte rendu législatif de 2009 sur la Loi organique de la CEC
+[^1]: [Loi sur l'organisation de la Commission électorale centrale](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020055) — Base de données législative nationale, version de 2009.
 
-[^4]: [維基百科：中央選舉委員會](<https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%81%B8%E8%88%89%E5%A7%94%E5%93%A1%E6%9C%83_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)>) — Listes des membres et recueil des controverses par mandat
+[^2]: [Site officiel de la Commission électorale centrale](https://web.cec.gov.tw/) — Page de présentation de l'institution, précisant son statut d'organisme indépendant.
 
-[^5]: 王業立（2016）《比較選舉制度》— 五南圖書, sixième édition, chapitre sur l'évolution du système administratif électoral taïwanais
+[^3]: [Gazette du Législatif, Vol. 98 No. 30](https://lis.ly.gov.tw/) — Registre législatif de la loi de 2009 sur la CEC.
 
-[^6]: [立法院議事暨公報資訊網](https://ppg.ly.gov.tw/) — Compte rendu de l'adoption en troisième lecture de la Loi organique de la CEC
+[^4]: [Wikipedia : Commission électorale centrale](<https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E9%81%B8%E8%88%89%E5%A7%94%E5%93%A1%E6%9C%83_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)>) — Liste des anciens commissaires et synthèse des controverses.
 
-[^7]: [中央選舉委員會 — 主要職掌](https://web.cec.gov.tw/central/cms/aboutus) — Page des attributions officielles du site web
+[^5]: Wang Ye-li (2016), _Systèmes électoraux comparés_ — Wunan Books, 6e édition, chapitre sur l'évolution du système administratif électoral à Taïwan.
 
-[^8]: [內政部選務作業流程](https://www.moi.gov.tw/) — Description de la répartition interministérielle des opérations électorales
+[^6]: [Site d'information des débats et gazettes du Législatif](https://ppg.ly.gov.tw/) — Registre de l'adoption de la loi sur la CEC.
 
-[^9]: 蘇彥圖（2023）「民主防衛與選舉誠信」— Recherche sur les systèmes électoraux, Institut de droit de l'Academia Sinica
+[^7]: [Commission électorale centrale — Principales fonctions](https://web.cec.gov.tw/central/cms/aboutus) — Page des attributions sur le site officiel.
 
-[^10]: [Federal Election Commission](https://www.fec.gov/about/) — Page de présentation de la composition et du fonctionnement de la FEC
+[^8]: [Processus opérationnel électoral du Ministère de l'Intérieur](https://www.moi.gov.tw/) — Explication de la répartition interministérielle des tâches électorales.
 
-[^11]: [総務省 選挙部](https://www.soumu.go.jp/senkyo/) — Division des élections du ministère japonais des Affaires intérieures et des Communications
+[^9]: Su Yen-tu (2023), « Défense de la démocratie et intégrité électorale » — Étude sur les systèmes électoraux, Institut de recherche juridique de l'Academia Sinica.
 
-[^12]: [중앙선거관리위원회](https://www.nec.go.kr/) — Site web de la Commission électorale centrale de Corée du Sud
+[^10]: [Federal Election Commission](https://www.fec.gov/about/) — Description de la composition et du fonctionnement de la FEC (site officiel).
 
-[^13]: [Election Commission of India](https://www.eci.gov.in/) — Site web de la Commission électorale de l'Inde et description de son indépendance
+[^11]: [Ministère des Affaires intérieures, Département des élections](https://www.soumu.go.jp/senkyo/) — Département électoral du ministère japonais.
 
-[^14]: [中選會 2026 年地方公職人員選舉專區](https://web.cec.gov.tw/) — Calendrier électoral (les dates définitives sont soumises à la publication officielle de la CEC)
+[^12]: [중앙선거관리위원회](https://www.nec.go.kr/) — Site officiel de la Commission électorale centrale de Corée du Sud.
 
-[^15]: 林佳龍、蘇彥圖等（2024）「AI 時代的選舉誠信」— Dossier spécial sur les systèmes électoraux, Fondation de recherche sur les politiques nationales
+[^13]: [Election Commission of India](https://www.eci.gov.in/) — Site officiel et description de l'indépendance de la commission indienne.
+
+[^14]: [Espace dédié aux élections locales 2026 de la CEC](https://web.cec.gov.tw/) — Calendrier électoral (les dates réelles sont soumises aux annonces officielles de la CEC).
+
+[^15]: Lin Chia-lung, Su Yen-tu et al. (2024), « L'intégrité électorale à l'ère de l'IA » — Thématique sur les systèmes électoraux, Fondation de recherche sur les politiques nationales.

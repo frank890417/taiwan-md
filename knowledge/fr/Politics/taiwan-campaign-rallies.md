@@ -1,6 +1,6 @@
 ---
-title: 'Culture de mobilisation électorale et esthétique des camions-scènes à Taïwan : observations sociologiques, du slogan « Dong-suan » au carnaval démocratique'
-description: "À chaque élection, les rues de Taïwan se transforment en un immense théâtre démocratique. Entre l'esthétique « Transformers » des camions-scènes et la saveur fumée de la « saucisse démocratique », cette culture unique est le miroir de la vitalité populaire et des mutations sociales du pays."
+title: "La culture de mobilisation électorale taïwanaise et l'esthétique des chars de scène : de « dòng suàn » au carnaval démocratique, une observation sociologique"
+description: "Le carnaval démocratique dans la rue, les chars de scène hydrauliques ont évolué depuis les processions de temples, les mariages et les funérailles ; Shen Zhao-liang en a documenté l'esthétique populaire dans « STAGE ». Dans les années 1980, les saucisses grillées au charbon qui suivaient les foules de manifestants sont devenues les « saucisses démocratiques » ; dans le centre et le sud, les stands de vermicelles sautés et de soupe de boulettes de viande qui régalent les villageois parfument l'air depuis plus de 30 ans. « Dòng suàn », par homophonie avec « élu » en minnan, est devenu un slogan collectif ; le principe du ministère de la Justice de 2001 selon lequel les articles promotionnels de moins de 30 NT$ ne constituent pas une ligne absolue contre l'achat de votes. Même si les mèmes Internet prolifèrent, l'effet théâtral des soirées physiques reste irremplaçable."
 date: 2026-08-20
 category: 'Politics'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Politique',
     'Culture',
     'Élections',
-    'Camion-scène',
-    'Street food démocratique',
+    'Chars de scène',
+    'Snacks démocratiques',
   ]
 subcategory: '民主與政治'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-20T15:45:09+08:00'
+translatedAt: '2026-12-16T18:59:11.262407+00:00'
 ---
 
 À la veille de chaque grande élection, les rues de Taïwan subissent une étrange métamorphose. Des haut-parleurs assourdissants, des drapeaux de campagne multicolores et ces « camions-scènes » (_wǔtái chē_), capables de se transformer en quelques minutes d'un simple camion utilitaire en une scène étincelante de néons, construisent ensemble une « culture de mobilisation électorale » unique au monde[^1]. Il ne s'agit pas seulement d'une lutte politique pour les voix, mais d'un véritable « carnaval démocratique » mêlant esthétique populaire, psychologie sociale et normes juridiques.

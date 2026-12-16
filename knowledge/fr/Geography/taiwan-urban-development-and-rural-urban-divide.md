@@ -1,14 +1,14 @@
 ---
-title: 'Développement urbain et écart ville-campagne à Taïwan'
-description: "De l'île agricole à l'île urbaine en 70 ans : les lumières et les ombres de la concentration de 70 % de la population dans les six grandes villes, un contraste cruel entre Taichung prospère et Yunlin en déclin."
+title: 'Développement urbain et écart entre villes et campagnes à Taïwan'
+description: "Passant d'une île agricole à une île urbaine après la guerre, le taux d'urbanisation de Taïwan est passé de 24 % en 1950 à 78 % en 2020, une transformation accomplie en seulement 50 ans à une vitesse fulgurante. Depuis la formation des six grandes métropoles en 2010, 70 % de la population est concentrée sur seulement 30 % du territoire, contribuant à 72 % des recettes fiscales ; Taichung a même dépassé Taipei pour devenir la deuxième plus grande ville en 2023. Cependant, le ratio prix de l'immobilier/revenu à Taipei atteint 15,86, Yunlin a perdu 150 000 habitants en 30 ans, et en 2023, 47 écoles primaires dans toute l'île comptaient moins de 50 élèves chacune. L'écart entre villes et campagnes est une conséquence inévitable du développement et non une fatalité ; la clé réside dans la transformation de cet écart en une diversité permettant aux zones rurales de trouver leur propre valeur."
 date: 2026-03-21
 category: 'Geography'
 tags:
   [
     'développement urbain',
     'écart ville-campagne',
-    'six grandes villes',
-    'mobilité démographique',
+    'six grandes métropoles',
+    'mouvement de population',
     'développement régional',
   ]
 subcategory: '城市與人文地理'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣都市發展與城鄉差距.md'
-sourceCommitSha: '22286539'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:bfa78a33fd163a9a'
 sourceBodyHash: 'sha256:aa0440f383f174b1'
-translatedAt: '2026-07-27T05:46:59+08:00'
+translatedAt: '2026-12-16T19:33:34.912322+00:00'
 ---
 
 # Développement urbain et écart ville-campagne à Taïwan

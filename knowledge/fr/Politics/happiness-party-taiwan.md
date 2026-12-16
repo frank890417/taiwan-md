@@ -1,17 +1,17 @@
 ---
-title: 'Le Parti Joyeux et Irrésistible : Gâteau au coriandre, liste Yuzu et une expérience politique inachevée sur le plan juridique'
-description: "En novembre 2019, Qiu Weijie, Zhang Zhiqi et Chen Zijian ont apporté un gâteau au coriandre à l'assemblée constitutive du parti, et inscrit le chien Shiba Inu Yuzu sur la liste proportionnelle. Ils affirmaient vouloir abaisser le seuil d'entrée en politique par l'humour, mais un an après leur enregistrement provisoire, ils n'ont pas finalisé leur statut juridique d'association, stoppant cette expérience d'éducation civique portée par des créateurs de contenu web à l'étape procédurale."
+title: "Parti Joyeux Sans Loi : gâteau à la coriandre, liste Yuzu, et une expérience politique qui n'a pas achevé son enregistrement en tant que personne morale"
+description: "Expérience de formation de parti par des créateurs internet, le 14 novembre 2019, Chi-Wei Chiu, Chih-Chi Chang et Tzu-Chien Chen ont complété la convention de fondation du parti avec un gâteau à la coriandre et l'élection du président du parti ; le 21 du même mois, ils ont placé le shiba inu Yuzu en tête de la liste de 13 sièges non circonscrits. Chi-Wei Chiu a déclaré qu'il s'agissait d'un « grand cours d'éducation civique » sans intention de participer aux élections de 2020 ; le 19 février 2021, le Ministère de l'Intérieur a révoqué l'enregistrement car l'enregistrement en tant que personne morale n'avait pas été complété dans l'année suivant le dépôt. Les blagues ont abaissé le seuil de la politique, mais ne peuvent remplacer les responsabilités d'organisation, de finances et de représentativité, laissant la question de savoir comment faire en sorte que les gens soient prêts à s'engager et responsables de leur engagement."
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'Parti Joyeux et Irrésistible',
+    'Parti Joyeux Sans Loi',
     'Parti politique',
-    'Créateurs de contenu web',
+    'Créateurs internet',
     'Éducation civique',
-    'Qiu Weijie',
-    'Zhang Zhiqi',
-    'Chen Zijian',
+    'Chi-Wei Chiu',
+    'Chih-Chi Chang',
+    'Tzu-Chien Chen',
   ]
 subcategory: '政治文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-12T09:19:46+08:00'
+translatedAt: '2026-12-16T18:19:48.385048+00:00'
 ---
 
 Le 14 novembre 2019, Qiu Weijie, député du Taipei, le YouTuber Zhang Zhiqi et l'animateur de « Central Television of the Eyeball » Chen Zhijian, ont tenu à Taïwan une assemblée constitutive qui ressemblait peu à une réunion de fondation de parti classique. On y trouvait un programme politique, une élection de président, ainsi qu'un gâteau au coriandre. Finalement, celui qui avait mangé le plus de coriandre, Chen Zhijian, le plus grand détracteur de cette herbe, dut l'avaler. [^1]

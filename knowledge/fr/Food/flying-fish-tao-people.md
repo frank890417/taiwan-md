@@ -1,9 +1,9 @@
 ---
-title: 'La poisson volant : un poisson qui dicte le calendrier, la table et les interdits des habitants de Lanyu'
-description: "Le festival du poisson volant des Tao (Yami) englobe environ onze rituels et trois systèmes d'interdits : quand il est permis de pêcher, qui peut manger, comment cuisiner et quand il faut cesser, tout est décidé par ce poisson."
+title: 'Le poisson-voile : un poisson qui régit le calendrier, la table et les tabous des habitants de Lanyu'
+description: "La culture du poisson-voile à Lanyu repose sur le cycle migratoire de ces poissons suivant le courant noir, servant de cœur au calendrier du peuple Tao. Chaque année, de mars à juin, les poissons-voiles passent par la côte est, et environ 11 rituels s'étendent du festival d'appel des poissons en février jusqu'au festival de fin de consommation après la fête de la mi-automne. Il existe une hiérarchie claire entre les trois types de poissons-voiles ; par exemple, le poisson à nageoire noire séché ne doit pas être grillé au feu. Des tabous régissent la pêche, l'ébullition dans des marmites dédiées, le séchage, le partage du repas et l'arrêt de la consommation. Après le festival de fin de consommation, la consommation est interdite jusqu'au festival d'appel des poissons au printemps suivant. Ce cycle de festivals a été inscrit comme patrimoine culturel immatériel par le ministère de l'Intérieur. Un seul poisson ne se contente pas de nourrir l'île, il définit également un contrat de coexistence entre l'homme et l'océan."
 date: 2026-08-16
 category: 'Food'
-tags: ['Tao (Yami)', 'Festival du poisson volant', 'Lanyu (Île des Orchidées)']
+tags: ['Peuple Tao', 'Festival du poisson-voile', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-12T01:11:14+08:00'
+translatedAt: '2026-12-16T18:52:38.441021+00:00'
 ---
 
 > **En 30 secondes** : En février et mars, les hommes tao de Lanyu portent des casques d'argent et brandissent des torches pour pêcher en mer, invoquant le poisson volant qui remonte le long du courant noir ; le festival du poisson volant englobe environ onze rituels, de l'invocation du poisson à la cérémonie de dernière consommation après la mi-automne, durant laquelle la pêche, la cuisson, la distribution et la conservation du poisson volant sont soumises à des interdits stricts — ce système de règles centré sur le poisson a été inscrit au patrimoine culturel immatériel par le Ministère de l'Intérieur.

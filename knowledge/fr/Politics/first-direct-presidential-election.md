@@ -1,15 +1,15 @@
 ---
-title: "Première élection présidentielle directe : lorsque les missiles approchent, le bulletin de vote devient l'institution de Taïwan"
-description: 'En 1996, Taïwan élit pour la première fois son président au suffrage universel direct. Réformes institutionnelles, mouvement des Lys Sauvages et crise militaire de la mer de Taïwan convergent en un seul bulletin de vote, faisant entrer la démocratie dans une vie institutionnelle au-delà du jour du scrutin.'
+title: 'La première élection présidentielle directe : comment le bulletin de vote est devenu une institution taïwanaise face à la menace des missiles'
+description: "Une étape cruciale de la transition démocratique : l'amendement constitutionnel de 1994 a instauré l'élection directe conjointe du président et du vice-président pour un mandat de quatre ans. Le 23 mars 1996, les citoyens ont élu leurs dirigeants nationaux pour la première fois. Quatre candidats étaient en lice, avec 10,88 millions d'électeurs et un taux de participation de 76,04 %. Lee Teng-hui et Lien Chan se sont affrontés alors que des essais de missiles et des exercices militaires chinois approchaient des côtes. Entre les revendications du mouvement Wild Lily, le renouvellement du parlement et l'élection directe des chefs locaux, cet événement a laissé bien plus qu'un simple résultat électoral : il a instauré un système de mandat quadriennal permettant au peuple d'intervenir régulièrement dans les enjeux politiques."
 date: 2026-08-15
 category: 'Politics'
 tags:
   [
-    'Élection présidentielle directe',
-    'Démocratisation',
+    'élection présidentielle directe',
+    'démocratisation',
     'Lee Teng-hui',
-    'Crise de la mer de Taïwan',
-    'Élections',
+    'crise du détroit de Taïwan',
+    'élections',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-29T00:07:02.641363+00:00'
+translatedAt: '2026-12-16T18:09:02.365571+00:00'
 ---
 
 Le 23 mars 1996, les citoyens de Taïwan ont élu pour la première fois leur président et leur vice-président au suffrage universel direct. Ce jour-là, 10,88 millions de personnes ont voté, soit un taux de participation de 76,04 %. Lee Teng-hui et Lien Chan ont remporté 54 % des voix. [^1][^13] Le même jour, sous la pression militaire de la Chine, les troupes stationnées à Kinmen augmentaient leur niveau d'alerte ; les urnes électorales et la crise militaire coexistaient ainsi dans la réalité taïwanaise au cours d'une même matinée. [^2]
