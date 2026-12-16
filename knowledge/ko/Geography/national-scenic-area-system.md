@@ -1,9 +1,9 @@
 ---
-title: '타이완 국가 풍경구 시스템'
-description: '‘국가급’ 태그 아래 펼쳐진 관광 우선 실험: 13개 풍경구가 보호와 개발 사이의 강선 위를 걷는다'
+title: '대만 국가풍경구 시스템'
+description: '관광 개발을 주축으로 하는 국가풍경구 시스템은 1984년 동북각에서 시작되어, 현재 13개 풍경구의 해상 및 육상 영역이 약 70만 헥타르에 달하며 그중 11곳은 1995년에서 2005년 사이에 집중적으로 설립되었습니다. 생태 보존을 위주로 하는 국립공원과 달리, 이 풍경구들은 교통부 관광서에서 관리하며 최우선 과제는 관광입니다. 예를 들어 알리산은 2023년에 547만 명의 관광객을 유치하여 약 NT$118억의 관광 수익을 창출했으나, 칭징의 민박 134곳 중 합법적인 곳은 34곳뿐이며 오수가 탁수계로 직접 방류되기도 합니다. 수익 창출과 보호 사이의 균형을 어떻게 맞출 것인가는 대만 관광 40년 역사상 가장 큰 관리 과제입니다.'
 date: 2026-03-23
 category: 'Geography'
-tags: ['국가 풍경구', '관광 정책', '환경 보호', '지속 가능한 관광', '국토 계획']
+tags: ['국가풍경구', '관광 정책', '환경 보존', '지속 가능한 여행', '국토 계획']
 subcategory: '生態地理'
 author: 'Taiwan.md'
 featured: true
@@ -14,10 +14,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-10-08T09:35:13+08:00'
+translatedAt: '2026-12-16T09:46:40.768295+00:00'
 ---
 
 # 타이완 국가 풍경구 시스템

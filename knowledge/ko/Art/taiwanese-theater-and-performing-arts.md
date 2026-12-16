@@ -1,22 +1,21 @@
 ---
-title: '대만 극장과 공연 예술: 작은 섬이 세계 무대를 흔든 이야기'
-description: '26세의 문학 청년이 어떻게 중화권 최초의 현대 무용단을 만들었는가, 경극 배우들이 어떻게 셰익스피어에게 중국어로 말하게 했는가'
+title: '대만의 극장과 공연 예술'
+description: "윈먼댄스시티(Cloud Gate Dance Theatre)부터 웨이우잉 국가예술문화센터까지, 대만의 극장은 이 작은 섬에서도 세계적인 예술을 창조할 수 있음을 증명해 왔습니다. 1973년, 26세의 문학 청년 임회민(Lin Hwai-min)이 설립한 윈먼댄스시티는 중화권 최초의 현대 무용단으로, 지난 50년간 전 세계 200여 개 무대에서 1,700회 이상의 공연을 선보였습니다. 1986년 오흥국(Wu Hsing-kuo)은 경극 '욕망성국'을 통해 셰익스피어를 중국어로 구현해냈으며, 당대전설극장(Performance Workshop)은 대만에서 유일하게 세계 3대 예술제를 밟은 단체가 되었습니다. 란릉극방(Lanling Theatre Workshop)이 해금 이전 소극장 문화의 불씨를 지폈다면, 국립대만예술극장과 웨이우잉은 남북을 잇는 공연장 지도를 완성했습니다. 이들의 성공은 모방이 아닌 융합에 있습니다."
 date: 2026-03-22
-tags: ['극장', '공연 예술', '무용', '운문무집', '당대전기극장']
-subcategory: '文學'
 category: 'Art'
+tags: ['극장', '공연 예술', '무용', '윈먼댄스시티', '당대전설극장']
+subcategory: '文學'
 author: 'Taiwan.md'
-readingTime: 8
+featured: false
+lastVerified: 2026-03-22
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-lastVerified: 2026-03-22
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-06-16T17:10:38Z'
-featured: false
-lastHumanReview: false
+translatedAt: '2026-12-16T09:52:05.044778+00:00'
 ---
 
 # 대만 극장과 공연 예술: 작은 섬이 세계 무대를 흔든 이야기

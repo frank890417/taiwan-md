@@ -1,20 +1,21 @@
 ---
-title: '대만 기업: 에버그린해운(長榮海運)'
-description: '선령 15년짜리 중고 화물선 한 척, 17년 만에 세계 1위에 오르다 - 그리고 창업자의 유언이 제국을 찢어놓다'
+title: '대만 기업: 에버그린 해운 (Evergreen Marine)'
+description: '목수의 아들이 설립한 해운 회사로, 1968년 장룽파가 15년 된 중고 화물선 한 척으로 사업을 시작했습니다. 1975년 대만 최초의 전용 컨테이너 정기 항로를 개설했으며, 창업 17년 만인 1985년에 세계 최대 컨테이너 선사 자리에 올랐습니다. 2021년 에버기븐호가 수에즈 운하에 6일간 좌초되어 422척의 선박이 고립되었으며, 같은 해 팬데믹으로 인한 기록적인 운임 상승 덕분에 에버그린은 NT$239 billion의 세후 순이익을 기록했습니다. 2016년 장룽파가 사망한 후, 차남의 외아들인 장궈웨이를 지정한 유언장이 8년간의 소송전을 촉발했으나, 2024년 최고법원에서 유언의 효력이 확정되었습니다. 선단은 현재 세계 7위 규모를 유지하고 있으나, 해운왕이 떠난 후 누가 키를 잡을지는 아직 답을 찾지 못했습니다.'
 date: 2026-03-24
 category: 'Economy'
-tags: ['Economy', '기업', '해운업', '물류', '국제 무역']
+tags: ['경제', '기업', '해운업', '물류', '국제 무역']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 9
 featured: false
 lastVerified: 2026-03-24
+lastHumanReview: false
+curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:8bed402beaecae31'
 sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-05-17T06:30:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T09:56:58.423565+00:00'
 ---
 
 > **30초 요약**

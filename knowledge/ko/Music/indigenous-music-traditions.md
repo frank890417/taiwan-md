@@ -1,21 +1,21 @@
 ---
 title: '대만 원주민 음악 전통'
-description: '대만 16개 원주민 부족의 풍부한 음악 문화를 탐구하며, 고대 노래 선율부터 전통 악기까지 수천 년의 문화 계승을 목격하다'
+description: '대만 원주민의 음악은 16개 부족이 각기 발전시켜 온 것으로, 민요가 중심을 이룹니다. 부눈족의 파시부트(Pasibutbut)는 4부 합창을 통해 8부 배음을 만들어내며, 1952년 일본 학자 구로사와 다카아사가 유네스코에 제출하여 국제적인 놀라움을 자아냈습니다. 파이완족의 쌍관 피리는 귀족 남성만이 연주할 수 있었으며, 샤오족의 저음(杵音)은 조를 찧는 노래에서 공연 예술로 발전했습니다. 도시화와 언어 상실을 겪으면서도 복원 노력을 이어온 결과, 아폭(Apo)은 부족 언어로 제작한 전자 음악 앨범 《kinakaian 어머니의 혀》로 2020년 골든차이니즈뮤직어워드(金曲獎) 올해의 앨범상을 수상했습니다. 오스트로네시아어족의 기원지로서, 오래된 노래 한 곡이 사라지는 것은 세상을 인식하는 독특한 방식 하나가 침묵 속으로 사라지는 것과 같습니다.'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Music'
+tags: ['원주민', '전통 음악', '문화 전승', '악기', '제례']
 subcategory: '傳統音樂'
-tags: ['원주민', '전통 음악', '문화 계승', '악기', '제례']
-readingTime: 12
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
+difficulty: 'intermediate'
+readingTime: 12
 translatedFrom: 'Music/台灣原住民音樂傳統.md'
-sourceCommitSha: '0f8fae0a'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:c9aa499e9c84c71a'
 sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-05-25T21:07:07Z'
-difficulty: 'intermediate'
+translatedAt: '2026-12-16T10:04:38.071069+00:00'
 ---
 
 # 대만 원주민 음악 전통
@@ -282,12 +282,12 @@ difficulty: 'intermediate'
 - [중앙연구원 민족학 연구소 디지털 장기 보존](https://c.iis.sinica.edu.tw/)
 - [대만 원주민 도서정보 센터](https://tiprc.apc.gov.tw/)
 
-[^1]: 루위슈(呂鈺秀), 《대만 음악사》, 오남(五南) 문화, 2003, 42–43쪽. 1952년 쿠로사와 타카시(黑澤隆朝)가 UNESCO에 부농족 Pasibutbut 녹음을 제출하여 국제 민족 음악학계의 광범위한 논의를 촉발했다. [블로그래](https://www.books.com.tw/products/0010906148)
+[^1]: [블로그래](https://www.books.com.tw/products/0010906148) — 루위슈(呂鈺秀), 《대만 음악사》, 오남(五南) 문화, 2003, 42–43쪽. 1952년 쿠로사와 타카시(黑澤隆朝)가 UNESCO에 부농족 Pasibutbut 녹음을 제출하여 국제 민족 음악학계의 광범위한 논의를 촉발했다
 
-[^2]: 밍리궈(明立國), 《대만 원주민 음악의 아름다움》, 성신(晨星) 출판사, 2006, 88–91쪽. Pasibutbut는 실제로 4개 성부로 이루어져 있으며, 자연 배음이 음분석기에 의해 8개 성부의 효과로 나타난다. [저자 소개](https://par.npac-ntch.org/tw/article/author/2656)
+[^2]: [저자 소개](https://par.npac-ntch.org/tw/article/author/2656) — 밍리궈(明立國), 《대만 원주민 음악의 아름다움》, 성신(晨星) 출판사, 2006, 88–91쪽. Pasibutbut는 실제로 4개 성부로 이루어져 있으며, 자연 배음이 음분석기에 의해 8개 성부의 효과로 나타난다
 
-[^3]: 밍리궈(明立國), 《대만 원주민 음악의 아름다움》, 120쪽. 파이완족 쌍관 비적은 전통적으로 귀족 남성만이 연주할 수 있었으며, 부족의 계제 제도와 긴밀하게 연결되어 있었다. [저자 소개](https://par.npac-ntch.org/tw/article/author/2656)
+[^3]: [저자 소개](https://par.npac-ntch.org/tw/article/author/2656) — 밍리궈(明立國), 《대만 원주민 음악의 아름다움》, 120쪽. 파이완족 쌍관 비적은 전통적으로 귀족 남성만이 연주할 수 있었으며, 부족의 계제 제도와 긴밀하게 연결되어 있었다
 
-[^4]: 셩창후이(許常惠), 《대만 음악사 초고》, 전음악보(全音樂譜) 출판사, 1991, 157쪽. 소족 두음이 농사 노동 가요에서 공연 예술로 발전한 과정이 여기에 기록되어 있다. [삼민 네트워크 서점](https://www.sanmin.com.tw/product/index/000268139)
+[^4]: [삼민 네트워크 서점](https://www.sanmin.com.tw/product/index/000268139) — 셩창후이(許常惠), 《대만 음악사 초고》, 전음악보(全音樂譜) 출판사, 1991, 157쪽. 소족 두음이 농사 노동 가요에서 공연 예술로 발전한 과정이 여기에 기록되어 있다
 
 [^5]: 원주민 위원회, 《원주민 문화 부흥 정책 백서》, 2019. https://www.cip.gov.tw/
