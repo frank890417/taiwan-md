@@ -1,20 +1,20 @@
 ---
-title: 'Ecosystem Hải Dương Đài Loan'
-description: 'Người Awu bảo vệ các khu vực biển bằng truyền thống cấm, hiện nay đang chịu áp lực từ nhiệt độ cao và tiếng ồn dưới đáy: Khi trí tuệ sinh thái hàng ngàn năm gặp gỡ với khủng hoảng hải dương hiện đại'
+title: 'Hệ sinh thái biển Đài Loan'
+description: 'Là điểm nóng đại dương nơi dòng hải lưu Kuroshio đi qua, vùng biển rộng khoảng 180.000 km² của Đài Loan ghi nhận hơn 3.000 loài cá, 380 loài san hô và 38 loài cá voi, cá heo; tuy nhiên vào tháng 7 năm 2024, tình trạng tẩy trắng san hô đã đạt mức 80% tại cửa xả của nhà máy điện hạt nhân số 3 Kenting, với tần suất tẩy trắng rút ngắn từ mười năm một lần xuống còn chưa đầy năm năm. Trong khi người dân tộc Tao sử dụng các điều kiêng kỵ trong mùa cá bay để giúp các loài cá ven rạn san hô phục hồi, thì tại bờ Tây, chưa đầy 60 cá thể cá heo trắng Trung Hoa đang phải chịu sự kìm kẹp giữa tiếng ồn từ điện gió và các hoạt động khai thác; khi những điều kiêng kỵ cổ xưa đối mặt với nghịch lý của năng lượng xanh, câu trả lời không chỉ nằm ở công nghệ, mà là định nghĩa lại mối quan hệ giữa con người và biển cả.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'sinh thái hải dương',
-    'kỷ dương',
-    'trắng hại san hô',
-    'biển cá vũ trắng Hoa Nôn',
-    'mùa cá bay',
-    'người Awu',
-    'bảo hộ hải dương',
-    'điện gió ngoài khơi',
-    'thay đổi khí hậu',
-    'khoa học hải dương',
+    'Hệ sinh thái biển',
+    'Dòng hải lưu Kuroshio',
+    'Tẩy trắng san hô',
+    'Cá heo trắng Trung Hoa',
+    'Mùa cá bay',
+    'Người dân tộc Tao',
+    'Bảo tồn biển',
+    'Điện gió ngoài khơi',
+    'Biến đổi khí hậu',
+    'Khoa học đại dương',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-07-26T22:20:02+08:00'
+translatedAt: '2026-12-16T06:43:07.194749+00:00'
 ---
 
 # Ecosystem Hải Dương Đài Loan

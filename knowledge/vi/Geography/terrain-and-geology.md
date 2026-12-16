@@ -1,30 +1,30 @@
 ---
-title: 'Địa hình và địa chất'
-description: 'Đảo quốc 6 triệu năm, giấu kín ký ức 2 tỷ năm — Kỳ quan dãy núi trẻ nhất và va chạm bảng kiến tạo kịch liệt nhất toàn cầu'
+title: 'Địa hình và Địa chất'
+description: 'Nằm tại tiền tuyến va chạm của các mảng kiến tạo, hòn đảo trẻ khoảng 6 triệu năm tuổi này của Đài Loan vẫn lưu giữ những lớp đá cổ xưa hơn 200 triệu năm. Mảng biển Philippines di chuyển về phía tây bắc 8,2 cm mỗi năm, khiến dãy núi Trung ương nâng cao khoảng 5 đến 8 mm hàng năm, tạo nên năm dãy núi lớn, 36 đường đứt gãy đang hoạt động và hơn 150 khu suối nước nóng tự nhiên. Mỗi năm Đài Loan xảy ra khoảng 40.000 trận động đất, trong đó có khoảng 1.000 trận gây cảm giác rung chấn rõ rệt. Từ đá cẩm thạch ở Taroko đến suối bùn nóng tại Guanziling, sự biến đổi địa chất dữ dội vừa là nguồn cơn của thiên tai, vừa là tài nguyên cho nghiên cứu khoa học, du lịch và địa nhiệt; người dân Đài Loan buộc phải học cách chung sống với một hòn đảo đang không ngừng cao lên.'
 date: 2026-03-23
-author: 'Taiwan.md'
 category: 'Geography'
-subcategory: '氣候與溫泉'
 tags:
   [
     'Địa lý',
     'Địa chất',
-    'Chuyển động bảng kiến tạo',
-    'Chuyển động tạo núi',
+    'Chuyển động mảng kiến tạo',
+    'Quá trình tạo núi',
     'Động đất',
-    'Suối nóng',
+    'Suối nước nóng',
   ]
-readingTime: 8
+subcategory: '氣候與溫泉'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
-featured: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-07-25T02:52:45+08:00'
+translatedAt: '2026-12-16T06:12:28.718195+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Đài Loan là một trong những dãy tạo núi trẻ nhất toàn cầu, nhưng đồng thời lại bảo tồn những khối đá cổ xưa trải qua hơn 2 tỷ năm.

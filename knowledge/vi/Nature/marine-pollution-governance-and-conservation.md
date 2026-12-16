@@ -1,15 +1,15 @@
 ---
-title: 'Quản lý ô nhiễm biển Đài Loan và thách thức bảo vệ'
-description: 'Đối diện với rác thải biển, quá mức khai thác cá và biến đổi khí hậu, khám phá tình trạng bảo vệ biển Đài Loan, những thách thức và các giải pháp bảo vệ sáng tạo'
+title: 'Thách thức trong trị lý ô nhiễm biển và bảo tồn biển tại Đài Loan'
+description: 'Đài Loan bị biển bao quanh từ bốn phía, rác thải biển chủ yếu là nhựa, khai thác quá mức, phá hủy môi trường sống và biến đổi khí hậu tác động lẫn nhau vào hệ sinh thái. Năm 2018, Ủy ban Biển thống nhất quản lý các vấn đề biển, Luật Bảo tồn Biển được thông qua đợt ba năm 2024, có hiệu lực năm 2025; sản lượng đánh cá hàng năm giảm từ 1,4 triệu tấn những năm 1980 xuống 800.000 tấn những năm 2020, giảm hơn 40% trong 40 năm. Tiểu Lưu Cầu thúc đẩy cứu trợ rùa biển, giảm nhựa và du lịch sinh thái thông qua tham gia của cộng đồng, nhưng hiện tượng trắng san hô quy mô lớn năm 2020 cho thấy: dù hành động tại địa phương có tích cực đến đâu cũng không thể đơn độc chống lại sự nóng lên toàn cầu.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'bảo vệ biển',
-    'ô nhiễm biển',
-    'rác thải biển',
+    'Bảo tồn biển',
+    'Ô nhiễm biển',
+    'Rác thải biển',
     'Ủy ban Biển',
-    'thủy sản bền vững',
+    'Ngành đánh cá bền vững',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T12:22:42.764570+00:00'
+translatedAt: '2026-12-16T06:36:47.741859+00:00'
 ---
 
 # Quản lý ô nhiễm biển Đài Loan và thách thức bảo vệ

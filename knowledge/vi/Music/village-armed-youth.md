@@ -1,34 +1,34 @@
 ---
-title: 'Thanh Niên Vũ Trang Nông Thôn'
-description: 'Giang Dục Đạt và những bài dân ca của anh, đã hát tại hiện trường các cuộc chống cự trong suốt mười năm, rồi quay trở lại quê hương Chương Hóa, mất đi hai năm khả năng sáng tác — anh nói, đó mới là khoảnh khắc cách mạng nhất của anh.'
+title: 'Thanh niên Vũ trang Nông thôn'
+description: 'Ban nhạc dân ca thuộc phong trào đất đai, Thanh niên Vũ trang Nông thôn được thành lập vào năm 2007 bởi Giang Dục Đạt (Jiang Yuda), một người gốc Tanaka, Chương Hóa. Họ đã biểu diễn từ Viện dưỡng lão Lạc Sinh, bộ lạc Tam Âm cho đến tiệm thuốc họ Trương tại Đại Phố, Miêu Lật. Năm 2014, ca khúc 〈Thành phố mất đi ký ức〉 đã giành giải Đĩa đơn dân ca xuất sắc nhất tại Giải thưởng Sáng tạo Âm nhạc Kim Âm; sau khi A Đạt trở về Nhị Thủy, Chương Hóa vào năm 2015, anh đã không thể viết nổi một bài hát trong suốt hai năm, cho đến khi album 《Cội rễ》 được đề cử Album tiếng Đài Loan xuất sắc nhất và Album của năm tại Giải Kim Khúc năm 2017. Đối với anh, rời khỏi đường phố không phải là rút lui: việc lưu giữ những âm thanh nông thôn đang dần biến mất ngay trên đồng ruộng cũng giống như việc hát trên đại lộ năm xưa, đó là cùng một lý tưởng, nhưng là một cuộc cách mạng tập trung hơn.'
 date: 2026-04-27
 category: 'Music'
 tags:
   [
-    'Thanh Niên Vũ Trang Nông Thôn',
+    'Thanh niên Vũ trang Nông thôn',
     'Giang Dục Đạt',
-    'A-Đạt',
-    'dân ca',
-    'phong trào xã hội',
-    'vấn đề đất đai',
+    'A Đạt',
+    'Dân ca',
+    'Phong trào xã hội',
+    'Vấn đề đất đai',
     'Viện dưỡng lão Lạc Sinh',
-    'sự kiện Đại Phó',
-    'âm nhạc độc lập',
-    'giải thưởng âm nhạc Tân Thế',
+    'Sự kiện Đại Phố',
+    'Âm nhạc độc lập',
+    'Giải Kim Khúc',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-readingTime: 8min
+readingTime: '8min'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/農村武裝青年.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:eb6f1df3d28721d6'
 sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-08-09T12:06:28+08:00'
+translatedAt: '2026-12-16T06:15:18.737914+00:00'
 ---
 
 # Thanh Niên Vũ Trang Nông Thôn

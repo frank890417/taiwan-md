@@ -1,16 +1,16 @@
 ---
-title: 'Âm nhạc độc lập Đài Loan: Từ một cửa hàng đĩa không thể trả lương đến cách mở mang thính giác cho cả một hòn đảo'
-description: 'Từ cuộc phiêu lưu gánh khoản nợ 300.000 Đài tệ của Crystal Records, đến việc No Party For Cao Dong bán sạch bản in đầu tiên tại các quán cà phê. 35 năm âm nhạc độc lập Đài Loan không phải là một câu chuyện lội ngược dòng, mà là một canh bạc dài hơi của những con người kiên trì để "những âm thanh không được nhìn thấy trở nên được lắng nghe".'
+title: 'Nhạc độc lập Đài Loan: Một cửa hàng đĩa không trả được lương, làm sao mở ra thính giác cho một hòn đảo'
+description: "Cửa hàng đĩa không trả được lương, mọc lên hệ sinh thái âm nhạc của cả hòn đảo: Năm 1986, Nhiệm Giang Đạt vay NT$300.000 tiếp quản Crystal Records, gần như mỗi album đều lỗ vốn, nhưng lại nuôi dưỡng ra Ngũ Bách và Thiểm Linh; bốn mươi năm sau, nó đưa 'Cỏ Đông Không Có Bữa Tiệc' - nhóm chỉ bán ch tại các quán cà phê và thư viện độc lập - lên giải Album Niên Niên Kim Cổ, đưa 'Chiều Rơi Bay' - nhóm hát hoàn toàn bằng tiếng Anh - lên sân khấu Coachella. Địa Hạ Xã Hội mở cửa 17 năm, nhưng đăng ký kinh doanh lại ghi là quán nước; năm 2010, Giải Kim Âm được thành lập, nhà nước mới trao giải cho phi chủ lưu. Cuộc đua tiếp sức với gậy không bao giờ rơi, không nhờ quy mô công nghiệp, mà nhờ việc để những âm thanh chưa được nhìn thấy được nghe thấy."
 date: 2026-03-29
 category: 'Music'
 tags:
   [
-    'Âm nhạc độc lập',
-    'Ban nhạc underground',
+    'Nhạc độc lập',
+    'Ban nhạc ngầm',
     'Nhạc Rock',
     'Live house',
-    'Hãng đĩa độc lập',
-    'Công nghiệp âm nhạc',
+    'Hãng nhạc độc lập',
+    'Ngành công nghiệp âm nhạc',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T10:50:20+08:00'
+translatedAt: '2026-12-16T06:27:38.856024+00:00'
 ---
 
 **Tóm tắt 30 giây: Năm 1986, Nhậm Tương Đạt (Ren Jiangda), một thanh niên lai Hàn-Nhật, đã vay 300.000 Đài tệ để tiếp quản một cửa hàng đĩa sắp phá sản, bắt đầu nhập khẩu "những loại nhạc không ai muốn nghe" về Đài Loan. Bốn mươi năm sau, hệ sinh thái phát triển từ cửa hàng đĩa đó (live house, hãng đĩa độc lập, StreetVoice, Giải thưởng Sáng tạo Kim Âm) đã đưa một ban nhạc bán nhạc trong quán cà phê lên ngôi vị Album của năm tại Giải Golden Melody, và đưa một ban nhạc Đài Bắc hát hoàn toàn bằng tiếng Anh đến với Coachella. Bốn mươi năm âm nhạc độc lập Đài Loan là một cuộc chạy tiếp sức không có điểm dừng: mỗi chặng đều chạy đến hụt hơi, mỗi chặng đều tưởng như sắp ngã quỵ, nhưng cây gậy tiếp sức chưa bao giờ bị rơi.**

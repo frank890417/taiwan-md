@@ -1,16 +1,9 @@
 ---
-title: 'Thế hệ "đa năng" tại Đài Loan: Sinh tồn và lựa chọn qua nhiều vai trò'
-description: 'Khi bằng Thạc sĩ chỉ đổi được tiền thuê một căn hộ ở Đài Bắc, việc làm đa nhiệm không phải là sự lựa chọn mà là phương trình để sống sót.'
+title: 'Thế hệ slash tại Đài Loan — Sinh tồn và lựa chọn khi một người làm nhiều việc'
+description: 'Toán học sinh tồn của giới trẻ thấp thu nhập, việc giao hàng và làm thêm không phải là sự nghiệp đa dạng rực rỡ, mà là đệm bông khi lương chính không đủ. Năm 2025, mức lương thường xuyên trung vị của toàn thể nhân viên nhận lương là 38.319 NDT, tiền thuê trung bình hàng tháng cho căn hộ studio tại Taipei là 14.400 NDT; khảo sát cùng năm cho thấy 39% người đi làm có việc phụ, thế hệ Z cao hơn đạt 57%, lý do hàng đầu là tăng thu nhập. Số lượng nhân viên giao hàng tăng từ 45.000 người năm 2019 lên 145.000 người năm 2022, nhưng lâu nay thiếu bảo hiểm lao động, y tế và bảo hiểm tai nạn nghề nghiệp. Việc làm nhiều việc có thể tạm lấp đầy khoảng trống thu chi, nhưng không đuổi kịp khoảng cách giá nhà và lương; nỗ lực cá nhân không nên được ca ngợi thành câu trả lời cho vấn đề cấu trúc.'
 date: 2026-03-29
 category: 'Society'
-tags:
-  [
-    'Làm đa nhiệm',
-    'kinh tế gig',
-    'lương bổng',
-    'giá nhà',
-    'việc làm thanh niên',
-  ]
+tags: ['Slash', 'Kinh tế gig', 'Lương', 'Giá nhà', 'Việc làm cho giới trẻ']
 subcategory: '世代與社會'
 author: 'p3nchan'
 featured: false
@@ -20,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣斜槓世代.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:627811afe042fd80'
 sourceBodyHash: 'sha256:1cd85dacd9f6f3a7'
-translatedAt: '2026-11-04T20:04:59.608085+00:00'
+translatedAt: '2026-12-16T06:09:31.091106+00:00'
 ---
 
 > Thanh niên Đài Loan trong độ tuổi 25-35 đang trải qua một cuộc thử nghiệm sinh tồn chưa ai công bố. Mức lương trung bình chững lại ở mức 38.000 Tệ, nhưng tiền thuê căn hộ tại Đài Bắc lại bắt đầu từ 14.000 Tệ. Một công việc toàn thời gian là không đủ, vì vậy sau giờ làm, họ mở ứng dụng giao đồ ăn (外送 App), nhận dự án cuối tuần, và dựng video vào đêm khuya. Đây không phải là "xu hướng đa năng", mà là chiến lược sinh tồn bị buộc ra bởi tình cảnh cấu trúc.

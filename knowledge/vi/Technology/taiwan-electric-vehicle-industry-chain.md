@@ -1,14 +1,14 @@
 ---
-title: 'Sự phát triển chuỗi công nghiệp xe điện Đài Loan'
-description: 'Từ công nghệ pin đến cơ sở hạ tầng sạc, khám phá hệ sinh thái hoàn chỉnh của ngành xe điện Đài Loan và chiến lược chuyển đổi Net Zero 2030'
+title: 'Sự phát triển của chuỗi cung ứng ngành xe điện Đài Loan'
+description: 'Là mắt xích quan trọng trong mục tiêu phát thải ròng bằng không (Net Zero), chuỗi cung ứng xe điện Đài Loan đã hình thành một hệ sinh thái hoàn chỉnh từ bán dẫn đến điều khiển động cơ, trong khi lĩnh vực vận tải chiếm 14% lượng khí thải nhà kính. Chính phủ đang tiên phong thông qua giao thông công cộng, đặt mục tiêu đến năm 2030 sẽ điện hóa xe buýt đô thị, tỷ lệ xe ô tô con và xe máy bán ra đạt lần lượt là 30% và 35%, hướng tới điện hóa toàn diện vào năm 2040. Nền tảng MIH của Hon Hai đã thu hút hơn 2.000 nhà cung cấp, mạng lưới đổi pin của Gogoro có hơn 2.500 điểm trạm, và tiêu chuẩn sạc nhanh cho xe máy điện đã được IEC đưa vào tiêu chuẩn quốc tế. Tuy nhiên, lõi pin vẫn là khoảng cách rõ rệt nhất so với Trung Quốc, Nhật Bản và Hàn Quốc; việc có thể đứng vững với vị thế trung tâm chuỗi cung ứng châu Á - Thái Bình Dương hay không phụ thuộc vào tốc độ sản xuất hàng loạt pin thể rắn, chip dùng cho ô tô và xây dựng hạ tầng sạc.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     'xe điện',
     'công nghệ pin',
-    'cơ sở hạ tầng sạc',
-    'chuyển đổi net zero',
+    'hạ tầng sạc',
+    'chuyển đổi Net Zero',
     'giao thông xanh',
   ]
 subcategory: '電動車與移動'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-11-18T12:48:10.068622+00:00'
+translatedAt: '2026-12-16T06:40:38.202833+00:00'
 ---
 
 # Sự phát triển chuỗi công nghiệp xe điện Đài Loan

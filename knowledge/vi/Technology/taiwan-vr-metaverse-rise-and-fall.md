@@ -1,6 +1,6 @@
 ---
-title: 'Mười năm VR Đài Loan: Từ Vương Tuyết Hồng công bố năm khởi đầu đến việc bán đội ngũ cho Google'
-description: 'Năm 2016, HTC công bố Vive tại Barcelona, Vương Tuyết Hồng nói đây là năm khởi đầu của VR. Chín năm sau đó, HTC bán đội ngũ XR cho Google với giá 250 triệu đô la Mỹ. Những gì xảy ra ở giữa là một cuộc cá cược tập thể của toàn bộ hòn đảo về "cái lớn tiếp theo" và sự làm lạnh tập thể.'
+title: 'Mười năm VR tại Đài Loan: Từ khi Vương Tuyết Hồng tuyên bố năm bản lề đến việc bán đội ngũ cho Google'
+description: 'Lịch sử thăng trầm mười năm của ngành VR tại Đài Loan, một lộ trình trọn vẹn từ thời điểm Vương Tuyết Hồng tuyên bố năm khởi đầu cho đến việc bán lại đội ngũ nghiên cứu cho Google. Năm 2016, HTC ra mắt Vive tại Barcelona, cùng năm đó các mô hình như quán cà phê VR đầu tiên, công viên VIVELAND và hiệp hội TAVAR cũng được thành lập; thế nhưng vào tháng 1 năm 2025, chín năm sau, HTC đã bán đội ngũ nghiên cứu XR cho Google với giá 250 triệu USD, khiến thị phần sụt giảm từ 35% xuống còn chưa đầy 2%. Khi phần cứng thất bại, nghệ thuật vẫn trụ vững — Hoàng Tâm Kiện và Trần Tâm Nghi đã hai lần giành giải Trải nghiệm VR xuất sắc nhất tại Venice, và Cao Hùng VR FILM LAB đã trở thành huyết mạch kiên cường nhất. Đây là câu chuyện về sự đặt cược và sự nguội lạnh của cả một hòn đảo đối với "sự kiện lớn tiếp theo".'
 date: 2026-04-23
 category: 'Technology'
 tags:
@@ -8,10 +8,10 @@ tags:
     'VR',
     'HTC Vive',
     'TAVAR',
-    'Metaverse',
+    'Vũ trụ ảo',
     'XR',
     'XRSPACE',
-    'Kaohsiung VR FILM LAB',
+    'Cao Hùng VR FILM LAB',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣VR元宇宙興衰史.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:59f706d4d55d0ff9'
 sourceBodyHash: 'sha256:e56340a36684b82b'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-16T06:34:15.271572+00:00'
 ---
 
 > Năm 2016, HTC công bố bản tiêu dùng Vive tại Barcelona MWC, Vương Tuyết Hồng tuyên bố đây là năm khởi đầu của VR. Cùng năm đó, Đài Loan xuất hiện hội hiệp hội VR/AR đầu tiên, quán net VR đầu tiên, công viên VR đầu tiên. Chín năm sau đó, vào tháng 1 năm 2025, HTC bán đội ngũ nghiên cứu phát triển XR cho Google với giá 250 triệu đô la. Trong khoảng thời gian này, các nghệ sĩ Đài Loan đã giành Giải thưởng trải nghiệm VR tốt nhất tại Liên hoan phim Venice hai lần, nhưng thị phần phần cứng VR của Đài Loan đã giảm từ 35% xuống còn chưa tới 2%. Bài viết này theo dõi cuộc cá cược của một hòn đảo về "cái lớn tiếp theo", sự bành trướng và sự lạnh nhạt.
