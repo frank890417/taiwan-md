@@ -1,15 +1,15 @@
 ---
-title: 'Perkembangan Rantai Industri Kendaraan Listrik Taiwan'
-description: 'Dari teknologi baterai hingga infrastruktur pengisian daya, eksplorasi ekosistem lengkap industri kendaraan listrik Taiwan dan strategi transisi nol emisi pada tahun 2030'
+title: 'Pengembangan Rantai Industri Kendaraan Listrik Taiwan'
+description: 'Sebagai salah satu kunci target net-zero, rantai industri kendaraan listrik Taiwan mulai dari semi konduktor hingga kontrol motor membentuk ekosistem mandiri, sektor transportasi menyumbang 14% emisi gas rumah kaca. Pemerintah memprioritaskan transportasi umum, menetapkan target 2030 untuk elektrifikasi bus kota, serta pangsa pasar 30% untuk mobil penumpang dan 35% untuk sepeda motor, serta elektrifikasi penuh pada 2040; platform MIH Foxconn menarik lebih dari 2.000 vendor, jaringan pertukaran baterai Gogoro memiliki lebih dari 2.500 titik, standar pengisian cepat sepeda motor listrik dimasukkan ke standar internasional IEC. Namun, sel baterai adalah kesenjangan paling nyata dengan China, Jepang, dan Korea; apakah Taiwan dapat bertahan sebagai pusat rantai pasok Asia-Pasifik bergantung pada kecepatan produksi massal baterai padat, chip otomotif, dan pembangunan pengisian.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'kendaraan listrik',
-    'teknologi baterai',
-    'infrastruktur pengisian daya',
-    'transisi nol emisi',
-    'transportasi hijau',
+    'Kendaraan Listrik',
+    'Teknologi Baterai',
+    'Infrastruktur Pengisian',
+    'Transformasi Net-Zero',
+    'Transportasi Hijau',
   ]
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-10-03T02:34:19+08:00'
+translatedAt: '2026-12-16T18:20:45.022042+00:00'
 ---
 
 # Perkembangan Rantai Industri Kendaraan Listrik Taiwan

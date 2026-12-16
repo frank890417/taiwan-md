@@ -1,9 +1,9 @@
 ---
-title: 'Kappo: Seekorong Kucing yang Tak Seperti Kucing, Bagaimana Ia Menjadi Bahasa Ngobrol Taiwan'
-description: 'Dari stiker asli LINE pertama pada 2014 hingga komik, game, pameran, dan Kappo House, bagaimana Ala membuat seekorong makhluk mirip kucing dan serangga ini tinggal di dalam percakapan sehari-hari orang Taiwan.'
+title: 'Kapo: Seekor Kucing yang Tidak Tampak Seperti Kucing, Bagaimana Ia Menjadi Bahasa Percakapan Orang Taiwan'
+description: "Karakter 'kucing-ulat' ciptaan Yara, komik pertamanya diterbitkan di Bahamut pada tahun 2014, dan pada tahun yang sama meluncurkan stiker LINE orisinal pertamanya. Karakter biru yang menyerupai kucing sekaligus ulat ini memiliki 6 kaki, sangat rakus, nakal, bahkan bisa menelan temannya sendiri; memenangkan juara kategori cerita pendek dalam kompetisi komik LINE Webtoon pada tahun 2015, serta merilis total 524 episode serial dari tahun 2015 hingga 2020. Karakter ini juga telah merambah ke dunia gim, buku, pameran, produk kolaborasi, dan Kapo House. Ia bermula sebagai ekspresi emosi saat berkirim pesan, lalu berkembang menjadi merek fisik, membuktikan bahwa keimutan tidak harus menghilangkan sisi agresif, dan mampu mewakili perasaan sehari-hari yang sulit diungkapkan dengan kata-kata."
 date: 2026-08-15
 category: 'Culture'
-tags: ['Kappo', 'Kucing-Super', 'Stiker LINE', 'Karakter asli Taiwan', 'Ala']
+tags: ['Kapo', 'Kucing-ulat', 'Stiker LINE', 'Karakter Orisinal Taiwan', 'Yara']
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-14T00:53:31+08:00'
+translatedAt: '2026-12-16T17:43:58.752849+00:00'
 ---
 
 # Kappo: Seekorong Kucing yang Tak Seperti Kucing, Bagaimana Ia Menjadi Bahasa Ngobrol Taiwan

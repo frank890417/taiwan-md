@@ -1,6 +1,6 @@
 ---
-title: 'Pemilihan Presiden Langsung Pertama: Saat Rudal Mengancam, Bagaimana Surat Suara Menjadi Kelembagaan Taiwan'
-description: 'Pada tahun 1996, Taiwan pertama kali memilih presiden secara langsung oleh warga negara; reformasi kelembagaan, Gerakan Mahasiswa Bunga Anggrek Liur, dan krisis militer Selat Taiwan berkumpul pada satu surat suara yang sama, sehingga demokrasi memasuki kehidupan kelembagaan di luar hari pemungutan suara.'
+title: 'Pemilihan Presiden Langsung Pertama: Saat Rudal Mengancam, Bagaimana Suara Suara Menjadi Kelembagaan Taiwan'
+description: 'Peristiwa kunci transformasi demokrasi, amandemen konstitusi 1994 menetapkan pemilihan langsung presiden dan wakil presiden berpasangan dengan masa jabatan empat tahun, dan pada 23 Maret 1996 pemimpin negara dipilih oleh warga negara untuk pertama kalinya. Empat pasangan kandidat bersaing, 10,88 juta pemilih memberikan suara dengan tingkat partisipasi 76,04%, dan Lee Teng-hui serta Lien Chan menang dengan 54%; pengujian rudal dan latihan militer Tiongkok mendekat secara bersamaan. Tuntutan Gerakan Bunga Anggrek Liur, pemilihan ulang parlemen, dan pemilihan langsung kepala daerah berkumpul di sini, meninggalkan bukan hanya kemenangan atau kekalahan, melainkan sistem re-otorisasi setiap empat tahun yang memungkinkan rakyat turut campur secara berkala dalam kontroversi.'
 date: 2026-08-15
 category: 'Politics'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Demokratisasi',
     'Lee Teng-hui',
     'Krisis Selat Taiwan',
-    'Pemilihan',
+    'Pemilu',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-28T22:12:28.984092+00:00'
+translatedAt: '2026-12-16T18:11:34.666848+00:00'
 ---
 
 Pada 23 Maret 1996, Taiwan pertama kali memilih presiden dan wakil presiden secara langsung oleh warganya. Pada hari itu,共有 10,88 juta orang memberikan suara, dengan tingkat partisipasi 76,04%. Lee Teng-hui dan Lien Chan memperoleh 54% suara.[^1][^13] Pada hari yang sama, pasukan di Kinmen tetap meningkatkan kewaspadaan di bawah tekanan militer Tiongkok, kotak suara dan krisis militer hadir bersamaan di realitas Taiwan pada pagi yang sama.[^2]

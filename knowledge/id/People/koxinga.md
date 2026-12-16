@@ -1,15 +1,15 @@
 ---
-title: 'Zheng Chenggong'
-description: 'Putra bajak laut berdarah campuran Jepang-Tiongkok yang melawan Dinasti Qing selama 16 tahun, menaklukkan Taiwan dalam 9 bulan, mendirikan negara dalam 5 bulan, lalu meninggal mendadak pada usia 37 tahun—namanya hingga kini diperebutkan oleh empat rezim.'
+title: 'Koxinga'
+description: 'Anak bajak laut campuran Tiongkok-Jepang, yang memerangi Qing selama enam belas tahun, menyerang Taiwan dalam sembilan bulan, mendirikan negara dalam lima bulan, lalu meninggal dunia secara mendadak pada usia tiga puluh tujuh tahun—namanya hingga kini diklaim oleh empat rezim'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Zheng Chenggong',
-    'Ming Zheng',
+    'Koxinga',
+    'Ming-Zheng',
     'VOC',
-    'Sejarah Taiwan',
-    'Kekaisaran Maritim',
+    'sejarah Taiwan',
+    'kekaisaran maritim',
     'Fort Zeelandia',
   ]
 subcategory: '歷史人物'
@@ -28,140 +28,140 @@ translatedFrom: 'People/鄭成功.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:29ee16f25cde68b4'
 sourceBodyHash: 'sha256:fa9994749dd8a224'
-translatedAt: '2026-12-16T10:30:40+08:00'
+translatedAt: '2026-12-17T00:05:47+08:00'
 ---
 
-# Zheng Chenggong: Lahir di Jepang, Tumbuh di Tiongkok, Meninggal di Taiwan dalam 37 Tahun
+# Koxinga: Lahir di Jepang, Besar di Tiongkok, Meninggal di Taiwan dalam Tiga Puluh Tujuh Tahun
 
-> **Ringkasan 30 Detik:** Zheng Chenggong (1624-1662) adalah putra bajak laut, berdarah campuran Jepang-Tiongkok, jenderal Dinasti Ming Selatan, dan penakluk Taiwan—yang hanya hidup selama tiga puluh tujuh tahun. Sebelum usia tujuh tahun ia bernama "Fukumatsu" di Jepang, pada usia dua puluh satu tahun ia dianugerahi marga kekaisaran "Zhu", pada usia tiga puluh tujuh tahun ia menaklukkan Taiwan dari tangan Belanda, dan lima bulan kemudian ia meninggal mendadak. Selama empat ratus tahun, Dinasti Qing menyebutnya pemberontak, Jepang menyebutnya pahlawan blasteran, Pemerintah Nasional menyebutnya "Raja Suci Pembuka Taiwan", sementara di tanah yang ia pijak, pernah tinggal penduduk asli yang sejarahnya jarang disebutkan.
+> **Ringkasan 30 detik:** Koxinga (1624-1662) adalah anak bajak laut, campuran Tiongkok-Jepang, jenderal Ming Selatan, penakluk Taiwan—dan hanya hidup tiga puluh tujuh tahun. Ia menghabiskan tujuh tahun pertama di Jepang dengan nama "Fukumatsu", pada usia dua puluh satu tahun diberi nama keluarga kerajaan "Zhu" oleh kaisar, pada usia tiga puluh tujuh menaklukkan Taiwan dari tangan Belanda, lima bulan kemudian meninggal dunia secara mendadak. Selama empat ratus tahun, Qing menyebutnya pemberontak penjahat, Jepang menyebutnya pahlawan campuran darah, Pemerintah Nasional menyebutnya "Raja Suci Pembuka Taiwan", sedangkan di tanah yang ia injak pernah mendiami orang asli yang tidak pernah disebutkan.
 
-Pada 2 April 1661, empat ratus kapal layar muncul di perairan luar Luyuan, Tainan.
+2 April 1661, empat ratus kapal layar muncul di lepas pantai Luermen, Tainan.
 
-Frederick Coyett (揆一), pejabat VOC di Taiwan, berdiri di atas tembok Fort Zeelandia, menyaksikan pulau yang telah ia jaga selama lima tahun akan berpindah tangan. Di dalam kastil hanya ada 905 prajurit, sementara di hadapan mereka terdapat 25.000 tentara Ming Zheng yang menyeberangi laut dari Kinmen. Coyett kemudian menulis dalam memoarnya, _Neglected Formosa_ (被遺誤的台灣), bahwa para prajurit ini mengenakan baju zirah sisik besi, "menundukkan kepala di balik perisai, menerjang barisan musuh dengan keberanian yang luar biasa liar dan tak kenal takut... terus maju ke depan seperti anjing gila, bahkan tidak menoleh untuk melihat apakah rekan mereka mengikuti." (Dikutip dari memoar Coyett, _Neglected Formosa_)
+Gubernur VOC di Taiwan, Frederick Coyett, berdiri di tembok Fort Zeelandia, menatap pulau yang ia jaga selama lima tahun akan segera berganti tangan. Di dalam benteng hanya ada 905 prajurit, di hadapan mereka 25.000 tentara Ming-Zheng yang menyeberang dari Kinmen. Coyett kemudian menulis di memoarnya _Neglected Formosa_ bahwa para prajurit itu memakai baju besi berlapis, "membungkuk di balik perisai, menyerbu ke barisan musuh dengan keberanian liar dan tak kenal takut yang tak tertandingi... terus mendorong ke depan, seperti anjing gila, bahkan tidak menoleh ke belakang untuk melihat apakah rekan mereka ikut serta." (Kutipan dari memoar Coyett _Neglected Formosa_)
 
-Orang yang memimpin pasukan ini, sebelum usia tujuh tahun, masih memunguti kerang di tepi pantai Jepang dengan nama Fukumatsu.
+Pemimpin pasukan itu, tujuh tahun sebelumnya masih mengumpulkan kerang di pantai Jepang, bernama Fukumatsu.
 
-## Putra Bajak Laut di Senrihama
+## Anak Bajak Laut di Pantai Senrihama
 
-Pada 27 Agustus 1624, di Senrihama, Uchiura, Pulau Hirado, Kyushu, Jepang, seorang wanita Jepang bermarga Tagawa melahirkan seorang putra di atas batu karang tepi pantai. Legenda mengatakan bahwa saat sedang memunguti kerang, ia tiba-tiba merasakan sakit perut dan melahirkan di tempat: batu tersebut kemudian dikenal sebagai "Batu Kelahiran Anak" (兒誕石), yang hingga kini menjadi objek wisata di Hirado.
+27 Agustus 1624, di Senrihama, Kawachiura, Pulau Hirado, Kyushu, Jepang, seorang wanita Jepang bernama Tagawa melahirkan seorang bayi laki-laki di atas batu karang di tepi laut. Legenda berkuasa ia sedang mengumpulkan kerang tiba-tiba merasakan sakit perut, lalu melahirkan di tempat: batu itu kemudian disebut "Umareru Ishi" (Batu Kelahiran), dan hingga kini menjadi tempat wisata di Hirado.
 
-Ayah sang anak, Zheng Zhilong (鄭芝龍), tidak ada di sana. Pria Tionghoa dari Nan'an, Fujian ini saat itu sedang sibuk mengelola kekaisaran maritimnya: meski disebut pedagang, ia sebenarnya adalah salah satu pemimpin kelompok bajak laut terbesar di Asia Timur. Ia memonopoli rute pelayaran dari pesisir Tiongkok hingga Nagasaki, Jepang; bahkan VOC pernah mengalami kekalahan telak darinya dalam [Pertempuran Teluk Liaoluo](/id/history/taiwan-maritime-trade-history/) pada tahun 1633.
+Ayahnya, Koxinga (鄭芝龍), tidak hadir. Orang Tiongkok dari Nan'an, Fujian ini saat itu sibuk mengurus kekaisaran maritimnya: konon pedagang, sebenarnya salah satu pemimpin kelompok bajak laut terbesar di Asia Timur. Ia memonopoli jalur pelayaran dari pesisir Tiongkok ke Nagasaki, Jepang, bahkan VOC pernah menderita kekalahan pahit di tanganinya dalam [Perang Liaoluo Bay](/id/history/taiwan-maritime-trade-history/) tahun 1633.
 
-Fukumatsu menghabiskan tujuh tahun masa kecil yang tenang di Hirado. Pada tahun 1631, ayahnya membawanya kembali ke Kota Anping, Fujian, dan mengubah namanya menjadi Zheng Sen (鄭森). Seorang anak yang tumbuh besar di Jepang tiba-tiba dilemparkan ke dalam sistem ujian kekaisaran Tiongkok: ia ternyata beradaptasi dengan sangat baik. Pada tahun 1648 ia lulus ujian Xiucai, dan pada tahun 1644 memasuki Guozijian Nanjing, menjadi murid dari cendekiawan besar Jiangzhe, Qian Qianyi (錢謙益). Untuk menyemangati muridnya ini, Qian Qianyi memberinya nama kehormatan "Damu" (大木).
+Fukumatsu menghabiskan tujuh tahun masa kanak-kanak yang bebas di Hirado. 1631, ayahnya membawanya kembali ke Anping, Fujian, dan mengubah namanya menjadi Zheng Sen (鄭森). Seorang anak yang besar di Jepang, tiba-tiba dilempar ke sistem keju Tiongkok: ia justru beradaptasi dengan sangat baik. 1638 lulus tingkat _xiucai_, 1664 masuk Guozijian Nanjing, menjadi murid besar sarjana Jiang-Zhe, Qian Qianyi (錢謙益). Qian Qianyi untuk mendorong murid ini memberinya nama panggilan "Damu" (大木).
 
-Jika Dinasti Ming tidak runtuh, Zheng Sen mungkin akan menjadi seorang pejabat sipil yang tidak meninggalkan jejak dalam sejarah.
+Jika Dinasti Ming tidak runtuh, Zheng Sen mungkin menjadi seorang pejabat sipil, tidak meninggalkan jejak apapun dalam sejarah.
 
-## Dari Pelajar Konfusianisme Menjadi Prajurit: Kehancuran Negara dan Keluarga
+## Dari Sarjana ke Pejuang: Runtuhnya Negara dan Keluarga
 
-Pada tahun 1644, segalanya runtuh. Li Zicheng menyerbu Beijing, dan Kaisar Chongzhen menggantung diri. Dinasti Ming Selatan mendirikan pemerintahan pengasingan di Fuzhou dengan Kaisar Longwu naik takhta: hal ini dimungkinkan berkat kekuatan militer dan kekayaan Zheng Zhilong.
+1644, semuanya runtuh. Li Zicheng memasuki Beijing, Kaisar Chongzhen bunuh diri. Ming Selatan mendirikan pemerintahan pelarian di Fuzhou, Kaisar Longwu naik tahta: mengandalkan kekuatan militer dan dana Koxinga (鄭芝龍).
 
-Kaisar Longwu sangat menghargai Zheng Sen yang masih muda, menganugerahinya marga kekaisaran "Zhu", dan mengubah namanya menjadi "Chenggong" (成功). Sejak saat itu ia menyebut dirinya sebagai "Guoxing Chenggong" (Marga Kekaisaran Chenggong), sebuah identitas yang tidak pernah ia ubah seumur hidup: inilah asal-usul julukan "Koxinga". Dunia Barat mengambil pelafalan bahasa Hokkien dan mengejanya sebagai Koxinga, yang menjadi nama paling dikenal dalam sejarah internasional.
+Kaisar Longwu sangat menghargai Zheng Sen yang masih muda, menganugerahkan nama keluarga kerajaan "Zhu", mengubah namanya menjadi "Chenggong" (成功). Mulai saat itu ia memakai gelar "Guoxing Chenggong" (國姓成功) seumur hidup, tidak pernah mengubahnya: inilah asal usul gelar "Guoxingye" (國姓爺). Dunia Barat mengambil pengucapan Hokkien, mengeja sebagai Koxinga, menjadi nama paling dikenal dalam historiografi internasional.
 
-Namun Zheng Zhilong memiliki rencana lain. Pada tahun 1646, tentara Qing bergerak ke selatan menuju Fujian. Ayahnya yang berlatar belakang bajak laut ini menerima janji kosong dari istana Qing untuk menjadi "Gubernur Jenderal Min-Yue" dan memimpin pengikutnya untuk menyerah. Zheng Chenggong gagal membujuk ayahnya, lalu ia melangkah ke Kuil Konfusius di Nan'an, membakar pakaian cendekianya, dan bersumpah dengan tangis di depan papan nama Konfusius: "Dulu aku adalah anak yang patuh, kini aku adalah menteri yang kesepian; apakah aku akan berbalik atau tetap tinggal, biarlah masing-masing mengikuti pilihannya sendiri. Dengan ini aku melepaskan pakaian cendekia, memohon kebijaksanaan Guru Agung untuk menyaksikan." (Dikutip dari _Taiwan Waiji_ / 《臺灣外紀》)
+Tetapi Koxinga (鄭芝龍) punya rencana lain. 1646, pasukan Qing turun ke selatan Fujian, ayah bajak laut ini menerima "janji kosong" Qing sebagai "Gubernur Fujian-Guangdong", lalu menyerah dengan rombongannya. Koxinga menasihati tapi tidak berhasil, masuk ke Kong Miao Nan'an, membakar pakaian sarjana, menangis di hadapan patung Kongzi bersumpah: "Dahulu aku murid, kini aku menteri terabaikan, pergi tinggal masing-masing jalannya, dengan hormat aku serahkan pakaian sarjana ini, mohon Guru Tuhan menyaksikan." (Kutipan dari _Taiwan Waiji_)
 
-Ia meninggalkan pena dan mengambil pedang pada usia dua puluh dua tahun.
+Melembutkan pena memegang pedang, dua puluh dua tahun.
 
-Pukulan yang lebih kejam menyusul kemudian. Pada musim semi 1647, tentara Qing menyerbu kampung halaman keluarga Zheng di Anping. Ibu Zheng Chenggong, Tagawa-shi: wanita Jepang yang melahirkannya di batu Senrihama: menolak untuk menyerah kepada Qing mengikuti suaminya. Saat tentara Qing menjebol kota, ia melakukan bunuh diri.
+Pukulan lebih kejam datang beruntun. Musim semi 1647, pasukan Qing menyerbu kota asal keluarga Zheng, Anping. Ibu Koxinga, Tagawa: wanita Jepang yang melahirkannya di batu karang Senrihama: menolak ikut suami menyerah ke Qing. Saat kota runtuh, ia bunuh diri.
 
-Trauma ini menjadi bahan bakar utama bagi perlawanan Zheng Chenggong terhadap Dinasti Qing selama enam belas tahun berikutnya.
+Trauma ini menjadi bahan bakar inti Koxinga memerangi Qing selama enam belas tahun berikutnya.
 
-## Kekaisaran Maritim: Mesin Perang dengan Ibu Kota Xiamen
+## Kekaisaran Maritim: Mesin Perang dengan Xiamen sebagai Ibu Kota
 
-Zheng Chenggong mewarisi kekuatan maritim ayahnya, namun permulaannya sangat sulit. Musuh pertama yang ia hadapi bukanlah tentara Qing, melainkan kerabatnya sendiri. Pada Festival Pertengahan Musim Gugur tahun 1650, ia merancang kunjungan ke Xiamen untuk menemui pamannya, Zheng Lian (鄭聯), dan membunuhnya saat sedang lengah guna merebut Xiamen dan Kinmen sebagai basis pertahanan. Kakak dari Zheng Lian, Zheng Cai (鄭彩), setelah mendengar berita tersebut tidak berani melawan dan menyerahkan kekuasaan militernya dengan patuh.
+Koxinga mewarisi kekuatan laut yang ditinggal ayahnya, tapi awalnya sulit. Musuh pertamanya bukan pasukan Qing, tapi sanak saudaranya sendiri. Tengah Musim Gugur 1650, ia berniat ke Xiamen mengunjungi paman saudara Zheng Lian (鄭聯), memanfaatkan ketidaksediaan membunuhnya, merebut Xiamen dan Kinmen sebagai pangkalan. Kakak Zheng Lian, Zheng Cai (鄭彩), mendengar kabar tidak berani menentang, dengan patuh menyerahkan kekuasaan militer.
 
-Kekaisaran maritim keluarga Zheng bukan sekadar kekuatan militer: itu adalah salah satu jaringan perdagangan selundupan terbesar di Asia Timur. Keluarga Zheng mengendalikan rute pelayaran dari pesisir Fujian hingga Nagasaki, Jepang, dan Asia Tenggara, serta memungut "pajak jalur laut" dari kapal dagang yang lewat, dengan pendapatan tahunan mencapai jutaan. Cabang VOC di Taiwan berulang kali melaporkan bahwa skala armada militer Zheng jauh melampaui seluruh kekuatan angkatan laut VOC di Asia. Model yang menggunakan perdagangan untuk mendanai perang, dan perang untuk melindungi perdagangan ini, memungkinkan Zheng Chenggong mempertahankan pasukan besar selama sepuluh tahun tanpa memiliki wilayah daratan tetap.
+Kekaisaran laut Zheng bukan sekadar kekuatan militer: ia salah satu jaringan perdagangan gelap terbesar di Asia Timur. Keluarga Zheng mengendalikan jalur pelayaran dari pesisir Fujian ke Nagasaki, Jepang, hingga Asia Tenggara, memungut "pajal laut" dari kapal dagang yang lewat, pendapatan tahunan mencapai jutaan. Cabang Taiwan VOC pernah melaporkan berkali-kali, armada Zheng jauh melebihi seluruh kekuatan laut VOC di Asia. Model "perdagangan membiayai perang, perang melindungi perdagangan" ini memungkinkan Koxinga mempertahankan pasukan besar selama sepuluh tahun tanpa wilayah tetap.
 
-Selama sepuluh tahun berikutnya, ia menggunakan keunggulan angkatan lautnya untuk terlibat dalam tarik-ulur dengan tentara Qing di pesisir Fujian. Antara tahun 1651-1652, pasukan Zheng meraih kemenangan beruntun di Cizao, Qianshan, Xiaoyingling, dan Jiangdongqiao. Dalam Pertempuran Jiangdongqiao, Zheng Chenggong memanfaatkan keakrabannya dengan topografi Minnan, melakukan penyergapan di dekat jembatan, dan mengalahkan panglima utama Qing, Chen Jin (陳錦), yang kemudian mengepung Zhangzhou selama setengah tahun. Kondisi tragis di dalam kota dicatat oleh Inspektur Fujian dari Dinasti Qing, Wang Yingyuan (王應元): "Harga lima shi beras melonjak hingga 550 tael; akar rumput, daun kayu, tikus, burung, sapi, dan kuda telah habis dikonsumsi, disusul dengan memakan daging manusia. Ayah dan anak saling memakan satu sama lain, bahkan tidak ada api di tungku selama lebih dari sebulan." (Dikutip dari laporan Wang Yingyuan)
+Selama sepuluh tahun berikutnya, ia memanfaatkan keunggulan laut di pesisir Fujian berlarut-larut dengan pasukan Qing. 1651-1652, pasukan Zheng berturut-turut menang di Cizao, Qianshan, Xiaoyingling, Jiangdong Bridge. Perang Jiangdong Bridge, Koxinga memanfaatkan kenalannya dengan topografi Minnan, mengintai di sisi jembatan, mengalahkan komandan utama Qing, Chen Jin (陳錦), lalu mengepung Zhangzhou selama setengah tahun. Keadaan mengerikan di dalam kota dicatat oleh Pengadilan Fujian Qing, Wang Yingyuan (王應元): "Setiap batu beras harga naik sampai 550 tael, akar rumput, daun kayu, tikus, burung, sapi, kuda dicari habis untuk dimakan, lanjutnya daging manusia. Ayah anak saling memakan, dapur tidak berasap selama lebih dari sebulan." (Kutipan dari laporan Wang Yingyuan)
 
-Namun kemenangan tidak selalu linier. Pada akhir 1652, jenderal terkenal Qing, Jin Li (金礪), memimpin sepuluh ribu tentara untuk menyerang balik dan berhasil mengenali taktik penyergapan yang digunakan Zheng Chenggong di Jiangdong. Dalam pertempuran kacau tersebut, lima komandan dan jenderal pasukan Zheng gugur. Pada Pertempuran Haicheng tahun 1653, Zheng Chenggong turun langsung ke garis depan untuk memberikan instruksi dan hampir terkena tembakan meriam; akhirnya ia berhasil mempertahankan basisnya dengan mengandalkan penilaian bahwa bubuk mesiu tentara Qing telah habis, lalu melakukan serangan balik menggunakan api saat mereka menyeberangi sungai.
+Tapi kemenangan bukan garis lurus. Akhir 1652, jenderal Qing Jin Li (金礪) memimpin puluhan ribu pasukan balik, menembak strategi intip yang sama di Jiangdong. Dalam kekacauan lima admiral dan komandan Zheng gugur. 1653 Perang Haicheng, Koxinga turun ke depan teriak memerintah, hampir kena tembakan meriam: akhirnya berkat menebak kehabisan barud Qing, saat menyeberangi sungai menyerang balik dengan api, baru selamat mempertahankan pangkalan.
 
-Kaisar Shunzhi dua kali mengirim utusan untuk memberinya gelar "Adipati Haicheng", namun Zheng Chenggong menolak. Negosiasi perdamaian antara kedua belah pihak pun gagal lagi.
+Kaisar Shunzhi dua kali mengirim utusan mengangkatnya menjadi "Gong Haicheng" (海澄公), Koxinga menolak. Kedua belah pihak damai lalu pecah lagi.
 
-### Pertempuran Nanjing: Momen Terdekat dengan Perubahan Sejarah
+### Perang Nanjing: Momen Paling Dekat dengan Pembalikan Sejarah
 
-Pertempuran Nanjing tahun 1659 adalah momen di mana Zheng Chenggong paling dekat untuk menulis ulang sejarah. Ia mengumpulkan elit angkatan laut, menyerbu Sungai Yangtze melalui jalur laut, merebut kota-kota pesisir seperti Zhenjiang, dan terus mendekati ibu kota lama Ming Selatan, Nanjing.
+Perang Nanjing 1659 adalah momen Koxinga paling dekat menulis ulang sejarah. Ia mengumpulkan elang laut, dari jalan laut menyerbu sungai Yangtze, merebut kota-kota pesisir seperti Zhenjiang, lurus menuju ibukota Ming Selatan, Nanjing.
 
-Kepanikan melanda ibu kota Dinasti Qing. Seorang misionaris Prancis mencatat pada tahun 1671 bahwa bangsawan Manchu sempat mempertimbangkan untuk meninggalkan Beijing dan memindahkan ibu kota kembali ke Timur Laut. Seorang pejabat Qing di Beijing menulis surat kepada keluarganya di Nanjing, mengatakan bahwa "semua berita dan komunikasi dari Nanjing telah terputus", dan rumor tentang "pasukan besi Zheng Chenggong yang tak terkalahkan" membuat keluarganya bersiap untuk bergabung dengan pasukan Zheng: ia sendiri pun sedang bersiap untuk membelot. Pasukan Zheng Chenggong mencegat surat-surat ini.
+Ketakutan menyebar ke ibukota Qing. Seorang misionaris Prancis mencatat 1671, bangsawan Manchu sempat mempertimbangkan meninggalkan Beijing, memindahkan ibukota kembali ke Timur Laut. Seorang pejabat Qing di Beijing menulis surat ke keluarganya di Nanjing, berkata "semua berita dan komunikasi dari Nanjing sudah terputus", "tentara besi Koxinga dikabarkan tak terkalahkan", meminta keluarga siap lari bergabung ke pasukan Zheng: dia sendiri juga menyiapkan pemberontakan. Pasukan Koxinga menyadap surat-surat ini.
 
-Namun, Zheng Chenggong melakukan kesalahan strategis yang fatal. Ia ingin mengulangi kejayaan ayahnya dalam Pertempuran Teluk Liaoluo yang menentukan nasib dengan satu pertempuran, sehingga ia bersikeras menunggu pertempuran besar yang menentukan, alih-alih memanfaatkan kekacauan untuk segera menyerbu kota. Kota Nanjing dikepung selama hampir tiga minggu, dimulai dari 24 Agustus, namun pasukan Zheng tidak mampu menyelesaikan pengepungan secara total, sehingga tentara Qing berhasil mendapatkan pasokan dan bala bantuan. Ketika kavaleri Qing menyerang dari dalam kota, pasukan Zheng mundur dengan kacau kembali ke kapal mereka.
+Tapi Koxinga membuat kesalahan strategis fatal. Ia ingin mengulang kemegahan ayahnya di Perang Liaoluo Bay yang menentukan segalanya dalam satu pertempuran, bersikeras menunggu satu pertempuran besar yang menentukan, bukan memanfaatkan kekacauan untuk menyerbu kota dengan cepat. Nanjing diepung hampir tiga minggu: mulai 24 Agustus: tapi pasukan Zheng tidak bisa menyelesaikan pengepungan, pasukan Qing mendapat suplai dan pertolongan. Saat kavaleri Qing menyerang keluar dari kota, pasukan Zheng hancur luluh kembali ke kapal.
 
-Setelah membaca surat-surat yang dicegat tersebut, Zheng Chenggong mungkin mulai menyesali penundaannya. Namun semuanya sudah terlambat.
+Membaca surat-surat yang disadap itu, Koxinga mungkin sudah mulai menyesal penundaannya. Tapi sudah terlambat.
 
-Setelah mundur ke Xiamen, Dinasti Qing mengeluarkan perintah pembersihan pantai (遷界令), memaksa seluruh penduduk dalam radius tiga puluh li dari pesisir untuk pindah ke pedalaman, membakar rumah-rumah dan kapal-kapal guna memutus total pasokan bagi pasukan Zheng. Pesisir tenggara berubah menjadi tanah hangus. Zheng Chenggong membutuhkan basis baru, jika tidak, kekaisaran maritimnya akan mati lemas dalam blokade tersebut.
+Mundur ke Xiamen, Qing mengeluarkan perintah "Qianjie" (遷界令), memaksa penduduk tiga puluh _li_ di pesisir semua pindah ke dalam, membakar rumah dan kapal, memutus suplai ke pasukan Zheng sepenuhnya. Pesisir Timur Laut jadi tanah terbakar. Koxinga butuh pangkalan baru, jika tidak kekaisaran lautnya akan mati tersedak dalam blokade.
 
-## Sembilan Bulan: Dari Pendaratan hingga Mendirikan Negara
+## Sembilan Bulan: Dari Mendarat ke Bangun Negara
 
-Pada tahun 1659, seorang pria bernama He Bin (何斌) melarikan diri dari Belanda ke Xiamen, membawa sebuah peta Taiwan dan sebuah usulan: menyerang Taiwan.
+1659, seorang bernama He Bin (何斌) lari dari Belanda ke Xiamen, membawa peta Taiwan dan usulan: menyerbu Taiwan.
 
-Motivasi Zheng Chenggong sangat praktis: masalah pangan. Namun ultimatum yang ia tulis untuk orang Belanda penuh dengan bahasa kekaisaran: "Taiwan sejak zaman kuno adalah milik Tiongkok, orang Belanda hanyalah tamu yang diizinkan tinggal sementara. Kini Tiongkok membutuhkan tempat ini, maka orang asing seharusnya memberi jalan." (Dikutip dari catatan dokumen Belanda)
+Motif Koxinga sangat praktis: masalah pangan. Tapi ultimatum terakhir yang ia tulis ke Belanda penuh bahasa kekaisaran: "Taiwan sejak dahulu milik Tiongkok, orang Belanda hanyalah diizinkan menumpang sementara. Kini Tiongkok butuh tempat ini, orang asing seharusnya mengosongkan." (Kutipan dari catatan Belanda)
 
-Pada 23 Maret 1661, pasukan Zheng berlayar dari Teluk Liaoluo, Kinmen. Empat ratus kapal layar yang membawa sekitar 25.000 prajurit menyeberangi Selat Taiwan, melewati jalur air dangkal yang tidak diketahui orang Belanda di Luyuan, dan langsung menuju Tainan.
+23 Maret 1661, pasukan Zheng berlayar dari Liaoluo Bay, Kinmen. Empat ratus kapal layar mengangkut sekitar 25.000 prajurit menyeberang Selat Taiwan, lewat jalur air dangkal di Luermen yang tidak diketahui Belanda, lurus ke Tainan.
 
-[Perlawanan orang Belanda](/id/history/dutch-spanish-and-koxinga-era/) jauh lebih gigih dari yang diperkirakan. Pada hari pendaratan, setelah pasukan Zheng melewati jalur dangkal yang tidak diketahui Belanda, tiga kapal perang Belanda menyerang untuk mencegat: beberapa kapal layar tenggelam, namun kapal induk _Hector_ meledak karena amunisi di gudang peluru tersulut tembakan meriam dan tenggelam, menyebabkan pasukan Belanda kehilangan kendali laut.
+[Perlawanan Belanda](/id/history/dutch-spanish-and-koxinga-era/) jauh lebih keras dari dugaan. Hari mendarat, pasukan Zheng lewat jalur air dangkal yang tidak diketahui Belanda, tiga kapal perang Belanda keluar menyergap: menenggelamkan beberapa kapal layar, tapi kapalkan _Hector_ dalam pertempuran karena api meriam menembak gudang amunisi meledak tenggelam, Belanda kehilangan supremasi laut.
 
-Pasukan pertahanan Fort Provintia (赤崁樓) hanya berjumlah 140 orang dan menyerah dalam empat hari. Namun Fort Zeelandia adalah hal yang berbeda: benteng bergaya Eropa dengan tembok berlapis ini dijaga oleh 905 prajurit Belanda yang dilengkapi banyak meriam. Baju zirah sisik besi dan senjata tajam pasukan Zheng harus membayar harga yang sangat mahal di hadapan meriam. Pengepungan berlangsung selama sembilan bulan penuh.
+Pasukan bentung Provintia (Chikan Tower) hanya 140 orang, empat hari menyerah. Tapi Fort Zeelandain lain ceritanya: benteng bergaya Eropa berlapis tembok ini dijaga 905 prajurit Belanda, dilengkapi banyak meriam. Baju besi dan senjata dingin pasukan Zheng di hadapan meriam korban jiwa sangat besar. Pengepungan berlangsung penuh sembilan bulan.
 
-Selama sembilan bulan tersebut, musuh terbesar pasukan Zheng bukanlah orang Belanda, melainkan penyakit. Dari 25.000 prajurit, sekitar 12.500 orang berkurang jumlahnya akibat penyakit atau melarikan diri selama pengepungan—tingkat kerugian mencapai 50%. Armada bantuan yang dikirim Belanda dari Batavia, terdiri dari 12 kapal dan 700 pelaut, juga dihancurkan dalam pertempuran laut: 1 kapal perang tenggelam, 2 ditinggalkan, dan 3 ditawan.
+Sembilan bulan itu, musuh terbesar pasukan Zheng bukan Belanda, tapi penyakit. 25.000 prajurit, sekitar 12.500 orang selama pengepungan berkurang karena penyakit atau lari—tingkat kerugian 50%. Belanda dari Batavia mengirim armada bantuan 12 kapal, 700 pelaut, juga dikalahkan di laut: 1 kapal perang tenggelam, 2 dibuang, 3 ditangkap.
 
-Pada 1 Februari 1662, Coyett akhirnya menandatangani perjanjian penyerahan diri. Orang Belanda mengakhiri penjajahan mereka di Taiwan selama 38 tahun.
+1 Februari 1662, Coyett akhirnya menandatangani perjanjian menyerah. Belanda mengakhiri kolonialisme 38 tahun di Taiwan.
 
-Zheng Chenggong mengumumkan "pendirian negara dan keluarga", mendirikan Prefektur Chengtian, dengan Dawan (sekarang Tainan) sebagai ibu kota, serta membentuk satu prefektur dan dua kabupaten (Tianxing, Wannian), serta menerapkan sistem pertanian militer (_tuntian_)—di mana tentara mengolah lahan di tempat untuk memenuhi kebutuhan sendiri. Ia memperkenalkan sistem administrasi, sistem perpajakan, dan ujian kekaisaran ala Tiongkok, sambil tetap mempertahankan jaringan perdagangan maritim.
+Koxinga mengumumkan "Kaiguo Lijia" (開國立家), mendirikan Chengtian Fu (承天府), dengan Dayuan (sekarang Tainan) sebagai ibu kota, menetapkan satu fu dua xian (Tianxing, Wannian), menerapkan sistem _tuntian_—tentara membuka lahan di tempat, mandiri pangan. Ia membawa sistem administrasi, pajak, dan keju bergaya Tiongkok, sambil mempertahankan jaringan perdagangan laut.
 
-Namun wilayah "Kerajaan Dongning" tidak hanya mencakup Taiwan. Menurut penelitian _Taiwan History Museum_, pada awal pembentukannya, wilayah keluarga Zheng juga mencakup pulau-pulau seperti Kinmen, Xiamen, Tongshan, dan Nan'ao di pesisir Fujian-Yue; Taiwan adalah ekspansi dari wilayah kerajaan tersebut, bukan keseluruhannya. Secara nominal, mereka tetap menghormati era pemerintahan Kaisar Yongli dari Dinasti Ming Selatan, dan mencetak kalender sendiri "Kalender Agung Pemulihan Tengah Ming Yongli"—penambahan kata "Pemulihan" (中興) menekankan tekad untuk melanjutkan legitimasi Ming dan memulihkan dinasti Ming. Salah satu salinan Kalender Agung Yongli tahun 1677 kini disimpan di Perpustakaan Bodleian, Universitas Oxford, Inggris, yang menjadi saksi hubungan perdagangan di mana East India Company Inggris pernah diundang ke Taiwan untuk mendirikan kantor dagang pada era Zheng Jing.
+Tapi wilayah "Kerajaan Dongning" tidak hanya Taiwan. Menurut penelitian Museum Sejarah Taiwan, wilayah Zheng saat berdiri masih mencakup pulau-pulau pesisir Fujian-Guangdong seperti Kinmen, Xiamen, Tongshan, Nanao, Taiwan adalah perluasan wilayah kerajaan bukan keseluruhannya. Secara nominal tetap menghormati tahun Kaisar Yongli Ming Selatan, mencetak sendiri "Kalender Besar Ming Zhongxing Yongli" (大明中興永曆大統曆)—menambah dua karakter "Zhongxing" (中興), menegaskan keinginan melanjutkan legitimasi Ming dan memulihkan Dinasti Ming. Sebuah kalender Yongli 1677 hingga kini tersimpan di Perpustakaan Bodleian, Universitas Oxford, Inggris, menyaksikan hubungan perdagangan Company East India Inggris pernah diundang ke Taiwan mendirikan kantor dagang era Zheng Jing.
 
-Rezim maritim yang berpusat di Taiwan ini memulai masa pemerintahan [tiga generasi Ming Zheng](/id/history/dutch-spanish-and-koxinga-era/) selama dua puluh satu tahun (ditetapkan oleh _Taiwan History Museum_ sebagai 21 tahun), hingga akhirnya ditaklukkan oleh tentara Qing pada tahun 1683.
+Kekuasaan laut berpusat di Taiwan ini membuka [Ming-Zheng tiga generasi](/id/history/dutch-spanish-and-koxinga-era/) dua puluh satu tahun pemerintahan (Museum Sejarah Taiwan menetapkan 21 tahun), hingga 1683 ditaklukkan pasukan Qing.
 
-## Halaman yang Terabaikan: Orang-orang di Bawah Kaki Mereka
+## Halaman yang Ditinggalkan: Manusia di Bawah Kaki
 
-Dalam narasi "Raja Suci Pembuka Taiwan", ada sekelompok orang yang hampir sepenuhnya menghilang.
+Dalam narasi "Raja Suci Pembuka Taiwan", ada sekelompok orang yang hampir sepenuhnya hilang.
 
-Saat pasukan Zheng mendarat di Taiwan, pulau ini dihuni oleh ratusan ribu [penduduk asli](/id/history/indigenous-peoples-history-and-naming-movement/). Rezim Ming Zheng menerapkan sistem pertanian militer, menyebabkan gelombang migrasi besar-besuku orang Han, dan tanah penduduk asli diambil secara sistematis. Berdasarkan catatan Belanda dan Dinasti Qing, jumlah korban jiwa akibat penaklukan suku-suku penduduk asli selama masa Ming Zheng sulit dihitung secara akurat, namun selama periode pengepungan kota saja, lebih dari 2.200 penduduk asli tewas dalam konflik.
+Saat pasukan Zheng mendarat di Taiwan, pulau ini dihuni ratusan ribu [orang asli](/id/history/indigenous-peoples-history-and-naming-movement/). Pemerintahan Ming-Zheng menerapkan sistem _tuntian_, gelombang besar pendatang Han masuk, tanah orang asli secara sistematis direbut. Menurut catatan Belanda dan Qing, korban jiwa akibat penaklukan suku-suku asli era Ming-Zheng sulit dihitung pasti, tapi hanya selama perang pengepungan saja sudah lebih dari 2.200 orang asli tewas dalam konflik.
 
-Zheng Chenggong disebut sebagai "Pembuka Taiwan", tetapi bagi penduduk asli, ia membuka babak panjang sejarah kehilangan tanah. Kontradiksi ini hingga kini belum didiskusikan secara memadai—dupa di Kuil Pangeran Yanping di Tainan sangat melimpah, dan 63 kuil Raja Suci Pembuka Taiwan di seluruh Taiwan mengadakan festival setiap tahun, namun narasi mengenai kekerasan kolonial Ming Zheng masih berada di pinggiran.
+Koxinga disebut "Pembuka Taiwan", tapi bagi orang asli, ia membuka babak pendahuluan sejarah kehilangan tanah yang panjang. Kontradiksi ini hingga kini belum dibahas cukup—Rumah Ibadah Zheng Chenggong di Tainan (Yanping Junwang Ci) khidmat bakor, 63 pura Raja Suci Pembuka Taiwan se-Taiwan tahunan upacara, tapi pembahasan tentang kekerasan kolonial Ming-Zheng tetap pinggiran.
 
 ## Tiga Puluh Tujuh Tahun: Kematian Tanpa Jawaban
 
-Lima bulan setelah mendirikan negara, pada 23 Juni 1662, Zheng Chenggong meninggal mendadak di Anping. Ia wafat pada usia tiga puluh tujuh tahun.
+Lima bulan bangun negara, 23 Juni 1662, Koxinga meninggal dunia secara mendadak di Anping. Usia tiga puluh tujuh tahun.
 
-Penyebab kematiannya hingga kini tetap menjadi misteri. Catatan resmi menyebutkan penyakit akut. Legenda rakyat jauh lebih dramatis—konon setelah ia mengetahui bahwa putranya, Zheng Jing, berselingkuh dengan pengasuhnya di Xiamen dan melahirkan anak haram, ia sangat marah hingga "menghentakkan kaki, menggaruk tangan, menggigit jari-jarinya sendiri, lalu mati sambil meraung." Beberapa ahli juga mencurigai malaria atau keruntuhan mental.
+Penyebab kematian hingga kini misteri. Catatan resmi bilang sakit mendadak. Legenda rakyat lebih dramatis—konon ia mengetahui putra Zheng Jing (鄭經) di Xiamen berzina dengan pengasuh, melahirkan anak luar nikah, marah besar "menginjak kaki, menggosok tangan, menggigit jari hingga habis, menjerit lalu mati". Ada sarjana curiga malaria, atau gangguan jiwa.
 
-Sebelum wafat, ia sedang merencanakan sesuatu yang lebih besar: menginvasi Luzon di Filipina yang dikuasai Spanyol, untuk membalas dendam atas pembantaian orang Tionghoa di sana (Peristiwa Pembantaian Tionghoa Keempat, 1662). Jika ia hidup sepuluh tahun lebih lama, sejarah Asia Tenggara mungkin akan berubah total.
+Sebelum mati ia merencanakan hal lebih besar: menyerbu Luzon, Filipina di bawah kolonial Spanyol, membalas dendam bagi orang Tiongkok yang disembelih di sana (Kejadian Pembantaian Orang Tiongkok ke-empat, 1662). Kalau ia hidup sepuluh tahun lagi, sejarah Asia Tenggara mungkin benar-benar berubah.
 
-Namun ia tidak melakukannya. Setelah Zheng Jing naik takhta, Dinasti Ming Zheng bertahan selama dua puluh satu tahun lagi, hingga akhirnya ditaklukkan oleh Shi Lang (施琅)—seorang jenderal pembelot yang dulu pernah membunuh ayah dan adik Zheng Chenggong—yang memimpin tentara Qing pada tahun 1683.
+Tapi tidak. Zheng Jing menggantikan posisi, dinasti Ming-Zheng bertahan dua puluh satu tahun lagi, hingga 1683 dijenderal Shi Lang (施琅)—dahulu pemberontak yang dibunuh ayah dan adiknya oleh Koxinga—dipimpin pasukan Qing ditaklukkan.
 
-## Empat Rezim, Empat Versi Zheng Chenggong
+## Empat Rezim, Empat Koxinga
 
-Hal yang paling menarik untuk direnungkan adalah nasib Zheng Chenggong yang terus ditulis ulang setelah kematiannya.
+Yang paling menarik perhatian, adalah nasib Koxinga yang berulang kali ditulis ulang setelah mati.
 
-**Dinasti Qing** menyebutnya "Zheng Chenggong"—nama ini sendiri adalah operasi politik. Seumur hidup ia menyebut dirinya "Zhu Chenggong" (menggunakan marga kekaisaran yang dianugerahkan), namun karena istana Qing tidak mengakui legitimasi Ming Selatan, mereka memaksakan kembali marga aslinya. Baginya, ia adalah pemberontak dan bajak laut.
+**Qing** menyebutnya "Koxinga" (鄭成功)—nama ini sendiri operasi politik. Ia seumur hidup memakai "Zhu Chenggong" (朱成功) (nama keluarga kerajaan anugerah kaisar), Qing tidak mengakui legitimasi Ming Selatan, memaksa nama keluarga aslinya kembali. Ia pemberontak, bajak laut.
 
-**Jepang**, setelah Restorasi Meiji, menemukan kembali "pahlawan blasteran" ini. Karya Kabuki karya Chikamatsu Monzaemon, _Koxinga Senki_ (1715), masih dipentaskan hingga kini. Batu Kelahiran Anak di Hirado menjadi objek wisata. Bagi Jepang, Zheng Chenggong membuktikan keunggulan darah Jepang.
+**Jepang** pasca Meiji Restoration menemukan kembali "pahlawan campuran darah" ini. Drama kabuki Chikamatsu Monzaemon (近松門左衛門) _Kokusenya Kassen_ (《國性爺合戦》) (1715) hingga kini masih dipentaskan. Batu Kelahiran di Hirado jadi tempat wisata. Bagi Jepang, Koxinga membuktikan keunggulan keturunan Jepang.
 
-**Pemerintah Nasional**, setelah datang ke Taiwan, membentuk citra Zheng Chenggong sebagai pelopor semangat "serangan balik ke daratan"—sebuah model sejarah tentang seseorang yang mundur dari daratan ke Taiwan dan menggunakan pulau tersebut sebagai basis untuk merencanakan serangan balik. Kuil Pangeran Yanping direnovasi pada tahun 1963 menjadi bangunan bergaya istana Tiongkok (yang aslinya bergaya Minnan), bahkan arsitekturnya sendiri telah ditulis ulang secara politik.
+**Pemerintah Nasional** datang ke Taiwan, membentuk Koxinga sebagai teladan semangat "Memerangi Balik ke Daratan"—sejarah teladan mundur dari daratan ke Taiwan, menjadikan pulau basis merencanakan pemberontakan. Yanping Junwang Ci 1963 dibangun ulang jadi arsitektur istana gaya Tiongkok (aslinya gaya Minnan), bangunan sendiri pun dipolitikkan.
 
-**Taiwan kontemporer** menghadapi situasi yang lebih kompleks: Zheng Chenggong adalah titik awal sejarah migrasi orang Han, sekaligus titik awal sejarah kehilangan tanah penduduk asli. Apakah ia seorang "Pembuka Taiwan" atau seorang "Kolonialis"? Asap dupa dari 63 kuil Raja Suci Pembuka Taiwan dan tuntutan keadilan transisional penduduk asli hidup berdampingan di pulau yang sama. Setelah tahun 2016, "perspektif sejarah yang beragam" mulai masuk ke dalam buku teks; bab tentang Zheng Chenggong tidak lagi hanya berisi narasi kepahlawanan, tetapi juga mulai menyebutkan penggunaan tanah suku Pingpu oleh rezim Ming Zheng.
+**Taiwan kontemporer** menghadapi situasi lebih kompleks: Koxinga adalah titik awal sejarah migrasi Han, juga titik awal sejarah kehilangan tanah orang asli. Ia "membuka" atau "menjajah"? Khidmat 63 pura Raja Suci Pembuka Taiwan se-Taiwan berdampingan dengan tuntutan keadilan transisional orang asli di pulau yang sama. Pasca 2016, "pandangan sejarah majemuk" perlahan masuk buku pelajaran, bab Koxinga tidak lagi hanya narasi pahlawan, mulai menyebut penguasaan tanah suku Pingpu oleh pemerintahan Ming-Zheng.
 
-Sejarawan Taiwan pernah mengusulkan untuk meresmikan nama "Zheng Chenggong" menjadi "Zhu Chenggong"—mengingat ia sendiri menggunakan nama itu seumur hidupnya dan tidak pernah menyebut dirinya sebagai "Zheng"—namun karena nama "Zheng Chenggong" sudah menjadi konvensi umum, Komite Dokumentasi Kota Tainan tidak menerimanya.
+Sarjana sejarah Taiwan pernah mengusulkan menormalkan nama "Koxinga" (鄭成功) menjadi "Zhu Chenggong" (朱成功)—lagipula ia seumur hidup memakai nama ini, tidak pernah memakai "Zheng" untuk diri sendiri—tapi karena "Koxinga" sudah konvensi, Komite Arsip Tainan tidak menerima.
 
-Bahwa nama seseorang pun ditentukan oleh musuhnya, mungkin adalah ringkasan paling akurat dari takdirnya. Ia lahir di Jepang namun tidak dianggap sebagai orang Jepang; ia tumbuh di Tiongkok namun memilih jalan yang berlawanan dengan ayahnya; ia mendirikan negara di Taiwan namun wafat hanya dalam lima bulan. Tiga puluh tujuh tahun, tiga tanah air, tidak ada satu pun yang sepenuhnya menjadi miliknya.
+Seorang yang namanya pun ditentukan musuh, mungkin itulah gambaran paling tepat nasibnya. Ia lahir di Jepang tapi tidak dianggap orang Jepang, besar di Tiongkok tapi memilih jalan berlawanan ayah, bangun negara di Taiwan tapi mati lima bulan kemudian. Tiga puluh tujuh tahun, tiga tanah air, tidak ada satu pun sepenuhnya miliknya.
 
-Empat ratus tahun kemudian di Anping, Tainan, patung perunggu Zheng Chenggong di depan Kuil Pangeran Yanping menghadap ke barat—menghadap ke arah Tiongkok daratan yang sepanjang hidupnya ingin ia rebut kembali, namun tidak pernah benar-benar ia pijak. Sementara pulau yang ia pijak ini, kemudian menumbuhkan sesuatu yang tidak pernah bisa ia bayangkan.
+Empat ratus tahun kemudian di Anping, Tainan, patung Koxinga di depan Yanping Junwang Ci menghadap barat—menghadap daratan Tiongkok yang seumur hidup ingin ditaklukkan kembali, tapi tidak pernah diinjak. Sementara pulau di bawah kakinya, kemudian tumbuh hal-hal yang tak terbayangkan baginya.
 
 ---
 
 ## Referensi
 
-1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Sumber akademis bahasa Inggris komprehensif
-2. [Wikipedia: Siege of Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Detail militer pengepungan benteng
-3. [Wikipedia bahasa Mandarin: Zheng Chenggong](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Kutipan sumber sejarah berbahasa Mandarin
-4. [National Digital Memory Bank: Zheng Chenggong dan Taiwan](https://memory.culture.tw/) — Arsip digital resmi Kementerian Kebudayaan
-5. [Institut Sejarah Taiwan, Academia Sinica](https://www.ith.sinica.edu.tw/) — Penelitian akademis sejarah Taiwan
-6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Diterbitkan oleh Universitas Princeton, karya akademis bahasa Inggris paling mendalam tentang pengepungan Fort Zeelandia
-7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — Memoar Frederick Coyett, pejabat terakhir Belanda, sumber primer
-8. [Chikamatsu Monzaemon, 《Koxinga Senki》](https://www.kabuki21.com/kokusenyakassen.php) — Karya Kabuki tahun 1715, perspektif Jepang tentang Zheng Chenggong
-9. [Asosiasi Pariwisata Kota Hirado: Tempat Kelahiran Zheng Chenggong](https://www.hirado-net.com/) — Batu Kelahiran Anak dan situs sejarah terkait Hirado
-10. [Kuil Pangeran Yanping—Biro Kebudayaan Pemerintah Kota Tainan](https://culture.tainan.gov.tw/) — Tempat pemujaan Zheng Chenggong yang paling representatif di Taiwan
+1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Sumber akademik bahasa Inggris komprehensif
+2. [Wikipedia: Siege of Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Detail militer perang pengepungan
+3. [Wikipedia bahasa Tiongkok: Koxinga](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Kutipan sumber sejarah bahasa Tiongkok
+4. [Arsip Memori Budaya Nasional: Koxinga dan Taiwan](https://memory.culture.tw/) — Arsip digital resmi Kementerian Budaya
+5. [Institusi Sejarah Taiwan, Akademia Sinica](https://www.ith.sinica.edu.tw/) — Penelitian akademik sejarah Taiwan
+6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Penerbit Princeton University, karya akademik bahasa Inggris paling rinci tentang perang pengepungan Fort Zeelandia
+7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — Memoar gubernur terakhir Belanda Coyett, sumber primer
+8. [Chikamatsu Monzaemon _Kokusenya Kassen_](https://www.kabuki21.com/kokusenyakassen.php) — Drama kabuki 1715, perspektif Jepang Koxinga
+9. [Kantor Pariwisata Kota Hirado: Tempat Kelahiran Koxinga](https://www.hirado-net.com/) — Batu Kelahiran dan situs sejarah Hirado terkait
+10. [Yanping Junwang Ci — Dinas Budaya Kota Tainan](https://culture.tainan.gov.tw/) — Tempat ibadah Koxinga paling representatif di Taiwan
 11. [Wills, John E. Jr., "Maritime Asia, 1500-1800: The Interactive Emergence of European Domination"](https://www.jstor.org/) — Keluarga Zheng dalam sistem perdagangan maritim Asia Timur
-12. [《Taiwan Waiji》](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Karya Jiang Rishang, dokumen asli mengenai sumpah pembakaran pakaian Zheng Chenggong
-13. [Taiwan History Museum "Newbie Village of Taiwan History": 2-4 Kerajaan Dongning—21 Tahun Dinasti Zheng](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Sumber edukasi resmi Museum Sejarah Nasional Taiwan
-14. [Kalender Agung Yongli Tahun ke-31 Ming (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Koleksi Perpustakaan Bodleian, Universitas Oxford, saksi hubungan perdagangan antara East India Company Inggris dan Kerajaan Dongning
+12. [_Taiwan Waiji_](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Karya Jiang Risheng, sumber asli sumpah membakar pakaian Koxinga
+13. [Museum Sejarah Taiwan "Desa Pemula Sejarah Taiwan": 2-4 Kerajaan Dongning—21 Tahun Dinasti Zheng](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Sumber pendidikan resmi Museum Sejarah Taiwan Nasional
+14. [Kalender Besar Ming Yongli Tahun 31 (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Koleksi Perpustakaan Bodleian Oxford, Inggris, menyaksikan hubungan perdagangan Company East India Inggris dengan Kerajaan Dongning
