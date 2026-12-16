@@ -1,21 +1,21 @@
 ---
-title: '언어 다양성과 모국어 문화'
-description: '대만어, 객가어에서 원주민 언어까지, 다언어 사회에서 대만이 어떻게 모국어 문화를 보존하고 발전시키는가'
+title: '언어의 다양성과 모국어 문화'
+description: "하나의 섬, 네 가지 언어가 공존하고 있습니다. 대만어 사용자는 약 72%, 객가어는 약 12%, 국어(만다린)는 약 13%이며, 그 외 16개 부족의 42개 오스트로네시아어족 원주민 언어가 존재합니다. 과거 학교에서 방언 사용을 금지했던 '국어 독존' 시대의 단절을 거쳐, 해금 이후에는 언어 부흥으로 방향을 틀었습니다. 2001년 향토 언어가 학교 교육에 도입되었고, 2019년 《국가언어발전법》을 통해 각 모국어와 국어의 평등한 지위가 확립되었습니다. 하지만 활력의 차이는 극명합니다. 객가어는 눈에 띄게 쇠퇴하고 있으며, 대부분의 원주민 언어는 심각한 소멸 위기에 처해 있습니다. 연구자들은 개입이 없다면 일부 방언은 20년 내에 사라질 수 있다고 추정합니다. 독존에서 공존으로, 이 섬은 단일 동화 외의 해답을 실험하고 있습니다."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '族群文化'
 tags: ['언어', '모국어', '대만어', '객가어', '원주민 언어', '다문화']
+subcategory: '族群文化'
+author: 'Taiwan.md'
+difficulty: 'intermediate'
 readingTime: 10
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
-translatedFrom: Culture/語言多樣性與母語文化.md
-sourceCommitSha: f712b7242
-sourceContentHash: sha256:0f2cf9fae60042d8
-sourceBodyHash: sha256:62570a25d7db63f6
-translatedAt: 2026-05-17T05:34:52+08:00
-difficulty: 'intermediate'
+translatedFrom: 'Culture/語言多樣性與母語文化.md'
+sourceCommitSha: '2456494561'
+sourceContentHash: 'sha256:0f2cf9fae60042d8'
+sourceBodyHash: 'sha256:62570a25d7db63f6'
+translatedAt: '2026-12-16T11:04:10.801999+00:00'
 ---
 
 # 언어 다양성과 모국어 문화
@@ -266,7 +266,7 @@ difficulty: 'intermediate'
 
 [^2]: 원주민위원회, 「원주민 언어 사용 현황 조사 보고서」, 2021, https://www.cip.gov.tw/zh-tw/news/data-list/C30C260FE2AC91E5/index.html; 아미족 등록 인구 약 21만 명이나, 유창하게 부족 언어를 사용하는 인구는 이 수치보다 훨씬 낮음
 
-[^3]: 황선범(黃宣範), 「언어, 사회와 집단 의식」, 삼민서국(三民書局) [《語言、社會與族群意識》](https://www.sanmin.com.tw/product/index/000219830)
+[^3]: [《語言、社會與族群意識》](https://www.sanmin.com.tw/product/index/000219830) — 황선범(黃宣範), 「언어, 사회와 집단 의식」, 삼민서국(三民書局)
 
 [^4]: 이임계(李壬癸), 「대만 남도어족의 집단과 이주」, https://www.books.com.tw/products/0010493437
 

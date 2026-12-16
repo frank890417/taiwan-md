@@ -1,6 +1,6 @@
 ---
-title: '타이완의 스쿠터 문화'
-description: '세계에서 스쿠터 밀도가 가장 높은 국가가 스쿠터를 좋아해서가 아니라, 다른 선택지가 없기 때문이다. 이제 이곳은 뜻밖에도 전 세계 전기 이륜차의 실험장이 되었다.'
+title: '대만의 스쿠터 문화'
+description: '스쿠터 밀도가 세계 1위인 섬, 2,300만 명의 사람들이 1,400만 대가 넘는 스쿠터를 타는 이유는 라이딩을 좋아해서가 아니라 대중교통이 오랫동안 부재한 상황에서 선택지가 없기 때문입니다. 삼양(SYM)은 1961년 혼다 기술 제휴를 통해 첫 국산 스쿠터를 만들어냈고, 광양(KYMCO)은 이후 연간 57만 대를 생산하며 세계 5위권에 진입했습니다. Xbox를 설계했던 육학삼(Lu Hsueh-sen)이 설립한 고로(Gogoro)는 6초 배터리 교체 기술을 통해 섬 전체를 전기 이륜차 실험장으로 만들고자 합니다. 하지만 타이베이교의 폭포처럼 밀려드는 차량 행렬 아래에는 매년 약 3,000명의 교통사고 사망자와 전통 스쿠터 수리점들의 생계 전환이라는 과제가 놓여 있습니다.'
 date: 2026-03-25
 category: 'Lifestyle'
 tags:
@@ -9,8 +9,8 @@ tags:
     '스쿠터',
     '모터사이클',
     'Gogoro',
-    '광양(Kymco)',
-    '삼양(SYM)',
+    '광양',
+    '삼양',
     '전기 스쿠터',
     '교통',
   ]
@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:f94b3bf22acf8238'
-sourceBodyHash: 'sha256:6ed1f511fb4c93bd'
-translatedAt: '2026-11-17T19:38:56.277158+00:00'
+sourceCommitSha: '829e58e3a6'
+sourceContentHash: 'sha256:e1d91488820e4397'
+sourceBodyHash: 'sha256:886de6746d5357e2'
+translatedAt: '2026-12-16T11:08:10.913828+00:00'
 ---
 
 # 타이완의 스쿠터 문화
@@ -96,15 +96,15 @@ translatedAt: '2026-11-17T19:38:56.277158+00:00'
 
 이는 타이완 전기 스쿠터 혁명의 가장 예상치 못한 장이다. Fast Company로부터 '아시아 태평양에서 가장 혁신적인 기업 1위'로 선정되고, MIT 테크놀로지 리뷰의 기후 기술 관찰 명단에 오른 기업의 창업자가 정작 그가 가장 필요할 때 떠나버린 것이다.
 
-## 배터리 교환 스테이션 너머의 전장
+## 배터리 교환 스테이션 이외의 전장
 
-고고로가 타이완의 유일한 전기 스쿠터 선택지는 아니다. 고고로는 배터리 교환 플랫폼을 다른 제조사에도 개방했다. 야마하는 EC-05를, 홍자텐(Hung Chia Teng)은 Ai 시리즈를 출시했으며, PGO와 중화자동차(CMC)의 eMOVING도 합류했다. 그러나 광양은 다른 길을 택했다.
+고고로(Gogoro)가 타이완의 유일한 전기 스쿠터 선택지는 아니다. 고고로는 배터리 교환 플랫폼을 타 제조사에 개방했으며, 야마하(Yamaha)는 EC-05를, 혼다(SYM)는 Ai 시리즈를 출시했고, PGO와 중화자동차(CMC)의 eMOVING도 합류했다. 하지만 광양(KYMCO)은 다른 길을 택했다.
 
-광양은 고고로 진영에 합류하는 대신 자체적인 Ionex 배터리 교환 시스템을 출시했다. 삼양 또한 상황을 관망하고 있다. 두 로컬 거대 기업의 태도는 명확하다. 전동화는 필연적이지만, 반드시 타인의 플랫폼을 사용할 필요는 없다는 것이다.
+광양은 고고로 진영에 합류하는 대신 자체적인 Ionex 배터리 교환 시스템을 출시했다. 산양(SYM) 또한 상황을 관망하고 있다. 두 로컬 거대 기업의 태도는 명확하다. 전동화는 필연적이지만, 반드시 타사의 플랫폼을 사용할 필요는 없다는 것이다.
 
-정부의 추진력도 강력하다. 구매 보조금은 중앙과 지방 정부를 합쳐 최대 3만 대만달러에 달하며, 전기 스쿠터는 면허세 면제 및 주차 혜택을 받는다. 그러나 2035년 내연기관 스쿠터 판매 전면 금지 목표는 산업계의 압박 속에 '확정'에서 '방향성'으로 바뀌고 있다.
+정부의 추진력도 강력하다. 구매 보조금은 중앙 정부와 지방 정부를 합쳐 최대 NT$30,000에 달하며, 전기 스쿠터는 면허세가 면제되고 주차 혜택도 제공된다. 하지만 산업계의 압박 속에 2035년 내연기관 스쿠터 판매를 전면 금지하겠다는 목표는 '확정'에서 '방향성'으로 바뀌었다.
 
-현실은 이렇다. 2025년 타이완에 새로 등록된 7도 70만 대의 스쿠터 중 전기차 비중은 여전히 성장 중이지만, 아직 압도적인 우위를 점하지는 못했다. 도시 외곽 지역에서는 충전(또는 교환) 인프라가 여전히 부족하다. 시골 마을의 스쿠터 수리점 주인들은 기화기를 수리하는 데 익숙하며, 진단 케이블을 연결하는 것에는 익숙하지 않다. 산업 전환은 단순한 기술 문제가 아니라, 14만 개에 달하는 스쿠터 수리점들의 생계 문제이기도 하다.
+현실은 이렇다. 2025년 타이완 전역에 새로 등록된 70만 대의 스쿠터 중 전기차 비중은 여전히 성장 중이지만, 아직 압도적인 우위를 점하지는 못했다. 도시 외곽 지역에서는 충전(또는 배터리 교환) 인프라가 여전히 부족하다. 읍·면 단위의 스쿠터 수리점 사장님들은 카뷰레터를 수리하는 데는 익숙하지만, 진단 케이블을 연결하는 데는 익숙하지 않다. 산업 전환은 단순히 기술적인 문제만이 아니라, 약 2만 개에 달하는 스쿠터 수리점들의 생계가 걸린 문제이다.
 
 ## 스쿠터 수리점의 아저씨들
 
@@ -138,12 +138,13 @@ translatedAt: '2026-11-17T19:38:56.277158+00:00'
 
 ## 참고 자료
 
-- [Focus Taiwan: Yamaha Motor Taiwan becomes wholly owned by Japanese parent (2m6-01-11)](https://focustaiwan.tw/business/202601110008)
+- [Focus Taiwan: Yamaha Motor Taiwan becomes wholly owned by Japanese parent (2026-01-11)](https://focustaiwan.tw/business/202601110008)
 - [Focus Taiwan: Legislature approves stricter penalties for traffic violations (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
 - [Wikipedia: Gogoro — founding, funding, GoStation network, Horace Luke resignation](https://en.wikipedia.org/wiki/Gogoro)
 - [Wikipedia: KYMCO — founding 1963, production volume, BMW partnership](https://en.wikipedia.org/wiki/KYMCO)
 - [Wikipedia: Sanyang Motor — founding 1954, Honda partnership, first motorcycle in Taiwan](https://en.wikipedia.org/wiki/SYM_Motors)
 - [Wikipedia: Horace Luke — Xbox, HTC, Gogoro founding](https://en.wikipedia.org/wiki/Horace_Luke)
 - [Gogoro official: About page — mission, awards (Fast Company #1 Asia Pacific, MIT Tech Review)](https://www.gogoro.com/about/)
-- [교통부 통계조회망 — 스쿠터 등록 수](https://stat.motc.gov.tw/)
-- [타이완 자동차공업협회](http://www.ttvma.org.tw/)
+- [교통부 통계조회망 — 이륜차 등록 수](https://stat.motc.gov.tw/)
+- [타이완 자동차공업협동조합](http://www.ttvma.org.tw/)
+- [입법원 입법자문센터: 전기 이륜차 비중 매년 증가, 전통 이륜차 판매점의 전환 및 업그레이드 지도 업무 가속화 필요(공업국 자료 인용, 약 2.01만 개 업체)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

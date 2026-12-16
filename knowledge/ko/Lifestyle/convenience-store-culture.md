@@ -1,10 +1,18 @@
 ---
-title: '타이완 편의점 문화'
-description: '밀도가 세계적 수준인 편의점 왕국, 7-11과 패밀리마트의 현지화 혁신으로 현대 생활 방식 재정의'
+title: '대만의 편의점 문화'
+description: "편의점 밀도는 세계 2위로, 평균 1,659명당 1개의 점포가 있으며, 2025년 기준 대만 전역에 14,236개가 있습니다. 타이베이시는 2019년 기준 제곱킬로미터당 6.27개로 가장 밀도가 높습니다. 1980년 첫 7-ELEVEN이 개점한 이후 장기간 적자를 기록하다가 1983년에야 24시간 영업을 시작했으며, 1988년 패밀리마트(FamilyMart)가 대만에 진출하며 양강 구도를 형성했습니다. 편의점은 간식 판매에서 시작해 공과금 납부, 택배 수령, 티켓 예매까지 가능한 생활 중심지로 성장했으며, 오니기리와 오뎅은 1997년이 되어서야 판매되기 시작했습니다. 심야에 밝게 빛나는 불빛은 단순한 영업의 의미를 넘어, '편리함'을 향한 대만인들의 극치에 달한 추구이자 현대 대만 사회의 축소판입니다."
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
-  ['생활', '편의점', '7-11', '패밀리마트', '신선식품', '초상문화', '현대생활']
+  [
+    '생활',
+    '편의점',
+    '7-11',
+    '패밀리마트',
+    '신선식품',
+    '편의점 문화',
+    '현대 생활',
+  ]
 subcategory: '城市生活'
 author: 'Taiwan.md'
 featured: true
@@ -14,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-11-17T18:54:40.258973+00:00'
+translatedAt: '2026-12-16T11:31:57.089158+00:00'
 ---
 
 # 타이완 편의점 문화
