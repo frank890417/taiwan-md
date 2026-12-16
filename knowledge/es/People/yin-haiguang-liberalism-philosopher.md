@@ -1,31 +1,33 @@
 ---
-title: 'Yin Hai-Guang (殷海光): el filósofo que sembró el liberalismo en Taiwán desde un callejón de Wenzhou Street'
-description: 'El joven hubeiense Yin Fusheng llegó a Taipéi en avión desde Nankín en 1949, adoptó el seudónimo Yin Hai-Guang (殷海光) y se convirtió en el articulista principal de Free China (自由中國) y profesor de Filosofía en la Universidad Nacional de Taiwán. Enseñó a sus alumnos «inmunidad de pensamiento» mediante el positivismo lógico, cuestionó el tercer mandato de Chiang Kai-shek en editoriales, fue sometido a arresto domiciliario en Wenzhou Street, murió de cáncer de estómago a los 49 años en 1969 y dejó el prototipo espiritual más completo del liberalismo taiwanés.'
+title: 'Yin Hai-kung: El filósofo que sembró el liberalismo en Taiwán desde el callejón 18 de la calle Wenzhou'
+description: 'Filósofo liberal, editor principal de "China Libre" y profesor del Departamento de Filosofía de la Universidad Nacional de Taiwán. Tras trasladarse a Taiwán con el "Central Daily News" en 1949, convirtió las revistas anticomunistas en libros de texto sobre liberalismo. En 1960 escribió "El gran río fluyendo hacia el este no puede ser detenido"; tres días después, Lei Zhen fue arrestado. Aunque Yin no fue encarcelado, fue vigilado en el callejón 18 de la calle Wenzhou, sufriendo la privación sistemática de espacios para el discurso público. Sus charlas en la sala de estar dieron lugar a figuras como Lin Yuching, Zhang Hao y Li Ao; su obra "Perspectivas de la cultura china" fue prohibida en 1966, y falleció de cáncer de estómago en 1969 a los 49 años. La sala de estar de Wenzhou no se cerró, solo cambió de forma, esperando a que la próxima persona dispuesta a pagar el precio la vuelva a abrir.'
 date: 2026-05-02
+category: 'People'
 tags:
   [
-    殷海光,
-    'Free China',
-    'Caso Lei Zhen',
-    'Universidad Nacional de Taiwán',
-    liberalismo,
+    'Yin Hai-kung',
+    'China Libre',
+    'Incidente Lei Zhen',
+    'Departamento de Filosofía de la NTU',
+    'Liberalismo',
     'Terror Blanco',
-    'Wenzhou Street',
-    'Perspectiva de la cultura china',
+    'Calle Wenzhou',
+    'Perspectivas de la cultura china',
   ]
-category: People
+subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
 featured: false
-readingTime: 14
 lastVerified: 2026-05-02
 lastHumanReview: false
+researchReport: 'reports/research/2026-05/殷海光.md'
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
-sourceBodyHash: 'sha256:51ae38d79a7cc954'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
-translatedAt: '2026-06-13T00:00:00Z'
+sourceBodyHash: 'sha256:51ae38d79a7cc954'
+translatedAt: '2026-12-16T12:09:46.616304+00:00'
 ---
 
 > **Resumen en 30 segundos:**

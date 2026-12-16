@@ -1,9 +1,9 @@
 ---
 title: 'Niu Cheng-ze'
-description: 'Niu Cheng-ze, nacido en Taipéi en 1966, debutó como actor infantil a los 9 años y protagonizó películas como "La historia de Xiao-bi". Tras convertirse en director, su filme "A Brighter Summer Day" (Monga) superó los NT$200 millones en taquilla. En 2018 fue acusado de agresión sexual contra una trabajadora del equipo; tras una sentencia firme de 4 años en 2021, salió en libertad condicional en enero de 2025.'
+description: 'Director que comenzó su carrera como actor infantil. Nacido en Taipéi en 1966, debutó a los 9 años y en 1983 fue nominado al Mejor Actor de Reparto en los Premios Golden Horse por "La historia de Xiao Bi", película considerada una de las obras fundacionales del Nuevo Cine de Taiwán. Ese mismo año actuó en "The Sandwich Man" de Hou Hsiao-hsien. Posteriormente se convirtió en director; su película "Gangster" de 2010 superó los NT$200 millones en taquilla, y en 2014, "Military Camp" abordó el tema de los centros de recreo en el ejército. En noviembre de 2018, agredió sexualmente a una trabajadora del equipo de la película "Running Horse"; fue procesado en 2019 y su condena de 4 años de prisión quedó firme en 2021. Tras salir en libertad condicional en enero de 2025, su carrera, marcada por el talento y la controversia, ha visto sus obras sometidas a una reevaluación tras los incidentes.'
 date: 2026-03-19
 category: 'People'
-tags: ['Niu Cheng-ze', 'director', 'actor', 'Monga', 'controversia']
+tags: ['Niu Cheng-ze', 'Director', 'Actor', 'Gangster', 'Controversia']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T05:11:35+08:00'
+translatedAt: '2026-12-16T12:12:53.500428+00:00'
 ---
 
 # Niu Cheng-ze: un cineasta entre el talento y la controversia

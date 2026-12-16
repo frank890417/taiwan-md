@@ -1,29 +1,30 @@
 ---
-title: 'Jin Enoki'
-description: 'Con una influencia acumulada de millones gracias a sus narrativas de vida en Taiwán, ella transformó «coreanos en Taiwán» de un titular de noticias a un tipo de contenido que puede verse cotidianamente.'
+title: 'Jin Zhen Gu'
+description: 'YouTuber de nacionalidad surcoreana residente en Taiwán que gestiona el canal "Han Gou Ei Jin Zhen Gu". Sin depender de agencias o sistemas de representación, utiliza el chino para convertir el idioma, la gastronomía y las interacciones sociales en narrativas de vida, transformando el concepto de "surcoreanos en Taiwán" de una narrativa de noticias aisladas a un género de contenido en constante actualización. En abril de 2026 lanzó su sencillo "A Jin Jia", incorporando en una pista de baile situaciones de "micro-colapso" cotidiano en Taiwán, como esperar demasiado tiempo en un semáforo o perder un recibo. Liberty Times la describió bajo el título "Guía de supervivencia en Taiwán", destacando su enfoque de comprender Taiwán a través de las experiencias diarias.'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
-    'Jin Enoki',
-    'Corea',
+    'Personalidades populares',
+    'Jin Zhen Gu',
+    'Corea del Sur',
     'YouTuber',
-    'coreanos en Taiwán',
-    'nuevos medios',
+    'Surcoreanos en Taiwán',
+    'Nuevos medios',
     'Taiwán',
   ]
-readingTime: 9
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/金針菇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-05-17T05:33:00Z'
-featured: false
+translatedAt: '2026-12-16T12:15:19.215446+00:00'
 ---
 
 > **Resumen en 30 segundos:** Jin Enoki no es una animadora coreana en el estadio, sino una creadora de resistencia en las plataformas digitales. Documenta su vida en Taiwán en chino y convierte «coreanos en Taiwán» en un tipo de contenido que puede seguirse a largo plazo, con una influencia que trasciende un solo vídeo o un solo evento.

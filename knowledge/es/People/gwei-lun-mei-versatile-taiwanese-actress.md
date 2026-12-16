@@ -1,6 +1,6 @@
 ---
 title: 'Gwei Lun-mei'
-description: 'Nacida en 1983 y graduada en Filología Francesa por la Universidad Tamkang, debutó en 2002 con "Blue Gate Crossing". En 2007, "Secret" la dio a conocer al gran público. En 2012, ganó el premio a la Mejor Actriz en los Golden Horse Awards y en el Asia Pacific Film Festival por "Girlfriend, Boyfriend", y consolidó su presencia en festivales internacionales con filmes como "Black Coal, Thin Ice". Es una actriz representativa del cine de autor en Taiwán.'
+description: 'Actriz de cine de autor, graduada en Francés por la Universidad Tamkang. Debutó en 2002 con la película de Easy Note, "Blue Gate Crossing". Se hizo ampliamente conocida en 2007 tras protagonizar "Secret", de Jay Chou. En 2012, ganó el premio a la Mejor Actriz en la 49.ª edición de los Premios Golden Horse y en la 55.ª edición del Asia Pacific Film Festival por "Girlfriend, Boyfriend". Con su participación en "Black Coal, Thin Ice", ganadora del Oso de Oro en el Festival de Berlín, se consolidó en el circuito de festivales internacionales. Fue nominada consecutivamente durante tres años a la Mejor Actriz en los Golden Horse y en 2020 obtuvo su cuarta nominación con "The Leg". Fuera de la pantalla, participa activamente en diversas causas, desde movimientos contra la energía nuclear hasta la defensa de los derechos de las personas sin hogar.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -9,7 +9,7 @@ tags:
     'actriz',
     'Secret',
     'festivales internacionales',
-    'actriz de método',
+    'actuación de método',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/桂綸鎂.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:e251e2c4f0adef8b'
 sourceBodyHash: 'sha256:5d6fb52db605d429'
-translatedAt: '2026-10-22T18:31:55+08:00'
+translatedAt: '2026-12-16T12:14:27.097242+00:00'
 ---
 
 # Gwei Lun-mei: una actriz de método, discreta y resiliente

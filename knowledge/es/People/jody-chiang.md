@@ -1,14 +1,14 @@
 ---
-title: 'Jiang Hui: cantante taiwanesa originaria del nakasi de Beitou'
-description: 'Jiang Hui (nombre real Jiang Shuhui, nacida en 1961 en Kaohsiung) se mudó a Taipéi con su familia a los 9 años y comenzó a cantar en el nakasi de Beitou. En 1992, su álbum «La voz del corazón tras la copa» vendió 1,16 millones de copias en Taiwán, siendo el único álbum en taiwanés en superar el millón según registros oficiales. Entre 2000 y 2003 ganó cuatro veces consecutivas el Premio Golden Melody a la mejor intérprete femenina en taiwanés, se retiró en 2015 y reapareció en 2024 en el concierto del Día Nacional en el Taipei Dome.'
+title: 'Jody Chiang: La cantante de música taiwanesa surgida del Nakasi de Beitou'
+description: 'Cantante de música taiwanesa originaria del Nakasi de Beitou, que a los 9 años se mudó de noche con su familia a Taipéi para cantar en las calles. En 1992, su álbum "Después de beber" vendió 1.16 millones de copias en Taiwán y más de 3 millones en todo el mundo, siendo el único álbum en lengua taiwanesa que ha superado el millón de copias según los registros oficiales. Entre 2000 y 2003, ganó cuatro veces consecutivas el premio a la Mejor Cantante Femenita de Música Dialectal o Taiwanesa en los Golden Melody Awards; su canción "En casa" ha sido solicitada en KTV más de 7 millones de veces. En 2015 se retiró de los escenarios, guardando su micrófono en una caja de cristal, y en 2024 confirmó que había sido diagnosticada con cáncer poco antes de sus conciertos; ese mismo octubre regresó en la gala del Día Nacional en el Taipei Dome.'
 date: 2026-03-28
 category: 'People'
 tags:
   [
-    'Jiang Hui',
+    'Jody Chiang',
     'música pop taiwanesa',
-    'Premios Golden Melody',
-    'nakasi de Beitou',
+    'Golden Melody Awards',
+    'Nakasi de Beitou',
     'cultura taiwanesa',
   ]
 subcategory: '音樂與表演'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 3
 curation: 'incubating'
 translatedFrom: 'People/江蕙.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:96851634cab2df15'
 sourceBodyHash: 'sha256:2198acf02b5a4cd9'
-translatedAt: '2026-11-02T02:23:58.016820+00:00'
+translatedAt: '2026-12-16T12:17:01.703758+00:00'
 ---
 
 # Jody Chiang: surgida de los Nakasi de Beitou, con el único álbum en taiwanés que superó el millón de copias

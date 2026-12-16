@@ -1,17 +1,17 @@
 ---
-title: 'Barbie Hsu: de una chica excéntrica y encantadora a la «reina feroz» de «dos muertas y una herida grave»'
-description: 'Debutó en 1994 con S.O.S., saltó a la fama en toda Asia en 2001 con «Meteor Garden», consolidó su etiqueta estética en 2005 con «Beauty King» y falleció en febrero de 2025 a los 48 años. Con su búsqueda extrema de la belleza combatió la falta de control de su vida, y en medio de la tormenta matrimonial dejó una declaración de «dos muertas y una herida grave» que refleja el aspecto más profundo del dilema de la mujer contemporánea.'
+title: 'Vivian Hsu: De una chica traviesa y encantadora a una reina resiliente tras «dos abortos y una grave lesión»'
+description: 'Actriz que comenzó como presentadora de programas de variedades. Debutó en 1994 con su hermana Vivian Hsu formando el grupo S.O.S. En 1997 asumió la conducción de «Entertainment Weekly». En 2001, alcanzó la fama en toda Asia interpretando a Shan Cai en «Meteor Garden». En 2005 publicó «La reina de la belleza», que se reimprimió siete veces en dos semanas con ventas superiores a las 800,000 copias, convirtiéndose en una líder de la cultura de la belleza. En 2010, tras conocer a Wang Xiaofei solo cuatro veces y salir con él durante 20 días, contrajo matrimonio de forma relámpago. En 2024, mediante una declaración titulada «diez años de matrimonio: dos abortos y una grave lesión», expuso públicamente sus dos pérdidas gestacionales y su experiencia cercana a la muerte durante el parto. Falleció en febrero de 2025 a los 48 años debido a complicaciones de gripe y neumonía.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Barbie Hsu',
+    'Vivian Hsu',
     'Big S',
     'Wang Xiaofei',
-    'Koo Jun-yup',
+    'DJ Koo',
     'Meteor Garden',
-    'Beauty King',
-    '100% Entretenimiento',
+    'La reina de la belleza',
+    'Entertainment Weekly',
   ]
 subcategory: '電影與戲劇'
 author: 'idlccp1984'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/徐熙媛.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:85fa468fad16ec09'
 sourceBodyHash: 'sha256:7ad4c339c52ad6fb'
-translatedAt: '2026-11-05T00:42:37.324434+00:00'
+translatedAt: '2026-12-16T12:13:33.833454+00:00'
 ---
 
 > **Resumen en 30 segundos:** Barbie Hsu (conocida como 大S o Da S), nacida en 1976, fue actriz, cantante y presentadora taiwanesa. En 1994 debutó junto a su hermana Dee Hsu como el dúo S.O.S. En 2001 alcanzó fama panasiática con su papel como "Shan Cai" en "Meteor Garden". En 2005, "Beauty Queen" marcó tendencia en el mundo de la belleza. Tras dos matrimonios, en 2024 sorprendió al público con una declaración que rezaba "diez años de matrimonio: dos muertos, un herido grave". El 2 de febrero de 2025 falleció a los 48 años a causa de neumonía derivada de una gripe.

@@ -1,29 +1,30 @@
 ---
 title: 'Lee Da-hye'
-description: 'De las animadoras del béisbol coreano a representante de primera línea en las ligas taiwanesas, transformó la "popularidad de visitante" en un nuevo modelo coreano de "desarrollo local a largo plazo".'
+description: 'Ex porrista de la liga coreana y popular jugadora extranjera, llegó a Taiwán con una sólida experiencia en animaciones. En 2023 se unió a las Rakuten Girls, logrando que el béisbol profesional taiwanés pusiera por primera vez a las porristas coreanas en el centro de la conversación nacional. En 2024 se trasladó a las Dragon Beauties del Wei Chuan Dragons y en 2026 continuará su labor como capitana de las ''Little Dragon Girls'', habiendo diseñado un nuevo uniforme de estilo qipao para los días temáticos de intercambio de animaciones entre su equipo y el equipo coreano LG Twins. Ella ha elevado el estándar de calidad de las presentaciones de porristas ante el público, motivando a más equipos profesionales a invertir en talento de animación internacional; la ola coreana ha pasado de los conciertos al día a día del béisbol profesional, y las porristas coreanas han pasado de ser una "visita pasajera" a "quedarse para siempre".'
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    Personajes populares,
-    Lee Da-hye,
-    Corea del Sur,
-    Animadoras,
-    Liga China de Béisbol,
-    Wei Quan Long,
-    Dragon Beauties,
+    'Personalidades populares',
+    'Lee Da-hye',
+    'Corea del Sur',
+    'Porristas',
+    'CPBL',
+    'Wei Chuan Dragons',
+    'Dragon Beauties',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 10
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: People
-translatedFrom: People/李多慧.md
-sourceCommitSha: '69b3afd91'
+readingTime: 10
+curation: 'incubating'
+translatedFrom: 'People/李多慧.md'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:5948ff9d2aa67b97'
 sourceBodyHash: 'sha256:b16f2be3d2468ceb'
-translatedAt: '2026-05-17T06:00:00Z'
-featured: false
+translatedAt: '2026-12-16T12:14:01.147830+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 2023, hizo su primera aparición oficial en un estadio taiwanés; en 2024, se unió a Wei Quan Long; en 2026, renovó como capitana de las Dragon Beauties. Lee Da-hye no es solo una animadora coreana de gran popularidad: es una señal de época. Las animadoras coreanas en Taiwán pasaron de "venir un momento" a "quedarse a largo plazo".

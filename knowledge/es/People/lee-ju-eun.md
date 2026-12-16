@@ -1,14 +1,14 @@
 ---
-title: 'Lee Ju-eun (李珠珢)'
-description: 'Desde la fiebre de la "diosa de la IA" hasta su desarrollo integral en Taiwán: su trayectoria ha redefinido la permanencia de las animadoras coreanas en la CPBL.'
+title: 'Lee Ju-eun'
+description: 'Integrante de la porra de origen surcoreano, apoyo extranjero de los Fubon Angels. En 2025 firmó un contrato de representación exclusivo con Fubon y en 2026 decidió permanecer en Taiwán para centrar su carrera profesional aquí; se mostró visiblemente emocionada al saludar a los aficionados en chino durante la conferencia de prensa de inicio de temporada. No busca realizar apariciones temporales, sino que ha integrado a Taiwán como el eje central de su trayectoria profesional. Sus movimientos se consideran un indicador clave para entender el ecosistema de los profesionales extranjeros coreanos, impulsando el modelo de estos deportistas de un «tránsito entre ambos países» hacia una «residencia prolongada en Taiwán», lo que podría ser uno de los cambios más importantes en la cultura popular deportiva de Taiwán a finales de la década de 2020.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Personalidades populares',
+    'Personalidad popular',
     'Lee Ju-eun',
-    'Corea',
-    'animadoras',
+    'Corea del Sur',
+    'Porra',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李珠珢.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:451da618ddccb297'
 sourceBodyHash: 'sha256:4b9c8f80e4d299c5'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T12:14:51.866852+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 2025, Lee Ju-eun firmó un contrato de representación integral con los Fubon Guardians, y para 2026, ha centrado sus actividades de forma más clara en Taiwán. Su importancia no radica solo en su alto tráfico de audiencia, sino en que ha impulsado la trayectoria de las colaboradoras coreanas de un modelo de "viajes de ida y vuelta" a una "permanencia prolongada en Taiwán".

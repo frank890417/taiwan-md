@@ -1,6 +1,6 @@
 ---
-title: 'Jam Hsiao (蕭敬騰)'
-description: 'Cantó en restaurantes de música folk desde los 17 años y saltó a la fama en 2007 con Super Star Avenue. Ganó el Golden Melody Award al Mejor Artista Masculino de Mandarín en 2013.'
+title: 'Jam Hsiao'
+description: 'Cantante originario de Hualien que comenzó a actuar en restaurantes de música folk a los 17 años. Se hizo famoso en 2007 tras participar en el segmento de invitados especiales de "Super Star Avenue". Al año siguiente lanzó su primer álbum y fue nominado al Mejor Artista Nuevo en los Golden Melody Awards. En 2013, ganó el premio al Mejor Artista Masculino de Mandarín en la 24.ª edición de los Golden Melody Awards por su tema "In the Name of Love". Posteriormente, formó la banda LION, que fue nominada como Mejor Grupo, protagonizó una película que le valió el premio al Mejor Actor Revelación en los Hong Kong Film Awards y ha realizado numerosas giras de conciertos en ambos lados del estrecho. Entre 2021 y 2024, realizó varios comentarios relacionados con su identidad respecto a China, lo que generó debate en ambas regiones.'
 date: 2026-03-23
 category: 'People'
 tags:
@@ -10,7 +10,7 @@ tags:
     'jazz',
     'Super Star Avenue',
     'Golden Melody Awards',
-    'Dios de la Lluvia',
+    'Dios de la lluvia',
   ]
 subcategory: '音樂與表演'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/蕭敬騰.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:355b524dbf4c0a8b'
 sourceBodyHash: 'sha256:ece7571131b43018'
-translatedAt: '2026-11-23T08:46:40+08:00'
+translatedAt: '2026-12-16T12:16:12.310994+00:00'
 ---
 
 > **Resumen en 30 segundos:** Jam Hsiao (蕭敬騰) nació en Hualien en 1987. Comenzó a cantar en restaurantes de música folk a los 17 años y alcanzó la fama en 2007 gracias al segmento de desafíos de _Super Star Avenue_; al año siguiente, firmó con Warner Music para lanzar su primer álbum. En 2013, ganó el premio al Mejor Artista Masculino de Mandarín en los Golden Melody Awards por su tema «In the Name of Love». Posteriormente, se ha desarrollado en bandas, cine, televisión y realizando giras por ambos lados del estrecho.

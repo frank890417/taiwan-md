@@ -1,9 +1,9 @@
 ---
-title: 'Sylvia Chang (張艾嘉)'
-description: 'Sylvia Chang (張艾嘉, nacida en 1953), DJ de radio a los 16 años, cantante y presentadora a los 17, rodó su primera película en 1972; ganó el Caballo de Oro a mejor actriz de reparto en 1976 con *Biyuntian* (碧雲天) y tres veces el de mejor actriz principal (1981 *Mi abuelo*, 1986 *El amor*, 2022 *Luces tenues*). Debutó como directora en 1981 con *Un día, un mes, un año* y desde entonces ha dirigido dieciséis filmes, manteniendo en paralelo las carreras de cantante, actriz y directora durante más de cincuenta años.'
+title: 'Sylvia Chang'
+description: 'Tres veces ganadora del premio Golden Horse a la mejor actriz. Comenzó como DJ de radio a los 16 años y como cantante y presentadora a los 17. En 1976 ganó el Golden Horse a la mejor actriz de reparto por "Blue Sky". Ganó el Golden Horse a la mejor actriz en 1981 por "My Grandpa", en 1986 por "Love" (la cual escribió, dirigió y protagonizó) y en 2022 por "The Last Lantern". Desde su debut como directora en 1981 con "One Day, One Month, One Year", ha dirigido dieciséis obras. En 1992 lanzó "The Price of Love", con música y letra de Jonathan Lee. Entre 2014 y 2018 se desempeñó como presidenta del comité ejecutivo del Festival Internacional de Cine de Taipei Golden Horse. En 2025 recibió el premio a la trayectoria del Far East Film Festival y el premio Camellia del Año en el Festival de Busan; sus tres premios a la mejor actriz estuvieron separados por cuarenta y un años.'
 date: 2026-03-19
 category: 'People'
-tags: ['cine', 'directora', 'actriz', 'cantante', 'guionista']
+tags: ['Cine', 'Directora', 'Actriz', 'Cantante', 'Guionista']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 4
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張艾嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:dbc2c1b2c29bf2f4'
 sourceBodyHash: 'sha256:5c090902060df973'
-translatedAt: '2026-10-23T06:08:46+08:00'
+translatedAt: '2026-12-16T12:11:17.318567+00:00'
 ---
 
 # Sylvia Chang: tres veces Caballo de Oro a mejor actriz y directora de dieciséis filmes
