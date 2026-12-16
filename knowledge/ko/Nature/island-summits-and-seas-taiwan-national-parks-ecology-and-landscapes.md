@@ -1,9 +1,9 @@
 ---
-title: '섬의 산과 바다 정상: 타이완 국가공원의 생태와 지경'
-description: '타이완 9개 국가공원의 독특한 생태계와 보존 가치를 탐구하다, 아열대 해안에서 고산 설선까지의 완전한 지경'
+title: '섬의 산과 바다, 그 정점: 대만 국립공원의 생태와 지형'
+description: '섬의 산과 바다를 지키는 보호망인 대만의 9개 국립공원과 수산 국가자연공원은 해수면부터 3,952m의 위산 주봉까지 이어지며, 육상 면적은 약 3,110km²로 전국 면적의 8.7%를 차지합니다. 컨딩은 1984년 관리처를 가장 먼저 설립했으며, 세파 국립공원은 빙하기의 유산인 대만 벚꽃연어(Taiwanese cherry salmon)를 보존하고 있습니다. 타이장 국립공원은 검은얼굴저어새의 월동지를 수호하며, 2026년 대만 전역에서 기록된 개체 수는 4,719마리로 전 세계 개체 수의 약 60%를 차지합니다. 2024년 화롄 지진으로 타로코 협곡이 큰 피해를 입었고, 기후 변화는 고산 생태계에 서식지 상승 압박을 가하고 있습니다. 이 보호망이 마주한 다음 과제는 보전, 관광, 그리고 원주민과의 공동 관리 사이에서 균형을 찾는 것입니다.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['국가공원', '생태보전', '자연지경', '생물다양성', '환경보호']
+tags: ['국립공원', '생태 보전', '자연 경관', '생물 다양성', '환경 보호']
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-18T14:37:35.553926+00:00'
+translatedAt: '2026-12-16T06:57:48.393322+00:00'
 ---
 
 # 섬의 산과 바다 정상: 타이완 국가공원의 생태와 지경

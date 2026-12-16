@@ -1,32 +1,33 @@
 ---
-title: '대만의 해양 생태'
-description: '다우족이 금기로 지켜온 바다는 오늘날 고온과 수중 소음 속에서 하얗게 변해가고 있다. 수천 년의 생태 지혜가 현대 해양 위기와 마주하는 순간'
+title: '대만 해양 생태'
+description: '흑조가 흐르는 해양 핫스팟, 대만은 약 18만 제곱킬로미터 해역에서 3,000종 이상의 어류, 380종의 산호, 38종의 고래류가 기록되어 있으나, 2024년 7월 켄딩 제3원자력발전소 배수구에서 산호 80%가 백화 현상을 겪었다. 백화 빈도도 10년에 한 번에서 5년 미만으로 단축되었다. 다우족은 비행어 철 금기를 통해 연안 어류가 휴식하게 하며, 서해안에 60마리도 안 되는 중화흰돌고래는 풍력발전 소음과 개발 사이에 끼어 어려움을 겪고 있다. 고대의 금기가 녹색 에너지 딜레마와 마주할 때, 답은 기술만이 아니라 인간과 바다의 관계를 재정의하는 것이다.'
 date: 2026-03-23
-tags:
-  - 해양 생태
-  - 구로시오 해류
-  - 산호 백화
-  - 중화백돌고래
-  - 날치 철
-  - 다우족
-  - 해양 보전
-  - 해상 풍력 발전
-  - 기후변화
-  - 해양 과학
-subcategory: '野生動物'
 category: 'Nature'
+tags:
+  [
+    '해양 생태',
+    '흑조',
+    '산호초 백화',
+    '중화흰돌고래',
+    '비행어 철',
+    '다우족',
+    '해양 보전',
+    '해상 풍력',
+    '기후 변화',
+    '해양 과학',
+  ]
+subcategory: '野生動物'
 author: 'Taiwan.md'
-readingTime: 15
 featured: false
+lastVerified: 2026-03-23
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-04-14T10:48:03+08:00'
-lastVerified: 2026-03-23
-lastHumanReview: false
+translatedAt: '2026-12-16T07:30:33.951233+00:00'
 ---
 
 # 대만의 해양 생태

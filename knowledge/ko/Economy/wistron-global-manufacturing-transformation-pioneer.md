@@ -1,22 +1,22 @@
 ---
-title: '위스톤(Wistron) - 글로벌 위탁생산의 변혁 선봉'
-description: '아서(Acer)에서 분사해 탄생한 제조 거연, 연 매출 1조 원 돌파; 2025년 최신 보고에 따르면 글로벌 2위 EMS로 도약, iPhone과 Dell 컴퓨터의 핵심 제조 파트너'
+title: '위스트론 (Wistron) - 글로벌 OEM/ODM의 변혁 선구자'
+description: '에이서(Acer)에서 분사한 제조 거물로, 2001년 임헌명(Lin Hsien-ming)이 에이서 제조 부문을 이끌고 독립했습니다. 2024년 매출은 처음으로 1조 490억 NT$를 기록하며 조 단위 시대를 열었으며, 순이익은 174억 NT$로 10년 만에 최고치를 경신했습니다. 전 세계적으로 약 8만 5천 명의 직원을 보유하고 있습니다. 2025년 보고서 기준 홍하이(Foxconn)에 이어 세계 2위의 EMS 기업이며, 대만, 중국 본토, 인도 등 7개국에 제조 기지를 두고 있습니다. 2017년부터는 첸나이에서 iPhone을 조립하고 있습니다. 글로벌 거점 확보를 통해 공급망 재편의 해자를 구축했으나, Dell과 Apple이 전체 매출의 약 55%를 차지하고 있어 고객사 집중도 완화가 향후 과제로 남아 있습니다.'
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Economy'
+tags: ['경제', '기업', '전자 제조 대행', '제조업', 'ODM']
 subcategory: '企業列傳'
-tags: ['Economy', '企業', '電子代工', '製造業', 'ODM']
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：緯創資通.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:a7fa219e195d7594'
 sourceBodyHash: 'sha256:ea0e1cf2dc2589bd'
-translatedAt: '2026-07-06T16:37:39Z'
+translatedAt: '2026-12-16T06:42:27.441967+00:00'
 ---
 
 > **30초 개요**
