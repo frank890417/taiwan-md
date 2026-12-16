@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T21:40:20+08:00",
-    "zhCommitHead": "bddf299562",
+    "lastUpdated": "2026-12-16T21:46:01+08:00",
+    "zhCommitHead": "d527195bd4",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1252,
+        "fresh": 1253,
         "stale": 6,
         "metadata_stale": 39,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "ja": {
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1248,
+        "fresh": 1249,
         "stale": 5,
         "metadata_stale": 45,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "es": {
@@ -71550,7 +71550,20 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/taiwanese-in-china.md",
+          "translatedFrom": "Society/台灣人在中國.md",
+          "sourceCommitSha": "f9c71970d5",
+          "sourceContentHash": "sha256:2e5c2038e2e3158f",
+          "sourceBodyHash": "sha256:c0635438c8b90856",
+          "translatedAt": "2026-12-16T02:45:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 26,
+          "bytes": 33842,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/taiwanese-in-china.md",
@@ -148325,8 +148338,8 @@
           "sourceContentHash": "sha256:96851634cab2df15",
           "sourceBodyHash": "sha256:2198acf02b5a4cd9",
           "translatedAt": "2026-12-16T12:10:11.579820+00:00",
-          "translationLastCommit": "fae89929",
-          "translationLastModified": "2026-11-02T13:40:13+08:00",
+          "translationLastCommit": "d527195b",
+          "translationLastModified": "2026-12-16T21:40:20+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 6959,
@@ -153035,8 +153048,8 @@
           "sourceContentHash": "sha256:398062ea81af2d60",
           "sourceBodyHash": "sha256:d5c1056d26e4744b",
           "translatedAt": "2026-12-16T12:12:26.053955+00:00",
-          "translationLastCommit": "4aa82bf2",
-          "translationLastModified": "2026-11-23T11:58:24+08:00",
+          "translationLastCommit": "d527195b",
+          "translationLastModified": "2026-12-16T21:40:20+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 3775,
@@ -157283,8 +157296,8 @@
           "sourceContentHash": "sha256:3d7fccce1bbb6e47",
           "sourceBodyHash": "sha256:501cc28a481912c5",
           "translatedAt": "2026-12-16T12:09:18.484817+00:00",
-          "translationLastCommit": "15a32472",
-          "translationLastModified": "2026-11-05T08:41:34+08:00",
+          "translationLastCommit": "d527195b",
+          "translationLastModified": "2026-12-16T21:40:20+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 9368,
@@ -159321,8 +159334,8 @@
           "sourceContentHash": "sha256:1893791073a1e549",
           "sourceBodyHash": "sha256:c10dde5e8f5a2f8e",
           "translatedAt": "2026-12-16T12:10:50.104862+00:00",
-          "translationLastCommit": "b28c5d82",
-          "translationLastModified": "2026-10-10T22:51:31+08:00",
+          "translationLastCommit": "d527195b",
+          "translationLastModified": "2026-12-16T21:40:20+08:00",
           "inferred": false,
           "footnoteDefs": 1,
           "bytes": 6024,
@@ -243360,7 +243373,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Culture/ancestral-spirits.md",
+          "translatedFrom": "Culture/祖靈.md",
+          "sourceCommitSha": "2458b9d641",
+          "sourceContentHash": "sha256:8393cb8a0e436635",
+          "sourceBodyHash": "sha256:0f05546e222be139",
+          "translatedAt": "2026-12-16T02:45:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 37590,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/ancestral-spirits.md",

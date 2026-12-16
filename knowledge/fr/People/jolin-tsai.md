@@ -1,6 +1,6 @@
 ---
-title: 'Jolin Tsai (Tsai Yi-lin)'
-description: "Championne de « New Voice Battle » en 1998, elle est devenue une icône de la pop mandarine grâce à ses albums et tournées ; 〈Rose Boy〉 lui a valu trois prix de chanson de l'année aux Golden Melody Awards."
+title: 'Jolin Tsai'
+description: "Chanteuse de naissance Tsai Yi-ling, elle a remporté le championnat de la catégorie chant lors du concours « New Voice Battle » en 1998. Après la sortie de son premier album « 1019 » en 1999, sa carrière s'est étendue sur plus de vingt ans avec des albums et des tournées mondiales allant de « Watch Me 72 Changes » et « Dancing Diva » à « PEI », puis « Ugly Beauty » et « Pleasure ». Passionnée par la pâtisserie, elle a même remporté un prix lors d'un concours de gâteaux en pâte à sucre. Elle a remporté neuf Golden Melody Awards au cours de sa carrière : les titres « Today I Want to Marry You », « The Great Artist » et « Rose Boy » lui ont valu trois fois le prix de la chanson de l'année. Elle a été nommée cinq fois pour le prix de la meilleure chanteuse de musique Mandopop, en remportant deux fois ce titre : une première fois en 2007 avec « Dancing Diva », et une seconde fois en 2026 avec « Pleasure »."
 date: 2026-03-24
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-10-23
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/蔡依林.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:398062ea81af2d60'
 sourceBodyHash: 'sha256:d5c1056d26e4744b'
-translatedAt: '2026-11-23T08:46:41+08:00'
+translatedAt: '2026-12-16T12:13:06.962647+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 1998, elle remporte la catégorie chant de « New Voice Battle ». L'année suivante, elle signe avec Universal Music et publie _1019_. Au cours des vingt années suivantes, ses albums se succèdent et ses tournées s'étendent de _J1_ à _Pleasure_. En 2019, 〈Rose Boy〉 (Méi gui shào nián) lui permet de remporter pour la troisième fois le prix de la chanson de l'année aux Golden Melody Awards.
