@@ -1,6 +1,6 @@
 ---
 title: 'Lai He: "Mazu Changhua" yang Mengenakan Pakaian Lokal, dan Timbangan yang Tak Pernah Berkompromi'
-description: 'Bapak Sastra Baru Taiwan yang menyelamatkan nyawa dengan pisau bedah dan mengkritik ketidakadilan dengan pena. Selama masa penjajahan Jepang, ia selalu mengenakan pakaian lokal dan berdiri di sisi rakyat kecil, sehingga sangat dihormati oleh penduduk Changhua sebagai "Mazu Changhua". Setiap malam Tahun Baru Imlek, ia membakar catatan utang pasien yang miskin. Ia menulis puisi baru pertama melalui Insiden Petani Tebu Erlin, menggunakan karya 〈Sebuah Timbangan〉 untuk mengkritik kekerasan hukum kolonial, dan 〈Ratapan Negeri Selatan〉 untuk mengenang Insiden Wushe. Sepanjang hidupnya, ia menjadi saksi penderitaan kolonial selama setengah abad, dan karyanya hingga kini tetap menjadi simbol budaya Taiwan dalam melawan kekerasan kekuasaan.'
+description: 'Bapak Sastra Baru Taiwan yang menyelamatkan nyawa dengan pisau bedah dan mengkritik ketidakadilan dengan pena; ia mengenakan pakaian lokal selama masa penjajahan Jepang untuk membela rakyat kecil, sehingga dihormati sebagai "Mazu Changhua".'
 date: 2026-04-28
 category: 'People'
 tags:
@@ -17,104 +17,110 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-28
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/lai-ho-public-order-police-law-incident-release.webp'
 imageCredit: '吳慶堂／旭周寫真館（賴和紀念館提供） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%85%A7.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/賴和.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:3c703a9a3c1bb21e'
+sourceCommitSha: '43bbc8d023'
+sourceContentHash: 'sha256:32068e9af2da13dc'
 sourceBodyHash: 'sha256:12da8a5e75f1d767'
-translatedAt: '2026-11-27T02:22:56.781800+00:00'
+translatedAt: '2026-12-16T02:46:05+08:00'
 ---
 
-> **Ringkasan 30 Detik:** Lai He (1894-1943) adalah dokter-sastrawan paling berpengaruh pada masa pendudukan Jepang. Satu tangannya memegang skalsel menyelamatkan orang miskin, dihormati sebagai "Mazu Changhua" dan "Xianzi He"; tangan yang lain memegang pena memulai sastra bahasa rakyat Taiwan, mengkritik ketidakadilan kolonial. Hidupnya mencerminkan perjuangan dan martabat orang Taiwan di bawah pemerintahan Jepang, terutama tradisi tahunan membakar surat utang pasien di malam Tahun Baru, serta tulisan di penjara, yang hingga kini tetap menjadi teladan etika medis dan semangat kemanusiaan Taiwan.
+> **Ringkasan 30 Detik:** Lai He (1894–1943) adalah dokter sekaligus penulis paling berpengaruh pada masa penjajahan Jepang. Dengan satu tangan ia menggunakan pisau bedah untuk mengobati rakyat miskin, sehingga dihormati sebagai "Mazu Changhua" dan "He-zai Hsien"; dengan tangan lainnya ia menggunakan pena untuk merintis sastra vernakular Taiwan dan mengkritik ketidakadilan pemerintahan kolonial. Hidupnya merupakan mikrokosmos dari perjuangan dan martabat orang Taiwan di bawah kekuasaan Jepang, terutama tindakan mulianya membakar surat utang pasien setiap malam Tahun Baru Imlek, serta tulisan-tulisannya di dalam penjara yang hingga kini tetap menjadi teladan etika medis dan semangat humanisme Taiwan.
 
-「Dunia tidak mengizinkan keberadaan kekuasaan, pahlawan wajib berperang demi keadilan.」[^1]
+"Dunia tidak mengizinkan kekuasaan eksis tanpa batas, pejuang harus berjuang demi keadilan."[^1]
 
-8 Desember 1941, hari ledakan Peristiwa Pearl Harbor, seorang dokter di Kota Changhua yang berkumis delapan, memakai _baju pulau_ (pakaian tradisional ringan khas Taiwan), tanpa alasan apapun dibawa pergi oleh _kenpeitai_ Jepang. Ini kali kedua ia masuk penjara. Di dalam sel, ia menuliskan _Harian Penjara_ di kertas kasar, penuh tekanan dan renungan.
+Pada 8 Desember 1941, tepat pada hari pecahnya Insiden Pearl Harbor, seorang dokter dengan kumis tipis yang mengenakan _běndǎo shān_ (pakaian tradisional Taiwan yang ringan) di Kota Changhua dibawa oleh polisi militer Jepang tanpa alasan yang jelas. Ini adalah kali kedua ia dipenjara dalam hidupnya. Di dalam penjara, ia menuliskan _Catatan Harian Penjara_ yang penuh dengan tekanan dan perenungan menggunakan kertas kasar.
 
-Dokter ini bernama Lai He, namun identitas yang lebih dikenal adalah "Bapak Sastra Baru Taiwan".
+Dokter ini bernama Lai He (賴和), namun identitasnya yang lebih dikenal luas adalah sebagai "Bapak Sastra Baru Taiwan".
 
-### Di Ruang Praktek "Mazu Changhua": Kebangkitan Seorang Dokter dari Chiayai ke Xiamen
+### "Mazu Changhua" di Ruang Praktik: Kebangkitan Sang Tabib dari Chiayi hingga Xiamen
 
-1914, setelah lulus dari Sekolah Medis Pemerintahan Jenderal Gubernur Taiwan, Lai He magang di Taipei, lalu bekerja di Rumah Sakit Chiayi Pemerintahan Jenderal Gubernur Taiwan (sekarang cikal bakal Rumah Sakit Chiayi Kementerian Kesehatan dan Kesejahteraan) antara 1914–1915.[^2] 1918, ia pergi ke Rumah Sakit Bo'ai Gulangyu Xiamen sebagai tenaga medis, menyaksikan gelombang pemikiran Gerakan 4 Mei dan realitas masyarakat Tiongkok, lalu pulang ke Taiwan 1919 membuka "Klinik Lai He" di Changhua.[^3]
+Pada tahun 1914, setelah lulus dari Sekolah Kedokteran Pemerintah Umum Taiwan, Lai He menjalani magang di Taipei dan bekerja di Rumah Sakit Chiayi Pemerintah Umum Taiwan (pendahulu dari Rumah Sakit Chiayi Kementerian Kesehatan dan Kesejahteraan) antara tahun 1914 hingga 1915.[^2] Pada tahun 1918, ia pergi jauh ke Rumah Sakit Bo'ai di Pulau Gulangyu, Xiamen untuk bertugas sebagai dokter, di mana ia mengalami langsung arus pemikiran Gerakan 4 Mei dan realitas sosial Tiongkok. Setelah kembali ke Taiwan pada tahun 1919, ia membuka "Klinik Lai He" di Changhua.[^3]
 
-Di era kolonial dengan tingkatan kelas yang kaku, Lai He memilih melepas jas, rutin memakai _baju pulau_ — ini bukan sekadar gaya busana, melainkan sikap politik menolak birokrasi kolonial, berdiri di sisi rakyat bawah.[^4]
+Di era kolonial yang memiliki hierarki kelas yang ketat, Lai He memilih untuk menanggalkan setelan jas dan secara konsisten mengenakan _běndǎo shān_. Ini bukan sekadar gaya berpakaian, melainkan sebuah pernyataan politik untuk menolak sistem birokrasi kolonial dan berdiri di sisi rakyat jelata.[^4]
 
-Warga setempat memanggilnya "Mazu Changhua", "Xianzi He", atau "Hua Tuo Reinkarnasi". Yang paling menyentuh: setiap malam Tahun Baru, ia membakar tagihan medis pasien miskin, agar mereka "tanpa hutang menyambut Tahun Baru". Pernah ada pasien datang malam Tahun Baru ingin membayar, ia tersenyum: "Surat utangnya sudah dibakar, tidak usah dibayar."[^5] Di samping klinik ada "Linbaoguan" (rumah pengemis), ia sering mengundang penyair keliling tua memainkan kecapi bulan, menyalin lagu rakyat seperti 〈Sin-yiu It Koa-si〉 (tentang Pemberontakan Dai Wan-sheng), memadukan praktik medis dengan pelestarian budaya.[^6]
+Masyarakat setempat menghormatinya dengan sebutan "Mazu Changhua", "He-zai Hsien", atau "Hua Tuo yang Reinkarnasi". Hal yang paling menyentuh hati adalah tradisinya setiap malam sebelum Tahun Baru Imlek: membakar tagihan medis pasien yang miskin agar mereka dapat "merayakan tahun baru tanpa utang". Pernah ada pasien yang datang terburu-buru pada malam Tahun Baru untuk melunasi utang, ia hanya tersenyum dan berkata: "Surat utangnya sudah dibakar, tidak perlu dibayar tidak apa-apa."[^5] Di samping kliniknya terdapat "Lín bǎo guǎn" (rumah pengemis), di mana ia sering mengundang penyair keliling tua untuk memainkan alat musik _yuèqín_, serta menyalin lagu-lagu rakyat seperti 〈Xīnyǒu yī gēshī〉 (tentang pemberontakan Dai Wan-sheng), memadukan praktik medis dengan pelestarian budaya secara erat.[^6]
 
-### Timbangan Tradisional yang Patah: Gemuruh Sastra Pasca Peristiwa Erlin
+### Timbangan yang Patah: Raungan Sastra Pasca Insiden Erlin
 
-Sastra Lai He selalu erat kaitannya dengan peristiwa sejarah konkret. 1925 meletus "Peristiwa Petani Tebu Erlin", petani menentang penindasan perkumpulan gula ditindas polisi, memicu ia menulis puisi baru pertama 〈Korban di Bawah Kesadaran〉.[^7] 〈Satu "Timbangan Tradisional"〉 terbit Februari 1926, menjadi representasi semangat perlawanan itu.
+Karya sastra Lai He selalu terikat erat dengan peristiwa sejarah yang nyata. Ketika "Insiden Petani Tebu Erlin" meletus pada tahun 1925—di mana para petani melawan eksploitasi perusahaan gula namun ditekan oleh polisi—hal ini memicu dirinya menulis puisi baru pertama berjudul 〈Sacrifice under Awakening〉 (Pengorbanan di Bawah Kesadaran).[^7] Puisi 〈Yi gān "chēng zǎi"〉 (Sebuah Timbangan) yang diterbitkan pada Februari 1926 merupakan representasi dari semangat perlawanan tersebut.
 
-Timbangan tradisional yang dipatahkan polisi patroli dalam cerita, melambangkan kekerasan kekuasaan kolonial yang sembarangan memanipulasi hukum.[^8] Lai He di catatan akhir menyebut, karya ini terpengaruh dalam 〈Crainquebille〉 karya Anatole France, namun ia mentransformasikannya ke pengalaman lokal Taiwan, menampilkan "perlawanan orang lemah".[^9]
+Timbangan yang dipatahkan oleh polisi dalam cerita tersebut melambangkan kekerasan penjajah yang memanipulasi hukum dan kekuasaan secara sewenang-wenang.[^8] Dalam kata pengantarnya, Lai He menyebutkan bahwa karya ini sangat dipengaruhi oleh penulis Prancis Anatole France dalam karyanya _Cragbe_, namun ia mentransformasikannya ke dalam pengalaman lokal Taiwan untuk menunjukkan "perlawanan kaum lemah".[^9]
 
-Lagi pula, puisi panjang 〈Ratap Tangis Selatan〉 diterbitkan April 1931 di _Taiwan Shinminpo_ dengan nama pena "Andersen", merupakan karya penting meratapi Peristiwa Musha, mengadili kekerasan kolonial.[^10]
+Selain itu, puisi panjang 〈Elegy of the Southern Kingdom〉 (Ratapan Negeri Selatan) yang diterbitkan pada April 1931 dengan nama pena "An Dū Shēng" di _Taiwan Xinmin Bao_, merupakan karya penting yang meratapi Insiden Wushe dan mengecam kekerasan kolonial.[^10]
 
-### 〈Maju〉: Ketenangan di Kegelapan dan Kekhawatiran Terhadap Perpecahan Kiri-Kanan
+### 〈Maju〉: Kesadaran dalam Kegelapan dan Kekhawatiran akan Perpecahan
 
-Pada tahun 1927, Persatuan Kebudayaan Taiwan menghadapi perpecahan kiri-kanan yang parah. Sebagai pengurus Persatuan Kebudayaan, Lai He sangat khawatir tentang pengurasan tenaga internal gerakan. Dalam esai 〈Qian Jin〉, ia menulis dengan gaya fabel:
+Pada tahun 1927, Asosiasi Kebudayaan Taiwan menghadapi perpecahan ideologi kiri-kanan yang serius. Sebagai dewan direksi Asosiasi, Lai He merasa sangat khawatir dengan konsumsi energi internal dalam gerakan tersebut. Dalam esainya yang berjudul 〈Qiánjìn〉 (Maju), ia menulis dengan gaya alegori:
 
-「Di tengah kegelapan ini, ternyata tidak ada kemungkinan untuk tidak maju ke depan. Kita tidak tahu keberanian dari mana datang, yang justru membuat kita tanpa rasa takut, menuju jalan yang tidak diketahui.」[^11]
+"Di tengah kegelapan ini, bahkan tidak ada kemungkinan untuk tidak melangkah maju. Kita tidak tahu dari mana keberanian itu berasal, yang membuat kita mampu melangkah menuju jalan yang tidak diketahui tanpa rasa takut sedikit pun."[^11]
 
-Pada akhir cerita, dua orang berpisah jalan, melambangkan perbedaan jalan di antara intelektual dalam perjuangan. Ia menyerukan persatuan, menghindari konsumsi tenaga terbatas. [^12] Perhatian ini juga tercermin dalam bimbingannya bagi penulis muda, seperti Yang Kui, Wang Shilang, Lu Heruo, Wu Zhuoliu, Ye Shitao, yang semuanya pernah menerima bimbingan dan perhatiannya. [^13]
+Akhir cerita di mana dua orang berpisah jalan melambangkan perbedaan garis perjuangan di antara kaum intelektual. Ia menyerukan persatuan untuk menghindari pemborosan kekuatan yang terbatas akibat konflik internal.[^12] Kepedulian ini juga tercermin dalam dukungannya terhadap penulis generasi berikutnya; tokoh-tokoh seperti Yang Kuí, Wang Shī-láng, Lǚ Hè-ruò, Wú Zhuó-liú, dan Yè Shí-táo semuanya pernah menerima bimbingan dan perhatian darinya.[^13]
 
-### Bahasa dan Identitas: Menjahit 'Bahasa Taiwan' di Tengah Retakan
+### Bahasa dan Identitas: Menjahit Bahasa Taiwan di Tengah Celah
 
-Lai He yang menerima pendidikan Han tradisional, di bawah pelatihan kedokteran modern Barat dan konteks kolonial, selalu mengeksplorasi di antara 'Bahasa Taiwan' dan Bahasa Tionghoa Vernakular (Baihua). Saat menciptakan karya, ia sering berpikir dalam Hanwen, menulis dalam Bahasa Mandarin, lalu dengan sengaja memasukkan kosakata Bahasa Min Nan (Bahasa Taiwan) seperti 「稱仔、贌、刻虧」, berusaha mendekati bahasa sehari-hari dan pengalaman hidup rakyat Taiwan. [^14]
+Sebagai seseorang yang mendapat pendidikan Konfusianisme tradisional, Lai He terus mengeksplorasi antara "Bahasa Tulisan Taiwan" (_Taiwan-huà wén_) dan bahasa vernakular Tiongkok di tengah pelatihan medis Barat modern dan konteks kolonial. Saat berkarya, ia sering berpikir dalam bahasa Mandarin klasik, menulis dalam dialek Beijing, lalu secara sengaja memasukkan kosakata Hokkien (Bahasa Taiwan) seperti _chēng zǎi_, _yíng_, dan _kè kuī_ untuk mendekatkan karyanya dengan bahasa sehari-hari dan pengalaman hidup rakyat Taiwan.[^14]
 
-| Karya Penting      | Tanggal Terbit | Tema Inti & Kaitan Sejarah                                                                    |
-| ------------------ | -------------- | --------------------------------------------------------------------------------------------- |
-| 〈鬥鬧熱〉         | 1926.01        | Mengkritik kebiasaan feodal dan pemborosan, menggambarkan wajah nyata kehidupan lapisan bawah |
-| 〈一桿「稱仔」〉   | 1926.02        | Kritik kekerasan hukum, respons pasca peristiwa petani tebu Erlin                             |
-| 〈蛇先生〉         | 1930.01        | Konflik kedokteran modern dan kepercayaan rakyat, kritik sosial                               |
-| 〈南國哀歌〉       | 1931.04        | Mengenang peristiwa Musha, pujangga protes panjang penting masa kolonial Jepang               |
-| 〈善訟的人的故事〉 | 1934.12        | Sindiran terhadap sistem hukum kolonial yang mengeksploitasi rakyat                           |
+| Karya Penting                                                         | Tanggal Terbit | Tema Utama & Hubungan Sejarah                                                         |
+| :-------------------------------------------------------------------- | :------------- | :------------------------------------------------------------------------------------ |
+| 〈Dòu nàorè〉 (Keramaian)                                             | 1926.01        | Mengkritik adat feodal dan pemborosan, menggambarkan realitas kehidupan rakyat jelata |
+| 〈Yi gān "chēng zǎi"〉 (Sebuah Timbangan)                             | 1926.02        | Kritik terhadap kekerasan hukum, respons terhadap Insiden Petani Tebu Erlin           |
+| 〈Shé xiānsheng〉 (Tuan Ular)                                         | 1930.01        | Konflik antara medis modern dan kepercayaan rakyat, kritik sosial                     |
+| 〈Nánguó āigē〉 (Ratapan Negeri Selatan)                              | 1931.04        | Meratapi Insiden Wushe, puisi protes penting pada masa penjajahan Jepang              |
+| 〈Shàn sòng de rén de gùshì〉 (Kisah Orang yang Menuntut dengan Adil) | 1934.12        | Satir terhadap eksploitasi sistem hukum kolonial terhadap rakyat                      |
 
-### Kenangan Pahlawan: Ikon Sastra yang Diberkatakan di Zhonglie Ci
+### Gema Sang Pejuang: Totem Sastra di Kuil Pahlawan
 
-Pada 31 Januari 1943, Lai He meninggal dunia karena penyakit jantung, berusia 49 tahun (50 tahun menurut hitungan usia tradisional). Ia lahir pada 1894, tahun Taiwan diserahkan ke Jepang, dan meninggal dua tahun sebelum kekalahan Jepang, menyaksikan sepenuhnya penderitaan kolonial selama setengah abad. Dalam wasiatnya, ia dengan rendah hati menyebut karyanya 「沒什麼價值，燒掉也沒關係」。[^15]
+Pada 31 Januari 1943, Lai He wafat karena penyakit jantung pada usia 49 tahun (usia tradisional 50 tahun). Ia lahir pada tahun 1894, tahun ketika Taiwan diserahkan kepada Jepang, dan wafat dua tahun sebelum kekalahan Jepang; hidupnya menjadi saksi penuh atas setengah abad penderitaan kolonial. Dalam wasiatnya, ia dengan rendah hati menyebut karyanya "tidak memiliki nilai apa pun, tidak masalah jika dibakar".[^15]
 
-Pasca perang, Lai He dikirimkan ke Zhonglie Ci pada 1951, dikeluarkan pada 1958 karena alasan politik, dan dikembalikan setelah rehabilitasi pada 1984. [^16] Kini di kaki Gunung Bagua di Changhua, 'Dinding Puisi Lai He' (terdiri dari seratus pelat baja) mengukir karyanya, dan setiap tahun 'Hari Lai He' tetap diadakan untuk melanjutkan semangatnya. [^17]
+Pasca-perang, Lai He dimasukkan ke dalam Kuil Pahlawan (Zhonglie Ci) pada tahun 1951, dikeluarkan karena alasan politik pada tahun 1958, dan dipulihkan kembali setelah rehabilitasi pada tahun 1984.[^16] Saat ini, "Dinding Puisi Lai He" (terdiri dari seratus pelat baja) di kaki Gunung Bagua, Changhua, mengukir karya-karyanya, dan kegiatan "Hari Lai He" masih terus diadakan setiap tahun untuk melanjutkan semangatnya.[^17]
 
-📝 **Catatan Kurator**: Kisah Lai He memberitahu kita, bahwa perjuangan terkuat bukanlah senjata, melainkan belas kasih terhadap sesama dan keinginan akan keadilan yang tidak pernah padam. Tulisan dan sosoknya sebagai 'Bun-sam-sann' (dokter rakyat), telah menjadi DNA sastra Taiwan, memungkinkan generasi mendatang untuk tetap berani maju di tengah kegelapan.
+📝 **Catatan Kurator**: Kisah Lai He mengajarkan kita bahwa perlawanan terkuat bukanlah senjata, melainkan belas kasih terhadap sesama manusia dan keinginan yang tak pernah padam akan keadilan. Tulisan dan citra dirinya yang mengenakan pakaian lokal telah menjadi DNA sastra Taiwan, memberikan keberanian bagi generasi penerus untuk tetap maju di tengah kegelapan.
+
+### Bacaan Lanjutan
+
+- [Gerakan Sastra Baru Taiwan](/id/culture/taiwan-new-literature-movement) — Gerakan tempat Lai He bernaung: _Taiwan Qingnian_, debat Zhang Wo-jun, hingga perdebatan bahasa Taiwan dan penghapusan kolom bahasa Mandarin klasik.
+- [Sastra Masa Penjajahan Jepang](/id/art/taiwanese-literature-during-japanese-rule) — Konteks keseluruhan sastra Taiwan tahun 1895–1945.
+- [Chiang Wei-shui](/id/people/chiang-wei-shui) — Dokter dan aktivis sosial pada era yang sama, tokoh inti lainnya dalam Asosiasi Kebudayaan.
 
 ### Referensi
 
-[^1]: [Lai He 〈Wu Ren〉 (Halaman Penulis Wikisumber)](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Puisi lirik 7 karakter, "Dunia tidak mengizinkan keberadaan kekuasaan, pahlawan seharusnya berperang demi keadilan" berasal dari puisi ini. Penerbitan asli di koran dan tahun terbit perlu diverifikasi: Wikisumber hanya mencantumkannya di rentang 1918–1943 tanpa tanggal, catatan ini awalnya menulis "《Taiwan Minbao》1925" tetapi tautan tersebut tidak mendukung tahun tersebut, dihapus pada 2026-10-24 (issue #1897). Untuk menentukan tahun, silakan cek 《Lai He Quanji》 atau Yayasan Pendidikan Lai He.
+[^1]: [Lai He 〈Wú rén〉 (Halaman Penulis di Wikisource)](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Puisi _qī yán lǜ shī_, kalimat "Dunia tidak mengizinkan kekuasaan eksis tanpa batas, pejuang harus berjuang demi keadilan" berasal dari sini. Tahun terbit asli masih dalam penelitian: Wikisource hanya mencantumkannya dalam rentang 1918–1943 tanpa tanggal pasti; catatan ini sebelumnya menulis "Taiwan Minbao 1925" tetapi tautan tersebut tidak mendukung tahun tersebut, dihapus pada 2026-10-24 (issue #1897). Untuk kepastian tahun, silakan merujuk ke _Kumpulan Lengkap Lai He_ atau Yayasan Kebudayaan dan Pendidikan Lai He.
 
-[^8]: [Ye Shitao 《Taiwan Wenxue Shigang》 (Penerbit Avant-Garde, 1987)](https://search.worldcat.org/title/16894890) — Karya sistematis pertama dalam sejarah sastra Taiwan, menggambarkan 〈Yi Gan Cheng Zi〉 sebagai karya representatif kritik terhadap kekerasan hukum kolonial.
+[^8]: [Yè Shí-táo, _Taiwan Wenxue Shigang_ (Penerbit Qianwei, 1987)](https://search.worldcat.org/title/16894890) — Karya sistematis pertama mengenai sejarah sastra Taiwan, mendeskripsikan 〈Yi gān chēng zǎi〉 sebagai karya representatif kritik kekerasan hukum kolonial.
 
-[^9]: [Lai He 〈Yi Gan "Cheng Zi"〉 Houji, 1926](https://zh.wikisource.org/zh-hant/%E4%B8%80%E6%A1%BF%E2%80%9C%E7%A8%B1%E4%BB%94%E2%80%9D) — Lai He sendiri menceritakan inspirasi dari karya Prancis 〈Kela Gebi〉 bagi karya ini.
+[^9]: [Kata Pengantar Lai He untuk 〈Yi gān "chēng zǎi"〉, 1926](https://zh.wikisource.org/zh-hant/%E4%B8%80%E6%A1%BF%E2%80%9C%E7%A8%B1%E4%BB%94%E2%80%9D) — Pernyataan Lai He mengenai pengaruh _Cragbe_ karya Anatole France terhadap karya ini.
 
-[^17]: [Dinas Kebudayaan Kabupaten Changhua: Jalur Sastra Bagua Shan dan Dinding Puisi Lai He](https://www.bocach.gov.tw/) — Ratusan pelat baja mengukir karya Lai He, setiap tahun "Hari Lai He" melanjutkan semangatnya.
+[^17]: [Biro Kebudayaan Kabupaten Changhua: Jalur Sastra Gunung Bagua dan Dinding Puisi Lai He](https://www.bocach.gov.tw/) — Seratus pelat baja mengukir karya Lai He, semangatnya dilanjutkan setiap "Hari Lai He".
 
-[^11]: [Lai He Prosa 〈Qian Jin〉, 《Taiwan Minbao》 1928](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Menggunakan gaya dongeng untuk menulis kekhawatiran tentang pecahnya Persatuan Kebudayaan, berteriak meminta persatuan untuk menghindari pengeluaran tenaga internal.
+[^11]: [Esai Lai He 〈Qiánjìn〉, _Taiwan Minbao_ 1928](https://zh.wikisource.org/zh-hant/Author:%E8%B3%B4%E5%92%8C) — Menggunakan gaya alegori untuk menulis tentang kekhawatiran perpecahan Asosiasi Kebudayaan, menyerukan persatuan demi menghindari konflik internal.
 
-[^15]: [Lin Ruiming 《Lai He Yu Taiwan Xin Wenxue Yundong》 (Penerbit Avant-Garde)](https://search.worldcat.org/title/35884019) — Karya klasik penelitian Lai He, berisi wasiat "Tidak ada nilai, dibakar juga tidak apa-apa" sebagai ungkapan kerendahan hati.
+[^15]: [Lín Ruì-míng, _Lai He yǔ Taiwan Xinwenxue Yundòng_ (Penerbit Qianwei)](https://search.worldcat.org/title/35884019) — Karya studi klasik tentang Lai He, mencakup wasiat rendah hati "tidak memiliki nilai apa pun, tidak masalah jika dibakar".
 
-[^12]: [Soka Gakkai Taiwan 〈Lai He: Manusiawi yang Bertindak〉](https://www.twsgi.org.tw/index-author.php?author_id=129) — Kolom kritik sastra Lai He: lihat isi tautan asli untuk detailnya.
+[^12]: [Soka Gakkai Taiwan 〈Lai He: Humanis yang Bertindak〉](https://www.twsgi.org.tw/index-author.php?author_id=129) — Kolom kritik sastra Lai He: lihat detail dalam teks tautan asli.
 
-[^2]: [Lai He — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B3%B4%E5%92%8C) — Riwayat hidup 1894-1943 + lulus sekolah kedokteran + magang di Rumah Sakit Chiayi dan data dasar lainnya.
+[^2]: [Lai He — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B3%B4%E5%92%8C) — Data dasar biografi 1894-1943 + lulus sekolah kedokteran + magang di Rumah Sakit Chiayi, dll.
 
-[^3]: [Kenangan Taiwan — Perpustakaan Nasional](https://tm.ncl.edu.tw/) — + [Open Museum Koleksi Lai He](https://openmuseum.tw/muse/digi_object/c1553216db10682602d4f7eb307f6917) — Catatan pekerjaan di Rumah Sakit Bo'ai Gulangyu Xiamen tahun 1918.
+[^3]: [Memori Taiwan — Perpustakaan Nasional](https://tm.ncl.edu.tw/) — + [Koleksi Open Museum Lai He](https://openmuseum.tw/muse/digi_object/c1553216db10682602d4f7eb307f6917) — Catatan masa tugas di Rumah Sakit Bo'ai, Xiamen, Gulangyu tahun 1918.
 
-[^4]: [Situs Web Resmi Yayasan Pendidikan Lai He](https://www.laiho.org.tw/) — Catatan ekspresi politik melalui gaya pakaian baju pulau asli.
+[^4]: [Situs Resmi Yayasan Kebudayaan dan Pendidikan Lai He](https://www.laiho.org.tw/) — Catatan pernyataan politik melalui gaya berpakaian _běndǎo shān_.
 
-[^5]: [Yayasan Pendidikan Lai He: Kisah Lisan Kebiasaan Membakar Tagihan](https://www.laiho.org.tw/) — "Mazu Changhua" "Xian Hezi" setiap tahun Malam Tahun Baru membakar surat utang pasien miskin.
+[^5]: [Yayasan Kebudayaan dan Pendidikan Lai He: Penuturan lisan tradisi membakar tagihan](https://www.laiho.org.tw/) — "Mazu Changhua" dan "He-zai Hsien" setiap malam Tahun Baru Imlek membakar surat utang pasien miskin.
 
-[^6]: [Yayasan Pendidikan Lai He: Linbao Guan dan Peduli Sosial](https://www.laiho.org.tw/) — "Linbao Guan" di samping klinik mengundang penyair pengembara tua menyalin lagu rakyat seperti 〈Xinyou Yige Shi〉.
+[^6]: [Yayasan Kebudayaan dan Pendidikan Lai He: Lín bǎo guǎn dan kepedulian sosial](https://www.laiho.org.tw/) — "Lín bǎo guǎn" di samping klinik mengundang penyair keliling tua untuk menyalin lagu rakyat seperti 〈Xīnyǒu yī gēshī〉.
 
-[^7]: [Museum Digital Sastra Gula Taiwan: Peristiwa Erlin dan 〈Juewu Xia De Xisheng〉](https://jiayichinese.pixnet.net/blog/posts/8041877028) — Peristiwa petani tebu Erlin tahun 1925 memicu puisi baru pertama Lai He.
+[^7]: [Museum Sastra Digital Industri Gula Taiwan: Insiden Erlin dan 〈Sacrifice under Awakening〉](https://jiayichinese.pixnet.net/blog/posts/8041877028) — Insiden Petani Tebu Erlin tahun 1925 memicu puisi baru pertama Lai He.
 
-[^10]: [〈Nanguo Aige〉 — Wikisumber](https://zh.wikisource.org/zh-hant/%E5%8D%97%E5%9C%8B%E5%93%80%E6%AD%8C) — 25-04-1931 + 02-05-1931 diterbitkan di 《Xinminbao Taiwan》, puisi panjang mengkhianati peristiwa Wushe.
+[^10]: [〈Nánguó āigē〉 (Ratapan Negeri Selatan) — Wikisource](https://zh.wikisource.org/zh-hant/%E5%8D%97%E5%9C%8B%E5%93%80%E6%AD%8C) — Diterbitkan pada 25-04-1931 dan 02-05 di _Taiwan Xinmin Bao_, puisi panjang untuk meratapi Insiden Wushe.
 
-[^13]: [Ye Shitao 《Taiwan Wenxue Shigang》 — Catatan Membimbing Generasi Muda](https://search.worldcat.org/title/16894890) — Catatan Lai He membimbing penulis generasi muda seperti Yang Kui / Wang Shilang / Lu Heruo / Wu Zhuoliu / Ye Shitao.
+[^13]: [Yè Shí-táo, _Taiwan Wenxue Shigang_ — Catatan dukungan terhadap generasi penerus](https://search.worldcat.org/title/16894890) — Catatan Lai He membimbing penulis generasi berikutnya seperti Yang Kuí / Wang Shī-láng / Lǚ Hè-ruò / Wú Zhuó-liú / Yè Shí-táo.
 
-[^14]: [Penelitian Penggunaan Bahasa dalam Kumpulan Lengkap Lai Ho — Disunting oleh Lin Rui-ming dan Lain-lain](https://www.laiho.org.tw/) — Eksplorasi "Bahasa Tulis Taiwan" yang memadukan tiga lapisan: Hanwen, Bahasa Mandarin Beijing, dan Bahasa Hokkien
+[^14]: [Studi Penggunaan Bahasa dalam _Kumpulan Lengkap Lai He_ — Disusun oleh Lin Rui-ming dkk.](https://www.laiho.org.tw/) — Eksplorasi "Bahasa Tulisan Taiwan" yang memadukan tiga lapisan: Mandarin klasik + dialek Beijing + Hokkien.
 
-[^16]: [Zhonglie Ci (Taiwan) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BF%A0%E7%83%88%E7%A5%A0_%28%E8%87%BA%E7%81%A3%29) — Catatan Lai Ho dimasukkan ke Zhonglie Ci pada 1951 / dikeluarkan pada 1958 karena alasan politik / dibenarkan dan dimasukkan kembali pada 1984
+[^16]: [Kuil Pahlawan (Taiwan) — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BF%A0%E7%83%88%E7%A5%A0_%28%E8%87%BA%E7%81%A3%29) — Catatan Lai He dimasukkan ke kuil tahun 1951 / dikeluarkan karena politik tahun 1958 / dipulihkan kembali tahun 1984.
