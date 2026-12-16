@@ -1,16 +1,16 @@
 ---
-title: 'Park Min-seo (Báck Min Sử)'
-description: 'Dưới tên "Mingo" gia nhập Wing Stars của TSG Hawks, bà nắm vai trò giám đốc biểu diễn và ngoại binh Hàn Quốc trong hệ thống sân nhà miền Nam, thể hiện một con đường khác cho "hệ thống hóa ngoại binh" của đội vũ đạo CPBL.'
+title: 'Phác Mân Thự'
+description: 'Nữ cổ động viên người Hàn Quốc gia nhập đội Wing Stars của CLB bóng chày TSG Hung Eagles dưới nghệ danh "Mingo", truyền thông cũng viết là "Phác Mân Thự". Câu lạc bộ đã công bố sự gia nhập của cô tại buổi họp báo thành lập đội, các báo cáo cũng đề cập đến cơ cấu đội ngũ và các kế hoạch đi kèm như tập huấn tại Hàn Quốc, cho thấy việc sử dụng ngoại binh không chỉ đơn thuần là để quảng bá cá nhân mà là một quy trình sân khấu và huấn luyện bài bản; phát ngôn của cô được viết như một lời tuyên bố ra mắt đầy tự tin. Ý nghĩa của cô là đưa các cổ động viên người Hàn vào câu chuyện về sân nhà tại miền Nam Đài Loan — không sao chép mô hình nổi tiếng ở miền Bắc, mà tái xây dựng niềm tin và điểm nhấn trong tâm trí khán giả đối với ngoại binh trong một môi trường sân nhà khác biệt.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Nhân vật nổi bật',
-    'Park Min-seo (Báck Min Sử)',
+    'Nhân vật nổi tiếng',
+    'Phác Mân Thự',
     'Mingo',
     'Hàn Quốc',
-    'đội vũ đạo',
-    'TSG Hawks',
+    'Đội cổ động',
+    'TSG Hung Eagles',
     'Wing Stars',
     'CPBL',
   ]
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-09-21T00:58:30+08:00'
+translatedAt: '2026-12-16T11:44:20.915076+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Truyền thông và tư liệu công khai của câu lạc bộ thường giới thiệu thành viên Hàn Quốc này với tên "Mingo/Báck Min Sử". Bà xuất hiện trong bố cục ngoại binh sau khi đội vũ đạo Wing Stars của TSG Hawks thành lập, cùng với An Chi-hyun (An Trí Huyền) và những người khác cấu thành đội hình biểu diễn mạnh mẽ của câu lạc bộ đối ngoại.

@@ -1,6 +1,6 @@
 ---
-title: 'Lâm Tuấn Kiệt: Sinh năm 1981 tại Singapore, từ "Giang Nam" đến thiên vương sáng tác nhạc Hoa ngữ với JJ20'
-description: 'Sinh năm 1981 tại Singapore, ra mắt từ lớp đào tạo của Hype Record vào năm 1999. Hai album "Nhạc Hành Giả" (2003) và "Đệ Nhị Thiên Đường" (2004) đạt doanh số lần lượt hơn 1,2 triệu và 1,8 triệu bản khắp châu Á; từng đoạt giải Tân binh xuất sắc nhất và hai lần Nam ca sĩ nhạc Quốc ngữ xuất sắc nhất tại Giải Kim Khúc. Chuyến lưu diễn thế giới JJ20 đã tổ chức 77 đêm diễn từ năm 2022 đến 2024.'
+title: 'Lâm Tuấn Kiệt: Sinh năm 1981 tại Singapore, từ "Giang Nam" đến JJ20 - Thiên vương sáng tác nhạc Hoa ngữ'
+description: 'Ca sĩ sáng tác gốc Singapore, nổi lên từ chương trình "Huấn luyện ca sĩ phi thường" của Hợp Điệp Records vào năm 1999 và chính thức ra mắt sau khi hoàn thành nghĩa vụ quân sự. Hai album đầu tay "Nhạc Hành Giả" và "Đệ Nhị Thiên Đường" đã bán được lần lượt hơn 1,2 triệu và 1,8 triệu bản khắp châu Á; anh từng giành giải Nam ca sĩ mới xuất sắc nhất và hai lần đạt giải Nam ca sĩ nhạc Quốc ngữ xuất sắc nhất tại Giải thưởng Kim Khúc, đồng thời đoạt giải Nhà soạn nhạc xuất sắc nhất với ca khúc "Không vì ai mà viết". Chuyến lưu diễn thế giới JJ20 từ năm 2022 đến 2024 đã đi qua 40 thành phố với 77 đêm diễn, thu hút 2,6 triệu khán giả; vào năm 2024, anh được chẩn đoán gặp vấn đề về tim mạch và phải duy trì kiểm soát bằng thuốc mỗi ngày.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Nhạc Pop Hoa ngữ',
     'Singapore',
     'Nhạc Pop',
-    'Giải Kim Khúc',
+    'Giải thưởng Kim Khúc',
   ]
 subcategory: '音樂'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 3
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林俊傑.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a01fa45bb35a9917'
 sourceBodyHash: 'sha256:405fd1941af460ea'
-translatedAt: '2026-10-24T08:46:18+08:00'
+translatedAt: '2026-12-16T11:39:09.329244+00:00'
 ---
 
 # Lâm Tuấn Kiệt: Sinh năm 1981 tại Singapore, từ "Giang Nam" đến thiên vương sáng tác nhạc Hoa ngữ với JJ20

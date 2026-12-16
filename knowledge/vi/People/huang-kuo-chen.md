@@ -1,16 +1,16 @@
 ---
-title: 'Hoàng Quốc Chân'
-description: 'Nhà sáng lập Phẩm Học Đường, thúc đẩy giáo dục năng lực đọc hiểu ở Đài Loan, cố gắng thay đổi tình trạng giáo dục "biết làm bài thi nhưng không biết tư duy"'
+title: 'Hoàng Quốc Trân'
+description: 'Con trai của nhà văn Hoàng Xuân Minh, người sáng lập Phẩm Học Đường. Năm 2013, ông biên soạn học chí "Đọc hiểu", chỉ ra rằng học sinh Đài Loan có thể "đọc xong" nhưng không thể "hiểu được", nguyên nhân cốt lõi nằm ở chế độ thi cử chỉ rèn luyện kỹ năng tìm đáp án mà không dạy cách thấu hiểu. Học chí này đã được đưa vào sử dụng tại hàng trăm trường tiểu học, trung học cơ sở và trung học phổ thông trên toàn Đài Loan, trở thành một trong những giáo trình được sử dụng rộng rãi nhất trong giáo dục năng lực đọc hiểu; ông cũng cung cấp các chương trình đào tạo cho giáo viên, hỗ trợ chuyển đổi từ việc "dạy nội dung" sang "dạy tư duy", phù hợp với định hướng năng lực của Chương trình Giáo dục 108 được triển khai từ năm 2019. Hai thế hệ cha con, một người dùng văn học để viết nên sức sống của quê hương, một người dùng giáo dục để bồi dưỡng khả năng thấu hiểu thế giới.'
 date: 2026-03-20
 category: 'People'
 tags:
   [
-    'giáo dục',
-    'năng lực đọc hiểu',
+    'Giáo dục',
+    'Năng lực đọc hiểu',
     'Phẩm Học Đường',
-    'đọc hiểu',
-    'giáo dục sáng tạo',
-    'năng lực',
+    'Đọc hiểu',
+    'Đổi mới giáo dục',
+    'Giáo dục năng lực',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -18,12 +18,12 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 readingTime: 5
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'People/黃國珍.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:4ca80675bb1a1122'
 sourceBodyHash: 'sha256:2b34fd0038a36214'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-16T11:46:31.799927+00:00'
 ---
 
 # Hoàng Quốc Chân: Dạy con em Đài Loan "đọc hiểu" chứ không chỉ "đọc xong"
