@@ -38,10 +38,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/艋舺.md'
-sourceCommitSha: '8be271e4eb'
-sourceContentHash: 'sha256:2be6a02448305e7a'
-sourceBodyHash: 'sha256:da886e84510f3d63'
-translatedAt: '2026-12-05T07:26:53.918642+00:00'
+sourceCommitSha: 'b5cb5e54b8'
+sourceContentHash: 'sha256:e6cbdffe24ae0904'
+sourceBodyHash: 'sha256:c187ece7217d6f0a'
+translatedAt: '2026-12-16T02:06:13.837725+00:00'
 ---
 
 # Bangka: Quảng trường sôi động nhất Đài Bắc thời Thanh, giờ là quận có tuổi trung bình cao nhất
@@ -213,35 +213,36 @@ Người vô gia cư, tín đồ miếu, những cụ già chơi cờ trên qu�
 
 > **📝 Ghi chú của người cổ động viên:** Tường thuật "biên duyên hóa" của Vạn Hóa như một cánh gương, phản chiếu cái thứ mà khu vực Đài Bắc khác bỏ lại ở đâu. Tài nguyên phúc lợi xã hội, an tâm người vô gia cư, phòng trà bỏ công để lại, dân số cao tuổi, gia đình thu nhập thấp, tất cả đều là vấn đề của toàn thành phố Đài Bắc, nhưng về vật lý nó tập trung ở quận Vạn Hóa. Khi 6 thập người vô gia cư Công Viên Bangka từ chối trại chứa công ty mở, họ thực sự nói "**hình thức hỗ trợ hiện tại không thích hợp với tôi**". Sân Miếu Long Sơn lúc 1738, năm 2026 có vai trò đã vượt quá sân miếu chính nó rất xa rồi, nó là không gian hiển thị trung thực nhất của cấu trúc phúc lợi xã hội của thành phố Đài Bắc.
 
-## Lúc 6 giờ sáng, anh ấy từ 1738 thắp hương tới 2026
+## Sáu giờ sáng, ông ấy bái lạy từ năm 1738 đến năm 2026
 
-Quay lại lúc 6 giờ sáng Miếu Long Sơn.
+Quay trở lại với Miếu Long Sơn vào lúc sáu giờ sáng.
 
-Cụ già ngọn lửa đầu tiên bước vào Tam Xuyên Điện, bước qua sàn cửa, thắp Quan Âm Bồ Tát trước. Quan Âm Bồ Tát là hóa thân được phân tách từ Miếu Long Sơn Ân Hải ở Tấn Giangphương Tây lúc 1738 cùng một vị[^4]. Ngày 31 tháng 5 năm 1945 quân Mỹ không kích đốt cháy toàn bộ Chính Điện, nhưng "**Tôn tượng Quan Âm Bồ Tát chính thắp không bị tổn hại**" - cùng một vị. Năm 1985 Bộ Nội vụ công bố di tích cấp hai quốc gia, năm 2018 Bộ Văn hóa nâng cấp quốc gia, miếu vương đổi phương án tu sửa bao lần, nhưng tôn tượng thần giữa không đổi.
+Người cao tuổi thắp nén hương đầu tiên bước vào điện Tam Xuyên, bước qua ngưỡng cửa và trước tiên là bái lạy Quan Thế Âm Bồ Tát. Quan Thế Âm Bồ Tát chính là pho tượng được phân linh từ chùa Long Sơn ở An Hải, Tấn Giang vào năm 1738. Ngày 31 tháng 5 năm 1945, cuộc ném bom của quân Mỹ đã phá hủy toàn bộ chính điện, nhưng "**tượng chính Quan Thế Âm Bồ Tát thờ chính không hề bị hư hại**" — vẫn là pho tượng đó. Năm 1985, Bộ Nội vụ liệt kê nơi đây là di tích cấp hai, đến năm 2018, Bộ Văn hóa đã nâng cấp lên thành di tích quốc gia; phía đền chùa đã thay đổi phương án tu sửa hết lần này đến lần khác, nhưng pho tượng thần ở giữa thì chưa bao giờ thay đổi.
 
-Cụ già bước ra, đi quanh Tịnh Tâm Thác Phun, tới phố Quảng Châu bên ngoài sân miếu. Sau vài giờ nữa, khách du lịch từ khắp thế giới sẽ ồ ạt kéo đến, tiệm "Lưỡng Hỷ Hào" bên cạnh sẽ đặt ra nồi mực chiên vàng đầu tiên ngày hôm nay, mái vòm gạch đỏ Bạ Bì Liêu sẽ được lấy làm bối cảnh quay phim với hình ảnh cưới.
+Sau khi bái lạy xong, cụ già đi ra, vòng qua thác nước Tịnh Tâm và đi bộ ra phố Quảng Châu bên ngoài sân miếu. Chỉ vài giờ nữa thôi, khách du lịch từ khắp nơi trên thế giới sẽ đổ xô vào đây; tiệm Lưỡng Hỷ Hiệu (Liangxi Hao) bên cạnh sẽ bày ra nồi canh mực đầu tiên trong ngày; những dãy hành lang vòm gạch đỏ ở Bác Bì Liêu sẽ được dùng làm bối cảnh quay phim và chụp ảnh cưới.
 
-Nhưng lúc 6 giờ sáng chưa tới được bước đó.
+Nhưng sáu giờ sáng vẫn chưa đến mức đó.
 
-288 năm trước lúc đó năm 1738 rằm tháng 5, lần đầu tiên ba vùng tộc xây miếu xong ngày đó, cũng có người thắp hương ở vị trí này[^4]. Năm 1853 dân An Khai từ con phố này bối theo tôn tượng Thần Thành Hoài chạy trốn ngày đó, họ chạy lúc đó không nghĩ họ sẽ xây miếu mới ở ba cây số ngoài Đại Đạo Điền, còn ít hơn nghĩ tới 100 nhiều năm sau Đài Bắc sẽ chia thành hai thành phố - một là Vạn Hóa họ để lại, một là Đại Đạo Điền họ đặt chân tới[^15]. Năm 1884 Pháp chiến, miếu này trở thành tư lệnh quân dự phòng, "**được Hoàng đế Quang Tự tặng biển 'Từ Huy Viễn Ấm'**"[^4]. Năm 1945 tôn tượng Quan Âm ngồi yên trong đống gạch vụn. Năm 1990 "Quận Vạn Hóa" chính thức thay thế "Quận Long Sơn" với "Quận Song Viên". Năm 2010 phim của Niệu Thừa Trạch. Năm 2025 dữ liệu cuối 65 tuổi trở lên dân số 26,43% chỉ số lão hóa 320,78%.
+288 năm trước, vào tháng 5 âm lịch năm 1738, cái ngày mà nhóm người Tam Ấp đầu tiên xây dựng xong ngôi miếu này, cũng đã có người đứng tại vị trí này để thắp hương[^4]. Vào ngày mà những người Đồng An năm 1853 bế Thành Hoàng Hà Hải bước ra khỏi con phố này, khi rời đi họ không hề nghĩ rằng mình sẽ xây dựng một ngôi miếu mới tại Đại Đạo Đình cách đó ba cây số, càng không ngờ rằng hơn 100 năm sau, Đài Bắc sẽ chia thành hai thành phố — một là Vạn Hoa mà họ để lại, và một là Đại Đạo Đình nơi họ dừng chân[^15]. Năm 1884, trong chiến tranh Thanh-Pháp, ngôi miếu này đã trở thành sở chỉ huy của nghĩa quân, "**được Hoàng đế Quang Tự ban tặng bức hoành phi "Từ Huy Viễn Ấm"**" [^4]. Hình ảnh Quan Âm ngồi trên tòa sen giữa đống đổ nát năm 1945. Năm 1990, cái tên "Quận Vạn Hoa" chính thức thay thế cho "Quận Long Sơn" và "Quận Song Viên". Bộ phim của Nữu Thừa Trạch (Niu Chengze) năm 2010. Con số 26,43% dân số trên 65 tuổi vào cuối năm 2025.
 
-Tất cả những sự kiện này xảy ra tại cùng một địa điểm. Vị trí 1738, 2026 vẫn là vị trí đó.
+Tất cả những sự kiện này đều diễn ra tại cùng một địa điểm. Vị trí của năm 1738, đến năm 2026 vẫn là vị trí đó.
 
-Vạn Hóa theo cách nhìn của người khác là chợ đêm du lịch, là vùng xám bỏ công, là bộ phim 2010. Nhưng Bangka của người Bangka là một khu phố lâu hơn thành phố - nó sớm hơn Phủ Đài Bắc, sớm hơn Thành phố Đài Bắc, sớm hơn Trung Hoa Dân Quốc, tới ngày nay 288 tuổi, ngọn lửa đầu tiên vẫn đang cháy.
+Trong mắt người khác, Vạn Hoa là chợ đêm du lịch, là vùng xám sau thời kỳ mại dâm bị bãi bỏ, là một bộ phim từ năm 2010. Nhưng với người Bangka, Bangka mà họ đang sống là một khu phố còn già cỗi hơn cả thành phố — nó có trước phủ Đài Bắc, có trước thành phố Đài Bắc, có trước Trung Hoa Dân Quốc (Đài Loan); đến nay đã 288 tuổi, và nén hương đầu tiên vẫn đang cháy.
 
 ---
 
-**Đọc thêm mở rộng**:
+**Đọc thêm**:
 
-- [Đài Bắc](/vi/geography/taipei-city) — 1738 Miếu Long Sơn, 1885 Đại Đạo Điền, 2004 Tháp 101 toàn cảnh thể sơ bộ ba thời gian
-- [Văn hóa phố cổ Đài Loan và khu thương mại](/vi/culture/taiwan-historic-streets-and-commercial-districts) — từ cảng hàng thời Thanh tới Barroco kỳ Nhật trị, bản đồ lịch sử 10+ phố cổ toàn Đài Loan
-- [Văn hóa tôn giáo và miếu của Đài Loan](/vi/culture/taiwan-religion-and-temple-culture) — toàn đảo 15.000 miếu, cấu trúc tín ngưỡng ba giáo Phật đạo hợp một mái
-- [Thời kỳ Thanh](/vi/history/qing-dynasty-rule) — 1683-1895 xã hội Đài Loan, chiến chiến chia loại, mạng lưới di cư
-- [Chiến Pháp Thanh](/vi/history/sino-french-war-in-taiwan) — 1884-1885 quân Pháp xâm chiếm miền Bắc Đài Loan, động viên Miếu Long Sơn Bangka, chiến thắng Đạm Thủy
-- [Đại Đạo Điền](/vi/geography/dadaocheng) — 1853 dân An Khai thua chiến Đỉnh Hạ Giao Phing Bangka tám Giáp Trang chạy qua mở thương cảng, là nhánh thời gian khác từ Bangka ra
-- [Tây Môn Độ](/vi/geography/ximending) — cùng batch 1 khu phố cổ anh em, năm 1896 người Nhật quy hoạch khu giải trí phía tây Bangka, tạo đối chiếu Thanh từ Nhật trị
-- [Đại Long Động](/vi/geography/dalongdong) — 1853 dân An Khai thua chiến Đỉnh Hạ Giao Phing Bangka tám Giáp Trang rút binh nơi đầu tiên đặt chân, Miếu Bảo An trở thành trung tâm phòng thủ, sau chuyển sang Đại Đạo Điền
-- [Sơ Lâm](/vi/geography/shilin) — 1859 chiến chiến Chương Tuyền Bangka với 1853 Đỉnh Hạ Giao Phing là hai trận chiến chia loại khác nhau, là hai khung cảnh chiến chiến dân tộc của miền Bắc Thanh Đài Loan
+- [Miếu Long Sơn Bangka](/vi/culture/mengjia-longshan-temple) — Ngôi miếu Quan Âm do người di dân Tam Ấp xây dựng năm 1738, trung tâm chỉ huy của trận Đỉnh Hạ Giao Phing, được nâng cấp lên di tích quốc gia vào năm 2018.
+- [Thành phố Đài Bắc](/vi/geography/taipei-city) — Toàn cảnh lưu vực từ ba mốc thời gian: Miếu Long Sơn năm 1738, Đại Đạo Đình năm 1885 và tòa nhà Taipei 101 tại Xinyi năm 2004.
+- [Văn hóa phố cổ và khu thương mại Đài Loan](/vi/culture/taiwan-historic-streets-and-commercial-districts) — Bản đồ lịch sử của hơn 10 con phố cổ trên toàn Đài Loan, từ cảng thời Thanh đến phong cách Baroque thời Nhật thuộc.
+- [Văn hóa tôn giáo và đền chùa Đài Loan](/vi/culture/taiwan-religion-and-temple-culture) — Cấu trúc tín ngưỡng với 15.000 ngôi miếu trên khắp đảo, nơi Vương Gia, Mẫu (Mazu), Phật và Đạo cùng chung một mái nhà.
+- [Thời kỳ nhà Thanh cai trị](/vi/history/qing-dynasty-rule) — Xã hội Đài Loan trong giai đoạn 1683-1895, các cuộc xung đột phe phái (械鬥 - giới đấu) và mạng lưới di dân.
+- [Chiến tranh Thanh-Pháp](/vi/history/sino-french-war-in-taiwan) — Quân Pháp xâm lược Bắc Đài Loan năm 1884-1885, sự huy động nghĩa quân tại Miếu Long Sơn Bangka, và đại thắng Đạm Thủy.
+- [Đại Đạo Đình](/vi/geography/dadaocheng) — Thương cảng do những người Đồng An thất bại trong trận Đỉnh Hạ Giao Phing năm 1853 từ Bát Giáp Trang, Bangka di cư đến mở ra, là một dòng thời gian khác tách ra từ Bangka.
+- [Tây Môn Đinh](/vi/geography/ximending) — Một "anh em" cùng nhóm với các khu phố lịch sử, khu giải trí do người Nhật quy hoạch năm 1896 ở phía Tây Bangka, tạo nên sự đối chiếu giữa thời kỳ nhà Thanh và thời Nhật thuộc so với khu phố chính của Bangka.
+- [Đại Long Đồng](/vi/geography/dalongdong) — Điểm dừng chân đầu tiên của những người Đồng An sau khi thất bại trong trận Đỉnh Hạ Giao Phing năm 1853 từ Bát Giáp Trang, Bangka rút lui về đây; Bảo An Cung trở thành trung tâm phòng thủ trước khi họ chuyển đến Đại Đạo Đình.
+- [Thị Lâm](/vi/geography/shilin) — Cuộc xung đột phe phái Trương - Tuyền năm 1859 và trận Đỉnh Hạ Giao Phing tại Bangka năm 1853 là hai cuộc xung đột khác nhau, tạo nên cảnh quan xung đột giữa hai nhóm tộc người tại Bắc Đài Loan thời nhà Thanh.
 
 ## Hình ảnh Nguồn
 
