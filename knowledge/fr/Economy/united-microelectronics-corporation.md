@@ -1,14 +1,14 @@
 ---
-title: 'United Microelectronics Corporation (UMC) - pionnière de la fonderie de wafers à Taïwan'
-description: 'La première fonderie de wafers de Taïwan, témoin et moteur depuis un demi-siècle du parcours miraculeux qui a fait naître l’industrie taïwanaise des semi-conducteurs'
+title: 'United Microelectronics Corporation (UMC) - Le pionnier de la fonderie de semi-conducteurs à Taïwan'
+description: "Première entreprise de semi-conducteurs à Taïwan, UMC a été créée en 1980 à partir de l'Institut d'électronique de l'ITRI. Elle a semé les graines de l'industrie sept ans avant TSMC et est devenue en 1985 la première entreprise de semi-conducteurs cotée en bourse dans le monde chinois. Aujourd'hui, elle occupe la troisième place mondiale du marché de la fonderie avec environ 7,4 % de parts de marché, et la deuxième place mondiale pour les processus matures de 28 nm et plus, avec un chiffre d'affaires de NT$ 237,6 milliards en 2025. Sous l'ombre des processus de pointe de TSMC, UMC a choisi de se concentrer sur les processus matures pour servir le marché de niche ; ce chemin, qui semble conservateur, est le reflet de la manière dont une entreprise taïwanaise trouve sa position et atteint l'excellence dans la compétition mondiale."
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Économie',
-    'Entreprises',
+    'Entreprise',
     'Semi-conducteurs',
-    'Fonderie de wafers',
+    'Fonderie de semi-conducteurs',
     'Technologie',
   ]
 subcategory: '企業列傳'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T19:50:43.324287+00:00'
+translatedAt: '2026-12-16T08:58:22.039914+00:00'
 ---
 
 > **Aperçu en 30 secondes**

@@ -1,6 +1,6 @@
 ---
-title: 'China Steel : Le président de fer et la colonne vertébrale en acier des dix grands projets de construction'
-description: "De l'habileté de Zhao Yaodong lors des négociations technologiques avec l'Europe et les États-Unis, à la première fumée blanche s'élevant de Xiaogang à Kaohsiung, China Steel a façonné la colonne vertébrale de l'industrie lourde de Taïwan pendant 50 ans, devenant le joyau le plus réussi des dix grands projets de construction."
+title: "CSC : Le géant de l'acier et la colonne vertébrale des dix grands projets de construction"
+description: "Ce fleuron de l'industrie sidérurgique est né des dix grands projets de construction en 1971. Le premier directeur général, Chao Yao-tung, ayant jugé les conditions d'appel d'offres européennes trop strictes, s'est tourné vers les États-Unis et a signé un accord de coopération technique avec McLouth Steel en 1972, garantissant ainsi l'autonomie technologique. En 1977, le premier haut fourneau de Siaogang à Kaohsiung a été mis en service, lançant la première usine sidérurgique intégrée de Taïwan, suivie en 1983 par des exportations massives d'acier vers le Japon. Aujourd'hui, c'est la 22e plus grande aciérie mondiale, avec un chiffre d'affaires de NT$ 360,5 milliards en 2024. Depuis sa privatisation en 1995, elle est devenue l'un des exemples les plus réussis de transformation d'une entreprise publique à Taïwan. Passant d'un outil de substitution aux importations à un moteur d'exportation de devises, CSC prouve que Taïwan peut rivaliser dans l'industrie lourde avec les pays développés."
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-04T16:22:08.437561+00:00'
+translatedAt: '2026-12-16T09:01:01.267701+00:00'
 ---
 
 > **Aperçu en 30 secondes**

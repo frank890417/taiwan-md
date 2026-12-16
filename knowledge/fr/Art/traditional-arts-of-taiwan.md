@@ -1,17 +1,17 @@
 ---
-title: "L'art traditionnel de Taïwan : le retournement miraculeux, des petites scènes rurales à l'empire culturel"
-description: "Le miracle de l'industrie culturelle du XXIe siècle : comment l'empire des marionnettes *Pili* (Bùdài Xì) avec un chiffre d'affaires de centaines de milliards est passé de spectacles rituels locaux à une force douce mondiale ?"
+title: 'Arts traditionnels de Taïwan'
+description: "Les arts traditionnels de Taïwan, qui ont débuté avec les petites pièces rituelles jouées devant les temples, ont connu des moments marquants : en 1970, l'œuvre de Huang Chun-hsiung « Le Grand Lettré de Yunzhou » a atteint un taux d'audience de 97 % ; en 1985, Pili Multimedia a bâti un empire de distribution grâce aux cassettes vidéo, atteignant un chiffre d'affaires de plus de NT$ 6 milliards en 2023, tandis que « Dongli Sword Chronicles » a réussi à pénétrer le marché de l'animation japonaise. La pièce « Sanxi » de Ming Hwa Yuan a suscité une standing ovation de 15 minutes au Festival d'Avignon. Pourtant, les maîtres de la céramique Kou-chi de Chiayi sont passés de près de 200 dans les années 1980 à moins de 30 en 2024, dont 89 trésors humains nationaux ont plus de soixante ou soixante-dix ans. Le véritable danger n'est pas la commercialisation, mais la muséification — la vitalité est l'essence même des arts traditionnels."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'Art',
-    'art traditionnel',
-    'théâtre de marionnettes (*Bùdài Xì*)',
-    'opéra populaire (*Gēzǎi Xì*)',
-    'céramique *Jiaozhito*',
-    'patrimoine culturel immatériel',
-    'préservation culturelle',
+    'Arts traditionnels',
+    'Marionnettes de poche',
+    'Opéra de Taïwan (Gezaixi)',
+    'Céramique Kou-chi',
+    'Patrimoine culturel immatériel',
+    'Préservation culturelle',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-11-17T18:14:44.896058+00:00'
+translatedAt: '2026-12-16T08:45:07.004642+00:00'
 ---
 
 # L'art traditionnel de Taïwan : le retournement miraculeux, des petites scènes rurales à l'empire culturel

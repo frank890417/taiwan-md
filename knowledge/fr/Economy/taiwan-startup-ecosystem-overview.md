@@ -1,14 +1,14 @@
 ---
-title: "Écosystème de l'innovation et des start-up à Taïwan"
-description: "L'évolution de l'écosystème des start-up à Taïwan, des premiers défis aux accélérateurs, au capital-risque et aux entreprises « licorne » actuels"
+title: 'Écosystème des startups'
+description: "L'écosystème des startups à Taïwan est passé de la pénurie de capitaux après la bulle Internet à un système mature, porté par AppWorks qui, depuis 2010, a accompagné plus de 600 startups et géré 386 millions de dollars US. Gogoro est entré en bourse via une SPAC au Nasdaq en 2022, Appier s'est cotée à Tokyo en 2021, et 91APP est la première startup pure SaaS de Taïwan à être entrée en bourse. Cependant, le marché intérieur de 23 millions d'habitants ne suffit pas à soutenir une mise à l'échelle massive, et le manque de financement après la série C pousse les entreprises à fort potentiel à se restructurer à l'étranger. La question du prochain décennie sera de savoir si Taïwan pourra faire émerger des entreprises de classe mondiale en s'appuyant sur les semi-conducteurs et son rôle de pont vers l'Asie du Sud-Est."
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'innovation',
+    'startup',
     'entrepreneuriat',
     'capital-risque',
-    'accélérateurs',
+    'accélérateur',
     'AppWorks',
     'licorne',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:34+08:00'
+translatedAt: '2026-12-16T08:30:06.520807+00:00'
 ---
 
 # Écosystème de l'innovation et des start-up à Taïwan

@@ -1,16 +1,16 @@
 ---
-title: 'Taïwan : Enlever ses chaussures en entrant chez soi — Sans genkan, il existe toujours une limite domestique'
-description: "Des résidences de l'époque coloniale japonaise aux pantoufles d'intérieur, en passant par les écoles et les lieux culturels : comment les Taïwanais ont transformé un seuil sans forme fixe en une frontière intérieure-extérieure négociable."
+title: 'Enlever ses chaussures en entrant en Taïwan : même sans genkan, une frontière domestique subsiste'
+description: "L'habitude quotidienne des Taïwanais de retirer leurs chaussures en entrant chez eux n'a pas toujours existé. Une étude résidentielle comparant 29 cas d'habitat moderne à Taïwan et au Japon indique que la séparation entre espace public et privé via le genkan et le fait de mettre ou retirer ses chaussures a été introduite à Taïwan lors de l'époque coloniale japonaise. Les entrées taïwanaises ne présentent souvent pas de dénivelé de style japonais ; la limite est plutôt tracée par les meubles à chaussures, le carrelage et les chaussons d'intérieur. Des musées d'histoire et de littérature aux salles de méditation ou aux salles informatiques des écoles primaires, ce même geste sert de justification pour la préservation, le calme et l'ordre. Taïwan pratique davantage un « demi-retrait » de chaussures : cette frontière domestique ne repose pas sur une différence de hauteur architecturale, mais parfois simplement sur une parole de l'hôte."
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
-    'Habitudes de vie',
-    'Résidence',
-    'Genkan',
-    "Pantoufles d'intérieur",
-    "Architecture de l'époque coloniale japonaise",
-    'Différences culturelles',
+    'habitudes de vie',
+    'habitat',
+    'genkan',
+    "chaussons d'intérieur",
+    "architecture de l'époque coloniale japonaise",
+    'différences culturelles',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-12T03:53:22+08:00'
+translatedAt: '2026-12-16T08:22:42.937559+00:00'
 ---
 
 # Taïwan : Enlever ses chaussures en entrant chez soi — Sans genkan, il existe toujours une limite domestique

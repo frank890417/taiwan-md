@@ -1,15 +1,15 @@
 ---
-title: 'Ligne Wenhu : Comment un métro a transformé l’échec en routine urbaine'
-description: 'La lignemuzha, ancêtre de la ligne Wenhu, a été entourée d’incendies de wagons, de crevaisons, de fissures aux poutres de couronnement et de litiges contractuels, mais cela a forcé Taïwan à développer sa première capacité d’exploitation et de maintenance de métro.'
+title: "Ligne Wenhu : comment un métro a transformé l'échec en une routine urbaine"
+description: "La ligne Wuzhou, premier métro exploité commercialement à Taïwan, s'étend sur 10,9 km avec 12 stations. Avant son ouverture le 28 mars 1996, elle a traversé des épreuves : un test d'incendie en 1993, une crevaison et des fissures dans les poutres de plafond en 1995. Deux mois après l'ouverture, Matra s'est retirée sans préavis en emportant les manuels de maintenance, forçant le Taipei Metro à développer ses propres capacités de réparation. En 2009, la ligne Neihu a été ajoutée pour former la ligne Wenhu. La valeur de cette ligne brune ne réside pas dans son statut de « première ligne », mais dans sa capacité à prouver la fiabilité des systèmes publics grâce à une connaissance qui n'a pas été occultée après les échecs."
 date: 2026-08-21
 category: 'Geography'
 tags:
   [
     'Métro de Taipei',
     'Ligne Wenhu',
-    'Ligne muzha',
-    'Ingénierie publique',
-    'Transport urbain',
+    'Ligne Wuzhou',
+    'Travaux publics',
+    'Transports urbains',
     'Gestion de projet',
   ]
 subcategory: '交通與基礎設施'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-28T23:10:43.285442+00:00'
+translatedAt: '2026-12-16T09:05:49.263724+00:00'
 ---
 
 > **En 30 secondes :** La ligne Wenhu est aujourd’hui la ligne brune familière aux Taipei, mais son ancêtre, la ligne muzha, a connu avant son ouverture des alertes incendie, des crevaisons, des fissures aux poutres de couronnement et une crise de confiance. Cet article part de 1996, la première ligne de métro, pour suivre comment un système étranger a été réappréhendu et entretenu par une équipe taïwanaise après le départ du fabricant, devenant finalement une infrastructure quotidienne transportant les travers la ville. L’accent n’est pas mis sur l’étiquette glorieuse de « première ligne de métro », mais sur la manière dont un système public a transmis le savoir laissé par l’échec au prochain train.

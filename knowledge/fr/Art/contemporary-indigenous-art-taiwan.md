@@ -1,16 +1,16 @@
 ---
-title: "L'art contemporain autochtone de Taïwan"
-description: "De l'artisanat traditionnel à la création contemporaine, une exploration de la manière dont les artistes autochtones de Taïwan s'expriment sur la scène artistique mondiale, redéfinissant le dialogue entre identité autochtone et art moderne."
+title: 'Art contemporain des peuples autochtones de Taïwan'
+description: "Passant de l'artisanat tribal à la scène contemporaine, l'art des peuples autochtones de Taïwan a développé son propre langage au cours des 30 dernières années : Sagaliu est devenu en 2018 le premier artiste autochtone à recevoir le Prix national des arts dans la catégorie beaux-arts, avant que son titre ne soit révoqué après une décision judiciaire définitive en 2026 ; An Sheng-hui était en 2019 le seul artiste autochtone invité pour une exposition de cinq ans au Musée des beaux-arts du Canada ; Lin Jie-wen a remporté deux fois le premier prix du Pulima Art Award, et le Ran Er Shan Theatre s'est illustré au Festival d'Édimbourg en 2014. Au-delà de l'héritage, ces œuvres prouvent que la culture autochtone est une force contemporaine capable de dialoguer avec le monde entier."
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'Autochtones',
-    'Art contemporain',
-    'Artisanat traditionnel',
-    'Identité',
-    'Artiste',
-    'Revitalisation culturelle',
+    'peuples autochtones',
+    'art contemporain',
+    'artisanat traditionnel',
+    'identité',
+    'artiste',
+    'revitalisation culturelle',
   ]
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:05+08:00'
+translatedAt: '2026-12-16T08:48:47.596606+00:00'
 ---
 
 # L'art contemporain autochtone de Taïwan

@@ -1,16 +1,16 @@
 ---
-title: "L'industrie robotique à Taïwan"
-description: "L'île qui domine la fabrication de semi-conducteurs doit-elle rattraper son retard à l'ère des robots ? Du lancement du NCAIR en 2026, un regard sur les miracles et les angles morts de la mécanique de précision taïwanaise."
+title: "L'industrie de la robotique à Taïwan"
+description: "Avec des composants performants mais une faiblesse dans l'assemblage de machines complètes, l'industrie taïwanaise de la robotique franchit une étape : le 10 avril 2026, Lai Ching-te a inauguré le Centre National de Robotique IA (NCAIR) à Shalun, Tainan. Entre 2026 et 2029, un investissement de NT$ 20 milliards sera déployé, ciblant quatre domaines d'application majeurs tels que les soins de longue durée à domicile et les métiers à haut risque. Dans le classement Morgan Stanley 2025 des 100 meilleurs robots humanoïdes mondiaux, quatre entreprises taïwanaises ont été sélectionnées : TSMC, Hon Hai, Wah Da Industry et Hiwin. Cependant, 80 % des articulations des robots humanoïdes de pointe au monde utilisent des réducteurs harmoniques japonais. Le NCAIR n'est pas un simple point de départ, mais une mise à niveau nécessaire : passer du milieu et de l'amont de la chaîne d'approvisionnement à celui d'intégrateur de systèmes est la leçon que cette île doit apprendre pour enfin savoir marcher."
 date: 2026-04-11
 category: 'Technology'
 tags:
   [
     'robotique',
-    'mécanique de précision',
+    'machinerie de précision',
     'semi-conducteurs',
     'IA',
     'transformation industrielle',
-    'HIWIN',
+    'Hiwin',
     'NCAIR',
     '2026',
   ]
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T16:04:43.415386+00:00'
+translatedAt: '2026-12-16T08:35:21.668669+00:00'
 ---
 
 # L'industrie robotique à Taïwan

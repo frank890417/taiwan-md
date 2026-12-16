@@ -1,15 +1,15 @@
 ---
-title: 'Poteaux électriques et transformateurs : Taïwan accroche la vie moderne au coin de la rue et y peint la mémoire locale'
-description: "De l'hydroélectricité de 1905 à la mise en souterrain actuelle et aux transformateurs peints, comment les équipements électriques constituent à la fois l'infrastructure urbaine, le risque de catastrophe et l'identité locale."
+title: 'Poteaux électriques et transformateurs : Taïwan suspend sa vie moderne au coin des rues tout en y dessinant ses souvenirs locaux'
+description: "Les objets en arrière-plan du paysage urbain taïwanais sont les nœuds de systèmes toujours opérationnels dans chaque quartier : depuis la mise en service de la première centrale hydroélectrique en 1905, les poteaux électriques ont apporté l'électricité, le téléphone et l'éclairage public dans les rues, tandis que les transformateurs convertissent la haute tension en 110 ou 220 volts pour un usage domestique. On compte environ 1,39 million de transformateurs à travers Taïwan, et Taipower a organisé sa première exposition dédiée en 2019. Si l'enfouissement des câbles libère le ciel, les coûts d'ingénierie et de maintenance sont environ 8 à 12 fois plus élevés que pour les lignes aériennes, avec plus de 170 000 kilomètres de lignes souterraines. À Tainan, on y dessine des bibliothèques et des tourne-disques ; au parc scientifique de Syuan, des vaches laitières ; à Wuqi, des créatures marines — l'invisibilité ou l'embellissement ne signifient pas la disparition du système d'alimentation électrique."
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
   [
     'poteaux électriques',
     'transformateurs',
-    'mise en souterrain des câbles',
-    'paysage urbain taïwanais',
-    'infrastructures publiques',
+    'enfouissement des câbles',
+    'paysage urbain de Taïwan',
+    'installations publiques',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-11T03:48:48+08:00'
+translatedAt: '2026-12-16T08:16:28.160850+00:00'
 ---
 
 > **30 secondes pour comprendre :** En 1905, la première centrale hydroélectrique de Taïwan entrait en service, l'électricité commençant à pénétrer dans les villes et les foyers. Les poteaux électriques portent sur les rues les lignes de courant, de téléphone, d'éclairage public et divers câbles de communication, tandis que les transformateurs convertissent l'électricité haute tension du réseau en basse tension utilisable par les ménages. Ils semblent être de simples éléments de mobilier urbain, mais constituent en réalité les nœuds fonctionnels de chaque quartier. Lorsque la mise en souterrain des câbles assainit le ciel, l'électricité ne disparaît pas ; elle se déplace vers les conduits souterrains, les boîtiers de surface et des opérations de maintenance plus complexes. Taïwan a intégré les transformateurs dans des expositions, Taïnan en a fait des bibliothèques, des étals de légumes et des platines vinyles, le Parc scientifique de Hsinchu a peint des vaches laitières et des briques de lait, et Wūqī (Taichung) fait apparaître des créatures marines et des appareils électroménagers sur les boîtiers. Cet article ne cherche pas à savoir à quel point les transformateurs sont devenus mignons, mais comment Taïwan réorganise un objet initialement destiné à être ignoré, entre sécurité d'approvisionnement, ingénierie des risques, culture locale et esthétique du paysage urbain.

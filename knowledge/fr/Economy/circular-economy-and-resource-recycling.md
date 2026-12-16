@@ -1,6 +1,6 @@
 ---
-title: "L'économie circulaire à Taïwan et la réutilisation des ressources"
-description: "Passer d'une économie linéaire à une économie circulaire : explorer les modèles de recyclage, de traitement des déchets et de développement durable à Taïwan"
+title: 'Économie circulaire et réutilisation des ressources à Taïwan'
+description: "Un système circulaire né de la contrainte d'un territoire restreint et d'une forte densité de population. Depuis les années 1990, grâce à la responsabilité élargie des producteurs et au système de collecte intégré, le taux de recyclage des déchets ménagers est passé d'un chiffre unique à 58,55 % en 2024. Les 28 installations d'incinération du pays traitent annuellement 6,81 millions de tonnes de déchets, générant environ 3,4 milliards de kWh d'électricité. En 2023, l'Administration de la protection de l'environnement a été promue au rang de Ministère de l'Environnement avec la création de l'Administration de l'économie circulaire ; la valeur annuelle de l'industrie de l'économie circulaire s'élève à environ NT$ 168,8 milliards, employant plus de 100 000 personnes. La leçon principale de ces trente dernières années est que les incitations institutionnelles sont plus efficaces que la sensibilisation, et le prochain défi consiste à transformer cet acquis en une « industrie de mille milliards de dollars » exportable."
 date: 2026-03-18
 category: 'Economy'
 tags:
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣循環經濟與資源再利用.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:b945d3a9f265b5de'
 sourceBodyHash: 'sha256:9cb708cf066e8c05'
-translatedAt: '2026-09-21T00:58:28+08:00'
+translatedAt: '2026-12-16T08:54:28.366839+00:00'
 ---
 
 # L'économie circulaire à Taïwan et la réutilisation des ressources
