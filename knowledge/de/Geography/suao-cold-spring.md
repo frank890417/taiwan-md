@@ -1,9 +1,9 @@
 ---
-title: "Su'ao Cold Spring"
-description: 'Das Wasser hält ein Jahr hindurch etwa 22 °C warm — der Reiz liegt nicht in der Kälte, sondern in den Kohlenstoffdioxid-Bläschen, dem hundertjährigen Badestall und dem Kaugummi-Softdrink, die das tägliche Gedächtnis einer Hafenstadt verändern.'
+title: 'Suao Kaltwasserquelle'
+description: 'Die Kaltwasserquelle neben dem Bahnhof von Suao in Yilan hat das ganze Jahr über eine Temperatur von etwa 22 °C. Das Unvergleichliche ist nicht nur die niedrige Temperatur, sondern der hohe Kohlendioxidgehalt im Wasser, der am Boden ständig Blasen aufsteigen lässt und ein Gefühl wie ein Bad in zuckerfreiem Sprudelwasser erzeugt. Bereits während der japanischen Kolonialzeit war sie Teil des Alltags der Bewohner zum Waschen und Baden; damals gab es sogar die mit Murmeln verschlossene „Namune-Limonade“, und auch der Suao-Yokan wird mit dem Quellwasser zubereitet. In den 1980er und 1990er Jahren wurde das Gebiet als Kaltwasserpark neu gestaltet, um den Tourismus zu fördern. Bei der Entdeckung gibt es zwei Versionen: die offizielle Aufzeichnung von 1928 und die lokale Erinnerung von Nobukage Takenaka aus dem Jahr 1895 – das Wasser dieser Hafenstadt war zuerst Teil des Alltags, bevor es zum Touristenziel wurde.'
 date: 2026-08-25
 category: 'Geography'
-tags: ["Su'ao", 'Kaltquelle', 'Geologie', 'Ilan', 'lokales Gedächtnis']
+tags: ['Suao', 'Kaltwasserquelle', 'Geologie', 'Yilan', 'Lokale Erinnerung']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-13T00:44:08+08:00'
+translatedAt: '2026-12-16T07:51:46.977790+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die Su'ao Cold Spring liegt in der Stadt Su'ao im County Ilan, die Quelle hält das ganze Jahr über etwa 22 °C warm, und das Wasser enthält große Mengen Kohlenstoffdioxid, weshalb an ihrem Grund feine Bläschen entstehen. Es ist sowohl ein geologisches Phänomen als auch eine Lebensstätte der Hafenstadt: Früher wurde an der Quelle Wäsche gewaschen, gebadet und Softdrinks hergestellt; heute trägt der Cold-Spring-Park und die Ali Shi Cold Spring dieses lokale Gedächtnis weiter. [↩︎](#quellen)

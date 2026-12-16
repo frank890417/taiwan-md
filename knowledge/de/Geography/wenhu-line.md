@@ -1,6 +1,6 @@
 ---
-title: 'Wenhu-Linie: Wie eine U-Bahn-Linie aus dem Scheitern zum Alltag einer Stadt wurde'
-description: 'Die Vorgängerlinie Xizu (Muzha) war um Brände, Reifenplatzer, Dachriss und Vertragsstreitigkeiten घeumt, doch daraus entstand die erste Betriebsfähigkeit von Taiwan in der U-Bahn.'
+title: 'Wenhu-Lin: Wie eine MRT-Linie Misserfolge in den Alltag einer Stadt verwandelte'
+description: 'Die Muzha-Linie war Taiwans erste kommerziell betriebene MRT-Linie. Mit einer Gesamtlänge von 10,9 km und 12 Stationen erlebte sie vor der Inbetriebnahme am 28. März 1996 zahlreiche Rückschläge: Brandtests im Jahr 1993 sowie Reifenplatzer und Risse in den Deckenbalken im Jahr 1995. Zwei Monate nach der Eröffnung zog sich Matra ohne Vorwarnung zurück und nahm die Wartungshandbücher mit, was die Taipei Metro dazu zwang, eigene Wartungskapazitäten aufzubauen. Mit der Inbetriebnahme der Neihu-Linie im Jahr 2009 wurden beide als Wenhu-Linie zusammengefasst. Der Wert dieser braunen Linie liegt nicht in ihrem Status als „erste Linie“, sondern darin, dass sie die Zuverlässigkeit öffentlicher Systeme durch Wissen bewiesen hat, das nach dem Scheitern nicht verheimlicht wurde.'
 date: 2026-08-21
 category: 'Geography'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Taipei Metro',
     'Wenhu-Linie',
     'Muzha-Linie',
-    'Bauingenieurwesen',
+    'Öffentliche Bauprojekte',
     'Stadtverkehr',
     'Projektmanagement',
   ]
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-28T23:03:03.695254+00:00'
+translatedAt: '2026-12-16T07:29:28.039586+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Die Wenhu-Linie ist heute die bekannte braune Linie in Taipei, doch ihre Vorgängerin, die Muzha-Linie, erlebte vor der Eröffnung Brände, Reifenplatzer, Dachrisse und Vertrauenskrise. Dieser Artikel beginnt mit der ersten U-Bahn im Jahr 1996 und verfolgt, wie ein ausländisches System nach dem Rückzug des Herstellers von einem Team in Taiwan neu verstanden, gewartet und schließlich zu einer Infrastruktur wurde, die täglich Menschen durch die Stadt transportiert. Der Fokus liegt nicht auf dem Ruhm des „ersten U-Bahn“, sondern darauf, welches Wissen ein öffentliches System aus seinen Fehlern an die nächste Fahrt weitergibt.

@@ -1,9 +1,9 @@
 ---
-title: 'Die YouBike-Kultur Taiwans und die Revolution der urbanen Mikromobilität'
-description: 'Vom „letzten Kilometer“ zur alltäglichen Infrastruktur: Wie YouBike durch niedrige Tarife, dichte Stationen und Echtzeit-Logistik die Mobilitätsgewohnheiten und das Zeitgefühl in taiwanesischen Städten verändert.'
+title: 'Taiwans YouBike-Kultur und die städtische Mikromobilitätsrevolution'
+description: 'Taiwans städtisches öffentliches Fahrradsystem hat sich von einer Ergänzung für die erste und letzte Meile der U-Bahn zum Standard für den täglichen Pendelverkehr entwickelt: 2023 erreichte Taipei 46 Millionen Ausleihen pro Jahr, im März 2024 wurde mit 2,07 Millionen Ausleihen an einem Tag ein neuer Rekord aufgestellt. Eine Grundgebühr von NT$5 ließ die werktäglichen Ausleihen um 14 % und die Wochenendausleihen um 43 % sinken, die Umschlagrate fiel von 10,4 auf 8,0 Fahrten pro Tag; nach der Wiedereinführung der ersten 30 Minuten kostenlos näherten sich die täglichen Nutzerzahlen wieder 1,9 Millionen an. Bei einer Verfügbarkeitsrate von rund 90 % finden Pendler zur Spitzzeit oft kein Rad – Durchschnittswerte retten nicht jene 10 Minuten in der Rushhour. Wenn Fahrräder zur Infrastruktur werden, muss die Stadt die Minute neu verteilen, in der jeder sie braucht.'
 date: 2026-04-14
 category: 'Lifestyle'
-tags: ['YouBike', 'Stadtverkehr', 'Grüne Mobilität', 'Mikromobilität']
+tags: ['YouBike', 'Stadtverkehr', 'Grüner Verkehr', 'Mikromobilität']
 subcategory: '交通與移動'
 author: 'Wilson Chen'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/台灣YouBike文化與城市微交通革命.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:71377fcdfb99db3b'
 sourceBodyHash: 'sha256:b4c2bbb618fa4629'
-translatedAt: '2026-11-05T00:25:44+08:00'
+translatedAt: '2026-12-16T08:11:30.174519+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

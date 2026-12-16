@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan-Theater und darstellende Künste: Wie eine kleine Insel die Weltszene erschütterte'
-description: 'Wie ein 26-jähriger Literaturstudent das erste zeitgenössische Tänzerensemble Chinas gründete und ein Peking-Opern-Schauspieler Shakespeare auf Chinesisch sprechen ließ'
+title: 'Taiwanisches Theater und darstellende Kunst'
+description: 'Von Cloud Gate Dance Theatre bis zum Weiwuying, das taiwanesische Theater beweist, dass eine kleine Insel Weltklasse-Kunst erschaffen kann. 1973 gründete der damals 26-jährige Literaturstudent Lin Hwai-min das Cloud Gate Dance Theatre, das erste zeitgenössische Tanzensemble im chinesischsprachigen Raum; in den letzten 50 Jahren trat es auf über 200 Bühnen weltweit mit mehr als 1.700 Aufführungen auf. 1986 ließ Wu Hsing-kuo Shakespeare durch die Peking-Oper „The Peony Pavilion“ auf Chinesisch lebendig werden, und das Avant-Garde-Theater Performance Workshop wurde zur einzigen taiwanesischen Gruppe, die es zu den drei größten Kunstfestivals der Welt schaffte. Während das Lanling Theater vor der Aufhebung des Kriegsrechts den Funken für die Kleintheater-Szene entfachte, vervollständigten das National Theater & Concert Hall und das Weiwuying die kulturelle Landkarte zwischen Nord- und Südtaiwan. Ihr Erfolg beruht nicht auf Nachahmung, sondern auf Verschmelzung.'
 date: 2026-03-22
 category: 'Art'
 tags:
   [
     'Theater',
-    'darstellende Künste',
+    'darstellende Kunst',
     'Tanz',
-    'Cloud Gate Dance',
-    'zeitgenössisches Theater',
+    'Cloud Gate Dance Theatre',
+    'Performance Workshop',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-09-11T12:47:23+08:00'
+translatedAt: '2026-12-16T08:05:06.151612+00:00'
 ---
 
 # Taiwan-Theater und darstellende Künste: Wie eine kleine Insel die Weltszene erschütterte

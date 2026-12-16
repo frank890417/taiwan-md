@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan-KTV-Kultur: Von Holiday und Cashbox zur Ära des Karaoke-Box-Soziallebens'
-description: 'Erkundung der Entwicklungsgeschichte der taiwanesischen KTV-Kultur, von der aus Japan eingeführten Karaoke bis zur lokalisierten Karaoke-Box-Kultur, der Wettbewerbsära von Holiday und Cashbox, wie die Song-Anforderungs-Charts zu einem Indikator der Popkultur wurden, sowie den Herausforderungen der Branchen-Transformation nach der Pandemie'
+title: 'Die KTV-Kultur Taiwans: Der Wandel von Holiday und Cashbox hin zur Ära der sozialen Privatzimmer'
+description: 'Das in Taiwan einzigartige soziale Phänomen der Privatzimmer (KTV) basiert auf dem in den 1980er Jahren aus Japan eingeführten Karaoke. Während Cashbox 1989 in der Linsen North Road begann, etablierte Holiday 1993 das Modell der Ketten-Privatzimmer mit zeitbasierter Abrechnung. Ende der 1990er Jahre gab es in ganz Taiwan über 200.000 solcher Räumlichkeiten mit einem Jahresumsatz von über NT$50 Milliarden; die Glaubwürdigkeit der Song-Charts war damals sogar höher als die der Tonträgerverkaufslisten und beeinflusste maßgeblich die Produktionsstrategien der Plattenfirmen. Nachdem die beiden Branchenriesen 2019 eine Fusion ankündigten, traf die COVID-19-Pandemie das Geschäft im Jahr 2020 schwer, woraufhin sich die Betreiber hin zu hybriden und digitalisierten Konzepten entwickelten. In Taiwan fungiert KTV eher als „sozialer Puffer“ – das Bedürfnis, durch das Singen von Liedern das Gespräch zu suchen, wird nicht durch Streaming-Plattformen ersetzt werden.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Karaoke',
     'Holiday',
     'Cashbox',
-    'Karaoke-Box-Kultur',
+    'Privatzimmer-Kultur',
     'Popmusik',
     'Sozialkultur',
   ]
@@ -20,10 +20,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: 'db2633671'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:ca4313d4abe8702e'
 sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-09-12T04:55:06+08:00'
+translatedAt: '2026-12-16T08:14:51.344078+00:00'
 ---
 
 # Taiwan-KTV-Kultur: Von Holiday und Cashbox zur Ära des Karaoke-Box-Soziallebens

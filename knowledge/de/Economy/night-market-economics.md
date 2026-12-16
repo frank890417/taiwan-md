@@ -1,6 +1,6 @@
 ---
-title: 'Die Ökonomie der Nachtmärkte: Ein geschäftliches Wunder ohne Marken'
-description: 'Erfahren Sie, wie Taiwans Nachtmärkte ohne Marken, aufwendige Dekoration oder feste Standorte ein wirtschaftliches Wunder mit einem jährlichen Wert von fast 400 Milliarden NT$ erschaffen haben.'
+title: 'Die Ökonomie der Nachtmärkte: Ein markenloses Wirtschaftswunder'
+description: 'Die Wirtschaft der markenlosen Straßenstände: Im Jahr 2023 erwirtschafteten 233.000 Stände in ganz Taiwan einen Umsatz von etwa NT$ 395,4 Milliarden und ernährten damit 470.000 Familien. Obwohl sie klassischen betriebswirtschaftlichen Theorien widersprechen, sind sie die offizielle Visitenkarte des Tourismus. Allein der Fengjia-Nachtmarkt erzielte im Jahr 2017 einen Umsatz von NT$ 9,39 Milliarden; bei den 37 Michelin Bib Gourmand Empfehlungen in Taipeh für das Jahr 2025 entfallen sieben auf Streetfood aus Nachtmärkten. Influencer-Videos, Google-Rezensionen und Warteschlangen bilden ein eigenes Marketing-Ökosystem mit Nullbudget. Doch zwischen 2018 und 2023 sank die Zahl der Stände in ganz Taiwan um fast 100.000; Lebensmittelsicherheit und die Überalterung erzwingen eine Transformation hin zu „weniger, aber besser“. Die von den Nachtmärkten bewiesene Geschäftsweisheit ist altmodisch: Was Kunden zum Anstehen bringt, ist nicht die Marke, sondern der Wert.'
 date: 2026-03-21
 category: 'Economy'
 tags:
@@ -35,10 +35,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T14:53:40+08:00'
+translatedAt: '2026-12-16T08:00:04.036732+00:00'
 ---
 
 > Jeden Abend um sechs Uhr gehen in Taiwan 233.000 Verkaufsstände gleichzeitig an die Lichter. Es gibt keine einheitliche Marke, keine luxuriöse Dekoration und nicht einmal feste Standorte. Doch diese scheinbar „unprofessionellen“ kleinen Stände erwirtschaften jährlich einen Wert von fast 400 Milliarden NT$ und ernähren 470.000 Familien. Dies ist das seltsamste Geschäftsmodell der Welt und zugleich das erfolgreichste Wirtschaftsexperiment Taiwans.

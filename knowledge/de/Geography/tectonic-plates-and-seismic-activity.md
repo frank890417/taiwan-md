@@ -1,14 +1,14 @@
 ---
-title: 'Taiwans Plattenbewegungen und seismische Aktivität'
-description: 'Untersuchung der geologischen Eigenschaften Taiwans an der Grenze zwischen der Eurasischen und der Philippinischen-Meeres-Platte sowie der Ursachen für die häufige seismische Aktivität'
+title: 'Tektonik und seismische Aktivitäten in Taiwan'
+description: 'Taiwan liegt am Zusammentreffen der Eurasischen Platte und der Philippinischen Platte und wird von diesen beiden Platten zusammengedrückt, die sich jährlich um 7–8 cm bewegen; erst vor etwa 5 Millionen Jahren erhob sich die Insel aus dem Meer. Die gesamte Insel weist 36 aktive Verwerfungen auf: In der seismischen Zone im Westen sind die Hypozentren flach und dort leben etwa 80 % der Bevölkerung, während die seismische Zone im Osten häufige Erschütterungen bis in eine Tiefe von 300 km aufweist. Das schwere Erdbeben vom 21. September 1999 (921-Erdbeben) hatte eine Magnitude von 7,3 und forderte 2.415 Todesopfer; die vertikale Verschiebung der Chelongpu-Verwerfung betrug bis zu 8 Meter, was zu einer Überarbeitung der Erdbebenschutzvorschriften führte. Das Erdbeben in Hualien am 3. April 2024 war das stärkste seit dem 921-Erdbeben, wobei die Frühwarnung für die Region Taipeh ausblieb. Taiwan, das eine der weltweit höchsten Erdbebendichten aufweist, lernt durch intensive Überwachung und Frühwarnsysteme, mit Erdbeben zu koexistieren.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Geologie',
-    'Plattenbewegungen',
+    'Plattentektonik',
     'Erdbeben',
-    'aktive Verwerfungen',
+    'Aktive Verwerfungen',
     'Naturkatastrophen',
   ]
 subcategory: '地形與地質'
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-11-18T13:23:39.531934+00:00'
+translatedAt: '2026-12-16T07:56:10.600101+00:00'
 ---
 
 # Taiwans Plattenbewegungen und seismische Aktivität

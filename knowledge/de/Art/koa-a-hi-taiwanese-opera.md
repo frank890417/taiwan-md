@@ -1,9 +1,9 @@
 ---
-title: 'Gezai Xi: Vom Tempelhoff in Yilan ins Fernsehen und zurück zum Publikum'
-description: 'Wie das „Lodisao“ auf den Tempelhöfen Yilans Ende des 19. Jahrhunderts in den 1920er Jahren in die Theater einzog, die Japanisierungszeit und das goldene Zeitalter des Fernsehens durchlief und schließlich zu Theatern, digitaler Bewahrung und dem nächsten Publikum zurückkehrte.'
+title: 'Gezaixi: Vom Tempelvorplatz in Yilan ins Fernsehen und zurück zum Volk'
+description: 'Diese im Tempelvorplatz von Yilan entstandene Oper begann Ende des 19. Jahrhunderts als bodennahe Form ohne Bühne oder aufwendiges Make-up. In den 1920er Jahren hielt sie Einzug in kommerzielle Theater, durchlief die Ära der Japanisierung sowie den Höhepunkt der taiwanesischen Bühnenkunst nach dem Krieg und wurde anschließend durch Radio, Film und Fernsehen transformiert. Yang Li-hua spielte zwischen 1966 und 1980 in über hundert Fernsehproduktionen von Gezaixi mit. Die lokale Gezaixi aus Yilan wurde 2012 als bedeutende traditionelle darstellende Kunst anerkannt, und die Stadt Taipeh ernannte Yang Li-hua im Jahr 2024 zur Bewahrerin dieser Tradition. Ihre paradoxe Überlebensstrategie liegt in der Veränderung, um sich selbst zu erhalten: Es wird nicht nur das Repertoire bewahrt, sondern auch der Gesang, die Rezitation, die Schrittfolgen und die Fähigkeit zum lebendigen Spiel durch die unmittelbare Interaktion mit dem Publikum.'
 date: 2026-08-20
 category: 'Art'
-tags: ['Gezai Xi', 'Ben Di Gezai', 'Yilan', 'traditionelle darstellende Künste']
+tags: ['Gezaixi', 'Lokale Gezaixi', 'Yilan', 'Traditionelle darstellende Kunst']
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/歌仔戲.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:2040ccc7373956b8'
 sourceBodyHash: 'sha256:d6f56dc6ecb9a820'
-translatedAt: '2026-11-05T05:48:34+08:00'
+translatedAt: '2026-12-16T07:47:43.189981+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Gezai Xi begann nicht in einem Theater, sondern Ende des 19. Jahrhunderts mit dem „Lodisao“ auf den Tempelhöfen Yilans. In den 1920er Jahren zog es in kommerzielle Theater ein, später durchlief es Radio, Film und Fernsehen und überlebte, indem es ständig die Bühne wechselte. Heute bedeutet seine Bewahrung nicht nur, Stücktitel zu retten, sondern die Gesangs- und Sprechtechnik der Darsteller, ihre Schritte und Handbewegungen sowie die Fähigkeit, im Moment auf das Publikum zu reagieren.

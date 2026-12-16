@@ -1,13 +1,13 @@
 ---
-title: 'Taiwanische Unternehmen: Evergreen Marine'
-description: 'Ein gebrauchter Containerschiff mit 15 Jahren Baujahr, der nach 17 Jahren zur weltweit größten Reederei aufstieg – und das Testament des Gründers sprengte ein Imperium'
+title: 'Taiwanisches Unternehmen: Evergreen Marine'
+description: 'Ein von einem Zimmermannssohn gegründetes Schifffahrtsunternehmen. 1968 begann Chang Yung-fa mit einem 15 Jahre alten gebrauchten Frachtschiff, eröffnete 1975 die erste regelmäßige Containerlinie Taiwans und stieg bereits 1985 – nur 17 Jahre nach der Gründung – zum weltweit größten Containerreederei auf. Im Jahr 2021 saßen nach der sechs Tage dauernden Grundung der Ever Given im Suezkanal 422 Schiffe fest; im selben Jahr führten die extrem hohen Frachtraten während der Pandemie zu einem Jahresüberschuss von Evergreen in Höhe von NT$ 239 Milliarden. Nach dem Tod von Chang Yung-fa im Jahr 2016 löste das Testament, das seinen einzigen Sohn aus der zweiten Ehe, Chang Kuo-wei, als Erben einsetzte, einen achtjährigen Rechtsstreit aus; erst 2024 bestätigte der Oberste Gerichtshof die Gültigkeit des Testaments. Die Flotte belegt heute noch immer den siebten Platz weltweit, doch wer nach dem „König der Schifffahrt“ das Ruder übernimmt, ist noch ungeklärt.'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     'Wirtschaft',
     'Unternehmen',
-    'Schifffahrt',
+    'Schifffahrtsindustrie',
     'Logistik',
     'Internationaler Handel',
   ]
@@ -19,10 +19,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:8bed402beaecae31'
 sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-09-12T19:24:15+08:00'
+translatedAt: '2026-12-16T08:08:15.004168+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung**
