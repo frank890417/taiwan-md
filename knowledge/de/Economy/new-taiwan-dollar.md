@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-11-30T06:58:09+08:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-16T01:23:16.040927+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Am 15. Juni 1949 tauschte Taiwan 40.000 alte Taiwan-Dollar gegen einen neuen Taiwan-Dollar (NT$), um den Versuch zu unternehmen, die außer Kontrolle geratene Inflation zu stoppen. Kurioserweise wurde diese Währung, die tatsächlich täglich im Gebrauch war, erst im Jahr 2000 rechtlich offiziell zur Währung der Republik China (Taiwan). Die Geschichte des NT$ ist daher nicht nur eine Erzählung über den Wechsel von Banknoten, sondern auch über das Zusammenspiel von Vertrauen, rechtlicher Bezeichnung und dem Alltag.
@@ -90,17 +90,17 @@ Währungen werden oft als etwas Nationales vorgestellt, aber die eingeschränkte
 
 ## Banknoten beginnen, eine Insel abzubilden
 
-Die frühen Motive der NT$-Banknoten waren stark mit politischen Persönlichkeiten und Regierungsbehörden verknüpft. In den 1960er Jahren kamen zunehmend Querformate auf, und Landschaften wie die Xiluo-Brücke, die Suhua-Highway oder der Eluanbi-Leuchtturm fanden Einzug in die Umlaufbanknoten. Damals repräsentierte ein Zehn-Dollar-Schein nicht nur Kaufkraft, sondern brachte auch öffentliche Bauwerke und Infrastruktur in die Geldbörsen der Menschen. [^2]
+In der Frühzeit waren die Motive der neuen NT$-Banknoten stark mit politischen Persönlichkeiten und Regierungsbehörden verknüpft. In den 1960er Jahren kamen allmählich querformatige Banknoten auf den Markt, auf denen auch Landschaften wie die Xiluo-Brücke, der Suhua-Highway und der Eluanbi-Leuchtturm abgebildet wurden. Damals repräsentierte eine Zehn-Dollar-Note nicht nur Kaufkraft, sondern brachte auch öffentliche Bauprojekte und die Verkehrsinfrastruktur in die Geldbörsen der Menschen. [^2]
 
-Im Jahr 1980 gab die Zentralbank erstmals 500- und 1.000-Dollar-Scheine heraus. 1988 wurden die 100-Dollar-Scheine rot eingefärbt und mit Blindenschrift versehen, um Menschen mit Sehbehinderungen die Identifizierung des Nennwerts zu erleichtern. Das Rot wurde später auch mit der Volksbräuchen verknüpft, bei denen 100-Dollar-Scheine in Hochzeitsdekorationen als „Doppelt Glück“-Zeichen angeordnet werden. [^2]
+Im Jahr 1980 gab die Zentralbank erstmals 500- und 1.000-Dollar-Scheine heraus. Im Jahr 1988 wurde die 100-Dollar-Note rot eingefärbt und mit Brailleschrift versehen, um Menschen mit Sehbehinderungen die Identifizierung des Nennwerts zu erleichtern. Das Rot wurde später auch mit dem Volksbrauch verknüpft, bei Hochzeiten 100-Dollar-Scheine in der Form des Schriftzeichens 「囍」 (Doppeltes Glück) anzuordnen. [^2]
 
-Die neue Serie von 2000 änderte die bildliche Ausrichtung. Daten der Zentralbank zeigen, dass die aktuellen Nennwerte 100, 200, 500, 1.000 und 2.000 Dollar umfassen und neue Sicherheitsmerkmale nutzen. Der Yushan auf dem 1.000-Dollar-Schein, der Nanhu-Dachberg auf dem 2.000-Dollar-Schein sowie der Dapajianshan und der Formosa-Sika-Hirsch (Dizhi) auf dem 500-Dollar-Schein machten Naturlandschaften und Arten zu einem Teil des nationalen Alltags. [^4] [^7]
+Die neue Serie ab dem Jahr 2000 änderte die Richtung der Bildsprache. Daten der Zentralbank zeigen, dass die aktuellen Banknoten Nennwerte von 100, 200, 500, 1.000 und 2.000 Dollar umfassen und neue Sicherheitstechnologien verwenden. [^4] Betrachtet man die Rückseiten der letzten drei Scheine, so zeigt die 500-Dollar-Note den Dabajian-Berg und einen Sika-Hirsch, die 1.000-Dollar-Note den Yushan und den Formosapteryx (Taiwan-Nashornvogel), und die 2.000-Dollar-Note das Nanhu-Gebirge sowie den Formosa-Stecknadellachs. [^7] [^10]
 
-Die Erläuterungen des Währungs-Museums der Zentralbank verdeutlichen diesen Wandel: Banknoten können wie ein Miniaturmodell eines Staates fungieren, das durch historische Gebäude, einheimische Flora und Fauna sowie Gebirge zeigt, wie ein Ort in Erinnerung bleiben möchte. [^7]
+Die Erläuterungen des Währungs- und Münzmuseums der Zentralbank zur Gestaltung der Banknoten verdeutlichen diesen Wandel: Eine Banknote kann wie ein Miniaturmodell eines Landes fungieren, das durch historische Gebäude, einheimische Flora und Fauna sowie Gebirge zeigt, wie ein Ort in Erinnerung bleiben möchte. [^7]
 
-Das bedeutet nicht, dass die Scheine die Politik verlassen haben. Das Präsidialgebäude auf dem 200-Dollar-Schein bleibt ein politisches Bauwerk, und der Yushan auf dem 1.000-Dollar-Schein ist kein reines Landschaftsfoto. Die Entscheidung, was in die Geldbörse kommt und was nicht, ist immer eine kulturelle Wahl. Nach dem Jahr 2000 drehte sich diese Auswahl jedoch nicht mehr nur um politische Akteure, sondern begann auch, Ökologie, Land und lokale Landschaften auf denselben Schein zu bringen. [^2] [^7]
+Dies bedeutet jedoch nicht, dass sich die Banknoten von der Politik gelöst haben. Das Präsidialamt auf der 200-Dollar-Note bleibt ein politisches Gebäude, und auch der Yushan auf der 1.000-Dollar-Note ist kein rein zufälliges Landschaftsfoto. Die Entscheidung darüber, was in die Geldbörse gelangt und was auf dem Schein bleibt, ist von Natur aus eine kulturelle Wahl. Seit dem Jahr 2000 dreht sich diese Auswahl jedoch nicht mehr nur um politische Persönlichkeiten, sondern beginnt auch, Ökologie, das Land und lokale Landschaften auf derselben Banknote zu vereinen. [^2] [^7]
 
-📝 _Anmerkung des Kurators:_ Die Rückseite einer Banknote ist kein leerer Raum. Sie verrät Ihnen heimlich, welche Berge, Gebäude und Menschen eine Ära in die Hände jedes Einzelnen legen möchte.
+📝 Kuratorische Notiz: Die Rückseite einer Banknote ist kein bloßer Raum. Sie verrät einem heimlich, welche Berge, Gebäude und Menschen eine Ära in die Hände eines jeden legen möchte.
 
 ## Vertrauen ist kein fester Nennwert
 
@@ -132,20 +132,22 @@ Obwohl der NT$ erst im Jahr 2000 seinen gesetzlichen Namen erhielt, musste er be
 
 ## Referenzen
 
-[^1]: [National Development Council, Archivverwaltung: 40.000 zu 1: Emission und Umlauf des NT$](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Erläuterungen zur Währungsreform 1949, der 40.000-zu-1-Umstellung, Emissionsgrenzen, Hyperinflation und den eingeschränkten Banknoten für Kinmen und Matsu basierend auf Archiven des Exekutiv-Yuans, der Bank of Taiwan und der Zentralbank.
+[^1]: [National Development Council Archivverwaltung: Vierzigtausend gegen einen Yuan: Die Ausgabe und Zirkulation des Neuen Taiwan-Dollars](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Erläuterungen der Exekutivbehörde, der Bank of Taiwan und der Zentralbank zur Währungsreform von 1949, dem Umtauschkurs von 40.000 zu 1, den Ausgabeobergrenzen, der Hyperinflation sowie den regional beschränkten Banknoten für Kinmen und Matsu.
 
-[^2]: [National Development Council, Archivverwaltung: Von der Quer- zur Längsformat-Emission: Die Entwicklung der NT$-Banknoten](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Verfolgung der Einführung von Querformat-Scheinen, der Wiederaufnahme des Betriebs der Zentralbank, regionaler Emissionen auf Außeninseln, des Designs der 100-Dollar-Scheine und institutioneller Änderungen durch die direkte Emission im Jahr 2000 mittels Staatsarchiven.
+[^2]: [National Development Council Archivverwaltung: Vom Hochformat zum Querformat: Die Ausgabe und Entwicklung der Banknoten des Neuen Taiwan-Dollars](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Verfolgung der Entwicklung hin zu Querformat-Banknoten anhand von Staatsarchiven, die Wiederaufnahme der Tätigkeit der Zentralbank, die regionale Ausgabe auf den Außeninseln, das Design der 100-Yuan-Note und die Systemänderung bei der direkten Ausgabe im Jahr 2000.
 
-[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Englische historische Zusammenfassung des Finanzministeriums zur Entwicklung der Emission von TWD und NT$, zum Reservensystem, zu Nennwertänderungen, zur Übernahme durch die Zentralbank und zu Fälschungsschutztechniken.
+[^3]: [Ministry of Finance Museum: Bank of Taiwan issues New Taiwan Dollar specimen note](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Zusammenstellung englischsprachiger Finanzhistorischer Unterlagen zur Geschichte der Ausgabe des alten und neuen Taiwan-Dollars, zum Reserve-System, zu Nennwertänderungen, zur Übernahme durch die Zentralbank und zu Fälschungsschutz-Drucktechniken.
 
-[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Erläuterungen der Zentralbank zur neuen Serie von 2000, zur Zusammensetzung der Nennwerte, zu Münzarten und zum Anteil der verschiedenen Banknoten am Gesamtwert des Umlaufgeldes im Jahr 2014.
+[^4]: [Central Bank: New Taiwan Dollar Notes and Coins](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Erläuterungen der Zentralbank zur neuen Serie von Banknoten und Münzen aus dem Jahr 2000, zur Zusammensetzung der Nennwerte, zu den Münzarten und zum Anteil der verschiedenen Banknoten am Gesamtwert des Umlaufgeldes im Jahr 2014.
 
-[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Englischer historischer Bericht über die Namensstreitigkeiten des NT$ von einer lokalen zu einer gesetzlichen Währung, die Wiederaufnahme des Betriebs der Zentralbank und die rechtliche Festlegung im Jahr 2000.
+[^5]: [Taipei Times: Taiwan in Time: How the New Taiwan dollar became the national currency](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Historische englischsprachige Berichterstattung über die Namensstreitigkeiten bei der Entwicklung des Neuen Taiwan-Dollars von einer lokalen Währung zu einer gesetzlichen Währung, die Wiederaufnahme der Tätigkeit der Zentralbank und die gesetzliche Festlegung im Jahr 2000.
 
-[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Detailseite eines in RePEc gelisteten wirtschaftswissenschaftlichen Journalartikels über die Forschung zur Inflation und Stabilisierung in Taiwan zwischen 1945 und 1952.
+[^6]: [G. E. Makinen: The Taiwanese Hyperinflation and Stabilization of 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Detailseite eines in RePEc gelisteten wirtschaftswissenschaftlichen Journalartikels, der die Bibliografie und den akademischen Kontext der Forschung zur Inflation und Stabilisierung in Taiwan zwischen 1945 und 1952 dokumentiert.
 
-[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Das Währungs-Museum der Zentralbank erläutert Berge, Gebäude, einheimische Arten und Sicherheitsmerkmale auf den aktuellen Banknoten sowie die Hintergründe der Motive.
+[^7]: [Central Bank Currency Museum: The Banknote and Its Design Tell a Story](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Das Währungsmuseum der Zentralbank erläutert die Berge, Gebäude, einheimischen Arten und Fälschungsschutzbilder auf den aktuellen Banknoten und bietet spezifische Hintergründe zu den Motiven der verschiedenen Nennwerte.
 
-[^8]: [Academia Sinica Institute of Taiwan History: Hyperinflation in Postwar Taiwan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Akademische Bibliographieseite des Instituts für Taiwan-Geschichte der Academia Sinica über die Forschung von Wu Tsung-min zur Hyperinflation nach dem Krieg.
+[^8]: [Academia Sinica Institute of Taiwan History: Die Hyperinflation in Taiwan nach dem Krieg (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Akademische Bibliografieseite des Instituts für Taiwan-Geschichte der Academia Sinica, die den offiziellen Titel, das Publikationsorgan und den Zeitraum von Wu Cong-min's Forschung zur Hyperinflation nach dem Krieg angibt.
 
-[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Englische Seite zur Geschichte der Bank of Taiwan über ihren institutionellen Hintergrund im Finanzsystem der japanischen Kolonialzeit und der Nachkriegszeit sowie in den Bereichen Staatskasse und Währungsemission.
+[^9]: [Bank of Taiwan: Bank History](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Die englischsprachige Geschichtsseite der Bank of Taiwan erläutert den institutionellen Hintergrund der Bank im Finanzsystem während der japanischen Kolonialzeit und nach dem Krieg, sowie ihre Aufgaben als Staatskasse und bei der Währungsausgabe.
+
+[^10]: [Zentralbank 〈Banknoten des Neuen Taiwan-Dollars〉](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Auflistung der Vorder- und Rückseitenmotive der verschiedenen Banknoten, zum Vergleich der Berge und Tiere auf den Rückseiten der 500-, 1.000- und 2.000-Yuan-Scheine.
