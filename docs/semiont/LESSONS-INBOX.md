@@ -332,6 +332,20 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-17 twmd-data-refresh-am — 待 commit 清單只住在進程的記憶體裡，重掛一次就有一批譯文永遠不出門
+
+- **pattern**: `pending-commit-list-dies-with-the-process`
+- **原則**：「翻好了、還沒 commit」如果只記在進程記憶體裡，進程一停，檔案還在、這件事不在了。新進程看到檔案存在，當成做完，於是它不會被重做，也不會被送出
+- **觸發**：404 監測亮 phantom 黃燈（12-15 共 104 次，門檻 50），抽到的 17 條路徑全是工作樹裡未追蹤的譯文。早於現行 dispatcher 的共 41 篇（34 新、7 更新），線上最長 404 了四天，本機覆蓋率把 34 頁新譯文算成已翻譯。34 篇都寫在維護班重掛 dispatcher 前兩小時內（12-13 09:09、12-14 09:23、12-15 08:54）。MAINTAINER §1.1b 第 10 步有打撈，三班都備份了檔案，也都記「未動用」→ `memory/2026-12-17-060815-twmd-data-refresh-am.md`
+- **instances**：
+  - 2026-12-13 maintainer-am 重掛：留下 9 篇
+  - 2026-12-14 maintainer-am 重掛：留下 17 篇新譯文
+  - 2026-12-15 maintainer-daily 重掛：留下 8 篇新譯文
+- **可能層級**：操作規則（BABEL-VORTEX／MAINTAINER §1.1b）＋儀器
+- **相關**：REFLEXES #38 (f)「存活 ≠ 生產」往下一層的「生產 ≠ 交付」；MEMORY §神經迴路「推送迴圈被髒檔擋住」那條量的是已 commit 沒推，這條是連 commit 都沒有，`babel-push-state.json` 看不到。`flush_stale_pending()` 只管同一個進程內的零頭
+- **verification_count**: 3
+- **候選機械化**：(a) dispatcher 起跑時掃 `knowledge/{lang}/` 未追蹤且早於本輪的譯文，重跑閘門後收進待 commit 清單；(b) `babel-pulse` 交付行多印「未追蹤譯文 N 篇、最舊 X 小時」；(c) 維護班停 dispatcher 之後、重掛之前先打撈，不以「檔案完好」當略過理由
+
 ### 2026-12-16 twmd-maintainer-daily — guard-checked-at-enqueue-not-at-dispatch：守門只在排佇列那一刻問，佇列卻活十幾個小時
 
 - **pattern**: `guard-checked-at-enqueue-not-at-dispatch`

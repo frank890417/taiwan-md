@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "generator": "scripts/tools/article-census.py",
-  "head": "c53ea71a0",
+  "head": "55231f478",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1309,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-18",
-      "end": "2026-12-16",
+      "start": "2026-11-19",
+      "end": "2026-12-17",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -55,7 +55,7 @@
         "p75": 4700,
         "p90": 5989,
         "n": 1300,
-        "mean": 3616.9
+        "mean": 3617.0
       },
       "fn_defs": {
         "p5": 0,
@@ -145,27 +145,27 @@
       }
     },
     "recent_45d": {
-      "n": 156,
+      "n": 155,
       "cjk": {
         "p5": 1170,
-        "p10": 1297,
+        "p10": 1288,
         "p25": 2482,
-        "p33": 3140,
+        "p33": 3160,
         "p50": 4093,
-        "p75": 4840,
+        "p75": 4853,
         "p90": 5444,
-        "n": 156,
-        "mean": 3719.7
+        "n": 155,
+        "mean": 3729.6
       },
       "fn_defs": {
         "p5": 1,
         "p10": 2,
         "p25": 11,
-        "p33": 12,
+        "p33": 13,
         "p50": 16,
         "p75": 19,
         "p90": 24,
-        "n": 156,
+        "n": 155,
         "mean": 16.4
       }
     }
@@ -459,7 +459,7 @@
         "curationReason": "unverified",
         "reason": "3 軸弱：腳註 0、零媒體、段落 28 段／中位 45 字",
         "cover": "none",
-        "cjk": 2673,
+        "cjk": 2677,
         "fn": 0
       },
       {
@@ -501,9 +501,9 @@
         "category": "Culture",
         "curation": null,
         "curationReason": null,
-        "reason": "3 軸弱：字數 2488、腳註 6、零媒體",
+        "reason": "3 軸弱：字數 2468、腳註 6、零媒體",
         "cover": "none",
-        "cjk": 2488,
+        "cjk": 2468,
         "fn": 6
       },
       {
@@ -2845,12 +2845,13 @@
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/田馥甄.md",
     "knowledge/People/魏哲家.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/People/許美華.md",
+    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Geography/台灣五大地形與地理結構.md",
+    "knowledge/Politics/議員制度.md",
     "knowledge/People/三毛.md",
+    "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/Food/台灣醬料與調味.md",
     "knowledge/About/台灣官方網站資源.md",
@@ -3229,7 +3230,6 @@
     "knowledge/Music/農村武裝青年.md",
     "knowledge/Music/陳嫺靜.md",
     "knowledge/Nature/Palakaw.md",
-    "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
     "knowledge/Nature/台灣國家公園.md",
     "knowledge/Nature/台灣山岳與登山文化.md",
     "knowledge/Nature/台灣山椒魚.md",
@@ -3462,7 +3462,6 @@
     "knowledge/Politics/直轄市山地原住民區長.md",
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/罷免制度.md",
-    "knowledge/Politics/議員制度.md",
     "knowledge/Politics/選舉公報.md",
     "knowledge/Politics/選舉過程.md",
     "knowledge/Politics/韓流.md",
@@ -3507,6 +3506,7 @@
     "knowledge/Society/台灣的事實查核生態.md",
     "knowledge/Society/台灣的企鵝.md",
     "knowledge/Society/台灣的詐騙與打詐.md",
+    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Society/台灣省籍矛盾.md",
     "knowledge/Society/台灣社區與里文化.md",
     "knowledge/Society/台灣統獨光譜.md",

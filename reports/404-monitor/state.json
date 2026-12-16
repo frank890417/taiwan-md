@@ -1,79 +1,6 @@
 {
   "days": [
     {
-      "date": "2026-09-21",
-      "total_404": 4533,
-      "truncated": false,
-      "families": {
-        "scanner": {
-          "count": 1632,
-          "bot": 1103,
-          "browser": 471,
-          "empty": 58
-        },
-        "probe-wellknown": {
-          "count": 122,
-          "bot": 48,
-          "browser": 74,
-          "empty": 0
-        },
-        "unknown": {
-          "count": 2094,
-          "bot": 1135,
-          "browser": 959,
-          "empty": 0
-        },
-        "missing-asset": {
-          "count": 51,
-          "bot": 15,
-          "browser": 36,
-          "empty": 0
-        },
-        "stale-asset": {
-          "count": 24,
-          "bot": 13,
-          "browser": 11,
-          "empty": 0
-        },
-        "md-extension": {
-          "count": 336,
-          "bot": 253,
-          "browser": 83,
-          "empty": 0
-        },
-        "bad-encoding": {
-          "count": 123,
-          "bot": 35,
-          "browser": 88,
-          "empty": 0
-        },
-        "slug-variant": {
-          "count": 133,
-          "bot": 131,
-          "browser": 2,
-          "empty": 0
-        },
-        "renamed-or-truncated": {
-          "count": 9,
-          "bot": 4,
-          "browser": 5,
-          "empty": 0
-        },
-        "untranslated-demand": {
-          "count": 4,
-          "bot": 3,
-          "browser": 1,
-          "empty": 0
-        },
-        "phantom": {
-          "count": 5,
-          "bot": 4,
-          "browser": 1,
-          "empty": 0
-        }
-      }
-    },
-    {
       "date": "2026-09-22",
       "total_404": 5537,
       "truncated": false,
@@ -4289,7 +4216,86 @@
           "empty": 0
         }
       }
+    },
+    {
+      "date": "2026-12-15",
+      "total_404": 4383,
+      "truncated": false,
+      "families": {
+        "probe-wellknown": {
+          "count": 157,
+          "bot": 14,
+          "browser": 143,
+          "empty": 0
+        },
+        "unknown": {
+          "count": 2442,
+          "bot": 849,
+          "browser": 1593,
+          "empty": 0
+        },
+        "scanner": {
+          "count": 983,
+          "bot": 2,
+          "browser": 981,
+          "empty": 0
+        },
+        "bad-encoding": {
+          "count": 77,
+          "bot": 74,
+          "browser": 3,
+          "empty": 0
+        },
+        "missing-asset": {
+          "count": 68,
+          "bot": 14,
+          "browser": 54,
+          "empty": 0
+        },
+        "md-extension": {
+          "count": 228,
+          "bot": 103,
+          "browser": 125,
+          "empty": 0
+        },
+        "stale-asset": {
+          "count": 62,
+          "bot": 9,
+          "browser": 53,
+          "empty": 0
+        },
+        "phantom": {
+          "count": 104,
+          "bot": 70,
+          "browser": 34,
+          "empty": 0
+        },
+        "slug-variant": {
+          "count": 230,
+          "bot": 210,
+          "browser": 20,
+          "empty": 0
+        },
+        "untranslated-demand": {
+          "count": 16,
+          "bot": 16,
+          "browser": 0,
+          "empty": 0
+        },
+        "renamed-or-truncated": {
+          "count": 14,
+          "bot": 8,
+          "browser": 6,
+          "empty": 0
+        },
+        "diary-date-mismatch": {
+          "count": 2,
+          "bot": 2,
+          "browser": 0,
+          "empty": 0
+        }
+      }
     }
   ],
-  "updated": "2026-12-15T22:03:33.458060+00:00"
+  "updated": "2026-12-16T22:03:53.726430+00:00"
 }

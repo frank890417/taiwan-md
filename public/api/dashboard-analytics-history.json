@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T22:03:09Z",
+  "generatedAt": "2026-12-16T22:03:29Z",
   "ga": {
-    "startDate": "2025-12-16",
-    "endDate": "2026-12-15",
+    "startDate": "2025-12-17",
+    "endDate": "2026-12-16",
     "totals": {
-      "activeUsers": 868360,
-      "screenPageViews": 1254052,
-      "activeUsersExcludingSuspectedAutomation": 724564,
-      "screenPageViewsExcludingSuspectedAutomation": 1110293
+      "activeUsers": 876659,
+      "screenPageViews": 1264891,
+      "activeUsersExcludingSuspectedAutomation": 728863,
+      "screenPageViewsExcludingSuspectedAutomation": 1116674
     },
     "daily": [
       {
@@ -1923,10 +1923,17 @@
       },
       {
         "date": "2026-12-15",
-        "activeUsers": 8526,
+        "activeUsers": 8435,
         "screenPageViews": 9768,
-        "activeUsersExcludingSuspectedAutomation": 4411,
+        "activeUsersExcludingSuspectedAutomation": 4305,
         "screenPageViewsExcludingSuspectedAutomation": 5594
+      },
+      {
+        "date": "2026-12-16",
+        "activeUsers": 9421,
+        "screenPageViews": 10839,
+        "activeUsersExcludingSuspectedAutomation": 4957,
+        "screenPageViewsExcludingSuspectedAutomation": 6381
       }
     ],
     "suspectedAutomationDefinition": {
@@ -1945,8 +1952,8 @@
   },
   "searchConsole": {
     "startDate": "2026-03-16",
-    "endDate": "2026-12-15",
-    "totals": { "clicks": 223016, "impressions": 22976262 },
+    "endDate": "2026-12-16",
+    "totals": { "clicks": 226287, "impressions": 23168185 },
     "daily": [
       {
         "date": "2026-03-16",
@@ -3861,30 +3868,37 @@
       },
       {
         "date": "2026-12-14",
-        "clicks": 2186,
-        "impressions": 202338,
-        "ctr": 1.08,
+        "clicks": 2201,
+        "impressions": 202377,
+        "ctr": 1.09,
         "position": 6.63
       },
       {
         "date": "2026-12-15",
-        "clicks": 1855,
-        "impressions": 83804,
-        "ctr": 2.21,
-        "position": 6.81
+        "clicks": 2839,
+        "impressions": 192829,
+        "ctr": 1.47,
+        "position": 6.97
+      },
+      {
+        "date": "2026-12-16",
+        "clicks": 2272,
+        "impressions": 82859,
+        "ctr": 2.74,
+        "position": 6.49
       }
     ]
   },
   "sourceFreshness": {
     "ga": {
-      "fetchedAt": "2026-12-15T22:03:09Z",
-      "dataThrough": "2026-12-15",
+      "fetchedAt": "2026-12-16T22:03:29Z",
+      "dataThrough": "2026-12-16",
       "status": "fresh",
       "error": null
     },
     "searchConsole": {
-      "fetchedAt": "2026-12-15T22:03:09Z",
-      "dataThrough": "2026-12-15",
+      "fetchedAt": "2026-12-16T22:03:29Z",
+      "dataThrough": "2026-12-16",
       "status": "fresh",
       "error": null
     }

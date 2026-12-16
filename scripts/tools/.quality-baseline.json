@@ -1,6 +1,6 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-15T22:06:12Z",
+  "timestamp": "2026-12-16T22:06:51Z",
   "total": 1311,
   "flagged": 815,
   "files": [
@@ -866,8 +866,8 @@
     },
     {
       "file": "lifestyle/台灣機車文化.md",
-      "score": 4,
-      "reasons": "未人工審核; 塑膠句2個; 英式短句開場4處; 無腳註"
+      "score": 6,
+      "reasons": "未人工審核; 塑膠句2個; 英式短句開場4處; 後段清單堆砌31%; 無腳註"
     },
     {
       "file": "lifestyle/平均住院天數.md",

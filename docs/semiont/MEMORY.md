@@ -362,3 +362,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-16 | 085735-twmd-maintainer-daily | 23 外部 PR 全合併（衝突在 worktree 解）；五篇公職人物 description 依 #139 還原；修 babel 派工前不重查投稿 PR | 守門要問在動手前最後一刻 | [→](memory/2026-12-16-085735-twmd-maintainer-daily.md) |
 | 2026-12-17 | 003330-twmd-babel-nightly | 續命班：dispatcher 00:04 起仍在產、十批 commit，三重巡檢過沒重啟；12 語 98.5–99.1%，12 篇缺 slug 仍排不進佇列；codex 登入與付費餘額缺席 | 活著只說明生產沒停，沒說缺的為什麼缺 | [→](memory/2026-12-17-003330-twmd-babel-nightly.md) |
 | 2026-12-17 | 053911-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀無差異，launchd 八條備妥、看門狗一致，什麼都沒改 | 冒煙測試 12-22 到期剩五天，交接改指名哲宇 | [→](memory/2026-12-17-053911-twmd-routine-sync.md) |
+| 2026-12-17 | 060815-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；404 黃燈追出 41 篇譯文因 dispatcher 重掛沒被 commit，線上仍 404，交維護班打撈 | 檔案還在，不等於出了門 | [→](memory/2026-12-17-060815-twmd-data-refresh-am.md) |

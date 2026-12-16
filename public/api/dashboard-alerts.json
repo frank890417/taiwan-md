@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T22:07:08.514Z",
+  "lastUpdated": "2026-12-16T22:07:56.945Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 4,
@@ -13,25 +13,25 @@
       "firstSeen": "2026-07-05"
     },
     {
-      "id": "routine-silent-taiwanmd-routine-twmd-feedback-triage",
+      "id": "cf-404-phantom-2026-12-15",
       "severity": "yellow",
-      "message": "routine taiwanmd-routine-twmd-feedback-triage 沉默死亡：2026-12-14T23:00 fire 後 23.1h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-16 07:00（台北），還有 1 小時",
-      "source": "routine-live-state.json × git log",
-      "owner": "taiwanmd-routine-twmd-feedback-triage",
-      "firstSeen": "2026-12-15"
+      "message": "2026-12-15 phantom（CF 說 404 但 route 表裡頁面存在）104 > 50/day — 異常，需要單獨查",
+      "source": "reports/404-monitor/latest.json",
+      "owner": "twmd-maintainer",
+      "firstSeen": "2026-12-16"
     },
     {
-      "id": "routine-silent-twmd-babel-nightly",
+      "id": "memory-index-rows",
       "severity": "yellow",
-      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-15T16:30 fire 後 5.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-17 00:30（台北），還有 18 小時",
-      "source": "routine-live-state.json × git log",
-      "owner": "twmd-babel-nightly",
-      "firstSeen": "2026-12-15"
+      "message": "MEMORY.md 索引 inline 84 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "source": "MEMORY.md",
+      "owner": "twmd-distill-weekly",
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 715 天）、rd-gdp（年資料，期間到 2024-12-31，已 715 天）、ghg-emissions（年資料，期間到 2024-12-31，已 715 天）、museums（年資料，期間到 2024-12-31，已 715 天）、isbn-titles（年資料，期間到 2024-12-31，已 715 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 716 天）、rd-gdp（年資料，期間到 2024-12-31，已 716 天）、ghg-emissions（年資料，期間到 2024-12-31，已 716 天）、museums（年資料，期間到 2024-12-31，已 716 天）、isbn-titles（年資料，期間到 2024-12-31，已 716 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"

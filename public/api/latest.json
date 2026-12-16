@@ -1,280 +1,325 @@
 {
-  "_generated": "2026-12-15T22:05:30.657Z",
+  "_generated": "2026-12-16T22:06:12.055Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
       {
-        "title": "拉美島事件：洞口被封住八天，一千人的島被公司清空",
-        "desc": "1636年4月26日，荷蘭東印度公司與新港社、放索社聯軍在今小琉球找到拉美島人躲藏的大洞窟，封住洞口以煙燻逼出，5月4日洞內發現約二、三百具屍體，323人被送往大員。這座島原有約一千名南島語族居民，1645年最後十餘人也被捕走，島嶼被出租給漢人開墾，原住民族從自己的島上消失，只留下烏鬼洞的傳說。",
+        "title": "北一女中：一座女子校園如何保存升學、身體與公共記憶",
+        "desc": "臺北百年女校，前身是 1904 年創設的國語學校第三附屬高等女學校，最初提供在臺日籍女子中等教育，日臺共學後臺籍生比例仍極低。1933 年光復樓落成；1952 年，校長江學珠因學校緊鄰總統府、被視為空襲首要目標，提議以深綠制服取代白衣黑裙，讓學生躲入樹叢時得以偽裝。從殖民篩選到冷戰科學教育，再到學生以詩歌諷刺拒馬，名校光環下保存的是女性身體、權力與公共記憶的拉鋸。",
         "category": "history",
-        "href": "/history/%E6%8B%89%E7%BE%8E%E5%B3%B6%E4%BA%8B%E4%BB%B6",
-        "date": "2026-12-14T08:48:45+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/lamey-wugui-cave-stele-2025.webp"
+        "href": "/history/%E5%8C%97%E4%B8%80%E5%A5%B3",
+        "date": "2026-12-15T17:34:47+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/taipei-first-girls-high-school-gate.webp"
       },
       {
-        "title": "刑法一百條：陰謀二字關了台灣四十年，強暴脅迫四字才把言論放出來",
-        "desc": "1935年公布的刑法第100條，把預備或陰謀犯內亂罪寫進條文，1949年後又與懲治叛亂條例的唯一死刑相連。1991年5月9日獨台會案逮捕陳正然等五人，100行動聯盟隨後要求廢除惡法，1992年5月16日修正公布，加入以強暴或脅迫著手實行，刪除陰謀。這條法條的歷史，是台灣從思想入罪、言論叛亂，走向和平主張除罪化的一段路，也留下國家權力邊界的提醒。",
+        "title": "莫拉克風災：房子蓋好了，家何時才回得去",
+        "desc": "重創台灣的風災，2009 年 8 月 8 日莫拉克颱風帶來極端降雨，在南部與東部山區引發洪水、土石流與崩塌，小林村有 407 人罹難。災後以特別條例推動重建，截至 2021 年 4 月共有 43 處永久屋基地、3,583 戶；原住民族永久屋遷村戶有 2,379 戶離災又離鄉，占 85%。房屋落成未能自動接回生計、文化與部落關係，也留下核心追問：安全由誰定義，家又由誰決定。",
         "category": "history",
-        "href": "/history/%E5%88%91%E6%B3%95%E4%B8%80%E7%99%BE%E6%A2%9D",
-        "date": "2026-12-14T08:48:42+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/criminal-code-article-100-legislative-yuan-2024.webp"
+        "href": "/history/%E8%8E%AB%E6%8B%89%E5%85%8B%E9%A2%A8%E7%81%BD",
+        "date": "2026-12-15T17:34:47+08:00",
+        "readingTime": 8,
+        "image": ""
       },
       {
-        "title": "基隆市：離台北最近的港口，最被台北看不見",
-        "desc": "凌晨四點的崁仔頂魚市還在拍賣聲裡。糶手用閩南語喊價，幾秒鐘內一籃魚從花蓮、宜蘭、八斗子的漁船上換到台北東區的日本料理店。1626 年西班牙人在和平島插下旗子，1875 年沈葆楨把「雞籠」改成「基地昌隆」，1984 年這裡是世界第七大貨櫃港。然後三件事同時發生：高雄港超越、桃機啟用、礦業圈崩解。今天 36 萬人住這裡，39% 通勤到台北上班。台北看見的是衰退，海洋看見的是一座從沒離開過位置的港口。",
-        "category": "geography",
-        "href": "/geography/%E5%9F%BA%E9%9A%86%E5%B8%82",
-        "date": "2026-12-14T08:44:36+08:00",
-        "readingTime": 14,
-        "image": "/article-images/geography/keelung-hero.webp"
+        "title": "日治時期",
+        "desc": "日本治台史，1895 至 1945 年的 50 年間，總督府以六三法、警察與保甲建立殖民管控，也推動縱貫鐵路、嘉南大圳與公學校教育；1908 年鐵路全線通車，嘉南大圳灌溉 15 萬公頃農田，學齡兒童就學率由初期不到 5% 升至 1944 年約 71%。抗爭則有議會請願、文化啟蒙與霧社事件的武裝抗日，1937 年後皇民化動員更深入語言、姓名與信仰。現代化遺產與殖民剝削始終交織，也留下日語世代與戰後族群認同的複雜張力。",
+        "category": "history",
+        "href": "/history/%E6%97%A5%E6%B2%BB%E6%99%82%E6%9C%9F",
+        "date": "2026-12-15T17:28:30+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/government-general-building-taihoku.webp"
       },
       {
-        "title": "西門町：日本人 1896 蓋的娛樂街，130 年後還是台北最年輕的街",
-        "desc": "1908 年 12 月，近藤十郎設計的西門紅樓開市，八卦堂 + 十字樓兩棟磚造市場是日本帝國送給台北的「淺草」。三十年後日本人走了，1961 年中華商場八棟順著縱貫鐵路長出來，1992 年連同鐵路一起被拆。1999 年徒步區劃定，板南線通車，西門町變成台北少年的露天客廳。從清領城外、日治娛樂特區、戰後電影街、戒嚴期 MTV、解嚴後嘻哈滑板、到 2026 年的 Cosplay 跟同志酒吧 — 同一個八卦堂下面，已經換了五代少年。",
-        "category": "geography",
-        "href": "/geography/%E8%A5%BF%E9%96%80%E7%94%BA",
-        "date": "2026-12-14T02:49:58+08:00",
-        "readingTime": 22,
-        "image": "/article-images/geography/ximending-red-house-octagonal-2021.webp"
+        "title": "清治時期",
+        "desc": "清朝治台史，1683 年施琅攻克澎湖，台灣納入版圖；此後 212 年，從三禁政策、土牛紅線的消極管控，走向開港通商與建省現代化。漢人移民在墾殖與分類械鬥中形成社會秩序，平埔族群則面臨土地流失、文化消逝。1874 年牡丹社事件促使沈葆楨推動開山撫番，1885 年劉銘傳出任首任巡撫，修鐵路、架電報、辦郵政。1895 年《馬關條約》割台，台灣民主國不足兩月即瓦解，更暴露當時社會缺乏統一動員能力的侷限。",
+        "category": "history",
+        "href": "/history/%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F",
+        "date": "2026-12-15T17:28:30+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
       },
       {
-        "title": "台灣街頭藝術與塗鴉文化",
-        "desc": "1924 年出生的老兵黃永阜，2008 年起在台中一處待拆的聚落牆上作畫，畫出後來的彩虹眷村。同一時期的城市牆面上還有另一群人：塗鴉客在河濱公園的合法塗鴉區與違規噴漆之間來去。這篇整理哪裡可以畫、畫錯地方會怎樣，以及彩虹眷村保存下來以後發生的事。",
+        "title": "OPEN小將：一隻把便利商店變成角色舞台的宇宙犬",
+        "desc": "統一超商宇宙犬 OPEN小將，2005 年從促銷海報、集點贈品與爆米花包裝出發，逐步跨足主題門市、路跑、大氣球遊行、手機遊戲與電影《OPEN！OPEN！》，OPEN!CARES 在 2010 至 2019 年間造訪超過 100 家醫院、關懷超過 7,000 名病童。2023 年後主要同框對象由小桃轉為雪鈴兔波波，引發粉絲對角色關係與畫風的爭議；二十年跨媒介擴張，真正考驗是如何更新而不丟失辨識核心。",
         "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E8%A1%97%E9%A0%AD%E8%97%9D%E8%A1%93%E8%88%87%E5%A1%97%E9%B4%89%E6%96%87%E5%8C%96",
-        "date": "2026-12-14T02:49:58+08:00",
+        "href": "/culture/openchan",
+        "date": "2026-12-15T17:28:30+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "追垃圾車的島：台灣從垃圾危機到回收奇蹟",
+        "desc": "垃圾島的翻身，1993 年台灣回收率趨近於零，400 多座掩埋場瀕臨飽和；此後以 1996 年台北市「垃圾不落地」、1997 年「四合一資源回收」與 2000 年台北市「隨袋徵收」，把分類與付費誘因編進日常。貝多芬〈給愛麗絲〉成了倒垃圾的訊號，2024 年資源回收率達 55%，EPI 廢棄物回收項目獲 96.7 分，與新加坡並列亞洲第一。這不是單一政策，而是一個世代的行為重塑；底渣計入回收的爭議與高齡者追車的困難，則提醒奇蹟仍未到終點。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E5%9B%9E%E6%94%B6%E8%88%87%E8%B3%87%E6%BA%90%E5%BE%AA%E7%92%B0%E6%96%87%E5%8C%96",
+        "date": "2026-12-15T17:28:30+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "台灣在國際標準中的標示問題",
+        "desc": "一場命名拉鋸，從 1971 年聯合國第 2758 號決議延伸到全球數位基礎設施。1974 年首版 ISO 3166 將台灣標為「Taiwan, Province of China」，代碼 TW 沿用至今；2013 年 Ubuntu 鏡像站介面的回報，則讓開源社群持續以 bug report 與 pull request 爭取中性標示。台灣曾在 2009 至 2016 年以「Chinese Taipei」名義、觀察員身分列席世界衛生大會 8 屆，2017 年起未再獲邀；新版護照則於 2021 年 1 月發行，放大「TAIWAN」字樣。技術標準援引政治格局，每個下拉選單因此都成為主權如何被看見的現場。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E5%9C%A8%E5%9C%8B%E9%9A%9B%E6%A8%99%E6%BA%96%E4%B8%AD%E7%9A%84%E6%A8%99%E7%A4%BA%E5%95%8F%E9%A1%8C",
+        "date": "2026-12-15T17:21:14+08:00",
         "readingTime": null,
         "image": ""
       },
       {
-        "title": "台灣街頭塗鴉：從深夜的法外之徒到西門町的城市之光",
-        "desc": "1989 年呂學淵在民生東路噴下第一道線條，開啟了台灣塗鴉的地下史。從大腸王的都市傳說到 Candy Bird 的社會批判，這場與環保局追逐三十年的遊戲，正重新定義台灣的城市美學。",
-        "category": "art",
-        "href": "/art/%E8%A1%97%E9%A0%AD%E5%A1%97%E9%B4%89",
-        "date": "2026-12-14T02:49:58+08:00",
+        "title": "早餐店阿姨與社區情報網",
+        "desc": "社區情報樞紐，早餐店阿姨靠每天 3 分鐘的高頻接觸、低壓互動與長期記憶，記住口味，從點餐與神情讀出生活變化，再把施工、考試、裁員等消息篩選轉告需要的人。1981 年首家西式早餐店美而美開張，早餐外食逐漸成為日常；截至 2023 年 7 月，全台營業登記早餐店達 18,919 家，比便利商店還多。她們呼應「弱連結」理論；當外送與連鎖化擴張，被阿姨記住，正是演算法難以取代、卻逐漸流失的人情基礎建設。",
+        "category": "society",
+        "href": "/society/%E6%97%A9%E9%A4%90%E5%BA%97%E9%98%BF%E5%A7%A8%E8%88%87%E7%A4%BE%E5%8D%80%E6%83%85%E5%A0%B1%E7%B6%B2",
+        "date": "2026-12-15T17:21:14+08:00",
         "readingTime": 8,
-        "image": "/article-images/art/street-graffiti-hero-2021.webp"
+        "image": ""
       },
       {
-        "title": "新臺幣：四萬換一元之後，直到 2000 年才成為國幣",
-        "desc": "1949 年 6 月 15 日，四萬張舊臺幣換成一元新臺幣。這張每天買早餐的鈔票，卻直到 2000 年才在法規上成為中華民國貨幣。它走過惡性通膨、金門限地鈔券與中央銀行接管，也把山林、總統府和一條島嶼的記憶放進錢包。新臺幣的歷史，是一場危機如何慢慢變成日常信任。",
-        "category": "economy",
-        "href": "/economy/%E6%96%B0%E5%8F%B0%E5%B9%A3",
-        "date": "2026-12-14T01:01:39+08:00",
+        "title": "自助餐阿姨的謎之目測精算能力",
+        "desc": "目測定價的街角技藝，把 1 盤飯菜變成經驗、觀察與社會判斷的即時運算。1962 年「台北第一速簡餐廳」以明碼標價、托盤自取開業，1964 年即因建築改建關門；2021 年研究以 6 種 AI 模型辨識 22 種菜色，準確率達 96.3%，每張僅 0.108 秒，卻仍無法定價。阿姨看飯的鬆緊、油量、肉的視覺佔比與夾菜手法，也斟酌熟客、學生等處境，讓科技難以複製的，不只是估算，更是那 0.5 秒裡的人情與偏見。",
+        "category": "society",
+        "href": "/society/%E8%87%AA%E5%8A%A9%E9%A4%90%E9%98%BF%E5%A7%A8%E7%9A%84%E8%AC%8E%E4%B9%8B%E7%9B%AE%E6%B8%AC%E7%B2%BE%E7%AE%97%E8%83%BD%E5%8A%9B",
+        "date": "2026-12-15T17:21:14+08:00",
         "readingTime": 8,
-        "image": "/article-images/economy/central-bank-roc-main-building-2023.webp"
+        "image": ""
       },
       {
-        "title": "羅漢腳：無田無妻睡在廟口，清代台灣把單身漢寫成治安問題",
-        "desc": "1762年台南赤崁竹枝詞第一次寫下羅漢腳，1767年官府立碑嚴禁，1833年陳盛韶在問俗錄說大市不下數百人、小市村不下數十人。渡台禁令讓清初移民多為單身男性，1811年全台漢人約194萬，性別失衡與無田產把一群人推向廟口與路邊。他們挑擔、開墾、扛轎，也被官府寫成械鬥與民變的源頭，成為移民社會最難安放的一群人。",
-        "category": "history",
-        "href": "/history/%E7%BE%85%E6%BC%A2%E8%85%B3",
-        "date": "2026-12-14T00:57:30+08:00",
-        "readingTime": 15,
-        "image": "/article-images/history/luohanjiao-youyinggong-temple-2015.webp"
+        "title": "中選會制度：行政立法雙重節制的反直覺設計",
+        "desc": "台灣選務的獨立機關，1980 年成立，2009 年《中央選舉委員會組織法》確立今日架構。9 至 11 名委員由行政院長提名、立法院同意、總統任命，任期 4 年且不得連任，同黨籍不得超過三分之一。從審定候選人資格到公告當選名單，並協調 17,000 多個投開票所，實際選務則由縣市民政局調來的公教人員執行。它寧可承受朝小野大的提名僵局，也不讓任何一黨獨占選舉裁判。",
+        "category": "politics",
+        "href": "/politics/%E4%B8%AD%E9%81%B8%E6%9C%83%E5%88%B6%E5%BA%A6",
+        "date": "2026-12-15T17:21:14+08:00",
+        "readingTime": 12,
+        "image": ""
       },
       {
-        "title": "三七五減租：一張租約把佃租壓到收穫的三成七五，七十七年後還沒退場",
-        "desc": "1949年4月14日，台灣省政府頒行私有耕地租用辦法，把佃租上限壓到主要作物全年收穫的37.5%。三個月內296,043戶換訂新約，訂約面積256,557公頃。1951年減租寫進條例，六年租期與書面登記跟著入法。它讓佃農多留收穫，也讓地主失去調租與撤佃的自由，爭議一路延續到今天仍存在的兩萬多件租約，保護佃農的制度也變成農地流動時要先解釋清楚的歷史包袱。",
-        "category": "history",
-        "href": "/history/%E4%B8%89%E4%B8%83%E4%BA%94%E6%B8%9B%E7%A7%9F",
-        "date": "2026-12-14T00:57:23+08:00",
-        "readingTime": 18,
-        "image": "/article-images/history/375-rent-reduction-martial-law-1949.webp"
+        "title": "台灣公投制度：1947 年就寫進憲法，等了 56 年才等到一部法",
+        "desc": "直接民權制度，1947 年憲法已明定創制、複決，卻到 2003 年才立《公民投票法》。2004 年首投兩案同意票逾九成，投票率 45% 未達門檻而不通過。2017 年下修提案、連署與通過門檻，2018 年十案綁大選讓投票所在投票時間結束後仍有人排隊、開票至深夜，2019 年脫鉤、2025 年再修法接回大選。2026 年「廢除非核家園」以 37.17% 投票權人同意通過，反覆擺盪的設計，始終在民意動員、選務容量與投票便利之間尋找平衡。",
+        "category": "politics",
+        "href": "/politics/%E5%8F%B0%E7%81%A3%E5%85%AC%E6%8A%95%E5%88%B6%E5%BA%A6",
+        "date": "2026-12-15T17:21:14+08:00",
+        "readingTime": 13,
+        "image": ""
       },
       {
-        "title": "連戰：西安出生的台南子弟，兩度站在總統府門外又走進人民大會堂",
-        "desc": "1936年8月27日連戰生於西安，祖父連橫寫《台灣通史》，父親連震東曾任內政部長。他1993年任行政院長，1996年成為首位民選副總統，2000年總統大選只得292萬5513票居第三，2004年連宋配以2萬9518票之差落敗。2005年他以國民黨主席身分在北京與胡錦濤會面，建立國共定期溝通平台，兩岸評價至今分歧。他也是連勝文之父，連家四代都在台灣政治留名，支持者稱他破冰，批評者稱他繞過政府。",
-        "category": "people",
-        "href": "/people/%E9%80%A3%E6%88%B0",
-        "date": "2026-12-14T00:47:26+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/lien-chan-premier.webp"
+        "title": "歡樂無法黨：香菜蛋糕、柚子名單，和一個沒走完法人登記的政治實驗",
+        "desc": "網路創作者的組黨實驗，2019 年 11 月 14 日，邱威傑、張志祺與陳子見以香菜蛋糕和黨主席選舉完成創黨大會，同月 21 日把柴犬柚子列為 13 席不分區名單首位。邱威傑稱這是無意投入 2020 選舉的「大型公民教育課」；2021 年 2 月 19 日，內政部因備案後一年內未完成法人登記而廢止備案。笑話降低了政治門檻，卻不能取代組織、財務與代表性的責任，留下如何讓人願意進場又對進場負責的問句。",
+        "category": "politics",
+        "href": "/politics/%E6%AD%A1%E6%A8%82%E7%84%A1%E6%B3%95%E9%BB%A8",
+        "date": "2026-12-15T17:21:14+08:00",
+        "readingTime": 8,
+        "image": ""
       },
       {
-        "title": "宋楚瑜：唯一的民選省長，五次站在總統府門外",
-        "desc": "1994年12月3日，宋楚瑜以472萬6012票、56.22%當選台灣省長，成為台灣史上第一位也是唯一一位民選省長。四年後精省凍結省長選舉，他與李登輝決裂，1999年被國民黨開除黨籍，2000年以466萬4972票居第二，隨後創立親民黨。他從戒嚴時期新聞局長走到地方首長，再五度參與總統選舉都未勝出，評價始終兩極，支持者記得勤走鄉鎮的省長，批評者記得查禁雜誌的新聞局長。",
-        "category": "people",
-        "href": "/people/%E5%AE%8B%E6%A5%9A%E7%91%9C",
-        "date": "2026-12-14T00:47:20+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/song-chu-yu-2016.webp"
+        "title": "第一次總統直選：飛彈逼近時，選票如何成為台灣的制度",
+        "desc": "民主轉型關鍵一役，1994 年修憲確立正副總統聯名直選、任期四年，1996 年 3 月 23 日首次由公民選出國家領導人。四組候選人競逐，1,088 萬人投票、投票率 76.04%，李登輝與連戰以 54% 勝出；中國飛彈試射與軍演同時逼近。野百合訴求、國會改選與地方首長直選在此匯流，留下的不只是勝負，而是每四年重新授權、讓人民定期介入爭議的制度。",
+        "category": "politics",
+        "href": "/politics/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%B8%BD%E7%B5%B1%E7%9B%B4%E9%81%B8",
+        "date": "2026-12-15T17:21:14+08:00",
+        "readingTime": 10,
+        "image": "/article-images/politics/presidential-office-building-taipei.webp"
       },
       {
-        "title": "巴克禮：提著燈籠出小南門的人，把台語印成報紙與聖經",
-        "desc": "1895年10月20日晚，巴克禮與宋忠堅帶著21人與府城仕紳一百多人簽署的請願書出小南門，提著燈籠摸黑走向二層行溪對岸的日軍營地，隔天清晨日軍和平進入台南府城。他1849年生於格拉斯哥，1875年抵達打狗，在台灣住了60年，1876年創辦台南神學院，1885年印出台灣第一份報紙，晚年以84歲高齡完成白話字舊約聖經，1935年病逝台南。",
-        "category": "people",
-        "href": "/people/%E5%B7%B4%E5%85%8B%E7%A6%AE",
-        "date": "2026-12-14T00:47:14+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/thomas-barclay-portrait.webp"
+        "title": "台灣總統的寵物：從官邸裡的威權狼犬到「第一貓」的社會共鳴",
+        "desc": "第一寵物群像，從 1951 年前後進入士林官邸的護衛狼犬，到李登輝繁衍三十多隻黃金獵犬、陳水扁的台灣犬「勇哥」，寵物逐漸承載個人風格與本土認同。馬小九因特別費爭議闖進法治攻防，蔡英文收編浪貓，也領養退役導盲犬與搜救犬，賴清德則陪伴浪犬 Luke 至 18 歲離世。這些動物既是動保形象的招牌，也不斷把公家資源與政策責任的追問帶回官邸。",
+        "category": "politics",
+        "href": "/politics/%E7%B8%BD%E7%B5%B1%E7%9A%84%E5%AF%B5%E7%89%A9",
+        "date": "2026-12-15T17:21:14+08:00",
+        "readingTime": 8,
+        "image": ""
       },
       {
-        "title": "開港通商：條約只寫兩口，四個港口把茶糖樟腦送進世界市場",
-        "desc": "1858年天津條約寫進台灣的其實只有台灣府與淡水兩口，1860年北京條約後換約落實，雞籠與打狗再以子口變外口，1862至1865年間四港先後開關徵稅。洋行、海關稅務司、買辦與郊商在港邊重新分工，1868至1895年茶、糖、樟腦合計占出口總值約94%，鴉片卻長期占進口大宗。開港讓台灣物產第一次有了世界價格，也把內山樟樹與原住民族的土地推向衝突前線。",
-        "category": "history",
-        "href": "/history/%E9%96%8B%E6%B8%AF%E9%80%9A%E5%95%86",
-        "date": "2026-12-14T00:46:46+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/tamsui-customs-wharf-2022.webp"
-      },
-      {
-        "title": "苗栗事件：五處起事還沒點火，臨時法庭先把名冊審完",
-        "desc": "1912年11月羅福星在苗栗組織同盟會台灣支部，串聯南投陳阿榮、大湖張火爐、關廟李阿齊與東勢角賴來，1913年9月大湖支廳37支槍失竊後組織逐一被破獲。1914年3月3日羅福星等人在台北被絞死，死刑人數有6人與20人兩種口徑，舊書甚至寫221人。起事大多未發，殖民政府卻在苗栗開臨時法庭集中審判，這場審判本身成了事件的名字。",
-        "category": "history",
-        "href": "/history/%E8%8B%97%E6%A0%97%E4%BA%8B%E4%BB%B6",
-        "date": "2026-12-14T00:46:18+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/miaoli-incident-dahu-river-2021.webp"
-      },
-      {
-        "title": "加禮宛事件：兩族埋石結盟鏖戰三個月，名字在阿美族部落裡藏了129年",
-        "desc": "1878年6月，奇萊平原的噶瑪蘭族加禮宛諸社截下清兵請糧文書，撒奇萊雅族達固湖灣隨後加入戰局，兩族與清軍鏖戰約三個月。9月清軍火攻達固湖灣、焚毀加禮宛大社，頭目古穆・巴力克夫婦被處死，餘眾被勒遷離散。噶瑪蘭族2002年復名，撒奇萊雅族隱身阿美族部落129年，2007年才重新成為官方認定的原住民族。",
-        "category": "history",
-        "href": "/history/%E5%8A%A0%E7%A6%AE%E5%AE%9B%E4%BA%8B%E4%BB%B6",
-        "date": "2026-12-14T00:45:30+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/kaliawan-plain-hualien.webp"
-      },
-      {
-        "title": "鄭用錫：1823 年考上進士的人，回家蓋學宮、築城牆、勸械鬥停火",
-        "desc": "1823 年，淡水廳竹塹的鄭用錫在北京殿試列三甲第 109 名，成為首位以臺字號保障名額取中的本土籍進士。他 1788 年生於後龍，1837 年辭官返鄉，建進士第與北郭園，主明志書院講席，1853 年漳泉械鬥蔓延時親赴各莊排解，寫下〈勸和論〉。他 1858 年逝世，兩年後淡水才開港，他的一生停在開港前的台灣，功名最後換成學宮、城牆、書院與一篇文章。",
-        "category": "people",
-        "href": "/people/%E9%84%AD%E7%94%A8%E9%8C%AB",
-        "date": "2026-12-14T00:45:23+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/zheng-yongxi-yingxi-gate-2005.webp"
-      },
-      {
-        "title": "馬英九：哈佛法律博士進蔣經國辦公室當英文翻譯，做了八年以「清廉」形象立足的總統，留下兩岸、太陽花跟 22K",
-        "desc": "2015 年 11 月 7 日新加坡香格里拉，他跟習近平握手 1 分 20 秒，1949 年來兩岸最高領導人首次見面。同一張照片，台灣社會至今用兩種完全不同的方式記得：一邊看到歷史突破，一邊看到主體性讓步。他八年總統做下來的「清廉」形象、兩岸、22K 跟太陽花，加上卸任後十年的二度訪中跟 2026 年家屬聲明，到今天還沒有定論。",
-        "category": "people",
-        "href": "/people/%E9%A6%AC%E8%8B%B1%E4%B9%9D",
-        "date": "2026-12-14T00:42:32+08:00",
+        "title": "台灣選舉造勢文化與舞台車美學：從「凍蒜」到民主嘉年華的社會學觀察",
+        "desc": "街頭的民主嘉年華，油壓舞台車從廟會酬神與婚喪喜慶演進而來，沈昭良以《STAGE》記錄其庶民美學；1980 年代跟著抗議人潮移動的炭烤香腸，成了「民主香腸」，中南部以炒米粉、貢丸湯款待鄉親的米粉場，也已飄香超過 30 年。「凍蒜」以閩南語「當選」諧音喊成集體口號，2001 年法務部函釋的 30 元以下宣傳品原則，並非賄選的絕對界線。網路迷因再盛，實體晚會的劇場效應仍難取代。",
+        "category": "politics",
+        "href": "/politics/%E9%81%B8%E8%88%89%E9%80%A0%E5%8B%A2",
+        "date": "2026-12-15T17:21:14+08:00",
         "readingTime": null,
-        "image": "/article-images/people/ma-xi-meeting-singapore-2015.webp"
+        "image": ""
       },
       {
-        "title": "本土化：從鄉土小說的泥土味，到國會席次只剩台灣選民說了算",
-        "desc": "1977年余光中在副刊喊出狼來了，把寫台灣鄉土的作家推上政治審查的邊緣，同一個十年，蔣經國把李登輝等六位台籍人士放進內閣。1992年國會全面改選、1994年省長民選、1996年總統直選，本土化從文學論戰走進憲政制度，也變成各政黨爭奪的標籤。文化、人事、制度三條線交錯，讓這個詞同時裝著主體確立的期待與族群動員的指控，至今仍在選舉語言裡帶電。",
+        "title": "選舉過程：從空票匭到深夜開票，一場全民參與的民主儀式",
+        "desc": "全民可見的民主儀式，從投票日早上 8 點展示空票匭，到下午 4 點後逐張高舉選票、唱名記票，開完再次展示空匭。1996 年首次總統直選投票率達 76.04%，2024 年仍有 71.86%；選前 10 天禁止發布或引述民調，戶政機關於投票日前 20 天自動編造名冊。選後報告表由主任管理員與監察員簽章、張貼查閱，選票封存護送。這套低科技、高透明的手工流程，讓每一票都成為可公開查證的實體證據。",
         "category": "politics",
-        "href": "/politics/%E6%9C%AC%E5%9C%9F%E5%8C%96",
-        "date": "2026-12-14T00:42:14+08:00",
-        "readingTime": 16,
-        "image": "/article-images/politics/bentuhua-lee-teng-hui-2004.webp"
+        "href": "/politics/%E9%81%B8%E8%88%89%E9%81%8E%E7%A8%8B",
+        "date": "2026-12-15T17:21:14+08:00",
+        "readingTime": 10,
+        "image": ""
       },
       {
-        "title": "西拉雅：公廨裡的壺守了四百年，2026 年等到第 17 族的名字",
-        "desc": "2026 年 7 月 30 日，行政院核定西拉雅族為台灣第 17 個法定原住民族，也是《平埔原住民族群身分法》施行後第一個完成核定的平埔族群。17 世紀他們以新港、蕭壠、麻豆、目加溜灣四大社分布台南平原，歷經荷蘭殖民、土地流失、遷徙與語言沉睡，靠公廨夜祭與新港文書留下證據。2005 年台南縣先認定，2022 年憲法法庭判決打開法門，三十多年正名運動終於走進戶籍欄位。",
-        "category": "history",
-        "href": "/history/%E8%A5%BF%E6%8B%89%E9%9B%85",
-        "date": "2026-12-14T00:36:33+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/siraya-formosa-map-1640-vingboons.webp"
+        "title": "台灣民謠與歌謠：從被盜用到被世界聽見",
+        "desc": "台灣百年民謠史：1996 年奧運宣傳片配樂選用郭英男遭盜用的阿美族吟唱，他本人卻毫不知情，1998 年興訟討回名字。往前是 1930 年代台語歌黃金期，純純〈桃花泣血記〉賣出七、八萬張；這些歌遭皇民化改編為軍歌，戒嚴後四月望雨列禁歌，鄧雨賢 37 歲病逝、純純 29 歲早夭。布農族〈祈禱小米豐收歌〉以自然泛音和聲改寫音樂起源學。民謠不只是音樂，而是聲音在滅音與盜用中倖存、重新定義自己的故事。",
+        "category": "music",
+        "href": "/music/%E5%8F%B0%E7%81%A3%E6%B0%91%E8%AC%A0%E8%88%87%E6%AD%8C%E8%AC%A0",
+        "date": "2026-12-15T17:20:12+08:00",
+        "readingTime": 8,
+        "image": ""
       },
       {
-        "title": "卑南：少年十三歲搬進會所，八社十部落守住台東平原的年祭",
-        "desc": "2025年底戶籍登記為卑南族者有16472人，主要住在台東市與卑南鄉的八社十部落。少年約13歲進入少年會所，依年齡階級受訓，12月底在大獵祭中晉級。清代卑南社頭目比那賴約1788年進京受封，勢力及於後山，1896年陳達達率隊駐防。從祖靈屋、巫師到知本光電案撤銷，這個母系社會一直在外來政權之間守住自己決定事情的方式。",
+        "title": "人間雜誌",
+        "desc": "陳映真創辦的報導雜誌，1985 年 11 月在台北誕生，以攝影與文字記錄農民、勞工、原住民及都市邊緣人，讓影像與文字成為平等的敘事語言。1987 年第 15 期專訪顏文閂，揭露桃園機場事件另一面；王信、關曉榮、阮義忠、蔡明德等人奠定報導攝影傳統。1989 年 9 月因財務壓力停刊，4 年僅出版 47 期，卻培育藍博洲等整代創作者，證明安靜記錄的力量能比雜誌壽命更長。",
         "category": "culture",
-        "href": "/culture/%E5%8D%91%E5%8D%97",
-        "date": "2026-12-14T00:36:33+08:00",
-        "readingTime": 16,
-        "image": "/article-images/culture/puyuma-stilt-house-taitung-2016.webp"
+        "href": "/culture/%E4%BA%BA%E9%96%93%E9%9B%9C%E8%AA%8C",
+        "date": "2026-12-15T17:15:42+08:00",
+        "readingTime": 12,
+        "image": ""
       },
       {
-        "title": "卡那卡那富：四百多人守著一條溪，名字等了一百年才寫回戶籍",
-        "desc": "2014年6月26日，行政院宣布拉阿魯哇與卡那卡那富分別為台灣原住民族第15族與第16族。卡那卡那富人主要住在高雄那瑪夏區達卡努瓦里與瑪雅里，楠梓仙溪兩岸，17個家族，登記人口四百多人。1647年荷蘭戶口表已記下簡仔霧社37戶157人，此後他們被寫成阿里山番、曹族、鄒族將近一百年。米貢祭把新小米懸上主柱，河祭在天未亮時下河稟報，族語流利者卻只剩個位數。名字回來了，說話的人還在倒數。",
+        "title": "咖波：一隻不像貓的貓，如何變成台灣人的聊天語言",
+        "desc": "亞拉創作的貓貓蟲，2014 年首篇漫畫在巴哈姆特發表，同年推出首檔 LINE 原創貼圖。這隻像貓又像蟲的藍色角色有 6 隻腳，貪吃、調皮，連朋友也吞得下；2015 年獲 LINE Webtoon 漫畫比賽短篇創作組冠軍，2015 至 2020 年連載共 524 話，並跨足遊戲、書籍、展覽、聯名商品與咖波屋。牠先成為聊天時的情緒反應，再長成實體品牌，證明可愛不必磨平攻擊性，也能替人說出說不清楚的日常情緒。",
         "category": "culture",
-        "href": "/culture/%E5%8D%A1%E9%82%A3%E5%8D%A1%E9%82%A3%E5%AF%8C",
-        "date": "2026-12-14T00:36:33+08:00",
-        "readingTime": 16,
-        "image": "/article-images/culture/kanakanavu-maya-village-namasia.webp"
+        "href": "/culture/%E5%92%96%E6%B3%A2",
+        "date": "2026-12-15T17:15:42+08:00",
+        "readingTime": 6,
+        "image": "/article-images/culture/capoo-taipei-station-2025.jpg"
       },
       {
-        "title": "祖靈：小米收割後跨過火堆，Utux 與 Gaga 把人留在一起",
-        "desc": "小米收割後的深夜，泰雅族人把祭品綁上竹枝，呼喊祖父、祖母與先父、先母一起來享用，離開時跨過火堆與祖靈分開。賽德克族在小米收割後同樣呼請祖靈，2025 年五峰鄉全鄉祖靈祭邁入第三年。本文從泰雅族 Utux 與 Gaga、賽德克族 Utux 與 Gaya 出發，談規範、禁忌、獵首與和解，也談基督宗教進入部落後，祖先的話如何被重新說出口。",
+        "title": "巴哈姆特",
+        "desc": "台灣電玩動漫社群，1996 年由資工所研究生陳建弘架設 BBS 站，站名取自《最終幻想》的龍。首日 247 人上站，1997 年電視專訪後單日飆至 3,000 多人；2000 年成立旺普網路，直到 2001 年 11 月才首度單月收支平衡。如今會員逾 600 萬，2024 年底 SimilarWeb 全台網站排行第 5、遊戲類第 1，並延伸出動畫瘋與累積 30 萬篇新聞的 GNN。平台不斷更迭，不輕易刪文與板主半自治的信任，仍讓次文化愛好者有地方只跟懂的人說話。",
         "category": "culture",
-        "href": "/culture/%E7%A5%96%E9%9D%88",
-        "date": "2026-12-14T00:32:57+08:00",
-        "readingTime": 16,
-        "image": "/article-images/culture/ancestral-spirits-atayal-rattan-basket.webp"
+        "href": "/culture/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9",
+        "date": "2026-12-15T17:15:42+08:00",
+        "readingTime": 8,
+        "image": ""
       },
       {
-        "title": "胡適：嬰兒時住過台南台東，晚年把自由主義帶回南港",
-        "desc": "1893年，不滿兩歲的胡適隨任台東直隸州知州的父親胡傳住進台南，1895年割台前離開。1924年張我軍把他的白話文主張帶進《台灣民報》，1949年他掛名《自由中國》發行人，1958年回台任中央研究院院長，1960年雷震被捕後他發電抗議並當面向蔣中正求情，1962年在南港逝世。他與台灣的關係始於襁褓，終於一場沒有贏的營救與南港山丘上的墓園。",
-        "category": "people",
-        "href": "/people/%E8%83%A1%E9%81%A9",
-        "date": "2026-12-14T00:32:53+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/hu-shih-1960.webp"
+        "title": "飛魚：一條魚規定了蘭嶼人的日曆、餐桌與禁忌",
+        "desc": "蘭嶼飛魚文化，以達悟族順黑潮洄游的魚汛為曆法核心，每年 3 至 6 月飛魚經過東岸，約 11 個祭儀從 2 月招魚祭延續到中秋後終食祭。三類飛魚階序分明，黑鰭魚乾不可火烤，捕撈、專鍋水煮、曬乾、分食到停吃都有禁忌，終食祭後禁食，翌春招魚祭後才解禁。這套飛魚祭已獲內政部登錄為無形文化資產。一條魚不只餵養島嶼，更訂下人與海洋共存的契約。",
+        "category": "food",
+        "href": "/food/%E9%A3%9B%E9%AD%9A",
+        "date": "2026-12-15T17:15:42+08:00",
+        "readingTime": 14,
+        "image": ""
       },
       {
-        "title": "丘逢甲：進士棄官回台灣辦義軍，離台一首詩被追問了一百年",
-        "desc": "1895年5月25日，台灣民主國在台北成立，30歲的進士丘逢甲被推為團練使、統領義軍，後世多稱他為民主國副總統。兩個月後他內渡廣東，留下宰相有權能割地一詩。1864年生於苗栗銅鑼的客家子弟，14歲中秀才、1889年中進士，棄官回台講學，割台時募軍抗日，失敗後在廣東辦新式學堂，1912年病逝蕉嶺。他是愛國詩人還是臨陣脫逃者，台灣人爭論至今。",
-        "category": "people",
-        "href": "/people/%E4%B8%98%E9%80%A2%E7%94%B2",
-        "date": "2026-12-14T00:32:49+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/qiu-fengjia-portrait.webp"
+        "title": "北大特區：三十年都市計畫與大學城生活實驗",
+        "desc": "三峽大學城，北大特區橫跨新北三峽與樹林，從 1895 年隆恩埔戰場到曾被戲稱「北大荒」的重劃區，2000 年後以德國海德堡為藍圖開發。學勤路長約 1.2 公里、寬 76 米，兩側建築退縮 18 米，塑造藝術大道；都市計畫變更與容積移轉，卻讓原本限高約 7 層的街區出現 20 層以上高樓。當人口逼近 5.2 萬、三鶯線即將通車，美學與宜居的實驗，仍要面對學區額滿、仕紳化與選擇性認同。",
+        "category": "geography",
+        "href": "/geography/%E5%8C%97%E5%A4%A7%E7%89%B9%E5%8D%80",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 18,
+        "image": ""
       },
       {
-        "title": "陳啟禮：竹聯幫總堂主替情報局跨海殺人，無期徒刑只坐了六年多",
-        "desc": "1984年10月15日，旅美作家劉宜良在加州戴利城自家車庫遭槍殺，帶隊赴美的是竹聯幫總堂主陳啟禮。1968年他被推舉為總堂主，把校園幫派整頓成企業化堂口，1985年與情報局長汪希苓同判無期徒刑，1991年假釋出獄，1996年治平專案後逃往柬埔寨，2007年在香港病逝。他的生平把黑幫、情治機關與威權政府綁在同一條繩子上，至今仍有一段沒有定論。",
-        "category": "people",
-        "href": "/people/%E9%99%B3%E5%95%9F%E7%A6%AE",
-        "date": "2026-12-14T00:28:50+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/chen-chi-li-jingmei-renai-building-2012.webp"
-      },
-      {
-        "title": "辜顯榮：三十歲迎日軍進台北城，專賣權堆出鹿港辜家",
-        "desc": "1895年6月，台灣民主國瓦解，台北城陷入無政府狀態，三十歲的鹿港商人辜顯榮帶著嘆願書前往基隆，迎日軍入城並隨軍南下。此後他取得鹽、樟腦、鴉片與煙草四項專賣特權，1919年在鹿港蓋起七座塔的大和洋樓，1923年成立台灣公益會對抗議會請願運動，1934年成為第一位台灣人貴族院議員，1937年病逝東京。同一扇城門，有人看見救城，有人看見賣台，這個爭議跟著辜家走了一百三十年。",
-        "category": "people",
-        "href": "/people/%E8%BE%9C%E9%A1%AF%E6%A6%AE",
-        "date": "2026-12-14T00:28:45+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/koo-hsien-jung-1914.webp"
-      },
-      {
-        "title": "渡臺禁令：一張照單擋不住黑水溝，攜眷的門開開關關一百年",
-        "desc": "1684年清廷設台灣府，此後百餘年管制人民渡海，後世整理成領照單、不准攜眷、限制粵地民人三禁。攜眷之禁常被整理為五禁四弛，1732、1746、1760年三度短暫開放，1788年福康安奏請廢止，1790年後才穩定放行。禁令擋不住私渡，客頭與水客在小口招人，灌水、放生、種芋、餌魚成為私渡的詞彙。1811年全台漢人已近194萬，男多女少與羅漢腳成為移民社會的長期後果，直到1875年沈葆楨開山撫番，渡臺例禁才一律開除。",
-        "category": "history",
-        "href": "/history/%E6%B8%A1%E8%87%BA%E7%A6%81%E4%BB%A4",
-        "date": "2026-12-14T00:26:22+08:00",
-        "readingTime": 15,
-        "image": "/article-images/history/du-tai-jin-ling-lukang-tianhou-temple-2013.webp"
-      },
-      {
-        "title": "黨外：不能組黨的年代，兩個字先把人聚成一個陣營",
-        "desc": "黨外原意只是國民黨之外。1950年代省議會裡已有被稱為黨外五虎將的非國民黨議員，1969年黃信介與康寧祥當選後，這個普通名詞在1970年代逐漸變成政治團體的專有名詞。1975年《台灣政論》、1978年黨外助選團、1979年《美麗島》雜誌把標籤印進選舉文宣與刊物封面，1986年9月28日民進黨成立，標籤完成任務退場。2025年黨外在野大聯盟借用這個名字，2026年又引發誰能自稱黨外的爭論。",
-        "category": "politics",
-        "href": "/politics/%E9%BB%A8%E5%A4%96",
-        "date": "2026-12-14T00:26:19+08:00",
-        "readingTime": 16,
-        "image": "/article-images/politics/dangwai-grand-hotel-2013.webp"
-      },
-      {
-        "title": "白話字：漢字讀不懂的人，先用羅馬字讀完台灣第一份報紙",
-        "desc": "1885年7月12日，巴克禮在台南印出《台灣府城教會報》創刊號，整張報紙沒有漢字，只有羅馬字母拼成的台語。這套白話字源自19世紀傳教士在馬六甲與廈門編的字典，1913年甘為霖《廈門音新字典》收約15000字，成為婦女識字的工具。它先被總督府擋下講習會，戰後聖經被沒收，1969年教會公報被迫改用華語漢字。2006年教育部以它為基礎公布臺羅拼音，被查禁的字母變成官方辭典的拼音。",
+        "title": "台灣原住民神話：從洪水到創世的口傳史詩",
+        "desc": "台灣原住民的口傳史詩，從泰雅族「裂岩處」巨石誕生始祖，到阿美族馬蘭部落洪水後的兄妹婚與白石生人，再到布農族巨蛇堵溪、Kaipisi 鳥取火與射日，呈現各族對創世、災難與自然秩序的理解。被射中的太陽化為月亮，並傳授依月相栽種小米與祭儀，讓人與自然從衝突走向和解。這些故事世代口傳、沒有定本，隨語言與生活方式分岔演變，是維繫族群認同、社會規範與人地關係的活態文化。",
         "category": "culture",
-        "href": "/culture/%E7%99%BD%E8%A9%B1%E5%AD%97",
-        "date": "2026-12-14T00:26:17+08:00",
-        "readingTime": 16,
-        "image": "/article-images/culture/peh-oe-ji-church-news-1885.webp"
+        "href": "/culture/%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%A5%9E%E8%A9%B1",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 8,
+        "image": ""
       },
       {
-        "title": "陳儀：在台北公會堂接下受領證的人，五年後被自己的政府槍決",
-        "desc": "1945年10月25日，陳儀在台北公會堂接下日軍受領證，成為台灣省行政長官兼警備總司令，行政與軍事大權集於一身。1947年二二八事件爆發，他一面廣播安撫、一面向南京請兵，鎮壓造成上萬人死亡，行政院1992年調查估計18,000至28,000人。他1947年去職、1948年轉任浙江省主席，1949年勸降湯恩伯事洩被捕，1950年6月18日在台灣被槍決。接下台灣的人，最後死在台灣的刑場。",
-        "category": "people",
-        "href": "/people/%E9%99%B3%E5%84%80",
-        "date": "2026-12-14T00:26:13+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/chen-yi-surrender-ceremony-1945.webp"
+        "title": "台灣殯葬文化與生死觀",
+        "desc": "台灣殯葬的安靜革命，從風水土葬、撿骨與孝女白琴的哭聲，走向火葬和環保自然葬。1970 年代政府因公共衛生與土地不足推動火葬，2019 年火化率達 98.7%。2009 年聖嚴法師以不發訃聞、不築墓、不立碑的樹下植存，讓環保葬進入主流視野；2017 年環保葬 9,135 件首度超越土葬，2023 年底累計逾 14 萬人。當排場不再是孝心的唯一答案，死亡的決定權也從家族移向個人，送別逐漸從展示給活人看，走向讓死者安靜離開。",
+        "category": "culture",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E6%AE%AF%E8%91%AC%E6%96%87%E5%8C%96%E8%88%87%E7%94%9F%E6%AD%BB%E8%A7%80",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
+      {
+        "title": "擲筊：在 50% 的機率背後，聽見神明的聲音",
+        "desc": "人神溝通的民間儀式，一對半月形筊杯以聖筊、笑筊、陰筊回應信眾；嘉義職人黃奕薰堅持以刺竹頭製筊，從採集、曝曬、陰乾到裁切需數年，寄寓「留德」之意。筊杯重心使平坦面朝上機率略高，聖筊約落在 50% 至 52%；屏東歸來慈天宮 2026 年擲筊大賽以連續 20 個聖筊挑戰 300 萬元獎金，至今最高僅 17 筊。科學能解釋機率與立筊，信仰卻承接人們在搬家、婚姻等抉擇中的不安，讓清脆落地聲成為繼續前行的肯定。",
+        "category": "culture",
+        "href": "/culture/%E6%93%B2%E7%AD%8A",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "族群（閩南客家原住民外省新住民）",
+        "desc": "台灣族群關係，「四大族群」不是自然形成，而是 1993 年提出的政治敘事框架，將人群分為原住民、閩南、客家與外省。1994 年「山胞」正名為「原住民」，2016 年總統代表政府向原住民族道歉；1988 年逾萬人參與客家還我母語運動，2024 年新住民已達 57 萬人。分類提供共同的自我描述語言，也遺漏平埔族等群體；當語言持續流失、通婚與多重認同改寫邊界，誰算「我們」仍是每一代都要重談的問題。",
+        "category": "culture",
+        "href": "/culture/%E6%97%8F%E7%BE%A4%EF%BC%88%E9%96%A9%E5%8D%97%E5%AE%A2%E5%AE%B6%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%A4%96%E7%9C%81%E6%96%B0%E4%BD%8F%E6%B0%91%EF%BC%89",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "注音符號：台灣獨有的文字密碼",
+        "desc": "台灣日用標音系統，注音符號在 1913 年讀音統一會上成形，1918 年正式公布，1930 年由「注音字母」改為今名。37 個符號依中文語音結構組成，源自古漢字簡化；1958 年中國大陸推行漢語拼音後，台灣成為全球唯一仍在日常大量使用的地區。它是小一開學後前 10 週的文字啟蒙，注音輸入法也是台灣最主流的中文輸入方式；從網路用語到文創設計，它從拼音工具變成承載集體記憶與文化認同的共同密碼。",
+        "category": "culture",
+        "href": "/culture/%E6%B3%A8%E9%9F%B3%E7%AC%A6%E8%99%9F",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "鹽水蜂炮：一座炮城，如何把瘟疫記憶留在鹽水街上",
+        "desc": "臺南元宵民俗，鹽水蜂炮以關帝遶境、「犁蜂炮」儀式與數千沖天炮齊發的炮城聞名。地方四種起源說中，以 1885 年迎關帝驅疫最常被接受，官方並未將傳說視為定論；今日形制約自 1936 年後形成，1980 年出現炮城，2008 年登錄為民俗。從家戶手藝到專業工班，這場火光盛事也面對技藝傳習、群聚安全與空氣污染，觀光客看見火力，居民守護的卻是規矩。",
+        "category": "culture",
+        "href": "/culture/%E9%B9%BD%E6%B0%B4%E8%9C%82%E7%82%AE",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "台灣當代藝術",
+        "desc": "解嚴後勃發的藝術生態，從 1983 年北美館開館到替代空間興起，台灣藝術家以殖民、戒嚴與民主化經驗拓展政治、族群和性別議題。1995 年起持續參與威尼斯雙年展，2003 年卻因中國介入改以平行展登場；黃心健的 VR 作品《輪迴》 2022 年獲林茲電腦動畫榮譽獎。半導體技術滋養新媒體創作，南島連結與去中心化趨勢鬆動台北中心，讓歷史創傷成為與世界對話的語言。",
+        "category": "art",
+        "href": "/art/%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "解嚴後台灣文學",
+        "desc": "解嚴後文學轉型，1987 年 7 月 15 日結束 38 年戒嚴，政治、性別與母語禁忌隨之鬆綁。藍博洲《幌馬車之歌》追索白色恐怖，朱天文《荒人手記》以同志書寫奪首屆時報文學百萬小說獎，原住民作家則以中文重詮自身文化。1988 年報禁開放擴大發表空間，市場與文學獎也帶來商品化、制式化壓力；自由開啟的不是答案，而是認同與藝術價值的長期拉扯。",
+        "category": "art",
+        "href": "/art/%E8%A7%A3%E5%9A%B4%E5%BE%8C%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8",
+        "date": "2026-12-15T17:09:58+08:00",
+        "readingTime": 8,
+        "image": ""
       }
     ],
     "en": [
+      {
+        "title": "Taiwan's Religious Faith: An Empire of Faith Grown from Fear",
+        "desc": "The island with the world's highest temple density and Asia's second-highest religious freedom ranking, the two major folk beliefs—Wangye and Mazu—both have historical origins tied to plague and death. From 17th-century military immigrants carrying deity statues across the Black Ditch, to the 94-point score in the 2025 Freedom Report; from the 1953 ban on Yiguandao to its 1987 legalization as the first after martial law was lifted, to the four major Buddhist mountains and the Presbyterian Church each taking their own path in church-state relations—Taiwan's faith is not in scriptures, but in the incense smoke at street corners.",
+        "category": "culture",
+        "href": "/en/culture/taiwan-religion-and-temple-culture",
+        "date": "2026-12-15T16:29:12+08:00",
+        "readingTime": 22,
+        "image": "/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp"
+      },
+      {
+        "title": "Taiwan Temple Festivals and Performance Troupe Culture: The Dual Movement of Religious Density and Local Innovation",
+        "desc": "Taiwan's 12,000 temples form the world's highest density of religious sites. The Dajia Mazu pilgrimage covers about 340 kilometers over nine days and eight nights, while Baishatun Mazu's route is decided by the palanquin itself; the Eight Generals were affected by the temple-reorganization measures of the Kominka imperialization movement in the late Japanese colonial period, beginning in 1937, then revived after the war and spread across Taiwan; Techno Prince Nezha reshaped divine imagery through modern electronic dance music in the early 2000s. The tension within performance troupe culture: the Xinzhuang system of Guanjiang Shou and the Tainan system of the Eight Generals coexist, while the four major folk customs (Dajia Mazu/Baishatun Mazu/Donggang King Boat Festival/Yanshui Beehive Fireworks/Toucheng Ghost Grappling/Keelung Ghost Festival) each have distinctive local features. Temple-festival density is not only a religious phenomenon, but also the most concrete expression of Taiwan's local identity.",
+        "category": "culture",
+        "href": "/en/culture/taiwan-temple-festivals-and-performance-troupes",
+        "date": "2026-12-15T16:25:56+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "When Plague Became Fireworks: The Accidental Evolution of Taiwan's Festival Culture",
+        "desc": "A small town ritual of setting off firecrackers against plague 140 years ago became one of the world's most dangerous folk festivals",
+        "category": "culture",
+        "href": "/en/culture/traditional-festivals-and-celebrations",
+        "date": "2026-12-15T12:29:01+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Taiwan's Motorcycle Culture",
+        "desc": "The country with the world's highest motorcycle density isn't that way because people love to ride—it's because there was no other choice. Now it has unexpectedly become the global testbed for electric two-wheelers.",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-15T12:29:01+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Charles Le Gendre: The Treaty-Maker and the Traitor Were the Same Man",
+        "desc": "In 1867, the American merchant ship Rover wrecked off the Hengchun Peninsula, and 14 crew members were killed by the Paiwan people. U.S. Consul Le Gendre made eight trips to Taiwan, signing an agreement with indigenous chief Tauketok without the participation of the Qing government. He then took his encyclopedic knowledge of Formosa and defected to the Japanese government. Five years later, Japan used his intelligence to launch a military expedition against Taiwan.",
+        "category": "people",
+        "href": "/en/people/charles-le-gendre",
+        "date": "2026-12-15T11:39:45+08:00",
+        "readingTime": null,
+        "image": ""
+      },
       {
         "title": "Keelung City: The Closest Port to Taipei, Yet the Most Overlooked by It",
         "desc": "At four in the morning, the Kan-a-ding Fish Market is still filled with the sounds of auctions. Wholesalers shout prices in Hokkien, and within seconds, a basket of fish travels from fishing boats in Hualien, Yilan, or Badouzi to a Japanese restaurant in Taipei's Eastern District. In 1626, Spaniards planted their flag on Heping Island; in 1875, Shen Baozhen changed the name from 'Ji-long' (Chicken Cage) to 'Ji-di Chang-long'; and by 1984, it had become the world's seventh-largest container port. Then, three things happened simultaneously: Kaohsiung Port surpassed it, Taoyuan Airport opened, and the mining industry collapsed. Today, 360,000 people live here, with 39% commuting to Taipei for work. What Taipei sees is decline; what the ocean sees is a port that has never left its place.",
@@ -483,8 +528,8 @@
         "image": "/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp"
       },
       {
-        "title": "Liu Ming-chuan: Lighting Taiwan's First Electric Lamp, a Modernizing Pioneer Running Through Power and Controversy",
-        "desc": "From the son of a salt smuggler to Taiwan's first governor, Liu Ming-chuan spent six years in Taiwan not only promoting railways and postal services, but also lighting the Qing Empire's first electric lamp inside Taipei City. Yet his strategic decision to abandon Keelung and reinforce Huwei, along with his impatient policies toward Indigenous administration and land-tax reform, also left deep debates and shadows in the long course of history.",
+        "title": "Liu Ming-chuan: The Modernization Pioneer Who Lit Taiwan's First Electric Lamp Amidst Power and Controversy",
+        "desc": "From the son of a salt tycoon to Taiwan's first Governor, Liu Ming-chuan's six years in Taiwan drove railway and postal development and lit the Qing Empire's first electric lamp in Taipei.",
         "category": "people",
         "href": "/en/people/liu-mingchuan",
         "date": "2026-12-08T22:06:35+08:00",
@@ -492,58 +537,13 @@
         "image": "/article-images/people/liu-mingchuan-bust-daqian-pavilion-2024.webp"
       },
       {
-        "title": "Sun Yun-suan: The Engineer-Premier Who Lit Up Taiwan from the Dark",
-        "desc": "From the five-month miracle of restoring electricity in postwar ruins, to the visionary bet on the semiconductor industry, Sun Yun-suan laid the foundations of modern Taiwan with engineering pragmatism and incorruptible character.",
+        "title": "Sun Yun-suan: The Engineer-Director Who Lit Up Taiwan from the Darkness",
+        "desc": "From a five-month post-war power restoration miracle to his foresight in betting on the semiconductor industry, Sun Yun-suan laid the foundation for Taiwan's modernization with engineering pragmatism and integrity.",
         "category": "people",
         "href": "/en/people/sun-yun-suan",
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 8,
         "image": "/article-images/people/sun-yun-suan-chongqing-south-road-residence-2015.webp"
-      },
-      {
-        "title": "Yu Yonghe",
-        "desc": "A scholar from Hangzhou, Zhejiang, who volunteered to cross the sea to Taiwan to collect sulfur following a gunpowder depot fire in Fuzhou in 1746. Traveling north from Tainan by oxcart, he crossed the western plains in twenty days, passing through over a dozen indigenous tribes to reach the sulfur regions of Beitou. His nine-month journey in Taiwan was compiled into \"Pi Hai Ji You\" (Travels in the Sea), which became an early classic documenting the human geography of northern Taiwan. Upon seeing indigenous people sleeping in the mud, he wrote \"They are also human,\" a rare moment of reflection during an era when the Qing Dynasty viewed indigenous peoples as uncivilized outsiders, and his work provides precious descriptions regarding the mystery of the Lake of Taipei during the Kangxi era.",
-        "category": "people",
-        "href": "/en/people/yu-yong-he",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 10,
-        "image": "/article-images/people/longfenggu-geothermal-beitou-2017.webp"
-      },
-      {
-        "title": "Mainlanders in Taiwan: From Kidnapped Youths to Taiwanese Identified with the Land Beneath Their Feet",
-        "desc": "In 1949, more than one million people carrying trauma and homesickness crossed the sea to Taiwan. They were both a high-risk group for being treated as “political prisoners” by an authoritarian government that distrusted them, and “war refugees” who had been forcibly seized and cut off from their homelands. This article reveals how the mainlander community, through four psychological traumas, completed a spiritual migration from “exiles” to “settlers.”",
-        "category": "society",
-        "href": "/en/society/mainlanders-in-taiwan",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/society/tachen-evacuees-arrive-keelung-1955.webp"
-      },
-      {
-        "title": "The Ghost Festival: From the Fear of Solitary Souls to a Collective Reconciliation on an Island",
-        "desc": "In Taiwan, the Ghost Festival is more than just reverence for spirits; it is a survival record of colonization, conflict, and ethnic integration. From the bloody reconciliation in Keelung to the extreme 'Ghost Seizing' (Qianggu) in Toucheng, this festival reveals how Taiwanese people transformed fear into a social treaty of peace.",
-        "category": "culture",
-        "href": "/en/culture/ghost-festival-zhongyuan",
-        "date": "2026-12-07T01:09:47+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "Beef Noodle Soup",
-        "desc": "From the dietary taboo of \"cows are helpers, do not eat beef\" in an agrarian society to the post-war fusion of provincial culinary techniques into braised, clear, and tomato styles, this national dish carries memories of migrants from different provinces blending their cooking; recently, through dedicated food festivals and Michelin recommendations, it has leaped from street food to the global stage as a shining star of Taiwan's diverse and inclusive food culture.",
-        "category": "food",
-        "href": "/en/food/beef-noodle-soup",
-        "date": "2026-12-07T01:09:47+08:00",
-        "readingTime": null,
-        "image": "/images/wiki/5be514264de6.jpg"
-      },
-      {
-        "title": "Taiwan's Hand-Shaken Drink Culture",
-        "desc": "Starting with the birth of bubble tea in the 1980s, hand-shaken drinks have become one of this island's most iconic lifestyle symbols: from corner shops like 50 Lan and commercial district staples like Gong Tea to traditional Chun Shui Tang and trendy Milksha, colorful signs can be seen everywhere. Expanding into global markets through creative tea beverages, this culture records the Taiwanese people's pursuit of quality of life, passion for innovation, and shared memories.",
-        "category": "food",
-        "href": "/en/food/hand-shaken-drink-culture",
-        "date": "2026-12-07T01:09:47+08:00",
-        "readingTime": 8,
-        "image": "/article-images/food/classic-bubble-tea-2013.webp"
       }
     ],
     "ja": [
@@ -630,7 +630,7 @@
       },
       {
         "title": "清治時代",
-        "desc": "1683年から1895年まで、清朝が台湾を統治した約212年間について。消極的な統治から積極的な建設へと変化し、現代台湾の行政区画と漢人社会の基礎を築きました。",
+        "desc": "清朝の台湾統治史。1683年、施琅が澎湖を攻略し、台湾が版図に組み込まれた。その後212年間、三禁政策や土牛紅線による消極的な統制から、開港通商と建省による近代化へと向かった。漢人移民は開墾と分類械鬥の中で社会秩序を形成し、平埔族群は土地喪失と文化消滅に直面した。1874年の牡丹社事件をきっかけに沈葆楨が開山撫番を推進し、1885年には劉銘傳が初代巡撫に就任し、鉄道敷設、電信架設、郵政事業を行った。1895年の『下関条約』による割譲で、台湾民主国は2ヶ月足らずで瓦解し、当時の社会が統一動員能力を欠いていた限界が露見した。",
         "category": "history",
         "href": "/ja/history/qing-dynasty-rule",
         "date": "2026-12-12T20:43:24+08:00",
@@ -919,8 +919,8 @@
         "image": ""
       },
       {
-        "title": "전주와 변전반: 타이완이 현대 생활을 거리 모퉁이에 걸어두고 지역 기억을 그린다",
-        "desc": "1905년 수력 발전부터 현재의 지하화와 벽화 변전반까지, 전력 설비가 어떻게 도시 기반시설이자 재해 위험이며 지역 정체성이 되는지",
+        "title": "전신주와 변전함: 대만은 현대 생활을 길모퉁이에 걸고, 지역 기억도 그려 넣다",
+        "desc": "대만 거리 풍경의 배경 사물은 각 블록에서 여전히 작동하는 시스템 노드이다: 1905년 첫 수력발전소 가동 이후, 전신주가 전력, 전화, 가로등을 거리에 걸었고, 변전함이 고압 전기를 가정용 110V 또는 220V로 변환했다. 전국의 변전함 약 139만 개, 2019년 대만전력이 처음으로 전시회를 열었다. 지중화로 하늘이 깨끗해졌지만, 공사비와 유지비는 가공선로의 약 8~12배에 달한다. 지하 선로는 17만 킬로미터를 넘는다. 타이난에는 책장과 전축을 그렸고, 남부과학단지에는 젖소를 그렸으며, 우치에는 해양 생물을 그렸다. 보이지 않게 하고 아름답게 꾸민다고 해서 공급 시스템이 사라지는 것은 아니다.",
         "category": "lifestyle",
         "href": "/ko/lifestyle/utility-poles-and-transformer-boxes",
         "date": "2026-12-14T01:21:40+08:00",
@@ -1009,8 +1009,8 @@
         "image": ""
       },
       {
-        "title": "대만, 집 안으로 들어갈 때 신발 벗기: 현관이 없어도 집의 경계는 존재한다",
-        "desc": "일제 강점기 주택, 실내 슬리퍼부터 학교와 문화 시설에 이르기까지, 대만인은 고정된 형태가 없는 현관을 어떻게 협상 가능한 실내외 경계로 만들어냈는가.",
+        "title": "대만에서 집 안에 들어가 신을 벗다: 현관이 없어도 여전히 집의 경계선이 있다",
+        "desc": "대만 사람들이 집에 들어가 먼저 신을 벗는 일상은 예전부터 그랬던 것이 아니다: 주택 연구에서 대만과 일본의 29개 현대 주택 사례를 비교하여, 현관과 신을 신고 벗는 공사의 경계가 일제 강점기 일본식 주택을 통해 대만에 들어왔다고 지적한다. 대만 현관에는 흔히 일본식 단차가 없으며, 경계는 신발장, 타일, 실내 슬리퍼로 그려진다; 이야기관, 문학관, 정사당에서 초등학교 컴퓨터 교실에 이르기까지, 같은 행동에 대해 보존, 정숙, 질서의 이유를 적어 놓았다. 대만은 마치 '반쯤 신을 벗는' 것과 같아, 그 집의 경계선은 건축적 단차에 의존하지 않고 때로는 주인 한마디에 의지한다.",
         "category": "lifestyle",
         "href": "/ko/lifestyle/taking-off-shoes-indoors-taiwan",
         "date": "2026-12-12T19:59:34+08:00",
@@ -1036,8 +1036,8 @@
         "image": ""
       },
       {
-        "title": "비어류: 한 마리의 물고수가 란위족의 달력, 식탁, 그리고 금기를 규정하다",
-        "desc": "다위트족의 비어류 제례는 약 11개의 제사와 3가지 금기 체계를 포괄한다: 언제 포획할 수 있는지, 누가 먹을 수 있는지, 어떻게 조리해야 하는지, 언제 섭취를 중단해야 하는지는 모두 한 마리의 물고수가 결정한다.",
+        "title": "날치: 한 마리의 물고기가 규정한 란위 사람들의 달력, 식탁 그리고 금기",
+        "desc": "란위의 날치 문화는 다오족(達悟族)이 쿠로시오 해류를 따라 이동하는 날치의 어기(魚汛)를 역법의 핵심으로 삼는다. 매년 3월에서 6월 사이 날치가 동해안을 지나가며, 2월 조어제(招魚祭)부터 중추절 이후 종식제(終食祭)에 이르기까지 약 11개의 제례가 이어진다. 세 종류의 날치는 계층이 분명하며, 검은지느러미날치는 불에 구워 먹어서는 안 된다. 포획, 전용 솥을 이용한 삶기, 건조, 분배 및 취식 중단에 이르기까지 모든 과정에 금기가 존재한다. 종식제 이후에는 날치 섭취가 금지되며, 이듬해 봄 조어제가 끝나야 비로소 금기가 해제된다. 이 날치 제례는 내정부로부터 무형문화유산으로 등록되었다. 한 마리의 물고기는 단순히 섬을 먹여 살리는 것을 넘어, 인간과 바다가 공존하는 계약을 세운다.",
         "category": "food",
         "href": "/ko/food/flying-fish-tao-people",
         "date": "2026-12-12T14:52:08+08:00",
@@ -1092,8 +1092,8 @@
     ],
     "es": [
       {
-        "title": "Keelung: El puerto más cercano a Taipéi, el que Taipéi no ve",
-        "desc": "A las cuatro de la mañana, el mercado de pescado de Jinanya aún resuena con pujas. Los pescadores gritan en minnan, y en cuestión de segundos un cesto de pescado viaja desde barcos de Hualien, Yilan y Badaocun hasta un restaurante japonés en el distrito este de Taipéi. En 1626, los españoles izaron la bandera en la isla de la paz. En 1875, Shen Baozhen cambió 'Jilong' a 'Ji-di-chang-long'. En 1984, este lugar era el séptimo puerto de contenedores del mundo. Luego ocurrieron tres cosas a la vez: el puerto de Kaohsiung lo superó, el aeropuerto de Taoyuan comenzó a operar y la industria minera se desplomó. Hoy viven 360,000 personas aquí, y el 39% se desplaza a trabajar a Taipéi. Lo que Taipéi ve es un declive, pero el océano ve un puerto que nunca ha dejado su lugar.",
+        "title": "Keelung: el puerto más cercano a Taipéi, el que Taipéi menos ve",
+        "desc": "A las cuatro de la madrugada, el mercado de pescado de Kanziding aún resuena con las subastas. Los subastadores gritan los precios en minnan; en pocos segundos, una canasta de pescado pasa de los barcos pesqueros de Hualien, Yilan y Badouzi a los restaurantes japoneses del distrito este de Taipéi. En 1626, los españoles plantaron su bandera en la isla de Heping; en 1875, Shen Baozhen cambió «Jilong» por «Jidichanglong»; en 1984, era el séptimo puerto de contenedores más grande del mundo. Luego ocurrieron tres cosas a la vez: el puerto de Kaohsiung lo superó, se inauguró el aeropuerto de Taoyuan y la industria minera colapsó. Hoy viven aquí 360 000 personas, y el 39 % viaja a Taipéi para trabajar. Taipéi ve decadencia; el mar ve un puerto que nunca ha dejado su lugar.",
         "category": "geography",
         "href": "/es/geography/keelung-city",
         "date": "2026-12-14T15:04:13+08:00",
@@ -2070,8 +2070,8 @@
         "image": "/article-images/history/indigenous-16-peoples-representatives-2014.webp"
       },
       {
-        "title": "Masa Pemerintahan Jepang",
-        "desc": "Selama 50 tahun antara 1895 dan 1945 Jepang memerintah Taiwan, membawa modernisasi menyeluruh dan tata kelola yang terlembaga, sekaligus menjalankan politik asimilasi yang membekas dalam pada perkembangan masyarakat Taiwan",
+        "title": "Era Penjajahan Jepang",
+        "desc": "Sejarah pemerintahan Jepang di Taiwan (1895–1945); pembangunan infrastruktur, sistem pendidikan, dan kebijakan asimilasi serta perlawanan rakyat.",
         "category": "history",
         "href": "/id/history/japanese-colonial-era",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2124,8 +2124,8 @@
         "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
       },
       {
-        "title": "Masa Pemerintahan Dinasti Qing",
-        "desc": "Dinasti Qing memerintah Taiwan sekitar 212 tahun pada 1683-1895, dari pemerintahan pasif menuju pembangunan aktif, meletakkan dasar pembagian administrasi modern Taiwan dan fondasi masyarakat Han.",
+        "title": "Era Pemerintahan Dinasti Qing",
+        "desc": "Sejarah pemerintahan Dinasti Qing di Taiwan; pada tahun 1683, Shi Lang menaklukkan Penghu dan Taiwan resmi masuk ke dalam wilayah kekuasaan Qing. Selama 212 tahun berikutnya, kebijakan berubah dari kontrol pasif melalui tiga larangan dan garis batas tanah (Tu Niu Hong Xian) menuju modernisasi pembukaan pelabuhan untuk perdagangan serta pembentukan provinsi. Imigran Han membentuk tatanan sosial melalui reklamasi lahan dan konflik antar-klan, sementara kelompok masyarakat pribumi dataran rendah menghadapi kehilangan tanah dan kepunahan budaya. Insiden Modan She pada tahun 1874 mendorong Shen Baozhen untuk menjalankan kebijakan penaklukan dan asimilasi suku pedalaman, diikuti oleh pengangkatan Liu Mingchuan sebagai Gubernur pertama pada tahun 1885 yang membangun jalur kereta api, jaringan telegraf, dan layanan pos. Pada tahun 1895, melalui Perjanjian Shimonoseki, Taiwan diserahkan kepada Jepang; Republik Taiwan tidak bertahan selama dua bulan sebelum akhirnya runtuh, yang juga mengungkap keterbatasan masyarakat saat itu dalam hal kemampuan mobilisasi nasional.",
         "category": "history",
         "href": "/id/history/qing-dynasty-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2252,8 +2252,8 @@
         "image": ""
       },
       {
-        "title": "Arte Nova-Mídia de Taiwan",
-        "desc": "Das pioneiras do vídeo nos anos 1980 ao prêmio VR de Veneza: o contexto completo de 16 artistas-chave e 40 anos de revolução da arte digital. Como Taiwan escreve poesia em código e inscreve seu nome no mapa artístico internacional.",
+        "title": "Nova Mídia Art de Taiwan",
+        "desc": "Da experimentação com vídeo ao metaverso, a nova mídia art de Taiwan acumulou uma trajetória única ao longo de quarenta anos: Hsin-Chien Huang venceu o primeiro prêmio de Melhor Experiência de VR na Mostra de Veneza em 2017 com \"Sand Room\"; Yuan Guangming apresentou \"Everyday War\" no Pavilhão de Taiwan na Bienal em 2024; a obra \"Luxurious Kinetic Art\" faz 697 pétalas mecânicas respirarem conforme o som e a luz; e a turnê de \"Huang Yi & KUKA\", sobre a dança entre humano e máquina, passou por mais de vinte cidades. Apesar de um mercado de colecionadores frágil e de um ecossistema dependente de subsídios públicos, esta ilha de 23 milhões de habitantes conseguiu algo raro: dar alma às máquinas.",
         "category": "art",
         "href": "/pt/art/taiwan-new-media-art",
         "date": "2026-12-12T11:21:16+08:00",
@@ -2315,8 +2315,8 @@
         "image": "/article-images/history/indigenous-16-peoples-representatives-2014.webp"
       },
       {
-        "title": "Período do domínio japonês",
-        "desc": "1895-1945: o Japão governou Taiwan por 50 anos, trazendo modernização abrangente e gestão institucionalizada, ao mesmo tempo em que implementou políticas de assimilação, influenciando profundamente o desenvolvimento da sociedade taiwanesa.",
+        "title": "Período de domínio japonês",
+        "desc": "História do domínio japonês em Taiwan, nos 50 anos de 1895 a 1945, o Governo-Geral estabeleceu o controle colonial através da Lei nº 63, da polícia e do sistema baojia, e também promoveu a Ferrovia Transversal, o Grande Canal de Chianan e a educação em escolas públicas; em 1908 a ferrovia foi concluída em toda a linha, o Grande Canal de Chianan irrigava 150.000 hectares de terras agrícolas, a taxa de frequência escolar de crianças em idade escolar subiu de menos de 5% no início para cerca de 71% em 1944. A resistência incluiu petições ao parlamento, iluminação cultural e a resistência armada do Incidente de Wushe; após 1937, a mobilização de kominka aprofundou-se na língua, nos nomes e na fé. O legado de modernização e a exploração colonial permaneceram entrelaçados, deixando também uma complexa tensão entre a geração de língua japonesa e a identidade étnica pós-guerra.",
         "category": "history",
         "href": "/pt/history/japanese-colonial-era",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2369,8 +2369,8 @@
         "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
       },
       {
-        "title": "Período Qing",
-        "desc": "1683-1895: o domínio Qing sobre Taiwan durou cerca de 212 anos, passando de uma governação passiva para uma construção ativa, lançando as bases da divisão administrativa moderna de Taiwan e da sociedade han",
+        "title": "Período de Domínio Qing",
+        "desc": "A história do governo da Dinastia Qing em Taiwan. Em 1683, Shi Lang conquistou Penghu, integrando Taiwan ao território imperial. Nos 212 anos seguintes, o controle evoluiu de medidas restritivas e políticas de contenção territorial para a abertura de portos para o comércio e a modernização com a criação da província. A ordem social foi formada pelos imigrantes Han através da colonização e dos conflitos entre clãs, enquanto os povos indígenas planálticos enfrentaram a perda de terras e o desaparecimento cultural. O Incidente de Mudan em 1874 levou Shen Baozhen a promover políticas de pacificação e integração das tribos montanhosas; em 1885, Liu Mingchuan assumiu como o primeiro governador, implementando ferrovias, telégrafos e serviços postais. Em 1895, com o Tratado de Shimonoseki, Taiwan foi cedida, e a República da Formosa desintegrou-se em menos de dois meses, expondo a limitação da sociedade da época na capacidade de mobilização unificada.",
         "category": "history",
         "href": "/pt/history/qing-dynasty-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2506,8 +2506,8 @@
         "image": ""
       },
       {
-        "title": "मानव पत्रिका",
-        "desc": "47 अंक, चार वर्ष, एक शांत क्रांति जो फोटोग्राफी और लेखन द्वारा संचालित थी — ताइवान की रिपोर्टिंग साहित्य की शुरुआत",
+        "title": "रेन जर्नल (Renjian Magazine)",
+        "desc": "चेन यिंग-ज़ेन द्वारा स्थापित यह रिपोर्टिंग पत्रिका नवंबर 1985 में ताइपे में शुरू हुई, जिसने फोटोग्राफी और लेखन के माध्यम से किसानों, श्रमिकों, स्वदेशी लोगों और शहरी हाशिए पर रहने वाले लोगों को दर्ज किया।",
         "category": "culture",
         "href": "/hi/culture/renjian-magazine",
         "date": "2026-12-12T11:18:40+08:00",
@@ -2524,8 +2524,8 @@
         "image": "/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp"
       },
       {
-        "title": "19वीं सदी के कपूर युद्ध: दुनिया को जिस खुशबू की ज़रूरत थी, वह मूलनिवासियों के पहाड़ों में छिपी थी",
-        "desc": "1864 में स्विनहो ने दानशुई में तीन अंक लिखे: 6, 16, 28। मूल उत्पादन स्थल से हांगकांग तक एक दान कपूर की क़ीमत लगभग पाँच गुना बढ़ गई। बीच का अंतर, दाओताई की जेब में गया — और मूलनिवासियों के पहाड़ों में।",
+        "title": "19वीं सदी का कपूर युद्ध: दुनिया को चाहिए थी खुशबू, जो छिपी थी आदिवासियों के पहाड़ों में",
+        "desc": "1864 में शून होउ (史溫侯) ने ताइपे के पास दाशवी (淡水) में तीन संख्याएँ लिखीं: 6, 16, 28। मूल स्थान से हांगकांग तक कपूर के एक भार की कीमत लगभग पांच गुना बढ़ गई। बीच का यह अंतर 'दाओताई' (道台) की जेब और आदिवासियों के पहाड़ों के बीच था।",
         "category": "history",
         "href": "/hi/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2570,7 +2570,7 @@
       },
       {
         "title": "जापानी शासन काल",
-        "desc": "1895-1945 में जापान ने ताइवान पर 50 वर्षों तक शासन किया, जिससे व्यापक आधुनिकीकरण और संस्थागत प्रबंधन आया, साथ ही आत्मसातीकरण नीतियां लागू की गईं, जिसने ताइवानी समाज के विकास को गहराई से प्रभावित किया।",
+        "desc": "ताइवान पर जापान के शासन का इतिहास, 1895 से 1945 तक के 50 वर्षों के दौरान, गवर्नर-जनरल कार्यालय ने 'सिक्स-थ्री कानून' (63 Law), पुलिस और बाओजिया प्रणाली के माध्यम से औपनिवेशिक नियंत्रण स्थापित किया। साथ ही, उत्तर-दक्षिण रेलवे, जियानान मुख्य नहर और सार्वजनिक प्राथमिक शिक्षा को भी बढ़ावा दिया गया; 1908 में पूरी रेलवे लाइन चालू हुई, जियानान मुख्य नहर ने 150,000 हेक्टेयर कृषि भूमि की सिंचाई की, और स्कूली बच्चों का नामांकन दर शुरुआती 5% से कम से बढ़कर 1944 तक लगभग 71% हो गया। प्रतिरोध के रूप में संसदीय याचिकाएं, सांस्कृतिक प्रबोधन और वुशे घटना जैसी सशस्त्र एंटी-जापानी गतिविधियां हुईं। 1937 के बाद, 'कोमिनका' (जापानीकरण) आंदोलन ने भाषा, नाम और धार्मिक विश्वासों को और अधिक गहराई से प्रभावित किया। आधुनिकीकरण की विरासत और औपनिवेशिक शोषण हमेशा एक साथ जुड़े रहे, जिससे जापानी भाषी पीढ़ी और युद्ध के बाद की जातीय पहचान के बीच एक जटिल तनाव भी पैदा हुआ।",
         "category": "history",
         "href": "/hi/history/japanese-colonial-era",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2596,8 +2596,8 @@
         "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
       },
       {
-        "title": "किंग राजवंश का शासन काल",
-        "desc": "1683-1895 के दौरान किंग राजवंश का ताइवान पर लगभग 212 वर्षों का शासन, जो निष्क्रिय प्रशासन से सक्रिय निर्माण की ओर बढ़ा और आधुनिक ताइवान के प्रशासनिक विभाजन एवं हान समाज की नींव रखी।",
+        "title": "किंग शासन काल",
+        "desc": "ताइवान में किंग राज का इतिहास, 1683 में शि लांग ने पेंघू पर विजय प्राप्त की, ताइवान को क्षेत्र में शामिल किया गया; इसके बाद 212 वर्षों तक, तीन प्रतिबंधों की नीति, टू-न्यू लाल रेखा के निष्क्रिय नियंत्रण से, खुले बंदरगाह व्यापार और प्रांत निर्माण आधुनिकीकरण की ओर बढ़ा। हान आप्रवासियों ने भूमि सुधार और वर्गीकृत सशस्त्र संघर्षों में सामाजिक व्यवस्था बनाई, पिंगपू जातीय समूहों को भूमि हानि, सांस्कृतिक लुप्त होने का सामना करना पड़ा। 1874 में मुदान घटना ने शेन बाओझेन को पहाड़ खोलने और मूलनिवासियों को शांत करने के लिए प्रेरित किया, 1885 में लियू मिंगचुआन पहले गवर्नर बने, रेलवे, टेलीग्राफ, डाक सेवा का निर्माण किया। 1895 में शिमोनोसेकी संधि ने ताइवान को सौंप दिया, ताइवान गणराज्य दो महीने से भी कम समय में ढह गया, इसने उस समय समाज की एकीकृत लामबंदी क्षमता की कमी की सीमाओं को और उजागर किया।",
         "category": "history",
         "href": "/hi/history/qing-dynasty-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2841,8 +2841,8 @@
         "image": "/article-images/history/indigenous-16-peoples-representatives-2014.webp"
       },
       {
-        "title": "العصر الياباني (فترة الحكم الياباني)",
-        "desc": "حكمت اليابان تايوان لمدة 50 عامًا (1895-1945)، وجلبت تحديثًا شاملًا وإدارة مؤسسية، ونفذت في الوقت نفسه سياسات استيعاب، مما أثر بعمق على تطور المجتمع التايواني.",
+        "title": "فترة الحكم الياباني",
+        "desc": "تاريخ الحكم الياباني لتايوان؛ خلال الخمسين عاماً الممتدة من 1895 إلى 1945، فرضت حكومة الحاكم العام سيطرتها الاستعمارية من خلال القوانين الستة والثلاثين ونظام الشرطة ونظام باوجيا، وفي الوقت نفسه دفعت بعجلة التحديث عبر إنشاء خط السكك الحديدية الطولي، وقناة جينان الكبرى، ونظام المدارس العامة. وبحلول عام 1908، اكتمل تشغيل خط السكك الحديدية بالكامل، وقامت قناة جينان بري 150 ألف هكتار من الأراضي الزراعية، كما ارتفعت نسبة الالتحاق بالمدارس للأطفال في سن الدراسة من أقل من 5% في البداية إلى حوالي 71% في عام 1944. أما المقاومة فقد شملت الالتماسات البرلمانية، والتنوير الثقافي، والمقاومة المسلحة ضد اليابان في حادثة ووشي. وبعد عام 1937، تعمقت حركة \"التحول إلى الرعايا الإمبراطوريين\" لتشمل اللغة والأسماء والمعتقدات. يظل إرث التحديث والاستغلال الاستعماري متشابكين، مما ترك توتراً معقداً بين جيل يتحدث اليابانية وبين الهوية العرقية في حقبة ما بعد الحرب.",
         "category": "history",
         "href": "/ar/history/japanese-colonial-era",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2886,8 +2886,8 @@
         "image": "/article-images/history/baxian-caves-changbin-2011.webp"
       },
       {
-        "title": "عصر الحكم السلالي تشينغ",
-        "desc": "حكمت سلالة تشينغ تايوان لمدة 212 عامًا تقريبًا (1683-1895)، حيث تحولت من الإدارة السلبية إلى البناء النشط، مما وضع أسس التقسيمات الإدارية والمجتمع الهان في تايوان الحديثة.",
+        "title": "فترة حكم سلالة تشينغ",
+        "desc": "تاريخ حكم سلالة تشينغ لتايوان؛ في عام 1683، نجح شي لانغ في غزو بنغهو، مما أدى إلى إدراج تايوان ضمن حدود الإمبراطورية. على مدار الـ 212 عامًا التالية، انتقلت الإدارة من سياسات الرقابة السلبية مثل السياسات الثلاث المحظورة وخطوط \"تونيوهونغ\" الحدودية، إلى مرحلة انفتاح الموانئ للتجارة وتأسيس المقاطعة والتحول نحو الحداثة. شكل المهاجرون الصينيون نظامًا اجتماعيًا من خلال استصلاح الأراضي والنزاعات المسلحة بين العشائر، بينما واجهت الشعوب الأصلية فقدان أراضيها وتلاشي ثقافتها. أدت حادثة مو دان شي في عام 1874 إلى دفع شين باو تشن لتعزيز سياسة تهدئة القبائل الجبلية، وفي عام 1885 تولى ليو مينغ تشوان منصب أول حاكم للمقاطعة، حيث قام بإنشاء السكك الحديدية وتمديد خطوط التلغراف وإدارة البريد. وفي عام 1895، أدت معاهدة شيمونوسيكي إلى تنازل الصين عن تايوان، مما أدى إلى انهيار جمهورية تايوان الديمقراطية في أقل من شهرين، وكشف ذلك عن محدودية قدرة المجتمع آنذاك على التعبئة الموحدة.",
         "category": "history",
         "href": "/ar/history/qing-dynasty-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -3050,8 +3050,8 @@
         "image": ""
       },
       {
-        "title": "Литература Тайваня после снятия военного положения",
-        "desc": "Тридцативосьмилетняя блокада была снята в одночасье, литературное творчество пережило взрывной рост — но свобода не означает отсутствия ограничений; на сцену вышли новые вызовы",
+        "title": "Тайваньская литература после отмены военного положения",
+        "desc": "После отмены военного положения произошла трансформация литературы: 15 июля 1987 года завершилось 38-летнее чрезвычайное положение, что привело к снятию запретов на политические темы, вопросы гендера и использование родных языков. Лань Бочжоу в «Песни о повозке» исследует эпоху Белого террора, а Чжу Тяньвэнь своим произведением «Записки дикого человека», посвященным квир-тематике, завоевала первый миллионный приз литературного конкурса «Шибао». Писатели из числа коренных народов начали переосмыслять свою культуру через китайский язык. Открытие печати в 1988 году расширило пространство для публикаций, однако рынок и литературные премии принесли давление коммерциализации и стандартизации. Наступившая свобода стала не готовым ответом, а началом долгого противостояния за самоидентификацию и художественную ценность.",
         "category": "art",
         "href": "/ru/art/post-martial-law-taiwanese-literature",
         "date": "2026-12-12T11:18:29+08:00",
@@ -3068,8 +3068,8 @@
         "image": "/article-images/art/taiwan-minpao-display-sin-hong-choon-2017.webp"
       },
       {
-        "title": "Борьба с загрязнением морей Тайваня и проблемы сохранения морской среды",
-        "desc": "Анализ текущего состояния, вызовов и инновационных решений в сфере охраны морской среды Тайваня перед лицом пластикового мусора, чрезмерного вылова рыбы и изменения климата",
+        "title": "Тайвань: вызовы в борьбе с загрязнением и сохранении океана",
+        "desc": "Тайвань, окружённая морем со всех сторон, сталкивается с тем, что морские отходы в основном состоят из пластика, а перелов, разрушение местообитаний и изменение климата наносят совместный удар по экосистеме. В 2018 году Океанский совет взял на себя координацию океанских вопросов, «Закон об охране океана» прошёл три чтения в 2024 году и вступил в силу в 2025 году; годовой улов снизился с 1,4 млн тонн в 1980-е годы до 800 тыс. тонн в 2020-е годы, уменьшившись более чем на 40% за 40 лет. На Сяолиучюй с участием местного сообщества развивают спасение морских черепах, сокращение пластика и экотуризм, однако массовое обесцвечивание кораллов в 2020 году показало: какие бы активные ни были местные действия, они не могут в одиночку противостоять глобальному потеплению.",
         "category": "nature",
         "href": "/ru/nature/marine-pollution-governance-and-conservation",
         "date": "2026-12-12T11:18:29+08:00",
@@ -3131,8 +3131,8 @@
         "image": "/article-images/history/indigenous-16-peoples-representatives-2014.webp"
       },
       {
-        "title": "Японский колониальный период на Тайване (1895–1945)",
-        "desc": "С 1895 по 1945 год Япония управляла Тайванем 50 лет, проведя всестороннюю модернизацию и институциональное управление, одновременно реализуя политику ассимиляции, что глубоко повлияло на развитие тайваньского общества.",
+        "title": "Период японского правления",
+        "desc": "История японского колониального правления на Тайване. В течение 50 лет с 1895 по 1945 год Генеральная-губернаторская резиденция установила колониальный контроль с помощью «Закона о 63 статьях», полиции и системы баоцзя, одновременно продвигая строительство сквозной железной дороги, ирригационной системы Цзянань и системы начальных школ (когякко). В 1908 году была полностью запущена железнодорожная сеть; система Цзяньнань орошает 150 000 гектаров сельскохозяйственных угодий, а уровень охвата школьным образованием детей школьного возраста вырос с менее чем 5% в начале периода до примерно 71% к 1944 году. Формы сопротивления включали петиции в парламент, культурное просвещение и вооруженное антияпонское восстание в инциденте Вушэ. После 1937 года политика котинизации (японизации) стала более глубокой, затрагивая язык, имена и вероисповедание. Наследие модернизации и колониальная эксплуатация тесно переплетены, оставив после себя сложное напряжение между поколением, владевшим японским языком, и поствоенной этнической идентичностью.",
         "category": "history",
         "href": "/ru/history/japanese-colonial-era",
         "date": "2026-12-08T22:06:35+08:00",
@@ -3185,8 +3185,8 @@
         "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
       },
       {
-        "title": "Период Цинского управления",
-        "desc": "С 1683 по 1895 год династия Цин управляла Тайванью около 212 лет, переходя от пассивного управления к активному строительству, заложив основы современного административного деления и базы ханьского общества на Тайване.",
+        "title": "Циньский период",
+        "desc": "История правления Цин на Тайване: в 1683 году Шы Лань захватил Пэньху, и Тайвань вошла в состав империи. В последующие 212 лет — от политики трёх запретов и линии «тунью-нь хуньсянь» пассивного контроля — курс переориентировался на открытие портов для торговли и модернизацию при учреждении провинции. Ханьские иммигранты формировали общественный порядок в процессе освоения земель и клановых конфликтов, в то время как пинпу (равнинные аборигены) сталкивались с потерей земель и исчезновением культуры. Муданьский инцидент 1874 года побудил Шэнь Баочжэнь продвигать политику «кайшань фуфань» (разработка гор и умиротворение аборигенов). В 1885 году Лью Мыньчжуань стал первым наместником провинции, начал строительство железных дорог, прокладку телеграфа и организацию почты. Магуаньский договор 1895 года отдал Тайвань Японии, Тайваньская демократическая республика распалась менее чем за два месяца, что ещё больше раскрыло неспособность тогдашнего общества к единой мобилизации.",
         "category": "history",
         "href": "/ru/history/qing-dynasty-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -3268,8 +3268,8 @@
     ],
     "de": [
       {
-        "title": "Keelung: Der nächste Hafen für Taipeh, den Taipeh am weitesten nicht sieht",
-        "desc": "Um vier Uhr morgens hallt es im Fischmarkt am Knia-Hügel noch vom Zubieten. Die Händler rufen auf Minnan, und innerhalb weniger Sekunden wechselt ein Korb Fisch von den Fischerbooten aus Hualien, Yilan und Badouzi in ein japanisches Restaurant im östlichen Stadtteil von Taipeh. 1626 stellten die Spanier in der Friedensinsel eine Flagge, 1875 verwandelte Shen Baozhen den Namen „Jilong“ in „Ji-di-chang-long“, und 1984 war dieser Ort der siebtgrößte Containerhafen der Welt. Dann geschah drei Dinge gleichzeitig: Der Hafen Kaohsiung übertroff, der Flughafen Taoyuan eröffnet, und der Bergbau-Bereich zerbrach. Heute wohnen 360.000 Menschen hier, und 39 % pendeln nach Taipeh zur Arbeit. Was Taipeh sieht, ist der Niedergang; was der Ozean sieht, ist ein Hafen, der seinen Platz nie verlassen hat.",
+        "title": "Keelung: Der Hafen am nächsten an Taipeh, der von Taipeh am meisten übersehen wird",
+        "desc": "Um vier Uhr morgens herrscht auf dem Fischmarkt Kanziding noch reges Treiben unter den Ausrufen der Auktionatoren. In nur wenigen Sekunden wechselt ein Korb Fisch von den Fischerbooten aus Hualien, Yilan oder Badouzi in ein japanisches Restaurant im Ostbezirk von Taipeh. Im Jahr 1626 hissten die Spanier ihre Flagge auf Keelung Island; 1875 änderte Shen Baozhen den Namen „Jilong“ in „Keelung“; 1984 war dies der siebtgrößte Containerhafen der Welt. Dann geschah alles gleichzeitig: Der Hafen von Kaohsiung überholte ihn, der Flughafen Taoyuan ging in Betrieb und der Bergbausektor brach zusammen. Heute leben hier 360.000 Menschen, von denen 39 % nach Taipeh pendeln. Was Taipeh sieht, ist der Niedergang; was das Meer sieht, ist ein Hafen, der seinen Platz nie verlassen hat.",
         "category": "geography",
         "href": "/de/geography/keelung-city",
         "date": "2026-12-14T15:04:13+08:00",
@@ -3349,8 +3349,8 @@
         "image": "/article-images/history/indigenous-16-peoples-representatives-2014.webp"
       },
       {
-        "title": "Die japanische Kolonialherrschaft in Taiwan (1895–1945)",
-        "desc": "Von 1895 bis 1945 unterwarf Japan Taiwan für 50 Jahre und setzte eine umfassende Modernisierung sowie eine systematische Kulturassimilation durch, was tiefgreifende Auswirkungen auf die taiwanesische Gesellschaft hatte.",
+        "title": "Japanische Kolonialzeit",
+        "desc": "Geschichte der japanischen Herrschaft über Taiwan, 50 Jahre von 1895 bis 1945: Das Generalgouvernement etablierte koloniale Kontrolle durch das Gesetz Nr. 63, Polizei und das Baojia-System, förderte aber auch die Längsbahn, den Chianan-Kanal und die Bildung an öffentlichen Schulen; 1908 wurde die Bahnstrecke vollständig eröffnet, der Chianan-Kanal bewässerte 150.000 Hektar Ackerland, die Einschulungsrate schulpflichtiger Kinder stieg von anfangs unter 5 % auf etwa 71 % im Jahr 1944. Widerstand gab es durch Petitionen an das Parlament, kulturelle Aufklärung und den bewaffneten Anti-Japan-Widerstand beim Musha-Zwischenfall; nach 1937 griff die Japanisierung (Kōminka) tiefer in Sprache, Namen und Glauben ein. Modernisierungsvermögen und koloniale Ausbeutung blieben stets verwoben und hinterließen die japanischsprachige Generation sowie komplexe Spannungen in der nachkriegszeitlichen ethnischen Identität.",
         "category": "history",
         "href": "/de/history/japanese-colonial-era",
         "date": "2026-12-08T22:06:35+08:00",
@@ -3394,8 +3394,8 @@
         "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
       },
       {
-        "title": "Die Qing-Regierungszeit: Von der passiven Kontrolle zur modernen Entwicklung (1683–1895)",
-        "desc": "In den 212 Jahren der Qing-Herrschaft in Taiwan, von 1683 bis 1895, entwickelte sich die Verwaltung von einer passiven Restriktion hin zu aktiver wirtschaftlicher Förderung und legte somit den Grundstein für die moderne administrative Struktur und die Han-Gesellschaft Taiwans.",
+        "title": "Die Qing-Dynastie Ära",
+        "desc": "Die Geschichte der Verwaltung Taiwans durch die Qing-Dynastie begann 1683, als Shi Lang die Penghu-Inseln eroberte und Taiwan in das Reich eingliederte. In den folgenden 212 Jahren wandelte sich die Herrschaft von einer passiven Kontrolle durch drei Verbotsrichtlinien und die sogenannte Erdochsen-Linie hin zur Öffnung der Häfen für den Handel und der Modernisierung durch die Erhebung zur Provinz. Während Han-Chinesische Einwanderer durch Landwirtschaft und lokale bewaffnete Konflikte eine soziale Ordnung formten, sahen sich die indigenen Völker mit dem Verlust ihres Landes und dem Schwinden ihrer Kultur konfrontiert. Der Mudan-Vorfall im Jahr 1874 veranlasste Shen Baozhen dazu, die Politik der Erschließung der Berge und der Besänftigung der Ureinwohner voranzutreiben. Im Jahr 1885 wurde Liu Mingchuan zum ersten Gouverneur ernannt und trieb den Bau von Eisenbahnen, Telegrafenleitungen und das Postwesen voran. Mit dem Vertrag von Shimonoseki 1895 wurde Taiwan abgetreten; die Republik Taiwan zerfiel innerhalb weniger als zwei Monate, was die damalige begrenzte Fähigkeit der Gesellschaft zur einheitlichen Mobilisierung offenlegte.",
         "category": "history",
         "href": "/de/history/qing-dynasty-rule",
         "date": "2026-12-08T22:06:35+08:00",

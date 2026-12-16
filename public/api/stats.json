@@ -1,24 +1,24 @@
 {
-  "totalArticles": 16837,
+  "totalArticles": 16886,
   "totalCategories": 15,
   "estimatedContributors": 86,
-  "totalTags": 9385,
+  "totalTags": 9301,
   "categories": [
     {
       "name": "people",
-      "count": 4064
+      "count": 4073
     },
     {
       "name": "society",
-      "count": 1790
+      "count": 1794
     },
     {
       "name": "culture",
-      "count": 1729
+      "count": 1740
     },
     {
       "name": "history",
-      "count": 1612
+      "count": 1627
     },
     {
       "name": "economy",
@@ -30,11 +30,11 @@
     },
     {
       "name": "geography",
-      "count": 1193
+      "count": 1194
     },
     {
       "name": "technology",
-      "count": 968
+      "count": 973
     },
     {
       "name": "lifestyle",
@@ -50,11 +50,11 @@
     },
     {
       "name": "music",
-      "count": 493
+      "count": 494
     },
     {
       "name": "politics",
-      "count": 375
+      "count": 378
     },
     {
       "name": "about",
@@ -72,10 +72,6 @@
     },
     {
       "name": "企業",
-      "count": 52
-    },
-    {
-      "name": "Economy",
       "count": 50
     },
     {
@@ -83,8 +79,12 @@
       "count": 47
     },
     {
+      "name": "Economy",
+      "count": 46
+    },
+    {
       "name": "ODM",
-      "count": 33
+      "count": 32
     },
     {
       "name": "政治",
@@ -131,56 +131,56 @@
       "count": 22
     },
     {
-      "name": "高雄",
+      "name": "기업",
       "count": 22
     },
     {
-      "name": "기업",
+      "name": "高雄",
       "count": 21
     },
     {
-      "name": "TSMC",
-      "count": 20
+      "name": "경제",
+      "count": 21
     },
     {
-      "name": "인물",
-      "count": 19
+      "name": "経済",
+      "count": 20
     }
   ],
   "languageDistribution": {
-    "es": 1296,
-    "hi": 1293,
-    "ko": 1297,
-    "en": 1297,
-    "pt": 1295,
-    "ja": 1295,
-    "vi": 1287,
-    "de": 1295,
-    "fr": 1294,
-    "ru": 1287,
+    "es": 1298,
+    "hi": 1297,
+    "ko": 1299,
+    "en": 1299,
+    "pt": 1299,
+    "ja": 1297,
+    "vi": 1299,
+    "de": 1298,
+    "fr": 1299,
+    "ru": 1293,
     "zh-TW": 1311,
-    "id": 1295,
-    "ar": 1295
+    "id": 1298,
+    "ar": 1299
   },
-  "lastUpdated": "2026-12-15T22:05:21.883Z",
-  "stars": 1303,
-  "forks": 199,
+  "lastUpdated": "2026-12-16T22:06:01.455Z",
+  "stars": 1304,
+  "forks": 200,
   "zhPages": 1309,
   "languagePages": {
     "zh-TW": 1309,
-    "en": 1297,
-    "ja": 1295,
-    "ko": 1297,
-    "es": 1296,
-    "fr": 1294,
-    "vi": 1287,
-    "id": 1295,
-    "pt": 1295,
-    "hi": 1293,
-    "ar": 1295,
-    "ru": 1287,
-    "de": 1295
+    "en": 1299,
+    "ja": 1297,
+    "ko": 1299,
+    "es": 1298,
+    "fr": 1299,
+    "vi": 1299,
+    "id": 1298,
+    "pt": 1299,
+    "hi": 1297,
+    "ar": 1299,
+    "ru": 1293,
+    "de": 1298
   },
-  "enPages": 1297,
+  "enPages": 1299,
   "totalPages": 1309
 }
