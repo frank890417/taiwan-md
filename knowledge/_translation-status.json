@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-16T08:44:38+08:00",
-    "zhCommitHead": "822befd581",
+    "lastUpdated": "2026-12-16T08:53:23+08:00",
+    "zhCommitHead": "c419d3d3ea",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1283,
-        "stale": 4,
+        "fresh": 1284,
+        "stale": 3,
         "metadata_stale": 9,
         "missing": 15,
         "orphan": 0
@@ -44,40 +44,40 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1281,
+        "fresh": 1282,
         "stale": 10,
-        "metadata_stale": 5,
+        "metadata_stale": 4,
         "missing": 15,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1282,
+        "fresh": 1283,
         "stale": 7,
-        "metadata_stale": 7,
+        "metadata_stale": 6,
         "missing": 15,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1311,
-        "fresh": 1275,
+        "fresh": 1276,
         "stale": 12,
         "metadata_stale": 2,
-        "missing": 22,
+        "missing": 21,
         "orphan": 0
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1277,
+        "fresh": 1278,
         "stale": 10,
         "metadata_stale": 9,
-        "missing": 15,
+        "missing": 14,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1311,
-        "fresh": 1288,
-        "stale": 4,
+        "fresh": 1289,
+        "stale": 3,
         "metadata_stale": 4,
         "missing": 15,
         "orphan": 0
@@ -21174,18 +21174,18 @@
         "ja": {
           "path": "ja/Economy/new-taiwan-dollar.md",
           "translatedFrom": "Economy/新台幣.md",
-          "sourceCommitSha": "28abca0209",
-          "sourceContentHash": "sha256:82ff83a5974bef45",
-          "sourceBodyHash": "sha256:f0e09241a66b11bc",
-          "translatedAt": "2026-11-28T23:04:21.614621+00:00",
+          "sourceCommitSha": "089ca3afe4",
+          "sourceContentHash": "sha256:193071cbcf60cee1",
+          "sourceBodyHash": "sha256:c1245d3578f85670",
+          "translatedAt": "2026-12-16T00:45:42.637082+00:00",
           "translationLastCommit": "88e6bc9c",
           "translationLastModified": "2026-11-29T07:11:48+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 21099,
+          "footnoteDefs": 10,
+          "bytes": 22141,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (10→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/new-taiwan-dollar.md",
@@ -38012,7 +38012,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Technology/mariana-games.md",
+          "translatedFrom": "Technology/海溝遊戲.md",
+          "sourceCommitSha": "46bf88838e",
+          "sourceContentHash": "sha256:b69af98e77b8740c",
+          "sourceBodyHash": "sha256:da607c686aae102c",
+          "translatedAt": "2026-12-16T02:46:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 10,
+          "bytes": 13154,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/mariana-games.md",
@@ -42814,20 +42827,18 @@
         "pt": {
           "path": "pt/Art/taiwanese-literature-during-japanese-rule.md",
           "translatedFrom": "Art/日治時期文學.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:ddd002a147d6d0f3",
-          "sourceBodyHash": "sha256:e76df226350c4a5f",
-          "translatedAt": "2026-07-26T21:33:24+08:00",
+          "sourceCommitSha": "3514d2e772",
+          "sourceContentHash": "sha256:8550a0e96ec63328",
+          "sourceBodyHash": "sha256:cdac52d716f6cddc",
+          "translatedAt": "2026-12-16T00:51:22.751543+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 6,
-          "bytes": 22051,
+          "bytes": 22227,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Art/taiwanese-literature-during-japanese-rule.md",
@@ -114908,8 +114919,8 @@
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
           "translatedAt": "2026-12-16T02:45:50+08:00",
-          "translationLastCommit": "b0115cc8",
-          "translationLastModified": "2026-12-13T20:00:00+08:00",
+          "translationLastCommit": "c419d3d3",
+          "translationLastModified": "2026-12-16T08:44:39+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 27267,
@@ -124744,8 +124755,8 @@
           "sourceContentHash": "sha256:363a4dd243927425",
           "sourceBodyHash": "sha256:df8d244ccd5525f8",
           "translatedAt": "2026-12-16T02:45:50+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c419d3d3",
+          "translationLastModified": "2026-12-16T08:44:39+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 29441,
@@ -149501,20 +149512,18 @@
         "es": {
           "path": "es/People/lai-ho-father-of-taiwanese-literature.md",
           "translatedFrom": "People/賴和.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:3c703a9a3c1bb21e",
+          "sourceCommitSha": "43bbc8d023",
+          "sourceContentHash": "sha256:32068e9af2da13dc",
           "sourceBodyHash": "sha256:12da8a5e75f1d767",
-          "translatedAt": "2026-11-27T02:11:41.524607+00:00",
+          "translatedAt": "2026-12-16T02:45:55+08:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 14916,
+          "bytes": 14801,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+6 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/People/lai-ho-father-of-taiwanese-literature.md",
@@ -203511,8 +203520,8 @@
           "sourceContentHash": "sha256:1fb97352398fac5d",
           "sourceBodyHash": "sha256:308ab8066ca9a9d0",
           "translatedAt": "2026-12-15T23:55:56.145712+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "c419d3d3",
+          "translationLastModified": "2026-12-16T08:44:39+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 22422,
@@ -212348,20 +212357,18 @@
         "fr": {
           "path": "fr/History/sinckan-manuscripts.md",
           "translatedFrom": "History/新港文書.md",
-          "sourceCommitSha": "a78bf6d6ac",
-          "sourceContentHash": "sha256:ec357434d2ab4833",
+          "sourceCommitSha": "a2fcf4fbee",
+          "sourceContentHash": "sha256:cdbc8bf555cf5534",
           "sourceBodyHash": "sha256:9729ff78cf054225",
-          "translatedAt": "2026-12-13T09:10:10+08:00",
+          "translatedAt": "2026-12-16T02:45:58+08:00",
           "translationLastCommit": "a7d6dbfe",
           "translationLastModified": "2026-12-13T17:09:12+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 25848,
+          "bytes": 24967,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/History/sinckan-manuscripts.md",
@@ -256410,7 +256417,20 @@
           "status": "missing"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Culture/taiwanese-identity.md",
+          "translatedFrom": "Culture/臺灣認同.md",
+          "sourceCommitSha": "d8a9188620",
+          "sourceContentHash": "sha256:037bcb95b5f3afea",
+          "sourceBodyHash": "sha256:60c80b98cc2e9145",
+          "translatedAt": "2026-12-16T02:46:02+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 23,
+          "bytes": 48237,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwanese-identity.md",
