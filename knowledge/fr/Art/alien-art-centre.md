@@ -1,6 +1,6 @@
 ---
-title: 'ALIEN Art Centre — Du poste de secours militaire à la source de beauté artistique'
-description: 'Un poste de secours militaire construit en 1967, témoin de mouvements de soldats vers Kinmen et Matsu pendant 31 ans, réveillé après 20 ans d’abandon par un père et sa fille, devenu le musée d’art contemporain préféré de Kaohsiung recommandé par *Lonely Planet*.'
+title: "Musée d'art contemporain de la Villa Kinmen-Matsu"
+description: "Ancienne station militaire de la guerre froide, la Villa Kinmen-Matsu à Kaohsiung a été mise en service en 1967. Pendant 31 ans, elle a servi de lieu de départ pour les soldats se rendant à Kinmen et Matsu. Après avoir terminé sa mission en 1998, le bâtiment est resté inutilisé dès 2012, tombant peu à peu en ruines. Le père et la fille, Shao Yong-tian et Shao Ya-man, ont utilisé des techniques traditionnelles pour restaurer les sols en pierre de rivière et en terrazzo, transformant l'ancien bâtiment militaire fermé en une galerie ouverte sur la lumière et le vent avec une structure en forme de carré ouvert. En 2018, le lieu a renaissant sous la forme d'un musée d'art contemporain privé. En 2020, Lonely Planet l'a désigné comme le meilleur musée de Kaohsiung. De lieu de départ pour les militaires à espace d'exposition internationale, l'architecture elle-même est une œuvre sur la mémoire, l'oubli et la renaissance."
 date: 2026-03-22
 category: 'Art'
 tags: ['art contemporain', 'musée', 'Kaohsiung', 'espace culturel']
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-06T16:00:32.869304+00:00'
+translatedAt: '2026-12-16T19:47:32.001927+00:00'
 ---
 
 # ALIEN Art Centre — Du poste de secours militaire à la source de beauté artistique

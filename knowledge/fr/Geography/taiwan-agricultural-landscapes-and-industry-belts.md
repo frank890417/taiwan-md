@@ -1,6 +1,6 @@
 ---
-title: 'Paysage agricole et répartition industrielle de Taïwan'
-description: "L'évolution du paysage agricole, du Nord au Sud, illustre la transition de Taïwan d'un « grenier » à une agriculture de haute précision"
+title: 'Paysages agricoles et répartition des industries à Taïwan'
+description: "Une île agricole montagneuse où 36 000 km² se répartissent entre les plantations de thé au nord, le grenier à blé au centre, les vergers tropicaux au sud et les fermes biologiques de Hualien et Taitung. Changhua, Yunlin et Chiayi fournissent environ 30 % du riz de Taïwan ; après l'achèvement du système d'irrigation de Jianan en 1930, celui-ci permet une rotation des cultures sur environ 150 000 hectares tous les trois ans. La culture du litchi de Pingtung représente plus de 70 % de la production nationale, tandis que la production de soursop de Taitung en constitue environ 90 %. Face au vieillissement des exploitants, à la perte de terres agricoles et aux phénomènes météorologiques extrêmes, Taïwan passe d'une recherche de rendement à une stratégie axée sur la marque, la technologie et la qualité, cherchant un nouvel équilibre pour la sécurité alimentaire sur un territoire limité."
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -15,10 +15,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-23T22:11:52+08:00'
+translatedAt: '2026-12-16T19:57:51.104242+00:00'
 ---
 
 # Paysage agricole et répartition industrielle de Taïwan

@@ -1,9 +1,9 @@
 ---
-title: 'Chang Ai-chia'
-description: "Chang Ai-chia (Sylvia Chang, née en 1953), DJ à 16 ans et chanteuse-animatrice à 17 ans, elle tourne son premier film en 1972. Elle a remporté trois fois le Golden Horse pour la meilleure actrice (1981, 1986, 2022) et réalise seize œuvres tout en menant de front des carrières de chanteuse, d'actrice et de réalisatrice depuis plus de cinquante ans."
+title: 'Sylvia Chang'
+description: "Trois fois lauréate du prix Golden Horse de la meilleure actrice, elle a été DJ de radio à 16 ans et chanteuse-animatrice à 17 ans. Elle a remporté le prix de la meilleure actrice dans un second rôle aux Golden Horse en 1976 pour « Blue Sky », puis le prix de la meilleure actrice en 1981 pour « My Grandpa », en 1986 pour « Love Education » (qu'elle a écrit, réalisé et interprété), et en 2022 pour « Light in the Darkness ». Depuis la réalisation de son premier film « One Day, One Month, One Year » en 1981, elle a dirigé seize œuvres. En 1992, elle sort « The Price of Love », écrite et composée par Jonathan Lee. De 2014 à 2018, elle a présidé le comité exécutif du Festival du film de Taipei Golden Horse. En 2025, elle a reçu le prix de la carrière du Festival du film Far East ainsi que le prix Camellia de l'année au Festival de Busan ; un intervalle de quarante et un ans sépare ses trois trophées de la meilleure actrice."
 date: 2026-03-19
 category: 'People'
-tags: ['Cinéma', 'Réalisation', 'Actrice', 'Chanteuse', 'Scénariste']
+tags: ['cinéma', 'réalisatrice', 'actrice', 'chanteuse', 'scénariste']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 4
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張艾嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:dbc2c1b2c29bf2f4'
 sourceBodyHash: 'sha256:5c090902060df973'
-translatedAt: '2026-10-23T06:26:11+08:00'
+translatedAt: '2026-12-16T21:00:35.269581+00:00'
 ---
 
 # Chang Ai-chia : trois fois lauréate du Golden Horse pour la meilleure actrice et réalisatrice de seize œuvres
