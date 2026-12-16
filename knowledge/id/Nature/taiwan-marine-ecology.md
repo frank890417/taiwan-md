@@ -1,20 +1,20 @@
 ---
 title: 'Ekologi Laut Taiwan'
-description: 'Wilayah laut yang dijaga tabu suku Tao, kini memputih di tengah suhu tinggi dan kebisingan bawah air: ketika kebijaksanaan ekologi ribuan tahun bertemu krisis laut modern'
+description: 'Hotspot laut yang dilalui Arus Kuroshio, perairan Taiwan seluas sekitar 180.000 kilometer persegi mencatat lebih dari 3.000 spesies ikan, 380 spesies karang, dan 38 spesies paus, namun pada Juli 2024 menghadapi pembelahan karang 80% di saluran pembuangan PLTN Kenting Unit 3; frekuensi pembelahan juga menurun dari sekali sepuluh tahun menjadi kurang dari lima tahun. Suku Tao dengan tabu musim ikan terbang memungkinkan ikan karang beristirahat, sementara kurang dari 60 ekor lumba-lumba putih Tiongkok di pantai barat tertekan oleh kebisingan pembangkit listrik angin lepas pantai dan pembangunan; ketika tabu kuno bertemu dengan dilema energi hijau, jawabannya bukan hanya teknologi, melainkan mendefinisikan ulang hubungan manusia dan laut.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'ekologi laut',
+    'Ekologi Laut',
     'Arus Kuroshio',
-    'pemutihan terumbu karang',
-    'lumba-lumba putih Tiongkok',
-    'musim ikan terbang',
-    'suku Tao',
-    'konservasi laut',
-    'pembangkit listrik tenaga angin lepas pantai',
-    'perubahan iklim',
-    'ilmu kelautan',
+    'Pembelahan Terumbu Karang',
+    'Lumba-lumba Putih Tiongkok',
+    'Musim Ikan Terbang',
+    'Suku Tao',
+    'Konservasi Laut',
+    'Pembangkit Listrik Angin Lepas Pantai',
+    'Perubahan Iklim',
+    'Ilmu Kelautan',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-07-26T08:50:52+08:00'
+translatedAt: '2026-12-16T05:56:14.897412+00:00'
 ---
 
 # Ekologi Laut Taiwan

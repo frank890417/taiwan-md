@@ -1,15 +1,15 @@
 ---
 title: 'Hak Asasi Manusia dan Kesetaraan Gender'
-description: 'Progres Taiwan dalam menjamin hak asasi manusia dan kesetaraan gender, dari pelanggaran HAM di bawah rezim otoriter menjadi pelopor HAM Asia.'
+description: 'Transformasi hak asasi manusia Taiwan telah melewati masa hukum darurat dan Teror Putih dari 1949 hingga 1987, menguatkan dua konvenan internasional ke dalam hukum domestik pada 2009, dan menetapkan kerangka hukum keadilan transisional pada 2017. Pada 2019, Taiwan menjadi negara pertama di Asia yang menglegalisasi pernikahan sejenis, pada 2020 Hakim Konstitusi menyatakan pidana zinah inkonstitusional, dan pada 2023 membuka kesempatan bagi pasangan sejenis untuk mengadopsi anak tanpa hubungan darah bersama; gelombang #MeToo juga mendorong revisi tiga undang-undang kesetaraan gender; namun isu pengubahan identitas gender, otonomi suku asli, dan hak pekerja migran tetap kontroversial, kemajuan sistem kebebasan selalu disertai tugas kesetaraan yang belum terselesaikan.'
 date: 2026-03-17
 category: 'Society'
 tags:
   [
     'Masyarakat',
-    'HakAsasiManusia',
-    'KesetaraanGender',
-    'PernikahanSesamaJenis',
-    'KeadilanTransisional',
+    'Hak Asasi Manusia',
+    'Kesetaraan Gender',
+    'Pernikahan Sejenis',
+    'Keadilan Transisional',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-19T11:59:07+08:00'
+translatedAt: '2026-12-16T05:40:16.562043+00:00'
 ---
 
 # Hak Asasi Manusia dan Kesetaraan Gender

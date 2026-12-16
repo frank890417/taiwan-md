@@ -1,16 +1,16 @@
 ---
-title: 'Ekosistem Pegunungan Tinggi Taiwan dan Relik Zaman Es'
-description: 'Mengkaji ekosistem unik lingkungan pegunungan tinggi di atas 3.000 meter Taiwan, dari Taiwania, Rhododendron Yushan hingga keanekaragaman hayati berharga spesies relik zaman es'
+title: 'Ekosistem Pegunungan Tinggi Taiwan dan Relik Glasial'
+description: 'Suaka glasial di wilayah subtropis, 268 puncak gunung di Taiwan yang melebihi ketinggian 3.000 meter menopang ekosistem vertikal dari tropis hingga subarktik; selama zaman es, garis salju pernah turun hingga sekitar 1.500 meter, dan setelah suhu menghangat, sekitar 200 spesies tanaman relik terutama tersebar di atas 2.500 meter, termasuk Taiwania (Taiwan Cypress) yang dapat tumbuh setinggi 80 meter dan hidup lebih dari 2.000 tahun. Pegunungan tinggi juga menjaga sumber air seperti Sungai Zhuoshui dan menjadi habitat bagi sekitar tiga puluh persen tanaman endemik di seluruh Taiwan, namun suhu rata-rata dalam 50 tahun terakhir telah meningkat sekitar 1,4°C, menyebabkan masa berbunga Azalea Yushan lebih awal; kehidupan yang berhasil melewati zaman es kini sedang terdesak menuju puncak gunung tanpa tempat lagi untuk mundur.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'ekosistem pegunungan tinggi',
-    'relic zaman es',
+    'Ekosistem Pegunungan',
+    'Relik Glasial',
     'Taiwania',
-    'tanaman pegunungan tinggi',
-    'keanekaragaman hayati',
-    'perubahan iklim',
+    'Tanaman Pegunungan',
+    'Keanekaragaman Hayati',
+    'Perubahan Iklim',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-04T17:57:30.244297+00:00'
+translatedAt: '2026-12-16T06:00:25.266731+00:00'
 ---
 
 # Ekosistem Pegunungan Tinggi Taiwan dan Relik Zaman Es

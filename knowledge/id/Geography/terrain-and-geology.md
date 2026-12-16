@@ -1,18 +1,18 @@
 ---
 title: 'Topografi dan Geologi'
-description: 'Pulau berusia 6 juta tahun, menyimpan kenangan kuno 200 juta tahun — keajaiban jalur orogenik paling muda dan tabrakan lempeng paling intens di dunia'
+description: 'Barisan tabrakan lempeng tektonik, Taiwan—pulau muda berusia sekitar 6 juta tahun—menyimpan batuan kuno berusia lebih dari 200 juta tahun. Lempeng Laut Filipina bergerak ke barat laut sejauh 8,2 cm per tahun, menyebabkan Pegunungan Tengah terangkat sekitar 5–8 mm per tahun, membentuk lima rangkaian gunung utama, 36 patahan aktif, dan lebih dari 150 kawasan air panas alami; seluruh Taiwan mengalami sekitar 40.000 gempa bumi per tahun, di antaranya sekitar 1.000 terasa. Mulai dari marmer Taroko hingga air panas lumpur Guanziling, geologi yang dramatis ini bukan hanya sumber bencana, tetapi juga sumber daya untuk penelitian, pariwisata, dan energi panas bumi; masyarakat Taiwan belajar hidup berdampingan dengan Bumi di pulau yang terus bertambah tingginya.'
 date: 2026-03-23
 category: 'Geography'
-subcategory: '氣候與溫泉'
 tags:
   [
-    'geografi',
-    'geologi',
-    'gerakan lempeng tektonik',
-    'gerakan orogenik',
-    'gempa bumi',
-    'sumber air panas',
+    'Geografi',
+    'Geologi',
+    'Gerakan Lempeng',
+    'Orogenesa',
+    'Gempa Bumi',
+    'Air Panas',
   ]
+subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-23
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/地形與地質.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:1c19912f3b7cdf1b'
 sourceBodyHash: 'sha256:ff4a4e3156ba7d86'
-translatedAt: '2026-07-25T15:39:15+08:00'
+translatedAt: '2026-12-16T06:05:15.045887+00:00'
 ---
 
 > **30 detik ringkasan:** Taiwan adalah salah satu jalur orogenik paling muda di dunia, namun sekaligus menyimpan batuan kuno lebih dari 200 juta tahun yang lalu.  

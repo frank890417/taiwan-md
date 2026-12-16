@@ -1,15 +1,15 @@
 ---
-title: 'Guoyue Taiwan: Suara Pulau yang Tumbuh di Atas Alat Musik Tiongkok'
-description: 'Biola dua senar dan biola tradisional yang dibawa melintasi selat pada 1949, tujuh puluh tahun kemudian memainkan harmoni delapan bagian suku Bunun di Taiwan. Bagaimana Guoyue berevolusi dari simbol legitimasi politik menjadi spesies musik yang sangat berbeda dari benua lawan.'
+title: 'Musik Tradisional Tiongkok Taiwan: Suara Pulau yang Tumbuh dari Alat Musik Tiongkok'
+description: 'Musik tradisional Tiongkok yang datang melintasi lautan, setelah tahun 1949 di Taiwan berkembang dari simbol "keaslian budaya Tiongkok", secara bertahap menumbuhkan suara pulau itu sendiri. Orkestra Musik Tradisional Tiongkok Kota Taipei didirikan pada tahun 1979, pertama kali membuat pemainan musik tradisional Tiongkok menjadi profesi penuh waktu; Orkestra Musik Tradisional Tiongkok Taiwan dari orkestra eksperimen milik sekolah pada tahun 1984, hingga penetapan nama pada tahun 2012, telah melewati 28 tahun. Su Wen-ching menulis tentang Kinmen melalui "Legenda Angin Singa"; Karya ciptaan pesanan Orkestra Musik Tradisional Tiongkok Taiwan "Yue Ling" mempertemukan musik suku Bunun dengan susunan orkestra musik tradisional Tiongkok, juga memicu perdebatan tentang pengambilalihan budaya. Erhu dan pipa tetap sama, namun repertoarnya beralih dari Sungai Kuning dan Sungai Yangtze menuju angin laut Kinmen dan Pegunungan Tengah.'
 date: 2026-04-03
 category: 'Music'
 tags:
   [
-    'Guoyue',
+    'musik tradisional Tiongkok',
     'musik tradisional',
-    'Orkestra Nasional Kota Taipei',
+    'Orkestra Musik Tradisional Tiongkok Kota Taipei',
     'musik etnis',
-    'fus budaya',
+    'perpaduan budaya',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md Contributors'
@@ -18,15 +18,19 @@ featured: false
 lastVerified: 2026-04-03
 lastHumanReview: true
 sporeLinks:
-  [
-    "{'id': 4, 'platform': 'threads', 'date': '2026-04-04', 'url': 'https://www.threads.com/@taiwandotmd/post/DWtoAI1k8Xf'}",
-    "{'id': 5, 'platform': 'x', 'date': '2026-04-04', 'url': 'https://x.com/taiwandotmd/status/2040438911697379383'}",
-  ]
+  - id: 4
+    platform: 'threads'
+    date: '2026-04-04'
+    url: 'https://www.threads.com/@taiwandotmd/post/DWtoAI1k8Xf'
+  - id: 5
+    platform: 'x'
+    date: '2026-04-04'
+    url: 'https://x.com/taiwandotmd/status/2040438911697379383'
 translatedFrom: 'Music/台灣國樂.md'
-sourceCommitSha: 'dd39065b2'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:e1bc3aa8197e4184'
 sourceBodyHash: 'sha256:c0bd2cc77ca9d51c'
-translatedAt: '2026-07-29T20:58:17+08:00'
+translatedAt: '2026-12-16T05:50:07.039444+00:00'
 ---
 
 # Guoyue Taiwan: Suara Pulau yang Tumbuh di Atas Alat Musik Tiongkok

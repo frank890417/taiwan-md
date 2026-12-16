@@ -1,20 +1,20 @@
 ---
 title: 'Pemuda Bersenjata Pedesaan'
-description: 'Jiang Yuda dan balada miliknya, bernyanyi di lokasi protes selama sepuluh tahun, lalu kembali ke kampung halamannya di Changhua, kehilangan kemampuan berkarya selama dua tahun—ia berkata, itulah saat paling revolusioner baginya.'
+description: 'Grup musik folk gerakan tanah, Pemuda Bersenjata Pedesaan didirikan pada tahun 2007 oleh Jiang Yu-da yang berasal dari Tanaka, Changhua. Mereka menyanyikan lagu-lagu mulai dari Panti Jompo Lesheng dan Suku Sanxing hingga Apotek Zhang di Dapu, Miaoli. Pada tahun 2014, lagu "Kota yang Kehilangan Ingatan" memenangkan Penghargaan Kreasi Golden Indie untuk Single Folk Terbaik; setelah A-da kembali ke Ershui, Changhua pada tahun 2015, ia tidak dapat menulis satu lagu pun selama dua tahun, hingga akhirnya album "Akar" masuk nominasi Album Hokkien Terbaik dan Album Tahunan Golden Melody Awards pada tahun 2017. Baginya, meninggalkan jalanan bukanlah sebuah pengunduran diri: mempertahankan suara pedesaan yang sedang menghilang di ladang adalah hal yang sama dengan bernyanyi di Ketuhunan Kaohsiung saat itu, sekaligus merupakan bentuk revolusi yang lebih terfokus.'
 date: 2026-04-27
 category: 'Music'
 tags:
   [
     'Pemuda Bersenjata Pedesaan',
-    'Jiang Yuda',
-    'A Da',
-    'Balada',
+    'Jiang Yu-da',
+    'A-da',
+    'Folk',
     'Gerakan Sosial',
     'Isu Tanah',
-    'Sanatorium Le Sheng',
-    'Peristiwa Dapu',
+    'Panti Jompo Lesheng',
+    'Insiden Dapu',
     'Musik Independen',
-    'Penghargaan Golden Melody',
+    'Golden Melody Awards',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -25,10 +25,10 @@ readingTime: '8min'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/農村武裝青年.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:eb6f1df3d28721d6'
 sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-11-18T16:07:37.623369+00:00'
+translatedAt: '2026-12-16T06:09:28.627062+00:00'
 ---
 
 # Pemuda Bersenjata Pedesaan

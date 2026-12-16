@@ -1,14 +1,14 @@
 ---
-title: 'Tantangan Pengelolaan Pencemaran Laut dan Konservasi di Taiwan'
-description: 'Menghadapi sampah laut, penangkapan ikan berlebihan, dan perubahan iklim, membahas kondisi saat ini, tantangan, dan solusi inovatif untuk konservasi laut di Taiwan'
+title: 'Tantangan Tata Kelola Polusi Laut dan Konservasi Laut di Taiwan'
+description: 'Taiwan yang dikelilingi oleh laut menghadapi masalah limbah laut yang didominasi oleh plastik, ditambah dengan dampak saling terkait dari penangkapan ikan berlebih, kerusakan habitat, dan perubahan iklim terhadap ekosistem. Pada tahun 2018, Komisi Kelautan mengoordinasikan urusan kelautan; UU Konservasi Laut telah melewati pembacaan ketiga pada tahun 2024 dan akan diberlakukan pada tahun 2025. Volume tangkapan ikan tahunan menurun dari 1,4 juta ton pada era 1980-an menjadi 800 ribu ton pada era 2020-an, berkurang lebih dari 40% dalam 40 tahun. Xiaoliuqiu mendorong penyelamatan penyu, pengurangan plastik, dan ekowisata melalui partisipasi masyarakat, namun pemutihan karang skala besar pada tahun 2020 mengungkapkan bahwa seaktif apa pun aksi lokal, hal tersebut tidak dapat menahan pemanasan global sendirian.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
     'Konservasi Laut',
-    'Pencemaran Laut',
-    'Sampah Laut',
-    'Komisi Laut',
+    'Polusi Laut',
+    'Limbah Laut',
+    'Komisi Kelautan',
     'Perikanan Berkelanjutan',
   ]
 subcategory: '保育與環境'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T12:29:17.261115+00:00'
+translatedAt: '2026-12-16T05:47:42.547427+00:00'
 ---
 
 # Tantangan Pengelolaan Pencemaran Lautan dan Konservasi di Taiwan

@@ -1,6 +1,6 @@
 ---
-title: 'Universitas Komunitas Taiwan: Mengubah Kelas Menjadi Alun-alun Publik'
-description: 'Dari universitas komunitas pertama di Wenshan hingga institutionalisasi di seluruh Taiwan, memahami bagaimana Taiwan mengubah pembelajaran seumur hidup menjadi arena latihan tata kelola lokal dan aksi kewarganegaraan.'
+title: 'Universitas Komunitas Taiwan: Mengubah Ruang Kelas Menjadi Alun-Alun Publik'
+description: 'Ruang kelas warga di luar sistem formal, gagasan ini diajukan oleh Huang Wu-hsiung pada tahun 1994, dan universitas komunitas pertama, Wenshan, mulai beroperasi di SMP Muzha pada tahun 1998. Sejak Undang-Undang Pengembangan Universitas Komunitas diberlakukan pada tahun 2018, lembaga ini memiliki status hukum yang independen, dengan jumlah mencapai 87 institusi di seluruh negeri. Kurikulumnya melampaui ruang kelas, mengubah pedesaan, saluran irigasi, sungai, dan rumah tua menjadi pengetahuan lokal serta aksi publik. Lembaga ini harus mengandalkan sumber daya publik untuk mempertahankan biaya kuliah yang rendah, sekaligus menghindari hilangnya sifat akar rumput akibat proses akreditasi dan penugasan pemerintah; hal yang benar-benar harus dijaga bukanlah jumlah kursus, melainkan kemampuan penduduk untuk bertransformasi dari pembelajar menjadi penggerak lokal.'
 date: 2026-08-18
 category: 'Society'
 tags: ['Universitas Komunitas', 'Pembelajaran Seumur Hidup', 'Masyarakat Sipil']
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-12-16T05:51:56.840476+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 1994, Huang Wu-hsiung mengusulkan konsep universitas komunitas; pada 1998, Universitas Komunitas Wenshan dibuka di Sekolah Menengah Pertama Muzha; pada 2018, _Undang-Undang Pengembangan Universitas Komunitas_ memberikan posisi hukum pada eksperimen pendidikan masyarakat sipil ini. [^1] [^3]

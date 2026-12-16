@@ -1,16 +1,9 @@
 ---
-title: 'Gempa Bumi: Kenangan Pulau yang Menari Bersama Sapi Bumi'
-description: 'Mengapa orang asing ketakutan, sedangkan orang Taiwan justru khawatir mie instan mereka mengembang? Dari "rambut tumbuh di tanah" masa pemerintahan Qing hingga 102 detik gempa 921, lihat bagaimana pulau ini menginternalisasi bencana menjadi kehidupan sehari-hari.'
+title: 'Gempa Bumi: Memori Pulau yang Menari Bersama Naga Bumi'
+description: 'Sebagai pulau di perbatasan lempeng tektonik, Taiwan bertransformasi dari fenomena aneh "tanah tumbuh rambut" pada masa pemerintahan Qing menjadi legenda "Naga Bumi Berbalik Badan". Pada tahun 1897, seismograf pertama di Stasiun Meteorologi Taipei menandai dimulainya observasi ilmiah. Gempa bumi Hsinchu-Taichung tahun 1935 menyebabkan 3.276 kematian; gempa bumi Jiji (921) tahun 1999 mengguncang selama 102 detik dan merenggut 2.415 nyawa, yang kemudian mengubah regulasi pencegahan bencana dan standar bangunan pascabencana. Dari latihan mitigasi bencana sekolah dasar seperti "merunduk, berlindung, bertahan" hingga peringatan tingkat nasional melalui ponsel di seluruh Taiwan, ketenangan masyarakat Taiwan bukanlah karena tidak takut, melainkan bentuk kesiapan untuk hidup berdampingan dengan gempa.'
 date: 2026-04-17
 category: 'Society'
-tags:
-  [
-    'Budaya',
-    'Kehidupan Sehari-hari',
-    'Sejarah',
-    'Kenangan Bencana',
-    'Legenda Sapi Bumi',
-  ]
+tags: ['Budaya', 'Keseharian', 'Sejarah', 'Memori Bencana', 'Legenda Naga Bumi']
 subcategory: '社會韌性'
 author: 'Taiwan.md'
 featured: false
@@ -20,10 +13,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T17:23:41.921832+00:00'
+translatedAt: '2026-12-16T05:37:28.405460+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Taiwan berada di perbatasan lempeng tektonik, gempa bumi adalah takdir pulau ini. Artikel ini memulai dari legenda "sapi bumi menggeser badan" yang lahir dari budaya lokal, melintasi catatan anomali masa Qing hingga titik balik sistem gempa 921, mengkaji bagaimana orang Taiwan bergerak dari ketakutan menuju "tenang", dan membangun ketahanan mitigasi bencana kelas dunia di tengah guncangan.
