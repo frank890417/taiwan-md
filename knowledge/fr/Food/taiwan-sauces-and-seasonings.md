@@ -1,15 +1,15 @@
 ---
-title: 'Les sauces et assaisonnements taïwanais'
-description: "La pâte de soja, la sauce satay, la sauce sucrée-épicée, la sauce haricots de soja, etc. : ces condiments emblématiques constituent la base du goût unique de l'île, reflétant une philosophie de saveurs issue de la fusion culturelle."
+title: 'Sauces et assaisonnements taïwanais'
+description: "La cuisine taïwanaise, où la sauce est l'âme : le sirop de soja (jiangyougao) est une invention unique à Taïwan, sucré, salé et visqueux grâce à l'ajout de sucre et d'amidon ; le soja traditionnel est majoritairement fabriqué à partir de soja noir et fermenté pendant plus de six mois. La sauce satay, originaire d'Asie du Sud-Est, est plus douce et sucrée à Taïwan, avec des arômes prononcés de cacahuète et de sésame, la marque Bull Head faisant partie des souvenirs collectifs. La sauce aigre-douce Ai Zhi Wei est l'accompagnement standard des snacks locaux. Le Doubanjiang, introduit par les migrants du continent, est moins salé et plus sucré dans sa version taïwanaise que la version du Sichuan. Les sauces au piment Hakka et au Ma-gao reflètent le terroir local, tandis que le tofu fermenté et le radis blanc séché (caipo) témoignent d'un travail de fermentation patient. L'assaisonnement porte les rencontres et les fusions culturelles, reflétant le caractère inclusif de l'île."
 date: 2026-03-20
 category: 'Food'
 tags:
   [
-    'Sauces',
-    'Condiments',
-    'Culture alimentaire',
-    'Saveur taïwanaise',
-    'Aliments fermentés',
+    'sauces',
+    'assaisonnements',
+    'culture culinaire',
+    'saveurs taïwanaises',
+    'aliments fermentés',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 7
 curation: 'incubating'
 imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（圖片是美國麻州家庭自製深盤披薩（加番茄糊與少許醬油），非台灣醬料/調味場景，主體錯誤）'
 translatedFrom: 'Food/台灣醬料與調味.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:80c0f5a5b4a4fc5f'
 sourceBodyHash: 'sha256:165e3d5c431f4c83'
-translatedAt: '2026-09-09T21:26:51+08:00'
+translatedAt: '2026-12-16T21:37:56.155101+00:00'
 ---
 
 # Les sauces et assaisonnements taïwanais

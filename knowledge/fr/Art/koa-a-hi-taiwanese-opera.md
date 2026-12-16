@@ -1,15 +1,10 @@
 ---
-title: "L'opéra taïwanais (kē-á-hì) : des parvis de temples de Yilan à la télévision, puis de retour vers le public"
-description: "Comment les spectacles « balayage au sol » des parvis de temples de Yilan à la fin du XIXe siècle ont rejoint les théâtres commerciaux dans les années 1920, traversé la période de japonisation et l'âge d'or de la télévision, pour revenir aujourd'hui entre théâtres, préservation numérique et publics de la prochaine génération."
+title: "Gézaixi : des places de temples d'Yilan à la télévision, puis un retour vers le public"
+description: "Né sur les places des temples d'Yilan, cet art dramatique a commencé à la fin du XIXe siècle sous forme de troupes itinérantes sans scène ni maquillage élaboré. Il est entré dans les théâtres commerciaux dans les années 1920, a traversé la période de la politique de japonisation et l'âge d'or du théâtre taïwanais de l'après-guerre, avant d'être transformé successivement par la radio, le cinéma et la télévision. Entre 1966 et 1980, Yang Li-hua a joué dans plus de cent pièces de Gézaixi télévisées. Le Gézaixi local d'Yilan a été inscrit en 2012 comme art de la performance traditionnelle important, et la ville de Taipei a annoncé Yang Li-hua comme gardienne du patrimoine en 2024. Sa stratégie de survie la plus contre-intuitive réside dans sa capacité à se préserver en changeant : ce qui est préservé n'est pas seulement le répertoire, mais aussi le chant, l'énonciation, les mouvements de pieds et la capacité d'interaction vivante avec le public."
 date: 2026-08-20
 category: 'Art'
 tags:
-  [
-    'opéra taïwanais',
-    'kē-á-hì local',
-    'Yilan',
-    'arts du spectacle traditionnels',
-  ]
+  ['Gézaixi', 'Gézaixi local', 'Yilan', 'Arts de la performance traditionnelle']
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +14,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/歌仔戲.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:2040ccc7373956b8'
 sourceBodyHash: 'sha256:d6f56dc6ecb9a820'
-translatedAt: '2026-11-07T05:50:13+08:00'
+translatedAt: '2026-12-16T22:08:26.661235+00:00'
 ---
 
 > **Aperçu en 30 secondes :** L'opéra taïwanais ne commence pas dans un théâtre, mais dans les « balayages au sol » des parvis de temples de Yilan à la fin du XIXe siècle. Il entre dans les théâtres commerciaux dans les années 1920, puis traverse la radio, le cinéma et la télévision, survivant en changeant sans cesse de scène. Aujourd'hui, le préserver ne signifie pas seulement sauvegarder les titres des pièces, mais aussi le chant, la diction, les pas et gestes des acteurs, ainsi que leur capacité de réponse immédiate au public.

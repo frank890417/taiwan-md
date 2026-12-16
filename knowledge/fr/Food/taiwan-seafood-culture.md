@@ -1,6 +1,6 @@
 ---
-title: 'La culture des fruits de mer à Taïwan'
-description: 'Des ports de pêche aux spécialités de rue, découvrez la riche tradition culinaire insulaire de Taïwan.'
+title: 'Culture des fruits de mer à Taïwan'
+description: "Sur la table de cette île entourée de mers, des enchères gestuelles dans les marchés aux poissons à l'aube jusqu'aux omelettes aux huîtres sur les plaques chauffantes des marchés de nuit, les saveurs marines arrivent directement du « port à l'assiette » grâce à une chaîne courte. L'ouest de Taïwan pratique l'ostréiculture depuis des siècles, avec Budai, Anping et Taixi comme zones de production principales ; la saison du thon rouge à Donggang s'étend chaque année de mai à juillet, où un spécimen de plusieurs centaines de kilos peut atteindre NT$ plusieurs centaines de milliers. Dans les restaurants de fruits de mer, les produits vivants sont préparés à la commande dans des aquariums ; les calmars et les encornets sont des délices populaires et abordables, tandis que l'élevage du mérou est destiné à l'exportation vers Hong Kong et la Chine continentale. Cette philosophie culinaire axée sur la « fraîcheur » doit désormais faire face au défi de la durabilité des ressources marines."
 date: 2026-03-20
 category: 'Food'
 tags:
@@ -8,8 +8,8 @@ tags:
     'fruits de mer',
     'port de pêche',
     'culture insulaire',
-    'oyster omelette',
-    'cuisine de la mer',
+    'omelette aux huîtres',
+    'cuisine de fruits de mer',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:41+08:00'
+translatedAt: '2026-12-16T21:31:03.254228+00:00'
 ---
 
 # La culture des fruits de mer à Taïwan

@@ -1,9 +1,9 @@
 ---
-title: "Thé d'herbes sauvages : Une pharmacie populaire taïwanaise sans enseigne"
-description: "Le thé d'herbes sauvages n'est pas une recette fixe, mais un savoir pratique taïwanais qui fait bouillir herbes sauvages, marchés locaux, liens sociaux et croyances en santé au quotidien."
+title: 'Thé aux herbes (Qingcao Cha) : une pharmacie populaire taïwanaise sans enseigne'
+description: "Une pharmacie populaire taïwanaise sans enseigne, le thé aux herbes n'a pas de recette fixe, pourtant plusieurs générations en ont conservé la même saveur. Plus de 200 types de plantes médicinales peuvent y être infusés, dont près d'une centaine sont couramment utilisées. L'allée des herbes de la rue Xichang à Wanhua rassemble ingrédients, savoirs et confiance au sein d'un même quartier, tandis que l'ancienne boutique de herbes Ji'an s'est transformée en un bar à thé aux herbes au style thérapeutique. « Réduire la chaleur corporelle et rafraîchir » est un langage de vie plutôt qu'une garantie médicale ; en 2023, la FDA a inspecté 371 établissements préparant des boissons sur place. Le véritable ingrédient de ce thé n'est pas l'herbe, mais la mémoire d'un lieu où « quelqu'un sait comment les assembler »."
 date: 2026-08-25
 category: 'Food'
-tags: ["thé d'herbes sauvages", 'savoirs populaires', 'Wanhua']
+tags: ['thé aux herbes', 'savoir populaire', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-11T03:20:23+08:00'
+translatedAt: '2026-12-16T21:52:37.277706+00:00'
 ---
 
 L'été à Wanhua, à Taïpei, on peut encore voir des bottes de feuilles suspendues devant les portes des magasins. Ces feuilles ne sont pas des décorations pour un marché de fleurs, mais le rayon d'un magasin d'herbes sauvages. Dans la boutique, les bocaux, les ciseaux, la balance et les grandes marmites transforment le fait de « boire du thé » en une sorte de consultation médicale. La particularité la plus étrange du thé d'herbes sauvages à Taïwan est qu'il n'a pas de recette fixe, tout en étant reconnu par plusieurs générations comme ayant un goût identique. [^1] [^2]

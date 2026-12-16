@@ -1,16 +1,16 @@
 ---
-title: "Système fluvial et caractéristiques hydrologiques de Taïwan : géographie hydrique des cours d'eau rapides et du changement saisonnier"
-description: 'Exploration du système fluvial unique de Taïwan, de la rivière Tsuchi à la rivière Gao Píng, pour comprendre comment le relief insulaire façonne ses particularités hydriques.'
+title: "Systèmes fluviaux et caractéristiques hydrologiques de Taïwan : hydrogéographie des cours d'eau courts, rapides et saisonniers"
+description: "Les rivières de Taïwan sont courtes et au débit rapide, avec la chaîne centrale des montagnes servant de ligne de partage des eaux entre l'est et l'ouest. La rivière Zhuoshui est la plus longue de l'île avec 186,6 km, le bassin de la rivière Gaoping possède la plus grande superficie, et la rivière Tamsui a accompagné le développement du bassin de Taipei pendant près de 400 ans. La plupart des rivières mesurent moins de 50 km mais présentent une pente supérieure à 1/100 ; les précipitations de mai à octobre représentent 78 % du total annuel, et le débit peut être multiplié par des centaines lors des typhons. En hiver, les rivières du centre et du sud s'assèchent souvent, sollicitant les systèmes de régulation des réservoirs tels que Zengwen, Feitsui et Shimen ; la rivière Tamsui est passée de sa réputation de « fleuve noir » à une phase de restauration écologique. Comprendre ces cours d'eau courts et rapides, c'est comprendre la double pression de l'abondance et de la pénurie d'eau à laquelle cette île est confrontée."
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'géographie',
-    'fleuve',
+    'rivière',
     'hydrologie',
-    'rivière Tsuchi',
-    'rivière Gao Píng',
-    'rivière Tamise',
+    'rivière Zhuoshui',
+    'rivière Gaoping',
+    'rivière Tamsui',
     'ressources en eau',
   ]
 subcategory: '水文與水資源'
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-09-23T22:11:52+08:00'
+translatedAt: '2026-12-16T21:47:56.834509+00:00'
 ---
 
 # Système fluvial et caractéristiques hydrologiques de Taïwan : géographie hydrique des cours d'eau rapides et du changement saisonnier

@@ -1,18 +1,18 @@
 ---
-title: "Lin Shuang-wen : l'empereur des *luohanjiao*, incapable d'être le roi de Taïwan"
-description: "Après Zhu Yi-gui, ce chef de la société Tiandi hui est parti de Dali pour mener une insurrection en 1787 qui a déferlé sur Taïwan, avant d'être vaincu par les divisions ethniques et exécuté par le supplice du lévant."
+title: "Lin Shuangwen : l'empereur de Luohan Jiao, mais qui ne put devenir roi de Taïwan"
+description: "Chef de la Société du Ciel et de la Terre (Tiandihui) d'origine constable, il traversa clandestinement depuis Zhangzhou vers Taïwan en 1773 et s'installa à Daliyi. En 1787, sous la pression de la répression officielle, il se souleva ; après avoir pris Changhua, il s'autoproclama grand maréchal et adopta l'ère « Shuntian », ses troupes avançant de Zhujian (aujourd'hui Hsinchu) jusqu'à Zhuluo (aujourd'hui Chiayi), ce qui en fit l'une des plus grandes révoltes populaires de l'ère Qing. Hélas, ses origines de Zhangzhou attirèrent une attaque conjointe des milices de Quanzhou, des Hakka « yimin » et de la cour Qing. Après l'arrivée de Fuk'anggan à Taïwan, les milices s'effondrèrent ; il fut capturé à Laoquqi (Miaoli), conduit à Pékin pour y subir le supplice du lingchi, et sa famille fut punie par association. La cour Qing goûta aux avantages de la division ethnique et appliqua dès lors la politique du « diviser pour régner » ; aujourd'hui encore, la route Shuangwen à Dali porte son nom."
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lin Shuang-wen',
-    'histoire de Taïwan',
-    'période Qing',
-    'insurrection populaire',
+    'Lin Shuangwen',
+    'Histoire de Taïwan',
+    'Période de domination Qing',
+    'Révolte populaire',
     'Dali',
-    'événement Lin Shuang-wen',
-    'gouvernance de Taïwan',
+    'Incident de Lin Shuangwen',
+    'Gouvernance de Taïwan',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:d5944d4b7a8d5162'
 sourceBodyHash: 'sha256:ec0089e022e1cf75'
-translatedAt: '2026-12-13T09:10:10+08:00'
+translatedAt: '2026-12-16T21:59:16.589745+00:00'
 ---
 
 # Lin Shuang-wen : l'empereur des _luohanjiao_, incapable d'être le roi de Taïwan

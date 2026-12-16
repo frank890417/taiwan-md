@@ -1,9 +1,9 @@
 ---
-title: "Sources froides de Su'ao"
-description: "Une eau à environ 22 °C toute l'année qui ne triomphe pas par sa basse température, mais par ses bulles de dioxyde de carbone, son bain centenaire et son soda au bouchon de billes, transformant la mémoire quotidienne d'un port."
+title: "Source froide de Su'ao"
+description: "La source froide située près de la gare de Su'ao à Yilan, dont la température de l'eau reste d'environ 22 °C toute l'année. Ce qui la rend irremplaçable n'est pas sa basse température, mais la grande quantité de dioxyde de carbone dans l'eau qui fait bouillonner continuellement le fond du bassin, offrant une expérience de baignade semblable à un bain de soda sans sucre. À l'époque japonaise, elle faisait déjà partie du quotidien des habitants pour la lessive et la baignade ; on y a même vu apparaître le « Namune soda » scellé par une bille de verre, et le yokan de Su'ao était également préparé avec cette eau de source froide. Dans les années 1980-1990, elle a été réaménagée en parc de la source froide pour se tourner vers le tourisme. On trouve deux versions concernant l'année de sa découverte : une mention officielle de 1928 et un souvenir local de 1895 attribué à Takenaka Nobukage — l'eau de cette ville portuaire a d'abord été un quotidien avant de devenir une attraction touristique."
 date: 2026-08-25
 category: 'Geography'
-tags: ["Su'ao", 'sources froides', 'géologie', 'Yilan', 'mémoire locale']
+tags: ["Su'ao", 'Source froide', 'Géologie', 'Yilan', 'Mémoire locale']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-11T03:41:03+08:00'
+translatedAt: '2026-12-16T22:12:50.821633+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les sources froides de Su'ao sont situées dans le canton de Su'ao, comté de Yilan. La température de l'eau se maintient autour de 22 °C toute l'année. L'eau contient une grande quantité de dioxyde de carbone, formant des bulles fines au fond du bassin. Il s'agit à la fois d'un phénomène géologique et d'une infrastructure de vie pour le village portuaire : autrefois, des gens lavaient du linge, se baignaient et préparaient des sodas au bord des sources ; aujourd'hui, le Parc des Sources Froides et les Sources Froides d'Alishi perpétuent cette mémoire locale. [↩︎](#références)

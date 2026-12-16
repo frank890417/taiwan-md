@@ -1,29 +1,30 @@
 ---
-title: 'Jin-enoki'
-description: "En accumulant une influence à travers des récits de vie à Taïwan, elle a transformé « les Coréens à Taïwan » d'un titre de journal en un type de contenu regardable au quotidien."
+title: 'Jin Zhen Gu'
+description: "YouTuber de nationalité sud-coréenne résidant à Taïwan, elle gère la chaîne « Han Gou Ei Jin Zhen Gu ». Sans dépendre de fan clubs ou d'agences, elle utilise le chinois pour transformer la langue, l'alimentation et les interactions sociales en récits de vie, faisant passer le concept de « Coréens à Taïwan » d'un simple sujet d'actualité à un genre de contenu en constante évolution. En avril 2026, elle a sorti son single « Ah Jin Jia », intégrant dans une piste de danse des moments de « micro-crise » vécus à Taïwan, comme les feux rouges trop longs ou la malchance avec les factures. Le Liberty Times a consacré un article intitulé « Guide de survie à Taïwan » pour souligner sa manière de comprendre Taïwan à travers l'expérience quotidienne."
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
-    'Jin-enoki',
-    'Corée',
+    'Personnalités populaires',
+    'Jin Zhen Gu',
+    'Corée du Sud',
     'YouTuber',
     'Coréens à Taïwan',
     'Nouveaux médias',
     'Taïwan',
   ]
-readingTime: 9
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/金針菇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-05-17T05:33:00Z'
-featured: false
+translatedAt: '2026-12-16T21:43:15.303652+00:00'
 ---
 
 > **En 30 secondes :** Jin (金針菇) n'est pas une pom-pom girl coréenne sur un terrain de baseball, mais une créatrice de longue distance sur les plateformes numériques. Elle documente sa vie à Taïwan en mandarin, faisant de « les Coréens à Taïwan » un type de contenu pouvant être suivi sur la durée, dont l'influence dépasse le cadre d'une vidéo ou d'un événement unique.
