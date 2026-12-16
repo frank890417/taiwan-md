@@ -1,6 +1,6 @@
 ---
 title: 'Proses Pemilu: Dari Kotak Suara Kosong hingga Penghitungan Suara Malam Hari, Sebuah Ritual Demokrasi yang Melibatkan Seluruh Rakyat'
-description: 'Pemilu Taiwan dikenal internasional karena transparansi tingginya dalam "penghitungan suara manual". Mulai dari ritual menampilkan kotak suara kosong sebelum pemungutan suara, hingga proses di mana setiap lembar suara diangkat tinggi dan dibacakan namanya saat penghitungan, ini tidak hanya tentang memilih pemimpin, melainkan fondasi membangun kepercayaan sosial.'
+description: 'Ritual demokrasi yang terlihat oleh seluruh rakyat, mulai dari penampakan kotak suara kosong pada pukul 08.00 pagi hari pemungutan suara, hingga setelah pukul 16.00 sore di mana setiap lembar suara diangkat tinggi, nama dibacakan, dan dicatat, setelah selesai kotak kosong ditampilkan kembali. Pada tahun 1996, partisipasi pemilu presiden langsung pertama mencapai 76,04%, pada 2024 tetap 71,86%; 10 hari sebelum pemilu dilarang mempublikasikan atau mengutip survei, kantor administrasi kependudukan secara otomatis menyusun daftar pemilih 20 hari sebelum hari pemungutan suara. Laporan pasca pemilu ditandatangani oleh petugas pengelola utama dan pengawas, dipasang untuk dilihat publik, suara disimpan dan diantar dengan aman. Prosedur manual berteknologi rendah namun transparansi tinggi ini membuat setiap suara menjadi bukti fisik yang dapat diverifikasi secara publik.'
 date: 2026-06-11
 category: 'Politics'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Penghitungan Suara',
     'Partisipasi Warga Negara',
     'Larangan Sebelum Pemilu',
-    'Pemungutan Suara Pulang ke Kampung Halaman',
+    'Pemungutan Suara Pulang Kampung',
     'Hari Libur Demokrasi',
   ]
 subcategory: '選舉制度'
@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Politics/選舉過程.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7a3a1a81bca2c17b'
 sourceBodyHash: 'sha256:c5c5b02c082e8e95'
-translatedAt: '2026-11-04T18:54:26.473812+00:00'
+translatedAt: '2026-12-16T04:44:55.523100+00:00'
 ---
 
 **Ringkasan 30 Detik:**

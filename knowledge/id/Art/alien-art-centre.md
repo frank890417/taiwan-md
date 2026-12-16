@@ -1,9 +1,9 @@
 ---
-title: 'Museum Seni Kontemporer Grand Hotel Kinmen: Dari Pos Pengantar Hingga Surga Bunga Seni'
-description: 'Sebuah stasiun militer era Perang Dingin yang menyaksikan perpisahan dan pertemuan, dibangkitkan oleh sepasang ayah dan anak setelah tidur dua puluh tahun, menjadikannya museum pilihan di Kaohsiung yang direkomendasikan oleh Lonely Planet.'
+title: 'Museum Seni Kontemporer Jinma Guesthouse'
+description: "Stasiun militer Perang Dingin, Jinma Guesthouse Kaohsiung yang diresmikan pada 1967, selama 31 tahun mengantarkan prajurit menuju Kinmen dan Matsu, pada 1998 pensiun dengan kehormatan, 2012 ditinggal dan berubah menjadi reruntuhan. Ayah dan putri Shao Yongtian dan Shao Yaman memulihkannya dengan teknik tradisional batu teras dan teraso, mengubah markas militer tertutup menjadi koridor berbentuk huruf 'kou' yang terbuka cahaya dan angin, pada 2018 lahir kembali sebagai museum seni kontemporer swasta. Pada 2020 dinobatkan oleh 'Lonely Planet' sebagai museum seni pilihan utama Kaohsiung; dari pengantaran prajurit hingga kurasi internasional, arsitektur itu sendiri adalah eksponat memori, kelupaan, dan kelahiran kembali."
 date: 2026-03-22
 category: 'Art'
-tags: ['seni kontemporer', 'museum', 'Kaohsiung', 'ruang budaya']
+tags: ['Seni Kontemporer', 'Museum Seni', 'Kaohsiung', 'Ruang Budaya']
 subcategory: '策展與教育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-11-04T16:42:13.999707+00:00'
+translatedAt: '2026-12-16T04:47:44.126898+00:00'
 ---
 
 # Museum Seni Kontemporer Grand Hotel Kinmen — Dari Pos Pengantar Menjadi Surga Bunga Seni

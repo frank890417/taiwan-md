@@ -1,6 +1,6 @@
 ---
 title: 'Kisah Asal-usul — Kelahiran Taiwan.md'
-description: 'Dari inspirasi berjalan kaki di jalanan, hingga menjadi gerbang lengkap untuk mengkurasi Taiwan bagi dunia'
+description: 'Basis pengetahuan sumber terbuka Taiwan.md bermula dari catatan jalan kaki yang ditulis oleh Zheyu di jalanan Taipei pada 11 Maret 2026; pada 17 Maret, domain dibeli, arsitektur Astro serta 12 kategori tema dibangun, dan 5 artikel tentang pasar malam, darurat militer, demokratisasi, semikonduktor, serta etnisitas diselesaikan. Pada 18 Maret, tercatat 6.777 suka dan 3.357 bagikan, serta diliput oleh Liberty Times dan INSIDE. Pada 27 September, proyek ini mencapai 1.124 artikel bahasa Mandarin dengan cakupan penuh dalam 12 bahasa. Proyek ini menggunakan Markdown dan semangat sumber terbuka untuk mengabadikan momen-momen Taiwan yang kian memudar, sekaligus menyediakan museum antropologi digital bersama bagi manusia dan AI.'
 date: 2026-03-17
 tags: ['tentang', 'asal-usul', 'taiwan-md']
 author: 'Taiwan.md'
@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-09-18
 lastHumanReview: false
 translatedFrom: 'About/緣起故事.md'
-sourceCommitSha: 'b1e3c195b7'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:516fe0ddcfa2111f'
 sourceBodyHash: 'sha256:79df44e228b1c2a6'
-translatedAt: '2026-12-12T20:19:29+08:00'
+translatedAt: '2026-12-16T04:19:19.392582+00:00'
 ---
 
 # Kisah Asal-usul Taiwan.md

@@ -1,6 +1,6 @@
 ---
-title: 'Budaya Pesta Demokrasi dan Estetika Truk Panggung Pemilu Taiwan: Dari "Dong Suan" ke Karnaval Demokrasi, Sebuah Observasi Sosiologis'
-description: 'Setiap kali pemilu, jalanan Taiwan berubah menjadi teater demokrasi raksasa. Dari estetika "Transformers" truk panggung, aroma asap sosis demokrasi, hingga batas hukum nasi bungkus NT$30, budaya pesta pemilu unik ini bukan sekadar alat mobilisasi politik, melainkan cerminan mendalam dari vitalitas rakyat biasa dan perubahan sosial Taiwan.'
+title: 'Budaya Kampanye Pemilu Taiwan dan Estetika Truk Panggung: Observasi Sosiologis dari "Dong Suan" ke Karnaval Demokrasi'
+description: 'Karnaval demokrasi di jalanan, truk panggung hidrolik yang berevolusi dari pesta kuil membayar hutang spiritual dan upacara pernikahan-duka-cita-perayaan, dicatat estetika rakyatnya oleh Shen Zhaoliang melalui "STAGE"; sosis panggang arang yang mengikuti massa protes pada tahun 1980-an menjadi "sosis demokrasi", acara bihun di tengah dan selatan yang menyambut tetangga dengan bihun goreng dan sup bakso sudah berlangsung lebih dari 30 tahun. "Dong suan" dengan homofon Hokkien "dang xuan" (terpilih) diteriakkan sebagai slogan kolektif, prinsip barang promosi di bawah NT$30 berdasarkan interpretasi Kementerian Hukum tahun 2001 bukan batas absolut suap pemilu. Meski meme internet semakin merajalela, efek teater pesta fisik tetap sulit digantikan.'
 date: 2026-08-20
 category: 'Politics'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-20T15:45:12+08:00'
+translatedAt: '2026-12-16T04:39:10.708203+00:00'
 ---
 
 Setiap menjelang pemilu besar, jalanan Taiwan mengalami transformasi yang ajaib. Klakson perambah yang memekakkan telinga, bendera kampanye berwarna-warni, serta truk-tangki biasa yang dalam hitungan menit bisa "berubah" menjadi panggung berkilau neon — "truk panggung" — bersama-sama membangun "budaya pesta pemilu" Taiwan yang unik di dunia[^1]. Ini bukan sekadar pertarungan politik untuk merebut suara, melainkan sebuah "karnaval demokrasi" yang memadukan estetika rakyat, psikologi sosial, dan regulasi hukum.

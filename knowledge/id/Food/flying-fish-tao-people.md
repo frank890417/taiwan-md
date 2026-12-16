@@ -1,9 +1,9 @@
 ---
-title: 'Ikan Terbang: Seekor Ikan yang Menentukan Kalender, Meja Makan, dan Tabu Orang Lanyu'
-description: 'Upacara Ikan Terbang suku Tao mencakup sekitar sebelas upacara dan tiga sistem tabu: kapan boleh menangkap, siapa yang boleh makan, cara memasak, dan kapan harus berhenti, semuanya ditentukan oleh seekor ikan.'
+title: 'Ikan Terbang: Seekor Ikan yang Menentukan Kalender, Meja Makan, dan Tabu Masyarakat Lanyu'
+description: 'Budaya ikan terbang di Lanyu menggunakan pola migrasi ikan mengikuti arus Kuroshio oleh suku Tao sebagai inti kalender mereka. Setiap tahun dari bulan Maret hingga Juni, ikan terbang melintasi pantai timur, dengan sekitar 11 ritual yang berlangsung mulai dari Festival Memanggil Ikan pada bulan Februari hingga Festival Berhenti Makan setelah Festival Pertengahan Musim Gugur. Terdapat hierarki yang jelas untuk tiga jenis ikan terbang; misalnya, ikan terbang sirip hitam kering tidak boleh dipanggang di atas api. Terdapat berbagai tabu dalam penangkapan, merebus dengan panci khusus, pengeringan, hingga pembagian makanan dan masa berhenti makan. Setelah Festival Berhenti Makan, konsumsi ikan ini dilarang hingga Festival Memanggil Ikan pada musim semi berikutnya. Rangkaian ritual ikan terbang ini telah terdaftar sebagai Warisan Budaya Takbenda oleh Kementerian Dalam Negeri. Seekor ikan tidak hanya memberi makan pulau tersebut, tetapi juga menetapkan kontrak koeksistensi antara manusia dan laut.'
 date: 2026-08-16
 category: 'Food'
-tags: ['Suku Tao', 'Upacara Ikan Terbang', 'Lanyu']
+tags: ['Suku Tao', 'Festival Ikan Terbang', 'Lanyu']
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Food/飛魚.md'
-sourceCommitSha: '05e6a5853'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:57f52a38fd360a40'
 sourceBodyHash: 'sha256:4f0ef8c28469111c'
-translatedAt: '2026-09-12T11:18:05+08:00'
+translatedAt: '2026-12-16T04:35:24.201889+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Setiap tahun bulan Februari dan Maret, pria suku Tao di Lanyu memakai helm perak, memegang obor, dan berlayar ke laut, memanggil ikan terbang yang berangsur mengikuti Arus Kuroshio melalui upacara; Upacara Ikan Terbang mencakup sekitar sebelas upacara, dari upacara memanggil ikan hingga upacara berhenti makan setelah Festival Tengah Bulan, selama itu penangkapan, pengolahan, pembagian, dan penyimpanan ikan terbang masing-masing memiliki tabu ketat — sistem aturan berpusat pada ikan ini telah dicatatkan sebagai Warisan Budaya Tak Benda oleh Kementerian Dalam Negeri.

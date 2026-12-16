@@ -1,15 +1,15 @@
 ---
-title: 'Sistem KPU: Desain Kontrintuitif Pengendalian Ganda Eksekutif-Legislatif'
-description: 'Komisi Pemilihan Pusat (KPU) dinominasikan oleh Perdana Menteri dan disetujui oleh Lembaga Legislatif; saat pemerintah minoritas dan oposisi mayoritas, nominasi mungkin sulit disetujui. Desain yang membuat dua badan politik saling mengontrol ini merupakan asuransi struktural terakhir bagi keadilan pemilu Taiwan, bukan sebuah bug.'
+title: 'Sistem CEC: Desain Kontra-intuitif dengan Check and Balances Eksekutif dan Legislatif'
+description: 'Lembaga independen penyelenggara pemilu di Taiwan, didirikan pada tahun 1980, dengan struktur saat ini ditetapkan melalui Undang-Undang Organisasi Komisi Pemilihan Umum Pusat pada tahun 2009. Sebanyak 9 hingga 11 komisioner dicalonkan oleh Perdana Menteri, disetujui oleh Legislatif, dan diangkat oleh Presiden, dengan masa jabatan 4 tahun tanpa hak untuk menjabat kembali, serta tidak boleh ada satu partai yang memegang lebih dari sepertiga kursi. Mulai dari verifikasi kualifikasi kandidat hingga pengumuman daftar pemenang, serta mengoordinasikan lebih dari 17.000 tempat pemungutan suara, pelaksanaan teknis pemilu dilakukan oleh pegawai negeri sipil yang ditugaskan oleh Biro Urusan Sipil tingkat kota dan kabupaten. Lembaga ini lebih memilih menanggung kebuntuan nominasi akibat dominasi oposisi di legislatif daripada membiarkan satu partai pun mendominasi otoritas penyelenggara pemilu.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'KPU',
-    'Komisi Pemilihan Pusat',
-    'sistem pemilu',
-    'lembaga independen',
-    'pemilu 2026',
+    'CEC',
+    'Komisi Pemilihan Umum Pusat',
+    'Sistem Pemilihan',
+    'Lembaga Independen',
+    'Pemilu 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/中選會制度.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: '2026-07-30T21:55:48.043043+00:00'
+translatedAt: '2026-12-16T04:26:12.108891+00:00'
 ---
 
 Posisi komisaris KPU kosong selama tiga bulan, pemilu Taiwan hampir tidak bisa diselenggarakan.

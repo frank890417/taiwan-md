@@ -1,15 +1,15 @@
 ---
-title: 'Sastra Taiwan Pasca-Pembebasan Hukum Darurat'
-description: 'Tiga puluh delapan tahun penjara dibebaskan dalam semalam, penciptaan sastra mengalami ledakan besar——namun kebebasan tidak berarti tanpa batasan, tantangan baru diam-diam hadir'
+title: 'Sastra Taiwan Pasca-Pencabutan Darurat Militer'
+description: 'Transformasi sastra setelah pencabutan darurat militer; dengan berakhirnya masa darurat selama 38 tahun pada 15 Juli 1987, larangan terkait politik, gender, dan bahasa ibu pun mulai dilonggarkan. Lan Po-jou dalam "Lagu Kereta Kuda" menelusuri jejak Teror Putih, Chu Tien-wen melalui "Catatan Orang Asing" memenangkan penghargaan novel jutaan dolar pertama dari Penghargaan Sastra Taipei Times dengan narasi LGBTQ+, sementara penulis pribumi menafsirkan kembali budaya mereka sendiri menggunakan bahasa Mandarin. Pembukaan sensor media pada tahun 1988 memperluas ruang publikasi, namun pasar dan penghargaan sastra juga membawa tekanan komodifikasi serta standarisasi; kebebasan yang terbuka bukanlah sebuah jawaban akhir, melainkan tarik-ulur jangka panjang antara identitas dan nilai artistik.'
 date: 2026-03-18
 category: 'Art'
 tags:
   [
-    'Sastra',
-    'Pembebasan Hukum Darurat',
-    'Lokalisasi',
-    'Sastra Politik',
-    'Sastra Majemuk',
+    'sastra',
+    'pencabutan darurat militer',
+    'lokalisasi',
+    'sastra politik',
+    'sastra multikultural',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-05-16
 lastHumanReview: true
 readingTime: 8
 translatedFrom: 'Art/解嚴後台灣文學.md'
-sourceCommitSha: '4d7fab8ee'
-sourceContentHash: 'sha256:dbd30052b54262c8'
+sourceCommitSha: 'e70aa70f00'
+sourceContentHash: 'sha256:b88e9dbdbb8fa20c'
 sourceBodyHash: 'sha256:c355aaf2378be217'
-translatedAt: '2026-07-30T23:50:20.340634+00:00'
+translatedAt: '2026-12-16T04:40:44.509445+00:00'
 ---
 
 # Sastra Taiwan Pascahukum Darurat
