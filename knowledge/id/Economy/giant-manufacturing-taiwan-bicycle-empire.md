@@ -1,6 +1,6 @@
 ---
 title: 'Perusahaan Taiwan: Giant Manufacturing'
-description: 'Dari budak pengrajin yang dibuang pabrik besar AS, menjadi kekaisaran tersembunyi yang menetapkan standar teknis sepeda global'
+description: 'Salah satu dari dua raksasa sepeda Taiwan, Giant Manufacturing didirikan pada 1972 oleh Liu Chin-teh di Dajia, Taichung. Pada 1981, diam-diam menciptakan merek Giant di balik pelanggan Schwinn. Pada 1987, Schwinn memutus kontrak dan beralih bermitra dengan pabrikan China; tahun yang sama pendapatan Giant pertama kali melebihi bisnis OEM, pengkhianatan itu menjadi titik awal transformasi dari budak OEM menjadi penentu standar. Pada 2003, bergabung dengan pesaing Merida membentuk A-Team, mendorong harga rata-rata ekspor sepeda Taiwan dari 200 dolar AS ke 400 dolar AS. Pada 2024, Giant memproduksi 6 juta unit per tahun, kini pendapatan merek sendiri mencapai lebih dari 80%, dan saat seluruh dunia bersepeda Giant, mereka menggunakan standar yang ditetapkan Taiwan.'
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:37:51+08:00'
+translatedAt: '2026-12-16T07:41:33.752034+00:00'
 ---
 
 # Perusahaan Taiwan: Giant Manufacturing

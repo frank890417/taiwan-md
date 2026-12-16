@@ -1,6 +1,6 @@
 ---
-title: 'CSC: Sang Menteri "Kepala Besi" dan Tulang Punggung Baja bagi Sepuluh Proyek Pembangunan Besar'
-description: 'Dari negosiasi teknologi dengan AS hingga asap pertama di Xiaogang, Kaohsiung, CSC telah membangun tulang punggung industri berat Taiwan selama 50 tahun.'
+title: 'China Steel: Pemimpin Baja dan Tulang Punggung Industri Baja dari Sepuluh Proyek Konstruksi Besar'
+description: 'Kapal bendera industri baja yang lahir dari Sepuluh Proyek Konstruksi Besar, didirikan pada tahun 1971. Karena merasa penawaran harga dari Eropa terlalu membatasi dalam proses tender, Manajer Umum pertama Zhao Yao-dong beralih ke Amerika Serikat dan menandatangani kerja sama teknis dengan McLouth Steel pada tahun 1972, sehingga berhasil memperoleh kemandirian teknologi; pada tahun 1977, tungku tinggi pertama di Xiaogang, Kaohsiung dinyalakan, menandai beroperasinya pabrik baja terintegrasi pertama di Taiwan, dan pada tahun 1983, produk baja mulai diekspor secara besar-besaran ke Jepang. Saat ini merupakan produsen baja terbesar ke-22 di dunia, dengan pendapatan NT$360,5 miliar pada tahun 2024. Setelah privatisasi pada tahun 1995, perusahaan ini menjadi salah satu contoh transformasi badan usaha milik negara yang paling sukses di Taiwan. Dari alat substitusi impor menjadi mesin penghasil devisa ekspor, China Steel membuktikan bahwa Taiwan mampu bersaing dalam industri berat dengan negara-negara maju.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Ekonomi',
     'Perusahaan',
     'Industri Baja',
-    'Sepuluh Proyek Pembangunan Besar',
+    'Sepuluh Proyek Konstruksi Besar',
     'Industri Berat',
   ]
 subcategory: '企業列傳'
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-04T15:30:52.239548+00:00'
+translatedAt: '2026-12-16T07:06:10.486871+00:00'
 ---
 
 > **Ringkasan 30 Detik**

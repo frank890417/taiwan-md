@@ -1,6 +1,6 @@
 ---
-title: 'Sistem Sungai dan Karakteristik Hidrologi Taiwan: Geografi Hidrologi Aliran Cepat dan Perubahan Musiman'
-description: 'Menjelajahi sistem sungai unik di Taiwan, dari Sungai Zhuoshui hingga Sungai Gao Pingtang, untuk memahami bagaimana topografi pulau membentuk karakteristik hidrologis Taiwan.'
+title: 'Sistem Sungai dan Karakteristik Hidrologi Taiwan: Aliran Pendek Deras dan Perubahan Musiman dalam Geografi Hidrologi'
+description: "Sungai-sungai di Taiwan pendek dan deras, dengan Pegunungan Tengah sebagai pembagi aliran yang memisahkan aliran ke timur dan barat. Sungai Zhuoshui sepanjang 186,6 km menjadi sungai terpanjang di Taiwan, Sungai Gaoping memiliki luas daerah aliran terluas, dan Sungai Tamsui menghubungkan perkembangan Lembah Taipei selama hampir 400 tahun. Sebagian besar sungai berpanjang kurang dari 50 km, namun kemiringannya melebihi 1/100. Curah hujan bulan Mei hingga Oktober menyumbang 78% dari total tahunan, dan saat tifon debit aliran bisa melonjak ratusan kali lipat. Sungai-sungai di tengah dan selatan Taiwan sering kering pada musim dingin, memaklukan sistem pengaturan waduk seperti Waduk Zengwen, Waduk Feicui, dan Waduk Shimen. Sungai Tamsui berubah dari julukan 'Sungai Hitam Naga' (Heilongjiang) yang bermakna buruk menuju pemulihan ekologi. Memahami sungai-sungai pendek dan deras ini berarti memahami tekanan ganda yang dihadapi pulau ini: kelimpahan air dan kekurangan air sekaligus."
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Sungai',
     'Hidrologi',
     'Sungai Zhuoshui',
-    'Sungai Gao Pingtang',
+    'Sungai Gaoping',
     'Sungai Tamsui',
     'Sumber Daya Air',
   ]
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-11-18T15:30:59.460109+00:00'
+translatedAt: '2026-12-16T07:27:34.007053+00:00'
 ---
 
 # Sistem Sungai dan Karakteristik Hidrologi Taiwan: Geografi Hidrologi Aliran Cepat dan Perubahan Musiman

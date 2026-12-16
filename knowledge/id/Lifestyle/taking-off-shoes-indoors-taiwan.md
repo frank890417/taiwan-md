@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan Masuk Rumah Lepas Sepatu: Tanpa Genkan, Masih Ada Garis Batas Rumah'
-description: 'Dari rumah tinggal masa pendudukan Jepang, selop dalam hingga sekolah dan tempat budaya, bagaimana orang Taiwan mengubah pintu masuk tanpa bentuk tetap menjadi batas ruang dalam-luar yang dapatdinegosiasikan.'
+title: 'Melepas Sepatu Saat Masuk Rumah di Taiwan: Tanpa Genkan, Tetap Ada Batas Antara Rumah dan Luar'
+description: 'Kebiasaan orang Taiwan melepas sepatu sebelum masuk rumah tidaklah selalu seperti ini: Penelitian hunian yang membandingkan 29 kasus rumah modern di Taiwan dan Jepang menunjukkan bahwa konsep genkan serta pembatas ruang publik dan privat melalui aktivitas memakai/melepas sepatu baru dibawa ke Taiwan melalui rumah bergaya Jepang pada masa pendudukan Jepang. Pintu masuk di Taiwan sering kali tidak memiliki perbedaan ketinggian lantai bergaya Jepang, sehingga batasnya digantikan oleh rak sepatu, ubin, dan sandal dalam ruangan; mulai dari gedung pameran, museum sastra, aula Jing Si, hingga ruang komputer SD, semuanya memberikan alasan berbeda untuk tindakan yang sama demi pelestarian, ketenangan, dan keteraturan. Taiwan lebih menyerupai konsep "setengah melepas sepatu", di mana batas rumah tersebut tidak bergantung pada perbedaan ketinggian arsitektur, melainkan terkadang hanya berdasarkan satu kalimat dari pemilik rumah.'
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
-    'kebiasaan hidup',
-    'rumah tinggal',
-    'genkan',
-    'selop dalam',
-    'arsitektur masa pendudukan Jepang',
-    'perbedaan budaya',
+    'Kebiasaan Hidup',
+    'Hunian',
+    'Genkan',
+    'Sandal Dalam Ruangan',
+    'Arsitektur Masa Pendudukan Jepang',
+    'Perbedaan Budaya',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-12T11:18:05+08:00'
+translatedAt: '2026-12-16T07:10:14.869976+00:00'
 ---
 
 # Taiwan Masuk Rumah Lepas Sepatu: Tanpa Genkan, Masih Ada Garis Batas Rumah

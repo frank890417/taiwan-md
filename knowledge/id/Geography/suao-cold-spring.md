@@ -1,9 +1,9 @@
 ---
-title: "Su'ao Cold Spring"
-description: 'Air berusia sekitar 22°C sepanjang tahun tidak bersaing dengan suhu rendah, melainkan dengan gelembung karbon dioksida, kolam mandi berusia ratusan tahun, dan minuman bersoda bermarbel, mengubah kenangan sehari-hari sebuah kota pelabuhan.'
+title: 'Mata Air Dingin Suao'
+description: 'Terletak di dekat Stasiun Kereta Api Suao, Yilan, mata air dingin ini memiliki suhu yang stabil sekitar 22°C sepanjang tahun. Hal yang paling unik bukanlah suhunya yang rendah, melainkan kandungan karbon dioksida yang tinggi dalam air yang menyebabkan gelembung terus muncul dari dasar kolam, memberikan sensasi seperti berendam dalam minuman soda tanpa gula. Sejak zaman penjajahan Jepang, tempat ini telah menjadi bagian dari kehidupan sehari-hari penduduk untuk mencuci dan mandi; bahkan pernah ada "soda Namune" dengan segel kelereng, dan Yokan Suao pun dibuat menggunakan air mata air dingin ini. Pada tahun 1980-an hingga 1990-an, kawasan ini direncanakan kembali menjadi Taman Mata Air Dingin untuk beralih fungsi menjadi objek wisata. Terdapat dua versi mengenai tahun penemuannya: catatan resmi tahun 1928 dan memori lokal dari Takenaka Shinkei pada tahun 1895—air di kota pelabuhan ini bermula sebagai bagian dari keseharian, sebelum akhirnya menjadi destinasi wisata.'
 date: 2026-08-25
 category: 'Geography'
-tags: ["Su'ao", 'Cold Spring', 'Geologi', 'Yilan', 'Kenangan Lokal']
+tags: ['Suao', 'Mata Air Dingin', 'Geologi', 'Yilan', 'Memori Lokal']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-10T20:24:57+08:00'
+translatedAt: '2026-12-16T07:49:56.021521+00:00'
 ---
 
 > **Ringkasan 30 detik:** Su'ao Cold Spring berlokasi di Kecamatan Su'ao, Kabupaten Yilan, dengan suhu air sekitar 22°C sepanjang tahun. Airnya mengandung karbon dioksida dalam jumlah besar, sehingga membentuk gelembung halus di dasar kolam. Ia sekaligus fenomena geologi dan fasilitas kehidupan kota pelabuhan: dulu orang mencuci pakaian, mandi, dan membuat minuman bersoda di tepi mata air; hari ini Taman Cold Spring dan Alishi Cold Spring melanjutkan kenangan lokal tersebut.[↩︎](#referensi)

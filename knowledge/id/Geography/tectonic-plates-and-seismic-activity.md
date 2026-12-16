@@ -1,14 +1,14 @@
 ---
-title: 'Gerakan Lempeng Tektonik dan Aktivitas Gempa di Taiwan'
-description: 'Membahas karakteristik geologi Taiwan yang terletak di pertemuan lempeng Eurasia dan Laut Filipina, serta penyebab aktivitas gempa yang sering terjadi'
+title: 'Pergerakan Lempeng dan Aktivitas Gempa Bumi di Taiwan'
+description: 'Terjepit di antara dua lempeng besar, Taiwan terletak di perbatasan antara Lempeng Eurasia dan Lempeng Laut Filipina, yang saling mendorong sekitar 7-8 cm setiap tahunnya, dan baru terangkat ke permukaan laut sekitar 5 juta tahun yang lalu. Terdapat 36 patahan aktif di seluruh pulau; zona gempa di bagian barat memiliki pusat gempa yang dangkal dengan sekitar 80% populasi tinggal di sana, sementara zona gempa di bagian timur terjadi lebih sering dengan kedalaman mencapai 300 km. Gempa besar 921 pada tahun 1999 berkekuatan magnitudo 7,3 yang menyebabkan 2.415 orang meninggal dunia, dengan pergeseran vertikal maksimum sebesar 8 meter pada Patahan Chelongpu, yang kemudian mendorong revisi peraturan ketahanan gempa; Gempa Hualien 0304 tahun 2024 adalah gempa terbesar sejak peristiwa 921, di mana peringatan dini untuk wilayah Taipei dan New Taipei tidak sempat terkirim. Sebagai salah satu negara dengan kepadatan gempa tertinggi di dunia, Taiwan belajar untuk hidup berdampingan dengan gempa melalui pemantauan intensif dan sistem peringatan dini.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Geologi',
-    'Gerakan Lempeng Tektonik',
+    'Pergerakan Lempeng',
     'Gempa Bumi',
-    'Sesar Aktif',
+    'Patahan Aktif',
     'Bencana Alam',
   ]
 subcategory: '地形與地質'
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-11-18T14:47:22.658936+00:00'
+translatedAt: '2026-12-16T07:57:44.941130+00:00'
 ---
 
 # Gerakan Lempeng Tektonik dan Aktivitas Gempa di Taiwan

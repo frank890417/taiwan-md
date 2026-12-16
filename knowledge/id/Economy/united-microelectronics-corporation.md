@@ -1,9 +1,9 @@
 ---
-title: 'UMC (United Microelectronics Corporation) — Pelopor Founderi Wafer Taiwan'
-description: 'Founderi wafer pertama Taiwan, selama setengah abad menyaksikan dan mendorong perjalanan ajaib industri semikonduktor Taiwan dari nol'
+title: 'United Microelectronics Corporation (UMC) - Pionir Fabrikasi Wafer di Taiwan'
+description: 'Perusahaan semikonduktor pertama di Taiwan, yang didirikan pada tahun 1980 dari Institut Elektronika ITRI. UMC telah menanamkan benih industrinya tujuh tahun lebih awal dari TSMC dan menjadi perusahaan semikonduktor pertama di dunia berbahasa Mandarin yang melantai di bursa saham pada tahun 1985. Saat ini, dengan pangsa pasar sekitar 7,4%, UMC menempati posisi ketiga dalam fabrikasi wafer global dan posisi kedua secara global untuk proses matang di atas 28nm, dengan pendapatan sebesar NT$237,6 miliar pada tahun 2025. Di bawah bayang-bayang proses maju TSMC, UMC memilih untuk mendalami proses matang guna melayani pasar long-tail; jalur yang tampak konservatif ini merupakan miniatur dari bagaimana perusahaan Taiwan menemukan posisi dan mencapai keunggulan dalam kompetisi global.'
 date: 2026-03-20
 category: 'Economy'
-tags: ['Ekonomi', 'Perusahaan', 'Semikonduktor', 'Founderi Wafer', 'Teknologi']
+tags: ['Ekonomi', 'Perusahaan', 'Semikonduktor', 'Fabrikasi Wafer', 'Teknologi']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T16:44:31.646046+00:00'
+translatedAt: '2026-12-16T07:04:01.689575+00:00'
 ---
 
 > **Ringkasan 30 Detik**

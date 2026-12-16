@@ -1,15 +1,15 @@
 ---
-title: 'Zhi Theater: Bagaimana Seseorang yang Membuat Laptop Menanam Benih Kebangkitan Drama Taiwan'
-description: 'Pada tahun 2016, bos industri teknologi Tzu-nien Tsai mengeluarkan dana, memungkinkan Wang Xiao-di memimpin para sutradara terbaik Taiwan untuk melakukan hal yang melawan logika komersial: tidak membuat film besar, hanya membimbing talenta baru.'
+title: 'Plant Theater: Bagaimana Seseorang yang Membuat Laptop Menanam Benih Kebangkitan Drama Taiwan'
+description: 'Program pelatihan talenta drama Taiwan, pada Agustus 2016 delapan karya ditayangkan di TTV, EBC, dan PTS: Wang Xiao-di mengundang tujuh sutradara senior termasuk Tsai Ming-liang, Chen Yu-hsun, dan Qu You-ning untuk membimbing 24 pendatang baru yang terpilih dari lebih dari 300 pendaftar, dengan pendanaan dari Ketua Pegboard, Tung Tzu-hsien. Delapan drama tersebut mencakup empat genre berbeda dengan total 52 episode, meraih 39 nominasi dan 9 penghargaan di Golden Bell Awards selama dua periode; dalam "Wave Makers", Crowd Lu memenangkan peran utama pria dan penghargaan aktor pendatang baru, sementara Greg Hsu, Chen Yu, dan Liu Kuan-ting semuanya memulai karier mereka dari sini. Yang ditinggalkan bukan sekadar beberapa karya hebat, melainkan sebuah jawaban yang masih terus tumbuh: drama Taiwan bisa menjadi lebih dari sekadar ini.'
 date: 2026-03-30
 category: 'Art'
 tags:
   [
-    'Zhi Theater',
+    'Plant Theater',
     'Drama Taiwan',
     'Wang Xiao-di',
-    'Hsu Kuang-han',
-    'Golden Bell Award',
+    'Greg Hsu',
+    'Golden Bell Awards',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/植劇場.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa35ce866d7f44e8'
 sourceBodyHash: 'sha256:449507a2e31a92cb'
-translatedAt: '2026-09-19T07:29:00.973531+00:00'
+translatedAt: '2026-12-16T07:54:59.377102+00:00'
 ---
 
 # Zhi Theater: Bagaimana Seseorang yang Membuat Laptop Menanam Benih Kebangkitan Drama Taiwan

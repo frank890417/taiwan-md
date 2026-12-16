@@ -1,6 +1,6 @@
 ---
 title: 'Spesies Endemik'
-description: 'Keanekaragaman hayati endemik Taiwan: produk dari geografi kepulauan, zona iklim vertikal, dan evolusi isolasi jangka panjang yang menjadi medan penelitian penting dunia.'
+description: 'Laboratorium evolusi dengan kompresi vertikal: sebuah pulau seluas 36.000 kilometer persegi, dari permukaan laut hingga Gunung Jade setinggi 3.952 meter, memiliki zona iklim tropis hingga dingin yang terisolasi oleh selat, menumbuhkan 29 spesies burung endemik, 14 spesies mamalia endemik, dan sekitar 1.000 spesies tumbuhan vaskular endemik. Burung Seriwang Formosa tercetak pada uang kertas NT$1.000, Salmon Sakura terisolasi di hulu Sungai Dajia, dan Kupu-kupu Swallowtail Ekor Lebar menjadikan pohon Camellia taiwanensis sebagai satu-satunya inangnya. Kepunahan berarti tidak dapat kembali lagi; ancaman paling mendesak adalah kerusakan habitat dan spesies invasif. Melestarikan spesies endemik bukan sekadar melindungi spesies ikonik, melainkan juga indikator untuk menguji integritas ekosistem di pulau ini.'
 date: 2026-03-17
 category: 'Nature'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Spesies Endemik',
     'Keanekaragaman Hayati',
     'Beruang Hitam Taiwan',
-    'Salmon Sakura (Sakura Masu)',
+    'Salmon Sakura',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T03:18:57+08:00'
+translatedAt: '2026-12-16T06:58:27.405227+00:00'
 ---
 
 # Spesies Endemik
