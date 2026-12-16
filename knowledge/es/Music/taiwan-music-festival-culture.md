@@ -1,13 +1,13 @@
 ---
-title: 'La cultura de los festivales de música en Taiwán: por qué una isla necesita tantas fiestas al aire libre'
-description: 'Desde el escenario levantado por dos estadounidenses en la playa de Kenting en 1995, hasta más de 50 festivales anuales repartidos por toda la isla. La densidad de festivales en Taiwán es posiblemente la más alta del mundo, y sus pioneros no eran taiwaneses.'
+title: 'Cultura de los festivales de música en Taiwán: ¿Por qué una isla necesita tantos festivales al aire libre?'
+description: 'Con más de 50 rituales colectivos al año, la historia de los festivales de música en Taiwán comenzó en 1995 con el Spring Scream organizado por dos estadounidenses en Kenting; en el año 2000, el gobierno tomó el relevo organizando el Festival de Música de la Ocean en Fulong, y en 2006, Changco Lin, vocalista de Mayday, inició el Megaport Festival en Kaohsiung. Para una isla de 36,000 kilómetros cuadrados, esta densidad es inusual a nivel mundial, impulsada por la energía cultural tras el levantamiento de la ley marcial, la identidad urbana y el ecosistema de la música independiente. Tras el cierre del Spring Scream en 2019, la quiebra del festival organizado por estudiantes de secundaria Awakening Festival y la suspensión del Megaport, han surgido nuevos festivales tras la pandemia: el impulso de organizar estos eventos no es un cálculo comercial, sino una forma de que los jóvenes confirmen su existencia al aire libre.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
     'festivales de música',
     'Spring Scream',
-    'Hohaiyan Rock Festival',
+    'Festival de Música de la Ocean',
     'Megaport Festival',
     'música independiente',
     'cultura juvenil',
@@ -21,10 +21,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fcba920b4b1dd60a'
 sourceBodyHash: 'sha256:196678b77f10940a'
-translatedAt: '2026-12-02T14:53:17+08:00'
+translatedAt: '2026-12-16T11:29:41.422538+00:00'
 ---
 
 **La cultura de los festivales de música en Taiwán comenzó en 1995, cuando dos estadounidenses montaron un escenario artesanal en Kenting. En tres décadas evolucionó hasta dar lugar a especies tan distintas como Spring Scream, el Hohaiyan Rock Festival y el Megaport Festival. En la década de 2020, esta isla —más pequeña que los Países Bajos— acoge cada año más de 50 festivales. No es una escala explicable solo por la demanda del mercado; se parece más a un ritual colectivo: la forma en que toda una generación encontró su propia voz al aire libre.**

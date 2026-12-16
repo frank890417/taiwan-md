@@ -1,16 +1,16 @@
 ---
-title: 'La cultura de las tiendas de conveniencia en Taiwán'
-description: 'El reino de las tiendas de conveniencia, con una densidad líder mundial; la innovación localizada de 7-11 y FamilyMart redefiniendo el estilo de vida moderno'
+title: 'Cultura de las tiendas de conveniencia en Taiwán'
+description: 'Con la segunda densidad más alta del mundo, hay una tienda por cada 1,659 personas en promedio; para 2025, habrá 14,236 tiendas en todo el país, siendo la ciudad de Taipéi la más densa con 6.27 tiendas por kilómetro cuadrado en 2019. Tras la apertura de la primera tienda 7-ELEVEN en 1980, que operó con pérdidas durante mucho tiempo y no comenzó su horario de 24 horas hasta 1983, la llegada de FamilyMart en 1988 estableció una rivalidad entre dos gigantes. Las tiendas de conveniencia han evolucionado de vender simples aperitivos a convertirse en centros de vida integral donde se pueden realizar pagos, recoger paquetes y comprar entradas; incluso los onigiri y el oden no llegaron a las estanterías hasta 1997. Esas luces encendidas en la madrugada no son solo por negocios, sino que representan la búsqueda extrema de la «conveniencia» por parte de los taiwaneses y son un reflejo de la sociedad taiwanesa moderna.'
 date: 2026-03-19
 category: 'Lifestyle'
 tags:
   [
-    'Vida',
+    'estilo de vida',
     'tienda de conveniencia',
     '7-11',
     'FamilyMart',
     'alimentos frescos',
-    'cultura de supermercados',
+    'cultura de tiendas de conveniencia',
     'vida moderna',
   ]
 subcategory: '城市生活'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣便利商店文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:33d2f6cba1a3b0f2'
 sourceBodyHash: 'sha256:9a55ab468883045f'
-translatedAt: '2026-11-17T19:25:26.064685+00:00'
+translatedAt: '2026-12-16T11:35:37.968440+00:00'
 ---
 
 # Cultura de las tiendas de conveniencia en Taiwán

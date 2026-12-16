@@ -1,6 +1,6 @@
 ---
 title: 'La industria del café en Taiwán'
-description: 'De los 100 plantones de la casa comercial Deji en 1884 a la primera Cup of Excellence en 2024: cómo una isla creó un reino cafetalero con 43.000 toneladas de importación anual.'
+description: 'Una potencia de consumo que casi no produce granos de café; con una producción local de aproximadamente 800 toneladas métricas anuales, sus importaciones alcanzan las 43,000 toneladas métricas, representando solo el 1.8%. Desde la introducción de 100 plántulas por la firma Takagi en 1884 y la expansión a casi 1,000 hectáreas cultivadas en 1942, hasta convertirse en 2024 en el decimoséptimo país del mundo en organizar el Cup of Excellence, Taiwán ha recorrido un camino de evolución de sabor durante 140 años. En 2016, Wu Ze-lin se convirtió en el primer campeón de la World Coffee Championships de Taiwán; Louisa Coffee superó el número de tiendas de Starbucks en 2019, y City Cafe de 7-11 ya vendía 280 millones de tazas anuales en 2015. En total, en Taiwán se consumen 2,850 millones de tazas al año. El poder de consumo es productividad; el gusto es competitividad.'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-14T09:24:10+08:00'
+translatedAt: '2026-12-16T11:33:56.326021+00:00'
 ---
 
 # La industria del café en Taiwán

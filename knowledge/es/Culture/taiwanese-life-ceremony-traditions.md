@@ -1,29 +1,29 @@
 ---
-title: 'Ceremonias de vida taiwanesas: bodas, funerales y ritos de paso'
-description: 'Desde los doce regalos del compromiso hasta la cultura de los banquetes al aire libre, explore cómo las ceremonias de vida de Taiwán encuentran un equilibrio entre la tradición y la modernidad'
+title: 'Bodas, funerales y celebraciones de la vida en Taiwán'
+description: 'El tejido social de Taiwán se manifiesta a través de los sobres rojos y blancos, utilizando rituales para marcar las etapas de la vida: el primer cumpleaños (Zhuazhou), la ceremonia de los 16 años en Tainan el séptimo día del séptimo mes lunar, los doce rituales de compromiso, los banquetes tradicionales (Yencho) y los funerales. Las costumbres se basan principalmente en la cultura Hoklo, integrando tradiciones Hakka, indígenas y de las provincias de China. La cremación ya supera el 90%, los testamentos vitales se han popularizado desde la década de 1990 y los banquetes tradicionales se extendieron con el auge económico en los años 70. Detrás del monto de los sobres rojos se esconde un cálculo social que todos comprenden. Estos rituales son la puerta de entrada para entender las relaciones interpersonales en Taiwán: las formas pueden simplificarse, pero el valor de la reciprocidad y la cortesía nunca pasan de moda.'
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
-    'Bodas',
-    'Funerales',
-    'Ceremonias de vida',
-    'Cultura de banquetes al aire libre',
-    'Costumbres tradicionales',
-    'Transformación moderna',
+    'bodas',
+    'funerales',
+    'rituales de vida',
+    'cultura de banquetes tradicionales',
+    'costumbres tradicionales',
+    'transformación moderna',
   ]
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 14
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-05-17T05:34:54+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T11:24:31.508853+00:00'
 ---
 
 # Ceremonias de vida taiwanesas: bodas, funerales y ritos de paso

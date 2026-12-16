@@ -1,17 +1,17 @@
 ---
-title: 'Montañas y cultura del montañismo en Taiwán'
-description: '268 montañas de más de 3.000 metros de altura se aprietan en una sola isla; a los taiwaneses les tomó medio siglo obtener el permiso para escalar libremente sus propias montañas.'
+title: 'Montañas de Taiwán y cultura del montañismo'
+description: "Con la mayor densidad de altas montañas del mundo, Taiwán tiene menos del 90% de la superficie de Suiza, pero alberga 268 picos que superan los tres mil metros; el Monte Yushan, con 3,952 metros, es el punto más alto del noreste de Asia. El técnico de medición Lin Wen-an seleccionó las 'Cien Montañas de Taiwán', y tras la fundación del Club de las Cien Montañas en 1972, completar este reto se convirtió en el logro máximo para los montañistas. Las restricciones de acceso a las montañas, vigentes desde la década de 1950, duraron casi setenta años, hasta que la política 'Respeto a las Montañas' abrió los bosques en 2019; sin embargo, al año siguiente los accidentes de montaña aumentaron drásticamente a 454 casos. Desde las exploraciones de Mori Ushinosuke y las reformas de rescate tras el caso de Chang Po-wei, hasta la capacidad de carga del Lago Jiaming, esta isla aún está aprendiendo a coexistir con sus montañas."
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'Montañas',
-    'Cultura del montañismo',
-    'Cien Cumbres',
+    'montañas',
+    'cultura del montañismo',
+    'Cien Montañas de Taiwán',
     'Lago Jiaming',
-    'Accidentes de montaña',
-    'Apertura de las montañas',
-    'Mori Shunosuke',
+    'accidentes de montaña',
+    'apertura de bosques',
+    'Mori Ushinosuke',
     'Lin Wen-an',
   ]
 subcategory: '山岳與登山'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-07-25
 lastHumanReview: true
 translatedFrom: 'Nature/台灣山岳與登山文化.md'
-sourceCommitSha: '6d3808267'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:578491ed43f8d7d0'
 sourceBodyHash: 'sha256:be3b3f9150c7c64e'
-translatedAt: '2026-07-26T13:23:37+08:00'
+translatedAt: '2026-12-16T11:38:42.716606+00:00'
 ---
 
 # Montañas y cultura del montañismo en Taiwán

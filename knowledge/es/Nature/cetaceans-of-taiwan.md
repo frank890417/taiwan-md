@@ -1,6 +1,6 @@
 ---
-title: 'Cetáceos en Taiwán'
-description: 'Hábitat de un tercio de las especies de cetáceos del mundo: desde la antigua caza hasta el avistamiento actual, ¿cómo se ha convertido Taiwán en un centro de investigación marina?'
+title: 'Cetáceos de Taiwán'
+description: 'Rodeada por el mar, las aguas que circundan Taiwán han registrado 33 especies de cetáceos, lo que representa aproximadamente un tercio de las más de 90 especies existentes en el mundo: la corriente de Kuroshio en el este nutre a los cachalotes de buceo profundo, mientras que la plataforma continental del oeste es el hogar del delfín de Indo-Pacífico (o delfín blanco chino), una especie en peligro crítico conocida popularmente como el "pez Mazu", con una población estimada de solo 45 a 50 ejemplares. Desde el inicio de la caza comercial por parte de los japoneses en 1913 y su prohibición bajo presión internacional en 1981, hasta que los cetáceos fueron clasificados como especie protegida en 1990 y el primer barco de avistamiento, el "Haijing", realizó su viaje inaugural en 1997, la actitud de esta isla hacia los cetáceos ha evolucionado de la explotación marina hacia la cercanía y la conservación.'
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -11,8 +11,8 @@ tags:
     'naturaleza',
     'conservación',
     'avistamiento de ballenas',
-    'delfín blanco de China',
-    'Kuroshio',
+    'delfín blanco chino',
+    'corriente de Kuroshio',
   ]
 subcategory: '野生動物'
 author: '海女'
@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/臺灣的鯨豚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:25aeb2d906c8c30f'
 sourceBodyHash: 'sha256:de417ec564a13cee'
-translatedAt: '2026-10-21T12:32:42+08:00'
+translatedAt: '2026-12-16T11:21:31.497798+00:00'
 ---
 
 # Cetáceos en Taiwán

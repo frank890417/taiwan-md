@@ -1,17 +1,17 @@
 ---
-title: 'Zongzi'
-description: 'Los zongzi de Taiwán no son solo un alimento, son la superposición de cuatro recuerdos insulares diferentes: minnan, hakka, provinciales y pueblos indígenas; cada bocado es el camino de regreso.'
+title: 'Zongzi (Dumplings de arroz)'
+description: 'El símbolo del Festival del Bote de Dragón en Taiwán; un zongzi superpone memorias de cuatro grupos étnicos: la distinción entre los zongzi del norte y del sur se basa en el método de preparación («cocidos al sur, al vapor al norte»), una preferencia que refleja la identidad regional más que la étnica. Tras 1949, los zongzi de Huzhou y de Guangdong llegaron con los militares y civiles de las provincias externas a los pueblos de militares (juncun). Los zongzi de Tainan se preparan únicamente con arroz glutinoso, cacahuetes y agua de hojas de curcuma; por otro lado, alimentos envueltos en hojas como el cinavu de la etnia Paiwan no tienen relación alguna con el Festival del Bote de Dragón. En 2025, las ventas de zongzi en el Mercado Agrícola del Norte superaron los 190,000 ejemplares, alcanzando un nuevo récord. La batalla anual entre el norte y el sur no trata sobre cuál es más sabroso, sino sobre la versión de la madre que cada uno guarda en su memoria: esta disputa de sabores es, en realidad, un microcosmos de la identidad.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
-    'Día del Duanwu',
-    'cultura gastronómica',
-    'minnan',
-    'hakka',
-    'población de provincia',
-    'pueblos indígenas',
-    'alimentos festivos',
+    'Festival del Bote de Dragón',
+    'Cultura gastronómica',
+    'Hoklo',
+    'Hakka',
+    'Provincias externas',
+    'Indígenas',
+    'Comida festiva',
   ]
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-18T17:09:33.671104+00:00'
+translatedAt: '2026-12-16T11:41:15.790920+00:00'
 ---
 
 # Zongzi

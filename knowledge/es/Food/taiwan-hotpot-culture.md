@@ -1,15 +1,9 @@
 ---
-title: 'La olla caliente taiwanesa: una historia evolutiva del sabor isleño que conquista el alma'
-description: 'Desde símbolo de civilización en la era colonial hasta la comida nacional de hoy, la olla caliente taiwanesa no es solo una evolución del paladar, sino también un reflejo de los cambios sociales y la fusión étnica.'
+title: 'Hot pot de Taiwán: la evolución del sabor de la isla en una sola olla'
+description: 'Una comida nacional que cautiva en cada bocado, con un valor de producción anual de decenas de miles de millones. En 1926, Yu Shuishèng de Kaohsiung vendía carne de cordero con un palo de transporte, dando origen a Daxin Lamb Hot Pot, uno de los restaurantes de hot pot al estilo taiwanés más antiguos que existen; durante el período de ocupación japonesa, el estilo suorao se volvió tendencia y fue considerado una "comida civilizada"; después de 1949, los inmigrantes de diversas provincias introdujeron la olla picante y el estilo dabianlu, mientras que la salsa satay de Chaoshan se "localizó" para convertirse en la salsa esencial. En 1979, Chiang Lu-ning, chef personal de Chiang Kai-shek, abrió Ning Ji, el primer restaurante de olla picante de Taiwán, y en 1981, Tianxi Mini Hot Pot inició la era de las ollas individuales. La evolución del hot pot es un reflejo de los cambios sociales y la fusión étnica de la isla.'
 date: 2026-04-18
 category: 'Food'
-tags:
-  [
-    'Olla caliente',
-    'Gastronomía taiwanesa',
-    'Salsa de soja con ajo y chile (shacha)',
-    'Cultura culinaria',
-  ]
+tags: ['hot pot', 'gastronomía taiwanesa', 'salsa satay', 'cultura culinaria']
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-05T04:57:05.117127+00:00'
+translatedAt: '2026-12-16T11:43:23.324465+00:00'
 ---
 
 > **Panorama en 30 segundos:** El mercado de la olla caliente (_hot pot_) en Taiwán genera un valor anual de cientos de miles de millones. No es solo una comida nacional para entrar en calor en invierno, sino una cultura gastronómica apta para las cuatro estaciones. Desde el _sukiyaki_ del período colonial japonés hasta las diversas ollas calientes traídas por inmigrantes de todas las provincias tras la guerra, pasando por las ollas individuales y las versiones gourmet de hoy, la historia evolutiva de la olla caliente taiwanesa refleja los cambios sociales y la fusión étnica de esta isla, dando como resultado un sabor único e irrepetible: el _taiwei_ (sabor taiwanés).

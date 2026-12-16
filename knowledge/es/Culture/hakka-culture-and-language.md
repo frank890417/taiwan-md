@@ -1,30 +1,30 @@
 ---
-title: 'Cultura y lengua hakka'
-description: 'En 1988, un grupo de personas marchó por las calles de Taipéi con una foto de Sun Yat-sen con mascarilla puesta, luchando por el derecho a hablar su lengua materna. Ganaron, pero la lengua sigue desapareciendo.'
+title: 'Cultura y lengua Hakka'
+description: 'Un experimento de supervivencia de trescientos años: en 1988, casi diez mil personas de origen Hakka salieron a las calles con fotos de Sun Yat-sen usando mascarillas bajo el lema "Devuélvannos nuestra lengua materna". Cinco años después, se eliminaron las cláusulas que limitaban los dialectos en la Ley de Radiodifusión y Televisión, y treinta años más tarde, el hakka se convirtió en una lengua nacional. Una encuesta de 2021 mostró que, de los 4.669 millones de personas que se identifican como Hakka, solo el 38,3% habla la lengua, aunque la comprensión auditiva entre los adolescentes de 13 a 18 años ha repuntado por primera vez en 20 años. Desde la democracia improvisada de Liudui y cómo el espíritu "Hardneck" pasó de ser un insulto a una medalla política, hasta Lin Sheng-xiang convirtiendo el hakka en rock premiado en los Golden Melody Awards, todo culmina en una pregunta que nadie se atreve a responder: ¿puede considerarse cultura Hakka una cultura sin su lengua?'
 date: 2026-03-24
-author: 'Taiwan.md'
-category: Culture
-subcategory: '族群文化'
+category: 'Culture'
 tags:
   [
-    Hakka,
-    Lengua,
-    Cultura,
-    Espíritu yingjing,
-    Liudui,
-    Movimiento Devuélvanos la Lengua Materna,
+    'Hakka',
+    'Lengua',
+    'Cultura',
+    'Espíritu Hardneck',
+    'Liudui',
+    'Movimiento por la recuperación de la lengua materna',
   ]
-readingTime: 14
+subcategory: '族群文化'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-05
 lastHumanReview: false
-featured: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Culture/客家文化與語言.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Culture/客家文化與語言.md'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-06'
+translatedAt: '2026-12-16T11:32:10.478424+00:00'
 ---
 
 # Cultura y lengua hakka

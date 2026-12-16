@@ -1,29 +1,29 @@
 ---
-title: 'La cultura del KTV en Taiwán: la evolución de la socialización en cabinas desde Holiday y Cashbox'
-description: 'Explora el desarrollo de la cultura del KTV en Taiwán, desde la importación del karaoke japonés hasta la localización de la cultura de cabinas, la era de competencia entre Holiday y Cashbox, cómo las listas de canciones más solicitadas se convirtieron en indicadores de la cultura pop, y los desafíos de transformación industrial tras la pandemia'
+title: 'Cultura KTV en Taiwán: La evolución desde Holيدee y Cashbox hasta la era de la socialización en salas privadas'
+description: 'La socialización en salas privadas es algo único de Taiwán. El karaoke fue introducido desde Japón en la década de 1980; Cashbox comenzó su trayectoria en 1989 en Linsen North Road, mientras que Holiday estableció el modelo de salas en cadena y cobro por tiempo en 1993. A finales de la década de 1990, había más de 200,000 salas privadas en todo el país con una facturación anual superior a los NT$50 mil millones; incluso la credibilidad de las listas de canciones populares superaba a las de ventas de discos, influyendo en las estrategias de producción de las discográficas. En 2019, los dos gigantes anunciaron su fusión y en 2020 la pandemia de COVID-19 golpeó duramente al sector, obligando a los operadores a girar hacia modelos híbridos y digitales. El KTV en Taiwán actúa más como un "amortiguador social", y la necesidad de romper el hielo a través de las canciones no será reemplazada por las plataformas de streaming.'
 date: 2026-03-19
-author: 'Taiwan.md'
 category: 'Music'
-subcategory: '音樂產業'
 tags:
   [
-    'cultura KTV',
-    'karaoke',
+    'Cultura KTV',
+    'Karaoke',
     'Holiday',
     'Cashbox',
-    'cultura de cabinas',
-    'música pop',
-    'cultura social',
+    'Cultura de salas privadas',
+    'Música popular',
+    'Cultura social',
   ]
-readingTime: 12
+subcategory: '音樂產業'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
+readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: 'db263367'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:ca4313d4abe8702e'
 sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-05-18T05:08:09+08:00'
+translatedAt: '2026-12-16T11:27:34.578917+00:00'
 ---
 
 # La cultura del KTV en Taiwán: la evolución de la socialización en cabinas desde Holiday y Cashbox
