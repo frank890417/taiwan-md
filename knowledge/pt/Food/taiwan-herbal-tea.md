@@ -1,9 +1,9 @@
 ---
-title: 'Chá de ervas: uma farmácia popular taiwanesa sem placa'
-description: 'O chá de ervas não é uma receita fixa, mas um conjunto de conhecimentos de vida taiwaneses que cozinha ervas silvestres, mercados locais, relações humanas e crenças de saúde no quotidiano.'
+title: 'Chá de Ervas: Uma farmácia popular taiwanesa sem placa'
+description: 'Uma farmácia popular taiwanesa sem placa; o chá de ervas não possui uma fórmula fixa, mas o seu sabor permanece o mesmo para várias gerações. Existem mais de 200 tipos de plantas medicinais que podem ser usadas no chá, sendo cerca de cem as mais comuns. O Beco das Ervas, na Rua Xichang, em Wanhua, reúne ingredientes, conhecimento e confiança no mesmo bairro, com a antiga Loja de Ervas Ji''an transformando-se num bar de chá de ervas de estilo terapêutico. "Reduzir o calor e refrescar" é uma linguagem cotidiana, não uma garantia médica; em 2023, a FDA realizou uma inspeção especial em 371 estabelecimentos que preparam bebidas no local. O verdadeiro ingrediente deste chá não são as ervas, mas sim a memória de um lugar onde "alguém sabe como combiná-las".'
 date: 2026-08-25
 category: 'Food'
-tags: ['chá de ervas', 'conhecimento popular', 'Wanhua']
+tags: ['Chá de ervas', 'Conhecimento popular', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-10T20:24:58+08:00'
+translatedAt: '2026-12-16T21:53:12.324203+00:00'
 ---
 
 No verão de Taipé, em Wanhua, ainda se veem molhos de folhas pendurados nas portas das lojas ao redor da Rua Xichang. Essas folhas não são decoração de floricultura, são as prateleiras das casas de chá de ervas. Lá dentro, potes, tesouras, balanças e panelões transformam um "beber chá" em algo parecido com uma consulta. O mais estranho do chá de ervas em Taiwan é precisamente não ter receita fixa, mas ser reconhecido por várias gerações como o mesmo sabor.[^1] [^2]

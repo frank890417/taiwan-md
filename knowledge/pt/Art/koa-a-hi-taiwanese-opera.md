@@ -1,14 +1,14 @@
 ---
-title: 'Ópera de Taiwan: dos pátios de templos de Yilan à televisão, e de volta ao povo'
-description: 'Como as apresentações improvisadas nos pátios de templos de Yilan no final do século XIX entraram nos teatros comerciais nos anos 1920, atravessaram o período de japonização e a era de ouro da televisão, e finalmente retornaram aos teatros, à preservação digital e ao público da próxima geração.'
+title: 'Ópera Gezaixi: Dos pátios dos templos de Yilan para a televisão e de volta ao povo'
+description: 'Nascida nos pátios dos templos de Yilan, esta forma de ópera surgiu no final do século XIX como uma performance itinerante sem palco ou maquiagem elaborada. Nos anos 1920, entrou nos teatros comerciais, atravessou o período de japonização e o auge pós-guerra, sendo posteriormente adaptada pelo rádio, cinema e televisão. Entre 1966 e 1980, Yang Li-hua atuou em mais de cem produções televisivas de Gezaixi. O estilo local de Yilan foi registrado como uma arte performática tradicional importante em 2012, e a cidade de Taipei anunciou Yang Li-hua como guardiã do patrimônio em 2024. Sua estratégia de sobrevivência mais contra-intuitiva é preservar-se através da mudança: o que se preserva não são apenas os repertórios, mas o canto, a declamação, os movimentos corporais e a capacidade de ser uma arte viva que interage instantaneamente com o público.'
 date: 2026-08-20
 category: 'Art'
 tags:
   [
-    'Ópera de Taiwan',
-    'ópera local de Taiwan',
+    'Ópera Gezaixi',
+    'Gezaixi local',
     'Yilan',
-    'artes cênicas tradicionais',
+    'Artes performáticas tradicionais',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/歌仔戲.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:2040ccc7373956b8'
 sourceBodyHash: 'sha256:d6f56dc6ecb9a820'
-translatedAt: '2026-11-07T05:50:36+08:00'
+translatedAt: '2026-12-16T22:08:58.948179+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A ópera de Taiwan não começou em um teatro, mas nas apresentações improvisadas nos pátios de templos de Yilan no final do século XIX. Ela entrou nos teatros comerciais nos anos 1920 e, mais tarde, atravessou o rádio, o cinema e a televisão, sobrevivendo ao mudar continuamente de palco. Hoje, preservá-la não significa apenas salvar títulos de peças, mas também o canto e a fala dos atores, sua dicção, passos e gestos, e a capacidade de resposta imediata do público.

@@ -1,16 +1,16 @@
 ---
-title: 'Cultura e língua haka'
-description: 'Um grupo de pessoas desfilou em 1988 com uma foto de Sun Yat-sen usando máscara, apenas para recuperar o direito de falar a sua língua materna — venceram, mas a língua continua a desaparecer'
+title: 'Cultura e Língua Hakka'
+description: 'Um experimento de sobrevivência de trezentos anos: em 1988, quase dez mil hakka saíram às ruas com fotos de Sun Yat-sen usando máscaras para o movimento "Devolvam nossa língua materna". Cinco anos depois, as restrições a dialetos na Lei de Radiodifusão e Televisão foram removidas; trinta anos depois, o hakka tornou-se uma língua nacional. Uma pesquisa de 2021 mostrou que, dos 4,669 milhões de pessoas que se identificam como hakka, apenas 38,3% falam a língua, mas a compreensão auditiva entre adolescentes de 13 a 18 anos registrou sua primeira alta em 20 anos. Da democracia improvisada de Liudui e do espírito "Hard Neck" (resiliência), que passou de um insulto a uma medalha política, até Lin Sheng-xiang transformando o hakka em rock premiado no Golden Melody Awards, tudo culmina em uma pergunta que ninguém ousa responder: sem a língua, a cultura hakka ainda pode ser considerada cultura hakka?'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
-    'Haca',
-    'língua',
-    'cultura',
-    'espírito "hard-neck"',
+    'Hakka',
+    'Língua',
+    'Cultura',
+    'Espírito Hard Neck',
     'Liudui',
-    'Movimento "Devolvam a Nossa Língua Materna"',
+    'Movimento Devolvam Nossa Língua Materna',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-08-09T08:01:32+08:00'
+translatedAt: '2026-12-16T22:24:15.465566+00:00'
 ---
 
 # Cultura e língua haka

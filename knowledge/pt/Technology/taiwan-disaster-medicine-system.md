@@ -1,15 +1,15 @@
 ---
-title: 'Quando o terremoto ataca, quem está de plantão? O código institucional do sistema de medicina de desastres de Taiwan'
-description: 'Do terremoto de 921 ao forte terremoto de Hualien, como Taiwan construiu uma rede de medicina de desastres centrada na medicina de emergência? A engenhosidade do desenho institucional não está no equipamento, mas na sagacidade de "quem está de plantão".'
+title: 'Quando um terremoto atinge: quem está de plantão? O código do sistema de medicina de desastres de Taiwan'
+description: 'O sistema de medicina de desastres de Taiwan foi reconstruído a partir das ruínas após o terremoto de 921 em 1999, tendo os médicos de emergência em plantão de 24 horas como o centro de comando: com a legislação da Lei de Prevenção e Gestão de Desastres em 2000, o sistema fundiu equipes rápidas inspiradas no modelo japonês com grandes unidades de implantação do modelo americano. De SARS, o Tufão Morakot e a explosão de Kaohsiung à COVID-19, sucessivos testes de estresse fizeram o sistema evoluir; no forte terremoto de Hualien em 2024, a equipe avançada do DMAT chegou ao local em 90 minutos, o Hospital Tzu Chi convocou 168 profissionais de saúde e, pela primeira vez, utilizou satélites de órbita baixa para restabelecer as comunicações na área afetada. O núcleo do sistema não está nos equipamentos, mas em "quem está de plantão" — contudo, com menos de 10 médicos atuantes nos 153 distritos e municípios de Taiwan, essa escassez continua sendo a maior vulnerabilidade desta rede.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'Medicina de desastres',
-    'Medicina de emergência',
+    'medicina de desastres',
+    'medicina de emergência',
     'DMAT',
-    'Saúde em Taiwan',
-    'Telemedicina',
+    'sistema de saúde de Taiwan',
+    'telemedicina',
   ]
 subcategory: '醫療體系'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-07T04:18:56.997234+00:00'
+translatedAt: '2026-12-16T21:10:07.696732+00:00'
 ---
 
 ## Abertura: uma decisão de 8 minutos que salva vidas

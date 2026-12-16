@@ -1,6 +1,6 @@
 ---
-title: 'Cultura de comícios eleitorais e a estética dos carros-palco em Taiwan: uma observação sociológica do "Dong-san" ao carnaval democrático'
-description: 'Em cada eleição, as ruas de Taiwan transformam-se num grande teatro democrático, unindo estética popular, psicologia social e tradição.'
+title: "Cultura de Comícios Eleitorais em Taiwan e a Estética dos Palcos Móveis: Uma Observação Sociológica do 'Dong-Suan' ao Carnaval Democrático"
+description: "Um carnaval democrático nas ruas, onde os palcos móveis hidráulicos evoluíram das festividades de templos e celebrações sociais. Shen Chao-liang registrou essa estética popular em seu livro 《STAGE》. Nos anos 1980, o aroma de salsichas grelhadas no carvão que acompanhava as multidões de protestos tornou-se a 'salsicha democrática', enquanto os banquetes de macarrão de arroz (mifun) e sopa de almôndegas para receber os moradores no centro e sul de Taiwan perfumam as ruas há mais de 30 anos. O termo 'Dong-Suan' é um slogan coletivo baseado na homofonia de 'eleito' em Hokkien. Além disso, a interpretação do Ministério da Justiça de 2001 sobre materiais promocionais de valor inferior a NT$30 não representa o limite absoluto para definir suborno eleitoral. Embora os memes de internet sejam onipresentes, o efeito teatral dos comícios físicos ainda é insubstituível."
 date: 2026-08-20
 category: 'Politics'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Política',
     'Cultura',
     'Eleições',
-    'Carros-palco',
-    'Comida de rua democrática',
+    'Palcos Móveis',
+    'Gastronomia Democrática',
   ]
 subcategory: '民主與政治'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-20T15:45:13+08:00'
+translatedAt: '2026-12-16T22:15:01.150325+00:00'
 ---
 
 Às vésperas de cada grande eleição, as ruas de Taiwan passam por uma curiosa metamorfose. Alto-falantes ensurdecedores, bandeiras de campanha coloridas e os chamados "carros-palco" (stage trucks) — que conseguem "transformar-se" de caminhões comuns em palcos cintilantes com luzes de neon em poucos minutos — constroem juntos a singular "cultura de comícios eleitorais" de Taiwan[^1]. Isto não é apenas uma disputa política por votos, mas um "carnaval democrático" que funde estética popular, psicologia social e normas jurídicas.

@@ -1,18 +1,18 @@
 ---
-title: 'Lin Shuang-wen: O Imperador dos "Lohan-jiaoh", mas não o Rei de Taiwan'
-description: 'Após Zhu Yi-gui, este líder da Tiandi Hui partiu de Dali para liderar uma revolta popular em 1787 que varreu Taiwan, antes de ser derrotado pelas divisões étnicas entre Zhangzhou, Quanzhou e Hakka.'
+title: 'Lin Shuangwen: O Imperador dos Marginalizados, mas incapaz de ser o Rei de Taiwan'
+description: 'Líder da sociedade secreta Tiandihui com origem como oficial de polícia, Lin Shuangwen chegou clandestinamente a Taiwan vindo de Zhangzhou em 1773, estabelecendo-se em Dali Kui. Em 1787, sob a pressão das operações de limpeza do governo, ele iniciou uma revolta; após conquistar Changhua, autoproclamou-se Grande Marechal e fundou o estado de "Shuntian". Suas forças avançaram de Zhuthan até Zhuluo, tornando este um dos maiores levantes populares da dinastia Qing. Infelizmente, sua origem em Zhangzhou levou à coalizão entre as milícias de Quanzhou, os Hakka e a corte Qing para cercá-lo. Após a chegada de Fu Kang''an a Taiwan, as milícias se dispersaram; Lin foi capturado em Laoquqi, Miaoli, enviado para Pequim para ser executado por morte lenta (lingchi), e seus familiares foram punidos coletivamente. A corte Qing aprendeu com a divisão étnica e passou a adotar a política de governar através da divisão; enquanto isso, a Rua Shuangwen em Dali ainda preserva este nome até hoje.'
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lin Shuang-wen',
-    'história de Taiwan',
-    'período Qing',
-    'revolta popular',
+    'Lin Shuangwen',
+    'História de Taiwan',
+    'Período de Domínio Qing',
+    'Levante Popular',
     'Dali',
-    'Incidente Lin Shuang-wen',
-    'governança de Taiwan',
+    'Incidente Lin Shuangwen',
+    'Governança de Taiwan',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:d5944d4b7a8d5162'
 sourceBodyHash: 'sha256:ec0089e022e1cf75'
-translatedAt: '2026-12-13T09:10:16+08:00'
+translatedAt: '2026-12-16T21:59:23.515778+00:00'
 ---
 
 # Lin Shuang-wen: O Imperador dos "Lohan-jiaoh", mas não o Rei de Taiwan
