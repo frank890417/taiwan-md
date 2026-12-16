@@ -1,18 +1,18 @@
 ---
-title: 'Lin Shuang-wen: el emperador de los "Luohan-jiao", pero no pudo ser rey de Taiwán'
-description: 'Tras Chu Yi-kuei, este líder de la Tiandihui se alzó en Dali y en 1787 encabezó una revuelta popular que llegó a barrer Taiwán, pero un año después cayó ante la fragmentación étnica entre grupos de Zhangzhou, Quanzhou y hakka, siendo ejecutado por lingchi; también se narra lo ocurrido tras su muerte.'
+title: 'Lin Shuangwen: El emperador de los marginados, incapaz de ser el rey de Taiwán'
+description: "Líder de la sociedad secreta Tiandihui con origen en la policía local, llegó ilegalmente a Taiwán desde Zhangzhou en 1773 y se estableció en Dali Kui. En 1787, bajo la presión de las campañas de limpieza del gobierno, inició una rebelión; tras capturar Changhua, se autoproclamó Gran Mariscal y fundó el estado de «Shuntian», extendiendo su ofensiva desde Zhutran hasta Zhuluo, convirtiéndose en uno de los levantamientos civiles más grandes de la dinastía Qing. Lamentablemente, su origen en Zhangzhou provocó una alianza entre las milicias de Quanzhou, los Hakka y la corte Qing para acorralarlo. Tras la llegada de Fu Kang'an a la isla, las milicias se dispersaron; Lin fue capturado en Laoquqi, Miaoli, enviado a Beijing para ser ejecutado mediante la muerte por mil cortes, y sus familiares fueron castigados colectivamente. La corte Qing aprendió de la división étnica y aplicó desde entonces la política de dividir para gobernar; mientras tanto, el camino Shuangwen en Dali aún conserva su nombre."
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lin Shuang-wen',
-    'historia de Taiwán',
-    'período Qing',
-    'revuelta popular',
+    'Lin Shuangwen',
+    'Historia de Taiwán',
+    'Periodo del dominio Qing',
+    'Levantamiento civil',
     'Dali',
-    'incidente de Lin Shuang-wen',
-    'gobernanza de Taiwán',
+    'Incidente de Lin Shuangwen',
+    'Gobernanza de Taiwán',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:d5944d4b7a8d5162'
 sourceBodyHash: 'sha256:ec0089e022e1cf75'
-translatedAt: '2026-12-13T09:10:08+08:00'
+translatedAt: '2026-12-16T22:08:09.126046+00:00'
 ---
 
 # Lin Shuang-wen: el emperador de los "Luohan-jiao", pero no pudo ser rey de Taiwán

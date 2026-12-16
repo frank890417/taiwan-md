@@ -1,9 +1,9 @@
 ---
-title: 'Cebada de hierba: una farmacia popular de Taiwán sin letrero'
-description: 'La cebada de hierba no es una receta fija, sino un conjunto de conocimientos cotidianos de Taiwán que cocinan hierbas silvestres, mercados locales, relaciones humanas y creencias sobre la salud en la vida diaria.'
+title: 'Té de hierbas: una farmacia popular taiwanesa sin letrero'
+description: 'Una farmacia popular taiwanesa sin letrero; el té de hierbas no tiene una receta fija, pero varias generaciones han disfrutado del mismo sabor. Se pueden utilizar más de 200 tipos de plantas medicinales para el té, con cerca de cien de uso común. El Callejón de las Hierbas en la calle Xichang, Wanhua, concentra los ingredientes, el conocimiento y la confianza en un mismo barrio, donde la antigua tienda de hierbas Ji''an se ha transformado en un bar de té de hierbas de estilo relajante. "Reducir la fiebre y refrescar el cuerpo" es un lenguaje cotidiano más que una garantía médica; en 2023, la Administración de Alimentos y Medicamentos realizó inspecciones especiales a 371 establecimientos de bebidas preparadas in situ. El verdadero ingrediente de esta taza de té no son las hierbas, sino la memoria de un lugar donde "alguien sabe cómo combinarlas".'
 date: 2026-08-25
 category: 'Food'
-tags: ['Cebada de hierba', 'Conocimiento popular', 'Wanhua']
+tags: ['té de hierbas', 'conocimiento popular', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-11T02:20:27+08:00'
+translatedAt: '2026-12-16T22:03:16.167265+00:00'
 ---
 
 El verano en Wanhua, Taipéi, aún permite ver haces de hojas colgando en la puerta de las tiendas. Estas hojas no son decoración de un mercado de flores, sino el estante de una tienda de hierbas. Los frascos, tijeras, básculas y grandes calderos de la tienda convierten el acto de «beber té» en algo parecido a una consulta médica. Lo más extraño de la cebada de hierba en Taiwán es precisamente que no tiene una receta fija, pero ha sido reconocida por generaciones como un mismo sabor. [^1] [^2]

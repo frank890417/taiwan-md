@@ -1,6 +1,6 @@
 ---
 title: 'Salsas y condimentos de Taiwán'
-description: 'La pasta de soja dulce, la salsa sha cha, la salsa dulce y picante, la pasta de soja de doble fermentación y otras salsas características de la isla forman la base del sabor único de Taiwán, reflejando una filosofía de condimentos que fusiona culturas diversas.'
+description: 'La cocina taiwanesa, donde las salsas son el alma: la pasta de soja (jiangyougao) es un invento exclusivo de Taiwán, dulce, salada y espesa gracias al azúcar y el almidón; la salsa de soja tradicional suele elaborarse con soja negra y fermentarse durante más de seis meses. La salsa satay, proveniente del sudeste asiático, es más dulce y suave en Taiwán, con un aroma predominante a cacahuete y sésamo, siendo la marca Bull Head un recuerdo compartido. La salsa agridulce Ai Zhi Wei es el acompañamiento estándar para los aperitivos locales. El doble de pasta de judías (doubanjiang), introducido por los inmigrantes del continente, tiene una versión taiwanesa menos salada y más dulce que la de Sichuan. Las salsas de chile Hakka y de Ma-gao reflejan el sabor local, mientras que el tofu fermentado y el rábano seco representan el arte de la fermentación lenta. Los condimentos portan el encuentro y la fusión cultural, reflejando el carácter inclusivo de la isla.'
 date: 2026-03-20
 category: 'Food'
 tags:
@@ -8,7 +8,7 @@ tags:
     'salsas',
     'condimentos',
     'cultura gastronómica',
-    'sabor de Taiwán',
+    'sabor taiwanés',
     'alimentos fermentados',
   ]
 subcategory: '食材與調味'
@@ -21,10 +21,10 @@ readingTime: 7
 curation: 'incubating'
 imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（圖片是美國麻州家庭自製深盤披薩（加番茄糊與少許醬油），非台灣醬料/調味場景，主體錯誤）'
 translatedFrom: 'Food/台灣醬料與調味.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:80c0f5a5b4a4fc5f'
 sourceBodyHash: 'sha256:165e3d5c431f4c83'
-translatedAt: '2026-09-09T19:34:15+08:00'
+translatedAt: '2026-12-16T21:47:41.511441+00:00'
 ---
 
 # Salsas y condimentos de Taiwán

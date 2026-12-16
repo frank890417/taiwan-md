@@ -1,15 +1,15 @@
 ---
-title: 'OPEN Xiao Jiang: un perro cósmico que convierte la tienda de conveniencia en un escenario de personajes'
-description: 'OPEN Xiao Jiang, que debutó en 2005, pasó de ser un regalo por puntos de 7-ELEVEN y un envase de palomitas a aparecer en tiendas temáticas, carreras, desfiles de globos gigantes, colaboraciones benéficas y licencias cruzadas de marcas. Cuando la relación entre los personajes Xiao Tao y el conejo Xueling Bobo cambió, también generó controversia entre los fans sobre el estilo artístico, las proporciones y la memoria de la marca. Este artículo investiga la configuración oficial, los eventos públicos y los informes verificables, separando los hechos de las observaciones de los fans.'
+title: 'OPEN Little General: El perro espacial que convirtió las tiendas de conveniencia en un escenario de personajes'
+description: 'El perro espacial OPEN Little General de 7-ELEVEN comenzó en 2005 a través de carteles promocionales, regalos por acumulación de puntos y envoltorios de palomitas, expandiéndose gradualmente hacia tiendas temáticas, carreras populares, desfiles de globos gigantes, juegos móviles y la película OPEN! OPEN!. A través de OPEN!CARES, entre 2010 y 2019, visitó más de 100 hospitales y brindó apoyo a más de 7,000 niños enfermos. Después de 2023, su principal compañero cambió de Xiao Tao a la coneja Xue Ling Bobo, lo que generó controversia entre los fans sobre la relación entre los personajes y el estilo artístico; veinte años de expansión transmedia ponen a prueba cómo renovarse sin perder la esencia de su identidad.'
 category: 'Culture'
 subcategory: '品牌與角色'
 tags:
   [
-    'OPEN Xiao Jiang',
+    'OPEN Little General',
     'OPEN General',
     'OPEN-chan',
     '7-ELEVEN',
-    'IP de marca',
+    'Propiedad Intelectual de Marca',
     'Tienda de conveniencia',
   ]
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/openchan.md'
-sourceCommitSha: 'b2dd345088'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:62f6fd495af53008'
 sourceBodyHash: 'sha256:c1b9c7e5ddcd77c5'
-translatedAt: '2026-12-10T06:17:21.539301+00:00'
+translatedAt: '2026-12-16T21:58:31.878896+00:00'
 ---
 
 > **Resumen en 30 segundos:** OPEN小將 no es simplemente una mascota impresa en productos, sino un sistema de personajes que Uni-President Convenience Store ha operado a largo plazo desde 2005: un perro cósmico del planeta OPEN que puede usar la «magia OPEN» para abrir cualquier cosa, a cuyo lado están su hermana Please 美眉, su rival LOCK, la pequeña Tao rosa que está enamorada de él en secreto, así como Gato Código de Barras, Pequeño Chikuwa y Pequeño Rouzong. Desde los primeros regalos promocionales, envases de alimentos y actividades de acumulación de puntos, la familia OPEN entró gradualmente en tiendas temáticas, carreras a pie, desfiles de globos gigantes, colaboraciones benéficas y licencias cruzadas de marca. Cuando la coneja de nieve Bobo se unió al contenido principal compartido, los fans comenzaron a preguntarse: ¿hasta qué punto puede actualizarse un personaje sin perder la apariencia original por la que fue recordado?

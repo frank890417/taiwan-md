@@ -1,14 +1,14 @@
 ---
 title: 'Cultura del marisco en Taiwán'
-description: 'Marisco fresco directo del puerto, cultura de restaurantes de mariscos, tortilla de ostras y otros platos marinos que muestran el carácter insular de Taiwán, rodeado de mar por los cuatro lados, y su rica tradición culinaria de mariscos'
+description: 'En la mesa de esta isla rodeada de mar, desde las subastas gestuales en los mercados de pescado al amanecer hasta la oyen de ostras en las planchas de los mercados nocturnos, el sabor del mar llega directamente mediante una cadena corta de "del puerto al plato". En la costa oeste de Taiwán se han cultivado ostras durante cientos de años, con zonas productoras como Budai, Anping y Taixi; por otro lado, la temporada del atún de aleta azul en Donggang va de mayo a julio, donde un ejemplar de cientos de kilos puede alcanzar decenas de miles de NT$. En los restaurantes de mariscos, el producto se prepara al momento desde acuarios con animales vivos; la calamar pequeño y el calamar transparente son delicias populares y económicas, mientras que el cultivo de mero se exporta a Hong Kong y China continental. Esta filosofía culinaria centrada en la "frescura" también debe enfrentar el desafío de la sostenibilidad de los recursos marinos.'
 date: 2026-03-20
 category: 'Food'
 tags:
   [
-    'marisco',
+    'mariscos',
     'puerto pesquero',
     'cultura insular',
-    'tortilla de ostras',
+    'omelet de ostras',
     'cocina de mariscos',
   ]
 subcategory: '食材與調味'
@@ -17,7 +17,7 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: 'Mercado de pescado turístico de Kianziding en Keelung'
+imageAlt: 'Mercado turístico de pescado de Kanziding en Keelung'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -25,10 +25,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:40+08:00'
+translatedAt: '2026-12-16T21:43:01.830847+00:00'
 ---
 
 # Cultura del marisco en Taiwán

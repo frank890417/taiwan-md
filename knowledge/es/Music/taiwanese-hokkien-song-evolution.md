@@ -1,18 +1,18 @@
 ---
-title: 'La evolución de la canción en taiwanés de Taiwán: de las «canciones de tíos» a la nueva favorita de los hipsters, una inversión de identidad'
-description: 'Rastrea la evolución de la canción en taiwanés de Taiwán desde la era del nakashi, Hong Yi-feng y Jody Chiang hasta las nuevas generaciones de bandas como EggPlantEgg y Sorry Youth, explorando cómo la música en taiwanés ha recuperado el reconocimiento de las generaciones jóvenes.'
+title: "Evolución de las canciones en taiwanés: del 'canto de abuelo' al nuevo fenómeno cultural"
+description: 'La música popular en taiwanés comenzó con los cantantes ambulantes de Nakasi tras la guerra; Hung Yi-feng llevó el canto callejero a la industria discográfica y Wen Xia dejó clásicos a través de su composición. En 1972, los programas de televisión en taiwanés estaban limitados a una hora diaria y solo permitían dos canciones en este idioma; en 1976, la Ley de Radiodifusión y Televisión exigió una reducción anual del uso de dialectos, pero las festividades de templos y los cantantes ambulantes mantuvieron viva la tradición. Jody Chiang alcanzó la fama con "La costa de la despedida" y en 2005 ganó el primer premio al mejor álbum en taiwanés en los Golden Melody Awards con "Amando". Actualmente, grupos como EggPlantEgg, Pasia Boyz y Collage atraen a los jóvenes mediante el rock, la electrónica y el collage multilingüe, transformando las antiguas "canciones de abuelo" en un lenguaje creativo de identidad cultural.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'canción en taiwanés',
-    'nakashi',
-    'Hong Yi-feng',
+    'canciones en taiwanés',
+    'Nakasi',
+    'Hung Yi-feng',
     'Jody Chiang',
     'EggPlantEgg',
-    'Sorry Youth',
-    'Cola Kai',
-    'Premios Golden Melody',
+    'Pasia Boyz',
+    'Collage',
+    'Golden Melody Awards',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-10-03T04:11:35+08:00'
+translatedAt: '2026-12-16T22:57:49.597578+00:00'
 ---
 
 # La evolución de la canción en taiwanés de Taiwán: de las «canciones de tíos» a la nueva favorita de los hipsters, una inversión de identidad
