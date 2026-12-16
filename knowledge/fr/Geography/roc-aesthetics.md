@@ -1,17 +1,17 @@
 ---
-title: 'Esthétique de la République de Chine : Des drapeaux municipaux aux enseignes de rue, comment une île transforme la vie en puzzle visuel'
-description: "De la vue de rue et de l'architecture aux drapeaux municipaux, en passant par les enseignes et le design public, nous interrogeons la formation de l'esthétique de la République de Chine et pourquoi il est réducteur de réduire Taïwan à la seule laideur."
+title: "L'esthétique de la République de Chine : des drapeaux des comtés et villes aux enseignes de coin de rue, comment une île transforme la vie en puzzle visuel"
+description: "Étiquette satirique d'Internet, l'« esthétique de la République de Chine » n'est pas une classification officielle du gouvernement, mais un cadre de regard composé d'enseignes à haute saturation, de fenêtres à barreaux, de surélévations de toits, de fils électriques denses et de drapeaux des comtés et villes. Derrière elle se trouvent les besoins de logement d'après-guerre, la concurrence commerciale, l'autonomie locale et le système d'appels d'offres, qu'on ne saurait résumer par le seul terme « laid ». Après la démolition de la rampe du pont Zhongxiao en 2016, la porte du Nord a rénové ses enseignes grâce à la participation communautaire ; en 2024, le quartier commercial Guohua-You'ai de Tainan a remplacé 41 enseignes, tandis que le projet de design de campus est promu depuis 2019. L'enjeu des paysages de rue réside dans qui décide de l'apparence de la ville, et dans la capacité des règles à laisser les territoires continuer à s'exprimer."
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
-    'Vue de rue',
+    'Paysage de rue',
     'Design urbain',
-    'Drapeaux municipaux',
+    'Drapeaux des comtés et villes',
     'Enseignes',
     'Design public',
     'Éducation esthétique',
-    'Secteur de la Université Nationale du Nord',
+    'Zone spéciale de Beida',
     'Esthétique de la République de Chine',
   ]
 subcategory: '城市與人文地理'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-05T15:27:51.579854+00:00'
+translatedAt: '2026-12-16T05:47:36.102143+00:00'
 ---
 
 Le 15 octobre 2024, le Ministère de l'Économie a publié les résultats de la rénovation des enseignes du quartier commercial Youai de Guohua à Tainan, remplaçant au total 41 nouvelles enseignes de magasins. [^1] En 2016, le ramp d'accès du pont de Zhongxiao à Taipei a été démoli, permettant à la Porte Nord (Beimen) de réapparaître enfin sous le viaduc, tandis que les rues et les enseignes environnantes ont commencé à être réorganisées. [^2] Le 29 février 2024, le gouvernement municipal de Nouveau Taipei a approuvé la deuxième révision globale du plan détaillé de la zone spécifique de la communauté de l'Université de Taipei. [^3]

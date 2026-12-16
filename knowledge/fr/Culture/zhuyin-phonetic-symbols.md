@@ -1,29 +1,29 @@
 ---
-title: 'Les symboles zhuyin : le code propre à Taïwan'
-description: "Le seul système de romanisation encore utilisé au quotidien dans le monde — comment les symboles zhuyin, nés il y a un siècle d'une simplification de caractères anciens, sont devenus le code partagé de 23 millions de personnes"
+title: 'Zhuyin : le code scriptural unique de Taiwan'
+description: "Système de transcription phonétique quotidien de Taiwan, le Zhuyin a pris forme lors de la Conférence sur l'unification de la prononciation de 1913, a été officiellement publié en 1918, et a été renommé de « alphabet phonétique » à son nom actuel en 1930. Les 37 symboles sont composés selon la structure phonétique du chinois, issus de la simplification de caractères chinois anciens ; après la promotion du pinyin en Chine continentale en 1958, Taiwan est devenu la seule région au monde où il est encore largement utilisé au quotidien. C'est l'initiation à l'écriture durant les 10 premières semaines de la première année d'école primaire, la méthode de saisie Zhuyin est également la principale méthode de saisie du chinois à Taiwan ; du langage internet au design culturel et créatif, il est passé d'un outil de transcription phonétique à un code commun porteur de mémoire collective et d'identité culturelle."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '語言與文字'
 tags:
   [
-    'zhuyin',
-    'langue',
-    'éducation',
-    'identité culturelle',
-    'méthode de saisie',
-    'ㄅㄆㄇ',
+    'Zhuyin',
+    'Langue',
+    'Éducation',
+    'Identité culturelle',
+    'Méthode de saisie',
+    'Bopomofo',
   ]
+subcategory: '語言與文字'
+author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
+featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: true
 translatedFrom: 'Culture/注音符號.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:60ed5696349fd181'
 sourceBodyHash: 'sha256:220255acfc6a8977'
-translatedAt: '2026-05-20T05:08:34+08:00'
-difficulty: 'beginner'
+translatedAt: '2026-12-16T05:33:16.697198+00:00'
 ---
 
 # Les symboles zhuyin : le code propre à Taïwan

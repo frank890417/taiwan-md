@@ -1,31 +1,32 @@
 ---
-title: "LINE : l'infrastructure numérique taïwanaise née d'une catastrophe sismique"
-description: "LINE affiche un taux de pénétration supérieur à 93 % à Taïwan. Ayant commencé par remplacer MSN comme messagerie, il s'est transformé en une porte d'entrée unique regroupant paiement, services financiers, communications officielles et « images de bonne intention », devenant ainsi une infrastructure numérique centrale de la société taïwanaise."
+title: "LINE : l'« infrastructure numérique » de Taïwan née du séisme"
+description: "Un logiciel de communication né du séisme, LINE est né de la nécessité de communiquer après le grand séisme de l'Est du Japon en 2011, et est entré à Taïwan la même année. En 2013, lorsque MSN a cessé ses services et que WhatsApp est devenu payant, LINE s'est imposé grâce à sa gratuité et à sa stratégie de localisation. Aujourd'hui, le taux de pénétration parmi la population taïwanaise âgée de 15 à 65 ans atteint 93 %, des images pour aînés et groupes administratifs à LINE Pay et LINE Bank, il est devenu une porte d'entrée de la vie quotidienne ; en 2014, le marché des créateurs originaux a également stimulé l'économie des autocollants. Cependant, lorsqu'un logiciel commercial assume le rôle d'infrastructure, les fausses informations, le vol de comptes et le monopole de la plateforme font de sa sécurité et de sa dimension publique des enjeux que la société ne peut éluder."
 date: 2026-04-30
-author: 'Taiwan.md Contributors'
-category: Lifestyle
+category: 'Lifestyle'
 tags:
   [
-    'messagerie instantanée',
-    'vie numérique',
+    'Logiciel de communication',
+    'Vie numérique',
     'LINE Pay',
     'LINE Bank',
-    'culture taïwanaise',
-    'monopole',
-    "sécurité de l'information",
-    'héritage numérique',
+    'Culture taïwanaise',
+    'Monopole',
+    "Sécurité de l'information",
+    'Patrimoine numérique',
   ]
-readingTime: 15
+subcategory: '城市生活'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
+readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Lifestyle/LINE.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Lifestyle/LINE.md'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:e36f0dcb06bdb5d7'
 sourceBodyHash: 'sha256:45c225df72a18f73'
-translatedAt: 2026-05-02T01:17:16+08:00
-featured: false
+translatedAt: '2026-12-16T05:18:14.279042+00:00'
 ---
 
 > **En 30 secondes :** LINE est une application de messagerie née au Japon après le séisme du 11 mars 2011 (séisme de Tōhoku). Lancée la même année à Taïwan, elle a profité de l'arrêt de MSN et du passage à un modèle payant de WhatsApp en 2013 pour s'imposer comme le leader incontesté. Aujourd'hui, son taux de pénétration atteint 93 % chez les 15-65 ans à Taïwan. Des conversations familiales aux « images de bonne intention » (長輩圖, images de vœux envoyées par les aînés), des groupes de travail officiels à LINE Pay et LINE Bank, l'application est devenue une véritable « infrastructure numérique ». Mais cette dépendance massive s'accompagne de controverses : désinformation, piratage de comptes, publicités envahissantes, héritage numérique et position monopolistique, autant de questions qui obligent la société à reconsidérer la dimension publique de ce logiciel commercial.

@@ -1,31 +1,31 @@
 ---
-title: 'Justice environnementale et conflits NIMBY à Taïwan'
-description: "Examen des inégalités dans la répartition des charges environnementales à Taïwan, des conflits de type NIMBY liés aux incinérateurs, aux déchets nucléaires et à l'industrie pétrochimique, analyse des problèmes d'inégalité environnementale et des enjeux de justice sociale"
+title: 'Justice environnementale et controverses NIMBY à Taïwan'
+description: "La répartition des risques environnementaux lie les conflits de type NIMBY (Not In My Backyard) concernant les incinérateurs, les déchets nucléaires et l'industrie pétrochimique à Taïwan. Dans les années 1990, la politique d'« un incinérateur par comté/ville » a déclenché des protestations ; en 1982, sous couvert d'une « usine de conserves de poisson », Taipower a installé un site de stockage de déchets radioactifs de faible activité sur l'île de Lanyu, entraînant 40 ans de lutte du peuple Tao, alors que les déchets nucléaires attendent toujours d'être évacués ; la production annuelle de CPC dépasse les NT$2 billions, tandis que les résidents locaux supportent la pollution et les risques sanitaires. La question n'est pas seulement de savoir où construire ces installations, mais aussi de savoir qui en profite, qui en assume le coût, et si les populations vulnérables peuvent être informées et participer aux processus décisionnels."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '社會運動'
 tags:
   [
     'justice environnementale',
     'effet NIMBY',
     'inégalité environnementale',
     'justice sociale',
-    'incinérateurs',
+    'incinérateur',
     'déchets nucléaires',
     'industrie pétrochimique',
   ]
-readingTime: 13
+subcategory: '社會運動'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-07-14T16:51:04Z'
+translatedAt: '2026-12-16T05:16:02.638477+00:00'
 ---
 
 # Justice environnementale et conflits NIMBY à Taïwan

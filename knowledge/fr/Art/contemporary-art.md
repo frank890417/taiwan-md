@@ -1,6 +1,6 @@
 ---
-title: "L'art contemporain taïwanais"
-description: "Du Musée des beaux-arts de Taipei à la Biennale de Venise, le pavillon de Taïwan, l'art contemporain taïwanais occupe une place unique sur la scène mondiale"
+title: 'Art contemporain de Taïwan'
+description: "Un écosystème artistique en pleine effervescence depuis la levée de la loi martiale. De l'ouverture du Musée d'art moderne de Taipei en 1983 à l'essor des espaces alternatifs, les artistes taïwanais explorent les thématiques politiques, ethniques et de genre à travers leurs expériences du colonialisme, de la loi martiale et de la démocratisation. Depuis 1995, Taïwan participe régulièrement à la Biennale de Venise, bien qu'en 2003, en raison de l'intervention de la Chine, elle ait dû présenter des expositions parallèles. En 2022, l'œuvre VR de Hsin-Chien Huang, « Samsara », a reçu un prix d'honneur au Prix Ars Electronica de Linz. La technologie des semi-conducteurs nourrit la création de nouveaux médias, tandis que les connexions austronésiennes et les tendances de décentralisation affaiblissent l'hégémonie de Taipei, faisant du traumatisme historique un langage pour dialoguer avec le monde."
 date: 2026-03-17
 category: 'Art'
 tags: ['art', 'contemporain', 'culture', 'musées']
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-19T11:59:05+08:00'
+translatedAt: '2026-12-16T05:39:41.301986+00:00'
 ---
 
 # L'art contemporain taïwanais

@@ -1,15 +1,15 @@
 ---
-title: "Le TGV de Taïwan : de l'expérience financière BOT au quotidien du corridor occidental"
-description: "Le TGV de Taïwan n'a pas seulement réduit le trajet Taipei-Kaohsiung à une heure et demie, c'est aussi une expérience institutionnelle passant du BOT privé à la prise en charge publique ; sa transformation du corridor occidental dépend encore des finances, des correspondances et des quartiers-gares."
+title: "Taiwan High Speed Rail : de l'expérience financière BOT au quotidien du corridor ouest"
+description: "Artère de transport de l'ouest, le Taiwan High Speed Rail a commencé à fonctionner en janvier 2007 entre Banqiao et Zuoying, avant l'ouverture de toute la ligne en mars. Longue de 345 km, le trajet entre Taipei et Kaohsiung prenait environ 90 minutes avec un seul arrêt au début du service. Il s'agit également d'une vaste expérience BOT : signé en 1998, le projet a obtenu une concession de financement, de construction et d'exploitation de 35 ans. Les prévisions de trafic initiales erronées ont engendré des pressions financières ; en 2000, le fournisseur du système central est passé d'Eurotrain à l'alliance Taiwan Shinkansen, et le modèle 700T a été adapté aux conditions taïwanaises. Le HSR permet désormais des allers-retours quotidiens entre les villes, mais la capacité de la vitesse à s'intégrer réellement dans la vie quotidienne dépendra des correspondances, du développement des zones de gares et de la connectivité avec les centres-villes."
 date: 2026-08-20
 category: 'Lifestyle'
 tags:
   [
-    'TGV de Taïwan',
-    'chemin de fer à grande vitesse',
+    'Taiwan High Speed Rail',
+    'train à grande vitesse',
     'BOT',
     'transport',
-    "vie quotidienne d'une journée",
+    'zone de vie quotidienne',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
@@ -32,10 +32,10 @@ sporeLinks:
     date: '2026-04-19'
     url: 'https://x.com/taiwandotmd/status/2045793882970227009'
 translatedFrom: 'Lifestyle/台灣高鐵.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:4ac40ba7a55e456a'
 sourceBodyHash: 'sha256:7526ec4c044a5e8d'
-translatedAt: '2026-11-28T20:54:06.655239+00:00'
+translatedAt: '2026-12-16T05:14:04.532552+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En janvier 2007, le TGV de Taïwan débute son service commercial entre Banqiao et Zuoying ; en mars de la même année, la ligne complète Taipei-Kaohsiung entre en exploitation, transformant les 345 km du corridor occidental en un aller-retour quotidien. Son autre visage est celui du BOT, des prévisions de trafic erronées et de la pression financière : le TGV a raccourci le temps entre les villes, mais n'a pas automatiquement effacé la distance entre les gares et les centres-villes ; la capacité des quartiers-gares à faire naître une nouvelle vie urbaine dépend encore des correspondances, du foncier et de la liaison avec les centres-villes.[^1] [^2] [^3]

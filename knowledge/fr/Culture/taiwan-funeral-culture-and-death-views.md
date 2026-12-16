@@ -1,30 +1,30 @@
 ---
-title: 'La culture funéraire à Taïwan et les conceptions de la vie et de la mort'
-description: 'Des pleurs monnayés de la "pleureuse professionnelle" aux jardins de cendres de Yong-Ai Yuan — Taïwan a mis cinquante ans pour passer de l''inhumation à la crémation, puis dix ans de plus pour troquer le columbarium contre les racines d''un arbre.'
+title: 'Culture funéraire et conception de la vie et de la mort à Taïwan'
+description: "La révolution silencieuse des rites funéraires à Taïwan, passant du feng shui et de l'inhumation traditionnelle, au ramassage d'ossements et aux pleurs de la fille exemplaire Hakoto, vers la crémation et les sépultures écologiques naturelles. Dans les années 1970, le gouvernement a promu la crémation pour des raisons de santé publique et de manque de terres, atteignant un taux de crémation de 98,7 % en 2019. En 2009, le maître monastique Sheng Yen a introduit l'inhumation sous les arbres (sans avis de décès, sans tombeau ni stèle), faisant entrer les sépultures écologiques dans le courant dominant ; en 2017, les sépultures écologiques ont dépassé l'inhumation traditionnelle pour la première fois avec 9 135 cas, dépassant les 140 000 personnes cumulées fin 2023. Alors que le faste n'est plus la seule preuve de piété filiale, le droit de décider du mode de sépulture passe de la famille à l'individu, et l'adieu cesse d'être une démonstration pour les vivants pour devenir un départ paisible pour le défunt."
 date: 2026-04-08
+category: 'Culture'
 tags:
   [
     'funérailles',
     'sépulture écologique',
-    'rites funèbres',
-    'pleureuse professionnelle',
-    'Qingming',
-    'conception de la mort',
+    'funérailles',
+    'Hakoto',
+    'festival Qingming',
+    'conception de la vie et de la mort',
   ]
 subcategory: 'Culture'
-category: 'Culture'
 author: 'Taiwan.md'
 featured: false
-readingTime: 13
 lastVerified: 2026-04-08
+lastHumanReview: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣殯葬文化與生死觀.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:c4dd3375c0cfa0a5'
 sourceBodyHash: 'sha256:a20df4f3c36414b3'
-translatedAt: '2026-06-16T17:19:04Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T05:28:34.740517+00:00'
 ---
 
 > **En 30 secondes :** En 2009, le maître bouddhiste Shengyan s'éteint et laisse un testament d'une sobriété saisissante : « Pas de faire-part, pas de tombe, pas de stèle. » Ses cendres sont enfouies sous un arbre, sans inscription. Cette année-là, le taux de crémation à Taïwan frôle déjà 90 % — et en 2024, il atteint 98,7 %, laissant l'inhumation presque anecdotique. Des cortèges funèbres rythmés par des danseuses sur camion-podium aux familles qui répandent silencieusement des cendres dans le jardin de Yong-Ai Yuan : la manière dont Taïwan affronte la mort se réinvente à la vitesse d'une génération.

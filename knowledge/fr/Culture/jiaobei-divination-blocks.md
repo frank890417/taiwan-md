@@ -1,9 +1,9 @@
 ---
-title: 'Le *Jiàobēi* : entendre la voix des divinités derrière une probabilité de 50 %'
-description: "De la persévérance de l'artisan Huang Yi-xun à Kaohsiung jusqu'à la légende des 20 *shèngbāo* consécutifs au temple Cítiān à Pingtung, exploration de la ferveur et du hasard dans la communication entre Taïwan et le divin."
+title: 'Jiaobei : derrière la probabilité de 50 %, entendre la voix des divinités'
+description: "Rituel populaire de communication entre humains et dieux, une paire de coupes de divination en demi-lune répond aux fidèles par le shengjiao, xiaojiao et yinjiao ; l'artisan de Chiayi Huang Yixun insiste pour fabriquer les jiaobei à partir de têtes de bambou épineux, de la récolte, l'exposition au soleil, le séchage à l'ombre jusqu'à la découpe, cela prend plusieurs années, portant le sens de « laisser la vertu ». Le centre de gravité des coupes fait que la face plate a une probabilité légèrement plus élevée de se retrouver vers le haut, le shengjiao tombe environ entre 50 % et 52 % ; le concours de jiaobei 2026 du temple Caitian de Guilai à Pingtung met au défi 20 shengjiao consécutifs pour un prix de NT$3 million, le record actuel n'est que de 17. La science peut expliquer la probabilité et le fait que les coupes se tiennent debout, mais la foi accueille l'anxiété des gens face aux décisions comme le déménagement, le mariage, etc., faisant du son net de l'impact au sol une affirmation pour continuer d'avancer."
 date: 2026-03-27
 category: 'Culture'
-tags: ['Croyances populaires', 'Artisanat traditionnel', 'Jiàobēi']
+tags: ['Croyances populaires', 'Artisanat traditionnel', 'Jiaobei']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/擲筊.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f8a1e86f13d5a657'
 sourceBodyHash: 'sha256:ef724755039c89a7'
-translatedAt: '2026-08-04T17:32:12+08:00'
+translatedAt: '2026-12-16T05:41:45.378276+00:00'
 ---
 
 > **Aperçu en 30 secondes :**
