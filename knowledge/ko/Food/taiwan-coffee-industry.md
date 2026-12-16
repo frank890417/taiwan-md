@@ -1,6 +1,6 @@
 ---
-title: '타이완 커피 산업'
-description: '1884년 더지양행(德記洋行)의 묘목 100그루부터 2024년 제1회 CoE 엑설런스 컵까지, 한 섬이 140년 만에 연간 4.3만 톤을 수입하는 커피 왕국을 건설한 과정'
+title: '대만 커피 산업'
+description: "커피콩을 거의 생산하지 않는 소비 강국으로, 연간 약 800톤의 토종 커피콩을 생산하지만 수입량은 43만 톤에 달해 비중이 단 1.8%에 불과합니다. 1884년 덕기양행(德記洋行)이 묘목 100그루를 도입한 이래 1942년 재배 면적이 1,000헥타르에 육박했다가, 2024년 세계 17번째로 '컵 오브 엑설런스(Cup of Excellence)'를 개최하는 국가가 되기까지 140년간 미각 진화의 길을 걸어왔습니다. 2016년 우쩌린(吳則霖)이 대만인 최초로 월드 커피 마스터스 챔피언이 되었고, 루이사(Louisa Coffee)가 2019년 매장 수에서 스타벅스를 추월했으며, 세븐일레븐의 시티 카페(City Cafe)는 이미 2015년에 연간 2억 8천만 잔을 판매했습니다. 대만 전역에서 한 해 28억 5천만 잔이 소비됩니다. 소비력이 곧 생산력이요, 미각이 곧 경쟁력입니다."
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -8,9 +8,9 @@ tags:
     '커피',
     '구컹 커피',
     '아리산 커피',
-    'Simple Kaffa',
-    '제3의 물결 커피',
-    'Cup of Excellence',
+    '심플 카파',
+    '서드 웨이브 커피',
+    '컵 오브 엑설런스',
     '편의점 커피',
   ]
 subcategory: '飲品文化'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: true
 translatedFrom: 'Food/台灣咖啡產業.md'
-sourceCommitSha: '2ce8b5e2a9'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:62e19be116816b0d'
 sourceBodyHash: 'sha256:4c6edcaca7eb6ea9'
-translatedAt: '2026-12-15T08:55:20+08:00'
+translatedAt: '2026-12-16T16:00:47.455245+00:00'
 ---
 
 # 타이완 커피 산업
