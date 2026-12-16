@@ -1,16 +1,16 @@
 ---
 title: 'Budaya dan Bahasa Hakka'
-description: 'Sebuah kelompok pada 1988 memakai foto Sun Yat-sen yang diberi masker dalam demonstrasi, hanya untuk merebut hak berbicara bahasa ibu—mereka menang, tetapi bahasa itu tetap hilang'
+description: 'Sebuah eksperimen bertahan hidup selama tiga ratus tahun; pada tahun 1988, hampir sepuluh ribu orang Hakka turun ke jalan membawa foto Sun Yat-sen yang mengenakan masker untuk menuntut "Kembalikan Bahasa Ibu kami". Lima tahun kemudian, ketentuan pembatasan dialek dalam Undang-Undang Penyiaran dan Televisi dihapuskan, dan tiga puluh tahun kemudian, bahasa Hakka menjadi bahasa nasional. Survei tahun 2021 menunjukkan bahwa dari 4,669 juta orang yang mengidentifikasi diri sebagai etnis Hakka, hanya tersisa 38,3% yang dapat berbicara bahasa Hakka, namun kemampuan mendengar remaja usia 13 hingga 18 tahun mengalami kenaikan untuk pertama kalinya dalam 20 tahun terakhir. Dari demokrasi sementara di Liudui dan semangat ''Hardneck'' (Yìngjǐng) yang berubah dari ejekan menjadi medali politik, hingga Lin Sheng-xiang yang menyanyikan bahasa Hakka menjadi lagu rock pemenang Golden Melody Awards, pada akhirnya muncul sebuah pertanyaan yang tidak berani dijawab oleh siapa pun: Apakah budaya Hakka tanpa bahasanya masih bisa disebut sebagai budaya Hakka?'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Hakka',
-    'bahasa',
-    'budaya',
-    'semangat keras kepala',
+    'Bahasa',
+    'Budaya',
+    'Semangat Hardneck',
     'Liudui',
-    'Gerakan Kembalikan Bahasa Ibuku',
+    'Gerakan Kembalikan Bahasa Ibu',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-07-29T00:43:06+08:00'
+translatedAt: '2026-12-16T08:16:55.411313+00:00'
 ---
 
 # Budaya dan Bahasa Hakka

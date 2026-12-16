@@ -1,10 +1,16 @@
 ---
-title: 'Tradisi Musik Suku Asli Taiwan'
-description: 'Menjelajahi budaya musik kaya 16 suku asli Taiwan, dari nyanyian kuno hingga alat musik tradisional, menyaksikan ribuan tahun warisan budaya'
+title: 'Tradisi Musik Pribumi Taiwan'
+description: 'Musik pribumi Taiwan dikembangkan oleh 16 kelompok etnis yang berbeda, dengan lagu sebagai elemen utamanya. Pasibutbut dari suku Bunun menghasilkan delapan nada harmonik melalui paduan suara empat bagian, yang mengejutkan dunia internasional saat diajukan ke UNESCO oleh akademisi Jepang, Takao Kurosawa, pada tahun 1952; suling hidung pipa ganda suku Paiwan hanya boleh dimainkan oleh pria bangsawan, dan bunyi alu suku Tao telah bertransformasi dari lagu penumbuk millet menjadi seni pertunjukan. Melalui proses urbanisasi dan hilangnya bahasa, upaya revitalisasi terus berlanjut hingga saat ini, di mana A Bao memenangkan Album Terbaik Tahun Ini pada Golden Melody Awards 2020 melalui album elektronik berbahasa asli sukunya, "kinakaian: Lidah Ibu". Sebagai tempat asal rumpun Austronesia, punahnya setiap lagu kuno merupakan sebuah keheningan dalam cara unik untuk memahami dunia.'
 date: 2026-03-18
 category: 'Music'
 tags:
-  ['Suku asli', 'musik tradisional', 'warisan budaya', 'alat musik', 'upacara']
+  [
+    'Pribumi',
+    'Musik Tradisional',
+    'Warisan Budaya',
+    'Instrumen Musik',
+    'Upacara Adat',
+  ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
 featured: true
@@ -13,10 +19,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 12
 translatedFrom: 'Music/台灣原住民音樂傳統.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:c9aa499e9c84c71a'
 sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-08-03T21:46:29+08:00'
+translatedAt: '2026-12-16T08:13:40.209272+00:00'
 ---
 
 # Tradisi Musik Suku Asli Taiwan

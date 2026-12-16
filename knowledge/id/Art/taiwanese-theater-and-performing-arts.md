@@ -1,6 +1,6 @@
 ---
-title: 'Teater dan Seni Pertunjukan Taiwan: Bagaimana Pulau Kecil Mengguncang Panggung Dunia'
-description: 'Bagaimana seorang pemuda sastra berusia 26 tahun menciptakan grup tari kontemporer pertama berbahasa Tionghoa, dan bagaimana para aktor Beijing Opera membuat Shakespeare berbicara dalam bahasa Tionghoa'
+title: 'Teater dan Seni Pertunjukan Taiwan'
+description: 'Dari Cloud Gate Dance Theatre hingga Weiwuying, teater Taiwan membuktikan bahwa pulau kecil pun dapat menciptakan seni kelas dunia. Pada tahun 1973, Lin Hwai-min, seorang pemuda sastra berusia 26 tahun, mendirikan Cloud Gate Dance Theatre, kelompok tari kontemporer pertama di masyarakat berbahasa Mandarin, yang selama 50 tahun telah tampil lebih dari 1.700 kali di lebih dari 200 panggung global; pada tahun 1986, Wu Hsing-kuo membuat Shakespeare berbicara dalam bahasa Mandarin melalui opera Peking "City of Desire", menjadikan taipei Performance Arts Center (Two Stages) dan Contemporary Legend Theatre sebagai satu-satunya kelompok Taiwan yang masuk ke tiga festival seni terbesar di dunia; Lanling Theatre menyalakan api teater kecil sebelum pencabutan darurat, sementara National Taiwan Symphony Orchestra dan Weiwuying melengkapi peta gedung pertunjukan di utara dan selatan. Keberhasilan mereka bukanlah peniruan, melainkan perpaduan.'
 date: 2026-03-22
 category: 'Art'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-07-26T21:33:21+08:00'
+translatedAt: '2026-12-16T08:07:09.377404+00:00'
 ---
 
 # Teater dan Seni Pertunjukan Taiwan: Bagaimana Pulau Kecil Mengguncang Panggung Dunia

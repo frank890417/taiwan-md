@@ -1,11 +1,11 @@
 ---
-title: 'Etika Kebun Binatang dan Hewan Pertunjukan'
-description: 'Dari gajah di dalam kandang besi hingga dinding ubur-ubur di Xpark—Taiwan sedang mendefinisikan ulang hubungan antara manusia dan hewan yang dipamerkan'
+title: 'Kebun Binatang dan Etika Hewan Pertunjukan'
+description: 'Isu hewan pertunjukan di Taiwan sedang melewati revolusi pemikiran terbesar dalam seratus tahun terakhir: mulai dari pameran kandang besi di Yuanshan pada tahun 1914, renovasi "tanpa kandang" di Kebun Binatang Hsinchu pada tahun 2019, hingga kontroversi kesejahteraan yang dipicu oleh pembukaan Xpark pada tahun 2020. Hanya tersisa dua operator pertunjukan paus dan lumba-lumba di seluruh Taiwan dengan izin yang akan berakhir pada tahun 2026; Farglory bertransformasi menjadi basis perlindungan lumba-lumba, sementara Yehliu membiakkan lumba-lumba kecil pada tahun 2024 namun hanya dikenakan denda NT$10.000. Sejak penetapan "Peraturan Manajemen Pertunjukan Hewan" pada tahun 2016, jumlah pemeriksa kesejahteraan hewan di seluruh Taiwan kurang dari 20 orang, dan secara hukum hewan masih dianggap sebagai "barang" — transisi dari kurungan menuju koeksistensi menguji bagaimana Taiwan memperlakukan makhluk hidup yang dipamerkan.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Kebun binatang',
+    'kebun binatang',
     'hewan pertunjukan',
     'kesejahteraan hewan',
     'Xpark',
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:14+08:00'
+translatedAt: '2026-12-16T08:26:04.485697+00:00'
 ---
 
 # Etika Kebun Binatang dan Hewan Pertunjukan

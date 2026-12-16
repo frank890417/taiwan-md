@@ -1,16 +1,16 @@
 ---
-title: 'Ketika Wabat Menghilang, Kembang Api Menjadi Tradisi: Evolusi Tak Terduga Budaya Festival Taiwan'
-description: 'Sebuah ritual kota kecil untuk memerangi wabat dengan mematikankan kembang api, 140 tahun kemudian menjadi salah satu festival folklor paling berbahaya di dunia'
+title: 'Ketika Wabah Menghilang, Kembang Api Menjadi Tradisi: Evolusi Tak Terduga Budaya Festival Taiwan'
+description: 'Sejarah evolusi tak terduga dari festival di Taiwan; Yanshui Beehive Fireworks berasal dari petasan untuk melawan wabah pada tahun 1885, dan 140 tahun kemudian ditetapkan oleh Discovery sebagai salah satu dari sepuluh festival paling berbahaya di dunia; rute Mazu Dajia terputus dari Meizhou akibat Perang Sino-Jepang Pertama, sehingga setelah beralih ke Xingang, ia menciptakan rute ziarah sembilan hari delapan malam dengan 2 juta partisipan setiap tahunnya; dalam ziarah Baishatun, bahkan rutenya pun diserahkan kepada keputusan Mazu; BBQ Mid-Autumn adalah tradisi baru yang dipopulerkan oleh iklan pada tahun 1980-an, di mana kini 87% keluarga tetap melakukannya. Festival di Taiwan bertahan karena terus mengalami pembaruan.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Festival Tradisional',
     'Folklor',
-    'Perambatan Mazu',
-    'Kunang-kunang',
+    'Ziarah Mazu',
+    'Yanshui Beehive Fireworks',
     'Imlek',
-    'Barbeku pada Kuartal Chine',
+    'BBQ Mid-Autumn',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:3bac2c2faa70bd6e'
-sourceBodyHash: 'sha256:325c4509ad66d26d'
-translatedAt: '2026-11-18T15:46:43.494690+00:00'
+sourceCommitSha: '829e58e3a6'
+sourceContentHash: 'sha256:074571242e474e8e'
+sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
+translatedAt: '2026-12-16T08:49:55.909498+00:00'
 ---
 
 # Ketika Kembang Api Menjadi Tradisi: Evolusi Tak Terduga Budaya Festival Taiwan
@@ -67,33 +67,33 @@ Pada tahun 1980-an, beberapa orang mulai menggabungkan ribuan kunang-kunang menj
 
 > **✦** "140 tahun sebelumnya kembang api dinyalakan untuk bertahan hidup, kini menjadi hiburan yang menantang untuk para petualang. Ketakutan akan kematian berubah menjadi perayaan hidup."
 
-## Jalur Perambatan yang Diubah oleh Perang: 300 Kilometer Jalur Perambatan Mazu di Taiwan
+## Ziarah yang Dialihkan oleh Perang: Rute 300 Kilometer Mazu di Taiwan
 
-### Dari Pulau Melayu ke Kaohsiung: Peran pada Perang Dua Puluh Lima Tahun (1895)
+### Dari Meizhou ke Beigang: Titik Balik Tak Terduga akibat Perang Jiawu
 
-Pada tahun 1730, seorang pendatang dari Pulau Melayu, Chen Yong-Xi, membawa bahan ibadah Mazu ke Kaohsiung, setiap 12 tahun mengirimkan suatu kelompok untuk berdzakir ke Guanghuala. Tradisi perambatan laut ini berlangsung selama lebih dari 150 tahun.
+Pada tahun 1730, Lin Yong-xing dari Meizhou, Fujian, membawa dupa Mazu ke Dajia, dan setiap 12 tahun sekali ia membentuk kelompok untuk kembali ke Aula Chaotian di Meizhou guna melakukan ziarah. Tradisi ziarah lintas laut ini berlangsung selama lebih dari 150 tahun.
 
-Hingga tahun 1895, Perang Dua Puluh Lima Tahun.
+Hingga pecahnya Perang Jiawu pada tahun 1895.
 
-Setelah Taiwan dikasihi kepada Jepang, hubungan politik antara Pulau Melayu dan Taiwan terputus. Pelabuhan Utama di Tainan ditutup, jalur laut terhalang. Mazu di Kaohsiung dipaksa mengubah rute: dari perambatan laut menjadi darat, tujuan perambatannya berubah dari Guanghuala di Pulau Melayu ke Guanghuala di Kaohsiung Utara.
+Setelah Taiwan diserahkan kepada Jepang, hambatan politik lintas selat menyebabkan Pelabuhan Da'an ditutup dan transportasi jalur laut terputus. Ziarah Mazu Dajia terpaksa dialihkan: dari ziarah lintas laut menjadi ziarah darat, dengan tujuan yang berubah dari Meizhou, Fujian, menjadi Kuil Chaotian di Beigang, Yunlin.
 
-### Perubahan pada Tahun 1988: Dari Kaohsiung Utara ke Xinpo
+### Titik Balik Berikutnya pada 1988: Dari Beigang ke Xingang
 
-Pada tahun 1988, Kuil Penguasa di Kaohsiung karena konflik atas keabsahan dengan Guanghuala di Kaohsiung Utara, mengubah lagi rute perambatan—dari Kaohsiung Utara menuju Xinpo di Chiayi. Perubahan ini secara tidak sengaja menciptakan "jalur perambatan 300 kilometer unik Taiwan":
+Pada tahun 1988, karena "perselisihan legitimasi" dengan Kuil Chaotian di Beigang, Kuil Zhenlan di Dajia kembali mengubah rute ziarahnya—dari Beigang menjadi Kuil Fengtian di Xingang, Chiayi. Perubahan ini secara tidak sengaja menciptakan "rute ziarah 300 kilometer" yang unik di Taiwan:
 
-**Rute Perambatan Mazu di Kaohsiung**: Kaohsiung Tengah → Changhua → Yunlin → Xinpo Chiayi, sembilan hari delapan malam, menembus 4 kabupaten dan 21 kecamatan, melewati hampir seratus kuil.
+**Rute Ziarah Mazu Dajia**: Dajia, Taichung → Changhua → Yunlin → Xingang, Chiayi; berlangsung selama sembilan hari delapan malam, melintasi 4 kabupaten/kota dan 21 kecamatan, serta melewati hampir seratus kuil.
 
-### Dari Ratusan Orang ke Dua Ratus Juta Orang: Proyeksi Modern Perambatan
+### Dari 3 Ribu Orang menjadi 2 Juta Orang: Ledakan Modern Ziarah
 
-- **1730-1895 tahun**: Perambatan laut, skala ratusan orang
-- **1900-1988 tahun**: Perambatan darat ke Kaohsiung Utara, ribuan orang
-- **Setelah 1988 tahun**: Rute Xinpo, menarik 200.000 orang setiap tahun
+- **1730–1895**: Ziarah lintas laut, skala ratusan orang.
+- **1900–1988**: Ziarah darat ke Beigang, partisipasi puluhan ribu orang.
+- **Setelah 1988**: Rute Xingang, menarik 2 juta orang setiap tahunnya.
 
-Pada tahun 2009, Organisasi Budaya Tak Berwajah PBB menempatkannya dalam Daftar Warisan Budaya Tak Berwajah Manusia. Discovery Channel menyebutnya sebagai "tiga acara keagamaan terbesar di dunia" (bersamaan dengan Natal di Vatican, dan Hajj di Mekkah).
+Pada tahun 2008, Kementerian Dalam Negeri menetapkan ziarah Mazu Dajia sebagai aset budaya takbenda nasional yang penting. Discovery Channel menyebutnya sebagai salah satu dari "tiga peristiwa keagamaan terbesar di dunia" (setara dengan Misa Natal Vatikan dan Haji Islam di Mekkah).
 
-> **💡 Anda Tahu Apa?**
-> Perambatan Mazu di Beachan masih misterius: tidak ada rute tetap, sepenuhnya ditentukan oleh "petunjuk Mazu".
-> Bentuk "navigasi ilahi" ini menarik banyak penikmat muda, yang berkembang dari 3.000 orang menjadi 100.000 orang dalam 20 tahun.
+> **💡 Tahukah Anda?**
+> Ziarah Mazu Baishatun jauh lebih misterius: tidak memiliki rute tetap, jalur ditentukan sepenuhnya berdasarkan "petunjuk Mazu".
+> "Navigasi kehendak ilahi" ini menarik partisipasi besar dari kaum muda, tumbuh dari 3 ribu orang menjadi 100 ribu orang dalam kurun waktu 20 tahun.
 
 ## Tiga Besar Festival Tengah Tahun dalam Taiwan
 

@@ -1,6 +1,6 @@
 ---
 title: 'Perusahaan Taiwan: Evergreen Marine'
-description: 'Sebuah kapal kargo bekas berusia 15 tahun, 17 tahun kemudian menduduki peringkat pertama dunia——lalu wasiat pendirinya, merobek keberadaan sebuah kekaisaran'
+description: 'Perusahaan pelayaran yang didirikan oleh putra seorang tukang kayu. Pada tahun 1968, Chang Yung-fa memulai bisnisnya dengan sebuah kapal kargo bekas berusia 15 tahun, lalu pada tahun 1975 membuka rute kontainer reguler pertama di Taiwan. Hanya dalam 17 tahun sejak pendiriannya pada 1985, perusahaan ini telah menjadi perusahaan pelayaran kontainer terbesar di dunia. Pada tahun 2021, kapal Ever Given kandas di Terusan Suez selama enam hari yang menyebabkan 422 kapal terjebak; pada tahun yang sama, biaya pengiriman yang melonjak tinggi akibat pandemi membuat laba bersih setelah pajak Evergreen mencapai NT$239 miliar. Setelah kematian Chang Yung-fa pada tahun 2016, wasiatnya yang menunjuk putra tunggal dari istri keduanya, Chang Kuo-wei, memicu litigasi selama delapan tahun, hingga Mahkamah Agung mengonfirmasi keabsahan wasiat tersebut pada tahun 2024. Armada kapal mereka saat ini masih menempati peringkat ketujuh di dunia, namun siapa yang akan memegang kendali setelah sang raja pelayaran tiada, masih belum ada jawabannya.'
 date: 2026-03-24
 category: 'Economy'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:8bed402beaecae31'
 sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T08:09:33.205865+00:00'
 ---
 
 > **Ringkasan 30 Detik**

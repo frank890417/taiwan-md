@@ -1,17 +1,17 @@
 ---
-title: 'Mata Air Panas dan Energi Geothermal Taiwan'
-description: 'Dari pabrik tenaga geothermal yang gagal 30 tahun lalu hingga Hokutolite satu-satunya di dunia: bagaimana sebuah pulau mengubah api di bawah bumi menjadi penyembuhan dan listrik hijau'
+title: 'Pemandian Air Panas dan Panas Bumi Taiwan'
+description: 'Taiwan memiliki kepadatan pemandian air panas tertinggi di dunia dengan 128 lokasi di seluruh pulau, serta memiliki "Batu Beitou", satu-satunya dari lebih dari 4.000 jenis mineral global yang dinamai berdasarkan nama tempat di Taiwan. Pembangkit Listrik Panas Bumi Qingshui yang dibangun pada tahun 1981 sempat berhenti beroperasi pada tahun 1993 karena penumpukan kerak pada pipa, namun setelah terdiam selama hampir 30 tahun, pembangkit ini dibuka kembali pada tahun 2021 dan menjadi pembangkit listrik panas bumi terbesar di Taiwan dengan kapasitas 4,2MW; sementara Pemandian Air Panas Asahi di Pulau Green merupakan salah satu dari hanya tiga pemandian air panas bawah laut di dunia. Cadangan panas bumi diperkirakan mencapai sekitar 30GW, namun saat ini pengembangannya belum mencapai 1%. Dari kearifan penyembuhan masyarakat adat hingga harapan energi hijau di era nol emisi bersih, dialog berabad-abad antara pulau ini dengan api di bawah tanah masih terus berlanjut.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Mata Air Panas',
-    'Pembangkit Tenaga Geothermal',
-    'Hokutolite (Batu Beitou)',
-    'Mata Air Panas Asahi Pulau Green',
-    'Pembangkit Geothermal Chingshui',
-    'Ilmu Geologi',
-    'Budaya Mata Air Panas',
+    'pemandian air panas',
+    'pembangkit listrik tenaga panas bumi',
+    'Batu Beitou',
+    'Pemandian Air Panas Asahi Pulau Green',
+    'Pembangkit Listrik Panas Bumi Qingshui',
+    'ilmu geologi',
+    'budaya pemandian air panas',
   ]
 subcategory: '地質與地熱'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T12:05:36.817754+00:00'
+translatedAt: '2026-12-16T08:30:35.621894+00:00'
 ---
 
 # Mata Air Panas dan Energi Geothermal Taiwan

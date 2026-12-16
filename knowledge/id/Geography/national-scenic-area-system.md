@@ -1,15 +1,15 @@
 ---
 title: 'Sistem Kawasan Pemandangan Nasional Taiwan'
-description: 'Eksperimen prioritas pariwisata di bawah label "nasional": bagaimana 13 kawasan pemandangan menyeimbangkan konservasi dan pengembangan'
+description: 'Sistem kawasan pemandangan nasional yang berfokus pada pengembangan pariwisata, dimulai dari Northeastern Coast pada tahun 1984. Saat ini, terdapat sekitar 700.000 hektar wilayah darat dan laut di 13 kawasan pemandangan, dengan 11 di antaranya didirikan antara tahun 1995 hingga 2005. Berbeda dengan taman nasional yang mengutamakan konservasi ekologi, kawasan pemandangan ini dikelola oleh Administrasi Pariwisata Kementerian Transportasi dengan tugas utama pariwisata: Alishan menarik 5,47 juta wisatawan pada tahun 2023 dan menghasilkan pendapatan pariwisata sekitar NT$11,8 miliar, sementara di Qingjing, dari 134 penginapan (minshuku), hanya 34 yang legal, sehingga limbah dibuang langsung ke Sungai Zhuoshui. Bagaimana menyeimbangkan antara keuntungan ekonomi dan perlindungan lingkungan merupakan tantangan manajemen terbesar dalam pariwisata Taiwan selama 40 tahun terakhir.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
     'Kawasan Pemandangan Nasional',
-    'kebijakan pariwisata',
-    'konservasi lingkungan',
-    'pariwisata berkelanjutan',
-    'perencanaan teritorial',
+    'Kebijakan Pariwisata',
+    'Konservasi Lingkungan',
+    'Wisata Berkelanjutan',
+    'Perencanaan Wilayah',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-11-18T14:48:32.948643+00:00'
+translatedAt: '2026-12-16T08:02:02.445181+00:00'
 ---
 
 # Sistem Kawasan Pemandangan Nasional Taiwan
