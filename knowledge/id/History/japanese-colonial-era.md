@@ -1,89 +1,97 @@
 ---
-title: 'Masa Pemerintahan Jepang'
-description: 'Selama 50 tahun antara 1895 dan 1945 Jepang memerintah Taiwan, membawa modernisasi menyeluruh dan tata kelola yang terlembaga, sekaligus menjalankan politik asimilasi yang membekas dalam pada perkembangan masyarakat Taiwan'
+title: 'Era Penjajahan Jepang'
+description: 'Sejarah pemerintahan Jepang di Taiwan (1895–1945); pembangunan infrastruktur, sistem pendidikan, dan kebijakan asimilasi serta perlawanan rakyat.'
 date: 2026-03-17
 category: 'History'
-tags: ['History', 'Pemerintahan Jepang', 'Modernisasi', 'Gerakan Kominka']
+tags:
+  [
+    'Sejarah',
+    'Pemerintahan Jepang',
+    'Modernisasi',
+    'Gerakan Komunalisasi Jepang (Kōminka)',
+  ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-08-27T22:17:06+08:00'
+translatedAt: '2026-12-17T00:05:47+08:00'
 ---
 
-# Masa Pemerintahan Jepang
+# Era Penjajahan Jepang
 
-> **Ringkasan 30 detik:** Setelah Perjanjian Shimonoseki 1895, Jepang memerintah Taiwan selama 50 tahun. Lewat sistem Kantor Gubernur Jenderal, Jepang menjalankan modernisasi menyeluruh: infrastruktur, sistem pendidikan, dan pengembangan industri. Bersamaan dengan itu Gerakan Kominka didorong untuk mengasimilasi orang Taiwan, sementara orang Taiwan berkali-kali melancarkan perlawanan, sampai Jepang menyerah dan Perang Dunia II berakhir pada 1945.
+> **Ringkasan 30 Detik:** Setelah Perjanjian Shimonoseki pada tahun 1895, Jepang memerintah Taiwan selama 50 tahun. Melalui sistem Kantor Gubernur Jenderal, Jepang melaksanakan pembangunan modernisasi yang mencakup reformasi menyeluruh seperti infrastruktur, sistem pendidikan, dan pengembangan industri. Pada saat yang sama, Gerakan Komunalisasi Jepang (Kōminka) dijalankan untuk mengasimilasi orang Taiwan. Selama periode ini, rakyat Taiwan melancarkan berbagai gerakan perlawanan terhadap Jepang hingga berakhirnya Perang Dunia II dan menyerahnya Jepang pada tahun 1945.
 
-Dari 1895 sampai 1945, Jepang memerintah Taiwan selama lima puluh tahun. Babak ini membawa modernisasi yang cepat, tetapi juga penindasan kolonial dan politik asimilasi budaya. Jalinan keduanya menjadi lapisan dasar penting bagi masyarakat dan budaya Taiwan hari ini.[^1]
+Dari tahun 1895 hingga 1945, selama lima puluh tahun masa pemerintahan Jepang di Taiwan, sejarah ini membawa pembangunan modernisasi yang cepat namun dibarengi dengan penindasan kolonial dan kebijakan asimilasi budaya. Keduanya saling berkelindan membentuk fondasi penting bagi budaya dan masyarakat Taiwan saat ini. [^1]
 
 ## Sistem Pemerintahan Kolonial
 
-Kantor Gubernur Jenderal Taiwan (台灣總督府) di Taipei adalah lembaga pemerintahan tertinggi Jepang di Taiwan. Gubernur jenderal diangkat Kaisar dan memegang kewenangan administratif, legislatif, sekaligus militer. "Undang-Undang Nomor 63" (六三法) memberinya wewenang menetapkan peraturan berkekuatan hukum, sementara organisasi _baojia_ (保甲) di bawah sistem kepolisian memasukkan tiap rumah tangga ke jaringan saling mengawasi dan tanggung renteng, sehingga kontrol kolonial menembus lapisan terbawah.
+Kantor Gubernur Jenderal Taiwan berkedudukan di Taipei, merupakan otoritas tertinggi Jepang di Taiwan. Gubernur Jenderal ditunjuk oleh Kaisar dan memegang kekuasaan eksekutif, legislatif, serta militer secara penuh. "Hukum 6-3" memberikan wewenang kepada Gubernur Jenderal untuk menetapkan peraturan yang memiliki kekuatan hukum, sementara organisasi "Baojia" (保甲) di bawah sistem kepolisian memasukkan setiap rumah tangga ke dalam sistem tanggung renteng untuk pengawasan bersama, guna memastikan kontrol kolonial meresap hingga tingkat akar rumput.
 
-Saat mengambil alih Taiwan pada 1895, Jepang berhadapan dengan perlawanan bersenjata Republik Demokratik Taiwan. Perlawanan bersenjata lokal terus meletus sesudahnya, dan baru pada dasarnya berhenti setelah Peristiwa Xilaian (西來庵事件) 1915. Pemerintahan kolonial lalu memasuki fase pembangunan modernisasi yang relatif stabil.
+Pada awal penerimaan Taiwan oleh Jepang tahun 1895, mereka menghadapi perlawanan bersenjata dari Republik Taiwan (Taiwan Democratic State). Setelah itu, perlawanan bersenjata lokal terus meletus hingga setelah "Insiden Xilai'an" pada tahun 1915, perlawanan bersenjata secara mendasar berakhir dan pemerintahan kolonial memasuki periode pembangunan modernisasi yang relatif stabil.
 
-Secara administratif, Taiwan dibagi menjadi prefektur Taipei, Hsinchu, Taichung, Tainan, dan Kaohsiung. Pembagian itu berjalan seiring survei tanah yang memastikan kepemilikan di seluruh pulau, dan menjadi landasan kelembagaan bagi industri modern serta sistem perpajakan.
+Secara administratif, Taiwan dibagi menjadi distrik-distrik seperti Taipei, Hsinchu, Taichung, Tainan, dan Kaohsiung, yang bekerja sama dengan survei tanah untuk mengonfirmasi hak milik di seluruh pulau, guna menyediakan dasar institusional bagi industri dan sistem perpajakan modern.
 
 ## Pembangunan Modernisasi
 
-Di bidang transportasi, Jalur Kereta Lintas Utara-Selatan (縱貫鐵路) beroperasi penuh pada 1908, menghubungkan Keelung sampai Takao (打狗, kini Kaohsiung) — salah satu sistem kereta kolonial terbesar di Asia Timur saat itu. Pada periode yang sama Pelabuhan Keelung dan Kaohsiung dibangun ulang menjadi pelabuhan dagang modern, dan kemampuan perdagangan luar negeri Taiwan melonjak.
+Dalam hal infrastruktur transportasi, jalur kereta api vertikal (縱貫鐵路) beroperasi penuh pada tahun 1908, menghubungkan Keelung hingga Takao (sekarang Kaohsiung), menjadikannya salah satu sistem kereta api kolonial terbesar di Asia Timur pada masa itu. Pada periode yang sama, pelabuhan Keelung dan Kaohsiung direnovasi menjadi pelabuhan dagang modern, yang secara signifikan meningkatkan kemampuan perdagangan luar negeri Taiwan.
 
-Di bidang pengairan, Kanal Chianan (嘉南大圳) yang dirancang insinyur Jepang Hatta Yoichi (八田與一) dan dibangun selama sepuluh tahun (1920-1930) mengubah 150.000 hektare lahan Dataran Chianan menjadi kawasan irigasi yang stabil; Hatta Yoichi sampai kini masih sangat dihormati di Taiwan.[^2] Pembangkit listrik tenaga air Sun Moon Lake (日月潭) memasok kebutuhan listrik seluruh pulau.
+Dalam bidang irigasi pertanian, Bendungan Chianan (嘉南大圳) yang dirancang oleh insinyur Jepang, Yoichi Hatta (八田與一), dan dibangun selama sepuluh tahun (1920–1930), mengubah 150.000 hektar lahan pertanian di Dataran Chianan menjadi zona irigasi yang stabil. Hingga kini, Yoichi Hatta sangat dihormati di Taiwan. [^2] Selain itu, Pembangkit Listrik Tenaga Air Danau Sun Moon (日月潭) memasok kebutuhan listrik ke seluruh pulau.
 
-Di bidang pendidikan, sistem sekolah umum (公學校) menaikkan **angka partisipasi sekolah** anak usia sekolah dari kurang dari 5% pada awal masa pemerintahan menjadi sekitar 71% pada akhir masa pemerintahan Jepang (statistik 1944). "Angka melek huruf" dan "angka partisipasi sekolah" adalah indikator yang berbeda: statistik keaksaraan pemerintah kolonial berpatokan pada kemampuan baca-tulis bahasa Jepang dan berjalan berdampingan dengan keaksaraan tradisional beraksara Han, sehingga kedua standar itu tidak layak dicampur. Universitas Kekaisaran Taihoku (台北帝國大學, 1928) — kini Universitas Nasional Taiwan — adalah cikal bakal pendidikan tinggi Taiwan, tetapi kesempatan studi dan kerja bagi mahasiswa Taiwan selalu dibatasi perlakuan diskriminatif berbasis etnis.
+Dalam bidang pendidikan, sistem sekolah dasar publik (Kōgakkō) membuat **tingkat partisipasi sekolah** anak-anak usia sekolah di Taiwan melonjak dari kurang dari 5% pada awal masa pemerintahan menjadi sekitar 71% pada akhir era penjajahan Jepang (berdasarkan statistik tahun 1944). "Tingkat literasi" dan "tingkat partisipasi sekolah" adalah indikator yang berbeda: statistik literasi pemerintah kolonial Jepang menggunakan kemampuan baca-tulis bahasa Jepang sebagai standar, yang berjalan berdampingan dengan sistem literasi tradisional berbasis karakter Tionghoa; kedua standar ini tidak boleh dicampuradukkan. Universitas Kekaisaran Taipei (sekarang Universitas Nasional Taiwan) yang didirikan pada tahun 1928 adalah cikal bakal institusi pendidikan tinggi di Taiwan, namun kesempatan pendidikan tinggi dan pekerjaan bagi siswa berkebangsaan Taiwan selalu dibatasi oleh diskriminasi etnis.
 
-Salah satu penggerak modernisasi adalah **Goto Shinpei** (後藤新平, Kepala Administrasi Sipil 1898-1906). Berpijak pada "teori pemerintahan kolonial berbasis biologi", ia mendahulukan survei ilmiah lalu memindahkan sistem Jepang secara bertahap, dan meletakkan kerangka bagi perkeretaapian, survei tanah, serta kesehatan masyarakat di Taiwan.
+Salah satu penggerak pembangunan modernisasi adalah **Gotō Shinpei** (Kepala Urusan Sipil, 1898–1906). Berdasarkan "Teori Pemerintahan Kolonial Biologis", ia memimpin melalui investigasi ilmiah dan secara bertahap mengimpor sistem Jepang, yang meletakkan kerangka kerja bagi kereta api, survei tanah, dan kesehatan masyarakat di Taiwan.
 
 ## Gerakan Sosial dan Perlawanan Budaya
 
-Perlawanan politik memasuki bentuk baru pada 1920-an. Gerakan Petisi Pendirian Parlemen Taiwan (1921-1934) pimpinan Lin Hsien-tang (林獻堂) menuntut partisipasi politik dari dalam kerangka kolonial, dengan lima belas kali petisi kepada Parlemen Kekaisaran. Chiang Wei-shui (蔣渭水) bersama Lin Hsien-tang mendirikan Asosiasi Kebudayaan Taiwan pada 1921, mendorong kesadaran kebangsaan lewat pencerahan budaya, lalu membentuk Partai Rakyat Taiwan pada 1927 untuk mendorong pengorganisasian politik.[^3]
+Perlawanan politik memasuki bentuk baru pada tahun 1920-an. "Gerakan Petisi Pembentukan Parlemen Taiwan" (1921–1934) yang dipimpin oleh Lin Hsien-t'ang (林獻堂) berupaya mencari partisipasi politik dalam sistem kolonial, dengan mengajukan petisi ke Parlemen Kekaisaran sebanyak lima belas kali. Chiang Wei-shui (蔣渭水) bersama Lin Hsien-t'ang mendirikan Asosiasi Kebudayaan Taiwan pada tahun 1921, yang berfokus pada pencerahan budaya untuk mendorong kesadaran nasional, dan kemudian membentuk Partai Rakyat Taiwan pada tahun 1927 untuk mendorong organisasi politik. [^3]
 
-**Peristiwa Chihching 1923** (治警事件) adalah penindasan besar penguasa kolonial atas gerakan politik: dengan dalih pelanggaran _Undang-Undang Kepolisian Keamanan Umum_, pihak Jepang menangkap anggota inti gerakan petisi — termasuk Chiang Wei-shui — menggelar perdebatan yang menghebohkan di ruang sidang, dan akhirnya menjatuhkan vonis bersalah. Peristiwa itu justru melambungkan popularitas gerakan petisi sekaligus mempercepat pembelahan kesadaran politik orang Taiwan. **Partai Komunis Taiwan 1928** didirikan Hsieh Hsueh-hung (謝雪紅) dan kawan-kawan di Shanghai sebagai organisasi lingkar luar Partai Komunis Jepang, dengan tuntutan kemerdekaan bangsa Taiwan; partai itu segera ditumpas habis penguasa kolonial dan bubar pada 1931.[^4]
+**Insiden Polisi (治警事件) tahun 1923** merupakan tindakan penindasan penting oleh otoritas kolonial terhadap gerakan politik: pihak Jepang menggunakan alasan pelanggaran "Undang-Undang Polisi Keamanan" untuk menangkap anggota inti Gerakan Petisi Pembentukan Parlemen Taiwan (termasuk Chiang Wei-shui), dan melakukan debat yang menggemparkan di pengadilan sebelum akhirnya menjatuhkan vonis bersalah. Insiden ini meningkatkan popularitas gerakan petisi di masyarakat sekaligus mempercepat polarisasi kesadaran politik orang Taiwan. **Partai Komunis Taiwan** didirikan di Shanghai oleh tokoh-tokoh seperti Hsieh Hsueh-hung (謝雪紅) pada tahun 1928 (sebagai organisasi sayap luar dari Partai Komunis Jepang) yang mengadvokasi kemerdekaan nasional Taiwan, namun segera dihancurkan secara menyeluruh oleh otoritas kolonial dan bubar pada tahun 1931. [^4]
 
-Sarjana Jepang **Yanaihara Tadao** (矢內原忠雄) menulis _Taiwan di Bawah Imperialisme_ (帝國主義下の台湾) pada 1929, membedah struktur eksploitasi kolonial Jepang atas Taiwan lewat ekonomi politik kapitalisme; sampai kini karya itu termasuk literatur sejarah kolonial kritis yang paling banyak dikutip.
+Akademisi Jepang **Yanaihara Tadao** dalam bukunya _Taiwan di Bawah Imperialisme_ (1929) menganalisis struktur eksploitasi kolonial Jepang di Taiwan melalui ekonomi politik kapitalis, yang hingga kini tetap menjadi salah satu literatur sejarah kolonial kritis yang paling banyak dikutip secara akademis.
 
-Peristiwa Musha (霧社事件) 1930 adalah perlawanan bersenjata masyarakat adat terbesar sepanjang masa pemerintahan Jepang. Kepala suku Seediq, Mona Rudao (莫那魯道), memimpin sekitar tiga ratus warganya bangkit melawan; penumpasan Jepang dan kebijakan susulannya memicu kontroversi luas.
+Insiden Wushe (霧社事件) pada tahun 1930 adalah aksi perlawanan bersenjata terbesar oleh penduduk asli terhadap Jepang selama era penjajahan. Pemimpin suku Seediq, Mona Rudao (莫那魯道), memimpin sekitar tiga ratus anggota sukunya untuk melakukan pemberontakan; penindasan Jepang dan kebijakan setelahnya memicu kontroversi yang luas.
 
-Di bidang sastra, Lai Ho (賴和), Yang Kui (楊逵), dan Lu Ho-jo (呂赫若) menulis dalam bahasa Han vernakular maupun bahasa Jepang. Dari dalam sistem kolonial mereka menyuarakan kritik atas penindasan dan penegasan identitas terhadap tanah sendiri, dan meletakkan nada dasar kelokalan bagi sastra baru Taiwan.
+Dalam bidang sastra, penulis seperti Lai He (賴和), Yang Kuei (楊逵), dan Lü He-jwo (呂赫若) menulis dalam bahasa Mandarin vernakular dan bahasa Jepang untuk mengekspresikan kritik terhadap penindasan serta identitas terhadap tanah air di dalam sistem kolonial, yang meletakkan nada lokal bagi sastra baru Taiwan.
 
-## Masa Kominka dan Sesudah Perang
+## Periode Komunalisasi Jepang dan Pasca-Perang
 
-Setelah Perang Tiongkok-Jepang pecah pada 1937, koloni masuk ke sistem mobilisasi masa perang dan Gerakan Kominka (皇民化運動) digelar besar-besaran.
+Setelah pecahnya Perang Tiongkok-Jepang Kedua pada tahun 1937, wilayah koloni memasuki sistem mobilisasi perang, dan Gerakan Komunalisasi Jepang (Kōminka) dijalankan secara besar-besaran.
 
-Kebijakan "pembiasaan bahasa nasional" membatasi pemakaian bahasa Taiwan, program "penggantian nama marga" mendorong pemakaian nama Jepang, pemujaan di kuil Shinto diwajibkan, dan laki-laki Taiwan dikerahkan sebagai pekerja militer atau tentara Jepang — diperkirakan lebih dari 200.000 orang bertugas atau bekerja untuk militer dalam Perang Dunia II.
+Penggunaan "Bahasa Nasional" (bahasa Jepang) membatasi penggunaan bahasa Hokkien Taiwan, "perubahan nama" mendorong penggunaan nama Jepang, pemaksaan kunjungan ke kuil Shinto, serta mobilisasi pria Taiwan untuk menjadi staf militer atau tentara Jepang; diperkirakan lebih dari 200.000 orang bertugas dalam Perang Dunia II.
 
-Pada 1945 Jepang kalah perang dan Taiwan beralih ke pemerintahan Republik Tiongkok. Infrastruktur modern, tenaga terdidik, gagasan negara hukum, dan efisiensi administrasi warisan masa pemerintahan Jepang menjadi titik berangkat penting bagi perkembangan Taiwan pascaperang; sementara rumitnya identitas etnis — jurang budaya antara generasi berbahasa Jepang dan pendatang dari daratan — menjadi salah satu akar sebagian konflik politik Taiwan sesudah perang.
+Setelah kekalahan Jepang pada tahun 1945, Taiwan kembali ke pemerintahan Republik Tiongkok (Taiwan). Infrastruktur modern, talenta pendidikan, konsep hukum, dan efisiensi administrasi yang ditinggalkan oleh era penjajahan Jepang menjadi titik awal penting bagi pembangunan Taiwan pasca-perang; sementara kompleksitas identitas etnis (kesenjangan budaya antara generasi berbahasa Jepang dan kelompok yang datang dari Tiongkok daratan) menjadi salah satu akar konflik politik di Taiwan pasca-perang.
 
-## Perspektif Historiografis: Modernisasi Kolonial vs. Eksploitasi Kolonial
+## Perspektif Sejarah: Modernisasi Kolonial vs. Eksploitasi Kolonial
 
-Penafsiran sejarah masa pemerintahan Jepang masih terus diperdebatkan di dunia akademik. "Tesis modernisasi kolonial" menekankan warisan positif berupa infrastruktur, pendidikan, dan sistem kesehatan, serta menilai pemerintahan Jepang meletakkan dasar material bagi industrialisasi Taiwan; "tesis eksploitasi kolonial" menunjuk bahwa survei tanah merampas hak tanah tradisional masyarakat adat dan petani kecil, bahwa struktur ekspor gula dan beras melayani kebutuhan Kekaisaran Jepang alih-alih perkembangan Taiwan, dan bahwa politik Kominka secara sistematis menghancurkan pewarisan budaya beraksara Han. Historiografi lokal Taiwan — misalnya Wu Mi-cha (吳密察) dan Wakabayashi Masahiro (若林正丈) — cenderung memadukan kedua perspektif dan menghindari penegasan atau penyangkalan yang menyederhanakan.
+Interpretasi sejarah era penjajahan Jepang terus diperdebatkan dalam dunia akademis. "Teori Modernisasi Kolonial" menekankan warisan positif dari infrastruktur, pendidikan, dan sistem kesehatan, dengan argumen bahwa pemerintahan Jepang meletakkan dasar material bagi industrialisasi Taiwan; sebaliknya, "Teori Eksploitasi Kolonial" menunjukkan bahwa survei tanah merampas hak tanah tradisional penduduk asli dan petani kecil, struktur ekspor gula dan beras melayani kebutuhan Kekaisaran Jepang alih-alih pembangunan Taiwan, dan kebijakan Komunalisasi Jepang secara sistematis menghancurkan warisan budaya bahasa Mandarin. Sejarawan lokal Taiwan (seperti Wu Mi-cha dan Wakabayashi Masao) cenderung mengintegrasikan kedua perspektif tersebut untuk menghindari penyederhanaan yang hanya bersifat membenarkan atau menyalahkan.
 
-**Catatan istilah**: "Riji" (日治, pemerintahan Jepang) dan "Riju" (日據, pendudukan Jepang) mencerminkan posisi sejarah yang berbeda di kalangan sejarawan Taiwan; yang pertama lebih netral dan akademis, yang kedua menekankan sifat pendudukan kolonial. Tulisan ini memakai "Riji", tanpa mengandaikan posisi politik tertentu.
+**Catatan Istilah:** Istilah "Era Penjajahan Jepang" (_Ri-zhi_) dan "Pendudukan Jepang" (_Ri-ju_) mencerminkan posisi sejarah yang berbeda dalam historiografi Taiwan; istilah pertama lebih netral secara akademis, sedangkan yang kedua menekankan sifat pendudukan kolonial. Artikel ini menggunakan istilah "Era Penjajahan Jepang" tanpa prasangka posisi politik.
 
 ## Referensi
 
-[^1]: [臺灣日治時期 — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%97%A5%E6%B2%BB%E6%99%82%E6%9C%9F) — Ikhtisar masa pemerintahan Jepang di Taiwan: sistem pemerintahan, kronologi peristiwa utama, dan kebijakan tiap tahap.
+[^1]: [Era Penjajahan Jepang di Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%97%A5%E6%B2%BB%E6%99%82%E6%9C%9F) — Tinjauan umum era penjajahan Jepang di Taiwan, mencakup sistem pemerintahan, kronologi peristiwa utama, dan kebijakan di setiap tahapannya.
 
-[^2]: [嘉南大圳 — Wikipedia](https://zh.wikipedia.org/wiki/%E5%98%89%E5%8D%97%E5%A4%A7%E5%9C%B3) — Proses pembangunan Kanal Chianan dan latar keinsinyuran Hatta Yoichi.
+[^2]: [Bendungan Chianan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%98%89%E5%8D%97%E5%A4%A7%E5%9C%B3) — Proses pembangunan Bendungan Chianan dan latar belakang teknik Yoichi Hatta.
 
-[^3]: [台灣文化協會 — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%96%87%E5%8C%96%E5%8D%94%E6%9C%83) — Latar pendirian Asosiasi Kebudayaan Taiwan, peran Chiang Wei-shui dan Lin Hsien-tang, perpecahan berikutnya, dan kaitannya dengan Partai Rakyat Taiwan.
+[^3]: [Asosiasi Kebudayaan Taiwan — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%96%87%E5%8C%96%E5%8D%94%E6%9C%83) — Latar belakang pendirian Asosiasi Kebudayaan Taiwan, peran Chiang Wei-shui dan Lin Hsien-t'ang, serta hubungannya dengan perpecahan dan Partai Rakyat Taiwan.
 
-[^4]: [治警事件 — Wikipedia](https://zh.wikipedia.org/wiki/%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6) — Seluk-beluk penangkapan anggota Gerakan Petisi Parlemen Taiwan oleh penguasa kolonial Jepang berdasarkan Undang-Undang Kepolisian Keamanan Umum pada 1923.
+[^4]: [Insiden Polisi — Wikipedia](https://zh.wikipedia.org/wiki/%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6) — Kronologi penangkapan anggota gerakan petisi parlemen Taiwan oleh otoritas kolonial Jepang berdasarkan Undang-Undang Polisi Keamanan pada tahun 1923.
 
-[^5]: [後藤新平 — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E6%96%B0%E5%B9%B3) — "Teori pemerintahan kolonial berbasis biologi" Goto Shinpei, Kepala Administrasi Sipil Kantor Gubernur Jenderal Taiwan, dan kebijakan infrastrukturnya.
+[^5]: [Gotō Shinpei — Wikipedia](https://zh.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E6%96%B0%E5%B9%B3) — "Teori Pemerintahan Kolonial Biologis" dari Gotō Shinpei, Kepala Urusan Sipil Kantor Gubernur Jenderal Taiwan, dan kebijakan infrastruktur di Taiwan.
 
 ## Bacaan Lanjutan
 
-- [乙未之役 (Perang Tahun Acar)](/id/history/1895-taiwan-resistance-war) — Titik awal masa pemerintahan Jepang: pendaratan tentara Jepang pada 1895 dan perlawanan Republik Demokratik Taiwan
+- [Pertempuran Yìwèi](/id/history/1895-taiwan-resistance-war) — Titik awal era penjajahan: pendaratan tentara Jepang tahun 1895 dan perlawanan Republik Taiwan
+- [Era Dinasti Qing](/id/history/qing-dynasty-rule) — Sejarah Taiwan sebelum masa penjajahan Jepang
+- [Mona Rudao](/id/people/mona-rudao) — Insiden Wushe di bawah kebijakan pengelolaan suku asli, dunia perlawanan seorang pemimpin suku Seediq

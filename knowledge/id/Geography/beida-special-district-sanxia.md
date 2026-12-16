@@ -1,6 +1,6 @@
 ---
-title: 'Zona Khusus BeiDa: Eksperimen Kota dan Kehidupan Kampus Selama Tiga Puluh Tahun'
-description: 'Dari medan perang kuno Longenpu pada tahun 1895 hingga kota kampus MRT pada tahun 2026, ini adalah ensiklopedia mendalam tentang tanah, estetika, dan identitas selektif.'
+title: 'Daerah Khusus Beida: Tiga Puluh Tahun Perencanaan Kota dan Eksperimen Hidup Kota Universitas'
+description: 'Kota Universitas Sanxia, Daerah Khusus Beida melintasi Sanxia dan Shulin di New Taipei, dari medan perang Longenpu tahun 1895 ke kawasan penataan ulang yang pernah diejek sebagai "Beida Huang", dikembangkan setelah tahun 2000 dengan blueprint Heidelberg, Jerman. Jalan Xueqin panjang sekitar 1,2 km, lebar 76 meter, bangunan di kedua sisi mundur 18 meter, membentuk Jalan Seni; perubahan perencanaan kota dan transfer kepadatan bangunan justru menyebabkan blok yang awalnya dibatasi ketinggian sekitar 7 lantai muncul gedung tinggi 20 lantai ke atas. Saat populasi mendekati 52.000 dan garis Sanying akan segera beroperasi, eksperimen estetika dan kelayakan hunian tetap harus menghadapi kuota sekolah penuh, gentryfikasi, dan pengakuan selektif.'
 date: 2026-04-29
 category: 'Geography'
 tags:
@@ -8,16 +8,16 @@ tags:
     'Sanxia',
     'Shulin',
     'Universitas Taipei',
-    'Art Avenue',
-    'Lin San',
-    'Zona Bintang',
+    'Jalan Seni',
+    'Garis Sanying',
+    'Zona Sekolah Unggulan',
     'Estetika Arsitektur',
-    'Ekonomi Rel',
-    'Gentrifikasi',
-    'Identitas Selektif',
-    'Yinggu Gong',
-    'Prosesi Keagamaan',
-    'Pohon Li Mei',
+    'Ekonomi Transit',
+    'Gentryfikasi',
+    'Pengakuan Selektif',
+    'Menyambut Angkong',
+    'Perayaan Keagamaan',
+    'Li Meishu',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-19T00:24:15.116797+00:00'
+translatedAt: '2026-12-16T17:29:58.881924+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

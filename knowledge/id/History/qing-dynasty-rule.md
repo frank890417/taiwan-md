@@ -1,14 +1,14 @@
 ---
-title: 'Masa Pemerintahan Dinasti Qing'
-description: 'Dinasti Qing memerintah Taiwan sekitar 212 tahun pada 1683-1895, dari pemerintahan pasif menuju pembangunan aktif, meletakkan dasar pembagian administrasi modern Taiwan dan fondasi masyarakat Han.'
+title: 'Era Pemerintahan Dinasti Qing'
+description: 'Sejarah pemerintahan Dinasti Qing di Taiwan; pada tahun 1683, Shi Lang menaklukkan Penghu dan Taiwan resmi masuk ke dalam wilayah kekuasaan Qing. Selama 212 tahun berikutnya, kebijakan berubah dari kontrol pasif melalui tiga larangan dan garis batas tanah (Tu Niu Hong Xian) menuju modernisasi pembukaan pelabuhan untuk perdagangan serta pembentukan provinsi. Imigran Han membentuk tatanan sosial melalui reklamasi lahan dan konflik antar-klan, sementara kelompok masyarakat pribumi dataran rendah menghadapi kehilangan tanah dan kepunahan budaya. Insiden Modan She pada tahun 1874 mendorong Shen Baozhen untuk menjalankan kebijakan penaklukan dan asimilasi suku pedalaman, diikuti oleh pengangkatan Liu Mingchuan sebagai Gubernur pertama pada tahun 1885 yang membangun jalur kereta api, jaringan telegraf, dan layanan pos. Pada tahun 1895, melalui Perjanjian Shimonoseki, Taiwan diserahkan kepada Jepang; Republik Taiwan tidak bertahan selama dua bulan sebelum akhirnya runtuh, yang juga mengungkap keterbatasan masyarakat saat itu dalam hal kemampuan mobilisasi nasional.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'Sejarah',
     'Dinasti Qing',
-    'pembukaan pelabuhan untuk perdagangan',
-    'Peristiwa Mudan',
+    'Pembukaan Pelabuhan untuk Perdagangan',
+    'Insiden Modan She',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T19:45:50.190268+00:00'
+translatedAt: '2026-12-16T16:11:14.689057+00:00'
 ---
 
 # Era Pemerintahan Qing
