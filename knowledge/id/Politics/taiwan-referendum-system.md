@@ -1,16 +1,16 @@
 ---
-title: 'Sistem Referendum Taiwan: Tertulis dalam Konstitusi sejak 1947, Menunggu 56 Tahun demi Sebuah Undang-Undang'
-description: 'Referendum ke-22 "Hapuskan Status Rumah Bebas Nuklir" yang dipungut bersamaan dengan pemilihan lokal pada 28 November 2026 telah diumumkan lulus oleh CEC pada 4 Desember. Menelusuri garis waktu ini: dari hak inisiatif dan referendum dalam Konstitusi 1947, UU Referendum tahun 2003, malam panjang sepuluh proposal yang digabung dengan pemilu tahun 2018, pemisahan referendum dari pemilu pada 2019, hingga kembalinya penggabungan tersebut pada 2025.'
+title: 'Sistem Referendum Taiwan: Sudah Masuk Konstitusi Sejak 1947, Menunggu 56 Tahun untuk Sebuah Undang-Undang'
+description: 'Sistem hak demokrasi langsung telah ditetapkan dalam Konstitusi 1947 melalui inisiatif dan referendum, namun Undang-Undang Referendum Baru disahkan pada tahun 2003. Pada tahun 2004, dua proposal pertama mendapatkan lebih dari 90% suara setuju, tetapi gagal karena tingkat partisipasi sebesar 45% tidak mencapai ambang batas. Tahun 2017 membawa usulan penurunan ambang batas pengajuan dan persetujuan; pada 2018, sepuluh proposal yang digabungkan dengan pemilihan umum menyebabkan antrean panjang di tempat pemungutan suara setelah waktu berakhir dan penghitungan suara hingga larut malam; tahun 2019 sistem ini dipisahkan dari pemilu, dan pada 2025 dilakukan revisi untuk menghubungkannya kembali dengan pemilu. Pada tahun 2026, usulan "Membatalkan Rumah Tanpa Nuklir" disetujui dengan 37,17% suara pemilih. Desain yang terus berubah-ubah ini senantiasa mencari keseimbangan antara mobilisasi opini publik, kapasitas penyelenggaraan pemilu, dan kenyamanan pemungutan suara.'
 date: 2026-10-17
 category: 'Politics'
 tags:
   [
     'referendum',
-    'UU Referendum',
-    'CEC',
+    'Undang-Undang Referendum',
+    'Komisi Pemilihan Umum',
     'sistem pemilihan umum',
     'hak demokrasi langsung',
-    'Pemilihan Lokal 2026',
+    '2026 Pemilihan Lokal',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '歷次公投的票數與投票率採維基百科彙整表（該表逐案標明來源為中選會），2026 年第 22 案的成案經過採遠見與壹蘋新聞對中選會審議結果的報導，投票結果採中選會 12 月 4 日新聞稿，開票時間的估計是主委在記者會的預估，不是保證。'
   whos_pushing_back: '主張公投門檻應再降低、讓多數民意更容易成案的一方，以及主張公投容易被動員與假訊息帶走、門檻不該放太寬的一方。'
 translatedFrom: 'Politics/台灣公投制度.md'
-sourceCommitSha: '47bf890f8c'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:544dab997033189a'
 sourceBodyHash: 'sha256:85d978c739b4b76a'
-translatedAt: '2026-12-05T01:50:39+08:00'
+translatedAt: '2026-12-16T03:14:23.815070+00:00'
 ---
 
 # Sistem Referendum Taiwan: Tertulis dalam Konstitusi sejak 1947, Menunggu 56 Tahun demi Sebuah Undang-Undang

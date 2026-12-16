@@ -1,16 +1,16 @@
 ---
-title: 'Pulau yang Mengejar Truk Sampah: Taiwan dari Krisis Sampah ke Keajaiban Daur Ulang'
-description: 'Sebuah tempat yang pada 1990-an memiliki 400 TPA yang hampir penuh dan disebut "Pulau Sampah" oleh media internasional, menggunakan musik Beethoven sehingga 23 juta orang mengejar truk sampah setiap hari, dan 30 tahun kemudian tingkat daur ulang melebihi kebanyakan negara Eropa'
+title: 'Pulau Pengejar Truk Sampah: Transformasi Taiwan dari Krisis Sampah Menjadi Keajaiban Daur Ulang'
+description: 'Kebangkitan pulau sampah; pada tahun 1993, tingkat daur ulang Taiwan mendekati nol dan lebih dari 400 tempat pembuangan akhir hampir mencapai kapasitas maksimal. Sejak saat itu, melalui kebijakan "Sampah Tidak Menyentuh Tanah" di Kota Taipei pada tahun 1996, program "Daur Ulang Empat-dalam-Satu" pada tahun 1997, dan sistem "Biaya Sampah Berdasarkan Kantong" (PAYT) di Taipei pada tahun 2000, pemilahan dan insentif pembayaran telah menyatu dalam kehidupan sehari-hari. Lagu Beethoven "Für Elise" menjadi sinyal pengumpulan sampah, tingkat daur ulang sumber daya mencapai 55% pada tahun 2024, dan skor program daur ulang limbah EPI mencapai 96,7, menempatkan Taiwan sejajar dengan Singapura sebagai yang terbaik di Asia. Ini bukan sekadar kebijakan tunggal, melainkan pembentukan ulang perilaku lintas generasi; sementara kontroversi mengenai penghitungan residu pembakaran ke dalam angka daur ulang serta kesulitan lansia dalam mengejar truk sampah menjadi pengingat bahwa keajaiban ini belum mencapai titik akhir.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
-    'sampah tidak menyentuh tanah',
-    'daur ulang sumber daya',
-    'daur ulang empat dalam satu',
-    'musik truk sampah',
-    'Untuk Elise',
-    'kebijakan lingkungan',
+    'Sampah Tidak Menyentuh Tanah',
+    'Daur Ulang Sumber Daya',
+    'Daur Ulang Empat-dalam-Satu',
+    'Musik Truk Sampah',
+    'Für Elise',
+    'Kebijakan Lingkungan',
     'PAYT',
   ]
 subcategory: '城市生活'
@@ -21,10 +21,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣回收與資源循環文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:692a1090832374e5'
 sourceBodyHash: 'sha256:258baccfb653bebb'
-translatedAt: '2026-08-04T14:12:35+08:00'
+translatedAt: '2026-12-16T03:34:02.896836+00:00'
 ---
 
 # Pulau yang Mengejar Truk Sampah: Taiwan dari Krisis Sampah ke Keajaiban Daur Ulang

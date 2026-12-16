@@ -23,17 +23,15 @@ image: ''
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李仙得.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b35bf2bd112055a5'
-sourceBodyHash: 'sha256:bbb48d4bf913e4a0'
-translatedAt: '2026-11-18T13:14:24.364097+00:00'
+sourceCommitSha: '3aca888b1e'
+sourceContentHash: 'sha256:719767338623462f'
+sourceBodyHash: 'sha256:101a885049806b0f'
+translatedAt: '2026-12-16T03:22:58.437258+00:00'
 ---
 
-# Charles Le Gendre: Si Penandatangan Perjanjian dan Si Penjual Informasi Adalah Orang yang Sama
+# Charles Le Gendre: Sang Penandatangan dan Pengkhianat adalah Orang yang Sama
 
-> **Ringkasan 30 Detik:** Charles W. Le Gendre (1830-1899), diplomat keturunan Prancis-Amerika, veteran perang saudara, kehilangan mata kiri di Gettysburg. 1866-1872 menjabat Konsul AS di Xiamen, delapan kali mengunjungi Formosa, menandatangani "Perjanjian Eluanbi" dengan pemimpin suku Paiwan Tokitok. Meninggalkan jabatan konsul AS dan bergabung dengan pemerintah Jepang, menggunakan pengetahuannya tentang Taiwan membantu Jepang merencanakan ekspedisi Militer Mudan 1874. Ia meninggalkan 1.600 halaman naskah dan 200 gambar, tetapi "Catatan Perjalanan ke Formosa" ini tidak pernah diterbitkan saat ia hidup, hingga 137 tahun kemudian diterbitkan versi lengkapnya oleh Museum Sejarah Taiwan (NMH).
-
----
+> **Ringkasan 30 Detik:** Charles W. Le Gendre (李仙得, 1830-1899), seorang diplomat Amerika keturunan Prancis dan veteran Perang Saudara yang kehilangan mata kirinya dalam perang. Menjabat sebagai Konsul Amerika di Xiamen pada tahun 1866–1872, ia mengunjungi Formosa sebanyak delapan kali dan menandatangani "Aliansi Tanjung Selatan" dengan pemimpin suku Paiwan, Cho Ki-tu (卓杞篤). Setelah meninggalkan jabatan konsuler Amerika, ia pindah ke pemerintah Jepang dan menggunakan pengetahuannya tentang Taiwan untuk membantu Jepang merencanakan pengiriman pasukan dalam Insiden Mudan tahun 1874. Ia meninggalkan manuskrip setebal 1.600 halaman dan 200 ilustrasi, namun "Catatan Perjalanan Taiwan" ini tidak pernah diterbitkan selama masa hidupnya, hingga akhirnya diterbitkan secara lengkap oleh Museum Sejarah Nasional Taiwan (NMH) 137 tahun kemudian.
 
 ## Insiden Rover
 
@@ -47,11 +45,11 @@ Kapal perang tidak bisa menaklukkan, pemerintah tidak mau campur tangan. Le Gend
 
 ## Diplomat Bermata Satu
 
-Orang yang memutuskan masuk sendiri ke hutan ini memiliki latar belakang yang tidak biasa. 1830, ia lahir di Oullins dekat Lyon, Prancis. Ayahnya adalah pelukis dan pahat patung. Lulus Universitas Paris lalu bermigrasi ke AS, 1861 perang saudara pecah, ia bergabung dengan pasukan Union[^4].
+Orang yang memutuskan untuk masuk ke dalam hutan ini memiliki latar belakang yang tidak biasa. Ia lahir pada tahun 1830 di Oullans, dekat Lyon, Prancis. Ayahnya adalah seorang pelukis sekaligus pemahat. Setelah lulus dari Universitas Paris, ia berimigrasi ke Amerika Serikat dan bergabung dengan Pasukan Utara[^4] saat Perang Saudara meletus pada tahun 1861.
 
-9 Mei 1864, Pertempuran Hutan Belantara (Battle of the Wilderness). Sebutir peluru menembus hidung dan mata kirinya. Ia kehilangan kontur setengah wajah, dipromosikan menjadi letnan kolonel. Perang berakhir, ia butuh pekerjaan jauh dari medan perang. 1866 ditunjuk sebagai Konsul AS di Xiamen[^5].
+Pada tanggal 6 Mei 1864, dalam Pertempuran Wilderness (Battle of the Wilderness), sebuah peluru menembus hidung dan mata kirinya. Ia kehilangan kontur separuh wajahnya dan dipromosikan menjadi kolonel. Setelah perang berakhir, ia membutuhkan pekerjaan yang jauh dari medan tempur. Pada tahun 1866, ia diangkat menjadi konsul Amerika Serikat di Xiamen[^5].
 
-Ia tidak tahu pekerjaan ini akan membawanya ke sebuah pulau, dan pulau itu akan mendefinisikan separuh hidupnya yang tersisa.
+Ia tidak menyangka bahwa pekerjaan ini akan membawanya ke sebuah pulau, dan pulau itulah yang akan menentukan paruh kedua kehidupannya.
 
 ## Perjanjian Eluanbi
 

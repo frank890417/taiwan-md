@@ -1,14 +1,14 @@
 ---
-title: 'Bencana Angin Topan Morakot: Rumah Sudah Dibangun, Kapan Keluarga Bisa Pulang?'
-description: 'Bencana angin topan 2009 tidak hanya menghancurkan desa-desa, tetapi juga memaksa Taiwan merenungkan kembali hubungan antara keamanan, penempatan, tanah, dan partisipasi masyarakat adat.'
+title: 'Bencana Badai Morakot: Rumah Telah Dibangun, Kapan Bisa Kembali ke Rumah'
+description: 'Badai yang melanda Taiwan dengan hebat; pada 8 Agustus 2009, Topan Morakot membawa curah hujan ekstrem yang memicu banjir, aliran lumpur, dan tanah longsor di wilayah pegunungan selatan dan timur, menyebabkan 407 orang tewas di Desa Xiaolin. Pasca-bencana, rekonstruksi didorong melalui undang-undang khusus; hingga April 2021, telah dibangun 43 lokasi perumahan permanen untuk 3.583 rumah tangga. Sebanyak 2.379 rumah tangga masyarakat adat yang pindah ke perumahan permanen harus meninggalkan tempat asal sekaligus kehilangan mata pencaharian mereka, mencakup 85% dari totalnya. Penyelesaian pembangunan rumah tidak secara otomatis memulihkan mata pencaharian, budaya, dan hubungan suku, sehingga menyisakan pertanyaan mendasar: siapa yang mendefinisikan keamanan, dan siapa yang menentukan makna sebuah rumah.'
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Bencana Angin Topan Morakot',
+    'Bencana Badai Morakot',
     'Banjir 8-8',
-    'Rekonstruksi Pascabencana',
+    'Rekonstruksi Pasca-Bencana',
     'Masyarakat Adat',
     'Desa Xiaolin',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-12T11:18:05+08:00'
+translatedAt: '2026-12-16T03:26:26.878296+00:00'
 ---
 
 Pada 8 Agustus 2009, Angin Topan Morakot membawa hujan ekstrem, memicu banjir, aliran lumpur, dan longsoran beruntun di wilayah pegunungan selatan dan timur. Desa Xiaolin (小林村) tertimbun material longsoran Gunung Xiandu (獻肚山); database rekonstruksi resmi yang disimpan Administrasi Eksekutif mencatat berdasarkan data administrasi kependudukan bahwa Desa Xiaolin memiliki 407 korban jiwa.[^1]

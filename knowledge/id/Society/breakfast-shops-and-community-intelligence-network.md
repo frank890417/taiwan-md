@@ -1,13 +1,13 @@
 ---
-title: 'Bibi Kedai Sarapan dan Jaringan Intelijen Komunitas'
-description: 'Apa yang kukira Bibi kedai sarapan hanya memanggil orang tampan, padahal ia telah menjadi pusat intelijen seluruh komunitas.'
+title: 'Bibi Toko Sarapan dan Jaringan Informasi Komunitas'
+description: 'Pusat informasi komunitas, di mana bibi toko sarapan menggunakan interaksi frekuensi tinggi berdurasi 3 menit setiap hari dengan tekanan rendah serta memori jangka panjang untuk mengingat selera pelanggan. Melalui pesanan dan ekspresi wajah, mereka dapat membaca perubahan kehidupan, lalu menyaring dan menyampaikan berita seperti konstruksi jalan, ujian, hingga PHK kepada orang yang membutuhkan. Sejak toko sarapan ala Barat pertama, Mei-er-mei, dibuka pada tahun 1981, makan di luar untuk sarapan telah menjadi rutinitas; hingga Juli 2023, terdapat 18.919 toko sarapan terdaftar secara resmi di seluruh Taiwan, lebih banyak daripada minimarket. Mereka mencerminkan teori "ikatan lemah" (weak ties); ketika layanan pesan antar dan ekspansi rantai waralaba berkembang, kemampuan untuk diingat oleh para bibi ini merupakan fondasi kemanusiaan yang sulit digantikan oleh algoritma namun perlahan mulai memudar.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'kedai sarapan',
+    'toko sarapan',
     'budaya komunitas',
-    'kehangatan manusiawi',
+    'kehangatan manusia',
     'minimarket',
     'kehidupan sehari-hari',
     'jaringan komunitas',
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T00:52:49+08:00'
+translatedAt: '2026-12-16T03:29:32.417103+00:00'
 ---
 
 # Bibi Kedai Sarapan dan Jaringan Intelijen Komunitas
