@@ -1,16 +1,9 @@
 ---
-title: 'Liên Hoa Điện Tử (UMC) - Người khai phá ngành chế tạo vi mạch theo hợp đồng của Đài Loan'
-description: 'Nhà máy chế tạo vi mạch theo hợp đồng đầu tiên của Đài Loan, trong nửa thế kỷ đã chứng kiến và thúc đẩy hành trình kỳ diệu từ con số không đến thành công của ngành bán dẫn Đài Loan'
+title: 'United Microelectronics Corporation (UMC) - Người tiên phong trong lĩnh vực đúc chip tại Đài Loan'
+description: 'Là công ty bán dẫn đầu tiên của Đài Loan, được thành lập vào năm 1980 từ Viện Nghiên cứu Công nghệ Công nghiệp (ITRI), UMC đã gieo mầm cho ngành công nghiệp này sớm hơn TSMC bảy năm và trở thành doanh nghiệp bán dẫn đầu tiên niêm yết trên sàn chứng khoán trong thế giới Hoa ngữ vào năm 1985. Hiện nay, với khoảng 7,4% thị phần, công ty đứng thứ ba toàn cầu về mảng đúc chip (wafer foundry) và đứng thứ hai thế giới về các quy trình sản xuất trưởng thành từ 28nm trở lên, với doanh thu đạt NT$ 237,6 tỷ vào năm 2025. Dưới hào quang của các quy trình tiên tiến từ TSMC, UMC đã chọn con đường tập trung sâu vào các quy trình sản xuất trưởng thành để phục vụ thị trường ngách; lộ trình tưởng chừng như bảo thủ này chính là hình ảnh thu nhỏ của việc các doanh nghiệp Đài Loan tìm thấy vị thế và đạt đến sự tối ưu trong cuộc cạnh tranh toàn cầu.'
 date: 2026-03-20
 category: 'Economy'
-tags:
-  [
-    'Kinh tế',
-    'Doanh nghiệp',
-    'Bán dẫn',
-    'Chế tạo vi mạch theo hợp đồng',
-    'Công nghệ',
-  ]
+tags: ['Kinh tế', 'Doanh nghiệp', 'Bán dẫn', 'Đúc chip', 'Công nghệ']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -20,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-19T03:18:14+08:00'
+translatedAt: '2026-12-16T08:06:56.252326+00:00'
 ---
 
 > **Tóm tắt 30 giây**

@@ -1,15 +1,15 @@
 ---
-title: 'Hệ thống khu cảnh quan quốc gia của Đài Loan'
-description: 'Một thí nghiệm ưu tiên du lịch dưới nhãn "cấp quốc gia": 13 khu cảnh quan cách bằng cây cầu giữa bảo vệ và phát triển'
+title: 'Hệ thống Khu danh lam thắng cảnh quốc gia Đài Loan'
+description: 'Lấy phát triển du lịch làm trục chính, hệ thống khu danh lam thắng cảnh quốc gia bắt đầu từ Đông Bắc Giác vào năm 1984. Hiện nay, 13 khu danh lam thắng cảnh bao gồm cả vùng biển và đất liền có diện tích khoảng 700.000 ha, trong đó 11 khu được thành lập tập trung trong giai đoạn từ năm 1995 đến 2005. Khác với các vườn quốc gia lấy bảo tồn sinh thái làm trọng tâm, các khu danh lam thắng cảnh này do Cục Du lịch thuộc Bộ Giao thông vận tải quản lý, với nhiệm vụ hàng đầu là du lịch: Alishan đã thu hút 5,47 triệu lượt khách và tạo ra doanh thu du lịch khoảng NT$11,8 tỷ vào năm 2023; trong khi đó tại Qingjing, chỉ có 34 trên tổng số 134 homestay là hợp pháp, dẫn đến tình trạng nước thải xả trực tiếp ra sông Zhuoshui. Việc cân bằng giữa lợi nhuận và bảo tồn là thách thức quản lý lớn nhất của ngành du lịch Đài Loan trong suốt 40 năm qua.'
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'khu cảnh quan quốc gia',
-    'chính sách du lịch',
-    'bảo vệ môi trường',
-    'du lịch bền vững',
-    'quy hoếch đất đai',
+    'Khu danh lam thắng cảnh quốc gia',
+    'Chính sách du lịch',
+    'Bảo tồn môi trường',
+    'Du lịch bền vững',
+    'Quy hoạch lãnh thổ',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:843b11dd2d549d80'
 sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-11-18T16:45:24.646877+00:00'
+translatedAt: '2026-12-16T07:57:31.387272+00:00'
 ---
 
 # Hệ thống khu cảnh quan quốc gia của Đài Loan

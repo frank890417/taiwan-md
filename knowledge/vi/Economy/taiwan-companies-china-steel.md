@@ -1,6 +1,6 @@
 ---
-title: 'Trung Thép: Bộ trưởng đầu sắt và cột sống thép của Mười đại công trình'
-description: 'Từ việc Triệu Diêu Đông đàm phán ở châu Âu và Mỹ để khéo léo giành lấy công nghệ, đến làn khói trắng đầu tiên bốc lên tại Tiểu Cảng, Cao Hùng, Trung Thép đã dùng 50 năm xây dựng nên cột sống công nghiệp nặng của Đài Loan, là viên ngọc quý thành công nhất trong Mười đại công trình.'
+title: 'CSC: Vị thuyền trưởng thép và xương sống của Mười đại công trình xây dựng'
+description: 'Là doanh nghiệp thép hàng đầu được nuôi dưỡng từ Mười đại công trình xây dựng, CSC được thành lập vào năm 1971. Tổng giám đốc đầu tiên Triệu Diệu Đông (Zhao Yaodong) do nhận thấy các nhà cung cấp châu Âu đưa ra mức giá thầu quá khắt khe nên đã chuyển hướng sang Hoa Kỳ, ký kết hợp tác kỹ thuật với McLouth Steel vào năm 1972 và giành được quyền tự chủ về công nghệ. Năm 1977, lò cao đầu tiên tại Tiểu Cảng, Cao Hùng được đốt lửa, đánh dấu sự đi vào hoạt động của nhà máy thép tích hợp đầu tiên tại Đài Loan; đến năm 1983, thép đã được xuất khẩu số lượng lớn sang Nhật Bản. Hiện nay, đây là nhà máy thép lớn thứ 22 trên thế giới với doanh thu đạt NT$ 360,5 tỷ vào năm 2024. Sau khi cổ phần hóa vào năm 1995, CSC đã trở thành một trong những trường hợp chuyển đổi doanh nghiệp nhà nước thành công nhất tại Đài Loan. Từ một công cụ thay thế hàng nhập khẩu trở thành động cơ xuất khẩu thu ngoại tệ, CSC đã chứng minh rằng Đài Loan có thể cạnh tranh trong ngành công nghiệp nặng với các quốc gia tiên tiến.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Kinh tế',
     'Doanh nghiệp',
     'Ngành thép',
-    'Mười đại công trình',
+    'Mười đại công trình xây dựng',
     'Công nghiệp nặng',
   ]
 subcategory: '企業列傳'
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-04T16:22:13.249351+00:00'
+translatedAt: '2026-12-16T08:09:19.863151+00:00'
 ---
 
 > **30 giây tổng quan**

@@ -1,6 +1,6 @@
 ---
 title: 'Cộng đồng Game Jam Đài Loan'
-description: 'Từ khi Global Game Jam đặt chân tại Đài Loan, đến KUSO GAME JAM lấy tác phẩm kém chất lượng làm triết lý — Cộng đồng Game Jam Đài Loan trong thập kỷ qua đã trở thành lò ấp ủ và thử nghiệm cho hệ sinh thái trò chơi độc lập như thế nào'
+description: 'Khởi nguồn từ Đại học Nguyên Trí, cộng đồng Game Jam Đài Loan đã tổ chức sự kiện MIT Game Jam công khai sớm nhất có thể truy cứu được vào năm 2012 thông qua sự hợp tác giữa Lý Gia Ngật (Faust Li) và IGDSHARE; sau đó, địa điểm Global Game Jam tại Đài Bắc cũng được thiết lập. Áp lực phải hoàn thành sản phẩm trong vòng 48 giờ đã giúp nhiều người lần đầu tiên thực hiện được mục tiêu "hoàn thiện một trò chơi". Trong khi đó, KUSO GAME JAM ra đời vào năm 2015 lại đi theo một hướng khác: không quan trọng việc làm ra một trò chơi lỗi, vì chính những tác phẩm "vô tri" mới là mục tiêu cốt lõi, và tính đến năm 2026 đã tổ chức liên tiếp được 12 kỳ. Sự kết hợp giữa rèn luyện hoàn thiện sản phẩm dưới áp lực của GGJ và thực hành đối diện với gu thẩm mỹ kém của KUSO đã tạo nên hai thái cực tồn tại song hành, hình thành một mạng lưới phi chính thức kết nối sinh viên, nhà phát triển và giới công nghiệp.'
 date: 2026-04-27
 category: 'Technology'
 tags:
@@ -14,10 +14,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T17:30:43.221748+00:00'
+translatedAt: '2026-12-16T08:01:50.348962+00:00'
 ---
 
 # Cộng đồng Game Jam Đài Loan

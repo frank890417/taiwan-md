@@ -1,21 +1,21 @@
 ---
-title: 'Suối lạnh Tô Áo'
-description: 'Nước ở khoảng 22°C quanh năm không nổi bật vì nhiệt độ, mà bởi bọt khí dioxide carbon, nhà tắm trăm năm tuổi và soda bi, những thứ này thay đổi ký ức hằng ngày của một thị trấn cảng'
+title: 'Suối nước lạnh Tô Áo'
+description: 'Nằm cạnh ga tàu hỏa Tô Áo tại Nghi Lan, suối nước lạnh này có nhiệt độ quanh năm duy trì ở mức khoảng 22°C. Điều khó có thể thay thế không phải là nhiệt độ thấp, mà là lượng lớn khí CO2 trong nước khiến đáy hồ liên tục sủi bọt, tạo cảm giác như đang tắm trong nước soda không đường. Từ thời Nhật thuộc, nơi đây đã là địa điểm giặt giũ và tắm rửa thường nhật của cư dân; từng xuất hiện loại "nước soda Nam Mỗ Nội" đóng nắp bằng nút thủy tinh, và món thạch 양갱 (yanggan) Tô Áo cũng được chế biến từ chính nguồn nước lạnh này. Trong những năm 1980 đến 1990, khu vực này đã được quy hoạch lại thành Công viên Suối nước lạnh để chuyển mình sang mô hình du lịch. Về năm phát hiện, có hai phiên bản lưu giữ trong ký ức địa phương: ghi chép chính thức vào năm 1928 và ký ức của Take-naka Nobukage vào năm 1895 — nguồn nước của thị trấn cảng này, trước hết là hơi thở đời thường, sau đó mới là du lịch.'
 date: 2026-08-25
 category: 'Geography'
-tags: ['Tô Áo', 'suối lạnh', 'địa chất', 'Nghi Lan', 'ký ức địa phương']
+tags: ['Tô Áo', 'Suối nước lạnh', 'Địa chất', 'Nghi Lan', 'Ký ức địa phương']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-25
 lastHumanReview: false
 readingTime: 8
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Geography/蘇澳冷泉.md'
-sourceCommitSha: '78d491c5d'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:eca62ab119321799'
 sourceBodyHash: 'sha256:6e4c77ec70105e99'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-16T08:30:21.390099+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Suối lạnh Tô Áo nằm ở thị trấn Tô Áo, huyện Nghi Lan, nhiệt độ nước khoảng 22°C quanh năm, nước chứa lượng lớn dioxide carbon, tạo thành những bọt khí mịn ở đáy bể. Nó vừa là hiện tượng địa chất, vừa là trang thiết bị sống của một thị trấn cảng: từng có người rửa quần áo, tắm, chế biến nước ngọt tại bên suối, còn hôm nay suối được kéo dài qua công viên suối lạnh Tô Áo và suối lạnh A Lý Sử, những nơi duy trì ký ức địa phương đó. [↩︎](#tham-khảo)

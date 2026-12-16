@@ -1,16 +1,16 @@
 ---
-title: 'Nghệ thuật đương đại của các dân tộc bản địa Đài Loan'
-description: 'Từ thủ công truyền thống đến sáng tạo đương đại, khám phá cách các nghệ sĩ bản địa Đài Loan lên tiếng trên sân khấu nghệ thuật toàn cầu, định nghĩa lại bản sắc bản địa và cuộc đối thoại với nghệ thuật hiện đại.'
+title: 'Nghệ thuật đương đại của người bản địa Đài Loan'
+description: 'Từ thủ công mỹ nghệ bộ lạc tiến tới sân khấu đương đại, nghệ thuật của người bản địa Đài Loan đã hình thành nên ngôn ngữ riêng biệt trong suốt 30 năm qua: Sắc Cổ Lưu (Sa Gu Liu) trở thành nghệ sĩ bản địa đầu tiên nhận Giải thưởng Văn nghệ Quốc gia hạng mục Mỹ thuật vào năm 2018, nhưng sau khi bản án có hiệu lực vào năm 2026 đã bị thu hồi tư cách; An Thánh Huệ (An Sheng-hui) là nghệ sĩ bản địa duy nhất từ Đài Loan được mời tham gia triển lãm 5 năm tại Bảo tàng Quốc gia Canada vào năm 2019; Lâm Giới Văn (Lin Jie-wen) hai lần giành giải nhất Giải thưởng Nghệ thuật Pulima; Nhà hát Nhiễm Nhiên Sơn (Ran Er Shan) đã xuất hiện tại Liên hoan Nghệ thuật Edinburgh vào năm 2014. Vượt ra ngoài phạm vi di sản, những tác phẩm này chứng minh rằng văn hóa bản địa chính là một sức mạnh đương đại có khả năng đối thoại với toàn thế giới.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'Dân tộc bản địa',
+    'Người bản địa',
     'Nghệ thuật đương đại',
     'Thủ công truyền thống',
     'Bản sắc',
     'Nghệ sĩ',
-    'Hồi sinh văn hóa',
+    'Phục hưng văn hóa',
   ]
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:06+08:00'
+translatedAt: '2026-12-16T07:54:46.139360+00:00'
 ---
 
 # Nghệ thuật đương đại của các dân tộc bản địa Đài Loan

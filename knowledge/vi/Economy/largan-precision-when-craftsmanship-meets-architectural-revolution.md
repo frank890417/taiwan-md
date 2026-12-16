@@ -1,6 +1,6 @@
 ---
-title: 'Largan Precision: Khi tinh thần nghệ nhân gặp phải cuộc cách mạng kiến trúc'
-description: 'Vô địch ẩn danh của Đài Loan sở hữu công nghệ ống kính nhựa mạnh nhất thế giới, tại sao lại bị đối thủ Trung Quốc cướp đi đơn đặt hàng iPhone ngay khi công nghệ đang dẫn đầu?'
+title: 'Largan Precision: Khi tinh thần nghệ nhân đối mặt với cuộc cách mạng cấu trúc'
+description: 'Nhà sản xuất thấu kính nhựa cho điện thoại di động lớn nhất thế giới, được Lâm Diệu Anh thành lập tại Đài Trung vào năm 1987; bác sĩ nhi khoa Lâm Ân Bình đã cởi bỏ áo blouse trắng để tiếp quản sự nghiệp vào năm 2010. Năm 2017, với công nghệ thấu kính 7P dẫn trước đối thủ một thế hệ và là nhà cung cấp độc quyền thấu kính cho iPhone của Apple, giá cổ phiếu đã chạm mức kỷ lục NT$6,075 trên thị trường chứng khoán Đài Loan. Năm 2021, Sunny Optical từ Trung Quốc đã thâm nhập vào chuỗi cung ứng thấu kính góc rộng của iPhone 13, phá vỡ thế độc tôn; năm 2024, dù doanh thu đạt NT$59,458 triệu và lợi nhuận mỗi cổ phiếu là NT$194.17, công nghệ vẫn dẫn đầu thế giới từ 1 đến 1,5 thế hệ nhưng thị phần lại liên tục bị sụt giảm. Đây không phải là câu chuyện về sự thất bại của kỹ thuật trước kỹ thuật, mà là câu chuyện về sự đổi mới cấu trúc khi tư duy linh kiện thất bại trước tư duy hệ thống.'
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Kinh tế',
     'Doanh nghiệp',
     'Largan Precision',
-    'Ngành công nghiệp quang học',
-    'Chế tạo chính xác',
+    'Ngành quang học',
+    'Sản xuất chính xác',
     'Chuỗi cung ứng Apple',
-    'Đổi mới kiến trúc',
+    'Đổi mới cấu trúc',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：大立光電.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa03907b86ce65da'
 sourceBodyHash: 'sha256:73c0ec0bf4cc33ed'
-translatedAt: '2026-12-02T08:23:56.107449+00:00'
+translatedAt: '2026-12-16T08:13:27.049043+00:00'
 ---
 
 # Largan Precision: Khi tinh thần thợ thủ công gặp phải cuộc cách mạng kiến trúc

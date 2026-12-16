@@ -1,6 +1,6 @@
 ---
 title: 'Doanh nghiệp Đài Loan: Giant Manufacturing'
-description: 'Từ "nô lệ gia công" bị các tập đoàn Mỹ bỏ rơi đến đế chế vô hình thiết lập tiêu chuẩn kỹ thuật xe đạp toàn cầu'
+description: 'Là một trong hai "ông lớn" ngành xe đạp Đài Loan, Giant Manufacturing được Lưu Kim Tiêu (Liu Chin-piao) thành lập vào năm 1972 tại Đại Giáp, Đài Trung. Năm 1981, công ty đã âm thầm xây dựng thương hiệu riêng mang tên Giant bất chấp sự kiểm soát của khách hàng Schwinn. Sau khi Schwinn chấm dứt hợp đồng để chuyển sang hợp tác với các nhà sản xuất Trung Quốc vào năm 1987, doanh thu từ thương hiệu Giant lần đầu tiên vượt qua mảng gia công; bước ngoặt bị "từ bỏ" đó chính là khởi đầu cho sự lột xác từ một đơn vị gia công thuần túy trở thành người thiết lập tiêu chuẩn ngành. Năm 2003, Giant đã cùng đối thủ Merida thành lập liên minh A-Team, giúp đẩy giá xuất khẩu trung bình của xe đạp Đài Loan từ 200 USD lên 400 USD. Đến năm 2024, sản lượng hàng năm của Giant đạt 6 triệu chiếc, với doanh thu từ thương hiệu riêng chiếm hơn 80%. Giờ đây, khi cả thế giới đạp xe Giant, họ đang sử dụng chính những tiêu chuẩn do Đài Loan thiết lập.'
 date: 2026-03-22
 category: 'Economy'
 tags:
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:37:49+08:00'
+translatedAt: '2026-12-16T08:16:41.824889+00:00'
 ---
 
 # Doanh nghiệp Đài Loan: Giant Manufacturing

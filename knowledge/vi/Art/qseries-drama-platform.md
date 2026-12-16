@@ -1,15 +1,15 @@
 ---
-title: 'Q Series: Một người làm máy tính xách tay đã cách nào trồng hạt giống cho nền công nghiệp phim truyền hình Đài Loan phục hưng'
-description: 'Năm 2016, chủ tịch Pegatron Đồng Tử Hiền rút tiền để cho đạo diễn Vương Tiểu Hàng dẫn những cây đại thụ của điện ảnh Đài Loan thực hiện một điều trái với logic thương mại: không quay phim lớn, chỉ huấn luyện diễn viên mới.'
+title: 'Plant Theater: Một người làm laptop đã gieo mầm cho sự phục hưng của phim truyền hình Đài Loan như thế nào'
+description: 'Dự án bồi dưỡng nhân tài cho phim truyền hình Đài Loan, vào tháng 8 năm 2016, tám tác phẩm đã được phát sóng trên TTV, Star Chinese Movies và PTS: Vương Tiểu Đệ đã mời Thái Minh Lượng, Trần Ngọc Huân, Cù Hữu Ninh cùng bảy đạo diễn kỳ cựu khác để dẫn dắt 24 tân binh được tuyển chọn từ hơn 300 người đăng ký, nguồn vốn đến từ Chủ tịch tập đoàn Pegatron Đồng Tử Hiền. Tám bộ phim trải dài qua bốn thể loại với tổng cộng 52 tập, đã nhận được 39 đề cử và 9 giải thưởng lớn tại hai kỳ Giải Kim Chung; trong đó tác phẩm Khán giả trưởng thành của cậu bé Hoa Giáp đã giúp Lư Quảng Trọng giành cả giải Nam diễn viên chính và giải Diễn viên mới xuất sắc nhất, đồng thời đây cũng là nơi khởi đầu cho sự nghiệp của Hứa Quang Hán, Trần Dư và Lưu Quán Đình. Những gì dự án để lại không chỉ là vài bộ phim hay, mà là một câu trả lời vẫn đang tiếp tục nảy mầm: Phim truyền hình Đài Loan có thể không chỉ dừng lại ở mức độ này.'
 date: 2026-03-30
 category: 'Art'
 tags:
   [
-    'Q Series',
+    'Plant Theater',
     'Phim truyền hình Đài Loan',
-    'Vương Tiểu Hàng',
-    'Hứa Quang Hàn',
-    'Giải thưởng Kim Chung',
+    'Vương Tiểu Đệ',
+    'Hứa Quang Hán',
+    'Giải Kim Chung',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/植劇場.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa35ce866d7f44e8'
 sourceBodyHash: 'sha256:449507a2e31a92cb'
-translatedAt: '2026-09-19T06:56:16.300796+00:00'
+translatedAt: '2026-12-16T08:35:50.104387+00:00'
 ---
 
 # Q Series: Một người làm máy tính xách tay đã cách nào trồng hạt giống cho nền công nghiệp phim truyền hình Đài Loan phục hưng
