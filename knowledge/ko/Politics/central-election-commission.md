@@ -1,22 +1,23 @@
 ---
-title: '중선회 제도: 행정·입법 이중 견제의 반직관적 설계'
-description: '중앙선거관리위원회는 행정원장이 후보를 지명하고 입법원이 동의하는 방식으로 구성되며, 여소야대 시기에 지명이 통과되기 어려울 수 있다. 두 정치 부서가 서로 견제하도록 한 이 설계는 대만 선거 공정성의 마지막 구조적 보험이며, 버그가 아니다.'
+title: '중앙선거관리위원회 제도: 행정부와 입법부의 이중 견제를 통한 직관을 벗어난 설계'
+description: '대만 선거 사무를 담당하는 독립 기관으로, 1980년에 설립되었으며 2009년 《중앙선거관리위원회 조직법》을 통해 현재의 구조가 확립되었습니다. 9~11명의 위원은 행정원장이 지명하고 입법원의 동의를 거쳐 대통령이 임명하며, 임기는 4년으로 연임할 수 없고 동일 정당 출신은 3분의 1을 초과할 수 없습니다. 후보자 자격 심사부터 당선자 명단 공고까지 담당하며, 17,000여 개의 투표소를 조율합니다. 실제 선거 사무는 각 현·시의 민정국에서 파견된 공무원들이 수행합니다. 이 제도는 여소야대의 상황에서 지명 교착 상태를 겪더라도 특정 정당이 선거 심판권을 독점하는 것을 방지하도록 설계되었습니다.'
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
+tags:
+  ['중앙선거관리위원회', '중앙선관위', '선거 제도', '독립 기관', '2026년 선거']
 subcategory: '選舉制度'
-tags: ['중선회', '중앙선거관리위원회', '선거제도', '독립기관', '2026선거']
-readingTime: 12
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/中選會制度.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: '2026-05-28T05:08:34+08:00'
+translatedAt: '2026-12-16T04:37:51.039320+00:00'
 ---
 
 중선회 위원이 석 달째 공석이 되자, 대만의 선거가 개최될 수 있을지 위태로워졌다.

@@ -1,6 +1,6 @@
 ---
-title: '타이완의 국제 표준 표기 문제'
-description: 'ISO 코드에서 오픈소스 소프트웨어까지——타이완의 이름이 글로벌 디지털 인프라에서 어떻게 기록되고 논쟁되며 수정되는가'
+title: '국제 표준 내 대만의 표기 문제'
+description: "1971년 유엔 결의 제2758호에서 시작되어 글로벌 디지털 인프라로까지 이어진 명칭을 둘러싼 공방. 1974년 발행된 ISO 3166 초판은 대만을 'Taiwan, Province of China'로 표기했으며, 코드 TW는 현재까지 사용되고 있습니다. 2013년 Ubuntu 미러 사이트 인터페이스에서 제기된 보고를 계기로 오픈소스 커뮤니티는 버그 리포트와 풀 리퀘스트(pull request)를 통해 중립적 표기를 지속적으로 요구해 왔습니다. 대만은 2009년부터 2016년까지 '차이니즈 타이베이'라는 명칭과 옵서버 자격으로 세계보건총회에 8회 참석했으나, 2017년부터는 초청받지 못하고 있습니다. 한편, 2021년 1월 발행된 신형 여권은 'TAIWAN' 문구를 확대 표기했습니다. 기술 표준이 정치적 구도를 인용함에 따라, 모든 드롭다운 메뉴는 주권이 어떻게 인식되는지를 보여주는 현장이 되었습니다."
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -10,7 +10,7 @@ tags:
     '오픈소스 소프트웨어',
     'g0v',
     '디지털 주권',
-    '타이완 표기',
+    '대만 표기',
   ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-26T10:22:48+08:00'
+translatedAt: '2026-12-16T05:06:27.467901+00:00'
 ---
 
 # 타이완의 국제 표준 표기 문제

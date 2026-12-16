@@ -1,25 +1,25 @@
 ---
-title: '일제강점기'
-description: '1895~1945년 일본의 50년 타이완 통치는 전면적인 현대화 건설과 제도적 관리를 가져왔으나, 동시에 동화 정책을 시행하여 타이완 사회 발전에 깊은 영향을 미쳤다.'
+title: '일본 통치 시기'
+description: '1895년부터 1945년까지의 일본 대만 통치사로, 총독부는 육삼법(六三法), 경찰 및 보갑 제도를 통해 식민지 통제를 구축하는 한편, 종관 철도, 가남대전(嘉南大圳) 및 공학교 교육을 추진했습니다. 1908년에는 철도 전 노선이 개통되었고, 가남대전은 15만 헥타르의 농지에 용수를 공급했으며, 학령기 아동의 취학률은 초기 5% 미만에서 1944년 약 71%까지 상승했습니다. 저항 운동으로는 의회 청원, 문화 계몽, 그리고 무사社 사건(霧社事件)을 통한 무장 항일 투쟁이 있었으며, 1937년 이후에는 황민화 운동이 언어, 성명, 신앙에 더욱 깊숙이 침투했습니다. 근대화 유산과 식민지 수탈은 늘 교차하며 나타났고, 이는 일본어 세대의 등장과 전후 민족 정체성의 복잡한 긴장감을 남겼습니다.'
 date: 2026-03-17
 category: 'History'
-tags: ['역사', '일본 통치', '현대화', '황민화 운동']
+tags: ['역사', '일본 통치', '근대화', '황민화 운동']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-19T01:12:11+08:00'
+translatedAt: '2026-12-16T04:16:48.861035+00:00'
 ---
 
 # 일제강점기
