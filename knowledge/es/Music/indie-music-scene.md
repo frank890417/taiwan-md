@@ -1,6 +1,6 @@
 ---
-title: 'Música independiente de Taiwán: cómo una tienda de discos sin sueldo logró abrir los oídos de una isla'
-description: 'Desde la aventura de Crystal Records tras asumir una deuda de NT$300,000, hasta el éxito de No Party For Mao Tao en cafeterías. La música independiente en Taiwán no es una historia de superación, sino una apuesta de décadas por hacer que las voces invisibles sean escuchadas.'
+title: 'Música independiente en Taiwán: Cómo una tienda de discos que no podía pagar salarios logró abrir los oídos de toda una isla'
+description: 'Una tienda de discos incapaz de pagar sueldos que terminó cultivando el ecosistema musical de toda la isla: en 1986, Ren Jiang-da tomó un préstamo de NT$300,000 para hacerse cargo de Crystal Records; casi cada álbum generaba pérdidas, pero de allí surgieron artistas como Wu Bai y Chang Teeni. Cuarenta años después, llevó a No Party for Much to la categoría de Álbum del Año en los Golden Melody Awards tras haber sido solo un fenómeno de cafeterías y librerías independientes, y catapultó a Sunset Rollercoaster, una banda que canta íntegramente en inglés, al festival Coachella. Tras 17 años operando en el submundo, su registro comercial figuraba como tienda de bebidas; no fue hasta la creación de los Golden Indie Music Awards en 2010 cuando el Estado comenzó a premiar lo no convencional. Esta carrera de relevos que nunca se detiene no depende del tamaño de la industria, sino de lograr que las voces invisibles sean escuchadas.'
 date: 2026-03-29
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'bandas underground',
     'rock',
     'live house',
-    'sellos independientes',
+    'sello independiente',
     'industria musical',
   ]
 subcategory: '獨立與搖滾'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T08:46:40+08:00'
+translatedAt: '2026-12-16T07:08:54.954813+00:00'
 ---
 
 **Resumen en 30 segundos: En 1986, el joven de ascendencia coreano-japonesa Ren Chiang-ta (任將達) pidió prestados NT$300,000 para hacerse cargo de una tienda de discos al borde de la quiebra, comenzando a importar "música que nadie quería escuchar" para Taiwán. Cuarenta años después, el ecosistema nacido de esa tienda (live houses, sellos independientes, StreetVoice, los premios Golden Indie Music Awards) ha llevado a una banda que vendía discos en cafeterías a ganar el Álbum del Año en los Golden Melody Awards, y a una banda de Taipéi que canta íntegramente en inglés al festival Coachella. Los cuarenta años de la música independiente en Taiwán son una carrera de relevos sin meta: cada etapa se corre jadeando y con la sensación de estar a punto de caer, pero el testigo nunca se ha soltado.**

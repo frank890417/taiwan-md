@@ -1,17 +1,17 @@
 ---
-title: 'La polilla atlas de Taiwán: una de las polillas de mayor envergadura del mundo, una vida sin alimentarse'
-description: 'Con una envergadura de 25-30 cm, una de las polillas de alas más anchas del planeta; sus alas desplegadas parecen un libro abierto — vive solo para volar una vez, sin comer nada en su etapa adulta'
+title: 'Polilla Atlas de Taiwán'
+description: 'La polilla más grande de Taiwán, con las puntas de las alas anteriores proyectadas como cabezas de serpiente, por lo que también se le conoce como polilla cabeza de serpiente. Su envergadura puede alcanzar entre 25 y 30 cm, siendo una de las polillas con mayor envergadura del mundo. Los adultos tienen piezas bucales atrofiadas y no pueden alimentarse; tras la eclosión, solo viven de 1 a 2 semanas gracias a la grasa acumulada durante su etapa de larva, con la única misión de encontrar pareja. En la década de 1970 fue criada comercialmente a gran escala para fabricar carteras con sus capullos, pero hoy en día es menos común en estado salvaje. Toda su existencia depende de las hojas que consume durante la fase de larva: si un bosque de baja montaña puede permitirle completar su ciclo desde el huevo hasta la eclosión, dependerá de si los árboles huéspedes siguen allí, de qué tan brillantes sean las luces nocturnas y de cuánto pesticida se haya rociado en los huertos.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'polilla atlas',
-    'polilla cabeza de serpiente',
+    'Polilla Atlas',
+    'Polilla cabeza de serpiente',
     'Atlas Moth',
-    'lepidópteros',
-    'conservación',
-    'insectos',
-    'ecología',
+    'Polillas',
+    'Conservación',
+    'Insectos',
+    'Ecología',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:43+08:00'
+translatedAt: '2026-12-16T08:00:52.132649+00:00'
 ---
 
 # La polilla atlas de Taiwán: una de las polillas de mayor envergadura del mundo, una vida sin alimentarse

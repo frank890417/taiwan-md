@@ -1,14 +1,14 @@
 ---
-title: 'Ecosistemas alpinos de Taiwán y reliquias glaciales'
-description: 'Exploración de los ecosistemas únicos del entorno de alta montaña por encima de los 3,000 metros en Taiwán, desde la criptomeria taiwanesa y el rododendro de Yushan hasta la valiosa biodiversidad de especies relictas del período glacial'
+title: 'Ecosistemas de alta montaña en Taiwán y reliquias glaciares'
+description: 'Un refugio glacial en la zona subtropical: los 268 picos de Taiwán que superan los 3,000 metros sostienen un ecosistema vertical que va desde el trópico hasta la subzona boreal. Durante las eras glaciales, la línea de nieve descendió hasta aproximadamente los 1,500 metros; tras el calentamiento, unas 200 especies de plantas reliquia se distribuyen principalmente por encima de los 2,500 metros, incluyendo el cedro de Taiwán, que puede alcanzar los 80 metros de altura y vivir más de 2,000 años. Las altas montañas también albergan fuentes de agua como el río Zhuoshui y son el hábitat de aproximadamente el 30% de las plantas endémicas de la isla. Sin embargo, en los últimos 50 años, la temperatura media ha aumentado unos 1.4 °C, adelantando la floración de la rododendro de Yushan. Estas formas de vida que sobrevivieron a las glaciaciones se enfrentan ahora al riesgo de quedar atrapadas en las cimas, sin lugares más altos hacia donde retirarse.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'ecosistema alpino',
-    'reliquias glaciales',
-    'criptomeria taiwanesa',
-    'plantas alpinas',
+    'ecosistema de alta montaña',
+    'reliquias glaciares',
+    'cedro de Taiwán',
+    'plantas de alta montaña',
     'biodiversidad',
     'cambio climático',
   ]
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-04T19:38:28.072109+00:00'
+translatedAt: '2026-12-16T07:48:35.455103+00:00'
 ---
 
 # Ecosistemas alpinos de Taiwán y reliquias glaciales

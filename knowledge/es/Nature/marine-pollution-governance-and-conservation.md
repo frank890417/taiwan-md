@@ -1,6 +1,6 @@
 ---
-title: 'Desafíos de gobernanza de la contaminación marina y conservación en Taiwán'
-description: 'Ante los residuos marinos, la sobrepesca y el cambio climático, se examina el estado actual, los retos y las soluciones innovadoras para la conservación marina en Taiwán'
+title: 'Gobernanza de la contaminación marina y desafíos de conservación en Taiwán'
+description: 'Taiwán, rodeada por el mar, enfrenta un problema de residuos marinos compuesto principalmente por plásticos, sumado al impacto combinado de la sobrepesca, la destrucción de hábitats y el cambio climático. En 2018, la Comisión de Asuntos Marinos coordinó los asuntos oceánicos, y la "Ley de Conservación Marina" superó su tercera lectura en 2024 para entrar en vigor en 2025; por otro lado, la captura anual de peces ha descendido de 1.4 millones de toneladas en la década de 1980 a 800,000 toneladas en la de 2020, una reducción de más del 40% en 40 años. En Xiaoliuqiu, la participación comunitaria impulsa el rescate de tortugas marinas, la reducción de plásticos y el ecoturismo, pero el blanqueamiento masivo de coral en 2020 reveló que, por muy activas que sean las acciones locales, no pueden resistir solas el calentamiento global.'
 date: 2026-03-18
 category: 'Nature'
 tags:
@@ -8,7 +8,7 @@ tags:
     'conservación marina',
     'contaminación marina',
     'residuos marinos',
-    'Comisión Oceánica',
+    'Comisión de Asuntos Marinos',
     'pesca sostenible',
   ]
 subcategory: '保育與環境'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T13:54:05.219506+00:00'
+translatedAt: '2026-12-16T07:29:54.648803+00:00'
 ---
 
 # Desafíos de gobernanza de la contaminación marina y conservación en Taiwán

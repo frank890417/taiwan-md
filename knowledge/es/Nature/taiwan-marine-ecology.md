@@ -1,33 +1,33 @@
 ---
 title: 'Ecosistema marino de Taiwán'
-description: 'Las aguas protegidas por los tabúes del pueblo Tao ahora se blanquean bajo el calor y el ruido submarino: cuando la sabiduría ecológica milenaria se enfrenta a la crisis oceánica moderna'
+description: 'Un punto caliente marino atravesado por la corriente de Kuroshio. En las aproximadamente 180,000 km² de aguas de Taiwán se han registrado más de 3,000 especies de peces, 380 tipos de corales y 38 especies de cetáceos; sin embargo, en julio de 2024, el 80% de los corales cerca de la salida de agua de la central nuclear de Kenting sufrieron blanqueamiento, y la frecuencia de este fenómeno se ha reducido de una vez cada diez años a menos de cinco. Mientras que el pueblo Tao utiliza tabúes durante la temporada de peces voladores para permitir la recuperación de las especies en los arrecifes, menos de 60 delfines blancos chinos en la costa oeste se ven atrapados entre el ruido de la energía eólica y el desarrollo industrial. Cuando las antiguas tradiciones chocan con el dilema de las energías renovables, la respuesta no es solo la tecnología, sino redefinir la relación entre el ser humano y el mar.'
 date: 2026-03-23
+category: 'Nature'
 tags:
   [
     'ecosistema marino',
-    'Corriente de Kuroshio',
+    'corriente de Kuroshio',
     'blanqueamiento de coral',
-    'delfín rosado chino',
+    'delfín blanco chino',
     'temporada de peces voladores',
     'pueblo Tao',
     'conservación marina',
     'energía eólica marina',
     'cambio climático',
-    'ciencias del mar',
+    'ciencia marina',
   ]
 subcategory: '野生動物'
-category: Nature
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Nature/台灣海洋生態.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Nature/台灣海洋生態.md'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: 2026-05-01T20:54:23+08:00
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T07:40:37.361673+00:00'
 ---
 
 # Ecosistema marino de Taiwán

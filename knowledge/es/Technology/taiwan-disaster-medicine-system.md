@@ -1,14 +1,14 @@
 ---
-title: '¿Quién está de guardia cuando llega el terremoto? El código institucional del sistema de medicina de desastres de Taiwán'
-description: 'Desde el terremoto de 921 hasta el fuerte sismo de Hualien, ¿cómo construyó Taiwán una red de medicina de desastres centrada en los servicios de urgencias? La genialidad del diseño institucional no radica en el equipamiento, sino en la ingeniosidad de «quién está de guardia».'
+title: '¿Quién está de guardia cuando ocurre un terremoto? Los códigos del sistema de medicina de catástrofes en Taiwán'
+description: 'El sistema de medicina de catástrofes de Taiwán se reconstruyó entre los escombros tras el terremoto del 921 en 1999, teniendo como eje central a los médicos de urgencias que están de guardia las 24 horas. Con la promulgación de la Ley de Prevención y Mitigación de Desastres en el año 2000, se fusionaron los equipos rápidos al estilo japonés con las grandes unidades de despliegue estadounidenses. Desde el SARS y el tifón Morakot hasta la explosión de Kaohsiung y el COVID-19, cada prueba de resistencia ha permitido que el sistema evolucione. Durante el fuerte terremoto de Hualien en 2024, el equipo avanzado de DMAT llegó al lugar en menos de 90 minutos, el Hospital Tzu Chi convocó a 168 profesionales sanitarios y se utilizaron satélites de órbita baja por primera vez para restablecer las comunicaciones en la zona afectada. El núcleo del sistema no reside en el equipamiento, sino en «quién está de guardia»; sin embargo, con menos de 10 médicos en ejercicio en 153 municipios de Taiwán, esta es la brecha que más teme la red.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'medicina de desastres',
+    'medicina de catástrofes',
     'medicina de urgencias',
     'DMAT',
-    'sistema médico taiwanés',
+    'sistema médico de Taiwán',
     'telemedicina',
   ]
 subcategory: '醫療體系'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-04T16:39:06.784904+00:00'
+translatedAt: '2026-12-16T07:57:03.459227+00:00'
 ---
 
 ## Apertura: una decisión de vida o muerte en 8 minutos

@@ -1,14 +1,14 @@
 ---
-title: 'EggPlantEgg'
-description: "Con su estilo único de rock con 'romanticismo taiwanés' y narrativas de 'rebeldes', EggPlantEgg no solo ha logrado un gran éxito en el mercado musical, sino que también ha redefinido la apariencia contemporánea del pop en taiwanés, convirtiéndose en un componente importante del símbolo cultural de Taiwán."
+title: 'EggPlantEgg (Qi Zi Dan)'
+description: 'Una banda de rock romántico al estilo taiwanés. EggPlantEgg se formó en Taipéi en 2012 y abrió el mercado de la nueva generación con sus canciones en taiwanés y su narrativa sobre los ''vagamundos''. En 2017, su primer álbum, "Cartoon Characters", ganó los premios a Mejor Artista Nuevo y Mejor Álbum de Lengua Taiwanesa en la 29.ª Golden Melody Awards; los videos musicales de su trilogía de vagamundos transformaron esta figura en un símbolo de lealtad y afecto profundo. En 2022, ganaron el premio a Canción del Año con "El amor es más grande de lo que imaginas", tema principal de la película "Cuando los hombres se enamoran", pero ese mismo año suspendieron temporalmente sus actividades debido a una lesión en las cuerdas vocales del vocalista. Han logrado que las canciones en taiwanés no sean solo melancólicas, sino también rockeras y románticas; sin embargo, el futuro de la banda sigue siendo incierto y no hay respuesta sobre si su historia continuará.'
 date: 2026-04-05
 category: 'Music'
 tags:
   [
     'música independiente',
     'Golden Melody Awards',
-    'pop en taiwanés',
-    'trilogía del rebelde',
+    'pop taiwanés',
+    'trilogía de los vagamundos',
     'cultura taiwanesa',
     'rock',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-04T16:07:19.414765+00:00'
+translatedAt: '2026-12-16T07:05:43.656045+00:00'
 ---
 
 # 茄子蛋 EggPlantEgg

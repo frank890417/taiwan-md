@@ -1,31 +1,31 @@
 ---
-title: 'Diez años de VR en Taiwán: desde que Wang Xuehong declaró el año cero hasta la venta del equipo a Google'
-description: 'En 2016, HTC presentó la versión comercial de Vive en Barcelona y Wang Xuehong proclamó que aquel era el "año cero de la VR". Nueve años después, HTC vendió su equipo de XR a Google por 250 millones de dólares. Lo que sucedió entre medias fue la apuesta colectiva —y el enfriamiento colectivo— de toda una isla ante "el gran siguiente hito".'
+title: 'Taiwán VR diez años: desde que Cher Wang anunció el año inaugural hasta la venta del equipo a Google'
+description: 'Diez años de auge y caída de la VR en Taiwán, desde que Cher Wang anunció el año inaugural hasta la venta del equipo a Google, la trayectoria completa. En 2016, HTC presentó el Vive en Barcelona, el primer cibercafé VR, el parque VIVELAND y la asociación TAVAR nacieron ese mismo año; nueve años después, en enero de 2025, HTC vendió su equipo de I+D de XR a Google por 250 millones de dólares, su cuota de mercado cayó del 35 % a menos del 2 %. El hardware colapsó, pero el arte sobrevivió—Huang Xin-jian y Chen Xin-yi ganaron dos veces el premio a la mejor experiencia VR en Venecia, el VR FILM LAB de Kaohsiung se convirtió en la línea de vida más resistente. Es la apuesta y el enfriamiento de toda una isla hacia «la próxima gran cosa».'
 date: 2026-04-23
+category: 'Technology'
 tags:
   [
-    'VR',
+    'Realidad Virtual',
     'HTC Vive',
     'TAVAR',
-    'metaverso',
+    'Metaverso',
     'XR',
     'XRSPACE',
-    'VR FILM LAB Kaohsiung',
+    'Kaohsiung VR FILM LAB',
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
-readingTime: 10
-category: 'Technology'
-lastVerified: 2026-04-23
 featured: false
+lastVerified: 2026-04-23
 lastHumanReview: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣VR元宇宙興衰史.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:59f706d4d55d0ff9'
 sourceBodyHash: 'sha256:e56340a36684b82b'
-translatedAt: '2026-05-13T01:08:31Z'
+translatedAt: '2026-12-16T07:25:13.806387+00:00'
 ---
 
 > En 2016, HTC presentó la versión comercial de Vive en el MWC de Barcelona y Wang Xuehong declaró el "año cero de la VR". Ese mismo año surgieron en Taiwán la primera asociación industrial de VR/AR, el primer cibercafé de VR y el primer parque temático de VR. Nueve años después, en enero de 2025, HTC vendió su equipo de I+D en XR a Google por 250 millones de dólares. Durante ese periodo, artistas taiwaneses ganaron dos veces el premio a la mejor experiencia de VR en el Festival de Cine de Venecia, pero la cuota de mercado de hardware de VR de Taiwán cayó del 35 % a menos del 2 %. Este artículo rastrea la apuesta, la inflación y el enfriamiento de toda una isla ante "el gran siguiente hito".
