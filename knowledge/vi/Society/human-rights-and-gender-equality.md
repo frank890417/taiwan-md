@@ -1,6 +1,6 @@
 ---
 title: 'Nhân quyền và Bình đẳng giới'
-description: 'Quá trình tiến bộ của Đài Loan trong việc bảo đảm nhân quyền và bình đẳng giới, từ sự xâm phạm nhân quyền dưới chế độ độc tài đến trở thành người tiên phong về nhân quyền châu Á.'
+description: 'Quá trình chuyển đổi nhân quyền tại Đài Loan đã vượt qua giai đoạn thiết quân luật và Khủng bố trắng từ năm 1949 đến 1987; năm 2009 nội luật hóa hai công ước quốc tế, và năm 2017 xác lập hệ thống pháp lý về công lý chuyển đổi. Năm 2019, Đài Loan trở thành quốc gia đầu tiên tại châu Á hợp pháp hóa hôn nhân đồng giới; năm 2020, các thẩm phán Hiến pháp tuyên bố tội ngoại tình là vi hiến; năm 2023 mở rộng quyền cho phép các cặp đôi đồng giới cùng nhận nuôi con không cùng huyết thống. Làn sóng #MeToo cũng thúc đẩy việc sửa đổi ba đạo luật về bình đẳng giới; tuy nhiên, các vấn đề như thay đổi giới tính trên giấy tờ của người chuyển giới, quyền tự trị của các dân tộc bản địa và quyền lợi của lao động di cư vẫn còn nhiều tranh cãi. Sự tiến bộ trong hệ thống tự do luôn đi kèm với những bài toán chưa hoàn thiện về bình đẳng.'
 date: 2026-03-17
 category: 'Society'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/人權與性別平等.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:154996399630e9d4'
 sourceBodyHash: 'sha256:2e750ef70b22356f'
-translatedAt: '2026-09-19T11:59:06+08:00'
+translatedAt: '2026-12-16T20:14:16.530895+00:00'
 ---
 
 # Nhân quyền và Bình đẳng giới

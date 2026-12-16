@@ -1,13 +1,13 @@
 ---
-title: 'Đỉnh cao của núi và biển trên đảo: Sinh thái và địa cảnh của các Công viên Quốc gia Đài Loan'
-description: 'Khám phá hệ sinh thái độc đáo và giá trị bảo tồn của chín công viên quốc gia tại Đài Loan, từ bờ biển cận nhiệt đới đến đường tuyết núi cao.'
+title: 'Đỉnh cao sơn hải của hòn đảo: Sinh thái và cảnh quan của các vườn quốc gia Đài Loan'
+description: 'Mạng lưới bảo tồn núi biển của hòn đảo, bao gồm 9 vườn quốc gia Đài Loan và Công viên Thiên nhiên Quốc gia Thọ Sơn, bảo vệ từ mực nước biển lên đến đỉnh Ngọc Sơn cao 3.952 mét, với diện tích đất liền khoảng 3.110 km², chiếm 8,7% toàn quốc. Khẩn Đinh là nơi đầu tiên thành lập Ban quản lý vào năm 1984; Tuyết Bá lưu giữ loài cá hồi hoa anh đào Đài Loan – tàn tích của kỷ băng hà; Đài Giang bảo vệ vùng trú đông của cò thìa mặt đen, với 4.719 con được ghi nhận trên toàn Đài Loan vào năm 2026, chiếm khoảng 60% quần thể toàn cầu. Trận động đất tại Hoa Liên năm 2024 đã gây thiệt hại nặng nề cho Thái Lỗ Các, trong khi biến đổi khí hậu đang tạo áp lực buộc hệ sinh thái vùng cao phải dịch chuyển lên cao hơn; bài toán tiếp theo của mạng lưới bảo tồn này là tìm kiếm sự cân bằng giữa bảo tồn, du lịch và quản lý chung với các dân tộc bản địa.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'Công viên quốc gia',
+    'Vườn quốc gia',
     'Bảo tồn sinh thái',
-    'Địa cảnh tự nhiên',
+    'Cảnh quan tự nhiên',
     'Đa dạng sinh học',
     'Bảo vệ môi trường',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-10-03T04:46:08+08:00'
+translatedAt: '2026-12-16T19:58:05.666461+00:00'
 ---
 
 # Đỉnh cao của núi và biển trên đảo: Sinh thái và địa cảnh của các Công viên Quốc gia Đài Loan
