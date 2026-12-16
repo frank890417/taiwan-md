@@ -1,9 +1,9 @@
 ---
-title: 'Đại học Cộng đồng Đài Loan: Biến phòng học thành quảng trường công cộng'
-description: 'Từ Đại học Cộng đồng Văn Sơn đầu tiên đến sự thể chế hóa trên toàn đảo, tìm hiểu cách Đài Loan biến giáo dục suốt đời thành sân tập cho quản trị địa phương và hành động công dân.'
+title: 'Đại học cộng đồng Đài Loan: Biến phòng học thành quảng trường công cộng'
+description: 'Phòng học công dân ngoài thể chế, năm 1994 do Hoàng Vũ Hùng đề xuất kiến tưởng, năm 1998 trường Đại học cộng đồng Văn Sơn đầu tiên khai giảng tại Trung học Mộc Trạch, năm 2018 Luật Phát triển Đại học cộng đồng trao địa vị pháp lý độc lập, toàn quốc đã đạt 87 trường. Chương trình đào tạo bước ra khỏi phòng học, biến nông thôn, kênh tưới, sông ngòi và nhà cũ thành tri thức địa phương và hành động công cộng. Nó phải dựa vào nguồn lực công cộng để duy trì học phí thấp, đồng thời tránh bị đánh giá và ủy thác làm phai nhạt tính cơ sở; điều thực sự cần giữ gìn không phải là số lượng khóa học, mà là xem cư dân có thể từ người học trở thành người hành động tại địa phương hay không.'
 date: 2026-08-18
 category: 'Society'
-tags: ['Đại học cộng đồng', 'Giáo dục suốt đời', 'Xã hội dân sự']
+tags: ['Đại học cộng đồng', 'Học tập suốt đời', 'Xã hội công dân']
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-15T06:51:28+08:00'
+translatedAt: '2026-12-16T05:55:34.715592+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ý tưởng về đại học cộng đồng được Hoàng Vũ Hùng (黃武雄) đề xuất vào năm 1994; Đại học Cộng đồng Văn Sơn khai giảng tại trường Trung học Mộc Sách vào năm 1998; và Đạo luật Phát triển Đại học Cộng đồng được ban hành vào năm 2018, mang lại vị thế pháp lý cho cuộc thử nghiệm giáo dục dân sự này. [^1] [^3]

@@ -1,10 +1,9 @@
 ---
-title: 'Thần thoại nguyên dân Tây Ban Nha: Từ lũ lụt đến sự sáng tạo qua truyền thuyết miệng'
-description: 'Thần thoại nguyên dân Tây Ban Nha không chỉ là những câu chuyện cổ xưa, mà còn là những viên đá múc cao về trí nhớ và truyền thống văn hóa, chở chứa trí tuệ và quan niệm sống cùng thiên nhiên.'
+title: 'Thần thoại Thổ dân Đài Loan: Sử thi truyền miệng từ trận đại hồng thủy đến thuở khai thiên lập địa'
+description: 'Những bản sử thi truyền miệng của các dân tộc bản địa Đài Loan, từ sự tích tổ tiên sinh ra từ tảng đá khổng lồ tại "vết nứt đá" của người Atayal, đến cuộc hôn nhân giữa hai anh em và sự tích đá trắng sinh người sau trận lũ lụt tại bộ lạc Malan của người Amis, cho đến truyền thuyết về con rắn khổng lồ chặn dòng suối hay Kaipisi bắn mặt trời để cứu dân làng của người Bunun. Những câu chuyện này thể hiện cách hiểu của mỗi tộc người về sự sáng thế, thiên tai và trật tự tự nhiên. Mặt trời bị bắn trúng đã hóa thành mặt trăng, đồng thời truyền dạy cách gieo trồng kê và thực hiện các nghi lễ theo chu kỳ trăng, giúp con người và thiên nhiên chuyển từ xung đột sang hòa hợp. Những câu chuyện này được truyền miệng qua nhiều thế hệ mà không có văn bản cố định, biến đổi và phân nhánh theo ngôn ngữ cũng như lối sống, là nền văn hóa sống nhằm duy trì bản sắc tộc người, các quy phạm xã hội và mối quan hệ giữa con người với vùng đất.'
 date: 2026-04-17
 category: 'Culture'
-tags:
-  ['Nguyên dân', 'Thần thoại', 'Văn học truyền miệng', 'Văn hóa Tây Ban Nha']
+tags: ['Thổ dân', 'Thần thoại', 'Văn học truyền miệng', 'Văn hóa Đài Loan']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/原住民神話.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3ad9f28eb81ce704'
 sourceBodyHash: 'sha256:93356a93ce6ebf61'
-translatedAt: '2026-11-05T06:34:42.755047+00:00'
+translatedAt: '2026-12-16T05:39:54.840121+00:00'
 ---
 
 > **30 giây tóm tắt:** Đảo này không chỉ đa dạng về thế giới tự nhiên, mà còn là kho báu về thần thoại văn hóa. Từ truyền thuyết sáng tạo của tộc Thái Dương với viên đá nứt, đến truyền thuyết bắn mặt trời của tộc Bụ Ngôn, rồi đến truyền thuyết lũ lụt và hôn nhân anh em của tộc A Mi, những câu chuyện truyền miệng này không chỉ xây dựng quan niệm vũ trụ của từng tộc đồng bọc, mà còn phản ánh trí tuệ sâu sắc về sự tương tác và thích nghi với môi trường tự nhiên. Những thần thoại này chính là chìa khóa không thể thiếu để hiểu văn hóa nguyên dân Tây Ban Nha.

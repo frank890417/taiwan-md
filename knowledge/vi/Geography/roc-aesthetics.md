@@ -1,18 +1,18 @@
 ---
-title: 'Nghệ thuật sống Đài Loan: Từ lá cờ tỉnh thành đến biển hiệu góc phố, một hòn đảo biến cuộc sống thành mảnh ghép thị giác'
-description: 'Từ cảnh quan đường phố, kiến trúc, lá cờ tỉnh thành, biển hiệu cho đến thiết kế ngành công cộng, khám phá cách mà nghệ thuật sống Đài Loan hình thành và tại sao không thể chỉ dùng từ "xấu" để tóm tắt cả một đảo.'
+title: 'Thẩm mỹ Trung Hoa Dân Quốc: Từ cờ các huyện thị đến biển hiệu góc phố, cách một hòn đảo biến cuộc sống thành mảnh ghép thị giác'
+description: 'Một nhãn dán châm biếm trên mạng, "thẩm mỹ Trung Hoa Dân Quốc" không phải là một phân loại chính thức của chính phủ, mà là một khung quan sát được tạo nên từ những biển hiệu độ bão hòa màu cao, cửa sổ sắt, nhà cơi nới trên sân thượng, dây điện chằng chịt và cờ các huyện thị. Đằng sau đó là nhu cầu nhà ở hậu chiến, sự cạnh tranh thương mại, quyền tự trị địa phương và hệ thống đấu thầu, không thể chỉ dùng từ "xấu" để khái quát. Sau khi đường dẫn cầu Trung Hiếu bị dỡ bỏ vào năm 2016, khu vực Bắc Môn đã cải tạo biển hiệu thông qua sự tham gia của cộng đồng; năm 2024, khu thương mại Quốc Hoa Hữu Ái tại Đài Nam đã thay mới 41 biển hiệu, và các dự án thiết kế khuôn viên trường học cũng được thúc đẩy từ năm 2019. Điểm tranh luận của cảnh quan đường phố là ai có quyền quyết định diện mạo đô thị, và liệu các quy tắc có thể cho phép địa phương tiếp tục lên tiếng hay không.'
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
     'cảnh quan đường phố',
     'thiết kế đô thị',
-    'lá cờ tỉnh thành',
+    'cờ huyện thị',
     'biển hiệu',
     'thiết kế công cộng',
     'giáo dục thẩm mỹ',
-    'khu vực đặc biệt Bắc Đại',
-    'nghệ thuật sống Đài Loan',
+    'đặc khu Bắc Đại',
+    'thẩm mỹ Trung Hoa Dân Quốc',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-05T13:23:03.345794+00:00'
+translatedAt: '2026-12-16T05:47:29.988661+00:00'
 ---
 
 15 tháng 10 năm 2024, Bộ Kinh tế công bố kết quả cải tạo biển hiệu khu thương mại Tân Hoa Thân Tình ở Đà Nẵng, tổng cộng thay mới 41 mặt biển hiệu cửa hàng. Năm 2016, cây cầu Trung Tâm ở Đài Bắc được tháo dỡ, cổng thành Bắc cuối cùng lại hiện ra từ dưới gầm cầu vượt, và khu vực xung quanh cũng bắt đầu tái trang trí lại đường phố và biển hiệu. Ngày 29 tháng 2 năm 2024, chính quyền thành phố Tân Bắc phê duyệt việc xem xét lại toàn bộ kế hoạch chi tiết khu vực cộng đồng Đại học Tân Bắc lần thứ hai.

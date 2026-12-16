@@ -1,30 +1,30 @@
 ---
-title: 'Văn hóa tang lễ và quan niệm sinh tử của Đài Loan'
-description: 'Từ tiếng khóc của Nữ hiếu Bạch Cầm đến việc an táng dưới gốc cây tại Vinh Ai Viên — người Đài Loan đã mất năm mươi năm để từ chôn cất chuyển sang hỏa táng, rồi lại mất mười năm để từ tháp linh cốt chuyển sang dưới gốc một cây.'
+title: 'Văn hóa tang lễ và quan niệm sinh tử tại Đài Loan'
+description: 'Cuộc cách mạng thầm lặng trong nghi thức tang lễ tại Đài Loan, đi từ phong thủy thổ táng, nhặt xương và tiếng khóc của người con hiếu thảo Bạch Cầm, hướng tới hỏa táng và tang lễ tự nhiên thân thiện với môi trường. Vào thập niên 1970, chính phủ đã thúc đẩy hỏa táng do các vấn đề về vệ sinh công cộng và thiếu hụt quỹ đất, đưa tỷ lệ hỏa táng đạt mức 98,7% vào năm 2019. Năm 2009, Thiền sư Thánh Nghiêm với phương pháp an táng dưới gốc cây — không phát cáo phó, không xây mộ, không lập bia — đã đưa tang lễ bảo vệ môi trường trở thành một xu hướng chính yếu; đến năm 2017, số lượng tang lễ bảo vệ môi trường đạt 9.135 trường hợp, lần đầu tiên vượt qua thổ táng, và tính đến cuối năm 2023 đã lũy kế hơn 140.000 người. Khi sự phô trương không còn là câu trả lời duy nhất cho lòng hiếu thảo, quyền quyết định về cái chết cũng chuyển dịch từ gia tộc sang cá nhân, và việc tiễn biệt dần chuyển từ hình thức trình diễn cho người sống xem sang để người quá cố được ra đi trong thanh thản.'
 date: 2026-04-08
 category: 'Culture'
-subcategory: 'Culture'
-author: 'Taiwan.md'
 tags:
   [
-    'tang lễ',
-    'an táng sinh thái',
-    'tang lễ',
-    'Nữ hiếu Bạch Cầm',
-    'Thanh Minh',
-    'quan niệm sinh tử',
+    'Tang lễ',
+    'Tang lễ bảo vệ môi trường',
+    'Tang lễ',
+    'Hiếu nữ Bạch Cầm',
+    'Tiết Thanh minh',
+    'Quan niệm sinh tử',
   ]
-readingTime: 13
+subcategory: 'Culture'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-08
 lastHumanReview: false
-featured: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣殯葬文化與生死觀.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:c4dd3375c0cfa0a5'
 sourceBodyHash: 'sha256:a20df4f3c36414b3'
-translatedAt: '2026-07-24T23:02:11+08:00'
+translatedAt: '2026-12-16T05:25:44.602455+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Năm 2009, Thánh Nghiêm Pháp sư viên tịch, di chúc chỉ nói "không phát tử văn, không xây mộ, không lập bia". Xương khửu được an táng dưới gốc một cây, không khắc tên. Năm đó tỷ lệ hỏa táng tại Đài Loan đã gần chín thành, và năm 2024 tăng vọt lên 98,7%, gần như không ai còn chôn cất nữa. Từ đội tang lễ nhảy cột trên xe điện tử trang trí, đến gia quyến an táng xương khửu lặng lẽ tại Vinh Ai Viên — cách người Đài Loan đối mặt với cái chết đang đảo ngược với tốc độ một thế hệ.

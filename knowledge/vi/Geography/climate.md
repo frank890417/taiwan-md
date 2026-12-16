@@ -1,9 +1,9 @@
 ---
 title: 'Khí hậu Đài Loan'
-description: 'Lượng mưa trung bình năm là 2,5 lần trung bình toàn cầu, nhưng xếp hạng trong top 20 quốc gia thiếu nước của thế giới — khí hậu Đài Loan từng không giống như bạn tưởng tượng'
+description: 'Một hòn đảo thiếu nước dù lượng mưa cao, với lượng mưa trung bình hàng năm của Đài Loan là 2.500 mm, gấp 2,5 lần mức trung bình toàn cầu, nhưng có tới 80% lượng mưa tập trung vào khoảng thời gian từ tháng 5 đến tháng 10. Với địa hình dốc và dòng chảy xiết, Đài Loan vẫn nằm trong danh sách 20 quốc gia thiếu nước nhất thế giới. Mưa Mai Vũ chiếm từ 15% đến 20% lượng mưa hàng năm, trong khi mưa bão chiếm từ 30% đến 40%, vừa là cơ chế bổ sung nước cho các hồ chứa, vừa là nguồn cơn của thiên tai. Trong cơn bão Morakot năm 2009, Alishan đã ghi nhận lượng mưa lên tới 1.403 mm trong vòng 24 giờ; đợt hạn hán trăm năm qua vào năm 2021 cũng khiến dung tích hồ chứa Tsengwen chỉ còn chưa đầy 5%. Sự luân phiên giữa mưa lớn và hạn hán đang buộc Đài Loan phải tái tư duy về việc phân bổ nguồn nước.'
 date: 2026-03-31
 category: 'Geography'
-tags: ['Địa lý', 'Khí hậu', 'Bão', 'Mêu', 'Thay đổi khí hậu']
+tags: ['Địa lý', 'Khí hậu', 'Bão', 'Mưa Mai Vũ', 'Biến đổi khí hậu']
 subcategory: '氣候與溫泉'
 author: 'Taiwan.md'
 featured: true
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/氣候.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:0275e27f1a1e4e68'
 sourceBodyHash: 'sha256:c3a7643c439033af'
-translatedAt: '2026-11-18T17:01:48.654403+00:00'
+translatedAt: '2026-12-16T05:59:30.514701+00:00'
 ---
 
 # Khí hậu Đài Loan

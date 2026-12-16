@@ -1,9 +1,9 @@
 ---
-title: 'Gieo Sỏi: Lắng Nghe Tiếng Nói Thần Linh Sau Tỷ Lệ 50%'
-description: 'Từ sự kiên trì của nghệ nhân Hoàng Dịch Huân (黃奕薰) ở Trúc Đầu, đến truyền thuyết về 20 viên Thánh Giảo tại Miếu Từ Thiên ở Bình Đông với giải thưởng 3 triệu Đài tệ, chúng ta khám phá tỷ lệ và "nhiệt độ" trong giao tiếp giữa người dân và thần linh của Đài Loan.'
+title: 'Gieo quẻ: Lắng nghe tiếng nói của thần linh đằng sau xác suất 50%'
+description: 'Một nghi thức dân gian nhằm kết nối giữa người và thần, thông qua cặp chén bán nguyệt để phản hồi tín đồ bằng các trạng thái: Thánh giảo (thành công), Tiếu giảo (vui vẻ/không rõ ràng) hoặc Âm giảo (thất bại). Nghệ nhân Hoàng Dịch Huân tại Gia Nghĩa kiên trì chế tác quẻ từ đầu tre gai, trải qua quy trình từ thu thập, phơi nắng, phơi trong bóng râm đến cắt gọt kéo dài nhiều năm, gửi gắm ý nghĩa về việc "lưu giữ đức hạnh". Về mặt vật lý, nếu trọng tâm của chén khiến mặt phẳng hướng lên trên thì xác suất sẽ cao hơn một chút, với tỷ lệ Thánh giảo rơi vào khoảng 50% đến 52%. Tại cung Quy Lai Từ Thiên ở Bồng Thái, cuộc thi gieo quẻ năm 2026 thách thức giải thưởng NT$3 triệu với yêu cầu đạt 20 lần Thánh giảo liên tiếp, nhưng cho đến nay kỷ lục cao nhất mới chỉ là 17 lần. Khoa học có thể giải thích về xác suất và hiện tượng chén đứng thẳng, nhưng đức tin lại là nơi xoa dịu sự bất an của con người trước những quyết định như chuyển nhà hay hôn nhân, biến tiếng va chạm giòn tan khi rơi xuống đất thành lời khẳng định để tiếp tục vững bước.'
 date: 2026-03-27
 category: 'Culture'
-tags: ['Tín ngưỡng dân gian', 'Thủ công truyền thống', 'Gieo sỏi']
+tags: ['Tín ngưỡng dân gian', 'Thủ công truyền thống', 'Gieo quẻ']
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/擲筊.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f8a1e86f13d5a657'
 sourceBodyHash: 'sha256:ef724755039c89a7'
-translatedAt: '2026-09-22T08:09:29+08:00'
+translatedAt: '2026-12-16T05:41:39.330228+00:00'
 ---
 
 > **Tổng quan 30 giây:**

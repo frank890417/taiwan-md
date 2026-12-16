@@ -1,10 +1,16 @@
 ---
-title: 'Động đất: Ký ức của hòn đảo khi cùng "Địa Ngưu" khiêu vũ'
-description: 'Tại sao người nước ngoài sợ đến chết, còn người Đài Loan chỉ quan tâm mì gói có bị nhão không? Từ hiện tượng "Địa Sinh Mao" thời Thanh triều đến trận động đất năm 921, hãy xem hòn đảo này đã nội hóa thảm họa thành sinh hoạt thường nhật như thế nào.'
+title: 'Động đất: Ký ức về hòn đảo nhảy múa cùng Địa Ngưu'
+description: 'Là một hòn đảo nằm tại nơi giao nhau của các mảng kiến tạo, Đài Loan đã đi từ những hiện tượng kỳ bí thời kỳ Thanh trị như "địa sinh mao" đến truyền thuyết "Địa Ngưu lật mình". Năm 1897, máy đo địa chấn đầu tiên tại Trạm Khí tượng Đài Bắc đã mở ra kỷ nguyên quan sát khoa học. Trận đại động đất Hsinchu-Taichung năm 1935 đã khiến 3.276 người thiệt mạng; trận đại động đất 921 Jiji năm 1999 kéo dài 102 giây và cướp đi 2.415 sinh mạng, sau đó đã làm thay đổi hoàn toàn các quy định về phòng chống thiên tai và xây dựng. Từ bài tập diễn tập phòng chống thiên tai "Nằm xuống, Che chắn, Giữ vững" ở bậc tiểu học cho đến hệ thống cảnh báo quốc gia qua điện thoại di động trên toàn Đài Loan, sự bình tĩnh của người dân Đài Loan không phải là không biết sợ, mà là sự chuẩn bị sinh tồn để cùng chung sống với động đất.'
 date: 2026-04-17
 category: 'Society'
 tags:
-  ['Văn hóa', 'Đời sống', 'Lịch sử', 'Ký ức thảm họa', 'Truyền thuyết Địa Ngưu']
+  [
+    'Văn hóa',
+    'Đời sống',
+    'Lịch sử',
+    'Ký ức thiên tai',
+    'Truyền thuyết Địa Ngưu',
+  ]
 subcategory: '社會韌性'
 author: 'Taiwan.md'
 featured: false
@@ -14,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/地震.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:eb48495c8ad7ee41'
 sourceBodyHash: 'sha256:58b5b912b5042f24'
-translatedAt: '2026-11-04T18:59:14.858265+00:00'
+translatedAt: '2026-12-16T05:37:16.728138+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Đài Loan nằm ở giao điểm của các mảng kiến tạo, động đất là định mệnh của hòn đảo này. Bài viết bắt đầu từ truyền thuyết "Địa Ngưu lật mình" do bản địa sáng tạo, trải dài từ các ghi chép dị thường thời Thanh triều đến bước ngoặt hệ thống của trận đại địa chấn năm 921, khám phá cách người Đài Loan chuyển từ sợ hãi sang "bình tĩnh", và xây dựng khả năng chống chịu cấp thế giới trong cơn rung lắc.

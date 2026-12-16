@@ -1,15 +1,15 @@
 ---
-title: 'Nhạc dân tộc Đài Loan: Tiếng đảo mọc trên nhạc cụ Trung Quốc'
-description: 'Năm 1949, đàn nhị và tỳ bà vượt biển theo Chính phủ Trung Hoa Dân Quốc; bảy mươi năm sau, Dàn nhạc dân tộc Đài Loan thực hiện ca múa tám tiếng của người Bunun. Nhạc dân tộc Đài Loan phát triển từ biểu tượng của chính thống chính trị sang một loài nhạc hoàn toàn khác biệt với bên kia Eo biển.'
+title: 'Nhạc cụ truyền thống Đài Loan: Âm hưởng của hòn đảo nảy mầm từ nhạc cụ Trung Hoa'
+description: 'Mang theo âm hưởng vượt biển đến, sau năm 1949, nhạc cụ truyền thống tại Đài Loan đã dần chuyển mình từ biểu tượng của "chính thống văn hóa Trung Hoa" để nuôi dưỡng nên tiếng nói riêng biệt của hòn đảo. Dàn nhạc Quốc nhạc Thành phố Đài Bắc được thành lập vào năm 1979, lần đầu tiên đưa việc biểu diễn nhạc cụ truyền thống trở thành một nghề nghiệp chuyên nghiệp; trong khi đó, Dàn nhạc Quốc nhạc Đài Loan đã trải qua hành trình 28 năm từ một dàn nhạc thực nghiệm thuộc trường đại học vào năm 1984 cho đến khi chính thức mang tên gọi này vào năm 2012. Tô Văn Khánh (Su Wen-ching) đã viết về Kim Môn qua tác phẩm "Truyền thuyết Thần Sư Sư"; còn tác phẩm "Vượt Đèo" do Dàn nhạc Quốc nhạc Đài Loan ủy thác sáng tác đã tạo nên cuộc đối thoại giữa âm nhạc dân tộc Bunun và biên chế nhạc cụ truyền thống, đồng thời cũng gây ra những tranh luận về chiếm dụng văn hóa. Nhạc cụ như nhị hồ hay tỳ bà vẫn không đổi, nhưng danh mục tác phẩm đã chuyển hướng từ dòng sông Hoàng Hà, Trường Giang sang gió biển Kim Môn và dãy núi Trung Ương.'
 date: 2026-04-03
 category: 'Music'
 tags:
   [
-    'nhạc dân tộc',
-    'âm nhạc truyền thống',
-    'Dàn nhạc dân tộc Đài Bắc',
-    'âm nhạc dân tộc',
-    'sự hòa trộn văn hóa',
+    'Nhạc cụ truyền thống',
+    'Âm nhạc cổ truyền',
+    'Dàn nhạc Quốc nhạc Thành phố Đài Bắc',
+    'Âm nhạc dân tộc',
+    'Giao thoa văn hóa',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ sporeLinks:
     date: '2026-04-04'
     url: 'https://x.com/taiwandotmd/status/2040438911697379383'
 translatedFrom: 'Music/台灣國樂.md'
-sourceCommitSha: 'dd39065b2'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:e1bc3aa8197e4184'
 sourceBodyHash: 'sha256:c0bd2cc77ca9d51c'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-16T05:49:44.548812+00:00'
 ---
 
 # Nhạc dân tộc Đài Loan: Tiếng đảo mọc trên nhạc cụ Trung Quốc

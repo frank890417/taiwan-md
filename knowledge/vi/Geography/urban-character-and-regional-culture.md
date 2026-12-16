@@ -1,12 +1,12 @@
 ---
-title: 'Đặc trưng đô thị và văn hóa khu vực'
-description: 'Từ trung tâm đô thị quốc tế ở Đài Bắc đến khí dĩ cổ kính ở Đài Nam, cách mà các thành phố khác nhau của Đài Loan tạo nên bản sắc địa phương độc đáo'
+title: 'Đặc trưng đô thị và văn hóa vùng miền'
+description: 'Bản đồ văn hóa đô thị: Sau khi cải cách năm đô thị lớn vào năm 2010 và việc nâng cấp lên thành phố trực thuộc trung ương của Đào Viên vào năm 2014, Đài Loan đã hình thành nên sáu đô thị lớn, nơi tập trung khoảng 70% dân số. Đài Bắc là trung tâm chính trị, kinh tế và văn hóa; Tân Trúc trở thành trọng điểm bán dẫn nhờ việc thành lập Khu khoa học vào năm 1980; Đài Nam kể từ khi xây dựng thành Zeeland năm 1624 đã từng là trung tâm chính trị của Đài Loan trong hơn hai trăm năm; trong khi Cao Hùng đang chuyển mình từ một cảng công nghiệp nặng sang đô thị văn hóa sáng tạo và du lịch. Khu vực Hoa Đông có tổng dân số khoảng 520.000 người nhưng sở hữu cảnh quan núi biển hùng vĩ cùng sự đa dạng của các nền văn hóa bản địa. Sự phân công lao động giữa các thành phố đã tạo nên những nhịp sống khác nhau, đồng thời để lại những thách thức về tập trung nguồn lực, tình trạng chảy máu chất xám ở giới trẻ và việc làm thế nào để duy trì bản sắc địa phương.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'đô thị',
-    'văn hóa khu vực',
+    'văn hóa vùng miền',
     'đặc trưng địa phương',
     'phát triển đô thị',
     'địa lý văn hóa',
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/城市特色與區域文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:7dadbaf276fb07ab'
 sourceBodyHash: 'sha256:755b0e65ac133cb0'
-translatedAt: '2026-11-18T16:51:37.555635+00:00'
+translatedAt: '2026-12-16T05:51:44.671653+00:00'
 ---
 
 # Đặc trưng đô thị và văn hóa khu vực
