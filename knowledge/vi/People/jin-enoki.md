@@ -1,16 +1,16 @@
 ---
-title: 'Jin — Cây nấm kim tiêu'
-description: 'Với những câu chuyện về đời sống tại Đài Loan, cô tích lũy được ảnh hưởng ở quy mô triệu người, và đã biến chủ đề "người Hàn Quốc sống ở Đài Loan" từ những tựa báo chí thành một dạng nội dung có thể theo dõi hàng ngày.'
+title: 'Kim Châm Cô'
+description: 'YouTuber quốc tịch Hàn Quốc đang sinh sống tại Đài Loan, chủ sở hữu kênh "Han-gou-ei Kim Châm Cô". Không phụ thuộc vào các hội nhóm người hâm mộ hay hệ thống quản lý, cô đã duy trì việc sử dụng tiếng Trung để biến ngôn ngữ, ẩm thực và tương tác xã hội thành những câu chuyện đời thường, giúp khái niệm "người Hàn Quốc tại Đài Loan" chuyển mình từ một chủ đề tin tức đơn thuần thành một loại hình nội dung được cập nhật liên tục. Tháng 4 năm 2026, cô phát hành đĩa đơn 〈A Kim Gia〉, đưa những trải nghiệm "sắp suy sụp" thường nhật tại Đài Loan như chờ đèn đỏ quá lâu hay không nhận được hóa đơn vào nhạc nhảy. Tờ Liberty Times đã thực hiện bài báo với tiêu đề "Hướng dẫn sinh tồn tại Đài Loan", tiếp nối lộ trình thấu hiểu Đài Loan thông qua những kinh nghiệm đời thường.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'nhân vật nổi tiếng',
-    'cây nấm kim tiêu',
+    'Nhân vật nổi tiếng',
+    'Kim Châm Cô',
     'Hàn Quốc',
     'YouTuber',
-    'người Hàn Quốc tại Đài Loan',
-    'nền tảng số',
+    'Người Hàn Quốc tại Đài Loan',
+    'Truyền thông mới',
     'Đài Loan',
   ]
 subcategory: '流行人物'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/金針菇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-09-20T21:46:47.043179+00:00'
+translatedAt: '2026-12-16T11:34:21.416236+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Jin (cây nấm kim tiêu) không phải một cầu thủ nước ngoài trên sân bóng, mà là một người sáng tạo nội dung có sức bền lâu dài trên các nền tảng. Cô ghi lại cuộc sống tại Đài Loan bằng tiếng Trung Quốc, biến chủ đề "người Hàn Quốc sống ở Đài Loan" thành một loại nội dung có thể tiếp tục cập nhật theo dõi, với ảnh hưởng vượt quá những video đơn lẻ hoặc sự kiện cô lập.

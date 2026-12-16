@@ -1,17 +1,17 @@
 ---
-title: 'Byun Ha-yul'
-description: 'Từ đại diện nữ cộng sĩ Hàn Quốc của đội Trung Tín Anh Em đến việc gia hạn hợp đồng qua các mùa giải, cô không chỉ nổi tiếng cao mà còn công khai thừa nhận ảnh hưởng của vấn đề sức khỏe gia đình đối với tâm trạng cô—thể hiện khía cạnh áp lực thực sự của công việc ứng viên.'
+title: 'Byun Ha-ryul'
+description: 'Một trong những thành viên chủ chốt người Hàn Quốc của đội cổ vũ Passion Sisters thuộc CLB CTBC Brothers. Cô vẫn nằm trong danh sách trụ cột khi đội hình mới được công bố trước mùa giải 2026 và là nhân tố cố định trong kế hoạch nhân sự xuyên suốt các mùa giải. Tại buổi họp báo trước mùa giải, cô đã chia sẻ về Giải bóng chày thế giới (WBC), đồng thời bày tỏ tình cảm sâu sắc dành cho mảnh đất Đài Loan sau một thời gian gắn bó. Cô cũng thẳng thắn chia sẻ về tâm trạng xuống dốc do lo lắng cho sức khỏe của ông ngoại khiến mẹ cô không khỏi bất an. Trong khi dư luận luôn kỳ vọng những người cổ vũ phải luôn giữ tinh thần tích cực, việc cô nói rõ về "trạng thái không tốt" đã giúp người hâm mộ thấu hiểu được chi phí cảm xúc đằng sau công việc cổ vũ dưới sự quan sát khắt khe của công chúng.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'nhân vật nổi tiếng',
-    'Byun Ha-yul',
+    'Nhân vật nổi tiếng',
+    'Byun Ha-ryul',
     'Hàn Quốc',
-    'đội cổ vũ',
-    'Trung Tín Anh Em',
+    'Đội cổ vũ',
+    'CTBC Brothers',
     'Passion Sisters',
-    'giải bóng chày chuyên nghiệp Đài Loan',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/邊荷律.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: '2026-09-20T22:39:03.913361+00:00'
+translatedAt: '2026-12-16T11:18:18.324847+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Byun Ha-yul (邊荷律) là một trong những thành viên chính yếu người Hàn Quốc của nhóm cổ vũ Passion Sisters trong đội Trung Tín Anh Em. Xung quanh mùa giải 2026, cô không chỉ nói về Giải bóng chày cổ điển thế giới (WBC) và cảm xúc khi sống ở Đài Loan, mà còn giải thích cách tình trạng sức khỏe gia đình ảnh hưởng đến tâm trạng của cô—điều này mở rộng cuộc thảo luận từ "sức hấp dẫn trên sân khấu" sang "căng thẳng giữa công việc và gia đình".

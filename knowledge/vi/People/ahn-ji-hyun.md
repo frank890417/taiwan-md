@@ -1,15 +1,15 @@
 ---
-title: 'An Chi-ai: Từ cổ vũ viên chuyên nghiệp Hàn Quốc đến ngoại binh chủ lực của Đài Loan Steel Wing Stars, cô mang kinh nghiệm biểu diễn quốc tế đến sân nhà ở Cao Hùng; lịch trình tại Đại Cự Đản năm 2026 cũng là điểm quan sát công khai về sự điều chỉnh chấn thương và vai trò bên sân.'
-description: 'Từ khi Đài Loan Steel gia nhập Trung Chức, An Chi-ai đã có mặt từ đầu. Trong giai đoạn chuyển địa điểm sang Đại Cự Đản vào tháng 5 năm 2026, truyền thông đã đưa tin về sự điều chỉnh của cô tại khu vực bên sân và các buổi biểu diễn sau trận đấu do chấn thương vai.'
+title: 'An Chi-hyeon'
+description: 'Cổ động viên người Hàn Quốc, gia nhập Wing Stars khi đội TSG Hung Eagles tham gia giải CPBL vào năm 2023. Cô luôn đứng ở hàng đầu trong các hoạt động cổ vũ, đồng hành cùng đội bóng từ các hoạt động tiền mùa giải cho đến các trận đấu chính thức và trưởng thành cùng hệ thống của câu lạc bộ; tại buổi họp báo thành lập đội, cô được mô tả với vai trò dẫn dắt thông qua các danh xưng như "Giám đốc cổ vũ". Vào tháng 5 năm 2026, trong lịch trình thi đấu tại sân vận động Đại Hùng Đài Bắc, do bị trật khớp vai phải nên cô không thể cổ vũ theo hình thức định sẵn, thay vào đó đã điều chỉnh bằng cách biểu diễn bên lề sân và sau trận đấu. Cô là minh chứng cho mô hình hoạt động lâu dài của các cổ động viên Hàn Quốc tại Đài Loan — gắn bó với một sân vận động cố định, một thương hiệu cố định và nhịp độ xuất hiện cố định, đồng thời phải chịu đựng những tổn hại về thể chất khi mật độ thi đấu tăng cao.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Nhân vật nổi tiếng',
-    'An Chi-ai',
+    'An Chi-hyeon',
     'Hàn Quốc',
-    'cổ vũ viên',
-    'Đài Loan Steel Eagles',
+    'Đội cổ động',
+    'TSG Hung Eagles',
     'Wing Stars',
     'Cao Hùng',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/安芝儇.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: '2026-09-20T00:52:41+08:00'
+translatedAt: '2026-12-16T11:21:59.787333+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Khi Đài Loan Steel gia nhập Trung Chức vào năm 2023, An Chi-ai đã tham gia hệ thống Wing Stars và luôn đứng ở hàng đầu. Trong giai đoạn chuyển địa điểm sang Đại Cự Đản vào tháng 5 năm 2026, truyền thông cũng đưa tin về sự điều chỉnh của cô tại khu vực bên sân và các buổi biểu diễn sau trận đấu do chấn thương như "trật khớp vai phải", cho thấy ngay cả những ngoại binh nổi tiếng cũng phải đối mặt với rủi ro thể chất và áp lực lịch trình.

@@ -1,14 +1,14 @@
 ---
-title: 'Nam Min-jeong'
-description: 'Là đại diện người Hàn Quốc duy nhất được hệ thống Fubon giữ chân qua nhiều mùa giải, cô đã chuyển hóa "sự nổi tiếng nhất thời" thành "mẫu hình ứng viên chuyên nghiệp có thể dự đoán được sự xuất hiện".'
+title: 'Nam Mân Trinh'
+description: 'Thành viên đội cổ vũ người Hàn Quốc, cùng với Lý Nhã Anh và Lý Châu Ngân tạo nên trục nhân sự nòng cốt người Hàn của Fubon Angels thuộc đội Fubon Guardians. Từ khóa dành cho cô không phải là bùng nổ nhất thời, mà là sự duy trì: khi Fubon tiếp tục cấu trúc nhân sự nòng cốt người Hàn vào năm 2026, cô vẫn nằm trong đội hình chính, cho thấy vai trò của cô đã được thể chế hóa thay vì chỉ là một thử nghiệm thị trường ngắn hạn. Tại buổi họp báo đầu mùa giải, nhiều thành viên người Hàn đã chào hỏi bằng tiếng Trung, và cô cũng tự giới thiệu bản thân bằng tiếng Đài Loan. Cô khiến khái niệm "ngoại binh Hàn Quốc" bớt đi cảm giác tạm thời và thêm vào cảm giác chuyên nghiệp thường nhật — nếu làn sóng ngoại binh Hàn đầu tiên mang lại sự mới mẻ, thì làn sóng của cô chính là sự bình thường hóa, và chính sự bình thường hóa mới là sức mạnh thực sự làm thay đổi cấu trúc văn hóa.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Nhân vật nổi tiếng',
-    'Nam Min-jeong',
+    'Nam Mân Trinh',
     'Hàn Quốc',
-    'Nhóm cheerleader',
+    'Đội cổ vũ',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/南珉貞.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:49ee8ab737cfd2c1'
+sourceCommitSha: '1553701c77'
+sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-09-20T22:50:12.208529+00:00'
+translatedAt: '2026-12-16T11:14:29.247313+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Từ khóa của Nam Min Chân không phải là «bùng nổ», mà là «gắn bó». Cô liên tục đứng ở những vị trí có độ nhìn cao tại Fubon, khiến các cheerleader Hàn Quốc tại Đài Loan chuyển từ những chủ đề nhất thời, dần trở thành nhật ký nghề nghiệp có thể dự đoán.

@@ -1,18 +1,18 @@
 ---
-title: 'In Hải Cương: Nhà triết học giảm cấp tự do chính trị vào Đài Loan tại phố Wú Zhôu'
-description: 'Năm 1949, từ Nam Kinh bay xuống Bắc Kinh, người trẻ Hồ Bằng In Phúc Sinh với bí danh In Hải Cương trở thành tác giả chính của tạp chí Tự Do Trung Hoa, giáo viên bộ môn triết học Đại Học Đài Loan. Ông dạy học sinh phương pháp luật lý thực chứng để "kháng sinh tư tưởng", xuất bản bài báo chọn trúng lại chính sách của Chiang Chiang-chi, bị đình đệnh tại ngôi nhà trên đường Wú Zhôu, mất vì ung thư dạ dày vào năm 1969 tuổi 49, để lại mô hình tinh thần của tự do chính trị Đài Loan đầy đủ nhất.'
+title: 'Yin Hai-kuang: Nhà triết học đã gieo mầm chủ nghĩa tự do vào Đài Loan tại ngõ 18 phố Wenzhou'
+description: 'Nhà triết học theo chủ nghĩa tự do, người viết chính của tờ "Tự do Trung Quốc", giáo sư khoa Triết học Đại học Quốc gia Đài Loan. Năm 1949, ông cùng tờ "Trung ương Nhật báo" di cư sang Đài Loan, biến các tạp chí phản cộng thành sách giáo khoa về chủ nghĩa tự do. Năm 1960, ông viết bài "Đại giang đông lưu đương bất trụ", ba ngày sau đó Lôi Chấn bị bắt; dù không bị giam giữ nhưng ông đã bị giám sát tại ngõ 18 phố Wenzhou, các không gian phát ngôn công cộng bị tước đoạt một cách hệ thống. Những buổi đàm đạo tại phòng khách đã tạo nên những tên tuổi như Lâm Dục Sinh, Trương Hạo, Lý Áo; tác phẩm "Triển vọng văn hóa Trung Hoa" bị cấm vào năm 1966, và ông qua đời vì ung thư dạ dày vào năm 1969 ở tuổi 49. Phòng khách tại phố Wenzhou chưa bao giờ đóng lại, nó chỉ thay đổi hình thức để chờ đợi người tiếp theo sẵn sàng trả giá để mở cửa trở lại.'
 date: 2026-05-02
 category: 'People'
 tags:
   [
-    'In Hải Cương',
-    'Tự Do Trung Hoa',
-    'Vụ sự Lê Hàn',
-    'Bộ môn triết học Đại Học Đài Loan',
-    'Tự do chính trị',
-    'Bạo lực trắng',
-    'Đường Wú Zhôu',
-    'Tầm nhìn về văn hóa Trung Quốc',
+    'Yin Hai-kuang',
+    'Tự do Trung Quốc',
+    'Sự kiện Lôi Chấn',
+    'Khoa Triết học Đại học Quốc gia Đài Loan',
+    'Chủ nghĩa tự do',
+    'Khủng bố trắng',
+    'Phố Wenzhou',
+    'Triển vọng văn hóa Trung Hoa',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
 sourceBodyHash: 'sha256:51ae38d79a7cc954'
-translatedAt: '2026-07-26T20:52:22+08:00'
+translatedAt: '2026-12-16T11:25:10.493910+00:00'
 ---
 
 > **30 giây tóm tắt:**

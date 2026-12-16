@@ -1,17 +1,17 @@
 ---
-title: 'Hồ Tế Hoàn: Từ cô gái xinh đẹp linh thiêng đến quốc vương nữ mạnh mẽ "hai chết một thương tích"'
-description: 'Năm 1994 xuất hiện với nhóm S.O.S, năm 2001 nhờ vai "Cám Già" trong Tia Hoa Vườn lan tỏa khắp châu Á, năm 2005 với Hoàng Hậu Thẩm Mỹ khẳng định nhãn hiệu thẩm mỹ, năm 2025 tháng 2 từ chứng vì nhiễm trùng phổi khiến qua đời ở độ tuổi 48. Cô gái này dùng sự kiên trì theo đuổi vẻ đẹp để đối đầu với sự không kiểm soát của cuộc đời, và trong cơn bão hôn nhân, để lại góc sâu nhất của khó khăn của phụ nữ hiện đại.'
+title: 'Từ thiếu nữ tinh nghịch đến "nữ vương" kiên cường trải qua hai lần sảy thai và một lần cận kề cái chết: Từ cuộc đời của Từ Hi Viện'
+description: 'Xuất thân là người dẫn chương trình giải trí, nữ diễn viên này cùng em gái Từ Hi Đệ thành lập nhóm S.O.S vào năm 1994. Năm 1997, cô đảm nhận chương trình "Giải trí Bách phân bách". Đến năm 2001, vai diễn "San Chai" trong phim "Vườn sao băng" đã giúp cô nổi tiếng khắp châu Á. Năm 2005, cô xuất bản cuốn "Đại vương làm đẹp", tái bản 7 lần chỉ trong hai tuần với doanh số vượt quá 800.000 bản, trở thành người dẫn dắt văn hóa làm đẹp. Năm 2010, sau 4 lần gặp gỡ và 20 ngày hẹn hò với Uông Tiểu Phi, cô đã kết hôn chớp nhoáng. Năm 2024, cô công khai trước công chúng về hai lần sảy thai và một lần suýt chết khi sinh con thông qua tuyên bố "mười năm hôn nhân, hai lần mất con, một lần trọng thương". Tháng 2 năm 2025, cô qua đời ở tuổi 48 do biến chứng viêm phổi sau khi mắc cúm.'
 date: 2026-04-28
 category: 'People'
 tags:
   [
-    'Hồ Tế Hoàn',
+    'Từ Hi Viện',
     'Đại S',
-    'Vong Thái Phi',
-    'Cơ Tân Hạ',
-    'Tia Hoa Vườn',
-    'Hoàng Hậu Thẩm Mỹ',
-    'Giải Trí Phần Trăm',
+    'Uông Tiểu Phi',
+    'Cụ Tuấn Diệp',
+    'Vườn sao băng',
+    'Đại vương làm đẹp',
+    'Giải trí Bách phân bách',
   ]
 subcategory: '電影與戲劇'
 author: 'idlccp1984'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/徐熙媛.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:85fa468fad16ec09'
 sourceBodyHash: 'sha256:7ad4c339c52ad6fb'
-translatedAt: '2026-11-05T00:42:44.360881+00:00'
+translatedAt: '2026-12-16T11:30:20.063340+00:00'
 ---
 
 > **30 giây tóm tắt:** Hồ Tế Hoàn (tên đương ngữ Đại S), sinh năm 1976, người Hoa nước Đài Loan, diễn viên, ca sĩ, người dẫn chương trình. Năm 1994 cùng em gái Hồ Tế Nhi xuất hiện với nhóm "S.O.S", năm 2001 nhờ vai "Cám Già" trong Tia Hoa Vườn nổi tiếng khắp châu Á, năm 2005 với Hoàng Hậu Thẩm Mỹ dẫn dắt xu hướng thẩm mỹ. Hai cuộc hôn nhân sau đó, năm 2024 công bố bằng lời khẳng định "mười năm hôn nhân hai chết một thương tích" khiến các báo chí bất ngờ, năm 2025 tháng 2 ngày 2 từ chứng vì nhiễm trùng hạch mạch kèm theo nhiễm trùng phổi, qua đời tại độ tuổi 48.

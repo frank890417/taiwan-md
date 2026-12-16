@@ -1,17 +1,17 @@
 ---
-title: 'Lý A Anh'
-description: 'Một trong những đại diện "lâu dài" của lực lượng hỗ trợ Hàn Quốc, cô đã biến độ hiển thị cao thành sự ổn định cao trong hệ thống Fubon, trở thành nhân tố cốt lõi cả trên sân bóng lẫn nội dung thương mại.'
+title: 'Lý Nhã Anh'
+description: 'Thành viên đội cổ vũ người Hàn Quốc, gia nhập Fubon Angels của đội Fubon Guardians với kinh nghiệm cổ vũ chuyên nghiệp tại Hàn Quốc. Với việc tiếp tục gắn bó qua các mùa giải và tần suất xuất hiện cao, cô là một ví dụ điển hình về ngoại binh Hàn Quốc theo kiểu "luôn luôn đồng hành" thay vì "nổi tiếng nhất thời" tại Đài Loan. Trong mùa giải 2026, Fubon đã lấy chủ đề năm trụ cột ngoại binh Hàn Quốc làm câu chuyện mở màn; tại buổi họp báo khai mạc vào tháng 3, cô đã cùng nhiều thành viên người Hàn khác xuất hiện trên sân khấu, tự giới thiệu bằng tiếng Trung và thảo luận về sự phân công vai trò trong "nhóm quốc tế". Với nhịp độ biểu diễn gọn gàng, phản xạ nhanh trước ống kính, mối quan hệ của cô với người hâm mộ thiên về sự đồng hành lâu dài. Giá trị của cô không nằm ở những khoảnh khắc bùng nổ nhất thời, mà ở sự ổn định có thể lặp lại: ngoại binh Hàn Quốc đang chuyển mình từ việc được theo dõi sang việc được hệ thống hóa.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'nhân vật đương đại',
-    'Lý A Anh',
+    'Nhân vật nổi tiếng',
+    'Lý Nhã Anh',
     'Hàn Quốc',
-    'nhóm cổ vũ',
+    'Đội cổ vũ',
     'Fubon Guardians',
     'Fubon Angels',
-    'bóng chày chuyên nghiệp',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/李雅英.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-09-20T22:23:17.332439+00:00'
+translatedAt: '2026-12-16T11:36:03.401871+00:00'
 ---
 
 > **30 giây tổng quan:** Lý A Anh tại Đài Loan không phải trường hợp "nổi tiếng một lúc", mà là trường hợp "luôn ở đó". Cô liên tục cộng tác với Fubon qua nhiều mùa giải, duy trì mức độ tham gia cao và khả năng nhận dạng cao, biến lực lượng hỗ trợ Hàn Quốc từ nhân vật gây chuyên đề thành bộ khung nội dung cố định trên sân bóng.

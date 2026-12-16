@@ -1,15 +1,15 @@
 ---
-title: 'Lý Đa Huệ'
-description: 'Từ đội cheerleader Hàn Quốc đến đại diện ứng viên hàng đầu của giải bóng chày chuyên nghiệp Đài Loan, cô đã biến "sự phổ biến ở sân khách" thành "mô hình phát triển lâu dài tại địa phương" mới của Hallyu.'
+title: 'Lee Da-hye'
+description: 'Cựu cổ động viên bóng chày Hàn Quốc với sức hút lớn, người đã có kinh nghiệm cổ vũ chuyên nghiệp trước khi đến Đài Loan. Năm 2023, cô gia nhập Rakuten Girls, đưa hiện tượng cổ động viên Hàn Quốc trở thành chủ đề thảo luận sôi nổi của toàn dân trong làng bóng chày Đài Loan lần đầu tiên. Năm 2024, cô chuyển sang đội Wei Chuan Dragons (Dragon Beauties), và đến năm 2026 tiếp tục đảm nhiệm vai trò Đội trưởng Tiểu Long Nữ (Captain), đồng thời thiết kế trang phục sườn xám mới cho ngày giao lưu cổ vũ giữa đội bóng với đội LG Twins của Hàn Quốc. Cô đã nâng cao tiêu chuẩn về chất lượng trình diễn trên sân khấu cổ vũ trong mắt công chúng, khiến nhiều câu lạc bộ sẵn sàng đầu tư vào nhân tài cổ vũ xuyên quốc gia. Làn sóng Hallyu không chỉ dừng lại ở các buổi hòa nhạc mà đã bước vào đời sống bóng chúa thường nhật, và các cổ động viên Hàn Quốc cũng từ chỗ "đến chơi một chút" đã trở thành những người "ở lại gắn bó".'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'Nhân vật nổi tiếng',
-    'Lý Đa Huệ',
+    'Lee Da-hye',
     'Hàn Quốc',
-    'Đội cheerleader',
-    'CPBL',
+    'Đội cổ vũ',
+    'Giải bóng chày chuyên nghiệp Trung Hoa Mạch (CPBL)',
     'Wei Chuan Dragons',
     'Dragon Beauties',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'People/李多慧.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:f6448458bab70f96'
+sourceCommitSha: 'b490ef2cf9'
+sourceContentHash: 'sha256:5948ff9d2aa67b97'
 sourceBodyHash: 'sha256:b16f2be3d2468ceb'
-translatedAt: '2026-09-20T21:14:37.182917+00:00'
+translatedAt: '2026-12-16T11:32:37.038375+00:00'
 ---
 
 **Tóm tắt 30 giây:** Năm 2023, cô lần đầu tiên chính thức xuất hiện trên sân bóng Đài Loan; năm 2024, cô chuyển đến Wei Chuan Dragons; năm 2026, cô tiếp tục giữ vai trò Captain của Little Dragons. Lee Da-hui không chỉ là một người Hàn viện (ngoại binh Hàn Quốc) có độ phổ biến cao, cô giống hơn một tín hiệu của thời đại: đội cheerleader người Hàn tại Đài Loan, từ 「ghé qua」 biến thành 「ở lại」.

@@ -1,6 +1,6 @@
 ---
-title: 'Lý Hạo Trinh: Từ "Khách Mời" Đến "Thành Viên Cố Định" Trong Làng Cheerleader Đài Loan'
-description: 'Với sự chuyên cần và khả năng nhận diện cao, cô trở lại Fubon, đại diện cho quá trình các thành viên Hàn Quốc chuyển từ vai trò "biểu diễn ngắn hạn" sang "thành phần cố định" tại Đài Loan.'
+title: 'Lý Hạo Trinh'
+description: 'Thành viên đội cổ vũ người Hàn Quốc, trở lại với Fubon Angels trong màu áo Fubon Guardians vào năm 2026. Cô có kinh nghiệm biểu diễn lâu năm trong giới cổ vũ tại Hàn Quốc; sau khi đến Đài Loan, cô nhanh chóng được giao phó những vai trò có "tính ứng dụng cao và độ ổn định lớn". Trong giai đoạn đầu năm 2026, mật độ xuất hiện của cô khá dày đặc, là một trong những thành viên người Hàn hoạt động năng nổ nhất. Tại buổi họp báo đầu mùa giải, cô đã dùng cụm từ "trở về nhà" để mô tả việc quay lại sân nhà Tân Trang. Thế mạnh của cô nằm ở khả năng kiểm soát nhịp độ và phản xạ trước ống kính; sự đại diện của cô nằm ở thông điệp "sự trở lại vẫn đầy sức hút" — không chỉ dựa vào sự mới mẻ, mà bằng mật độ làm việc chuyên nghiệp có thể duy trì lâu dài, giúp các cổ động viên Hàn Quốc chuyển từ hình thức quảng bá ngắn hạn sang sự sắp xếp nội dung xuyên suốt các mùa giải.'
 date: 2026-05-13
 category: 'People'
 tags:
@@ -8,9 +8,10 @@ tags:
     'Nhân vật nổi tiếng',
     'Lý Hạo Trinh',
     'Hàn Quốc',
-    'Cheerleader',
+    'Đội cổ vũ',
+    'Fubon Guardians',
     'Fubon Angels',
-    'Bóng chày Trung Hoa',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -20,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/李晧禎.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-09-21T00:58:30+08:00'
+translatedAt: '2026-12-16T11:10:03.809145+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Sự trở lại của Lý Hạo Trinh với Fubon vào năm 2026 không chỉ là việc bổ sung nhân sự mà còn mang đến một nhịp điệu quen thuộc. Giá trị đại diện của cô nằm ở sự chuyên cần và ổn định cao, giúp các thành viên Hàn Quốc chuyển từ hoạt động quảng bá ngắn hạn sang cấu trúc nội dung xuyên mùa tại Đài Loan.

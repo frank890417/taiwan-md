@@ -1,6 +1,6 @@
 ---
 title: 'Trương Ngải Gia'
-description: 'Trương Ngải Gia (Sylvia Chang, sinh năm 1953), 16 tuổi làm DJ đài phát thanh, 17 tuổi ca hát và dẫn chương trình, 1972 đóng bộ phim đầu tiên, năm 1976 giành giải Nữ diễn viên phụ xuất sắc nhất Kim Mã với "Bích Vân Thiên", năm 1981 với "Ông ngoại tôi", 1986 với "Tình yêu nhất" và 2022 với "Đăng Hỏa Lan San" đã ba lần đoạt giải Nữ diễn viên chính xuất sắc nhất Kim Mã. Năm 1981 bà đạo diễn "Một ngày tháng năm nào đó", kể từ đó đã chỉ đạo 16 tác phẩm, song hành ba vai trò ca sĩ, diễn viên và đạo diễn trong hơn 50 năm.'
+description: 'Ba lần giành giải Ảnh hậu Kim Mã, 16 tuổi làm DJ đài phát thanh, 17 tuổi ca hát và dẫn chương trình. Năm 1976, bà nhận giải Nữ diễn viên phụ xuất sắc nhất tại Kim Mã với phim "Bích Vân Thiên". Bà tiếp tục đoạt giải Nữ diễn viên chính xuất sắc nhất tại Kim Mã với các tác phẩm "Ông nội tôi" (1981), "Tối ái" (1986) do bà tự biên kịch, đạo diễn và thủ vai chính, cùng "Đăng hỏa lan san" (2022). Kể từ bộ phim "Một ngày nào đó" (1981), bà đã đạo diễn 16 tác phẩm, trong đó có "Cái giá của tình yêu" (1992) do Lý Tông Thịnh viết lời và soạn nhạc. Từ năm 2014 đến 2018, bà giữ chức Chủ tịch Ủy ban Điều hành Giải thưởng Điện ảnh Kim Mã tại Đài Bắc. Năm 2025, bà tiếp tục nhận Giải Thành tựu trọn đời tại Liên hoan phim Viễn Đông và Giải Hoa trà của năm tại Liên hoan phim Busan; khoảng cách giữa ba lần đoạt giải Ảnh hậu là 41 năm.'
 date: 2026-03-19
 category: 'People'
 tags: ['Điện ảnh', 'Đạo diễn', 'Diễn viên', 'Ca sĩ', 'Biên kịch']
@@ -13,10 +13,10 @@ readingTime: 4
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/張艾嘉.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:dbc2c1b2c29bf2f4'
 sourceBodyHash: 'sha256:5c090902060df973'
-translatedAt: '2026-10-23T06:08:48+08:00'
+translatedAt: '2026-12-16T11:28:32.381377+00:00'
 ---
 
 # Trương Ngải Gia: Ba lần đoạt Ảnh hậu Kim Mã, đồng thời là đạo diễn của 16 tác phẩm
