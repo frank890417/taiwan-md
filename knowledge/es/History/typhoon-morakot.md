@@ -1,16 +1,16 @@
 ---
-title: 'Typhoon Morakot: The houses were built, but when will home return?'
-description: 'The 2009 typhoon did more than destroy villages; it forced Taiwan to rethink the relationship between safety, resettlement, land, and the participation of indigenous peoples.'
+title: 'Desastre del tifón Morakot: las casas están construidas, ¿pero cuándo podremos volver a casa?'
+description: 'El desastre del tifón que asoló Taiwán, el 8 de agosto de 2009 el tifón Morakot trajo lluvias extremas, provocando inundaciones, deslizamientos de tierra y derrumbes en las zonas montañosas del sur y el este; en la aldea de Xiaolin murieron 407 personas. Tras el desastre, la reconstrucción se impulsó mediante una ley especial; a abril de 2021 había 43 sitios de viviendas permanentes y 3.583 hogares; 2.379 hogares indígenas reubicados en viviendas permanentes quedaron lejos del desastre y de su tierra natal, representando el 85 %. La finalización de las viviendas no logró recuperar automáticamente los medios de vida, la cultura y las relaciones tribales, y deja la pregunta central: ¿quién define la seguridad y quién decide qué es el hogar?'
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Typhoon Morakot',
-    'Eight-Eight Flood',
-    'Post-disaster Reconstruction',
-    'Indigenous Peoples',
-    'Xiaolin Village',
+    'Desastre del tifón Morakot',
+    'Desastre del 8 de agosto',
+    'Reconstrucción posdesastre',
+    'Pueblos indígenas',
+    'Aldea de Xiaolin',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-11T14:15:48+08:00'
+translatedAt: '2026-12-16T03:25:15.882729+00:00'
 ---
 
 El 8 de agosto de 2009, el tifón Morakot trajo lluvias extremas, provocando que en las zonas montañosas del sur y del este se sucedieran inundaciones, flujos de lodo y colapsos. La aldea de Xiaolin fue sepultada por los escombros que cayeron del monte Xiandu; los boletines oficiales de reconstrucción, conservados en la base de datos de reconstrucción del Yuan Ejecutivo, registran según las estadísticas del registro civil que 407 personas fallecieron en Xiaolin. [^1]

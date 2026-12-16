@@ -1,11 +1,11 @@
 ---
-title: 'La señora de la tienda de desayuno y la red de información comunitaria'
-description: 'La verdad es que yo pensaba que la señora solo diría cosas como "¿hoy igual, guapo?", así que escribí sobre cómo la señora de la tienda de desayuno se convierte en el centro de información de todo el barrio.'
+title: 'La señora del desayuno y la red de información comunitaria'
+description: 'Centro neurálgico de la información comunitaria, la señora del desayuno recuerda los gustos gracias a los contactos diarios de alta frecuencia de 3 minutos, interacciones de baja presión y memoria a largo plazo; detecta cambios en la vida a partir de los pedidos y la expresión facial, y luego filtra y transmite noticias como obras, exámenes, despidos a quienes los necesitan. En 1981 abrió la primera tienda de desayuno occidental Mei & Mei, y comer desayuno fuera se volvió cotidiano; a julio de 2023, había 18.919 locales de desayuno registrados en toda Taiwán, más que las tiendas de conveniencia. Ellas encarnan la teoría de los «vínculos débiles»; cuando la entrega a domicilio y la expansión en cadena avanzan, ser recordada por la señora es precisamente esa infraestructura humana insustituible por algoritmos que, sin embargo, se está perdiendo gradualmente.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'tienda de desayuno',
+    'tienda de desayunos',
     'cultura comunitaria',
     'calidez humana',
     'tienda de conveniencia',
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T00:52:48+08:00'
+translatedAt: '2026-12-16T03:29:27.603346+00:00'
 ---
 
 # La señora de la tienda de desayuno y la red de información comunitaria

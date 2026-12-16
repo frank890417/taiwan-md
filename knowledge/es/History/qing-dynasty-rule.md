@@ -1,11 +1,11 @@
 ---
-title: 'El período de gobierno Qing'
-description: 'De 1683 a 1895, la dinastía Qing gobernó Taiwán durante aproximadamente 212 años, pasando de una administración pasiva a una construcción activa, sentando las bases de la división administrativa moderna de Taiwán y de la sociedad de etnia Han.'
+title: 'Período Qing'
+description: 'Historia del gobierno Qing en Taiwán: en 1683, Shi Lang conquistó Penghu y Taiwán fue incorporado al territorio; durante los siguientes 212 años, desde la política de las tres prohibiciones y el control pasivo de la línea del buey de tierra, se avanzó hacia la apertura de puertos al comercio y la modernización provincial. Los inmigrantes han formaron un orden social mediante la colonización y los conflictos clasificados, mientras que los grupos pingpu enfrentaron la pérdida de tierras y la desaparición cultural. El incidente de Mudan de 1874 impulsó a Shen Baozhen a promover la apertura de montañas y pacificación de aborígenes; en 1885, Liu Mingchuan asumió como primer gobernador, construyendo ferrocarriles, tendiendo telégrafos y estableciendo el servicio postal. En 1895, el Tratado de Shimonoseki cedió Taiwán, y la República de Taiwán colapsó en menos de dos meses, exponiendo además la limitación de la sociedad de entonces para carecer de capacidad de movilización unificada.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
-    'History',
+    'Historia',
     'Dinastía Qing',
     'Apertura de puertos al comercio',
     'Incidente de Mudan',
@@ -22,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T05:04:21.509787+00:00'
+translatedAt: '2026-12-16T03:32:25.519393+00:00'
 ---
 
 # Período de la dinastía Qing

@@ -23,15 +23,15 @@ image: ''
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李仙得.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b35bf2bd112055a5'
-sourceBodyHash: 'sha256:bbb48d4bf913e4a0'
-translatedAt: '2026-11-19T00:09:41+08:00'
+sourceCommitSha: '3aca888b1e'
+sourceContentHash: 'sha256:719767338623462f'
+sourceBodyHash: 'sha256:101a885049806b0f'
+translatedAt: '2026-12-16T03:21:35.646411+00:00'
 ---
 
-# Le Gendre: El pactante y el traidor son la misma persona
+# Charles Le Gendre: El contratante y el traidor eran la misma persona
 
-> **Resumen en 30 segundos:** Charles W. Le Gendre (1830-1899), diplomático estadounidense de origen francés y veterano de la Guerra Civil, perdió el ojo izquierdo en Gettysburg. Entre 1866 y 1872, ejerció como cónsul de EE. UU. en Xiamen y visitó Formosa ocho veces, firmando el «Pacto de Nanji» con el líder Paiwan Tauketok. Tras dejar su cargo consular, se unió al gobierno japonés, utilizando su conocimiento de Taiwán para ayudar a Japón a planificar la invasión durante el Incidente de Mudan en 1874. Dejó un legado de 1,600 páginas de manuscritos y 200 imágenes, pero su «Crónica de Formosa» nunca se publicó en vida; fue hasta 137 años después cuando la Academia de Historia de Taiwán publicó la edición completa.
+> **Resumen en 30 segundos:** Charles W. Le Gendre (1830-1899), diplomático estadounidense de origen francés y veterano de la Guerra Civil, perdió su ojo izquierdo durante el conflicto. Entre 1866 y 1872, ejerció como cónsul de los Estados Unidos en Xiamen y visitó Formosa en ocho ocasiones, firmando el «Tratado de Nanji» con el jefe Paiwan, Tso-ki-tu. Tras dejar su cargo consular estadounidense, se incorporó al gobierno de Japón, utilizando su conocimiento sobre Taiwán para ayudar a Japón a planificar la expedición militar de 1874 durante el Incidente de Mudan. Dejó un legado de 1.600 páginas de manuscritos y 200 imágenes; sin embargo, este «Viaje por Taiwán» nunca fue publicado en vida, hasta que 137 años después la Academia de Historia de Taiwán publicó la obra completa.
 
 ---
 
@@ -47,11 +47,11 @@ Ante la imposibilidad de someterlos militarmente y la reticencia del gobierno of
 
 ## El diplomático tuerto
 
-El hombre que decidió adentrarse en la selva tenía un pasado inusual. Nació en 1830 en Oullins, cerca de Lyon, Francia. Su padre era pintor y grabador. Tras graduarse en la Universidad de París, emigró a Estados Unidos y se unió al Ejército de la Unión durante la Guerra Civil en 1861[^4].
+La persona que tomó la decisión de adentrarse por su cuenta en la selva tenía un pasado inusual. Nació en 1830 en Oullins, cerca de Lyon, Francia. Su padre era pintor y grabador. Tras graduarse en la Universidad de París, emigró a Estados Unidos y, con el estallido de la Guerra Civil en 1861, se unió al Ejército de la Unión[^4].
 
-El 9 de mayo de 1864, durante la Batalla de la Wilderness, una bala le atravesó la nariz y el ojo izquierdo. Perdió el contorno de la mitad de su rostro y fue ascendido a coronel. Tras la guerra, necesitaba un trabajo lejos del campo de batalla. En 1866, fue nombrado cónsul de EE. UU. en Xiamen[^5].
+El 6 de mayo de 1864, durante la batalla de la Wilderness, una bala le atravesó la nariz y el ojo izquierdo. Perdió el contorno de la mitad de su rostro y fue ascendido a coronel. Al finalizar la guerra, necesitaba un trabajo lejos del campo de batalla. En 1866, fue nombrado cónsul de los Estados Unidos en Xiamen[^5].
 
-No sabía que este empleo lo llevaría a una isla que definiría la segunda mitad de su vida.
+No sabía que ese puesto lo llevaría a una isla que definiría la segunda mitad de su vida.
 
 ## El Pacto de Nanji
 
