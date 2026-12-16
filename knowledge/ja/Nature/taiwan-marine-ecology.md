@@ -1,33 +1,33 @@
 ---
-title: '台湾の海洋生態'
-description: 'タウ族が禁忌で守り続けてきた海域が、今や高温と水中の騒音の中で白化している：数千年の生態学的知恵が現代の海洋危機と出会うとき'
+title: '台湾の海洋生態系'
+description: '黒潮が流れる海洋のホットスポットである台湾では、約18万平方キロメートルの海域において3,000種以上の魚類、380種のサンゴ、38種の鯨類・イルカ類が記録されています。しかし、2024年7月には墾丁（ケンティン）核三発電所の排水口付近でサンゴの80%が白化し、白化の頻度も10年に一度から5年未満へと短縮しています。タオ族は飛魚の季節に禁忌を設けることで礁岩の魚類を休ませていますが、西海岸では60頭に満たない中華白海豚が風力発電の騒音と開発の板挟みにあっています。古くからの禁忌とグリーンエネルギーのジレンマが交差するとき、その答えは単なるテクノロジーではなく、人間と海の関係を再定義することにあります。'
 date: 2026-03-23
+category: 'Nature'
 tags:
   [
-    海洋生態,
-    黒潮,
-    サンゴ礁の白化,
-    中華シロイルカ,
-    トビウオ漁期,
-    タウ族,
-    海洋保全,
-    洋上風力発電,
-    気候変動,
-    海洋科学,
+    '海洋生態系',
+    '黒潮',
+    'サンゴ礁の白化',
+    '中華白海豚',
+    '飛魚の季節',
+    'タオ族',
+    '海洋保全',
+    '洋上風力発電',
+    '気候変動',
+    '海洋科学',
   ]
 subcategory: '野生動物'
-category: Nature
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Nature/台灣海洋生態.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Nature/台灣海洋生態.md'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: 2026-05-01T19:52:32+08:00
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T06:42:12.906223+00:00'
 ---
 
 # 台湾の海洋生態

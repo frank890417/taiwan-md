@@ -1,9 +1,10 @@
 ---
-title: '台湾皇蛾'
-description: '翅展は25〜30センチに達し、世界最長翅展の蛾の一種。翅を広げると一冊の開いた本のように見える——一生食べることなく、ただ一度飛ぶためだけに生きる'
+title: '台湾オオササキカブリガ'
+description: '台湾最大の蛾で、前翅の先端が蛇の頭のように突き出していることから「ヘビガ」とも呼ばれます。翼開長は25〜30cmに達し、世界でも最大級の蛾の一種です。成虫になると口器が退化して食事をすることができず、羽化した後は幼虫期に蓄えた脂肪だけで1〜2週間生き延びます。その唯一の使命は伴侶を見つけることです。1970年代には商業的に大量飼育され、繭は財布の材料として利用されていましたが、現在では野生での姿は少なくなっています。その一生は幼虫期に食べる葉に懸かっています。浅い山林において、卵から羽化まで辿り着けるかどうかは、寄主となる樹木が残っているか、夜間の灯りがどれほど明るいか、そして果樹園でどれほど農薬が散布されているかに左右されます。'
 date: 2026-03-19
 category: 'Nature'
-tags: ['皇蛾', '蛇頭蛾', 'Atlas Moth', '蛾類', '保全', '昆虫', '生態']
+tags:
+  ['オオササキカブリガ', 'ヘビガ', 'Atlas Moth', '蛾', '保全', '昆虫', '生態']
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 readingTime: 10
@@ -13,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:40+08:00'
+translatedAt: '2026-12-16T06:49:32.186681+00:00'
 ---
 
 # 台湾皇蛾：翅展最長の蛾の一種、一生食べない巨翼の伝説

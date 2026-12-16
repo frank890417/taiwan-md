@@ -1,13 +1,14 @@
 ---
-title: '農村武装青年（のうそんぶそうせいねん）'
-description: '江育達（こうそくたつ）とその民謡が、10年間の抗争現場で歌い続け、故郷の彰化（しょうか）に帰ってからの2年間、創作能力を失った——彼はそれを、自分にとって最も革命的な時間だったと語ります。'
-category: Music
+title: '農村武装青年'
+description: '土地運動のフォークバンド。彰化県田中出身の江育達によって2007年に結成され、楽生療養院から三鶯部落、そして苗栗の大埔張薬房まで歌い続けてきました。2014年には「失去記憶的城市」で金音創作奨の最優秀フォークシングル賞を受賞。阿達は2015年に彰化県二水に戻った後、2年間曲が書けなくなりましたが、2017年のアルバム『根』で金曲奨の最優秀台語アルバム賞および年度アルバム賞にノミネートされました。彼にとって、街頭を離れることは退場を意味しません。田園風景の中で消えゆく農村の声を守ることは、かつて凱道で歌ったことと同じであり、より集中した「革命」なのです。'
+date: 2026-04-27
+category: 'Music'
 tags:
   [
     '農村武装青年',
     '江育達',
     '阿達',
-    '民謡',
+    'フォークソング',
     '社会運動',
     '土地問題',
     '楽生療養院',
@@ -15,19 +16,19 @@ tags:
     'インディーズ音楽',
     '金曲奨',
   ]
-date: 2026-04-27
-readingTime: 8min
+subcategory: '獨立與搖滾'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-author: 'Taiwan.md'
+readingTime: '8min'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/農村武裝青年.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:eb6f1df3d28721d6'
 sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-05-16T22:35:34Z'
-featured: false
+translatedAt: '2026-12-16T06:14:37.164779+00:00'
 ---
 
 # 農村武装青年（のうそんぶそうせいねん）

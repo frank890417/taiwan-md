@@ -1,9 +1,9 @@
 ---
 title: '固有種'
-description: '台湾の豊かな固有種生物：島嶼地理学、垂直気候帯、長期的な隔離進化の共同産物であり、世界の生物多様性研究における重要なフィールドである。'
+description: '垂直に圧縮された進化の実験場：面積3.6万平方キロメートルの島が、海抜0メートルから標高3,952メートルの玉山まで、熱帯から亜寒帯の気候帯と海峡による隔離によって、29種の固有鳥類、14種の固有哺乳類、約1,000種の固有維管束植物を育んできました。ミコドキジはNT$1,000札に描かれ、サクラマスは大甲渓上流に孤立し、オオミチバネアゲハは台湾ニレを唯一の食草としています。絶滅すれば二度と取り戻せず、最も差し迫った脅威は生息地の破壊と外来種です。固有種の保全は、単に旗艦種を守るだけでなく、島の生態系が完全であるかを試す指標となります。'
 date: 2026-03-17
 category: 'Nature'
-tags: ['自然', '固有種', '生物多様性', '台湾黒熊', 'サクラマス（櫻花鉤吻鮭）']
+tags: ['自然', '固有種', '生物多様性', '台湾ツキノワグマ', 'サクラマス']
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +14,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:57:26+08:00'
+translatedAt: '2026-12-16T07:03:06.419641+00:00'
 ---
 
 # 固有種
