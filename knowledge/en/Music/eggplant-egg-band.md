@@ -1,16 +1,16 @@
 ---
-title: 'EggPlantEgg: The Band That Freed Taiwanese-Language Pop from Its Mournful Cage'
-description: "EggPlantEgg's distinctive 'Taiwanese-style romantic' rock and 'wanderer' narrative not only achieved massive commercial success but redefined what contemporary Taiwanese-language pop music could be — and became a key force in the genre's revival."
+title: 'EggPlantEgg'
+description: 'A Taiwanese romantic rock band, EggPlantEgg formed in Taipei in 2012 and broke into the new generation market with their Hokkien songs and narratives of wanderers. Their debut album, "Cartoon Characters," won Best New Artist and Best Hokkien Album at the 29th Golden Melody Awards in 2017; the "Wanderer Trilogy" music videos transformed the concept of a wanderer into symbols of loyalty and deep affection. In 2022, they won Song of the Year for "Love Is Greater Than You Think," the theme song from "When Men Fall in Love," but went on hiatus that same year due to the lead singer''s vocal cord damage. They have shown that Hokkien songs can be more than just sorrowful—they can also be rock and roll and romantic; however, the band''s future direction remains uncertain, leaving the question of whether their musical chapter will continue unanswered.'
 date: 2026-04-05
 category: 'Music'
 tags:
   [
-    'indie music',
-    'Golden Melody Award',
-    'Taiwanese-language pop',
+    'Indie Music',
+    'Golden Melody Awards',
+    'Hokkien Pop Music',
     'Wanderer Trilogy',
-    'Taiwan culture',
-    'rock music',
+    'Taiwanese Culture',
+    'Rock Music',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-04T16:11:09.335539+00:00'
+translatedAt: '2026-12-16T07:05:06.478173+00:00'
 ---
 
 # EggPlantEgg

@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's 5G Network Construction and Digital Transformation"
-description: "Tracing Taiwan's journey from leading in 4G to deploying 5G, exploring the national strategy for digital transformation and smart application development."
+description: "With 5G construction involving bids exceeding NT$100 billion, Chunghwa Telecom led the way by launching services on June 30, 2020, followed by all five major operators by October. The total bidding price for the 3.5GHz and 28GHz spectrums amounted to NT$142.191 billion. By the first quarter of 2022, the number of base stations reached 29,087, with a radio population coverage of 94.36%. The government has outlined an overall digital transformation strategy through the DIGI+ program, with the Ministry of Digital Affairs established in August 2022 to coordinate these efforts. However, while base station deployment has been rapid, user adoption has lagged; penetration rates only surpassed 25% by the end of 2022, and the five telecommunications operators consolidated into three by the end of 2023. This gap between infrastructure construction and application adoption is currently the core issue in Taiwan's 5G policy."
 date: 2026-03-18
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-11-17T18:30:38.312445+00:00'
+translatedAt: '2026-12-16T07:39:56.280071+00:00'
 ---
 
 # Taiwan's 5G Network Construction and Digital Transformation

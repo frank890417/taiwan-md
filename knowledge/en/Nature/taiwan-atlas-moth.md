@@ -1,13 +1,14 @@
 ---
-title: 'Atlas Moth in Taiwan'
-description: "With a wingspan of up to 25–30 cm, one of the world's largest moths, its wings unfold like an open book—it never eats in its adult life, living only to fly once."
+title: 'Atlas Moth (Taiwan)'
+description: 'The largest moth in Taiwan, its forewing tips protrude like a snake''s head, earning it the nickname "Snakehead Moth." With a wingspan reaching 25 to 30 cm, it is one of the largest moths in the world. Adults have vestigial mouthparts and cannot eat; they live for only 1 to 2 weeks after emerging from the pupa, relying solely on fat stored during the larval stage with the sole mission of finding a mate. In the 1970s, they were mass-reared commercially for their cocoons to make wallets, but they are now less common in the wild. Their entire life depends on the leaves consumed during the larval stage—whether a patch of shallow mountain forest can sustain them from egg to emergence depends on whether host trees remain, how bright the night lights are, and how much pesticide is sprayed in orchards.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Atlas Moth',
     'Snakehead Moth',
-    'Saturniidae',
+    'Atlas Moth',
+    'Moths',
     'Conservation',
     'Insects',
     'Ecology',
@@ -21,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-10T23:27:01+08:00'
+translatedAt: '2026-12-16T08:00:14.570903+00:00'
 ---
 
 # Atlas Moth in Taiwan: A Legend of Giant Wings That Never Eats

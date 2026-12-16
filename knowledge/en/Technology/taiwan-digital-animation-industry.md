@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Digital Imaging and Animation Industry"
-description: "From a global powerhouse of animation outsourcing to a new force in original content: the half-century transformation of Taiwan's digital imaging industry."
+description: 'Starting as a kingdom of animation outsourcing, Taiwan''s digital imaging industry saw the rise of Hung Guang Animation, founded in 1978, which became an overseas production partner for Disney. At its peak, it employed over 1,500 people and was hailed as the "Disney of the East." In 1998, "Magic Recipe" was nominated for Golden Horse Best Animated Feature; Saiki Animation won Daytime Emmy Awards for two consecutive years; and Replay Media won Best Visual Effects at the 56th Golden Horse Awards for "Detention." The journey from drawing dreams for others—such as Hung Guang animating Disney''s "Mulan" without owning the rights to it—to creating their own dreams is a half-century history of transformation on this island.'
 date: 2026-03-20
 category: 'Technology'
 tags:
@@ -18,10 +18,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:692543a60baf3299'
 sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-08-04T12:03:20+08:00'
+translatedAt: '2026-12-16T08:05:17.258051+00:00'
 ---
 
 # Taiwan's Digital Imaging and Animation Industry

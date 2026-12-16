@@ -1,6 +1,6 @@
 ---
-title: "When the Earthquake Hits, Who's on Duty? The Institutional Code Behind Taiwan's Disaster Medicine System"
-description: "From the 921 Earthquake to the Hualien tremor, how Taiwan built a disaster medicine network centered on emergency medicine departments. The system's ingenuity lies not in equipment but in the clever design of 'who is on duty.'"
+title: "When an Earthquake Strikes, Who Is on Duty? The Institutional Code of Taiwan's Disaster Medical System"
+description: 'Taiwan''s disaster medical system was rebuilt from the ruins following the 1999 921 earthquake, with emergency physicians on 24-hour duty serving as the command hub. Following the enactment of the Disaster Prevention and Protection Act in 2000, the system integrated elements of Japan''s rapid response teams and America''s large-scale deployment units. From SARS and Typhoon Morakot to the Kaohsiung gas explosions and COVID-19, repeated stress tests have driven the system''s evolution. During the 2024 Hualien earthquake, DMAT advance teams arrived on site within 90 minutes, Tzu Chi Hospital recalled 168 medical professionals, and low-orbit satellites were used for the first time to establish communications in disaster zones. The core of the system lies not in equipment, but in "who is on duty"—yet with fewer than 10 practicing physicians in 153 townships across Taiwan, this remains the most vulnerable gap in the network.'
 date: 2026-03-24
 category: 'Technology'
 tags:
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-04T17:24:33.181275+00:00'
+translatedAt: '2026-12-16T07:56:22.783635+00:00'
 ---
 
 ## Opening: An 8-Minute Life-or-Death Decision

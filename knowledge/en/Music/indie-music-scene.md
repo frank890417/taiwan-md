@@ -1,16 +1,16 @@
 ---
-title: "Taiwan Independent Music: How a Record Shop That Couldn't Pay Salaries Opened an Island's Ears"
-description: 'From the gamble of taking over Crystal Records'' NT$300,000 debt to No Party for Cao Dong selling out their first press at a coffee shop. Taiwan''s 35 years of independent music isn''t a comeback story — it''s a long wager by a group of people insisting that "unseen voices be heard."'
+title: "Taiwan's Independent Music: How a Record Store That Couldn't Pay Salaries Opened an Island's Ears"
+description: "A record store that couldn't pay salaries grew an entire island's music ecosystem: in 1986, Ren Jiang-da borrowed NT$300,000 to take over Crystal Records, and though nearly every album lost money, it nurtured Wu Bai and Chthonic; forty years later, it brought No Party for Cao Dong — only sold on consignment in cafés and independent bookstores — to the Golden Melody Award for Album of the Year, and sent the all-English-singing Sunset Rollercoaster to Coachella. The Underground Society operated for 17 years, yet its business registration listed it as a beverage shop; only with the establishment of the Golden Indie Music Awards in 2010 did the state begin awarding non-mainstream music. The relay where the baton never fell relied not on industry scale, but on letting unseen voices be heard."
 date: 2026-03-29
 category: 'Music'
 tags:
   [
-    'independent music',
-    'underground bands',
-    'rock music',
-    'live house',
-    'independent labels',
-    'music industry',
+    'Independent Music',
+    'Underground Bands',
+    'Rock Music',
+    'Live House',
+    'Independent Labels',
+    'Music Industry',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T08:46:36+08:00'
+translatedAt: '2026-12-16T07:21:11.027505+00:00'
 ---
 
 **30-Second Overview: In 1986, Ren Jiang-da, a Korean-Japanese mixed-heritage youth, borrowed NT$300,000 to take over a failing record shop and began importing "music no one wanted to hear" into Taiwan. Four decades later, the ecosystem that grew from that shop (live houses, independent labels, StreetVoice, the Golden Indie Music Awards) sent a band that sold records in a coffee shop to win Album of the Year at the Golden Melody Awards, and sent an all-English-singing Taipei band to Coachella. Forty years of Taiwan independent music is a relay race with no finish line: every leg runs gasping, every leg feels like it's about to collapse, but the baton never drops.**

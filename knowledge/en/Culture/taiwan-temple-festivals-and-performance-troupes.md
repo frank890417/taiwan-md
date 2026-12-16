@@ -2,9 +2,7 @@
 title: 'Taiwan Temple Festivals and Performance Troupe Culture: The Dual Movement of Religious Density and Local Innovation'
 description: "Taiwan's 12,000 temples form the world's highest density of religious sites. The Dajia Mazu pilgrimage covers about 340 kilometers over nine days and eight nights, while Baishatun Mazu's route is decided by the palanquin itself; the Eight Generals were affected by the temple-reorganization measures of the Kominka imperialization movement in the late Japanese colonial period, beginning in 1937, then revived after the war and spread across Taiwan; Techno Prince Nezha reshaped divine imagery through modern electronic dance music in the early 2000s. The tension within performance troupe culture: the Xinzhuang system of Guanjiang Shou and the Tainan system of the Eight Generals coexist, while the four major folk customs (Dajia Mazu/Baishatun Mazu/Donggang King Boat Festival/Yanshui Beehive Fireworks/Toucheng Ghost Grappling/Keelung Ghost Festival) each have distinctive local features. Temple-festival density is not only a religious phenomenon, but also the most concrete expression of Taiwan's local identity."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '宗教與民俗'
 tags:
   [
     'temple festivals',
@@ -14,16 +12,18 @@ tags:
     'Eight Generals',
     'Mazu pilgrimage',
   ]
-readingTime: 8
+subcategory: '宗教與民俗'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dd389bc47ee02430'
-sourceBodyHash: 'sha256:57fa9edbc965f758'
-translatedAt: '2026-05-20T05:08:27+08:00'
 difficulty: 'beginner'
+readingTime: 8
+translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
+sourceCommitSha: 'b0ffce623a'
+sourceContentHash: 'sha256:155b2d674d4a0701'
+sourceBodyHash: 'sha256:29fe81ed8c4b7009'
+translatedAt: '2026-12-16T07:52:17.277854+00:00'
 ---
 
 # Taiwan Temple Festivals and Performance Troupe Culture
@@ -65,28 +65,28 @@ The costume combines tradition and modernity: the basic form preserves the tradi
 
 Techno Prince Nezha has become an international calling card for Taiwanese culture. It appears at Taiwanese cultural festivals around the world, and foreign visitors especially enjoy this performance that combines tradition and modernity, seeing it as a representation of the innovative spirit of Taiwanese culture.
 
-## Mazu Pilgrimage: The Island's Collective Memory
+## Mazu Pilgrimages: The Island's Collective Memory
 
-The Dajia Mazu pilgrimage is Taiwan's largest religious event. In 2012, participation exceeded 1.2 million. If each person spent an average of NT$2,000, the economic scale reached NT$2.4 billion; including incense money, gold-plaque donations, and spending along the route, total output exceeded NT$4 billion.
+The Dajia Mazu pilgrimage is the largest religious event in Taiwan. In 2012, participation exceeded 1.2 million people; assuming an average expenditure of NT$2,000 per person, the economic scale reached NT$2.4 billion. When including incense offerings, gold plaque donations, and spending along the route, the total output value exceeds NT$4 billion.
 
-Mazu belief has special significance for Taiwan. Since the seventeenth century, Mazu has come to Taiwan through branch spirits brought by Minnan immigrants and has become a widespread belief. Taiwan currently has more than 870 Mazu temples and over 10 million devotees, accounting for nearly half the total population.
+The belief in Mazu holds special significance for Taiwan. Since the 17th century, Mazu has been brought to Taiwan via split incarnations following immigrants from Southern Fujian, becoming a widespread faith. There are currently over 870 Mazu temples in Taiwan, with more than 10 million believers—nearly half of the total population.
 
-The Dajia Mazu pilgrimage departs from Dajia Jenn Lann Temple, passes through Changhua, Yunlin, and Chiayi, arrives at Xingang Fengtian Temple, and then returns by the same route. The full route is about 340 kilometers over nine days and eight nights, making it a true marathon of faith.[^5] The pilgrimage procession includes the deity palanquin, the Eight Generals, Techno Prince Nezha, dragon and lion dances, war-drum teams, and other performance troupes, with participants coming from all over Taiwan.
+The Dajia Mazu pilgrimage departs from the Zhenlan Temple in Dajia, passes through Changhua, Yunlin, and Chiayi, reaches the Fengtian Temple in Xingang, and then returns via the same route. Spanning approximately 340 kilometers over nine days and eight nights, it is a true marathon of faith. [^5] The pilgrimage procession includes various _zhentou_ (performance troupes) such as divine palanquins, _Ba Jia Jiang_ (Eight Generals), electronic music _San Taizi_ (Three Princes), dragon and lion dances, and war drum corps, with participants coming from all over Taiwan.
 
-**Baishatun Mazu: A Route Decided by Mazu**
+**Baishatun Mazu: The Route is Decided by Mazu**
 
-Unlike Dajia Mazu's fixed route, the pilgrimage route of "Baishatun Mazu" from Gongtian Temple in Tongxiao, Miaoli, is "decided on its own" by Mazu's palanquin: devotees follow the palanquin team, no route is announced in advance, and the procession may turn, stop, or accelerate at any moment along the way. Devotees affectionately call it the "pink supercar." The destination of the Baishatun Mazu pilgrimage is Beigang Chaotian Temple, and the full walk takes about four days. This unpredictability creates a pilgrimage experience entirely different from that of Dajia Mazu.[^6]
+Unlike the fixed route of the Dajia Mazu, the pilgrimage route for the "Baishatun Mazu" of the Gongtian Temple in Tongxiao, Miaoli, is "decided by Mazu herself" via her sedan chair—believers follow the palanquin bearers, and the route is not announced in advance. The procession may change direction, stop, or accelerate at any time, earning it the nickname "Pink Supercar" among devotees. The Baishatun Mazu pilgrimage aims for the Chaotian Temple in Beigang, with the walking journey lasting approximately four days. This unpredictability creates a pilgrimage cultural experience starkly different from that of Dajia Mazu. [^6]
 
 **Taiwan's Four Major Folk Festivals**
 
-| Festival                         | Location                          | Features                                                                                                                |
-| -------------------------------- | --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| Dajia Mazu Pilgrimage            | Dajia, Taichung → Xingang, Chiayi | 1.2 million people, nine days and eight nights, full route of 340 kilometers                                            |
-| Donggang King Welcoming Festival | Donggang, Pingtung                | Held once every three years, burning of the king boat, designated an "important folk custom" by the Ministry of Culture |
-| Yanshui Beehive Fireworks        | Yanshui, Tainan                   | Thousands of rockets fired at once, palanquins move through firecracker arrays, held every Lantern Festival             |
-| Toucheng Ghost Grappling         | Toucheng, Yilan                   | Zhongyuan Pudu tradition, climbing greased poles to seize offerings                                                     |
+| Festival                         | Location                                      | Characteristics                                                                                                                     |
+| -------------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Dajia Mazu Pilgrimage            | Dajia, Taichung $\rightarrow$ Xingang, Chiayi | 1.2 million people, nine days and eight nights, 340 km total                                                                        |
+| Donggang King Welcoming Festival | Donggang, Pingtung                            | "San Nian Yi Ke" (every three years), burning of the King Boat, designated as an "Important Folk Custom" by the Ministry of Culture |
+| Yanshui Beehive Fireworks        | Yanshui, Tainan                               | Thousands of firecrackers fired simultaneously, firecracker formations surrounding the palanquin, held every Lantern Festival       |
+| Toucheng Grab the Orphan         | Toucheng, Yilan                               | Tradition of the Zhongyuan Festival, climbing oil-covered pillars to snatch offerings                                               |
 
-During the pilgrimage, every village along the route becomes a festival venue. Residents set up incense tables to welcome Mazu, shops pause business to take part in the grand event, schools suspend classes to watch, and companies sponsor the procession while allowing employees to take leave to participate. For nine days, all of central Taiwan is enveloped in Mazu's sacred atmosphere.
+During the pilgrimage, every village along the route transforms into a festival venue. Residents set up incense altars to welcome Mazu, shops temporarily pause business to participate in the festivities, schools suspend classes for viewing, and corporations provide sponsorship and allow employees time off to participate. For nine days, the entirety of central Taiwan is enveloped in the sacred atmosphere of Mazu.
 
 ## The Social Functions of Temple Festivals
 

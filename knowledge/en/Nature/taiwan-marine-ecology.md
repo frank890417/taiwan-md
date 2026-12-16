@@ -1,32 +1,33 @@
 ---
-title: 'Taiwan Marine Ecology'
-description: 'Ancient Tao wisdom meets modern marine crisis: How traditional taboos once protected oceans now bleaching under rising temperatures and underwater noise'
+title: "Taiwan's Marine Ecosystem"
+description: "A marine hotspot traversed by the Kuroshio Current, Taiwan's approximately 180,000 square kilometers of waters record over 3,000 fish species, 380 coral species, and 38 cetacean species. However, in July 2024, 80% of the corals near the outlet of the Kenting Nuclear Third Power Plant experienced bleaching, with bleaching frequency shortening from once every ten years to less than five. While the Tao people allow reef fish to recover through flying fish season taboos, fewer than 60 Indo-Pacific humpback dolphins on the west coast are caught between wind power noise and development; when ancient taboos meet the dilemma of green energy, the answer is not just technology, but redefining the relationship between humans and the sea."
 date: 2026-03-23
+category: 'Nature'
 tags:
   [
-    marine ecology,
-    Kuroshio,
-    coral bleaching,
-    pink dolphins,
-    flying fish season,
-    Tao people,
-    marine conservation,
-    offshore wind,
-    climate change,
-    marine science,
+    'Marine Ecosystem',
+    'Kuroshio Current',
+    'Coral Bleaching',
+    'Indo-Pacific Humpback Dolphin',
+    'Flying Fish Season',
+    'Tao People',
+    'Marine Conservation',
+    'Offshore Wind Power',
+    'Climate Change',
+    'Marine Science',
   ]
-category: Nature
+subcategory: '野生動物'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-04-14T12:25:09+08:00'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T07:47:54.519334+00:00'
 ---
 
 # Taiwan Marine Ecology

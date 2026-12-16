@@ -1,7 +1,8 @@
 ---
-title: "Taiwan's VR Decade: From Cher Wang's 'Year One' to Selling the Team to Google"
-description: "In 2016, HTC launched the Vive at MWC Barcelona and Cher Wang declared it the 'Year of VR.' Nine years later, HTC sold its XR team to Google for $250 million. What happened in between is an island's collective bet on the next big thing — and its collective loss of faith."
+title: "Taiwan's VR Decade: From Cher Wang Declaring the Inaugural Year to Selling the Team to Google"
+description: 'The rise and fall of Taiwan''s VR over a decade, the complete arc from Cher Wang declaring the inaugural year to selling the team to Google. In 2016, HTC unveiled the Vive in Barcelona; the first VR internet cafe, VIVELAND theme park, and the TAVAR association were born the same year. Nine years later, in January 2025, HTC sold its XR R&D team to Google for US$250 million, with market share plummeting from 35% to under 2%. Hardware collapsed, but art survived—Huang Hsin-chien and Chen Hsin-yi twice won the Venice Best VR Experience Award, and the Kaohsiung VR FILM LAB became the most resilient lifeline. This is an entire island''s bet on and cooling toward "the next big thing."'
 date: 2026-04-23
+category: 'Technology'
 tags:
   [
     'VR',
@@ -14,18 +15,17 @@ tags:
   ]
 subcategory: '社群與數位文化'
 author: 'zaious'
-readingTime: 10
-category: 'Technology'
-lastVerified: 2026-04-23
 featured: false
+lastVerified: 2026-04-23
 lastHumanReview: false
+readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣VR元宇宙興衰史.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:59f706d4d55d0ff9'
 sourceBodyHash: 'sha256:e56340a36684b82b'
-translatedAt: '2026-05-13T01:07:52Z'
+translatedAt: '2026-12-16T07:29:37.746438+00:00'
 ---
 
 > In 2016, HTC unveiled the consumer Vive at MWC Barcelona and Cher Wang declared it the "Year of VR." That same year, Taiwan saw its first VR/AR industry association, its first VR internet café, and its first VR theme park. Nine years later, in January 2025, HTC sold its XR research and development team to Google for $250 million. In the intervening years, Taiwanese artists won the Best VR Experience prize at the Venice Film Festival twice — yet Taiwan's VR hardware market share collapsed from 35% to below 2%. This is the story of an island's bet on the next big thing: its inflation, and its slow cooling.

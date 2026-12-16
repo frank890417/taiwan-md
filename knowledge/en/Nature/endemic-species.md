@@ -1,15 +1,15 @@
 ---
 title: 'Endemic Species'
-description: "Taiwan's rich endemic biodiversity: a product of island biogeography, vertical climate zones, and long-term evolutionary isolation."
+description: "A vertically compressed evolutionary laboratory: an island of 36,000 square kilometers, from sea level to 3,952-meter Yushan, tropical to frigid climate zones isolated by the strait, nurturing 29 endemic bird species, 14 endemic mammal species, and about 1,000 endemic vascular plant species. The Mikado pheasant appears on the NT$1,000 bill; the Formosan landlocked salmon is confined to the upper reaches of the Dajia River; the Broad-tailed Swallowtail butterfly relies solely on the Taiwan sassafras as its host plant. Extinction means irreversible loss; the most pressing threats are habitat destruction and invasive species. Conserving endemic species is not just about protecting flagship species, but also a litmus test for whether the island's ecosystem remains intact."
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
     'Nature',
-    'Endemic species',
+    'Endemic Species',
     'Biodiversity',
-    'Formosan black bear',
-    'Taiwan salmon trout',
+    'Formosan Black Bear',
+    'Formosan Landlocked Salmon',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:58:01+08:00'
+translatedAt: '2026-12-16T08:09:08.217214+00:00'
 ---
 
 # Endemic Species
