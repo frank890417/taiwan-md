@@ -1,6 +1,6 @@
 ---
-title: 'China Steel: El líder de hierro y la columna vertebral de acero de los Diez Grandes Proyectos de Construcción'
-description: 'Desde las astutas negociaciones tecnológicas de Zhao Yaodong en Europa y Estados Unidos, hasta la primera columna de humo blanco que se elevó en Xiaogang, Kaohsiung, China Steel ha forjado la columna vertebral de la industria pesada de Taiwán durante 50 años, siendo la joya más exitosa de los Diez Grandes Proyectos de Construcción.'
+title: 'CSC: El líder del acero y la columna vertebral de los Diez Grandes Proyectos de Construcción'
+description: 'Un buque insignia de acero nacido de los Diez Grandes Proyectos de Construcción, fundado en 1971. El primer gerente general, Chao Yao-tung, rechazó las condiciones excesivas de las licitaciones europeas y se volcó hacia Estados Unidos, firmando una cooperación tecnológica con McLouth Steel en 1972 para lograr la autonomía técnica. En 1977, se encendió el primer alto horno en Xiaogang, Kaohsiung, poniendo en marcha la primera planta de acero de proceso integral de Taiwán, y en 1983 las exportaciones de acero a Japón aumentaron significativamente. Actualmente es la vigésimo segunda mayor acería del mundo, con unos ingresos de NT$360.5 mil millones en 2024; tras su privatización en 1995, se convirtió en uno de los casos de transformación de empresas estatales más exitosos de Taiwán. De ser una herramienta de sustitución de importaciones a un motor de divisas por exportación, CSC demuestra que Taiwán puede competir en la industria pesada con países avanzados.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-04T16:22:04.428003+00:00'
+translatedAt: '2026-12-16T09:00:47.808229+00:00'
 ---
 
 > **Panorama en 30 segundos**

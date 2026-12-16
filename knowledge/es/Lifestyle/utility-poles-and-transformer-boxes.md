@@ -1,15 +1,15 @@
 ---
-title: 'Postes eléctricos y cajas de transformación: Taiwán cuelga la vida moderna en las esquinas y pinta la memoria local'
-description: 'Desde la hidroelectricidad de 1905 hasta la subterráneización actual y las cajas de transformación pintadas, cómo los equipos eléctricos se convierten simultáneamente en infraestructura urbana, riesgo de desastres e identidad local.'
+title: 'Postes eléctricos y transformadores: Taiwán cuelga la vida moderna en las esquinas y dibuja la memoria local sobre ellos'
+description: 'Los objetos de fondo en las calles de Taiwán son los nodos operativos de cada barrio: tras la puesta en marcha de la primera central hidroeléctrica en 1905, los postes eléctricos llevaron la electricidad, el teléfono y el alumbrado público a las calles, mientras que los transformadores convirtieron la alta tensión en los 110 o 220 voltios para uso doméstico. Hay aproximadamente 1.39 millones de transformadores en todo Taiwán, y en 2019 la Taipower organizó su primera exposición sobre ellos. El soterramiento libera el cielo, pero los costes de ingeniería y mantenimiento son entre 8 y 12 veces superiores a los de las líneas aéreas, con más de 170,000 kilómetros de cableado subterráneo. En Tainan se dibujan estanterías y tocadiscos; en la Zona de Ciencia de el Sur (Nanshe), vacas lecheras; y en Wuqi, criaturas marinas. Tanto la invisibilidad como la embellecimiento no significan que el sistema de suministro eléctrico haya desaparecido.'
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
   [
     'postes eléctricos',
-    'cajas de transformación',
-    'subterráneización de cables',
+    'transformadores',
+    'soterramiento de cables',
     'paisaje urbano de Taiwán',
-    'infraestructura pública',
+    'instalaciones públicas',
   ]
 subcategory: '城市生活'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-11T02:28:45+08:00'
+translatedAt: '2026-12-16T09:24:38.906162+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1905, se puso en funcionamiento la primera central hidroeléctrica de Taiwán, marcando el inicio de la llegada de la electricidad a las ciudades y los hogares desde instalaciones aisladas. Los postes eléctricos cuelgan en las calles la electricidad, el teléfono, la iluminación pública y diversas líneas de comunicación, mientras que las cajas de transformación convierten la electricidad de alta tensión de la distribución en baja tensión utilizable en el hogar. Aunque parecen mobiliario urbano, son en realidad nodos del sistema que siguen operando en cada barrio. Cuando la subterráneización de los cables limpia el cielo, la electricidad no desaparece; simplemente se traslada a las tuberías subterráneas, a las cajas en la superficie y a un trabajo de mantenimiento más complejo. Taipéi ha llevado las cajas de transformación a las exposiciones, Tainan las ha convertido en estanterías, vitrinas de verduras y tocadiscos, el Parque de Ciencia de Taiwán (NTPC) las ha pintado con vacas lecheras y cajas de leche, y Wūqí en Taichung ha colocado criaturas marinas y electrodomésticos cotidianos sobre las cajas. Este artículo no busca ver lo adorables que se han vuelto las cajas de transformación, sino cómo Taiwán ha reorganizado un objeto que originalmente solo quería ser ignorado, equilibrando la seguridad del suministro eléctrico, la ingeniería de prevención de desastres, la cultura local y la estética del paisaje urbano.

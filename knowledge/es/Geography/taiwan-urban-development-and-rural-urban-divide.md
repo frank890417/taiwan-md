@@ -1,14 +1,14 @@
 ---
-title: 'Desarrollo urbano y brecha urbano-rural en Taiwán'
-description: '70 años de transformación de isla agrícola a isla urbana, las luces y sombras de seis municipios que concentran el 70 % de la población: el cruel contraste entre el próspero Taichung y el declinante Yunlin'
+title: 'Desarrollo urbano en Taiwán y la brecha entre ciudad y campo'
+description: 'De ser una isla agrícola tras la guerra a convertirse en una isla urbana, la tasa de urbanización de Taiwán aumentó del 24% en 1950 al 78% en 2020, completando su transformación en solo 50 años a una velocidad vertiginosa. Tras la formación de las seis grandes áreas metropolitanas en 2010, el 70% de la población se concentra en el 30% del territorio, aportando el 72% de los ingresos fiscales; además, Taichung superó a Taipéi en 2023 para convertirse en la segunda ciudad más grande. Sin embargo, la relación entre el precio de la vivienda y los ingresos en Taipéi es de 15.86 veces, Yunlin perdió 150,000 personas en 30 años, y en 2023 hubo 47 escuelas primarias en todo el país con menos de 50 alumnos cada una. La brecha entre lo urbano y lo rural es una consecuencia inevitable del desarrollo, no un destino fatal; la clave reside en convertir esa brecha en diversidad y permitir que las zonas rurales encuentren su propio valor.'
 date: 2026-03-21
 category: 'Geography'
 tags:
   [
-    'Desarrollo urbano',
-    'brecha urbano-rural',
-    'seis municipios',
-    'movilidad poblacional',
+    'desarrollo urbano',
+    'brecha entre ciudad y campo',
+    'seis grandes áreas metropolitanas',
+    'flujo de población',
     'desarrollo regional',
   ]
 subcategory: '城市與人文地理'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣都市發展與城鄉差距.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:bfa78a33fd163a9a'
 sourceBodyHash: 'sha256:aa0440f383f174b1'
-translatedAt: '2026-11-05T13:13:47+08:00'
+translatedAt: '2026-12-16T09:52:18.138921+00:00'
 ---
 
 # Desarrollo urbano y brecha urbano-rural en Taiwán

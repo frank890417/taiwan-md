@@ -1,15 +1,15 @@
 ---
-title: 'Taiwán: quitarse los zapatos al entrar en casa: sin genkan, sigue existiendo un límite para el hogar'
-description: 'Desde las viviendas de la época colonial japonesa hasta los zapatillos interiores, pasando por escuelas y espacios culturales, cómo los taiwaneses transformaron una entrada sin forma fija en una frontera negociable entre el interior y el exterior.'
+title: 'Quitarse los zapatos al entrar en casa en Taiwán: sin recibidor, aún existe una frontera que define el hogar'
+description: 'La costumbre de los taiwaneses de quitarse los zapatos al entrar no ha sido siempre así. Un estudio residencial comparando 29 casos de viviendas modernas en Taiwán y Japón señala que la distinción entre lo público y lo privado mediante el recibidor (genkan) y el acto de ponerse o quitarse el calzado fue introducida en Taiwán durante el periodo de ocupación japonesa con las casas de estilo japonés. En Taiwán, las entradas suelen carecer del desnivel típico de las casas japonesas; la frontera se traza ahora mediante zapateros, azulejos y zapatillas de casa. Desde museos y centros culturales hasta aulas de informática en escuelas primarias, este mismo gesto justifica razones de preservación, silencio y orden. Taiwán se asemeja más a un estado de «medio descalzo», donde la frontera del hogar no depende de un desnivel arquitectónico, sino que a veces basta con una palabra del anfitrión.'
 date: 2026-08-16
 category: 'Lifestyle'
 tags:
   [
     'hábitos de vida',
     'vivienda',
-    'genkan (entrada)',
-    'zapatillos interiores',
-    'arquitectura de la época colonial japonesa',
+    'recibidor',
+    'zapatillas de casa',
+    'arquitectura del periodo colonial japonés',
     'diferencias culturales',
   ]
 subcategory: '城市生活'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣進屋脫鞋.md'
-sourceCommitSha: '93e572f8d'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:4b052a359a9d9447'
 sourceBodyHash: 'sha256:3fe6546421aedaf5'
-translatedAt: '2026-09-11T13:29:02+08:00'
+translatedAt: '2026-12-16T09:27:30.342131+00:00'
 ---
 
 # Taiwán: quitarse los zapatos al entrar en casa: sin genkan, sigue existiendo un límite para el hogar

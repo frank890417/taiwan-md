@@ -1,20 +1,20 @@
 ---
-title: 'El arte de nuevos medios en Taiwán'
-description: 'Desde los pioneros del video en la década de 1980 hasta el premio de RV en Venecia, la trayectoria completa de 16 artistas clave y 40 años de revolución del arte digital. Cómo Taiwán escribe poesía con código y graba su nombre en el mapa artístico internacional.'
+title: 'Arte de nuevos medios en Taiwán'
+description: 'El arte de nuevos medios en Taiwán, que ha evolucionado desde los experimentos de video hasta el metaverso, ha consolidado una trayectoria única a lo largo de cuarenta años: Hsin-Chien Huang ganó el primer premio a la Mejor Experiencia de VR en el Festival de Venecia en 2017 con "Sand Room"; Guangming Yuan presentó "Daily War" en el Pabellón de Taiwán de la Bienal en 2024; el proyecto de cinemática mecánica de lujo hace que 697 pétalos mecánicos respiren al ritmo del sonido y la luz; y la gira de la danza entre humanos y máquinas de Huang Yi, "Huang Yi & KUKA", ha recorrido más de veinte ciudades. A pesar de la fragilidad del mercado de coleccionistas y de un ecosistema que depende de las subvenciones públicas, esta isla de 23 millones de habitantes ha logrado algo poco común: dotar de alma a las máquinas.'
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'Arte de nuevos medios',
-    'Arte digital',
+    'arte de nuevos medios',
+    'arte digital',
     'Hsin-Chien Huang',
-    'Kuang-Yu Yuan',
-    'LuxuryLogico',
+    'Guangming Yuan',
+    'cinemática mecánica de lujo',
     'Bienal de Venecia',
-    'Festival de Arte Digital de Taipéi',
-    'Arte tecnológico',
-    'Arte en RV',
-    'Arte generativo',
+    'Taipei Digital Art Festival',
+    'arte tecnológico',
+    'arte VR',
+    'arte generativo',
     'C-LAB',
   ]
 subcategory: '新媒體與數位藝術'
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-02T14:25:03.357380+00:00'
+translatedAt: '2026-12-16T09:05:36.520410+00:00'
 ---
 
 # El arte de nuevos medios en Taiwán

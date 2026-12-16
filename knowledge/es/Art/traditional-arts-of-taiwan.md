@@ -1,15 +1,15 @@
 ---
 title: 'Artes tradicionales de Taiwán'
-description: 'El mayor milagro de la industria cultural del siglo XXI: cómo el imperio de Pili Budaixi, con una facturación anual de miles de millones, pasó de ser una pequeña obra de acción de gracias en el campo a convertirse en una potencia cultural blanda que conquista el mundo.'
+description: 'Las artes tradicionales de Taiwán, que comenzaron con pequeñas obras de agradecimiento a los dioses en escenarios improvisados frente a los templos; en 1970, la obra "Yunzhou Daxu Xia" de Huang Chun-hsiung alcanzó un índice de audiencia del 97%; en 1985, Pili Multimedia estableció un imperio de distribución mediante videocasetes, superando los NT$6.000 millones en ingresos en 2023 y logrando que "Dongli Jian You Ji" penetrara en el mercado del anime japonés; la obra "Sanxi" de Ming Hua Yuan provocó una ovación de pie de 15 minutos en el Festival de Avignon, mientras que los maestros de cerámica Kou-chi en Chiayi han disminuido de casi 200 en la década de 1980 a menos de 30 en 2024, con 89 Tesoros Nacionales Vivos que superan los sesenta o setenta años. El verdadero peligro no es la comercialización, sino la museificación: la vitalidad es la esencia misma del arte tradicional.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'Arte',
-    'arte tradicional',
-    'budaixi',
-    'gezaixi',
-    'cerámica cochín',
+    'arte',
+    'artes tradicionales',
+    'teatro de marionetas (Potehi)',
+    'ópera taiwanesa (Gezaixi)',
+    'cerámica Kou-chi',
     'patrimonio cultural inmaterial',
     'preservación cultural',
   ]
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-11-17T18:46:30.992400+00:00'
+translatedAt: '2026-12-16T09:42:54.366774+00:00'
 ---
 
 # Artes tradicionales de Taiwán: el milagro de la contraofensiva, desde la pequeña obra rural hasta el imperio cultural

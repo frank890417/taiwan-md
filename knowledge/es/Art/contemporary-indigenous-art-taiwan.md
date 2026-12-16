@@ -1,15 +1,15 @@
 ---
-title: 'Arte contemporáneo indígena de Taiwán'
-description: 'De la artesanía tradicional a la creación contemporánea, explorar cómo los artistas indígenas de Taiwán hacen oír su voz en la escena artística global, redefiniendo el diálogo entre la identidad indígena y el arte contemporáneo'
+title: 'Arte contemporáneo de los pueblos indígenas de Taiwán'
+description: 'El arte indígena de Taiwán, que ha pasado de la artesanía tribal al escenario contemporáneo, ha desarrollado su propio lenguaje en los últimos 30 años: Sagaliü se convirtió en el primer artista indígena en recibir el Premio Nacional de las Artes en la categoría de bellas artes en 2018, aunque su distinción fue revocada tras una sentencia judicial en 2026; An Sheng-hui fue la única artista indígena invitada para una exposición de cinco años en la Galería Nacional de Canadá en 2019; Lin Jie-wen ha ganado dos veces el primer premio del Pulima Art Award, y el Teatro Ran Er Shan se presentó en el Festival Fringe de Edimburgo en 2014. Más allá del legado, estas obras demuestran que la cultura indígena es una fuerza contemporánea capaz de dialogar con todo el mundo.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'Pueblos indígenas',
+    'pueblos indígenas',
     'arte contemporáneo',
     'artesanía tradicional',
-    'identidad cultural',
-    'artistas',
+    'identidad',
+    'artista',
     'revitalización cultural',
   ]
 subcategory: '當代藝術'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:04+08:00'
+translatedAt: '2026-12-16T09:46:52.272982+00:00'
 ---
 
 # Arte contemporáneo indígena de Taiwán

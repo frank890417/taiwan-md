@@ -1,12 +1,12 @@
 ---
-title: 'United Microelectronics Corporation (UMC) - pionera de la fundición de obleas en Taiwán'
-description: 'La primera fundición de obleas de Taiwán, que durante medio siglo ha atestiguado e impulsado la extraordinaria trayectoria de la industria taiwanesa de semiconductores desde sus orígenes'
+title: 'United Microelectronics Corporation (UMC) - El pionero de la fundición de semiconductores en Taiwán'
+description: 'La primera empresa de semiconductores de Taiwán, fundada en 1980 a partir del Instituto de Electrónica de ITRI. Sembró las semillas de la industria siete años antes que TSMC y en 1985 se convirtió en la primera empresa de semiconductores en cotizar en bolsa en el mundo de habla china. Actualmente ocupa el tercer lugar mundial en fundición de obleas con una cuota de mercado de aproximadamente el 7,4%, y el segundo lugar mundial en procesos maduros de 28 nm o superiores, con unos ingresos proyectados de NT$237.600 millones para 2025. Bajo la sombra de los procesos avanzados de TSMC, UMC ha optado por profundizar en los procesos maduros para servir al mercado de la larga cola; este camino, que parece conservador, es un microcosmos de cómo las empresas taiwanesas encuentran su posicionamiento y alcanzan la excelencia en la competencia global.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Economía',
-    'Empresas',
+    'Empresa',
     'Semiconductores',
     'Fundición de obleas',
     'Tecnología',
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T19:50:31.637860+00:00'
+translatedAt: '2026-12-16T08:58:10.155686+00:00'
 ---
 
 > **Panorama en 30 segundos**
