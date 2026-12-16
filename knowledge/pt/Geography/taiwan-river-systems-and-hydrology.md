@@ -1,6 +1,6 @@
 ---
-title: 'Sistema Fluvial e Características Hidrológicas de Taiwan: Rios Curtos e Íngremes e a Geografia Hidrológica das Mudanças Sazonais'
-description: 'Explore o sistema fluvial único de Taiwan, do rio Choshui ao rio Kaoping, e entenda como a topografia insular molda as características hidrológicas de Taiwan'
+title: 'Sistema hidrográfico e características hidrológicas de Taiwan: rios curtos e torrenciais e a geografia hidrológica das variações sazonais'
+description: 'Os rios de Taiwan são curtos e de fluxo rápido, dividindo-se a leste e a oeste tendo a Cordilheira Central como divisor de águas. O Rio Zhuoshui, com 186,6 km, é o mais longo de Taiwan, o Rio Gaoping possui a maior área de bacia hidrográfica, e o Rio Tamsui liga o desenvolvimento da Bacia de Taipei há quase 400 anos. A maioria dos rios tem menos de 50 km, mas com declividade superior a 1/100; a chuva de maio a outubro representa 78% do total anual; durante tufões, a vazão aumenta centenas de vezes; os rios do centro-sul frequentemente secam no inverno, o que levou ao sistema de regulação das barragens de Zengwen, Feitsui, Shimen, entre outras; o Rio Tamsui passou da notoriedade de "Rio Heilong" para a recuperação ecológica. Compreender os rios curtos e torrenciais é entender as pressões duplas de abundância e escassez de água que esta ilha enfrenta simultaneamente.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Geografia',
     'Rios',
     'Hidrologia',
-    'Rio Choshui',
-    'Rio Kaoping',
+    'Rio Zhuoshui',
+    'Rio Gaoping',
     'Rio Tamsui',
-    'Recursos Hídricos',
+    'Recursos hídricos',
   ]
 subcategory: '水文與水資源'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-09-23T22:11:58+08:00'
+translatedAt: '2026-12-16T17:31:06.729568+00:00'
 ---
 
 # Sistema Fluvial e Características Hidrológicas de Taiwan: Rios Curtos e Íngremes e a Geografia Hidrológica das Mudanças Sazonais

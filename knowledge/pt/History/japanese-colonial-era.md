@@ -1,26 +1,25 @@
 ---
-title: 'Período do domínio japonês'
-description: '1895-1945: o Japão governou Taiwan por 50 anos, trazendo modernização abrangente e gestão institucionalizada, ao mesmo tempo em que implementou políticas de assimilação, influenciando profundamente o desenvolvimento da sociedade taiwanesa.'
+title: 'Período de domínio japonês'
+description: 'História do domínio japonês em Taiwan, nos 50 anos de 1895 a 1945, o Governo-Geral estabeleceu o controle colonial através da Lei nº 63, da polícia e do sistema baojia, e também promoveu a Ferrovia Transversal, o Grande Canal de Chianan e a educação em escolas públicas; em 1908 a ferrovia foi concluída em toda a linha, o Grande Canal de Chianan irrigava 150.000 hectares de terras agrícolas, a taxa de frequência escolar de crianças em idade escolar subiu de menos de 5% no início para cerca de 71% em 1944. A resistência incluiu petições ao parlamento, iluminação cultural e a resistência armada do Incidente de Wushe; após 1937, a mobilização de kominka aprofundou-se na língua, nos nomes e na fé. O legado de modernização e a exploração colonial permaneceram entrelaçados, deixando também uma complexa tensão entre a geração de língua japonesa e a identidade étnica pós-guerra.'
 date: 2026-03-17
 category: 'History'
-tags:
-  ['História', 'Domínio japonês', 'Modernização', 'Movimento de imperialização']
+tags: ['História', 'Domínio japonês', 'Modernização', 'Movimento de kominka']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-08-02T13:22:33+08:00'
+translatedAt: '2026-12-16T16:28:33.504434+00:00'
 ---
 
 # Período do domínio japonês

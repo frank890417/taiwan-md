@@ -1,16 +1,16 @@
 ---
-title: 'OPEN-chan: O cão espacial que transformou a loja de conveniência em um palco para personagens'
-description: 'Lançado em 2005, OPEN-chan evoluiu de brindes do 7-ELEVEN para lojas temáticas e parcerias de licenciamento. Este artigo analisa fatos e observações de fãs sobre sua evolução.'
+title: 'OPEN Little General: O cão espacial que transformou lojas de conveniência em um palco de personagens'
+description: 'O cão espacial da 7-ELEVEN Taiwan, OPEN Little General, começou em 2005 através de cartazes promocionais, brindes de fidelidade e embalagens de pipoca, expandindo-se gradualmente para lojas temáticas, corridas de rua, desfiles de balões gigantes, jogos de celular e o filme OPEN! OPEN!. Através do projeto OPEN!CARES, entre 2010 e 2019, visitou mais de 100 hospitais e levou conforto a mais de 7.000 crianças hospitalizadas. Após 2023, o principal companheiro de cena mudou de Xiao Tao para o coelho Xue Ling Bobo, gerando debates entre os fãs sobre o relacionamento dos personagens e o estilo artístico; vinte anos de expansão multimídia testam verdadeiramente como se renovar sem perder a essência da identidade.'
 category: 'Culture'
 subcategory: '品牌與角色'
 tags:
   [
+    'OPEN Little General',
+    'OPEN General',
     'OPEN-chan',
-    'OPEN-jiang',
-    'OPEN-chan (personagem)',
     '7-ELEVEN',
-    'IP de marca',
-    'loja de conveniência',
+    'Propriedade Intelectual de Marca',
+    'Loja de Conveniência',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/openchan.md'
-sourceCommitSha: 'b2dd345088'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:62f6fd495af53008'
 sourceBodyHash: 'sha256:c1b9c7e5ddcd77c5'
-translatedAt: '2026-12-09T15:57:07+08:00'
+translatedAt: '2026-12-16T16:37:30.351932+00:00'
 ---
 
 > **Resumo em 30 segundos:** OPEN-chan não é apenas um mascote impresso em produtos, mas um sistema de personagens gerido pela Uni-President convenience stores desde 2005: um cão espacial vindo do Planeta OPEN que pode abrir qualquer coisa com sua "Magia OPEN". Ele é acompanhado por sua irmã Please, seu rival LOCK, a rosa Xiaotao (que tem uma paixão por ele), além de Barcode Cat, Chikuwa e Zongzi. Desde os primeiros brindes e embalagens de alimentos, a família OPEN expandiu-se para lojas temáticas, maratonas, desfiles de balões gigantes e licenciamentos de marca. Com a entrada de Snowbell Rabbit Bobo nos conteúdos principais, fãs questionam até que ponto um personagem pode ser atualizado sem perder sua identidade original.

@@ -1,16 +1,16 @@
 ---
-title: 'O problema da identificação de Taiwan nos padrões internacionais'
-description: 'Do código ISO às software livre — como o nome de Taiwan é escrito, contestado e corrigido na infraestrutura digital global'
+title: 'O problema da designação de Taiwan nos padrões internacionais'
+description: 'Um cabo de guerra de nomenclatura que se estende desde a Resolução 2758 da ONU em 1971 até à infraestrutura digital global. A primeira edição da ISO 3166, em 1974, designou Taiwan como "Taiwan, Province of China", com o código TW sendo utilizado até hoje; em 2013, relatos na interface de espelhos do Ubuntu levaram a comunidade de código aberto a lutar continuamente por uma designação neutra através de bug reports e pull requests. Taiwan participou na Assembleia Mundial da Saúde como "Chinese Taipei" com estatuto de observador durante 8 mandatos entre 2009 e 2016, mas não foi convidada novamente desde 2017; o novo passaporte, emitido em janeiro de 2021, apresenta a palavra "TAIWAN" em maior destaque. Os padrões técnicos refletem o cenário político, tornando cada menu suspenso um campo de batalha sobre como a soberania é percebida.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'ISO 3166',
-    'padrões internacionais',
-    'software livre',
+    'Padrões internacionais',
+    'Software de código aberto',
     'g0v',
-    'soberania digital',
-    'identificação de Taiwan',
+    'Soberania digital',
+    'Designação de Taiwan',
   ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-27T01:15:21+08:00'
+translatedAt: '2026-12-16T16:11:26.919846+00:00'
 ---
 
 # O problema da identificação de Taiwan nos padrões internacionais

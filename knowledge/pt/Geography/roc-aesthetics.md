@@ -1,18 +1,18 @@
 ---
-title: 'Estética da República da China (Taiwan): das bandeiras de condados e cidades aos letreiros de esquina, como uma ilha transformou a vida em um quebra-cabeça visual'
-description: 'Da paisagem urbana à arquitetura, bandeiras de condados e cidades, letreiros e design do setor público, investiga-se como se formou a estética da República da China (Taiwan) e por que não se pode resumir Taiwan apenas ao "feio".'
+title: 'Estética da República da China: das bandeiras de condados e cidades às placas de esquina, como uma ilha transforma a vida em um quebra-cabeça visual'
+description: "Rótulo satírico da internet, a «Estética da República da China» não é uma classificação oficial do governo, mas sim uma lente de observação que reúne placas de alta saturação, grades de ferro, acréscimos no telhado, fiação densa e bandeiras de condados e cidades. Por trás disso estão a demanda por habitação no pós-guerra, a competição comercial, a autonomia local e o sistema de licitações, não podendo ser resumida apenas como «feio». Após a demolição do viaduto da Ponte Zhongxiao em 2016, a área da Porta Norte reformou as placas com participação comunitária; em 2024, o distrito comercial Guohua You'ai em Tainan substituiu 41 placas, e o Projeto de Design de Campus tem sido promovido desde 2019. A questão da paisagem urbana é quem decide a aparência da cidade e se as regras podem permitir que a comunidade local continue a ter voz."
 date: 2026-08-20
 category: 'Geography'
 tags:
   [
-    'paisagem urbana',
-    'design urbano',
-    'bandeiras de condados e cidades',
-    'letreiros',
-    'design público',
-    'educação estética',
-    'Área Especial de Peita',
-    'estética da República da China (Taiwan)',
+    'Paisagem urbana',
+    'Design urbano',
+    'Bandeiras de condados e cidades',
+    'Placas',
+    'Design público',
+    'Educação estética',
+    'Zona Especial da Universidade Nacional de Taiwan',
+    'Estética da República da China',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/中華民國美學.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:d44f393287c030ea'
 sourceBodyHash: 'sha256:764a5128969f3793'
-translatedAt: '2026-11-19T12:30:37.064335+00:00'
+translatedAt: '2026-12-16T16:51:36.932928+00:00'
 ---
 
 Em 15 de outubro de 2024, o Ministério da Economia divulgou os resultados da reforma dos letreiros do distrito comercial Guohua-Youai em Tainan, com um total de 41 letreiros de lojas renovados.[^1] Em 2016, a rampa da Ponte Zhongxiao em Taipé foi demolida, e a Porta Norte finalmente reapareceu de sob o viaduto, com a área circundante começando a ser reorganizada em termos de ruas e letreiros.[^2] Em 29 de fevereiro de 2024, o Governo da Cidade de Novo Taipé aprovou a segunda revisão abrangente do plano detalhado da Área Especial da Comunidade da Universidade de Taipé.[^3]

@@ -1,20 +1,20 @@
 ---
-title: 'Arte Nova-Mídia de Taiwan'
-description: 'Das pioneiras do vídeo nos anos 1980 ao prêmio VR de Veneza: o contexto completo de 16 artistas-chave e 40 anos de revolução da arte digital. Como Taiwan escreve poesia em código e inscreve seu nome no mapa artístico internacional.'
+title: 'Nova Mídia Art de Taiwan'
+description: 'Da experimentação com vídeo ao metaverso, a nova mídia art de Taiwan acumulou uma trajetória única ao longo de quarenta anos: Hsin-Chien Huang venceu o primeiro prêmio de Melhor Experiência de VR na Mostra de Veneza em 2017 com "Sand Room"; Yuan Guangming apresentou "Everyday War" no Pavilhão de Taiwan na Bienal em 2024; a obra "Luxurious Kinetic Art" faz 697 pétalas mecânicas respirarem conforme o som e a luz; e a turnê de "Huang Yi & KUKA", sobre a dança entre humano e máquina, passou por mais de vinte cidades. Apesar de um mercado de colecionadores frágil e de um ecossistema dependente de subsídios públicos, esta ilha de 23 milhões de habitantes conseguiu algo raro: dar alma às máquinas.'
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'Arte Nova-Mídia',
-    'Arte Digital',
+    'Nova mídia art',
+    'Arte digital',
     'Hsin-Chien Huang',
     'Yuan Guangming',
-    'LuxuryLogico',
+    'Luxurious Kinetic Art',
     'Bienal de Veneza',
-    'Festival de Arte Digital de Taipei',
-    'Arte Tecnológica',
+    'Taipei Digital Art Festival',
+    'Arte tecnológica',
     'Arte VR',
-    'Arte Generativa',
+    'Arte generativa',
     'C-LAB',
   ]
 subcategory: '新媒體與數位藝術'
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-03T22:57:59.925183+00:00'
+translatedAt: '2026-12-16T17:11:17.343507+00:00'
 ---
 
 # Arte Nova-Mídia de Taiwan
