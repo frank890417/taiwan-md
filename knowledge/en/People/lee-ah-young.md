@@ -1,29 +1,30 @@
 ---
-title: 'Lee Ah-young'
-description: "One of the defining representatives of Korean cheer squad 'long-stay' performers in Taiwan, she converted high visibility into high stability within the Fubon system — becoming a dual core of both ballpark performance and commercial content."
+title: 'Lee Ya-young'
+description: 'A Korean cheerleader who joined the Fubon Angels bringing professional Korean cheering experience. With her multi-season retention and high appearance rate, she serves as a case study of a Korean talent who is "always there" rather than just "suddenly famous" in Taiwan. For the 2026 season, Fubon used the "Five Pillars of Korean Talent" as their opening narrative; during the March season kickoff press conference, she appeared on stage alongside several other Korean members, introducing herself in Chinese and discussing the division of labor within the "International Group." Her performance rhythm is clean, her reaction to cameras is quick, and her relationship with fans is characterized by long-term companionship. Her value lies not in one-off viral moments, but in repeatable stability: the evolution of Korean talent from being merely watched to becoming institutionalized.'
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    'popular figures',
-    'Lee Ah-young',
-    'Korea',
-    'cheer squad',
+    'Trending People',
+    'Lee Ya-young',
+    'South Korea',
+    'Cheerleaders',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 9
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: 'People'
+readingTime: 9
+curation: 'incubating'
 translatedFrom: 'People/李雅英.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:1893791073a1e549'
 sourceBodyHash: 'sha256:c10dde5e8f5a2f8e'
-translatedAt: '2026-05-16T21:50:00Z'
-featured: false
+translatedAt: '2026-12-16T12:10:50.104862+00:00'
 ---
 
 > **30-Second Overview:** Lee Ah-young's rise in Taiwan is not a case of sudden overnight fame but of "consistently being there." Her multi-season continuation with Fubon, her high attendance rate, and her high recognizability have transformed the Korean cheer squad presence from a trending novelty into a fixed structural element of ballpark content.

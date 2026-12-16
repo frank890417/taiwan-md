@@ -1,6 +1,6 @@
 ---
-title: 'C.C. Wei: 1953, from NCTU Electronics to Yale PhD to TSMC Chairman and CEO'
-description: "Born in 1953. B.S./M.S. in Electronic Engineering from National Chiao Tung University; Ph.D. in Electrical Engineering from Yale University. Texas Instruments → STMicroelectronics → Chartered Semiconductor Manufacturing (Singapore) → joined TSMC in 1998. Served as co-COO of TSMC with Mark Liu in 2012. Assumed role of Vice Chairman and President on June 5, 2018. Became Chairman after Mark Liu's retirement on June 4, 2024; currently serves as TSMC Chairman and CEO."
+title: 'C.C. Wei: From 1953, National Chiao Tung University Electronics to Yale PhD, and now Chairman and CEO of TSMC'
+description: "A semiconductor engineer by training, the President of TSMC holds a Bachelor's and Master's in Electronic Engineering from National Chiao Tung University and a PhD in Electrical Engineering from Yale University. Having worked at Texas Instruments, STMicroelectronics, and Chartered Semiconductor, he joined TSMC in 1998 and led the development of processes from 90nm to 3nm. In 2012, he co-served as COO with Mark Liu; following Morris Chang's retirement in June 2018, he became Vice Chairman and President, and after Mark Liu's retirement in June 2024, he assumed the roles of Chairman and CEO. Taking the baton after 26 years of service, he leads during a period of simultaneous factory construction in the US, Japan, and Germany. With an engineer's foundation, his leadership style leans toward internal convergence focused on technical decision-making."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'People/魏哲家.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:3d7fccce1bbb6e47'
 sourceBodyHash: 'sha256:501cc28a481912c5'
-translatedAt: '2026-11-05T00:17:30.788246+00:00'
+translatedAt: '2026-12-16T12:09:18.484817+00:00'
 ---
 
 # C. C. Wei: From Texas Instruments Engineer to TSMC Chairman and CEO

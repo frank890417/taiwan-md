@@ -1,6 +1,6 @@
 ---
 title: 'Jolin Tsai'
-description: 'Won the singing category championship at "New Voice Battle" in 1998, subsequently became the Mandarin pop diva through albums and tours; "Womxnly" won her the Golden Melody Award for Song of the Year for the third time.'
+description: 'A singer born Tsai Yi-ling, she won the championship of the New Voice Battle singing category in 1998 and released her debut album 1019 in 1999. Since then, her albums and world tours have spanned over twenty years, ranging from Look at Me 72 Changes and Dancing Diva to Play and Ugly Beauty and Pleasure. She even once competed and won awards for her passion for fondant cakes. Throughout her career, she has won nine Golden Melody Awards: the songs Today Is Your Wedding Day, The Great Artist, and Rose Boy earned her Song of the Year three times, and she has been nominated five times for Best Mandarin Female Singer, winning twice—first in 2007 with Dancing Diva, and again in 2026 with Pleasure.'
 date: 2026-03-24
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-10-23
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'People/蔡依林.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:398062ea81af2d60'
 sourceBodyHash: 'sha256:d5c1056d26e4744b'
-translatedAt: '2026-11-23T08:46:36+08:00'
+translatedAt: '2026-12-16T12:12:26.053955+00:00'
 ---
 
 > **30-second overview:** In 1998 she won the singing category championship at "New Voice Battle," signed with Universal Music the following year, and released _1019_. Over the next two decades, she released album after album, with tours progressing from _J1_ to _Pleasure_. In 2019, "Womxnly" won her the Golden Melody Award for Song of the Year for the third time.

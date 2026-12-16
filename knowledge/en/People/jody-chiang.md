@@ -1,6 +1,6 @@
 ---
-title: 'Jody Chiang: A Hokkien Singer from Beitou Nakasi'
-description: 'Jody Chiang (born Jiang Shu-hui in Kaohsiung, 1961) moved to Taipei with her family at the age of nine and began performing in the Nakasi venues of Beitou. In 1992, her album "Heartfelt Words After Drinking" sold 1.16 million copies in Taiwan, making it the only Hokkien album to surpass one million sales according to official records. She won the Golden Melody Award for Best Hokkien Female Singer for four consecutive years from 2000 to 2003. After retiring in 2015, she made her comeback at the 2024 National Day Gala at the Taipei Dome.'
+title: 'Jody Chiang: Hokkien Singer from Beitou Nakasi'
+description: 'A Hokkien singer originating from the Beitou Nakasi tradition, she began traveling to perform with her family at the age of nine. In 1992, her album "Heartfelt Words After Drinking" sold 1.16 million copies in Taiwan and over 3 million copies worldwide, making it the only Hokkien album to surpass one million sales according to official records. From 2000 to 2003, she won the Golden Melody Award for Best Female Mandarin/Hokkien Singer for four consecutive years, and her song "After Home" has been requested on KTV over 7 million times. She retired from singing in 2015, sealing her microphone in a crystal box; however, in 2024, it was confirmed that she had been diagnosed with cancer prior to her concert, and she made her comeback at the Taipei Dome National Day Gala in October of the same year.'
 date: 2026-03-28
 category: 'People'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 3
 curation: 'incubating'
 translatedFrom: 'People/江蕙.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:96851634cab2df15'
 sourceBodyHash: 'sha256:2198acf02b5a4cd9'
-translatedAt: '2026-11-02T03:48:13.492066+00:00'
+translatedAt: '2026-12-16T12:10:11.579820+00:00'
 ---
 
 # Jody Chiang: From Beitou Nakasi to the Only Million-Selling Taiwanese Album
