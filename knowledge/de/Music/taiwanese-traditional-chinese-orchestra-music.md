@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanesische Guoyue: Inselklänge, die auf chinesischen Instrumenten gewachsen sind'
-description: 'Erhu und Pipa, die 1949 über das Meer kamen, spielen siebzig Jahre später in Taiwan die achtstimmige Polyphonie der Bunun. Wie sich taiwanesische Guoyue vom Symbol politischer Legitimität zu einer vom Festland grundverschiedenen Musikspezies entwickelte.'
+title: 'Taiwanische Nationalmusik: Die Inselklänge, die aus chinesischen Instrumenten erwachsen'
+description: 'Die über das Meer gebrachte traditionelle Musik (Guoyue) wandelte sich nach 1949 in Taiwan von einem Symbol der „orthodoxen chinesischen Kultur“ hin zu einer eigenständigen Klangwelt der Insel. Das Taipei Chinese Orchestra wurde 1979 gegründet und machte die Ausübung traditioneller Musik erstmals zu einem Vollzeitberuf; das Taiwan Traditional Chinese Orchestra durchlief eine 28-jährige Entwicklung von einem universitären Experimentalgruppe im Jahr 1984 bis zur offiziellen Namensgebung im Jahr 2012. Während Su Wen-ching mit „Die Legende des Windlöwen“ über Kinmen schreibt, lässt das im Auftrag des Taiwan Traditional Chinese Orchestra entstandene Werk „Über die Berge“ die Musik der Bunun mit dem traditionellen Orchesterarrangement in Dialog treten, was auch Debatten über kulturelle Aneignung auslöste. Erhu und Pipa bleiben unverändert, doch das Repertoire hat sich von den Themen Gelber Fluss und Jangtsekiang hin zum Meereswind von Kinmen und dem Zentralmassiv gewandelt.'
 date: 2026-04-03
 category: 'Music'
 tags:
   [
-    'Guoyue',
-    'traditionelle Musik',
-    'Städtisches Guoyue-Orchester Taipeh',
-    'ethnische Musik',
-    'Kulturfusion',
+    'Nationalmusik',
+    'Traditionelle Musik',
+    'Taipei Chinese Orchestra',
+    'Ethnomusikologie',
+    'Kulturelle Fusion',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ sporeLinks:
     date: '2026-04-04'
     url: 'https://x.com/taiwandotmd/status/2040438911697379383'
 translatedFrom: 'Music/台灣國樂.md'
-sourceCommitSha: 'dd39065b2'
-sourceContentHash: 'sha256:00374a3118029750'
+sourceCommitSha: '1ae67afd34'
+sourceContentHash: 'sha256:e1bc3aa8197e4184'
 sourceBodyHash: 'sha256:c0bd2cc77ca9d51c'
-translatedAt: '2026-09-23T00:11:49.622361+00:00'
+translatedAt: '2026-12-16T17:35:05.843175+00:00'
 ---
 
 # Taiwans Guoyue: Inselklänge, die auf chinesischen Instrumenten gewachsen sind

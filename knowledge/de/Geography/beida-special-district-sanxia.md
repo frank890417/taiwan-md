@@ -1,23 +1,23 @@
 ---
-title: "Bein'an-Distrikt: Dreißig Jahre Stadtplanung und Campusleben als Experiment"
-description: 'Von der alten Schlachtstätte Longenpu im Jahr 1895 bis zum U-Bahn-Campus von 2026 ist dies eine tiefgehende Enzyklopädie über Land, Ästhetik und selektive Identität.'
+title: 'Die Academia Sinica Sonderzone: Dreißig Jahre Stadtplanung und das Lebensexperiment der Universitätsstadt'
+description: 'Die Universitätsstadt Sanxia erstreckt sich über die Bezirke Sanxia und Shulin in New Taipei City. Von der Schlacht von Longenpu im Jahr 1895 bis hin zum als „Beirauda“ (unerschlossenes Land) verspotteten Umplanungsgebiet wurde sie nach dem Jahr 2000 nach dem Vorbild Heidelbergs entwickelt. Die Xueqin-Straße ist etwa 1,2 km lang und 76 m breit; durch einen Rücksprung der Gebäude beidseitig um 18 m entstand die „Boulevard der Künste“. Stadtplanungsänderungen und das Transferieren von Geschossflächenquoten führten jedoch dazu, dass in Vierteln, die ursprünglich auf etwa sieben Stockwerke begrenzt waren, nun Hochhäuser mit über 20 Stockwerken stehen. Während die Einwohnerzahl die Marke von 52.000 erreicht und die Sanxing-Linie kurz vor der Inbetriebnahme steht, muss das Experiment für Ästhetik und Lebensqualität weiterhin Herausforderungen wie überfüllte Schulbezirke, Gentrifizierung und selektive Identität bewältigen.'
 date: 2026-04-29
 category: 'Geography'
 tags:
   [
     'Sanxia',
     'Shulin',
-    'Taipei University',
-    'Kunstallee',
-    'Sanyianglinie',
-    'Star-Schulbezirk',
-    'Architekturästhetik',
-    'Schienenökonomie',
+    'National Taipei University',
+    'Boulevard der Künste',
+    'Sanxing-Linie',
+    'Elite-Schulbezirk',
+    'Bauästhetik',
+    'Schienenverkehrswirtschaft',
     'Gentrifizierung',
     'Selektive Identität',
-    'Yingguang',
-    'Prozession',
-    'Li Mei Tree',
+    'Ying-Wang-Gong-Fest',
+    'Tempelprozession',
+    'Li-Mei-Baum',
   ]
 subcategory: '城市與人文地理'
 author: 'idlccp1984'
@@ -28,10 +28,10 @@ readingTime: 18
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/北大特區.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d1c3a58bde03254b'
 sourceBodyHash: 'sha256:5edd055f43181f0e'
-translatedAt: '2026-11-19T00:25:40.830118+00:00'
+translatedAt: '2026-12-16T16:52:52.855152+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

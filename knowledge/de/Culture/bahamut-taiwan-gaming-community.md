@@ -1,12 +1,12 @@
 ---
-title: 'Bahamut: Die Geschichte der größten ACG-Community Taiwans'
-description: 'Die Entstehung, das Überleben und die anhaltende Popularität von Bahamut in einer Ära, in der soziale Medien wie Facebook und TikTok dominieren.'
+title: 'Bahamut'
+description: 'Eine taiwanesische Gaming- und Anime-Community. Sie wurde 1996 von Chen Chien-hung, einem Informatikstudenten, als BBS-Station gegründet; der Name leitet sich vom Drachen aus „Final Fantasy“ ab. Nach 247 Nutzern am ersten Tag stieg die Zahl nach einer Fernsehinterviews im Jahr 1997 auf über 3.000 Nutzer pro Tag. Im Jahr 2000 wurde Wangpu Network gegründet, und erst im November 2001 wurde erstmals ein monatlicher Break-even erreicht. Heute hat die Plattform über 6 Millionen Mitglieder. Ende 2024 belegte sie laut SimilarWeb den 5. Platz der meistbesuchten Websites in Taiwan und den 1. Platz in der Kategorie Gaming. Zudem umfasst das Netzwerk den Streaming-Dienst „Ani-Mania“ sowie GNN, das bereits über 300.000 Nachrichtenartikel veröffentlicht hat. Durch die stetige Weiterentwicklung der Plattform, den respektvollen Umgang mit Beiträgen und das Vertrauen in die halbautonome Moderation bleibt sie ein Ort, an dem sich Subkultur-Liebhaber unter Gleichgesinnten austauschen können.'
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
     'ACG',
-    'Videospiele',
+    'Gaming',
     'Anime',
     'Community',
     'Taiwan Internet',
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/巴哈姆特.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:6af04295a71690eb'
 sourceBodyHash: 'sha256:01a8577cdb53218c'
-translatedAt: '2026-11-05T11:45:34.194096+00:00'
+translatedAt: '2026-12-16T16:08:17.479955+00:00'
 ---
 
 # Bahamut

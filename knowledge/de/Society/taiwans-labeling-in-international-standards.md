@@ -1,16 +1,16 @@
 ---
-title: 'Die Namensgebung Taiwans in internationalen Standards'
-description: 'Von ISO-Codes bis Open-Source-Software – wie der Name Taiwans in der globalen digitalen Infrastruktur geschrieben, kontrovers diskutiert und korrigiert wird'
+title: 'Das Problem der Kennzeichnung Taiwans in internationalen Standards'
+description: 'Ein Kampf um die Benennung, der sich von der UN-Resolution 2758 aus dem Jahr 1971 bis hin zur globalen digitalen Infrastruktur erstreckt. Die erste ISO 3166-Version im Jahr 1974 bezeichnete Taiwan als „Taiwan, Province of China“, wobei der Code TW bis heute beibehalten wurde; Meldungen über die Benutzeroberfläche von Ubuntu-Mirror-Servern im Jahr 2013 führten dazu, dass die Open-Source-Community weiterhin durch Bug Reports und Pull Requests für eine neutrale Kennzeichnung kämpft. Taiwan nahm zwischen 2009 und 2016 acht Mal als Beobachter unter dem Namen „Chinese Taipei“ an der Weltgesundheitsversammlung teil, wurde jedoch seit 2017 nicht mehr eingeladen; die neue Version des Reisepasses wurde im Januar 2021 ausgegeben und hebt den Schriftzug „TAIWAN“ deutlicher hervor. Technische Standards greifen auf politische Konstellationen zurück, weshalb jedes Dropdown-Menü zu einem Schauplatz dafür wird, wie Souveränität wahrgenommen wird.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'ISO 3166',
-    'internationale Standards',
-    'Open Source Software',
+    'Internationale Standards',
+    'Open-Source-Software',
     'g0v',
-    'digitale Souveränität',
-    'Taiwan Kennzeichnung',
+    'Digitale Souveränität',
+    'Kennzeichnung Taiwans',
   ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-26T19:13:21+08:00'
+translatedAt: '2026-12-16T16:25:16.615595+00:00'
 ---
 
 # Die Namensgebung Taiwans in internationalen Standards

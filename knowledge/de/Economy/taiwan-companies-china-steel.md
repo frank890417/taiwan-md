@@ -1,6 +1,6 @@
 ---
-title: 'China Steel: Der eiserne Minister und das stählerne Rückgrat der Zehn Großprojekte'
-description: 'Von Zhao Yaodongs Verhandlungen in Europa und Amerika, bei denen er technologisches Know-how sicherte, bis zum ersten weißen Rauch, der über Kaohsiung-Xiaogang aufstieg – China Steel hat in 50 Jahren das Rückgrat der taiwanischen Schwerindustrie geschmiedet und ist die erfolgreichste Perle der Zehn Großprojekte.'
+title: 'CSC: Der „Eisenkopf“-Minister und das stählerne Rückgrat der zehn großen Infrastrukturprojekte'
+description: 'Ein stählernes Flaggschiff, hervorgegangen aus den zehn großen Infrastrukturprojekten, gegründet im Jahr 1971. Da der erste Generaldirektor Zhao Yao-dong die Preisvorgaben europäischer Anbieter für Ausschreibungen als zu streng empfand, wandte er sich den USA zu und schloss 1972 eine technische Kooperation mit McLouth Steel ab, wodurch technologische Autonomie errungen wurde. 1977 wurde im ersten Hochofen in Siaogang, Kaohsiung, das Feuer entfacht, womit Taiwans erste integrierte Stahlwerksproduktion begann; 1983 wurden große Mengen an Stahl nach Japan exportiert. Heute ist es die weltweit 22. größte Stahlfabrik mit einem Umsatz von NT$ 360,5 Milliarden im Jahr 2024. Seit der Privatisierung im Jahr 1995 gilt das Unternehmen als eines der erfolgreichsten Beispiele für die Transformation staatlicher Betriebe in Taiwan. Vom Instrument zur Importsubstitution zum Motor für Deviseneinnahmen durch Exporte hat CSC bewiesen, dass Taiwan in der Schwerindustrie mit fortgeschrittenen Nationen konkurrieren kann.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Wirtschaft',
     'Unternehmen',
     'Stahlindustrie',
-    'Zehn Großprojekte',
+    'Zehn große Infrastrukturprojekte',
     'Schwerindustrie',
   ]
 subcategory: '企業列傳'
@@ -19,10 +19,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/台灣企業：中鋼.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:73098b4d90132614'
 sourceBodyHash: 'sha256:ec289a352e872076'
-translatedAt: '2026-11-05T05:11:18.399539+00:00'
+translatedAt: '2026-12-16T16:39:34.048269+00:00'
 ---
 
 > **30-Sekunden-Überblick**

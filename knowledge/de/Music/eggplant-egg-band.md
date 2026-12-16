@@ -1,15 +1,15 @@
 ---
-title: 'EggPlantEgg: Die "Taiwan-Romantik" im Rock – Ein kulturelles Phänomen'
-description: 'EggPlantEgg hat mit seinem einzigartigen "Taiwan-Romantik"-Rock und der "Wanderer"-Erzählung nicht nur am Musikmarkt großen Erfolg erzielt, sondern auch das zeitgenössische Gesicht der taiwanischen Popmusik neu definiert und zu einem wichtigen kulturellen Symbol Taiwans gemacht.'
+title: 'EggPlantEgg'
+description: 'Eine taiwanesische Rockband im romantischen Stil. EggPlantEgg wurde 2012 in Taipeh gegründet und erschloss mit ihren Liedern auf Taiwanesisch sowie der Erzählweise über „Lebenskünstler“ (Langzi) den Markt einer neuen Generation. Ihr Debütalbum „Cartoon Characters“ gewann 2017 den Preis für den besten Newcomer und das beste taiwanesische Album bei der 29. Golden Melody Awards; die Musikvideos der „Trilogie der Lebenskünstler“ machten den Typus des Lebenskünstlers zu einem Symbol für Loyalität und tiefe Gefühle. Im Jahr 2022 gewannen sie mit dem Song „Liebe ist größer, als ich dachte“, dem Titelsong zum Film „When Men Love“, den Preis für das Lied des Jahres, mussten jedoch im selben Jahr aufgrund einer Verletzung der Stimmbänder des Sängers vorübergehend pausieren. Sie haben bewiesen, dass taiwanesische Lieder nicht nur melancholisch sein müssen, sondern auch rockig und romantisch sein können; die zukünftige Ausrichtung der Band ist jedoch ungewiss, und ob ihre musikalische Reise fortgesetzt wird, bleibt offen.'
 date: 2026-04-05
 category: 'Music'
 tags:
   [
-    'Indie-Musik',
+    'Independent Music',
     'Golden Melody Awards',
-    'Taiwanischer Pop',
-    'Wanderer-Trilogie',
-    'Taiwanese Kultur',
+    'Taiwanesische Popmusik',
+    'Trilogie der Lebenskünstler',
+    'Taiwanische Kultur',
     'Rockmusik',
   ]
 subcategory: '流行音樂'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-05T05:06:37.724758+00:00'
+translatedAt: '2026-12-16T16:14:38.663944+00:00'
 ---
 
 # EggPlantEgg
