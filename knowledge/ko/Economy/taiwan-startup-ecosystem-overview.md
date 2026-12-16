@@ -1,9 +1,9 @@
 ---
-title: '신생 창업 생태계'
-description: '타이완 신생 창업 생태계의 발전 과정: 초기 도전부터 현재의 액셀러레이터, 벤처 투자 환경 및 유니콘 기업 추구까지'
+title: '스타트업 생태계'
+description: '대만의 스타트업 생태계는 닷컴 버블 이후의 자금난에서 시작해, AppWorks가 2010년부터 600개 이상의 스타트업을 육성하고 3억 8,600만 달러의 자금을 운용하는 성숙한 체계로 발전했습니다. Gogoro가 2022년 나스닥에 우회 상장하고, Appier가 2021년 도쿄 증시에 상장했으며, 91APP는 대만 최초의 순수 SaaS 상장 스타트업이 되었습니다. 하지만 2,300만 명의 내수만으로는 규모화를 감당할 수 없고, C 라운드 이후의 자금 공백이 유망 기업들을 해외로 재편하게 만들고 있습니다. 반도체와 동남아 가교 역할을 축으로 세계적 기업을 키워낼 수 있을지가 향후 10년의 과제입니다.'
 date: 2026-03-18
 category: 'Economy'
-tags: ['신생창업', '창업', '벤처투자', '액셀러레이터', 'AppWorks', '유니콘']
+tags: ['스타트업', '창업', '벤처캐피탈', '액셀러레이터', 'AppWorks', '유니콘']
 subcategory: '新創經濟'
 author: 'Taiwan.md'
 featured: true
@@ -12,10 +12,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T22:11:48+08:00'
+translatedAt: '2026-12-16T17:38:15.220905+00:00'
 ---
 
 # 신생 창업 생태계

@@ -1,9 +1,9 @@
 ---
-title: '카포: 고양이 같지 않은 고양이가 어떻게 대만인의 채팅 언어가 되었는가'
-description: '2014년 오리지널 스티커부터 만화, 게임, 전시회 및 카포 하우스까지, 야라가 고양이와 벌레를 오가는 이 캐릭터가 대만인의 일상 대화에 어떻게 자리 잡게 했는지.'
+title: '카포: 고양이 같지 않은 고양이, 어떻게 대만인의 채팅 언어가 되었나'
+description: '아라가 창작한 고양이벌레는 2014년 첫 만화가 바하무트에서 발표되었고, 같은 해 첫 LINE 오리지널 스티커가 출시되었습니다. 고양이 같기도 하고 벌레 같기도 한 이 파란색 캐릭터는 다리가 6개이며, 탐욕스럽고 장난기가 많아 친구까지 삼켜 버립니다. 2015년 LINE 웹툰 만화 대회 단편 창작 부문 우승을 차지했으며, 2015년부터 2020년까지 총 524화가 연재되었습니다. 게임, 서적, 전시, 콜라보 상품, 카포 하우스 등으로 영역을 넓혔습니다. 그는 채팅 시 감정 표현으로 먼저 자리 잡았고, 이후 실물 브랜드로 성장했습니다. 귀여움이 공격성을 무디게 할 필요가 없음을 증명했으며, 말로 표현하기 힘든 일상 감정을 대신 전해 줍니다.'
 date: 2026-08-15
 category: 'Culture'
-tags: ['카포', '고양이벌레', 'LINE 스티커', '대만 오리지널 캐릭터', '야라']
+tags: ['카포', '고양이벌레', 'LINE 스티커', '대만 오리지널 캐릭터', '아라']
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-13T03:42:01+08:00'
+translatedAt: '2026-12-16T17:26:47.966749+00:00'
 ---
 
 # 카포: 고양이 같지 않은 고양이가 어떻게 대만인의 채팅 언어가 되었는가
