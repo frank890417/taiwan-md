@@ -2385,6 +2385,10 @@ def worker_loop(worker: Worker, workers: list, queue: TaskQueue, state: RunState
             log(f"▶️  worker={worker.label} 回場（停了 {int((time.monotonic() - parked_since) // 60)} 分鐘）")
             parked_since = None
         lang, group_path, zh_path = task
+        # 輪初排佇列時問過 guard，但排進去之後才開的投稿 PR 那一次看不到（#2466）。
+        g = getattr(state, "guard", None)
+        if g is not None and g.open_pr_block(lang, zh_path, slug=(getattr(state, "slug_map", None) or {}).get(zh_path)):
+            continue
         with state.lock:
             state.in_flight.add(f"{lang}:{zh_path}")
         try:
@@ -2619,6 +2623,7 @@ def main() -> None:
     # OBSERVER-QUEUE #67（2026-10-10 哲宇拍板 B）：整個 run 一個 guard——open-PR 清單
     # 打一次 gh 快取（長 run 過 BABEL_OPEN_PR_REFRESH_MIN 分鐘再打）、作者查詢一檔一次。
     guard = ContributorGuard(log=log)
+    state.guard = guard          # worker_loop 派工前再問一次 open-PR（見 open_pr_block）
     if not guard.enabled:
         log("  ⚠️ BABEL_CONTRIBUTOR_GUARD=0：open-PR 過濾與人翻譯文保護都關閉（#67）")
 
@@ -2652,6 +2657,7 @@ def main() -> None:
             slug_map = json.loads(slug_map_path.read_text(encoding="utf-8"))
         except Exception:  # noqa: BLE001 — 讀不到只影響缺頁的 open-PR 比對，不擋輪次
             slug_map = {}
+        state.slug_map = slug_map
 
         remaining_budget = None
         if args.max_articles is not None:

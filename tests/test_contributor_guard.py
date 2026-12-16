@@ -226,3 +226,25 @@ def test_unresolvable_source_falls_back_to_path_matching_only(repo):
     idx = cg.OpenPRIndex(log=msgs.append, runner=lambda: _json.dumps(prs), source_resolver=lambda pr, p: None)
     idx.load()
     assert idx.sources == {} and any("反推不到母稿" in m for m in msgs)
+
+
+def test_open_pr_block_sees_pr_opened_after_queue_built():
+    """#2466：輪初排佇列時 PR 還沒開，派工前的第二次問要看得到。"""
+    import json as _json
+    import contributor_guard as cg
+    state = {"prs": []}
+    idx = cg.OpenPRIndex(runner=lambda: _json.dumps(state["prs"]),
+                         source_resolver=lambda pr, path: "Culture/臺灣認同.md")
+    g = cg.ContributorGuard(open_prs=idx, enabled=True)
+    assert g.check("en", "Culture/臺灣認同.md", "missing", None, slug="taiwanese-identity").ok
+    state["prs"] = [{"number": 2466, "files": [{"path": "knowledge/en/Culture/taiwanese-identity.md"}]}]
+    idx.loaded_at = 0  # 模擬過了 OPEN_PR_REFRESH_MIN
+    assert g.open_pr_block("en", "Culture/臺灣認同.md", slug="taiwanese-identity") == [2466]
+    assert g.open_pr_block("en", "Culture/臺灣認同.md", slug=None) == [2466]   # 靠 translatedFrom 對母稿
+    assert g.open_pr_block("ja", "Culture/臺灣認同.md", slug="taiwanese-identity") == []
+
+
+def test_open_pr_block_disabled_guard_never_blocks():
+    import contributor_guard as cg
+    g = cg.ContributorGuard(open_prs=cg.OpenPRIndex(runner=lambda: "[]"), enabled=False)
+    assert g.open_pr_block("en", "Culture/臺灣認同.md", slug="taiwanese-identity") == []

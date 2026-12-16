@@ -306,6 +306,24 @@ class ContributorGuard:
                 return d
         return Decision(True)
 
+    def open_pr_block(self, lang: str, zh_path: str, slug: Optional[str] = None) -> list[int]:
+        """派工前的第二次問（2026-12-16 maintainer）：佇列是在輪初排好的，一輪可以跑十幾個
+        小時，排進去之後才開的投稿 PR，輪初那一次 check() 看不到。這裡只看 open-PR
+        （人翻譯文保護不受時間影響，輪初判一次就夠），清單照 OPEN_PR_REFRESH_MIN 重抓。
+        實撞：12-15 08:54 開輪，10:22 linyawun 開 #2466（en〈臺灣認同〉），18:13 機器
+        照舊翻同一篇進 main，兩份譯文 add/add 衝突。"""
+        if not self.enabled:
+            return []
+        with self._lock:
+            self.open_prs.load()
+            nums = self.open_prs.prs_touching_slug(lang, slug) if slug else []
+            if not nums:
+                nums = self.open_prs.prs_touching_source(lang, zh_path)
+            nums = sorted(set(nums))
+            if nums:
+                self._log_skip(lang, zh_path, Decision(False, "open-pr", "PR #" + ", #".join(str(n) for n in nums)))
+            return nums
+
     def _log_skip(self, lang: str, zh_path: str, d: Decision) -> bool:
         key = (lang, zh_path, d.reason, d.detail)
         if key in self._logged:
