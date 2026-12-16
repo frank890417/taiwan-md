@@ -1,6 +1,6 @@
 ---
-title: '日治時期'
-description: '1895年から1945年までの日本統治下の台湾50年は、全面的な近代化建設と制度的管理をもたらすと同時に、同化政策を実施し、台湾社会の発展に深い影響を与えました。'
+title: '日本統治時代'
+description: '1895年から1945年までの50年間にわたる日本による台湾統治の歴史です。総督府は「六三法」や警察制度、保甲制度を通じて植民地支配を確立する一方で、縦貫鉄道の建設、嘉南大圳（灌漑施設）の整備、公学校教育の推進を行いました。1908年には鉄道が全線開通し、嘉南大圳は15万ヘクタールの農地に水を供給しました。学齢期児童の就学率は、初期の5%未満から1944年には約71%まで上昇しました。抵抗運動としては、議会への請願や文化啓蒙活動、霧社事件における武力抗日などがありました。1937年以降は皇民化運動が深化し、言語、姓名、信仰にまで及びました。近代化の遺産と植民地的な搾取は常に表裏一体であり、日本語世代の存在や戦後の民族アイデンティティにおける複雑な緊張感をもたらしました。'
 date: 2026-03-17
 category: 'History'
 tags: ['歴史', '日本統治', '近代化', '皇民化運動']
@@ -9,17 +9,17 @@ author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-18T16:07:03.663312+00:00'
+translatedAt: '2026-12-16T03:50:01.451227+00:00'
 ---
 
 # 日治時期

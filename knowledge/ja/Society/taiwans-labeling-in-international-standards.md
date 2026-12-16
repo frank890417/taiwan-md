@@ -1,10 +1,17 @@
 ---
 title: '国際標準における台湾の表記問題'
-description: 'ISO コード からオープンソース・ソフトウェアまで——台湾の名前が世界的なデジタル基盤インフラにおいてどのように記され、論争を経て修正されるのか'
+description: '1971年の国連決議第2758号から世界のデジタル・インフラへと続く、名称をめぐる攻防。1974年に発行されたISO 3166初版では、台湾は「Taiwan, Province of China」と表記され、コード「TW」は現在も使用されています。2013年にはUbuntuミラーサイトのインターフェースに関する報告により、オープンソース・コミュニティがバグ報告やプルリクエストを通じて中立的な表記を求め続ける動きが見られました。台湾は2009年から2016年にかけて、「チャイニーズ・タイペイ」の名義でオブザーバーとして世界保健総会に8回出席しましたが、2017年以降は招待されていません。また、2021年1月に発行された新版パスポートでは「TAIWAN」の文字が大きく表示されています。技術標準が政治的状況を反映するなか、ドロップダウンメニューの一つひとつが、主権がいかに認識されるかを示す現場となっています。'
 date: 2026-03-18
 category: 'Society'
 tags:
-  ['ISO 3166', '国際標準', 'オープンソース', 'g0v', 'デジタル主権', '台湾表記']
+  [
+    'ISO 3166',
+    '国際標準',
+    'オープンソースソフトウェア',
+    'g0v',
+    'デジタル主権',
+    '台湾の表記',
+  ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-26T11:10:11+08:00'
+translatedAt: '2026-12-16T03:31:44.276683+00:00'
 ---
 
 # 国際標準における台湾の表記問題
