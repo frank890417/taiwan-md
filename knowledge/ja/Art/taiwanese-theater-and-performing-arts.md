@@ -1,21 +1,21 @@
 ---
 title: '台湾の劇場と舞台芸術'
-description: '26歳の文学青年が華語世界初の現代ダンスカンパニーを生み出し、京劇俳優たちがシェイクスピアに中国語で語らせた物語'
+description: '雲門舞集から衛武営まで、台湾の劇場は小さな島国でも世界レベルの芸術を創造できることを証明してきました。1973年、当時26歳の文学青年であった林懐民が創設した雲門舞集は、華語圏初のコンテンポラリーダンス団結となり、50年間で世界200以上の舞台で1,700回を超える公演を行ってきました。1986年には呉興国が京劇『欲望城国』を通じてシェイクスピアに中国語を喋らせ、当代傳奇劇場は台湾で唯一、世界三大芸術祭に進出した団体となりました。また、蘭陵劇坊は解厳前の小劇場文化の火を灯し、国立台湾芸術劇場（両廳院）と衛武営が南北の会場マップを完成させました。彼らの成功は模倣ではなく、融合なのです。'
 date: 2026-03-22
-category: Art
+category: 'Art'
+tags: ['劇場', '舞台芸術', 'ダンス', '雲門舞集', '当代傳奇劇場']
 subcategory: '文學'
-tags: ['劇場', '舞台芸術', 'ダンス', '雲門舞集', '當代傳奇劇場']
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Art/台灣劇場與表演藝術.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Art/台灣劇場與表演藝術.md'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-06-16T17:10:30Z'
-author: 'Taiwan.md'
-featured: false
+translatedAt: '2026-12-16T08:00:25.790317+00:00'
 ---
 
 # 台湾の劇場と舞台芸術：小さな島が世界を揺るがすまで

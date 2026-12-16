@@ -1,14 +1,14 @@
 ---
-title: '台湾企業：巨大機械（ジャイアント・マニュファクチャリング）'
-description: '米国の大手メーカーに捨てられた受託製造の「奴隷」から、世界の自転車技術標準を策定する「隠れた帝国」へ'
+title: '台湾企業：GIANT（ジャイアント）'
+description: '台湾の自転車業界を牽引する二大巨頭の一社、GIANTは1972年に劉金標氏によって台中大甲で創業されました。1981年にはクライアントであったSchwinnに内密に自社ブランド「Giant」を立ち上げました。1987年にSchwinnが契約を打ち切り中国メーカーとの提携に切り替えた際、同年、Giantの売上は初めて受託製造を上回りました。その時の決別が、受託製造の立場から業界標準の策定者へと変貌を遂げる起点となりました。2003年にはライバルであるMERIDA（メリットダ）と協力して「A-Team」を結成し、台湾製自転車の輸出平均単価を200ドルから400ドルへと押し上げました。2024年現在、Giantの年間生産台数は600万台に達し、自社ブランドの売上比率は80%を超えています。今や世界中がGiantに乗っており、その走行体験は台湾が定めた基準に基づいています。'
 date: 2026-03-22
 category: 'Economy'
 tags:
   [
     '経済',
     '企業',
-    '巨大機械',
     'GIANT',
+    'ジャイアント',
     '製造業',
     'ブランド転換',
     'A-Team',
@@ -23,10 +23,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：巨大機械.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:0512df5888e9b564'
 sourceBodyHash: 'sha256:354f2116c1f482fb'
-translatedAt: '2026-11-24T11:37:37+08:00'
+translatedAt: '2026-12-16T07:29:41.830941+00:00'
 ---
 
 # 台湾企業：巨大機械（ジャイアント・マニュファクチャリング）

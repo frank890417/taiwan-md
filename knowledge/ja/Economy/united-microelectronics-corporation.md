@@ -1,9 +1,9 @@
 ---
-title: '聯華電子（UMC）- 台湾ウェハーファウンドリの開拓者'
-description: '台湾初のウェハーファウンドリとして、半世紀にわたり台湾半導体産業がゼロから築かれた奇跡の歩みを見届け、推進してきました'
+title: '力積電 (UMC) - 台湾ファウンドリの先駆者'
+description: '台湾初の半導体企業であり、1980年に工業技術研究院（ITRI）電子研究所から派生して設立されました。TSMCよりも7年早く種をまき、1985年には中華圏で初めて上場した半導体企業となりました。現在、世界シェア約7.4%で世界のファウンドリ市場第3位、28nm以上の成熟プロセスでは世界第2位のシェアを誇り、2025年の売上高はNT$2,376億に達します。TSMCの先端プロセスという光の中で、UMCは成熟プロセスを深掘りし、ロングテール市場に注力する道を選びました。この一見保守的な戦略こそが、台湾企業がグローバルな競争の中で自らの立ち位置を見つけ、極致を追求する姿の縮図といえます。'
 date: 2026-03-20
 category: 'Economy'
-tags: ['経済', '企業', '半導体', 'ウェハーファウンドリ', 'テクノロジー']
+tags: ['経済', '企業', '半導体', 'ファウンドリ', 'テクノロジー']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：聯華電子.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:14c78e1ccf0bf096'
 sourceBodyHash: 'sha256:f3ad39fefc5166a6'
-translatedAt: '2026-11-18T19:49:01.623581+00:00'
+translatedAt: '2026-12-16T07:05:18.868615+00:00'
 ---
 
 > **30秒概要**
