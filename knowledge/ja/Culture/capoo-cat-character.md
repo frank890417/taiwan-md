@@ -1,6 +1,6 @@
 ---
-title: 'カポ：猫らしくない猫が、いかに台湾人のチャット言語になったか'
-description: '2014年のオリジナルスタンプから漫画、ゲーム、展示会、カポハウスまで、アラが猫にも虫にも見えるキャラクターを台湾人の日常会話に住まわせた経緯。'
+title: 'カポ：猫らしくない猫が、台湾人のチャット言語になるまで'
+description: 'アラが創作した「猫猫虫」は、2014年に最初の漫画がBahamutで発表され、同年に初のLINEオリジナルスタンプがリリースされました。この猫のようで虫のような青いキャラクターは6本足を持ち、食いしん坊でいたずら好き、友達さえ飲み込んでしまう存在です。2015年にはLINE Webtoon漫画コンテスト短編部門で優勝し、2015年から2020年まで全524話が連載され、ゲーム、書籍、展覧会、コラボグッズ、「カポハウス（咖波屋）」へと展開しました。まずチャットでの感情反応として定着し、その後実体のあるブランドへと成長し、可愛さが攻撃性を磨き減らす必要はなく、言葉にしにくい日常の感情を代弁できることを証明しました。'
 date: 2026-08-15
 category: 'Culture'
 tags: ['カポ', '猫猫虫', 'LINEスタンプ', '台湾オリジナルキャラクター', 'アラ']
@@ -17,10 +17,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-15T19:45:22+08:00'
+translatedAt: '2026-12-16T18:27:24.310256+00:00'
 ---
 
 # カポ：猫らしくない猫が、いかに台湾人のチャット言語になったか
