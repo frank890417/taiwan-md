@@ -1,9 +1,16 @@
 ---
-title: 'Chu Ko-liang'
-description: "Chu Ko-liang (1946–2017, né Hsieh Hsin-ta), né à Zuoying, Kaohsiung, a quitté la maison à 14 ans pour rejoindre la New Drama Troupe, est monté sur scène comme animateur au Blue Sapphire Grand Cabaret à 31 ans, et est devenu célèbre dans tout Taïwan dans les années 1980 grâce aux cassettes vidéo du « Chu Ko-liang Cabaret Show ». En 1993, il a fui ses dettes de jeu et s'est éclipsé pendant dix ans ; en 2009, il a fait son retour avec la réplique « partir étudier à l'étranger », a remporté l'année suivante le Golden Bell Award du meilleur animateur d'émission de variétés, et a sorti un film pour le Nouvel An lunaire chaque année durant ses dernières années."
+title: 'Chu Ke-liang'
+description: 'An entertainer and variety show host of Taiwanese origin. He left Zuoying, Kaohsiung at the age of 14 to join a theater troupe and made his debut at age 31 as a substitute host at the Sapphire Grand Ballroom. Alongside Chang Fei and Xing Feng, he was known as the "Southern Chu, Northern Chang, and Central Xing Feng." In the 1980s, he became famous across Taiwan with his "Chu Ke-liang Show" videocassettes. After disappearing for ten years due to gambling debts in 1993, he made a comeback in 2009 with the phrase "going abroad for further studies." The following year, he won the Golden Bell Award for Best Variety Show Host for "Chu''s Company." In his later years, his Lunar New Year films consistently surpassed NT$100 million at the box office. From the era of videocassettes and the Golden Bell Awards to modern Lunar New Year movies, he has remained a beloved figure across three generations.'
 date: 2026-03-19
 category: 'People'
-tags: ['Chu Ko-liang', 'cabaret', 'comédie', 'variétés', 'taïwanais']
+tags:
+  [
+    'Chu Ke-liang',
+    'spectacle de scène',
+    'comédie',
+    'divertissement',
+    'taïwanais',
+  ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/豬哥亮.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:207c26e5b764aafa'
 sourceBodyHash: 'sha256:e8b115a1f996f620'
-translatedAt: '2026-10-23T02:24:45+08:00'
+translatedAt: '2026-12-16T11:53:06.895735+00:00'
 ---
 
 # Chu Ko-liang : de la scène de cabaret aux films du Nouvel An, le roi du taïwanais

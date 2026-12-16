@@ -1,6 +1,6 @@
 ---
-title: 'Park Seong-eun (朴星垠)'
-description: "De l'invitée d'échange à l'intégration officielle chez Fubon, elle s'impose comme une nouvelle figure emblématique des cinq piliers coréens des Fubon Angels grâce à sa grande capacité d'adaptation et sa stabilité scénique."
+title: 'Park Seong-eun'
+description: "Pom-pom girl d'origine coréenne, elle a officiellement rejoint les Fubon Angels en 2026, faisant partie des cinq joueuses coréennes au début de la saison aux côtés de Lee Ah-young, Lee Ju-geun, Nam Min-jeong et Lee Ho-jung. Avant son arrivée officielle, elle avait déjà acquis une certaine notoriété grâce à des activités d'échange, ce qui a permis de réduire le sentiment d'inconnu lors de ses débuts. Lors de la conférence de presse de début de saison, elle était présente avec un cache sur l'œil droit en raison d'un chalazion ; pour son premier match lors de l'ouverture du stade de Xinzhuang en avril, elle a avoué avant la performance que « chaque étape la faisait trembler ». Sa présence ne signifie pas une explosion soudaine de popularité, mais plutôt le fait d'avoir été d'abord remarquée, puis institutionnalisée — un signal que l'écosystème des joueurs coréens dans le baseball professionnel taïwanais passe d'une phase expérimentale à une phase de normalisation."
 date: 2026-05-13
 category: 'People'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Personnalités populaires',
     'Park Seong-eun',
     'Corée du Sud',
-    'Cheerleaders',
+    'Pom-pom girls',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴星垠.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:887b51489bb209f2'
 sourceBodyHash: 'sha256:f656fc0bb3872e67'
-translatedAt: '2026-08-04T14:00:17+08:00'
+translatedAt: '2026-12-16T11:29:54.946495+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Park Seong-eun a officiellement rejoint les Fubon Angels en 2026, devenant l'un des cinq piliers coréens de l'équipe Fubon. Son parcours suit une trajectoire limpide : d'abord remarquée par les supporters taïwanais lors d'événements ponctuels, elle a ensuite été intégrée officiellement à l'effectif principal de la saison par le club. Un résumé de sa biographie est également disponible sur la page Wikipédia de « Park Seong-eun ».[^4]

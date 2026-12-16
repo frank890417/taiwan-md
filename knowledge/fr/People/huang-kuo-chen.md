@@ -1,16 +1,16 @@
 ---
 title: 'Huang Kuo-chen'
-description: "Fondateur de Pin Xue Tang, promoteur de l'éducation à la compétence de lecture à Taïwan, engagé pour remédier au dilemme éducatif du « savoir réussir les examens sans savoir réfléchir »"
+description: "Fondateur de Pin Xue Tang et fils de l'écrivain Huang Chun-ming. En 2013, il a élaboré la revue pédagogique « Compréhension de lecture », soulignant que si les étudiants taïwanais parviennent à « lire » un texte, ils ne parviennent pas à le « comprendre », car le système d'examen privilégie la recherche de réponses plutôt que l'apprentissage de la compréhension. Cette revue a été adoptée par des centaines d'écoles primaires, collèges et lycées à travers Taïwan, devenant l'un des supports pédagogiques les plus largement utilisés pour l'éducation à la littératie. Il propose également des formations pour les enseignants afin de les aider à passer de « l'enseignement du contenu » à « l'enseignement de la réflexion », s'alignant ainsi sur l'approche axée sur les compétences du nouveau programme scolaire mis en place en 2019. Deux générations : l'une utilise la littérature pour écrire sur la vitalité rurale, l'autre utilise l'éducation pour cultiver la capacité de comprendre le monde."
 date: 2026-03-20
 category: 'People'
 tags:
   [
     'Éducation',
-    'Compétence de lecture',
+    'Littératie',
     'Pin Xue Tang',
-    'Compréhension de texte',
-    'Innovation éducative',
-    'Éducation par les compétences',
+    'Compréhension de lecture',
+    'Innovation pédagogique',
+    'Éducation par compétences',
   ]
 subcategory: '教育與社會'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 5
 curation: 'incubating'
 translatedFrom: 'People/黃國珍.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:4ca80675bb1a1122'
 sourceBodyHash: 'sha256:2b34fd0038a36214'
-translatedAt: '2026-08-04T14:32:57+08:00'
+translatedAt: '2026-12-16T11:46:19.739383+00:00'
 ---
 
 # Huang Kuo-chen : apprendre aux enfants de Taïwan à « comprendre » plutôt qu'à simplement « lire »

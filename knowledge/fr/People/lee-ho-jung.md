@@ -1,29 +1,30 @@
 ---
 title: 'Lee Ho-jung'
-description: "Son retour chez les Fubon en 2026, marqué par une forte présence et une grande reconnaissance, illustre l'évolution des pom-pom girls coréennes à Taïwan, passées du statut d'invitées à celui de membres permanents."
+description: "Membre coréenne de cheerleading, elle est revenue au sein des Fubon Guardians en 2026 sous les couleurs des Fubon Angels. Forte d'une longue expérience dans le milieu du cheering en Corée, elle a rapidement été positionnée dans un rôle « hautement disponible et stable » après son arrivée à Taïwan. Au début de l'année 2026, sa fréquence de présence était particulièrement élevée, faisant d'elle l'une des membres coréennes les plus actives ; lors de la conférence de presse de début de saison, elle a décrit son retour au stade de Xinzhuang comme un « retour à la maison ». Ses points forts sont le contrôle du rythme et la réactivité face à la caméra. Sa particularité réside dans le fait que son « retour est toujours efficace » : elle ne mise pas uniquement sur la nouveauté, mais sur une régularité professionnelle qui permet aux talents coréens de passer d'une simple promotion à court terme à un contenu structuré sur toute la saison."
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
+    'Personnalités populaires',
     'Lee Ho-jung',
     'Corée',
-    'Pom-pom girls',
+    'Cheerleading',
     'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
-readingTime: 8
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 8
+curation: 'incubating'
 translatedFrom: 'People/李晧禎.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:fe236b66343104a0'
 sourceBodyHash: 'sha256:fa5aded8dae3b311'
-translatedAt: '2026-05-17T06:15:00Z'
-featured: false
+translatedAt: '2026-12-16T11:32:23.449337+00:00'
 ---
 
 > **En 30 secondes :** Le retour de Lee Ho-jung chez les Fubon en 2026 ne se résume pas à un renforcement d'effectif : c'est le retour d'un rythme familier. Sa valeur réside dans sa présence régulière et sa constance, illustrant comment les pom-pom girls coréennes à Taïwan sont passées de prestations ponctuelles à une intégration plurisaisonnière.

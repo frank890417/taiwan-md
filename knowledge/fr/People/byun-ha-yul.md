@@ -1,20 +1,30 @@
 ---
-title: 'Byun Ha-yul'
-description: "De la représentante des cheerleaders sud-coréennes des CTBC Brothers à son maintien d'une saison sur l'autre : au-delà de sa forte popularité, elle a aussi reconnu en entretien public que la santé de ses proches pesait sur son moral, révélant la pression réelle qui s'exerce sur les cheerleaders professionnelles."
+title: 'Byun Ha-ryul'
+description: "L'une des joueuses clés sud-coréennes des Passion Sisters de l'équipe CTBC Brothers. Elle faisait toujours partie de l'effectif principal lors de l'annonce de la nouvelle composition avant la saison 2026, constituant un pilier stable de l'équipe intersaison. Lors d'une conférence de presse avant la saison, elle a évoqué le World Baseball Classic et a confié avoir développé un attachement profond pour cette terre après avoir vécu à Taïwan pendant un certain temps. Elle a également admis être moralement affectée par la santé fragile de son grand-père qui inquiète sa mère. Alors que l'on attend souvent des pom-pom girls qu'elles soient toujours positives, elle a exprimé clairement ses moments de vulnérabilité, permettant aux fans de comprendre le coût émotionnel du travail d'animation sous un regard constant."
 date: 2026-05-13
-tags: [流行人物, 邊荷律, 韓國, 啦啦隊, 中信兄弟, Passion Sisters, 中華職棒]
+category: 'People'
+tags:
+  [
+    'Personnalité populaire',
+    'Byun Ha-ryul',
+    'Corée du Sud',
+    'Cheerleaders',
+    'CTBC Brothers',
+    'Passion Sisters',
+    'CPBL',
+  ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 9
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: People
-translatedFrom: People/邊荷律.md
-sourceCommitSha: '69b3afd91'
+readingTime: 9
+curation: 'incubating'
+translatedFrom: 'People/邊荷律.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: 2026-05-17T05:33:00Z
-featured: false
+translatedAt: '2026-12-16T11:35:50.316897+00:00'
 ---
 
 > **En 30 secondes :** Byun Ha-yul est l'une des cheerleaders coréennes piliers des Passion Sisters des CTBC Brothers. Autour de la saison 2026, elle a, en entretien public, évoqué non seulement la Classique mondiale de baseball et son ressenti à Taïwan, mais aussi la manière dont l'état de santé de membres de sa famille affectait son humeur — déplaçant le débat du « charme scénique » vers les « tensions entre travail et famille ».

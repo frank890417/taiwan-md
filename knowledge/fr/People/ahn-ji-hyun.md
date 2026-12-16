@@ -1,29 +1,30 @@
 ---
-title: 'Ahn Ji-hyun'
-description: "De cheerleader professionnelle sud-coréenne à pilier des renforts étrangers des Wing Stars de TSG Hawks, elle a apporté son expérience scénique transnationale au stade de Kaohsiung ; sa série au Taipei Dome de 2026 est aussi devenue un point public d'observation de son ajustement face à une blessure et de son rôle en marge du terrain."
+title: 'An Ji-yeong'
+description: "Pom-pom girl d'origine coréenne, elle a rejoint les Wing Stars lors de l'entrée des TSG Hawks dans la CPBL en 2023. Présente sur le devant de la scène pour soutenir l'équipe, elle a évolué parallèlement aux activités de pré-saison, à la saison régulière et au développement du club. Lors de la conférence de presse de création de l'équipe, son rôle de leader a été décrit par des titres tels que « directrice du soutien ». En mai 2026, lors des matchs au Taipei Dome, en raison d'une luxation de l'épaule droite l'empêchant de soutenir l'équipe selon le format habituel, elle a adapté ses performances en se tenant sur le côté du terrain et en effectuant des concerts après les matchs. Elle illustre le modèle de long terme des supporters coréens à Taïwan : des stades fixes, des marques fixes et un rythme d'exposition fixe, tout en supportant un coût physique lorsque la densité des matchs augmente."
 date: 2026-05-13
+category: 'People'
 tags:
   [
-    personnalités-populaires,
-    Ahn Ji-hyun,
-    Corée-du-Sud,
-    cheerleading,
-    TSG Hawks,
-    Wing Stars,
-    Kaohsiung,
+    'personnalités populaires',
+    'An Ji-yeong',
+    'Corée du Sud',
+    'pom-pom girls',
+    'TSG Hawks',
+    'Wing Stars',
+    'Kaohsiung',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
-readingTime: 9
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-category: People
-translatedFrom: People/安芝儇.md
-sourceCommitSha: '69b3afd91'
+readingTime: 9
+curation: 'incubating'
+translatedFrom: 'People/安芝儇.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: 2026-05-17T05:33:00Z
-featured: false
+translatedAt: '2026-12-16T11:38:55.348585+00:00'
 ---
 
 > **En 30 secondes :** En 2023, lorsque les TSG Hawks ont intégré la CPBL, Ahn Ji-hyun est entrée dans l'écosystème des Wing Stars et s'est durablement placée au premier rang. En mai 2026, pendant que TSG transférait sa série au Taipei Dome, les médias ont rapporté, sous l'angle d'une « luxation de l'épaule droite », ses ajustements en marge du terrain et lors de prestations d'après-match, illustrant que même les renforts étrangers très populaires doivent composer avec les risques corporels et la pression du calendrier.

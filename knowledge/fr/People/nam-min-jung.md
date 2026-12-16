@@ -1,29 +1,30 @@
 ---
-title: 'Nam Min-jung'
-description: "Représentante sud-coréenne reconduite d'une saison à l'autre au sein du système Fubon, elle a transformé la « popularité éphémère » en un modèle professionnel de soutien en tribune à la présence prévisible."
+title: 'Nam Min-jeong'
+description: "Membre coréenne de cheerleading, elle forme avec Lee Ah-young et Lee Ju-eun le pilier des recrues coréennes des Fubon Angels. Son mot-clé n'est pas la célébrité soudaine, mais la pérennité : en 2026, lorsqu'elle fait toujours partie de l'effectif principal lors du renouvellement de la stratégie coréenne de Fubon, sa présence est devenue institutionnalisée plutôt qu'une simple expérimentation de marché à court terme. Lors de la conférence de presse de début de saison, plusieurs membres coréennes ont salué le public en chinois, et elle s'est présentée en taïwanais. Elle a permis aux « recrues coréennes » de perdre leur caractère temporaire pour acquérir une dimension de quotidien professionnel — si la première vague de recrues coréennes était une nouveauté, sa vague à elle est devenue une norme, et c'est cette normalité qui constitue la véritable force capable de modifier les structures culturelles."
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
-    'Nam Min-jung',
+    'Personnalités populaires',
+    'Nam Min-jeong',
     'Corée du Sud',
-    'cheerleading',
-    'Fubon Braves',
+    'Cheerleading',
+    'Fubon Guardians',
     'Fubon Angels',
     'CPBL',
   ]
-readingTime: 8
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
+readingTime: 8
+curation: 'incubating'
 translatedFrom: 'People/南珉貞.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-05-17T06:15:00Z'
-featured: false
+translatedAt: '2026-12-16T11:34:08.967132+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le mot-clé associé à Nam Min-jung n'est pas « viralité », c'est « reconduction ». Elle occupe de manière continue des positions à forte visibilité chez Fubon, transformant la présence de cheerleaders sud-coréennes à Taïwan d'un phénomène ponctuel en une routine professionnelle prévisible.

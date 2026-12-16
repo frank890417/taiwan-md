@@ -1,18 +1,18 @@
 ---
 title: 'Park Min-seo'
-description: "Sous le nom de « Mingo », elle a rejoint les Wing Stars de l'équipe TSG Paramount, assumant les rôles de directrice artistique et de joueuse étrangère coréenne au sein du système des stades du sud, illustrant une autre voie vers la « professionnalisation des étrangères » dans les troupes de pom-pom girls de la CPBL."
+description: "Cheerleader coréenne ayant rejoint les Wing Stars des Taiwan Steel Hawks sous le nom de « Mingo » (les médias l'écrivent aussi « Park Min-seo »). Le club a annoncé son arrivée lors de la conférence de presse de lancement de l'équipe, les reportages évoquant la composition de l'effectif, le stage d'entraînement en Corée et autres mesures d'accompagnement, ce qui montre que les recrues étrangères ne se limitent pas à une exposition individuelle, mais s'inscrivent dans un véritable processus scénique et d'entraînement ; ses propos ont été rapportés comme une déclaration de débuts empreinte d'une grande assurance. Son apport consiste à intégrer une cheerleader coréenne dans le récit du stade local du sud de Taïwan — non pas en reproduisant le modèle de popularité du nord, mais en reconstruisant, dans un autre environnement de stade, la confiance du public et ses repères mémoriels à l'égard des recrues étrangères."
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'Personnalités populaires',
+    'Figures populaires',
     'Park Min-seo',
     'Mingo',
     'Corée du Sud',
     'Cheerleaders',
-    'TSG Paramount',
+    'Taiwan Steel Hawks',
     'Wing Stars',
-    'Chinese Professional Baseball League',
+    'CPBL',
   ]
 subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/朴旻曙.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:9b7fc7c2dcfd2ba4'
 sourceBodyHash: 'sha256:88c017dc32e26447'
-translatedAt: '2026-08-04T14:00:17+08:00'
+translatedAt: '2026-12-16T11:44:39.362123+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les médias et les données publiques du club présentent souvent ce membre coréen sous le nom de « Mingo / Park Min-seo ». Elle est apparue dans la stratégie de recrutement des joueuses étrangères après la formation des Wing Stars, l'équipe de cheerleaders de TSG Paramount, composant avec An Ji-hyeon et d'autres une formation de spectacle puissante pour l'image du club.

@@ -1,15 +1,15 @@
 ---
-title: 'JJ Lin : né à Singapour en 1981, le roi de la création musicale mandarine de « Jiangnan » à JJ20'
-description: "Né en 1981 à Singapour, il débute en 1999 via les classes de formation de Hype Records. Ses albums « Music Walker » (2003) et « Second Paradise » (2004) se sont vendus respectivement à plus de 1,2 million et 1,8 million d'exemplaires en Asie ; il a remporté le prix du meilleur nouvel artiste et deux fois celui du meilleur chanteur masculin de musique mandarine aux Golden Melody Awards. Sa tournée mondiale JJ20 a compté 77 concerts entre 2022 et 2024."
+title: 'JJ Lin : Né à Singapour en 1981, du succès de « Jiangnan » au statut de roi de la création Mandopop avec JJ20'
+description: "Chanteur-compositeur originaire de Singapour, il s'est fait remarquer en 1999 lors du programme « Hype Music Training Class » de Ocean Butterflies Music, avant de faire ses débuts officiels après son service militaire. Ses deux premiers albums, « Music Journey » et « Second Heaven », se sont vendus respectivement à plus de 1,2 million et 1,8 million d'exemplaires en Asie. Il a remporté les prix de Meilleur nouvel artiste et de Meilleur chanteur masculin de langue mandarine (deux fois) aux Golden Melody Awards, ainsi que le prix du Meilleur compositeur pour « Le Song for No One ». Sa tournée mondiale JJ20, de 2022 à 2024, a parcouru 40 villes avec 77 concerts, rassemblant 2,6 millions de spectateurs. En 2024, il a été diagnostiqué avec un problème cardiaque nécessitant un traitement médicamenteux quotidien."
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Musique',
-    'auteur-compositeur-interprète',
-    'pop mandarine',
+    'Chanteur-compositeur',
+    'Pop chinoise',
     'Singapour',
-    'musique pop',
+    'Musique pop',
     'Golden Melody Awards',
   ]
 subcategory: '音樂'
@@ -21,10 +21,10 @@ readingTime: 3
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林俊傑.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a01fa45bb35a9917'
 sourceBodyHash: 'sha256:405fd1941af460ea'
-translatedAt: '2026-10-24T08:46:17+08:00'
+translatedAt: '2026-12-16T11:41:28.957804+00:00'
 ---
 
 # JJ Lin : né à Singapour en 1981, le roi de la création musicale mandarine de « Jiangnan » à JJ20
