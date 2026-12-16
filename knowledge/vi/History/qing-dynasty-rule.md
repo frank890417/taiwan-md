@@ -1,9 +1,9 @@
 ---
 title: 'Thời kỳ Thanh trị'
-description: 'Giai đoạn 1683–1895 khi nhà Thanh cai trị Đài Loan khoảng 212 năm, từ chính sách tiêu cực sang xây dựng tích cực, đặt nền tảng cho hiện đại hành chính Đài Loan và xã hội người Hán'
+description: 'Lịch sử nhà Thanh trị lý Đài Loan, năm 1683 Thí Lang công chiếm Binh Hồ, Đài Loan được đưa vào lãnh thổ; sau đó 212 năm, từ chính sách Tam cấm, đường đỏ Thổ ngưu của sự quản lý tiêu cực, tiến về khai cảng thông thương và thiết tỉnh hiện đại hóa. Người di dân Hán trong quá trình khai hoang và các cuộc xung đột vũ trang giữa các nhóm hình thành trật tự xã hội, dân tộc Pingpu thì đối mặt với mất đất, văn hóa tan biến. Sự kiện Mộc Đan xã năm 1874 thúc đẩy Thâm Bảo Trinh đẩy mạnh khai sơn an dân, năm 1885 Lưu Minh Truyền nhậm chức tuần phủ đầu tiên, sửa đường sắt, treo điện báo, lập bưu chính. Năm 1895 Hòa ước Mã Quan nhường Đài Loan, Cộng hòa Dân chủ Đài Loan chưa đầy hai tháng đã tan rã, càng bộc lộ giới hạn của xã hội lúc bấy giờ thiếu khả năng động viên thống nhất.'
 date: 2026-03-17
 category: 'History'
-tags: ['History', 'Nhà Thanh', 'Mở cảng thương mại', 'Sự kiện Bồ Đàn Xã']
+tags: ['Lịch sử', 'Nhà Thanh', 'Khai cảng thông thương', 'Sự kiện Mộc Đan xã']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T07:39:04.904533+00:00'
+translatedAt: '2026-12-16T15:52:55.132413+00:00'
 ---
 
 # Thời kỳ Thanh trị
