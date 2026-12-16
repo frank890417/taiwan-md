@@ -1,9 +1,9 @@
 ---
-title: '청치시기'
-description: '1683-1895년 청나라가 대만을 약 212년간 통치하며, 소극적 통치에서 적극적 건설로 전환하여 현대 대만의 행정구역과 한인 사회의 기초를 마련한 시기'
+title: '청치 시기'
+description: '청나라의 대만 통치사로, 1683년 시랑(施琅)이 펑후 제도를 함락시키며 대만이 청나라 영토에 편입되었습니다. 이후 212년 동안 삼금 정책과 토우홍선(土牛紅線)을 통한 소극적 관리를 거쳐, 개항 통상과 성(省) 승격을 통한 현대화 단계로 나아갔습니다. 한인 이주민들은 개간과 분류계투(分類械鬥)를 통해 사회 질서를 형성한 반면, 평지 원주민들은 토지 상실과 문화 소멸의 위기에 직면했습니다. 1874년 모단사 사건은 심보정(沈葆楨)이 개산무번(開山撫番) 정책을 추진하는 계기가 되었으며, 1885년 유명전(劉銘傳)이 초대 순무로 부임하여 철도 건설, 전신 설치, 우편 제도 운영 등을 수행했습니다. 1895년 시모노세키 조약으로 대만이 할양되었고, 대만민주국은 두 달을 채 못 가 와해되며 당시 사회의 통합 동원 능력 부족이라는 한계를 드러냈습니다.'
 date: 2026-03-17
 category: 'History'
-tags: ['History', '청나라', '개항통상', '모란사사건']
+tags: ['역사', '청나라', '개항 통상', '모단사 사건']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwan_di_li_tu.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/清治時期.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:7954938b66cfe804'
 sourceBodyHash: 'sha256:77effd51e1ab1dde'
-translatedAt: '2026-12-15T19:21:18.426378+00:00'
+translatedAt: '2026-12-16T19:33:06.574783+00:00'
 ---
 
 # 청치 시기

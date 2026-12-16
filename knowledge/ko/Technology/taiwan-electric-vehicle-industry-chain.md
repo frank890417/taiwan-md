@@ -1,9 +1,9 @@
 ---
-title: '타이완 전기차 산업 생태계 발전상'
-description: '배터리 기술부터 충전 인프라까지, 타이완 전기차 산업의 완전한 생태계와 2030년 탄소중립 전환 전략 탐구'
+title: '대만 전기차 산업 체인 발전 현황'
+description: '넷제로 목표 달성의 핵심 고리로서, 대만의 전기차 산업 체인은 반도체부터 모터 제어에 이르기까지 독자적인 생태계를 구축하고 있습니다. 운송 부문은 온실가스 배출량의 14%를 차지합니다. 정부는 대중교통을 우선적으로 전환하며, 2030년까지 시내버스의 전기차 전환, 승용차 및 이륜차 판매 비중 각각 30%와 35% 달성, 2040년 완전 전기화를 목표로 설정했습니다. 혼하이(Foxconn)의 MIH 플랫폼은 2,000개 이상의 기업을 유치했으며, 고고로(Gogoro)의 배터리 교체 네트워크는 2,500개 이상의 거점을 확보했고, 전기 이륜차 급속 충전 규격은 IEC 국제 표준으로 채택되었습니다. 그러나 배터리 셀 분야는 중국, 일본, 한국과의 격차가 가장 뚜렷하며, 아시아 태평양 공급망의 허브로 자리 잡을 수 있을지는 전고체 배터리의 양산 여부와 차량용 반도체 및 충전 인프라 구축 속도에 달려 있습니다.'
 date: 2026-03-18
 category: 'Technology'
-tags: ['전기차', '배터리기술', '충전인프라', '탄소중립전환', '친환경운송']
+tags: ['전기차', '배터리 기술', '충전 인프라', '넷제로 전환', '친환경 운송']
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-10-03T03:14:53+08:00'
+translatedAt: '2026-12-16T18:08:34.141999+00:00'
 ---
 
 # 타이완 전기차 산업 생태계 발전상
