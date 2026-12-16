@@ -1,29 +1,29 @@
 ---
-title: '『人間』誌'
-description: '47号、4年間、写真と文字によって始動した静かな革命——台湾ルポルタージュ文学の起点'
+title: '人間雑誌'
+description: '陳映真が創刊した報道雑誌。1985年11月に台北で誕生し、写真と言葉で農民、労働者、先住民、都市の周縁に生きる人々を記録し、映像と言葉を対等な物語の言語とした。1987年第15号では顏文閂への独占インタビューで桃園空港事件のもう一つの側面を明らかにし、王信、関曉栄、阮義忠、蔡明徳らが報道写真の伝統を築いた。1989年9月、財政難により休刊、4年間でわずか47号の刊行にとどまったが、藍博洲ら一世代のクリエイターを育て、静かな記録の力が雑誌の寿命よりも長く続くことを証明した。'
 date: 2026-03-19
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '出版與媒體'
 tags:
   [
-    '『人間』誌',
+    '人間雑誌',
     '陳映真',
-    'ルポルタージュ文学',
-    'ドキュメンタリー写真',
+    '報道文学',
+    '報道写真',
     '社会運動',
     '1980年代',
-    '戒厳令解除',
+    '戒厳解除',
   ]
+subcategory: '出版與媒體'
+author: 'Taiwan.md Contributors'
 readingTime: 12
+featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:2ffcb35d7f3de902'
 sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-05-20T05:08:29+08:00'
+translatedAt: '2026-12-16T04:43:45.568799+00:00'
 ---
 
 # 『人間』誌

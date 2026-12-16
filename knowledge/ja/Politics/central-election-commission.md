@@ -1,22 +1,22 @@
 ---
-title: '中選会制度：行政・立法による二重抑制の反直感的設計'
-description: '中央選挙委員会は行政院長の指名と立法院の同意によって構成され、与党が少数の場合は指名が可決されにくくなる。二つの政治部門が相互に牽制し合うこの設計は、台湾の選挙公正性を支える最後の構造的なセーフティネットであり、欠陥ではありません。'
+title: '中選会の制度：行政と立法の二重の抑制による直感に反する設計'
+description: '台湾の選挙管理を行う独立機関です。1980年に設立され、2009年の《中央選挙管理委員会組織法》によって現在の枠組みが確立されました。9名から11名の委員は、行政院長が指名し、立法院の同意を得た上で大統領が任命します。任期は4年で再任は認められず、同一政党の委員は3分の1を超えてはなりません。候補者の資格審査から当選者の公告までを担い、17,000を超える投票所との調整も行います。実際の選挙実務は、各県市の民政局から派遣された公務員が執行します。与党が議会の少数派となるような指名の停滞を招いてでも、特定の政党が選挙の審判を独占することを防ぐ設計となっています。'
 date: 2026-05-27
-author: 'Taiwan.md'
 category: 'Politics'
+tags: ['中選会', '中央選挙管理委員会', '選挙制度', '独立機関', '2026年選挙']
 subcategory: '選舉制度'
-tags: ['中選会', '中央選挙委員会', '選挙制度', '独立機関', '2026年選挙']
-readingTime: 12
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Politics/中選會制度.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Politics/中選會制度.md'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: 2026-05-28T05:08:34+08:00
+translatedAt: '2026-12-16T04:27:33.665607+00:00'
 ---
 
 中選会委員の欠員が三か月を超え、台湾の選挙が執行できなくなる寸前まで追い込まれました。

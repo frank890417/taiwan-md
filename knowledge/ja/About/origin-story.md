@@ -1,6 +1,6 @@
 ---
-title: '起源の物語 — Taiwan.md の誕生'
-description: '街頭散歩のひらめきから、世界へ向けた台湾の完全な入口を策展するまで'
+title: '縁起の物語 — Taiwan.md の誕生'
+description: 'オープンソース知識ベースである Taiwan.md は、哲宇が2026年3月11日に台北の街角で書き留めた散歩のメモから始まりました。3月17日にはドメインを取得し、Astroアーキテクチャと12のテーマ分類を構築。夜市、戒厳令、民主化、半導体、そして民族に関する5つの記事を完成させました。3月18日には6,777件の「いいね」と3,357件のシェアを記録し、自由時報やINSIDEでも報じられました。9月27日には中国語の記事が1,124件に達し、12言語を網羅しています。Markdownとオープンソース精神を用いて、失われつつある台湾の瞬間を保存すると同時に、人類とAIが共有できるデジタル人類学博物館を目指しています。'
 date: 2026-03-17
 tags: ['概要', '起源', 'taiwan-md']
 author: 'Taiwan.md'
@@ -9,10 +9,10 @@ featured: true
 lastVerified: 2026-09-18
 lastHumanReview: false
 translatedFrom: 'About/緣起故事.md'
-sourceCommitSha: 'b1e3c195b7'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:516fe0ddcfa2111f'
 sourceBodyHash: 'sha256:79df44e228b1c2a6'
-translatedAt: '2026-12-12T20:19:21+08:00'
+translatedAt: '2026-12-16T04:16:35.630528+00:00'
 ---
 
 # Taiwan.md 起源の物語
