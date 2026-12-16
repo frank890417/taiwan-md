@@ -1,16 +1,16 @@
 ---
-title: 'Die Frühstücksgeschäftsfrau und das soziale Informationsnetzwerk'
-description: 'Ob wahr oder falsch: Die Vorstellung, dass die Besitzerin nur Komplimente macht, wie sie zum Informationszentrum der gesamten Nachbarschaft wird.'
+title: 'Frühstücksladen-Tanten und das Nachbarschafts-Informationsnetzwerk'
+description: 'Ein Knotenpunkt des lokalen Informationsnetzes: Die Tanten im Frühstücksladen nutzen tägliche dreiminütige, hochfrequente Kontakte, druckfreie Interaktionen und langfristiges Gedächtnis, um Vorlieben zu merken, aus Bestellungen und Mienen Lebensveränderungen abzulesen und dann Nachrichten über Baustellen, Prüfungen, Entlassungen und Ähnliches zu filtern und an diejenigen weiterzugeben, die sie brauchen. 1981 eröffnete mit Mei & Mei das erste westliche Frühstücksladen, und Frühstücken außer Haus wurde allmählich zur Gewohnheit; Stand Juli 2023 gab es in ganz Taiwan 18.919 registrierte Frühstücksläden, mehr als Convenience-Stores. Sie entsprechen der Theorie der „schwachen Bindungen“; wenn Lieferdienste und Kettenexpansion zunehmen, von den Tanten erkannt zu werden, ist genau jene menschliche Infrastruktur, die Algorithmen schwer ersetzen können, die aber allmählich verloren geht.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
-    'Frühstücksgeschäft',
+    'Frühstücksläden',
     'Gemeinschaftskultur',
     'menschliche Wärme',
-    'Convenience Store',
+    'Convenience-Stores',
     'Alltag',
-    'lokale Netzwerke',
+    'Gemeinschaftsnetzwerk',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/早餐店阿姨與社區情報網.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:832d6badc8369590'
 sourceBodyHash: 'sha256:1206ed6df571738a'
-translatedAt: '2026-10-02T00:52:49+08:00'
+translatedAt: '2026-12-16T19:41:33.694601+00:00'
 ---
 
 # Die Frühstücksgeschäftsfrau und das soziale Informationsnetzwerk

@@ -1,9 +1,10 @@
 ---
-title: 'Mythologie der indigenen Völker Taiwans: Von Flut zu Schöpfung in mündlichen Epen'
-description: 'Die Mythologien der indigenen Völker Taiwans sind nicht nur alte Geschichten, sondern lebendige Fossilien des kulturellen Gedächtnisses, die Weisheit und Lebensanschauungen beim Zusammenleben mit der Natur tragen.'
+title: 'Mythen der indigenen Völker Taiwans: Mündlich überlieferte Epen von der Sintflut bis zur Schöpfung'
+description: 'Mündlich überlieferte Epen der indigenen Völker Taiwans – von der Entstehung der Vorfahren aus dem Felsspalt der Atayal bis hin zur Heirat zwischen Geschwistern und der Geburt der Menschen aus weißem Stein nach der Sintflut im Malan-Stamm der Amis, sowie die Legenden des Riesenschlangens, der den Fluss aufstaut, und des Vogels Kaipisi, der das Feuer stiehlt und die Sonne beschießt. Diese Erzählungen verdeutlichen das Verständnis der verschiedenen ethnischen Gruppen von Schöpfung, Katastrophen und der natürlichen Ordnung. Die beschossene Sonne verwandelte sich in den Mond, was zur Lehre über die Aussaat von Hirse nach den Mondphasen und zu rituellen Praktiken führte, wodurch Mensch und Natur von einem Zustand des Konflikts zu einer Versöhnung fanden. Diese Geschichten werden seit Generationen mündlich überliefert, besitzen keine fixierte Fassung und entwickeln sich mit der Sprache und Lebensweise stetig weiter; sie sind ein lebendiges Kulturgut, das die Identität, die sozialen Normen und die Beziehung zwischen Mensch und Natur der jeweiligen Gruppen bewahrt.'
 date: 2026-04-17
 category: 'Culture'
-tags: ['IndigeneVölker', 'Mythologie', 'MündlicheLiteratur', 'TaiwanKultur']
+tags:
+  ['Indigene Völker', 'Mythologie', 'Mündliche Literatur', 'Taiwanische Kultur']
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/原住民神話.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3ad9f28eb81ce704'
 sourceBodyHash: 'sha256:93356a93ce6ebf61'
-translatedAt: '2026-11-05T11:28:05.084425+00:00'
+translatedAt: '2026-12-16T20:11:32.044579+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Diese Insel Taiwans ist nicht nur geografisch vielfältig, sondern auch ein Schatzkammer kultureller Mythologien. Von der Schöpfung durch Felsspaltung bei den Tayrona bis zu den Sonnenjagd-Erzählungen der Bunun und der Großen Flut und der Geschwisterheirat der Amis spiegeln diese mündlichen Epen nicht nur die Kosmologie der jeweiligen Stämme wider, sondern auch ihre tiefgreifende Interaktion und Anpassungsfähigkeit an die natürliche Umwelt. Diese Mythen sind ein unverzichtbarer Schlüssel zum Verständnis der Kultur der indigenen Völker Taiwans.

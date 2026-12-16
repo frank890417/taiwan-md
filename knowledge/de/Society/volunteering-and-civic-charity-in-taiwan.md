@@ -1,15 +1,15 @@
 ---
 title: 'Taiwans Freiwilligenkultur und zivilgesellschaftliches Engagement: die alltägliche Güte einer Insel'
-description: '30 Hausfrauen sparten täglich fünfzig Cent, 60 Jahre später wurde daraus ein Wohltätigkeitsimperium, das 128 Länder umfasst — Taiwans Freiwilligenkultur ist keine Parole, sondern in den Alltag eingeschriebene kollektive DNA'
+description: 'Taiwans zivile Infrastruktur begann 1966, als Meisterin Cheng Yen und 30 Hausfrauen täglich 50 NT-Cent sparten, um die Tzu-Chi-Stiftung zu gründen. Das 1999 erlassene Freiwilligengesetz verwandelte Begeisterung in ein System mit Ausbildung, Zertifizierung und Versicherungsschutz; 2023 waren landesweit über 1,1 Millionen Freiwillige registriert, die jährlich mehr als 120 Millionen Stunden leisteten. Von den Tzu-Chi-Recyclingstationen über die „Geschichten-Mütter“ bis hin zur Essenslieferung für Senioren reicht Güte tief in Schulen und Gemeinden hinein, doch Freiwillige über 45 Jahre machen bereits 70 Prozent aus – ob sich diese zivile Infrastruktur an die nächste Generation weitergeben lässt, bleibt eine ungelöste Frage für die Insel.'
 date: 2026-03-28
 category: 'Society'
 tags:
   [
     'Freiwilligendienst',
-    'Gemeinnützige Organisationen',
+    'gemeinnützige Organisationen',
     'Tzu Chi',
     'NPO',
-    'Gemeinschaftsaufbau',
+    'Community Building',
     'Geschichten-Mütter',
   ]
 subcategory: '社區與日常'
@@ -19,10 +19,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Society/台灣志工文化與公益參與.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:83e68a6262dbf058'
 sourceBodyHash: 'sha256:7149df720d9ca880'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-16T20:24:58.148337+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Taiwan verfügt über mehr als 1,1 Millionen registrierte Freiwillige, die jährlich über 120 Millionen Stunden unentgeltlicher Arbeit leisten. Vom buddhistischen Jing-Si-Abode in Hualien, wo 30 Hausfrauen täglich fünfzig Cent in Bambusröhren sparten, bis zu den fast 9.000 Umwelt-Recyclingstationen der Insel, den Geschichten-Müttern in den Schulen und den Essensliefer-Teams für Senioren in den Gemeinden — Freiwilligenarbeit ist in Taiwan keine „Tugend“, sondern „Infrastruktur“.
