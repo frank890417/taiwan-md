@@ -1,21 +1,29 @@
 ---
-title: "Les festivals de temple et les troupes de procession à Taïwan : un double mouvement de densité de foi et d'innovation locale"
-description: "Les 12 000 temples de Taïwan forment la plus haute densité de foi au monde. La procession de la Dajia Mazu s''étend sur neuf jours et huit nuits sur environ 340 km, tandis que l''itinéraire de Baishatun Mazu est décidé par le palanquin divin ; les Huit Généraux (八家將) furent réorganisés et perturbés par le mouvement de japonisation (皇民化運動) à la fin de l''ère coloniale japonaise (à partir de 1937), puis renaquirent après-guerre et se répandirent dans tout Taïwan ; le Prince Neza Électro (電音三太子) remodela l''image des divinités au début des années 2000 avec de la musique électronique moderne. La tension culturelle des troupes de procession : le système des Officiers Célestes (官將首) de Xinzhuang coexiste avec le système des Huit Généraux de Tainan ; les quatre grandes traditions folkloriques (procession de Dajia Mazu / procession de Baishatun Mazu / Festival du Roi-Bateau de Donggang / Feux d''artifice de Yanshui / Course aux offrandes de Toucheng / Festival des Morts de Keelung) possèdent chacune des caractéristiques locales ; la densité des festivals de temple n''est pas seulement un phénomène religieux, mais aussi la forme la plus concrète de l''identité locale taïwanaise."
+title: 'Festivals de temples et culture des troupes de performance à Taïwan : une dynamique entre densité religieuse et innovation locale'
+description: "Avec 12 000 temples, Taïwan présente la plus forte densité de croyances au monde. La procession de la déesse Mazu de Dajia dure neuf jours et huit nuits sur environ 340 km, tandis que l'itinéraire de Baishatun est décidé par le palanquin lui-même. Les troupes des Ba Jia Jiang ont été impactées par le mouvement de japonaisisation à la fin de l'occupation japonaise (à partir de 1937), avant de connaître une renaissance après-guerre se propageant dans toute l'île ; les Electro Three Princes ont remodelé l'image des divinités au début des années 2000 avec de la musique électronique moderne. La tension culturelle des troupes : le système de Guanzhangshou de Xinzhuang coexiste avec le système Ba Jia Jiang de Tainan, et les quatre grands folklores locaux (Mazu de Dajia/Baishatun, festival du bateau roi de Donggang, bombardement de sel de Yanshui, festival de Zhongyuan de Keelung) possèdent chacun leurs propres caractéristiques régionales. La densité des festivals de temples n'est pas seulement un phénomène religieux, mais la forme d'expression la plus concrète de l'identité locale taïwanaise."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Culture'
+tags:
+  [
+    'festivals de temples',
+    'troupes de performance (Zhentou)',
+    'croyances populaires',
+    'Electro Three Princes',
+    'Ba Jia Jiang',
+    'procession de Mazu',
+  ]
 subcategory: '宗教與民俗'
-tags: ['廟會', '陣頭', '民間信仰', '電音三太子', '八家將', '媽祖遶境']
-readingTime: 8
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
-featured: false
-translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dd389bc47ee02430'
-sourceBodyHash: 'sha256:57fa9edbc965f758'
-translatedAt: '2026-05-20T05:08:34+08:00'
 difficulty: 'beginner'
+readingTime: 8
+translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
+sourceCommitSha: 'b0ffce623a'
+sourceContentHash: 'sha256:155b2d674d4a0701'
+sourceBodyHash: 'sha256:29fe81ed8c4b7009'
+translatedAt: '2026-12-16T06:52:44.078554+00:00'
 ---
 
 # Les festivals de temple et les troupes de procession à Taïwan
@@ -56,28 +64,28 @@ Les costumes mêlent tradition et modernité : la silhouette de base conserve l'
 
 Le Prince Neza Électro est devenu une carte de visite culturelle internationale de Taïwan. On le retrouve dans les festivals culturels taïwanais du monde entier, et les touristes étrangers apprécient particulièrement cette performance mêlant tradition et modernité, y voyant l''incarnation de l''esprit d''innovation de la culture taïwanaise.
 
-## Les processions de Mazu : la mémoire collective de l''île
+## La procession de Mazu : la mémoire collective de l'île
 
-La procession de Dajia Mazu est la plus grande activité religieuse de Taïwan, inscrite par l''UNESCO au patrimoine culturel immatériel mondial. En 2012, le nombre de participants a dépassé 1,2 million ; en estimant une dépense moyenne de 2 000 TWD par personne, l''économie générée atteint 2,4 milliards de TWD, et en ajoutant les offrandes, les dons d''or et les dépenses le long du parcours, la valeur totale dépasse 4 milliards de TWD.
+La procession de Mazu de Dajia est l'activité religieuse la plus importante de Taïwan. En 2012, le nombre de participants a dépassé 1,2 million ; si l'on calcule sur la base d'une dépense moyenne de NT$2 000 par personne, la taille économique atteint NT$2,4 milliards, et en incluant les dons pour l'encens, les plaques dorées et les consommations tout au long du parcours, la valeur totale produite dépasse les NT$4 milliards.
 
-La foi en Mazu revêt une signification particulière pour Taïwan. Depuis le XVIIe siècle, Mazu a été apportée à Taïwan par les immigrants du sud du Fujian et est devenue une foi universelle. Taïwan compte plus de 870 temples Mazu et plus de 10 millions de fidèles, soit près de la moitié de la population.
+La foi en Mazu revêt une importance particulière pour Taïwan. Depuis le XVIIe siècle, Mazu est arrivée à Taïwan avec les migrants du Fujian par le biais de la multiplication de ses divinités (_fenling_), devenant ainsi une croyance universelle. On compte aujourd'hui plus de 870 temples dédiés à Mazu à Taïwan, et les fidèles dépassent les 10 millions, soit près de la moitié de la population totale.
 
-La procession de Dajia Mazu part du temple Zhenlan de Dajia, traverse Changhua, Yunlin et Chiayi, arrive au temple Fengtian de Xinguang, puis revient par le même chemin. Le parcours total est d''environ 340 km, sur neuf jours et huit nuits — un véritable marathon de foi.[^5] Le cortège comprend le palanquin divin, les Huit Généraux, le Prince Neza Électro, des danses du lion et du dragon, des troupes de tambours de guerre et d''autres troupes de procession, avec des participants venant de toute l''île.
+La procession de Dajia part du temple Zhenlan de Dajia, traverse Changhua, Yunlin et Chiayi, atteint le temple Fengtian de Xingang, puis revient par le même chemin. Le parcours complet d'environ 340 kilomètres s'étend sur neuf jours et huit nuits : c'est un véritable marathon de la foi. [^5] Les cortèges de procession comprennent des palanquins sacrés, les _ba jia jiang_, des _san taizi_ sur musique électronique, des danses du dragon et du lion, ainsi que des troupes de tambours de guerre, avec des participants venant de tout Taïwan.
 
-**Baishatun Mazu : un itinéraire décidé par Mazu elle-même**
+**Mazu de Baishatun : un itinéraire décidé par la divinité**
 
-Contrairement à Dajia Mazu dont l''itinéraire est fixe, la procession de « Baishatun Mazu » (白沙屯媽) du temple Gongtian à Miaoli voit son itinéraire « décidé par le palanquin divin de Mazu » — les fidèles suivent la cohorte du palanquin sans annonce préalable de l''itinéraire, pouvant à tout moment bifurquer, s''arrêter ou accélérer en cours de route, ce qui lui a valu le surnom affectueux de « supercar rose » (粉紅超跑). La destination de la procession de Baishatun Mazu est le temple Chaotian de Beigang, sur un parcours d''environ quatre jours à pied. Cette imprévisibilité crée une expérience de procession radicalement différente de celle de Dajia Mazu.[^6]
+Contrairement au parcours fixe de Mazu de Dajia, l'itinéraire de procession de « Mazu de Baishatun » (du temple Gongtian de Tongxiao, dans le comté de Miaoli) est « décidé par elle-même » via son palanquin sacré — les fidèles suivent simplement l'équipe du palanquin. Le parcours n'est pas annoncé à l'avance ; la procession peut changer de direction, s'arrêter ou accélérer à tout moment, ce qui lui vaut le surnom affectueux de « supercar rose » de la part des croyants. La destination de la procession de Mazu de Baishatun est le temple Chaotian de Beigang, et le trajet à pied dure environ quatre jours. Cette imprévisibilité crée une expérience culturelle de procession radicalement différente de celle de Dajia. [^6]
 
-**Les quatre grands festivals folkloriques de Taïwan**
+**Les quatre grandes célébrations folkloriques de Taïwan**
 
-| Festival                           | Lieu                                 | Caractéristiques                                                                                                         |
-| ---------------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| Procession de Dajia Mazu           | Dajia (Taichung) → Xinguang (Chiayi) | 1,2 million de personnes, neuf jours et huit nuits, 340 km                                                               |
-| Festival du Roi-Bateau de Donggang | Donggang (Pingtous)                  | Tous les trois ans, combustion du bateau royal, « folklore important » du ministère de la Culture                        |
-| Feux d''artifice de Yanshui        | Yanshui (Tainan)                     | Des milliers de feux tirés simultanément, procession à travers les rangées de pétards, chaque année au Nouvel An lunaire |
-| Course aux offrandes de Toucheng   | Toucheng (Yilan)                     | Tradition de la Fête des Morts, escalade de poteaux enduits de graisse pour saisir les offrandes                         |
+| Célébration                                 | Lieu                                            | Caractéristiques                                                                                                                        |
+| ------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Procession de Mazu de Dajia                 | Dajia (Taichung) $\rightarrow$ Xingang (Chiayi) | 1,2 million de personnes, neuf jours et huit nuits, 340 km de parcours                                                                  |
+| Festival d'accueil du Roi de Donggang       | Donggang (Pingtung)                             | Célébration tous les trois ans (_sannian yike_), brûlage du bateau du roi, classé « folklore important » par le ministère de la Culture |
+| Yanshui Beehive Fireworks (Yanshui Fengpao) | Yanshui (Tainan)                                | Tir massif de pétards, procession de pétards autour des palanquins, chaque année lors de la Fête des Lanternes                          |
+| Toucheng Qianggu (Toucheng)                 | Toucheng (Yilan)                                | Tradition du festival de Zhongyuan, escalade de piliers huilés pour s'emparer d'offrandes                                               |
 
-Pendant la procession, chaque village le long du parcours se transforme en lieu de fête. Les habitants installent des autels pour accueillir Mazu, les commerces ferment pour participer à l''événement, les écoles suspendent les cours, les entreprises sponsorisent et accordent des congés à leurs employeurs. Tout le centre de Taïwan est enveloppé pendant neuf jours dans l''atmosphère sacrée de Mazu.
+Pendant la procession, chaque village sur le parcours se transforme en lieu de fête. Les résidents installent des autels d'encens pour accueillir Mazu, les commerces suspendent leur activité habituelle pour participer à l'événement, les écoles ferment pour permettre aux élèves de regarder, et les entreprises parrainent la fête tout en accordant des congés à leurs employés pour qu'ils puissent y participer. Pendant neuf jours, toute la région du centre de Taïwan est enveloppée dans l'atmosphère sacrée de Mazu.
 
 ## Les fonctions sociales des festivals de temple
 

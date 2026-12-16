@@ -1,13 +1,13 @@
 ---
-title: 'Taïwan : Les universités de quartier, transformer la salle de classe en place publique'
-description: "De la première université de quartier de Wenshan à l'institutionnalisation à l'échelle de l'île, comprendre comment Taïwan fait de l'apprentissage tout au long de la vie un terrain d'exercice pour la gouvernance locale et l'action citoyenne."
+title: 'Universités communautaires de Taïwan : transformer les salles de classe en places publiques'
+description: "Des salles de classe citoyennes en marge du système, conçues en 1994 par Huang Wu-hsiung ; la première université communautaire de Wenshan a ouvert au collège de Muzha en 1998, et la Loi sur le développement des universités communautaires de 2018 leur a conféré un statut juridique indépendant. Le pays en compte désormais 87. Les cours sortent des salles de classe pour transformer villages, canaux d'irrigation, rivières et vieilles maisons en savoirs locaux et en actions publiques. Elles doivent compter sur des ressources publiques pour maintenir des frais de scolarité bas, tout en évitant que les évaluations et la gestion déléguée n'effacent leur caractère populaire ; ce qu'il faut véritablement préserver, ce n'est pas le nombre de cours, mais la capacité des habitants à passer du statut d'apprenants à celui d'acteurs locaux."
 date: 2026-08-18
 category: 'Society'
 tags:
   [
-    'universités de quartier',
-    'apprentissage tout au long de la vie',
-    'société civile',
+    'Universités communautaires',
+    'Apprentissage tout au long de la vie',
+    'Société civile',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -17,10 +17,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/台灣社區大學.md'
-sourceCommitSha: '32ef726ca'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:26ade929698dbe6a'
 sourceBodyHash: 'sha256:c1ebe56158fbfca4'
-translatedAt: '2026-09-11T09:41:10+08:00'
+translatedAt: '2026-12-16T06:36:25.593062+00:00'
 ---
 
 > **Vue d'ensemble en 30 secondes :** En 1994, Huang Wu-xiong formule l'idée des universités de quartier. En 1998, l'Université de quartier de Wenshan ouvre ses portes au collège Mu-zha. En 2018, la « Loi sur le développement des universités de quartier » donne à cette expérience éducative civile un statut juridique. [^1] [^3]

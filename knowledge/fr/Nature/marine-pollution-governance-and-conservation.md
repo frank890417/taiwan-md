@@ -1,6 +1,6 @@
 ---
-title: 'Défis de la gouvernance de la pollution marine et de la conservation à Taïwan'
-description: "Face aux déchets marins, à la surpêche et au changement climatique, cet article examine l'état actuel, les défis et les solutions innovantes de la conservation marine à Taïwan."
+title: 'Gouvernance de la pollution marine et défis de la conservation à Taïwan'
+description: "Entourée par les mers, Taïwan fait face à des déchets marins principalement composés de plastique, tandis que la surpêche, la destruction des habitats et le changement climatique impactent mutuellement l'écosystème. En 2018, le Conseil de l'Océan a été créé pour coordonner les affaires maritimes ; la « Loi sur la conservation de l'océan » a été adoptée en troisième lecture en 2024 et entrera en vigueur en 2025. Le rendement annuel des captures est passé de 1,4 million de tonnes dans les années 1980 à 800 000 tonnes dans les années 2020, soit une diminution de plus de 40 % en 40 ans. À Xiao Liuqiu, la participation communautaire favorise le sauvetage des tortues marines, la réduction du plastique et l'écotourisme, mais le blanchissement massif des coraux en 2020 a révélé que, malgré l'ardeur des actions locales, elles ne peuvent suffire à contrer seul le réchauffement climatique."
 date: 2026-03-18
 category: 'Nature'
 tags:
@@ -8,7 +8,7 @@ tags:
     'conservation marine',
     'pollution marine',
     'déchets marins',
-    'Commission océanique',
+    "Conseil de l'Océan",
     'pêche durable',
   ]
 subcategory: '保育與環境'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋污染治理與保育挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f5827a0544e3df55'
 sourceBodyHash: 'sha256:c208c01efc93c70e'
-translatedAt: '2026-11-18T13:54:25.670962+00:00'
+translatedAt: '2026-12-16T06:34:00.925132+00:00'
 ---
 
 # Défis de la gouvernance de la pollution marine et de la conservation à Taïwan

@@ -1,15 +1,15 @@
 ---
-title: "La génération taïwanaise à la double casquette — Survie et choix d'une vie multi-activités"
-description: "Quand un diplôme de master ne rapporte que le loyer d'un studio à Taipei, le travail par intérim n'est pas un choix, c'est une équation de survie"
+title: "La génération slash de Taïwan : survie et choix d'une multiplicité de fonctions"
+description: "L'arithmétique de la survie des jeunes à bas salaires : la livraison et le freelancing ne sont pas des carrières multiples prestigieuses, mais des tampons lorsque le salaire principal est insuffisant. En 2025, le salaire médian mensuel régulier de l'ensemble des salariés était de NT$38 319, tandis que le loyer mensuel moyen d'un studio indépendant à Taipei s'élevait à NT$14 400 ; une enquête de la même année montre que 39 % des travailleurs ont une activité secondaire, un chiffre qui atteint 57 % pour la génération Z, la raison principale étant l'augmentation des revenus. Le nombre de livreurs est passé de 45 000 en 2019 à 145 000 en 2022, mais ils manquent cruellement d'assurance maladie, d'assurance accident du travail et de protection sociale sur le long terme. Le mode de vie « slash » peut combler temporairement l'écart entre les revenus et les dépenses, mais il ne parvient pas à rattraper l'écart croissant entre le prix de l'immobilier et les salaires ; l'effort individuel ne devrait pas être célébré comme la solution à un problème structurel."
 date: 2026-03-29
 category: 'Society'
 tags:
   [
-    'Travail multi-activités',
-    'Économie de travail occasionnel',
-    'Salaires',
-    "Prix de l'immobilier",
-    'Emploi des jeunes',
+    'slash',
+    'économie à la tâche',
+    'salaire',
+    "prix de l'immobilier",
+    'emploi des jeunes',
   ]
 subcategory: '世代與社會'
 author: 'p3nchan'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣斜槓世代.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:627811afe042fd80'
 sourceBodyHash: 'sha256:1cd85dacd9f6f3a7'
-translatedAt: '2026-11-04T19:51:36.734026+00:00'
+translatedAt: '2026-12-16T06:48:00.312952+00:00'
 ---
 
 > Les jeunes Taïwanais âgés de 25 à 35 ans traversent une expérience de survie qui n'a jamais été officiellement annoncée. Le salaire médian stagne à 38 000 NT$, tandis que le loyer d'un studio à Taipei commence à 14 000 NT$. Un seul emploi à temps plein ne suffit pas, d'où les livraisons nocturnes, les projets week-end et les montagnes de vidéos à monter en dehors des heures de bureau. Ce n'est pas une « vague du multi-emploi », c'est une stratégie de survie née de l'impasse structurelle.

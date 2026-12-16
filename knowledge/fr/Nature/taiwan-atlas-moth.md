@@ -1,17 +1,17 @@
 ---
-title: 'Le Grand Atlas de Taïwan : le géant aux ailes immenses qui ne se nourrit jamais'
-description: "Avec une envergure atteignant 25 à 30 cm, l'un des plus grands papillons de nuit au monde, ses ailes déployées ressemblent à un livre ouvert — il ne mange pas de sa vie, uniquement pour voler une dernière fois."
+title: 'Sphinx de Taiwan'
+description: "Le plus grand papillon de nuit de Taiwan, dont l'extrémité des ailes antérieures présente une protubérance semblable à une tête de serpent, ce qui lui vaut le nom de papillon tête de serpent. Avec une envergure pouvant atteindre 25 à 30 cm, il figure parmi les plus grands lépidoptères au monde. L'adulte possède des pièces buccales dégénérées et ne peut pas se nourrir ; il ne survit que 1 à 2 semaines après l'émergence grâce aux graisses accumulées durant le stade larvaire, sa seule mission étant de trouver un partenaire. Dans les années 1970, il était massivement élevé à des fins commerciales pour utiliser ses cocons dans la fabrication de portefeuilles, mais il est aujourd'hui plus rare à l'état sauvage. Toute sa vie dépend des feuilles consommées durant le stade larvaire : la capacité d'une forêt de montagne peu profonde à le porter de l'œuf à l'émergence dépend de la présence des arbres hôtes, de l'intensité de la lumière nocturne et de la quantité de pesticides pulvérisés dans les vergers."
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'Atlas moth',
-    'Saturniidae',
-    'Atlas moth',
-    'papillon de nuit',
-    'conservation',
-    'insectes',
-    'écologie',
+    'Sphinx de Taiwan',
+    'Papillon tête de serpent',
+    'Atlas Moth',
+    'Lépidoptères',
+    'Conservation',
+    'Insectes',
+    'Écologie',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-11T01:05:45+08:00'
+translatedAt: '2026-12-16T06:58:01.152490+00:00'
 ---
 
 # Le Grand Atlas de Taïwan : l'un des plus grands papillons de nuit au monde, une légende aux ailes immenses qui ne se nourrit jamais

@@ -1,16 +1,16 @@
 ---
-title: "Culture du bénévolat et engagement caritatif à Taïwan : la bonté quotidienne d'une île"
-description: "30 femmes au foyer épargnant quelques centimes par jour, pour devenir 60 ans plus tard un empire caritatif présent dans 128 pays — le bénévolat à Taïwan n'est pas un slogan, c'est l'ADN collectif de son quotidien."
+title: "La culture du bénévolat et l'engagement solidaire à Taïwan : la bienveillance quotidienne d'une île"
+description: "L'infrastructure civique de Taïwan a débuté en 1966 lorsque Cheng Yen et 30 femmes au foyer ont fondé Tzu Chi en économisant cinquante cents par jour. La loi sur le service volontaire de 1999 a transformé cet élan en un système doté de formations, de certifications et d'assurances ; en 2023, plus de 1,1 million de bénévoles étaient enregistrés à Taïwan, offrant plus de 120 millions d'heures de service par an. Des stations de recyclage de Tzu Chi aux « mamans conteuses » et à la livraison de repas aux personnes âgées, la bienveillance s'ancre dans les écoles et les communautés, mais les bénévoles de plus de 45 ans représentent déjà 70 % des effectifs. La question de savoir si cette infrastructure civique pourra être transmise à la génération suivante demeure un défi non résolu pour l'île."
 date: 2026-03-28
 category: 'Society'
 tags:
   [
-    'Bénévolat',
-    'Organisations caritatives',
+    'Service bénévole',
+    "Organismes d'intérêt public",
     'Tzu Chi',
     'NPO',
     'Développement communautaire',
-    'Story Mothers',
+    'Mamans conteuses',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Society/台灣志工文化與公益參與.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:83e68a6262dbf058'
 sourceBodyHash: 'sha256:7149df720d9ca880'
-translatedAt: '2026-08-04T13:18:21+08:00'
+translatedAt: '2026-12-16T07:06:09.936498+00:00'
 ---
 
 > **Résumé en 30 secondes :** Taïwan compte plus de 1,1 million de bénévoles enregistrés, contribuant chaque année à plus de 120 millions d'heures de service gratuit. De Tzu Chi, qui a débuté avec 30 femmes au foyer épargnant quelques centimes par jour dans un monastère de Hualien, aux près de 9 000 centres de recyclage environnemental à travers l'île, en passant par les « Story Mothers » (mamans conteuses) dans les écoles et les équipes de livraison de repas pour seniors dans les communautés — le bénévolat n'est pas une « vertu » à Taïwan, c'est une « infrastructure ».

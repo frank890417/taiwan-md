@@ -1,16 +1,16 @@
 ---
-title: "L'écosystème alpin de Taïwan et les reliques glaciaires"
-description: "Exploration de l'écosystème unique des environnements alpins de Taïwan au-dessus de 3 000 mètres, du taiwania au rhododendron du Yu Shan, en passant par la précieuse biodiversité des espèces reliques de l'ère glaciaire"
+title: 'Écosystèmes de haute montagne à Taiwan et reliques glaciaires'
+description: "Un refuge glaciaire en zone subtropicale : les 268 sommets de plus de 3 000 mètres de Taiwan soutiennent un écosystème vertical allant du tropical au subarctique. Lors des périodes glaciaires, la limite des neiges est descendue à environ 1 500 mètres ; avec le réchauffement, environ 200 espèces de plantes reliques se sont principalement établies au-dessus de 2 500 mètres, incluant le cèdre de Taiwan qui peut atteindre 80 mètres de haut et vivre plus de 2 000 ans. Les montagnes protègent également des sources d'eau comme la rivière Zhuoshui et constituent l'habitat d'environ 30 % des plantes endémiques de l'île. Cependant, la température moyenne a augmenté d'environ 1,4 °C au cours des 50 dernières années, entraînant une floraison précoce des rhododendrons d'Yushan. Ces formes de vie qui ont survécu aux ères glaciaires sont aujourd'hui poussées vers les sommets, sans possibilité de recul plus haut."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'écologie alpine',
-    'reliques glaciaires',
-    'taiwania',
-    'plantes alpines',
-    'biodiversité',
-    'changement climatique',
+    'Écosystème de montagne',
+    'Reliques glaciaires',
+    'Cèdre de Taiwan',
+    'Flore de montagne',
+    'Biodiversité',
+    'Changement climatique',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣高山生態系與冰河孑遺.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:f8dc834054c6b8b9'
 sourceBodyHash: 'sha256:3d618da70d40426c'
-translatedAt: '2026-11-05T02:44:24+08:00'
+translatedAt: '2026-12-16T06:42:53.337965+00:00'
 ---
 
 # L'écosystème alpin de Taïwan et les reliques glaciaires

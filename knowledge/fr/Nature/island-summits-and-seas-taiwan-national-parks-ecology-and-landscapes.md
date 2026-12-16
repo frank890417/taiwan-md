@@ -1,13 +1,13 @@
 ---
-title: "Le sommet des montagnes et des mers insulaires : l'écologie et le paysage des parcs nationaux de Taïwan"
-description: 'Découvrez les écosystèmes uniques et la valeur de conservation des neuf parcs nationaux de Taïwan, de la côte subtropicale aux lignes de neige des montagnes'
+title: "Sommets de mer et de montagne : l'écologie et les paysages des parcs nationaux de Taïwan"
+description: "Un réseau de protection entre mer et montagnes, comprenant les 9 parcs nationaux de Taïwan et le parc naturel national de Shoushan, qui protège le territoire depuis le niveau de la mer jusqu'au sommet du mont Yushan à 3 952 mètres, couvrant environ 3 110 km² soit 8,7 % du pays. Kenting a été le premier à établir un bureau de gestion en 1984 ; le parc de Xueshan préserve la saumon de Taiwan (Oreolebis taoshanensis), un vestige glaciaire ; le parc de Taijiang protège l'habitat hivernal des ibis à face noire, avec 4 719 individus recensés à Taïwan en 2026, soit environ 60 % de la population mondiale. En 2024, le séisme de Hualien a gravement endommagé Taroko, tandis que le changement climatique exerce une pression sur la migration des écosystèmes de haute montagne ; le prochain défi de ce réseau de protection sera de trouver l'équilibre entre conservation, tourisme et cogestion avec les peuples autochtones."
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'parcs nationaux',
+    'parc national',
     'conservation écologique',
-    'paysages naturels',
+    'paysage naturel',
     'biodiversité',
     "protection de l'environnement",
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-18T14:03:20.869049+00:00'
+translatedAt: '2026-12-16T07:03:49.128850+00:00'
 ---
 
 # Le sommet des montagnes et des mers insulaires : l'écologie et le paysage des parcs nationaux de Taïwan

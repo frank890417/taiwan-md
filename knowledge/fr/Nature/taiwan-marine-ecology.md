@@ -1,34 +1,33 @@
 ---
-title: "L'écologie marine de Taïwan"
-description: "Des eaux gardées depuis des millénaires par les tabous des Tao, aujourd'hui blanchies sous l'effet des chaleurs et des bruits sous-marins : quand la sagesse écologique ancestrale rencontre la crise maritime moderne"
+title: 'Écosystème marin de Taïwan'
+description: "Point chaud marin traversé par le courant noir, les eaux de Taïwan couvrant environ 180 000 km² recensent plus de 3 000 espèces de poissons, 380 espèces de coraux et 38 espèces de cétacés. Pourtant, en juillet 2024, 80 % des coraux près de l'exutoire de la centrale nucléaire de Kenting ont blanchi, et la fréquence du blanchissement est passée d'une fois tous les dix ans à moins de cinq ans. Alors que le peuple Tao utilise les tabous de la saison des poissons volants pour permettre aux espèces récifales de se régénérer, moins de 60 dauphins blancs chinois sur la côte ouest sont pris en étau entre le bruit de l'éolien et le développement industriel ; quand les tabous ancestraux se heurtent au dilemme des énergies vertes, la réponse ne réside pas seulement dans la technologie, mais dans une redéfinition de la relation entre l'homme et la mer."
 date: 2026-03-23
+category: 'Nature'
 tags:
   [
-    écologie marine,
-    Kuroshio,
-    blanchissement des coraux,
-    dauphin blanc de Chine,
-    saison du poisson volant,
-    peuples autochtones Tao,
-    conservation marine,
-    éolien offshore,
-    changement climatique,
-    sciences océanographiques,
+    'Écosystème marin',
+    'Courant noir',
+    'Blanchissement des coraux',
+    'Dauphin blanc chinois',
+    'Saison des poissons volants',
+    'Peuple Tao',
+    'Conservation marine',
+    'Éolien offshore',
+    'Changement climatique',
+    'Sciences marines',
   ]
 subcategory: '野生動物'
-category: Nature
 author: 'Taiwan.md'
-readingTime: 15
 featured: false
+lastVerified: 2026-03-23
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態.md'
-lastVerified: 2026-03-23
-lastHumanReview: false
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:34ef5e8d367bee9d'
 sourceBodyHash: 'sha256:d270d18b5c4f802e'
-translatedAt: '2026-04-14T19:22:44+08:00'
+translatedAt: '2026-12-16T06:40:24.253645+00:00'
 ---
 
 # L'écologie marine de Taïwan
