@@ -1,6 +1,6 @@
 ---
 title: 'Sejarah Industri Televisi Taiwan: Dari Tiga Stasiun Tua ke Revolusi Lembut Qseries'
-description: 'Dari peluncuran TTV pada 1962 hingga Qseries pada 2016, 54 tahun industri televisi Taiwan dari "monopoli partai-pemerintahan-militer" ke "bangkitnya media publik". Bagaimana sebuah platform yang tidak menjual iklan bisa menceritakan cerita yang disukai semua orang?'
+description: 'Sejarah industri televisi Taiwan selama 54 tahun adalah sejarah peralihan tentang "siapa yang berhak bercerita": pada 1962 TTV mulai siaran, tiga stasiun tua yang dikelola oleh provinsi, partai, dan negara memonopoli pasar selama 30 tahun; pada 1998 PTS mulai siaran, media publik non-komersial pertama Taiwan lahir setelah lari marathon 18 tahun; pada 2016 Wang Xiaodi bersama delapan sutradara meluncurkan Qseries, rating hanya sekitar 0,5%, namun pada 2017 masuk nominasi 24 kategori dan memenangkan 5 penghargaan Golden Bell, membuat drama Taiwan keluar dari kerangka drama idol dan drama tanah air. Industri juga mengalami penutupan sinyal analog pada 2012 dan guncangan OTT, total pendapatan 2021 mencapai NT$162,5 miliar——pencerita berganti tiga kali, namun panggung semakin sulit diurus.'
 date: 2026-03-31
 category: 'Technology'
 tags:
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-19T07:39:39.660085+00:00'
+translatedAt: '2026-12-16T06:44:28.547513+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 1962 TTV mulai siaran, Taiwan memasuki era televisi; pada 1998 PTS didirikan, media publik non-komersial pertama lahir; pada 2016 Qseries dengan rating 0,5% justru mengeluarkan drama Taiwan dari bingkai drama idol dan drama pedesaan. Dari "monopoli partai-pemerintahan-militer" ke "revolusi lembut", 54 tahun industri televisi Taiwan adalah sejarah tentang siapa yang berhak menceritakan cerita.

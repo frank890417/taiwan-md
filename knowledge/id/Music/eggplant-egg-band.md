@@ -1,16 +1,16 @@
 ---
 title: 'EggPlantEgg'
-description: "EggPlantEgg dengan 'rock romantis khas Taiwan' dan narasi 'anak durhaka' yang unik, tidak hanya meraih kesuksesan besar di pasar musik, tetapi juga mendefinisikan ulang wajah kontemporer pop bahasa Taiwan, menjadi bagian penting dari simbol budaya Taiwan."
+description: 'Band rock romantis khas Taiwan, EggPlantEgg dibentuk pada 2012 di Taipei, membuka pasar generasi baru dengan lagu berbahasa Taiwan dan narasi pembangkang. Album pertamanya 《Karakter Kartun》 pada 2017 memenangkan Anugerah Golden Melody ke-29 untuk Artis Baru Terbaik dan Album Bahasa Taiwan Terbaik; Trilogi Pembangkang MV mengubah sosok pembangkang menjadi simbol kesetiaan dan perasaan mendalam. Pada 2022, mereka kembali memenangkan Anugerah Lagu Tahunan dengan lagu tema film 《Ketika Pria Jatuh Cinta》 berjudul 〈Cinta, Kau Lebih Agung dari yang Kukuasai〉, namun pada tahun yang sama mereka harus istirahat sementara karena pita suara vokalis rusak. Mereka membuktikan lagu bahasa Taiwan tidak hanya tentang keluh kesah, tetapi juga bisa rock dan romantis; namun arah band masih tidak jelas, apakah babak selanjutnya dapat ditulis tetap tidak terjawab.'
 date: 2026-04-05
 category: 'Music'
 tags:
   [
-    'musik indie',
+    'Musik Indie',
     'Anugerah Golden Melody',
-    'pop bahasa Taiwan',
-    'Trilogi Anak Durhaka',
-    'budaya Taiwan',
-    'rock',
+    'Musik Pop Bahasa Taiwan',
+    'Trilogi Pembangkang',
+    'Budaya Taiwan',
+    'Musik Rock',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Music/茄子蛋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:1be7230ba8a26470'
 sourceBodyHash: 'sha256:448d367a49551ee8'
-translatedAt: '2026-11-04T14:55:42.242001+00:00'
+translatedAt: '2026-12-16T06:20:06.770462+00:00'
 ---
 
 # EggPlantEgg

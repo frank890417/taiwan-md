@@ -1,15 +1,15 @@
 ---
-title: 'Puncak Pegunungan dan Lautan Pulau: Ekosistem dan Landskap Taman Nasional Taiwan'
-description: 'Jelajahi ekosistem unik dan nilai konservasi dari sembilan Taman Nasional Taiwan, dari pesisir subtropis hingga garis salju pegunungan tinggi'
+title: 'Puncak Gunung dan Laut Kepulauan: Ekologi dan Lanskap Taman Nasional Taiwan'
+description: 'Jaringan perlindungan gunung dan laut kepulauan, 9 taman nasional Taiwan serta Taman Alam Nasional Shoushan, melindungi dari permukaan laut hingga puncak utama Gunung Yushan setinggi 3.952 meter, wilayah daratan sekitar 3.110 km², mencakup 8,7% negara. Kenting pada 1984 menjadi yang pertama mendirikan kantor pengelolaan; Shei-Pa mempertahankan ikan mas salmon Taiwan (Oncorhynchus masou formosanus) yang merupakan sisa era es; Taijiang melindungi tempat menginap musim dingin burung ibis muka hitam, pada 2026 tercatat 4.719 ekor di seluruh Taiwan, sekitar 60% populasi global. Gempa Hualien 2024 menghancurkan berat Taroko, perubahan iklim juga membuat ekologi pegunungan tinggi menghadapi tekanan migrasi ke atas; tantangan berikutnya jaringan perlindungan ini adalah menemukan keseimbangan antara konservasi, pariwisata, dan pengelolaan bersama dengan suku asli.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'taman nasional',
-    'konservasi ekologi',
-    'lanskap alam',
-    'keanekaran hayati',
-    'perlindungan lingkungan',
+    'Taman Nasional',
+    'Konservasi Ekologi',
+    'Lanskap Alam',
+    'Keanekaragaman Hayati',
+    'Perlindungan Lingkungan',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣國家公園.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:6b8c18165d43ed48'
 sourceBodyHash: 'sha256:90c0aa43021fbb5f'
-translatedAt: '2026-11-17T23:01:45.489393+00:00'
+translatedAt: '2026-12-16T06:15:48.998082+00:00'
 ---
 
 # Puncak Pegunungan dan Lautan Pulau: Ekosistem dan Landskap Taman Nasional Taiwan

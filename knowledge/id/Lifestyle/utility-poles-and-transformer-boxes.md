@@ -1,6 +1,6 @@
 ---
-title: 'Tiang Listrik dan Kotak Transformator: Taiwan Menggantung Kehidupan Modern di Sudut Jalan, Juga Melukis Kenangan Lokal di Atasnya'
-description: 'Dari pembangkit listrik tenaga air tahun 1905 hingga pengkabelan bawah tanah dan kotak transformator berwarna hari ini, bagaimana peralatan listrik menjadi sekaligus fondasi kota, risiko bencana, dan identitas lokal.'
+title: 'Tiang Listrik dan Kotak Transformator: Taiwan Menggantung Kehidupan Modern di Sudut Jalan, Juga Melukiskan Kenangan Lokal di Atasnya'
+description: 'Objek latar di pemandangan jalan Taiwan adalah node sistem yang masih beroperasi di setiap blok jalan: setelah PLTA pertama mulai beroperasi pada tahun 1905, tiang listrik memasang listrik, telepon, dan lampu jalan di jalanan, kotak transformator mengubah tegangan tinggi menjadi 110 atau 220 volt untuk rumah tangga. Seluruh Taiwan memiliki sekitar 1,39 juta kotak transformator, pada 2019 Taipower mengadakan pameran pertamanya untuknya. Pengkabelan bawah tanah membuat langit bersih, namun biaya konstruksi dan perawatan sekitar 8 hingga 12 kali lipat saluran udara, saluran bawah tanah melebihi 170.000 kilometer. Tainan melukis lemari buku dan gramofon, Tainan Science Park melukis sapi perah, Wuqi melukiskan makhluk laut — ketidakterlihatan dan pemeliharaan, keduanya tidak berarti sistem penyuplai listrik menghilang.'
 date: 2026-08-27
 category: 'Lifestyle'
 tags:
@@ -19,10 +19,10 @@ lastVerified: 2026-08-27
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Lifestyle/電線桿與變電箱.md'
-sourceCommitSha: 'dd1ef85cd'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:3512b2f6ca0a3376'
 sourceBodyHash: 'sha256:b926dcc386105146'
-translatedAt: '2026-09-10T20:24:57+08:00'
+translatedAt: '2026-12-16T06:35:01.176221+00:00'
 ---
 
 > **30 detik ringkasan:** Tahun 1905, pembangkit listrik tenaga air pertama Taiwan mulai beroperasi, listrik mulai masuk ke kota dan rumah tangga dari segelintir fasilitas. Tiang listrik menggantungkan listrik, telepon, lampu jalan, dan berbagai jalur komunikasi ke jalanan, kotak transformator mengubah distribusi tegangan tinggi menjadi listrik tegangan rendah yang bisa dipakai di rumah. Ia terlihat seperti perabot jalan, sebenarnya adalah node sistem yang masih beroperasi di setiap blok. Saat pengkabelan bawah tanah membuat langit lebih bersih, listrik tidak hilang, hanya pindah ke saluran bawah tanah, kotak di permukaan, dan pekerjaan perawatan lebih kompleks. Taipei memasukkan kotak transformator ke pameran, Tainan menjadikannya lemari buku, lemari piring, dan gramofon, Tainan Selatan (Southern Taiwan Science Park) melukis sapi perah dan kotak susu, Taichung Wuqi menampilkan biota laut dan alat rumah tangga sehari-hari di badan kotak. Artikel ini bukan melihat kotak transformator jadi seberapa lucu, melainkan bagaimana Taiwan menyusun ulang sebuah benda yang awalnya hanya ingin diabaikan, di antara keamanan pasokan listrik, rekayasa mitigasi bencana, budaya lokal, dan estetika pemandangan jalan.

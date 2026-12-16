@@ -1,13 +1,13 @@
 ---
-title: 'Ekosistem Startup Taiwan'
-description: 'Perjalanan perkembangan ekosistem startup di Taiwan, dari tantangan awal hingga lingkungan akselerator, pendanaan ventura (VC), dan pengejaran unicorn saat ini.'
+title: 'Ekosistem Startup'
+description: 'Ekosistem startup Taiwan, dari kekeringan dana setelah gelembung dot-com, hingga AppWorks sejak 2010 telah mengakumulasi pembinaan lebih dari 600 startup, mengelola dana 386 juta dolar AS menjadi sistem yang matang. Gogoro pada 2022 listing di Nasdaq melalui reverse merger, Appier 2021 listing di Tokyo, 91APP adalah startup SaaS murni pertama Taiwan yang listing. Namun pasar dalam negeri 23 juta orang tidak mendukung penskalaan, kesenjangan dana setelah seri C justru mendorong perusahaan berpotensi untuk restrukturisasi ke luar negeri; dengan sumbu semiconductor dan jembatan Asia Tenggara, apakah mampu melahirkan perusahaan kelas dunia, adalah pertanyaan untuk dekade mendatang.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Startup',
     'Kewirausahaan',
-    'Pendanaan Ventura',
+    'Venture Capital',
     'Akselerator',
     'AppWorks',
     'Unicorn',
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:35+08:00'
+translatedAt: '2026-12-16T06:38:01.342912+00:00'
 ---
 
 # Ekosistem Startup

@@ -1,17 +1,17 @@
 ---
 title: 'Seni Tradisional Taiwan'
-description: 'Keajaiban industri budaya terbesar abad ke-21: bagaimana kekaisaran pewayangan Pili bernilai triliunan per tahun, dari pertunjukan kecil di desa untuk berterima kasih kepada dewa, bertransformasi menjadi kekuatan budaya lunak yang menaklukkan dunia?'
+description: 'Berawal dari pertunjukan teater rakyat di depan kuil, seni tradisional Taiwan mencatat sejarah besar: pada tahun 1970, karya Huang Chun-hsiung "Yunzhou Da Ru Xia" mencapai rating 97%; pada tahun 1985, Pili Multimedia membangun kerajaan distribusi melalui kaset video dengan pendapatan melampaui NT$6 miliar pada tahun 2023, bahkan "Dongli Jian You Ji" berhasil menembus pasar anime Jepang. Pertunjukan "San Xi" dari Ming Hwa Yuan membuat penonton Festival Seni Avignon berdiri memberikan tepuk tangan selama 15 menit. Namun, jumlah maestro keramik Jianzhi di Chiayi menyusut drastis dari hampir 200 orang pada tahun 1980-an menjadi kurang dari 30 orang pada tahun 2024, dengan 89 dari mereka yang berstatus Harta Karun Nasional Manusia telah berusia di atas tujuh puluh tahun. Bahaya yang sebenarnya bukanlah komersialisasi, melainkan museumisasi—karena vitalitas adalah esensi sejati dari seni tradisional.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'Seni',
-    'Seni Tradisional',
-    'Pewayangan',
-    'Opera Taiwan (Gezaixi)',
-    'Koji Pottery (Jiaozhi Tao)',
-    'Warisan Budaya Tak Berwujud',
-    'Pelestarian Budaya',
+    'seni',
+    'seni tradisional',
+    'boneka tangan (potehi)',
+    'opera Taiwan (gezaixi)',
+    'keramik Jianzhi',
+    'warisan budaya takbenda',
+    'pelestarian budaya',
   ]
 subcategory: '表演藝術'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ imageNote: '原 Wikimedia 圖檔已從 Commons 下架（404 Not Found），卡�
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣傳統藝術.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:8199dcc4edeb2fce'
 sourceBodyHash: 'sha256:de7228ea44ad062e'
-translatedAt: '2026-11-17T18:05:29.753226+00:00'
+translatedAt: '2026-12-16T06:40:53.862709+00:00'
 ---
 
 # Seni Tradisional Taiwan: Dari Pertunjukan Kecil di Desa Menuju Keajaiban Kekaisaran Budaya

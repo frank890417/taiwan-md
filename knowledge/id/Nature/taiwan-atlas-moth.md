@@ -1,14 +1,14 @@
 ---
-title: 'Atlas Moth Taiwan: Legenda Sayap Raksasa yang Tidak Makan Sepanjang Hayatnya'
-description: 'Salah satu ngengat dengan rentang sayap terpanjang di dunia (25-30 cm), sayapnya yang terbuka tampak seperti buku—ia tidak makan seumur hidupnya, hanya untuk terbang sekali.'
+title: 'Kupu-kupu Atlas Taiwan'
+description: 'Kupu-kupu terbesar di Taiwan, ujung sayap depan menjulang seperti kepala ular, juga disebut kupu-kupu kepala ular, sayapnya dapat mencapai 25 hingga 30 sentimeter, merupakan salah satu kupu-kupu dengan sayap terpanjang di dunia. Kupu-kupu dewasa memiliki mulut yang tereduksi dan tidak bisa makan, setelah keluar dari kepompong hanya hidup 1 hingga 2 minggu bergantung pada lemak yang disimpan saat fase larva, tugasnya hanya mencari pasangan; pada tahun 1970-an, kupu-kupu ini pernah dibudidayakan secara massal secara komersial, kepompongnya digunakan untuk membuat dompet, namun kini jarang ditemukan di alam liar. Seluruh hidupnya bergantung pada daun yang dimakan saat fase larva — apakah sebuah hutan bukit rendah dapat menopangnya dari telur hingga dewasa, bergantung pada apakah pohon inangnya masih ada, seberapa terang lampu di malam hari, dan berapa banyak pestisida yang disemprotkan di kebun buah.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
-    'Atlas Moth',
-    'Ngengat Kepala Ular',
-    'Atlas Moth',
-    'Ngengat',
+    'Kupu-kupu Atlas',
+    'Kupu-kupu Kepala Ular',
+    'Kupu-kupu Atlas',
+    'Kupu-kupu',
     'Konservasi',
     'Serangga',
     'Ekologi',
@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣皇蛾.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:a407c4cd5d546815'
 sourceBodyHash: 'sha256:94480d54498a46b7'
-translatedAt: '2026-10-10T23:27:02+08:00'
+translatedAt: '2026-12-16T06:13:20.797256+00:00'
 ---
 
 # Atlas Moth Taiwan: Salah Satu Ngengat dengan Rentang Sayap Terpanjang, Legenda Sayap Raksasa yang Tidak Makan Sepanjang Hayatnya

@@ -1,6 +1,6 @@
 ---
 title: 'Seni Media Baru Taiwan'
-description: 'Dari pionir video tahun 1980-an hingga penghargaan VR di Venesia, telusuri konteks lengkap revolusi seni digital selama 40 tahun melalui 16 seniman kunci. Bagaimana Taiwan menulis puisi dengan kode dan mengukir namanya di peta seni internasional.'
+description: 'Dari eksperimen video hingga metaverse, seni media baru Taiwan telah membangun jalur unik selama empat dekade: Huang Hsin-chien memenangkan penghargaan Pengalaman VR Terbaik pada edisi pertama Festival Film Venesia tahun 2017 melalui "Sand Room"; Yuan Guangming tampil di Paviliun Taiwan pada Bienale tahun 2024 dengan "Everyday War"; kinetik seni mewah membuat 697 kelopak bunga mekanis bernapas mengikuti suara dan cahaya; serta tur tari manusia-mesin Huang Yi "Huang Yi & KUKA" yang telah mengunjungi lebih dari dua puluh kota. Meskipun pasar koleksi masih rapuh dan ekosistemnya bergantung pada subsidi sektor publik, pulau berpenduduk 23 juta jiwa ini tetap berhasil melakukan sesuatu yang langka: memberikan jiwa pada mesin.'
 date: 2026-03-28
 category: 'Art'
 tags:
@@ -8,13 +8,13 @@ tags:
     'seni media baru',
     'seni digital',
     'Huang Hsin-chien',
-    'Yuan Kwang-ming',
-    'LuxuryLogico',
-    'Venice Biennale',
-    'Taipei Digital Art Festival',
+    'Yuan Guangming',
+    'seni kinetik mewah',
+    'Bienale Venesia',
+    'Festival Seni Digital Taipei',
     'seni teknologi',
     'seni VR',
-    'generative art',
+    'seni generatif',
     'C-LAB',
   ]
 subcategory: '新媒體與數位藝術'
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-02T05:45:30+08:00'
+translatedAt: '2026-12-16T06:25:56.172103+00:00'
 ---
 
 # Seni Media Baru Taiwan

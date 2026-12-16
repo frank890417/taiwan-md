@@ -1,9 +1,9 @@
 ---
 title: 'Komunitas Game Jam Taiwan'
-description: 'Dari Global Game Jam yang mendarat di Taiwan, hingga KUSO GAME JAM dengan falsafah karya gagal—bagaimana komunitas Game Jam Taiwan selama sepuluh tahun menjadi inkubator dan laboratorium uji coba ekosistem game independen'
+description: 'Komunitas Game Jam Taiwan yang bermula dari Universitas Yuan Ze, pada 2012 Li Chia-yi (Faust Li) bersama IGDSHARE mengadakan MIT Game Jam publik tertua yang tercatat; venue Global Game Jam Taipei hadir kemudian, tekanan deadline wajib 48 jam membuat banyak orang pertama kali "menyelesaikan sebuah game". KUSO GAME JAM yang lahir pada 2015 mengambil jalur lain: membuat game jelek tidak masalah, karya gagal justru menjadi tujuan itu sendiri, hingga 2026 telah berlangsung 12 edisi berturut-turut. GGJ melatih penyelesaian di bawah keterbatasan, KUSO berlatih jujur menghadapi selera buruk, dua iklim ini coexist, membentuk jaringan informal yang menghubungkan mahasiswa, pengembang, dan industri.'
 date: 2026-04-27
 category: 'Technology'
-tags: ['game', 'game independen', 'Game Jam', 'komunitas', 'KUSO', 'kreasi']
+tags: ['Game', 'Game Indie', 'Game Jam', 'Komunitas', 'KUSO', 'Kreasi']
 subcategory: '遊戲產業'
 readingTime: 8
 author: 'tppr2046'
@@ -13,10 +13,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T15:59:52.880326+00:00'
+translatedAt: '2026-12-16T06:54:56.310225+00:00'
 ---
 
 # Komunitas Game Jam Taiwan

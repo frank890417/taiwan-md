@@ -1,15 +1,15 @@
 ---
-title: 'Industri Imaji Digital dan Animasi Taiwan'
-description: 'Dari kerajaan jasa animasi terbesar di dunia ke kekuatan baru konten asli, perjalanan metamorfosis separuh abad industri imaji digital Taiwan'
+title: 'Industri Citra Digital dan Animasi Taiwan'
+description: 'Industri citra digital Taiwan yang bermula dari kerajaan manufaktur animasi; Hong Guang Animation yang didirikan pada tahun 1978 menjadi mitra produksi luar negeri Disney, dengan jumlah karyawan melebihi 1.500 orang pada masa kejayaannya dan dijuluki sebagai "Disney dari Timur". Pada tahun 1998, "Magic Boy" masuk nominasi Film Animasi Terbaik Golden Horse; Saiki Animation memenangkan Daytime Emmy Awards selama dua tahun berturut-turut; Replay Image berhasil meraih Penghargaan Efek Visual Terbaik pada ajang Golden Horse ke-56 melalui film "Detention". Bagaimana Hong Guang yang menggambar "Mulan" untuk Disney namun tidak bisa memiliki Mulan, dapat bertransformasi dari sekadar menggambar mimpi orang lain menjadi pencipta mimpi sendiri, merupakan sejarah transformasi selama setengah abad di pulau ini.'
 date: 2026-03-20
 category: 'Technology'
 tags:
   [
-    'Imaji Digital',
-    'Animasi',
-    'Efek Visual',
-    'Industri Kreatif',
-    'Industri Film dan Televisi',
+    'citra digital',
+    'animasi',
+    'efek visual',
+    'industri kreatif',
+    'industri film dan televisi',
   ]
 subcategory: '數位娛樂'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:51416a90bab5c553'
+sourceCommitSha: '02a02dd2a7'
+sourceContentHash: 'sha256:692543a60baf3299'
 sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-08-04T07:06:03.805275+00:00'
+translatedAt: '2026-12-16T06:48:12.460985+00:00'
 ---
 
 # Industri Animasi dan Visual Digital Taiwan
