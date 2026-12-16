@@ -1,11 +1,11 @@
 ---
-title: 'O espírito open source de Taiwan — Engenheiros que "geram energia com amor"'
-description: 'O projeto open source mais influente de Taiwan não é um software, mas um grupo de engenheiros que diz ao governo em hackathons: "você não consegue fazer direito, nós faremos".'
+title: 'O espírito open source de Taiwan — Engenheiros movidos pela paixão'
+description: 'A cultura de código aberto em Taiwan é sustentada por um grupo de engenheiros movidos pela paixão: em 2012, após assistir a um anúncio governamental de 40 segundos, Kao Chia-liang fundou o g0v, resultando em mais de 70 hackathons realizados até hoje; em 2020, durante o sistema de registro nominal de máscaras, um mapa de disponibilidade de máscaras foi criado em apenas 72 horas, gerando mais de 100 aplicações relacionadas e envolvendo quase mil engenheiros em uma semana. O LXDE, escrito pelo médico clínico Hung Jen-yu, roda em máquinas Linux ao redor do mundo, enquanto Huang Ching-chun oferece na Universidade de Cheng Kung a única disciplina universitária em Taiwan que desmembra sistematicamente o kernel Linux mais recente. Os subsídios governamentais para workshops de software livre terminaram, mas o ecossistema não colapsou — Taiwan não carece de hackers de fim de semana, carece de cargos que permitam dedicação integral ao open source.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'open source',
+    'código aberto',
     'g0v',
     'COSCUP',
     'GitHub',
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣開源精神.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:8cc121a9cccbf90a'
 sourceBodyHash: 'sha256:98feb4bab36f053f'
-translatedAt: '2026-11-05T00:25:27+08:00'
+translatedAt: '2026-12-16T10:29:37.128948+00:00'
 ---
 
 > A escala da indústria de software de Taiwan não é das principais do mundo, mas há mais de 44.000 usuários marcados como Taiwan no GitHub, com mais de 70 hackathons comunitários e milhares de contribuidores — quase todos desenvolvedores individuais que trabalham por conta própria após o expediente. Este artigo não fala apenas sobre o g0v, mas desenha um mapa completo da cultura open source de Taiwan sob quatro perspectivas: pessoas, comunidade, educação e indústria.

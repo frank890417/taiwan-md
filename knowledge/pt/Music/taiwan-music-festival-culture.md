@@ -1,13 +1,13 @@
 ---
-title: 'A cultura dos festivais de música em Taiwan: por que uma ilha precisa de tantas festas ao ar livre?'
-description: 'Do palco montado por dois americanos na praia de Kenting em 1995 aos mais de 50 festivais anuais espalhados pela ilha. A densidade de festivais em Taiwan é possivelmente a maior do mundo, e os pioneiros não eram taiwaneses.'
+title: 'Cultura dos Festivais de Música em Taiwan: Por que uma ilha precisa de tantas festas ao ar livre?'
+description: 'Com mais de 50 rituais coletivos por ano, os festivais de música em Taiwan começaram com o Spring Shake organizado por dois americanos em Kenting em 1995, seguido pelo Festival de Música de Fulong assumido pelo governo em 2000, e o Megaport Festival fundado por Lin Chang-zuo, vocalista do ChthoniC, em Kaohsiung em 2006. Para uma ilha de 36.000 km², essa densidade é considerada anormal no mundo todo, sustentada pela energia cultural pós-lei marcial, identidade urbana e um ecossistema de música independente. Com o encerramento do Spring Shake em 2019, a falência do festival organizado por estudantes de ensino médio Awakening Festival e a suspensão do Megaport, novos festivais surgiram após a pandemia: o impulso para organizá-los não é um cálculo comercial, mas sim jovens confirmando que estão vivos ao ar livre.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
     'festivais de música',
-    'Spring Scream',
-    'Hohaiyan Rock Festival',
+    'Spring Shake',
+    'Festival de Música de Fulong',
     'Megaport Festival',
     'música independente',
     'cultura jovem',
@@ -21,10 +21,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fcba920b4b1dd60a'
 sourceBodyHash: 'sha256:196678b77f10940a'
-translatedAt: '2026-12-02T14:53:29+08:00'
+translatedAt: '2026-12-16T10:13:49.359846+00:00'
 ---
 
 **A cultura dos festivais de música em Taiwan começou em 1995, com um palco improvisado montado por dois americanos na praia de Kenting. Em trinta anos, essa semente evoluiu para espécies completamente distintas, como o Spring Scream, o Hohaiyan Rock Festival e o Megaport Festival. Na década de 2020, esta ilha — que tem uma área menor que a dos Países Baixos — realiza mais de 50 festivais de música por ano. Esta escala não pode ser explicada apenas pela demanda do mercado; ela se aproxima de um ritual coletivo: a maneira como uma geração inteira encontrou sua própria voz ao ar livre.**

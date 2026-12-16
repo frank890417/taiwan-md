@@ -1,6 +1,6 @@
 ---
 title: 'Zoológicos e a Ética dos Animais em Exibição'
-description: 'Dos elefantes em jaulas às paredes de águas-vivas do Xpark — Taiwan está redefinindo a relação entre humanos e animais exibidos'
+description: 'A questão dos animais em exibição em Taiwan está passando pela maior revolução de pensamento do último século: desde as exibições em gaiolas de ferro no Zoológico de Yuanshan em 1914, passando pela reforma "sem jaulas" do Zoológico de Hsinchu em 2019, até o debate sobre bem-estar animal gerado pela abertura do Xpark em 2020. Restam apenas dois operadores de exibição de cetáceos em Taiwan, com licenças que expiram em 2026; enquanto a Farglory está se transformando em uma base de santuário para golfinhos, o Núcleo de Conservação de Yehliu reproduziu um pequeno golfinho em 2024, recebendo uma multa de apenas NT$10.000. Desde que as "Regulamentações de Gestão de Exibição de Animais" foram estabelecidas em 2016, há menos de 20 inspetores de bem-estar animal em todo o país, e os animais ainda são considerados "objetos" perante a lei — da prisão à coexistência, um teste sobre como Taiwan trata as vidas que são exibidas.'
 date: 2026-03-18
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     'animais em exibição',
     'bem-estar animal',
     'Xpark',
-    'Zoológico de Taipé',
+    'Zoológico de Taipei',
     'ética animal',
     'Zoológico de Hsinchu',
   ]
@@ -22,10 +22,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/動物園與展演動物倫理.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b076489bbe1ed9ab'
 sourceBodyHash: 'sha256:22cb1d3079c57386'
-translatedAt: '2026-12-13T09:10:16+08:00'
+translatedAt: '2026-12-16T10:24:32.837068+00:00'
 ---
 
 # Zoológicos e a Ética dos Animais em Exibição

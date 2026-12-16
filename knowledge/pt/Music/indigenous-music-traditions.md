@@ -1,15 +1,15 @@
 ---
-title: 'Tradições Musicais dos Povos Indígenas de Taiwan'
-description: 'Explore a rica cultura musical dos 16 povos indígenas de Taiwan, dos cânticos antigos aos instrumentos tradicionais, testemunhando milênios de herança cultural'
+title: 'Tradição musical dos povos indígenas de Taiwan'
+description: "A música dos povos indígenas de Taiwan, desenvolvida por 16 grupos étnicos distintos, baseia-se principalmente em canções folclóricas. O Pasibutbut do povo Bunun produz oito harmônicos através de um coral de quatro vozes, o que chocou a comunidade internacional em 1952, quando o estudioso japonês Takashi Kurosawa o apresentou à UNESCO; a flauta nasal de dois tubos do povo Paiwan só pode ser tocada por homens nobres, e a música de pilão do povo Thao evoluiu de canções de pilagem de painço para uma arte performática. Após a urbanização e a perda de línguas, a revitalização continua até hoje: Abao ganhou o Prêmio Golden Melody de Álbum do Ano de 2020 com o álbum eletrônico integralmente em língua tribal 'kinakaian A Língua da Mãe'. Como berço da família linguística austronésia, a extinção de cada antiga canção folclórica é o silêncio de uma forma única de conhecer o mundo."
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'Povos Indígenas',
-    'Música Tradicional',
-    'Herança Cultural',
-    'Instrumentos',
-    'Festivais',
+    'povos indígenas',
+    'música tradicional',
+    'transmissão cultural',
+    'instrumentos musicais',
+    'festivais',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 12
 translatedFrom: 'Music/台灣原住民音樂傳統.md'
-sourceCommitSha: '0f8fae0ae'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:c9aa499e9c84c71a'
 sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-07-26T17:01:26+08:00'
+translatedAt: '2026-12-16T10:20:23.146403+00:00'
 ---
 
 # Tradições Musicais dos Povos Indígenas de Taiwan
@@ -289,12 +289,12 @@ O Museu Shung Ye de Formosanos Aborígenes em Taipei é um importante ponto de e
 - [Acervo digital do Instituto de Etnologia da Academia Sinica](https://c.iis.sinica.edu.tw/)
 - [Centro de Informação Bibliográfica dos Povos Indígenas de Taiwan](https://tiprc.apc.gov.tw/)
 
-[^1]: Lu Yu-hsiu, _História da Música de Taiwan_, Wu-Nan Culture, 2003, pp. 42–43. Em 1952, Takashi Kurosawa submeteu à UNESCO a gravação do Pasibutbut dos Bunun, desencadeando ampla discussão na etnomusicologia internacional. [Books.com.tw](https://www.books.com.tw/products/0010906148)
+[^1]: [Books.com.tw](https://www.books.com.tw/products/0010906148) — Lu Yu-hsiu, _História da Música de Taiwan_, Wu-Nan Culture, 2003, pp. 42–43. Em 1952, Takashi Kurosawa submeteu à UNESCO a gravação do Pasibutbut dos Bunun, desencadeando ampla discussão na etnomusicologia internacional
 
-[^2]: Ming Li-kuo, _A Beleza da Música dos Povos Indígenas de Taiwan_, Morning Star Publishing, 2006, pp. 88–91. O Pasibutbut é efetivamente a quatro vozes, produzindo através de harmónicos naturais no espectrógrafo o efeito de oito vozes. [Apresentação do autor](https://par.npac-ntch.org/tw/article/author/2656)
+[^2]: [Apresentação do autor](https://par.npac-ntch.org/tw/article/author/2656) — Ming Li-kuo, _A Beleza da Música dos Povos Indígenas de Taiwan_, Morning Star Publishing, 2006, pp. 88–91. O Pasibutbut é efetivamente a quatro vozes, produzindo através de harmónicos naturais no espectrógrafo o efeito de oito vozes
 
-[^3]: Ming Li-kuo, _A Beleza da Música dos Povos Indígenas de Taiwan_, p. 120. A flauta nasal de tubo duplo dos Paiwan era tradicionalmente restrita a homens da nobreza, ligada de perto ao sistema de estratificação do povo. [Apresentação do autor](https://par.npac-ntch.org/tw/article/author/2656)
+[^3]: [Apresentação do autor](https://par.npac-ntch.org/tw/article/author/2656) — Ming Li-kuo, _A Beleza da Música dos Povos Indígenas de Taiwan_, p. 120. A flauta nasal de tubo duplo dos Paiwan era tradicionalmente restrita a homens da nobreza, ligada de perto ao sistema de estratificação do povo
 
-[^4]: Hsu Chang-hui, _Esboço Inicial da História da Música de Taiwan_, Chuan Yin Music Score Publishing, 1991, p. 157. O processo de desenvolvimento da música de pilão dos Thao, de canção de trabalho agrícola a arte performática, está aqui registado. [Sanmin Bookstore](https://www.sanmin.com.tw/product/index/000268139)
+[^4]: [Sanmin Bookstore](https://www.sanmin.com.tw/product/index/000268139) — Hsu Chang-hui, _Esboço Inicial da História da Música de Taiwan_, Chuan Yin Music Score Publishing, 1991, p. 157. O processo de desenvolvimento da música de pilão dos Thao, de canção de trabalho agrícola a arte performática, está aqui registado
 
 [^5]: Conselho dos Povos Indígenas, _Livro Branco da Política de Revitalização Cultural dos Povos Indígenas_, 2019. https://www.cip.gov.tw/

@@ -1,17 +1,17 @@
 ---
-title: 'Termas e Energia Geotérmica de Taiwan'
-description: 'Da usina geotérmica que falhou há 30 anos à única hokutolita do mundo: como uma ilha transformou o fogo subterrâneo em cura e energia verde'
+title: 'Fontes termais e energia geotérmica de Taiwan'
+description: 'Taiwan tem a maior densidade de fontes termais do mundo, com 128 fontes termais em toda a ilha, e possui o único mineral entre os mais de 4.000 minerais globais nomeado com um toponímico de Taiwan: a "beitouita". A usina geotérmica de Chingshui, construída em 1981, foi desativada em 1993 devido à incrustação nas tubulações; após quase 30 anos de inatividade, foi reativada em 2021 com 4,2 MW, tornando-se a maior usina geotérmica de Taiwan. A fonte termal Asahi na Ilha Verde é uma das apenas três fontes termais submarinas do mundo. As reservas geotérmicas somam cerca de 30 GW, com menos de 1% atualmente desenvolvido. Da sabedoria curativa dos povos indígenas à esperança de energia verde na era do carbono zero, o diálogo centenário desta ilha com o fogo subterrâneo continua a ser escrito.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Termas',
-    'Geração de energia geotérmica',
-    'Hokutolita',
-    'Termas Asahi de Green Island',
-    'Usina Geotérmica de Chingshui',
-    'Ciências geológicas',
-    'Cultura de termas',
+    'Fontes termais',
+    'Energia geotérmica',
+    'Beitouita',
+    'Fonte termal Asahi da Ilha Verde',
+    'Usina geotérmica de Chingshui',
+    'Geologia',
+    'Cultura das fontes termais',
   ]
 subcategory: '地質與地熱'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣溫泉與地熱.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:5616eb944eda27e1'
 sourceBodyHash: 'sha256:9f12a58ad47b2325'
-translatedAt: '2026-12-02T12:59:31.900491+00:00'
+translatedAt: '2026-12-16T10:29:12.768258+00:00'
 ---
 
 # Termas e Energia Geotérmica de Taiwan

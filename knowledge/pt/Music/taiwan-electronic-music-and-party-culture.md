@@ -1,16 +1,16 @@
 ---
-title: 'Música eletrônica e cultura de festas em Taiwan: do rave underground ao palco internacional'
-description: 'Do rave da década de 1990 aos festivais como Road to Ultra, como a música eletrônica de Taiwan evoluiu do underground para o mainstream, gerando DJs internacionais e selos independentes'
+title: 'Música Eletrônica e Cultura de Festas em Taiwan: Do Rave Underground ao Palco Internacional'
+description: 'A história da cena de música eletrônica em Taiwan é um processo de trinta anos de transição do underground para o palco internacional: em 1995, ocorreu o primeiro rave ao ar livre no canal de irrigação Erzhong; em 1998, surgiu a icônica discoteca TeXound, que acabou fechando em 2003 devido às intensas inspeções policiais, separando as cenas underground e comercial. Em 2017, o Looptopia tornou-se o primeiro festival de música eletrônica local de vários dias e palcos em Taiwan, atraindo 32 mil pessoas em sua primeira edição; DJs como Sonia Calico e RayRay apresentam-se no exterior e participam de competições, Meuko! Meuko! ganha atenção internacional com eletrônica experimental, e o vocabulário local da "música eletrônica taiwanesa" continua a evoluir.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'música eletrônica',
-    'rave',
-    'cultura de festas',
+    'Música Eletrônica',
+    'Rave',
+    'Cultura de Festas',
     'DJ',
-    'festival de música eletrônica',
-    'música underground',
+    'Festival de Música Eletrônica',
+    'Música Underground',
   ]
 subcategory: '電子與實驗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣電子音樂與派對文化.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:f8d93a4a9320d691'
 sourceBodyHash: 'sha256:2195da25b78144be'
-translatedAt: '2026-11-17T23:19:06.029838+00:00'
+translatedAt: '2026-12-16T10:38:27.805260+00:00'
 ---
 
 # Música eletrônica e cultura de festas em Taiwan: do rave underground ao palco internacional

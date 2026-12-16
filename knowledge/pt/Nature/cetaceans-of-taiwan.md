@@ -1,18 +1,18 @@
 ---
-title: 'Os Cetáceos de Taiwan'
-description: 'Habitat de um terço das espécies de cetáceos do mundo — da caça às baleias de outrora à observação de baleias de hoje, como Taiwan se tornou um centro de pesquisa em ecologia marinha?'
+title: 'Os cetáceos de Taiwan'
+description: 'Taiwan, cercada por mar por todos os lados, tem 33 espécies de cetáceos registradas em suas águas circundantes, representando cerca de um terço das mais de 90 espécies globais: a corrente Kuroshio no leste nutre os cachalotes de mergulho profundo, enquanto a plataforma continental no oeste é o lar do golfinho-branco-chinês, criticamente ameaçado, conhecido como "peixe Mazu"; estima-se que a população total seja de apenas 45 a 50 indivíduos. Desde 1913, quando os japoneses iniciaram a caça comercial de baleias, até 1981, quando foi proibida sob pressão internacional, passando por 1990, quando os cetáceos foram listados como espécies protegidas, até 1997, quando o primeiro barco de observação de baleias, o "Hai Ching", fez sua viagem inaugural, a atitude desta ilha em relação aos cetáceos está mudando da exploração do mar para a aproximação e a proteção.'
 date: 2026-03-19
 category: 'Nature'
 tags:
   [
     'Taiwan',
     'cetáceos',
-    'mar',
+    'oceano',
     'natureza',
     'conservação',
     'observação de baleias',
     'golfinho-branco-chinês',
-    'Corrente de Kuroshio',
+    'Corrente Kuroshio',
   ]
 subcategory: '野生動物'
 author: '海女'
@@ -23,10 +23,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/臺灣的鯨豚.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:25aeb2d906c8c30f'
 sourceBodyHash: 'sha256:de417ec564a13cee'
-translatedAt: '2026-10-21T12:32:46+08:00'
+translatedAt: '2026-12-16T10:42:32.935210+00:00'
 ---
 
 # Os Cetáceos de Taiwan

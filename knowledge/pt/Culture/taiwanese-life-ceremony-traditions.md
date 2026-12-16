@@ -1,28 +1,29 @@
 ---
-title: 'Cerimônias de casamento, funeral, celebrações e ritos de passagem em Taiwan'
-description: 'Dos doze presentes de noivado à cultura dos banquetes de rua, uma exploração de como os ritos de passagem taiwaneses encontram equilíbrio entre tradição e modernidade'
+title: 'Casamentos, Funerais e Rituais de Passagem em Taiwan'
+description: "O lado social de Taiwan através dos envelopes vermelhos e brancos, usando rituais para marcar as fases da vida: o ritual 'Zhuazhou' ao completar um ano, a celebração de 16 anos no dia 7 do sétimo mês lunar em Tainan, os doze ritos do noivado, os banquetes tradicionais (Yencho) e os rituais fúnebres. Os costumes baseiam-se principalmente na cultura Hoklo, integrando tradições Hakka, indígenas e de comunidades de fora da província; a taxa de cremação já ultrapassa 90%, as diretivas antecipadas tornaram-se comuns desde a década de 1990, e os banquetes tradicionais popularizaram-se nos anos 1970 com o boom econômico. Por trás dos valores dos envelopes vermelhos (Hongbao), esconde-se um cálculo social que todos compreendem. Estes rituais são a porta de entrada para entender as relações interpessoais em Taiwan: as formas podem simplificar-se, mas os laços sociais e a ética permanecem eternos."
 date: 2026-03-18
-category: 'pt'
+category: 'Culture'
 tags:
   [
-    'casamentos',
-    'funerais',
-    'ritos de passagem',
-    'cultura dos banquetes de rua',
-    'costumes tradicionais',
-    'transformação moderna',
+    'Casamento',
+    'Funeral',
+    'Rituais de Passagem',
+    'Cultura de Banquetes Tradicionais',
+    'Costumes Tradicionais',
+    'Transformação Moderna',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
+difficulty: 'beginner'
+readingTime: 14
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
-readingTime: 14
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-07-18T18:57:47+08:00'
+translatedAt: '2026-12-16T10:03:17.292552+00:00'
 ---
 
 # Cerimônias de casamento, funeral, celebrações e ritos de passagem em Taiwan

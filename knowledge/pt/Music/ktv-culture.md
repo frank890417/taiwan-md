@@ -1,17 +1,17 @@
 ---
-title: "Cultura de KTV em Taiwan: da Hao-le-ti e Ch'ien-kuei à evolução da socialização em salas privadas"
-description: "Explora a história da cultura de KTV em Taiwan, desde o karaokê introduzido do Japão até a cultura de salas privadas localizada, a era de competição entre Hao-le-ti e Ch'ien-kuei, como os rankings de músicas mais pedidas se tornaram indicadores da cultura pop, e os desafios de transformação da indústria pós-pandemia"
+title: 'Cultura KTV de Taiwan: do Holiday e Cashbox à evolução social das salas privadas'
+description: 'A cultura única de socialização em salas privadas de Taiwan, o karaokê foi introduzido do Japão nos anos 1980, a Cashbox começou em 1989 na Rua Linsen Norte, a Holiday estabeleceu em 1993 o modelo de cadeia de salas privadas com cobrança por hora, no final dos anos 1990 havia mais de 200.000 salas em toda Taiwan, com faturamento anual superior a NT$ 50 bilhões, a credibilidade das paradas de músicas solicitadas superava até as paradas de vendas de discos, influenciando as estratégias de produção das gravadoras. Em 2019, as duas gigantes anunciaram fusão, em 2020 a pandemia de COVID-19 atingiu duramente o setor, as empresas voltaram-se para modelos híbridos e digitalização. O KTV em Taiwan funciona mais como um "amortecedor social", a necessidade de se expressar através da música não será substituída por plataformas de streaming.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'cultura de KTV',
-    'karaokê',
-    'Hao-le-ti',
-    "Ch'ien-kuei",
-    'cultura de salas privadas',
-    'música pop',
-    'cultura social',
+    'Cultura KTV',
+    'Karaokê',
+    'Holiday',
+    'Cashbox',
+    'Cultura de salas privadas',
+    'Música pop',
+    'Cultura social',
   ]
 subcategory: '音樂產業'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 readingTime: 12
 translatedFrom: 'Music/台灣KTV文化.md'
-sourceCommitSha: 'db2633671'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:ca4313d4abe8702e'
 sourceBodyHash: 'sha256:8fefb63f4d82855d'
-translatedAt: '2026-07-28T19:24:16+08:00'
+translatedAt: '2026-12-16T10:09:38.425243+00:00'
 ---
 
 # Cultura de KTV em Taiwan: da Hao-le-ti e Ch'ien-kuei à evolução da socialização em salas privadas
