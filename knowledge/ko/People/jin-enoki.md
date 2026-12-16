@@ -1,30 +1,30 @@
 ---
-title: '김(금침구): 대만 거주 한국인 크리에이터'
-description: '백만 규모 도달로 ‘대만의 한국인’을 헤드라인이 아닌 일상 시청 콘텐츠로 바꿨다.'
+title: '금침고'
+description: "대만에 거주하는 한국 국적의 유튜버로, '한국이 금침고' 채널을 운영하며 소속사나 에이전시 시스템에 의존하지 않고 장기간 중국어로 언어, 음식, 대인 상호작용을 생활 서사로 풀어내 '대만 속 한국인'을 단발성 뉴스 서사에서 지속적으로 업데이트되는 콘텐츠 유형으로 변화시켰다. 2026년 4월 싱글 〈아진가〉를 발표해 긴 빨간불, 영수증 복권 꽝 등 대만에서의 '소소한 멘붕'을 댄스곡에 담아냈으며, 《자유시보》가 '대만 생존 가이드'라는 제목으로 보도해 일상 경험으로 대만을 이해하는 행보를 이어갔다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '팝 문화',
-    '김',
-    '금침구',
+    '유행 인물',
+    '금침고',
     '한국',
     '유튜버',
-    '대만 한국인',
+    '대만 거주 한국인',
     '뉴미디어',
     '대만',
   ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/金針菇.md'
+lastHumanReview: false
 readingTime: 9
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/金針菇.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: '2026-05-17T05:33:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-16T20:59:19.301988+00:00'
 ---
 
 > **30초 요약:** 김(통칭 ‘금침구’)은 구장 한국 서포트가 아니다——원거리 크리에이터다. 중국어로 대만 생활을 기록해 ‘대만의 한국인’을 정주행 가능한 장르로 만들었고, 단일 영상·이벤트를 넘어선 영향력을 가진다.
