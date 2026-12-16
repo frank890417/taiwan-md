@@ -1,16 +1,16 @@
 ---
-title: 'Thiên tai Morakot: Nhà đã xây xong, nhưng gia đình khi nào mới trở về?'
-description: 'Thảm họa bão năm 2009 không chỉ phá hủy các ngôi làng mà còn buộc Đài Loan phải suy ngẫm lại mối quan hệ giữa an toàn, tái định cư, đất đai và sự tham gia của dân tộc bản địa.'
+title: 'Thiên tai bão Morakot: Nhà đã xây xong, khi nào mới về được nhà?'
+description: 'Cơn bão gây thiệt hại nặng nề cho Taiwan, vào ngày 8 tháng 8 năm 2009 bão Morakot mang lại lượng mưa cực đoan, gây ra lũ lụt, dòng bùn đất và sạt lở đất tại vùng núi phía Nam và phía Đông, thôn Siaolin có 407 người thiệt mạng. Sau thiên tai, tái thiết được thúc đẩy bằng điều luật đặc biệt, tính đến tháng 4 năm 2021 có 43 khu đất nhà ở vĩnh viễn, 3.583 hộ; trong đó 2.379 hộ đồng bào bản địa di cư về nhà ở vĩnh viễn vừa ly hiểm vừa ly hương, chiếm 85%. Nhà ở hoàn thành không tự động khôi phục lại sinh kế, văn hóa và quan hệ bộ lạc, cũng để lại câu hỏi cốt lõi: an toàn do ai định nghĩa, nhà do ai quyết định.'
 date: 2026-08-16
 category: 'History'
 subcategory: '社會與日常史'
 tags:
   [
-    'Thiên tai Morakot',
-    'Thảm họa lũ lụt 8/8',
-    'Tái thiết sau thảm họa',
-    'Dân tộc bản địa',
-    'Làng Tiểu Lâm',
+    'Thiên tai bão Morakot',
+    'Thiên tai 8/8',
+    'Tái thiết sau thiên tai',
+    'Đồng bào bản địa',
+    'Thôn Siaolin',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/莫拉克風災.md'
-sourceCommitSha: '67688b3a5'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:a825535e058db34c'
 sourceBodyHash: 'sha256:6d1c9d9b4f9dd53e'
-translatedAt: '2026-09-14T00:53:30+08:00'
+translatedAt: '2026-12-16T03:26:46.629348+00:00'
 ---
 
 Ngày 8 tháng 8 năm 2009, bão Morakot mang đến lượng mưa cực lớn, gây ra lũ lụt, sạt lở đất và sụt lún liên tiếp tại các vùng núi phía Nam và Đông. Làng Tiểu Lâm bị vùi lấp bởi một vụ sạt lở đất từ Núi Hiến Độ; báo cáo tái thiết chính thức được lưu trữ trong cơ sở dữ liệu hành chính ghi nhận 407 người thiệt mạng tại làng Tiểu Lâm[^1].

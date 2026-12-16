@@ -1,25 +1,26 @@
 ---
 title: 'Thời kỳ Nhật trị'
-description: 'Từ 1895–1945, Nhật Bản cai trị Đài Loan 50 năm, mang lại toàn diện hiện đại hóa và quản lý có hệ thống, đồng thời thực hiện chính sách đồng hóa, tác động sâu sắc tới phát triển xã hội Đài Loan'
+description: 'Lịch sử Nhật Bản cai trị Đài Loan, trong 50 năm từ năm 1895 đến năm 1945, Phủ Tổng đốc đã thiết lập sự kiểm soát thuộc địa thông qua Luật Lục Tam, hệ thống cảnh sát và chế độ Bảo giáp, đồng thời thúc đẩy xây dựng tuyến đường sắt xuyên đảo, hệ thống mương thủy lợi Gia Nam Đại Chấn và giáo dục trường công học. Năm 1908, toàn bộ tuyến đường sắt được thông xe; hệ thống mương Gia Nam Đại Chấn đã tưới tiêu cho 15 vạn héc-ta đất nông nghiệp; tỷ lệ trẻ em trong độ tuổi đi học tăng từ mức chưa đầy 5% thời kỳ đầu lên khoảng 71% vào năm 1944. Các phong trào kháng chiến bao gồm thỉnh nguyện nghị viện, khai sáng văn hóa và đấu tranh vũ trang chống Nhật trong Sự kiện Vụ Xã. Sau năm 1937, phong trào Hoàng dân hóa được triển khai sâu rộng hơn về ngôn ngữ, họ tên và tín ngưỡng. Di sản hiện đại hóa luôn đan xen với sự bóc lột thuộc địa, để lại sự căng thẳng phức tạp giữa thế hệ nói tiếng Nhật và bản sắc tộc người thời hậu chiến.'
 date: 2026-03-17
 category: 'History'
-tags: ['Lịch sử', 'Cai trị Nhật Bản', 'Hiện đại hóa', 'Phong trào Nhân dân hoá']
+tags:
+  ['Lịch sử', 'Nhật Bản thống trị', 'Hiện đại hóa', 'Phong trào Hoàng dân hóa']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: true
 lastVerified: 2026-03-19
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/government-general-building-taihoku.webp'
 imageCredit: '臺灣教育會（《臺灣寫真大觀》） / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Government-General_Building_in_Taihoku.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:ab038fc6af555335'
 sourceBodyHash: 'sha256:c1f42478c12060a3'
-translatedAt: '2026-11-18T15:46:40.156680+00:00'
+translatedAt: '2026-12-16T04:12:19.857662+00:00'
 ---
 
 # Thời kỳ Nhật trị

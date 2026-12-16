@@ -1,17 +1,17 @@
 ---
-title: 'Bí ẩn tính toán trực giác của các cô bán cơm tự chọn'
-description: 'Nhà hàng cơm tự chọn đầu tiên của Đài Loan năm 1962 chỉ tồn tại hai năm, nhưng kỹ thuật định giá bằng trực giác mà nó để lại vẫn là kỹ năng con người mà AI khó sao chép nhất ngày nay'
+title: 'Khả năng ước lượng giá bí ẩn của cô bán cơm tự chọn'
+description: "Nghệ thuật định giá bằng mắt thường ở góc phố, biến một đĩa cơm thành sự tính toán tức thì của kinh nghiệm, quan sát và phán đoán xã hội. Năm 1962, 'Nhà hàng nhanh đầu tiên tại Đài Bắc' khai trương với giá niêm yết rõ ràng, tự lấy khay; năm 1964 đã đóng cửa do cải tạo tòa nhà. Năm 2021, nghiên cứu dùng 6 mô hình AI nhận diện 22 món ăn, độ chính xác đạt 96,3%, mỗi ảnh chỉ 0,108 giây, nhưng vẫn không thể định giá. Cô bán cơm nhìn độ dẻo, lượng dầu, tỷ lệ thịt nhìn thấy và cách gắp rau, cũng cân nhắc hoàn cảnh của khách quen, học sinh, khiến công nghệ khó sao chép không chỉ là sự ước lượng, mà là nhân tình và định kiến trong tích tắc 0,5 giây đó."
 date: 2026-03-22
 category: 'Society'
 tags:
   [
-    'cơm tự chọn',
-    'cuộc sống hàng ngày',
-    'trí tuệ nhân tạo',
-    'logic mờ',
-    'văn hóa Đài Loan',
-    'văn hóa ẩm thực',
-    'triết học công nghệ',
+    'Cơm tự chọn',
+    'Đời thường',
+    'Trí tuệ nhân tạo',
+    'Logic mờ',
+    'Văn hóa Đài Loan',
+    'Văn hóa ẩm thực',
+    'Triết học kỹ thuật',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,156 +21,150 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/自助餐阿姨的謎之目測精算能力.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c40e9256e5031f97'
 sourceBodyHash: 'sha256:b933f7d83c83a92f'
-translatedAt: '2026-09-19T23:21:34.548657+00:00'
+translatedAt: '2026-12-16T04:21:28.776426+00:00'
 ---
 
-# Bí ẩn tính toán trực giác của các cô bán cơm tự chọn
+# Khả năng định giá ước lượng thị giác bí ẩn của các cô bác buffet
 
-Nhà hàng cơm tự chọn đầu tiên của Đài Loan năm 1962 chỉ tồn tại hai năm, nhưng kỹ thuật định giá bằng trực giác mà nó để lại vẫn là kỹ năng con người mà AI khó sao chép nhất ngày nay
-
----
-
-> **Tóm tắt 30 giây:** Việc định giá bằng trực giác của các cô bán cơm tự chọn không phải là hô giá bừa bãi, mà là một hệ thống ra quyết định thời gian thực kết hợp kinh nghiệm, khả năng quan sát và phán đoán xã hội.
-> Mặc dù AI đã đạt được độ chính xác nhận dạng thực phẩm 96,3%, nhưng vẫn không thể sao chép được logic định giá động của các cô xem xét "ngoại hình khách hàng", "cách cầu thực phẩm", "mật độ dầu".
-> Đây là một hệ thống định giá mờ của con người phức tạp hơn máy học.
+Nhà hàng buffet đầu tiên của Đài Loan năm 1962 chỉ tồn tại hai năm, nhưng kỹ thuật định giá bằng thị giác mà nó để lại cho đến nay vẫn là kỹ năng của con người mà AI khó sao chép nhất.
 
 ---
 
-## Một điểm khởi đầu bị lãng quên
+> **Tóm tắt 30 giây:** Việc các cô bác buffet định giá bằng thị giác không phải là báo giá tùy tiện, mà là một hệ thống quyết định tức thì dung hợp kinh nghiệm, quan sát và phán đoán xã hội.
+> Dù AI đã đạt độ chính xác 96,3% trong nhận diện thức ăn, nhưng vẫn không thể sao chép logic định giá động mà các cô bác cân nhắc như "nhân relative khách", "cách lấy đồ ăn", "mật độ dầu mỡ".
+> Đây là một bộ "hệ thống định giá mờ của con người" phức tạp hơn học máy.
 
-Tháng 6 năm 1962, số 52 đường Quản Tiền, "Nhà hàng Nhanh Đơn Đài Bắc Đầu Tiên" chính thức khai trương. 150 chỗ ngồi, giá niêm yết, tự lấy khay, dụng cụ ăn tiệt trùng — nhà hàng thử nghiệm do Cục Vật Tư Tỉnh Đài Loan tài trợ, đây là điểm khởi đầu của văn hóa cơm tự chọn Đài Loan.
+## Một điểm xuất phát bị lãng quên
 
-Nhưng nó chỉ tồn tại chưa đầy hai năm. Tháng 2 năm 1964, nó đóng cửa do xây dựng lại tòa nhà.
+Tháng 6 năm 1962, số 52 đường Quán Tiền, 「Đài Bắc Thứ Nhất Tốc Giản Nhà Hàng」 chính thức khai trương. 150 chỗ ngồi, niêm yết giá rõ ràng, tự lấy khay, dụng cụ ăn uống tiệt trùng — nhà hàng thử nghiệm này do Cục Vật Tư Tỉnh Đài Loan tài trợ, là điểm khởi đầu của văn hóa tự phục vụ tại Đài Loan.
 
-Tuy nhiên, hạt giống được mầm của nhà hàng sống ngắn ngủi này vẫn nảy mầm trong hàng chục ngàn nhà hàng cơm tự chọn trên khắp Đài Loan ngày nay. Chỉ là, có một thứ không đúng trong quá trình tiến hóa: **giá niêm yết không còn nhìn thấy được, thay vào đó là một hệ thống định giá bằng trực giác bí ẩn.**
+Nhưng nó chỉ tồn tại được chưa đầy hai năm. Tháng 2 năm 1964, vì cải tạo tòa nhà mà đóng cửa.
 
-> **📝 Ghi chú của người cura**
-> Nhà hàng cơm tự chọn đầu tiên của Đài Loan năm 1962 có giá niêm yết, nhưng những nhà hàng cơm tự chọn ngày nay lại từ bỏ đặc điểm "hiện đại hóa" này. Đây là sự thoái bộ của công nghệ, hay tiến hóa của văn hóa?
+Tuy nhiên, những hạt giống mà nhà hàng ngắn ngày này gieo trồng, đến nay vẫn nảy mầm tại hàng chục ngàn quán tự phục vụ khắp Đài Loan. Chỉ có một thứ đã lệch lạc trong quá trình tiến hóa: **niêm yết giá rõ ràng đã biến mất, thay vào đó là một hệ thống định giá bằng mắt đoán bí ẩn.**
 
-Nếu bạn hỏi một cô bán cơm tự chọn: "Chị tính như thế nào?", cô ấy sẽ nói: "Nhìn quen rồi thì biết."
+> **📝 Ghi chú của người bảo tàng**
+> Năm 1962, quán tự phục vụ đầu tiên của Đài Loan có niêm yết giá rõ ràng, nhưng các quán tự phục vụ ngày nay lại bỏ qua đặc trưng 「hiện đại hóa」 này. Đây là sự lùi bước của kỹ thuật, hay là sự tiến hóa của văn hóa?
 
-Nhưng cái "nhìn quen rồi" này, thực ra là bộ kỹ năng chuyên môn cuối cùng của con người không thể được AI sao chép hoàn toàn.
+Nếu bạn hỏi một cô bán tự phục vụ: 「Chị tính thế nào?」 Cô ấy sẽ nói: 「Xem thói quen là biết.」
+
+Nhưng cái 「xem thói quen」 này, thực ra là bộ kỹ năng chuyên nghiệp cuối cùng của con người mà AI không thể sao chép hoàn toàn.
 
 ---
 
-## Khi AI gặp cơm tự chọn: 96,3% so với trực giác con người
+## Khi AI gặp tự chọn: 96,3% so với trực giác con người
 
-Năm 2021, các học giả Đài Loan đã công bố một bài báo với tiêu đề "Framework of Visual Checkout System Using Convolutional Neural Networks for Bento Buffet". Đội sử dụng sáu mô hình AI như AlexNet, VGG16, ResNet50 để huấn luyện nhận dạng 22 loại thực phẩm cơm tự chọn.
+Năm 2021, các học giả Đài Loan đã công bố một bài báo, tiêu đề là «Khung hệ thống thanh toán trực quan cho cơm hộp tự chọn sử dụng mạng nơ-ron tích chập». Nhóm nghiên cứu đã dùng sáu mô hình AI như AlexNet, VGG16, ResNet50 để huấn luyện nhận dạng 22 món ăn tự chọn.
 
-Kết quả cuối cùng: **độ chính xác 96,3%, thời gian nhận dạng mỗi hình ảnh 0,108 giây**.
+Kết quả cuối cùng: **độ chính xác 96,3%, thời gian nhận dạng mỗi ảnh 0,108 giây**.
 
-Nghe có vẻ ấn tượng? Nhưng nhóm nghiên cứu đã thừa nhận một vấn đề: "Những nghi ngờ của khách hàng đối với tính toán giá cả" vẫn không thể giải quyết được.
+Nghe có vẻ ấn tượng? Nhưng nhóm nghiên cứu thừa nhận một vấn đề: «Sự hoài nghi của khách hàng đối với tính toán giá格» vẫn chưa thể giải quyết.
 
-Tại sao? Bởi vì AI chỉ có thể làm "nhận dạng thực phẩm", không thể làm "phán đoán giá".
+Tại sao? Vì AI chỉ có thể làm «nhận dạng thức ăn», không thể làm «phán định giá格».
 
 > **💡 Bạn có biết không**
-> Nghiên cứu này sử dụng 22 loại thực phẩm, 2.025 hình ảnh huấn luyện, và vẫn cần ánh sáng cố định, chia khay chuẩn hóa. Nhưng trong nhà hàng cơm tự chọn thực tế, các cô phải đối mặt với: vô số biến thể thực phẩm, cách cầu thực phẩm tùy ý, điều kiện ánh sáng khác nhau — và quan trọng nhất, **nền tảng xã hội khác nhau của mỗi khách hàng**.
+> Nghiên cứu này sử dụng 22 món ăn, 2.025 ảnh huấn luyện, còn cần ánh sáng cố định, khay ăn chuẩn hóa phân lô. Nhưng trong cửa hàng tự chọn thực tế, cô phục vụ phải đối mặt với: vô số biến thể món ăn, cách gắp ăn tùy tiện, điều kiện ánh sáng khác nhau — và quan trọng nhất, **bối cảnh xã hội khác nhau của từng khách hàng**.
+
+## Thuật toán «đa biến số thời gian thực» của cô bán cơm
+
+Bạn tưởng cô đang cân nặng, thực ra cô đang chạy một cây quyết định phức tạp:
+
+### Biến số 1: Phân tích trạng thái thức ăn
+
+- **Độ xốp/chặt của cơm**: Cơm xốp trông nhiều, cơm chặt nặng hơn
+- **Lượng dầu trong món ăn**: Nhiều dầu thể tích nở ra, nhưng mật độ dinh dưỡng cao
+- **«Cảm giác hiện diện» của thịt**: Không phải trọng lượng, là tỷ lệ chiếm diện tích thị giác
+- **Kỹ thuật chồng chất**: Có cố ý tạo khoảng trống không, có ép chặt không
+
+### Biến số 2: Quan sát hành vi khách
+
+- **Cách gắp món**: Khách mới ngại ngùng gắp, khách cũ khéo léo chồng cao
+- **Giao tiếp ánh mắt**: Nhìn thẳng thể hiện tự tin, né tránh thể hiện tâm lý tội lỗi
+- **Phán đoán trang phục**: Sinh viên? Nhân viên văn phòng? Khách du lịch?
+
+### Biến số 3: Điều chỉnh động lực xã hội
+
+- **Ưu đãi khách quen**: «Tính NT$80 cho bạn thôi»
+- **Thương cảm sinh viên**: Tự động giảm NT$10–20
+- **Phạt tham lam**: Gắp quá đầy thu thêm «phí kỹ thuật»
+
+> **⚠️ Góc nhìn gây tranh cãi**
+> Logic định giá «tùy người» này thực chất mang định kiến xã hội rõ rệt. Cùng một lượng món, người mặc vest và người dép lê có thể bị tính giá khác nhau. Nhưng đó chính là cách vận hành thực tế của xã hội loài người — một hệ thống «bất công» đầy cảm xúc, định kiến, lòng trắc ẩn.
 
 ---
 
-## "Thuật toán thời gian thực đa biến" của các cô
+## Tính nhất quán mờ: Kỹ thuật thần thánh AI không làm được
 
-Bạn tưởng cô ấy đang xem trọng lượng, nhưng thực ra cô ấy đang chạy một cây quyết định phức tạp:
+Điều kỳ diệu nhất là, cùng một cô dì đối với cùng một phần lượng sẽ đưa ra giá "gần như nhau" — thường rơi trong khoảng ±10 NT$.
 
-### Biến số 1: Phân tích trạng thái thực phẩm
+Loại năng lực này gọi là "Hệ thống định giá mờ phiên bản con người" (Human Fuzzy Pricing System). Cô ấy không thực hiện tính toán chính xác, mà đang làm **nhận diện mẫu** + **phán đoán bối cảnh**.
 
-- **Độ lỏng của cơm**: Cơm xốp có vẻ nhiều, cơm ép chặt nặng hơn
-- **Hàm lượng dầu của món ăn**: Dầu nhiều thể tích giãn nở, nhưng mật độ dinh dưỡng cao
-- **"Sự hiện diện" của thịt**: Không phải trọng lượng, mà là tỉ lệ trực quan
-- **Kỹ thuật xếp chồng**: Có cố ý để trống hay không, có nén chặt hay không
+Nhà robot học của MIT Rodney Brooks từng nói: "Thường thức của con người, là thứ AI khó sao chép nhất." Việc định giá của các cô dì tại quán tự chọn chính là minh chứng tốt nhất —她们 dùng không phải là toán học, mà là "thường thức xã hội".
 
-### Biến số 2: Quan sát hành vi khách hàng
+### Sự khác biệt gốc rễ giữa con người và AI
 
-- **Cách cầu thực phẩm**: Khách mới lịch sự cầu, người có kinh nghiệm xếp cao một cách kỹ thuật
-- **Tiếp xúc mắt**: Nhìn thẳng cho thấy lý trí tự tin, tránh tránh cho thấy tò mò
-- **Đánh giá ăn mặc**: Học sinh? Nhân viên văn phòng? Du khách?
-
-### Biến số 3: Chỉnh sửa động xã hội
-
-- **Chiết khấu khách quen**: "Tính 80.000 đồng cho bạn thôi"
-- **Thương hại học sinh**: Tự động giảm giá 10.000-20.000 đồng
-- **Phạt tham lam**: Cầu quá đầy thì tính thêm "phí kỹ thuật"
-
-> **⚠️ Quan điểm tranh cãi**
-> Logic định giá "khác nhau tùy người" này, thực ra mang những thiên kiến xã hội rõ ràng. Cùng một lượng thực phẩm, người mặc vest và người mặc dép có thể bị tính giá khác nhau. Nhưng đây chính là cách hoạt động thực sự của xã hội con người — một hệ thống "bất công" đầy cảm xúc, định kiến, lòng trắc ẩn.
+| Cô dì con người               | Hệ thống AI                                          |
+| ----------------------------- | ---------------------------------------------------- |
+| Logic mờ + Phán đoán xã hội   | Nhận diện chính xác + Quy tắc cố định                |
+| Xem xét "ai" đang mua         | Chỉ xem "cái gì" được mua                            |
+| Điều chỉnh động theo bối cảnh | Cần huấn luyện lại                                   |
+| Tích lũy 30 năm kinh nghiệm   | Cần hàng nghìn hình ảnh được gán nhãn                |
+| Đưa giá trong 0,5 giây        | Nhận diện trong 0,108 giây, nhưng không thể định giá |
 
 ---
 
-## Nhất quán mờ: Thần kỹ mà AI không thể làm được
+## Khi buffet trở thành lũy thép cuối cùng của con người
 
-Điều kỳ diệu nhất là, cùng một cô với cùng khối lượng sẽ có giá "xấp xỉ" — thường rơi vào khoảng ±10.000 đồng.
+Amazon Go, siêu thị vô nhân, quét mã đặt món — ngành bán lẻ đang bị AI tiếp quản. Nhưng các quán buffet vẫn cần «con người».
 
-Khả năng này được gọi là "Hệ thống định giá mờ phiên bản con người" (Human Fuzzy Pricing System). Cô ấy không phải đang làm tính toán chính xác, mà đang làm **nhận dạng mẫu** + **phán đoán bối cảnh**.
+Không phải vì công nghệ lạc hậu, mà vì cốt lõi của buffet không phải là «bán thức ăn», mà là «bán sự linh hoạt».
 
-Nhà khoa học robot MIT Rodney Brooks từng nói: "Lẽ thường của con người là thứ mà AI khó sao chép nhất." Định giá của các cô bán cơm tự chọn là minh chứng tốt nhất — họ không sử dụng toán học, mà là "lẽ thường xã hội".
+> **📊 Nguồn số liệu**
+> Theo thống kê Bộ Kinh tế, số lượng cửa hàng chuỗi dịch vụ ăn uống tại Đài Loan tăng từ 28.800 cửa năm 2015 lên 32.800 cửa năm 2020, nhưng các quán buffet truyền thống vẫn duy trì ở góc phố ngõ ngách, không bị thay thế bởi mô hình chuỗi hóa hay tự động hóa.
 
-### Sự khác biệt cơ bản giữa con người vs AI
+Trong logic định giá của cô bán hàng, bao gồm:
 
-| Cô bán cơm con người        | Hệ thống AI                                          |
-| --------------------------- | ---------------------------------------------------- |
-| Logic mờ + phán đoán xã hội | Nhận dạng chính xác + quy tắc cố định                |
-| Xem xét "ai" đang mua       | Chỉ nhìn "cái gì" được mua                           |
-| Điều chỉnh động bối cảnh    | Cần huấn luyện lại                                   |
-| Tích lũy 30 năm kinh nghiệm | Cần hàng nghìn hình ảnh được ghi chú                 |
-| Định giá trong 0,5 giây     | Nhận dạng trong 0,108 giây, nhưng không thể định giá |
+**Trái tim thương người** (học sinh rẻ hơn một chút)
+**Cảm giác công bằng** (người tham lam thu thêm một chút)
+**Tình người** (khách quen tính giá rẻ)
+**Trí tuệ sinh tồn** (khách du lịch giá bình thường)
 
----
-
-## Khi cơm tự chọn trở thành pháo đài con người cuối cùng
-
-Amazon Go, siêu thị không nhân viên, quét mã đặt hàng — ngành bán lẻ đang bị AI tiếp quản. Nhưng nhà hàng cơm tự chọn vẫn cần "con người".
-
-Không phải vì công nghệ lạc hậu, mà vì cốt lõi của cơm tự chọn không phải là "bán thực phẩm", mà là "bán tính linh hoạt".
-
-> **📊 Nguồn dữ liệu**
-> Theo thống kê của Bộ Kinh tế Đài Loan, số lượng chuỗi nhà hàng tăng từ 28.800 năm 2015 lên 32.800 năm 2020, nhưng các nhà hàng cơm tự chọn truyền thống vẫn duy trì ở góc phố, ngoài phố, chưa bị thay thế bởi chuỗi cửa hàng hoặc tự động hóa.
-
-Logic định giá của các cô bao gồm:
-
-**Lòng trắc ẩn** (học sinh được rẻ hơn)
-**Cảm giác công bằng** (lấy từ người tham lam hơn)
-**Tình cảm con người** (khách quen được tính rẻ)
-**Trí tuệ sinh tồn** (khách du lịch tính giá bình thường)
-
-Những yếu tố nhân tính "không hiệu quả" này, chính xác là những thứ mà AI sẽ không bao giờ học được.
+Những yếu tố nhân văn «không hiệu quả» này, chính là những gì AI sẽ không bao giờ học được.
 
 ---
 
-## Một kỹ thuật sắp biến mất?
+## Một nghề nghệ sắp biến mất?
 
-Có thể bạn sẽ nói: "Định giá mờ này đã lâu rồi đã phải bị loại bỏ, không công bằng và không hiệu quả."
+Có lẽ bạn sẽ nói: «Loại định giá mờ nhạt này lẽ ra đã bị loại bỏ từ lâu, vừa không công bằng lại kém hiệu quả.»
 
-Nhưng hãy tưởng tượng, nếu một ngày tất cả các nhà hàng cơm tự chọn đều chuyển sang quét mã đặt hàng, định giá AI, bạn sẽ nhớ gì?
+Nhưng hãy tưởng tượng, nếu một ngày nào đó tất cả buffet đều chuyển sang quét mã đặt món, AI định giá, bạn sẽ nhớ gì?
 
-**Sẽ nhớ lại 0,5 giây của cái nhìn con người đó.**
+**Sẽ nhớ đến cái nhìn 0,5 giây của con người.**
 
-Trong khoảnh khắc đó, cô ấy không chỉ đang ước tính trọng lượng, mà còn đang đánh giá tình huống của bạn, hiểu nhu cầu của bạn. Cô ấy có thể cho bạn thêm thịt, hoặc có thể lấy từ bạn ít 10.000 đồng.
+Trong khoảnh khắc đó, cô không chỉ ước lượng trọng lượng, mà còn đánh giá hoàn cảnh của bạn, thấu hiểu nhu cầu. Cô có thể cho bạn thêm một chút thịt, cũng có thể thu ít hơn NT$10.
 
-> **✦** "Trong một thế giới bị cai trị bởi thuật toán, những cô bán cơm tự chọn là những người ra quyết định con người cuối cùng."
-
----
-
-## Kết luận: Một thuật toán phức tạp hơn AI
-
-Bạn tưởng cô ấy chỉ hô một số tùy tiện.
-
-Nhưng thực ra trong khoảnh khắc đó, cô ấy đã hoàn thành: một hệ thống ra quyết định thời gian thực kết hợp kinh nghiệm, quan sát, phán đoán xã hội và logic mờ.
-
-Và bạn đứng ở đó, tay cầm cơm hộp, thứ duy nhất bạn có thể làm chỉ là một việc:
-
-"Tốt... cảm ơn chị."
-
-Có lẽ, đây là loại ấm áp cuối cùng không thể được số hóa.
+> **✦** «Trong một thế giới bị thuật toán cai quản, cô bán buffet là người quyết định cuối cùng của loài người.»
 
 ---
+
+## Kết luận: Thuật toán phức tạp hơn AI
+
+Bạn tưởng cô chỉ la hò một con số tùy hứng.
+
+Nhưng thực tế, trong khoảnh khắc đó, cô đã hoàn thành: một hệ thống quyết định tức thời dung hợp kinh nghiệm, quan sát, phán đoán xã hội và logic mờ.
+
+Còn bạn đứng đó, tay cầm hộp cơm, chỉ có thể làm một việc duy nhất:
+
+«Tốt... cảm ơn cô.»
+
+Có lẽ, đó chính là loại sự ấm áp cuối cùng không thể số hóa được.
 
 ## Tài liệu tham khảo
 
-- [Nhà hàng tự chọn sớm nhất ở Đài Loan là gì? Nhà hàng mới mẻ này chỉ tồn tại hai năm](https://udn.com/news/story/120910/8866558) - UDN (United Daily News)
+- [Nhà hàng tự phục vụ đầu tiên của Đài Loan ra đời như thế nào? Năm đó nhà hàng này đổi mới nhưng chỉ hoạt động hai năm](https://udn.com/news/story/120910/8866558) - Liên hợp báo mạng
 - [A Framework of Visual Checkout System Using Convolutional Neural Networks for Bento Buffet](https://pmc.ncbi.nlm.nih.gov/articles/PMC8069312/) - PMC
-- [Thống kê doanh số bán buôn, bán lẻ và ngành ẩm thực](https://www.moea.gov.tw/Mns/dos/bulletin/Bulletin.aspx?kind=8&html=1&menu_id=6727) - Bộ Kinh tế Đài Loan, Bộ phận Thống kê
-- [Máy quét thực phẩm AI có thể chuyển đổi ảnh điện thoại thành phân tích dinh dưỡng](https://tibia.org.tw/2025/03/25/ai-food-scanner-turns-phone-photos-into-nutritional-analysis/) - TiBIA (Hội Đổi mới Sinh học Đài Loan)
-- [Dùng AI thay thế mắt — để sản xuất thực phẩm vừa nhanh vừa chính xác!](https://www.digiknow.com.tw/knowledge/651a24c69b429) - DigiKnow
+- [Thống kê doanh thu bán buôn, bán lẻ và dịch vụ ăn uống](https://www.moea.gov.tw/Mns/dos/bulletin/Bulletin.aspx?kind=8&html=1&menu_id=6727) - Cục Thống kê Bộ Kinh tế
+- [Bộ quét thực phẩm AI có thể chuyển đổi ảnh chụp điện thoại thành phân tích dinh dưỡng](https://tibia.org.tw/2025/03/25/ai-food-scanner-turns-phone-photos-into-nutritional-analysis/) - TiBIA Hội Y sinh học đổi mới Đài Loan
+- [Dùng AI thay thế đôi mắt để sản xuất thực phẩm vừa nhanh vừa chính xác!](https://www.digiknow.com.tw/knowledge/651a24c69b429) - DigiKnow

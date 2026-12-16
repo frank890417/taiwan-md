@@ -1,26 +1,26 @@
 ---
-title: 'Trường nữ sinh Đài Bắc thứ nhất: Làm thế nào một khuôn viên dành cho phụ nữ bảo tồn giáo dục, cơ thể và ký ức công cộng'
-description: 'Từ sự sàng lọc thuộc địa năm 1904 đến đồng phục xanh lá cây chuyên dụng phòng không năm 1952, trường nữ sinh Đài Bắc thứ nhất không chỉ là nôi luyện lãnh đạo nữ giới ở Đài Loan mà còn là bảo tàng không gian chính trị thu nhỏ.'
+title: 'Trường Nữ trung Học Bắc Nhất: Cách một ngôi trường nữ sinh lưu giữ ký ức về học vấn, thân thể và cộng đồng'
+description: 'Ngôi trường nữ sinh trăm năm tại Đài Bắc, tiền thân là Trường Cao đẳng Nữ học Phụ thuộc thứ ba của Trường Quốc ngữ được thành lập vào năm 1904, ban đầu cung cấp giáo dục trung học cho phụ nữ Nhật Bản và người Đài Loan; sau khi Nhật - Đài cùng theo học, tỷ lệ học sinh người Đài vẫn ở mức rất thấp. Năm 1933, tòa Quang Phục Lâu hoàn thành; đến năm 1952, Hiệu trưởng Giang Học Châu vì lo ngại trường nằm sát Phủ Tổng thống sẽ trở thành mục tiêu trọng yếu của các cuộc không kích, đã đề xuất thay thế đồng phục váy đen áo trắng bằng đồng phục màu xanh lục đậm để học sinh có thể ngụy trang khi ẩn nấp trong bụi cây. Từ sự sàng lọc thời thuộc địa đến giáo dục khoa học thời Chiến tranh Lạnh, và cả việc học sinh dùng thơ ca để châm biếm các rào chắn ngăn cách, đằng sau hào quang của một ngôi trường danh tiếng là cuộc giằng co nhằm bảo tồn thân thể phụ nữ, quyền lực và ký ức cộng đồng.'
 category: 'History'
 date: 2026-08-26
-tags: ['Giáo dục', 'Kiến trúc', 'Lịch sử phụ nữ', 'Đài Bắc', 'Di sản']
+tags: ['Giáo dục', 'Kiến trúc', 'Lịch sử phụ nữ', 'Đài Bắc', 'Di tích']
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-01-01
 lastHumanReview: false
-curation: incubating
+curation: 'incubating'
 image: '/article-images/history/taipei-first-girls-high-school-gate.webp'
 rationale:
-  why_this_hook: Từ một vị trí không gian độc đáo là «hàng xóm của Phủ Tổng thống» để phơi bày rằng khuôn viên không chỉ là một máy nộp đơn tuyển sinh mà còn là một lĩnh vực nơi quyền lực và ký ức đan xen.
-  whats_excluded: Cố ý loại trừ những danh sách những nhân vật nổi tiếng hay dữ liệu luyện thi thuần tuý, thay vào đó tập trung vào chính trị không gian, tác động của hệ thống giáo dục khoa học thời Chiến tranh Lạnh, và dấu vết vật chất của kỷ luật giới tính.
-  where_it_hedges: Đối với danh hiệu «đầu tiên», phân biệt nghiêm ngặt vị trí thể chế trong thời kỳ Nhật trị và quá trình hình thành danh tiếng trường hàng đầu sau chiến tranh.
-  whos_pushing_back: Thách thức rút gọn giáo dục phụ nữ thành lý thuyết nhị nguyên đơn thuần «khai sáng» hay «áp bức», trình bày tự chủ mà học sinh phát triển trong khoảng trống của trật tự.
+  why_this_hook: '從「總統府的鄰居」這一獨特空間位置切入，揭示校園不只是升學機器，更是權力與記憶交織的場域。'
+  whats_excluded: '刻意排除單純的名人錄或升學數據，轉而關注空間政治、冷戰科學教育的體制影響，以及性別規訓的物質痕跡。'
+  where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
+  whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
 translatedFrom: 'History/北一女.md'
-sourceCommitSha: '773dc2597'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:de11aad3f14ac9df'
 sourceBodyHash: 'sha256:64f1c0f569ea5a00'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-16T03:22:13.068564+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Lịch sử của trường nữ sinh Đài Bắc thứ nhất (Trường Đại học Công lập Trung học Nữ sinh Cấp 1 Đài Bắc) không chỉ là một danh sách các trường hàng đầu mà còn là một phần lịch sử gần đây của Đài Loan thu nhỏ. Từ năm 1904 như một công cụ sàng lọc cho tầng lớp tinh hoa Nhật, đến tòa nhà Phục Hưng được hoàn thành năm 1933; từ «đồng phục xanh» sinh ra vì nhu cầu phòng chống không kích thời Chiến tranh Lạnh năm 1952, đến ngày nay với những chiếc xe chắn nằm xung quanh khuôn viên trường kế bên Phủ Tổng thống. Khuôn viên này bảo tồn làm thế nào cơ thể phụ nữ bị kỷ luật hoá, làm thế nào giáo dục khoa học thời Chiến tranh Lạnh được triển khai, và làm thế nào những sinh viên ở biên chỉnh của quyền lực cốt lõi phát triển một quan điểm thế giới độc đáo. [^1] [^2]

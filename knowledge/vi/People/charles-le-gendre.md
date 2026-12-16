@@ -23,15 +23,15 @@ image: ''
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李仙得.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:b35bf2bd112055a5'
-sourceBodyHash: 'sha256:bbb48d4bf913e4a0'
-translatedAt: '2026-11-18T14:48:29.500613+00:00'
+sourceCommitSha: '3aca888b1e'
+sourceContentHash: 'sha256:719767338623462f'
+sourceBodyHash: 'sha256:101a885049806b0f'
+translatedAt: '2026-12-16T03:14:00.298286+00:00'
 ---
 
-# Li Xian De: Người ký hiệp định và người bán dây là một người
+# Lý Tiên Đắc: Kẻ ký kết cũng chính là kẻ phản bội
 
-> **30 giây tóm tắt:** Li Xian De (Charles W. Le Gendre, 1830-1899), nhà ngoại giao Mỹ gốc Pháp, chiến sĩ thời chiến tranh nội bộ, mất trái mắt trước trận Boggs. Từ năm 1866-1872, ông giữ chức vụ lãnh sử Mỹ tại Xiamen, đến Đài Loan tám lần, ký kết "Hiệp định Đầu bờ biển" với chủ tịch bàn xuất sinh phân tích Zhu Qi Duo. Rời khỏi chức vụ lãnh sử Mỹ, ông chuyển sang làm tư vấn tại Bộ Ngoại giao Nhật Bản, và sử dụng kiến thức về Đài Loan để chế huỷ chiến dịch hành binh vào năm 1874. Ông để lại hơn 1.600 trang tài liệu và 200 bức tranh, nhưng cuốn "Hành trình khám phá Đài Loan" của ông chưa được xuất bản đời thực tâm, đến khi Bảo hộ Tài liệu Historical Đài Loan xuất bản toàn bản sau 137 năm.
+> **Tóm tắt trong 30 giây:** Lý Tiên Đắc (Charles W. Le Gendre, 1830-1899), nhà ngoại giao người Mỹ gốc Pháp, cựu binh Nội chiến, người đã mất mắt trái trong chiến tranh. Từ năm 1866 đến 1872, ông giữ chức Lãnh sự Hoa Kỳ tại Hạ Môn, thực hiện tám chuyến thăm Formosa và đã ký kết 「Nam Giáp chi minh」 (Liên minh Mũi Nam) với thủ lĩnh người Paiwan là Trác Kỳ Đốc (Tchu-ki-tu). Sau khi rời khỏi chức vụ lãnh sự Hoa Kỳ, ông chuyển sang làm việc cho chính phủ Nhật Bản, sử dụng những hiểu biết của mình về Đài Loan để giúp Nhật Bản hoạch định kế hoạch đưa quân tham chiến trong Sự kiện Mẫu Đơn Xã năm 1874. Ông để lại 1.600 trang bản thảo và 200 bức hình, nhưng cuốn 「Đài Loan kỷ hành」 này chưa từng được xuất bản khi ông còn sống, mãi đến 137 năm sau mới được Bảo hộ Tài liệu Historical Đài Loan xuất bản toàn văn.
 
 ---
 
@@ -45,13 +45,13 @@ Tin tức đến Xiamen. Lãnh sử Mỹ Li Xian De ngay lập tức hành về 
 
 Không thể dùng binh lính, chính quyền không quan tâm. Li Xian De quyết định tự mình đi.
 
-## Người lãnh sử một mắt
+## Nhà ngoại giao một mắt
 
-Quyết định tự mình bước vào rừng người này có một tiền sử độc đáo. Năm 1830, ông sinh ra trong khu vực Lyon, Pháp. Bố ông là họa sĩ và tượng giả. Sau khi tốt nghiệp đại học Paris, ông nhập cư Mỹ, và tham gia quân đội Bắc trong cuộc chiến tranh nội bộ năm 1861[^4].
+Người đưa ra quyết định tự mình tiến vào rừng sâu này có một tiền sử không bình thường. Ông sinh năm 1830 tại Oran, gần Lyon, Pháp. Cha ông là một họa sĩ kiêm nhà khắc họa. Sau khi tốt nghiệp Đại học Paris, ông di cư sang Hoa Kỳ và gia nhập quân đội miền Bắc khi Nội chiến bùng nổ vào năm 1861[^4].
 
-Ngày 9 tháng 5 năm 1864, trận chiến Rừng vắng (Battle of the Wilderness). Một viên đạn xuyên qua mũi mũi và mắt trái của ông. Ông mất phần trán trái, lên ngôi bằng cấp trung tây. Khi chiến tranh kết thúc, ông cần một công việc xa trường. Năm 1866, ông được bổ nhiệm làm lãnh sử Mỹ tại Xiamen[^5].
+Ngày 6 tháng 5 năm 1864, trong Trận Wilderness (Battle of the Wilderness), một viên đạn đã bắn xuyên qua mũi và mắt trái của ông. Ông mất đi đường nét của nửa khuôn mặt và được thăng lên quân hàm đại tá. Sau khi chiến tranh kết thúc, ông cần một công việc tránh xa chiến trường. Năm 1866, ông được bổ nhiệm làm Lãnh sự Hoa Kỳ tại Hạ Môn[^5].
 
-Ông không biết công việc này sẽ đưa ông đến một hòn đảo, và hòn đảo ấy sẽ định hình phần còn lại của đời ông.
+Ông không hề biết rằng công việc này sẽ đưa mình đến một hòn đảo, và hòn đảo đó sẽ định nghĩa nửa sau cuộc đời ông.
 
 ## Hiệp định Đầu bờ biển
 

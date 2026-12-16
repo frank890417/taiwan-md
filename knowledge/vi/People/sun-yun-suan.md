@@ -1,111 +1,111 @@
 ---
-title: 'Thôn Ưn Quyết: Kỹ sư giúp sáng lên Đài Loan từ bóng tối'
-description: 'Từ kỷ niệm phục hồi điện 5 tháng từ các tảng đá sau chiến tranh, đến tầm nhìn đầu tư vào ngành bán dẫn, Thôn Ưn Quyết với tính thực tiễn và trong sạch của kỹ sư, đã xây dựng nền tảng cho sự hiện đại hóa của Đài Loan.'
+title: 'Tôn Vận Toàn: Vị Viện trưởng kỹ sư thắp sáng Đài Loan từ trong bóng tối'
+description: 'Từ kỳ tích khôi phục điện lực trong năm tháng giữa đống đổ nát sau chiến tranh đến tầm nhìn đặt cược vào ngành bán dẫn, Tôn Vận Toàn đã dùng sự thực tiễn và liêm chính của một kỹ sư để đặt nền móng cho quá trình hiện đại hóa Đài Loan.'
 date: 2026-04-30
 category: 'People'
 tags:
   [
-    'Thôn Ưn Quyết',
-    'Công ty điện năng Đài Loan',
+    'Tôn Vận Toàn',
+    'Công ty Điện lực Đài Loan',
     'Bán dẫn',
-    'Viện Công nghệ công nghiệp (ITRI)',
-    '10 dự án thiết kế',
+    'Viện Nghiên cứu Công nghiệp (ITRI)',
+    'Mười đại công trình xây dựng',
   ]
 subcategory: '政治與民主'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
-readingTime: 8
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/people/sun-yun-suan-chongqing-south-road-residence-2015.webp'
 imageCredit: 'Leeilan54 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E5%AE%9C%E8%98%AD-%E5%AD%AB%E9%81%8B%E7%92%BF%E9%87%8D%E6%85%B6%E5%8D%97%E8%B7%AF%E5%AF%93%E6%89%80.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'People/孫運璿.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:9327b2569000f076'
 sourceBodyHash: 'sha256:b9a6db1720ddc955'
-translatedAt: '2026-11-04T22:09:50.851374+00:00'
+translatedAt: '2026-12-16T10:30:31+08:00'
 ---
 
-> **30 giây tóm tắt:** Trong quá trình hiện đại hóa của Đài Loan, **Thôn Ưn Quyết** (1913–2006) là tên không thể tránh khỏi. Ngài được khen ngợi là "Thủ tướng mãi mãi", với hình ảnh công khai hòa quyện của chuyên môn kỹ sư, tính trong sạch, và quyết đoán tại các khoảnh khắc chuyển đổi quốc gia. Từ đầu năm chiến tranh, giúp phục hồi điện từ các tảng đá, đến thời kỳ 1970s đầu tư vào ngành bán dẫn, cuộc đời Thôn Ưn Quyết gần như là một cuốn sử ký của hành trình từ hoang vắng đến thịnh vượng của Đài Loan [^1][^2].
+> **Tóm tắt trong 30 giây:** Trong tiến trình hiện đại hóa của Đài Loan, **Tôn Vận Toàn** (孫運璿, 1913–2006) là một cái tên không thể bỏ qua. Ông được ca tụng là "Viện trưởng Hành chính viện vĩnh cửu", với hình ảnh công chúng kết hợp giữa sự chuyên nghiệp của một quan chức kỹ trị, nhân cách liêm chính tự trọng và sự quyết đoán trong những thời khắc chuyển mình then chốt của quốc gia. Từ việc khẩn trương sửa chữa điện lực giữa đống đổ nát thời kỳ đầu sau chiến tranh, đến việc vượt qua mọi ý kiến trái chiều để thúc đẩy ngành công nghiệp bán dẫn vào thập niên 1970, cuộc đời của Tôn Vận Toàn gần như là một cuốn sử về quá trình khởi nghiệp từ hoang sơ đến phồn vinh của Đài Loan [^1][^2].
 
-## Năm tháng từ bóng tối: Nhà kể chuyện phục hồi điện và thực tế
+## Năm tháng trong bóng tối: Huyền thoại và thực tế về việc khôi phục điện lực
 
-Năm 1945, sau khi chiến tranh thế giới kết thúc, hệ thống điện của Đài Loan bị tàn phá bởi tiếng pháo bom của quân đội đồng minh, khả năng cung cấp điện chỉ còn một phần mười so với trước chiến tranh. Khi các kỹ sư Nhật Bản đã rời đi, họ để lại lời dự báo: "Sau ba tháng, Đài Loan sẽ trở nên tối tăm". Với độ tuổi chỉ 33 năm, Thôn Ưn Quyết đến Đài Loan với sứ mệnh "nhận diện" lại hệ thống điện, đối mặt với một nhiệm vụ cho rất ít khả năng thành công [^2][^3].
+Năm 1945, khi Thế chiến thứ hai kết thúc, hệ thống điện của Đài Loan bị tàn phá nặng nề dưới các đợt oanh tạc của quân Đồng minh, khả năng cung cấp điện chưa bằng một phần mười so với trước chiến tranh. Khi đó, các kỹ sư Nhật Bản rút lui đã để lại lời khẳng định rằng "ba tháng sau, Đài Loan sẽ chìm trong bóng tối". Ở tuổi 33, Tôn Vận Toàn đến Đài Loan với sứ mệnh "tiếp quản", đối mặt với một nhiệm vụ tưởng chừng như bất khả thi [^2][^3].
 
-Thôn Ưn Quyết đã thực hiện chiến lược phi tiêu chuẩn: ngài thu hút hàng trăm sinh viên chưa tốt nghiệp từ Đại học Công nghệ Quốc gia Hà Nội (Hôm nay là Đại học Tsing Hua Quốc gia) và Đại học Kỹ thuật Hà Nội (Hôm nay là Đại học Kỹ thuật Hà Nội), hình thành đội sửa chữa. Nhóm trẻ này với sức mạnh thể chất và tinh thần quyết tâm, cùng các kỹ sư Nhật Bản còn lại và các chuyên gia địa phương (như Triệu Cương Huy) cùng hành động. Cuối cùng, họ đã phục hồi được 80% nguồn cung cấp điện cho toàn bán đảo trong vòng năm tháng, phá vỡ lời dự báo về bóng tối [^3][^9].
+Tôn Vận Toàn đã áp dụng một chiến thuật phi truyền thống: ông triệu tập hàng trăm sinh viên chưa tốt nghiệp từ Trường Công chuyên Tainan (nay là Đại học Thành Công) và Trường Công chuyên Đài Bắc (nay là Đại học Khoa học Kỹ thuật Đài Bắc) để thành lập đội sửa chữa khẩn cấp. Nhóm thanh niên này đã mang theo thiết bị, băng qua núi non hiểm trở, sát cánh chiến đấu cùng các kỹ sư Nhật Bản ở lại và các nhân viên kỹ thuật bản địa (như Chu Giang Hoài - 朱江淮). Cuối cùng, họ đã khôi phục được 80% lượng điện cung cấp trên toàn Đài Loan trong vòng năm tháng, đập tan "lời tiên tri về bóng tối" [^3][^9].
 
-> "Những người trẻ này dù chưa có kinh nghiệm, nhưng họ có sức mạnh thể chất và tinh thần chinh phục. Họ dùng tay họ trong bóng tối, tìm thấy ánh sáng đầu tiên cho Đài Loan." — Yang Ailiu, "Tiểu sử Thôn Ưn Quyết" [^3]
+> "Nhóm thanh niên này tuy kinh nghiệm còn hạn chế nhưng lại có thể lực và sự hăng hái quyết tâm làm đến cùng. Họ đã mò mẫm trong bóng tối để tìm lại tia sáng đầu tiên cho Đài Loan." — Dương Ái Lợi (Yang Ai-li), _Truyện về Tôn Vận Toàn_ [^3]
 
-Khoảng thời gian này sau này được xây dựng thành một truyền thuyết cá nhân, nhưng từ góc độ nghiên cứu lịch sử, đó là một cuộc hợp tác kỹ thuật qua quốc gia và thế hệ. Đóng góp của Thôn Ưn Quyết nằm ở khả năng tổ chức xuất sắc và khả năng điều động, tái hợp nhất lại sức mạnh kỹ thuật đã bị vỡ vụn [^9].
+Lịch sử này sau đó được xây dựng thành một huyền thoại về chủ nghĩa anh hùng cá nhân, nhưng dưới góc độ nghiên cứu lịch sử, đây còn là một sự hợp tác kỹ thuật xuyên quốc gia và xuyên thế hệ. Đóng góp của Tôn Vận Toàn nằm ở khả năng tổ chức và huy động xuất sắc, giúp gắn kết lại các nguồn lực kỹ thuật vốn đã tan rã [^9].
 
-## Cha của điện tại Nigeria
+## "Cha đẻ ngành điện" tại Nigeria
 
-Sau gần 20 năm phục vụ tại Công ty Điện năng Đài Loan, năng lực chuyên môn của Thôn Ưn Quyết được công nhận quốc tế. Năm 1964, ngài được Thế giới Ngân hàng thuê, giám đốc Tổng công ty điện lực toàn quốc Nigeria. Trong ba năm làm việc tại đây, ngài đã tăng cường sản lượng điện sinh ra lên 88%, đồng thời thể hiện trí tuệ xử lý các môi trường chính trị phức tạp [^2][^4].
+Sau gần hai mươi năm phục vụ tại Công ty Điện lực Đài Loan (Taipower), năng lực chuyên môn của Tôn Vận Toàn đã được quốc tế công nhận. Năm 1964, ông được Ngân hàng Thế giới mời sang đảm nhiệm chức Giám đốc điều hành Công ty Điện lực Quốc gia Nigeria. Trong ba năm tại đây, ông đã nâng sản lượng điện lên 88%, đồng thời thể hiện trí tuệ trong việc xử lý các môi trường chính trị phức tạp [^2][^4].
 
-Tại Nigeria, xung đột bantú thường xuyên khiến nhà máy điện thường xuyên bị hủy diệt. Thôn Ưn Quyết cá nhân đã thăm các vùng, dùng bữa ăn uống để giao tiếp với các lãnh đạo bantú, truyền đạt tấm lòng: "Nếu nhà máy điện bị hỏng, mọi người sẽ không có công việc, cuộc sống sẽ rơi vào khó khăn." Kiểu ngoại giao kỹ sư này đã thành công trong việc ổn định nguồn cung cấp điện, khiến ngài được ngưỡng mộ sâu sắc khi rời công tác [^4].
+Thời điểm đó, các xung đột bộ tộc tại Nigeria diễn ra gay gắt, các nhà máy điện thường xuyên đối mặt với nguy cơ bị phá hoại. Tôn Vận Toàn đã đích thân đi thăm khắp các nơi, mời các thủ lĩnh bộ tộc dùng bữa và uống rượu, rồi dùng đại nghĩa để thuyết phục: "Nếu nhà máy điện hỏng, mọi người sẽ mất việc làm và cuộc sống sẽ rơi vào khốn khó." Kiểu "ngoại giao kiểu kỹ sư" này đã ổn định thành công việc cung cấp điện, giúp ông nhận được sự kính trọng sâu sắc từ địa phương khi rời nhiệm sở [^4].
 
-## Dự định tương lai: Người khởi xuất ngành bán dẫn
+## Đặt cược vào tương lai: Người khai sinh ngành công nghiệp bán dẫn
 
-Từ năm 1969, Thôn Ưn Quyết giảm nhiệm vai trò Bộ trưởng Kinh tế và Thủ tướng. Thời kỳ này, Đài Loan đối mặt với nhiều khó khăn nội tại và ngoại lệ như rút lui khỏi Liên Hợp Quốc, khủng hoảng dầu mỏ. Thôn Ưn Quyết thấu hiểu, nếu muốn sống sót, Đài Loan cần chuyển đổi từ sản xuất dựa trên lao động sang sản xuất dựa trên công nghệ [^1][^6].
+Từ năm 1969, Tôn Vận Toàn lần lượt đảm nhiệm chức Bộ trưởng Kinh tế và Viện trưởng Hành chính viện. Giai đoạn này, Đài Loan phải đối mặt với tình thế khó khăn cả trong lẫn ngoài như việc rời khỏi Liên Hợp Quốc và cuộc khủng hoảng dầu mỏ. Tôn Vận Toàn hiểu rõ rằng, nếu muốn tồn tại, Đài Loan phải chuyển dịch từ thâm dụng lao động sang thâm dụng công nghệ [^1][^6].
 
-### Bữa sáng bảy người tại Tiệm bánh mì nhỏ Xīn Xīn
+### Buổi họp bữa sáng của bảy người tại tiệm sữa đậu nành Tiểu Hân Hân
 
-Vào ngày 7 tháng 2 năm 1974 sáng sớm, tại thành phố Hà Nội, phố Xương Dương, tiệm bánh mì nhỏ "Xīn Xīn" đang diễn ra một buổi sáng thay đổi vận mệnh của Đài Loan. Các tham dự gồm có Thôn Ưn Quyết, Phan Văn Triên, Liệu Quốc Đình, Phí Huy và bảy người khác. Trong vòng một giờ, họ đã đạt được thống nhất: Đài Loan cần phát triển công nghệ tích hợp với máy tính (IC) [^11].
+Sáng ngày 7 tháng 2 năm 1974, tại "Tiệm sữa đậu nành Tiểu Hân Hân" (Xiao Xin Xin) trên phố Nam Dương, thành phố Đài Bắc, một buổi họp bữa sáng làm thay đổi vận mệnh Đài Loan đang diễn ra. Những người tham gia bao gồm Tôn Vận Toàn, Phan Văn Uyển (Pan Wen-yuan), Lý Quốc Đỉnh (Li Kuo-ting), Phí Hoa (Fei Hua) và ba người khác. Chỉ trong vòng một giờ ngắn ngủi, họ đã đạt được sự đồng thuận: Đài Loan phải phát triển công nghệ mạch tích hợp (IC) [^11].
 
-Sau đó, Thôn Ưn Quyết đã thúc đẩy thành lập **Viện Công nghệ Công nghiệp (ITRI)**, và gửi 19 kỹ sư trẻ đi học tập tại công ty RCA ở Hoa Kỳ. Khi đó, ngài nói với bọn trẻ: "Chỉ cho phép thành công, không cho phép thất bại." Nhóm này sau này trở thành xương lông ngành bán dẫn của Đài Loan, bao gồm cả Tập đoàn Bán dẫn Đài Loan (TSMC) và Công ty Bán dẫn Đài Loan (UMC) [^7][^10].
+Sau đó, Tôn Vận Toàn đã thúc đẩy thành lập **Viện Nghiên cứu Công nghiệp (ITRI)** và cử 19 kỹ sư trẻ sang Mỹ học tập tại công ty RCA. Khi đó ông nói với những người trẻ này: "Chỉ cho phép thành công, không cho phép thất bại." Nhóm người này sau đó đã trở thành xương sống của ngành công nghiệp bán dẫn Đài Loan, bao gồm cả TSMC và UMC sau này [^7][^10].
 
-| Quyết định chính                                | Tác động và thành tựu                               |
-| :---------------------------------------------- | :-------------------------------------------------- |
-| **Thành lập Viện Công nghệ Công nghiệp (1973)** | Xây dựng đầu sống công nghệ cao của Đài Loan        |
-| **Giới thiệu công nghệ RCA (1976)**             | Điểm xuất phát công nghệ ngành bán dẫn của Đài Loan |
-| **Thúc đẩy khu khoa học Mới Taipei (1980)**     | Xây dựng tập đoàn công nghiệp công nghệ toàn cầu    |
-| **Đẩy mạnh 10 dự án thiết kế**                  | Xây dựng nền tảng hiện đại hóa của Đài Loan         |
+| Quyết sách then chốt                      | Ảnh hưởng và Thành tựu                                                                |
+| :---------------------------------------- | :------------------------------------------------------------------------------------ |
+| **Thành lập ITRI (1973)**                 | Thiết lập đầu tàu cho việc nghiên cứu và phát triển công nghệ cao tự chủ của Đài Loan |
+| **Tiếp nhận kỹ thuật RCA (1976)**         | Điểm khởi đầu kỹ thuật cho ngành bán dẫn Đài Loan                                     |
+| **Thúc đẩy Khu Khoa học Tân Trúc (1980)** | Tạo dựng cụm công nghiệp công nghệ cao toàn cầu                                       |
+| **Thúc đẩy Mười đại công trình xây dựng** | Đặt nền móng hạ tầng hiện đại hóa cho Đài Loan                                        |
 
-## Trung tín và phong cách: Một thế kỷ của ngôi sao
+## Liêm chính và khí tiết: Hình mẫu của một thời đại
 
-Thôn Ưn Quyết được người ta khen ngợi nhất, ngoài thành tích chính trị, còn là sự trong sạch và tinh thần. Trong kỳ thi cử cao, ngài từ chối các khoản hối lại từ các công ty, chuyển đổi thành chi phí đào tạo kỹ sư; từ chối tăng lương, cho rằng mình cần cùng đồng đội cùng khó khăn. Dù trong thời kỳ lạm phát, vợ của ngài, Yu Hui Xuan, thậm chí cần xuất nguyên từ Thượng Hải mang về để bù đắp chi phí gia đình [^3][^4].
+Điều khiến Tôn Vận Toàn được ngưỡng mộ nhất, ngoài thành tích chính trị, còn là sự liêm chính gần như khắt khe. Trong thời gian giữ chức quan cao, ông từ chối tiền hoa hồng từ các nhà thầu và chuyển số tiền đó thành kinh phí đào tạo kỹ sư; ông từ chối tăng lương vì cho rằng nên cùng chia ngọt sẻ bùi với cấp dưới. Trong thời đại vật giá leo thang, vợ ông là bà Du Huệ Huyên (Yu Hui-xuan) thậm chí đã phải cầm cố đồ trang sức mang từ Thượng Hải về để phụ giúp chi tiêu gia đình [^3][^4].
 
-### Con trai và cha tử
+### Người con hiếu thảo và người cha nhân từ
 
-Thôn Ưn Quyết rất kính trọng mẹ. Dù công việc bận rộn, mỗi tối về nhà, ngài đều phải xin phép mẹ, và tự mình đập tay để chăm sóc mẹ. Ngài từng thốt lên, trong thời gian được đào tạo tại Hoa Kỳ, ngài không thể trò chơi với mẹ nên khi về lại, ngài phải cẩn thận giữ gìn thời gian gần gũi với mẹ. Với con cái, ngài dù không thể mặc áo dài cho con, nhưng đã tạo ra một môi trường gia đình đầy yêu thương và hài hước. Ngài sẽ chơi với con cái bằng cách xoay người, và thậm chí khi con gái trẻ mắc cảm cứng, ngài tự mình dùng chanh để lau cho con gái, thể hiện góc nhìn ấm áp nằm dưới bề mặt của chính trị giàu tính kỹ sư [^3].
+Tôn Vận Toàn cực kỳ hiếu thảo với mẹ. Ngay cả khi công vụ bận rộn, mỗi tối về nhà ông đều phải thỉnh an mẹ và đích thân đấm lưng cho bà. Ông từng cảm thán rằng trong thời gian huấn luyện tại Mỹ đã không thể làm tròn bổn phận phụng dưỡng, vì vậy sau khi về Đài Loan, ông càng trân trọng hơn thời gian ở bên mẹ. Đối với con cái, dù không thể cung cấp lụa là gấm vóc, ông đã tạo ra một môi trường gia đình đầy ắp tình yêu và sự hài hước. Ông thường chơi đánh gối với các con, thậm chí khi con gái lên mụn trứng cá, ông còn đích thân dùng chanh để lau mặt cho con, thể hiện khía cạnh ấm áp đằng sau vẻ ngoài lạnh lùng của một quan chức kỹ trị [^3].
 
-Năm 1984, khi đang ở đỉnh cao sự nghiệp và được xem là ứng cử viên chính cho chức vụ Tổng thống, Thôn Ưn Quyết nhìn vào sức khỏe không còn tốt nữa do căng thẳng công việc dẫn đến chấn thương não, chấn thương tim. Sự việc này kết thúc sự nghiệp chính trị của ngài, nhưng mở ra con đường hồi phục kéo dài 22 năm. Dù không thể di chuyển nhiều, ngài vẫn tiếp tục quan tâm đến công việc quốc gia, hình ảnh kiên cường của ngài sâu lắng vào lòng người [^2][^5].
+Năm 1984, khi đang ở đỉnh cao sự nghiệp và được xem là ứng cử viên tiềm năng cho vị trí kế nhiệm Tổng thống, Tôn Vận Toàn đã bị xuất huyết não do làm việc quá sức. Căn bệnh nặng này đã chấm dứt sự nghiệp chính trị của ông, nhưng lại mở ra con đường phục hồi chức năng kéo dài suốt 22 năm. Ngay cả khi đi lại khó khăn, ông vẫn tiếp tục quan tâm đến quốc sự, hình ảnh kiên cường của ông đã khắc sâu vào lòng người [^2][^5].
 
-## Đánh giá lịch sử và phản ánh
+## Đánh giá lịch sử và suy ngẫm
 
-Thôn Ưn Quyết đại diện cho thời kỳ vàng của chính trị bằng kỹ sư tại Đài Loan. Ngài xử lý chính trị bằng logic của kỹ sư, nhấn mạnh vào số liệu, hiệu quả và lập kế hoạch dài hạn. Dù làm việc trong môi trường chế độ, sự kiên trì với chuyên môn và trách nhiệm với người dân của ngài đã vượt qua rào cản chính trị, đạt được sự tôn trọng chung từ các phe phán khác nhau [^6][^8].
+Tôn Vận Toàn đại diện cho "thời hoàng kim của quản trị bằng kỹ trị" tại Đài Loan. Ông xử lý chính trị bằng logic của một kỹ sư, nhấn mạnh vào dữ liệu, hiệu quả và quy hoạch dài hạn. Mặc dù làm việc dưới thể chế quyền uy, nhưng sự kiên định với chuyên môn và tinh thần trách nhiệm đối với nhân dân đã giúp ông vượt qua những rào cản chính trị, nhận được sự kính trọng phổ quát từ những người có lập trường khác nhau [^6][^8].
 
-Tuy nhiên, với sự thay đổi của thời đại, các nhà sử học cũng chỉ ra rằng việc quá nhiều kể lại câu chuyện anh hùng cá nhân có thể làm mờ đi sự đóng góp của hàng ngàn anh hùng không có tên tuổi. Nhưng không thể phủ nhận được, trong thời kỳ bất ổn đó, Thôn Ưn Quyết chắc chắn đã dùng tầm nhìn và phong cách riêng, giúp sáng lên con đường hiện đại hóa của Đài Loan [^9].
+Tuy nhiên, cùng với sự thay đổi của thời đại, cũng có các nhà sử học chỉ ra rằng việc thần thánh hóa quá mức chủ nghĩa anh hùng cá nhân có thể che lấp đi đóng góp của hàng vạn anh hùng vô danh vào thời điểm đó. Nhưng không thể phủ nhận rằng, trong những năm tháng đầy biến động ấy, Tôn Vận Toàn thực sự đã dùng tầm nhìn và khí tiết của mình để thắp lên ngọn đèn dẫn lối cho Đài Loan tiến tới con đường hiện đại hóa [^9].
 
 ## Đọc thêm
 
-- [Ngành bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Hiểu sâu hơn về hành trình phát triển của ngành công nghệ cao do Thôn Ưn Quyết, Liệu Quốc Đình và Viện Công nghệ Công nghiệp tạo ra.
-- [Hệ thống giao thông Đài Loan](/vi/lifestyle/transportation-system) — So sánh với 10 dự án thiết kế và tư duy xây dựng hạ tầng trong môi trường chính trị bằng kỹ sư sau chiến tranh.
+- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Tìm hiểu sâu hơn về lộ trình phát triển ngành công nghệ cao do Tôn Vận Toàn, Lý Quốc Đỉnh và ITRI thúc đẩy.
+- [Hệ thống giao thông Đài Loan](/vi/lifestyle/transportation-system) — Đối chiếu tư duy xây dựng hạ tầng dưới sự quản trị của các quan chức kỹ trị sau chiến tranh và Mười đại công trình xây dựng.
 
-## Tham khảo
+## Tài liệu tham khảo
 
-[^1]: [Wikipedia: Thôn Ưn Quyết](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^1]: [Wikipedia: Tôn Vận Toàn](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^2]: [Bảo tàng Kỹ thuật và Văn hóa Thôn Ưn Quyết: Giới thiệu về Thôn Ưn Quyết](https://www.sysmm.org/about-sys.php) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^2]: [Bảo tàng Kỷ niệm Công nghệ - Nhân văn Tôn Vận Toàn: Về Tôn Vận Toàn](https://www.sysmm.org/about-sys.php) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^3]: [Tạp chí Thế giới: Yang Ailiu "Tiểu sử Thôn Ưn Quyết"](https://www.cw.com.tw/article/5104299) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^3]: [Tạp chí Common Wealth: Dương Ái Lợi, "Truyện về Tôn Vận Toàn"](https://www.cw.com.tw/article/5104299) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^4]: [Quỹ Nghiên cứu Thôn Ưn Quyết: Tính cách và kỷ niệm về Thôn Ưn Quyết](https://sunyunsuan.org.tw/remembrance_5_01.php) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^4]: [Quỹ Học thuật Tôn Vận Toàn: Tiểu sử và tưởng niệm cố Chính trị gia Tôn](https://sunyunsuan.org.tw/remembrance_5_01.php) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^5]: [Trung tâm Xác minh Sự kiện Đài Loan: Báo cáo kiểm tra "Thôn Ưn Quyết đã viết thư cho con trai"](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^5]: [Trung tâm Kiểm chứng Sự thật Đài Loan: Báo cáo kiểm chứng về "Lá thư Tôn Vận Toàn gửi con trai" lan truyền trên mạng](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^6]: [Văn hóa Thế giới: Nguyễn Hữu Đức "Thôn Ưn Quyết, chính trị gia đầu tiên của Đài Loan với tính kỹ sư"](https://bookzone.cwgv.com.tw/article/30352) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^6]: [天下文化 (Common Wealth Publishing): Cao Hy Quân, "Tôn Vận Toàn, chính trị gia mang tính cách của kỹ sư đầu tiên tại Đài Loan"](https://bookzone.cwgv.com.tw/article/30352) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^7]: [Tạp chí Điện năng Đài Loan: Thôn Ưn Quyết, người lãnh đạo mãi mãi](https://service.taipower.com.tw/tpcjournal/article/6655) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^7]: [Tạp chí tháng Taipower: Ngài Tôn vĩnh cửu](https://service.taipower.com.tw/tpcjournal/article/6655) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^8]: [Tạp chí Thế giới: Thời đại AI, ta nên đọc lại Thôn Ưn Quyết](https://www.cw.com.tw/article/5140825) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^8]: [Tạp chí Common Wealth: Thời đại AI càng nên đọc lại về Tôn Vận Toàn](https://www.cw.com.tw/article/5140825) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^9]: [Nhóm khám phá kỷ niệm Đài Loan: "Thôn Ưn Quyết có thực sự không để Đài Loan tắt điện một ngày nào?" Câu chuyện thực tế về kỷ niệm tắt điện](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^9]: [Đoàn thám hiểm ký ức Đài Loan: "Tôn Vận Toàn không để Đài Loan mất điện dù chỉ một ngày"? Hồi tưởng về những ký ức mất điện thực sự tại Đài Loan](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^10]: [Ông gỗ: Thôn Ưn Quyết làm sao đi từ năm tắt điện đến thời kỳ bán dẫn thịnh vượng](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^10]: [Fragment: Tôn Vận Toàn đã đi từ thời đại mất điện đến thời hoàng kim bán dẫn như thế nào](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.
 
-[^11]: [Bản tin công cộng: Bữa sáng bảy người của Thôn Ưn Quyết, kích nổi kỷ nguyên bán dẫn TSMC](https://issues.ptsplus.tv/articles/11177/) — Cung cấp nền tảng nền tảng, số liệu hoặc bối cảnh sự kiện cho bài viết này, như một nguồn tham khảo và xác thực.
+[^11]: [PTS: Buổi họp bữa sáng bảy người của Tôn Vận Toàn, thúc đẩy kỳ tích kinh tế chip bán dẫn TSMC](https://issues.ptsplus.tv/articles/11177/) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến liên quan đến bài viết, làm căn cứ mô tả và kiểm chứng.

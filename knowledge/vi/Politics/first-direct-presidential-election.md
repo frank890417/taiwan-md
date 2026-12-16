@@ -1,11 +1,11 @@
 ---
-title: 'Cuộc bầu cử Tổng thống trực tiếp đầu tiên: Khi tên lửa áp sát, lá phiếu đã trở thành thể chế của Đài Loan như thế nào'
-description: 'Năm 1996, Đài Loan lần đầu tiên bầu cử Tổng thống theo hình thức dân cử trực tiếp; cuộc cải cách thể chế, phong trào học sinh Dã Bách Hợp và khủng hoảng quân sự eo biển Đài Loan đã cùng hội tụ trên một lá phiếu, đưa nền dân chủ bước vào đời sống thể chế ngoài ngày bỏ phiếu.'
+title: 'Lần đầu tiên bầu cử trực tiếp Tổng thống: Khi tên lửa áp sát, lá phiếu đã trở thành thể chế của Đài Loan như thế nào'
+description: 'Một trận chiến then chốt trong quá trình chuyển đổi dân chủ. Năm 1994, việc sửa đổi Hiến pháp đã xác lập chế độ bầu cử trực tiếp liên danh Tổng thống và Phó Tổng thống với nhiệm kỳ bốn năm; vào ngày 23 tháng 3 năm 1996, lần đầu tiên công dân được trực tiếp bầu ra nhà lãnh đạo quốc gia. Với bốn nhóm ứng cử viên tranh tài, 10,88 triệu người đã đi bỏ phiếu với tỷ lệ cử tri đi bầu đạt 76,04%, Lý Đăng Huy và Liên Chiến giành chiến thắng với tỷ lệ 54%; cùng lúc đó, các cuộc thử nghiệm tên lửa và diễn tập quân sự của Trung Quốc đang áp sát. Những yêu sách của phong trào Dã Bách Hợp, việc cải tổ Quốc hội và bầu cử trực tiếp người đứng đầu địa phương đã hội tụ tại thời điểm này, để lại không chỉ là kết quả thắng thua, mà là một thể chế cho phép tái ủy quyền mỗi bốn năm một lần, giúp người dân định kỳ tham gia vào các vấn đề tranh chấp.'
 date: 2026-08-15
 category: 'Politics'
 tags:
   [
-    'Bầu cử Tổng thống trực tiếp',
+    'Bầu cử trực tiếp Tổng thống',
     'Dân chủ hóa',
     'Lý Đăng Huy',
     'Khủng hoảng eo biển Đài Loan',
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaipeiROCPresidentialOffic
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Politics/第一次總統直選.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:ea2ca70c7a97b179'
 sourceBodyHash: 'sha256:086061fa27edc0cb'
-translatedAt: '2026-11-28T21:04:28.186234+00:00'
+translatedAt: '2026-12-16T04:25:58.140420+00:00'
 ---
 
 Vào ngày 23 tháng 3 năm 1996, Đài Loan lần đầu tiên tổ chức bầu cử trực tiếp Tổng thống và Phó Tổng thống bởi công dân. Trong ngày hôm đó, có tổng cộng 10,88 triệu người đã đi bỏ phiếu, đạt tỷ lệ cử tri đi bầu là 76,04%. Lý Đăng Huy (Lee Teng-hui) và Liên Chiến (Lien Chan) đã giành được 54% số phiếu bầu. [^1][^13] Cùng ngày hôm đó, lực lượng đồn trú tại Kim Môn vẫn phải nâng cao cảnh giác trước áp lực quân sự từ Trung Quốc; các hòm phiếu và cuộc khủng hoảng quân sự đã cùng xuất hiện trong thực tế của Đài Loan vào cùng một buổi sáng. [^2]

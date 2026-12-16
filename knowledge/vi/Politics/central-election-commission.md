@@ -1,13 +1,13 @@
 ---
-title: 'Ủy ban Bầu cử Trung ương: Thiết kế chống trực giác với sự kiểm soát kép từ hành chính–lập pháp'
-description: 'Ủy ban Bầu cử Trung ương được Viện Trưởng Hành pháp đề cử, Viện Lập pháp đồng ý—khi phe đối lập chiếm đa số lập pháp, việc đề cử có thể khó thông qua. Thiết kế này để cho hai bộ máy chính trị kiểm soát lẫn nhau, là chính sách bảo hiểm cấu trúc cuối cùng cho công bằng bầu cử tại Đài Loan, không phải một lỗi hệ thống.'
+title: 'Hệ thống của Trung tâm Bầu cử: Thiết kế phản trực giác về sự kiềm chế kép giữa Hành pháp và Lập pháp'
+description: 'Cơ quan độc lập phụ trách công tác bầu cử tại Đài Loan, được thành lập vào năm 1980, với cấu trúc hiện nay được xác lập bởi Luật Tổ chức Ủy ban Bầu cử Trung ương vào năm 2009. Từ 9 đến 11 ủy viên do Hành chính viện đề cử, Lập pháp viện đồng ý và Tổng thống bổ nhiệm, với nhiệm kỳ 4 năm và không được tái cử, đồng thời số lượng thành viên cùng đảng không được vượt quá một phần ba. Từ việc thẩm định tư cách ứng cử viên đến công bố danh sách trúng cử, cơ quan này còn điều phối hơn 17.000 điểm bỏ phiếu và kiểm phiếu; trong khi đó, công tác bầu cử thực tế do đội ngũ cán bộ công chức được điều động từ Cục Dân chính các huyện, thành phố thực hiện. Cơ chế này thà chấp nhận tình trạng bế tắc trong đề cử khi phe đối lập nắm quyền tại Lập pháp, chứ không để bất kỳ một đảng phái nào độc chiếm vai trò trọng tài bầu cử.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
+    'Trung tâm Bầu cử',
     'Ủy ban Bầu cử Trung ương',
-    'Ủy ban Bầu cử',
-    'Chế độ bầu cử',
+    'Hệ thống bầu cử',
     'Cơ quan độc lập',
     'Bầu cử 2026',
   ]
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/中選會制度.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-16T04:34:26.892003+00:00'
 ---
 
 Ủy ban Bầu cử Trung ương mất ba thành viên, bầu cử Đài Loan suýt không thể tiến hành.
