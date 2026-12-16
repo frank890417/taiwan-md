@@ -332,6 +332,15 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-16 twmd-maintainer-daily — guard-checked-at-enqueue-not-at-dispatch：守門只在排佇列那一刻問，佇列卻活十幾個小時
+
+- **pattern**: `guard-checked-at-enqueue-not-at-dispatch`
+- **原則**：一個條件會隨時間改變（PR 開了、檔案被人認領），守門就要問在「動手前最後一刻」，不是「決定要做」那一刻。兩者之間隔得越久，守門越像擺設
+- **觸發**：babel 12-15 08:54 開輪排佇列，open-PR 過濾那時看不到任何〈臺灣認同〉en 的 PR；10:22 linyawun 開 #2466，Zaious 審過核准；18:13 機器照舊把同一篇翻進 main，PR 變 DIRTY。guard 本身邏輯正確（本班用 #2466 的資料重現，`check()` 回 open-pr skip），缺的是派工時再問一次
+- **處置**：`b1982910f0` ContributorGuard 加 `open_pr_block()`，worker 領到任務送出前再對 open-PR 清單（60 分鐘重抓）；兩條 pytest。#2466 合併時採投稿版
+- **相關**：OBSERVER-QUEUE #67（open-PR 過濾的誕生）；`every-mechanical-gate-green-while-the-ruling-lived-in-the-comment-thread`（同屬「判斷在別處活著、閘門只看一次快照」）
+- **verification_count**: 1
+
 ### 2026-12-15 twmd-maintainer-daily — 分岔偵測把設計內的推送延遲也算成真分岔
 
 - **pattern**: `divergence-detector-counts-designed-push-lag`

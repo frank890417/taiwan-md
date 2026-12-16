@@ -359,3 +359,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-16 | 062444-twmd-embeddings-nightly | 夜間 bge-m3 重建 13 語 16,691 向量、零失敗、verify PASS，commit 461d68be90 已上 origin | 本機 127.0.0.1 直接算、未走 fleet；pipeline 範例 --no-verify 與專案規則衝突 | [→](memory/2026-12-16-062444-twmd-embeddings-nightly.md) |
 | 2026-12-16 | 064217-twmd-spore-harvest-am | #177／#178 收完 D+14，都在高原上；擴充沒連上，只看到兩支貼文的頂層留言，零新留言、未發回覆 | 零要連同看過的範圍一起記 | [→](memory/2026-12-16-064217-twmd-spore-harvest-am.md) |
 | 2026-12-16 | 070421-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（上游刪 1 份，git 留著）；先前未入庫的 archive 檔一併落 git | 空佇列要連寫入端健檢一起讀，登入 INSERT 仍未涵蓋 | [→](memory/2026-12-16-070421-twmd-feedback-triage.md) |
+| 2026-12-16 | 085735-twmd-maintainer-daily | 23 外部 PR 全合併（衝突在 worktree 解）；五篇公職人物 description 依 #139 還原；修 babel 派工前不重查投稿 PR | 守門要問在動手前最後一刻 | [→](memory/2026-12-16-085735-twmd-maintainer-daily.md) |
