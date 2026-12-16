@@ -1,6 +1,6 @@
 ---
-title: 'Hệ thống sông ngòi và đặc điểm thủy văn của Đài Loan: Địa lý thủy văn với dòng chảy ngắn, dốc và biến đổi theo mùa'
-description: 'Khám phá hệ thống sông ngòi độc đáo của Đài Loan, từ Sông Trác Thủy đến Sông Cao Bình, tìm hiểu cách địa hình đảo đã định hình đặc điểm thủy văn của hòn đảo.'
+title: 'Hệ thống sông ngòi và đặc điểm thủy văn Đài Loan: Địa lý thủy văn của các dòng chảy ngắn, dốc và sự biến đổi theo mùa'
+description: 'Sông ngòi tại Đài Loan có đặc điểm ngắn và chảy xiết, với dãy núi Trung ương đóng vai trò là đường phân thủy chia dòng chảy về hai phía Đông - Tây. Sông Trọc Thủy (Zhuoshui) dài 186,6 km là con sông dài nhất toàn đảo, lưu vực sông Cao Bình (Gaoping) có diện tích rộng nhất, và sông Đạm Thủy (Tamsui) đã gắn liền với sự phát triển của bồn địa Đài Bắc trong gần 400 năm qua. Phần lớn các con sông có chiều dài chưa tới 50 km nhưng độ dốc vượt quá 1/100; lượng mưa từ tháng 5 đến tháng 10 chiếm tới 78% cả năm, lưu lượng nước tăng gấp hàng trăm lần khi có bão, trong khi các dòng sông ở miền Trung và miền Nam thường xuyên bị cạn kiệt vào mùa đông, buộc phải dựa vào hệ thống điều tiết của các hồ chứa như Tăng Văn (Zengwen), Phỉ Thúy (Feicui) và Thạch Môn (Shimen). Sông Đạm Thủy cũng đã chuyển mình từ danh xưng xấu xí "Hắc Long Giang" sang quá trình phục hồi sinh thái. Hiểu về các dòng sông ngắn và dốc chính là hiểu về áp lực kép mà hòn đảo này phải đối mặt: vừa dư thừa nước, vừa thiếu hụt nước.'
 date: 2026-03-18
 category: 'Geography'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Địa lý',
     'Sông ngòi',
     'Thủy văn',
-    'Sông Trác Thủy',
+    'Sông Trọc Thủy',
     'Sông Cao Bình',
-    'Sông Đài Tuyền',
+    'Sông Đạm Thủy',
     'Tài nguyên nước',
   ]
 subcategory: '水文與水資源'
@@ -22,10 +22,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-11-18T16:55:27.977282+00:00'
+translatedAt: '2026-12-16T09:06:54.069010+00:00'
 ---
 
 # Hệ thống sông ngòi và đặc điểm thủy văn của Đài Loan: Địa lý thủy văn với dòng chảy ngắn, dốc và biến đổi theo mùa

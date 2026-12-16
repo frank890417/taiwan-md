@@ -1,20 +1,15 @@
 ---
-translatedFrom: 'Music/台灣原住民音樂傳統.md'
-sourceCommitSha: '0f8fae0ae'
-sourceContentHash: 'sha256:c9aa499e9c84c71a'
-sourceBodyHash: 'sha256:b2e261c439c4d6f4'
-translatedAt: '2026-08-09T11:16:34+08:00'
 title: 'Truyền thống âm nhạc của các dân tộc bản địa Đài Loan'
-description: 'Khám phá văn hóa âm nhạc phong phú của 16 dân tộc bản địa Đài Loan, từ những điệu giai cổ đại đến những nhạc cụ truyền thống, chứng kiến quá trình truyền thừa văn hóa hơn ngàn năm'
+description: 'Âm nhạc của các dân tộc bản địa Đài Loan được phát triển riêng biệt bởi 16 nhóm sắc tộc, với trọng tâm là các bài dân ca. Điệu hát Pasibutbut của người Bunun tạo ra tám âm bồi thông qua hình thức hợp xướng bốn bè, từng gây chấn động quốc tế khi được học giả Nhật Bản Kurosawa Takao đệ trình lên UNESCO vào năm 1952; khèn mũi hai ống của người Paiwan vốn chỉ dành riêng cho nam giới quý tộc, hay tiếng chày của người Tao đã chuyển mình từ bài hát giã lúa thành một loại hình nghệ thuật biểu diễn. Trải qua quá trình đô thị hóa và sự mai một ngôn ngữ, các giá trị này đang dần được phục hồi; tiêu biểu là nghệ sĩ A Bao với album nhạc điện tử sử dụng toàn bộ tiếng mẹ đẻ "kinakaian - Lưỡi của mẹ" đã giành giải Album của năm tại Giải thưởng Âm nhạc Kim Khúc 2020. Là nơi khởi nguồn của ngữ hệ Nam Đảo, sự biến mất của mỗi bài dân ca cổ xưa đều là một sự im lặng trong cách nhận thức thế giới độc đáo.'
 date: 2026-03-18
 category: 'Music'
 tags:
   [
-    'người bản địa Đài Loan',
-    'âm nhạc truyền thống',
-    'truyền thừa văn hóa',
-    'nhạc cụ',
-    'nghi lễ lễ hội',
+    'Dân tộc bản địa',
+    'Âm nhạc truyền thống',
+    'Kế thừa văn hóa',
+    'Nhạc cụ',
+    'Lễ hội',
   ]
 subcategory: '傳統音樂'
 author: 'Taiwan.md'
@@ -23,6 +18,11 @@ lastVerified: 2026-03-19
 lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 12
+translatedFrom: 'Music/台灣原住民音樂傳統.md'
+sourceCommitSha: '2456494561'
+sourceContentHash: 'sha256:c9aa499e9c84c71a'
+sourceBodyHash: 'sha256:b2e261c439c4d6f4'
+translatedAt: '2026-12-16T09:25:06.134308+00:00'
 ---
 
 # Truyền thống âm nhạc của các dân tộc bản địa Đài Loan

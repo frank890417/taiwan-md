@@ -1,15 +1,15 @@
 ---
-title: 'Chuyển động kiếp khích lệch và hoạt động địa chấn của Đài Loan'
-description: 'Khám phá đặc điểm địa chất của Đài Loan nằm ở giao tiếp giữa kiếp khích lục Đâu Á và kiếp khích biển Philippines, cùng nguyên nhân gây ra các hoạt động địa chấn thường xuyên.'
+title: 'Chuyển động mảng kiến tạo và hoạt động địa chấn tại Đài Loan'
+description: 'Nằm giữa sự kẹp chặt của hai mảng kiến tạo lớn, Đài Loan tọa lạc tại ranh giới giữa mảng Á-Âu và mảng Biển Philippines, với tốc độ đẩy nhau khoảng 7-8 cm mỗi năm và chỉ mới nhô lên khỏi mặt biển cách đây khoảng 5 triệu năm. Toàn đảo có 36 đường đứt gãy đang hoạt động; vùng địa chấn phía Tây có tâm chấn nông và là nơi tập trung khoảng 80% dân số, trong khi vùng địa chấn phía Đông diễn ra thường xuyên với độ sâu lên tới 300 km. Trận đại động đất 921 năm 1999 có cường độ 7,3 độ Richter khiến 2.415 người tử vong, với độ dịch chuyển thẳng đứng lớn nhất tại đứt gãy Chelongpu là 8 mét, thúc đẩy việc sửa đổi các quy định về chống động đất; trận động đất Hualien ngày 03/04/2024 là trận động đất lớn nhất kể từ sau sự kiện 921, đồng thời xảy ra lỗi không phát cảnh báo sớm tại khu vực Song Bắc. Với mật độ động đất thuộc hàng cao nhất thế giới, Đài Loan đang học cách chung sống với động đất thông qua hệ thống giám sát dày đặc và các công nghệ cảnh báo sớm.'
 date: 2026-03-18
 category: 'Geography'
 tags:
   [
     'Địa chất',
-    'Chuyển động kiếp khích',
-    'Địa chấn',
-    'Đứt gãy hoạt động',
-    'Thảm họa tự nhiên',
+    'Chuyển động mảng kiến tạo',
+    'Động đất',
+    'Đứt gãy đang hoạt động',
+    'Thiên tai',
   ]
 subcategory: '地形與地質'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣板塊運動與地震活動.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:e5a1373630fd1073'
 sourceBodyHash: 'sha256:6ce2095cf81ca454'
-translatedAt: '2026-11-18T16:44:03.502852+00:00'
+translatedAt: '2026-12-16T08:45:22.620330+00:00'
 ---
 
 # Chuyển động kiếp khích lệch và hoạt động địa chấn của Đài Loan

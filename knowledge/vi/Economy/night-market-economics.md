@@ -1,6 +1,6 @@
 ---
 title: 'Kinh tế học chợ đêm: Một kỳ tích kinh doanh không thương hiệu'
-description: 'Khám phá cách các chợ đêm Đài Loan tạo ra kỳ tích kinh tế với giá trị sản lượng gần 400 tỷ NT$ mà không cần thương hiệu, trang trí hay địa điểm cố định'
+description: 'Nền kinh tế vỉa hè không thương hiệu, với 233.000 gian hàng trên toàn Đài Loan vào năm 2023 đã tạo ra doanh thu khoảng NT$ 395,4 tỷ, nuôi sống 470.000 gia đình; dù đi ngược lại các lý thuyết kinh doanh nhưng đây lại là danh thiếp du lịch chính thức của chính quyền. Chỉ riêng chợ đêm Feng Chia đã đạt doanh thu 9,39 tỷ NT$ vào năm 2017; trong số 37 địa điểm được Michelin Bib Gourmand đề cử tại Đài Bắc năm 2025, có tới 7 địa điểm là ẩm thực đường phố tại các chợ đêm. Các video của KOL, đánh giá trên Google và dòng người xếp hàng đã tự hình thành nên một hệ sinh thái marketing không tốn chi phí quảng cáo. Tuy nhiên, từ năm 2018 đến 2023, số lượng gian hàng trên toàn Đài Loan đã giảm gần 100.000 sạp trong vòng 5 năm, cùng với vấn đề an toàn thực phẩm và tình trạng già hóa dân số đang thúc đẩy quá trình chuyển đổi theo hướng "ít mà tinh". Chân lý kinh doanh được chứng minh qua các chợ đêm rất cổ điển: Thứ khiến khách hàng xếp hàng không phải là thương hiệu, mà chính là giá trị.'
 date: 2026-03-21
 category: 'Economy'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Đài Loan',
     'Mô hình kinh doanh',
     'Du lịch',
-    'Món ăn nhẹ',
+    'Ẩm thực đường phố',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T14:53:23+08:00'
+translatedAt: '2026-12-16T08:49:02.377522+00:00'
 ---
 
 > Mỗi tối vào lúc sáu giờ, 233.000 gian hàng tại Đài Loan đồng loạt lên đèn. Không có thương hiệu thống nhất, không trang trí xa hoa, thậm chí không có địa điểm cố định, nhưng những quầy hàng trông có vẻ "thiếu chuyên nghiệp" này lại tạo ra giá trị sản lượng gần 400 tỷ NT$ mỗi năm, nuôi sống 470.000 gia đình. Đây là mô hình kinh doanh kỳ lạ nhất thế giới, và cũng là cuộc thử nghiệm kinh tế thành công nhất của Đài Loan.

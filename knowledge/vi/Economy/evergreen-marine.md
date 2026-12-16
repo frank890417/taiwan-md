@@ -1,22 +1,21 @@
 ---
 title: 'Doanh nghiệp Đài Loan: Evergreen Marine'
-description: 'Một chiếc tàu chở hàng đã qua sử dụng 15 năm tuổi, 17 năm sau trở thành công ty vận tải container lớn nhất thế giới — rồi di chúc của người sáng lập đã xé toạc một đế chế'
-translatedFrom: 'Economy/台灣企業：長榮海運.md'
-sourceCommitSha: '69b3afd91'
-sourceContentHash: 'sha256:8bed402beaecae31'
-sourceBodyHash: 'sha256:97f9ec5722ee27b9'
-translatedAt: '2026-08-09T08:07:25+08:00'
+description: 'Công ty hàng hải do con trai một thợ mộc sáng lập, năm 1968 Trương Vinh Phát khởi nghiệp với một tàu hàng cũ 15 năm tuổi, năm 1975 khai trương tuyến đường hàng container định kỳ đầu tiên của Đài Loan, năm 1985 sau mới 17 năm thành lập đã trở thành công ty tàu container lớn nhất thế giới. Năm 2021, tàu Ever Given mắc cạn ở Cổ Suez trong sáu ngày, khiến 422 tàu bị mắc kẹt; cùng năm, cước phí vận chuyển cao kỷ lục do đại dịch mang lại lợi nhuận sau thuế NT$239 tỷ cho Evergreen. Năm 2016, Trương Vinh Phát qua đời, di chúc chỉ định con độc nhất của vợ hai là Trương Quốc Vĩ dẫn đến vụ kiện kéo dài tám năm, năm 2024 Tòa án Tối cao xác nhận di chúc có hiệu lực. Hiện đội tàu vẫn đứng thứ bảy toàn cầu, sau khi vua tàu qua đời, ai sẽ cầm lái vẫn chưa có câu trả lời.'
 date: 2026-03-24
 category: 'Economy'
-tags:
-  ['Economy', 'doanh nghiệp', 'vận tải biển', 'hậu cần', 'thương mại quốc tế']
+tags: ['Kinh tế', 'Doanh nghiệp', 'Hàng hải', 'Logistics', 'Thương mại quốc tế']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 9
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-curation: incubating
+curation: 'incubating'
+translatedFrom: 'Economy/台灣企業：長榮海運.md'
+sourceCommitSha: '8eba24434a'
+sourceContentHash: 'sha256:8bed402beaecae31'
+sourceBodyHash: 'sha256:97f9ec5722ee27b9'
+translatedAt: '2026-12-16T08:59:45.852210+00:00'
 ---
 
 > **Tổng quan 30 giây**

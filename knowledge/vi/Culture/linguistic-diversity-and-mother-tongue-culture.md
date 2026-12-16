@@ -1,29 +1,29 @@
 ---
-translatedFrom: 'Culture/語言多樣性與母語文化.md'
-sourceCommitSha: 'f712b7242'
-sourceContentHash: 'sha256:0f2cf9fae60042d8'
-sourceBodyHash: 'sha256:62570a25d7db63f6'
-translatedAt: '2026-08-09T11:16:34+08:00'
-title: 'Đa dạng ngôn ngữ và văn hóa tiếng mẹ đẻ'
-description: 'Từ tiếng Đài đến tiếng Khách Gia và ngôn ngữ Nam Đảo bản địa, Đài Loan bảo tồn và phát triển văn hóa tiếng mẹ đẻ trong xã hội đa ngôn ngữ như thế nào'
-date: '2026-03-18'
+title: 'Sự đa dạng ngôn ngữ và văn hóa tiếng mẹ đẻ'
+description: 'Một hòn đảo, bốn loại ngôn ngữ cùng tồn tại: người sử dụng tiếng Đài Loan chiếm khoảng 72%, tiếng Hakka khoảng 12%, tiếng Quốc ngữ khoảng 13%, cùng với 42 ngôn ngữ thuộc hệ Nam Đảo của 16 dân tộc bản địa. Trải qua giai đoạn đứt gãy khi "tiếng Quốc ngữ độc tôn" dẫn đến việc cấm nói phương ngữ tại trường học, sau khi dỡ bỏ thiết quân luật, Đài Loan đã chuyển hướng sang phục hưng ngôn ngữ: năm 2001, các ngôn ngữ bản địa được đưa vào giảng dạy tại trường học, và năm 2019, "Luật Phát triển Ngôn ngữ Quốc gia" đã xác lập vị thế bình đẳng giữa các tiếng mẹ đẻ với tiếng Quốc ngữ. Tuy nhiên, mức độ sức sống có sự chênh lệch lớn: tiếng Hakka đang suy giảm rõ rệt, đa số ngôn ngữ của người bản địa đang đứng trước nguy cơ mai một nghiêm trọng; các nhà nghiên cứu ước tính nếu không có sự can thiệp, một số phương ngữ có thể biến mất trong vòng 20 năm tới. Từ độc tôn đến cùng tồn tại, hòn đảo này đang thử nghiệm những giải pháp khác ngoài sự đồng hóa đơn nhất.'
+date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'ngôn ngữ',
-    'tiếng mẹ đẻ',
-    'tiếng Đài',
-    'tiếng Khách Gia',
-    'ngôn ngữ Nam Đảo bản địa',
-    'đa dạng văn hóa',
+    'Ngôn ngữ',
+    'Tiếng mẹ đẻ',
+    'Tiếng Đài Loan',
+    'Tiếng Hakka',
+    'Ngôn ngữ bản địa',
+    'Đa văn hóa',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
 readingTime: 10
 featured: true
-lastVerified: '2026-03-19'
+lastVerified: 2026-03-19
 lastHumanReview: true
+translatedFrom: 'Culture/語言多樣性與母語文化.md'
+sourceCommitSha: '2456494561'
+sourceContentHash: 'sha256:0f2cf9fae60042d8'
+sourceBodyHash: 'sha256:62570a25d7db63f6'
+translatedAt: '2026-12-16T09:28:08.522345+00:00'
 ---
 
 # Đa dạng ngôn ngữ và văn hóa tiếng mẹ đẻ

@@ -1,16 +1,16 @@
 ---
-title: 'Tuyến tuyến Wenhú: Cách một tuyến metro biến thất bại thành một phần của đời sống đô thị'
-description: 'Tiền thân là tuyến Mộc Tằng, tuyến Wenhú từng bao vây bởi hỏa hoạn, lốp bùng, vết nứt cột giữ và tranh chấp hợp đồng, nhưng cũng nhờ đó mà Đài Loan hình thành được bộ khả năng vận hành và bảo trì metro đầu tiên.'
+title: 'Tuyến Văn Hồ: Cách một tuyến tàu điện ngầm biến thất bại thành nhịp sống thường nhật của thành phố'
+description: 'Tuyến Wuzhou là tuyến tàu điện ngầm vận hành thương mại đầu tiên tại Đài Loan, với tổng chiều dài 10,9 km và 12 nhà ga. Trước khi thông xe vào ngày 28 tháng 3 năm 1996, tuyến này đã trải qua nhiều sự cố như hỏa hoạn trong đợt thử nghiệm năm 1993, nổ lốp và vết nứt dầm mái năm 1995. Hai tháng sau khi đi vào hoạt động, hãng Matra đã rút lui không báo trước và mang theo cả tài liệu hướng dẫn bảo trì, buộc hệ thống MRT Đài Bắc phải tự thiết lập năng lực sửa chữa. Sau khi tuyến Neihu gia nhập vào năm 2009, hai tuyến này được hợp nhất thành tuyến Văn Hồ. Giá trị của tuyến màu nâu này không nằm ở hào quang "tuyến đầu tiên", mà ở việc chứng minh độ tin cậy của hệ thống công cộng thông qua những kiến thức không bị che giấu sau thất bại.'
 date: 2026-08-21
 category: 'Geography'
 tags:
   [
-    'Tuyến metro Đài Bắc',
-    'Tuyến Wenhú',
-    'Tuyến Mộc Tằng',
-    'Dự án công cộng',
+    'Tàu điện ngầm Đài Bắc',
+    'Tuyến Văn Hồ',
+    'Tuyến Wuzhou',
+    'Công trình công cộng',
     'Giao thông đô thị',
-    'Quản lý dự án',
+    'Quản lý kỹ thuật',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-28T23:05:37.703178+00:00'
+translatedAt: '2026-12-16T09:17:31.144748+00:00'
 ---
 
 > **30 giây tóm tắt:** Hôm nay, dòng màu nâu của Tuyến Wenhú đã quen thuộc với người dân Đài Bắc, nhưng tiền thân là tuyến Mộc Tằng từng trải qua hỏa hoạn, lốp bùng, vết nứt cột giữ và khủng hoảng niềm tin trước khi khánh thành. Bài viết bắt đầu từ năm 1996 với tuyến metro đầu tiên, theo dõi cách một hệ thống nước ngoài đã bị nhà sản xuất rời khỏi nhưng được đội ngũ Đài Loan tái hiểu, sửa chữa và cuối cùng trở thành hạ tầng vận chuyển hàng ngày xuyên qua đô thị. Trọng tâm không phải là danh hiệu "tuyến metro đầu tiên" mà là cách một hệ thống công cộng truyền lại kiến thức từ thất bại cho chuyến xe kế tiếp.

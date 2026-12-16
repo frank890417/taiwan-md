@@ -1,14 +1,14 @@
 ---
-title: 'Ẩm thực khu tập thể quân nhân (眷村菜): Hương vị của các tỉnh thành sau cuộc di cư lớn năm 1949'
-description: 'Hương vị từ các tỉnh thành được mang đến bởi gần 1,2 triệu dân quân sự và dân thường từ đại lục vào Đài Loan trong khoảng thời gian trước và sau năm 1949, cách thức bảo tồn hương vị qua những căn bếp trong khu tập thể và sau khi di dời.'
+title: 'Ẩm thực làng quân nhân Đài Loan'
+description: 'Hương vị Đài Loan được hòa quyện từ bên trong những hàng rào tre. Khoảng 1,2 triệu quân dân đã di cư đến Đài Loan vào khoảng năm 1949, với hàng trăm nghìn người sinh sống trong các làng quân nhân (quyển thôn). Sự giao thoa giữa hương vị Sơn Đông, Tứ Xuyên và Giang Triết trong cùng một cộng đồng đã tạo nên nền ẩm thực làng quân nhân độc đáo, không thể chỉ thuộc về riêng một tỉnh nào. Món mì bò hầm hương vị Tứ Xuyên được Lộ Diệu Đông (Lu Yaodong) nghiên cứu xác nhận là có nguồn gốc từ Đài Loan; tiệm mì vị Tứ Xuyên sớm nhất có thể kiểm chứng đã mở tại Cương Sơn, Cao Hùng vào năm 1962. Việc sửa đổi các quy định vào năm 1996 đã khiến sự tồn tại vật chất của các làng quân nhân nhanh chóng biến mất, biến Tứ Tứ Nam Thôn trở thành một biểu tượng về vị giác. Một hình ảnh trọn vẹn cần phải nhìn thấy cả nỗi nhớ quê hương của quân nhân di cư, sự tiếp nhận của xã hội bản địa và sự thay đổi trong nhận thức của thế hệ thứ hai, thay vì chỉ coi đó là một khuôn mẫu duy nhất về "vị ngoại tỉnh".'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Ẩm thực khu tập thể quân nhân',
-    'ẩm thực ngoại tỉnh',
-    '/vi/food/beef-noodle-soup/',
-    'cuộc di cư lớn',
+    'ẩm thực làng quân nhân',
+    'món ăn ngoại tỉnh',
+    'mì bò',
+    'cuộc đại di cư',
     'hàng rào tre',
   ]
 subcategory: '族群飲食'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:29+08:00'
+translatedAt: '2026-12-16T09:38:43.210762+00:00'
 ---
 
 # Ẩm thực khu tập thể quân nhân (眷村菜)

@@ -1,15 +1,15 @@
 ---
-title: 'Sân khấu Đài Loan và Nghệ thuật Biểu diễn'
-description: 'Cách một thanh niên văn học 26 tuổi tạo ra đơn vị múa đương đại đầu tiên của thế giới nói tiếng Hoa, cách những diễn viên kịch cổ truyền khiến Shakespeare nói tiếng Trung'
+title: 'Nhà hát và Nghệ thuật biểu diễn Đài Loan'
+description: 'Từ Cloud Gate Dance Theatre đến Trung tâm Nghệ thuật Weiwuying, các nhà hát tại Đài Loan đã chứng minh rằng hòn đảo nhỏ này có thể tạo ra nghệ thuật tầm cỡ thế giới. Năm 1973, Lâm Hoài Dân, một thanh niên yêu văn học ở tuổi 26, đã thành lập Cloud Gate Dance Theatre, đoàn múa đương đại đầu tiên trong cộng đồng Hoa ngữ; trong suốt 50 năm qua, đoàn đã có hơn 1.700 buổi biểu diễn trên hơn 200 sân khấu toàn cầu. Năm 1986, Ngô Hưng Quốc đã khiến Shakespeare phải "nói tiếng Hoa" thông qua vở Kinh kịch "Thành quốc dục vọng", đưa Contemporary Legend Theatre trở thành đoàn nghệ thuật duy nhất của Đài Loan tiến vào ba liên hoan nghệ thuật lớn nhất thế giới. Lanling Theatre đã thắp lên ngọn lửa cho phong trào sân khấu nhỏ trước thời kỳ dỡ bỏ thiết quân luật, trong khi Nhà hát Quốc gia Đài Bắc và Trung tâm Nghệ thuật Weiwuying đã hoàn thiện bản đồ các nhà hát tại cả hai miền Nam - Bắc. Thành công của họ không phải là sự mô phỏng, mà là sự dung hợp.'
 date: 2026-03-22
 category: 'Art'
 tags:
   [
-    'sân khấu',
-    'nghệ thuật biểu diễn',
-    'múa',
-    'Yên Môn Vũ Tập',
-    'Kịch Truyền Kỳ Đương Đại',
+    'Nhà hát',
+    'Nghệ thuật biểu diễn',
+    'Khiêu vũ',
+    'Cloud Gate Dance Theatre',
+    'Contemporary Legend Theatre',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣劇場與表演藝術.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:cddfbcb9ade43ff2'
 sourceBodyHash: 'sha256:0f8dee8662286dcf'
-translatedAt: '2026-11-18T21:53:41.614692+00:00'
+translatedAt: '2026-12-16T08:54:42.420584+00:00'
 ---
 
 # Sân khấu Đài Loan và Nghệ thuật Biểu diễn: Đảo nhỏ Tây Thái Bình Dương tạo nên chấn động trên sân khấu thế giới

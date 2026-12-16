@@ -1,9 +1,9 @@
 ---
-title: 'Văn hóa YouBike và cuộc cách mạng vi giao thông tại Đài Loan'
-description: 'Từ "dặm cuối cùng" đến hạ tầng thiết yếu hàng ngày, cách YouBike thay đổi thói quen di chuyển và cảm quan thời gian tại các đô thị Đài Loan thông qua mức phí thấp, mật độ trạm dày đặc và điều phối tức thời.'
+title: 'Văn hóa YouBike tại Đài Loan và cuộc cách mạng giao thông vi mô đô thị'
+description: 'Hệ thống xe đạp công cộng tại các đô thị Đài Loan đã chuyển mình từ vai trò phụ trợ kết nối chặng đầu và chặng cuối của tàu điện ngầm thành một lựa chọn mặc định cho việc đi lại hàng ngày: Năm 2023, lượng thuê xe tại Đài Bắc đạt 46 triệu lượt, và vào tháng 3 năm 2024 đã thiết lập kỷ lục mới với 207.000 lượt trong một ngày. Việc áp dụng mức phí thuê từ NT$5 đã khiến lượng thuê ngày thường giảm 14%, ngày cuối tuần giảm 43%, và tỷ lệ luân chuyển xe giảm từ 10,4 lần xuống còn 8,0 lần; sau khi khôi phục chính sách miễn phí 30 phút đầu, lượng khách hàng trong ngày đã tiệm cận hoặc vượt mức 190.000 lượt. Mặc dù tỷ lệ xe hiện diện đạt khoảng 90%, nhưng người đi làm thường xuyên gặp tình trạng không thể mượn được xe, khi mà giá trị trung bình không thể giải quyết được nhu cầu trong 10 phút cao điểm. Khi xe đạp trở thành một cơ sở hạ tầng thiết yếu, điều mà đô thị cần tái phân bổ chính là từng phút giây mà mỗi người dân thực sự cần đến nó.'
 date: 2026-04-14
 category: 'Lifestyle'
-tags: ['YouBike', 'Giao thông đô thị', 'Vận tải xanh', 'Vi giao thông']
+tags: ['YouBike', 'Giao thông đô thị', 'Vận tải xanh', 'Giao thông vi mô']
 subcategory: '交通與移動'
 author: 'Wilson Chen'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Lifestyle/台灣YouBike文化與城市微交通革命.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:71377fcdfb99db3b'
 sourceBodyHash: 'sha256:b4c2bbb618fa4629'
-translatedAt: '2026-11-05T01:48:45+08:00'
+translatedAt: '2026-12-16T09:01:15.787393+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:**
