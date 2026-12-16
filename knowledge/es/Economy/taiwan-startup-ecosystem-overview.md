@@ -1,16 +1,16 @@
 ---
-title: 'Ecosistema de startups en Taiwán'
-description: 'La trayectoria del ecosistema de startups en Taiwán, desde los desafíos iniciales hasta el entorno actual de aceleradoras, capital de riesgo y la búsqueda de unicornios.'
+title: 'Ecosistema de Startups'
+description: 'El ecosistema de startups en Taiwán ha evolucionado desde la escasez de capital tras la burbuja de las puntocom hasta convertirse en un sistema maduro, con AppWorks habiendo asesorado a más de 600 startups y gestionado US$386 millones desde 2010. Gogoro realizó una cotización por SPAC en el Nasdaq en 2022, Appier debutó en la bolsa de Tokio en 2021, y 91APP fue la primera startup puramente SaaS en Taiwán en salir a bolsa. Sin embargo, el mercado interno de 23 millones de personas no es suficiente para lograr una escalabilidad masiva, y la brecha de financiación tras la Serie C está obligando a las empresas con potencial a reestructurarse en el extranjero. El gran interrogante de la próxima década será si, tomando como ejes la industria de semiconductores y su papel como puente hacia el sudeste asiático, podrá surgir una empresa de clase mundial.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Startups',
-    'Emprendimiento',
-    'Capital Riesgo',
-    'Aceleradora',
+    'startups',
+    'emprendimiento',
+    'capital riesgo',
+    'aceleradora',
     'AppWorks',
-    'Unicornio',
+    'unicornio',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ lastHumanReview: true
 difficulty: 'intermediate'
 readingTime: 9
 translatedFrom: 'Economy/新創生態系.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:1e8e1f58a3244dd0'
 sourceBodyHash: 'sha256:07a9caf907dd16bd'
-translatedAt: '2026-09-23T09:26:34+08:00'
+translatedAt: '2026-12-16T08:12:28.271132+00:00'
 ---
 
 # Ecosistema de startups en Taiwán

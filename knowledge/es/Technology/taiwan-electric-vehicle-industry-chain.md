@@ -1,15 +1,15 @@
 ---
-title: 'Desarrollo de la cadena de valor de vehículos eléctricos en Taiwán'
-description: 'Explorando el ecosistema completo de la industria de vehículos eléctricos de Taiwán, desde la tecnología de baterías hasta la estrategia de transición a cero emisiones para 2030.'
+title: 'Desarrollo de la cadena de suministro de vehículos eléctricos en Taiwán'
+description: 'Como eslabón clave para los objetivos de cero emisiones netas, la cadena de suministro de vehículos eléctricos en Taiwán ha formado un ecosistema propio que va desde los semiconductores hasta el control de motores. El sector del transporte representa el 14% de las emisiones de gases de efecto invernadero. El gobierno está priorizando el transporte público, estableciendo objetivos para la electrificación de los autobuses urbanos en 2030, y una cuota de mercado del 30% para turismos y del 35% para motocicletas, con el fin de lograr una electrificación total para 2040. La plataforma MIH de Hon Hai ha atraído a más de 2,000 empresas, la red de intercambio de baterías de Gogoro cuenta con más de 2,500 puntos, y los estándares de carga rápida para motocicletas eléctricas han sido incluidos en las normas internacionales de la IEC. Sin embargo, las celdas de batería representan la brecha más evidente frente a China, Japón y Corea; la capacidad de consolidarse como un centro de la cadena de suministro en Asia-Pacífico dependerá de la producción en masa de baterías de estado sólido y de la velocidad en el desarrollo de chips automotrices e infraestructura de carga.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
-    'Vehículos eléctricos',
+    'vehículos eléctricos',
     'tecnología de baterías',
     'infraestructura de carga',
-    'transición a cero emisiones',
-    'transporte verde',
+    'transición hacia cero emisiones netas',
+    'transporte ecológico',
   ]
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-11-18T12:47:18.349406+00:00'
+translatedAt: '2026-12-16T08:16:14.451221+00:00'
 ---
 
 # Desarrollo de la cadena de valor de vehículos eléctricos en Taiwán

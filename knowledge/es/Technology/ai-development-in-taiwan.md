@@ -1,14 +1,14 @@
 ---
-title: 'El ascenso de la nación insular de IA: el marco de política de inteligencia artificial de Taiwán'
-description: 'Desde el impacto de AlphaGo hasta la ola de IA generativa, cómo Taiwán, con su «pequeño país, gran estrategia», encuentra un posicionamiento único en el campo de la inteligencia artificial'
+title: 'El ascenso de la nación de la IA: El marco de políticas de la inteligencia artificial en Taiwán'
+description: 'Una nación isleña que responde con una «gran estrategia para un pequeño país de IA». Tras la derrota de Lee Sedol por AlphaGo (4-1) en 2016, en 2017 se propuso un plan nacional con una inversión prevista de aproximadamente NT$16,000 millones. En 2018, comenzó el funcionamiento de la Escuela de Inteligencia Artificial de Taiwán y las universidades NTU, NTHU y NCKU establecieron cuatro centros de investigación de innovación en IA; TSMC fabrica chips para gigantes de la IA como NVIDIA, transformando su ventaja en semiconductores en una irreemplazabilidad dentro de la cadena de suministro. El Plan de Acción de IA 2.0 tiene como objetivo aumentar los beneficios y el valor de producción en más de NT$250,000 millones para 2026, mientras que la «Ley Básica de Inteligencia Artificial» superará su tercera lectura en diciembre de 2025. En menos de una década se ha construido un ecosistema que va desde los chips hasta las aplicaciones, pero el camino aún no está completo debido a la escasez de talento de alto nivel y las tensiones regulatorias sobre los datos.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
     'Inteligencia artificial',
-    'Política de IA',
+    'Políticas de IA',
     'Semiconductores',
-    'Política tecnológica',
+    'Políticas tecnológicas',
     'Transformación digital',
     'Innovación',
   ]
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T16:15:58.707524+00:00'
+translatedAt: '2026-12-16T08:35:07.624588+00:00'
 ---
 
 # El ascenso de la nación insular de IA: el marco de políticas de inteligencia artificial de Taiwán

@@ -1,15 +1,15 @@
 ---
-title: 'Especies endémicas'
-description: 'La rica biodiversidad de Taiwán: producto de la geografía insular, las zonas climáticas verticales y la evolución por aislamiento prolongado.'
+title: 'Especies Endémicas'
+description: 'Un laboratorio de evolución en compresión vertical: una isla de 36,000 kilómetros cuadrados que va desde el nivel del mar hasta los 3,952 metros del Monte Yushan, con climas que van desde lo tropical a lo frío y aislados por el estrecho. Este entorno ha albergado 29 especies de aves endémicas, 14 de mamíferos y aproximadamente 1,000 especies de plantas vasculares endémicas. El faisán de Formosa aparece en los billetes de NT$1,000, el salmón de ojos rosados sobrevive en las partes altas del río Dajia, y la mariposa Papilio bianor depende exclusivamente del árbol de té de Taiwán como huésped. La extinción es irreversible; las amenazas más urgentes son la destrucción del hábitat y las especies invasoras. Conservar las especies endémicas no se trata solo de proteger a las especies emblemáticas, sino que es el indicador para evaluar la integridad del ecosistema de la isla.'
 date: 2026-03-17
 category: 'Nature'
 tags:
   [
     'Naturaleza',
-    'especies endémicas',
-    'biodiversidad',
-    'oso negro de Taiwán',
-    'salmón de ojos de cerezo',
+    'Especies endémicas',
+    'Biodiversidad',
+    'Oso negro de Taiwán',
+    'Salmón de ojos rosados',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T05:58:05+08:00'
+translatedAt: '2026-12-16T08:08:53.389561+00:00'
 ---
 
 # Especies endémicas

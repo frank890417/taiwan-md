@@ -1,11 +1,11 @@
 ---
-title: 'La comunidad taiwanesa de Game Jam'
-description: 'Desde la llegada de Global Game Jam a Taiwán hasta KUSO GAME JAM y su filosofía del juego malo: cómo la comunidad taiwanesa de Game Jam se convirtió en una incubadora y campo de pruebas para el ecosistema de juegos independientes en una década'
+title: 'Comunidad de Game Jam en Taiwán'
+description: 'La comunidad de Game Jam en Taiwán comenzó en la Universidad Yuan Ze. En 2012, Faust Li y IGDSHARE organizaron el primer MIT Game Jam público registrable; posteriormente se estableció la sede de Taipei para el Global Game Jam, donde la presión de entregar un proyecto en 48 horas permitió a muchos completar su primer juego. Por otro lado, KUSO GAME JAM, nacido en 2015, sigue un camino distinto: no importa si el juego es malo, el objetivo es precisamente crear algo absurdo o de mal gusto, habiendo celebrado ya 12 ediciones consecutivas hasta 2026. Mientras que GGJ entrena la capacidad de finalizar proyectos bajo restricciones, KUSO practica la honestidad ante los malos gustos; estas dos filosofías coexisten formando una red informal que conecta a estudiantes, desarrolladores y la industria.'
 date: 2026-04-27
 category: 'Technology'
 tags:
   [
-    'juegos',
+    'videojuegos',
     'juegos independientes',
     'Game Jam',
     'comunidad',
@@ -21,10 +21,10 @@ lastHumanReview: true
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/台灣Game-Jam社群.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:f932c57f5b497190'
 sourceBodyHash: 'sha256:09023ab1d3d01f3b'
-translatedAt: '2026-11-04T17:29:46.008640+00:00'
+translatedAt: '2026-12-16T08:53:46.010815+00:00'
 ---
 
 # La comunidad taiwanesa de Game Jam

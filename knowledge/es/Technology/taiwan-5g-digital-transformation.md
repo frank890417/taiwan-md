@@ -1,6 +1,6 @@
 ---
 title: 'Construcción de la red 5G y transformación digital en Taiwán'
-description: 'Taiwán avanza del liderazgo en 4G al despliegue de 5G, explorando la estrategia nacional de transformación digital y el desarrollo de aplicaciones inteligentes'
+description: 'Con una inversión superior a los NT$142,191 millones en la construcción de redes 5G, Chunghwa Telecom fue el primero en lanzar sus servicios el 30 de junio de 2020, seguidos por las otras cuatro operadoras en octubre. El total de las licitaciones para las bandas de 3.5GHz y 28GHz ascendió a NT$142,191 millones; para el primer trimestre de 2022, la cantidad de estaciones base alcanzó las 29,087, con una cobertura de población del 94.36%. El gobierno ha diseñado una estrategia integral de transformación digital mediante el plan DIGI+, coordinada por el Ministerio de Desarrollo Digital desde su creación en agosto de 2022. Sin embargo, mientras la infraestructura se despliega rápidamente, la adopción por parte de los usuarios es lenta: la tasa de penetración apenas superó el 25% a finales de 2022, y las cinco operadoras de telecomunicaciones se consolidaron en tres hacia finales de 2023. La brecha entre la velocidad de construcción y la adopción de aplicaciones es el núcleo de la política 5G actual en Taiwán.'
 date: 2026-03-18
 category: 'Technology'
 tags:
@@ -8,8 +8,8 @@ tags:
     '5G',
     'transformación digital',
     'Ministerio de Desarrollo Digital',
-    'ciudades inteligentes',
-    'industria de telecomunicaciones',
+    'ciudad inteligente',
+    'industria de las telecomunicaciones',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-11-17T18:23:56.795641+00:00'
+translatedAt: '2026-12-16T08:44:52.416032+00:00'
 ---
 
 # Construcción de la red 5G y transformación digital en Taiwán

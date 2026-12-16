@@ -1,16 +1,16 @@
 ---
-title: 'Historia de la industria televisiva de Taiwán: una revolución suave desde TTV hasta Qseries Drama'
-description: '54 años en la televisión de Taiwán, desde el lanzamiento de TTV en 1962 hasta Qseries Drama en 2016: del "monopolio político-militar" al auge de los medios públicos. ¿Cómo pudo una plataforma sin publicidad contar historias que a todos les gustaban?'
+title: "Historia de la industria televisiva de Taiwán: De las 'Tres Grandes' a la revolución de Public Force"
+description: 'Los 54 años de historia de la televisión en Taiwán representan la evolución de «quién tiene el poder de contar historias»: en 1962 se inició la TTV, y las tres grandes cadenas estatales (provinciales, partidistas y nacionales) monopolizaron el mercado durante 30 años; en 1998 se lanzó PTS, dando origen al primer medio público no comercial de Taiwán tras un largo proceso de 18 años; en 2016, Wang Hsiao-ti junto a ocho directores fundó Public Force, que con apenas un 0,5% de audiencia logró 24 nominaciones y 5 premios en los Golden Bell Awards de 2017, permitiendo que los dramas taiwaneses trascendieran los marcos de las series de ídolos y los dramas rurales. La industria ha atravesado el fin de la señal analógica en 2012 y el impacto del OTT, alcanzando una facturación total de NT$162.500 millones en 2021; mientras los narradores han cambiado tres veces, mantener el escenario es cada vez más difícil.'
 date: 2026-03-31
 category: 'Technology'
 tags:
   [
     'televisión',
-    'medio público',
-    'qseries drama',
-    'ttv',
-    'reforma mediática',
-    'drama taiwanés',
+    'PTS',
+    'Public Force',
+    'Las Tres Grandes',
+    'reforma de medios',
+    'dramas taiwaneses',
   ]
 subcategory: '影視與媒體'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-19T11:59:04+08:00'
+translatedAt: '2026-12-16T08:48:35.390778+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1962 se lanzó TTV, iniciando la era de la televisión en Taiwán; en 1998 nació el primer medio público no comercial con PTS; y en 2016, Qseries Drama logró que el drama taiwanés saliera del marco de las telenovelas y los dramas rurales con una cuota de audiencia del 0.5%. Los 54 años de la industria televisiva de Taiwán, desde el "monopolio político-militar" hasta la "revolución suave", son una historia sobre quién tiene derecho a contar historias.

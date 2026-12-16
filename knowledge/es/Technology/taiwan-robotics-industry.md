@@ -1,16 +1,16 @@
 ---
-title: 'La industria de la robótica en Taiwán'
-description: '¿Por qué la isla líder mundial en semiconductores debe "ponerse al día" en la era de la robótica? Un análisis desde la inauguración del NCAIR en 2026 sobre los milagros y puntos ciegos de la maquinaria de precisión taiwanesa.'
+title: 'Industria de la robótica en Taiwán'
+description: 'Con una fuerte especialización en componentes pero debilidad en máquinas completas, la industria robótica de Taiwán dio un paso clave el 10 de abril de 2026, cuando Lai Ching-te inauguró el Centro Nacional de IA Robótica (NCAIR) en Shalu, Tainan. Entre 2026 y 2029 se invertirán NT$20,000 millones, centrándose en cuatro áreas de aplicación principales como el cuidado de personas mayores en el hogar y ocupaciones de alto riesgo. En el ranking de las 100 mejores empresas de robótica humanoide global de 2025 de Morgan Stanley, Taiwán cuenta con TSMC, Hon Hai, Wah Da Industrial y Hiwin; sin embargo, el 80% de las articulaciones de los robots humanoides más avanzados del mundo utilizan reductores armónicos japoneses. El NCAIR no es un punto de partida, sino una etapa de nivelación: pasar de la parte media y alta de la cadena de suministro a convertirse en integradores de sistemas es la lección que esta isla debe aprender para volver a caminar.'
 date: 2026-04-11
 category: 'Technology'
 tags:
   [
-    'Robótica',
-    'Maquinaria de precisión',
-    'Semiconductores',
+    'robótica',
+    'maquinaria de precisión',
+    'semiconductores',
     'IA',
-    'Transformación industrial',
-    'HIWIN',
+    'transformación industrial',
+    'Hiwin',
     'NCAIR',
     '2026',
   ]
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣機器人產業.md'
-sourceCommitSha: '072283df36'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:7d9e3ed7bc5b3423'
 sourceBodyHash: 'sha256:6adfd64fad6e1f30'
-translatedAt: '2026-12-12T16:03:52.921225+00:00'
+translatedAt: '2026-12-16T08:29:53.773321+00:00'
 ---
 
 # La industria de la robótica en Taiwán

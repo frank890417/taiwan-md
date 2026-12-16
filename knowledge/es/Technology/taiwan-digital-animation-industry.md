@@ -1,15 +1,15 @@
 ---
-title: 'La industria de la imagen digital y la animación en Taiwán'
-description: 'De ser el mayor reino de subcontratación de animación del mundo a una nueva potencia de contenido original: la transformación de medio siglo de la industria digital en Taiwán.'
+title: 'Industria de imagen digital y animación en Taiwán'
+description: 'La industria de la imagen digital en Taiwán, que comenzó como un reino de subcontratación de animación, vio cómo Hong Guang Animation, fundada en 1978, se convertía en socio de producción internacional de Disney, llegando a tener más de 1,500 empleados en su apogeo y siendo apodada el "Disney de Oriente". En 1998, "Magic Boy" fue nominada al premio de Mejor Película de Animación en los Golden Horse Awards; Saiki Animation ganó el Daytime Emmy Award durante dos años consecutivos; y Replay Visual ganó el premio a Mejores Efectos Visuales en la 56.ª edición de los Golden Horse con "Detrás de la puerta". El hecho de que Hong Guang dibujara "Mulan" para Disney pero no pudiera poseer a Mulan, y cómo pasaron de dibujar los sueños de otros a crear sus propios sueños, es la historia de transformación escrita por esta isla durante medio siglo.'
 date: 2026-03-20
 category: 'Technology'
 tags:
   [
-    'Imagen digital',
-    'Animación',
-    'Efectos visuales',
-    'Industrias creativas',
-    'Industria cinematográfica y televisiva',
+    'imagen digital',
+    'animación',
+    'efectos visuales',
+    'industria cultural y creativa',
+    'industria audiovisual',
   ]
 subcategory: '數位娛樂'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Technology/台灣數位影像與動畫產業.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:692543a60baf3299'
 sourceBodyHash: 'sha256:bb5064886298647d'
-translatedAt: '2026-08-04T12:03:21+08:00'
+translatedAt: '2026-12-16T08:06:31.584344+00:00'
 ---
 
 # La industria de la imagen digital y la animación en Taiwán
