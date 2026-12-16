@@ -1,21 +1,30 @@
 ---
-title: '金針菇'
-description: '台湾での生活をテーマにしたコンテンツを通じて百万級の影響力を蓄積し、「韓国人の台湾生活」をニュースの見出しから日常的に視聴できるコンテンツジャンルへと変えた人物です。'
+title: '金針菇 (Kim Chingu)'
+description: '韓国籍の台湾在住YouTuberで、チャンネル「韓勾ㄟ金針菇」を運営しています。球団や芸能事務所などのシステムに頼らず、長年にわたり中国語を用いて言語、食文化、対人関係をライフストーリーとして発信してきました。「台湾にいる韓国人」という存在を、単なるニュースのトピックから、継続的に更新されるコンテンツジャンルへと進化させました。2026年4月にはシングル「啊金價」をリリースし、赤信号やレシートの不運など、台湾での「ちょっとした絶望感」をダンスミュージックに昇華させました。『自由時報』では「台湾サバイバルガイド」という題で報じられ、日常の経験を通じて台湾を理解するというスタイルを継承しています。'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
-  ['流行人物', '金針菇', '韓国', 'YouTuber', '在台韓国人', '新メディア', '台湾']
-readingTime: 9
+  [
+    '流行人物',
+    '金針菇',
+    '韓国',
+    'YouTuber',
+    '在台韓国人',
+    'ニューメディア',
+    '台湾',
+  ]
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-translatedFrom: People/金針菇.md
-sourceCommitSha: '69b3afd91'
+readingTime: 9
+curation: 'incubating'
+translatedFrom: 'People/金針菇.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:a4d0a0070adaa30d'
 sourceBodyHash: 'sha256:4b10f11517195560'
-translatedAt: 2026-05-17T05:33:00Z
-featured: false
+translatedAt: '2026-12-16T10:21:55.389290+00:00'
 ---
 
 > **30秒でわかる概要：** 金針菇（Jin）は球場の韓国応援団ではなく、プラットフォーム上で長期的に活動するクリエイターです。中国語で台湾での生活を記録し、「韓国人の台湾生活」を継続的に視聴できるコンテンツジャンルとして確立しました。その影響力は単一の動画や単一の出来事を超えて広がっています。

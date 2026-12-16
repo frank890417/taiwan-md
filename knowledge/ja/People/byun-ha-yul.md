@@ -1,29 +1,30 @@
 ---
-title: '辺荷律（ピョンハルル）'
-description: '中信兄弟の韓国援護代表からシーズンを跨いで続留する彼女は、高い人気の裏側で、家族の健康問題が気持ちに与える影響を公開インタビューで率直に語り、応援活動者の現実的な圧力の一面を示しています。'
+title: 'ピョン・ハリュル'
+description: '中信兄弟 Passion Sisters の韓国籍主力の一人です。2026年シーズンの新体制発表時も主力メンバーに含まれており、シーズンを跨いでの配置における固定メンバーとなっています。シーズン前の記者会見ではWBC（ワールド・ベースボール・クラシック）について触れ、台湾で活動を始めてから時間が経ち、この土地に対して深い愛着を感じていると語りました。また、祖父の体調が悪く母親が心配しているため、自身の気持ちが沈んでいることも率直に明かしました。周囲から応援者は常にポジティブであることを期待される中で、彼女は「状態が良くない」ことを明確に伝えることで、高い注目を浴びる応援活動に伴う精神的なコストをファンに示しました。'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '流行人物',
-    '辺荷律',
+    '著名人',
+    'ピョン・ハリュル',
     '韓国',
     'チアリーダー',
     '中信兄弟',
     'Passion Sisters',
-    '中華プロ野球リーグ',
+    '中華職棒',
   ]
-readingTime: 9
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-translatedFrom: People/邊荷律.md
-sourceCommitSha: '69b3afd91'
+readingTime: 9
+curation: 'incubating'
+translatedFrom: 'People/邊荷律.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:860b8c0055b0c881'
 sourceBodyHash: 'sha256:34601056f655cc89'
-translatedAt: 2026-05-17T05:33:00Z
-featured: false
+translatedAt: '2026-12-16T10:31:00.575864+00:00'
 ---
 
 > **30秒概要：** 辺荷律は中信兄弟 Passion Sisters の韓国出身主力メンバーの一人です。2026 年シーズン前後、公開インタビューで WBC や台湾での心境に加え、家族の健康状態が自身の感情に与える影響について語ったことで、議論は「ステージ上の魅力」から「労働と家族の張力」へと広がりました。

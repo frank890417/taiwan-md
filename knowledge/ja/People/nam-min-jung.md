@@ -1,29 +1,30 @@
 ---
-title: '南珉貞'
-description: '富邦体制においてシーズンをまたいで在籍し続けた韓国籍の代表的存在。「短期的な話題性」を「安定した出場が期待できる」職業的応援の模範に変えた人物です。'
+title: 'ナム・ミンジョン'
+description: '韓国出身のチアリーダー。イ・アヨン、イ・ジュグンと共に、富邦悍将（Fubon Guardians）のチアリーダーチーム「Fubon Angels」における韓国人メンバーの中核を担っています。彼女のキーワードは「爆発的なブーム」ではなく「定着」です。2026年に富邦が韓国人メンバーを中心とした構成を継続する際、彼女が主力として名を連ねていることは、韓国人採用が短期的な市場テストではなく、すでに制度化されたものであることを示しています。シーズン開幕記者会見では、多くの韓国人メンバーが中国語で挨拶し、彼女自身は台湾語（台語）で自己紹介を行いました。彼女は「韓国人チアリーダー」という存在から一時的な新鮮さを取り除き、プロとしての日常感をもたらしました。第一波の韓国人メンバーが「新鮮さ」であったのに対し、彼女たちの世代は「日常」であり、その日常こそが文化構造を真に変える力となります。'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
     '流行人物',
-    '南珉貞',
+    'ナム・ミンジョン',
     '韓国',
     'チアリーダー',
-    '富邦悍將',
+    '富邦悍将',
     'Fubon Angels',
     '中華プロ野球',
   ]
-readingTime: 8
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-translatedFrom: People/南珉貞.md
-sourceCommitSha: '69b3afd91'
+readingTime: 8
+curation: 'incubating'
+translatedFrom: 'People/南珉貞.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-05-17T06:35:00Z'
-featured: false
+translatedAt: '2026-12-16T10:28:30.504831+00:00'
 ---
 
 > **30 秒概要：** 南珉貞のキーワードは「爆紅（バズ）」ではなく「續留（継続在籍）」です。彼女は富邦において継続的に高い可視性のポジションに立ち、台湾における韓国籍応援メンバーを一過性の話題から、安定して期待できる職業的日常へと成長させました。

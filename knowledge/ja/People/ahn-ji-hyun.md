@@ -1,29 +1,30 @@
 ---
-title: '安芝儇'
-description: '韓国のプロ応援から台鋼 Wing Stars の主力外国人選手へ。跨国の出演経験を高雄ホームへ持ち込み、2026 年の台北ドーム開催期間は負傷調整と場外での役割を観察する公的な節目にもなりました。'
+title: 'アン・ジヒョン'
+description: '韓国籍のチアリーダー。2023年にTSGアンツがCPBL（中華職棒）に参入した際、Wing Starsに加入しました。長年応援の最前列に立ち、プレシーズン活動からレギュラーシーズン、そしてチームの成長と共に歩んできました。結成記者会見では「応援ディレクター」などの肩書きで、リーダー的な役割として紹介されました。2026年5月の台北ドームでの日程において、右肩脱臼のため予定通りの形式での応援が困難となり、場外や試合後のパフォーマンスへと調整を行いました。彼女は、韓国籍の応援者が台湾で見せる長期的なモデル、すなわち固定の球場、固定のブランド、そして一定の露出リズムを示しており、試合密度が高まるにつれて身体的な負担が増大するという側面も浮き彫りにしています。'
 date: 2026-05-13
-author: 'Taiwan.md Contributors'
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
     '流行人物',
-    '安芝儇',
+    'アン・ジヒョン',
     '韓国',
     'チアリーダー',
-    '台鋼雄鷹',
+    'TSGアンツ',
     'Wing Stars',
     '高雄',
   ]
-readingTime: 9
+subcategory: '流行人物'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-13
 lastHumanReview: false
-translatedFrom: People/安芝儇.md
-sourceCommitSha: '69b3afd91'
+readingTime: 9
+curation: 'incubating'
+translatedFrom: 'People/安芝儇.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:b13816d98f58f322'
 sourceBodyHash: 'sha256:56208a71719992d2'
-translatedAt: 2026-05-17T05:33:00Z
-featured: false
+translatedAt: '2026-12-16T09:56:44.202025+00:00'
 ---
 
 > **30 秒概要：** 2023 年に台鋼が CPBL に加盟し、安芝儇は Wing Stars 体制に加入して長く最前列に立ち続けてきました。2026 年 5 月、台鋼が台北ドームに本拠地を移して開催した期間中、メディアは「右肩脱臼」などの負傷ナラティブで彼女が場外や試合後の演出を調整する様子を報じ、人気の高い外国人応援者であっても身体的リスクと過密スケジュールに直面することを示しました。
