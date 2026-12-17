@@ -1,6 +1,6 @@
 ---
-title: 'HTC：Androidの先駆者からVRへの転換の道筋'
-description: '1997年に王雪紅（おう・せきこう）によって設立され、世界初のAndroidスマートフォンを製造し2011年にはノキアを凌駕する株価を記録。スマートフォン市場での苦戦を経て、2015年からはVR分野に転身しVIVEで仮想現実産業を再定義しました。'
+title: 'HTC：Androidの先駆者からVRへの転換への道のり'
+description: '1997年に王雪紅、周永明、卓火土によって設立された宏達電（HTC）は、当初「High Tech Computer Corporation」という名称でした。2002年に上場し、初期はCompaqやHPなどのブランド向けにWindows CEデバイスの受託製造を行っていましたが、2006年には自社ブランドを立ち上げました。2008年10月には、T-Mobileから発売されたG1を発表し、これは世界初のAndroidスマートフォンとなりました。2011年にはHTCの世界出荷台数が4,300万台、市場シェア8.8%に達して世界第4位となり、株価は1,000元を突破、時価総額はNT$1兆を超えました。2015年にはバーチャルリアリティ（VR）へと舵を切り、2016年4月にHTC VIVEを発売。OculusやPlayStation VRと並ぶ三大VRプラットフォームの一つとなりました。2024年の1株当たり利益は7.21元で、市場予想を大きく上回りました。'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -12,10 +12,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-23T07:28:01+08:00'
+translatedAt: '2026-12-17T01:20:37.764147+00:00'
 ---
 
 > **30秒概要**

@@ -1,18 +1,18 @@
 ---
-title: 'オムレツから国民的美食へ：牡蠣オムレツの味覚変遷史'
-description: '食糧不足から生まれた台湾の屋台料理が、鄭成功時代の「煎鎚」から今日国内外で愛される国民的美食へと進化する過程。その裏に隠された粉とタレの味覚の秘密を紐解きます。'
+title: '牡蠣オムレツ（蚵仔煎）：貧困から国民食へと進化した味覚の歴史'
+description: '牡蠣オムレツの起源には諸説ありますが、1661年に鄭成功がゼランディア城を包囲した際、食糧不足のためサツマイモの粉と牡蠣を混ぜて「煎鎚」として代用したという伝説があります。鄭氏による台湾統治後には、牡蠣が税収対象となり「蠔税」と呼ばれました。生地はサツマイモ粉と片栗粉を約1:2の割合で混ぜ合わせ、北部では小松菜を使うことが多く、台南では豆芽菜にこだわります。異業種展開の代表例としては、1986年に発売された「華元牡蠣オムレツ味ポテトチップス」があり、40年もの長きにわたり愛され、年間販売量は1億2000万袋、月間最高販売数は1000万袋を超えることもあります。'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
     '牡蠣オムレツ',
-    '台湾屋台料理',
+    '台湾グルメ',
     '歴史',
     '美食',
     '文化',
     '鄭成功',
-    '芡水',
-    'タレ',
+    'とろみ',
+    'ソース',
     '華元ポテトチップス',
   ]
 subcategory: '經典小吃'
@@ -20,18 +20,18 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-04T23:47:14.622067+00:00'
+translatedAt: '2026-12-17T01:17:48.841748+00:00'
 ---
 
 > **30秒概要**

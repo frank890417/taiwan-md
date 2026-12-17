@@ -1,9 +1,9 @@
 ---
-title: '台湾YouTuber産業と文化：蔡阿嘎から奇軒まで、ある島のデジタル文化進化史'
-description: 'マジックを出発点としたクリエイターは、どのようにして台湾初の登録者数1,000万人YouTuberになったのでしょうか。その背後には、台湾のネット動画文化がローカルな娯楽から国際的な輸出へと進化した全体像があります'
+title: '台湾のYouTuber産業と文化：蔡阿嘎から奇軒まで、ある島のデジタル文化進化史'
+description: '2008年に蔡阿嘎が台湾の時事に関する動画を投稿し始め、2014年には台湾初の登録者数100万人突破YouTuberとなりました。2017年には「這群人」が登録者数200万人を突破し、2019年には走鐘奨が初めて開催されました。2024年3月9日には、呉奇軒の「Chi Hsuan Tricking」チャンネルが台湾初の登録者数1,000万人突破チャンネルとなり、2023年までの累計視聴回数は25億回を超えています。YouTubeは台湾のインターネット利用者の95%以上にリーチしていますが、クリエイターの広告収入は総収入の20〜40%に留まっており、一般的に案件（タイアップ）や個人ブランドの運営へとシフトしています。2023年には、VTuberが台湾のSuper Chat上位100位のうち42席を占め、金額ベースでは38%に達しました。'
 date: 2026-03-23
 category: 'Culture'
-tags: ['文化', 'デジタル文化', 'YouTuber', 'ネット動画', '社会的影響']
+tags: ['文化', 'デジタル文化', 'YouTuber', 'オンライン動画', '社会的影響']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-04T13:56:59.079159+00:00'
+translatedAt: '2026-12-17T01:35:41.275402+00:00'
 ---
 
 > **30秒概観：** 2024年3月、台湾のマジック系YouTuber「Chi Hsuan Tricking」が台湾初の登録者数1,000万人クリエイターとなりました。これは、台湾のYouTube文化が、2008年の蔡阿嘎による台湾愛をテーマにした時事動画から、国際競争力を備えたコンテンツ輸出プラットフォームへ進化したことを示しています。台湾におけるYouTubeの到達率はネット利用者の95％を超え、ショート動画（Shorts）の視聴時間比率はすでに75％を突破しています。クリエイターは、純粋な動画制作から、ブランド化と多元的な収益化へ向かう転換期にあります。

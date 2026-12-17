@@ -1,9 +1,9 @@
 ---
-title: '中華菱利（CMC Veryca）：台湾経済を支える「成功の運び屋」'
-description: '1988年の自主開発モデル「威利（Varica）」から、20年以上にわたり軽商用車市場を席巻した「菱利（Veryca）」まで。中華汽車はいかにして日本のミニキャブをローカライズし、台湾の街角に欠かせない経済の柱へと進化させたのか。'
+title: '中華菱利：台湾経済を支える『稼ぎ頭の車』'
+description: '中華汽車の商用車の系譜は、1978年に三菱ミニキャブの3代目が国産化された『百利』から始まりました。1988年には中華汽車がNT$14億を投じて自主開発した『威利』を発表し、発売3年でシェア8割を獲得しました。2000年には菱利がバトンを受け継ぎ、長らく軽商用車市場を独占してきました。しかし、2022年にトヨタ・タウンエースが強力に参入し、菱利の20年にわたる独占地位を崩したことで、モデルチェンジを加速せざるを得なくなりました。2024年の大規模モデルチェンジでは『J Space』の名で生まれ変わり、馬力が107馬力に向上し、初めてレベル2の自動運転支援システムを導入しました。'
 date: 2026-06-01
 category: 'Economy'
-tags: ['中華汽車', '商用車', '台湾経済', '自動車産業', '発財車']
+tags: ['中華汽車', '商用車', '台湾経済', '自動車工業', '稼ぎ頭の車']
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-04T22:36:04+08:00'
+translatedAt: '2026-12-17T01:41:53.475519+00:00'
 ---
 
 > **30秒概覧：**
