@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T04:20:23+08:00",
-    "zhCommitHead": "f213dac05c",
+    "lastUpdated": "2026-12-18T05:06:23+08:00",
+    "zhCommitHead": "69d427820c",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -28,18 +28,18 @@
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 4,
         "metadata_stale": 70,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1256,
+        "fresh": 1257,
         "stale": 5,
         "metadata_stale": 42,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "es": {
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1269,
+        "fresh": 1270,
         "stale": 5,
         "metadata_stale": 28,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "vi": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 7,
         "metadata_stale": 45,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "ru": {
@@ -1812,13 +1812,39 @@
           "status": "missing"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Music/nakasi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
+          "sourceBodyHash": "sha256:0984083117a0fdab",
+          "translatedAt": "2026-12-18T00:49:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 26803,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Music/nakasi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
+          "sourceBodyHash": "sha256:0984083117a0fdab",
+          "translatedAt": "2026-12-18T00:49:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 30559,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -1833,7 +1859,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Music/nakasi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
+          "sourceBodyHash": "sha256:0984083117a0fdab",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 39585,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -14872,8 +14911,8 @@
           "sourceContentHash": "sha256:d9043d26e11699de",
           "sourceBodyHash": "sha256:b80825710cc442a9",
           "translatedAt": "2026-12-18T00:49:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "69d42782",
+          "translationLastModified": "2026-12-18T04:20:24+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 33617,
@@ -25487,7 +25526,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 24111,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -61123,8 +61175,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "69d42782",
+          "translationLastModified": "2026-12-18T04:20:24+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 33745,
