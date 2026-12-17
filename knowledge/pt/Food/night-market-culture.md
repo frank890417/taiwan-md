@@ -1,6 +1,6 @@
 ---
-title: 'Cultura dos Mercados Noturnos de Taiwan'
-description: '164 mercados noturnos registrados, com Taipé apresentando uma média de 38 mil habitantes por mercado; da praça do templo aos pontos turísticos internacionais'
+title: 'Cultura dos Mercados Noturnos'
+description: 'Um microcosmo da vida cotidiana em Taiwan. Em 2023, havia 164 mercados noturnos registrados em todo o país, com Tainan detendo sozinhos 49 deles, uma média de um mercado para cada 38.000 pessoas. A história remonta a 150 anos atrás, começando com o mercado de lamparinas de querosene de Dadaocheng durante a Dinastia Qing; em 1987, o Mercado Noturno de Liuhe, em Kaohsiung, tornou-se o primeiro mercado noturno turístico planejado pelo governo de Taiwan. Uma tigela de ostra frita (O-a-chien) de NT$50 conecta-se à indústria de cultivo de ostras, que produz cerca de 20.000 toneladas anuais e fornece um terço para os mercados noturnos; o takoyaki japonês foi adaptado ao estilo taiwanês em Fengjia, e o chá de leite com pérolas é uma invenção puramente taiwanesa. Os mercados noturnos não são apenas lugares para comer, mas a melhor prova do soft power de Taiwan.'
 date: 2026-03-21
 category: 'Food'
 tags:
@@ -16,10 +16,10 @@ imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-22T14:22:26+08:00'
+translatedAt: '2026-12-16T23:11:28.632993+00:00'
 ---
 
 # Cultura dos Mercados Noturnos de Taiwan

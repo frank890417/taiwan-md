@@ -1,15 +1,15 @@
 ---
-title: 'Culinária dos bairros de soldados de Taiwan'
-description: 'O sabor das províncias trazido pelo Grande Deslocamento de 1949, da cozinha por trás das cercas de bambu até a preservação do paladar pós-demolição'
+title: 'Culinária das Vilas Militares de Taiwan'
+description: 'O sabor de Taiwan misturado dentro de cercas de bambu. Por volta de 1949, cerca de 1,2 milhão de militares e civis migraram para Taiwan, com centenas de milhares vivendo em vilas militares (Juancun). Os sabores de Shandong, Sichuan e das regiões de Jiangzhe colidiram na mesma comunidade, dando origem à culinária das vilas militares, que não pode ser reivindicada por uma única província. O macarrão com carne bovina ao estilo de Sichuan foi identificado por Lu Yao-dong como tendo origem em Taiwan, sendo que a loja de macarrão de Sichuan mais antiga documentada abriu em Gangshan, Kaohsiung, em 1962. Com as mudanças regulatórias de 1996 que aceleraram o desaparecimento físico das vilas militares, o complexo Si Si Nan Cun tornou-se um marco gastronômico. Uma imagem completa deve mostrar a nostalgia dos militares e suas famílias migrantes, a aceitação da sociedade local e a mudança de identidade da segunda geração, em vez de apenas um modelo único de "sabor de fora da província".'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'culinária dos bairros de soldados',
-    'culinária provincial externa',
-    'sopa de macarrão com carne bovina',
-    'Grande Deslocamento de 1949',
-    'cercas de bambu',
+    'culinária das vilas militares',
+    'comida de fora da província',
+    'macarrão com carne bovina',
+    'grande migração',
+    'cerca de bambu',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:29+08:00'
+translatedAt: '2026-12-16T23:13:26.618794+00:00'
 ---
 
 # Culinária dos bairros de soldados de Taiwan

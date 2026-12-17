@@ -1,11 +1,11 @@
 ---
-title: 'Diversidade linguística e cultura de língua materna'
-description: 'Do taiwanês e hakka às línguas indígenas, como Taiwan preserva e desenvolve a cultura de língua materna em uma sociedade multilíngue'
+title: 'Diversidade Linguística e Culturas Maternas'
+description: 'Uma ilha, quatro línguas coexistentes: cerca de 72% de falantes de taiwanês, aproximadamente 12% de hakka, cerca de 13% de mandarim e outras 42 línguas austronésias de 16 grupos indígenas. Após um período de ruptura marcado pela política de "supremacia do mandarim", que proibia dialetos nas escolas, houve uma virada para a revitalização após o fim da lei marcial: em 2001, as línguas locais foram introduzidas nas escolas e, em 2019, a Lei de Desenvolvimento das Línguas Nacionais estabeleceu a igualdade entre as línguas maternas e o mandarim. No entanto, o vigor varia drasticamente: o hakka está em declínio visível e a maioria das línguas indígenas está seriamente ameaçada; pesquisadores estimam que, sem intervenção, alguns sotaques podem desaparecer em vinte anos. Da supremacia à coexistência, esta ilha está experimentando alternativas além da assimilação única.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'Língua',
+    'língua',
     'língua materna',
     'taiwanês',
     'hakka',
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/語言多樣性與母語文化.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:0f2cf9fae60042d8'
 sourceBodyHash: 'sha256:62570a25d7db63f6'
-translatedAt: '2026-08-03T03:16:08+08:00'
+translatedAt: '2026-12-16T23:07:04.682926+00:00'
 ---
 
 # Diversidade linguística e cultura de língua materna

@@ -1,6 +1,6 @@
 ---
-title: 'Grupos étnicos (minnan, hakka, povos indígenas, waishengren, novos residentes)'
-description: 'Uma cerimônia de desculpas, uma marcha de dez mil pessoas, quinhentas e setenta mil novas famílias — a história dos grupos étnicos de Taiwan é muito mais complexa do que as quatro palavras "diversidade e inclusão".'
+title: 'Grupos étnicos (Hoklo, Hakka, povos indígenas, continentais, novos residentes)'
+description: 'As relações étnicas de Taiwan: os "quatro grandes grupos étnicos" não se formaram naturalmente, mas são um quadro narrativo político proposto em 1993, que divide a população em indígenas, hoklo, hakka e continentais. Em 1994, "compatriotas da montanha" foi retificado para "povos indígenas"; em 2016, o presidente pediu desculpas em nome do governo aos povos indígenas; em 1988, mais de dez mil pessoas participaram do movimento hakka "Devolvam-me a minha língua materna"; em 2024, os novos residentes já somavam 570 mil. A classificação fornece uma linguagem comum de autodescrição, mas também omite grupos como os pingpu; à medida que as línguas continuam a se perder, casamentos mistos e identidades múltiplas redefinem fronteiras, a questão de quem conta como "nós" continua a ser renegociada a cada geração.'
 date: 2026-03-30
 category: 'Culture'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Grupos étnicos',
     'Povos indígenas',
     'Hakka',
-    'Minnan',
-    'Waishengren',
+    'Hoklo',
+    'Continentais',
     'Novos residentes',
   ]
 subcategory: '族群文化'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-30
 lastHumanReview: true
 translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
-sourceCommitSha: '1febe45b7'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f2be686b40b1bfa3'
 sourceBodyHash: 'sha256:85fe560e3164601c'
-translatedAt: '2026-08-03T21:46:30+08:00'
+translatedAt: '2026-12-16T23:01:20.282635+00:00'
 ---
 
 # Os grupos étnicos de Taiwan

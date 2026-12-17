@@ -1,17 +1,17 @@
 ---
-title: 'Montanhas e Cultura de Montanhismo de Taiwan'
-description: '268 montanhas com mais de 3000 metros amontoadas numa ilha, mas os taiwaneses levaram meio século até poderem escalar livremente as suas próprias montanhas'
+title: 'Montanhas de Taiwan e Cultura de Montanhismo'
+description: 'Com a maior densidade de montanhas do mundo, Taiwan possui menos de 90% da área da Suíça, mas abriga 268 picos com mais de 3.000 metros; o Monte Jade (Yushan), com 3.952 metros, é o ponto mais alto do Nordeste Asiático. O técnico de medição Lin Wen-an selecionou os Cem Picos de Taiwan, e com a fundação do Clube dos Cem Picos em 1972, completar o desafio tornou-se a conquista máxima dos montanhistas. As restrições de acesso às montanhas, vigentes desde a década de 1950, duraram quase setenta anos, até que a política "Respeito às Montanhas" abrisse as florestas em 2019; no ano seguinte, os acidentes em montanha dispararam para 454 casos. Das explorações de Mori Ushinosuke e das reformas de busca e salvamento após o caso Chang Po-wei, até a capacidade de carga do Lago Jiaming, esta ilha ainda está aprendendo gradualmente a coexistir com as montanhas.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
     'montanhas',
     'cultura de montanhismo',
-    'cem picos',
-    'Lago Cimei',
-    'acidentes de montanha',
+    'Cem Picos',
+    'Lago Jiaming',
+    'acidentes em montanha',
     'abertura das florestas',
-    'Mori Usuke',
+    'Mori Ushinosuke',
     'Lin Wen-an',
   ]
 subcategory: '山岳與登山'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-07-25
 lastHumanReview: true
 translatedFrom: 'Nature/台灣山岳與登山文化.md'
-sourceCommitSha: '6d3808267'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:578491ed43f8d7d0'
 sourceBodyHash: 'sha256:be3b3f9150c7c64e'
-translatedAt: '2026-07-28T19:24:16+08:00'
+translatedAt: '2026-12-16T22:53:08.895729+00:00'
 ---
 
 # Montanhas e Cultura de Montanhismo de Taiwan
