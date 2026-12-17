@@ -1,15 +1,15 @@
 ---
-title: 'Réforme agraire à Taïwan : les paysans obtiennent la terre, mais celle des propriétaires fonciers devient un autre type de capital'
-description: "La réforme agraire en trois étapes des années 1950 a transformé les métayers en exploitants directs, tout en inscrivant dans le point de départ de l'essor économique de Taïwan les compensations accordées aux propriétaires fonciers, les litiges sur les terres en copropriété et le basculement du capital agricole vers l'industrie."
+title: 'Réforme agraire à Taïwan : les agriculteurs obtiennent des terres, tandis que les propriétaires fonciers transforment leurs biens en un autre type de capital'
+description: "La réforme agraire des années 1950 s'est déroulée en trois étapes successives : en 1949, la réduction du loyer à 37,5 % de la récolte (système 375) ; à partir de 1951, l'attribution des terres publiques ; et en 1953, le programme « la terre aux cultivateurs ». La proportion de ménages de métayers est passée d'environ 38,7 % en 1948 à 12,61 % en 1965 ; entre 1948 et 1952, la production de riz brun a augmenté d'environ 47 %. L'attribution des terres publiques a permis à environ 233 531 ménages de métayers d'acquérir 108 881,3 hectares de terres agricoles d'ici 1964. Le programme « la terre aux cultivateurs » a exproprié environ 139 249,5 hectares de terres louées pour les revendre à 194 823 ménages de métayers, tandis que les propriétaires fonciers ont reçu des obligations foncières et des actions d'entreprises publiques en guise de compensation."
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
 tags:
   [
-    'Réforme agraire',
-    'Exploitant direct propriétaire',
-    'Rural',
-    'Miracle économique',
+    'réforme agraire',
+    'la terre aux cultivateurs',
+    'milieu rural',
+    'miracle économique',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +18,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-12T05:06:42+08:00'
+translatedAt: '2026-12-17T01:13:01.694032+00:00'
 ---
 
 # Réforme agraire à Taïwan : les paysans obtiennent la terre, mais celle des propriétaires fonciers devient un autre type de capital

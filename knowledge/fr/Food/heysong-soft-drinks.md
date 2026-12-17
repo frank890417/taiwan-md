@@ -1,15 +1,15 @@
 ---
-title: 'Hei Fong Soda et Seven-Up : de la « marchandise de troisième classe » moquée à la défaite du géant du cola'
-description: "Ceci n'est pas une simple boisson gazeuse, mais l'histoire de la survie du capital national taïwanais qui, entre le contrôle de l'époque coloniale japonaise et les vagues de la mondialisation, a réussi à perdurer grâce à ses « actifs de 17 dollars » et son slogan « Mon avenir n'est pas un rêve »."
+title: 'Black Pine Soda et Seven-Up : de la « marchandise de troisième zone » moquée à la conquête du marché face au géant Coca-Cola'
+description: "En 1924, Zhang Wenqi, âgé de 22 ans, achète l'usine Nikoniko qui produisait des sodas à bille près de la gare de Taipei, et fonde en 1925 le commerce Jinxin. En 1938, durant la période de contrôle de l'ère coloniale japonaise, l'usine Zhonglun est réorganisée en « huitième usine ». Lors de la réforme monétaire de 1949, où 40 000 anciens dollars taïwanais valaient un nouveau dollar taïwanais, les actifs de Black Pine sont passés de 680 000 anciens dollars à seulement 17 nouveaux dollars taïwanais. Le Seven-Up de Black Pine est lancé en 1950. En 1984, suite à l'incident du safrole, la production est entièrement rappelée pour une modification de la formule. En 1988, la publicité « Mon avenir n'est pas un rêve » avec Zhang Yusheng devient un souvenir collectif. L'entreprise célébrera son centenaire en 2025."
 date: 2026-04-16
 category: 'Food'
 tags:
   [
-    'Hei Fong Soda',
-    'Hei Fong Seven-Up',
+    'Black Pine Soda',
+    'Black Pine Seven-Up',
     'Marque taïwanaise',
     'Culture culinaire',
-    'Chang Yu-sheng',
+    'Zhang Yusheng',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-05T04:33:17.218215+00:00'
+translatedAt: '2026-12-17T01:41:57.612672+00:00'
 ---
 
 > **En 30 secondes :**

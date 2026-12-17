@@ -1,14 +1,14 @@
 ---
-title: 'HTC : de pionnier Android à la reconversion dans le réalité virtuelle'
-description: "Fondée en 1997 par Wang Xuehong, HTC a fabriqué le premier téléphone Android, dépassé la capitalisation de Nokia en 2011 à 1 000 NT$ l'action. Après un échec sur le marché des smartphones, HTC s'est tournée vers le VR en 2015 avec VIVE, redéfinissant l'industrie de la réalité virtuelle."
+title: "HTC : du pionnier d'Android à la transition vers la VR"
+description: "En 1997, Wang Xuehong, Chou Yung-ming et Cho Huo-tu ont fondé HTC, initialement nommée High Tech Computer Corporation. La société a été cotée en bourse en 2002 et, au début, elle fabriquait des appareils Windows CE pour des marques telles que Compaq et HP avant de lancer sa propre marque en 2006. En octobre 2008, elle a lancé le G1 via T-Mobile, le premier smartphone Android au monde. En 2011, HTC a expédié 43 millions d'unités dans le monde avec une part de marché de 8,8 %, se classant quatrième mondial, son action dépassant les 1 000 NT$ et sa capitalisation boursière dépassant 1 billion de NT$. En 2015, l'entreprise s'est tournée vers la réalité virtuelle, lançant le HTC VIVE en avril 2016, se positionnant aux côtés d'Oculus et de PlayStation VR comme l'une des trois grandes plateformes de VR. En 2024, le bénéfice par action était de 7,21 NT$, dépassant largement les attentes du marché."
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Économie',
     'Entreprise',
-    'Technologie',
-    'Réalité virtuelle',
+    'Secteur technologique',
+    'VR',
     'Smartphone',
     'Innovation',
   ]
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-17T06:43:39+08:00'
+translatedAt: '2026-12-17T01:29:03.322792+00:00'
 ---
 
 > **Résumé en 30 secondes**

@@ -1,37 +1,37 @@
 ---
-title: "L'omelette aux huîtres : histoire d'une évolution gustative de la misère à la cuisine nationale"
-description: "Une spécialité taïwanaise née de la pénurie alimentaire, comment le « Jianchui » de l'ère de Koxinga s'est transformé en un plat national aujourd'hui célèbre dans le monde entier, et les secrets gustatifs de la pâte d'amidon et de la sauce qui se cachent derrière."
+title: "Oyster Omelette : l'évolution gustative d'un plat de subsistance à un mets national"
+description: "La légende de l'origine de l'omelette aux huîtres remonte à 1661, lors du siège de Fort Zeelandia par Koxinga ; en raison de la pénurie de nourriture, une pâte de patate douce mélangée à des huîtres était préparée sous forme de « galettes » pour servir de ration. Après l'établissement du royaume de Koxinga à Taïwan, les huîtres furent intégrées au système fiscal sous le nom de « taxe sur les huîtres ». La pâte est composée d'un mélange d'amidon de patate douce et d'amidon de tapioca dans un ratio d'environ 1:2 ; le nord utilise souvent du bok choy, tandis que Tainan privilégie les pousses de soja. Un exemple de fusion culinaire est la chips à l'omelette aux huîtres de Huayuan lancée en 1986, qui connaît un succès durable depuis 40 ans avec des ventes annuelles atteignant NT$ 120 millions d'unités (120 millions de sachets) et un pic mensuel dépassant les dix millions de sachets."
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'omelette aux huîtres',
-    'spécialité taïwanaise',
-    'histoire',
-    'gastronomie',
-    'culture',
+    'Omelette aux huîtres',
+    'Snacks taïwanais',
+    'Histoire',
+    'Gastronomie',
+    'Culture',
     'Koxinga',
-    "pâte d'amidon",
-    'sauce',
-    'croustilles Hua Yuan',
+    'Amidon',
+    'Sauce',
+    'Chips Huayuan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-05T03:58:19.033251+00:00'
+translatedAt: '2026-12-17T01:21:20.477408+00:00'
 ---
 
 > **Aperçu en 30 secondes**

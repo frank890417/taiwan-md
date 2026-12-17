@@ -1,9 +1,9 @@
 ---
-title: 'Tzu Chi : De cinq cents dollars taïwanais à Hualien aux scènes de catastrophes mondiales'
-description: "Comment un groupe de femmes au foyer économisant cinq cents dollars par jour a-t-il fait d'Hualien un réseau de soins, d'éducation et d'aide humanitaire internationale ? L'histoire de Tzu Chi est celle de Taïwan transformant une conviction religieuse en action publique."
+title: 'Tzu Chi : de 50 centimes à Hualien aux scènes de catastrophes mondiales'
+description: "En 1966, la Maître Cheng Yen et 30 ménagères ont fondé la Fondation Bouddhique Tzu Chi à Hualien avec des dons quotidiens de 50 centimes par tube de bambou, commençant par l'aide aux démunis. En 1983, la construction de l'hôpital Tzu Chi de Hualien a débuté, et il a ouvert en 1987 en adoptant un système sans dépôt de garantie pour l'hospitalisation, ce qui a ensuite conduit les autorités sanitaires à ordonner l'abolition de ce système dans tous les grands hôpitaux. Après le cyclone au Bangladesh en 1991, la fondation a lancé des secours d'urgence à l'étranger ; lors du séisme de Hualien en 2024, elle a pu démontrer comment son réseau habituel de bénévoles se transforme en capacité de réponse aux catastrophes."
 date: 2026-08-17
 category: 'Society'
-tags: ['Tzu Chi', 'Maître Zhengyan', 'Bénévoles', 'Aide en cas de catastrophe']
+tags: ['Tzu Chi', 'Maître Cheng Yen', 'Bénévolat', 'Aide humanitaire']
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/慈濟.md'
-sourceCommitSha: '6c39d5c4a'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:c31283732f5c82a4'
 sourceBodyHash: 'sha256:95652e4e6a2b2202'
-translatedAt: '2026-09-12T03:59:32+08:00'
+translatedAt: '2026-12-17T01:18:31.230780+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En 1966, le Maître Zhengyan fonde l'Association des Mérites Tzu Chi Bouddhiste à Hualien. Les premiers fonds proviennent des cinq cents dollars économisés quotidiennement par des femmes au foyer. [^1] Partant de l'aide aux plus démunis, l'organisation a étendu ses services aux hôpitaux, aux écoles, à l'aide humanitaire internationale et à la protection de l'environnement ; les recherches sur le séisme de 2024 à Hualien montrent comment elle transforme son réseau de bénévoles habituel en capacité de réponse aux catastrophes. [^2] [^8]

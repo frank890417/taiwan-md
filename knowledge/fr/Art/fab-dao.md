@@ -1,17 +1,17 @@
 ---
-title: "La machine perpétuelle du don : FAB DAO et l'expérience sociale du projet des Cent Sommets"
-description: "Comment un médecin démissionnaire a ouvert une nouvelle imagination pour le Web3 caritatif à Taïwan avec un « drapeau à billes de laine ». FAB DAO et le projet des Cent Sommets redéfinissent l'essence du don : collectionner, c'est donner ; l'art, c'est l'action sociale."
+title: "Le moteur perpétuel du don : l'expérience sociale de FAB DAO et du Projet Hundred Peaks"
+description: "En 2022, l'ancien médecin Huang Dou Ni et l'artiste de nouveaux médias basé à New York Wu Che-yu ont cofondé FAB DAO (Formosa Art Bank). Alors que la bulle des NFT éclatait, ils ont tenté de transformer l'art en action sociale via le concept « collectionner pour donner ». Leur « Projet Hundred Peaks » a émis 10 101 NFT d'art génératif, répartis en 10 000 unités %-Manluan, 100 unités %-Hundred Peaks et des pièces non commercialisables %-First Line, allouant entre 20 et 45 % des fonds à un fonds de souscription publique. En 2022, le projet a été présenté au Ars Electronica Festival, montrant au monde les expérimentations taïwanaises en matière d'innovation sociale Web3."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'NFT',
-    'art blockchain',
-    'innovation sociale',
-    'bienfaisance',
-    'art génératif',
-    'Cent Sommets de Taïwan',
-    'art numérique',
+    'Art blockchain',
+    'Innovation sociale',
+    'Philanthropie',
+    'Art génératif',
+    'Taiwan Hundred Peaks',
+    'Art numérique',
   ]
 subcategory: 'digital-art'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T00:42:50+08:00'
+translatedAt: '2026-12-17T01:39:04.860041+00:00'
 ---
 
 # La machine perpétuelle du don : FAB DAO et l'expérience sociale du projet des Cent Sommets

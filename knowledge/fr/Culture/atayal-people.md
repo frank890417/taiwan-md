@@ -1,6 +1,6 @@
 ---
 title: "Les Atayal : après l'interdiction du tatouage facial, comment le tissage a ramené le gaga dans le village"
-description: "Le tatouage facial était autrefois le signe de l'âge adulte pour les Atayal, mais il a été interdit au début du XXe siècle ; de la quête de racines d'Youma Dalu et des tisseuses du village, on voit comment la culture repousse au quotidien au bord de la disparition."
+description: "Le tatouage facial ptasan était autrefois la marque de l'âge adulte chez les Atayal, mais il a été interdit au début du XXe siècle. En 2001, Yuma Taru a fondé l'Association de développement de l'artisanat autochtone du comté de Miaoli dans le village de Xiangbi, dans le canton de Tai'an, à Miaoli. En 2003, elle a introduit le programme de développement d'emplois diversifiés, permettant aux femmes du village de réapprendre la teinture et le tissage. L'équipe a passé près de vingt ans à reconstruire les techniques grâce à des enquêtes de terrain, des entretiens avec les aînés et des objets anciens conservés dans des musées japonais. En 2008, elle a publié un catalogue recensant les huit grands groupes et 217 pièces de vêtements traditionnels ; en 2016, l'école primaire de Buyan a été fondée. En 2020, le Conseil des langues autochtones a collaboré avec 16 organisations de promotion des langues autochtones à travers Taïwan pour organiser des camps de langue autochtone."
 date: 2026-08-15
 category: 'Culture'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/泰雅族.md'
-sourceCommitSha: '0cc9a79ae'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1c51bf71c790291d'
 sourceBodyHash: 'sha256:fe2d6808b4b9fb38'
-translatedAt: '2026-09-12T04:41:39+08:00'
+translatedAt: '2026-12-17T01:05:27.696559+00:00'
 ---
 
 En 2001, Youma Dalu a fondé l'Association de développement de l'artisanat autochtone du comté de Miaoli dans le village de Xiangbi, à Tai'an. En 2003, l'association a intégré le Programme de développement de l'emploi multiple, offrant aux femmes du village l'opportunité de réapprendre la teinture et le tissage. Le point de départ de ce chemin n'était pas un beau vêtement, mais la prise de conscience d'un Atayal découvrant qu'il ne reconnaissait pas les textiles de son propre groupe ethnique. [^1]

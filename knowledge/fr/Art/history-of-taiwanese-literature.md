@@ -1,18 +1,18 @@
 ---
 title: 'Histoire de la littérature taïwanaise'
-description: 'De la question « La Taïwan a-t-elle une littérature ? » à la première récompense de Yang Kui au Japon, de la censure linguistique à la renaissance des voix multiples — une épopée de quatre siècles sur la quête des voix vers les mots, et des mots vers un foyer'
+description: "En 1934, Yang Kui a remporté le deuxième prix (le premier prix n'ayant pas été décerné) pour son œuvre « Le livreur de journaux » dans la revue japonaise Literary Review à Tokyo, marquant la première fois qu'un écrivain taïwanais était récompensé dans le milieu littéraire japonais. Durant la période de l'occupation japonaise, les années 1920 ont vu éclater des débats entre littérature nouvelle et traditionnelle ; Lai He a été vénéré comme le « père de la nouvelle littérature taïwanaise » grâce à ses nouvelles en vernaculaire telles que « La dispute ». En 1977, les débats sur la littérature locale ont déclenché la plus grande tempête politique du milieu littéraire. En 1987, l'année de la levée de la loi martiale, la publication de « Esquisse de l'histoire de la littérature taïwanaise » par Yeh Shih-tao a permis de réhabiliter l'identité de la littérature taïwanaise. Le site Web de la littérature taïwanaise répertorie actuellement les données d'environ 2 500 écrivains."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'Littérature',
-    'Histoire',
-    'Culture',
+    'littérature',
+    'histoire',
+    'culture',
     'Lai He',
     'Bai Xianyong',
-    'Littérature autochtone',
-    'Littérature nativiste',
-    'Querelles littéraires',
+    'littérature autochtone',
+    'littérature locale',
+    'débats littéraires',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-16T01:09:31.474734+00:00'
+translatedAt: '2026-12-17T01:10:06.484509+00:00'
 ---
 
 # Histoire de la littérature taïwanaise

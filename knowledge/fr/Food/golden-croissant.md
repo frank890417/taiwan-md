@@ -1,16 +1,10 @@
 ---
-title: "Jinniu Jiao : une rencontre fortuite en avion et l'âme du pain han du croissant à la taïwanaise"
-description: "Le Jinniu Jiao de Sanxia n'est pas d'origine française, mais résulte d'une rencontre fortuite en avion entre un maître du pain han et du pain philippin, qui a finalement évolué en une pâtisserie de caractère soutenant la mémoire olfactive de Sanxia."
+title: "Cornes d'Or : Un accident aérien et un croissant taïwanais à l'âme de galette de han"
+description: "Les Cornes d'Or de Sanxia ne sont pas une variante du croissant français. Luo Fu-qing, le maître artisan des galettes de han ayant fondé la pâtisserie Fu Mei Xuan en 1958, a découvert lors d'un voyage la texture dense et élastique du pain philippin. De retour à Sanxia, il a combiné cette expérience avec les techniques de feuilletage des pâtisseries chinoises traditionnelles (gâteaux de lune et biscuits feuilletés) pour créer cette gourmandise au caractère affirmé. Pendant des décennies, ce fut un secret bien gardé des habitants locaux, jusqu'à la rénovation et la touristification de la vieille rue de Sanxia au début des années 2000 ; suite à un reportage médiatique important en 2001, il est devenu une spécialité emblématique indissociable de Sanxia."
 date: 2026-04-21
 category: 'Food'
 tags:
-  [
-    'Sanxia',
-    'Jinniu Jiao',
-    'Luo Fu-ching',
-    'cadeau-souvenir',
-    'snack taïwanais',
-  ]
+  ['Sanxia', "Cornes d'Or", 'Luo Fu-qing', 'Cadeau souvenir', 'Snack taïwanais']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,10 +14,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/金牛角.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e6c1c2c1757905c0'
 sourceBodyHash: 'sha256:97ba5602057c57dc'
-translatedAt: '2026-11-05T05:04:17.974579+00:00'
+translatedAt: '2026-12-17T01:45:02.115260+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le Jinniu Jiao de Sanxia, ce cadeau-souvenir connu dans tout Taïwan, a une histoire bien plus romanesque qu'on ne l'imagine. Il ne dérive pas du croissant européen, mais a été créé par le maître de la _pâtisserie han_ (漢餅) **Lo Fu-ching (羅福清)** qui, lors d'un voyage en avion, fut inspiré par un « pain philippin » ; de retour à Taïwan, il l'adapta en y intégrant l'artisanat chinois traditionnel. Sa texture unique, dite « dure », résulte de multiples passages au laminoir pour chasser l'air et d'une cuisson au beurre généreux, reflétant la quête des Taïwanais d'alors pour une nourriture consistante et rassasiante. De l'en-cas de ruelle à la spécialité de la vieille rue, le Jinniu Jiao n'est pas seulement un souvenir gustatif, c'est le reflet de la culture locale et du développement commercial de Sanxia, qui soutient l'emblème olfactif unique de cette petite ville.

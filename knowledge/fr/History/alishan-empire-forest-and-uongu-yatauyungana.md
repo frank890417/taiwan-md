@@ -1,29 +1,29 @@
 ---
-title: "Alishan : la forêt de l'Empire et la montagne de Uongu Yatauyungana"
-description: "Le 17 avril 1954, Uongu Yatauyungana (高一生), élite tsou, fut fusillé au champ d'exécution d'Ankeng. Alishan, chaîne de montagnes célébrée comme destination touristique, est en réalité une montagne de la mémoire, réécrite successivement par deux empires."
+title: "Alishan : les forêts de l'empire et la montagne de Kao I-sheng"
+description: "En 1919, le forestier japonais Kawai Tetsutaro est retourné à Alishan et a constaté que les cyprès millénaires avaient été entièrement abattus ; il écrivit alors un poème de regret et nomma le lieu « Mianyue ». Durant la période coloniale japonaise, les trois grandes forêts d'État d'Alishan, Taipingshan et Baxianshan ont exploité 18 432 hectares entre 1912 et 1945 ; après la guerre, entre 1946 et 1990, la superficie exploitée a dépassé 340 000 hectares, soit 6,7 fois plus que durant l'ère japonaise. Le 17 avril 1954, Kao I-sheng, une figure d'élite de l'ethnie Tsou et premier maire de la commune d'Alishan, a été exécuté par peloton à l'exécution d'Ankeng. Le 17 avril 2021, le monument commémoratif des victimes autochtones de la Terreur Blanche a été inauguré à Alishan."
 date: 2026-04-05
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
     'Alishan',
-    'Uongu Yatauyungana',
-    'Tsou',
+    'Kao I-sheng',
+    'Ethnie Tsou',
     'Peuples autochtones',
-    'Terreur blanche',
+    'Terreur Blanche',
     'Période coloniale japonaise',
     'Chemin de fer forestier',
-    'Kawai Eitarō',
+    'Kawai Tetsutaro',
   ]
+subcategory: '戰後與威權'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
-featured: false
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-06-12T00:53:05+08:00'
+translatedAt: '2026-12-17T01:36:21.993147+00:00'
 ---
 
 > **En 30 secondes :** La plupart des gens connaissent Alishan comme un lieu pour admirer le lever du soleil. Peu savent qu'à 14 h 30, le 17 avril 1954, Uongu Yatauyungana (高一生), premier maire du canton d'Alishan et élite tsou surnommé « le Nietzsche d'Alishan », fut fusillé au champ d'exécution d'Ankeng, à Xindian ; et que 35 ans auparavant, sur cette même montagne, le forestier japonais Kawai Eitarō, en y revenant, avait découvert que les cyprès millénaires avaient été entièrement abattus, et avait écrit un poème de regret : « Les haches s'enfoncent dans les crêtes verdoyantes ». L'âme d'Alishan ne réside ni dans les arbres sacrés, ni dans le lever du soleil, ni dans les cerisiers en fleurs, mais dans cette mémoire réécrite par deux empires successifs.
