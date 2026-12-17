@@ -1,16 +1,16 @@
 ---
-title: 'Desarrollo de la Modernización Agrícola en Taiwán'
-description: 'Exploración del proceso de transición de la agricultura tradicional a la agricultura moderna y de alta calidad en Taiwán, incluyendo modelos innovadores como la agricultura orgánica, la regeneración rural y el agroturismo.'
+title: 'Desarrollo de la modernización agrícola en Taiwán'
+description: 'Durante el período de ocupación japonesa, proyectos hidráulicos como el Canal Chianan y la mejora de las variedades de arroz Penglai sentaron las bases. Tras la guerra, la reforma agraria permitió que los arrendatarios se convirtieran en propietarios de sus tierras. Desde la década de 1980, el sector se orientó hacia la agricultura de precisión; en 2009, el Yuan Ejecutivo aprobó el Plan de Excelencia para una Agricultura de Precisión y Saludable. Cuando se implementó el sistema de certificación orgánica en 2007, esta ocupaba solo el 0,24 % de las tierras cultivables, pero para finales de 2025 alcanzará los 21.871 hectáreas (un 2,81 %), sumando un 3,67 % si se incluye la agricultura ecológica. Con la implementación de la regeneración rural en 2010, se han desarrollado progresivamente la agricultura de ocio y la agricultura inteligente, permitiendo que Taiwán responda a la fuga de mano de obra rural tras la industrialización mediante la especialización de los pequeños agricultores.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Agricultura',
-    'Agricultura de alta calidad',
-    'Agricultura orgánica',
-    'Regeneración rural',
-    'Agroturismo',
-    'Modernización',
+    'agricultura',
+    'agricultura de precisión',
+    'agricultura orgánica',
+    'regeneración rural',
+    'agricultura de ocio',
+    'modernización',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-17T16:53:06.022054+00:00'
+translatedAt: '2026-12-17T03:43:48.181775+00:00'
 ---
 
 # Desarrollo de la Modernización Agrícola en Taiwán

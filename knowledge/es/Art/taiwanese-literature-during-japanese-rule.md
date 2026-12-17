@@ -1,15 +1,15 @@
 ---
-title: 'La literatura taiwanesa durante el período colonial japonés'
-description: 'El desarrollo de la literatura taiwanesa entre 1895 y 1945, durante el período de dominio japonés, desde la literatura clásica en chino hasta el movimiento de la nueva literatura, explorando la identidad cultural y el despertar nacional en un contexto colonial.'
+title: 'Literatura taiwanesa durante el período de ocupación japonesa'
+description: 'Tras la cesión de Taiwán en 1895, los intelectuales taiwaneses buscaron nuevos espacios de expresión dentro del contexto colonial. En 1924, Zhang Wojun publicó «Una carta a la juventud taiwanesa» en el diario Taiwan Minpao, desencadenando un debate entre la literatura tradicional y la nueva; Lai He sentó las bases de la tradición del lenguaje vernáculo y el realismo con obras como «El alboroto» y «La balanza». En 1934, Zhang Shenqie lanzó la revista Literatura de Taiwán, seguida por la fundación de Nueva Literatura de Taiwán por Yang Kui en 1935. Tras la política de asimilación japonesa en 1937, autores como Lü Heruo y Zhang Wenhuan pasaron a escribir en japonés; la tradición realista y la conciencia de identidad local de este período se convirtieron en los pilares del desarrollo de la literatura taiwanesa de posguerra.'
 date: 2026-03-18
 category: 'Art'
 tags:
   [
-    'Literatura',
-    'Período colonial japonés',
-    'Literatura colonial',
-    'Nueva literatura taiwanesa',
-    'Identidad cultural',
+    'literatura',
+    'período de ocupación japonesa',
+    'literatura colonial',
+    'nueva literatura de Taiwán',
+    'identidad cultural',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '3514d2e772'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8550a0e96ec63328'
 sourceBodyHash: 'sha256:cdac52d716f6cddc'
-translatedAt: '2026-12-15T03:15:27.644839+00:00'
+translatedAt: '2026-12-17T03:44:47.937394+00:00'
 ---
 
 # La literatura taiwanesa durante el período colonial japonés

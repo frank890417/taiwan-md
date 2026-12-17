@@ -1,6 +1,6 @@
 ---
 title: 'Justicia de tierras y territorios tradicionales de los pueblos indígenas de Taiwán'
-description: 'Explora el contexto histórico, la evolución legal, las controversias en la delimitación de territorios tradicionales y los logros de la Comisión de Justicia Transicional para los Pueblos Indígenas.'
+description: 'Los territorios tradicionales de los pueblos indígenas formaban un conjunto que incluía zonas agrícolas, áreas de caza y espacios sagrados. Durante el período de ocupación japonesa, las investigaciones de tierras clasificaron la mayoría como propiedad estatal, y los desplazamientos forzosos de grupos en la década de 1930 obligaron a las tribus a abandonar sus tierras ancestrales. Tras la guerra, las reservas de tierras montañosas sumaban unos 260,000 hectáreas, una cifra muy inferior a las 1.8 millones de hectáreas reclamadas por los pueblos indígenas. En 2016, la Presidencia estableció la Comisión para la Justicia Transicional Indígena; en 2017, las regulaciones de delimitación provocaron protestas al excluir tierras privadas. La actividad minera de Asia Cement en el territorio tradicional del pueblo Taroko durante más de 40 años sigue siendo un punto central de controversia sobre la justicia de tierras.'
 date: 2026-03-20
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     'justicia de tierras',
     'territorios tradicionales',
     'justicia transicional',
-    'Comisión de Justicia Transicional para los Pueblos Indígenas',
+    'Comisión para la Justicia Transicional Indígena',
     'derechos sobre la tierra',
   ]
 subcategory: '人權與平等'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-05T02:44:20+08:00'
+translatedAt: '2026-12-17T03:48:17.765561+00:00'
 ---
 
 # Justicia de tierras y territorios tradicionales de los pueblos indígenas de Taiwán

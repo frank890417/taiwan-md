@@ -1,19 +1,19 @@
 ---
-title: '¿Cuáles son los zoológicos de Taiwán: el más antiguo no está en Muzha, y el más grande no es solo un zoológico'
-description: 'Desde Yuanzi hasta las pernoctaciones en el Acuario Nacional, los zoológicos de Taiwán no son una simple lista de atracciones familiares, sino una ruta interior que entrelaza ciudad, turismo y educación marina.'
+title: 'Zoológicos en Taiwán: el más antiguo no está en Wuzhu, y el más grande no es solo un zoológico'
+description: 'En Taiwán solo existen tres zoológicos públicos: Taipei, Hsinchu y Shoushan en Kaohsiung. El Zoológico de Taipei fue fundado en 1914 en Yuanshan y se trasladó a Wuzhu en 1986; el Zoológico de Hsinchu fue fundado en 1936 y es el más antiguo que aún conserva su ubicación original; Shoushan reabrió en 2022. En el sector privado, Leofoo Village Safari Park comenzó como un parque de vida silvestre en 1979, y Formosa Fun Park abrió sus puertas en 1994. En cuanto a acuarios, se encuentran el National Museum of Marine Biology and Aquarium inaugurado en 2000 y Xpark junto a la estación de tren de alta velocidad de Taoyuan en 2020; además, de Yeohliu Ocean World que abrió en 1981, y el espectáculo de delfines de Formosa Ocean Park que concluirá en abril de 2026.'
 date: 2026-04-25
 category: 'Society'
 tags:
   [
     'zoológico',
-    'Zoológico de Taipéi',
+    'Zoológico de Taipei',
     'Zoológico de Hsinchu',
     'Zoológico de Shoushan',
     'Xpark',
-    'Acuario Nacional',
+    'Museo Nacional de Biología Marina y Acuario',
     'Leofoo Village',
-    'Wanpi World',
-    'Farglory Ocean Park',
+    'Formosa Fun Park',
+    'Formosa Ocean Park',
   ]
 subcategory: '動物與倫理'
 author: 'p3nchan'
@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '497d584ab6'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:71551db4749c3273'
 sourceBodyHash: 'sha256:bdae8f77b941b865'
-translatedAt: '2026-12-05T05:04:47.544770+00:00'
+translatedAt: '2026-12-17T03:33:42.739515+00:00'
 ---
 
 # ¿Cuáles son los zoológicos de Taiwán: el más antiguo no está en Muzha, y el más grande no es solo un zoológico

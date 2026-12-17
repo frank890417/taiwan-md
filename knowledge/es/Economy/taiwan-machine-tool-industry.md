@@ -1,17 +1,17 @@
 ---
-title: 'La industria taiwanesa de máquinas-herramienta'
-description: 'Desde el Valle Dorado de Dadu Shan hasta TMTS 2026: la resiliencia, el colapso y el renacimiento de la industria taiwanesa de máquinas-herramienta, y la ansiedad estructural de caer del 5.º al 7.º puesto mundial en 2024.'
+title: 'Industria de máquinas herramienta de Taiwán'
+description: 'El "Valle Dorado", situado a unos 60 km de la montaña Dadu en Taichung, alberga a 1,500 fabricantes de maquinaria de precisión y decenas de miles de proveedores, siendo el clúster de maquinaria de precisión con el mayor valor de producción por unidad de superficie del mundo. En 1954, Taichung Machinery comenzó con descascarilladoras de arroz; en 1998, se reestructuró tras una deuda de NT$6.7 mil millones y logró salir de ella en 2013; el Grupo Yuya se convirtió en el tercer mayor fabricante de máquinas herramienta del mundo mediante adquisiciones. Un informe del Ministerio de Economía de 2024 muestra que las exportaciones de máquinas herramienta de Taiwán cayeron del 5.º al 7.º lugar mundial, y aunque la TMTS 2026 abordará la fabricación sostenible impulsada por la IA, el sector sigue enfrentando la depreciación del yen japonés y la competencia de precios bajos de China.'
 date: 2026-04-11
 category: 'Economy'
 tags:
   [
-    'máquinas-herramienta',
+    'máquinas herramienta',
     'maquinaria de precisión',
-    'Monte Dadu',
+    'montaña Dadu',
     'Taichung',
-    'manufactura',
+    'industria manufacturera',
     'TMTS',
-    'cluster industrial',
+    'clúster industrial',
     '2026',
   ]
 subcategory: '傳統產業'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T12:43:44.983353+00:00'
+translatedAt: '2026-12-17T03:37:25.040236+00:00'
 ---
 
 # La industria taiwanesa de máquinas-herramienta

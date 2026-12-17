@@ -1,22 +1,21 @@
 ---
-title: 'El traslado del Gobierno Nacionalista a Taiwán y la reconstrucción de posguerra'
-description: 'Yan Jiagan llegó desde Fujian y fue testigo histórico del traslado del Gobierno Nacionalista a Taiwán en 1949. Un millón doscientos mil militares y civiles, 38 años de ley marcial, reforma agraria: ¿cómo transformó este período la historia de Taiwán?'
+title: 'El traslado del Gobierno Nacional a Taiwán y la reconstrucción de posguerra'
+description: "Tras la derrota en la Guerra Civil China en 1949, el gobierno de la República de China se trasladó a Taipéi el 7 de diciembre, con aproximadamente 1.2 millones de militares y civiles que llegaron a la isla con el gobierno. La ley marcial promulgada en mayo de ese mismo año se mantuvo durante 38 años y 2 meses, hasta que Chiang Ching-kuo la levantó en 1987; durante este periodo, unas 140,000 personas se vieron implicadas en casos políticos. El gobierno promovió simultáneamente la reducción del alquiler de tierras (programa 375), la liberación de tierras públicas y el programa 'la tierra para quien la cultiva'. En junio de 1949 se implementó una reforma monetaria para emitir el nuevo dólar taiwanés, y entre 1951 y 1965 se recibió ayuda estadounidense por valor de US$1,482 millones. Asimismo, se crearon los 'villages de veteranos' para asentar a las familias de los militares, remodelando la estructura demográfica, rural y económica."
 date: 2026-03-18
+category: 'History'
 tags:
   [
-    'Gobierno Nacionalista',
+    'Gobierno Nacional',
     'Traslado del gobierno a Taiwán',
     'Reconstrucción de posguerra',
     '1949',
-    'Guerra Civil Chino-Comunista',
-    'Inmigrantes de China continental',
-    'Yan Jiagan',
-    'Período de ley marcial',
+    'Guerra Civil China',
+    'Inmigración de las provincias exteriores',
+    'Yen Chia-kan',
+    'Periodo de la ley marcial',
   ]
 subcategory: '戰後與威權'
-category: 'History'
 author: 'Taiwan.md'
-readingTime: 18
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
@@ -24,11 +23,12 @@ image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
-translatedFrom: History/國民政府遷台與戰後重建.md
-sourceCommitSha: '5b88d3fb'
+readingTime: 18
+translatedFrom: 'History/國民政府遷台與戰後重建.md'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-05-17T05:33:00Z'
+translatedAt: '2026-12-17T03:47:40.978416+00:00'
 ---
 
 # El traslado del Gobierno Nacionalista a Taiwán y la reconstrucción de posguerra

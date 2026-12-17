@@ -1,6 +1,6 @@
 ---
-title: 'Coreanos en Taiwán: De la Escuela para Coreanos en Kaohsiung a la red de vida en las pantallas de los teléfonos'
-description: 'Los coreanos en Taiwán no son solo un grupo de influencers visibles, sino una cotidianidad tejida por la vieja comunidad de Kaohsiung, la educación bilingüe, el intercambio juvenil, los estudiantes internacionales y las familias.'
+title: 'Coreanos en Taiwán: desde la Escuela Internacional Coreana de Kaohsiung hasta la red de vida en las pantallas móviles'
+description: 'En 2013, el turno de tarde de la Escuela Internacional Coreana de Kaohsiung contaba con solo 20 estudiantes; los niños asistían a escuelas primarias taiwanesas por la mañana y estudiaban coreano e instrumentos tradicionales Siwu por la tarde. En 2016, había 402 residentes coreanos en la ciudad de Kaohsiung y 120 miembros de la Asociación Coreana. En 2024, 2,418 estudiantes coreanos vinieron a estudiar a Taiwán, mientras que 2,150 estudiantes taiwaneses se trasladaron a Corea, con la Universidad Hanyang estableciendo convenios de hermanamiento con 34 universidades taiwanesas. La visa de vacaciones y trabajo entre Taiwán y Corea se implementó en 2011 para solicitantes de entre 18 y 34 años; recientemente, creadores de contenido en Taiwán como Weisuanren y Jinzhengu han dado mayor visibilidad a esta comunidad.'
 date: 2026-08-21
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Coreanos en Taiwán',
     'Inmigración coreana',
     'Intercambio Taiwán-Corea',
-    'Escuela para Coreanos en Kaohsiung',
+    'Escuela Internacional Coreana de Kaohsiung',
     'Vida intercultural',
   ]
 subcategory: '教育'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-11T03:41:03+08:00'
+translatedAt: '2026-12-17T03:42:17.403879+00:00'
 ---
 
 ![Vista nocturna de Kaohsiung. Esta ciudad fue el escenario de vida importante de la Escuela para Coreanos y la Asociación de Coreanos locales.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)

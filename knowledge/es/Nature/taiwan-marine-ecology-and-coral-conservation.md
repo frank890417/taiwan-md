@@ -1,15 +1,15 @@
 ---
-title: 'Ecología marina de Taiwán y conservación de arrecifes de coral'
-description: 'Taiwán, rodeada de mar por sus cuatro costas, posee una rica ecología marina. Desde la crisis de blanqueamiento de los arrecifes de coral hasta la conservación de cetáceos, se examinan los resultados de protección de los parques nacionales marinos y los desafíos futuros.'
+title: 'Ecosistema marino de Taiwán y conservación de los arrecifes de coral'
+description: 'El área marina de Taiwán alcanza los 170,000 km², con registros de más de 3,000 especies de peces y 32 especies de cetáceos; los corales constructores de arrecifes comprenden 60 géneros y 240 especies. Durante el verano de 2020, la temperatura del mar superó continuamente los 29 °C, provocando una tasa de blanqueamiento de coral del 90 % en Wanlitong, Kenting; el monitoreo a largo plazo de la Academia Sinica muestra que la cobertura de coral vivo ha disminuido aproximadamente un 50 % en los últimos 30 años. El gobierno ha establecido cuatro parques nacionales marinos: Kenting, el Atolón de Dongsha, las cuatro islas del sur de Penghu y Taijiang; entre ellos, el atolón de Dongsha mantiene una cobertura de coral vivo superior al 70 %. Por otro lado, la población de delfines blancos de Taiwán se ha reducido a solo unas 50 ejemplares, distribuidos en la costa occidental desde Miaoli hasta Tainan.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'ecología marina',
+    'ecosistema marino',
     'conservación de arrecifes de coral',
     'conservación de cetáceos',
-    'parque nacional marino',
-    'área marina protegida',
+    'parques nacionales marinos',
+    'áreas marinas protegidas',
     'biodiversidad',
   ]
 subcategory: '國家公園與步道'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T20:21:36.193624+00:00'
+translatedAt: '2026-12-17T03:46:49.838207+00:00'
 ---
 
 # Ecología marina de Taiwán y conservación de arrecifes de coral

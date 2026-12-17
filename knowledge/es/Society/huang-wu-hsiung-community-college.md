@@ -1,12 +1,12 @@
 ---
-title: 'Huang Wu-xiong y las universidades comunitarias de Taiwán: llevar la democracia más allá del voto al aula'
-description: 'En 1994, Huang Wu-xiong propuso la idea de las universidades comunitarias; la primera escuela en el distrito de Wenshan, Taipéi, comenzó sus clases en 1998. Este artículo analiza cómo este movimiento educativo pasó del aprendizaje para adultos a la participación pública local y a la institucionalización.'
+title: 'Huang Wu-hsiung y las universidades comunitarias de Taiwán: llevando la democracia más allá del voto al aula'
+description: 'En 1994, Huang Wu-hsiung, profesor del Departamento de Matemáticas de la Universidad Nacional de Taiwán, propuso el concepto de una universidad comunitaria para el pueblo, defendiendo que la democratización no puede depender solo de los votos, sino que requiere capacidad de debate público. En 1998 se fundó la primera universidad comunitaria en el distrito de Wenshan, Taipei, y en 1999 se estableció la Universidad Comunitaria de Yonghe en la Escuela Secundaria Fuhe, con Huang Wu-hsiung como director fundador. Estas universidades integran el aprendizaje en las comunidades a través de tres tipos de cursos: académicos, de asociaciones y de habilidades para la vida. En 2018, la aprobación de la Ley de Desarrollo de las Universidades Comunitarias consolidó su base legal, permitiendo que este movimiento entrara en una nueva etapa institucionalizada.'
 date: 2026-08-20
 category: 'Society'
 tags:
   [
-    'Huang Wu-xiong',
-    'universidades comunitarias',
+    'Huang Wu-hsiung',
+    'universidad comunitaria',
     'sociedad civil',
     'educación de adultos',
     'estudios locales',
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T08:05:16.980944+00:00'
+translatedAt: '2026-12-17T03:45:47.777484+00:00'
 ---
 
 # Huang Wu-xiong y las universidades comunitarias de Taiwán: llevar la democracia más allá del voto al aula
