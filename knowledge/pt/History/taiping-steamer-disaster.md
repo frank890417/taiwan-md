@@ -1,14 +1,14 @@
 ---
-title: 'O Taiping: Antes de Chegar a Keelung, Taiwan Recebeu Primeiro um Túmulo Sem Nome'
-description: 'Em 1949, o Taiping partiu de Xangai rumo a Keelung e afundou nas águas de Choushan; deixou não apenas um naufrágio, mas também a questão de como a chegada de imigrantes, a memória das famílias e a memória pública se estabeleceram em Taiwan.'
+title: 'Pacific Ocean: Antes de chegar a Keelung, Taiwan recebeu um túmulo sem nome'
+description: 'Em 27 de janeiro de 1949, o navio Pacific Ocean partiu de Xangai com destino a Keelung, mas colidiu com o navio Jianyuan perto do arquipélago de Zhoushan durante a madrugada. Os registros oficiais da cidade de Keelung indicam 932 mortos e apenas pouco mais de 50 sobreviventes. Em 1950, um comitê de familiares ergueu um monumento no fim da rota; o corpo do memorial foi posteriormente transferido para uma área militar. Em 2017, a cidade de Keelung promoveu o paisagismo da área circundante e, em março de 2018, com a conclusão de um pequeno parque local, o monumento foi retirado da base militar e aberto ao público. O lançamento do filme de John Woo, Pacific Ocean, em 2014, trouxe o incidente novamente ao foco do público.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    'Taiping',
+    'Pacific Ocean',
     'Keelung',
-    'história da imigração',
-    'naufrágio',
+    'História da imigração',
+    'Naufrágio',
     'Taiwan pós-guerra',
   ]
 subcategory: '戰後與威權'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-11T17:03:15+08:00'
+translatedAt: '2026-12-17T01:10:54.090228+00:00'
 ---
 
 Em 27 de janeiro de 1949, o Taiping partiu de Xangai rumo a Keelung. Na madrugada do mesmo dia, colidiu com o Chienyuan perto do arquipélago de Choushan. Os registos oficiais de Keelung contabilizam 932 mortos, com apenas pouco mais de 50 sobreviventes. [^1]

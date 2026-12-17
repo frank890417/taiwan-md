@@ -1,15 +1,15 @@
 ---
-title: 'A Reforma Agrária de Taiwan: Os Camponeses Obtiveram a Terra, mas a Terra dos Latifundiários Transformou-se noutro Tipo de Capital'
-description: 'A reforma agrária em três fases nos anos 1950 transformou arrendatários em proprietários cultivadores, enquanto a compensação aos latifundiários, as disputas sobre terras comunais e a redireção do capital agrícola para a indústria foram inscritas no ponto de partida do descolamento económico de Taiwan.'
+title: 'Reforma Agrária em Taiwan: Agricultores obtêm terras, enquanto as propriedades dos latifundiários tornam-se outro tipo de capital'
+description: "A reforma agrária na década de 1950 consistiu em três etapas consecutivas: em 1949, a redução do aluguel para 37,5% da colheita (Lei 375); a partir de 1951, a distribuição de terras públicas; e, em 1953, o programa 'Terra para quem nela cultiva'. A proporção de famílias de meeiros caiu de cerca de 38,7% em 1948 para 12,61% em 1965; a produção de arroz integral aumentou cerca de 47% entre 1948 e 1952. A distribuição de terras públicas permitiu que, até 1964, aproximadamente 233.531 famílias de meeiros adquirissem 108.881,3 hectares de terras agrícolas; o programa 'Terra para quem nela cultiva' expropriou cerca de 139.249,5 hectares de terras arrendadas para revendê-las a 194.823 famílias de meeiros, enquanto os latifundiários foram compensados com títulos de terra e ações de empresas estatais."
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
 tags:
   [
-    'reforma agrária',
-    'a terra a quem a lavra',
-    'meio rural',
-    'milagre económico',
+    'Reforma Agrária',
+    'Terra para quem nela cultiva',
+    'Zona Rural',
+    'Milagre Econômico',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +18,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-12T19:57:16+08:00'
+translatedAt: '2026-12-17T01:14:35.487458+00:00'
 ---
 
 # A Reforma Agrária de Taiwan: Os Camponeses Obtiveram a Terra, mas a Terra dos Latifundiários Transformou-se noutro Tipo de Capital

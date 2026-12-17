@@ -1,13 +1,13 @@
 ---
-title: "Blacklist Soda e Seven-Up: De 'produtos de terceira categoria' ridicularizados a desafiantes do domínio da Coca-Cola"
-description: 'Esta não é apenas uma bebida gaseificada comum, mas a história de sobrevivência do capital nacional de Taiwan, que conseguiu resistir ao controle durante o período colonial japonês e às ondas de globalização através de seus ativos e resiliência.'
+title: 'Soda Hei Fong e Seven-Up: De um produto de "terceira categoria" ridicularizado ao desafio da hegemonia da Coca-Cola'
+description: 'Em 1924, aos 22 anos, Chang Wen-chi comprou a fábrica Nikoneko, produtora de refrigerantes de bolinha, na estação ferroviária de Taipei e fundou a Jinxin Trading em 1925; durante o período de controle japonês em 1938, a fábrica Zhonglun foi designada como a "Oitava Fábrica". Com a reforma monetária de 1949, onde 40.000 antigos dólares taiwaneses equivaliam a 1 novo dólar taiwanês, os ativos da Hei Fong de 680.000 antigos dólares taiwaneses encolheram para apenas NT$17. Em 1950, o Seven-Up da Hei Fong foi lançado; em 1984, devido ao incidente do eugenol, houve um recall total e mudança de fórmula; em 1988, o comercial "Meu Futuro Não é um Sonho", com a música de Chang Yu-sheng, tornou-se uma memória coletiva; e em 2025, a marca celebrará seu centenário.'
 date: 2026-04-16
 category: 'Food'
 tags:
   [
-    'Blacklist Soda',
-    'Blacklist Seven-Up',
-    'Marcas de Taiwan',
+    'Soda Hei Fong',
+    'Seven-Up Hei Fong',
+    'Marca de Taiwan',
     'Cultura Gastronômica',
     'Chang Yu-sheng',
   ]
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-05T01:48:15.383533+00:00'
+translatedAt: '2026-12-17T01:39:55.203336+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

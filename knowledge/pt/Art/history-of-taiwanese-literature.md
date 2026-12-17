@@ -1,6 +1,6 @@
 ---
 title: 'História da Literatura de Taiwan'
-description: 'De ser questionado se "Taiwan tem literatura?" até a primeira premiação de Yang Kui no Japão; do silêncio imposto pela língua ao renascimento de vozes múltiplas — uma epopeia de quatro séculos sobre como a voz encontra a palavra e a palavra encontra seu lar.'
+description: 'Em 1934, a obra "O Entregador de Jornais" de Yang Kui recebeu o segundo prêmio na revista Literary Review em Tóquio (o primeiro prêmio não foi concedido), marcando a primeira vez que um escritor taiwanês foi premiado no cenário literário japonês. Durante o período de ocupação japonesa, nos anos 1920, eclodiu o debate entre a nova e a velha literatura; Lai He foi reverenciado como o "Pai da Nova Literatura de Taiwan" por meio de obras como o conto em vernáculo "A Confusão". Em 1977, o debate sobre a literatura local (Xiangtu) desencadeou a maior tempestade política no mundo literário. No mesmo ano do fim da lei marcial, em 1987, foi publicado "Esboço da História da Literatura de Taiwan" de Yeh Shih-tao, reivindicando a identidade da literatura taiwanesa. O site da Literatura de Taiwan possui atualmente informações sobre mais de 2.500 escritores.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -9,10 +9,10 @@ tags:
     'História',
     'Cultura',
     'Lai He',
-    'Pai Hsien-yung',
-    'Literatura indígena',
-    'Literatura local',
-    'Debate literário',
+    'Bai Xianyong',
+    'Literatura Indígena',
+    'Literatura Local',
+    'Debate Literário',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-16T00:07:12.954065+00:00'
+translatedAt: '2026-12-17T01:07:07.806305+00:00'
 ---
 
 # História da Literatura de Taiwan

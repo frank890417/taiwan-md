@@ -1,37 +1,37 @@
 ---
-title: 'Omelete de ostras: da pobreza à comida nacional, a história da evolução do paladar'
-description: 'Como um petisco taiwanês nascido da escassez de alimentos evoluiu da "panqueca frita" do período de Koxinga para a comida nacional que hoje conquista paladares dentro e fora de Taiwan, escondendo por trás os segredos do molho de amido e do molho de tempero.'
+title: 'Omelete de Ostra (Oa-tsian): A evolução do paladar, da pobreza ao prato nacional'
+description: 'As lendas sobre a origem da omelete de ostra remontam a 1661, durante o cerco de Fort Zeelandia por Koxinga; devido à escassez de alimentos, uma mistura de massa de batata-doce com ostras era frita para servir como substituto alimentar. Após o governo de Koxinga em Taiwan, as ostras foram incluídas na tributação, conhecida como "imposto do ostra". A massa é preparada com uma proporção de aproximadamente 1:2 de amido de batata-doce e amido de batata; no norte, costuma-se usar acelga chinesa, enquanto em Tainan mantém-se a tradição de usar brotos de feijão. Um exemplo de intersecção gastronômica é o salgadinho de chips de omelete de ostra da Huayuan, lançado em 1986, que vende há 40 anos com um volume anual de até 120 milhões de pacotes e um pico mensal superior a 10 milhões de unidades.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'omelete de ostras',
-    'petiscos de Taiwan',
-    'história',
-    'gastronomia',
-    'cultura',
+    'Omelete de Ostra',
+    'Petiscos de Taiwan',
+    'História',
+    'Gastronomia',
+    'Cultura',
     'Koxinga',
-    'molho espessado',
-    'molho de tempero',
-    'batatas fritas Hwa Yuan',
+    'Massa espessa',
+    'Molho',
+    'Chips Huayuan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-05T00:53:05.652135+00:00'
+translatedAt: '2026-12-17T01:24:29.069352+00:00'
 ---
 
 > **Visão geral em 30 segundos**

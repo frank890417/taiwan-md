@@ -1,17 +1,9 @@
 ---
-title: 'HTC: Da pioneira do Android à jornada de transição para o VR'
-description: 'Fundada por Wang Xue-hong em 1997, que fabricou o primeiro smartphone Android do mundo e ultrapassou a Nokia em valor de mercado em 2011. Após falhar no mercado de smartphones, a empresa migrou para o setor de Realidade Virtual (VR) em 2015, redefinindo a indústria com o VIVE.'
+title: 'HTC: De pioneira do Android à trajetória de transformação para VR'
+description: 'Em 1997, Wang Xuehong, Chou Yung-ming e Zhu Huotu fundaram a HTC, originalmente chamada High Tech Computer Corporation. A empresa abriu capital em 2002 e, inicialmente, fabricava dispositivos Windows CE para marcas como Compaq e HP, lançando sua própria marca em 2006. Em outubro de 2008, lançou o G1 pela T-Mobile, o primeiro smartphone Android do mundo. Em 2011, a HTC alcançou 43 milhões de unidades enviadas globalmente, com uma participação de mercado de 8,8%, ocupando o quarto lugar mundial; na época, suas ações ultrapassaram NT$1.000 e seu valor de mercado excedeu NT$1 trilhão. Em 2015, a empresa migrou para a realidade virtual, lançando o HTC VIVE em abril de 2016, posicionando-se ao lado do Oculus e PlayStation VR como uma das três grandes plataformas de VR. Em 2024, o lucro por ação foi de NT$7,21, superando amplamente as expectativas do mercado.'
 date: 2026-03-20
 category: 'Economy'
-tags:
-  [
-    'Economia',
-    'Corporação',
-    'Indústria Tecnológica',
-    'VR',
-    'Smartphone',
-    'Inovação',
-  ]
+tags: ['Economia', 'Empresa', 'Tecnologia', 'VR', 'Smartphone', 'Inovação']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 9
@@ -19,10 +11,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-22T04:48:30+08:00'
+translatedAt: '2026-12-17T01:29:45.410530+00:00'
 ---
 
 > **Resumo em 30 segundos**

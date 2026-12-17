@@ -1,18 +1,18 @@
 ---
-title: "Alishan: a floresta imperial e a montanha de Uongʉ'e Yata'uyungana"
-description: "Em 17 de abril de 1954, a elite tsou Uongʉ'e Yata'uyungana foi fuzilada no campo de execução de Ankeng. A cordilheira de Alishan, conhecida como destino turístico, é na verdade uma montanha de memória reescrita sucessivamente por dois impérios."
+title: 'Alishan: As Florestas do Império e a Montanha de Kao I-sheng'
+description: 'Em 1919, o silvicultor japonês Kotaro Kawai retornou a Alishan e, ao ver os ciprestes milenares totalmente devastados, escreveu um poema de arrependimento e nomeou o local como "Mianyue". Durante o período do domínio japonês, as três grandes florestas estatais de Alishan, Taipingshan e Baxianshan desmataram 18.432 hectares entre 1912 e 1945; no pós-guerra, entre 1946 e 1990, a área explorada superou 340.000 hectares, sendo 6,7 vezes maior que no período japonês. Em 17 de abril de 1954, Kao I-sheng, um líder do povo Tsou e o primeiro prefeito da cidade de Alishan, foi executado por fuzilamento na prisão de Ankeng; em 17 de abril de 2021, foi inaugurado em Alishan o Monumento aos Indígenas Vítimas do Terror Branco.'
 date: 2026-04-05
 category: 'History'
 tags:
   [
     'Alishan',
-    "Uongʉ'e Yata'uyungana",
-    'Tsou',
-    'povos indígenas',
+    'Kao I-sheng',
+    'Povo Tsou',
+    'Povos Indígenas',
     'Terror Branco',
-    'período colonial japonês',
-    'ferrovia florestal',
-    'Kawai Shotaro',
+    'Período do Domínio Japonês',
+    'Ferrovia Florestal',
+    'Kotaro Kawai',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-07-25T01:31:54+08:00'
+translatedAt: '2026-12-17T01:37:34.338802+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A maioria conhece Alishan como lugar para ver o nascer do sol. Poucos sabem que, em 17 de abril de 1954, às 14h30, o primeiro chefe do distrito de Alishan, chamado "o Nietzsche de Alishan", a elite tsou Uongʉ'e Yata'uyungana, foi fuzilado no campo de execução de Ankeng, em Xindian; e que 35 anos antes, na mesma montanha, o silvicultor japonês Kawai Shotaro, ao retornar, viu milenares ciprestes dizimados e escreveu o poema de arrependimento "Machados adentraram os picos verdejantes". A alma de Alishan não está nas árvores sagradas, no nascer do sol ou nas cerejeiras, mas na memória que dois impérios reescreveram sucessivamente.

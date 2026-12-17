@@ -1,16 +1,16 @@
 ---
-title: 'O problema das colisões de aves com janelas em Taiwan: o assassino invisível das cidades'
-description: 'Análise aprofundada da situação atual, princípios científicos, impactos sazonais e casos de prevenção de ferimentos e mortes de aves silvestres por colisão com vidros de edifícios em Taiwan, além do progresso regulatório da arquitetura amiga das aves.'
+title: 'Questão de colisão de aves com janelas em Taiwan: o assassino invisível das cidades'
+description: 'Nos relatos de mortes de aves selvagens de Taiwan por colisão com vidros de edifícios, a Pega-azul-de-Taiwan representa 17,67%, o maior percentual, seguida pela Pomba-verde-de-Taiwan com 9,59%, o Pardal com 5,34%, a Pomba-de-pescoço-pérola com 5,29% e o Gavião-de-crista. A migração de aves na primavera e outono, e o voo de aves jovens no verão, de junho a agosto, são os períodos de pico; o grupo de pesquisa de colisão com janelas da Universidade de Taiwan registrou mais de 300 casos no campus nos últimos 5 anos, e alguns edifícios de arquitetura verde tornaram-se pontos críticos devido a grandes áreas de vidro. O Instituto de Pesquisa de Arquitetura do Ministério do Interior planeja incluir o design amigo das aves e anti-colisão nos indicadores de avaliação de arquitetura verde em 2026.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'colisão com janelas',
-    'conservação de aves',
-    'arquitetura amiga da biodiversidade',
-    'ciência cidadã',
+    'Colisão com janelas',
+    'Conservação de aves',
+    'Arquitetura amiga do ecossistema',
+    'Ciência cidadã',
     'Sociedade de Pesquisa de Rapinas de Taiwan',
-    'construção verde',
+    'Arquitetura verde',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-08T00:42:54+08:00'
+translatedAt: '2026-12-17T01:46:48.117087+00:00'
 ---
 
 > **Visão geral em 30 segundos**

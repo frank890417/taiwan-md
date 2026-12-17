@@ -1,9 +1,9 @@
 ---
-title: 'Tzu Chi: de cinco centavos em Hualien aos cenários de desastre globais'
-description: 'Como um grupo de donas de casa que guardava cinco centavos por dia fez nascer em Hualien uma rede de saúde, educação e socorro internacional? A história da Tzu Chi é também a de como Taiwan transformou fé religiosa em ação pública.'
+title: 'Tzu Chi: De cinco centavos em Hualien para os cenários de desastres globais'
+description: 'Em 1966, a Mestra Cheng Yen e 30 donas de casa fundaram a Associação Tzu Chi de Budismo para o Alívio do Sofrimento em Hualien, começando com doações diárias de cinco centavos em tubos de bambu para ajudar os pobres. Em 1983, iniciou-se a construção do Hospital Tzu Chi em Hualien, que abriu em 1987 adotando um sistema sem depósito de garantia para internação, o que posteriormente levou as autoridades de saúde a ordenarem que todos os grandes hospitais abolissem tal prática. Em 1991, iniciaram resgates de emergência no exterior após o ciclone em Bangladesh; com o terremoto de Hualien em 2024, é possível avaliar como sua rede habitual de voluntários se transforma em capacidade de resposta a desastres.'
 date: 2026-08-17
 category: 'Society'
-tags: ['Tzu Chi', 'Cheng Yen', 'voluntários', 'ajuda humanitária']
+tags: ['Tzu Chi', 'Mestra Cheng Yen', 'Voluntário', 'Assistência em desastres']
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/慈濟.md'
-sourceCommitSha: '6c39d5c4a'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:c31283732f5c82a4'
 sourceBodyHash: 'sha256:95652e4e6a2b2202'
-translatedAt: '2026-09-12T19:57:16+08:00'
+translatedAt: '2026-12-17T01:19:10.198091+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 1966, a Mestra Cheng Yen fundou em Hualien a Fundação Budista Tzu Chi, cujo primeiro financiamento veio de donas de casa que guardavam cinco centavos por dia.[^1] Essa organização, nascida do alívio à pobreza, expandiu depois seus serviços para hospitais, escolas, socorro internacional em desastres e proteção ambiental; o estudo sobre o terremoto de Hualien em 2024 mostra como ela converteu sua rede cotidiana de voluntários em capacidade de resposta a emergências.[^2] [^8]
