@@ -1,9 +1,10 @@
 ---
-title: '타이완 애니메이션 외주 제작'
-description: '타이완은 한때 글로벌 애니메이션 외주 제작의 거점으로, 왕필름(宏廣卡通)이 할리우드 고전 애니메이션 제작을 도맡아 전성기에는 전 세계 생산액의 3분의 1을 차지했다.'
+title: '대만 애니메이션 외주 제작'
+description: "1978년 왕중위안 등이 설립한 홍광 카툰(Wang Chung Cartoon)은 50명 규모의 작은 스튜디오로 시작하여 Hanna-Barbera와 협력하고 디즈니 및 워너 브라더스의 주문을 수주했습니다. 《인어공주》, 《알라딘》, 《라이온 킹》, 《뮬란》의 원화, 채색 및 배경 작업에는 대만 화가들의 손길이 담겨 있습니다. 전성기에는 한 기업이 전 세계 애니메이션 외주 생산 가치의 약 3분의 1을 담당하여 '동양의 디즈니'라 불리기도 했습니다. 2000년 이후 3D 기술의 발전과 저비용 경쟁으로 인해 주문이 감소하면서, 화가들은 대만 로컬 창작물이나 일본 애니메이션 분야로 전환하였으며, 최근에는 《진격의 거인》, 《귀멸의 칼날》 등의 작품 원화 작업에 참여하고 있습니다."
 date: 2026-03-24
 category: 'Economy'
-tags: ['애니메이션 산업', '외주 제작', '왕필름', '동방의 디즈니', '타이완 예술']
+tags:
+  ['애니메이션 산업', '외주 제작', '홍광 카툰', '동양의 디즈니', '대만 예술']
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +14,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:40+08:00'
+translatedAt: '2026-12-17T03:29:32.152657+00:00'
 ---
 
 # 타이완 애니메이션 외주 제작

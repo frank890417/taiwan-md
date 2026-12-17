@@ -1,9 +1,9 @@
 ---
-title: '타이완 농업 현대화 발전상'
-description: '전통 농업에서 현대 정밀 농업으로의 전환 과정, 유기농업, 농촌 재생, 레저 농업 등의 혁신적 발전 모델 탐구'
+title: '대만 농업 현대화 발전'
+description: '일제강점기 가난대전(嘉南大圳) 등 수리 시설과 펑라이미(蓬萊米) 품종 개량이 기초를 마련하였으며, 전후 토지 개혁을 통해 소작농이 자영농으로 전환되었습니다. 1980년대부터 정밀 농업으로 나아갔으며, 2009년 행정원은 정밀 농업 건강 탁월 방안을 통과시켰습니다. 2007년 유기농 인증 제도가 시행될 당시에는 경작지의 0.24%에 불과했으나, 2025년 말에는 21,871헥타르로 경작지의 2.81%에 달할 전망이며 친환경 농법을 포함하면 총 3.67%에 이릅니다. 2010년부터 농촌 재생을 실시하며 휴양 농업과 스마트 농업이 차례로 전개되었고, 대만은 소농의 정밀화를 통해 산업화 이후의 농촌 노동력 유출 문제에 대응하고 있습니다.'
 date: 2026-03-18
 category: 'Economy'
-tags: ['농업', '정밀농업', '유기농업', '농촌재생', '레저농업', '현대화']
+tags: ['농업', '정밀 농업', '유기농업', '농촌 재생', '휴양 농업', '현대화']
 subcategory: '農業經濟'
 author: 'Taiwan.md'
 featured: true
@@ -13,10 +13,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-18T12:05:16.961075+00:00'
+translatedAt: '2026-12-17T03:00:52.191515+00:00'
 ---
 
 # 타이완 농업 현대화 발전

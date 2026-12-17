@@ -1,25 +1,25 @@
 ---
-title: '일제강점기 타이완 사회운동'
-description: '제국 경찰의 감시 문서 속에는 타이완 사람들이 어떻게 저항했는지를 보여주는 지도가 숨겨져 있다. 1920년대, 의회 청원, 농민 조합, 지하당, 세 갈길이 동시에 타올랐으나 결국 서로를 향해 불을 질렀다'
+title: '일제강점기 대만 사회운동'
+description: '1921년 1월 30일 임헌당(林獻堂)을 비롯한 178명이 일본 제국 의회에 대만 의회 설립을 청원하였고, 같은 해 10월 17일에는 장위수(蔣渭水)가 전무이사로 취임한 대만문화협회가 설립되었다. 1927년 7월 10일에는 대만민중당이 창립되어 일본 통치하 대만인들의 첫 정당이 되었다. 1925년 이림 사탕수수 농민 사건으로 93명이 체포되었으며, 1926년 설립된 대만농민조합은 전성기에 24,100명에 달했다. 1928년에는 상하이에서 대만공산당이 결성되었다. 총 15차례의 의회 청원은 모두 실패로 돌아갔으나 세 가지 노선이 동시에 타올랐으며, 이들은 서로 경쟁하고 협력하였다. 장위수는 1931년 병으로 세상을 떠났다.'
 date: 2026-04-27
-tags: [역사, 일제강점기, 사회운동, 장위수, 임헌당, 민주화, 식민지]
+category: 'History'
+tags: ['역사', '일제강점기', '사회운동', '장위수', '임헌당', '민주화', '식민지']
 subcategory: '殖民地史'
+author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
-translatedFrom: History/日治時期臺灣社會運動.md
-sourceCommitSha: '5b88d3fb'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'History/日治時期臺灣社會運動.md'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: 2026-05-01T20:54:10+08:00
-category: History
-author: 'Taiwan.md'
+translatedAt: '2026-12-17T03:15:24.793833+00:00'
 ---
 
 # 일제강점기 타이완 사회운동
