@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-17T09:46:04+08:00",
-    "zhCommitHead": "371ad16b92",
+    "lastUpdated": "2026-12-17T09:47:12+08:00",
+    "zhCommitHead": "d153668523",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -20,41 +20,41 @@
     "summary": {
       "en": {
         "total_zh": 1311,
-        "fresh": 1247,
+        "fresh": 1246,
         "stale": 5,
-        "metadata_stale": 47,
+        "metadata_stale": 48,
         "missing": 12,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1311,
-        "fresh": 1212,
+        "fresh": 1211,
         "stale": 5,
-        "metadata_stale": 80,
+        "metadata_stale": 81,
         "missing": 14,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1311,
-        "fresh": 1230,
+        "fresh": 1229,
         "stale": 7,
-        "metadata_stale": 62,
+        "metadata_stale": 63,
         "missing": 12,
         "orphan": 0
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1242,
         "stale": 11,
-        "metadata_stale": 45,
+        "metadata_stale": 46,
         "missing": 12,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1311,
-        "fresh": 1243,
+        "fresh": 1242,
         "stale": 7,
-        "metadata_stale": 49,
+        "metadata_stale": 50,
         "missing": 12,
         "orphan": 0
       },
@@ -68,9 +68,9 @@
       },
       "id": {
         "total_zh": 1311,
-        "fresh": 1207,
+        "fresh": 1206,
         "stale": 10,
-        "metadata_stale": 81,
+        "metadata_stale": 82,
         "missing": 13,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1311,
-        "fresh": 1150,
+        "fresh": 1149,
         "stale": 31,
-        "metadata_stale": 117,
+        "metadata_stale": 118,
         "missing": 13,
         "orphan": 0
       }
@@ -22634,38 +22634,34 @@
         "hi": {
           "path": "hi/Economy/china-motor-veryca.md",
           "translatedFrom": "Economy/中華菱利.md",
-          "sourceCommitSha": "22286539e",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:f09bd1b5e0cdfbaf",
           "sourceBodyHash": "sha256:07b045abc563af32",
-          "translatedAt": "2026-11-05T00:25:31+08:00",
+          "translatedAt": "2026-12-17T01:46:19.676466+00:00",
           "translationLastCommit": "0f89f28b",
           "translationLastModified": "2026-11-05T01:36:46+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 18726,
+          "bytes": 19973,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Economy/china-motor-veryca.md",
           "translatedFrom": "Economy/中華菱利.md",
-          "sourceCommitSha": "22286539e",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:f09bd1b5e0cdfbaf",
           "sourceBodyHash": "sha256:07b045abc563af32",
-          "translatedAt": "2026-11-05T00:25:35+08:00",
+          "translatedAt": "2026-12-17T01:46:32.492051+00:00",
           "translationLastCommit": "33959a56",
           "translationLastModified": "2026-11-05T01:22:56+08:00",
           "inferred": false,
           "footnoteDefs": 7,
-          "bytes": 12984,
+          "bytes": 13522,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Economy/china-motor-veryca.md",
@@ -41989,9 +41985,9 @@
     },
     "Technology/雷亞遊戲.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:e5ed571c162c298d",
+        "lastCommit": "0856a871",
+        "lastModified": "2026-12-17T08:44:47+08:00",
+        "contentHash": "sha256:85008af3e7264802",
         "bodyHash": "sha256:11e8f9bacb021dde"
       },
       "translations": {
@@ -42002,14 +41998,16 @@
           "sourceContentHash": "sha256:e5ed571c162c298d",
           "sourceBodyHash": "sha256:11e8f9bacb021dde",
           "translatedAt": "2026-10-22T02:30:37.107628+00:00",
-          "translationLastCommit": "9b8493c0",
-          "translationLastModified": "2026-12-17T10:32:12+13:00",
+          "translationLastCommit": "0856a871",
+          "translationLastModified": "2026-12-17T08:44:47+08:00",
           "inferred": false,
           "footnoteDefs": 54,
-          "bytes": 58886,
+          "bytes": 58780,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Technology/rayark-games.md",
@@ -42024,8 +42022,10 @@
           "footnoteDefs": 54,
           "bytes": 70260,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Technology/rayark-games.md",
@@ -42040,8 +42040,10 @@
           "footnoteDefs": 54,
           "bytes": 58852,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Technology/rayark-games.md",
@@ -42056,8 +42058,10 @@
           "footnoteDefs": 54,
           "bytes": 66029,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Technology/rayark-games.md",
@@ -42072,8 +42076,10 @@
           "footnoteDefs": 54,
           "bytes": 62288,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Technology/rayark-games.md",
@@ -42088,8 +42094,10 @@
           "footnoteDefs": 54,
           "bytes": 78120,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Technology/rayark-games.md",
@@ -42104,8 +42112,10 @@
           "footnoteDefs": 54,
           "bytes": 62290,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Technology/rayark-games.md",
@@ -42120,8 +42130,10 @@
           "footnoteDefs": 54,
           "bytes": 63723,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Technology/rayark-games.md",
@@ -42136,8 +42148,10 @@
           "footnoteDefs": 54,
           "bytes": 105663,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Technology/rayark-games.md",
@@ -42152,8 +42166,10 @@
           "footnoteDefs": 54,
           "bytes": 81231,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Technology/rayark-games.md",
@@ -42168,8 +42184,10 @@
           "footnoteDefs": 54,
           "bytes": 88946,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Technology/rayark-games.md",
@@ -42184,8 +42202,10 @@
           "footnoteDefs": 54,
           "bytes": 60318,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "metadata-stale",
+          "reason": "trailer-only-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -49199,8 +49219,8 @@
           "sourceContentHash": "sha256:db5be520a5e05dc7",
           "sourceBodyHash": "sha256:b3ce615995198c0c",
           "translatedAt": "2026-12-17T01:06:54.034478+00:00",
-          "translationLastCommit": "8523e6f4",
-          "translationLastModified": "2026-12-15T12:27:06+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 23919,
@@ -56491,8 +56511,8 @@
           "sourceContentHash": "sha256:ff83bac329b1d058",
           "sourceBodyHash": "sha256:def6d4350630584a",
           "translatedAt": "2026-12-17T01:14:10.200896+00:00",
-          "translationLastCommit": "766b988a",
-          "translationLastModified": "2026-12-16T16:50:33+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 18501,
@@ -103257,8 +103277,8 @@
           "sourceContentHash": "sha256:7b5c9a385e90141f",
           "sourceBodyHash": "sha256:e55bf8d3c335463a",
           "translatedAt": "2026-12-17T01:45:40.841107+00:00",
-          "translationLastCommit": "f3972ac1",
-          "translationLastModified": "2026-09-08T09:20:11+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 8956,
@@ -103269,20 +103289,18 @@
         "pt": {
           "path": "pt/Nature/bird-window-collision-taiwan.md",
           "translatedFrom": "Nature/台灣鳥類窗殺議題.md",
-          "sourceCommitSha": "9094012f4",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:7b5c9a385e90141f",
           "sourceBodyHash": "sha256:e55bf8d3c335463a",
-          "translatedAt": "2026-09-08T00:42:54+08:00",
+          "translatedAt": "2026-12-17T01:46:48.117087+00:00",
           "translationLastCommit": "2da9406d",
           "translationLastModified": "2026-09-08T10:50:46+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 8543,
+          "bytes": 9097,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Nature/bird-window-collision-taiwan.md",
@@ -103323,20 +103341,18 @@
         "ru": {
           "path": "ru/Nature/bird-window-collision-taiwan.md",
           "translatedFrom": "Nature/台灣鳥類窗殺議題.md",
-          "sourceCommitSha": "9094012f4",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:7b5c9a385e90141f",
           "sourceBodyHash": "sha256:e55bf8d3c335463a",
-          "translatedAt": "2026-09-08T00:42:58+08:00",
+          "translatedAt": "2026-12-17T01:46:46.893327+00:00",
           "translationLastCommit": "1b8aca28",
           "translationLastModified": "2026-09-08T09:50:51+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 14319,
+          "bytes": 15629,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Nature/bird-window-collision-taiwan.md",
@@ -180379,8 +180395,8 @@
           "sourceContentHash": "sha256:2d7f3f53fc22a03b",
           "sourceBodyHash": "sha256:dfebf81490e7a3d9",
           "translatedAt": "2026-12-17T01:18:58.265385+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 15543,
@@ -193063,20 +193079,18 @@
         "vi": {
           "path": "vi/Food/golden-croissant.md",
           "translatedFrom": "Food/金牛角.md",
-          "sourceCommitSha": "22286539e",
+          "sourceCommitSha": "f976b8001c",
           "sourceContentHash": "sha256:e6c1c2c1757905c0",
           "sourceBodyHash": "sha256:97ba5602057c57dc",
-          "translatedAt": "2026-11-05T04:18:26.402033+00:00",
+          "translatedAt": "2026-12-17T01:46:03.473863+00:00",
           "translationLastCommit": "cb054b32",
           "translationLastModified": "2026-11-05T13:20:32+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 11766,
+          "bytes": 12234,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Food/golden-croissant.md",
@@ -193085,8 +193099,8 @@
           "sourceContentHash": "sha256:e6c1c2c1757905c0",
           "sourceBodyHash": "sha256:97ba5602057c57dc",
           "translatedAt": "2026-12-17T01:39:31.188166+00:00",
-          "translationLastCommit": "f00de8f5",
-          "translationLastModified": "2026-11-05T09:19:19+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 9997,
@@ -204232,8 +204246,8 @@
           "sourceContentHash": "sha256:dcae38bb957f233f",
           "sourceBodyHash": "sha256:aa5b842ed6990a96",
           "translatedAt": "2026-12-17T01:10:33.725156+00:00",
-          "translationLastCommit": "fc5c753f",
-          "translationLastModified": "2026-09-11T07:26:59+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 19242,
@@ -205970,8 +205984,8 @@
           "sourceContentHash": "sha256:e62d0eea59514d87",
           "sourceBodyHash": "sha256:a7df3087b3ccbab6",
           "translatedAt": "2026-12-17T01:29:32.222109+00:00",
-          "translationLastCommit": "1ca7e953",
-          "translationLastModified": "2026-10-10T23:17:53+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 13920,
@@ -237916,8 +237930,8 @@
           "sourceContentHash": "sha256:f1b4f4bb8aa56e88",
           "sourceBodyHash": "sha256:b5154ba7226ad9d9",
           "translatedAt": "2026-12-17T01:24:14.366354+00:00",
-          "translationLastCommit": "c83ecf49",
-          "translationLastModified": "2026-11-19T00:21:30+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 14271,
@@ -240760,8 +240774,8 @@
           "sourceContentHash": "sha256:55e2604caefc9359",
           "sourceBodyHash": "sha256:07a60df05ee1ce0d",
           "translatedAt": "2026-12-17T01:37:09.112671+00:00",
-          "translationLastCommit": "766b988a",
-          "translationLastModified": "2026-12-16T16:50:33+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 15160,
@@ -263994,8 +264008,8 @@
           "sourceContentHash": "sha256:b43b81907a3c86ea",
           "sourceBodyHash": "sha256:cf68717b49d8561a",
           "translatedAt": "2026-12-17T01:42:10.071563+00:00",
-          "translationLastCommit": "a236c81f",
-          "translationLastModified": "2026-11-19T19:23:21+08:00",
+          "translationLastCommit": "d1536685",
+          "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 9655,
