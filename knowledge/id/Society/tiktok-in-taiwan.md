@@ -1,20 +1,20 @@
 ---
 title: 'TikTok'
-description: 'Dari 15 detik kegembiraan hingga perang kognitif tersembunyi, bagaimana TikTok melalui rekomendasi personalisasi ekstrem dan "taktik lautan video", diam-diam membentuk ulang pandangan dunia dan identitas politik remaja Taiwan.'
+description: 'Pada tahun 2017, ByteDance mengakuisisi Musical.ly senilai US$1 miliar dan mengintegrasikannya menjadi TikTok, yang mengandalkan halaman "Untuk Anda" untuk mendorong konten berdasarkan perilaku pengguna. Eksekutif Yuan telah melarang penggunaan aplikasi ini pada perangkat sektor publik, namun selama pemilihan presiden tahun 2024, platform ini masih dipenuhi video yang menuduh Komisi Pemilihan Umum melakukan kecurangan. Antara tahun 2022 hingga 2023, "tantangan pingsan" (blackout challenge) secara global setidaknya menyebabkan kematian 15 anak; survei Taiwan Democracy Lab tahun 2025 menunjukkan bahwa pengguna aktif TikTok memiliki sentimen positif terhadap Tiongkok yang signifikan lebih tinggi dibandingkan non-pengguna. Bagaimana mencapai keseimbangan antara keamanan nasional dan kebebasan berbicara merupakan tantangan utama bagi Taiwan.'
 date: 2026-04-12
 category: 'Society'
 tags:
   [
     'TikTok',
     'Douyin',
-    'informasi palsu',
-    'perang kognitif',
-    'algoritma',
+    'Misinformasi',
+    'Perang Kognitif',
+    'Algoritma',
     'Taiwan',
-    'risiko keamanan nasional',
-    'kesehatan anak remaja',
-    'skeptisisme terhadap AS',
-    'menghancurkan kepercayaan pada Taiwan',
+    'Risiko Keamanan Nasional',
+    'Kesehatan Anak dan Remaja',
+    'Teori Keraguan terhadap AS',
+    'Merusak Kepercayaan terhadap Taiwan',
   ]
 subcategory: '媒體與言論'
 author: 'idlccp1984'
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-11-04T16:28:49.863147+00:00'
+translatedAt: '2026-12-17T02:32:06.104283+00:00'
 ---
 
 > **Ringkasan 30 detik:** TikTok bukan sekadar platform video pendek yang membuat orang terkenal, di Taiwan ia lebih merupakan sebuah "eksperimen kognitif terdesentralisasi". Melalui rekomendasi personalisasi ekstrem, ia membuat pengguna tanpa sadar menginternalisasi agenda politik orang lain sebagai pandangan dunia mereka sendiri. Survei 2025 menunjukkan, di kalangan remaja Taiwan usia 15 hingga 18 tahun, lebih dari 70 persen menghabiskan lebih dari 2 jam per hari di TikTok, dan rasa suka mereka terhadap Tiongkok naik diam-dami seiring jari yang menggeser, sementara pandangan negatif terhadap masyarakat Taiwan pun semakin dalam.

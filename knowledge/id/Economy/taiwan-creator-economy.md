@@ -1,15 +1,15 @@
 ---
 title: 'Subkontrak Animasi Taiwan'
-description: 'Taiwan pernah menjadi pusat subkontrak animasi global, dengan Wang Film Productions menangani produksi animasi klasik Hollywood dan mencapai nilai produksi sepertiga dari total dunia pada masa puncaknya.'
+description: 'Pada tahun 1978, Wang Zhong-yuan dan rekan-rekannya mendirikan Wang Film Productions, memulai dari studio kecil beranggotakan 50 orang, bekerja sama dengan Hanna-Barbera, serta menerima pesanan dari Disney dan Warner Bros. Sentuhan tangan seniman Taiwan terdapat pada gambar kunci (key animation), pewarnaan, dan latar belakang film seperti "The Little Mermaid", "Aladdin", "The Lion King", dan "Mulan". Pada masa puncaknya, satu perusahaan menguasai sekitar sepertiga nilai produksi subkontrak animasi global, sehingga dijuluki sebagai "Disney dari Timur". Setelah tahun 2000, persaingan teknologi 3D dan biaya yang lebih rendah menyebabkan hilangnya pesanan, membuat para seniman beralih ke karya orisinal lokal dan anime Jepang; dalam beberapa tahun terakhir, mereka terlibat dalam gambar kunci untuk karya-karya seperti "Attack on Titan" dan "Demon Slayer".'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
-    'industri animasi',
-    'subkontrak',
+    'Industri Animasi',
+    'Subkontrak/Outsourcing',
     'Wang Film Productions',
     'Disney dari Timur',
-    'seni Taiwan',
+    'Seni Taiwan',
   ]
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:51+08:00'
+translatedAt: '2026-12-17T02:47:06.053281+00:00'
 ---
 
 # Subkontrak Animasi Taiwan

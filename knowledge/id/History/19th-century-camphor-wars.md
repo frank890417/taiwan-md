@@ -1,15 +1,15 @@
 ---
-title: 'Perang Kapur Barus Abad ke-19: Aroma yang Diinginkan Dunia, Tersembunyi di Gunung Orang Asli'
-description: 'Pada 1864, Swinhoe di Danshui mencatat tiga angka: 6, 16, 28. Satu tan kapur barus dari tempat asalnya ke Hong Kong, harganya melonjak hampir lima kali lipat. Selisih harga di tengah, masuk ke kantong daotai—dan gunung orang asli.'
+title: 'Perang Kamper Abad ke-19: Aroma yang Dicari Dunia, Tersembunyi di Pegunungan Masyarakat Adat'
+description: 'Catatan Konsul Inggris, Sir Thomas Wade, di Tamsui pada tahun 1864: biaya produksi satu pikul kamper adalah 6 dolar, dibeli oleh pejabat Dinasti Qing seharga 16 dolar, dan dijual di Hong Kong seharga 28 dolar; selisih harga tersebut masuk ke kantong para pejabat. Pada tahun 1868, kapal Inggris HMS Algerine membombardir Anping, memaksa Dinasti Qing menandatangani "Perjanjian Kamper" untuk menghapuskan monopoli pemerintah; pada tahun 1886 Liu Mingchuan mendirikan Biro Urusan Kamper untuk sistem monopoli, diikuti dengan pengundangan Undang-Undang Monopoli pada tahun 1899 dan pendirian Biro Monopoli Kamper pada tahun 1901. Antara tahun 1891 hingga 1895, ekspor kamper Taiwan mencakup 30% hingga 66% dari total global; antara tahun 1900 hingga 1906, populasi suku Dapao menurun drastis setelah perlawanan terhadap Jepang, dengan harga yang harus dibayar berupa hutan pegunungan dan garis pertahanan masyarakat adat.'
 date: 2026-04-25
 category: 'History'
 tags:
   [
-    'kapur barus',
+    'kamper',
     'pembukaan pelabuhan 1860',
-    'era Qing',
+    'era Dinasti Qing',
     'pedagang Inggris',
-    'suku asli',
+    'masyarakat adat',
     'perdagangan global',
     'kehutanan',
     'abad ke-19',
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jp
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-12-15T03:20:31.490553+00:00'
+translatedAt: '2026-12-17T02:24:46.033664+00:00'
 ---
 
 > **Ringkasan 30 detik**: Setelah Taiwan dibuka pelabuhannya pada 1860, kapur barus berubah dari bahan obat tradisional Tiongkok menjadi bahan baku industri global: bola billiard, gigi palsu, film sinema, bedak mesiu tanpa asap semuanya membutuhkannya. Tetapi seluruh pohon kapur barus di pulau ini tumbuh di hutan buru suku asli. Pada 1868, kapal perang Inggris menembak pelabuhan Anping, memaksa pemerintahan Qing menyerahkan monopoli kapur barus, peristiwa yang dikenal sebagai Perang Kapur Barus. Peluru menembak sebuah surat pajak yang menopang keuangan Qing selama empat puluh tahun. Harga sebenarnya dibayar dalam empat puluh tahun berikutnya: garis benteng Liu Ming-chuan, Kantor Monopoli Kapur Barus era Jepang, populasi Topa yang pada 1906 anjlok dari lebih dari seribu menjadi tiga ratusan. Sebuah kalimat yang ditulis Swinhoe pada 1864, dibaca selama lebih dari seratus tahun: "Orang Tionghoa hanya bisa masuk ke daerah gunung yang didiami oleh suku-suku yang relatif jinak."

@@ -1,19 +1,19 @@
 ---
-title: 'Periode Belanda-Spanyol-Ming Zheng'
-description: 'Pada tahun 1624, orang Belanda mendirikan Benteng Zeelandia di Tainan, hingga tahun 1683 ketika Shi Lang mendarat di Penghu — enam puluh tahun Taiwan tercatat di peta perdagangan dunia, dan kisah pergantian empat rezim.'
+title: 'Era Spanyol dan Belanda pada Masa Ming Zheng'
+description: 'Pada tahun 1624, Perusahaan Hindia Timur Belanda membangun Benteng Zeeland di Tayouan, Tainan; pada tahun 1626, orang Spanyol memasuki Keelung dan Tamsui sebelum akhirnya dikalahkan oleh Belanda pada tahun 1642. Pada tahun 1662, Zheng Chenggong mengalahkan Gubernur Belanda, Frederick Coyett, dan mendirikan Kerajaan Dongning yang memerintah selama 21 tahun di bawah tiga pemimpin: Zheng Chenggong, Zheng Jing, dan Zheng Kezhong. Pada tahun 1683, Shi Lang menaklukkan Penghu, dan klan Zheng menyerah kepada Dinasti Qing. Selama enam puluh tahun terjadi pergantian empat rezim, populasi etnis Han meningkat dari sekitar 100.000 pada masa Belanda menjadi sekitar 200.000 pada masa Ming Zheng, dan Taiwan mulai terlibat dalam jaringan perdagangan maritim global.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'Sejarah',
-    'Kompani Hindia Timur Belanda',
+    'Perusahaan Hindia Timur Belanda',
     'Spanyol',
     'Ming Zheng',
     'Zheng Chenggong',
     'Zheng Jing',
     'Shi Lang',
-    'Kerajaan Tungning',
-    'Benteng Zeelandia',
+    'Kerajaan Dongning',
+    'Benteng Zeeland',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
-sourceContentHash: 'sha256:475b891f7794f26c'
+sourceCommitSha: '66d82982de'
+sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-08-05T04:57:01.336555+00:00'
+translatedAt: '2026-12-17T02:35:16.667085+00:00'
 ---
 
 # Periode Belanda-Spanyol-Ming-Zheng

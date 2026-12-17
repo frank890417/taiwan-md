@@ -1,15 +1,15 @@
 ---
-title: 'Konservasi Laut Taiwan: Mengapa Sistem yang Dibangun Selama 30 Tahun Gagal Menyelamatkan Pemutihan Karang?'
-description: 'Pada tahun 2020, perairan Taiwan mengalami pemutihan karang berskala terbesar dalam sejarah. Dari Tiểu Liuqiú hingga Atol Dongsha, bahkan terumbu karang di kawasan konservasi mati karena suhu tinggi. Masalah apa yang terungkap dari hal ini?'
+title: 'Konservasi Laut Taiwan: Mengapa Sistem yang Dibangun Selama 30 Tahun Tidak Mampu Menyelamatkan Pemutihan Karang?'
+description: 'Pada musim panas 2020, Taiwan mengalami pemutihan karang skala terbesar dalam sejarah, dengan tahun pertama tanpa pendaratan topan selama 56 tahun; tim peneliti mencatat 28.250 koloni karang di 62 titik pemantauan, di mana 52% mengalami tekanan panas, dan diperkirakan 55% karang di Xiaoliuqiu akan rusak. Komisi Kelautan didirikan pada 28 April 2018, sementara Taman Nasional Atol Dongsha didirikan pada tahun 2007. Kepadatan sampah laut di lepas pantai pesisir barat Taiwan mencapai 102 kg per kilometer persegi; survei drone di Xiaoliuqiu pada tahun 2024 mencatat rata-rata 637 penampakan penyu di sepanjang pantai. Sistem konservasi tetap tidak mampu mengimbangi kenaikan suhu air laut.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'Konservasi laut',
-    'perlindungan lingkungan',
-    'polusi laut',
-    'terumbu karang',
-    'taman nasional kelautan',
+    'Konservasi Laut',
+    'Perlindungan Lingkungan',
+    'Polusi Laut',
+    'Terumbu Karang',
+    'Taman Nasional Laut',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-11-17T20:27:14.947350+00:00'
+translatedAt: '2026-12-17T02:38:02.222931+00:00'
 ---
 
 # Konservasi Laut Taiwan: Mengapa Sistem yang Dibangun Selama 30 Tahun Gagal Menyelamatkan Pemutihan Karang?

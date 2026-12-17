@@ -1,6 +1,6 @@
 ---
-title: 'Transformasi Industri Taiwan: Dari Negara Manufaktur Menjadi Kekuatan Inovasi'
-description: 'Struktur industri Taiwan beralih dari padat karya ke padat pengetahuan, mendorong peningkatan manufaktur tradisional dan pengembangan industri baru melalui kebijakan seperti Inovasi 5+2 dan 6 Industri Strategis Inti.'
+title: 'Transformasi dan Peningkatan Industri Taiwan: Dari Raksasa Manufaktur Menjadi Negara Inovasi Kuat'
+description: 'Pasca-perang, Taiwan bertransformasi dari ekonomi agraris menuju ekonomi berbasis pengetahuan: menerima bantuan AS sekitar US$1,5 miliar antara tahun 1950 hingga 1965, mendirikan Zona Ekspor Proses Kaohsiung pada tahun 1966 sebagai zona ekspor proses pertama di dunia, mendorong Sepuluh Proyek Pembangunan besar antara tahun 1974 hingga 1979, pendirian Science Park Hsinchu pada tahun 1980, dan berdirinya TSMC pada tahun 1987. Pada tahun 2016, pemerintah meluncurkan Program Inovasi Industri 5+2, dan pada tahun 2020 mengusulkan 6 Industri Strategis Inti. Pada tahun 2024, pangsa pasar manufaktur wafer global TSMC telah melebihi 60%, sementara pangsa pasar chip seluler MediaTek melampaui 30%; pemerintah juga menetapkan target pengeluaran Litbang mencapai 4% dari PDB pada tahun 2030.'
 date: 2026-03-19
 category: 'Economy'
 tags:
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T08:06:37.592426+00:00'
+translatedAt: '2026-12-17T02:10:41.311327+00:00'
 ---
 
 # Transformasi Industri Taiwan: Dari Negara Manufaktur Menjadi Kekuatan Inovasi
