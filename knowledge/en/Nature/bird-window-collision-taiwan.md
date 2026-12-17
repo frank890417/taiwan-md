@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan Bird Window Collision Issue: The Invisible Urban Killer'
-description: 'An in-depth exploration of the current state, scientific principles, seasonal impacts, and prevention cases of wild bird casualties from striking building glass in Taiwan, alongside an analysis of regulations for bird-friendly architecture.'
+title: 'Bird Window Strikes in Taiwan: The Invisible Urban Killer'
+description: 'In reports of wild bird deaths caused by collisions with building glass in Taiwan, the Taiwan Barbet accounts for the highest percentage at 17.67%, followed by the Emerald Dove at 9.59%, Sparrows at 5.34%, Spotted Doves at 5.29%, and Crested Goshawks. Peak periods occur during spring and autumn migratory seasons, as well as from June to August when fledglings practice flying; the National Taiwan University Window Strike Research Group has recorded over 300 incidents on campus in the last five years, with some green building campus structures becoming hotspots due to large glass surfaces. The Architectural Institute of the Ministry of the Interior expects to include bird-friendly anti-collision design into green building assessment indicators by 2026.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Window collision',
+    'window strikes',
     'bird conservation',
-    'eco-friendly building',
+    'eco-friendly architecture',
     'citizen science',
-    'Taiwan Raptor Research Society',
+    'Taiwan Raptor Research Association',
     'green building',
   ]
 subcategory: '野生動物'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-08T00:42:45+08:00'
+translatedAt: '2026-12-17T02:43:15.215094+00:00'
 ---
 
 > **30 Second Overview**

@@ -1,15 +1,15 @@
 ---
-title: 'Egg Tarts: Collective Memory from Macau Monasteries to Taiwan''s "Fever Pitch"'
-description: 'The 1998 "Egg Tart Incident," a period of boom and bust, not only defined the Taiwanese consumer behavior of "fever pitch" but also forced KFC in Taiwan to transform into an "egg tart shop overshadowed by fried chicken."'
+title: 'Egg Tarts: From Macau Monasteries to Taiwan''s Collective Memory of a "Frenzy"'
+description: 'In 1989, Andrew Ngan founded Lord Stow''s Bakery in Coloane, Macau, refining the Portuguese recipe and becoming the source of the Portuguese egg tart craze in Taiwan in 1998. In 1998, crowds lined up for two hours under the scorching sun on Dalian Road in Taipei, leading to a mushrooming number of egg tart shops across Taiwan; however, hundreds closed within a year, leaving behind the term "Egg Tart Effect." Before 1998, egg tarts were not on KFC Taiwan''s menu, but they unexpectedly filled the market void afterward. In 2024, a new craze for "small flower" radial-patterned mille-feuille egg tarts has emerged in Taiwan.'
 date: 2026-06-01
 category: 'Food'
 tags:
   [
-    'Egg Tarts',
+    'egg tart',
     'Egg Tart Effect',
     'KFC',
-    'Taiwanese Cuisine',
-    'Consumer Psychology',
+    'Taiwanese food',
+    'consumer psychology',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-18T00:52:58+08:00'
+translatedAt: '2026-12-17T02:31:12.868847+00:00'
 ---
 
 > **30-Second Overview:**
