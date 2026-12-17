@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T07:25:06+08:00",
-    "zhCommitHead": "fee079d855",
+    "lastUpdated": "2026-12-18T07:35:24+08:00",
+    "zhCommitHead": "75688ef429",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,26 +76,26 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1264,
+        "fresh": 1265,
         "stale": 5,
         "metadata_stale": 36,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 24,
         "metadata_stale": 64,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1252,
+        "fresh": 1253,
         "stale": 8,
         "metadata_stale": 45,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "ru": {
@@ -1564,8 +1564,8 @@
           "sourceContentHash": "sha256:5db846192617822b",
           "sourceBodyHash": "sha256:27ed86e6339fc46b",
           "translatedAt": "2026-12-18T00:49:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "75688ef4",
+          "translationLastModified": "2026-12-18T07:25:07+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 24088,
@@ -47925,8 +47925,8 @@
           "sourceContentHash": "sha256:724eba6353ba61e9",
           "sourceBodyHash": "sha256:c3165fe50a71279a",
           "translatedAt": "2026-12-18T00:49:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "75688ef4",
+          "translationLastModified": "2026-12-18T07:25:07+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 26571,
@@ -104124,8 +104124,8 @@
           "sourceContentHash": "sha256:0bd63137abf1dfef",
           "sourceBodyHash": "sha256:e203c8658b6c19b7",
           "translatedAt": "2026-12-18T00:49:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "75688ef4",
+          "translationLastModified": "2026-12-18T07:25:07+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 19752,
@@ -104152,13 +104152,52 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Nature/taiwan-nightjar.md",
+          "translatedFrom": "Nature/臺灣夜鷹.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:0bd63137abf1dfef",
+          "sourceBodyHash": "sha256:e203c8658b6c19b7",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 23422,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Nature/taiwan-nightjar.md",
+          "translatedFrom": "Nature/臺灣夜鷹.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:0bd63137abf1dfef",
+          "sourceBodyHash": "sha256:e203c8658b6c19b7",
+          "translatedAt": "2026-12-18T00:49:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 41385,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Nature/taiwan-nightjar.md",
+          "translatedFrom": "Nature/臺灣夜鷹.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:0bd63137abf1dfef",
+          "sourceBodyHash": "sha256:e203c8658b6c19b7",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 32207,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
