@@ -2,13 +2,13 @@
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/杜潘芳格.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d405136a29d9431e'
-sourceBodyHash: 'sha256:b0195c9685eb2443'
-translatedAt: '2026-07-23T14:40:00+08:00'
+sourceCommitSha: '630afb2b66'
+sourceContentHash: 'sha256:8e17d8aaa786cb83'
+sourceBodyHash: 'sha256:95dcdf29fa593f4b'
+translatedAt: '2026-12-17T19:22:18+08:00'
 lang: 'ja'
 title: '杜潘芳格：三つの言語、一場の平安戲'
-description: '言語を跨いだ世代の客家女性詩人であり、二・二八事件で犠牲となった張七郎一族の遺族。〈平安戲〉は民俗の神への感謝の芝居を、白色テロ下の生き延びるための共犯の記録へと書き換えました——政権に言語を奪われた者にとって、母語でもっとも鋭い一句は、自分の側の人びとへ宛てて書かれるのです。'
+description: '客家の詩人・杜潘芳格は日本統治期に日本語を学び、戦後は中国語で書き、戒厳令解除前後に客家語へ戻った。母方の親族、医師・張七郎とその息子たちは二・二八事件で殺害された。1977年の「平安戲」は神に感謝する芝居を借り、白色テロ下の生存を描く。晩年に客家委員会の賞を受け、死後、遺族は三言語の手稿340点を寄贈した。'
 date: 2026-07-12
 category: 'People'
 tags:
@@ -120,7 +120,7 @@ _新埔の呉濁流故居 — 同郷の先輩作家のネットワークが残�
 これが〈紙人〉の信仰の語彙と並べられると、とりわけ突き刺さります。紙の人形は秋の風が吹けば揺れる。彼女は「わたしの身体は器、わたしの心は神殿」と書き、紙の人形で埋め尽くされた世界の中に「本物の人」を探そうとします。[^11] キリスト教徒の女性詩人が民間の祝祭を解体するのは、文化戦争の話題づくりのためではありません。**誰が甘んじることを求められ、誰が芝居を観る資格を持つのか**を問うためです。
 
 ![苗栗県銅鑼あたりの客家の伝統的な合院建築。客家語詩の物質的な世界は単なる「郷土の記号」ではなく、集落、祭祀、芝居小屋、そして日常の話し言葉が共に育てた生活の場である。](/article-images/people/dupan-hakka-compound-tongluo.webp)
-_客家の伝統的な合院（苗栗県銅鑼）— 〈平安戲〉〈中元節〉の民俗的な場面を理解するには、まず芝居小屋と公廳を観光の記号から生活の倫理の場へ還す必要がある。Photo via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakka_Compound,_Tongluo,_Miaoli_(Taiwan).jpg).\_
+_客家の伝統的な合院（苗栗県銅鑼）— 〈平安戲〉〈中元節〉の民俗的な場面を理解するには、まず芝居小屋と公廳を観光の記号から生活の倫理の場へ還す必要がある。_ 写真資料 [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Hakka_Compound,_Tongluo,_Miaoli_(Taiwan).jpg>).
 
 ## 戒厳令解除の後、母語はようやく「家で話すもの」から「紙に書くもの」になった
 

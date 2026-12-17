@@ -2,13 +2,13 @@
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/杜潘芳格.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d405136a29d9431e'
-sourceBodyHash: 'sha256:b0195c9685eb2443'
-translatedAt: '2026-07-23T23:10:00+08:00'
+sourceCommitSha: '630afb2b66'
+sourceContentHash: 'sha256:8e17d8aaa786cb83'
+sourceBodyHash: 'sha256:95dcdf29fa593f4b'
+translatedAt: '2026-12-17T19:22:18+08:00'
 lang: 'es'
 title: 'Tu Pan Fang-ke: tres lenguas, una función de teatro de la paz'
-description: 'Poeta hakka de la generación que atravesó las lenguas y familiar de las víctimas de la familia Chang Chi-lang en el incidente del 28 de febrero. «Ping-an-hsi» reescribe el teatro folclórico de agradecimiento a los dioses como un acta de complicidad para sobrevivir bajo el Terror Blanco: para quien el régimen le ha quitado la lengua, el verso más afilado en la lengua materna está escrito para los suyos.'
+description: 'La poeta hakka Tu Pan Fang-ke pasó del japonés al mandarín y retomó el hakka al final de la ley marcial. En la represión del 28 de febrero asesinaron a su tío abuelo político Chang Chi-lang y a sus hijos. En 1977, «Ping-an-hsi» usó el teatro ritual para explorar la supervivencia bajo el Terror Blanco. La premió el Consejo de Asuntos Hakka. Su familia donó 340 manuscritos en las tres lenguas.'
 date: 2026-07-12
 category: 'People'
 tags:
@@ -120,7 +120,7 @@ Si «Ping-an-hsi» mira las gradas, «Festival de los Fantasmas» (中元節) mi
 Esto resulta especialmente punzante junto al vocabulario de fe de «Figuras de papel» (紙人): las figuras de papel se agitan con el viento de otoño; ella escribe «mi cuerpo es una vasija y mi corazón es un templo», y quiere buscar a la «persona verdadera» en un mundo saturado de figuras de papel.[^11] Que una poeta cristiana desmonte las fiestas populares no busca alimentar una guerra cultural, sino preguntar: **a quién se le exige estar bien dispuesto y quién tiene derecho a mirar la función**.
 
 ![Arquitectura hakka tradicional de patio cerrado en la zona de Tongluo, condado de Miaoli. El mundo material de la poesía en hakka no es un simple «símbolo rural», sino un espacio de vida que han hecho crecer juntos la aldea, los ritos, el entarimado del teatro y la lengua hablada cotidiana.](/article-images/people/dupan-hakka-compound-tongluo.webp)
-_Patio hakka tradicional (Tongluo, Miaoli). Para entender las escenas folclóricas de «Ping-an-hsi» y «Festival de los Fantasmas» hay que devolver primero el entarimado y la sala común desde el símbolo turístico al terreno de la ética cotidiana. Photo via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hakka_Compound,_Tongluo,_Miaoli_(Taiwan).jpg).\_
+_Patio hakka tradicional (Tongluo, Miaoli). Para entender las escenas folclóricas de «Ping-an-hsi» y «Festival de los Fantasmas» hay que devolver primero el entarimado y la sala común desde el símbolo turístico al terreno de la ética cotidiana._ Fuente de la foto [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Hakka_Compound,_Tongluo,_Miaoli_(Taiwan).jpg>).
 
 ## Tras el fin de la ley marcial, la lengua materna pasó de «hablarse en casa» a «escribirse en papel»
 
