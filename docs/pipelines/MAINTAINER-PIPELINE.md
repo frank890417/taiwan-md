@@ -455,7 +455,7 @@ git fetch -q origin && git rev-list --left-right --count main...origin/main   # 
 7. **檔名對齊**：`merge-divergence.py align --base <sha> --apply` — 本機譯文改到 en 檔名；en 是本機側新翻而其他語言早用另一個檔名上線的，反過來改 en；**印出 LIVE 的改名一律補 `config/redirects-manual.txt` 301** 再 `node scripts/core/generate-redirects.mjs`。
 8. **重整登記**：`python3 scripts/tools/sync-translations-json.py && python3 scripts/tools/lang-sync/status.py`，`check-slug-consistency.py --all` 只該剩既有雙檔家族，`uv run --with pytest --with pyyaml python -m pytest tests -q` 全綠。
 9. **commit 合併**（訊息寫策略、數字、丟了什麼、改了什麼，人話）→ `git push origin HEAD:main` → 主工作樹 `git merge --ff-only origin/main`。
-10. **打撈**第 1 步保存的未 commit 譯文：origin 現在已有同源檔的丟，其餘跑三閘 + `check-slug-consistency.py --files` 再 commit。
+10. **打撈**第 1 步保存的未 commit 譯文：origin 現在已有同源檔的丟，其餘跑三閘 + `check-slug-consistency.py --files` 再 commit。dispatcher 已重掛（或打撈時它本來就在跑）時，**stage 之前先拿共用 git 鎖**：`bash -c 'for i in $(seq 1 60); do mkdir /tmp/taiwan-md-git.lock 2>/dev/null && break; sleep 5; done'`，commit 完 `rmdir /tmp/taiwan-md-git.lock`。dispatcher 的 `git commit` 不帶路徑，會把索引裡別人 stage 的檔一起帶走：12-17 本班打撈的 41 篇 stage 好、pre-commit hook 還在跑，就被它以「ko 批次 6 篇」的名義 commit 掉（`242ad5d40f`，46 檔）。內容是驗過的版本，丟的是 commit 訊息。
 11. **重掛 dispatcher**：`launchctl submit -l com.taiwanmd.babel.nightly -o /tmp/babel-launchd.out -e /tmp/babel-launchd.err -- /bin/bash <repo>/scripts/tools/lang-sync/babel-launch-wrapper.sh`。
 12. memory 記：分岔天數、衝突檔數、丟了幾篇、留了幾篇、改名幾篇、LIVE 301 幾條。
 
