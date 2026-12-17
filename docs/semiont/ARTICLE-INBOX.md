@@ -177,6 +177,19 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### idlccp1984 145 篇投稿 FACTCHECK 補查（12-17 一次合併、未查證上站）
+
+- **Type**: `FACTCHECK`
+- **Category**: History／People／Politics 為主（跨分類）
+- **Path**: 清單見 `reports/idlccp-batch-review-2026-12-17.json`
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-17 by maintainer（哲宇在場選 OBSERVER-QUEUE #147「B 不設上限」）
+- **Notes**:
+  - 34 個 PR 已合併，全部 `incubating`、不補 slug（還不會翻成十二語）。每篇已抽 2 到 3 條腳註並做降階修補，留 340 項待查，主要是 403 打不開的來源與單一部落格撐的事實句
+  - 照報告的優先序走 FACTCHECK Quick，人物與政治題先（柏楊、裴洛西、謝長廷、張俊宏、林洋港等 28 篇排前面）；查完一篇補 `_slug-map.json` 一列
+  - 報告：`reports/idlccp-batch-review-2026-12-17.md`
+
 ### 台灣街頭藝術與塗鴉文化 EVOLVE — 巡邏止血後只剩短篇，與〈街頭塗鴉〉高度重疊
 
 - **Type**: `EVOLVE`
