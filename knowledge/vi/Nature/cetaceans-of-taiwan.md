@@ -1,20 +1,32 @@
 ---
 title: 'Cá voi và cá heo tại Đài Loan'
-description: 'Nơi cư trú của một phần ba số loài cá voi và cá heo trên thế giới — từ thời săn bắt cá voi đến ngắm cá voi ngày nay, Đài Loan đã chuyển mình thành trung tâm nghiên cứu sinh thái biển như thế nào?'
+description: 'Vùng biển Đài Loan ghi nhận 33 loài cá voi và cá heo. Phía đông có cá nhà táng; phía tây còn khoảng 45–50 cá heo trắng Trung Hoa, hay “cá Mazu”. Đài Loan bắt đầu săn cá voi thương mại năm 1913, cấm hoạt động này năm 1981 và đưa cá voi, cá heo vào danh sách bảo vệ năm 1990. Tàu ngắm cá voi đầu tiên ra khơi năm 1997.'
 date: 2026-03-19
 category: 'Nature'
-tags: ['Đài Loan', 'cá voi và cá heo', 'biển', 'thiên nhiên', 'bảo tồn', 'ngắm cá voi', 'cá heo trắng Trung Hoa', 'hải lưu Kuroshio']
+tags:
+  [
+    'Đài Loan',
+    'cá voi và cá heo',
+    'biển',
+    'thiên nhiên',
+    'bảo tồn',
+    'ngắm cá voi',
+    'cá heo trắng Trung Hoa',
+    'hải lưu Kuroshio',
+  ]
 subcategory: '野生動物'
 author: '海女'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 readingTime: 12
+curation: incubating
+curationReason: unverified
 translatedFrom: 'Nature/臺灣的鯨豚.md'
-sourceCommitSha: 'f712b7242'
-sourceContentHash: 'sha256:fa8568c6d129180a'
-sourceBodyHash: 'sha256:7c0ff1bf77404541'
-translatedAt: '2026-09-19T05:19:55+08:00'
+sourceCommitSha: 'bae7bf77dc'
+sourceContentHash: 'sha256:25aeb2d906c8c30f'
+sourceBodyHash: 'sha256:de417ec564a13cee'
+translatedAt: '2026-12-17T17:37:28+08:00'
 ---
 
 # Cá voi và cá heo tại Đài Loan
@@ -23,13 +35,13 @@ translatedAt: '2026-09-19T05:19:55+08:00'
 
 Đài Loan nằm ở rìa tây bắc Thái Bình Dương, với vị trí địa lý ưu đãi và địa hình đáy biển phức tạp đã nuôi dưỡng một hệ sinh thái biển vô cùng đa dạng. Vùng biển phía đông được nuôi dưỡng bởi hải lưu Kuroshio (黑潮), trong khi phía tây là thềm lục địa rộng lớn.
 
-Tại vùng biển này, đã ghi nhận được hơn **32 loài** cá voi và cá heo, chiếm hơn một phần ba tổng số loài cá voi và cá heo trên toàn thế giới.[^2] Từ loài cá heo mỏ dài hoạt bát, cá nhà táng bí ẩn, cho đến loài "cá Mazu" — cá heo trắng Trung Hoa đang trên bờ tuyệt chủng, Đài Loan không chỉ là nơi cư trú quan trọng của cá voi và cá heo, mà còn là điểm nóng then chốt của đa dạng sinh học biển toàn cầu.
+Tại vùng biển này đã ghi nhận **33 loài** cá voi và cá heo, kể cả cá voi xám được tạm đưa vào danh sách. Con số này chiếm khoảng một phần ba trong hơn 90 loài trên thế giới.[^2] Từ cá heo mỏ dài hiếu động, cá nhà táng bí ẩn đến quần thể cá heo trắng Trung Hoa cực kỳ nguy cấp ở phía tây, còn gọi là “cá Mazu”, vùng biển Đài Loan là sinh cảnh quan trọng của nhiều loài và là điểm nóng đa dạng sinh học biển toàn cầu.
 
 ---
 
 ## Tại sao điều này quan trọng
 
-Cá voi và cá heo đứng ở đỉnh chuỗi thức ăn biển, là **loài chỉ thị** cho sức khỏe của đại dương. Sự hiện diện của chúng phản ánh sự phong phú và cân bằng của toàn bộ hệ sinh thái. Thái độ của Đài Loan đối với cá voi và cá heo cũng phản chiếu sự chuyển biến sâu sắc trong giá trị quan của hòn đảo này: từ lịch sử săn bắt cá voi thời hậu chiến những năm 1950, đến việc cấm săn bắt toàn diện vào những năm 1990, rồi tới chuyến ra khơi của tàu ngắm cá voi đầu tiên năm 1997 — xã hội Đài Loan đã chuyển từ "khai thác biển cả" sang "gần gũi và bảo vệ biển cả". Hành trình này ghi lại rõ ràng quá trình thức tỉnh ý thức môi trường của Đài Loan.
+Cá voi và cá heo đứng ở đỉnh chuỗi thức ăn biển, là **loài chỉ thị** cho sức khỏe của đại dương. Sự hiện diện của chúng phản ánh sự phong phú và cân bằng của hệ sinh thái. Cách Đài Loan đối xử với chúng cũng phản ánh sự thay đổi trong xã hội: từ nghề săn cá voi thương mại thời hậu chiến và việc lùa bắt cá heo ở Bành Hồ đến việc đưa cá voi và cá heo vào danh sách bảo vệ năm 1990, rồi chuyến ra khơi của tàu ngắm cá voi đầu tiên năm 1997. Đó là quá trình chuyển từ khai thác sang tìm hiểu và bảo vệ biển.
 
 ---
 
@@ -61,23 +73,23 @@ Còn gọi là **cá heo Risso**. Trên bề mặt cơ thể phủ đầy nhữn
 
 ### Cá nhà táng (Sperm Whale)
 
-**"Nhà vô địch lặn sâu"**. Là loài cá voi có răng lớn nhất thế giới, sở hữu chiếc đầu vuông khổng lồ. Chúng thường xuất hiện ngoài khơi Hoa Liên, Thạch Thê Bình, có thể lặn sâu tới 2.000 mét, nín thở hơn một giờ đồng hồ. Nhìn thấy cột nước phun nghiêng của chúng là một may mắn lớn đối với người đi ngắm cá voi.
+**“Nhà vô địch lặn sâu”** là loài cá voi có răng lớn nhất thế giới, với cái đầu vuông đồ sộ. Ở Đài Loan, chúng chủ yếu được nhìn thấy ngoài khơi Hoa Liên và Đài Đông. Chúng có thể lặn sâu hơn 2.000 mét trong hơn một giờ, dù thông thường chỉ lặn khoảng 400 mét trong nửa giờ. Người đi ngắm cá voi rất may mắn nếu thấy luồng hơi nước phun xiên đặc trưng của chúng.
 
 ### Cá heo trắng Trung Hoa (Indo-Pacific Humpback Dolphin)
 
-**"Cá Mazu"**. Cư trú dọc bờ biển phía tây từ Miêu Lật đến Đài Nam, được đặt tên như vậy vì thường dễ được nhìn thấy hơn vào khoảng thời gian trước và sau ngày sinh của Mazu (tháng Ba âm lịch) khi biển lặng sóng yên. Đây là phân loài đặc hữu ở mức **cực kỳ nguy cấp** (Critically Endangered), tổng số cá thể toàn quần thể chỉ khoảng 45-50 con (theo khảo sát mới nhất năm 2025), trong đó hơn 60% cá thể có vết thương, đang đối mặt với khủng hoảng sinh tồn nghiêm trọng.[^1]
+**“Cá Mazu”** sinh sống dọc bờ tây từ Miêu Lật đến Đài Nam. Theo ngư dân, chúng thường xuất hiện đông vào dịp sinh nhật nữ thần Mazu, khoảng tháng ba âm lịch. Phân loài này (_Sousa chinensis taiwanensis_) được xếp ở mức **cực kỳ nguy cấp** (Critically Endangered), dù vị trí phân loại vẫn cần được làm rõ.[^2] Các tổ chức bảo tồn ước tính quần thể có khoảng 45–50 cá thể, trong đó khoảng sáu trên mười con có vết thương ngoài da rõ rệt (CNA, tháng 7 năm 2025).[^1] Cục Bảo tồn Biển dùng phương pháp đánh dấu và tái bắt, ước tính năm 2024 có khoảng 48 cá thể.
 
 ---
 
 ## Từ săn bắt cá voi đến ngắm cá voi: Một bước ngoặt lịch sử
 
-### 1950-1980: Thời kỳ săn bắt cá voi
+### Từ thời hậu chiến đến năm 1981: Thời kỳ săn cá voi
 
-Vào đầu thời kỳ hậu chiến, Đài Loan từng trải qua một giai đoạn săn bắt cá voi. **Vịnh Hương Tiêu** ở Khẩn Đinh, Bình Đông từng có trạm săn bắt cá voi, giết hại cá voi và cá heo làm nguồn thực phẩm hoặc sản phẩm kinh tế. Đó là thời đại con người phải đòi hỏi từ biển cả để sinh tồn.
+Người Nhật bắt đầu săn cá voi thương mại ở vịnh Nam Loan, Khẩn Đinh, vào năm 1913. Theo Taipei Times, nghề này được nối lại vào năm 1955 sau chiến tranh. Cơ sở săn cá voi đặt tại **vịnh Hương Tiêu** (香蕉灣) ở Bình Đông. Tháng 7 năm 1981, việc săn cá voi bị cấm trước sức ép quốc tế. Phần lớn thịt và dầu cá voi được xuất sang Nhật Bản.[^8]
 
 ### 1990: Bước ngoặt của công tác bảo tồn
 
-Năm 1990, tại Bành Hồ xảy ra sự kiện một số lượng lớn cá heo bị săn bắt trái phép, gây chấn động dư luận quốc tế và trong nước. Đây trở thành bước ngoặt cho công tác bảo tồn cá voi và cá heo của Đài Loan. Cùng năm đó, chính phủ đưa cá voi và cá heo vào danh sách loài được bảo tồn theo "Luật Bảo tồn Động vật Hoang dã", cấm toàn diện việc săn bắt, giết mổ và mua bán.
+Năm 1990, báo chí quốc tế đưa tin cá heo bị lùa bắt hàng loạt ở Sa Cảng, Bành Hồ, gây sức ép dư luận trong và ngoài Đài Loan.[^4] Đây là bước ngoặt của công tác bảo tồn. Tháng 8 cùng năm, mọi loài thuộc bộ Cá voi được đưa vào danh sách động vật hoang dã được bảo vệ. Từ đó, ngư dân không còn được phép săn bắt chúng.
 
 ### 1997: Năm đầu tiên của hoạt động ngắm cá voi
 
@@ -89,9 +101,9 @@ Tháng 7 năm 1997, con tàu ngắm cá voi đầu tiên của Đài Loan mang t
 
 Từ những năm 1990, nghiên cứu khoa học về cá voi và cá heo của Đài Loan đã bén rễ và phát triển sâu rộng, những lực lượng chủ chốt bao gồm:
 
-- **Các cơ sở học thuật**: Đại học Quốc lập Đài Loan (nhóm nghiên cứu của Giáo sư Châu Liên Hương), Đại học Quốc lập Thành Công (nhóm nghiên cứu của Giáo sư Vương Kiến Bình, hiện do Giáo sư Vương Hạo Văn kế nhiệm làm giám đốc Trung tâm Cá voi và Cá heo), Đại học Quốc lập Gia Nghĩa (nhóm nghiên cứu của Giáo sư Dương Vĩ Thành, hiện thuộc Đại học Quốc lập Đài Loan), v.v.
-- **Bảo tàng**: Bảo tàng Khoa học Tự nhiên Quốc gia (Phó nghiên cứu viên Diêu Thu Như), Bảo tàng Sinh vật Biển Quốc gia.
-- **Tổ chức dân sự**: Quỹ Văn hóa Giáo dục Biển Kuroshio (Hoa Liên), Hiệp hội Cá voi và Cá heo Trung Hoa (Tân Bắc), Hiệp hội Sinh thái Man Dã Tâm Túc Đài Loan, v.v.
+- **Các cơ sở học thuật**: Đại học Quốc lập Đài Loan (có các giáo sư Châu Liên Hương và Dương Vĩ Thành) và Đại học Quốc lập Thành Công (Trung tâm Nghiên cứu Cá voi và Cá heo do Vương Hạo Văn phụ trách).
+- **Bảo tàng**: Bảo tàng Khoa học Tự nhiên Quốc gia (phó nghiên cứu viên Diêu Thu Như).
+- **Tổ chức dân sự**: Quỹ Văn hóa Giáo dục Biển Kuroshio (Hoa Liên), Hiệp hội Cá voi và Cá heo Đài Loan (Tân Bắc) và Liên minh Bảo tồn Cá Mazu Đài Loan.
 
 Các đơn vị này đã tiến hành lâu dài các cuộc khảo sát quan sát trên biển, nhận dạng cá thể qua Photo-ID, giám sát âm thanh thính giác, phân tích bệnh lý các cá thể mắc cạn và nghiên cứu sinh thái quần thể. Những năm gần đây, còn kết hợp thêm **khoa học công dân**, khuyến khích du khách ngắm cá voi và ngư dân báo cáo thông tin quan sát được, xây dựng nên một cơ sở dữ liệu đồ sộ về cá voi và cá heo.
 
@@ -106,7 +118,7 @@ Mặc dù không còn nạn săn bắt quy mô lớn, nhưng cá voi và cá heo
 3.  **Tiếng ồn dưới nước**: Tiếng ồn từ tàu thuyền qua lại, đóng cọc thi công đã gây nhiễu loạn cho các loài cá voi và cá heo vốn phụ thuộc vào thính giác để giao tiếp và định vị.
 4.  **Ô nhiễm biển**: Việc ăn nhầm rác thải nhựa, sự tích tụ kim loại nặng và các chất ô nhiễm hữu cơ khó phân hủy (POPs) trong chuỗi thức ăn.
 
-Cục Bảo tồn Biển thuộc Hội đồng Các vấn đề Đại dương đã công bố "Kế hoạch Bảo tồn Cá heo trắng Trung Hoa" và thúc đẩy "Kế hoạch Bảo tồn Cá voi và Cá heo", nỗ lực cứu vãn những linh vật biển cả này thông qua việc thiết lập các môi trường sinh cảnh quan trọng và kiểm soát tác động của phát triển.
+Cục Bảo tồn Biển thuộc Hội đồng Các vấn đề Đại dương đã xác lập vùng sinh cảnh hoang dã quan trọng cho cá heo trắng Trung Hoa, có hiệu lực từ ngày 1 tháng 9 năm 2020 và gồm vùng biển ở Miêu Lật, Đài Trung, Chương Hóa và Vân Lâm. Năm 2024, cơ quan này công bố “Kế hoạch Bảo tồn Cá voi và Cá heo” nhằm bảo vệ các loài này thông qua việc bảo vệ sinh cảnh quan trọng và kiểm soát tác động của các dự án phát triển.
 
 ---
 
@@ -122,10 +134,18 @@ Bảo vệ cá voi và cá heo không chỉ là bảo vệ một loài động v
 
 ## Tài liệu tham khảo
 
-[^1]: [Khảo sát số lượng quần thể cá heo trắng Trung Hoa - The News Lens 關鍵評論](https://www.thenewslens.com/article/255968) — Xác nhận khảo sát mới nhất năm 2025 về quần thể cá heo trắng Trung Hoa khoảng 45-50 con, hơn 60% cá thể có vết thương.
+[^1]: [Khảo sát số lượng quần thể cá heo trắng Trung Hoa - The News Lens 關鍵評論](https://www.thenewslens.com/article/255968) — Tường thuật họp báo của các nhóm bảo tồn: quần thể có khoảng 45–50 cá thể, khoảng sáu trên mười con có vết thương ngoài da rõ rệt (CNA cũng đưa tin ngày 17 tháng 7 năm 2025).
+
 [^2]: [Kế hoạch Bảo tồn Cá voi và Cá heo - Cục Bảo tồn Biển, Hội đồng Các vấn đề Đại dương](https://www.oca.gov.tw/userfiles/A47020000A/files/%E9%AF%A8%E8%B1%9A%E4%BF%9D%E8%82%B2%E8%A8%88%E7%95%AB_%E5%85%AC%E5%91%8A%E7%89%88.pdf) — Bản công bố Kế hoạch Bảo tồn Cá heo trắng Trung Hoa và Cá voi, Cá heo của Cục Bảo tồn Biển.
+
 [^3]: [Hướng dẫn ngắm cá voi thân thiện - Cục Bảo tồn Biển, Hội đồng Các vấn đề Đại dương](https://www.oca.gov.tw/ch/home.jsp?id=192&parentpath=0,6,190) — Quy phạm du lịch sinh thái ngắm cá voi tại Đài Loan.
-[^4]: [Hiệp hội Cá voi và Cá heo Trung Hoa](https://www.whale.org.tw/) — Tổ chức dân sự thúc đẩy nghiên cứu và bảo tồn cá voi, cá heo tại Đài Loan.
+
+[^4]: [Hiệp hội Cá voi và Cá heo Đài Loan](https://www.whale.org.tw/) — Tổ chức dân sự thúc đẩy nghiên cứu và bảo tồn cá voi, cá heo tại Đài Loan.
+
 [^5]: [Quỹ Văn hóa Giáo dục Biển Kuroshio](https://www.kuroshio.org.tw/newsite/) — Cơ quan thúc đẩy nghiên cứu cá voi, cá heo và khoa học công dân tại Hoa Liên.
-[^6]: [Hiệp hội Sinh thái Man Dã Tâm Túc Đài Loan](https://www.twsousa.org.tw/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91) — Tổ chức vận động bảo tồn cá heo trắng Trung Hoa.
+
+[^6]: [Liên minh Bảo tồn Cá Mazu Đài Loan](https://www.twsousa.org.tw/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91) — Tổ chức vận động bảo tồn cá heo trắng Trung Hoa. Hiệp hội Wild at Heart Đài Loan là một trong các nhóm sáng lập.
+
 [^7]: [Cục Bảo tồn Biển, Hội đồng Các vấn đề Đại dương](https://www.oca.gov.tw/) — Cơ quan chủ quản về bảo tồn biển của Đài Loan, thúc đẩy bảo vệ sinh cảnh và kiểm soát phát triển liên quan đến cá voi, cá heo.
+
+[^8]: [Bài chuyên đề về săn cá voi của Taipei Times](https://taipeitimes.com/News/feat/archives/2023/02/26/2003795049) — Người Nhật bắt đầu săn cá voi thương mại ở Nam Loan năm 1913; hoạt động được nối lại năm 1955 và bị cấm tháng 7 năm 1981. Phần lớn thịt và dầu được xuất sang Nhật Bản.
