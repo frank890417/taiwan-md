@@ -1,6 +1,6 @@
 ---
-title: 'Premios Caballo de Oro: del cine en mandarín a un certamen abierto, aun cuando Taiwán pierde en casa'
-description: 'En 1963, Ivy Ling Po recibió un premio especial por interpretar a Liang Shanbo. En 1962, los Caballo de Oro solo admitían cine en mandarín y seguían la política estatal. En 1996 admitieron cine de China continental y en 2007 se abrieron a otras lenguas. Taiwán ha perdido a menudo el premio principal sin cerrar el certamen. En 2026 lo ganó la película hongkonesa «We Are Born Good».'
+title: 'Premios Caballo de Oro: del mandarín a un concurso sin distinción de nacionalidad, aunque Taiwán suela perder en casa'
+description: 'En 1963, Ivy Ling Po interpretó a Liang Shanbo y recibió un premio especial: el jurado dudó entre actor y actriz. En 1962 solo se admitía cine en mandarín, conforme a la política estatal. En 1996 entró el cine de China continental y en 2007, filmes sin mayoría de diálogos en chino. Taiwán pierde a menudo y el certamen sigue abierto. En 2026 ganó la hongkonesa «We Are Born Good».'
 date: 2026-11-02
 category: 'Art'
 tags:
@@ -39,7 +39,7 @@ translatedAt: '2026-12-17T19:57:07+08:00'
 translatedFromInferred: false
 ---
 
-# Premios Caballo de Oro: del cine en mandarín a un certamen abierto, aun cuando Taiwán pierde en casa
+# Premios Caballo de Oro: del mandarín a un concurso sin distinción de nacionalidad, aunque Taiwán suela perder en casa
 
 > **Resumen en 30 segundos:** Los Premios Caballo de Oro fueron creados en 1962 por la Oficina de Información del Gobierno, y su nombre toma los primeros caracteres de Kinmen y Matsu. Al principio solo aceptaban películas en mandarín, y la primera ceremonia se programó justo el día del cumpleaños del presidente. En más de sesenta años, han ido ampliando, edición tras edición, quién puede inscribirse: primero dejaron entrar películas cuyos diálogos en taiwanés no superaban la mitad, luego aceptaron películas de China continental, en 1997 se definieron como una competencia global de cine en chino, y desde 2007 las películas que no son mayoritariamente en chino también pueden inscribirse siempre que el director y la mitad de su equipo creativo principal sean de etnia china. La puerta se abrió de más, y el cine taiwanés a menudo pierde en su propio premio el galardón a Mejor Película, pero el Caballo de Oro tampoco ha vuelto a cerrar la puerta. Después de que las autoridades chinas suspendieran en 2019 la participación de películas y personal chinos, la lista de premiados siguió incluyendo a cineastas de Singapur, Malasia y Hong Kong, además de directores chinos que se inscribieron como entradas extranjeras. En la 63.ª edición, en 2026, la película hongkonesa _We Are Born Good_ (善男信女) ganó Mejor Película y la taiwanesa _Double Happiness_ (雙囍) obtuvo los premios a Mejor Dirección y Mejor Actor.
 
