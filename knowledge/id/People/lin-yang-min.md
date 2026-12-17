@@ -1,6 +1,6 @@
 ---
-title: 'Lin Yang-min: Penulis 〈Mbu-thang Hiàn Taiwan〉 dan Sebuah Epik Bahasa Taiwan Setebal 9.000 Baris'
-description: 'Pada tahun 1987, Lin Yang-min yang berusia 32 tahun menulis 〈Mbu-thang Hiàn Taiwan〉, sebuah puisi yang kemudian digubah menjadi lagu dan terus dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 105 (2016). Pada tahun 1991, Hsu Ching-chun memenangkan Penghargaan Golden Melody untuk Penyanyi Wanita Bahasa Taiwan Terbaik melalui lagu ini, sementara Lin Yang-min sebagai penulis lirik meraih penghargaan Penulis Lirik Lagu Dialek Terbaik, namun ia tidak hadir untuk menerimanya. Epik bahasa Taiwan karyanya, 《Yanzhi Lei》 (Air Mata Rouge), terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan. Pada tahun 1991, ia bersama Lin Tsung-yuan, Huang Chin-lien, dan lainnya mendirikan Klub Puisi Fanshu, organisasi pertama di Taiwan yang memperjuangkan penulisan dalam bahasa ibu.'
+title: 'Lin Yang-min: Penulis "M̄-thang Liâm Tâi-oân" dan Sebuah Epik Bahasa Taiwan 9.000 Baris'
+description: 'Pada 1987, Lin Yang-min berusia 32 tahun menulis "M̄-thang Liâm Tâi-oân", puisi ini kemudian dilagukan dan terus dinyanyikan pada upacara Hari Kemerdekaan Republik Tiongkok (Taiwan) tahun 2016. Pada 1991, Hsu Ching-chun memenangkan Anugerah Lagu Emas Penyanyi Wanita Terbaik Bahasa Taiwan dengan lagu ini, dan Lin Yang-min juga menerima Penulis Lirik Terbaik Lagu Dialek, namun tidak hadir menerima penghargaan. Epik bahasa Taiwan yang ditulisnya, "Yān-zhī Lèi", memiliki 9.000 baris dan 110.000 karakter, merupakan puisi terpanjang dalam sejarah sastra Taiwan. Pada 1991, ia bersama Lin Tsung-yuan, Huang Ching-lien, dan lainnya mendirikan Persatuan Puisi Fan-shu, organisasi pertama di Taiwan yang mengadvokasi penulisan dalam bahasa ibu.'
 date: 2026-10-15
 category: 'People'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Tokoh',
     'Lin Yang-min',
     'Sastra Bahasa Taiwan',
-    'Yanzhi Lei',
-    'Mbu-thang Hiàn Taiwan',
+    'Yān-zhī Lèi',
+    'M̄-thang Liâm Tâi-oân',
     'Gerakan Bahasa Ibu',
   ]
 subcategory: '文學'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-17T19:32:59+08:00'
+translatedAt: '2026-12-17T21:14:52+08:00'
 ---
 
-# Lin Yang-min: Penulis 〈Mbu-thang Hiàn Taiwan〉 dan Sebuah Epik Bahasa Taiwan Setebal 9.000 Baris
+# Lin Yang-min: Penulis "M̄-thang Liâm Tâi-oân" dan Sebuah Epik Bahasa Taiwan 9.000 Baris
 
-> **Ringkasan 30 Detik:** Pada tahun 1987, Lin Yang-min yang berusia 32 tahun menulis 〈Mbu-thang Hiàn Taiwan〉, sebuah puisi yang kemudian digubah menjadi lagu dan dinyanyikan secara luas. Pada tahun 1991, Hsu Ching-chun memenangkan Penghargaan Golden Melody untuk Penyanyi Wanita Bahasa Taiwan Terbaik melalui lagu ini, sementara Lin Yang-min sebagai penulis lirik meraih penghargaan Penulis Lirik Lagu Dialek Terbaik, namun ia tidak hadir untuk menerimanya. Epik bahasa Taiwan karyanya, 《Yanzhi Lei》 (Air Mata Rouge), terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan.
+> **Ringkasan 30 detik:** Pada 1987, Lin Yang-min berusia 32 tahun menulis "M̄-thang Liâm Tâi-oân", puisi ini kemudian dilagukan dan dinyanyikan. Pada 1991, Hsu Ching-chun memenangkan Anugerah Lagu Emas Penyanyi Wanita Terbaik Bahasa Taiwan dengan lagu ini, Lin Yang-min sebagai penulis lirik juga menerima Penulis Lirik Terbaik Lagu Dialek, tetapi ia tidak hadir menerima penghargaan. Epik bahasa Taiwan yang ditulisnya, "Yān-zhī Lèi", memiliki 9.000 baris dan 110.000 karakter, merupakan puisi terpanjang dalam sejarah sastra Taiwan.
 
-**Kata Kunci**: Lin Yang-min, Mbu-thang Hiàn Taiwan, Yanzhi Lei, Sastra Bahasa Taiwan, Klub Puisi Fanshu
+**Kata kunci**: Lin Yang-min、M̄-thang Liâm Tâi-oân、Yān-zhī Lèi、Sastra Bahasa Taiwan、Persatuan Puisi Fan-shu
 
 ---
 
-## Tahun 1987, Ia Menulis Puisi Itu di Usia 32 Tahun
+## 1987, Ia Berusia 32 Tahun Menulis Puisi Itu
 
-Pada tahun 1987, Lin Yang-min yang berusia 32 tahun menulis 〈Mbu-thang Hiàn Taiwan〉. Laporan PTS (Public Television Service) tahun 2019 mencatat fenomena yang ia lihat saat itu; ia sendiri menyatakan: "Fenomena umum orang Taiwan saat itu adalah kurangnya kepercayaan diri terhadap diri sendiri dan tidak adanya rasa kepedulian yang mendalam terhadap Taiwan, fenomena seperti ini seharusnya tidak ada."[^1]
+Pada 1987, Lin Yang-min berusia 32 tahun, menulis "M̄-thang Liâm Tâi-oân". Liputan PTS tahun 2019 mencatat fenomena yang dilihatnya saat itu, dan ia sendiri mengatakannya begini: «Orang Taiwan saat itu secara umum tidak percaya pada diri sendiri, tidak memiliki rasa peduli yang mendalam terhadap Taiwan, fenomena semacam ini seharusnya tidak ada.»[^1]
 
-Setelah dipublikasikan, puisi ini digubah menjadi lagu. Laporan PTS mendeskripsikannya sebagai karya yang "sering dimainkan oleh grup musik dan dinyanyikan, menyentuh hati banyak orang," dan terus dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 105 (2016).[^1] Seorang narasumber yang sama menyampaikan hal ini di depan kamera sebagai sebuah tanggung jawab: "Orang Taiwan seharusnya—terlepas dari bagaimana kondisi Taiwan saat ini, jika Taiwan benar-benar tidak baik, kita harus memperbaikinya agar menjadi lebih baik. Jika sudah baik, kita harus terus mengembangkannya dan menjaganya agar tetap lebih baik lagi. Ini adalah tanggung jawab mendalam sebagai orang Taiwan terhadap tanah ini."[^1]
+Puisi ini setelah diterbitkan dilagukan, liputan PTS menggambarkannya «sering dimainkan dan dinyanyikan oleh grup musik, menyentuh banyak orang», dan pada upacara Hari Kemerdekaan Republik Tiongkok (Taiwan) tahun 105 (2016) terus dinyanyikan.[^1] Narasumber yang sama di depan kamera mengungkapkan hal ini sebagai semacam tanggung jawab: «Orang Taiwan seharusnya, bagaimanapun kondisi Taiwan, jika Taiwan memang buruk, kita justru harus memperbaikinya agar menjadi baik, jika baik kita harus terus mengembangkannya, terus mempertahankannya agar lebih baik, ini adalah tanggung jawab yang seharusnya sangat dalam bagi seorang orang Taiwan terhadap tanah air ini.»[^1]
 
-Sebuah karya yang ditulis pada usia 32 tahun ternyata memiliki masa hidup dalam bentuk pertunjukan dan nyanyian yang jauh lebih lama daripada era kelahirannya. Di ujung lain dari garis waktu ini, terdapat keputusannya untuk beralih dari bahasa Mandarin ke bahasa Taiwan.
+Sebuah karya yang ditulis pada usia 32 tahun, kemudian dimainkan dan dinyanyikan selama periode waktu yang jauh lebih lama dari era kelahirannya. Ujung benang merah lain dari kisah ini adalah keputusannya beralih dari bahasa Tionghoa (華文) ke bahasa Taiwan.
 
-## Dua Penghargaan Golden Melody Tahun 1991, Ia Hanya Menerima Satu
+## 1991, Dua Trofi Anugerah Lagu Emas, Ia Hanya Mengambil Satu
 
-Penghargaan Golden Melody tahun 1991 membawa puisi ini ke panggung yang lebih besar. Pada tahun itu, Hsu Ching-chun memenangkan kategori Penyanyi Wanita Bahasa Taiwan Terbaik melalui 〈Mbu-thang Hiàn Taiwan〉, dan Lin Yang-min sebagai penulis lirik meraih penghargaan Penulis Lirik Lagu Dialek Terbaik.[^1][^2] Ia tidak hadir untuk menerima penghargaan tersebut.
+Anugerah Lagu Emas 1991 membawa puisi ini ke panggung yang lebih besar. Tahun itu Hsu Ching-chun dengan "M̄-thang Liâm Tâi-oân" memenangkan Penyanyi Wanita Terbaik Bahasa Taiwan, penulis lirik Lin Yang-min secara bersamaan menerima Penulis Lirik Terbaik Lagu Dialek.[^1][^2] Ia tidak hadir menerima penghargaan.
 
-Saat mengenang malam itu pada tahun 2019, nada bicaranya tidak terdengar seperti sedang membicarakan sebuah ketidakadilan: "Dia memenangkan penyanyi wanita terbaik tahun itu, dan saya mendapatkan penulis lirik terbaik Golden Melody, tetapi saya tidak pergi untuk mengambilnya. Makna penghargaan adalah bagi individu, namun menurut saya negara lebih penting, tanah ini lebih penting."[^2]
+Pada 2019 ia mengingat malam itu, nada suaranya tidak seperti menceritakan hal yang menyesakkan: «Dia mendapat gelar Penyanyi Wanita Terbaik, Penyanyi Wanita Terbaik tahun itu, saya adalah Penulis Lirik Terbaik Anugerah Lagu Emas, tetapi saya tidak pergi mengambil hadiahnya, arti penghargaan itu bersifat pribadi, saya merasa negara lebih penting, tanah air ini lebih penting.»[^2]
 
-Entri Wikipedia menempatkan transisi kreatifnya dalam periode yang sama: ia awalnya menulis dalam bahasa Mandarin, lalu mulai berkarya dalam sastra bahasa Taiwan pada tahun 1983. Pada tahun 1987, ia bersama Song Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen, dan lainnya menerbitkan 《Taiwan Xin Wenhua》 (Budaya Baru Taiwan) untuk mempromosikan budaya lokal Taiwan.[^3] Tahun ini bertepatan dengan kemunculan 〈Mbu-thang Hiàn Taiwan〉.
+Entri Wikipedia menempatkan titik balik kreatifnya pada periode yang sama: ia awalnya menulis dalam bahasa Tionghoa, mulai 1983 memulai kreasi sastra bahasa Taiwan. Pada 1987, ia bersama Sung Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen, dan lainnya mendirikan "Taiwan New Culture" (《台灣新文化》), menggalakkan budaya lokal Taiwan.[^3] Tahun ini, tepatnya tahun kelahiran "M̄-thang Liâm Tâi-oân".
 
-## 《Yanzhi Lei》 Setebal 9.000 Baris
+## 9.000 Baris "Yān-zhī Lèi"
 
-Karya yang menyita waktu terlamanya bukanlah puisi pendek tersebut, sebagaimana dilaporkan secara langsung oleh PTS: puisi bahasa Taiwan karya Lin Yang-min berjudul 《Yanzhi Lei》 (Air Mata Rouge) terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan.[^2] Laporan tersebut juga menyebutkan bahwa ia bersama sekelompok orang yang berdedikasi mendirikan majalah _Taiwan Literature Frontline_ untuk mempromosikan sastra bahasa Taiwan dengan harapan bahasa tersebut dapat diwariskan dari generasi ke generasi.[^2]
+Karya yang paling banyak menguras waktunya bukanlah puisi pendek itu, liputan PTS menuliskannya dengan sangat langsung: puisi bahasa Taiwan Lin Yang-min, "Yān-zhī Lèi", memiliki 9.000 baris, 110.000 karakter, merupakan puisi terpanjang dalam sejarah sastra Taiwan.[^2] Liputan itu juga menyebut, ia bersama sekelompok orang berideologi mendirikan majalah "Taiwanese Literature Front" (台文戰線雜誌), menggalakkan sastra bahasa Taiwan, berharap bahasa Taiwan dapat diturunkan generasi demi generasi.[^2]
 
-Entri Wikipedia memberikan posisi yang lebih jauh bagi karya ini, mencatatnya sebagai "epik pertama dalam sastra bahasa Taiwan, sekaligus puisi terpanjang dalam sejarah sastra Taiwan hingga saat ini," dan menyebutkan bahwa buku ini diterbitkan oleh Penerbit Zhenping di Tainan pada tahun 2002. Entri yang sama juga menyebutkan bahwa novel panjangnya 《Puti Xiangsi Jing》 pernah terpilih dalam daftar TOP 101 Novel Panjang Taiwan pasca-perang, sementara 《Yanzhi Lei》 dan 《Puti Xiangsi Jing》 keduanya diklasifikasikan sebagai karya klasik sastra bahasa Taiwan.[^3]
+Entri Wikipedia mengenai posisikan karya ini lebih jauh, mencatat ia sebagai «epik pertama sastra bahasa Taiwan, dan juga puisi terpanjang dalam sejarah sastra Taiwan hingga kini», dan mencatat diterbitkannya oleh True Peace Press (真平出版社) Tainan pada 2002, entri yang sama juga mencatat, novel panjangnya "Puti Xiangsi Jing" (《菩提相思經》) pernah terpilih dalam TOP101 Novel Panjang Pasca-Perang Taiwan, sedangkan "Yān-zhī Lèi" dan "Puti Xiangsi Jing" keduanya dicantumkan entri sebagai karya klasik sastra bahasa Taiwan.[^3]
 
-Jika kedua sumber digabungkan, skala karya ini sangat jelas: berdasarkan jumlah baris dan kata, ia tidak tertandingi dalam sejarah sastra Taiwan. Karya ini baru terbit dalam bentuk buku pada tahun 2002, hampir dua puluh tahun setelah ia mulai menulis dalam bahasa Taiwan pada tahun 1983.[^2][^3]
+Menggabungkan dua sumber ini, skala karya ini sangat jelas: dari segi jumlah baris dan karakter, ia tidak memiliki saingan dalam sejarah sastra Taiwan. Ia baru diterbitkan dalam bentuk buku pada 2002, berjarak hampir dua puluh tahun sejak ia mulai kreatif dalam bahasa Taiwan pada 1983.[^2][^3]
 
-## Klub Puisi Fanshu: Organisasi Pertama di Taiwan yang Memperjuangkan Penulisan dalam Bahasa Ibu
+## Persatuan Puisi Fan-shu: Organisasi Pertama di Taiwan yang Mengadvokasi Penulisan dalam Bahasa Ibu
 
-Di luar penulisan, posisinya dalam gerakan sosial lebih sering disebut. Wikipedia mencatat bahwa pada tahun 1991, ia bersama Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen, dan lainnya mendirikan "Klub Puisi Fanshu" (Klub Puisi Ubi), yang merupakan organisasi pertama di Taiwan yang memperjuangkan penulisan dalam bahasa ibu. Pada tahun 1995, ia menjabat sebagai ketua pendiri Asosiasi Promosi Bahasa Taiwan dan menerbitkan majalah bulanan 《Qiadong Taiwan Wen Yuekan》 untuk mendorong pendidikan bahasa ibu serta memperjuangkan peningkatan status bahasa Taiwan.[^3]
+Di luar penulisan, posisinya dalam gerakan lebih sering disebutkan. Wikipedia mencatat, 1991 ia bersama Lin Tsung-yuan, Huang Ching-lien, Li Chin-an, Chen Ming-jen, dan lainnya mendirikan «Persatuan Puisi Fan-shu» (蕃薯詩社), itu adalah organisasi pertama di Taiwan yang mengadvokasi penulisan dalam bahasa ibu. 1995 ia menjabat Ketua Umum Pendiri Persatuan Promosi Bahasa Taiwan (台語文推展協會), dan menerbitkan "Khiang-ting Taiwanese Monthly" (《茄苳台文月刊》), mendorong pendidikan bahasa ibu, mengadvokasi peningkatan status bahasa Taiwan.[^3]
 
-Entri yang sama juga mencatat perannya dalam debat intelektual: selama debat sastra bahasa Taiwan pada tahun 1989 dan 1991, ia tidak hanya berpartisipasi dalam perang pena tetapi juga merupakan salah satu pemicu debat tersebut. Wikipedia memposisikannya sebagai "pembangun teori sastra bahasa Taiwan" dan menyebutnya sebagai penyair pertama pasca-perang yang membawa prosa bahasa Taiwan ke ranah sastra murni.[^3] Ini adalah catatan dari entri tersebut, teks ini mengutipnya apa adanya, dan pembaca dapat melakukan verifikasi lebih lanjut melalui literatur penelitian lainnya.
+Entri yang sama juga mencatat perannya dalam perdebatan: selama perdebatan sastra bahasa Taiwan 1989 dan 1991, ia tidak hanya berpartisipasi dalam perang pena, tetapi juga salah satu pembakar semangat perdebatan, entri memberikan posisinya sebagai «pembangun teori sastra bahasa Taiwan», dan menyebutnya sebagai penyair pertama pasca-perang yang membawa prosa bahasa Taiwan ke ranah sastra murni.[^3] Ini adalah catatan entri, penulis mengutipnya apa adanya, pembaca dapat memverifikasi lebih lanjut melalui literatur penelitian lain.
 
-Ia lahir pada 19 Desember 1955 di Kota Taibao, Kabupaten Chiayi, menempuh pendidikan di Sekolah Normal Provinsi Chiayi dan Departemen Bahasa Mandarin Universitas Fu Jen. Setelah lulus, ia menjadi guru sekolah dasar dan juga menjadi dosen tamu di Departemen Bahasa Mandarin Universitas Jingguang. Selain puisi, ia menulis esai, novel, naskah drama, dan kritik, serta menyusun 《Jianming Taiyu Cidian》 (Kamus Ringkas Bahasa Taiwan) dan menjadi editor utama untuk antologi seperti 《Taiyu Shi Yi Jia Zi》.[^3]
+Ia lahir 19 Desember 1955 di Kota Taibao, Kabupaten Chiayi, belajar di Sekolah Menengah Kejuruan Negeri Chiayi (省立嘉義師專) dan Jurusan Bahasa Tionghoa Universitas Fu Jen (輔仁大學中文系), lulus lalu menjadi guru SD, juga pernah mengajar sebagai dosen tidak tetap di Jurusan Bahasa Tionghoa Universitas Providence (靜宜大學中文系). Selain puisi, ia menulis prosa, novel, naskah drama, dan kritik, menyunting "Kamus Bahasa Taiwan Ringkas" (《簡明台語字典》), juga menjabat ketua penyunting "Enam Puluh Tahun Puisi Bahasa Taiwan" (《台語詩一甲子》) dan antologi lainnya.[^3]
 
-## Mengapa Halaman Ini Layak Ditulis di Sini
+## Mengapa Halaman Ini Layak Ditulis Di Sini
 
-Sastra bahasa Taiwan adalah cabang yang paling lambat mendapatkan tempat dalam sejarah sastra Taiwan. Sebelum ini, nama-nama yang tercatat dalam sejarah sastra sebagian besar melewati hambatan bahasa Mandarin atau Jepang terlebih dahulu; penulisan dalam bahasa ibu baru perlahan mendapatkan posisi dan teorinya sendiri setelah kebijakan bahasa mulai melonggar. Dalam garis waktu ini, Hsiang Yang menerbitkan puisi bahasa Taiwan di jurnal 《Li》 pada tahun 1976, sementara Lin Yang-min melengkapi organisasi dan teori gerakan tersebut setelah tahun 1980-an; keduanya dapat dilanjutkan pembacaannya melalui 〈Li Poetry Society〉 dan 〈Chiang Wei-wen〉.[^3]
+Sastra bahasa Taiwan adalah cabang yang paling lambat mendapatkan posisinya dalam sejarah sastra Taiwan. Sebelum ini nama-nama yang tercantum dalam sejarah sastra, kebanyakan telah melewati gerbang bahasa Tionghoa atau bahasa Jepang, penulisan dalam bahasa ibu harus menunggu kebijakan bahasa longgar baru perlahan memiliki posisinya dan teorinya sendiri. Pada garis ini, Yang Hsiang (向陽) pada 1976 mengirimkan puisi bahasa Taiwan ke majalah "Lantern" (《笠》詩刊), Lin Yang-min kemudian pada era 1980-an melengkapi organisasi dan teori gerakan, keduanya di situs ini sudah memiliki entri "Persatuan Puisi Lan" (〈笠詩社〉) dan "Chiang Wei-wen" (〈蔣為文〉) yang dapat dilanjutkan membaca.[^3]
 
 **Bacaan Lanjutan**:
 
 - [Sejarah Sastra Taiwan](/id/art/history-of-taiwanese-literature) — Posisi sastra bahasa ibu dalam keseluruhan sejarah sastra Taiwan
-- [Klub Puisi Li](/id/art/li-poetry-society) — Kelompok lain yang menuliskan kearifan lokal ke dalam puisi, merujuk pada malam saat Hsiang Yang menerbitkan puisi bahasa Taiwan di jurnal 《Li》 tahun 1976
-- [Chiang Wei-wen](/id/people/chiung-wi-vun) — Garis depan kontemporer sistem penulisan dan hak bahasa Taiwan
+- [Persatuan Puisi Lan](/id/art/li-poetry-society) — Malam 1976 Yang Hsiang memuatkan puisi bahasa Taiwan di "Lantern", pasukan lain yang menuliskan tanah air ke dalam puisi
+- [Chiang Wei-wen](/id/people/chiung-wi-vun) — Sistem penulisan bahasa Taiwan dan garis depan hak bahasa kontemporer
 
 ## Referensi
 
-[^1]: [Menciptakan "Mbu-thang Hiàn Taiwan", Lin Yang-min Gencar Mempromosikan Sastra Bahasa Taiwan (Berita PTS, 2019-04-20)](https://news.pts.org.tw/article/429457) — Laporan program 《Ding Zhen Ren Wu》 dari PTS: 〈Mbu-thang Hiàn Taiwan〉 ditulis pada tahun 1987 saat ia berusia 32 tahun; puisi tersebut digubah menjadi lagu dan dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 105, mencakup dua bagian pembicaraannya mengenai identitas diri orang Taiwan.
+[^1]: [Menciptakan "M̄-thang Liâm Tâi-oân" Lin Yang-min Kuat Mendorong Sastra Bahasa Taiwan (Berita PTS, 2019-04-20)](https://news.pts.org.tw/article/429457) — Liputan "Top True Figures" PTS: "M̄-thang Liâm Tâi-oân" ditulis 1987, ia saat itu 32 tahun, puisi dilagukan dan dinyanyikan pada upacara Hari Kemerdekaan Republik Tiongkok (Taiwan) tahun 105, berisi dua potong bicara ia tentang identitas diri orang Taiwan.
 
-[^2]: [Menciptakan "Mbu-thang Hiàn Taiwan", Lin Yang-min Gencar Mempromosikan Sastra Bahasa Taiwan (Berita PTS, 2019-04-26)](https://news.pts.org.tw/article/430003) — Laporan lanjutan dari program yang sama: Pada tahun 1991, Hsu Ching-chun memenangkan Penyanyi Wanita Bahasa Taiwan Terbaik melalui lagu tersebut, dan Lin Yang-min meraih penghargaan Penulis Lirik Lagu Dialek Terbaik; mencakup bagian pembicaraannya tentang mengapa ia tidak menerima penghargaan, serta detail mengenai 《Yanzhi Lei》 yang terdiri dari 9.000 baris dan 110.000 kata, serta pendirian majalah _Taiwan Literature Frontline_.
+[^2]: [Menciptakan "M̄-thang Liâm Tâi-oân" Lin Yang-min Kuat Mendorong Sastra Bahasa Taiwan (Berita PTS, 2019-04-26)](https://news.pts.org.tw/article/430003) — Lanjutan liputan program yang sama: 1991 Hsu Ching-chun dengan lagu ini memenangkan Anugerah Lagu Emas Penyanyi Wanita Terbaik Bahasa Taiwan, Lin Yang-min menerima Penulis Lirik Terbaik Lagu Dialek, berisi potong bicara ia tidak hadir menerima penghargaan, serta "Yān-zhī Lèi" 9.000 baris 110.000 karakter, mendirikan majalah Taiwan Literature Front.
 
-[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Sumber tahun dan bibliografi: tempat lahir dan tanggal lahir, pendidikan dan karier mengajar, daftar pendiri 《Taiwan Xin Wenhua》, Klub Puisi Fanshu dan Asosiasi Promosi Bahasa Taiwan, informasi penerbitan 《Yanzhi Lei》 dan catatan terpilihnya 《Puti Xiangsi Jing》. Entri ini memiliki templat pemeliharaan "diduga promosi" dan "kurang sumber", teks ini hanya mengambil fakta tahun dan bibliografi darinya.
+[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Sumber kronologi dan bibliografi: tempat dan tanggal lahir, riwayat pendidikan dan jabatan mengajar, daftar pendiri "Taiwan New Culture", Persatuan Puisi Fan-shu dan Persatuan Promosi Bahasa Taiwan, info penerbitan "Yān-zhī Lèi" dan catatan terpilih "Puti Xiangsi Jing". Entri ini dipasangi templat pemeliharaan «Diduga Promosi» «Kurang Sumber», penulis hanya mengambil fakta kronologi dan bibliografi di dalamnya.
