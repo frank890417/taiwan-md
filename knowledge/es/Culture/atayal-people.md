@@ -1,13 +1,13 @@
 ---
-title: 'Los Atayal: Tras la prohibición del tatuaje facial, cómo el tejido devolvió el gaga a la comunidad'
-description: 'El tatuaje facial era el sello de la adultez en los Atayal, pero fue prohibido a principios del siglo XX; desde el camino de raíces de Yu-ma Da-lu y las tejedoras del pueblo, vemos cómo la cultura renace en lo cotidiano al borde de la extinción.'
+title: 'Atayal: Cómo el tejido trajo de vuelta el gaga a la tribu tras la prohibición del tatuaje facial'
+description: "El tatuaje facial ptasan fue una vez la marca de la edad adulta para el pueblo Atayal, pero fue prohibido a principios del siglo XX. En 2001, Yuma Dalú fundó la Asociación de Desarrollo de Artesanías Indígenas del Condado de Miaoli en la aldea Xiangbi, en el municipio de Tai'an, Miaoli, e introdujo en 2003 un programa de desarrollo de empleo diversificado para que las mujeres de la tribu volvieran a aprender técnicas de teñido y tejido. El equipo dedicó casi veinte años a reconstruir las técnicas mediante trabajo de campo, entrevistas con ancianos y el estudio de objetos antiguos en museos japoneses; en 2008 publicaron un catálogo que recoge 217 prendas tradicionales de los ocho subgrupos principales. En 2016 se fundó la Escuela Nacional Boyuma. En 2020, la Asociación de Lenguas Indígenas colaboró con organizaciones de promoción de lenguas indígenas de todo Taiwán para organizar campamentos lingüísticos."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
     'Atayal',
     'tatuaje facial',
-    'tintes y tejidos',
+    'teñido y tejido',
     'gaga',
     'revitalización cultural',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/泰雅族.md'
-sourceCommitSha: '0cc9a79ae'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1c51bf71c790291d'
 sourceBodyHash: 'sha256:fe2d6808b4b9fb38'
-translatedAt: '2026-09-11T15:30:49+08:00'
+translatedAt: '2026-12-17T02:14:12.248449+00:00'
 ---
 
 En 2001, Yu-ma Da-lu fundó la Asociación de Desarrollo de Artesanías de los Pueblos Originarios del Condado de Miaoli en la comunidad de Xiangbi, en el municipio de Tai'an, Miaoli. En 2003, la asociación implementó el Programa de Desarrollo de Empleo Diversificado, permitiendo que las mujeres de la comunidad tuvieran la oportunidad de reaprender el teñido y el tejido. El punto de partida de este camino no era una prenda hermosa, sino el descubrimiento de un atayal de que, en realidad, no conocía los tejidos de su propio grupo étnico. [^1]

@@ -1,14 +1,14 @@
 ---
 title: 'História do Movimento Ambiental em Taiwan'
-description: 'A trajetória do movimento ambiental em Taiwan, desde os protestos antipoluição dos anos 1980 até o movimento de redução de plástico dos últimos anos, testemunha o despertar da consciência ambiental na sociedade taiwanesa entrelaçado com o processo de democratização.'
+description: "Em 1982, estudantes da Universidade Nacional de Taiwan protestaram contra a instalação de uma fábrica da DuPont em Lukang, dando início ao movimento ambiental em Taiwan; em 1986, o incidente das ostras verdes revelou a poluição por metais pesados na costa de Tainan; em 1987, foi fundada a Aliança Ambiental e, em 1988, a 'Grande Marcha Anti-Nuclear Eu Amo Taiwan' atraiu dezenas de milhares de pessoas. Em 2000, o vazamento de óleo do navio cargueiro Amas causou danos severos às águas de Kenting; em 2018, o governo implementou restrições ao uso de plásticos e, a partir de 2021, as redes de cafeterias proibiram canudos de plástico. As águas de Taiwan abrigam 32 espécies de cetáceos e cerca de 14.000 toneladas de lixo são recolhidas das costas anualmente, com o movimento evoluindo de um modelo de protesto para advocacia política e supervisão."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
     'Movimento ambiental',
     'Proteção ambiental',
-    'Movimento social',
-    'Movimento antinuclear',
+    'Movimentos sociais',
+    'Movimento anti-nuclear',
     'Poluição do ar',
     'Proteção marinha',
   ]
@@ -17,17 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:31:03.312416+00:00'
+translatedAt: '2026-12-17T02:44:32.719112+00:00'
 ---
 
 # História do Movimento Ambiental em Taiwan

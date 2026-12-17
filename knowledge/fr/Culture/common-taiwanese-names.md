@@ -1,16 +1,16 @@
 ---
-title: 'Noms de marché'
-description: "Dans les rues de Taïwan, si l'on crie « Shu-fen » ou « Chia-hao », combien de personnes se retourneront ? Ces noms sont le reflet de la société taïwanaise, enregistrant l'imagination collective de différentes générations sur la « belle vie »."
+title: 'Prénoms de marché'
+description: "L'analyse statistique des noms à l'échelle nationale du ministère de l'Intérieur montre que « Shu-fen » est le prénom féminin le plus courant avec 31 879 personnes ; « Jia-hao » et « Shu-fen » occupent respectivement les premières places masculine et féminine depuis plus de dix ans. Les années 1960 et 1970 étaient marquées par la popularité de Shu-fen et Zhi-ming, tandis que les années 1980 à 1995 ont été dominées par Ya-ting et Yi-jun. Après 2010, la tendance a évolué vers des prénoms de style roman fantastique tels que Cheng-en, Yong-qing ou Zi-qing. En 2023, pour la première fois, les prénoms redoublés ont été comptabilisés, touchant plus de 60 000 personnes à Taïwan, avec Bin-bin comme prénom masculin le plus fréquent et Ting-ting pour les femmes ; en mars 2021, une promotion de Sushiro avait également provoqué la « pagaille du saumon », où 331 personnes avaient changé leur nom pour « Saumon »."
 date: 2026-04-19
 category: 'Culture'
 tags:
   [
-    'Culture sociale',
+    'Société et culture',
     "Ministère de l'Intérieur",
-    'Culture du prénom',
-    'Affaire du saumon',
+    'Culture de la nomination',
+    'Pagaille du saumon',
     'Shu-fen',
-    'Chia-hao',
+    'Jia-hao',
     'Ya-ting',
   ]
 subcategory: '節慶與禮俗'
@@ -23,10 +23,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/菜市場名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:b43b81907a3c86ea'
 sourceBodyHash: 'sha256:cf68717b49d8561a'
-translatedAt: '2026-11-19T10:01:15.922339+00:00'
+translatedAt: '2026-12-17T02:44:06.886337+00:00'
 ---
 
 # Les noms de marché

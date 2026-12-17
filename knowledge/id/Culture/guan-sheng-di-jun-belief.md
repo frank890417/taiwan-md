@@ -1,15 +1,15 @@
 ---
-title: 'Guan Sheng Dijun: Bagaimana Seorang Panglima yang Kalah Perang Menjadi Dewa Serbabisa Taiwan'
-description: 'Guan Yu, panglima perang zaman Tiga Kerajaan, kalah dan dipenggal, tetapi di Taiwan berkembang menjadi sistem kepercayaan “Enzhugong” yang unik di dunia—sementara kuil Guan Di tersibuk di seluruh Taiwan bahkan tidak mengizinkan Anda membakar sebatang dupa pun.'
+title: 'Guansheng Dijun: Bagaimana Seorang Jenderal yang Kalah Menjadi Dewa Serba Bisa di Taiwan'
+description: 'Pada tahun 1665, Zheng Jing membangun Aula Guandi di Prefecture Chengtian, yang kini dikenal sebagai Kuil Sidian Wumiao. Pada tahun 1727, pemerintah Dinasti Qing menaikkan statusnya menjadi ritual resmi negara. Di Taiwan, peran Guan Gong berkembang dari Dewa Penakluk Iblis menjadi pelindung pendidikan, bisnis, dan kepolisian; Konfusianisme menghormatinya sebagai Kaisar Suci Penyeimbang Sastra, sementara pedagang tradisional memujanya sebagai dewa pelindung bisnis melalui metode pembukuan. Pada tahun 1950-an terdapat hampir 200 kuil Guandi di seluruh Taiwan, yang kini telah melebihi 400 kuil, dan kepercayaan Enzhu Gong menempatkan Guansheng Dijun sebagai pemimpin dari lima dewa Enzhu. Kuil Xingtian di Taipei dikunjungi lebih dari 6 juta orang setiap tahunnya; pada tahun 2014, semua tungku dupa dan meja persembahan dihapuskan, menggantinya dengan dupa hati yang berbasis moralitas sebagai pengganti dupa batang.'
 date: 2026-03-26
 category: 'Culture'
 tags:
   [
-    'Guan Sheng Dijun',
-    'Enzhugong',
+    'Guansheng Dijun',
+    'Enzhu Gong',
     'Kuil Xingtian',
-    'kepercayaan rakyat',
-    'budaya kuil',
+    'Kepercayaan Rakyat',
+    'Budaya Kuil',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T05:20:06.243249+00:00'
+translatedAt: '2026-12-17T02:41:30.365716+00:00'
 ---
 
 # Guan Sheng Dijun: Bagaimana Seorang Panglima yang Kalah Perang Menjadi Dewa Serbabisa Taiwan

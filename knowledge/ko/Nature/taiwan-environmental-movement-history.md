@@ -1,26 +1,25 @@
 ---
-title: '타이완 환경 운동사'
-description: '1980년대 반오염 투쟁부터 최근의 플라스틱 저감 운동에 이르기까지, 타이완 사회의 환경 의식 각성과 민주화 과정의 교차를 보여주는 발전 궤적'
+title: '대만 환경운동사'
+description: '1982년 대만 대학생들이 루강에서 듀폰 공장 설립에 반대하며 대만 환경운동의 막을 열었다. 1986년 녹색 굴 사건으로 타이난 연안의 중금속 오염이 드러났고, 1987년 환경보호연맹이 결성되었으며, 1988년 ‘나는 대만을 사랑한다, 반핵 대행진’에 수만 명이 모였다. 2000년 아마스호 유조선 기름 유출로 컨딩 해역이 큰 타격을 입었다. 2018년 정부가 플라스틱 제한령을 시행했고, 2021년부터 체인 음료점에서 플라스틱 빨대 사용을 금지했다. 대만 해역에는 32종의 고래류가 서식하며, 연안에서 매년 약 14,000톤의 쓰레기가 수거된다. 이후 운동은 항쟁 방식에서 정책 제안과 감시로 전환되었다.'
 date: 2026-03-20
 category: 'Nature'
-tags:
-  ['환경 운동', '환경 보호', '사회 운동', '반핵 운동', '대기 오염', '해양 보호']
+tags: ['환경운동', '환경보호', '사회운동', '반핵운동', '대기오염', '해양보호']
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:26:31.879452+00:00'
+translatedAt: '2026-12-17T02:46:17.481877+00:00'
 ---
 
 # 타이완 환경 운동사

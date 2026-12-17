@@ -1,6 +1,6 @@
 ---
-title: '타이완 음악 산업과 스트리밍 시대: 레코드 가게에서 디지털 플랫폼으로의 전환 과정'
-description: '타이완 음악 산업이 레코드 가게 황금기를 거쳐 불법 복제 위기를 극복하고, 2005년 자체 월정액 스트리밍 플랫폼 KKBOX를 출시한 후 현재 Spotify, Apple Music 등과 공존하는 디지털 음악 생태계에 이르기까지의 과정을 탐구한다.'
+title: '대만 음악 산업과 스트리밍 시대: 레코드숍에서 디지털 플랫폼으로의 전환 과정'
+description: '1997년 대만의 음악 산업 생산 가치는 NT$123억에 달했으나, 2003년에는 불법 복제로 인해 NT$45억 규모로 축소되었습니다. 2000년대 초반 인터넷과 P2P 방식의 불법 복제는 실물 음반 판매점에 큰 타격을 주었습니다. 2005년 10월 KKBOX가 대만에 출시되어 월정액 기반의 합법적 스트리밍 서비스를 제공하기 시작했으며, 2013년에는 Spotify가, 2016년 2월에는 Apple Music이 대만 시장에 진출했습니다. 스트리밍 시대에는 독립 음악인들이 작품을 직접 발매할 수 있게 되었는데, No Party For Cao Dong의 《醜奴兒》 수록곡 〈大風吹〉 뮤직비디오는 약 1,600만 회의 조회수를 기록했으며, 2020년 5월 31일에는 Mayday의 온라인 콘서트가 하루 만에 누적 약 4,244만 회의 시청 수를 기록했습니다.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -9,8 +9,8 @@ tags:
     '스트리밍 음악',
     'KKBOX',
     '디지털 음악',
-    '레코드 가게',
-    '인디 음악',
+    '레코드숍',
+    '독립 음악',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-11-17T19:33:35.818405+00:00'
+translatedAt: '2026-12-17T02:31:27.042725+00:00'
 ---
 
 # 타이완 음악 산업과 스트리밍 시대: 레코드 가게에서 디지털 플랫폼으로의 전환 과정

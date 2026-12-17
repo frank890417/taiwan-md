@@ -1,12 +1,12 @@
 ---
-title: 'After Facial Tattoos Were Banned: How Weaving Brought gaga Back to the Tribe'
-description: 'Facial tattoos were once the mark of adulthood for the Atayal people, but were banned in the early 20th century; from the root-seeking journey of Yu-Ma Da-Lu and tribal weavers, we see how culture grows back into daily life on the edge of extinction.'
+title: 'Atayal: How Weaving Brought Gaga Back to the Tribe After Facial Tattooing Was Banned'
+description: "Facial tattooing, or ptasan, was once a mark of adulthood for the Atayal people but was banned in the early 20th century. In 2001, Yuma Daru established the Miaoli County Indigenous Craft Development Association in Xiangbi Village, Tai'an Township, Miaoli. In 2003, through the introduction of the Multiple Employment Development Program, tribal women began relearning dyeing and weaving. The team spent nearly twenty years reconstructing techniques through fieldwork, interviews with elders, and studying artifacts in Japanese museums. In 2008, they published a catalog documenting traditional clothing from eight major subgroups, featuring 217 pieces. In 2016, the Boryuma National School was established. In 2020, the Indigenous Language Committee collaborated with 16 indigenous language organizations across Taiwan to host language camps."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
     'Atayal',
-    'Facial Tattoos',
+    'Facial Tattooing',
     'Dyeing and Weaving',
     'gaga',
     'Cultural Revitalization',
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/泰雅族.md'
-sourceCommitSha: '0cc9a79ae'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1c51bf71c790291d'
 sourceBodyHash: 'sha256:fe2d6808b4b9fb38'
-translatedAt: '2026-09-11T15:12:54+08:00'
+translatedAt: '2026-12-17T02:21:49.086422+00:00'
 ---
 
 In 2001, Yu-Ma Da-Lu established the Miaoli County Indigenous Crafts Development Association in Xiangbi Village, Taian Township, Miaoli. In 2003, the Association introduced the Multiple Employment Development Program, giving tribal women the opportunity to relearn dyeing and weaving. The starting point of this path was not a beautiful garment, but an Atayal person discovering that they did not even recognize their own ethnic textiles. [^1]

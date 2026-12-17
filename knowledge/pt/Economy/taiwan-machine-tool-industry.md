@@ -1,17 +1,17 @@
 ---
-title: 'Indústria de Ferramentas de Máquina de Taiwan'
-description: 'Do Vale Dourado de Datushan ao TMTS 2026, a resiliência, o colapso, o renascimento da indústria de ferramentas de máquina de Taiwan e a ansiedade estrutural de por que 2024 caiu do 5º para o 7º lugar global.'
+title: 'Indústria de máquinas-ferramenta de Taiwan'
+description: 'O "Vale Dourado" de aproximadamente 60 km no Monte Dadu, em Taichung, reúne 1.500 fabricantes de máquinas de precisão e dezenas de milhares de fornecedores, sendo o cluster de máquinas de precisão com maior valor de produção por unidade de área do mundo. Em 1954, a Taichung Precision Machinery começou com máquinas descascadoras de arroz; em 1998, com dívida de NT$ 6,7 bilhões, passou por reestruturação, saindo dela em 2013; o Grupo Yung Chia tornou-se o terceiro maior fabricante de máquinas-ferramenta do mundo através de aquisições. O relatório de 2024 do Ministério da Economia mostra que as exportações de máquinas-ferramenta de Taiwan caíram da 5ª para a 7ª posição global; o TMTS 2026 terá como tema "Manufatura sustentável impulsionada por IA", enquanto o setor ainda enfrenta a desvalorização do iene e a concorrência de baixo custo da China.'
 date: 2026-04-11
 category: 'Economy'
 tags:
   [
-    'ferramentas de máquina',
+    'máquinas-ferramenta',
     'máquinas de precisão',
-    'Datushan',
+    'Monte Dadu',
     'Taichung',
     'indústria manufatureira',
     'TMTS',
-    'aglomerado industrial',
+    'cluster industrial',
     '2026',
   ]
 subcategory: '傳統產業'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T12:23:53.078286+00:00'
+translatedAt: '2026-12-17T02:55:28.512639+00:00'
 ---
 
 # Indústria de Ferramentas de Máquina de Taiwan

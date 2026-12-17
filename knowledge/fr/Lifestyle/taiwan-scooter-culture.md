@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:e1d91488820e4397'
-sourceBodyHash: 'sha256:886de6746d5357e2'
-translatedAt: '2026-12-16T10:24:07.132418+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:ff83bac329b1d058'
+sourceBodyHash: 'sha256:def6d4350630584a'
+translatedAt: '2026-12-17T02:15:07.081274+00:00'
 ---
 
 # La culture du scooter à Taïwan
@@ -98,13 +98,13 @@ C'est le chapitre le plus inattendu de la révolution électrique taïwanaise : 
 
 ## Un champ de bataille au-delà des stations d'échange de batteries
 
-Gogoro n'est pas la seule option en matière de scooters électriques à Taïwan. L'entreprise a ouvert sa plateforme d'échange de batteries à d'autres constructeurs : Yamaha a lancé l'EC-05, Kymco a introduit la série Ai, et les modèles eMOVING de PGO et de China Motor ont également rejoint le mouvement. Cependant, Kymco a choisi une autre voie.
+Gogoro n'est pas la seule option en matière de scooters électriques à Taïwan. L'entreprise a ouvert sa plateforme d'échange de batteries à d'autres constructeurs : Yamaha a lancé l'EC-05, Kymco a introduit la série Ai, et les modèles eMOVING de PGO et de China Motor Corporation ont également rejoint le mouvement. Cependant, Kymco a choisi une autre voie.
 
-Kymco a lancé son propre système d'échange Ionex au lieu de rejoindre le camp de Gogoro. SYM reste, elle aussi, dans l'attente. L'attitude des deux géants locaux est claire : l'électrification est inévitable, mais cela ne signifie pas nécessairement qu'ils doivent utiliser la plateforme d'un tiers.
+Kymco a lancé son propre système d'échange Ionex au lieu de rejoindre le camp de Gogoro. SYM reste, elle aussi, dans l'attente. L'attitude des deux géants locaux est claire : l'électrification est inévitable, mais cela ne signifie pas nécessairement l'utilisation de la plateforme d'un concurrent.
 
-L'impulsion du gouvernement est forte. Les subventions à l'achat, cumulées entre le gouvernement central et les autorités locales, peuvent atteindre jusqu'à NT$30 000 ; de plus, les scooters électriques sont exonérés de la taxe sur les plaques d'immatriculation et bénéficient de tarifs préférentiels pour le stationnement. Toutefois, l'objectif d'interdire totalement la vente de scooters à essence d'ici 2035 est passé du statut de « certitude » à celui de « direction » sous la pression de l'industrie.
+L'impulsion du gouvernement est forte. Les subventions à l'achat, cumulées entre le gouvernement central et les autorités locales, peuvent atteindre jusqu'à NT$30 000 ; de plus, les scooters électriques sont exonérés de la taxe sur les plaques d'immatriculation et bénéficient de tarifs de stationnement préférentiels. Toutefois, l'objectif d'interdire totalement la vente de scooters à essence d'ici 2035 est passé du statut de « certitude » à celui de « direction » sous la pression de l'industrie.
 
-La réalité est la suivante : parmi les 700 000 scooters nouvellement immatriculés à Taïwan en 2025, la part des véhicules électriques est en croissance, mais elle ne détient pas encore d'avantage écrasant. Les infrastructures de recharge (ou d'échange) restent insuffisantes en dehors des zones urbaines. Dans les villes et villages, les propriétaires d'ateliers de réparation sont habitués à réparer des carburateurs et n'ont pas l'habitude de manipuler des câbles de diagnostic. La transformation de l'industrie n'est pas seulement une question technique, c'est aussi une question de subsistance pour environ 20 000 ateliers de réparation de scooters.
+La réalité est la suivante : parmi les 700 000 scooters nouvellement immatriculés à Taïwan en 2025, la part des véhicules électriques est en croissance, mais elle n'a pas encore acquis d'avantage écrasant. Les infrastructures de recharge (ou d'échange de batteries) demeurent insuffisantes en dehors des zones urbaines. Dans les petites villes et villages, les propriétaires d'ateliers de réparation sont habitués à réparer des carburateurs et ne sont pas familiers avec l'utilisation de câbles de diagnostic. La transition industrielle n'est pas seulement une question technique ; c'est une question de subsistance pour environ 20 000 ateliers de réparation (selon les données du Bureau de l'industrie de 2021).
 
 ## Le mécanicien du quartier
 
@@ -138,13 +138,13 @@ En 1961, le premier scooter sorti de l'usine de Hukou a pris la route. Soixante-
 
 ## Références
 
-- [Focus Taiwan : Yamaha Motor Taiwan devient une filiale à part entière de sa maison mère japonaise (2026-01-11)](https://focustaiwan.tw/business/202601110008)
-- [Focus Taiwan : Le législatif approuve des sanctions plus strictes pour les infractions routières (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
-- [Wikipedia : Gogoro — fondation, financement, réseau GoStation, démission d'Horace Luke](https://en.wikipedia.org/wiki/Gogoro)
-- [Wikipedia : KYMCO — fondation en 1963, volume de production, partenariat avec BMW](https://en.wikipedia.org/wiki/KYMCO)
-- [Wikipedia : Sanyang Motor — fondation en 1954, partenariat avec Honda, première moto à Taïwan](https://en.wikipedia.org/wiki/SYM_Motors)
-- [Wikipedia : Horace Luke — Xbox, HTC, fondation de Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
+- [Focus Taiwan: Yamaha Motor Taiwan devient une filiale à part entière de sa maison mère japonaise (2026-01-11)](https://focustaiwan.tw/business/202601110008)
+- [Focus Taiwan: Le législatif approuve des sanctions plus strictes pour les infractions routières (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
+- [Wikipedia: Gogoro — fondation, financement, réseau GoStation, démission d'Horace Luke](https://en.wikipedia.org/wiki/Gogoro)
+- [Wikipedia: KYMCO — fondation en 1963, volume de production, partenariat avec BMW](https://en.wikipedia.org/wiki/KYMCO)
+- [Wikipedia: Sanyang Motor — fondation en 1954, partenariat avec Honda, première moto à Taïwan](https://en.wikipedia.org/wiki/SYM_Motors)
+- [Wikipedia: Horace Luke — Xbox, HTC, fondation de Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
 - [Site officiel de Gogoro : Page À propos — mission, récompenses (n° 1 en Asie-Pacifique par Fast Company, MIT Tech Review)](https://www.gogoro.com/about/)
-- [Système de consultation statistique du ministère des Transports — Nombre d'immatriculations de scooters](https://stat.motc.gov.tw/)
+- [Ministère des Transports et des Communications — Système de consultation statistique sur l'immatriculation des scooters](https://stat.motc.gov.tw/)
 - [Association de l'industrie automobile de Taïwan](http://www.ttvma.org.tw/)
-- [Centre de conseil législatif du Yuan législatif : La part des scooters électriques augmente chaque année, l'accompagnement de la transformation et de la modernisation des concessionnaires traditionnels peut être accéléré (citant environ 20 100 entreprises selon les données du Bureau de l'industrie)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [Centre du budget du Legislative Yuan (novembre 2021) : La part des scooters électriques augmente chaque année, l'accélération de l'assistance à la transformation et à la modernisation des concessionnaires traditionnels est approuvée (citant environ 20 100 entreprises selon les données du Bureau de l'industrie)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

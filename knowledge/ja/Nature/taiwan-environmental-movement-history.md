@@ -1,25 +1,25 @@
 ---
-title: '台湾環境運動史'
-description: '台湾の環境運動が1980年代の反公害闘争から近年の脱プラスチック運動へと発展する軌跡、台湾社会における環境意識の覚醒と民主化プロセスの交わりを描く'
+title: '台湾の環境運動史'
+description: '1982年に台湾大学の学生が鹿港でのデュポン工場建設に反対したことが、台湾の環境運動の始まりとなりました。1986年の「緑牡蠣事件」では台南沿岸の重金属汚染が露呈し、1987年には環境保護聯盟が設立、1988年には「愛する台湾・反核大パレード」に数万人が参加しました。2000年にはアマガス号の油流出事故が墾丁海域に大きな打撃を与え、2018年には政府によるプラスチック制限令が施行、2021年からはチェーン店でのプラスチック製ストローの使用が禁止されました。台湾の海域には32種の鯨類・イルカ類が生息しており、海岸では毎年約14,000トンのゴミが回収されています。環境運動はその後、抗議活動から政策提言や監視へと転換していきました。'
 date: 2026-03-20
 category: 'Nature'
-tags: ['環境運動', '環境保護', '社会運動', '反原発運動', '大気汚染', '海洋保護']
+tags: ['環境運動', '環境保護', '社会運動', '反核運動', '大気汚染', '海洋保護']
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:25:58.941277+00:00'
+translatedAt: '2026-12-17T02:43:27.821244+00:00'
 ---
 
 # 台湾環境運動史

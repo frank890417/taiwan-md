@@ -1,18 +1,18 @@
 ---
-title: 'Chiến tranh camphor thế kỷ 19: Hương vị mà thế giới muốn, ẩn chứa trong núi của người bản địa'
-description: 'Năm 1864, Sử Ôn Hầu tại Đàm Thủy viết ba con số: 6, 16, 28. Một đơn vị camphor từ nơi sản xuất đến Hồng Kông, giá tăng gần năm lần. Chênh lệch giữa các bậc, là túi tiền của quan đạo đô — và những núi của người bản địa.'
+title: 'Cuộc chiến long não thế kỷ 19: Hương thơm thế giới ẩn giấu nơi núi rừng của người bản địa'
+description: 'Năm 1864, Lãnh sự Anh Swinhoe đã ghi chép tại Tamsui rằng: chi phí sản xuất một gánh long não là 6 USD, quan Đạo Đài thu mua với giá 16 USD và bán tại Hồng Kông với giá 28 USD, phần chênh lệch rơi vào túi quan lại. Năm 1868, tàu Anh HMS Algerine đã pháo kích An Bình, buộc triều đình nhà Thanh phải ký "Hiệp ước Long não" nhằm bãi bỏ việc kinh doanh của nhà nước; năm 1886, Lưu Minh Truyền thành lập Não vụ cục để độc quyền kinh doanh, đến năm 1899 ban hành Luật Độc quyền và năm 1901 thiết lập Cục Độc quyền Long não. Từ năm 1891 đến 1895, xuất khẩu long não của Đài Loan chiếm từ 30% đến 66% toàn cầu; giai đoạn 1900 đến 1906, sau cuộc kháng Nhật của bộ tộc Đại Báo, dân số đã sụt giảm mạnh, cái giá phải trả chính là núi rừng và các tuyến phòng thủ của người bản địa.'
 date: 2026-04-25
 category: 'History'
 tags:
   [
-    'camphor',
-    '1860-khai-thương',
-    'thời-Thanh-trị',
-    'thương-Anh',
-    'dân-tộc-bản-địa',
-    'thương-mại-toàn-cầu',
-    'lâm-nghiệp',
-    '19-thế-kỷ',
+    'Long não',
+    'Mở cảng năm 1860',
+    'Thời kỳ Thanh trị',
+    'Thương nhân Anh',
+    'Thổ dân',
+    'Thương mại toàn cầu',
+    'Lâm nghiệp',
+    'Thế kỷ 19',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jp
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-12-15T04:49:25.804829+00:00'
+translatedAt: '2026-12-17T03:01:22.260601+00:00'
 ---
 
 > **Tóm tắt 30 giây**: Sau khi Đài Loan khai cảng năm 1860, camphor từ một loại dược liệu Trung Hoa trở thành nguyên liệu công nghiệp toàn cầu: bi-a, răng giả, phim, thuốc súng không khí cần nó. Nhưng toàn bộ cây camphor trên đảo mọc trong các vùng săn bắt của người bản địa. Năm 1868, tàu chiến Anh bắn phá cảng An Bình, buộc triều Thanh từ bỏ độc quyền camphor, được gọi là Chiến tranh camphor. Những viên đạn bắn phá là một tờ hóa đơn thuế hỗ trợ tài chính triều Thanh bốn mươi năm. Giá thực sự được thanh toán trong bốn mươi năm tiếp theo: đường bao vây quân của Lưu Minh Truyền, cục độc quyền camphor thời Nhật trị, dân số xã Đại Báo năm 1906 giảm từ hơn một ngàn xuống chỉ hơn ba trăm. Một câu viết năm 1864 bởi Sử Ôn Hầu đã được đọc trong hơn một trăm năm: "Người Trung Hoa chỉ có thể vào những vùng núi được chiếm bởi các bộ lạc hiền lành hơn".

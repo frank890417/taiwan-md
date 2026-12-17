@@ -1,12 +1,12 @@
 ---
-title: 'Le pastel de nata : du couvent de Macao à la mémoire collective « en essaim » de Taïwan'
-description: "L'émeute du pastel de nata de 1998, brève et intense, a non seulement défini le comportement de consommation « en essaim » de la société taïwanaise, mais a aussi contraint KFC à Taïwan à se reconvertir en « boutique de pastéis de nata dont le poulet frit a détourné la vocation »."
+title: "Tarte aux œufs : des monastères de Macao à la mémoire collective de l'engouement massif à Taïwan"
+description: "En 1989, l'Anglais Andrew a fondé la pâtisserie Andrew à Coloane, Macao, en améliorant la recette portugaise, ce qui deviendra la source de la vague de tartes aux œufs portugaises à Taïwan en 1998. En 1998, sur la route Dali à Taipei, les gens faisaient la queue pendant deux heures sous un soleil de plomb ; les boutiques de tartes aux œufs ont surgi partout à Taïwan comme des champignons après la pluie, mais des centaines d'entre elles ont fait faillite en moins d'un an, laissant derrière elles le terme « effet tarte aux œufs ». Avant 1998, les tartes aux œufs ne figuraient pas au menu de KFC Taïwan, avant qu'elles ne reprennent inopinément une part du marché ; en 2024, une nouvelle tendance de tartes feuilletées avec un motif radial en forme de « petite fleur » émerge à nouveau à Taïwan."
 date: 2026-06-01
 category: 'Food'
 tags:
   [
-    'pastel de nata',
-    'effet pastel de nata',
+    'tarte aux œufs',
+    'effet tarte aux œufs',
     'KFC',
     'gastronomie taïwanaise',
     'psychologie de la consommation',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-18T00:53:04+08:00'
+translatedAt: '2026-12-17T02:28:21.322876+00:00'
 ---
 
 > **Aperçu en 30 secondes :**

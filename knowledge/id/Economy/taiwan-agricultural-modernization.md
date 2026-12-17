@@ -1,6 +1,6 @@
 ---
-title: 'Perkembangan Modernisasi Pertanian Taiwan'
-description: 'Mengeksplorasi proses transisi pertanian Taiwan dari pertanian tradisional ke pertanian presisi modern, termasuk model inovatif seperti pertanian organik, regenerasi pedesaan, dan agrowisata.'
+title: 'Modernisasi Pembangunan Pertanian Taiwan'
+description: 'Proyek irigasi seperti Saluran Besar Jianan pada masa penjajahan Jepang dan pemuliaan beras Penglai meletakkan fondasi awal, sementara reformasi agraria pasca-perang mengubah penyewa tanah menjadi petani pemilik lahan. Sejak tahun 1980-an, Taiwan beralih ke pertanian presisi, dan pada tahun 2009 Eksekutif menyetujui Program Keunggulan Kesehatan Pertanian Presisi; saat sistem sertifikasi organik dimulai pada tahun 2007, luasnya hanya mencakup 0,24% lahan pertanian, namun pada akhir tahun 2025 diproyeksikan mencapai 21.871 hektar atau 2,81% dari total lahan, ditambah dengan praktik pertanian ramah lingkungan menjadi total 3,67%. Implementasi regenerasi pedesaan pada tahun 2010 diikuti dengan pengembangan pertanian rekreasi dan pertanian cerdas secara berturut-turut, di mana Taiwan merespons arus keluar tenaga kerja pedesaan pasca-industrialisasi melalui spesialisasi petani kecil.'
 date: 2026-03-18
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Pertanian Presisi',
     'Pertanian Organik',
     'Regenerasi Pedesaan',
-    'Agrowisata',
+    'Pertanian Rekreasi',
     'Modernisasi',
   ]
 subcategory: '農業經濟'
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-18T12:47:52.973301+00:00'
+translatedAt: '2026-12-17T02:16:15.879911+00:00'
 ---
 
 # Perkembangan Modernisasi Pertanian Taiwan

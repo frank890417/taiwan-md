@@ -1,33 +1,33 @@
 ---
 title: 'Sejarah Gerakan Lingkungan Taiwan'
-description: 'Jejak perkembangan gerakan lingkungan Taiwan dari perlawanan anti-polusi era 1980-an hingga gerakan pengurangan plastik terbaru, menyaksikan pertemuan kesadaran lingkungan masyarakat Taiwan dengan proses demokratisasi'
+description: 'Pada tahun 1982, mahasiswa Universitas Taiwan menentang pembangunan pabrik DuPont di Lukang, yang menandai dimulainya gerakan lingkungan di Taiwan; pada tahun 1986, Insiden Tiram Hijau mengungkap polusi logam berat di pesisir Tainan; pada tahun 1987, Aliansi Perlindungan Lingkungan didirikan; dan pada tahun 1988, "Parade Besar Anti-Nuklir Saya Cinta Taiwan" menarik puluhan ribu peserta. Pada tahun 2000, tumpahan minyak dari kapal kargo Amas merusak perairan Kenting; pada tahun 2018, pemerintah menerapkan pembatasan plastik, dan sejak tahun 2021, kedai minuman berantai melarang penggunaan sedotan plastik. Perairan Taiwan memiliki 32 spesies paus dan lumba-lumba, dengan sekitar 14.000 metrik ton sampah dibersihkan dari pesisir setiap tahunnya. Sejak saat itu, pola gerakan berubah dari aksi protes menjadi advokasi kebijakan dan pengawasan.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Gerakan lingkungan',
-    'Perlindungan lingkungan',
-    'Gerakan sosial',
-    'Gerakan anti-nuklir',
-    'Polusi udara',
-    'Perlindungan lautan',
+    'Gerakan Lingkungan',
+    'Perlindungan Lingkungan',
+    'Gerakan Sosial',
+    'Gerakan Anti-Nuklir',
+    'Polusi Udara',
+    'Perlindungan Laut',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:32:13.339133+00:00'
+translatedAt: '2026-12-17T02:44:20.397190+00:00'
 ---
 
 # Sejarah Gerakan Lingkungan Taiwan

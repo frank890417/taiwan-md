@@ -1,6 +1,6 @@
 ---
-title: 'CMC Veryca: The "Fortune Van" Supporting Taiwan''s Economy'
-description: 'From the self-developed "Varica" in 1988 to the "Veryca" that dominated the light commercial vehicle market for two decades, how did CMC localize the Mitsubishi Minicab into Taiwan''s most familiar economic pillar?'
+title: "CMC Delica: The Fortune-Car Supporting Taiwan's Economy"
+description: "CMC's commercial vehicle lineage began with the localization of the third-generation Minicab 'Baili' in 1978. In 1988, CMC invested NT$1.4 billion to independently develop the 'Willy', capturing 80% of the market share within three years of its launch. In 2000, the Delica took over, dominating the light commercial vehicle market for the long term; it was only in 2022, when the Toyota Town Ace entered the market strongly and broke Delica's twenty-year monopoly, that a model update was forced to accelerate. The 2024 major redesign has been reborn as the J Space, with horsepower increased to 107 hp and the first introduction of Level 2 autonomous driving assistance systems."
 date: 2026-06-01
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Commercial Vehicles',
     'Taiwan Economy',
     'Automotive Industry',
-    'Fortune Van',
+    'Fortune Car',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-05T00:25:02+08:00'
+translatedAt: '2026-12-17T02:40:01.383601+00:00'
 ---
 
 > **30-Second Overview:**

@@ -1,12 +1,12 @@
 ---
-title: 'Indústria musical de Taiwan e a era do streaming: a transformação das lojas de discos às plataformas digitais'
-description: 'Explora como a indústria musical de Taiwan passou da era de ouro das lojas de discos pela crise da pirataria, viu nascer a sua própria plataforma de streaming por assinatura mensal, a KKBOX, em 2005, até ao ecossistema digital de música atual que coexiste com o Spotify e o Apple Music.'
+title: 'A Indústria Musical de Taiwan e a Era do Streaming: O Caminho da Transformação das Lojas de Discos para as Plataformas Digitais'
+description: 'Em 1997, o valor anual da produção musical de Taiwan atingiu NT$ 12,3 bilhões, mas devido à pirataria, encolheu para NT$ 4,5 bilhões em 2003; no início dos anos 2000, a internet e a pirataria P2P impactaram severamente as lojas de discos físicas. Em outubro de 2005, o KKBOX foi lançado em Taiwan, oferecendo streaming legal via assinatura mensal; em 2013, o Spotify entrou no mercado taiwanês e, em fevereiro de 2016, o Apple Music foi lançado. Na era do streaming, músicos independentes podem lançar seus trabalhos diretamente; o videoclipe de "Da Feng Chui" da banda No Party for Cao Dong acumulou cerca de 16 milhões de visualizações; em 31 de maio de 2020, o show online da banda Mayday alcançou um total acumulado de aproximadamente 42,44 milhões de visualizações em um único dia.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'indústria musical',
-    'streaming de música',
+    'música streaming',
     'KKBOX',
     'música digital',
     'lojas de discos',
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-11-17T20:09:18.190981+00:00'
+translatedAt: '2026-12-17T02:28:47.401324+00:00'
 ---
 
 # Indústria musical de Taiwan e a era do streaming: a transformação das lojas de discos às plataformas digitais

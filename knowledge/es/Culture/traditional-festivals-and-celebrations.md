@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:074571242e474e8e'
-sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
-translatedAt: '2026-12-16T11:14:00.890666+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:55e2604caefc9359'
+sourceBodyHash: 'sha256:07a60df05ee1ce0d'
+translatedAt: '2026-12-17T02:37:26.461928+00:00'
 ---
 
 # Cuando la peste se disipó, los fuegos artificiales se convirtieron en tradición: la evolución inesperada de la cultura festiva taiwanesa
@@ -67,33 +67,33 @@ En la década de 1980, alguien comenzó a ensamblar miles de cañones de abejas 
 
 > **✦** "Los petardos que se encendieron hace 140 años para salvar vidas se han convertido hoy en una aventura buscada por la emoción. El miedo a la muerte se transformó en una celebración de la supervivencia."
 
-## Una peregrinación desviada por la guerra: la ruta de 300 km de Mazu en Taiwán
+## Una peregrinación desviada por la guerra: La ruta de 300 km de Mazu en Taiwán
 
-### De Meizhou a Beigang: el giro inesperado de la Guerra Sino-japonesa
+### De Meizhou a Beigang: El giro inesperado de la Guerra Sino-Japonesa
 
-En 1730, Lin Yong-xing, un habitante de Meizhou (Fujian), llevó el culto a Mazu hasta Dajia, organizando grupos cada 12 años para regresar al Pabellón Chaotian en Meizhou con fines de peregrinación. Esta tradición de peregrinación transoceánica se mantuvo durante más de 150 años.
+En 1730, Lin Yong-xing, originario de Meizhou (Fujian), llevó el culto a Mazu a Dajia y, cada 12 años, organizaba grupos para regresar al Pabellón Chaotian en Meizhou para realizar las ofrendas. Esta tradición de peregrinación transoceánica se mantuvo durante más de 150 años.
 
-Hasta que llegó la Guerra Sino-japonesa de 1895.
+Hasta que llegó la Guerra Sino-Japonesa de 1895.
 
-Tras la cesión de Taiwán a Japón, las barreras políticas a ambos lados del estrecho provocaron el abandono del puerto de Da'an y el corte de las comunicaciones marítimas. La peregrinación de Mazu en Dajia se vio obligada a cambiar su rumbo: pasó de ser una peregrinación transoceánica a una ruta terrestre, y su destino cambió de Meizhou (Fujian) al Templo Chaotian de Beigang, en Yunlin.
+Tras la cesión de Taiwán a Japón, el bloqueo político a ambos lados del estrecho provocó el abandono del puerto de Da'an y la interrupción del transporte marítimo. La peregrinación de Mazu en Dajia se vio obligada a cambiar su rumbo: pasó de ser una peregrinación transoceánica a una ruta terrestre, y su destino cambió de Meizhou (Fujian) al Templo Chaotian en Beigang, Yunlin.
 
-### Un nuevo giro en 1988: de Beigang a Xingang
+### Un nuevo giro en 1988: De Beigang a Xingang
 
-En 1988, debido a una «disputa sobre la legitimidad» con el Templo Chaotian de Beigang, el Templo Zhenlan de Dajia cambió nuevamente su ruta de peregrinación, pasando de Beigang al Templo Fengtian en Xingang (Chiayi). Este cambio creó inesperadamente la exclusiva «ruta de peregrinación de 300 km» de Taiwán:
+En 1988, debido a una «disputa sobre la legitimidad» con el Templo Chaotian de Beigang, el Templo Zhenlan de Dajia volvió a modificar su ruta de peregrinación, cambiando Beigang por el Templo Fengtian en Xingang, Chiayi. Este cambio creó inesperadamente la exclusiva «ruta de peregrinación de 300 km» de Taiwán:
 
-**Ruta de la procesión de Mazu en Dajia**: desde Dajia (Taichung) → Changhua → Yunlin → Xingang (Chiayi). Durante nueve días y ocho noches, atraviesa 21 municipios de cuatro condados y pasa por casi cien templos.
+**Ruta de la procesión de Mazu en Dajia**: Desde Dajia (Taichung) → Changhua → Yunlin → Xingang (Chiayi). Durante nueve días y ocho noches, la ruta atraviesa 21 municipios de cuatro condados y pasa por casi cien templos.
 
-### De 3.000 a 2 millones de personas: la explosión moderna de la peregrinación
+### De 3.000 a 2 millones de personas: El auge moderno de la peregrinación
 
 - **1730-1895**: Peregrinación transoceánica, escala de cientos de personas.
 - **1900-1988**: Peregrinación terrestre a Beigang, participación de decenas de miles de personas.
 - **Después de 1988**: Ruta de Xingang, atrae a 2 millones de personas cada año.
 
-En 2008, el Ministerio del Interior designó la procesión de Mazu en Dajia como un activo cultural inmaterial de importancia nacional. Discovery Channel la calificó como uno de los «tres grandes eventos religiosos del mundo» (junto con la misa de Navidad en el Vaticano y la peregrinación islámica a La Meca).
+En 2008, la procesión de Mazu en Dajia fue designada como Patrimonio Cultural Inmaterial Nacional de importancia. Discovery Channel la describió como uno de los «tres grandes eventos religiosos del mundo» (junto con la misa de Navidad en el Vaticano y la peregrinación islámica a La Meca).
 
 > **💡 ¿Sabías que...?**
 > La peregrinación de Mazu en Baishatun es aún más misteriosa: no tiene una ruta fija, ya que el trayecto se decide completamente según las «instrucciones de Mazu».
-> Esta «navegación por voluntad divina» ha atraído a una gran cantidad de jóvenes; en 20 años, su participación ha crecido de 3.000 a 100.000 personas.
+> Esta «navegación por voluntad divina» ha atraído a una gran cantidad de jóvenes; en 20 años, la participación ha crecido de 3.000 a 100.000 personas.
 
 ## Las tres grandes festividades lunares y sus variantes taiwanesas
 

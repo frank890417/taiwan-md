@@ -1,9 +1,9 @@
 ---
-title: 'Hsinchu City God Temple: The Center of a Zhaqiang City Where Deities Preceded Government Offices'
-description: "The Hsinchu City God Temple, completed in 1748, predates the Tamsui Magistrate's Office; it not only preserves an ancient monument but also layers government administration, festivals, crafts, and the urban memory of the people of Hsinchu onto one temple precinct."
+title: 'Hsinchu City God Temple: The Zhutuan Urban Center Where the Deity Preceded the Government'
+description: 'In 1747, Zeng Yueying, the Tamsui Sub-Prefect, decided to move the administrative seat to Zhutuan and proposed building a temple. The City God Temple was completed in 1748, predating the Tamsui Hall office which was not finished until 1756. The rank of the Hsinchu City God changed with administrative adjustments, becoming the only Metropolitan City God Temple in Taiwan around 1889. Between 1924 and 1926, Zheng Zhaoji oversaw a major renovation, leaving behind the woodwork of Wang Yishun and the stone carvings of Xin Ajiu. It was designated as a historic site in 1985, and the Zhutuan Zhongyuan City God Ritual was registered as folklore in 2009. The ritual procession route on July 15th is approximately 7 to 8 kilometers long.'
 date: 2026-08-24
 category: 'Culture'
-tags: ['Hsinchu', 'City God', 'Temple', 'Zhaqiang', 'Cultural Heritage']
+tags: ['Hsinchu', 'City God', 'Temple', 'Zhutuan', 'Cultural Heritage']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-08T15:54:33+08:00'
+translatedAt: '2026-12-17T01:48:16.946173+00:00'
 ---
 
 ## 30-Second Overview

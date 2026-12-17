@@ -1,10 +1,10 @@
 ---
-title: 'La industria y cultura YouTuber de Taiwán: de Tsai Aga a Chi Hsuan, la historia de la evolución cultural digital de una isla'
-description: '¿Cómo un creador que comenzó con la magia llegó a convertirse en el primer YouTuber taiwanés con diez millones de suscriptores? Detrás de ello está la historia completa de cómo la cultura audiovisual en línea de Taiwán evolucionó desde el entretenimiento local hacia una exportación internacional'
+title: 'La industria y cultura de los YouTubers en Taiwán: de Tsai A-ga a Chi Hsuan, la historia de la evolución de la cultura digital de una isla'
+description: "En 2008, Tsai A-ga comenzó a subir videos sobre actualidad taiwanesa; en 2014 se convirtió en el primer YouTuber taiwanés en alcanzar un millón de suscriptores. En 2017, 'This Group of People' (TGOP) superó los 2 millones de suscriptores; en 2019 se celebró la primera edición de los premios Walk Bell. El 9 de marzo de 2024, el canal 'Chi Hsuan Tricking' de Wu Chi-hsuan se convirtió en el primer canal taiwanés en alcanzar los 10 millones de suscriptores, y en 2023 sus visualizaciones acumuladas superaron los 2.500 millones. YouTube alcanza a más del 95% de los usuarios de Internet en Taiwán, pero los ingresos publicitarios de los creadores representan solo entre el 20% y el 40% de sus ingresos totales, por lo que generalmente se orientan hacia patrocinios y la gestión de marcas personales; en 2023, los VTubers ocuparon 42 de los 100 primeros puestos en la lista de Super Chat de Taiwán, representando el 38% del monto total."
 date: 2026-03-23
 category: 'Culture'
 tags:
-  ['cultura', 'cultura digital', 'YouTuber', 'video en línea', 'impacto social']
+  ['Cultura', 'Cultura digital', 'YouTuber', 'Video en línea', 'Impacto social']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-04T14:16:04.450141+00:00'
+translatedAt: '2026-12-17T02:41:33.273632+00:00'
 ---
 
 > **Resumen en 30 segundos:** En marzo de 2024, el YouTuber taiwanés de magia “Chi Hsuan Tricking” se convirtió en el primer creador de Taiwán en alcanzar diez millones de suscriptores, lo que marcó la evolución de la cultura de YouTube en Taiwán: desde los videos de actualidad patriótica de Tsai Aga en 2008 hasta una plataforma de contenidos con competitividad internacional. YouTube llega a más del 95% de los usuarios de internet en Taiwán; el tiempo de visualización de videos cortos (Shorts) ya supera el 75%, y los creadores atraviesan una etapa de transición desde la producción puramente audiovisual hacia la construcción de marca y la monetización diversificada.

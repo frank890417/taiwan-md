@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:e1d91488820e4397'
-sourceBodyHash: 'sha256:886de6746d5357e2'
-translatedAt: '2026-12-16T08:56:58.821515+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:ff83bac329b1d058'
+sourceBodyHash: 'sha256:def6d4350630584a'
+translatedAt: '2026-12-17T02:30:53.092636+00:00'
 ---
 
 # Die Motorkultur Taiwans
@@ -98,13 +98,13 @@ Das ist das unerwartete Kapitel der taiwanesischen Elektromobilitätsrevolution:
 
 ## Ein Schlachtfeld jenseits der Batteriewechselstationen
 
-Gogoro ist nicht die einzige Option für Elektro-Motorroller in Taiwan. Das Unternehmen hat seine Batteriewechselplattform für andere Hersteller geöffnet: Yamaha brachte den EC-05 auf den Markt, Kymco die Ai-Serie, und auch PGO sowie das eMOVING von China Motor beteiligten sich. Kymco hingegen entschied sich für einen anderen Weg.
+Gogoro ist nicht die einzige Option für Elektro-Motorroller in Taiwan. Das Unternehmen hat seine Batteriewechsel-Plattform für andere Hersteller geöffnet: Yamaha brachte den EC-05 auf den Markt, Kymco die Ai-Serie, und auch PGO sowie das eMOVING von China Motor beteiligten sich. Kymco hingegen entschied sich für einen anderen Weg.
 
-Kymco führte sein eigenes Ionex-Batteriewechselsystem ein und schließt sich nicht dem Gogoro-Lager an. Auch SYM beobachtet die Entwicklung noch abwartend. Die Haltung der beiden lokalen Giganten ist eindeutig: Die Elektrifizierung ist unvermeidlich, aber man muss dafür nicht zwangsläufig die Plattform eines Konkurrenten nutzen.
+Kymco führte sein eigenes Ionex-Batteriewechsel-System ein und schloss sich nicht dem Gogoro-Lager an. Auch SYM beobachtet die Entwicklung noch abwartend. Die Haltung der beiden lokalen Giganten ist eindeutig: Die Elektrifizierung ist unvermeidlich, aber man muss dafür nicht zwangsläufig die Plattform eines Konkurrenten nutzen.
 
-Der staatliche Antrieb ist groß. Durch Kaufprämien von der Zentralregierung und den Kommunen können Zuschüsse von bis zu NT$30.000 erreicht werden; zudem sind Elektro-Motorroller von der Kfz-Steuer befreit und erhalten Parkvorteile. Doch das Ziel, den Verkauf von Benzinmotorrollern bis zum Jahr 2035 vollständig zu verbieten, hat sich unter dem Druck der Industrie von einem „feststehenden Plan“ zu einer bloßen „Zielrichtung“ gewandelt.
+Der staatliche Antrieb ist groß. Durch Kaufprämien von der Zentralregierung und den Kommunen können Subventionen bis zu NT$30.000 betragen; zudem sind Elektro-Motorroller von der Kfz-Steuer befreit und erhalten Parkvorteile. Doch das Ziel, den Verkauf von Benzin-Motorrollern bis 2035 vollständig zu verbieten, hat sich unter dem Druck der Industrie von einem „feststehenden Plan“ zu einer bloßen „Zielrichtung“ gewandelt.
 
-Die Realität sieht so aus: Von den 700.000 neu registrierten Motorrollern in ganz Taiwan im Jahr 2025 wächst zwar der Anteil der Elektrofahrzeuge, hat aber noch keine überwältigende Dominanz erreicht. Die Lade- (oder Batteriewechsel-) Infrastruktur ist außerhalb der Städte nach wie vor unzureichend. In ländlichen Gemeinden sind die Besitzer von Motorradwerkstätten darauf spezialisiert, Vergaser zu reparieren, und nicht darauf, Diagnosekabel anzuschließen. Der industrielle Strukturwandel ist somit nicht nur eine technische Frage, sondern eine Existenzfrage für etwa 20.000 Motorradwerkstätten.
+Die Realität sieht so aus: Von den 700.000 neu registrierten Motorrollern in ganz Taiwan im Jahr 2025 wächst zwar der Anteil der Elektrofahrzeuge, hat aber noch keine überwältigende Dominanz erreicht. Die Lade- (oder Batteriewechsel-) Infrastruktur ist außerhalb der Städte nach wie vor unzureichend. In ländlichen Gebieten sind die Besitzer von Motorradwerkstätten darauf spezialisiert, Vergaser zu reparieren, und nicht darauf, Diagnosekabel anzuschließen. Der industrielle Wandel ist nicht nur eine technologische Frage, sondern eine Existenzfrage für etwa 20.000 Motorradwerkstätten (Daten des Bureau of Industrial Affairs aus dem Jahr 2021).
 
 ## Der Onkel in der Motorradwerkstatt
 
@@ -138,13 +138,13 @@ Aber innerhalb Taiwans bleibt die grundlegendste Frage unbeantwortet: Wenn die E
 
 ## Referenzen
 
-- [Focus Taiwan: Yamaha Motor Taiwan wird hundertprozentige Tochtergesellschaft der japanischen Muttergesellschaft (11.01.2026)](https://focustaiwan.tw/business/202601110008)
-- [Focus Taiwan: Parlament verabschiedet strengere Strafen für Verkehrsverstöße (23.12.2025)](https://focustaiwan.tw/politics/202512230006)
+- [Focus Taiwan: Yamaha Motor Taiwan wird hundertprozentige Tochtergesellschaft der japanischen Muttergesellschaft (2026-01-11)](https://focustaiwan.tw/business/202601110008)
+- [Focus Taiwan: Parlament verabschiedet strengere Strafen für Verkehrsverstöße (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
 - [Wikipedia: Gogoro — Gründung, Finanzierung, GoStation-Netzwerk, Rücktritt von Horace Luke](https://en.wikipedia.org/wiki/Gogoro)
-- [Wikipedia: KYMCO — Gründung 1963, Produktionsvolumen, Partnerschaft mit BMW](https://en.wikipedia.org/wiki/KYMCO)
-- [Wikipedia: Sanyang Motor — Gründung 1954, Partnerschaft mit Honda, erstes Motorrad in Taiwan](https://en.wikipedia.org/wiki/SYM_Motors)
+- [Wikipedia: KYMCO — Gründung 1963, Produktionsvolumen, BMW-Partnerschaft](https://en.wikipedia.org/wiki/KYMCO)
+- [Wikipedia: Sanyang Motor — Gründung 1954, Honda-Partnerschaft, erstes Motorrad in Taiwan](https://en.wikipedia.org/wiki/SYM_Motors)
 - [Wikipedia: Horace Luke — Xbox, HTC, Gründung von Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
 - [Offizielle Seite von Gogoro: Über uns — Mission, Auszeichnungen (Fast Company #1 Asien-Pazifik, MIT Tech Review)](https://www.gogoro.com/about/)
-- [Statistik-Abfrageportal des Verkehrsministeriums — Anzahl der registrierten Motorräder](https://stat.motc.gov.tw/)
+- [Verkehrsministerium Statistik-Abfrage — Anzahl der registrierten Motorräder](https://stat.motc.gov.tw/)
 - [Taiwan Vehicle Industry Association](http://www.ttvma.org.tw/)
-- [Legislativberatungszentrum des Legislativ-Yuans: Der Anteil an Elektro-Motorrollern steigt jährlich; die Unterstützung für die Transformation und Modernisierung traditioneller Motorradgeschäfte sollte beschleunigt werden (unter Berufung auf Daten des Industrieamtes, ca. 20.100 Betriebe)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [Budgetzentrum des Legislativ-Yuans (November 2021): Der Anteil von Elektro-Motorrollern steigt jährlich; die Unterstützung bei der Transformation und Modernisierung traditioneller Motorradgeschäfte sollte beschleunigt werden (unter Berufung auf Daten des Industrieamtes, ca. 20.100 Betriebe)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

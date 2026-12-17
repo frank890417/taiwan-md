@@ -1,9 +1,9 @@
 ---
-title: '대만 YouTuber 산업과 문화: 차이아가에서 치쉬안까지, 한 섬의 디지털 문화 진화사'
-description: '마술에서 출발한 창작자는 어떻게 대만 최초의 천만 구독 YouTuber가 되었는가? 그 이면에는 대만 온라인 동영상 문화가 로컬 엔터테인먼트에서 국제적 수출 콘텐츠로 진화한 완결된 이야기가 있다'
+title: '대만 유튜버 산업과 문화: 차이아가(蔡阿嘎)부터 치쉬안(奇軒)까지, 섬의 디지털 문화 진화사'
+description: "2008년 차이아가가 대만의 시사 관련 영상을 업로드하기 시작하여 2014년 대만 최초의 백만 구독 유튜버가 되었고, 2017년 '저춘런(這群人)'이 구독자 200만 명을 돌파했으며 2019년에는 조종상(走鐘獎)이 처음 개최되었습니다. 2024년 3월 9일 우치쉬안(吳奇軒)의 'Chi Hsuan Tricking' 채널은 대만 최초의 천만 구독 채널이 되었으며, 2023년 누적 조회수는 25억 회를 넘어섰습니다. YouTube는 대만 인터넷 사용자의 95% 이상에게 도달하지만, 크리에이터의 광고 수익은 총수입의 20~40%에 불과하여 보편적으로 협찬(PPL) 및 개인 브랜드 경영으로 전환하는 추세입니다. 2023년 VTuber는 대만 슈퍼챗 상위 100위 중 42개를 차지하며 전체 금액의 38%를 점유했습니다."
 date: 2026-03-23
 category: 'Culture'
-tags: ['문화', '디지털 문화', 'YouTuber', '온라인 동영상', '사회적 영향']
+tags: ['문화', '디지털 문화', 'YouTuber', '온라인 영상', '사회적 영향']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-04T13:58:03.264095+00:00'
+translatedAt: '2026-12-17T02:43:41.393425+00:00'
 ---
 
 > **30초 개요:** 2024년 3월, 대만의 마술 YouTuber 「Chi Hsuan Tricking」이 대만 최초의 천만 구독 창작자가 되었다. 이는 대만 YouTube 문화가 2008년 차이아가(蔡阿嘎)의 애대만 시사 영상에서 출발해 국제 경쟁력을 갖춘 콘텐츠 수출 플랫폼으로 진화했음을 보여주는 사건이다. 대만에서 YouTube는 인터넷 이용자의 95% 이상에 도달하며, 쇼츠(Shorts) 시청 시간이 차지하는 비중은 이미 75%를 넘어섰다. 창작자들은 순수 동영상 제작에서 브랜드화와 다각적 수익화로 전환하는 시기를 지나고 있다.

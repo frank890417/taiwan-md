@@ -1,19 +1,20 @@
 ---
-title: 'TikTok: Vom 15-Sekunden-Glück bis zum unsichtbaren Kognitionskrieg – Wie TikTok die Weltanschauung und politische Identität junger Taiwanesen durch hyperpersonalisierte Verbreitung und „Shadow-Sea-Taktik“ neu formt'
-description: 'Wie TikTok mit extrem personalisierten Empfehlungen und der „Shadow-Sea-Taktik“ die Weltsicht und die politische Identität junger Menschen in Taiwan verändert.'
+title: 'TikTok'
+description: 'Im Jahr 2017 erwarb ByteDance Musical.ly für 1 Milliarde US-Dollar und integrierte es zu TikTok, das durch die „Für dich“-Seite verhaltensbasierte Empfehlungen nutzt. Die Exekutiv-Yuan hat die Nutzung auf Geräten des öffentlichen Sektors bereits untersagt; während der Präsidentschaftswahl 2024 war die Plattform zudem von Videos durchsetzt, die Manipulationen der Zentralen Wahlkommission behaupteten. Zwischen 2022 und 2023 forderte die globale „Blackout Challenge“ mindestens 15 Todesopfer unter Kindern. Eine Untersuchung des Taiwan Democracy Lab aus dem Jahr 2025 zeigt zudem, dass aktive TikTok-Nutzer eine signifikant höhere Sympathie für China aufweisen als Nicht-Nutzer. Die Frage, wie ein Gleichgewicht zwischen nationaler Sicherheit und Meinungsfreiheit gefunden werden kann, stellt Taiwan vor eine zentrale Herausforderung.'
 date: 2026-04-12
 category: 'Society'
 tags:
   [
     'TikTok',
-    'FakeNews',
-    'Kognitionskrieg',
+    'Douyin',
+    'Desinformation',
+    'Kognitive Kriegsführung',
     'Algorithmus',
     'Taiwan',
     'Sicherheitsrisiko',
-    'Jugendgesundheit',
-    'AntiUSA-Narrativ',
-    'Zerstörung des Vertrauens in Taiwan',
+    'Gesundheit von Kindern und Jugendlichen',
+    'Skepsis gegenüber den USA',
+    'Untergrabung des Vertrauens in Taiwan',
   ]
 subcategory: '媒體與言論'
 author: 'idlccp1984'
@@ -24,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-11-04T17:20:16.296543+00:00'
+translatedAt: '2026-12-17T02:25:49.944486+00:00'
 ---
 
 > **30-Sekunden-Überblick:** TikTok ist nicht nur eine Plattform für kurze Videos, die Berühmtheit verschaffen; es ist in Taiwan ein „dezentrales“ Kognitionsexperiment. Durch hyperpersonalisierte Verbreitung lassen Nutzer unbewusst fremde politische Agenden zu ihrer eigenen Weltsicht werden. Studien aus dem Jahr 2025 zeigen, dass über 70 % der Jugendlichen zwischen 15 und 18 Jahren täglich mehr als zwei Stunden auf TikTok verbringen, wobei ihre Sympathie für China leise zunimmt und gleichzeitig ihr negatives Bild von der taiwanesischen Gesellschaft vertieft wird.

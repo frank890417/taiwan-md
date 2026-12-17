@@ -1,10 +1,10 @@
 ---
-title: 'Templo del Dios de la Ciudad de Hsinchu: primero los dioses, después la administración, el centro urbano de Chuchang'
-description: 'El Templo del Dios de la Ciudad de Hsinchu, completado en 1748, precede a la sede de la prefectura de Tamsui; no solo preserva un monumento histórico, sino que superpone la administración, los rituales, la artesanía y la memoria urbana de los habitantes de Hsinchu en una misma explanada.'
+title: 'Templo del Dios de la Ciudad Capital de Hsinchu: primero la deidad, después la administración, el centro urbano de Zhuqian'
+description: 'En 1747, el subprefecto de Tamsui, Tseng Yueh-ying, decidió trasladar la sede administrativa a Zhuqian y propuso la construcción del templo. El templo del Dios de la Ciudad se completó en 1748, antes que la oficina prefectural de Tamsui, que solo se terminó en 1756. El rango del Dios de la Ciudad de Hsinchu se ajustó con los cambios administrativos y, alrededor de 1889, se convirtió en el único Templo del Dios de la Ciudad Capital de toda Taiwán. Entre 1924 y 1926, Cheng Chao-chi supervisó la reconstrucción, dejando la carpintería de Wang Yi-shun y la talla en piedra de Hsin A-chiu. En 1985 fue declarado monumento histórico. En 2009, el Festival del Dios de la Ciudad de Zhongyuan de Zhuqian fue registrado como patrimonio folklórico. La ruta de la procesión ordenada el 15 del séptimo mes lunar tiene unos 7 a 8 kilómetros.'
 date: 2026-08-24
 category: 'Culture'
 tags:
-  ['Hsinchu', 'Dios de la Ciudad', 'templo', 'Chuchang', 'patrimonio cultural']
+  ['Hsinchu', 'Dios de la Ciudad', 'Templos', 'Zhuqian', 'Patrimonio cultural']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-08T15:54:39+08:00'
+translatedAt: '2026-12-17T01:51:46.717337+00:00'
 ---
 
 ## Resumen en 30 segundos

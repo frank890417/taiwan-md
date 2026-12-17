@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:074571242e474e8e'
-sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
-translatedAt: '2026-12-16T09:03:36.622568+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:55e2604caefc9359'
+sourceBodyHash: 'sha256:07a60df05ee1ce0d'
+translatedAt: '2026-12-17T02:43:53.574521+00:00'
 ---
 
 # Als die Pandemie verschwand, wurde der Feuerwerkskultur Tradition: Die unerwartete Evolution der taiwanesischen Festsaison
@@ -67,33 +67,33 @@ In den 1980er Jahren begannen Menschen, tausende Bienenkanonen zu einer „Kanon
 
 > **✦** „Vor 140 Jahren als Überlebensstrategie entzündet, heute als Abenteuer sucht. Die Angst vor dem Tod wird zur Feier des Lebens.“
 
-## Eine Pilgerreise, durch Krieg umgeleitet: Die 300-Kilometer-Route der Mazu-Prozession in Taiwan
+## Umgeleitete Pilgerfahrt durch den Krieg: Die 300-Kilometer-Taiwan-Route der Mazu-Pilgerfahrt
 
-### Von Meizhou nach Beigang: Die unerwartete Wendung durch den Ersten Sino-Japanischen Krieg
+### Von Meizhou nach Beigang: Die unerwartete Wende durch den Chinesisch-Japanischen Krieg
 
-Im Jahr 1730 brachte Lin Yongxing aus Meizhou, Fujian, die Verehrung der Göttin Mazu nach Dajia. Alle 12 Jahre organisierte er Gruppenreisen zurück zum Chaotian-Pavillon in Meizhou, um dort Opfergaben darzubringen. Diese Tradition der Übersee-Pilgerfahrt bestand über 150 Jahre lang.
+1730 brachte Lin Yongxing aus Meizhou in Fujian den Mazu-Räucherkult nach Dajia. Alle 12 Jahre organisierte man eine Gruppe, um zum Chaotian-Pavillon (朝天閣) in Meizhou zurückzukehren und Räucheropfer darzubringen. Diese überseeische Pilgertradition dauerte über 150 Jahre.
 
-Bis zum Ersten Sino-Japanischen Krieg im Jahr 1895.
+Bis zum Chinesisch-Japanischen Krieg 1895.
 
-Nachdem Taiwan an Japan abgetreten worden war, führten politische Barrieren zwischen beiden Seiten der Taiwanstraße dazu, dass der Hafen von Da'an aufgegeben wurde und die Seeverbindungen abrissen. Die Mazu-Verehrung in Dajia sah sich gezwungen, ihre Route zu ändern: Die Übersee-Pilgerfahrt wurde zu einer Landroute umgewandelt, wobei sich das Ziel von Meizhou (Fujian) zum Chaotian-Palast in Beigang (Yunlin) verlagerte.
+Nach der Abtretung Taiwans an Japan wurden die politischen Beziehungen zwischen den beiden Seiten der Taiwanstraße unterbrochen, der Hafen Daan stillgelegt und die Seewege gekappt. Die Mazu von Dajia wurde gezwungen, die Route zu ändern: von der Übersee-Pilgerfahrt zur Landpilgerfahrt, das Ziel von Meizhou in Fujian zum Chaotian-Tempel (朝天宮) in Beigang, Yunlin.
 
-### Eine erneute Wendung im Jahr 1988: Von Beigang nach Xingang
+### Die erneute Wende 1988: Von Beigang nach Xingang
 
-Im Jahr 1988 änderte der Zhenlan-Tempel in Dajia aufgrund von „Streitigkeiten um die religiöse Legitimität“ mit dem Chaotian-Palast in Beigang erneut die Pilgerroute – weg von Beigang, hin zum Fengtian-Palast in Xingang (Chiayi). Diese Änderung schuf意外 die für Taiwan einzigartige „300-Kilometer-Pilgerroute“:
+1988 änderte der Dajia Zhenlan-Tempel (鎮瀾宮) aufgrund eines „Legitimitätsstreits“ (「正統性爭議」) mit dem Beigang Chaotian-Tempel erneut die Pilgerroute – von Beigang zum Fengtian-Tempel (奉天宮) in Xingang, Chiayi. Diese Veränderung schuf unerwartet Taiwans einzigartige „300-Kilometer-Pilgerroute“:
 
-**Die Route der Dajia-Mazu-Prozession**: Von Dajia (Taichung) über Changhua und Yunlin bis nach Xingang (Chiayi). Die Prozession dauert neun Tage und acht Nächte, durchquert 21 Gemeinden in vier Landkreisen/Städten und führt an fast hundert Tempeln vorbei.
+**Route der Dajia-Mazu-Pilgerfahrt**: Taichung Dajia → Changhua → Yunlin → Chiayi Xingang, neun Tage und acht Nächte, durchquert 4 Landkreise/Städte und 21 Gemeinden, passiert fast 100 Tempel.
 
-### Von 3.000 auf 2 Millionen Menschen: Das moderne Pilger-Boom
+### Von 3.000 auf 2 Millionen: Der moderne Aufschwung der Pilgerfahrt
 
-- **1730–1895**: Übersee-Pilgerfahrt, im Umfang von einigen hundert Personen.
-- **1900–1988**: Landroute nach Beigang, mit zehntausenden Teilnehmern.
-- **Nach 1988**: Die Xingang-Route, die jährlich rund 2 Millionen Menschen anzieht.
+- **1730–1895**: Übersee-Pilgerfahrt, Umfang von einigen hundert Personen
+- **1900–1988**: Landpilgerfahrt nach Beigang, Zehntausende Teilnehmer
+- **Nach 1988**: Xingang-Route, zieht jährlich 2 Millionen Teilnehmer an
 
-Im Jahr 2008 ernannte das Innenministerium die Dajia-Mazu-Prozession zu einem bedeutenden nationalen immateriellen Kulturgut. Der Discovery Channel bezeichnete sie als eines der „drei größten religiösen Ereignisse der Welt“ (neben der Weihnachtsmesse im Vatikan und der islamischen Pilgerfahrt nach Mekka).
+2008 wurde die Dajia-Mazu-Pilgerfahrt als wichtiges immaterielles Kulturerbe von nationaler Bedeutung eingestuft. Discovery Channel bezeichnete sie als „eine der drei größten religiösen Veranstaltungen der Welt“ (neben der Weihnachtsmesse im Vatikan und der islamischen Hadsch nach Mekka).
 
 > **💡 Wussten Sie schon?**
-> Die Pilgerfahrt der Baishatun-Mazu ist noch mysteriöser: Es gibt keine feste Route; der Weg wird vollständig durch „Anweisungen der Mazu“ bestimmt.
-> Diese Form der „göttlichen Navigation“ zieht eine große Anzahl junger Menschen an, wodurch die Teilnehmerzahl in 20 Jahren von 3.000 auf 100.000 Personen angewachsen ist.
+> Die Baishatun-Mazu-Pilgerfahrt ist noch mysteriöser: Sie hat keine feste Route, der Weg wird vollständig nach „Mazus Anweisungen“ (「媽祖指示」) bestimmt.
+> Diese „göttliche Navigation“ (「神意導航」) zog große Mengen junger Menschen an, in 20 Jahren von 3.000 auf 100.000 Teilnehmer angewachsen.
 
 ## Die drei Mondkalender-Feste in Taiwan: Eine Mischung aus Tradition und Moderne
 

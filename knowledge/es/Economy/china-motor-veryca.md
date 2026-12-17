@@ -1,15 +1,15 @@
 ---
-title: 'CMC Veryca: el pilar que sostiene la economía de Taiwán, el "coche para hacerse rico"'
-description: 'Desde el "Varica" de desarrollo propio en 1988 hasta el "Veryca" que dominó el mercado de vehículos comerciales ligeros durante veinte años: ¿cómo transformó CMC el Minicab japonés en el pilar económico más familiar de las calles y callejones de Taiwán?'
+title: 'CMC Lingvis: El vehículo de carga que sostiene la economía de Taiwán'
+description: 'La genealogía de los vehículos comerciales de CMC comenzó en 1978 con la producción nacional del tercer modelo Minicab, el "Baili". En 1988, CMC invirtió NT$1.4 mil millones en el desarrollo independiente del "Willy", logrando una cuota de mercado del 80% en solo tres años. En el año 2000, Lingvis tomó el relevo, dominando durante mucho tiempo el mercado de vehículos comerciales ligeros; no fue hasta 2022 que la llegada del Toyota Town Ace rompió el monopolio de dos décadas de Lingvis, obligando a la marca a acelerar su renovación. En 2024, tras una remodelación profunda, renace bajo el nombre J Space, con una potencia incrementada a 107 CV e integrando por primera vez un sistema de asistencia al conductor de Nivel 2.'
 date: 2026-06-01
 category: 'Economy'
 tags:
   [
     'CMC',
-    'vehículos comerciales',
-    'economía de Taiwán',
-    'industria automotriz',
-    'coche para hacerse rico',
+    'Vehículos comerciales',
+    'Economía de Taiwán',
+    'Industria automotriz',
+    'Vehículo de carga',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-05T00:25:12+08:00'
+translatedAt: '2026-12-17T02:43:53.222807+00:00'
 ---
 
 > **Resumen en 30 segundos:**

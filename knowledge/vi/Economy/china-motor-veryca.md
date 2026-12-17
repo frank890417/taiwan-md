@@ -1,15 +1,15 @@
 ---
-title: 'Trung Hoa Lợi: Chiếc xe "phát tài" nâng đỡ kinh tế Đài Loan'
-description: 'Từ "Vị Lợi" tự chủ nghiên phát năm 1988 đến "Lợi Lợi" thống trị thị trường xe thương mại nhẹ suốt hai thập kỷ, Công ty Ô tô Trung Hoa đã bản địa hóa Minicab của Nhật Bản như thế nào, biến nó thành trụ cột kinh tế quen thuộc nhất trên khắp phố xá Đài Loan?'
+title: 'CMC Lingvis: Chiếc xe chở tài lộc chống đỡ nền kinh tế Đài Loan'
+description: 'Gia phả dòng xe thương mại của CMC bắt đầu từ mẫu "Baili" - thế hệ Minicab thứ ba được nội địa hóa vào năm 1978; năm 1988, CMC đã chi 1,4 tỷ NT$ để tự nghiên cứu và phát triển dòng "Welly", chiếm lĩnh 80% thị phần chỉ sau ba năm ra mắt. Đến năm 2000, Lingvis tiếp nối sứ mệnh, thống trị thị trường xe thương mại hạng nhẹ trong thời gian dài; cho đến khi Toyota Town Ace xuất hiện mạnh mẽ vào năm 2022, phá vỡ vị thế độc tôn suốt hai thập kỷ của Lingvis, buộc dòng xe này phải đẩy nhanh quá trình cải tiến. Năm 2024, phiên bản đại tu tái sinh với tên gọi J Space, công suất tăng lên 107 mã lực và lần đầu tiên được trang bị hệ thống hỗ trợ lái tự động Level 2.'
 date: 2026-06-01
 category: 'Economy'
 tags:
   [
-    'Công ty Ô tô Trung Hoa',
-    'xe thương mại',
-    'kinh tế Đài Loan',
-    'công nghiệp ô tô',
-    'xe phát tài',
+    'CMC',
+    'Xe thương mại',
+    'Kinh tế Đài Loan',
+    'Công nghiệp ô tô',
+    'Xe chở hàng',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-05T00:25:20+08:00'
+translatedAt: '2026-12-17T02:41:16.017201+00:00'
 ---
 
 > **Tóm tắt 30 giây:**

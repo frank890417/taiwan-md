@@ -1,14 +1,14 @@
 ---
-title: 'Taiwan Tea Ceremony and Aesthetic Living'
-description: "A bug's bite producing honey fragrance, a democratic movement held in a Japanese wooden house, a pearl milk tea conquering global markets — how Taiwan used 150 years to transform tea from colonial export to a complete philosophy of living"
+title: 'Taiwanese Tea Culture and Life Aesthetics'
+description: 'In 1867, Scottish merchant John Dodd opened a tea shop in Bangka (Mengjia), exporting "Formosa Oolong" to New York; tea quickly became the largest export of Qing-era Taiwan. Oriental Beauty tea develops its honey fragrance due to bites from the small green leafhopper; in 1855, Lin Fengchi brought Qingxin Oolong tea seedlings from the Wuyi Mountains and planted them on Dongding (Frozen Summit) in Lugu, giving rise to Dongding Oolong. In the 1950s, the living room of Zhou Dewei''s Japanese-style dormitory became a liberal salon; in 1981, Zhou Yu transformed it into the Wistaria Tea House. As of 2023, Taiwanese oolong still accounts for about 20% of global production.'
 date: 2026-03-25
 category: 'Culture'
 tags:
   [
-    'tea culture',
-    'tea ceremony',
-    'aesthetic living',
-    'Oriental Beauty',
+    'Tea Culture',
+    'Tea Ceremony',
+    'Life Aesthetics',
+    'Oriental Beauty Tea',
     'Wistaria Tea House',
   ]
 subcategory: '工藝與美學'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-06-16T17:19:04Z'
+translatedAt: '2026-12-17T02:33:32.648516+00:00'
 ---
 
 # Taiwan Tea Ceremony and Aesthetic Living

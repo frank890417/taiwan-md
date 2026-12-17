@@ -1,16 +1,16 @@
 ---
-title: 'El problema de la colisión entre aves y ventanas en Taiwán: el asesino urbano invisible'
-description: 'Un análisis profundo de la situación actual, los principios científicos, los efectos estacionales y los casos de prevención de las muertes de aves taiwanesas al chocar contra vidrios, analizando el progreso normativo hacia edificios amigables con las aves.'
+title: 'El problema de las colisiones de aves contra ventanas en Taiwán: el asesino urbano invisible'
+description: 'En los informes de muertes de aves silvestres en Taiwán por impactos contra cristales de edificios, el ave de coloración variable (white-throated motmot) representa el 17.67%, siendo la más frecuente, seguida por la paloma de alas verdes con un 9.59%, el gorrión con un 5.34%, la tórtola de collar con un 5.29% y el águila de cresta blanca. Los picos ocurren durante las migraciones de primavera y otoño, así como en verano (de junio a agosto) cuando los juveniles practican el vuelo; el grupo de investigación sobre colisiones contra ventanas de la Universidad Nacional de Taiwán ha registrado más de 300 casos en su campus en los últimos 5 años, señalando que algunos edificios escolares con certificación ecológica se han convertido en puntos críticos debido a sus grandes superficies acristaladas. El Instituto de Investigación de Edificios del Ministerio del Interior prevé incluir diseños de protección contra colisiones amigables con las aves en los indicadores de evaluación de edificios ecológicos para el año 2026.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Colisión-ventana',
-    'conservación-aves',
-    'arquitectura-ecológica',
-    'ciencia-ciudadana',
-    'Sociedad-de-Aves-Rapaces-de-Taiwán',
-    'construcción-verde',
+    'colisión contra ventanas',
+    'conservación de aves',
+    'arquitectura ecológica',
+    'ciencia ciudadana',
+    'Sociedad de Investigación de Rapaces de Taiwán',
+    'edificios ecológicos',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-08T00:42:49+08:00'
+translatedAt: '2026-12-17T02:46:09.177250+00:00'
 ---
 
 > **Resumen de 30 segundos**

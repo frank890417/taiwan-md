@@ -1,16 +1,16 @@
 ---
-title: 'Transformação e modernização industrial de Taiwan: de potência manufatureira a potência inovadora'
-description: 'A estrutura industrial de Taiwan passou de intensiva em mão de obra para intensiva em conhecimento, impulsionando a modernização da manufatura tradicional e o desenvolvimento de indústrias emergentes através de políticas como o plano 5+2 de inovação industrial e as 6 indústrias estratégicas nucleares.'
+title: 'Transformação e Upgrade Industrial de Taiwan: De uma Potência de Manufatura a uma Nação de Inovação'
+description: 'Após a guerra, Taiwan passou da agricultura para a economia do conhecimento: entre 1950 e 1965, recebeu cerca de US$ 1,5 bilhão em ajuda dos EUA; em 1966, estabeleceu a Zona de Processamento de Exportação de Kaohsiung, a primeira do mundo; entre 1974 e 1979, promoveu os Dez Grandes Projetos de Infraestrutura; em 1980, foi fundado o Parque Científico de Hsinchu; e em 1987, a TSMC foi criada. Em 2016, o governo lançou o Plano de Inovação Industrial 5+2 e, em 2020, propôs as 6 Principais Indústrias Estratégicas. Em 2024, a TSMC detém mais de 60% da participação global na fabricação de wafers, enquanto a MediaTek possui mais de 30% do mercado de chips para celulares; o governo também estabeleceu a meta de que os gastos em P&D alcancem 4% do PIB até 2030.'
 date: 2026-03-19
 category: 'Economy'
 tags:
   [
     'Economia',
-    'Política industrial',
-    'Transformação e modernização',
+    'Política Industrial',
+    'Transformação e Upgrade',
     'Inovação',
-    'Indústria manufatureira',
-    'Alta tecnologia',
+    'Manufatura',
+    'Alta Tecnologia',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T08:06:54.848424+00:00'
+translatedAt: '2026-12-17T02:10:55.449420+00:00'
 ---
 
 # Transformação e modernização industrial de Taiwan: de potência manufatureira a potência inovadora

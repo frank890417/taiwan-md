@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan’s YouTuber Industry and Culture: From Tsai A-ga to Chi Hsuan, the Digital Cultural Evolution of an Island'
-description: "How did a creator who began with magic become Taiwan's first YouTuber with ten million subscribers? Behind this milestone lies the full story of Taiwan's online video culture evolving from local entertainment into international cultural export"
+title: "Taiwan's YouTuber Industry and Culture: From Tsai A-ga to Chi Hsuan, an Island's Digital Cultural Evolution"
+description: 'In 2008, Tsai A-ga began uploading videos about current affairs in Taiwan; in 2014, he became Taiwan''s first YouTuber with one million subscribers. In 2017, This Group of People surpassed two million subscribers; in 2019, the Walk Bell Awards were held for the first time. On March 9, 2024, Wu Chi-hsuan''s "Chi Hsuan Tricking" channel became Taiwan''s first channel with ten million subscribers, and by 2023, cumulative views had exceeded 2.5 billion. YouTube reaches over 95% of internet users in Taiwan, but creators'' advertising revenue accounts for only 20–40% of total income; they generally turn to sponsored content and personal brand management. In 2023, VTubers occupied 42 spots on Taiwan''s Super Chat top 100 list, accounting for 38% of the total amount.'
 date: 2026-03-23
 category: 'Culture'
 tags:
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-04T13:55:13.930719+00:00'
+translatedAt: '2026-12-17T02:36:40.126239+00:00'
 ---
 
 > **30-second overview:** In March 2024, the Taiwanese magic YouTuber “Chi Hsuan Tricking” became the first creator in Taiwan to reach ten million subscribers, marking the evolution of Taiwanese YouTube culture from Tsai A-ga’s 2008 pro-Taiwan current-affairs videos into an internationally competitive content-export platform. YouTube reaches more than 95% of internet users in Taiwan, while short-form video, or Shorts, now accounts for more than 75% of viewing time. Creators are entering a period of transition from pure video production toward branding and diversified monetization.

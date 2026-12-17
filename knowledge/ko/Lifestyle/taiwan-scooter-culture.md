@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:e1d91488820e4397'
-sourceBodyHash: 'sha256:886de6746d5357e2'
-translatedAt: '2026-12-16T11:08:10.913828+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:ff83bac329b1d058'
+sourceBodyHash: 'sha256:def6d4350630584a'
+translatedAt: '2026-12-17T02:28:34.266235+00:00'
 ---
 
 # 타이완의 스쿠터 문화
@@ -96,15 +96,15 @@ translatedAt: '2026-12-16T11:08:10.913828+00:00'
 
 이는 타이완 전기 스쿠터 혁명의 가장 예상치 못한 장이다. Fast Company로부터 '아시아 태평양에서 가장 혁신적인 기업 1위'로 선정되고, MIT 테크놀로지 리뷰의 기후 기술 관찰 명단에 오른 기업의 창업자가 정작 그가 가장 필요할 때 떠나버린 것이다.
 
-## 배터리 교환 스테이션 이외의 전장
+## 배터리 교환소 밖의 전장
 
-고고로(Gogoro)가 타이완의 유일한 전기 스쿠터 선택지는 아니다. 고고로는 배터리 교환 플랫폼을 타 제조사에 개방했으며, 야마하(Yamaha)는 EC-05를, 혼다(SYM)는 Ai 시리즈를 출시했고, PGO와 중화자동차(CMC)의 eMOVING도 합류했다. 하지만 광양(KYMCO)은 다른 길을 택했다.
+고고로는 타이완의 유일한 전기 이륜차 옵션이 아니다. 고고로는 배터리 교환 플랫폼을 다른 제조사에 개방했고, 야마하는 EC-05를, 킴코는 Ai 시리즈를, PGO와 중화자동차의 eMOVING도 합류했다. 하지만 광양은 다른 길을 택했다.
 
-광양은 고고로 진영에 합류하는 대신 자체적인 Ionex 배터리 교환 시스템을 출시했다. 산양(SYM) 또한 상황을 관망하고 있다. 두 로컬 거대 기업의 태도는 명확하다. 전동화는 필연적이지만, 반드시 타사의 플랫폼을 사용할 필요는 없다는 것이다.
+광양은 자체 Ionex 배터리 교환 시스템을 출시해 고고로 진영에 합류하지 않았다. 산양도 관망 중이다. 두 토종 거대 기업의 태도는 명확하다: 전동화는 필연적이지만, 반드시 남의 플랫폼을 써야 하는 것은 아니다.
 
-정부의 추진력도 강력하다. 구매 보조금은 중앙 정부와 지방 정부를 합쳐 최대 NT$30,000에 달하며, 전기 스쿠터는 면허세가 면제되고 주차 혜택도 제공된다. 하지만 산업계의 압박 속에 2035년 내연기관 스쿠터 판매를 전면 금지하겠다는 목표는 '확정'에서 '방향성'으로 바뀌었다.
+정부의 추진력도 크다. 구매 보조금은 중앙정부와 지방정부 합산 최고 NT$30,000에 달하며, 전기 이륜차는 번호판세가 면제되고 주차 혜택도 있다. 하지만 2035년 내연기관 이륜차 전면 판매 금지는 산업계 압력 아래 '확정'에서 '방향'으로 바뀌었다.
 
-현실은 이렇다. 2025년 타이완 전역에 새로 등록된 70만 대의 스쿠터 중 전기차 비중은 여전히 성장 중이지만, 아직 압도적인 우위를 점하지는 못했다. 도시 외곽 지역에서는 충전(또는 배터리 교환) 인프라가 여전히 부족하다. 읍·면 단위의 스쿠터 수리점 사장님들은 카뷰레터를 수리하는 데는 익숙하지만, 진단 케이블을 연결하는 데는 익숙하지 않다. 산업 전환은 단순히 기술적인 문제만이 아니라, 약 2만 개에 달하는 스쿠터 수리점들의 생계가 걸린 문제이다.
+현실은 이렇다: 2025년 타이완 전역 신규 등록 70만 대 중 전기차 비중은 여전히 성장 중이지만, 아직 압도적 우위를 점하지 못했다. 충전(또는 배터리 교환) 인프라는 도시 밖에서 여전히 부족하다. 읍면의 이륜차 정비소 사장들은 카뷰레터 수리에 익숙할 뿐, 진단 케이블 연결에는 익숙하지 않다. 산업 전환은 단순한 기술 문제가 아니라, 약 2만 개의 이륜차 정비소(2021년 공업국 자료)의 생계 문제다.
 
 ## 스쿠터 수리점의 아저씨들
 
@@ -136,15 +136,15 @@ translatedAt: '2026-12-16T11:08:10.913828+00:00'
 
 1961년, 신주 후커우의 그 공장에서 생산된 첫 번째 스쿠터가 타이완의 도로를 달렸다. 65년이 지난 지금도 1,400만 대의 스쿠터는 이 섬의 모든 골목을 누비고 있다. 엔진 소리는 점차 모터의 윙윙거리는 소리로 변해가고 있지만, 좁은 골목을 파고드는 그 에너지(조급하고, 실용적이며, 멈출 수 없는)는 여전히 그대로이다.
 
-## 참고 자료
+## 참고자료
 
-- [Focus Taiwan: Yamaha Motor Taiwan becomes wholly owned by Japanese parent (2026-01-11)](https://focustaiwan.tw/business/202601110008)
-- [Focus Taiwan: Legislature approves stricter penalties for traffic violations (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
-- [Wikipedia: Gogoro — founding, funding, GoStation network, Horace Luke resignation](https://en.wikipedia.org/wiki/Gogoro)
-- [Wikipedia: KYMCO — founding 1963, production volume, BMW partnership](https://en.wikipedia.org/wiki/KYMCO)
-- [Wikipedia: Sanyang Motor — founding 1954, Honda partnership, first motorcycle in Taiwan](https://en.wikipedia.org/wiki/SYM_Motors)
-- [Wikipedia: Horace Luke — Xbox, HTC, Gogoro founding](https://en.wikipedia.org/wiki/Horace_Luke)
-- [Gogoro official: About page — mission, awards (Fast Company #1 Asia Pacific, MIT Tech Review)](https://www.gogoro.com/about/)
-- [교통부 통계조회망 — 이륜차 등록 수](https://stat.motc.gov.tw/)
-- [타이완 자동차공업협동조합](http://www.ttvma.org.tw/)
-- [입법원 입법자문센터: 전기 이륜차 비중 매년 증가, 전통 이륜차 판매점의 전환 및 업그레이드 지도 업무 가속화 필요(공업국 자료 인용, 약 2.01만 개 업체)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [포커스 타이완: 야마하 모터 타이완, 일본 모회사의 완전 자회사로 편입 (2026-01-11)](https://focustaiwan.tw/business/202601110008)
+- [포커스 타이완: 입법원, 교통위반 처벌 강화안 가결 (2025-12-23)](https://focustaiwan.tw/politics/202512230006)
+- [위키피디아: 고고로 — 창업, 투자 유치, 고스테이션 네트워크, 호레이스 루 사임](https://en.wikipedia.org/wiki/Gogoro)
+- [위키피디아: 김코 — 1963년 창업, 생산량, BMW 파트너십](https://en.wikipedia.org/wiki/KYMCO)
+- [위키피디아: 산양 모터 — 1954년 창업, 혼다 파트너십, 타이완 최초의 오토바이](https://en.wikipedia.org/wiki/SYM_Motors)
+- [위키피디아: 호레이스 루 — 엑스박스, HTC, 고고로 창업](https://en.wikipedia.org/wiki/Horace_Luke)
+- [고고로 공식: 소개 페이지 — 미션, 수상 내역 (패스트 컴퍼니 아시아태평양 1위, MIT 테크 리뷰)](https://www.gogoro.com/about/)
+- [교통부 통계조회망 — 이륜차 등록 대수](https://stat.motc.gov.tw/)
+- [타이완구 차량공업 동업공회](http://www.ttvma.org.tw/)
+- [입법원 예산센터 (2021년 11월): 전기 이륜차 비중 매년 증가, 전통 이륜차 매장 전환 업그레이드 지도 업무 가속화 필요 (공업국 자료 인용 약 2.01만 개소)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

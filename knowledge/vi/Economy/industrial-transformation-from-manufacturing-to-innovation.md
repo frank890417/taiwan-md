@@ -1,16 +1,16 @@
 ---
-title: 'Đài Loan chuyển đổi công nghiệp: Từ nước sản xuất lớn sang nước sáng tạo mạnh mẽ'
-description: 'Cấu trúc công nghiệp của Đài Loan chuyển từ sản xuất dựa trên lao động sang dựa trên kiến thức, thông qua các chính sách như 5+2 đổi mới công nghiệp và 6 ngành chiến lược cốt lõi, thúc đẩy nâng cấp công nghiệp truyền thống và phát triển ngành mới.'
+title: 'Chuyển đổi nâng cấp ngành công nghiệp Đài Loan: Từ cường quốc sản xuất thành cường quốc đổi mới'
+description: 'Sau chiến tranh, Đài Loan chuyển từ nông nghiệp sang kinh tế tri thức: năm 1950-1965 tiếp nhận viện trợ Mỹ khoảng 1,5 tỷ USD, năm 1966 thành lập khu chế xuất gia công đầu tiên trên thế giới là Khu chế xuất Gia công Cao Hưng, năm 1974-1979 thúc đẩy Mười đại công trình, năm 1980 thành lập Khu khoa học Tân Trúc, năm 1987 TSMC (Đài Loan Vi mô) thành lập. Năm 2016 chính phủ triển khai Kế hoạch đổi mới ngành công nghiệp 5+2, năm 2020 đề xuất 6 ngành chiến lược cốt lõi. Năm 2024 TSMC chiếm hơn 60% thị phần sản xuất vi mạch thuê toàn cầu, MediaTek (Liên Phát Ke) chiếm hơn 30% thị phần chip điện thoại di động; chính phủ cũng đặt mục tiêu chi tiêu R&D chiếm 4% GDP vào năm 2030.'
 date: 2026-03-19
 category: 'Economy'
 tags:
   [
-    'kinh tế',
-    'chính sách công nghiệp',
-    'chuyển đổi',
-    'sáng tạo',
-    'sản xuất',
-    'công nghệ cao',
+    'Kinh tế',
+    'Chính sách ngành công nghiệp',
+    'Chuyển đổi nâng cấp',
+    'Đổi mới',
+    'Sản xuất',
+    'Công nghệ cao',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T11:41:39.503799+00:00'
+translatedAt: '2026-12-17T02:53:45.014087+00:00'
 ---
 
 # Đài Loan chuyển đổi công nghiệp: Từ nước sản xuất lớn sang nước sáng tạo mạnh mẽ

@@ -1,6 +1,6 @@
 ---
-title: 'Shanlinxi: How a Waterfall Helped Return a Logging Camp to the Forest'
-description: 'From the "Xidi" logging origins and timber transport in Zhushan, Nantou, to the September 21 earthquake, Songlongyan Waterfall, rhododendrons, and environmental education: how Shanlinxi''s valley relearned to live with water.'
+title: 'Shanlinxi: How a Waterfall Brought a Logging Camp Back to the Forest'
+description: 'Located in Zhushan Township, Nantou County, at an altitude of approximately 1,600 to 1,800 meters, Shanlinxi stretches along both sides of the Jiazo Liao Creek. Formerly a logging camp, logging operations ceased in 1963, and the 17-kilometer road from Xitou to Shanlinxi was completed in 1980. The 1999 Jiji earthquake severed the only access road, causing the park to close until it reopened in 2003. A Nature Education Center was established in 2011, and it received certification as an environmental education facility in 2012. The Qinglong Waterfall features a drop of 116 meters, with a forest boardwalk spanning approximately 1,800 meters.'
 date: 2026-08-15
 category: 'Nature'
 tags:
@@ -23,10 +23,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-04T14:46:30.854628+00:00'
+translatedAt: '2026-12-17T02:13:32.361177+00:00'
 ---
 
 ![Shanlinxi Forest and Valley Landscape](/article-images/nature/sun-link-sea-forest-valley.webp)

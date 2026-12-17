@@ -1,9 +1,9 @@
 ---
-title: '신주 도성황묘: 신명이 먼저, 관아가 나중인 죽첨 도시의 중심'
-description: '1748년 준공된 신주 도성황묘는 1756년 완공된 담수청사보다 앞섰으며, 단지 한 고적을 보존하는 것을 넘어 관아, 제전, 공예와 신주 사람들의 도시 기억을 같은 묘정 위에 겹쳐 놓았다.'
+title: '신주 도성황묘: 신이 먼저 있고 관청이 나중에 들어선 주챤의 도시 중심지'
+description: '1747년 담수동지 증열영이 청치의 소재지를 주챤으로 옮기기로 결정하고 사당 건립을 제창함에 따라, 1748년에 성황묘가 완공되었습니다. 이는 1756년에 완공된 담수청 관서보다 앞선 것입니다. 신주 성황의 위계는 행정 구역 조정에 따라 변하였으며, 1889년 전후로 대만 유일의 도성황묘가 되었습니다. 1924년부터 1926년 사이 정조기가 주도하여 중수하였으며, 왕익순의 목공예와 신아구의 석조 예술이 남아 있습니다. 1985년에 고적으로 지정되었고, 2009년에는 주챤 중원 성황 제전이 민속으로 등록되었습니다. 7월 15일 어명을 받들어 행하는 순례 노선은 약 7~8km에 달합니다.'
 date: 2026-08-24
 category: 'Culture'
-tags: ['신주', '성황', '사찰', '죽첨', '문화자산']
+tags: ['신주', '성황', '사당', '주챤', '문화유산']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-08T15:54:37+08:00'
+translatedAt: '2026-12-17T02:22:14.882977+00:00'
 ---
 
 ## 30초 개요

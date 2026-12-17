@@ -1,14 +1,14 @@
 ---
-title: 'Nomes de feira'
-description: 'Se você gritar "Shufen" ou "Jiahao" nas ruas de Taiwan, quantas pessoas virariam a cabeça? Esses nomes são um microcosmo da sociedade taiwanesa, registrando a imaginação coletiva de diferentes gerações sobre o que é uma "vida boa".'
+title: 'Nomes de Mercado Comuns'
+description: 'Uma análise estatística nacional de nomes realizada pelo Ministério do Interior mostra que Shufen lidera entre os nomes femininos comuns, com 31.879 pessoas; "Jiahao" e "Shufen" ocupam o topo dos rankings masculino e feminino por mais de dez anos. Entre as décadas de 1960 e 1970, nomes como Shufen e Zhiming eram populares; entre 1980 e 1995, foram dominados por Yating e Yijun; após 2010, a tendência mudou para nomes com estilo de romance fantástico, como Cheng''en, Yongqing e Ziqing. Em 2023, pela primeira vez, foram estatisticados os nomes redobrados, totalizando mais de 60 mil pessoas em Taiwan, sendo Binbin o mais comum para homens e Tingting para mulheres; em março de 2021, uma promoção do Sushiro causou o caos do "Incidente do Salmão", levando 331 pessoas a mudarem seus nomes para "Salmão".'
 date: 2026-04-19
 category: 'Culture'
 tags:
   [
-    'Cultura social',
+    'Cultura Social',
     'Ministério do Interior',
-    'Cultura de nomes',
-    'Caos do salmão',
+    'Cultura de Nomes',
+    'Incidente do Salmão',
     'Shufen',
     'Jiahao',
     'Yating',
@@ -23,10 +23,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/菜市場名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:b43b81907a3c86ea'
 sourceBodyHash: 'sha256:cf68717b49d8561a'
-translatedAt: '2026-11-19T10:11:41.803224+00:00'
+translatedAt: '2026-12-17T02:47:44.760749+00:00'
 ---
 
 # Nomes de feira
