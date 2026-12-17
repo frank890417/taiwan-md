@@ -1,28 +1,28 @@
 {
-  "totalArticles": 16886,
+  "totalArticles": 17089,
   "totalCategories": 15,
-  "estimatedContributors": 86,
-  "totalTags": 9301,
+  "estimatedContributors": 87,
+  "totalTags": 9417,
   "categories": [
     {
       "name": "people",
-      "count": 4073
+      "count": 4143
     },
     {
       "name": "society",
-      "count": 1794
+      "count": 1801
     },
     {
       "name": "culture",
-      "count": 1740
+      "count": 1751
     },
     {
       "name": "history",
-      "count": 1627
+      "count": 1679
     },
     {
       "name": "economy",
-      "count": 1247
+      "count": 1266
     },
     {
       "name": "food",
@@ -34,27 +34,27 @@
     },
     {
       "name": "technology",
-      "count": 973
+      "count": 988
     },
     {
       "name": "lifestyle",
-      "count": 793
+      "count": 805
     },
     {
       "name": "art",
-      "count": 688
+      "count": 693
     },
     {
       "name": "nature",
-      "count": 546
+      "count": 548
     },
     {
       "name": "music",
-      "count": 494
+      "count": 500
     },
     {
       "name": "politics",
-      "count": 378
+      "count": 382
     },
     {
       "name": "about",
@@ -76,7 +76,7 @@
     },
     {
       "name": "YouTuber",
-      "count": 47
+      "count": 48
     },
     {
       "name": "Economy",
@@ -104,7 +104,7 @@
     },
     {
       "name": "文化",
-      "count": 25
+      "count": 26
     },
     {
       "name": "建築",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1298,
-    "hi": 1297,
-    "ko": 1299,
-    "en": 1299,
-    "pt": 1299,
-    "ja": 1297,
-    "vi": 1299,
-    "de": 1298,
-    "fr": 1299,
-    "ru": 1293,
-    "zh-TW": 1311,
-    "id": 1298,
-    "ar": 1299
+    "es": 1304,
+    "hi": 1302,
+    "ko": 1306,
+    "en": 1304,
+    "pt": 1303,
+    "ja": 1302,
+    "vi": 1301,
+    "de": 1303,
+    "fr": 1304,
+    "ru": 1300,
+    "zh-TW": 1455,
+    "id": 1301,
+    "ar": 1304
   },
-  "lastUpdated": "2026-12-16T22:06:01.455Z",
-  "stars": 1304,
+  "lastUpdated": "2026-12-17T22:05:39.898Z",
+  "stars": 1305,
   "forks": 200,
-  "zhPages": 1309,
+  "zhPages": 1453,
   "languagePages": {
-    "zh-TW": 1309,
-    "en": 1299,
-    "ja": 1297,
-    "ko": 1299,
-    "es": 1298,
-    "fr": 1299,
-    "vi": 1299,
-    "id": 1298,
-    "pt": 1299,
-    "hi": 1297,
-    "ar": 1299,
-    "ru": 1293,
-    "de": 1298
+    "zh-TW": 1453,
+    "en": 1304,
+    "ja": 1302,
+    "ko": 1306,
+    "es": 1304,
+    "fr": 1304,
+    "vi": 1301,
+    "id": 1301,
+    "pt": 1303,
+    "hi": 1302,
+    "ar": 1304,
+    "ru": 1300,
+    "de": 1303
   },
-  "enPages": 1299,
-  "totalPages": 1309
+  "enPages": 1304,
+  "totalPages": 1453
 }

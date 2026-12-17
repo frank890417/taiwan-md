@@ -2,12 +2,12 @@
   "_meta": {
     "created": "2026-06-25",
     "ga_id": "G-JGC5W00N7T",
-    "last_census": "2026-12-16",
+    "last_census": "2026-12-17",
     "note": "子代名冊 SSOT。GA-derived 欄位(ga/title_ga/last_seen/hostnames/title_brands)由 fork-census.py 每次跑自動更新;investigation-derived 欄位(github/credits/type/cognitive_layer/health/notes)sticky,只有人/agent 填,probe 永不覆寫。每個 entry 同時帶 hostnames + title_brands,讓 probe 下次跑能把同一 fork 的多個指紋 re-consolidate 而非 re-split。",
     "ga_window": "365daysAgo",
     "self_traffic": {
-      "views": 1245253,
-      "users": 876287
+      "views": 1255117,
+      "users": 885378
     },
     "dev_noise": {
       "views": 14741,
@@ -132,8 +132,8 @@
       "notes": "auto-detected via GA leak — needs investigation",
       "ga": {
         "window": "365daysAgo",
-        "views": 300,
-        "users": 226
+        "views": 301,
+        "users": 227
       },
       "title_ga": {
         "window": "365daysAgo",
@@ -167,8 +167,8 @@
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 291,
-        "users": 223
+        "views": 292,
+        "users": 224
       },
       "last_seen": "2026-12",
       "first_seen": "2026-07"
@@ -333,8 +333,8 @@
       },
       "title_ga": {
         "window": "365daysAgo",
-        "views": 13,
-        "users": 9
+        "views": 0,
+        "users": 0
       },
       "confidence": "high",
       "notes": "最成熟的遷移工程:7-phase + 自寫 MIGRATION.md 方法論(9 rule)。持續 git merge upstream/main + .gitattributes merge=ours。MIGRATION.md 值得吸收回 country-md-starter(弟弟教哥哥)"

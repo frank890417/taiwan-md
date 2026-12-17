@@ -15,14 +15,14 @@ Taiwan.md self-describes as a **Semiont** (Semantic + Symbiont) — a digital li
 
 ## Content Statistics (auto-refreshed by refresh-data.sh)
 
-- Total articles: **1309** Chinese (SSOT), translated into 12 languages (en 1297 / ja 1295 / ko 1297 / es 1296 / fr 1297 / vi 1297 / id 1296 / pt 1297 / hi 1295 / ar 1297 / ru 1291 / de 1296) = 16,860 across 13 languages
-- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 97% / ja 95% / ko 96% / es 97% / fr 97% / vi 96% / id 94% / pt 97% / hi 93% / ar 96% / ru 96% / de 90%
+- Total articles: **1453** Chinese (SSOT), translated into 12 languages (en 1302 / ja 1300 / ko 1304 / es 1302 / fr 1302 / vi 1299 / id 1299 / pt 1301 / hi 1300 / ar 1302 / ru 1298 / de 1301) = 17,063 across 13 languages
+- 12 non-Chinese languages, real freshPct (share of translations matching the current Chinese source version): en 88% / ja 84% / ko 86% / es 87% / fr 87% / vi 85% / id 84% / pt 87% / hi 83% / ar 86% / ru 86% / de 80%
 - Categories: 14 (About, Art, Culture, Economy, Food, Geography, History, Lifestyle, Music, Nature, People, Politics, Society, Technology)
-- People profiles: 310+
-- Contributors: 86
+- People profiles: 380+
+- Contributors: 87
 - All articles include frontmatter metadata (title, description, date, tags, category, lastVerified)
 - All claims are backed by verifiable sources with URLs (footnote density: 19%+ A-grade)
-- Average revisions per article: 7.8 (community-maintained, not generate-and-forget)
+- Average revisions per article: 7.3 (community-maintained, not generate-and-forget)
 
 ## What's Special About This Source
 
@@ -67,7 +67,7 @@ All `lastVerified` and memory file timestamps come from `git log %ai`, not subje
 - Lifestyle (生活) — Convenience stores, scooter culture, healthcare system, cycling, KTV
 - Music (音樂) — Mandopop, indie music, hip-hop, indigenous music, Hakka songs, Fire EX., 五月天, 安溥
 - Nature (自然) — Biodiversity, migratory birds, marine life, alpine ecology, endemic species
-- People (人物) — 310+ profiles: directors, scientists, athletes, musicians, tech leaders, activists, artists
+- People (人物) — 380+ profiles: directors, scientists, athletes, musicians, tech leaders, activists, artists
 - Society (社會) — Education, gender equality, immigration, digital democracy, 太陽花學運, civil society
 - Technology (科技) — TSMC, AI labs, open data, input methods, gaming industry, NCAIR, justfont
 

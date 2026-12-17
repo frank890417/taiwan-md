@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "generator": "scripts/tools/article-census.py",
-  "head": "55231f478",
+  "head": "9c4dfecac",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1309,
+  "n": 1453,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-19",
-      "end": "2026-12-17",
+      "start": "2026-11-20",
+      "end": "2026-12-18",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,49 +38,49 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 8, "C": 866, "D": 219 },
-  "curation_counts": { "none": 141, "incubating": 1165, "verified": 3 },
-  "curation_reason_counts": { "none": 457, "unverified": 596, "thin": 112 },
-  "cover_counts": { "local": 443, "none": 866 },
-  "c_subtypes": { "C3": 754, "C2": 101, "C1": 11 },
+  "tier_counts": { "A": 5, "B": 11, "C": 887, "D": 219 },
+  "curation_counts": { "none": 141, "incubating": 1309, "verified": 3 },
+  "curation_reason_counts": { "none": 601, "unverified": 596, "thin": 112 },
+  "cover_counts": { "local": 566, "none": 887 },
+  "c_subtypes": { "C3": 771, "C2": 101, "C1": 15 },
   "distribution": {
     "all": {
-      "n": 1300,
+      "n": 1444,
       "cjk": {
-        "p5": 1272,
-        "p10": 1518,
-        "p25": 2093,
-        "p33": 2490,
-        "p50": 3311,
-        "p75": 4700,
-        "p90": 5989,
-        "n": 1300,
-        "mean": 3617.0
+        "p5": 1298,
+        "p10": 1566,
+        "p25": 2248,
+        "p33": 2649,
+        "p50": 3588,
+        "p75": 4744,
+        "p90": 5792,
+        "n": 1444,
+        "mean": 3716.4
       },
       "fn_defs": {
         "p5": 0,
         "p10": 1,
-        "p25": 7,
-        "p33": 9,
-        "p50": 12,
-        "p75": 20,
-        "p90": 36,
-        "n": 1300,
-        "mean": 16.2
+        "p25": 8,
+        "p33": 10,
+        "p50": 13,
+        "p75": 19,
+        "p90": 33,
+        "n": 1444,
+        "mean": 16.0
       }
     },
     "walked_rewrite": {
-      "n": 426,
+      "n": 427,
       "cjk": {
-        "p5": 1659,
+        "p5": 1644,
         "p10": 2019,
-        "p25": 3110,
+        "p25": 3097,
         "p33": 3657,
         "p50": 4634,
         "p75": 6006,
         "p90": 7335,
-        "n": 426,
-        "mean": 4746.3
+        "n": 427,
+        "mean": 4738.9
       },
       "fn_defs": {
         "p5": 5,
@@ -90,83 +90,83 @@
         "p50": 22,
         "p75": 36,
         "p90": 53,
-        "n": 426,
-        "mean": 26.3
+        "n": 427,
+        "mean": 26.2
       }
     },
     "no_evidence": {
-      "n": 703,
+      "n": 843,
       "cjk": {
-        "p5": 1245,
-        "p10": 1431,
-        "p25": 1883,
-        "p33": 2128,
-        "p50": 2908,
-        "p75": 4214,
-        "p90": 4926,
-        "n": 703,
-        "mean": 3105.4
+        "p5": 1272,
+        "p10": 1480,
+        "p25": 2030,
+        "p33": 2445,
+        "p50": 3338,
+        "p75": 4538,
+        "p90": 4986,
+        "n": 843,
+        "mean": 3359.5
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 2,
-        "p25": 7,
+        "p10": 3,
+        "p25": 8,
         "p33": 9,
-        "p50": 11,
-        "p75": 16,
-        "p90": 21,
-        "n": 703,
-        "mean": 12.1
+        "p50": 12,
+        "p75": 15,
+        "p90": 20,
+        "n": 843,
+        "mean": 12.3
       }
     },
     "incubating": {
-      "n": 1165,
+      "n": 1309,
       "cjk": {
-        "p5": 1253,
-        "p10": 1480,
-        "p25": 2030,
-        "p33": 2461,
-        "p50": 3328,
-        "p75": 4702,
-        "p90": 5997,
-        "n": 1165,
-        "mean": 3615.2
+        "p5": 1280,
+        "p10": 1539,
+        "p25": 2205,
+        "p33": 2651,
+        "p50": 3648,
+        "p75": 4758,
+        "p90": 5779,
+        "n": 1309,
+        "mean": 3725.1
       },
       "fn_defs": {
         "p5": 0,
         "p10": 1,
         "p25": 8,
-        "p33": 9,
-        "p50": 12,
-        "p75": 20,
-        "p90": 36,
-        "n": 1165,
-        "mean": 16.4
+        "p33": 10,
+        "p50": 13,
+        "p75": 19,
+        "p90": 33,
+        "n": 1309,
+        "mean": 16.1
       }
     },
     "recent_45d": {
-      "n": 155,
+      "n": 296,
       "cjk": {
-        "p5": 1170,
-        "p10": 1288,
-        "p25": 2482,
-        "p33": 3160,
-        "p50": 4093,
-        "p75": 4853,
-        "p90": 5444,
-        "n": 155,
-        "mean": 3729.6
+        "p5": 1288,
+        "p10": 2128,
+        "p25": 3806,
+        "p33": 4234,
+        "p50": 4507,
+        "p75": 4830,
+        "p90": 5168,
+        "n": 296,
+        "mean": 4154.2
       },
       "fn_defs": {
-        "p5": 1,
-        "p10": 2,
-        "p25": 11,
+        "p5": 2,
+        "p10": 5,
+        "p25": 12,
         "p33": 13,
-        "p50": 16,
-        "p75": 19,
-        "p90": 24,
-        "n": 155,
-        "mean": 16.4
+        "p50": 14,
+        "p75": 17,
+        "p90": 21,
+        "n": 296,
+        "mean": 14.6
       }
     }
   },
@@ -307,6 +307,17 @@
         "fn": 11
       },
       {
+        "path": "knowledge/People/柏楊.md",
+        "title": "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4142",
+        "cover": "local",
+        "cjk": 4142,
+        "fn": 14
+      },
+      {
         "path": "knowledge/People/楊維哲.md",
         "title": "楊維哲：數學教授先把台語課開出來，爭論才跟上來",
         "category": "People",
@@ -316,6 +327,28 @@
         "cover": "local",
         "cjk": 5989,
         "fn": 37
+      },
+      {
+        "path": "knowledge/People/裴洛西.md",
+        "title": "裴洛西：七小時專機繞過南海，十九小時把台灣推上世界螢幕",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 22、字數 4826",
+        "cover": "local",
+        "cjk": 4826,
+        "fn": 22
+      },
+      {
+        "path": "knowledge/People/謝長廷.md",
+        "title": "謝長廷：替美麗島被告辯護的律師，把愛河閘門打開後走向東京",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 21、字數 4843",
+        "cover": "local",
+        "cjk": 4843,
+        "fn": 21
       }
     ],
     "D": [
@@ -459,7 +492,7 @@
         "curationReason": "unverified",
         "reason": "3 軸弱：腳註 0、零媒體、段落 28 段／中位 45 字",
         "cover": "none",
-        "cjk": 2677,
+        "cjk": 2674,
         "fn": 0
       },
       {
@@ -2735,9 +2768,13 @@
     "knowledge/Culture/國語運動.md",
     "knowledge/Geography/彰化縣.md",
     "knowledge/History/1935新竹臺中地震.md",
+    "knowledge/History/三藩之亂與鄭經西征.md",
     "knowledge/History/制憲國民大會與臺灣代表.md",
+    "knowledge/History/動員戡亂時期.md",
+    "knowledge/History/鄭經與英國東印度公司的商務條約.md",
     "knowledge/History/開山撫番.md",
     "knowledge/People/何欣純.md",
+    "knowledge/People/余清芳.md",
     "knowledge/People/李宗盛.md",
     "knowledge/Politics/歡樂無法黨.md",
     "knowledge/Society/電網韌性.md",
@@ -2849,9 +2886,8 @@
     "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/People/陳樹菊.md",
     "knowledge/Geography/台灣五大地形與地理結構.md",
-    "knowledge/Politics/議員制度.md",
-    "knowledge/People/三毛.md",
     "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
+    "knowledge/Politics/議員制度.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/Food/台灣醬料與調味.md",
     "knowledge/About/台灣官方網站資源.md",
@@ -2877,6 +2913,7 @@
     "knowledge/Art/台灣當代雕塑發展.md",
     "knowledge/Art/台灣策展人與藝術文化建構.md",
     "knowledge/Art/台灣藝術教育與學院發展.md",
+    "knowledge/Art/布袋戲口白與產業.md",
     "knowledge/Art/戰後台灣文學.md",
     "knowledge/Art/戰後台灣現代主義建築群像.md",
     "knowledge/Art/新北市美術館.md",
@@ -3053,6 +3090,7 @@
     "knowledge/Economy/螺絲.md",
     "knowledge/Economy/觀光產業.md",
     "knowledge/Economy/農業科技與精緻農業.md",
+    "knowledge/Economy/麥寮填出來的地.md",
     "knowledge/Food/三峽茶.md",
     "knowledge/Food/台南中西區美食小吃文化.md",
     "knowledge/Food/台灣咖啡文化.md",
@@ -3152,11 +3190,13 @@
     "knowledge/History/圓山大飯店.md",
     "knowledge/History/平埔族.md",
     "knowledge/History/森山松之助與日治州廳建築.md",
+    "knowledge/History/武裝抗日.md",
     "knowledge/History/消失的遊樂園.md",
     "knowledge/History/淡江中學.md",
     "knowledge/History/湖口營區與勝利路記憶.md",
     "knowledge/History/源興牛與牛肉湯的歷史.md",
     "knowledge/History/牡丹社事件.md",
+    "knowledge/History/臺灣印刷史.md",
     "knowledge/History/臺灣民報.md",
     "knowledge/History/荷西明鄭時期.md",
     "knowledge/History/莫拉克風災.md",
@@ -3165,6 +3205,7 @@
     "knowledge/History/道明會在台灣.md",
     "knowledge/History/鄉土文學論戰.md",
     "knowledge/History/阿里山：帝國的林場與高一生的山.md",
+    "knowledge/History/體制內的獨立宣言.md",
     "knowledge/History/鶯歌陶瓷老街.md",
     "knowledge/History/黑蝙蝠中隊.md",
     "knowledge/Lifestyle/LINE.md",
@@ -3195,6 +3236,7 @@
     "knowledge/Lifestyle/急診壅塞.md",
     "knowledge/Lifestyle/手術傷口感染.md",
     "knowledge/Lifestyle/桃園機場.md",
+    "knowledge/Lifestyle/機車待轉區.md",
     "knowledge/Lifestyle/洗腎與透析.md",
     "knowledge/Lifestyle/溫泉文化.md",
     "knowledge/Lifestyle/糖尿病.md",
@@ -3228,7 +3270,9 @@
     "knowledge/Music/當代原住民創作歌手.md",
     "knowledge/Music/茄子蛋.md",
     "knowledge/Music/農村武裝青年.md",
+    "knowledge/Music/那卡西.md",
     "knowledge/Music/陳嫺靜.md",
+    "knowledge/Music/電子花車.md",
     "knowledge/Nature/Palakaw.md",
     "knowledge/Nature/台灣國家公園.md",
     "knowledge/Nature/台灣山岳與登山文化.md",
@@ -3255,13 +3299,17 @@
     "knowledge/Nature/特有種.md",
     "knowledge/Nature/生態多樣性.md",
     "knowledge/Nature/福爾摩沙鳥類學.md",
+    "knowledge/Nature/臺灣夜鷹.md",
     "knowledge/Nature/臺灣的鯨豚.md",
     "knowledge/Nature/蘭嶼生態系.md",
+    "knowledge/Nature/諸羅樹蛙.md",
     "knowledge/Nature/黑面琵鷺.md",
     "knowledge/People/HUR-plus.md",
     "knowledge/People/Hello-Nico.md",
     "knowledge/People/Ray.md",
     "knowledge/People/VH.md",
+    "knowledge/People/三宅清子.md",
+    "knowledge/People/三毛.md",
     "knowledge/People/伍佰.md",
     "knowledge/People/何飛鵬.md",
     "knowledge/People/侯孝賢.md",
@@ -3355,6 +3403,7 @@
     "knowledge/People/沈文程.md",
     "knowledge/People/沈聖博.md",
     "knowledge/People/波特王.md",
+    "knowledge/People/洪騰勝.md",
     "knowledge/People/王冠閎.md",
     "knowledge/People/王大閎.md",
     "knowledge/People/王妃天崩開局穿越整頓霸凌者佀廣洋.md",
@@ -3377,6 +3426,7 @@
     "knowledge/People/蔡健雅.md",
     "knowledge/People/蔡明亮.md",
     "knowledge/People/蔡衍明.md",
+    "knowledge/People/蔡阿信.md",
     "knowledge/People/蔡阿嘎.md",
     "knowledge/People/蔣為文.md",
     "knowledge/People/蕭上農.md",
@@ -3400,6 +3450,7 @@
     "knowledge/People/邵友濂.md",
     "knowledge/People/郭台銘.md",
     "knowledge/People/郭婞淳.md",
+    "knowledge/People/郭廷亮.md",
     "knowledge/People/郭正光.md",
     "knowledge/People/郭泓志.md",
     "knowledge/People/郭金發.md",
@@ -3427,6 +3478,7 @@
     "knowledge/People/陳玉勳.md",
     "knowledge/People/陽岱鋼.md",
     "knowledge/People/韓國瑜.md",
+    "knowledge/People/顏水龍.md",
     "knowledge/People/顏睿軍.md",
     "knowledge/People/高俊明.md",
     "knowledge/People/魏如萱.md",
@@ -3455,6 +3507,7 @@
     "knowledge/Politics/來來來怎麼樣怎麼樣.md",
     "knowledge/Politics/台灣不在籍投票.md",
     "knowledge/Politics/台灣公投制度.md",
+    "knowledge/Politics/婦女保障名額.md",
     "knowledge/Politics/投票權門檻歷史.md",
     "knowledge/Politics/政治獻金透明度.md",
     "knowledge/Politics/村里長制度.md",
@@ -3463,6 +3516,7 @@
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/罷免制度.md",
     "knowledge/Politics/選舉公報.md",
+    "knowledge/Politics/選舉補助款.md",
     "knowledge/Politics/選舉過程.md",
     "knowledge/Politics/韓流.md",
     "knowledge/Society/2026年分科爭議.md",
@@ -3888,6 +3942,16 @@
       "m": 5,
       "d": 5,
       "f": 5
+    },
+    "knowledge/Art/布袋戲口白與產業.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
     },
     "knowledge/Art/戰後台灣文學.md": {
       "c": "none",
@@ -5089,6 +5153,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Culture/故宮南院.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Culture/斗笠.md": {
       "c": "none",
       "cr": false,
@@ -5249,6 +5323,16 @@
       "d": 2,
       "f": 0
     },
+    "knowledge/Culture/神社與國家神道.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Culture/神豬.md": {
       "c": "none",
       "cr": false,
@@ -5264,6 +5348,16 @@
       "cr": false,
       "i": 4,
       "il": 4,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/Culture/竹塹詩壇.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
       "ir": 0,
       "m": 3,
       "d": 3,
@@ -5297,6 +5391,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/臺南孔廟.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/Culture/臺灣認同.md": {
@@ -5389,6 +5493,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Culture/賽夏.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/Culture/賽德克.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Culture/賽德克巴萊.md": {
       "c": "local",
       "cr": true,
@@ -5407,6 +5531,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/邵族.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Culture/鄒族戰祭.md": {
@@ -5437,6 +5571,16 @@
       "ir": 3,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/長老教會.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
       "f": 0
     },
     "knowledge/Culture/長輩圖.md": {
@@ -5517,6 +5661,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Culture/馬賽.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/Culture/高雄港.md": {
@@ -6349,6 +6503,16 @@
       "d": 1,
       "f": 0
     },
+    "knowledge/Economy/戰後初期的經濟危機.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Economy/投保薪資的天花板.md": {
       "c": "none",
       "cr": false,
@@ -6517,6 +6681,16 @@
       "ir": 1,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Economy/麥寮填出來的地.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/Food/三峽茶.md": {
@@ -8439,6 +8613,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/三藩之亂與鄭經西征.md": {
+      "c": "none",
+      "cr": false,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/中壢事件.md": {
       "c": "none",
       "cr": false,
@@ -8489,6 +8673,16 @@
       "d": 3,
       "f": 0
     },
+    "knowledge/History/二七部隊.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/二二八事件.md": {
       "c": "local",
       "cr": true,
@@ -8519,6 +8713,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/佃農.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/兩個降將的澎湖.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/兩蔣國喪.md": {
       "c": "none",
       "cr": false,
@@ -8537,6 +8751,46 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/八堡圳.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/公地放領.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/公學校.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
+      "f": 0
+    },
+    "knowledge/History/凱達格蘭.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/History/刑法一百條.md": {
@@ -8579,6 +8833,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/動員戡亂時期.md": {
+      "c": "none",
+      "cr": false,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/北一女.md": {
       "c": "local",
       "cr": false,
@@ -8589,6 +8853,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/匪徒刑罰令.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/十大建設.md": {
       "c": "local",
       "cr": true,
@@ -8597,6 +8871,56 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/南進.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/原住民菁英的集體悲歌.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/去日本化與再中國化.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/反攻大陸.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/受降與接收.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/History/台中州廳.md": {
@@ -8879,6 +9203,16 @@
       "d": 3,
       "f": 0
     },
+    "knowledge/History/和平醫院.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/喚醒台灣人的靈魂.md": {
       "c": "local",
       "cr": true,
@@ -8969,6 +9303,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/報禁與黨禁.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/墾首與番契.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/History/大罷免.md": {
       "c": "local",
       "cr": true,
@@ -8987,6 +9341,16 @@
       "ir": 0,
       "m": 4,
       "d": 4,
+      "f": 0
+    },
+    "knowledge/History/天馬茶房.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/History/太平輪.md": {
@@ -9029,6 +9393,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/志願兵.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/懲治叛亂條例.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/戒嚴時期.md": {
       "c": "local",
       "cr": true,
@@ -9037,6 +9421,26 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/戰時動員.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/戴潮春.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/History/拉美島事件.md": {
@@ -9049,6 +9453,16 @@
       "d": 4,
       "f": 0
     },
+    "knowledge/History/新港文字的誕生.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/新港文書.md": {
       "c": "local",
       "cr": true,
@@ -9056,6 +9470,16 @@
       "il": 2,
       "ir": 0,
       "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/新生訓導處.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
       "d": 3,
       "f": 0
     },
@@ -9077,6 +9501,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/東寧宰相的治台藍圖.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/History/東寧王國.md": {
@@ -9129,6 +9563,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/武裝抗日.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/民主化.md": {
       "c": "local",
       "cr": true,
@@ -9146,6 +9590,16 @@
       "il": 2,
       "ir": 0,
       "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/治警事件.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
       "d": 3,
       "f": 0
     },
@@ -9219,6 +9673,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/漢人移墾與原住民關係.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/澎湖七一三事件.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/熱蘭遮城.md": {
       "c": "local",
       "cr": true,
@@ -9269,6 +9743,16 @@
       "d": 4,
       "f": 0
     },
+    "knowledge/History/皇民化運動.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
+      "f": 0
+    },
     "knowledge/History/石門水庫.md": {
       "c": "local",
       "cr": true,
@@ -9287,6 +9771,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/竹塹城的誕生.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/History/第一輛蒸汽火車.md": {
@@ -9309,6 +9803,16 @@
       "d": 3,
       "f": 0
     },
+    "knowledge/History/納入清帝國.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/綠島監獄.md": {
       "c": "local",
       "cr": true,
@@ -9327,6 +9831,16 @@
       "ir": 0,
       "m": 4,
       "d": 3,
+      "f": 0
+    },
+    "knowledge/History/羅漢腳渡海血淚.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/History/羅發號事件與卓杞篤.md": {
@@ -9359,6 +9873,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/耕者有其田.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
+      "f": 0
+    },
+    "knowledge/History/臺北公會堂.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/臺北大空襲.md": {
       "c": "local",
       "cr": true,
@@ -9369,9 +9903,29 @@
       "d": 4,
       "f": 0
     },
+    "knowledge/History/臺北鐵道飯店.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/臺灣前途決議文.md": {
       "c": "local",
       "cr": true,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
+    "knowledge/History/臺灣印刷史.md": {
+      "c": "none",
+      "cr": false,
       "i": 0,
       "il": 0,
       "ir": 0,
@@ -9419,6 +9973,16 @@
       "d": 3,
       "f": 0
     },
+    "knowledge/History/臺灣總督府.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/臺灣議會設置請願運動.md": {
       "c": "local",
       "cr": true,
@@ -9447,6 +10011,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/莎韻.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/History/莫拉克風災.md": {
@@ -9509,6 +10083,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/警備總部.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/跨黨派的好政策.md": {
       "c": "local",
       "cr": true,
@@ -9518,6 +10102,16 @@
       "m": 9,
       "d": 9,
       "f": 3
+    },
+    "knowledge/History/軍法審判.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
     },
     "knowledge/History/迪士尼.md": {
       "c": "none",
@@ -9549,6 +10143,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/郊商.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/郭懷一.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/鄉土文學論戰.md": {
       "c": "none",
       "cr": false,
@@ -9566,6 +10180,26 @@
       "il": 2,
       "ir": 0,
       "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/鄭經的改革.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
+    "knowledge/History/鄭經與英國東印度公司的商務條約.md": {
+      "c": "none",
+      "cr": false,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
       "d": 3,
       "f": 0
     },
@@ -9609,6 +10243,16 @@
       "d": 3,
       "f": 0
     },
+    "knowledge/History/雲林大屠殺.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/馬關條約.md": {
       "c": "local",
       "cr": true,
@@ -9616,6 +10260,26 @@
       "il": 1,
       "ir": 0,
       "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/History/體制內的獨立宣言.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
+    "knowledge/History/高中六號.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
       "d": 3,
       "f": 0
     },
@@ -9639,6 +10303,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/History/鹿窟事件.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/History/麻豆社戰役.md": {
       "c": "local",
       "cr": true,
@@ -9657,6 +10331,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/黨外運動.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Lifestyle/307taipeibus.md": {
@@ -10139,6 +10823,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Lifestyle/機車待轉區.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Lifestyle/洗腎與透析.md": {
       "c": "none",
       "cr": false,
@@ -10619,6 +11313,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Music/那卡西.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Music/金曲獎.md": {
       "c": "local",
       "cr": false,
@@ -10648,6 +11352,16 @@
       "m": 1,
       "d": 1,
       "f": 5
+    },
+    "knowledge/Music/電子花車.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
     },
     "knowledge/Nature/Palakaw.md": {
       "c": "none",
@@ -10999,6 +11713,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Nature/臺灣夜鷹.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Nature/臺灣的鯨豚.md": {
       "c": "none",
       "cr": false,
@@ -11017,6 +11741,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Nature/諸羅樹蛙.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/Nature/颱風.md": {
@@ -11179,6 +11913,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/三宅清子.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/三毛.md": {
       "c": "none",
       "cr": false,
@@ -11209,6 +11953,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/佐久間左馬太.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/何欣純.md": {
       "c": "none",
       "cr": false,
@@ -11227,6 +11981,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/余清芳.md": {
+      "c": "none",
+      "cr": false,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/侯孝賢.md": {
@@ -11257,6 +12021,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/兒玉源太郎.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/八炯.md": {
@@ -11299,6 +12073,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/劉國軒.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/劉安婷.md": {
       "c": "none",
       "cr": false,
@@ -11317,6 +12101,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/劉永福.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/劉銘傳.md": {
@@ -11389,6 +12183,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/吳三桂.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/吳哲宇.md": {
       "c": "none",
       "cr": false,
@@ -11439,6 +12243,16 @@
       "d": 8,
       "f": 2
     },
+    "knowledge/People/吳濁流.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/People/吳百福.md": {
       "c": "none",
       "cr": false,
@@ -11467,6 +12281,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/呂泉生.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/呂秀蓮.md": {
@@ -11527,6 +12351,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/唐景崧.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/唐鳳.md": {
@@ -11659,6 +12493,16 @@
       "d": 4,
       "f": 0
     },
+    "knowledge/People/宋瑞樓.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/尊.md": {
       "c": "local",
       "cr": false,
@@ -11668,6 +12512,16 @@
       "m": 2,
       "d": 2,
       "f": 2
+    },
+    "knowledge/People/小川尚義.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
     },
     "knowledge/People/尹衍樑.md": {
       "c": "local",
@@ -11696,6 +12550,16 @@
       "il": 2,
       "ir": 0,
       "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/巴爾頓.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
       "d": 3,
       "f": 0
     },
@@ -11739,6 +12603,16 @@
       "d": 2,
       "f": 0
     },
+    "knowledge/People/廖文毅.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/廖添丁.md": {
       "c": "local",
       "cr": true,
@@ -11767,6 +12641,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/張俊宏.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/People/張峻.md": {
@@ -11829,6 +12713,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/張照堂.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/張艾嘉.md": {
       "c": "none",
       "cr": false,
@@ -11869,6 +12763,16 @@
       "d": 2,
       "f": 0
     },
+    "knowledge/People/後藤新平.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/徐佳瑩.md": {
       "c": "none",
       "cr": false,
@@ -11899,6 +12803,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/戴仁壽.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/People/戴資穎.md": {
       "c": "none",
       "cr": false,
@@ -11909,6 +12823,36 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/揆一.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/新井耕吉郎.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/新渡戶稻造.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/方序中.md": {
       "c": "none",
       "cr": false,
@@ -11917,6 +12861,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/施乾.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/施振榮.md": {
@@ -11937,6 +12891,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/施照子.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/施琅.md": {
@@ -12007,6 +12971,16 @@
       "ir": 0,
       "m": 1,
       "d": 1,
+      "f": 0
+    },
+    "knowledge/People/末永仁.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/朱一貴.md": {
@@ -12129,6 +13103,16 @@
       "d": 0,
       "f": 1
     },
+    "knowledge/People/李慶雲.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/李昂.md": {
       "c": "none",
       "cr": false,
@@ -12147,6 +13131,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/李春生.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/李晧禎.md": {
@@ -12187,6 +13181,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/李淑德.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/李灝宇.md": {
@@ -12269,6 +13273,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/松木幹一郎.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/林佳辰.md": {
       "c": "local",
       "cr": true,
@@ -12307,6 +13321,26 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/林媽利.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/林宗源.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/林宥嘉.md": {
@@ -12367,6 +13401,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/林洋港.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/People/林爽文.md": {
@@ -12457,6 +13501,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/柏楊.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/柯文哲.md": {
@@ -12579,6 +13633,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/比目魚的眼睛.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/江振誠.md": {
       "c": "local",
       "cr": true,
@@ -12669,6 +13733,36 @@
       "d": 0,
       "f": 1
     },
+    "knowledge/People/洪騰勝.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/湯德章.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/濱田彌兵衛.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/王冠閎.md": {
       "c": "none",
       "cr": false,
@@ -12737,6 +13831,26 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/王秋華.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/王金河.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/理科太太.md": {
@@ -12839,6 +13953,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/石川欽一郎.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/磯永吉.md": {
       "c": "local",
       "cr": true,
@@ -12899,6 +14023,16 @@
       "d": 1,
       "f": 1
     },
+    "knowledge/People/羅福星.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/翁啟惠.md": {
       "c": "none",
       "cr": false,
@@ -12907,6 +14041,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/翁明輝.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/聖凱師.md": {
@@ -12937,6 +14081,16 @@
       "ir": 1,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/胡勝川.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/胡適.md": {
@@ -13089,6 +14243,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/蔡牽.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/蔡瑞月.md": {
       "c": "none",
       "cr": false,
@@ -13117,6 +14281,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/蔡阿信.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/蔡阿嘎.md": {
@@ -13259,6 +14433,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/裴洛西.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/許信良.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/許倬雲.md": {
       "c": "local",
       "cr": true,
@@ -13319,6 +14513,16 @@
       "d": 1,
       "f": 0
     },
+    "knowledge/People/謝國城.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/謝淑薇.md": {
       "c": "none",
       "cr": false,
@@ -13327,6 +14531,26 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/謝獻臣.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
+    "knowledge/People/謝長廷.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/People/謝雪紅.md": {
@@ -13409,6 +14633,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/趙金祁.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/辜顯榮.md": {
       "c": "local",
       "cr": true,
@@ -13436,6 +14670,16 @@
       "il": 1,
       "ir": 0,
       "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/連日清.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
       "d": 3,
       "f": 0
     },
@@ -13509,6 +14753,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/郭廷亮.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/郭正光.md": {
       "c": "none",
       "cr": false,
@@ -13529,6 +14783,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/郭芝苑.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/郭金發.md": {
       "c": "none",
       "cr": false,
@@ -13537,6 +14801,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/郭雪湖.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/鄧雨賢.md": {
@@ -13629,6 +14903,16 @@
       "d": 3,
       "f": 0
     },
+    "knowledge/People/鄭經.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/People/鄭麗文.md": {
       "c": "none",
       "cr": false,
@@ -13659,6 +14943,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/金子昌太郎.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/金針菇.md": {
       "c": "none",
       "cr": false,
@@ -13677,6 +14971,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/鍾浩東.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/鍾理和.md": {
@@ -13819,6 +15123,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/陳定南.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/People/陳幸妤.md": {
       "c": "none",
       "cr": false,
@@ -13867,6 +15181,16 @@
       "ir": 2,
       "m": 2,
       "d": 2,
+      "f": 0
+    },
+    "knowledge/People/陳拱北.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/陳文郁.md": {
@@ -13919,6 +15243,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/陳永華.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/People/陳澄波.md": {
       "c": "local",
       "cr": true,
@@ -13937,6 +15271,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/陳翠玉.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/陳致中.md": {
@@ -13959,6 +15303,26 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/陳金獅.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/陶德.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/陽岱鋼.md": {
       "c": "none",
       "cr": false,
@@ -13967,6 +15331,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/雷震.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
       "f": 0
     },
     "knowledge/People/韋宗成.md": {
@@ -13987,6 +15361,26 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/顏思齊.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
+    "knowledge/People/顏水龍.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/顏睿軍.md": {
@@ -14029,6 +15423,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/馬雅各.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/高俊明.md": {
       "c": "none",
       "cr": false,
@@ -14037,6 +15441,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/高木友枝.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 3,
+      "d": 3,
       "f": 0
     },
     "knowledge/People/魏哲家.md": {
@@ -14089,6 +15503,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/People/麥克阿瑟.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/People/黃仁勳.md": {
       "c": "local",
       "cr": false,
@@ -14097,6 +15521,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/People/黃信介.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/People/黃光雄.md": {
@@ -14369,6 +15803,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Politics/婦女保障名額.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Politics/投票權門檻歷史.md": {
       "c": "none",
       "cr": false,
@@ -14519,6 +15963,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Politics/選舉補助款.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Politics/選舉造勢.md": {
       "c": "none",
       "cr": false,
@@ -14549,6 +16003,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Politics/黨國.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
+      "f": 0
+    },
     "knowledge/Politics/黨外.md": {
       "c": "local",
       "cr": true,
@@ -14557,6 +16021,16 @@
       "ir": 0,
       "m": 3,
       "d": 3,
+      "f": 0
+    },
+    "knowledge/Politics/黨產.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/Society/2014台北捷運隨機殺人事件.md": {
@@ -15557,6 +17031,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/毒品.md": {
+      "c": "local",
+      "cr": true,
+      "i": 2,
+      "il": 2,
+      "ir": 0,
+      "m": 4,
+      "d": 4,
       "f": 0
     },
     "knowledge/Society/毒馬鈴薯認知作戰.md": {
@@ -16597,6 +18081,16 @@
       "ir": 0,
       "m": 2,
       "d": 2,
+      "f": 0
+    },
+    "knowledge/Technology/護國神山.md": {
+      "c": "local",
+      "cr": true,
+      "i": 1,
+      "il": 1,
+      "ir": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Technology/赤燭遊戲.md": {

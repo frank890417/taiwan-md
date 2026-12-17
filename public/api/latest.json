@@ -1,280 +1,307 @@
 {
-  "_generated": "2026-12-16T22:06:12.055Z",
+  "_generated": "2026-12-17T22:05:52.432Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
       {
-        "title": "北一女中：一座女子校園如何保存升學、身體與公共記憶",
-        "desc": "臺北百年女校，前身是 1904 年創設的國語學校第三附屬高等女學校，最初提供在臺日籍女子中等教育，日臺共學後臺籍生比例仍極低。1933 年光復樓落成；1952 年，校長江學珠因學校緊鄰總統府、被視為空襲首要目標，提議以深綠制服取代白衣黑裙，讓學生躲入樹叢時得以偽裝。從殖民篩選到冷戰科學教育，再到學生以詩歌諷刺拒馬，名校光環下保存的是女性身體、權力與公共記憶的拉鋸。",
-        "category": "history",
-        "href": "/history/%E5%8C%97%E4%B8%80%E5%A5%B3",
-        "date": "2026-12-15T17:34:47+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/taipei-first-girls-high-school-gate.webp"
+        "title": "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
+        "desc": "1968年1月，中華日報家庭版刊出大力水手漫畫，卜派父子流落小島競選總統的對白被情治單位讀成影射蔣中正父子。作家柏楊被捕判刑12年，在景美與綠島關了九年又二十六天。出獄後他寫出醜陋的中國人、譯完72冊柏楊版資治通鑑，創立國際特赦組織台灣分會，並為綠島人權紀念碑寫下母親長夜哭泣的碑文。",
+        "category": "people",
+        "href": "/people/%E6%9F%8F%E6%A5%8A",
+        "date": "2026-12-18T02:50:51+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/bo-yang-green-island-exhibition.webp"
       },
       {
-        "title": "莫拉克風災：房子蓋好了，家何時才回得去",
-        "desc": "重創台灣的風災，2009 年 8 月 8 日莫拉克颱風帶來極端降雨，在南部與東部山區引發洪水、土石流與崩塌，小林村有 407 人罹難。災後以特別條例推動重建，截至 2021 年 4 月共有 43 處永久屋基地、3,583 戶；原住民族永久屋遷村戶有 2,379 戶離災又離鄉，占 85%。房屋落成未能自動接回生計、文化與部落關係，也留下核心追問：安全由誰定義，家又由誰決定。",
+        "title": "綠島監獄：從政治黑牢到大哥故鄉的記憶疊影",
+        "desc": "綠島，這座太平洋上的孤島，曾是白色恐怖時期政治犯的煉獄，也是黑道大哥的最終歸宿。從新生訓導處到崇德新村，綠島監獄的歷史如何疊影出台灣社會的矛盾與記憶？",
         "category": "history",
-        "href": "/history/%E8%8E%AB%E6%8B%89%E5%85%8B%E9%A2%A8%E7%81%BD",
-        "date": "2026-12-15T17:34:47+08:00",
-        "readingTime": 8,
-        "image": ""
+        "href": "/history/%E7%B6%A0%E5%B3%B6%E7%9B%A3%E7%8D%84",
+        "date": "2026-12-18T02:43:50+08:00",
+        "readingTime": 20,
+        "image": "/article-images/history/green-island-memorial-park-2016.webp"
       },
       {
-        "title": "日治時期",
-        "desc": "日本治台史，1895 至 1945 年的 50 年間，總督府以六三法、警察與保甲建立殖民管控，也推動縱貫鐵路、嘉南大圳與公學校教育；1908 年鐵路全線通車，嘉南大圳灌溉 15 萬公頃農田，學齡兒童就學率由初期不到 5% 升至 1944 年約 71%。抗爭則有議會請願、文化啟蒙與霧社事件的武裝抗日，1937 年後皇民化動員更深入語言、姓名與信仰。現代化遺產與殖民剝削始終交織，也留下日語世代與戰後族群認同的複雜張力。",
-        "category": "history",
-        "href": "/history/%E6%97%A5%E6%B2%BB%E6%99%82%E6%9C%9F",
-        "date": "2026-12-15T17:28:30+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/government-general-building-taihoku.webp"
+        "title": "裴洛西：七小時專機繞過南海，十九小時把台灣推上世界螢幕",
+        "desc": "2022年8月2日晚間，美國眾議院議長裴洛西搭乘呼號SPAR19的專機抵達松山機場，70.8萬人同時在網路上追蹤這架飛機。她在台停留約19小時，拜會立法院、會見蔡英文總統、走進景美白色恐怖紀念園區，成為25年來首位訪台的美國眾議院議長。她離台隔天，中國在台灣周邊六個海空域展開實彈演習，發射11枚彈道飛彈。一趟不到一天的訪問，同時被讀成美國挺台的訊號與台海風險升高的開端。",
+        "category": "people",
+        "href": "/people/%E8%A3%B4%E6%B4%9B%E8%A5%BF",
+        "date": "2026-12-18T01:18:06+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/pelosi-tsai-presidential-office-2022.webp"
       },
       {
-        "title": "清治時期",
-        "desc": "清朝治台史，1683 年施琅攻克澎湖，台灣納入版圖；此後 212 年，從三禁政策、土牛紅線的消極管控，走向開港通商與建省現代化。漢人移民在墾殖與分類械鬥中形成社會秩序，平埔族群則面臨土地流失、文化消逝。1874 年牡丹社事件促使沈葆楨推動開山撫番，1885 年劉銘傳出任首任巡撫，修鐵路、架電報、辦郵政。1895 年《馬關條約》割台，台灣民主國不足兩月即瓦解，更暴露當時社會缺乏統一動員能力的侷限。",
-        "category": "history",
-        "href": "/history/%E6%B8%85%E6%B2%BB%E6%99%82%E6%9C%9F",
-        "date": "2026-12-15T17:28:30+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
+        "title": "謝長廷：替美麗島被告辯護的律師，把愛河閘門打開後走向東京",
+        "desc": "1980年，33歲的律師謝長廷走進景美軍法法庭，替美麗島事件被告姚嘉文辯護，從此走上政治路。他替民進黨取了名字，1998年以四千多票差距贏下高雄市長，整治愛河並爭取2009年世運，2005年出任行政院長，2008年以41.55%得票敗選總統。憲法各表讓他在黨內挨罵，駐日八年卻讓他在2025年拿到旭日大綬章，2026年接掌台灣日本關係協會。辯護律師找文本的習慣，貫穿他八十年的人生。",
+        "category": "people",
+        "href": "/people/%E8%AC%9D%E9%95%B7%E5%BB%B7",
+        "date": "2026-12-18T01:18:06+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/hsieh-chang-ting-2007.webp"
       },
       {
-        "title": "OPEN小將：一隻把便利商店變成角色舞台的宇宙犬",
-        "desc": "統一超商宇宙犬 OPEN小將，2005 年從促銷海報、集點贈品與爆米花包裝出發，逐步跨足主題門市、路跑、大氣球遊行、手機遊戲與電影《OPEN！OPEN！》，OPEN!CARES 在 2010 至 2019 年間造訪超過 100 家醫院、關懷超過 7,000 名病童。2023 年後主要同框對象由小桃轉為雪鈴兔波波，引發粉絲對角色關係與畫風的爭議；二十年跨媒介擴張，真正考驗是如何更新而不丟失辨識核心。",
-        "category": "culture",
-        "href": "/culture/openchan",
-        "date": "2026-12-15T17:28:30+08:00",
+        "title": "林央敏：〈毋通嫌台灣〉的作者，與一部 9000 行的台語史詩",
+        "desc": "1987 年，32 歲的林央敏寫下〈毋通嫌台灣〉，這首詩後來被譜成曲，也在民國 105 年的國慶典禮上繼續被傳唱。1991 年許景淳以它拿下金曲獎最佳台語歌后，他也同時得到最佳方言歌曲作詞人獎，卻沒有去領獎。他寫的台語史詩《胭脂淚》有 9 千行、11 萬字，是台灣文學史上最長的詩，1991 年他與林宗源、黃勁連等人成立蕃薯詩社，那是台灣第一個主張以母語寫作的社團。",
+        "category": "people",
+        "href": "/people/%E6%9E%97%E5%A4%AE%E6%95%8F",
+        "date": "2026-12-17T11:26:37+08:00",
         "readingTime": 9,
         "image": ""
       },
       {
-        "title": "追垃圾車的島：台灣從垃圾危機到回收奇蹟",
-        "desc": "垃圾島的翻身，1993 年台灣回收率趨近於零，400 多座掩埋場瀕臨飽和；此後以 1996 年台北市「垃圾不落地」、1997 年「四合一資源回收」與 2000 年台北市「隨袋徵收」，把分類與付費誘因編進日常。貝多芬〈給愛麗絲〉成了倒垃圾的訊號，2024 年資源回收率達 55%，EPI 廢棄物回收項目獲 96.7 分，與新加坡並列亞洲第一。這不是單一政策，而是一個世代的行為重塑；底渣計入回收的爭議與高齡者追車的困難，則提醒奇蹟仍未到終點。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E5%9B%9E%E6%94%B6%E8%88%87%E8%B3%87%E6%BA%90%E5%BE%AA%E7%92%B0%E6%96%87%E5%8C%96",
-        "date": "2026-12-15T17:28:30+08:00",
-        "readingTime": 8,
+        "title": "二七部隊：四百名學生在干城集合，烏牛欄橋邊不到四十人迎戰國軍",
+        "desc": "1947年3月6日，台中干城營區集結約400名青年學生，組成二七部隊，謝雪紅任總指揮、鍾逸人任隊長、黃金島任警備隊長。部隊守護台中治安，保護外省人與公共財產，3月12日退守埔里，16日不到40人在烏牛欄橋與國軍兩百餘人激戰，彈藥耗盡後解散。隊員逃亡、被捕、判刑，黃金島逃亡6年後被判無期，1975年才假釋。2019年干城公園立起紀念碑，飯丸野餐成為紀念儀式。",
+        "category": "history",
+        "href": "/history/%E4%BA%8C%E4%B8%83%E9%83%A8%E9%9A%8A",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/twenty-seven-brigade-monument-2022.webp"
+      },
+      {
+        "title": "佃農：種了一輩子別人的田，1949年租約第一次站在他這邊",
+        "desc": "1948年台灣佃農約占農家38.7%，地租常達收穫五到七成，口頭契約與鐵租讓歉收風險全由佃農承擔。1949年三七五減租把租額壓到37.5%，1953年耕者有其田讓近十九萬五千戶佃農取得土地。本文從清代一田二主、日治農民組合寫到今天仍存的三七五租約，與土地改革專文分工，寫租佃者本身的四百年，以及租約形式從分成租到現金租的轉變。",
+        "category": "history",
+        "href": "/history/%E4%BD%83%E8%BE%B2",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/taiwan-tenant-farmer-paddy-field.webp"
+      },
+      {
+        "title": "兩個降將的澎湖：施琅從鄭營降清，劉國軒從清營投鄭，1683年在娘媽宮外決戰",
+        "desc": "1683年7月8日，福建水師提督施琅率兩百多艘戰船、兩萬一千多名官兵從銅山出海，攻向澎湖，守將是東寧武平侯劉國軒。施琅1651年與鄭成功決裂後降清，父弟被殺，劉國軒1654年從清營投鄭，方向正好相反。7月10日初戰施琅右眼受傷，16日中午風轉向南，清軍順風反攻，鄭軍崩潰，劉國軒從吼門退回台灣。澎湖一失，鄭克塽兩奉降表，東寧二十一年政權結束，兩名降將最後都在清朝封爵。",
+        "category": "history",
+        "href": "/history/%E5%85%A9%E5%80%8B%E9%99%8D%E5%B0%87%E7%9A%84%E6%BE%8E%E6%B9%96",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/penghu-1683-shi-lang-portrait.webp"
+      },
+      {
+        "title": "匪徒刑罰令：1898年七條律令把聚眾寫成死罪，台灣人從此被法律叫做匪徒",
+        "desc": "1898年11月5日，台灣總督府依六三法公布匪徒刑罰令，律令第24號共七條。第一條規定不問目的為何，以暴行脅迫多眾結合者為匪徒罪，首謀教唆與指揮者死刑，附和隨從者有期徒刑，抵抗官吏、放火、殺傷、掠奪者不分首從一律死刑，未遂同罰，藏匿者連坐。效力溯及頒布之前。1898到1902年間約一萬一千名台灣人死於這套辦法，1915年噍吧哖大審判是它最後一次大規模適用。",
+        "category": "history",
+        "href": "/history/%E5%8C%AA%E5%BE%92%E5%88%91%E7%BD%B0%E4%BB%A4",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/bandit-law-kodama-portrait.webp"
+      },
+      {
+        "title": "南進：台灣被寫進日本的南方地圖，港口與工廠先被徵用",
+        "desc": "1936年9月海軍大將小林躋造出任台灣總督，宣布皇民化、工業化、南進基地化三大方針，同年11月台灣拓殖株式會社成立，經營華南與南洋拓殖事業。台灣從農業台灣、工業日本的分工，轉向工業台灣、農業南洋，高雄港第三期築港與戲獅甲工業區隨之展開。1944年10月美軍大舉空襲台灣，南進基地成為轟炸目標。南進是殖民帝國的軍事擴張，與1993年後的南向政策、2016年新南向政策性質完全不同。",
+        "category": "history",
+        "href": "/history/%E5%8D%97%E9%80%B2",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/takao-port-1933.webp"
+      },
+      {
+        "title": "原住民菁英的集體悲歌：1954年4月17日六名領袖在安坑刑場，罪名從貪污變叛亂",
+        "desc": "1954年4月17日下午，鄒族高一生、湯守仁、汪清山、方義仲與泰雅族林瑞昌、高澤照六名原住民領袖在新店安坑刑場被槍決。高一生是吳鳳鄉第一任鄉長、會寫歌的鄒族知識菁英，林瑞昌是泰雅族醫師、臨時省議會議員，湯守仁帶鄒族青年下山協助嘉義秩序。1952年保安司令部以山地保安會議為名誘捕，先以貪污起訴，再追加匪諜叛亂。六人死後監控未停，家屬在監視下長大，判決直到促轉條例才視為撤銷。",
+        "category": "history",
+        "href": "/history/%E5%8E%9F%E4%BD%8F%E6%B0%91%E8%8F%81%E8%8B%B1%E7%9A%84%E9%9B%86%E9%AB%94%E6%82%B2%E6%AD%8C",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/indigenous-elite-atayal-basket.webp"
+      },
+      {
+        "title": "去日本化與再中國化：一九四六年報紙拿掉日文版，教室先換了舌頭",
+        "desc": "1945年10月25日受降典禮後，台灣省行政長官公署以心理建設為名推動文化重建，1946年報刊日文版被撤除、學校改教國語，神社改忠烈祠，改過日本姓名的人恢復原名。黃英哲把這段1945至1947年的政策稱為去日本化與再中國化，指出它同時是去除殖民遺緒，也是由上而下的一元化中國化。語言換得最快，記憶換得最慢，這道落差至今仍在課綱與路名裡爭吵。",
+        "category": "history",
+        "href": "/history/%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%8C%96%E8%88%87%E5%86%8D%E4%B8%AD%E5%9C%8B%E5%8C%96",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/de-japanization-bopomofo-chart.webp"
+      },
+      {
+        "title": "反攻大陸：一年準備兩年反攻，喊了四十年才喊完",
+        "desc": "1950年5月16日蔣中正喊出一年準備、兩年反攻、三年掃蕩、五年成功，反攻大陸成為國策、口號與日常。美國第七艦隊擋住海峽兩邊，1958年聯合公報寫明不以武力光復，1961年國光計畫秘密籌備，1962到1969年特種作戰2,363人出任務、544人未歸。1980年代口號換成三民主義統一中國，1991年5月1日動員戡亂時期終止，四十年的反攻在法律上畫下句點。",
+        "category": "history",
+        "href": "/history/%E5%8F%8D%E6%94%BB%E5%A4%A7%E9%99%B8",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/dadan-island-three-principles-slogan-2003.webp"
+      },
+      {
+        "title": "受降與接收：一張受領證簽完，真正的接收才剛開始清點",
+        "desc": "1945年10月25日台北公會堂受降典禮，陳儀接下安藤利吉簽署的受領證，儀式不到一小時。接下來四個月軍事接收、行政接收與日產處理同步展開，約48萬日本軍民被遣返，總督府機關財產逐項清點移交。接收同時是主權移轉與龐大的財產清點，權力集中、貪腐與專賣統制的問題也在清點過程中埋下，十七個月後引爆二二八。",
+        "category": "history",
+        "href": "/history/%E5%8F%97%E9%99%8D%E8%88%87%E6%8E%A5%E6%94%B6",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/surrender-reception-1945.webp"
+      },
+      {
+        "title": "墾首與番契：一張契字簽下去，土地從共有變成收租權",
+        "desc": "清代台灣開墾靠兩種人與一張紙：墾首出資招佃、領墾照向內山推進，番契則是漢人向原住民族業主承墾的契約，約定墾底銀與番租。1757年岸裡社案官府宣示每張犁份五甲、墾價五十至六十兩，水田每甲納租八石。1835年金廣福閩粵各出資一萬二千六百圓，墾首姜秀鑾率隘丁開墾北埔。契字保存了交易，也保存了土地流失的軌跡。",
+        "category": "history",
+        "href": "/history/%E5%A2%BE%E9%A6%96%E8%88%87%E7%95%AA%E5%A5%91",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/kenshu-fan-contract-sinckan-1784.webp"
+      },
+      {
+        "title": "志願兵：四十二萬人搶一千個名額，皇民化把報名表寫成血書",
+        "desc": "1942年台灣總督府實施陸軍特別志願兵制度，招募約一千名，共有425921名台灣人應徵，第二年更達601147人，許多青年以血書表達忠誠。志願的背後是皇民化教育、就業壓力與社會氛圍的合力，錄取的陸海軍志願兵僅一萬多名。1945年全面徵兵實施，台籍軍人與軍屬合計超過二十萬人，約三萬人戰死，戰後補償與身分認同爭議延續至今。",
+        "category": "history",
+        "href": "/history/%E5%BF%97%E9%A1%98%E5%85%B5",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/volunteer-takasago-corps.webp"
+      },
+      {
+        "title": "懲治叛亂條例：二條一三個字，把唯一死刑寫進四十二年",
+        "desc": "1949年6月21日公布的懲治叛亂條例只有13條，第二條第一項卻把刑法內亂罪接到唯一死刑，民間叫它二條一。它與戒嚴令、軍法審判和沒收財產綁在一起，讓讀書、組黨與主張台灣獨立都可能被寫成叛亂，直到1991年5月獨台會案引爆校園抗爭，立法院才在八天內三讀廢止這部用了四十二年的特別法，唯一死刑的手勢從此只能出現在電影與漫畫裡。",
+        "category": "history",
+        "href": "/history/%E6%87%B2%E6%B2%BB%E5%8F%9B%E4%BA%82%E6%A2%9D%E4%BE%8B",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/rebellion-act-green-island-memorial.webp"
+      },
+      {
+        "title": "戰時動員：六百萬人被編進奉公班，二十萬人被送上戰場",
+        "desc": "1941年4月19日皇民奉公會成立，全島600萬台灣人被編進68,334個奉公班。1937年到1945年，日本殖民政府以軍伕、特別志願兵、高砂義勇隊、少年工與慰安婦等名義，把207,183名台灣人送進戰爭機器，其中30,304人死亡。戰後他們被國籍門檻排除在日本撫卹之外，等了四十多年才拿到200萬日圓慰問金。這是殖民地總動員的完整帳本，從鄰里名冊一路算到靖國神社的祭神簿。",
+        "category": "history",
+        "href": "/history/%E6%88%B0%E6%99%82%E5%8B%95%E5%93%A1",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/wartime-mobilization-war-peace-memorial-kaohsiung.webp"
+      },
+      {
+        "title": "戴潮春：團練首領被官府逼反，紅旗白旗打了三年中台灣",
+        "desc": "1862年春，彰化四張犁地主戴潮春的會黨攻破彰化城，豎起紅旗，與官府白旗聯軍對戰三年，戰火北至大甲南至嘉義，是清治台灣歷時最久的民變。他原本世任北路協稿識，率團練隨官捕盜，因索賄不成被革職，會黨失控後順勢起事。1864年他被擒殺，林日成自焚，餘部到1865年才掃蕩完畢，史稱萬生反與紅旗白旗反。",
+        "category": "history",
+        "href": "/history/%E6%88%B4%E6%BD%AE%E6%98%A5",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/dai-chaochun-changhua-temple.webp"
+      },
+      {
+        "title": "東寧宰相的治台藍圖：陳永華把軍屯、孔廟與保甲寫進同一張圖",
+        "desc": "1664年鄭經退守台灣，把國政交給諮議參軍陳永華。1665年淋滷曬鹽、1666年建孔廟設學校、軍屯種米插蔗煮糖、保甲十戶一牌，陳永華的藍圖同時處理糧食、財政、教育與治安。1674年鄭經西征，他以東寧總制留守後勤。藍圖的目的是讓一個流亡政權在台灣自給自足，代價是原住民族被納入漢化與保甲的秩序。這張圖運作十六年，隨他的死與東寧亡國而散。",
+        "category": "history",
+        "href": "/history/%E6%9D%B1%E5%AF%A7%E5%AE%B0%E7%9B%B8%E7%9A%84%E6%B2%BB%E5%8F%B0%E8%97%8D%E5%9C%96",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/chen-yonghua-blueprint-confucius-temple.webp"
+      },
+      {
+        "title": "武裝抗日：二十年槍聲之後，台灣人換了一種抵抗方式",
+        "desc": "1895年乙未戰爭到1915年噍吧哖事件，台灣漢人武裝抗日持續二十年，分乙未、抗日三猛、北埔到噍吧哖三個階段。總督府以保甲、警察與1898年匪徒刑罰令鎮壓，1902年前犧牲者估計超過三萬人。1930年霧社事件是原住民族最後一次大規模武裝反抗。武裝路線的終結不是抵抗的終結，而是抵抗轉入文化協會與議會請願的非武裝形式。",
+        "category": "history",
+        "href": "/history/%E6%AD%A6%E8%A3%9D%E6%8A%97%E6%97%A5",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
         "image": ""
       },
       {
-        "title": "台灣在國際標準中的標示問題",
-        "desc": "一場命名拉鋸，從 1971 年聯合國第 2758 號決議延伸到全球數位基礎設施。1974 年首版 ISO 3166 將台灣標為「Taiwan, Province of China」，代碼 TW 沿用至今；2013 年 Ubuntu 鏡像站介面的回報，則讓開源社群持續以 bug report 與 pull request 爭取中性標示。台灣曾在 2009 至 2016 年以「Chinese Taipei」名義、觀察員身分列席世界衛生大會 8 屆，2017 年起未再獲邀；新版護照則於 2021 年 1 月發行，放大「TAIWAN」字樣。技術標準援引政治格局，每個下拉選單因此都成為主權如何被看見的現場。",
-        "category": "society",
-        "href": "/society/%E5%8F%B0%E7%81%A3%E5%9C%A8%E5%9C%8B%E9%9A%9B%E6%A8%99%E6%BA%96%E4%B8%AD%E7%9A%84%E6%A8%99%E7%A4%BA%E5%95%8F%E9%A1%8C",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": null,
-        "image": ""
+        "title": "治警事件：全島大逮捕之後，法庭變成台灣人的演講台",
+        "desc": "1923年12月16日總督府發動全島大逮捕，41人被拘、58人遭搜查傳訊，18人被起訴，罪名是違反治安警察法組織台灣議會期成同盟會。1924年一審全數無罪，二審改判13人有罪，蔣渭水與蔡培火判刑4個月。壓制讓第四次議會請願連署跌到71人，卻也把被告推成英雄，法庭辯論經台灣民報傳遍全島。治警事件證明殖民政府能逮捕人，卻擋不住政治結社的想法擴散。",
+        "category": "history",
+        "href": "/history/%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/keisei-incident-chiang-wei-shui.webp"
       },
       {
-        "title": "早餐店阿姨與社區情報網",
-        "desc": "社區情報樞紐，早餐店阿姨靠每天 3 分鐘的高頻接觸、低壓互動與長期記憶，記住口味，從點餐與神情讀出生活變化，再把施工、考試、裁員等消息篩選轉告需要的人。1981 年首家西式早餐店美而美開張，早餐外食逐漸成為日常；截至 2023 年 7 月，全台營業登記早餐店達 18,919 家，比便利商店還多。她們呼應「弱連結」理論；當外送與連鎖化擴張，被阿姨記住，正是演算法難以取代、卻逐漸流失的人情基礎建設。",
-        "category": "society",
-        "href": "/society/%E6%97%A9%E9%A4%90%E5%BA%97%E9%98%BF%E5%A7%A8%E8%88%87%E7%A4%BE%E5%8D%80%E6%83%85%E5%A0%B1%E7%B6%B2",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 8,
-        "image": ""
+        "title": "皇民化運動：門牌、姓名與神棚，戰爭把同化推進台灣人的家",
+        "desc": "1936年小林躋造就任台灣總督，提出皇民化、工業化與南進基地化，1937年中日戰爭爆發後，國語常用、改姓名、正廳改善、寺廟整理與志願兵接連展開。1942年國語家庭只有9604戶，1943年底改姓名者約占人口2%，卻有20萬7千多名台灣人以軍人或軍屬身分捲入戰爭。皇民化要改的不只是制度，而是人在家裡說什麼話、拜什麼神、叫什麼名字。",
+        "category": "history",
+        "href": "/history/%E7%9A%87%E6%B0%91%E5%8C%96%E9%81%8B%E5%8B%95",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/huangminhua-taiwan-grand-shrine.webp"
       },
       {
-        "title": "自助餐阿姨的謎之目測精算能力",
-        "desc": "目測定價的街角技藝，把 1 盤飯菜變成經驗、觀察與社會判斷的即時運算。1962 年「台北第一速簡餐廳」以明碼標價、托盤自取開業，1964 年即因建築改建關門；2021 年研究以 6 種 AI 模型辨識 22 種菜色，準確率達 96.3%，每張僅 0.108 秒，卻仍無法定價。阿姨看飯的鬆緊、油量、肉的視覺佔比與夾菜手法，也斟酌熟客、學生等處境，讓科技難以複製的，不只是估算，更是那 0.5 秒裡的人情與偏見。",
-        "category": "society",
-        "href": "/society/%E8%87%AA%E5%8A%A9%E9%A4%90%E9%98%BF%E5%A7%A8%E7%9A%84%E8%AC%8E%E4%B9%8B%E7%9B%AE%E6%B8%AC%E7%B2%BE%E7%AE%97%E8%83%BD%E5%8A%9B",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 8,
-        "image": ""
+        "title": "竹塹城的誕生：先種一圈莿竹，再用十四萬七千兩銀子把城砌起來",
+        "desc": "1733年淡水同知徐治民在竹塹四周遍植莿竹，周長440丈，北台灣的行政中心就這樣用植物圍出來。1827年鄭用錫等士紳奏請改建磚石城，1829年完工，周長860丈、四座城門，耗銀約14萬7千兩。1902年日治市區改正拆掉城牆與三座城樓，只剩東門迎曦門。竹塹城的誕生分兩次，第一次是官府的便宜行事，第二次是地方仕紳買下自己的城市身分。",
+        "category": "history",
+        "href": "/history/%E7%AB%B9%E5%A1%B9%E5%9F%8E%E7%9A%84%E8%AA%95%E7%94%9F",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 15,
+        "image": "/article-images/history/zhuqian-city-yingxi-gate.webp"
       },
       {
-        "title": "中選會制度：行政立法雙重節制的反直覺設計",
-        "desc": "台灣選務的獨立機關，1980 年成立，2009 年《中央選舉委員會組織法》確立今日架構。9 至 11 名委員由行政院長提名、立法院同意、總統任命，任期 4 年且不得連任，同黨籍不得超過三分之一。從審定候選人資格到公告當選名單，並協調 17,000 多個投開票所，實際選務則由縣市民政局調來的公教人員執行。它寧可承受朝小野大的提名僵局，也不讓任何一黨獨占選舉裁判。",
-        "category": "politics",
-        "href": "/politics/%E4%B8%AD%E9%81%B8%E6%9C%83%E5%88%B6%E5%BA%A6",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 12,
-        "image": ""
+        "title": "納入清帝國：朝廷差點把打下來的台灣還給大海，施琅一封奏疏留住兩百年",
+        "desc": "1683年施琅在澎湖擊潰鄭氏水師，鄭克塽投降，清廷卻爭論要不要遷走居民、放棄台灣，只守澎湖。施琅上疏力陳棄台必釀大禍，康熙在1684年設台灣府隸屬福建，下轄三縣，駐兵一萬。帝國留下了島，卻用渡海禁令、班兵輪調與番界，把它當成需要防範的邊疆來治理。這場留棄之爭，決定了台灣此後兩百年的移民社會形狀與邊疆性格。",
+        "category": "history",
+        "href": "/history/%E7%B4%8D%E5%85%A5%E6%B8%85%E5%B8%9D%E5%9C%8B",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/qing-incorporation-shi-lang-portrait.webp"
       },
       {
-        "title": "台灣公投制度：1947 年就寫進憲法，等了 56 年才等到一部法",
-        "desc": "直接民權制度，1947 年憲法已明定創制、複決，卻到 2003 年才立《公民投票法》。2004 年首投兩案同意票逾九成，投票率 45% 未達門檻而不通過。2017 年下修提案、連署與通過門檻，2018 年十案綁大選讓投票所在投票時間結束後仍有人排隊、開票至深夜，2019 年脫鉤、2025 年再修法接回大選。2026 年「廢除非核家園」以 37.17% 投票權人同意通過，反覆擺盪的設計，始終在民意動員、選務容量與投票便利之間尋找平衡。",
-        "category": "politics",
-        "href": "/politics/%E5%8F%B0%E7%81%A3%E5%85%AC%E6%8A%95%E5%88%B6%E5%BA%A6",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 13,
-        "image": ""
+        "title": "羅漢腳渡海血淚：客頭把人封進船艙，黑水溝給這趟路取了四個名字",
+        "desc": "1752年重修臺灣縣志記下私渡的四個名詞：灌水、放生、種芋、餌魚。客頭招攬乘客、封死艙蓋、夜裡出洋，到了台灣海岸把人騙下沙洲，陷泥者叫種芋、被潮沖走叫餌魚。渡台悲歌寫勸君切莫過台灣，台灣恰似鬼門關，十去六死三留一回頭的諺語流傳閩粵沿海。本文寫渡海過程本身，羅漢腳上岸後的生活另有專文。",
+        "category": "history",
+        "href": "/history/%E7%BE%85%E6%BC%A2%E8%85%B3%E6%B8%A1%E6%B5%B7%E8%A1%80%E6%B7%9A",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/luohanjiao-crossing-lukang-tianhou.webp"
       },
       {
-        "title": "歡樂無法黨：香菜蛋糕、柚子名單，和一個沒走完法人登記的政治實驗",
-        "desc": "網路創作者的組黨實驗，2019 年 11 月 14 日，邱威傑、張志祺與陳子見以香菜蛋糕和黨主席選舉完成創黨大會，同月 21 日把柴犬柚子列為 13 席不分區名單首位。邱威傑稱這是無意投入 2020 選舉的「大型公民教育課」；2021 年 2 月 19 日，內政部因備案後一年內未完成法人登記而廢止備案。笑話降低了政治門檻，卻不能取代組織、財務與代表性的責任，留下如何讓人願意進場又對進場負責的問句。",
-        "category": "politics",
-        "href": "/politics/%E6%AD%A1%E6%A8%82%E7%84%A1%E6%B3%95%E9%BB%A8",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 8,
-        "image": ""
+        "title": "耕者有其田：十九萬戶佃農拿到地契，地主拿到股票",
+        "desc": "1953年1月26日實施耕者有其田條例公布，地主保留中等水田3甲，超過的出租耕地由政府徵收，轉售給現耕佃農。這一輪徵收放領139249公頃，創設自耕農194823戶，地價以全年收穫量2.5倍計算，佃農分十年繳清，地主補償七成實物土地債券、三成四大公營事業股票。它是分配正義的成就，也是共有地主被犧牲的現場，生產力神話則被近年研究打上問號。",
+        "category": "history",
+        "href": "/history/%E8%80%95%E8%80%85%E6%9C%89%E5%85%B6%E7%94%B0",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/land-to-tiller-monument.webp"
       },
       {
-        "title": "第一次總統直選：飛彈逼近時，選票如何成為台灣的制度",
-        "desc": "民主轉型關鍵一役，1994 年修憲確立正副總統聯名直選、任期四年，1996 年 3 月 23 日首次由公民選出國家領導人。四組候選人競逐，1,088 萬人投票、投票率 76.04%，李登輝與連戰以 54% 勝出；中國飛彈試射與軍演同時逼近。野百合訴求、國會改選與地方首長直選在此匯流，留下的不只是勝負，而是每四年重新授權、讓人民定期介入爭議的制度。",
-        "category": "politics",
-        "href": "/politics/%E7%AC%AC%E4%B8%80%E6%AC%A1%E7%B8%BD%E7%B5%B1%E7%9B%B4%E9%81%B8",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 10,
-        "image": "/article-images/politics/presidential-office-building-taipei.webp"
+        "title": "臺灣總督府：一個人握有立法與軍權，統治台灣五十年",
+        "desc": "1895年6月17日，臺灣總督府在台北開始運作，首任總督樺山資紀總攬軍事、行政與司法。此後五十年，十九任總督透過六三法委任立法、警察保甲、土地調查與專賣制度，把台灣編進日本帝國。1919年文官總督上任，1936年軍人總督回歸，1945年10月25日總督府停止職權。本文寫制度本身，與總統府建築專文分工，並交代十九任總督的任期與權力來源。",
+        "category": "history",
+        "href": "/history/%E8%87%BA%E7%81%A3%E7%B8%BD%E7%9D%A3%E5%BA%9C",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/taiwan-governor-general-office-building.webp"
       },
       {
-        "title": "台灣總統的寵物：從官邸裡的威權狼犬到「第一貓」的社會共鳴",
-        "desc": "第一寵物群像，從 1951 年前後進入士林官邸的護衛狼犬，到李登輝繁衍三十多隻黃金獵犬、陳水扁的台灣犬「勇哥」，寵物逐漸承載個人風格與本土認同。馬小九因特別費爭議闖進法治攻防，蔡英文收編浪貓，也領養退役導盲犬與搜救犬，賴清德則陪伴浪犬 Luke 至 18 歲離世。這些動物既是動保形象的招牌，也不斷把公家資源與政策責任的追問帶回官邸。",
-        "category": "politics",
-        "href": "/politics/%E7%B8%BD%E7%B5%B1%E7%9A%84%E5%AF%B5%E7%89%A9",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 8,
-        "image": ""
+        "title": "莎韻：十七歲少女墜溪失蹤，總督府把她的名字鑄成一口鐘",
+        "desc": "1938年9月27日，宜蘭南澳利有亨社泰雅族少女莎韻哈勇與同學替被徵召的日本教師田北正記搬運行李下山，行經武塔南溪獨木橋時遇暴風雨溪水暴漲，失足墜溪行方不明，遺體始終未尋獲。台灣總督長谷川清1941年頒贈愛國少女莎韻之鐘，歌曲、電影與教科書接力把意外寫成皇民化典範，戰後旋律改詞成月光小夜曲流傳至今。",
+        "category": "history",
+        "href": "/history/%E8%8E%8E%E9%9F%BB",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/sayon-bell-still.webp"
       },
       {
-        "title": "台灣選舉造勢文化與舞台車美學：從「凍蒜」到民主嘉年華的社會學觀察",
-        "desc": "街頭的民主嘉年華，油壓舞台車從廟會酬神與婚喪喜慶演進而來，沈昭良以《STAGE》記錄其庶民美學；1980 年代跟著抗議人潮移動的炭烤香腸，成了「民主香腸」，中南部以炒米粉、貢丸湯款待鄉親的米粉場，也已飄香超過 30 年。「凍蒜」以閩南語「當選」諧音喊成集體口號，2001 年法務部函釋的 30 元以下宣傳品原則，並非賄選的絕對界線。網路迷因再盛，實體晚會的劇場效應仍難取代。",
-        "category": "politics",
-        "href": "/politics/%E9%81%B8%E8%88%89%E9%80%A0%E5%8B%A2",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "選舉過程：從空票匭到深夜開票，一場全民參與的民主儀式",
-        "desc": "全民可見的民主儀式，從投票日早上 8 點展示空票匭，到下午 4 點後逐張高舉選票、唱名記票，開完再次展示空匭。1996 年首次總統直選投票率達 76.04%，2024 年仍有 71.86%；選前 10 天禁止發布或引述民調，戶政機關於投票日前 20 天自動編造名冊。選後報告表由主任管理員與監察員簽章、張貼查閱，選票封存護送。這套低科技、高透明的手工流程，讓每一票都成為可公開查證的實體證據。",
-        "category": "politics",
-        "href": "/politics/%E9%81%B8%E8%88%89%E9%81%8E%E7%A8%8B",
-        "date": "2026-12-15T17:21:14+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "台灣民謠與歌謠：從被盜用到被世界聽見",
-        "desc": "台灣百年民謠史：1996 年奧運宣傳片配樂選用郭英男遭盜用的阿美族吟唱，他本人卻毫不知情，1998 年興訟討回名字。往前是 1930 年代台語歌黃金期，純純〈桃花泣血記〉賣出七、八萬張；這些歌遭皇民化改編為軍歌，戒嚴後四月望雨列禁歌，鄧雨賢 37 歲病逝、純純 29 歲早夭。布農族〈祈禱小米豐收歌〉以自然泛音和聲改寫音樂起源學。民謠不只是音樂，而是聲音在滅音與盜用中倖存、重新定義自己的故事。",
-        "category": "music",
-        "href": "/music/%E5%8F%B0%E7%81%A3%E6%B0%91%E8%AC%A0%E8%88%87%E6%AD%8C%E8%AC%A0",
-        "date": "2026-12-15T17:20:12+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "人間雜誌",
-        "desc": "陳映真創辦的報導雜誌，1985 年 11 月在台北誕生，以攝影與文字記錄農民、勞工、原住民及都市邊緣人，讓影像與文字成為平等的敘事語言。1987 年第 15 期專訪顏文閂，揭露桃園機場事件另一面；王信、關曉榮、阮義忠、蔡明德等人奠定報導攝影傳統。1989 年 9 月因財務壓力停刊，4 年僅出版 47 期，卻培育藍博洲等整代創作者，證明安靜記錄的力量能比雜誌壽命更長。",
-        "category": "culture",
-        "href": "/culture/%E4%BA%BA%E9%96%93%E9%9B%9C%E8%AA%8C",
-        "date": "2026-12-15T17:15:42+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "咖波：一隻不像貓的貓，如何變成台灣人的聊天語言",
-        "desc": "亞拉創作的貓貓蟲，2014 年首篇漫畫在巴哈姆特發表，同年推出首檔 LINE 原創貼圖。這隻像貓又像蟲的藍色角色有 6 隻腳，貪吃、調皮，連朋友也吞得下；2015 年獲 LINE Webtoon 漫畫比賽短篇創作組冠軍，2015 至 2020 年連載共 524 話，並跨足遊戲、書籍、展覽、聯名商品與咖波屋。牠先成為聊天時的情緒反應，再長成實體品牌，證明可愛不必磨平攻擊性，也能替人說出說不清楚的日常情緒。",
-        "category": "culture",
-        "href": "/culture/%E5%92%96%E6%B3%A2",
-        "date": "2026-12-15T17:15:42+08:00",
-        "readingTime": 6,
-        "image": "/article-images/culture/capoo-taipei-station-2025.jpg"
-      },
-      {
-        "title": "巴哈姆特",
-        "desc": "台灣電玩動漫社群，1996 年由資工所研究生陳建弘架設 BBS 站，站名取自《最終幻想》的龍。首日 247 人上站，1997 年電視專訪後單日飆至 3,000 多人；2000 年成立旺普網路，直到 2001 年 11 月才首度單月收支平衡。如今會員逾 600 萬，2024 年底 SimilarWeb 全台網站排行第 5、遊戲類第 1，並延伸出動畫瘋與累積 30 萬篇新聞的 GNN。平台不斷更迭，不輕易刪文與板主半自治的信任，仍讓次文化愛好者有地方只跟懂的人說話。",
-        "category": "culture",
-        "href": "/culture/%E5%B7%B4%E5%93%88%E5%A7%86%E7%89%B9",
-        "date": "2026-12-15T17:15:42+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "飛魚：一條魚規定了蘭嶼人的日曆、餐桌與禁忌",
-        "desc": "蘭嶼飛魚文化，以達悟族順黑潮洄游的魚汛為曆法核心，每年 3 至 6 月飛魚經過東岸，約 11 個祭儀從 2 月招魚祭延續到中秋後終食祭。三類飛魚階序分明，黑鰭魚乾不可火烤，捕撈、專鍋水煮、曬乾、分食到停吃都有禁忌，終食祭後禁食，翌春招魚祭後才解禁。這套飛魚祭已獲內政部登錄為無形文化資產。一條魚不只餵養島嶼，更訂下人與海洋共存的契約。",
-        "category": "food",
-        "href": "/food/%E9%A3%9B%E9%AD%9A",
-        "date": "2026-12-15T17:15:42+08:00",
-        "readingTime": 14,
-        "image": ""
-      },
-      {
-        "title": "北大特區：三十年都市計畫與大學城生活實驗",
-        "desc": "三峽大學城，北大特區橫跨新北三峽與樹林，從 1895 年隆恩埔戰場到曾被戲稱「北大荒」的重劃區，2000 年後以德國海德堡為藍圖開發。學勤路長約 1.2 公里、寬 76 米，兩側建築退縮 18 米，塑造藝術大道；都市計畫變更與容積移轉，卻讓原本限高約 7 層的街區出現 20 層以上高樓。當人口逼近 5.2 萬、三鶯線即將通車，美學與宜居的實驗，仍要面對學區額滿、仕紳化與選擇性認同。",
-        "category": "geography",
-        "href": "/geography/%E5%8C%97%E5%A4%A7%E7%89%B9%E5%8D%80",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "台灣原住民神話：從洪水到創世的口傳史詩",
-        "desc": "台灣原住民的口傳史詩，從泰雅族「裂岩處」巨石誕生始祖，到阿美族馬蘭部落洪水後的兄妹婚與白石生人，再到布農族巨蛇堵溪、Kaipisi 鳥取火與射日，呈現各族對創世、災難與自然秩序的理解。被射中的太陽化為月亮，並傳授依月相栽種小米與祭儀，讓人與自然從衝突走向和解。這些故事世代口傳、沒有定本，隨語言與生活方式分岔演變，是維繫族群認同、社會規範與人地關係的活態文化。",
-        "category": "culture",
-        "href": "/culture/%E5%8E%9F%E4%BD%8F%E6%B0%91%E7%A5%9E%E8%A9%B1",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "台灣殯葬文化與生死觀",
-        "desc": "台灣殯葬的安靜革命，從風水土葬、撿骨與孝女白琴的哭聲，走向火葬和環保自然葬。1970 年代政府因公共衛生與土地不足推動火葬，2019 年火化率達 98.7%。2009 年聖嚴法師以不發訃聞、不築墓、不立碑的樹下植存，讓環保葬進入主流視野；2017 年環保葬 9,135 件首度超越土葬，2023 年底累計逾 14 萬人。當排場不再是孝心的唯一答案，死亡的決定權也從家族移向個人，送別逐漸從展示給活人看，走向讓死者安靜離開。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E6%AE%AF%E8%91%AC%E6%96%87%E5%8C%96%E8%88%87%E7%94%9F%E6%AD%BB%E8%A7%80",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "擲筊：在 50% 的機率背後，聽見神明的聲音",
-        "desc": "人神溝通的民間儀式，一對半月形筊杯以聖筊、笑筊、陰筊回應信眾；嘉義職人黃奕薰堅持以刺竹頭製筊，從採集、曝曬、陰乾到裁切需數年，寄寓「留德」之意。筊杯重心使平坦面朝上機率略高，聖筊約落在 50% 至 52%；屏東歸來慈天宮 2026 年擲筊大賽以連續 20 個聖筊挑戰 300 萬元獎金，至今最高僅 17 筊。科學能解釋機率與立筊，信仰卻承接人們在搬家、婚姻等抉擇中的不安，讓清脆落地聲成為繼續前行的肯定。",
-        "category": "culture",
-        "href": "/culture/%E6%93%B2%E7%AD%8A",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "族群（閩南客家原住民外省新住民）",
-        "desc": "台灣族群關係，「四大族群」不是自然形成，而是 1993 年提出的政治敘事框架，將人群分為原住民、閩南、客家與外省。1994 年「山胞」正名為「原住民」，2016 年總統代表政府向原住民族道歉；1988 年逾萬人參與客家還我母語運動，2024 年新住民已達 57 萬人。分類提供共同的自我描述語言，也遺漏平埔族等群體；當語言持續流失、通婚與多重認同改寫邊界，誰算「我們」仍是每一代都要重談的問題。",
-        "category": "culture",
-        "href": "/culture/%E6%97%8F%E7%BE%A4%EF%BC%88%E9%96%A9%E5%8D%97%E5%AE%A2%E5%AE%B6%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%A4%96%E7%9C%81%E6%96%B0%E4%BD%8F%E6%B0%91%EF%BC%89",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "注音符號：台灣獨有的文字密碼",
-        "desc": "台灣日用標音系統，注音符號在 1913 年讀音統一會上成形，1918 年正式公布，1930 年由「注音字母」改為今名。37 個符號依中文語音結構組成，源自古漢字簡化；1958 年中國大陸推行漢語拼音後，台灣成為全球唯一仍在日常大量使用的地區。它是小一開學後前 10 週的文字啟蒙，注音輸入法也是台灣最主流的中文輸入方式；從網路用語到文創設計，它從拼音工具變成承載集體記憶與文化認同的共同密碼。",
-        "category": "culture",
-        "href": "/culture/%E6%B3%A8%E9%9F%B3%E7%AC%A6%E8%99%9F",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "鹽水蜂炮：一座炮城，如何把瘟疫記憶留在鹽水街上",
-        "desc": "臺南元宵民俗，鹽水蜂炮以關帝遶境、「犁蜂炮」儀式與數千沖天炮齊發的炮城聞名。地方四種起源說中，以 1885 年迎關帝驅疫最常被接受，官方並未將傳說視為定論；今日形制約自 1936 年後形成，1980 年出現炮城，2008 年登錄為民俗。從家戶手藝到專業工班，這場火光盛事也面對技藝傳習、群聚安全與空氣污染，觀光客看見火力，居民守護的卻是規矩。",
-        "category": "culture",
-        "href": "/culture/%E9%B9%BD%E6%B0%B4%E8%9C%82%E7%82%AE",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "台灣當代藝術",
-        "desc": "解嚴後勃發的藝術生態，從 1983 年北美館開館到替代空間興起，台灣藝術家以殖民、戒嚴與民主化經驗拓展政治、族群和性別議題。1995 年起持續參與威尼斯雙年展，2003 年卻因中國介入改以平行展登場；黃心健的 VR 作品《輪迴》 2022 年獲林茲電腦動畫榮譽獎。半導體技術滋養新媒體創作，南島連結與去中心化趨勢鬆動台北中心，讓歷史創傷成為與世界對話的語言。",
-        "category": "art",
-        "href": "/art/%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "解嚴後台灣文學",
-        "desc": "解嚴後文學轉型，1987 年 7 月 15 日結束 38 年戒嚴，政治、性別與母語禁忌隨之鬆綁。藍博洲《幌馬車之歌》追索白色恐怖，朱天文《荒人手記》以同志書寫奪首屆時報文學百萬小說獎，原住民作家則以中文重詮自身文化。1988 年報禁開放擴大發表空間，市場與文學獎也帶來商品化、制式化壓力；自由開啟的不是答案，而是認同與藝術價值的長期拉扯。",
-        "category": "art",
-        "href": "/art/%E8%A7%A3%E5%9A%B4%E5%BE%8C%E5%8F%B0%E7%81%A3%E6%96%87%E5%AD%B8",
-        "date": "2026-12-15T17:09:58+08:00",
-        "readingTime": 8,
-        "image": ""
+        "title": "警備總部：它審查歌曲也審判平民，戒嚴三十八年的執行者",
+        "desc": "1958年5月，臺灣警備總司令部合併保安、民防與衛戍單位成立，執行1949年頒布的戒嚴令。它查禁898首歌曲、審查出版品、管制入出境、監聽通訊，並以軍事法庭審判平民，1980年美麗島大審判處八人重刑。1987年解嚴後它仍存在五年，1992年8月1日裁撤。警總二字，至今仍是威權統治的代名詞，本文寫它的運作邏輯與檔案的最終去向。",
+        "category": "history",
+        "href": "/history/%E8%AD%A6%E5%82%99%E7%B8%BD%E9%83%A8",
+        "date": "2026-12-17T11:12:04+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/taiwan-garrison-command-judgment-1979.webp"
       }
     ],
     "en": [
+      {
+        "title": "Rayark: A Musical Empire Built on Aesthetics, and Its Fourteen Years of Fractures",
+        "desc": "In 2012, six young graduates from NTU's College of Electrical Engineering and Computer Science pooled NT$30 million to create Cytus, which hit number one on charts in 14 countries within a month. Fourteen years later, they have the Deemo animation, eleven years of undelivered Project Polyphony animations, Sdorica entering maintenance mode in February 2026, and the decision to cut staff after the 2020 ICE Morse code incident to protect their Chinese market. Aesthetics allowed Rayark to be seen by the world, but also caused it to stumble in every field outside of music.",
+        "category": "technology",
+        "href": "/en/technology/rayark-games",
+        "date": "2026-12-17T08:44:47+08:00",
+        "readingTime": 20,
+        "image": "/article-images/technology/rayark-cafe-2021.webp"
+      },
+      {
+        "title": "When Plagues Dissipate, Fireworks Become Tradition: The Unexpected Evolution of Taiwan's Festival Culture",
+        "desc": "The unexpected evolution of Taiwan's festivals: Yanshui Beehive Fireworks originated from 1885 plague-fighting firecrackers and was later named one of Discovery's top ten most dangerous festivals; Mazu pilgrimages shifted routes due to the First Sino-Japanese War, creating a 300km route; Mid-Autumn BBQ is a 1980s advertising creation now practiced by 87% of families. Taiwan's festivals survive through constant rewriting.",
+        "category": "culture",
+        "href": "/en/culture/traditional-festivals-and-celebrations",
+        "date": "2026-12-16T13:54:45+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Taiwan's Scooter Culture",
+        "desc": "The island with the world's highest scooter density: 23 million people riding over 14 million scooters, not by choice, but due to a long-standing absence of public transit. From SYM's 1961 Honda-licensed beginnings to KYMCO's global top-five production, and Horace Luke's Gogoro attempting to turn the island into an electric two-wheeler testing ground—all beneath the shadow of 3,000 annual traffic fatalities and a traditional repair industry in transition.",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-16T13:54:45+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
       {
         "title": "Taiwan's Religious Faith: An Empire of Faith Grown from Fear",
         "desc": "The island with the world's highest temple density and Asia's second-highest religious freedom ranking, the two major folk beliefs—Wangye and Mazu—both have historical origins tied to plague and death. From 17th-century military immigrants carrying deity statues across the Black Ditch, to the 94-point score in the 2025 Freedom Report; from the 1953 ban on Yiguandao to its 1987 legalization as the first after martial law was lifted, to the four major Buddhist mountains and the Presbyterian Church each taking their own path in church-state relations—Taiwan's faith is not in scriptures, but in the incense smoke at street corners.",
@@ -291,24 +318,6 @@
         "href": "/en/culture/taiwan-temple-festivals-and-performance-troupes",
         "date": "2026-12-15T16:25:56+08:00",
         "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "When Plague Became Fireworks: The Accidental Evolution of Taiwan's Festival Culture",
-        "desc": "A small town ritual of setting off firecrackers against plague 140 years ago became one of the world's most dangerous folk festivals",
-        "category": "culture",
-        "href": "/en/culture/traditional-festivals-and-celebrations",
-        "date": "2026-12-15T12:29:01+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "Taiwan's Motorcycle Culture",
-        "desc": "The country with the world's highest motorcycle density isn't that way because people love to ride—it's because there was no other choice. Now it has unexpectedly become the global testbed for electric two-wheelers.",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-15T12:29:01+08:00",
-        "readingTime": 10,
         "image": ""
       },
       {
@@ -528,22 +537,13 @@
         "image": "/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp"
       },
       {
-        "title": "Liu Ming-chuan: The Modernization Pioneer Who Lit Taiwan's First Electric Lamp Amidst Power and Controversy",
-        "desc": "From the son of a salt tycoon to Taiwan's first Governor, Liu Ming-chuan's six years in Taiwan drove railway and postal development and lit the Qing Empire's first electric lamp in Taipei.",
+        "title": "Liu Ming-chuan: Lighting Taiwan's First Electric Lamp, a Modernization Pioneer Running Amid Power and Controversy",
+        "desc": "From son of a salt smuggler to Taiwan's first governor, Liu Ming-chuan's six years on the island saw him advance railways and postal services, and light the Qing Empire's first electric lamp in Taipei City. Yet his strategic decision to \"withdraw from Keelung to defend Tamsui\" and his aggressive indigenous pacification and land tax reform policies left deep debates and shadows in history.",
         "category": "people",
         "href": "/en/people/liu-mingchuan",
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 14,
         "image": "/article-images/people/liu-mingchuan-bust-daqian-pavilion-2024.webp"
-      },
-      {
-        "title": "Sun Yun-suan: The Engineer-Director Who Lit Up Taiwan from the Darkness",
-        "desc": "From a five-month post-war power restoration miracle to his foresight in betting on the semiconductor industry, Sun Yun-suan laid the foundation for Taiwan's modernization with engineering pragmatism and integrity.",
-        "category": "people",
-        "href": "/en/people/sun-yun-suan",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/sun-yun-suan-chongqing-south-road-residence-2015.webp"
       }
     ],
     "ja": [
@@ -675,7 +675,7 @@
       },
       {
         "title": "台湾の産業転換とアップグレード：製造大国からイノベーション強国へ",
-        "desc": "台湾の産業構造は労働集約型から知識集約型へ移行し、「5+2産業イノベーション計画」や「6大核心戦略産業」などの政策を通じて、伝統的製造業のアップグレードと新興産業の発展を推進している。",
+        "desc": "戦後の台湾は農業から知識経済へと歩んできました。1950年から1965年にかけて約15億米ドルの対米援助を受け、1966年には世界初の加工輸出区である高雄加工輸出区を設立しました。1974年から1979年にかけては十大建設を推進し、1980年には新竹科学園区が設立、1987年にはTSMC（台湾積体電路製造）が創立されました。2016年には政府が「5+2産業イノベーション計画」を推進し、2020年には「6大中核戦略産業」を提唱しました。2024年現在、TSMCの全世界におけるファウンドリ市場シェアは60%を超え、MediaTekのスマートフォン向けチップのシェアは30%を超えています。また、政府は2030年までに研究開発費の対GDP比を4%にする目標を掲げています。",
         "category": "economy",
         "href": "/ja/economy/industrial-transformation-from-manufacturing-to-innovation",
         "date": "2026-12-12T19:59:34+08:00",
@@ -1236,8 +1236,8 @@
         "image": "/article-images/history/jingmei-first-court-bench-2023.webp"
       },
       {
-        "title": "El traslado del Gobierno Nacionalista a Taiwán y la reconstrucción de posguerra",
-        "desc": "Yan Jiagan llegó desde Fujian y fue testigo histórico del traslado del Gobierno Nacionalista a Taiwán en 1949. Un millón doscientos mil militares y civiles, 38 años de ley marcial, reforma agraria: ¿cómo transformó este período la historia de Taiwán?",
+        "title": "El traslado del Gobierno Nacional a Taiwán y la reconstrucción de posguerra",
+        "desc": "Tras la derrota en la Guerra Civil China en 1949, el gobierno de la República de China se trasladó a Taipéi el 7 de diciembre, con aproximadamente 1.2 millones de militares y civiles que llegaron a la isla con el gobierno. La ley marcial promulgada en mayo de ese mismo año se mantuvo durante 38 años y 2 meses, hasta que Chiang Ching-kuo la levantó en 1987; durante este periodo, unas 140,000 personas se vieron implicadas en casos políticos. El gobierno promovió simultáneamente la reducción del alquiler de tierras (programa 375), la liberación de tierras públicas y el programa 'la tierra para quien la cultiva'. En junio de 1949 se implementó una reforma monetaria para emitir el nuevo dólar taiwanés, y entre 1951 y 1965 se recibió ayuda estadounidense por valor de US$1,482 millones. Asimismo, se crearon los 'villages de veteranos' para asentar a las familias de los militares, remodelando la estructura demográfica, rural y económica.",
         "category": "history",
         "href": "/es/history/kmt-government-relocation-and-postwar-reconstruction",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1263,8 +1263,8 @@
         "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
       },
       {
-        "title": "Movimientos sociales en Taiwán durante el periodo de dominio japonés",
-        "desc": "En los documentos de vigilancia de la policía imperial se oculta un mapa de cómo los taiwaneses se resistieron. En la década de 1920, peticiones parlamentarias, cooperativas agrícolas y partidos subterráneos surgieron simultáneamente, pero terminaron enfrentándose entre sí.",
+        "title": "Movimientos sociales en Taiwán durante el periodo de ocupación japonesa",
+        "desc": "El 30 de enero de 1921, Lin Hsien-tang lideró a 178 personas en una petición al Parlamento Imperial japonés para establecer un parlamento en Taiwán; el 17 de octubre del mismo año se fundó la Asociación Cultural de Taiwán con Chiang Wei-shui como director ejecutivo. En 1927, el Partido del Pueblo de Taiwán se convirtió en el primer partido político de los taiwaneses bajo el dominio japonés. Entre 1925 y 1928 ocurrieron eventos clave como la detención de 93 cañicultores de Erlin, la fundación de la Unión de Agricultores de Taiwán (con 24,100 miembros en su apogeo) y la creación del Partido Comunista de Taiwán en Shanghái. Tras 15 intentos fallidos de petición parlamentaria, surgieron tres líneas ideológicas que competían entre sí; Chiang Wei-shui falleció en 1931.",
         "category": "history",
         "href": "/es/history/social-movements-during-japanese-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1353,8 +1353,8 @@
         "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
       },
       {
-        "title": "Tortilla de ostras: historia de su evolución culinaria de la pobreza a la comida nacional",
-        "desc": "Un platillo callejero taiwanés nacido de la escasez de alimentos, cómo evolucionó desde el \"jiān chuí\" (tortilla frita) de la era de Koxinga hasta convertirse en la comida nacional que hoy cautiva dentro y fuera de Taiwán, y los secretos de salsa y pasta de almidón que esconde tras de sí.",
+        "title": "Oyster Omelet: La evolución del sabor, de la pobreza a la comida nacional",
+        "desc": "La leyenda sobre el origen de la tortilla de ostra se remonta a 1661, durante el asedio de Koxinga a la Fortaleza de Zeelandia, cuando debido a la escasez de alimentos se mezcló masa de batata con ostras para crear un sustituto alimenticio. Tras el gobierno de Koxinga en Taiwán, las ostras se incluyeron en los impuestos bajo el nombre de \"impuesto del ostión\". La masa se prepara con una proporción aproximada de 1:2 de harina de batata y almidón de maíz; en el norte se suele usar pak choi, mientras que en Tainan se mantiene la tradición de usar brotes de soja. Un ejemplo de su trascendencia es la marca de chips de ostra Huayuan lanzada en 1986, que ha permanecido en el mercado durante 40 años con ventas anuales que alcanzan los NT$120 millones de paquetes, superando los diez millones de paquetes en su mes de mayor éxito.",
         "category": "food",
         "href": "/es/food/oyster-omelet",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1517,8 +1517,8 @@
         "image": "/article-images/history/jingmei-first-court-bench-2023.webp"
       },
       {
-        "title": "Le repli du gouvernement nationaliste à Taïwan et la reconstruction d'après-guerre",
-        "desc": "Yan Chia-kan a quitté le Fujian pour assister à l'exil du gouvernement nationaliste en 1949. 1,2 million de civils et soldats, 38 ans de loi martiale, réforme agraire — comment cette période a-t-elle redessiné Taïwan ?",
+        "title": "Le transfert du gouvernement national à Taïwan et la reconstruction d'après-guerre",
+        "desc": "Après la défaite lors de la guerre civile entre le Kuomintang et le Parti communiste en 1949, le gouvernement de la République de Chine s'est installé à Taipei le 7 décembre, accompagné d'environ 1,2 million de militaires et de civils. L'état de siège promulgué en mai de la même année a duré 38 ans et 2 mois, jusqu'à sa levée par Chiang Ching-kuo en 1987, période durant laquelle environ 140 000 personnes ont été impliquées dans des affaires politiques. Le gouvernement a simultanément promu la réduction de 37,5 % des loyers, l'attribution des terres publiques et le principe « la terre appartient à celui qui la cultive ». En juin 1949, une réforme monétaire a été mise en œuvre avec l'émission du nouveau dollar taïwanais. De 1951 à 1965, le pays a reçu 1,482 milliard de dollars US d'aide américaine, et les villages de militaires (juncun) ont été créés pour installer les familles des soldats, remodelant ainsi la structure démographique, rurale et économique.",
         "category": "history",
         "href": "/fr/history/kmt-government-relocation-and-postwar-reconstruction",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1526,8 +1526,8 @@
         "image": "/article-images/history/land-reform-acts-display-2021.webp"
       },
       {
-        "title": "Les mouvements sociaux à Taïwan sous l'ère coloniale japonaise",
-        "desc": "Dans les dossiers de surveillance de la police impériale se cache une carte de la résistance taïwanaise. Dans les années 1920, pétitions parlementaires, associations paysannes et parti clandestin : trois fronts s''embrasent simultanément, mais se retournent les uns contre les autres.",
+        "title": "Mouvements sociaux à Taïwan sous la colonisation japonaise",
+        "desc": "Le 30 janvier 1921, Lin Hsien-tang, à la tête de 178 personnes, adresse une pétition au Parlement impérial japonais pour la création d'un parlement taïwanais. Le 17 octobre de la même année, l'Association culturelle de Taïwan est fondée, avec Chiang Wei-shui comme secrétaire général. Le 10 juillet 1927, le Parti populaire de Taïwan est fondé, devenant le premier parti politique des Taïwanais sous la domination japonaise. En 1925, lors de l'incident des cultivateurs de canne d'Erlin, 93 personnes sont arrêtées. En 1926, l'Union des paysans de Taïwan est fondée, atteignant 24 100 membres à son apogée. En 1928, le Parti communiste de Taïwan est fondé à Shanghai. Les 15 pétitions au parlement échouent toutes ; trois courants s'embrasent simultanément, mais se font aussi concurrence mutuellement. En 1931, Chiang Wei-shui décède.",
         "category": "history",
         "href": "/fr/history/social-movements-during-japanese-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1625,8 +1625,8 @@
         "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
       },
       {
-        "title": "L'omelette aux huîtres : histoire d'une évolution gustative de la misère à la cuisine nationale",
-        "desc": "Une spécialité taïwanaise née de la pénurie alimentaire, comment le « Jianchui » de l'ère de Koxinga s'est transformé en un plat national aujourd'hui célèbre dans le monde entier, et les secrets gustatifs de la pâte d'amidon et de la sauce qui se cachent derrière.",
+        "title": "Oyster Omelette : l'évolution gustative d'un plat de subsistance à un mets national",
+        "desc": "La légende de l'origine de l'omelette aux huîtres remonte à 1661, lors du siège de Fort Zeelandia par Koxinga ; en raison de la pénurie de nourriture, une pâte de patate douce mélangée à des huîtres était préparée sous forme de « galettes » pour servir de ration. Après l'établissement du royaume de Koxinga à Taïwan, les huîtres furent intégrées au système fiscal sous le nom de « taxe sur les huîtres ». La pâte est composée d'un mélange d'amidon de patate douce et d'amidon de tapioca dans un ratio d'environ 1:2 ; le nord utilise souvent du bok choy, tandis que Tainan privilégie les pousses de soja. Un exemple de fusion culinaire est la chips à l'omelette aux huîtres de Huayuan lancée en 1986, qui connaît un succès durable depuis 40 ans avec des ventes annuelles atteignant NT$ 120 millions d'unités (120 millions de sachets) et un pic mensuel dépassant les dix millions de sachets.",
         "category": "food",
         "href": "/fr/food/oyster-omelet",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1852,8 +1852,8 @@
         "image": "/article-images/economy/aama-15th-cohort-2026.webp"
       },
       {
-        "title": "Đài Loan và nền kinh tế tuần hoàn cùng tái chế nguồn lực",
-        "desc": "Chuyển đổi từ nền kinh tế tuyến tính sang kinh tế tuần hoàn, khám phá mô hình thu hồi tài nguyên, xử lý chất thải và phát triển bền vững của Đài Loan",
+        "title": "Kinh tế tuần hoàn và tái sử dụng tài nguyên tại Đài Loan",
+        "desc": "Hệ thống tuần hoàn được thúc đẩy bởi điều kiện địa lý hẹp và dân cư đông đúc, đưa tỷ lệ tái chế rác thải sinh hoạt từ mức một chữ số lên 58,55% vào năm 2024 nhờ trách nhiệm mở rộng của nhà sản xuất và chế độ tái chế \"4 trong 1\".",
         "category": "economy",
         "href": "/vi/economy/circular-economy-and-resource-recycling",
         "date": "2026-12-11T08:42:04+08:00",
@@ -1879,8 +1879,8 @@
         "image": "/article-images/lifestyle/nanmen-market-2023.webp"
       },
       {
-        "title": "Chiến tranh camphor thế kỷ 19: Hương vị mà thế giới muốn, ẩn chứa trong núi của người bản địa",
-        "desc": "Năm 1864, Sử Ôn Hầu tại Đàm Thủy viết ba con số: 6, 16, 28. Một đơn vị camphor từ nơi sản xuất đến Hồng Kông, giá tăng gần năm lần. Chênh lệch giữa các bậc, là túi tiền của quan đạo đô — và những núi của người bản địa.",
+        "title": "Cuộc chiến long não thế kỷ 19: Hương thơm thế giới ẩn giấu nơi núi rừng của người bản địa",
+        "desc": "Năm 1864, Lãnh sự Anh Swinhoe đã ghi chép tại Tamsui rằng: chi phí sản xuất một gánh long não là 6 USD, quan Đạo Đài thu mua với giá 16 USD và bán tại Hồng Kông với giá 28 USD, phần chênh lệch rơi vào túi quan lại. Năm 1868, tàu Anh HMS Algerine đã pháo kích An Bình, buộc triều đình nhà Thanh phải ký \"Hiệp ước Long não\" nhằm bãi bỏ việc kinh doanh của nhà nước; năm 1886, Lưu Minh Truyền thành lập Não vụ cục để độc quyền kinh doanh, đến năm 1899 ban hành Luật Độc quyền và năm 1901 thiết lập Cục Độc quyền Long não. Từ năm 1891 đến 1895, xuất khẩu long não của Đài Loan chiếm từ 30% đến 66% toàn cầu; giai đoạn 1900 đến 1906, sau cuộc kháng Nhật của bộ tộc Đại Báo, dân số đã sụt giảm mạnh, cái giá phải trả chính là núi rừng và các tuyến phòng thủ của người bản địa.",
         "category": "history",
         "href": "/vi/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",
@@ -1998,8 +1998,8 @@
         "image": "/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp"
       },
       {
-        "title": "Transformasi Industri Taiwan: Dari Negara Manufaktur Menjadi Kekuatan Inovasi",
-        "desc": "Struktur industri Taiwan beralih dari padat karya ke padat pengetahuan, mendorong peningkatan manufaktur tradisional dan pengembangan industri baru melalui kebijakan seperti Inovasi 5+2 dan 6 Industri Strategis Inti.",
+        "title": "Transformasi dan Peningkatan Industri Taiwan: Dari Raksasa Manufaktur Menjadi Negara Inovasi Kuat",
+        "desc": "Pasca-perang, Taiwan bertransformasi dari ekonomi agraris menuju ekonomi berbasis pengetahuan: menerima bantuan AS sekitar US$1,5 miliar antara tahun 1950 hingga 1965, mendirikan Zona Ekspor Proses Kaohsiung pada tahun 1966 sebagai zona ekspor proses pertama di dunia, mendorong Sepuluh Proyek Pembangunan besar antara tahun 1974 hingga 1979, pendirian Science Park Hsinchu pada tahun 1980, dan berdirinya TSMC pada tahun 1987. Pada tahun 2016, pemerintah meluncurkan Program Inovasi Industri 5+2, dan pada tahun 2020 mengusulkan 6 Industri Strategis Inti. Pada tahun 2024, pangsa pasar manufaktur wafer global TSMC telah melebihi 60%, sementara pangsa pasar chip seluler MediaTek melampaui 30%; pemerintah juga menetapkan target pengeluaran Litbang mencapai 4% dari PDB pada tahun 2030.",
         "category": "economy",
         "href": "/id/economy/industrial-transformation-from-manufacturing-to-innovation",
         "date": "2026-12-12T11:18:46+08:00",
@@ -2025,8 +2025,8 @@
         "image": "/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp"
       },
       {
-        "title": "Perang Kapur Barus Abad ke-19: Aroma yang Diinginkan Dunia, Tersembunyi di Gunung Orang Asli",
-        "desc": "Pada 1864, Swinhoe di Danshui mencatat tiga angka: 6, 16, 28. Satu tan kapur barus dari tempat asalnya ke Hong Kong, harganya melonjak hampir lima kali lipat. Selisih harga di tengah, masuk ke kantong daotai—dan gunung orang asli.",
+        "title": "Perang Kamper Abad ke-19: Aroma yang Dicari Dunia, Tersembunyi di Pegunungan Masyarakat Adat",
+        "desc": "Catatan Konsul Inggris, Sir Thomas Wade, di Tamsui pada tahun 1864: biaya produksi satu pikul kamper adalah 6 dolar, dibeli oleh pejabat Dinasti Qing seharga 16 dolar, dan dijual di Hong Kong seharga 28 dolar; selisih harga tersebut masuk ke kantong para pejabat. Pada tahun 1868, kapal Inggris HMS Algerine membombardir Anping, memaksa Dinasti Qing menandatangani \"Perjanjian Kamper\" untuk menghapuskan monopoli pemerintah; pada tahun 1886 Liu Mingchuan mendirikan Biro Urusan Kamper untuk sistem monopoli, diikuti dengan pengundangan Undang-Undang Monopoli pada tahun 1899 dan pendirian Biro Monopoli Kamper pada tahun 1901. Antara tahun 1891 hingga 1895, ekspor kamper Taiwan mencakup 30% hingga 66% dari total global; antara tahun 1900 hingga 1906, populasi suku Dapao menurun drastis setelah perlawanan terhadap Jepang, dengan harga yang harus dibayar berupa hutan pegunungan dan garis pertahanan masyarakat adat.",
         "category": "history",
         "href": "/id/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2151,8 +2151,8 @@
         "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
       },
       {
-        "title": "Gerakan Sosial Taiwan pada Masa Pendudukan Jepang",
-        "desc": "Dalam dokumen pengawasan polisi Kekaisaran, tersembunyi peta bagaimana orang Taiwan melawan. Tahun 1920-an, permohonan parlemen, serikat petani, partai bawah tanah, tiga jalur bersamaan menyala, namun saling membakar.",
+        "title": "Gerakan Sosial Taiwan di Masa Pendudukan Jepang",
+        "desc": "Pada 30 Januari 1921, Lin Hsien-tang memimpin 178 orang mengajukan petisi ke Dewan Kekaisaran Jepang untuk mendirikan Dewan Taiwan; pada 17 Oktober tahun yang sama, Persatuan Kebudayaan Taiwan didirikan, dengan Chiang Wei-shui sebagai sekretaris eksekutif; pada 10 Juli 1927, Partai Rakyat Taiwan didirikan, menjadi partai politik pertama orang Taiwan di bawah pemerintahan Jepang. Pada 1925, peristiwa petani tebu Erlin melibatkan 93 orang ditangkap; pada 1926, Serikat Petani Taiwan didirikan, dengan keanggotaan puncak 24.100 orang; pada 1928, Partai Komunis Taiwan didirikan di Shanghai. Petisi dewan 15 kali semuanya gagal, tiga aliran bergerak bersamaan, namun saling bersaing, dan pada 1931 Chiang Wei-shui meninggal dunia.",
         "category": "history",
         "href": "/id/history/social-movements-during-japanese-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2270,8 +2270,8 @@
         "image": "/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp"
       },
       {
-        "title": "A Guerra do Cânfora no Século XIX: o Aroma que o Mundo Queria, Escondido nas Montanhas dos Povos Indígenas",
-        "desc": "Em 1864, Swinhoe escreveu três números em Tamsui: 6, 16, 28. Um picul de cânfora saiu do local de produção para Hong Kong e o preço multiplicou-se quase cinco vezes. A diferença de preço no meio foi para o bolso do daotai — e para as montanhas dos povos indígenas.",
+        "title": "A Guerra do Cânfora no Século XIX: O Aroma que o Mundo Desejava Escondido nas Montanhas dos Povos Indígenas",
+        "desc": "Em 1864, o cônsul britânico Thomas Barclay registrou em Tamsui: o custo de uma carga de cânfora na origem era de 6 dólares, o governo Qing a comprava por 16 dólares e o preço de venda em Hong Kong era de 28 dólares; a diferença de lucro ficava com os oficiais do governo. Em 1868, o navio britânico HMS Algerine bombardeou Anping, forçando a Dinastia Qing a assinar o \"Tratado do Cânfora\" para abolir o monopólio estatal; em 1886, Liu Mingchuan estabeleceu o Departamento de Assuntos de Cânfora para o monopólio, seguido pela promulgação da Lei de Monopólio em 1899 e a criação do Escritório de Monopólio de Cânfora em 1901. Entre 1891 e 1895, as exportações de cânfora de Taiwan representaram de 30% a 66% do mercado global; entre 1900 e 1906, após a resistência contra o domínio japonês pela comunidade Dapao, a população diminuiu drasticamente, um custo pago com as florestas e as linhas de defesa dos povos indígenas.",
         "category": "history",
         "href": "/pt/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2405,8 +2405,8 @@
         "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
       },
       {
-        "title": "Movimentos sociais durante o período colonial japonês em Taiwan",
-        "desc": "Nos arquivos de vigilância da polícia imperial, esconde-se um mapa de como os taiwaneses resistiram. Na década de 1920, petições parlamentares, associações de camponeses e partidos clandestinos — três frentes acenderam-se ao mesmo tempo, mas voltaram-se umas contra as outras.",
+        "title": "Movimentos Sociais de Taiwan durante o Período do Domínio Japonês",
+        "desc": "Em 30 de janeiro de 1921, Lin Xian-tang liderou um grupo de 178 pessoas em uma petição ao Parlamento Imperial Japonês para a criação de uma assembleia legislativa em Taiwan. Em 17 de outubro do mesmo ano, foi fundada a Associação Cultural de Taiwan, com Chiang Wei-shui atuando como diretor executivo. Em 10 de julho de 1927, o Partido do Povo de Taiwan foi estabelecido, tornando-se o primeiro partido político formado por taiwaneses sob o domínio japonês. Em 1925, ocorreu o Incidente dos Agricultores de Cana de Erlin, resultando na prisão de 93 pessoas; em 1926, foi fundada a União dos Agricultores de Taiwan, que atingiu o auge com 24.100 membros. Em 1928, o Partido Comunista de Taiwan foi fundado em Xangai. As 15 petições parlamentares fracassaram, permitindo que três linhas de atuação distintas surgissem simultaneamente, coexistindo e competindo entre si, até o falecimento de Chiang Wei-shui em 1931.",
         "category": "history",
         "href": "/pt/history/social-movements-during-japanese-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2578,8 +2578,8 @@
         "image": "/article-images/history/government-general-building-taihoku.webp"
       },
       {
-        "title": "राष्ट्रीय सरकार का ताइवान स्थानांतरण और युद्धोत्तर पुनर्निर्माण",
-        "desc": "येन चिया-चान फूचिएन से आए, 1949 में राष्ट्रीय सरकार के ताइवान स्थानांतरण के इतिहास के गवाह बने। 12 लाख सैनिक और नागरिक, 38 साल का मार्शल लॉ, भूमि सुधार—इस इतिहास ने ताइवान को कैसे नया आकार दिया?",
+        "title": "कुओमिन्तांग सरकार का ताइवान स्थानांतरण और युद्ध के बाद पुनर्निर्माण",
+        "desc": "1949 में कुओमिन्तांग और कम्युनिस्ट पार्टी के बीच गृहयुद्ध में हार के बाद, रिपब्लिक ऑफ चाइना सरकार 7 दिसंबर को ताइपे स्थानांतरित हो गई, जिसके साथ लगभग 12 लाख नागरिक और सैन्य कर्मी ताइवान आए। उसी वर्ष मई में लागू किया गया मार्शल लॉ 38 साल 2 महीने तक जारी रहा, जिसे 1987 में चियांग जिंग-कुओ द्वारा समाप्त किया गया; इस दौरान लगभग 1.4 लाख लोग राजनीतिक मामलों में फँसे थे। सरकार ने साथ ही '375 किराया कटौती', सार्वजनिक भूमि का वितरण और 'किसानों को भूमि' जैसे सुधार लागू किए। जून 1949 में मुद्रा सुधार के माध्यम से नए ताइवान डॉलर जारी किए गए, और 1951 से 1965 के बीच 1.482 बिलियन अमेरिकी डॉलर की अमेरिकी सहायता प्राप्त हुई। साथ ही सैन्य परिवारों को बसाने के लिए 'जुआनकुन' (सैन्य बस्तियों) का निर्माण किया गया, जिससे जनसंख्या, ग्रामीण क्षेत्रों और आर्थिक संरचना का पुनर्गठन हुआ।",
         "category": "history",
         "href": "/hi/history/kmt-government-relocation-and-postwar-reconstruction",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2605,8 +2605,8 @@
         "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
       },
       {
-        "title": "जापानी शासन काल में ताइवान के सामाजिक आंदोलन",
-        "desc": "साम्राज्यवादी पुलिस की निगरानी फाइलों में छिपा है एक नक्शा कि ताइवानी लोगों ने कैसे प्रतिरोध किया। 1920 के दशक में, संसदीय याचिकाएं, किसान संघ, भूमिगत पार्टी - तीन रास्ते एक साथ भड़के, मगर एक-दूसरे की ओर ही जल उठे।",
+        "title": "जापानी शासन काल के दौरान ताइवान में सामाजिक आंदोलन",
+        "desc": "30 जनवरी, 1921 को लिन शिएन-तांग के नेतृत्व में 178 लोगों ने जापानी शाही संसद से ताइवान असेंबली की स्थापना की याचिका दायर की। उसी वर्ष 17 अक्टूबर को ताइवान सांस्कृतिक संघ की स्थापना हुई, जिसमें जियांग वेई-शुई को कार्यकारी निदेशक नियुक्त किया गया था; 10 जुलाई, 1927 को ताइवान पीपुल्स पार्टी का गठन हुआ, जो जापानी शासन के तहत ताइवानी लोगों की पहली राजनीतिक पार्टी बनी। 1925 में एर-लिन गन्ना किसान घटना में 93 लोग गिरफ्तार किए गए, और 1926 में ताइवान किसान संघ की स्थापना हुई, जिसके चरम पर इसके 24,100 सदस्य थे; 1928 में शंघाई में ताइवान कम्युनिस्ट पार्टी की स्थापना हुई। संसद के लिए 15 याचिकाएं पूरी तरह विफल रहीं, जिससे तीन अलग-अलग विचारधाराओं का उदय हुआ जो एक साथ प्रतिस्पर्धा और सहयोग कर रही थीं। 1931 में जियांग वेई-शुई का निधन हो गया।",
         "category": "history",
         "href": "/hi/history/social-movements-during-japanese-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2695,8 +2695,8 @@
         "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
       },
       {
-        "title": "ऑयस्टर ऑमलेट: गरीबी से राष्ट्रीय व्यंजन तक की स्वाद-यात्रा का इतिहास",
-        "desc": "अनाज की कमी से उपजे एक ताइवानी स्नैक ने कैसे कॉक्सिंगा काल के 'जियान चुई' से आज देश-विदेश में लोकप्रिय राष्ट्रीय व्यंजन तक का सफर तय किया, इसके पीछे बैटर और सॉस के स्वाद के रहस्य छिपे हैं।",
+        "title": "ओयस्टर ऑमलेट (Oyster Omelet): गरीबी से राष्ट्रीय व्यंजन बनने तक का स्वादपूर्ण विकास इतिहास",
+        "desc": "ओयस्टर ऑमलेट की उत्पत्ति की किंवदंतियों का संबंध 1661 में ज़ेंग चेंगगोंग द्वारा ज़ीलैंडिया किले की घेराबंदी के दौरान हुई खाद्य कमी से है, जब शकरकंद के घोल और सीप (oysters) को मिलाकर भोजन के विकल्प के रूप में 'जियान शुई' बनाया गया था; ज़ेंग के ताइवान शासन के बाद, सीपों को कर सूची में शामिल किया गया जिसे 'सीप कर' कहा गया। इसका घोल शकरकंद के स्टार्च और टैपीओका स्टार्च का लगभग 1:2 अनुपात में होता है, जिसमें उत्तरी ताइवान में मुख्य रूप से बोक चॉय का उपयोग किया जाता है, जबकि ताइनान में अंकुरित मूंग का उपयोग किया जाता है। इसका एक प्रसिद्ध क्रॉसओवर उत्पाद 1986 में बाजार में आया 'हुआयुआन ओयस्टर ऑमलेट चिप्स' है, जो 40 वर्षों से बिक रहा है, जिसकी वार्षिक बिक्री 12 करोड़ पैकेट तक पहुँच सकती है और एक महीने में इसकी अधिकतम बिक्री 1 करोड़ पैकेट से अधिक रही है।",
         "category": "food",
         "href": "/hi/food/oyster-omelet",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2805,8 +2805,8 @@
         "image": "/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp"
       },
       {
-        "title": "حرب الكافور في القرن التاسع عشر: العطر الذي أراده العالم كان مخبأً في جبال السكان الأصليين",
-        "desc": "في عام 1864، كتب القنصل هوكينز في دان شوي ثلاثة أرقام: 6، 16، 28. سعر حمولة الكافور تضاعف خمس مرات تقريبًا من المصدر إلى هونغ كونغ؛ وفارق السعر هذا ذهب لجيوب المسؤولين الصينيين ولجبال السكان الأصليين.",
+        "title": "حروب الكافور في القرن التاسع عشر: العطر الذي يريده العالم، مخبأ في جبال السكان الأصليين",
+        "desc": "في عام 1864، سجل القنصل البريطاني سوينهوا في دان شوي: تكلفة إنتاج حمل واحد من الكافور في مكان المنشأ 6 دولارات أمريكية، شراء الداو تاي بـ 16 دولاراً أمريكياً، سعر البيع في هونغ كونغ 28 دولاراً أمريكياً، ذهب فرق السعر إلى جيب الداو تاي. في عام 1868، قصفت السفينة البريطانية إتش إم إس ألجيرين آن بينغ، وأجبرت محكمة تشينغ على توقيع «معاهدة الكافور» لإلغاء الإدارة الرسمية؛ في عام 1886، أسس ليو مينغ تشوان مكتب الكافور للاحتكار، وفي عام 1899 صدر قانون الاحتكار، وفي عام 1901 تأسس مكتب احتكار الكافور. من عام 1891 إلى 1895، شكلت صادرات تايوان من الكافور 30% إلى 66% من السوق العالمية، ومن عام 1900 إلى 1906، انخفض عدد السكان بشكل حاد بعد مقاومة داباو شيه لليابان، وكان الثمن غابات السكان الأصليين وخط الدفاعات.",
         "category": "history",
         "href": "/ar/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",
@@ -2905,7 +2905,7 @@
       },
       {
         "title": "الحركات الاجتماعية في تايوان خلال فترة الحكم الياباني",
-        "desc": "في وثائق مراقبة الشرطة الإمبراطورية، تكمن خريطة لكيفية مقاومة التايوانيين. في عشرينيات القرن العشرين، انطلقت ثلاثة مسارات في آن واحد: الالتماسات البرلمانية، ونقابات الفلاحين، والحزب السري، إلا أنها اتجهت نحو الاحتراق المتبادل.",
+        "desc": "في 30 يناير 1921، قاد لين شيان تانغ 178 شخصاً لتقديم التماس إلى البرلمان الإمبراطوري الياباني لإنشاء برلمان تايواني. وفي 17 أكتوبر من العام نفسه، تأسست جمعية الثقافة التايوانية وتولى جيانغ وي شوي منصب المدير التنفيذي. وفي 10 يوليو 1927، تأسس حزب الشعب التايواني ليصبح أول حزب سياسي للتايوانيين تحت الحكم الياباني. شهد عام 1925 اعتقال 93 شخصاً في حادثة مزارعي قصب السكر في إرلين، وفي عام 1926 تأسست اتحاد الفلاحين التايوانيين الذي وصل عدد أعضائه إلى 24,100 شخص في ذروته؛ كما تأسس الحزب الشيوعي التايواني في شنغهاي عام 1928. فشلت جميع الالتماسات البرلمانية الخمس عشرة، مما أدى إلى ظهور ثلاثة مسارات مختلفة اشتعلت في آن واحد وتنافست وتكاملت فيما بينها، حتى توفي جيانغ وي شوي في عام 1931.",
         "category": "history",
         "href": "/ar/history/social-movements-during-japanese-rule",
         "date": "2026-12-08T22:06:35+08:00",
@@ -3059,8 +3059,8 @@
         "image": ""
       },
       {
-        "title": "Литература Тайваня в период японского правления",
-        "desc": "История развития литературы Тайваня с 1895 по 1945 год: от классического ханьского языка к движению «новой литературы», исследование культурной идентичности и национального пробуждения в колониальном контексте.",
+        "title": "Тайваньская литература периода японского правления",
+        "desc": "После передачи Тайваня Японии в 1895 году (событие Ивэй) тайваньские интеллектуалы начали поиск новых форм самовыражения в условиях колониального контекста. В 1924 году Чжан Воцзюнь опубликовал в газете «Тайваньская народная газета» письмо «Письмо тайваньской молодежи», что спровоцировало дискуссию между сторонниками старой и новой литературы; Лай Хэ своими произведениями «Шумный праздник» и «Весы» заложил традиции разговорного языка и реализма. В 1934 году Чжан Шэньке инициировал издание журнала «Тайваньское искусство», а в 1935 году Ян Куй основал «Новую тайваньскую литературу». После начала политики императорской национализации в 1937 году такие авторы, как Лю Хэжо и Чжан Вэньхуань, перешли на японский язык. Традиции реализма и стремление к локализации этого периода стали фундаментом для развития послевоенной тайваньской литературы.",
         "category": "art",
         "href": "/ru/art/taiwanese-literature-during-japanese-rule",
         "date": "2026-12-12T11:18:29+08:00",
@@ -3086,8 +3086,8 @@
         "image": "/article-images/history/yellow-tiger-flag-national-taiwan-museum-2018.webp"
       },
       {
-        "title": "Камфорная война XIX века: аромат, который требовал мир, был скрыт в горах коренных народов",
-        "desc": "В 1864 году Шон Хоу (史溫侯) записал в Дашэ три цифры: 6, 16, 28. Цена одной меры камфоры, прошедшей путь от места добычи до Гонконга, выросла почти в пять раз. Эта разница — в карманах чиновников Датая и в горах коренных народов.",
+        "title": "Камфорные войны XIX века: аромат, востребованный миром, скрыт в горах коренных народов",
+        "desc": "В 1864 году британский консул Стивенс зафиксировал в Дашэ: себестоимость одной корзины камфоры составляла 6 долларов, закупочная цена чиновников династии Цин — 16 долларов, а цена продажи в Гонконге — 28 долларов; разница оседала в карманах чиновников. В 1868 году британский корабль HMS Algerine обстрелял Аньпина, вынудив правительство Цин подписать «Камфорный договор» и отменить государственную монополию; в 1886 году Лю Минчуань учредил Бюро по делам камфоры для ведения монопольной торговли, а в 1899 году был издан закон о монополии, и в 1901 году создано Управление по монополии на камфору. В период с 1891 по 1895 год на долю экспорта тайваньской камфоры приходилось от 30% до 66% мирового рынка; после сопротивления японскому правлению общины Дабао в 1900–1906 годах численность населения резко сократилась, ценой чего стали леса коренных народов и их оборонительные линии.",
         "category": "history",
         "href": "/ru/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",
