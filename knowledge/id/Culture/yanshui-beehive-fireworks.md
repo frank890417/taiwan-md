@@ -1,14 +1,14 @@
 ---
-title: 'Bong Ao di Yanshi: Kota Meriam, Bagaimana Mempertahankan Ingatan Wabah di Jalan Yanshi'
-description: 'Bong Ao di Yanshi bukan hanya tontonan kembang api Festival Lantern; melainkan tradisi rakyat Taiwan yang ditopang oleh kepercayaan Guan Di, keahlian pembuatan kota meriam, kolaborasi lokal, dan keselamatan publik.'
+title: 'Yanshui Beehive Fireworks: Sebuah Kota Meriam, Bagaimana Memori Wabah Tetap Hidup di Jalanan Yanshui'
+description: "Tradisi Lampion Tainan, Yanshui Beehive Fireworks terkenal sebagai kota meriam dengan prosesi keliling Dewa Guan Di, ritual 'Li Beehive Fireworks', dan ribuan kembang api yang meluncur ke langit secara bersamaan. Dari empat teori asal-usul setempat, teori penyambutan Dewa Guan Di pada tahun 1885 untuk mengusir wabah adalah yang paling diterima, meskipun pihak berwenang tidak menganggap legenda tersebut sebagai kesimpulan mutlak; bentuk acara saat ini terbentuk sekitar setelah tahun 1936, istilah 'kota meriam' muncul pada tahun 1980, dan terdaftar sebagai warisan budaya rakyat pada tahun 2008. Dari keahlian rumah tangga hingga kelompok profesional, perayaan cahaya api ini juga menghadapi tantangan dalam pewarisan keterampilan, keamanan kerumunan, dan polusi udara; jika wisatawan melihat kekuatan apinya, penduduk setempat justru menjaga aturan tradisinya."
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'BongAoDiYanshi',
-    'FestivalLantern',
-    'TradisiRakyat',
-    'KepercayaanGuanDi',
+    'Yanshui Beehive Fireworks',
+    'Festival Lampion',
+    'Tradisi Rakyat',
+    'Kepercayaan Dewa Guan Di',
     'Tainan',
   ]
 subcategory: '宗教與民俗'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-19T01:37:24+08:00'
+translatedAt: '2026-12-16T23:13:11.851410+00:00'
 ---
 
 [Gambar: Bong Ao di Yanshi menyebar kepada kerumunan dalam kegelapan malam, dengan peserta yang mengenakan peralatan pelindung terlihat di latar depan. Sudah tertanam dalam file Markdown]

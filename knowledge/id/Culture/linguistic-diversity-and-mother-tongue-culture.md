@@ -1,16 +1,16 @@
 ---
 title: 'Keanekaragaman Bahasa dan Budaya Bahasa Ibu'
-description: 'Dari bahasa Tionghoa hingga bahasa asli, bagaimana Taiwan melestarikan dan mengembangkan budaya bahasa ibu di tengah masyarakat multi-bahasa'
+description: 'Satu pulau, empat bahasa yang berdiri berdampingan: pengguna bahasa Taiwan sekitar 72%, bahasa Hakka sekitar 12%, Mandarin sekitar 13%, serta terdapat 42 bahasa Austronesia dari 16 suku asli. Setelah melewati masa diskontinuitas era "superioritas Mandarin" di mana dialek dilarang di sekolah, terjadi pergeseran menuju revitalisasi pasca-pencabutan darurat militer: pada tahun 2001 bahasa daerah mulai masuk ke sekolah, dan pada tahun 2019 Undang-Undang Pengembangan Bahasa Nasional menetapkan status setara antara setiap bahasa ibu dengan bahasa Mandarin. Namun terdapat perbedaan vitalitas yang mencolok: bahasa Hakka mengalami penurunan yang nyata, sebagian besar bahasa asli berada dalam kondisi terancam punah secara serius, di mana para peneliti memperkirakan bahwa tanpa intervensi, beberapa dialek mungkin akan lenyap dalam dua puluh tahun. Dari dominasi tunggal menuju koeksistensi, pulau ini sedang bereksperimen dengan jawaban selain asimilasi tunggal.'
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
-    'bahasa',
-    'bahasa ibu',
-    'bahasa Tionghoa',
-    'bahasa Hakka',
-    'bahasa asli',
-    'keanekaragaman budaya',
+    'Bahasa',
+    'Bahasa Ibu',
+    'Bahasa Taiwan',
+    'Bahasa Hakka',
+    'Bahasa Penduduk Asli',
+    'Multikulturalisme',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/語言多樣性與母語文化.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:0f2cf9fae60042d8'
 sourceBodyHash: 'sha256:62570a25d7db63f6'
-translatedAt: '2026-09-15T19:45:29+08:00'
+translatedAt: '2026-12-16T23:11:13.576469+00:00'
 ---
 
 # Keanekaragaman Bahasa dan Budaya Bahasa Ibu

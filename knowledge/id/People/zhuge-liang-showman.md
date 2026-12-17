@@ -1,9 +1,9 @@
 ---
 title: 'Chu Ko-liang'
-description: "Chu Ko-liang (1946–2017, nama asli Hsieh Hsin-ta) lahir di Zuoying, Kaohsiung. Pada usia 14 tahun ia meninggalkan rumah untuk bergabung dengan New Drama Troupe, dan pada usia 31 tahun ia debut sebagai presenter di Blue Sapphire Grand Dance Hall. Pada 1980-an, ia menjadi terkenal di seluruh Taiwan lewat kaset video 'Chu Ko-liang Cabaret Show'. Tahun 1993 ia melarikan diri karena hutang judi dan menghilang selama sepuluh tahun; 2009 ia kembali lewat replik 'pergi ke luar negeri untuk belajar', dan tahun berikutnya memenangkan Golden Bell Award untuk Pembawa Acara Variety Show Terbaik. Di akhir hayat, ia setiap tahun merilis film Imlek."
+description: 'Pengisi acara varietas berbahasa Taiwan kelahiran grup teater, pada usia 14 tahun meninggalkan Zuoying, Kaohsiung untuk bergabung dengan grup teater baru, pada usia 31 tahun debut sebagai pengisi acara pengganti di Blue Sapphire Grand Hall, dan bersama Chang Fei dan Hsing Feng dikenal sebagai "Chu di Selatan, Chang di Utara, Hsing di Tengah". Pada 1980-an, kaset video "Chu Ko-liang Cabaret Show" menjadikannya terkenal di seluruh Taiwan. Pada 1993, ia melarikan diri karena utang judi, menghilang selama sepuluh tahun, pada 2009 kembali dengan alasan "belajar di luar negeri", dan tahun berikutnya memenangkan Penghargaan TV Emas untuk Pengisi Acara Varietas Terbaik dengan "Chu Ko-liang Club", film-film Tahun Baru di akhir hayatnya berturut-turut memasuki klub NT$100 juta. Dari kaset video, Penghargaan TV Emas, hingga film Tahun Baru, tiga era semuanya memiliki penonton.'
 date: 2026-03-19
 category: 'People'
-tags: ['Chu Ko-liang', 'kabaret', 'komedi', 'variety show', 'Bahasa Taiwan']
+tags: ['Chu Ko-liang', 'show panggung', 'komedi', 'varietas', 'bahasa Taiwan']
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/豬哥亮.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:207c26e5b764aafa'
 sourceBodyHash: 'sha256:e8b115a1f996f620'
-translatedAt: '2026-10-22T18:43:06.243746+00:00'
+translatedAt: '2026-12-16T23:24:08.508390+00:00'
 ---
 
 # Zhu Ge-liang: Dari Panggung Klub Malam ke Film Imlek, Raja Bahasa Taiwan

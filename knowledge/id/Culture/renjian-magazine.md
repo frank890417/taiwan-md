@@ -1,17 +1,17 @@
 ---
 title: 'Majalah Renjian'
-description: '47 edisi, empat tahun, sebuah revolusi senyap yang diluncurkan melalui fotografi dan kata-kata — titik awal sastra reportase Taiwan'
+description: 'Majalah laporan yang didirikan oleh Chen Ying-zhen, lahir di Taipei pada November 1985. Majalah ini menggunakan fotografi dan tulisan untuk mendokumentasikan petani, buruh, penduduk asli, dan masyarakat pinggiran kota, menjadikan citra dan teks sebagai bahasa narasi yang setara. Pada edisi ke-15 tahun 1987, wawancara eksklusif dengan Yan Wen-shuan mengungkap sisi lain dari Insiden Bandara Taoyuan; tokoh-tokoh seperti Wang Xin, Guan Xiaorong, Ruan Yizhong, dan Cai Mingde meletakkan dasar bagi tradisi fotografi jurnalistik. Karena tekanan finansial, majalah ini berhenti terbit pada September 1989, dengan total hanya 47 edisi dalam 4 tahun, namun berhasil membina generasi kreator seperti Lan Bo-zhou, membuktikan bahwa kekuatan dokumentasi yang tenang dapat bertahan lebih lama daripada usia sebuah majalah.'
 date: 2026-03-19
 category: 'Culture'
 tags:
   [
-    'majalah Renjian',
-    'Chen Yingzhen',
-    'sastra reportase',
-    'fotografi reportase',
-    'gerakan sosial',
-    'tahun 1980-an',
-    'pencabutan darurat militer',
+    'Majalah Renjian',
+    'Chen Ying-zhen',
+    'Sastra Laporan',
+    'Fotografi Jurnalistik',
+    'Gerakan Sosial',
+    'Era 80-an',
+    'Pencabutan Darurat Militer',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:2ffcb35d7f3de902'
 sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-09-10T10:00:00+08:00'
+translatedAt: '2026-12-16T23:06:50.435437+00:00'
 ---
 
 # Majalah Renjian
@@ -179,7 +179,7 @@ Sirkulasinya tidak besar, namun hampir setiap edisi membangkitkan perhatian medi
 
 [^5]: Chen Yingzhen, [_Koleksi Karya Chen Yingzhen_](https://www.books.com.tw/products/0010775375); Lan Bozhou, [_Song of the Covered Wagon_](https://www.books.com.tw/products/0010960287); Ruan Yitong, [_People and Land_](https://www.books.com.tw/products/0010712291)
 
-[^6]: _The Invisible Nation_, disutradarai oleh Huang Mingchuan (1985), tentang Chen Yingzhen dan sastra sayap kiri Taiwan; Pemberita Taiwan, [_Thirty Years of Renjian Magazine_](https://www.twreporter.org/)
+[^6]: [_Thirty Years of Renjian Magazine_](https://www.twreporter.org/) — _The Invisible Nation_, disutradarai oleh Huang Mingchuan (1985), tentang Chen Yingzhen dan sastra sayap kiri Taiwan; Pemberita Taiwan
 
 ---
 

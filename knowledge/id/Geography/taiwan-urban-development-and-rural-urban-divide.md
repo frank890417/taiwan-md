@@ -1,15 +1,15 @@
 ---
-title: 'Perkembangan Perkotaan Taiwan dan Kesenjangan Kota-Desa'
-description: '70 tahun dari pulau pertanian menjadi pulau perkotaan, enam kota besar mengumpulkan 70% populasi: cahaya dan bayangnya — kemakmuran Taichung vs kemunduran Yunlin yang kejam'
+title: 'Perkembangan Perkotaan dan Kesenjangan Perkotaan-Pedesaan di Taiwan'
+description: 'Pasca perang, dari pulau pertanian berubah menjadi pulau perkotaan, tingkat urbanisasi Taiwan naik dari 24% pada 1950 menjadi 78% pada 2020, menyelesaikan transformasi dalam 50 tahun dengan kecepatan roket. Setelah pembentukan enam kota metropolitan (liu du) pada 2010, 70% populasi terpadat di 30% lahan, menyumbangkan 72% penerimaan pajak; Taichung pada 2023 bahkan melampaui Taipei menjadi kota terbesar kedua; namun rasio harga rumah terhadap pendapatan di Taipei 15,86 kali, Yunlin kehilangan 150.000 jiwa dalam 30 tahun, pada 2023, 47 sekolah dasar di seluruh Taiwan memiliki kurang dari 50 siswa. Kesenjangan perkotaan-pedesaan adalah keharusan perkembangan, bukan takdir, kuncinya adalah mengubah kesenjangan menjadi perbedaan, memungkinkan pedesaan menemukan posisinya nilai sendiri.'
 date: 2026-03-21
 category: 'Geography'
 tags:
   [
-    'perkembangan perkotaan',
-    'kesenjangan kota-desa',
-    'enam kota besar',
-    'perpindahan populasi',
-    'perkembangan wilayah',
+    'Perkembangan Perkotaan',
+    'Kesenjangan Perkotaan-Pedesaan',
+    'Enam Kota Metropolitan',
+    'Pergerakan Penduduk',
+    'Perkembangan Wilayah',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣都市發展與城鄉差距.md'
-sourceCommitSha: '22286539'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:bfa78a33fd163a9a'
 sourceBodyHash: 'sha256:aa0440f383f174b1'
-translatedAt: '2026-07-26T23:53:47+08:00'
+translatedAt: '2026-12-16T23:00:44.466469+00:00'
 ---
 
 # Perkembangan Perkotaan Taiwan dan Kesenjangan Kota-Desa
