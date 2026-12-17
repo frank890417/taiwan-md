@@ -1,6 +1,6 @@
 ---
-title: "What Zoos are in Taiwan: The Oldest isn't in Wuzhi, and the Largest is More Than Just a Zoo"
-description: "From Yuan Zai to overnight stays at the Aquarium, Taiwan's zoos are not just a list of family attractions, but an island-wide route where urban life, tourism, and marine education grow together."
+title: "What Zoos are in Taiwan: The Oldest Isn't in Muzha, and the Largest Isn't Just a Zoo"
+description: "Taiwan has only three public zoos: Taipei Zoo, Hsinchu Zoo, and Kaohsiung's Shoushan Zoo. Taipei Zoo was founded in Yuanshan in 1914 before moving to Muzha in 1986; Hsinchu Zoo was established in 1936 and remains the oldest on its original site; Shoushan Zoo reopened in 2022. Private options include Leofoo Village Safari Park, which started as a wildlife park in 1979, and Howland World, which opened in 1994. For aquariums, there is the National Museum of Marine Biology and Aquarium opened in 2000, Xpark located next to the Taoyuan HSR station in 2020, and Yehliu Ocean World which opened in 1981; meanwhile, the dolphin shows at Formosa Fun Coast are scheduled to conclude in April 2026."
 date: 2026-04-25
 category: 'Society'
 tags:
@@ -12,8 +12,8 @@ tags:
     'Xpark',
     'National Museum of Marine Biology and Aquarium',
     'Leofoo Village',
-    'Playland',
-    'Far Eastern Ocean Park',
+    'Howland World',
+    'Formosa Fun Coast',
   ]
 subcategory: '動物與倫理'
 author: 'p3nchan'
@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '497d584ab6'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:71551db4749c3273'
 sourceBodyHash: 'sha256:bdae8f77b941b865'
-translatedAt: '2026-12-05T05:03:31.211512+00:00'
+translatedAt: '2026-12-17T03:32:51.265663+00:00'
 ---
 
 # What Zoos are in Taiwan: The Oldest isn't in Wuzhi, and the Largest is More Than Just a Zoo

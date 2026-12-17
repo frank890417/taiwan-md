@@ -1,13 +1,13 @@
 ---
-title: 'The 19th-Century Camphor War: The Scent the World Craved was Hidden in Indigenous Mountains'
-description: "In 1864, Swinton wrote three numbers in Tamsui: 6, 16, and 28. A load of camphor traveled from its source to Hong Kong, its price increasing nearly fivefold. The difference went into the Daotai's pocket—and the mountains of the Indigenous peoples."
+title: '19th-Century Camphor Wars: The Fragrance the World Craved, Hidden in Indigenous Mountains'
+description: "In 1864, British Consul Swinhoe recorded in Tamsui: one picul of camphor cost $6 at source, purchased by the circuit intendant for $16, sold in Hong Kong for $28, with the price difference going into the intendant's pocket. In 1868, the British warship HMS Algerine bombarded Anping, forcing the Qing court to sign the Camphor Treaty abolishing the official monopoly; in 1886 Liu Mingchuan established the Camphor Bureau as a monopoly, in 1899 the Monopoly Law was promulgated, and in 1901 the Camphor Monopoly Bureau was set up. From 1891 to 1895, Taiwan's camphor exports accounted for 30% to 66% of the global total; from 1900 to 1906, after the Dahu Society's anti-Japanese resistance, the population sharply declined, the price being Indigenous mountains and the aboriginal guard line."
 date: 2026-04-25
 category: 'History'
 tags:
   [
     'Camphor',
-    '1860 Opening of Ports',
-    'Qing Dynasty Rule',
+    '1860 Port Opening',
+    'Qing Rule Period',
     'British Merchants',
     'Indigenous Peoples',
     'Global Trade',
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jp
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-12-15T02:42:22.900530+00:00'
+translatedAt: '2026-12-17T03:05:12.043977+00:00'
 ---
 
 > **30-Second Overview**: After the opening of Taiwan's ports in 1860, camphor transformed from a traditional Chinese medicinal ingredient into a global industrial raw material: billiard balls, dentures, motion picture film, and smokeless gunpowder all required it. However, the island's camphor trees grew within Indigenous hunting grounds. In 1868, British warships bombarded Anping Port, forcing the Qing government to abandon its state monopoly on camphor—an event historically known as the Camphor War. The cannonballs targeted a tax bill that had sustained Qing finances for forty years. The true cost was paid in the following four decades: Liu Ming-chuan's _aoyong_ (frontier militia) lines, the Japanese colonial Camphor Monopoly Bureau, and the 1906 decline of the Da-pao tribe's population from over a thousand to just over three hundred. A single line written by Swinton in 1864 has been read for over a century: "The Chinese can only enter the mountainous areas occupied by more docile tribes."

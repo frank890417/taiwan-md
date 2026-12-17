@@ -1,13 +1,13 @@
 ---
-title: 'A History of Environmental Movements in Taiwan'
-description: "The developmental trajectory of Taiwan's environmental movement, from 1980s anti-pollution protests to recent plastic reduction campaigns, witnessing the intersection of environmental awareness and democratization."
+title: 'History of Environmental Movements in Taiwan'
+description: "In 1982, National Taiwan University students protested against DuPont's factory construction in Lukang, marking the beginning of environmental movements in Taiwan; in 1986, the Green Oyster incident revealed heavy metal pollution along the Tainan coast; the Environmental Protection Union was founded in 1987, and the 'I Love Taiwan Anti-Nuclear Grand March' in 1988 attracted tens of thousands of participants. In 2000, the oil spill from the Amas cargo ship severely damaged the waters around Kenting; in 2018, the government implemented plastic restrictions, followed by a ban on plastic straws in chain beverage shops starting in 2021. Taiwan's waters are home to 32 species of cetaceans, and approximately 14,000 metric tons of trash are cleared from coasts every year; since then, the movement has shifted from protest-based modes toward policy advocacy and oversight."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
     'Environmental Movement',
     'Environmental Protection',
-    'Social Movements',
+    'Social Movement',
     'Anti-Nuclear Movement',
     'Air Pollution',
     'Marine Protection',
@@ -17,17 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:25:23.693194+00:00'
+translatedAt: '2026-12-17T03:29:20.979085+00:00'
 ---
 
 # A History of Environmental Movements in Taiwan

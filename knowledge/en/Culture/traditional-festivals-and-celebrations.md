@@ -1,17 +1,18 @@
 ---
-title: "When Plague Became Fireworks: The Accidental Evolution of Taiwan's Festival Culture"
-description: "A small town ritual of setting off firecrackers against plague 140 years ago became one of the world's most dangerous folk festivals"
+title: "When Plagues Dissipate, Fireworks Become Tradition: The Unexpected Evolution of Taiwan's Festival Culture"
+description: "The unexpected evolution of Taiwan's festivals: Yanshui Beehive Fireworks originated from 1885 plague-fighting firecrackers and was later named one of Discovery's top ten most dangerous festivals; Mazu pilgrimages shifted routes due to the First Sino-Japanese War, creating a 300km route; Mid-Autumn BBQ is a 1980s advertising creation now practiced by 87% of families. Taiwan's festivals survive through constant rewriting."
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
-    'traditional festivals',
-    'folk customs',
-    'Mazu pilgrimage',
-    'Yanshui Beehive Rockets',
+    'Traditional Festivals',
+    'Folklore',
+    'Mazu Pilgrimage',
+    'Yanshui Beehive Fireworks',
     'Lunar New Year',
     'Mid-Autumn BBQ',
   ]
+subcategory: '宗教與民俗'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
 readingTime: 12
@@ -21,191 +22,192 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:3bac2c2faa70bd6e'
-sourceBodyHash: 'sha256:325c4509ad66d26d'
-translatedAt: '2026-06-16T17:10:15Z'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:55e2604caefc9359'
+sourceBodyHash: 'sha256:07a60df05ee1ce0d'
+translatedAt: '2026-12-17T10:49:00+08:00'
 ---
 
-# When Plague Became Fireworks: The Accidental Evolution of Taiwan's Festival Culture
+# When Plagues Dissipate, Fireworks Become Tradition: The Unexpected Evolution of Taiwan's Festival Culture
 
-> **30-Second Overview:** In 1885, Yanshui Town in Tainan set off firecrackers to combat cholera plague. 140 years later, this small-town ritual evolved into one of the "world's 10 most dangerous festivals." Dajia Mazu originally walked to Meizhou for pilgrimage but was cut off by the First Sino-Japanese War, accidentally creating Taiwan's unique 300-kilometer pilgrimage route. Taiwan's festival culture is fascinating not for "preserving tradition" but for its ability to accidentally evolve.
+> **30-Second Overview:** In 1885, the town of Yanshui in Tainan set off firecrackers to ward off evil during a cholera outbreak; 140 years later, this local ritual evolved into one of the "world's ten most dangerous festivals." The Dajia Mazu pilgrimage, originally a sea route to Meizhou, was forced onto land after the First Sino-Japanese War cut off maritime paths, unexpectedly creating a 300km Taiwanese pilgrimage route. The most fascinating aspect of Taiwan's traditional festivals is not "preserving tradition," but their ability to undergo constant, unexpected evolution.
 
-Taiwan's festival culture is a living history of evolution. From firework celebrations born from plague, to pilgrimage routes rerouted by war, to BBQ culture popularized by advertising—these "traditions" almost all originated from accidents or crises, then grew their own vitality through time.
+Taiwan's festival culture is a living history of evolution. From firework celebrations born of plagues to pilgrimage routes rerouted by war, and from BBQ culture popularized by advertising—these "traditions" almost all stem from some accident or crisis, subsequently growing their own vitality through time.
 
 > **📝 Curator's Note**
-> We often think traditions are unchanging ancient wisdom. But Taiwan's festivals tell us:
-> True traditions aren't museum artifacts—they're organisms that adapt, mutate, and find new ways to survive in crises.
+> We often assume tradition is unchanging ancient wisdom. But Taiwan's festivals tell us:
+> True tradition is not a museum exhibit; it is an organism—it adapts, mutates, and finds new ways to survive in times of crisis.
 
-## When Firecrackers Became "Artillery Rain": 140 Years of Yanshui Beehive Rocket Evolution
+## When Firecrackers Become "Rain of Explosives": The 140-Year Evolution of Yanshui Beehive Fireworks
 
-### 1885: Desperation and Sulfur
+### 1885: Despair and Sulfur
 
-In 1885 (11th year of Guangxu), cholera ravaged Yanshui Town in Tainan, with deaths increasing daily. Without antibiotics or vaccines, only desperation remained. Residents prayed to Guansheng Dijun at Wumiao Temple. The deity's instruction was simple: let my palanquin parade on lunar calendar dates 13-15, setting off firecrackers along the route to drive away plague with sulfur smoke.
+In 1885 (the 11th year of the Guangxu reign), cholera raged through Yanshui, Tainan, with the death toll rising daily. There were no antibiotics or vaccines at the time—only despair. Residents prayed to Guan Sheng Di Jun (the God of War) at the Wu Temple, and the divine instruction was simple: let the deity's sedan chair parade through the streets on the 13th–15th days of the first lunar month, setting off firecrackers along the way, using sulfur and saltpeter smoke to drive out the plague.
 
 That year, the plague truly receded.
 
-> **⚠️ Controversial Viewpoint**
-> From modern medical perspective, plague recession may relate to seasonal changes, natural immunity, and other factors.
-> But for Yanshui residents in 1885, firecrackers saved their lives—this is the power of ritual.
+> **⚠️ Controversial Perspective**
+> From a modern medical standpoint, the disappearance of the plague may have been related to seasonal changes or natural immunity.
+> But for the residents of Yanshui in 1885, the firecrackers saved their lives—that is where the power of the ritual lies.
 
-### From String Firecrackers to "Beehive Rockets": WWII's Technical Upgrade
+### From String Firecrackers to "Beehive Fireworks": WWII Technical Upgrades
 
-After WWII ended in 1945, a new type of firework called "beehive rockets" (bottle rockets) appeared in Taiwan. Compared to traditional string firecrackers, beehive rockets flew farther, exploded louder, and were more dangerous.
+After the end of World War II in 1945, a new type of firework called _fengpao_ (beehive fireworks/skyrockets) appeared in Taiwan. Compared to traditional string firecrackers, beehive fireworks fly further, explode louder, and are significantly more dangerous.
 
-In the 1980s, people began assembling thousands of beehive rockets into "rocket towers"—firework launch platforms resembling battlefield weapons. In 1984, rocket towers became artistic, plastic warheads replaced paper ones, creating more spectacular audio-visual effects.
+In the 1980s, people began assembling thousands of these rockets into "cannon cities" (_paocheng_)—firework launch platforms resembling battlefield weaponry. By 1984, these cannon cities became stylized, with plastic heads replacing paper ones, making the light and sound effects even more shocking.
 
-**Today's Yanshui Beehive Rockets**: A single rocket tower can hold hundreds of thousands of beehive rockets. Participants must wear full protective gear to receive divine "baptism" under bombardment of ten thousand rockets firing simultaneously. Discovery Channel lists it among "World's 10 Most Dangerous Festivals."
+**Today's Yanshui Beehive Fireworks**: A single cannon city can hold hundreds of thousands of rockets. Participants must wear full protective gear to receive a "baptism" from the deities amidst a massive bombardment. Discovery Channel has listed it as one of the "world's ten most dangerous festivals."
 
-| Era   | Firework Type                                      | Danger Level | International Status           |
-| ----- | -------------------------------------------------- | ------------ | ------------------------------ |
-| 1885  | Traditional firecrackers                           | Low          | Local plague-fighting ritual   |
-| 1945  | Beehive rockets (paper warheads)                   | Medium       | Township specialty event       |
-| 1984  | Beehive rockets (plastic warheads) + Rocket towers | High         | Taiwan-famous celebration      |
-| 2000s | 100,000-rocket tower arrays                        | Extreme      | World-class dangerous festival |
+| Era   | Firework Type                                     | Danger Level   | International Status           |
+| ----- | ------------------------------------------------- | -------------- | ------------------------------ |
+| 1885  | Traditional firecrackers                          | Low            | Local plague-warding ritual    |
+| 1945  | Beehive fireworks (paper heads)                   | Medium         | Township specialty activity    |
+| 1984  | Beehive fireworks (plastic heads) + Cannon cities | High           | Nationally famous celebration  |
+| 2000s | Arrays of 100,000+ rockets                        | Extremely High | World-class dangerous festival |
 
-> **✦** "Firecrackers set off 140 years ago to survive have become adventure sought for thrills today. Fear of death transformed into celebration of survival."
+> **✦** "The firecrackers set off 140 years ago to stay alive have become an adventure sought for excitement. The fear of death has transformed into a celebration of survival."
 
-## Pilgrimage Rerouted by War: The 300-Kilometer Taiwan Route of Mazu Procession
+## Pilgrimage Rerouted by War: The 300km Taiwanese Route of Mazu Pilgrimages
 
-### From Meizhou to Beigang: Unexpected Turn of the First Sino-Japanese War
+### From Meizhou to Beigang: An Unexpected Turn in the First Sino-Japanese War
 
-In 1730, Lin Yongxing from Meizhou, Fujian brought Mazu incense to Dajia, organizing return pilgrimages to Meizhou Chaotian Pavilion every 12 years. This cross-strait pilgrimage tradition lasted over 150 years.
+In 1730, Lin Yong-xing, a native of Meizhou, Fujian, brought the incense of Mazu to Dajia. Every 12 years, groups would return to Meizhou to worship at the Chaotian Temple. This cross-strait pilgrimage tradition continued for over 150 years.
 
 Until the First Sino-Japanese War in 1895.
 
-After Taiwan was ceded to Japan, political barriers between both sides emerged, Da'an Port was abandoned, and maritime transportation was severed. Dajia Mazu was forced to reroute: from cross-strait pilgrimage to overland incense journey, changing destination from Fujian Meizhou to Yunlin Beigang Chaotian Temple.
+After Taiwan was ceded to Japan, political barriers emerged between the two sides of the Strait. Daan Port was abandoned, and maritime transport was severed. The Dajia Mazu was forced to change course: the cross-strait pilgrimage became a land-based journey, and the destination shifted from Meizhou, Fujian, to the Chaotian Temple in Beigang, Yunlin.
 
-### 1988's Second Turn: From Beigang to Xingang
+### The 1988 Shift: From Beigang to Xingang
 
-In 1988, due to "legitimacy disputes" between Dajia Zhenlan Temple and Beigang Chaotian Temple, the incense route changed again—from Beigang to Xingang Fengtian Temple in Chiayi. This change accidentally created Taiwan's unique "300-kilometer pilgrimage route":
+In 1988, due to "legitimacy disputes" with the Beigang Chaotian Temple, the Dajia Zhenlan Temple changed its pilgrimage route again—moving from Beigang to the Fengtian Temple in Xingang, Chiayi. This change unexpectedly created Taiwan's unique "300km pilgrimage route":
 
-**Dajia Mazu Procession Route**: Taichung Dajia → Changhua → Yunlin → Chiayi Xingang, nine days and eight nights, crossing 4 counties and 21 townships, passing nearly 100 temples.
+**Dajia Mazu Pilgrimage Route**: From Dajia, Taichung $\rightarrow$ Changhua $\rightarrow$ Yunlin $\rightarrow$ Xingang, Chiayi. Spanning nine days and eight nights, it traverses 21 townships across four counties/cities and passes nearly a hundred temples.
 
-### From 3,000 to 2 Million People: Modern Pilgrimage Explosion
+### From 3,000 to 2 Million: The Modern Explosion of Pilgrimage
 
-- **1730-1895**: Cross-strait pilgrimage, hundreds of participants
-- **1900-1988**: Overland Beigang incense journey, tens of thousands participating
-- **Post-1988**: Xingang route, attracting 2 million visitors annually
+- **1730–1895**: Cross-strait pilgrimage, scale of several hundred people.
+- **1900–1988**: Land-based Beigang pilgrimage, tens of thousands participating.
+- **Post-1988**: Xingang route, attracting 2 million person-times annually.
 
-In 2008, the Dajia Mazu pilgrimage was designated a national-level Important Intangible Cultural Activity Asset. Discovery Channel called it one of the "World's Three Great Religious Events" (alongside Vatican Christmas Mass and Islamic Hajj to Mecca).
+In 2008, the Dajia Mazu pilgrimage was designated as a National Important Intangible Cultural Heritage. Discovery Channel has called it one of the "world's three great religious events" (alongside the Vatican Christmas Mass and the Islamic Hajj to Mecca).
 
-> **💡 Did You Know**
-> Baishatun Mazu pilgrimage is more mysterious: no fixed route, completely following "Mazu's guidance."
-> This "divine navigation" attracted many young people, growing from 3,000 to 100,000 participants in 20 years.
+> **💡 Did You Know?**
+> The Baishatun Mazu pilgrimage is even more mysterious: there is no fixed route; the path is decided entirely by "Mazu's instructions."
+> This "divine navigation" attracts a large number of young people, growing from 3,000 participants to 100,000 person-times over 20 years.
 
-## Taiwan Variations of Three Major Lunar Calendar Festivals
+## Taiwanese Variations of the Three Major Lunar Festivals
 
-### Lunar New Year: Evolution from Three to Nine Days of Holiday
+### Lunar New Year: The Evolution of Holidays from Three Days to Nine
 
-Taiwan's Lunar New Year holiday extension reflects social changes:
+The extension of the Lunar New Year holiday in Taiwan reflects social changes:
 
-- **1950s**: Lunar New Year Days 1-3, total 3 days
-- **1970s**: Weekend adjustments, about 5-6 days
-- **Post-2000**: Nine-day Spring Festival holiday institutionalized
+- **1950s**: From the 1st to the 3rd day of the lunar month, totaling 3 days.
+- **1970s**: Adjusted to coincide with weekends, approximately 5–6 days.
+- **Post-2000**: The nine-day Lunar New Year long holiday became institutionalized.
 
 **Taiwan's Unique Lunar New Year Culture**:
 
-- **Yuan Xiao vs Tang Yuan Retro Revival**: Starting 2025, department stores reintroduced traditional "rolled yuan xiao" (filling dipped in water then rolled in glutinous rice flour, creating layered skin), distinguishing from modern "wrapped tang yuan"
-- **Red Envelope Numerology**: Favoring 600, 800, 1200 and other auspicious numbers, avoiding unlucky numbers like 4 and 7
-- **Essential New Year Dish "Longevity Vegetables"** (mustard greens): Symbolizing longevity, cannot be cut during New Year period
+- **The Retro Return of _yuanxiao_ vs. _tangyuan_**: Starting in 2025, department stores have reintroduced traditional _yuanxiao_ (glutinous rice balls where the filling is dipped in water and rolled in rice flour to create a layered crust), distinguishing them from modern "wrapped" _tangyuan_.
+- **Red Envelope Numerology**: A preference for auspicious numbers like 600, 800, or 1200, while avoiding unlucky numbers like 4 or 7.
+- **The Essential New Year Dish, _changnian cai_** (mustard greens): Symbolizing longevity; these must not be cut during the New Year period.
 
-### Mid-Autumn Festival: 1982 as BBQ Year One
+### Mid-Autumn Festival: The 1982 BBQ Debut
 
-Taiwan's Mid-Autumn BBQ culture isn't ancient tradition but an "advertising accident" of the 1980s:
+Taiwan's Mid-Autumn BBQ culture is not an ancient tradition, but a "marketing accident" of the 1980s:
 
-1. **1982**: Hsinchu BBQ grill export recession, manufacturers turned to domestic market
-2. **1986**: Wan Ja Shan launched "One Family BBQs, Wan Ja Shan" TV commercial
-3. **1987**: Kimlan Soy Sauce followed with "Kimlan BBQ Sauce" commercial series
-4. **1990s**: Mid-Autumn BBQ became nationwide phenomenon
+1. **1982**: Due to poor exports of Hsinchu-made grills, manufacturers pivoted to the domestic market.
+2. **1986**: Wanjiaxiang released the "One family barbecues, ten thousand families enjoy the fragrance" TV commercial.
+3. **1987**: Jinlan Soy Sauce followed with its "Jinlan BBQ Sauce" advertising series.
+4. **1990s**: Mid-Autumn BBQ became a widespread phenomenon across Taiwan.
 
-**40-Year Evolution Result**: Today 87% of Taiwan households BBQ during Mid-Autumn Festival. This "new tradition" is more widespread than many ancient customs.
+**The Result of 40 Years of Evolution**: Today, 87% of Taiwanese families have a BBQ during the Mid-Autumn Festival; this "new tradition" has become more prevalent than many ancient customs.
 
-### Dragon Boat Festival: From Commemorating Poet to International Dragon Boat Sport
+### Dragon Boat Festival: From Commemorating a Poet to an International Sport
 
-Taiwan's dragon boat racing evolved from ritual commemorating Qu Yuan to internationally competitive sport:
+Taiwan's dragon boat racing has evolved from a ritual commemorating Qu Yuan into a competitively viable international sport:
 
-- **Traditional Period**: Dragon boat racing on Keelung River and Danshui River to commemorate Qu Yuan
-- **Competitive Period**: Formal competitions held by counties/cities starting 1970s
-- **International Period**: Taiwan dragon boat teams excel in world championships, dragon boat sport becomes Taiwan's cultural diplomacy vehicle
+- **Traditional Period**: Racing on the Keelung River and Tamsui River to commemorate Qu Yuan.
+- **Competitive Period**: Since the 1970s, various counties and cities have held formal competitions.
+- **International Period**: Taiwanese dragon boat teams perform excellently in world championships, making dragon boat racing a vehicle for Taiwan's cultural diplomacy.
 
 > **📊 Data Source**
-> According to Tourism Bureau statistics, annual Dragon Boat Festival dragon boat races nationwide attract over 500,000 tourism visits.
-> Love River and Dongshan River dragon boat races have become international-level tourism events.
+> According to statistics from the Tourism Administration, Ministry of Transportation and Communications, dragon boat races across Taiwan attract over 500,000 tourists during the Dragon Boat Festival each year.
+> Among these, the Love River Dragon Boat Race and the Dongshan River Dragon Boat Race have become international-level tourism activities.
 
-## Indigenous Festivals: Dialogue Between Ancient and Modern
+## Indigenous Festivals: A Dialogue Between Ancient and Modern
 
-### Amis Harvest Festival: Modern Inheritance of Age-Grade System
+### Amis Harvest Festival: Modern Inheritance of Age Grades
 
-Amis Harvest Festival (July-September millet harvest season) isn't just celebrating harvest but displaying age-grade system:
+The Amis Harvest Festival (July–September, during the millet harvest season) is not just a celebration of the harvest, but a demonstration of the age-grade system:
 
-**Traditional Hierarchy System**:
+**Traditional Hierarchy**:
 
-- **Youth Group** (under 18): Wearing short skirts and waistbands, learning basic culture
-- **Young Adult Group** (18-35): Wearing full costumes, responsible for tribal security
-- **Middle-aged Group** (35-50): Tribal decision-making participants
-- **Elder Group** (over 50): Cultural heritage instructors
+- **Young Boys** (under 18): Wear short skirts and waistbands; learn basic culture.
+- **Youth Group** (18–35): Wear full traditional attire; take on tribal guard responsibilities.
+- **Adult Group** (35–50): Participants in tribal decision-making.
+- **Elders** (over 50): Guides for cultural transmission.
 
-**Modern Challenges and Adaptations**: Many Amis youth work in cities, only able to "return home for promotion" during harvest festivals. This "migratory participation" actually strengthens the festival's identity function.
+**Modern Challenges and Adaptation**: Many Amis youths work in cities and can only "return home to upgrade" during the Harvest Festival. This "migratory participation" actually strengthens the festival's function of identity reinforcement.
 
-### Tao Flying Fish Festival: Ocean Ecology Wisdom
+### Yami (Tao) Flying Fish Festival: Wisdom of Marine Ecology
 
-Lanyu Tao tribe's Flying Fish Festival (February-June) demonstrates maritime people's ecological wisdom: controlling fishing quotas through complex taboo systems, maintaining marine ecological balance. This traditional ecological management system has been rediscovered for its value in modern marine conservation.
+The Yami (Tao) people of Lanyu hold their Flying Fish Festival (February–June), showcasing the ecological wisdom of island peoples: using complex taboo systems to control fishing volumes and maintain marine ecological balance. The value of this traditional ecological management system is being rediscovered in modern marine conservation science.
 
 > **📝 Curator's Note**
-> Indigenous festivals remind us: festivals aren't just "entertainment" or "tourism"—
-> they carry complex functions like social organization, ecological knowledge, identity recognition.
-> These functions find new expressions in modern society rather than disappearing.
+> Indigenous festivals remind us: festivals are not just "entertainment" or "tourism";
+> They carry complex functions such as social organization, ecological knowledge, and identity.
+> These functions find new forms of expression in modern society rather than disappearing.
 
-## The Taiwan Logic Behind Festivals
+## The Logic Behind Taiwan's Festivals
 
-### Ability to Transform Crisis into Celebration
+### The Ability to Transform Crisis into Celebration
 
-Taiwan's festival culture's most distinctive feature is "crisis transformation" capability:
+The most unique aspect of Taiwan's festival culture is its capacity for "crisis transformation":
 
-- Plague → Beehive rocket celebration
-- Political barriers → New pilgrimage routes
-- Economic difficulties → BBQ culture
-- Modernization impact → Indigenous cultural revival
+- Plague $\rightarrow$ Beehive Fireworks celebration
+- Political barriers $\rightarrow$ New pilgrimage routes
+- Economic hardship $\rightarrow$ BBQ culture
+- Impact of modernization $\rightarrow$ Indigenous cultural revitalization
 
-### "Mixed Heritage" Rather Than "Pure" Cultural Characteristics
+### "Hybrid" Rather Than "Pure" Cultural Traits
 
-Taiwan festivals are rarely "pure" inheritance but "mixed heritage" from multiple influences:
+Taiwanese festivals are rarely "pure" inheritances; they are "hybrids" of multiple influences:
 
-- Han lunar calendar festivals + Indigenous seasonal rituals
-- Traditional deity worship + Modern media promotion
-- Local folk customs + International tourism packaging
-- Family reunion needs + Commercial consumer culture
+- Han Chinese lunar festivals + Indigenous seasonal rituals
+- Traditional deity worship + modern media promotion
+- Local folk customs + international tourism packaging
+- Needs for family reunions + commercial consumer culture
 
 ### From "Preserving Tradition" to "Creating Tradition"
 
-Taiwan's festival culture vitality comes from continuous "innovation" rather than "preservation": each generation reinterprets and transforms existing festival forms according to their contemporary needs.
+The vitality of Taiwan's festival culture comes from constant "innovation" rather than "preservation": every generation reinterprets and modifies existing festival forms based on the needs of their time.
 
-**This is Taiwan festivals' core paradox**: they survive by constantly changing, maintain tradition by adapting to modernity.
+**This is the core paradox of Taiwan's festivals**: They survive because they constantly change, and they remain traditional because they adapt to modernity.
 
-## New Challenges for Festivals in Globalization Era
+## New Challenges for Festivals in the Era of Globalization
 
-### Double-Edged Sword of Tourism
+### The Double-Edged Sword of Tourism
 
-Festivals like Mazu procession and Yanshui Beehive Rockets became internationally famous tourism events, bringing economic benefits while facing risks of excessive commercialization. Balancing international promotion with local meaning remains an important issue for contemporary Taiwan festivals.
+Festivals like the Mazu pilgrimage and Yanshui Beehive Fireworks have become internationally recognized tourist attractions. While bringing economic benefits, they also face the risk of excessive commercialization. Finding a balance between international promotion and local significance is a major challenge for contemporary Taiwanese festivals.
 
-### New Models of Generational Transmission
+### New Models of Generational Inheritance
 
-Younger generations rediscover traditional festivals' charm through social media, but their participation differs drastically from previous generations: photo check-ins, Instagram stories, influencer livestreams—will these new participation forms change festivals' nature?
+The younger generation is rediscovering the charm of traditional festivals through social media, but their way of participating is vastly different from previous generations: taking photos for check-ins, Instagram Stories, influencer live streams—will these new forms of participation change the essence of the festival?
 
-### Community Connection in Urbanized Society
+### Community Connection in an Urbanized Society
 
-In highly urbanized Taiwan, traditional festivals provide rare "mandatory social" opportunities. Whether returning home for New Year, participating in processions, or community BBQs, festivals are reweaving modern people's social connections.
+In highly urbanized Taiwan, traditional festivals provide rare opportunities for "forced socialization." Whether it is returning home for the New Year, participating in a pilgrimage, or community BBQs, festivals are reweaving the social connections of modern people.
 
-> **✦** "Perhaps Taiwan festivals' most precious quality isn't what ancient wisdom they preserve, but how they demonstrate a society maintaining vitality through change, finding reasons to celebrate in crises."
+> **✦** "Perhaps the most precious thing about Taiwan's festivals is not that they preserve ancient wisdom, but that they demonstrate how a society can maintain vitality amidst change and find reasons to celebrate amidst crisis."
 
 ## References
 
-- [Taiwan Religious Culture Map: Yanshui Beehive Rockets](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=82)
-- [Taiwan Religious Culture Map: Dajia Mazu Procession](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39)
-- [Taichung City Government: World-Class Pilgrimage Route Attracts International Media](https://www.taichung.gov.tw/2954441/post)
-- [Ministry of Foreign Affairs: Taiwan's Pilgrimage Route - Welcoming Mazu](https://nspp.mofa.gov.tw/nspp/news.php?post=250887&unit=406)
-- [The Reporter: Mazu and Her Family - Historical Footprints and Cultural Renaissance of Million-Person Pilgrimage](https://www.twreporter.org/topics/mazu-pilgrimage)
-- [Liberty Times: Can't Tell Yuan Xiao and Tang Yuan Apart? Production Process and Sweet/Savory Filling 4 Differences in One Image](https://food.ltn.com.tw/article/12748)
-- [United Daily News: How to Distinguish Tang Yuan and Yuan Xiao? One Image Shows Production Methods, Fillings, Appearance and Taste Differences](https://health.udn.com/health/story/11189/7655505)
-- [Directorate-General of Personnel Administration: 2025 Government Administrative Agency Work Calendar](https://www.dgpa.gov.tw/information?uid=82&pid=11972)
+- [Taiwan Religious Culture Map: Yanshui Beehive Fireworks](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=82)
+- [Taiwan Religious Culture Map: Dajia Mazu Pilgrimage](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39)
+- [Taichung City Government: World-class pilgrimage route attracts international media groups](https://www.taichung.gov.tw/2954441/post)
+- [Ministry of Foreign Affairs: Taiwan's Pilgrimage Road—Welcoming Mazu](https://nspp.mofa.gov.tw/nspp/news.php?post=250887&unit=406)
+- [The Reporter: Mazu and Her Family—The historical footprints and cultural rebirth of a million-person pilgrimage](https://www.twreporter.org/topics/mazu-pilgrimage)
+- [Liberty Times: Can't tell Yuanxiao from Tangyuan apart? A single infographic to understand the 4 major differences in production, savory vs. sweet fillings](https://food.ltn.com.tw/article/12748)
+- [United Daily News: How to distinguish Tangyuan and Yuanxiao? An infographic explaining differences in preparation, filling, appearance, and texture](https://health.udn.com/health/story/11189/7655505)
+- [Directorate-General of Personnel Administration: 2025 Government Administrative Calendar](https://www.dgpa.gov.tw/information?uid=82&pid=11972)
+- [Contemporary China: General Knowledge of Chinese Culture | The origins of 'Yuanxiao' and 'Tangyuan' are very different](https://www.ourchinastory.com/zh/13944/)
