@@ -1,15 +1,15 @@
 ---
-title: "L'industrie musicale taïwanaise et l'ère de la diffusion en streaming : de la boutique de disques à la plateforme numérique"
-description: "Analyse de la transformation de l'industrie musicale taïwanaise, passant de l'âge d'or des disquaires à la crise de la contrefaçon, puis à la naissance de la plateforme de streaming payante KKBOX en 2005, pour aboutir à l'écosystème numérique actuel où KKBOX coexiste avec Spotify et Apple Music."
+title: "L'industrie musicale taïwanaise et l'ère du streaming : la transition des disquaires aux plateformes numériques"
+description: "En 1997, la valeur annuelle de la production musicale à Taïwan atteignait NT$ 12,3 milliards, mais elle a chuté à NT$ 4,5 milliards en 2003 en raison du piratage ; au début des années 2000, Internet et le piratage P2P ont durement frappé les magasins de disques physiques. En octobre 2005, KKBOX a été lancé à Taïwan, proposant un streaming légal via un abonnement mensuel ; Spotify est arrivé à Taïwan en 2013, suivi par le lancement d'Apple Music en février 2016. À l'ère du streaming, les musiciens indépendants peuvent distribuer leurs œuvres directement, comme le clip de « Da Feng Chui » du groupe No Party For Cao Dong qui a cumulé environ 16 millions de vues ; le 31 mai 2020, le concert en ligne de Mayday a réuni environ 42,44 millions de spectateurs en une seule journée."
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'industrie musicale',
-    'musique en streaming',
+    'streaming musical',
     'KKBOX',
     'musique numérique',
-    'disquaires',
+    'magasin de disques',
     'musique indépendante',
   ]
 subcategory: '獨立與搖滾'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-11-17T19:33:42.583929+00:00'
+translatedAt: '2026-12-17T02:23:26.090437+00:00'
 ---
 
 # L'industrie musicale taïwanaise et l'ère de la diffusion en streaming : de la boutique de disques à la plateforme numérique

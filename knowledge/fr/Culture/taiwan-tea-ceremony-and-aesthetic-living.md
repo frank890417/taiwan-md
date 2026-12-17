@@ -1,15 +1,15 @@
 ---
-title: "La voie du thé taïwanaise et l'esthétique du quotidien"
-description: "Un arôme de miel né d'une morsure d'insecte, un mouvement démocratique dans une vieille maison japonaise, un marché mondial conquis par le thé au lait de perles : comment la culture du thé taïwanaise est passée d'un héritage colonial à une esthétique de vie unique."
+title: "La voie du thé taïwanais et l'esthétique de la vie"
+description: "En 1867, le marchand écossais Dodd a ouvert une maison de thé à Mengjia, exportant le « Formosa Oolong » vers New York ; le thé est rapidement devenu le principal produit d'exportation de Taïwan sous la dynastie Qing. Le thé Oriental Beauty développe son arôme miellé grâce aux piqûres de la cicadelle verte ; en 1855, Lin Fengchi a ramené des plants de thé Qingxin Oolong des monts Wuyi et les a plantés sur le pic Dongding à Lugu, donnant naissance au thé Dongding Oolong. Dans les années 1950, le salon de Zhou Dewei dans un dortoir de style japonais est devenu un salon libéral ; en 1981, Zhou Yu l'a transformé en la maison de thé Zitenglu. En 2023, le thé oolong taïwanais représente encore environ 20 % de la production mondiale."
 date: 2026-03-25
 category: 'Culture'
 tags:
   [
-    'culture du thé',
-    'voie du thé',
-    'esthétique du quotidien',
-    'thé Oriental Beauty',
-    'pavillon Wistaria',
+    'Culture du thé',
+    'Voie du thé',
+    'Esthétique de la vie',
+    'Thé Oriental Beauty',
+    'Pavillon des glycines',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-07-27T06:21:30+08:00'
+translatedAt: '2026-12-17T02:32:22.750510+00:00'
 ---
 
 # La voie du thé taïwanaise et l'esthétique du quotidien

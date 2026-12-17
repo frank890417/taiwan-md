@@ -1,15 +1,15 @@
 ---
-title: "CMC Veryca : le véhicule de la prospérité qui soutient l'économie de Taïwan"
-description: 'Du modèle « Varica » développé en 1988 au « Veryca » dominant le marché des utilitaires légers depuis vingt ans, comment CMC a-t-il localisé le Mitsubishi Minicab pour en faire un pilier économique ?'
+title: "CMC Lingui : Le véhicule utilitaire qui soutient l'économie taïwanaise"
+description: "La lignée des véhicules utilitaires de CMC a débuté en 1978 avec la production locale du troisième modèle Minicab, le « Baili ». En 1988, CMC a investi NT$ 1,4 milliard dans la recherche et le développement autonome du « Weili », capturant 80 % des parts de marché en seulement trois ans. En 2000, Lingui a pris le relais, dominant durablement le marché des véhicules utilitaires légers jusqu'à l'arrivée massive de la Toyota Town Ace en 2022, qui a mis fin à deux décennies de monopole de Lingui, forçant ainsi une accélération du renouvellement de la gamme. La version entièrement remaniée de 2024 renaît sous le nom de J Space, avec une puissance augmentée à 107 chevaux et l'introduction pour la première fois d'un système d'aide à la conduite de niveau 2."
 date: 2026-06-01
 category: 'Economy'
 tags:
   [
     'CMC',
     'véhicule utilitaire',
-    'économie de Taïwan',
+    'économie taïwanaise',
     'industrie automobile',
-    'véhicule de la prospérité',
+    'camionnette',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-05T00:25:16+08:00'
+translatedAt: '2026-12-17T02:41:03.105052+00:00'
 ---
 
 > **Aperçu en 30 secondes :**

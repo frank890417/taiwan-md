@@ -1,16 +1,16 @@
 ---
-title: "Transformation et montée en gamme de l'industrie à Taïwan : d'une puissance manufacturière à une puissance d'innovation"
-description: "La structure industrielle de Taïwan est passée d'un modèle intensif en main-d'œuvre à un modèle intensif en connaissances, favorisé par des politiques telles que le plan d'innovation industrielle 5+2 et les 6 industries stratégiques clés, propulsant la modernisation du secteur manufacturier traditionnel et le développement des industries émergentes."
+title: "Transformation et montée en gamme de l'industrie taïwanaise : d'une grande puissance manufacturière à une puissance de l'innovation"
+description: "Après la guerre, Taïwan est passé de l'agriculture à l'économie de la connaissance : de 1950 à 1965, il a reçu environ 15 milliards de dollars d'aide américaine ; en 1966, la première zone d'exportation de transformation au monde, la zone d'exportation de transformation de Kaohsiung, a été créée ; de 1974 à 1979, les dix grands projets de construction ont été lancés ; en 1980, le parc scientifique de Hsinchu a été établi ; en 1987, TSMC a été fondée. En 2016, le gouvernement a lancé le plan d'innovation industrielle 5+2 ; en 2020, il a présenté six industries stratégiques clés. En 2024, la part de marché mondiale de TSMC dans la fonderie de wafers dépasse 60 %, celle de MediaTek dans les puces pour téléphones mobiles dépasse 30 % ; le gouvernement s'est fixé pour objectif que les dépenses de R&D représentent 4 % du PIB d'ici 2030."
 date: 2026-03-19
 category: 'Economy'
 tags:
   [
-    'économie',
-    'politique industrielle',
-    'transformation',
-    'innovation',
-    'industrie manufacturière',
-    'haute technologie',
+    'Économie',
+    'Politique industrielle',
+    'Transformation et montée en gamme',
+    'Innovation',
+    'Industrie manufacturière',
+    'Haute technologie',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T07:34:00.472485+00:00'
+translatedAt: '2026-12-17T02:52:24.042528+00:00'
 ---
 
 # Transformation et montée en gamme de l'industrie à Taïwan : d'une puissance manufacturière à une puissance d'innovation

@@ -1,16 +1,16 @@
 ---
-title: 'Le problème des collisions oiseaux-vitre à Taïwan : le tueur urbain invisible'
-description: "Une exploration approfondie de la situation des oiseaux sauvages blessés par les vitres dans les villes taïwanaises, des principes scientifiques, des effets saisonniers et des cas de prévention, ainsi qu'une analyse des progrès réglementaires concernant les bâtiments écologiques."
+title: "Le problème des collisions de l'avifaune contre les vitres à Taïwan : un tueur urbain invisible"
+description: "Parmi les signalements de décès d'oiseaux sauvages à Taïwan causés par des collisions avec des vitrages, le Cerophia de Taiwan représente la part la plus importante avec 17,67 %, suivi par la Tourterelle de l'Est à 9,59 %, le Moineau à 5,34 %, la Tourterelle de Java à 5,29 % et le Buse de Formose. Les pics surviennent lors des migrations printanières et automnales, ainsi qu'en été (de juin à août) lorsque les oisillons apprennent à voler ; l'équipe de recherche sur les collisions vitrées de l'Université nationale de Taïwan a enregistré plus de 300 cas sur son campus au cours des 5 dernières années, certains bâtiments certifiés « bâtiment vert » devenant des points critiques en raison de leurs vastes surfaces vitrées. L'Institut de recherche sur l'architecture du ministère de l'Intérieur prévoit d'intégrer la conception anti-collision respectueuse des oiseaux dans les indicateurs d'évaluation des bâtiments verts d'ici 2026."
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'collisions-oiseaux',
-    'conservation-avifaune',
-    'architecture-écologique',
-    'science-citoyenne',
-    'société-taïwanaise-des-rapaces',
-    'construction-verte',
+    'collision vitrée',
+    'conservation des oiseaux',
+    'architecture écologique',
+    'science citoyenne',
+    'Taiwan Raptor Research Association',
+    'bâtiment vert',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-08T00:42:50+08:00'
+translatedAt: '2026-12-17T02:46:54.116058+00:00'
 ---
 
 > **Aperçu en 30 secondes**

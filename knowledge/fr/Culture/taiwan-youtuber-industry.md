@@ -1,6 +1,6 @@
 ---
-title: 'Industrie et culture des YouTubeurs taïwanais : de Tsai A-ga à Chi Hsuan, histoire de l’évolution numérique d’une île'
-description: 'Comment un créateur parti de la magie est-il devenu le premier YouTubeur taïwanais à atteindre dix millions d’abonnés ? Derrière cette trajectoire se trouve l’histoire complète de l’évolution de la culture vidéo en ligne de Taïwan, passée du divertissement local à l’exportation internationale'
+title: "L'industrie et la culture des YouTubers à Taïwan : de Cai A-ga à Chi Hsuan, l'évolution de la culture numérique d'une île"
+description: "En 2008, Cai A-ga a commencé à télécharger des vidéos sur l'actualité taïwanaise, devenant en 2014 le premier YouTuber taïwanais à atteindre le million d'abonnés ; en 2017, le groupe « This Group » a dépassé les 2 millions d'abonnés, et les Golden Bell Awards ont organisé pour la première fois une cérémonie dédiée en 2019. Le 9 mars 2024, la chaîne « Chi Hsuan Tricking » de Wu Chi-hsuan est devenue la première chaîne taïwanaise à atteindre les 10 millions d'abonnés, avec plus de 2,5 milliards de vues cumulées en 2023. YouTube touche plus de 95 % des internautes à Taïwan, mais les revenus publicitaires des créateurs ne représentent que 20 à 40 % de leurs revenus totaux, entraînant une transition générale vers le placement de produits et la gestion de marque personnelle ; en 2023, les VTubers occupaient 42 places dans le top 100 du Super Chat à Taïwan, représentant 38 % du montant total."
 date: 2026-03-23
 category: 'Culture'
 tags:
@@ -9,7 +9,7 @@ tags:
     'culture numérique',
     'YouTuber',
     'vidéo en ligne',
-    'impact social',
+    'influence sociale',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-04T14:03:54.994622+00:00'
+translatedAt: '2026-12-17T02:37:48.714687+00:00'
 ---
 
 > **Aperçu en 30 secondes :** En mars 2024, le YouTubeur magicien taïwanais « Chi Hsuan Tricking » est devenu le premier créateur de Taïwan à atteindre dix millions d’abonnés, marquant l’évolution de la culture YouTube taïwanaise depuis les vidéos d’actualité pro-Taïwan de Tsai A-ga en 2008 vers une plateforme de contenus capable de rivaliser à l’international. À Taïwan, YouTube touche plus de 95 % des internautes, la part du temps de visionnage consacrée aux vidéos courtes (Shorts) a dépassé 75 %, et les créateurs traversent une phase de transition, passant de la simple production audiovisuelle à la construction de marques et à la diversification des revenus.
