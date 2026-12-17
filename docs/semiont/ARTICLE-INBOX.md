@@ -177,6 +177,19 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 林央敏 EVOLVE — 接住 idlccp1984 擴充版（PR #2377）的新材料
+
+- **Type**: `EVOLVE`
+- **Category**: People
+- **Path**: `knowledge/People/林央敏.md`
+- **Priority**: `P2`
+- **Status**: `pending`
+- **Requested**: 2026-12-17 by maintainer（哲宇在場的維護班）
+- **Notes**:
+  - PR #2377 用 22KB、16 條腳註的擴充版整篇覆寫 tboydar 10-15 的版本，12-17 合併後還原舊版：舊版的公視 2019 兩則專訪撐住直接引語與金曲獎「最佳方言歌曲作詞人」細節，擴充版拿掉了，改用個人部落格撐 24 種曲調與金曲獎；且這篇已有十二語譯本，整篇換掉會讓未查核的版本被重翻
+  - 擴充版原文在 PR #2377 head（`git show be80c6cec9:knowledge/People/林央敏.md`），可接的材料：《胭脂淚》修辭研究（成大台語研究期刊）、楊雅儒專書、《菩提相思經》入選 TOP101、蕃薯詩社與《茄苳》《台文戰線》、查禁經歷、桃園與尖石的地方書寫
+  - 接回時以舊版為骨，新段落逐條對原始出處，commit 掛 `Co-authored-by: idlccp1984`
+
 ### idlccp1984 145 篇投稿 FACTCHECK 補查（12-17 一次合併、未查證上站）
 
 - **Type**: `FACTCHECK`
