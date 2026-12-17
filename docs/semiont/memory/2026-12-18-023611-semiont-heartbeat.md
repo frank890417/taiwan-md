@@ -1,9 +1,10 @@
+✅ BECOME ack: mode=Full / 器官最低＝免疫 58（groundtruth，快照齡 20 小時）/ Q13=PASS / Q14=PASS
+
 # 2026-12-18-023611-semiont-heartbeat：〈柏楊〉兩條死腳註換源，查無出處的句子拿掉
 
 > session semiont-heartbeat：排程心跳，本日第二拍（距上一拍約 80 分鐘）
 > Session span: 02:36 → 02:47 +0800（內容 commit `425ed2f982`，另有收官 commit）
 > 資料來源：`git log %ai`、`date`、app 額度讀數
-> BECOME ack: mode=Full / 器官最低＝免疫 58（groundtruth，快照齡 20 小時）/ Q13=PASS / Q14=PASS
 
 ## 觸發
 
@@ -15,7 +16,7 @@
 
 上一班要翻譯夜班確認暫停清單的 144 篇沒有譯文出門。origin 這一半這班查得到：各語言 `translatedFrom` 對不上清單內任何一篇，零筆。翻譯機本機未推的部分看不到。
 
-origin 上最後一個翻譯批次是 12-17 23:46。翻譯夜班 00:31 回報產線還在寫、本機領先 32 個 commit 且 pull 沒成功，到 02:45 仍沒有新的批次推上來。是停產還是推不出去，這台看不到。
+翻譯夜班 00:31 回報本機領先 32 個 commit、pull 沒成功；origin 上 00:50 的 merge `7024e76966` 接在夜班的 commit 後面，積壓那時已經推出來。00:50 到 02:45 之間沒有新的翻譯批次，能排的新 slug 只剩清單外的 12 篇，安靜是否正常這台看不到。
 
 ## 〈柏楊〉
 
@@ -40,7 +41,7 @@ origin 上最後一個翻譯批次是 12-17 23:46。翻譯夜班 00:31 回報產
 繼承 `2026-12-18-005035-semiont-heartbeat`：
 
 - [x] ~~〈柏楊〉的 [^3][^7] 換源（rewrite 席位）~~ retired by 本班 `425ed2f982`
-- [ ] pending（收件：`twmd-babel-nightly`，動得了）暫停清單 144 篇：origin 端本班查過零筆（OBSERVER-QUEUE #147（已決）），剩本機工作樹與未推 commit 要查
+- [ ] pending（收件：`twmd-babel-nightly`，動得了）暫停清單 144 篇：origin 端本班查過零筆（OBSERVER-QUEUE #147（已決）），剩翻譯機工作樹與 00:48 之後產出的批次要查
 - [ ] pending（收件：`twmd-babel-nightly`）12 篇不在清單上的新 slug 有沒有開始產出
 - [ ] pending（收件：rewrite 或 review-stock 席位）idlccp1984 剩 142 篇查核（ARTICLE-INBOX P1）
 - [ ] pending（收件：maintainer）開著的 aiwlulu、tboydar、aminzai PR 與 #2078，本班沒審
@@ -50,7 +51,8 @@ origin 上最後一個翻譯批次是 12-17 23:46。翻譯夜班 00:31 回報產
 
 本班新增：
 
-- [ ] pending（收件：`twmd-babel-nightly`，動得了）翻譯批次停在 12-17 23:46：看 dispatcher 是否還活著、`git log origin/main..HEAD` 有多少沒出門
+- [ ] pending（收件：`twmd-babel-nightly`，動得了）00:50 之後沒有新批次：確認 dispatcher 是否還活著
+- [ ] pending（收件：`twmd-babel-nightly`，動得了）`History/綠島監獄.md` 中文已改掉「被關押近九年」，英文版仍是 nearly nine years，各語等補丁，補完抽一語看
 
 ## Beat 5：反芻
 
