@@ -1,15 +1,15 @@
 ---
-title: 'Guān Shèng Dìjūn: Cómo un general derrotado se convirtió en el dios omnipotente de Taiwán'
-description: 'El general de los Tres Reinos Guānyǔ fue derrotado y decapitado, pero en Taiwán evolucionó hacia un sistema de creencias único en el mundo dedicado al «Enzhǔgōng» (Señor de la Gracia) — y el templo de Guandi más concurrido de toda la isla ni siquiera te permite quemar un incienso.'
+title: 'Guan Sheng Di Jun: Cómo un general derrotado se convirtió en el dios omnipotente de Taiwán'
+description: 'En 1665, Zheng Jing construyó el Salón del Emperador Guan en la Prefectura de Chengtian, lo que hoy es el Templo Wumiao. En 1727, el gobierno Qing elevó su estatus a rito oficial. En Taiwán, la figura de Guan Gong se ha extendido desde un gran exorcista hasta convertirse en el protector de la educación, el comercio y la policía; el confucianismo lo honra como el Emperador Sagrado del Equilibrio Literario, mientras que los comerciantes tradicionales lo veneran como patrón de la contabilidad. En la década de 1950 había casi 200 templos dedicados a Guan Di en toda la isla, y hoy superan los 400; además, el culto a Enzhu Gong sitúa a Guan Sheng Di Jun como el líder de los cinco Enzhu. El Templo Xingtian en Taipéi recibe anualmente a más de 6 millones de personas y, en 2014, eliminó todos los incensarios y mesas de ofrendas, sustituyendo las varillas de incienso por la devoción del corazón.'
 date: 2026-03-26
 category: 'Culture'
 tags:
   [
-    'Guān Shèng Dìjūn',
-    'Enzhǔgōng',
-    'Xíngtiāngōng',
-    'creencias populares',
-    'cultura de templos',
+    'Guan Sheng Di Jun',
+    'Enzhu Gong',
+    'Templo Xingtian',
+    'Creencias populares',
+    'Cultura de los templos',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T09:55:53.624705+00:00'
+translatedAt: '2026-12-17T03:21:56.014167+00:00'
 ---
 
 # Guān Shèng Dìjūn: Cómo un general derrotado se convirtió en el dios omnipotente de Taiwán

@@ -1,33 +1,33 @@
 ---
 title: 'Historia del movimiento ambiental en Taiwán'
-description: 'La trayectoria del movimiento ambiental en Taiwán, desde las protestas contra la contaminación en la década de 1980 hasta las recientes campañas para reducir el plástico, testimonia la interconexión entre la concienciación ecológica y el proceso de democratización.'
+description: 'En 1982, estudiantes de la Universidad Nacional de Taiwán se opusieron a la construcción de una fábrica de DuPont en Lukang, iniciando el movimiento ambiental en Taiwán; en 1986, el incidente de las ostras verdes reveló la contaminación por metales pesados en la costa de Tainan; en 1987 se fundó la Alianza de Protección Ambiental; en 1988, la «Gran Marcha Antinuclear Yo Amo Taiwán» atrajo a decenas de miles de personas. En 2000, el derrame de petróleo del carguero Amorgos causó graves daños en las aguas de Kenting; en 2018 el gobierno implementó una orden de restricción de plásticos, y a partir de 2021 las cadenas de bebidas prohibieron las pajillas de plástico. En los mares de Taiwán hay 32 especies de cetáceos, y cada año se limpian aproximadamente 14.000 toneladas métricas de basura en las costas; posteriormente, el movimiento pasó del modo de protesta a la defensa y supervisión de políticas.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'movimiento ambiental',
-    'protección del medio ambiente',
-    'movimientos sociales',
-    'movimiento anti-nuclear',
-    'contaminación del aire',
-    'protección marina',
+    'Movimiento ambiental',
+    'Protección ambiental',
+    'Movimiento social',
+    'Movimiento antinuclear',
+    'Contaminación del aire',
+    'Protección marina',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:33:39.445028+00:00'
+translatedAt: '2026-12-17T03:23:47.249881+00:00'
 ---
 
 # Historia del movimiento ambiental en Taiwán

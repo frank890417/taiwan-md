@@ -1,200 +1,202 @@
 ---
-title: 'Movimientos sociales en Taiwán durante el periodo de dominio japonés'
-description: 'En los documentos de vigilancia de la policía imperial se oculta un mapa de cómo los taiwaneses se resistieron. En la década de 1920, peticiones parlamentarias, cooperativas agrícolas y partidos subterráneos surgieron simultáneamente, pero terminaron enfrentándose entre sí.'
+title: 'Movimientos sociales en Taiwán durante el periodo de ocupación japonesa'
+description: 'El 30 de enero de 1921, Lin Hsien-tang lideró a 178 personas en una petición al Parlamento Imperial japonés para establecer un parlamento en Taiwán; el 17 de octubre del mismo año se fundó la Asociación Cultural de Taiwán con Chiang Wei-shui como director ejecutivo. En 1927, el Partido del Pueblo de Taiwán se convirtió en el primer partido político de los taiwaneses bajo el dominio japonés. Entre 1925 y 1928 ocurrieron eventos clave como la detención de 93 cañicultores de Erlin, la fundación de la Unión de Agricultores de Taiwán (con 24,100 miembros en su apogeo) y la creación del Partido Comunista de Taiwán en Shanghái. Tras 15 intentos fallidos de petición parlamentaria, surgieron tres líneas ideológicas que competían entre sí; Chiang Wei-shui falleció en 1931.'
 date: 2026-04-27
 category: 'History'
 tags:
-  - 'Historia'
-  - 'Periodo de dominio japonés'
-  - 'Movimientos sociales'
-  - 'Chiang Wei-shui'
-  - 'Lin Hsien-tang'
-  - 'Democratización'
-  - 'Colonia'
+  [
+    'Historia',
+    'Periodo de ocupación japonesa',
+    'Movimientos sociales',
+    'Chiang Wei-shui',
+    'Lin Hsien-tang',
+    'Democratización',
+    'Colonialismo',
+  ]
 subcategory: '殖民地史'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-06-12T00:53:42+08:00'
+translatedAt: '2026-12-17T10:49:04+08:00'
 ---
 
-# Movimientos sociales en Taiwán durante el periodo de dominio japonés
+# Movimientos sociales en Taiwán durante el periodo de ocupación japonesa
 
-El 16 de diciembre de 1923, la Oficina del Gobernador de Taiwán inició una gran redada en toda la isla.
+El 16 de diciembre de 1923, el Gobierno General de Taiwán inició una gran purga en toda la isla.
 
-Chiang Wei-shui, de 34 años, había abierto una clínica llamada “Gran Hospital de Paz” en Dadaocheng. Esa mañana, la policía entró en su clínica. Fue detenido y encarcelado en la prisión de Taipeí, acusado de organizar una asociación política prohibida. Cuatro meses después salió, cambió a un traje blanco y volvió a las calles.
+Chiang Wei-shui (蔣渭水) tenía entonces 34 años y dirigía una clínica llamada «Hospital Da'an» en Dadaocheng. Aquella mañana, la policía entró en su consultorio. Fue arrestado y recluido en la Prisión de Taipéi bajo el cargo de organizar una asociación política ilegal. Cuatro meses después salió de prisión; se puso un traje blanco y volvió a las calles.
 
-Nadie había previsto que la vida de este médico se entrelazara con el destino de toda una época. El 5 de agosto de 1931 falleció de tifus. Apenas cuatro años y medio después de haber proclamado con voz alta “¡Los compatriotas deben unirse!”.
+Nadie imaginaba que la vida de este médico quedaría entrelazada con el destino de toda una época. El 5 de agosto de 1931, falleció debido a una fiebre tifoidea. Solo habían pasado cuatro años y medio desde que gritó con todas sus fuerzas: «¡Los compatriotas deben estar unidos!».
 
-> **✦** En la década de 1920, los movimientos sociales en Taiwán estallaron durante la breve ventana de la democracia Taishō: 15 peticiones parlamentarias, cooperativas agrícolas con 24 100 miembros y el Partido Comunista subterráneo en una sala secreta de Shanghái clamando la independencia de Taiwán. El desenlace de este movimiento fue que los distintos grupos se declararon traidores entre sí, mientras los colonizadores apenas tuvieron que intervenir. 677 documentos de vigilancia policial japoneses se convirtieron en el único mapa completo de esa época.
+> **✦** En la década de 1920, los movimientos sociales en Taiwán estallaron durante la breve ventana de la Democracia Taisho: 15 peticiones parlamentarias, una unión de agricultores de 24,100 miembros y un partido comunista clandestino clamando por la independencia de Taiwán desde habitaciones secretas en Shanghái. El final de este movimiento fue que las distintas facciones se acusaron mutuamente de traición, permitiendo que los colonizadores apenas tuvieran que intervenir. Los 677 documentos de vigilancia dejados por la policía japonesa se han convertido en el único mapa completo de aquella era.
 
-## En los archivos del imperio
+## En los archivos del Imperio
 
-La exposición del Museo Nacional de Historia de Taiwán “Documentos de los movimientos políticos y sociales modernos de Taiwán conservados por Japón” es una fuente curiosa: 999 páginas, 677 documentos, 261 ya traducidos al chino, un total de 630 000 caracteres. Son informes de vigilancia policial japonesa, memorandos analíticos de funcionarios de la Oficina del Gobernador y rastros en papel del intento (y simultáneo intento de eliminación) del imperio colonial de comprender la actividad política taiwanesa.[^11]
+El material titulado «Documentos sobre movimientos políticos y sociales modernos de Taiwán custodiados por Japón», del Museo Nacional de Historia de Taiwán, es una fuente histórica singular: 999 páginas, 677 documentos y 261 piezas ya traducidas al chino, sumando un total de 630,000 palabras. Se trata de informes de vigilancia de la policía japonesa, memorandos de análisis de los funcionarios del Gobierno General y rastros documentales del intento del imperio colonial por comprender (y simultáneamente erradicar) la actividad política de los taiwaneses. [^11]
 
-Hoy en día resultan irónicamente paradójicos: los documentos que el imperio usó para vigilar la resistencia se han convertido en el mapa más completo para entender esa resistencia.
+Hoy en día, su lectura resulta irónicamente reveladora: los mismos documentos que el Imperio utilizó para vigilar la resistencia se han convertido en el mapa más completo para que las generaciones posteriores comprendan dicha lucha.
 
-Al retroceder desde esos 677 documentos, la silueta del movimiento social de la década de 1920 se vuelve clara. Se puede observar cuán nerviosos estaban los colonizadores ante cada organización y cómo la policía seguía cada discurso hasta los pueblos rurales. La ansiedad colonial, a su vez, confirma cuán real era el movimiento.
+Al observar estos 677 documentos, el contorno de los movimientos sociales taiwaneses de la década de 1920 cobra nitidez. Se puede apreciar la tensión de las autoridades coloniales ante cada organización y cómo la policía seguía cada discurso hasta llegar a las zonas rurales. Esa misma ansiedad del colonizador valida la autenticidad de aquel movimiento.
 
-## La breve ventana de la democracia Taishō
+## La breve ventana de la Democracia Taisho
 
-Para comprender por qué 1921 marcó el inicio del movimiento social en Taiwán, primero hay que entender qué ocurría en Japón ese mismo año.
+Para entender por qué 1921 marcó el inicio de los movimientos sociales en Taiwán, es necesario comprender qué ocurría en Japón en ese momento.
 
-El movimiento democrático Taishō alcanzó su apogeo a finales de la década de 1910: sufragio universal, organización laboral, libertad de prensa. Todo el periodo Taishō (1912–1926) fue una época relativamente liberal en la política japonesa, y esa ventana permitió a los jóvenes intelectuales taiwaneses que estudiaban en Tokio vislumbrar una alternativa.
+El movimiento de la Democracia Taisho alcanzó su apogeo a finales de la década de 1910: movimientos por el sufragio universal, organizaciones laborales y libertad de prensa. Toda la era Taisho (1912–1926) fue un periodo de relativa apertura política en Japón, una ventana que permitió a los jóvenes intelectuales taiwaneses que estudiaban en Tokio vislumbrar, por primera vez, otra posibilidad.
 
-El 30 de enero de 1921, Lin Hsien-tang encabezó una petición firmada por 178 personas ante el Parlamento del Imperio Japonés, exigiendo la creación de una “Asamblea de Taiwán” con poder legislativo. Fue la primera vez que los taiwaneses presentaron una demanda política organizada al imperio — no con armas, sino con documentos.[^1]
+El 30 de enero de 1921, liderados por Lin Hsien-tang (林獻堂), 178 personas firmaron una petición conjunta ante el Parlamento Imperial japonés exigiendo la creación de un «Parlamento de Taiwán» con poderes legislativos. Fue la primera vez que los taiwaneses presentaron demandas políticas organizadas al Imperio, no mediante las armas, sino mediante documentos. [^1]
 
-Ese mismo año, el 17 de octubre, se fundó la Asociación Cultural de Taiwán en la escuela de monjas de Dadaocheng. Lin Hsien-tang se convirtió en su presidente, Yang Chi‑chen en secretario general y Chiang Wei-shui en director ejecutivo, con 41 directores y 44 consejeros. Los estatutos declaraban “con el objetivo de promover la cultura de Taiwán”. En el contexto colonial, la palabra “cultura” podía pasar la censura política.[^2]
+El 17 de octubre del mismo año, la Asociación Cultural de Taiwán se fundó en la Escuela de Mujeres Jingxiu, en Dadaocheng. Lin Hsien-tang asumió la presidencia, Yang Chi-chen (楊吉臣) fue el director asociado y Chiang Wei-shui actuó como director ejecutivo, contando con un total de 41 directores y 44 consejeros. El estatuto de la asociación declaraba como objetivo «fomentar la cultura taiwanesa». En un contexto colonial, la palabra «cultura» era una forma de hacer política que podía sortear la censura. [^2]
 
-> **📝 Nota del curador**  
-> El movimiento de peticiones parlamentarias presentó 15 solicitudes en 14 años (1921–1934), todas fracasadas, pero cada vez con más firmas. Fue a la vez tenaz y desilusionado, y esa dualidad es la razón por la que se recuerda.
+> **📝 Nota del curador**
+> El movimiento de petición parlamentaria se realizó en 15 ocasiones a lo largo de 14 años (1921–1934); cada intento fracasó, pero cada vez hubo más firmas. Resistencia y desilusión: este movimiento fue ambas cosas a la vez, y es precisamente por ello que merece ser recordado.
 
-## El expediente médico de Taiwán
+## El historial clínico de Taiwán
 
-El 28 de noviembre de 1921, Chiang Wei-shui publicó en el primer número del “Boletín de la Asociación Cultural de Taiwán” una “Lección clínica”.
+El 28 de noviembre de 1921, Chiang Wei-shui publicó «Lecciones Clínicas» en el primer número del boletín de la Asociación Cultural de Taiwán.
 
-Con tono de médico, redactó un expediente para la sociedad taiwanesa. El paciente se llamaba “Taiwán” y el diagnóstico: “niño cultural del mundo con retraso mental”, causa: “desnutrición intelectual”. En la sección de síntomas escribió:
+Con tono médico, redactó un historial clínico para la sociedad taiwanesa. El paciente se llamaba «Taiwán», el diagnóstico era «retraso mental cultural mundial» y la causa era la «desnutrición intelectual». En la columna de síntomas, escribió:
 
-> **“Moral decadente, corazones desbordados, deseos materiales desbordantes, vida espiritual empobrecida, costumbres feas, supersticiones arraigadas.”**[^3]
+«**Decadencia moral, corazones fríos, deseos materiales desmedidos, vida espiritual empobrecida, costumbres vulgares y supersticiones arraigadas.**» [^3]
 
-La prescripción: educación escolar formal, educación complementaria, guarderías, bibliotecas, prensa, todo en la “máxima dosis”.
+La receta consistía en: educación escolar formal, educación complementaria, jardines de infancia, bibliotecas y periódicos; la dosis debía ser siempre «máxima».
 
-Ese artículo se convirtió después en la base teórica del movimiento de nueva cultura impulsado por la asociación. La estrategia de Chiang Wei-shui era: primero hacer que la gente reconozca que está enferma, para que luego quiera curarse.
+Este artículo se convirtió posteriormente en la base teórica para que la Asociación Cultural impulsara el Movimiento de la Nueva Cultura. La estrategia de Chiang Wei-shui era clara: primero hay que hacer que la gente sepa que está enferma para que quiera curarse.
 
-## La ira del suelo
+## La rabia en la tierra
 
-Las peticiones parlamentarias eran el lenguaje de la intelectualidad. Pero otra raíz del movimiento social de Taiwán creció en el campo.
+La petición parlamentaria era el lenguaje de los intelectuales. Sin embargo, otra raíz de los movimientos sociales en Taiwán crecía en el campo.
 
-En octubre de 1925, los agricultores de caña de azúcar de Erlin, en Changhua, rechazaron la compra injusta de la compañía Lin Ben‑yuan. Sus demandas eran simples: que el precio de compra fuera acordado por ambas partes; que un representante de los agricultores estuviera presente al pesarse la caña; y que la compra de fertilizantes pudiera hacerse libremente en el mercado, sin monopolio de la fábrica de azúcar.[^5]
+En octubre de 1925, los cañicultores de Erlin (二林), en Changhua, se negaron a aceptar las compras injustas de la fábrica de azúcar Lin Ben-yuan. Sus demandas eran directas y casi elementales: que el precio de compra de la caña fuera acordado por ambas partes; que hubiera testigos de parte de los agricultores durante el pesaje; y que pudieran comprar fertilizantes libremente en el mercado sin el monopolio de la fábrica de azúcar. [^5]
 
-El 23 de octubre, la policía realizó una gran redada, arrestando a 93 personas, de las cuales 39 fueron procesadas. Ese fue el “Incidente de los agricultores de caña de Erlin”, la primera explosión armada del movimiento agrario taiwanés.
+El 23 de octubre, la policía realizó una redada masiva, arrestandiendo a 93 personas, de las cuales 39 fueron procesadas legalmente. Este fue el «Incidente de los cañicultores de Erlin», el primer estallido del movimiento campesino en Taiwán.
 
-El 28 de junio de 1926, inspirados por el incidente de Erlin, Jian‑chi y otros fundaron la “Cooperativa de Agricultores de Taiwán”, una organización de alcance nacional. Su rápido crecimiento asombró a la autoridad colonial: en su apogeo, la cooperativa contaba con 24 100 miembros distribuidos por todo el campo taiwanés.[^5]
+El 28 de junio de 1926, inspirado por el incidente de Erlin, Chien Chi (簡吉) y otros fundaron la «Unión de Agricultores de Taiwán» con alcance en toda la isla. Su velocidad de expansión sorprendió a las autoridades coloniales: en su apogeo, contaba con 24,100 miembros repartidos por todas las zonas rurales de Taiwán. [^5]
 
-En abril de 1927, el abogado socialista japonés Bu‑shi Tetsuji llegó a Taiwán para defender a los agricultores de Erlin. En ocho días recorrió 30 localidades, impartiendo conferencias. Más tarde escribió que los agricultores mostraban un “interés sorprendentemente alto en la cuestión de la liberación del proletariado”.[^12]
+En abril de 1927, el abogado socialista japonés Fuse Tatsuji (布施辰治) llegó a Taiwán para defender a los campesinos del incidente de Erlin. Recorrió 30 localidades en toda la isla en ocho días pronunciando discursos. Más tarde escribió que el interés de los campesinos «por la cuestión de la liberación del proletariado era inesperadamente alto». [^12]
 
-## El lema más irónico
+## El eslogan más irónico
 
-El 2 de enero de 1927, Chiang Wei-shui publicó un artículo titulado “El lema del año”, en el que escribió:
+El 2 de enero de 1927, Chiang Wei-shui publicó un artículo titulado «El eslogan de este año», en el que escribió:
 
-> **“¡Los compatriotas deben unirse, la unión es verdaderamente poderosa!”**[^9]
+«**¡Los compatriotas deben estar unidos, la unidad es verdaderamente poderosa!**» [^9]
 
-Esa frase quedó grabada como su más célebre. Irónicamente, el mismo año el movimiento social en Taiwán vivía su mayor división.
+Esta es su frase más recordada. Lo irónico es que, en el año en que pronunció estas palabras, el movimiento social en Taiwán atravesaba una de sus divisiones más profundas.
 
-Desde 1926, la facción izquierdista de la asociación cultural había crecido, y en 1927 los grupos de Wen‑ching y Jian‑chi ya controlaban la dirección. Los miembros fundadores Lin Hsien-tang, Tsai Pei‑huo y Chiang Wei-shui quedaron relegados a una minoría y fueron obligados a abandonar. El 10 de julio de 1927, en el salón Juying de Xinfu‑chō, en Taichung, fundaron el “Partido del Pueblo de Taiwán”, el primer partido político bajo el dominio japonés.[^6]
+Desde 1926, las fuerzas de izquierda dentro de la Asociación Cultural no dejaban de crecer; para 1927, facciones lideradas por Wen Ching (溫卿) y Chien Chi ya controlaban la asociación. Los miembros fundadores como Lin Hsien-tang, Tsai Pei-huo (蔡培火) y Chiang Wei-shui pasaron a ser minoría y se vieron obligados a retirarse. El 10 de julio de 1927, fundaron el «Partido del Pueblo de Taiwán» en el edificio Juyinglou, en el distrito de Shinfu, ciudad de Taichung; fue el primer partido político establecido por taiwaneses bajo el dominio japonés. [^6]
 
-Ese mismo año, el 1 de mayo, aproximadamente 6 000 trabajadores participaron en la primera huelga general a escala insular de la historia de Taiwán, exigiendo mejores condiciones laborales.[^10] La Alianza General de Compañeros Obreros se alineó con Chiang Wei-shui.
+El 1 de mayo del mismo año, unos 6,000 trabajadores participaron en la primera huelga general de escala insular en la historia de Taiwán para exigir mejores condiciones laborales. [^10] La Federación de Sindicatos de Trabajadores apoyó a Chiang Wei-shui.
 
-Sin embargo, la derecha empezaba a retirarse. Dentro del Partido del Pueblo, la facción liderada por Chiang Wei-shui se volvía cada vez más izquierdista; él llegó a proponer que el partido “se centre en la clase obrera‑campesina y adopte la ciencia agraria‑industrial como frente común”. Tsai Pei‑huo, que dependía del financiamiento de Lin Hsien-tang, no aceptó esa dirección y criticó a Chiang:
+Sin embargo, la derecha también comenzó a marcharse. La facción liderada por Chiang Wei-shui dentro del Partido del Pueblo se desplazaba hacia la izquierda; más tarde, él defendió que el partido debía «centrarse en las clases campesina y obrera, formando un frente común de agricultura, industria, comercio y academia». Tsai Pei-huo, quien dependía financieramente de Lin Hsien-tang, no pudo aceptar este rumbo y criticó a Chiang Wei-shui:
 
-> **“Poner al campesinado‑obrero ignorante en el centro para emprender acciones temerarias y sin reflexión es, en mi opinión, profundamente lamentable.”**[^8]
+«**Centrarse en las ignorantes y embrutecidas clases campesina y obrera para intentar realizar actos temerarios e irreflexivos es algo profundamente lamentable.**» [^8]
 
-## Los nueve en la Concesión Francesa de Shanghái
+## Nueve personas en la Concesión Francesa de Shanghái
 
-El 15 de abril de 1928, en una habitación de la Concesión Francesa de Shanghái, nueve personas celebraron una reunión secreta. Asistieron Xie Xue‑hong (presidenta), Lin Mu‑shun y representantes del Partido Comunista de China y del Partido Comunista de Corea.
+El 15 de abril de 1928, en una habitación de la Concesión Francesa de Shanghái, nueve personas celebraron una reunión secreta. Entre los asistentes se encontraban Hsieh Hsueh-hung (謝雪紅), quien actuó como presidenta de la asamblea, Lin Mu-shun (林木順), así como representantes del Partido Comunista de China y del Partido Comunista de Corea.
 
-Anunciaron la fundación del “Partido Comunista de Taiwán”. El partido contaba con solo 18 miembros.
+Anunciaron la fundación del «Partido Comunista de Taiwán». El número total de miembros era de solo 18.
 
-Ese día proclamaron tres principios que ninguna organización pública se atrevía a expresar en la era del dominio japonés: independencia de Taiwán, creación de una República de Taiwán y establecimiento de un gobierno obrero‑campesino.[^7]
+Las tres grandes propuestas que declararon aquel día eran algo que ninguna organización pública se atrevería a decir durante el periodo de ocupación japonesa: la independencia de Taiwán, la creación de una República de Taiwán y el establecimiento de un gobierno obrero-campesino. [^7]
 
-Lin Mu‑shun redactó en esa reunión el “Esquema político” y el “Programa del movimiento obrero‑campesino”, el primer documento político de la historia de Taiwán que tenía como línea rector “autodeterminación nacional de Taiwán”. Ese documento precede al incidente del 28 de febrero de 1947 en 19 años.
+En esa asamblea, Lin Mu-shun redactó el «Programa Político» y el «Esquema del Movimiento Obrero-Campesino», escribiendo el primer documento político en la historia de Taiwán cuyo programa se basaba en la «autodeterminación nacional taiwanesa». Este documento precedió por 19 años al Incidente del 228 de 1947.
 
-> **📊 Coordenadas temporales**  
+> **📊 Cronología de la época**
 > | Año | Evento |
 > |------|------|
-> | 1921‑01‑30 | Primera petición para la Asamblea de Taiwán (178 firmantes) |
-> | 1921‑10‑17 | Fundación de la Asociación Cultural de Taiwán |
-> | 1923‑12‑16 | Incidente de vigilancia policial, arresto de Chiang Wei-shui y otros |
-> | 1925‑10‑23 | Incidente de los agricultores de caña de Erlin (93 arrestados) |
-> | 1926‑06‑28 | Fundación de la Cooperativa de Agricultores de Taiwán |
-> | 1927‑01‑02 | Chiang Wei-shui publica “El lema del año” |
-> | 1927‑07‑10 | Fundación del Partido del Pueblo de Taiwán |
-> | 1928‑04‑15 | Fundación del Partido Comunista de Taiwán en Shanghái |
-> | 1930‑08 | Fundación de la Alianza para la Autonomía Local de Taiwán |
-> | 1931‑02‑18 | Disolución del Partido del Pueblo por la policía |
-> | 1931‑08‑05 | Fallecimiento de Chiang Wei-shui, 40 años |
-> | 1934‑09‑02 | Lin Hsien-tang y otros deciden detener la campaña de peticiones parlamentarias |
+> | 1921.1.30 | Primera petición para establecer el Parlamento de Taiwán (178 firmas) |
+> | 1921.10.17 | Fundación de la Asociación Cultural de Taiwán |
+> | 1923.12.16 | Incidente de la Policía, arresto de Chiang Wei-shui y otros |
+> | 1925.10.23 | Incidente de los cañicultores de Erlin (93 arrestados) |
+> | 1926.6.28 | Fundación de la Unión de Agricultores de Taiwán |
+> | 1927.1.2 | Chiang Wei-shui publica «El eslogan de este año» |
+> | 1927.7.10 | Fundación del Partido del Pueblo de Taiwán |
+> | 1928.4.15 | Fundación del Partido Comunista de Taiwán en Shanghái |
+> | 1930.8 | Fundación de la Liga para la Autonomía Local de Taiwán |
+> | 1931.2.18 | La policía declara la disolución inmediata del Partido del Pueblo de Taiwán |
+> | 1931.8.5 | Fallecimiento de Chiang Wei-shui a los 40 años |
+> | 1934.9.2 | Lin Hsien-tang y otros deciden cesar el movimiento de petición parlamentaria |
 
-## Cuatro frentes en pugna
+## Una lucha de cuatro frentes
 
-Para 1930, el movimiento social en Taiwán se había fragmentado en al menos cuatro facciones opuestas:
+Para 1930, el movimiento social en Taiwán se había dividido en al menos cuatro facciones enfrentadas:
 
-**Asociación Cultural (versión izquierdista después de 1927) y la Cooperativa de Agricultores**: consideraban la lucha de clases como el núcleo y despreciaban cualquier vía de autonomía “comprometida”.
+**La Asociación Cultural (versión dominada por la izquierda tras 1927) y la Unión de Agricultores**: Consideraban que la lucha de clases era el núcleo y despreciaban cualquier línea de autonomía basada en el «compromiso».
 
-**Partido del Pueblo de Taiwán (liderado por Chiang Wei-shui)**: atrapado entre la línea de clase y la línea nacionalista, intentaba al mismo tiempo dar voz a obreros y campesinos.
+**El Partido del Pueblo de Taiwán (liderado por Chiang Wei-shui)**: Situado entre la línea de clase y la línea nacionalista, intentaba dar voz simultáneamente a campesinos y obreros.
 
-**Alianza para la Autonomía Local de Taiwán (facción de Tsai Pei‑huo y Lin Hsien-tang, fundada en agosto de 1930)**: proponía impulsar la asamblea dentro del marco institucional existente, siguiendo una ruta prudente para obtener reconocimiento japonés.
+**La Liga para la Autonomía Local de Taiwán (facción de Tsai Pei-huo y Lin Hsien-tang, fundada en agosto de 1930)**: Abogaba por impulsar el parlamento dentro del marco del sistema vigente, buscando el reconocimiento japonés mediante una línea moderada.
 
-**Partido Comunista de Taiwán**: organización clandestina que buscaba la guía de la Internacional Comunista, la más radical y la más vulnerable.
+**El Partido Comunista de Taiwán**: Una organización clandestina que buscaba la guía de la Internacional Comunista; era la más radical y, a la vez, la más vulnerable.
 
-En agosto de 1930, la Asociación Cultural y la Cooperativa emitieron una declaración criticando la línea de la Alianza como “compromiso”, “lamentación” y “sugerencia”, afirmando que “ha aniquilado por completo la naturaleza combativa del nacionalismo”. El Partido del Pueblo tampoco escapó: la Asociación/Cooperativa acusaron al Partido del Pueblo de oponerse a la Alianza solo por “temer que su fuerza se disperse”, intentando “engañar al proletariado”.[^8]
+En agosto de 1930, la Asociación Cultural y la Unión de Agricultores emitieron un comunicado conjunto criticando duramente la línea de la Liga para la Autonomía Local, calificándola de «compromiso», «súplica» y «sugerencia», afirmando que «aniquilaba por completo el carácter combativo de la nación». El Partido del Pueblo tampoco se libró: la Asociación Cultural/Unión de Agricultores afirmó que el Partido del Pueblo se oponía a la Liga de Autonomía solo por «miedo a la dispersión de su propio poder» y para «engañar al proletariado». [^8]
 
-En ese momento faltaba un año para la muerte de Chiang Wei-shui y medio año para la disolución del Partido del Pueblo.
+En ese momento, faltaba un año para la muerte de Chiang Wei-shui. Y medio año para la disolución del Partido del Pueblo.
 
 ## El último año
 
-El 18 de febrero de 1931, el Partido del Pueblo de Taiwán celebró su cuarta asamblea general. El jefe de policía apareció en la sala, mostró la “orden de prohibición de asociación” y declaró la disolución del partido en el acto.[^6]
+El 18 de febrero de 1931, el Partido del Pueblo de Taiwán celebró su cuarta asamblea general de miembros. El jefe de policía apareció en la sala, presentó una «orden de prohibición de asociación» y declaró la disolución inmediata del partido. [^6]
 
-Ese mismo año, el 5 de agosto, Chiang Wei-shui falleció en Taipeí a causa del tifus, a los 40 años.
+El 5 de agosto del mismo año, Chiang Wei-shui falleció en Taipéi debido a una fiebre tifoidea, a los 40 años.
 
-El 23 de agosto, más de 5 000 personas se reunieron frente al salón Yongle en Dadaocheng para su funeral. Mensajes de condolencia llegaron desde Shanghái, Cantón, Xiamen, Tokio y Kioto, superando los 200 envíos. El boletín del Partido del Pueblo escribió en esos días: “Aunque el señor Wei-shui ha partido, el alma del pueblo de Taiwán sigue viva.”[^9]
+El 23 de agosto, más de 5,000 personas se reunieron frente al Teatro Yongle en Dadaocheng para despedirlo. Llegaron más de 200 mensajes de condolencia desde Shanghái, Cantón, Xiamen, y desde Tokio y Kioto en Japón. El periódico oficial del Partido del Pueblo escribió en aquellos días: «Aunque el señor Wei-shui se ha ido, el alma del pueblo de Taiwán permanece». [^9]
 
-El 2 de septiembre de 1934, alrededor de veinte miembros, entre ellos Lin Hsien-tang, se sentaron en la sala de reuniones de la compañía de seguros Da‑dong en Taichung. Tres horas después decidieron detener la campaña de peticiones para la Asamblea de Taiwán.
+El 2 de septiembre de 1934, más de veinte personas, entre ellos Lin Hsien-tang, se reunieron en la sala de juntas de la empresa Da Dong Trust en Taichung. Tres horas después, decidieron: cesar el movimiento de petición para establecer el Parlamento de Taiwán.
 
-Decían: continuar ya no tenía sentido.
+Su conclusión fue: continuar ya no tenía sentido.
 
-Catorce años, quince peticiones, cero respuestas.
+Catorce años, quince peticiones y cero respuestas.
 
-## Un mapa inconcluso
+## Un mapa inacabado
 
-Los 677 documentos de vigilancia policial dejados por la policía japonesa se conservan hoy en el Museo de Historia de Taiwán, junto a la Biblioteca Municipal de Tainan.
+Esos 677 documentos de vigilancia dejados por la policía japonesa se conservan hoy en el Museo Nacional de Historia de Taiwán, junto a la Biblioteca Municipal de Tainan.
 
-Registran cómo las personas de la época intentaron, dentro del estrecho colonial, conseguir espacio para sus propias causas — mediante peticiones, diagnósticos, asambleas, discursos rurales y proclamas secretas. También muestran cómo la desconfianza mutua agotó sus energías, de modo que el imperio nunca llegó a actuar antes de que el movimiento se agotara.
+Registran cómo las personas de una época intentaban ganar espacio para sus causas en las grietas del colonialismo: mediante peticiones, diagnósticos médicos, asambleas fundacionales, discursos rurales y manifiestos secretos. También registran cómo esos esfuerzos se agotaron debido a la desconfianza mutua, quedando exhaustos antes incluso de que el Imperio tuviera oportunidad de actuar contra ellos.
 
-En el funeral popular de 5 000 personas para Chiang Wei-shui, nadie imaginó el giro que tomaría el destino de Taiwán en 1945; nadie previó que el lema “¡Los compatriotas deben unirse!” resonaría medio siglo después en un contexto político totalmente distinto. Las estructuras organizativas y la conciencia política que surgieron continuaron bajo la sombra del [二二八事件 (二二八事件)] y reaparecieron en la [台灣民主轉型 (台灣民主轉型)].
+En el funeral masivo de Chiang Wei-shui, con 5,000 asistentes, nadie sabía que en 1945 el destino de Taiwán daría otro giro brusco; nadie sabía que aquel eslogan de «¡Los compatriotas deben estar unidos!» aparecería medio siglo después en una reunión política bajo un contexto completamente distinto. El entrenamiento organizativo y la conciencia política que dejó este movimiento permanecieron latentes tras el [Incidente del 228](/knowledge/History/二二八事件) y resurgieron con otra forma durante la [transición democrática de Taiwán](/knowledge/History/台灣民主轉型).
 
-La historia rara vez avanza como la gente la imagina. Los actores de aquella época agotaron todos los medios que conocían, dejando estos documentos, estas rupturas y la realidad de 5 000 personas que se presentaron espontáneamente esa tarde. Eso quizá sea lo último que quedó de esa era, algo imposible de falsificar.
+La historia rara vez avanza como la gente imagina. La gente de aquella época agotó todas las formas que conocía, dejando estos documentos, estas rupturas y el hecho de que 5,000 personas aparecieran espontáneamente aquella tarde. Eso, tal vez, es lo único que ese tiempo dejó que no pudo ser falsificado.
 
-**Lecturas complementarias**
+**Lecturas adicionales**
 
-- [Chiang Wei-shui — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%94%A3%E6%B8%AD%E6%B0%B4)：Artículo completo sobre su vida, incluye el texto completo de la “Lección clínica”, la fundación del Partido del Pueblo y el material visual del funeral popular de 1931.
-- [Movimiento de peticiones para la Asamblea de Taiwán — Archivo Nacional de Cultura](https://nrch.culture.tw/twpedia.aspx?id=3733)：Entrada oficial que detalla los 15 peticiones, el número de firmantes y las respuestas japonesas, así como la decisión de 1934 de detener el movimiento.
-- [Cooperativa de Agricultores de Taiwán — Archivo del Instituto de Historia de la Academia Sinica](https://archives.ith.sinica.edu.tw/collections_con.php?no=223)：Índice de fuentes primarias que incluye documentos del incidente de Erlin y de la investigación policial de Zhongli.
-- [A century of struggle over Taiwan's cultural self-consciousness — LSE Research Online](https://eprints.lse.ac.uk/117175/)：Artículo académico en inglés que analiza, a lo largo de un siglo, la influencia de Chiang Wei-shui y la Asociación Cultural en la sociedad civil de Taiwán, ofreciendo una perspectiva comparada internacional de la historia colonial.
+- [Chiang Wei-shui — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%94%A3%E6%B8%AD%E6%B0%B4): Entrada biográfica completa sobre Chiang Wei-shui, que incluye el contexto de «Lecciones Clínicas», el proceso de fundación del Partido del Pueblo de Taiwán y material histórico sobre su funeral masivo en 1931.
+- [Movimiento de petición para establecer el Parlamento de Taiwán — Memoria Cultural Nacional del Ministerio de Cultura](https://nrch.culture.tw/twpedia.aspx?id=3733): Entrada oficial del Ministerio de Cultura que detalla el número de firmantes en las 15 peticiones, la respuesta japonesa en cada ocasión y el escenario de la resolución de cese del movimiento en 1934.
+- [Unión de Agricultores de Taiwán — Archivo del Instituto de Historia de Taiwán, Academia Sinica](https://archives.ith.sinica.edu.tw/collections_con.php?no=223): Índice de fuentes primarias de la Academia Sinica que incluye documentos relacionados con la Unión, incluyendo los registros de investigación policial sobre los incidentes de Erlin y Zhongli.
+- [A century of struggle over Taiwan's cultural self-consciousness — LSE Research Online](https://eprints.lse.ac.uk/117175/): Artículo académico en inglés que analiza con una perspectiva de cien años la influencia de Chiang Wei-shui y la Asociación Cultural en la sociedad civil taiwanesa, ofreciendo una visión internacional comparada de la historia colonial.
 
 ## Referencias
 
-[^1]: [Wikipedia：Movimiento de peticiones para la Asamblea de Taiwán](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95) — Detalla las 15 peticiones entre 1921 y 1934, número de firmantes y respuestas del Parlamento imperial japonés, así como la decisión de 1934 de detener la campaña.
+[^1]: [Wikipedia: Movimiento de petición para establecer el Parlamento de Taiwán](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95) — Registra el proceso detallado de las 15 peticiones entre 1921 y 1934, incluyendo el número de firmantes, la respuesta del Parlamento Imperial japonés (o su falta de respuesta) y el contexto histórico de la resolución de cese el 2 de septiembre de 1934.
 
-[^2]: [Museo de la Nueva Cultura de Taiwán：Fundación de la Asociación Cultural de Taiwán, 17 de octubre de 1921](https://tncmmm.gov.taipei/Content_List.aspx?n=098AF8F2ABE4BAC3) — Archivo oficial del Departamento de Cultura de la Ciudad de Taipeí, incluye fecha, lugar, resumen de estatutos y lista de dirigentes fundadores.
+[^2]: [Museo Conmemorativo del Movimiento de la Nueva Cultura de Taiwán: Fundación de la Asociación Cultural de Taiwán el 17 de octubre de 1921](https://tncmmm.gov.taipei/Content_List.aspx?n=098AF8F2ABE4BAC3) — Archivo oficial de la Oficina de Cultura del Gobierno Municipal de Taipéi, que recoge lugar y fecha de fundación, resumen de estatutos, lista de cuadros principales e imágenes históricas de la asamblea fundacional.
 
-[^3]: [Una centuria atrás, la “Lección clínica” de Chiang Wei-shui y su impacto en la sociedad civil de Taiwán — Linking Vision](https://www.linking.vision/archives/7579) — Análisis del texto de 1921, cita del pasaje “Moral decadente, corazones desbordados…” y su influencia en el movimiento cultural.
+[^3]: [¿Cómo influyeron las «Lecciones Clínicas» de Chiang Wei-shui de hace cien años en el desarrollo de la sociedad civil taiwanesa? — Lien Chia Thought Space](https://www.linking.vision/archives/7579) — Analiza el texto de las «Lecciones Clínicas» de 1921 y su impacto ilustrativo en el movimiento cultural de Taiwán, citando fragmentos originales como «decadencia moral, corazones fríos...».
 
-[^4]: [Wikipedia：Incidente de vigilancia policial](https://zh.wikipedia.org/zh-tw/%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6) — Relata la redada del 16 de diciembre de 1923, arrestos y sentencias de Chiang Wei-shui, Tsai Pei‑huo y otros.
+[^4]: [Wikipedia: Incidente de la Policía](https://zh.wikipedia.org/zh-tw/%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6) — Detalla el desarrollo de la gran purga de toda la isla el 16 de diciembre de 1923: arrestos, procesamientos y resultados judiciales de los miembros de la Alianza para la Realización del Parlamento de Taiwán, incluyendo las sentencias de 4 meses para Chiang Wei-shui y Tsai Pei-huo, y de 3 meses para Lin You-chun y otros.
 
-[^5]: [Wikipedia：Cooperativa de Agricultores de Taiwán](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%BE%B2%E6%B0%91%E7%B5%84%E5%90%88) — Cubre el incidente de los agricultores de Erlin (93 arrestados), la fundación de la cooperativa el 28 de junio de 1926 y datos sobre sus 24 100 miembros.
+[^5]: [Wikipedia: Unión de Agricultores de Taiwán](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%BE%B2%E6%B0%91%E7%B5%84%E5%90%88) — Cubre el incidente de los cañicultores de Erlin en 1925 (93 arrestados), la fundación de la Unión de Agricultores el 28 de junio de 1926 y datos detallados sobre su apogeo con 24,100 miembros.
 
-[^6]: [Wikipedia：Partido del Pueblo de Taiwán (1927)](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E7%9C%BE%E9%BB%A8_%281927%E5%B9%B4%29) — Documenta la fundación el 10 de julio de 1927 en Taichung y la disolución por la policía el 18 de febrero de 1931.
+[^6]: [Wikipedia: Partido del Pueblo de Taiwán (1927)](https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E6%B0%91%E7%9C%BE%E9%BB%A8_%281927%E5%B9%B4%29) — Registra todo el proceso desde la fundación del partido en el edificio Juyinglou de Shinfu, Taichung, el 10 de julio de 1927, hasta su disolución declarada por la policía durante la cuarta asamblea de miembros el 18 de febrero de 1931.
 
-[^7]: [Wikipedia：Partido Comunista de Taiwán](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%85%B1%E7%94%A2%E9%BB%A8) — Detalla la reunión del 15 de abril de 1928 en Shanghái, los nueve asistentes y los tres puntos de programa.
+[^7]: [Wikipedia: Partido Comunista de Taiwán](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E7%81%A3%E5%85%B1%E7%94%A2%E9%BB%A8) — Registra la lista de asistentes (9 personas) a la reunión fundacional en la Concesión Francesa de Shanghái el 15 de abril de 1928, los tres programas políticos (independencia de Taiwán, creación de una República de Taiwán y establecimiento de un gobierno obrero-campesino) y los detalles históricos del borrador del «Programa Político» por Lin Mu-shun.
 
-[^8]: [Museo Nacional de Historia de Taiwán：Publicaciones de investigación](https://www.nmth.gov.tw/News_Publish.aspx?n=4164&sms=13776) — Volumen I de “Documentos de los movimientos políticos y sociales modernos de Taiwán conservados por Japón” (Taichung, 2020), incluye 677 documentos, análisis de la declaración contra la Alianza y la crítica de Tsai Pei‑huo a Chiang Wei-shui.
+[^8]: [Museo Nacional de Historia de Taiwán: Publicaciones de investigación](https://www.nmth.gov.tw/News_Publish.aspx?n=4164&sms=13776) — _Documentos sobre movimientos políticos y sociales modernos de Taiwán custodiados por Japón_, Vol. 1 (Tainan: NMTH, 2020), colección de ultramar del NMTH; traducción al chino de 999 páginas y 677 documentos de vigilancia policial japonesa y análisis japoneses. Incluye fragmentos como la «Declaración contra la Liga para la Autonomía Local de Taiwán» (agosto de 1930) y material histórico sobre las críticas de Tsai Pei-huo a Chiang Wei-shui.
 
-[^9]: [Wikipedia：Chiang Wei-shui](https://zh.wikipedia.org/zh-tw/%E8%94%A3%E6%B8%AD%E6%B0%B4) — Biografía completa, incluye la primera aparición del lema “¡Los compatriotas deben unirse!” en 1927, su muerte por tifus el 5 de agosto de 1931 y el funeral popular de 5 000 personas el 23 de agosto.
+[^9]: [Wikipedia: Chiang Wei-shui](https://zh.wikipedia.org/zh-tw/%E8%94%A3%E6%B8%AD%E6%B0%B4) — Entrada biográfica de Chiang Wei-shui, que incluye el contexto de su primera publicación de «¡Los compatriotas deben estar unidos, la unidad es verdaderamente poderosa!» en 1927, su fallecimiento por fiebre tifoidea el 5 de agosto de 1931 (a los 40 años) y el registro detallado de los más de 5,000 asistentes a su funeral masivo el 23 de agosto.
 
-[^10]: [Jacobin: The Taiwanese Left Was Once Rooted in the Radical Labor Movement](https://jacobin.com/2022/12/taiwan-left-history-labor-movement-nationalism) — Análisis en inglés del movimiento laboral taiwanés de los años 1920, menciona la huelga general del 1 de mayo de 1927 con alrededor de 6 000 trabajadores.
+[^10]: [Jacobin: The Taiwanese Left Was Once Rooted in the Radical Labor Movement](https://jacobin.com/2022/12/taiwan-left-history-labor-movement-nationalism) — Análisis histórico de un medio de izquierda en inglés sobre el movimiento laboral de la década de 1920 en Taiwán, señalando la participación de unos 6,000 trabajadores en la primera huelga general insular el 1 de mayo de 1927 y analizando el vínculo entre los movimientos sociales taiwaneses y el movimiento proletario global.
 
-[^11]: [Museo Nacional de Historia de Taiwán：Proyecto de colección en el extranjero](https://www.nmth.gov.tw/) — Prefacio del proyecto “Documentos de los movimientos políticos y sociales modernos de Taiwán conservados por Japón” (Taichung, 2020), describe la recopilación de 999 páginas, 677 documentos y 261 traducciones al chino.
+[^11]: [Museo Nacional de Historia de Taiwán: Proyecto de Colecciones de Ultramar](https://www.nmth.gov.tw/) — Prólogo de _Documentos sobre movimientos políticos y sociales modernos de Taiwán custodiados por Japón_ (Tainan: NMTH, 2020), explicando que el proyecto recopila 999 páginas y 677 documentos (261 ya traducidos al chino, total 630,000 palabras), siendo el resultado de traducción más completo de los documentos de vigilancia imperial del periodo de ocupación japonesa en Taiwán.
 
-[^12]: [Colección digital de la Biblioteca del Congreso Nacional de Japón：《進め：無産階級戦闘雑誌》](https://dl.ndl.go.jp/info:ndljp/pid/1614795?tocOpened=1) — Registro de Bu‑shi Tetsuji sobre el “Incidente de Erlin” y sus conferencias en 30 localidades entre abril y mayo de 1927.
+[^12]: [Biblioteca Digital de la Biblioteca Nacional de la Dieta de Japón: 《進め：無産階級戦闘雑誌》](https://dl.ndl.go.jp/info:ndljp/pid/1614795?tocOpened=1) — Fuse Tatsuji, «El incidente de perturbación en Erlin, Taiwán y el problema del cultivo de caña», Año 5, No. 5 (Tokio, mayo de 1927), págs. 54–56; registro de primera mano del abogado socialista japonés defendiendo a los campesinos de Erlin, describiendo su itinerario de discursos en 30 lugares de Taiwán entre el 20 y 28 de abril de 1927 y sus observaciones personales sobre el despertar de la conciencia del movimiento campesino taiwanés.

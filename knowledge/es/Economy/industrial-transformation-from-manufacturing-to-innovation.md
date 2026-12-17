@@ -1,15 +1,15 @@
 ---
-title: 'Transformación y ascenso de la industria en Taiwán: de potencia manufacturera a potencia de innovación'
-description: 'La estructura industrial de Taiwán ha pasado de ser intensiva en mano de obra a ser intensiva en conocimiento, impulsada por políticas como el Plan de Innovación Industrial 5+2 y las 6 Grandes Industrias Estratégicas.'
+title: 'Transformación y mejora de la industria de Taiwán: de potencia manufacturera a potencia innovadora'
+description: 'Taiwán de posguerra pasó de la agricultura a la economía del conocimiento: de 1950 a 1965 recibió ayuda estadounidense por unos US$1.500 millones, en 1966 se estableció la primera zona de procesamiento para la exportación del mundo, la Zona de Procesamiento para la Exportación de Kaohsiung, de 1974 a 1979 impulsó las Diez Grandes Construcciones, en 1980 se creó el Parque Científico de Hsinchu, en 1987 se fundó TSMC. En 2016 el gobierno lanzó el Plan de Innovación Industrial 5+2, y en 2020 presentó las seis industrias estratégicas nucleares. En 2024, la cuota de mercado global de TSMC en fabricación de obleas por encargo superó el 60 %, y la de MediaTek en chips para móviles superó el 30 %; el gobierno fijó además la meta de que el gasto en I+D alcance el 4 % del PIB para 2030.'
 date: 2026-03-19
 category: 'Economy'
 tags:
   [
     'Economía',
     'Política industrial',
-    'Transformación y ascenso',
+    'Transformación y mejora',
     'Innovación',
-    'Manufactura',
+    'Industria manufacturera',
     'Alta tecnología',
   ]
 subcategory: '經濟發展'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T12:04:31+08:00'
+translatedAt: '2026-12-17T02:51:48.372069+00:00'
 ---
 
 # Transformación y ascenso de la industria en Taiwán: de potencia manufacturera a potencia de innovación

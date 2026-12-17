@@ -1,10 +1,8 @@
 ---
-title: 'Período neerlandés, español y Ming-Zheng'
-description: 'Desde 1624, cuando los neerlandeses construyeron el fuerte Zeelandia en Tainan, hasta 1683, cuando Shi Lang desembarcó en Penghu: sesenta años en que Taiwán fue inscrito en el mapa del comercio mundial, y la historia de la sucesión de cuatro regímenes'
+title: 'Período neerlandés-español-Ming-Zheng'
+description: 'En 1624, la Compañía Neerlandesa de las Indias Orientales construyó el Fuerte Zeelandia en Tayouan, Tainan; en 1626, los españoles entraron en Keelung y Tamsui, y en 1642 fueron derrotados por los neerlandeses; en 1662, Zheng Chenggong derrotó al gobernador neerlandés Coyett, estableciendo el Reino de Tungning, que duró 21 años bajo tres líderes: Zheng Chenggong, Zheng Jing y Zheng Keshuang; en 1683, Shi Lang tomó Penghu y los Zheng se rindieron a los Qing. En sesenta años se sucedieron cuatro regímenes, la población han pasó de unos 100.000 en el período neerlandés a unos 200.000 en el período Ming-Zheng, y Taiwán quedó integrado en la red comercial marítima global.'
 date: 2026-03-17
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     'Historia',
@@ -17,15 +15,18 @@ tags:
     'Reino de Tungning',
     'Fuerte Zeelandia',
   ]
-readingTime: 10
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+created: 2026-03-17
+readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-05-17T06:00:00Z'
+translatedAt: '2026-12-17T03:15:52.984571+00:00'
 ---
 
 # Período neerlandés, español y Ming-Zheng
