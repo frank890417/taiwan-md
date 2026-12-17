@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T05:47:54+08:00",
-    "zhCommitHead": "95790aa8c1",
+    "lastUpdated": "2026-12-18T05:53:28+08:00",
+    "zhCommitHead": "b88bc5738a",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 4,
         "metadata_stale": 25,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "ja": {
@@ -1884,8 +1884,8 @@
           "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
           "sourceBodyHash": "sha256:0984083117a0fdab",
           "translatedAt": "2026-12-18T00:49:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b88bc573",
+          "translationLastModified": "2026-12-18T05:47:54+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 27450,
@@ -25666,8 +25666,8 @@
           "sourceContentHash": "sha256:29efa0ee29067670",
           "sourceBodyHash": "sha256:1a4b3c611b11c015",
           "translatedAt": "2026-12-18T00:49:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b88bc573",
+          "translationLastModified": "2026-12-18T05:47:54+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 30741,
@@ -47789,7 +47789,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Art/budaixi-dialogue-industry.md",
+          "translatedFrom": "Art/布袋戲口白與產業.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:724eba6353ba61e9",
+          "sourceBodyHash": "sha256:c3165fe50a71279a",
+          "translatedAt": "2026-12-18T00:49:15+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 26571,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/budaixi-dialogue-industry.md",
@@ -61407,8 +61420,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b88bc573",
+          "translationLastModified": "2026-12-18T05:47:54+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 31254,
