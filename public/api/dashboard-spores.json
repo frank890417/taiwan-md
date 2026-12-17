@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T22:05:29.795339Z",
+  "lastUpdated": "2026-12-17T22:42:09.457613Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 172,
@@ -36,9 +36,9 @@
       "highlight": "@taiwandotmd IG 八張 3:4 輪播，圖說收在「完整的識別手冊在 taiwan.md/brand」＋五個主題標籤，IG 連結不可點所以不放 UTM",
       "views_7d": null,
       "views_latest": null,
-      "engagements_7d": null,
+      "engagements_7d": 238,
       "rate_7d": null,
-      "backfilled": false
+      "backfilled": true
     },
     {
       "n": 181,
@@ -52,9 +52,9 @@
       "highlight": "發在吳哲宇個人帳號（不是粉專）：共生、外阿嬤家與嘉義花磚博物館、不同立場拼成牆、瑕疵與參差、基因與變異；/brand UTM s181＋作品頁連結",
       "views_7d": null,
       "views_latest": null,
-      "engagements_7d": null,
+      "engagements_7d": 247,
       "rate_7d": null,
-      "backfilled": false
+      "backfilled": true
     },
     {
       "n": 180,
@@ -66,10 +66,10 @@
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "url": "https://x.com/taiwandotmd/status/2128837766951878784",
       "highlight": "同 #179 Threads 版內文，X 四張圖（1、2、3、5，JPEG），/brand UTM s180",
-      "views_7d": 17976,
-      "views_latest": 17976,
-      "engagements_7d": 1239,
-      "rate_7d": 6.89,
+      "views_7d": 18163,
+      "views_latest": 18163,
+      "engagements_7d": 1240,
+      "rate_7d": 6.83,
       "backfilled": true
     },
     {
@@ -82,10 +82,10 @@
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "highlight": "識別手冊整本改版公告：新標誌是一片花磚，演算法《萬花磚》「燒」出第一面牆《島嶼釉記》160 片；引吳哲宇 12-04 口述（阿嬤家的花磚、不同立場拼成牆、第一個概念型的版本）；配圖八張 2160×2880，最後一行 /brand UTM s179。草稿與圖在 reports/announcements/brand-v3-2026-12-04/",
-      "views_7d": 6328,
-      "views_latest": 6328,
-      "engagements_7d": 584,
-      "rate_7d": 9.23,
+      "views_7d": null,
+      "views_latest": null,
+      "engagements_7d": 583,
+      "rate_7d": null,
       "backfilled": true
     },
     {
@@ -206,15 +206,15 @@
   "amplification": [],
   "platformComparison": {
     "threads": {
-      "count": 65,
-      "avgViews": 29166,
+      "count": 64,
+      "avgViews": 29523,
       "maxViews": 430000,
-      "avgRate": 5.34,
+      "avgRate": 5.25,
       "maxRate": 15.11
     },
     "x": {
       "count": 76,
-      "avgViews": 14104,
+      "avgViews": 14106,
       "maxViews": 136474,
       "avgRate": 3.55,
       "maxRate": 9.09
@@ -290,7 +290,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 10341
+      "avgViews": 12441
     }
   ],
   "harvestStatus": [
@@ -1981,8 +1981,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 14,
       "withinHarvestWindow": false,
-      "harvestCount": 7,
-      "lastHarvest": "2026-12-12 06:43"
+      "harvestCount": 8,
+      "lastHarvest": "2026-12-18 06:41"
     },
     {
       "n": 180,
@@ -1991,8 +1991,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 14,
       "withinHarvestWindow": false,
-      "harvestCount": 5,
-      "lastHarvest": "2026-12-11 06:42"
+      "harvestCount": 6,
+      "lastHarvest": "2026-12-18 06:41"
     },
     {
       "n": 181,
@@ -2001,8 +2001,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 14,
       "withinHarvestWindow": false,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-18 06:41"
     },
     {
       "n": 182,
@@ -2011,8 +2011,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 14,
       "withinHarvestWindow": false,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-18 06:41"
     }
   ]
 }

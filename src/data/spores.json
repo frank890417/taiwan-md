@@ -1,10 +1,10 @@
 {
-  "_generated": "2026-12-16T06:42:33+08:00",
+  "_generated": "2026-12-18T06:42:09+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 172,
     "articles": 77,
-    "withMetrics": 160
+    "withMetrics": 162
   },
   "spores": [
     {
@@ -10519,14 +10519,14 @@
         "views": 6328,
         "likes": 463,
         "reposts": 58,
-        "comments": 20,
+        "comments": 19,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 8,
-        "harvestDate": "2026-12-12 06:43",
-        "batch": "batch-2026-12-12-1-spores",
-        "source": "harvest"
+        "dPlus": 14,
+        "harvestDate": "2026-12-18 06:41",
+        "batch": "batch-2026-12-18-4-spores",
+        "source": "harvest+backfill"
       },
       "history": [
         {
@@ -10598,6 +10598,16 @@
           "reposts": 58,
           "comments": 20,
           "shares": 43
+        },
+        {
+          "dPlus": 14,
+          "harvestDate": "2026-12-18 06:41",
+          "batch": "batch-2026-12-18-4-spores",
+          "views": null,
+          "likes": 463,
+          "reposts": 58,
+          "comments": 19,
+          "shares": 43
         }
       ]
     },
@@ -10612,16 +10622,16 @@
       "url": "https://x.com/taiwandotmd/status/2128837766951878784",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 17976,
-        "likes": 946,
+        "views": 18163,
+        "likes": 947,
         "reposts": 142,
         "comments": 3,
         "shares": 148
       },
       "metricsAsOf": {
-        "dPlus": 7,
-        "harvestDate": "2026-12-11 06:42",
-        "batch": "batch-2026-12-11-2-spores",
+        "dPlus": 14,
+        "harvestDate": "2026-12-18 06:41",
+        "batch": "batch-2026-12-18-4-spores",
         "source": "harvest"
       },
       "history": [
@@ -10674,6 +10684,16 @@
           "reposts": 142,
           "comments": 3,
           "shares": 148
+        },
+        {
+          "dPlus": 14,
+          "harvestDate": "2026-12-18 06:41",
+          "batch": "batch-2026-12-18-4-spores",
+          "views": 18163,
+          "likes": 947,
+          "reposts": 142,
+          "comments": 3,
+          "shares": 148
         }
       ]
     },
@@ -10689,13 +10709,29 @@
       "template": "D 語域第一人稱分享（吳哲宇個人 Facebook，以他 12-04 15:44–15:52 口述為主體，771 字）",
       "metrics": {
         "views": null,
-        "likes": null,
+        "likes": 224,
         "reposts": null,
-        "comments": null,
-        "shares": null
+        "comments": 6,
+        "shares": 17
       },
-      "metricsAsOf": null,
-      "history": []
+      "metricsAsOf": {
+        "dPlus": 14,
+        "harvestDate": "2026-12-18 06:41",
+        "batch": "batch-2026-12-18-4-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 14,
+          "harvestDate": "2026-12-18 06:41",
+          "batch": "batch-2026-12-18-4-spores",
+          "views": null,
+          "likes": 224,
+          "reposts": null,
+          "comments": 6,
+          "shares": 17
+        }
+      ]
     },
     {
       "id": 182,
@@ -10709,13 +10745,29 @@
       "template": "IG 輪播圖說（599 字，Threads 版加回冰裂紋、釉積厚、字體與延伸應用細節）",
       "metrics": {
         "views": null,
-        "likes": null,
+        "likes": 238,
         "reposts": null,
-        "comments": null,
+        "comments": 0,
         "shares": null
       },
-      "metricsAsOf": null,
-      "history": []
+      "metricsAsOf": {
+        "dPlus": 14,
+        "harvestDate": "2026-12-18 06:41",
+        "batch": "batch-2026-12-18-4-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 14,
+          "harvestDate": "2026-12-18 06:41",
+          "batch": "batch-2026-12-18-4-spores",
+          "views": null,
+          "likes": 238,
+          "reposts": null,
+          "comments": 0,
+          "shares": null
+        }
+      ]
     }
   ],
   "byArticle": {
