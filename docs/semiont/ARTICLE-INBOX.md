@@ -197,6 +197,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Path**: 清單見 `reports/idlccp-batch-review-2026-12-17.json`
 - **Priority**: `P1`
 - **Status**: `pending`
+- **進度 2026-12-18**：查完 3 篇（柏楊、裴洛西、謝長廷），❌ 率 10.3%／12.8%／9.3%，前兩篇超過退回重寫門檻；必修項已改，三篇仍在 `knowledge/_slug-hold.json`（⚠️／🔴 未清完）。查核檔 `reports/research/2026-12/`。放行一篇＝把那一列從 hold 移到 `_slug-map.json`。
 - **Requested**: 2026-12-17 by maintainer（哲宇在場選 OBSERVER-QUEUE #147「B 不設上限」）
 - **Notes**:
   - 34 個 PR 已合併，全部 `incubating`、不補 slug（還不會翻成十二語）。每篇已抽 2 到 3 條腳註並做降階修補，留 340 項待查，主要是 403 打不開的來源與單一部落格撐的事實句
