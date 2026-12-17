@@ -461,10 +461,8 @@ def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> 
         log(f"🔴 COMMIT FAILED for {lang} — pre-commit rejected staged batch, attempting recovery")
         log((commit.stdout + commit.stderr)[-4000:])
 
-        staged = subprocess.run(
-            ["git", "diff", "--cached", "--name-only"], cwd=REPO, capture_output=True, text=True
-        ).stdout.splitlines()
-        staged_md = [f for f in staged if f.startswith("knowledge/") and f.endswith(".md")]
+        # 只看本批自己的檔：索引上別人 stage 的檔不是這個 dispatcher 能隔離的
+        staged_md = [f for f in _own_staged(files) if f.startswith("knowledge/") and f.endswith(".md")]
         bad = []
         for f in staged_md:
             r = subprocess.run(
