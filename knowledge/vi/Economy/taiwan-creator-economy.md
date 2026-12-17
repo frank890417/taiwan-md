@@ -1,15 +1,15 @@
 ---
 title: 'Gia công hoạt hình tại Đài Loan'
-description: 'Đài Loan từng là trung tâm gia công hoạt hình toàn cầu, với Wang Film Productions đảm nhận các tác phẩm kinh điển của Hollywood và đạt tỷ trọng 1/3 giá trị sản xuất toàn thế giới vào thời kỳ đỉnh cao.'
+description: 'Năm 1978, Vương Trung Nguyên cùng các cộng sự đã thành lập Hong Guang Cartoon, bắt đầu từ một xưởng vẽ nhỏ với 50 nhân viên, hợp tác với Hanna-Barbera và nhận đơn hàng từ Disney cũng như Warner Bros. Những nét vẽ phác thảo, tô màu và bối cảnh của các tác phẩm như "Nàng tiên cá", "Aladdin", "Vua sư tử" và "Mulan" đều có sự góp sức của các họa sĩ Đài Loan. Ở thời kỳ đỉnh cao, một công ty duy nhất đã đảm nhận khoảng một phần ba giá trị sản xuất gia công hoạt hình toàn cầu, được mệnh danh là "Disney phương Đông". Sau năm 2000, sự cạnh tranh từ công nghệ 3D và chi phí thấp hơn đã khiến các đơn hàng bị thất thoát, các họa sĩ chuyển sang sáng tạo nội dung bản địa và hoạt hình Nhật Bản; những năm gần đây họ đã tham gia vào phần vẽ phác thảo cho các tác phẩm như "Attack on Titan" và "Thanh gươm diệt quỷ".'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
-    'ngành công nghiệp hoạt hình',
-    'gia công ngoài (outsourcing)',
-    'Wang Film Productions',
+    'Ngành công nghiệp hoạt hình',
+    'Gia công thuê ngoài',
+    'Hong Guang Cartoon',
     'Disney phương Đông',
-    'nghệ thuật Đài Loan',
+    'Nghệ thuật Đài Loan',
   ]
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:49+08:00'
+translatedAt: '2026-12-17T03:31:05.338148+00:00'
 ---
 
 # Gia công hoạt hình tại Đài Loan

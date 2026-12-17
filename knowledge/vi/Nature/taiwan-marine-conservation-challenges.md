@@ -1,15 +1,15 @@
 ---
-title: 'Bảo vệ biển Đài Loan: Tại sao hệ thống xây dựng trong 30 năm vẫn không cứu được vụ bong bóng san hô này?'
-description: 'Năm 2020, vùng biển Đài Loan trải nghiệm vụ bong bóng san hô quy mô lớn nhất trong lịch sử. Từ bãi biển nhỏ cho tới vòng nhôm đảo Đông Tư, thậm chí cả khu vực bảo vệ cũng đang chết dưới nhiệt độ cao. Điều này tiết lộ vấn đề gì?'
+title: 'Bảo tồn biển Đài Loan: Tại sao hệ thống xây dựng trong 30 năm không thể cứu vãn một đợt tẩy trắng san hô?'
+description: 'Mùa hè năm 2020, Đài Loan đã chứng kiến đợt tẩy trắng san hô quy mô lớn nhất trong lịch sử, khi lần đầu tiên sau 56 năm không có cơn bão nào đổ bộ; đội ngũ nghiên cứu đã ghi nhận 28.250 cá thể san hô tại 62 điểm giám sát, với 52% chịu áp lực nhiệt, dự kiến Tiểu Lưu Cầu sẽ mất 55% lượng san hô. Ủy ban Hải dương được thành lập vào ngày 28 tháng 4 năm 2018, và Công viên Quốc gia Rạn san hô Đông Sa được thiết lập vào năm 2007. Mật độ rác thải dưới đáy biển ở bờ Tây Đài Loan là 102 kg/km²; khảo sát bằng máy bay không người lái tại Tiểu Lưu Cầu năm 2024 ghi nhận trung bình 637 lượt rùa biển dọc theo bờ biển. Hệ thống bảo tồn vẫn chưa thể chống lại sự gia tăng nhiệt độ nước biển.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'Bảo vệ biển',
-    'bảo vệ môi trường',
-    'ô nhiễm biển',
-    'san hô',
-    'công viên quốc gia biển',
+    'Bảo tồn biển',
+    'Bảo vệ môi trường',
+    'Ô nhiễm đại dương',
+    'Rạn san hô',
+    'Công viên quốc gia biển',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-11-17T21:53:56.806639+00:00'
+translatedAt: '2026-12-17T03:20:12.955532+00:00'
 ---
 
 # Bảo vệ biển Đài Loan: Tại sao hệ thống xây dựng trong 30 năm vẫn không cứu được vụ bong bóng san hô này?

@@ -1,6 +1,6 @@
 ---
-title: 'Quan Thánh Đế Quân: Một bại tướng đã trở thành vị thần vạn năng của Đài Loan như thế nào'
-description: 'Võ tướng thời Tam Quốc Quan Vũ bại trận và bị chém đầu, nhưng tại Đài Loan lại phát triển thành hệ thống tín ngưỡng “Ân Chủ Công” độc nhất trên thế giới — trong khi ngôi miếu Quan Đế đông khách nhất toàn Đài Loan thậm chí không cho phép đốt một nén hương.'
+title: 'Quan Thánh Đế Quân: Từ một vị tướng bại trận trở thành vị thần vạn năng của Đài Loan'
+description: 'Năm 1665, Trịnh Kinh đã xây dựng Quan Đế Sảnh tại Thừa Thiên Phủ, chính là Tự Điển Võ Miếu ngày nay; đến năm 1727, triều đình nhà Thanh đã nâng cấp lên thành nghi lễ thờ cúng chính thức. Tại Đài Loan, Quan Công đã phát triển từ vị thần phục ma thành vị thần hộ mệnh của văn hóa giáo dục, thương mại và cảnh sát; Nho giáo tôn vinh Ngài là Văn Hành Thánh Đế, trong khi các thương nhân truyền thống coi Ngài là thần bảo hộ kinh doanh thông qua phương pháp ghi chép sổ sách. Vào những năm 1950, toàn Đài Loan có gần 200 ngôi đền thờ Quan Đế, đến nay con số này đã vượt quá 400; tín ngưỡng Ân Chủ Công cũng lấy Quan Thánh Đế Quân làm đứng đầu trong Ngũ Ân Chủ. Hàng năm, Hành Thiên Cung tại Đài Bắc đón hơn 6 triệu lượt khách; vào năm 2014, nơi đây đã bãi bỏ tất cả lư hương và bàn thờ, thay thế nhang truyền thống bằng tâm hương đạo đức.'
 date: 2026-03-26
 category: 'Culture'
 tags:
@@ -8,8 +8,8 @@ tags:
     'Quan Thánh Đế Quân',
     'Ân Chủ Công',
     'Hành Thiên Cung',
-    'tín ngưỡng dân gian',
-    'văn hóa đền miếu',
+    'Tín ngưỡng dân gian',
+    'Văn hóa đền chùa',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T08:19:20.749072+00:00'
+translatedAt: '2026-12-17T03:22:24.781716+00:00'
 ---
 
 # Quan Thánh Đế Quân: Một bại tướng đã trở thành vị thần vạn năng của Đài Loan như thế nào

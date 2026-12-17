@@ -1,6 +1,6 @@
 ---
-title: 'Lịch sử phong trào môi trường Đài Loan'
-description: 'Phong trào môi trường Đài Loan từ các cuộc đấu tranh chống ô nhiễm những năm 1980 đến phong trào giảm nhựa gần đây, chứng kiến sự thức tỉnh ý thức môi trường của xã hội Đài Loan xen kẽ với quá trình dân chủ hóa'
+title: 'Lịch sử phong trào môi trường tại Đài Loan'
+description: 'Năm 1982, sinh viên Đại học Quốc gia Đài Loan phản đối việc DuPont xây dựng nhà máy tại Lộc Cảng đã mở đầu cho phong trào môi trường tại Đài Loan; năm 1986, sự kiện hàu xanh làm lộ ra tình trạng ô nhiễm kim loại nặng tại vùng biển ven Tainan; năm 1987, Liên minh Bảo vệ Môi trường được thành lập; năm 1988, cuộc tuần hành "Tôi yêu Đài Loan - Chống hạt nhân" đã thu hút hàng vạn người tham gia. Năm 2000, sự cố tràn dầu từ tàu chở hàng Amas đã gây thiệt hại nặng nề cho vùng biển Kenting; năm 2018, chính phủ thực hiện lệnh hạn chế nhựa, và từ năm 2021, các chuỗi cửa hàng đồ uống bắt đầu cấm sử dụng ống hút nhựa. Vùng biển Đài Loan có 32 loài cá voi và động vật thân mềm, mỗi năm các khu vực ven biển thu gom khoảng 14.000 tấn rác thải; từ đó phong trào đã chuyển dịch từ mô hình đấu tranh sang vận động chính sách và giám sát.'
 date: 2026-03-20
 category: 'Nature'
 tags:
@@ -10,24 +10,24 @@ tags:
     'Phong trào xã hội',
     'Phong trào chống hạt nhân',
     'Ô nhiễm không khí',
-    'Bảo vệ biển',
+    'Bảo tồn biển',
   ]
 subcategory: '保育與環境'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:27:38.872425+00:00'
+translatedAt: '2026-12-17T03:23:56.338208+00:00'
 ---
 
 # Lịch sử phong trào môi trường Đài Loan

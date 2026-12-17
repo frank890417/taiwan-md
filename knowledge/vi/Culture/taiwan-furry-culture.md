@@ -1,9 +1,15 @@
 ---
-title: 'Văn hóa furry tại Đài Loan: Từ cộng đồng trực tuyến tiến vào không gian công cộng'
-description: 'Cộng đồng furry tại Đài Loan đã chuyển mình từ các cộng đồng mạng những năm 2000, hiện diện tại Thư viện Cao Hùng và các hội nghị quốc tế, xây dựng không gian công cộng riêng qua sáng tạo nhân vật, trang phục thú (fursuit), tổ chức và hoạt động từ thiện.'
+title: 'Văn hóa Furry tại Taiwan: Từ cộng đồng mạng bước vào không gian công cộng'
+description: 'Người yêu thú nhân hóa tại Taiwan hình thành cộng đồng qua internet vào đầu những năm 2000, kết nối với nhau thông qua việc sáng tạo các nhân vật động vật nhân hóa. Năm 2025, sự kiện "Beast Infinity" có 3.251 người tham dự, 689 người mặc trang phục thú nhân hóa (fursuit) chụp ảnh chung, huy động được NT$961.500 cho từ thiện; lần thứ bảy năm 2024, sự kiện "Tea Party Fur" diễn ra tại Thư viện Công lập Thành phố Kaohsiung, thu hút hơn 300 người mặc trang phục thú nhân hóa từ 13 quốc gia. Từ thiết kế nhân vật trực tuyến đến các hội nghị thường niên tại khách sạn, hoạt động tại thư viện và các tổ chức phi chính phủ, người yêu thú nhân hóa đã đưa văn hóa phụ vào không gian công cộng.'
 date: 2026-04-01
 category: 'Culture'
-tags: ['furry', 'văn hóa phụ', 'trang phục thú', 'văn hóa Đài Loan']
+tags:
+  [
+    'Người yêu thú nhân hóa',
+    'Văn hóa phụ',
+    'Trang phục thú nhân hóa',
+    'Văn hóa Taiwan',
+  ]
 subcategory: '次文化與青年文化'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -12,10 +18,10 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣獸迷文化.md'
-sourceCommitSha: '4a95859b1'
-sourceContentHash: 'sha256:623ca6c131e6b41f'
+sourceCommitSha: '66d82982de'
+sourceContentHash: 'sha256:7f4fc66b36800cb9'
 sourceBodyHash: 'sha256:3e6fa91c9ef25405'
-translatedAt: '2026-09-19T19:38:26.968663+00:00'
+translatedAt: '2026-12-17T03:10:13.271075+00:00'
 ---
 
 **Tóm tắt 30 giây:** Người yêu thú (Furry) là cộng đồng người hâm mộ các nhân vật động vật được nhân hóa. Nghiên cứu học thuật chỉ ra rằng người yêu thú tại Đài Loan hình thành cộng đồng qua internet từ đầu những năm 2000; sau hơn hai chục năm, các hoạt động đã mở rộng từ sáng tạo nhân vật trực tuyến đến năm hội tại khách sạn, hợp tác với thư viện và các tổ chức nhân dân chính thức. Năm 2025, Infurnity thu hút 3.251 người tham dự, 689 người mặc trang phục thú tham gia chụp ảnh tập thể, và quyên góp được 961.500 NTD cho từ thiện.[^1]

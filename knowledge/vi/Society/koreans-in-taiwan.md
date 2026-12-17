@@ -1,15 +1,15 @@
 ---
-title: 'Người Hàn Quốc tại Đài Loan: Từ Trường Quốc Tế Hàn Kiều ở Kaohsiung đến Mạng sống trên màn hình điện thoại'
-description: 'Người Hàn Quốc tại Đài Loan không chỉ là một nhóm những người nổi tiếng được thấy thấy, mà là một cộng đồng được dệt lại từ cộng đồng cổ thẳm Kaohsiung, giáo dục song ngữ, trao đổi thanh thiếu niên, sinh viên nước ngoài và gia đình đa quốc gia.'
+title: 'Người Hàn Quốc tại Đài Loan: Từ Trường Quốc tế Hàn Quốc tại Cao Hùng đến mạng lưới đời sống trên màn hình điện thoại'
+description: 'Năm 2013, lớp học buổi chiều của Trường Quốc tế Hàn Quốc tại Cao Hùng chỉ có 20 học sinh, trẻ em học tại các trường tiểu học Đài Loan vào buổi sáng và học tiếng Hàn cùng nhạc cụ tứ vật vào buổi chiều; năm 2016, số người Hàn cư trú tại thành phố Cao Hùng là 402 người và Hiệp hội người Hàn có 120 thành viên. Tính đến năm 2024, có 2.418 học sinh Hàn Quốc đến Đài Loan theo học, trong khi có 2.150 học sinh Đài Loan sang Hàn Quốc, với việc Đại học Hanyang đã ký kết quan hệ kết nghĩa với 34 trường đại học tại Đài Loan. Chương trình visa làm việc kỳ nghỉ giữa Đài Loan và Hàn Quốc được triển khai từ năm 2011 dành cho đối tượng từ 18 đến 34 tuổi; những năm gần đây, các nhà sáng tạo nội dung tại Đài Loan như Vị Axit (Wei Suan Ren), Kim Châm Cô (Jin Zhen Gu) đã giúp cộng đồng này được biết đến rộng rãi hơn.'
 date: 2026-08-21
 category: 'Society'
 tags:
   [
     'Người Hàn Quốc tại Đài Loan',
-    'Di cư Hàn Quốc',
-    'Hợp tác Đài-Hàn',
-    'Trường Hàn Kiều Kaohsiung',
-    'Cuộc sống đa văn hóa',
+    'Di dân Hàn Quốc',
+    'Giao lưu Đài - Hàn',
+    'Trường Quốc tế Hàn Quốc tại Cao Hùng',
+    'Đời sống đa văn hóa',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-13T00:44:02+08:00'
+translatedAt: '2026-12-17T03:37:51.729755+00:00'
 ---
 
 ![Đường phố Kaohsiung vào buổi đêm. Thành phố này từng là một không gian sống quan trọng cho trường học Hàn Kiều và hội người Hàn địa phương.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)

@@ -1,16 +1,16 @@
 ---
-title: 'Phong trào xã hội Đài Loan thời kỳ Nhật trị'
-description: 'Trong các tài liệu giám sát của cảnh sát đế quốc, ẩn chứa một bản đồ về cách những người Đài Loan chống lại. Những năm 1920, khiếu nại Quốc hội, tổ chức nông dân, đảng ngầm — ba con đường cùng bốc cháy, nhưng thiêu về phía nhau'
+title: 'Phong trào xã hội tại Đài Loan thời kỳ Nhật thuộc'
+description: 'Vào ngày 30 tháng 1 năm 1921, Lâm Hiến Đường dẫn đầu 178 người đệ trình thỉnh nguyện lên Nghị viện Đế quốc Nhật Bản về việc thành lập Nghị viện Đài Loan; vào ngày 17 tháng 10 cùng năm, Hiệp hội Văn hóa Đài Loan được thành lập với Tưởng Vị Thủy giữ chức Giám đốc chuyên trách; ngày 10 tháng 7 năm 1927, Đảng Dân chúng Đài Loan ra đời, trở thành đảng phái đầu tiên của người Đài Loan dưới sự cai trị của Nhật Bản. Năm 1925, 93 người bị bắt trong sự kiện nông dân trồng mía Nhị Lâm; năm 1926, Hiệp hội Nông dân Đài Loan được thành lập với số lượng thành viên lên tới 24.100 người vào thời kỳ đỉnh cao; năm 1928, Đảng Cộng sản Đài Loan được thành lập tại Thượng Hải. Mười lăm lần thỉnh nguyện nghị viện đều thất bại, ba lộ trình khác nhau cùng bùng cháy nhưng cũng vừa cạnh tranh vừa hợp tác, Tưởng Vị Thủy qua đời vì bệnh vào năm 1931.'
 date: 2026-04-27
 category: 'History'
 tags:
   [
     'Lịch sử',
-    'Thời kỳ Nhật trị',
+    'Thời kỳ Nhật thuộc',
     'Phong trào xã hội',
-    'Tương Nguy Thủy',
+    'Tưởng Vị Thủy',
     'Lâm Hiến Đường',
-    'Dân chủ hoá',
+    'Dân chủ hóa',
     'Thuộc địa',
   ]
 subcategory: '殖民地史'
@@ -18,17 +18,17 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-08-09T11:16:34+08:00'
+translatedAt: '2026-12-17T03:13:54.368675+00:00'
 ---
 
 # Phong trào xã hội Đài Loan thời kỳ Nhật trị

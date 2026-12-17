@@ -1,6 +1,6 @@
 ---
-title: 'Phim giờ vàng: Một que diêm, thắp lên sự kỳ quặc và nỗi hoài niệm trong phòng khách Đài Loan'
-description: 'Từ những bi kịch tình cảm kiểu Quỳnh Dao thập niên 1990 đến các meme "pháo hoa" thập niên 2000, phim giờ vàng không chỉ là âm thanh nền của người dân Đài Loan mà còn là một kỳ tích công nghiệp "quay đến đâu chiếu đến đó" đồng bộ với thực tế.'
+title: 'Phim truyền hình khung giờ vàng: Một que diêm nhỏ, thắp lên sự kỳ quặc và nỗi hoài niệm trong phòng khách Đài Loan'
+description: 'Năm 2003, câu thoại "Tặng ngươi một thùng xăng, một que diêm" của Tần Dương trong phim "Đài Loan Phích Lịch Hỏa" đã gây bão khắp Đài Loan, biến dòng phim truyền hình vừa quay vừa chiếu trở thành một hiện tượng. Chi phí sản xuất mỗi tập khoảng từ 1,3 triệu đến 1,5 triệu Đài tệ, thấp hơn nhiều so với phim Hàn Quốc nhưng vẫn có thể đạt tỷ lệ người xem vượt mức 15%. Đoàn làm phim vận hành với hệ thống bốn đến năm máy quay, cho ra đời 2 đến 3 giờ phim mỗi ngày; khi tỷ lệ người xem không như kỳ vọng, kịch bản có thể được thay đổi trong vòng 48 giờ. Những phân cảnh như cú đấm cam rực cháy của Lôi Hồng hay Michael bay lượn đã trở thành meme xuyên thế hệ trong thời đại mạng xã hội, gần đây tỷ lệ người xem thường dao động trong khoảng 2% đến 4%.'
 date: 2026-07-25
 category: 'Culture'
 tags:
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/八點檔.md'
-sourceCommitSha: 'e2e11f405'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:22e3e267ff9a4757'
 sourceBodyHash: 'sha256:9b9e8a536b91f801'
-translatedAt: '2026-11-03T04:50:34+08:00'
+translatedAt: '2026-12-17T03:27:56.762802+00:00'
 ---
 
 > **Tóm tắt trong 30 giây**: Phim giờ vàng là sự đồng hành bền bỉ nhất trong lịch sử truyền hình Đài Loan. Cốt lõi của nó nằm ở quy trình công nghiệp hóa cực độ "quay đến đâu chiếu đến đó", cho phép các tình tiết hư cấu có thể cùng nhịp thở với các sự kiện thời sự thực tế. Dù vận hành như một "nhà máy sản xuất" chi phí thấp với ngân sách chỉ bằng 1/8 phim Hàn Quốc, nhưng nhờ tính linh hoạt cao trong tự sự và nội dung kịch tính, loại hình này đã tiến hóa thành một dạng "meme kỳ quặc" (cult meme) độc đáo trong kỷ nguyên mạng xã hội. Từ "cú đấm bóp cam" đến "Michael bay lên trời", phim giờ vàng không chỉ là âm thanh nền trong phòng khách của thế hệ trung niên và cao tuổi, mà còn trở thành kho tư liệu quan trọng để thế hệ trẻ chơi đùa và giải cấu trúc tính chủ thể văn hóa Đài Loan.

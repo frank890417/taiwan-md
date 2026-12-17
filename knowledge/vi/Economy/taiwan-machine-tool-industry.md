@@ -1,13 +1,13 @@
 ---
-title: 'Ngành công nghiệp máy công cụ Đài Loan'
-description: 'Từ Thung lũng Vàng Dadu Sơn đến TMTS 2026: Sự kiên cường, khủng hoảng và hồi sinh của ngành máy công cụ Đài Loan, cùng nỗi lo cấu trúc khi tụt từ vị trí thứ 5 xuống thứ 7 toàn cầu vào năm 2024.'
+title: 'Ngành công nghiệp máy móc công cụ Đài Loan'
+description: 'Khu vực "Thung lũng Vàng" nằm trong bán kính khoảng 60 km quanh núi Dadu tại Đài Trung là nơi tập trung 1.500 doanh nghiệp máy móc chính xác và hàng vạn nhà cung cấp, đây là cụm công nghiệp máy móc chính xác có giá trị sản lượng trên mỗi đơn vị diện tích cao nhất thế giới. Năm 1954, Công ty Máy móc Chính xác Đài Trung (Taichung Machinery) khởi nghiệp từ máy tách vỏ trấu; năm 1998 phải tái cơ cấu với khoản nợ NT$6,7 tỷ và đến năm 2013 đã thoát khỏi tình trạng này; Tập đoàn Youjia thông qua các thương vụ thâu tóm đã trở thành nhà sản xuất máy công cụ lớn thứ ba thế giới. Báo cáo năm 2024 của Bộ Kinh tế cho thấy xuất khẩu máy công cụ của Đài Loan đã giảm từ vị trí thứ 5 xuống thứ 7 trên toàn cầu; với chủ đề thúc đẩy sản xuất bền vững bằng AI tại TMTS 2026, ngành công nghiệp này vẫn đang phải đối mặt với sự mất giá của đồng Yên Nhật và sự cạnh tranh về giá thấp từ Trung Quốc.'
 date: 2026-04-11
 category: 'Economy'
 tags:
   [
     'máy công cụ',
-    'cơ khí chính xác',
-    'Dadu Sơn',
+    'máy móc chính xác',
+    'núi Dadu',
     'Đài Trung',
     'ngành chế tạo',
     'TMTS',
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T00:50:30+08:00'
+translatedAt: '2026-12-17T03:34:42.170238+00:00'
 ---
 
 # Ngành công nghiệp máy công cụ Đài Loan
