@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T06:48:19+08:00",
-    "zhCommitHead": "febb50ae22",
+    "lastUpdated": "2026-12-18T06:52:08+08:00",
+    "zhCommitHead": "f8eb1cef7f",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1263,
+        "fresh": 1264,
         "stale": 5,
         "metadata_stale": 36,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "hi": {
@@ -1605,7 +1605,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Music/electric-flower-car.md",
+          "translatedFrom": "Music/電子花車.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:5db846192617822b",
+          "sourceBodyHash": "sha256:27ed86e6339fc46b",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 25158,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -25587,8 +25600,8 @@
           "sourceContentHash": "sha256:29efa0ee29067670",
           "sourceBodyHash": "sha256:1a4b3c611b11c015",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f8eb1cef",
+          "translationLastModified": "2026-12-18T06:48:19+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 21808,
@@ -47853,8 +47866,8 @@
           "sourceContentHash": "sha256:724eba6353ba61e9",
           "sourceBodyHash": "sha256:c3165fe50a71279a",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f8eb1cef",
+          "translationLastModified": "2026-12-18T06:48:19+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 25937,
