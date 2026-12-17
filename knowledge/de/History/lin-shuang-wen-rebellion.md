@@ -1,9 +1,9 @@
 ---
-title: 'Lin-Shuangwen-Vorfall: Wie das Qing-Reich Taiwan neu zu regieren lernte'
-description: 'Der Lin-Shuangwen-Vorfall, der Ende 1786 in Zentraltaiwan ausbrach, war nicht nur ein von der Qing-Regierung als "befriedet" bezeichneter Volksaufstand, sondern zwang das Reich auch, seine Hafen-, Tuntian- und Stadtbefestigungspolitik für Taiwan zu ändern.'
+title: 'Der Lin-Shuangwen-Aufstand: Wie das Qing-Reich lernte, Taiwan neu zu verwalten'
+description: 'Ende 1786 geriet Lin Shuangwen aus Dali Kui in Changhua aufgrund der staatlichen Verfolgung der Tiandihui in einen Konflikt. Anfang 1787 eroberte er die Stadt Changhua, woraufhin auch Datian im Süden unterstützend eingriff. Die Qing-Regierung benötigte über ein Jahr lang Truppenübertragungen über das Meer, bis Lin Shuangwen im Frühjahr 1788 lebend gefasst werden konnte. Infolge des Vorfalls änderte das Qing-Reich seine Verwaltungsmethoden in Taiwan durch die Eröffnung neuer Fährhäfen im Norden, die Einführung des Tun-Ding-Systems (Militärkolonisten) und die Lockerung von Bauvorschriften für Stadtmauern. Die „Karten der Kampagnen zur Befriedigung Taiwans“ stellten den Krieg als Sieg des Imperiums dar, während die indigene Frau Jinniang aus Fengshan als weibliche Militärstratege in den Annalen verewigt wurde.'
 date: 2026-08-20
 category: 'History'
-tags: ['Lin Shuangwen', 'Qing-Zeit', 'Volksaufstand', 'Taiwan-Verwaltung']
+tags: ['Lin Shuangwen', 'Qing-Dynastie', 'Volksaufstand', 'Verwaltung Taiwans']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'cc8c43d5f9'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:f71ad61008d61c9c'
 sourceBodyHash: 'sha256:c6270640e6c62260'
-translatedAt: '2026-12-05T23:56:43.939243+00:00'
+translatedAt: '2026-12-17T03:25:15.732812+00:00'
 ---
 
 > **30-Sekunden-Übersicht:** Ende 1786 weitete sich ein lokaler Konflikt in Daliyi, Changhua, zu einem der größten Volksaufstände der Qing-Zeit in Taiwan aus. Die Aktionen von Lin Shuangwen, Zhuang Datian, Jinniang und anderen zwangen den Qing-Hof, Truppen aus anderen Provinzen herbeizuführen, und führten nach dem Krieg zu einer Neuregelung von Fährhäfen, Tuntian-Soldaten und Stadtbefestigungen. Dieser Artikel beschränkt sich nicht darauf, das Ereignis als „Niederschlagung des Aufstands durch die Qing-Armee“ darzustellen, sondern fragt, wie ein Krieg die Art und Weise veränderte, wie das Kaiserreich Taiwan regierte.

@@ -1,34 +1,34 @@
 ---
-title: 'Die Überführung der Kuomintang-Regierung nach Taiwan und der Wiederaufbau nach dem Krieg'
-description: 'Yan Jia-gan kam aus Fujian und erlebte die Geschichte der Überführung der Regierung im Jahr 1949. 1,2 Millionen Soldaten und Zivilisten, 38 Jahre Kriegsrecht und Landreform – wie hat diese Geschichte Taiwan umgestaltet?'
+title: 'Verlegung der Nationalregierung nach Taiwan und Wiederaufbau nach dem Krieg'
+description: 'Nach der Niederlage im Bürgerkrieg zwischen den Nationalisten und Kommunisten im Jahr 1949 verlegte die Regierung der Republik China am 7. Dezember ihren Sitz nach Taipeh, wobei etwa 1,2 Millionen Militärangehörige und Zivilisten mit der Regierung nach Taiwan kamen. Das im Mai desselben Jahres erlassene Kriegsrecht bestand 38 Jahre und 2 Monate lang, bis es 1987 von Chiang Ching-kuo aufgehoben wurde; in dieser Zeit waren etwa 140.000 Menschen von politischen Fällen betroffen. Gleichzeitig trieb die Regierung Reformen wie die Senkung der Pachtzinsen um 37,5 %, die Vergabe von Staatsland und das Prinzip „Land für die Bauern“ voran. Im Juni 1949 wurde eine Währungsreform zur Einführung des Neuen Taiwan-Dollar durchgeführt. Von 1951 bis 1965 erhielt das Land US$ 1,482 Milliarden an US-Hilfen. Zudem wurden Militärangehörige und deren Familien in Wohnsiedlungen (Jun Cun) untergebracht, was die demografische, ländliche und wirtschaftliche Struktur des Landes neu prägte.'
 date: 2026-03-18
 category: 'History'
 tags:
   [
-    'Kuomintang',
-    'Regierungsüberführung',
+    'Nationalregierung',
+    'Verlegung der Regierung nach Taiwan',
     'Wiederaufbau nach dem Krieg',
     '1949',
-    'Bürgerkrieg zwischen KMT und CCP',
-    'Einwanderer aus der Festlandchinesischen Republik',
-    'Yan Jia-gan',
-    'Kriegsrechtzeit',
+    'Bürgerkrieg zwischen Nationalisten und Kommunisten',
+    'Migration aus den Provinzen',
+    'Yen Chia-kan',
+    'Zeit des Kriegsrechts',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
-readingTime: 18
 image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-09-12T09:12:49+08:00'
+translatedAt: '2026-12-17T03:29:09.581677+00:00'
 ---
 
 # Die Überführung der Kuomintang-Regierung nach Taiwan und der Wiederaufbau

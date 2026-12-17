@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Animations-Outsourcing'
-description: 'Taiwan war einst ein globales Zentrum für Animations-Outsourcing; Wang Film Productions übernahm die Produktion klassischer Hollywood-Animationen, und auf dem Höhepunkt machte der Produktionswert etwa ein Drittel des weltweiten Marktes aus.'
+title: 'Taiwanesische Animations-Auftragsproduktion'
+description: "1978 gründeten Wang Zhongyuan und andere Wang Film Productions (Cuckoo's Nest Studio), starteten als kleines Studio mit 50 Mitarbeitern, kooperierten mit Hanna-Barbera und übernahmen Aufträge von Disney und Warner Bros. Taiwanesische Zeichner waren an den Originalzeichnungen, der Kolorierung und den Hintergründen von „Arielle, die Meerjungfrau“, „Aladdin“, „Der König der Löwen“ und „Mulan“ beteiligt. In der Hochphase wickelte ein einziges Unternehmen etwa ein Drittel des weltweiten Animations-Auftragsvolumens ab und wurde als „Disney des Ostens“ bezeichnet. Nach 2000 führte der Wettbewerb durch 3D-Animation und niedrigere Kosten anderswo zu Auftragsverlusten; die Zeichner wandten sich einheimischen Originalproduktionen und japanischen Anime zu. In jüngerer Zeit beteiligten sie sich an den Originalzeichnungen von Werken wie „Attack on Titan“ und „Demon Slayer“."
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     'Animationsindustrie',
-    'Outsourcing/Auftragsproduktion',
+    'Auftragsfertigung',
     'Wang Film Productions',
-    '"Disney des Ostens"',
-    'taiwanesische Kunst',
+    'Disney des Ostens',
+    'Taiwanesische Kunst',
   ]
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:38:05+08:00'
+translatedAt: '2026-12-17T03:32:25.990328+00:00'
 ---
 
 # Taiwans Animations-Outsourcing

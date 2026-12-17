@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans landwirtschaftliche Modernisierung'
-description: 'Untersuchung von Taiwans Wandel von der traditionellen zur modernen Präzisionslandwirtschaft, einschließlich ökologischer Landwirtschaft, ländlicher Erneuerung und Freizeitlandwirtschaft als innovative Entwicklungsmodelle'
+title: 'Die Modernisierung der taiwanischen Landwirtschaft'
+description: 'Wasserbauprojekte wie das Jianan-Bewässerungssystem während der japanischen Kolonialzeit und die Züchtung von Penglai-Reis legten den Grundstein, während die Landreform nach dem Krieg Pächter in Selbstbauern verwandelte. Ab den 1980er Jahren entwickelte sich die Präzisionslandwirtschaft; 2009 verabschiedete die Exekutive das Programm für exzellente und gesunde Präzisionslandwirtschaft. Als das Bio-Zertifizierungssystem im Jahr 2007 eingeführt wurde, machte es nur 0,24 % der Anbaufläche aus; bis Ende 2025 wird eine Fläche von 21.871 Hektar erreicht, was 2,81 % der Anbaufläche entspricht, zuzüglich 3,67 % durch umweltfreundlichen Anbau. Mit der Umsetzung der ländlichen Erneuerung im Jahr 2010 wurden Agrotourismus und intelligente Landwirtschaft sukzessive ausgebaut. Taiwan reagiert auf den Abfluss von Arbeitskräften aus dem ländlichen Raum nach der Industrialisierung durch die Spezialisierung kleiner landwirtschaftlicher Betriebe.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Landwirtschaft',
     'Präzisionslandwirtschaft',
-    'ökologische Landwirtschaft',
-    'ländliche Erneuerung',
-    'Freizeitlandwirtschaft',
+    'Ökologische Landwirtschaft',
+    'Ländliche Erneuerung',
+    'Agrotourismus',
     'Modernisierung',
   ]
 subcategory: '農業經濟'
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-18T12:23:56.478264+00:00'
+translatedAt: '2026-12-17T03:13:03.228429+00:00'
 ---
 
 # Taiwans landwirtschaftliche Modernisierung

@@ -1,15 +1,15 @@
 ---
-title: 'Literatur in Taiwan während der japanischen Kolonialzeit'
-description: 'Die Entwicklung der Literatur in Taiwan von 1895 bis 1945, vom klassischen Chinesisch zur modernen literarischen Bewegung; eine Untersuchung kultureller Identität und nationales Erwachen im kolonialen Kontext.'
+title: 'Taiwanesische Literatur in der japanischen Kolonialzeit'
+description: 'Nach der Abtretung Taiwans 1895 (Jahr des Yiwei) suchten taiwanesische Literaten im kolonialen Kontext nach neuen Schreibpositionen. 1924 veröffentlichte Zhang Woqun in der „Taiwan Minbao“ den „Brief an die taiwanesische Jugend“, der den Streit zwischen neuer und alter Literatur entfachte; Lai He legte mit „Dou Na Re“ und „Yi Gan Cheng Zi“ die Tradition der Umgangssprache und des Realismus fest. 1934 initiierte Zhang Shenqie die „Taiwan Wenyi“, 1935 gründete Yang Kui die „Taiwan Xin Wenxue“; nach der Japanisierung 1937 schrieben Lü Heruo und Zhang Wenhuan auf Japanisch, die realistische Tradition und das lokalisierte Bewusstsein dieser Periode wurden zum Grundstein der Entwicklung der taiwanesischen Literatur nach dem Krieg.'
 date: 2026-03-18
 category: 'Art'
 tags:
   [
     'Literatur',
-    'japanische Kolonialzeit',
-    'koloniale Literatur',
-    'moderne taiwanische Literatur',
-    'kulturelle Identität',
+    'Japanische Kolonialzeit',
+    'Kolonialliteratur',
+    'Neue taiwanesische Literatur',
+    'Kulturelle Identität',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '3514d2e772'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8550a0e96ec63328'
 sourceBodyHash: 'sha256:cdac52d716f6cddc'
-translatedAt: '2026-12-15T03:33:45.932359+00:00'
+translatedAt: '2026-12-17T03:18:16.683519+00:00'
 ---
 
 # Literatur in Taiwan während der japanischen Kolonialzeit

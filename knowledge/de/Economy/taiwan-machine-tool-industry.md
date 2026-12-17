@@ -1,6 +1,6 @@
 ---
-title: 'Die taiwanesische Maschinenwerkzeugindustrie'
-description: 'Von der Goldenen Schlucht von Dadu Mountain bis zu TMTS 2026: Die Robustheit, der Zusammenbruch und die Wiedergeburt Taiwans Werkzeugmaschinenindustrie – und warum es 2024 von Platz 5 auf Platz 7 der globalen Exporte gefallen ist.'
+title: 'Taiwans Werkzeugmaschinenindustrie'
+description: 'Im etwa 60 Kilometer langen „Goldenen Längstal“ am Dadu-Berg in Taichung haben sich 1.500 Präzisionsmaschinenhersteller und Zehntausende Zulieferer angesiedelt – die weltweit höchste Wertschöpfung pro Fläche in der Präzisionsmaschinenbranche. 1954 gründete Taichung Precision Machinery mit Reisschalenmaschinen; 1998 sanierte das Unternehmen nach 6,7 Milliarden New Taiwan Dollar Schulden und löste sich 2013 auf. Die YC Group wurde durch Übernahmen zum drittgrößten Werkzeugmaschinenhersteller der Welt. Laut einem Bericht des Wirtschaftsministeriums 2024 fiel Taiwans Werkzeugmaschinenexport vom 5. auf den 7. Platz weltweit; die TMTS 2026 steht unter dem Motto „KI-gestützte nachhaltige Fertigung“, während die Branche weiterhin mit der Yen-Abwertung und der Billigkonkurrenz aus China konfrontiert ist.'
 date: 2026-04-11
 category: 'Economy'
 tags:
@@ -11,7 +11,7 @@ tags:
     'Taichung',
     'Fertigungsindustrie',
     'TMTS',
-    'Industriekluster',
+    'Industriecluster',
     '2026',
   ]
 subcategory: '傳統產業'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T11:47:28.174639+00:00'
+translatedAt: '2026-12-17T03:04:36.045848+00:00'
 ---
 
 # Die taiwanesische Maschinenwerkzeugindustrie

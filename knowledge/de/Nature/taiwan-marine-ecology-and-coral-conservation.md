@@ -1,15 +1,15 @@
 ---
-title: 'Marineökologie und Korallenschutz in Taiwan'
-description: 'Taiwan, umgeben von Meeren, verfügt über eine reiche marine Ökologie; von der Korallenbleiche bis zum Schutz von Walen und Delfinen wird die Wirksamkeit nationaler Meeresschutzgebiete und zukünftige Herausforderungen beleuchtet.'
+title: 'Taiwans Meeresökosystem und der Schutz von Korallenriffen'
+description: 'Die Meeresfläche Taiwans beträgt 170.000 Quadratkilometer und beherbergt über 3.000 Fischarten sowie 32 Arten von Walen und Delphinen. Die riffbildenden Korallen umfassen 60 Gattungen und 240 Arten. Im Sommer 2020 lagen die Meerestemperaturen kontinuierlich über 29 °C, was im Korallenriff von Wanlitong in Kenting zu einer Bleichrate von 90 % führte. Langzeitüberwachungen des Academia Sinica zeigen, dass die Bedeckung durch lebende Korallen in den letzten 30 Jahren um etwa 50 % gesunken ist. Die Regierung hat vier Meeresnationalparks eingerichtet: Kenting, das Dongsha-Atoll, die vier südlichen Inseln von Penghu und Taijiang. Im Dongsha-Atoll liegt die Bedeckung durch lebende Korallen weiterhin bei über 70 %. Die Population der Taiwan-Großbauch-Spinner (Weiße Delphine) ist auf etwa 50 Tiere geschrumpft und verteilt sich entlang der Westküste von Miaoli bis Tainan.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Marineökologie',
-    'Korallenschutz',
-    'Wal- und Delfinenschutz',
-    'Nationalpark',
-    'Meeresschutzgebiet',
+    'Meeresökosystem',
+    'Korallenriffschutz',
+    'Schutz von Walen und Delphinen',
+    'Meeresnationalparks',
+    'Meeresschutzgebiete',
     'Biodiversität',
   ]
 subcategory: '國家公園與步道'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T18:05:25.874469+00:00'
+translatedAt: '2026-12-17T03:23:05.440099+00:00'
 ---
 
 # Marineökologie und Korallenschutz in Taiwan

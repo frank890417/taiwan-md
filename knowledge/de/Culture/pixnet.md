@@ -1,9 +1,9 @@
 ---
-title: 'Pixnet: Wie eine Plattform den Alltag der Menschen in Taiwan zu öffentlichem Gedächtnis konserviert hat'
-description: 'Von einem Campus-Fotoalbum zu einer Inhaltsplattform für das Leben in Taiwan – wie navigierte Pixnet zwischen kreativer Freiheit, Kommerzialisierung, Community-Governance und digitaler Archivierung?'
+title: 'Pixnet: Wie eine Plattform den Alltag der Taiwaner als kollektives Gedächtnis bewahrt'
+description: 'Pixnet begann 2003 aus dem Bedarf am Teilen von Fotos auf dem Campus der National Chiao Tung University, fügte 2004 die Blog-Funktion hinzu und wurde 2006 unabhängig. Im Jahr 2013 berichtete die Taipei Times, dass es die Website mit dem fünfthöchsten Besucheraufkommen in Taiwan war, wobei die Plattform zu diesem Zeitpunkt etwa 190 Millionen Artikel und 230 Millionen Fotos angesammelt hatte. 2012 wurde ein Werbeumsatzbeteiligungsprogramm eingeführt, 2018 erfolgte die Ausrichtung auf Interessengemeinschaften; 2024 endete der neue Artikel-Service, und Ende 2025 führten Systemumstrukturierungen und Cloud-Migrationen zu Funktionsstörungen. Die Frage, wie Artikel, Bilder und Links bewahrt werden können, ist zum schwierigsten Problem der Plattform geworden.'
 date: 2026-08-13
 category: 'Culture'
-tags: ['Pixnet', 'Blog', 'Internetkultur', 'digitales Gedächtnis']
+tags: ['Pixnet', 'PIXNET', 'Blog', 'Internetkultur', 'Digitales Gedächtnis']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-12-17T03:14:46.867291+00:00'
 ---
 
 # Pixnet: Wie eine Plattform den Alltag der Menschen in Taiwan zu öffentlichem Gedächtnis konserviert hat

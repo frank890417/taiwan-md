@@ -1,15 +1,15 @@
 ---
-title: 'Huang Wu-hsiung und die Gemeinschafts-Universitäten: Demokratie jenseits der Stimmen in den Klassenraum'
-description: '1994 stellte Huang Wu-hsiung das Konzept einer gemeinnützigen Gemeinschafts-Universität vor; 1998 eröffnete die erste in Taipehs Bezirk Wenshan. Wie sich diese Bewegung von Erwachsenenbildung zu lokaler öffentlicher Teilhmen und Institutionalisierung entwickelte.'
+title: 'Huang Wu-hsiung und die Community Colleges in Taiwan: Demokratie über die Stimmabgabe hinaus in das Klassenzimmer bringen'
+description: '1994 schlug Huang Wu-hsiung, Professor am Mathematischen Institut der National Taiwan University, das Konzept eines volksnahen Community College vor. Er vertrat die Ansicht, dass Demokratisierung nicht allein durch Wahlen, sondern auch durch die Fähigkeit zur öffentlichen Debatte erreicht werden müsse. 1998 wurde im Bezirk Wenshan in Taipeh das erste Community College gegründet, und 1999 wurde das Yonghe Community College an der Fuhe Middle School eröffnet, wobei Huang Wu-hsiung als Gründungsdirektor fungierte. Die Colleges brachten das Lernen durch drei Kurskategorien – akademische Bildung, Vereine und lebenspraktische Fertigkeiten – in die lokalen Gemeinschaften. 2018 wurde das „Gesetz zur Entwicklung von Community Colleges“ im dritten Leseverfahren verabschiedet, was die gesetzliche Grundlage festigte und die Bewegung in eine neue Phase der Institutionalisierung führte.'
 date: 2026-08-20
 category: 'Society'
 tags:
   [
     'Huang Wu-hsiung',
-    'Gemeinschafts-Universitäten',
+    'Community College',
     'Zivilgesellschaft',
     'Erwachsenenbildung',
-    'Lokalforschung',
+    'Lokales Lernen',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T11:46:37.058427+00:00'
+translatedAt: '2026-12-17T03:21:05.720936+00:00'
 ---
 
 # Huang Wu-hsiung und Taiwans Gemeinschafts-Universitäten: Demokratie jenseits des Wahlzettels ins Klassenzimmer bringen
