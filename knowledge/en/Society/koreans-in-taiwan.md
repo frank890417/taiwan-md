@@ -1,15 +1,15 @@
 ---
-title: 'South Koreans in Taiwan: From the Kaohsiung Korean International School to the Daily Network of Mobile Screens'
-description: 'South Koreans in Taiwan are not merely a group of visible influencers, but a daily fabric woven from Kaohsiung’s old communities, bilingual education, youth exchanges, international students, and families.'
+title: 'Koreans in Taiwan: From Kaohsiung Korean Schools to a Digital Life Network'
+description: 'In 2013, the afternoon session of the Korean International School in Kaohsiung had only 20 students, with children attending Taiwanese elementary schools in the morning and studying Korean language and Siwu music in the afternoon; by 2016, there were 402 Korean residents in Kaohsiung and 120 members of the Korean Association. In 2024, there were 2,418 Korean students studying in Taiwan, while 2,150 Taiwanese students went to South Korea, with Hanyang University establishing sister-school relationships with 34 Taiwanese universities. The Taiwan-Korea Working Holiday Visa has been in effect since 2011 for applicants aged 18 to 34; in recent years, creators in Taiwan such as Weisuanren and Jinzhengu have brought more visibility to this community.'
 date: 2026-08-21
 category: 'Society'
 tags:
   [
-    'South Koreans in Taiwan',
-    'South Korean immigration',
-    'Taiwan-Korea exchanges',
+    'Koreans in Taiwan',
+    'Korean immigration',
+    'Taiwan-Korea exchange',
     'Kaohsiung Korean International School',
-    'cross-cultural life',
+    'Cross-cultural life',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-11T03:33:23+08:00'
+translatedAt: '2026-12-17T03:39:11.390057+00:00'
 ---
 
 ![Kaohsiung night view. This city was once the primary setting for the lives of the Taiwan Korean侨 School and the local Korean Association.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)

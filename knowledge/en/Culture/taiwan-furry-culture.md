@@ -1,9 +1,9 @@
 ---
-title: 'Furry Fandom Culture in Taiwan: Moving from Online Communities to Public Spaces'
-description: 'How Taiwanese furries established their public presence through character creation, fursuiting, organizations, and charity, moving from 2000s online communities into venues like the Kaohsiung Library and international conferences.'
+title: 'Taiwanese Furry Culture: From Online Communities to Public Spaces'
+description: 'Taiwanese furries formed communities through the internet in the early 2000s, connecting with one another through anthropomorphic animal character creations. In 2025, Furry Unlimited had 3,251 attendees and 689 fursuiters for a group photo, raising NT$961,500 in charity; the 7th annual gathering in 2024 was held as a tea party at the Kaohsiung Public Library Main Branch, with over 300 fursuiters from 13 countries in attendance. From online character design to hotel conventions, library events, and organized groups, furries are bringing their subculture into public spaces.'
 date: 2026-04-01
 category: 'Culture'
-tags: ['Furry Fandom', 'Subculture', 'Fursuit', 'Taiwanese Culture']
+tags: ['Furry', 'Subculture', 'Fursuit', 'Taiwan Culture']
 subcategory: '次文化與青年文化'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -12,10 +12,10 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣獸迷文化.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7f4fc66b36800cb9'
 sourceBodyHash: 'sha256:3e6fa91c9ef25405'
-translatedAt: '2026-09-17T06:43:34+08:00'
+translatedAt: '2026-12-17T03:44:22.799800+00:00'
 ---
 
 > **30-Second Overview:** Furries are a fandom community that enjoys anthropomorphic animal characters. Academic research indicates that in the early 2000s, Taiwanese furries formed communities online; over two decades later, activities have expanded from online character creation to hotel conventions, library collaborations, and formal public events. The 2025 Infurnity event had 3,251 participants, with 689 in fursuit for the group photo, who raised NT$961,500 in charity funds.[^1]

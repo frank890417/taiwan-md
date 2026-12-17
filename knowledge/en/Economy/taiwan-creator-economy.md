@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanese Animation Outsourcing'
-description: "Taiwan was once a global hub for animation outsourcing, with Wang Film Productions handling Hollywood classics and producing one-third of the world's output at its peak."
+title: 'Taiwan Animation Outsourcing'
+description: 'In 1978, Wang Zhong-yuan and others founded Wang Film Productions, starting from a small studio of 50 people. They collaborated with Hanna-Barbera and took on orders from Disney and Warner Bros. Taiwanese artists contributed key animation, coloring, and backgrounds for The Little Mermaid, Aladdin, The Lion King, and Mulan. At its peak, a single company handled about one-third of global animation outsourcing output value, earning the nickname "Oriental Disney." After 2000, competition from 3D and lower-cost rivals caused orders to decline, leading artists to shift toward domestic original works and Japanese animation; in recent years they have participated in key animation for works such as Attack on Titan and Demon Slayer.'
 date: 2026-03-24
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Outsourcing',
     'Wang Film Productions',
     'Oriental Disney',
-    'Taiwan Art',
+    'Taiwanese Art',
   ]
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:35+08:00'
+translatedAt: '2026-12-17T03:48:48.948589+00:00'
 ---
 
 # Taiwanese Animation Outsourcing

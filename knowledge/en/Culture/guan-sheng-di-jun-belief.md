@@ -1,15 +1,15 @@
 ---
-title: "Guan Sheng Di Jun: How a Defeated General Became Taiwan's All-Purpose God"
-description: 'Three Kingdoms general Guan Yu was defeated and beheaded, yet in Taiwan he evolved into the globally unique "En Zhu Gong" belief system—while Taiwan''s busiest Guan Di temple doesn''t even let you burn a single stick of incense.'
+title: "Guan Sheng Di Jun: How a Defeated General Became Taiwan's All-Purpose Deity"
+description: "In 1665, Zheng Jing built the Guandi Hall in Chengtian Prefecture, which is today's Sidian Wumiao Temple; in 1727, the Qing government upgraded it to an official state ritual site. In Taiwan, Lord Guan has expanded from the 'Great Emperor Who Subdues Demons' to become a patron deity of education, commerce, and the police. Confucianism honors him as the Holy Emperor of Literary Balance, while traditional merchants revere him as a guardian of business through bookkeeping practices. In the 1950s, there were nearly 200 Guandi temples across Taiwan, a number that has now exceeded 400; the Enzhu Gong belief system also recognizes Guan Sheng Di Jun as the head of the Five Enzhu. Taipei's Xingtian Temple sees over 6 million visitors annually; in 2014, it removed all incense burners and offering tables, replacing traditional incense sticks with 'incense of the heart' based on morality."
 date: 2026-03-26
 category: 'Culture'
 tags:
   [
     'Guan Sheng Di Jun',
-    'En Zhu Gong',
+    'Enzhu Gong',
     'Xingtian Temple',
-    'folk belief',
-    'temple culture',
+    'Folk Beliefs',
+    'Temple Culture',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T19:45:57+08:00'
+translatedAt: '2026-12-17T03:47:27.485976+00:00'
 ---
 
 # Guan Sheng Di Jun: How a Defeated General Became Taiwan's All-Purpose God

@@ -1,13 +1,13 @@
 ---
 title: "Taiwan's Machine Tool Industry"
-description: "From the Golden Corridor of Dadu Mountain to TMTS 2026: the resilience, collapse, and rebirth of Taiwan's machine tool industry, and the structural anxiety behind its 2024 fall from global 5th to 7th place."
+description: 'The "Golden Valley," located approximately 60 kilometers from Mt. Dadu in Taichung, clusters 1,500 precision machinery manufacturers and tens of thousands of suppliers, making it the world''s highest-value-added precision machinery cluster per unit area. Starting with rice husk hullers in 1954, Taichung Machinery (TMTS) underwent restructuring due to NT$6.7 billion in debt in 1998 and successfully emerged from it by 2013; meanwhile, the Yu Chuan Group became the world''s third-largest machine tool manufacturer through acquisitions. A 2024 Ministry of Economic Affairs report shows Taiwan''s machine tool exports dropped from 5th to 7th globally. As TMTS prepares for 2026 with the theme "AI-Empowered Sustainable Manufacturing," the industry continues to face challenges such as the depreciation of the Japanese yen and low-price competition from China.'
 date: 2026-04-11
 category: 'Economy'
 tags:
   [
     'machine tools',
     'precision machinery',
-    'Dadu Mountain',
+    'Mt. Dadu',
     'Taichung',
     'manufacturing',
     'TMTS',
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T12:40:18.659557+00:00'
+translatedAt: '2026-12-17T03:37:04.825103+00:00'
 ---
 
 # Taiwan's Machine Tool Industry

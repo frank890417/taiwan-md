@@ -1,16 +1,16 @@
 ---
-title: "The Modernization of Taiwan's Agriculture"
-description: 'Examines the trajectory of Taiwan''s transformation from traditional, labor-intensive agriculture to modern, high-value-added "premium agriculture," covering organic farming, rural regeneration, and agritourism as innovative development models.'
+title: "Modernization of Taiwan's Agriculture"
+description: 'The foundation was laid during the Japanese colonial period through water conservancy projects like the Chianan Irrigation System and the breeding of Penglai rice, while post-war land reforms transformed tenant farmers into independent landowners. Since the 1980s, the sector has moved toward precision agriculture; in 2009, the Executive Yuan passed the Precision Agriculture Health and Excellence Program. When organic certification was introduced in 2007, it accounted for only 0.24% of cultivated land, but by the end of 2025, it is expected to reach 21,871 hectares (2.81%), with friendly farming practices bringing the total to 3.67%. Since the implementation of rural regeneration in 2010, leisure and smart agriculture have steadily expanded, as Taiwan utilizes small-scale precision farming to respond to the outflow of rural labor following industrialization.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'agriculture',
-    'premium agriculture',
-    'organic farming',
-    'rural regeneration',
-    'agritourism',
-    'modernization',
+    'Agriculture',
+    'Precision Agriculture',
+    'Organic Farming',
+    'Rural Regeneration',
+    'Leisure Agriculture',
+    'Modernization',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-18T12:48:06.797179+00:00'
+translatedAt: '2026-12-17T03:43:21.346735+00:00'
 ---
 
 # The Modernization of Taiwan's Agriculture

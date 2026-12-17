@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Marine Ecology and Coral Reef Conservation"
-description: 'Surrounded by sea on all sides, Taiwan is home to rich marine ecosystems. From the coral bleaching crisis to cetacean conservation, this piece explores the protective outcomes of marine national parks and the challenges ahead.'
+title: "Taiwan's Marine Ecosystem and Coral Reef Conservation"
+description: "Taiwan's marine area covers 170,000 square kilometers, recording over 3,000 fish species and 32 species of whales and dolphins, with reef-building corals spanning 60 genera and 240 species. In the summer of 2020, sea temperatures consistently exceeded 29°C, causing coral bleaching rates in Kenting's Wanlitong to reach 90%; long-term monitoring by Academia Sinica shows that live coral cover has declined by approximately 50% over the past 30 years. The government has established four marine national parks: Kenting, Dongsha Atoll, the Penghu Southern Islands, and Taijiang, where the live coral cover in the Dongsha Atoll remains above 70%. Meanwhile, the Taiwan white dolphin population has dwindled to about 50 individuals, distributed along the western coast from Miaoli to Tainan."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'marine ecology',
-    'coral reef conservation',
-    'cetacean conservation',
-    'marine national parks',
-    'marine protected areas',
-    'biodiversity',
+    'Marine Ecosystem',
+    'Coral Reef Conservation',
+    'Whale and Dolphin Conservation',
+    'Marine National Park',
+    'Marine Protected Area',
+    'Biodiversity',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T20:23:10.590303+00:00'
+translatedAt: '2026-12-17T03:45:23.029762+00:00'
 ---
 
 # Taiwan's Marine Ecology and Coral Reef Conservation

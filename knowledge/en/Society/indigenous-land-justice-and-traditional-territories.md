@@ -1,16 +1,16 @@
 ---
 title: 'Indigenous Land Justice and Traditional Territories in Taiwan'
-description: "Exploring the historical context, legal developments, territorial demarcation controversies, and achievements of Taiwan's Indigenous Transitional Justice Commission in restoring indigenous land rights"
+description: "Indigenous traditional territories were once an integrated whole of farmland, hunting grounds, and sacred spaces. During the Japanese colonial period, land surveys designated most lands as state-owned, and collective relocation in the 1930s forced tribes to leave their ancestral homes. After the war, mountain reservations covered approximately 260,000 hectares, far less than the 1.8 million hectares claimed by Indigenous peoples. In 2016, the Presidential Office established the Indigenous Transitional Justice Committee; however, in 2017, the demarcation regulations sparked protests due to the exclusion of private lands. Asia Cement's mining operations in Taroko tribal traditional territories for over 40 years remain a core controversy regarding land justice."
 date: 2026-03-20
 category: 'Society'
 tags:
   [
-    'indigenous peoples',
-    'land justice',
-    'traditional territories',
-    'transitional justice',
-    'IHTJC',
-    'land rights',
+    'Indigenous Peoples',
+    'Land Justice',
+    'Traditional Territories',
+    'Transitional Justice',
+    'Indigenous Transitional Justice Committee',
+    'Land Rights',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-04T19:26:58.499461+00:00'
+translatedAt: '2026-12-17T03:46:24.768033+00:00'
 ---
 
 # Indigenous Land Justice and Traditional Territories in Taiwan
