@@ -172,7 +172,7 @@ Over three years and seven months, the party built 15 branches, reached 1,055 me
 
 ## Further Reading
 
-- [Chiang Wei-shiu (in Chinese)](https://taiwan.md/people/%E8%94%A3%E6%B8%AD%E6%B0%B4/) — The life of the party's leading figure
+- [Chiang Wei-shiu](/en/people/chiang-wei-shui/) — The life of the party's leading figure
 - [Lin Hsien-tang (in Chinese)](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — The gentry's strategy and the choice to join the Autonomy Alliance
 - [Taiwan Minpao (in Chinese)](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — The newspaper that gave both the Cultural Association and the party a voice
 - [Taiwan Cultural Association (in Chinese)](/history/臺灣文化協會) — The cultural organization whose split in 1927 led to the party's creation
