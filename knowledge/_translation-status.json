@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T02:19:46+08:00",
-    "zhCommitHead": "d9e8658fb7",
+    "lastUpdated": "2026-12-18T02:44:20+08:00",
+    "zhCommitHead": "17c7fdebf7",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1273,
+        "fresh": 1274,
         "stale": 3,
         "metadata_stale": 25,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "ja": {
@@ -52,58 +52,58 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1267,
+        "fresh": 1268,
         "stale": 5,
         "metadata_stale": 28,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 11,
         "metadata_stale": 46,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 10,
         "metadata_stale": 74,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1259,
+        "fresh": 1260,
         "stale": 4,
         "metadata_stale": 36,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 23,
         "metadata_stale": 64,
-        "missing": 157,
+        "missing": 156,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1247,
+        "fresh": 1248,
         "stale": 7,
         "metadata_stale": 45,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 5,
         "metadata_stale": 42,
-        "missing": 159,
+        "missing": 158,
         "orphan": 0
       },
       "de": {
@@ -14818,7 +14818,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:15+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 31211,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -33346,8 +33359,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:18+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "17c7fdeb",
+          "translationLastModified": "2026-12-18T02:19:47+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 39141,
@@ -33388,25 +33401,116 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 34916,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 43539,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 36883,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 35138,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 69431,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 46355,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 54074,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -131151,8 +131255,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-18T00:46:44+08:00",
-          "translationLastCommit": "2464b214",
-          "translationLastModified": "2026-12-17T23:44:43+08:00",
+          "translationLastCommit": "17c7fdeb",
+          "translationLastModified": "2026-12-18T02:19:47+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 12511,
