@@ -104,7 +104,7 @@ KYMCO rolled out its own Ionex swap system, staying outside the Gogoro camp. SYM
 
 Government incentives are substantial. Purchase subsidies from central and local governments combined can reach NT$30,000; electric motorcycles are exempt from license-plate tax and enjoy parking perks. But the 2035 target for a complete ban on new gasoline motorcycle sales has already shifted from "certain" to "directional" under industry pressure.
 
-Reality check: of the 700,000 motorcycles newly registered in 2025, the EV share is growing but still lacks decisive dominance. Charging (or swapping) infrastructure remains insufficient outside cities. Township motorcycle shop owners are used to cleaning carburetors, not plugging in diagnostic cables. Industry transformation isn't just a technical problem—it's a livelihood problem for about 20,000 motorcycle shops.
+Reality check: of the 700,000 motorcycles newly registered in 2025, the EV share is growing but still lacks decisive dominance. Charging (or swapping) infrastructure remains insufficient outside cities. Township motorcycle shop owners are used to cleaning carburetors, not plugging in diagnostic cables. Industry transformation isn't just a technical problem—it's a livelihood problem for about 20,000 motorcycle shops (2021 Industrial Development Bureau figure).
 
 ## The Uncle in the Motorcycle Shop
 
@@ -147,4 +147,4 @@ In 1961, the first motorcycle from that Hukou factory rolled onto Taiwan's roads
 - [Gogoro official: About page — mission, awards (Fast Company #1 Asia Pacific, MIT Tech Review)](https://www.gogoro.com/about/)
 - [Ministry of Transportation and Communications Statistics — Motorcycle Registrations](https://stat.motc.gov.tw/)
 - [Taiwan Transportation Vehicle Manufacturers Association](http://www.ttvma.org.tw/)
-- [Taiwan Legislative Research Office: transition support for traditional motorcycle shops (Ind. dev. bureau: ~20,100 shops)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [Budget Center, Legislative Yuan (November 2021): transition support for traditional motorcycle shops (Industrial Development Bureau, Ministry of Economic Affairs: ~20,100 shops)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
