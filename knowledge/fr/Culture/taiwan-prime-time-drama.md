@@ -1,13 +1,13 @@
 ---
-title: 'Le feuilleton de 20h : une torche « fan-á-huǒ », consumant le culte et la nostalgie du salon taïwanais'
-description: "Des mélodrames de Qiong Yao dans les années 1990 aux mèmes de « Taiwan Pili Huo » dans les années 2000, le feuilleton de 20h n'est pas seulement la bande-son ambiante des Taïwanais, c'est aussi un miracle industriel du « tourné aujourd'hui, diffusé demain » synchronisé avec la réalité."
+title: 'Soap Operas : Une allumette qui a embrasé le culte et la nostalgie des salons taïwanais'
+description: "En 2003, la réplique de Qin Yang dans « Taiwan Thunderbolt », « Je te donne un bidon d'essence et une allumette », a enflammé tout Taïwan, faisant des feuilletons de 20h un véritable phénomène. Avec un coût de production par épisode d'environ NT$1,3 à NT$1,5 million, bien inférieur aux dramas coréens, ils atteignaient pourtant des taux d'audience dépassant les 15 %. Les équipes travaillaient avec quatre ou cinq caméras pour produire 2 à 3 heures de contenu quotidiennement, permettant de modifier l'intrigue en moins de 48 heures si l'audience n'était pas au rendez-vous. Des scènes comme le coup de poing orange de Lei Hong ou le « Michael volant » sont devenues des mèmes intergénérationnels à l'ère des réseaux sociaux ; ces dernières années, l'audience se situe généralement entre 2 % et 4 %."
 date: 2026-07-25
 category: 'Culture'
 tags:
   [
-    'Audiovisuel',
+    'Cinéma et télévision',
     'Culture populaire',
-    'Taïwanais',
+    'Taïwanais (langue)',
     'Mèmes',
     'Observation sociale',
   ]
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/八點檔.md'
-sourceCommitSha: 'e2e11f405'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:22e3e267ff9a4757'
 sourceBodyHash: 'sha256:9b9e8a536b91f801'
-translatedAt: '2026-11-03T04:50:30+08:00'
+translatedAt: '2026-12-17T03:27:42.959716+00:00'
 ---
 
 > **Aperçu en trente secondes** : Le feuilleton de 20h est la plus longue compagnie de l'histoire de la télévision taïwanaise ; son cœur réside dans l'industrialisation extrême du « tourné aujourd'hui, diffusé demain », qui permet à la fiction de respirer en synchronie avec l'actualité. Cette « usine de fabrication » fonctionnant à bas coûts — son budget ne représente qu'un huitième de celui des dramas coréens — a su, grâce à une élasticité narrative extrême et à un contenu piquant, évoluer à l'ère des réseaux sociaux en une « culture de culte » unique. Du « poing qui écrase l'orange » au « Michael volant », le feuilleton de 20h n'est pas seulement le bruit de fond du salon pour les publics d'âge mûr et seniors, il est devenu une banque de matériaux essentielle que la jeune génération détourne et déconstruit pour interroger la subjectivité culturelle de Taïwan.

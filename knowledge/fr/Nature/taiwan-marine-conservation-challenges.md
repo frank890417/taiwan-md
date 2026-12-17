@@ -1,15 +1,15 @@
 ---
-title: "La conservation marine à Taïwan : pourquoi un système bâti en 30 ans n'a-t-il pas pu sauver les coraux d'un blanchissement ?"
-description: "En 2020, les eaux de Taïwan ont connu le plus vaste blanchissement corallien de leur histoire. De Xiao Liuqiu à l'atoll de Dongsha, même les coraux des aires protégées sont morts sous l'effet de la chaleur. Quel problème cela révèle-t-il ?"
+title: 'Conservation marine de Taïwan : pourquoi un système construit en 30 ans ne peut-il pas sauver un épisode de blanchiment des coraux ?'
+description: "L'été 2020, Taïwan a connu le plus grand blanchiment de coraux de son histoire, et pour la première fois en 56 ans, aucun typhon n'a touché terre ; les équipes de recherche ont enregistré 28 250 colonies de coraux sur 62 points de surveillance, 52 % subissant un stress thermique, et on prévoit une perte de 55 % des coraux à Xiao Liuqiu. Le Comité des océans a été créé le 28 avril 2018, et le parc national de l'atoll de Dongsha a été établi en 2007. La densité des déchets marins sur la côte ouest de Taïwan est de 102 kg par km² ; une enquête par drone à Xiao Liuqiu en 2024 a recensé en moyenne 637 tortues marines le long du littoral. Le système de conservation reste impuissant face au réchauffement des eaux."
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'conservation marine',
-    "protection de l'environnement",
-    'pollution marine',
-    'récifs coralliens',
-    'parcs nationaux marins',
+    'Conservation marine',
+    "Protection de l'environnement",
+    'Pollution marine',
+    'Récifs coralliens',
+    'Parcs nationaux marins',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-11-18T13:57:37.616638+00:00'
+translatedAt: '2026-12-17T03:20:20.386763+00:00'
 ---
 
 # La conservation marine à Taïwan : pourquoi un système bâti en 30 ans n'a-t-il pas pu sauver les coraux d'un blanchissement ?
