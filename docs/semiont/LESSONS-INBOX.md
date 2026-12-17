@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-17 twmd-maintainer-daily — 不帶路徑的 commit 會把別人 stage 好的檔一起帶走
+
+- **pattern**: `pathless-commit-sweeps-the-shared-index`
+- **原則**：兩個寫手共用一個工作樹時，索引也是共用的。誰的 `git commit` 不帶路徑，誰就會把另一方 stage 好、還沒 commit 的東西收進自己的 commit。共用鎖只解決「同時」，解決不了「我 stage 完、hook 還在跑」那段空檔
+- **觸發**：本班照 12-17 refresh 交接打撈 41 篇孤兒譯文，全部過閘、手改四處中文漏字後 `git add`；pre-commit hook 跑的那幾十秒裡，babel dispatcher 拿鎖、`git add` 自己的 6 篇 ko、`git commit -m`，一次帶走 46 檔（`242ad5d40f`「ko 批次 6 篇」）。我的 commit 隨後撞 `cannot lock ref 'HEAD'`。內容是驗過的版本，丟的是 commit 訊息與可追溯性。拿鎖寫法只寫在 DATA-REFRESH-PIPELINE，打撈步驟和交接都沒提
+- **處置**：`b23f3c8472` MAINTAINER §1.1b 第 10 步補「stage 前先拿 `/tmp/taiwan-md-git.lock`」
+- **候選機械化**：babel-dispatch.py `commit_batch` 的兩處 `git commit -m msg` 改成帶路徑（`-- files + 兩個 json`；recovery 那次扣掉隔離檔），讓它只收自己翻的檔。dispatcher 偵測程式碼更新會自行重生，改了立即生效，要先在 worktree 跑 pytest
+- **相關**：`pending-commit-list-dies-with-the-process`（同一批 41 篇的上游）；12-16 memory「衝突合併放 worktree」
+- **verification_count**: 1
+
 ### 2026-12-17 twmd-data-refresh-am — 待 commit 清單只住在進程的記憶體裡，重掛一次就有一批譯文永遠不出門
 
 - **pattern**: `pending-commit-list-dies-with-the-process`

@@ -378,6 +378,6 @@ This article uses 8 licensed images, all cached at `public/article-images/techno
 
 [^bnext-59103]: [After once being mired in plagiarism clouds during development, Rayark spent 4 years incubating "Soul of Eden"! Surpassed 1.5 million downloads in one week — Digital Age](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Soul of Eden developed for over 4 years; 1.5 million downloads in the first week; previously accused of copying Clash Royale; official response from Rayark.
 
-[^steamcharts-deemo-reborn]: [DEEMO -Reborn- on Steam](https://store.steampowered.com/app/1282210/DEEMO_Reborn/) — Steam lists September 3, 2020 as the release date and “Very Positive” as the user review rating. [GaugeDB](https://gaugedb.com/app/1282210/deemo-reborn/charts) charts concurrent Steam players over time.
+[^steamcharts-deemo-reborn]: [DEEMO -Reborn- on Steam](https://store.steampowered.com/app/1282210/DEEMO_Reborn/) — Steam lists September 3, 2020 as the release date and “Very Positive” as the user review rating.
 
 [^udn-moastray]: [Taiwanese team produces "MO:Astray" — udn Game Corner](https://game.udn.com/game/story/10451/4126084) — MO: Astray 2019-2020 reviews / action-puzzle genre.

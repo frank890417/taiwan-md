@@ -38,7 +38,7 @@ NHI's success lies not in cheapness but "effective cheapness." Taiwan's annual p
 
 Most moving is NHI's care for the vulnerable. Low-income households, disabled individuals, and indigenous communities receive government-subsidized premiums, ensuring no one faces exclusion from healthcare for economic reasons. From emergency trauma care to long-term care, from psychiatric treatment to rare disease management, NHI's coverage scope continues expanding, embodying Taiwan society's value of "abandoning no one."
 
-[[健保制度]] | [[台灣長期照顧制度發展]] | [[台灣醫療體系現況與挑戰]]
+[[全民健保]] | [[台灣長期照顧制度發展]] | [[台灣醫療與全民健保]]
 
 ## 🏪 Convenience Stores: 24-Hour Community Life Centers
 
@@ -48,7 +48,7 @@ At 3 AM on Taipei streets, neon-lit convenience stores provide the city's warmes
 
 Convenience stores also carry Taiwan's human warmth. Late-night staff know regular customers' preferences. Store managers insisting on typhoon-day operations become community guardians. Outside emergency rooms, at train stations, in remote mountain towns, convenience store lights symbolize security.
 
-[[台灣便利商店文化]] | [[台灣咖啡文化]] | [[24小時營業的社會意義]]
+[[台灣便利商店文化]] | [[台灣咖啡文化]]
 
 ## 🚌 Transportation: From Buses to Motorcycles, Mobility Democratization
 
@@ -58,7 +58,7 @@ Taiwan High Speed Rail is another mobility miracle. Completing the 345-kilometer
 
 YouBike's orange frames represent Taiwan's shared economy success. Free first 30 minutes solve "last mile" problems, transforming green transportation from slogan to daily practice. More importantly, these transportation modes combine usage: MRT+YouBike, HSR+motorcycle, bus+walking, creating the world's most flexible urban mobility network.
 
-[[台灣交通系統]] | [[台灣捷運發展史]] | [[機車文化與都市規劃]]
+[[台灣交通系統]] | [[台灣捷運發展史]] | [[台灣機車文化]]
 
 ## 🎤 Nightlife: Equality and Release in KTV Rooms
 
@@ -68,7 +68,7 @@ KTV rooms are Taiwan's most democratic spaces. In these sealed chambers, CEOs si
 
 Late-night eateries continue Japanese izakaya warmth while integrating Taiwan's distinctive stir-fry culture. Three-cup chicken, kung pao chicken, garlic pork belly with Taiwan beer isn't just food—it's emotional outlet. These establishments typically operating until dawn provide final warm harbors for night owls, becoming cities' spiritual lighthouses after dark.
 
-[[夜生活與KTV文化]] | [[台灣酒吧與深夜食堂]] | [[夜市經濟學]]
+[[夜生活與KTV文化]] | [[夜市經濟學]]
 
 ## 🏫 Education Culture: From Joint Entrance Exams to Diversity, A Long Revolution
 
@@ -78,7 +78,7 @@ Cram school culture is Taiwan education's double-edged sword. Taiwan's 18,000 cr
 
 Technical education's completeness is Taiwan's hidden advantage. Smooth pathways from vocational high schools to technical universities provide equal development opportunities for technical talent. Taiwan's outstanding international skills competition performance proves "learning by doing" educational philosophy's success. But societal bias against technical education persists, with traditional "study leads to officialdom" concepts requiring time to change.
 
-[[台灣教育制度]] | [[補習班文化與教育公平]] | [[技職教育的價值重塑]]
+[[台灣教育制度]] | [[台灣補習班文化]] | [[技職教育]]
 
 ## 🏛️ Religious Faith: Perfect Fusion of Devotion and Practicality
 
@@ -88,7 +88,7 @@ Dajia Mazu Pilgrimage is a world-class religious spectacle. The 340-kilometer wa
 
 Lord Guan worship embodies Taiwan religion's pragmatism. From jewelry shops and pawn shops to modern enterprises, Lord Guan statues appear everywhere. Merchants worship for prosperity, students for exam success, police for safety. Lord Guan isn't merely deity but moral standard symbol, representing loyalty, integrity, courage core values. This faith-daily life integration helps traditional culture find survival space in modern society.
 
-[[../Culture/taiwan-religion-and-temple-culture|Taiwan Religion]] | [[媽祖文化與台灣社會]] | [[廟宇經濟學]]
+[[台灣宗教與寺廟文化|Taiwan Religion]] | [[大甲媽祖遶境]]
 
 ## ☕ Coffee Life: Taiwan's Evolution of the Third Space
 
@@ -98,7 +98,7 @@ Louisa Coffee's NT$65 latte accessibility, with store counts surpassing Starbuck
 
 More amazing is Taiwan domestic coffee bean rise. Alishan and Gukeng coffee repeatedly win international competitions, proving Taiwan doesn't just drink coffee—it grows coffee. Complete supply chains from bean to cup give Taiwan coffee culture deeper local foundation, no longer just foreign culture transplantation.
 
-[[台灣咖啡文化]] | [[獨立咖啡廳與社區營造]] | [[阿里山咖啡產業]]
+[[台灣咖啡文化]] | [[台灣咖啡產業]]
 
 ## 🏘️ Community Parks: Urban Oasis Democratic Design
 
@@ -108,7 +108,7 @@ Taiwan park design embodies "barrier-free" concepts. Gentle slopes replace stair
 
 Urban farming is parks' evolutionary direction. In land-expensive cities, letting residents personally grow vegetables and experience agriculture isn't just nostalgia but reflection on industrialized life. These green spaces remind Taiwanese that even in the most modern cities, connections to land cannot be lost.
 
-[[台灣公園與日常休閒]] | [[社區營造與公民參與]] | [[都市農園運動]]
+[[台灣公園與日常休閒]] | [[台灣社區與里文化]]
 
 ## ♻️ Environmental Recycling: National Movement of Waste Sorting
 
@@ -118,7 +118,7 @@ The "No Littering" policy helped Taiwan achieve world-class resource recycling r
 
 Tzu Chi environmental volunteers symbolize this movement's spirit. Over 50,000 environmental volunteers nationwide, averaging over 65 years old, work not for fame or profit but purely to "cherish Earth." This fusion of religious spirit with environmental action created Taiwan's unique "compassionate environmental science," making resource recycling not just technical issues but moral practice.
 
-[[台灣回收與資源循環文化]] | [[慈濟環保志工運動]] | [[循環經濟的台灣模式]]
+[[台灣回收與資源循環文化]] | [[慈濟]] | [[台灣循環經濟與資源再利用]]
 
 ---
 
