@@ -1,16 +1,16 @@
 ---
-title: 'Đài Loan và Bảo tồn Rạn san hô'
-description: 'Bốn bề khơ của Đài Loan đang chờ đón sinh học đa dạng, từ khủng hoảng trắng san hô đến việc bảo tồn cá voi, khám phá hiệu quả và thách thức của khu dự trữ sinh quyển hải dương'
+title: 'Hệ sinh thái biển và bảo tồn rạn san hô tại Đài Loan'
+description: 'Diện tích vùng biển của Đài Loan đạt 170.000 km², ghi nhận hơn 3.000 loài cá và 32 loài cá voi, cá heo; các loại san hô tạo rạn bao gồm 60 chi với 240 loài. Vào mùa hè năm 2020, nhiệt độ nước biển liên tục vượt quá 29°C, khiến tỷ lệ tẩy trắng san hô tại rạn san hô Wanlitong ở Kenting đạt tới 90%. Theo giám sát dài hạn của Viện Nghiên cứu Trung ương (Academia Sinica), tỷ lệ san hô sống bao phủ đã giảm khoảng 50% trong 30 năm qua. Chính phủ đã thiết lập 4 vườn quốc gia biển bao gồm Kenting, rạn san hô Đông Sa, bốn đảo phía nam Bành Hồ và Đài Giang; trong đó, tỷ lệ san hô sống tại rạn san hô Đông Sa vẫn duy trì trên 70%. Quần thể cá heo trắng Đài Loan hiện chỉ còn khoảng 50 cá thể, phân bố dọc theo vùng biển phía Tây từ Miêu Lật đến Đài Nam.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'sinh học hải dương',
-    'bảo tồn rạn san hô',
-    'bảo tồn cá voi',
-    'công viên quốc gia hải dương',
-    'khu bảo tồn hải dương',
-    'đa dạng sinh học',
+    'Hệ sinh thái biển',
+    'Bảo tồn rạn san hô',
+    'Bảo tồn cá voi và cá heo',
+    'Vườn quốc gia biển',
+    'Khu bảo tồn biển',
+    'Đa dạng sinh học',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T19:33:14.134994+00:00'
+translatedAt: '2026-12-17T03:46:14.586616+00:00'
 ---
 
 # Đài Loan và Bảo tồn Rạn san hô

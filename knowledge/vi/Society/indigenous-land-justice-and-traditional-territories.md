@@ -1,16 +1,16 @@
 ---
-title: 'Công lý đất đai của các dân tộc bản địa Đài Loan và lãnh thổ truyền thống'
-description: 'Khám phá bối cảnh lịch sử quyền đất của các dân tộc bản địa Đài Loan, sự phát triển pháp lý, tranh cãi về phân định lãnh thổ truyền thống và thành tựu của Ủy ban chuyển đổi công lý đối với dân tộc bản địa'
+title: 'Công lý đất đai và lãnh thổ truyền thống của các dân tộc bản địa Đài Loan'
+description: 'Lãnh thổ truyền thống của các dân tộc bản địa từng là một chỉnh thể bao gồm đất canh tác, bãi săn và không gian linh thiêng. Tuy nhiên, các cuộc điều tra đất đai thời kỳ Nhật thuộc đã phân loại phần lớn diện tích thành đất quốc hữu, và việc di dời tập trung vào những năm 1930 càng buộc các bộ lạc phải rời xa vùng đất tổ tiên. Sau chiến tranh, khu bảo tồn miền núi chỉ chiếm khoảng 260.000 ha, thấp hơn nhiều so với mức 1,8 triệu ha mà các dân tộc bản địa yêu cầu. Năm 2016, Phủ Tổng thống đã thành lập Ủy ban Chuyển đổi Công lý Bản địa; năm 2017, các quy định về phân định lãnh thổ đã vấp phải sự phản đối do loại trừ đất tư nhân; việc công ty Asia Cement khai thác khoáng sản tại lãnh thổ truyền thống của người Taroko trong hơn 40 năm qua vẫn là tâm điểm tranh chấp về công lý đất đai.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
-    'các dân tộc bản địa',
-    'công lý đất đai',
-    'lãnh thổ truyền thống',
-    'chuyển đổi công lý',
-    'ủy ban chuyển đổi công lý',
-    'quyền đất đai',
+    'Dân tộc bản địa',
+    'Công lý đất đai',
+    'Lãnh thổ truyền thống',
+    'Công lý chuyển đổi',
+    'Ủy ban Chuyển đổi Công lý Bản địa',
+    'Quyền sử dụng đất',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-04T19:52:19.754363+00:00'
+translatedAt: '2026-12-17T03:47:15.291308+00:00'
 ---
 
 # Công lý đất đai của các dân tộc bản địa Đài Loan và lãnh thổ truyền thống

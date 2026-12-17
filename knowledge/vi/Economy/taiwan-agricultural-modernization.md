@@ -1,14 +1,14 @@
 ---
 title: 'Sự phát triển hiện đại hóa nông nghiệp Đài Loan'
-description: 'Khảo sát quá trình chuyển đổi của Đài Loan từ nông nghiệp truyền thống sang nông nghiệp tinh tế, hiện đại, bao gồm các mô hình đổi mới như nông nghiệp hữu cơ, tái sinh nông thôn và nông nghiệp giải trí.'
+description: 'Các công trình thủy lợi như hệ thống kênh mương Gia Nam Đại Chấn cùng việc chọn giống gạo Bồng Lai trong thời kỳ Nhật thuộc đã đặt nền móng vững chắc, sau chiến tranh, cải cách ruộng đất đã giúp tá điền trở thành nông dân tự canh. Từ thập niên 1980, Đài Loan hướng tới nông nghiệp tinh hoa; năm 2009, Hành chính viện đã thông qua Phương án Nông nghiệp Tinh hoa Sức khỏe và Ưu tú. Khi chế độ chứng nhận hữu cơ ra đời vào năm 2007, diện tích này chỉ chiếm 0,24% đất canh tác, nhưng đến cuối năm 2025 dự kiến sẽ đạt 21.871 ha, chiếm 2,81%, cộng với canh tác thân thiện môi trường là tổng cộng 3,67%. Từ năm 2010, việc thực hiện tái thiết nông thôn đã thúc đẩy sự phát triển của nông nghiệp giải trí và nông nghiệp thông minh, Đài Loan đang đáp ứng tình trạng chảy máu lao động nông thôn sau quá trình công nghiệp hóa bằng mô hình tinh hoa hóa các hộ nông dân nhỏ.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
     'Nông nghiệp',
-    'Nông nghiệp tinh tế',
+    'Nông nghiệp tinh hoa',
     'Nông nghiệp hữu cơ',
-    'Tái sinh nông thôn',
+    'Tái thiết nông thôn',
     'Nông nghiệp giải trí',
     'Hiện đại hóa',
   ]
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-17T16:55:23.753315+00:00'
+translatedAt: '2026-12-17T03:42:44.568343+00:00'
 ---
 
 # Sự phát triển hiện đại hóa nông nghiệp Đài Loan

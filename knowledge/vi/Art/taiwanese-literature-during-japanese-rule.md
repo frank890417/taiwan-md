@@ -1,15 +1,15 @@
 ---
-title: 'Văn học Đài Loan thời kỳ Nhật trị'
-description: 'Quá trình phát triển của văn học Đài Loan từ năm 1895 đến 1945 dưới thời kỳ Nhật trị, từ văn chương cổ điển đến phong trào văn học mới, khám phá nhận thức văn hóa và thức tỉnh dân tộc trong bối cảnh thuộc địa.'
+title: 'Văn học Đài Loan thời kỳ Nhật thuộc'
+description: 'Sau khi Đài Loan bị cắt nhượng vào năm Ất Mùi (1895), các văn nhân Đài Loan đã tìm kiếm vị thế viết mới trong bối cảnh thuộc địa. Năm 1924, Trương Ngã Quân đăng tải bài "Thư gửi thanh niên Đài Loan" trên tờ Đài Loan Dân báo, châm ngòi cho cuộc tranh luận giữa văn học mới và cũ; Lại Hòa với các tác phẩm như "Đấu náo nhiệt", "Một cây cân" đã đặt nền móng cho truyền thống bạch thoại và chủ nghĩa hiện thực. Năm 1934, Trương Thâm Thiết khởi xướng tờ Đài Loan Văn nghệ, năm 1935 Dương Khuê sáng lập tờ Đài Loan Tân văn học; sau chính sách Hoàng dân hóa năm 1937, Lữ Hách Nhược và Trương Văn Hoàn đã chuyển sang viết bằng tiếng Nhật. Truyền thống chủ nghĩa hiện thực và ý thức bản địa hóa trong giai đoạn này đã trở thành nền tảng cho sự phát triển của văn học Đài Loan sau chiến tranh.'
 date: 2026-03-18
 category: 'Art'
 tags:
   [
     'Văn học',
-    'Thời kỳ Nhật trị',
+    'Thời kỳ Nhật thuộc',
     'Văn học thuộc địa',
-    'Văn học mới Đài Loan',
-    'Nhận thức văn hóa',
+    'Tân văn học Đài Loan',
+    'Bản sắc văn hóa',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '3514d2e772'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8550a0e96ec63328'
 sourceBodyHash: 'sha256:cdac52d716f6cddc'
-translatedAt: '2026-12-15T19:45:26.439595+00:00'
+translatedAt: '2026-12-17T03:44:12.679598+00:00'
 ---
 
 # Văn học Đài Loan thời kỳ Nhật trị

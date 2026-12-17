@@ -1,15 +1,15 @@
 ---
-title: 'Hoàng Võ Hùng và Đại học Cộng đồng Đài Loan: Đưa nền dân chủ ngoài lá phiếu vào giảng đường'
-description: 'Năm 1994, Hoàng Võ Hùng đưa ra ý tưởng về đại học cộng đồng; trường tiên phong tại Văn Sơn, Đài Bắc, khai giảng năm 1998. Bài viết này theo dõi hành trình của một phong trào giáo dục ban đầu hướng tới việc học tập cho người lớn đã phát triển thành hoạt động thường nhật trong xã hội dân sự Đài Loan thông qua các khóa học, câu lạc bộ, nghiên cứu địa phương và thể chế hóa.'
+title: 'Hoàng Vũ Hùng và Đại học Cộng đồng Đài Loan: Đưa dân chủ ngoài lá phiếu vào lớp học'
+description: 'Năm 1994, Giáo sư khoa Toán học Đại học Quốc gia Đài Loan Hoàng Vũ Hùng đã đề xuất ý tưởng bình dân hóa đại học cộng đồng, khẳng định rằng dân chủ hóa không chỉ dựa vào lá phiếu mà còn cần năng lực thảo luận công khai. Năm 1998, trường đại học cộng đồng đầu tiên được thành lập tại quận Văn Sơn, thành phố Đài Bắc; năm 1999, Đại học Cộng đồng Vĩnh Hòa được thành lập tại Trường Trung học cơ sở Phúc Hòa với sự dẫn dắt của Hoàng Vũ Hùng trong vai trò hiệu trưởng sáng lập. Mô hình này đưa việc học tập vào địa phương thông qua ba loại hình khóa học: học thuật, câu lạc bộ và kỹ năng đời sống. Năm 2018, "Đạo luật Phát triển Đại học Cộng đồng" được thông qua tại kỳ đọc thứ ba, xác lập cơ sở pháp lý và đưa phong trào này bước vào giai đoạn thể chế hóa mới.'
 date: 2026-08-20
 category: 'Society'
 tags:
   [
-    'Hoàng Võ Hùng',
-    'Đại học Cộng đồng',
-    'Xã hội Dân sự',
-    'Giáo dục Người lớn',
-    'Địa phương học',
+    'Hoàng Vũ Hùng',
+    'Đại học cộng đồng',
+    'Xã hội dân sự',
+    'Giáo dục người trưởng thành',
+    'Học vấn địa phương',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T11:49:42.630992+00:00'
+translatedAt: '2026-12-17T03:45:12.233931+00:00'
 ---
 
 # Hoàng Vũ Hùng và Đại học Cộng đồng Đài Loan: Đưa dân chủ bên làn phiếu bầu vào lớp học

@@ -1,15 +1,15 @@
 ---
-title: 'Tôn Vận Toàn: Vị Viện trưởng kỹ sư thắp sáng Đài Loan từ trong bóng tối'
-description: 'Từ kỳ tích phục hồi điện năng trong năm tháng giữa đống đổ nát sau chiến tranh đến tầm nhìn đặt cược vào ngành bán dẫn, Tôn Vận Toàn đã dùng sự thực tiễn và liêm chính của một kỹ sư để đặt nền móng cho quá trình hiện đại hóa Đài Loan.'
+title: 'Tôn Vận Toàn: Vị viện trưởng kỹ sư thắp sáng Đài Loan từ bóng tối'
+description: 'Từ kỳ tích phục điện chỉ trong năm tháng giữa đống tàn tích sau chiến tranh, đến tầm nhìn đặt cược vào ngành công nghiệp bán dẫn, Tôn Vận Toàn với sự thực tế và thanh liêm của một kỹ sư, đã đặt nền móng cho sự hiện đại hóa của Đài Loan.'
 date: 2026-04-30
 category: 'People'
 tags:
   [
     'Tôn Vận Toàn',
     'Công ty Điện lực Đài Loan',
-    'Bán dẫn',
-    'Viện Nghiên cứu Công nghệ Công nghiệp (ITRI)',
-    'Mười đại công trình xây dựng',
+    'bán dẫn',
+    'Viện Nghiên cứu Công nghệ Công nghiệp',
+    'Mười đại công trình',
   ]
 subcategory: '政治與民主'
 author: 'Taiwan.md Contributors'
@@ -27,85 +27,85 @@ translatedFrom: 'People/孫運璿.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:9327b2569000f076'
 sourceBodyHash: 'sha256:b9a6db1720ddc955'
-translatedAt: '2026-12-17T00:05:39+08:00'
+translatedAt: '2026-12-17T03:40:38.337303+00:00'
 ---
 
-> **Tóm tắt trong 30 giây:** Trong tiến trình hiện đại hóa của Đài Loan, **Tôn Vận Toàn** (孫運璿, 1913–2006) là một cái tên không thể bỏ qua. Ông được ca tụng là "Viện trưởng Hành chính viện vĩnh cửu", với hình ảnh công chúng kết hợp giữa sự chuyên nghiệp của một quan chức kỹ trị, nhân cách liêm chính tự trọng và sự quyết đoán trong những thời điểm then chốt của quá trình chuyển đổi quốc gia. Từ việc khẩn trương sửa chữa điện lực giữa đống đổ nát thời kỳ đầu sau chiến tranh, đến việc vượt qua mọi ý kiến trái chiều để thúc đẩy ngành công nghiệp bán dẫn vào thập niên 1970, cuộc đời của Tôn Vận Toàn gần như là một cuốn sử về quá trình khởi nghiệp từ gian khó đến phồn vinh của Đài Loan [^1][^2].
+> **30 giây tổng quan:** Trong tiến trình hiện đại hóa của **Đài Loan**, **Tôn Vận Tuấn** (1913–2006) là một cái tên không thể bỏ qua. Ông được vinh danh là 「vĩnh viễn Thủ tướng」, hình ảnh công chúng của ông dung hợp sự chuyên nghiệp của kỹ thuật quan liêu, nhân cách thanh liêm tự trọng, cũng như sự quyết đoán dũng cảm tại những thời khắc then chốt của sự chuyển đổi quốc gia. Từ giai đoạn đầu sau chiến tranh khi khẩn trương tu sửa điện lực giữa đống tàn tích, đến thập niên 1970 khi dứt khoát đẩy lùi ý kiến trái chiều để thúc đẩy ngành bán dẫn, cuộc đời Tôn Vận Tuấn gần như chính là sử khai nghiệp của Đài Loan từ hoang vu tiến tới thịnh vượng [^1][^2].
 
-## Năm tháng trong bóng tối: Huyền thoại và thực tế về việc phục hồi điện năng
+## Năm tháng trong bóng tối: Thần thoại và hiện thực về việc khôi phục điện lực
 
-Năm 1945, khi Thế chiến thứ hai kết thúc, hệ thống điện lực Đài Loan bị tàn phá nặng nề dưới các đợt oanh tạc của quân Đồng minh, khả năng cung cấp điện chưa bằng một phần mười so với trước chiến tranh. Khi đó, các kỹ sư Nhật Bản rút lui đã để lại lời khẳng định rằng "ba tháng sau, Đài Loan sẽ chìm trong bóng tối". Ở tuổi 33, Tôn Vận Toàn đến Đài Loan với sứ mệnh "tiếp quản", đối mặt với một nhiệm vụ tưởng chừng như bất khả thi [^2][^3].
+Năm 1945, khi Chiến tranh thế giới thứ hai kết thúc, hệ thống điện lực Đài Loan đã bị tàn phá nặng nề dưới các cuộc không kích của Đồng minh, khả năng cung cấp điện không đạt tới một phần mười so với trước chiến tranh. Các kỹ sư Nhật Bản撤離 lúc bấy giờ từng để lại lời断言: «Sau ba tháng Đài Loan sẽ chìm trong bóng tối». Năm 33 tuổi, Tôn Vận Tuấn mang theo sứ mệnh «tiếp nhận» đến Đài Loan, đối mặt với một nhiệm vụ dường như không thể hoàn thành [^2][^3].
 
-Tôn Vận Toàn đã áp dụng một chiến thuật phi truyền thống: ông huy động hàng trăm sinh viên chưa tốt nghiệp từ Trường Công chuyên Tainan (nay là Đại học Thành Công) và Trường Công chuyên Đài Bắc (nay là Đại học Khoa học Kỹ thuật Đài Bắc) để thành lập đội sửa chữa khẩn cấp. Nhóm thanh niên này đã mang theo thiết bị, băng qua núi non hiểm trở, sát cánh chiến đấu cùng các kỹ sư Nhật Bản ở lại và các nhân viên kỹ thuật bản địa (như Chu Giang Hoài - 朱江淮). Cuối cùng, họ đã khôi phục được 80% lượng điện cung cấp trên toàn Đài Loan trong vòng năm tháng, đập tan "lời tiên tri về bóng tối" [^3][^9].
+Tôn Vận Tuấn đã áp dụng một chiến thuật phi truyền thống: ông huy động hàng trăm sinh viên chưa tốt nghiệp từ Đài Nam Công chuyên (nay Đại học Thành công) và Đài Bắc Công chuyên (nay Đại học Công nghệ Đài Bắc), thành lập các đội khẩn trương. Những người trẻ này vác thiết bị leo núi lội suối, chiến đấu bên cạnh các kỹ sư Nhật Bản được lưu dụng và nhân sự kỹ thuật bản địa (như Chu Giang Hoài và những người khác). Cuối cùng, họ đã khôi phục 80% cung cấp điện trên toàn Đài Loan trong vòng năm tháng, đập tan «lời tiên tri về bóng tối» [^3][^9].
 
-> "Nhóm thanh niên này tuy kinh nghiệm còn hạn chế nhưng lại có thể lực và sự quyết tâm dốc sức đến cùng. Họ đã mò mẫm trong bóng tối để tìm lại tia sáng đầu tiên cho Đài Loan." — Dương Ái Lợi (Yang Ai-li), _Truyện về Tôn Vận Toàn_ [^3]
+> «Dù những người trẻ này kinh nghiệm còn hạn hẹp, nhưng họ có thể lực và quyết tâm chiến đấu đến cùng. Họ tìm tòi trong bóng tối, mang lại tia sáng đầu tiên cho Đài Loan.» — Dương Ái Lệ, 《Truyền Tôn Vận Tuấn》 [^3]
 
-Lịch sử này sau đó được xây dựng thành một huyền thoại về chủ nghĩa anh hùng cá nhân, nhưng dưới góc độ nghiên cứu lịch sử, đây còn là một sự hợp tác kỹ thuật xuyên quốc gia và xuyên thế hệ. Đóng góp của Tôn Vận Toàn nằm ở năng lực tổ chức và khả năng huy động xuất sắc, giúp tái kết nối các nguồn lực kỹ thuật vốn đã tan rã [^9].
+Đoạn lịch sử này sau này được đúc thành thần thoại về chủ nghĩa anh hùng cá nhân, nhưng từ góc độ nghiên cứu lịch sử, đó lại là một cuộc hợp tác kỹ thuật xuyên quốc tịch, xuyên thế hệ. Cống hiến của Tôn Vận Tuấn nằm ở khả năng tổ chức và động viên xuất sắc của ông, hòa hợp lại những lực lượng kỹ thuật tan vỡ [^9].
 
-## "Cha đẻ ngành điện" tại Nigeria
+## «Cha đẻ của điện lực» Nigeria
 
-Sau gần hai mươi năm phục vụ tại Công ty Điện lực Đài Loan (Taipower), năng lực chuyên môn của Tôn Vận Toàn đã được quốc tế công nhận. Năm 1964, ông được Ngân hàng Thế giới mời đảm nhiệm vị trí Tổng giám đốc Công ty Điện lực Quốc gia Nigeria. Trong ba năm tại đây, ông đã nâng sản lượng điện lên 88%, đồng thời thể hiện sự thông tuệ trong việc xử lý các môi trường chính trị phức tạp [^2][^4].
+Sau gần hai mươi năm phục vụ tại Điện lực Đài Loan, năng lực chuyên môn của Tôn Vận Tuấn được công nhận quốc tế. Năm 1964, ông được Ngân hàng Thế giới mời làm Giám đốc điều hành Công ty Điện lực Toàn quốc Nigeria. Trong ba năm nhiệm vụ tại địa phương, ông đã nâng sản lượng điện lên 88%, đồng thời thể hiện trí tuệ trong việc xử lý môi trường chính trị phức tạp [^2][^4].
 
-Thời điểm đó, xung đột bộ lạc tại Nigeria diễn ra gay gắt, các nhà máy điện thường xuyên đối mặt với nguy cơ bị phá hoại. Tôn Vận Toàn đã đích thân đi thăm khắp nơi, mời các thủ lĩnh bộ lạc dùng bữa và uống rượu, rồi dùng đại nghĩa để thuyết phục: "Nếu nhà máy điện hỏng, mọi người sẽ mất việc làm và cuộc sống sẽ rơi vào khốn khó." Kiểu "ngoại giao phong cách kỹ sư" này đã ổn định thành công việc cung cấp điện, giúp ông nhận được sự kính trọng sâu sắc từ địa phương khi rời nhiệm sở [^4].
+Lúc bấy giờ xung đột bộ lạc tại Nigeria gay gắt, các nhà máy điện thường đối mặt với nguy cơ bị phá hoại. Tôn Vận Tuấn tự đi thăm các địa phương, mời các lãnh tụ bộ lạc ăn uống, khuyên răn theo đạo lý lớn: «Nếu nhà máy điện hỏng, mọi người sẽ mất việc làm, cuộc sống sẽ rơi vào khó khăn.» Cách «ngoại giao kiểu kỹ sư» này đã ổn định thành công cung cấp điện, khiến ông được người địa phương tôn trọng sâu sắc khi rời nhiệm [^4].
 
-## Đặt cược vào tương lai: Người khai sinh ngành công nghiệp bán dẫn
+## Đặt cược vào tương lai: Người kiến tạo ngành bán dẫn
 
-Từ năm 1969, Tôn Vận Toàn lần lượt đảm nhiệm chức Bộ trưởng Kinh tế và Viện trưởng Hành chính viện. Giai đoạn này, Đài Loan phải đối mặt với tình thế khó khăn cả trong lẫn ngoài như việc rời khỏi Liên Hợp Quốc và cuộc khủng hoảng dầu mỏ. Tôn Vận Toàn hiểu rõ rằng, nếu muốn tồn tại, Đài Loan phải chuyển dịch từ thâm dụng lao động sang thâm dụng công nghệ [^1][^6].
+Từ năm 1969, Tôn Vận Tuấn lần lượt đảm nhiệm Bộ trưởng Kinh tế và Thủ tướng Hành chính viện. Trong giai đoạn này, Đài Loan đối mặt với tình thế khó khăn bên trong lẫn bên ngoài như thoát khỏi Liên Hợp Quốc, cuộc khủng hoảng dầu mỏ. Tôn Vận Tuấn thấu hiểu rằng, để tồn tại, Đài Loan phải chuyển từ tập trung lao động sang tập trung công nghệ [^1][^6].
 
-### Buổi họp bữa sáng bảy người tại tiệm sữa đậu nành Tiểu Hân Hân
+### Cuộc họp ăn sáng 7 người tại quán đậu hũ Tiểu Hân Hân
 
-Sáng ngày 7 tháng 2 năm 1974, tại tiệm sữa đậu nành "Tiểu Hân Hân" (Xiao Xin Xin) trên phố Nam Dương, thành phố Đài Bắc, một buổi họp bữa sáng làm thay đổi vận mệnh Đài Loan đang diễn ra. Những người tham gia bao gồm Tôn Vận Toàn, Phan Văn Uyển (Pan Wen-yuan), Lý Quốc Đỉnh (Li Kuo-ting), Phí Hoa (Fei Hua) và năm người khác. Chỉ trong vòng một giờ ngắn ngủi, họ đã đạt được sự đồng thuận: Đài Loan phải phát triển công nghệ mạch tích hợp (IC) [^11].
+Sáng ngày 7 tháng 2 năm 1974, tại quán 「Tiểu Hân Hân đậu hũ」 trên đường Nam Dương, thành phố Đài Bắc, một cuộc họp ăn sáng thay đổi vận mệnh Đài Loan đang diễn ra. Các người tham gia bao gồm Tôn Vận Tuấn, Phan Văn Uyên, Lý Quốc Đỉnh, Phí Hoa và ba người khác, tổng cộng bảy người. Chỉ trong vòng một tiếng, họ đạt được sự đồng thuận: Đài Loan phải phát triển công nghệ mạch tích hợp (IC) [^11].
 
-Sau đó, Tôn Vận Toàn đã thúc đẩy thành lập **Viện Nghiên cứu Công nghệ Công nghiệp (ITRI)** và cử 19 kỹ sư trẻ sang Mỹ học tập tại công ty RCA. Khi đó ông nói với những người trẻ này: "Chỉ cho phép thành công, không cho phép thất bại." Nhóm người này sau đó đã trở thành xương sống của ngành công nghiệp bán dẫn Đài Loan, bao gồm cả TSMC và UMC sau này [^7][^10].
+Sau đó, Tôn Vận Tuấn thúc đẩy thành lập **Viện Nghiên cứu Công nghệ Công nghiệp (ITRI)**, và phái 19 kỹ sư trẻ sang Mỹ học tập tại công ty RCA. Lúc bấy giờ ông nói với nhóm trẻ này: 「Chỉ được phép thành công, không được phép thất bại.」Nhóm người này sau này trở thành xương sống của ngành bán dẫn Đài Loan, bao gồm TSMC và UMC sau này [^7][^10].
 
-| Quyết sách then chốt                       | Ảnh hưởng và Thành tựu                                                                |
-| :----------------------------------------- | :------------------------------------------------------------------------------------ |
-| **Thành lập ITRI (1973)**                  | Thiết lập đầu tàu cho việc nghiên cứu và phát triển công nghệ cao tự chủ của Đài Loan |
-| **Tiếp nhận kỹ thuật RCA (1976)**          | Điểm khởi đầu kỹ thuật cho ngành bán dẫn Đài Loan                                     |
-| **Khai sinh Khu Khoa học Tân Trúc (1980)** | Tạo dựng cụm công nghiệp công nghệ cao toàn cầu                                       |
-| **Thúc đẩy Mười đại công trình**           | Đặt nền móng hạ tầng hiện đại hóa cho Đài Loan                                        |
+| Quyết định then chốt                             | Tác động và thành tựu                                                    |
+| :----------------------------------------------- | :----------------------------------------------------------------------- |
+| **Thành lập Viện Nghiên cứu Công nghiệp (1973)** | Xây dựng đầu tàu tự chủ nghiên cứu phát triển công nghệ cao của Đài Loan |
+| **Dẫn nhập công nghệ RCA (1976)**                | Điểm khởi đầu công nghệ ngành bán dẫn Đài Loan                           |
+| **Khởi xướng Khu khoa học Tân Trúc (1980)**      | Xây dựng cụm công nghiệp công nghệ cao toàn cầu                          |
+| **Thúc đẩy mười đại xây thiết**                  | Đặt nền móng cho cơ sở hạ tầng hiện đại hóa của Đài Loan                 |
 
-## Liêm chính và khí tiết: Hình mẫu của một thời đại
+## Thanh liêm và phong cốt: Một điển phạm của một thời đại
 
-Điều được mọi người ca ngợi nhất ở Tôn Vận Toàn, bên cạnh thành tích chính trị, chính là sự liêm chính gần như khắt khe. Trong thời gian giữ chức quan cao, ông từ chối tiền hoa hồng của các nhà thầu và chuyển số tiền đó thành kinh phí đào tạo kỹ sư; ông từ chối tăng lương vì cho rằng nên cùng chia ngọt sẻ bùi với cấp dưới. Trong thời đại vật giá leo thang, vợ ông là bà Du Huệ Huyên (Yu Hui-xuan) thậm chí đã phải cầm cố đồ trang sức mang từ Thượng Hải về để bù đắp chi tiêu gia đình [^3][^4].
+Tôn Vận Tuấn được khen ngợi nhiều nhất, ngoài thành tích chính sự, còn có sự thanh liêm gần như khắt khe. Trong thời gian đảm nhiệm cao quan, ông từ chối hoa hồng của các nhà thầu, chuyển đổi thành kinh phí đào tạo cho kỹ sư; ông từ chối tăng lương, cho rằng phải cùng chia sẻ vui buồn với cấp dưới. Trong thời đại vật giá bay cao, vợ ông Do Huệ Huyền thậm chí phải cầm cố trang sức mang từ Thượng Hải để bổ sung chi tiêu gia đình [^3][^4].
 
-### Người con hiếu thảo và người cha nhân từ
+### Hiếu tử và từ phu
 
-Tôn Vận Toàn cực kỳ hiếu thảo với mẹ. Ngay cả khi công việc bận rộn, mỗi tối về nhà ông đều phải thỉnh an mẹ và tự tay đấm lưng cho bà. Ông từng cảm thán rằng trong thời gian tu nghiệp tại Mỹ đã không thể làm tròn bổn phận phụng dưỡng, vì vậy sau khi về Đài Loan, ông càng trân trọng hơn thời gian ở bên mẹ. Đối với con cái, dù không thể cung cấp lụa là gấm vóc, ông đã tạo ra một môi trường gia đình tràn đầy tình yêu và sự hài hước. Ông thường chơi đánh gối với các con, thậm chí khi con gái bị mụn trứng cá, ông còn tự tay dùng chanh để lau mặt cho con, thể hiện khía cạnh ấm áp đằng sau vẻ ngoài lạnh lùng của một quan chức kỹ trị [^3].
+Tôn Vận Tuấn đối với mẹ cực kỳ hiếu thảo. Dù công vụ bận rộn, mỗi tối về nhà đều trước hết hỏi thăm mẹ, và tự mình đấm lưng cho mẹ. Ông từng than thở, trong thời gian tập huấn tại Mỹ không thể làm tròn trách nhiệm thờ phụng mẹ, vì vậy sau khi trở về Đài Loan càng thêm trân trọng thời gian bên mẹ. Đối với con cái, ông tuy không thể cung cấp áo lụa quần tọc, nhưng đã xây dựng một môi trường gia đình đầy tình yêu và hài hước. Ông thường chơi đánh gối với con cái, thậm chí khi con gái mọc mụn trứng cá, ông tự lấy chanh chà mặt cho con, thể hiện mặt tình cảm bên dưới vẻ ngoài lạnh lùng của một quan lại kỹ thuật [^3].
 
-Năm 1984, khi đang ở đỉnh cao sự nghiệp và được xem là ứng cử viên sáng giá cho vị trí kế nhiệm Tổng thống, Tôn Vận Toàn đã bị tai biến mạch máu não do làm việc quá sức. Căn bệnh nặng này đã chấm dứt sự nghiệp chính trị của ông, nhưng lại mở ra con đường phục hồi chức năng kéo dài suốt 22 năm. Ngay cả khi đi lại khó khăn, ông vẫn tiếp tục quan tâm đến quốc sự, hình ảnh kiên cường của ông đã khắc sâu vào lòng người [^2][^5].
+1984, ngay khi sự nghiệp ở đỉnh cao và được xem là ứng viên tiềm năng kế vị tổng thống, Tôn Vận Tuấn bị xuất huyết não do quá lao công vụ. Căn bệnh này chấm dứt sự nghiệp chính trị của ông, nhưng mở ra con đường phục hồi chức năng kéo dài 22 năm. Dù di chuyển bất tiện, ông vẫn tiếp tục quan tâm quốc sự, hình ảnh kiên cường của ông thấm sâu vào lòng người [^2][^5].
 
-## Đánh giá lịch sử và suy ngẫm
+## Đánh giá lịch sử và sự phản tư
 
-Tôn Vận Toàn đại diện cho thời hoàng kim của "quản trị quốc gia bằng kỹ trị" tại Đài Loan. Ông xử lý chính trị bằng logic của một kỹ sư, nhấn mạnh vào dữ liệu, hiệu quả và quy hoạch dài hạn. Mặc dù làm việc dưới chế độ chuyên chế, nhưng sự kiên định với tính chuyên nghiệp và tinh thần trách nhiệm đối với nhân dân đã giúp ông vượt qua những rào cản chính trị, nhận được sự kính trọng phổ biến từ những người có lập trường khác nhau [^6][^8].
+Tôn Vận Tuấn đại diện cho "thời kỳ vàng" của "quan lại kỹ thuật trị quốc" tại Đài Loan. Ông dùng logic của kỹ sư để xử lý chính trị, nhấn mạnh dữ liệu, hiệu quả và quy hoạch dài hạn. Dù làm việc trong thể chế uy quyền, nhưng sự kiên trì với chuyên môn và trách nhiệm đối với nhân dân đã giúp ông vượt qua khe nứt chính trị, giành được sự tôn trọng phổ biến từ các phe phái khác nhau [^6][^8].
 
-Tuy nhiên, cùng với sự thay đổi của thời đại, cũng có các nhà sử học chỉ ra rằng việc thần thánh hóa quá mức chủ nghĩa anh hùng cá nhân có thể che lấp đi đóng góp của hàng vạn anh hùng vô danh vào thời điểm đó. Nhưng không thể phủ nhận rằng, trong những năm tháng biến động ấy, Tôn Vận Toàn thực sự đã dùng tầm nhìn và khí tiết của mình để thắp lên ánh sáng trên con đường tiến tới hiện đại hóa của Đài Loan [^9].
+Tuy nhiên, theo thời gian, cũng có học giả lịch sử chỉ ra rằng, việc thần thoại hóa quá mức chủ nghĩa anh hùng cá nhân có thể che lấp đóng góp của hàng vạn anh hùng vô danh thời bấy giờ. Nhưng không thể phủ nhận là, trong những năm tháng động loạn đó, Tôn Vận Tuấn thực sự đã dùng tầm nhìn và phong cốt của mình, thắp sáng ngọn đèn trên con đường dẫn đến hiện đại hóa cho Đài Loan [^9].
 
-## Đọc thêm
+## Mở rộng đọc
 
-- [Ngành công nghiệp bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Hiểu thêm về lộ trình phát triển công nghệ cao do Tôn Vận Toàn, Lý Quốc Đỉnh và ITRI thúc đẩy.
-- [Hệ thống giao thông Đài Loan](/vi/lifestyle/transportation-system) — Đối chiếu với tư duy xây dựng hạ tầng dưới sự quản trị của các quan chức kỹ trị sau chiến tranh và Mười đại công trình xây dựng.
+- [Ngành bán dẫn](/vi/technology/taiwan-semiconductor-industry) — Mở rộng hiểu biết về lộ trình ngành công nghệ cao do Tôn Vận Tuấn, Lý Quốc Đỉnh và Viện Nghiên cứu Công nghiệp (ITRI) thai sinh.
+- [Hệ thống giao thông Đài Loan](/vi/lifestyle/transportation-system) — Đối chiếu mười đại kiến thiết với tư duy cơ sở hạ tầng dưới sự trị lý của quan lại kỹ thuật sau chiến.
 
 ## Tài liệu tham khảo
 
-[^1]: [Wikipedia: Tôn Vận Toàn](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^1]: [Wikipedia: Tôn Vận Tuấn](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^2]: [Bảo tàng Kỷ niệm Khoa học - Nhân văn Tôn Vận Toàn: Về Tôn Vận Toàn](https://www.sysmm.org/about-sys.php) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^2]: [Bảo tàng Kỷ niệm Khoa học - Nhân văn Tôn Vận Tuấn: Về Tôn Vận Tuấn](https://www.sysmm.org/about-sys.php) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^3]: [Tạp chí天下 (天下雜誌): Dương Ái Lợi, "Truyện về Tôn Vận Toàn"](https://www.cw.com.tw/article/5104299) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^3]: [Tạp chí Thiên Hạ: Dương Ái Lệ 《Truyền Tôn Vận Tuấn》](https://www.cw.com.tw/article/5104299) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^4]: [Quỹ Học thuật Tôn Vận Toàn: Tiểu sử và tưởng niệm về cố Chính trị gia Tôn](https://sunyunsuan.org.tw/remembrance_5_01.php) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^4]: [Quỹ Học thuật Tôn Vận Tuấn: Cuộc đời và sự tưởng niệm của Tôn Tư Chính](https://sunyunsuan.org.tw/remembrance_5_01.php) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^5]: [Trung tâm Kiểm chứng Sự thật Đài Loan: Báo cáo kiểm chứng về "Bức thư Tôn Vận Toàn gửi con trai" lan truyền trên mạng](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^5]: [Trung tâm Kiểm chứng sự thật Taiwan: Báo cáo kiểm chứng về «Thư Tôn Vận Tuấn gửi con trai» được truyền trên mạng](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^6]: [Văn hóa Thiên hạ (天下文化): Cao Hy Quân, "Tôn Vận Toàn, chính trị gia mang tính cách kỹ sư đầu tiên của Đài Loan"](https://bookzone.cwgv.com.tw/article/30352) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^6]: [Văn hóa Thiên Hạ: Cao Hy Quân 《Tôn Vận Tuấn, chính trị gia đầu tiên của Taiwan mang tính cách kỹ sư》](https://bookzone.cwgv.com.tw/article/30352) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^7]: [Tạp chí tháng Taipower: Tổng giám đốc Tôn vĩnh cửu](https://service.taipower.com.tw/tpcjournal/article/6655) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^7]: [Tạp chí Điện lực Taiwan: Tôn Lão Tổng mãi mãi](https://service.taipower.com.tw/tpcjournal/article/6655) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^8]: [Tạp chí天下 (天下雜誌): Thời đại AI càng nên đọc lại về Tôn Vận Toàn](https://www.cw.com.tw/article/5140825) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^8]: [Tạp chí Thiên Hạ: Thời đại AI càng nên đọc lại Tôn Vận Tuấn](https://www.cw.com.tw/article/5140825) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^9]: [Đoàn thám hiểm ký ức Đài Loan: "Tôn Vận Toàn không để Đài Loan mất điện dù chỉ một ngày"? Hồi tưởng về những ký ức mất điện thực sự tại Đài Loan](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^9]: [Đội khám phá ký ức Taiwan: «Tôn Vận Tuấn không để Taiwan ngừng điện một ngày nào»? Nhớ lại ký ức thực tế về việc ngừng điện tại Taiwan](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^10]: [Makeout (方格子): Tôn Vận Toàn đã đi từ thời đại mất điện đến thời hoàng kim bán dẫn như thế nào](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^10]: [Phương Giao Tử: Làm thế nào Tôn Vận Tuấn đi từ kỷ nguyên ngừng điện đến thịnh thế bán dẫn](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
 
-[^11]: [PTS (公視): Buổi họp bữa sáng bảy người của Tôn Vận Toàn, kỳ tích kinh tế thúc đẩy chip bán dẫn TSMC](https://issues.ptsplus.tv/articles/11177/) — Cung cấp bối cảnh, dữ liệu hoặc diễn biến sự kiện liên quan đến bài viết này, làm căn cứ mô tả và kiểm chứng.
+[^11]: [Đài công cộng: Cuộc họp ăn sáng 7 người của Tôn Vận Tuấn, thai sinh kỳ tích kinh tế chip bán dẫn TSMC](https://issues.ptsplus.tv/articles/11177/) — Cung cấp bối cảnh, dữ liệu hoặc ngữ cảnh sự kiện liên quan đến bài viết này, làm cơ sở cho việc trình bày và xác minh mục.
