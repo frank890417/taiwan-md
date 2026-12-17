@@ -1,14 +1,14 @@
 ---
-title: 'Taiwán: Antes de llegar a Taipéi, Taiwán recibió una tumba sin nombre'
-description: 'En 1949, el buque Taiwán zarpó de Shanghái con destino a Taipéi, hundándose en las aguas de Zhoushan; su legado no es solo un naufragio, sino también la cuestión de cómo la llegada de los inmigrantes, el recuerdo de los familiares y la conmemoración pública se arraigan en Taiwán.'
+title: 'El Talapín: Antes de llegar a Keelung, Taiwán recibió una tumba sin nombre'
+description: 'El 27 de enero de 1949, el barco Talapín partió de Shanghái con destino a Keelung y colisionó con el Jianyuan cerca del archipiélago de Zhoushan durante la noche. Los registros oficiales de la ciudad de Keelung registraron 932 víctimas mortales y solo poco más de 50 supervivientes. En 1950, un comité de familiares de las víctimas erigió un monumento en el punto final del trayecto; posteriormente, la estela fue trasladada a una zona militar. En 2017, la ciudad de Keelung promovió la reforestación y embellecimiento de los alrededores, y en marzo de 2018 se completó un parque urbano, permitiendo que el monumento conmemorativo saliera del recinto militar para abrirse al público. El estreno de la película "The Wasted Dream" de John Woo en 2014 volvió a poner este incidente en el foco de atención pública.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    'Taiwán',
-    'Taipéi',
-    'historia de la migración',
-    'naufragio',
+    'Talapín',
+    'Keelung',
+    'Historia de la inmigración',
+    'Naufragio',
     'Taiwán de posguerra',
   ]
 subcategory: '戰後與威權'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-11T05:16:14+08:00'
+translatedAt: '2026-12-17T01:09:52.912735+00:00'
 ---
 
 El 27 de enero de 1949, el buque Taiwán zarpó de Shanghái con destino a Taipéi. Esa misma noche, chocó cerca de las islas Zhoushan con el buque Jianyuan. Los registros oficiales de la ciudad de Taipéi registran 932 fallecidos, de los cuales solo sobrevivieron más de 50. [^1]

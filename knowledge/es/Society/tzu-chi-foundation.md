@@ -1,10 +1,9 @@
 ---
-title: 'Tzu Chi: De cinco chinos en Hualien a la escena de desastres global'
-description: 'Un grupo de amas de casa que ahorraba cinco chinos diarios, ¿cómo se convirtió en Hualien en una red de salud, educación y ayuda internacional? La historia de Tzu Chi es también la historia de Taiwán transformando creencias religiosas en acción pública.'
+title: 'Tzu Chi: De los cinco centavos en Hualien a las escenas de desastres globales'
+description: 'En 1966, la maestra Cheng Yen y 30 amas de casa fundaron la Asociación de Benevolencia Tzu Chi en Hualien con donaciones diarias de cinco centavos en tubos de bambú, comenzando su labor con la ayuda a los pobres. En 1983 se inició la construcción del Hospital Tzu Chi de Hualien y entró en funcionamiento en 1987, implementando un sistema sin depósitos de garantía para hospitalización, lo que posteriormente impulsó a las autoridades sanitarias a ordenar la abolición de dicho sistema en todos los grandes hospitales. Tras el ciclón en Bangladesh en 1991, iniciaron sus operaciones de rescate de emergencia en el extranjero; ante el terremoto de Hualien en 2024, se puede evaluar cómo su red habitual de voluntarios se transforma en capacidad de respuesta ante desastres.'
 date: 2026-08-17
 category: 'Society'
-tags:
-  ['Tzu Chi', 'Venerable Master Cheng Yen', 'voluntarios', 'ayuda en desastres']
+tags: ['Tzu Chi', 'Maestra Cheng Yen', 'Voluntarios', 'Ayuda en desastres']
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/慈濟.md'
-sourceCommitSha: '6c39d5c4a'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:c31283732f5c82a4'
 sourceBodyHash: 'sha256:95652e4e6a2b2202'
-translatedAt: '2026-09-11T13:38:45+08:00'
+translatedAt: '2026-12-17T01:18:19.322944+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 1966, la Venerable Master Cheng Yen fundó la Asociación de Beneficencia Tzu Chi de la Escuela Budista en Hualien; los primeros fondos provenían de los cinco chinos que las amas de casa ahorraban cada día. [^1] Esta organización, que comenzó con la ayuda a los pobres, luego expandió sus servicios a hospitales, escuelas, ayuda internacional en desastres y protección ambiental; la investigación del terremoto de Hualien de 2024 muestra cómo transformó su red de voluntarios habituales en capacidad de respuesta ante desastres. [^2] [^8]

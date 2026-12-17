@@ -1,12 +1,12 @@
 ---
-title: 'Heimsong Soda y Seven-Up: de ser considerados productos de "tercera clase" a desafiar al imperio de la Coca-Cola'
-description: 'Esta no es una simple bebida carbonatada, sino la historia de supervivencia del capital nacional taiwanés que, entre el control de la era colonial japonesa y las olas de la globalización, logró salir adelante gracias a sus activos y su espíritu de superación.'
+title: 'Blacklist Soda y Seven-Up: de ser consideradas productos de «tercera clase» a derrotar al imperio de la cola'
+description: 'En 1924, Zhang Wenqi, de 22 años, compró la fábrica «Nikoneko», productora de refrescos con canicas, cerca de la estación trasera de Taipéi, y fundó la Cámara Comercial Jinxin en 1925. Durante el periodo de control de las cooperativas durante la ocupación japonesa en 1938, la fábrica Zhonglun fue designada como la «Octava Fábrica». Tras la reforma monetaria de 1949, donde «40,000 antiguos dólares taiwaneses equivalían a 1 nuevo dólar taiwanés», los activos de Blacklist de 680,000 antiguos dólares taiwaneses se redujeron a solo NT$17. En 1950 se lanzó Blacklist Seven-Up; en 1984, debido al incidente del safrol, se realizó una retirada total y un cambio de fórmula; en 1988, el anuncio con la canción «Mi futuro no es un sueño» de Chang Yu-sheng se convirtió en un recuerdo colectivo, y en 2025 celebrará su centenario.'
 date: 2026-04-16
 category: 'Food'
 tags:
   [
-    'Heimsong Soda',
-    'Heimsong Seven-Up',
+    'Blacklist Soda',
+    'Blacklist Seven-Up',
     'Marca taiwanesa',
     'Cultura gastronómica',
     'Chang Yu-sheng',
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-05T04:10:25.472123+00:00'
+translatedAt: '2026-12-17T01:41:33.647189+00:00'
 ---
 
 > **Panorama en 30 segundos:**

@@ -1,15 +1,15 @@
 ---
-title: 'Cuerno de Buey: el accidente en el avión y el alma de la panadería china en el croissant taiwanés'
-description: 'El cuerno de buey de Sanxia no proviene de Francia, sino de un inesperado encuentro en un avión entre un panadero chino y el pan filipino, que finalmente evolucionó en un dulce typhoon que sostiene la memoria olfativa de Sanxia.'
+title: 'Cuernos de Oro: Un accidente en un avión y el croissant al estilo taiwanés con alma de galleta de masa quebrada'
+description: 'Los Cuernos de Oro de Sanxia no son una variante del croissant francés. Luo Fu-qing, maestro pastelero de la panadería Fumeixuan fundada en 1958, probó un pan filipino denso y masticable durante un viaje. Al regresar a Sanxia, combinó las técnicas de capas de los pasteles lunares chinos y las galletas de masa quebrada para crear este snack de estilo "robusto". Durante décadas fue solo un dulce local para los residentes de Sanxia, hasta que la renovación y comercialización turística de la calle antigua de Sanxia a principios de la década de 2000, junto con una gran cobertura mediática en 2001, lo convirtieron en un producto emblemático estrechamente vinculado a Sanxia.'
 date: 2026-04-21
 category: 'Food'
 tags:
   [
     'Sanxia',
-    'Cuerno de Buey',
-    'Lo Fucheng',
-    'Regalo',
-    'Comida callejera de Taiwán',
+    'Cuernos de Oro',
+    'Luo Fu-qing',
+    'Regalo típico',
+    'Snacks taiwaneses',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/金牛角.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e6c1c2c1757905c0'
 sourceBodyHash: 'sha256:97ba5602057c57dc'
-translatedAt: '2026-11-05T05:03:46.785049+00:00'
+translatedAt: '2026-12-17T01:44:25.058737+00:00'
 ---
 
 > **Resumen de 30 segundos:** El cuerno de buey de Sanxia, este regalo famoso en toda Taiwán, tiene una historia mucho más interesante de lo que imaginas. No proviene de Europa, sino de un panadero chino **Lo Fucheng** que, durante un viaje en avión, se dejó inspirar por el "pan filipino", y al regresar a Taiwán combinó la técnica china de fabricación de pasteles para mejorarlo. Su textura única de "estilo duro" proviene de presionar repetidamente la masa y hornear con mucha mantequilla, reflejando la búsqueda de alimentos sustanciales y satisfactorios de los primeros taiwaneses. Desde un pequeño bocado en el callejón hasta un producto local famoso, el cuerno de buey no solo es un recuerdo del paladar, sino también un reflejo de la cultura y el desarrollo comercial locales de Sanxia, levantando la estructura única de esta pequeña ciudad.

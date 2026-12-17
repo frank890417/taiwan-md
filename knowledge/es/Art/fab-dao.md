@@ -1,17 +1,17 @@
 ---
-title: 'El motor perpetuo de la donación: El experimento social de FAB DAO y el Proyecto Baiyue'
-description: 'Cómo un médico renunciante abrió una nueva imaginación del bien público en Taiwán con una bandera de "puntos de presión". FAB DAO y el Proyecto Baiyue redefinen la esencia de la donación: coleccionar es donar, el arte es acción social.'
+title: 'Máquina perpetua de donaciones: FAB DAO y el experimento social del Proyecto Cien Cimas'
+description: 'En 2022, el médico dimitido Huang Dou-ni y el artista de nuevos medios radicado en Nueva York, Wu Che-yu, cofundaron FAB DAO (Banco de Arte de Formosa), y en medio del estallido de la burbuja de los NFT, intentaron convertir el arte en acción social mediante el concepto de «coleccionar es donar». Su «Proyecto Cien Cimas» emitió 10.101 NFT de arte generativo, divididos en 10.000 de la serie «% Wanluan», 100 de la serie «% Cien Cimas» y la no venal «% Primera Línea», destinando del 20 % al 45 % de los fondos como capital de adquisición pública. En 2022, el proyecto se presentó en el Festival de Arte Electrónico de Linz, mostrando al mundo el experimento de Taiwán en innovación social Web3.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'NFT',
-    'arte blockchain',
-    'innovación social',
-    'caridad',
-    'arte generativo',
-    'figuras prominentes de Taiwán',
-    'arte digital',
+    'Arte blockchain',
+    'Innovación social',
+    'Beneficencia',
+    'Arte generativo',
+    'Cien Cimas de Taiwán',
+    'Arte digital',
   ]
 subcategory: 'digital-art'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T00:42:49+08:00'
+translatedAt: '2026-12-17T01:39:32.925199+00:00'
 ---
 
 # El motor perpetuo de la donación: El experimento social de FAB DAO y el Proyecto Baiyue

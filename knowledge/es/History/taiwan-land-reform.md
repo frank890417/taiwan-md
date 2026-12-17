@@ -1,15 +1,15 @@
 ---
-title: 'Reforma agraria en Taiwán: los campesinos obtienen la tierra, pero la de los terratenientes se convierte en otro tipo de capital'
-description: 'La reforma agraria en tres fases de la década de 1950 convirtió a los arrendatarios en agricultores propietarios, integrando también las controversias sobre la compensación a los terratenientes, las tierras en copropiedad y el giro del capital agrícola hacia la industria en el punto de partida del despegue económico de Taiwán.'
+title: 'Reforma agraria en Taiwán: los agricultores obtuvieron la tierra, pero las tierras de los terratenientes se convirtieron en otro tipo de capital'
+description: "La reforma agraria de la década de 1950 constó de tres acciones consecutivas: en 1949, la reducción del alquiler al 37.5% fijó el límite del canon de arrendamiento basado en la cosecha; a partir de 1951, se inició la distribución de tierras públicas; y en 1953 se impulsó el programa 'la tierra para quien la trabaja'. La proporción de hogares de aparceros descendió del 38.7% aproximadamente en 1948 al 12.61% en 1965; entre 1948 y 1952, la producción de arroz integral aumentó cerca de un 47%. La distribución de tierras públicas permitió que, para 1964, unos 233,531 hogares de aparceros obtuvieran 108,881.3 hectáreas de tierras agrícolas; el programa 'la tierra para quien la trabaja' expropió aproximadamente 139,249.5 hectáreas de tierras arrendadas para revenderlas a 194,823 hogares de aparceros, mientras que los terratenientes recibieron bonos de tierras y acciones de empresas estatales como compensación."
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
 tags:
   [
-    'Reforma agraria',
-    'Agricultores con tierra',
-    'Zona rural',
-    'Milagro económico',
+    'reforma agraria',
+    'la tierra para quien la trabaja',
+    'zona rural',
+    'milagro económico',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +18,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-11T16:39:21+08:00'
+translatedAt: '2026-12-17T01:12:47.620321+00:00'
 ---
 
 # Reforma agraria en Taiwán: los campesinos obtienen la tierra, pero la de los terratenientes se convierte en otro tipo de capital

@@ -1,15 +1,15 @@
 ---
-title: 'HTC: Del pionero de Android al camino de la transformación en VR'
-description: 'Fundada por Wang Xuehong en 1997, fabricó el primer teléfono Android del mundo; su cotización superó los mil dólares en 2011, superando a Nokia. Tras el fracaso en el mercado de teléfonos inteligentes, en 2015 se enfocó en VR con VIVE, redefiniendo la industria de la realidad virtual'
+title: 'HTC: De pionero de Android a la transformación hacia la realidad virtual'
+description: 'En 1997, Wang Xuehong, Chou Yung-ming y Zhu Huotu fundaron HTC, originalmente llamada High Tech Computer Corporation. La empresa salió a bolsa en 2002 y, en sus inicios, fabricaba dispositivos Windows CE para marcas como Compaq y HP, lanzando su propia marca en 2006. En octubre de 2008, presentó el G1 con T-Mobile, el primer smartphone Android del mundo. En 2011, HTC alcanzó 43 millones de unidades enviadas globalmente con una cuota de mercado del 8,8%, ocupando el cuarto lugar mundial; su precio por acción superó los mil dólares y su capitalización bursátil excedió el NT$1 billón. En 2015, la empresa se orientó hacia la realidad virtual y en abril de 2016 lanzó HTC VIVE, posicionándose junto a Oculus y PlayStation VR como una de las tres grandes plataformas de RV. En 2024, el beneficio por acción fue de NT$7,21, superando ampliamente las expectativas del mercado.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Economía',
-    'Empresas',
-    'Industria tecnológica',
-    'VR',
-    'Teléfonos inteligentes',
+    'Empresa',
+    'Sector tecnológico',
+    'RV',
+    'Smartphone',
     'Innovación',
   ]
 subcategory: '企業列傳'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-16T11:57:28+08:00'
+translatedAt: '2026-12-17T01:28:49.285880+00:00'
 ---
 
 > **Resumen de 30 segundos**

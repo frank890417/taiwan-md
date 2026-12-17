@@ -1,18 +1,18 @@
 ---
 title: 'Historia de la literatura taiwanesa'
-description: 'Desde el cuestionamiento de «¿existe la literatura en Taiwán?» hasta el primer premio de Yang Kui en Japón; desde la represión lingüística hasta el resurgimiento de múltiples voces: una epopeya de cuatrocientos años sobre cómo las voces buscaron palabras y las palabras buscaron un hogar'
+description: 'En 1934, "El repartidor de periódicos" de Yang Kui ganó el segundo premio (el primero quedó desierto) en la "Crítica Literaria" de Tokio, siendo la primera vez que un escritor taiwanés recibía un premio en el mundo literario japonés. Durante la ocupación japonesa, en la década de 1920 estalló la polémica entre la literatura nueva y la antigua; Lai He es venerado como el "Padre de la nueva literatura taiwanesa" por obras como la novela en lengua vernácula "Escena bulliciosa". En 1977, la polémica sobre la literatura nativista desató la mayor tormenta política en el ámbito literario; en 1987, el levantamiento de la ley marcial coincidió con la publicación de "Esquema de la historia de la literatura taiwanesa" de Ye Shitao, que reivindicó la literatura taiwanesa. Actualmente, la Red de Literatura Taiwanesa recopila datos de aproximadamente 2.500 escritores.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'literatura',
-    'historia',
-    'cultura',
+    'Literatura',
+    'Historia',
+    'Cultura',
     'Lai He',
     'Bai Xianyong',
-    'literatura indígena',
-    'literatura local',
-    'debates literarios',
+    'Literatura indígena',
+    'Literatura nativista',
+    'Polémica literaria',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-15T02:46:31.594306+00:00'
+translatedAt: '2026-12-17T01:04:41.859064+00:00'
 ---
 
 # Historia de la literatura taiwanesa

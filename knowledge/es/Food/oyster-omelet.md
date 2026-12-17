@@ -1,37 +1,37 @@
 ---
-title: 'Tortilla de ostras: historia de su evolución culinaria de la pobreza a la comida nacional'
-description: 'Un platillo callejero taiwanés nacido de la escasez de alimentos, cómo evolucionó desde el "jiān chuí" (tortilla frita) de la era de Koxinga hasta convertirse en la comida nacional que hoy cautiva dentro y fuera de Taiwán, y los secretos de salsa y pasta de almidón que esconde tras de sí.'
+title: 'Oyster Omelet: La evolución del sabor, de la pobreza a la comida nacional'
+description: 'La leyenda sobre el origen de la tortilla de ostra se remonta a 1661, durante el asedio de Koxinga a la Fortaleza de Zeelandia, cuando debido a la escasez de alimentos se mezcló masa de batata con ostras para crear un sustituto alimenticio. Tras el gobierno de Koxinga en Taiwán, las ostras se incluyeron en los impuestos bajo el nombre de "impuesto del ostión". La masa se prepara con una proporción aproximada de 1:2 de harina de batata y almidón de maíz; en el norte se suele usar pak choi, mientras que en Tainan se mantiene la tradición de usar brotes de soja. Un ejemplo de su trascendencia es la marca de chips de ostra Huayuan lanzada en 1986, que ha permanecido en el mercado durante 40 años con ventas anuales que alcanzan los NT$120 millones de paquetes, superando los diez millones de paquetes en su mes de mayor éxito.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'Tortilla de ostras',
-    'Comida callejera taiwanesa',
-    'Historia',
-    'Gastronomía',
-    'Cultura',
+    'tortilla de ostra',
+    'comida callejera taiwanesa',
+    'historia',
+    'gastronomía',
+    'cultura',
     'Koxinga',
-    'Pasta de almidón',
-    'Salsa',
-    'Papas fritas Hua Yuan',
+    'masa espesa',
+    'salsa',
+    'chips Huayuan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-05T03:58:13.233408+00:00'
+translatedAt: '2026-12-17T01:21:05.899861+00:00'
 ---
 
 > **Panorama en 30 segundos**

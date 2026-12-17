@@ -1,29 +1,29 @@
 ---
-title: 'Alishan: el bosque del imperio y la montaña de Uongʉ Yatauyungana'
-description: 'El 17 de abril de 1954, la élite tsou Uongʉ Yatauyungana (Kao Yi-sheng) fue fusilada en el campo de ejecución de Ankang. La cordillera de Alishan, conocida como destino turístico, es en realidad una montaña de memoria reescrita sucesivamente por dos imperios.'
+title: 'Alishan: El bosque del imperio y la montaña de Kao I-sheng'
+description: 'En 1919, el forestal japonés Kawai Tetsutaro regresó a Alishan y, al ver que los cipreses milenarios habían sido talados por completo, escribió un poema de arrepentimiento y nombró el lugar como "Mianyue". Durante el período del dominio japonés, las tres grandes explotaciones forestales estatales de Alishan, Taipingshan y Baxianshan talaron 18,432 hectáreas entre 1912 y 1945; tras la guerra, entre 1946 y 1990, el área talada superó las 340,000 hectáreas, lo que representa 6.7 veces la cantidad de la era japonesa. El 17 de abril de 1954, Kao I-sheng, un líder de la etnia Tsou y el primer jefe de la villa de Alishan, fue ejecutado por fusilamiento en la ejecución de Ankeng; el 17 de abril de 2021 se inauguró en Alishan el Monumento a las Víctimas Indígenas del Terror Blanco.'
 date: 2026-04-05
-category: History
-subcategory: '戰後與威權'
+category: 'History'
 tags:
   [
     'Alishan',
-    'Uongʉ Yatauyungana',
-    'Pueblo tsou',
+    'Kao I-sheng',
+    'Etnia Tsou',
     'Pueblos indígenas',
     'Terror Blanco',
-    'Período colonial japonés',
+    'Período del dominio japonés',
     'Ferrocarril forestal',
-    'Kawai Buntarō',
+    'Kawai Tetsutaro',
   ]
+subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c5'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-05-01T22:19:10+08:00'
+translatedAt: '2026-12-17T01:36:08.654321+00:00'
 ---
 
 > **Panorama en 30 segundos:** La mayoría sabe que Alishan es el lugar para ver el amanecer. Pocos saben que el 17 de abril de 1954, a las dos y media de la tarde, Uongʉ Yatauyungana (Kao Yi-sheng), primer alcalde del municipio de Alishan y élite tsou conocido como «el Nietzsche de la montaña», fue fusilado en el campo de ejecución de Ankang, Xindian; y que 35 años antes, en esa misma montaña, el forestal japonés Kawai Buntarō regresó y encontró que los milenarios cipreses habían sido talados por completo, escribiendo un poema de arrependimiento que decía: «El hacha entró en la verde ladera». El alma de Alishan no está en los árboles sagrados, ni en el amanecer ni en los cerezos, sino en la memoria que dos imperios reescritieron sucesivamente.
