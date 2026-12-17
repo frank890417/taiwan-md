@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T02:55:27+08:00",
-    "zhCommitHead": "6a74aea3c2",
+    "lastUpdated": "2026-12-18T03:35:11+08:00",
+    "zhCommitHead": "837911d78f",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,26 +20,26 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 3,
         "metadata_stale": 25,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1225,
+        "fresh": 1226,
         "stale": 4,
         "metadata_stale": 70,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1255,
+        "fresh": 1256,
         "stale": 5,
         "metadata_stale": 42,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "es": {
@@ -76,26 +76,26 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1260,
+        "fresh": 1261,
         "stale": 4,
         "metadata_stale": 36,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1212,
+        "fresh": 1213,
         "stale": 23,
         "metadata_stale": 64,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1248,
+        "fresh": 1249,
         "stale": 7,
         "metadata_stale": 45,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "ru": {
@@ -14891,13 +14891,52 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 34342,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 67881,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 46517,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -33446,8 +33485,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "837911d7",
+          "translationLastModified": "2026-12-18T02:55:28+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 34916,
@@ -61017,13 +61056,52 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:15+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 29793,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 34858,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 34066,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -84392,8 +84470,8 @@
           "sourceContentHash": "sha256:5443f5407cdebdb8",
           "sourceBodyHash": "sha256:70e1d7c510392207",
           "translatedAt": "2026-12-18T00:49:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "837911d7",
+          "translationLastModified": "2026-12-18T02:55:28+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 42016,
