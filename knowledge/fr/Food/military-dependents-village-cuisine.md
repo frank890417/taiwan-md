@@ -1,14 +1,14 @@
 ---
-title: "La cuisine des villages d'officiers de Taïwan"
-description: "Le grand déplacement de 1949 a apporté les saveurs de toutes les provinces, des cuisines derrière les clôtures de bambou aux saveurs préservées après la démolition des villages d'officiers"
+title: 'Cuisine des villages militaires de Taïwan'
+description: "Une saveur taïwanaise née de la mixité derrière les clôtures de bambou. Autour de 1949, environ 1,2 million de militaires et civils ont migré vers Taïwan, dont des centaines de milliers se sont installés dans des villages militaires. Les saveurs du Shandong, du Sichuan et du Jiangzhe se sont entrechoquées au sein d'une même communauté, donnant naissance à une cuisine de village militaire qu'aucune province unique ne peut revendiquer. Selon les recherches de Lu Yao-dong, le bœuf braisé de style sichuanais trouve son origine à Taïwan, avec la plus ancienne boutique de nouilles de style sichuanais ayant ouvert ses portes en 1962 à Gangshan, Kaohsiung. En 1996, les nouvelles réglementations d'urbanisme ont accéléré la disparition physique des villages militaires, faisant du Four Four South Village un monument gustatif. Cette image complète doit refléter la nostalgie des familles de militaires ayant migré, l'acceptation par la société locale et l'évolution de l'identité de la deuxième génération, plutôt qu'un simple modèle de « saveur des provinces extérieures »."
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    "cuisine des villages d'officiers",
-    'cuisine de province',
-    'nouilles à la bœuf',
-    'grand déplacement',
+    'cuisine des villages militaires',
+    'cuisine des provinces extérieures',
+    'nouilles au bœuf',
+    'le grand exode',
     'clôture de bambou',
   ]
 subcategory: '族群飲食'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:29+08:00'
+translatedAt: '2026-12-16T22:58:29.904290+00:00'
 ---
 
 # La cuisine des villages d'officiers de Taïwan

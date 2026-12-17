@@ -1,25 +1,25 @@
 ---
-title: 'La culture des marchés nocturnes de Taïwan'
-description: '164 marchés nocturnes gérés, Taïnan comptant en moyenne 38 000 habitants pour un marché nocturne, des ruelles aux attractions touristiques internationales'
+title: 'Culture des marchés de nuit'
+description: "Un reflet de la vie quotidienne à Taïwan, en 2023 l'île comptait 164 marchés de nuit répertoriés, dont 49 rien qu'à Tainan, soit en moyenne un marché de nuit pour 38 000 habitants. En remontant au marché de nuit aux lampes à pétrole de Dadaocheng sous la dynastie Qing, l'histoire s'étend sur 150 ans. En 1987, le marché de nuit de Liuhe à Kaohsiung est devenu le premier marché de nuit touristique planifié par le gouvernement à Taïwan. Un bol d'omelette aux huîtres à NT$50 relie l'industrie de l'élevage d'huîtres, qui produit environ 20 000 tonnes par an, dont un tiers alimente les marchés de nuit ; les takoyaki japonais ont été adaptés à la mode taïwanaise à Fengjia, et le thé au lait aux perles est quant à lui une invention purement taïwanaise. Les marchés de nuit ne sont pas seulement des lieux pour manger, ils sont la meilleure preuve du soft power de Taïwan."
 date: 2026-03-21
 category: 'Food'
 tags:
-  ['marchés nocturnes', 'street-food', 'culture', 'tourisme', 'vie populaire']
+  ['Marché de nuit', 'Street food', 'Culture', 'Tourisme', 'Vie quotidienne']
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 image: '/article-images/food/shilin-night-market-crowd-2015.webp'
-imageAlt: 'Foule au marché nocturne de Shilin'
+imageAlt: 'Foule au marché de nuit de Shilin'
 imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-22T04:48:28+08:00'
+translatedAt: '2026-12-16T22:47:14.076352+00:00'
 ---
 
 # La culture des marchés nocturnes de Taïwan

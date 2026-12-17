@@ -1,15 +1,15 @@
 ---
 title: 'La culture végétarienne de Taïwan'
-description: "La proportion de végétariens à Taïwan se classe parmi les trois premières au monde, évolution culturelle de la tradition bouddhique à l'innovation moderne des ingrédients végétariens"
+description: 'La population végétarienne se classe parmi les trois premières au monde, Taïwan a transformé les préceptes bouddhistes en quotidien. Environ 13 à 14 % de la population est végétarienne, soit plus de 3 millions de personnes. Après 1949, l’arrivée de moines à Taïwan et la promotion de Tzu Chi ont posé les bases religieuses. On compte environ 6 000 restaurants végétariens à Taïwan, et CNN a classé Taipei parmi les dix villes les plus accueillantes pour les végétariens au monde. Des protéines de soja aux protéines de pois et de champignons, les substituts de viande imitent la viande, ce qui est un point fort de Taïwan. Uni-President, I-Mei et Songzhen exportent vers la Chine et l’Asie du Sud-Est. Le guide Michelin Taipei recommande plusieurs restaurants végétariens. La santé et l’environnement reprennent le flambeau des motivations religieuses — après la commercialisation de la viande artificielle, Taïwan devra-t-elle se positionner comme exportateur de technologie ou comme marché récepteur ?'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'végétarisme',
-    'bouddhisme',
-    'ingrédients végétariens',
+    'Végétarisme',
+    'Bouddhisme',
+    'Produits végétariens',
     'Tzu Chi',
-    'restaurants végétariens',
+    'Restaurants végétariens',
   ]
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-23T22:11:52+08:00'
+translatedAt: '2026-12-16T23:11:15.003571+00:00'
 ---
 
 # La culture végétarienne de Taïwan

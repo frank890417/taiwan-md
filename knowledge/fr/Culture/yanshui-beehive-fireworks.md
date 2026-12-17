@@ -1,14 +1,14 @@
 ---
-title: 'Salteng Fengpao : Comment une ville de canons a ancré la mémoire de la peste dans les rues de Salteng'
-description: "Le Salteng Fengpao n'est pas seulement un spectacle pyrotechnique de la nuit du Yuanxiao, mais un folklore taïwanais soutenu par la foi en Guan Di, l'artisanat des cités-canon, la collaboration locale et la sécurité publique."
+title: "Yanshui Beehive Fireworks : comment une ville de feux d'artifice a préservé le souvenir d'une épidémie dans les rues de Yanshui"
+description: "Tradition du premier mois lunaire à Tainan, les feux d'artifice de Yanshui sont célèbres pour leur procession de l'Empereur Guan, le rituel « Li Beehive Fireworks » et le tir simultané de milliers de fusées. Parmi les quatre théories locales sur son origine, celle de l'accueil de l'Empereur Guan en 1885 pour chasser l'épidémie est la plus acceptée, bien que les autorités ne considèrent pas les légendes comme des faits établis. La forme actuelle s'est stabilisée après 1936, le statut de « ville de feux d'artifice » est apparu en 1980 et l'événement a été inscrit au patrimoine folklorique en 2008. Des savoir-faire artisanaux familiaux aux équipes professionnelles, ce spectacle de feu fait face à des défis de transmission technique, de sécurité des rassemblements et de pollution de l'air ; là où les touristes voient la puissance du feu, les résidents protègent avant tout le respect des traditions."
 date: 2026-08-21
 category: 'Culture'
 tags:
   [
-    'Salteng Fengpao',
-    'Festival Yuanxiao',
+    "Feux d'artifice de Yanshui",
+    'Fête des Lanternes',
     'Folklore',
-    'Foi en Guan Di',
+    "Culte de l'Empereur Guan",
     'Tainan',
   ]
 subcategory: '宗教與民俗'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/鹽水蜂炮.md'
-sourceCommitSha: '998b8bdb1'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:2cedbbfcbfc952b5'
 sourceBodyHash: 'sha256:d7c1a96e25224b11'
-translatedAt: '2026-09-11T05:08:03+08:00'
+translatedAt: '2026-12-16T23:06:22.844919+00:00'
 ---
 
 [Image : Le Salteng Fengpao se déploie vers la foule dans la nuit ; on peut voir au premier plan des participants équipés de protections. Intégré au fichier Markdown]
