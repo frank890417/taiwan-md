@@ -1,9 +1,9 @@
 ---
-title: 'Chu Ca Lượng: Từ sân khấu ca nhạc đến "ông hoàng" phim Tết tiếng Đài'
-description: 'Chu Ca Lượng (1946–2017, tên thật là Tạ Tân Đạt) sinh ra tại Tả Doanh, Cao Hùng, 14 tuổi rời nhà gia nhập đoàn hát, 31 tuổi đứng trên sân khấu phòng trà Sapphire, những năm 1980 nổi tiếng khắp Đài Loan qua các băng video "Chu Ca Lượng ca sảnh tú". Năm 1993 ông bỏ trốn vì nợ cờ bạc và ẩn mình mười năm, đến năm 2009 tái xuất với câu thoại "đi nước ngoài tu nghiệp", năm sau giành giải Người dẫn chương trình giải trí tại Giải Kim Chung, những năm cuối đời luôn ra mắt phim Tết mỗi dịp Xuân tiết.'
+title: 'Chu Ca Lượng'
+description: 'Người dẫn chương trình giải trí tiếng Đài xuất thân từ các đoàn kịch, năm 14 tuổi rời Tả Doanh, Cao Hùng để gia nhập Tân Kịch Đoàn. Năm 31 tuổi, ông chính thức ra mắt với vai trò người dẫn chương trình thay thế tại Đại ca đình Sapphire. Ông cùng Trương Phỉ và Hình Phong được mệnh danh là "Nam Chu Bắc Trương Trung Hình Phong". Vào thập niên 1980, ông trở nên nổi tiếng khắp Đài Loan nhờ các băng video "Chu Ca Lượng Ca Đình Tú". Năm 1993, do nợ cờ bạc nên ông phải bỏ trốn và sống ẩn dật trong mười năm. Đến năm 2009, ông tái xuất với câu nói "đi nước ngoài tu nghiệp", và ngay năm sau đó đã giành giải Người dẫn chương trình giải trí tại Giải thưởng Kim Chung với chương trình "Chu Ca Hội Xã". Những năm cuối đời, các bộ phim chúc Tết dịp Lễ hội mùa xuân của ông liên tục đạt doanh thu vượt mốc 100 triệu Đài Tân tệ. Từ thời đại băng video, giải thưởng Kim Chung cho đến điện ảnh Tết, ông luôn là gương mặt được khán giả đón nhận qua ba thời đại.'
 date: 2026-03-19
 category: 'People'
-tags: ['Chu Ca Lượng', 'sân khấu ca nhạc', 'hài kịch', 'giải trí', 'tiếng Đài']
+tags: ['Chu Ca Lượng', 'Show diễn', 'Hài kịch', 'Giải trí', 'Tiếng Đài']
 subcategory: '數位與媒體'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/豬哥亮.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:207c26e5b764aafa'
 sourceBodyHash: 'sha256:e8b115a1f996f620'
-translatedAt: '2026-10-23T02:24:46+08:00'
+translatedAt: '2026-12-16T23:12:58.170357+00:00'
 ---
 
 # Chu Ca Lượng: Từ sân khấu phòng trà đến "ông hoàng" phim Tết tiếng Đài

@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-17T08:55:19+08:00",
-    "zhCommitHead": "9acc137066",
+    "lastUpdated": "2026-12-17T08:55:39+08:00",
+    "zhCommitHead": "27ceed407c",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1311,
-        "fresh": 1281,
+        "fresh": 1282,
         "stale": 9,
         "metadata_stale": 8,
-        "missing": 13,
+        "missing": 12,
         "orphan": 0
       },
       "fr": {
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1311,
-        "fresh": 1234,
+        "fresh": 1235,
         "stale": 21,
         "metadata_stale": 42,
-        "missing": 14,
+        "missing": 13,
         "orphan": 0
       },
       "ar": {
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1311,
-        "fresh": 1269,
+        "fresh": 1271,
         "stale": 5,
         "metadata_stale": 20,
-        "missing": 17,
+        "missing": 15,
         "orphan": 0
       },
       "de": {
@@ -22756,7 +22756,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/sanhua-cotton.md",
+          "translatedFrom": "Economy/三花棉業.md",
+          "sourceCommitSha": "5007e86be1",
+          "sourceContentHash": "sha256:0ec65a464dbd930b",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-17T03:48:58+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 47687,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/sanhua-cotton.md",
@@ -39739,7 +39752,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Technology/taide.md",
+          "translatedFrom": "Technology/TAIDE.md",
+          "sourceCommitSha": "335e1f28d6",
+          "sourceContentHash": "sha256:68ab6c709395c55e",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-17T03:58:55+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 48135,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/taide.md",
@@ -39758,7 +39784,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Technology/taide.md",
+          "translatedFrom": "Technology/TAIDE.md",
+          "sourceCommitSha": "335e1f28d6c7",
+          "sourceContentHash": "sha256:68ab6c709395c55e",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-17T02:18:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 34416,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/taide.md",
@@ -42938,7 +42977,7 @@
           "status": "stale",
           "reason": "body-drift",
           "commitsBehind": 1,
-          "diffSummary": "+3 -1"
+          "diffSummary": "+4 -2"
         },
         "pt": {
           "path": "pt/Art/taiwanese-literature-during-japanese-rule.md",
@@ -48933,7 +48972,7 @@
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
           "commitsBehind": 1,
-          "diffSummary": "+2 -0"
+          "diffSummary": "+3 -1"
         },
         "es": {
           "path": "es/Art/history-of-taiwanese-literature.md",
@@ -165020,8 +165059,8 @@
           "sourceContentHash": "sha256:29ee16f25cde68b4",
           "sourceBodyHash": "sha256:fa9994749dd8a224",
           "translatedAt": "2026-12-17T04:57:53+08:00",
-          "translationLastCommit": "24f43b35",
-          "translationLastModified": "2026-12-17T03:40:23+08:00",
+          "translationLastCommit": "94426c71",
+          "translationLastModified": "2026-12-17T08:55:20+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 23394,
@@ -170952,7 +170991,7 @@
           "translationLastModified": "",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 44371,
+          "bytes": 44376,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -177384,8 +177423,8 @@
           "sourceContentHash": "sha256:e050ee2343bbf606",
           "sourceBodyHash": "sha256:ec5fbcb2b471d5c3",
           "translatedAt": "2026-12-16T23:17:09.620074+00:00",
-          "translationLastCommit": "0e485f2a",
-          "translationLastModified": "2026-09-22T10:22:53+08:00",
+          "translationLastCommit": "94426c71",
+          "translationLastModified": "2026-12-17T08:55:20+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 15867,
@@ -182692,8 +182731,8 @@
           "sourceContentHash": "sha256:14687c1f1c43e8dc",
           "sourceBodyHash": "sha256:8d0be243161b86bd",
           "translatedAt": "2026-12-16T23:06:07.444142+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "94426c71",
+          "translationLastModified": "2026-12-17T08:55:20+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 18785,
@@ -189994,8 +190033,8 @@
           "sourceContentHash": "sha256:a603b4a8bf5b1742",
           "sourceBodyHash": "sha256:05bf89cfacdb7f7b",
           "translatedAt": "2026-12-16T23:13:17.092757+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "94426c71",
+          "translationLastModified": "2026-12-17T08:55:20+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 15254,
@@ -203167,8 +203206,8 @@
           "sourceContentHash": "sha256:de11aad3f14ac9df",
           "sourceBodyHash": "sha256:64f1c0f569ea5a00",
           "translatedAt": "2026-12-16T23:10:59.539307+00:00",
-          "translationLastCommit": "db8c390c",
-          "translationLastModified": "2026-09-22T00:50:12+08:00",
+          "translationLastCommit": "94426c71",
+          "translationLastModified": "2026-12-17T08:55:20+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 16242,
@@ -204360,7 +204399,7 @@
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
           "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "diffSummary": "+2 -1"
         }
       }
     },
@@ -244587,7 +244626,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Culture/mengjia-longshan-temple.md",
+          "translatedFrom": "Culture/艋舺龍山寺.md",
+          "sourceCommitSha": "42bc88bd02",
+          "sourceContentHash": "sha256:5ee0275f2bb2fa89",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-17T03:54:32+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 28854,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/mengjia-longshan-temple.md",

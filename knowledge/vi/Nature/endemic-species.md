@@ -1,6 +1,6 @@
 ---
 title: 'Loài đặc hữu'
-description: 'Sinh vật đặc hữu phong phú của Đài Loan là sản phẩm chung của địa lý học đảo, các vùng khí hậu theo độ cao và sự tiến hóa cách ly lâu dài, đồng thời cũng là một lĩnh vực thực địa quan trọng cho nghiên cứu đa dạng sinh học toàn cầu.'
+description: 'Một phòng thí nghiệm tiến hóa nén theo chiều dọc: Một hòn đảo rộng 36.000 km², từ mực nước biển lên đến đỉnh Ngọc Sơn cao 3.952 mét, với các đới khí hậu từ nhiệt đới đến hàn đới cách biệt bởi eo biển, đã nuôi dưỡng 29 loài chim đặc hữu, 14 loài động vật có vú đặc hữu và khoảng 1.000 loài thực vật mạch dẫn đặc hữu. Chim trĩ Yushan được in trên tờ tiền NT$1.000, cá hồi Sakura đang bị mắc kẹt tại thượng nguồn suối Đại Giáp, và bướm đuôi rộng dùng cây trà Đài Loan làm vật chủ duy nhất. Tuyệt chủng đồng nghĩa với việc không thể tái hiện, và mối đe dọa cấp bách nhất chính là sự phá hủy môi trường sống cùng các loài xâm lấn. Bảo tồn các loài đặc hữu không chỉ là bảo vệ những loài biểu tượng, mà còn là thước đo kiểm chứng sự toàn vẹn của hệ sinh thái trên đảo.'
 date: 2026-03-17
 category: 'Nature'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Loài đặc hữu',
     'Đa dạng sinh học',
     'Gấu đen Đài Loan',
-    'Cá hồi móc mũi hoa anh đào',
+    'Cá hồi Sakura',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/特有種.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:3237c25d374e880d'
 sourceBodyHash: 'sha256:ba13604d49b26524'
-translatedAt: '2026-11-19T06:12:01.251183+00:00'
+translatedAt: '2026-12-16T23:06:37.129960+00:00'
 ---
 
 # Loài đặc hữu
