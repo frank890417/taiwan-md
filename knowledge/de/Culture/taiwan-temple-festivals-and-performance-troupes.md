@@ -20,20 +20,20 @@ lastHumanReview: true
 difficulty: 'beginner'
 readingTime: 8
 translatedFrom: 'Culture/台灣廟會與陣頭文化.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:dd389bc47ee02430'
-sourceBodyHash: 'sha256:57fa9edbc965f758'
-translatedAt: '2026-09-23T19:25:45+08:00'
+sourceCommitSha: 'b0ffce623a'
+sourceContentHash: 'sha256:155b2d674d4a0701'
+sourceBodyHash: 'sha256:29fe81ed8c4b7009'
+translatedAt: '2026-12-17T08:45:13+00:00'
 ---
 
 # Taiwan-Märsche und Göttertanz
 
 > **30-Sekunden-Überblick:** Taiwan hat über 12.000 Tempel, und jedes Jahr finden zehntausende Märsche statt.
-> Die Matsu-Pilgerschaft von Dajia zieht 200.000 Teilnehmer an und erwirtschaftet mehr als 40 Millionen Yuan. Von den Achtzig Helfern, die aus Fujian kamen,
+> Die Matsu-Pilgerschaft von Dajia zieht rund zwei Millionen Menschen an und erzielt eine Wirtschaftsleistung von über vier Milliarden Neuen Taiwan-Dollar. Von den Achtzig Helfern, die aus Fujian kamen,
 > bis zu den 1990er-Jahren neu erfundenen elektronischen Säuglingen, verbinden taiwanesische Märsche traditionelle Glaubenswelt und lokale Kreativität,
 > und bilden eine Form der Volkskultur, die sowohl religiöse Funktion als auch soziale Mobilisierung verbindet.
 
-Um 4 Uhr morgens im Dajia-Tempel, hektischer als sonst. Bei der Matsu-Pilgerschaft 2012 versammelten sich 120.000 Gläubige, um einen 330 Kilometer lange Pilgerweg zu beginnen. Trommeln und Pauken erklingen, Raketen zünden den Nachthimmel in Flammen auf, die Achtzig Helfer erscheinen mit majestätischen Schritten, und die elektronischen Säuglinge folgen den Lautsprechern. Die neun Tage und acht Nächte beginnen – eines der größten religiösen Pilgerzüge Taiwans.
+Um 4 Uhr morgens im Dajia-Tempel, hektischer als sonst. Bei der Matsu-Pilgerschaft 2012 versammelten sich 1,2 Millionen Gläubige zum Auftakt der 330 Kilometer langen Wallfahrt. Trommeln und Pauken erklingen, Raketen zünden den Nachthimmel in Flammen auf, die Achtzig Helfer erscheinen mit majestätischen Schritten, und die elektronischen Säuglinge folgen den Lautsprechern. Die neun Tage und acht Nächte beginnen – eines der größten religiösen Pilgerzüge Taiwans.
 
 Laut Statistiken des Innerenministeriums gibt es in Taiwan mehr als 12.000 Tempel, darunter über 870 Matsu-Tempel, was nur den Landespaten-Tempeln nachlässt. Diese Zahl übertrifft die Summe aller großen Supermärkte, und im Durchschnitt gibt es 0,33 Tempel pro Quadratkilometer. Noch beeindruckender ist jedoch, dass diese Tempel nicht statische Gebäude sind, sondern lebendige Kulturzentren, die jedes Jahr mehr als zehntausend Märsche ausrichten.
 
@@ -67,7 +67,7 @@ Die elektronischen Säuglinge sind zu einem internationalen Kultursymbol Taiwans
 
 ## Die Matsu-Pilgerschaft: Kollektives Gedächtnis der Insel
 
-Die Matsu-Pilgerschaft von Dajia ist die größte religiöse Veranstaltung Taiwans und wurde von UNESCO als weltweites immaterielles Kulturerbe anerkannt. 2012 nahmen mehr als 120.000 Teilnehmer teil, und bei durchschnittlichen Ausgaben von 2.000 Yuan pro Person erreichte das wirtschaftliche Volumen 24 Millionen Yuan, plus Spenden für Lampen und Medaillen und lokale Ausgaben entlang des Weges, insgesamt mehr als 40 Millionen Yuan.
+Die Matsu-Pilgerschaft von Dajia ist die größte religiöse Veranstaltung Taiwans. 2012 nahmen mehr als 1,2 Millionen Menschen teil. Bei geschätzten Ausgaben von durchschnittlich 2.000 Neuen Taiwan-Dollar pro Person entsprach das einem Wirtschaftsvolumen von 2,4 Milliarden Neuen Taiwan-Dollar. Mit Opfergaben, Spenden für goldene Votivtafeln und Ausgaben entlang der Route lag der Gesamtwert bei über vier Milliarden Neuen Taiwan-Dollar.
 
 Das Vertrauen in Matsu ist in Taiwan besonders wichtig. Seit dem 17. Jahrhundert wurde Matsu von den südlichen Einwanderern nach Taiwan gebracht und wurde zu einem allgemein angebotenen Glauben. In Taiwan gibt es mehr als 870 Matsu-Tempel, und über 10 Millionen Gläubige beten dorthin, was fast die Hälfte der Bevölkerung ausmacht.
 

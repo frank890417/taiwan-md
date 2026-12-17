@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-04-06'
     url: 'https://x.com/taiwandotmd/status/2041042663613608298'
 translatedFrom: 'Culture/台灣宗教與寺廟文化.md'
-sourceCommitSha: 'a427382725'
-sourceContentHash: 'sha256:c32769188e20a14b'
-sourceBodyHash: 'sha256:a513b963227b885c'
-translatedAt: '2026-12-12T19:28:08.676377+00:00'
+sourceCommitSha: '5fc39a4a33'
+sourceContentHash: 'sha256:3e355227117bb9f8'
+sourceBodyHash: 'sha256:18b0585085e6d5fb'
+translatedAt: '2026-12-17T08:43:07+00:00'
 ---
 
 # Kepercayaan Agama di Taiwan: Kekaisaran Iman yang Tumbuh dari Ketakutan
@@ -109,7 +109,7 @@ Tu Di Gong juga menempuh jalan yang sama. Awalnya ia adalah dewa ladang dalam ma
 
 Setiap tahun pada bulan ketiga kalender lunar, seluruh pulau akan dikuasai oleh sebuah pawai keagamaan.
 
-Prosesi ziarah Mazu dari Kuil Jianlan di Dajia dimulai pada tanggal 4 April pukul 22:45 tahun 2025, dan kembali pada tanggal 13 April. Selama sembilan hari delapan malam, prosesi ini melintasi dua puluh satu kota/kecamatan di empat kabupaten (Taichung, Changhua, Yunlin, dan Chiayi), melewati hampir seratus kuil, dengan total jarak tempuh 340 kilometer[^8]. Saluran Discovery pada tahun 2004 memasukkannya sebagai salah satu dari tiga peristiwa keagamaan terbesar di dunia[^9]. Pada tahun 2009, UNESCO memasukkan tradisi kepercayaan Mazu ke dalam daftar Warisan Budaya Takbenda Manusia[^10].
+Prosesi ziarah Mazu dari Kuil Zhenlan di Dajia dimulai pada tanggal 4 April pukul 22:45 tahun 2025, dan kembali pada tanggal 13 April. Selama sembilan hari delapan malam, prosesi ini melintasi dua puluh satu kota/kecamatan di empat kota dan kabupaten (Taichung, Changhua, Yunlin, dan Chiayi), melewati hampir seratus kuil, dengan total jarak tempuh 340 kilometer[^8]. Saluran Discovery pada tahun 2004 memasukkannya sebagai salah satu dari tiga peristiwa keagamaan terbesar di dunia[^9]. Pada 2009, UNESCO memasukkan “Kepercayaan dan Adat Istiadat Mazu” yang diajukan oleh Tiongkok ke dalam Daftar Representatif Warisan Budaya Takbenda Kemanusiaan. Uraian resminya membahas kepercayaan dan adat di pesisir Tiongkok dan Pulau Meizhou, tanpa menyebut Kuil Zhenlan di Dajia ataupun Taiwan[^10].
 
 Ada sesuatu yang sangat istimewa saat perjalanan berlangsung: **pos pengisian daya (supply station) di sepanjang jalan**. Ini bukan disediakan oleh pihak kuil, melainkan inisiatif sukarela dari penduduk setempat. Mie beras gratis, ayam masak minyak wijen, pijat, obat pereda nyeri, pisau cukur, pembalut wanita, hingga minuman olahraga. "Mazu sedang berjalan, mari kita bantu."[^11] Seorang nenek tua mungkin menabung sepanjang tahun hanya agar bisa memasak satu panci sup yang cukup untuk seratus orang selama beberapa hari ini. Ia tidak mengenal para penganut ini, dan para penganut pun tidak mengenalnya, tetapi Mazu mengenal mereka semua.
 
@@ -217,11 +217,12 @@ Dan kepercayaan inilah, pada akhirnya, membebaskan pulau ini.
 
 **Bacaan Lanjutan**
 
+- [Kuil Longshan di Bangka](/id/culture/mengjia-longshan-temple) — Kuil Guanyin yang didirikan para pendatang dari Sanyi. Pada masa Qing, kuil ini juga menjadi pusat perkumpulan dagang; sejak 2020 umat tidak lagi membakar dupa di sana.
 - [Diaspora Taiwan dan Komunitas Tersebar](/id/society/taiwanese-overseas-and-diaspora) — Bagaimana Mazu, Wangye, dan Tu Di Gong mengikuti imigran melintasi lautan ke seluruh dunia
 - [Budaya dan Bahasa Hakka](/id/culture/hakka-culture-and-language) — Kepercayaan Yimin Ye adalah praktik keagamaan paling unik dari kelompok etnis Hakka di Taiwan
 - [Gerakan Sosial Taiwan pada Masa Penjajahan Jepang](/id/history/social-movements-during-japanese-rule) — Bagaimana pemerintah kolonial mengontrol agama, dan bagaimana agama melawan balik
 - [Peristiwa 228](/id/history/228-incident) — Peran dunia keagamaan (terutama Gereja Presbiterian) dalam transisi politik pasca-perang
-- [Lin Cho-shui](/id/people/chiang-wei-shui) — Dokter revolusioner, dialog dengan para pemimpin agama di era yang sama
+- [Chiang Wei-shui](/id/people/chiang-wei-shui) — Dokter revolusioner, dialog dengan para pemimpin agama di era yang sama
 - [Sensibilitas Taiwan: Apakah kita harus menunggu orang Korea memberi "like" terlebih dahulu sebelum berani mengatakan rumah tua kita indah?](/id/culture/taiwanese-sensibility) — Estetika harian Taiwan seperti batu terrazzo dan dekorasi jendela besi sering kali ditemukan di kuil.
 
 ## Sumber Gambar
