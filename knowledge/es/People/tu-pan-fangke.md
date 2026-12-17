@@ -8,7 +8,7 @@ sourceBodyHash: 'sha256:95dcdf29fa593f4b'
 translatedAt: '2026-12-17T19:22:18+08:00'
 lang: 'es'
 title: 'Tu Pan Fang-ke: tres lenguas, una función de teatro de la paz'
-description: 'La poeta hakka Tu Pan Fang-ke pasó del japonés al mandarín y retomó el hakka al final de la ley marcial. En la represión del 28 de febrero asesinaron a su tío abuelo político Chang Chi-lang y a sus hijos. En 1977, «Ping-an-hsi» usó el teatro ritual para explorar la supervivencia bajo el Terror Blanco. La premió el Consejo de Asuntos Hakka. Su familia donó 340 manuscritos en las tres lenguas.'
+description: 'Tu Pan Fang-ke aprendió japonés bajo dominio colonial. Tras la guerra debió escribir en mandarín y volvió al hakka al caer la ley marcial. La represión del 28 de febrero mató a su tío abuelo político Chang Chi-lang y a sus hijos. Esa pérdida marcó «Ping-an-hsi» (1977), que evoca el Terror Blanco desde el teatro ritual hakka. Tras su muerte, su familia donó 340 manuscritos en tres lenguas.'
 date: 2026-07-12
 category: 'People'
 tags:
