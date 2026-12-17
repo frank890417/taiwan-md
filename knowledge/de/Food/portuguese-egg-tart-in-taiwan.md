@@ -1,10 +1,16 @@
 ---
-title: 'Tarte: Von Klöstern in Macau zur „Ein-Herd-Henne“ in Taiwan – Kollektives Gedächtnis'
-description: 'Der 1998er „Tarte-Krise“, die mit einem Boom und Crash gekennzeichnet war, definierte nicht nur das Konsumverhalten der taiwanesischen Gesellschaft als „Ein-Herd-Henne“, sondern zwang auch KFC in Taiwan zur Transformation zum „durch Pommes gestörten Tarte-Laden“.'
+title: 'Egg Tarts: Von den Klöstern in Macau zur kollektiven Erinnerung an den „Egg Tart-Hype“ in Taiwan'
+description: "1989 gründete der Brite Andrew das Lord Stow's Bakery auf Coloane, Macau. Durch die Verfeinerung des portugiesischen Rezepts wurde er zum Ursprung des portugiesischen Egg-Tart-Booms in Taiwan im Jahr 1998. Damals warteten Menschen in Taipeh an der Dalian Road zwei Stunden lang in der prallen Sonne, und in ganz Taiwan schossen Egg-Tart-Läden wie Pilze aus dem Boden – doch innerhalb eines Jahres mussten hunderte davon schließen, was den Begriff „Egg Tart-Effekt“ hervorbrachte. Vor 1998 gab es keine Egg Tarts auf der Speisekarte von KFC Taiwan, doch später übernahmen sie unerwartet einen Teil des Marktes; im Jahr 2024 erlebt Taiwan erneut einen Hype um blütenförmige Millefeuille-Egg-Tarts."
 date: 2026-06-01
 category: 'Food'
 tags:
-  ['Tarte', 'Tarte-Effekt', 'KFC', 'taiwanisches Essen', 'Konsumpsychologie']
+  [
+    'Egg Tart',
+    'Egg Tart-Effekt',
+    'KFC',
+    'Taiwanische Kulinarik',
+    'Konsumpsychologie',
+  ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-13T00:44:08+08:00'
+translatedAt: '2026-12-17T02:36:15.182372+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:**

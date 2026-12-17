@@ -1,16 +1,9 @@
 ---
-title: 'Taiwanischer Tee und Lebensästhetik'
-description: 'Von der Honigduftung, die durch Insekten verursacht wird, dem Demokratiegedanken in einem japanischen Altbau bis zum globalen Markt der Boba-Tee – wie sich die taiwanesische Teekultur von einem kolonialen Erbe zu einer einzigartigen Lebensästhetik entwickelte.'
+title: 'Taiwanische Teekultur und Lebensästhetik'
+description: '1867 eröffnete der schottische Kaufmann Dodd in Mengjia ein Teehaus und exportierte „Formosa Oolong“ nach New York; Tee wurde rasch zum wichtigsten Exportgut Taiwans in der Qing-Zeit. Der Oriental Beauty erhält seinen Honigduft durch Bisse der kleinen grünen Teeblattzikade; 1855 brachte Lin Fengchi Teepflanzen der Sorte Qingxin Oolong aus den Wuyi-Bergen mit und pflanzte sie in Lugu auf dem Dongding an, was den Ursprung des Dongding Oolong markiert. In den 1950er Jahren wurde das Wohnzimmer von Zhou Dewei in einem japanischen Dienstwohnheim zu einem liberalen Salon; 1981 verwandelte Zhou Yu ihn in das Teehaus Zitenglu (Wistaria Tea House). 2023 machte taiwanischer Oolong-Tee noch immer etwa 20 % der weltweiten Produktion aus.'
 date: 2026-03-25
 category: 'Culture'
-tags:
-  [
-    'Teekultur',
-    'Teezeremonie',
-    'Lebensästhetik',
-    'Dongfang Meiren Tee',
-    'Zitronenblütenhaus (Zitanglu)',
-  ]
+tags: ['Teekultur', 'Teekunst', 'Lebensästhetik', 'Oriental Beauty', 'Zitenglu']
 subcategory: '工藝與美學'
 author: 'Taiwan.md'
 difficulty: 'beginner'
@@ -21,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-11-18T14:01:29.770179+00:00'
+translatedAt: '2026-12-17T02:39:53.516029+00:00'
 ---
 
 # Taiwanischer Tee und Lebensästhetik

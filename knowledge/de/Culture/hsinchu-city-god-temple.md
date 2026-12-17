@@ -1,9 +1,9 @@
 ---
-title: 'Das Stadtkronen-Tempel in Hsinchu: Zuerst kam der Gott, dann die Verwaltung'
-description: 'Der 1748 fertiggestellte Stadtkronen-Tempel in Hsinchu wurde der 1756 vollendeten Verwaltung in Tamsui voraus. Er bewahrt nicht nur ein historisches Gebäude, sondern legt Verwaltung, Fest, Handwerk und die städtische Erinnerung der Hsinchu-Einwohner in einem Tempel übereinander.'
+title: 'Hsinchu Stadt-Chenghuang-Tempel: Das Zentrum von Zhucan, in dem zuerst die Gottheit und dann die Verwaltung entstand'
+description: 'Im Jahr 1747 beschloss Zeng Yueying, der damalige Beamte der Tamsui-Präfektur, den Verwaltungssitz nach Zhucan zu verlegen und den Bau eines Tempels anzuregen. Der Chenghuang-Tempel wurde 1748 fertiggestellt und damit noch vor dem Verwaltungsgebäude der Tamsui-Präfektur, das erst 1756 vollendet wurde. Der Rang des Hsinchu Stadt-Chenghuang änderte sich mit den administrativen Reformen, sodass er um 1889 herum zum einzigen Stadt-Chenghuang-Tempel in ganz Taiwan wurde. Zwischen 1924 und 1926 leitete Zheng Zhaoji die umfassende Renovierung, bei der die Holzarbeiten von Wang Yishun und die Steinmetzkunst von Xin Ajiu hinterlassen wurden. Im Jahr 1985 wurde er als historisches Denkmal ausgewiesen, und 2009 wurden die Zhucan Zhongyuan Chenghuang Zeremonien als immaterielles Kulturerbe anerkannt. Die auf kaiserlichem Erlass festgelegte Prozessionsroute am fünfzehnten Tag des siebten Mondmonats umfasst etwa 7 bis 8 Kilometer.'
 date: 2026-08-24
 category: 'Culture'
-tags: ['Hsinchu', 'Stadtkronen', 'Tempel', 'Zhengyi', 'Kulturerbe']
+tags: ['Hsinchu', 'Chenghuang', 'Tempel', 'Zhucan', 'Kulturerbe']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-08T15:54:57+08:00'
+translatedAt: '2026-12-17T02:21:37.631423+00:00'
 ---
 
 ## 30-Sekunden-Überblick

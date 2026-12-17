@@ -1,6 +1,6 @@
 ---
-title: 'Welche Zoos gibt es in Taiwan: Der älteste ist nicht in Muzha, der größte ist auch nicht nur ein Zoo'
-description: 'Von Yuan Zai bis zur Übernachtung im Meeresmuseum: Taiwans Zoos sind keine Liste von Familienausflugszielen, sondern eine Inselroute, auf der Städte, Tourismus und Meeresbildung gemeinsam gewachsen sind.'
+title: 'Taiwans Zoos: Der älteste liegt nicht in Muzha, der größte ist mehr als nur ein Zoo'
+description: 'Taiwan hat nur drei öffentliche Zoos: Taipeh, Hsinchu und Shoushan in Kaohsiung. Der Zoo Taipeh wurde 1914 in Yuanshan gegründet und zog 1986 nach Muzha um. Der Zoo Hsinchu wurde 1936 gegründet und ist der älteste an seinem ursprünglichen Standort. Shoushan wurde 2022 wiedereröffnet. Private Einrichtungen: Der Leofoo Village Wildlife Park startete 1979 als Wildpark, Window on World eröffnete 1994. Aquarien: Das Meeresmuseum eröffnete 2000, und 2020 wurde Xpark neben dem Taoyuan-Hochgeschwindigkeitsbahnhof eröffnet. Yehliu Ocean World eröffnete 1981, und die Delfinshow im Farglory Ocean Park endete im April 2026.'
 date: 2026-04-25
 category: 'Society'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Xpark',
     'Meeresmuseum',
     'Leofoo Village',
-    'Wanpi World',
+    'Window on World',
     'Farglory Ocean Park',
   ]
 subcategory: '動物與倫理'
@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '497d584ab6'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:71551db4749c3273'
 sourceBodyHash: 'sha256:bdae8f77b941b865'
-translatedAt: '2026-12-05T05:30:30.481314+00:00'
+translatedAt: '2026-12-17T02:59:54.504209+00:00'
 ---
 
 # Welche Zoos gibt es in Taiwan: Der älteste ist nicht in Muzha, der größte ist auch nicht nur ein Zoo

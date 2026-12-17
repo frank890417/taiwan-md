@@ -1,14 +1,14 @@
 ---
 title: 'Geschichte der Umweltbewegung in Taiwan'
-description: 'Die Entwicklung der Umweltbewegung in Taiwan, von dem Kampf gegen die Verschmutzung in den 1980er Jahren bis zu den jüngsten Plastikreduzierungsbewegungen, spiegelt das Erwachen des Umweltbewusstseins und den demokratischen Prozess in der taiwanesischen Gesellschaft wider.'
+description: '1982 protestierten Studierende der Nationaluniversität Taiwan in Lukang gegen den Bau eines DuPont-Werks und läuteten damit die Umweltbewegung in Taiwan ein; 1986 deckte der Grüne-Auster-Vorfall die Schwermetallverschmutzung der Küste von Tainan auf, 1987 wurde die Umweltallianz gegründet, 1988 zog die Großdemonstration „Ich liebe Taiwan – gegen Atomkraft“ Zehntausende an. 2000 verursachte der Ölaustritt des Frachters „Amorgos“ schwere Schäden im Meeresgebiet von Kenting; 2018 führte die Regierung ein Plastikbeschränkungsgebot ein, ab 2021 verboten Kettengetränkeläden Plastikstrohhalme. In Taiwans Gewässern gibt es 32 Wal- und Delfinarten, an den Küsten werden jährlich rund 14.000 Tonnen Müll gesammelt, woraufhin die Bewegung vom Protestmodus hin zu politischer Interessenvertretung und Überwachung überging.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
     'Umweltbewegung',
     'Umweltschutz',
-    'Sozialbewegung',
-    'Anti-Kernenergie-Bewegung',
+    'Soziale Bewegung',
+    'Anti-Atomkraft-Bewegung',
     'Luftverschmutzung',
     'Meeresschutz',
   ]
@@ -17,17 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:33:18.020190+00:00'
+translatedAt: '2026-12-17T02:48:56.916332+00:00'
 ---
 
 # Geschichte der Umweltbewegung in Taiwan

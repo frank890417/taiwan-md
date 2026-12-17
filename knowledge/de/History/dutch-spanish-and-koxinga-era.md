@@ -1,18 +1,18 @@
 ---
-title: 'Die Zeit der Holländer, Spanier und Ming-Cheng: Sechzig Jahre im Welthandel'
-description: 'Eine Geschichte des Wechsels zwischen vier Herrschaften in Taiwan von 1624 (Niederländische Gründung von Fort Zeelandia) bis zur Eroberung durch Shilang im Jahr 1683.'
+title: 'Die spanische, niederländische und Ming-Cheng-Ära'
+description: '1624 errichtete die Niederländische Ostindien-Kompanie Fort Zeelandia in Tayouan, Tainan. 1626 drangen Spanier nach Keelung und Tamsui vor, wurden jedoch 1642 von den Niederländern besiegt. Im Jahr 1662 besiegte Zheng Chenggong den niederländischen Gouverneur Auwers und gründete das Königreich Tungning. Unter der Herrschaft von drei Anführern – Zheng Chenggong, Zheng Jing und Zheng Kesong – bestand dieses Reich 21 Jahre lang, bis Shi Lang 1683 die Penghu-Inseln eroberte und die Familie Zheng sich der Qing-Dynastie unterwarf. In diesen sechzig Jahren gab es vier Regierungswechsel; die chinesische Bevölkerung wuchs von etwa 100.000 in der niederländischen Zeit auf etwa 200.000 in der Ming-Cheng-Ära an, während Taiwan zunehmend in das globale maritime Handelsnetzwerk integriert wurde.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'Geschichte',
-    'Niederländisch-Ostindien-Kompanie',
+    'Niederländische Ostindien-Kompanie',
     'Spanien',
-    'Ming-Cheng',
+    'Ming-Cheng-Ära',
     'Zheng Chenggong',
     'Zheng Jing',
-    'Shilang',
-    'Königreich Dongning',
+    'Shi Lang',
+    'Königreich Tungning',
     'Fort Zeelandia',
   ]
 subcategory: '殖民與帝國'
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-09-11T20:42:42+08:00'
+translatedAt: '2026-12-17T02:33:10.892515+00:00'
 ---
 
 # Die Zeit der Holländer, Spanier und Ming-Cheng
