@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T06:52:08+08:00",
-    "zhCommitHead": "f8eb1cef7f",
+    "lastUpdated": "2026-12-18T06:59:55+08:00",
+    "zhCommitHead": "8825aa4300",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 24,
         "metadata_stale": 64,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1251,
+        "fresh": 1252,
         "stale": 8,
         "metadata_stale": 45,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ru": {
@@ -1621,10 +1621,36 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Music/electric-flower-car.md",
+          "translatedFrom": "Music/電子花車.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:5db846192617822b",
+          "sourceBodyHash": "sha256:27ed86e6339fc46b",
+          "translatedAt": "2026-12-18T00:49:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 50999,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Music/electric-flower-car.md",
+          "translatedFrom": "Music/電子花車.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:5db846192617822b",
+          "sourceBodyHash": "sha256:27ed86e6339fc46b",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 33931,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -25619,8 +25645,8 @@
           "sourceContentHash": "sha256:29efa0ee29067670",
           "sourceBodyHash": "sha256:1a4b3c611b11c015",
           "translatedAt": "2026-12-18T00:49:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8825aa43",
+          "translationLastModified": "2026-12-18T06:52:08+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 30715,
@@ -104514,8 +104540,8 @@
           "sourceContentHash": "sha256:0e449be8b238f11f",
           "sourceBodyHash": "sha256:2698009a2983e1fa",
           "translatedAt": "2026-12-18T00:49:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "8825aa43",
+          "translationLastModified": "2026-12-18T06:52:08+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 26588,
