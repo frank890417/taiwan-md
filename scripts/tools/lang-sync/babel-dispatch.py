@@ -383,6 +383,21 @@ def worker_env(worker: Worker) -> dict:
 
 # ────────────────────────── git lock + commit (ported from dispatch-node-v3.sh) ──────────────────────────
 
+DERIVED_JSON = ("knowledge/_translation-status.json", "knowledge/_translations.json")
+
+
+def _own_staged(files: list) -> list:
+    """本批自己的路徑裡，現在真的在索引上有變動的那些（隔離掉的檔不在裡面）。"""
+    staged = subprocess.run(["git", "diff", "--cached", "--name-only"], cwd=REPO,
+                            capture_output=True, text=True).stdout.splitlines()
+    mine = set()
+    for f in [str(f) for f in files] + list(DERIVED_JSON):
+        mine.add(f)
+        if not f.startswith(("knowledge/", "reports/")):   # en_path 可能不帶 knowledge/ 前綴
+            mine.add("knowledge/" + f)
+    return [f for f in staged if f in mine]
+
+
 def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> bool:
     """mkdir-lock /tmp/taiwan-md-git.lock (120x1s retry, shared with the
     legacy bash dispatchers) → git add <the exact files THIS dispatcher
@@ -431,7 +446,14 @@ def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> 
 
         workers_str = "+".join(sorted(worker_labels)) if worker_labels else "unknown"
         msg = f"🧬 [semiont] babel: {lang} 批次 {n_files} 篇（unified dispatcher, worker={workers_str}）"
-        commit = subprocess.run(["git", "commit", "-m", msg], cwd=REPO, capture_output=True, text=True)
+        # 帶路徑 commit：主工作樹是共用的，不帶路徑會把別的寫手 stage 好的檔一起收走
+        # （2026-12-17 維護班打撈的 41 篇被收成「ko 批次 6 篇」，LESSONS
+        # pathless-commit-sweeps-the-shared-index）。只 commit 本批驗過的檔＋兩個衍生 JSON。
+        own = _own_staged(files)
+        if not own:
+            log(f"🟡 {lang} 本批路徑都不在索引上，索引裡的變動是別的寫手的，本輪不 commit")
+            return None
+        commit = subprocess.run(["git", "commit", "-m", msg, "--", *own], cwd=REPO, capture_output=True, text=True)
         if commit.returncode == 0:
             log(f"✅ committed {lang} ({n_files} files, worker={workers_str})")
             return True
@@ -439,10 +461,8 @@ def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> 
         log(f"🔴 COMMIT FAILED for {lang} — pre-commit rejected staged batch, attempting recovery")
         log((commit.stdout + commit.stderr)[-4000:])
 
-        staged = subprocess.run(
-            ["git", "diff", "--cached", "--name-only"], cwd=REPO, capture_output=True, text=True
-        ).stdout.splitlines()
-        staged_md = [f for f in staged if f.startswith("knowledge/") and f.endswith(".md")]
+        # 只看本批自己的檔：索引上別人 stage 的檔不是這個 dispatcher 能隔離的
+        staged_md = [f for f in _own_staged(files) if f.startswith("knowledge/") and f.endswith(".md")]
         bad = []
         for f in staged_md:
             r = subprocess.run(
@@ -460,7 +480,9 @@ def git_lock_commit(lang: str, worker_labels: set, files: list, log: Logger) -> 
         if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=REPO).returncode != 0:
             msg2 = (f"🧬 [semiont] babel: {lang} 批次 {n_files} 篇"
                     f"（unified dispatcher, worker={workers_str}，post-quarantine retry）")
-            commit2 = subprocess.run(["git", "commit", "-m", msg2], cwd=REPO, capture_output=True, text=True)
+            own2 = _own_staged(files)
+            commit2 = (subprocess.run(["git", "commit", "-m", msg2, "--", *own2], cwd=REPO, capture_output=True, text=True)
+                       if own2 else subprocess.CompletedProcess([], 0, "", ""))
             if commit2.returncode == 0:
                 log("✅ recovery commit succeeded")
             else:

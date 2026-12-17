@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-17 maintainer-manual — 預設的投稿 heal 鏈把它沒見過的寫法改壞，淨效果是負的
+
+- **pattern**: `heal-chain-damages-shapes-it-never-saw`
+- **原則**：自動修補工具只在它設計時想得到的輸入上安全。投稿者的寫法一換（註解掉的圖片、網址含括號、多行字串），修補就變成破壞，而且破壞後的檔案通常還是能過一半的閘門，不會當場叫。跑完 heal 要先看 diff 的形狀，再看 hard 數。
+- **觸發**：12-17 對 idlccp1984 145 篇跑 `contributor-pr-heal.py`，事後分類 diff：138 行是 `article-health --fix` 把 `<!-- ![alt](path) -->` 接成 `-->](path…` 的殘句；5 條腳註網址在 `(` 處被 `footnote-format-fix` 截斷（`…ronso70(1)`、`…PIIS1473-3099(22)`）；5 篇單引號多行 description 被 `frontmatter-format --fix` 改成三個單引號開頭的非法 YAML（pre-commit 那道 auto-fix 也會做同一件事，第一次 commit 因此被擋）。整批退回後改用針對性修補。重現：把 PR head 的〈故宮南院〉存成 `knowledge/Culture/_x.md` 後跑 `article-health.py knowledge/Culture/_x.md --fix`，圖片行就會被改。
+- **instances**：
+- **可能層級**：操作規則（MAINTAINER Step 3.5 heal 後加「diff 形狀檢查」）＋工具修補（三個 fixer 各補一條 fixture）
+- **相關**：LESSONS `healer-authors-the-drift-it-validates`（同一條 heal 鏈，那次是填出不存在的值，這次是改壞輸入）、REFLEXES #100（驗證對象要等於落地對象：pre-commit 的 auto-fix 在檢查之前改寫檔案）、LESSONS `positive-controls-only-cover-shapes-the-author-imagined`
+- **verification_count**: 1
+
 ### 2026-12-17 twmd-maintainer-daily — 不帶路徑的 commit 會把別人 stage 好的檔一起帶走
 
 - **pattern**: `pathless-commit-sweeps-the-shared-index`
@@ -339,6 +349,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：本班照 12-17 refresh 交接打撈 41 篇孤兒譯文，全部過閘、手改四處中文漏字後 `git add`；pre-commit hook 跑的那幾十秒裡，babel dispatcher 拿鎖、`git add` 自己的 6 篇 ko、`git commit -m`，一次帶走 46 檔（`242ad5d40f`「ko 批次 6 篇」）。我的 commit 隨後撞 `cannot lock ref 'HEAD'`。內容是驗過的版本，丟的是 commit 訊息與可追溯性。拿鎖寫法只寫在 DATA-REFRESH-PIPELINE，打撈步驟和交接都沒提
 - **處置**：`b23f3c8472` MAINTAINER §1.1b 第 10 步補「stage 前先拿 `/tmp/taiwan-md-git.lock`」
 - **候選機械化**：babel-dispatch.py `commit_batch` 的兩處 `git commit -m msg` 改成帶路徑（`-- files + 兩個 json`；recovery 那次扣掉隔離檔），讓它只收自己翻的檔。dispatcher 偵測程式碼更新會自行重生，改了立即生效，要先在 worktree 跑 pytest
+- **機械化已落地**（2026-12-17 maintainer-manual，哲宇在場）：`59bf433127` commit 改成只帶本批路徑，索引上沒有本批的東西時這輪不 commit、交回待 commit 清單；`tests/test_babel_commit_own_paths.py` 三條含正控制
 - **相關**：`pending-commit-list-dies-with-the-process`（同一批 41 篇的上游）；12-16 memory「衝突合併放 worktree」
 - **verification_count**: 1
 
