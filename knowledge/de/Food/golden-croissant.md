@@ -1,15 +1,15 @@
 ---
-title: 'Goldene Ochsenhörner: Der Zufall im Flugzeug und die Seele des Han-Bing im taiwanesischen Croissant'
-description: 'Sanxias Goldene Ochsenhörner stammen nicht aus Frankreich, sondern entstanden, als ein Han-Bing-Meister auf einem Flug zufällig philippinisches Brot kennenlernte – und entwickelten sich schliesslich zu dem „harten“ Gebäck, das Sanxias olfaktorisches Gedächtnis prägt.'
+title: 'Goldenes Ochsenhorn: Ein Flugzeug-Unfall und die taiwanische Croissant-Variante mit der Seele des Han-Gebäcks'
+description: 'Das Goldene Ochsenhorn aus Sanxia ist keine Variante des französischen Croissants. Luo Fuqing, ein Meister des Han-Gebäcks, der 1958 die Bäckerei Fumeixuan gründete, probierte auf einer Reise das feste, zähe philippinische Brot. Nach seiner Rückkehr nach Sanxia kombinierte er die Schichttechniken chinesischer Mondkuchen und Blätterteiggebäcke, um dieses „robuste“ Gebäck zu kreieren. Jahrzehntelang war es nur ein lokaler Geheimtipp für die Bewohner von Sanxia, bis die Renovierung und Kommerzialisierung der Altstadt von Sanxia in den frühen 2000er Jahren sowie eine umfassende Medienberichterstattung im Jahr 2001 es zu einer Spezialität machten, die eng mit Sanxia verbunden ist.'
 date: 2026-04-21
 category: 'Food'
 tags:
   [
     'Sanxia',
-    'Goldene Ochsenhörner',
-    'Luo Fu-ching',
-    'Mitbringsel',
-    'taiwanesische Snacks',
+    'Goldenes Ochsenhorn',
+    'Luo Fuqing',
+    'Souvenir',
+    'Taiwanese Snacks',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/金牛角.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e6c1c2c1757905c0'
 sourceBodyHash: 'sha256:97ba5602057c57dc'
-translatedAt: '2026-11-04T21:34:22.275224+00:00'
+translatedAt: '2026-12-17T01:43:00.965332+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Sanxias Goldene Ochsenhörner, dieses landesweit bekannte Mitbringsel, haben eine weitaus geschichtenreichere Herkunft, als man vermutet. Sie sind keine Abwandlung des französischen Croissants, sondern entstanden, als der Han-Bing-Meister **Luo Fu-ching** auf einer Reise im Flugzeug von „philippinischem Brot“ inspiriert wurde und nach seiner Rückkehr taiwanesische Backtraditionen mit dieser Anregung verband. Ihre einzigartige „harte“ Textur resultiert aus mehrfachem Walzen des Teigs zum Entlüften und dem Backen mit grossen Mengen Butter – ein Spiegel des frühen taiwanesischen Strebens nach nahrhafter, sättigender Kost. Vom Gassen-Snack zum Wahrzeichen der Altstadt: Goldene Ochsenhörner sind nicht nur Gaumenerinnerung, sondern auch Abbild der lokalen Kultur und kommerziellen Entwicklung Sanxias und stiften den einzigartigen olfaktorischen Orientierungspunkt dieser Kleinstadt.

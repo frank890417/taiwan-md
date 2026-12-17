@@ -1,17 +1,17 @@
 ---
-title: 'Spenden-Dauerbrenner: FAB DAO und das Bergprojekt als soziales Experiment'
-description: 'Wie ein abgewanderter Arzt mit einer Baseballkappe das Web3-Wohltätigkeitsdenken in Taiwan neu erfand. FAB DAO und das Bergprojekt definieren Spendungen neu: Sammlung als Spende, Kunst als soziale Aktion.'
+title: 'Spenden-Perpetuum mobile: FAB DAO und das Baiyue-Projekt als soziales Experiment'
+description: '2022 gründeten der kündigende Arzt Huang Dou-ni und der in New York lebende Medienkünstler Wu Zhe-yu gemeinsam die FAB DAO (Formosa Art Bank). Als die NFT-Blase platzte, versuchten sie mit dem Konzept „Sammeln ist Spenden“, Kunst in soziale Aktion zu verwandeln. Ihr „Baiyue-Projekt“ gab 10.101 generative Kunst-NFTs heraus, aufgeteilt in 10.000 Stück der Serie „Wanluan“, 100 Stück der Serie „Baiyue“ und die nicht verkäufliche Serie „Yixian“, wobei 20 bis 45 % der Mittel als öffentliche Ankaufsfonds dienten. 2022 wurde das Projekt beim Ars Electronica Festival präsentiert und zeigte damit international Taiwans Experimente zur sozialen Innovation im Web3.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'NFT',
     'Blockchain-Kunst',
-    'Soziale Innovation',
-    'Wohltätigkeit',
-    'Generative Kunst',
-    'Taiwan-Berge',
-    'Digitale Kunst',
+    'soziale Innovation',
+    'Gemeinnützigkeit',
+    'generative Kunst',
+    'Baiyue (Taiwan)',
+    'digitale Kunst',
   ]
 subcategory: 'digital-art'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T00:42:59+08:00'
+translatedAt: '2026-12-17T01:38:50.462181+00:00'
 ---
 
 # Spenden-Dauerbrenner: FAB DAO und das Bergprojekt als soziales Experiment

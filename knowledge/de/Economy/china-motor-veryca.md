@@ -1,13 +1,13 @@
 ---
-title: 'CMC Veryca: Das „Glücksauto“, das Taiwans Wirtschaft stützt'
-description: 'Vom eigenentwickelten „Varica“ (1988) bis zum jahrzehntelangen Marktführer „Veryca“: Wie CMC den japanischen Minicab lokalisierte und zur Ikone der taiwanischen Straßen machte.'
+title: 'CMC Lingvis: Der Wohlstandswagen, der Taiwans Wirtschaft stützt'
+description: 'Die Geschichte der Nutzfahrzeuge von CMC begann 1978 mit der Inlandsfertigung des dritten Minicab-Modells „Baili“. 1988 investierte CMC NT$1,4 Milliarden in die Eigenentwicklung des „Willy“, der innerhalb von drei Jahren einen Marktanteil von 80 % erreichte. Im Jahr 2000 übernahm Lingvis das Ruder und dominierte den Markt für leichte Nutzfahrzeuge über lange Zeit. Erst als der Toyota Town Ace im Jahr 2022 stark auf den Markt drängte und die jahrzehntelange Monopolstellung von Lingvis brach, wurde eine beschleunigte Modellpflege erzwungen. Die umfassende Neugestaltung im Jahr 2024 wurde unter dem Namen J Space wiedergeboren, mit einer Leistungssteigerung auf 107 PS und der erstmaligen Einführung eines Level-2-Autonomiefahr-Assistenzsystems.'
 date: 2026-06-01
 category: 'Economy'
 tags:
   [
     'CMC',
     'Nutzfahrzeuge',
-    'Wirtschaft Taiwans',
+    'Taiwanische Wirtschaft',
     'Automobilindustrie',
     'Lieferwagen',
   ]
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-04T22:36:40+08:00'
+translatedAt: '2026-12-17T01:47:25.751505+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

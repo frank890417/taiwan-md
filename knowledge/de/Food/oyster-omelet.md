@@ -1,37 +1,37 @@
 ---
-title: 'Austernomelett: Vom Arme-Leute-Essen zum nationalen Kultgericht – eine Geschmacksgeschichte'
-description: 'Wie ein taiwanesischer Snack, der aus Lebensmittelknappheit entstand, sich vom „Jian Chui“ der Koxinga-Ära zum heute international beliebten Nationalgericht entwickelte – mit den Geheimnissen von Stärkebrei und Sauce.'
+title: 'Oyster Omelet: Die Geschichte der geschmacklichen Evolution vom Armeessen zum Nationalgericht'
+description: 'Die Legenden über den Ursprung der Auster-Omelett (Oyster Omelet) lassen sich bis ins Jahr 1661 zurückverfolgen, als Koxinga während der Belagerung von Fort Zeelandia aufgrund von Nahrungsmittelknappheit Süßkartoffelstärke mit Austern zu „Pfannkuchen“ vermischte, um den Hunger zu stillen; nach der Herrschaft der Zheng-Dynasty über Taiwan wurden Austern in die Steuererhebung aufgenommen, bekannt als „Austernsteuer“. Die Stärkemischung wird im Verhältnis von etwa 1:2 aus Süßkartoffelstärke und Tapiokastärke zusammengestellt, wobei im Norden meist Chinakohl verwendet wird, während man in Tainan auf Sprossen beharrt. Ein grenzüberschreitendes Beispiel ist der 1986 auf den Markt gebrachte Huayuan Oyster Omelet-Chips, der seit 40 Jahren erfolgreich ist und einen Jahresabsatz von bis zu 120 Millionen Packungen sowie einen monatlichen Höchstwert von über 10 Millionen Packungen erreicht.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'Austernomelett',
-    'taiwanesische Snacks',
+    'Oyster Omelet',
+    'Taiwanese Snacks',
     'Geschichte',
     'Kulinarik',
     'Kultur',
     'Koxinga',
-    'Stärkebrei',
+    'Stärkebindung',
     'Sauce',
-    'Hua-Yuan-Kartoffelchips',
+    'Huayuan Chips',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-04T20:51:12.310162+00:00'
+translatedAt: '2026-12-17T01:25:29.814912+00:00'
 ---
 
 > **30-Sekunden-Überblick**

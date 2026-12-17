@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanische Industrielle Transformation: Vom Fertigungsriesen zum Innovationsland'
-description: 'Die industrielle Struktur Taiwans wandelt sich von arbeitsintensiv zu wissensintensiv; durch Initiativen wie die 5+2-Industrieinnovation und sechs Kernstrategieindustrien werden traditionelle Fertigung und neue Sektoren gefördert.'
+title: 'Taiwans industrielle Transformation und Aufwertung: Vom Produktionsgiganten zur Innovationsmacht'
+description: 'Nach dem Krieg vollzog Taiwan den Wandel von der Landwirtschaft zur Wissensökonomie: Zwischen 1950 und 1965 wurden etwa 1,5 Milliarden US-Dollar an US-Hilfen empfangen; 1966 wurde mit der Kaohsiung Export Processing Zone die weltweit erste Sonderwirtschaftszone für die Verarbeitung gegründet; von 1974 bis 1979 wurden die zehn großen Infrastrukturprojekte vorangetrieben; 1980 wurde der Hsinchu Science Park errichtet und 1987 wurde TSMC gegründet. Im Jahr 2016 startete die Regierung den „5+2“-Industrieinnovationsplan, gefolgt von den sechs strategischen Kernindustrien im Jahr 2020. Im Jahr 2024 hält TSMC einen weltweiten Marktanteil von über 60 % bei der Wafer-Fertigung, während MediaTek über 30 % des Marktes für Mobilfunkchips kontrolliert; zudem hat die Regierung das Ziel gesetzt, dass die Forschungs- und Entwicklungsausgaben bis 2030 4 % des BIP ausmachen sollen.'
 date: 2026-03-19
 category: 'Economy'
 tags:
   [
     'Wirtschaft',
     'Industriepolitik',
-    'Transformation',
+    'Transformation und Aufwertung',
     'Innovation',
-    'Fertigung',
+    'Verarbeitendes Gewerbe',
     'Hochtechnologie',
   ]
 subcategory: '經濟發展'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T11:24:23.584187+00:00'
+translatedAt: '2026-12-17T02:12:35.080072+00:00'
 ---
 
 # Taiwanische Industrielle Transformation: Vom Fertigungsriesen zum Innovationsland

@@ -1,6 +1,6 @@
 ---
-title: 'Die Literaturgeschichte Taiwans'
-description: 'Von der Frage „Gibt es Literatur in Taiwan?“ bis zum ersten Preis von Yang Kui in Japan – eine vierhundertjährige Epossuche nach Sprache und Heimat'
+title: 'Geschichte der taiwanischen Literatur'
+description: 'Im Jahr 1934 gewann Yang Kui mit seinem Werk „Der Zeitungsverkäufer“ den zweiten Preis (der erste Preis blieb unbesetzt) in der Tokioter Zeitschrift „Literaturkritik“, was die erste Auszeichnung eines taiwanischen Schriftstellers in der japanischen Literaturwelt darstellte. Während der japanischen Kolonialzeit kam es in den 1920er Jahren zu Debatten zwischen neuer und alter Literatur; Lai He wurde durch Werke wie die Kurzgeschichte in Umgangssprache „Der Lärm“ als „Vater der neuen taiwanischen Literatur“ geehrt. 1977 löste die Debatte um die Heimatliteratur (Xiangtu-Literatur) den größten politischen Sturm in der Literaturwelt aus. Im Jahr der Entspannung der martialischen Ausgangssperre 1987 wurde Ye Shitaos „Grundriss der Geschichte der taiwanischen Literatur“ veröffentlicht, was der taiwanischen Literatur zu ihrer Identität verhalf. Das Taiwan Literature Network umfasst derzeit Informationen über mehr als 2.500 Schriftsteller.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -9,10 +9,10 @@ tags:
     'Geschichte',
     'Kultur',
     'Lai He',
-    'Pai Hsien-yu',
-    'indigene Literatur',
-    'lokale Literatur',
-    'literarische Debatte',
+    'Bai Xianyong',
+    'Indigene Literatur',
+    'Heimatliteratur',
+    'Literaturdebatten',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-15T03:04:52.902095+00:00'
+translatedAt: '2026-12-17T01:15:31.057982+00:00'
 ---
 
 # Die Literaturgeschichte Taiwans

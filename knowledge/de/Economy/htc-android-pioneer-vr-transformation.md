@@ -1,6 +1,6 @@
 ---
-title: 'HTC: Vom Android-Pionier zur VR-Transformation'
-description: '1997 von Cher Wang gegründet, Hersteller des weltweit ersten Android-Smartphones, 2011 Aktienkurs über 1000 NT-Dollar und Nokia überholt. Nach Rückschlägen am Smartphone-Markt 2015 Einstieg in VR-Bereich, mit VIVE die Virtual-Reality-Industrie neu definiert.'
+title: 'HTC: Vom Android-Pionier zum Weg der VR-Transformation'
+description: '1997 gründeten Wang Xuehong, Chou Yung-ming und Zhu Huotu die High Tech Computer Corporation. Das Unternehmen ging 2002 an die Börse und fertigte in der Anfangsphase Windows CE-Geräte als Auftragshersteller für Marken wie Compaq und HP, bevor es 2006 seine eigene Marke einführte. Im Oktober 2008 brachte HTC mit dem G1 das erste Android-Smartphone der Welt auf den Markt, das von T-Mobile vertrieben wurde. Im Jahr 2011 erreichte HTC weltweit Auslieferungszahlen von 43 Millionen Einheiten bei einem Marktanteil von 8,8 % und belegte damit den vierten Platz weltweit; der Aktienkurs stieg über NT$1.000 und die Marktkapitalisierung überstieg NT$1 Billion. Im Jahr 2015 vollzog das Unternehmen den Schwenk in den Bereich Virtual Reality und brachte im April 2016 HTC VIVE auf den Markt, womit es neben Oculus und PlayStation VR zu einer der drei großen VR-Plattformen wurde. Im Jahr 2024 lag der Gewinn pro Aktie bei NT$7,21 und übertraf damit die Markterwartungen deutlich.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Unternehmen',
     'Technologiebranche',
     'VR',
-    'Smartphones',
+    'Smartphone',
     'Innovation',
   ]
 subcategory: '企業列傳'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-12T19:24:15+08:00'
+translatedAt: '2026-12-17T01:35:16.868085+00:00'
 ---
 
 > **30-Sekunden-Überblick**

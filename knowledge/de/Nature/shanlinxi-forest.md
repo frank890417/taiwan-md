@@ -1,9 +1,9 @@
 ---
-title: 'Shilinxi: Ein Wasserfall, der die Holzwirtschaft in einen Wald zurückführt'
-description: 'Von „Xidi“ im Bezirk Zhushan, Nantou, über den Holztransport und das Erdbeben von 1999 bis zum Songtung-Fallwasser, den Taiwan-Azaleen und die Umweltbildung – wie lernt das Tal von Shilinxi wieder, mit Wasser zu leben?'
+title: 'Shanlinxi: Wie ein Wasserfall eine ehemalige Holzfällerei zurück in den Wald verwandelte'
+description: 'Shanlinxi liegt im Bezirk Zhushan, Landkreis Nantou, auf einer Höhe von etwa 1.600 bis 1.800 Metern und erstreckt sich entlang der Ufer des Jiazouliao-Bachs. Früher war das Gebiet eine Holzfällerei; der Holzeinschlag wurde 1963 eingestellt, und 1980 wurde die etwa 17 km lange Straße von Xitou nach Shanlinxi fertiggestellt. Während des Juyi-Erdbebens im Jahr 1999 wurde die einzige Verbindungsstraße unterbrochen, woraufhin der Park bis zur Wiedereröffnung im Jahr 2003 geschlossen blieb. Im Jahr 2011 wurde das Naturbildungszentrum gegründet und 2012 die Zertifizierung als Einrichtung für Umweltbildung erhalten. Der Qinglong-Wasserfall weist einen Höhenunterschied von 116 Metern auf, und der Waldpfad ist etwa 1.800 Meter lang.'
 date: 2026-08-15
 category: 'Nature'
-tags: ['Shilinxi', 'Nantou', 'Zhushan', 'Wald', 'Wasserfall', 'Umweltbildung']
+tags: ['Shanlinxi', 'Nantou', 'Zhushan', 'Wald', 'Wasserfall', 'Umweltbildung']
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -15,10 +15,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-04T14:53:58.034649+00:00'
+translatedAt: '2026-12-17T01:08:01.747494+00:00'
 ---
 
 ![Landschaft des Waldes und Tals von Shilinxi](/article-images/nature/sun-link-sea-forest-valley.webp)

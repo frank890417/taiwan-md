@@ -1,15 +1,15 @@
 ---
-title: 'Die Atayal: Wie das Weben nach dem Verbot der Gesichtsbemalung die „gaga“ in die Gemeinschaft zurückbrachte'
-description: 'Gesichtsbemalungen waren einst ein Zeichen der Erwachsenen im Stamm der Atayal, wurden aber zu Beginn des 20. Jahrhunderts verboten; anhand der Suche von Yumadalu und den Weberinnen nach ihren Wurzeln wird gezeigt, wie Kultur am Rande des Vergessens wieder aufblüht.'
+title: 'Atayal: Wie die Weberei das gaga zurück in das Dorf brachte, nachdem das Gesichtstätowieren verboten wurde'
+description: 'Das Gesichtstätowieren (ptasan) war einst ein Zeichen des Erwachsenwerdens bei den Atayal, wurde jedoch zu Beginn des 20. Jahrhunderts verboten. Im Jahr 2001 gründete Yuma Dalú in der Xiangbi-Gemeinschaft im Township Taian (Miaoli) die Miaoli County Indigenous Craft Development Association. Durch die Einführung eines Programms zur Förderung vielfältiger Beschäftigung im Jahr 2003 lernten die Frauen des Dorfes das Färben und Weben neu. Das Team widmete fast zwanzig Jahre der Feldforschung, Interviews mit Ältesten und der Rekonstruktion von Techniken anhand alter Objekte in japanischen Museen. Im Jahr 2008 wurde ein Katalog veröffentlicht, der traditionelle Kleidung aus acht Untergruppen und 217 Stücke umfasst; 2016 wurde die Boryuma Volksschule gegründet. Im Jahr 2020 organisierte der Rat für indigene Sprachen in Zusammenarbeit mit 16 sprachfördernden Organisationen in ganz Taiwan Sprachlager.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
     'Atayal',
-    'Gesichtsbemalung',
+    'Gesichtstätowierung',
     'Färben und Weben',
     'gaga',
-    'kulturelle Wiederbelebung',
+    'Kulturelle Wiederbelebung',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/泰雅族.md'
-sourceCommitSha: '0cc9a79ae'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1c51bf71c790291d'
 sourceBodyHash: 'sha256:fe2d6808b4b9fb38'
-translatedAt: '2026-09-14T00:53:36+08:00'
+translatedAt: '2026-12-17T01:11:56.019269+00:00'
 ---
 
 Im Jahr 2001 gründete Yumadalu (泰雅族) in der Xiangbi-Gemeinde von Miaoli das „Miaoli Indigenous Craft Development Association“ (苗栗縣原住民工藝發展協會). Im Jahr 2003 führte die Vereinigung ein vielfältiges Beschäftigungsentwicklungsprogramm ein, das den Frauen des Stammes die Möglichkeit gab, das Färben und Weben neu zu lernen. Der Ausgangspunkt dieser Reise war nicht ein schönes Kleidungsstück, sondern die Erkenntnis einer Atayal-Person, dass sie die Webereien ihres eigenen Volkes nicht kannte.[^1]

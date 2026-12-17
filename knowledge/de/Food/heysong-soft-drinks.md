@@ -1,6 +1,6 @@
 ---
-title: 'Heisong Soda und Sarsaparilla: Vom belächelten „Drittklassprodukt“ zum Herausforderer der Cola-Giganten'
-description: 'Dies ist nicht nur ein gewöhnliches Erfrischungsgetränk, sondern die Überlebensgeschichte des taiwanischen nationalen Kapitals, das sich unter japanischer Kolonialherrschaft und in der Welle der Globalisierung durch „17-Yuan-Vermögen“ und den Geist von „Meine Zukunft ist kein Traum“ behauptete.'
+title: 'Heisong Soda und Sarsaparilla: Vom verspotteten „Drittklassprodukt“ zum Herausforderer der Cola-Giganten'
+description: '1924 kaufte der 22-jährige Chang Wen-chi die „Nikoneko“-Fabrik für die Herstellung von Murmel-Limonade am Bahnhof Taipei Back Station; 1925 gründete er das Jinxin-Handelsunternehmen. Während der japanischen Kolonialzeit im Jahr 1938 wurde die Zhonglun-Fabrik als „Achte Fabrik“ eingestuft. Im Zuge der Währungsreform von 1949 („40.000 alte Taiwan-Dollar gegen 1 neuen Taiwan-Dollar“) schrumpften die Vermögenswerte von Heisong von NT$680.000 alten Taiwan-Dollar auf nur noch NT$17. 1950 kam Heisong Sarsaparilla auf den Markt, 1984 erfolgte aufgrund des Eugenol-Skandals ein vollständiger Rückruf und eine Rezepturänderung, 1988 wurde die Werbung mit Chang Yu-sheng und seinem Lied „Mein Traum ist nicht die Zukunft“ zum kollektiven Gedächtnis, und 2025 wird das hundertjährige Jubiläum gefeiert.'
 date: 2026-04-16
 category: 'Food'
 tags:
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-04T21:05:36.051715+00:00'
+translatedAt: '2026-12-17T01:40:54.596383+00:00'
 ---
 
 > **30-Sekunden-Überblick:**
