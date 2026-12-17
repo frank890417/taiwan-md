@@ -1,9 +1,9 @@
 ---
-title: 'Cultura Furry em Taiwan: Da Comunidade Online ao Espaço Público'
-description: 'Como os fãs furry de Taiwan transitaram das comunidades online dos anos 2000 para bibliotecas e conferências internacionais, estabelecendo sua publicidade através da criação de personagens, *fursuit*, organização e causas sociais.'
+title: 'Cultura Furry em Taiwan: Das Comunidades Online aos Espaços Públicos'
+description: 'Os furries de Taiwan formaram comunidades online no início dos anos 2000, conectando-se através da criação de personagens animais antropomórficos. Em 2025, o evento Fur Infinite contou com 3.251 participantes e 689 furries com fursuits para uma foto coletiva, arrecadando NT$ 961.500 para caridade; em 2024, a 7ª edição foi realizada no Kaohsiung Public Library (Sede Principal), atraindo mais de 300 participantes com fursuits de 13 países diferentes. Do design de personagens online a convenções em hotéis, eventos em bibliotecas e organizações civis, os furries estão levando sua subcultura para o espaço público.'
 date: 2026-04-01
 category: 'Culture'
-tags: ['Furry', 'Subcultura', 'Fursuit', 'Cultura Taiwan']
+tags: ['furry', 'subcultura', 'fursuit', 'cultura de Taiwan']
 subcategory: '次文化與青年文化'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -12,10 +12,10 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣獸迷文化.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7f4fc66b36800cb9'
 sourceBodyHash: 'sha256:3e6fa91c9ef25405'
-translatedAt: '2026-09-22T04:48:30+08:00'
+translatedAt: '2026-12-17T03:14:06.495211+00:00'
 ---
 
 > **Resumo em 30 segundos:** Furry (fãs de personagens animais antropomórficos) é uma comunidade dedicada a esses personagens. Pesquisas acadêmicas indicam que os fãs furry em Taiwan formaram comunidades online no início dos anos 2000; mais de vinte anos depois, as atividades se estenderam da criação de personagens online para conferências em hotéis, parcerias com bibliotecas e grupos populares formais. O Infurnity de 2025 teve 3.251 participantes, com 689 pessoas participando do grande grupo de fotos em _fursuit_, arrecadando NT$ 961.500 para caridade.[^1]

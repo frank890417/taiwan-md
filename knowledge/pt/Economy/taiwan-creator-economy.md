@@ -1,15 +1,15 @@
 ---
-title: 'A Indústria de Outsourcing de Animação de Taiwan'
-description: 'Taiwan já foi um centro global de outsourcing de animação; a Wang Film Productions produziu animações clássicas de Hollywood, e no auge sua produção representava um terço do valor global.'
+title: 'Terceirização de Animação em Taiwan'
+description: 'Em 1978, Wang Zhong-yuan e outros fundaram a Wang Film Productions, começando como um pequeno estúdio de 50 pessoas. A empresa colaborou com a Hanna-Barbera e aceitou pedidos da Disney e da Warner Bros.; o traço de artistas taiwaneses está presente na arte de personagens, coloração e cenários de obras como "A Pequena Sereia", "Aladdin", "O Rei Leão" e "Mulan". No seu auge, uma única empresa chegou a responder por cerca de um terço do valor de produção global de animação terceirizada, sendo chamada de "Disney do Oriente". Após o ano 2000, a competição com o 3D e custos mais baixos causou a perda de pedidos, levando os artistas para produções originais locais e animações japonesas; nos últimos anos, participaram da arte de obras como "Attack on Titan" e "Demon Slayer".'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
-    'Indústria de animação',
-    'outsourcing de produção',
+    'Indústria de Animação',
+    'Terceirização',
     'Wang Film Productions',
     'Disney do Oriente',
-    'arte taiwanesa',
+    'Arte de Taiwan',
   ]
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:54+08:00'
+translatedAt: '2026-12-17T03:31:16.545037+00:00'
 ---
 
 # A Indústria de Outsourcing de Animação de Taiwan

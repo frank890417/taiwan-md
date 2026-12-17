@@ -1,16 +1,9 @@
 ---
-title: 'Novelas das Oito: Um fósforo acende o culto e a nostalgia nas salas de estar de Taiwan'
-description: 'Das melodramas de Qiong Yao dos anos 90 aos memes "Pilihuo" dos anos 2000, as novelas das oito não são apenas o som de fundo da vida em Taiwan, mas um milagre industrial de produção imediata sincronizada com a realidade.'
+title: 'Novelas das oito: um fósforo que incendiou o culto e a nostalgia nas salas de estar de Taiwan'
+description: 'Em 2003, a frase de Qin Yang em ''Taiwan Thunderbolt'' — "Te dou um galão de gasolina e um fósforo" — incendiou Taiwan, transformando as novelas produzidas e exibidas simultaneamente em um fenômeno. Com um custo de produção por episódio entre NT$1,3 milhão e NT$1,5 milhão, muito inferior às séries coreanas, elas alcançavam audiências superiores a 15%. A equipe trabalhava com quatro ou cinco câmeras para produzir de 2 a 3 horas de conteúdo diário, permitindo reescrever o enredo em até 48 horas caso a audiência não atingisse as expectativas. Cenas como o soco explosivo de Lei Hong e o ''Michael Voador'' tornaram-se memes intergeracionais na era das redes sociais; nos últimos anos, a audiência tem se mantido entre 2% e 4%.'
 date: 2026-07-25
 category: 'Culture'
-tags:
-  [
-    'Audiovisual',
-    'Cultura Pop',
-    'Taigu (Taiwanês)',
-    'Memes',
-    'Observação Social',
-  ]
+tags: ['Cinema e TV', 'Cultura Pop', 'Taiwanês', 'Meme', 'Observação Social']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +12,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/八點檔.md'
-sourceCommitSha: 'e2e11f405'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:22e3e267ff9a4757'
 sourceBodyHash: 'sha256:9b9e8a536b91f801'
-translatedAt: '2026-11-03T04:50:41+08:00'
+translatedAt: '2026-12-17T03:28:09.463806+00:00'
 ---
 
 > **Resumo de 30 segundos**: As novelas das oito são a companhia mais constante na história da televisão de Taiwan. Seu núcleo reside na industrialização extrema do modelo "filmar e exibir simultaneamente", permitindo que tramas fictícias respirem em sincronia com os acontecimentos reais. Esta "fábrica de produção" de baixo custo, embora opere com um orçamento apenas um oitavo do de um dorama coreano, evoluiu na era das redes sociais para um tipo único de "culto meme" graças à sua enorme flexibilidade narrativa e conteúdo audacioso. Dos "socos de laranja" ao "Michael voador", as novelas das oito não são apenas o som de fundo nas salas de estar de pessoas de meia-idade e idosas, mas tornaram-se um importante repositório de materiais para as gerações mais jovens brincarem e desconstruírem a identidade cultural de Taiwan.

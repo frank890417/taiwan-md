@@ -1,19 +1,19 @@
 ---
-title: 'Período Holandês, Ming e Zheng'
-description: 'Em 1624, os holandeses estabeleceram a cidade de Jilong em Tainan, até 1683, quando Seng Lang desembarcou em Penghu — os 60 anos em que Taiwan foi escrita nos mapas comerciais globais e a história de quatro mudanças de governos'
+title: 'Período Holandês-Espanhol-Ming-Zheng'
+description: 'Em 1624, a Companhia Holandesa das Índias Orientais construiu o Forte Zeelandia em Tayouan, Tainan; em 1626, os espanhóis entraram em Keelung e Tamsui, sendo derrotados pelos holandeses em 1642; em 1662, Zheng Chenggong derrotou o governador holandês Coyett, estabelecendo o Reino de Tungning, que durou 21 anos sob três líderes — Zheng Chenggong, Zheng Jing e Zheng Keshuang — até que, em 1683, Shi Lang conquistou Penghu e os Zheng se renderam aos Qing. Em sessenta anos, quatro regimes se sucederam, a população han cresceu de cerca de 100.000 no período holandês para cerca de 200.000 no período Ming-Zheng, e Taiwan foi incorporada à rede global de comércio marítimo.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'História',
-    'Companhia das Índias Orientais da Holanda',
+    'Companhia Holandesa das Índias Orientais',
     'Espanha',
-    'Ming e Zheng',
-    'Zheng Chengguo',
+    'Ming-Zheng',
+    'Zheng Chenggong',
     'Zheng Jing',
-    'Seng Lang',
-    'Reino de Dongning',
-    'Jilong City',
+    'Shi Lang',
+    'Reino de Tungning',
+    'Forte Zeelandia',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-07-26T08:50:55+08:00'
+translatedAt: '2026-12-17T03:22:43.144142+00:00'
 ---
 
 # Período Holandês, Ming e Zheng

@@ -1,34 +1,34 @@
 ---
-title: 'Movimentos sociais durante o período colonial japonês em Taiwan'
-description: 'Nos arquivos de vigilância da polícia imperial, esconde-se um mapa de como os taiwaneses resistiram. Na década de 1920, petições parlamentares, associações de camponeses e partidos clandestinos — três frentes acenderam-se ao mesmo tempo, mas voltaram-se umas contra as outras.'
+title: 'Movimentos Sociais de Taiwan durante o Período do Domínio Japonês'
+description: 'Em 30 de janeiro de 1921, Lin Xian-tang liderou um grupo de 178 pessoas em uma petição ao Parlamento Imperial Japonês para a criação de uma assembleia legislativa em Taiwan. Em 17 de outubro do mesmo ano, foi fundada a Associação Cultural de Taiwan, com Chiang Wei-shui atuando como diretor executivo. Em 10 de julho de 1927, o Partido do Povo de Taiwan foi estabelecido, tornando-se o primeiro partido político formado por taiwaneses sob o domínio japonês. Em 1925, ocorreu o Incidente dos Agricultores de Cana de Erlin, resultando na prisão de 93 pessoas; em 1926, foi fundada a União dos Agricultores de Taiwan, que atingiu o auge com 24.100 membros. Em 1928, o Partido Comunista de Taiwan foi fundado em Xangai. As 15 petições parlamentares fracassaram, permitindo que três linhas de atuação distintas surgissem simultaneamente, coexistindo e competindo entre si, até o falecimento de Chiang Wei-shui em 1931.'
 date: 2026-04-27
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民地史'
 tags:
   [
     'História',
-    'Período colonial japonês',
-    'Movimentos sociais',
+    'Período do Domínio Japonês',
+    'Movimentos Sociais',
     'Chiang Wei-shui',
-    'Lin Hsien-tang',
+    'Lin Xian-tang',
     'Democratização',
-    'Colônia',
+    'Colonialismo',
   ]
+subcategory: '殖民地史'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-07-25T12:45:42+08:00'
+translatedAt: '2026-12-17T03:16:05.602106+00:00'
 ---
 
 # Movimentos sociais durante o período colonial japonês em Taiwan

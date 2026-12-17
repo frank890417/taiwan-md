@@ -1,15 +1,15 @@
 ---
-title: 'Coreanos em Taiwan: da Escola Coreana de Kaohsiung às telas de celular'
-description: 'Os coreanos em Taiwan não são apenas um grupo de influenciadores visíveis, mas um cotidiano tecido pela comunidade estabelecida de Kaohsiung, educação bilíngue, intercâmbio juvenil, estudantes internacionais e famílias.'
+title: 'Coreanos em Taiwan: da Escola Internacional Coreana de Kaohsiung à rede de vida nas telas dos celulares'
+description: 'Em 2013, o turno da tarde da Escola Internacional Coreana de Kaohsiung tinha apenas 20 alunos; as crianças frequentavam escolas primárias taiwanesas pela manhã e estudavam coreano e música tradicional Siwu à tarde. Em 2016, havia 402 residentes coreanos em Kaohsiung e 120 membros da Associação Coreana. Em 2024, 2.418 estudantes coreanos vieram estudar para Taiwan, enquanto 2.150 estudantes taiwaneses foram para a Coreia, com a Universidade Hanyang estabelecendo parcerias de intercâmbio com 34 universidades taiwanesas. O visto de trabalho de férias entre Taiwan e a Coreia do Sul está em vigor desde 2011, destinado a candidatos de 18 a 34 anos; nos últimos anos, criadores de conteúdo residentes em Taiwan, como Weisuanren e Jinzhengu, tornaram esta comunidade ainda mais visível.'
 date: 2026-08-21
 category: 'Society'
 tags:
   [
     'Coreanos em Taiwan',
-    'imigração coreana',
-    'intercâmbio Taiwan-Coreia',
-    'Escola Coreana de Kaohsiung',
-    'vida transcultural',
+    'Imigração coreana',
+    'Intercâmbio Taiwan-Coreia',
+    'Escola Internacional Coreana de Kaohsiung',
+    'Vida intercultural',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-12-17T03:34:55.308773+00:00'
 ---
 
 ![Paisagem noturna de Kaohsiung. Esta cidade já foi um importante cenário de vida para a Escola Coreana de Kaohsiung e a associação local de coreanos.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)

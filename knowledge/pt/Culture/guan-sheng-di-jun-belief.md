@@ -1,14 +1,14 @@
 ---
-title: 'Guan Sheng Di Jun: como um general derrotado se tornou o deus todo-poderoso de Taiwan'
-description: 'O general Guan Yu, do período dos Três Reinos, foi derrotado e decapitado, mas em Taiwan deu origem ao sistema de crença em Enzhugong, o “Senhor Benfeitor”, único no mundo — e o templo de Guan mais movimentado do país não permite sequer acender uma vareta de incenso.'
+title: 'Senhor Guan Sheng Di Jun: como um general derrotado se tornou o deus onipotente de Taiwan'
+description: 'Em 1665, Zheng Jing construiu o Salão do Imperador Guan na Prefeitura de Chengtian, que hoje é o Templo Oficial de Artes Marciais; em 1727, a corte Qing elevou-o a sacrifício oficial. Em Taiwan, o Senhor Guan expandiu-se desde o Grande Imperador Subjugador de Demônios para se tornar protetor da educação, do comércio e da polícia; o confucionismo o venera como Santo Imperador do Equilíbrio Cultural, e os comerciantes tradicionais, através da contabilidade, o reverenciam como guardião do comércio; na década de 1950, havia cerca de 200 templos de Guan Di em toda a ilha, hoje ultrapassam 400; na crença dos Cinco Senhores da Graça, o Senhor Guan Sheng Di Jun ocupa o primeiro lugar. O Templo Xingtian em Taipei recebe mais de 6 milhões de visitas por ano; em 2014, removeu todos os queimadores de incenso e mesas de oferendas, substituindo o incenso pela "fragrância do coração moral".'
 date: 2026-03-26
 category: 'Culture'
 tags:
   [
-    'Guan Sheng Di Jun',
-    'Enzhugong',
+    'Senhor Guan Sheng Di Jun',
+    'Senhor da Graça',
     'Templo Xingtian',
-    'religião popular',
+    'crença popular',
     'cultura dos templos',
   ]
 subcategory: '宗教與民俗'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T07:51:01.495423+00:00'
+translatedAt: '2026-12-17T03:24:13.970521+00:00'
 ---
 
 # Guan Sheng Di Jun: como um general derrotado se tornou o deus todo-poderoso de Taiwan
