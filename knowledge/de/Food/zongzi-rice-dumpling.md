@@ -1,17 +1,17 @@
 ---
-title: 'Zongzi: Die kulinarische Erinnerung Taiwans'
-description: 'Taiwanische Zongzi sind keine einzelne Speise, sondern die Überlagerung von vier Inselgedächtnissen: Minnan, Hakka, Außerhalb der Insel und indigene Völker; jeder Bissen erzählt eine Reise.'
+title: 'Zongzi'
+description: 'Taiwans Symbol des Drachenbootfestes: Ein Zongzi vereint die Erinnerungen vierer Ethnien. Nord- und Süd-Zongzi unterscheiden sich durch „Süden kocht, Norden dämpft“, Präferenzunterschiede betreffen lokale Identität, nicht Ethnizität. Nach 1949 kamen Huzhou-Zongzi und Guangdong-Zongzi mit militärischem und zivilem Festlandchinesen in die Militärsiedlungen. Tainans Cai-Zongzi verwendet nur Klebreis, Erdnüsse und wird in Alpinia-Blättern gekocht. Die cinavu der Paiwan und andere Blattwickelgerichte haben nichts mit dem Drachenbootfest zu tun. 2025 brach der Zongzi-Absatz von Beinong mit 190.000 Stück einen neuen Rekord. Der jährlich ausgetragene Nord-Süd-Zongzi-Krieg streitet nicht um den besseren Geschmack, sondern um die Version der Mutter in der Erinnerung – der Geschmacksstreit ist eigentlich ein Abbild der Identitätssuche.'
 date: 2026-04-05
 category: 'Food'
 tags:
   [
-    'Laternenfest',
+    'Drachenbootfest',
     'Esskultur',
     'Minnan',
     'Hakka',
-    'Auswanderer',
-    'Indigene',
-    'Festtagsspeise',
+    'Waishengren',
+    'Ureinwohner',
+    'Festtagsessen',
   ]
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-09-15T19:45:39+08:00'
+translatedAt: '2026-12-16T23:21:29.978828+00:00'
 ---
 
 # Zongzi

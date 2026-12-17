@@ -1,17 +1,9 @@
 ---
-title: 'Der Open-Source-Geist Taiwans – Ingenieure, die mit Leidenschaft Strom erzeugen'
-description: 'Die einflussreichsten Open-Source-Projekte Taiwans sind nicht Software, sondern eine Gruppe von Ingenieuren, die bei Hackathons der Regierung sagen: „Ihr schafft es nicht, wir machen es.“'
+title: 'Taiwans Open-Source-Geist — Entwickler, die aus Idealismus arbeiten'
+description: 'Taiwans Open-Source-Kultur wird von einer Gruppe Entwickler getragen, die aus Idealismus arbeiten: 2012 gründete Kao Chia-liang g0v, nachdem er eine 40-sekündige Regierungsanzeige gesehen hatte; es fanden insgesamt mehr als 70 Hackathons statt. 2020 entstand innerhalb von 72 Stunden nach Einführung der Masken-Namensregistrierung eine Maskenkarte, innerhalb einer Woche gab es mehr als 100 zugehörige Anwendungen und fast tausend beteiligte Entwickler. Das von Internist Hong Jen-yu geschriebene LXDE läuft auf Linux-Maschinen weltweit, und Huang Ching-chun bietet an der Nationalen Cheng-Kung-Universität Taiwans einzigen universitären Kurs an, der den neuesten Linux-Kernel systematisch auseinander nimmt. Die staatlich geförderte Free Software Forge wurde eingestellt, doch das Ökosystem brach nicht zusammen — Taiwan mangelt es nicht an Weekend-Hackern, sondern an Vollzeitstellen für Open-Source-Arbeit.'
 date: 2026-03-29
 category: 'Technology'
-tags:
-  [
-    'Open Source',
-    'Regierung',
-    'COSCUP',
-    'GitHub',
-    'Civic Tech',
-    'Freie Software',
-  ]
+tags: ['Open Source', 'g0v', 'COSCUP', 'GitHub', 'Civic Tech', 'Freie Software']
 subcategory: '社群與數位文化'
 author: 'p3nchan'
 featured: false
@@ -21,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣開源精神.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:8cc121a9cccbf90a'
 sourceBodyHash: 'sha256:98feb4bab36f053f'
-translatedAt: '2026-11-05T05:22:03.053660+00:00'
+translatedAt: '2026-12-16T23:12:36.049584+00:00'
 ---
 
 > Die Größe der Softwareindustrie in Taiwan ist nicht weltweit führend, aber über 44.000 Nutzer markieren Taiwan auf GitHub; die Community-Hackathons haben kumulativ mehr als 70 Veranstaltungen und Tausende von Beitragenden gesehen – fast alle sind Privatentwickler, die nach Feierabend aus eigener Tasche zahlen. Dieser Artikel beleuchtet nicht nur „g0v“, sondern zeichnet eine vollständige Landkarte der Open-Source-Kultur Taiwans aus den vier Blickwinkeln: Mensch, Gemeinschaft, Bildung und Industrie.

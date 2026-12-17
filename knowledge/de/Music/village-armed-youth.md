@@ -1,19 +1,19 @@
 ---
-title: 'Die bewaffneten Jugend aus dem Land: Die Musik der Widerstandsbewegung'
-description: 'Jiang Yu-da und seine Volkslieder wurden zehn Jahre lang an Protestorten gesungen, bevor er in seine Heimat Changhua zurückkehrte und zwei Jahre kreative Blockaden erlebte – das nannte er seinen revolutionärsten Moment.'
+title: 'Ländliche bewaffnete Jugend'
+description: 'Folkband der Landbewegung, die Ländliche bewaffnete Jugend wurde 2007 von Jiang Yuda, der aus Tianzhong in Changhua stammt, gegründet. Sie sangen vom Losheng-Sanatorium, dem Sanying-Stamm bis zur Zhang-Apotheke in Dapu, Miaoli. 2014 gewann „Die Stadt, die ihr Gedächtnis verlor“ den Golden Indie Music Award für den besten Folk-Song; nachdem A-da 2015 nach Ershui in Changhua zurückgekehrt war, konnte er zwei Jahre lang kein Lied schreiben, bis 2017 das Album „Wurzel“ für den Golden Melody Award als bestes taiwanesisches Album und Album des Jahres nominiert wurde. Für ihn bedeutet das Verlassen der Straße nicht den Rückzug: im Feld die verschwindenden ländlichen Klänge festzuhalten und wie damals auf dem Ketagalan-Boulevard zu singen, sind ein und dasselbe, und auch eine fokussiertere Revolution.'
 date: 2026-04-27
 category: 'Music'
 tags:
   [
-    'bewaffnete Jugend aus dem Land',
-    'Jiang Yu-da',
-    'Adat',
-    'Volkslied',
+    'Ländliche bewaffnete Jugend',
+    'Jiang Yuda',
+    'A-da',
+    'Folk',
     'Sozialbewegung',
-    'Landthematik',
-    'Le Sheng Pflegeheim',
-    'Dapu-Ereignis',
-    'unabhängige Musik',
+    'Landthemen',
+    'Losheng-Sanatorium',
+    'Dapu-Vorfall',
+    'Unabhängige Musik',
     'Golden Melody Awards',
   ]
 subcategory: '獨立與搖滾'
@@ -25,10 +25,10 @@ readingTime: '8min'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/農村武裝青年.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:eb6f1df3d28721d6'
 sourceBodyHash: 'sha256:a7bd89eaeb441ced'
-translatedAt: '2026-09-16T11:57:45+08:00'
+translatedAt: '2026-12-16T23:24:59.145223+00:00'
 ---
 
 # Die bewaffneten Jugend aus dem Land

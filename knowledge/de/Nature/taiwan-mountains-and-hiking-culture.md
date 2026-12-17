@@ -1,17 +1,17 @@
 ---
-title: 'Taiwan: Berge und Bergkultur'
-description: '268 Gipfel über drei Tausend Meter auf einer Insel – doch Taiwanesen brauchten ein halbes Jahrhundert, bis sie endlich frei auf eigene Berge zugreifen konnten.'
+title: 'Taiwans Gebirge und die Bergsteigerkultur'
+description: 'Mit der weltweit höchsten Dichte an Hochgebirgen beherbergt Taiwan – obwohl seine Fläche weniger als neun Zehntel der Schweiz beträgt – 268 Gipfel über 3.000 Meter; der Yushan mit 3.952 Metern ist der höchste Berg Nordostasiens. Der Vermessungstechniker Lin Wen-an wählte die „100 Gipfel Taiwans“ aus, und mit der Gründung des „100 Peaks Club“ im Jahr 1972 wurde das Besteigen aller hundert Gipfel zum ultimativen Ziel für Bergsteiger. Die seit den 1950er Jahren bestehenden Zugangsbeschränkungen hielten fast siebzig Jahre lang an, bis die Politik „Respekt gegenüber den Bergen“ im Jahr 2019 die Wälder wieder öffnete – woraufhin die Zahl der Bergunfälle im Folgejahr sprunghaft auf 454 anstieg. Von den Erkundungen durch Mori Shino-suke und den Reformen bei der Bergrettung nach dem Fall Chang Po-wei bis hin zur Kapazitätsgrenze des Jiaming-Sees: Diese Insel lernt noch immer, wie sie mit ihren Bergen koexistieren kann.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'Berge',
-    'Bergkultur',
-    'hundert Gipfel',
-    'See der Sinnreichen',
+    'Gebirge',
+    'Bergsteigerkultur',
+    '100 Gipfel',
+    'Jiaming-See',
     'Bergunfälle',
-    'Berge öffnen',
-    'Morii Shūnosuke',
+    'Öffnung der Bergwälder',
+    'Mori Shino-suke',
     'Lin Wen-an',
   ]
 subcategory: '山岳與登山'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-07-25
 lastHumanReview: true
 translatedFrom: 'Nature/台灣山岳與登山文化.md'
-sourceCommitSha: '6d3808267'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:578491ed43f8d7d0'
 sourceBodyHash: 'sha256:be3b3f9150c7c64e'
-translatedAt: '2026-09-21T00:58:38+08:00'
+translatedAt: '2026-12-16T22:57:05.969526+00:00'
 ---
 
 # Taiwan: Berge und Bergkultur

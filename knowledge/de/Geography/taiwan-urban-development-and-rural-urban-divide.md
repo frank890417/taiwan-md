@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Urbanisierung und die Stadt-Land-Kluft'
-description: '70 Jahre vom Agrarstaat zur Urbanisierung, sechs Sondergemeinden konzentrieren 70 % der Bevölkerung – Licht und Schatten: blühendes Taichung vs. verfallendes Yunlin, ein harter Kontrast'
+title: 'Taiwans städtische Entwicklung und die Stadt-Land-Kluft'
+description: 'Nach dem Krieg wandelte sich Taiwan von einer Agrarinsel zu einer urbanen Insel: Die Urbanisierungsrate stieg von 24 % im Jahr 1950 auf 78 % im Jahr 2020 – ein Wandel in 50 Jahren, der als rasant bezeichnet werden kann. Nach der Bildung der sechs Sondergemeinden 2010 drängten sich 70 % der Bevölkerung auf 30 % der Landfläche und erwirtschafteten 72 % der Steuereinnahmen; 2023 überholte Taichung sogar Taipeh und wurde zur zweitgrößten Stadt. Doch das Verhältnis von Hauspreisen zu Einkommen in Taipeh beträgt das 15,86-Fache, Yunlin verlor in 30 Jahren 150.000 Einwohner, und 2023 hatten landesweit 47 Grundschulen weniger als 50 Schüler. Die Stadt-Land-Kluft ist eine Folge der Entwicklung, nicht Schicksal; entscheidend ist, den Abstand in Vielfalt zu verwandeln und den ländlichen Räumen ihre eigene Wertposition zu ermöglichen.'
 date: 2026-03-21
 category: 'Geography'
 tags:
   [
-    'Urbanisierung',
+    'Städtische Entwicklung',
     'Stadt-Land-Kluft',
-    'sechs Sondergemeinden',
+    'Sechs Sondergemeinden',
     'Bevölkerungswanderung',
-    'Regionalentwicklung',
+    'Regionale Entwicklung',
   ]
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣都市發展與城鄉差距.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:bfa78a33fd163a9a'
 sourceBodyHash: 'sha256:aa0440f383f174b1'
-translatedAt: '2026-11-05T16:47:46+08:00'
+translatedAt: '2026-12-16T23:09:32.337839+00:00'
 ---
 
 # Taiwans Urbanisierung und die Stadt-Land-Kluft

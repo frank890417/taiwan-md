@@ -1,18 +1,18 @@
 ---
-title: 'Yin Haiguang: Der Philosoph, der den Liberalismus in Taiwan pflanzte, in Gangs 18 von Wenzhou'
-description: 'Yin Fusheng (殷福生), ein junger Mann aus Hubei, der im Jahr 1949 nach Taipeh kam und unter dem Pseudonym Yin Haiguang zu einem Hauptschriftsteller von *Free China* (自由中國) und Professor an der Philosophischen Fakultät der National Taiwan University wurde. Er nutzte die logische Empirie, um Studenten „geistige Immunität“ zu lehren, kritisierte in Kommentaren die dritte Amtszeit Chiang Kai-sheks und wurde in Gangs von Wenzhou interniert; er starb 1969 im Alter von 49 Jahren an Magentumor und hinterließ das vollständigste geistige Prototyp des taiwanischen Liberalismus.'
+title: 'Yin Hai-kung: Der Philosoph, der den Liberalismus in die Wenzhou Street 18th Lane nach Taiwan brachte'
+description: 'Liberaler Philosoph, Chefredakteur von „Freies China“ und Professor am Institut für Philosophie der National Taiwan University. Er kam 1949 mit der „Central Daily News“ nach Taiwan und machte das antikommunistische Magazin zu einem Lehrbuch des Liberalismus. 1960 schrieb er den Essay „Der Strom des großen Flusses lässt sich nicht aufhalten“, woraufhin drei Tage später Lei Zhen verhaftet wurde. Yin selbst wurde nicht inhaftiert, aber er wurde in der Wenzhou Street 18th Lane unter Überwachung gestellt, wodurch ihm der öffentliche Raum für Äußerungen systematisch entzogen wurde. Die Gespräche in seinem Wohnzimmer brachten Denker wie Lin Yuchang, Zhang Hao und Li Ao hervor. „Ausblick auf die chinesische Kultur“ wurde 1966 verboten; er starb 1969 im Alter von 49 Jahren an Magenkrebs. Das Wohnzimmer in der Wenzhou Street wurde nicht geschlossen, es änderte nur seine Form und wartet darauf, dass jemand, der bereit ist, den Preis zu zahlen, es wieder öffnet.'
 date: 2026-05-02
 category: 'People'
 tags:
   [
-    'Yin Haiguang',
-    'Free China',
-    'Lei Zhen-Fall',
-    'Philosophische Fakultät NTU',
+    'Yin Hai-kung',
+    'Freies China',
+    'Lei Zhen Vorfall',
+    'Philosophisches Institut der NTU',
     'Liberalismus',
-    'Weiße Terrorherrschaft',
+    'Weiße Terror',
     'Wenzhou Street',
-    'Perspektiven der chinesischen Kultur',
+    'Ausblick auf die chinesische Kultur',
   ]
 subcategory: '科學與學術'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/殷海光.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:0d8d9acd7b29d4d0'
 sourceBodyHash: 'sha256:51ae38d79a7cc954'
-translatedAt: '2026-09-16T11:57:45+08:00'
+translatedAt: '2026-12-16T23:02:46.851690+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:**
