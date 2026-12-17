@@ -1,9 +1,9 @@
 ---
 title: 'Pan y repostería de Taiwán'
-description: 'Desde el campeonato mundial de Wu Pao-chun hasta la expansión internacional de 85°C, descubre el encanto único del pan taiwanés'
+description: "Desde campeones mundiales hasta cadenas multinacionales, la repostería taiwanesa tiene logros tanto en el ámbito técnico como en el comercial: en 2010, Wu Pao-chun ganó el campeonato de pan europeo en la Copa del Mundo de Maestros Panaderos con su 'Arroz fermentado con aroma a lichi'; el equipo de Taiwán ganó el Campeonato Mundial de Pan en 2015 y 2017, dos ediciones consecutivas, y en 2022 obtuvo por primera vez el campeonato por equipos de la Copa del Mundo; 85°C, desde su primera tienda en el condado de Taipéi en 2004, se expandió a Australia, Shanghái e Irvine, Estados Unidos. La estética taiwanesa 'sin límites' del pan con cebollín y del pan con carne desmenuzada complementa, en lugar de excluir, la tendencia europea que busca la pureza; la repostería taiwanesa, cuyas técnicas provienen de Europa, América y Japón, ha crecido desde la producción hasta la marca."
 date: 2026-03-19
 category: 'Food'
-tags: ['pan', 'repostería', 'Wu Pao-chun', 'pan taiwanés', '85°C']
+tags: ['Pan', 'Repostería', 'Wu Pao-chun', 'Pan taiwanés', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-16T23:13:17.092757+00:00'
 ---
 
 # Pan y repostería de Taiwán

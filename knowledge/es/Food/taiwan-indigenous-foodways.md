@@ -1,19 +1,19 @@
 ---
-title: 'La cultura alimentaria de los pueblos indígenas de Taiwán'
-description: 'Desde el fuego de AKAME hasta el universo vegetal del pueblo A-mei: cómo la gastronomía indígena de Taiwán reaviva la mirada mundial tras tres milenios.'
+title: 'Cultura gastronómica de los pueblos indígenas de Taiwán'
+description: 'Tres mil años de lenguaje culinario insular: las 16 etnias indígenas oficialmente reconocidas en Taiwán poseen sus propios universos alimentarios. En 2023, AKAME —que significa "fuego" en el idioma Paiwan— en Sandimen, Pingtung, alcanzó el puesto 39 en la lista de los "50 mejores restaurantes de Asia". El chef Paiwan Peng Tian-en traduce la memoria de su tribu al plato, mientras que Yang Po-wei de Sinasera 24 utiliza plantas silvestres de la etnia Amis en sus recetas. Los Amis pueden consumir más de 200 tipos de plantas silvestres; por otro lado, el canto de oración para la cosecha de mijo del pueblo Bunun fue registrado por la UNESCO, tras una época en la que el cultivo de mijo casi desapareció en la década de 1970. Desde 2014, el Consejo de Asuntos Indígenas ha invertido más de NT$400 millones para fomentar las industrias tribales. Sin embargo, la verdadera cuenta regresiva es el conocimiento alimentario que se lleva consigo cada anciano.'
 date: 2026-03-29
 category: 'Food'
 tags:
   [
-    'pueblos indígenas',
-    'cultura alimentaria',
-    'mijo',
-    'vegetales',
+    'Pueblos indígenas',
+    'Cultura gastronómica',
+    'Mijo',
+    'Plantas silvestres',
     'Paiwan',
-    'A-mei',
-    'Atayal',
-    'cocina tribal',
-    'resurgimiento culinario',
+    'Amis',
+    'Yami (Tao)',
+    'Cocina tribal',
+    'Renacimiento culinario',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ featured: false
 lastVerified: 2026-03-29
 lastHumanReview: false
 image: '/article-images/food/amis-music-festival-dancers-2016.webp'
-imageAlt: 'Bailarines indígenas del festival de música A-mei en 2016'
+imageAlt: 'Bailarines indígenas en el Festival de la Música Amis de 2016'
 imageCredit: 'HaeB / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_at_Amis_Music_Festival_2016_IMF0936.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-07T00:53:02.384056+00:00'
+translatedAt: '2026-12-16T23:06:07.444142+00:00'
 ---
 
 # Cultura Alimentaria de los Pueblos Indígenas de Taiwán
@@ -100,7 +100,7 @@ Las técnicas culinarias de los pueblos indígenas de Taiwán no son muchas, per
 
 El cinavu (cinavu) es un alimento festivo que los pueblos paiwan y rukai preparan en bodas y ceremonias. Se envuelve carne de cerdo marinada y mijo en hojas de physalis, se ata una capa adicional con hojas de jengibre silvestre (Alpinia zerumbet) y se cuece al vapor en cestas de bambú. Al abrirlo, los aromas estratificados de las tres plantas surgen como olas. La elaboración del cinavu requiere la colaboración de toda la familia; la técnica de envolver las hojas se aprende de los mayores, y la forma de plegarlas varía sutilmente según la familia. Los investigadores culturales registran que saber envolver cinavu demuestra que se ha aprendido la herencia alimentaria familiar, siendo un indicador cultural para juzgar si uno está listo para asumir responsabilidades de adulto.
 
-Sobre qué hojas se usan para el cinavu y cómo lo llaman cada pueblo y aldea, véase 〈[Cinavu (cinavu)](/food/奇拿富)〉.
+Sobre qué hojas se usan para el cinavu y cómo lo llaman cada pueblo y aldea, véase 〈[Cinavu (cinavu)](/es/food/cinavu)〉.
 
 La carne a la piedra es un producto directo de la vida en la montaña de los pueblos paiwan y rukai. El gneis de la Cordillera Central se calienta de manera uniforme y no se fractura, actuando como una plancha natural. La carne de jabalí y ciervo cazados se asa lentamente sobre la piedra, sazonada con cebolla espinosa y maqaw (pimienta de montaña), sin necesidad de otros condimentos. La relación entre el alimento, la geología y las especias es el resultado de generaciones de diálogo de los habitantes locales con esta cordillera.
 

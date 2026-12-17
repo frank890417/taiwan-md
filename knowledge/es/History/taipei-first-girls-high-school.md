@@ -1,15 +1,15 @@
 ---
-title: 'El Colegio Femenino de Beiyi: Cómo una institución femenina preserva la memoria educativa, corporal y pública'
-description: 'Desde la selección colonial en 1904 hasta el uniforme verde antiaéreo en 1952, el Colegio Femenino de Beiyi no es solo cuna del liderazgo femenino taiwanés, sino un museo de política espacial en miniatura.'
+title: "Escuela Secundaria de Chien-nü (Taipei First Girls' High School): Cómo un campus femenino preserva la memoria académica, corporal y pública"
+description: 'Una escuela femenina con cien años de historia en Taipéi. Su predecesora fue la Tercera Escuela Secundaria Femenina de la Escuela de Lengua Nacional, fundada en 1904, que inicialmente ofrecía educación secundaria para mujeres japonesas y taiwanesas en Taiwán; tras la coexistencia de ambos grupos, la proporción de estudiantes taiwanesas seguía siendo muy baja. En 1933 se completó el edificio Guangfu; en 1952, debido a que la escuela estaba situada junto a la Presidencia, la directora Jiang Xuezhu propuso sustituir los vestidos negros con blusas blancas por uniformes verde oscuro para que las estudiantes pudieran camuflarse entre los arbustos en caso de bombardeo. Desde la selección colonial y la educación científica de la Guerra Fría, hasta el uso de la poesía por parte de las alumnas para satirizar las barreras físicas, lo que se preserva bajo el prestigio de esta escuela de élite es la lucha entre el cuerpo femenino, el poder y la memoria pública.'
 category: 'History'
 date: 2026-08-26
 tags:
   [
     'Educación',
     'Arquitectura',
-    'HistoriaFemenina',
+    'Historia de las mujeres',
     'Taipéi',
-    'PatrimonioHistórico',
+    'Monumentos históricos',
   ]
 subcategory: '社會與日常史'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
   where_it_hedges: '對於「第一」的頭銜，嚴格區分日治時期的制度定位與戰後名校聲望的形成過程。'
   whos_pushing_back: '挑戰將女子教育簡化為單純「啟蒙」或「壓迫」的二元論，呈現學生在秩序縫隙中發展出的自主性。'
 translatedFrom: 'History/北一女.md'
-sourceCommitSha: '773dc2597'
+sourceCommitSha: 'aa1848d0b4'
 sourceContentHash: 'sha256:de11aad3f14ac9df'
 sourceBodyHash: 'sha256:64f1c0f569ea5a00'
-translatedAt: '2026-09-13T00:44:01+08:00'
+translatedAt: '2026-12-16T23:10:59.539307+00:00'
 ---
 
 > **Resumen de 30 segundos:** La historia del Colegio Femenino de Beiyi (Taipei Municipal First Girls' High School) no es solo una lista de escuelas prestigiosas, sino una microhistoria de la modernidad taiwanesa. Desde su función como filtro para élites japonesas en 1904, hasta el Edificio Guangfu completado en 1933; desde el "uniforme verde" surgido por las necesidades antiaéreas de la Guerra Fría en 1952, hasta ser un "campus inexpugnable" vecino al Palacio presidencial hoy. Este campus ha preservado cómo se disciplinó el cuerpo femenino, cómo se desarrolló la educación científica de la Guerra Fría y cómo sus estudiantes desarrollaron una cosmovisión única en los márgenes del núcleo de poder.[^1] [^2]

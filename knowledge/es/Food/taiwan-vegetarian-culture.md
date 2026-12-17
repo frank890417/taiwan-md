@@ -1,15 +1,15 @@
 ---
-title: 'Cultura vegetariana de Taiwán'
-description: 'La proporción de población vegetariana en Taiwán se encuentra entre las tres más altas del mundo, evolucionando desde la tradición budista hasta la innovación moderna de los sustitutos alimenticios.'
+title: 'Cultura vegetariana en Taiwán'
+description: 'Con una de las poblaciones vegetarianas más altas del mundo, Taiwán ha integrado los preceptos budistas en su vida cotidiana. Aproximadamente el 13-14 % de la población es vegetariana, lo que supone más de 3 millones de personas. Tras 1949, la llegada de monjes y la promoción de Tzu Chi sentaron las bases religiosas. Con unos 6,000 restaurantes vegetarianos en todo el país, CNN incluyó a Taipéi entre las diez ciudades más vegetarianas del mundo. Taiwán destaca en la producción de sustitutos cárnicos, desde proteína de soja hasta proteínas de guisante y hongos; marcas como Uni-President, I-Mei y Song Zhen exportan a China y el sudeste asiático, y la Guía Michelin de Taipéi recomienda múltiples restaurantes vegetarianos. Tras la motivación religiosa, la salud y la protección del medio ambiente han tomado el relevo: tras la comercialización de la carne artificial, Taiwán debe decidir si se posiciona como exportador de tecnología o como receptor de mercado.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Vegetarianismo',
-    'Budismo',
-    'Sustitutos alimenticios',
+    'vegetarianismo',
+    'budismo',
+    'sustitutos cárnicos',
     'Tzu Chi',
-    'Restaurantes vegetarianos',
+    'restaurantes vegetarianos',
   ]
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
@@ -17,17 +17,17 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: 'Letrero vegetariano taiwanés'
+imageAlt: 'Letrero de un restaurante vegetariano al estilo taiwanés'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-22T08:09:28+08:00'
+translatedAt: '2026-12-16T23:17:09.620074+00:00'
 ---
 
 # Cultura vegetariana de Taiwán
