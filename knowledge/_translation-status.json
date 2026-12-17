@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T03:39:49+08:00",
-    "zhCommitHead": "ba512ca85b",
+    "lastUpdated": "2026-12-18T04:00:57+08:00",
+    "zhCommitHead": "fa70bc6373",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -52,18 +52,18 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1268,
+        "fresh": 1269,
         "stale": 5,
         "metadata_stale": 28,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 11,
         "metadata_stale": 46,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "id": {
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 5,
         "metadata_stale": 42,
-        "missing": 158,
+        "missing": 157,
         "orphan": 0
       },
       "de": {
@@ -14824,8 +14824,8 @@
           "sourceContentHash": "sha256:d9043d26e11699de",
           "sourceBodyHash": "sha256:b80825710cc442a9",
           "translatedAt": "2026-12-18T00:49:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fa70bc63",
+          "translationLastModified": "2026-12-18T03:39:50+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 31211,
@@ -14939,7 +14939,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 62654,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "status": "missing"
@@ -33421,8 +33434,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fa70bc63",
+          "translationLastModified": "2026-12-18T03:39:50+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 34303,
@@ -61062,8 +61075,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:15+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fa70bc63",
+          "translationLastModified": "2026-12-18T03:39:50+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 29793,
@@ -61120,10 +61133,36 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 33629,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:29+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 40048,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
