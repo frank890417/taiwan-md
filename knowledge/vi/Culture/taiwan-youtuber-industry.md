@@ -1,10 +1,9 @@
 ---
-title: 'Ngành YouTuber và văn hóa Đài Loan: Từ Thái A Ca đến Kì Huyền, lịch sử tiến hóa văn hóa số của một đảo quốc'
-description: 'Một người sáng tạo bắt đầu từ ảo thuật làm sao trở thành YouTuber đầu tiên của Đài Loan đạt mười triệu người đăng ký? Đằng sau đó là câu chuyện hoàn chỉnh về văn hóa âm thanh hình ảnh mạng Đài Loan từ giải trí bản địa tiến hóa thành xuất khẩu quốc tế.'
+title: 'Ngành công nghiệp và văn hóa YouTuber tại Đài Loan: Từ Thái A Ca đến Kì Hiên, lịch sử tiến hóa văn hóa số của một đảo'
+description: "Năm 2008, Thái A Ca bắt đầu tải lên các video tình hình yêu nước Đài Loan; năm 2014, ông trở thành YouTuber đầu tiên tại Đài Loan đạt một triệu người đăng ký; năm 2017, 'Nhóm Người Này' vượt qua 2 triệu người đăng ký; năm 2019, Giải Tẩu Chung được tổ chức lần đầu. Ngày 9 tháng 3 năm 2024, kênh 'Chi Hsuan Tricking' của Ngô Kì Hiên trở thành kênh đầu tiên tại Đài Loan đạt mười triệu người đăng ký; năm 2023, lượt xem tích lũy đã vượt quá 2,5 tỷ lần. YouTube tại Đài Loan tiếp cận hơn 95% người dùng internet, tuy nhiên doanh thu quảng cáo của người tạo nội dung chỉ chiếm 20 đến 40% tổng thu nhập, phần lớn chuyển hướng sang hợp tác tài trợ và kinh doanh thương hiệu cá nhân; năm 2023, VTuber chiếm 42 vị trí trong bảng xếp hạng 100 hàng đầu Super Chat tại Đài Loan, chiếm 38% số tiền."
 date: 2026-03-23
 category: 'Culture'
-tags:
-  ['Văn hóa', 'Văn hóa số', 'YouTuber', 'Video trực tuyến', 'Tác động xã hội']
+tags: ['Văn hóa', 'Văn hóa số', 'YouTuber', 'Video mạng', 'Tác động xã hội']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-04T14:05:42.016973+00:00'
+translatedAt: '2026-12-17T02:38:45.816550+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Tháng 3 năm 2024, YouTuber người Đài Loan chuyên ảo thuật 「Chi Hsuan Tricking」 trở thành người sáng tạo đầu tiên tại Đài Loan đạt mười triệu người đăng ký, đánh dấu văn hóa YouTube tại Đài Loan từ các video sự kiện yêu nước của Cài A Gia năm 2008 đã tiến hóa thành nền tảng xuất nội dung có khả năng cạnh tranh quốc tế. YouTube tại Đài Loan tiếp cận được hơn 95% người dùng Internet, tỷ trọng thời gian xem Shorts (video ngắn) đã vượt quá 75%, người sáng tạo đang trong giai đoạn chuyển型 từ sản xuất thuần túy video sang xây dựng thương hiệu và đa dạng hóa biến hiện.

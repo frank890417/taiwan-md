@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:e1d91488820e4397'
-sourceBodyHash: 'sha256:886de6746d5357e2'
-translatedAt: '2026-12-16T10:39:10.035195+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:ff83bac329b1d058'
+sourceBodyHash: 'sha256:def6d4350630584a'
+translatedAt: '2026-12-17T02:24:20.116102+00:00'
 ---
 
 # Văn hóa xe máy ở Đài Loan
@@ -96,15 +96,15 @@ Nhưng câu chuyện đổi ngược vào năm 2024. Vào tháng 9, Lu Huyệt S
 
 Đây là chương không ngờ của cuộc cách mạng điện 2 bánh ở Đài Loan: một công ty được Fast Company xếp hạng là "Doanh nghiệp sáng tạo nhất Đông Á", được MIT Technology Review đưa vào danh sách quan sát công nghệ khí hậu, nhưng người sáng lập lại rời đi chính vào lúc cần thiết nhất.
 
-## Chiến trường bên ngoài trạm đổi pin
+## Chiến trường ngoài các trạm đổi pin
 
-Gogoro không phải là lựa chọn xe máy điện duy nhất tại Đài Loan. Hãng này mở nền tảng đổi pin cho các nhà sản xuất khác, Yamaha tung ra EC-05, KYMCO tung ra dòng Ai, PGO và eMOVING của China Motor Corporation cũng tham gia, nhưng KYMCO (Quang Dương) chọn một con đường khác.
+Gogoro không phải là lựa chọn xe máy điện duy nhất tại Đài Loan. Công ty này đã mở cửa nền tảng đổi pin cho các nhà sản xuất khác: Yamaha ra mắt dòng EC-05, Kymco (宏佳騰) tung ra dòng Ai, trong khi PGO và eMOVING của China Motor (中華汽車) cũng gia nhập hệ sinh thái này. Tuy nhiên, Kymco (光陽) lại chọn một con đường khác.
 
-KYMCO (Quang Dương) triển khai hệ thống đổi pin Ionex riêng, không gia nhập khối Gogoro. SYM cũng đang quan sát. Thái độ của hai cự nhân bản địa rất rõ ràng: điện động hóa là tất yếu, nhưng không nhất thiết phải dùng nền tảng của người khác.
+Kymco đã triển khai hệ thống đổi pin Ionex của riêng mình thay vì gia nhập phe Gogoro. SYM (三陽) hiện vẫn đang trong trạng thái quan sát. Thái độ của hai gã khổng lồ nội địa này rất rõ ràng: điện hóa là tất yếu, nhưng không nhất thiết phải sử dụng nền tảng của đối thủ.
 
-Sự thúc đẩy từ chính phủ rất lớn. Trợ mua xe từ trung ương và địa phương cao nhất lên tới NT$30.000, xe máy điện được miễn thuế biển số, đỗ xe có ưu đãi. Nhưng mục tiêu cấm bán hoàn toàn xe máy chạy xăng vào năm 2035, dưới áp lực ngành công nghiệp đã từ "chắc chắn" biến thành "hướng đi".
+Chính phủ cũng đang tạo ra lực đẩy rất lớn. Các khoản trợ giá mua xe từ trung ương đến địa phương có thể lên tới NT$30,000; xe máy điện còn được miễn thuế biển số và hưởng các ưu đãi về đỗ xe. Tuy nhiên, mục tiêu cấm bán hoàn toàn xe máy chạy xăng vào năm 2035, dưới áp lực của ngành công nghiệp, đã chuyển từ trạng thái "chắc chắn" sang mức "định hướng".
 
-Thực tế là: trong 700.000 xe máy mới đăng ký trên toàn Đài Loan năm 2025, tỷ lệ xe điện vẫn đang tăng nhưng chưa chiếm ưu thế tuyệt đối. Cơ sở hạ tầng sạc (hoặc đổi pin) ở ngoài khu vực đô thị vẫn còn thiếu hụt. Các chủ tiệm xe máy ở các xã trấn quen sửa hóa khí, không quen thao tác với dây chẩn đoán. Chuyển đổi ngành không chỉ là vấn đề kỹ thuật, mà là vấn đề sinh kế của khoảng 20.000 tiệm xe máy.
+Thực tế cho thấy: trong số 700.000 chiếc xe máy đăng ký mới trên toàn Đài Loan vào năm 2025, tỷ lệ xe điện vẫn đang tăng trưởng nhưng chưa chiếm ưu thế áp đảo. Cơ sở hạ tầng sạc (hoặc đổi pin) tại các khu vực ngoài đô thị vẫn còn thiếu hụt. Các chủ tiệm sửa xe ở nông thôn vốn đã quen với việc sửa bộ chế hòa khí, chứ không quen với việc kết nối dây chẩn đoán lỗi điện tử. Chuyển đổi ngành công nghiệp không chỉ là vấn đề kỹ thuật, mà còn là vấn đề sinh kế của khoảng 20.000 tiệm sửa xe máy (theo dữ liệu từ Cục Công nghiệp năm 2021).
 
 ## Người bạn hàng xóm trong tiệm sửa xe máy
 
@@ -138,13 +138,13 @@ Năm 1961, chiếc xe máy đầu tiên tại Xinzhu đã lăn bánh trên con �
 
 ## Tài liệu tham khảo
 
-- [Focus Taiwan: Yamaha Motor Taiwan trở thành công ty con hoàn toàn thuộc sở hữu của công ty mẹ Nhật Bản (11-01-2026)](https://focustaiwan.tw/business/202601110008)
-- [Focus Taiwan: Quốc hội phê duyệt phạt nặng hơn cho vi phạm giao thông (23-12-2025)](https://focustaiwan.tw/politics/202512230006)
-- [Wikipedia: Gogoro — thành lập, huy động vốn, mạng lưới GoStation, Horace Luke từ chức](https://en.wikipedia.org/wiki/Gogoro)
-- [Wikipedia: KYMCO — thành lập năm 1963, sản lượng, hợp tác với BMW](https://en.wikipedia.org/wiki/KYMCO)
-- [Wikipedia: Sanyang Motor — thành lập năm 1954, hợp tác với Honda, chiếc xe máy đầu tiên tại Đài Loan](https://en.wikipedia.org/wiki/SYM_Motors)
-- [Wikipedia: Horace Luke — Xbox, HTC, thành lập Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
-- [Gogoro chính thức: Trang About — sứ mệnh, giải thưởng (Fast Company #1 Châu Á - Thái Bình Dương, MIT Tech Review)](https://www.gogoro.com/about/)
-- [Trang tra cứu thống kê Bộ Giao thông — Số lượng đăng ký xe máy](https://stat.motc.gov.tw/)
-- [Hiệp hội Công nghiệp xe cộ khu vực Đài Loan](http://www.ttvma.org.tw/)
-- [Trung tâm tư vấn lập pháp Viện Lập pháp: Tỷ trọng xe máy điện tăng dần từng năm, công tác hướng dẫn chuyển đổi nâng cấp các cửa hàng xe máy truyền thống cần được đẩy nhanh (trích dữ liệu Cục Công nghiệp khoảng 20.100 hộ)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [Focus Taiwan: Yamaha Motor Taiwan trở thành công ty con do tập đoàn mẹ Nhật Bản sở hữu toàn bộ (11-01-2026)](https://focustaiwan.tw/business/202601110008)
+- [Focus Taiwan: Lập pháp viện thông qua các hình phạt nghiêm khắc hơn đối với vi phạm giao thông (23-12-2025)](https://focustaiwan.tw/politics/202512230006)
+- [Wikipedia: Gogoro — thành lập, huy động vốn, mạng lưới GoStation, sự từ chức của Horace Luke](https://en.wikipedia.org/wiki/Gogoro)
+- [Wikipedia: KYMCO — thành lập năm 1963, sản lượng sản xuất, quan hệ đối tác với BMW](https://en.wikipedia.org/wiki/KYMCO)
+- [Wikipedia: Sanyang Motor — thành lập năm 1954, quan hệ đối tác với Honda, chiếc xe máy đầu tiên tại Đài Loan](https://en.wikipedia.org/wiki/SYM_Motors)
+- [Wikipedia: Horace Luke — Xbox, HTC, sáng lập Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
+- [Trang chủ chính thức của Gogoro: Trang giới thiệu — sứ mệnh, các giải thưởng (Số 1 Châu Á - Thái Bình Dương của Fast Company, MIT Tech Review)](https://www.gogoro.com/about/)
+- [Hệ thống truy vấn thống kê của Bộ Giao thông — Số lượng xe máy đăng ký](https://stat.motc.gov.tw/)
+- [Hiệp hội Công nghiệp Xe cộ Đài Loan](http://www.ttvma.org.tw/)
+- [Trung tâm Ngân sách Lập pháp viện (tháng 11 năm 2021): Tỷ trọng xe máy điện tăng dần qua từng năm, cần đẩy nhanh công tác hỗ trợ chuyển đổi và nâng cấp cho các cửa hàng xe máy truyền thống (dẫn theo dữ liệu từ Cục Công nghiệp khoảng 20.100 cửa hàng)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

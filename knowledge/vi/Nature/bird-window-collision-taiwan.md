@@ -1,15 +1,15 @@
 ---
-title: 'Chủ đề va chạm với cửa kính của chim ở Đài Loan: Kẻ giết đường phố vô hình'
-description: 'Khám phá tình trạng chim hoang dã ở Đài Loan bị thương vong do va chạm với cửa kính, nguyên lý khoa học, tác động theo mùa và các ví dụ giảm thiểu, đồng thời phân tích tiến trình pháp lý của kiến trúc thân thiện với chim ở Đài Loan.'
+title: 'Vấn đề chim va cửa kính tại Đài Loan: Kẻ giết người vô hình của đô thị'
+description: 'Trong các báo cáo tử vong do va chạm vào kính xây dựng của chim hoang dã tại Đài Loan, chim năm màu chiếm 17,67% nhiều nhất, tiếp theo là bồ câu cánh xanh 9,59%, chim sẻ 5,34%, bồ câu đốm cổ 5,29% và diều hâu hồng. Mùa xuân và thu chim di cư, mùa hè từ tháng 6 đến 8 chim non tập bay là thời điểm cao điểm; Nhóm nghiên cứu va cửa kính Đại học Đài Loan ghi nhận hơn 300 trường hợp trong khuôn viên trường trong 5 năm gần đây, một số tòa nhà xanh trở thành điểm nóng do diện tích kính lớn. Viện Nghiên cứu Kiến trúc Bộ Nội vụ dự kiến năm 2026 đưa tiêu chuẩn thiết kế chống va chạm thân thiện với chim vào các chỉ tiêu đánh giá kiến trúc xanh.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Va chạm cửa kính',
-    'Bảo vệ chim',
+    'Va cửa kính',
+    'Bảo tồn chim',
     'Kiến trúc thân thiện sinh thái',
     'Khoa học công dân',
-    'Viện Nghiên cứu Đại bàng Đài Loan',
+    'Hội Nghiên cứu Chim săn mồi Đài Loan',
     'Kiến trúc xanh',
   ]
 subcategory: '野生動物'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-08T00:42:51+08:00'
+translatedAt: '2026-12-17T02:47:35.619646+00:00'
 ---
 
 > **30 giây tóm tắt**

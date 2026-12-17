@@ -1,12 +1,12 @@
 ---
-title: 'Bánh Tart: Ký ức tập thể từ tu viện Ma Cao đến hiện tượng "Ong bâu" ở Đài Loan'
-description: 'Vụ "Hỗn loạn Bánh Tart" đầy thăng trầm năm 1998 không chỉ định hình hành vi tiêu dùng kiểu "ong bâu" của xã hội Đài Loan, mà còn buộc KFC tại đây phải chuyển đổi thành một tiệm bánh tart bị "gà rán làm gián đoạn".'
+title: 'Bánh tart trứng: Từ tu viện Macau đến ký ức tập thể về cơn sốt "xôn xao" tại Đài Loan'
+description: 'Năm 1989, người Anh Andrew đã thành lập tiệm bánh Andrew tại Coloane, Macau, cải tiến công thức kiểu Bồ Đào Nha, trở thành nguồn cơn cho cơn sốt bánh tart trứng kiểu Bồ Đào Nha tại Đài Loan vào năm 1998. Năm 1998, tại đường Dalian, Đài Bắc, người dân đã phải xếp hàng dưới nắng gắt suốt hai giờ đồng hồ; các cửa hàng bánh tart trứng mọc lên như nấm sau mưa khắp Đài Loan, nhưng chưa đầy một năm sau, hàng trăm cửa hàng đã lần lượt đóng cửa, để lại thuật ngữ "hiệu ứng bánh tart trứng". Trước năm 1998, thực đơn của KFC tại Đài Loan không có bánh tart trứng, nhưng sau đó thương hiệu này đã bất ngờ tiếp quản và duy trì thị phần; đến năm 2024, Đài Loan lại dấy lên cơn sốt bánh tart ngàn lớp với họa tiết hình hoa tỏa ra.'
 date: 2026-06-01
 category: 'Food'
 tags:
   [
-    'Bánh Tart',
-    'Hiệu ứng Bánh Tart',
+    'Bánh tart trứng',
+    'Hiệu ứng bánh tart trứng',
     'KFC',
     'Ẩm thực Đài Loan',
     'Tâm lý tiêu dùng',
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-18T00:53:05+08:00'
+translatedAt: '2026-12-17T02:28:34.325919+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:**

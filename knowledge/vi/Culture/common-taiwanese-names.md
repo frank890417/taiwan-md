@@ -1,17 +1,17 @@
 ---
-title: 'Tên Chợ Rau'
-description: "Khi người ta hô vang 'Thịnh An' hay 'Gia Hùng' trên đường phố Đài Loan, có bao nhiêu người sẽ quay lại? Những tên này là phản ánh xã hội Đài Loan, ghi lại tưởng tượng chung về 'cuộc sống tốt đẹp' của các thế hệ khác nhau."
+title: 'Tên phổ biến tại chợ'
+description: 'Phân tích thống kê tên trên toàn quốc của Bộ Nội vụ cho thấy, Thục Phân với 31.879 người đứng đầu tên phổ biến nữ giới, «Gia Hào» và «Thục Phân» liên tục dẫn đầu nam nữ hơn mười năm. Thập niên 1960 đến 1970 phổ biến Thục Phân, Chí Minh, giai đoạn 1980 đến 1995 do Nhã Đình, Nhi Quân thống trị, sau năm 2010 chuyển sang Thừa Ân, Vịnh Thanh, Tử Thanh mang phong cách tiểu thuyết huyền ảo. Năm 2023 lần đầu thống kê tên lặp, toàn Đài Loan hơn 60.000 người, nam giới nhiều nhất là Binh Binh, nữ giới nhiều nhất là Đình Đình; tháng 3 năm 2021 khuyến mãi của Sushiro còn khiến 331 người đổi tên thành «Cá hồi» gây xôn xao.'
 date: 2026-04-19
 category: 'Culture'
 tags:
   [
     'Văn hóa xã hội',
-    'Bộ Nội lực',
+    'Bộ Nội vụ',
     'Văn hóa đặt tên',
-    'Xích Đu Hỗn Loạn',
-    'Thịnh An',
-    'Gia Hùng',
-    'Hoa Trang',
+    'Loạn cá hồi',
+    'Thục Phân',
+    'Gia Hào',
+    'Nhã Đình',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/菜市場名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:b43b81907a3c86ea'
 sourceBodyHash: 'sha256:cf68717b49d8561a'
-translatedAt: '2026-11-19T13:49:50.990670+00:00'
+translatedAt: '2026-12-17T02:44:36.784186+00:00'
 ---
 
 # Tên chợ rau

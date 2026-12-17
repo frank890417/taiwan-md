@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:074571242e474e8e'
-sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
-translatedAt: '2026-12-16T10:41:47.070208+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:55e2604caefc9359'
+sourceBodyHash: 'sha256:07a60df05ee1ce0d'
+translatedAt: '2026-12-17T02:34:51.999904+00:00'
 ---
 
 # Khi sức bệnh tan biến, pháo hoa trở thành truyền thống: Sự phát triển bất ngờ của văn hóa lễ hội ở Đài Loan
@@ -71,17 +71,17 @@ Vào thập niên 1980, một số người bắt đầu lắp ráp hàng nghìn
 
 ### Từ Mê Châu đến Bắc Cảng: Bước ngoặt bất ngờ từ Chiến tranh Thanh-Mãnh
 
-Năm 1730, Lâm Vĩnh Hưng (Lin Yongxing), một người từ Mê Châu, Phúc Kiến, đã mang hương hỏa của Mẫu Tổ (Mazu) đến Đại Giáp, và cứ mỗi 12 năm lại tổ chức đoàn trở về Thiên Các ở Mê Châu để hành hương. Truyền thống hành hương xuyên biển này đã kéo dài hơn 150 năm.
+Năm 1730, Lâm Vĩnh Hưng (Lin Yongxing), một người từ Mê Châu, Phúc Kiến, đã mang hương hỏa của Mẫu Thủy (Mazu) đến Đại Giáp, và cứ mỗi 12 năm lại tổ chức đoàn hành hương trở về Thiên Các ở Mê Châu. Truyền thống hành hương xuyên biển này đã kéo dài hơn 150 năm.
 
-Cho đến cuộc Chiến tranh Thanh-Mãnh năm 1895.
+Cho đến Chiến tranh Thanh-Mãnh năm 1895.
 
-Sau khi Đài Loan bị nhượng cho Nhật Bản, sự ngăn cách chính trị giữa hai bờ khiến cảng Đại An bị bỏ hoang, giao thông đường biển bị cắt đứt. Lễ hành hương Mẫu Tổ tại Đại Giáp buộc phải thay đổi lộ trình: từ hành hương xuyên biển chuyển sang đi đường bộ, và điểm đến cũng thay đổi từ Mê Châu, Phúc Kiến thành Miếu Triều Thiên ở Bắc Cảng, Vân Lâm.
+Sau khi Đài Loan bị nhượng cho Nhật Bản, sự ngăn cách chính trị giữa hai bờ khiến cảng Đại An bị bỏ hoang, giao thông đường biển bị cắt đứt. Lễ hành hương Mazu tại Đại Giáp buộc phải thay đổi lộ trình: từ hành hương xuyên biển chuyển sang đi đường bộ, và điểm đến cũng thay đổi từ Mê Châu, Phúc Kiến thành Miếu Triều Thiên ở Bắc Cảng, Vân Lâm.
 
 ### Bước ngoặt tiếp theo vào năm 1988: Từ Bắc Cảng đến Tân Cảng
 
-Năm 1988, do "tranh chấp về tính chính thống" với Miếu Triều Thiên ở Bắc Cảng, Trấn Lan Cung tại Đại Giáp một lần nữa thay đổi lộ trình hành hương — từ Bắc Cảng chuyển sang Miếu Phụng Thiên ở Tân Cảng, Gia Nghĩa. Sự thay đổi này đã vô tình tạo ra "lộ trình hành hương 300 km" độc nhất vô nhị tại Đài Loan:
+Năm 1988, do "tranh chấp về tính chính thống" với Miếu Triều Thiên ở Bắc Cảng, Trấn Lan Cung tại Đại Giáp một lần nữa thay đổi lộ trình hành hương — từ Bắc Cảng chuyển sang Miếu Phụng Thiên ở Tân Cảng, Gia Nghĩa. Sự thay đổi này đã vô tình tạo nên "lộ trình hành hương 300 km" độc nhất vô nhị tại Đài Loan:
 
-**Lộ trình rước Mẫu Tổ Đại Giáp**: Từ Đại Giáp, Đài Trung $\rightarrow$ Chương Hóa $\rightarrow$ Vân Lâm $\rightarrow$ Tân Cảng, Gia Nghĩa; kéo dài chín ngày tám đêm, xuyên qua 21 xã trấn thuộc 4 huyện thành và đi qua gần một trăm ngôi đền.
+**Lộ trình rước Mazu Đại Giáp**: Từ Đại Giáp, Đài Trung $\rightarrow$ Chương Hóa $\rightarrow$ Vân Lâm $\rightarrow$ Tân Cảng, Gia Nghĩa; kéo dài chín ngày tám đêm, đi qua 21 xã trấn thuộc 4 huyện thành và ghé thăm gần trăm ngôi đền.
 
 ### Từ 3.000 người đến 2 triệu người: Sự bùng nổ hiện đại của hành hương
 
@@ -89,11 +89,11 @@ Năm 1988, do "tranh chấp về tính chính thống" với Miếu Triều Thi�
 - **Giai đoạn 1900–1988**: Hành hương đường bộ đến Bắc Cảng, có hàng vạn người tham gia.
 - **Sau năm 1988**: Lộ trình Tân Cảng, thu hút 2 triệu lượt người mỗi năm.
 
-Năm 2008, Bộ Nội vụ đã chỉ định lễ rước Mẫu Tổ Đại Giáp là Di sản Văn hóa Phi vật thể Quan trọng Quốc gia. Kênh Discovery Channel đã gọi đây là một trong "ba sự kiện tôn giáo lớn nhất thế giới" (đứng cùng hàng với Lễ vọng Giáng sinh tại Vatican và cuộc hành hương Mecca của Hồi giáo).
+Năm 2008, lễ rước Mazu Đại Giáp đã được công nhận là Di sản Văn hóa Phi vật thể Quan trọng Quốc gia. Kênh Discovery Channel đã gọi đây là một trong "ba sự kiện tôn giáo lớn nhất thế giới" (đứng cùng hàng với Lễ vọng Giáng sinh tại Vatican và cuộc hành hương Mecca của Hồi giáo).
 
-> **💡 Bạn có biết**
-> Cuộc hành hương của Mẫu Tổ Bạch Sa Truân còn bí ẩn hơn: không có lộ trình cố định, hoàn toàn dựa vào "chỉ thị của Mẫu Tổ" để quyết định hướng đi.
-> Kiểu "điều hướng theo ý thần" này đã thu hút một lượng lớn người trẻ tham gia, tăng trưởng từ 3.000 người lên 100.000 lượt người chỉ trong vòng 20 năm.
+> **💡 Bạn có biết?**
+> Việc hành hương của Mazu Bạch Sa Truân còn bí ẩn hơn: không có lộ trình cố định, hoàn toàn dựa vào "chỉ thị của Mazu" để quyết định đường đi.
+> Kiểu "điều hướng theo ý thần" này đã thu hút một lượng lớn người trẻ tham gia, giúp quy mô tăng trưởng từ 3.000 người lên 100.000 lượt người chỉ trong vòng 20 năm.
 
 ## Ba lễ hội âm lịch đặc thù của Đài Loan
 

@@ -1,6 +1,6 @@
 ---
-title: 'Trà đạo và mỹ học đời sống Đài Loan'
-description: 'Hương mật từ vết cắn của một loài côn trùng, phong trào dân chủ trong một ngôi nhà cổ kiểu Nhật, thị trường toàn cầu bị chinh phục bởi một ly trà sữa trân châu — văn hóa trà Đài Loan đã phát triển từ di sản thuộc địa thành một mỹ học đời sống độc đáo như thế nào'
+title: 'Trà đạo Đài Loan và Mỹ học đời sống'
+description: 'Năm 1867, thương nhân người Scotland Thomas là đã mở trà hàng tại Băng Giáp, đưa sản phẩm "Formosa Oolong" đến New York, khiến trà nhanh chóng trở thành mặt hàng xuất khẩu lớn nhất của Đài Loan thời nhà Thanh. Trà Đông Phương Mỹ Nhân có hương mật nhờ sự cắn phá của rầy xanh; năm 1855, Lâm Phượng Trì đã mang cây giống trà Thanh Tâm Ô Long từ Vũ Di Sơn về trồng tại Động Đỉnh, Lộc Cốc, tạo nên nguồn gốc của trà Động Đỉnh Ô Long. Vào thập niên 1950, phòng khách trong ký túc xá kiểu Nhật của Chu Đức Vĩ đã trở thành một salon tự do, đến năm 1981, Chu Du đã cải tạo nơi này thành Trà quán Tử Đằng Lư. Năm 2023, trà Ô Long Đài Loan vẫn chiếm khoảng 20% sản lượng toàn cầu.'
 date: 2026-03-25
 category: 'Culture'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-11-18T17:09:41.044278+00:00'
+translatedAt: '2026-12-17T02:31:53.602016+00:00'
 ---
 
 # Trà đạo và mỹ học đời sống Đài Loan
