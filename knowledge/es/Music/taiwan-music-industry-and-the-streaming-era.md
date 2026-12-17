@@ -1,6 +1,6 @@
 ---
-title: 'La industria musical de Taiwán y la era del streaming: el camino de la tienda de discos a las plataformas digitales'
-description: 'Exploración de cómo la industria musical de Taiwán pasó de la época dorada de las tiendas de discos, atravesó la crisis de piratería, lanzó su plataforma de suscripción KKBOX en 2005 y coexiste hoy con Spotify y Apple Music.'
+title: 'La industria musical de Taiwán y la era del streaming: el camino de la transformación desde las tiendas de discos hasta las plataformas digitales'
+description: 'En 1997, el valor anual de la producción musical en Taiwán alcanzó los NT$ 12.3 mil millones, pero en 2003 se contrajo a NT$ 4.5 mil millones debido a la piratería; a principios de la década de 2000, Internet y la piratería P2P golpearon duramente a las tiendas de discos físicas. En octubre de 2005, KKBOX se lanzó en Taiwán, ofreciendo streaming legal mediante un sistema de suscripción mensual; Spotify entró en Taiwán en 2013 y Apple Music se lanzó en febrero de 2016. En la era del streaming, los músicos independientes pueden publicar sus obras directamente; el video musical de "Da Feng Chui" de No Party For Cao Dong alcanzó aproximadamente 16 millones de visualizaciones; el 31 de mayo de 2020, el concierto en línea de Mayday acumuló aproximadamente 42.44 millones de visualizaciones en un solo día.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'música en streaming',
     'KKBOX',
     'música digital',
-    'tienda de discos',
+    'tiendas de discos',
     'música independiente',
   ]
 subcategory: '獨立與搖滾'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-11-17T19:51:22.374720+00:00'
+translatedAt: '2026-12-17T02:28:08.190630+00:00'
 ---
 
 # La industria musical de Taiwán y la era del streaming: el camino de la tienda de discos a las plataformas digitales

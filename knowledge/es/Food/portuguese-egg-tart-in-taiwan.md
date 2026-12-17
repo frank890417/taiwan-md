@@ -1,15 +1,15 @@
 ---
-title: 'Pastel de nata: del convento de Macau a la euforia colectiva en Taiwán'
-description: 'La “tormenta del pastel de nata” de 1998 no solo definió el comportamiento de consumo “todo en un montón” de la sociedad taiwanesa, sino que obligó a KFC a transformarse en una “tienda de pasteles de nata que vende pollo frito”.'
+title: 'Tartas de huevo: desde los monasterios de Macao hasta la memoria colectiva del fenómeno masivo en Taiwán'
+description: 'En 1989, el británico Andrew fundó la pastelería Andrew''s en Coloane, Macao, perfeccionando la receta portuguesa que se convertiría en el origen de la fiebre de las tartas de huevo portuguesas en Taiwán en 1998. En ese año, en la calle Dalian de Taipéi, la gente hacía filas de dos horas bajo el sol abrasador; las tiendas de tartas de huevo brotaron como setas por todo el país, pero cientos de ellas cerraron en menos de un año, dejando tras de sí el término "efecto tarta de huevo". Antes de 1998, KFC Taiwán no incluía tartas de huevo en su menú, pero después las incorporó inesperadamente para capturar la demanda del mercado; en 2024, ha surgido nuevamente en Taiwán la tendencia de las tartas de mil hojas con diseño radial tipo "pequeña flor".'
 date: 2026-06-01
 category: 'Food'
 tags:
   [
-    'pastel de nata',
-    'efecto pastel de nata',
+    'tarta de huevo',
+    'efecto tarta de huevo',
     'KFC',
-    'comida taiwanesa',
-    'psicología del consumo',
+    'gastronomía de Taiwán',
+    'psicología del consumidor',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-18T00:53:02+08:00'
+translatedAt: '2026-12-17T02:31:40.007485+00:00'
 ---
 
 > **30 segundos de resumen:**
