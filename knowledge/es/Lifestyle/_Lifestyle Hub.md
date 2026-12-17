@@ -56,7 +56,7 @@ La integridad del sistema de educación técnica-vocacional permite que Taiwán 
 
 ## Cultura Terapéutica de la Isla de Aguas Termales
 
-Las condiciones geológicas favorables de Taiwán crean abundantes recursos de aguas termales, la [cultura de las aguas termales](/es/lifestyle/hot-spring-culture/) se convierte en una forma importante de ocio para los taiwaneses. Desde las aguas de azufre de Beitou hasta las aguas de belleza de Zhiben, desde las aguas termales de barro de Guanziling hasta las aguas de bicarbonato de sodio de Jiaoxi, diferentes tipos de agua proporcionan diferentes experiencias terapéuticas.
+Las condiciones geológicas favorables de Taiwán crean abundantes recursos de aguas termales, la [[hot-spring-culture|cultura de las aguas termales]] se convierte en una forma importante de ocio para los taiwaneses. Desde las aguas de azufre de Beitou hasta las aguas de belleza de Zhiben, desde las aguas termales de barro de Guanziling hasta las aguas de bicarbonato de sodio de Jiaoxi, diferentes tipos de agua proporcionan diferentes experiencias terapéuticas.
 
 El Museo de Aguas Termales de Beitou preserva la cultura de baño del período japonés, la arquitectura refinada y la etiqueta estricta de baño muestran la profundidad de la cultura de aguas termales. Pero los taiwaneses también han desarrollado sus propias características en las aguas termales: huevos cocidos en aguas termales, verduras geotérmicas, ramen de aguas termales, haciendo que bañarse no sea solo un disfrute del cuerpo, sino también una experiencia del gusto.
 
@@ -94,10 +94,10 @@ _Fuente de la imagen: [Wikimedia Commons](https://commons.wikimedia.org/wiki/Fil
 
 ## Temas Relacionados
 
-- [Gastronomía](/es/food/): Relación entre cultura gastronómica y estilo de vida
-- [Sociedad](/es/society/): Cambios sociales reflejados en el estilo de vida
-- [Tecnología](/es/technology/): Cómo la tecnología cambia el estilo de vida
-- [Economía](/es/economy/): Contribución económica de la industria de servicios de vida
+- [[_Food Hub|Gastronomía]]: Relación entre cultura gastronómica y estilo de vida
+- [[_Society Hub|Sociedad]]: Cambios sociales reflejados en el estilo de vida
+- [[_Technology Hub|Tecnología]]: Cómo la tecnología cambia el estilo de vida
+- [[_Economy Hub|Economía]]: Contribución económica de la industria de servicios de vida
 
 ---
 

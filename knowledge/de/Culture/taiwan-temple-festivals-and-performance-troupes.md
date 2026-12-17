@@ -71,7 +71,7 @@ Die Matsu-Pilgerschaft von Dajia ist die größte religiöse Veranstaltung Taiwa
 
 Das Vertrauen in Matsu ist in Taiwan besonders wichtig. Seit dem 17. Jahrhundert wurde Matsu von den südlichen Einwanderern nach Taiwan gebracht und wurde zu einem allgemein angebotenen Glauben. In Taiwan gibt es mehr als 870 Matsu-Tempel, und über 10 Millionen Gläubige beten dorthin, was fast die Hälfte der Bevölkerung ausmacht.
 
-Die Matsu-Pilgerschaft startet vom Dajia-Tempel, durchzieht Changhua, Yuanlin, Jiayi und kommt schließlich in Xingang an, bevor sie zurückkehrt. Die gesamte Strecke beträgt etwa 340 Kilometer und dauert neun Tage und acht Nächte – ein echter Glaubenstest. Die Pilgergruppe umfasst heilige Schreinwagen, die Achtzig Helfer, die elektronischen Säuglinge, Drachen- und Löwen-Tänze und Trommelscharen. Teilnehmer kommen aus allen Teilen Taiwans.
+Die Matsu-Pilgerschaft startet vom Dajia-Tempel, durchzieht Changhua, Yunlin, Jiayi und kommt schließlich in Xingang an, bevor sie zurückkehrt. Die gesamte Strecke beträgt etwa 340 Kilometer und dauert neun Tage und acht Nächte – ein echter Glaubenstest. Die Pilgergruppe umfasst heilige Schreinwagen, die Achtzig Helfer, die elektronischen Säuglinge, Drachen- und Löwen-Tänze und Trommelscharen. Teilnehmer kommen aus allen Teilen Taiwans.
 
 **Baishatun Matsu: Die Route wird vom Schrein bestimmt**
 
@@ -81,7 +81,7 @@ Im Gegensatz zur festgelegten Route der Dajia-Matsu bestimmt der Schrein von Bai
 
 | Fest                     | Ort                            | Besonderheiten                                                                          |
 | ------------------------ | ------------------------------ | --------------------------------------------------------------------------------------- |
-| Dajia Matsu-Pilgerschaft | Taichung Dajia → Jiayi Xingang | 120.000 Teilnehmer, neun Tage und acht Nächte, 340 Kilometer                            |
+| Dajia Matsu-Pilgerschaft | Taichung Dajia → Jiayi Xingang | 1,2 Millionen Teilnehmer, neun Tage und acht Nächte, 340 Kilometer                      |
 | Donggang Wangchuan-Fest  | Pingtung Donggang              | alle drei Jahre, Verbrennung der Königsschiffe, Kultusministerium „wichtiges Volksfest“ |
 | Yanshui Beehive-Fest     | Tainan Yanshui                 | tausendfeuerwehrartige Salven, Feuerwerkszüge, jedes Jahr zu Lanternfest                |
 | Toucheng Qiangyu         | Ilan Toucheng                  | Tradition des Mittagsgebeten, Klettern der Ölsäule zum Stehlen der Gaben                |
@@ -118,7 +118,7 @@ Das Unersetzliche an taiwanesischer Märchentradition ist nicht die Fähigkeit e
 
 [^4]: [Offiziersscheiben — Wikipedia](https://zh.wikipedia.org/wiki/%E5%AE%98%E5%B0%87%E9%A6%96) — Die Offiziersscheiben haben ihren wichtigsten Ursprung im Xinzhuang-Tempel, und die Unterschiede zwischen dem nördlichen und südlichen System.
 
-[^5]: [Internationale Kulturtage der Matsu-Pilgerschaft｜Dajia-Tempel](https://www.dajiamazu.org.tw/) — Die Pilgerschaft erstreckt sich über 340 Kilometer und dauert neun Tage und acht Nächte durch Changhua, Yuanlin, Jiayi bis nach Xingang.
+[^5]: [Internationale Kulturtage der Matsu-Pilgerschaft｜Dajia-Tempel](https://www.dajiamazu.org.tw/) — Die Pilgerschaft erstreckt sich über 340 Kilometer und dauert neun Tage und acht Nächte durch Changhua, Yunlin, Jiayi bis nach Xingang.
 
 [^6]: [Baishatun Matsu Fernsehsender](https://www.baishatun.com.tw/) — Die Route der Baishatun Matsu-Pilgerschaft wird vom Schrein bestimmt, mit Ziel im Baishatun Matsu Tempel in Beihai, insgesamt etwa vier Tage.
 
