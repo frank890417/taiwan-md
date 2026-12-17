@@ -1,0 +1,131 @@
+{
+  "filtered": [
+    {
+      "stratum": "art-zh-TW-never",
+      "loc": "https://taiwan.md/culture/%E7%A5%96%E9%9D%88/",
+      "imp_jul_sep": 0,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-zh-TW-never",
+      "loc": "https://taiwan.md/people/%E6%9E%97%E5%A4%AE%E6%95%8F/",
+      "imp_jul_sep": 0,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-en-never",
+      "loc": "https://taiwan.md/en/economy/sihai-youlong/",
+      "imp_jul_sep": 0,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-en-never",
+      "loc": "https://taiwan.md/en/history/qing-indigenous-boundary/",
+      "imp_jul_sep": 0,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-en-lost",
+      "loc": "https://taiwan.md/en/society/lgbtq-in-taiwan/",
+      "imp_jul_sep": 13,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-en-lost",
+      "loc": "https://taiwan.md/en/society/encyclopedia-of-taiwan/",
+      "imp_jul_sep": 9,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-ja-lost",
+      "loc": "https://taiwan.md/ja/history/disney-and-taiwan/",
+      "imp_jul_sep": 1,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-ja-lost",
+      "loc": "https://taiwan.md/ja/people/ko-wen-je/",
+      "imp_jul_sep": 3,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-ko-lost",
+      "loc": "https://taiwan.md/ko/economy/chimei-corporation-plastics-empire-and-museum-dreams/",
+      "imp_jul_sep": 9,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-ko-lost",
+      "loc": "https://taiwan.md/ko/society/mingjian-incinerator/",
+      "imp_jul_sep": 9,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-ko-lost",
+      "loc": "https://taiwan.md/ko/society/taiwan-disaster-volunteer-culture/",
+      "imp_jul_sep": 5,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-hi-lost",
+      "loc": "https://taiwan.md/hi/people/bobby-chen-indie-music-pioneer/",
+      "imp_jul_sep": 7,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-hi-lost",
+      "loc": "https://taiwan.md/hi/people/tzuyu/",
+      "imp_jul_sep": 6,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    },
+    {
+      "stratum": "art-hi-lost",
+      "loc": "https://taiwan.md/hi/people/tsmc-morris-chang/",
+      "imp_jul_sep": 7,
+      "imp_28d": 0,
+      "filtered_imp_28d": 0,
+      "filtered_clk_28d": 0,
+      "pos": null
+    }
+  ],
+  "agg28_npages": 10640
+}

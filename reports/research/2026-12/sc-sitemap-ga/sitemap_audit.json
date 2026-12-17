@@ -1,0 +1,156 @@
+{
+  "lastmod_cov": {
+    "zh-TW|home": [1, 0, 0, 0],
+    "zh-TW|category-hub": [14, 0, 0, 0],
+    "zh-TW|article": [1309, 1309, 338, 684],
+    "ar|home": [1, 0, 0, 0],
+    "ar|category-hub": [14, 0, 0, 0],
+    "ar|article": [1297, 864, 8, 74],
+    "ar|other": [47, 0, 0, 0],
+    "ar|elections": [5, 0, 0, 0],
+    "ar|terminology-hub": [1, 0, 0, 0],
+    "zh-TW|other": [54, 0, 0, 0],
+    "de|home": [1, 0, 0, 0],
+    "de|category-hub": [14, 0, 0, 0],
+    "de|article": [1296, 717, 5, 56],
+    "de|other": [47, 0, 0, 0],
+    "de|elections": [5, 0, 0, 0],
+    "de|terminology-hub": [1, 0, 0, 0],
+    "zh-TW|elections": [5, 0, 0, 0],
+    "en|home": [1, 0, 0, 0],
+    "en|category-hub": [14, 0, 0, 0],
+    "en|article": [1297, 965, 18, 64],
+    "en|other": [50, 0, 0, 0],
+    "en|elections": [5, 0, 0, 0],
+    "en|semiont": [1, 0, 0, 0],
+    "en|terminology-hub": [1, 0, 0, 0],
+    "es|home": [1, 0, 0, 0],
+    "es|category-hub": [14, 0, 0, 0],
+    "es|article": [1297, 946, 11, 79],
+    "es|other": [47, 0, 0, 0],
+    "es|elections": [5, 0, 0, 0],
+    "es|terminology-hub": [1, 0, 0, 0],
+    "fr|home": [1, 0, 0, 0],
+    "fr|category-hub": [14, 0, 0, 0],
+    "fr|article": [1297, 950, 13, 79],
+    "fr|other": [47, 0, 0, 0],
+    "fr|elections": [5, 0, 0, 0],
+    "fr|terminology-hub": [1, 0, 0, 0],
+    "hi|home": [1, 0, 0, 0],
+    "hi|category-hub": [14, 0, 0, 0],
+    "hi|article": [1296, 726, 7, 58],
+    "hi|other": [47, 0, 0, 0],
+    "hi|elections": [5, 0, 0, 0],
+    "hi|terminology-hub": [1, 0, 0, 0],
+    "id|home": [1, 0, 0, 0],
+    "id|category-hub": [14, 0, 0, 0],
+    "id|article": [1296, 739, 12, 78],
+    "id|other": [47, 0, 0, 0],
+    "id|elections": [5, 0, 0, 0],
+    "id|terminology-hub": [1, 0, 0, 0],
+    "ja|home": [1, 0, 0, 0],
+    "ja|category-hub": [14, 0, 0, 0],
+    "ja|article": [1295, 1024, 47, 100],
+    "ja|other": [48, 0, 0, 0],
+    "ja|elections": [5, 0, 0, 0],
+    "ja|terminology-hub": [1, 0, 0, 0],
+    "ko|home": [1, 0, 0, 0],
+    "ko|category-hub": [14, 0, 0, 0],
+    "ko|article": [1297, 1017, 68, 122],
+    "ko|other": [48, 0, 0, 0],
+    "ko|elections": [5, 0, 0, 0],
+    "ko|terminology-hub": [1, 0, 0, 0],
+    "zh-TW|people-tree": [9, 0, 0, 0],
+    "pt|home": [1, 0, 0, 0],
+    "pt|category-hub": [14, 0, 0, 0],
+    "pt|article": [1297, 593, 9, 81],
+    "pt|other": [47, 0, 0, 0],
+    "pt|elections": [5, 0, 0, 0],
+    "pt|terminology-hub": [1, 0, 0, 0],
+    "ru|home": [1, 0, 0, 0],
+    "ru|category-hub": [14, 0, 0, 0],
+    "ru|article": [1294, 665, 9, 73],
+    "ru|other": [47, 0, 0, 0],
+    "ru|elections": [5, 0, 0, 0],
+    "ru|terminology-hub": [1, 0, 0, 0],
+    "zh-TW|semiont": [505, 0, 0, 0],
+    "zh-TW|terminology-hub": [1, 0, 0, 0],
+    "zh-TW|terminology-entry": [2318, 0, 0, 0],
+    "vi|home": [1, 0, 0, 0],
+    "vi|category-hub": [14, 0, 0, 0],
+    "vi|article": [1297, 781, 27, 95],
+    "vi|other": [47, 0, 0, 0],
+    "vi|elections": [5, 0, 0, 0],
+    "vi|terminology-hub": [1, 0, 0, 0]
+  },
+  "hreflang": {
+    "checked": 16853,
+    "selfmissing": 0,
+    "missing_target": 0,
+    "nonrecip": 0,
+    "xdef_wrong": 0,
+    "ex": []
+  },
+  "notin": {
+    "anchor(#)": [
+      2588,
+      801807,
+      39,
+      [
+        [
+          "https://taiwan.md/geography/%E7%89%AF%E5%B6%BA%E8%A1%97/#%E9%80%B1%E5%85%AD%E4%B8%8B%E5%8D%88-5-%E5%B7%B7%E5%B0%BE",
+          1042,
+          2
+        ],
+        [
+          "https://taiwan.md/people/%E9%84%AD%E9%BA%97%E6%96%87/#1988-%E5%B9%B4%E5%8F%B0%E5%A4%A7%E6%A0%A1%E9%96%80%E5%8F%A3%E7%9A%84%E4%B8%80%E5%A0%B4%E7%B5%95%E9%A3%9F",
+          646,
+          2
+        ],
+        [
+          "https://taiwan.md/politics/%E8%AD%B0%E5%93%A1%E5%88%B6%E5%BA%A6/#sntv-%E6%80%8E%E9%BA%BC%E9%81%8B%E4%BD%9C",
+          13494,
+          2
+        ],
+        [
+          "https://taiwan.md/art/%E5%8F%B0%E7%81%A3%E7%95%B6%E4%BB%A3%E9%9B%95%E5%A1%91%E7%99%BC%E5%B1%95/#30-%E7%A7%92%E6%A6%82%E8%A6%BD",
+          1,
+          1
+        ],
+        [
+          "https://taiwan.md/economy/%E5%8F%B0%E7%81%A3%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E8%88%87%E9%9A%B1%E5%BD%A2%E5%86%A0%E8%BB%8D/#%E9%9A%B1%E5%BD%A2%E5%86%A0%E8%BB%8D%E7%9A%84%E5%85%A8%E7%90%83%E7%89%88%E5%9C%96",
+          91,
+          1
+        ]
+      ]
+    ],
+    "notin:other:embed": [1, 10, 1, [["https://taiwan.md/embed/", 10, 1]]],
+    "notin:other:slides": [
+      1,
+      1,
+      1,
+      [["https://taiwan.md/slides/2026-05-18-taiwan-md-aia-showcase.pdf", 1, 1]]
+    ],
+    "notin:other:deck": [
+      2,
+      429,
+      0,
+      [
+        ["https://taiwan.md/deck/", 47, 0],
+        ["https://taiwan.md/deck/en/", 382, 0]
+      ]
+    ],
+    "notin:other:sitemap-index.xml": [
+      1,
+      8,
+      0,
+      [["https://taiwan.md/sitemap-index.xml", 8, 0]]
+    ],
+    "notin:terminology-entry": [
+      1,
+      67,
+      0,
+      [["https://taiwan.md/terminology/%E4%BB%BF%E5%86%92%E5%93%81/", 67, 0]]
+    ]
+  }
+}

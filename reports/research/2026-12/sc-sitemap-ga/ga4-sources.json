@@ -1,0 +1,3899 @@
+{
+  "W28": [
+    {
+      "dims": ["google", "Organic Search"],
+      "mets": [69435.0, 54994.0, 52413.0, 5755182.0]
+    },
+    {
+      "dims": ["(direct)", "Direct"],
+      "mets": [43266.0, 37730.0, 14914.0, 905353.0]
+    },
+    {
+      "dims": ["l.threads.com", "Referral"],
+      "mets": [14598.0, 13410.0, 9412.0, 287946.0]
+    },
+    {
+      "dims": ["(not set)", "Unassigned"],
+      "mets": [6598.0, 6484.0, 0.0, 33740.0]
+    },
+    {
+      "dims": ["bing", "Organic Search"],
+      "mets": [3168.0, 2504.0, 2566.0, 322210.0]
+    },
+    {
+      "dims": ["tw.search.yahoo.com", "Organic Search"],
+      "mets": [1972.0, 1716.0, 1546.0, 194030.0]
+    },
+    {
+      "dims": ["yahoo", "Organic Search"],
+      "mets": [1690.0, 1481.0, 1270.0, 148705.0]
+    },
+    {
+      "dims": ["cn.bing.com", "Organic Search"],
+      "mets": [1245.0, 945.0, 1018.0, 198235.0]
+    },
+    {
+      "dims": ["t.co", "Organic Social"],
+      "mets": [1244.0, 1037.0, 887.0, 36523.0]
+    },
+    {
+      "dims": ["x", "Unassigned"],
+      "mets": [576.0, 506.0, 175.0, 7956.0]
+    },
+    {
+      "dims": ["plurk.com", "Organic Social"],
+      "mets": [467.0, 352.0, 387.0, 31700.0]
+    },
+    {
+      "dims": ["chatgpt.com", "AI Assistant"],
+      "mets": [452.0, 250.0, 336.0, 17703.0]
+    },
+    {
+      "dims": ["gemini.google.com", "AI Assistant"],
+      "mets": [417.0, 304.0, 317.0, 26367.0]
+    },
+    {
+      "dims": ["facebook.com", "Organic Social"],
+      "mets": [334.0, 331.0, 223.0, 1719.0]
+    },
+    {
+      "dims": ["duckduckgo", "Organic Search"],
+      "mets": [312.0, 245.0, 218.0, 21505.0]
+    },
+    {
+      "dims": ["aocr.org", "Referral"],
+      "mets": [290.0, 290.0, 62.0, 2129.0]
+    },
+    {
+      "dims": ["m.facebook.com", "Organic Social"],
+      "mets": [244.0, 238.0, 121.0, 610.0]
+    },
+    {
+      "dims": ["l.instagram.com", "Organic Social"],
+      "mets": [214.0, 181.0, 129.0, 3025.0]
+    },
+    {
+      "dims": ["ecosia.org", "Organic Search"],
+      "mets": [197.0, 145.0, 137.0, 17547.0]
+    },
+    {
+      "dims": ["threads", "Unassigned"],
+      "mets": [189.0, 154.0, 92.0, 4624.0]
+    },
+    {
+      "dims": ["m.search.naver.com", "Organic Search"],
+      "mets": [152.0, 145.0, 123.0, 9015.0]
+    },
+    {
+      "dims": ["l.facebook.com", "Organic Social"],
+      "mets": [142.0, 87.0, 110.0, 11495.0]
+    },
+    {
+      "dims": ["lm.facebook.com", "Organic Social"],
+      "mets": [101.0, 96.0, 79.0, 2728.0]
+    },
+    {
+      "dims": ["facebook", "Organic Social"],
+      "mets": [93.0, 78.0, 61.0, 1575.0]
+    },
+    {
+      "dims": ["class.kh.edu.tw", "Referral"],
+      "mets": [78.0, 31.0, 61.0, 20676.0]
+    },
+    {
+      "dims": ["teams.public.onecdn.static.microsoft", "Referral"],
+      "mets": [68.0, 38.0, 51.0, 2443.0]
+    },
+    {
+      "dims": ["taiwan.md", "Unassigned"],
+      "mets": [59.0, 51.0, 25.0, 537.0]
+    },
+    {
+      "dims": ["github.com", "Referral"],
+      "mets": [57.0, 38.0, 48.0, 9610.0]
+    },
+    {
+      "dims": ["hk.search.yahoo.com", "Organic Search"],
+      "mets": [56.0, 50.0, 41.0, 2486.0]
+    },
+    {
+      "dims": ["canva.com", "Referral"],
+      "mets": [54.0, 29.0, 37.0, 4729.0]
+    },
+    {
+      "dims": ["reurl.cc", "Referral"],
+      "mets": [51.0, 32.0, 43.0, 4416.0]
+    },
+    {
+      "dims": ["service.smt.docomo.ne.jp", "Referral"],
+      "mets": [47.0, 41.0, 37.0, 10505.0]
+    },
+    {
+      "dims": ["ig", "Organic Social"],
+      "mets": [46.0, 46.0, 25.0, 748.0]
+    },
+    {
+      "dims": ["naver", "Organic Search"],
+      "mets": [41.0, 39.0, 35.0, 2976.0]
+    },
+    {
+      "dims": ["perplexity.ai", "AI Assistant"],
+      "mets": [38.0, 21.0, 32.0, 1067.0]
+    },
+    {
+      "dims": ["fab", "Unassigned"],
+      "mets": [36.0, 18.0, 20.0, 1690.0]
+    },
+    {
+      "dims": ["notebook.google.com", "Referral"],
+      "mets": [35.0, 26.0, 32.0, 2272.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Referral"],
+      "mets": [34.0, 34.0, 25.0, 164.0]
+    },
+    {
+      "dims": ["web.toddleapp.com", "Referral"],
+      "mets": [31.0, 15.0, 18.0, 6146.0]
+    },
+    {
+      "dims": ["selection", "Unassigned"],
+      "mets": [28.0, 16.0, 17.0, 3208.0]
+    },
+    {
+      "dims": ["en.wikipedia.org", "Referral"],
+      "mets": [27.0, 5.0, 19.0, 5773.0]
+    },
+    {
+      "dims": ["perplexity", "Unassigned"],
+      "mets": [26.0, 21.0, 21.0, 2276.0]
+    },
+    {
+      "dims": ["qwant.com", "Organic Search"],
+      "mets": [24.0, 17.0, 19.0, 1541.0]
+    },
+    {
+      "dims": ["threads", "Organic Social"],
+      "mets": [24.0, 20.0, 7.0, 451.0]
+    },
+    {
+      "dims": ["search.brave.com", "Referral"],
+      "mets": [23.0, 14.0, 15.0, 1051.0]
+    },
+    {
+      "dims": ["sg.search.yahoo.com", "Organic Search"],
+      "mets": [23.0, 20.0, 18.0, 2143.0]
+    },
+    {
+      "dims": ["coccoc.com", "Referral"],
+      "mets": [19.0, 17.0, 14.0, 1671.0]
+    },
+    {
+      "dims": ["websearch.rakuten.co.jp", "Organic Search"],
+      "mets": [19.0, 17.0, 15.0, 1846.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Unassigned"],
+      "mets": [18.0, 16.0, 5.0, 163.0]
+    },
+    {
+      "dims": ["wpr-newsletter.beehiiv.com", "Unassigned"],
+      "mets": [17.0, 17.0, 9.0, 168.0]
+    },
+    {
+      "dims": ["fr.search.yahoo.com", "Organic Search"],
+      "mets": [16.0, 10.0, 14.0, 1763.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Referral"],
+      "mets": [15.0, 14.0, 10.0, 28.0]
+    },
+    {
+      "dims": ["portaly.cc", "Referral"],
+      "mets": [14.0, 10.0, 8.0, 122.0]
+    },
+    {
+      "dims": ["instagram.com", "Organic Social"],
+      "mets": [13.0, 13.0, 7.0, 32.0]
+    },
+    {
+      "dims": ["cac-word-edit.officeapps.live.com", "Referral"],
+      "mets": [11.0, 5.0, 7.0, 1114.0]
+    },
+    {
+      "dims": ["padlet.com", "Referral"],
+      "mets": [9.0, 6.0, 6.0, 273.0]
+    },
+    {
+      "dims": ["substack", "Email"],
+      "mets": [9.0, 7.0, 6.0, 2901.0]
+    },
+    {
+      "dims": ["accounts.google.com", "Referral"],
+      "mets": [8.0, 2.0, 3.0, 41.0]
+    },
+    {
+      "dims": ["de.search.yahoo.com", "Organic Search"],
+      "mets": [8.0, 7.0, 6.0, 690.0]
+    },
+    {
+      "dims": ["embed", "Unassigned"],
+      "mets": [8.0, 3.0, 4.0, 343.0]
+    },
+    {
+      "dims": ["gemini", "Referral"],
+      "mets": [8.0, 7.0, 4.0, 134.0]
+    },
+    {
+      "dims": ["nationalinterest.org", "Referral"],
+      "mets": [8.0, 5.0, 5.0, 229.0]
+    },
+    {
+      "dims": ["reef.art.cheyuwu.com", "Referral"],
+      "mets": [8.0, 1.0, 8.0, 458.0]
+    },
+    {
+      "dims": ["vn.search.yahoo.com", "Organic Search"],
+      "mets": [8.0, 8.0, 7.0, 576.0]
+    },
+    {
+      "dims": ["youtube.com", "Organic Video"],
+      "mets": [8.0, 8.0, 6.0, 1027.0]
+    },
+    {
+      "dims": ["digitalmaster.knsh.com.tw", "Referral"],
+      "mets": [7.0, 7.0, 5.0, 109.0]
+    },
+    {
+      "dims": ["id.search.yahoo.com", "Organic Search"],
+      "mets": [7.0, 7.0, 5.0, 119.0]
+    },
+    {
+      "dims": ["rantakeshi.blog.fc2.com", "Organic Social"],
+      "mets": [7.0, 6.0, 4.0, 355.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Referral"],
+      "mets": [6.0, 6.0, 4.0, 28.0]
+    },
+    {
+      "dims": ["classroom.google.com", "Referral"],
+      "mets": [6.0, 6.0, 5.0, 561.0]
+    },
+    {
+      "dims": ["luma/", "Unassigned"],
+      "mets": [6.0, 6.0, 0.0, 1.0]
+    },
+    {
+      "dims": ["malaysia.search.yahoo.com", "Organic Search"],
+      "mets": [6.0, 5.0, 3.0, 196.0]
+    },
+    {
+      "dims": ["ca.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 4.0, 3.0, 582.0]
+    },
+    {
+      "dims": ["es.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 5.0, 5.0, 650.0]
+    },
+    {
+      "dims": ["go.bsky.app", "Referral"],
+      "mets": [5.0, 3.0, 2.0, 68.0]
+    },
+    {
+      "dims": ["login.microsoftonline.com", "Referral"],
+      "mets": [5.0, 1.0, 3.0, 282.0]
+    },
+    {
+      "dims": ["openai", "Organic Search"],
+      "mets": [5.0, 5.0, 5.0, 325.0]
+    },
+    {
+      "dims": ["oys.ankara.edu.tr", "Referral"],
+      "mets": [5.0, 3.0, 4.0, 177.0]
+    },
+    {
+      "dims": ["rti.org.tw", "Referral"],
+      "mets": [5.0, 4.0, 4.0, 441.0]
+    },
+    {
+      "dims": ["au.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 3.0, 4.0, 914.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Organic Search"],
+      "mets": [4.0, 2.0, 1.0, 18.0]
+    },
+    {
+      "dims": ["cw.com.tw", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 784.0]
+    },
+    {
+      "dims": ["euc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [4.0, 2.0, 3.0, 489.0]
+    },
+    {
+      "dims": ["gretatsai.com", "Referral"],
+      "mets": [4.0, 1.0, 3.0, 434.0]
+    },
+    {
+      "dims": ["huerate-tns-search.datacompute.google.com", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 646.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Unassigned"],
+      "mets": [4.0, 4.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["localhost:8889", "Referral"],
+      "mets": [4.0, 1.0, 2.0, 41.0]
+    },
+    {
+      "dims": ["medley-inc.atlassian.net", "Referral"],
+      "mets": [4.0, 3.0, 3.0, 81.0]
+    },
+    {
+      "dims": ["my.noodletools.com", "Referral"],
+      "mets": [4.0, 2.0, 3.0, 64.0]
+    },
+    {
+      "dims": ["namu.wiki", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 270.0]
+    },
+    {
+      "dims": ["rd.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 4.0, 3.0, 161.0]
+    },
+    {
+      "dims": ["safe.menlosecurity.com", "Referral"],
+      "mets": [4.0, 3.0, 4.0, 407.0]
+    },
+    {
+      "dims": ["search.portal.auone.jp", "Organic Search"],
+      "mets": [4.0, 2.0, 4.0, 1326.0]
+    },
+    {
+      "dims": ["threads.com", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 210.0]
+    },
+    {
+      "dims": ["tplus.tw", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 2181.0]
+    },
+    {
+      "dims": ["ettoday.net", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 802.0]
+    },
+    {
+      "dims": ["futurecity.cw.com.tw", "Referral"],
+      "mets": [3.0, 2.0, 1.0, 3921.0]
+    },
+    {
+      "dims": ["gemini", "Unassigned"],
+      "mets": [3.0, 3.0, 1.0, 10.0]
+    },
+    {
+      "dims": ["ig_text_feed_profile", "Unassigned"],
+      "mets": [3.0, 3.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["issues.ptsplus.tv", "Referral"],
+      "mets": [3.0, 3.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["l.messenger.com", "Organic Social"],
+      "mets": [3.0, 1.0, 3.0, 24.0]
+    },
+    {
+      "dims": ["localhost:8888", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 82.0]
+    },
+    {
+      "dims": ["moodle.uni-nke.hu", "Referral"],
+      "mets": [3.0, 1.0, 1.0, 249.0]
+    },
+    {
+      "dims": ["populer", "Unassigned"],
+      "mets": [3.0, 3.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["search.google.com", "Organic Search"],
+      "mets": [3.0, 2.0, 1.0, 50.0]
+    },
+    {
+      "dims": ["sites.google.com", "Organic Social"],
+      "mets": [3.0, 1.0, 2.0, 76.0]
+    },
+    {
+      "dims": ["startpage.com", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 2036.0]
+    },
+    {
+      "dims": ["tg.pe", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 198.0]
+    },
+    {
+      "dims": ["uk.search.yahoo.com", "Organic Search"],
+      "mets": [3.0, 3.0, 3.0, 1206.0]
+    },
+    {
+      "dims": ["usc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 66.0]
+    },
+    {
+      "dims": ["websearch.excite.co.jp", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 57.0]
+    },
+    {
+      "dims": ["yandex", "Organic Search"],
+      "mets": [3.0, 3.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["zalo", "Organic Social"],
+      "mets": [3.0, 3.0, 3.0, 11.0]
+    },
+    {
+      "dims": ["ahrefs.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 80.0]
+    },
+    {
+      "dims": ["app.milanote.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 149.0]
+    },
+    {
+      "dims": ["chat.qwen.ai", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 17.0]
+    },
+    {
+      "dims": ["chc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 334.0]
+    },
+    {
+      "dims": ["doubao.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 36.0]
+    },
+    {
+      "dims": ["duck.ai", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 85.0]
+    },
+    {
+      "dims": ["elearn2.fju.edu.tw", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 907.0]
+    },
+    {
+      "dims": ["elliot200852-lab.github.io", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 909.0]
+    },
+    {
+      "dims": ["eventgo.bnextmedia.com.tw", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 976.0]
+    },
+    {
+      "dims": ["fb", "Organic Social"],
+      "mets": [2.0, 2.0, 1.0, 64.0]
+    },
+    {
+      "dims": ["futuremode.xyz", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["global.bing.com", "Organic Search"],
+      "mets": [2.0, 2.0, 1.0, 49.0]
+    },
+    {
+      "dims": ["goyihuang.github.io", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 232.0]
+    },
+    {
+      "dims": ["jbcz.12377.cn", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 205.0]
+    },
+    {
+      "dims": ["kids.yahoo.co.jp", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 56.0]
+    },
+    {
+      "dims": ["localhost:5173", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 29.0]
+    },
+    {
+      "dims": ["m.sogou.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 843.0]
+    },
+    {
+      "dims": ["meta.wikimedia.org", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 321.0]
+    },
+    {
+      "dims": ["noai.duckduckgo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 151.0]
+    },
+    {
+      "dims": ["openai", "Unassigned"],
+      "mets": [2.0, 2.0, 1.0, 81.0]
+    },
+    {
+      "dims": ["reddit.com", "Organic Social"],
+      "mets": [2.0, 2.0, 0.0, 4.0]
+    },
+    {
+      "dims": ["search.zum.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 28.0]
+    },
+    {
+      "dims": ["shoppingdesign.com.tw", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 194.0]
+    },
+    {
+      "dims": ["taiwandrones.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 45.0]
+    },
+    {
+      "dims": ["tiktok.com", "Organic Social"],
+      "mets": [2.0, 2.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["translate.google.co.jp", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 134.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 147.0]
+    },
+    {
+      "dims": ["wenxin.baidu.com", "Organic Search"],
+      "mets": [2.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["word-edit.officeapps.live.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 91.0]
+    },
+    {
+      "dims": ["yuanbao.woa.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 37.0]
+    },
+    {
+      "dims": ["zh.wikipedia.org", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 696.0]
+    },
+    {
+      "dims": ["{threads|x}", "Unassigned"],
+      "mets": [2.0, 2.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["10.11.2.20", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["10.71.3.129", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["104.21.82.22:6080", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 18.0]
+    },
+    {
+      "dims": ["104corp.atlassian.net", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["172.67.193.113:6080", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["1973388782-atari-embeds.googleusercontent.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 68.0]
+    },
+    {
+      "dims": ["286034455-atari-embeds.googleusercontent.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 36.0]
+    },
+    {
+      "dims": ["ac.instructure.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 19.0]
+    },
+    {
+      "dims": ["app.raindrop.io", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["benedictine.instructure.com", "Referral"],
+      "mets": [1.0, 0.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["br.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 51.0]
+    },
+    {
+      "dims": ["case.ntu.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 218.0]
+    },
+    {
+      "dims": ["cl.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["co.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 108.0]
+    },
+    {
+      "dims": ["dd4eni.eni.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 131.0]
+    },
+    {
+      "dims": ["docs.google.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 127.0]
+    },
+    {
+      "dims": ["encurtador.dev", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["felo.ai", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["fmv.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 139.0]
+    },
+    {
+      "dims": ["frc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 19.0]
+    },
+    {
+      "dims": ["ibou.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 15.0]
+    },
+    {
+      "dims": ["ig_text_feed_likes_feed", "Unassigned"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["in.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 166.0]
+    },
+    {
+      "dims": ["internationalstudentsguide.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 17.0]
+    },
+    {
+      "dims": ["ja.wikipedia.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 31.0]
+    },
+    {
+      "dims": ["jpc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["jubt5.one", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["kagi.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["keep.google.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["kms.prositek.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 7.0]
+    },
+    {
+      "dims": ["l.meta.ai", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 7.0]
+    },
+    {
+      "dims": ["linkedin.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["localhost:8765", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["localhost:8890", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 111.0]
+    },
+    {
+      "dims": ["lu.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 40.0]
+    },
+    {
+      "dims": ["maxask.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 597.0]
+    },
+    {
+      "dims": ["messages.google.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["mobile.facebook.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["moodle45.nccu.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 95.0]
+    },
+    {
+      "dims": ["my.feishu.cn", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 17.0]
+    },
+    {
+      "dims": ["nl.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 878.0]
+    },
+    {
+      "dims": ["nz.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 121.0]
+    },
+    {
+      "dims": ["oceanhero.today", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 79.0]
+    },
+    {
+      "dims": ["openai)", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 234.0]
+    },
+    {
+      "dims": ["openai))", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 47.0]
+    },
+    {
+      "dims": ["pse.is", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 8.0]
+    },
+    {
+      "dims": ["qwant", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 22.0]
+    },
+    {
+      "dims": ["r.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 79.0]
+    },
+    {
+      "dims": ["ru.wikipedia.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["search.fenrir-inc.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 189.0]
+    },
+    {
+      "dims": ["search.lilo.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 29.0]
+    },
+    {
+      "dims": ["search.nifty.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 73.0]
+    },
+    {
+      "dims": ["seju.life", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 299.0]
+    },
+    {
+      "dims": ["semrush.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 32.0]
+    },
+    {
+      "dims": ["serpcraft.online", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["storymaps.arcgis.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": [
+        "taiwan-explorer-atlas.workspace-331974.chatgpt.site",
+        "Referral"
+      ],
+      "mets": [1.0, 1.0, 0.0, 9.0]
+    },
+    {
+      "dims": ["taiwan.md", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 46.0]
+    },
+    {
+      "dims": ["uptogo.com.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 161.0]
+    },
+    {
+      "dims": ["us.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 97.0]
+    },
+    {
+      "dims": ["voz.vn", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["vulcan.hginsights.info", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 7.0]
+    },
+    {
+      "dims": ["wptroubleshoot.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 75.0]
+    },
+    {
+      "dims": ["yandex.com.ge", "Organic Search"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["yandex.ru", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 34.0]
+    },
+    {
+      "dims": ["yep.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 25.0]
+    }
+  ],
+  "P28": [
+    {
+      "dims": ["google", "Organic Search"],
+      "mets": [48987.0, 40758.0, 37431.0, 4301541.0]
+    },
+    {
+      "dims": ["(direct)", "Direct"],
+      "mets": [25907.0, 23399.0, 7078.0, 637984.0]
+    },
+    {
+      "dims": ["(not set)", "Unassigned"],
+      "mets": [5521.0, 5453.0, 0.0, 32440.0]
+    },
+    {
+      "dims": ["bing", "Organic Search"],
+      "mets": [2891.0, 2176.0, 2324.0, 293828.0]
+    },
+    {
+      "dims": ["l.threads.com", "Referral"],
+      "mets": [1547.0, 1376.0, 1034.0, 40515.0]
+    },
+    {
+      "dims": ["tw.search.yahoo.com", "Organic Search"],
+      "mets": [1518.0, 1300.0, 1206.0, 137857.0]
+    },
+    {
+      "dims": ["yahoo", "Organic Search"],
+      "mets": [1223.0, 1108.0, 957.0, 105464.0]
+    },
+    {
+      "dims": ["cn.bing.com", "Organic Search"],
+      "mets": [967.0, 761.0, 765.0, 97762.0]
+    },
+    {
+      "dims": ["aocr.org", "Referral"],
+      "mets": [486.0, 485.0, 96.0, 2754.0]
+    },
+    {
+      "dims": ["chatgpt.com", "AI Assistant"],
+      "mets": [414.0, 180.0, 335.0, 19386.0]
+    },
+    {
+      "dims": ["x", "Unassigned"],
+      "mets": [342.0, 305.0, 63.0, 5739.0]
+    },
+    {
+      "dims": ["gemini.google.com", "AI Assistant"],
+      "mets": [316.0, 213.0, 254.0, 35014.0]
+    },
+    {
+      "dims": ["duckduckgo", "Organic Search"],
+      "mets": [216.0, 188.0, 168.0, 23796.0]
+    },
+    {
+      "dims": ["facebook.com", "Organic Social"],
+      "mets": [198.0, 192.0, 136.0, 1484.0]
+    },
+    {
+      "dims": ["ecosia.org", "Organic Search"],
+      "mets": [162.0, 112.0, 117.0, 13157.0]
+    },
+    {
+      "dims": ["m.facebook.com", "Organic Social"],
+      "mets": [146.0, 140.0, 68.0, 225.0]
+    },
+    {
+      "dims": ["threads", "Unassigned"],
+      "mets": [139.0, 115.0, 61.0, 3975.0]
+    },
+    {
+      "dims": ["m.search.naver.com", "Organic Search"],
+      "mets": [99.0, 94.0, 75.0, 10431.0]
+    },
+    {
+      "dims": ["l.facebook.com", "Organic Social"],
+      "mets": [95.0, 43.0, 79.0, 2489.0]
+    },
+    {
+      "dims": ["l.instagram.com", "Organic Social"],
+      "mets": [90.0, 87.0, 40.0, 404.0]
+    },
+    {
+      "dims": ["t.co", "Organic Social"],
+      "mets": [82.0, 74.0, 53.0, 3731.0]
+    },
+    {
+      "dims": ["github.com", "Referral"],
+      "mets": [71.0, 40.0, 58.0, 5732.0]
+    },
+    {
+      "dims": ["threads", "Organic Social"],
+      "mets": [60.0, 49.0, 39.0, 1491.0]
+    },
+    {
+      "dims": ["teams.public.onecdn.static.microsoft", "Referral"],
+      "mets": [53.0, 29.0, 41.0, 2710.0]
+    },
+    {
+      "dims": ["canva.com", "Referral"],
+      "mets": [42.0, 30.0, 26.0, 1342.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Unassigned"],
+      "mets": [42.0, 32.0, 21.0, 66.0]
+    },
+    {
+      "dims": ["hk.search.yahoo.com", "Organic Search"],
+      "mets": [40.0, 37.0, 28.0, 2976.0]
+    },
+    {
+      "dims": ["naver", "Organic Search"],
+      "mets": [37.0, 33.0, 33.0, 2403.0]
+    },
+    {
+      "dims": ["plurk.com", "Organic Social"],
+      "mets": [37.0, 8.0, 29.0, 525.0]
+    },
+    {
+      "dims": ["perplexity.ai", "AI Assistant"],
+      "mets": [36.0, 24.0, 32.0, 5652.0]
+    },
+    {
+      "dims": ["notebook.google.com", "Referral"],
+      "mets": [34.0, 24.0, 30.0, 1472.0]
+    },
+    {
+      "dims": ["service.smt.docomo.ne.jp", "Referral"],
+      "mets": [34.0, 29.0, 29.0, 4789.0]
+    },
+    {
+      "dims": ["selection", "Unassigned"],
+      "mets": [33.0, 16.0, 17.0, 5240.0]
+    },
+    {
+      "dims": ["lm.facebook.com", "Organic Social"],
+      "mets": [31.0, 26.0, 20.0, 817.0]
+    },
+    {
+      "dims": ["fab", "Unassigned"],
+      "mets": [30.0, 15.0, 15.0, 1282.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Referral"],
+      "mets": [22.0, 21.0, 18.0, 138.0]
+    },
+    {
+      "dims": ["coccoc.com", "Referral"],
+      "mets": [17.0, 15.0, 14.0, 2901.0]
+    },
+    {
+      "dims": ["vn.search.yahoo.com", "Organic Search"],
+      "mets": [17.0, 10.0, 14.0, 1337.0]
+    },
+    {
+      "dims": ["futurecity.cw.com.tw", "Referral"],
+      "mets": [16.0, 4.0, 14.0, 1200.0]
+    },
+    {
+      "dims": ["ilearn.thu.edu.tw", "Referral"],
+      "mets": [16.0, 7.0, 12.0, 1793.0]
+    },
+    {
+      "dims": ["qwant.com", "Organic Search"],
+      "mets": [16.0, 12.0, 14.0, 2966.0]
+    },
+    {
+      "dims": ["search.brave.com", "Referral"],
+      "mets": [16.0, 12.0, 10.0, 1803.0]
+    },
+    {
+      "dims": ["ig", "Organic Social"],
+      "mets": [15.0, 15.0, 10.0, 95.0]
+    },
+    {
+      "dims": ["instagram.com", "Organic Social"],
+      "mets": [15.0, 11.0, 9.0, 86.0]
+    },
+    {
+      "dims": ["portaly.cc", "Referral"],
+      "mets": [14.0, 14.0, 11.0, 791.0]
+    },
+    {
+      "dims": ["en.wikipedia.org", "Referral"],
+      "mets": [13.0, 11.0, 11.0, 2162.0]
+    },
+    {
+      "dims": ["perplexity", "Unassigned"],
+      "mets": [13.0, 9.0, 7.0, 700.0]
+    },
+    {
+      "dims": ["ca.search.yahoo.com", "Organic Search"],
+      "mets": [12.0, 9.0, 12.0, 2369.0]
+    },
+    {
+      "dims": ["classroom.google.com", "Referral"],
+      "mets": [12.0, 9.0, 7.0, 2106.0]
+    },
+    {
+      "dims": ["id.search.yahoo.com", "Organic Search"],
+      "mets": [12.0, 9.0, 6.0, 391.0]
+    },
+    {
+      "dims": ["websearch.rakuten.co.jp", "Organic Search"],
+      "mets": [12.0, 10.0, 12.0, 1405.0]
+    },
+    {
+      "dims": ["luma", "Unassigned"],
+      "mets": [11.0, 11.0, 5.0, 55.0]
+    },
+    {
+      "dims": ["shoppingdesign.com.tw", "Referral"],
+      "mets": [11.0, 3.0, 7.0, 1285.0]
+    },
+    {
+      "dims": ["taiwan.md", "Unassigned"],
+      "mets": [11.0, 11.0, 5.0, 75.0]
+    },
+    {
+      "dims": ["zh.wikipedia.org", "Referral"],
+      "mets": [11.0, 9.0, 9.0, 2005.0]
+    },
+    {
+      "dims": ["padlet.com", "Referral"],
+      "mets": [10.0, 10.0, 6.0, 273.0]
+    },
+    {
+      "dims": ["safe.menlosecurity.com", "Referral"],
+      "mets": [10.0, 2.0, 10.0, 244.0]
+    },
+    {
+      "dims": ["accounts.google.com", "Referral"],
+      "mets": [7.0, 3.0, 4.0, 226.0]
+    },
+    {
+      "dims": ["copilot.com", "AI Assistant"],
+      "mets": [7.0, 4.0, 7.0, 325.0]
+    },
+    {
+      "dims": ["fr.search.yahoo.com", "Organic Search"],
+      "mets": [7.0, 6.0, 6.0, 380.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Referral"],
+      "mets": [7.0, 6.0, 4.0, 147.0]
+    },
+    {
+      "dims": ["news.oobe.tw", "Referral"],
+      "mets": [7.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["youtube.com", "Organic Video"],
+      "mets": [7.0, 7.0, 6.0, 754.0]
+    },
+    {
+      "dims": ["moodle.uni-nke.hu", "Referral"],
+      "mets": [6.0, 4.0, 3.0, 395.0]
+    },
+    {
+      "dims": ["reddit.com", "Organic Social"],
+      "mets": [6.0, 6.0, 5.0, 170.0]
+    },
+    {
+      "dims": ["class.kh.edu.tw", "Referral"],
+      "mets": [5.0, 4.0, 4.0, 269.0]
+    },
+    {
+      "dims": ["de.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 5.0, 4.0, 1321.0]
+    },
+    {
+      "dims": ["forum.mk49.top", "Referral"],
+      "mets": [5.0, 5.0, 1.0, 35.0]
+    },
+    {
+      "dims": ["lastweeksnewyorker", "Email"],
+      "mets": [5.0, 4.0, 3.0, 74.0]
+    },
+    {
+      "dims": ["noai.duckduckgo.com", "Organic Search"],
+      "mets": [5.0, 4.0, 2.0, 233.0]
+    },
+    {
+      "dims": ["reurl.cc", "Referral"],
+      "mets": [5.0, 5.0, 2.0, 537.0]
+    },
+    {
+      "dims": ["sg.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 5.0, 4.0, 252.0]
+    },
+    {
+      "dims": ["yandex", "Organic Search"],
+      "mets": [5.0, 5.0, 2.0, 44.0]
+    },
+    {
+      "dims": ["{threads|x}", "Unassigned"],
+      "mets": [5.0, 5.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Organic Search"],
+      "mets": [4.0, 4.0, 4.0, 107.0]
+    },
+    {
+      "dims": ["es.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 2.0, 4.0, 273.0]
+    },
+    {
+      "dims": ["nz.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 1.0, 4.0, 338.0]
+    },
+    {
+      "dims": ["ph.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 4.0, 4.0, 212.0]
+    },
+    {
+      "dims": ["rti.org.tw", "Referral"],
+      "mets": [4.0, 2.0, 4.0, 683.0]
+    },
+    {
+      "dims": ["tiktok.com", "Organic Social"],
+      "mets": [4.0, 4.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["zalo", "Organic Social"],
+      "mets": [4.0, 4.0, 2.0, 175.0]
+    },
+    {
+      "dims": ["(not set)", "Referral"],
+      "mets": [3.0, 3.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["114.114.114.114:9421", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 157.0]
+    },
+    {
+      "dims": ["127.0.0.1:8000", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 735.0]
+    },
+    {
+      "dims": ["chc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 65.0]
+    },
+    {
+      "dims": ["digitalmaster.knsh.com.tw", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 735.0]
+    },
+    {
+      "dims": ["duck.ai", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 999.0]
+    },
+    {
+      "dims": ["gemini", "Unassigned"],
+      "mets": [3.0, 1.0, 3.0, 19.0]
+    },
+    {
+      "dims": ["icid.monolab.world", "Referral"],
+      "mets": [3.0, 1.0, 3.0, 415.0]
+    },
+    {
+      "dims": ["l.meta.ai", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 44.0]
+    },
+    {
+      "dims": ["luma/", "Unassigned"],
+      "mets": [3.0, 3.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["malaysia.search.yahoo.com", "Organic Search"],
+      "mets": [3.0, 3.0, 3.0, 402.0]
+    },
+    {
+      "dims": ["openai", "Organic Search"],
+      "mets": [3.0, 3.0, 2.0, 116.0]
+    },
+    {
+      "dims": ["openai", "Unassigned"],
+      "mets": [3.0, 3.0, 3.0, 29.0]
+    },
+    {
+      "dims": ["oys.ankara.edu.tr", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 64.0]
+    },
+    {
+      "dims": ["taiwandrones.com", "Referral"],
+      "mets": [3.0, 3.0, 1.0, 17.0]
+    },
+    {
+      "dims": ["threads.com", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 93.0]
+    },
+    {
+      "dims": ["yandex.com.tr", "Organic Search"],
+      "mets": [3.0, 3.0, 1.0, 61.0]
+    },
+    {
+      "dims": ["(data not available)", "Cross-network"],
+      "mets": [2.0, 2.0, 2.0, 119.0]
+    },
+    {
+      "dims": ["app.milanote.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 1.0]
+    },
+    {
+      "dims": ["au.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 1.0, 62.0]
+    },
+    {
+      "dims": ["baidu", "Organic Search"],
+      "mets": [2.0, 2.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["br.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 102.0]
+    },
+    {
+      "dims": ["chat.qwen.ai", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["daum", "Organic Search"],
+      "mets": [2.0, 2.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["doubao.com", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["euc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["kms.prositek.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 47.0]
+    },
+    {
+      "dims": ["mx.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 1.0, 1.0, 63.0]
+    },
+    {
+      "dims": ["ntp.msn.com", "Organic Search"],
+      "mets": [2.0, 1.0, 1.0, 8.0]
+    },
+    {
+      "dims": ["petalsearch.com", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["populer", "Unassigned"],
+      "mets": [2.0, 2.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["troisiemeguerremondiale.net", "Referral"],
+      "mets": [2.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 131.0]
+    },
+    {
+      "dims": ["wechat", "Organic Social"],
+      "mets": [2.0, 1.0, 2.0, 24.0]
+    },
+    {
+      "dims": ["ya.ru", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["172.23.100.20:15871", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["258.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 1.0]
+    },
+    {
+      "dims": ["ahrefs.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 35.0]
+    },
+    {
+      "dims": ["alhea.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["ano-kato.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["ar.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 84.0]
+    },
+    {
+      "dims": ["away.vk.ru", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 2.0]
+    },
+    {
+      "dims": ["benedictine.instructure.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["bkmng.anext.com.sg", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["blog.naver.com", "Organic Social"],
+      "mets": [1.0, 1.0, 0.0, 8.0]
+    },
+    {
+      "dims": ["brightspace.uri.edu", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 72.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 71.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Unassigned"],
+      "mets": [1.0, 1.0, 0.0, 2.0]
+    },
+    {
+      "dims": ["chatgpt.com)", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 110.0]
+    },
+    {
+      "dims": ["cheyuwu.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 51.0]
+    },
+    {
+      "dims": ["citationmachine.net", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 8.0]
+    },
+    {
+      "dims": ["cms.routefinders.co.kr", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 4.0]
+    },
+    {
+      "dims": ["cofacts.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 95.0]
+    },
+    {
+      "dims": ["elliot200852-lab.github.io", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 57.0]
+    },
+    {
+      "dims": ["ettoday.net", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 10.0]
+    },
+    {
+      "dims": ["eup005968.europe.nom", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["excite.com", "Organic Search"],
+      "mets": [1.0, 1.0, 0.0, 7.0]
+    },
+    {
+      "dims": ["felo.ai", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["gipkd.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["globaltaiwan.org", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["go.bsky.app", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 140.0]
+    },
+    {
+      "dims": ["goldencodeawards.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["html.duckduckgo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 155.0]
+    },
+    {
+      "dims": ["ig_text_feed_profile", "Unassigned"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["jamasp.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["jubt13.xyz", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 49.0]
+    },
+    {
+      "dims": ["kagi.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 23.0]
+    },
+    {
+      "dims": ["keep.google.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["kids.yahoo.co.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["l.messenger.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 9.0]
+    },
+    {
+      "dims": ["learnmode.net", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 4.0]
+    },
+    {
+      "dims": ["liannlin.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["link.zhihu.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 4.0]
+    },
+    {
+      "dims": ["login.microsoftonline.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 112.0]
+    },
+    {
+      "dims": ["m.ruliweb.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 18.0]
+    },
+    {
+      "dims": ["masayoshi3.substack.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["nl.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 9.0]
+    },
+    {
+      "dims": ["portal.uqmobile.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 18.0]
+    },
+    {
+      "dims": ["pse.is", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 4.0]
+    },
+    {
+      "dims": ["rd.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 56.0]
+    },
+    {
+      "dims": ["rediff.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["satsumacreative.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["search.avastbrowser.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 43.0]
+    },
+    {
+      "dims": ["search.lilo.org", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["search.nifty.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 38.0]
+    },
+    {
+      "dims": ["share.google", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["soorsa.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["startpage.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 45.0]
+    },
+    {
+      "dims": ["swisscows.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 190.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 53.0]
+    },
+    {
+      "dims": ["websearch.excite.co.jp", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["word-edit.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["ybfgjffxfafjlbexfe", "Email"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["yometa.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    }
+  ],
+  "W90": [
+    {
+      "dims": ["google", "Organic Search"],
+      "mets": [164999.0, 132502.0, 124363.0, 14177159.0]
+    },
+    {
+      "dims": ["(direct)", "Direct"],
+      "mets": [100264.0, 88643.0, 31498.0, 2216579.0]
+    },
+    {
+      "dims": ["l.threads.com", "Referral"],
+      "mets": [16784.0, 15253.0, 10891.0, 349937.0]
+    },
+    {
+      "dims": ["(not set)", "Unassigned"],
+      "mets": [12542.0, 12103.0, 1.0, 106889.0]
+    },
+    {
+      "dims": ["bing", "Organic Search"],
+      "mets": [9114.0, 6824.0, 7340.0, 929825.0]
+    },
+    {
+      "dims": ["tw.search.yahoo.com", "Organic Search"],
+      "mets": [5009.0, 4264.0, 3916.0, 475310.0]
+    },
+    {
+      "dims": ["yahoo", "Organic Search"],
+      "mets": [4185.0, 3691.0, 3269.0, 369840.0]
+    },
+    {
+      "dims": ["cn.bing.com", "Organic Search"],
+      "mets": [3161.0, 2351.0, 2482.0, 395010.0]
+    },
+    {
+      "dims": ["t.co", "Organic Social"],
+      "mets": [1392.0, 1155.0, 987.0, 43308.0]
+    },
+    {
+      "dims": ["chatgpt.com", "AI Assistant"],
+      "mets": [1353.0, 578.0, 1038.0, 75030.0]
+    },
+    {
+      "dims": ["x", "Unassigned"],
+      "mets": [1191.0, 1055.0, 292.0, 15629.0]
+    },
+    {
+      "dims": ["gemini.google.com", "AI Assistant"],
+      "mets": [1034.0, 700.0, 815.0, 97239.0]
+    },
+    {
+      "dims": ["duckduckgo", "Organic Search"],
+      "mets": [805.0, 639.0, 578.0, 69179.0]
+    },
+    {
+      "dims": ["aocr.org", "Referral"],
+      "mets": [780.0, 779.0, 160.0, 4942.0]
+    },
+    {
+      "dims": ["facebook.com", "Organic Social"],
+      "mets": [711.0, 700.0, 500.0, 3922.0]
+    },
+    {
+      "dims": ["plurk.com", "Organic Social"],
+      "mets": [568.0, 367.0, 468.0, 34472.0]
+    },
+    {
+      "dims": ["ecosia.org", "Organic Search"],
+      "mets": [533.0, 374.0, 390.0, 48810.0]
+    },
+    {
+      "dims": ["m.facebook.com", "Organic Social"],
+      "mets": [525.0, 514.0, 288.0, 2538.0]
+    },
+    {
+      "dims": ["threads", "Unassigned"],
+      "mets": [502.0, 416.0, 235.0, 14799.0]
+    },
+    {
+      "dims": ["l.instagram.com", "Organic Social"],
+      "mets": [428.0, 384.0, 232.0, 5181.0]
+    },
+    {
+      "dims": ["l.facebook.com", "Organic Social"],
+      "mets": [339.0, 160.0, 284.0, 19489.0]
+    },
+    {
+      "dims": ["m.search.naver.com", "Organic Search"],
+      "mets": [319.0, 304.0, 245.0, 23324.0]
+    },
+    {
+      "dims": ["github.com", "Referral"],
+      "mets": [239.0, 131.0, 192.0, 28527.0]
+    },
+    {
+      "dims": ["teams.public.onecdn.static.microsoft", "Referral"],
+      "mets": [186.0, 100.0, 133.0, 11641.0]
+    },
+    {
+      "dims": ["lm.facebook.com", "Organic Social"],
+      "mets": [153.0, 142.0, 114.0, 4236.0]
+    },
+    {
+      "dims": ["canva.com", "Referral"],
+      "mets": [139.0, 83.0, 95.0, 10227.0]
+    },
+    {
+      "dims": ["hk.search.yahoo.com", "Organic Search"],
+      "mets": [126.0, 115.0, 94.0, 7801.0]
+    },
+    {
+      "dims": ["perplexity.ai", "AI Assistant"],
+      "mets": [126.0, 83.0, 106.0, 10278.0]
+    },
+    {
+      "dims": ["taiwan.md", "Unassigned"],
+      "mets": [116.0, 100.0, 57.0, 1224.0]
+    },
+    {
+      "dims": ["fab", "Unassigned"],
+      "mets": [113.0, 48.0, 71.0, 8361.0]
+    },
+    {
+      "dims": ["naver", "Organic Search"],
+      "mets": [104.0, 91.0, 86.0, 7225.0]
+    },
+    {
+      "dims": ["service.smt.docomo.ne.jp", "Referral"],
+      "mets": [101.0, 89.0, 82.0, 17309.0]
+    },
+    {
+      "dims": ["notebook.google.com", "Referral"],
+      "mets": [100.0, 73.0, 88.0, 5347.0]
+    },
+    {
+      "dims": ["facebook", "Organic Social"],
+      "mets": [93.0, 78.0, 61.0, 1575.0]
+    },
+    {
+      "dims": ["threads", "Organic Social"],
+      "mets": [93.0, 76.0, 52.0, 2102.0]
+    },
+    {
+      "dims": ["selection", "Unassigned"],
+      "mets": [92.0, 43.0, 54.0, 16753.0]
+    },
+    {
+      "dims": ["ig", "Organic Social"],
+      "mets": [90.0, 89.0, 45.0, 1090.0]
+    },
+    {
+      "dims": ["class.kh.edu.tw", "Referral"],
+      "mets": [85.0, 36.0, 66.0, 21022.0]
+    },
+    {
+      "dims": ["gemini", "AI Assistant"],
+      "mets": [71.0, 55.0, 54.0, 4911.0]
+    },
+    {
+      "dims": ["gemini", "Unassigned"],
+      "mets": [67.0, 42.0, 48.0, 5121.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Unassigned"],
+      "mets": [67.0, 54.0, 28.0, 233.0]
+    },
+    {
+      "dims": ["perplexity", "Unassigned"],
+      "mets": [64.0, 50.0, 45.0, 4845.0]
+    },
+    {
+      "dims": ["reurl.cc", "Referral"],
+      "mets": [62.0, 40.0, 48.0, 5081.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Referral"],
+      "mets": [56.0, 55.0, 43.0, 302.0]
+    },
+    {
+      "dims": ["coccoc.com", "Referral"],
+      "mets": [51.0, 42.0, 40.0, 5784.0]
+    },
+    {
+      "dims": ["oys.ankara.edu.tr", "Referral"],
+      "mets": [50.0, 22.0, 39.0, 2639.0]
+    },
+    {
+      "dims": ["qwant.com", "Organic Search"],
+      "mets": [49.0, 38.0, 39.0, 5120.0]
+    },
+    {
+      "dims": ["classroom.google.com", "Referral"],
+      "mets": [48.0, 21.0, 34.0, 9243.0]
+    },
+    {
+      "dims": ["en.wikipedia.org", "Referral"],
+      "mets": [47.0, 20.0, 35.0, 8040.0]
+    },
+    {
+      "dims": ["instagram.com", "Organic Social"],
+      "mets": [44.0, 39.0, 24.0, 447.0]
+    },
+    {
+      "dims": ["search.brave.com", "Referral"],
+      "mets": [43.0, 30.0, 28.0, 5225.0]
+    },
+    {
+      "dims": ["websearch.rakuten.co.jp", "Organic Search"],
+      "mets": [43.0, 38.0, 38.0, 3782.0]
+    },
+    {
+      "dims": ["sg.search.yahoo.com", "Organic Search"],
+      "mets": [40.0, 36.0, 32.0, 3033.0]
+    },
+    {
+      "dims": ["portaly.cc", "Referral"],
+      "mets": [36.0, 32.0, 26.0, 1419.0]
+    },
+    {
+      "dims": ["safe.menlosecurity.com", "Referral"],
+      "mets": [36.0, 7.0, 33.0, 664.0]
+    },
+    {
+      "dims": ["futurecity.cw.com.tw", "Referral"],
+      "mets": [32.0, 11.0, 23.0, 5587.0]
+    },
+    {
+      "dims": ["fr.search.yahoo.com", "Organic Search"],
+      "mets": [31.0, 21.0, 26.0, 3595.0]
+    },
+    {
+      "dims": ["web.toddleapp.com", "Referral"],
+      "mets": [31.0, 15.0, 18.0, 6146.0]
+    },
+    {
+      "dims": ["vn.search.yahoo.com", "Organic Search"],
+      "mets": [29.0, 22.0, 25.0, 2051.0]
+    },
+    {
+      "dims": ["padlet.com", "Referral"],
+      "mets": [28.0, 24.0, 17.0, 1098.0]
+    },
+    {
+      "dims": ["digitalmaster.knsh.com.tw", "Referral"],
+      "mets": [27.0, 25.0, 18.0, 2092.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Referral"],
+      "mets": [24.0, 22.0, 15.0, 175.0]
+    },
+    {
+      "dims": ["luma", "Unassigned"],
+      "mets": [24.0, 24.0, 12.0, 136.0]
+    },
+    {
+      "dims": ["shoppingdesign.com.tw", "Referral"],
+      "mets": [23.0, 12.0, 18.0, 3919.0]
+    },
+    {
+      "dims": ["ca.search.yahoo.com", "Organic Search"],
+      "mets": [21.0, 16.0, 17.0, 3541.0]
+    },
+    {
+      "dims": ["id.search.yahoo.com", "Organic Search"],
+      "mets": [21.0, 18.0, 13.0, 1415.0]
+    },
+    {
+      "dims": ["zh.wikipedia.org", "Referral"],
+      "mets": [20.0, 18.0, 18.0, 4050.0]
+    },
+    {
+      "dims": ["copilot.com", "AI Assistant"],
+      "mets": [19.0, 15.0, 19.0, 961.0]
+    },
+    {
+      "dims": ["accounts.google.com", "Referral"],
+      "mets": [18.0, 7.0, 9.0, 549.0]
+    },
+    {
+      "dims": ["es.search.yahoo.com", "Organic Search"],
+      "mets": [18.0, 9.0, 17.0, 6654.0]
+    },
+    {
+      "dims": ["ilearn.thu.edu.tw", "Referral"],
+      "mets": [18.0, 8.0, 14.0, 1839.0]
+    },
+    {
+      "dims": ["gemini", "Referral"],
+      "mets": [17.0, 16.0, 12.0, 402.0]
+    },
+    {
+      "dims": ["openai", "Organic Search"],
+      "mets": [17.0, 17.0, 12.0, 582.0]
+    },
+    {
+      "dims": ["wpr-newsletter.beehiiv.com", "Unassigned"],
+      "mets": [17.0, 17.0, 9.0, 168.0]
+    },
+    {
+      "dims": ["youtube.com", "Organic Video"],
+      "mets": [17.0, 17.0, 12.0, 1789.0]
+    },
+    {
+      "dims": ["ntp.msn.com", "Organic Search"],
+      "mets": [16.0, 1.0, 11.0, 68.0]
+    },
+    {
+      "dims": ["yandex", "Organic Search"],
+      "mets": [15.0, 14.0, 3.0, 50.0]
+    },
+    {
+      "dims": ["de.search.yahoo.com", "Organic Search"],
+      "mets": [14.0, 13.0, 11.0, 2275.0]
+    },
+    {
+      "dims": ["huerate-tns-search.datacompute.google.com", "Referral"],
+      "mets": [13.0, 13.0, 13.0, 1970.0]
+    },
+    {
+      "dims": ["futuremode.xyz", "Referral"],
+      "mets": [12.0, 8.0, 7.0, 59.0]
+    },
+    {
+      "dims": ["malaysia.search.yahoo.com", "Organic Search"],
+      "mets": [12.0, 11.0, 9.0, 845.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google", "Referral"],
+      "mets": [12.0, 5.0, 9.0, 331.0]
+    },
+    {
+      "dims": ["cac-word-edit.officeapps.live.com", "Referral"],
+      "mets": [11.0, 5.0, 7.0, 1114.0]
+    },
+    {
+      "dims": ["euc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [11.0, 5.0, 7.0, 597.0]
+    },
+    {
+      "dims": ["luma/", "Unassigned"],
+      "mets": [11.0, 11.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["zalo", "Organic Social"],
+      "mets": [11.0, 11.0, 8.0, 549.0]
+    },
+    {
+      "dims": ["au.search.yahoo.com", "Organic Search"],
+      "mets": [10.0, 8.0, 8.0, 1451.0]
+    },
+    {
+      "dims": ["nz.search.yahoo.com", "Organic Search"],
+      "mets": [10.0, 4.0, 10.0, 804.0]
+    },
+    {
+      "dims": ["reddit.com", "Organic Social"],
+      "mets": [10.0, 10.0, 6.0, 187.0]
+    },
+    {
+      "dims": ["search.portal.auone.jp", "Organic Search"],
+      "mets": [10.0, 8.0, 10.0, 2759.0]
+    },
+    {
+      "dims": ["114.114.114.114:9421", "Referral"],
+      "mets": [9.0, 8.0, 8.0, 1111.0]
+    },
+    {
+      "dims": ["issues.ptsplus.tv", "Referral"],
+      "mets": [9.0, 7.0, 7.0, 2531.0]
+    },
+    {
+      "dims": ["moodle.uni-nke.hu", "Referral"],
+      "mets": [9.0, 5.0, 4.0, 644.0]
+    },
+    {
+      "dims": ["noai.duckduckgo.com", "Organic Search"],
+      "mets": [9.0, 8.0, 5.0, 403.0]
+    },
+    {
+      "dims": ["rti.org.tw", "Referral"],
+      "mets": [9.0, 6.0, 8.0, 1124.0]
+    },
+    {
+      "dims": ["substack", "Email"],
+      "mets": [9.0, 7.0, 6.0, 2901.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Organic Search"],
+      "mets": [8.0, 6.0, 5.0, 125.0]
+    },
+    {
+      "dims": ["cna.com.tw", "Referral"],
+      "mets": [8.0, 3.0, 6.0, 1549.0]
+    },
+    {
+      "dims": ["embed", "Unassigned"],
+      "mets": [8.0, 3.0, 4.0, 343.0]
+    },
+    {
+      "dims": ["go.bsky.app", "Referral"],
+      "mets": [8.0, 6.0, 5.0, 232.0]
+    },
+    {
+      "dims": ["nationalinterest.org", "Referral"],
+      "mets": [8.0, 5.0, 5.0, 229.0]
+    },
+    {
+      "dims": ["rd.search.yahoo.com", "Organic Search"],
+      "mets": [8.0, 8.0, 7.0, 1041.0]
+    },
+    {
+      "dims": ["reef.art.cheyuwu.com", "Referral"],
+      "mets": [8.0, 1.0, 8.0, 458.0]
+    },
+    {
+      "dims": ["threads.com", "Referral"],
+      "mets": [8.0, 7.0, 7.0, 307.0]
+    },
+    {
+      "dims": ["tiktok.com", "Organic Social"],
+      "mets": [8.0, 8.0, 2.0, 5.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Referral"],
+      "mets": [7.0, 7.0, 5.0, 99.0]
+    },
+    {
+      "dims": ["news.oobe.tw", "Referral"],
+      "mets": [7.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["openai", "Unassigned"],
+      "mets": [7.0, 7.0, 5.0, 248.0]
+    },
+    {
+      "dims": ["rantakeshi.blog.fc2.com", "Organic Social"],
+      "mets": [7.0, 6.0, 4.0, 355.0]
+    },
+    {
+      "dims": ["{threads|x}", "Unassigned"],
+      "mets": [7.0, 7.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["eu.chat.pwc.com", "Referral"],
+      "mets": [6.0, 1.0, 6.0, 353.0]
+    },
+    {
+      "dims": ["login.microsoftonline.com", "Referral"],
+      "mets": [6.0, 2.0, 4.0, 394.0]
+    },
+    {
+      "dims": ["r.search.yahoo.com", "Organic Search"],
+      "mets": [6.0, 5.0, 5.0, 225.0]
+    },
+    {
+      "dims": ["taiwandrones.com", "Referral"],
+      "mets": [6.0, 6.0, 4.0, 87.0]
+    },
+    {
+      "dims": ["taiwannews.com.tw", "Referral"],
+      "mets": [6.0, 4.0, 6.0, 6081.0]
+    },
+    {
+      "dims": ["word-edit.officeapps.live.com", "Referral"],
+      "mets": [6.0, 5.0, 5.0, 110.0]
+    },
+    {
+      "dims": ["ar.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 3.0, 3.0, 408.0]
+    },
+    {
+      "dims": ["br.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 5.0, 4.0, 315.0]
+    },
+    {
+      "dims": ["chat.qwen.ai", "Referral"],
+      "mets": [5.0, 3.0, 3.0, 56.0]
+    },
+    {
+      "dims": ["chc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [5.0, 1.0, 4.0, 399.0]
+    },
+    {
+      "dims": ["csg2004.webmail.hinet.net", "Referral"],
+      "mets": [5.0, 1.0, 4.0, 766.0]
+    },
+    {
+      "dims": ["duck.ai", "Referral"],
+      "mets": [5.0, 5.0, 5.0, 1084.0]
+    },
+    {
+      "dims": ["forum.mk49.top", "Referral"],
+      "mets": [5.0, 5.0, 1.0, 35.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Unassigned"],
+      "mets": [5.0, 5.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["lastweeksnewyorker", "Email"],
+      "mets": [5.0, 4.0, 3.0, 74.0]
+    },
+    {
+      "dims": ["petalsearch.com", "Referral"],
+      "mets": [5.0, 3.0, 3.0, 399.0]
+    },
+    {
+      "dims": ["ph.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 5.0, 5.0, 227.0]
+    },
+    {
+      "dims": ["populer", "Unassigned"],
+      "mets": [5.0, 5.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["search.lilo.org", "Referral"],
+      "mets": [5.0, 4.0, 4.0, 256.0]
+    },
+    {
+      "dims": ["startpage.com", "Referral"],
+      "mets": [5.0, 5.0, 4.0, 2081.0]
+    },
+    {
+      "dims": ["uk.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 5.0, 5.0, 1351.0]
+    },
+    {
+      "dims": ["websearch.excite.co.jp", "Referral"],
+      "mets": [5.0, 5.0, 3.0, 68.0]
+    },
+    {
+      "dims": ["app.milanote.com", "Referral"],
+      "mets": [4.0, 2.0, 3.0, 150.0]
+    },
+    {
+      "dims": ["chinatimes.com", "Referral"],
+      "mets": [4.0, 4.0, 3.0, 64.0]
+    },
+    {
+      "dims": ["cw.com.tw", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 784.0]
+    },
+    {
+      "dims": ["doubao.com", "Referral"],
+      "mets": [4.0, 4.0, 3.0, 48.0]
+    },
+    {
+      "dims": ["ettoday.net", "Referral"],
+      "mets": [4.0, 3.0, 4.0, 812.0]
+    },
+    {
+      "dims": ["gemini", "Organic Search"],
+      "mets": [4.0, 4.0, 4.0, 80.0]
+    },
+    {
+      "dims": ["goldencodeawards.com", "Referral"],
+      "mets": [4.0, 4.0, 3.0, 175.0]
+    },
+    {
+      "dims": ["gretatsai.com", "Referral"],
+      "mets": [4.0, 1.0, 3.0, 434.0]
+    },
+    {
+      "dims": ["ig_text_feed_profile", "Unassigned"],
+      "mets": [4.0, 4.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["jubt13.xyz", "Referral"],
+      "mets": [4.0, 2.0, 4.0, 313.0]
+    },
+    {
+      "dims": ["l.messenger.com", "Organic Social"],
+      "mets": [4.0, 2.0, 4.0, 33.0]
+    },
+    {
+      "dims": ["l.meta.ai", "Referral"],
+      "mets": [4.0, 2.0, 3.0, 51.0]
+    },
+    {
+      "dims": ["localhost:8889", "Referral"],
+      "mets": [4.0, 1.0, 2.0, 41.0]
+    },
+    {
+      "dims": ["medium.com", "Organic Social"],
+      "mets": [4.0, 0.0, 4.0, 0.0]
+    },
+    {
+      "dims": ["medley-inc.atlassian.net", "Referral"],
+      "mets": [4.0, 3.0, 3.0, 81.0]
+    },
+    {
+      "dims": ["mx.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 3.0, 3.0, 131.0]
+    },
+    {
+      "dims": ["my.noodletools.com", "Referral"],
+      "mets": [4.0, 2.0, 3.0, 64.0]
+    },
+    {
+      "dims": ["namu.wiki", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 270.0]
+    },
+    {
+      "dims": ["pse.is", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 116.0]
+    },
+    {
+      "dims": ["search.nifty.com", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 273.0]
+    },
+    {
+      "dims": ["tg.pe", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 207.0]
+    },
+    {
+      "dims": ["tplus.tw", "Referral"],
+      "mets": [4.0, 4.0, 4.0, 2181.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google.com", "Referral"],
+      "mets": [4.0, 3.0, 3.0, 166.0]
+    },
+    {
+      "dims": ["(not set)", "Referral"],
+      "mets": [3.0, 3.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["127.0.0.1:8000", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 735.0]
+    },
+    {
+      "dims": ["ahrefs.com", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 115.0]
+    },
+    {
+      "dims": ["cheyuwu.com", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 1026.0]
+    },
+    {
+      "dims": ["claude.ai", "AI Assistant"],
+      "mets": [3.0, 3.0, 3.0, 38.0]
+    },
+    {
+      "dims": ["copilot.com", "Unassigned"],
+      "mets": [3.0, 2.0, 3.0, 256.0]
+    },
+    {
+      "dims": ["elliot200852-lab.github.io", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 966.0]
+    },
+    {
+      "dims": ["felo.ai", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 24.0]
+    },
+    {
+      "dims": ["icid.monolab.world", "Referral"],
+      "mets": [3.0, 1.0, 3.0, 415.0]
+    },
+    {
+      "dims": ["jbcz.12377.cn", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 207.0]
+    },
+    {
+      "dims": ["kids.yahoo.co.jp", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 68.0]
+    },
+    {
+      "dims": ["kms.prositek.com", "Referral"],
+      "mets": [3.0, 2.0, 2.0, 54.0]
+    },
+    {
+      "dims": ["learning.wisdomhall.com.tw", "Referral"],
+      "mets": [3.0, 2.0, 2.0, 19.0]
+    },
+    {
+      "dims": ["learnmode.net", "Referral"],
+      "mets": [3.0, 2.0, 1.0, 224.0]
+    },
+    {
+      "dims": ["localhost:8888", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 82.0]
+    },
+    {
+      "dims": ["nextgeeker.com", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 127.0]
+    },
+    {
+      "dims": ["nl.search.yahoo.com", "Organic Search"],
+      "mets": [3.0, 3.0, 3.0, 915.0]
+    },
+    {
+      "dims": ["psspcanada.sharepoint.com", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 209.0]
+    },
+    {
+      "dims": ["search.google.com", "Organic Search"],
+      "mets": [3.0, 2.0, 1.0, 50.0]
+    },
+    {
+      "dims": ["sec-word-edit.officeapps.live.com", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 62.0]
+    },
+    {
+      "dims": ["sites.google.com", "Organic Social"],
+      "mets": [3.0, 1.0, 2.0, 76.0]
+    },
+    {
+      "dims": ["uptogo.com.tw", "Referral"],
+      "mets": [3.0, 2.0, 2.0, 272.0]
+    },
+    {
+      "dims": ["us.search.yahoo.com", "Organic Search"],
+      "mets": [3.0, 3.0, 2.0, 844.0]
+    },
+    {
+      "dims": ["usc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 66.0]
+    },
+    {
+      "dims": ["vocus.cc", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 23.0]
+    },
+    {
+      "dims": ["web.tabbit.com", "Referral"],
+      "mets": [3.0, 1.0, 3.0, 277.0]
+    },
+    {
+      "dims": ["yandex.com.tr", "Organic Search"],
+      "mets": [3.0, 3.0, 1.0, 61.0]
+    },
+    {
+      "dims": ["(data not available)", "Cross-network"],
+      "mets": [2.0, 2.0, 2.0, 119.0]
+    },
+    {
+      "dims": ["andy.web.idv.tw", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 5.0]
+    },
+    {
+      "dims": ["are.na", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 3.0]
+    },
+    {
+      "dims": ["away.vk.ru", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 81.0]
+    },
+    {
+      "dims": ["baidu", "Organic Search"],
+      "mets": [2.0, 2.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["benedictine.instructure.com", "Referral"],
+      "mets": [2.0, 1.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Unassigned"],
+      "mets": [2.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["cl.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 770.0]
+    },
+    {
+      "dims": ["co.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 116.0]
+    },
+    {
+      "dims": ["coffeelog34.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 237.0]
+    },
+    {
+      "dims": ["daum", "Organic Search"],
+      "mets": [2.0, 2.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["docs.google.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 196.0]
+    },
+    {
+      "dims": ["dubgtcg.dbz", "Unassigned"],
+      "mets": [2.0, 2.0, 1.0, 15.0]
+    },
+    {
+      "dims": ["elearn2.fju.edu.tw", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 907.0]
+    },
+    {
+      "dims": ["encurtador.dev", "Referral"],
+      "mets": [2.0, 2.0, 0.0, 2.0]
+    },
+    {
+      "dims": ["eventgo.bnextmedia.com.tw", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 976.0]
+    },
+    {
+      "dims": ["fb", "Organic Social"],
+      "mets": [2.0, 2.0, 1.0, 64.0]
+    },
+    {
+      "dims": ["global.bing.com", "Organic Search"],
+      "mets": [2.0, 2.0, 1.0, 49.0]
+    },
+    {
+      "dims": ["goyihuang.github.io", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 232.0]
+    },
+    {
+      "dims": ["html.duckduckgo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 193.0]
+    },
+    {
+      "dims": ["insatiable-bnx.pages.dev", "Referral"],
+      "mets": [2.0, 1.0, 0.0, 7.0]
+    },
+    {
+      "dims": ["jubt5.one", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 49.0]
+    },
+    {
+      "dims": ["kagi.com", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 23.0]
+    },
+    {
+      "dims": ["keep.google.com", "Referral"],
+      "mets": [2.0, 2.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["localhost:5173", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 29.0]
+    },
+    {
+      "dims": ["m.sogou.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 843.0]
+    },
+    {
+      "dims": ["meta.wikimedia.org", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 321.0]
+    },
+    {
+      "dims": ["nativeapp.toutiao.com", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 51.0]
+    },
+    {
+      "dims": ["openurls.com.cn", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 27.0]
+    },
+    {
+      "dims": ["portal.uqmobile.jp", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["search.zum.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 28.0]
+    },
+    {
+      "dims": ["share.google", "Referral"],
+      "mets": [2.0, 2.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["translate.google.co.jp", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 134.0]
+    },
+    {
+      "dims": ["troisiemeguerremondiale.net", "Referral"],
+      "mets": [2.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["ucs-widget.corp.google.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 318.0]
+    },
+    {
+      "dims": ["wechat", "Organic Social"],
+      "mets": [2.0, 1.0, 2.0, 24.0]
+    },
+    {
+      "dims": ["wenxin.baidu.com", "Organic Search"],
+      "mets": [2.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["ya.ru", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["yandex.ru", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 35.0]
+    },
+    {
+      "dims": ["yuanbao.woa.com", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 37.0]
+    },
+    {
+      "dims": ["10.11.2.20", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["10.71.3.129", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["104.21.82.22:6080", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 18.0]
+    },
+    {
+      "dims": ["104corp.atlassian.net", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["172.23.100.20:15871", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["172.67.193.113:6080", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["1973388782-atari-embeds.googleusercontent.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 68.0]
+    },
+    {
+      "dims": ["258.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 1.0]
+    },
+    {
+      "dims": ["286034455-atari-embeds.googleusercontent.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 36.0]
+    },
+    {
+      "dims": ["ac.instructure.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 19.0]
+    },
+    {
+      "dims": ["alhea.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["ano-kato.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["app.raindrop.io", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["at.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 10.0]
+    },
+    {
+      "dims": ["bcourses.berkeley.edu", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["bkmng.anext.com.sg", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["blackle.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["blekko.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 48.0]
+    },
+    {
+      "dims": ["blink.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["blog.naver.com", "Organic Social"],
+      "mets": [1.0, 1.0, 0.0, 8.0]
+    },
+    {
+      "dims": ["bluefocus.feishu.cn", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 6.0]
+    },
+    {
+      "dims": ["brdtest.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["brightspace.uri.edu", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 72.0]
+    },
+    {
+      "dims": ["case.ntu.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 218.0]
+    },
+    {
+      "dims": ["chat.zalo.me", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["chatgpt.com)", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 110.0]
+    },
+    {
+      "dims": ["chtsao.gitlab.io", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["citationmachine.net", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 8.0]
+    },
+    {
+      "dims": ["cms.routefinders.co.kr", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 4.0]
+    },
+    {
+      "dims": ["cofacts.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 95.0]
+    },
+    {
+      "dims": ["cse.google.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 58.0]
+    },
+    {
+      "dims": ["dd4eni.eni.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 131.0]
+    },
+    {
+      "dims": [
+        "duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion",
+        "Referral"
+      ],
+      "mets": [1.0, 1.0, 1.0, 60.0]
+    },
+    {
+      "dims": ["ecogpt.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["eup005968.europe.nom", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["excite.com", "Organic Search"],
+      "mets": [1.0, 1.0, 0.0, 7.0]
+    },
+    {
+      "dims": ["flipclass.stust.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 143.0]
+    },
+    {
+      "dims": ["fmv.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 139.0]
+    },
+    {
+      "dims": ["frc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 19.0]
+    },
+    {
+      "dims": ["gipkd.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["globaltaiwan.org", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["ibou.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 15.0]
+    },
+    {
+      "dims": ["ig_text_feed_likes_feed", "Unassigned"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["in.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 166.0]
+    },
+    {
+      "dims": ["inside.com.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 104.0]
+    },
+    {
+      "dims": ["internationalstudentsguide.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 17.0]
+    },
+    {
+      "dims": ["ja.wikipedia.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 31.0]
+    },
+    {
+      "dims": ["jamasp.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["jpc-word-edit.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["kaikatsu.jword.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 15.0]
+    },
+    {
+      "dims": ["liannlin.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["link.zhihu.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 4.0]
+    },
+    {
+      "dims": ["linkedin.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["lms3.ntpu.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["localhost:8765", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["localhost:8890", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 111.0]
+    },
+    {
+      "dims": ["lu.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 40.0]
+    },
+    {
+      "dims": ["m.ruliweb.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 18.0]
+    },
+    {
+      "dims": ["markdownlivepreview.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 1.0]
+    },
+    {
+      "dims": ["masayoshi3.substack.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["maxask.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 597.0]
+    },
+    {
+      "dims": ["merobase.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["messages.google.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["mobile.facebook.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["modules.lancaster.ac.uk", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 94.0]
+    },
+    {
+      "dims": ["moodle45.nccu.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 95.0]
+    },
+    {
+      "dims": ["muse.cheyuwu.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 933.0]
+    },
+    {
+      "dims": ["my.feishu.cn", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 17.0]
+    },
+    {
+      "dims": ["oceanhero.today", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 79.0]
+    },
+    {
+      "dims": ["openai)", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 234.0]
+    },
+    {
+      "dims": ["openai))", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 47.0]
+    },
+    {
+      "dims": ["plushome.estart-search.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 31.0]
+    },
+    {
+      "dims": ["pslmzyc8o7tw08fu-87109468462.shopifypreview.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 57.0]
+    },
+    {
+      "dims": ["qwant", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 22.0]
+    },
+    {
+      "dims": ["rediff.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["roozzy.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 7.0]
+    },
+    {
+      "dims": ["ru.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["ru.wikipedia.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["sapo.pt", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 79.0]
+    },
+    {
+      "dims": ["satsumacreative.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["scholar.liner.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 60.0]
+    },
+    {
+      "dims": ["search.avastbrowser.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 43.0]
+    },
+    {
+      "dims": ["search.fenrir-inc.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 189.0]
+    },
+    {
+      "dims": ["search.slimbrowser.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 58.0]
+    },
+    {
+      "dims": ["search.yam.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 3.0]
+    },
+    {
+      "dims": ["seju.life", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 299.0]
+    },
+    {
+      "dims": ["semrush.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 32.0]
+    },
+    {
+      "dims": ["serpcraft.online", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["soku.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 34.0]
+    },
+    {
+      "dims": ["soorsa.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["spokeo.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 9.0]
+    },
+    {
+      "dims": ["storymaps.arcgis.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["swisscows.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 190.0]
+    },
+    {
+      "dims": [
+        "taiwan-explorer-atlas.workspace-331974.chatgpt.site",
+        "Referral"
+      ],
+      "mets": [1.0, 1.0, 0.0, 9.0]
+    },
+    {
+      "dims": ["taiwan.md", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 46.0]
+    },
+    {
+      "dims": ["tyangn.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 18.0]
+    },
+    {
+      "dims": ["voz.vn", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["vulcan.hginsights.info", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 7.0]
+    },
+    {
+      "dims": ["wap.yandex.com", "Organic Search"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["webhwp.hancomdocs.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["wptroubleshoot.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 75.0]
+    },
+    {
+      "dims": ["yandex.com.ge", "Organic Search"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["ybfgjffxfafjlbexfe", "Email"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["yep.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 25.0]
+    },
+    {
+      "dims": ["yometa.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 11.0]
+    },
+    {
+      "dims": ["yuanbao.tencent.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 82.0]
+    },
+    {
+      "dims": ["zeekly.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 6.0]
+    }
+  ],
+  "P90": [
+    {
+      "dims": ["google", "Organic Search"],
+      "mets": [72738.0, 57342.0, 56540.0, 6655105.0]
+    },
+    {
+      "dims": ["(direct)", "Direct"],
+      "mets": [70588.0, 63420.0, 39802.0, 1822164.0]
+    },
+    {
+      "dims": ["threads", "Unassigned"],
+      "mets": [5024.0, 3974.0, 3426.0, 305834.0]
+    },
+    {
+      "dims": ["bing", "Organic Search"],
+      "mets": [4455.0, 3305.0, 3637.0, 511575.0]
+    },
+    {
+      "dims": ["l.threads.com", "Referral"],
+      "mets": [2475.0, 2142.0, 1580.0, 68486.0]
+    },
+    {
+      "dims": ["tw.search.yahoo.com", "Organic Search"],
+      "mets": [2460.0, 2107.0, 1968.0, 289575.0]
+    },
+    {
+      "dims": ["x", "Unassigned"],
+      "mets": [1414.0, 1077.0, 910.0, 121727.0]
+    },
+    {
+      "dims": ["yahoo", "Organic Search"],
+      "mets": [1388.0, 1242.0, 1139.0, 148473.0]
+    },
+    {
+      "dims": ["l.instagram.com", "Organic Social"],
+      "mets": [1377.0, 1333.0, 594.0, 6795.0]
+    },
+    {
+      "dims": ["cn.bing.com", "Organic Search"],
+      "mets": [1187.0, 872.0, 902.0, 164070.0]
+    },
+    {
+      "dims": ["(not set)", "Unassigned"],
+      "mets": [1103.0, 933.0, 227.0, 72121.0]
+    },
+    {
+      "dims": ["chatgpt.com", "AI Assistant"],
+      "mets": [1072.0, 545.0, 816.0, 243260.0]
+    },
+    {
+      "dims": ["facebook.com", "Organic Social"],
+      "mets": [746.0, 703.0, 498.0, 2795.0]
+    },
+    {
+      "dims": ["lm.facebook.com", "Organic Social"],
+      "mets": [659.0, 616.0, 510.0, 33931.0]
+    },
+    {
+      "dims": ["l.facebook.com", "Organic Social"],
+      "mets": [594.0, 259.0, 490.0, 50513.0]
+    },
+    {
+      "dims": ["m.facebook.com", "Organic Social"],
+      "mets": [476.0, 458.0, 346.0, 4713.0]
+    },
+    {
+      "dims": ["duckduckgo", "Organic Search"],
+      "mets": [382.0, 315.0, 284.0, 38378.0]
+    },
+    {
+      "dims": ["github.com", "Referral"],
+      "mets": [351.0, 195.0, 276.0, 45003.0]
+    },
+    {
+      "dims": ["t.co", "Organic Social"],
+      "mets": [306.0, 213.0, 220.0, 11071.0]
+    },
+    {
+      "dims": ["gemini.google.com", "AI Assistant"],
+      "mets": [276.0, 207.0, 222.0, 24584.0]
+    },
+    {
+      "dims": ["ecosia.org", "Organic Search"],
+      "mets": [200.0, 156.0, 145.0, 19746.0]
+    },
+    {
+      "dims": ["fab", "Unassigned"],
+      "mets": [178.0, 51.0, 128.0, 25240.0]
+    },
+    {
+      "dims": ["youtube.com", "Organic Video"],
+      "mets": [176.0, 147.0, 111.0, 22387.0]
+    },
+    {
+      "dims": ["ig", "Organic Social"],
+      "mets": [173.0, 145.0, 105.0, 3060.0]
+    },
+    {
+      "dims": ["futurecity.cw.com.tw", "Referral"],
+      "mets": [146.0, 94.0, 121.0, 18352.0]
+    },
+    {
+      "dims": ["perplexity.ai", "AI Assistant"],
+      "mets": [135.0, 83.0, 109.0, 10417.0]
+    },
+    {
+      "dims": ["plurk.com", "Organic Social"],
+      "mets": [108.0, 63.0, 102.0, 7409.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Unassigned"],
+      "mets": [99.0, 92.0, 64.0, 5395.0]
+    },
+    {
+      "dims": ["teams.public.onecdn.static.microsoft", "Referral"],
+      "mets": [94.0, 55.0, 75.0, 6570.0]
+    },
+    {
+      "dims": ["shoppingdesign.com.tw", "Referral"],
+      "mets": [88.0, 52.0, 68.0, 17120.0]
+    },
+    {
+      "dims": ["selection", "Unassigned"],
+      "mets": [87.0, 16.0, 65.0, 11338.0]
+    },
+    {
+      "dims": ["portaly.cc", "Referral"],
+      "mets": [81.0, 43.0, 56.0, 7594.0]
+    },
+    {
+      "dims": ["taiwan.md", "Unassigned"],
+      "mets": [75.0, 64.0, 52.0, 1135.0]
+    },
+    {
+      "dims": ["threads", "Organic Social"],
+      "mets": [60.0, 52.0, 42.0, 1426.0]
+    },
+    {
+      "dims": ["futuremode.xyz", "Referral"],
+      "mets": [56.0, 52.0, 34.0, 957.0]
+    },
+    {
+      "dims": ["perplexity", "Unassigned"],
+      "mets": [54.0, 44.0, 35.0, 2363.0]
+    },
+    {
+      "dims": ["claude.ai", "AI Assistant"],
+      "mets": [49.0, 32.0, 37.0, 6700.0]
+    },
+    {
+      "dims": ["m.search.naver.com", "Organic Search"],
+      "mets": [45.0, 40.0, 37.0, 3283.0]
+    },
+    {
+      "dims": ["service.smt.docomo.ne.jp", "Referral"],
+      "mets": [44.0, 41.0, 31.0, 5840.0]
+    },
+    {
+      "dims": ["cheyuwu.com", "Referral"],
+      "mets": [41.0, 28.0, 32.0, 6798.0]
+    },
+    {
+      "dims": ["copilot.com", "AI Assistant"],
+      "mets": [41.0, 31.0, 33.0, 2475.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Unassigned"],
+      "mets": [39.0, 19.0, 17.0, 118.0]
+    },
+    {
+      "dims": ["reurl.cc", "Referral"],
+      "mets": [37.0, 31.0, 33.0, 6695.0]
+    },
+    {
+      "dims": ["zh.wikipedia.org", "Referral"],
+      "mets": [36.0, 27.0, 31.0, 7042.0]
+    },
+    {
+      "dims": ["hk.search.yahoo.com", "Organic Search"],
+      "mets": [35.0, 29.0, 26.0, 2281.0]
+    },
+    {
+      "dims": ["safe.menlosecurity.com", "Referral"],
+      "mets": [34.0, 10.0, 33.0, 1568.0]
+    },
+    {
+      "dims": ["en.wikipedia.org", "Referral"],
+      "mets": [33.0, 30.0, 27.0, 2741.0]
+    },
+    {
+      "dims": ["ig_text_post_permalink", "Referral"],
+      "mets": [33.0, 30.0, 24.0, 594.0]
+    },
+    {
+      "dims": ["naver", "Organic Search"],
+      "mets": [32.0, 25.0, 23.0, 2326.0]
+    },
+    {
+      "dims": ["yandex", "Organic Search"],
+      "mets": [29.0, 26.0, 15.0, 2350.0]
+    },
+    {
+      "dims": ["notebook.google.com", "Referral"],
+      "mets": [28.0, 21.0, 20.0, 2193.0]
+    },
+    {
+      "dims": ["ig_text_feed_timeline", "Referral"],
+      "mets": [27.0, 27.0, 22.0, 70.0]
+    },
+    {
+      "dims": ["canva.com", "Referral"],
+      "mets": [25.0, 20.0, 19.0, 389.0]
+    },
+    {
+      "dims": ["statics.teams.cdn.office.net", "Referral"],
+      "mets": [24.0, 9.0, 19.0, 610.0]
+    },
+    {
+      "dims": ["copilot.com", "Unassigned"],
+      "mets": [21.0, 18.0, 14.0, 2355.0]
+    },
+    {
+      "dims": ["inside.com.tw", "Referral"],
+      "mets": [20.0, 13.0, 19.0, 4318.0]
+    },
+    {
+      "dims": ["openai", "Organic Search"],
+      "mets": [20.0, 19.0, 13.0, 741.0]
+    },
+    {
+      "dims": ["qwant.com", "Organic Search"],
+      "mets": [20.0, 14.0, 18.0, 1697.0]
+    },
+    {
+      "dims": ["fr.search.yahoo.com", "Organic Search"],
+      "mets": [18.0, 12.0, 13.0, 1350.0]
+    },
+    {
+      "dims": ["elliot200852-lab.github.io", "Referral"],
+      "mets": [17.0, 11.0, 11.0, 313.0]
+    },
+    {
+      "dims": ["openai", "Unassigned"],
+      "mets": [17.0, 17.0, 9.0, 689.0]
+    },
+    {
+      "dims": ["b.hatena.ne.jp", "Organic Social"],
+      "mets": [16.0, 15.0, 15.0, 2049.0]
+    },
+    {
+      "dims": ["websearch.rakuten.co.jp", "Organic Search"],
+      "mets": [15.0, 14.0, 15.0, 1671.0]
+    },
+    {
+      "dims": ["doubao.com", "Referral"],
+      "mets": [14.0, 13.0, 12.0, 2904.0]
+    },
+    {
+      "dims": ["notebooklm.google.com", "Referral"],
+      "mets": [14.0, 10.0, 12.0, 980.0]
+    },
+    {
+      "dims": ["coccoc.com", "Referral"],
+      "mets": [13.0, 12.0, 11.0, 878.0]
+    },
+    {
+      "dims": ["digitalmaster.knsh.com.tw", "Referral"],
+      "mets": [13.0, 11.0, 8.0, 1320.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Unassigned"],
+      "mets": [12.0, 3.0, 12.0, 1514.0]
+    },
+    {
+      "dims": ["localhost:3457", "Referral"],
+      "mets": [12.0, 1.0, 12.0, 1551.0]
+    },
+    {
+      "dims": ["main.protico.io", "Referral"],
+      "mets": [12.0, 1.0, 10.0, 762.0]
+    },
+    {
+      "dims": ["114.114.114.114:9421", "Referral"],
+      "mets": [11.0, 10.0, 10.0, 1674.0]
+    },
+    {
+      "dims": ["accounts.google.com", "Referral"],
+      "mets": [11.0, 5.0, 8.0, 425.0]
+    },
+    {
+      "dims": ["ca.search.yahoo.com", "Organic Search"],
+      "mets": [11.0, 8.0, 8.0, 1407.0]
+    },
+    {
+      "dims": ["cip.nkuht.edu.tw", "Referral"],
+      "mets": [11.0, 5.0, 8.0, 825.0]
+    },
+    {
+      "dims": ["cmoney.tw", "Referral"],
+      "mets": [11.0, 9.0, 9.0, 1540.0]
+    },
+    {
+      "dims": ["keep.google.com", "Referral"],
+      "mets": [11.0, 5.0, 7.0, 658.0]
+    },
+    {
+      "dims": ["tg.pe", "Referral"],
+      "mets": [11.0, 11.0, 5.0, 328.0]
+    },
+    {
+      "dims": ["eventgo.bnextmedia.com.tw", "Referral"],
+      "mets": [10.0, 9.0, 5.0, 220.0]
+    },
+    {
+      "dims": ["au.search.yahoo.com", "Organic Search"],
+      "mets": [9.0, 9.0, 8.0, 3785.0]
+    },
+    {
+      "dims": ["in.search.yahoo.com", "Organic Search"],
+      "mets": [9.0, 3.0, 7.0, 674.0]
+    },
+    {
+      "dims": ["issues.ptsplus.tv", "Referral"],
+      "mets": [9.0, 7.0, 7.0, 1611.0]
+    },
+    {
+      "dims": ["search.brave.com", "Referral"],
+      "mets": [9.0, 7.0, 6.0, 97.0]
+    },
+    {
+      "dims": ["id.search.yahoo.com", "Organic Search"],
+      "mets": [8.0, 8.0, 5.0, 544.0]
+    },
+    {
+      "dims": ["manus.im", "Referral"],
+      "mets": [8.0, 4.0, 4.0, 277.0]
+    },
+    {
+      "dims": ["noai.duckduckgo.com", "Organic Search"],
+      "mets": [8.0, 7.0, 7.0, 1337.0]
+    },
+    {
+      "dims": ["padlet.com", "Referral"],
+      "mets": [8.0, 7.0, 3.0, 77.0]
+    },
+    {
+      "dims": ["sg.search.yahoo.com", "Organic Search"],
+      "mets": [8.0, 7.0, 7.0, 2630.0]
+    },
+    {
+      "dims": ["MASTERLIST", "Email"],
+      "mets": [7.0, 7.0, 4.0, 0.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Organic Search"],
+      "mets": [7.0, 6.0, 4.0, 200.0]
+    },
+    {
+      "dims": ["goldencodeawards.com", "Referral"],
+      "mets": [7.0, 7.0, 6.0, 675.0]
+    },
+    {
+      "dims": ["instagram.com", "Organic Social"],
+      "mets": [7.0, 7.0, 7.0, 1843.0]
+    },
+    {
+      "dims": ["mail.kaofeng.com.tw:999", "Referral"],
+      "mets": [7.0, 3.0, 5.0, 1089.0]
+    },
+    {
+      "dims": ["m.sogou.com", "Organic Search"],
+      "mets": [6.0, 6.0, 6.0, 130.0]
+    },
+    {
+      "dims": ["m.youtube.com", "Organic Video"],
+      "mets": [6.0, 5.0, 5.0, 255.0]
+    },
+    {
+      "dims": ["m365.cloud.microsoft", "Referral"],
+      "mets": [6.0, 1.0, 4.0, 124.0]
+    },
+    {
+      "dims": ["threads.com", "Referral"],
+      "mets": [6.0, 2.0, 3.0, 23.0]
+    },
+    {
+      "dims": ["gemini", "Unassigned"],
+      "mets": [5.0, 5.0, 4.0, 83.0]
+    },
+    {
+      "dims": ["localhost:5173", "Referral"],
+      "mets": [5.0, 2.0, 3.0, 107.0]
+    },
+    {
+      "dims": ["ph.search.yahoo.com", "Organic Search"],
+      "mets": [5.0, 4.0, 4.0, 1458.0]
+    },
+    {
+      "dims": ["scholar.liner.com", "Referral"],
+      "mets": [5.0, 1.0, 3.0, 96.0]
+    },
+    {
+      "dims": ["web.telegram.org", "Referral"],
+      "mets": [5.0, 4.0, 5.0, 222.0]
+    },
+    {
+      "dims": ["ahrefs.com", "Referral"],
+      "mets": [4.0, 3.0, 4.0, 23.0]
+    },
+    {
+      "dims": ["cna.com.tw", "Referral"],
+      "mets": [4.0, 4.0, 3.0, 103.0]
+    },
+    {
+      "dims": ["coffeelog34.com", "Referral"],
+      "mets": [4.0, 1.0, 3.0, 386.0]
+    },
+    {
+      "dims": ["es.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 4.0, 4.0, 297.0]
+    },
+    {
+      "dims": ["felo.ai", "Referral"],
+      "mets": [4.0, 2.0, 4.0, 358.0]
+    },
+    {
+      "dims": ["g0v.social", "Referral"],
+      "mets": [4.0, 4.0, 1.0, 182.0]
+    },
+    {
+      "dims": ["l.messenger.com", "Organic Social"],
+      "mets": [4.0, 1.0, 3.0, 148.0]
+    },
+    {
+      "dims": ["muse.cheyuwu.com", "Referral"],
+      "mets": [4.0, 3.0, 4.0, 375.0]
+    },
+    {
+      "dims": ["mx.search.yahoo.com", "Organic Search"],
+      "mets": [4.0, 3.0, 4.0, 112.0]
+    },
+    {
+      "dims": ["nextgeeker.com", "Referral"],
+      "mets": [4.0, 4.0, 3.0, 198.0]
+    },
+    {
+      "dims": ["taiwan.md", "Referral"],
+      "mets": [4.0, 2.0, 2.0, 22.0]
+    },
+    {
+      "dims": ["taiwandrones.com", "Referral"],
+      "mets": [4.0, 3.0, 3.0, 259.0]
+    },
+    {
+      "dims": ["yuanbao.tencent.com", "Organic Social"],
+      "mets": [4.0, 4.0, 4.0, 78.0]
+    },
+    {
+      "dims": ["zalo", "Organic Social"],
+      "mets": [4.0, 4.0, 4.0, 54.0]
+    },
+    {
+      "dims": ["akam.bing.com", "Organic Search"],
+      "mets": [3.0, 1.0, 1.0, 228.0]
+    },
+    {
+      "dims": ["ch.search.yahoo.com", "Organic Search"],
+      "mets": [3.0, 3.0, 3.0, 269.0]
+    },
+    {
+      "dims": ["cse.google.com", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 1292.0]
+    },
+    {
+      "dims": ["elogroup-my.sharepoint.com", "Referral"],
+      "mets": [3.0, 1.0, 1.0, 33.0]
+    },
+    {
+      "dims": ["facebook", "Organic Social"],
+      "mets": [3.0, 2.0, 2.0, 1922.0]
+    },
+    {
+      "dims": ["huerate-tns-search.datacompute.google.com", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 426.0]
+    },
+    {
+      "dims": ["mail.worksmobile.com", "Referral"],
+      "mets": [3.0, 1.0, 2.0, 151.0]
+    },
+    {
+      "dims": ["safe2.dbswiso.prd", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 359.0]
+    },
+    {
+      "dims": ["search.nifty.com", "Referral"],
+      "mets": [3.0, 2.0, 2.0, 126.0]
+    },
+    {
+      "dims": ["search.riskscreen.com", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 44.0]
+    },
+    {
+      "dims": ["taiwaninsight.org", "Referral"],
+      "mets": [3.0, 3.0, 2.0, 460.0]
+    },
+    {
+      "dims": ["translate.google.com", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 158.0]
+    },
+    {
+      "dims": ["tryrating.com", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 21.0]
+    },
+    {
+      "dims": ["tycedu.padlet.org", "Referral"],
+      "mets": [3.0, 2.0, 3.0, 757.0]
+    },
+    {
+      "dims": ["uk.search.yahoo.com", "Organic Search"],
+      "mets": [3.0, 2.0, 3.0, 204.0]
+    },
+    {
+      "dims": ["word-edit.officeapps.live.com", "Referral"],
+      "mets": [3.0, 3.0, 3.0, 101.0]
+    },
+    {
+      "dims": ["yandex.ru", "Organic Search"],
+      "mets": [3.0, 3.0, 2.0, 437.0]
+    },
+    {
+      "dims": ["{threads|x}", "Unassigned"],
+      "mets": [3.0, 3.0, 0.0, 1.0]
+    },
+    {
+      "dims": ["br.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 621.0]
+    },
+    {
+      "dims": ["chatgpt.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 52.0]
+    },
+    {
+      "dims": ["chatgpt.com)，", "Unassigned"],
+      "mets": [2.0, 1.0, 1.0, 243.0]
+    },
+    {
+      "dims": ["classroom.google.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 599.0]
+    },
+    {
+      "dims": ["de.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 333.0]
+    },
+    {
+      "dims": ["de.wikipedia.org", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 75.0]
+    },
+    {
+      "dims": ["disp.cc", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 34.0]
+    },
+    {
+      "dims": ["docs.google.com", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 3.0]
+    },
+    {
+      "dims": ["duck.ai", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 80.0]
+    },
+    {
+      "dims": ["email_web3", "Email"],
+      "mets": [2.0, 1.0, 2.0, 221.0]
+    },
+    {
+      "dims": ["ettoday.net", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 21.0]
+    },
+    {
+      "dims": ["hte-tun-enhanced-proxy-gnac.forces.mil.ca", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 154.0]
+    },
+    {
+      "dims": ["iubimstudio.cybozu.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 655.0]
+    },
+    {
+      "dims": ["iwiki.woa.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["malaysia.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 1.0, 80.0]
+    },
+    {
+      "dims": ["my.feishu.cn", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 0.0]
+    },
+    {
+      "dims": ["nativeapp.toutiao.com", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 156.0]
+    },
+    {
+      "dims": ["npmjs.com", "Referral"],
+      "mets": [2.0, 1.0, 1.0, 71.0]
+    },
+    {
+      "dims": ["online.yandex.com", "Organic Search"],
+      "mets": [2.0, 2.0, 1.0, 18.0]
+    },
+    {
+      "dims": ["pacforum.org", "Referral"],
+      "mets": [2.0, 1.0, 2.0, 641.0]
+    },
+    {
+      "dims": ["pe.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 1.0, 1.0, 37.0]
+    },
+    {
+      "dims": ["perplexity", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 148.0]
+    },
+    {
+      "dims": ["pse.is", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 97.0]
+    },
+    {
+      "dims": ["r.search.yahoo.com", "Organic Search"],
+      "mets": [2.0, 2.0, 2.0, 18.0]
+    },
+    {
+      "dims": ["ratingintent.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 78.0]
+    },
+    {
+      "dims": ["reddit.com", "Organic Social"],
+      "mets": [2.0, 2.0, 1.0, 9.0]
+    },
+    {
+      "dims": ["rti.org.tw", "Referral"],
+      "mets": [2.0, 2.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["search.portal.auone.jp", "Organic Search"],
+      "mets": [2.0, 2.0, 1.0, 64.0]
+    },
+    {
+      "dims": ["searchgby.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 19.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google.com", "Referral"],
+      "mets": [2.0, 2.0, 2.0, 247.0]
+    },
+    {
+      "dims": ["vocus.cc", "Referral"],
+      "mets": [2.0, 2.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["(direct)", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 147.0]
+    },
+    {
+      "dims": ["(not set)", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 148.0]
+    },
+    {
+      "dims": ["10.160.61.98:15871", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 412.0]
+    },
+    {
+      "dims": ["10bestseo.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 6.0]
+    },
+    {
+      "dims": ["127.0.0.1:8765", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 19.0]
+    },
+    {
+      "dims": ["172.20.98.4:9123", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 34.0]
+    },
+    {
+      "dims": ["61.79.198.16", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["ZBFGFEYVFG", "Email"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["ai.jb.go.kr", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["aiteach.knsh.com.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 60.0]
+    },
+    {
+      "dims": ["alohafind.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 5.0]
+    },
+    {
+      "dims": ["app.raindrop.io", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 180.0]
+    },
+    {
+      "dims": ["at.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["blog2026.online", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["business.sohu.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["cac-powerpoint.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 95.0]
+    },
+    {
+      "dims": ["cac-word-edit.officeapps.live.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 4.0]
+    },
+    {
+      "dims": ["canva", "Unassigned"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["casttv.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 13.0]
+    },
+    {
+      "dims": ["chat.qwen.ai", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 36.0]
+    },
+    {
+      "dims": ["co.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 77.0]
+    },
+    {
+      "dims": ["conductor.beebolt.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 263.0]
+    },
+    {
+      "dims": ["copilot.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["coze.cn", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["cpyl1.cch.org.tw:1003", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 1.0]
+    },
+    {
+      "dims": ["cs.prod.aws.jpmchase.net", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 28.0]
+    },
+    {
+      "dims": ["egerin.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["espanol.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 34.0]
+    },
+    {
+      "dims": ["formosa-notebook.netlify.app", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 40.0]
+    },
+    {
+      "dims": ["gemini", "AI Assistant"],
+      "mets": [1.0, 1.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["global.bing.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 15.0]
+    },
+    {
+      "dims": ["globaltaiwan.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 12.0]
+    },
+    {
+      "dims": ["gsrch.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["heapr.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 35.0]
+    },
+    {
+      "dims": ["ig_text_feed_profile", "Unassigned"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    },
+    {
+      "dims": ["ilearn.fcu.edu.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 4.0]
+    },
+    {
+      "dims": ["infopopper.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 3.0]
+    },
+    {
+      "dims": ["internationalstudentsguide.org", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 218.0]
+    },
+    {
+      "dims": ["itask-work.antgroup-inc.cn", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 50.0]
+    },
+    {
+      "dims": ["jbcz.12377.cn", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 98.0]
+    },
+    {
+      "dims": ["joyhope.tw", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 49.0]
+    },
+    {
+      "dims": ["jubt3.one", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 21.0]
+    },
+    {
+      "dims": ["kaikatsu.jword.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 215.0]
+    },
+    {
+      "dims": ["kmmbox.korea.kr", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 986.0]
+    },
+    {
+      "dims": ["linkedin.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 201.0]
+    },
+    {
+      "dims": ["localhost:4321", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 4.0]
+    },
+    {
+      "dims": ["login.microsoftonline.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 22.0]
+    },
+    {
+      "dims": ["luma", "Referral"],
+      "mets": [1.0, 0.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["luma/", "Unassigned"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["m.dcinside.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["mail.google.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 10.0]
+    },
+    {
+      "dims": ["managedq.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["medium.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 29.0]
+    },
+    {
+      "dims": ["notebooklm.cloud.google.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 7.0]
+    },
+    {
+      "dims": ["oolone.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 8.0]
+    },
+    {
+      "dims": ["openai", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 40.0]
+    },
+    {
+      "dims": ["orb-cna.xaminim.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["prod-redirect.tappaysdk.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["readlife.net", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["roozzy.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 14.0]
+    },
+    {
+      "dims": ["ru.search.yahoo.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 253.0]
+    },
+    {
+      "dims": ["search.google.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 26.0]
+    },
+    {
+      "dims": ["search.jiqoo.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 23.0]
+    },
+    {
+      "dims": ["search.nortonsafesearch.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 111.0]
+    },
+    {
+      "dims": ["seju.life", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 10.0]
+    },
+    {
+      "dims": ["share.google", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["similarpages.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 34.0]
+    },
+    {
+      "dims": ["simkerma.upi.edu", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["sp-search.jp", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 25.0]
+    },
+    {
+      "dims": ["squikoo.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 24.0]
+    },
+    {
+      "dims": ["stackedit.io", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 52.0]
+    },
+    {
+      "dims": ["startpage.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 56.0]
+    },
+    {
+      "dims": ["sunblog.asia", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["sysoon.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 20.0]
+    },
+    {
+      "dims": ["technorati.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 16.0]
+    },
+    {
+      "dims": ["threads.wiki", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["tiktok.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 65.0]
+    },
+    {
+      "dims": ["tlabel.tencent.com", "Organic Social"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["today.line.me", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 2.0]
+    },
+    {
+      "dims": ["tw.forumosa.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 36.0]
+    },
+    {
+      "dims": ["twicsy.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 8.0]
+    },
+    {
+      "dims": ["venice.ai", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 31.0]
+    },
+    {
+      "dims": ["vertexaisearch.cloud.google", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 9.0]
+    },
+    {
+      "dims": ["webc-i.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 59.0]
+    },
+    {
+      "dims": ["www4.bing.com", "Organic Search"],
+      "mets": [1.0, 1.0, 1.0, 43.0]
+    },
+    {
+      "dims": ["wx.mail.qq.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 0.0]
+    },
+    {
+      "dims": ["ya.ru", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 41.0]
+    },
+    {
+      "dims": ["youdao.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 30.0]
+    },
+    {
+      "dims": ["yummly.com", "Referral"],
+      "mets": [1.0, 1.0, 1.0, 29.0]
+    },
+    {
+      "dims": ["zanran.com", "Referral"],
+      "mets": [1.0, 1.0, 0.0, 5.0]
+    },
+    {
+      "dims": ["zh-tw.facebook.com", "Organic Social"],
+      "mets": [1.0, 1.0, 1.0, 0.0]
+    }
+  ]
+}

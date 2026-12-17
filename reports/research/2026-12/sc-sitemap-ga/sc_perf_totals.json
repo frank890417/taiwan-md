@@ -1,0 +1,3474 @@
+{
+  "W28": {
+    "start": "2026-11-17",
+    "end": "2026-12-14",
+    "totals": {
+      "clicks": 60467,
+      "impressions": 7065347,
+      "ctr": 0.00855824915605702,
+      "position": 7.061060978321376
+    },
+    "nq": 25665,
+    "country": [
+      {
+        "keys": ["twn"],
+        "clicks": 37932,
+        "impressions": 3115632,
+        "ctr": 0.012174736939407477,
+        "position": 6.6902458313433675
+      },
+      {
+        "keys": ["jpn"],
+        "clicks": 5106,
+        "impressions": 306775,
+        "ctr": 0.01664412028359547,
+        "position": 6.675462472496129
+      },
+      {
+        "keys": ["usa"],
+        "clicks": 2896,
+        "impressions": 1390810,
+        "ctr": 0.002082239845845227,
+        "position": 7.3565886066392965
+      },
+      {
+        "keys": ["idn"],
+        "clicks": 1903,
+        "impressions": 175326,
+        "ctr": 0.010854066139648426,
+        "position": 6.932154957051436
+      },
+      {
+        "keys": ["sgp"],
+        "clicks": 1234,
+        "impressions": 93484,
+        "ctr": 0.01320011980659792,
+        "position": 7.222893757220487
+      },
+      {
+        "keys": ["vnm"],
+        "clicks": 1214,
+        "impressions": 126930,
+        "ctr": 0.009564326794296068,
+        "position": 7.588237611281809
+      },
+      {
+        "keys": ["kor"],
+        "clicks": 1200,
+        "impressions": 91356,
+        "ctr": 0.013135426244581637,
+        "position": 7.416174088182495
+      },
+      {
+        "keys": ["hkg"],
+        "clicks": 1063,
+        "impressions": 156701,
+        "ctr": 0.006783619759924952,
+        "position": 7.222002412237318
+      },
+      {
+        "keys": ["chn"],
+        "clicks": 886,
+        "impressions": 160458,
+        "ctr": 0.005521694150494211,
+        "position": 4.969661842974485
+      },
+      {
+        "keys": ["deu"],
+        "clicks": 704,
+        "impressions": 74621,
+        "ctr": 0.009434341539244984,
+        "position": 7.258533120703287
+      },
+      {
+        "keys": ["can"],
+        "clicks": 672,
+        "impressions": 86574,
+        "ctr": 0.007762145678841223,
+        "position": 6.463453230762123
+      },
+      {
+        "keys": ["aus"],
+        "clicks": 536,
+        "impressions": 50884,
+        "ctr": 0.010533763068941122,
+        "position": 7.101328511909441
+      },
+      {
+        "keys": ["fra"],
+        "clicks": 510,
+        "impressions": 53601,
+        "ctr": 0.009514747859181731,
+        "position": 7.458778754127722
+      },
+      {
+        "keys": ["mys"],
+        "clicks": 508,
+        "impressions": 82346,
+        "ctr": 0.006169091394846137,
+        "position": 7.301180385203896
+      },
+      {
+        "keys": ["gbr"],
+        "clicks": 469,
+        "impressions": 49688,
+        "ctr": 0.009438898728063114,
+        "position": 7.368761069071003
+      },
+      {
+        "keys": ["esp"],
+        "clicks": 316,
+        "impressions": 44995,
+        "ctr": 0.007023002555839538,
+        "position": 6.93037004111568
+      },
+      {
+        "keys": ["phl"],
+        "clicks": 240,
+        "impressions": 44025,
+        "ctr": 0.00545144804088586,
+        "position": 7.542827938671209
+      },
+      {
+        "keys": ["rus"],
+        "clicks": 234,
+        "impressions": 34849,
+        "ctr": 0.006714683348159201,
+        "position": 8.602800654251197
+      },
+      {
+        "keys": ["ind"],
+        "clicks": 195,
+        "impressions": 61586,
+        "ctr": 0.0031663040301367195,
+        "position": 8.352986068262268
+      },
+      {
+        "keys": ["tha"],
+        "clicks": 183,
+        "impressions": 28209,
+        "ctr": 0.0064872912900138255,
+        "position": 6.743202524017158
+      },
+      {
+        "keys": ["bra"],
+        "clicks": 157,
+        "impressions": 200745,
+        "ctr": 0.0007820867269421406,
+        "position": 7.931799048544173
+      },
+      {
+        "keys": ["mex"],
+        "clicks": 148,
+        "impressions": 58100,
+        "ctr": 0.002547332185886403,
+        "position": 6.981652323580034
+      },
+      {
+        "keys": ["nld"],
+        "clicks": 138,
+        "impressions": 15596,
+        "ctr": 0.008848422672480124,
+        "position": 7.031931264426776
+      },
+      {
+        "keys": ["mac"],
+        "clicks": 130,
+        "impressions": 16524,
+        "ctr": 0.007867344468651657,
+        "position": 6.415940450254176
+      },
+      {
+        "keys": ["bel"],
+        "clicks": 115,
+        "impressions": 7719,
+        "ctr": 0.014898302888975257,
+        "position": 6.782873429200674
+      },
+      {
+        "keys": ["che"],
+        "clicks": 106,
+        "impressions": 9703,
+        "ctr": 0.01092445635370504,
+        "position": 7.092136452643512
+      },
+      {
+        "keys": ["aut"],
+        "clicks": 88,
+        "impressions": 8471,
+        "ctr": 0.010388383898004958,
+        "position": 7.307637823161374
+      },
+      {
+        "keys": ["ita"],
+        "clicks": 84,
+        "impressions": 11264,
+        "ctr": 0.007457386363636364,
+        "position": 7.096147017045454
+      },
+      {
+        "keys": ["arg"],
+        "clicks": 68,
+        "impressions": 70198,
+        "ctr": 0.0009686885666258298,
+        "position": 8.317103051368985
+      },
+      {
+        "keys": ["nzl"],
+        "clicks": 66,
+        "impressions": 9163,
+        "ctr": 0.007202881152460984,
+        "position": 6.90516206482593
+      },
+      {
+        "keys": ["swe"],
+        "clicks": 64,
+        "impressions": 6464,
+        "ctr": 0.009900990099009901,
+        "position": 6.873762376237623
+      },
+      {
+        "keys": ["ukr"],
+        "clicks": 63,
+        "impressions": 23133,
+        "ctr": 0.0027233821812994424,
+        "position": 7.4238965979336875
+      },
+      {
+        "keys": ["pol"],
+        "clicks": 62,
+        "impressions": 8467,
+        "ctr": 0.007322546356442659,
+        "position": 7.20798393764025
+      },
+      {
+        "keys": ["per"],
+        "clicks": 53,
+        "impressions": 23726,
+        "ctr": 0.0022338362977324454,
+        "position": 8.09639214363989
+      },
+      {
+        "keys": ["prt"],
+        "clicks": 48,
+        "impressions": 7899,
+        "ctr": 0.0060767185719711354,
+        "position": 7.420432966198253
+      },
+      {
+        "keys": ["cze"],
+        "clicks": 38,
+        "impressions": 4062,
+        "ctr": 0.009354997538158542,
+        "position": 6.82274741506647
+      },
+      {
+        "keys": ["egy"],
+        "clicks": 35,
+        "impressions": 6861,
+        "ctr": 0.00510129718699898,
+        "position": 8.171549336831365
+      },
+      {
+        "keys": ["irn"],
+        "clicks": 35,
+        "impressions": 3165,
+        "ctr": 0.011058451816745656,
+        "position": 6.8821484992101105
+      },
+      {
+        "keys": ["irl"],
+        "clicks": 34,
+        "impressions": 3898,
+        "ctr": 0.008722421754746024,
+        "position": 7.159055926115957
+      },
+      {
+        "keys": ["tur"],
+        "clicks": 34,
+        "impressions": 8106,
+        "ctr": 0.004194423883543055,
+        "position": 7.789908709597829
+      },
+      {
+        "keys": ["chl"],
+        "clicks": 33,
+        "impressions": 29941,
+        "ctr": 0.0011021675962726695,
+        "position": 7.458067532814535
+      },
+      {
+        "keys": ["are"],
+        "clicks": 32,
+        "impressions": 6329,
+        "ctr": 0.0050560910096381735,
+        "position": 10.909622373202717
+      },
+      {
+        "keys": ["sau"],
+        "clicks": 32,
+        "impressions": 8113,
+        "ctr": 0.003944286946875385,
+        "position": 9.483914704794774
+      },
+      {
+        "keys": ["col"],
+        "clicks": 31,
+        "impressions": 32220,
+        "ctr": 0.0009621353196772191,
+        "position": 8.40546244568591
+      },
+      {
+        "keys": ["dnk"],
+        "clicks": 29,
+        "impressions": 3829,
+        "ctr": 0.007573779054583442,
+        "position": 7.162705667276051
+      },
+      {
+        "keys": ["mmr"],
+        "clicks": 28,
+        "impressions": 6557,
+        "ctr": 0.0042702455391185,
+        "position": 6.284428854659143
+      },
+      {
+        "keys": ["kaz"],
+        "clicks": 27,
+        "impressions": 6837,
+        "ctr": 0.003949100482667837,
+        "position": 9.865438057627614
+      },
+      {
+        "keys": ["dza"],
+        "clicks": 26,
+        "impressions": 4821,
+        "ctr": 0.005393071976768305,
+        "position": 11.111595104750052
+      },
+      {
+        "keys": ["isr"],
+        "clicks": 26,
+        "impressions": 5060,
+        "ctr": 0.005138339920948616,
+        "position": 9.36798418972332
+      },
+      {
+        "keys": ["fin"],
+        "clicks": 23,
+        "impressions": 3915,
+        "ctr": 0.005874840357598978,
+        "position": 6.969348659003831
+      },
+      {
+        "keys": ["irq"],
+        "clicks": 23,
+        "impressions": 3033,
+        "ctr": 0.007583250906693043,
+        "position": 7.576986482030993
+      },
+      {
+        "keys": ["khm"],
+        "clicks": 20,
+        "impressions": 3985,
+        "ctr": 0.005018820577164366,
+        "position": 7.949811794228356
+      },
+      {
+        "keys": ["ltu"],
+        "clicks": 20,
+        "impressions": 1559,
+        "ctr": 0.012828736369467608,
+        "position": 7.158434894162925
+      },
+      {
+        "keys": ["nga"],
+        "clicks": 20,
+        "impressions": 6470,
+        "ctr": 0.0030911901081916537,
+        "position": 6.667697063369397
+      },
+      {
+        "keys": ["nor"],
+        "clicks": 19,
+        "impressions": 3750,
+        "ctr": 0.005066666666666666,
+        "position": 7.002133333333333
+      },
+      {
+        "keys": ["gtm"],
+        "clicks": 17,
+        "impressions": 2570,
+        "ctr": 0.006614785992217899,
+        "position": 7.827626459143969
+      },
+      {
+        "keys": ["mar"],
+        "clicks": 17,
+        "impressions": 7655,
+        "ctr": 0.0022207707380796863,
+        "position": 15.605747877204442
+      },
+      {
+        "keys": ["blr"],
+        "clicks": 16,
+        "impressions": 3847,
+        "ctr": 0.004159085001299714,
+        "position": 12.40914998700286
+      },
+      {
+        "keys": ["ven"],
+        "clicks": 16,
+        "impressions": 14050,
+        "ctr": 0.0011387900355871886,
+        "position": 7.698932384341637
+      },
+      {
+        "keys": ["pry"],
+        "clicks": 15,
+        "impressions": 5061,
+        "ctr": 0.002963841138114997,
+        "position": 9.332542975696503
+      },
+      {
+        "keys": ["ecu"],
+        "clicks": 14,
+        "impressions": 17928,
+        "ctr": 0.0007809013833110219,
+        "position": 7.320058009817046
+      },
+      {
+        "keys": ["lka"],
+        "clicks": 13,
+        "impressions": 2000,
+        "ctr": 0.0065,
+        "position": 7.439
+      },
+      {
+        "keys": ["rou"],
+        "clicks": 13,
+        "impressions": 3535,
+        "ctr": 0.0036775106082036777,
+        "position": 7.93041018387553
+      },
+      {
+        "keys": ["svk"],
+        "clicks": 13,
+        "impressions": 1445,
+        "ctr": 0.008996539792387544,
+        "position": 7.584083044982699
+      },
+      {
+        "keys": ["zaf"],
+        "clicks": 13,
+        "impressions": 6162,
+        "ctr": 0.002109704641350211,
+        "position": 14.385913664394677
+      },
+      {
+        "keys": ["geo"],
+        "clicks": 12,
+        "impressions": 2044,
+        "ctr": 0.005870841487279843,
+        "position": 7.601272015655577
+      },
+      {
+        "keys": ["pak"],
+        "clicks": 12,
+        "impressions": 6737,
+        "ctr": 0.001781208252931572,
+        "position": 16.727178269259312
+      },
+      {
+        "keys": ["dom"],
+        "clicks": 10,
+        "impressions": 8943,
+        "ctr": 0.0011181930001118194,
+        "position": 6.288829251928883
+      },
+      {
+        "keys": ["hun"],
+        "clicks": 10,
+        "impressions": 2848,
+        "ctr": 0.0035112359550561797,
+        "position": 7.282303370786517
+      },
+      {
+        "keys": ["ken"],
+        "clicks": 10,
+        "impressions": 2672,
+        "ctr": 0.0037425149700598802,
+        "position": 10.700973053892216
+      },
+      {
+        "keys": ["lux"],
+        "clicks": 10,
+        "impressions": 779,
+        "ctr": 0.012836970474967908,
+        "position": 6.7496790757381255
+      },
+      {
+        "keys": ["bgd"],
+        "clicks": 9,
+        "impressions": 17577,
+        "ctr": 0.0005120327700972862,
+        "position": 9.71616316777607
+      },
+      {
+        "keys": ["pan"],
+        "clicks": 9,
+        "impressions": 4352,
+        "ctr": 0.002068014705882353,
+        "position": 5.488740808823529
+      },
+      {
+        "keys": ["srb"],
+        "clicks": 9,
+        "impressions": 1935,
+        "ctr": 0.004651162790697674,
+        "position": 8.135400516795865
+      },
+      {
+        "keys": ["bgr"],
+        "clicks": 8,
+        "impressions": 1896,
+        "ctr": 0.004219409282700422,
+        "position": 8.083333333333332
+      },
+      {
+        "keys": ["brn"],
+        "clicks": 8,
+        "impressions": 1047,
+        "ctr": 0.007640878701050621,
+        "position": 10.092645654250239
+      },
+      {
+        "keys": ["cri"],
+        "clicks": 8,
+        "impressions": 3850,
+        "ctr": 0.002077922077922078,
+        "position": 7.016363636363637
+      },
+      {
+        "keys": ["gha"],
+        "clicks": 8,
+        "impressions": 1647,
+        "ctr": 0.004857316332726169,
+        "position": 10.563448694596236
+      },
+      {
+        "keys": ["hnd"],
+        "clicks": 8,
+        "impressions": 1341,
+        "ctr": 0.005965697240865026,
+        "position": 9.184190902311707
+      },
+      {
+        "keys": ["grc"],
+        "clicks": 7,
+        "impressions": 2130,
+        "ctr": 0.0032863849765258214,
+        "position": 7.37981220657277
+      },
+      {
+        "keys": ["gum"],
+        "clicks": 7,
+        "impressions": 351,
+        "ctr": 0.019943019943019943,
+        "position": 6.435897435897436
+      },
+      {
+        "keys": ["sdn"],
+        "clicks": 7,
+        "impressions": 361,
+        "ctr": 0.019390581717451522,
+        "position": 8.282548476454295
+      },
+      {
+        "keys": ["slv"],
+        "clicks": 7,
+        "impressions": 1371,
+        "ctr": 0.005105762217359592,
+        "position": 8.539752005835158
+      },
+      {
+        "keys": ["tun"],
+        "clicks": 7,
+        "impressions": 4589,
+        "ctr": 0.0015253867945086074,
+        "position": 14.164741773806929
+      },
+      {
+        "keys": ["yem"],
+        "clicks": 7,
+        "impressions": 998,
+        "ctr": 0.0070140280561122245,
+        "position": 7.651302605210421
+      },
+      {
+        "keys": ["arm"],
+        "clicks": 6,
+        "impressions": 2691,
+        "ctr": 0.002229654403567447,
+        "position": 7.045707915273133
+      },
+      {
+        "keys": ["est"],
+        "clicks": 6,
+        "impressions": 1123,
+        "ctr": 0.005342831700801425,
+        "position": 6.935886019590383
+      },
+      {
+        "keys": ["jor"],
+        "clicks": 6,
+        "impressions": 2573,
+        "ctr": 0.002331908278274388,
+        "position": 7.482705013602798
+      },
+      {
+        "keys": ["mda"],
+        "clicks": 6,
+        "impressions": 1476,
+        "ctr": 0.0040650406504065045,
+        "position": 8.48509485094851
+      },
+      {
+        "keys": ["reu"],
+        "clicks": 6,
+        "impressions": 393,
+        "ctr": 0.015267175572519083,
+        "position": 6.539440203562341
+      },
+      {
+        "keys": ["caf"],
+        "clicks": 5,
+        "impressions": 421,
+        "ctr": 0.011876484560570071,
+        "position": 5.161520190023753
+      },
+      {
+        "keys": ["cub"],
+        "clicks": 5,
+        "impressions": 370,
+        "ctr": 0.013513513513513514,
+        "position": 6.316216216216216
+      },
+      {
+        "keys": ["omn"],
+        "clicks": 5,
+        "impressions": 1042,
+        "ctr": 0.0047984644913627635,
+        "position": 15.662188099808061
+      },
+      {
+        "keys": ["uzb"],
+        "clicks": 5,
+        "impressions": 4321,
+        "ctr": 0.0011571395510298543,
+        "position": 8.340199028002777
+      },
+      {
+        "keys": ["ago"],
+        "clicks": 4,
+        "impressions": 933,
+        "ctr": 0.004287245444801715,
+        "position": 9.045016077170418
+      },
+      {
+        "keys": ["bol"],
+        "clicks": 4,
+        "impressions": 5293,
+        "ctr": 0.0007557150954090308,
+        "position": 8.840544114868695
+      },
+      {
+        "keys": ["kwt"],
+        "clicks": 4,
+        "impressions": 1554,
+        "ctr": 0.002574002574002574,
+        "position": 14.732947232947232
+      },
+      {
+        "keys": ["lva"],
+        "clicks": 4,
+        "impressions": 1150,
+        "ctr": 0.0034782608695652175,
+        "position": 7.248695652173913
+      },
+      {
+        "keys": ["mdg"],
+        "clicks": 4,
+        "impressions": 735,
+        "ctr": 0.005442176870748299,
+        "position": 8.663945578231292
+      },
+      {
+        "keys": ["mlt"],
+        "clicks": 4,
+        "impressions": 509,
+        "ctr": 0.007858546168958742,
+        "position": 7.12180746561886
+      },
+      {
+        "keys": ["mng"],
+        "clicks": 4,
+        "impressions": 1356,
+        "ctr": 0.0029498525073746312,
+        "position": 6.972713864306785
+      },
+      {
+        "keys": ["nic"],
+        "clicks": 4,
+        "impressions": 809,
+        "ctr": 0.004944375772558714,
+        "position": 8.110012360939432
+      },
+      {
+        "keys": ["pri"],
+        "clicks": 4,
+        "impressions": 822,
+        "ctr": 0.004866180048661801,
+        "position": 7.559610705596107
+      },
+      {
+        "keys": ["syr"],
+        "clicks": 4,
+        "impressions": 1544,
+        "ctr": 0.0025906735751295338,
+        "position": 8.038860103626943
+      },
+      {
+        "keys": ["tto"],
+        "clicks": 4,
+        "impressions": 436,
+        "ctr": 0.009174311926605505,
+        "position": 14.041284403669724
+      },
+      {
+        "keys": ["uga"],
+        "clicks": 4,
+        "impressions": 739,
+        "ctr": 0.005412719891745603,
+        "position": 11.68064952638701
+      },
+      {
+        "keys": ["ury"],
+        "clicks": 4,
+        "impressions": 4600,
+        "ctr": 0.0008695652173913044,
+        "position": 6.862391304347826
+      },
+      {
+        "keys": ["zzz"],
+        "clicks": 4,
+        "impressions": 484,
+        "ctr": 0.008264462809917356,
+        "position": 8.857438016528926
+      },
+      {
+        "keys": ["cod"],
+        "clicks": 3,
+        "impressions": 936,
+        "ctr": 0.003205128205128205,
+        "position": 9.133547008547009
+      },
+      {
+        "keys": ["eth"],
+        "clicks": 3,
+        "impressions": 1500,
+        "ctr": 0.002,
+        "position": 12.261333333333333
+      },
+      {
+        "keys": ["kgz"],
+        "clicks": 3,
+        "impressions": 1482,
+        "ctr": 0.0020242914979757085,
+        "position": 8.288124156545209
+      },
+      {
+        "keys": ["lao"],
+        "clicks": 3,
+        "impressions": 1989,
+        "ctr": 0.0015082956259426848,
+        "position": 6.286073403720462
+      },
+      {
+        "keys": ["lbn"],
+        "clicks": 3,
+        "impressions": 1055,
+        "ctr": 0.002843601895734597,
+        "position": 10.354502369668246
+      },
+      {
+        "keys": ["lby"],
+        "clicks": 3,
+        "impressions": 815,
+        "ctr": 0.0036809815950920245,
+        "position": 9.391411042944785
+      },
+      {
+        "keys": ["npl"],
+        "clicks": 3,
+        "impressions": 2416,
+        "ctr": 0.0012417218543046358,
+        "position": 11.417632450331126
+      },
+      {
+        "keys": ["sen"],
+        "clicks": 3,
+        "impressions": 948,
+        "ctr": 0.0031645569620253164,
+        "position": 11.219409282700422
+      },
+      {
+        "keys": ["svn"],
+        "clicks": 3,
+        "impressions": 811,
+        "ctr": 0.0036991368680641184,
+        "position": 7.392108508014797
+      },
+      {
+        "keys": ["alb"],
+        "clicks": 2,
+        "impressions": 1373,
+        "ctr": 0.0014566642388929353,
+        "position": 9.36489439184268
+      },
+      {
+        "keys": ["bfa"],
+        "clicks": 2,
+        "impressions": 1040,
+        "ctr": 0.0019230769230769232,
+        "position": 10.111538461538462
+      },
+      {
+        "keys": ["bih"],
+        "clicks": 2,
+        "impressions": 801,
+        "ctr": 0.0024968789013732834,
+        "position": 9.499375780274656
+      },
+      {
+        "keys": ["blm"],
+        "clicks": 2,
+        "impressions": 39,
+        "ctr": 0.05128205128205128,
+        "position": 5.333333333333333
+      },
+      {
+        "keys": ["civ"],
+        "clicks": 2,
+        "impressions": 1103,
+        "ctr": 0.001813236627379873,
+        "position": 9.56119673617407
+      },
+      {
+        "keys": ["hrv"],
+        "clicks": 2,
+        "impressions": 1232,
+        "ctr": 0.0016233766233766235,
+        "position": 7.872564935064935
+      },
+      {
+        "keys": ["isl"],
+        "clicks": 2,
+        "impressions": 399,
+        "ctr": 0.005012531328320802,
+        "position": 7.120300751879699
+      },
+      {
+        "keys": ["pse"],
+        "clicks": 2,
+        "impressions": 735,
+        "ctr": 0.0027210884353741495,
+        "position": 7.299319727891157
+      },
+      {
+        "keys": ["qat"],
+        "clicks": 2,
+        "impressions": 1203,
+        "ctr": 0.0016625103906899418,
+        "position": 9.484621778886119
+      },
+      {
+        "keys": ["som"],
+        "clicks": 2,
+        "impressions": 329,
+        "ctr": 0.0060790273556231,
+        "position": 7.541033434650456
+      },
+      {
+        "keys": ["syc"],
+        "clicks": 2,
+        "impressions": 68,
+        "ctr": 0.029411764705882353,
+        "position": 8.764705882352942
+      },
+      {
+        "keys": ["tcd"],
+        "clicks": 2,
+        "impressions": 120,
+        "ctr": 0.016666666666666666,
+        "position": 9.666666666666666
+      },
+      {
+        "keys": ["tgo"],
+        "clicks": 2,
+        "impressions": 493,
+        "ctr": 0.004056795131845842,
+        "position": 13.862068965517242
+      },
+      {
+        "keys": ["tjk"],
+        "clicks": 2,
+        "impressions": 363,
+        "ctr": 0.005509641873278237,
+        "position": 7.9366391184573
+      },
+      {
+        "keys": ["vut"],
+        "clicks": 2,
+        "impressions": 73,
+        "ctr": 0.0273972602739726,
+        "position": 4.986301369863014
+      },
+      {
+        "keys": ["ata"],
+        "clicks": 1,
+        "impressions": 41,
+        "ctr": 0.024390243902439025,
+        "position": 7.195121951219512
+      },
+      {
+        "keys": ["atg"],
+        "clicks": 1,
+        "impressions": 73,
+        "ctr": 0.0136986301369863,
+        "position": 6.205479452054795
+      },
+      {
+        "keys": ["aze"],
+        "clicks": 1,
+        "impressions": 2124,
+        "ctr": 0.00047080979284369113,
+        "position": 11.055555555555555
+      },
+      {
+        "keys": ["bdi"],
+        "clicks": 1,
+        "impressions": 63,
+        "ctr": 0.015873015873015872,
+        "position": 12.46031746031746
+      },
+      {
+        "keys": ["bhr"],
+        "clicks": 1,
+        "impressions": 740,
+        "ctr": 0.0013513513513513514,
+        "position": 14.367567567567567
+      },
+      {
+        "keys": ["blz"],
+        "clicks": 1,
+        "impressions": 229,
+        "ctr": 0.004366812227074236,
+        "position": 6.432314410480349
+      },
+      {
+        "keys": ["cyp"],
+        "clicks": 1,
+        "impressions": 528,
+        "ctr": 0.001893939393939394,
+        "position": 7.0643939393939394
+      },
+      {
+        "keys": ["fji"],
+        "clicks": 1,
+        "impressions": 180,
+        "ctr": 0.005555555555555556,
+        "position": 8.416666666666668
+      },
+      {
+        "keys": ["gab"],
+        "clicks": 1,
+        "impressions": 311,
+        "ctr": 0.003215434083601286,
+        "position": 12.37299035369775
+      },
+      {
+        "keys": ["gmb"],
+        "clicks": 1,
+        "impressions": 125,
+        "ctr": 0.008,
+        "position": 7.984
+      },
+      {
+        "keys": ["hti"],
+        "clicks": 1,
+        "impressions": 397,
+        "ctr": 0.0025188916876574307,
+        "position": 16.468513853904284
+      },
+      {
+        "keys": ["jam"],
+        "clicks": 1,
+        "impressions": 590,
+        "ctr": 0.001694915254237288,
+        "position": 10.162711864406779
+      },
+      {
+        "keys": ["kna"],
+        "clicks": 1,
+        "impressions": 74,
+        "ctr": 0.013513513513513514,
+        "position": 6.527027027027027
+      },
+      {
+        "keys": ["lie"],
+        "clicks": 1,
+        "impressions": 40,
+        "ctr": 0.025,
+        "position": 5.05
+      },
+      {
+        "keys": ["mco"],
+        "clicks": 1,
+        "impressions": 149,
+        "ctr": 0.006711409395973154,
+        "position": 29.76510067114094
+      },
+      {
+        "keys": ["mdv"],
+        "clicks": 1,
+        "impressions": 281,
+        "ctr": 0.0035587188612099642,
+        "position": 7.857651245551601
+      },
+      {
+        "keys": ["mli"],
+        "clicks": 1,
+        "impressions": 282,
+        "ctr": 0.0035460992907801418,
+        "position": 10.76950354609929
+      },
+      {
+        "keys": ["moz"],
+        "clicks": 1,
+        "impressions": 410,
+        "ctr": 0.0024390243902439024,
+        "position": 8.35609756097561
+      },
+      {
+        "keys": ["mus"],
+        "clicks": 1,
+        "impressions": 370,
+        "ctr": 0.002702702702702703,
+        "position": 10.87027027027027
+      },
+      {
+        "keys": ["myt"],
+        "clicks": 1,
+        "impressions": 25,
+        "ctr": 0.04,
+        "position": 9.04
+      },
+      {
+        "keys": ["ncl"],
+        "clicks": 1,
+        "impressions": 94,
+        "ctr": 0.010638297872340425,
+        "position": 6.595744680851064
+      },
+      {
+        "keys": ["plw"],
+        "clicks": 1,
+        "impressions": 106,
+        "ctr": 0.009433962264150943,
+        "position": 6.481132075471698
+      },
+      {
+        "keys": ["prk"],
+        "clicks": 1,
+        "impressions": 21,
+        "ctr": 0.047619047619047616,
+        "position": 4.523809523809524
+      },
+      {
+        "keys": ["pyf"],
+        "clicks": 1,
+        "impressions": 131,
+        "ctr": 0.007633587786259542,
+        "position": 6.854961832061068
+      },
+      {
+        "keys": ["swz"],
+        "clicks": 1,
+        "impressions": 257,
+        "ctr": 0.0038910505836575876,
+        "position": 7.937743190661479
+      },
+      {
+        "keys": ["tkm"],
+        "clicks": 1,
+        "impressions": 208,
+        "ctr": 0.004807692307692308,
+        "position": 8.538461538461538
+      },
+      {
+        "keys": ["vct"],
+        "clicks": 1,
+        "impressions": 92,
+        "ctr": 0.010869565217391304,
+        "position": 6.315217391304348
+      },
+      {
+        "keys": ["xkk"],
+        "clicks": 1,
+        "impressions": 338,
+        "ctr": 0.0029585798816568047,
+        "position": 10.485207100591715
+      },
+      {
+        "keys": ["abw"],
+        "clicks": 0,
+        "impressions": 53,
+        "ctr": 0,
+        "position": 7.2075471698113205
+      },
+      {
+        "keys": ["afg"],
+        "clicks": 0,
+        "impressions": 209,
+        "ctr": 0,
+        "position": 7.5933014354066986
+      },
+      {
+        "keys": ["aia"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 17.25
+      },
+      {
+        "keys": ["ala"],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 5.666666666666667
+      },
+      {
+        "keys": ["and"],
+        "clicks": 0,
+        "impressions": 82,
+        "ctr": 0,
+        "position": 6.329268292682927
+      },
+      {
+        "keys": ["asm"],
+        "clicks": 0,
+        "impressions": 33,
+        "ctr": 0,
+        "position": 4.727272727272727
+      },
+      {
+        "keys": ["ben"],
+        "clicks": 0,
+        "impressions": 616,
+        "ctr": 0,
+        "position": 8.733766233766234
+      },
+      {
+        "keys": ["bes"],
+        "clicks": 0,
+        "impressions": 73,
+        "ctr": 0,
+        "position": 6.328767123287672
+      },
+      {
+        "keys": ["bhs"],
+        "clicks": 0,
+        "impressions": 198,
+        "ctr": 0,
+        "position": 7.388888888888889
+      },
+      {
+        "keys": ["bmu"],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 7.409090909090909
+      },
+      {
+        "keys": ["brb"],
+        "clicks": 0,
+        "impressions": 150,
+        "ctr": 0,
+        "position": 13.466666666666667
+      },
+      {
+        "keys": ["btn"],
+        "clicks": 0,
+        "impressions": 219,
+        "ctr": 0,
+        "position": 8.561643835616438
+      },
+      {
+        "keys": ["bwa"],
+        "clicks": 0,
+        "impressions": 249,
+        "ctr": 0,
+        "position": 12.244979919678714
+      },
+      {
+        "keys": ["cmr"],
+        "clicks": 0,
+        "impressions": 542,
+        "ctr": 0,
+        "position": 12.007380073800737
+      },
+      {
+        "keys": ["cog"],
+        "clicks": 0,
+        "impressions": 282,
+        "ctr": 0,
+        "position": 12.26241134751773
+      },
+      {
+        "keys": ["cok"],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 7.916666666666667
+      },
+      {
+        "keys": ["com"],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 6.2
+      },
+      {
+        "keys": ["cpv"],
+        "clicks": 0,
+        "impressions": 160,
+        "ctr": 0,
+        "position": 7.8
+      },
+      {
+        "keys": ["cuw"],
+        "clicks": 0,
+        "impressions": 76,
+        "ctr": 0,
+        "position": 8.039473684210527
+      },
+      {
+        "keys": ["cxr"],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": ["cym"],
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 8.761904761904763
+      },
+      {
+        "keys": ["dji"],
+        "clicks": 0,
+        "impressions": 68,
+        "ctr": 0,
+        "position": 9.926470588235293
+      },
+      {
+        "keys": ["dma"],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 6.533333333333333
+      },
+      {
+        "keys": ["eri"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": ["esh"],
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": ["flk"],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 7.666666666666667
+      },
+      {
+        "keys": ["fro"],
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 8.321428571428571
+      },
+      {
+        "keys": ["fsm"],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 7.352941176470588
+      },
+      {
+        "keys": ["ggy"],
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 7.638888888888889
+      },
+      {
+        "keys": ["gib"],
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 6.578947368421052
+      },
+      {
+        "keys": ["gin"],
+        "clicks": 0,
+        "impressions": 345,
+        "ctr": 0,
+        "position": 7.611594202898551
+      },
+      {
+        "keys": ["glp"],
+        "clicks": 0,
+        "impressions": 159,
+        "ctr": 0,
+        "position": 7.283018867924528
+      },
+      {
+        "keys": ["gnb"],
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 5.7894736842105265
+      },
+      {
+        "keys": ["gnq"],
+        "clicks": 0,
+        "impressions": 52,
+        "ctr": 0,
+        "position": 6.076923076923077
+      },
+      {
+        "keys": ["grd"],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 7.244897959183674
+      },
+      {
+        "keys": ["grl"],
+        "clicks": 0,
+        "impressions": 22,
+        "ctr": 0,
+        "position": 7.909090909090909
+      },
+      {
+        "keys": ["guf"],
+        "clicks": 0,
+        "impressions": 62,
+        "ctr": 0,
+        "position": 7.370967741935484
+      },
+      {
+        "keys": ["guy"],
+        "clicks": 0,
+        "impressions": 164,
+        "ctr": 0,
+        "position": 9.524390243902438
+      },
+      {
+        "keys": ["imn"],
+        "clicks": 0,
+        "impressions": 83,
+        "ctr": 0,
+        "position": 7.590361445783133
+      },
+      {
+        "keys": ["jey"],
+        "clicks": 0,
+        "impressions": 44,
+        "ctr": 0,
+        "position": 6.931818181818182
+      },
+      {
+        "keys": ["kir"],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 7.3
+      },
+      {
+        "keys": ["lbr"],
+        "clicks": 0,
+        "impressions": 93,
+        "ctr": 0,
+        "position": 12.655913978494624
+      },
+      {
+        "keys": ["lca"],
+        "clicks": 0,
+        "impressions": 104,
+        "ctr": 0,
+        "position": 7.538461538461538
+      },
+      {
+        "keys": ["lso"],
+        "clicks": 0,
+        "impressions": 164,
+        "ctr": 0,
+        "position": 8.676829268292682
+      },
+      {
+        "keys": ["maf"],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 6.884615384615385
+      },
+      {
+        "keys": ["mhl"],
+        "clicks": 0,
+        "impressions": 43,
+        "ctr": 0,
+        "position": 5.116279069767442
+      },
+      {
+        "keys": ["mkd"],
+        "clicks": 0,
+        "impressions": 546,
+        "ctr": 0,
+        "position": 8.749084249084248
+      },
+      {
+        "keys": ["mne"],
+        "clicks": 0,
+        "impressions": 248,
+        "ctr": 0,
+        "position": 8.060483870967742
+      },
+      {
+        "keys": ["mnp"],
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 5.717391304347826
+      },
+      {
+        "keys": ["mrt"],
+        "clicks": 0,
+        "impressions": 209,
+        "ctr": 0,
+        "position": 8.267942583732058
+      },
+      {
+        "keys": ["mtq"],
+        "clicks": 0,
+        "impressions": 132,
+        "ctr": 0,
+        "position": 6.446969696969697
+      },
+      {
+        "keys": ["mwi"],
+        "clicks": 0,
+        "impressions": 281,
+        "ctr": 0,
+        "position": 9.491103202846976
+      },
+      {
+        "keys": ["nam"],
+        "clicks": 0,
+        "impressions": 234,
+        "ctr": 0,
+        "position": 15.162393162393162
+      },
+      {
+        "keys": ["ner"],
+        "clicks": 0,
+        "impressions": 112,
+        "ctr": 0,
+        "position": 12.705357142857142
+      },
+      {
+        "keys": ["niu"],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "keys": ["nru"],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": ["png"],
+        "clicks": 0,
+        "impressions": 231,
+        "ctr": 0,
+        "position": 10.056277056277056
+      },
+      {
+        "keys": ["rwa"],
+        "clicks": 0,
+        "impressions": 394,
+        "ctr": 0,
+        "position": 9.974619289340101
+      },
+      {
+        "keys": ["shn"],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 7.5
+      },
+      {
+        "keys": ["sjm"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 5.25
+      },
+      {
+        "keys": ["slb"],
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 7.0476190476190474
+      },
+      {
+        "keys": ["sle"],
+        "clicks": 0,
+        "impressions": 102,
+        "ctr": 0,
+        "position": 10.911764705882353
+      },
+      {
+        "keys": ["smr"],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 5.92
+      },
+      {
+        "keys": ["spm"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 11
+      },
+      {
+        "keys": ["ssd"],
+        "clicks": 0,
+        "impressions": 77,
+        "ctr": 0,
+        "position": 8.2987012987013
+      },
+      {
+        "keys": ["stp"],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 6.541666666666667
+      },
+      {
+        "keys": ["sur"],
+        "clicks": 0,
+        "impressions": 163,
+        "ctr": 0,
+        "position": 8.067484662576687
+      },
+      {
+        "keys": ["sxm"],
+        "clicks": 0,
+        "impressions": 81,
+        "ctr": 0,
+        "position": 6.580246913580247
+      },
+      {
+        "keys": ["tca"],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 9.125
+      },
+      {
+        "keys": ["tls"],
+        "clicks": 0,
+        "impressions": 134,
+        "ctr": 0,
+        "position": 6.7835820895522385
+      },
+      {
+        "keys": ["ton"],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 8.833333333333332
+      },
+      {
+        "keys": ["tuv"],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "keys": ["tza"],
+        "clicks": 0,
+        "impressions": 1203,
+        "ctr": 0,
+        "position": 11.41978387364921
+      },
+      {
+        "keys": ["vgb"],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 6.615384615384615
+      },
+      {
+        "keys": ["vir"],
+        "clicks": 0,
+        "impressions": 46,
+        "ctr": 0,
+        "position": 6.891304347826087
+      },
+      {
+        "keys": ["wlf"],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 14
+      },
+      {
+        "keys": ["wsm"],
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 6.25
+      },
+      {
+        "keys": ["zmb"],
+        "clicks": 0,
+        "impressions": 431,
+        "ctr": 0,
+        "position": 10.814385150812065
+      },
+      {
+        "keys": ["zwe"],
+        "clicks": 0,
+        "impressions": 448,
+        "ctr": 0,
+        "position": 11.609375
+      }
+    ],
+    "device": [
+      {
+        "keys": ["MOBILE"],
+        "clicks": 37406,
+        "impressions": 3769459,
+        "ctr": 0.00992343994191209,
+        "position": 7.3420795928540405
+      },
+      {
+        "keys": ["DESKTOP"],
+        "clicks": 21874,
+        "impressions": 3189605,
+        "ctr": 0.006857902467546922,
+        "position": 6.739090263527929
+      },
+      {
+        "keys": ["TABLET"],
+        "clicks": 1187,
+        "impressions": 106283,
+        "ctr": 0.011168295964547482,
+        "position": 6.756884920448237
+      }
+    ],
+    "searchAppearance": [
+      {
+        "keys": ["TRANSLATED_RESULT"],
+        "clicks": 7,
+        "impressions": 1017,
+        "ctr": 0.00688298918387414,
+        "position": 3.672566371681416
+      },
+      {
+        "keys": ["PRODUCT_SNIPPETS"],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": ["FORUMS"],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      }
+    ]
+  },
+  "P28": {
+    "start": "2026-10-20",
+    "end": "2026-11-16",
+    "totals": {
+      "clicks": 44929,
+      "impressions": 5128412,
+      "ctr": 0.00876080158926389,
+      "position": 6.9603489345239815
+    },
+    "nq": 24700,
+    "country": [
+      {
+        "keys": ["twn"],
+        "clicks": 25838,
+        "impressions": 2113252,
+        "ctr": 0.012226653517895642,
+        "position": 6.961487319070324
+      },
+      {
+        "keys": ["jpn"],
+        "clicks": 4341,
+        "impressions": 223445,
+        "ctr": 0.01942759963301931,
+        "position": 6.603141712725726
+      },
+      {
+        "keys": ["usa"],
+        "clicks": 2531,
+        "impressions": 1310976,
+        "ctr": 0.0019306226811169694,
+        "position": 7.129833040421793
+      },
+      {
+        "keys": ["idn"],
+        "clicks": 1340,
+        "impressions": 142568,
+        "ctr": 0.0093990236238146,
+        "position": 6.785576005835812
+      },
+      {
+        "keys": ["kor"],
+        "clicks": 1023,
+        "impressions": 78072,
+        "ctr": 0.013103289271441746,
+        "position": 7.302579670048161
+      },
+      {
+        "keys": ["vnm"],
+        "clicks": 953,
+        "impressions": 83304,
+        "ctr": 0.011440026889465093,
+        "position": 7.030934889080957
+      },
+      {
+        "keys": ["sgp"],
+        "clicks": 817,
+        "impressions": 62544,
+        "ctr": 0.013062803786134562,
+        "position": 7.107412381683295
+      },
+      {
+        "keys": ["hkg"],
+        "clicks": 774,
+        "impressions": 96172,
+        "ctr": 0.008048080522397371,
+        "position": 7.1692488458179096
+      },
+      {
+        "keys": ["deu"],
+        "clicks": 747,
+        "impressions": 65094,
+        "ctr": 0.01147571204719329,
+        "position": 7.058208129781547
+      },
+      {
+        "keys": ["chn"],
+        "clicks": 618,
+        "impressions": 93687,
+        "ctr": 0.006596432802843511,
+        "position": 5.563536029545188
+      },
+      {
+        "keys": ["can"],
+        "clicks": 551,
+        "impressions": 62349,
+        "ctr": 0.008837351040112913,
+        "position": 6.095623025228953
+      },
+      {
+        "keys": ["fra"],
+        "clicks": 542,
+        "impressions": 45330,
+        "ctr": 0.011956761526582836,
+        "position": 7.278226340172071
+      },
+      {
+        "keys": ["aus"],
+        "clicks": 433,
+        "impressions": 40266,
+        "ctr": 0.010753489296180401,
+        "position": 6.946828589877316
+      },
+      {
+        "keys": ["gbr"],
+        "clicks": 380,
+        "impressions": 42688,
+        "ctr": 0.008901799100449775,
+        "position": 7.668033170914542
+      },
+      {
+        "keys": ["esp"],
+        "clicks": 350,
+        "impressions": 38386,
+        "ctr": 0.0091179075704684,
+        "position": 6.777080185484291
+      },
+      {
+        "keys": ["mys"],
+        "clicks": 326,
+        "impressions": 49926,
+        "ctr": 0.0065296639025758125,
+        "position": 7.300284420942996
+      },
+      {
+        "keys": ["rus"],
+        "clicks": 227,
+        "impressions": 24683,
+        "ctr": 0.009196613053518616,
+        "position": 7.737511647692744
+      },
+      {
+        "keys": ["phl"],
+        "clicks": 220,
+        "impressions": 30089,
+        "ctr": 0.007311642128352554,
+        "position": 7.3364352421150585
+      },
+      {
+        "keys": ["bra"],
+        "clicks": 194,
+        "impressions": 100740,
+        "ctr": 0.0019257494540401033,
+        "position": 5.81408576533651
+      },
+      {
+        "keys": ["ind"],
+        "clicks": 176,
+        "impressions": 44558,
+        "ctr": 0.003949907985098074,
+        "position": 7.519076260155304
+      },
+      {
+        "keys": ["tha"],
+        "clicks": 148,
+        "impressions": 16822,
+        "ctr": 0.0087980026156224,
+        "position": 6.9539293781952205
+      },
+      {
+        "keys": ["mex"],
+        "clicks": 133,
+        "impressions": 52149,
+        "ctr": 0.0025503844752536,
+        "position": 6.021246812019406
+      },
+      {
+        "keys": ["che"],
+        "clicks": 130,
+        "impressions": 9045,
+        "ctr": 0.014372581536760642,
+        "position": 7.284466556108347
+      },
+      {
+        "keys": ["nld"],
+        "clicks": 129,
+        "impressions": 11577,
+        "ctr": 0.0111427831044312,
+        "position": 7.076444674786214
+      },
+      {
+        "keys": ["mac"],
+        "clicks": 104,
+        "impressions": 12574,
+        "ctr": 0.008271035470017497,
+        "position": 6.747733418164466
+      },
+      {
+        "keys": ["are"],
+        "clicks": 100,
+        "impressions": 3934,
+        "ctr": 0.02541942043721403,
+        "position": 7.734112862226741
+      },
+      {
+        "keys": ["aut"],
+        "clicks": 94,
+        "impressions": 7694,
+        "ctr": 0.01221731219131791,
+        "position": 7.042760592669612
+      },
+      {
+        "keys": ["ita"],
+        "clicks": 84,
+        "impressions": 8179,
+        "ctr": 0.010270204181440274,
+        "position": 6.931898765130211
+      },
+      {
+        "keys": ["bel"],
+        "clicks": 64,
+        "impressions": 5785,
+        "ctr": 0.011063094209161625,
+        "position": 6.873984442523768
+      },
+      {
+        "keys": ["arg"],
+        "clicks": 63,
+        "impressions": 27797,
+        "ctr": 0.002266431629312516,
+        "position": 5.519624419901429
+      },
+      {
+        "keys": ["pol"],
+        "clicks": 61,
+        "impressions": 5517,
+        "ctr": 0.01105673373210078,
+        "position": 6.7745151350371575
+      },
+      {
+        "keys": ["sdn"],
+        "clicks": 54,
+        "impressions": 744,
+        "ctr": 0.07258064516129033,
+        "position": 7.126344086021505
+      },
+      {
+        "keys": ["ukr"],
+        "clicks": 52,
+        "impressions": 9369,
+        "ctr": 0.005550218806702956,
+        "position": 7.0008538798164155
+      },
+      {
+        "keys": ["sau"],
+        "clicks": 51,
+        "impressions": 6138,
+        "ctr": 0.008308895405669599,
+        "position": 7.931410883023786
+      },
+      {
+        "keys": ["chl"],
+        "clicks": 47,
+        "impressions": 8620,
+        "ctr": 0.005452436194895592,
+        "position": 7.28445475638051
+      },
+      {
+        "keys": ["nzl"],
+        "clicks": 47,
+        "impressions": 6836,
+        "ctr": 0.006875365710942071,
+        "position": 7.013897015798713
+      },
+      {
+        "keys": ["dza"],
+        "clicks": 44,
+        "impressions": 3580,
+        "ctr": 0.012290502793296089,
+        "position": 7.825698324022347
+      },
+      {
+        "keys": ["prt"],
+        "clicks": 43,
+        "impressions": 5516,
+        "ctr": 0.00779550398839739,
+        "position": 7.566352429296591
+      },
+      {
+        "keys": ["nga"],
+        "clicks": 40,
+        "impressions": 7987,
+        "ctr": 0.005008138224614999,
+        "position": 6.01652685614123
+      },
+      {
+        "keys": ["yem"],
+        "clicks": 40,
+        "impressions": 1453,
+        "ctr": 0.02752924982794219,
+        "position": 7.087405368203717
+      },
+      {
+        "keys": ["per"],
+        "clicks": 39,
+        "impressions": 11100,
+        "ctr": 0.0035135135135135136,
+        "position": 6.50009009009009
+      },
+      {
+        "keys": ["col"],
+        "clicks": 36,
+        "impressions": 10145,
+        "ctr": 0.0035485460818137013,
+        "position": 7.0915722030556925
+      },
+      {
+        "keys": ["egy"],
+        "clicks": 35,
+        "impressions": 6403,
+        "ctr": 0.005466187724504139,
+        "position": 8.163048570982351
+      },
+      {
+        "keys": ["swe"],
+        "clicks": 35,
+        "impressions": 5067,
+        "ctr": 0.0069074402999802645,
+        "position": 6.858101440694691
+      },
+      {
+        "keys": ["irn"],
+        "clicks": 33,
+        "impressions": 2063,
+        "ctr": 0.015996122152205527,
+        "position": 7.641299079011149
+      },
+      {
+        "keys": ["fin"],
+        "clicks": 31,
+        "impressions": 3192,
+        "ctr": 0.009711779448621553,
+        "position": 6.839598997493734
+      },
+      {
+        "keys": ["irq"],
+        "clicks": 31,
+        "impressions": 2532,
+        "ctr": 0.012243285939968405,
+        "position": 8.099921011058452
+      },
+      {
+        "keys": ["cze"],
+        "clicks": 30,
+        "impressions": 2741,
+        "ctr": 0.010944910616563297,
+        "position": 6.816490331995622
+      },
+      {
+        "keys": ["kaz"],
+        "clicks": 29,
+        "impressions": 4986,
+        "ctr": 0.0058162855996791015,
+        "position": 7.7188126754913755
+      },
+      {
+        "keys": ["mar"],
+        "clicks": 27,
+        "impressions": 3292,
+        "ctr": 0.008201701093560146,
+        "position": 7.911300121506683
+      },
+      {
+        "keys": ["mmr"],
+        "clicks": 26,
+        "impressions": 5195,
+        "ctr": 0.0050048123195380175,
+        "position": 6.214051973051011
+      },
+      {
+        "keys": ["tur"],
+        "clicks": 25,
+        "impressions": 4177,
+        "ctr": 0.005985156811108451,
+        "position": 7.814220732583194
+      },
+      {
+        "keys": ["irl"],
+        "clicks": 22,
+        "impressions": 2860,
+        "ctr": 0.007692307692307693,
+        "position": 7.155244755244755
+      },
+      {
+        "keys": ["dnk"],
+        "clicks": 21,
+        "impressions": 2932,
+        "ctr": 0.007162346521145975,
+        "position": 7.3772169167803545
+      },
+      {
+        "keys": ["lby"],
+        "clicks": 20,
+        "impressions": 879,
+        "ctr": 0.022753128555176336,
+        "position": 7.882821387940842
+      },
+      {
+        "keys": ["nor"],
+        "clicks": 20,
+        "impressions": 2509,
+        "ctr": 0.007971303308090873,
+        "position": 7.171383021123954
+      },
+      {
+        "keys": ["isr"],
+        "clicks": 19,
+        "impressions": 2682,
+        "ctr": 0.0070842654735272185,
+        "position": 8.39261744966443
+      },
+      {
+        "keys": ["hun"],
+        "clicks": 18,
+        "impressions": 1663,
+        "ctr": 0.010823812387251955,
+        "position": 6.988574864702345
+      },
+      {
+        "keys": ["gtm"],
+        "clicks": 17,
+        "impressions": 1913,
+        "ctr": 0.008886565603763722,
+        "position": 7.170935703084161
+      },
+      {
+        "keys": ["khm"],
+        "clicks": 16,
+        "impressions": 3167,
+        "ctr": 0.0050520997789706345,
+        "position": 6.8626460372592355
+      },
+      {
+        "keys": ["pry"],
+        "clicks": 16,
+        "impressions": 2809,
+        "ctr": 0.005695977216091136,
+        "position": 7.0452118191527235
+      },
+      {
+        "keys": ["blr"],
+        "clicks": 15,
+        "impressions": 2582,
+        "ctr": 0.005809450038729667,
+        "position": 7.337722695584818
+      },
+      {
+        "keys": ["lao"],
+        "clicks": 15,
+        "impressions": 1682,
+        "ctr": 0.0089179548156956,
+        "position": 5.87871581450654
+      },
+      {
+        "keys": ["rou"],
+        "clicks": 15,
+        "impressions": 1984,
+        "ctr": 0.007560483870967742,
+        "position": 7.747479838709677
+      },
+      {
+        "keys": ["bgd"],
+        "clicks": 14,
+        "impressions": 4849,
+        "ctr": 0.0028871932357187047,
+        "position": 11.26046607547948
+      },
+      {
+        "keys": ["zaf"],
+        "clicks": 14,
+        "impressions": 2939,
+        "ctr": 0.004763525008506295,
+        "position": 8.569921742089146
+      },
+      {
+        "keys": ["ecu"],
+        "clicks": 13,
+        "impressions": 4627,
+        "ctr": 0.0028095958504430517,
+        "position": 7.273611411281608
+      },
+      {
+        "keys": ["bol"],
+        "clicks": 12,
+        "impressions": 2230,
+        "ctr": 0.0053811659192825115,
+        "position": 6.886547085201793
+      },
+      {
+        "keys": ["pan"],
+        "clicks": 12,
+        "impressions": 1590,
+        "ctr": 0.007547169811320755,
+        "position": 6.844654088050315
+      },
+      {
+        "keys": ["qat"],
+        "clicks": 12,
+        "impressions": 908,
+        "ctr": 0.013215859030837005,
+        "position": 6.987885462555066
+      },
+      {
+        "keys": ["tun"],
+        "clicks": 12,
+        "impressions": 1477,
+        "ctr": 0.008124576844955992,
+        "position": 8.252538930264048
+      },
+      {
+        "keys": ["jor"],
+        "clicks": 10,
+        "impressions": 1303,
+        "ctr": 0.007674597083653108,
+        "position": 7.877973906369916
+      },
+      {
+        "keys": ["svk"],
+        "clicks": 10,
+        "impressions": 833,
+        "ctr": 0.012004801920768308,
+        "position": 7.141656662665066
+      },
+      {
+        "keys": ["mda"],
+        "clicks": 9,
+        "impressions": 1009,
+        "ctr": 0.008919722497522299,
+        "position": 7.369672943508424
+      },
+      {
+        "keys": ["slv"],
+        "clicks": 9,
+        "impressions": 905,
+        "ctr": 0.009944751381215469,
+        "position": 7.287292817679558
+      },
+      {
+        "keys": ["syr"],
+        "clicks": 9,
+        "impressions": 1715,
+        "ctr": 0.0052478134110787176,
+        "position": 7.647813411078717
+      },
+      {
+        "keys": ["ury"],
+        "clicks": 9,
+        "impressions": 1406,
+        "ctr": 0.006401137980085348,
+        "position": 6.566856330014224
+      },
+      {
+        "keys": ["ven"],
+        "clicks": 9,
+        "impressions": 3652,
+        "ctr": 0.0024644030668127055,
+        "position": 8.078313253012048
+      },
+      {
+        "keys": ["kgz"],
+        "clicks": 8,
+        "impressions": 1274,
+        "ctr": 0.006279434850863423,
+        "position": 7.671114599686028
+      },
+      {
+        "keys": ["uzb"],
+        "clicks": 8,
+        "impressions": 1541,
+        "ctr": 0.005191434133679429,
+        "position": 8.153147306943543
+      },
+      {
+        "keys": ["bgr"],
+        "clicks": 7,
+        "impressions": 1098,
+        "ctr": 0.006375227686703097,
+        "position": 7.517304189435337
+      },
+      {
+        "keys": ["cri"],
+        "clicks": 7,
+        "impressions": 1794,
+        "ctr": 0.0039018952062430325,
+        "position": 6.938127090301004
+      },
+      {
+        "keys": ["grc"],
+        "clicks": 7,
+        "impressions": 1511,
+        "ctr": 0.004632693580410324,
+        "position": 7.270019854401059
+      },
+      {
+        "keys": ["hrv"],
+        "clicks": 7,
+        "impressions": 924,
+        "ctr": 0.007575757575757576,
+        "position": 7.046536796536796
+      },
+      {
+        "keys": ["ltu"],
+        "clicks": 7,
+        "impressions": 1091,
+        "ctr": 0.006416131989000917,
+        "position": 7.3006416131989
+      },
+      {
+        "keys": ["mus"],
+        "clicks": 7,
+        "impressions": 268,
+        "ctr": 0.026119402985074626,
+        "position": 7.343283582089552
+      },
+      {
+        "keys": ["omn"],
+        "clicks": 7,
+        "impressions": 757,
+        "ctr": 0.009247027741083224,
+        "position": 7.585204755614267
+      },
+      {
+        "keys": ["pak"],
+        "clicks": 7,
+        "impressions": 3070,
+        "ctr": 0.002280130293159609,
+        "position": 7.959609120521173
+      },
+      {
+        "keys": ["brn"],
+        "clicks": 6,
+        "impressions": 844,
+        "ctr": 0.0071090047393364926,
+        "position": 8.680094786729857
+      },
+      {
+        "keys": ["civ"],
+        "clicks": 6,
+        "impressions": 814,
+        "ctr": 0.007371007371007371,
+        "position": 6.651105651105651
+      },
+      {
+        "keys": ["geo"],
+        "clicks": 6,
+        "impressions": 1139,
+        "ctr": 0.0052677787532923615,
+        "position": 7.159789288849868
+      },
+      {
+        "keys": ["gha"],
+        "clicks": 6,
+        "impressions": 1573,
+        "ctr": 0.003814367450731087,
+        "position": 6.031150667514304
+      },
+      {
+        "keys": ["lka"],
+        "clicks": 6,
+        "impressions": 1081,
+        "ctr": 0.005550416281221091,
+        "position": 7.408880666049954
+      },
+      {
+        "keys": ["srb"],
+        "clicks": 6,
+        "impressions": 1075,
+        "ctr": 0.005581395348837209,
+        "position": 7.557209302325582
+      },
+      {
+        "keys": ["tto"],
+        "clicks": 6,
+        "impressions": 389,
+        "ctr": 0.015424164524421594,
+        "position": 7.912596401028278
+      },
+      {
+        "keys": ["cub"],
+        "clicks": 5,
+        "impressions": 217,
+        "ctr": 0.02304147465437788,
+        "position": 6.7373271889400925
+      },
+      {
+        "keys": ["est"],
+        "clicks": 5,
+        "impressions": 833,
+        "ctr": 0.006002400960384154,
+        "position": 7.163265306122449
+      },
+      {
+        "keys": ["gum"],
+        "clicks": 5,
+        "impressions": 336,
+        "ctr": 0.01488095238095238,
+        "position": 6.285714285714286
+      },
+      {
+        "keys": ["kwt"],
+        "clicks": 5,
+        "impressions": 948,
+        "ctr": 0.005274261603375527,
+        "position": 7.870253164556962
+      },
+      {
+        "keys": ["lux"],
+        "clicks": 5,
+        "impressions": 621,
+        "ctr": 0.008051529790660225,
+        "position": 7.146537842190016
+      },
+      {
+        "keys": ["lva"],
+        "clicks": 5,
+        "impressions": 998,
+        "ctr": 0.00501002004008016,
+        "position": 6.830661322645291
+      },
+      {
+        "keys": ["reu"],
+        "clicks": 5,
+        "impressions": 347,
+        "ctr": 0.01440922190201729,
+        "position": 6.576368876080692
+      },
+      {
+        "keys": ["ago"],
+        "clicks": 4,
+        "impressions": 621,
+        "ctr": 0.00644122383252818,
+        "position": 6.697262479871176
+      },
+      {
+        "keys": ["bhr"],
+        "clicks": 4,
+        "impressions": 438,
+        "ctr": 0.0091324200913242,
+        "position": 8.333333333333332
+      },
+      {
+        "keys": ["cmr"],
+        "clicks": 4,
+        "impressions": 352,
+        "ctr": 0.011363636363636364,
+        "position": 7.730113636363637
+      },
+      {
+        "keys": ["cod"],
+        "clicks": 4,
+        "impressions": 588,
+        "ctr": 0.006802721088435374,
+        "position": 7.212585034013605
+      },
+      {
+        "keys": ["ken"],
+        "clicks": 4,
+        "impressions": 1445,
+        "ctr": 0.002768166089965398,
+        "position": 7.027681660899654
+      },
+      {
+        "keys": ["mnp"],
+        "clicks": 4,
+        "impressions": 46,
+        "ctr": 0.08695652173913043,
+        "position": 5.304347826086956
+      },
+      {
+        "keys": ["npl"],
+        "clicks": 4,
+        "impressions": 1274,
+        "ctr": 0.0031397174254317113,
+        "position": 8.103610675039246
+      },
+      {
+        "keys": ["pse"],
+        "clicks": 4,
+        "impressions": 540,
+        "ctr": 0.007407407407407408,
+        "position": 8.581481481481482
+      },
+      {
+        "keys": ["zzz"],
+        "clicks": 4,
+        "impressions": 137,
+        "ctr": 0.029197080291970802,
+        "position": 7.014598540145985
+      },
+      {
+        "keys": ["alb"],
+        "clicks": 3,
+        "impressions": 538,
+        "ctr": 0.0055762081784386614,
+        "position": 7.845724907063197
+      },
+      {
+        "keys": ["aze"],
+        "clicks": 3,
+        "impressions": 552,
+        "ctr": 0.005434782608695652,
+        "position": 7.744565217391305
+      },
+      {
+        "keys": ["cyp"],
+        "clicks": 3,
+        "impressions": 409,
+        "ctr": 0.007334963325183374,
+        "position": 7.687041564792176
+      },
+      {
+        "keys": ["isl"],
+        "clicks": 3,
+        "impressions": 354,
+        "ctr": 0.00847457627118644,
+        "position": 6.988700564971752
+      },
+      {
+        "keys": ["mlt"],
+        "clicks": 3,
+        "impressions": 431,
+        "ctr": 0.0069605568445475635,
+        "position": 7.1368909512761025
+      },
+      {
+        "keys": ["sen"],
+        "clicks": 3,
+        "impressions": 515,
+        "ctr": 0.005825242718446602,
+        "position": 7.751456310679612
+      },
+      {
+        "keys": ["som"],
+        "clicks": 3,
+        "impressions": 212,
+        "ctr": 0.014150943396226415,
+        "position": 8.089622641509434
+      },
+      {
+        "keys": ["uga"],
+        "clicks": 3,
+        "impressions": 389,
+        "ctr": 0.007712082262210797,
+        "position": 7.93573264781491
+      },
+      {
+        "keys": ["blz"],
+        "clicks": 2,
+        "impressions": 204,
+        "ctr": 0.00980392156862745,
+        "position": 6.764705882352941
+      },
+      {
+        "keys": ["caf"],
+        "clicks": 2,
+        "impressions": 279,
+        "ctr": 0.007168458781362007,
+        "position": 5.293906810035843
+      },
+      {
+        "keys": ["dom"],
+        "clicks": 2,
+        "impressions": 1862,
+        "ctr": 0.0010741138560687433,
+        "position": 6.817937701396348
+      },
+      {
+        "keys": ["eth"],
+        "clicks": 2,
+        "impressions": 445,
+        "ctr": 0.0044943820224719105,
+        "position": 7.898876404494382
+      },
+      {
+        "keys": ["glp"],
+        "clicks": 2,
+        "impressions": 130,
+        "ctr": 0.015384615384615385,
+        "position": 6.184615384615385
+      },
+      {
+        "keys": ["hnd"],
+        "clicks": 2,
+        "impressions": 915,
+        "ctr": 0.002185792349726776,
+        "position": 6.926775956284153
+      },
+      {
+        "keys": ["jam"],
+        "clicks": 2,
+        "impressions": 360,
+        "ctr": 0.005555555555555556,
+        "position": 7.133333333333334
+      },
+      {
+        "keys": ["lbn"],
+        "clicks": 2,
+        "impressions": 618,
+        "ctr": 0.003236245954692557,
+        "position": 9.22653721682848
+      },
+      {
+        "keys": ["mdg"],
+        "clicks": 2,
+        "impressions": 385,
+        "ctr": 0.005194805194805195,
+        "position": 7.038961038961039
+      },
+      {
+        "keys": ["mdv"],
+        "clicks": 2,
+        "impressions": 204,
+        "ctr": 0.00980392156862745,
+        "position": 7.7254901960784315
+      },
+      {
+        "keys": ["mtq"],
+        "clicks": 2,
+        "impressions": 138,
+        "ctr": 0.014492753623188406,
+        "position": 7
+      },
+      {
+        "keys": ["png"],
+        "clicks": 2,
+        "impressions": 168,
+        "ctr": 0.011904761904761904,
+        "position": 7.017857142857143
+      },
+      {
+        "keys": ["rwa"],
+        "clicks": 2,
+        "impressions": 161,
+        "ctr": 0.012422360248447204,
+        "position": 8.850931677018632
+      },
+      {
+        "keys": ["svn"],
+        "clicks": 2,
+        "impressions": 560,
+        "ctr": 0.0035714285714285713,
+        "position": 6.892857142857143
+      },
+      {
+        "keys": ["swz"],
+        "clicks": 2,
+        "impressions": 182,
+        "ctr": 0.01098901098901099,
+        "position": 7.571428571428571
+      },
+      {
+        "keys": ["tcd"],
+        "clicks": 2,
+        "impressions": 111,
+        "ctr": 0.018018018018018018,
+        "position": 7.063063063063063
+      },
+      {
+        "keys": ["tza"],
+        "clicks": 2,
+        "impressions": 313,
+        "ctr": 0.006389776357827476,
+        "position": 8.437699680511182
+      },
+      {
+        "keys": ["zwe"],
+        "clicks": 2,
+        "impressions": 215,
+        "ctr": 0.009302325581395349,
+        "position": 7.1069767441860465
+      },
+      {
+        "keys": ["afg"],
+        "clicks": 1,
+        "impressions": 88,
+        "ctr": 0.011363636363636364,
+        "position": 10.738636363636363
+      },
+      {
+        "keys": ["arm"],
+        "clicks": 1,
+        "impressions": 912,
+        "ctr": 0.0010964912280701754,
+        "position": 7.406798245614035
+      },
+      {
+        "keys": ["bfa"],
+        "clicks": 1,
+        "impressions": 399,
+        "ctr": 0.002506265664160401,
+        "position": 8.300751879699249
+      },
+      {
+        "keys": ["bih"],
+        "clicks": 1,
+        "impressions": 360,
+        "ctr": 0.002777777777777778,
+        "position": 7.658333333333333
+      },
+      {
+        "keys": ["blm"],
+        "clicks": 1,
+        "impressions": 30,
+        "ctr": 0.03333333333333333,
+        "position": 4.233333333333333
+      },
+      {
+        "keys": ["fji"],
+        "clicks": 1,
+        "impressions": 127,
+        "ctr": 0.007874015748031496,
+        "position": 6.913385826771654
+      },
+      {
+        "keys": ["ggy"],
+        "clicks": 1,
+        "impressions": 48,
+        "ctr": 0.020833333333333332,
+        "position": 7.645833333333333
+      },
+      {
+        "keys": ["guf"],
+        "clicks": 1,
+        "impressions": 39,
+        "ctr": 0.02564102564102564,
+        "position": 6.923076923076923
+      },
+      {
+        "keys": ["kir"],
+        "clicks": 1,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
+        "position": 8.666666666666668
+      },
+      {
+        "keys": ["lbr"],
+        "clicks": 1,
+        "impressions": 57,
+        "ctr": 0.017543859649122806,
+        "position": 7.0701754385964914
+      },
+      {
+        "keys": ["lso"],
+        "clicks": 1,
+        "impressions": 75,
+        "ctr": 0.013333333333333334,
+        "position": 8.36
+      },
+      {
+        "keys": ["mco"],
+        "clicks": 1,
+        "impressions": 134,
+        "ctr": 0.007462686567164179,
+        "position": 13.470149253731343
+      },
+      {
+        "keys": ["mli"],
+        "clicks": 1,
+        "impressions": 161,
+        "ctr": 0.006211180124223602,
+        "position": 8.198757763975156
+      },
+      {
+        "keys": ["mng"],
+        "clicks": 1,
+        "impressions": 556,
+        "ctr": 0.0017985611510791368,
+        "position": 7.987410071942446
+      },
+      {
+        "keys": ["mrt"],
+        "clicks": 1,
+        "impressions": 198,
+        "ctr": 0.005050505050505051,
+        "position": 7.51010101010101
+      },
+      {
+        "keys": ["mwi"],
+        "clicks": 1,
+        "impressions": 112,
+        "ctr": 0.008928571428571428,
+        "position": 8.151785714285715
+      },
+      {
+        "keys": ["myt"],
+        "clicks": 1,
+        "impressions": 26,
+        "ctr": 0.038461538461538464,
+        "position": 6.423076923076923
+      },
+      {
+        "keys": ["nam"],
+        "clicks": 1,
+        "impressions": 101,
+        "ctr": 0.009900990099009901,
+        "position": 7.98019801980198
+      },
+      {
+        "keys": ["ncl"],
+        "clicks": 1,
+        "impressions": 42,
+        "ctr": 0.023809523809523808,
+        "position": 5.809523809523809
+      },
+      {
+        "keys": ["ner"],
+        "clicks": 1,
+        "impressions": 51,
+        "ctr": 0.0196078431372549,
+        "position": 6.666666666666667
+      },
+      {
+        "keys": ["nic"],
+        "clicks": 1,
+        "impressions": 606,
+        "ctr": 0.0016501650165016502,
+        "position": 6.9983498349834985
+      },
+      {
+        "keys": ["pri"],
+        "clicks": 1,
+        "impressions": 623,
+        "ctr": 0.0016051364365971107,
+        "position": 7.295345104333868
+      },
+      {
+        "keys": ["ssd"],
+        "clicks": 1,
+        "impressions": 62,
+        "ctr": 0.016129032258064516,
+        "position": 8.85483870967742
+      },
+      {
+        "keys": ["tgo"],
+        "clicks": 1,
+        "impressions": 207,
+        "ctr": 0.004830917874396135,
+        "position": 7.260869565217392
+      },
+      {
+        "keys": ["tjk"],
+        "clicks": 1,
+        "impressions": 240,
+        "ctr": 0.004166666666666667,
+        "position": 7.608333333333333
+      },
+      {
+        "keys": ["tkm"],
+        "clicks": 1,
+        "impressions": 212,
+        "ctr": 0.0047169811320754715,
+        "position": 7.806603773584905
+      },
+      {
+        "keys": ["tls"],
+        "clicks": 1,
+        "impressions": 78,
+        "ctr": 0.01282051282051282,
+        "position": 6.371794871794871
+      },
+      {
+        "keys": ["vir"],
+        "clicks": 1,
+        "impressions": 26,
+        "ctr": 0.038461538461538464,
+        "position": 7.8076923076923075
+      },
+      {
+        "keys": ["xkk"],
+        "clicks": 1,
+        "impressions": 245,
+        "ctr": 0.004081632653061225,
+        "position": 8.261224489795918
+      },
+      {
+        "keys": ["zmb"],
+        "clicks": 1,
+        "impressions": 155,
+        "ctr": 0.0064516129032258064,
+        "position": 7.84516129032258
+      },
+      {
+        "keys": ["abw"],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 6.938775510204081
+      },
+      {
+        "keys": ["aia"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 8.5
+      },
+      {
+        "keys": ["ala"],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 4.666666666666666
+      },
+      {
+        "keys": ["and"],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 6.142857142857143
+      },
+      {
+        "keys": ["asm"],
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 6.636363636363637
+      },
+      {
+        "keys": ["ata"],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 7.117647058823529
+      },
+      {
+        "keys": ["atg"],
+        "clicks": 0,
+        "impressions": 37,
+        "ctr": 0,
+        "position": 8.594594594594595
+      },
+      {
+        "keys": ["bdi"],
+        "clicks": 0,
+        "impressions": 35,
+        "ctr": 0,
+        "position": 9.457142857142857
+      },
+      {
+        "keys": ["ben"],
+        "clicks": 0,
+        "impressions": 375,
+        "ctr": 0,
+        "position": 5.061333333333334
+      },
+      {
+        "keys": ["bes"],
+        "clicks": 0,
+        "impressions": 75,
+        "ctr": 0,
+        "position": 5.866666666666666
+      },
+      {
+        "keys": ["bhs"],
+        "clicks": 0,
+        "impressions": 165,
+        "ctr": 0,
+        "position": 7.1030303030303035
+      },
+      {
+        "keys": ["bmu"],
+        "clicks": 0,
+        "impressions": 16,
+        "ctr": 0,
+        "position": 8.5625
+      },
+      {
+        "keys": ["brb"],
+        "clicks": 0,
+        "impressions": 154,
+        "ctr": 0,
+        "position": 6.8441558441558445
+      },
+      {
+        "keys": ["btn"],
+        "clicks": 0,
+        "impressions": 107,
+        "ctr": 0,
+        "position": 8.42056074766355
+      },
+      {
+        "keys": ["bwa"],
+        "clicks": 0,
+        "impressions": 117,
+        "ctr": 0,
+        "position": 7.9743589743589745
+      },
+      {
+        "keys": ["cog"],
+        "clicks": 0,
+        "impressions": 162,
+        "ctr": 0,
+        "position": 7.962962962962963
+      },
+      {
+        "keys": ["cok"],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": ["com"],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 7.461538461538462
+      },
+      {
+        "keys": ["cpv"],
+        "clicks": 0,
+        "impressions": 60,
+        "ctr": 0,
+        "position": 7.783333333333333
+      },
+      {
+        "keys": ["cuw"],
+        "clicks": 0,
+        "impressions": 60,
+        "ctr": 0,
+        "position": 6.633333333333334
+      },
+      {
+        "keys": ["cym"],
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 6.071428571428571
+      },
+      {
+        "keys": ["dji"],
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 6.617647058823529
+      },
+      {
+        "keys": ["dma"],
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 6.375
+      },
+      {
+        "keys": ["eri"],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "keys": ["esh"],
+        "clicks": 0,
+        "impressions": 69,
+        "ctr": 0,
+        "position": 6.507246376811594
+      },
+      {
+        "keys": ["flk"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": ["fro"],
+        "clicks": 0,
+        "impressions": 30,
+        "ctr": 0,
+        "position": 6.366666666666666
+      },
+      {
+        "keys": ["fsm"],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 6.846153846153846
+      },
+      {
+        "keys": ["gab"],
+        "clicks": 0,
+        "impressions": 134,
+        "ctr": 0,
+        "position": 7.604477611940299
+      },
+      {
+        "keys": ["gib"],
+        "clicks": 0,
+        "impressions": 28,
+        "ctr": 0,
+        "position": 6.785714285714286
+      },
+      {
+        "keys": ["gin"],
+        "clicks": 0,
+        "impressions": 184,
+        "ctr": 0,
+        "position": 6.804347826086956
+      },
+      {
+        "keys": ["gmb"],
+        "clicks": 0,
+        "impressions": 70,
+        "ctr": 0,
+        "position": 6.642857142857143
+      },
+      {
+        "keys": ["gnb"],
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 6.230769230769231
+      },
+      {
+        "keys": ["gnq"],
+        "clicks": 0,
+        "impressions": 26,
+        "ctr": 0,
+        "position": 5.730769230769231
+      },
+      {
+        "keys": ["grd"],
+        "clicks": 0,
+        "impressions": 43,
+        "ctr": 0,
+        "position": 7.72093023255814
+      },
+      {
+        "keys": ["grl"],
+        "clicks": 0,
+        "impressions": 23,
+        "ctr": 0,
+        "position": 3.652173913043478
+      },
+      {
+        "keys": ["guy"],
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 8.227272727272727
+      },
+      {
+        "keys": ["hti"],
+        "clicks": 0,
+        "impressions": 158,
+        "ctr": 0,
+        "position": 8.012658227848101
+      },
+      {
+        "keys": ["imn"],
+        "clicks": 0,
+        "impressions": 85,
+        "ctr": 0,
+        "position": 7.529411764705882
+      },
+      {
+        "keys": ["iot"],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 10
+      },
+      {
+        "keys": ["jey"],
+        "clicks": 0,
+        "impressions": 71,
+        "ctr": 0,
+        "position": 7.169014084507042
+      },
+      {
+        "keys": ["kna"],
+        "clicks": 0,
+        "impressions": 49,
+        "ctr": 0,
+        "position": 5.938775510204081
+      },
+      {
+        "keys": ["lca"],
+        "clicks": 0,
+        "impressions": 108,
+        "ctr": 0,
+        "position": 7.222222222222222
+      },
+      {
+        "keys": ["lie"],
+        "clicks": 0,
+        "impressions": 64,
+        "ctr": 0,
+        "position": 6.84375
+      },
+      {
+        "keys": ["maf"],
+        "clicks": 0,
+        "impressions": 17,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "keys": ["mhl"],
+        "clicks": 0,
+        "impressions": 27,
+        "ctr": 0,
+        "position": 6.37037037037037
+      },
+      {
+        "keys": ["mkd"],
+        "clicks": 0,
+        "impressions": 253,
+        "ctr": 0,
+        "position": 8.1699604743083
+      },
+      {
+        "keys": ["mne"],
+        "clicks": 0,
+        "impressions": 147,
+        "ctr": 0,
+        "position": 7.36734693877551
+      },
+      {
+        "keys": ["moz"],
+        "clicks": 0,
+        "impressions": 306,
+        "ctr": 0,
+        "position": 7.431372549019608
+      },
+      {
+        "keys": ["msr"],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 19
+      },
+      {
+        "keys": ["nru"],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 7.2
+      },
+      {
+        "keys": ["plw"],
+        "clicks": 0,
+        "impressions": 100,
+        "ctr": 0,
+        "position": 6.27
+      },
+      {
+        "keys": ["prk"],
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 5.2
+      },
+      {
+        "keys": ["pyf"],
+        "clicks": 0,
+        "impressions": 123,
+        "ctr": 0,
+        "position": 6.203252032520325
+      },
+      {
+        "keys": ["sjm"],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 6.5
+      },
+      {
+        "keys": ["slb"],
+        "clicks": 0,
+        "impressions": 18,
+        "ctr": 0,
+        "position": 8.722222222222221
+      },
+      {
+        "keys": ["sle"],
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 7.388888888888889
+      },
+      {
+        "keys": ["smr"],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 4.357142857142858
+      },
+      {
+        "keys": ["spm"],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "keys": ["stp"],
+        "clicks": 0,
+        "impressions": 25,
+        "ctr": 0,
+        "position": 6.52
+      },
+      {
+        "keys": ["sur"],
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 7.170454545454546
+      },
+      {
+        "keys": ["sxm"],
+        "clicks": 0,
+        "impressions": 55,
+        "ctr": 0,
+        "position": 6.836363636363636
+      },
+      {
+        "keys": ["syc"],
+        "clicks": 0,
+        "impressions": 80,
+        "ctr": 0,
+        "position": 8.625
+      },
+      {
+        "keys": ["tca"],
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 6.428571428571429
+      },
+      {
+        "keys": ["ton"],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 7.285714285714286
+      },
+      {
+        "keys": ["tuv"],
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 6.833333333333333
+      },
+      {
+        "keys": ["vct"],
+        "clicks": 0,
+        "impressions": 48,
+        "ctr": 0,
+        "position": 8.583333333333332
+      },
+      {
+        "keys": ["vgb"],
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 7.066666666666666
+      },
+      {
+        "keys": ["vut"],
+        "clicks": 0,
+        "impressions": 65,
+        "ctr": 0,
+        "position": 6.046153846153846
+      },
+      {
+        "keys": ["wlf"],
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "keys": ["wsm"],
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 6.714285714285714
+      }
+    ],
+    "device": [
+      {
+        "keys": ["MOBILE"],
+        "clicks": 25507,
+        "impressions": 2545870,
+        "ctr": 0.010018971903514319,
+        "position": 7.21462839815073
+      },
+      {
+        "keys": ["DESKTOP"],
+        "clicks": 18597,
+        "impressions": 2506207,
+        "ctr": 0.007420376688757154,
+        "position": 6.700054305171121
+      },
+      {
+        "keys": ["TABLET"],
+        "clicks": 825,
+        "impressions": 76335,
+        "ctr": 0.010807624287679308,
+        "position": 7.025715595729351
+      }
+    ],
+    "searchAppearance": [
+      {
+        "keys": ["PRODUCT_SNIPPETS"],
+        "clicks": 0,
+        "impressions": 21,
+        "ctr": 0,
+        "position": 5.809523809523809
+      },
+      {
+        "keys": ["FORUMS"],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      }
+    ]
+  },
+  "W90": {
+    "start": "2026-09-16",
+    "end": "2026-12-14",
+    "totals": {
+      "clicks": 147265,
+      "impressions": 16203199,
+      "ctr": 0.009088637373397684,
+      "position": 7.05394860607464
+    },
+    "nq": 46344
+  },
+  "P90": {
+    "start": "2026-06-18",
+    "end": "2026-09-15",
+    "totals": {
+      "clicks": 61368,
+      "impressions": 5757799,
+      "ctr": 0.010658239372371283,
+      "position": 7.530991964116844
+    },
+    "nq": 61352
+  }
+}
