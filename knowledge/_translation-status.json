@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T04:00:57+08:00",
-    "zhCommitHead": "fa70bc6373",
+    "lastUpdated": "2026-12-18T04:06:49+08:00",
+    "zhCommitHead": "0b65742397",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 4,
         "metadata_stale": 36,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "hi": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 7,
         "metadata_stale": 45,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "ru": {
@@ -33514,8 +33514,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0b657423",
+          "translationLastModified": "2026-12-18T04:00:58+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 43539,
@@ -61155,8 +61155,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:29+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0b657423",
+          "translationLastModified": "2026-12-18T04:00:58+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 40048,
@@ -61168,13 +61168,39 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 33400,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 44432,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
