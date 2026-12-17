@@ -1,17 +1,10 @@
 ---
-title: 'HTC: From Android Trailblazer to VR Transformation'
-description: "Founded by Cher Wang in 1997, manufacturer of the world's first Android phone, stock price surged past NT$1,000 in 2011 surpassing Nokia. After smartphone market setbacks, pivoted to VR in 2015, redefining the virtual reality industry with VIVE."
+title: 'HTC: From Android Pioneer to the Path of VR Transformation'
+description: "Founded in 1997 by Wang Xuehong, Chou Yung-ming, and Cho Huo-tu, HTC was originally named High Tech Computer Corporation. The company went public in 2002, initially manufacturing Windows CE devices for brands like Compaq and HP before launching its own brand in 2006. In October 2008, it released the G1 on T-Mobile, which was the world's first Android smartphone. By 2011, HTC had shipped 43 million units globally with an 8.8% market share, ranking fourth in the world; its stock price surpassed NT$1,000 and its market value exceeded NT$1 trillion. In 2015, the company pivoted to virtual reality, releasing HTC VIVE in April 2016, placing it alongside Oculus and PlayStation VR as one of the three major VR platforms. In 2024, earnings per share reached NT$7.21, far exceeding market expectations."
 date: 2026-03-20
 category: 'Economy'
 tags:
-  [
-    'Economy',
-    'Enterprise',
-    'Technology Industry',
-    'VR',
-    'Smartphone',
-    'Innovation',
-  ]
+  ['Economy', 'Enterprise', 'Tech Industry', 'VR', 'Smartphone', 'Innovation']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 9
@@ -19,10 +12,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-16T11:57:21+08:00'
+translatedAt: '2026-12-17T01:25:41.088552+00:00'
 ---
 
 > **30-Second Overview**

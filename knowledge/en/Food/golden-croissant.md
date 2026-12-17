@@ -1,9 +1,10 @@
 ---
-title: 'Golden Horn: An In-Flight Serendipity and the Han-Pastry Soul of a Taiwanese Croissant'
-description: "Sanxia's Golden Horn did not originate in France, but from a Han-pastry master's serendipitous encounter with Filipino bread on a plane, eventually evolving into the hearty pastry that upholds Sanxia's olfactory memory."
+title: 'Golden Ox Horn: An Airplane Accident and the Taiwanese Croissant with a Han-style Soul'
+description: 'Sanxia''s Golden Ox Horn is not a variation of the French croissant. Luo Fu-qing, a master of Han-style pastries who founded Fumeixuan Bakery in 1958, encountered dense and chewy Filipino bread during a trip. Upon returning to Sanxia, he combined this experience with the layered techniques used in Chinese mooncakes and flaky pastries to create this "hardcore" snack. For decades, it remained a local secret among Sanxia residents until the renovation and commercialization of Sanxia Old Street in the early 2000s. Following extensive media coverage in 2001, it became a famous specialty closely associated with Sanxia.'
 date: 2026-04-21
 category: 'Food'
-tags: ['Sanxia', 'Golden Horn', 'Luo Fu-ching', 'souvenir', 'Taiwanese snacks']
+tags:
+  ['Sanxia', 'Golden Ox Horn', 'Luo Fu-qing', 'Souvenir', 'Taiwanese Snacks']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +14,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/金牛角.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e6c1c2c1757905c0'
 sourceBodyHash: 'sha256:97ba5602057c57dc'
-translatedAt: '2026-11-05T05:32:11.089737+00:00'
+translatedAt: '2026-12-17T01:43:11.213708+00:00'
 ---
 
 > **30-second overview:** Sanxia's Golden Horn, this famous Taiwanese souvenir, has a far more storied origin than you might imagine. It did not descend from the European croissant, but was created by Han-pastry master **Luo Fu-ching** during a flight, inspired by "Filipino bread," then refined back in Taiwan by fusing traditional Chinese pastry techniques. Its distinctive "hard-edged" texture comes from repeated dough pressing to remove air and baking with copious butter, reflecting early Taiwanese people's pursuit of substantial, satisfying food. From alleyway snack to Old Street signature product, the Golden Horn is not just a taste memory but a microcosm of Sanxia's local culture and commercial development, propping up this small town's unique olfactory landmark.

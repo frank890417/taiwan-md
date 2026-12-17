@@ -1,10 +1,10 @@
 ---
-title: 'Taiwan Land Reform: Farmers Got the Land, But Landlords’ Land Became Another Form of Capital'
-description: 'The three-stage land reform of the 1950s turned tenant farmers into owner-cultivators, while simultaneously embedding the contradictions of landlord compensation, disputed co-owned land, and the shift of agricultural capital into industry into the starting point of Taiwan’s economic takeoff.'
+title: "Taiwan's Land Reform: Farmers Gained Land, while Landlords' Assets Transformed into Other Forms of Capital"
+description: "Land reform in the 1950s consisted of three consecutive actions: the 1949 '37.5% Rent Reduction' which capped rent at 37.5% of the harvest; the release of public land starting in 1951; and the implementation of 'Land to the Tiller' in 1953. The proportion of tenant farmer households dropped from approximately 38.7% in 1948 to 12.61% by 1965, while brown rice production increased by about 47% between 1948 and 1952. The release of public land allowed approximately 233,531 tenant households to acquire 108,881.3 hectares of farmland by 1964; the 'Land to the Tiller' program expropriated about 139,249.5 hectares of rented land and resold it to 194,823 tenant households, with landlords receiving land bonds and state-owned enterprise stocks as compensation."
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
-tags: ['Land Reform', 'Land to the Tillers', 'Rural Areas', 'Economic Miracle']
+tags: ['Land Reform', 'Land to the Tiller', 'Rural Areas', 'Economic Miracle']
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-14
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-11T16:20:53+08:00'
+translatedAt: '2026-12-17T01:12:07.917586+00:00'
 ---
 
 # Taiwan Land Reform: Farmers Got the Land, But Landlords’ Land Became Another Form of Capital

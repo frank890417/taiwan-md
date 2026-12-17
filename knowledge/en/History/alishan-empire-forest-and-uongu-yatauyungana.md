@@ -1,29 +1,29 @@
 ---
-title: "Alishan: The Empire's Forest and Uong'e Yata'uyungana's Mountain"
-description: "On April 17, 1954, Tsou intellectual Uong'e Yata'uyungana was executed by firing squad at the Anken execution ground. Alishan, celebrated as a scenic destination, is in truth a mountain of memory rewritten by two empires in succession."
+title: "Alishan: The Empire's Timberland and the Mountain of Kao I-sheng"
+description: 'In 1919, Japanese forester Kawai Tetsutaro returned to Alishan to find the thousand-year-old cypress trees depleted; he wrote a poem of regret and named the area "Minyue." During the Japanese colonial period, the three state-run forest farms of Alishan, Taipingshan, and Baxianshan logged 18,432 hectares between 1912 and 1945. After the war, from 1946 to 1990, the logged area exceeded 340,000 hectares, 6.7 times that of the Japanese era. On April 17, 1954, Kao I-sheng, a Tsou elite and the first mayor of Alishan Township, was executed at the Ankeng execution ground. On April 17, 2021, the White Terror Indigenous Victims Memorial was unveiled in Alishan.'
 date: 2026-04-05
-category: History
-subcategory: '戰後與威權'
+category: 'History'
 tags:
   [
     'Alishan',
-    "Uong'e Yata'uyungana",
+    'Kao I-sheng',
     'Tsou people',
-    'indigenous peoples',
+    'Indigenous peoples',
     'White Terror',
-    'Japanese colonial era',
-    'forest railway',
-    'Kawai Yoshitaro',
+    'Japanese colonial period',
+    'Forest railway',
+    'Kawai Tetsutaro',
   ]
+subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c5'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-05-01T12:21:52+08:00'
+translatedAt: '2026-12-17T01:35:28.948667+00:00'
 ---
 
 > **30-second overview:** Most people know Alishan as a place to watch the sunrise. Few know that on April 17, 1954, at 2:30 in the afternoon, Uong'e Yata'uyungana — first township mayor of Alishan Township and Tsou intellectual known as "the Nietzsche of Alishan" — was executed by firing squad at the Anken execution ground in Xindian. And thirty-five years earlier on that same mountain, Japanese forestry scholar Kawai Yoshitaro returned to find the millennium-old cypress trees all felled, and wrote a poem of remorse: "Axes entered the emerald peak." The soul of Alishan is not in the sacred trees, the sunrise, or the cherry blossoms — it is in the memories rewritten by these two empires in succession.

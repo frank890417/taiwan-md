@@ -1,6 +1,6 @@
 ---
-title: "The Donation Perpetual Motion Machine: FAB DAO and the 100 Peaks Project's Social Experiment"
-description: 'How a resigned physician used a "string-art national flag" to open a new imagination for Taiwan''s Web3 philanthropy. FAB DAO and the 100 Peaks Project redefined the essence of donation: collecting is donating, art is social action.'
+title: 'The Perpetual Motion Machine of Donations: A Social Experiment by FAB DAO and the Hundred Peaks Project'
+description: "In 2022, former physician Huang Dou Ni and New York-based new media artist Wu Zhe Yu co-founded FAB DAO (Formosa Art Bank), attempting to turn art into social action through 'collecting as donating' amidst the NFT bubble burst. Their 'Hundred Peaks Project' issued 10,101 generative art NFTs, divided into 10,000 units of %-Wanluan, 100 units of %-Hundred Peaks, and non-saleable %-First Line, allocating 20% to 45% of the funds as public subscription capital. In 2022, the project was featured at Ars Electronica, showcasing Taiwan's experiments in Web3 social innovation to the international community."
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -8,9 +8,9 @@ tags:
     'NFT',
     'Blockchain Art',
     'Social Innovation',
-    'Philanthropy',
+    'Public Welfare',
     'Generative Art',
-    "Taiwan's 100 Peaks",
+    'Taiwan Hundred Peaks',
     'Digital Art',
   ]
 subcategory: 'digital-art'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T00:42:45+08:00'
+translatedAt: '2026-12-17T01:38:26.038564+00:00'
 ---
 
 # The Donation Perpetual Motion Machine: FAB DAO and the 100 Peaks Project's Social Experiment

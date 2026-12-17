@@ -1,37 +1,37 @@
 ---
-title: 'Oyster Omelet: The Flavor Evolution from Poverty to National Dish'
-description: "A Taiwanese snack born from food scarcity — how the 'pan-fried lump' of Koxinga's era evolved into the nationally beloved dish enjoyed at home and abroad, and the sensory secrets hidden inside its starch slurry and sauce."
+title: 'Oyster Omelet: A Taste Evolution from Poverty to National Delicacy'
+description: 'Legends regarding the origin of oyster omelets date back to 1661, when Koxinga''s forces besieged Fort Zeelandia; due to food shortages, sweet potato starch batter and oysters were fried into "pan-fried cakes" as a substitute for grain. After the Zheng regime took control of Taiwan, oysters were included in tax collections, known as the "Oyster Tax." The batter is typically mixed with sweet potato starch and tapioca starch at a ratio of approximately 1:2; while northern styles often use bok choy, Tainan maintains its tradition of using bean sprouts. A notable crossover representative is the Huayuan Oyster Omelet Potato Chips launched in 1986, which has been on the market for 40 years with annual sales reaching 120 million bags and monthly peaks exceeding 10 million bags.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'oyster omelet',
-    'Taiwanese snacks',
-    'history',
-    'food',
-    'culture',
+    'Oyster Omelet',
+    'Taiwanese Snacks',
+    'History',
+    'Gourmet Food',
+    'Culture',
     'Koxinga',
-    'starch slurry',
-    'sauce',
-    'Hua Yuan potato chips',
+    'Starch Slurry',
+    'Sauce',
+    'Huayuan Potato Chips',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-05T04:30:57.051921+00:00'
+translatedAt: '2026-12-17T01:20:25.181659+00:00'
 ---
 
 > **30-second overview**

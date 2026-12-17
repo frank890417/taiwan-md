@@ -1,15 +1,15 @@
 ---
-title: 'The Tay Ping: Before Reaching Keelung, Taiwan Received a Nameless Grave'
-description: 'In 1949, the Tay Ping sailed from Shanghai to Keelung but sank in the waters near Zhoushan; its legacy is not merely a maritime disaster, but a question of how immigration, family memory, and public commemoration took root in Taiwan.'
+title: 'The SS Tai Ping: Before Reaching Keelung, Taiwan Received a Nameless Grave'
+description: 'On January 27, 1949, the SS Tai Ping was sailing from Shanghai to Keelung when it collided with the Jian Yuan in the waters near the Zhoushan Archipelago late at night. Official records from Keelung City state that 932 people perished, with only about 50 survivors. In 1950, a committee of bereaved families erected a monument at the voyage''s destination; the monument was later moved into a military camp. In 2017, Keelung City promoted greening efforts in the surrounding area, and in March 2018, a pocket park was completed, allowing the memorial monument to be moved out of the military camp and opened to the public. The release of John Woo''s film "The Wasted Times" in 2014 brought the event back into the public eye.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    'Tay Ping',
+    'SS Tai Ping',
     'Keelung',
-    'immigration history',
-    'maritime disaster',
-    'post-war Taiwan',
+    'Migration History',
+    'Maritime Disaster',
+    'Post-war Taiwan',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-11T05:16:13+08:00'
+translatedAt: '2026-12-17T01:08:13.539797+00:00'
 ---
 
 On January 27, 1949, the Tay Ping departed Shanghai for Keelung. Late that night, it collided with the Jian Yuan near the Zhoushan Islands. Official records from Keelung City list 932 victims, with only over 50 survivors. [^1]

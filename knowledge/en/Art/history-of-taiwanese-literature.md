@@ -1,18 +1,18 @@
 ---
-title: 'A History of Taiwanese Literature'
-description: "From the colonial challenge of 'Does Taiwan have literature?' to Yang Kui's first Japanese literary prize, from linguistic suppression to polyphonic revival — a 400-year epic of voices finding words, words finding home"
+title: 'History of Taiwan Literature'
+description: 'In 1934, Yang Kui''s "The Newspaper Delivery Boy" won second prize (first prize was left vacant) in the Tokyo-based Literary Review, marking the first time a Taiwanese writer received an award in the Japanese literary world. During the Japanese colonial period in the 1920s, debates between new and old literature erupted, and Lai He was revered as the "Father of Taiwan New Literature" for works such as his vernacular novel "Fighting the Noise." In 1977, the Nativist Literature debate triggered the largest political storm in literary circles. In 1987, the same year martial law was lifted, Yeh Shih-tao published "A Brief History of Taiwan Literature," establishing a formal identity for Taiwanese literature. The Taiwan Literature Network currently archives information on over 2,500 writers.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'literature',
-    'history',
-    'culture',
+    'Literature',
+    'History',
+    'Culture',
     'Lai He',
-    'Pai Hsien-yung',
-    'Indigenous literature',
-    'nativist literature',
-    'literary debates',
+    'Bai Xianyong',
+    'Indigenous Literature',
+    'Nativist Literature',
+    'Literary Debates',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-15T03:33:43.488913+00:00'
+translatedAt: '2026-12-17T01:02:55.434054+00:00'
 ---
 
 # A History of Taiwanese Literature

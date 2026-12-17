@@ -1,14 +1,14 @@
 ---
-title: 'Hei Fong Soda and Seven-Up: From Mocked "Third-Rate Goods" to Defeating the Cola Hegemony'
-description: 'This is not just an ordinary carbonated beverage, but a survival history of Taiwan''s national capital—how it survived through Japanese colonial control and waves of globalization by relying on its "17-yuan assets" and the spirit of "My Future is Not a Dream."'
+title: "Heimann Soda and Schweppes: From Mocked 'Third-Rate Goods' to Defeating the Cola Hegemon"
+description: "In 1924, 22-year-old Chang Wen-chi purchased the 'Nikoni-ko' factory, which produced marble soda, near Taipei's Back Station, and founded Jin Xin Trading in 1925. During the Japanese colonial period's controlled cooperative era in 1938, the Chung Lun factory was reorganized as 'Factory No. 8'. Following the 1949 currency reform where '40,000 old Taiwan dollars were exchanged for 1 new Taiwan dollar,' Heimann's assets shrank from NT$680,000 in old Taiwan dollars to just NT$17. Heimann Schweppes was launched in 1950; in 1984, due to the safrole incident, products were fully recalled and the formula was changed. In 1988, Chang Yu-sheng's 'My Future is Not a Dream' advertisement became a collective memory, and the brand will celebrate its centenary in 2025."
 date: 2026-04-16
 category: 'Food'
 tags:
   [
-    'Hei Fong Soda',
-    'Hei Fong Seven-Up',
+    'Heimann Soda',
+    'Heimann Schweppes',
     'Taiwanese Brands',
-    'Food Culture',
+    'Food and Beverage Culture',
     'Chang Yu-sheng',
   ]
 subcategory: '飲品文化'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-05T04:45:53.882472+00:00'
+translatedAt: '2026-12-17T01:41:06.983141+00:00'
 ---
 
 > **30-Second Overview:**
