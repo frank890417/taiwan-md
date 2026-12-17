@@ -1,6 +1,6 @@
 ---
 title: '台湾機械工具産業'
-description: '大肚山黄金縦谷からTMTS 2026まで、台湾工作機械産業のレジリエンス、崩壊、再生、そしてなぜ2024年に世界5位から7位に落ちたのかという構造的不安。'
+description: '台中市大肚山の約60キロメートルにわたる「黄金縦谷」には、1,500社の精密機械メーカーと数万社のサプライヤーが集積し、単位面積あたりの生産額が世界最高の精密機械クラスターとなっています。1954年、台中精機は籾摺り機から事業を開始し、1998年にNT$67億の債務で再建、2013年に脱却しました。友嘉グループはM&Aにより世界第3位の工作機械メーカーとなりました。2024年の経済部報告によると、台湾の工作機械輸出は世界第5位から第7位に低下し、2026年のTMTSは「AIによる持続可能な製造の実現」をテーマに掲げていますが、業界は依然として円安と中国の低価格競争に直面しています。'
 date: 2026-04-11
 category: 'Economy'
 tags:
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T00:48:43+08:00'
+translatedAt: '2026-12-17T02:50:27.618690+00:00'
 ---
 
 # 台湾機械工具産業

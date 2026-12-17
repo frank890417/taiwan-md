@@ -1,22 +1,21 @@
 ---
 title: '国民政府の台湾移転と戦後復興'
-description: '厳家淦は福建から歩み、1949年の国民政府が台湾に移転する歴史を目撃した。120万人の軍民、38年間の戒厳令、土地改革——この歴史は台湾をいかに再形成したのか。'
+description: '1949年の国共内戦での敗北を受け、中華民国政府は12月7日に台北へ移転し、約120万人の軍民が政府と共に台湾へ渡りました。同年5月に布告された戒厳令は38年2ヶ月間続き、1987年に蒋経国によって解除されるまで、約14万人が政治案件に巻き込まれました。政府は同時に「三七五減租（地主の小作料を37.5%削減）」、公有地の放出、および「耕者有其田（耕作者に土地を与える政策）」を推進しました。1949年6月には通貨改革を実施して新台湾ドルを発行し、1951年から1965年にかけては14.82億米ドルの対米援助を受けました。また、眷村（軍人家族のための居住区）を通じて軍属を安置し、人口、農村、そして経済構造の再構築を図りました。'
 date: 2026-03-18
+category: 'History'
 tags:
   [
     '国民政府',
     '政府の台湾移転',
     '戦後復興',
-    '1949',
+    '1949年',
     '国共内戦',
-    '外省人移民',
+    '外省移民',
     '厳家淦',
-    '戒厳時期',
+    '戒厳時代',
   ]
 subcategory: '戰後與威權'
-category: 'History'
 author: 'Taiwan.md'
-readingTime: 18
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
@@ -24,11 +23,12 @@ image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
-translatedFrom: History/國民政府遷台與戰後重建.md
-sourceCommitSha: '5b88d3fb'
+readingTime: 18
+translatedFrom: 'History/國民政府遷台與戰後重建.md'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: 2026-05-17T05:33:00Z
+translatedAt: '2026-12-17T03:15:10.910249+00:00'
 ---
 
 # 国民政府の台湾移転と戦後復興

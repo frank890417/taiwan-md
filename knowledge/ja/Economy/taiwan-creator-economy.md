@@ -1,16 +1,9 @@
 ---
-title: '台湾のアニメーション下請け産業'
-description: '台湾はかつて世界のアニメーション外包拠点として栄え、宏廣卡通（ワン・フィルム・プロダクションズ）がハリウッドの名作アニメ制作を手がけ、最盛期には世界シェアの3分の1を占めました'
+title: '台湾のアニメーション受託制作'
+description: '1978年に王中元らが宏廣卡通（Wang Chung Cartoon）を設立し、50人規模の小さなスタジオからスタートしました。Hanna-Barberaとの提携に加え、ディズニーやワーナー・ブラザースからの注文も請け負い、『リトル・マーメイド』『アラジン』『ライオン・キング』『ムーラン』などの原画、彩色、背景には台湾のアーティストの手が加わっています。ピーク時には一社で世界の受託制作額の約3分の1を占め、「東洋のディズニー」と呼ばれました。2000年以降、3D技術の普及と低コスト競争により受注が減少したため、アーティストたちはローカルなオリジナル作品や日本のアニメへと活動の場を移し、近年では『進撃の巨人』や『鬼滅の刃』などの作品にも原画として参加しています。'
 date: 2026-03-24
 category: 'Economy'
-tags:
-  [
-    'アニメーション産業',
-    '下請け外包',
-    '宏廣卡通',
-    '東方のディズニー',
-    '台湾芸術',
-  ]
+tags: ['アニメ産業', '受託外注', '宏廣卡通', '東洋のディズニー', '台湾のアート']
 subcategory: '文化產業'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,10 +13,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:37+08:00'
+translatedAt: '2026-12-17T03:21:28.971501+00:00'
 ---
 
 # 台湾のアニメーション下請け産業
