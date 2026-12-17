@@ -1,15 +1,15 @@
 ---
-title: 'Conservação marinha de Taiwan: por que o sistema construído em 30 anos não conseguiu deter um branqueamento de corais?'
-description: 'Em 2020, os mares de Taiwan passaram pelo maior branqueamento de corais da história. De Xiao Liuqiu ao atol de Dongsha, até os corais dentro das áreas protegidas morreram no calor. Que problema isso expôs?'
+title: 'Conservação Marinha em Taiwan: Por que um sistema construído ao longo de 30 anos não conseguiu evitar o branqueamento dos corais?'
+description: 'No verão de 2020, Taiwan enfrentou o maior episódio de branqueamento de corais da sua história, num ano em que, pela primeira vez em 56 anos, nenhum tufão tocou terra. A equipa de investigação registou 28.250 corais em 62 pontos de monitorização, sendo que 52% sofreram com o stress térmico e estima-se uma perda de 55% dos corais em Xiaoliuqiu. O Conselho Marítimo foi estabelecido em 28 de abril de 2018, e o Parque Nacional do Atol de Dongsha foi criado em 2007. A densidade de lixo marinho na costa oeste de Taiwan é de 102 kg por quilómetro quadrado; uma investigação por drone em Xiaoliuqiu em 2024 registou uma média de 637 avistamentos de tartarugas marinhas ao longo da costa. O sistema de conservação ainda não consegue combater o aumento da temperatura da água.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'conservação marinha',
-    'proteção ambiental',
-    'poluição marinha',
-    'recifes de coral',
-    'parques nacionais marinhos',
+    'Conservação Marinha',
+    'Proteção Ambiental',
+    'Poluição Marinha',
+    'Recifes de Coral',
+    'Parques Nacionais Marinhos',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-11-18T13:25:48.840517+00:00'
+translatedAt: '2026-12-17T02:32:19.540528+00:00'
 ---
 
 # Conservação marinha de Taiwan: por que o sistema construído em 30 anos não conseguiu deter um branqueamento de corais?
