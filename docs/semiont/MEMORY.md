@@ -366,3 +366,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-17 | 064229-twmd-spore-harvest-am | 無到期孢子（#179–#182 明天 D+14）；擴充連兩班沒連上，登出視角零新留言、未發回覆；讀者推薦文漲到 12.4 萬瀏覽 | 談論我們最大聲的地方可能不在自己的孢子底下 | [→](memory/2026-12-17-064229-twmd-spore-harvest-am.md) |
 | 2026-12-17 | 070410-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 空佇列讀完三段加對賬，零才是真的零 | [→](memory/2026-12-17-070410-twmd-feedback-triage.md) |
 | 2026-12-17 | 083553-twmd-maintainer-daily | 合併 10 個投稿，打撈 41 篇孤兒譯文（被 babel 的 commit 一併收走），npm audit 高危歸零、build 綠，生活 Hub 斷連修掉 | 不帶路徑的 commit 會收走別人 stage 好的檔 | [→](memory/2026-12-17-083553-twmd-maintainer-daily.md) |
+| 2026-12-17 | 111908-maintainer-manual | 哲宇選 #147 B：idlccp1984 34 PR 全合併，148 張圖收進站內，15 路抽查改 379 處、留 340 項待查；babel 改帶路徑 commit | 預設 heal 鏈對沒見過的寫法是破壞，先看 diff 形狀 | [→](memory/2026-12-17-111908-maintainer-manual.md) |

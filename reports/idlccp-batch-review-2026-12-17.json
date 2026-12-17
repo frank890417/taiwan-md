@@ -1,0 +1,2952 @@
+[
+  {
+    "file": "knowledge/People/柏楊.md",
+    "priority": 9,
+    "changed": 5,
+    "left": 5,
+    "spot_bad": 0,
+    "unreachable": 2,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^3]/[^5] cts 網址 404",
+        "why": "unreachable，內容未改"
+      },
+      {
+        "finding": "[^6] 403 / [^7] 404",
+        "why": "unreachable，未改"
+      },
+      {
+        "finding": "[^10] 同網址撐 56 箱捐贈，頁面未見",
+        "why": "not_found_in_page，頁面是否完整讀到未註明，未改"
+      },
+      {
+        "finding": "2002 獎項頁面寫 National Cultural Award，正文寫行政院文化獎",
+        "why": "拿不準，未改；[^9] 的 PDF 未驗證"
+      },
+      {
+        "finding": "逝世年齡 88 歲 vs [^7] 標題八十九歲",
+        "why": "標題來源未能抓取驗證，兩邊都未證實，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/裴洛西.md",
+    "priority": 8,
+    "changed": 4,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 2,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^16] ugc/間接來源",
+        "why": "libmod.de 訪談撐葛來儀意見，未改"
+      },
+      {
+        "finding": "[^2][^17] unreachable",
+        "why": "403，未改"
+      },
+      {
+        "finding": "圓桌",
+        "why": "line 90 由 [^7] 撐，未動"
+      },
+      {
+        "finding": "pre-commit prettier-url-stability hard L28",
+        "why": "frontmatter 圖片網址含 _(…) 會被 prettier 改寫，屬圖片欄位，未動，交維護者"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/謝長廷.md",
+    "priority": 8,
+    "changed": 1,
+    "left": 4,
+    "spot_bad": 0,
+    "unreachable": 2,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^13][^14] unreachable",
+        "why": "403/socket hang up，未改"
+      },
+      {
+        "finding": "高捷案 living-person-negative",
+        "why": "已標政治指控、未起訴，不動"
+      },
+      {
+        "finding": "47 都道府縣句現無腳註",
+        "why": "建議之後補中央社原文"
+      },
+      {
+        "finding": "檔名「（擴充版）」",
+        "why": "維護者處理"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/吳三桂.md",
+    "priority": 7,
+    "changed": 2,
+    "left": 4,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^8] partial 五府之地／楓亭為界／烏龍江 not_found",
+        "why": "JSON 未註明頁面完整讀到，未改"
+      },
+      {
+        "finding": "[^3] unreachable",
+        "why": "britannica 無法抓取"
+      },
+      {
+        "finding": "鄭經嘆息引語",
+        "why": "已歸屬臺灣外紀 [^6][^13]，非無出處引語，未改"
+      },
+      {
+        "finding": "圖說『鎮守雲南近三十年』",
+        "why": "屬圖說，鐵律不動，建議維護者另行處理"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/張俊宏.md",
+    "priority": 7,
+    "changed": 4,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^11] unreachable，序文是否撐2004-2019全民電通案",
+        "why": "403 未改，僅合併標號，需完整查核"
+      },
+      {
+        "finding": "[^4] 7/9人事、郭吉仁尤清 not_found",
+        "why": "頁面可能截取不全，未改"
+      },
+      {
+        "finding": "[^2] 關中下台、四屆立委 partial",
+        "why": "同腳註另有撐處，未改"
+      },
+      {
+        "finding": "living-person-negative 全民電通判決",
+        "why": "來源僅序文與基金會，未改寫成『曾遭指控』，待查判決書"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/揆一.md",
+    "priority": 7,
+    "changed": 3,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^3] unreachable",
+        "why": "HTTP 500 未改"
+      },
+      {
+        "finding": "[^5] 富爾堡掣肘、出島年份 partial",
+        "why": "[^1] 另撐，未改"
+      },
+      {
+        "finding": "[^10] ugc 讀者評論",
+        "why": "撐史學判斷句，未動，建議日後換學術書評"
+      },
+      {
+        "finding": "書店/圖書館館藏頁來源層級",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/新井耕吉郎.md",
+    "priority": 7,
+    "changed": 3,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^2] unreachable（asahi）",
+        "why": "未改"
+      },
+      {
+        "finding": "[^3] 3000公頃/93%/陳為禎",
+        "why": "[^2] 另撐，未改"
+      },
+      {
+        "finding": "[^4] 許文龍/家族代表 partial",
+        "why": "[^1]附件有，未改"
+      },
+      {
+        "finding": "[^10] ugc 部落格",
+        "why": "文中已降級標示，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/末永仁.md",
+    "priority": 7,
+    "changed": 4,
+    "left": 5,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "[^4] [^7][^8][^9][^13] ugc-source",
+        "why": "撐一般事實句，不動"
+      },
+      {
+        "finding": "2012 許文龍贈胸像（正文、tw-timeline）去掉 [^5] 後僅剩 [^15]，[^15] 不撐此句",
+        "why": "年份散在多處，未改，請維護者查證"
+      },
+      {
+        "finding": "1937 砂拉越、結核、1927 升場長等",
+        "why": "未被抽查頁面撐住，但非 JSON 標記，未改"
+      },
+      {
+        "finding": "nippon 稱嘉義廳庶務課技工 vs 文中基層技師",
+        "why": "僅提示，未改"
+      },
+      {
+        "finding": "[^2][^12] 同網址兩條腳註",
+        "why": "JSON 未標，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/林洋港.md",
+    "priority": 7,
+    "changed": 5,
+    "left": 4,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "『司法像皇后的貞操，不容懷疑』[^10] 未確認含此句",
+        "why": "文中已標場合有出入，圖說不可動，未改，請核"
+      },
+      {
+        "finding": "[^6][^12] ugc-source",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "[^4] unreachable",
+        "why": "未改"
+      },
+      {
+        "finding": "『要在三個月內使鐵窗業蕭條』[^7] 頁面無",
+        "why": "JSON 未標明完整讀到，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/濱田彌兵衛.md",
+    "priority": 7,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 2,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^8] NYPL 目錄頁掛末次平藏具體史實",
+        "why": "JSON 只是推測、未實際驗證，未改"
+      },
+      {
+        "finding": "[^2]/[^11] PDF、[^9] 403",
+        "why": "unreachable，未改"
+      },
+      {
+        "finding": "貿易中斷約 4 年",
+        "why": "正文已並列兩說，備註"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/陳金獅.md",
+    "priority": 7,
+    "changed": 2,
+    "left": 4,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^6] unreachable",
+        "why": "逾時，未改"
+      },
+      {
+        "finding": "[^12] 七度獎金后、拜師、嫁其子頁面未載",
+        "why": "同腳註另撐他處、拿不準，未改"
+      },
+      {
+        "finding": "呂良煥 1959 轉職業 vs Open 官網 1955",
+        "why": "來源衝突，不在處置表，未改"
+      },
+      {
+        "finding": "[^6][^8] ugc-source",
+        "why": "一般事實句，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/馬雅各.md",
+    "priority": 7,
+    "changed": 2,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^5] unreachable",
+        "why": "未抓取"
+      },
+      {
+        "finding": "養成班 1869 vs 新使者 1870",
+        "why": "[^5] 無法核，兩邊未定，未改"
+      },
+      {
+        "finding": "[^1] 5/28、7/9 未見",
+        "why": "僅部分核，未改"
+      },
+      {
+        "finding": "[^16] ugc-source",
+        "why": "一般事實句"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/去日本化與再中國化.md",
+    "priority": 6,
+    "changed": 3,
+    "left": 5,
+    "spot_bad": 2,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^1] 12.6 萬、2.1%、恢復姓名未見",
+        "why": "書介頁，不確定完整讀取，未改（stat 卡與姓名段仍在）"
+      },
+      {
+        "finding": "[^3] unreachable（12 座／40 所）",
+        "why": "維護公告頁，未改"
+      },
+      {
+        "finding": "[^16] 魏建功設計意圖句",
+        "why": "文獻本身存在可撐，詮釋為作者論述，未動"
+      },
+      {
+        "finding": "1951 年教育部禁令句無腳註",
+        "why": "無腳註可處理，未動"
+      },
+      {
+        "finding": "[^14] 掛死亡人數句之說已被拿掉數字",
+        "why": "[^14] 仍留在陳儀去職敘述"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/三宅清子.md",
+    "priority": 6,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^3] unreachable",
+        "why": "403"
+      },
+      {
+        "finding": "[^10] Microsoft Forms 腳註",
+        "why": "一般事實句，記入待查"
+      },
+      {
+        "finding": "抄進筆記本",
+        "why": "可能是日文ノート，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/小川尚義.md",
+    "priority": 6,
+    "changed": 3,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "[^12] 陸森寶／南王／恩賜賞 not_found_in_page",
+        "why": "JSON 未註明頁面完整讀到，未改"
+      },
+      {
+        "finding": "語言數 12 vs 7",
+        "why": "全文未找到『7 個』字樣，未改"
+      },
+      {
+        "finding": "1930 教授 vs [^12] 1928 任教",
+        "why": "兩邊皆有來源但互相矛盾，無從對齊，未改"
+      },
+      {
+        "finding": "李壬癸稱先驅 未驗",
+        "why": "未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/比目魚的眼睛.md",
+    "priority": 6,
+    "changed": 0,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^11] not_found_in_page（後藤模式與直接同化政策比較；讓被統治者參與統治）",
+        "why": "JSON 未註明頁面完整讀到，且屬詮釋性比較而非數字/引語，未改，建議之後查證"
+      },
+      {
+        "finding": "[^15] unreachable",
+        "why": "檔案過大，未改"
+      },
+      {
+        "finding": "stat 16.9 萬 vs 17 萬",
+        "why": "正文已說明口徑，無需改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/蔡牽.md",
+    "priority": 6,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^3] partial 人數",
+        "why": "來源寫二萬餘人，文中維持「上萬」（相容），未再改"
+      },
+      {
+        "finding": "[^15][^14][^5][^6] ugc-source",
+        "why": "一般事實句不動，建議換學術來源；[^15] 網址尾多一個句點未動"
+      },
+      {
+        "finding": "[^2] unreachable",
+        "why": "HTTP 567，直接引語未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/許信良.md",
+    "priority": 6,
+    "changed": 3,
+    "left": 4,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^12] 授權說明頁",
+        "why": "撐的是影像授權句，合理，未動"
+      },
+      {
+        "finding": "[^7] Line Today",
+        "why": "無法辨識為自序來源，未核"
+      },
+      {
+        "finding": "判刑 10 年",
+        "why": "[^4] 未見，但別處亦有且 [^8] 未核，保留"
+      },
+      {
+        "finding": "1993 辭職由施明德接任等",
+        "why": "本批無證據，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/郭廷亮.md",
+    "priority": 6,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^1] unreachable",
+        "why": "403，未改"
+      },
+      {
+        "finding": "[^3] 保證書 not_found_in_page",
+        "why": "頁面可能截斷，不確定完整讀到，未改"
+      },
+      {
+        "finding": "受牽連 300多/入獄 108 人",
+        "why": "文中已說明口徑不一"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/郭雪湖.md",
+    "priority": 6,
+    "changed": 0,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "五百圓買兩棟樓 not_found_in_page ([^1][^4][^8])",
+        "why": "[^4] PDF 抓不到、[^8] 未查，不確定完整讀到，句子已有「據說」，未改"
+      },
+      {
+        "finding": "[^4] unreachable",
+        "why": "PDF 超過上限"
+      },
+      {
+        "finding": "〈圓山附近〉與〈南街殷賑〉尺寸疑似互相套用",
+        "why": "未能證實，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/鄭經.md",
+    "priority": 6,
+    "changed": 4,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "叔父鄭襲 vs 弟弟鄭襲",
+        "why": "鄭成功之弟即鄭經叔父，兩處並不矛盾；[^4] 頁面稱 fifth son 與之不同，未改"
+      },
+      {
+        "finding": "「嗣封世子」自稱 [^1] 頁面未見（兩處）",
+        "why": "一處已標明來自英文條目，未改"
+      },
+      {
+        "finding": "[^5][^11] ugc 論壇",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "[^8] 左學右廟時期略有出入",
+        "why": "supports，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/陳定南.md",
+    "priority": 6,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^11]/[^2] ftvnews unreachable（2005 呂國華 12 萬 1463 票等）",
+        "why": "403，未改"
+      },
+      {
+        "finding": "千古罪人、30 元、呂國華",
+        "why": "頁面無但標號含其他腳註，不確定，未改"
+      },
+      {
+        "finding": "同網址重複腳註 [^1][^4]、[^3][^5]、[^2][^11]",
+        "why": "標題相同，描述各自對應不同面向，未併"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/陶德.md",
+    "priority": 6,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] unreachable",
+        "why": "403"
+      },
+      {
+        "finding": "[^5][^8][^14] ugc-source",
+        "why": "一般事實句不動；[^5] 撐破產與書信，來源不明但無法逐核，記錄"
+      },
+      {
+        "finding": "[^6] Google 圖書跳轉",
+        "why": "無法定位頁碼，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/顏思齊.md",
+    "priority": 6,
+    "changed": 3,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] unreachable（academia.edu）",
+        "why": "需登入"
+      },
+      {
+        "finding": "[^14] ugc-source 宗親刊物",
+        "why": "文章已標為傳說，不動"
+      },
+      {
+        "finding": "1812 改名朝天宮",
+        "why": "未核，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/顏水龍.md",
+    "priority": 6,
+    "changed": 3,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "[^3] ugc-source/旅遊整理站",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "[^9] 描述與展覽頁網址",
+        "why": "頁面未核，未改"
+      },
+      {
+        "finding": "[^2][^13] 書店頁撐事實",
+        "why": "未改"
+      },
+      {
+        "finding": "1933 到大阪 vs 來源任職 1932-1940",
+        "why": "不構成明確矛盾，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/麥克阿瑟.md",
+    "priority": 6,
+    "changed": 2,
+    "left": 4,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^10] partial 改名理由引述、1978 併入",
+        "why": "片段未見，拿不準，未改"
+      },
+      {
+        "finding": "1961/5/1 開工",
+        "why": "未全文確認"
+      },
+      {
+        "finding": "23.4 vs 22.65",
+        "why": "文章已並列說明"
+      },
+      {
+        "finding": "[^4][^14][^15] ugc-source",
+        "why": "撐定性，未動（可後續查）"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Politics/選舉補助款.md",
+    "priority": 6,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 3,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^3] 「三分之一歸中央黨部、三分之二歸候選人」頁面未見",
+        "why": "句子同掛[^2]（Taipei Times，本輪未抽查），拿不準未改"
+      },
+      {
+        "finding": "[^1] unreachable",
+        "why": "JS 頁面，未改"
+      },
+      {
+        "finding": "[^15] 1997年5%、2015年3.5%",
+        "why": "未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Politics/黨國.md",
+    "priority": 6,
+    "changed": 5,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^9]/[^10] unreachable（403）",
+        "why": "救國團判決數字與日期未改"
+      },
+      {
+        "finding": "1975塑建注意事項、學生每日行禮",
+        "why": "頁面未見但該句無腳註，未動"
+      },
+      {
+        "finding": "[^2] perlego 書商頁",
+        "why": "非原文，屬來源品質，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Art/布袋戲口白與產業.md",
+    "priority": 5,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 2,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^8] unreachable (404)",
+        "why": "未改，聖石傳說數字目前無已驗支撐"
+      },
+      {
+        "finding": "[^17] unreachable + link-desc-mismatch（網址為印尼ISI，描述寫文資局專刊）",
+        "why": "SSL錯誤無法驗證，未改"
+      },
+      {
+        "finding": "[^4] 博客來商品頁撐1973/1974年份",
+        "why": "未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/反攻大陸.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 2,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^7] 1972 年 7 月作戰計畫室裁撤未見",
+        "why": "[^4] 談國光作業室裁撤，不確定，未改（正文與 tw-versus 仍有 1972）"
+      },
+      {
+        "finding": "[^1] unreachable、[^10] 403",
+        "why": "未改；[^10] 與標語牆尺寸不相稱，留給維護者"
+      },
+      {
+        "finding": "number-drift 四十年／41 年／四十二年／四十三年",
+        "why": "各自有來源口徑，未動，建議之後統一"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/鄭經與英國東印度公司的商務條約.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 2,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] not_found 日期、十三條、三分之一、3%",
+        "action": "頁面為散文式、未註明全文讀畢，建議人工複核（約25處），未改"
+      },
+      {
+        "finding": "[^14] docsbay ugc、every year vs 初步協議",
+        "action": "未改"
+      },
+      {
+        "finding": "[^9][^1] unreachable",
+        "action": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/呂泉生.md",
+    "priority": 5,
+    "changed": 4,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^11] ugc-source 部落格",
+        "why": "僅作退休年份對照，一般事實，未改"
+      },
+      {
+        "finding": "[^4] link-desc-mismatch 未驗",
+        "why": "JSON 為未驗，未改；仍掛在末段結論句"
+      },
+      {
+        "finding": "榮星甄選標準『孩子要健康…』掛 [^2][^8] 未驗",
+        "why": "JSON 為未驗，且文中無引號，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/廖文毅.md",
+    "priority": 5,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^12] unreachable",
+        "why": "403，未改"
+      },
+      {
+        "finding": "[^13] 騰訊轉載 ugc",
+        "why": "撐聯合國請願要求（歷史事實句），依規則不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/張照堂.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] 1974告別展、V-10",
+        "why": "V-10另有[^7][^10]；1974 無他證，未動，待查"
+      },
+      {
+        "finding": "[^1] 1998副主席、1997任教 partial",
+        "why": "其他腳註可能撐，未改"
+      },
+      {
+        "finding": "[^10] 結尾句點網址",
+        "why": "實測可開（200），內容撐V-10，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/戴仁壽.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^5] unreachable（維護頁）",
+        "why": "676頁/40章未能核實，未改"
+      },
+      {
+        "finding": "死因盲腸炎 vs peritonitis",
+        "why": "扶輪另撐，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/李慶雲.md",
+    "priority": 5,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 3,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^2] unreachable",
+        "why": "空白頁，未改"
+      },
+      {
+        "finding": "[^4]『出席』未逐字確認",
+        "why": "partial 但非高風險，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/李淑德.md",
+    "priority": 5,
+    "changed": 1,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 2,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^8] [^4] unreachable",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/林媽利.md",
+    "priority": 5,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^7] 葛瑪蘭族唾液採集倫理糾正（第四節整段，在世者負面）",
+        "why": "頁面無，但 JSON 未註明頁面完整讀到，且整段刪除超出降階範圍，未改；建議維護者優先查證，無來源則刪或改為『曾遭指控』並補出處"
+      },
+      {
+        "finding": "[^2]『行政院長賴清德』頁面未見姓名，原文有『慈濟』二字被略",
+        "why": "supports 判定，未改"
+      },
+      {
+        "finding": "85% 爭議 living-person-negative",
+        "why": "來源為可靠學術媒體、雙方並列，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/林宗源.md",
+    "priority": 5,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^1] 年鑑 PDF unreachable",
+        "why": "未驗，未改"
+      },
+      {
+        "finding": "正文『年鑑記…享耆壽 90 歲』",
+        "why": "明確歸屬年鑑，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/石川欽一郎.md",
+    "priority": 5,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^3] unreachable（紫瀾會日期、146 幅、領事等）",
+        "why": "檔案過大，未改"
+      },
+      {
+        "finding": "[^4]/[^12] 二手整理中英同篇",
+        "why": "一般事實句，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/胡勝川.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^2] 搜尋結果頁仍撐 74 歲/合歡山整段",
+        "why": "網頁內容無法直接核，未拿掉標號，建議之後換成單篇報導"
+      },
+      {
+        "finding": "[^5] unreachable",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/謝國城.md",
+    "priority": 5,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^10] catbox PDF ugc",
+        "why": "一般事實句不動；1976 放棄主辦等仍由其撐"
+      },
+      {
+        "finding": "夜間照明/免稅是否由 [^2] 撐",
+        "why": "未核，句子保留"
+      },
+      {
+        "finding": "[^8] 在美國外交電文句仍存",
+        "why": "未列入發現，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/鍾浩東.md",
+    "priority": 5,
+    "changed": 0,
+    "left": 3,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^8] Taipei Times 描述未驗證",
+        "why": "未查，不改"
+      },
+      {
+        "finding": "返台年份 1945（客委會）vs 1946 年 4 月",
+        "why": "文中前後一致，是來源之間差異，無來源可判，未改"
+      },
+      {
+        "finding": "蔣碧玉活到 1995 年",
+        "why": "未查證，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/陳拱北.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^13] 404",
+        "why": "unreachable，未改"
+      },
+      {
+        "finding": "全國學童 21.6%→4.3% 與實驗區男性 21.6%",
+        "why": "可能原文如此，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/陳永華.md",
+    "priority": 5,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^10] 墓碑、1929、1953 not_found_in_page",
+        "why": "頁面疑為影片新聞，內文可能未抓到，未改"
+      },
+      {
+        "finding": "[^3] bang.cn ugc",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "1681、1683、留守六年等日期",
+        "why": "原本只靠站內腳註，但與全文一致且為常識性史實，保留"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/黃信介.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 3,
+    "spot_bad": 3,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "736/534 張、54 處、12 處無源",
+        "why": "頁面未讀全，未改"
+      },
+      {
+        "finding": "[^1] 129:97、110:93 票數頁面未載",
+        "why": "拿不準，未改"
+      },
+      {
+        "finding": "享壽 71（來源 72 虛歲）",
+        "why": "口徑差，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Politics/婦女保障名額.md",
+    "priority": 5,
+    "changed": 3,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 2,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^13] [^14] unreachable 403",
+        "why": "未改，[^14] 為票數倒置核心例，建議另查"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Economy/麥寮填出來的地.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^8] cw.com.tw unreachable",
+        "why": "403，未改"
+      },
+      {
+        "finding": "陳定南辯論 1987/12/13、1991 年 6/7/8 月等日期只剩站內文撐過",
+        "why": "日期非人數，未概括，交維護者"
+      },
+      {
+        "finding": "文末多段短段落重述前文疑湊字",
+        "why": "非逐字重複，未刪"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/二七部隊.md",
+    "priority": 4,
+    "changed": 7,
+    "left": 4,
+    "spot_bad": 3,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "「4000 人」英文資料說法無腳註",
+        "why": "已標「英文資料曾寫」，多處重述（策展筆記、rationale），未動，交後續查證"
+      },
+      {
+        "finding": "[^3] 稱退守埔里兩百多人、與文中「不到百人」不一致",
+        "why": "未補述，兩說並陳需新增內容"
+      },
+      {
+        "finding": "大事紀 3/4 vs 文中 3/6 成立日",
+        "why": "未改"
+      },
+      {
+        "finding": "[^5] 三項原則缺可靠來源",
+        "why": "文中已自承缺口，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/公學校.md",
+    "priority": 4,
+    "changed": 8,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 2,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "[^1][^2] unreachable",
+        "why": "逾時／403，未改"
+      },
+      {
+        "finding": "[^3] books.com.tw 書籍銷售頁",
+        "why": "[^4] VERSE 書摘同段並列，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/懲治叛亂條例.md",
+    "priority": 4,
+    "changed": 5,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] unreachable",
+        "why": "403，未改"
+      },
+      {
+        "finding": "[^4] ugc Threads",
+        "why": "撐一般事實句，不動"
+      },
+      {
+        "finding": "二條一手勢句改標[^3]",
+        "why": "[^3]仍是403，無法確認是否撐得住該句"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/新港文字的誕生.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^1] 學校在新港社",
+        "why": "頁面未明說，但同句另掛[^6]，description與時間軸沿用，未改"
+      },
+      {
+        "finding": "fabricated-quote 台灣教會評議會／不可墮胎（[^5][^8]）",
+        "why": "未逐核，未改"
+      },
+      {
+        "finding": "[^16] unreachable",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/新生訓導處.md",
+    "priority": 4,
+    "changed": 2,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^2] 網址括號未閉合",
+        "why": "不確定正確網址，未改"
+      },
+      {
+        "finding": "[^10] 十二人改判／七人無罪",
+        "why": "抓取未命中，未改"
+      },
+      {
+        "finding": "[^1] 逾千人／十一個中隊",
+        "why": "頁面未逐字核，文中已並列兩說，未改"
+      },
+      {
+        "finding": "[^17] not_found",
+        "why": "頁面抓不到，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/東寧宰相的治台藍圖.md",
+    "priority": 4,
+    "changed": 4,
+    "left": 3,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^2]獨撐的年份句（1674、1680、1681、1683 等）",
+        "why": "未改成概括，標號拿掉後這些年份暫無腳註，建議完整查核補來源"
+      },
+      {
+        "finding": "[^1] unreachable",
+        "why": "403，仍掛近三十處"
+      },
+      {
+        "finding": "[^13] Isle of Time",
+        "why": "只掛在介紹該卷冊的句子上，保留"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/武裝抗日.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^1] unreachable",
+        "why": "書店試閱頁，未改"
+      },
+      {
+        "finding": "噍吧哖死刑 865 vs 866",
+        "why": "[^3]撐865，沿用，未改"
+      },
+      {
+        "finding": "[^13] Isle of Time",
+        "why": "保留"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/皇民化運動.md",
+    "priority": 4,
+    "changed": 4,
+    "left": 3,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^8] unreachable 403",
+        "why": "未改，[^9] 已撐同組數字"
+      },
+      {
+        "finding": "[^11] Pixnet ugc",
+        "why": "一般事實句、數字吻合原典，不動"
+      },
+      {
+        "finding": "9,604／77,679／1.2% 仍留在 description、tw-stat 卡、時間軸、tw-bars、tw-versus",
+        "why": "這些區塊原本就無逐句腳註，來源行標『國語家庭研究整理』；連動改動範圍大，交維護者決定"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/郊商.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^1] unreachable 403",
+        "action": "1765年與家數未改"
+      },
+      {
+        "finding": "description 1765 vs rationale 1720s-1796 浮動",
+        "action": "來源 [^1] 無法驗證，未改"
+      },
+      {
+        "finding": "[^11] pixnet ugc",
+        "action": "內容屬實，一般事實句未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/雲林大屠殺.md",
+    "priority": 4,
+    "changed": 5,
+    "left": 4,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^4] partial 6000/10000/30000 各說未見於該頁",
+        "action": "整篇骨幹，未改，建議人工複核 [^8] 等來源"
+      },
+      {
+        "finding": "[^7][^9] ugc",
+        "action": "一般事實句未改"
+      },
+      {
+        "finding": "[^10][^11] 六輕連結",
+        "action": "支撐句本身，未改"
+      },
+      {
+        "finding": "高野七十餘庄 vs 55庄、300 vs 頁面700",
+        "action": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Nature/臺灣夜鷹.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 2,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^8][^10] unreachable",
+        "why": "未改"
+      },
+      {
+        "finding": "61% 與 48% 並列未說明口徑",
+        "why": "[^17] 未核，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/佐久間左馬太.md",
+    "priority": 4,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^9] not_found_in_page 2萬支、160次",
+        "why": "頁面可能被摘要，未改"
+      },
+      {
+        "finding": "正文11,000人、8,900人[^2]頁面無",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/兒玉源太郎.md",
+    "priority": 4,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 6,
+    "left_items": [
+      {
+        "finding": "ugc-source [^2][^8][^9] 個人部落格撐硬數字",
+        "why": "一般事實句不動；僅土地面積已改為來源值"
+      },
+      {
+        "finding": "處死 vs 處刑口徑（數千 vs 三萬二千）",
+        "why": "兩句各有來源（[^1]、[^8]），正文已標口徑需保留，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/吳濁流.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^1] 禁書 not_found",
+        "why": "JSON 未註明頁面完整讀到，未改"
+      },
+      {
+        "finding": "紅色的夢魘副標題掛 [^1] 未驗",
+        "why": "JSON 為未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/巴爾頓.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^4] 述職8/5、淡水館、9/4報告書 not_found",
+        "why": "頁面短傳未載，句子保留僅拿掉標號，細節待完整查核"
+      },
+      {
+        "finding": "瘧疾時間 1897 vs 1899 number-drift",
+        "why": "文中已並列水利署與台北時報兩種說法，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/後藤新平.md",
+    "priority": 4,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "財政自主 1904 not_found in [^3]",
+        "why": "[^1][^2] 另撐，未改"
+      },
+      {
+        "finding": "愛錢愛名怕死 無出處引語",
+        "why": "文中已明示不當原話，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/新渡戶稻造.md",
+    "priority": 4,
+    "changed": 6,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "午睡條件 [^2]",
+        "why": "[^5] 可能撐，未改"
+      },
+      {
+        "finding": "[^6] 稱殖產局長所研擬",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/施乾.md",
+    "priority": 4,
+    "changed": 5,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^10] ugc podcast",
+        "why": "一般事實句，未改"
+      },
+      {
+        "finding": "延伸閱讀無連結",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/李春生.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "辜顯榮前往基隆，頁面無",
+        "why": "同句另掛 [^6]，未驗，未改"
+      },
+      {
+        "finding": "受洗年份三說",
+        "why": "文中已揭露"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/林央敏.md",
+    "priority": 4,
+    "changed": 5,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^4] ugc-source",
+        "why": "個人部落格，與 [^2] 並列，未動"
+      },
+      {
+        "finding": "1987/7/29、32 歲未驗",
+        "why": "教材抽出文字無，非標記項"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/洪騰勝.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "living-person-negative 簽賭各節",
+        "why": "來源為台北時報、並列結構批判，風險低，不動"
+      },
+      {
+        "finding": "2013 10 月宣布 vs TT 僅稱 December",
+        "why": "備註，可接受"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/湯德章.md",
+    "priority": 4,
+    "changed": 0,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "圖說連結 湯德章律司.jpg vs frontmatter 湯德章律師.jpg",
+        "why": "屬圖片/圖說，依鐵律不動，交維護者確認檔名"
+      },
+      {
+        "finding": "延伸閱讀連到 taiwan.md 泛頁",
+        "why": "非腳註，僅備註"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/王秋華.md",
+    "priority": 4,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] 未見『1942 第一名』『父母希望她當作家』",
+        "why": "[^1] 同掛，可能由其支撐，未驗，未改"
+      },
+      {
+        "finding": "座位數 750/1500/1562、96 歲虛歲",
+        "why": "正文已並列說明，備註"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/王金河.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^4] 未見『謝緯每週四、數百台刀』",
+        "why": "同段另有 [^1] 支撐，未改"
+      },
+      {
+        "finding": "1962 全國好人好事等榮譽",
+        "why": "[^11] 頁面未列，未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/羅福星.md",
+    "priority": 4,
+    "changed": 0,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "覃怡輝為羅秋昭夫婿，只有 [^14] 支撐，句末同掛 [^2][^13]",
+        "why": "不屬降階類型，未改"
+      },
+      {
+        "finding": "[^3] 描述未驗證",
+        "why": "備註"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/翁明輝.md",
+    "priority": 4,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "stat 區塊 2017 年 44 國，出處未見於已查頁面",
+        "why": "[^5] 載 2012 年 35 國，2017 的 44 國未找到來源，未改，建議另查"
+      },
+      {
+        "finding": "共同發明說實際來源不明",
+        "why": "句子保留，由 [^1] 掛著，之後另查"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/謝獻臣.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "校史逝世日 2000-06-03 與褒揚令 5/16",
+        "why": "正文未寫逝世日，兩源衝突交維護者查"
+      },
+      {
+        "finding": "證書日期、8 個國家、17 年",
+        "why": "未核"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/趙金祁.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^9] not_found_in_page",
+        "why": "頁面只抓到標題，疑擷取不全，未改"
+      },
+      {
+        "finding": "1930 生年",
+        "why": "ERIC 履歷 1927，正文已並列，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/連日清.md",
+    "priority": 4,
+    "changed": 5,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "蚊種 28/29 口徑",
+        "why": "已標口徑，低風險"
+      },
+      {
+        "finding": "[^4] 仍用於聖多美數字等其他處",
+        "why": "頁面確有"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/郭芝苑.md",
+    "priority": 4,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "《初見的一日》vs 頁面《初見一日》",
+        "why": "歌名無來源可核，未改"
+      },
+      {
+        "finding": "[^11] 4/12 苑裡家中辭世日期地點",
+        "why": "頁面未見但屬次要，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/陳翠玉.md",
+    "priority": 4,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "WHO 顧問年份 1956–1977 vs 1959",
+        "why": "文中已並列兩說，未改"
+      },
+      {
+        "finding": "[^3] 彰化女高 PDF 未讀",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/雷震.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^5] 網域 ww.w.taiwancenter.com 異常",
+        "why": "撐大量生平，無法確認，未改"
+      },
+      {
+        "finding": "[^12] 書目頁撐墓碑自題",
+        "why": "未核"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/高木友枝.md",
+    "priority": 4,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^6] 仍掛在首位用霍亂血清治療句",
+        "why": "頁面（WAF 擋）無法讀，未動"
+      },
+      {
+        "finding": "fabricated-quote 為醫之前必先學為人、笑容滿面、自己變成傻瓜",
+        "why": "有掛腳註（Rotary PDF / nippon），無法逐一核，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/竹塹詩壇.md",
+    "priority": 3,
+    "changed": 4,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^6] 掛林占梅詩作句題材不符",
+        "why": "未驗，未改"
+      },
+      {
+        "finding": "[^2] 博客來書介未驗",
+        "why": "未改"
+      },
+      {
+        "finding": "[^1] 單一來源撐20餘處",
+        "why": "結構性，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/賽德克.md",
+    "priority": 3,
+    "changed": 5,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^9] 『5月6日』『痢疾瘧疾』不在本頁",
+        "why": "未註明頁面完整讀到，未改"
+      },
+      {
+        "finding": "[^1] 『第十四個』『4月23日』『石塚英藏去職』不在本頁",
+        "why": "未改"
+      },
+      {
+        "finding": "馬志翔為道澤群後裔（原唯一支撐為站內文）",
+        "why": "非數字，句子保留"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/長老教會.md",
+    "priority": 3,
+    "changed": 7,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 6,
+    "left_items": [
+      {
+        "finding": "[^9] 連結疑損壞（含???）",
+        "why": "原檔名遺失無法還原，未驗，4處標號保留"
+      },
+      {
+        "finding": "紅皮聖經沒收2200本",
+        "why": "[^8]移除後仍掛[^13]未驗，未改"
+      },
+      {
+        "finding": "[^11]、1277間教會統計",
+        "why": "Taiwan News未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/兩個降將的澎湖.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^1] Isle of Time 商業 App 撐全文約 35 處，頁面僅約 1500 字摘要 not_found",
+        "why": "頁面未完整讀到，且不補來源，未動"
+      },
+      {
+        "finding": "[^3] partial 1651／曾德未核到，被殺的還有子與姪",
+        "action_note": "",
+        "why": "文中寫父弟不算錯，未改"
+      },
+      {
+        "finding": "最後一節「降將一詞遮住了什麼」疑湊字",
+        "why": "非逐字重複，未刪"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/公地放領.md",
+    "priority": 3,
+    "changed": 5,
+    "left": 3,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "[^2] blogspot ugc 撐核心總量",
+        "why": "一般事實句不動；數字另有 [^3] Taiwan Today 近似"
+      },
+      {
+        "finding": "[^13] 女工論文撐三階段與佃農比例",
+        "why": "網址標題不符但描述貼合句子，未能核實，未動"
+      },
+      {
+        "finding": "1951–1976 vs [^3] 1951–1975",
+        "why": "哪個有來源撐無法判定，描述 [^3] 時已寫明 Taiwan Today 口徑，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/凱達格蘭.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^2] unreachable（撐約 10 處與伊能嘉矩引語）",
+        "why": "未逐條抓取，未改"
+      },
+      {
+        "finding": "[^14] accupass 售票頁撐 2025 年巴賽語課、一千多詞彙",
+        "why": "未動，交後續查證"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/原住民菁英的集體悲歌.md",
+    "priority": 3,
+    "changed": 4,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "杜孝生 17 年、武義德無期（掛 [^1][^2]）Isle 頁未見",
+        "why": "not_found 且未確認完整讀取，未改"
+      },
+      {
+        "finding": "[^3] UDN 個人部落格 ugc-source",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "「成為族人懷念他的象徵」仍掛 [^3]",
+        "why": "未驗證，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/受降與接收.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^1] not_found（歡迎籌備會、十組）",
+        "why": "未讀完整頁，不構成否定"
+      },
+      {
+        "finding": "[^2][^6] UDN 個人部落格 ugc-source",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "遣返 48 萬 vs [^6] 20+38 萬、一年內 vs 1946-11",
+        "why": "正文口徑一致且有 [^2] 撐，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/天馬茶房.md",
+    "priority": 3,
+    "changed": 5,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^6] 2011重開",
+        "why": "頁面無2011，但同句另掛[^5]，無法確認，未改"
+      },
+      {
+        "finding": "[^3] 1998/185巷口",
+        "why": "description、統計卡、時間軸仍保留1998與185巷口，只動了更具體的細節"
+      },
+      {
+        "finding": "tw-versus/碑位置 number-drift",
+        "why": "185巷口與189號前兩說已並列呈現，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/志願兵.md",
+    "priority": 3,
+    "changed": 6,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 5,
+    "left_items": [
+      {
+        "finding": "[^1][^3] ugc 個人部落格",
+        "why": "一般事實句，不動"
+      },
+      {
+        "finding": "[^2] unreachable",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/戴潮春.md",
+    "priority": 3,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^2] not_found 三百六十/林日成/洪欉",
+        "why": "頁面可能被截斷，未改"
+      },
+      {
+        "finding": "[^1] unreachable",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/治警事件.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3] 71人／近兩千／兩千五百 not_found",
+        "why": "頁面抓不到，來源可能在[^4]，未改"
+      },
+      {
+        "finding": "58人傳訊",
+        "why": "未改"
+      },
+      {
+        "finding": "[^13] Isle of Time",
+        "why": "保留"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/竹塹城的誕生.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^1] partial 440 丈、14.7 萬兩不在該頁",
+        "why": "同句另掛 [^2] 未核，未改"
+      },
+      {
+        "finding": "1827 奏請 vs 1826–1827 並列",
+        "why": "文內已 hedge，未改"
+      },
+      {
+        "finding": "[^14][^11][^7] 偏弱來源",
+        "why": "ugc，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/臺北公會堂.md",
+    "priority": 3,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 3,
+    "unreachable": 1,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^9] 中國時報 unreachable 403",
+        "why": "未改"
+      },
+      {
+        "finding": "[^7] 台灣光華 403",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/臺灣印刷史.md",
+    "priority": 3,
+    "changed": 1,
+    "left": 3,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "1885 年聚珍堂印出報紙，[^4] 頁面無 1885",
+        "why": "[^2] 同掛未核，未改"
+      },
+      {
+        "finding": "熱連結圖片 hard（L16、L70）",
+        "why": "image-health，不動圖片"
+      },
+      {
+        "finding": "frontmatter 缺 subcategory、featured，category 為小寫 history；全形分號 21>12",
+        "why": "結構性既有問題，featured 規定不動、subcategory 需維護者選，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/莎韻.md",
+    "priority": 3,
+    "changed": 8,
+    "left": 2,
+    "spot_bad": 3,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^4] unreachable 403",
+        "action": "未改"
+      },
+      {
+        "finding": "[^6] 校內刊物 ugc",
+        "action": "一般事實句未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/警備總部.md",
+    "priority": 3,
+    "changed": 5,
+    "left": 3,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^5] 陳水扁等律師名、3/18九天審判",
+        "action": "頁面未核，未改"
+      },
+      {
+        "finding": "[^12] 老兵身分與修女、榮民、退休教師名單",
+        "action": "頁面列舉與正文不全同，記錄待查"
+      },
+      {
+        "finding": "[^3][^4] 禁歌三項細節可能在 [^4]",
+        "action": "[^4] 未抽查，已依 [^3] 結果拿掉"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/軍法審判.md",
+    "priority": 3,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^4] unreachable 403",
+        "action": "未改"
+      },
+      {
+        "finding": "[^6] uptogo ugc",
+        "action": "一般事實句未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/郭懷一.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 3,
+    "spot_bad": 3,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^6] 259→2862里爾",
+        "action": "數字可能在 [^7]，未核，未改（timeline 與內文仍留）"
+      },
+      {
+        "finding": "[^2] not_found",
+        "action": "頁面疑動態載入，建議人工複核，未改"
+      },
+      {
+        "finding": "[^5] 120名士兵、死亡數",
+        "action": "未見但未判定，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/鹿窟事件.md",
+    "priority": 3,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^6] unreachable 陳柏銘代父道歉",
+        "why": "403，未改"
+      },
+      {
+        "finding": "[^8] ugc-source 部落格式站點",
+        "why": "輕度，一般敘述句不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/劉國軒.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "生年 1628/1629 與『約65歲』並列",
+        "why": "正文僅見 1628 與 1629 兩說並列且已標明，未找到『約65歲』字樣，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/唐景崧.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "ugc-source [^11][^14][^3]",
+        "why": "一般事實句，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/宋瑞樓.md",
+    "priority": 3,
+    "changed": 3,
+    "left": 1,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^8] 發表兩百餘篇學術論文 not_found",
+        "why": "全文未找到此句，無需改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/施照子.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^3] 原文只寫 After World War II，無 1945 年份",
+        "why": "supports 判定，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/松木幹一郎.md",
+    "priority": 3,
+    "changed": 3,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^8] 描述籠統",
+        "why": "無事實句風險，僅提示"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/蔡阿信.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^8] 是否真支撐麻醉段落",
+        "why": "網址未核，標號保留，建議之後查"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/金子昌太郎.md",
+    "priority": 3,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "統計卡「30 年｜在台灣糖業的時間」與「獻身 30 年」",
+        "why": "指在台糖業期間，與 1907–1937 一致，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Politics/黨產.md",
+    "priority": 3,
+    "changed": 0,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 0,
+    "left_items": [
+      {
+        "finding": "全部抽查 supports，無旗標",
+        "why": "無需修補；國發院32億與2026定讞年份頁面未見，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/故宮南院.md",
+    "priority": 2,
+    "changed": 0,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 0,
+    "left_items": [
+      {
+        "finding": "[^3] 林正儀引羅浮宮朗斯、龐畢度梅斯 not_found_in_page",
+        "why": "JSON未註明頁面完整讀到，未改"
+      },
+      {
+        "finding": "三萬六千多片鑄鋁圓盤、147顆隔震器未驗",
+        "why": "同句另掛未驗腳註，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/神社與國家神道.md",
+    "priority": 2,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^11] 單一書介頁撐13處以上",
+        "why": "結構性問題，未改"
+      },
+      {
+        "finding": "[^4] 1985年拆除細節未驗",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/臺南孔廟.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "36名佾生為六佾推算，[^1]頁面未明載",
+        "why": "六行六列=36，與概覽一致，未改"
+      },
+      {
+        "finding": "『籩豆十、六佾』『9,007平方公尺、十五棟』",
+        "why": "同句另掛腳註未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/賽夏.md",
+    "priority": 2,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^14] not_found_in_page（JS動態頁）",
+        "why": "判定為不可讀性質，未改"
+      },
+      {
+        "finding": "[^3] 6天5夜、農曆十月中旬、十年大祭 not_found",
+        "why": "同句另掛[^4]未驗，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/邵族.md",
+    "priority": 2,
+    "changed": 0,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^8] ugc-source 個人部落格",
+        "why": "一般事實句，依規則不動"
+      },
+      {
+        "finding": "[^3][^7] 旅遊商業站",
+        "why": "數字已驗，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Culture/馬賽.md",
+    "priority": 2,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "段尾七連腳註堆疊（[^10][^11][^12]不能撐具名判斷）",
+        "why": "規則表無對應處置，未改"
+      },
+      {
+        "finding": "胡安・洛杉磯1636至1642 not_found",
+        "why": "JSON註明不判定"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/三藩之亂與鄭經西征.md",
+    "priority": 2,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^1] 尚可喜請退、吳耿上疏試探細節未逐字核到",
+        "why": "頁面僅確認 1673 起事，屬常識性史事，未動"
+      },
+      {
+        "finding": "六官制度、黃芳度被車裂、海澄 7/28、鄭克臧被殺等段無腳註",
+        "why": "不補來源，交後續查證"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/佃農.md",
+    "priority": 2,
+    "changed": 6,
+    "left": 1,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^9] 同腳註撐其他多處",
+        "why": "其餘句子未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/匪徒刑罰令.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "[^5] blogspot ugc-source",
+        "why": "撐一般事實句，依規則不動"
+      },
+      {
+        "finding": "[^3] 來源為 vercel.app 自架站",
+        "why": "頁面撐核心數字，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/南進.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "空襲死亡 5,582／高雄 1,662／投彈 2559.2 噸現無腳註",
+        "why": "頁面未見，僅拿掉標號，數字本身未刪，建議之後補檔案來源或概括"
+      },
+      {
+        "finding": "[^5] 天下獨立評論 blog ugc-source",
+        "why": "一般事實句，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/和平醫院.md",
+    "priority": 2,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^2] 遷至「廣州街、中華路一帶」vs 中華路二段33號",
+        "why": "兩邊無明確證據誰對，未改"
+      },
+      {
+        "finding": "[^7][^10][^14] 非官方二手網站撐人名",
+        "why": "文中已自標二手，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/報禁與黨禁.md",
+    "priority": 2,
+    "changed": 0,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "施行細則 1951 vs 1952、37 年 vs 36 年",
+        "why": "兩來源各自撐，段落已標出處（黃順星／林淇瀁），未改"
+      },
+      {
+        "finding": "標題「三十八年」口徑為戒嚴長度",
+        "why": "標題與 stat 卡自洽，未改，留給維護者決定"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/墾首與番契.md",
+    "priority": 2,
+    "changed": 5,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^5] partial（張達京、割地換水未見）仍掛於 72/76/84/109",
+        "why": "通事樞紐大致相近，且多與 [^3] 並列，未動"
+      },
+      {
+        "finding": "「道卡斯族一百七十五件契字」無腳註",
+        "why": "無標號可處理，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/戰時動員.md",
+    "priority": 2,
+    "changed": 0,
+    "left": 2,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "fabricated-quote 死亡率『朝鮮出身者約9%』『1990年數字30,306人』",
+        "why": "未能核對，也無證據顯示與來源相反，不改（rationale已並列說明）"
+      },
+      {
+        "finding": "[^1] 蘭陽博物館網址格式",
+        "why": "未驗證，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/漢人移墾與原住民關係.md",
+    "priority": 2,
+    "changed": 2,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^4] 未見『減四留六』",
+        "why": "[^5] 同掛，未核，未改"
+      },
+      {
+        "finding": "[^14] 論文目錄摘要頁偏弱",
+        "why": "撐的是概括句，未動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/羅漢腳渡海血淚.md",
+    "priority": 2,
+    "changed": 3,
+    "left": 1,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^12] unreachable 403 與 ugc 部落格",
+        "why": "未改，歌詞與船銀數字待查"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/耕者有其田.md",
+    "priority": 2,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^1] partial 106,049 戶、139,249 公頃、四家公營事業不在該頁",
+        "why": "同句另掛 [^5][^8] 未核，未改"
+      },
+      {
+        "finding": "[^13][^8] 預覽站／同系敘事站",
+        "why": "非 taiwan.md，記錄不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/臺灣總督府.md",
+    "priority": 2,
+    "changed": 3,
+    "left": 2,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^3][^12] ugc-source (edgechat/edgepedia)",
+        "action": "一般事實句，未改"
+      },
+      {
+        "finding": "[^1][^8] supports",
+        "action": "無需改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/鄭經的改革.md",
+    "priority": 2,
+    "changed": 5,
+    "left": 2,
+    "spot_bad": 3,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^3] not_found 陳永華生年、曬鹽、走私、保甲",
+        "action": "頁面可能僅摘要，不判定，未改，建議人工複核（約17處）"
+      },
+      {
+        "finding": "number-drift 十九年 vs 二十一年",
+        "action": "在位/政權存續兩口徑，無硬矛盾，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/體制內的獨立宣言.md",
+    "priority": 2,
+    "changed": 4,
+    "left": 2,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 4,
+    "left_items": [
+      {
+        "finding": "[^5] partial 特赦、1992返台、21.13%",
+        "action": "可能在 [^9][^12]，未核，未改"
+      },
+      {
+        "finding": "number-drift",
+        "action": "無硬矛盾"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/高中六號.md",
+    "priority": 2,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 1,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^6] unreachable 全勤獎金約200元",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Music/那卡西.md",
+    "priority": 2,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^6] unreachable 賴錦華直接引語",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Music/電子花車.md",
+    "priority": 2,
+    "changed": 0,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 0,
+    "left_items": [
+      {
+        "finding": "[^9] unreachable 沈昭良引語",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Nature/諸羅樹蛙.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^1] unreachable 914隻",
+        "why": "404，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/People/余清芳.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 0,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": []
+  },
+  {
+    "file": "knowledge/People/劉永福.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 0,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 0,
+    "left_items": []
+  },
+  {
+    "file": "knowledge/Society/毒品.md",
+    "priority": 2,
+    "changed": 1,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 1,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^22] unreachable",
+        "why": "403，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/八堡圳.md",
+    "priority": 1,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 2,
+    "left_items": [
+      {
+        "finding": "平埔族聚落退縮、遷埔里無腳註（推論）",
+        "why": "未動，交後續查證"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/澎湖七一三事件.md",
+    "priority": 1,
+    "changed": 0,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 0,
+    "left_items": [
+      {
+        "finding": "JSON 無 flags，抽查皆 supports",
+        "why": "無需修補"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/History/納入清帝國.md",
+    "priority": 1,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 3,
+    "left_items": [
+      {
+        "finding": "[^14][^12][^4][^6] ugc 偏弱",
+        "why": "一般事實句，不動"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Lifestyle/機車待轉區.md",
+    "priority": 1,
+    "changed": 1,
+    "left": 1,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "「騎上禁行機車44年」頁面無44年",
+        "why": "可能為推算，未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Technology/護國神山.md",
+    "priority": 1,
+    "changed": 2,
+    "left": 1,
+    "spot_bad": 2,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": [
+      {
+        "finding": "[^12]「聯合早報也報導」未驗",
+        "why": "未改"
+      }
+    ]
+  },
+  {
+    "file": "knowledge/Economy/戰後初期的經濟危機.md",
+    "priority": 0,
+    "changed": 2,
+    "left": 0,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": []
+  },
+  {
+    "file": "knowledge/History/動員戡亂時期.md",
+    "priority": 0,
+    "changed": 1,
+    "left": 0,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 0,
+    "left_items": []
+  },
+  {
+    "file": "knowledge/History/臺北鐵道飯店.md",
+    "priority": 0,
+    "changed": 1,
+    "left": 0,
+    "spot_bad": 0,
+    "unreachable": 0,
+    "flags": 0,
+    "left_items": []
+  },
+  {
+    "file": "knowledge/History/黨外運動.md",
+    "priority": 0,
+    "changed": 2,
+    "left": 0,
+    "spot_bad": 1,
+    "unreachable": 0,
+    "flags": 1,
+    "left_items": []
+  }
+]

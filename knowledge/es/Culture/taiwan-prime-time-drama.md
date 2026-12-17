@@ -1,10 +1,16 @@
 ---
-title: 'Programas de las ocho: un encendedor y el culto a la nostalgia en los salones de Taiwán'
-description: 'De los melodramas de Qiong Yao en los 90 a los memes de "Pili Huo" en los 2000, los programas de las ocho son más que ruido de fondo; son un milagro industrial sincronizado con la realidad.'
+title: 'Telenovelas de las ocho: un fósforo encendió el culto y la nostalgia en los salones de Taiwán'
+description: 'En 2003, la frase de Qin Yang en ''Taiwan Thunderbolt'', "te daré un bidón de gasolina y un fósforo", prendió fuego a toda la isla y convirtió a las telenovelas producidas y emitidas simultáneamente en un fenómeno. Con un coste de producción por episodio de entre NT$1.3 millones y NT$1.5 millones, muy inferior al de los dramas coreanos, lograron alcanzar audiencias superiores al 15%. El equipo trabajaba con cuatro o cinco cámaras para producir de 2 a 3 horas de contenido diario, permitiendo reescribir la trama en menos de 48 horas si la audiencia no cumplía las expectativas. Escenas como el "puño naranja explosivo" de Lei Hong o el "Michael volador" se han convertido en memes intergeneracionales en la era de las redes sociales; en años recientes, su audiencia suele oscilar entre el 2% y el 4%.'
 date: 2026-07-25
 category: 'Culture'
 tags:
-  ['Cine y TV', 'cultura popular', 'taiwanés', 'memes', 'observación social']
+  [
+    'cine y televisión',
+    'cultura popular',
+    'taiwanés',
+    'memes',
+    'observación social',
+  ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +19,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/八點檔.md'
-sourceCommitSha: 'e2e11f405'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:22e3e267ff9a4757'
 sourceBodyHash: 'sha256:9b9e8a536b91f801'
-translatedAt: '2026-11-03T04:50:26+08:00'
+translatedAt: '2026-12-17T03:27:29.767935+00:00'
 ---
 
 > **Resumen en treinta segundos**: Los programas de las ocho representan la compañía más constante en la historia de la televisión de Taiwán. Su núcleo es una industrialización extrema de "rodaje y emisión simultánea", permitiendo que la trama ficticia respire al unísono con la actualidad real. Este "centro de fabricación" de bajo coste, con un presupuesto de apenas una octava parte del de los dramas coreanos, ha evolucionado en la era de las redes sociales hacia un fenómeno de "culto y memes" gracias a su enorme flexibilidad narrativa y contenido audaz. Desde el "puño de la naranja explotada" hasta el "Michael volador", estos programas no solo son el ruido de fondo en los salones de las generaciones mayores, sino también una base de datos esencial para que las nuevas generaciones desconstruyan y jueguen con la identidad cultural taiwanesa.

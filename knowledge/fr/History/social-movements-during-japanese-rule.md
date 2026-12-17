@@ -1,34 +1,34 @@
 ---
-title: "Les mouvements sociaux à Taïwan sous l'ère coloniale japonaise"
-description: "Dans les dossiers de surveillance de la police impériale se cache une carte de la résistance taïwanaise. Dans les années 1920, pétitions parlementaires, associations paysannes et parti clandestin : trois fronts s''embrasent simultanément, mais se retournent les uns contre les autres."
+title: 'Mouvements sociaux à Taïwan sous la colonisation japonaise'
+description: "Le 30 janvier 1921, Lin Hsien-tang, à la tête de 178 personnes, adresse une pétition au Parlement impérial japonais pour la création d'un parlement taïwanais. Le 17 octobre de la même année, l'Association culturelle de Taïwan est fondée, avec Chiang Wei-shui comme secrétaire général. Le 10 juillet 1927, le Parti populaire de Taïwan est fondé, devenant le premier parti politique des Taïwanais sous la domination japonaise. En 1925, lors de l'incident des cultivateurs de canne d'Erlin, 93 personnes sont arrêtées. En 1926, l'Union des paysans de Taïwan est fondée, atteignant 24 100 membres à son apogée. En 1928, le Parti communiste de Taïwan est fondé à Shanghai. Les 15 pétitions au parlement échouent toutes ; trois courants s'embrasent simultanément, mais se font aussi concurrence mutuellement. En 1931, Chiang Wei-shui décède."
 date: 2026-04-27
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民地史'
 tags:
   [
     'Histoire',
-    'Période coloniale japonaise',
+    'Période de la colonisation japonaise',
     'Mouvements sociaux',
     'Chiang Wei-shui',
     'Lin Hsien-tang',
     'Démocratisation',
     'Colonie',
   ]
+subcategory: '殖民地史'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-06-12T00:53:05+08:00'
+translatedAt: '2026-12-17T03:08:01.666809+00:00'
 ---
 
 # Les mouvements sociaux à Taïwan sous l'ère coloniale japonaise

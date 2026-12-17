@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Industrial Transformation and Upgrading: From Manufacturing Powerhouse to Innovation Powerhouse"
-description: "Taiwan's industrial structure has shifted from labor-intensive to knowledge-intensive, with policies such as the 5+2 Industrial Innovation Plan and the Six Core Strategic Industries advancing the upgrading of traditional manufacturing and the development of emerging industries."
+title: "Taiwan's Industrial Transformation and Upgrading: From Manufacturing Giant to Innovation Powerhouse"
+description: "Post-war Taiwan has transitioned from an agrarian society to a knowledge-based economy: receiving approximately US$1.5 billion in American aid between 1950 and 1965, establishing the world's first export processing zone (Kaohsiung Export Processing Zone) in 1966, promoting the Ten Major Construction Projects from 1974 to 1979, founding the Hsinchu Science Park in 1980, and establishing TSMC in 1987. In 2016, the government launched the 5+2 Innovative Industries Program, followed by the proposal of six core strategic industries in 2020. As of 2024, TSMC's global foundry market share exceeds 60%, and MediaTek's mobile chip market share exceeds 30%; furthermore, the government has set a target for R&D expenditure to reach 4% of GDP by 2030."
 date: 2026-03-19
 category: 'Economy'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Transformation and Upgrading',
     'Innovation',
     'Manufacturing',
-    'High Technology',
+    'High-Tech',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Economy/台灣產業轉型升級.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:d25d9026ab841b3f'
 sourceBodyHash: 'sha256:ebbc94611dc1b8f9'
-translatedAt: '2026-11-19T09:45:11.496739+00:00'
+translatedAt: '2026-12-17T03:00:39.175806+00:00'
 ---
 
 # Taiwan's Industrial Transformation and Upgrading: From Manufacturing Powerhouse to Innovation Powerhouse

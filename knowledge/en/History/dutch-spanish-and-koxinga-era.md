@@ -1,10 +1,8 @@
 ---
-title: 'The Dutch, Spanish, and Ming-Zheng Period'
-description: "From the Dutch establishment of Fort Zeelandia in Tainan in 1624 to Shi Lang's landing in Penghu in 1683: sixty years in which Taiwan was written into the map of world trade, and the story of four successive regimes"
+title: 'Dutch-Spanish-Ming-Zheng Period'
+description: 'In 1624, the Dutch East India Company built Fort Zeelandia at Tayouan in Tainan; in 1626, the Spanish entered Keelung and Tamsui, but were defeated by the Dutch in 1642. In 1662, Koxinga defeated the Dutch governor Coyett and established the Kingdom of Tungning, which lasted 21 years under three leaders — Koxinga, Zheng Jing, and Zheng Keshuang. In 1683, Shi Lang captured Penghu, and the Zheng regime surrendered to the Qing. Over sixty years, four regimes succeeded one another; the Han Chinese population grew from about 100,000 during the Dutch period to about 200,000 during the Ming-Zheng period, and Taiwan was drawn into the global maritime trade network.'
 date: 2026-03-17
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     'History',
@@ -17,15 +15,18 @@ tags:
     'Kingdom of Tungning',
     'Fort Zeelandia',
   ]
-readingTime: 10
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+created: 2026-03-17
+readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-05-17T06:08:00Z'
+translatedAt: '2026-12-17T03:18:44.936132+00:00'
 ---
 
 # The Dutch, Spanish, and Ming-Zheng Period

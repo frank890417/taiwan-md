@@ -1,6 +1,6 @@
 ---
 title: 'Histoire du mouvement environnemental à Taïwan'
-description: "L'évolution des mouvements environnementaux à Taïwan, de la lutte anti-pollution des années 1980 aux récentes campagnes de réduction du plastique, témoignant de l'éveil de la conscience écologique et du processus de démocratisation."
+description: "En 1982, des étudiants de l'Université nationale de Taïwan se sont opposés à l'implantation d'une usine DuPont à Lukang, marquant le début du mouvement environnemental taïwanais ; en 1986, l'incident des huîtres vertes a révélé la pollution aux métaux lourds sur la côte de Tainan ; en 1987, l'Alliance pour la protection de l'environnement a été fondée ; en 1988, la grande marche « J'aime Taïwan et je suis contre le nucléaire » a attiré des dizaines de milliers de personnes. En 2000, la marée noire du cargo Amas a gravement endommagé les eaux de Kenting ; en 2018, le gouvernement a mis en œuvre une restriction sur l'usage du plastique ; depuis 2021, les chaînes de cafés ont interdit les pailles en plastique. Les eaux taïwanaises abritent 32 espèces de cétacés, et environ 14 000 tonnes de déchets sont collectées chaque année sur les côtes. Le mouvement est passé d'un mode de protestation à un mode de plaidoyer politique et de surveillance."
 date: 2026-03-20
 category: 'Nature'
 tags:
@@ -9,7 +9,7 @@ tags:
     "protection de l'environnement",
     'mouvement social',
     'mouvement anti-nucléaire',
-    'pollution atmosphérique',
+    "pollution de l'air",
     'protection marine',
   ]
 subcategory: '保育與環境'
@@ -17,17 +17,17 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
 image: '/article-images/nature/anti-nuclear-march-pregnant-mothers-1995.webp'
 imageCredit: '陳裕琪 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:1995.9.3_%E5%85%A8%E5%9C%8B%E5%8F%8D%E6%A0%B8%E5%A4%A7%E9%81%8A%E8%A1%8C_%E5%A4%A7%E8%82%9A%E5%AD%90%E9%9A%8A.jpg'
+readingTime: 12
+curation: 'incubating'
 translatedFrom: 'Nature/台灣環境運動史.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:cbbf72d4561854f5'
 sourceBodyHash: 'sha256:3fd7536d13ffa312'
-translatedAt: '2026-11-04T14:27:05.242381+00:00'
+translatedAt: '2026-12-17T03:23:43.485415+00:00'
 ---
 
 # Histoire du mouvement environnemental à Taïvan

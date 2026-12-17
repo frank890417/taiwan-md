@@ -1,15 +1,15 @@
 ---
-title: "L'industrie des machines-outils à Taïwan"
-description: "De la Vallée d'Or du mont Dadu au salon TMTS 2026 : la résilience, les effondrements et les renaissances de l'industrie des machines-outils taïwanaise — et pourquoi la chute de la 5e à la 7e place mondiale en 2024 révèle une anxiété structurelle profonde."
+title: "L'industrie taïwanaise des machines-outils"
+description: "La « Vallée d'Or », située à environ 60 km de la montagne Dadu à Taichung, regroupe 1 500 fabricants de machines de précision et des dizaines de milliers de fournisseurs, constituant le cluster de machines de précision ayant la valeur ajoutée par unité de surface la plus élevée au monde. En 1954, Taichung Machinery a commencé avec des décortiqueuses de riz ; après une restructuration suite à une dette de NT$6,7 milliards en 1998, l'entreprise s'est redressée en 2013. Le groupe Yuya s'est imposé comme le troisième plus grand fabricant mondial de machines-outils grâce à ses acquisitions. Un rapport du ministère de l'Économie de 2024 indique que les exportations taïwanaises de machines-outils sont passées de la 5e à la 7e place mondiale. En 2026, le TMTS abordera le thème de la fabrication durable grâce à l'IA, alors que le secteur fait toujours face à la dépréciation du yen et à la concurrence à bas prix de la Chine."
 date: 2026-04-11
 category: 'Economy'
 tags:
   [
     'machines-outils',
-    'mécanique de précision',
-    'mont Dadu',
+    'machines de précision',
+    'montagne Dadu',
     'Taichung',
-    'industrie manufacturière',
+    'secteur manufacturier',
     'TMTS',
     'cluster industriel',
     '2026',
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T11:39:06.631911+00:00'
+translatedAt: '2026-12-17T03:33:55.718566+00:00'
 ---
 
 # L'industrie des machines-outils à Taïwan

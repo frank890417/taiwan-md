@@ -1,16 +1,16 @@
 ---
-title: 'Desenvolvimento da modernização da agricultura em Taiwan'
-description: 'Explora o processo de transformação da agricultura tradicional baseada no trabalho manual em uma agricultura moderna e refinada em Taiwan, incluindo a agricultura orgânica, a regeneração rural e os modelos inovadores de turismo agrícola'
+title: 'Desenvolvimento da modernização da agricultura de Taiwan'
+description: 'Durante o período de domínio japonês, obras hidráulicas como o Canal Chianan e a criação do arroz Ponlai lançaram as bases. Após a guerra, a reforma agrária transformou arrendatários em proprietários cultivadores. A partir dos anos 1980, caminhou-se para uma agricultura de precisão; em 2009, o Yuan Executivo aprovou o Plano de Excelência Saudável da Agricultura de Precisão; em 2007, quando o sistema de certificação orgânica entrou em vigor, ocupava apenas 0,24% da área cultivada; no final de 2025, atingiu 21.871 hectares, representando 2,81% da área cultivada, somando à agricultura amiga do ambiente totaliza 3,67%. Em 2010, implementou-se a revitalização rural, e a agricultura de lazer e a agricultura inteligente se desenvolveram sucessivamente; Taiwan responde ao êxodo de mão de obra rural pós-industrialização com a sofisticação da pequena agricultura.'
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'agricultura',
-    'agricultura refinada',
-    'agricultura orgânica',
-    'regeneração rural',
-    'turismo agrícola',
-    'modernização',
+    'Agricultura',
+    'Agricultura de precisão',
+    'Agricultura orgânica',
+    'Revitalização rural',
+    'Agricultura de lazer',
+    'Modernização',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-18T12:43:52.250578+00:00'
+translatedAt: '2026-12-17T03:02:34.691831+00:00'
 ---
 
 # Desenvolvimento da modernização da agricultura em Taiwan

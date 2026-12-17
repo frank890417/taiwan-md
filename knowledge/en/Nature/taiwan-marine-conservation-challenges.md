@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Marine Conservation: Why a System Built Over 30 Years Could Not Save a Coral Bleaching Event'
-description: "In 2020, Taiwan's waters experienced the largest coral bleaching event in history. From Xiaoliuqiu to Dongsha Atoll, even corals within protected areas died in the heat. What problems does this expose?"
+title: "Taiwan's Marine Conservation: Why Can't a System Built Over 30 Years Save Corals from Bleaching?"
+description: "In the summer of 2020, Taiwan experienced its largest-scale coral bleaching on record, marking the first time in 56 years that no typhoons made landfall. Research teams recorded 28,250 corals across 62 monitoring sites, with 52% under thermal stress; Xiaoliuqiu is expected to lose 55% of its coral. The Ocean Affairs Council was established on April 28, 2018, and Dongsha Atoll National Park was founded in 2007. Marine debris density on Taiwan's west coast reaches 102 kg per square kilometer; a 2024 drone survey in Xiaoliuqiu recorded an average of 637 sea turtle sightings along the coast. Despite these efforts, conservation systems are still no match for rising seawater temperatures."
 date: 2026-03-18
 category: 'Nature'
 tags:
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-11-18T13:55:26.959021+00:00'
+translatedAt: '2026-12-17T03:23:16.391550+00:00'
 ---
 
 # Taiwan Marine Conservation: Why a System Built Over 30 Years Could Not Save a Coral Bleaching Event?

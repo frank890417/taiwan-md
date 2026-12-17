@@ -1,31 +1,32 @@
 ---
-title: '네덜란드·스페인·명정 시기'
-description: '1624년 네덜란드인이 타이난에 젤란디아성을 세운 때부터 1683년 시랑이 펑후에 상륙하기까지, 타이완이 세계 무역 지도에 기입된 60년과 네 정권이 교체된 이야기'
+title: '네덜란드 및 명정 시기'
+description: '1624년 네덜란드 동인도 회사가 타이난 대원(大員)에 제일성(Fort Zeelandia)을 축조하였고, 1626년 스페인인이 지룽과 단수에 진입했으나 1642년 네덜란드에 패배하였습니다. 1662년 정성공이 네덜란드 총독 코이타를 격파하고 동녕왕국을 건립하였으며, 정성공, 정경, 정극상 세 명의 지도자를 거쳐 21년간 통치하다가 1683년 시랑이 펑후를 함락시키면서 정씨 일가가 청나라에 항복하였습니다. 60년 동안 네 개의 정권이 교체되는 가운데 한인 인구는 네덜란드 시기 약 10만 명에서 명정 시기 약 20만 명으로 증가하였으며, 대만은 글로벌 해상 무역 네트워크에 편입되었습니다.'
 date: 2026-03-17
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     '역사',
-    '네덜란드 동인도회사',
+    '네덜란드 동인도 회사',
     '스페인',
     '명정',
     '정성공',
     '정경',
     '시랑',
     '동녕왕국',
-    '젤란디아성',
+    '제일성',
   ]
-readingTime: 10
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+created: 2026-03-17
+readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-05-17T06:30:00Z'
+translatedAt: '2026-12-17T03:21:42.387038+00:00'
 ---
 
 # 네덜란드·스페인·명정 시기

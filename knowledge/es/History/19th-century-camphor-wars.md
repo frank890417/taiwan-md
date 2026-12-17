@@ -1,17 +1,17 @@
 ---
-title: 'La guerra del alcanfor en el siglo XIX: la fragancia que el mundo pedía estaba oculta en las montañas indígenas'
-description: 'En 1864, Swinton escribió tres números en Tamsui: 6, 16 y 28. El precio de una carga de alcanfor se quintuplicaba desde su origen hasta Hong Kong. La diferencia era para el bolsillo del Dao-tai y las montañas de los pueblos indígenas.'
+title: 'La guerra del alcanfor en el siglo XIX: la fragancia que el mundo deseaba, oculta en las montañas de los pueblos indígenas'
+description: 'En 1864, el cónsul británico Swinhoe registró en Tamsui: un fardo de alcanfor costaba 6 dólares en origen, el gobierno de la dinastía Qing lo compraba por 16 dólares y se vendía en Hong Kong por 28 dólares; la diferencia de precio terminaba en los bolsillos de los funcionarios Qing. En 1868, el buque británico HMS Algerine bombardeó Anping, obligando a la dinastía Qing a firmar el Tratado del Alcanfor para abolir el monopolio estatal; en 1886, Liu Mingchuan estableció la Oficina de Asuntos del Alcanfor para su comercialización exclusiva, seguida por la promulgación de la Ley de Monopolio en 1899 y la creación de la Oficina de Monopolio del Alcanfor en 1901. Entre 1891 y 1895, las exportaciones de alcanfor de Taiwán representaron entre el 30% y el 66% del mercado mundial; entre 1900 y 1906, tras la resistencia contra Japón de la comunidad Dapao, su población disminuyó drásticamente, un precio pagado con los bosques y las líneas de defensa de los pueblos indígenas.'
 date: 2026-04-25
 category: 'History'
 tags:
   [
     'alcanfor',
-    'apertura de puertos de 1860',
-    'periodo de la dinastía Qing',
-    'empresas británicas',
+    'apertura de puertos en 1860',
+    'periodo de gobierno Qing',
+    'comerciantes británicos',
     'pueblos indígenas',
     'comercio global',
-    'industria forestal',
+    'silvicultura',
     'siglo XIX',
   ]
 subcategory: '殖民與帝國'
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jp
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-12-15T08:55:23+08:00'
+translatedAt: '2026-12-17T03:01:07.146187+00:00'
 ---
 
 > **Resumen en 30 segundos**: Tras la apertura de los puertos de Taiwán en 1860, el alcanfor pasó de ser un ingrediente medicinal chino a una materia prima industrial global: se necesitaba para bolas de billar, dentaduras postizas, película cinematográfica y pólvora sin humo. Sin embargo, todos los árboles de alcanfor de la isla crecían en los territorios de caza de los pueblos indígenas. En 1868, barcos británicos bombardearon el puerto de Anping para obligar a la corte Qing a abandonar el monopolio estatal del alcanfor, un evento conocido históricamente como la Guerra del Alcanfor. Los proyectiles apuntaban a una factura fiscal que había sostenido las finanzas de la dinastía Qing durante cuarenta años. El verdadero coste se pagó en los cuarenta años siguientes: la línea de defensa de los _ai-yong_ (milicias locales) de Liu Ming-chuan, la Oficina de Monopolio de Alcanfor durante el periodo colonial japonés y la drástica reducción de la población de la comunidad Da-pao de más de mil personas a apenas trescientas en 1906. Una frase escrita por Swinton en 1864 ha sido leída durante más de cien años: «Los chinos solo pueden acceder a las zonas montañosas ocupadas por tribus más dóciles».

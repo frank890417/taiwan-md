@@ -1,20 +1,20 @@
 ---
 title: 'TikTok'
-description: 'De 15 segundos de felicidad a la guerra cognitiva invisible: cómo TikTok remodela silenciosamente la visión del mundo y la identidad política de los jóvenes taiwaneses mediante una personalización extrema y «tácticas de mar de vídeos».'
+description: 'En 2017, ByteDance adquirió Musical.ly por 1.000 millones de dólares e integró la plataforma como TikTok, la cual utiliza su página de "Para ti" para realizar recomendaciones basadas en el comportamiento del usuario. El Yuan Ejecutivo ya ha prohibido su uso en dispositivos del sector público; sin embargo, durante las elecciones presidenciales de 2024, la plataforma estuvo saturada de vídeos que alegaban fraude por parte de la Comisión Electoral Central. Entre 2022 y 2023, el "desafío del coma" a nivel mundial causó la muerte de al menos 15 niños. Según una encuesta de 2025 del Taiwan Lab, los usuarios activos de TikTok muestran una afinidad por China significativamente mayor que los no usuarios. Lograr un equilibrio entre la seguridad nacional y la libertad de expresión es uno de los principales desafíos para Taiwán.'
 date: 2026-04-12
 category: 'Society'
 tags:
   [
     'TikTok',
     'Douyin',
-    'desinformación',
-    'guerra cognitiva',
-    'algoritmo',
+    'Desinformación',
+    'Guerra cognitiva',
+    'Algoritmo',
     'Taiwán',
-    'riesgo de seguridad nacional',
-    'salud de niños y adolescentes',
-    'teoría de la sospecha hacia EE. UU.',
-    'destruir la confianza en Taiwán',
+    'Riesgo de seguridad nacional',
+    'Salud infantil y juvenil',
+    'Escepticismo hacia EE. UU.',
+    'Socavamiento de la confianza en Taiwán',
   ]
 subcategory: '媒體與言論'
 author: 'idlccp1984'
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-11-05T01:48:32+08:00'
+translatedAt: '2026-12-17T03:13:40.033546+00:00'
 ---
 
 > **Resumen en 30 segundos:** TikTok no es solo una plataforma de vídeos cortos que vuelve famosos a sus usuarios; en Taiwán es un experimento cognitivo «descentralizado». A través de una recomendación ultra personalizada, hace que los usuarios interioricen sin darse cuenta la agenda política ajena como su propia visión del mundo. Una encuesta de 2025 muestra que más del 70 % de los adolescentes taiwaneses de 15 a 18 años pasan más de dos horas al día en TikTok, y su buena disposición hacia China aumenta en silencio con cada deslizamiento del dedo, al tiempo que se profundiza su percepción negativa de la sociedad taiwanesa.

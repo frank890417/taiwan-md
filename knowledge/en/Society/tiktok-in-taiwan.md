@@ -1,20 +1,20 @@
 ---
 title: 'TikTok'
-description: 'From 15 seconds of joy to invisible cognitive warfare: how TikTok reshapes the worldview and political identity of Taiwan''s youth through hyper-personalized feeds and "video ocean tactics."'
+description: 'In 2017, ByteDance acquired Musical.ly for US$1 billion and integrated it into TikTok, which relies on its "For You" page to push content based on user behavior. The Executive Yuan has already banned its use on public sector devices; during the 2024 presidential election, the platform was still filled with videos alleging voter fraud by the Central Election Commission. Between 2022 and 2023, the global "blackout challenge" caused at least 15 children''s deaths. A 2025 survey by Taiwan Lab shows that active TikTok users have a significantly higher favorability toward China than non-users. Finding a balance between national security and freedom of speech remains a major challenge for Taiwan.'
 date: 2026-04-12
 category: 'Society'
 tags:
   [
     'TikTok',
     'Douyin',
-    'disinformation',
-    'cognitive warfare',
-    'algorithm',
+    'Misinformation',
+    'Cognitive Warfare',
+    'Algorithm',
     'Taiwan',
-    'national security risk',
-    'youth mental health',
-    'skepticism toward the US',
-    'destroying confidence in Taiwan',
+    'National Security Risk',
+    'Child and Adolescent Health',
+    'Skepticism of the US',
+    'Undermining Confidence in Taiwan',
   ]
 subcategory: '媒體與言論'
 author: 'idlccp1984'
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-11-05T02:42:37+08:00'
+translatedAt: '2026-12-17T03:14:57.564176+00:00'
 ---
 
 > **30-Second Overview:** TikTok is more than just a short-video platform for fame; in Taiwan, it serves as a "decentralized" cognitive experiment. Through hyper-personalized pushes, it allows users to unconsciously internalize the political agendas of others into their own worldview. A 2025 survey shows that over 70% of Taiwanese adolescents aged 15 to 18 spend more than two hours daily on TikTok; as they scroll, their favorability toward China is quietly rising, while their negative perceptions of Taiwanese society deepen.

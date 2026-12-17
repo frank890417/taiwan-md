@@ -1,6 +1,6 @@
 ---
 title: 'Subcontratación de animación en Taiwán'
-description: 'Taiwán fue un centro global de subcontratación de animación; Wang Film Productions produjo clásicos de Hollywood y llegó a controlar un tercio del valor mundial.'
+description: 'En 1978, Wang Chung-yuan y otros fundaron Wang Film Productions, comenzando como un pequeño estudio de 50 personas. Colaboraron con Hanna-Barbera y aceptaron pedidos de Disney y Warner Bros.; el dibujo de animación, el coloreado y los fondos de obras como «La Sirenita», «Aladdín», «El Rey León» y «Mulan» llevan la mano de artistas taiwaneses. En su apogeo, una sola empresa gestionaba aproximadamente un tercio del valor de producción mundial de subcontratación de animación, siendo apodada el «Disney de Oriente». Después del año 2000, la competencia del 3D y los costes más bajos provocaron la pérdida de pedidos, lo que llevó a los artistas hacia la creación original local y la animación japonesa; en años recientes, han participado en el dibujo de obras como «Ataque a los Titanes» y «Demon Slayer».'
 date: 2026-03-24
 category: 'Economy'
 tags:
@@ -8,7 +8,7 @@ tags:
     'industria de la animación',
     'subcontratación',
     'Wang Film Productions',
-    'el Disney de Oriente',
+    'Disney de Oriente',
     'arte taiwanés',
   ]
 subcategory: '文化產業'
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T11:37:43+08:00'
+translatedAt: '2026-12-17T03:30:23.457484+00:00'
 ---
 
 # Subcontratación de animación en Taiwán

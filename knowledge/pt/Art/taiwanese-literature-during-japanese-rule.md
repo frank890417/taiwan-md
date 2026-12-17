@@ -1,12 +1,12 @@
 ---
-title: 'Literatura de Taiwan durante o Período de Governabilidade Japonesa'
-description: 'O desenvolvimento da literatura de Taiwan entre 1895 e 1945, desde o Hanwen clássico até o Movimento da Nova Literatura, explorando a identidade cultural e a consciência nacional no contexto colonial.'
+title: 'Literatura de Taiwan durante o Período de Dominação Japonesa'
+description: "Após a cessão de Taiwan em 1895, os intelectuais taiwaneses buscaram novos espaços de escrita dentro do contexto colonial. Em 1924, Zhang Wojun publicou 'Uma Carta aos Jovens de Taiwan' no jornal Taiwan Minbao, desencadeando debates entre o novo e o velho movimento literário; Lai He estabeleceu as tradições do vernáculo e do realismo com obras como 'O Barulho da Festa' e 'A Balança'. Em 1934, Zhang Shenqie lançou a revista Taiwan Wenyi, seguida pela fundação de Taiwan Xinwenxue por Yang Kui em 1935; após a política de Kominka em 1937, autores como Lu He-ruo e Zhang Wen-huan passaram a escrever em japonês. A tradição realista e a consciência de localização deste período tornaram-se os pilares para o desenvolvimento da literatura taiwanesa no pós-guerra."
 date: 2026-03-18
 category: 'Art'
 tags:
   [
     'Literatura',
-    'Período de Governabilidade Japonesa',
+    'Período de Dominação Japonesa',
     'Literatura Colonial',
     'Nova Literatura de Taiwan',
     'Identidade Cultural',
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '3514d2e772'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8550a0e96ec63328'
 sourceBodyHash: 'sha256:cdac52d716f6cddc'
-translatedAt: '2026-12-16T00:51:22.751543+00:00'
+translatedAt: '2026-12-17T03:20:25.511128+00:00'
 ---
 
 # Literatura de Taiwan durante o Período de Governabilidade Japonesa

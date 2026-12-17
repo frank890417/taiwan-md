@@ -1,12 +1,12 @@
 ---
 title: "Sous-traitance d'animation à Taïwan"
-description: "Taïwan a été autrefois un centre mondial de sous-traitance d'animation ; Wang Film Productions a assuré la production de classiques de l'animation hollywoodienne ; à son apogée, sa valeur de production représentait un tiers du total mondial."
+description: "En 1978, Wang Zhongyuan et d'autres fondent Wang Film Productions, démarrant comme un petit studio de 50 personnes, collaborant avec Hanna-Barbera, et remportant des commandes de Disney et Warner Bros. Les dessins originaux, la colorisation et les décors de La Petite Sirène, Aladdin, Le Roi Lion et Mulan portent tous la main d'artistes taïwanais. À son apogée, une seule entreprise assurait environ un tiers de la valeur mondiale de la sous-traitance d'animation, gagnant le surnom de « Disney de l'Orient ». Après 2000, la concurrence de la 3D et de coûts plus bas a fait perdre des commandes, les artistes se tournant vers la création originale locale et l'animation japonaise, participant ces dernières années aux dessins originaux de L'Attaque des Titans, Demon Slayer, entre autres."
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     "Industrie de l'animation",
-    'Sous-traitance et externalisation',
+    'Sous-traitance OEM',
     'Wang Film Productions',
     "Disney de l'Orient",
     'Art taïwanais',
@@ -20,10 +20,10 @@ difficulty: 'intermediate'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/台灣動畫代工.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:ef80e83dbdeec772'
 sourceBodyHash: 'sha256:d1eac76fa37ff661'
-translatedAt: '2026-11-24T04:52:56.064872+00:00'
+translatedAt: '2026-12-17T03:31:16.266196+00:00'
 ---
 
 # L'animation sous-traitée à Taïwan

@@ -1,17 +1,17 @@
 ---
-title: '대만 공작기계 산업'
-description: '다두산 황금 종곡에서 TMTS 2026까지—대만 공작기계 산업의 저력, 위기, 재기, 그리고 2024년 세계 5위에서 7위로 추락한 구조적 불안.'
+title: '대만 기계 공구 산업'
+description: "타이중 다두산 약 60km의 '황금 종곡'에는 1,500여 정밀 기계 업체와 수만 개의 공급업체가 모여 있어, 세계에서 단위 면적당 생산 가치가 가장 높은 정밀 기계 집적지입니다. 1954년 타이중 정밀기계가 탈곡기로 시작해, 1998년 NT$67억 부채로 구조조정을 거쳐 2013년 벗어났으며, 유자 그룹은 인수합병으로 세계 3대 공작기계 업체가 되었습니다. 2024년 경제부 보고서에 따르면 대만 공작기계 수출이 세계 5위에서 7위로 떨어졌고, 2026년 TMTS는 AI 기반 지속가능 제조를 주제로 삼았으나, 업계는 여전히 엔화 가치 하락과 중국의 저가 경쟁에 직면해 있습니다."
 date: 2026-04-11
 category: 'Economy'
 tags:
   [
     '공작기계',
-    '정밀기계',
+    '정밀 기계',
     '다두산',
     '타이중',
     '제조업',
     'TMTS',
-    '산업 집적',
+    '산업 집적지',
     '2026',
   ]
 subcategory: '傳統產業'
@@ -24,10 +24,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣機械工具產業.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:74fc634acab51c40'
 sourceBodyHash: 'sha256:f5ecba58cc661bc1'
-translatedAt: '2026-11-18T11:50:45.209340+00:00'
+translatedAt: '2026-12-17T02:51:02.664443+00:00'
 ---
 
 # 대만 공작기계 산업

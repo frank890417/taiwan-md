@@ -1,31 +1,32 @@
 ---
-title: 'Période néerlandaise, espagnole et Ming-Zheng'
-description: 'De l’établissement par les Néerlandais du fort Zeelandia à Tainan en 1624 au débarquement de Shi Lang aux Pescadores en 1683 : soixante années durant lesquelles Taïwan entra dans la carte du commerce mondial, et l’histoire de quatre successions de pouvoir'
+title: "Période espagnole et de l'époque de Zheng Ming"
+description: "En 1624, la Compagnie néerlandaise des Indes orientales a construit le fort Zeelandia à Tayouan, Tainan. En 1626, les Espagnols sont arrivés à Keelung et Tamsui avant d'être vaincus par les Néerlandais en 1642. En 1662, Koxinga (Zheng Chenggong) a vaincu le gouverneur néerlandais Autreng et a établi le royaume de Tungning. Sous la direction de trois dirigeants — Zheng Chenggong, Zheng Jing et Zheng Keshuang — ce régime a duré 21 ans jusqu'en 1683, lorsque Shi Lang a conquis Penghu, entraînant la reddition de la dynastie Zheng à la dynastie Qing. En soixante ans, quatre régimes se sont succédé, la population Han étant passée d'environ 100 000 à l'époque néerlandaise à environ 200 000 à l'époque de Zheng Ming, intégrant ainsi Taïwan dans le réseau mondial du commerce maritime."
 date: 2026-03-17
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     'Histoire',
     'Compagnie néerlandaise des Indes orientales',
     'Espagne',
-    'Ming-Zheng',
-    'Zheng Chenggong',
+    'Zheng Ming',
+    'Koxinga',
     'Zheng Jing',
     'Shi Lang',
     'Royaume de Tungning',
     'Fort Zeelandia',
   ]
-readingTime: 10
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+created: 2026-03-17
+readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-05-17T06:15:00Z'
+translatedAt: '2026-12-17T03:15:39.013921+00:00'
 ---
 
 # Période néerlandaise, espagnole et Ming-Zheng

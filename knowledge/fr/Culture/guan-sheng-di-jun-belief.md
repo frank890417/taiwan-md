@@ -1,15 +1,15 @@
 ---
-title: 'Guan Yu : comment un général vaincu est devenu le dieu universel de Taïwan'
-description: 'Guan Yu, général des Trois Royaumes mort décapité après une défaite militaire, a engendré à Taïwan un système de croyance unique au monde autour du "Seigneur Bienfaiteur" — et le temple dédié à son culte le plus fréquenté de l''île interdit depuis 2014 jusqu''au moindre bâton d''encens.'
+title: 'Guan Sheng Di Jun : comment un général vaincu est devenu une divinité omnipotente à Taïwan'
+description: "En 1665, Zheng Jing a construit le temple Guandi à Chengtianfu, l'actuel temple Sidian Wumiao, qui fut élevé au rang de rituel officiel par la cour Qing en 1727. À Taïwan, Guan Gong est passé du statut de Grand Empereur de la Subjugation des Démons à celui de protecteur de l'éducation, du commerce et de la police ; le confucianisme l'honore comme l'Empereur Saint de l'Équilibre Culturel, tandis que les commerçants traditionnels le vénèrent comme le dieu protecteur des affaires grâce à ses méthodes de comptabilité. Dans les années 1950, on comptait près de 200 temples dédiés à Guandi à Taïwan, contre plus de 400 aujourd'hui, et la foi en Enzhu Gong place Guan Sheng Di Jun au sommet des cinq divinités Enzhu. Le temple Xingtian au Taipei accueille plus de 6 millions de visiteurs par an ; en 2014, il a supprimé tous les brûle-encens et tables d'offrandes, remplaçant les bâtons d'encens par l'encens du cœur fondé sur la moralité."
 date: 2026-03-26
 category: 'Culture'
 tags:
   [
-    'Guan Sheng Dijun',
-    'Seigneur Bienfaiteur',
-    'Xingtian Temple',
-    'croyances populaires',
-    'culture des temples',
+    'Guan Sheng Di Jun',
+    'Enzhu Gong',
+    'Temple Xingtian',
+    'Croyances populaires',
+    'Culture des temples',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T08:55:01.442807+00:00'
+translatedAt: '2026-12-17T03:22:10.852178+00:00'
 ---
 
 # Guan Yu : comment un général vaincu est devenu le dieu universel de Taïwan

@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Music Industry and the Streaming Era: The Transition Path from Record Stores to Digital Platforms"
-description: "An exploration of how Taiwan's music industry navigated the crisis following the record store golden age, evolving from its proprietary subscription platform KKBOX in 2005 to today's digital ecosystem coexisting with Spotify and Apple Music."
+title: "Taiwan's Music Industry and the Streaming Era: The Transformation from Record Stores to Digital Platforms"
+description: 'In 1997, Taiwan''s music industry output reached NT$12.3 billion, but shrunk to NT$4.5 billion in 2003 due to piracy; in the early 2000s, the internet and P2P piracy dealt a heavy blow to physical record stores. KKBOX launched in Taiwan in October 2005, providing legal streaming via a monthly subscription model; Spotify entered Taiwan in 2013, followed by Apple Music in February 2016. In the streaming era, independent musicians can release works directly; for example, the music video for No Party For Cao Dong''s "Da Feng Chui" has accumulated approximately 16 million views, and Mayday''s online concert on May 31, 2020, reached an cumulative total of approximately 42.44 million views in a single day.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Streaming Music',
     'KKBOX',
     'Digital Music',
-    'Record Store',
+    'Record Stores',
     'Independent Music',
   ]
 subcategory: '獨立與搖滾'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-11-17T19:33:08.738419+00:00'
+translatedAt: '2026-12-17T03:21:16.808446+00:00'
 ---
 
 # Taiwan's Music Industry and the Streaming Era: The Transition Path from Record Stores to Digital Platforms

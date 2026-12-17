@@ -1,34 +1,34 @@
 ---
-title: 'Social Movements During Japanese Rule in Taiwan'
-description: "Hidden within the Imperial Police's surveillance documents lies a map of how Taiwanese people resisted. In the 1920s, three currents ignited simultaneously — parliamentary petitions, peasant unions, and an underground party — yet burned toward each other."
+title: 'Social Movements in Taiwan during the Japanese Colonial Period'
+description: "On January 30, 1921, Lin Hsien-tang led 178 people in petitioning the Japanese Imperial Diet to establish a Taiwanese parliament. On October 17 of the same year, the Taiwan Cultural Association was founded, with Chiang Wei-shui serving as executive director. On July 10, 1927, the Taiwanese People's Party was established, becoming the first political party formed by Taiwanese people under Japanese rule. In 1925, the Erlin Sugarcane Farmers Incident resulted in 93 arrests. In 1926, the Taiwan Farmers' Union was founded, reaching a peak membership of 24,100. In 1928, the Taiwan Communist Party was founded in Shanghai. All 15 parliamentary petitions failed. Three distinct paths emerged simultaneously, yet they also competed with each other. Chiang Wei-shui passed away in 1931."
 date: 2026-04-27
+category: 'History'
 tags:
   [
-    'history',
-    'Japanese colonial era',
-    'social movements',
+    'History',
+    'Japanese Colonial Period',
+    'Social Movements',
     'Chiang Wei-shui',
     'Lin Hsien-tang',
-    'democratization',
-    'colonial history',
+    'Democratization',
+    'Colony',
   ]
 subcategory: '殖民地史'
+author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-05-01T01:46:13+08:00'
-category: History
-author: 'Taiwan.md'
+translatedAt: '2026-12-17T03:13:30.386622+00:00'
 ---
 
 # Social Movements During Japanese Rule in Taiwan

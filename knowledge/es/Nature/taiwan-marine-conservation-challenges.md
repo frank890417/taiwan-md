@@ -1,13 +1,13 @@
 ---
-title: 'Conservación marina en Taiwán: ¿Por qué un sistema construido durante 30 años no pudo salvar el blanqueamiento de los corales?'
-description: 'En 2020, las aguas de Taiwán sufrieron el mayor blanqueamiento de coral de su historia. Desde la isla de Xiaoliuqiu hasta el atolón de Dongsha, incluso los corales en áreas protegidas murieron por las altas temperaturas. ¿Qué problemas revela esto?'
+title: 'Conservación marina en Taiwán: ¿Por qué un sistema construido durante 30 años no pudo evitar el blanqueamiento de coral?'
+description: 'En el verano de 2020, Taiwán experimentó el mayor episodio de blanqueamiento de coral de su historia, siendo el primer año en 56 años sin el impacto de un tifón en la costa. El equipo de investigación registró 28,250 colonias de coral en 62 puntos de monitoreo, de las cuales el 52% sufrió estrés térmico; se estima que Xiaoliuqiu perderá el 55% de sus corales. La Comisión de Oceanos se fundó el 28 de abril de 2018 y el Parque Nacional del Atolón de Dongsha fue establecido en 2007. La densidad de basura marina en la costa oeste de Taiwán es de 102 kg por kilómetro cuadrado, mientras que las investigaciones con drones en Xiaoliuqiu en 2024 registraron un promedio de 637 avistamientos de tortugas marinas costeras. A pesar de ello, el sistema de conservación sigue siendo insuficiente ante el aumento de la temperatura del agua.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
     'conservación marina',
     'protección del medio ambiente',
-    'contaminación oceánica',
+    'contaminación marina',
     'arrecifes de coral',
     'parques nacionales marinos',
   ]
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-11-18T21:27:38+08:00'
+translatedAt: '2026-12-17T03:20:00.646284+00:00'
 ---
 
 # Conservación marina en Taiwán: ¿Por qué un sistema construido durante 30 años no pudo salvar el blanqueamiento de los corales?

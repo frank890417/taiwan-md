@@ -1,18 +1,18 @@
 ---
-title: 'A Guerra do Cânfora no Século XIX: o Aroma que o Mundo Queria, Escondido nas Montanhas dos Povos Indígenas'
-description: 'Em 1864, Swinhoe escreveu três números em Tamsui: 6, 16, 28. Um picul de cânfora saiu do local de produção para Hong Kong e o preço multiplicou-se quase cinco vezes. A diferença de preço no meio foi para o bolso do daotai — e para as montanhas dos povos indígenas.'
+title: 'A Guerra do Cânfora no Século XIX: O Aroma que o Mundo Desejava Escondido nas Montanhas dos Povos Indígenas'
+description: 'Em 1864, o cônsul britânico Thomas Barclay registrou em Tamsui: o custo de uma carga de cânfora na origem era de 6 dólares, o governo Qing a comprava por 16 dólares e o preço de venda em Hong Kong era de 28 dólares; a diferença de lucro ficava com os oficiais do governo. Em 1868, o navio britânico HMS Algerine bombardeou Anping, forçando a Dinastia Qing a assinar o "Tratado do Cânfora" para abolir o monopólio estatal; em 1886, Liu Mingchuan estabeleceu o Departamento de Assuntos de Cânfora para o monopólio, seguido pela promulgação da Lei de Monopólio em 1899 e a criação do Escritório de Monopólio de Cânfora em 1901. Entre 1891 e 1895, as exportações de cânfora de Taiwan representaram de 30% a 66% do mercado global; entre 1900 e 1906, após a resistência contra o domínio japonês pela comunidade Dapao, a população diminuiu drasticamente, um custo pago com as florestas e as linhas de defesa dos povos indígenas.'
 date: 2026-04-25
 category: 'History'
 tags:
   [
-    'cânfora',
-    'abertura dos portos em 1860',
-    'período Qing',
-    'comerciantes britânicos',
-    'povos indígenas',
-    'comércio global',
-    'silvicultura',
-    'século XIX',
+    'Cânfora',
+    'Abertura de Portos em 1860',
+    'Período Qing',
+    'Comerciantes Britânicos',
+    'Povos Indígenas',
+    'Comércio Global',
+    'Silvicultura',
+    'Século XIX',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jp
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-12-15T01:45:40.503481+00:00'
+translatedAt: '2026-12-17T03:09:35.064765+00:00'
 ---
 
 > **Resumo em 30 segundos**: Após a abertura dos portos de Taiwan em 1860, a cânfora passou de ingrediente de medicina chinesa a matéria-prima industrial global: bolas de bilhar, dentaduras, película cinematográfica, pólvora sem fumo — tudo precisava dela. Mas as cânforas de toda a ilha cresciam nos territórios de caça dos povos indígenas. Em 1868, navios de guerra britânicos bombardearam o porto de Anping, forçando a corte Qing a abandonar o monopólio estatal da cânfora — o que ficou conhecido como a Guerra da Cânfora. Os canhões atingiram uma única folha de impostos que sustentava as finanças Qing quarenta anos. O verdadeiro preço foi pago nos quarenta anos seguintes: a linha de fortes e guardas de Liu Ming-chuan, o Monopólio da Cânfora do Governo-Geral japonês, a população da comunidade Dabao (大豹社) caindo de mais de mil para pouco mais de trezentos em 1906. Uma frase que Swinhoe escreveu em 1864 foi lida por mais de cem anos: «Os chineses só conseguem penetrar nas áreas montanhosas ocupadas pelas tribos mais dóceis, adjacentes ao território chinês.»

@@ -1,9 +1,9 @@
 ---
-title: '일본 통치기 대만 문학'
-description: '1895년부터 1945년까지 일본 통치기 대만 문학의 발전 과정을 고전 한문에서 신문학운동에 이르기까지 살피며, 식민지적 맥락 속의 문화 정체성과 민족적 각성을 탐구한다.'
+title: '일제강점기 대만 문학'
+description: "1895년 을미년 대만 할양 이후, 대만 문인들은 식민지 맥락에서 새로운 글쓰기 위치를 모색했다. 1924년 장아군이 《대만민보》에 〈대만 청년에게 보내는 편지〉를 발표해 신구문학 논쟁을 촉발했으며, 라이허는 〈투나오레〉, 〈한 자루 '칭자'〉로 백화문과 사실주의 전통을 확립했다. 1934년 장신치에가 《대만문예》를 창간하고, 1935년 양쿠이가 《대만신문학》을 창간했다; 1937년 황민화 정책 이후 뤄허뤄, 장원환이 일본어로 집필로 전환했으며, 이 시기의 사실주의 전통과 본토화 의식은 전후 대만 문학 발전의 초석이 되었다."
 date: 2026-03-18
 category: 'Art'
-tags: ['문학', '일본 통치기', '식민지 문학', '대만 신문학', '문화 정체성']
+tags: ['문학', '일제강점기', '식민지 문학', '대만 신문학', '문화 정체성']
 subcategory: '文學'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +16,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '3514d2e772'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8550a0e96ec63328'
 sourceBodyHash: 'sha256:cdac52d716f6cddc'
-translatedAt: '2026-12-15T23:11:38.523573+00:00'
+translatedAt: '2026-12-17T03:19:55.000992+00:00'
 ---
 
 # 일본 통치기 대만 문학

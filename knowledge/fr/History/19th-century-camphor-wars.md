@@ -1,17 +1,17 @@
 ---
-title: 'La guerre du camphre au XIXe siècle : le parfum dont le monde avait besoin se cachait dans les montagnes autochtones'
-description: "En 1864, Swinton écrivit trois chiffres à Tamsui : 6, 16, 28. Une charge de camphre, du lieu de production jusqu'à Hong Kong, voyait son prix multiplié par près de cinq. La différence résidait dans la poche du Dao-tai — et dans les montagnes des peuples autochtones."
+title: "La guerre du camphre au XIXe siècle : l'arôme que le monde voulait, caché dans les montagnes des autochtones"
+description: "En 1864, le consul britannique Swinhoe a enregistré à Tamsui : un picul de camphre coûtait 6 dollars américains sur le lieu de production, le daotai l'achetait 16 dollars américains, et le prix de vente à Hong Kong était de 28 dollars américains ; la différence de prix allait dans la poche du daotai. En 1868, le navire britannique HMS Algerine a bombardé Anping, forçant la cour Qing à signer le « Traité du camphre » abolissant le monopole officiel ; en 1886, Liu Mingchuan a créé le Bureau du camphre pour le monopole, en 1899 a promulgué la loi sur le monopole, et en 1901 a établi le Bureau du monopole du camphre. De 1891 à 1895, les exportations de camphre de Taïwan représentaient 30 % à 66 % du total mondial ; de 1900 à 1906, après la résistance de la communauté de Dahu contre les Japonais, la population a chuté drastiquement, le prix étant les forêts et les lignes de défense des autochtones."
 date: 2026-04-25
 category: 'History'
 tags:
   [
     'camphre',
-    'ouverture des ports en 186',
+    'ouverture des ports en 1860',
     'période Qing',
-    'compagnies britanniques',
+    'marchands britanniques',
     'peuples autochtones',
     'commerce mondial',
-    'industrie forestière',
+    'foresterie',
     'XIXe siècle',
   ]
 subcategory: '殖民與帝國'
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jp
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: 'a2fcf4fbee'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-12-15T04:37:31.700729+00:00'
+translatedAt: '2026-12-17T03:01:51.286526+00:00'
 ---
 
 > **Aperçu en 30 secondes** : Après l'ouverture des ports de Taïwan en 1860, le camphre est passé de remède médicinal chinois à matière première industrielle mondiale : billards, prothèses dentaires, pellicules de cinéma et poudre sans fumée en avaient besoin. Cependant, les arbres à camphre de l'île poussaient sur les territoires de chasse des peuples autochtones. En 1868, le bombardement du port d'Anping par des navires britanniques, visant à contraindre la cour Qing à abandonner le monopole d'État sur le camphre, est resté célèbre sous le nom de « guerre du camphre ». Les obus visaient en réalité une facture fiscale qui soutenait les finances de la dynastie Qing depuis quarante ans. Le véritable prix fut payé durant les quatre décennies suivantes : la ligne de défense des milices (_ài-yǒng-xiàn_) de Liu Ming-chuan, le Bureau du monopole du camprob par l'administration japonaise, et la chute brutale de la population du village de Dàpào, passant de plus de mille à seulement trois cents en 1906. Une phrase écrite par Swinton en 1864 a été relue pendant plus d'un siècle : « Les Chinois ne peuvent pénétrer que dans les zones montagneuses occupées par des tribus plus dociles ».
