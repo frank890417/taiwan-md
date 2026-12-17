@@ -1,117 +1,115 @@
 ---
 title: 'Taiwanese Bread and Baking'
-description: "From Wu Bao-chun's World Championship to 85°C's international expansion, exploring the unique charm of Taiwanese bread"
+description: "From world champions to multinational chains, Taiwan's baking industry excels in both technique and commerce."
 date: 2026-03-19
 category: 'Food'
-tags: ['bread', 'baking', 'Wu Bao-chun', 'Taiwanese bread', '85C']
+tags: ['Bread', 'Baking', 'Wu Bao-chun', 'Taiwanese bread', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: 'Taiwan pineapple cake'
+imageAlt: 'Taiwanese pineapple cake'
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-17T04:57:37+08:00'
 ---
 
 # Taiwanese Bread and Baking
 
-Taiwanese bread culture presents a unique blend of East and West. From the foundational techniques introduced during the Japanese colonial period, to the American influence after WWII, and finally to the European trends in recent years, Taiwan's baking industry has forged its own path. In 2010, [Wu Bao-chun](/en/people/wu-bao-chun/) established a reputation for Taiwanese baking on the international stage by winning the European bread category at the World Cup Baking Master Competition hosted by Lesaffre in France.[^1]
+Taiwan's bread culture presents a unique fusion of East and West. From the foundational techniques introduced during the Japanese colonial period to post-war American influences and the recent European trend, Taiwan's baking industry has carved out its own path. In 2010, [Wu Bao-chun](/en/people/wu-bao-chun/) won the European bread category at the Lesaffre World Cup Bakery Masters in France, establishing Taiwan's reputation on the international stage.[^1]
 
-## The Wu Bao-chun Phenomenon and the Road to World Champion
+## The Wu Bao-chun Phenomenon and the Path to World Champion
 
-In 2008, the Taiwanese team—comprising Wu Bao-chun, Cao Chi-hsiung, and Wen Shi-cheng—achieved second place in the group competition at the Lesaffre World Cup Baking Competition in Paris. In 2010, a personal event called "Les Masters de la Boulangerie" was added to this competition; participants were the top ten individuals from each team based on scores from 2008. [Wu Bao-chun](/en/people/wu-bao-chun/), who is from Neipu, Pingtung, won the European bread category with his creation, "Rice Wine Lychee Fragrance" (also known as Lychee Rose Bread).[^2] This marked a milestone in Taiwanese baking history.
+In 2008, the Taiwan team—composed of Wu Bao-chun, Tsao Chih-hsiung, and Wen Shih-cheng—won second place in the team category at the Lesaffre World Cup Bakery competition in Paris. In 2010, the competition added an individual "Masters" category (_Les Masters de la Boulangerie_), with eligibility reserved for the top ten individuals from the 2008 team rankings. [Wu Bao-chun](/en/people/wu-bao-chun/), hailing from Neipu, Pingtung, won the European bread category with his "Mi Niang Li Xiang" (also known as Lychee Rose Bread).[^2] This was a milestone in Taiwan's baking history.
 
-Behind Wu Bao-chun's success is a moving story. He was raised by his mother working odd jobs and farming pineapples while caring for eight children; there was no time to send them to school. After graduating from junior high, he went north alone at the age of fifteen to work as an apprentice in a bakery in Taipei. Later, friends like Chen Fu-kuang introduced him to sourdough starters and fruit dried with alcohol, leading him to start studying Japanese and French baking books by consulting dictionaries.[^3]
+Behind Wu Bao-chun's success lies a moving story. Raised by a mother who worked odd jobs and grew pineapples to support her eight children, there were no extra resources for education. After graduating from junior high school, fifteen-year-old Wu traveled north alone to become an apprentice in a Taipei bakery. Later, his friend Chen Fu-kuang introduced him to sourdough and the use of alcohol-soaked dried fruits; it was then that he began consulting dictionaries to study Japanese and French baking books.[^3]
 
-The inspiration for "Rice Wine Lychee Fragrance" came from the lychee macarons of the Parisian pastry shop Ladurée, using rice wine from San Dimen in Pingtung, lychee dried from Changhua, and organic rose from Puli, Nantou.[^3] This practice of integrating local Taiwanese elements into Western baking later became a characteristic feature of Taiwanese bread.
+The inspiration for "Mi Niang Li Xiang" came from the lychee macarons at the famous Parisian pâtisserie Ladurée, utilizing Pingtung San-di-men millet wine, Changhua dried lychees, and organic roses from Puli, Nantou.[^3] This practice of integrating local Taiwanese elements into Western baking later became a hallmark of Taiwanese bread.
 
-Following Wu Bao-chun, Taiwanese bakers repeatedly reached the top in several international competitions. The biennial World Bread Competition (Mondial du Pain) features one baker and one assistant per team: Wu Tzu-ching won the sweet bread category in 2011; the Taiwanese team won the championship in both 2015 and 2017, with Chen Yao-chun competing in 2017.[^4][^5][^6] Wang Peng-jie, who was mentored by Wu Bao-chun, won the Art Bread category at Europain in 2018 before serving as the coach for the Taiwanese team at the World Bread Competition.[^7] In 2022, Coach Wu Wu-hsien led Wu Tzu-ching, Xu Shao-huan, and Li Zhongwei to win the group championship of the Lesaffre World Cup Baking Competition for Taiwan for the first time.[^6]
+Following Wu Bao-chun, Taiwanese masters have repeatedly reached the pinnacle of international competitions. In the biennial _Mondial du Pain_ (World Bread Competition), each team consists of one baker and one assistant: Wu Tzu-ching won the sweet bread category in 2011, and the Taiwan team won consecutive championships in 2015 and 2017, with Chen Yao-hsun competing in 2017.[^4][^5][^6] Wang Peng-chieh, who was once mentored by Wu Bao-chun, won the artistic bread category at _Europain_ in 2018 and later served as a coach for the Taiwan team at the _Mondial du Pain_.[^7] In 2022, coach Wu Wu-hsien led Wu Tzu-ching, Hsu Shao-huan, and Li Chung-wei to secure Taiwan's first-ever team championship at the Lesaffre World Cup Bakery competition.[^6]
 
-## The Unique Aesthetics of Taiwanese Bread
+## The Unique Aesthetic of Taiwanese Bread
 
-Taiwanese bread culture integrates multiple elements to form a unique "Taiwanese aesthetic." The greatest characteristic of this aesthetic is its "limitlessness"—any ingredient can become an addition to the bread, and any flavor is worth trying.
+Taiwanese bread culture blends various elements to form a unique "Taiwanese aesthetic." The defining characteristic of this aesthetic is its "limitless" nature; any ingredient can become a topping, and any flavor is worth exploring.
 
-Scallion bread is the most typical Taiwanese innovation. In the eyes of Europeans, scallions and bread are completely incompatible combinations, yet in Taiwanese bakeries, it is a staple item. The bread body is soft, topped with green onions and mayonnaise, creating an astonishing mix of savory and sweet flavors. This bold spirit of innovation is the essence of Taiwanese bread.
+Scallion bread (_cong hua mian bao_) is the most typical Taiwanese innovation. In the eyes of Europeans, scallions and bread are a completely mismatched combination, yet in Taiwanese bakeries, it is a staple on the shelves. The dough is soft, topped with chopped green onions and mayonnaise, creating a stunning interplay of salty and sweet flavors. This spirit of bold innovation is the essence of Taiwanese bread.
 
-Meat floss bread is another representative example. Meat floss, a traditional Taiwanese side dish, combined with Western bread to create a unique sensory experience. The meat floss on the outside provides umami and chewiness, while the interior bread remains soft and sweet, forming an interesting contrast.
+Meat floss bread (_rou song mian bao_) is another representative work. Meat floss, a traditional Taiwanese side dish, is combined with Western bread to create a unique textural experience. The outer layer of meat floss provides umami and chewiness, while the inner bread remains soft and sweet, forming an interesting contrast.
 
-Pineapple bun (though it contains no pineapple) gets its name from the lattice crust on top. It looks very similar to Hong Kong-style pineapple buns or Japanese melon pan; there is no definitive historical record of who invented it first.[^3]
+There is no pineapple in _bo-lo mian bao_ (pineapple bun); the name comes from the lattice-patterned crust on top. It looks very similar to Hong Kong's pineapple buns or Japan's _melonpan_, and there is no definitive historical record of which came first.
 
-## European Bread vs. Taiwanese Bread: A Dialogue Between Two Philosophies
+## European Bread vs. Taiwanese Bread: A Dialogue of Two Philosophies
 
-In recent years, European bread has trended in Taiwan, with many bakers traveling abroad to study authentic techniques. This European trend engages in an interesting dialogue with traditional Taiwanese bread.
+In recent years, European-style bread has sparked a trend in Taiwan, with many bakers traveling to France to learn authentic techniques. This European wave forms an interesting dialogue with traditional Taiwanese bread.
 
-European bread pursues "purity." It uses natural yeast, long fermentation times, and emphasizes the quality of flour and water temperature. The finished product is usually hard on the outside and soft inside, with a solid texture and a natural tang. This type of bread requires careful tasting and slow chewing to appreciate the sweetness of the flour.
+European bread pursues "purity." It utilizes natural yeast and long fermentation processes, emphasizing flour quality and water temperature. The finished product is typically hard on the outside and soft on the inside, with a dense texture and natural acidity. This type of bread requires careful tasting and slow chewing to appreciate the sweetness of the flour.
 
-Taiwanese bread pursues "richness." With various ingredients, flavors, and shapes, the goal is to provide maximum satisfaction to the consumer. The bread body is usually softer and sweeter, making it suitable for quick consumption. This difference reflects different cultural understandings of food.
+Taiwanese bread pursues "richness." With various toppings, flavors, and shapes, the goal is to provide consumers with maximum satisfaction. The dough is usually softer and sweeter, making it suitable for quick enjoyment. This difference reflects how different cultures understand food.
 
-Interestingly, these two styles do not repel each other in Taiwan; instead, they complement each other. Many bakeries sell both European and Taiwanese breads simultaneously to meet the needs of different customers. Some innovative bakers even combine both techniques to create a new category called "Taiwanese European-style bread."
+Interestingly, these two styles do not exclude each other in Taiwan; instead, they complement one another. Many bakeries sell both European and Taiwanese breads to satisfy different customer needs. Some innovative bakers even combine the two techniques, creating a new category known as "Taiwanese-style European bread."
 
 ## The International Legend of 85°C
 
-If Wu Bao-chun represents the technical height of Taiwanese baking, then 85°C symbolizes the commercial achievement of Taiwanese baking. Founder Wu Cheng-hsuan conceived the idea while eating dessert in a five-star hotel cafe in 2003. In 2004, they opened their first store in Hsinchu County, evolving from a local Taiwanese coffee shop into an international chain: opening the first overseas store in Australia in 2006, entering Shanghai in 2007, and opening the first store in Irvine, California, USA, in 2008.[^8]
+If Wu Bao-chun represents the technical heights of Taiwanese baking, then 85°C symbolizes its commercial achievements. Founder Wu Cheng-hsueh conceived the idea while eating dessert in a five-star hotel cafe in 2003. He opened his first shop in Taipei County in 2004, evolving from a local Taiwanese coffee shop into an international chain: opening its first overseas store in Australia in 2006, entering Shanghai in 2007, and opening its first US store in Irvine, California, in 2008.[^8]
 
-The secret to 85°C's success lies in its positioning of "affordable luxury." They offer cakes and bread of five-star hotel quality but at the price point of a regular coffee shop. This strategy accurately captured consumer psychology, allowing ordinary people to enjoy exquisite baked goods.
+The secret to 85°C's success lies in its "affordable luxury" positioning. They provide five-star hotel-quality cakes and breads at prices comparable to standard coffee shops. This strategy precisely captured consumer psychology, allowing ordinary people to enjoy exquisite baked goods.
 
-The internationalization process was not smooth. In the Chinese market, 85°C faced intense local competition; in the US market, they had to adapt to different consumption habits. However, through continuous adjustment of product combinations and operating models, 85°C gradually established a foothold overseas.
+The internationalization process was not without hurdles. In the Chinese market, 85°C faced fierce local competition; in the US market, it had to adapt to different consumption habits. However, through continuous adjustments to product assortments and operating models, 85°C gradually established a foothold overseas.
 
-85°C's success abroad also proves the international competitiveness of Taiwanese baking. Although techniques originate from Europe, America, and Japan, they have developed a unique style and advantage through innovation and refinement in Taiwan. This soft power export is more persuasive than any official promotion.
+The overseas success of 85°C also proves the international competitiveness of Taiwanese baking. Although the techniques originated in Europe, America, and Japan, they have developed a unique style and advantage through Taiwanese innovation and refinement. This export of soft power is more persuasive than any official promotion.
 
 ## Baking Education and Skill Inheritance
 
-The development of Taiwan's baking industry cannot be separated from the support of its educational system. From the early apprenticeship model to today's vocational colleges, baking education has undergone significant transformation.
+The development of Taiwan's baking industry cannot be separated from its educational system. From the early apprenticeship models to today's vocational colleges, baking education has undergone significant transformations.
 
-Baking departments in vocational colleges have trained a large number of talents for the industry. Students not only learn basic techniques but also gain professional knowledge in food science, nutrition, and cost control. This systematic education has raised the overall professional standard of the industry.
+Baking departments in vocational colleges have cultivated a large number of talents for the industry. Students learn not only basic techniques but also professional knowledge such as food science, nutrition, and cost control. This systematic education has raised the professional standards of the entire industry.
 
-Various baking competitions have played an important role. From school competitions to international events, these contests are platforms for technical exchange and cradles for talent cultivation. Many famous bakers gained recognition through competitions.
+Various baking competitions have also played an important role. From school-level contests to international championships, these competitions serve as both platforms for technical exchange and cradles for talent cultivation. Many famous bakers rose to prominence through such competitions.
 
-In recent years, baking education has also moved toward diversification. In addition to traditional technical training, courses in entrepreneurship management, food safety, and international certification have been added. This comprehensive training model makes Taiwanese baking talents more competitive in the international market.
+In recent years, baking education has moved toward diversification. In addition to traditional technical training, curricula now include entrepreneurship management, food safety, and international certifications. This comprehensive training model makes Taiwanese baking talent more competitive in the international market.
 
-## Food Safety Challenges and Industrial Transformation
+Food safety is the greatest challenge facing the baking industry. From the plasticizer scandal to controversies over spice additives, every food safety incident has dealt a significant blow to the industry. As consumer demands for food safety increase, businesses must establish stricter quality control systems.
 
-Food safety is the biggest challenge facing the baking industry. From the plasticizer storm to disputes over spice additives, every food safety incident has caused a major impact on the industry. Consumer demands for food safety are increasing, forcing businesses to establish stricter quality control systems.
+Many operators have begun adopting "transparency" strategies, disclosing ingredient sources and production processes. Some bakeries even feature open kitchens, allowing consumers to watch the preparation process directly. While this increases costs, it also enhances consumer trust.
 
-Many businesses have begun adopting a "transparency" strategy, disclosing ingredient sources and production processes. Some bakeries even install open kitchens, allowing consumers to watch the production process directly. Although this practice increases costs, it also enhances consumer trust.
+The rise of health consciousness is also driving industry transformation. Healthy concepts such as low sugar, low oil, and whole grains are becoming increasingly popular. Although the texture may not match traditional bread, they meet the needs of health-oriented consumers.
 
-The rise in health consciousness has driven industrial transformation. Health-conscious breads such as low-sugar, low-oil, and whole grain are gaining popularity. While the texture may not be as good as traditional bread, they meet the needs of health-oriented consumers.
+Technical innovation is another major trend. Automated equipment has improved production efficiency, freezing technology has extended shelf life, and new baking methods have created more possibilities. These innovations improve product quality while reducing labor costs.
 
-Technological innovation is another important trend. Automated equipment has increased production efficiency, freezing technology has extended shelf life, and new baking methods have created more possibilities. These innovations have not only improved product quality but also reduced labor costs.
+The development trajectory of Taiwan's bread and baking industry is clearly traceable: Wu Bao-chun's 2010 Masters championship, the Taiwan team's consecutive _Mondial du Pain_ titles in 2015 and 2017, the 2022 World Cup Bakery team championship, and 85°C's expansion from Taiwan into China, Australia, and the US. The international competitiveness accumulated by Taiwan's baking industry is evidenced by these achievements, growing steadily from the production side to the brand side.
 
-The development trajectory of Taiwan's bread and baking industry is clear: the 2010 Master Competition win by Wu Bao-chun, the Taiwanese team winning the World Bread Competition twice in 2015 and 2017, the group championship at the Lesaffre World Cup Baking Competition in 2022, coupled with 85°C expanding from Taiwan into China, Australia, and the United States—the international competitiveness of Taiwanese baking is supported by tangible results, extending from production to branding.
+## Image Sources
 
-## Image Source
-
-- Hero: Taiwan pineapple cake, Photo Kwb, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg), Public domain.
+- Hero: Taiwanese pineapple cake, photography by Kwb, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg), Public domain.
 
 ## References
 
-[^1]: [Taiwan: The winner of the Masters de la Boulangerie 2010 is… (Global Voices, 2010-04-09)](https://globalvoices.org/2010/04/09/taiwan-the-winner-of-the-masters-de-la-boulangerie-2010-is/) — A blog excerpt documenting the development process of Lychee Rose Bread by Wu Bao-chun after winning the Lesaffre World Cup Baking Master Competition in 2010.
+[^1]: [Taiwan: The winner of the Masters de la Boulangerie 2010 is… (Global Voices, 2010-04-09)](https://globalvoices.org/2010/04/09/taiwan-the-winner-of-the-masters-de-la-boulangerie-2010-is/) — Wu Bao-chun won the Lesaffre World Cup Bakery Masters in 2010; includes a blog excerpt from a friend documenting the development of the Lychee Rose bread.
 
-[^2]: [Wu Bao-chun (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%AF%B6%E6%98%A5) — The Taiwanese team's second-place finish in 2008, participation in the 2010 Masters competition, and the origin of ingredients for Rice Wine Lychee Fragrance.
+[^2]: [Wu Bao-chun (Wikipedia)](https://zh.wikipedia.org/zh-tw/%E5%90%B3%E5%AF%B6%E6%98%A5) — Details on the 2008 Taiwan team's second place, his eligibility for the 2010 Masters, his win in the European bread category, and the origins of the ingredients for "Mi Niang Li Xiang."
 
-[^3]: [The Complete Rise of Bread Champion Wu Bao-chun (Mirror Weekly, 2016-11-09)](https://www.mirrormedia.mg/story/20161108fin006) — His journey as an apprentice from junior high school at age fifteen, Chen Fu-kuang's introduction, the inspiration and ingredients for Rice Wine Lychee Fragrance; the first Mofang store opened in Kaohsiung in November 2010.
+[^3]: [Full Record of Bread Champion Wu Bao-chun's Rise (Mirror Media, 2016-11-09)](https://www.mirrormedia.mg/story/20161108fin006) — Details on moving north at age fifteen to apprentice, Chen Fu-kuang's mentorship, the inspiration and ingredients for "Mi Niang Li Xiang," and his first bakery, Maifang, opening in Kaohsiung in November 2010.
 
-[^4]: [Failure to achieve a three-peat: Taiwanese team takes second place in World Bread Competition (CNA News, 2019-10-23)](https://news.pts.org.tw/article/451506) — The World Bread Competition is biennial; the Taiwanese delegation won the championship in both 2015 and 2017, with Wang Peng-jie serving as coach and winning second place in 2019.
+[^4]: [Three Consecutive Wins Unmet: Taiwan Team Takes Second Place at World Bread Competition (PTS News, 2019-10-23)](https://news.pts.org.tw/article/451506) — The _Mondial du Pain_ is biennial; the Taiwan delegation won in 2015 and 2017, and took second place in 2019 under coach Wang Peng-chieh.
 
-[^5]: [Thank you, World Champion Chen Yao-chun, the era of Taiwanese bread has returned (Mirror Weekly, 2019-05-13)](https://www.mirrormedia.mg/story/20190513food001) — Chen Yao-chun was the champion at the 2017 World Bread Competition with his winning creation "Berry Whispers."
+[^5]: [Thank You, World Champion Chen Yao-hsun: The Era of Taiwanese Bread has Returned (Mirror Media, 2019-05-13)](https://www.mirrormedia.mg/story/20190513food001) — Chen Yao-hsun was the 2017 _Mondial du Pain_ champion with his winning work "Berry Whispers."
 
-[^6]: [They were runners-up in the baking competition; they gathered to stage a comeback and win the Lesaffre World Cup group championship for Taiwan (Mirror Weekly, 2022-04-28)](https://www.mirrormedia.mg/story/20220428bus001) — In March 2022, Taiwan won the Lesaffre World Cup Baking Competition group championship for the first time; Coach Wu Wu-hsien led Wu Tzu-ching, Xu Shao-huan, and Li Zhongwei; Wu Tzu-ching had previously won the sweet bread category at the World Bread Competition in 2011.
+[^6]: [Once Runners-up, Now United to Secure Taiwan's First World Cup Team Championship (Mirror Media, 2022-04-28)](https://www.mirrormedia.mg/story/20220428bus001) — In March 2022, Taiwan won its first Lesaffre World Cup Bakery team championship under coach Wu Wu-hsien, leading Wu Tzu-ching, Hsu Shao-huan, and Li Chung-wei; Wu Tzu-ching had previously won the sweet bread category at the _Mondial du Pain_ in 2011.
 
-[^7]: [Taiwanese people cheer on the Taiwanese participants of the World Bread Competition, who are no longer lonely (Sanli News Network citing CNA, 2019-10-22)](https://www.setn.com/news/622274) — Wang Peng-jie won the "Art Bread" category at Europain in 2018 and served as the coach for the Taiwanese team at the World Bread Competition in 2019, with participants You Tung-yun and assistant Hsu Yu-chen.
+[^7]: [Nation Rallies Support: Taiwan's World Bread Competition Contestants are No Longer Lonely (Sanlih News via CNA, 2019-10-22)](https://www.setn.com/news/622274) — Wang Peng-chieh won the 2018 _Europain_ "Artistic Bread" category and served as coach for the Taiwan team in 2019, with contestants Yu Tung-yun and assistant Hsu Yu-chen.
 
-[^8]: [How It All Started (85°C Bakery Cafe)](https://www.85cbakerycafe.com/about) — The history of the 85°C brand: the founder's inspiration in 2003, the first store in Hsinchu County in 2004, stores in Australia in 2006, Shanghai in 2007, and the first store in Irvine, USA, in 2008.
+[^8]: [How It All Started (85°C Bakery Cafe)](https://www.85cbakerycafe.com/about) — Brand history of 85°C: The founder's inspiration in 2003, the first shop in Taipei County in 2004, Australia in 2006, Shanghai in 2007, and Irvine, USA in 2008.
 
 ## Further Reading
 
-- [Wu Bao-chun Mofang Store](https://www.wupaochun.com/) — The official website of Wu Bao-chun's bakery; the first store opened in Kaohsiung in 2010.
-- [Industrial Research Institute of Grain Foods (Taiwan)](https://www.cgprdi.org.tw/) — A research institution for baking industry technology.
+- [Wu Bao-chun Maifang](https://www.wupaochun.com/) — Official website for Wu Bao-chun's bakery; first shop opened in Kaohsiung in 2010.
+- [China Grain Products Industry Technology Research Institute](https://www.cgprdi.org.tw/) — A technical research institution for the baking industry.

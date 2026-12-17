@@ -1,13 +1,13 @@
 ---
-title: "Taiwan's Vegetarian Culture"
-description: 'Taiwan ranks among the top three globally for vegetarian population ratio, from Buddhist vegetarian traditions to modern plant-based protein innovation'
+title: 'Taiwanese Vegetarian Culture'
+description: 'With one of the highest vegetarian populations globally, Taiwan has integrated Buddhist precepts into daily culinary life. Approximately 13-14% of the population—over 3 million people—are vegetarians. The arrival of monks after 1949 and the promotion by Tzu Chi laid a religious foundation for this lifestyle. There are about 6,000 vegetarian restaurants across Taiwan, and CNN has named Taipei one of the top ten vegetarian-friendly cities in the world. Taiwan excels in producing meat substitutes ranging from soy protein to pea and mushroom proteins, with brands like Uni-President, I-Mei, and Songzhen exporting to China and Southeast Asia. Furthermore, the Michelin Guide Taipei edition recommends several vegetarian restaurants. As health and environmental concerns succeed religious motivation, the question remains whether Taiwan will become a technology exporter or merely a market consumer in the commercialization of plant-based meat.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'vegetarian',
+    'vegetarianism',
     'Buddhism',
-    'plant-based protein',
+    'meat substitutes',
     'Tzu Chi',
     'vegetarian restaurants',
   ]
@@ -17,17 +17,17 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: 'Taiwanese vegetarian restaurant sign'
+imageAlt: 'A sign for a Taiwanese vegetarian restaurant'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-23T22:11:44+08:00'
+translatedAt: '2026-12-16T23:12:13.027503+00:00'
 ---
 
 # Taiwan's Vegetarian Culture

@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Indigenous Food Culture'
-description: "From AKAME's Flames to the Amis Wild Vegetable Universe—How Taiwan Indigenous Cuisine Reignited the World's Gaze After Three Thousand Years"
+title: 'Taiwanese Indigenous Food Culture'
+description: 'A three-thousand-year island culinary language, where Taiwan''s 16 officially recognized Indigenous peoples each possess their own food universe. In 2023, AKAME—meaning "flame" in Paiwan—from Sandimen, Pingtung, ranked 39th on the "Asia''s 50 Best Restaurants" list; Paiwan chef Peng Tian-en translates tribal memories onto the plate, while Yang Po-wei of Sinasera 24 incorporates Amis wild vegetables into his cooking. The Amis people have over 200 edible wild plants, and the Bunun people''s Millet Harvest Prayer Song has been recorded by UNESCO. Millet cultivation nearly ceased in the 1970s, leading the Council of Indigenous Peoples to invest over NT$400 million since 2014 to support tribal industries. The true countdown, however, is the loss of food knowledge carried away by the elders.'
 date: 2026-03-29
 category: 'Food'
 tags:
@@ -9,9 +9,9 @@ tags:
     'Food Culture',
     'Millet',
     'Wild Vegetables',
-    'Paiwan',
-    'Amis',
-    'Tao',
+    'Paiwan Tribe',
+    'Amis Tribe',
+    'Yami/Tao People',
     'Tribal Kitchen',
     'Culinary Revival',
   ]
@@ -30,10 +30,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_a
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-07T00:59:25.496354+00:00'
+translatedAt: '2026-12-16T22:57:20.421343+00:00'
 ---
 
 # Taiwan Indigenous Food Culture

@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Volunteer Culture and Civic Engagement: The Daily Kindness of an Island"
-description: "Thirty housewives saving fifty cents a day grew into a charity empire spanning 128 countries — Taiwan's volunteer culture is not a slogan, but a collective DNA written in everyday life."
+title: "Taiwan's Volunteer Culture and Philanthropy: Everyday Kindness on an Island"
+description: "Taiwan's civic infrastructure began in 1966 when Cheng Yen and 30 housewives started Tzu Chi by saving fifty cents a day. The 1999 Volunteer Service Act transformed passion into a system of training, certification, and insurance; by 2023, registered volunteers across Taiwan exceeded 1.1 million, providing over 120 million service hours annually. From Tzu Chi environmental recycling stations to Storytelling Mothers and elderly meal delivery services, kindness permeates schools and communities. However, with volunteers aged 45 and above accounting for 70%, whether this civic infrastructure can be passed down to the next generation remains an unsolved challenge for the island."
 date: 2026-03-28
 category: 'Society'
 tags:
   [
-    'Volunteer Service',
-    'NGOs',
+    'volunteer service',
+    'philanthropic organizations',
     'Tzu Chi',
     'NPO',
-    'Community Building',
-    'Story Moms',
+    'community building',
+    'Storytelling Mothers',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Society/台灣志工文化與公益參與.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:83e68a6262dbf058'
 sourceBodyHash: 'sha256:7149df720d9ca880'
-translatedAt: '2026-09-23T22:11:44+08:00'
+translatedAt: '2026-12-16T23:16:42.436692+00:00'
 ---
 
 > **30-Second Overview:** Taiwan has over 1.1 million registered volunteers, contributing more than 120 million hours of unpaid service annually. From the thirty housewives saving fifty cents a day that became Tzu Chi, to nearly 9,000 recycling stations across the island, story moms in schools, and meal delivery teams in communities — volunteering is not Taiwan's "virtue," it is Taiwan's "infrastructure."

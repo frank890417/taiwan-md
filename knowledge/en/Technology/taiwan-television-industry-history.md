@@ -1,14 +1,14 @@
 ---
-title: "A History of Taiwan's Television Industry: From the Big Three to Q Series' Gentle Revolution"
-description: "From TTV's 1962 launch to Q Series in 2016: 54 years in which Taiwan's television industry moved from 'party-state-military monopoly' to 'the rise of public media.' How did a platform that sells no advertising come to tell a story everyone loved?"
+title: "History of Taiwan's Television Industry: From the 'Big Three' to the Gentle Revolution of Plant Theater"
+description: 'The 54-year history of Taiwan''s television industry is a chronicle of changing power over "who has the right to tell stories." In 1962, TTV began broadcasting, leading to a 30-year monopoly by the ''Big Three'' (provincial, party, and state-run stations). In 1998, PTS launched as Taiwan''s first non-commercial public media outlet after an 18-year journey. In 2016, Wang Hsiao-di and eight directors founded Plant Theater; despite a viewership of only about 0.5%, it earned 24 nominations and won 5 awards at the 2017 Golden Bell Awards, pushing Taiwanese dramas beyond the frameworks of idol dramas and local realism. The industry has navigated the analog signal shutdown in 2012 and the impact of OTT services, reaching a total turnover of NT$162.5 billion in 2021—the storytellers have changed through three cycles, yet the stage becomes increasingly difficult to maintain.'
 date: 2026-03-31
 category: 'Technology'
 tags:
   [
     'Television',
     'PTS',
-    'Q Series',
-    'Big Three',
+    'Plant Theater',
+    'Big Three Stations',
     'Media Reform',
     'Taiwanese Drama',
   ]
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-26T11:45:52+08:00'
+translatedAt: '2026-12-16T22:46:12.922931+00:00'
 ---
 
 > **30-second overview:** TTV went on air in 1962, ushering Taiwan into the television age. PTS was founded in 1998, Taiwan's first non-commercial public broadcaster. In 2016, Q Series drew ratings of just 0.5 percent, yet it pulled Taiwanese drama out of the idol-drama and rural-soap-opera mold. From "party-state-military monopoly" to "gentle revolution," the 54-year history of Taiwan's television industry is a story about who gets to tell the story.
