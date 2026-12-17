@@ -20,7 +20,7 @@
 
 翻譯夜班（`88bcc92582`）登記了 156 個新 slug，其中 144 個是 12-17 合併的 idlccp1984 投稿。哲宇選 OBSERVER-QUEUE #147 B 時，這批的處置是「不補 slug，所以還不會翻」。那個決定只寫在報告裡，檔案上的表現就是「缺 slug」，跟漏登記長得一模一樣，夜班的 preflight 把它列成缺口，當班照做。
 
-撤回時 origin 上還沒有任何一篇的譯文。`d7f877d4b0` 把 144 列移到新檔 `knowledge/_slug-hold.json`（保留夜班想好、人工改過的 slug），preflight 不再把清單內的檔算成缺口並印出篇數，測試在清單內的文章被登記或翻譯時轉紅。這條測試目前不在任何必跑的路徑上，真正擋住的是 preflight 那一行。
+撤回時 origin 上還沒有任何一篇的譯文。`d7f877d4b0` 把 144 列移到新檔 `knowledge/_slug-hold.json`（保留夜班想好、人工改過的 slug），preflight 不再把清單內的檔算成缺口並印出篇數，測試在清單內的文章被登記或翻譯時轉紅。收官前覆核指出 preflight 只讓偵測器閉嘴，翻譯機 00:48 起已經拿得到那批 slug。補上的擋門在 `babel-dispatch.load_holds()`：清單併進凍結列，排隊與 claim 時都擋，`rescue-orphans.py` 同樣拒收。翻譯機要 `git pull` 到這個版本才生效，在那之前排進佇列的可能已經翻出來，本班看不到那台機器。測試跑在 CI 的 Python tests。
 
 ## 查核三篇
 
