@@ -80,6 +80,11 @@ def verify_trio(trans_path: str) -> tuple[bool, str]:
     zh = zh_source(trans_path)
     if not zh:
         return False, "translatedFrom 無法解析"
+    hold = REPO / "knowledge/_slug-hold.json"
+    if hold.exists():
+        import json as _json
+        if zh.removeprefix("knowledge/") in _json.loads(hold.read_text(encoding="utf-8"))["articles"]:
+            return False, "暫不翻譯清單（_slug-hold.json）"
     r1 = subprocess.run(["python3", "scripts/tools/lang-sync/verify-translation.py",
                          zh, trans_path, "--json"], cwd=REPO, capture_output=True, text=True)
     import json

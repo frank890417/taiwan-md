@@ -23,6 +23,7 @@ def _holds(tmp_path, monkeypatch, body: str, at: str) -> set:
     f = tmp_path / "babel-hold.tsv"
     f.write_text(body, encoding="utf-8")
     monkeypatch.setattr(MODULE, "HOLD_FILE", f)
+    monkeypatch.setattr(MODULE, "SLUG_HOLD_FILE", tmp_path / "no-slug-hold.json")
     logs = []
     return MODULE.load_holds(logs.append, datetime.fromisoformat(at)), logs
 
@@ -46,6 +47,7 @@ def test_bad_row_is_skipped_not_fatal(tmp_path, monkeypatch):
 
 def test_missing_file_means_no_hold(tmp_path, monkeypatch):
     monkeypatch.setattr(MODULE, "HOLD_FILE", tmp_path / "nope.tsv")
+    monkeypatch.setattr(MODULE, "SLUG_HOLD_FILE", tmp_path / "no-slug-hold.json")
     assert MODULE.load_holds(print) == set()
 
 
@@ -56,3 +58,18 @@ def test_exclusion_cache_without_exclude_file_still_honours_holds(tmp_path, monk
     cache = MODULE.ExclusionCache(None, lambda *_: None)
     assert cache.excluded("en", "People/陳致中.md")
     assert not cache.excluded("en", "People/沈伯洋.md")
+
+
+def test_slug_hold_list_blocks_every_language(tmp_path, monkeypatch):
+    f = tmp_path / "_slug-hold.json"
+    f.write_text('{"articles": {"People/柏楊.md": "bo-yang"}}', encoding="utf-8")
+    monkeypatch.setattr(MODULE, "SLUG_HOLD_FILE", f)
+    monkeypatch.setattr(MODULE, "HOLD_FILE", tmp_path / "nope.tsv")
+    cache = MODULE.ExclusionCache(None, lambda *_: None)
+    assert cache.excluded("en", "People/柏楊.md") and cache.excluded("vi", "People/柏楊.md")
+    assert not cache.excluded("en", "People/胡適.md")
+    status = {"byArticle": {zh: {"zh": {"lastModified": "2026-01-01T00:00:00+08:00"},
+                                 "translations": {"en": {"status": "missing"}}}
+                            for zh in ("People/柏楊.md", "People/胡適.md")}}
+    got = MODULE.build_worklist(status, "en", "all", "forward", exclude=MODULE.load_holds(print))
+    assert got == ["People/胡適.md"]

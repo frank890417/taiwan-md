@@ -56,3 +56,22 @@ def test_report_names_the_fix_and_says_it_does_not_block():
     assert "不擋合併" in out
     assert "✅" not in out
     assert "✅" in sgc.report_lines([])[0]
+
+
+def test_held_article_is_not_reported_as_gap(tmp_path, monkeypatch):
+    repo = _fake_repo(tmp_path)
+    (repo / "knowledge" / "_slug-hold.json").write_text(
+        json.dumps({"articles": {"History/熱蘭遮城.md": "zeelandia"}}), encoding="utf-8")
+    monkeypatch.setattr(pre, "REPO", repo)
+    res = pre.check_slug_registration()
+    assert res["unslugged"] == [] and res["held"] == 1
+
+
+def test_held_articles_have_no_slug_and_no_translation():
+    """暫不翻譯清單裡的文章一旦被登記 slug 或出現譯文，這裡要紅。"""
+    kn = ROOT / "knowledge"
+    held = json.loads((kn / "_slug-hold.json").read_text(encoding="utf-8"))["articles"]
+    slug_map = json.loads((kn / "_slug-map.json").read_text(encoding="utf-8"))
+    translated = set(json.loads((kn / "_translations.json").read_text(encoding="utf-8")).values())
+    assert sorted(set(held) & set(slug_map)) == []
+    assert sorted(set(held) & translated) == []

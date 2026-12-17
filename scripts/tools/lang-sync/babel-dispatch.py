@@ -1173,6 +1173,9 @@ def load_exclusions(path: Path | None, log: "Logger") -> set:
 
 
 HOLD_FILE = REPO / "config" / "babel-hold.tsv"
+# 未查核、暫不翻譯的母稿（2026-12-18）。只拿掉 slug 擋不住：任一語言出現一份譯文，
+# build_slug_map 就能從它反推 slug，十二語重新開放。所以併進凍結清單，claim 前就擋。
+SLUG_HOLD_FILE = REPO / "knowledge" / "_slug-hold.json"
 
 
 def load_holds(log: "Logger", now: Optional[datetime] = None) -> set:
@@ -1187,10 +1190,16 @@ def load_holds(log: "Logger", now: Optional[datetime] = None) -> set:
     格式（TSV）：`<lang 或 *>\t<zh_path>\t<from ISO>\t<until ISO>\t<理由>`。
     只回傳 now 落在 [from, until) 內的列；過期列留著當紀錄，不用刪。
     """
-    if not HOLD_FILE.exists():
-        return set()
-    now = now or datetime.now(timezone.utc)
     rows = set()
+    if SLUG_HOLD_FILE.exists():
+        try:
+            held = json.loads(SLUG_HOLD_FILE.read_text(encoding="utf-8"))["articles"]
+            rows |= {("*", zh) for zh in held}
+        except (OSError, ValueError, KeyError) as e:
+            log(f"  ⚠️ {SLUG_HOLD_FILE.name} 讀不到，暫不翻譯清單本輪失效：{e}")
+    if not HOLD_FILE.exists():
+        return rows
+    now = now or datetime.now(timezone.utc)
     for n, line in enumerate(HOLD_FILE.read_text(encoding="utf-8").splitlines(), 1):
         if not line.strip() or line.startswith("#"):
             continue
