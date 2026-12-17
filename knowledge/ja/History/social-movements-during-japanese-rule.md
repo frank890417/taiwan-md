@@ -1,26 +1,26 @@
 ---
-title: '日本統治期台湾の社会運動'
-description: '帝国の警察が残した監視文書の中に、台湾人がいかに抵抗したかの地図が隠されていた。1920年代、議会請願・農民組合・地下共産党という三つの路線が同時に燃え上がり、互いに燃え移っていった'
+title: '日本統治時代の台湾社会運動'
+description: '1921年1月30日、林献堂が率いる178名が日本帝国議会に対し台湾議会の設立を請願しました。同年10月17日には台湾文化協会が設立され、蔣渭水が専務理事に就任しました。1927年7月10日には台湾民衆党が成立し、日本統治下の台湾人による最初の政党となりました。1925年には二林蔗農事件により93人が逮捕され、1926年には台湾農民組合が設立され、全盛期には24,100人の規模に達しました。1928年には台湾共産党が上海で結成されました。議会請願は15回すべて失敗に終わりましたが、3つの路線が同時に燃え上がり、互いに競い合いながらも共存しました。1931年、蔣渭水は病により逝去しました。'
 date: 2026-04-27
+category: 'History'
 tags:
-  ['歴史', '日本統治時代', '社会運動', '蒋渭水', '林献堂', '民主化', '植民地']
+  ['歴史', '日本統治時代', '社会運動', '蔣渭水', '林献堂', '民主化', '植民地']
 subcategory: '殖民地史'
-category: History
+author: 'Taiwan.md'
 featured: false
-curation: 'incubating'
-curationReason: 'unverified'
+lastVerified: 2026-04-27
+lastHumanReview: false
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-05-01T14:48:26+08:00'
-author: 'Taiwan.md'
-lastVerified: 2026-04-27
-lastHumanReview: false
+translatedAt: '2026-12-17T02:22:01.149244+00:00'
 ---
 
 # 日本統治期台湾の社会運動

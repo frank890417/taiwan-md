@@ -1,10 +1,8 @@
 ---
-title: 'オランダ・スペイン・明鄭時代'
-description: '1624 年にオランダ人が台南にゼーランディア城を築いてから、1683 年に施琅が澎湖へ上陸するまで――台湾が世界貿易地図に書き込まれた六十年と、四つの政権が交替した物語'
+title: '荷西明鄭時代'
+description: '1624年にオランダ東インド会社が台南の大員にゼーランディア城を築き、1626年にスペイン人が基隆と淡水に入り、1642年にオランダに敗れました。1662年に鄭成功がオランダ総督コイエットを破り、東寧王国を建国し、鄭成功・鄭経・鄭克塽の3人の指導者を経て21年間統治しました。1683年に施琅が澎湖を攻略し、鄭氏が清に降伏しました。60年間で4つの政権が交代し、漢人の人口はオランダ時代の約10万から明鄭時代の約20万へ増加し、台湾は世界の海上貿易ネットワークに組み込まれました。'
 date: 2026-03-17
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '殖民與帝國'
 tags:
   [
     '歴史',
@@ -17,15 +15,18 @@ tags:
     '東寧王国',
     'ゼーランディア城',
   ]
-readingTime: 10
+subcategory: '殖民與帝國'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: false
+created: 2026-03-17
+readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-05-17T06:35:00Z'
+translatedAt: '2026-12-17T02:27:16.624068+00:00'
 ---
 
 # オランダ・スペイン・明鄭時代
