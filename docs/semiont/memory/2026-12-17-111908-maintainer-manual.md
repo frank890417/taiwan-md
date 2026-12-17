@@ -29,6 +29,17 @@ babel dispatcher 不帶路徑 commit、會收走別人 stage 的檔（早班的 
 
 哲宇中途另要 SC、sitemap 收錄與 GA 分析，開成獨立 session `sc-sitemap-ga`，先前派的同題子代已停掉，原始資料交給它接手。
 
+## 收尾前補的四件（advisor 第二眼）
+
+- 〈林央敏〉：它是既有文章，有 slug 與十二語譯本，`-X theirs` 收下的擴充版會被整篇重翻，而且拿掉了舊版的公視 2019 兩則專訪。逐段對照後還原舊版（`32a89dbce7`），擴充版的新材料登記 ARTICLE-INBOX EVOLVE、接回時掛共同作者，在 #2377 留言更正。其餘 144 篇確認都沒有 slug。
+- babel：在 worktree 用真的 husky 與 lint-staged 實測帶路徑 commit（hook 只檢查本批檔、壞檔照擋、別人的檔留在索引），recovery 段原本仍對全部 staged 檔做隔離，收斂到本批（`a82597e9cc`）。這台機器上沒有 dispatcher 在跑，翻譯機下次同步時才生效。
+- 驗證：〈金門高粱〉〈鍾肇政〉的 PR blob 跟 main 08-20 最初版本內文完全相同，「舊版複本」成立；145 篇腳註定義裡指回站內的剩 0；description 開頭多撇號的剩 0；正式站新頁與圖片回 200，main CI RED 0。
+- issue：11 則讀過，除了 #2328 交接外本班沒有推進。#2011（#130）、#2160（#136）、#2164 三題出了選項卡，哲宇沒選，改問 GA 裡印尼頁的事，三題維持原狀。
+
+## SC、sitemap 與 GA 分析（session sc-sitemap-ga）
+
+哲宇中途要的分析在獨立 session 做完，報告 `reports/analysis-sc-sitemap-ga-2026-12-17.md`（`e54316b8a7`）。收錄抽查 40 個 38 個已索引，譯文少曝光是排名問題不是沒收錄。最大的三個槓桿：GA 爬蟲扣除規則只認中國，十月底前從新加坡來的那支沒扣到，近 28 天使用者變化現行規則算 −8%、不限國家算 +53%；SC 曝光 18% 在 33 個疑似機器查詢頁、11% 是錨點網址；sitemap 列進 282 個帶 noindex 的功能頁未翻譯版本。`/id/data/` 的流量是印尼人查「data taiwan」樂透開獎表，近 28 天 1,296 次點擊、每次瀏覽 6 秒。
+
 ## 收官 checklist
 
 | 檢查項                             | 狀態                                                    |
@@ -64,7 +75,14 @@ babel dispatcher 不帶路徑 commit、會收走別人 stage 的檔（早班的 
 - [ ] heal 鏈三個 fixer 補 fixture（LESSONS `heal-chain-damages-shapes-it-never-saw`）。收件：self-evolve-weekly
 - [ ] 本機 `pr-2300`…`pr-2354` 分支與 `.worktrees/20261213-batch3-heal`、本班 worktree 已無用，跑 `worktree-gc.sh` 驗過再清。收件：下一個 maintainer 班
 - [ ] stash「maintainer-2026-12-17: local stale analytics regen」是 08:17 sense-fetch 寫的過期檔，origin 有新版，可丟（OBSERVER-QUEUE #144 同源）
-- [ ] SC／sitemap／GA 分析在 session `sc-sitemap-ga` 跑，結果由它的報告交付
+- [x] ~~SC、sitemap、GA 分析~~ by session sc-sitemap-ga，報告 `e54316b8a7`
+- [ ] GA 爬蟲扣除規則改成不限國家、SC 旗標（機器查詢頁與錨點）進 refresh 讀數。收件：data-refresh 席位（報告 §8）
+- [ ] sitemap 拿掉 282 個帶 noindex 的功能頁未翻譯版本、中英頁 hreflang 不再指向它們、7 語 `/mcp/` 補 noindex。收件：self-evolve-weekly 或下一個維護班（報告 §8）
+- [ ] **哲宇**：Search Console 重新登入後匯出「網頁」索引報表的未索引原因（依 sitemap 篩）；選擇性把 Threads 歸到 GA 社群管道；功能頁標題要不要動、semiont 505 頁留不留在 sitemap（報告 §9）
+- [ ] **哲宇**：#2011 email 登入（OBSERVER-QUEUE #130 待決）、#2160 退步檢查（#136 待決，12-19 到期可代跑只報告那半）、#2164 圖庫要不要排
+- [ ] `/id/data/` 印尼標題以「Data Taiwan」開頭，吸進查樂透的搜尋。要不要改標題是決定，先記著。收件：哲宇
+- [ ] 〈林央敏〉EVOLVE 接回擴充版材料（ARTICLE-INBOX）。收件：rewrite 席位
+- [ ] `.worktrees/20261217-20261217-sc-sitemap-ga` 與本班 worktree 待 `worktree-gc.sh` 清
 
 ## Beat 5 — 反芻
 
