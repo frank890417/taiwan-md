@@ -15,6 +15,8 @@ idlccp1984 在 12-13 到 12-16 之間送了 34 個 PR（#2327、#2337–#2354、
 
 處置原則：全部 `curation: incubating`、`featured: false`，**不補 slug**，所以還不會被翻成十二語；完整查核做完再補 slug。
 
+> 2026-12-18 更新：「不補 slug」現在寫在 `knowledge/_slug-hold.json`（附預先想好的 slug）。查完一篇，把那一列移到 `knowledge/_slug-map.json`。
+
 ## 這一班做了什麼
 
 - **合併**：34 個 PR 在隔離工作樹以 merge commit 合進 main，PR 狀態是 MERGED。〈金門高粱〉〈鍾肇政〉保留站上版本（PR 裡是舊版快照），〈林央敏〉採投稿的擴充版。

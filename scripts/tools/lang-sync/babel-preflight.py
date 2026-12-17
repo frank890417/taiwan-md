@@ -406,6 +406,10 @@ def check_slug_registration() -> dict:
     except Exception as e:  # noqa: BLE001 — 自檢工具不因讀檔失敗中斷
         return {"available": False, "error": str(e)}
     has_slug = {z for k, z in trans.items() if "TBD-NEEDS-SLUG" not in k} | set(curated)
+    # 刻意不給 slug 的母稿（未查核、暫不翻譯）。2026-12-18：只靠「缺 slug」表示暫不翻，
+    # 跟「漏登記」長得一模一樣，隔天夜班就把 144 篇全補上了。
+    hold_path = knowledge / "_slug-hold.json"
+    held = set(json.loads(hold_path.read_text(encoding="utf-8"))["articles"]) if hold_path.exists() else set()
     unslugged = []
     for p in sorted(knowledge.glob("*/*.md")):
         cat = p.parent.name
@@ -416,9 +420,9 @@ def check_slug_registration() -> dict:
         ascii_fallback = "".join(c for c in stem if c.isascii() and (c.isalnum() or c == "-"))
         # 有字被刪掉就不算 slug（2026-10-01，與 prepare-batch 同步）：「309本里長帳簿」
         # 刪剩 "309" 非空，舊判準當它合格，十語落成 309.md
-        if zh not in has_slug and ascii_fallback != stem:
+        if zh not in has_slug and zh not in held and ascii_fallback != stem:
             unslugged.append(zh)
-    return {"available": True, "unslugged": unslugged}
+    return {"available": True, "unslugged": unslugged, "held": len(held)}
 
 
 def duplicate_footnote_ids(text: str) -> list[str]:
@@ -603,6 +607,8 @@ def main():
         print(f"   {'✅' if cx.get('available') else '➖'} codex      "
               f"{cx.get('hint') or cx.get('version')}")
         sr = report["slug_registration"]
+        if sr.get("held"):
+            print(f"   ⏸️ 暫不翻譯清單 {sr['held']} 篇（knowledge/_slug-hold.json），不補 slug")
         if sr.get("unslugged"):
             n = len(sr["unslugged"])
             print(f"   ⚠️ 缺 slug    {n} 篇新母稿沒有 slug，十二語都排不進佇列："
