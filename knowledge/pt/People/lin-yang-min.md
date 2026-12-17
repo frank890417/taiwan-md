@@ -1,16 +1,16 @@
 ---
 title: 'Lin Yang-min: autor de "Não Despreze Taiwan" e uma epopeia taiwanesa de 9000 versos'
-description: 'Em 1987, aos 32 anos, Lin Yang-min escreveu "Não Despreze Taiwan"; o poema foi depois musicado e continuou a ser cantado na cerimónia do Dia Nacional de 2016. Em 1991, Hsu Ching-chun ganhou o Golden Melody Award de Melhor Cantora Taiwanesa com essa canção, e Lin ganhou simultaneamente o de Melhor Letrista de Canção em Dialeto, mas não compareceu para receber o prémio. A sua epopeia taiwanesa "Lágrimas de Rouge" tem 9 mil versos e 110 mil caracteres, sendo o poema mais longo da história literária de Taiwan; em 1991, fundou com Lin Tsung-yuan, Huang Chin-lien e outros a Sociedade de Poesia Fan-shu, a primeira associação de Taiwan a defender a escrita na língua materna.'
+description: 'Em 1987, aos 32 anos, Lin Yang-min escreveu "Não Despreze Taiwan"; o poema foi musicado e cantado na cerimônia do Dia Nacional de 2016. Em 1991, Hsu Ching-chun ganhou o Golden Melody de melhor cantora taiwanesa com a música, e Lin recebeu o prêmio de melhor letrista em dialeto, mas não compareceu para recebê-lo. Sua epopeia taiwanesa "Lágrimas de Rouge" tem 9 mil versos e 110 mil caracteres, o poema mais longo da história literária de Taiwan; em 1991, fundou com Lin Tsung-yuan, Huang Chin-lien e outros a Sociedade de Poesia Batata-Doce, o primeiro grupo de Taiwan a defender a escrita na língua materna.'
 date: 2026-10-15
 category: 'People'
 tags:
   [
-    'Figuras',
+    'Personagem',
     'Lin Yang-min',
-    'Literatura Taiwanesa',
+    'literatura taiwanesa',
     'Lágrimas de Rouge',
     'Não Despreze Taiwan',
-    'Movimento da Língua Materna',
+    'movimento pela língua materna',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-17T19:33:02+08:00'
+translatedAt: '2026-12-17T21:14:56+08:00'
 ---
 
 # Lin Yang-min: autor de "Não Despreze Taiwan" e uma epopeia taiwanesa de 9000 versos
 
-> **Visão geral em 30 segundos:** Em 1987, aos 32 anos, Lin Yang-min escreveu "Não Despreze Taiwan"; este poema foi depois musicado e amplamente cantado. Em 1991, Hsu Ching-chun ganhou o Golden Melody Award de Melhor Cantora Taiwanesa com esta canção, e o letrista Lin Yang-min ganhou simultaneamente o de Melhor Letrista de Canção em Dialeto, mas não foi receber o prémio. A sua epopeia taiwanesa "Lágrimas de Rouge" tem 9 mil versos e 110 mil caracteres, sendo o poema mais longo da história literária de Taiwan.
+> **Visão geral em 30 segundos:** Em 1987, aos 32 anos, Lin Yang-min escreveu "Não Despreze Taiwan"; este poema foi depois musicado e amplamente cantado. Em 1991, Hsu Ching-chun ganhou o Golden Melody de melhor cantora taiwanesa com esta canção, e Lin, como letrista, recebeu simultaneamente o prêmio de melhor letrista em dialeto, mas não compareceu para recebê-lo. Sua epopeia taiwanesa "Lágrimas de Rouge" tem 9 mil versos e 110 mil caracteres, sendo o poema mais longo da história literária de Taiwan.
 
-**Palavras-chave**: Lin Yang-min、Não Despreze Taiwan、Lágrimas de Rouge、Literatura Taiwanesa、Sociedade de Poesia Fan-shu
+**Palavras-chave**: Lin Yang-min、Não Despreze Taiwan、Lágrimas de Rouge、literatura taiwanesa、Sociedade de Poesia Batata-Doce
 
 ---
 
-## 1987, aos 32 anos, ele escreveu aquele poema
+## 1987: aos 32 anos ele escreveu aquele poema
 
-Em 1987, Lin Yang-min tinha 32 anos e escreveu "Não Despreze Taiwan". Uma reportagem da PTS de 2019 registou o fenómeno que ele observou na época; ele próprio disse-o assim: «Naquele tempo, o fenómeno generalizado entre os taiwaneses era a falta de confiança em si mesmos, a ausência de uma dor profunda por Taiwan; este fenómeno não deveria existir.»[^1]
+Em 1987, Lin Yang-min tinha 32 anos e escreveu "Não Despreze Taiwan". Uma reportagem da PTS de 2019 registrou o fenômeno que ele observou na época; ele próprio disse assim: «Naquele tempo, o fenômeno generalizado entre os taiwaneses era a falta de autoconfiança, a ausência de uma dor profunda por Taiwan; esse fenômeno não deveria existir.»[^1]
 
-Depois de publicado, o poema foi musicado; a reportagem da PTS descreve que «frequentemente há bandas a tocá-lo e cantá-lo, comovendo muitas pessoas», e que continuou a ser cantado na cerimónia do Dia Nacional do ano 105 da República (2016).[^1] O mesmo entrevistado, diante da câmara, enquadra a questão como uma responsabilidade: «Os taiwaneses devem, independentemente de como Taiwan esteja, se Taiwan estiver realmente mal, devemos melhorá-la para que fique bem; se estiver bem, devemos continuar a promovê-la, a mantê-la ainda melhor; esta é a responsabilidade que um taiwanês deve ter profundamente para com esta terra.»[^1]
+Após sua publicação, o poema foi musicado. A reportagem da PTS descreve que «frequentemente bandas o tocavam e cantavam, comovendo muitas pessoas», e que continuou a ser cantado na cerimônia do Dia Nacional do ano 105 da República (2016).[^1] O mesmo entrevistado, diante das câmeras, apresentou isso como uma responsabilidade: «Os taiwaneses devem, independentemente de como Taiwan esteja, se Taiwan estiver realmente mal, devemos melhorá-la para que fique bem; se estiver bem, devemos continuar a promovê-la, a mantê-la ainda melhor; esta é a responsabilidade que um taiwanês deve ter profundamente para com esta terra.»[^1]
 
-Uma obra escrita aos 32 anos veio a ser tocada e cantada por um período mais longo do que a era em que nasceu. A outra ponta desta linha é a sua decisão de passar do chinês para o taiwanês.
+Uma obra escrita aos 32 anos acabou sendo executada e cantada por um período mais longo do que a era em que nasceu. A outra ponta dessa linha é sua decisão de mudar do chinês padrão para o taiwanês.
 
-## 1991, aqueles dois Golden Melody Awards, ele só foi buscar um
+## 1991: aqueles dois Golden Melody, ele só foi buscar um
 
-Em 1991, os Golden Melody Awards levaram este poema a um palco maior. Nesse ano, Hsu Ching-chun ganhou o prémio de Melhor Cantora Taiwanesa com "Não Despreze Taiwan", e o letrista Lin Yang-min ganhou simultaneamente o de Melhor Letrista de Canção em Dialeto.[^1][^2] Ele não foi receber o prémio.
+O Golden Melody de 1991 levou este poema a um palco maior. Naquele ano, Hsu Ching-chun ganhou o prêmio de melhor cantora taiwanesa com "Não Despreze Taiwan", e Lin Yang-min, como letrista, recebeu simultaneamente o prêmio de melhor letrista em dialeto.[^1][^2] Ele não foi buscar o prêmio.
 
-Em 2019, ao recordar aquela noite, o seu tom não soa como o de quem fala de uma injustiça: «Ela ganhou o prémio de Cantora do Ano, o Cantora do Ano daquele ano; eu era o Melhor Letrista dos Golden Melody Awards, mas não fui receber o prémio; o significado do prémio é para o indivíduo, eu acho que o país é mais importante, esta terra é mais importante.»[^2]
+Em 2019, ao recordar aquela noite, seu tom não parecia o de quem narra uma injustiça: «Ela ganhou o prêmio de melhor cantora, a melhor cantora daquele ano; eu era o melhor letrista do Golden Melody, mas não fui buscar o prêmio. O significado do prêmio é para o indivíduo; eu acho que o país é mais importante, esta terra é mais importante.»[^2]
 
-A entrada da Wikipédia situa a sua viragem criativa no mesmo período: ele escrevia originalmente em chinês, e começou a criar literatura em taiwanês em 1983. Em 1987, fundou com Sung Tse-lai (宋澤萊), Lin Shuang-pu (林雙不), Lin Wen-chin (林文欽), Li Chiao (李喬), Hsieh Chang-ting (謝長廷), Wang Shih-hsun (王世勛), Chung Yi-jen (鍾逸人) e outros a revista "Nova Cultura de Taiwan", advogando a cultura local de Taiwan.[^3] Este ano coincide exactamente com o da publicação de "Não Despreze Taiwan".
+O verbete da Wikipédia situa sua virada criativa no mesmo período: ele originalmente escrevia em chinês padrão; a partir de 1983 iniciou a criação literária em taiwanês. Em 1987, fundou com Song Ze-lai, Lin Shuang-bu, Lin Wen-qin, Li Qiao, Xie Chang-ting, Wang Shih-hsun, Chung Yi-jen e outros a revista _Nova Cultura de Taiwan_, defendendo a cultura local de Taiwan.[^3] Este ano coincidiu exatamente com o ano em que "Não Despreze Taiwan" viu a luz.
 
 ## Os 9000 versos de "Lágrimas de Rouge"
 
-A obra a que dedicou mais tempo não é aquele poema curto; a reportagem da PTS é directa: o poema taiwanês "Lágrimas de Rouge" de Lin Yang-min tem 9 mil versos e 110 mil caracteres, sendo o poema mais longo da história literária de Taiwan.[^2] A reportagem também menciona que ele fundou com um grupo de idealistas a revista "Frente de Literatura Taiwanesa", promovendo a literatura taiwanesa, na esperança de que o taiwanês pudesse ser transmitido de geração em geração.[^2]
+A obra à qual dedicou mais tempo não é aquele poema curto. A reportagem da PTS é direta: o poema taiwanês "Lágrimas de Rouge" de Lin Yang-min tem 9 mil versos e 110 mil caracteres, sendo o poema mais longo da história literária de Taiwan.[^2] A reportagem também menciona que ele, com um grupo de idealistas, fundou a revista _Frente de Literatura Taiwanesa_, promovendo a literatura taiwanesa, na esperança de que o taiwanês pudesse ser transmitido de geração em geração.[^2]
 
-A entrada da Wikipédia avança mais na caracterização desta obra, registando que é a «primeira epopeia da literatura taiwanesa, e também o poema mais longo da história literária de Taiwan até hoje», e anota que foi publicada em 2002 pela Editora Chinping de Tainan; a mesma entrada também menciona que o seu romance "O Sutra da Saudade de Bodhi" (菩提相思經) foi seleccionado para o Top 101 de Romances Pós-Guerra de Taiwan, e que tanto "Lágrimas de Rouge" como "O Sutra da Saudade de Bodhi" são listados como obras clássicas da literatura taiwanesa.[^3]
+O verbete da Wikipédia avança mais na definição desta obra, registrando que é a «primeira epopeia da literatura taiwanesa, e também o poema mais longo da história literária de Taiwan até hoje», e anota que foi publicada em 2002 pela editora True Peace de Tainan; o mesmo verbete também menciona que seu romance longo _Sutra do Amor Bodhi_ foi selecionado para o TOP 100 de romances longos do pós-guerra em Taiwan, e que tanto _Lágrimas de Rouge_ quanto _Sutra do Amor Bodhi_ são listados como obras clássicas da literatura taiwanesa.[^3]
 
-Juntando as duas fontes, a escala desta obra torna-se clara: em número de versos e de caracteres, não tem rival na história literária de Taiwan. Só em 2002 saiu em formato de livro, quase vinte anos depois de ele ter começado a criar em taiwanês, em 1983.[^2][^3]
+Juntando as duas fontes, a escala da obra fica clara: em número de versos e caracteres, não tem rival na história literária de Taiwan. Ela só ganhou forma de livro em 2002, quase vinte anos depois de ele ter começado a criar em taiwanês, em 1983.[^2][^3]
 
-## Sociedade de Poesia Fan-shu: a primeira associação de Taiwan a defender a escrita na língua materna
+## Sociedade de Poesia Batata-Doce: o primeiro grupo de Taiwan a defender a escrita na língua materna
 
-Para além da escrita, a sua posição no movimento é frequentemente citada. A Wikipédia regista que, em 1991, ele fundou com Lin Tsung-yuan (林宗源), Huang Chin-lien (黃勁連), Li Chin-an (李勤岸), Chen Ming-jen (陳明仁) e outros a «Sociedade de Poesia Fan-shu», a primeira associação de Taiwan a defender a escrita na língua materna. Em 1995, foi presidente fundador da Associação de Promoção da Língua Taiwanesa, e lançou o "Mensário Taiwanês Ke-tang" (茄苳台文月刊), impulsionando a educação na língua materna e defendendo a elevação do estatuto do taiwanês.[^3]
+Além da escrita, sua posição no movimento é frequentemente citada. A Wikipédia registra que em 1991 ele fundou com Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen e outros a «Sociedade de Poesia Batata-Doce», que foi o primeiro grupo de Taiwan a defender a escrita na língua materna. Em 1995, serviu como presidente fundador da Associação de Promoção da Língua Taiwanesa, e lançou a _Revista Mensal Taiwanesa Qiaotong_, impulsionando a educação na língua materna e defendendo a elevação do status do taiwanês.[^3]
 
-A mesma entrada regista o seu papel nas controvérsias: durante as disputas sobre literatura taiwanesa em 1989 e 1991, ele participou nas batalhas de palavras e foi um dos seus detonadores; a entrada define-o como «construtor da teoria da literatura taiwanesa» e chama-lhe o primeiro poeta do pós-guerra a levar a prosa taiwanesa para o domínio da literatura pura.[^3] Estes são os registos da entrada; o presente texto limitou-se a citá-los, para que o leitor possa confrontá-los com outra documentação académica.
+O mesmo verbete também registra seu papel nas controvérsias: durante as disputas literárias taiwanesas de 1989 e 1991, ele tanto participou das batalhas de palavras quanto foi um dos que as incendiaram; o verbete o define como «construtor da teoria da literatura taiwanesa» e o chama de primeiro poeta do pós-guerra a levar a prosa taiwanesa ao domínio da literatura pura.[^3] Estes são os registros do verbete; o presente texto apenas os reproduz, para que o leitor possa conferir com outra bibliografia.
 
-Ele nasceu a 19 de Dezembro de 1955 na cidade de Taibao, Condado de Chiayi; estudou na Escola Normal Provincial de Chiayi e no Departamento de Chinês da Universidade Fu Jen; após a formatura, foi professor do ensino primário e leccionou como docente convidado no Departamento de Chinês da Universidade Providence. Além de poesia, escreveu ensaios, romances, peças de teatro e crítica; editou o "Dicionário Conciso Taiwanês" e organizou antologias como "Sessenta Anos de Poesia Taiwanesa".[^3]
+Ele nasceu em 19 de dezembro de 1955 em Taibao, condado de Chiayi; estudou na Escola Normal Provincial de Chiayi e no Departamento de Chinês da Universidade Fu Jen; após formar-se, foi professor de escola primária e também lecionou como professor convidado no Departamento de Chinês da Universidade Providence. Além de poesia, escreveu ensaios, romances, roteiros e críticas; compilou o _Dicionário Conciso de Taiwanês_ e organizou antologias como _Sessenta Anos de Poesia Taiwanesa_.[^3]
 
 ## Por que esta página merece estar aqui
 
-A literatura taiwanesa é o ramo que mais tarde conquistou o seu lugar na história literária de Taiwan. Antes disso, os nomes que entraram na história literária passaram quase todos pela barreira linguística do chinês ou do japonês; escrever na língua materna teve de esperar que a política linguística abrandasse, para só então ganhar lentamente o seu próprio espaço e teoria. Nesta linha, Hsiang-yang (向陽) levou a poesia taiwanesa à revista "Li" (《笠》) em 1976, e Lin Yang-min completou, a partir dos anos 1980, a organização e a teoria do movimento; ambos já têm entradas próprias — «Sociedade de Poesia Li» e «Chiang Wei-wen» — que permitem dar continuidade à leitura.[^3]
+A literatura taiwanesa é o ramo que mais tarde conquistou seu lugar na história literária de Taiwan. Antes disso, os nomes inscritos na história literária quase todos passaram primeiro pelas barreiras linguísticas do chinês ou do japonês; escrever na língua materna teve de esperar o afrouxamento da política linguística para, lentamente, ganhar posição e teoria própria. Nesta linha, Yang Chao (向陽) levou a poesia taiwanesa à revista _Lírio_ (《笠》) em 1976; Lin Yang-min, a partir dos anos 1980, completou a organização e a teoria do movimento; ambos já têm entradas que podem ser lidas em sequência: 〈Sociedade de Poesia Lírio〉 e 〈Chiang Wei-wen〉.[^3]
 
 **Leitura complementar**:
 
-- [História Literária de Taiwan](/pt/art/history-of-taiwanese-literature) — O lugar da literatura na língua materna no conjunto da história literária de Taiwan
-- [Sociedade de Poesia Li](/pt/art/li-poetry-society) — A noite de 1976 em que Hsiang-yang publicou poesia taiwanesa na "Li", outra trincheira que pôs o local na poesia
+- [História da literatura de Taiwan](/pt/art/history-of-taiwanese-literature) — A posição da literatura na língua materna no conjunto da história literária de Taiwan
+- [Sociedade de Poesia Lírio](/pt/art/li-poetry-society) — A noite de 1976 em que Yang Chao publicou poesia taiwanesa na _Lírio_, outra trincheira que pôs o local na poesia
 - [Chiang Wei-wen](/pt/people/chiung-wi-vun) — Sistemas de escrita taiwanesa e a frente contemporânea dos direitos linguísticos
 
 ## Referências
 
-[^1]: [Criação de "Não Despreze Taiwan" — Lin Yang-min impulsiona literatura taiwanesa (PTS Notícias, 2019-04-20)](https://news.pts.org.tw/article/429457) — Reportagem "Figuras de Verdade" da PTS: "Não Despreze Taiwan" escrito em 1987, ele tinha 32 anos; o poema foi musicado e cantado na cerimónia do Dia Nacional de 2016; inclui dois excertos em que ele fala da auto-identificação dos taiwaneses.
+[^1]: [Criação de "Não Despreze Taiwan" — Lin Yang-min impulsiona literatura taiwanesa (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — Reportagem _Figuras de Verdade_ da PTS: "Não Despreze Taiwan" escrito em 1987, ele tinha 32 anos; o poema foi musicado e cantado na cerimônia do Dia Nacional do ano 105 da República; inclui duas falas suas sobre a autoidentificação dos taiwaneses.
 
-[^2]: [Criação de "Não Despreze Taiwan" — Lin Yang-min impulsiona literatura taiwanesa (PTS Notícias, 2019-04-26)](https://news.pts.org.tw/article/430003) — Reportagem de seguimento do mesmo programa: em 1991 Hsu Ching-chun ganhou com essa canção o Golden Melody Award de Melhor Cantora Taiwanesa, Lin Yang-min ganhou o de Melhor Letrista de Canção em Dialeto; inclui o seu depoimento sobre não ter ido receber o prémio, e os dados de "Lágrimas de Rouge" (9 mil versos, 110 mil caracteres) e a fundação da revista "Frente de Literatura Taiwanesa".
+[^2]: [Criação de "Não Despreze Taiwan" — Lin Yang-min impulsiona literatura taiwanesa (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Reportagem de acompanhamento do mesmo programa: em 1991 Hsu Ching-chun ganhou com a música o Golden Melody de melhor cantora taiwanesa; Lin Yang-min recebeu o de melhor letrista em dialeto; inclui sua fala sobre não ter ido buscar o prêmio, e os dados de _Lágrimas de Rouge_ (9 mil versos, 110 mil caracteres) e a fundação da revista _Frente de Literatura Taiwanesa_.
 
-[^3]: [Lin Yang-min — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Fonte cronológica e bibliográfica: local e data de nascimento, formação e cargos docentes, lista de cofundadores da "Nova Cultura de Taiwan", Sociedade de Poesia Fan-shu e Associação de Promoção da Língua Taiwanesa, dados de publicação de "Lágrimas de Rouge" e registo de selecção de "O Sutra da Saudade de Bodhi". Esta entrada apresenta as etiquetas de manutenção «suspeita de promoção» e «falta de fontes»; o presente texto extrai apenas os factos cronológicos e bibliográficos.
+[^3]: [Lin Yang-min — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Fonte cronológica e bibliográfica: local e data de nascimento, formação e cargos docentes, lista de cofundadores da _Nova Cultura de Taiwan_, Sociedade de Poesia Batata-Doce e Associação de Promoção da Língua Taiwanesa, dados de publicação de _Lágrimas de Rouge_ e registro de seleção de _Sutra do Amor Bodhi_. Este verbete possui etiquetas de manutenção «suspeita de promoção» e «falta de fontes»; o presente texto extrai apenas os fatos cronológicos e bibliográficos.
