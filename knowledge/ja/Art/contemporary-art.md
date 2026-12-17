@@ -1,9 +1,9 @@
 ---
-title: '台湾の当代美術'
-description: '北美館からベネチア双年展台湾館まで、台湾の当代美術がグローバルステージで占める独自の地位'
+title: '台湾の現代美術'
+description: '解厳後の芸術生態の勃興、1983年の北美館開館からオルタナティブ・スペースの台頭まで、台湾の芸術家たちは植民地支配、戒厳令、民主化の経験を通じて政治、民族、ジェンダーの諸問題を拡張してきました。1995年以降、ヴェネツィア・ビエンナーレへの参加を継続し、2003年には中国の介入によりパラレル展として出展しました。黄心健のVR作品『輪廻』が2022年にアルス・エレクトロニカ栄誉賞を受賞。半導体技術がニュー・メディア創作を育み、南島（アウストロネシア）との連結と脱中央集権の傾向が台北中心主義を揺るがし、歴史的トラウマを世界と対話する言語へと転換させています。'
 date: 2026-03-17
 category: 'Art'
-tags: ['art', 'contemporary', 'culture', 'museums']
+tags: ['芸術', '現代', '文化', '美術館']
 subcategory: '當代藝術'
 author: 'Taiwan.md Contributors'
 readingTime: 8
@@ -13,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:3041eabbe02feebf'
 sourceBodyHash: 'sha256:71f7a0b38a49387b'
-translatedAt: '2026-09-21T00:58:24+08:00'
+translatedAt: '2026-12-16T23:22:30.249010+00:00'
 ---
 
 # 台湾の当代美術
