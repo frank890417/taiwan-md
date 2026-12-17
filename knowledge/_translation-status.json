@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T05:56:33+08:00",
-    "zhCommitHead": "f1269ea07c",
+    "lastUpdated": "2026-12-18T06:34:28+08:00",
+    "zhCommitHead": "534ca42392",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 10,
         "metadata_stale": 23,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "fr": {
@@ -76,18 +76,18 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1262,
+        "fresh": 1263,
         "stale": 5,
         "metadata_stale": 36,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1214,
+        "fresh": 1215,
         "stale": 24,
         "metadata_stale": 64,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "ar": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1170,
+        "fresh": 1171,
         "stale": 30,
         "metadata_stale": 103,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       }
     },
@@ -25545,8 +25545,8 @@
           "sourceContentHash": "sha256:29efa0ee29067670",
           "sourceBodyHash": "sha256:1a4b3c611b11c015",
           "translatedAt": "2026-12-18T00:49:18+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9c4dfeca",
+          "translationLastModified": "2026-12-18T05:56:33+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 24111,
@@ -47811,8 +47811,8 @@
           "sourceContentHash": "sha256:724eba6353ba61e9",
           "sourceBodyHash": "sha256:c3165fe50a71279a",
           "translatedAt": "2026-12-18T00:49:18+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "9c4dfeca",
+          "translationLastModified": "2026-12-18T05:56:33+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 25758,
@@ -47837,7 +47837,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Art/budaixi-dialogue-industry.md",
+          "translatedFrom": "Art/布袋戲口白與產業.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:724eba6353ba61e9",
+          "sourceBodyHash": "sha256:c3165fe50a71279a",
+          "translatedAt": "2026-12-18T00:49:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 27636,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -47849,10 +47862,36 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Art/budaixi-dialogue-industry.md",
+          "translatedFrom": "Art/布袋戲口白與產業.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:724eba6353ba61e9",
+          "sourceBodyHash": "sha256:c3165fe50a71279a",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 26610,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Art/budaixi-dialogue-industry.md",
+          "translatedFrom": "Art/布袋戲口白與產業.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:724eba6353ba61e9",
+          "sourceBodyHash": "sha256:c3165fe50a71279a",
+          "translatedAt": "2026-12-18T00:49:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 55351,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -47861,7 +47900,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Art/budaixi-dialogue-industry.md",
+          "translatedFrom": "Art/布袋戲口白與產業.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:724eba6353ba61e9",
+          "sourceBodyHash": "sha256:c3165fe50a71279a",
+          "translatedAt": "2026-12-18T00:49:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 26864,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
