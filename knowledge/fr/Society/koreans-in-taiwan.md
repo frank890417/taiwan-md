@@ -1,15 +1,15 @@
 ---
-title: "Les Coréens à Taïwan : Du réseau de la vie scolaire de l'école coréenne de Kaohsiung aux écrans de smartphone"
-description: "Les Coréens à Taïwan ne sont pas seulement des influenceurs visibles, mais une communauté quotidienne tissée par les anciens quartiers de Kaohsiung, l'éducation bilingue, les échanges de jeunes, les étudiants étrangers et les familles."
+title: "Les Coréens à Taïwan : de l'école coréenne de Kaohsiung au réseau de vie numérique"
+description: "En 2013, la session d'après-midi de l'École internationale coréenne de Kaohsiung ne comptait que 20 élèves, les enfants fréquentant les écoles primaires taïwanaises le matin et apprenant le coréen ainsi que la musique traditionnelle Siwu l'après-midi ; en 2016, Kaohsiung comptait 402 résidents coréens et 120 membres de l'Association coréenne. En 2024, 2 418 étudiants coréens sont venus étudier à Taïwan, tandis que 2 150 étudiants taïwanais se sont rendus en Corée, l'Université Hanyang ayant établi des partenariats avec 34 universités taïwanaises. Le visa de vacances-travail entre Taïwan et la Corée est en vigueur depuis 2011 pour les candidats âgés de 18 à 34 ans ; ces dernières années, des créateurs de contenu voyageant à Taïwan comme Weisuanren ou Jinzhengu ont permis à cette communauté d'être davantage mise en lumière."
 date: 2026-08-21
 category: 'Society'
 tags:
   [
-    'Les Coréens à Taïwan',
+    'Coréens à Taïwan',
     'Immigration coréenne',
     'Échanges Taïwan-Corée',
-    'École coréenne de Kaohsiung',
-    'Culture transnationale',
+    'École internationale coréenne de Kaohsiung',
+    'Vie interculturelle',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-11T06:22:31+08:00'
+translatedAt: '2026-12-17T03:37:37.852063+00:00'
 ---
 
 ![Vue nocturne de Kaohsiung. Cette ville a été le cadre de vie important de l'école coréenne et de l'association locale des Coréens à Taïwan.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)

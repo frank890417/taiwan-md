@@ -1,16 +1,16 @@
 ---
-title: 'Le développement de la modernisation agricole à Taïwan'
-description: "Analyse du processus de transition de l'agriculture traditionnelle vers une agriculture moderne et raffinée à Taïwan, incluant les modèles innovants tels que l'agriculture biologique, la régénération rurale et l'agritourisme."
+title: 'Modernisation du développement agricole à Taïwan'
+description: "Les projets d'irrigation tels que le Grand Canal de Jianan pendant la période coloniale japonaise et la sélection du riz Penglai ont posé les bases du secteur, tandis que la réforme agraire de l'après-guerre a permis aux métayers de devenir des propriétaires terriens. À partir des années 1980, le pays s'est tourné vers l'agriculture de précision. En 2009, l'Exécutif a adopté le programme pour une agriculture de précision, saine et d'excellence. Lorsque le système de certification biologique a été mis en place en 2007, il ne représentait que 0,24 % des terres cultivées ; fin 2025, il atteindra 21 871 hectares, soit 2,81 %, avec un total de 3,67 % si l'on inclut les pratiques agricoles respectueuses de l'environnement. La mise en œuvre de la régénération rurale en 2010 a favorisé le développement successif de l'agriculture récréative et de l'agriculture intelligente, permettant à Taïwan de répondre à l'exode de la main-d'œuvre rurale post-industrialisation par la spécialisation des petites exploitations."
 date: 2026-03-18
 category: 'Economy'
 tags:
   [
-    'Agriculture',
-    'Agriculture raffinée',
-    'Agriculture biologique',
-    'Régénération rurale',
-    'Agritourisme',
-    'Modernisation',
+    'agriculture',
+    'agriculture de précision',
+    'agriculture biologique',
+    'régénération rurale',
+    'agriculture récréative',
+    'modernisation',
   ]
 subcategory: '農業經濟'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 17
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣農業現代化發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8c2c2c2ee5f2b237'
 sourceBodyHash: 'sha256:c2c5a393d951d7c5'
-translatedAt: '2026-11-18T12:05:23.856295+00:00'
+translatedAt: '2026-12-17T03:42:31.193266+00:00'
 ---
 
 # Développement de la modernisation agricole à Taïwan

@@ -1,15 +1,15 @@
 ---
-title: 'La littérature taïwanaise durant la période coloniale japonaise'
-description: "L'évolution de la littérature taïwanaise entre 1895 et 1945, sous la domination japonaise : du chinois classique au mouvement de la nouvelle littérature, exploration de l'identité culturelle et de l'éveil national dans un contexte colonial."
+title: "Littérature taïwanaise sous l'occupation japonaise"
+description: "Après le traité de Taipei en 1895, les intellectuels taïwanais ont cherché une nouvelle place d'écriture dans un contexte colonial. En 1924, Zhang Wojun a publié « Une lettre aux jeunes Taïwanais » dans le Taiwan Minpao, déclenchant un débat littéraire entre tradition et modernité ; Lai He a établi la tradition du vernaculaire et du réalisme avec des œuvres telles que « Le vacarme » et « La balance ». En 1934, Zhang Shenqie a lancé Taiwan Wenyi, suivi par Yang Kui qui a fondé Taiwan New Literature en 1935. Après le début de la politique de japonisation en 1937, des auteurs comme Lü Heruo et Zhang Wenhuan se sont tournés vers l'écriture en japonais. La tradition réaliste et la conscience d'indigénisation de cette période sont devenues les piliers du développement de la littérature taïwanaise d'après-guerre."
 date: 2026-03-18
 category: 'Art'
 tags:
   [
-    'Littérature',
-    'Période coloniale japonaise',
-    'Littérature coloniale',
-    'Nouvelle littérature taïwanaise',
-    'Identité culturelle',
+    'littérature',
+    "période de l'occupation japonaise",
+    'littérature coloniale',
+    'nouvelle littérature taïwanaise',
+    'identité culturelle',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%96%B0%E8%8A%B3%E6%98%A
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/日治時期文學.md'
-sourceCommitSha: '3514d2e772'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:8550a0e96ec63328'
 sourceBodyHash: 'sha256:cdac52d716f6cddc'
-translatedAt: '2026-12-16T01:24:44.713973+00:00'
+translatedAt: '2026-12-17T03:45:00.114292+00:00'
 ---
 
 # La littérature taïwanaise durant la période coloniale japonaise

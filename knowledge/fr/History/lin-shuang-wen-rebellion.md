@@ -1,14 +1,14 @@
 ---
-title: "L'incident de Lin Shuangwen : Comment l'Empire des Qing a réappris à gouverner Taïwan"
-description: "À partir de la fin de l'année 1786, l'incident de Lin Shuangwen au centre de l'île n'était pas seulement une révolte populaire que la cour des Qing qualifiait de « pacifiée », mais a également contraint l'Empire à modifier ses politiques portuaires, des soldats-gardiens (tunding) et de fortification."
+title: "L'incident Lin Shuangwen : comment l'Empire Qing a réappris à gouverner Taïwan"
+description: "À la fin de l'année 1786, Lin Shuangwen, originaire de Dali Kui à Changhua, s'est retrouvé impliqué dans un conflit lors d'une opération gouvernementale contre la société Tiandihui. Au début de l'année 1787, il a pris le contrôle de la ville de Changhua, avec le soutien simultané de Datian dans la zone de Nanluzhuang. Il a fallu plus d'un an à la cour Qing pour mobiliser des troupes par voie maritime et capturer Lin Shuangwen vivant au printemps 1788. Suite à cet événement, l'Empire Qing a modifié sa méthode de gouvernance de Taïwan en ouvrant davantage de ports de traversée dans le nord, en mettant en œuvre le système de milice agricole (Tunding) et en assouplissant les règles de construction de fortifications. La « Carte des combats pour la pacification de Taïwan » dépeint cette guerre comme une victoire impériale, tandis que Jinniang, une femme indigène de Fengshan, est restée célèbre dans les archives en tant que stratège militaire."
 date: 2026-08-20
 category: 'History'
 tags:
   [
     'Lin Shuangwen',
-    'Période des Qing',
-    'Révolte populaire',
-    'Gouvernance de Taïwan',
+    'période Qing',
+    'révolte populaire',
+    'gouvernance de Taïwan',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'cc8c43d5f9'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:f71ad61008d61c9c'
 sourceBodyHash: 'sha256:c6270640e6c62260'
-translatedAt: '2026-12-05T23:50:55.306296+00:00'
+translatedAt: '2026-12-17T03:47:02.844966+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Fin 1786, un conflit local à Daliyi, Changhua, s'est transformé en l'une des plus grandes révoltes populaires de l'époque Qing à Taïwan. Les actions de Lin Shuangwen, Zhuang Datian, Jin Niang et d'autres ont contraint la cour Qing à mobiliser des troupes à travers les provinces, et à réorganiser après la guerre les ports de traversée, le système de tunting et la défense des villes. Cet article ne se contente pas de présenter l'événement comme « la pacification de la rébellion par l'armée Qing », mais interroge la manière dont une guerre a changé la façon dont l'empire gouvernait Taïwan.

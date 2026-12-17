@@ -1,15 +1,15 @@
 ---
-title: 'Écologie marine et préservation des récifs coralliens à Taïwan'
-description: 'Entourée de tous côtés par la mer, Taïwan abrite une biodiversité marine exceptionnelle. De la crise du blanchissement des coraux à la protection des cétacés, découvrez les enjeux et les défis des parcs marins nationaux.'
+title: 'Écosystèmes marins et conservation des récifs coralliens à Taïwan'
+description: "Les eaux de Taïwan couvrent 170 000 km², recensant plus de 3 000 espèces de poissons et 32 espèces de cétacés, avec des coraux constructeurs de récifs répartis en 60 genres et 240 espèces. À l'été 2020, la température de l'eau est restée supérieure à 29°C, entraînant un taux de blanchissement des coraux de 90 % à Wanlitong, dans le parc de Kenting ; les suivis à long terme de l'Academia Sinica montrent que le taux de couverture corallienne vivante a chuté d'environ 50 % au cours des 30 dernières années. Le gouvernement a établi quatre parcs nationaux marins : Kenting, l'atoll de Dongsha, les quatre îles au sud de Penghu et Taijiang. Parmi eux, le taux de couverture corallienne vivante de l'atoll de Dongsha se maintient au-dessus de 70 %. Quant à la population de dauphins blancs de Taïwan, il n'en reste qu'environ 50 individus, répartis le long de la côte ouest, de Miaoli à Tainan."
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'écologie marine',
-    'préservation des récifs coralliens',
+    'écosystème marin',
+    'conservation des récifs coralliens',
     'protection des cétacés',
-    'parcs marins nationaux',
-    'aires marines protégées',
+    'parc national marin',
+    'aire marine protégée',
     'biodiversité',
   ]
 subcategory: '國家公園與步道'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T20:21:41.999550+00:00'
+translatedAt: '2026-12-17T03:46:01.416550+00:00'
 ---
 
 # Écologie marine et préservation des récifs coralliens à Taïwan

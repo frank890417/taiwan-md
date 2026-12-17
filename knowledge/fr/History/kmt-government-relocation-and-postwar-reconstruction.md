@@ -1,22 +1,21 @@
 ---
-title: "Le repli du gouvernement nationaliste à Taïwan et la reconstruction d'après-guerre"
-description: "Yan Chia-kan a quitté le Fujian pour assister à l'exil du gouvernement nationaliste en 1949. 1,2 million de civils et soldats, 38 ans de loi martiale, réforme agraire — comment cette période a-t-elle redessiné Taïwan ?"
+title: "Le transfert du gouvernement national à Taïwan et la reconstruction d'après-guerre"
+description: "Après la défaite lors de la guerre civile entre le Kuomintang et le Parti communiste en 1949, le gouvernement de la République de Chine s'est installé à Taipei le 7 décembre, accompagné d'environ 1,2 million de militaires et de civils. L'état de siège promulgué en mai de la même année a duré 38 ans et 2 mois, jusqu'à sa levée par Chiang Ching-kuo en 1987, période durant laquelle environ 140 000 personnes ont été impliquées dans des affaires politiques. Le gouvernement a simultanément promu la réduction de 37,5 % des loyers, l'attribution des terres publiques et le principe « la terre appartient à celui qui la cultive ». En juin 1949, une réforme monétaire a été mise en œuvre avec l'émission du nouveau dollar taïwanais. De 1951 à 1965, le pays a reçu 1,482 milliard de dollars US d'aide américaine, et les villages de militaires (juncun) ont été créés pour installer les familles des soldats, remodelant ainsi la structure démographique, rurale et économique."
 date: 2026-03-18
+category: 'History'
 tags:
   [
-    'Gouvernement nationaliste',
-    'Exil à Taïwan',
+    'Gouvernement national',
+    'Transfert du gouvernement à Taïwan',
     "Reconstruction d'après-guerre",
     '1949',
     'Guerre civile chinoise',
-    'Migrants continentaux',
-    'Yan Chia-kan',
-    'Période de loi martiale',
+    'Immigration des provinces extérieures',
+    'Yen Chia-kan',
+    'Période de la loi martiale',
   ]
 subcategory: '戰後與威權'
-category: 'History'
 author: 'Taiwan.md'
-readingTime: 18
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
@@ -24,11 +23,12 @@ image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-05-17T05:33:00Z'
+translatedAt: '2026-12-17T03:47:55.081489+00:00'
 ---
 
 # Le repli du gouvernement nationaliste à Taïwan et la reconstruction d'après-guerre

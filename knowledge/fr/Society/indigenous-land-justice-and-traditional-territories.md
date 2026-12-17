@@ -1,6 +1,6 @@
 ---
 title: 'Justice foncière et territoires traditionnels des peuples autochtones de Taïwan'
-description: "Le contexte historique des droits fonciers des peuples autochtones de Taïwan, l'évolution du cadre juridique, les controverses autour de la délimitation des territoires traditionnels et les travaux de la Commission pour la justice transitionnelle autochtone"
+description: "Les territoires traditionnels des peuples autochtones constituaient autrefois un ensemble comprenant des zones agricoles, des terrains de chasse et des espaces sacrés. Lors de la période de domination japonaise, les enquêtes foncières ont classé la majorité de ces terres comme propriétés de l'État, et les déplacements collectifs des années 1930 ont contraint les tribus à quitter leurs terres ancestrales. Après la guerre, les réserves de montagne ne couvraient qu'environ 260 000 hectares, ce qui est bien inférieur aux 1,8 million d'hectares revendiqués par les peuples autochtones. En 2016, la Présidence a établi la Commission pour la justice transitionnelle des affaires autochtones, mais en 2017, les mesures de délimitation ont suscité des protestations car elles excluaient les terres privées ; l'exploitation minière par Asia Cement dans le territoire traditionnel du peuple Taroko depuis plus de 40 ans demeure au cœur des controverses sur la justice foncière."
 date: 2026-03-20
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     'justice foncière',
     'territoires traditionnels',
     'justice transitionnelle',
-    'commission autochtone',
+    'Commission pour la justice transitionnelle des affaires autochtones',
     'droits fonciers',
   ]
 subcategory: '人權與平等'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-04T19:38:33.879246+00:00'
+translatedAt: '2026-12-17T03:48:29.834215+00:00'
 ---
 
 # Justice foncière et territoires traditionnels des peuples autochtones de Taïwan

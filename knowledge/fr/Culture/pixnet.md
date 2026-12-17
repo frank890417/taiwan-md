@@ -1,9 +1,9 @@
 ---
-title: 'Pixnet : Comment une plateforme transforme le quotidien des Taïwanais en mémoire publique'
-description: "De l'annuaire photo du campus de l'Université nationale Jiao Tung à la plateforme de contenu de vie taïwanaise, comment Pixnet négocie-t-il en permanence entre liberté des créateurs, commercialisation, gouvernance communautaire et préservation de la mémoire numérique ?"
+title: 'Pixnet : comment une plateforme a transformé le quotidien des Taïwanais en mémoire collective'
+description: "Lancé en 2003 par un besoin de partage de photos sur le campus de l'Université de la Communication, Pixnet a intégré les blogs en 2004 avant de devenir indépendant en 2006. En 2013, le Taipei Times rapportait qu'il était le cinquième site le plus visité à Taïwan, avec environ 190 millions d'articles et 230 millions de photos accumulés. Après avoir lancé un programme de partage de revenus publicitaires en 2012 et s'être tourné vers les communautés d'intérêt en 2018, la plateforme a mis fin à son service d'articles de nouveau format en 2024. La restructuration du système et la migration vers le cloud prévues pour fin 2025 ont causé des dysfonctionnements, faisant de la préservation des articles, des images et des liens le défi le plus complexe de la plateforme."
 date: 2026-08-13
 category: 'Culture'
-tags: ['Pixnet', 'PIXNET', 'Blogue', 'Culture web', 'Mémoire numérique']
+tags: ['Pixnet', 'PIXNET', 'Blog', 'Culture Internet', 'Mémoire numérique']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-12T05:41:28+08:00'
+translatedAt: '2026-12-17T03:44:00.052725+00:00'
 ---
 
 # Pixnet : Comment une plateforme transforme le quotidien des Taïwanais en mémoire publique
