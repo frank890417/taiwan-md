@@ -1,0 +1,2671 @@
+{
+  "exp_ctr_curve": "1:25% 2:14% 3:9.5% 4:6.5% 5:4.8% 6:3.6% 7:2.8% 8:2.2% 9:1.8% 10:1.5% 11-15:1% 16+:0.5%",
+  "A_low_ctr_pages": [
+    {
+      "path": "/terminology/吃瓜/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 297,
+      "imp": 202907,
+      "ctr": 0.0014637247606046119,
+      "pos": 4.8,
+      "exp": 0.048,
+      "gap": 9443
+    },
+    {
+      "path": "/politics/議員制度/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 1364,
+      "imp": 32867,
+      "ctr": 0.04150059330027079,
+      "pos": 2.5,
+      "exp": 0.14,
+      "gap": 3237
+    },
+    {
+      "path": "/taiwan-shape/",
+      "lang": "zh-TW",
+      "type": "other:taiwan-shape",
+      "clk": 915,
+      "imp": 64394,
+      "ctr": 0.014209398391154456,
+      "pos": 5.3,
+      "exp": 0.048,
+      "gap": 2176
+    },
+    {
+      "path": "/nature/黑冠麻鷺/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 300,
+      "imp": 34699,
+      "ctr": 0.008645782299201706,
+      "pos": 4.1,
+      "exp": 0.065,
+      "gap": 1955
+    },
+    {
+      "path": "/people/張峻/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 817,
+      "imp": 104634,
+      "ctr": 0.007808169428675192,
+      "pos": 7.8,
+      "exp": 0.022,
+      "gap": 1485
+    },
+    {
+      "path": "/politics/九合一選舉是什麼/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 411,
+      "imp": 46477,
+      "ctr": 0.00884308367579663,
+      "pos": 6.0,
+      "exp": 0.036,
+      "gap": 1262
+    },
+    {
+      "path": "/en/music/taiwan-hakka-music-from-mountain-songs-to-rock/",
+      "lang": "en",
+      "type": "article",
+      "clk": 2,
+      "imp": 36686,
+      "ctr": 5.451670937142234e-5,
+      "pos": 7.1,
+      "exp": 0.028,
+      "gap": 1025
+    },
+    {
+      "path": "/terminology/生啤酒/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 20,
+      "imp": 19551,
+      "ctr": 0.001022965577208327,
+      "pos": 5.0,
+      "exp": 0.048,
+      "gap": 918
+    },
+    {
+      "path": "/society/太陽花學運/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 291,
+      "imp": 42078,
+      "ctr": 0.0069157279338371595,
+      "pos": 7.4,
+      "exp": 0.028,
+      "gap": 887
+    },
+    {
+      "path": "/people/豬哥亮/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 51,
+      "imp": 39063,
+      "ctr": 0.0013055832885339068,
+      "pos": 8.3,
+      "exp": 0.022,
+      "gap": 808
+    },
+    {
+      "path": "/people/王永慶/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 90,
+      "imp": 13056,
+      "ctr": 0.006893382352941176,
+      "pos": 4.3,
+      "exp": 0.065,
+      "gap": 759
+    },
+    {
+      "path": "/people/魏哲家/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 174,
+      "imp": 42312,
+      "ctr": 0.0041123085649461145,
+      "pos": 8.4,
+      "exp": 0.022,
+      "gap": 757
+    },
+    {
+      "path": "/elections/2026/timeline/",
+      "lang": "zh-TW",
+      "type": "elections",
+      "clk": 163,
+      "imp": 31376,
+      "ctr": 0.005195053544110148,
+      "pos": 7.1,
+      "exp": 0.028,
+      "gap": 716
+    },
+    {
+      "path": "/people/三毛/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 108,
+      "imp": 16750,
+      "ctr": 0.006447761194029851,
+      "pos": 5.4,
+      "exp": 0.048,
+      "gap": 696
+    },
+    {
+      "path": "/politics/村里長制度/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 210,
+      "imp": 22594,
+      "ctr": 0.009294502965389041,
+      "pos": 5.6,
+      "exp": 0.036,
+      "gap": 603
+    },
+    {
+      "path": "/people/林青霞/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 26,
+      "imp": 16589,
+      "ctr": 0.0015673036349388148,
+      "pos": 6.4,
+      "exp": 0.036,
+      "gap": 571
+    },
+    {
+      "path": "/people/林心如/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 5,
+      "imp": 5942,
+      "ctr": 0.000841467519353753,
+      "pos": 3.1,
+      "exp": 0.095,
+      "gap": 559
+    },
+    {
+      "path": "/people/莫那·魯道/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 34,
+      "imp": 5990,
+      "ctr": 0.005676126878130217,
+      "pos": 2.6,
+      "exp": 0.095,
+      "gap": 535
+    },
+    {
+      "path": "/people/鐵牛杰哥/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 95,
+      "imp": 12342,
+      "ctr": 0.007697293793550478,
+      "pos": 5.1,
+      "exp": 0.048,
+      "gap": 497
+    },
+    {
+      "path": "/en/people/chuang-chih-yuan-table-tennis-legend/",
+      "lang": "en",
+      "type": "article",
+      "clk": 0,
+      "imp": 10337,
+      "ctr": 0,
+      "pos": 5.2,
+      "exp": 0.048,
+      "gap": 496
+    },
+    {
+      "path": "/names/name-romanization/",
+      "lang": "zh-TW",
+      "type": "other:names",
+      "clk": 58,
+      "imp": 19043,
+      "ctr": 0.003045738591608465,
+      "pos": 7.4,
+      "exp": 0.028,
+      "gap": 475
+    },
+    {
+      "path": "/en/economy/asus-computer/",
+      "lang": "en",
+      "type": "article",
+      "clk": 11,
+      "imp": 20891,
+      "ctr": 0.0005265425302761955,
+      "pos": 8.1,
+      "exp": 0.022,
+      "gap": 449
+    },
+    {
+      "path": "/terminology/deeply_disturbing/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 47,
+      "imp": 7318,
+      "ctr": 0.006422519814156874,
+      "pos": 3.5,
+      "exp": 0.065,
+      "gap": 429
+    },
+    {
+      "path": "/es/people/nymphia-wind-drag-queen/",
+      "lang": "es",
+      "type": "article",
+      "clk": 0,
+      "imp": 3035,
+      "ctr": 0,
+      "pos": 2.0,
+      "exp": 0.14,
+      "gap": 425
+    },
+    {
+      "path": "/terminology/油管/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 26,
+      "imp": 19846,
+      "ctr": 0.0013100876750982565,
+      "pos": 7.5,
+      "exp": 0.022,
+      "gap": 411
+    },
+    {
+      "path": "/en/culture/common-taiwanese-names/",
+      "lang": "en",
+      "type": "article",
+      "clk": 51,
+      "imp": 9320,
+      "ctr": 0.005472103004291845,
+      "pos": 5.4,
+      "exp": 0.048,
+      "gap": 396
+    },
+    {
+      "path": "/history/日治時期/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 63,
+      "imp": 12444,
+      "ctr": 0.005062680810028929,
+      "pos": 5.8,
+      "exp": 0.036,
+      "gap": 385
+    },
+    {
+      "path": "/health/nhi-premium-calculator/",
+      "lang": "zh-TW",
+      "type": "other:health",
+      "clk": 135,
+      "imp": 10588,
+      "ctr": 0.01275028333962977,
+      "pos": 4.7,
+      "exp": 0.048,
+      "gap": 373
+    },
+    {
+      "path": "/people/彎彎/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 49,
+      "imp": 4392,
+      "ctr": 0.011156648451730419,
+      "pos": 3.4,
+      "exp": 0.095,
+      "gap": 368
+    },
+    {
+      "path": "/terminology/頭貼/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 49,
+      "imp": 14667,
+      "ctr": 0.003340833162882662,
+      "pos": 6.8,
+      "exp": 0.028,
+      "gap": 362
+    },
+    {
+      "path": "/en/companies/",
+      "lang": "en",
+      "type": "other:companies",
+      "clk": 103,
+      "imp": 9485,
+      "ctr": 0.010859251449657353,
+      "pos": 5.2,
+      "exp": 0.048,
+      "gap": 352
+    },
+    {
+      "path": "/terminology/保存/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 53,
+      "imp": 13710,
+      "ctr": 0.0038657913931436907,
+      "pos": 7.1,
+      "exp": 0.028,
+      "gap": 331
+    },
+    {
+      "path": "/people/徐巧芯/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 239,
+      "imp": 15773,
+      "ctr": 0.015152475749698852,
+      "pos": 6.2,
+      "exp": 0.036,
+      "gap": 329
+    },
+    {
+      "path": "/terminology/性價比/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 35,
+      "imp": 9996,
+      "ctr": 0.0035014005602240898,
+      "pos": 6.4,
+      "exp": 0.036,
+      "gap": 325
+    },
+    {
+      "path": "/terminology/復盤/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 34,
+      "imp": 7276,
+      "ctr": 0.004672897196261682,
+      "pos": 5.2,
+      "exp": 0.048,
+      "gap": 315
+    },
+    {
+      "path": "/people/張艾嘉/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 27,
+      "imp": 9332,
+      "ctr": 0.002893270467209601,
+      "pos": 5.9,
+      "exp": 0.036,
+      "gap": 309
+    },
+    {
+      "path": "/people/賴清德/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 117,
+      "imp": 18991,
+      "ctr": 0.0061608130166921175,
+      "pos": 8.4,
+      "exp": 0.022,
+      "gap": 301
+    },
+    {
+      "path": "/en/elections/2026/timeline/",
+      "lang": "en",
+      "type": "elections",
+      "clk": 287,
+      "imp": 16314,
+      "ctr": 0.017592252053451024,
+      "pos": 5.8,
+      "exp": 0.036,
+      "gap": 300
+    },
+    {
+      "path": "/people/黃宏成台灣阿成世界偉人財神總統/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 89,
+      "imp": 17553,
+      "ctr": 0.005070358343303139,
+      "pos": 7.8,
+      "exp": 0.022,
+      "gap": 297
+    },
+    {
+      "path": "/technology/雪山隧道/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 137,
+      "imp": 11952,
+      "ctr": 0.011462516733601071,
+      "pos": 6.1,
+      "exp": 0.036,
+      "gap": 293
+    },
+    {
+      "path": "/terminology/ren-she/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 61,
+      "imp": 5392,
+      "ctr": 0.011313056379821959,
+      "pos": 3.5,
+      "exp": 0.065,
+      "gap": 289
+    },
+    {
+      "path": "/people/戴資穎/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 58,
+      "imp": 12057,
+      "ctr": 0.004810483536534793,
+      "pos": 7.0,
+      "exp": 0.028,
+      "gap": 280
+    },
+    {
+      "path": "/people/蔡健雅/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 53,
+      "imp": 9186,
+      "ctr": 0.005769649466579578,
+      "pos": 5.9,
+      "exp": 0.036,
+      "gap": 278
+    },
+    {
+      "path": "/food/大腸包小腸/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 30,
+      "imp": 13753,
+      "ctr": 0.002181342252599433,
+      "pos": 7.7,
+      "exp": 0.022,
+      "gap": 273
+    },
+    {
+      "path": "/people/施明德/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 233,
+      "imp": 14002,
+      "ctr": 0.016640479931438367,
+      "pos": 5.8,
+      "exp": 0.036,
+      "gap": 271
+    },
+    {
+      "path": "/food/車輪餅/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 40,
+      "imp": 14098,
+      "ctr": 0.002837281883955171,
+      "pos": 7.6,
+      "exp": 0.022,
+      "gap": 270
+    },
+    {
+      "path": "/people/有感筆電/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 24,
+      "imp": 8138,
+      "ctr": 0.0029491275497665276,
+      "pos": 6.3,
+      "exp": 0.036,
+      "gap": 269
+    },
+    {
+      "path": "/vi/people/chiang-kai-shek/",
+      "lang": "vi",
+      "type": "article",
+      "clk": 56,
+      "imp": 14484,
+      "ctr": 0.0038663352665009665,
+      "pos": 7.5,
+      "exp": 0.022,
+      "gap": 263
+    },
+    {
+      "path": "/en/society/taiwan-cram-school-culture/",
+      "lang": "en",
+      "type": "article",
+      "clk": 34,
+      "imp": 8209,
+      "ctr": 0.004141795590205871,
+      "pos": 6.1,
+      "exp": 0.036,
+      "gap": 262
+    },
+    {
+      "path": "/terminology/漂亮飯/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 40,
+      "imp": 4547,
+      "ctr": 0.008797009016934242,
+      "pos": 3.8,
+      "exp": 0.065,
+      "gap": 256
+    },
+    {
+      "path": "/music/落日飛車/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 28,
+      "imp": 4178,
+      "ctr": 0.006701771182383916,
+      "pos": 4.1,
+      "exp": 0.065,
+      "gap": 244
+    },
+    {
+      "path": "/terminology/四愛/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 55,
+      "imp": 13544,
+      "ctr": 0.004060838747784997,
+      "pos": 8.1,
+      "exp": 0.022,
+      "gap": 243
+    },
+    {
+      "path": "/people/魏如萱/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 27,
+      "imp": 7451,
+      "ctr": 0.00362367467454033,
+      "pos": 6.1,
+      "exp": 0.036,
+      "gap": 241
+    },
+    {
+      "path": "/economy/中壢/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 123,
+      "imp": 16305,
+      "ctr": 0.007543698252069918,
+      "pos": 7.8,
+      "exp": 0.022,
+      "gap": 236
+    },
+    {
+      "path": "/people/陳水扁/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 38,
+      "imp": 15205,
+      "ctr": 0.002499177902005919,
+      "pos": 8.7,
+      "exp": 0.018,
+      "gap": 236
+    },
+    {
+      "path": "/people/尊/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 57,
+      "imp": 10359,
+      "ctr": 0.005502461627570229,
+      "pos": 7.1,
+      "exp": 0.028,
+      "gap": 233
+    },
+    {
+      "path": "/people/郭泓志/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 20,
+      "imp": 9031,
+      "ctr": 0.0022145941756173183,
+      "pos": 6.6,
+      "exp": 0.028,
+      "gap": 233
+    },
+    {
+      "path": "/people/陳樹菊/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 175,
+      "imp": 8347,
+      "ctr": 0.020965616389121842,
+      "pos": 4.8,
+      "exp": 0.048,
+      "gap": 226
+    },
+    {
+      "path": "/terminology/虧賊/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 7,
+      "imp": 3550,
+      "ctr": 0.001971830985915493,
+      "pos": 3.9,
+      "exp": 0.065,
+      "gap": 224
+    },
+    {
+      "path": "/people/范曉萱/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 35,
+      "imp": 6941,
+      "ctr": 0.0050425010805359455,
+      "pos": 6.0,
+      "exp": 0.036,
+      "gap": 215
+    }
+  ],
+  "B_striking_pages": [
+    {
+      "path": "/people/張峻/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 817,
+      "imp": 104634,
+      "ctr": 0.007808169428675192,
+      "pos": 7.8
+    },
+    {
+      "path": "/elections/2026/candidates/",
+      "lang": "zh-TW",
+      "type": "elections",
+      "clk": 5372,
+      "imp": 97161,
+      "ctr": 0.05528967384032688,
+      "pos": 5.6
+    },
+    {
+      "path": "/taiwan-shape/",
+      "lang": "zh-TW",
+      "type": "other:taiwan-shape",
+      "clk": 915,
+      "imp": 64394,
+      "ctr": 0.014209398391154456,
+      "pos": 5.3
+    },
+    {
+      "path": "/people/唐新民/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 641,
+      "imp": 48901,
+      "ctr": 0.013108116398437659,
+      "pos": 7.5
+    },
+    {
+      "path": "/politics/九合一選舉是什麼/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 411,
+      "imp": 46477,
+      "ctr": 0.00884308367579663,
+      "pos": 6.0
+    },
+    {
+      "path": "/people/魏哲家/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 174,
+      "imp": 42312,
+      "ctr": 0.0041123085649461145,
+      "pos": 8.4
+    },
+    {
+      "path": "/society/太陽花學運/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 291,
+      "imp": 42078,
+      "ctr": 0.0069157279338371595,
+      "pos": 7.4
+    },
+    {
+      "path": "/elections/2026/",
+      "lang": "zh-TW",
+      "type": "elections",
+      "clk": 1579,
+      "imp": 39208,
+      "ctr": 0.040272393389104266,
+      "pos": 9.4
+    },
+    {
+      "path": "/people/豬哥亮/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 51,
+      "imp": 39063,
+      "ctr": 0.0013055832885339068,
+      "pos": 8.3
+    },
+    {
+      "path": "/en/elections/2026/candidates/",
+      "lang": "en",
+      "type": "elections",
+      "clk": 1209,
+      "imp": 38411,
+      "ctr": 0.03147535862122829,
+      "pos": 7.7
+    },
+    {
+      "path": "/companies/",
+      "lang": "zh-TW",
+      "type": "other:companies",
+      "clk": 1598,
+      "imp": 36820,
+      "ctr": 0.043400325909831616,
+      "pos": 5.0
+    },
+    {
+      "path": "/en/music/taiwan-hakka-music-from-mountain-songs-to-rock/",
+      "lang": "en",
+      "type": "article",
+      "clk": 2,
+      "imp": 36686,
+      "ctr": 5.451670937142234e-5,
+      "pos": 7.1
+    },
+    {
+      "path": "/people/陳菊/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 91,
+      "imp": 33467,
+      "ctr": 0.002719096423342397,
+      "pos": 10.1
+    },
+    {
+      "path": "/elections/2026/timeline/",
+      "lang": "zh-TW",
+      "type": "elections",
+      "clk": 163,
+      "imp": 31376,
+      "ctr": 0.005195053544110148,
+      "pos": 7.1
+    },
+    {
+      "path": "/politics/村里長制度/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 210,
+      "imp": 22594,
+      "ctr": 0.009294502965389041,
+      "pos": 5.6
+    },
+    {
+      "path": "/en/economy/asus-computer/",
+      "lang": "en",
+      "type": "article",
+      "clk": 11,
+      "imp": 20891,
+      "ctr": 0.0005265425302761955,
+      "pos": 8.1
+    },
+    {
+      "path": "/terminology/油管/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 26,
+      "imp": 19846,
+      "ctr": 0.0013100876750982565,
+      "pos": 7.5
+    },
+    {
+      "path": "/terminology/生啤酒/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 20,
+      "imp": 19551,
+      "ctr": 0.001022965577208327,
+      "pos": 5.0
+    },
+    {
+      "path": "/names/name-romanization/",
+      "lang": "zh-TW",
+      "type": "other:names",
+      "clk": 58,
+      "imp": 19043,
+      "ctr": 0.003045738591608465,
+      "pos": 7.4
+    },
+    {
+      "path": "/people/賴清德/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 117,
+      "imp": 18991,
+      "ctr": 0.0061608130166921175,
+      "pos": 8.4
+    },
+    {
+      "path": "/en/elections/2026/",
+      "lang": "en",
+      "type": "elections",
+      "clk": 358,
+      "imp": 18326,
+      "ctr": 0.01953508676197752,
+      "pos": 6.8
+    },
+    {
+      "path": "/people/黃宏成台灣阿成世界偉人財神總統/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 89,
+      "imp": 17553,
+      "ctr": 0.005070358343303139,
+      "pos": 7.8
+    },
+    {
+      "path": "/people/三毛/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 108,
+      "imp": 16750,
+      "ctr": 0.006447761194029851,
+      "pos": 5.4
+    },
+    {
+      "path": "/people/林青霞/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 26,
+      "imp": 16589,
+      "ctr": 0.0015673036349388148,
+      "pos": 6.4
+    },
+    {
+      "path": "/en/elections/2026/timeline/",
+      "lang": "en",
+      "type": "elections",
+      "clk": 287,
+      "imp": 16314,
+      "ctr": 0.017592252053451024,
+      "pos": 5.8
+    },
+    {
+      "path": "/economy/中壢/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 123,
+      "imp": 16305,
+      "ctr": 0.007543698252069918,
+      "pos": 7.8
+    },
+    {
+      "path": "/id/data/",
+      "lang": "id",
+      "type": "other:data",
+      "clk": 1296,
+      "imp": 16050,
+      "ctr": 0.08074766355140187,
+      "pos": 6.1
+    },
+    {
+      "path": "/people/徐巧芯/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 239,
+      "imp": 15773,
+      "ctr": 0.015152475749698852,
+      "pos": 6.2
+    },
+    {
+      "path": "/people/陳水扁/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 38,
+      "imp": 15205,
+      "ctr": 0.002499177902005919,
+      "pos": 8.7
+    },
+    {
+      "path": "/people/傅崐萁/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 150,
+      "imp": 15015,
+      "ctr": 0.00999000999000999,
+      "pos": 9.7
+    },
+    {
+      "path": "/people/林昶佐/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 56,
+      "imp": 14741,
+      "ctr": 0.0037989281595549825,
+      "pos": 9.0
+    },
+    {
+      "path": "/terminology/頭貼/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 49,
+      "imp": 14667,
+      "ctr": 0.003340833162882662,
+      "pos": 6.8
+    },
+    {
+      "path": "/vi/people/chiang-kai-shek/",
+      "lang": "vi",
+      "type": "article",
+      "clk": 56,
+      "imp": 14484,
+      "ctr": 0.0038663352665009665,
+      "pos": 7.5
+    },
+    {
+      "path": "/food/車輪餅/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 40,
+      "imp": 14098,
+      "ctr": 0.002837281883955171,
+      "pos": 7.6
+    },
+    {
+      "path": "/people/施明德/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 233,
+      "imp": 14002,
+      "ctr": 0.016640479931438367,
+      "pos": 5.8
+    },
+    {
+      "path": "/food/大腸包小腸/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 30,
+      "imp": 13753,
+      "ctr": 0.002181342252599433,
+      "pos": 7.7
+    },
+    {
+      "path": "/terminology/保存/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 53,
+      "imp": 13710,
+      "ctr": 0.0038657913931436907,
+      "pos": 7.1
+    },
+    {
+      "path": "/terminology/四愛/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 55,
+      "imp": 13544,
+      "ctr": 0.004060838747784997,
+      "pos": 8.1
+    },
+    {
+      "path": "/en/latest/",
+      "lang": "en",
+      "type": "other:latest",
+      "clk": 2,
+      "imp": 12913,
+      "ctr": 0.0001548826763726477,
+      "pos": 14.5
+    },
+    {
+      "path": "/people/陳致中/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 234,
+      "imp": 12449,
+      "ctr": 0.018796690497228694,
+      "pos": 6.4
+    },
+    {
+      "path": "/history/日治時期/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 63,
+      "imp": 12444,
+      "ctr": 0.005062680810028929,
+      "pos": 5.8
+    },
+    {
+      "path": "/people/鐵牛杰哥/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 95,
+      "imp": 12342,
+      "ctr": 0.007697293793550478,
+      "pos": 5.1
+    },
+    {
+      "path": "/people/戴資穎/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 58,
+      "imp": 12057,
+      "ctr": 0.004810483536534793,
+      "pos": 7.0
+    },
+    {
+      "path": "/technology/雪山隧道/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 137,
+      "imp": 11952,
+      "ctr": 0.011462516733601071,
+      "pos": 6.1
+    },
+    {
+      "path": "/people/馬英九/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 38,
+      "imp": 11858,
+      "ctr": 0.0032045876201720357,
+      "pos": 9.8
+    },
+    {
+      "path": "/people/林義雄/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 85,
+      "imp": 11676,
+      "ctr": 0.0072798903734155535,
+      "pos": 7.5
+    },
+    {
+      "path": "/people/黃氏兄弟/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 65,
+      "imp": 11215,
+      "ctr": 0.0057958091841284,
+      "pos": 7.5
+    },
+    {
+      "path": "/people/六指淵/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 31,
+      "imp": 11052,
+      "ctr": 0.002804922186029678,
+      "pos": 8.9
+    },
+    {
+      "path": "/people/呂秀蓮/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 24,
+      "imp": 10844,
+      "ctr": 0.0022132054592401327,
+      "pos": 9.9
+    },
+    {
+      "path": "/en/culture/hakka-culture-and-language/",
+      "lang": "en",
+      "type": "article",
+      "clk": 9,
+      "imp": 10617,
+      "ctr": 0.0008476970895733258,
+      "pos": 11.4
+    },
+    {
+      "path": "/vi/people/jensen-huang/",
+      "lang": "vi",
+      "type": "article",
+      "clk": 16,
+      "imp": 10517,
+      "ctr": 0.0015213463915565275,
+      "pos": 10.0
+    },
+    {
+      "path": "/history/大罷免/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 171,
+      "imp": 10464,
+      "ctr": 0.016341743119266054,
+      "pos": 6.0
+    },
+    {
+      "path": "/ja/elections/2026/",
+      "lang": "ja",
+      "type": "elections",
+      "clk": 535,
+      "imp": 10400,
+      "ctr": 0.05144230769230769,
+      "pos": 6.4
+    },
+    {
+      "path": "/people/尊/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 57,
+      "imp": 10359,
+      "ctr": 0.005502461627570229,
+      "pos": 7.1
+    },
+    {
+      "path": "/en/people/chuang-chih-yuan-table-tennis-legend/",
+      "lang": "en",
+      "type": "article",
+      "clk": 0,
+      "imp": 10337,
+      "ctr": 0,
+      "pos": 5.2
+    },
+    {
+      "path": "/geography/用數據看台灣22縣市/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 179,
+      "imp": 10095,
+      "ctr": 0.017731550272412085,
+      "pos": 7.1
+    },
+    {
+      "path": "/food/池上便當/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 27,
+      "imp": 10029,
+      "ctr": 0.0026921926413401138,
+      "pos": 8.8
+    },
+    {
+      "path": "/terminology/性價比/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 35,
+      "imp": 9996,
+      "ctr": 0.0035014005602240898,
+      "pos": 6.4
+    },
+    {
+      "path": "/people/蔡英文/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 176,
+      "imp": 9500,
+      "ctr": 0.018526315789473686,
+      "pos": 7.3
+    },
+    {
+      "path": "/en/companies/",
+      "lang": "en",
+      "type": "other:companies",
+      "clk": 103,
+      "imp": 9485,
+      "ctr": 0.010859251449657353,
+      "pos": 5.2
+    },
+    {
+      "path": "/people/張雨生/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 35,
+      "imp": 9464,
+      "ctr": 0.0036982248520710057,
+      "pos": 10.4
+    },
+    {
+      "path": "/people/沈文程/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 27,
+      "imp": 9460,
+      "ctr": 0.002854122621564482,
+      "pos": 9.7
+    },
+    {
+      "path": "/music/滅火器樂團/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 237,
+      "imp": 9382,
+      "ctr": 0.025261138350031975,
+      "pos": 6.5
+    },
+    {
+      "path": "/people/張艾嘉/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 27,
+      "imp": 9332,
+      "ctr": 0.002893270467209601,
+      "pos": 5.9
+    },
+    {
+      "path": "/en/culture/common-taiwanese-names/",
+      "lang": "en",
+      "type": "article",
+      "clk": 51,
+      "imp": 9320,
+      "ctr": 0.005472103004291845,
+      "pos": 5.4
+    },
+    {
+      "path": "/en/history/formosa-historical-name/",
+      "lang": "en",
+      "type": "article",
+      "clk": 19,
+      "imp": 9267,
+      "ctr": 0.002050285960936657,
+      "pos": 8.9
+    },
+    {
+      "path": "/people/蔡健雅/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 53,
+      "imp": 9186,
+      "ctr": 0.005769649466579578,
+      "pos": 5.9
+    },
+    {
+      "path": "/people/郭泓志/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 20,
+      "imp": 9031,
+      "ctr": 0.0022145941756173183,
+      "pos": 6.6
+    },
+    {
+      "path": "/people/Ceylan/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 88,
+      "imp": 8998,
+      "ctr": 0.009779951100244499,
+      "pos": 7.7
+    },
+    {
+      "path": "/technology/數位身分證與數位政府/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 100,
+      "imp": 8952,
+      "ctr": 0.011170688114387846,
+      "pos": 7.1
+    },
+    {
+      "path": "/en/people/tsmc-morris-chang/",
+      "lang": "en",
+      "type": "article",
+      "clk": 8,
+      "imp": 8900,
+      "ctr": 0.0008988764044943821,
+      "pos": 9.5
+    },
+    {
+      "path": "/people/劉德音/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 36,
+      "imp": 8890,
+      "ctr": 0.0040494938132733405,
+      "pos": 6.6
+    },
+    {
+      "path": "/terminology/綠茶/",
+      "lang": "zh-TW",
+      "type": "terminology-entry",
+      "clk": 62,
+      "imp": 8827,
+      "ctr": 0.007023903931120426,
+      "pos": 7.1
+    },
+    {
+      "path": "/budget/",
+      "lang": "zh-TW",
+      "type": "other:budget",
+      "clk": 104,
+      "imp": 8801,
+      "ctr": 0.011816838995568686,
+      "pos": 6.5
+    },
+    {
+      "path": "/people/侯孝賢/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 11,
+      "imp": 8586,
+      "ctr": 0.0012811553692056836,
+      "pos": 9.4
+    },
+    {
+      "path": "/people/",
+      "lang": "zh-TW",
+      "type": "category-hub",
+      "clk": 21,
+      "imp": 8577,
+      "ctr": 0.002448408534452606,
+      "pos": 11.8
+    },
+    {
+      "path": "/economy/萊爾富/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 59,
+      "imp": 8575,
+      "ctr": 0.006880466472303207,
+      "pos": 7.7
+    },
+    {
+      "path": "/economy/新台幣/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 81,
+      "imp": 8338,
+      "ctr": 0.009714559846485967,
+      "pos": 7.2
+    },
+    {
+      "path": "/food/鱔魚意麵/",
+      "lang": "zh-TW",
+      "type": "article",
+      "clk": 50,
+      "imp": 8279,
+      "ctr": 0.0060393767363208116,
+      "pos": 8.8
+    },
+    {
+      "path": "/en/society/taiwan-cram-school-culture/",
+      "lang": "en",
+      "type": "article",
+      "clk": 34,
+      "imp": 8209,
+      "ctr": 0.004141795590205871,
+      "pos": 6.1
+    }
+  ],
+  "C_low_ctr_queries": [
+    {
+      "query": "吃瓜",
+      "path": "/terminology/吃瓜/",
+      "imp": 198266,
+      "clk": 275,
+      "ctr": 0.0013870255111819475,
+      "pos": 4.7,
+      "gap": 9242
+    },
+    {
+      "query": "台灣地圖",
+      "path": "/taiwan-shape/",
+      "imp": 31468,
+      "clk": 144,
+      "ctr": 0.004576077284860811,
+      "pos": 4.6,
+      "gap": 1366
+    },
+    {
+      "query": "莫那魯道",
+      "path": "/people/莫那·魯道/",
+      "imp": 3844,
+      "clk": 20,
+      "ctr": 0.005202913631633715,
+      "pos": 1.0,
+      "gap": 941
+    },
+    {
+      "query": "黑冠麻鷺",
+      "path": "/nature/黑冠麻鷺/",
+      "imp": 9221,
+      "clk": 59,
+      "ctr": 0.00639843834725084,
+      "pos": 2.5,
+      "gap": 817
+    },
+    {
+      "query": "林心如",
+      "path": "/people/林心如/",
+      "imp": 4289,
+      "clk": 2,
+      "ctr": 0.00046630916297505244,
+      "pos": 1.9,
+      "gap": 598
+    },
+    {
+      "query": "王永慶",
+      "path": "/people/王永慶/",
+      "imp": 10128,
+      "clk": 68,
+      "ctr": 0.006714060031595577,
+      "pos": 3.8,
+      "gap": 590
+    },
+    {
+      "query": "落日飛車",
+      "path": "/music/落日飛車/",
+      "imp": 2352,
+      "clk": 13,
+      "ctr": 0.0055272108843537416,
+      "pos": 1.5,
+      "gap": 575
+    },
+    {
+      "query": "張峻背景",
+      "path": "/people/張峻/",
+      "imp": 4852,
+      "clk": 126,
+      "ctr": 0.025968672712283595,
+      "pos": 2.5,
+      "gap": 553
+    },
+    {
+      "query": "三毛",
+      "path": "/people/三毛/",
+      "imp": 12458,
+      "clk": 76,
+      "ctr": 0.00610049767217852,
+      "pos": 5.1,
+      "gap": 522
+    },
+    {
+      "query": "林青霞",
+      "path": "/people/林青霞/",
+      "imp": 14777,
+      "clk": 23,
+      "ctr": 0.0015564728970697706,
+      "pos": 6.4,
+      "gap": 509
+    },
+    {
+      "query": "地瓜鳥",
+      "path": "/nature/黑冠麻鷺/",
+      "imp": 7902,
+      "clk": 46,
+      "ctr": 0.005821311060491015,
+      "pos": 3.9,
+      "gap": 468
+    },
+    {
+      "query": "nymphia wind",
+      "path": "/es/people/nymphia-wind-drag-queen/",
+      "imp": 2927,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 1.8,
+      "gap": 410
+    },
+    {
+      "query": "扎啤",
+      "path": "/terminology/生啤酒/",
+      "imp": 6010,
+      "clk": 6,
+      "ctr": 0.0009983361064891847,
+      "pos": 3.9,
+      "gap": 385
+    },
+    {
+      "query": "議員跟立委差別",
+      "path": "/politics/議員制度/",
+      "imp": 2011,
+      "clk": 120,
+      "ctr": 0.05967180507210343,
+      "pos": 1.1,
+      "gap": 383
+    },
+    {
+      "query": "油管",
+      "path": "/terminology/油管/",
+      "imp": 17902,
+      "clk": 18,
+      "ctr": 0.0010054742486872974,
+      "pos": 7.7,
+      "gap": 376
+    },
+    {
+      "query": "小虎隊",
+      "path": "/music/小虎隊/",
+      "imp": 1655,
+      "clk": 40,
+      "ctr": 0.02416918429003021,
+      "pos": 1.2,
+      "gap": 374
+    },
+    {
+      "query": "扎啤意思",
+      "path": "/terminology/生啤酒/",
+      "imp": 7971,
+      "clk": 13,
+      "ctr": 0.0016309120562037385,
+      "pos": 4.6,
+      "gap": 370
+    },
+    {
+      "query": "豬哥亮",
+      "path": "/people/豬哥亮/",
+      "imp": 21884,
+      "clk": 29,
+      "ctr": 0.0013251690732955584,
+      "pos": 8.5,
+      "gap": 365
+    },
+    {
+      "query": "太陽花學運",
+      "path": "/society/太陽花學運/",
+      "imp": 24250,
+      "clk": 172,
+      "ctr": 0.0070927835051546395,
+      "pos": 7.6,
+      "gap": 362
+    },
+    {
+      "query": "彎彎",
+      "path": "/people/彎彎/",
+      "imp": 2629,
+      "clk": 29,
+      "ctr": 0.01103081019399011,
+      "pos": 1.9,
+      "gap": 339
+    },
+    {
+      "query": "台灣存檔",
+      "path": "/terminology/保存/",
+      "imp": 12203,
+      "clk": 45,
+      "ctr": 0.0036876177989019093,
+      "pos": 7.2,
+      "gap": 297
+    },
+    {
+      "query": "細思極恐",
+      "path": "/terminology/deeply_disturbing/",
+      "imp": 3137,
+      "clk": 22,
+      "ctr": 0.007013069811922219,
+      "pos": 3.1,
+      "gap": 276
+    },
+    {
+      "query": "唐新民",
+      "path": "/people/唐新民/",
+      "imp": 26405,
+      "clk": 208,
+      "ctr": 0.007877295966672979,
+      "pos": 9.3,
+      "gap": 267
+    },
+    {
+      "query": "張艾嘉",
+      "path": "/people/張艾嘉/",
+      "imp": 8033,
+      "clk": 26,
+      "ctr": 0.003236648823602639,
+      "pos": 5.7,
+      "gap": 263
+    },
+    {
+      "query": "林宥嘉",
+      "path": "/people/林宥嘉/",
+      "imp": 2693,
+      "clk": 10,
+      "ctr": 0.003713330857779428,
+      "pos": 2.6,
+      "gap": 246
+    },
+    {
+      "query": "大笨鳥",
+      "path": "/nature/黑冠麻鷺/",
+      "imp": 5553,
+      "clk": 28,
+      "ctr": 0.0050423194669547994,
+      "pos": 4.8,
+      "gap": 239
+    },
+    {
+      "query": "施明德",
+      "path": "/people/施明德/",
+      "imp": 11745,
+      "clk": 190,
+      "ctr": 0.016177096636866752,
+      "pos": 5.9,
+      "gap": 233
+    },
+    {
+      "query": "cram school",
+      "path": "/en/society/taiwan-cram-school-culture/",
+      "imp": 6484,
+      "clk": 1,
+      "ctr": 0.00015422578655151142,
+      "pos": 5.6,
+      "gap": 232
+    },
+    {
+      "query": "頭像",
+      "path": "/terminology/頭貼/",
+      "imp": 10756,
+      "clk": 10,
+      "ctr": 0.0009297136481963555,
+      "pos": 7.6,
+      "gap": 227
+    },
+    {
+      "query": "蔡健雅",
+      "path": "/people/蔡健雅/",
+      "imp": 7035,
+      "clk": 39,
+      "ctr": 0.005543710021321962,
+      "pos": 5.9,
+      "gap": 214
+    },
+    {
+      "query": "台灣歷史",
+      "path": "/timeline/",
+      "imp": 2649,
+      "clk": 158,
+      "ctr": 0.05964514911287278,
+      "pos": 2.4,
+      "gap": 213
+    },
+    {
+      "query": "大腸包小腸",
+      "path": "/food/大腸包小腸/",
+      "imp": 10254,
+      "clk": 17,
+      "ctr": 0.0016578896040569534,
+      "pos": 7.6,
+      "gap": 209
+    },
+    {
+      "query": "呂捷",
+      "path": "/people/呂捷/",
+      "imp": 1519,
+      "clk": 15,
+      "ctr": 0.009874917709019092,
+      "pos": 2.5,
+      "gap": 198
+    },
+    {
+      "query": "魏如萱",
+      "path": "/people/魏如萱/",
+      "imp": 5910,
+      "clk": 16,
+      "ctr": 0.0027072758037225042,
+      "pos": 5.9,
+      "gap": 197
+    },
+    {
+      "query": "傑哥",
+      "path": "/people/鐵牛杰哥/",
+      "imp": 2027,
+      "clk": 6,
+      "ctr": 0.0029600394671928957,
+      "pos": 2.8,
+      "gap": 187
+    },
+    {
+      "query": "taiwan miracle",
+      "path": "/en/economy/economic-miracle/",
+      "imp": 3920,
+      "clk": 4,
+      "ctr": 0.0010204081632653062,
+      "pos": 5.3,
+      "gap": 184
+    },
+    {
+      "query": "林爽文",
+      "path": "/history/林爽文事件/",
+      "imp": 1972,
+      "clk": 3,
+      "ctr": 0.0015212981744421906,
+      "pos": 3.4,
+      "gap": 184
+    },
+    {
+      "query": "張俊",
+      "path": "/people/張峻/",
+      "imp": 9831,
+      "clk": 41,
+      "ctr": 0.004170481131115858,
+      "pos": 7.6,
+      "gap": 175
+    },
+    {
+      "query": "fb",
+      "path": "/technology/Facebook/",
+      "imp": 4899,
+      "clk": 2,
+      "ctr": 0.0004082465809348847,
+      "pos": 6.0,
+      "gap": 174
+    },
+    {
+      "query": "ase group",
+      "path": "/vi/economy/taiwan-enterprise-ase-semiconductor/",
+      "imp": 6196,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 6.9,
+      "gap": 173
+    },
+    {
+      "query": "steve chen",
+      "path": "/es/people/steve-chen-youtube-cofounder/",
+      "imp": 2712,
+      "clk": 7,
+      "ctr": 0.0025811209439528023,
+      "pos": 3.9,
+      "gap": 169
+    },
+    {
+      "query": "劉德音",
+      "path": "/people/劉德音/",
+      "imp": 6684,
+      "clk": 24,
+      "ctr": 0.003590664272890485,
+      "pos": 6.7,
+      "gap": 163
+    },
+    {
+      "query": "郭泓志",
+      "path": "/people/郭泓志/",
+      "imp": 4811,
+      "clk": 11,
+      "ctr": 0.0022864269382664726,
+      "pos": 6.0,
+      "gap": 162
+    },
+    {
+      "query": "hakka cuisine",
+      "path": "/pt/food/hakka-food-culture/",
+      "imp": 4510,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 6.0,
+      "gap": 162
+    },
+    {
+      "query": "林昶佐",
+      "path": "/people/林昶佐/",
+      "imp": 11180,
+      "clk": 42,
+      "ctr": 0.0037567084078711987,
+      "pos": 9.5,
+      "gap": 159
+    },
+    {
+      "query": "范曉萱",
+      "path": "/people/范曉萱/",
+      "imp": 5172,
+      "clk": 27,
+      "ctr": 0.005220417633410673,
+      "pos": 5.7,
+      "gap": 159
+    },
+    {
+      "query": "tưởng giới thạch",
+      "path": "/vi/people/chiang-kai-shek/",
+      "imp": 7924,
+      "clk": 16,
+      "ctr": 0.0020191822311963654,
+      "pos": 7.9,
+      "gap": 158
+    },
+    {
+      "query": "車輪餅",
+      "path": "/food/車輪餅/",
+      "imp": 7348,
+      "clk": 5,
+      "ctr": 0.0006804572672836146,
+      "pos": 7.8,
+      "gap": 157
+    },
+    {
+      "query": "廖添丁",
+      "path": "/people/廖添丁/",
+      "imp": 1647,
+      "clk": 8,
+      "ctr": 0.004857316332726169,
+      "pos": 2.6,
+      "gap": 148
+    },
+    {
+      "query": "林義雄",
+      "path": "/people/林義雄/",
+      "imp": 9555,
+      "clk": 65,
+      "ctr": 0.006802721088435374,
+      "pos": 7.7,
+      "gap": 145
+    },
+    {
+      "query": "situsar.wiki -jp300",
+      "path": "/id/about/algorithmic-art-bigger-than-nations/",
+      "imp": 1610,
+      "clk": 11,
+      "ctr": 0.0068322981366459624,
+      "pos": 3.0,
+      "gap": 142
+    },
+    {
+      "query": "六指淵",
+      "path": "/people/六指淵/",
+      "imp": 9083,
+      "clk": 22,
+      "ctr": 0.002422107233292965,
+      "pos": 9.0,
+      "gap": 141
+    },
+    {
+      "query": "張峻黨籍",
+      "path": "/people/張峻/",
+      "imp": 4771,
+      "clk": 37,
+      "ctr": 0.007755187591699853,
+      "pos": 5.9,
+      "gap": 135
+    },
+    {
+      "query": "漂亮飯",
+      "path": "/terminology/漂亮飯/",
+      "imp": 2356,
+      "clk": 19,
+      "ctr": 0.008064516129032258,
+      "pos": 3.9,
+      "gap": 134
+    },
+    {
+      "query": "為什麼叫九合一選舉",
+      "path": "/politics/九合一選舉是什麼/",
+      "imp": 1509,
+      "clk": 15,
+      "ctr": 0.009940357852882704,
+      "pos": 3.4,
+      "gap": 128
+    },
+    {
+      "query": "林良",
+      "path": "/people/林良/",
+      "imp": 2008,
+      "clk": 8,
+      "ctr": 0.00398406374501992,
+      "pos": 4.4,
+      "gap": 123
+    },
+    {
+      "query": "青提",
+      "path": "/terminology/青提/",
+      "imp": 2096,
+      "clk": 14,
+      "ctr": 0.006679389312977099,
+      "pos": 4.4,
+      "gap": 122
+    },
+    {
+      "query": "池上便當",
+      "path": "/food/池上便當/",
+      "imp": 7122,
+      "clk": 6,
+      "ctr": 0.0008424599831508003,
+      "pos": 8.9,
+      "gap": 122
+    },
+    {
+      "query": "jam hsiao",
+      "path": "/es/people/jam-hsiao/",
+      "imp": 6258,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 9.0,
+      "gap": 113
+    },
+    {
+      "query": "miaoli county",
+      "path": "/pt/geography/miaoli-county/",
+      "imp": 6195,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 9.2,
+      "gap": 112
+    },
+    {
+      "query": "太陽花運動",
+      "path": "/society/太陽花學運/",
+      "imp": 2627,
+      "clk": 15,
+      "ctr": 0.005709935287400076,
+      "pos": 5.4,
+      "gap": 111
+    },
+    {
+      "query": "聶永真",
+      "path": "/people/聶永真/",
+      "imp": 5890,
+      "clk": 23,
+      "ctr": 0.0039049235993208827,
+      "pos": 8.3,
+      "gap": 107
+    },
+    {
+      "query": "徐巧芯學歷",
+      "path": "/people/徐巧芯/",
+      "imp": 2825,
+      "clk": 35,
+      "ctr": 0.012389380530973451,
+      "pos": 5.0,
+      "gap": 101
+    },
+    {
+      "query": "頭貼",
+      "path": "/terminology/頭貼/",
+      "imp": 2201,
+      "clk": 5,
+      "ctr": 0.002271694684234439,
+      "pos": 5.1,
+      "gap": 101
+    },
+    {
+      "query": "朋友圈",
+      "path": "/terminology/friend_circle/",
+      "imp": 2851,
+      "clk": 3,
+      "ctr": 0.001052262364082778,
+      "pos": 5.7,
+      "gap": 100
+    },
+    {
+      "query": "鈕承澤",
+      "path": "/people/鈕承澤/",
+      "imp": 3738,
+      "clk": 6,
+      "ctr": 0.0016051364365971107,
+      "pos": 6.8,
+      "gap": 99
+    },
+    {
+      "query": "紀政",
+      "path": "/people/紀政/",
+      "imp": 2599,
+      "clk": 29,
+      "ctr": 0.011158137745286649,
+      "pos": 5.3,
+      "gap": 96
+    },
+    {
+      "query": "台灣縣市地圖",
+      "path": "/taiwan-shape/",
+      "imp": 2802,
+      "clk": 5,
+      "ctr": 0.0017844396859386152,
+      "pos": 5.8,
+      "gap": 96
+    },
+    {
+      "query": "走心意思",
+      "path": "/terminology/heartfelt/",
+      "imp": 2091,
+      "clk": 4,
+      "ctr": 0.001912960306073649,
+      "pos": 5.5,
+      "gap": 96
+    },
+    {
+      "query": "地圖台灣",
+      "path": "/taiwan-shape/",
+      "imp": 1977,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 5.4,
+      "gap": 95
+    },
+    {
+      "query": "杰哥",
+      "path": "/people/鐵牛杰哥/",
+      "imp": 2192,
+      "clk": 13,
+      "ctr": 0.005930656934306569,
+      "pos": 4.8,
+      "gap": 92
+    },
+    {
+      "query": "direct election",
+      "path": "/en/politics/first-direct-presidential-election/",
+      "imp": 6128,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 9.8,
+      "gap": 92
+    },
+    {
+      "query": "太陽花",
+      "path": "/society/太陽花學運/",
+      "imp": 5568,
+      "clk": 13,
+      "ctr": 0.002334770114942529,
+      "pos": 9.3,
+      "gap": 87
+    },
+    {
+      "query": "張竣",
+      "path": "/people/張峻/",
+      "imp": 4723,
+      "clk": 18,
+      "ctr": 0.0038111369892017783,
+      "pos": 7.8,
+      "gap": 86
+    },
+    {
+      "query": "站著說話不腰疼",
+      "path": "/terminology/站著說話不腰疼/",
+      "imp": 3251,
+      "clk": 5,
+      "ctr": 0.0015379883112888342,
+      "pos": 7.0,
+      "gap": 86
+    },
+    {
+      "query": "hakka cuisine",
+      "path": "/fr/food/hakka-food-culture/",
+      "imp": 3033,
+      "clk": 0,
+      "ctr": 0,
+      "pos": 6.7,
+      "gap": 85
+    },
+    {
+      "query": "日治時期",
+      "path": "/history/日治時期/",
+      "imp": 2476,
+      "clk": 5,
+      "ctr": 0.0020193861066235864,
+      "pos": 5.7,
+      "gap": 84
+    },
+    {
+      "query": "謝欣達",
+      "path": "/people/豬哥亮/",
+      "imp": 3071,
+      "clk": 2,
+      "ctr": 0.0006512536633018561,
+      "pos": 7.1,
+      "gap": 84
+    },
+    {
+      "query": "戴資穎",
+      "path": "/people/戴資穎/",
+      "imp": 4555,
+      "clk": 18,
+      "ctr": 0.003951701427003293,
+      "pos": 7.6,
+      "gap": 82
+    },
+    {
+      "query": "紅豆餅",
+      "path": "/food/車輪餅/",
+      "imp": 3843,
+      "clk": 3,
+      "ctr": 0.00078064012490242,
+      "pos": 7.9,
+      "gap": 82
+    }
+  ],
+  "D_striking_queries": [
+    {
+      "query": "張峻",
+      "path": "/people/張峻/",
+      "imp": 39109,
+      "clk": 212,
+      "pos": 10.3
+    },
+    {
+      "query": "唐新民",
+      "path": "/people/唐新民/",
+      "imp": 26405,
+      "clk": 208,
+      "pos": 9.3
+    },
+    {
+      "query": "太陽花學運",
+      "path": "/society/太陽花學運/",
+      "imp": 24250,
+      "clk": 172,
+      "pos": 7.6
+    },
+    {
+      "query": "陳菊",
+      "path": "/people/陳菊/",
+      "imp": 23257,
+      "clk": 55,
+      "pos": 10.6
+    },
+    {
+      "query": "魏哲家",
+      "path": "/people/魏哲家/",
+      "imp": 22540,
+      "clk": 63,
+      "pos": 10.1
+    },
+    {
+      "query": "豬哥亮",
+      "path": "/people/豬哥亮/",
+      "imp": 21884,
+      "clk": 29,
+      "pos": 8.5
+    },
+    {
+      "query": "油管",
+      "path": "/terminology/油管/",
+      "imp": 17902,
+      "clk": 18,
+      "pos": 7.7
+    },
+    {
+      "query": "林青霞",
+      "path": "/people/林青霞/",
+      "imp": 14777,
+      "clk": 23,
+      "pos": 6.4
+    },
+    {
+      "query": "三毛",
+      "path": "/people/三毛/",
+      "imp": 12458,
+      "clk": 76,
+      "pos": 5.1
+    },
+    {
+      "query": "台灣存檔",
+      "path": "/terminology/保存/",
+      "imp": 12203,
+      "clk": 45,
+      "pos": 7.2
+    },
+    {
+      "query": "taiwan election 2026",
+      "path": "/en/elections/2026/candidates/",
+      "imp": 12199,
+      "clk": 303,
+      "pos": 9.2
+    },
+    {
+      "query": "施明德",
+      "path": "/people/施明德/",
+      "imp": 11745,
+      "clk": 190,
+      "pos": 5.9
+    },
+    {
+      "query": "林昶佐",
+      "path": "/people/林昶佐/",
+      "imp": 11180,
+      "clk": 42,
+      "pos": 9.5
+    },
+    {
+      "query": "頭像",
+      "path": "/terminology/頭貼/",
+      "imp": 10756,
+      "clk": 10,
+      "pos": 7.6
+    },
+    {
+      "query": "大腸包小腸",
+      "path": "/food/大腸包小腸/",
+      "imp": 10254,
+      "clk": 17,
+      "pos": 7.6
+    },
+    {
+      "query": "張俊",
+      "path": "/people/張峻/",
+      "imp": 9831,
+      "clk": 41,
+      "pos": 7.6
+    },
+    {
+      "query": "hoàng nhân huân",
+      "path": "/vi/people/jensen-huang/",
+      "imp": 9798,
+      "clk": 12,
+      "pos": 10.1
+    },
+    {
+      "query": "林義雄",
+      "path": "/people/林義雄/",
+      "imp": 9555,
+      "clk": 65,
+      "pos": 7.7
+    },
+    {
+      "query": "六指淵",
+      "path": "/people/六指淵/",
+      "imp": 9083,
+      "clk": 22,
+      "pos": 9.0
+    },
+    {
+      "query": "呂秀蓮",
+      "path": "/people/呂秀蓮/",
+      "imp": 8067,
+      "clk": 8,
+      "pos": 10.9
+    },
+    {
+      "query": "張艾嘉",
+      "path": "/people/張艾嘉/",
+      "imp": 8033,
+      "clk": 26,
+      "pos": 5.7
+    },
+    {
+      "query": "tưởng giới thạch",
+      "path": "/vi/people/chiang-kai-shek/",
+      "imp": 7924,
+      "clk": 16,
+      "pos": 7.9
+    },
+    {
+      "query": "沈文程",
+      "path": "/people/沈文程/",
+      "imp": 7797,
+      "clk": 19,
+      "pos": 10.3
+    },
+    {
+      "query": "車輪餅",
+      "path": "/food/車輪餅/",
+      "imp": 7348,
+      "clk": 5,
+      "pos": 7.8
+    },
+    {
+      "query": "池上便當",
+      "path": "/food/池上便當/",
+      "imp": 7122,
+      "clk": 6,
+      "pos": 8.9
+    },
+    {
+      "query": "蔡健雅",
+      "path": "/people/蔡健雅/",
+      "imp": 7035,
+      "clk": 39,
+      "pos": 5.9
+    },
+    {
+      "query": "張雨生",
+      "path": "/people/張雨生/",
+      "imp": 6741,
+      "clk": 21,
+      "pos": 11.6
+    },
+    {
+      "query": "劉德音",
+      "path": "/people/劉德音/",
+      "imp": 6684,
+      "clk": 24,
+      "pos": 6.7
+    },
+    {
+      "query": "cram school",
+      "path": "/en/society/taiwan-cram-school-culture/",
+      "imp": 6484,
+      "clk": 1,
+      "pos": 5.6
+    },
+    {
+      "query": "nymphia wind",
+      "path": "/en/people/nymphia-wind-drag-queen/",
+      "imp": 6292,
+      "clk": 0,
+      "pos": 11.2
+    },
+    {
+      "query": "jam hsiao",
+      "path": "/es/people/jam-hsiao/",
+      "imp": 6258,
+      "clk": 0,
+      "pos": 9.0
+    },
+    {
+      "query": "ase group",
+      "path": "/vi/economy/taiwan-enterprise-ase-semiconductor/",
+      "imp": 6196,
+      "clk": 0,
+      "pos": 6.9
+    },
+    {
+      "query": "miaoli county",
+      "path": "/pt/geography/miaoli-county/",
+      "imp": 6195,
+      "clk": 0,
+      "pos": 9.2
+    },
+    {
+      "query": "direct election",
+      "path": "/en/politics/first-direct-presidential-election/",
+      "imp": 6128,
+      "clk": 0,
+      "pos": 9.8
+    },
+    {
+      "query": "魏如萱",
+      "path": "/people/魏如萱/",
+      "imp": 5910,
+      "clk": 16,
+      "pos": 5.9
+    },
+    {
+      "query": "聶永真",
+      "path": "/people/聶永真/",
+      "imp": 5890,
+      "clk": 23,
+      "pos": 8.3
+    },
+    {
+      "query": "李昌鈺",
+      "path": "/people/李昌鈺/",
+      "imp": 5675,
+      "clk": 12,
+      "pos": 11.7
+    },
+    {
+      "query": "太陽花",
+      "path": "/society/太陽花學運/",
+      "imp": 5568,
+      "clk": 13,
+      "pos": 9.3
+    },
+    {
+      "query": "謝新達",
+      "path": "/people/豬哥亮/",
+      "imp": 5254,
+      "clk": 0,
+      "pos": 10.9
+    },
+    {
+      "query": "中壢",
+      "path": "/economy/中壢/",
+      "imp": 5211,
+      "clk": 13,
+      "pos": 9.5
+    },
+    {
+      "query": "傅崐萁",
+      "path": "/people/傅崐萁/",
+      "imp": 5180,
+      "clk": 43,
+      "pos": 13.3
+    },
+    {
+      "query": "范曉萱",
+      "path": "/people/范曉萱/",
+      "imp": 5172,
+      "clk": 27,
+      "pos": 5.7
+    },
+    {
+      "query": "fb",
+      "path": "/technology/Facebook/",
+      "imp": 4899,
+      "clk": 2,
+      "pos": 6.0
+    },
+    {
+      "query": "桂綸鎂",
+      "path": "/people/桂綸鎂/",
+      "imp": 4844,
+      "clk": 2,
+      "pos": 11.7
+    },
+    {
+      "query": "郭泓志",
+      "path": "/people/郭泓志/",
+      "imp": 4811,
+      "clk": 11,
+      "pos": 6.0
+    },
+    {
+      "query": "張峻黨籍",
+      "path": "/people/張峻/",
+      "imp": 4771,
+      "clk": 37,
+      "pos": 5.9
+    },
+    {
+      "query": "張竣",
+      "path": "/people/張峻/",
+      "imp": 4723,
+      "clk": 18,
+      "pos": 7.8
+    },
+    {
+      "query": "戴資穎",
+      "path": "/people/戴資穎/",
+      "imp": 4555,
+      "clk": 18,
+      "pos": 7.6
+    },
+    {
+      "query": "hakka cuisine",
+      "path": "/pt/food/hakka-food-culture/",
+      "imp": 4510,
+      "clk": 0,
+      "pos": 6.0
+    },
+    {
+      "query": "馬英九",
+      "path": "/people/馬英九/",
+      "imp": 4365,
+      "clk": 18,
+      "pos": 12.9
+    },
+    {
+      "query": "data taiwan",
+      "path": "/id/data/",
+      "imp": 4323,
+      "clk": 515,
+      "pos": 7.1
+    },
+    {
+      "query": "morris chang",
+      "path": "/en/people/tsmc-morris-chang/",
+      "imp": 4258,
+      "clk": 2,
+      "pos": 11.0
+    },
+    {
+      "query": "zhongli district",
+      "path": "/id/economy/zhongli/",
+      "imp": 4167,
+      "clk": 0,
+      "pos": 10.8
+    },
+    {
+      "query": "陳菊現況",
+      "path": "/people/陳菊/",
+      "imp": 4056,
+      "clk": 13,
+      "pos": 9.7
+    },
+    {
+      "query": "尊",
+      "path": "/people/尊/",
+      "imp": 4054,
+      "clk": 7,
+      "pos": 8.6
+    },
+    {
+      "query": "侯孝賢",
+      "path": "/people/侯孝賢/",
+      "imp": 4010,
+      "clk": 3,
+      "pos": 9.2
+    },
+    {
+      "query": "火雞肉飯",
+      "path": "/food/嘉義火雞肉飯/",
+      "imp": 3955,
+      "clk": 0,
+      "pos": 10.7
+    },
+    {
+      "query": "taiwan miracle",
+      "path": "/en/economy/economic-miracle/",
+      "imp": 3920,
+      "clk": 4,
+      "pos": 5.3
+    },
+    {
+      "query": "童子賢",
+      "path": "/people/童子賢/",
+      "imp": 3874,
+      "clk": 8,
+      "pos": 9.6
+    },
+    {
+      "query": "選舉公報什麼時候發",
+      "path": "/elections/2026/timeline/",
+      "imp": 3872,
+      "clk": 44,
+      "pos": 6.9
+    },
+    {
+      "query": "錫蘭",
+      "path": "/people/Ceylan/",
+      "imp": 3864,
+      "clk": 33,
+      "pos": 8.8
+    },
+    {
+      "query": "紅豆餅",
+      "path": "/food/車輪餅/",
+      "imp": 3843,
+      "clk": 3,
+      "pos": 7.9
+    },
+    {
+      "query": "黃氏兄弟",
+      "path": "/people/黃氏兄弟/",
+      "imp": 3842,
+      "clk": 16,
+      "pos": 9.9
+    },
+    {
+      "query": "陳士駿",
+      "path": "/people/陳士駿/",
+      "imp": 3766,
+      "clk": 16,
+      "pos": 7.5
+    },
+    {
+      "query": "takeshi kaneshiro",
+      "path": "/en/people/takeshi-kaneshiro/",
+      "imp": 3748,
+      "clk": 5,
+      "pos": 11.7
+    },
+    {
+      "query": "鈕承澤",
+      "path": "/people/鈕承澤/",
+      "imp": 3738,
+      "clk": 6,
+      "pos": 6.8
+    },
+    {
+      "query": "陳樹菊",
+      "path": "/people/陳樹菊/",
+      "imp": 3736,
+      "clk": 94,
+      "pos": 5.5
+    },
+    {
+      "query": "阿神",
+      "path": "/people/阿神/",
+      "imp": 3735,
+      "clk": 10,
+      "pos": 10.3
+    },
+    {
+      "query": "陳致中",
+      "path": "/people/陳致中/",
+      "imp": 3720,
+      "clk": 64,
+      "pos": 10.7
+    },
+    {
+      "query": "牛逼",
+      "path": "/terminology/牛逼/",
+      "imp": 3648,
+      "clk": 10,
+      "pos": 9.7
+    },
+    {
+      "query": "賴清德幾歲",
+      "path": "/people/賴清德/",
+      "imp": 3632,
+      "clk": 11,
+      "pos": 9.0
+    },
+    {
+      "query": "jam hsiao",
+      "path": "/pt/people/jam-hsiao/",
+      "imp": 3622,
+      "clk": 0,
+      "pos": 7.6
+    },
+    {
+      "query": "jam hsiao",
+      "path": "/en/people/jam-hsiao/",
+      "imp": 3599,
+      "clk": 0,
+      "pos": 11.5
+    },
+    {
+      "query": "hebe tien",
+      "path": "/en/people/hebe-tien-singer/",
+      "imp": 3342,
+      "clk": 8,
+      "pos": 12.4
+    },
+    {
+      "query": "typhoon morakot",
+      "path": "/en/history/typhoon-morakot/",
+      "imp": 3310,
+      "clk": 0,
+      "pos": 9.6
+    },
+    {
+      "query": "chiang ching-kuo",
+      "path": "/en/people/chiang-ching-kuo/",
+      "imp": 3282,
+      "clk": 0,
+      "pos": 8.6
+    },
+    {
+      "query": "張峻花蓮",
+      "path": "/people/張峻/",
+      "imp": 3267,
+      "clk": 15,
+      "pos": 8.6
+    },
+    {
+      "query": "chiang kai shek",
+      "path": "/es/people/chiang-kai-shek/",
+      "imp": 3255,
+      "clk": 4,
+      "pos": 7.5
+    },
+    {
+      "query": "站著說話不腰疼",
+      "path": "/terminology/站著說話不腰疼/",
+      "imp": 3251,
+      "clk": 5,
+      "pos": 7.0
+    },
+    {
+      "query": "台積電董事長",
+      "path": "/people/魏哲家/",
+      "imp": 3236,
+      "clk": 15,
+      "pos": 7.1
+    }
+  ]
+}

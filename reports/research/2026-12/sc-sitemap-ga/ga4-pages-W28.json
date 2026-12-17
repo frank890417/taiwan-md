@@ -1,0 +1,3056 @@
+{
+  "pages_W28": [
+    {
+      "path": "/",
+      "views": 33162,
+      "users": 24639,
+      "eng_s_per_view": 9.1,
+      "sess_eng_rate": 0.562
+    },
+    {
+      "path": "/elections/2026/",
+      "views": 7210,
+      "users": 4464,
+      "eng_s_per_view": 65.3,
+      "sess_eng_rate": 0.801
+    },
+    {
+      "path": "/elections/2026/candidates/",
+      "views": 6762,
+      "users": 5373,
+      "eng_s_per_view": 78.4,
+      "sess_eng_rate": 0.812
+    },
+    {
+      "path": "/companies/",
+      "views": 3043,
+      "users": 2061,
+      "eng_s_per_view": 58.5,
+      "sess_eng_rate": 0.807
+    },
+    {
+      "path": "/terminology/converter/",
+      "views": 2858,
+      "users": 1141,
+      "eng_s_per_view": 35.6,
+      "sess_eng_rate": 0.772
+    },
+    {
+      "path": "/health/nhi-premium-calculator/",
+      "views": 2033,
+      "users": 419,
+      "eng_s_per_view": 20.0,
+      "sess_eng_rate": 0.819
+    },
+    {
+      "path": "/en/",
+      "views": 1912,
+      "users": 1451,
+      "eng_s_per_view": 15.5,
+      "sess_eng_rate": 0.751
+    },
+    {
+      "path": "/taiwan-shape/",
+      "views": 1834,
+      "users": 1417,
+      "eng_s_per_view": 30.6,
+      "sess_eng_rate": 0.79
+    },
+    {
+      "path": "/about/",
+      "views": 1723,
+      "users": 1186,
+      "eng_s_per_view": 35.2,
+      "sess_eng_rate": 0.869
+    },
+    {
+      "path": "/politics/議員制度/",
+      "views": 1482,
+      "users": 1334,
+      "eng_s_per_view": 44.5,
+      "sess_eng_rate": 0.622
+    },
+    {
+      "path": "/ja/elections/2026/",
+      "views": 1460,
+      "users": 807,
+      "eng_s_per_view": 62.9,
+      "sess_eng_rate": 0.763
+    },
+    {
+      "path": "/en/elections/2026/candidates/",
+      "views": 1454,
+      "users": 1159,
+      "eng_s_per_view": 43.5,
+      "sess_eng_rate": 0.75
+    },
+    {
+      "path": "/en/elections/2026/",
+      "views": 1216,
+      "users": 753,
+      "eng_s_per_view": 80.5,
+      "sess_eng_rate": 0.739
+    },
+    {
+      "path": "/timeline/",
+      "views": 1160,
+      "users": 817,
+      "eng_s_per_view": 81.5,
+      "sess_eng_rate": 0.785
+    },
+    {
+      "path": "/map/",
+      "views": 1115,
+      "users": 752,
+      "eng_s_per_view": 17.4,
+      "sess_eng_rate": 0.876
+    },
+    {
+      "path": "/embed/",
+      "views": 1040,
+      "users": 1122,
+      "eng_s_per_view": 6.8,
+      "sess_eng_rate": 0.256
+    },
+    {
+      "path": "/people/張峻/",
+      "views": 978,
+      "users": 866,
+      "eng_s_per_view": 75.6,
+      "sess_eng_rate": 0.74
+    },
+    {
+      "path": "/income/income-tax-calculator/",
+      "views": 887,
+      "users": 85,
+      "eng_s_per_view": 15.6,
+      "sess_eng_rate": 0.835
+    },
+    {
+      "path": "/explore/",
+      "views": 848,
+      "users": 471,
+      "eng_s_per_view": 8.2,
+      "sess_eng_rate": 0.937
+    },
+    {
+      "path": "/id/data/",
+      "views": 823,
+      "users": 536,
+      "eng_s_per_view": 6.0,
+      "sess_eng_rate": 0.222
+    },
+    {
+      "path": "/society/賽鴿/",
+      "views": 818,
+      "users": 740,
+      "eng_s_per_view": 20.2,
+      "sess_eng_rate": 0.68
+    },
+    {
+      "path": "/terminology/",
+      "views": 763,
+      "users": 491,
+      "eng_s_per_view": 62.4,
+      "sess_eng_rate": 0.809
+    },
+    {
+      "path": "/people/唐新民/",
+      "views": 720,
+      "users": 658,
+      "eng_s_per_view": 41.5,
+      "sess_eng_rate": 0.669
+    },
+    {
+      "path": "/politics/九合一選舉是什麼/",
+      "views": 664,
+      "users": 591,
+      "eng_s_per_view": 63.1,
+      "sess_eng_rate": 0.692
+    },
+    {
+      "path": "/contribute/",
+      "views": 613,
+      "users": 467,
+      "eng_s_per_view": 27.6,
+      "sess_eng_rate": 0.917
+    },
+    {
+      "path": "/food/",
+      "views": 589,
+      "users": 504,
+      "eng_s_per_view": 19.7,
+      "sess_eng_rate": 0.882
+    },
+    {
+      "path": "/data/",
+      "views": 554,
+      "users": 412,
+      "eng_s_per_view": 56.2,
+      "sess_eng_rate": 0.871
+    },
+    {
+      "path": "/terminology/quiz/",
+      "views": 545,
+      "users": 370,
+      "eng_s_per_view": 66.2,
+      "sess_eng_rate": 0.807
+    },
+    {
+      "path": "/brand/",
+      "views": 507,
+      "users": 373,
+      "eng_s_per_view": 21.3,
+      "sess_eng_rate": 0.669
+    },
+    {
+      "path": "/nature/黑冠麻鷺/",
+      "views": 506,
+      "users": 454,
+      "eng_s_per_view": 88.7,
+      "sess_eng_rate": 0.673
+    },
+    {
+      "path": "/semiont/",
+      "views": 490,
+      "users": 396,
+      "eng_s_per_view": 26.9,
+      "sess_eng_rate": 0.887
+    },
+    {
+      "path": "/health/long-term-care-subsidy/",
+      "views": 481,
+      "users": 166,
+      "eng_s_per_view": 26.4,
+      "sess_eng_rate": 0.77
+    },
+    {
+      "path": "/ja/",
+      "views": 443,
+      "users": 313,
+      "eng_s_per_view": 16.6,
+      "sess_eng_rate": 0.809
+    },
+    {
+      "path": "/en/elections/2026/timeline/",
+      "views": 434,
+      "users": 373,
+      "eng_s_per_view": 29.5,
+      "sess_eng_rate": 0.646
+    },
+    {
+      "path": "/history/",
+      "views": 434,
+      "users": 331,
+      "eng_s_per_view": 36.7,
+      "sess_eng_rate": 0.881
+    },
+    {
+      "path": "/ja/elections/2026/candidates/",
+      "views": 433,
+      "users": 353,
+      "eng_s_per_view": 55.9,
+      "sess_eng_rate": 0.812
+    },
+    {
+      "path": "/ko/lifestyle/nightlife-and-ktv-culture/",
+      "views": 427,
+      "users": 389,
+      "eng_s_per_view": 34.6,
+      "sess_eng_rate": 0.798
+    },
+    {
+      "path": "/society/台灣的道德課去哪了/",
+      "views": 425,
+      "users": 364,
+      "eng_s_per_view": 56.3,
+      "sess_eng_rate": 0.748
+    },
+    {
+      "path": "/soundscape/",
+      "views": 400,
+      "users": 335,
+      "eng_s_per_view": 39.6,
+      "sess_eng_rate": 0.901
+    },
+    {
+      "path": "/income/labor-pension-calculator/",
+      "views": 386,
+      "users": 59,
+      "eng_s_per_view": 15.5,
+      "sess_eng_rate": 0.754
+    },
+    {
+      "path": "/society/太陽花學運/",
+      "views": 383,
+      "users": 324,
+      "eng_s_per_view": 149.0,
+      "sess_eng_rate": 0.773
+    },
+    {
+      "path": "/people/徐巧芯/",
+      "views": 344,
+      "users": 313,
+      "eng_s_per_view": 189.6,
+      "sess_eng_rate": 0.819
+    },
+    {
+      "path": "/terminology/鬆弛感/",
+      "views": 338,
+      "users": 312,
+      "eng_s_per_view": 3.4,
+      "sess_eng_rate": 0.555
+    },
+    {
+      "path": "/latest/",
+      "views": 324,
+      "users": 258,
+      "eng_s_per_view": 33.8,
+      "sess_eng_rate": 0.808
+    },
+    {
+      "path": "/people/陳樹菊/",
+      "views": 310,
+      "users": 240,
+      "eng_s_per_view": 97.8,
+      "sess_eng_rate": 0.803
+    },
+    {
+      "path": "/culture/",
+      "views": 303,
+      "users": 237,
+      "eng_s_per_view": 16.7,
+      "sess_eng_rate": 0.789
+    },
+    {
+      "path": "/halls/",
+      "views": 298,
+      "users": 195,
+      "eng_s_per_view": 1.8,
+      "sess_eng_rate": 0.169
+    },
+    {
+      "path": "/history/大罷免/",
+      "views": 292,
+      "users": 260,
+      "eng_s_per_view": 123.5,
+      "sess_eng_rate": 0.795
+    },
+    {
+      "path": "/food/台灣美食總覽/",
+      "views": 291,
+      "users": 203,
+      "eng_s_per_view": 69.7,
+      "sess_eng_rate": 0.676
+    },
+    {
+      "path": "/people/施明德/",
+      "views": 280,
+      "users": 244,
+      "eng_s_per_view": 104.3,
+      "sess_eng_rate": 0.78
+    },
+    {
+      "path": "/elections/2026/timeline/",
+      "views": 273,
+      "users": 246,
+      "eng_s_per_view": 29.0,
+      "sess_eng_rate": 0.659
+    },
+    {
+      "path": "/geography/用數據看台灣22縣市/",
+      "views": 262,
+      "users": 224,
+      "eng_s_per_view": 97.5,
+      "sess_eng_rate": 0.686
+    },
+    {
+      "path": "/people/陳致中/",
+      "views": 262,
+      "users": 241,
+      "eng_s_per_view": 94.8,
+      "sess_eng_rate": 0.744
+    },
+    {
+      "path": "/politics/村里長制度/",
+      "views": 261,
+      "users": 226,
+      "eng_s_per_view": 122.7,
+      "sess_eng_rate": 0.696
+    },
+    {
+      "path": "/music/滅火器樂團/",
+      "views": 257,
+      "users": 235,
+      "eng_s_per_view": 161.8,
+      "sess_eng_rate": 0.792
+    },
+    {
+      "path": "/halls/1/",
+      "views": 254,
+      "users": 161,
+      "eng_s_per_view": 0.1,
+      "sess_eng_rate": 0.099
+    },
+    {
+      "path": "/graph/",
+      "views": 250,
+      "users": 182,
+      "eng_s_per_view": 21.9,
+      "sess_eng_rate": 0.798
+    },
+    {
+      "path": "/ja/names/name-romanization/",
+      "views": 250,
+      "users": 204,
+      "eng_s_per_view": 49.2,
+      "sess_eng_rate": 0.771
+    },
+    {
+      "path": "/en/companies/",
+      "views": 242,
+      "users": 162,
+      "eng_s_per_view": 32.6,
+      "sess_eng_rate": 0.705
+    },
+    {
+      "path": "/people/蔡英文/",
+      "views": 232,
+      "users": 202,
+      "eng_s_per_view": 143.2,
+      "sess_eng_rate": 0.797
+    },
+    {
+      "path": "/vi/people/puma-shen/",
+      "views": 224,
+      "users": 181,
+      "eng_s_per_view": 135.1,
+      "sess_eng_rate": 0.761
+    },
+    {
+      "path": "/budget/",
+      "views": 220,
+      "users": 199,
+      "eng_s_per_view": 105.9,
+      "sess_eng_rate": 0.775
+    },
+    {
+      "path": "/people/魏哲家/",
+      "views": 220,
+      "users": 214,
+      "eng_s_per_view": 61.8,
+      "sess_eng_rate": 0.709
+    },
+    {
+      "path": "/terminology/吃瓜/",
+      "views": 213,
+      "users": 196,
+      "eng_s_per_view": 8.3,
+      "sess_eng_rate": 0.416
+    },
+    {
+      "path": "/resources/",
+      "views": 201,
+      "users": 144,
+      "eng_s_per_view": 24.1,
+      "sess_eng_rate": 0.876
+    },
+    {
+      "path": "/people/",
+      "views": 199,
+      "users": 172,
+      "eng_s_per_view": 29.5,
+      "sess_eng_rate": 0.801
+    },
+    {
+      "path": "/topics/",
+      "views": 199,
+      "users": 166,
+      "eng_s_per_view": 8.1,
+      "sess_eng_rate": 0.86
+    },
+    {
+      "path": "/en/politics/nine-in-one-elections-explained/",
+      "views": 196,
+      "users": 167,
+      "eng_s_per_view": 57.4,
+      "sess_eng_rate": 0.706
+    },
+    {
+      "path": "/people/沈伯洋/",
+      "views": 194,
+      "users": 126,
+      "eng_s_per_view": 78.7,
+      "sess_eng_rate": 0.809
+    },
+    {
+      "path": "/technology/數位身分證與數位政府/",
+      "views": 190,
+      "users": 176,
+      "eng_s_per_view": 80.1,
+      "sess_eng_rate": 0.67
+    },
+    {
+      "path": "/technology/雪山隧道/",
+      "views": 185,
+      "users": 171,
+      "eng_s_per_view": 109.2,
+      "sess_eng_rate": 0.756
+    },
+    {
+      "path": "/housing/mortgage-calculator/",
+      "views": 182,
+      "users": 21,
+      "eng_s_per_view": 17.7,
+      "sess_eng_rate": 0.69
+    },
+    {
+      "path": "/society/台灣邦交國與國際外交/",
+      "views": 182,
+      "users": 168,
+      "eng_s_per_view": 147.1,
+      "sess_eng_rate": 0.54
+    },
+    {
+      "path": "/people/凹與山/",
+      "views": 181,
+      "users": 161,
+      "eng_s_per_view": 59.0,
+      "sess_eng_rate": 0.758
+    },
+    {
+      "path": "/politics/來來來怎麼樣怎麼樣/",
+      "views": 181,
+      "users": 164,
+      "eng_s_per_view": 32.9,
+      "sess_eng_rate": 0.648
+    },
+    {
+      "path": "/geography/",
+      "views": 176,
+      "users": 153,
+      "eng_s_per_view": 20.8,
+      "sess_eng_rate": 0.806
+    },
+    {
+      "path": "/people/傅崐萁/",
+      "views": 173,
+      "users": 163,
+      "eng_s_per_view": 62.5,
+      "sess_eng_rate": 0.704
+    },
+    {
+      "path": "/en/about/",
+      "views": 172,
+      "users": 140,
+      "eng_s_per_view": 25.1,
+      "sess_eng_rate": 0.877
+    },
+    {
+      "path": "/en/geography/taiwan-five-major-landforms-and-geographic-structure/",
+      "views": 171,
+      "users": 111,
+      "eng_s_per_view": 48.5,
+      "sess_eng_rate": 0.757
+    },
+    {
+      "path": "/about/台灣官方網站資源/",
+      "views": 168,
+      "users": 149,
+      "eng_s_per_view": 23.7,
+      "sess_eng_rate": 0.723
+    },
+    {
+      "path": "/people/三毛/",
+      "views": 167,
+      "users": 158,
+      "eng_s_per_view": 169.7,
+      "sess_eng_rate": 0.617
+    },
+    {
+      "path": "/economy/中壢/",
+      "views": 164,
+      "users": 140,
+      "eng_s_per_view": 111.4,
+      "sess_eng_rate": 0.706
+    },
+    {
+      "path": "/search/",
+      "views": 162,
+      "users": 76,
+      "eng_s_per_view": 7.2,
+      "sess_eng_rate": 0.817
+    },
+    {
+      "path": "/geography/台灣五大地形與地理結構/",
+      "views": 160,
+      "users": 146,
+      "eng_s_per_view": 29.4,
+      "sess_eng_rate": 0.389
+    },
+    {
+      "path": "/people/田馥甄/",
+      "views": 160,
+      "users": 140,
+      "eng_s_per_view": 89.7,
+      "sess_eng_rate": 0.426
+    },
+    {
+      "path": "/en/income/income-tax-calculator/",
+      "views": 159,
+      "users": 33,
+      "eng_s_per_view": 19.9,
+      "sess_eng_rate": 0.711
+    },
+    {
+      "path": "/fork-graph/",
+      "views": 158,
+      "users": 137,
+      "eng_s_per_view": 48.9,
+      "sess_eng_rate": 0.876
+    },
+    {
+      "path": "/politics/",
+      "views": 158,
+      "users": 139,
+      "eng_s_per_view": 32.1,
+      "sess_eng_rate": 0.878
+    },
+    {
+      "path": "/terminology/流量/",
+      "views": 157,
+      "users": 149,
+      "eng_s_per_view": 9.7,
+      "sess_eng_rate": 0.531
+    },
+    {
+      "path": "/ja/politics/nine-in-one-elections-explained/",
+      "views": 154,
+      "users": 124,
+      "eng_s_per_view": 87.4,
+      "sess_eng_rate": 0.697
+    },
+    {
+      "path": "/people/賴清德/",
+      "views": 153,
+      "users": 145,
+      "eng_s_per_view": 103.3,
+      "sess_eng_rate": 0.78
+    },
+    {
+      "path": "/ja/companies/",
+      "views": 151,
+      "users": 136,
+      "eng_s_per_view": 37.4,
+      "sess_eng_rate": 0.667
+    },
+    {
+      "path": "/people/Ceylan/",
+      "views": 147,
+      "users": 141,
+      "eng_s_per_view": 78.7,
+      "sess_eng_rate": 0.656
+    },
+    {
+      "path": "/elections/2026/donations/",
+      "views": 145,
+      "users": 126,
+      "eng_s_per_view": 67.8,
+      "sess_eng_rate": 0.812
+    },
+    {
+      "path": "/ja/elections/2026/timeline/",
+      "views": 145,
+      "users": 116,
+      "eng_s_per_view": 27.4,
+      "sess_eng_rate": 0.704
+    },
+    {
+      "path": "/dashboard/",
+      "views": 144,
+      "users": 104,
+      "eng_s_per_view": 30.0,
+      "sess_eng_rate": 0.891
+    },
+    {
+      "path": "/en/map/",
+      "views": 138,
+      "users": 79,
+      "eng_s_per_view": 23.5,
+      "sess_eng_rate": 0.896
+    },
+    {
+      "path": "/fr/",
+      "views": 138,
+      "users": 104,
+      "eng_s_per_view": 18.9,
+      "sess_eng_rate": 0.76
+    },
+    {
+      "path": "/economy/台灣企業：台積電/",
+      "views": 137,
+      "users": 123,
+      "eng_s_per_view": 38.7,
+      "sess_eng_rate": 0.783
+    },
+    {
+      "path": "/nature/Palakaw/",
+      "views": 137,
+      "users": 111,
+      "eng_s_per_view": 56.1,
+      "sess_eng_rate": 0.667
+    },
+    {
+      "path": "/ja/timeline/",
+      "views": 136,
+      "users": 108,
+      "eng_s_per_view": 99.6,
+      "sess_eng_rate": 0.768
+    },
+    {
+      "path": "/travel/",
+      "views": 136,
+      "users": 79,
+      "eng_s_per_view": 23.3,
+      "sess_eng_rate": 0.873
+    },
+    {
+      "path": "/people/楊德昌/",
+      "views": 135,
+      "users": 117,
+      "eng_s_per_view": 159.8,
+      "sess_eng_rate": 0.779
+    },
+    {
+      "path": "/people/陳菊/",
+      "views": 135,
+      "users": 123,
+      "eng_s_per_view": 51.7,
+      "sess_eng_rate": 0.674
+    },
+    {
+      "path": "/people/呂冠緯/",
+      "views": 132,
+      "users": 112,
+      "eng_s_per_view": 126.3,
+      "sess_eng_rate": 0.767
+    },
+    {
+      "path": "/en/people/puma-shen/",
+      "views": 131,
+      "users": 104,
+      "eng_s_per_view": 68.1,
+      "sess_eng_rate": 0.677
+    },
+    {
+      "path": "/people/吳季剛/",
+      "views": 131,
+      "users": 108,
+      "eng_s_per_view": 138.6,
+      "sess_eng_rate": 0.773
+    },
+    {
+      "path": "/people/鐵牛杰哥/",
+      "views": 131,
+      "users": 127,
+      "eng_s_per_view": 52.1,
+      "sess_eng_rate": 0.613
+    },
+    {
+      "path": "/en/culture/common-taiwanese-names/",
+      "views": 130,
+      "users": 87,
+      "eng_s_per_view": 21.5,
+      "sess_eng_rate": 0.688
+    },
+    {
+      "path": "/food/地瓜球/",
+      "views": 130,
+      "users": 98,
+      "eng_s_per_view": 60.8,
+      "sess_eng_rate": 0.71
+    },
+    {
+      "path": "/people/史明/",
+      "views": 130,
+      "users": 102,
+      "eng_s_per_view": 105.2,
+      "sess_eng_rate": 0.658
+    },
+    {
+      "path": "/fr/changelog/",
+      "views": 127,
+      "users": 127,
+      "eng_s_per_view": 5.6,
+      "sess_eng_rate": 0.669
+    },
+    {
+      "path": "/economy/新台幣/",
+      "views": 126,
+      "users": 122,
+      "eng_s_per_view": 102.2,
+      "sess_eng_rate": 0.741
+    },
+    {
+      "path": "/mcp/",
+      "views": 126,
+      "users": 84,
+      "eng_s_per_view": 43.6,
+      "sess_eng_rate": 0.88
+    },
+    {
+      "path": "/en/timeline/",
+      "views": 125,
+      "users": 99,
+      "eng_s_per_view": 54.9,
+      "sess_eng_rate": 0.732
+    },
+    {
+      "path": "/en/industry/",
+      "views": 124,
+      "users": 83,
+      "eng_s_per_view": 36.0,
+      "sess_eng_rate": 0.628
+    },
+    {
+      "path": "/es/",
+      "views": 123,
+      "users": 104,
+      "eng_s_per_view": 22.4,
+      "sess_eng_rate": 0.83
+    },
+    {
+      "path": "/history/日治時期/",
+      "views": 123,
+      "users": 108,
+      "eng_s_per_view": 73.7,
+      "sess_eng_rate": 0.695
+    },
+    {
+      "path": "/ko/",
+      "views": 123,
+      "users": 93,
+      "eng_s_per_view": 12.1,
+      "sess_eng_rate": 0.868
+    },
+    {
+      "path": "/people/李四川/",
+      "views": 123,
+      "users": 108,
+      "eng_s_per_view": 48.5,
+      "sess_eng_rate": 0.736
+    },
+    {
+      "path": "/people/陳映真/",
+      "views": 120,
+      "users": 103,
+      "eng_s_per_view": 62.0,
+      "sess_eng_rate": 0.637
+    },
+    {
+      "path": "/people/賴瑞隆/",
+      "views": 119,
+      "users": 109,
+      "eng_s_per_view": 45.8,
+      "sess_eng_rate": 0.683
+    },
+    {
+      "path": "/art/",
+      "views": 118,
+      "users": 116,
+      "eng_s_per_view": 15.6,
+      "sess_eng_rate": 0.849
+    },
+    {
+      "path": "/en/history/japanese-colonial-era/",
+      "views": 115,
+      "users": 81,
+      "eng_s_per_view": 108.9,
+      "sess_eng_rate": 0.638
+    },
+    {
+      "path": "/society/身心障礙者/",
+      "views": 114,
+      "users": 99,
+      "eng_s_per_view": 62.9,
+      "sess_eng_rate": 0.741
+    },
+    {
+      "path": "/people/蕭上農/",
+      "views": 113,
+      "users": 77,
+      "eng_s_per_view": 38.7,
+      "sess_eng_rate": 0.655
+    },
+    {
+      "path": "/ja/changelog/",
+      "views": 111,
+      "users": 112,
+      "eng_s_per_view": 7.1,
+      "sess_eng_rate": 0.223
+    },
+    {
+      "path": "/people/蔣萬安/",
+      "views": 111,
+      "users": 106,
+      "eng_s_per_view": 94.5,
+      "sess_eng_rate": 0.826
+    },
+    {
+      "path": "/people/王妃天崩開局穿越整頓霸凌者佀廣洋/",
+      "views": 110,
+      "users": 94,
+      "eng_s_per_view": 69.7,
+      "sess_eng_rate": 0.654
+    },
+    {
+      "path": "/people/黃宏成台灣阿成世界偉人財神總統/",
+      "views": 110,
+      "users": 110,
+      "eng_s_per_view": 59.6,
+      "sess_eng_rate": 0.684
+    },
+    {
+      "path": "/technology/mini-taiwan-pulse/",
+      "views": 110,
+      "users": 65,
+      "eng_s_per_view": 28.7,
+      "sess_eng_rate": 0.641
+    },
+    {
+      "path": "/lifestyle/",
+      "views": 108,
+      "users": 99,
+      "eng_s_per_view": 20.2,
+      "sess_eng_rate": 0.824
+    },
+    {
+      "path": "/society/",
+      "views": 107,
+      "users": 93,
+      "eng_s_per_view": 30.9,
+      "sess_eng_rate": 0.77
+    },
+    {
+      "path": "/society/黑熊學院/",
+      "views": 107,
+      "users": 104,
+      "eng_s_per_view": 100.6,
+      "sess_eng_rate": 0.698
+    },
+    {
+      "path": "/terminology/ren-she/",
+      "views": 107,
+      "users": 95,
+      "eng_s_per_view": 69.1,
+      "sess_eng_rate": 0.712
+    },
+    {
+      "path": "/people/Hello-Nico/",
+      "views": 106,
+      "users": 87,
+      "eng_s_per_view": 43.4,
+      "sess_eng_rate": 0.775
+    },
+    {
+      "path": "/people/唐鳳/",
+      "views": 106,
+      "users": 97,
+      "eng_s_per_view": 141.6,
+      "sess_eng_rate": 0.705
+    },
+    {
+      "path": "/lifestyle/器官捐贈/",
+      "views": 105,
+      "users": 57,
+      "eng_s_per_view": 65.3,
+      "sess_eng_rate": 0.842
+    },
+    {
+      "path": "/opendata/",
+      "views": 105,
+      "users": 84,
+      "eng_s_per_view": 36.6,
+      "sess_eng_rate": 0.856
+    },
+    {
+      "path": "/people/黃山料/",
+      "views": 105,
+      "users": 83,
+      "eng_s_per_view": 102.1,
+      "sess_eng_rate": 0.738
+    },
+    {
+      "path": "/ar/",
+      "views": 104,
+      "users": 76,
+      "eng_s_per_view": 4.5,
+      "sess_eng_rate": 0.351
+    },
+    {
+      "path": "/ja/people/lee-ju-eun/",
+      "views": 104,
+      "users": 94,
+      "eng_s_per_view": 30.2,
+      "sess_eng_rate": 0.657
+    },
+    {
+      "path": "/names/name-romanization/",
+      "views": 104,
+      "users": 83,
+      "eng_s_per_view": 38.8,
+      "sess_eng_rate": 0.686
+    },
+    {
+      "path": "/people/許美華/",
+      "views": 103,
+      "users": 88,
+      "eng_s_per_view": 101.7,
+      "sess_eng_rate": 0.833
+    },
+    {
+      "path": "/terminology/對接/",
+      "views": 103,
+      "users": 95,
+      "eng_s_per_view": 6.9,
+      "sess_eng_rate": 0.461
+    },
+    {
+      "path": "/vi/companies/",
+      "views": 103,
+      "users": 91,
+      "eng_s_per_view": 46.7,
+      "sess_eng_rate": 0.745
+    },
+    {
+      "path": "/en/food/taiwan-sauces-and-seasonings/",
+      "views": 102,
+      "users": 97,
+      "eng_s_per_view": 34.7,
+      "sess_eng_rate": 0.87
+    },
+    {
+      "path": "/people/王永慶/",
+      "views": 101,
+      "users": 90,
+      "eng_s_per_view": 102.7,
+      "sess_eng_rate": 0.758
+    },
+    {
+      "path": "/ja/names/",
+      "views": 100,
+      "users": 82,
+      "eng_s_per_view": 70.8,
+      "sess_eng_rate": 0.789
+    },
+    {
+      "path": "/names/",
+      "views": 100,
+      "users": 91,
+      "eng_s_per_view": 46.8,
+      "sess_eng_rate": 0.722
+    },
+    {
+      "path": "/de/",
+      "views": 99,
+      "users": 79,
+      "eng_s_per_view": 13.0,
+      "sess_eng_rate": 0.87
+    },
+    {
+      "path": "/economy/台灣產業轉型升級/",
+      "views": 99,
+      "users": 91,
+      "eng_s_per_view": 42.9,
+      "sess_eng_rate": 0.515
+    },
+    {
+      "path": "/en/technology/nvidia-in-taiwan/",
+      "views": 99,
+      "users": 83,
+      "eng_s_per_view": 143.8,
+      "sess_eng_rate": 0.598
+    },
+    {
+      "path": "/people/魏如萱/",
+      "views": 99,
+      "users": 96,
+      "eng_s_per_view": 28.8,
+      "sess_eng_rate": 0.262
+    },
+    {
+      "path": "/society/台灣月老地圖/",
+      "views": 99,
+      "users": 92,
+      "eng_s_per_view": 74.8,
+      "sess_eng_rate": 0.743
+    },
+    {
+      "path": "/terminology/配得感/",
+      "views": 99,
+      "users": 83,
+      "eng_s_per_view": 18.2,
+      "sess_eng_rate": 0.656
+    },
+    {
+      "path": "/people/林義雄/",
+      "views": 98,
+      "users": 89,
+      "eng_s_per_view": 59.2,
+      "sess_eng_rate": 0.786
+    },
+    {
+      "path": "/art/造山者世紀的賭注/",
+      "views": 97,
+      "users": 83,
+      "eng_s_per_view": 140.9,
+      "sess_eng_rate": 0.74
+    },
+    {
+      "path": "/music/張懸與安溥/",
+      "views": 97,
+      "users": 89,
+      "eng_s_per_view": 125.5,
+      "sess_eng_rate": 0.705
+    },
+    {
+      "path": "/vi/people/chiang-wan-an/",
+      "views": 97,
+      "users": 90,
+      "eng_s_per_view": 64.1,
+      "sess_eng_rate": 0.755
+    },
+    {
+      "path": "/geography/地形與地質/",
+      "views": 96,
+      "users": 45,
+      "eng_s_per_view": 221.8,
+      "sess_eng_rate": 0.75
+    },
+    {
+      "path": "/history/清治時期/",
+      "views": 96,
+      "users": 75,
+      "eng_s_per_view": 74.4,
+      "sess_eng_rate": 0.733
+    },
+    {
+      "path": "/music/",
+      "views": 96,
+      "users": 89,
+      "eng_s_per_view": 22.3,
+      "sess_eng_rate": 0.8
+    },
+    {
+      "path": "/en/explore/",
+      "views": 95,
+      "users": 63,
+      "eng_s_per_view": 10.9,
+      "sess_eng_rate": 0.881
+    },
+    {
+      "path": "/people/戴資穎/",
+      "views": 95,
+      "users": 79,
+      "eng_s_per_view": 109.1,
+      "sess_eng_rate": 0.691
+    },
+    {
+      "path": "/en/income/take-home-pay/",
+      "views": 94,
+      "users": 34,
+      "eng_s_per_view": 13.3,
+      "sess_eng_rate": 0.571
+    },
+    {
+      "path": "/geography/台灣都市發展與城鄉差距/",
+      "views": 94,
+      "users": 73,
+      "eng_s_per_view": 61.2,
+      "sess_eng_rate": 0.635
+    },
+    {
+      "path": "/lifestyle/MTV包廂/",
+      "views": 94,
+      "users": 91,
+      "eng_s_per_view": 41.8,
+      "sess_eng_rate": 0.798
+    },
+    {
+      "path": "/people/劉安婷/",
+      "views": 94,
+      "users": 89,
+      "eng_s_per_view": 148.3,
+      "sess_eng_rate": 0.798
+    },
+    {
+      "path": "/terminology/綠茶/",
+      "views": 94,
+      "users": 87,
+      "eng_s_per_view": 22.5,
+      "sess_eng_rate": 0.66
+    },
+    {
+      "path": "/politics/2026 九合一選舉/",
+      "views": 93,
+      "users": 76,
+      "eng_s_per_view": 82.2,
+      "sess_eng_rate": 0.713
+    },
+    {
+      "path": "/technology/",
+      "views": 93,
+      "users": 88,
+      "eng_s_per_view": 36.0,
+      "sess_eng_rate": 0.851
+    },
+    {
+      "path": "/tools/",
+      "views": 93,
+      "users": 77,
+      "eng_s_per_view": 14.4,
+      "sess_eng_rate": 0.772
+    },
+    {
+      "path": "/en/health/nhi-premium-calculator/",
+      "views": 92,
+      "users": 37,
+      "eng_s_per_view": 24.6,
+      "sess_eng_rate": 0.733
+    },
+    {
+      "path": "/geography/樂生療養院/",
+      "views": 92,
+      "users": 84,
+      "eng_s_per_view": 167.3,
+      "sess_eng_rate": 0.76
+    },
+    {
+      "path": "/history/史前時代與原住民/",
+      "views": 92,
+      "users": 78,
+      "eng_s_per_view": 68.3,
+      "sess_eng_rate": 0.785
+    },
+    {
+      "path": "/geography/烏坵/",
+      "views": 91,
+      "users": 94,
+      "eng_s_per_view": 79.5,
+      "sess_eng_rate": 0.706
+    },
+    {
+      "path": "/people/黃氏兄弟/",
+      "views": 91,
+      "users": 83,
+      "eng_s_per_view": 72.3,
+      "sess_eng_rate": 0.69
+    },
+    {
+      "path": "/en/taiwan-shape/",
+      "views": 90,
+      "users": 84,
+      "eng_s_per_view": 39.1,
+      "sess_eng_rate": 0.769
+    },
+    {
+      "path": "/history/國民政府遷台與戰後重建/",
+      "views": 90,
+      "users": 78,
+      "eng_s_per_view": 79.1,
+      "sess_eng_rate": 0.677
+    },
+    {
+      "path": "/industry/supply-chain-map/",
+      "views": 90,
+      "users": 61,
+      "eng_s_per_view": 38.3,
+      "sess_eng_rate": 0.863
+    },
+    {
+      "path": "/ja/people/takeshi-kaneshiro/",
+      "views": 88,
+      "users": 78,
+      "eng_s_per_view": 129.8,
+      "sess_eng_rate": 0.817
+    },
+    {
+      "path": "/people/吳百福/",
+      "views": 88,
+      "users": 76,
+      "eng_s_per_view": 104.1,
+      "sess_eng_rate": 0.703
+    },
+    {
+      "path": "/food/台灣早餐文化/",
+      "views": 87,
+      "users": 88,
+      "eng_s_per_view": 18.1,
+      "sess_eng_rate": 0.261
+    },
+    {
+      "path": "/ja/geography/taiwan-five-major-landforms-and-geographic-structure/",
+      "views": 87,
+      "users": 55,
+      "eng_s_per_view": 50.0,
+      "sess_eng_rate": 0.871
+    },
+    {
+      "path": "/people/黃仁勳/",
+      "views": 86,
+      "users": 82,
+      "eng_s_per_view": 133.0,
+      "sess_eng_rate": 0.49
+    },
+    {
+      "path": "/economy/台灣企業：和碩聯合/",
+      "views": 85,
+      "users": 79,
+      "eng_s_per_view": 23.0,
+      "sess_eng_rate": 0.179
+    },
+    {
+      "path": "/housing/",
+      "views": 85,
+      "users": 53,
+      "eng_s_per_view": 25.7,
+      "sess_eng_rate": 0.655
+    },
+    {
+      "path": "/en/technology/semiconductor-water-use-and-taiwan-water-resources/",
+      "views": 84,
+      "users": 64,
+      "eng_s_per_view": 60.1,
+      "sess_eng_rate": 0.646
+    },
+    {
+      "path": "/people/尊/",
+      "views": 84,
+      "users": 81,
+      "eng_s_per_view": 57.9,
+      "sess_eng_rate": 0.701
+    },
+    {
+      "path": "/history/中壢事件/",
+      "views": 83,
+      "users": 75,
+      "eng_s_per_view": 128.1,
+      "sess_eng_rate": 0.814
+    },
+    {
+      "path": "/people/草東沒有派對/",
+      "views": 83,
+      "users": 70,
+      "eng_s_per_view": 82.7,
+      "sess_eng_rate": 0.54
+    },
+    {
+      "path": "/food/台灣鹽酥雞/",
+      "views": 82,
+      "users": 78,
+      "eng_s_per_view": 43.8,
+      "sess_eng_rate": 0.602
+    },
+    {
+      "path": "/nature/台灣原住民生態智慧與環境保育/",
+      "views": 82,
+      "users": 78,
+      "eng_s_per_view": 27.8,
+      "sess_eng_rate": 0.282
+    },
+    {
+      "path": "/politics/選舉公報/",
+      "views": 82,
+      "users": 76,
+      "eng_s_per_view": 80.3,
+      "sess_eng_rate": 0.727
+    },
+    {
+      "path": "/culture/台灣宗教與寺廟文化/",
+      "views": 81,
+      "users": 64,
+      "eng_s_per_view": 92.5,
+      "sess_eng_rate": 0.605
+    },
+    {
+      "path": "/en/economy/taiwan-foreign-trade-and-global-supply-chain/",
+      "views": 81,
+      "users": 44,
+      "eng_s_per_view": 61.5,
+      "sess_eng_rate": 0.712
+    },
+    {
+      "path": "/people/馬英九/",
+      "views": 81,
+      "users": 79,
+      "eng_s_per_view": 111.4,
+      "sess_eng_rate": 0.659
+    },
+    {
+      "path": "/society/馬英九迷因/",
+      "views": 81,
+      "users": 75,
+      "eng_s_per_view": 62.1,
+      "sess_eng_rate": 0.607
+    },
+    {
+      "path": "/food/車輪餅/",
+      "views": 80,
+      "users": 70,
+      "eng_s_per_view": 48.0,
+      "sess_eng_rate": 0.637
+    },
+    {
+      "path": "/history/美麗島事件/",
+      "views": 80,
+      "users": 65,
+      "eng_s_per_view": 102.7,
+      "sess_eng_rate": 0.722
+    },
+    {
+      "path": "/terminology/薅羊毛/",
+      "views": 80,
+      "users": 78,
+      "eng_s_per_view": 20.8,
+      "sess_eng_rate": 0.446
+    },
+    {
+      "path": "/history/二二八事件/",
+      "views": 79,
+      "users": 66,
+      "eng_s_per_view": 203.3,
+      "sess_eng_rate": 0.75
+    },
+    {
+      "path": "/people/紀懷新/",
+      "views": 79,
+      "users": 69,
+      "eng_s_per_view": 39.5,
+      "sess_eng_rate": 0.312
+    },
+    {
+      "path": "/society/台灣補習班文化/",
+      "views": 79,
+      "users": 59,
+      "eng_s_per_view": 51.7,
+      "sess_eng_rate": 0.675
+    },
+    {
+      "path": "/culture/台灣新偶像世代/",
+      "views": 78,
+      "users": 72,
+      "eng_s_per_view": 66.5,
+      "sess_eng_rate": 0.635
+    },
+    {
+      "path": "/en/names/name-romanization/",
+      "views": 78,
+      "users": 66,
+      "eng_s_per_view": 32.9,
+      "sess_eng_rate": 0.684
+    },
+    {
+      "path": "/en/politics/absentee-voting-taiwan/",
+      "views": 78,
+      "users": 66,
+      "eng_s_per_view": 40.2,
+      "sess_eng_rate": 0.662
+    },
+    {
+      "path": "/food/台灣手搖飲文化/",
+      "views": 78,
+      "users": 59,
+      "eng_s_per_view": 41.8,
+      "sess_eng_rate": 0.687
+    },
+    {
+      "path": "/housing/affordability-check/",
+      "views": 78,
+      "users": 16,
+      "eng_s_per_view": 13.1,
+      "sess_eng_rate": 0.722
+    },
+    {
+      "path": "/ja/society/taiwan-diplomatic-allies-and-international-relations/",
+      "views": 78,
+      "users": 67,
+      "eng_s_per_view": 104.3,
+      "sess_eng_rate": 0.641
+    },
+    {
+      "path": "/society/台灣平均餘命/",
+      "views": 78,
+      "users": 66,
+      "eng_s_per_view": 76.7,
+      "sess_eng_rate": 0.753
+    },
+    {
+      "path": "/culture/台灣原住民語言復振運動/",
+      "views": 77,
+      "users": 72,
+      "eng_s_per_view": 40.1,
+      "sess_eng_rate": 0.361
+    },
+    {
+      "path": "/economy/經濟奇蹟/",
+      "views": 77,
+      "users": 69,
+      "eng_s_per_view": 168.5,
+      "sess_eng_rate": 0.571
+    },
+    {
+      "path": "/en/food/",
+      "views": 77,
+      "users": 59,
+      "eng_s_per_view": 12.1,
+      "sess_eng_rate": 0.697
+    },
+    {
+      "path": "/en/income/labor-pension-calculator/",
+      "views": 77,
+      "users": 22,
+      "eng_s_per_view": 28.4,
+      "sess_eng_rate": 0.708
+    },
+    {
+      "path": "/history/台灣土地改革/",
+      "views": 77,
+      "users": 64,
+      "eng_s_per_view": 174.4,
+      "sess_eng_rate": 0.709
+    },
+    {
+      "path": "/industry/",
+      "views": 77,
+      "users": 59,
+      "eng_s_per_view": 53.3,
+      "sess_eng_rate": 0.743
+    },
+    {
+      "path": "/ja/history/zhongli-incident/",
+      "views": 77,
+      "users": 59,
+      "eng_s_per_view": 127.3,
+      "sess_eng_rate": 0.836
+    },
+    {
+      "path": "/lifestyle/台灣便利商店文化/",
+      "views": 77,
+      "users": 65,
+      "eng_s_per_view": 48.8,
+      "sess_eng_rate": 0.718
+    },
+    {
+      "path": "/music/落日飛車/",
+      "views": 77,
+      "users": 63,
+      "eng_s_per_view": 55.5,
+      "sess_eng_rate": 0.542
+    },
+    {
+      "path": "/people/壞特/",
+      "views": 77,
+      "users": 70,
+      "eng_s_per_view": 103.5,
+      "sess_eng_rate": 0.659
+    },
+    {
+      "path": "/terminology/素質/",
+      "views": 77,
+      "users": 59,
+      "eng_s_per_view": 27.1,
+      "sess_eng_rate": 0.775
+    },
+    {
+      "path": "/food/奇拿富/",
+      "views": 76,
+      "users": 63,
+      "eng_s_per_view": 88.0,
+      "sess_eng_rate": 0.718
+    },
+    {
+      "path": "/ja/politics/taiwan-election-process/",
+      "views": 76,
+      "users": 67,
+      "eng_s_per_view": 58.9,
+      "sess_eng_rate": 0.775
+    },
+    {
+      "path": "/nature/台灣藍鵲/",
+      "views": 76,
+      "users": 75,
+      "eng_s_per_view": 71.9,
+      "sess_eng_rate": 0.593
+    },
+    {
+      "path": "/people/紀政/",
+      "views": 76,
+      "users": 61,
+      "eng_s_per_view": 56.6,
+      "sess_eng_rate": 0.721
+    },
+    {
+      "path": "/vi/people/wang-fei/",
+      "views": 76,
+      "users": 67,
+      "eng_s_per_view": 15.7,
+      "sess_eng_rate": 0.609
+    },
+    {
+      "path": "/art/台灣電影/",
+      "views": 75,
+      "users": 55,
+      "eng_s_per_view": 84.8,
+      "sess_eng_rate": 0.744
+    },
+    {
+      "path": "/nature/",
+      "views": 75,
+      "users": 71,
+      "eng_s_per_view": 32.6,
+      "sess_eng_rate": 0.79
+    },
+    {
+      "path": "/nature/特有種/",
+      "views": 75,
+      "users": 67,
+      "eng_s_per_view": 57.0,
+      "sess_eng_rate": 0.713
+    },
+    {
+      "path": "/people/嚴長壽/",
+      "views": 75,
+      "users": 77,
+      "eng_s_per_view": 123.9,
+      "sess_eng_rate": 0.614
+    },
+    {
+      "path": "/terminology/科普/",
+      "views": 75,
+      "users": 63,
+      "eng_s_per_view": 27.5,
+      "sess_eng_rate": 0.688
+    },
+    {
+      "path": "/en/economy/industrial-transformation-from-manufacturing-to-innovation/",
+      "views": 74,
+      "users": 48,
+      "eng_s_per_view": 43.2,
+      "sess_eng_rate": 0.667
+    },
+    {
+      "path": "/en/people/wang-fei/",
+      "views": 74,
+      "users": 66,
+      "eng_s_per_view": 40.0,
+      "sess_eng_rate": 0.658
+    },
+    {
+      "path": "/history/荷西明鄭時期/",
+      "views": 74,
+      "users": 60,
+      "eng_s_per_view": 133.6,
+      "sess_eng_rate": 0.851
+    },
+    {
+      "path": "/history/退出聯合國/",
+      "views": 74,
+      "users": 66,
+      "eng_s_per_view": 169.4,
+      "sess_eng_rate": 0.767
+    },
+    {
+      "path": "/income/",
+      "views": 74,
+      "users": 22,
+      "eng_s_per_view": 22.0,
+      "sess_eng_rate": 0.654
+    },
+    {
+      "path": "/people/張忠仁與張忠義/",
+      "views": 74,
+      "users": 72,
+      "eng_s_per_view": 132.2,
+      "sess_eng_rate": 0.733
+    },
+    {
+      "path": "/en/food/night-market-culture/",
+      "views": 73,
+      "users": 58,
+      "eng_s_per_view": 23.1,
+      "sess_eng_rate": 0.463
+    },
+    {
+      "path": "/en/names/",
+      "views": 73,
+      "users": 54,
+      "eng_s_per_view": 48.7,
+      "sess_eng_rate": 0.795
+    },
+    {
+      "path": "/history/清法戰爭/",
+      "views": 73,
+      "users": 64,
+      "eng_s_per_view": 131.6,
+      "sess_eng_rate": 0.776
+    },
+    {
+      "path": "/ja/about/",
+      "views": 73,
+      "users": 50,
+      "eng_s_per_view": 30.7,
+      "sess_eng_rate": 0.934
+    },
+    {
+      "path": "/people/林青霞/",
+      "views": 73,
+      "users": 50,
+      "eng_s_per_view": 35.6,
+      "sess_eng_rate": 0.615
+    },
+    {
+      "path": "/people/鄭麗文/",
+      "views": 73,
+      "users": 69,
+      "eng_s_per_view": 107.8,
+      "sess_eng_rate": 0.625
+    },
+    {
+      "path": "/taiwanmd/support",
+      "views": 73,
+      "users": 58,
+      "eng_s_per_view": 7.6,
+      "sess_eng_rate": 0.47
+    },
+    {
+      "path": "/technology/傳奇網路與台灣線上遊戲出海/",
+      "views": 73,
+      "users": 71,
+      "eng_s_per_view": 70.3,
+      "sess_eng_rate": 0.744
+    },
+    {
+      "path": "/en/geography/taiwan-urban-development-and-rural-urban-divide/",
+      "views": 72,
+      "users": 53,
+      "eng_s_per_view": 51.7,
+      "sess_eng_rate": 0.623
+    },
+    {
+      "path": "/en/housing/",
+      "views": 72,
+      "users": 37,
+      "eng_s_per_view": 32.2,
+      "sess_eng_rate": 0.729
+    },
+    {
+      "path": "/food/牛肉湯/",
+      "views": 72,
+      "users": 63,
+      "eng_s_per_view": 42.5,
+      "sess_eng_rate": 0.764
+    },
+    {
+      "path": "/geography/台中捷運/",
+      "views": 72,
+      "users": 78,
+      "eng_s_per_view": 74.4,
+      "sess_eng_rate": 0.81
+    },
+    {
+      "path": "/people/阿神/",
+      "views": 72,
+      "users": 71,
+      "eng_s_per_view": 38.5,
+      "sess_eng_rate": 0.6
+    },
+    {
+      "path": "/bench/",
+      "views": 71,
+      "users": 65,
+      "eng_s_per_view": 60.2,
+      "sess_eng_rate": 0.676
+    },
+    {
+      "path": "/economy/萊爾富/",
+      "views": 71,
+      "users": 61,
+      "eng_s_per_view": 76.0,
+      "sess_eng_rate": 0.768
+    },
+    {
+      "path": "/en/culture/taiwan-funeral-culture-and-death-views/",
+      "views": 71,
+      "users": 60,
+      "eng_s_per_view": 92.3,
+      "sess_eng_rate": 0.701
+    },
+    {
+      "path": "/history/十大建設/",
+      "views": 71,
+      "users": 68,
+      "eng_s_per_view": 68.7,
+      "sess_eng_rate": 0.73
+    },
+    {
+      "path": "/ja/geography/tectonic-plates-and-seismic-activity/",
+      "views": 71,
+      "users": 64,
+      "eng_s_per_view": 79.0,
+      "sess_eng_rate": 0.697
+    },
+    {
+      "path": "/lifetree/沈伯洋/",
+      "views": 71,
+      "users": 66,
+      "eng_s_per_view": 126.0,
+      "sess_eng_rate": 0.826
+    },
+    {
+      "path": "/people/施振榮/",
+      "views": 71,
+      "users": 72,
+      "eng_s_per_view": 110.1,
+      "sess_eng_rate": 0.72
+    },
+    {
+      "path": "/people/林昶佐/",
+      "views": 71,
+      "users": 64,
+      "eng_s_per_view": 76.4,
+      "sess_eng_rate": 0.701
+    },
+    {
+      "path": "/art/金馬獎/",
+      "views": 70,
+      "users": 65,
+      "eng_s_per_view": 130.1,
+      "sess_eng_rate": 0.811
+    },
+    {
+      "path": "/en/society/taiwan-pigeon-racing/",
+      "views": 70,
+      "users": 57,
+      "eng_s_per_view": 20.8,
+      "sess_eng_rate": 0.597
+    },
+    {
+      "path": "/geography/牯嶺街/",
+      "views": 70,
+      "users": 51,
+      "eng_s_per_view": 108.5,
+      "sess_eng_rate": 0.706
+    },
+    {
+      "path": "/people/彎彎/",
+      "views": 70,
+      "users": 69,
+      "eng_s_per_view": 76.6,
+      "sess_eng_rate": 0.69
+    },
+    {
+      "path": "/people/這群人/",
+      "views": 70,
+      "users": 68,
+      "eng_s_per_view": 87.9,
+      "sess_eng_rate": 0.718
+    },
+    {
+      "path": "/en/economy/economic-miracle/",
+      "views": 69,
+      "users": 50,
+      "eng_s_per_view": 43.8,
+      "sess_eng_rate": 0.729
+    },
+    {
+      "path": "/fr/elections/2026/",
+      "views": 69,
+      "users": 56,
+      "eng_s_per_view": 54.3,
+      "sess_eng_rate": 0.627
+    },
+    {
+      "path": "/geography/桃園埤塘/",
+      "views": 69,
+      "users": 54,
+      "eng_s_per_view": 102.8,
+      "sess_eng_rate": 0.721
+    },
+    {
+      "path": "/history/台灣與北朝鮮關係/",
+      "views": 69,
+      "users": 57,
+      "eng_s_per_view": 108.8,
+      "sess_eng_rate": 0.791
+    },
+    {
+      "path": "/society/社會運動與公民參與/",
+      "views": 69,
+      "users": 45,
+      "eng_s_per_view": 56.7,
+      "sess_eng_rate": 0.716
+    },
+    {
+      "path": "/terminology/帶貨/",
+      "views": 69,
+      "users": 63,
+      "eng_s_per_view": 14.2,
+      "sess_eng_rate": 0.771
+    },
+    {
+      "path": "/culture/台灣老街文化與商業街區/",
+      "views": 68,
+      "users": 58,
+      "eng_s_per_view": 67.0,
+      "sess_eng_rate": 0.594
+    },
+    {
+      "path": "/history/19世紀的樟腦戰爭/",
+      "views": 68,
+      "users": 57,
+      "eng_s_per_view": 145.9,
+      "sess_eng_rate": 0.685
+    },
+    {
+      "path": "/history/戒嚴時期/",
+      "views": 68,
+      "users": 60,
+      "eng_s_per_view": 79.2,
+      "sess_eng_rate": 0.821
+    },
+    {
+      "path": "/society/台北吸菸室/",
+      "views": 68,
+      "users": 70,
+      "eng_s_per_view": 86.6,
+      "sess_eng_rate": 0.446
+    },
+    {
+      "path": "/en/society/education-system-and-admissions-culture/",
+      "views": 67,
+      "users": 42,
+      "eng_s_per_view": 73.8,
+      "sess_eng_rate": 0.661
+    },
+    {
+      "path": "/exams/",
+      "views": 67,
+      "users": 61,
+      "eng_s_per_view": 25.0,
+      "sess_eng_rate": 0.758
+    },
+    {
+      "path": "/society/為台灣而教TFT/",
+      "views": 67,
+      "users": 64,
+      "eng_s_per_view": 103.1,
+      "sess_eng_rate": 0.493
+    },
+    {
+      "path": "/terminology/出圈/",
+      "views": 67,
+      "users": 52,
+      "eng_s_per_view": 31.1,
+      "sess_eng_rate": 0.642
+    },
+    {
+      "path": "/culture/原住民織布/",
+      "views": 66,
+      "users": 52,
+      "eng_s_per_view": 44.9,
+      "sess_eng_rate": 0.783
+    },
+    {
+      "path": "/food/台灣滷肉飯/",
+      "views": 66,
+      "users": 51,
+      "eng_s_per_view": 76.5,
+      "sess_eng_rate": 0.677
+    },
+    {
+      "path": "/history/台灣眷村歷史/",
+      "views": 66,
+      "users": 57,
+      "eng_s_per_view": 94.1,
+      "sess_eng_rate": 0.658
+    },
+    {
+      "path": "/nature/黃魚鴞/",
+      "views": 66,
+      "users": 58,
+      "eng_s_per_view": 30.6,
+      "sess_eng_rate": 0.774
+    },
+    {
+      "path": "/people/呂捷/",
+      "views": 66,
+      "users": 63,
+      "eng_s_per_view": 31.0,
+      "sess_eng_rate": 0.58
+    },
+    {
+      "path": "/culture/人間雜誌/",
+      "views": 65,
+      "users": 47,
+      "eng_s_per_view": 37.8,
+      "sess_eng_rate": 0.686
+    },
+    {
+      "path": "/food/鱔魚意麵/",
+      "views": 65,
+      "users": 61,
+      "eng_s_per_view": 155.8,
+      "sess_eng_rate": 0.725
+    },
+    {
+      "path": "/history/臺灣前途決議文/",
+      "views": 65,
+      "users": 58,
+      "eng_s_per_view": 119.5,
+      "sess_eng_rate": 0.738
+    },
+    {
+      "path": "/ja/politics/village-chief-system/",
+      "views": 65,
+      "users": 45,
+      "eng_s_per_view": 105.8,
+      "sess_eng_rate": 0.722
+    },
+    {
+      "path": "/people/蔡健雅/",
+      "views": 65,
+      "users": 64,
+      "eng_s_per_view": 87.1,
+      "sess_eng_rate": 0.6
+    },
+    {
+      "path": "/people/蘇巧慧/",
+      "views": 65,
+      "users": 64,
+      "eng_s_per_view": 78.2,
+      "sess_eng_rate": 0.908
+    },
+    {
+      "path": "/en/history/kmt-government-relocation-and-postwar-reconstruction/",
+      "views": 64,
+      "users": 53,
+      "eng_s_per_view": 44.5,
+      "sess_eng_rate": 0.662
+    },
+    {
+      "path": "/vi/people/chiang-kai-shek/",
+      "views": 64,
+      "users": 61,
+      "eng_s_per_view": 219.6,
+      "sess_eng_rate": 0.667
+    },
+    {
+      "path": "/culture/台灣原住民族16族文化地圖/",
+      "views": 63,
+      "users": 56,
+      "eng_s_per_view": 56.2,
+      "sess_eng_rate": 0.714
+    },
+    {
+      "path": "/economy/",
+      "views": 63,
+      "users": 60,
+      "eng_s_per_view": 20.3,
+      "sess_eng_rate": 0.746
+    },
+    {
+      "path": "/ja/nature/endemic-species/",
+      "views": 63,
+      "users": 46,
+      "eng_s_per_view": 84.6,
+      "sess_eng_rate": 0.727
+    },
+    {
+      "path": "/ja/society/education-system-and-admissions-culture/",
+      "views": 63,
+      "users": 48,
+      "eng_s_per_view": 68.2,
+      "sess_eng_rate": 0.75
+    },
+    {
+      "path": "/people/曹興誠/",
+      "views": 63,
+      "users": 62,
+      "eng_s_per_view": 101.7,
+      "sess_eng_rate": 0.672
+    },
+    {
+      "path": "/society/民主制度/",
+      "views": 63,
+      "users": 58,
+      "eng_s_per_view": 58.4,
+      "sess_eng_rate": 0.545
+    },
+    {
+      "path": "/economy/台灣企業：華碩/",
+      "views": 62,
+      "users": 52,
+      "eng_s_per_view": 29.4,
+      "sess_eng_rate": 0.491
+    },
+    {
+      "path": "/en/data/",
+      "views": 62,
+      "users": 45,
+      "eng_s_per_view": 33.9,
+      "sess_eng_rate": 0.828
+    }
+  ],
+  "organic_landing_W28": [
+    {
+      "dims": ["/elections/2026/candidates"],
+      "mets": [5843.0, 5013.0, 0.1420503166181756, 546370.0]
+    },
+    {
+      "dims": ["(not set)"],
+      "mets": [4806.0, 681.0, 0.8583021223470662, 66352.0]
+    },
+    {
+      "dims": ["/elections/2026"],
+      "mets": [1990.0, 1707.0, 0.14221105527638192, 247139.0]
+    },
+    {
+      "dims": ["/companies"],
+      "mets": [1937.0, 1656.0, 0.14506969540526587, 178767.0]
+    },
+    {
+      "dims": ["/politics/議員制度"],
+      "mets": [1356.0, 883.0, 0.34882005899705015, 64897.0]
+    },
+    {
+      "dims": ["/en/elections/2026/candidates"],
+      "mets": [1187.0, 953.0, 0.1971356360572873, 70064.0]
+    },
+    {
+      "dims": ["/taiwan-shape"],
+      "mets": [1115.0, 919.0, 0.1757847533632287, 46846.0]
+    },
+    {
+      "dims": ["/terminology/converter"],
+      "mets": [1058.0, 912.0, 0.13799621928166353, 63869.0]
+    },
+    {
+      "dims": ["/people/張峻"],
+      "mets": [874.0, 679.0, 0.2231121281464531, 76066.0]
+    },
+    {
+      "dims": ["/"],
+      "mets": [858.0, 617.0, 0.28088578088578087, 101689.0]
+    },
+    {
+      "dims": ["/ja/elections/2026"],
+      "mets": [837.0, 679.0, 0.18876941457586618, 95292.0]
+    },
+    {
+      "dims": ["/id/data"],
+      "mets": [702.0, 152.0, 0.7834757834757835, 3654.0]
+    },
+    {
+      "dims": ["/en/elections/2026"],
+      "mets": [684.0, 562.0, 0.1783625730994152, 80157.0]
+    },
+    {
+      "dims": ["/people/唐新民"],
+      "mets": [648.0, 446.0, 0.3117283950617284, 33502.0]
+    },
+    {
+      "dims": ["/politics/九合一選舉是什麼"],
+      "mets": [511.0, 406.0, 0.2054794520547945, 46170.0]
+    },
+    {
+      "dims": ["/timeline"],
+      "mets": [511.0, 420.0, 0.1780821917808219, 129553.0]
+    },
+    {
+      "dims": ["/health/nhi-premium-calculator"],
+      "mets": [441.0, 393.0, 0.10884353741496598, 37449.0]
+    },
+    {
+      "dims": ["/ko/lifestyle/nightlife-and-ktv-culture"],
+      "mets": [400.0, 321.0, 0.1975, 14664.0]
+    },
+    {
+      "dims": ["/terminology/quiz"],
+      "mets": [382.0, 308.0, 0.193717277486911, 31917.0]
+    },
+    {
+      "dims": ["/nature/黑冠麻鷺"],
+      "mets": [378.0, 305.0, 0.1931216931216931, 41277.0]
+    },
+    {
+      "dims": ["/ja/elections/2026/candidates"],
+      "mets": [348.0, 289.0, 0.16954022988505746, 25021.0]
+    },
+    {
+      "dims": ["/en/elections/2026/timeline"],
+      "mets": [337.0, 234.0, 0.3056379821958457, 14209.0]
+    },
+    {
+      "dims": ["/society/太陽花學運"],
+      "mets": [318.0, 258.0, 0.18867924528301888, 59648.0]
+    },
+    {
+      "dims": ["/people/徐巧芯"],
+      "mets": [309.0, 265.0, 0.1423948220064725, 65113.0]
+    },
+    {
+      "dims": ["/people/施明德"],
+      "mets": [246.0, 209.0, 0.15040650406504066, 28787.0]
+    },
+    {
+      "dims": ["/people/陳致中"],
+      "mets": [238.0, 186.0, 0.2184873949579832, 24336.0]
+    },
+    {
+      "dims": ["/people/陳樹菊"],
+      "mets": [219.0, 188.0, 0.1415525114155251, 21499.0]
+    },
+    {
+      "dims": ["/politics/村里長制度"],
+      "mets": [219.0, 162.0, 0.2602739726027397, 30349.0]
+    },
+    {
+      "dims": ["/music/滅火器樂團"],
+      "mets": [217.0, 190.0, 0.12442396313364056, 39643.0]
+    },
+    {
+      "dims": ["/society/台灣的道德課去哪了"],
+      "mets": [212.0, 183.0, 0.13679245283018868, 22647.0]
+    },
+    {
+      "dims": ["/history/大罷免"],
+      "mets": [207.0, 170.0, 0.178743961352657, 29568.0]
+    },
+    {
+      "dims": ["/elections/2026/timeline"],
+      "mets": [205.0, 147.0, 0.28292682926829266, 6663.0]
+    },
+    {
+      "dims": ["/geography/用數據看台灣22縣市"],
+      "mets": [200.0, 162.0, 0.19, 23942.0]
+    },
+    {
+      "dims": ["/ja/names/name-romanization"],
+      "mets": [198.0, 165.0, 0.16666666666666666, 11476.0]
+    },
+    {
+      "dims": ["/people/蔡英文"],
+      "mets": [197.0, 160.0, 0.18781725888324874, 28466.0]
+    },
+    {
+      "dims": ["/vi/people/puma-shen"],
+      "mets": [189.0, 152.0, 0.19576719576719576, 28347.0]
+    },
+    {
+      "dims": ["/people/魏哲家"],
+      "mets": [188.0, 155.0, 0.17553191489361702, 13582.0]
+    },
+    {
+      "dims": ["/terminology/吃瓜"],
+      "mets": [165.0, 73.0, 0.5575757575757576, 2147.0]
+    },
+    {
+      "dims": ["/technology/雪山隧道"],
+      "mets": [163.0, 139.0, 0.147239263803681, 20187.0]
+    },
+    {
+      "dims": ["/people/凹與山"],
+      "mets": [157.0, 131.0, 0.16560509554140126, 10785.0]
+    },
+    {
+      "dims": ["/health/long-term-care-subsidy"],
+      "mets": [154.0, 129.0, 0.16233766233766234, 12219.0]
+    },
+    {
+      "dims": ["/politics/來來來怎麼樣怎麼樣"],
+      "mets": [149.0, 97.0, 0.348993288590604, 4880.0]
+    },
+    {
+      "dims": ["/en"],
+      "mets": [143.0, 109.0, 0.23776223776223776, 21454.0]
+    },
+    {
+      "dims": ["/people/傅崐萁"],
+      "mets": [141.0, 111.0, 0.2127659574468085, 11630.0]
+    },
+    {
+      "dims": ["/about/台灣官方網站資源"],
+      "mets": [138.0, 103.0, 0.2536231884057971, 12656.0]
+    },
+    {
+      "dims": ["/en/politics/nine-in-one-elections-explained"],
+      "mets": [135.0, 113.0, 0.16296296296296298, 10840.0]
+    },
+    {
+      "dims": ["/terminology"],
+      "mets": [131.0, 106.0, 0.19083969465648856, 12253.0]
+    },
+    {
+      "dims": ["/en/companies"],
+      "mets": [125.0, 102.0, 0.184, 6564.0]
+    },
+    {
+      "dims": ["/economy/中壢"],
+      "mets": [124.0, 103.0, 0.1693548387096774, 14072.0]
+    },
+    {
+      "dims": ["/ja/politics/nine-in-one-elections-explained"],
+      "mets": [122.0, 90.0, 0.26229508196721313, 13439.0]
+    },
+    {
+      "dims": ["/people/賴清德"],
+      "mets": [119.0, 100.0, 0.15966386554621848, 17528.0]
+    },
+    {
+      "dims": ["/ja/elections/2026/timeline"],
+      "mets": [118.0, 88.0, 0.2542372881355932, 5230.0]
+    },
+    {
+      "dims": ["/people/三毛"],
+      "mets": [117.0, 97.0, 0.17094017094017094, 27657.0]
+    },
+    {
+      "dims": ["/budget"],
+      "mets": [114.0, 99.0, 0.13157894736842105, 22088.0]
+    },
+    {
+      "dims": ["/technology/數位身分證與數位政府"],
+      "mets": [111.0, 91.0, 0.18018018018018017, 13228.0]
+    },
+    {
+      "dims": ["/ja/timeline"],
+      "mets": [110.0, 86.0, 0.21818181818181817, 14865.0]
+    },
+    {
+      "dims": ["/economy/新台幣"],
+      "mets": [109.0, 93.0, 0.14678899082568808, 13786.0]
+    },
+    {
+      "dims": [
+        "/en/geography/taiwan-five-major-landforms-and-geographic-structure"
+      ],
+      "mets": [109.0, 88.0, 0.1926605504587156, 7770.0]
+    },
+    {
+      "dims": ["/people/呂冠緯"],
+      "mets": [108.0, 92.0, 0.14814814814814814, 16632.0]
+    },
+    {
+      "dims": ["/ja/companies"],
+      "mets": [106.0, 86.0, 0.18867924528301888, 5843.0]
+    },
+    {
+      "dims": ["/people/史明"],
+      "mets": [106.0, 80.0, 0.24528301886792453, 12799.0]
+    },
+    {
+      "dims": ["/people/鐵牛杰哥"],
+      "mets": [105.0, 80.0, 0.23809523809523808, 7158.0]
+    },
+    {
+      "dims": ["/people/陳菊"],
+      "mets": [103.0, 86.0, 0.1650485436893204, 7830.0]
+    },
+    {
+      "dims": ["/people/吳季剛"],
+      "mets": [100.0, 86.0, 0.14, 13312.0]
+    },
+    {
+      "dims": ["/ja/people/lee-ju-eun"],
+      "mets": [97.0, 65.0, 0.32989690721649484, 3170.0]
+    },
+    {
+      "dims": ["/nature/Palakaw"],
+      "mets": [97.0, 71.0, 0.26804123711340205, 6803.0]
+    },
+    {
+      "dims": ["/people/Ceylan"],
+      "mets": [97.0, 74.0, 0.23711340206185566, 8875.0]
+    },
+    {
+      "dims": ["/food/地瓜球"],
+      "mets": [95.0, 72.0, 0.24210526315789474, 7180.0]
+    },
+    {
+      "dims": ["/elections/2026/donations"],
+      "mets": [94.0, 80.0, 0.14893617021276595, 7799.0]
+    },
+    {
+      "dims": ["/en/culture/common-taiwanese-names"],
+      "mets": [93.0, 76.0, 0.1827956989247312, 2690.0]
+    },
+    {
+      "dims": ["/en/food/taiwan-sauces-and-seasonings"],
+      "mets": [92.0, 80.0, 0.13043478260869565, 3564.0]
+    },
+    {
+      "dims": ["/people/黃山料"],
+      "mets": [91.0, 73.0, 0.1978021978021978, 9929.0]
+    },
+    {
+      "dims": ["/people/林義雄"],
+      "mets": [90.0, 72.0, 0.2, 6047.0]
+    },
+    {
+      "dims": ["/people/黃宏成台灣阿成世界偉人財神總統"],
+      "mets": [90.0, 70.0, 0.2222222222222222, 6440.0]
+    },
+    {
+      "dims": ["/society/台灣邦交國與國際外交"],
+      "mets": [89.0, 75.0, 0.15730337078651685, 17121.0]
+    },
+    {
+      "dims": ["/vi/companies"],
+      "mets": [89.0, 71.0, 0.20224719101123595, 5229.0]
+    },
+    {
+      "dims": ["/people/Hello-Nico"],
+      "mets": [88.0, 73.0, 0.17045454545454544, 5171.0]
+    },
+    {
+      "dims": ["/terminology/ren-she"],
+      "mets": [88.0, 73.0, 0.17045454545454544, 6717.0]
+    },
+    {
+      "dims": ["/vi/people/chiang-wan-an"],
+      "mets": [88.0, 71.0, 0.19318181818181818, 5951.0]
+    },
+    {
+      "dims": ["/income/income-tax-calculator"],
+      "mets": [86.0, 78.0, 0.09302325581395349, 13655.0]
+    },
+    {
+      "dims": ["/lifestyle/MTV包廂"],
+      "mets": [85.0, 69.0, 0.18823529411764706, 3886.0]
+    },
+    {
+      "dims": ["/art/造山者世紀的賭注"],
+      "mets": [82.0, 68.0, 0.17073170731707318, 14756.0]
+    },
+    {
+      "dims": ["/people/王永慶"],
+      "mets": [82.0, 70.0, 0.14634146341463414, 11479.0]
+    },
+    {
+      "dims": ["/people/陳映真"],
+      "mets": [82.0, 67.0, 0.18292682926829268, 7104.0]
+    },
+    {
+      "dims": ["/society/身心障礙者"],
+      "mets": [82.0, 71.0, 0.13414634146341464, 6264.0]
+    },
+    {
+      "dims": ["/food/台灣美食總覽"],
+      "mets": [80.0, 66.0, 0.175, 6591.0]
+    },
+    {
+      "dims": ["/people/蕭上農"],
+      "mets": [80.0, 65.0, 0.1875, 4854.0]
+    },
+    {
+      "dims": ["/geography/樂生療養院"],
+      "mets": [79.0, 68.0, 0.13924050632911392, 14775.0]
+    },
+    {
+      "dims": ["/names/name-romanization"],
+      "mets": [78.0, 60.0, 0.23076923076923078, 4165.0]
+    },
+    {
+      "dims": ["/society/台灣月老地圖"],
+      "mets": [77.0, 66.0, 0.14285714285714285, 6849.0]
+    },
+    {
+      "dims": ["/en/people/puma-shen"],
+      "mets": [76.0, 56.0, 0.2631578947368421, 7614.0]
+    },
+    {
+      "dims": ["/ja/people/takeshi-kaneshiro"],
+      "mets": [76.0, 62.0, 0.18421052631578946, 10312.0]
+    },
+    {
+      "dims": ["/ja/names"],
+      "mets": [75.0, 59.0, 0.21333333333333335, 7341.0]
+    },
+    {
+      "dims": ["/terminology/綠茶"],
+      "mets": [75.0, 59.0, 0.21333333333333335, 2085.0]
+    },
+    {
+      "dims": ["/geography/烏坵"],
+      "mets": [74.0, 67.0, 0.0945945945945946, 6958.0]
+    },
+    {
+      "dims": ["/people/唐鳳"],
+      "mets": [74.0, 59.0, 0.20270270270270271, 12380.0]
+    },
+    {
+      "dims": ["/people/李四川"],
+      "mets": [74.0, 58.0, 0.21621621621621623, 4871.0]
+    },
+    {
+      "dims": ["/society/黑熊學院"],
+      "mets": [74.0, 59.0, 0.20270270270270271, 9336.0]
+    },
+    {
+      "dims": ["/people/黃氏兄弟"],
+      "mets": [71.0, 56.0, 0.2112676056338028, 6430.0]
+    },
+    {
+      "dims": ["/history/中壢事件"],
+      "mets": [70.0, 64.0, 0.08571428571428572, 11022.0]
+    },
+    {
+      "dims": ["/people/劉安婷"],
+      "mets": [70.0, 67.0, 0.04285714285714286, 12928.0]
+    },
+    {
+      "dims": ["/people/許美華"],
+      "mets": [70.0, 62.0, 0.11428571428571428, 10265.0]
+    },
+    {
+      "dims": ["/terminology/科普"],
+      "mets": [70.0, 52.0, 0.2571428571428571, 2054.0]
+    },
+    {
+      "dims": ["/geography/台中捷運"],
+      "mets": [69.0, 63.0, 0.08695652173913043, 5321.0]
+    },
+    {
+      "dims": ["/people/田馥甄"],
+      "mets": [69.0, 58.0, 0.15942028985507245, 11732.0]
+    },
+    {
+      "dims": ["/politics/選舉公報"],
+      "mets": [69.0, 53.0, 0.2318840579710145, 5934.0]
+    },
+    {
+      "dims": ["/history/日治時期"],
+      "mets": [68.0, 57.0, 0.16176470588235295, 14824.0]
+    },
+    {
+      "dims": ["/ja/history/zhongli-incident"],
+      "mets": [68.0, 59.0, 0.1323529411764706, 9436.0]
+    },
+    {
+      "dims": ["/technology/傳奇網路與台灣線上遊戲出海"],
+      "mets": [67.0, 58.0, 0.13432835820895522, 5146.0]
+    },
+    {
+      "dims": ["/people/賴瑞隆"],
+      "mets": [66.0, 50.0, 0.24242424242424243, 4808.0]
+    },
+    {
+      "dims": ["/lifestyle/器官捐贈"],
+      "mets": [65.0, 63.0, 0.03076923076923077, 5797.0]
+    },
+    {
+      "dims": ["/people/戴資穎"],
+      "mets": [65.0, 55.0, 0.15384615384615385, 12514.0]
+    },
+    {
+      "dims": ["/people/王妃天崩開局穿越整頓霸凌者佀廣洋"],
+      "mets": [65.0, 44.0, 0.3230769230769231, 5586.0]
+    },
+    {
+      "dims": ["/society/馬英九迷因"],
+      "mets": [65.0, 43.0, 0.3384615384615385, 5257.0]
+    },
+    {
+      "dims": ["/nature/特有種"],
+      "mets": [63.0, 51.0, 0.19047619047619047, 6682.0]
+    },
+    {
+      "dims": ["/people/壞特"],
+      "mets": [62.0, 45.0, 0.27419354838709675, 6810.0]
+    },
+    {
+      "dims": ["/technology/mini-taiwan-pulse"],
+      "mets": [62.0, 54.0, 0.12903225806451613, 2921.0]
+    },
+    {
+      "dims": ["/vi/people/wang-fei"],
+      "mets": [62.0, 38.0, 0.3870967741935484, 1219.0]
+    },
+    {
+      "dims": ["/ja/geography/tectonic-plates-and-seismic-activity"],
+      "mets": [61.0, 43.0, 0.29508196721311475, 5396.0]
+    },
+    {
+      "dims": ["/ja/politics/taiwan-election-process"],
+      "mets": [61.0, 50.0, 0.18032786885245902, 4600.0]
+    },
+    {
+      "dims": ["/people/張忠仁與張忠義"],
+      "mets": [61.0, 52.0, 0.14754098360655737, 9460.0]
+    },
+    {
+      "dims": ["/people/林昶佐"],
+      "mets": [61.0, 47.0, 0.22950819672131148, 6183.0]
+    },
+    {
+      "dims": ["/art/金馬獎"],
+      "mets": [60.0, 52.0, 0.13333333333333333, 9072.0]
+    },
+    {
+      "dims": ["/history/台灣土地改革"],
+      "mets": [60.0, 53.0, 0.11666666666666667, 10680.0]
+    },
+    {
+      "dims": ["/people/紀政"],
+      "mets": [60.0, 46.0, 0.23333333333333334, 4557.0]
+    },
+    {
+      "dims": ["/people/這群人"],
+      "mets": [59.0, 48.0, 0.1864406779661017, 5821.0]
+    },
+    {
+      "dims": ["/vi/people/chiang-kai-shek"],
+      "mets": [59.0, 41.0, 0.3050847457627119, 13380.0]
+    },
+    {
+      "dims": ["/food/奇拿富"],
+      "mets": [58.0, 49.0, 0.15517241379310345, 5245.0]
+    },
+    {
+      "dims": [
+        "/ja/geography/taiwan-five-major-landforms-and-geographic-structure"
+      ],
+      "mets": [58.0, 51.0, 0.1206896551724138, 4057.0]
+    },
+    {
+      "dims": [
+        "/ja/society/taiwan-diplomatic-allies-and-international-relations"
+      ],
+      "mets": [58.0, 46.0, 0.20689655172413793, 9374.0]
+    },
+    {
+      "dims": ["/people/嚴長壽"],
+      "mets": [58.0, 48.0, 0.1724137931034483, 8550.0]
+    },
+    {
+      "dims": ["/people/尊"],
+      "mets": [58.0, 49.0, 0.15517241379310345, 4288.0]
+    },
+    {
+      "dims": ["/society/台灣平均餘命"],
+      "mets": [58.0, 49.0, 0.15517241379310345, 5020.0]
+    },
+    {
+      "dims": ["/economy/萊爾富"],
+      "mets": [57.0, 50.0, 0.12280701754385964, 5137.0]
+    },
+    {
+      "dims": ["/people/彎彎"],
+      "mets": [57.0, 47.0, 0.17543859649122806, 4899.0]
+    },
+    {
+      "dims": ["/terminology/素質"],
+      "mets": [57.0, 48.0, 0.15789473684210525, 2141.0]
+    },
+    {
+      "dims": ["/en/culture/taiwan-funeral-culture-and-death-views"],
+      "mets": [56.0, 43.0, 0.23214285714285715, 6925.0]
+    },
+    {
+      "dims": ["/en/names/name-romanization"],
+      "mets": [56.0, 42.0, 0.25, 2405.0]
+    },
+    {
+      "dims": ["/geography/牯嶺街"],
+      "mets": [56.0, 43.0, 0.23214285714285715, 6072.0]
+    },
+    {
+      "dims": ["/terminology/出圈"],
+      "mets": [56.0, 39.0, 0.30357142857142855, 2132.0]
+    },
+    {
+      "dims": ["/en/politics/absentee-voting-taiwan"],
+      "mets": [55.0, 47.0, 0.14545454545454545, 3043.0]
+    },
+    {
+      "dims": ["/fr/elections/2026"],
+      "mets": [55.0, 40.0, 0.2727272727272727, 4110.0]
+    },
+    {
+      "dims": ["/geography/台灣都市發展與城鄉差距"],
+      "mets": [55.0, 47.0, 0.14545454545454545, 5098.0]
+    },
+    {
+      "dims": ["/history/台灣與北朝鮮關係"],
+      "mets": [54.0, 47.0, 0.12962962962962962, 6743.0]
+    },
+    {
+      "dims": ["/ja/culture/indigenous-peoples-16-tribes-cultural-map"],
+      "mets": [54.0, 43.0, 0.2037037037037037, 4313.0]
+    },
+    {
+      "dims": ["/lifetree/沈伯洋"],
+      "mets": [54.0, 46.0, 0.14814814814814814, 7704.0]
+    },
+    {
+      "dims": ["/society/台灣補習班文化"],
+      "mets": [54.0, 43.0, 0.2037037037037037, 3446.0]
+    },
+    {
+      "dims": ["/people/蔡健雅"],
+      "mets": [53.0, 39.0, 0.2641509433962264, 5557.0]
+    },
+    {
+      "dims": ["/terminology/confidence"],
+      "mets": [53.0, 44.0, 0.16981132075471697, 1464.0]
+    },
+    {
+      "dims": ["/terminology/配得感"],
+      "mets": [53.0, 39.0, 0.2641509433962264, 2071.0]
+    },
+    {
+      "dims": ["/en/people/wang-fei"],
+      "mets": [52.0, 40.0, 0.23076923076923078, 2993.0]
+    },
+    {
+      "dims": ["/music/張懸與安溥"],
+      "mets": [52.0, 48.0, 0.07692307692307693, 8214.0]
+    },
+    {
+      "dims": ["/people/呱吉"],
+      "mets": [52.0, 32.0, 0.38461538461538464, 4058.0]
+    },
+    {
+      "dims": ["/people/林青霞"],
+      "mets": [52.0, 43.0, 0.17307692307692307, 2283.0]
+    },
+    {
+      "dims": ["/soundscape"],
+      "mets": [52.0, 45.0, 0.1346153846153846, 4446.0]
+    },
+    {
+      "dims": ["/food/牛肉湯"],
+      "mets": [51.0, 44.0, 0.13725490196078433, 3116.0]
+    },
+    {
+      "dims": ["/food/鱔魚意麵"],
+      "mets": [51.0, 42.0, 0.17647058823529413, 6596.0]
+    },
+    {
+      "dims": ["/society/社會運動與公民參與"],
+      "mets": [51.0, 43.0, 0.1568627450980392, 3857.0]
+    },
+    {
+      "dims": ["/geography/台灣五大地形與地理結構"],
+      "mets": [50.0, 42.0, 0.16, 5709.0]
+    },
+    {
+      "dims": ["/people/呂捷"],
+      "mets": [50.0, 34.0, 0.32, 1906.0]
+    },
+    {
+      "dims": ["/terminology/內耗"],
+      "mets": [50.0, 33.0, 0.34, 1829.0]
+    },
+    {
+      "dims": ["/en/history/japanese-colonial-era"],
+      "mets": [49.0, 44.0, 0.10204081632653061, 3703.0]
+    },
+    {
+      "dims": ["/en/society/taiwan-pigeon-racing"],
+      "mets": [49.0, 32.0, 0.3469387755102041, 1592.0]
+    },
+    {
+      "dims": ["/food/車輪餅"],
+      "mets": [49.0, 40.0, 0.1836734693877551, 4629.0]
+    },
+    {
+      "dims": ["/terminology/頭貼"],
+      "mets": [49.0, 33.0, 0.32653061224489793, 1409.0]
+    },
+    {
+      "dims": ["/culture/台灣新偶像世代"],
+      "mets": [48.0, 37.0, 0.22916666666666666, 6021.0]
+    },
+    {
+      "dims": ["/culture/校園順口溜"],
+      "mets": [48.0, 35.0, 0.2708333333333333, 3390.0]
+    },
+    {
+      "dims": ["/en/technology/nvidia-in-taiwan"],
+      "mets": [48.0, 40.0, 0.16666666666666666, 7421.0]
+    },
+    {
+      "dims": ["/people/施振榮"],
+      "mets": [48.0, 41.0, 0.14583333333333334, 6935.0]
+    },
+    {
+      "dims": ["/en/nature/malayan-night-heron"],
+      "mets": [47.0, 37.0, 0.2127659574468085, 3207.0]
+    },
+    {
+      "dims": ["/people/曹興誠"],
+      "mets": [47.0, 40.0, 0.14893617021276595, 6928.0]
+    },
+    {
+      "dims": ["/people/草東沒有派對"],
+      "mets": [47.0, 34.0, 0.2765957446808511, 5143.0]
+    },
+    {
+      "dims": ["/terminology/四愛"],
+      "mets": [47.0, 24.0, 0.48936170212765956, 1006.0]
+    },
+    {
+      "dims": ["/culture/人間雜誌"],
+      "mets": [46.0, 42.0, 0.08695652173913043, 2451.0]
+    },
+    {
+      "dims": ["/en/people/lee-ju-eun"],
+      "mets": [46.0, 27.0, 0.41304347826086957, 2092.0]
+    },
+    {
+      "dims": ["/income/labor-pension-calculator"],
+      "mets": [46.0, 39.0, 0.15217391304347827, 5881.0]
+    },
+    {
+      "dims": ["/ja/economy/net-night-economy-tourism"],
+      "mets": [46.0, 28.0, 0.391304347826087, 1743.0]
+    },
+    {
+      "dims": ["/people/吳百福"],
+      "mets": [46.0, 33.0, 0.2826086956521739, 5130.0]
+    },
+    {
+      "dims": ["/terminology/牛逼"],
+      "mets": [46.0, 30.0, 0.34782608695652173, 1174.0]
+    },
+    {
+      "dims": ["/history/退出聯合國"],
+      "mets": [45.0, 37.0, 0.17777777777777778, 8130.0]
+    },
+    {
+      "dims": ["/nature/台灣藍鵲"],
+      "mets": [45.0, 37.0, 0.17777777777777778, 3989.0]
+    },
+    {
+      "dims": ["/people/楊致遠"],
+      "mets": [45.0, 42.0, 0.06666666666666667, 6028.0]
+    },
+    {
+      "dims": ["/people/聶永真"],
+      "mets": [45.0, 32.0, 0.28888888888888886, 2221.0]
+    },
+    {
+      "dims": ["/people/豬哥亮"],
+      "mets": [45.0, 36.0, 0.2, 2718.0]
+    },
+    {
+      "dims": ["/people/陳士駿"],
+      "mets": [45.0, 35.0, 0.2222222222222222, 5790.0]
+    },
+    {
+      "dims": ["/people/陳思宏"],
+      "mets": [45.0, 39.0, 0.13333333333333333, 7032.0]
+    },
+    {
+      "dims": ["/terminology/deeply_disturbing"],
+      "mets": [45.0, 31.0, 0.3111111111111111, 2563.0]
+    },
+    {
+      "dims": ["/terminology/漂亮飯"],
+      "mets": [45.0, 34.0, 0.24444444444444444, 1956.0]
+    },
+    {
+      "dims": ["/terminology/薅羊毛"],
+      "mets": [45.0, 33.0, 0.26666666666666666, 1800.0]
+    },
+    {
+      "dims": ["/culture/台灣乖乖文化"],
+      "mets": [44.0, 38.0, 0.13636363636363635, 2332.0]
+    },
+    {
+      "dims": ["/en/society/education-system-and-admissions-culture"],
+      "mets": [44.0, 38.0, 0.13636363636363635, 5202.0]
+    },
+    {
+      "dims": [
+        "/en/technology/semiconductor-water-use-and-taiwan-water-resources"
+      ],
+      "mets": [44.0, 40.0, 0.09090909090909091, 5516.0]
+    },
+    {
+      "dims": ["/food/蘋果西打"],
+      "mets": [44.0, 36.0, 0.18181818181818182, 8796.0]
+    },
+    {
+      "dims": ["/geography/寶藏巖"],
+      "mets": [44.0, 40.0, 0.09090909090909091, 5987.0]
+    },
+    {
+      "dims": ["/history/19世紀的樟腦戰爭"],
+      "mets": [44.0, 36.0, 0.18181818181818182, 8000.0]
+    },
+    {
+      "dims": ["/history/蘭嶼核廢料"],
+      "mets": [44.0, 40.0, 0.09090909090909091, 3905.0]
+    },
+    {
+      "dims": ["/names"],
+      "mets": [44.0, 34.0, 0.22727272727272727, 2376.0]
+    },
+    {
+      "dims": ["/people/阿神"],
+      "mets": [44.0, 34.0, 0.22727272727272727, 2555.0]
+    },
+    {
+      "dims": ["/people/馬英九"],
+      "mets": [44.0, 38.0, 0.13636363636363635, 5642.0]
+    },
+    {
+      "dims": ["/society/台灣統獨光譜"],
+      "mets": [44.0, 36.0, 0.18181818181818182, 4892.0]
+    }
+  ],
+  "daily_src": {
+    "20261206": {
+      "(direct)": 7732,
+      "l.threads.com": 4908,
+      "google": 1795
+    },
+    "20261205": {
+      "(direct)": 6735,
+      "l.threads.com": 5384,
+      "google": 1788
+    },
+    "20261128": {
+      "google": 5957,
+      "(direct)": 4278,
+      "l.threads.com": 657
+    },
+    "20261214": {
+      "(direct)": 5266,
+      "google": 2255,
+      "l.threads.com": 29
+    },
+    "20261207": {
+      "(direct)": 5257,
+      "google": 2103,
+      "l.threads.com": 1624
+    },
+    "20261213": {
+      "(direct)": 4852,
+      "google": 1703,
+      "l.threads.com": 36
+    },
+    "20261212": {
+      "(direct)": 4797,
+      "google": 1619,
+      "l.threads.com": 85
+    },
+    "20261208": {
+      "(direct)": 4770,
+      "google": 2101,
+      "l.threads.com": 255
+    },
+    "20261211": {
+      "(direct)": 4724,
+      "google": 1971,
+      "l.threads.com": 437
+    },
+    "20261119": {
+      "(direct)": 4711,
+      "google": 2268,
+      "l.threads.com": 4
+    },
+    "20261209": {
+      "(direct)": 4455,
+      "google": 2077,
+      "l.threads.com": 143
+    },
+    "20261127": {
+      "(direct)": 4419,
+      "google": 3457,
+      "l.threads.com": 247
+    },
+    "20261129": {
+      "google": 4319,
+      "(direct)": 3924,
+      "l.threads.com": 47
+    },
+    "20261118": {
+      "(direct)": 4291,
+      "google": 2096,
+      "l.threads.com": 4
+    },
+    "20261210": {
+      "(direct)": 4190,
+      "google": 2056,
+      "l.threads.com": 309
+    },
+    "20261117": {
+      "(direct)": 4183,
+      "google": 2290,
+      "l.threads.com": 5
+    },
+    "20261120": {
+      "(direct)": 4182,
+      "google": 2065,
+      "l.threads.com": 3
+    },
+    "20261204": {
+      "(direct)": 4070,
+      "google": 2013,
+      "l.threads.com": 43
+    },
+    "20261124": {
+      "(direct)": 4057,
+      "google": 2448,
+      "l.threads.com": 4
+    },
+    "20261203": {
+      "(direct)": 4051,
+      "google": 2189,
+      "l.threads.com": 34
+    },
+    "20261125": {
+      "(direct)": 3897,
+      "google": 2451,
+      "l.threads.com": 119
+    },
+    "20261126": {
+      "(direct)": 3773,
+      "google": 2710,
+      "l.threads.com": 10
+    },
+    "20261130": {
+      "(direct)": 3585,
+      "google": 3190,
+      "l.threads.com": 11
+    },
+    "20261202": {
+      "(direct)": 3583,
+      "google": 2435,
+      "l.threads.com": 83
+    },
+    "20261201": {
+      "(direct)": 3560,
+      "google": 2737,
+      "l.threads.com": 4
+    },
+    "20261123": {
+      "(direct)": 3502,
+      "google": 2383,
+      "l.threads.com": 9
+    },
+    "20261121": {
+      "(direct)": 3029,
+      "google": 1870,
+      "l.threads.com": 1
+    },
+    "20261122": {
+      "(direct)": 2996,
+      "google": 1962,
+      "l.threads.com": 12
+    }
+  }
+}
