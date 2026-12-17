@@ -1,16 +1,16 @@
 ---
-title: 'Keadilan Tanah dan Wilayah Tradisional Masyarakat Adat Taiwan'
-description: 'Mengkaji konteks sejarah hak tanah masyarakat adat Taiwan, perkembangan hukum, kontroversi penetapan wilayah tradisional, dan capaian Komisi Keadilan Transisional Masyarakat Adat'
+title: 'Keadilan Agraria dan Wilayah Tradisional Masyarakat Adat Taiwan'
+description: 'Wilayah tradisional masyarakat adat dulunya merupakan satu kesatuan yang mencakup lahan pertanian, area perburuan, dan ruang sakral. Namun, survei tanah pada masa pendudukan Jepang menetapkan sebagian besar lahan sebagai milik negara, dan migrasi paksa kelompok pada tahun 1930-an memaksa suku-suku meninggalkan tanah leluhur mereka. Pasca-perang, kawasan lindung pegunungan hanya mencakup sekitar 260.000 hektar, jauh lebih kecil dibandingkan klaim masyarakat adat sebesar 1,8 juta hektar. Pada tahun 2016, Komisi Keadilan Transisional Adat didirikan oleh Kantor Kepresidenan, namun peraturan penetapan wilayah pada tahun 2017 memicu protes karena mengecualikan tanah pribadi; penambangan oleh Asia Cement di wilayah tradisional suku Taroko selama lebih dari 40 tahun tetap menjadi inti sengketa keadilan agraria.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
-    'masyarakat adat',
-    'keadilan tanah',
-    'wilayah tradisional',
-    'keadilan transisional',
-    'komisi keadilan transisional masyarakat adat',
-    'hak tanah',
+    'Masyarakat Adat',
+    'Keadilan Agraria',
+    'Wilayah Tradisional',
+    'Keadilan Transisional',
+    'Komisi Keadilan Transisional Adat',
+    'Hak Atas Tanah',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-04T18:04:12.372820+00:00'
+translatedAt: '2026-12-17T03:01:59.175918+00:00'
 ---
 
 # Keadilan Tanah dan Wilayah Tradisional Masyarakat Adat Taiwan

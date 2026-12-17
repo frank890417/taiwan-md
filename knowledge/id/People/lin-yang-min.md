@@ -1,16 +1,16 @@
 ---
-title: 'Lim Tsiong-bin: Penulis "Buan Tshinn Ghuann Taiwan" dan Sebuah Epik Bahasa Taiwan Sepanjang 9000 Baris'
-description: 'Pada 1987, Lim Tsiong-bin berusia 32 tahun ketika menulis "Buan Tshinn Ghuann Taiwan", sebuah puisi yang kemudian dimusikalisasi dan terus dinyanyikan dalam upacara hari nasional tahun 2016. Pada 1991, Hsu Ching-chun memenangkan Penghargaan Golden Melody untuk Penyanyi Bahasa Taiwan Terbaik dengan lagu ini, sementara Lim menerima Penghargaan Penulis Lagu Dialek Terbaik tetapi tidak menghadiri acara penerimaan. Epik bahasa Taiwan-nya "Gian Tsi Tshue" terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan. Pada 1991, bersama Lin Tsiong-guân, Hoo Tsin-lian, dan lainnya, ia mendirikan Huan Tsiok Tsi Tsiann (Perkumpulan Puisi Ubi), organisasi pertama di Taiwan yang menganjurkan penulisan dalam bahasa ibu.'
+title: 'Lin Yang-min: Penulis 〈Mbu-thang Hiàn Taiwan〉 dan Sebuah Epik Bahasa Taiwan Setebal 9.000 Baris'
+description: 'Pada tahun 1987, Lin Yang-min yang berusia 32 tahun menulis 〈Mbu-thang Hiàn Taiwan〉, sebuah puisi yang kemudian digubah menjadi lagu dan terus dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 105 (2016). Pada tahun 1991, Hsu Ching-chun memenangkan penghargaan Penyanyi Wanita Terbaik Bahasa Taiwan di Golden Melody Awards melalui lagu ini, sementara Lin Yang-min sebagai penulis lirik meraih penghargaan Penulis Lirik Lagu Dialek Terbaik, namun ia memilih untuk tidak hadir menerima penghargaan tersebut. Epik bahasa Taiwan karyanya, 《Yānzhī Lèi》 (Air Mata Rouge), terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan. Pada tahun 1991, ia bersama Lin Tsung-yuan, Huang Chin-lien, dan lainnya mendirikan Klub Puisi Fanshu (蕃薯詩社), organisasi pertama di Taiwan yang memperjuangkan penulisan dalam bahasa ibu.'
 date: 2026-10-15
 category: 'People'
 tags:
   [
-    'tokoh',
-    'Lim Tsiong-bin',
-    'sastra bahasa Taiwan',
-    'Gian Tsi Tshue',
-    'Buan Tshinn Ghuann Taiwan',
-    'gerakan bahasa ibu',
+    'Tokoh',
+    'Lin Yang-min',
+    'Sastra Bahasa Taiwan',
+    'Yānzhī Lèi',
+    'Mbu-thang Hiàn Taiwan',
+    'Gerakan Bahasa Ibu',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -25,66 +25,66 @@ rationale:
   where_it_hedges: '「台語文學理論的建構者」「台灣第一個主張以母語寫作的社團」等定位語句都標明出處（維基百科條目），該條目掛有「疑似宣傳」「缺少來源」的維護模板，因此本文只取其中的系年與書目事實，涉及評價的句子一律標明是條目的記載。'
   whos_pushing_back: '主張台語文學應以全羅（白話字）書寫、不採漢字書寫路線的讀者，以及認為台語文學在公共敘事裡常被放進政治框架、而它首先是文學的讀者。'
 translatedFrom: 'People/林央敏.md'
-sourceCommitSha: 'ecc331678'
+sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-10-16T00:53:07+08:00'
+translatedAt: '2026-12-17T11:49:07+08:00'
 ---
 
-# Lim Tsiong-bin: Penulis "Buan Tshinn Ghuann Taiwan" dan Sebuah Epik Bahasa Taiwan Sepanjang 9000 Baris
+# Lin Yang-min: Penulis 〈Mbu-thang Hiàn Taiwan〉 dan Sebuah Epik Bahasa Taiwan Setebal 9.000 Baris
 
-> **Ringkasan 30 detik:** Pada 1987, Lim Tsiong-bin berusia 32 tahun ketika menulis "Buan Tshinn Ghuann Taiwan", sebuah puisi yang kemudian dimusikalisasi dan dinyanyikan secara luas. Pada 1991, Hsu Ching-chun memenangkan Penghargaan Golden Melody untuk Penyanyi Bahasa Taiwan Terbaik dengan lagu ini, dan Lim Tsiong-bin, sebagai penulis lirik, menerima Penghargaan Penulis Lagu Dialek Terbaik secara bersamaan, tetapi ia tidak menghadiri upacara penerimaan. Epik bahasa Taiwan-nya "Gian Tsi Tshue" terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan.
+> **Ringkasan 30 Detik:** Pada tahun 1987, Lin Yang-min yang berusia 32 tahun menulis 〈Mbu-thang Hiàn Taiwan〉, sebuah puisi yang kemudian digubah menjadi lagu dan dinyanyikan secara luas. Pada tahun 1991, Hsu Ching-chun memenangkan penghargaan Penyanyi Wanita Terbaik Bahasa Taiwan di Golden Melody Awards melalui lagu ini, sementara Lin Yang-min sebagai penulis lirik meraih penghargaan Penulis Lirik Lagu Dialek Terbaik, namun ia tidak hadir untuk menerima penghargaan tersebut. Epik bahasa Taiwan karyanya, 《Yānzhī Lèi》 (Air Mata Rouge), terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan.
 
-**Kata kunci**: Lim Tsiong-bin, Buan Tshinn Ghuann Taiwan, Gian Tsi Tshue, sastra bahasa Taiwan, Huan Tsiok Tsi Tsiann
+**Kata Kunci**: Lin Yang-min, Mbu-thang Hiàn Taiwan, Yānzhī Lèi, Sastra Bahasa Taiwan, Klub Puisi Fanshu
 
 ---
 
-## 1987, Ketika Dia Berusia 32 Tahun Menulis Puisi Itu
+## Pada tahun 1987, ia menulis puisi itu di usia 32 tahun
 
-Pada 1987, Lim Tsiong-bin berusia 32 tahun ketika menulis "Buan Tshinn Ghuann Taiwan". Laporan Public Television Taiwan tahun 2019 mencatat fenomena yang dia saksikan pada waktu itu, dan inilah cara dia mengungkapkannya: "Pada saat itu, orang Taiwan secara umum menunjukkan fenomena kurangnya kepercayaan diri terhadap diri mereka sendiri, dan tidak memiliki kasih sayang yang mendalam terhadap Taiwan. Fenomena seperti ini seharusnya tidak ada."[^1]
+Pada tahun 1987, saat berusia 32 tahun, Lin Yang-min menulis 〈Mbu-thang Hiàn Taiwan〉. Laporan PTS (Public Television Service) tahun 2019 mencatat fenomena yang ia lihat saat itu; ia sendiri mengatakan: "Fenomena umum orang Taiwan saat itu adalah kurangnya kepercayaan diri terhadap diri sendiri dan tidak adanya rasa kepedulian yang mendalam terhadap Taiwan, fenomena seperti ini seharusnya tidak ada."[^1]
 
-Setelah puisi ini dipublikasikan, ia dimusikalisasi, dan laporan Public Television menggambarkannya sebagai "sering dimainkan dan dinyanyikan oleh berbagai kelompok musik, menyentuh hati banyak orang", dan terus dinyanyikan dalam upacara hari nasional tahun 2016.[^1] Narasumber yang sama di hadapan kamera mengungkapkan hal ini sebagai sebuah tanggung jawab: "Orang Taiwan harus, tidak peduli bagaimana keadaan Taiwan, jika Taiwan benar-benar tidak baik, kita harus berusaha memperbaikinya dan membuatnya lebih baik. Jika sudah baik, kita harus terus mengembangkannya dan mempertahankannya agar tetap lebih baik. Ini adalah tanggung jawab yang seharusnya dimiliki oleh setiap orang Taiwan terhadap tanah ini."[^1]
+Setelah dipublikasikan, puisi ini digubah menjadi lagu. Laporan PTS mendeskripsikannya bahwa lagu tersebut "sering dimainkan oleh grup musik dan dinyanyikan, menyentuh hati banyak orang," dan terus dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 105 (2016).[^1] Seorang narasumber yang sama menyatakan di depan kamera mengenai tanggung jawab ini: "Orang Taiwan seharusnya—tidak peduli bagaimana keadaan Taiwan, jika Taiwan benar-benar tidak baik, kita harus berusaha memperbaikinya agar menjadi lebih baik. Jika sudah baik, kita harus terus mengembangkannya dan menjaganya agar tetap lebih baik lagi. Ini adalah tanggung jawab mendalam sebagai seorang orang Taiwan terhadap tanah ini."[^1]
 
-Sebuah karya yang ditulis pada usia 32 tahun, kemudian dimainkan dan dinyanyikan selama periode waktu yang jauh lebih lama daripada era kelahirannya. Ujung lain dari benang ini adalah keputusannya untuk beralih dari penulisan Tionghoa ke bahasa Taiwan.
+Karya yang ditulis pada usia 32 tahun ini memiliki masa penggunaan dalam pertunjukan dan nyanyian yang jauh lebih lama daripada era kelahirannya. Di sisi lain dari garis waktu ini, terdapat keputusannya untuk beralih dari bahasa Mandarin ke bahasa Taiwan.
 
-## Dua Penghargaan Golden Melody 1991, Dia Hanya Menerima Satu
+## Dua penghargaan Golden Melody Awards tahun 1991, ia hanya menerima satu
 
-Penghargaan Golden Melody 1991 membawa puisi ini ke panggung yang lebih besar. Tahun itu Hsu Ching-chun memenangkan Penghargaan Penyanyi Bahasa Taiwan Terbaik dengan "Buan Tshinn Ghuann Taiwan", dan Lim Tsiong-bin, sebagai penulis lirik, secara bersamaan menerima Penghargaan Penulis Lagu Dialek Terbaik.[^1][^2] Dia tidak menghadiri acara penerimaan penghargaan.
+Golden Melody Awards tahun 1991 membawa puisi ini ke panggung yang lebih besar. Pada tahun itu, Hsu Ching-chun memenangkan kategori Penyanyi Wanita Terbaik Bahasa Taiwan melalui 〈Mbu-thang Hiàn Taiwan〉, dan Lin Yang-min sebagai penulis lirik meraih penghargaan Penulis Lirik Lagu Dialek Terbaik.[^1][^2] Ia tidak hadir untuk menerima penghargaan tersebut.
 
-Ketika mengingat malam itu pada 2019, nada bicaranya tidak terdengar seperti sedang menceritakan sesuatu yang menyedihkan: "Dia menerima penghargaan penyanyi terbaik tahun itu, dan saya menerima Penghargaan Penulis Lagu Terbaik Golden Melody, tetapi saya tidak pergi untuk menerimanya. Makna penghargaan adalah untuk individu, tetapi saya merasa negara lebih penting, tanah ini lebih penting."[^2]
+Saat mengenang malam itu pada tahun 2019, nada bicaranya tidak terdengar seperti sedang membicarakan sebuah ketidakadilan: "Dia memenangkan penyanyi terbaik tahun itu, dan saya mendapatkan penghargaan penulis lirik terbaik Golden Melody Awards, tetapi saya tidak pergi untuk menerimanya. Makna penghargaan adalah bagi individu, namun menurut saya negara lebih penting, tanah ini lebih penting."[^2]
 
-Entri Wikipedia menempatkan perubahan kreatifnya dalam periode waktu yang sama: dia awalnya menulis dalam bahasa Tionghoa, dan mulai menciptakan sastra bahasa Taiwan pada 1983. Pada 1987, dia bersama Song Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen, dan lainnya mendirikan bersama "Taiwan New Culture", mempromosikan budaya lokal Taiwan.[^3] Tahun ini, kebetulan juga merupakan tahun "Buan Tshinn Ghuann Taiwan" dilahirkan.
+Entri Wikipedia menempatkan transisi kreatifnya dalam periode yang sama: ia awalnya menulis dalam bahasa Mandarin, lalu mulai berkarya dalam sastra bahasa Taiwan pada tahun 1983. Pada tahun 1987, ia bersama Song Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen, dan lainnya menerbitkan 《Taiwan Xin Wenhua》 (Budaya Baru Taiwan) untuk mempromosikan budaya lokal Taiwan.[^3] Tahun ini bertepatan dengan kemunculan 〈Mbu-thang Hiàn Taiwan〉.
 
-## "Gian Tsi Tshue" Sepanjang 9000 Baris
+## 《Yānzhī Lèi》 setebal 9.000 baris
 
-Karya yang dia investasikan waktu paling lama bukanlah puisi pendek itu. Laporan Public Television sangat langsung: puisi bahasa Taiwan "Gian Tsi Tshue" karya Lim Tsiong-bin terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan.[^2] Laporan juga menyebutkan bahwa dia dan sekelompok orang yang bersemangat mendirikan majalah Taiwan Literature Front, mempromosikan sastra bahasa Taiwan, dengan harapan bahwa bahasa Taiwan dapat diwariskan dari generasi ke generasi.[^2]
+Karya yang menyita waktu terlama darinya bukanlah puisi pendek tersebut; laporan PTS menuliskannya secara langsung: puisi bahasa Taiwan karya Lin Yang-min berjudul 《Yānzhī Lèi》 (Air Mata Rouge) terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan.[^2] Laporan tersebut juga menyebutkan bahwa ia bersama sekelompok orang yang berdedikasi mendirikan majalah _Taiwan Literature Frontline_ untuk mempromosikan sastra bahasa Taiwan dengan harapan bahasa tersebut dapat diwariskan dari generasi ke generasi.[^2]
 
-Entri Wikipedia menempatkan karya ini lebih jauh lagi, mencatat bahwa ini adalah "epik pertama dalam sastra bahasa Taiwan, dan juga puisi terpanjang dalam sejarah sastra Taiwan hingga saat ini", dan mencatat bahwa diterbitkan oleh Tsinpínn Publishing House di Tainan pada 2002. Entri yang sama juga menyebutkan bahwa novel panjangnya "Bodhi Lovesickness Scripture" pernah masuk dalam daftar TOP 101 novel panjang Taiwan pasca-perang, dan baik "Gian Tsi Tshue" maupun "Bodhi Lovesickness Scripture" terdaftar dalam entri sebagai karya klasik sastra bahasa Taiwan.[^3]
+Entri Wikipedia memberikan posisi yang lebih jauh bagi karya ini, mencatatnya sebagai "epik pertama dalam sastra bahasa Taiwan, dan juga merupakan puisi terpanjang dalam sejarah sastra Taiwan hingga saat ini." Tercatat bahwa karya ini diterbitkan oleh Penerbit Zhenping di Tainan pada tahun 2002. Entri yang sama juga menyebutkan bahwa novel panjangnya 《Pú-tí Xiāng-sī Jīng》 pernah terpilih dalam daftar TOP101 Novel Panjang Taiwan pasca-perang, dan baik 《Yānzhī Lèi》 maupun 《Pú-tí Xiāng-sī Jīng》 diklasifikasikan sebagai karya klasik sastra bahasa Taiwan.[^3]
 
-Ketika melihat kedua sumber bersama-sama, skala karya ini sangat jelas: dalam hal jumlah baris dan kata, tidak ada tandingannya dalam sejarah sastra Taiwan. Baru pada 2002 karya ini muncul dalam bentuk buku, hampir dua puluh tahun setelah dia mulai menciptakan dalam bahasa Taiwan pada 1983.[^2][^3]
+Jika kedua sumber digabungkan, skala karya ini sangat jelas: berdasarkan jumlah baris dan kata, ia tidak tertandingi dalam sejarah sastra Taiwan. Karya ini baru terbit dalam bentuk buku pada tahun 2002, hampir dua puluh tahun setelah ia mulai menulis dalam bahasa Taiwan pada tahun 1983.[^2][^3]
 
-## Huan Tsiok Tsi Tsiann: Organisasi Pertama di Taiwan yang Menganjurkan Penulisan dalam Bahasa Ibu
+## Klub Puisi Fanshu: Organisasi pertama di Taiwan yang memperjuangkan penulisan dalam bahasa ibu
 
-Selain menulis, posisinya dalam gerakan lebih sering disorot. Wikipedia mencatat bahwa pada 1991 dia bersama Lin Tsiong-guân, Hoo Tsin-lian, Li Kin-guan, Tinn Bîn-jîn, dan lainnya mendirikan "Huan Tsiok Tsi Tsiann" (Perkumpulan Puisi Ubi), organisasi pertama di Taiwan yang menganjurkan penulisan dalam bahasa ibu. Pada 1995 dia menjabat sebagai pendiri dan ketua pertama Taiwan Language Promotion Association, dan menerbitkan "Tshik-tshinn Taiwan Literature Monthly", mempromosikan pendidikan bahasa ibu dan menganjurkan peningkatan status bahasa Taiwan.[^3]
+Di luar penulisan, posisinya dalam gerakan sosial lebih sering disebut. Wikipedia mencatat bahwa pada tahun 1991, ia bersama Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen, dan lainnya mendirikan "Klub Puisi Fanshu" (蕃薯詩社), yang merupakan organisasi pertama di Taiwan yang memperjuangkan penulisan dalam bahasa ibu. Pada tahun 1995, ia menjabat sebagai ketua pendiri Asosiasi Promosi Bahasa dan Sastra Taiwan, serta menerbitkan majalah bulanan 《Qié-dōng Taiwan Wen Yuekan》 untuk mendorong pendidikan bahasa ibu dan meningkatkan status bahasa Taiwan.[^3]
 
-Entri yang sama juga mencatat perannya dalam perdebatan: selama perdebatan sastra bahasa Taiwan pada 1989 dan 1991, dia terlibat dalam pertukaran tulisan dan juga merupakan salah satu pemicu perdebatan. Entri memberikan posisinya sebagai "pembangun teori sastra bahasa Taiwan", dan menyebutnya sebagai penyair pertama pasca-perang yang membawa prosa bahasa Taiwan ke bidang sastra murni.[^3] Ini adalah catatan entri, artikel ini mengutipnya sebagaimana adanya, dan pembaca dapat memverifikasi lebih lanjut melalui literatur penelitian lainnya.
+Entri yang sama juga mencatat perannya dalam debat intelektual: selama debat sastra bahasa Taiwan pada tahun 1989 dan 1991, ia tidak hanya berpartisipasi dalam perang pena tetapi juga merupakan salah satu pemicu debat tersebut. Wikipedia memposisikannya sebagai "pembangun teori sastra bahasa Taiwan" dan menyebutnya sebagai penyair pertama pasca-perang yang membawa prosa bahasa Taiwan ke ranah sastra murni.[^3] Ini adalah catatan dari entri tersebut, teks ini mengutip apa adanya, dan pembaca dapat melakukan verifikasi lebih lanjut melalui literatur penelitian lainnya.
 
-Dia lahir pada 19 Desember 1955 di Taibao, Kabupaten Chiayi. Dia belajar di Provincial Chiayi Teachers College dan Universitas Fu Jen, Departemen Bahasa Tionghoa. Setelah lulus, dia bekerja sebagai guru sekolah dasar dan juga menjadi dosen paruh waktu di Departemen Bahasa Tionghoa Universitas Providence. Selain puisi, dia menulis esai, novel, drama, dan kritik, menyunting "Concise Taiwan Language Dictionary", dan juga menjadi editor utama berbagai antologi seperti "Taiwan Poetry: Sixty Years".[^3]
+Ia lahir pada 19 Desember 1955 di Kota Taibao, Kabupaten Chiayi, menempuh pendidikan di Sekolah Normal Provinsi Chiayi dan Departemen Bahasa Mandarin Universitas Fu Jen. Setelah lulus, ia menjadi guru sekolah dasar dan juga menjadi dosen tamu di Departemen Bahasa Mandarin Universitas Jingguang. Selain puisi, ia menulis esai, novel, naskah drama, dan kritik, serta menyunting 《Jiǎn-míng Tâi-gí Zì-diǎn》 (Kamus Ringkas Bahasa Taiwan) dan merupakan editor utama untuk antologi seperti 《Tâi-gí Shī Yī Jiǎ Zǐ》.[^3]
 
-## Mengapa Halaman Ini Layak Ditulis di Sini
+## Mengapa halaman ini layak ditulis di sini
 
-Sastra bahasa Taiwan adalah cabang terakhir yang mendapatkan posisi dalam sejarah sastra Taiwan. Sebelum ini, nama-nama yang ditulis dalam sejarah sastra sebagian besar terlebih dahulu melewati hambatan bahasa Tionghoa atau Jepang. Penulisan dalam bahasa ibu harus menunggu sampai kebijakan bahasa melonggar sebelum perlahan-lahan mendapatkan posisi dan teorinya sendiri. Pada garis ini, Hsiang Yang mengirimkan puisi bahasa Taiwan ke majalah "Lii" pada 1976, sementara Lim Tsiong-bin melengkapi organisasi dan teori gerakan setelah tahun 1980-an. Keduanya sudah memiliki "Lii Poetry Society" dan "Tsiong Ue Bun" yang dapat diikuti untuk membaca lebih lanjut.[^3]
+Sastra bahasa Taiwan adalah cabang yang paling lambat mendapatkan tempat dalam sejarah sastra Taiwan. Sebelum ini, nama-nama yang tercatat dalam sejarah sastra sebagian besar harus melewati hambatan bahasa Mandarin atau Jepang terlebih dahulu; penulisan dalam bahasa ibu baru perlahan memiliki posisi dan teorinya sendiri setelah kebijakan bahasa mulai melonggar. Dalam garis waktu ini, Hsiang-yang memasukkan puisi bahasa Taiwan ke majalah puisi 《Li》 pada tahun 1976, sementara Lin Yang-min melengkapi organisasi dan teori gerakan tersebut setelah tahun 1980-an; keduanya dapat dilanjutkan pembacaannya melalui 〈Lì Shī Shè〉 dan 〈Chiang Wei-wen〉.[^3]
 
 **Bacaan Lanjutan**:
 
-- [Sejarah Sastra Taiwan](/id/art/history-of-taiwanese-literature) — Posisi sastra bahasa ibu dalam seluruh sejarah sastra Taiwan
-- [Lii Poetry Society](/id/art/li-poetry-society) — Pada malam 1976 ketika Hsiang Yang menerbitkan puisi bahasa Taiwan di "Lii", kelompok lain yang menulis lokal ke dalam puisi
-- [Tsiong Ue Bun](/id/people/chiung-wi-vun) — Sistem penulisan bahasa Taiwan kontemporer dan garis depan hak bahasa
+- [Sejarah Sastra Taiwan](/id/art/history-of-taiwanese-literature) — Posisi sastra bahasa ibu dalam keseluruhan sejarah sastra Taiwan
+- [Klub Puisi Li](/id/art/li-poetry-society) — Kelompok lain yang memasukkan unsur lokal ke dalam puisi, merujuk pada malam saat Hsiang-yang menerbitkan puisi bahasa Taiwan di majalah 《Li》 tahun 1976
+- [Chiang Wei-wen](/id/people/chiung-wi-vun) — Garis depan kontemporer sistem penulisan bahasa Taiwan dan hak bahasa
 
 ## Referensi
 
-[^1]: [Menciptakan "Buan Tshinn Ghuann Taiwan" — Lim Tsiong-bin Mempromosikan Sastra Bahasa Taiwan (Public Television Taiwan, 2019-04-20)](https://news.pts.org.tw/article/429457) — Laporan "Authentic Figures" Public Television: "Buan Tshinn Ghuann Taiwan" ditulis pada 1987, dia berusia 32 tahun pada waktu itu, puisi ini dimusikalisasi dan terus dinyanyikan dalam upacara hari nasional tahun 2016, termasuk dua bagian pembicaraannya tentang identitas diri orang Taiwan.
+[^1]: [Menciptakan "Mbu-thang Hiàn Taiwan", Lin Yang-min mendorong kuat sastra bahasa Taiwan (Berita PTS, 2019-04-20)](https://news.pts.org.tw/article/429457) — Laporan program _Ding Zhen Ren Wu_ PTS: 〈Mbu-thang Hiàn Taiwan〉 ditulis pada tahun 1987 saat ia berusia 32 tahun; puisi tersebut digubah menjadi lagu dan dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 105, mencakup dua bagian pembicaraannya mengenai identitas diri orang Taiwan.
 
-[^2]: [Menciptakan "Buan Tshinn Ghuann Taiwan" — Lim Tsiong-bin Mempromosikan Sastra Bahasa Taiwan (Public Television Taiwan, 2019-04-26)](https://news.pts.org.tw/article/430003) — Laporan lanjutan dari program yang sama: pada 1991 Hsu Ching-chun memenangkan Penghargaan Penyanyi Bahasa Taiwan Terbaik Golden Melody dengan lagu ini, Lim Tsiong-bin menerima Penghargaan Penulis Lagu Dialek Terbaik, termasuk bagian pembicaraannya tentang tidak menghadiri acara penerimaan, serta "Gian Tsi Tshue" 9.000 baris 110.000 kata, dan pendirian majalah Taiwan Literature Front.
+[^2]: [Menciptakan "Mbu-thang Hiàn Taiwan", Lin Yang-min mendorong kuat sastra bahasa Taiwan (Berita PTS, 2019-04-26)](https://news.pts.org.tw/article/430003) — Laporan lanjutan dari program yang sama: Pada tahun 1991 Hsu Ching-chun memenangkan Penyanyi Wanita Terbaik Bahasa Taiwan melalui lagu tersebut, dan Lin Yang-min meraih penghargaan Penulis Lirik Lagu Dialek Terbaik; mencakup bagian pembicaraannya tentang mengapa ia tidak menerima penghargaan, serta mengenai 《Yānzhī Lèi》 yang terdiri dari 9.000 baris dan 110.000 kata, serta pendirian majalah _Taiwan Literature Frontline_.
 
-[^3]: [Lim Tsiong-bin — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Sumber kronologi dan bibliografi: tempat lahir dan tanggal lahir, pendidikan dan jabatan mengajar, daftar nama pendiri bersama "Taiwan New Culture", Huan Tsiok Tsi Tsiann dan Taiwan Language Promotion Association, informasi penerbitan "Gian Tsi Tshue" dan catatan pemilihan "Bodhi Lovesickness Scripture". Entri ini memiliki templat pemeliharaan "Suspected Promotion" dan "Lack of Sources", artikel ini hanya mengambil fakta kronologi dan bibliografi darinya.
+[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Sumber tahun dan bibliografi: Tempat lahir dan tanggal lahir, pendidikan dan profesi mengajar, daftar pendiri 《Taiwan Xin Wenhua》, Klub Puisi Fanshu dan Asosiasi Promosi Bahasa dan Sastra Taiwan, informasi penerbitan 《Yānzhī Lèi》 dan catatan terpilihnya 《Pú-tí Xiāng-sī Jīng》. Entri ini memiliki templat pemeliharaan "diduga promosi" dan "kurang sumber", teks ini hanya mengambil fakta tahun dan bibliografi darinya.

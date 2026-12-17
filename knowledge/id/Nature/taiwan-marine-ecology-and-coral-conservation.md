@@ -1,6 +1,6 @@
 ---
-title: 'Ekologi Laut dan Konservasi Terumbu Karang Taiwan'
-description: 'Taiwan yang dikelilingi laut memiliki ekologi laut yang kaya, dari krisis pembelahan terumbu karang hingga konservasi paus dan lumba-lumba, mengeksplorasi efektivitas perlindungan taman nasional laut dan tantangan masa depan'
+title: 'Ekologi Laut Taiwan dan Konservasi Terumbu Karang'
+description: 'Luas wilayah laut Taiwan mencapai 170.000 kilometer persegi, dengan catatan lebih dari 3.000 spesies ikan dan 32 spesies cetacea, serta terumbu karang pembentuk terumbu sebanyak 60 genus 240 spesies. Musim panas 2020 suhu laut terus-menerus melebihi 29°C, tingkat pembelahan (bleaching) terumbu karang Wanlitong di Kenting mencapai 90%, pemantauan jangka panjang oleh Academia Sinica menunjukkan penutupan terumbu karang hidup menurun sekitar 50% selama 30 tahun terakhir. Pemerintah menetapkan 4 taman nasional laut: Kenting, Atol Dongsha, Empat Pulau Selatan Penghu, dan Taijiang; di antaranya penutupan terumbu karang hidup di Atol Dongsha dipertahankan di atas 70%; populasi lumba-lumba putih Taiwan hanya tersisa sekitar 50 ekor, tersebar di pesisir barat dari Miaoli hingga Tainan.'
 date: 2026-03-20
 category: 'Nature'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Konservasi Terumbu Karang',
     'Konservasi Paus dan Lumba-lumba',
     'Taman Nasional Laut',
-    'Kawasan Perlindungan Laut',
+    'Kawasan Konservasi Laut',
     'Keanekaragaman Hayati',
   ]
 subcategory: '國家公園與步道'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T18:45:55.623050+00:00'
+translatedAt: '2026-12-17T02:54:12.546748+00:00'
 ---
 
 # Ekologi Laut dan Konservasi Terumbu Karang Taiwan
