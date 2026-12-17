@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T02:47:13+08:00",
-    "zhCommitHead": "ba16df149b",
+    "lastUpdated": "2026-12-18T02:55:27+08:00",
+    "zhCommitHead": "6a74aea3c2",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1269,
+        "fresh": 1270,
         "stale": 9,
         "metadata_stale": 23,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "fr": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1167,
+        "fresh": 1168,
         "stale": 29,
         "metadata_stale": 103,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       }
     },
@@ -14856,8 +14856,8 @@
           "sourceContentHash": "sha256:d9043d26e11699de",
           "sourceBodyHash": "sha256:b80825710cc442a9",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a74aea3",
+          "translationLastModified": "2026-12-18T02:47:13+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 27300,
@@ -14866,7 +14866,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 33617,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -33401,8 +33414,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a74aea3",
+          "translationLastModified": "2026-12-18T02:47:13+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35892,
@@ -33539,7 +33552,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Technology/guardian-mountain.md",
+          "translatedFrom": "Technology/護國神山.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:476f2cb5af180246",
+          "sourceBodyHash": "sha256:61803a6ead464aff",
+          "translatedAt": "2026-12-18T00:49:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 35812,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -84334,8 +84360,8 @@
           "sourceContentHash": "sha256:5443f5407cdebdb8",
           "sourceBodyHash": "sha256:70e1d7c510392207",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "6a74aea3",
+          "translationLastModified": "2026-12-18T02:47:13+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 40560,
