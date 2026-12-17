@@ -1,17 +1,17 @@
 ---
-title: '기부의 영속적 동력: FAB DAO와 백악계획의 사회 실험'
-description: "퇴사한 한 의사가 '압선구 국기'를 통해 타이완 Web3 공익에 대한 새로운 상상을 열다. FAB DAO와 백악계획은 기부의 본질을 재정의했다: 수집이 곧 기부, 예술이 곧 사회행동이다."
+title: '기부의 영구 동력: FAB DAO와 백악(百岳) 프로젝트의 사회 실험'
+description: "2022년 퇴직 의사 황도우니(黃豆泥)와 뉴욕 거주 뉴미디어 아티스트 오철우(吳哲宇)가 공동 설립한 FAB DAO(포르모사 아트 뱅크)는 NFT 거품이 꺼진 시기에 '소장이 곧 기부'라는 개념을 통해 예술을 사회적 행동으로 전환하려는 시도를 하고 있다. 이들의 '백악 프로젝트'는 10,101개의 제너러티브 아트 NFT를 발행하였으며, 이는 10,000개의 %-만람(%-萬巒), 100개의 %-백악(%-百岳), 그리고 비매품인 %-일선(%-一線)으로 나뉜다. 이들은 자금의 20~45%를 공공 구독 기금으로 할당한다. 2022년 이 프로젝트는 린츠 일렉트로닉 아트 페스티벌(Ars Electronica)에 등재되어, Web3 사회 혁신 분야에서 대만의 실험적 사례를 국제적으로 선보였다."
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'NFT',
-    '블록체인아트',
-    '사회혁신',
+    '블록체인 아트',
+    '사회 혁신',
     '공익',
-    '생성예술',
-    '타이완백악',
-    '디지털아트',
+    '제너러티브 아트',
+    '대만 백악',
+    '디지털 아트',
   ]
 subcategory: 'digital-art'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T00:42:47+08:00'
+translatedAt: '2026-12-17T01:35:55.067527+00:00'
 ---
 
 # 기부의 영속적 동력: FAB DAO와 백악계획의 사회 실험

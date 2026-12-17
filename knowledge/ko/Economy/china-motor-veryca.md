@@ -1,9 +1,9 @@
 ---
-title: "중화 링리: 타이완 경제를 떠받친 '발재차'"
-description: "1988년 자주 개발한 '웨이리'에서 20년간 경상용차 시장을 제패한 '링리'까지, 중화자동차는 일본 미니캡을 어떻게 현지화해 타이완 골목길마다 익숙한 경제의 버팀목으로 진화시켰나?"
+title: '중화 링리: 대만 경제를 지탱한 돈 버는 차'
+description: "중화자동차의 상용차 계보는 1978년 3세대 미니캡 국산화 모델인 '바오리(百利)'로 시작되었다. 1988년 중화자동차가 NT$14억을 투자해 독자 개발한 '웨이리(威利)'를 출시, 3년 만에 80% 시장 점유율을 차지했다. 2000년 링리(菱利)가 바통을 이어받아 장기간 경상용차 시장을 지배했다. 2022년 토요타 타운에이스(Town Ace)가 강세로 진입하며 링리의 20년 독점 지위를 깨뜨린 뒤에야 강제로 모델 체인지를 서두르게 되었다. 2024년 대대적인 개량을 거쳐 'J 스페이스(J Space)'라는 이름으로 재탄생했으며, 마력이 107마력으로 향상되고 최초로 레벨 2 자율주행 보조 시스템을 탑재했다."
 date: 2026-06-01
 category: 'Economy'
-tags: ['중화자동차', '상용차', '타이완 경제', '자동차 산업', '발재차']
+tags: ['중화자동차', '상용차', '대만 경제', '자동차 산업', '돈 버는 차']
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-05T00:25:08+08:00'
+translatedAt: '2026-12-17T01:44:56.132982+00:00'
 ---
 
 > **30초 개요:**

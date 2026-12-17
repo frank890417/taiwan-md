@@ -1,9 +1,9 @@
 ---
-title: 'HTC: 안드로이드 개척자에서 VR 전환의 길까지'
-description: '1997년 왕설홍(王雪紅)이 설립하여 세계 최초의 안드로이드 스마트폰을 제조하고 2011년 노키아를 추월했으나, 스마트폰 시장 실패 후 2015년 VR 분야로 전환하며 VIVE로 가상현실 산업을 재정의했다.'
+title: 'HTC: 안드로이드의 선구자에서 VR 전환까지의 여정'
+description: '1997년 왕쉐훙, 저우융밍, 주오훠투가 HTC(宏達電)를 설립했다. 회사 설립 당시 명칭은 High Tech Computer Corporation이었으며 2002년에 상장되었다. 초기에는 컴팩(Compaq), HP 등의 브랜드 제품인 Windows CE 기기를 위탁 생산했으며, 2006년에 자체 브랜드를 출시했다. 2008년 10월에는 T-Mobile을 통해 세계 최초의 안드로이드 스마트폰인 G1을 선보였다. 2011년 HTC는 전 세계적으로 4,300만 대를 출하하며 시장 점유율 8.8%로 세계 4위를 기록했고, 주가는 1,000 대만 달러를 돌파하며 시가총액은 NT$1조를 넘어섰다. 2015년에는 가상현실(VR) 분야로 전환하였으며, 2016년 4월 HTC VIVE를 출시하며 Oculus, PlayStation VR과 함께 3대 VR 플랫폼으로 자리 잡았다. 2024년 주당순이익은 NT$7.21로 시장 예상치를 크게 상회했다.'
 date: 2026-03-20
 category: 'Economy'
-tags: ['경제', '기업', '기술업', 'VR', '스마트폰', '혁신']
+tags: ['경제', '기업', 'IT 산업', 'VR', '스마트폰', '혁신']
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 9
@@ -11,10 +11,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-16T11:57:26+08:00'
+translatedAt: '2026-12-17T01:20:51.433623+00:00'
 ---
 
 > **30초 요약**
