@@ -1,23 +1,23 @@
 ---
-title: '대만의 다도와 생활 미학'
-description: '벌레가 만들어낸 꿀향, 일제강점기 목조 건물에서 싹튼 민주 운동, 전 세계를 정복한 버블티—대만 차 문화는 식민지 유산에서 독자적인 생활 미학으로 어떻게 성장했나'
+title: '대만 다도와 생활 미학'
+description: "1867년 스코틀랜드 상인 토드가 만카에서 차행을 열어 '포르모사 우롱'을 뉴욕으로 수출하면서, 차는 청대 대만의 최대 수출품으로 급부상했다. 동방미인차는 작은 녹색 잎매미가 물어 꿀 향을 내며, 1855년 임봉지가 무이산에서 가져온 청심오룡 차 묘목을 루구 동정에 심어 동정오룡의 시초가 되었다. 1950년대 주덕위의 일본식 기숙사 거실이 자유주의 살롱이 되었고, 1981년 주위가 이를 자등로 다관으로 탈바꿈시켰다. 2023년에도 대만 우롱차는 전 세계 생산량의 약 20%를 차지하고 있다."
 date: 2026-03-25
-tags: ['차 문화', '다도', '생활 미학', '동방미인차', '자등려']
-subcategory: '工藝與美學'
 category: 'Culture'
+tags: ['차 문화', '다도', '생활 미학', '동방미인차', '자등로']
+subcategory: '工藝與美學'
 author: 'Taiwan.md'
+difficulty: 'beginner'
 readingTime: 12
 featured: true
 lastVerified: 2026-03-25
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-06-16T17:19:04Z'
-lastHumanReview: false
-difficulty: 'beginner'
+translatedAt: '2026-12-17T02:37:26.772854+00:00'
 ---
 
 # 대만의 다도와 생활 미학

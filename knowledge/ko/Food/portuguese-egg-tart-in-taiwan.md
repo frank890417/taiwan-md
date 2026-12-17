@@ -1,9 +1,9 @@
 ---
-title: "에그타르트: 마카오 수도원에서 타이완 '군집열광'까지의 집단 기억"
-description: "1998년 한 차례 폭등과 급락을 겪은 '에그타르트 사태'는 타이완 사회의 '군집열광(一窩蜂)' 소비 행태를 정의했을 뿐만 아니라, KFC가 타이완에서 '치킨에 밀린 에그타르트 가게'로 변모하게 만든 계기가 되었다."
+title: "에그타르트: 마카오 수도원에서 대만의 '떼 지어 몰려드는' 집단 기억까지"
+description: "1989년 영국인 앤드류는 마카오 콜로안에서 앤드류 베이커리를 설립하여 포르투갈식 레시피를 개량했으며, 이는 1998년 대만 내 포르투갈식 에그타르트 열풍의 시초가 되었습니다. 1998년 타이베이 다롄루에서는 뜨거운 태양 아래 사람들이 두 시간씩 줄을 서는 진풍경이 벌어졌고, 대만 전역에 에그타르트 가게들이 우후죽순 생겨났으나 1년도 채 되지 않아 수백 개의 가게가 연이어 폐업하며 '에그타르트 효과'라는 용어를 남겼습니다. 1998년 이전까지 대만 KFC 메뉴에는 에그타르트가 없었으나, 이후 뜻밖에도 시장의 수요를 이어받게 되었습니다. 2024년 대만에서는 다시 한번 '꽃 모양'의 방사형 크로플 에그타르트 열풍이 일고 있습니다."
 date: 2026-06-01
 category: 'Food'
-tags: ['에그타르트', '에그타르트효과', 'KFC', '타이완미식', '소비심리']
+tags: ['에그타르트', '에그타르트 효과', 'KFC', '대만 미식', '소비 심리']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-17T06:43:36+08:00'
+translatedAt: '2026-12-17T02:33:36.009205+00:00'
 ---
 
 > **30초 요약:**
