@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T05:06:23+08:00",
-    "zhCommitHead": "69d427820c",
+    "lastUpdated": "2026-12-18T05:14:55+08:00",
+    "zhCommitHead": "59d764303d",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1275,
-        "stale": 3,
+        "fresh": 1274,
+        "stale": 4,
         "metadata_stale": 25,
         "missing": 152,
         "orphan": 0
@@ -29,79 +29,79 @@
       "ja": {
         "total_zh": 1455,
         "fresh": 1227,
-        "stale": 4,
+        "stale": 5,
         "metadata_stale": 70,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1257,
-        "stale": 5,
+        "fresh": 1256,
+        "stale": 6,
         "metadata_stale": 42,
         "missing": 151,
         "orphan": 0
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1271,
-        "stale": 9,
+        "fresh": 1270,
+        "stale": 10,
         "metadata_stale": 23,
         "missing": 152,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1270,
-        "stale": 5,
+        "fresh": 1269,
+        "stale": 6,
         "metadata_stale": 28,
         "missing": 152,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1244,
-        "stale": 11,
+        "fresh": 1243,
+        "stale": 12,
         "metadata_stale": 46,
         "missing": 154,
         "orphan": 0
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1217,
-        "stale": 10,
+        "fresh": 1216,
+        "stale": 11,
         "metadata_stale": 74,
         "missing": 154,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1262,
-        "stale": 4,
+        "fresh": 1261,
+        "stale": 5,
         "metadata_stale": 36,
         "missing": 153,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1214,
-        "stale": 23,
+        "fresh": 1213,
+        "stale": 24,
         "metadata_stale": 64,
         "missing": 154,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1251,
-        "stale": 7,
+        "fresh": 1250,
+        "stale": 8,
         "metadata_stale": 45,
         "missing": 152,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1252,
-        "stale": 5,
+        "fresh": 1251,
+        "stale": 6,
         "metadata_stale": 42,
         "missing": 156,
         "orphan": 0
@@ -109,9 +109,9 @@
       "de": {
         "total_zh": 1455,
         "fresh": 1169,
-        "stale": 29,
+        "stale": 30,
         "metadata_stale": 103,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       }
     },
@@ -1818,8 +1818,8 @@
           "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
           "sourceBodyHash": "sha256:0984083117a0fdab",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "867b6ae2",
+          "translationLastModified": "2026-12-18T05:06:24+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 26803,
@@ -1878,7 +1878,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Music/nakasi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
+          "sourceBodyHash": "sha256:0984083117a0fdab",
+          "translatedAt": "2026-12-18T00:49:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 27450,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -47688,7 +47701,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Art/budaixi-dialogue-industry.md",
+          "translatedFrom": "Art/布袋戲口白與產業.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:724eba6353ba61e9",
+          "sourceBodyHash": "sha256:c3165fe50a71279a",
+          "translatedAt": "2026-12-18T00:49:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 25758,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -61159,8 +61185,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:21+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "867b6ae2",
+          "translationLastModified": "2026-12-18T05:06:24+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 34066,
@@ -123159,10 +123185,10 @@
     },
     "People/裴洛西.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:aa1941dd5bf2ff1d",
-        "bodyHash": "sha256:e75f741b330436eb"
+        "lastCommit": "fd142032",
+        "lastModified": "2026-12-18T01:18:06+08:00",
+        "contentHash": "sha256:96d9d8b5460d9630",
+        "bodyHash": "sha256:d261f22c04fa9d24"
       },
       "translations": {
         "en": {
@@ -129919,10 +129945,10 @@
     },
     "People/柏楊.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:df4d931a82d94904",
-        "bodyHash": "sha256:eb8ab8c797766554"
+        "lastCommit": "77167aaf",
+        "lastModified": "2026-12-18T02:50:51+08:00",
+        "contentHash": "sha256:20f2edc25cd095f5",
+        "bodyHash": "sha256:e06fbcc4b43e05b7"
       },
       "translations": {
         "en": {
@@ -146571,10 +146597,10 @@
     },
     "People/謝長廷.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:8376c8d3fd9d7477",
-        "bodyHash": "sha256:c0417b3f94a56017"
+        "lastCommit": "fd142032",
+        "lastModified": "2026-12-18T01:18:06+08:00",
+        "contentHash": "sha256:37f60d1dec31a317",
+        "bodyHash": "sha256:c23a8cc84026401d"
       },
       "translations": {
         "en": {
@@ -200129,10 +200155,10 @@
     },
     "History/綠島監獄.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:63c92f0dce6f2dff",
-        "bodyHash": "sha256:cad7f5c77e571b29"
+        "lastCommit": "425ed2f9",
+        "lastModified": "2026-12-18T02:43:50+08:00",
+        "contentHash": "sha256:360d500e46b23408",
+        "bodyHash": "sha256:e0b11c2ce820011a"
       },
       "translations": {
         "en": {
@@ -200148,8 +200174,10 @@
           "footnoteDefs": 24,
           "bytes": 21729,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/History/green-island-prison.md",
@@ -200164,8 +200192,10 @@
           "footnoteDefs": 24,
           "bytes": 22068,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/History/green-island-prison.md",
@@ -200180,8 +200210,10 @@
           "footnoteDefs": 24,
           "bytes": 21007,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/History/green-island-prison.md",
@@ -200196,8 +200228,10 @@
           "footnoteDefs": 24,
           "bytes": 23836,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/History/green-island-prison.md",
@@ -200212,8 +200246,10 @@
           "footnoteDefs": 24,
           "bytes": 24220,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/History/green-island-prison.md",
@@ -200228,8 +200264,10 @@
           "footnoteDefs": 24,
           "bytes": 27423,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/History/green-island-prison.md",
@@ -200244,8 +200282,10 @@
           "footnoteDefs": 24,
           "bytes": 21723,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/History/green-island-prison.md",
@@ -200260,8 +200300,10 @@
           "footnoteDefs": 24,
           "bytes": 23479,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/History/green-island-prison.md",
@@ -200276,8 +200318,10 @@
           "footnoteDefs": 24,
           "bytes": 40740,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/History/green-island-prison.md",
@@ -200292,8 +200336,10 @@
           "footnoteDefs": 24,
           "bytes": 28352,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/History/green-island-prison.md",
@@ -200308,8 +200354,10 @@
           "footnoteDefs": 24,
           "bytes": 36973,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/History/green-island-prison.md",
@@ -200324,8 +200372,10 @@
           "footnoteDefs": 24,
           "bytes": 22159,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
