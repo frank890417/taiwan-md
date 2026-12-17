@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T03:35:11+08:00",
-    "zhCommitHead": "837911d78f",
+    "lastUpdated": "2026-12-18T03:39:49+08:00",
+    "zhCommitHead": "ba512ca85b",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -44,10 +44,10 @@
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1270,
+        "fresh": 1271,
         "stale": 9,
         "metadata_stale": 23,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "fr": {
@@ -33597,8 +33597,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ba512ca8",
+          "translationLastModified": "2026-12-18T03:35:11+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35812,
@@ -61104,7 +61104,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:24+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 33745,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -84517,8 +84530,8 @@
           "sourceContentHash": "sha256:5443f5407cdebdb8",
           "sourceBodyHash": "sha256:70e1d7c510392207",
           "translatedAt": "2026-12-18T00:49:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ba512ca8",
+          "translationLastModified": "2026-12-18T03:35:11+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 48298,
