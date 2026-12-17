@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T05:14:55+08:00",
-    "zhCommitHead": "59d764303d",
+    "lastUpdated": "2026-12-18T05:47:54+08:00",
+    "zhCommitHead": "95790aa8c1",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1256,
+        "fresh": 1257,
         "stale": 6,
         "metadata_stale": 42,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "es": {
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1269,
+        "fresh": 1270,
         "stale": 6,
         "metadata_stale": 28,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "vi": {
@@ -76,42 +76,42 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 5,
         "metadata_stale": 36,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1213,
+        "fresh": 1214,
         "stale": 24,
         "metadata_stale": 64,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 8,
         "metadata_stale": 45,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1251,
+        "fresh": 1252,
         "stale": 6,
         "metadata_stale": 42,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1169,
+        "fresh": 1170,
         "stale": 30,
         "metadata_stale": 103,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       }
     },
@@ -1837,8 +1837,8 @@
           "sourceContentHash": "sha256:27ba4d0f1f8da7bd",
           "sourceBodyHash": "sha256:0984083117a0fdab",
           "translatedAt": "2026-12-18T00:49:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fb14cd48",
+          "translationLastModified": "2026-12-18T05:14:55+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 30559,
@@ -25555,13 +25555,39 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 21808,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:27+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 30715,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -25570,19 +25596,84 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:36+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 29163,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:38+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 62834,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:41+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 41096,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:44+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 46162,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/early-postwar-economic-crisis.md",
+          "translatedFrom": "Economy/戰後初期的經濟危機.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:29efa0ee29067670",
+          "sourceBodyHash": "sha256:1a4b3c611b11c015",
+          "translatedAt": "2026-12-18T00:49:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 5,
+          "bytes": 30741,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -61217,8 +61308,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:27+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fb14cd48",
+          "translationLastModified": "2026-12-18T05:14:55+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 33629,
