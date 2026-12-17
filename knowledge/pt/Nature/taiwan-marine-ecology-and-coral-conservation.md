@@ -1,16 +1,16 @@
 ---
-title: 'Ecologia Marinha e Conservação de Recifes de Coral em Taiwan'
-description: 'Taiwan, cercada pelo mar, possui uma rica ecologia marinha; da crise de branqueamento de recifes de coral à conservação de cetáceos, discute-se a eficácia da proteção dos parques nacionais marinhos e os desafios futuros'
+title: 'Ecossistema Marinho de Taiwan e Conservação de Recifes de Coral'
+description: 'As águas de Taiwan abrangem uma área de 170.000 km², registrando mais de 3.000 espécies de peixes e 32 espécies de cetáceos, com corais construtores de recifes distribuídos em 60 gêneros e 240 espécies. No verão de 2020, a temperatura da água manteve-se acima de 29°C, levando a uma taxa de branqueamento de coral de 90% em Wanlitong, Kenting; monitoramentos de longo prazo do Academia Sinica mostram que a cobertura de corais vivos diminuiu cerca de 50% nos últimos 30 anos. O governo estabeleceu quatro parques nacionais marinhos: Kenting, Atol de Dongsha, as quatro ilhas ao sul de Penghu e Taijiang; entre eles, o Atol de Dongsha mantém uma taxa de cobertura de coral vivo acima de 70%. A população de golfinhos-brancos de Taiwan conta com apenas cerca de 50 indivíduos, distribuídos ao longo da costa oeste, de Miaoli a Tainan.'
 date: 2026-03-20
 category: 'Nature'
 tags:
   [
-    'Ecologia Marinha',
-    'Conservação de Recifes de Coral',
-    'Conservação de Cetáceos',
-    'Parques Nacionais Marinhos',
-    'Áreas Marinhas Protegidas',
-    'Biodiversidade',
+    'ecossistema marinho',
+    'conservação de recifes de coral',
+    'conservação de cetáceos',
+    'parques nacionais marinhos',
+    'áreas marinhas protegidas',
+    'biodiversidade',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋生態與珊瑚礁保育.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:4e90c463d345a441'
 sourceBodyHash: 'sha256:668d74d853340086'
-translatedAt: '2026-11-04T19:33:25.400419+00:00'
+translatedAt: '2026-12-17T03:38:47.194647+00:00'
 ---
 
 # Ecologia Marinha e Conservação de Recifes de Coral em Taiwan

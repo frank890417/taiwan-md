@@ -1,10 +1,10 @@
 ---
-title: 'Incidente de Lin Shuangwen: como o Império Qing reaprendeu a governar Taiwan'
-description: "O Incidente de Lin Shuangwen, eclodido na região central no final de 1786, não foi apenas uma revolta popular que a corte Qing denominou 'pacificação', mas também forçou o império a alterar as políticas de portos, colonos militares e construção de fortalezas em Taiwan."
+title: 'Incidente de Lin Shuangwen: Como o Império Qing reaprendeu a governar Taiwan'
+description: "No final de 1786, Lin Shuangwen, de Dali Kui em Changhua, envolveu-se num conflito devido à repressão do governo contra a Sociedade Tiandihui. No início de 1787, ele capturou a cidade de Changhua, com o apoio simultâneo de Datian em Nanluzhuang. O governo Qing levou mais de um ano enviando tropas através do mar para finalmente capturar Lin Shuangwen vivo na primavera de 1788. Após o incidente, o Império Qing alterou a sua forma de governar Taiwan, expandindo os portos de travessia no norte, implementando o sistema de milícia agrícola (Tunding) e flexibilizando as regras para construção de muralhas; o 'Mapa da Campanha de Pacificação de Taiwan' retratou a guerra como uma vitória imperial, registrando também Jinniang, uma mulher indígena de Fengshan, como uma estrategista militar."
 date: 2026-08-20
 category: 'History'
 tags:
-  ['Lin Shuangwen', 'Período Qing', 'Revolta popular', 'Governança de Taiwan']
+  ['Lin Shuangwen', 'Período Qing', 'Rebelião civil', 'Governança de Taiwan']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'cc8c43d5f9'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:f71ad61008d61c9c'
 sourceBodyHash: 'sha256:c6270640e6c62260'
-translatedAt: '2026-12-05T23:53:34.049073+00:00'
+translatedAt: '2026-12-17T03:42:57.159284+00:00'
 ---
 
 > **Visão geral de 30 segundos:** No final de 1786, um conflito local em Daliyi, Changhua, expandiu-se para uma das maiores revoltas populares do período Qing em Taiwan. As ações de Lin Shuangwen, Zhuang Datian, Jinniang e outros forçaram a corte Qing a mobilizar tropas através de províncias e, após a guerra, a reorganizar portos de travessia, _tun-ding_ (soldados-agricultores) e políticas de fortificação. Este artigo não trata o evento apenas como «o exército Qing pacificou a rebelião», mas questiona como uma guerra mudou a forma como o império governava Taiwan.
