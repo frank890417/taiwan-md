@@ -1,22 +1,21 @@
 ---
-title: '국민정부(國民政府) 대만 이전과 전후 재건'
-description: '옌자간(嚴家淦)은 푸젠에서 걸어왔다. 1949년 국민정부의 대만 이전을 목격한 그의 시선으로 본 120만 군민의 대이동, 38년간의 계엄, 토지개혁 — 이 역사는 어떻게 대만을 바꿔 놓았는가?'
+title: '국민정부의 대만 이전과 전후 재건'
+description: '1949년 국공내전에서 패배한 중화민국 정부는 12월 7일 타이베이로 이전하였으며, 약 120만 명의 군인과 민간인이 정부와 함께 대만으로 건너왔습니다. 같은 해 5월에 선포된 계엄령은 38년 2개월 동안 지속되다가 1987년 장징궈에 의해 해제되었으며, 이 기간 약 14만 명이 정치 사건에 연루되었습니다. 정부는 동시에 삼칠오 감세(三七五減租), 공유지 방령 및 경자유전제를 추진하였고, 1949년 6월에는 화폐 개혁을 실시하여 신대만달러를 발행했습니다. 또한 1951년부터 1965년까지 미군의 원조로 14억 8,200만 달러를 지원받았으며, 군인 가족들을 위해 권촌(眷村)을 조성함으로써 인구, 농촌 및 경제 구조를 재편했습니다.'
 date: 2026-03-18
+category: 'History'
 tags:
   [
     '국민정부',
-    '정부 대만 이전',
+    '정부의 대만 이전',
     '전후 재건',
-    '1949',
+    '1949년',
     '국공내전',
-    '외성인 이주',
-    '옌자간',
+    '외성 이주민',
+    '엄가감',
     '계엄 시기',
   ]
 subcategory: '戰後與威權'
-category: 'History'
 author: 'Taiwan.md'
-readingTime: 18
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
@@ -24,11 +23,12 @@ image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-05-17T05:33:00Z'
+translatedAt: '2026-12-17T03:45:36.375453+00:00'
 ---
 
 # 국민정부(國民政府) 대만 이전과 전후 재건
