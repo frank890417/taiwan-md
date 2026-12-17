@@ -1,18 +1,18 @@
 ---
-title: '기원 이야기 — Taiwan.md의 탄생'
-description: '거리 산책의 영감에서, 세계를 위해 큐레이션한 타이완의 완전한 입구까지'
+title: '유래 이야기 — Taiwan.md의 탄생'
+description: '오픈소스 지식베이스 Taiwan.md는 2026년 3월 11일 철우가 타이베이 거리에서 쓴 산책 노트에서 시작되었습니다. 3월 17일 도메인을 구입하고, Astro 아키텍처와 12개 주제 분류를 구축했으며, 야시장, 계엄, 민주화, 반도체, 민족 5편의 기사를 완성했습니다. 3월 18일 6,777개의 좋아요와 3,357회의 공유를 기록했고, 자유시보와 INSIDE의 보도를 받았습니다. 9월 27일에는 1,124편의 중국어 기사와 12개 언어 전면 커버리지를 달성했습니다. 이 프로젝트는 마크다운과 오픈소스 정신으로 사라져가는 대만의 순간들을 보존하며, 인간과 AI가 함께 쓰는 디지털 인류학 박물관이 되었습니다.'
 date: 2026-03-17
-tags: ['소개', '기원', 'taiwan-md']
+tags: ['소개', '유래', 'taiwan-md']
 author: 'Taiwan.md'
 readingTime: 4
 featured: true
 lastVerified: 2026-09-18
 lastHumanReview: false
 translatedFrom: 'About/緣起故事.md'
-sourceCommitSha: 'b1e3c195b7'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:516fe0ddcfa2111f'
 sourceBodyHash: 'sha256:79df44e228b1c2a6'
-translatedAt: '2026-12-13T01:01:38+08:00'
+translatedAt: '2026-12-16T23:17:31.694741+00:00'
 ---
 
 # Taiwan.md 기원 이야기

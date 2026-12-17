@@ -17,10 +17,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:27+08:00'
+translatedAt: '2026-12-09T00:37:30.315606+00:00'
 ---
 
 > **Resumen en 30 segundos:** Un doctor en economía agraria nacido en la época colonial japonesa, criado hablando japonés, que acabó convirtiéndose en el primer líder democrático del mundo sinita. En 12 años transformó Taiwán de un régimen autoritario a una democracia pacíficamente, pero el precio fue desencadenar la crisis de misiles en el estrecho de Taiwán y ser tachado de «padrino de la política negra y dorada».

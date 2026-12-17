@@ -17,10 +17,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:32+08:00'
+translatedAt: '2026-12-09T00:35:12.984402+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Um homem nascido no período colonial japonês, criado a falar japonês, doutor em economia agrícola, que se tornou o primeiro líder democrático do mundo sinófono. Ele usou 12 anos para transformar Taiwan de um regime autoritário para uma democracia de forma pacífica, mas o preço foi desencadear a crise de mísseis no Estreito de Taiwan e ser rotulado de "padrinho da política de dinheiro sujo".

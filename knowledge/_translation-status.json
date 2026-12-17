@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-17T08:56:36+08:00",
-    "zhCommitHead": "a0aa1e7337",
+    "lastUpdated": "2026-12-17T08:57:02+08:00",
+    "zhCommitHead": "a982272863",
     "totalZh": 1311,
     "activeLanguages": [
       "en",
@@ -19990,7 +19990,7 @@
           "translationLastModified": "",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 28964,
+          "bytes": 28969,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -30680,8 +30680,8 @@
           "sourceContentHash": "sha256:496f4a9f790f5602",
           "sourceBodyHash": "sha256:c70ae774b0edc421",
           "translatedAt": "2026-12-16T23:12:27.213860+00:00",
-          "translationLastCommit": "9829d261",
-          "translationLastModified": "2026-11-06T14:09:12+08:00",
+          "translationLastCommit": "a9822728",
+          "translationLastModified": "2026-12-17T08:56:36+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 16012,
@@ -48149,8 +48149,8 @@
           "sourceContentHash": "sha256:3041eabbe02feebf",
           "sourceBodyHash": "sha256:71f7a0b38a49387b",
           "translatedAt": "2026-12-16T23:22:30.249010+00:00",
-          "translationLastCommit": "81050a54",
-          "translationLastModified": "2026-12-12T01:22:02+08:00",
+          "translationLastCommit": "a9822728",
+          "translationLastModified": "2026-12-17T08:56:36+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 13547,
@@ -125641,7 +125641,7 @@
           "translationLastModified": "",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 30786,
+          "bytes": 30787,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -146439,7 +146439,7 @@
           "translationLastModified": "",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 29464,
+          "bytes": 29477,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -146519,7 +146519,7 @@
           "translationLastModified": "",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 32469,
+          "bytes": 32480,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -212230,8 +212230,8 @@
           "sourceContentHash": "sha256:a825535e058db34c",
           "sourceBodyHash": "sha256:6d1c9d9b4f9dd53e",
           "translatedAt": "2026-12-16T23:10:44.618802+00:00",
-          "translationLastCommit": "4c29e81d",
-          "translationLastModified": "2026-09-20T09:02:12+08:00",
+          "translationLastCommit": "a9822728",
+          "translationLastModified": "2026-12-17T08:56:36+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 15396,

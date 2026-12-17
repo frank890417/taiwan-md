@@ -17,10 +17,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: 'be13f04522'
+sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:b7406ab07a0d09c2'
 sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:28+08:00'
+translatedAt: '2026-12-09T00:37:34.615041+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Un homme né sous la colonisation japonaise, élevé en japonais, devenu docteur en économie agricole, qui finit par devenir le premier dirigeant démocratique du monde sinophone. En 12 ans, il a fait passer Taïwan d'un régime autoritaire à la démocratie sans effusion de sang, mais au prix de la crise des missiles dans le détroit de Taïwan et de l'étiquette de « parrain de la politique argent-sale ».

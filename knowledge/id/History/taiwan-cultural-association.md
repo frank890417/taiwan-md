@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/臺灣文化協會.md'
-sourceCommitSha: '00d241c752'
-sourceContentHash: 'sha256:0e3b7d81be6ff6b7'
-sourceBodyHash: 'sha256:fc81ea10752b3295'
-translatedAt: '2026-12-13T09:10:14+08:00'
+sourceCommitSha: 'c99ab425ff'
+sourceContentHash: 'sha256:8869f7703822764e'
+sourceBodyHash: 'sha256:5d310177c603136c'
+translatedAt: '2026-12-14T23:29:53.298292+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Asosiasi Budaya Taiwan didirikan pada 17 Oktober 1921 di Sekolah Perempuan Jingxiu, Dadaocheng, Taipei, dengan 1.032 anggota, Lin Hsien-tang sebagai Ketua Umum, Chiang Wei-shui sebagai Sekretaris Eksekutif. Ia menggunakan pidato budaya, komunitas baca koran, sekolah musim panas, drama budaya, dan _Taiwan Minpao_ untuk pencerahan; 1923 hingga 1926 total 798 pidato, statistik resmi penonton hampir 300.000 orang-kali. Sekitar 1927 terjadi perpecahan, kanan mendirikan Partai Rakyat Taiwan, kiri menguasai Asosiasi Budaya Baru menuju gerakan buruh tani, 1931 organisasi runtuh. Ia hanya hidup sepuluh tahun, namun menyerahkan bahasa otonomi dan bahasa kelas secara bersamaan kepada masyarakat Taiwan. [^1][^3]
@@ -62,11 +62,11 @@ _1925 Tim Pidato Asosiasi Budaya Taiwan difoto di depan Kantor Distribusi *Taiwa
 
 ## Catatan Klinis Menulis Taiwan sebagai Seorang Pasien
 
-Enam minggu setelah didirikan, 28 November 1921, _Buletin Asosiasi Budaya Taiwan_ edisi pertama diterbitkan, memuat "Catatan Klinis" karya Chiang Wei-shui, ditandatangani 30 November di akhir naskah. Ia menggunakan format rekam medis dokter menulis Taiwan, diagnosis: "anak bodoh budaya dunia", penyebab: "kurang gizi intelektual", resep: "pendidikan sekolah formal, pendidikan tambahan, taman kanak-kanak, perpustakaan, komunitas baca koran, semuanya dosis maksimum, dua puluh tahun bisa sembuh total". [^13]
+Enam minggu setelah didirikan, pada 28 November 1921, _Buletin Asosiasi Budaya Taiwan_ edisi pertama diterbitkan, memuat «Catatan Klinis» karya Chiang Wei-shui, ditandatangani tanggal 30 November di akhir catatan tersebut. Ia menggunakan format rekam medis dokter untuk menulis Taiwan, diagnosisnya: anak dengan kecerdasan rendah dalam budaya dunia, penyebabnya: malnutrisi intelektual, resepnya: pendidikan sekolah formal, pendidikan tambahan, taman kanak-kanak, perpustakaan, ruang baca koran — semuanya dalam dosis maksimum, dapat disembuhkan sepenuhnya dalam dua puluh tahun.[^13]
 
-Catatan medis ini adalah cetak biru kerja Asosiasi. Komunitas baca koran didirikan di berbagai tempat, menyediakan koran pulau, Jepang, dan Tiongkok untuk dibaca masyarakat. Pertemuan belajar beruntun: Sejarah Umum Taiwan, Kesehatan Umum, Sejarah Barat, Ekonomi. Toko Buku Budaya mengimpor buku, Kelab Pusat mengumpulkan orang. Chiang Wei-shui 1920 mendahului mendirikan Perusahaan Budaya mengimpor buku Jepang dan Tiongkok, Asosiasi memperluas hal ini dari satu toko menjadi jaringan sepuluh pulau. [^1][^3]
+Rekam medis ini adalah cetak biru kerja Asosiasi Budaya. Ruang baca koran didirikan di berbagai tempat, menyediakan koran dari pulau ini, Jepang, dan Tiongkok untuk dibaca masyarakat. Seminar beruntun: Sejarah Umum Taiwan, Kesehatan Umum, Sejarah Barat dan Ekonomi. Toko Buku Budaya mengimpor buku, Klub Pusat mengumpulkan orang. Chiang Wei-shui pada 1920 mendahului mendirikan Perusahaan Budaya yang mengimpor buku dari Jepang dan Tiongkok, Asosiasi Budaya memperluas hal itu dari satu toko menjadi jaringan seluruh pulau.[^1][^3]
 
-> 📝 **Catatan Kurator**: "Catatan Klinis" paling sering dikutip adalah diagnosanya, paling jarum diperhatikan adalah resepnya seluruhnya fasilitas pendidikan. Asosiasi dari awal bukan hanya organisasi pidato, ia ingin membangun infrastruktur budaya publik yang tidak diberikan pemerintah kolonial kepada orang Taiwan: perpustakaan, komunitas baca koran, sekolah. Pidato hanya cara memasukkan orang ke dalam pintu.
+> 📝 **Catatan Kurator**: Bagian «Catatan Klinis» yang paling sering dikutip adalah diagnosisnya, sedangkan yang paling jarang diperhatikan adalah resepnya yang semuanya berupa fasilitas pendidikan. Asosiasi Budaya sejak awal bukan sekadar kelompok ceramah; yang ingin dibangunnya adalah infrastruktur budaya publik yang tidak diberikan pemerintah kolonial kepada orang Taiwan: perpustakaan, ruang baca koran, sekolah. Ceramah hanyalah cara untuk memasukkan orang ke dalam pintu.
 
 ## Delapan Ratus Pidato di Depan Kuil dan Bioskop
 
@@ -153,12 +153,12 @@ Warisan lain Asosiasi adalah metode. Adakan pidato, buat komunitas baca koran, b
 
 ## Bacaan Lanjutan
 
-- [Gerakan Petisi Pendirian Parlemen Taiwan](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — Roda politik yang berjalan beriringan dengan Asosiasi
-- [Taiwan Minpao](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — Sejarah koran organ Asosiasi
-- [Lin Hsien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — Jalur gentry Ketua Umum Asosiasi
-- [Membangunkan Jiwa Orang Taiwan](/history/喚醒台灣人的靈魂) — Sejarah sama sumbu lain: identitas "orang Taiwan" bagaimana diucapkan, dan siapa yang tertinggal
-- [Partai Rakyat Taiwan (1927)](/history/臺灣民眾黨（1927年）) — Partai kanan pasca perpecahan 1927, tidak berkaitan partai nama sama 2019
-- [Gerakan Sastra Baru Taiwan](/culture/台灣新文學運動) — Generasi penulis yang tumbuh di samping panggung pidato
+- [Gerakan Petisi Pendirian Parlemen Taiwan](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E8%AD%B0%E6%9C%83%E8%A8%AD%E7%BD%AE%E8%AB%8B%E9%A1%98%E9%81%8B%E5%8B%95/) — Roda politik berjalan beriringan dengan Asosiasi Budaya
+- [Taiwan Minpao](https://taiwan.md/history/%E8%87%BA%E7%81%A3%E6%B0%91%E5%A0%B1/) — Sejarah koran organ Asosiasi Budaya
+- [Lin Hsien-tang](https://taiwan.md/people/%E6%9E%97%E7%8D%BB%E5%A0%82/) — Jalur bangsawan ketua Asosiasi Budaya
+- [Membangunkan Jiwa Orang Taiwan](/id/history/awakening-taiwanese-identity-1920s) — Segmen sejarah yang sama ditulis dari sumbu lain: bagaimana identitas "orang Taiwan" diucapkan, dan siapa yang terlewat
+- [Partai Rakyat Taiwan (1927)](/id/history/taiwanese-peoples-party-1927) — Partai politik yang dibentuk aliran kanan pasca perpecahan 1927, tidak berkaitan dengan partai ber nama sama 2019
+- [Gerakan Sastra Baru Taiwan](/id/culture/taiwan-new-literature-movement) — Generasi penulis yang tumbuh di samping panggung pidato
 
 ## Sumber Gambar
 
