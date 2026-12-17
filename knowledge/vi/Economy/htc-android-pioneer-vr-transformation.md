@@ -1,16 +1,16 @@
 ---
-title: 'HTC: Hành trình từ người tiên phong Android đến sự chuyển đổi sang VR'
-description: 'Được thành lập bởi Vương Tuyết Hồng vào năm 1997, sản xuất chiếc điện thoại Android đầu tiên trên toàn cầu; giá cổ phiếu vượt ngàn đô vào năm 2011 và vượt Nokia. Sau thất bại trên thị trường smartphone, công ty chuyển sang lĩnh vực VR vào năm 2015 với VIVE để định nghĩa lại ngành thực tế ảo.'
+title: 'HTC: Từ người tiên phong Android đến hành trình chuyển đổi sang VR'
+description: 'Năm 1997, Vương Tuyết Hồng, Chu Vĩnh Minh và Trác Hỏa Thổ đã thành lập HTC (High Tech Computer Corporation). Công ty niêm yết vào năm 2002, giai đoạn đầu chuyên gia công các thiết bị Windows CE cho các thương hiệu như Compaq và HP, sau đó ra mắt thương hiệu riêng vào năm 2006. Tháng 10 năm 2008, HTC ra mắt G1 được phân phối bởi T-Mobile, trở thành chiếc điện thoại thông minh Android đầu tiên trên thế giới. Năm 2011, lượng xuất xưởng toàn cầu của HTC đạt 43 triệu chiếc với 8,8% thị phần, xếp thứ tư thế giới, giá cổ phiếu vượt ngưỡng 1.000 Đài tệ và vốn hóa thị trường vượt quá 1 nghìn tỷ NT$. Năm 2015, công ty chuyển hướng sang thực tế ảo, đến tháng 4 năm 2016 chính thức phát hành HTC VIVE, đứng cùng hàng ngũ với Oculus và PlayStation VR trong ba nền tảng VR lớn nhất. Năm 2024, thu nhập trên mỗi cổ phiếu đạt 7,21 NT$, vượt xa kỳ vọng của thị trường.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Kinh tế',
     'Doanh nghiệp',
-    'Công nghệ',
+    'Ngành công nghệ',
     'VR',
     'Điện thoại thông minh',
-    'Đổi mới',
+    'Đổi mới sáng tạo',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：宏達電.md'
-sourceCommitSha: '0df538d8c'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1e059fb4544621d1'
 sourceBodyHash: 'sha256:6bb6fbebdcab1fd8'
-translatedAt: '2026-09-20T00:52:41+08:00'
+translatedAt: '2026-12-17T01:36:35.371392+00:00'
 ---
 
 > **Tóm tắt trong 30 giây**

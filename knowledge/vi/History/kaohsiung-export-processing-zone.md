@@ -1,15 +1,15 @@
 ---
-title: 'Khu xử lý xuất khẩu cao điểm: 72 hecta đất thử nghiệm công nghiệp gửi Đài Loan vào thế giới'
-description: 'Khu xử lý xuất khẩu cao điểm, thành lập năm 1966, nén khấu trừ thuế, cửa sổ đơn và đơn đặt hàng xuất khẩu vào một khu công nghiệp, nơi mà công nhân nữ, vốn đầu tư nưới ngoài và công nghệ cùng viết nên khởi đầu của toàn cầu hóa Đài Loan.'
+title: 'Khu Chế xuất Cao Hùng: 72 ha khu thí điểm công nghiệp đưa Đài Loan vươn ra thế giới'
+description: 'Vào ngày 3 tháng 12 năm 1966, Khu Chế xuất đầu tiên của Đài Loan (cũng được tư liệu của Viện Hành chính gọi là khu chế xuất đầu tiên trên toàn cầu) đã được thành lập tại Tiền Trấn, Cao Hùng. Với diện tích 72 ha, khu vực này thu hút vốn đầu tư nước ngoài thông qua cơ chế một cửa, miễn thuế và hệ thống cảng biển, đạt mức bão hòa chỉ trong vòng hai năm và tạo việc làm cho hơn 20.000 người. Tính đến tháng 6 năm 1976, ba khu chế xuất đã có 292 doanh nghiệp xuất khẩu với tổng vốn đầu tư khoảng 186,55 triệu USD, kim ngạch xuất khẩu vượt quá 2,2 tỷ USD và hiện diện tại 92 quốc gia. Sau năm 1986, khu vực này dần chuyển hướng sang ngành điện tử công nghệ cao và logistics toàn cầu, đến năm 2021 chính thức đổi tên thành Khu Công nghiệp Công nghệ Tiền Trấn.'
 date: 2026-08-16
 category: 'History'
 tags:
   [
-    'Khu xử lý xuất khẩu cao điểm',
-    'Khu công nghiệp truyền thống tiền chất',
-    'Phép màu kinh tế Đài Loan',
+    'Khu Chế xuất Cao Hùng',
+    'Khu Công nghiệp Công nghệ Tiền Trấn',
+    'Kỳ tích kinh tế Đài Loan',
     'Lao động nữ',
-    'Hướng xuất khẩu',
+    'Hướng về xuất khẩu',
     'Chuyển đổi công nghiệp',
   ]
 subcategory: '經濟發展史'
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-04T16:00:04.089771+00:00'
+translatedAt: '2026-12-17T02:15:31.831759+00:00'
 ---
 
 > **30 giây tổng quan:** Ngày 3 tháng 12 năm 1966, Tiền Trấn, Cao Hùng xuất hiện khu xử lý xuất khẩu đầu tiên của Đài Loan, cũng là khu xử lý xuất khẩu đầu tiên trên thế giới theo tư liệu của Hành chính viện. Nó gộp chung chức năng của khu công nghiệp, khu miễn thuế và khu tự do thương mại, thông qua cửa duy nhất, ưu đãi thuế và cảng biển, tập trung vốn đầu tư nước ngoài, nguyên liệu, nhà máy và đơn hàng xuất khẩu tại cùng một nơi. Chỉ sau hai năm, khu vực đã vượt quá kế hoạch ban đầu và thu hút hơn hai vạn người làm việc.[^1]

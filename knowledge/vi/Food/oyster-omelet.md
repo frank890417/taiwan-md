@@ -1,37 +1,37 @@
 ---
-title: 'Oyster Omelet: Lịch Sử Biến Đổi Vị Giác Từ Nghèo Đến Món Ăn Nổi Tiếng Của Quốc Gia'
-description: "Một món ăn nhỏ xuất phát từ thiếu thốn, làm sao từ thời kỳ Zheng Chengngong 'đánh trống' biến thành món ăn nổi tiếng tại Đài Loan và nước ngoài, với bí mật vị giác của bột nghệ và nước chấm ẩn sau đó."
+title: 'Oa tử chiên: Lịch sử tiến hóa từ món ăn nghèo khó đến ẩm thực quốc dân'
+description: 'Truyền thuyết về nguồn gốc của món Oa tử chiên (hàu chiên bột) có thể bắt nguồn từ năm 1661, khi Trịnh Thành Công bao vây thành Zeeland; do thiếu hụt lương thực, người ta đã dùng bột khoai lang trộn với hàu chiên thành "chiên chùy" để thay thế lương thực. Sau khi họ Trịnh cai trị Đài Loan, hàu đã được đưa vào danh mục thuế thu, gọi là "hào thuế". Phần bột được pha trộn theo tỷ lệ khoảng 1:2 giữa bột khoai lang và bột năng; miền Bắc thường dùng cải thìa, trong khi Tainan vẫn kiên trì sử dụng giá đỗ. Một đại diện giao thoa thú vị là snack hàu chiên Huayuan ra mắt năm 1986, đã bán chạy suốt 40 năm với doanh số hàng năm có thể đạt 120 triệu gói, và mức cao nhất trong một tháng vượt quá 10 triệu gói.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'Oyster Omelet',
-    'Đài Loan - Món ăn nhỏ',
+    'Oa tử chiên',
+    'Ẩm thực đường phố Đài Loan',
     'Lịch sử',
-    'Món ăn',
+    'Ẩm thực',
     'Văn hóa',
-    'Zheng Chengngong',
-    'Nước bột',
-    'Nước chấm',
-    'Kinh tế rau củ',
+    'Trịnh Thành Công',
+    'Bột sệt',
+    'Nước sốt',
+    'Snack khoai tây Huayuan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-05T00:52:56.382565+00:00'
+translatedAt: '2026-12-17T01:29:17.733473+00:00'
 ---
 
 > **Tóm tắt 30 giây**

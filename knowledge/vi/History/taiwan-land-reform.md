@@ -1,11 +1,11 @@
 ---
-title: 'Cải cách đất đai Đài Loan: Nông dân nhận đất, đất của địa chủ lại biến thành một dạng vốn khác'
-description: 'Cải cách đất đai ba giai đoạn thập niên 1950 biến nông dân thuê thành nông dân tự canh, đồng thời đưa tranh chấp bồi thường địa chủ, đất công hữu và mâu thuẫn vốn nông nghiệp chuyển sang công nghiệp vào điểm khởi đầu của sự khởi vọt kinh tế Đài Loan.'
+title: 'Cải cách ruộng đất tại Đài Loan: Nông dân có được đất đai, còn đất của địa chủ lại biến thành một loại tư bản khác'
+description: 'Cuộc cải cách ruộng đất vào thập niên 1950 bao gồm ba giai đoạn liên tiếp: Năm 1949, chính sách Giảm tô Ba bảy lăm (37.5%) quy định mức trần tiền thuê đất là 37,5% sản lượng thu hoạch; từ năm 1951 bắt đầu thực hiện việc phát ruộng công; và đến năm 1953 đẩy mạnh chương trình Người cày có ruộng. Tỷ lệ hộ gia đình tá điền đã giảm từ khoảng 38,7% năm 1948 xuống còn 12,61% vào năm 1965; sản lượng gạo lứt từ năm 1948 đến năm 1952 tăng khoảng 47%. Việc phát ruộng công tính đến năm 1964 đã giúp khoảng 233.531 hộ tá điền có được 108.881,3 ha đất nông nghiệp; chương trình Người cày có ruộng đã trưng thu khoảng 139.249,5 ha đất thuê mướn để bán lại cho 194.823 hộ tá điền, trong khi các địa chủ nhận được trái phiếu đất đai và cổ phiếu doanh nghiệp nhà nước để bồi thường.'
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
 tags:
-  ['Cải cách đất đai', 'Canh tác giả có ruộng', 'Nông thôn', 'Ký tích kinh tế']
+  ['Cải cách ruộng đất', 'Người cày có ruộng', 'Nông thôn', 'Kỳ tích kinh tế']
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-14
@@ -13,10 +13,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-14T00:53:30+08:00'
+translatedAt: '2026-12-17T01:18:44.956275+00:00'
 ---
 
 # Cải cách đất đai Đài Loan: Nông dân nhận đất, đất của địa chủ lại biến thành một dạng vốn khác

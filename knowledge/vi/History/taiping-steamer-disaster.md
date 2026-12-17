@@ -1,15 +1,15 @@
 ---
-title: 'Tàu tàn phá: Trước khi tới Đài Bắc, Đài Loan đã nhận được một khu nghĩa không tên'
-description: 'Năm 1949, tàu Tàu Phong đi từ Thượng Hải về Đài Bắc, chìm ở vùng biển Trùng Sơn; những gì nó để lại không chỉ là thảm họa hàng hải mà còn là câu hỏi về việc người nhập cư đến, ký ức gia đình và kỷ niệm công cộng như thế nào được đặt xuống tại Đài Loan.'
+title: 'Tai Ping Lun: Trước khi cập bến Keelung, Đài Loan đã nhận được một ngôi mộ không tên'
+description: 'Vào ngày 27 tháng 1 năm 1949, tàu Tai Ping Lun khởi hành từ Thượng Hải đi Keelung, sau đó va chạm với tàu Jian Yuan gần quần đảo Chu Sơn vào đêm khuya. Hồ sơ chính thức của thành phố Keelung ghi nhận có 932 người tử nạn và chỉ hơn 50 người sống sót. Năm 1950, Ủy ban hậu sự của gia đình các nạn nhân đã dựng bia tưởng niệm tại điểm cuối hành trình, tấm bia sau đó được đưa vào khu doanh trại quân đội; năm 2017, thành phố Keelung thúc đẩy việc phủ xanh cảnh quan xung quanh, đến tháng 3 năm 2018 khi công viên bỏ túi hoàn thành, đài tưởng niệm mới rời khỏi khu quân sự để mở cửa cho công chúng. Năm 2014, bộ phim "Tai Ping Lun" của đạo diễn Ngô Vũ Sâm công chiếu đã đưa sự kiện này trở lại tầm nhìn của công chúng.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    'Tàu Tàu Phong',
-    'Đài Bắc',
-    'lịch sử nhập cư',
-    'thảm họa hàng hải',
-    'Đài Loan sau chiến tranh',
+    'Tai Ping Lun',
+    'Keelung',
+    'Lịch sử di cư',
+    'Tai nạn hàng hải',
+    'Đài Loan hậu chiến',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-15T06:51:28+08:00'
+translatedAt: '2026-12-17T01:13:15.204263+00:00'
 ---
 
 Ngày 27 tháng 1 năm 1949, tàu Tàu Phong đi từ Thượng Hải về Đài Bắc. Trong cùng một ngày đêm, nó va chạm với tàu Kiến Nguyên ở gần vịnh Trùng Sơn. Ghi chép chính thức của thành phố Đài Bắc ghi nhận 932 người thiệt mạng, chỉ có hơn 50 người sống sót.[^1]

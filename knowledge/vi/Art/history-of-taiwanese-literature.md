@@ -1,18 +1,18 @@
 ---
 title: 'Lịch sử văn học Đài Loan'
-description: 'Từ câu hỏi mỉa mai "Đài Loan có văn học không?" đến chiến thắng quốc tế đầu tiên của Dương Quỳnh năm 1934, từ những hạn chế về ngôn ngữ đến sự phục hưng của nhiều tiếng nói — một bộ sử thi bốn trăm năm về tiếng nói tìm kiếm chữ, chữ tìm kiếm quê hương'
+description: 'Năm 1934, tác phẩm "Tống báo khôi" của Dương Khuê đã giành giải Nhì tại tạp chí "Phê bình Văn học" ở Tokyo (giải Nhất để trống), đánh dấu lần đầu tiên một nhà văn gốc Đài đạt giải thưởng tại văn đàn Nhật Bản. Trong thời kỳ Nhật thuộc, cuộc tranh luận giữa văn học mới và cũ đã bùng nổ vào những năm 1920; Lại Hòa được tôn vinh là "Cha đẻ của văn học mới Đài Loan" với các tác phẩm tiểu thuyết bạch thoại như "Đấu náo nhiệt". Năm 1977, cuộc tranh luận về văn học hương thổ đã gây ra cơn bão chính trị lớn nhất trong giới văn chương; năm 1987, cùng năm dỡ bỏ thiết quân luật, cuốn "Đài Loan văn học sử cương" của Diệp Thạch Thao được xuất bản, góp phần khẳng định vị thế cho văn học Đài Loan. Mạng lưới Văn học Đài Loan hiện đang lưu trữ thông tin của hơn 2.500 nhà văn.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
-    'văn học',
-    'lịch sử',
-    'văn hóa',
-    'Lại Hoà',
+    'Văn học',
+    'Lịch sử',
+    'Văn hóa',
+    'Lại Hòa',
     'Bạch Tiên Dũng',
-    'văn học dân tộc',
-    'văn học đất đai',
-    'tranh luận văn học',
+    'Văn học bản địa',
+    'Văn học hương thổ',
+    'Tranh luận văn học',
   ]
 subcategory: '文學'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-15T05:06:50.231028+00:00'
+translatedAt: '2026-12-17T01:10:20.462151+00:00'
 ---
 
 # Lịch sử văn học Đài Loan

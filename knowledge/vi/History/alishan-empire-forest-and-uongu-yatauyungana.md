@@ -1,18 +1,18 @@
 ---
-title: 'Alishan: Những cánh rừng của đế quốc và nói với Uongu Yatauyungana'
-description: 'Vào ngày 17 tháng 4 năm 1954, lãnh đạo sắc sảo của bản tộc Tsou Uongu Yatauyungana bị bắn chết tại nhà tù Án Hố. Đài Loan, một dãy núi được coi là điểm du lịch hấp dẫn, thực chất là một cánh núi đã bị hai đế quốc chỉnh sửa lại qua bao năm.'
+title: 'Alishan: Lâm trường của đế quốc và ngọn núi của Gao Yi-sheng'
+description: 'Năm 1919, nhà lâm học người Nhật Kawai Tetsutaro trở lại Alishan, chứng kiến những cây bách nghìn năm bị khai thác cạn kiệt, đã viết nên bài thơ hối lỗi và đặt tên cho vùng đất này là "Miên Nguyệt". Trong thời kỳ Nhật thuộc, ba lâm trường quan doanh lớn gồm Alishan, Taipingshan và Baxianshan đã khai thác 18.432 ha rừng từ năm 1912 đến 1945; sau chiến tranh, từ năm 1946 đến 1990, diện tích khai thác lên tới hơn 340.000 ha, gấp 6,7 lần thời kỳ Nhật thuộc. Ngày 17 tháng 4 năm 1954, Gao Yi-sheng, một trí thức người Tsou và là hương trưởng đầu tiên của hương Alishan, đã bị xử bắn tại pháp trường Ankhang. Vào ngày 17 tháng 4 năm 2021, Đài tưởng niệm các nạn nhân là người bản địa trong thời kỳ Khủng bố Trắng đã được khánh thành tại Alishan.'
 date: 2026-04-05
 category: 'History'
 tags:
   [
     'Alishan',
-    'Uongu Yatauyungana',
-    'bản tộc Tsou',
-    'người dân bản địa',
-    'bạo lực trắng',
-    'thời kỳ đế quốc Nhật Bản',
-    'đường sắt rừng',
-    'Hồi Hàn Tài Tô',
+    'Gao Yi-sheng',
+    'Tộc Tsou',
+    'Người bản địa',
+    'Khủng bố Trắng',
+    'Thời kỳ Nhật thuộc',
+    'Đường sắt rừng',
+    'Kawai Tetsutaro',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-07-25T21:33:41+08:00'
+translatedAt: '2026-12-17T01:39:19.496457+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Nhiều người biết Alishan là nơi quan sát bình minh. Rất ít người biết rằng vào lúc 14h30 ngày 17 tháng 4 năm 1954, chính trị nhân sắc sảo của bản tộc Tsou Uongu Yatauyungana, được gọi là "Niệm La của Alishan", bị bắn chết tại nhà tù Án Hố ở New Taipei. 35 năm trước, cùng một cánh núi, Hồi Hàn Tài Tô khi trở lại thấy hàng ngàn cây sồi ngà ngạt bị chặt đứng, viết lên một lời hối hận: "Cây cắt vào đầu tăm, hàng ngàn rừng sồi bị xóa nhòa, nằm trên đá, lá mây rơi tạp thành đất, tiếng suối vang vọng hồi xưa". Linh hồn của Alishan không nằm ở những cây sồi, bình minh hay hoa cườm, mà ở hai kỷ niệm mà hai đế quốc đã chỉnh sửa lại.

@@ -1,15 +1,15 @@
 ---
-title: 'Kim ngạch: Bất ngờ trên máy bay và linh hồn bánh mì Hán của kẹp sừng Đài Loan'
-description: 'Kim ngạch ba tư ba không phải nguồn gốc từ Pháp, mà là kết quả của một cuộc gặp gỡ bất ngờ giữa một thợ bánh Hán và bánh mì Philippines trên một chuyến bay, cuối cùng phát triển thành một món ăn vặt mạnh mẽ góp phần tạo nên ký ức vị giác của ba tư ba.'
+title: 'Kim Ngưu Giác: Sự cố trên máy bay và linh hồn bánh Hán của croissant kiểu Đài Loan'
+description: 'Kim Ngưu Giác Tam Hiệp không phải là biến thể của croissant Pháp. Năm 1958, thầy bánh Hán La Phúc Thanh — người thành lập tiệm bánh Phúc Mỹ Hiên — trong một chuyến đi đã thưởng thức được loại bánh mì Philippines dai và chắc nịch, sau khi quay về Tam Hiệp, ông kết hợp kỹ thuật xếp lớp của bánh trung thu kiểu Trung Quốc và bánh su dầu, tạo ra món điểm tâm "đậm chất" này. Trong vài chục năm, nó chỉ là món ăn nhẹ riêng của người địa phương Tam Hiệp, cho đến đầu những năm 2000 khi phố cổ Tam Hiệp được tu sửa và du lịch hóa, năm 2001 truyền thông báo đạo rộng rãi, nó mới trở thành đặc sản gắn liền với Tam Hiệp.'
 date: 2026-04-21
 category: 'Food'
 tags:
   [
-    'Ba tư ba',
-    'Kim ngạch',
+    'Tam Hiệp',
+    'Kim Ngưu Giác',
     'La Phúc Thanh',
-    'Quà lưu niệm',
-    'Đồ ăn nhanh Đài Loan',
+    'quà mang đi',
+    'món ăn nhẹ Đài Loan',
   ]
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/金牛角.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e6c1c2c1757905c0'
 sourceBodyHash: 'sha256:97ba5602057c57dc'
-translatedAt: '2026-11-05T04:18:26.402033+00:00'
+translatedAt: '2026-12-17T01:46:03.473863+00:00'
 ---
 
 > **30 giây tóm tắt:** Kim ngạch ba tư ba, món quà lưu niệm nổi tiếng khắp Đài Loan, có nguồn gốc xa phượng hơn bạn tưởng. Nó không phải là biến thể của bánh croissant Pháp, mà là sáng tạo của thợ bánh Hán **La Phúc Thanh** sau một chuyến bay, lấy cảm hứng từ "bánh mì Philippines", kết hợp kỹ thuật làm bánh truyền thống Đài Loan khi trở về. Hương vị "cứng cỏi" đặc trưng đến từ việc ép bột nhiều lần và nướng bông muối, phản ánh tinh thần kiên cường của người dân Đài Loan đối với thực phẩm. Từ một góc phố nhỏ đến một đặc sản nổi tiếng, Kim ngạch không chỉ là ký ức vị giác, mà còn là sự phản ánh của văn hóa địa phương và sự phát triển thương mại của ba tư ba.
