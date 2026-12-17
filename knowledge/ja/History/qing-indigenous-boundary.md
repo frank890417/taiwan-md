@@ -188,7 +188,7 @@ _台北捷運の石牌駅前にある境界碑。東勢の田地と南勢の園�
 
 [^14]: [Statecraft and Political Economy on the Taiwan Frontier, 1600–1800の書評](https://www.thefreelibrary.com/Statecraft+and+Political+Economy+on+the+Taiwan+Frontier%3A+1600-1800-a017150021) — Journal of Social History、1995年。平埔諸民族が平野にとどまり、大租権が段階的に削られたとするシェパードの研究を論評。
 
-[^15]: [呉聡敏「土牛溝」](https://homepage.ntu.edu.tw/~ntut019/te400/bm-T4A-Oxline.pdf) — 台湾大学経済学部の講義資料。1737年の無断売買禁止、1744年の高山の提案、施添福による三つの地域区分。
+[^15]: [呉聡敏「土牛溝」](https://homepage.ntu.edu.tw/~ntut019/te400/bm-T4A-Oxline.pdf) — 台湾大学経済学部の講義資料。1737年に「民人」が先住民族の土地を私的に買うことを禁じた規定、1744年の高山の提案、施添福による三つの地域区分。
 
 [^16]: [土牛溝古道・枋寮区間](https://hch.hakka.gov.tw/reportdetail.asp?MenuID=1&SubID=3&ArID=1108&pageNums=5) — 客家文化資産デジタルサイト。新竹の約8キロの古道と施添福による竹塹の土牛溝の考証。
 
