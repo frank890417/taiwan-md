@@ -1,15 +1,15 @@
 ---
-title: 'Lin Yang-min: Author of "Don''t Complain About Taiwan" and a 9,000-Line Taiwanese Epic'
-description: 'In 1987, 32-year-old Lin Yang-min wrote "Don''t Complain About Taiwan," a poem later set to music and performed at the 2016 National Day celebrations. In 1991, Hsieh Ching-chun won the Golden Melody Award for Best Taiwanese Female Singer for this song; Lin, the lyricist, also won Best Lyricist for Dialect Songs but chose not to attend the ceremony. His Taiwanese epic, *Yanzhi Lei* (Tears of Rouge), spans 9,000 lines and 110,000 words, making it the longest poem in Taiwan''s literary history. In 1991, he co-founded the Fan-su Poetry Society, Taiwan''s first organization to advocate for writing in one''s mother tongue.'
+title: 'Lin Yang-min: Author of "Don''t Disdain Taiwan" and a 9,000-Line Taiwanese Epic'
+description: 'In 1987, 32-year-old Lin Yang-min wrote "Don''t Disdain Taiwan"; the poem was later set to music and continues to be performed, including at the 2016 National Day ceremony. In 1991, Hsu Ching-chun won Best Taiwanese Female Singer at the Golden Melody Awards with this song, while Lin simultaneously received Best Dialect Song Lyricist but declined to accept the award. His Taiwanese epic "Rouge Tears" spans 9,000 lines and 110,000 characters, the longest poem in Taiwan''s literary history. In 1991, he co-founded the Yam Poetry Society with Lin Tsung-yuan, Huang Chin-lien, and others—Taiwan''s first organization advocating mother-tongue writing.'
 date: 2026-10-15
 category: 'People'
 tags:
   [
     'People',
     'Lin Yang-min',
-    'Taiwanese literature',
-    'Yanzhi Lei',
-    "Don't Complain About Taiwan",
+    'Taiwanese Literature',
+    'Rouge Tears',
+    "Don't Disdain Taiwan",
     'Mother Tongue Movement',
   ]
 subcategory: '文學'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-17T14:21:20+08:00'
+translatedAt: '2026-12-17T17:23:07+08:00'
 ---
 
-# Lin Yang-min: Author of "Don't Complain About Taiwan" and a 9,000-Line Taiwanese Epic
+# Lin Yang-min: Author of "Don't Disdain Taiwan" and a 9,000-Line Taiwanese Epic
 
-> **30-Second Overview:** In 1987, 32-year-old Lin Yang-min wrote "Don't Complain About Taiwan" (_Mbu-thang hiâⁿ Tâi-uân_), a poem that was later set to music and widely sung. In 1991, Hsieh Ching-chun won the Golden Melody Award for Best Taiwanese Female Singer with this song; Lin Yang-min, as the lyricist, also received the award for Best Lyricist for Dialect Songs, but he did not attend the ceremony. His Taiwanese epic _Yanzhi Lei_ (Tears of Rouge) consists of 9,000 lines and 110,000 words, making it the longest poem in Taiwan's literary history.
+> **30-second overview:** In 1987, 32-year-old Lin Yang-min wrote "Don't Disdain Taiwan," a poem later set to music and widely sung. In 1991, Hsu Ching-chun won Best Taiwanese Female Singer at the Golden Melody Awards with this song, while Lin simultaneously received Best Dialect Song Lyricist but did not attend the ceremony. His Taiwanese epic "Rouge Tears" comprises 9,000 lines and 110,000 characters, the longest poem in Taiwan's literary history.
 
-**Keywords**: Lin Yang-min, Don't Complain About Taiwan, Yanzhi Lei, Taiwanese literature, Fan-su Poetry Society
+**Keywords**: Lin Yang-min, Don't Disdain Taiwan, Rouge Tears, Taiwanese Literature, Yam Poetry Society
 
 ---
 
-## In 1987, He Wrote That Poem at Age 32
+## 1987: He Wrote That Poem at Age 32
 
-In 1987, at the age of 32, Lin Yang-min wrote "Don't Complain About Taiwan." A 2019 report by PTS (Public Television Service) recorded his observations of the era: "A widespread phenomenon among Taiwanese people at that time was a lack of self-confidence and a lack of deep, heartfelt concern for Taiwan; this phenomenon should not exist."[^1]
+In 1987, Lin Yang-min was 32 when he wrote "Don't Disdain Taiwan." A 2019 PTS report documented the phenomenon he observed at the time; in his own words: "The universal phenomenon among Taiwanese people then was a lack of self-confidence, a lack of deep ache for Taiwan—this phenomenon should not have existed."[^1]
 
-After its publication, the poem was set to music. The PTS report describes how it is "frequently performed by bands and sung, touching many people," and notes that it continued to be performed at the 2016 National Day celebrations.[^1] One interviewee framed this as a matter of responsibility: "Taiwanese people should—regardless of how Taiwan is—if Taiwan is truly not doing well, we should work to improve it and make it better; if it is good, we must continue to promote it and maintain it even better. This is the deep responsibility one should have toward this land as a Taiwanese person."[^1]
+After publication, the poem was set to music. The PTS report described it as "frequently performed by bands, moving many people," and noted it continued to be sung at the 2016 National Day ceremony.[^1] The same interviewee framed the matter as a responsibility on camera: "Taiwanese people should, regardless of how Taiwan is, if Taiwan is truly bad, we should improve it and make it better; if it is good, we should continue to promote it, continue to keep it better—this is the responsibility a Taiwanese person should deeply hold toward this land."[^1]
 
-A work written by a 32-year-old has since been performed and sung for a duration far longer than the era of its birth. At the other end of this thread lies his decision to transition from writing in Chinese to writing in _Tâi-gí_ (the Taiwanese language).
+A work written at 32 has since been performed and sung for a span longer than the era of its birth. The other end of this thread is his decision to switch from Chinese to Taiwanese.
 
-## Of the Two Golden Melody Awards in 1991, He Only Accepted One
+## 1991: Two Golden Melody Awards, He Accepted Only One
 
-The 1991 Golden Melody Awards brought this poem to a larger stage. That year, Hsieh Ching-chun won Best Taiwanese Female Singer for "Don't Complain About Taiwan," and Lin Yang-min, the lyricist, won Best Lyricist for Dialect Songs.[^1][^2] He did not attend the ceremony to collect his award.
+The 1991 Golden Melody Awards brought this poem to a larger stage. That year, Hsu Ching-chun won Best Taiwanese Female Singer with "Don't Disdain Taiwan," while lyricist Lin Yang-min simultaneously received Best Dialect Song Lyricist.[^1][^2] He did not go to collect the award.
 
-Recalling that night in 2019, his tone was not one of grievance: "She won Best Female Singer, the Best Female Singer of that year; I won the Golden Melody Award for Best Lyricist, but I didn't go to collect it. The meaning of an award is for the individual, but I felt the nation was more important, and this land was more important."[^2]
+Recalling that night in 2019, his tone did not sound like he was describing a grievance: "She won the Song Queen title, that year's Song Queen; I was the Golden Melody Best Lyricist, but I didn't go collect the award. The award's meaning is personal; I felt the country is more important, this land is more important."[^2]
 
-Wikipedia entries place his creative turning point within this same period: he originally wrote in Chinese but began creating Taiwanese literature in 1983. In 1987, he co-published _Taiwan New Culture_ (_Taiwan Xin Wenhua_) with Song Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, and Chung Yi-jen to promote local Taiwanese culture.[^3] This was the same year "Don't Complain About Taiwan" was released.
+Wikipedia's entry places his creative turning point in the same period: he originally wrote in Chinese, beginning Taiwanese literary creation in 1983. In 1987, he co-founded _Taiwan New Culture_ with Sung Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen, and others, advocating Taiwan's local culture.[^3] This was the same year "Don't Disdain Taiwan" debuted.
 
-## The 9,000-Line _Yanzhi Lei_
+## The 9,000-Line "Rouge Tears"
 
-The work that commanded his greatest investment of time was not that short poem; the PTS report is quite direct: Lin Yang-min's Taiwanese poem _Yanzhi Lei_ (Tears of Rouge) consists of 9,000 lines and 110,000 words, making it the longest poem in Taiwan's literary history.[^2] The report also mentions that he and a group of like-minded individuals founded the _Taiwanese Literature Front_ (_Taiwen Zhanxian_) magazine to advocate for Taiwanese literature, hoping the language could be passed down through generations.[^2]
+The work into which he poured the most time was not that short poem. The PTS report states directly: Lin Yang-min's Taiwanese poem "Rouge Tears" has 9,000 lines and 110,000 characters, the longest poem in Taiwan's literary history.[^2] The report also mentions that he and a group of like-minded individuals founded the _Taiwanese Literary Front Magazine_, promoting Taiwanese literature in hopes that Taiwanese could be passed down through generations.[^2]
 
-The Wikipedia entry provides an even more advanced positioning of this work, recording it as "the first epic in Taiwanese literature and the longest poem in Taiwan's literary history to date." It notes that it was published by Zhenping Publishing in Tainan in 2002. The same entry mentions that his long novel _Puti Sangsi Jing_ (The Sutra of Bodhi Longing) was selected as one of the TOP 101 Taiwanese novels written after the war, and both _Yanzhi Lei_ and _Puti Sangsi Jing_ are listed by the entry as classics of Taiwanese literature.[^3]
+Wikipedia's entry further positions the work: it is "the first epic in Taiwanese literature, and to this day the longest poem in Taiwan's literary history," noting it was published in 2002 by Chenping Publishing in Tainan. The same entry also records that his novel _Bodhi Yearning Sutra_ was selected for the Postwar Taiwan Top 101 Novels, and that both _Rouge Tears_ and _Bodhi Yearning Sutra_ are listed as classics of Taiwanese literature.[^3]
 
-Looking at both sources together, the scale of this work is clear: in terms of line count and word count, it has no rival in Taiwan's literary history. It did not appear in book form until 2002, nearly twenty years after he began writing in Taiwanese in 1983.[^2][^3]
+Viewing the two sources together, the scale of this work is clear: by line count and character count, it has no rival in Taiwan's literary history. It appeared in book form only in 2002, nearly twenty years after he began writing in Taiwanese in 1983.[^2][^3]
 
-## Fan-su Poetry Society: Taiwan's First Organization to Advocate for Writing in the Mother Tongue
+## Yam Poetry Society: Taiwan's First Organization Advocating Mother-Tongue Writing
 
-Beyond his writing, his role in social movements is frequently cited. Wikipedia records that in 1991, he co-founded the "Fan-su Poetry Society" (_Fansu Shishe_) with Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen, and others; it was Taiwan's first organization to advocate for writing in one's mother tongue. In 1995, he served as the founding president of the Taiwanese Language Promotion Association and published the _Qiedong Taiwanese Literature Monthly_ (_Qiedong Taiwen Yuekan_), promoting mother-tongue education and advocating for the elevation of the status of the Taiwanese language.[^3]
+Beyond writing, his role in the movement is frequently cited. Wikipedia records that in 1991 he founded the "Yam Poetry Society" with Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen, and others—Taiwan's first organization advocating mother-tongue writing. In 1995, he served as founding chair of the Taiwanese Language Promotion Association and launched the _Koa-tong Taiwanese Monthly_, advancing mother-tongue education and advocating for the elevation of Taiwanese's status.[^3]
 
-The same entry also notes his role in literary debates: during the Taiwanese literature debates of 1989 and 1991, he was both a participant in the "pen wars" and one of the people who ignited them. The entry defines him as a "constructor of Taiwanese literary theory" and calls him the first poet after the war to bring Taiwanese prose into the realm of pure literature.[^3] These are records from the Wikipedia entry and are cited here as such; readers may verify them through other research literature.
+The same entry also notes his role in the debates: during the Taiwanese literature debates of 1989 and 1991, he both participated in the literary battles and was one of their instigators. The entry positions him as a "constructor of Taiwanese literary theory" and calls him the first postwar poet to bring Taiwanese prose into the realm of pure literature.[^3] These are the entry's claims, cited here as written; readers may verify through other scholarly sources.
 
-He was born on December 19, 1955, in Taibao City, Chiayi County. He studied at the Provincial Chiayi Teachers College and the Department of Chinese at Fu Jen Catholic University. After graduating, he worked as an elementary school teacher and later served as a part-time lecturer in the Department of Chinese at Jingguang Christian University. In addition to poetry, he writes essays, novels, scripts, and critiques; he has edited the _Concise Taiwanese Dictionary_ and served as editor-in-chief for anthologies such as _Sixty Years of Taiwanese Poetry_.[^3]
+He was born on December 19, 1955, in Taibao, Chiayi County. He attended Provincial Chiayi Normal College and the Department of Chinese Literature at Fu Jen Catholic University. After graduation, he worked as an elementary school teacher and served as a part-time lecturer in the Department of Chinese Literature at Providence University. Beyond poetry, he wrote essays, novels, screenplays, and criticism; he compiled the _Concise Taiwanese Dictionary_ and served as chief editor for _Sixty Years of Taiwanese Poetry_ and other anthologies.[^3]
 
-## Why This Page is Worth Including Here
+## Why This Page Belongs Here
 
-Taiwanese literature is the branch that achieved its place in Taiwan's literary history most recently. Most names written into literary history prior to this had to pass through the linguistic hurdles of Chinese or Japanese; writing in one's mother tongue only gradually gained its own position and theory after language policies loosened. Along this trajectory, Hsiang-yang published Taiwanese poetry in the journal _Li_ (_Li_) in 1976, while Lin Yang-min supplemented the movement with organization and theory after the 1980s. Both can be followed through the works of the _Li Poetry Society_ and _Chiang Wei-wen_.[^3]
+Taiwanese literature is the branch that secured its place latest in Taiwan's literary history. Before this, names written into literary history mostly passed through the language gates of Chinese or Japanese first; mother-tongue writing had to wait for language policy to loosen before it slowly gained its own position and theory. On this line, Hsiang-yang brought Taiwanese poetry to _Li Poetry Magazine_ in 1976, while Lin Yang-min supplied the movement's organization and theory from the 1980s onward. Both nodes already have entries—_Li Poetry Society_ and _Chiang Wei-wen_—for continued reading.[^3]
 
 **Further Reading**:
 
-- [Taiwanese Literary History](/en/art/history-of-taiwanese-literature) — The position of mother-tongue literature within the broader history of Taiwan's literature
-- [Li Poetry Society](/en/art/li-poetry-society) — Another camp that wrote the local into poetry, following Hsiang-yang's publication of Taiwanese poetry in _Li_ in 1976
-- [Chiang Wei-wen](/en/people/chiung-wi-vun) — The contemporary frontlines of Taiwanese writing systems and linguistic rights
+- [History of Taiwan Literature](/en/art/history-of-taiwanese-literature) — The position of mother-tongue literature within the entire history of Taiwan literature
+- [Li Poetry Society](/en/art/li-poetry-society) — The night in 1976 when Hsiang-yang published Taiwanese poetry in _Li_, another camp writing the local into poetry
+- [Chiang Wei-wen](/en/people/chiung-wi-vun) — The contemporary frontline of Taiwanese writing systems and language rights
 
 ## References
 
-[^1]: [Creating "Don't Complain About Taiwan": Lin Yang-min Strongly Promotes Taiwanese Literature (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — PTS _Dingzhen Renwu_ report: "Don't Complain About Taiwan" was written in 1987 when he was 32; the poem was set to music and sung at the 2016 National Day celebrations, including two segments of his discussion on Taiwanese self-identity.
+[^1]: [Creating "Don't Disdain Taiwan" — Lin Yang-min Champions Taiwanese Literature (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — PTS _True Figures_ report: "Don't Disdain Taiwan" written in 1987 when he was 32; poem set to music and sung at the 2016 National Day ceremony; includes his two remarks on Taiwanese self-identity.
 
-[^2]: [Creating "Don't Complain About Taiwan": Lin Yang-min Strongly Promotes Taiwanese Literature (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Follow-up report from the same program: In 1991, Hsieh Ching-chun won Best Taiwanese Female Singer with the song; Lin Yang-min received Best Lyricist for Dialect Songs, including his remarks on not attending the ceremony and his work on _Yanzhi Lei_ (9,000 lines, 110,000 words) and founding the _Taiwanese Literature Front_ magazine.
+[^2]: [Creating "Don't Disdain Taiwan" — Lin Yang-min Champions Taiwanese Literature (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Follow-up report on the same program: In 1991, Hsu Ching-chun won Best Taiwanese Female Singer at the Golden Melody Awards with the song; Lin Yang-min received Best Dialect Song Lyricist; includes his remarks on not attending the ceremony, and notes _Rouge Tears_ at 9,000 lines and 110,000 characters, and the founding of _Taiwanese Literary Front Magazine_.
 
-[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Chronology and bibliographic sources: birthplace and birthday, education and teaching positions, co-publisher list for _Taiwan New Culture_, Fan-su Poetry Society and Taiwanese Language Promotion Association, _Yanzhi Lei_ publication info and the selection record of _Puti Sangsi Jing_. This entry carries maintenance templates for "potential unsourced content" and "missing citations"; this text only extracts chronological and bibliographic facts.
+[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Chronology and bibliography sources: birthplace and date, education and teaching posts, _Taiwan New Culture_ co-founder list, Yam Poetry Society and Taiwanese Language Promotion Association, _Rouge Tears_ publication details and _Bodhi Yearning Sutra_ selection record. This entry carries "suspected promotion" and "lacks sources" maintenance templates; this article cites only its chronology and bibliographic facts.
