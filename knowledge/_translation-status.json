@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T04:12:21+08:00",
-    "zhCommitHead": "c020698703",
+    "lastUpdated": "2026-12-18T04:17:30+08:00",
+    "zhCommitHead": "4c2878756d",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1168,
+        "fresh": 1169,
         "stale": 29,
         "metadata_stale": 103,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       }
     },
@@ -14897,8 +14897,8 @@
           "sourceContentHash": "sha256:d9043d26e11699de",
           "sourceBodyHash": "sha256:b80825710cc442a9",
           "translatedAt": "2026-12-18T00:49:36+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4c287875",
+          "translationLastModified": "2026-12-18T04:12:22+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 34342,
@@ -33546,8 +33546,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:36+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4c287875",
+          "translationLastModified": "2026-12-18T04:12:22+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35138,
@@ -61174,8 +61174,8 @@
           "sourceContentHash": "sha256:a960824a537c65eb",
           "sourceBodyHash": "sha256:1c9a77904e2b43bf",
           "translatedAt": "2026-12-18T00:49:36+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4c287875",
+          "translationLastModified": "2026-12-18T04:12:22+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 33400,
@@ -61219,7 +61219,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Lifestyle/scooter-waiting-area.md",
+          "translatedFrom": "Lifestyle/機車待轉區.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:a960824a537c65eb",
+          "sourceBodyHash": "sha256:1c9a77904e2b43bf",
+          "translatedAt": "2026-12-18T00:49:47+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 31254,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
