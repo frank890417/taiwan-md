@@ -1,15 +1,15 @@
 ---
-title: 'Teh Taiwan dan Estetika Kehidupan'
-description: 'Seekor serangga yang melahirkan aroma madu, sebuah rumah tua bergaya Jepang yang menjadi sarana gerakan demokrasi, segelas teh manis mutiara yang menaklukkan pasar global——bagaimana budaya teh Taiwan tumbuh dari warisan kolonial menjadi estetika kehidupan yang unik'
+title: 'Seni Upacara Teh dan Estetika Kehidupan Taiwan'
+description: 'Pada tahun 1867, pedagang Skotlandia bernama Todd membuka toko teh di Banqiao dan memasarkan "Formosa Oolong" ke New York, yang membuat daun teh dengan cepat menjadi komoditas ekspor terbesar di Taiwan pada masa Dinasti Qing. Teh Oriental Beauty menghasilkan aroma madu akibat gigitan wereng hijau kecil; pada tahun 1855, Lin Feng-chi membawa bibit teh Qingxin Oolong dari Gunung Wuyi dan menanamnya di Dongding, Lugu, yang menjadi asal mula Dongding Oolong. Pada tahun 1950-an, ruang tamu di asrama bergaya Jepang milik Zhou Dewei menjadi salon liberalisme, yang kemudian diubah oleh Zhou Yu menjadi Kedai Teh Wisteria pada tahun 1981. Pada tahun 2023, teh oolong Taiwan masih menyumbang sekitar 20% dari produksi global.'
 date: 2026-03-25
 category: 'Culture'
 tags:
   [
     'budaya teh',
-    'teh dao',
+    'seni upacara teh',
     'estetika kehidupan',
     'teh Oriental Beauty',
-    'Wistaria Tea House',
+    'Kedai Teh Wisteria',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-11-18T15:45:40.614508+00:00'
+translatedAt: '2026-12-17T01:24:14.366354+00:00'
 ---
 
 # Teh Taiwan dan Estetika Kehidupan

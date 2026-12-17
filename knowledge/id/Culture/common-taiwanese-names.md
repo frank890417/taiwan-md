@@ -1,17 +1,17 @@
 ---
-title: 'Nama Pasar Tradisional'
-description: 'Di jalanan Taiwan, jika seseorang berteriak "Shu-fen" atau "Chia-hao", berapa orang yang akan menoleh? Nama-nama ini adalah cerminan masyarakat Taiwan, mencatat imajinasi kolektif generasi berbeda tentang "kehidupan yang indah".'
+title: 'Nama Populer di Pasar Tradisional'
+description: 'Analisis statistik nama nasional dari Kementerian Dalam Negeri menunjukkan bahwa Shufen menempati urutan pertama untuk nama perempuan dengan 31.879 orang; "Jiahao" dan "Shufen" telah menjadi juara untuk laki-laki dan perempuan selama lebih dari sepuluh tahun berturut-turut. Pada era 1960 hingga 1970-an, nama Shufen dan Zhiming populer, sementara antara 1980 hingga 1995 didominasi oleh Yating dan Yijun. Setelah tahun 2010, tren beralih ke gaya novel fantasi seperti Cheng''en, Yongqing, dan Ziqing. Pada tahun 2023, untuk pertama kalinya dilakukan statistik nama dengan kata pengulangan, yang mencakup lebih dari 60.000 orang di seluruh Taiwan, dengan Binbin sebagai yang terbanyak untuk laki-laki dan Tingting untuk perempuan; pada Maret 2021, promosi Sushiro juga memicu kekacauan di mana 331 orang mengubah nama mereka menjadi "Salmon".'
 date: 2026-04-19
 category: 'Culture'
 tags:
   [
-    'Budaya Sosial',
+    'Sosial Budaya',
     'Kementerian Dalam Negeri',
     'Budaya Penamaan',
-    'Kacau Balau Salmon',
-    'Shu-fen',
-    'Chia-hao',
-    'Ya-ting',
+    'Kekacauan Salmon',
+    'Shufen',
+    'Jiahao',
+    'Yating',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/菜市場名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:b43b81907a3c86ea'
 sourceBodyHash: 'sha256:cf68717b49d8561a'
-translatedAt: '2026-11-19T10:10:28.580574+00:00'
+translatedAt: '2026-12-17T01:42:10.071563+00:00'
 ---
 
 # Nama Pasar Tradisional

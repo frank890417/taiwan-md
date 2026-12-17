@@ -1,18 +1,18 @@
 ---
-title: 'Alishan: Ladang Hutan Empayar dan Gunung Kao I-sheng'
-description: 'Pada 17 April 1954, elit Tsou Kao I-sheng dieksekusi di Tempat Eksekusi Anken. Pegunungan Alishan yang dikenal sebagai tempat wisata, sebenarnya adalah gunung memori yang telah ditulis ulang oleh dua empayar berturut-turut.'
+title: 'Alishan: Hutan Kekaisaran dan Gunung Gao Yi-sheng'
+description: 'Pada tahun 1919, ahli kehutanan Jepang Kawai Tetsutaro kembali ke Alishan dan melihat pohon aras berusia ribuan tahun telah habis ditebang, lalu menulis puisi penyesalan dan menamai tempat tersebut "Mianyue". Selama masa penjajahan Jepang, tiga hutan negara besar di Alishan, Taipingshan, dan Baxianshan menebang 18.432 hektar lahan antara tahun 1912 hingga 1945; setelah perang, antara tahun 1946 hingga 1990, luas area yang ditebang melebihi 340.000 hektar, yakni 6,7 kali lipat dari masa penjajahan Jepang. Pada 17 April 1954, tokoh elit suku Tsou sekaligus kepala desa pertama Alishan, Gao Yi-sheng, dieksekusi mati di penjara Ankeng. Pada 17 April 2021, Monumen Peringatan Korban Teror Putih dari kalangan penduduk asli diresmikan di Alishan.'
 date: 2026-04-05
 category: 'History'
 tags:
   [
     'Alishan',
-    'Kao I-sheng',
-    'Tsou',
-    'Masyarakat Adat',
+    'Gao Yi-sheng',
+    'Suku Tsou',
+    'Penduduk Asli',
     'Teror Putih',
-    'Masa Pendudukan Jepang',
+    'Masa Penjajahan Jepang',
     'Kereta Api Hutan',
-    'Kawai Shotaro',
+    'Kawai Tetsutaro',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-07-25T03:42:40+08:00'
+translatedAt: '2026-12-17T01:29:32.222109+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Kebanyakan orang mengenal Alishan sebagai tempat matahari terbit. Sedikit yang tahu, pada 17 April 1954 pukul 14.30, Kepala Distrik Alishan pertama, elit Tsou yang dijuluki "Nietzsche di Alishan", Kao I-sheng, dieksekusi di Tempat Eksekusi Anken di Xindian; sedangkan 35 tahun sebelumnya di gunung yang sama, ahli kehutanan Jepang Kawai Shotaro saat kembali menemukan pohon hinoki seribu tahun telah ditebang habis, lalu menuliskan puisi penyesalan "Kapak masuk ke puncak hijau". Jiwa Alishan tidak ada di kayu suci, matahari terbit, atau bunga sakura, melainkan di memori yang telah ditulis ulang oleh dua empayar berturut-turut.

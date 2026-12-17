@@ -1,16 +1,16 @@
 ---
-title: 'Isu Tabrakan Burung dan Jendela di Taiwan: Pembunuh Kota yang Tak Terlihat'
-description: 'Penelitian mendalam mengenai kondisi burung liar yang terluka akibat menabrak kaca bangunan di Taiwan, prinsip ilmiah, dampak musiman, studi kasus pencegahan, serta kemajuan regulasi untuk bangunan ramah burung.'
+title: 'Isu Kematian Burung Akibat Tabrakan Jendela di Taiwan: Pembunuh Kota yang Tak Terlihat'
+description: 'Dalam laporan kematian burung liar di Taiwan akibat menabrak kaca bangunan, spesies Taiwan Cooperative Malkoha mendominasi dengan 17,67%, diikuti oleh Emerald Dove 9,59%, Burung Gereja 5,34%, Spotted Dove 5,29%, dan Elang Crested Serpent Eagle. Puncak kejadian terjadi selama migrasi burung di musim semi dan musim gugur, serta saat anak burung belajar terbang pada bulan Juni hingga Agustus; tim penelitian tabrakan jendela Universitas Nasional Taiwan mencatat lebih dari 300 kasus di dalam kampus selama 5 tahun terakhir, di mana beberapa gedung sekolah berkonsep bangunan hijau justru menjadi titik panas karena penggunaan kaca area luas. Institut Penelitian Bangunan Kementerian Dalam Negeri memperkirakan akan memasukkan desain anti-tabrakan yang ramah burung ke dalam indikator penilaian bangunan hijau pada tahun 2026.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Tabrakan Jendela',
-    'Konservasi Burung',
-    'Bangunan Ramah Lingkungan',
-    'Sains Warga',
-    'Perkumpulan Penelitian Burung Pemangsa Taiwan',
-    'Arsitektur Hijau',
+    'kematian akibat tabrakan jendela',
+    'konservasi burung',
+    'arsitektur ramah ekosistem',
+    'sains warga',
+    'Taiwan Raptor Research Association',
+    'bangunan hijau',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-08T00:42:53+08:00'
+translatedAt: '2026-12-17T01:45:40.841107+00:00'
 ---
 
 > **Ringkasan 30 Detik**

@@ -1,6 +1,6 @@
 ---
 title: 'Sejarah Sastra Taiwan'
-description: 'Dari ditanya "Apakah Taiwan memiliki sastra?" hingga Yang Kui pertama kali memenangkan penghargaan di Jepang, dari pengurungan bahasa hingga kebangkitan suara-suara majemuk—sebuah epik empat ratus tahun tentang suara mencari tulisan, tulisan mencari rumah.'
+description: 'Pada tahun 1934, karya Yang Kui berjudul "Song Bao Kai" memenangkan penghargaan kedua di majalah "Literary Review" di Tokyo (penghargaan pertama tidak diberikan), yang menandai kemenangan pertama penulis asal Taiwan di dunia sastra Jepang. Selama masa penjajahan Jepang pada tahun 1920-an, meletus perdebatan antara sastra baru dan lama; Lai He dihormati sebagai "Bapak Sastra Baru Taiwan" melalui karya-karya seperti novel bahasa vernakular "Dou Nao Re". Pada tahun 1977, debat sastra lokal (xiangtu) memicu badai politik terbesar di dunia sastra; pada tahun yang sama dengan pencabutan darurat militer tahun 1987, buku "Garis Besar Sejarah Sastra Taiwan" karya Yeh Shih-tao diterbitkan, memberikan pengakuan resmi bagi sastra Taiwan. Situs Web Sastra Taiwan saat ini mengumpulkan data sekitar lebih dari 2.500 penulis.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Sastra',
     'Sejarah',
     'Budaya',
-    'Lai Ho',
+    'Lai He',
     'Bai Xianyong',
     'Sastra Pribumi',
-    'Sastra Tanah Air',
+    'Sastra Lokal',
     'Debat Sastra',
   ]
 subcategory: '文學'
@@ -23,10 +23,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣文學史.md'
-sourceCommitSha: 'bc7732be27'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: '2026-12-15T04:12:40.090615+00:00'
+translatedAt: '2026-12-17T01:06:54.034478+00:00'
 ---
 
 # Sejarah Sastra Taiwan

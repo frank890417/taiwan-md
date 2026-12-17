@@ -1,37 +1,37 @@
 ---
-title: 'Oyster Omelette: Sejarah Perubahan Rasa dari Makanan Ringan yang Kaya Pemakan hingga Makanan Khas Nasional'
-description: "Sebuah makanan ringan Taiwan yang berasal dari kelaparan, bagaimana mengubahnya dari 'Makanan yang Dipadukan' pada masa Zheng Kexuan menjadi makanan khas nasional yang populer di luar negeri, dengan rahasia rasa yang tersembunyi dalam bubur ketan dan saus."
+title: 'Oyster Omelet: Evolusi Rasa dari Makanan Rakyat hingga Menjadi Kuliner Nasional'
+description: 'Legenda asal-usul Oyster Omelet dapat ditelusuri kembali ke tahun 1661 saat Koxinga mengepung Fort Zeelandia, di mana karena kekurangan pangan, adonan tepung ubi jalar dan tiram digoreng menjadi "Jian Chui" sebagai pengganti makanan pokok; setelah Zheng menguasai Taiwan, tiram dimasukkan ke dalam pajak yang disebut "Pajak Tiram". Adonan biasanya menggunakan campuran tepung ubi jalar dan tepung tapioka dengan rasio sekitar 1:2, di mana wilayah utara lebih banyak menggunakan sawi putih, sedangkan Tainan tetap mempertahankan penggunaan tauge. Representasi lintas produk adalah keripik kentang Oyster Omelet Huayuan yang diluncurkan pada tahun 1986, telah terjual selama 40 tahun dengan volume penjualan tahunan mencapai NT$120 juta bungkus, dan rekor tertinggi bulanan melampaui sepuluh juta bungkus.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
-    'Oyster Omelette',
-    'Makanan Ringan Taiwan',
+    'Oyster Omelet',
+    'Jajanan Taiwan',
     'Sejarah',
-    'Makanan Khas',
+    'Kuliner',
     'Budaya',
-    'Zheng Kexuan',
-    'Bubur Ketan',
+    'Koxinga',
+    'Adonan Kental',
     'Saus',
-    'Chips Huayuan',
+    'Keripik Kentang Huayuan',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-04T22:35:28.915171+00:00'
+translatedAt: '2026-12-17T01:18:58.265385+00:00'
 ---
 
 > **30 Detik Ringkasan**

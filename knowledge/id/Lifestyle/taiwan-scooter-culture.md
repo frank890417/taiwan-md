@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:e1d91488820e4397'
-sourceBodyHash: 'sha256:886de6746d5357e2'
-translatedAt: '2026-12-16T08:46:34.674552+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:ff83bac329b1d058'
+sourceBodyHash: 'sha256:def6d4350630584a'
+translatedAt: '2026-12-17T01:14:10.200896+00:00'
 ---
 
 # Budaya Skuter Taiwan
@@ -98,13 +98,13 @@ Ini adalah babak paling tak terduga dalam revolusi skuter listrik Taiwan: sebuah
 
 ## Medan Perang Selain Stasiun Tukar Baterai
 
-Gogoro bukan satu-satunya pilihan sepeda motor listrik di Taiwan. Ia membuka platform tukar baterainya untuk produsen lain; Yamaha meluncurkan EC-05, Kymco meluncurkan seri Ai, serta PGO dan eMOVING dari China Motor juga turut bergabung, namun Kymco memilih jalan yang berbeda.
+Gogoro bukan satu-satunya pilihan sepeda motor listrik di Taiwan. Ia membuka platform tukar baterainya untuk produsen lain; Yamaha meluncurkan EC-05, Kymco meluncurkan seri Ai, serta PGO dan eMOVING dari China Motor juga ikut bergabung, namun Kymco memilih jalan yang berbeda.
 
 Kymco meluncurkan sistem tukar baterai Ionex miliknya sendiri dan tidak bergabung dengan kubu Gogoro. SYM juga masih dalam posisi mengamati. Sikap dua raksasa lokal ini sangat jelas: elektrifikasi adalah sebuah keniscayaan, tetapi tidak harus menggunakan platform milik orang lain.
 
-Dorongan pemerintah sangat besar. Subsidi pembelian kendaraan dari pemerintah pusat hingga daerah dapat mencapai maksimal NT$30.000, serta adanya pembebasan pajak pelat nomor dan diskon parkir untuk sepeda motor listrik. Namun, target larangan penjualan total sepeda motor berbahan bakar bensin pada tahun 2035, di bawah tekanan industri, telah berubah dari sesuatu yang "pasti" menjadi sekadar "arah tujuan".
+Dorongan pemerintah sangat besar. Subsidi pembelian kendaraan dari pemerintah pusat hingga daerah dapat mencapai maksimal NT$30.000, serta adanya pembebasan pajak pelat nomor dan diskon parkir untuk sepeda motor listrik. Namun, target larangan total penjualan sepeda motor berbahan bakar bensin pada tahun 2035 telah berubah dari "kepastian" menjadi sekadar "arah" akibat tekanan industri.
 
-Realitanya adalah: dari 700.000 unit sepeda motor yang terdaftar baru di seluruh Taiwan pada tahun 2025, proporsi kendaraan listrik memang terus tumbuh, tetapi belum memiliki keunggulan yang mutlak. Infrastruktur pengisian daya (atau tukar baterai) masih belum memadai di luar wilayah perkotaan. Pemilik bengkel sepeda motor di kota-kota kecil dan pedesaan terbiasa memperbaiki karburator, bukan menyambungkan kabel diagnostik. Transformasi industri bukan sekadar masalah teknis, melainkan masalah mata pencaharian bagi sekitar 20.000 bengkel sepeda motor.
+Realitasnya adalah: dari 700.000 unit sepeda motor yang baru terdaftar di seluruh Taiwan pada tahun 2025, proporsi kendaraan listrik memang terus tumbuh, tetapi belum memiliki keunggulan yang mutlak. Infrastruktur pengisian daya (atau tukar baterai) masih belum memadai di luar wilayah perkotaan. Pemilik bengkel sepeda motor di kota-kota kecil dan pedesaan terbiasa memperbaiki karburator, bukan menyambungkan kabel diagnostik. Transformasi industri ini bukan sekadar masalah teknis, melainkan masalah mata pencaharian bagi sekitar 20.000 bengkel sepeda motor (berdasarkan data Biro Industri tahun 2021).
 
 ## Paman di Bengkel Skuter
 
@@ -144,7 +144,7 @@ Pada tahun 1961, skuter pertama dari pabrik di Hukuro meluncur ke jalanan Taiwan
 - [Wikipedia: KYMCO — pendirian 1963, volume produksi, kemitraan BMW](https://en.wikipedia.org/wiki/KYMCO)
 - [Wikipedia: Sanyang Motor — pendirian 1954, kemitraan Honda, sepeda motor pertama di Taiwan](https://en.wikipedia.org/wiki/SYM_Motors)
 - [Wikipedia: Horace Luke — Xbox, HTC, pendirian Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
-- [Situs resmi Gogoro: Halaman Tentang Kami — misi, penghargaan (Fast Company #1 Asia Pasifik, MIT Tech Review)](https://www.gogoro.com/about/)
-- [Situs Kueri Statistik Kementerian Transportasi — Jumlah registrasi sepeda motor](https://stat.motc.gov.tw/)
+- [Resmi Gogoro: Halaman Tentang Kami — misi, penghargaan (Fast Company #1 Asia Pasifik, MIT Tech Review)](https://www.gogoro.com/about/)
+- [Situs Kueri Statistik Kementerian Perhubungan — Jumlah Registrasi Sepeda Motor](https://stat.motc.gov.tw/)
 - [Asosiasi Industri Kendaraan Taiwan](http://www.ttvma.org.tw/)
-- [Pusat Konsultasi Legislatif Legislatif: Proporsi sepeda motor listrik meningkat setiap tahun, pekerjaan bimbingan transformasi dan peningkatan toko sepeda motor tradisional layak untuk dipercepat (mengutip data Biro Industri sekitar 20.100 toko)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [Pusat Anggaran Legislatif (November 2021): Persentase sepeda motor listrik meningkat setiap tahun, pekerjaan bimbingan transformasi dan peningkatan toko sepeda motor tradisional diizinkan untuk dipercepat (mengutip data Biro Industri sekitar 20.100 toko)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

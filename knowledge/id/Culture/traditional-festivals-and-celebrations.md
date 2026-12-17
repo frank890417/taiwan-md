@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:074571242e474e8e'
-sourceBodyHash: 'sha256:2cfcb161a2cf8b59'
-translatedAt: '2026-12-16T08:49:55.909498+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:55e2604caefc9359'
+sourceBodyHash: 'sha256:07a60df05ee1ce0d'
+translatedAt: '2026-12-17T01:37:09.112671+00:00'
 ---
 
 # Ketika Kembang Api Menjadi Tradisi: Evolusi Tak Terduga Budaya Festival Taiwan
@@ -71,29 +71,29 @@ Pada tahun 1980-an, beberapa orang mulai menggabungkan ribuan kunang-kunang menj
 
 ### Dari Meizhou ke Beigang: Titik Balik Tak Terduga akibat Perang Jiawu
 
-Pada tahun 1730, Lin Yong-xing dari Meizhou, Fujian, membawa dupa Mazu ke Dajia, dan setiap 12 tahun sekali ia membentuk kelompok untuk kembali ke Aula Chaotian di Meizhou guna melakukan ziarah. Tradisi ziarah lintas laut ini berlangsung selama lebih dari 150 tahun.
+Pada tahun 1730, Lin Yong-xing dari Meizhou, Fujian, membawa dupa Mazu ke Dajia, dan setiap 12 tahun sekali ia membentuk rombongan untuk kembali ke Aula Chaotian di Meizhou guna melakukan ziarah. Tradisi ziarah lintas laut ini berlanjut selama lebih dari 150 tahun.
 
 Hingga pecahnya Perang Jiawu pada tahun 1895.
 
-Setelah Taiwan diserahkan kepada Jepang, hambatan politik lintas selat menyebabkan Pelabuhan Da'an ditutup dan transportasi jalur laut terputus. Ziarah Mazu Dajia terpaksa dialihkan: dari ziarah lintas laut menjadi ziarah darat, dengan tujuan yang berubah dari Meizhou, Fujian, menjadi Kuil Chaotian di Beigang, Yunlin.
+Setelah Taiwan diserahkan kepada Jepang, hambatan politik lintas selat menyebabkan Pelabuhan Da'an ditutup dan jalur transportasi laut terputus. Ziarah Mazu Dajia terpaksa dialihkan: dari ziarah lintas laut menjadi ziarah darat, dengan tujuan yang berubah dari Meizhou, Fujian, menjadi Kuil Chaotian di Beigang, Yunlin.
 
 ### Titik Balik Berikutnya pada 1988: Dari Beigang ke Xingang
 
 Pada tahun 1988, karena "perselisihan legitimasi" dengan Kuil Chaotian di Beigang, Kuil Zhenlan di Dajia kembali mengubah rute ziarahnya—dari Beigang menjadi Kuil Fengtian di Xingang, Chiayi. Perubahan ini secara tidak sengaja menciptakan "rute ziarah 300 kilometer" yang unik di Taiwan:
 
-**Rute Ziarah Mazu Dajia**: Dajia, Taichung → Changhua → Yunlin → Xingang, Chiayi; berlangsung selama sembilan hari delapan malam, melintasi 4 kabupaten/kota dan 21 kecamatan, serta melewati hampir seratus kuil.
+**Rute Prosesi Mazu Dajia**: Dajia, Taichung → Changhua → Yunlin → Xingang, Chiayi; berlangsung selama sembilan hari delapan malam, melintasi 4 kabupaten/kota dan 21 kecamatan, serta melewati hampir seratus kuil.
 
 ### Dari 3 Ribu Orang menjadi 2 Juta Orang: Ledakan Modern Ziarah
 
 - **1730–1895**: Ziarah lintas laut, skala ratusan orang.
 - **1900–1988**: Ziarah darat ke Beigang, partisipasi puluhan ribu orang.
-- **Setelah 1988**: Rute Xingang, menarik 2 juta orang setiap tahunnya.
+- **Setelah 1988**: Rute Xingang, menarik 2 juta kunjungan setiap tahunnya.
 
-Pada tahun 2008, Kementerian Dalam Negeri menetapkan ziarah Mazu Dajia sebagai aset budaya takbenda nasional yang penting. Discovery Channel menyebutnya sebagai salah satu dari "tiga peristiwa keagamaan terbesar di dunia" (setara dengan Misa Natal Vatikan dan Haji Islam di Mekkah).
+Pada tahun 2008, prosesi ziarah Mazu Dajia ditetapkan sebagai Aset Budaya Takbenda Nasional yang penting. Discovery Channel menyebutnya sebagai salah satu dari "Tiga Peristiwa Keagamaan Terbesar di Dunia" (bersanding dengan Misa Natal Vatikan dan Haji Islam di Mekkah).
 
 > **💡 Tahukah Anda?**
 > Ziarah Mazu Baishatun jauh lebih misterius: tidak memiliki rute tetap, jalur ditentukan sepenuhnya berdasarkan "petunjuk Mazu".
-> "Navigasi kehendak ilahi" ini menarik partisipasi besar dari kaum muda, tumbuh dari 3 ribu orang menjadi 100 ribu orang dalam kurun waktu 20 tahun.
+> "Navigasi kehendak ilahi" ini menarik partisipasi besar dari kaum muda, tumbuh dari 3 ribu orang menjadi 100 ribu kunjungan dalam kurun waktu 20 tahun.
 
 ## Tiga Besar Festival Tengah Tahun dalam Taiwan
 

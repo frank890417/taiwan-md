@@ -1,15 +1,15 @@
 ---
-title: 'Kapal Taiping: Sebelum Tiba di Keelung, Taiwan Pertama Menerima Sebuah Kubur Tanpa Nama'
-description: 'Pada 1949, Kapal Taiping berlayar dari Shanghai ke Keelung dan tenggelam di perairan Zhoushan; yang ditinggalkannya bukan hanya bencana laut, melainkan pertanyaan tentang bagaimana kedatangan pengungsi, kenangan keluarga, dan pengabdian publik mendarat di Taiwan.'
+title: 'Taiping Lun: Sebelum Tiba di Keelung, Taiwan Terlebih Dahulu Menerima Sebuah Makam Tanpa Nama'
+description: 'Pada 27 Januari 1949, kapal Taiping Lun berangkat dari Shanghai menuju Keelung, namun pada tengah malam bertabrakan dengan kapal Jianyuan di dekat Kepulauan Zhoushan. Catatan resmi pemerintah Kota Keelung mencatat 932 korban jiwa dan hanya sekitar 50 orang yang selamat. Pada tahun 1950, komite keluarga korban mendirikan prasasti di titik akhir pelayaran, yang kemudian dipindahkan ke area kamp militer; pada tahun 2017, Pemerintah Kota Keelung mendorong penghijauan di sekitarnya, dan pada Maret 2018, setelah selesainya pembangunan taman saku (pocket park), monumen peringatan tersebut akhirnya dikeluarkan dari area militer untuk dibuka bagi publik. Perilisan film "The Wasted Era" karya John Woo pada tahun 2014 membuat peristiwa ini kembali masuk ke dalam perhatian masyarakat.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    'Kapal Taiping',
+    'Taiping Lun',
     'Keelung',
-    'sejarah migrasi',
-    'bencana laut',
-    'Taiwan pasca-perang',
+    'Sejarah Migrasi',
+    'Kecelakaan Laut',
+    'Taiwan Pasca-Perang',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-12-17T01:10:33.725156+00:00'
 ---
 
 Pada 27 Januari 1949, Kapal Taiping berlayar dari Shanghai menuju Keelung. Malam hari yang sama, kapal itu bertabrakan dengan Kapal Chien-yuan di dekat Kepulauan Zhoushan. Catatan resmi Kota Keelung mencatat 932 orang korban jiwa, hanya puluhan orang yang selamat. [^1]

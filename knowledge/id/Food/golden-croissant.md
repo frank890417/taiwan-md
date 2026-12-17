@@ -1,10 +1,9 @@
 ---
-title: 'Goldenhorn: Kecelakaan di Pesawat dan Jiwa Roti Tionghoa di Roti Taiwan'
-description: 'Golden kerbau di Sanyi bukan berasal dari Prancis, melainkan hasil pertemuan kebetulan seorang tukang roti Tionghoa dengan roti Filipina di dalam pesawat, yang akhirnya berkembang menjadi cemilan khas Taiwan yang kokoh.'
+title: 'Tanduk Emas: Insiden di Pesawat dan Croissant ala Taiwan dengan Jiwa Hanbing'
+description: 'Tanduk Emas Sanxia bukanlah variasi dari croissant Prancis. Luo Fuqing, ahli pembuat Hanbing yang mendirikan Toko Kue Fumeixuan pada tahun 1958, pernah mencicipi roti Filipina yang padat dan kenyal saat melakukan perjalanan. Sekembalinya ke Sanxia, ia menggabungkan teknik pelapisan kue bulan khas Tiongkok dan kue minyak (you su bing) untuk menciptakan kudapan "berkarakter kuat" ini. Selama puluhan tahun, produk ini hanyalah camilan rahasia warga lokal Sanxia, hingga renovasi dan komersialisasi Jalan Tua Sanxia pada awal tahun 2000-an serta liputan media besar-besaran pada tahun 2001 menjadikannya produk khas yang erat kaitannya dengan Sanxia.'
 date: 2026-04-21
 category: 'Food'
-tags:
-  ['Sanyi', 'golden kerbau', "Lo Fu-ch'ing", 'olehan', 'kudapan khas Taiwan']
+tags: ['Sanxia', 'Tanduk Emas', 'Luo Fuqing', 'Oleh-oleh', 'Jajanan Taiwan']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +13,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/金牛角.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e6c1c2c1757905c0'
 sourceBodyHash: 'sha256:97ba5602057c57dc'
-translatedAt: '2026-11-05T00:42:48.131340+00:00'
+translatedAt: '2026-12-17T01:39:31.188166+00:00'
 ---
 
 > **30 detik ringkasan:** Golden kerbau di Sanyi, olehan yang terkenal di seluruh Taiwan, sebenarnya memiliki kisah yang jauh lebih menarik dari yang kamu bayangkan. Ia tidak berasal dari kue Prancis, melainkan diciptakan oleh seorang tukang roti Tionghoa bernama **Lo Fu-ch'ing** setelah bertemu secara kebetulan dengan "roti Filipina" di dalam pesawat, lalu kembali ke Taiwan dan menggabungkan teknik pembuatan kue Tionghoa. Tekstur "keras" yang unik ini berasal dari proses pemipatan yang berulang dan pemanggangan dengan banyak mentega, mencerminkan semangat keinginan masyarakat Taiwan awal untuk makanan yang kaya dan mengenyangkan. Dari cemilan di gang sempit hingga olehan khas, golden kerbau bukan hanya kenangan rasa, tetapi juga cerminan budaya dan perkembangan komersial setempat, yang menjadi landmark aroma unik kota kecil ini.
