@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T02:44:20+08:00",
-    "zhCommitHead": "17c7fdebf7",
+    "lastUpdated": "2026-12-18T02:47:13+08:00",
+    "zhCommitHead": "ba16df149b",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -28,18 +28,18 @@
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 4,
         "metadata_stale": 70,
-        "missing": 157,
+        "missing": 156,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1254,
+        "fresh": 1255,
         "stale": 5,
         "metadata_stale": 42,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "es": {
@@ -14834,10 +14834,36 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 30611,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/mailiao-reclaimed-land.md",
+          "translatedFrom": "Economy/麥寮填出來的地.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:d9043d26e11699de",
+          "sourceBodyHash": "sha256:b80825710cc442a9",
+          "translatedAt": "2026-12-18T00:49:21+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 13,
+          "bytes": 27300,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -33391,8 +33417,8 @@
           "sourceContentHash": "sha256:476f2cb5af180246",
           "sourceBodyHash": "sha256:61803a6ead464aff",
           "translatedAt": "2026-12-18T00:49:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ba16df14",
+          "translationLastModified": "2026-12-18T02:44:20+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 36843,
@@ -84324,8 +84350,8 @@
           "sourceContentHash": "sha256:5443f5407cdebdb8",
           "sourceBodyHash": "sha256:70e1d7c510392207",
           "translatedAt": "2026-12-18T00:49:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ba16df14",
+          "translationLastModified": "2026-12-18T02:44:20+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 49381,
