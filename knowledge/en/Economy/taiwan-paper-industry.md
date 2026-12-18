@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Paper Industry: From Sugarcane Bagasse Competition to Recycled Paper Circulation, How Paper Wrote an Industrial History"
-description: 'In 1917, research began on using sugarcane bagasse for papermaking; in 1935, the Zhongxing Paper Mill in Yilan commenced operations. From bagasse and imported wood pulp to calcium carbonate "stone paper," how does an island lacking self-sufficiency in pulpwood timber continue to rewrite its paper industry path?'
+title: 'Taiwanese Papermaking: From the Struggle for Bagasse to Recycled Paper Cycles, How Paper Wrote an Industrial History'
+description: "In 1917, researchers began searching for ways to make paper from bagasse; in 1935, Taiwan Xingye Co., Ltd. was established in Wujie, Yilan, using bagasse and cogon grass for pulping, once the largest papermaking factory in Taiwan. After the war, five Japanese-era paper mills merged to form the Taiwan Paper Industry Company; in 1979, a new paper machine completed its trial run, reaching an annual production of 50,000 metric tons. Puli once had over fifty handmade paper factories in the 1970s, primarily exporting to Japan and South Korea; in 2014, the Yilan County Government revitalized the old factory site into the Zhongxing Cultural and Creative Park. In 2024, Taiwan's total paper production was approximately 3.896 million metric tons."
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'Papermaking',
-    'Stone Paper',
-    'Industrial History',
-    'Circular Economy',
-    'Local Culture',
+    'papermaking',
+    'stone paper',
+    'industrial history',
+    'circular economy',
+    'local culture',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-11T04:57:58+08:00'
+translatedAt: '2026-12-18T15:19:00.357940+00:00'
 ---
 
 > **30-Second Overview:** Taiwan's paper industry did not begin with a forest, but with the sugarcane bagasse left over after sugar mills finished pressing sugarcane. In 1917, researchers began seeking methods to make paper from bagasse. In 1935, the predecessor of the Zhongxing Paper Mill in Yilan began pulping using bagasse and _Miscanthus sinensis_ (Chinese silvergrass), becoming a large-scale factory. After the war, the paper industry was nationalized, received US aid, and supplied newsprint; later, it transformed under the pressures of imported wood pulp, recycled paper, and digitalization. The stone paper that has emerged in recent years mixes calcium carbonate mineral powder with resin to create a new material between paper and plastic. It does not need to be written as an environmental miracle that replaces everything, but it allows us to see how Taiwan's paper industry continues to navigate the constraints of raw materials, water usage, recycling, and pollution. Reading a sheet of paper today is actually reading how an island handles its resource limitations.

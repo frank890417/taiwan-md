@@ -1,6 +1,6 @@
 ---
-title: 'TAIDE: 7 Billion Parameters vs. 175 Billion—Why Taiwan Must Build Its Own Language Models'
-description: "On June 14, 2023, the NSTC unveiled TAIDE, Taiwan's first Traditional Chinese LLM with 7B parameters compared to ChatGPT's 175B. Three years later, TAIDE has evolved from a 7B model into tools for agriculture, Taiwanese language learning, essay grading, and official document assistance. Trained on legally authorized local data to write in the style preferred by Taiwanese people, it faces walls of computing power and data—a bet on whether Taiwan can maintain its own choices."
+title: 'TAIDE: 7 Billion Parameters vs. 175 Billion, Why Taiwan Still Needs to Build Its Own Language Models'
+description: "On June 14, 2023, the National Science and Technology Council (NSTC) showcased TAIDE, Taiwan's first Large Language Model for Traditional Chinese. Based on Meta's open-source models, it features only 7 billion parameters. In April 2024, the commercial version LX-7B and the licensed academic/research version LX-13B were released. Trained on legally licensed local text, it has evolved into tools for agricultural retrieval, Taiwanese language teaching, essay grading, and official document assistance, surpassing 180,000 downloads while facing the dual challenges of computing power and Traditional Chinese data scarcity. Starting in 2025, management will transition to the National Center for High-performance Computing (NCHC), shifting strategy from pursuing maximum scale toward building sovereign AI corpora and enabling on-device deployment."
 date: 2026-12-12
 category: 'Technology'
 tags:
@@ -26,10 +26,10 @@ rationale:
   where_it_hedges: '經費有 2 億多元與 2 至 3 億元兩種說法，文中用 2 億多元。新模型預計 2026 年底前公布，截稿時尚未見公開釋出紀錄。人工智慧基本法三讀日期多數來源為 2025 年 12 月 23 日，個別來源作 12 月 24 日，文中用 12 月 23 日。'
   whos_pushing_back: '受訪的資深 AI 專家認為 2、3 億元太少，30 億元還差不多。iThome 指出 TAIDE 至今尚未看到實際應用案例。'
 translatedFrom: 'Technology/TAIDE.md'
-sourceCommitSha: '335e1f28d6'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:68ab6c709395c55e'
 sourceBodyHash: 'sha256:04e1789e671b6987'
-translatedAt: '2026-12-13T05:30:26+08:00'
+translatedAt: '2026-12-18T14:43:58.591573+00:00'
 ---
 
 # TAIDE: 7 Billion Parameters vs. 175 Billion—Why Taiwan Must Build Its Own Language Models

@@ -1,15 +1,15 @@
 ---
-title: 'Palakaw: The Three-Story Fish Apartment and Ecological Contract of the Fataan Wetlands'
-description: 'In Taiwan''s Fataan wetlands, the Amis people use natural "waste" to build three-story habitats for fish and shrimp, embodying a millennium of ecological wisdom.'
+title: "Palakaw: The Three-Tiered Fish Apartment and Ecological Contract of Mata'an Wetlands"
+description: "Palakaw is a traditional wetland fishing method passed down by the Amis people of the Mata'an tribe in Guangfu Township, Hualien. The term originally means transforming waste from daily life into homes for fish and shrimp. Tribal members construct three layers of habitats using large bamboo tubes, ficus branches, and aquatic plants, allowing eels, small fish/shrimp, and tilapia to live in separate layers, which are then harvested using fish baskets or nets. The gaps between the branches allow juveniles to escape, creating a sustainable method of regulated fishing. In 2021, it was granted Traditional Indigenous Wisdom Creation Rights and is regarded as a pioneer in traditional ecological knowledge and artificial reefs."
 date: 2026-05-08
 category: 'Nature'
 tags:
   [
-    'Amis',
-    'Fataan',
+    'Amis People',
+    "Mata'an",
     'Palakaw',
-    'ecological wisdom',
-    'traditional fishing methods',
+    'Ecological Wisdom',
+    'Traditional Fishing Methods',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-05T04:17:53+08:00'
+translatedAt: '2026-12-18T15:06:40.808300+00:00'
 ---
 
 > **30-Second Overview:** _Palakaw_ is the millennial ecological fishing wisdom passed down by the Amis people of the Fataan tribe in Hualien. By utilizing bamboo tubes, tree branches, and aquatic plants, the tribespeople construct a "three-story apartment" within the wetlands to simulate natural habitats and attract aquatic life. This method of "catching without hunting" is a pioneer of artificial reef technology in Taiwan and serves as a global model for Traditional Ecological Knowledge (TEK)—a sustainable contract of symbiosis between humans and nature.

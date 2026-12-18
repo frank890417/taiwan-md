@@ -1,31 +1,34 @@
 ---
-title: "Taiwan's Rainbow Road: Love and Equality from Street Protests to the 'Wei-Meng Planet'"
-description: "The 2017 Constitutional Court Interpretation No. 748 opened the path to marriage equality in Taiwan. From Chi Chia-wei's decades of solitary advocacy, to Yeh Yung-chih's lesson in gender education, to 'Wei & Meng's' everyday sweetness — how has Taiwan's LGBTQ+ community written a new chapter of equality in Asia through love and resilience?"
-category: Society
-tags:
-  - 'LGBTQ+'
-  - 'Same-Sex Marriage'
-  - 'Taiwan'
-  - 'Chi Chia-wei'
-  - 'Yeh Yung-chih'
-  - 'Wei & Meng'
-  - 'Equality'
-  - 'Assisted Reproduction Act'
-  - 'Cross-Border Same-Sex Marriage'
-  - 'Joint Adoption'
-author: 'Taiwan.md Contributors'
+title: "Taiwan's Rainbow Road: From Street Protests to the Love and Equality of 'Wei-Meng Planet'"
+description: "In 1986, Chi Chia-wei petitioned the Legislative Yuan for the legalization of same-sex marriage; in 2000, the Yeh Yung-chih incident facilitated the passage of the Gender Equity Education Act in 2004; in 2017, Judicial Yuan Interpretation No. 748 declared the Civil Code's failure to protect same-sex marriage unconstitutional, and in 2019, the Legislative Yuan passed a special law on its third reading, making Taiwan the first country in Asia to legalize same-sex marriage. As of the end of 2024, a total of 32,126 same-sex partners have registered their marriages nationwide, including approximately 22,330 women; in 2025, the Executive Yuan passed further amendments to the Artificial Reproduction Act and sent them to the Legislative Yuan for deliberation."
 date: 2026-04-30
-readingTime: 12
+category: 'Society'
+tags:
+  [
+    'LGBTQ+',
+    'Same-sex marriage',
+    'Taiwan',
+    'Chi Chia-wei',
+    'Yeh Yung-chih',
+    'Wei-Meng',
+    'Equality',
+    'Artificial Reproduction Act',
+    'Cross-border same-sex marriage',
+    'Joint adoption',
+  ]
+subcategory: '人權與平等'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Society/LGBTQ.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Society/LGBTQ.md'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:2dceb8d4eac7775f'
 sourceBodyHash: 'sha256:693cd449aa89ed1d'
-translatedAt: '2026-05-01T01:46:13+08:00'
-featured: false
+translatedAt: '2026-12-18T14:57:07.597549+00:00'
 ---
 
 > **30-second overview:** In 2017, Taiwan's Constitutional Court issued Interpretation No. 748, ruling that the Civil Code's failure to protect same-sex marriage was unconstitutional — a landmark in Asia's marriage equality movement. The rainbow road here passed through Chi Chia-wei's decades of solitary struggle, the awakening sparked by the Yeh Yung-chih incident, and the tragic death of Professor Jacques Picoux — culminating in the passage of a special law in 2019. By the end of 2024, more than 32,000 same-sex couples had completed marriage registration nationwide. Today, as same-sex couples like "Wei & Meng" share their everyday love on social media, understanding and acceptance of Taiwan's LGBTQ+ community continues to deepen — but issues around the Assisted Reproduction Act, cross-border parental rights, and anti-discrimination legislation remain to be resolved.

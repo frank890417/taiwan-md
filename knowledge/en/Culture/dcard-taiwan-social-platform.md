@@ -1,17 +1,17 @@
 ---
 title: 'Dcard'
-description: "A website built by a kid from Tainan in a National Taiwan University dormitory to make it easier to make friends — it became Taiwan's most influential social platform for young people, and has been growing up while simultaneously facing the question of whether Dcard is dying."
+description: "In 2011, Lin Yu-chin, a sophomore in the Department of Information Management at National Taiwan University, created Dcard in his dormitory. It attracted university students through school email verification and a midnight card-drawing mechanism. The company was established in 2015, and in 2020, it was selected for Forbes Asia 30 Under 30. In 2021, registration was opened to non-university students. By 2024, its membership exceeded 10 million with monthly unique visitors surpassing 22 million, making it Taiwan's largest homegrown social media platform. In 2025, it ended its services in Japan and Malaysia and began transitioning into what Lin Yu-chin calls an AI agent company, while simultaneously facing questions regarding declining traffic."
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
-    'social media',
-    'Taiwan startup',
-    'younger generation',
-    'forum',
-    'anonymity',
-    'university',
-    'technology',
+    'Social Media',
+    'Taiwanese Startups',
+    'Young Generation',
+    'Forum',
+    'Anonymous',
+    'University',
+    'Technology',
   ]
 subcategory: '網路與數位文化'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a0a6e4b6f985e523'
 sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-11-05T08:17:49.803283+00:00'
+translatedAt: '2026-12-18T15:03:07.246570+00:00'
 ---
 
 # Dcard

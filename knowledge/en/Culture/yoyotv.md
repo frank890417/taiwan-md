@@ -1,16 +1,16 @@
 ---
-title: "EBC YOYO TV: Taiwan's First Children's Channel, A Snail Accompanying Children for Twenty-Eight Years"
-description: "On New Year's Day 1998, EBC Cartoon Channel launched; claiming to be Taiwan's first children's channel, it was renamed EBC YOYO TV two years later. From the YOYO family of hosts leading sing-alongs to Banana Brother hosting since 2000 and winning two Golden Bell Awards, the channel has shaped generations through shows like Super Mobilization and the magical idol drama series Mo Meng Academy."
+title: "YoYo TV: Taiwan's First Children's Channel, a Snail Accompanying Children Growing Up for 28 Years"
+description: "EBC Cartoon Channel launched on New Year's Day 1998; EBC claimed to be Taiwan's first children's channel, renamed EBC YoYo TV in 2000, and assigned to channel 25 in 2005. The channel is known for its snail-shaped logo and the Fruit Family hosts. Banana Brother Lin Lun-yuan has hosted since 2000, winning the Golden Bell Award for Best Host in a Children's Program twice, in 2010 and 2026. YOYO Roll Call released 13 albums, Super Mobilization saw over 500 elementary schools sign up, and Momo Academy aired six seasons. In 2025, a video of dancing to a Douyin song was taken down after sparking parental protests."
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
-    'EBC YOYO TV',
+    'YoYo TV',
     'YOYO TV',
     'EBC',
     'YOYO Family',
     'Banana Brother',
-    'Mo Meng Academy',
+    'Momo Academy',
     "Children's Channel",
     'Super Mobilization',
   ]
@@ -23,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T05:00:18+08:00'
+translatedAt: '2026-12-18T14:42:11.300884+00:00'
 ---
 
 # EBC YOYO TV: Taiwan's First Children's Channel, A Snail Accompanying Children for Twenty-Eight Years
