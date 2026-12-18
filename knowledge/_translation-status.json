@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T17:25:15+08:00",
-    "zhCommitHead": "5ad110c7a9",
+    "lastUpdated": "2026-12-18T17:31:03+08:00",
+    "zhCommitHead": "99d50d333f",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 7,
         "metadata_stale": 72,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "de": {
@@ -118218,8 +118218,8 @@
           "sourceContentHash": "sha256:1dd5debe2ad2116a",
           "sourceBodyHash": "sha256:04eaaa65abb64854",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "99d50d33",
+          "translationLastModified": "2026-12-18T17:25:16+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 58010,
@@ -122852,8 +122852,8 @@
           "sourceContentHash": "sha256:3f1dacee2a60357e",
           "sourceBodyHash": "sha256:a020b00a1c20dafa",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "99d50d33",
+          "translationLastModified": "2026-12-18T17:25:16+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 42660,
@@ -130201,7 +130201,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 56148,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/hu-shih.md",
