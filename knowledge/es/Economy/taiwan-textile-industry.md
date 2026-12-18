@@ -1,17 +1,17 @@
 ---
-title: 'Industria textil de Taiwán: De industria en declive a campeones ocultos de la ropa técnica olímpica'
-description: 'Cómo una industria tradicional que alguna vez fue considerada en declive logró transformar su narrativa de resiliencia, utilizando botellas de plástico recicladas, redes de pesca desechadas e incluso la captura de gases industriales para crear la tecnología textil avanzada que viste a las delegaciones nacionales en los Juegos Olímpicos de París 2024.'
+title: 'La industria textil de Taiwán: De industria en declive a campeones ocultos de la ropa funcional para los Juegos Olímpicos'
+description: 'La industria textil de Taiwán fue el principal motor de divisas en la década de 1960, pero en los años 90 fue etiquetada como una "industria en declive" debido a la presión de los costes. Tras 30 años de transformación tecnológica, hoy suministra más del 70% de los tejidos funcionales para deportes a nivel mundial. Eclat desarrolla más de 3,000 nuevos tipos de tejidos cada año; el uniforme de la delegación de Chinese Taipei en los Juegos Olímpicos de París 2024 fue el primer uniforme olímpico del mundo que integró tecnología de captura de carbono; y 23 de los 48 equipos de la Copa Mundial de la FIFA 2026 utilizarán hilos taiwaneses. La tasa de reciclaje de botellas PET en Taiwán alcanza el 95%, mientras que la "Estrategia de textiles sostenibles y circulares" de la Unión Europea podría poner fin a la tecnología de convertir "botellas en ropa" para el año 2030.'
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
-    'Industria textil',
-    'Campeones ocultos',
+    'industria textil',
+    'campeones ocultos',
     'Juegos Olímpicos',
-    'Economía circular',
+    'economía circular',
     'Far Eastern New Century',
-    'Eclat Textile',
-    'Junyi',
+    'Eclat',
+    'Jiuan',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-04T16:48:28.327984+00:00'
+translatedAt: '2026-12-18T16:22:51.595596+00:00'
 ---
 
 > 30 segundos de resumen: La industria textil de Taiwán fue un motor económico en la década de 1960, pero a principios de los 90 fue etiquetada como una "industria en declive" debido a la presión de costos. Sin embargo, gracias a tres décadas de transformación tecnológica, Taiwán suministra más del 70% de las telas funcionales deportivas al mundo[^1]. Desde la "confección con gases industriales" para el equipo olímpico de China en París 2024[^2], hasta que 23 de los 48 equipos participantes en el Mundial de Clubes 2026 utilizan hilo taiwanés[^3], esta isla está redefiniendo el estándar de la moda sostenible global mediante residuos y tecnología avanzada.

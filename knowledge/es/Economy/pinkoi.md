@@ -1,15 +1,15 @@
 ---
-title: 'Pinkoi: una plataforma taiwanesa que no se apresura a llenar de productos, cómo envía el diseño más allá del mar'
-description: 'En agosto de 2011, Yen Chun-ting y dos socios partieron desde Taipéi; en lugar de convertir Pinkoi en otro mercado de precios, utilizaron la curaduría, la comunidad, la logística transfronteriza y los servicios de datos para encontrar compradores lejanos para productos no estandarizados. Lo más difícil de su modelo es, precisamente, la pregunta que deja: cuando la plataforma se vuelve más experta en recomendar, ¿cuánto espacio queda para la elección humana?'
+title: 'Pinkoi: Una plataforma taiwanesa que no se apresura a saturar sus productos, ¿cómo logra exportar el diseño al extranjero?'
+description: 'En agosto de 2011, Yan Junting, junto con Li Rang y Lin Yijun, fundó Pinkoi en Taipéi. Mediante un sistema de selección, una comunidad de diseñadores, logística transfronteriza y herramientas de datos, la plataforma ayuda a encontrar compradores para productos de diseño que no pueden estandarizarse fácilmente. En 2018, la plataforma contaba con 4 millones de miembros internacionales; en 2023, el tráfico extranjero superó por primera vez el 30%. Informes de 2024 indican que cuenta con 52,000 marcas, 2 millones de productos y 6.25 millones de miembros. Tras incursionar en el crowdfunding en 2022, en 2023 lanzó un modelo inteligente de estilo de vida basado en más de 7,200 millones de datos de comportamiento de consumo, poniendo a prueba los límites entre el logro y la capacidad de elección.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
     'Pinkoi',
-    'comercio electrónico',
-    'diseño',
-    'economía creativa',
-    'nueva industria emergente en Taiwán',
+    'Comercio electrónico',
+    'Diseño',
+    'Economía creativa',
+    'Startups taiwanesas',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/Pinkoi.md'
-sourceCommitSha: 'bd1fd7a91'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:dadf1d689c0dbe2c'
 sourceBodyHash: 'sha256:2a507ef221850519'
-translatedAt: '2026-09-12T01:48:42+08:00'
+translatedAt: '2026-12-18T16:28:27.089336+00:00'
 ---
 
 > **Resumen en 30 segundos:** En agosto de 2011, Yen Chun-ting, Li Rang y Lin Yi-chun fundaron Pinkoi desde Taipéi. Utiliza un sistema de curaduría para gestionar la creatividad original, un equipo local y logística para el comercio transfronterizo, y transforma los datos de consumo acumulados durante años en servicios de recomendación y de marca. La intuición inversa de Pinkoi es: una plataforma de comercio electrónico que no persigue primero tener el mayor número de productos, sino que primero convierte los productos de diseño "difíciles de describir, transportar y encontrar" en algo cotidiano intercambiable a través de las fronteras. [^1] [^2]

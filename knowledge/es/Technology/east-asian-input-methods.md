@@ -1,15 +1,15 @@
 ---
-title: 'El conflicto de civilizaciones en el teclado: un siglo de evolución de los métodos de entrada de texto en Asia Oriental'
-description: 'Cuando todos los teclados del mundo son iguales, ¿cómo meten las diferentes civilizaciones sus escrituras en 26 letras latinas? Desde el zhuyin de Taiwán hasta el dubeolsik de Corea, los métodos de entrada son una silenciosa batalla por la defensa cultural'
+title: 'Conflicto de civilizaciones en el teclado: la evolución centenaria de los métodos de entrada de caracteres de Asia Oriental'
+description: 'Mientras que los teclados de todo el mundo utilizan la disposición QWERTY diseñada para las máquinas de escribir inglesas en la década de 1870, los caracteres chinos superan los 50,000. Taiwán utiliza el Zhuyin: el alfabeto fonético establecido en la Conferencia de Unificación de la Pronunciación de 1913 y publicado oficialmente en 1918, totalmente independiente del alfabeto latino. En 1976, Chu Bong-fu inventó el método de entrada Cangjie basado en la descomposición de caracteres, renunciando a su patente en 1982. China promulgó el esquema de Pinyin en 1958 y comenzó a promover los caracteres simplificados en 1956; además, en 1983 apareció el método Wubi de Wang Yongmin. Corea utiliza el Hangul creado por el Rey Sejong en 1443, un sistema de dos fases que distribuye las 24 letras entre la mano izquierda y la derecha.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'métodos de entrada',
+    'método de entrada',
     'tecnología',
     'cultura',
-    'zhuyin',
-    'cangjie',
+    'Zhuyin',
+    'Cangjie',
     'teclado',
     'digitalización',
     'Asia Oriental',
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:56:50.873872+00:00'
+translatedAt: '2026-12-18T16:50:41.644078+00:00'
 ---
 
 # El conflicto de civilizaciones en el teclado: un siglo de evolución de los métodos de entrada de texto en Asia Oriental
