@@ -1,0 +1,132 @@
+"""
+test_wake_context_tiers.py — wake-context.py 分級輸出原型（2026-12-19 wake-audit）
+
+守三件事：
+1. 只擷取不改寫：分級檔裡留下來的每一行都要在來源檔找得到。
+2. 判不準就全載：不認得的班別、沒給班別，都回 full。
+3. 讀取憑證缺一段就不開收據。
+"""
+import importlib.util
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("wake_context_tiers", ROOT / "scripts/tools/wake-context.py")
+wc = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(wc)
+
+MAN_LINES = (ROOT / "docs/semiont/MANIFESTO.md").read_text(encoding="utf-8").split("\n")
+MAN_SET = {l.strip() for l in MAN_LINES}
+
+
+def _kernel_lines(tier):
+    text, _ = wc.kernel_section(MAN_LINES, tier)
+    return [l.strip() for l in text.split("\n") if l.strip() and not l.startswith("（此處一張")]
+
+
+def test_kernel_is_verbatim_extraction_not_a_rewrite():
+    for tier in ("lean", "core"):
+        foreign = [l for l in _kernel_lines(tier) if l not in MAN_SET]
+        assert foreign == [], f"{tier} 級身份核心出現來源檔沒有的行：{foreign[:3]}"
+
+
+def test_core_kernel_always_carries_the_load_bearing_sections_in_full():
+    text, _ = wc.kernel_section(MAN_LINES, "core")
+    for anchor in ("### 需要人類決策（Human 必做）", "### 缺席協議", "涉及政治立場的內容",
+                   "六種最常見的幻覺 pattern", "場景動作 + 場地細節 detail",
+                   "## 我怎麼說話", "### 自稱：台灣，不是「這座島」",
+                   "### 11. 書寫節制", "#### 11.4 電報腔", "### 14. 高儀器化"):
+        assert anchor in text, f"core 級身份核心少了：{anchor}"
+
+
+def test_core_is_smaller_than_lean_is_smaller_than_full():
+    full = wc.sec_manifesto_core(MAN_LINES)
+    lean, _ = wc.kernel_section(MAN_LINES, "lean")
+    core, _ = wc.kernel_section(MAN_LINES, "core")
+    assert len(core) < len(lean) < len(full)
+
+
+def test_strip_history_drops_footers_and_long_tables_only():
+    src = "\n".join([
+        "### 一條規則", "", "規則本文。", "",
+        "| a | b |", "| - | - |", *[f"| {i} | x |" for i in range(12)], "",
+        "| 短 | 表 |", "| - | - |", "| 1 | 2 |", "",
+        "_v1.2 | 某次改版的註腳_", "",
+        "**誕生**：某天有人說了一句話。", "",
+        "規則的第二段。",
+    ])
+    out, dropped = wc.strip_history(src)
+    assert "規則本文。" in out and "規則的第二段。" in out and "| 短 | 表 |" in out
+    assert "_v1.2" not in out and "某天有人說" not in out and "| 11 | x |" not in out
+    assert "此處一張 12 列的表省略" in out
+    assert len(dropped) == 3
+
+
+def test_top5_core_keeps_rule_and_operation_drops_verification_history():
+    src = ("**#15 反覆浮現要儀器化** — 規則本句。\n\n"
+           "- **觸發**：某次事件\n- **操作**：升 canonical\n"
+           "- **驗證**：20 次\n  - #8（2026-04-18）一長串\n"
+           "- **延伸（某某層）**：另一長串\n- **元規則**：pipeline 會膨脹")
+    out, dropped = wc.top5_core(src)
+    assert "規則本句" in out and "升 canonical" in out and "pipeline 會膨脹" in out
+    assert "一長串" not in out and "20 次" not in out
+    assert dropped == 3
+
+
+def test_neural_split_keeps_recent_in_full_and_titles_for_the_rest():
+    import datetime as dt
+    src = ("## 神經迴路\n\n- **舊教訓**：四月的事（2026-04-03）很長的說明\n"
+           "- **新教訓**（2026-12-10）：上週才加的完整內容\n- **沒日期的本能**：說明")
+    body, n_recent, n_titles = wc.neural_split(src, 45, today=dt.date(2026, 12, 19))
+    assert (n_recent, n_titles) == (1, 2)
+    assert "上週才加的完整內容" in body and "很長的說明" not in body
+    assert "- 舊教訓（2026-04）" in body and "- 沒日期的本能" in body
+    body0, r0, t0 = wc.neural_split(src, 0, today=dt.date(2026, 12, 19))
+    assert (r0, t0) == (0, 3) and "上週才加的完整內容" not in body0
+
+
+def test_groundtruth_digest_counts_what_it_hides():
+    commits = [f"{i:07x}aaa 2026-12-18 10:00:00 +0800 🧬 [semiont] babel: ja 批次 12 篇" for i in range(30)]
+    commits += [f"{i:07x}bbb 2026-12-18 11:00:00 +0800 🧬 [semiont] heal: 修第 {i} 件" for i in range(50)]
+    gt = "📊 vitals | articles=1\n\n🕐 過去 48hr commits（本機 HEAD 與 origin/main 同步）：\n" + "\n".join(commits)
+    out, dropped = wc.groundtruth_digest(gt, 10)
+    assert "📊 vitals" in out
+    assert out.count("heal: 修第") == 10 and "babel: ja 批次" not in out
+    assert "48 小時共 80 筆：babel 批次 30 筆不列、其餘 50 筆列最新 10 筆" in out
+    assert dropped == ["commit 清單 70 筆"]
+
+
+def test_unknown_or_missing_shift_falls_back_to_full():
+    assert wc.resolve_tier(None, None)[0] == "full"
+    assert wc.resolve_tier(None, "twmd-some-new-routine")[0] == "full"
+    assert wc.resolve_tier(None, "twmd-maintainer-daily")[0] == "full"   # 高風險席位刻意不在表裡
+    assert wc.resolve_tier(None, "twmd-rewrite-daily")[0] == "full"
+    assert wc.resolve_tier(None, "twmd-routine-sync")[0] == "core"
+    assert wc.resolve_tier("lean", "twmd-routine-sync")[0] == "lean"      # 明確指定優先
+
+
+def test_high_stake_seats_are_not_in_the_tier_table():
+    for seat in ("twmd-maintainer-daily", "twmd-rewrite-daily", "twmd-distill-weekly",
+                 "twmd-self-evolve-weekly", "twmd-weekly-report-sun", "twmd-review-stock",
+                 "twmd-spore-publish-daily", "twmd-routine-audit-weekly"):
+        assert seat not in wc.SHIFT_TIERS
+
+
+def test_ack_refuses_a_receipt_when_any_section_is_missing(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(wc, "RECEIPT_PENDING", tmp_path / "pending.json")
+    monkeypatch.setattr(wc, "RECEIPT_FILE", tmp_path / "receipt.json")
+    monkeypatch.setattr(wc, "REPO", tmp_path)
+    (tmp_path / "pending.json").write_text(json.dumps({
+        "issued_at": "2026-12-19T01:00:00", "tier": "core", "file": "x.md",
+        "canaries": {"kernel": "a1b2", "handoff": "c3d4", "neural-recent": "e5f6"}}), encoding="utf-8")
+    assert wc.ack("a1b2,c3d4") == 2
+    assert "neural-recent" in capsys.readouterr().out
+    assert not (tmp_path / "receipt.json").exists()
+    assert wc.ack("kernel:a1b2, handoff:c3d4, e5f6") == 0
+    assert json.loads((tmp_path / "receipt.json").read_text(encoding="utf-8"))["tier"] == "core"
+    assert wc.receipt_status() == 0
+
+
+def test_receipt_status_is_loud_without_a_receipt(tmp_path, monkeypatch):
+    monkeypatch.setattr(wc, "RECEIPT_FILE", tmp_path / "nope.json")
+    assert wc.receipt_status() == 2
