@@ -1,9 +1,9 @@
 ---
-title: 'Taiwan Furry-Kultur: Vom Netzwerk in den öffentlichen Raum'
-description: 'Wie taiwanesische Furry-Fans in den 2000er-Jahren über soziale Netzwerke verbunden wurden und seitdem in Bibliotheken, Kongresse und gemeinnützige Organisationen aktiv sind – zwischen Charaktergestaltung, Kostümen, Organisation und Wohltätigkeit.'
+title: 'Die Furry-Kultur in Taiwan: Vom Internet-Subreddit in den öffentlichen Raum'
+description: "Taiwanische Furries bildeten Anfang der 2000er Jahre über das Internet Gemeinschaften und knüpften durch die Erstellung anthropomorpher Tiercharaktere Verbindungen untereinander. Die Veranstaltung 'Furry Unlimited' im Jahr 2025 verzeichnete 3.251 Teilnehmer, darunter 689 Fursuiter, die gemeinsam für ein Foto posierten und NT$ 961.500 an Spenden sammelten. Die siebte Ausgabe im Jahr 2024 fand als Teegesellschaft in der Hauptbibliothek der Stadt Kaohsiung statt, bei der über 300 Fursuiter aus 13 Ländern anwesend waren. Von Online-Charakterdesign bis hin zu Hotel-Jahrestreffen, Bibliotheksveranstaltungen und zivilen Organisationen – Furries bringen ihre Subkultur in den öffentlichen Raum."
 date: 2026-04-01
 category: 'Culture'
-tags: ['Furry', 'Subkultur', 'Kostüm', 'taiwanesische Kultur']
+tags: ['Furry', 'Subkultur', 'Fursuit', 'Taiwanische Kultur']
 subcategory: '次文化與青年文化'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -12,10 +12,10 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣獸迷文化.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7f4fc66b36800cb9'
 sourceBodyHash: 'sha256:3e6fa91c9ef25405'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-18T12:22:50.122297+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Furry (deutsche Bezeichnung für Fans von anthropomatischen Tieren) ist eine Fangemeinde, die anthropomorphe Tierfiguren schätzt. Wissenschaftliche Studien zeigen, dass sich die taiwanesische Furry-Community Anfang der 2000er-Jahre über das Internet organisierte; mehr als zwei Jahrzehnte später reicht die Aktivität von online Charakterentwicklungen über Hotelkongresse, Bibliothekskooperationen bis hin zu formellen Bürgergruppen. Bei Infurnity 2025 nahmen 3.251 Teilnehmer teil, 689 Träger von Fursuits stellten sich für das Gruppenfoto auf, und es wurden 961.500 taiwanesische Dollar gesammelt. [^1]

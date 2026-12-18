@@ -1,15 +1,15 @@
 ---
-title: 'Koreaner in Taiwan: Vom koreanischen Schulstandort Kaohsiung bis zum Lebensnetzwerk auf dem Smartphone-Bildschirm'
-description: 'Die Koreaner in Taiwan sind nicht nur eine Gruppe von Social-Media-Berühmtheiten, sondern ein Alltag, der durch alte Gemeinschaften in Kaohsiung, zweisprachige Bildung, Jugendaustausch, Auslandsstudierende und internationale Familien gewebt wird.'
+title: 'Koreaner in Taiwan: Vom koreanischen Internationalen Schulnetzwerk in Kaohsiung bis hin zum digitalen Lebensnetzwerk'
+description: 'Im Jahr 2013 hatte die koreanische internationale Schule in Kaohsiung in der Nachmittagsklasse nur 20 Schüler; die Kinder besuchten vormittags taiwanische Grundschulen und lernten nachmittags Koreanisch sowie traditionelle Siwu-Musik. Im Jahr 2016 gab es 402 in Kaohsiung lebende koreanische Staatsbürger und 120 Mitglieder im koreanischen Verein. Im Jahr 2024 kamen 2.418 koreanische Schüler nach Taiwan, während 2.150 taiwanische Studenten nach Korea gingen; die Hanyang Universität hat Partnerschaften mit 34 taiwanischen Universitäten geschlossen. Das taiwanesisch-koreanische Working-Holiday-Visum wurde 2011 eingeführt und richtet sich an Antragsteller im Alter von 18 bis 34 Jahren. In den letzten Jahren haben Creator wie Weisuanren und Jinzhengu diese Gemeinschaft bekannter gemacht.'
 date: 2026-08-21
 category: 'Society'
 tags:
   [
     'Koreaner in Taiwan',
-    'koreanische Einwanderung',
-    'Taiwan-Korea-Austausch',
-    'koreanisches Schulzentrum Kaohsiung',
-    'interkulturelles Leben',
+    'Koreanische Immigration',
+    'Taiwan-Korea Austausch',
+    'Koreanische Internationale Schule Kaohsiung',
+    'Interkulturelles Leben',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-18T00:53:15+08:00'
+translatedAt: '2026-12-18T11:53:45.870253+00:00'
 ---
 
 ![Nachtszene von Kaohsiung. Diese Stadt war eine wichtige Lebenskulisse für die koreanischen Gemeinschaften und lokale Koreanervereine in Taiwan.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)
