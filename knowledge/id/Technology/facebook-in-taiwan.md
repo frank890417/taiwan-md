@@ -1,16 +1,16 @@
 ---
-title: 'Facebook: Dari "Gelora Mencuri Tanaman" ke Pedang Bermata Dua Demokrasi Digital, Koordinat Biru yang Mendefinisikan 20 Tahun Media Sosial Taiwan'
-description: 'Tahun 2009, "Happy Farm" memicu gelora mencuri tanaman di Taiwan; 2014, platform ini menjadi saraf mobilisasi Gerakan Bunga Matahari. Facebook di Taiwan telah melalui dua identitas: "infrastruktur" dan "medan perang kognitif"; kontroversi sensor 2025 memberinya gelar baru: titik asal pengungsi FB.'
+title: 'Facebook: Dari Tren "Mencuri Sayur" hingga Pedang Bermata Dua Demokrasi Digital, Menentukan Koordinat Biru Media Sosial Taiwan Selama Dua Dekade'
+description: 'Didirikan di asrama Harvard pada tahun 2004, Facebook mulai merambah seluruh lapisan usia di Taiwan melalui fenomena "FarmVille" pada tahun 2009. Gerakan Sunflower pada tahun 2014 mengubahnya menjadi platform mobilisasi untuk siaran langsung dan penggalangan bantuan logistik. Setelah kantor Meta Taiwan didirikan pada tahun 2015 dan pindah ke Nanshan Plaza Taipei pada tahun 2019, berbagai isu seperti serangan kelompok Diba, kecurigaan suap terhadap halaman penggemar, serta kontroversi algoritma menjadikannya sekaligus alun-alun diskusi publik dan garis depan perang kognitif. Kontroversi moderasi konten pada tahun 2025 memicu gelombang eksodus sekitar 20.000 pengguna Facebook, meskipun tingkat jangkauan pada akhir tahun masih melampaui 75%, pangsa pasarnya terus menurun dari 61% pada tahun 2022.'
 date: 2026-05-01
 category: 'Technology'
 tags:
   [
     'Facebook',
-    'media sosial',
-    'demokrasi digital',
-    'Gerakan Bunga Matahari',
-    'perang kognitif',
-    'informasi palsu',
+    'Media Sosial',
+    'Demokrasi Digital',
+    'Gerakan Sunflower',
+    'Perang Kognitif',
+    'Misinformasi',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-07-29T04:32:46+08:00'
+translatedAt: '2026-12-18T14:53:05.223454+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

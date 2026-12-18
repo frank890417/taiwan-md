@@ -1,15 +1,15 @@
 ---
-title: 'Palakaw: Apartemen Tiga Lapis Ikan dan Kontrak Ekologis di Lahan Basah Mataan'
-description: 'Di lahan basah Mataan, Hualien, masyarakat Amis memanfaatkan "limbah" alam untuk membangun habitat tiga lapis bagi ikan dan udang. Metode tradisional bernama "Palakaw" ini tidak mengandalkan pengejaran, melainkan melalui "pemberian" untuk mendapatkan berkah alam, mencerminkan kearifan ekologis selama ribuan tahun.'
+title: "Palakaw: Apartemen Ikan Tiga Lapis dan Kontrak Ekologi di Lahan Basah Mata'an"
+description: "Palakaw adalah metode penangkapan ikan di lahan basah yang diwariskan oleh suku Amis di suku Mata'an, Desa Guangfu, Hualien. Dalam bahasa asli suku tersebut, istilah ini berarti mengubah limbah kehidupan menjadi rumah bagi ikan dan udang. Masyarakat suku membangun tiga lapisan habitat menggunakan bambu besar, ranting pohon Jiuqiong, dan tanaman air, yang memungkinkan belut, ikan kecil, udang, serta ikan nila tinggal di lapisan yang berbeda, kemudian dipanen menggunakan keranjang ikan atau jaring; celah di antara dahan dan daun memungkinkan individu muda untuk meloloskan diri, sehingga menciptakan sistem penangkapan ikan yang terkendali dan berkelanjutan. Pada tahun 2021, metode ini memperoleh Hak Cipta Pengetahuan Tradisional Masyarakat Adat dan dianggap sebagai pelopor pengetahuan ekologi tradisional serta terumbu karang buatan."
 date: 2026-05-08
 category: 'Nature'
 tags:
   [
     'Suku Amis',
-    'Mataan',
+    "Mata'an",
     'Palakaw',
-    'kearifan ekologis',
-    'metode penangkapan ikan tradisional',
+    'Kebijaksanaan Ekologi',
+    'Metode Penangkapan Ikan Tradisional',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-05T02:43:01+08:00'
+translatedAt: '2026-12-18T15:08:32.208943+00:00'
 ---
 
 > **Ringkasan 30 Detik:** "Palakaw" adalah kearifan ekologis penangkapan ikan yang diwariskan selama ribuan tahun oleh suku Amis di desa Mataan, Hualien. Masyarakat memanfaatkan bambu, ranting pohon, dan tanaman air untuk membangun sebuah "apartemen tiga lapis" di lahan basah guna mensimulasikan habitat alami yang menarik biota masuk ke dalamnya. Metode "menangkap tanpa memburu" ini merupakan pelopor teknologi terumbu buatan di Taiwan, sekaligus menjadi model global bagi Pengetahuan Ekologi Tradisional (TEK) di mata akademisi modern—sebuah kontrak berkelanjutan antara manusia dan alam yang hidup berdampingan.

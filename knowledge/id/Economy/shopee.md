@@ -1,16 +1,16 @@
 ---
-title: 'Shopee: Jejak Ekspansi Kekaisaran Oranye dan Pertarungan Masyarakat Digital'
-description: 'Shopee yang masuk Taiwan pada 2015 mengalahkan PChome dengan subsidi biaya kirim gratis, lalu menguasai "mil terakhir" logistik lewat 2.500 toko "store-to-store", kini dikejar dari belakang oleh Coupang Korea. Tanda oranye kini hadir di ujung gang, namun keraguan soal modal darat lewat kepemilikan Tencent, kerentanan penipuan yang menempati peringkat tertinggi toko berisiko tinggi, serta puluhan ribu ton limbah kemasan tiap tahun, turut tersimpan dalam masyarakat digital Taiwan.'
+title: 'Shopee: Jejak Ekspansi Imperium Oranye dan Pertarungan dalam Masyarakat Digital'
+description: 'Shopee yang memasuki pasar Taiwan pada tahun 2015 memicu perang e-commerce melalui antarmuka asli seluler dan subsidi gratis ongkir. Setelah tahun 2020, platform ini beralih ke arah live streaming sosial; pada tahun 2024, Shopee Live rata-rata menarik 350 juta penayangan setiap bulannya. Layanan pengiriman toko-ke-toko yang dimulai pada tahun 2021 telah memiliki lebih dari 2.500 gerai pada tahun 2025, dengan loker pengambilan melayani lebih dari 70% volume pengiriman. Di balik kenyamanan tersebut, terdapat keraguan mengenai modal Tiongkok melalui kepemilikan saham Tencent, celah penipuan yang menempatkannya sebagai toko berisiko tinggi nomor satu, serta masalah limbah kemasan belanja daring yang melebihi 50.000 metrik ton per tahun yang belum teratasi. Mulai tahun 2024, Shopee juga menghadapi tantangan kuat dari Coupang Korea.'
 date: 2026-08-05
 category: 'Economy'
 tags:
   [
-    'E-commerce',
+    'e-commerce',
     'Shopee',
-    'Live Streaming Jualan',
-    'Revolusi Logistik',
-    'Kontroversi Modal Darat',
-    'Kompetisi Coupang',
+    'live streaming commerce',
+    'revolusi logistik',
+    'kontroversi modal Tiongkok',
+    'persaingan dengan Coupang',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-06T18:32:28+08:00'
+translatedAt: '2026-12-18T15:13:16.698851+00:00'
 ---
 
 # Shopee: Jejak Ekspansi Kekaisaran Oranye dan Pertarungan Masyarakat Digital

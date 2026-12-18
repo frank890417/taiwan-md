@@ -1,18 +1,18 @@
 ---
-title: 'EBS YOYO TV: Saluran Anak Pertama Taiwan, Seorang Keong Menemani Anak-Anak Tumbuh Dewasa Selama Dua Puluh Delapan Tahun'
-description: 'Pada 1 Januari 1998, Saluran Kartun EBS mulai siaran, EBS mengklaim sebagai saluran anak pertama di Taiwan, dua tahun kemudian berganti nama menjadi EBS YOYO TV. Kakak-kakak Keluarga YOYO mengajak anak-anak bernyanyi dan menari; Kakak Pisang telah menjadi pembawa acara sejak 2000 hingga sekarang, dua kali memenangkan Penghargaan Golden Bell untuk Pembawa Acara Anak-Anak Terbaik; Super Mobilisasi memungkinkan sekolah dasar se-Taiwan membentuk tim dan muncul di TV, sedangkan Meng Xue Yuan membuat drama idol sihir untuk anak-anak pra-sekolah.'
+title: 'ETTV Kids: Saluran Anak Pertama di Taiwan, Seekor Siput yang Menemani Tumbuh Kembang Anak Selama Dua Puluh Delapan Tahun'
+description: 'Saluran ETTV Cartoon mengudara pada hari Tahun Baru 1998, dan ETTV menyebut dirinya sebagai saluran anak pertama di Taiwan. Pada tahun 2000, namanya berubah menjadi ETTV Kids, dan pada tahun 2005 ditetapkan pada kanal 25. Saluran ini terkenal dengan logo berbentuk siput serta karakter Kakak dan Kakak Perempuan Keluarga Buah; Kakak Pisang, Lin Lun-yuan, telah membawakan acara sejak tahun 2000 dan dua kali memenangkan penghargaan pembawa acara program anak Golden Bell Awards pada tahun 2010 dan 2026. Album "YOYO Dian Dian Ming" telah merilis 13 album, "Super Mobilization" diikuti oleh lebih dari 500 sekolah dasar, dan "The Mộng Học Viên" ditayangkan selama enam musim. Pada tahun 2025, sebuah video lagu TikTok yang memicu protes orang tua akhirnya diturunkan.'
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
-    'EBS YOYO TV',
+    'ETTV Kids',
     'YOYO TV',
-    'EBS TV',
+    'ETTV',
     'Keluarga YOYO',
     'Kakak Pisang',
-    'Meng Xue Yuan',
+    'The Mộng Học Viên',
     'Saluran Anak',
-    'Super Mobilisasi',
+    'Super Mobilization',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T03:33:42.176397+00:00'
+translatedAt: '2026-12-18T14:45:12.644251+00:00'
 ---
 
 # EBC Yoyo TV: Saluran Anak Pertama Taiwan, Seorang Keong Menemani Anak-Anak Tumbuh Dewasa Selama Dua Puluh Delapan Tahun

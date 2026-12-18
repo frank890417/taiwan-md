@@ -1,9 +1,9 @@
 ---
-title: 'Pinkoi: Platform Taiwan yang Tidak Terburu-buru Memenuhi Barang, Bagaimana Ia Mengirim Desain Melintasi Laut'
-description: 'Agustus 2011, Yen Chun-ting bersama dua mitra memulai dari Taipei, tidak membuat Pinkoi jadi pasar harga lain, melainkan lewat kurasi, komunitas, logistik lintas batas, dan layanan data, menemukan pembeli jauh untuk barang non-standar. Tantangan terberatnya, justru jadi pertanyaan yang tersisa: saat platform semakin pandai merekomendasikan, ruang pilihan antar manusia tersisa berapa?'
+title: 'Pinkoi: Sebuah platform Taiwan yang tidak terburu-buru memenuhi produk, bagaimana cara mengirimkan desain ke luar negeri'
+description: 'Pada Agustus 2011, Yan Junting bersama Li Rang dan Lin Yijun mendirikan Pinkoi di Taipei. Dengan sistem kurasi, komunitas desainer, logistik lintas batas, serta alat data, mereka membantu produk desain yang sulit distandarisasi untuk menemukan pembeli. Pada tahun 2018, platform ini memiliki 4 juta anggota internasional, dan pada tahun 2023, lalu lintas luar negeri pertama kalinya melampaui tiga puluh persen; laporan tahun 2024 menyebutkan bahwa mereka memiliki 52.000 merek, 2 juta produk, dan 6,25 juta anggota. Pada tahun 2022, mereka merambah ke penggalangan dana massal (crowdfunding), dan pada tahun 2023, dengan lebih dari 7,2 miliar data perilaku konsumsi, mereka meluncurkan model cerdas gaya hidup, yang membuat batasan antara pencapaian dan hak pilihan menjadi perhatian.'
 date: 2026-08-15
 category: 'Economy'
-tags: ['Pinkoi', 'e-komers', 'desain', 'ekonomi kreatif', 'startup Taiwan']
+tags: ['Pinkoi', 'E-commerce', 'Desain', 'Ekonomi Kreatif', 'Startup Taiwan']
 subcategory: '新創經濟'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/Pinkoi.md'
-sourceCommitSha: 'bd1fd7a91'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:dadf1d689c0dbe2c'
 sourceBodyHash: 'sha256:2a507ef221850519'
-translatedAt: '2026-09-12T19:57:13+08:00'
+translatedAt: '2026-12-18T14:40:49.954506+00:00'
 ---
 
 > **Ringkasan 30 detik:** Agustus 2011, Yen Chun-ting, Li Rang, dan Lin Yi-chun mendirikan Pinkoi dari Taipei. Ia menangani karya asli dengan sistem kurasi, tim lokal dan logistik untuk lintas batas, lalu mengubah data konsumen bertahun-tahun menjadi rekomendasi dan layanan brand. Keunikan Pinkoi: sebuah e-komers tidak mengejar jumlah barang terbanyak dulu, justru mengubah barang desain yang "sulit dideskripsikan, dikirim, dan ditemukan" jadi barang tukar lintas batas sehari-hari. [^1] [^2]

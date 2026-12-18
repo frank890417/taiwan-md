@@ -1,13 +1,13 @@
 ---
 title: 'Dcard'
-description: 'Sebuah situs web yang ditulis oleh seorang anak Tainan di asrama NTU agar ia lebih mudah berkenalan dengan teman baru, berkembang menjadi platform media sosial paling berpengaruh bagi anak muda Taiwan, lalu terus berkembang sambil menghadapi pertanyaan "apakah Dcard akan runtuh?".'
+description: 'Pada tahun 2011, Lin Yu-chin, seorang mahasiswa tahun kedua Departemen Manajemen Informasi di Universitas Nasional Taiwan, menulis Dcard di asramanya. Platform ini menarik minat mahasiswa melalui verifikasi email universitas dan mekanisme penarikan kartu tengah malam. Perusahaan didirikan pada tahun 2015, masuk dalam daftar Forbes Asia 30 Under 30 pada tahun 2020, membuka registrasi bagi non-mahasiswa pada tahun 2021, dan pada tahun 2024 jumlah anggotanya menembus angka sepuluh juta dengan pengunjung unik bulanan melebihi 22 juta, menjadikannya komunitas asli lokal dengan trafik terbesar di Taiwan. Pada tahun 2025, layanan di Jepang dan Malaysia dihentikan, dan pada tahun yang sama mulai bertransformasi menjadi perusahaan agen AI sebagaimana disebut oleh Lin Yu-chin, sembari menghadapi keraguan terkait penurunan trafik.'
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
-    'Media sosial',
+    'Media Sosial',
     'Startup Taiwan',
-    'Generasi muda',
+    'Generasi Muda',
     'Forum',
     'Anonim',
     'Universitas',
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a0a6e4b6f985e523'
 sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-11-05T04:11:49.930096+00:00'
+translatedAt: '2026-12-18T15:05:14.568845+00:00'
 ---
 
 # Dcard
