@@ -1,0 +1,80 @@
+# measured: 2026-12-19 00:58:22 +0800  cmd: python3 item5.py $WT 2026-12-05T00:00:00+08:00  (origin/main=de90517d8a)
+# PROXY ONLY: fail-memo.json = dispatcher's cumulative non-capacity failure count per lang:zh_path (max-merged, never reset; committed alongside each batch). It is NOT report.jsonl: no attempts, no gate names, no worker per failure.
+# fail-memo baseline: a6ea58717f (2026-12-04 23:51:52)  → origin/main last change f6b6fd8853 (2026-12-18 23:54:27)
+# keys: baseline 4617, now 5024; keys that decreased (should be 0): 0; keys dropped: 0
+# total recorded non-capacity failures in window (sum of increments): 1145 over 531 lang:article keys
+
+lang | committed translation files (passes landed) | failures recorded (fail-memo Δ) | keys failed | keys with Δ≥5 | keys with Δ≥8 | landed/(landed+fail)
+en | 598 | 40 | 25 | 1 | 0 | 94%
+ja | 550 | 63 | 33 | 3 | 0 | 90%
+ko | 607 | 74 | 44 | 1 | 1 | 89%
+es | 579 | 84 | 39 | 2 | 1 | 87%
+fr | 572 | 61 | 36 | 2 | 0 | 90%
+vi | 527 | 128 | 80 | 2 | 2 | 80%
+id | 526 | 101 | 47 | 2 | 2 | 84%
+pt | 570 | 48 | 21 | 1 | 1 | 92%
+hi | 511 | 257 | 77 | 15 | 9 | 67%
+ar | 569 | 132 | 53 | 6 | 3 | 81%
+ru | 566 | 80 | 41 | 4 | 1 | 88%
+de | 499 | 77 | 35 | 3 | 1 | 87%
+ALL | 6674 | 1145 | 531 | 42 | 21 | 85%
+
+# landed translation files by worker tag (single-worker batches = exact attribution; "+" = mixed batch)
+  macm4max+nemo: 4546
+  macm4max: 1652
+  nemo: 320
+  haiku1+macm4max+nemo: 84
+  haiku1+macm4max: 47
+  haiku1+nemo: 18
+  haiku1: 7
+# single-worker batches, files per worker × lang
+  haiku1: en=1, ja=2, ko=0, es=1, fr=0, vi=2, id=0, pt=0, hi=0, ar=0, ru=1, de=0
+  macm4max: en=136, ja=107, ko=151, es=132, fr=110, vi=139, id=152, pt=170, hi=140, ar=170, ru=128, de=117
+  nemo: en=39, ja=29, ko=37, es=37, fr=25, vi=24, id=21, pt=19, hi=16, ar=27, ru=26, de=20
+
+# top 20 lang:article by failures recorded in window (Δ) with all-time count
+  Δ 23  all-time  32  hi:Culture/支語誤判學.md
+  Δ 18  all-time  51  de:Lifestyle/台灣醫療與全民健保.md
+  Δ 18  all-time  18  es:Society/認知作戰.md
+  Δ 17  all-time  22  hi:Music/蘇打綠.md
+  Δ 17  all-time  24  id:Society/苯駢芘食安事件.md
+  Δ 17  all-time  78  hi:Society/醫療法.md
+  Δ 16  all-time  23  id:Society/認知作戰.md
+  Δ 16  all-time  99  hi:Society/台灣新冠疫情與疫苗.md
+  Δ 16  all-time  24  ar:Society/苯駢芘食安事件.md
+  Δ 16  all-time  90  hi:Technology/Threads在台灣.md
+  Δ 16  all-time  21  ar:Economy/台灣企業：大立光電.md
+  Δ 15  all-time  21  hi:Society/認知作戰.md
+  Δ 15  all-time  21  vi:People/王建民.md
+  Δ 10  all-time  19  hi:Geography/苗栗縣.md
+  Δ  9  all-time  10  pt:People/呱吉.md
+  Δ  9  all-time  17  ar:Culture/支語誤判學.md
+  Δ  9  all-time   9  hi:Society/台灣的企鵝.md
+  Δ  9  all-time   9  ko:People/邵友濂.md
+  Δ  8  all-time   8  vi:People/邵友濂.md
+  Δ  8  all-time   8  hi:Art/公共藝術.md
+
+# top 20 lang:article by all-time fail count (fail-memo now)
+  all-time 317  Δwindow   0  ru:Politics/309本里長帳簿.md
+  all-time  99  Δwindow  16  hi:Society/台灣新冠疫情與疫苗.md
+  all-time  90  Δwindow  16  hi:Technology/Threads在台灣.md
+  all-time  78  Δwindow  17  hi:Society/醫療法.md
+  all-time  76  Δwindow   0  vi:Economy/新台幣.md
+  all-time  70  Δwindow   0  vi:Society/台灣新冠疫情與疫苗.md
+  all-time  57  Δwindow   0  vi:Lifestyle/台灣教育制度.md
+  all-time  54  Δwindow   2  ar:Art/台灣電影.md
+  all-time  51  Δwindow   0  ja:Technology/台灣人工智慧學校.md
+  all-time  51  Δwindow  18  de:Lifestyle/台灣醫療與全民健保.md
+  all-time  43  Δwindow   0  fr:History/嘉義農林.md
+  all-time  39  Δwindow   0  vi:Food/鱔魚意麵.md
+  all-time  35  Δwindow   0  hi:Society/台灣少子化危機.md
+  all-time  34  Δwindow   0  es:Art/笠詩社.md
+  all-time  32  Δwindow  23  hi:Culture/支語誤判學.md
+  all-time  31  Δwindow   0  es:Society/苯駢芘食安事件.md
+  all-time  29  Δwindow   4  fr:Society/苯駢芘食安事件.md
+  all-time  28  Δwindow   0  ru:Society/報導者.md
+  all-time  28  Δwindow   0  hi:People/這群人.md
+  all-time  28  Δwindow   0  hi:History/跨黨派的好政策.md
+
+# all-time fail-count distribution (10 = ≥10): [(1, 2110), (2, 902), (3, 421), (4, 296), (5, 294), (6, 266), (7, 179), (8, 131), (9, 78), (10, 347)]
+# keys at/over cascade-exhausted threshold (8): 556

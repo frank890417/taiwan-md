@@ -1,0 +1,29 @@
+基準（未列出譯文 480 份）行數差：中位 0.0，P10 0，P5 -2，最小 -50
+缺一節（219 份）行數差：中位 0，最小 -39
+分桶： {'-1~-3': 36, '≥0（行數不少）': 159, '-4~-9': 18, '≤-10': 6}
+
+行數差 ≤ -4 的（疑似整段內容不見，需人看）：
+  es	knowledge/es/Nature/orchid-island-ecosystem.md	zh行=80	tr行=41	差=-39	中文最短章行數=6
+  fr	knowledge/fr/History/taiwan-migration-ban.md	zh行=78	tr行=65	差=-13	中文最短章行數=2
+  ja	knowledge/ja/Technology/artificial-intelligence-development-strategy.md	zh行=165	tr行=153	差=-12	中文最短章行數=5
+  hi	knowledge/hi/About/taiwan-md.md	zh行=187	tr行=175	差=-12	中文最短章行數=2
+  ko	knowledge/ko/People/huai-te-indie-singer.md	zh行=165	tr行=154	差=-11	中文最短章行數=5
+  ru	knowledge/ru/People/huai-te-indie-singer.md	zh行=165	tr行=154	差=-11	中文最短章行數=5
+  fr	knowledge/fr/Geography/taichung-city.md	zh行=130	tr行=123	差=-7	中文最短章行數=4
+  id	knowledge/id/Geography/taichung-city.md	zh行=130	tr行=123	差=-7	中文最短章行數=4
+  id	knowledge/id/People/frank-huang-psmc.md	zh行=188	tr行=182	差=-6	中文最短章行數=3
+  en	knowledge/en/People/frank-huang-psmc.md	zh行=188	tr行=183	差=-5	中文最短章行數=3
+  ja	knowledge/ja/Economy/aama-taipei-cradle-program.md	zh行=106	tr行=101	差=-5	中文最短章行數=4
+  ja	knowledge/ja/Music/loh-tsui-kang-commune.md	zh行=48	tr行=43	差=-5	中文最短章行數=3
+  ko	knowledge/ko/History/ponlai-rice.md	zh行=55	tr行=50	差=-5	中文最短章行數=3
+  ko	knowledge/ko/Society/taiwan-unification-independence-spectrum.md	zh行=89	tr行=84	差=-5	中文最短章行數=4
+  vi	knowledge/vi/Economy/taiwan-solar-power.md	zh行=35	tr行=30	差=-5	中文最短章行數=1
+  id	knowledge/id/Society/taiwan-unification-independence-spectrum.md	zh行=89	tr行=84	差=-5	中文最短章行數=4
+  ar	knowledge/ar/Economy/largan-precision-when-craftsmanship-meets-architectural-revolution.md	zh行=78	tr行=73	差=-5	中文最短章行數=0
+  ar	knowledge/ar/Society/taiwan-unification-independence-spectrum.md	zh行=89	tr行=84	差=-5	中文最短章行數=4
+  de	knowledge/de/Geography/gongguan.md	zh行=136	tr行=132	差=-4	中文最短章行數=5
+  vi	knowledge/vi/People/cheng-wen-chi.md	zh行=72	tr行=68	差=-4	中文最短章行數=4
+  pt	knowledge/pt/Geography/gongguan.md	zh行=136	tr行=132	差=-4	中文最短章行數=5
+  ar	knowledge/ar/Geography/gongguan.md	zh行=136	tr行=132	差=-4	中文最短章行數=5
+  ar	knowledge/ar/People/chiung-wi-vun.md	zh行=35	tr行=31	差=-4	中文最短章行數=3
+  hi	knowledge/hi/People/hu-shih.md	zh行=83	tr行=79	差=-4	中文最短章行數=2

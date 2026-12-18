@@ -1,0 +1,62 @@
+# measured: 2026-12-19 00:58:30 +0800
+# A) cmd: git log origin/main --since=2026-12-05T00:00:00+08:00 --format='%ci %h %an | %s' -- scripts/tools/lang-sync/ scripts/tools/article-health.py .husky/ config/babel-hold.tsv
+2026-12-18 01:18:06 +0800 fd14203298 Che-Yu Wu | 🧬 [semiont] heal: cross-domain: 暫不翻譯清單接進翻譯程序，三篇查核補漏
+2026-12-18 00:53:29 +0800 d7f877d4b0 Che-Yu Wu | 🧬 [semiont] heal: 144 篇未查核投稿的 slug 撤回，改列暫不翻譯清單
+2026-12-18 00:48:14 +0800 88bcc92582 Taiwan.md Semiont | 🧬 [semiont] babel: 登記 156 篇新母稿的 slug，修 slug-suggest 的退役預設模型
+2026-12-17 11:25:45 +0800 a82597e9cc Che-Yu Wu | 🧬 [semiont] heal: babel commit 失敗後的隔離只看本批自己的檔
+2026-12-17 10:50:41 +0800 59bf433127 Che-Yu Wu | 🧬 [semiont] heal: babel 批次 commit 只帶本批自己的路徑
+2026-12-16 08:57:03 +0800 b1982910f0 Taiwan.md Semiont | 🧬 [routine] fix: babel 派工前再查一次投稿 PR，不再翻掉排進佇列後才有人認領的文章
+2026-12-14 01:01:36 +0800 5070585fc7 Che-Yu Wu | 🧬 [semiont] tool: 幣別檢查器加韓文「위안」報告模式，只報告不擋（OBSERVER-QUEUE #154 A）
+2026-12-13 04:13:11 +0800 09eee4f367 Taiwan.md Semiont | 🧬 [semiont] evolve: cross-domain: 翻譯產線改用母稿比對投稿者開著的 PR，取了不同檔名的譯文也認得出來
+2026-12-12 11:06:33 +0800 c1746dbed4 Che-Yu Wu | 🧬 [semiont] heal: 補丁前也量舊譯文的簡體字形，檢查器沒量到時不再回報乾淨
+2026-12-09 15:00:18 +0800 c857d0b6cd Dar | fix(i18n): babel verify 加入 ko/ja 正文簡體字形閘門
+2026-12-08 00:46:32 +0800 e540bd273d Taiwan.md Semiont | 🧬 [semiont] babel: 譯文驗證把空值的不同寫法視為相同
+2026-12-07 17:07:43 +0800 82fb29b6da Che-Yu Wu | 🧬 [tooling] babel: Tier 6 直連 Anthropic，預設 Haiku 5.5（用 Ultra 每月 API 額度）
+2026-12-07 06:02:26 +0800 cf707f190c Taiwan.md Semiont | 🧬 [semiont] fix: 譯文「太短」的判準改成跟原文長度成比例
+2026-12-06 04:12:53 +0800 c0350103c9 Taiwan.md Semiont | 🧬 [semiont] evolve: 推送被擋時把擋路的檔與 diff 寫給脈搏儀器，做好卻沒離開這台機器會亮紅燈
+2026-12-06 02:13:52 +0800 a1cd3d658d Taiwan.md Semiont | 🧬 [semiont] heal: 日記翻譯的本地模型層先問端點有哪些模型，沒有就換成它真有的那個
+2026-12-06 00:46:45 +0800 80e49a5293 Taiwan.md Semiont | 🧬 [semiont] heal: babel 輪中補貨改成每次重建 slug 表，新文不再整輪卡在缺 slug
+2026-12-05 00:49:24 +0800 f015e69c4b Taiwan.md Semiont | 🧬 [semiont] babel: 推送守門遇到投稿者與產線各翻一份同篇譯文時，留投稿者那份並繼續推
+
+# A2) same, files touched per commit (lang-sync only)
+--- 2026-12-18 01:18:06 +0800 fd14203298
+scripts/tools/lang-sync/babel-dispatch.py
+scripts/tools/lang-sync/rescue-orphans.py
+--- 2026-12-18 00:53:29 +0800 d7f877d4b0
+scripts/tools/lang-sync/babel-preflight.py
+--- 2026-12-18 00:48:14 +0800 88bcc92582
+scripts/tools/lang-sync/slug-suggest.py
+--- 2026-12-17 11:25:45 +0800 a82597e9cc
+scripts/tools/lang-sync/babel-dispatch.py
+--- 2026-12-17 10:50:41 +0800 59bf433127
+scripts/tools/lang-sync/babel-dispatch.py
+--- 2026-12-16 08:57:03 +0800 b1982910f0
+scripts/tools/lang-sync/babel-dispatch.py
+scripts/tools/lang-sync/contributor_guard.py
+--- 2026-12-14 01:01:36 +0800 5070585fc7
+scripts/tools/lang-sync/currency-identity-check.py
+--- 2026-12-13 04:13:11 +0800 09eee4f367
+scripts/tools/lang-sync/contributor_guard.py
+--- 2026-12-12 11:06:33 +0800 c1746dbed4
+scripts/tools/lang-sync/babel-dispatch.py
+scripts/tools/lang-sync/cjk-body-simplified-check.py
+--- 2026-12-09 15:00:18 +0800 c857d0b6cd
+scripts/tools/lang-sync/babel-dispatch.py
+--- 2026-12-08 00:46:32 +0800 e540bd273d
+scripts/tools/lang-sync/verify-translation.py
+--- 2026-12-07 17:07:43 +0800 82fb29b6da
+scripts/tools/lang-sync/babel-dispatch.py
+scripts/tools/lang-sync/babel-launch-wrapper.sh
+scripts/tools/lang-sync/backends/anthropic.py
+--- 2026-12-07 06:02:26 +0800 cf707f190c
+scripts/tools/lang-sync/backends/ollama.py
+scripts/tools/lang-sync/backends/openrouter.py
+--- 2026-12-06 04:12:53 +0800 c0350103c9
+scripts/tools/lang-sync/babel-pulse.py
+scripts/tools/lang-sync/babel-push-every.py
+--- 2026-12-06 02:13:52 +0800 a1cd3d658d
+scripts/tools/lang-sync/diary-translate.py
+--- 2026-12-06 00:46:45 +0800 80e49a5293
+scripts/tools/lang-sync/babel-dispatch.py
+--- 2026-12-05 00:49:24 +0800 f015e69c4b
+scripts/tools/lang-sync/babel-push-every.py

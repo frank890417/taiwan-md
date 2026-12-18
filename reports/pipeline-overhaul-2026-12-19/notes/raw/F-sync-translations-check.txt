@@ -1,0 +1,11 @@
+## sync-translations-json.py --check
+Scanned: 15706 translation files
+   With translatedFrom:    15706
+   Missing translatedFrom: 0
+   Orphans (source gone):  0
+
+OK: _translations.json is in sync with frontmatter
+exit=0
+
+## 正控制：同一支的 collect_from_frontmatter() 指到 scratchpad 假庫（植入一份 translatedFrom 指向不存在母稿的譯文）
+mapping 4 missing_tf [] orphans [('en/History/orphan.md', 'History/不存在的母稿.md')]

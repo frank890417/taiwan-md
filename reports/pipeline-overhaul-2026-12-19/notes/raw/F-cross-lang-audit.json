@@ -1,0 +1,795 @@
+{
+  "summary": {
+    "zh_canonical_count": 1455,
+    "translations_per_lang": {
+      "en": 1310,
+      "ja": 1307,
+      "ko": 1309,
+      "es": 1308,
+      "fr": 1310,
+      "vi": 1305,
+      "id": 1308,
+      "pt": 1311,
+      "hi": 1310,
+      "ar": 1311,
+      "ru": 1307,
+      "de": 1310
+    },
+    "files_with_issues": 57,
+    "issues_by_severity": {
+      "critical": 1,
+      "medium": 48,
+      "high": 8
+    },
+    "issues_by_type": {
+      "body_lang_mismatch": 1,
+      "frontmatter_missing": 48,
+      "slug_mismatch": 8
+    }
+  },
+  "issues": [
+    {
+      "lang": "hi",
+      "path": "hi/Society/taiwan-slash-generation-multi-job-economy.md",
+      "zh_source": "Society/台灣斜槓世代.md",
+      "slug": "taiwan-slash-generation-multi-job-economy",
+      "issues": [
+        {
+          "type": "body_lang_mismatch",
+          "severity": "critical",
+          "msg": "body latin = 46.9% (expected ≥ 50%) — likely wrong lang content",
+          "stats": {
+            "latin_pct": 46.9,
+            "han_pct": 52.5,
+            "jp_kana_pct": 0.0,
+            "ko_hangul_pct": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "path": "en/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "path": "ja/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "path": "ko/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "path": "es/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "path": "fr/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "vi",
+      "path": "vi/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "path": "id/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "path": "pt/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "path": "hi/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "path": "ar/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "path": "ru/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "path": "de/About/origin-story.md",
+      "zh_source": "About/緣起故事.md",
+      "slug": "origin-story",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "path": "en/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "path": "ja/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "path": "ko/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "path": "es/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "path": "fr/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "vi",
+      "path": "vi/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "path": "id/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "path": "pt/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "path": "hi/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "path": "ar/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "path": "ru/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "path": "de/About/taiwan-md.md",
+      "zh_source": "About/taiwan-md.md",
+      "slug": "taiwan-md",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "path": "en/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "path": "ja/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "path": "ko/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "path": "es/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "path": "fr/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "vi",
+      "path": "vi/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "path": "id/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "path": "pt/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "path": "hi/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "path": "ar/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "path": "ru/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "path": "de/About/algorithmic-art-bigger-than-nations.md",
+      "zh_source": "About/比國家還大的演算藝術.md",
+      "slug": "algorithmic-art-bigger-than-nations",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "path": "en/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "path": "ja/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "path": "ko/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "path": "es/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "fr",
+      "path": "fr/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "vi",
+      "path": "vi/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "path": "id/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "path": "pt/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "path": "hi/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "path": "ar/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "path": "ru/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "path": "de/About/seeing-taiwan-quotes.md",
+      "zh_source": "About/看見台灣引言集.md",
+      "slug": "seeing-taiwan-quotes",
+      "issues": [
+        {
+          "type": "frontmatter_missing",
+          "severity": "medium",
+          "msg": "missing frontmatter: ['category']"
+        }
+      ]
+    },
+    {
+      "lang": "ja",
+      "path": "ja/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "ko",
+      "path": "ko/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "id",
+      "path": "id/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "pt",
+      "path": "pt/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "hi",
+      "path": "hi/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "path": "ar/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "ru",
+      "path": "ru/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    },
+    {
+      "lang": "de",
+      "path": "de/People/barclay.md",
+      "zh_source": "People/巴克禮.md",
+      "slug": "barclay",
+      "issues": [
+        {
+          "type": "slug_mismatch",
+          "severity": "high",
+          "msg": "slug `barclay` ≠ en canonical `thomas-barclay`",
+          "canonical": "thomas-barclay",
+          "actual": "barclay"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# measured: 2026-12-19 00:57:31 +0800  (same activity.tsv; latency = push timestamp − batch committer time)
+batch commits with commit→push latency > 3h (push-every max-age): 124 of 1644
+  push at 12-05 00:45 late batches 26 oldest h 17.4
+  push at 12-05 10:32 late batches 1 oldest h 3.0
+  push at 12-06 12:21 late batches 2 oldest h 3.0
+  push at 12-06 22:42 late batches 6 oldest h 3.0
+  push at 12-07 12:12 late batches 2 oldest h 3.0
+  push at 12-07 16:31 late batches 2 oldest h 3.0
+  push at 12-07 19:33 late batches 1 oldest h 3.0
+  push at 12-08 00:52 late batches 1 oldest h 3.0
+  push at 12-08 05:27 late batches 1 oldest h 3.0
+  push at 12-08 10:13 late batches 2 oldest h 3.0
+  push at 12-08 14:32 late batches 4 oldest h 3.0
+  push at 12-08 17:52 late batches 1 oldest h 3.0
+  push at 12-08 21:56 late batches 1 oldest h 3.0
+  push at 12-09 01:14 late batches 7 oldest h 3.0
+  push at 12-09 05:18 late batches 1 oldest h 3.0
+  push at 12-09 17:56 late batches 5 oldest h 3.0
+  push at 12-09 21:22 late batches 1 oldest h 3.0
+  push at 12-10 12:28 late batches 1 oldest h 3.0
+  push at 12-10 16:26 late batches 3 oldest h 3.1
+  push at 12-10 19:28 late batches 1 oldest h 3.0
+  push at 12-10 22:39 late batches 1 oldest h 3.0
+  push at 12-11 02:15 late batches 1 oldest h 3.0
+  push at 12-11 10:57 late batches 2 oldest h 3.0
+  push at 12-11 14:09 late batches 3 oldest h 3.0
+  push at 12-11 17:35 late batches 1 oldest h 3.0
+  push at 12-12 04:58 late batches 1 oldest h 3.0
+  push at 12-12 12:34 late batches 1 oldest h 3.0
+  push at 12-13 13:50 late batches 4 oldest h 3.0
+  push at 12-13 16:56 late batches 1 oldest h 3.0
+  push at 12-14 04:32 late batches 2 oldest h 3.0
+  push at 12-14 20:03 late batches 1 oldest h 3.0
+  push at 12-14 23:08 late batches 3 oldest h 3.0
+  push at 12-15 02:10 late batches 1 oldest h 3.0
+  push at 12-15 05:35 late batches 1 oldest h 3.0
+  push at 12-15 17:21 late batches 1 oldest h 3.0
+  push at 12-15 20:48 late batches 1 oldest h 3.0
+  push at 12-16 00:05 late batches 2 oldest h 3.0
+  push at 12-16 03:07 late batches 1 oldest h 3.0
+  push at 12-17 00:33 late batches 1 oldest h 3.0
+  push at 12-17 18:55 late batches 1 oldest h 3.0
+  push at 12-18 00:51 late batches 16 oldest h 5.1
+  push at 12-18 05:08 late batches 7 oldest h 3.5
+  push at 12-18 14:00 late batches 1 oldest h 3.1
+  push at 12-18 17:05 late batches 1 oldest h 3.0
+
+# re-run with AUTHOR time — measured 2026-12-19 01:04:19 +0800
+batch commits with author→push latency > 3h: 137 of 1644 ; > 3.5h: 45
+  push at 12-05 00:45 batches >3.5h 26 oldest h 17.4
+  push at 12-07 06:05 batches >3.5h 7 oldest h 6.0
+  push at 12-18 00:51 batches >3.5h 8 oldest h 5.1
+  push at 12-18 05:08 batches >3.5h 4 oldest h 3.5
+
+# per batch-carrying push: did it carry a batch aged >=2.9h (author time), and >=50 distinct translation files? measured 2026-12-19 01:18:45 +0800
+  64 ('oldest<2.9h', '<50 files')
+  81 ('oldest<2.9h', '>=50 files')
+  47 ('oldest>=2.9h', '<50 files')
+  1 ('oldest>=2.9h', '>=50 files')
+  total 193

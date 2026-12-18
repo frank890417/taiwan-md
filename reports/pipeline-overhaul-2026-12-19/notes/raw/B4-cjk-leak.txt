@@ -1,0 +1,424 @@
+### lang=en
+
+❌ knowledge/en/Music/loh-tsui-kang-commune.md
+   - 正文 CJK leak '農村出代誌' (e.g. …e Life of a Song   (農村出代誌 — literally "Someth…)
+
+❌ knowledge/en/Technology/miin-music-app.md
+   - 書目區簡體殘留: '发' (e.g. …unts on Twitter发表了 related com…)
+
+❌ knowledge/en/Technology/red-candle-games.md
+   - 正文 CJK leak '呢嘛叭唭' (e.g. …rm were the words  (呢嘛叭唭, a string of nonsen…)
+
+❌ knowledge/en/Art/contemporary-taiwanese-literature.md
+   - 正文 CJK leak '單車失竊記' (e.g. …he Stolen Bicycle_ (單車失竊記; English translatio…)
+   - 正文 CJK leak '初夏荷花時期的愛情' (e.g. …the Time of Lotus_ (初夏荷花時期的愛情, 2010, winner of th…)
+
+❌ knowledge/en/Society/ma-ying-jeou-meme.md
+   - 正文 CJK leak '馬腦水母' (e.g. …d the portmanteau  (馬腦水母, Mǎnǎo Shuǐmǔ, subs…)
+
+❌ knowledge/en/Nature/formosan-sambar-deer.md
+   - 正文 CJK leak '玉山箭竹' (e.g. …a niitakayamensis_, 玉山箭竹), which accounts fo…)
+
+❌ knowledge/en/People/fujui-wang.md
+   - 正文 CJK leak '身體噪音' (e.g. …, and _Body Noise_ (身體噪音, images of surgical…)
+
+❌ knowledge/en/People/teresa-teng.md
+   - 正文 CJK leak '水擺夷之戀' (e.g. …i Bai Yi Zhi Lian_ (水擺夷之戀, ). A key line: "Fr…)
+
+❌ knowledge/en/People/chung-chao-cheng.md
+   - 正文 CJK leak '寺人孟子' (e.g. …alent.   !  _Image: 寺人孟子, , . This school bu…)
+
+❌ knowledge/en/History/rover-incident-and-tauketok.md
+   - 正文 CJK leak '豬朥束社' (e.g. …Zhulashu community (豬朥束社, present-day Lidé V…)
+
+❌ knowledge/en/History/taiwanese-peoples-party-1927.md
+   - 正文 CJK leak '臺灣民黨' (e.g. …horter Chinese name 臺灣民黨. Five days later, t…)
+
+❌ knowledge/en/Geography/gueishan-island.md
+   - 正文 CJK leak '阿爾特斯' (e.g. …ndbar to the left. (阿爾特斯 / Wikimedia Commons…)
+
+❌ knowledge/en/Culture/taiwanese-identity.md
+   - 正文 CJK leak '喚醒台灣人的靈魂' (e.g. …the Taiwanese Soul (喚醒台灣人的靈魂, not yet available …)
+
+13/1322 files flagged for zh leakage
+exit=1
+### lang=es
+
+❌ knowledge/es/Music/chthonic.md
+   - 正文 CJK leak '烏牛欄大護法' (e.g. …Breaker of Dawn_ , _烏牛欄大護法_  y _PATTONKAN_  ll…)
+
+❌ knowledge/es/Economy/acer-pc-industry-pioneer.md
+   - 正文 CJK leak '天下文化' (e.g. …*Reinventando Acer*,天下文化, 1996; Fundación Zh…)
+
+❌ knowledge/es/Art/golden-horse-awards.md
+   - 正文 CJK leak '真假千金' (e.g. …Actriz en 1972 por _真假千金_, obtuvo Mejor Actr…)
+   - 正文 CJK leak '我的爺爺' (e.g. …riz tres veces con _我的爺爺_, _最愛_ y __; esta e…)
+
+❌ knowledge/es/Art/wang-lien-cheng-artist.md
+   - 正文 CJK leak '学而时习之' (e.g. …con voz sintética: "学而时习之，不亦说乎" ("¿No es un p…)
+   - 正文 CJK leak '不亦说乎' (e.g. …z sintética: "学而时习之，不亦说乎" ("¿No es un placer…)
+
+❌ knowledge/es/People/tu-pan-fangke.md
+   - 正文 CJK leak '儘多儘多个平安人' (e.g. …íz de nabo seco:  > 儘多儘多个平安人   > 情願囓菜餔根   > K甘蔗含…)
+   - 正文 CJK leak '情願囓菜餔根' (e.g. …co:  > 儘多儘多个平安人   > 情願囓菜餔根   > K甘蔗含李仔鹼   > 保持一…)
+   - 正文 CJK leak '甘蔗含李仔鹼' (e.g. …平安人   > 情願囓菜餔根   > K甘蔗含李仔鹼   > 保持一條佢个老命   > 看，…)
+   - 正文 CJK leak '保持一條佢个老命' (e.g. …菜餔根   > K甘蔗含李仔鹼   > 保持一條佢个老命   > 看，平安戲。  La mism…)
+
+❌ knowledge/es/Geography/hukou-old-street.md
+   - 書目區簡體殘留: '乡' (e.g. …nal entre las «乡» de toda la i…)
+
+❌ knowledge/es/Geography/how-to-read-the-taiwan-map.md
+   - 正文 CJK leak '漢番分界' (e.g. … de Han-Fan jièfēn (漢番分界, ), marcando en el …)
+
+❌ knowledge/es/Geography/kinmen-county.md
+   - 書目區簡體殘留: '马' (e.g. …s Conjuntos de金马 del Yuan Ejec…)
+
+❌ knowledge/es/Geography/gueishan-island.md
+   - 正文 CJK leak '阿爾特斯' (e.g. …acia la izquierda. (阿爾特斯/Wikimedia Commons, …)
+
+9/1320 files flagged for zh leakage
+exit=1
+### lang=fr
+
+❌ knowledge/fr/Technology/open-culture-foundation.md
+   - 正文 CJK leak '台灣零時政府' (e.g. …e officielle g0v.tw 台灣零時政府._  ## Émettre des f…)
+   - 正文 CJK leak '零時政府' (e.g. …ise. Photo : g0v.tw 零時政府, CC BY 2.0 (source …)
+   - 正文 CJK leak '開源人年會' (e.g. …e officielle COSCUP 開源人年會._  Et une phrase du…)
+   - 正文 CJK leak '台灣零時政府' (e.g. …e officielle g0v.tw 台灣零時政府._  ## Utiliser les …)
+   - 正文 CJK leak '開放文化基金會' (e.g. …aîne officielle OCF 開放文化基金會._  C'était un momen…)
+
+❌ knowledge/fr/History/_History Hub.md
+   - 正文 CJK leak '史前時代與原住民' (e.g. …vernance multiple.  史前時代與原住民 | 台灣原住民族歷史與正名運動 | 荷…)
+   - 正文 CJK leak '台灣原住民族歷史與正名運動' (e.g. …ltiple.  史前時代與原住民 | 台灣原住民族歷史與正名運動 | 荷西明鄭時期 | 清治時期  ##…)
+   - 正文 CJK leak '荷西明鄭時期' (e.g. …民 | 台灣原住民族歷史與正名運動 | 荷西明鄭時期 | 清治時期  ## ⚔️ Ambit…)
+   - 正文 CJK leak '清治時期' (e.g. …族歷史與正名運動 | 荷西明鄭時期 | 清治時期  ## ⚔️ Ambitions im…)
+   - 正文 CJK leak '日治時期' (e.g. …ence indéfiniment.  日治時期 | 台灣鐵道史  ## 🔇 Ridea…)
+   - 正文 CJK leak '台灣鐵道史' (e.g. …définiment.  日治時期 | 台灣鐵道史  ## 🔇 Rideau de fer…)
+   - 正文 CJK leak '二二八事件' (e.g. …e l'autoritarisme.  二二八事件 | 台灣白色恐怖 | 戒嚴時期 | 國…)
+   - 正文 CJK leak '台灣白色恐怖' (e.g. …ritarisme.  二二八事件 | 台灣白色恐怖 | 戒嚴時期 | 國民政府遷台與戰後重…)
+   - 正文 CJK leak '戒嚴時期' (e.g. ….  二二八事件 | 台灣白色恐怖 | 戒嚴時期 | 國民政府遷台與戰後重建 | 台灣眷…)
+   - 正文 CJK leak '國民政府遷台與戰後重建' (e.g. …件 | 台灣白色恐怖 | 戒嚴時期 | 國民政府遷台與戰後重建 | 台灣眷村歷史  ## 🗳️ La …)
+   - 正文 CJK leak '台灣眷村歷史' (e.g. …嚴時期 | 國民政府遷台與戰後重建 | 台灣眷村歷史  ## 🗳️ La révolutio…)
+   - 正文 CJK leak '台灣民主轉型' (e.g. … au sérieux.  民主化 | 台灣民主轉型 | 台灣選舉與政黨政治  ## 🌊 L…)
+   - 正文 CJK leak '台灣選舉與政黨政治' (e.g. …ux.  民主化 | 台灣民主轉型 | 台灣選舉與政黨政治  ## 🌊 L'essor écono…)
+   - 正文 CJK leak '經濟奇蹟' (e.g. … irremplaçabilité.  經濟奇蹟 | 台灣海洋貿易史 | 台海危機與兩岸…)
+   - 正文 CJK leak '台灣海洋貿易史' (e.g. …laçabilité.  經濟奇蹟 | 台灣海洋貿易史 | 台海危機與兩岸關係發展  ! _S…)
+   - 正文 CJK leak '台海危機與兩岸關係發展' (e.g. ….  經濟奇蹟 | 台灣海洋貿易史 | 台海危機與兩岸關係發展  ! _Source de l'ima…)
+
+❌ knowledge/fr/Geography/gueishan-island.md
+   - 正文 CJK leak '阿爾特斯' (e.g. …le vers la gauche. (阿爾特斯 / Wikimedia Commons…)
+
+3/1315 files flagged for zh leakage
+exit=1
+### lang=vi
+
+❌ knowledge/vi/Lifestyle/taiwan-hairstyles.md
+   - 書目區簡體殘留: '业' (e.g. …hỏ, đâu cũng mở业, là ký ức chu…)
+
+❌ knowledge/vi/Geography/how-to-read-the-taiwan-map.md
+   - 書目區簡體殘留: '线' (e.g. … thật có ba条 \"线\" — Mata Taiw…)
+
+2/1318 files flagged for zh leakage
+exit=1
+### lang=id
+
+❌ knowledge/id/Music/labor-exchange-band.md
+   - 正文 CJK leak '客家八音' (e.g. …dengan bayin Hakka (客家八音, ansambel delapan b…)
+
+❌ knowledge/id/Art/golden-horse-awards.md
+   - 正文 CJK leak '星星月亮太陽' (e.g. …aik edisi pertama, _星星月亮太陽_ , diproduksi oleh …)
+   - 正文 CJK leak '徵信新聞' (e.g. … itu masih bernama _徵信新聞_, menggelar Festiva…)
+   - 正文 CJK leak '我這樣過了一生' (e.g. …arya Chen Kun-hou, _我這樣過了一生_ karya Chang Yi, _T…)
+   - 正文 CJK leak '三個女人的故事' (e.g. … _Painted Faces_ , _三個女人的故事_, dan _Red Dust_  b…)
+   - 正文 CJK leak '中國電影報' (e.g. … . Pada 7 Agustus, _中國電影報_ mengutip informasi…)
+   - 正文 CJK leak '狂忘警探' (e.g. …rbanyak jatuh pada _狂忘警探_ , disutradarai ole…)
+   - 正文 CJK leak '真假千金' (e.g. …u pada 1972 dengan _真假千金_ , kini dinominasik…)
+
+❌ knowledge/id/Society/thinking-taiwan-forum.md
+   - 書目區簡體殘留: '请' (e.g. …2017 年 9 月 4 日 请辞, 9 月 7 日 内阁 …)
+
+❌ knowledge/id/People/su-tseng-chang.md
+   - 書目區簡體殘留: '国' (e.g. … Referensi  : [国史馆研讨会回顾美丽岛事件苏贞…)
+
+❌ knowledge/id/People/cheng-wen-chi.md
+   - 書目區簡體殘留: '较' (e.g. …) — Bidang yang较少 disentuh NML…)
+
+❌ knowledge/id/History/rover-incident-and-tauketok.md
+   - 正文 CJK leak '龜仔甪社' (e.g. …komunitas Kulaljuc (龜仔甪社, sekarang bagian da…)
+
+❌ knowledge/id/Geography/taichung-city.md
+   - 書目區簡體殘留: '开' (e.g. …endirian hingga开工 konstruksi h…)
+
+7/1321 files flagged for zh leakage
+exit=1
+### lang=pt
+
+❌ knowledge/pt/Society/commonwealth-magazine.md
+   - 書目區簡體殘留: '张' (e.g. …@ CommonWealth主张 que o Legisla…)
+
+❌ knowledge/pt/History/rover-incident-and-tauketok.md
+   - 正文 CJK leak '龜仔甪社' (e.g. …nidade de Kulaljuc (龜仔甪社, atual aldeia de Sh…)
+   - 正文 CJK leak '豬朥束社' (e.g. …nidade de Tjuvecek (豬朥束社, atual aldeia de Li…)
+
+❌ knowledge/pt/Geography/gueishan-island.md
+   - 書目區簡體殘留: '学' (e.g. …ar? — PanSci 泛科学]( — Explicaçã…)
+
+❌ knowledge/pt/Culture/taiwan-mandarin-evolution.md
+   - 正文 CJK leak '我有食過矣' (e.g. …taiwanês (que diz , 我有食過矣). Não é um erro gra…)
+   - 正文 CJK leak '台灣國語' (e.g. … Sinica incluiu o  (台灣國語 — a variante do man…)
+
+4/1324 files flagged for zh leakage
+exit=1
+### lang=de
+
+❌ knowledge/de/Technology/taiwan-semiconductor-industry.md
+   - 正文 CJK leak '漢磊製造' (e.g. …kann. GlobalWafers, 漢磊製造, 穩懋封裝, 宏捷科設計: Neben…)
+   - 正文 CJK leak '穩懋封裝' (e.g. …GlobalWafers, 漢磊製造, 穩懋封裝, 宏捷科設計: Neben dem  …)
+   - 正文 CJK leak '宏捷科設計' (e.g. …Wafers, 漢磊製造, 穩懋封裝, 宏捷科設計: Neben dem  Taiwans…)
+
+❌ knowledge/de/People/takeshi-kaneshiro.md
+   - 正文 CJK leak '風林火山' (e.g. …Feng Lin Huo Shan_ (風林火山, ) wurde 2017 in Pr…)
+
+❌ knowledge/de/People/park-min-seo.md
+   - 正文 CJK leak '東森新媒體' (e.g. …Ttoday Sports Cloud/東森新媒體 kündigte der Klub d…)
+
+❌ knowledge/de/People/puma-shen.md
+   - 書目區簡體殘留: '话' (e.g. …n der Sendung „话时代人物“ von Chen…)
+
+❌ knowledge/de/People/nam-min-jung.md
+   - 正文 CJK leak '聯合新聞網' (e.g. …6 im digitalen UDNT/聯合新聞網 wurde berichtet, da…)
+   - 正文 CJK leak '聯合新聞網' (e.g. …tellte. [Quelle：聯合報／聯合新聞網]  ## Positionierung…)
+
+❌ knowledge/de/People/hou-hsiao-hsien.md
+   - 正文 CJK leak '牯嶺街少年殺人事件' (e.g. …:  - Edward Yang,  (牯嶺街少年殺人事件, 1991, Sonderpreis …)
+
+❌ knowledge/de/People/sylvia-chang.md
+   - 正文 CJK leak '愛的代價' (e.g. …lig verschieden.   (愛的代價, 1992, Komposition …)
+
+❌ knowledge/de/People/hsu-shu-ching-olympic-weightlifting-champion.md
+   - 正文 CJK leak '確認趙常玲的完整英文姓名' (e.g. ….  <!-- TODO: 天機星 — 確認趙常玲的完整英文姓名，以及遞補典禮的日期 -->  ## O…)
+   - 正文 CJK leak '以及遞補典禮的日期' (e.g. … 天機星 — 確認趙常玲的完整英文姓名，以及遞補典禮的日期 -->  ## Olympia 201…)
+   - 正文 CJK leak '年禁賽三年的解除日期及後續' (e.g. …- TODO: 天機星 — 確認2019年禁賽三年的解除日期及後續 -->  **Gängige Dars…)
+
+❌ knowledge/de/People/ahn-ji-hyun.md
+   - 正文 CJK leak '東森新媒體' (e.g. … a. als ). [Quelle: 東森新媒體／ETtoday Sportcloud]…)
+
+❌ knowledge/de/People/su-wei-hsieh-wimbledon-champion.md
+   - 正文 CJK leak '溫布頓謝淑薇的搭檔姓名' (e.g. …認2014法網、2019溫布頓、2023溫布頓謝淑薇的搭檔姓名 -->  ## Australian …)
+
+❌ knowledge/de/History/taiwan-forestry-history.md
+   - 正文 CJK leak '開山撫番' (e.g. … des Kaishan Fufan (開山撫番, „die Berge erschli…)
+
+❌ knowledge/de/Culture/jiaobei-divination-blocks.md
+   - 正文 CJK leak '歸來慈天宮' (e.g. …uilai-Citian-Tempel 歸來慈天宮 in Pingtung veranst…)
+
+12/1323 files flagged for zh leakage
+exit=1
+### lang=ru
+
+❌ knowledge/ru/Music/labor-exchange-band.md
+   - 書目區簡體殘留: '维' (e.g. … ## Ссылки  : [维基百科「交工樂隊」]( — …)
+
+❌ knowledge/ru/Society/taiwan-regenerative-medicine-laws.md
+   - 書目區簡體殘留: '张' (e.g. … Чжан Юнчжена (张永振) Фуданского…)
+
+❌ knowledge/ru/Society/history-of-taiwan-school-counseling.md
+   - 書目區簡體殘留: '载' (e.g. …  : [【专辅制度篇】负荷超载、缺人缺支持的教育现场]( …)
+
+❌ knowledge/ru/People/lung-ying-tai.md
+   - 書目區簡體殘留: '长' (e.g. …во культуры:历任部长 (Бывшие минис…)
+
+❌ knowledge/ru/Food/ma-wai-soup.md
+   - 書目區簡體殘留: '汉' (e.g. …из самых ранних汉人 поселений в …)
+
+❌ knowledge/ru/Geography/pingtung-county.md
+   - 書目區簡體殘留: '时' (e.g. …]( — «Свободная时报» сообщает 21…)
+
+❌ knowledge/ru/Geography/shilin.md
+   - 書目區簡體殘留: '请' (e.g. … Шэнь Баочжэнь奏请 основание Тай…)
+
+❌ knowledge/ru/Culture/traditional-crafts-intangible-cultural-heritage.md
+   - 書目區簡體殘留: '访' (e.g. …л «Классик» 인물专访, Линь Гуаньи …)
+
+8/1308 files flagged for zh leakage
+exit=1
+### lang=ar
+
+❌ knowledge/ar/Economy/mercuries-group.md
+   - 書目區簡體殘留: '资' (e.g. … للتأمين——踩中两大投资地雷惨赔]( — تحقيق…)
+
+❌ knowledge/ar/Technology/softstar-twin-classics.md
+   - 書目區簡體殘留: '誉' (e.g. …سيف 2005]( — يُ誉为 أفضل مسلسل م…)
+
+❌ knowledge/ar/Art/new-taipei-city-museum-of-art.md
+   - 書目區簡體殘留: '远' (e.g. … — رؤية المدينة远见城市学]( — تعليق…)
+
+❌ knowledge/ar/Lifestyle/ezway.md
+   - 書目區簡體殘留: '风' (e.g. …ن وسائل الإعلام风传媒، وهو المصدر…)
+
+❌ knowledge/ar/People/jamie-lin-ai-industry-pioneer.md
+   - 書目區簡體殘留: '达' (e.g. …ار دولار مع ماك达电 (إتش تي سي)،…)
+
+❌ knowledge/ar/People/chen-chien-nien.md
+   - 書目區簡體殘留: '国' (e.g. …طي هو الولاء لل国家، الإخلاص للق…)
+
+❌ knowledge/ar/People/andre-chiang-taiwanese-culinary-innovator.md
+   - 書目區簡體殘留: '远' (e.g. …ر "يوان جيان" (远见杂志) 27 مارس 2…)
+
+❌ knowledge/ar/People/lu-hsiu-yan.md
+   - 書目區簡體殘留: '远' (e.g. …رة واحدة - مجلة远见]( — تقرير فر…)
+
+❌ knowledge/ar/Food/din-tai-fung.md
+   - 書目區簡體殘留: '财' (e.g. …لأصلي  : [Yahoo财经 - ركود الاست…)
+
+❌ knowledge/ar/History/taiwan-emigration-history.md
+   - 書目區簡體殘留: '维' (e.g. …: [维基百科：台湾荷兰统治时期](…)
+
+❌ knowledge/ar/Culture/taiwan-meme-culture.md
+   - 書目區簡體殘留: '图' (e.g. …021). فريق DQ地球图辑队]( — انظر ال…)
+
+11/1313 files flagged for zh leakage
+exit=1
+### lang=hi
+
+❌ knowledge/hi/Economy/mercuries-group.md
+   - 書目區簡體殘留: '访' (e.g. …वित किया]( —人物专访，含 1993 MassMu…)
+
+❌ knowledge/hi/Economy/taiwan-online-courses.md
+   - 正文 CJK leak '知識衛星' (e.g. …कंपनी झिशी वेइशिंग (知識衛星, शाब्दिक अर्थ ) भी …)
+
+❌ knowledge/hi/Economy/foxconn-precision-industry.md
+   - 書目區簡體殘留: '国' (e.g. …्यालय 10月11日 "非国家工作人员受贿罪" 和 "挪…)
+
+❌ knowledge/hi/Nature/cetaceans-of-taiwan.md
+   - 正文 CJK leak '中華白海豚' (e.g. …ी सफ़ेद डॉल्फ़िन** (中華白海豚, _Sousa chinensis t…)
+   - 正文 CJK leak '中華白海豚' (e.g. …ीनी सफ़ेद डॉल्फ़िन (中華白海豚, Indo-Pacific Humpb…)
+
+❌ knowledge/hi/People/fujui-wang.md
+   - 書目區簡體殘留: '谈' (e.g. …-यू 〈वांग फुजुई谈""〉, ARTFORUM …)
+
+❌ knowledge/hi/People/chen-chien-jen.md
+   - 書目區簡體殘留: '长' (e.g. …शासनिक युआन:历任院长列表]( — चेन चिए…)
+
+❌ knowledge/hi/History/taiwan-emigration-history.md
+   - 書目區簡體殘留: '维' (e.g. …: [维基百科：台湾荷兰统治时期](…)
+
+❌ knowledge/hi/History/three-foreigners-witness-1895-taiwan.md
+   - 書目區簡體殘留: '义' (e.g. …का त्याग, हक्का义军 का संघर्ष, त…)
+
+❌ knowledge/hi/History/rover-incident-and-tauketok.md
+   - 書目區簡體殘留: '维' (e.g. …्भ सामग्री  : [维基百科：卓杞篤]( — जी…)
+
+❌ knowledge/hi/Geography/dadaocheng.md
+   - 正文 CJK leak '寺人孟子' (e.g. …917 में बनी। फ़ोटो: 寺人孟子, CC BY-SA 4.0,  से।…)
+
+❌ knowledge/hi/Geography/jinguashi.md
+   - 書目區簡體殘留: '馆' (e.g. …्ड म्यूज़ियम: ब馆愿景]( — म्यूज़ि…)
+
+11/1323 files flagged for zh leakage
+exit=1
+### lang=ja
+
+❌ knowledge/ja/Music/taiwan-hip-hop-and-rap.md
+   - 書目區簡體殘留: '维' (e.g. …）  ## 参考資料  : [维基百科：宋岳庭]( — 19…)
+
+❌ knowledge/ja/Economy/acer-pc-industry-pioneer.md
+   - 正文 zh-only marker '你' x1 (e.g. …三名之後是第二名，但宏碁拿下第二名之後，你也只剩下一種可能性，就是成為世界第一。…)
+   - 正文 zh-only marker '就是' x1 (e.g. …碁拿下第二名之後，你也只剩下一種可能性，就是成為世界第一。」（第4位の後が第3位…)
+
+❌ knowledge/ja/Technology/open-culture-foundation.md
+   - 書目區簡體殘留: '讨' (e.g. …公式紹介ページ。2014年に研讨会の帳務精算問題から発足し、…)
+
+❌ knowledge/ja/Lifestyle/ezway.md
+   - 書目區簡體殘留: '买' (e.g. …ーザーコメントを整理、「原来我买iHerb，要跟一家私人公司…)
+
+❌ knowledge/ja/Society/volunteering-and-civic-charity-in-taiwan.md
+   - 正文 zh-only marker '所以' x1 (e.g. …めました。  現在、台湾には8,800か所以上の慈濟資源回収ステーションがあり、…)
+
+❌ knowledge/ja/People/fujui-wang.md
+   - 書目區簡體殘留: '觉' (e.g. …「噪音代表着没有规则，我可以直觉、随性地想像」。  : [—…)
+
+❌ knowledge/ja/People/chen-chien-nien.md
+   - 正文 zh-only marker '我們' x2 (e.g. …次の一句です。「山地人也好，平地人也好，我們都是這裡的人民；先住民也好，後住民也…)
+   - 正文 zh-only marker '就是' x1 (e.g. … 「因為每個派出所都要升旗，警察的工作，就是效忠國家、忠誠領袖，對於效忠國家的心…)
+   - 正文 zh-only marker '都是' x2 (e.g. …一句です。「山地人也好，平地人也好，我們都是這裡的人民；先住民也好，後住民也好，…)
+   - 正文 zh-only marker '因為' x1 (e.g. …、次の開会の言葉を述べました。  > 「因為每個派出所都要升旗，警察的工作，就是…)
+   - 正文 zh-only marker '這裡' x2 (e.g. …です。「山地人也好，平地人也好，我們都是這裡的人民；先住民也好，後住民也好，我們…)
+
+❌ knowledge/ja/People/yu-tiao-musician.md
+   - 正文 zh-only marker '没有' x1 (e.g. …伸読書**：  -  — 自然巻から草東没有派対、魚條のポスト・ハードコアまで、…)
+
+❌ knowledge/ja/People/ya-hsien-poet.md
+   - 正文 zh-only marker '這個' x3 (e.g. …後三十年的詩論戰、世代對抗、本土運動都在這個框架裡發生。  ! _洛夫は創世紀詩…)
+   - 正文 zh-only marker '那個' x2 (e.g. …家筆下的純藝術詩人，還是他自己晚年揭示的那個用晦澀躲審檢的政治詩人。  にある「…)
+   - 正文 zh-only marker '你' x1 (e.g. …されるようになりました。  > **💡 你知道嗎**：台灣戰後第一代詩社的成立年…)
+   - 正文 zh-only marker '沒有' x1 (e.g. …比更難理解：那為什麼不繼續寫呢？瘂弦自己沒有給過完整答案。但翻開九十來首詩的密度…)
+   - 正文 zh-only marker '就是' x1 (e.g. …的黃金期。當時兩大報——和——的副刊主編就是文壇的兩位，瘂弦主持、高信疆主持，兩…)
+   - 正文 zh-only marker '都是' x1 (e.g. …朱天文、朱天心、駱以軍、張大春、舞鶴——都是在那個年代的副刊上被推出來的。瘂弦在…)
+   - 正文 zh-only marker '還是' x1 (e.g. …哪一個瘂弦——是文評家筆下的純藝術詩人，還是他自己晚年揭示的那個用晦澀躲審檢的政…)
+
+❌ knowledge/ja/People/ke-zhi-tang-musician.md
+   - 書目區簡體殘留: '赛' (e.g. …201325回海弦奨校園民謡大赛優勝者としてのと音楽的成長の…)
+
+❌ knowledge/ja/People/audrey-tang.md
+   - 正文 zh-only marker '我們' x2 (e.g. …。  > ✦ 「政委對資訊架構非常嫻熟，我們提任何需求他都懂。最重要的是，唐鳳有…)
+   - 正文 zh-only marker '所以' x1 (e.g. …是，唐鳳有決定權，還能自己改 code，所以我們都不用北上向哪個長官報告。」  …)
+
+❌ knowledge/ja/Food/apple-cider.md
+   - 正文 zh-only marker '因為' x1 (e.g. …客訴，大飲自己檢驗就知道有問題，但卻回應因為搬運過程封蓋熱漲冷縮導致空氣跑入才會…)
+
+❌ knowledge/ja/History/taiwan-transitional-justice.md
+   - 書目區簡體殘留: '线' (e.g. …由時報：転換正義データベース上线、蔣介石がに30002020…)
+
+❌ knowledge/ja/Geography/qingtiangang.md
+   - 正文 zh-only marker '我們' x1 (e.g. …す。  > 📝 **策展人筆記：** 當我們在草原上追求的拍照背景時，腳下其實踩…)
+   - 正文 zh-only marker '就是' x1 (e.g. …的象徵，而圍籬是的強制。擎天崗的百年史，就是一場關於流動與阻斷的永恆拉鋸。  #…)
+   - 正文 zh-only marker '這裡' x1 (e.g. …  > 📝 **策展人筆記：** 歷史在這裡不是編年史，而是層層堆疊的。從凱達格…)
+
+❌ knowledge/ja/Geography/taichung-city.md
+   - 書目區簡體殘留: '园' (e.g. …埔断層がまで断裂し（921教育园区）**：[921 Eart…)
+
+❌ knowledge/ja/Geography/taipei-city.md
+   - 正文 zh-only marker '這裡' x1 (e.g. …*富庶的大稻埕，許多新的嘗試和活動都先在這裡登場，然後再向全島各地擴散。**」 …)
+
+❌ knowledge/ja/Geography/gueishan-island.md
+   - 正文 zh-only marker '我們' x1 (e.g. …らに直接的に回想しています。「後來軍隊把我們的房子都拆掉了，家裡的東西都沒了。大…)
+   - 正文 zh-only marker '還是' x1 (e.g. …台灣島這麼多年囉，我每天暗暝作夢夢見的，還是生活在龜山島的一切。」。人は頭城で三…)
+
+❌ knowledge/ja/Culture/shopping-design.md
+   - 正文 zh-only marker '你' x2 (e.g. …こう。  ## 兩個廣告業出身的人，來教你怎麼看  創設者の一人、黄威融は当時4…)
+   - 書目區簡體殘留: '谓' (e.g. …れたこの本を回顧。  : [所谓的「文青雑誌」其实是几种误解…)
+
+❌ knowledge/ja/Culture/culinary-class-wars-in-taiwan.md
+   - 書目區簡體殘留: '阅' (e.g. …## 延伸阅读  - [台湾便利店文化]…)
+
+19/1310 files flagged for zh leakage
+exit=1
+### lang=ko
+
+❌ knowledge/ko/Music/labor-exchange-band.md
+   - 書目區簡體殘留: '关' (e.g. …볜 발표  : [더뉴즈렌즈(关键评论网): 《국화야행군》…)
+
+❌ knowledge/ko/Economy/mercuries-group.md
+   - 書目區簡體殘留: '载' (e.g. …: [타이완 체인暨가맹협회转载 경제일보: 삼상 추세 잡…)
+
+❌ knowledge/ko/Lifestyle/tour-bus.md
+   - 書目區簡體殘留: '车' (e.g. …, 관광버스 여운업 '여객包车'을 영업 방식으로 명시 …)
+
+❌ knowledge/ko/Lifestyle/bowling.md
+   - 書目區簡體殘留: '诸' (e.g. …( — Facebook 滚滚诸公 2024 영상 해설  …)
+
+❌ knowledge/ko/People/ke-zhi-tang-musician.md
+   - 書目區簡體殘留: '质' (e.g. … 커웬 코 "당신이 누구냐"质疑에 대한 응답]( — 데…)
+
+❌ knowledge/ko/Food/formosa-chang.md
+   - 書目區簡體殘留: '谈' (e.g. …연수 후즈장() 경영(도)畅谈(담론)]( — 현 정부 …)
+
+❌ knowledge/ko/Geography/kinmen-county.md
+   - 書目區簡體殘留: '继' (e.g. … 타이우산 지휘소 근처에서相继 전사했다. 지싱원은 19…)
+
+❌ knowledge/ko/Culture/mid-autumn-festival.md
+   - 書目區簡體殘留: '还' (e.g. …구이 고기 '만가향' 이전에还有一个 '삼가향']( — …)
+
+8/1321 files flagged for zh leakage
+exit=1

@@ -1,0 +1,492 @@
+# measured: 2026-12-19 00:55:31 +0800
+# cmd: gh run list -R frank890417/taiwan-md --workflow deploy.yml --limit 1000 --created '>=2026-12-11T16:00:00Z' --json databaseId,event,status,conclusion,createdAt,updatedAt,startedAt,headSha,headBranch,displayTitle,attempt  (fetched 2026-12-19 00:54:57 +0800; 445 runs < limit 1000 → not truncated)
+# duration = updatedAt - startedAt (proxy; for cancelled runs = time until cancel)
+# runs fetched: 445 first createdAt 2026-12-11T16:33:28Z last 2026-12-18T16:35:42Z
+# events: Counter({'push': 445})
+# conclusions: Counter({('completed', 'cancelled'): 256, ('completed', 'success'): 189})
+
+day | runs | success | cancelled | failure | other | median min (success) | median min (cancelled)
+2026-12-12 | 92 | 36 | 56 | 0 | 0 | 7.8 | 1.3
+2026-12-13 | 105 | 35 | 70 | 0 | 0 | 7.5 | 0.9
+2026-12-14 | 86 | 24 | 62 | 0 | 0 | 8.7 | 0.3
+2026-12-15 | 26 | 17 | 9 | 0 | 0 | 8.4 | 2.0
+2026-12-16 | 54 | 33 | 21 | 0 | 0 | 8.8 | 0.1
+2026-12-17 | 35 | 21 | 14 | 0 | 0 | 9.1 | 0.2
+2026-12-18 | 45 | 22 | 23 | 0 | 0 | 9.0 | 0.1
+2026-12-19 | 2 | 1 | 1 | 0 | 0 | 8.5 | 8.4
+TOTAL | 445 | 189 | 256 | 0 | median success 8.3 min (p90 9.8) | median cancelled 0.7 min
+cancelled ratio = 256/445 = 57.5%
+
+# push-triggered runs classified by the commits in their push range (prev run headSha..this headSha)
+  no dispatcher batch: 334
+  pure dispatcher batches (no merges): 51
+  mixed: batches + other commits: 35
+  dispatcher batches + merge commit(s) only: 24
+  (first run in window, range unknown): 1
+# by conclusion
+  dispatcher batches + merge commit(s) only / cancelled: 4
+  dispatcher batches + merge commit(s) only / success: 20
+  mixed: batches + other commits / cancelled: 8
+  mixed: batches + other commits / success: 27
+  no dispatcher batch / cancelled: 240
+  no dispatcher batch / success: 94
+  pure dispatcher batches (no merges) / cancelled: 4
+  pure dispatcher batches (no merges) / success: 47
+
+# range sizes: commits per push range (median / max)
+  median 3.0 max 84
+# pushes per day (push-event runs)
+  2026-12-12 92
+  2026-12-13 105
+  2026-12-14 86
+  2026-12-15 26
+  2026-12-16 54
+  2026-12-17 35
+  2026-12-18 45
+  2026-12-19 2
+
+# per-run detail: createdAt runId conclusion class commits batches dur_min
+  2026-12-11T16:45:58Z 48828654500 success | no dispatcher batch | commits 1 batches 0 | dur 8.0
+  2026-12-11T16:58:50Z 48831049735 cancelled | mixed: batches + other commits | commits 2 batches 1 | dur 3.2
+  2026-12-11T17:01:49Z 48831621513 success | no dispatcher batch | commits 1 batches 0 | dur 7.7
+  2026-12-11T17:12:19Z 48833603634 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-11T17:21:21Z 48835305655 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.3
+  2026-12-11T17:21:33Z 48835342107 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:21:40Z 48835364215 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:21:45Z 48835379974 success | no dispatcher batch | commits 2 batches 0 | dur 8.0
+  2026-12-11T17:31:37Z 48837233299 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:31:42Z 48837250098 cancelled | no dispatcher batch | commits 2 batches 0 | dur 2.2
+  2026-12-11T17:33:42Z 48837620060 cancelled | no dispatcher batch | commits 3 batches 0 | dur 2.1
+  2026-12-11T17:35:35Z 48837975958 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-11T17:35:44Z 48838004280 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:35:49Z 48838019445 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-11T17:35:56Z 48838038680 cancelled | no dispatcher batch | commits 2 batches 0 | dur 3.9
+  2026-12-11T17:39:35Z 48838713496 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:39:43Z 48838735279 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:39:47Z 48838748599 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:39:52Z 48838764131 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.7
+  2026-12-11T17:40:26Z 48838872598 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:40:30Z 48838885011 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:40:35Z 48838899239 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T17:40:39Z 48838912426 success | no dispatcher batch | commits 2 batches 0 | dur 12.4
+  2026-12-11T17:56:45Z 48841839928 cancelled | no dispatcher batch | commits 22 batches 0 | dur 2.0
+  2026-12-11T17:58:34Z 48842161672 success | no dispatcher batch | commits 1 batches 0 | dur 8.3
+  2026-12-11T18:11:36Z 48844574199 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-11T18:11:44Z 48844595980 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T18:11:52Z 48844619016 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.4
+  2026-12-11T18:12:14Z 48844687394 success | no dispatcher batch | commits 3 batches 0 | dur 12.6
+  2026-12-11T18:29:02Z 48847747170 cancelled | no dispatcher batch | commits 3 batches 0 | dur 13.8
+  2026-12-11T18:40:35Z 48849890997 cancelled | no dispatcher batch | commits 1 batches 0 | dur 3.1
+  2026-12-11T18:43:39Z 48850461053 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.9
+  2026-12-11T18:44:31Z 48850619343 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.1
+  2026-12-11T18:45:35Z 48850823180 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.6
+  2026-12-11T18:47:04Z 48851091565 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.8
+  2026-12-11T18:47:46Z 48851215273 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.8
+  2026-12-11T18:49:19Z 48851496249 cancelled | no dispatcher batch | commits 1 batches 0 | dur 5.2
+  2026-12-11T18:54:13Z 48852387087 success | no dispatcher batch | commits 1 batches 0 | dur 7.1
+  2026-12-11T19:20:39Z 48857162294 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-11T19:20:44Z 48857177935 success | no dispatcher batch | commits 2 batches 0 | dur 12.1
+  2026-12-11T19:33:00Z 48859360088 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.8
+  2026-12-11T19:33:48Z 48859506398 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.5
+  2026-12-11T19:35:14Z 48859761956 cancelled | no dispatcher batch | commits 1 batches 0 | dur 5.5
+  2026-12-11T19:39:30Z 48860517252 success | no dispatcher batch | commits 1 batches 0 | dur 8.6
+  2026-12-11T20:58:45Z 48874392831 success | dispatcher batches + merge commit(s) only | commits 13 batches 12 | dur 7.6
+  2026-12-11T21:40:33Z 48881577647 success | mixed: batches + other commits | commits 2 batches 1 | dur 6.2
+  2026-12-11T22:00:17Z 48884734622 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.6
+  2026-12-11T22:02:35Z 48885128449 success | no dispatcher batch | commits 1 batches 0 | dur 7.9
+  2026-12-11T22:11:27Z 48886582959 success | no dispatcher batch | commits 1 batches 0 | dur 7.8
+  2026-12-11T22:46:13Z 48892019955 success | mixed: batches + other commits | commits 5 batches 4 | dur 7.3
+  2026-12-11T23:06:25Z 48894964113 success | no dispatcher batch | commits 1 batches 0 | dur 7.5
+  2026-12-12T00:39:10Z 48907320963 cancelled | no dispatcher batch | commits 1 batches 0 | dur 6.3
+  2026-12-12T00:44:25Z 48907956831 success | mixed: batches + other commits | commits 7 batches 3 | dur 8.8
+  2026-12-12T01:30:31Z 48913260116 success | mixed: batches + other commits | commits 3 batches 2 | dur 6.2
+  2026-12-12T02:57:54Z 48922303380 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-12T03:10:29Z 48923543077 success | no dispatcher batch | commits 3 batches 0 | dur 7.4
+  2026-12-12T03:21:40Z 48924643169 success | no dispatcher batch | commits 3 batches 0 | dur 9.9
+  2026-12-12T03:35:08Z 48925931628 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-12T03:35:16Z 48925945647 success | no dispatcher batch | commits 3 batches 0 | dur 14.2
+  2026-12-12T04:05:19Z 48928744380 cancelled | no dispatcher batch | commits 4 batches 0 | dur 1.8
+  2026-12-12T04:06:52Z 48928891399 cancelled | no dispatcher batch | commits 1 batches 0 | dur 3.3
+  2026-12-12T04:09:51Z 48929163449 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.0
+  2026-12-12T04:10:45Z 48929254728 cancelled | no dispatcher batch | commits 7 batches 0 | dur 1.1
+  2026-12-12T04:11:46Z 48929350164 cancelled | no dispatcher batch | commits 22 batches 0 | dur 3.2
+  2026-12-12T04:14:42Z 48929622083 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.8
+  2026-12-12T04:17:15Z 48929867392 cancelled | no dispatcher batch | commits 9 batches 0 | dur 1.9
+  2026-12-12T04:18:57Z 48930029133 success | no dispatcher batch | commits 1 batches 0 | dur 9.7
+  2026-12-12T04:29:21Z 48930985043 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.4
+  2026-12-12T04:30:40Z 48931119800 cancelled | no dispatcher batch | commits 2 batches 0 | dur 2.0
+  2026-12-12T04:32:25Z 48931285323 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.1
+  2026-12-12T04:33:25Z 48931374523 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.6
+  2026-12-12T04:34:55Z 48931508688 cancelled | dispatcher batches + merge commit(s) only | commits 15 batches 14 | dur 1.1
+  2026-12-12T04:35:54Z 48931599432 success | no dispatcher batch | commits 3 batches 0 | dur 7.8
+  2026-12-12T06:42:25Z 48942991149 success | dispatcher batches + merge commit(s) only | commits 16 batches 15 | dur 8.0
+  2026-12-12T06:50:36Z 48943723064 cancelled | no dispatcher batch | commits 6 batches 0 | dur 4.2
+  2026-12-12T06:54:34Z 48944074908 cancelled | no dispatcher batch | commits 12 batches 0 | dur 1.8
+  2026-12-12T06:56:12Z 48944218945 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-12T07:04:48Z 48944998548 success | no dispatcher batch | commits 1 batches 0 | dur 6.1
+  2026-12-12T08:03:29Z 48950195962 cancelled | no dispatcher batch | commits 2 batches 0 | dur 4.4
+  2026-12-12T08:07:45Z 48950567443 success | no dispatcher batch | commits 1 batches 0 | dur 8.3
+  2026-12-12T08:19:19Z 48951589177 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.1
+  2026-12-12T08:20:19Z 48951681740 cancelled | no dispatcher batch | commits 1 batches 0 | dur 4.0
+  2026-12-12T08:23:58Z 48952010854 success | no dispatcher batch | commits 1 batches 0 | dur 11.4
+  2026-12-12T08:36:39Z 48953162960 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.1
+  2026-12-12T08:38:30Z 48953327205 success | no dispatcher batch | commits 1 batches 0 | dur 7.7
+  2026-12-12T09:50:25Z 48959865283 success | dispatcher batches + merge commit(s) only | commits 18 batches 17 | dur 7.7
+  2026-12-12T12:14:11Z 48972912965 success | pure dispatcher batches (no merges) | commits 19 batches 19 | dur 7.8
+  2026-12-12T12:46:13Z 48975902468 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.7
+  2026-12-12T12:47:37Z 48976034647 success | no dispatcher batch | commits 1 batches 0 | dur 7.3
+  2026-12-12T12:55:52Z 48976800479 success | no dispatcher batch | commits 1 batches 0 | dur 6.0
+  2026-12-12T15:48:29Z 48993648269 success | dispatcher batches + merge commit(s) only | commits 20 batches 19 | dur 8.1
+  2026-12-12T16:31:31Z 48998062573 success | no dispatcher batch | commits 1 batches 0 | dur 5.7
+  2026-12-12T16:38:43Z 48998800026 success | mixed: batches + other commits | commits 7 batches 5 | dur 6.0
+  2026-12-12T17:09:56Z 49002008146 success | mixed: batches + other commits | commits 3 batches 2 | dur 7.1
+  2026-12-12T17:50:01Z 49006171273 cancelled | no dispatcher batch | commits 15 batches 0 | dur 3.8
+  2026-12-12T17:53:31Z 49006529866 success | no dispatcher batch | commits 5 batches 0 | dur 12.1
+  2026-12-12T18:06:55Z 49007907191 success | no dispatcher batch | commits 1 batches 0 | dur 7.3
+  2026-12-12T18:21:16Z 49009392332 cancelled | mixed: batches + other commits | commits 14 batches 10 | dur 0.9
+  2026-12-12T18:22:08Z 49009483481 success | no dispatcher batch | commits 1 batches 0 | dur 8.0
+  2026-12-12T18:42:00Z 49011557915 success | no dispatcher batch | commits 1 batches 0 | dur 6.0
+  2026-12-12T18:48:42Z 49012245856 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.3
+  2026-12-12T18:50:41Z 49012448985 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.4
+  2026-12-12T18:52:01Z 49012586710 cancelled | no dispatcher batch | commits 1 batches 0 | dur 4.6
+  2026-12-12T18:56:23Z 49013021863 success | no dispatcher batch | commits 1 batches 0 | dur 8.2
+  2026-12-12T19:06:04Z 49014009928 cancelled | no dispatcher batch | commits 1 batches 0 | dur 4.5
+  2026-12-12T19:10:17Z 49014443460 success | no dispatcher batch | commits 2 batches 0 | dur 7.7
+  2026-12-12T20:19:14Z 49021498410 success | no dispatcher batch | commits 5 batches 0 | dur 6.9
+  2026-12-12T21:30:29Z 49028706928 success | dispatcher batches + merge commit(s) only | commits 24 batches 23 | dur 8.4
+  2026-12-12T21:40:16Z 49029695039 success | no dispatcher batch | commits 1 batches 0 | dur 5.8
+  2026-12-12T22:17:36Z 49033410523 success | no dispatcher batch | commits 1 batches 0 | dur 7.7
+  2026-12-12T22:43:11Z 49035933596 success | no dispatcher batch | commits 1 batches 0 | dur 7.1
+  2026-12-12T23:06:28Z 49038179154 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-13T00:36:47Z 49046590558 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-13T00:36:52Z 49046597848 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-13T00:36:57Z 49046606021 cancelled | no dispatcher batch | commits 2 batches 0 | dur 5.1
+  2026-12-13T00:37:04Z 49046616377 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-13T00:37:09Z 49046623985 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-13T00:37:13Z 49046631164 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-13T00:37:19Z 49046638813 cancelled | no dispatcher batch | commits 2 batches 0 | dur 4.6
+  2026-12-13T00:41:54Z 49047050568 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T00:42:05Z 49047067245 cancelled | no dispatcher batch | commits 3 batches 0 | dur 2.6
+  2026-12-13T00:44:25Z 49047274240 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.3
+  2026-12-13T00:44:43Z 49047299730 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T00:44:56Z 49047319365 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.8
+  2026-12-13T00:45:41Z 49047397739 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.2
+  2026-12-13T00:46:51Z 49047500679 cancelled | no dispatcher batch | commits 1 batches 0 | dur 0.5
+  2026-12-13T00:47:16Z 49047538323 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T00:47:26Z 49047554104 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.5
+  2026-12-13T00:47:54Z 49047595542 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T00:48:00Z 49047604141 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T00:48:11Z 49047622089 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T00:48:16Z 49047628858 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.9
+  2026-12-13T00:49:55Z 49047771668 cancelled | no dispatcher batch | commits 3 batches 0 | dur 4.8
+  2026-12-13T00:54:27Z 49048182929 cancelled | no dispatcher batch | commits 3 batches 0 | dur 10.3
+  2026-12-13T00:59:46Z 49048644819 cancelled | no dispatcher batch | commits 3 batches 0 | dur 10.2
+  2026-12-13T01:09:41Z 49049576100 success | mixed: batches + other commits | commits 34 batches 9 | dur 11.0
+  2026-12-13T01:21:08Z 49050610022 cancelled | no dispatcher batch | commits 1 batches 0 | dur 4.8
+  2026-12-13T01:25:40Z 49051014746 success | no dispatcher batch | commits 2 batches 0 | dur 7.6
+  2026-12-13T03:09:14Z 49060040656 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-13T03:23:45Z 49061292398 cancelled | no dispatcher batch | commits 1 batches 0 | dur 5.0
+  2026-12-13T03:28:26Z 49061681472 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T03:28:31Z 49061689068 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.6
+  2026-12-13T03:29:00Z 49061727781 cancelled | no dispatcher batch | commits 3 batches 0 | dur 2.5
+  2026-12-13T03:31:11Z 49061927895 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.0
+  2026-12-13T03:32:08Z 49062009335 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T03:32:13Z 49062017102 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T03:32:29Z 49062040183 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.4
+  2026-12-13T03:33:46Z 49062145299 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T03:33:54Z 49062155925 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T03:34:04Z 49062169565 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.4
+  2026-12-13T03:34:22Z 49062196164 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T03:34:25Z 49062199494 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.1
+  2026-12-13T03:34:33Z 49062211688 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T03:34:42Z 49062223487 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.7
+  2026-12-13T03:35:22Z 49062284193 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.8
+  2026-12-13T03:36:08Z 49062349386 success | no dispatcher batch | commits 3 batches 0 | dur 13.0
+  2026-12-13T03:51:52Z 49063682208 cancelled | no dispatcher batch | commits 7 batches 0 | dur 1.2
+  2026-12-13T03:53:02Z 49063778437 success | no dispatcher batch | commits 1 batches 0 | dur 7.6
+  2026-12-13T04:07:06Z 49064969934 cancelled | no dispatcher batch | commits 27 batches 0 | dur 0.9
+  2026-12-13T04:07:55Z 49065040715 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.2
+  2026-12-13T04:09:51Z 49065196707 cancelled | no dispatcher batch | commits 1 batches 0 | dur 7.0
+  2026-12-13T04:15:52Z 49065713236 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T04:16:00Z 49065724944 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T04:16:19Z 49065752026 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.6
+  2026-12-13T04:16:54Z 49065799153 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T04:17:01Z 49065809110 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T04:17:14Z 49065827992 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T04:17:18Z 49065834187 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.7
+  2026-12-13T04:18:42Z 49065950322 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.3
+  2026-12-13T04:19:56Z 49066051363 cancelled | no dispatcher batch | commits 8 batches 0 | dur 0.6
+  2026-12-13T04:20:25Z 49066098403 success | no dispatcher batch | commits 3 batches 0 | dur 10.7
+  2026-12-13T04:31:13Z 49067003263 cancelled | no dispatcher batch | commits 9 batches 0 | dur 1.0
+  2026-12-13T04:32:08Z 49067080161 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.2
+  2026-12-13T04:34:06Z 49067243963 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.9
+  2026-12-13T04:34:53Z 49067310417 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.9
+  2026-12-13T04:37:29Z 49067530143 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.9
+  2026-12-13T04:38:18Z 49067596340 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.0
+  2026-12-13T04:39:17Z 49067674622 success | no dispatcher batch | commits 1 batches 0 | dur 7.5
+  2026-12-13T05:50:55Z 49073654561 success | dispatcher batches + merge commit(s) only | commits 22 batches 21 | dur 8.3
+  2026-12-13T06:42:56Z 49078044269 success | no dispatcher batch | commits 1 batches 0 | dur 7.5
+  2026-12-13T06:51:56Z 49078811384 success | no dispatcher batch | commits 1 batches 0 | dur 7.4
+  2026-12-13T06:59:35Z 49079452265 success | no dispatcher batch | commits 1 batches 0 | dur 6.8
+  2026-12-13T07:07:28Z 49080157091 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-13T08:56:50Z 49089845482 success | dispatcher batches + merge commit(s) only | commits 16 batches 15 | dur 8.4
+  2026-12-13T11:56:49Z 49106552195 success | pure dispatcher batches (no merges) | commits 18 batches 18 | dur 8.2
+  2026-12-13T12:45:39Z 49111224612 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.8
+  2026-12-13T12:47:12Z 49111372754 cancelled | no dispatcher batch | commits 1 batches 0 | dur 3.6
+  2026-12-13T12:50:31Z 49111692657 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.0
+  2026-12-13T12:51:27Z 49111785353 success | no dispatcher batch | commits 1 batches 0 | dur 7.8
+  2026-12-13T13:00:19Z 49112629409 success | no dispatcher batch | commits 1 batches 0 | dur 7.5
+  2026-12-13T13:11:52Z 49113802638 success | mixed: batches + other commits | commits 7 batches 6 | dur 7.3
+  2026-12-13T14:31:50Z 49121983701 cancelled | no dispatcher batch | commits 1 batches 0 | dur 3.4
+  2026-12-13T14:34:57Z 49122302195 success | no dispatcher batch | commits 1 batches 0 | dur 7.6
+  2026-12-13T15:23:02Z 49127327492 success | dispatcher batches + merge commit(s) only | commits 16 batches 15 | dur 7.6
+  2026-12-13T15:34:35Z 49128540331 success | no dispatcher batch | commits 1 batches 0 | dur 7.2
+  2026-12-13T15:58:17Z 49131015788 cancelled | no dispatcher batch | commits 3 batches 0 | dur 2.4
+  2026-12-13T16:00:23Z 49131239115 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T16:00:31Z 49131255109 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T16:00:40Z 49131273621 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T16:00:53Z 49131300233 cancelled | no dispatcher batch | commits 3 batches 0 | dur 5.0
+  2026-12-13T16:05:37Z 49131814009 cancelled | no dispatcher batch | commits 3 batches 0 | dur 4.0
+  2026-12-13T16:09:17Z 49132199442 cancelled | no dispatcher batch | commits 1 batches 0 | dur 0.8
+  2026-12-13T16:10:01Z 49132274425 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T16:10:08Z 49132288815 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T16:10:15Z 49132302294 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.9
+  2026-12-13T16:11:55Z 49132483426 cancelled | no dispatcher batch | commits 1 batches 0 | dur 0.5
+  2026-12-13T16:12:20Z 49132527557 cancelled | no dispatcher batch | commits 3 batches 0 | dur 2.6
+  2026-12-13T16:14:42Z 49132773313 cancelled | no dispatcher batch | commits 1 batches 0 | dur 0.3
+  2026-12-13T16:15:00Z 49132804358 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T16:15:13Z 49132831505 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T16:15:26Z 49132857013 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T16:15:43Z 49132887877 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.3
+  2026-12-13T16:15:57Z 49132912016 cancelled | no dispatcher batch | commits 3 batches 0 | dur 10.8
+  2026-12-13T16:23:46Z 49133750857 cancelled | no dispatcher batch | commits 1 batches 0 | dur 0.4
+  2026-12-13T16:24:07Z 49133787596 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T16:24:15Z 49133801549 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T16:24:23Z 49133815712 cancelled | no dispatcher batch | commits 3 batches 0 | dur 3.0
+  2026-12-13T16:27:20Z 49134132359 cancelled | no dispatcher batch | commits 9 batches 0 | dur 0.8
+  2026-12-13T16:28:04Z 49134208178 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.2
+  2026-12-13T16:28:12Z 49134222459 cancelled | no dispatcher batch | commits 3 batches 0 | dur 2.3
+  2026-12-13T16:30:11Z 49134433157 cancelled | no dispatcher batch | commits 2 batches 0 | dur 2.5
+  2026-12-13T16:32:27Z 49134691900 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-13T16:32:34Z 49134704413 cancelled | no dispatcher batch | commits 3 batches 0 | dur 1.9
+  2026-12-13T16:34:11Z 49134874421 cancelled | no dispatcher batch | commits 3 batches 0 | dur 4.0
+  2026-12-13T16:37:55Z 49135268955 cancelled | no dispatcher batch | commits 1 batches 0 | dur 4.1
+  2026-12-13T16:41:45Z 49135682482 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-13T16:41:48Z 49135688702 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.3
+  2026-12-13T16:42:03Z 49135714654 cancelled | no dispatcher batch | commits 3 batches 0 | dur 3.2
+  2026-12-13T16:44:57Z 49136014283 success | no dispatcher batch | commits 2 batches 0 | dur 11.9
+  2026-12-13T17:00:51Z 49137679263 cancelled | no dispatcher batch | commits 2 batches 0 | dur 4.7
+  2026-12-13T17:05:13Z 49138158170 cancelled | no dispatcher batch | commits 5 batches 0 | dur 3.0
+  2026-12-13T17:07:53Z 49138438007 success | no dispatcher batch | commits 1 batches 0 | dur 8.8
+  2026-12-13T17:17:08Z 49139433464 cancelled | mixed: batches + other commits | commits 18 batches 13 | dur 2.0
+  2026-12-13T17:18:51Z 49139615566 success | no dispatcher batch | commits 1 batches 0 | dur 8.6
+  2026-12-13T18:12:26Z 49145310202 success | no dispatcher batch | commits 13 batches 0 | dur 10.3
+  2026-12-13T18:29:46Z 49147148200 success | no dispatcher batch | commits 1 batches 0 | dur 8.5
+  2026-12-13T18:40:57Z 49148339605 cancelled | no dispatcher batch | commits 2 batches 0 | dur 4.3
+  2026-12-13T18:44:56Z 49148761290 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.5
+  2026-12-13T18:46:20Z 49148919715 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.9
+  2026-12-13T18:48:59Z 49149195631 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.6
+  2026-12-13T18:51:18Z 49149438937 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.7
+  2026-12-13T18:52:51Z 49149594270 success | no dispatcher batch | commits 1 batches 0 | dur 12.2
+  2026-12-13T19:07:00Z 49151106208 success | no dispatcher batch | commits 1 batches 0 | dur 8.0
+  2026-12-13T20:32:12Z 49160209334 success | dispatcher batches + merge commit(s) only | commits 16 batches 15 | dur 8.7
+  2026-12-13T21:41:15Z 49167602403 success | mixed: batches + other commits | commits 10 batches 9 | dur 8.7
+  2026-12-13T22:12:12Z 49170885530 success | mixed: batches + other commits | commits 3 batches 1 | dur 8.7
+  2026-12-13T22:44:39Z 49174327311 success | mixed: batches + other commits | commits 5 batches 4 | dur 8.3
+  2026-12-13T23:09:22Z 49176921315 success | mixed: batches + other commits | commits 4 batches 3 | dur 8.1
+  2026-12-14T00:39:23Z 49186441098 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:39:26Z 49186447428 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:39:30Z 49186454192 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:39:34Z 49186461220 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:39:38Z 49186468614 cancelled | no dispatcher batch | commits 6 batches 0 | dur 0.1
+  2026-12-14T00:39:43Z 49186477751 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.1
+  2026-12-14T00:39:46Z 49186482277 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:39:50Z 49186489375 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:39:53Z 49186496046 cancelled | no dispatcher batch | commits 5 batches 0 | dur 0.1
+  2026-12-14T00:39:57Z 49186502332 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:40:00Z 49186508802 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-14T00:40:04Z 49186517007 cancelled | no dispatcher batch | commits 2 batches 0 | dur 2.6
+  2026-12-14T00:42:23Z 49186782073 cancelled | no dispatcher batch | commits 1 batches 0 | dur 7.8
+  2026-12-14T00:49:16Z 49187538370 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:49:20Z 49187545511 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:49:25Z 49187553501 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:49:29Z 49187560866 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:49:32Z 49187566756 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:49:36Z 49187573243 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-14T00:49:41Z 49187581108 cancelled | no dispatcher batch | commits 3 batches 0 | dur 15.1
+  2026-12-14T01:01:44Z 49188898549 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.1
+  2026-12-14T01:01:48Z 49188906840 success | no dispatcher batch | commits 4 batches 0 | dur 16.7
+  2026-12-14T01:23:34Z 49191393404 success | mixed: batches + other commits | commits 14 batches 11 | dur 9.1
+  2026-12-14T01:36:52Z 49192867422 success | no dispatcher batch | commits 1 batches 0 | dur 7.9
+  2026-12-14T02:15:02Z 49197114424 success | no dispatcher batch | commits 1 batches 0 | dur 6.8
+  2026-12-14T02:24:42Z 49198221439 success | no dispatcher batch | commits 1 batches 0 | dur 6.6
+  2026-12-14T05:03:13Z 49216553833 success | dispatcher batches + merge commit(s) only | commits 18 batches 17 | dur 6.9
+  2026-12-14T07:06:55Z 49232486938 cancelled | no dispatcher batch | commits 2 batches 0 | dur 5.0
+  2026-12-14T07:11:40Z 49233145798 success | no dispatcher batch | commits 2 batches 0 | dur 9.5
+  2026-12-14T07:23:26Z 49234782357 success | dispatcher batches + merge commit(s) only | commits 16 batches 15 | dur 7.3
+  2026-12-14T08:49:11Z 49247798959 success | pure dispatcher batches (no merges) | commits 11 batches 11 | dur 8.7
+  2026-12-14T12:03:51Z 49281858964 success | pure dispatcher batches (no merges) | commits 15 batches 15 | dur 8.7
+  2026-12-14T13:47:29Z 49300979617 success | no dispatcher batch | commits 1 batches 0 | dur 8.1
+  2026-12-14T15:08:21Z 49317700403 success | dispatcher batches + merge commit(s) only | commits 19 batches 18 | dur 8.7
+  2026-12-14T18:10:50Z 49356934816 success | mixed: batches + other commits | commits 16 batches 15 | dur 8.8
+  2026-12-14T18:38:52Z 49362733287 success | no dispatcher batch | commits 1 batches 0 | dur 6.7
+  2026-12-14T21:35:25Z 49398687909 cancelled | dispatcher batches + merge commit(s) only | commits 20 batches 19 | dur 5.6
+  2026-12-14T21:40:44Z 49399736356 success | no dispatcher batch | commits 1 batches 0 | dur 8.4
+  2026-12-14T22:11:52Z 49405768532 cancelled | mixed: batches + other commits | commits 4 batches 2 | dur 8.1
+  2026-12-14T22:19:51Z 49407319101 cancelled | pure dispatcher batches (no merges) | commits 1 batches 1 | dur 4.7
+  2026-12-14T22:24:15Z 49408151716 success | no dispatcher batch | commits 1 batches 0 | dur 8.3
+  2026-12-14T22:43:47Z 49411774199 success | mixed: batches + other commits | commits 3 batches 2 | dur 8.8
+  2026-12-14T23:21:41Z 49418515985 success | no dispatcher batch | commits 1 batches 0 | dur 8.2
+  2026-12-15T00:40:43Z 49431270533 success | no dispatcher batch | commits 1 batches 0 | dur 8.6
+  2026-12-15T00:54:38Z 49433437957 cancelled | dispatcher batches + merge commit(s) only | commits 13 batches 11 | dur 1.6
+  2026-12-15T00:56:09Z 49433667352 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-15T00:56:13Z 49433679115 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-15T00:56:18Z 49433691317 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-15T00:56:23Z 49433703165 cancelled | no dispatcher batch | commits 2 batches 0 | dur 3.5
+  2026-12-15T00:59:36Z 49434179964 success | no dispatcher batch | commits 3 batches 0 | dur 9.0
+  2026-12-15T01:30:52Z 49438887617 success | no dispatcher batch | commits 3 batches 0 | dur 9.0
+  2026-12-15T02:40:25Z 49448700394 success | no dispatcher batch | commits 1 batches 0 | dur 8.7
+  2026-12-15T02:49:43Z 49449987412 cancelled | no dispatcher batch | commits 4 batches 0 | dur 2.0
+  2026-12-15T02:51:27Z 49450230434 success | no dispatcher batch | commits 1 batches 0 | dur 8.3
+  2026-12-15T04:43:34Z 49465300596 success | dispatcher batches + merge commit(s) only | commits 19 batches 18 | dur 7.1
+  2026-12-15T06:19:23Z 49478254566 success | pure dispatcher batches (no merges) | commits 13 batches 13 | dur 9.2
+  2026-12-15T07:16:44Z 49486542437 success | no dispatcher batch | commits 1 batches 0 | dur 6.3
+  2026-12-15T07:36:41Z 49489524971 success | no dispatcher batch | commits 1 batches 0 | dur 7.9
+  2026-12-15T09:21:49Z 49506840858 success | dispatcher batches + merge commit(s) only | commits 16 batches 15 | dur 6.8
+  2026-12-15T12:48:34Z 49543645736 success | pure dispatcher batches (no merges) | commits 16 batches 16 | dur 9.4
+  2026-12-15T16:05:11Z 49584486932 success | pure dispatcher batches (no merges) | commits 18 batches 18 | dur 7.7
+  2026-12-15T19:07:41Z 49623345352 success | pure dispatcher batches (no merges) | commits 16 batches 16 | dur 9.3
+  2026-12-15T21:41:12Z 49654328481 success | mixed: batches + other commits | commits 14 batches 13 | dur 8.8
+  2026-12-15T22:11:45Z 49660301743 success | mixed: batches + other commits | commits 6 batches 5 | dur 8.6
+  2026-12-15T22:24:33Z 49662720323 cancelled | mixed: batches + other commits | commits 2 batches 1 | dur 6.6
+  2026-12-15T22:30:50Z 49663892677 success | no dispatcher batch | commits 1 batches 0 | dur 9.2
+  2026-12-15T22:45:29Z 49666566082 success | mixed: batches + other commits | commits 3 batches 2 | dur 8.4
+  2026-12-15T23:10:24Z 49670979896 success | mixed: batches + other commits | commits 3 batches 2 | dur 8.6
+  2026-12-16T00:50:01Z 49687114116 cancelled | pure dispatcher batches (no merges) | commits 10 batches 10 | dur 0.2
+  2026-12-16T00:50:11Z 49687142504 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:16Z 49687154950 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:20Z 49687167407 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:24Z 49687178123 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:28Z 49687189559 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-16T00:50:33Z 49687203291 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:38Z 49687217178 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:42Z 49687229697 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:47Z 49687241456 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:51Z 49687251486 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:55Z 49687262200 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:50:59Z 49687273324 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-16T00:51:04Z 49687286864 cancelled | no dispatcher batch | commits 3 batches 0 | dur 0.1
+  2026-12-16T00:51:08Z 49687298087 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:51:12Z 49687308314 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:51:16Z 49687318720 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-16T00:51:26Z 49687344430 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:51:30Z 49687355220 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-16T00:51:35Z 49687367842 cancelled | no dispatcher batch | commits 2 batches 0 | dur 3.5
+  2026-12-16T00:54:46Z 49687875102 success | no dispatcher batch | commits 11 batches 0 | dur 7.8
+  2026-12-16T01:05:00Z 49689449586 success | mixed: batches + other commits | commits 4 batches 1 | dur 6.5
+  2026-12-16T03:46:49Z 49712828202 success | pure dispatcher batches (no merges) | commits 12 batches 12 | dur 8.9
+  2026-12-16T04:22:11Z 49717667068 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 7.5
+  2026-12-16T04:51:38Z 49721617804 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 7.5
+  2026-12-16T05:08:51Z 49723949046 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 8.9
+  2026-12-16T05:22:04Z 49725841786 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.9
+  2026-12-16T05:41:21Z 49728479650 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 9.1
+  2026-12-16T05:50:33Z 49729726166 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.5
+  2026-12-16T06:13:47Z 49733005778 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 7.5
+  2026-12-16T06:27:01Z 49734937073 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 9.2
+  2026-12-16T07:00:30Z 49739791053 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 7.1
+  2026-12-16T07:21:45Z 49743032879 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 7.2
+  2026-12-16T08:01:06Z 49749077907 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.9
+  2026-12-16T08:16:16Z 49751557478 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 8.9
+  2026-12-16T08:53:43Z 49757898428 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 9.4
+  2026-12-16T09:08:56Z 49760599180 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.7
+  2026-12-16T09:46:16Z 49767463388 success | pure dispatcher batches (no merges) | commits 7 batches 7 | dur 9.0
+  2026-12-16T10:05:34Z 49770981870 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.9
+  2026-12-16T10:32:56Z 49776037687 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.8
+  2026-12-16T10:46:15Z 49778450099 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 9.0
+  2026-12-16T11:17:38Z 49784074429 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 7.1
+  2026-12-16T11:30:47Z 49786418300 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 7.3
+  2026-12-16T11:46:04Z 49789083719 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 9.1
+  2026-12-16T12:09:20Z 49793150385 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 8.4
+  2026-12-16T13:14:52Z 49805239088 success | pure dispatcher batches (no merges) | commits 7 batches 7 | dur 8.9
+  2026-12-16T16:33:31Z 49847550770 success | pure dispatcher batches (no merges) | commits 20 batches 20 | dur 7.9
+  2026-12-16T17:45:07Z 49863060706 success | mixed: batches + other commits | commits 12 batches 11 | dur 9.7
+  2026-12-16T19:41:04Z 49887408233 success | pure dispatcher batches (no merges) | commits 10 batches 10 | dur 7.4
+  2026-12-16T21:30:59Z 49909781276 success | pure dispatcher batches (no merges) | commits 14 batches 14 | dur 9.5
+  2026-12-16T21:40:51Z 49911735542 success | no dispatcher batch | commits 1 batches 0 | dur 6.7
+  2026-12-16T22:14:54Z 49918420663 success | mixed: batches + other commits | commits 3 batches 1 | dur 11.0
+  2026-12-16T22:45:26Z 49924184643 cancelled | pure dispatcher batches (no merges) | commits 4 batches 4 | dur 1.3
+  2026-12-16T22:46:38Z 49924405603 success | no dispatcher batch | commits 1 batches 0 | dur 8.3
+  2026-12-16T23:06:41Z 49928007033 success | mixed: batches + other commits | commits 8 batches 7 | dur 8.9
+  2026-12-17T00:42:36Z 49943865602 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-17T00:42:45Z 49943890044 cancelled | no dispatcher batch | commits 2 batches 0 | dur 1.2
+  2026-12-17T00:42:54Z 49943911160 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-17T00:43:01Z 49943931317 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-17T00:43:10Z 49943954793 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-17T00:43:19Z 49943977640 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-17T00:43:27Z 49944000339 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-17T00:43:35Z 49944022194 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.2
+  2026-12-17T00:43:44Z 49944045421 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-17T00:43:52Z 49944066703 success | no dispatcher batch | commits 2 batches 0 | dur 9.1
+  2026-12-17T00:56:39Z 49946067785 cancelled | dispatcher batches + merge commit(s) only | commits 11 batches 10 | dur 3.3
+  2026-12-17T00:59:38Z 49946511652 success | pure dispatcher batches (no merges) | commits 3 batches 3 | dur 9.4
+  2026-12-17T01:24:08Z 49950266547 success | no dispatcher batch | commits 5 batches 0 | dur 13.1
+  2026-12-17T01:47:03Z 49953630033 success | dispatcher batches + merge commit(s) only | commits 8 batches 7 | dur 9.3
+  2026-12-17T02:18:34Z 49958163984 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 8.3
+  2026-12-17T02:49:53Z 49962541506 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 8.7
+  2026-12-17T03:03:07Z 49964338570 success | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 8.8
+  2026-12-17T03:18:01Z 49966445360 cancelled | no dispatcher batch | commits 84 batches 0 | dur 3.8
+  2026-12-17T03:21:31Z 49966945236 cancelled | no dispatcher batch | commits 1 batches 0 | dur 14.9
+  2026-12-17T03:31:26Z 49968324543 cancelled | no dispatcher batch | commits 2 batches 0 | dur 5.5
+  2026-12-17T03:36:52Z 49969084147 success | dispatcher batches + merge commit(s) only | commits 9 batches 8 | dur 14.5
+  2026-12-17T03:55:30Z 49971539292 success | no dispatcher batch | commits 2 batches 0 | dur 9.1
+  2026-12-17T04:18:18Z 49974607419 success | dispatcher batches + merge commit(s) only | commits 6 batches 5 | dur 8.2
+  2026-12-17T06:22:26Z 49991391185 success | pure dispatcher batches (no merges) | commits 13 batches 13 | dur 9.0
+  2026-12-17T10:55:48Z 50036501640 success | pure dispatcher batches (no merges) | commits 30 batches 30 | dur 9.5
+  2026-12-17T14:45:33Z 50079543004 success | no dispatcher batch | commits 1 batches 0 | dur 9.3
+  2026-12-17T16:51:35Z 50106253330 cancelled | mixed: batches + other commits | commits 35 batches 32 | dur 3.6
+  2026-12-17T16:54:55Z 50106951712 success | no dispatcher batch | commits 1 batches 0 | dur 8.8
+  2026-12-17T17:12:18Z 50110705032 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.3
+  2026-12-17T17:14:18Z 50111131300 cancelled | no dispatcher batch | commits 1 batches 0 | dur 5.5
+  2026-12-17T17:19:32Z 50112250268 success | no dispatcher batch | commits 1 batches 0 | dur 9.0
+  2026-12-17T18:45:18Z 50129803994 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.1
+  2026-12-17T18:47:08Z 50130167109 cancelled | no dispatcher batch | commits 1 batches 0 | dur 5.4
+  2026-12-17T18:52:12Z 50131175956 success | no dispatcher batch | commits 1 batches 0 | dur 8.1
+  2026-12-17T21:08:56Z 50158148337 success | dispatcher batches + merge commit(s) only | commits 23 batches 22 | dur 9.1
+  2026-12-17T21:40:13Z 50164138848 success | mixed: batches + other commits | commits 2 batches 1 | dur 7.5
+  2026-12-17T22:12:57Z 50170312273 cancelled | mixed: batches + other commits | commits 4 batches 3 | dur 2.9
+  2026-12-17T22:15:37Z 50170801142 success | no dispatcher batch | commits 1 batches 0 | dur 8.8
+  2026-12-17T22:45:36Z 50176150223 success | mixed: batches + other commits | commits 2 batches 1 | dur 8.9
+  2026-12-17T23:10:48Z 50180447371 success | mixed: batches + other commits | commits 4 batches 3 | dur 9.0
+  2026-12-18T00:39:39Z 50194329995 cancelled | mixed: batches + other commits | commits 18 batches 17 | dur 5.5
+  2026-12-18T00:44:51Z 50195113885 success | no dispatcher batch | commits 1 batches 0 | dur 9.8
+  2026-12-18T00:55:14Z 50196658518 cancelled | no dispatcher batch | commits 1 batches 0 | dur 2.1
+  2026-12-18T00:57:04Z 50196919234 cancelled | no dispatcher batch | commits 1 batches 0 | dur 0.8
+  2026-12-18T00:57:51Z 50197027629 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:57:56Z 50197038140 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:58:01Z 50197048201 cancelled | no dispatcher batch | commits 6 batches 0 | dur 0.1
+  2026-12-18T00:58:06Z 50197059965 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.1
+  2026-12-18T00:58:11Z 50197071745 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.1
+  2026-12-18T00:58:16Z 50197083417 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.1
+  2026-12-18T00:58:21Z 50197094006 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:58:26Z 50197105492 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:58:31Z 50197117191 cancelled | no dispatcher batch | commits 4 batches 0 | dur 0.1
+  2026-12-18T00:58:36Z 50197127430 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:58:41Z 50197138367 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:58:46Z 50197149313 cancelled | no dispatcher batch | commits 2 batches 0 | dur 0.1
+  2026-12-18T00:58:50Z 50197160332 cancelled | no dispatcher batch | commits 2 batches 0 | dur 5.2
+  2026-12-18T01:03:47Z 50197895710 cancelled | no dispatcher batch | commits 1 batches 0 | dur 1.5
+  2026-12-18T01:05:14Z 50198112023 success | no dispatcher batch | commits 1 batches 0 | dur 7.3
+  2026-12-18T01:35:32Z 50202413501 success | no dispatcher batch | commits 2 batches 0 | dur 8.4
+  2026-12-18T02:53:53Z 50212947780 success | mixed: batches + other commits | commits 12 batches 10 | dur 9.3
+  2026-12-18T06:00:36Z 50236531678 success | pure dispatcher batches (no merges) | commits 15 batches 15 | dur 9.0
+  2026-12-18T07:39:11Z 50249873187 success | no dispatcher batch | commits 1 batches 0 | dur 7.1
+  2026-12-18T09:05:19Z 50262729088 success | dispatcher batches + merge commit(s) only | commits 17 batches 16 | dur 9.2
+  2026-12-18T12:00:01Z 50290752405 success | pure dispatcher batches (no merges) | commits 20 batches 20 | dur 9.2
+  2026-12-18T12:41:29Z 50297420483 success | no dispatcher batch | commits 1 batches 0 | dur 9.8
+  2026-12-18T13:17:49Z 50303355575 success | dispatcher batches + merge commit(s) only | commits 9 batches 8 | dur 9.1
+  2026-12-18T14:39:44Z 50317691418 success | pure dispatcher batches (no merges) | commits 8 batches 8 | dur 7.7
+  2026-12-18T15:07:13Z 50322777786 success | pure dispatcher batches (no merges) | commits 7 batches 7 | dur 9.2
+  2026-12-18T15:26:37Z 50326484244 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 9.5
+  2026-12-18T15:58:10Z 50332495905 success | pure dispatcher batches (no merges) | commits 5 batches 5 | dur 7.8
+  2026-12-18T16:27:35Z 50338164800 cancelled | pure dispatcher batches (no merges) | commits 6 batches 6 | dur 8.4
+  2026-12-18T16:35:42Z 50339741710 success | no dispatcher batch | commits 2 batches 0 | dur 8.5

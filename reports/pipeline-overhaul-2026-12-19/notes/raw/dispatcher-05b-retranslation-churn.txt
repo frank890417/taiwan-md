@@ -1,0 +1,19 @@
+# measured: 2026-12-19 01:02:43 +0800  cmd: git log origin/main --since=2026-12-05T00:00:00+08:00 --format='%s' --name-only → per translation path, how many dispatcher batch commits touched it in 14 days
+distinct translation files touched by batches: 5739  total touches: 6674
+touches-per-file distribution (6 = >=6): [(1, 5298), (2, 340), (3, 26), (4, 33), (5, 7), (6, 35)]
+files touched >=3 times: 101
+  19 knowledge/es/People/shao-you-lian.md
+  19 knowledge/en/People/froggy-chiu.md
+  18 knowledge/en/People/shao-you-lian.md
+  18 knowledge/pt/People/shao-you-lian.md
+  17 knowledge/ja/People/shao-you-lian.md
+  17 knowledge/ar/People/froggy-chiu.md
+  17 knowledge/ja/People/froggy-chiu.md
+  17 knowledge/ko/People/froggy-chiu.md
+  17 knowledge/de/People/shao-you-lian.md
+  17 knowledge/ar/People/shao-you-lian.md
+  17 knowledge/fr/People/shao-you-lian.md
+  17 knowledge/ru/People/froggy-chiu.md
+  16 knowledge/id/People/shao-you-lian.md
+  16 knowledge/ru/People/shao-you-lian.md
+  14 knowledge/id/People/froggy-chiu.md

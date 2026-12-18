@@ -1,0 +1,33 @@
+# measured: 2026-12-19 01:03:05 +0800  inputs: status.json (status.py --json --no-write @01:00) + git log origin/main batch commits since 12-05
+# reason breakdown of stale/metadata-stale (status.py --json --no-write, 01:00)
+    692  ('metadata-stale', 'trailer-only-drift')
+     47  ('stale', 'body-drift')
+     11  ('stale', 'zh-moved-forward')
+      9  ('stale', 'footnote-loss (189→66)')
+      9  ('stale', 'footnote-loss (215→69)')
+      5  ('stale', 'footnote-loss (100→92)')
+      5  ('stale', 'sha-lost-hash-mismatch')
+      3  ('stale', 'footnote-loss (8→7)')
+      2  ('stale', 'footnote-loss (21→12)')
+      2  ('stale', 'footnote-loss (42→41)')
+      2  ('stale', 'footnote-loss (65→61)')
+      2  ('stale', 'footnote-loss (1→0)')
+      1  ('stale', 'footnote-loss (5→0)')
+      1  ('stale', 'footnote-loss (10→9)')
+      1  ('stale', 'footnote-loss (56→9)')
+      1  ('stale', 'footnote-loss (6→5)')
+      1  ('stale', 'footnote-loss (41→0)')
+      1  ('stale', 'footnote-loss (2→0)')
+      1  ('stale', 'footnote-loss (41→2)')
+# trailer-only-drift: distinct zh articles 210
+# files re-committed >=3 times in 14d (n=101) — their status/reason now:
+    70  ('metadata-stale', 'trailer-only-drift')
+    31  ('fresh', 'same-commit')
+# touches spent on files that are trailer-only-drift now: 631
+
+# ===== PINNED re-run (origin/main moved at 01:03:06 by another session's fetch) — measured 2026-12-19 01:12:05 +0800
+# PINNED to de90517d8a: total batch touches 6674 distinct 5739
+# files re-committed >=3 times in 14d (n=101) — status/reason now:
+    70  ('metadata-stale', 'trailer-only-drift')
+    31  ('fresh', 'same-commit')
+# touches spent on files that are trailer-only-drift now: 631

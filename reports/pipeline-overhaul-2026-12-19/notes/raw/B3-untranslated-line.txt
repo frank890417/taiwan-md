@@ -1,0 +1,375 @@
+❌ knowledge/ar/Art/taiwan-public-art.md — 1 行整行未翻
+     148: قبل دخول الملعب، تقع فوق ساحة الدوم قطعة 「揮棒瞬間」 (لحظة التأرجح بالمضرب) من تصميم "豪華朗機工"، حيث تتأرجح 41 أسطوانة
+❌ knowledge/ar/Culture/china-term-misjudgment.md — 1 行整行未翻
+     175: مهارة localization-tw المفتوحة المصدر تربط الفروق بين ضفتي المضيق في قاعدة معرفة اللغة الصينية بمسار الترجمة، 
+❌ knowledge/ar/Economy/taiwan-uniform-invoice.md — 1 行整行未翻
+     70: ![1933 年任顯群大學畢業照，刊於《持志年刊》第八期。](/article-images/economy/ren-xianqun-portrait-1933.webp)
+❌ knowledge/ar/History/great-recall-movement-2024.md — 1 行整行未翻
+     110: ![2024 年 5 月 21 日，聯電創進曹興誠在立法院外的陳抗活動現身演說](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/ar/History/lin-shuang-wen-rebellion.md — 2 行整行未翻
+     70: ![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.or
+     74: ![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wik
+❌ knowledge/ar/History/taiwan-provincial-status.md — 1 行整行未翻
+     55: ![臺中公園望月亭，原臺灣省城大北門樓，省城未完工僅存的城樓遺構](/article-images/history/taiwan-province-wangyue-pavilion.webp)
+❌ knowledge/ar/Lifestyle/tra-mingri-express.md — 1 行整行未翻
+     32: ![臺灣鐵路管理局電力機車E405牽引鳴日號列車夕景塗裝，停靠臺東車站](https://upload.wikimedia.org/wikipedia/commons/2/27/TRA_E405_with_Future_
+❌ knowledge/ar/Music/chou-hui.md — 1 行整行未翻
+     311: ![2026 年 4 月 25 日，周蕙在台北小巨蛋《好想好好愛周蕙》演唱會台上畫面，出道 27 年首攻蛋](/article-images/music/zhou-hui-xiaojudan-2026.webp)
+❌ knowledge/ar/People/mona-rudao.md — 1 行整行未翻
+     187: ![日方《霧社討伐寫眞帖》中的霧社事件現場照，遠處是山林與聚落。日本人把整場征服編成一本寫真帖，公開印行、展覽](/article-images/people/musha-incident-scene-1930.webp
+❌ knowledge/ar/People/tieniu-jie-ge.md — 2 行整行未翻
+     130: ![小尾巴（曾禹翔）戴著口罩坐在戶外，用山葉電鋼琴與平板電腦演奏](/article-images/people/tiest-xiaoweiba-jazz-square-2021.webp)
+     158: ![臺北表演藝術中心球劇場內部，藍色座椅與環形包廂面向舞台](/article-images/people/tpac-globe-playhouse-interior-2022.webp)
+❌ knowledge/ar/Society/shuidaotou-waterworks.md — 3 行整行未翻
+     33: ![朴子水道配水塔，圓形水槽由十支柱支撐，塔頂有鐘塔形塔飾。](/article-images/society/water-tower-puzih-official.webp)
+     57: ![北港自來水廠八角水塔，水塔立在街區建築與樹木之間。](/article-images/society/water-tower-beigang-wikimedia.webp)
+     75: ![臺灣自來水公司大雅操作站水塔，白色高架水槽立於樹林與開放空間之中。](/article-images/society/water-tower-daya-wikimedia.webp)
+❌ knowledge/ar/Technology/rayark-games.md — 1 行整行未翻
+     93: ![DEEMO 最終演奏 PS Vita 版封面，小女孩在黑白童話風的鋼琴房中彈奏的招牌畫面](/article-images/technology/deemo-cover.webp)
+❌ knowledge/de/Art/invisible-nation.md — 1 行整行未翻
+     52: ![蔡英文低頭、雙手合十的側面特寫，戴著眼鏡，前方一支麥克風，背景一名攝影師正舉著相機對著她拍攝](/article-images/art/invisible-nation-tsai-prays.webp)
+❌ knowledge/de/Art/taiwan-travelogue.md — 1 行整行未翻
+     45: ![楊双子於 2024 年 11 月 20 日紐約美國國家圖書獎頒獎典禮上，身著深色外套站在獎座旁神情平靜](/article-images/art/taiwan-travelogue-yang-shuang-zi-nb
+❌ knowledge/de/Economy/slp-taipei-startup-leadership-program.md — 1 行整行未翻
+     81: ![SLP第12屆共識營全體學員合照，穿隊服在飯店會議室，下半部為小組討論近拍](/article-images/economy/slp-taipei-12th-retreat-2023.webp)
+❌ knowledge/de/Food/ba-pu-ice-cream.md — 1 行整行未翻
+     35: ![1987 年台灣街頭的叭噗冰車小販，孩子們圍在冰車旁](/article-images/food/babu-ice-cart-vendor-1987.webp)
+❌ knowledge/de/Food/eel-noodles.md — 4 行整行未翻
+     79: ![2007 年台南西門路二段一家炒鱔魚店的鱔魚意麵羹，白瓷碗裡的芡汁蓋過意麵，後方桌上一只鐵杯與一瓶醬醋](/article-images/food/eel-noodles-tainan-ximen-2007.webp
+     92: ![一盆活的黃鱔在紅色塑膠盆裡交纏，身體呈黃褐色，偶有一條淺色個體](/article-images/food/monopterus-albus-live-usgs-2014.webp)
+     109: ![冰台上並排的剖開黃鱔，去骨攤平的魚身內側呈鮮紅色，外皮黃褐帶斑點](/article-images/food/swamp-eel-fillets-2024.webp)
+     124: ![一盤鱔魚意麵羹近拍，褐色芡汁裡有剖開的鱔魚、洋蔥與蔥段，旁邊露出捲曲的意麵](/article-images/food/eel-noodles-thick-soup-2010.webp)
+❌ knowledge/de/Food/taiwan-food-overview.md — 2 行整行未翻
+     71: ![排灣族傳統食物吉拿富（cinavu），以月桃葉與假酸漿葉裹小米與豬肉](/article-images/food/taiwan-food-cinavu-paiwan-beiyeh-2024.webp)
+     106: ![鼎泰豐台北本店的小籠包，蒸籠內擺著八顆 18 摺的薄皮包子](/article-images/food/taiwan-food-xiaolongbao-din-tai-fung-taipei-2009.webp)
+❌ knowledge/de/Geography/chiayi-city.md — 2 行整行未翻
+     89: ![北門驛，2021 年。1912 年通車的阿里山森林鐵路起點站，採阿里山紅檜建材，是日治木造車站建築代表。北門驛一帶曾是全台灣最大的木材交易市場。](/article-images/geography/chiayi-c
+     94: ![檜意森活村「森林之歌」裝置，2020 年 10 月。檜意森活村前身為大正三年（1914）至昭和十八年（1943）阿里山林業官方宿舍群，28 棟木造日式建築，佔地 3.15 公頃，2014 年修復後開放為觀光園區。](
+❌ knowledge/de/Geography/hsinchu-county.md — 1 行整行未翻
+     122: ![司馬庫斯巨木群，海拔 1,500 公尺。1991 年頭目 Icyeh-Sulung 在巴陵夢見神諭後，族人在深山找到紅檜巨木群。全台第二、第三大紅檜神木皆在此區。1995 年聯外車用道路開通，2004 年部落議會 T
+❌ knowledge/de/Geography/zhongshan-north-road-tiaotong.md — 1 行整行未翻
+     171: ![2012 年圓山大飯店遠景，紅色中國宮殿式高樓站在原台灣神社地塊上。1944 神社拆除後，1952 國府改建為「台灣大飯店」，1973 楊卓成設計的 14 樓建築落成成為台北地標](/article-images/g
+❌ knowledge/de/History/great-recall-movement-2024.md — 1 行整行未翻
+     109: ![2024年5月21日，聯電創辦人曹興誠在立法院外的陳抗活動現身演說](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/de/History/lin-shuang-wen-rebellion.md — 2 行整行未翻
+     68: ![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.or
+     72: ![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wik
+❌ knowledge/de/History/taiwanese-peoples-party-1927.md — 1 行整行未翻
+     79: ![1928 年 10 月 14 日臺灣民眾黨竹南支部發會式合影](/article-images/history/taiwan-peoples-party-chikunan-branch-1928.webp)
+❌ knowledge/de/Lifestyle/national-highway-system.md — 1 行整行未翻
+     109: ![退役後保存在武荖坑景區的北宜 1 號隧道鑽掘機（TBM）主機，當年在雪山隧道多次受困的機具之一](/article-images/lifestyle/tbm-beiyi-no1-2025.webp)
+❌ knowledge/de/Music/megaport-festival.md — 3 行整行未翻
+     43: ![2025 年大港開唱南霸天舞台，燈光與人群面向高雄港邊的大型舞台。](/article-images/music/megaport-festival-2025-namba-stage.webp)
+     72: ![1976 樂團 2016 年在大港開唱演出，舞台燈光照著整組樂團。](https://upload.wikimedia.org/wikipedia/commons/e/ea/1976bandatMegaport201
+     83: ![鄭宜農 2018 年於大港開唱舞台演出，手持吉他與麥克風。](https://upload.wikimedia.org/wikipedia/commons/b/bc/Enno-2018%E5%A4%A7%E6%B8%
+❌ knowledge/de/People/li-zongsheng.md — 1 行整行未翻
+     65: > **✦** „不要急著唱，唱歌是講話的延伸……因為歌詞就是一場對白。“[^16]
+❌ knowledge/de/Politics/taiwanization.md — 1 行整行未翻
+     47: ![2004年李登輝出席陳水扁競選造勢活動，坐在舞台後方](/article-images/politics/bentuhua-lee-teng-hui-2004.webp)
+❌ knowledge/de/Society/complex-life-festival.md — 1 行整行未翻
+     179: ![第四屆主視覺：鮮黃底色上用白色手繪的方正注音符號 ㄇㄉㄈㄎ，下方標著 ㄇㄉㄈㄎ IV 字樣](/article-images/society/complex-festival-iv-mdfk-design-2019.
+❌ knowledge/de/Society/delivery-platform-law.md — 2 行整行未翻
+     88: ![2007 年高雄街頭的達美樂披薩外送機車，車尾架著品牌保溫箱](/article-images/society/dominos-delivery-scooter-kaohsiung-2007.webp)
+     126: ![總統府公報第 7838 號目次頁，列出中華民國 115 年 1 月 21 日公布的七部法律](/article-images/society/presidential-gazette-7838-2026.webp)
+❌ knowledge/de/Society/shuidaotou-waterworks.md — 3 行整行未翻
+     33: ![朴子水道配水塔，圓形水槽由十支柱支撐，塔頂有鐘塔形塔飾。](/article-images/society/water-tower-puzih-official.webp)
+     57: ![北港自來水廠八角水塔，水塔立在街區建築與樹木之間。](/article-images/society/water-tower-beigang-wikimedia.webp)
+     75: ![臺灣自來水公司大雅操作站水塔，白色高架水槽立於樹林與開放空間之中。](/article-images/society/water-tower-daya-wikimedia.webp)
+❌ knowledge/de/Society/taiwan-covid-pandemic-and-vaccines.md — 1 行整行未翻
+     236: ![2022年健保提供65歲以上民眾免費領取的家用快篩試劑](/article-images/society/covid-free-rapid-test-kits-2022.webp)
+❌ knowledge/de/Society/taiwan-generations.md — 2 行整行未翻
+     80: ![五瓶塑膠小瓶裝養樂多並排，紅白包裝的養樂多是台灣家庭冰箱常見的乳酸菌飲料](/article-images/society/yakult-bottles.webp)
+     94: ![一台 1990 年代藍色數字傳呼機，金屬外殼小螢幕顯示數字，是 BB Call 時代的隨身聯絡裝置](/article-images/society/bb-call-pager.webp)
+❌ knowledge/de/Technology/computex.md — 1 行整行未翻
+     89: ![2004年 COMPUTEX 台北世貿中心中庭，多層迴廊環繞挑高展場，地面密密排滿展位與人潮](/article-images/technology/computex-twtc-atrium-2004.webp)
+❌ knowledge/de/Technology/rayark-games.md — 1 行整行未翻
+     95: ![DEEMO 最終演奏 PS Vita 版封面，小女孩在黑白童話風的鋼琴房中彈奏的招牌畫面](/article-images/technology/deemo-cover.webp)
+❌ knowledge/en/Art/chiang-hsien-yi.md — 1 行整行未翻
+     249: ![江賢二〈淨化之夜〉裝置作品 — 鋼條交織如荊棘般的立方體結構在暗室中懸浮，光從上方打下](/article-images/art/jiang-chien-jinzun-purification-night.webp)
+❌ knowledge/en/Food/taiwan-banquet-culture.md — 1 行整行未翻
+     67: ![高雄古亭坑層的泥岩惡地，灰白色的山脊一道道裸露、幾乎寸草不生，遠方是稀疏的綠樹與小聚落](/article-images/food/tianliao-moon-world-badlands-2019.webp)
+❌ knowledge/en/History/lin-shuang-wen-rebellion.md — 3 行整行未翻
+     51: ![《平定臺灣戰圖》中的諸羅解圍圖，描繪清軍突破圍城的戰場與城池地形。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/S
+     74: ![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.or
+     78: ![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wik
+❌ knowledge/en/Lifestyle/tra-mingri-express.md — 1 行整行未翻
+     32: ![臺灣鐵路管理局電力機車E405牽引鳴日號列車夕景塗裝，停靠臺東車站](https://upload.wikimedia.org/wikipedia/commons/2/27/TRA_E405_with_Future_
+❌ knowledge/en/Society/taiwan-covid-pandemic-and-vaccines.md — 1 行整行未翻
+     236: ![2022年健保提供65歲以上民眾免費領取的家用快篩試劑](/article-images/society/covid-free-rapid-test-kits-2022.webp)
+❌ knowledge/es/Culture/banana-baihua-secret-speech.md — 1 行整行未翻
+     103: [臺灣音聲100年：芎蕉白話（台灣話變音）](https://audio.nmth.gov.tw/audio/%E8%8A%8E%E8%95%89%E7%99%BD%E8%A9%B1-%E5%8F%B0%E7%81%A3
+❌ knowledge/es/Culture/china-term-misjudgment.md — 1 行整行未翻
+     175: El proyecto de habilidades de código abierto `localization-tw` integra las diferencias léxicas a ambos lados d
+❌ knowledge/es/Culture/taiwan-lacquerware.md — 4 行整行未翻
+     42: ![2022 年臺灣漆藝日活動中的漆樹復育植樹儀式，工藝界代表共同種下臺灣漆樹幼苗](/article-images/culture/taiwan-lacquer-tree-restoration-2022.webp)
+     66: ![漆藝界代表示範煉漆，將漆樹材料與器物製作重新接回同一條工藝鏈](/article-images/culture/taiwan-lacquer-refining-2022.webp)
+     76: ![高雄市立歷史博物館漆器特展摺頁，展示漆器典藏與常民生活的連結](/article-images/culture/taiwan-lacquer-exhibition-guide.webp)
+     79: ![桃園分局宿舍漆器，展示日治時期建築與漆器物件的關係](/article-images/culture/taiwan-lacquer-taoyuan-dormitory.webp)
+❌ knowledge/es/Food/cinavu.md — 1 行整行未翻
+     92: ![一只不鏽鋼蒸鍋裡疊著七八條吉拿富，每條都用棉繩一圈一圈綑緊，外層葉子呈深褐色](/article-images/food/cinavu-paiwan-beiyeh-steamer-2024.webp)
+❌ knowledge/es/Food/sweet-potato-balls.md — 2 行整行未翻
+     46: ![不鏽鋼盤裡盛著黃色與紫色兩種地瓜球，旁邊是一只印花紙袋，攝於台東觀光夜市](/article-images/food/digua-qiu-taitung-night-market-2021.webp)
+     57: ![公館夜市一顆金黃色地瓜球插在竹籤上，被手指捏著舉到鏡頭前，背景是攤位上的餐具桶](/article-images/food/digua-qiu-gongguan-single-2019.webp)
+❌ knowledge/es/History/great-recall-movement-2024.md — 1 行整行未翻
+     110: ![2024 年 5 月 21 日，聯電創辦人曹興誠在立法院外的陳抗活動現身演説](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/es/Lifestyle/taiwan-street-trees.md — 1 行整行未翻
+     153: ![台灣高鐵台南站站前廣場的鳳凰木，盛夏枝葉茂密、已結出長條狀莢果](/article-images/lifestyle/tainan-thsr-flame-tree-2013.webp)
+❌ knowledge/es/People/puma-shen.md — 2 行整行未翻
+     388: ![沈伯洋以國立臺北大學犯罪學研究所助理教授身分，二〇二一年在嘉義縣政府機關手持麥克風演講，講解資訊戰與假訊息識別](/article-images/people/puma-shen-information-warfar
+     398: ![《打台灣不如騙台灣：中國對台灣認知作戰的Q&A》書籍封面，水藍底配黑色大標題，畫面中一隻手握著一支遙控器](/article-images/people/puma-shen-fighting-or-fooling-t
+❌ knowledge/es/People/yang-dechang.md — 1 行整行未翻
+     130: ![楊德昌《獨立時代》片場黑白照，盤腿坐於攝影升降架旁](/article-images/people/edward-yang-confucian-set-1993.webp)
+❌ knowledge/es/Society/academia-sinica.md — 2 行整行未翻
+     166: ![2012 年中研院天文所院區開放日，民眾在戶外攤位前圍觀，一旁架著天文望遠鏡](/article-images/society/academia-sinica-open-house-2012.webp)
+     175: ![中央研究院院區內的生態池，水面倒映樹影，池畔有水生植物與步道](/article-images/society/academia-sinica-eco-pond-2018.webp)
+❌ knowledge/es/Society/taipei-smoking-room.md — 3 行整行未翻
+     65: ![松山菸廠製菸工廠北面，1937 年由臺灣總督府專賣局興建的現代化捲菸工廠，戰後成為菸酒公賣局的生產基地](/article-images/society/songshan-tobacco-factory-north.
+     87: ![臺北市南昌路的原臺灣省菸酒公賣局大樓，紅磚巴洛克式建築，今為台灣菸酒公司](/article-images/society/taiwan-tobacco-monopoly-bureau-building.webp)
+     209: ![一支現代拋棄式電子煙（pod 式），台灣自 2023 年全面禁止製造、輸入、販賣與使用電子煙](/article-images/society/electronic-cigarette-pod.webp)
+❌ knowledge/es/Society/taiwan-covid-pandemic-and-vaccines.md — 1 行整行未翻
+     236: ![2022 年健保提供 65 歲以上民眾免費領取的家用快篩試劑](/article-images/society/covid-free-rapid-test-kits-2022.webp)
+❌ knowledge/es/Society/taiwan-nuclear-debate.md — 2 行整行未翻
+     200: ![2025 年 8 月 16 日台北街頭的遊行隊伍，前排拉著寫有「8/23公投第21案 請投不同意核三重啟」的白色布條，後方舉著多面團體旗幟](/article-images/society/anti-maanshan
+     205: ![2025 年 8 月 22 日，童子賢在舞台上一手拿麥克風、雙手高舉，背板可見 823 核等字樣](/article-images/society/tung-tzu-hsien-maanshan-referendum
+❌ knowledge/es/Technology/science-park-development.md — 1 行整行未翻
+     151: ![國立臺灣史前文化博物館南科考古館外觀，由建築師姚仁喜設計的黑色方塊建築，坐落在南部科學園區內](/article-images/technology/nanke-archaeology-museum-2019.web
+❌ knowledge/fr/Culture/banana-baihua-secret-speech.md — 1 行整行未翻
+     96: [臺灣音聲100年：芎蕉白話（台灣話變音）](https://audio.nmth.gov.tw/audio/%E8%8A%8E%E8%95%89%E7%99%BD%E8%A9%B1-%E5%8F%B0%E7%81%A3
+❌ knowledge/fr/Culture/china-term-misjudgment.md — 1 行整行未翻
+     175: L'outil de compétences open source _localization-tw_ intègre les différences de vocabulaire entre les deux riv
+❌ knowledge/fr/Geography/miaoli-county.md — 1 行整行未翻
+     94: ![三義木雕博物館，2010 年 5 月。1995 年苗栗縣政府成立，是台灣唯一以木雕為主題的公立博物館。三義木雕起源於 1918 年吳進寶開設東達物產，戰後因樟腦業沒落，木雕業填補經濟空缺。](https://uplo
+❌ knowledge/fr/Geography/sanying-line.md — 1 行整行未翻
+     31: ![2023 年拍攝的三鶯線電聯車，列車停放於測試場，背景可見山坡與夜色。](https://upload.wikimedia.org/wikipedia/commons/c/c3/New_Taipei_Metro_Sa
+❌ knowledge/fr/History/lin-shuang-wen-rebellion.md — 2 行整行未翻
+     74: ![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.or
+     78: ![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wik
+❌ knowledge/fr/Music/chthonic.md — 1 行整行未翻
+     126: ![2016 年閃靈在大港開唱演出，主唱站在舞台中央，燈光與大型舞台結構包圍樂團。](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Chthonic_
+❌ knowledge/fr/People/no-party-for-cao-dong.md — 1 行整行未翻
+     277: > 「於是砸了染缸／砸了染缸／才看見大海茫茫／而你我仍不知身在何方」[^19]
+❌ knowledge/fr/People/stan-shih.md — 1 行整行未翻
+     134: ![2007 年施振榮出席品牌論壇。他被視為台灣少數願意公開談自己失敗的教父級企業家](/article-images/people/stanshih-brandforum-2007.webp)
+❌ knowledge/fr/People/tieniu-jie-ge.md — 1 行整行未翻
+     132: ![小尾巴（曾禹翔）戴著口罩坐在戶外，用山葉電鋼琴與平板電腦演奏](/article-images/people/tiest-xiaoweiba-jazz-square-2021.webp)
+❌ knowledge/fr/People/yang-wei-cher.md — 1 行整行未翻
+     140: ![台大陳文成事件紀念廣場，石板地上一座傾斜的黑色方體裝置，後方是灰色圓弧形大樓與樹](/article-images/people/yang-wei-che-chen-wen-chen-memorial-square-
+❌ knowledge/fr/Politics/taiwanization.md — 1 行整行未翻
+     47: ![2004年李登輝出席陳水扁競選造勢活動，坐在舞台後方](/article-images/politics/bentuhua-lee-teng-hui-2004.webp)
+❌ knowledge/fr/Society/medical-care-act.md — 1 行整行未翻
+     136: ![台大醫院東址內科病房的三人房病床，深夜大夜班一位護理師要照顧十一到十五張這樣的床](/article-images/society/hospital-ward-bed-ntuh-2010.webp)
+❌ knowledge/fr/Society/taiwan-covid-pandemic-and-vaccines.md — 1 行整行未翻
+     236: ![2022 年健保提供 65 歲以上民眾免費領取的家用快篩試劑](/article-images/society/covid-free-rapid-test-kits-2022.webp)
+❌ knowledge/fr/Society/taiwan-generations.md — 2 行整行未翻
+     80: ![五瓶塑膠小瓶裝養樂多並排，紅白包裝的養樂多是台灣家庭冰箱常見的乳酸菌飲料](/article-images/society/yakult-bottles.webp)
+     94: ![一台 1990 年代藍色數字傳呼機，金屬外殼小螢幕顯示數字，是 BB Call 時代的隨身聯絡裝置](/article-images/society/bb-call-pager.webp)
+❌ knowledge/fr/Technology/rayark-games.md — 1 行整行未翻
+     95: ![DEEMO 最終演奏 PS Vita 版封面，小女孩在黑白童話風的鋼琴房中彈奏的招牌畫面](/article-images/technology/deemo-cover.webp)
+❌ knowledge/hi/Culture/taiwan-lacquerware.md — 4 行整行未翻
+     42: ![2022 年臺灣漆藝日活動中的漆樹復育植樹儀式，工藝界代表共同種下臺灣漆樹幼苗](/article-images/culture/taiwan-lacquer-tree-restoration-2022.webp)
+     66: ![漆藝界代表示範煉漆，將漆樹材料與器物製作重新接回同一條工藝鏈](/article-images/culture/taiwan-lacquer-refining-2022.webp)
+     76: ![高雄市立歷史博物館漆器特展摺頁，展示漆器典藏與常民生活的連結](/article-images/culture/taiwan-lacquer-exhibition-guide.webp)
+     79: ![桃園分局宿舍漆器，展示日治時期建築與漆器物件的關係](/article-images/culture/taiwan-lacquer-taoyuan-dormitory.webp)
+❌ knowledge/hi/Culture/wretch.md — 1 行整行未翻
+     119: ![2010 年 Yahoo 奇摩無名小站 Fun Party：左為在無名持續上傳作品五年、累積大批粉絲的年輕創作者，右為部落格突破百萬人氣的名人，無名是台灣第一代素人創作者的舞台](/article-images/cu
+❌ knowledge/hi/Food/ba-pu-ice-cream.md — 1 行整行未翻
+     35: ![1987 年台灣街頭的叭噗冰車小販，孩子們圍在冰車旁](/article-images/food/babu-ice-cart-vendor-1987.webp)
+❌ knowledge/hi/Geography/bannan-line.md — 2 行整行未翻
+     40: ![臺北捷運 C371 型電聯車，藍色車身是板南線最容易被辨認的視覺記憶之一。](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_MRT_Train_
+     121: ![臺北市政府站月台，呈現板南線東段的地下站體與月台尺度。](https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_City_Hall_Metro_Stat
+❌ knowledge/hi/Geography/changhua-county.md — 1 行整行未翻
+     139: ![彰化扇形車庫，1922 年啟用，12 條鐵道呈半圓形放射狀。台灣唯一倖存的扇形車庫。](https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Changh
+❌ knowledge/hi/Geography/houtong-cat-village.md — 1 行整行未翻
+     143: ![猴硐街貓特寫，一隻黑白橘三花在街道上回望鏡頭，背景是濕潤的石階](/article-images/geography/houtong-calico-cat-2015.webp)
+❌ knowledge/hi/Geography/keelung-city.md — 2 行整行未翻
+     97: ![雞籠中元祭主普壇，2023 年 10 月。中正公園八角形塔樓，1970 年代中期落成，每年陰曆七月舉辦中元普渡。塔樓右側遠處是基隆地標 Keelung Tower。](/article-images/geograph
+     140: ![正濱漁港彩色街屋，港邊一整排老房子刷成不同顏色，前方漁船並排停靠。林右昌任市長期間，跟文大景觀系郭瓊瑩主任合作把這排房子刷成 55 種色彩。](/article-images/geography/keelung-zh
+❌ knowledge/hi/History/great-recall-movement-2024.md — 1 行整行未翻
+     110: ![2024 年 5 月 21 日，聯電創辦人曹興誠在立法院外的陳抗活動現身演說](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/hi/History/lin-shuang-wen-rebellion.md — 1 行整行未翻
+     45: ![《平定臺灣戰圖》中的諸羅解圍圖，描繪清軍突破圍城的戰場與城池地形。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wiki/S
+❌ knowledge/hi/History/taiwan-island-historiography.md — 1 行整行未翻
+     41: ![1640 年荷蘭人繪製的福爾摩沙（台灣）地圖，把島放在東亞海域的中心。](/article-images/history/formosa-dutch-map-1640.webp)
+❌ knowledge/hi/History/taiwan-malaria-eradication.md — 2 行整行未翻
+     99: ![1958 年美國國家瘧疾根除計畫的 DDT 噴灑示意照片](https://upload.wikimedia.org/wikipedia/commons/5/5e/DDT_spray_1958.jpg?utm_sou
+     107: ![瘧蚊吸血的近照，顯示病媒研究面對的是一個具體而微小的生物對象](https://upload.wikimedia.org/wikipedia/commons/a/ae/Anopheles_albimanus_mosq
+❌ knowledge/hi/Music/sodagreen.md — 1 行整行未翻
+     133: ![2014 年「空氣中的視聽與幻覺」十週年世界巡迴小巨蛋場，舞台燈光下蘇打綠演出畫面](/article-images/music/sodagreen-vivaldi-tour-2014-07.webp)
+❌ knowledge/hi/Music/taiwan-screen-scoring-from-cinema-to-games.md — 1 行整行未翻
+     168: ![林強（Lim Giong），台灣電影配樂從學院管弦轉向電子留白的關鍵人物。](/article-images/music/lim-giong-2015.webp)
+❌ knowledge/hi/People/lu-guan-wei-junyiacademy-founder.md — 1 行整行未翻
+     79: ![2022 年第五屆總統創新獎合影，呂冠緯（左一）與總統蔡英文及其他得獎者並列](/article-images/people/lu-guan-wei-presidential-innovation-award-202
+❌ knowledge/hi/People/monaneng.md — 1 行整行未翻
+     39: ![ताइतुंग縣達仁鄉的景觀，山與海之間的部落，遠處是太平洋。莫那能 1956 年出生於這個鄉的阿魯威部落（安朔村）。](/article-images/people/monaneng-daren-township-
+❌ knowledge/hi/Politics/nine-in-one-elections-explained.md — 1 行整行未翻
+     204: पूर्ण संस्थागत स्तर के संबंधित लेख: [[投票權門檻歷史]] · [[政治獻金透明度]] · [[中選會制度]] · [[議員制度]] · [[村里長制度]] · [[直轄市山地原住民區
+❌ knowledge/hi/Society/benzopyrene-food-safety-incident.md — 1 行整行未翻
+     138: ![監察院正面，日治時期落成的建築有一大兩小三個圓頂，白色列柱門廊上方掛著紅底彩繪橫幅，門楣刻著監察院三字，兩側種著椰子樹，天空陰雲密布](/article-images/society/control-yuan-bui
+❌ knowledge/hi/Society/taiwan-eswatini-relations.md — 1 行整行未翻
+     62: ![2026年5月2日，賴清德總統抵達史瓦帝尼姆巴巴內機場接受軍禮，史國禮兵隊列隊敬禮](/article-images/society/taiwan-eswatini-military-honor-2026.webp)
+❌ knowledge/hi/Technology/ai-supply-chain-overseas-manufacturing.md — 3 行整行未翻
+     54: ![台積電位於新竹科學園區的廠房群空拍，多座大型廠房集中在園區內，呈現台灣本島半導體供應鏈密度的地景](/article-images/economy/tsmc-fabs-hsinchu-2020.webp)
+     84: ![美國亞利桑那州鳳凰城台積電 Fab 21 工地空拍，大片工地與廠房結構展開在沙漠城市邊緣，呈現先進晶片製造被拉到美國本土的場景](/article-images/economy/tsmc-fab21-arizona-
+     90: ![AI 供應鏈海外設廠路線圖：台灣本島核心能力向美國、日本、歐洲、墨西哥、東南亞、印度與資料中心市場延伸，顯示企業、政府、地方與客戶四種拉力](/article-images/technology/ai-supply-
+❌ knowledge/hi/Technology/miin-music-app.md — 1 行整行未翻
+     130: miin.cc की आधिकारिक वेबसाइट खोलें, सबसे ऊपर की पंक्ति है: 「日常隨享，自由發聲！」[^19]यही 2026 के मीन (miin) की स्वयं-परि
+❌ knowledge/hi/Technology/taiwan-bim-construction-tech.md — 1 行整行未翻
+     152: ![2020 年 6 月 21 日上午台北大巨蛋施工現場街景，遠景大巨蛋鋼構鐵皮外殼仍在搭建中，前景一輛 Hino 300 卡車正經過忠孝東路靠近國父紀念館捷運站 5 號出口的斑馬線，反映台北最大型體育場館長達十多年的施
+❌ knowledge/id/Art/postwar-taiwanese-literature.md — 1 行整行未翻
+     65: Kata pengantar terbitan menulis: 「我們打算分期有系統地翻譯介紹西方近代藝術學派和潮流」「我們決定試驗、摸索和創造新的藝術形式和風格」[^12].
+❌ knowledge/id/Art/taiwanese-cinema.md — 2 行整行未翻
+     52: ![皇民化時期電影《莎韻之鐘》劇照，李香蘭主演，殖民政府把泰雅族少女溺水事件改編成宣傳片](/article-images/art/sayon-no-kane-1943.webp)
+     127: ![Hou Hsiao-hsien 1989 年在威尼斯影展手持金獅獎座，《悲情城市》成為台灣首部奪下世界三大影展最高獎的電影](/article-images/art/hou-hsiao-hsien-venice-19
+❌ knowledge/id/Culture/china-term-misjudgment.md — 1 行整行未翻
+     175: Proyek keterampilan sumber terbuka localization-tw mengintegrasikan perbedaan kosakata lintas selat dari basis
+❌ knowledge/id/Culture/national-central-library-taiwan.md — 1 行整行未翻
+     123: ![國家圖書館總館閱覽大廳，從辦證服務與管制入口接近館藏。](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Interior_of_National_
+❌ knowledge/id/Economy/taiwan-beer.md — 1 行整行未翻
+     57: ![竹南台酒啤酒博物館中的台灣啤酒瓶與標誌展示，呈現不同年代的台灣啤酒包裝](/article-images/economy/taiwan-beer-bottles.webp)
+❌ knowledge/id/Food/apple-cider.md — 1 行整行未翻
+     60: ![西門町商店的蘋果西打廣告燈箱，2025 年 2 月。金黃色澤的塑膠瓶裝產品仍是國民氣泡飲的視覺符號。](/article-images/food/apple-sidra-ximending-2025.webp)
+❌ knowledge/id/Geography/kaohsiung-city.md — 2 行整行未翻
+     59: ![高雄港第一港區商業區俯瞰，2021 年。從 1899 年規劃築港、1968 年加工出口區進駐、1993-1999 連續七年全球第三大貨櫃港，到 2021 年仍是台灣最大商港。](/article-images/geo
+     187: ![旗津島從旗后山遠眺。11.3 公里長沙洲，28,000 人居住，沒有橋連通本島（過港隧道為車流），鼓山渡輪是主要交通。](/article-images/geography/kaohsiung-03.webp)
+❌ knowledge/id/Geography/keelung-city.md — 1 行整行未翻
+     140: ![正濱漁港彩色街屋，港邊一整排老房子刷成不同顏色，前方漁船並排停靠。林右昌任市長期間，跟文大景觀系郭瓊瑩主任合作把這排房子刷成 55 種色彩。](/article-images/geography/keelung-zh
+❌ knowledge/id/Geography/taoyuan-city.md — 1 行整行未翻
+     176: ![拉拉山，泰雅族語 R'ra 意「美麗的、讚嘆的」。位於桃園復興區與新北市烏來區交界，海拔 1,500-2,000 公尺以上，以巨木群跟水蜜桃聞名。](https://upload.wikimedia.org/wiki
+❌ knowledge/id/History/great-recall-movement-2024.md — 1 行整行未翻
+     110: ![2024 年 5 月 21 日，聯電創辦人曹興誠在立法院外的陳抗活動現身演說](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/id/History/lin-shuang-wen-rebellion.md — 2 行整行未翻
+     76: ![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.or
+     80: ![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wik
+❌ knowledge/id/History/taiwanese-peoples-party-1927.md — 1 行整行未翻
+     79: ![1928 年 10 月 14 日臺灣民眾黨竹南支部發會式合影](/article-images/history/taiwan-peoples-party-chikunan-branch-1928.webp)
+❌ knowledge/id/Music/megaport-festival.md — 3 行整行未翻
+     43: ![2025 年大港開唱南霸天舞台，燈光與人群面向高雄港邊的大型舞台。](/article-images/music/megaport-festival-2025-namba-stage.webp)
+     72: ![1976 樂團 2016 年在大港開唱演出，舞台燈光照著整組樂團。](https://upload.wikimedia.org/wikipedia/commons/e/ea/1976bandatMegaport201
+     83: ![鄭宜農 2018 年於大港開唱舞台演出，手持吉他與麥克風。](https://upload.wikimedia.org/wikipedia/commons/b/bc/Enno-2018%E5%A4%A7%E6%B8%
+❌ knowledge/id/Music/taiwan-screen-scoring-from-cinema-to-games.md — 1 行整行未翻
+     170: ![林強（Lim Giong），台灣電影配樂從學院管弦轉向電子留白的關鍵人物。](/article-images/music/lim-giong-2015.webp)
+❌ knowledge/id/People/huai-te-indie-singer.md — 1 行整行未翻
+     385: > **✦** 「哥，這是我人生的課題，你願意跟我一起修嗎？」[^33]
+❌ knowledge/id/People/wu-ming-yi.md — 3 行整行未翻
+     90: ![1965 年的中華商場外觀，連棟公有綜合商場立於西門町一側，人群與車輛往來其間](/article-images/people/zhonghua-market-1965.jpg)
+     97: ![夜色中的中華商場霓虹與騎樓人潮，招牌與燈光疊成 1980 年代西門町的市井密度](/article-images/people/zhonghua-market-night.jpg)
+     99: ![中華商場「信」棟一樓騎樓景觀：店招、柱列與人行尺度](/article-images/people/zhonghua-market-xin.jpg)
+❌ knowledge/id/People/yang-dechang.md — 2 行整行未翻
+     94: ![楊德昌 1983 年在《海灘的一天》拍攝現場，戴墨鏡咬筆看攝影機觀景窗](/article-images/people/edward-yang-beach-set-1983.webp)
+     130: ![楊德昌《獨立時代》片場黑白照，盤腿坐於攝影升降架旁](/article-images/people/edward-yang-confucian-set-1993.webp)
+❌ knowledge/id/Society/pts-public-television-service.md — 1 行整行未翻
+     129: ![蔡英文總統出席公視 TaiwanPlus 頻道開播記者會現場致詞，2022 年 10 月 3 日國際英文台正式啟動](/article-images/society/pts-taiwanplus-launch-202
+❌ knowledge/id/Society/public-housing-justice.md — 4 行整行未翻
+     195: ![香港土瓜灣海富苑，屬於香港資助出售房屋「居屋」的屋邨，多棟高層住宅樓並列](/article-images/society/hongkong-hoifu-court-hos-2008.webp)
+     204: ![倫敦聖潘克拉斯區 Brookfield Estate 市政公宅，1920 年代建成的紅磚住宅群，整齊排列的多層磚造樓房](/article-images/society/london-brookfield-counc
+     209: ![新加坡拉芬德區 HDB 組屋，典型的高層塔式公共住宅，外牆色彩明亮](/article-images/society/singapore-hdb-lavender-2014.webp)
+     256: ![台北市大同區明倫社會住宅正面，多層現代公共住宅建築，立面整齊的米白色塔樓](/article-images/society/minglun-social-housing-2023.webp)
+❌ knowledge/id/Society/taiwan-design-research-institute.md — 1 行整行未翻
+     126: ![台北捷運中山站改造後的售票區，以深灰色整體包膜統一視覺，售票機、票價資訊與操作介面重新編排，取代過去五彩雜亂的指示](/article-images/society/tdri-zhongshan-ticketing-
+❌ knowledge/pt/Culture/taiwan-lacquerware.md — 4 行整行未翻
+     42: ![2022 年臺灣漆藝日活動中的漆樹復育植樹儀式，工藝界代表共同種下臺灣漆樹幼苗](/article-images/culture/taiwan-lacquer-tree-restoration-2022.webp)
+     66: ![漆藝界代表示範煉漆，將漆樹材料與器物製作重新接回同一條工藝鏈](/article-images/culture/taiwan-lacquer-refining-2022.webp)
+     76: ![高雄市立歷史博物館漆器特展摺頁，展示漆器典藏與常民生活的關聯](/article-images/culture/taiwan-lacquer-exhibition-guide.webp)
+     79: ![桃園分局宿舍漆器，展示日治時期建築與漆器物件的關係](/article-images/culture/taiwan-lacquer-taoyuan-dormitory.webp)
+❌ knowledge/pt/Economy/aama-taipei-cradle-program.md — 3 行整行未翻
+     39: ![AAMA台北搖籃計畫第15期入選創業家與導師合照，眾人在室內木質空間比出「15」手勢](/article-images/economy/aama-15th-cohort-2026.webp)
+     58: ![詹宏志肖像，攝於2009年網路金手指獎，時任PChome與城邦集團主席](/article-images/economy/jang-hung-tze-portrait-2009.webp)
+     100: ![AAMA台北搖籃計畫第14期導師與創業家戶外合照，眾人身著白色AAMA紀念T恤，背景為草地與樹林](/article-images/economy/aama-14th-cohort-outdoor-2025.webp
+❌ knowledge/pt/History/great-recall-movement-2024.md — 1 行整行未翻
+     110: ![2024 年 5 月 21 日，聯電創辦人曹興誠在立法院外的陳抗活動現身演說](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/pt/History/lin-shuang-wen-rebellion.md — 2 行整行未翻
+     69: ![《平定臺灣戰圖（七）生擒逆首林爽文》，1793 年，姚文瀚等繪，國立臺灣美術館藏。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.or
+     73: ![《平定臺灣戰圖》中的枋寮戰圖，畫面把山地、城寨與軍隊安排在同一個視野裡。圖片為 Wikimedia Commons 公有領域檔案，直接使用熱網址。](https://commons.wikimedia.org/wik
+❌ knowledge/pt/Lifestyle/taiwan-street-trees.md — 1 行整行未翻
+     153: ![台灣高鐵台南站站前廣場的鳳凰木，盛夏枝葉茂密、已結出長條狀莢果](/article-images/lifestyle/tainan-thsr-flame-tree-2013.webp)
+❌ knowledge/pt/Music/chthonic.md — 1 行整行未翻
+     126: ![2016 年閃靈在大港開唱演出，主唱站在舞台中央，燈光與大型舞台結構包圍樂團。](https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Chthonic_
+❌ knowledge/pt/Music/little-tigers-taiwan-boy-band.md — 1 行整行未翻
+     143: ![吳奇隆 2012 年在巴黎街頭手持相機，小虎隊解散後他西進中國以《步步驚心》翻紅](/article-images/music/nicky-wu-paris-2012.webp)
+❌ knowledge/pt/Nature/taiwan-blue-magpie.md — 1 行整行未翻
+     54: > 「長尾三娘，朱喙翠翼褐背，彩耀相間，尾長盈尺，生於諸、彰深山。」 [^3]
+❌ knowledge/pt/People/freddy-lim.md — 1 行整行未翻
+     87: ![林昶佐在舞台上手持麥克風並舉起西藏旗，站在大型舞台結構前方。](/article-images/people/freddy-lim-chthonic-founder.webp)
+❌ knowledge/pt/Politics/nine-in-one-elections-explained.md — 1 行整行未翻
+     206: Artigos relacionados na camada institucional completa: [[投票權門檻歷史]] · [[政治獻金透明度]] · [[中選會制度]] · [[議員制度]] · [[村里
+❌ knowledge/pt/Society/delivery-platform-law.md — 1 行整行未翻
+     163: ![立法院議場內部，前方主席台與後方層層排列的立委席位](/article-images/society/legislative-yuan-chamber-2017.webp)
+❌ knowledge/pt/Society/taiwan-design-research-institute.md — 1 行整行未翻
+     73: ![台灣設計館外觀，位於松山文創園區內，現代化玻璃帷幕入口，門前有「台灣設計館」字樣與展覽資訊看板](/article-images/society/tdri-design-museum-2019.webp)
+❌ knowledge/ru/Art/invisible-nation.md — 2 行整行未翻
+     131: ![2015 年 10 月台北一場蔡英文競選造勢晚會，台下支持者揮舞旗幟、燈光點點，正是葛靜文片中「群眾喊我們是台灣人」那種場景的氛圍](/article-images/people/tsai-2016-campaign
+     140: ![《看不見的國家》台灣版電影海報，主視覺是覆雪的玉山主峰，山下是蔡英文與多位台灣女性政治人物的身影](/article-images/art/invisible-nation-poster.webp)
+❌ knowledge/ru/Culture/china-term-misjudgment.md — 1 行整行未翻
+     175: Open-source проект localization-tw интегрирует различия в терминологии между двумя берехами из базы знаний кит
+❌ knowledge/ru/Culture/taiwan-indigo-dyeing.md — 3 行整行未翻
+     38: ![三峽藍染紮染雲紋布匹特寫，深淺不一的靛藍色暈染出對稱雲紋圖案](/article-images/culture/sanxia-indigo-tiedye-2020.webp)
+     55: ![馬藍（大菁）植株特寫，深綠色橢圓葉片，攝於香港嘉道理農場](/article-images/culture/malan-indigo-plant-kadoorie.webp)
+     174: ![三峽區歷史文物館內展示的藍染裝置藝術作品「藍色Party」](/article-images/culture/sanxia-museum-blueparty-2017.webp)
+❌ knowledge/ru/Culture/taiwan-lacquerware.md — 4 行整行未翻
+     42: ![2022 年臺灣漆藝日活動中的漆樹復育植樹儀式，工藝界代表共同種下臺灣漆樹幼苗](/article-images/culture/taiwan-lacquer-tree-restoration-2022.webp)
+     66: ![漆藝界代表示範煉漆，將漆樹材料與器物製作重新接回同一條工藝鏈](/article-images/culture/taiwan-lacquer-refining-2022.webp)
+     76: ![高雄市立歷史博物館漆器特展摺頁，展示漆器典藏與常民生活的連結](/article-images/culture/taiwan-lacquer-exhibition-guide.webp)
+     79: ![桃園分局宿舍漆器，展示日治時期建築與漆器物件的關係](/article-images/culture/taiwan-lacquer-taoyuan-dormitory.webp)
+❌ knowledge/ru/Economy/economic-miracle.md — 4 行整行未翻
+     36: ![Премьер-министр Еня Цзянь 主持高雄加工出口區落成揭幕儀式，官員與來賓在典禮現場合影，背景可見揭幕布條與早期廠房建築](/article-images/economy/kaohsiung-ep
+     69: ![Премьер-министр Чэнь Чэнь 在典禮上接受民眾致贈的感謝旗幟，紀念耕者有其田政策的推行，現場人員身著當年公務員服裝](/article-images/economy/land-reform-ch
+     111: ![蔣經國正式肖像照，身著西裝，神情肅穆，為官方史料庫收錄的標準人物照](/article-images/economy/chiang-ching-kuo-portrait.webp)
+     236: ![新竹台積電廠區外觀，灰白色建築群與晶圓廠常見的高架管線設施，園區道路兩側可見整齊的植栽](/article-images/economy/tsmc-hsinchu-factory-2009.webp)
+❌ knowledge/ru/Food/ba-pu-ice-cream.md — 1 行整行未翻
+     35: ![1987 年台灣街頭的叭噗冰車小販，孩子們圍在冰車旁](/article-images/food/babu-ice-cart-vendor-1987.webp)
+❌ knowledge/ru/Geography/chiayi-county.md — 1 行整行未翻
+     162: ![嘉義布袋鹽山，2013 年 8 月。布袋鹽場曾為台灣戰後六大鹽場之一，2001 年全面廢曬。畫面中的鹽山是早年蒸發池累積的人造小山，是布袋作為「鹽鄉」的物質遺跡。](https://upload.wikimedia.
+❌ knowledge/ru/Geography/yunlin-county.md — 1 行整行未翻
+     143: ![西螺大橋，2014 年 8 月。1953 年 1 月 28 日通車，全長 1,939 公尺，日治留下橋墩 + 美援鋼材 + 戰後工程接續完成的三段歷史節點。](https://upload.wikimedia.org
+❌ knowledge/ru/History/great-recall-movement-2024.md — 1 行整行未翻
+     110: ![2024 年 5 月 21 日，聯電創辦人曹興誠在立法院外的陳抗活動現身演說](/article-images/history/recall-tsao-hsing-cheng-rally-2024.webp)
+❌ knowledge/ru/History/nine-year-compulsory-education.md — 1 行整行未翻
+     94: ![苗栗縣竹南海口國民小學教室，2016 年拍攝。九年國教前六年為國民小學，後三年為國民中學，此圖為今日國小教室。](/article-images/history/nine-year-education-haikou-
+❌ knowledge/ru/Lifestyle/taiwan-street-trees.md — 1 行整行未翻
+     153: ![台灣高鐵台南站站前廣場的鳳凰木，盛夏枝葉茂密、已結出長條狀莢果](/article-images/lifestyle/tainan-thsr-flame-tree-2013.webp)
+❌ knowledge/ru/People/tieniu-jie-ge.md — 2 行整行未翻
+     132: ![小尾巴（曾禹翔）戴著口罩坐在戶外，用山葉電鋼琴與平板電腦演奏](/article-images/people/tiest-xiaoweiba-jazz-square-2021.webp)
+     160: ![臺北表演藝術中心球劇場內部，藍色座椅與環形包廂面向舞台](/article-images/people/tpac-globe-playhouse-interior-2022.webp)
+❌ knowledge/ru/People/tsai-ing-wen.md — 5 行整行未翻
+     51: ![2015 年 10 月台北的蔡英文競選造勢晚會，支持者在舞台燈光下揮舞旗幟](/article-images/people/tsai-2016-campaign.webp)
+     80: ![蔡英文在紀錄片《看不見的國家》的戶外鏡頭中向前走，隨行人員分立兩側](/article-images/art/invisible-nation-tsai-walks.webp)
+     107: ![2017 年史明百歲生日會，蔡英文站在這位長年流亡日本的台獨運動者身旁](/article-images/people/su-beng-100th-birthday-tsai-2017.webp)
+     110: ![蔡英文在 2018 年國家人權博物館揭牌儀式上，與政治受難者及政府代表共同拉下紅色揭牌布幕](/article-images/history/nhrm-tsai-unveil-2018.webp)
+     137: ![蔡英文在《看不見的國家》官方劇照中低頭、雙手合十，背景攝影師正舉起相機](/article-images/art/invisible-nation-tsai-prays.webp)
+❌ knowledge/ru/Politics/taiwanization.md — 1 行整行未翻
+     47: ![2004年李登輝出席陳水扁競選造勢活動，坐在舞台後方](/article-images/politics/bentuhua-lee-teng-hui-2004.webp)
+❌ knowledge/ru/Society/complex-life-festival.md — 8 行整行未翻
+     87: ![複雜生活節會場：兩三百名年輕人擠在台中一間挑高的工業風空間裡，坐在不成套的椅子上聽一名講者分享，台灣啤酒的黃色塑膠籃權充舞台與隔間](/article-images/society/complex-festival-
+     96: ![一名講者站在投影幕前對著台下分享，背景牆上掛著複雜生活節用像素點陣字體做的布條，現場氛圍是 DIY 的工業風空間](/article-images/society/complex-festival-iii-shari
+     109: ![演講房間外的地板上散落一地球鞋，旁邊立著一張黃色的「鞋停青年」告示牌，上面印著一隻藍色球鞋的圖示](/article-images/society/complex-festival-shoes-sign.webp)
+     116: ![一名講者站在台上手持麥克風，後方掛著「佛系青年」的書法布條，旁邊有一個顯示 59:59 的倒數計時鐘](/article-images/society/complex-festival-iii-stage-2018.
+     123: ![俯瞰視角：三張沙發排成一個三角形，三名講者朝內而坐、背向四周環繞的觀眾，沙發後方分別垂下紅、藍、黃三色布幕](/article-images/society/complex-festival-iii-trialogu
+     128: ![唐鳳的側臉特寫，在對談現場專注聆聽，背景是柔和的暖色燈光](/article-images/society/complex-festival-iii-audrey-tang-2018.webp)
+     …另外 2 行
+❌ knowledge/ru/Society/national-holidays.md — 2 行整行未翻
+     84: ![1945 年 10 月 25 日，台北公會堂中國戰區臺灣省受降典禮。隔年這天成為放假的光復節，一放就是半個多世紀](/article-images/society/surrender-ceremony-taiwan-
+     156: ![2015 年台灣勞動節大遊行。對勞團而言，放假從來不只是國族紀念，而是勞動者該有的休息](/article-images/society/taiwan-labor-day-parade-2015.webp)
+❌ knowledge/ru/Society/national-museum-of-taiwan-history.md — 1 行整行未翻
+     59: ![國立臺灣歷史博物館展示教育大樓側面，雲牆光電板與水池構成的建築語彙，遠處可見渡海步道穿越水景，象徵先民橫渡黑水溝抵岸臺灣的歷史意象](/article-images/society/nmth-architecture
+❌ knowledge/ru/Society/public-housing-justice.md — 2 行整行未翻
+     183: ![土瓜灣海富苑，屬於香港資助出售房屋「居屋」的屋邨，多棟高層住宅樓並列](/article-images/society/hongkong-hoifu-court-hos-2008.webp)
+     192: ![倫敦聖潘克拉斯區 Brookfield Estate 市政公宅，1920 年代建成的紅磚住宅群，整齊排列的多層磚造樓房](/article-images/society/london-brookfield-counc
+❌ knowledge/ru/Society/the-reporter-investigative-journalism.md — 1 行整行未翻
+     207: ![《少年報導者》上線宣傳圖：電腦螢幕顯示「給中小學生的深度新聞・少年報導者 THE REPORTER FOR KIDS・理解世界 參與未來・kids.twreporter.org」，紅色吉祥物「報導仔」在旁說「我是報導
+❌ knowledge/ru/Society/who-counts-as-low-wage.md — 1 行整行未翻
+     188: - 最低（基本）工資連續十年調漲折線圖：[勞動部 2025 年 9 月 26 日新聞稿〈最低工資連十漲〉附圖 3](https://www.mol.gov.tw/1607/1632/1633/84947/post)，勞動
+❌ knowledge/vi/Culture/china-term-misjudgment.md — 1 行整行未翻
+     105: Bảng gồm 7 trang. Chỉ mục chú âm ở trang 1 dừng ở ký hiệu ㄈ, nên các từ nhìn thấy được tập trung ở vài âm đầu.
+❌ knowledge/vi/Food/eel-noodles.md — 1 行整行未翻
+     109: ![冰台上並排的剖開黃鱔，去骨攤平的魚身內側呈鮮紅色，外皮黃褐帶斑點](/article-images/food/swamp-eel-fillets-2024.webp)
+❌ knowledge/vi/People/gwei-lun-mei-versatile-taiwanese-actress.md — 5 行整行未翻
+     36: 同一 時期 她 也 拍 了 陳綺貞 《小步舞曲》 的 MV,導演 同樣 是 易智言。此後 幾年,她 接連 參與 《地下鐵》(2003)、鄭文堂 的 《經過》(2004) 與 林靖傑 的 《最遙遠的距離》(2007),逐步
+     40: 2007 年 Quý Luân Mặc 主演 周杰倫 導演 的 處女作 《不能說的秘密》,在 片中 飾演 神秘 的 女學生 路小雨,與 周杰倫 有一段 跨越 時空 的 愛情。這部 電影 融合 愛情、奇幻 與 音樂,讓 她
+     42: 這部 片 在 韓國 以 同名 上映,創下 15.8 萬 觀影 人次、3,345 萬 台幣 的 票房,並在 2015 年 被 韓國 票選 為 最想 在 電影院 重溫 的 電影 第一名,再度 上映。[^1]
+     46: 2008 年,她 同年 參與 徐克 執導 的 《女人不壞》 與 鍾孟宏 執導 的 《停車》,前者 飾演 樂團 主唱 兼 拳擊手,後者 飾演 陳莫 的 妻子。2010 年起,她 陸續 演出 蕭雅全 的 《第36個故事》、薛
+     48: 2011 年 的 片單 更 廣,包含 張之亮 的 《肩上蝶》、徐克 與 張之亮 合導 的 《龍門飛甲》、林書宇 的 《星空》 與 短片 《10+10》,其中 《10+10》 由 戴立忍 執導,是 金馬獎 的 開幕片。[^
+❌ knowledge/vi/Society/taiwan-design-research-institute.md — 1 行整行未翻
+     126: ![台北捷運中山站改造後的售票區，以深灰色整體包膜統一視覺，售票機、票價資訊與操作介面重新編排，取代過去五彩雜亂的指示](/article-images/society/tdri-zhongshan-ticketing-
+
+════ 146 檔，合計 227 行整行未翻 ════
+整行純中文＝那段根本沒送進翻譯，不是保留原名。逐行翻掉，別扁平化。

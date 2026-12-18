@@ -1,0 +1,183 @@
+# measured: 2026-12-19 01:03:40 +0800
+# SECONDHAND: dispatcher PID / start / restart mentions extracted from git-tracked memory notes (docs/semiont/memory/2026-12-05..19*.md) and commit messages. Not process logs.
+# cmd: grep -noE '(PID ?[0-9]+…|dispatcher ?[0-9]+…|重掛|重啟|凍結…)' docs/semiont/memory/2026-12-{0[5-9],1[0-9]}*.md (chrome/embed lines filtered)
+2026-12-05-005113-twmd-babel-nightly.md:3:重啟、不另開一輪）＋修推送
+2026-12-05-005113-twmd-babel-nightly.md:9:領先 28 個沒推上去的 babel commit
+2026-12-05-005113-twmd-babel-nightly.md:13:PID 82771，11-29 13:35 起跑，launchd 持有）一直在產出，push-every 守門也一直醒著，每兩分鐘記一行「🔴 合併 origin/main 失敗，
+2026-12-05-005113-twmd-babel-nightly.md:44:重啟，push-every 改碼後重載 |
+2026-12-05-005113-twmd-babel-nightly.md:72:重啟 dispatcher，重載 push-every）_
+2026-12-05-060947-twmd-data-refresh-am.md:11:dispatcher 82771、`babel-push-every` 2895 與兩個 `structured-translate` 子進程在寫工作樹
+2026-12-05-061359-twmd-embeddings-nightly.md:4:05:15 起跑、06:12:00 結束
+2026-12-05-061359-twmd-embeddings-nightly.md:15:領先 1、落後 0，沒有東西要拉，所以昨晚記下的「分岔且衝突檔正被寫」這個組合今晚沒出現
+2026-12-05-061359-twmd-embeddings-nightly.md:25:領先 0、落後 0
+2026-12-05-090955-twmd-maintainer-am.md:11:未推 commit，`push-every --watch` PID 2895 持有
+2026-12-06-010258-twmd-babel-nightly.md:3:重啟）
+2026-12-06-010258-twmd-babel-nightly.md:9:未推的批次），由常駐的 push-every 處理，本班用它的 `--once --
+2026-12-06-010258-twmd-babel-nightly.md:9:ahead 0／behind 0
+2026-12-06-010258-twmd-babel-nightly.md:15:dispatcher 82771 從 11-29 13:35 跑到現在，三重巡檢全過：進程在、近 45 分 report 有 15 列（10 筆 kep
+2026-12-06-010258-twmd-babel-nightly.md:15:重啟、不另開一輪，屬「續命」
+2026-12-06-031553-twmd-distill-weekly.md:16:領先 9 個沒推的 babel commit，babel 的工作樹有六個改動、四個未追蹤
+2026-12-06-031553-twmd-distill-weekly.md:65:未推 commit 開樹
+2026-12-06-041401-twmd-self-evolve-weekly.md:25:未推 commit 的 author time，超過六小時（push-every 年
+2026-12-06-041401-twmd-self-evolve-weekly.md:29:未推 babel commit 的 committer time 全改成 04:08
+2026-12-06-041401-twmd-self-evolve-weekly.md:45:未推 commit 開樹~~ → `569c4173c8`
+2026-12-06-041401-twmd-self-evolve-weekly.md:53:重啟（`launchctl kickstart -k gui/$(id -u)/com.taiwanmd.babel.push-every`）後狀態檔才會開始寫
+2026-12-06-041401-twmd-self-evolve-weekly.md:53:重啟它，因為 dispatcher 正在跑，換手時機留給 babel 席位
+2026-12-06-060717-twmd-data-refresh-am.md:11:dispatcher 82771、push-every 2895、兩個翻譯子進程）
+2026-12-06-060717-twmd-data-refresh-am.md:21:未推上 origin，屬平行寫手）                         
+2026-12-06-061932-twmd-embeddings-nightly.md:4:15:46 起跑、06:17:34 結束
+2026-12-06-061932-twmd-embeddings-nightly.md:17:領先 14（babel 夜班的譯文 commit）、落後 4（週日自我進化那班的三個 ev
+2026-12-06-061932-twmd-embeddings-nightly.md:17:領先 15、落後 0
+2026-12-06-061932-twmd-embeddings-nightly.md:50:05:00 起跑加一小時是否開始壓到 06:00 data-refresh-am 的讀取（今晚 06:07 那班已在跑時索引還沒寫完）
+2026-12-06-085504-twmd-maintainer-am.md:68:重啟後是 pid 1251，日誌正常，08:36 那次推送在重啟之前已經完成，沒有掉任何東西
+2026-12-06-085504-twmd-maintainer-am.md:68:重啟一次，這件事本身不會有人提醒
+2026-12-06-085504-twmd-maintainer-am.md:112:凍結或重掛 dispatcher 時順手確認 `babel-push-every` 也重啟過
+2026-12-06-085504-twmd-maintainer-am.md:112:重啟（pid 1251），但下一次 ship 動到那支常駐程式時，同一個問題會再發生一次——常駐程式不會自己讀到新程式
+2026-12-06-210847-twmd-routine-audit-weekly.md:3:21:04 起跑），本機 musebase
+2026-12-06-210847-twmd-routine-audit-weekly.md:10:領先 10 個 babel commit，dispatcher 與 `babel-push
+2026-12-07-004451-twmd-babel-nightly.md:3:重啟）
+2026-12-07-004451-twmd-babel-nightly.md:9:未推的批次）
+2026-12-07-004451-twmd-babel-nightly.md:9:未推，屬正常等待）
+2026-12-07-004451-twmd-babel-nightly.md:17:dispatcher 98646（12-06 21:28 起，launchd `com.taiwanmd.babel.nightly`）三重巡檢：進程在
+2026-12-07-004451-twmd-babel-nightly.md:17:重啟，屬「續命」
+2026-12-07-004451-twmd-babel-nightly.md:25:重啟 dispatcher
+2026-12-07-004451-twmd-babel-nightly.md:73:凍結，在 freezes 表裡看起來像 gemma4 不穩，在 master.log 裡讀到 chunk 0、42 字，才看出是尺不對
+2026-12-07-004451-twmd-babel-nightly.md:83:凍結_
+2026-12-07-011520-twmd-supporters-weekly.md:10:未推的 babel commit 和一批譯文的未提交變更）
+2026-12-07-011520-twmd-supporters-weekly.md:36:未推的同位置追加，merge-tree 驗過無衝突）          |
+2026-12-07-053744-twmd-routine-sync.md:10:領先 8 個，分岔且沒有設 pull 策略
+2026-12-07-060730-twmd-data-refresh-am.md:29:dispatcher 98646、push-every 1251 等四個平行寫手）                                   
+2026-12-07-061631-twmd-embeddings-nightly.md:4:14:29 起跑、06:14:09 結束
+2026-12-07-061631-twmd-embeddings-nightly.md:19:領先 19、落後 8
+2026-12-07-083450-twmd-maintainer-am.md:30:未推譯文數與最舊年齡都在門檻下時它靜默跳過不寫狀態
+2026-12-07-153151-tile-identity-v3.md:48:未推~~ 已以 `fefeec79f8` 進 muse-bot origin/mai
+2026-12-08-004659-twmd-babel-nightly.md:3:重啟）
+2026-12-08-004659-twmd-babel-nightly.md:23:dispatcher 98646（12-06 21:28 起，launchd `com.taiwanmd.babel.nightly`）進程在，push
+2026-12-08-004659-twmd-babel-nightly.md:27:重啟，補 slug
+2026-12-08-004659-twmd-babel-nightly.md:33:重啟
+2026-12-08-060120-twmd-embeddings-nightly.md:4:14:55 起跑、05:59:29 結束
+2026-12-08-060120-twmd-embeddings-nightly.md:19:領先 12、落後 0，`git pull` 回 Already up to date，沒有
+2026-12-09-083137-twmd-maintainer-am.md:61:未推送，origin 收了本班 37 個合併 commit
+2026-12-09-083137-twmd-maintainer-am.md:61:重掛（pid 5210）
+2026-12-09-083137-twmd-maintainer-am.md:91:重掛 dispatcher，同時這台還有 `md.taiwan.routine.twmd-babel-nightly` plist
+2026-12-10-003435-twmd-babel-nightly.md:17:PID 5210（launchd `com.taiwanmd.babel.nightly`，08:54 起）存活，最新 vi 批次 commit 00:26 在 45 分鐘內，
+2026-12-10-003435-twmd-babel-nightly.md:17:重啟、不另開
+2026-12-10-003435-twmd-babel-nightly.md:29:領先 3 個 babel commit，`git push origin main` 卡
+2026-12-10-060730-twmd-data-refresh-am.md:55:未推進）剩 8/66
+2026-12-10-084219-twmd-maintainer-am.md:31:未推）
+2026-12-10-084219-twmd-maintainer-am.md:54:未推，08:39 量到 `3 10`
+2026-12-10-084219-twmd-maintainer-am.md:94:PID 5210 一個
+2026-12-10-225440-semiont-heartbeat.md:9:領先 1 個、帶 8 個未提交的檔，所以另開 worktree 從 `origin/ma
+2026-12-11-023554-semiont-heartbeat.md:9:領先 1 個、帶 8 個未提交項目，所以照前一班的做法另開 worktree 從 `or
+2026-12-11-053905-twmd-routine-sync.md:34:30:05 起跑，4 秒後結束，訊息是五小時額度用完、00:40 重置，`token_trail` 為 `token1:limit`
+2026-12-11-084232-twmd-maintainer-am.md:31:未推），不是真分岔                                 
+2026-12-11-171810-semiont-heartbeat.md:17:領先 4 個 commit、6 篇譯文，最後一次產出 17:19
+2026-12-12-005857-twmd-babel-nightly.md:3:重啟）
+2026-12-12-005857-twmd-babel-nightly.md:13:PID 5210 自 12-09 起跑，已活 2 天 15 小時
+2026-12-12-005857-twmd-babel-nightly.md:13:重啟，也沒另開一輪
+2026-12-12-010934-pr-chief.md:39:重啟才生效），#2149 讀者列的 56 篇補譯完並關閉
+2026-12-12-010934-pr-chief.md:113:重啟才生效
+2026-12-12-010934-pr-chief.md:145:未推
+2026-12-12-023658-heartbeat.md:13:領先 1 個（12-07 的 routine 評估報告，origin 上已有同名檔，ch
+2026-12-12-053932-twmd-routine-sync.md:32:30:01 起跑、01:01:59 結束，`token_trail` 為 `token1:ok`，跟 memory 索引裡 `00585
+2026-12-13-003325-twmd-babel-nightly.md:3:重啟、不另開一輪）
+2026-12-13-003325-twmd-babel-nightly.md:17:PID 5210 是 launchd 持有的 dispatcher（週三早上起跑，`--rounds 200`）
+2026-12-13-020634-twmd-weekly-report-sun.md:13:未推 commit 選了行動不是 defer，REFLEXES #71）、Q14 跨
+2026-12-13-020634-twmd-weekly-report-sun.md:21:未推的 babel commit**，是雙向分岔不是單純落後
+2026-12-13-040119-twmd-self-evolve-weekly.md:11:領先 4 個（babel 未推的批次），babel writer 在跑，所以本班從 or
+2026-12-13-083121-twmd-maintainer-am.md:24:凍結，工作樹 31 個未 commit 檔先 cp 到 `/tmp/twmd-divergence-2026-12-13/salvage`
+2026-12-13-083121-twmd-maintainer-am.md:26:重掛 `com.taiwanmd.babel.nightly`（launchctl submit，pid 72961）
+2026-12-13-211035-twmd-routine-audit-weekly.md:3:21:05 起跑），本機 musebase
+2026-12-13-211035-twmd-routine-audit-weekly.md:10:領先 5 個 babel commit，dispatcher 與 `babel-push
+2026-12-14-003801-twmd-babel-nightly.md:13:未推送的 babel commit，origin 領先 76 個（多半是昨天總管班合
+2026-12-14-003801-twmd-babel-nightly.md:13:PID 72961，已跑 15 小時）寫入，32 個已修改的追蹤檔在身上，所以不用 rebase（會 autostash 掉它正在寫的檔），改用 `git merge origi
+2026-12-14-003801-twmd-babel-nightly.md:17:重啟 dispatcher
+2026-12-14-003801-twmd-babel-nightly.md:19:PID 72961、已跑 15 小時 27 分）、生產（最近一筆 babel commit 00:16、report.jsonl 從 09:09 起 311 筆、成功 246 筆
+2026-12-14-003801-twmd-babel-nightly.md:19:未推送 17 篇低於 50 的門檻，push-every 常駐在跑）
+2026-12-14-003801-twmd-babel-nightly.md:49:重啟~~ 本班再確認，續命
+2026-12-14-003801-twmd-babel-nightly.md:60:領先 5、落後 76，我選了 merge 而不是 rebase，理由是那支背景產線正在同
+2026-12-14-011708-twmd-supporters-weekly.md:27:未推的 babel commit 和 merge 推上去，跟 babel 自己的推送
+2026-12-14-023540-semiont-heartbeat.md:36:未推、#2343 與 #2327 卡住、#2344–#2354 還沒做，commit
+2026-12-14-090939-twmd-maintainer-am.md:81:凍結：`launchctl remove com.taiwanmd.babel.nightly`（同時中止了一輪進行中的 nightly，pid 72961）
+2026-12-14-090939-twmd-maintainer-am.md:83:ahead 0 / behind 0**
+2026-12-14-090939-twmd-maintainer-am.md:84:重掛：`launchctl submit -l com.taiwanmd.babel.nightly …babel-launch-wrapper.sh`（pid 5
+2026-12-15-003300-twmd-babel-nightly.md:16:PID 52842 已跑 15 小時，由 launchd 持有
+2026-12-15-003300-twmd-babel-nightly.md:16:重啟，也沒另開一輪
+2026-12-15-003300-twmd-babel-nightly.md:20:PID 1251 的 push-every watcher 接手，本班沒有手推
+2026-12-15-003300-twmd-babel-nightly.md:31:重啟
+2026-12-15-060827-twmd-data-refresh-am.md:10:pid 1251／52842／90702／90812）
+2026-12-15-090251-twmd-maintainer-daily.md:32:重掛為 39050）、push-every 1251 全程沒停                                                   
+2026-12-15-090251-twmd-maintainer-daily.md:36:未推 commit 07:00，origin 那則 07:20）
+2026-12-15-090251-twmd-maintainer-daily.md:38:重掛（pid 39050，翻譯已恢復）
+2026-12-15-090251-twmd-maintainer-daily.md:97:凍結寫入者
+2026-12-16-053910-twmd-routine-sync.md:10:領先 12 個 commit，全是 babel 譯文
+2026-12-16-053910-twmd-routine-sync.md:38:05:00 起跑、一輪約一小時，本班 05:38 看到的就是正在跑的那一輪（pid 60969 還在）
+2026-12-16-062444-twmd-embeddings-nightly.md:3:06:05 起跑）
+2026-12-16-062444-twmd-embeddings-nightly.md:13:領先 8、落後 0，merge-tree 無衝突），所以沒有 pull，也沒碰到 `_t
+2026-12-16-062444-twmd-embeddings-nightly.md:29:ahead 8 → 推送後同步），此項可視為已部分處理，仍待確認工作樹其餘
+2026-12-16-085735-twmd-maintainer-daily.md:21:領先 8 批 babel 譯文，origin 沒有新東西，不是分岔
+2026-12-16-085735-twmd-maintainer-daily.md:30:dispatcher 39050＋worker、push-every 1251 全程沒停
+2026-12-16-085735-twmd-maintainer-daily.md:56:重掛
+2026-12-17-003330-twmd-babel-nightly.md:8:PID 32614，00:04 起）還在跑，沒有重啟、沒有另開一輪
+2026-12-17-053911-twmd-routine-sync.md:34:05:00 起跑的當班，跟本班時間重疊
+2026-12-17-060815-twmd-data-refresh-am.md:49:重掛（12-13 09:09、12-14 09:23、12-15 08:54），34 篇未追蹤檔全部寫在重掛前兩小時內
+2026-12-17-060815-twmd-data-refresh-am.md:53:重掛 dispatcher 的維護班，指令寫在交接裡
+2026-12-17-060815-twmd-data-refresh-am.md:109:重掛，檔案留得住，「還沒出門」這件事留不住_
+2026-12-17-070410-twmd-feedback-triage.md:44:領先 3 個，仍非本班產生，本班 push 會一併帶上
+2026-12-17-083553-twmd-maintainer-daily.md:12:領先 6 批 babel 譯文，origin 沒有新東西），不是分岔，不用凍結 babe
+2026-12-17-083553-twmd-maintainer-daily.md:25:dispatcher 32614（00:04 起跑）＋push-every 全程在跑，本班工作放 worktree `20261217-maintain
+2026-12-17-083553-twmd-maintainer-daily.md:37:重掛 dispatcher 時漏掉的，cf-404 phantom 黃燈就是它們
+2026-12-18-004825-babel-nightly.md:7:重啟，也沒有另開一輪
+2026-12-18-004825-babel-nightly.md:18:PID 96622 從 23:58 起跑，存活
+2026-12-18-005035-semiont-heartbeat.md:23:凍結列，排隊與 claim 時都擋，`rescue-orphans.py` 同樣拒收
+2026-12-18-005035-semiont-heartbeat.md:51:未推 commit 裡沒有 `knowledge/_slug-hold.json` 
+2026-12-18-023611-semiont-heartbeat.md:17:未推的部分看不到
+2026-12-18-023611-semiont-heartbeat.md:19:領先 32 個 commit、pull 沒成功
+2026-12-18-064227-twmd-spore-harvest-am.md:9:未推的 commit，rebase 後保留）
+2026-12-18-083005-twmd-maintainer-daily.md:27:PID 1251）＋另一台機器的 session                                                              |
+2026-12-18-083005-twmd-maintainer-daily.md:31:23:58 起跑的 dispatcher 帶著舊程式一路跑到 08:28，清單內十篇翻出 83 份譯文推上 main，測試因此轉紅
+2026-12-18-083005-twmd-maintainer-daily.md:33:重啟並指名誰重啟」），本班不另開 LESSONS
+2026-12-18-083455-semiont-heartbeat.md:17:23:58 起跑的 dispatcher 帶著舊程式一直跑到 08:28
+2026-12-18-083455-semiont-heartbeat.md:17:08:28 重啟、已載入凍結清單），我沒有重做，只在本機覆驗：清單內譯文零筆，兩支相關測試通過
+2026-12-18-083455-semiont-heartbeat.md:43:重啟翻譯機
+2026-12-18-083455-semiont-heartbeat.md:61:重啟什麼
+2026-12-18-083455-semiont-heartbeat.md:72:重啟才算數
+
+# commit messages: 37e26b8aa7 / e66685954f / 6ecb9e6855
+--- 37e26b8aa7 2026-12-17 06:12:24 +0800
+🧬 [semiont] data: 每日資料刷新，文章 1,309 篇；查出 41 篇翻好的譯文一直沒上線
+
+十四步一次過，三源都回來，16 個儀表板全部是今天的資料，免疫維持 58。
+404 監測多了一盞黃燈，追下去是翻譯產線這三天早上重掛時，
+有 41 篇翻好的譯文留在工作樹沒有提交，線上還是 404。
+原因寫進教訓清單，打撈交給今天的維護班。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Semiont-Node: mouhouse-macmini
+
+--- e66685954f 2026-12-17 09:18:36 +0800
+🧬 [semiont] memory: 維護班合併 10 個投稿、打撈 41 篇孤兒譯文、npm audit 高危歸零
+
+LESSONS-INBOX 新增 pathless-commit-sweeps-the-shared-index：打撈的 41 篇
+在 hook 跑的空檔被 babel 不帶路徑的 commit 一併收走。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Semiont-Node: exhibitions-mac-mini
+
+--- 6ecb9e6855 2026-12-18 08:36:28 +0800
+🧬 [routine] heal: 撤下暫不翻譯清單裡十篇投稿被提前翻出的 83 份譯文
+
+哲宇 12-17 選 OBSERVER-QUEUE #147 B：idlccp1984 這批投稿先以 incubating
+上站、查核完才翻。12-18 00:53 起暫不翻譯清單接進派工，但 23:58 起跑的那一輪
+dispatcher 帶著舊的清單一直跑到 08:28，期間把清單裡十篇翻成 83 份譯文推上 main，
+main 的 contracts（test_held_articles_have_no_slug_and_no_translation）從此紅著。
+08:28 重啟的那一輪已載入 144 篇凍結，不會再翻。
+
+譯文只撤檔，原文與預想好的 slug 都留著；查核完把那列移進 _slug-map.json 即可重翻。
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+Semiont-Node: mouhouse-macmini
+

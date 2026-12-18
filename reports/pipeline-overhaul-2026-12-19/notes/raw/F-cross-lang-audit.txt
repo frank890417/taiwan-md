@@ -1,0 +1,47 @@
+📚 zh canonical articles: 1455
+  en: 1310 translations
+  ja: 1307 translations
+  ko: 1309 translations
+  es: 1308 translations
+  fr: 1310 translations
+  vi: 1305 translations
+  id: 1308 translations
+  pt: 1311 translations
+  hi: 1310 translations
+  ar: 1311 translations
+  ru: 1307 translations
+  de: 1310 translations
+💾 JSON: /Users/cheyuwu/Projects/taiwan-md/.claude/worktrees/verify-babel-179367/reports/pipeline-overhaul-2026-12-19/notes/raw/F-cross-lang-audit.json
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 跨語系健檢總結 (繁體中文 SSOT 為核心)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+zh canonical articles: 1455
+
+Translations per lang:
+  en: 1310
+  ja: 1307
+  ko: 1309
+  es: 1308
+  fr: 1310
+  vi: 1305
+  id: 1308
+  pt: 1311
+  hi: 1310
+  ar: 1311
+  ru: 1307
+  de: 1310
+
+Files with issues: 57
+
+Issues by severity:
+  🚨 critical: 1
+  🔴 high: 8
+  🟠 medium: 48
+  🟡 low: 0
+
+Issues by type:
+  - frontmatter_missing: 48
+  - slug_mismatch: 8
+  - body_lang_mismatch: 1
+

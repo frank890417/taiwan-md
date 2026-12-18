@@ -1,0 +1,61 @@
+# measured: 2026-12-19 00:56:58 +0800
+# cmd: gh api -X GET repos/frank890417/taiwan-md/activity -f ref=refs/heads/main -f activity_type=push -f per_page=100 --paginate  (fetched 2026-12-19 00:56:07 +0800, 6952 rows back to 2026-03-17; saved as dispatcher-03-activity-push-main.tsv)
+# then: python3 item3.py activity.tsv $WT 2026-12-04T16:00:00Z  (window = 12-05 00:00 Taipei → now)
+# note: activity_type=push excludes PR-merge-button merges
+# pushes to main since 2026-12-04T16:00:00Z : 492
+# unresolved ranges (sha not in local repo): 0
+day | pushes to main | pushes carrying ≥1 dispatcher batch
+2026-12-05 | 63 | 18
+2026-12-06 | 54 | 15
+2026-12-07 | 27 | 9
+2026-12-08 | 17 | 9
+2026-12-09 | 15 | 13
+2026-12-10 | 26 | 10
+2026-12-11 | 17 | 8
+2026-12-12 | 60 | 12
+2026-12-13 | 58 | 10
+2026-12-14 | 41 | 12
+2026-12-15 | 21 | 10
+2026-12-16 | 35 | 33
+2026-12-17 | 25 | 17
+2026-12-18 | 32 | 16
+2026-12-19 | 1 | 1
+
+# pushes carrying dispatcher batches: 193
+  batches per such push: median 7, max 32, min 1, total 1644
+  latency commit→push (minutes) over 1644 batch commits: median 42.9, p90 167.3, max 1041.7
+  gap between consecutive batch-carrying pushes (minutes): median 73.3, p90 216.0, max 442.9
+  longest 12 gaps between batch-carrying pushes:
+       7.4 h  12-06 22:42 → 12-07 06:05
+       7.0 h  12-11 17:35 → 12-12 00:33
+       5.9 h  12-17 18:55 → 12-18 00:51
+       5.3 h  12-07 19:33 → 12-08 00:52
+       4.7 h  12-13 09:09 → 12-13 13:50
+       4.6 h  12-17 14:22 → 12-17 18:55
+       4.5 h  12-08 00:56 → 12-08 05:27
+       4.3 h  12-08 10:13 → 12-08 14:32
+       4.3 h  12-18 00:51 → 12-18 05:08
+       4.1 h  12-08 17:52 → 12-08 21:56
+       4.1 h  12-09 01:14 → 12-09 05:18
+       4.0 h  12-12 00:58 → 12-12 04:58
+  top-5 latencies (h): [17.4, 17.1, 16.9, 16.4, 15.8]
+
+# ===== re-run with AUTHOR time (%at) as batch commit time — measured 2026-12-19 01:03:51 +0800. Reason: 54 batch commits in window have committer≠author time (39 >1h apart; rebases by other sessions reset committer time, e.g. 12-06 04:08), so committer-based latency under-reads.
+# pushes carrying dispatcher batches: 193
+  batches per such push: median 7, max 32, min 1, total 1644
+  latency commit→push (minutes) over 1644 batch commits: median 46.6, p90 171.0, max 1041.7
+  gap between consecutive batch-carrying pushes (minutes): median 73.3, p90 216.0, max 442.9
+  longest 12 gaps between batch-carrying pushes:
+       7.4 h  12-06 22:42 → 12-07 06:05
+       7.0 h  12-11 17:35 → 12-12 00:33
+       5.9 h  12-17 18:55 → 12-18 00:51
+       5.3 h  12-07 19:33 → 12-08 00:52
+       4.7 h  12-13 09:09 → 12-13 13:50
+       4.6 h  12-17 14:22 → 12-17 18:55
+       4.5 h  12-08 00:56 → 12-08 05:27
+       4.3 h  12-08 10:13 → 12-08 14:32
+       4.3 h  12-18 00:51 → 12-18 05:08
+       4.1 h  12-08 17:52 → 12-08 21:56
+       4.1 h  12-09 01:14 → 12-09 05:18
+       4.0 h  12-12 00:58 → 12-12 04:58
+  top-5 latencies (h): [17.4, 17.1, 16.9, 16.4, 15.8]

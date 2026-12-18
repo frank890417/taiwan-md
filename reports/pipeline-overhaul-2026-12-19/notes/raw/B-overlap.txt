@@ -1,0 +1,43 @@
+== 各工具命中檔數（各語）
+adjacency           1361   {'ar': 14, 'de': 108, 'en': 177, 'es': 211, 'fr': 190, 'hi': 10, 'id': 245, 'pt': 127, 'ru': 18, 'vi': 261}
+residue             5554   {'ar': 670, 'de': 436, 'en': 343, 'es': 570, 'fr': 522, 'hi': 796, 'id': 559, 'pt': 443, 'ru': 685, 'vi': 530}
+untranslated-line    146   {'ar': 12, 'de': 23, 'en': 5, 'es': 14, 'fr': 15, 'hi': 21, 'id': 20, 'pt': 12, 'ru': 20, 'vi': 4}
+leak                 106   {'ar': 11, 'de': 12, 'en': 13, 'es': 9, 'fr': 2, 'hi': 11, 'id': 7, 'ja': 19, 'ko': 8, 'pt': 4, 'ru': 8, 'vi': 2}
+body-simplified       53   {'ja': 6, 'ko': 47}
+
+== 兩兩交集（檔）
+adjacency          ∩ residue            = 1308
+adjacency          ∩ untranslated-line  = 29
+adjacency          ∩ leak               = 12
+adjacency          ∩ body-simplified    = 0
+residue            ∩ untranslated-line  = 146
+residue            ∩ leak               = 63
+residue            ∩ body-simplified    = 0
+untranslated-line  ∩ leak               = 0
+untranslated-line  ∩ body-simplified    = 0
+leak               ∩ body-simplified    = 0
+
+== #111 同口徑（七個拉丁字母語言）adjacency 檔數 1319
+adjacency 命中檔裡，leak 也命中的比例 12/1361
+adjacency 命中檔裡，residue 也命中的比例 1308/1361
+untranslated-line 命中檔裡，leak 也命中 0/146；residue 也命中 146/146；adjacency 也命中 29/146
+
+== 非 ja/ko 任一工具命中的檔（聯集） 5649  只被 residue 抓到 4077
+ja/ko 任一工具命中（leak ∪ body-simplified） 80
+
+== leak 命中但 adjacency/residue/untranslated 都沒抓到（非 ja/ko）
+   knowledge/de/History/taiwan-forestry-history.md
+   knowledge/de/People/hou-hsiao-hsien.md
+   knowledge/de/People/sylvia-chang.md
+   knowledge/de/People/takeshi-kaneshiro.md
+   knowledge/en/Art/contemporary-taiwanese-literature.md
+   knowledge/en/History/rover-incident-and-tauketok.md
+   knowledge/en/Music/loh-tsui-kang-commune.md
+   knowledge/en/Nature/formosan-sambar-deer.md
+   knowledge/en/People/fujui-wang.md
+   knowledge/en/People/teresa-teng.md
+   knowledge/en/Society/ma-ying-jeou-meme.md
+   knowledge/en/Technology/red-candle-games.md
+   knowledge/hi/Economy/taiwan-online-courses.md
+   knowledge/pt/Culture/taiwan-mandarin-evolution.md
+   knowledge/pt/History/rover-incident-and-tauketok.md
