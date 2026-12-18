@@ -1,15 +1,15 @@
 ---
-title: 'Instagram: Vom Filter der Fotografen zur „Brüchigkeit“-Angst der Taiwaner'
-description: 'Ein Filter von einem Strand in Mexiko im Jahr 2010 wurde nach fünfzehn Jahren zu einem alltäglichen Ritual für 11,3 Millionen Menschen in Taiwan. Instagram entwickelte sich von einer visuellen Oase zu einem Algorithmus-Schlachtfeld, und der Aufstieg des „Brüchigen“ (Threads) hat erstmals die Spannung zwischen raffinierter Ästhetik und realen Kontroversen auf die Tagesordnung gebracht.'
+title: 'IG: Von Fotografenfiltern zur „Threads“-Angst der Taiwaner'
+description: 'Nach einem Strandspaziergang in Mexiko mit seiner Freundin entwickelte Kevin Systrom im Jahr 2010 den ersten Filter X-Pro II. Instagram etablierte sich später durch seine quadratische 1:1-Komposition und Retro-Filter in der taiwanesischen Indie-Szene und verzeichnete bis 2025 etwa 11,3 Millionen Nutzer in Taiwan. Laut DataReportal erreichte die Werbereichweite in Taiwan im Jahr 2025 48,8 % der Gesamtbevölkerung, wobei 56,2 % der Erwachsenen über 18 Jahre aktive Nutzer sind; eine Umfrage von TWNIC zeigt jedoch eine selbst angegebene Nutzungsrate von 21,07 %, was einen Rückgang gegenüber dem Vorjahr bedeutet. Meta hat seine Kernmetriken auf die Verweildauer verlagert und setzt verstärkt auf Reels, während Threads mit 4,57 % zum drittgrößten sozialen Netzwerk in Taiwan aufgestiegen ist und ein duales Ökosystem geschaffen hat: „IG für Ästhetik, Threads für Diskussionen“.'
 date: 2026-05-01
 category: 'Technology'
 tags:
   [
     'Instagram',
     'Threads',
-    'soziale Medien',
-    'digitale Kultur',
-    'Taiwanische Realität',
+    'Soziale Medien',
+    'Digitale Kultur',
+    'Aktuelle Lage in Taiwan',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/IG.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: '2026-09-16T11:57:45+08:00'
+translatedAt: '2026-12-18T17:18:37.249771+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

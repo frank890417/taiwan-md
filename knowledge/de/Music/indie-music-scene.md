@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Independent-Musik: Wie ein Plattenladen, der keine Gehälter zahlen konnte, einer Insel die Ohren öffnete'
-description: 'Vom Wagnis, die 300.000 NT$ Schulden von Crystal Records zu übernehmen, bis zum Ausverkauf der Erstpressung von No Party for Cao Dong im Café: Taiwans Independent-Musik der letzten 35 Jahre ist keine Aufholjagd, sondern ein langwieriges Wagnis einer Gruppe von Menschen, die darauf beharrten, „ungehörte Stimmen hörbar zu machen“.'
+title: 'Taiwans Independent Musik: Wie ein Plattenladen, der keine Gehälter zahlen konnte, die Ohren einer ganzen Insel öffnete'
+description: 'Ein Plattenladen, der kaum Löhne zahlen konnte, ließ das gesamte musikalische Ökosystem der Insel wachsen: 1986 übernahm Ren Jiang-da Crystal Records für NT$300.000; obwohl fast jedes Album Verlust machte, förderte er Künstler wie Wu Bai und Sodagreen. Vierzig Jahre später brachte er No Party for Cao Dong, die einst nur in Cafés und Independent-Buchläden vertrieben wurden, zum Golden Melody Award „Album des Jahres“ und katapultierte die englischsprachige Band Sunset Roller zum Coachella. Die Underground-Szene existiert seit 17 Jahren, doch im Handelsregister steht der Laden als Getränkeladen; erst mit der Gründung der Golden Indie Music Awards im Jahr 2010 begann der Staat, auch nicht-mainstream Musiker zu ehren. Dieser unermüdliche Staffellauf basiert nicht auf der Größe der Industrie, sondern darauf, den unsichtbaren Stimmen Gehör zu verschaffen.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
-    'Independent-Musik',
+    'Independent Musik',
     'Underground-Bands',
     'Rockmusik',
     'Live House',
-    'Independent-Labels',
+    'Independent Label',
     'Musikindustrie',
   ]
 subcategory: '獨立與搖滾'
@@ -22,10 +22,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣獨立音樂.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'c475ef6ecc'
 sourceContentHash: 'sha256:88bdd9265e767c1e'
 sourceBodyHash: 'sha256:b695b6de4e086708'
-translatedAt: '2026-11-23T11:07:44+08:00'
+translatedAt: '2026-12-18T17:26:19.850927+00:00'
 ---
 
 **30-Sekunden-Überblick: 1986 lieh sich der koreanisch-japanisch gemischte Ren Jiang-da (任將達) 300.000 NT$ von Freunden, um einen kurz vor dem Bankrott stehenden Plattenladen zu übernehmen, und begann, „Musik, die niemand hören will“, nach Taiwan zu importieren. Vierzig Jahre später hat das aus diesem Laden gewachsene Ökosystem (Live Houses, Independent-Labels, StreetVoice, Golden Melody Awards für Independent-Musik) eine Band, die ihre Platten im Café verkaufte, zum „Album des Jahres“ bei den Golden Melody Awards geführt und eine Taipei-Band, die ausschließlich auf Englisch singt, nach Coachella gebracht. Vierzig Jahre Independent-Musik in Taiwan sind ein Staffellauf ohne Ziel: Jeder Läufer keucht, jeder glaubt, gleich zu fallen, doch der Stab fiel nie.**

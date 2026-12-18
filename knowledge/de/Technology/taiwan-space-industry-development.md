@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanische Raumfahrtentwicklung: Eine Großmacht in der Satellitenherstellung, aber ohne eigene Rakete'
-description: 'Jährlich baut Taiwan für die Welt Milliarden an elektronischen Komponenten, doch erst 2025 gelang der Start des ersten Sub-Meter-Satelliten – eine Geschichte über technologische Souveränität, internationale Realitäten und den kommerziellen Weltraumtraum.'
+title: 'Entwicklung der taiwanischen Raumfahrtindustrie: Eine Großmacht in der Satellitenfertigung, aber ohne eigene Raketen'
+description: '1991 gründete die Regierung das Nationale Weltraumprogramm-Büro unter dem Nationalen Komitee für Wissenschaft und Technologie; 1999 wurde der FORMOSAT-1 gestartet, und im Jahr 2017 lag die Eigenfertigungsquote kritischer Komponenten von FORMOSAT-5 bei über 50 %. Am 21. November 2025 startete der erste FORMOSAT-8-Satellit (FS-8A) an Bord einer SpaceX Falcon 9, wobei die Auflösung in den Submeter-Bereich vordrang und die Eigenfertigungsquote kritischer Komponenten 84 % erreichte. Das 2019 genehmigte dritte Weltraumprogramm war ursprünglich mit NT$ 25,1 Milliarden budgetiert; im Oktober 2025 weitete die Exekutive das Budget auf NT$ 71 Milliarden aus und verlängerte den Zeitraum bis 2031. Die vollständige FORMOSAT-8-Konstellation umfasst insgesamt acht Satelliten und soll voraussichtlich bis 2031 vollständig aufgebaut sein.'
 date: 2026-03-29
 category: 'Technology'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Raumfahrtindustrie',
     'Satellit',
     'TASA',
-    'FOWEI',
-    'Raumfahrttechnologie',
-    'kommerzieller Weltraum',
+    'FORMOSAT',
+    'Weltraumtechnologie',
+    'Kommerzielle Raumfahrt',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-09-17T06:43:49+08:00'
+translatedAt: '2026-12-18T17:45:08.179121+00:00'
 ---
 
 # Taiwanische Raumfahrtentwicklung: Eine Großmacht in der Satellitenherstellung, aber ohne eigene Rakete
