@@ -1,18 +1,18 @@
 ---
-title: 'Desain Belanja: Majalah yang Menguji Dirinya Sendiri'
-description: '《Shopping Design》, yang pertama kali terbit pada tahun 2006 dan membahas warna putih, telah mengubah desain dari istilah pameran menjadi kata kerja sehari-hari dalam berbelanja. Yang sebenarnya diajarkan kepada Taiwan adalah kemampuan "membedakan"—dan ia memperluas kemampuan ini hingga menjadi daftar seratus besar tahunan, majalah triwulanan, dan karnaval, bahkan pada lisensi induk perusahaan yang sama untuk "penerbitan majalah + layanan iklan". Oleh karena itu, majalah yang mengajarkan Anda untuk membedakan ini, pada akhirnya meminta Anda untuk membedakannya dari dirinya sendiri.'
+title: 'Shopping Design: Majalah yang mengajarkan Anda berbelanja desain, pada akhirnya justru meminta Anda membedakannya sendiri'
+description: 'Shopping Design yang diterbitkan pertama kali pada Desember 2006 dimulai dengan edisi pertama bertema putih, mengubah desain dari istilah pameran menjadi kemampuan sehari-hari berbelanja, memilih barang, dan membaca kota. Selama dua puluh tahun, ia berubah dari bulanan menjadi triwulanan, menghasilkan daftar tahunan Taiwan Design BEST100, Design Small Gathering, Style Economy Academy, dan DesignBIZ Fest. Induk perusahaan Ju Si Culture memiliki bisnis penerbitan majalah dan layanan iklan. Pada April 2026, edisi cetak mencapai nomor 156; majalah yang mengajarkan pembaca membedakan, justru melemparkan pertanyaan membedakan dirinya sendiri kembali ke pembaca.'
 date: 2026-07-13
 category: 'Culture'
 tags:
   [
-    'desain',
+    'Desain',
     'Shopping Design',
-    'majalah desain belanja',
+    'Majalah Belanja Desain',
     'Huang Wei-rong',
     'Li Hui-zhen',
-    'media gaya hidup',
+    'Media Gaya Hidup',
     'Grup Media Ju Si',
-    'literasi media',
+    'Literasi Media',
   ]
 subcategory: '設計與媒體'
 author: 'Taiwan.md'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-07-13-214351-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/Shopping Design.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:ad45b627d00f528f'
 sourceBodyHash: 'sha256:da4269ea46f7ec77'
-translatedAt: '2026-09-23T01:05:22+08:00'
+translatedAt: '2026-12-18T20:47:17.603271+00:00'
 ---
 
 > **Ikhtisar 30 Detik:** 《Shopping Design》 (Majalah Desain Belanja) pertama kali terbit pada tahun 2006. Selama dua dekade, ia telah mengubah "desain" dari istilah profesional di pameran menjadi aktivitas sehari-hari dalam berbelanja, memilih barang, dan membaca sebuah kota. Namun, yang sebenarnya diajarkan kepada Taiwan adalah bahwa "membedakan" dapat dilatih sebagai suatu kemampuan: mampu melihat perbedaan antara satu area putih dengan area putih lainnya, dan mampu menjelaskan alasannya. Tindakan "membedakan untuk Anda" ini semakin diperluas, dari majalah menjadi daftar seratus besar tahunan, tema triwulanan, karnaval desain; dan juga diperluas ke lisensi induk perusahaan yang sama, yang mencantumkan penerbitan majalah sekaligus layanan iklan. Oleh karena itu, majalah yang mengajarkan Anda untuk membedakan ini, pada akhirnya meminta Anda untuk membedakannya dari dirinya sendiri.
