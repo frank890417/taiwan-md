@@ -1,17 +1,17 @@
 ---
-title: 'Sự tiến hóa của ca khúc tiếng Đài Loan: Từ nhạc lão làng đến tân tần của giới văn hóa trẻ - Sự đảo ngược vị thế'
-description: 'Truy tìm lịch sử biến đổi của ca khúc tiếng Đài Loan từ thời đại Nakashi, Hồng Nhất Phong, Giang Huệ đến các ban nhạc thế hệ mới như EggPlantEgg, Pei-Shan Shao Nian, khám phá cách âm nhạc tiếng Đài tái thiết lập sự công nhận từ thế hệ trẻ.'
+title: 'Sự tiến hóa của ca khúc tiếng Đài: Từ nhạc của các bậc tiền bối đến sự chuyển mình thành niềm yêu thích mới của giới trẻ'
+description: 'Nhạc Pop tiếng Đài bắt đầu từ những buổi hát rong Nakasi sau chiến tranh, khi Hồng Nhất Phong đưa tiếng hát đường phố vào ngành công nghiệp thu âm và Văn Hạ để lại những tác phẩm kinh điển qua sáng tác. Năm 1972, các chương trình truyền hình tiếng Đài chỉ được phát sóng giới hạn 1 giờ mỗi ngày với tối đa 2 bài hát; đến năm 1976, Luật Phát thanh và Truyền hình yêu cầu giảm dần tỷ lệ sử dụng phương ngôn theo từng năm, nhưng các lễ hội đền chùa và hoạt động hát rong vẫn duy trì được mạch sống. Giang Huệ trở nên nổi tiếng với "Bờ biển luyến tiếc", và vào năm 2005 đã giành giải Album tiếng Đài xuất sắc nhất tại Giải Kim Khúc đầu tiên với album "Yêu thương". Gần đây, các nhóm nhạc như EggPlantEgg, Phách Tá Thiếu Niên và Collage đã thu hút giới trẻ bằng Rock, Electronic và sự pha trộn đa ngôn ngữ, giúp "nhạc của các bậc tiền bối" chuyển mình thành một ngôn ngữ sáng tạo mang đậm bản sắc văn hóa.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'ca khúc tiếng Đài',
-    'Nakashi',
+    'Nakasi',
     'Hồng Nhất Phong',
     'Giang Huệ',
     'EggPlantEgg',
-    'Pei-Shan Shao Nian',
-    'Keleqi',
+    'Phách Tá Thiếu Niên',
+    'Collage',
     'Giải Kim Khúc',
   ]
 subcategory: '流行音樂'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-10-02T18:23:09.271682+00:00'
+translatedAt: '2026-12-18T21:12:06.651354+00:00'
 ---
 
 ## Tổng quan 30 giây

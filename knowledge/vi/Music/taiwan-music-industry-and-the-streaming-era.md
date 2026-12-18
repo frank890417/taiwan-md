@@ -1,15 +1,15 @@
 ---
-title: 'Ngành công nghiệp âm nhạc Đài Loan và kỷ nguyên truyền phát: Con đường chuyển đổi từ cửa hàng đĩa than đến nền tảng số'
-description: 'Khám phá cách ngành công nghiệp âm nhạc Đài Loan vượt qua khủng hoảng vi phạm bản quyền từ thời hoàng kim của các cửa hàng đĩa, ra mắt nền tảng đăng ký trả phí KKBOX vào năm 2005, và hệ sinh thái âm nhạc kỹ thuật số tồn tại song song với Spotify, Apple Music cho đến ngày nay.'
+title: 'Ngành công nghiệp âm nhạc Đài Loan và kỷ nguyên phát trực tuyến: Hành trình chuyển đổi từ cửa hàng băng đĩa đến nền tảng kỹ thuật số'
+description: 'Năm 1997, giá trị sản lượng âm nhạc của Đài Loan đạt NT$ 12,3 tỷ, nhưng đến năm 2003 đã bị thu hẹp xuống còn NT$ 4,5 tỷ do vấn nạn vi phạm bản quyền; vào đầu những năm 2000, Internet và các hình thức chia sẻ ngang hàng (P2P) đã gây tổn thất nặng nề cho các cửa hàng băng đĩa vật lý. Tháng 10 năm 2005, KKBOX chính thức ra mắt tại Đài Loan, cung cấp dịch vụ phát trực tuyến hợp pháp theo mô hình thu phí hàng tháng; năm 2013 Spotify tiến vào thị trường Đài Loan, và Apple Music ra mắt vào tháng 2 năm 2016. Trong kỷ nguyên phát trực tuyến, các nghệ sĩ độc lập có thể trực tiếp phát hành tác phẩm, điển hình như MV 〈Đại phong xuy〉 trong album 《Sửu nô nhi》 của No Party For Cao Dong đã tích lũy khoảng 16 triệu lượt xem; vào ngày 31 tháng 5 năm 2020, buổi hòa nhạc trực tuyến của Mayday đã thu hút tổng cộng khoảng 42,44 triệu lượt xem chỉ trong một ngày.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'ngành công nghiệp âm nhạc',
-    'âm nhạc truyền phát',
+    'nhạc phát trực tuyến',
     'KKBOX',
     'âm nhạc kỹ thuật số',
-    'cửa hàng đĩa than',
+    'cửa hàng băng đĩa',
     'âm nhạc độc lập',
   ]
 subcategory: '獨立與搖滾'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-10-03T04:38:45+08:00'
+translatedAt: '2026-12-18T21:19:41.714439+00:00'
 ---
 
 # Ngành công nghiệp âm nhạc Đài Loan và kỷ nguyên truyền phát: Con đường chuyển đổi từ cửa hàng đĩa đến nền tảng số
