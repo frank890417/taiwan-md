@@ -1,0 +1,187 @@
+{
+  "article": "knowledge/Technology/護國神山.md",
+  "arm": "D",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797618193,
+  "t_end": 1797618727,
+  "atoms_total": 145,
+  "atoms_checked": 145,
+  "not_checked": 0,
+  "counts": {
+    "✅": 111,
+    "⚠️": 8,
+    "❌": 1,
+    "🔴": 3,
+    "💬": 22,
+    "👻": 0
+  },
+  "fetches": 28,
+  "findings": [
+    {
+      "line": 80,
+      "sentence": "TrendForce 統計，2025 年第三季台積電全球晶圓代工市占 71.0%，首次突破七成，2025 年全年台積電市占 69.9%，營收 1,225.4 億美元。",
+      "claim": "2025 年第三季的 71.0% 是台積電市占「首次突破七成」",
+      "verdict": "❌",
+      "correct": "首次突破七成是 2025 年第二季（TrendForce 統計 70.2%，2025-09-01 發布）；第三季 71.0% 是再創新高，不是首次破七成。71.0% 與全年 69.9% 本身無誤。",
+      "evidence_url": "https://ec.ltn.com.tw/article/breakingnews/5163119",
+      "evidence_quote": "台積電隨主要手機客戶正式進入新機備貨期，且筆電/PC、AI GPU新平台開始放量出貨，其總晶圓出貨與平均銷售價格（ASP）皆成長，營收季增18.5%，達302.4億美元，市占率更一舉創下70.2%的紀錄，穩居市場龍頭。",
+      "how": "curl+grep（自由時報 2025/09/01；另 curl 財報狗 https://statementdog.com/news/14390：「台積電（2330）第二季的全球市占率更首度衝破 7 成，來到史上新高紀錄」；所掛 [^8] 台北時報只寫 Q3 71.0%，沒寫「首次」）",
+      "confidence": "高"
+    },
+    {
+      "line": 64,
+      "sentence": "2021 年 11 月，總統蔡英文在美國《外交事務》（Foreign Affairs）發表專文，把矽盾寫進台灣的官方論述。",
+      "claim": "專文於 2021 年 11 月發表",
+      "verdict": "⚠️",
+      "correct": "2021 年 10 月 5 日刊出（外交事務網站與陸委會新聞稿同日），收在該刊 2021 年 11/12 月號。寫「11 月發表」是把期號當成發表時間。",
+      "evidence_url": "https://www.mac.gov.tw/EN/News_Content.aspx?n=B7C204243029BC59&sms=29BD1E466E967AF7&s=F578217763C5E3F8",
+      "evidence_quote": "Date:2021-10-05 President Tsai Ing-wen penned an article entitled \"Taiwan and the Fight for Democracy—A Force for Good in the Changing International Order\" at the invitation of Foreign Affairs magazine, which published the essay in its November/December 2021 issue.",
+      "how": "來源包 fn-6 grep；另 curl https://www.foreignaffairs.com/articles/taiwan/2021-10-05/taiwan-and-fight-democracy 取得 article:published_time content=\"2021-10-05T00:01:00-04:00\"",
+      "confidence": "高"
+    },
+    {
+      "line": 64,
+      "sentence": "陸委會的新聞稿全文轉載了這篇文章，倫敦國王學院的評論也指出，這是台灣總統首次在國際刊物上明言半導體是矽盾。",
+      "claim": "國王學院評論說這是台灣總統「首次」在國際刊物上明言矽盾",
+      "verdict": "⚠️",
+      "correct": "國王學院評論只說這個現象 2021 年在《外交事務》的文章裡被明白點名，沒有「首次」「台灣總統首次」的說法。「首次」是文章自己加的。",
+      "evidence_url": "https://www.kcl.ac.uk/news/comment-how-taiwan-came-to-dominate-the-global-chip-industry",
+      "evidence_quote": "This phenomenon was explicitly named in 2021 in an article published in Foreign Affairs magazine, where the former Taiwanese president, Tsai Ing-wen, argued that Taiwan’s semiconductor industry acts as a “silicon shield” .",
+      "how": "來源包 fn-7 grep（silicon shield、first time 皆查；全文無 first）",
+      "confidence": "高"
+    },
+    {
+      "line": 69,
+      "sentence": "2001 | Craig Addison 出版 Silicon Shield | 矽盾論述的書面起點",
+      "claim": "2001 年那本書是矽盾論述的「書面起點」",
+      "verdict": "⚠️",
+      "correct": "書確實是 2001 年出版（Fusion Press），但 Addison 2000 年 9 月 29 日已在《國際先驅論壇報》／紐約時報網站發表〈A 'Silicon Shield' Protects Taiwan From China〉，所掛的台大論文自己也說這個詞 2000 年就被創造。書面起點應是 2000 年的評論文章。",
+      "evidence_url": "https://tdr.lib.ntu.edu.tw/bitstream/123456789/87066/1/ntu-111-1.pdf",
+      "evidence_quote": "This global dependence on Taiwan was branded “Silicon Shield”, a term invented by a journalist Craig Addison in 2000",
+      "how": "curl 抓 PDF（回應包在 multipart 裡，切出 %PDF 後 pdftotext）+grep；同論文書目：「Addison, C. 2000. “A 'Silicon Shield' Protects Taiwan From China”. The New York Times.」與「Addison, C. 2001. Silicon Shield: Taiwan’s Protection Against Chinese Attack. Tex: Fusion Press.」；書的出版年另以 Open Library API（first_publish_year 2001）核對",
+      "confidence": "中"
+    },
+    {
+      "line": 96,
+      "sentence": "主持人提到許多美國人與台灣人認為台積電是保護台灣免於中國進犯的矽盾，張忠謀回答他不這麼想，也懷疑中國高層會這樣想",
+      "claim": "「許多美國人與台灣人」是主持人說的",
+      "verdict": "⚠️",
+      "correct": "主持人只提到美國人這樣看；「台灣也有很多人這麼想」是張忠謀自己補的話。誰說了哪句話寫反了一半，事實大意沒錯。",
+      "evidence_url": "https://www.ctee.com.tw/news/20261210700086-439901",
+      "evidence_quote": "主持人提到，美國人將台積電視為台灣的珍寶，認為它能保護台灣不受中國軍事侵略，因為台積是極具價值的資產(也就是台灣所稱的「矽盾」、護國神山)。對此張忠謀指出，台灣也有很多人這麼想，「但我不這麼認為，我也懷疑中國高層有此想法。」",
+      "how": "來源包 fn-12 原文；另 curl 中央社英文 https://focustaiwan.tw/business/202612100006 對照：「Chang said he disagreed with the perception held by many Americans ... While many people in Taiwan share that view」",
+      "confidence": "中"
+    },
+    {
+      "line": 96,
+      "sentence": "他同時強調台積電清楚自己的責任，一旦停產，全球經濟與數十億人的生活都會受重創。",
+      "claim": "張忠謀說停產會重創「數十億人的生活」",
+      "verdict": "⚠️",
+      "correct": "查到的報導只說「一旦突然停產，全世界經濟都會嚴重下滑」與「我們很清楚自己肩負的責任」；「數十億人的生活」在所掛的工商時報、數位時代、中央社英文、台北時報都找不到，是文章加上去的。",
+      "evidence_url": "https://www.bnext.com.tw/article/93455/morris-chang-hbr-interview-tsmc",
+      "evidence_quote": "他也清楚台積電的重要性已今非昔比，一旦突然停產，全世界經濟都會嚴重下滑，「我們很清楚自己肩負的責任。」",
+      "how": "curl+grep（數位時代；另 grep 台北時報 https://www.taipeitimes.com/News/biz/archives/2026/12/11/2003869242 與中央社英文，billion 只出現在營收數字）",
+      "confidence": "中"
+    },
+    {
+      "line": 120,
+      "sentence": "法新社當時的報導指出，前一年沒有颱風登陸台灣，是 56 年來首見，水庫水位跌破兩成。",
+      "claim": "法新社報導水庫水位「跌破兩成」",
+      "verdict": "⚠️",
+      "correct": "法新社寫的是曾文水庫不到 12%、白河水庫見底；「跌破兩成」不算錯，但不是來源的數字，而且把情況寫輕了。",
+      "evidence_url": "https://www.thevibes.com/index.php/articles/world/23010/taiwan-imposes-water-rationing-as-drought-worsens",
+      "evidence_quote": "In southern Tainan city, water levels at the island’s largest reservoir Tsengwen were less than 12%, while the Baihe reservoir was completely dry, according to the Water Resources Agency.",
+      "how": "所掛 [^15] phys.org 403；改 curl 同一則法新社稿的轉載（The Vibes，2021-04-06）+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 141,
+      "sentence": "但公司會算成本、會缺電、會被大國的補貼與壓力推動，創辦人還會親自出面說不要把我們當盾。",
+      "claim": "張忠謀說「不要把我們當盾」",
+      "verdict": "⚠️",
+      "correct": "張忠謀說的是他不認為台積電是保護台灣的盾、也懷疑中國高層這樣想，是描述自己的判斷，沒有呼籲別人「不要把我們當盾」。改寫成祈使句，寫法過頭。",
+      "evidence_url": "https://www.ctee.com.tw/news/20261210700086-439901",
+      "evidence_quote": "對此張忠謀指出，台灣也有很多人這麼想，「但我不這麼認為，我也懷疑中國高層有此想法。」",
+      "how": "來源包 fn-12 原文對照",
+      "confidence": "低"
+    },
+    {
+      "line": 50,
+      "sentence": "## 股價衝破六百元那一年，四個字搬進財經新聞",
+      "claim": "這四個字是在「股價衝破六百元那一年」搬進財經新聞",
+      "verdict": "⚠️",
+      "correct": "台積電股價衝破六百元是 2021 年 1 月（1/13 收 605 元、1/15 到 625 元），但同節內文與時間軸都說這個稱呼 2020 年已在財經出版使用（2020 年 11 月出書）。小標的年份跟內文差一年，同篇前後不一致。",
+      "evidence_url": "https://medium.com/@truewingchu/台積電股價噴破六百新高價-背後原因-8f817eed973c",
+      "evidence_quote": "朱楚文_主播的採訪筆記Jan 15, 2021 -- Share台積電近期股價一路狂飆,法說會結束後,今天股價更是飆上625圓心天價",
+      "how": "來源包 fn-3 原文；同篇 L52、L70 對照",
+      "confidence": "低"
+    },
+    {
+      "line": 48,
+      "sentence": "財經新聞、政論節目與總統談話裡的護國神山，不再是山，是一家公司。",
+      "claim": "2020 年前後總統談話用護國神山指台積電",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "無腳註；WebSearch 查總統府新聞與致詞未找到「護國神山」指台積電的總統原話（查到的多為「護國群山」或媒體轉述），無法判",
+      "confidence": "低"
+    },
+    {
+      "line": 52,
+      "sentence": "水利署電子報推薦這本書時也寫台積電漲成了護國神山。",
+      "claim": "水利署電子報推薦《慢飆股台積電的啟示錄》時寫「台積電漲成了護國神山」",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "無腳註，所掛 [^2][^3] 都沒有；兩次 WebSearch（含 wra.gov.tw）都找不到這篇電子報，無法判",
+      "confidence": "中"
+    },
+    {
+      "line": 96,
+      "sentence": "工商時報與聯合早報都報導了這段談話。",
+      "claim": "聯合早報報導了這段談話",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "工商時報有（fn-12）；聯合早報沒有腳註，兩次 WebSearch（中文繁簡、zaobao.com.sg）都找不到，查到的是數位時代、中央社、台北時報、自由時報等，無法判",
+      "confidence": "中"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 96,
+      "claim": "張忠謀說台積電清楚自己的責任、一旦停產全球經濟會受重創",
+      "cited": "[^12] 工商時報",
+      "actually_in": "數位時代 https://www.bnext.com.tw/article/93455/morris-chang-hbr-interview-tsmc（工商時報那篇沒有這段；「數十億人」則哪裡都沒有，另記 ⚠️）"
+    },
+    {
+      "line": 36,
+      "claim": "2020 年前後護國神山搬到台積電頭上；張忠謀本人不認同矽盾說",
+      "cited": "[^5][^6][^8]",
+      "actually_in": "前者在 [^2][^3][^19]，後者在 [^12]；[^5][^6][^8] 只撐得住 Addison、蔡英文與 71.0%"
+    },
+    {
+      "line": 48,
+      "claim": "「2020 年前後」這四個字換了主人",
+      "cited": "[^19]",
+      "actually_in": "[^19] 只寫 recent years，沒有年份；2020 年在 [^2][^3]"
+    },
+    {
+      "line": 46,
+      "claim": "中央山脈是三千公尺級的山脊",
+      "cited": "[^1]",
+      "actually_in": "中文維基百科〈中央山脈〉（多處「3000公尺級高山」）；[^1] 沒有高度"
+    },
+    {
+      "line": 52,
+      "claim": "闕又上 2020 年 11 月出版《慢飆股台積電的啟示錄》",
+      "cited": "[^2]（金石堂 2023/01/03 增訂版電子書頁，只寫 2020 年初版）",
+      "actually_in": "工商時報 2020-11-08 書摘 https://www.ctee.com.tw/news/20201108700259-431001（註明天下雜誌提供）；方格子讀書筆記寫出版日期 2020 年 11 月 5 日"
+    }
+  ],
+  "rewrite_needed": true,
+  "notes": "做法：整篇逐句讀，先對所掛腳註正文檔，再對獨立來源；來源包的 wiki-zh.txt 是消歧義頁（只有四行），wikidata.json 欄位是空的，兩者幾乎派不上用場，獨立來源改用 curl 自己抓（自由時報、財報狗、中央社英文、台北時報、數位時代、法新社轉載、外交事務原頁、CNBC、NBC、TechCrunch、白宮晶片法說明、中央社 3 奈米典禮、台大地理系個人頁、Open Library、維基〈中央山脈〉）。WebSearch 只拿來找網址，證據都是 curl 後 grep 的原文。\n讀不到的腳註：[^5] 台大論文 PDF 其實抓得到，只是伺服器把 PDF 包在 multipart 表單裡，切掉表頭就能 pdftotext；[^10] 國科會 PDF 直接可解析，數字全對；[^11] Taiwan Insight 用瀏覽器 UA 抓得到（作者是史汀生中心 China Program 的 Fellow 兼副主任，與「研究員」相符；同頁還註明題圖就是本篇用的同一張十八廠照片 CC BY 4.0，順便核了圖片授權）；[^13] techxplore 整個連不上（HTML 與 PDF 都 000），改用 NBC、TechCrunch、白宮晶片法說明核對 650 億美元、66 億補助、50 億貸款、527 億；[^15] phys.org 403，改用同一則法新社稿的轉載核對。\n來源性質提醒：[^1] 是央廣印尼語版，不是中文報導；[^2] 是 2023 年增訂版電子書頁；[^16] 是中央社稿登在自由財經；[^17] 是在職專班學生的聽講心得，不是論壇官方紀錄。這些都不影響事實判定。\n最花時間：L96 張忠謀訪談（要比對四家報導才確定「數十億人」沒有出處、主持人與張忠謀的話被合併）、L80「首次突破七成」（要找第二季 TrendForce 數字）、L52 水利署電子報與 L96 聯合早報（找不到，判 🔴）。\nledger.md 的幫助：快速定位沒有腳註的句子（L66 德國經濟部長來信、L88 圖說、L132 1987 年），省掉自己掃；但它對 L80 只標 UNREACHABLE（說台北時報不是中文頁），沒有指出「首次突破七成」是錯的，對 L64「首次在國際刊物」也只標讀不到；它把 L96 的「十億人」標 MISS 是對的線索。\n同篇一致性：L50 小標的年份（股價破 600 是 2021 年）跟內文 2020 年不一致，已列 ⚠️；L36 概覽寫「山脈把風雨擋在西半部之外」，L46 又說「擋得住風，擋不住雨」，來源 fn-1 也說保護範圍隨來向而變、能量轉成迎風面豪雨，概覽寫法偏簡化，屬修辭層級，只記在這裡不列入 findings。L64 寫 2021 年 11 月、L36 只寫 2021 年，實際是 10 月 5 日刊出。\n計數方式：同一事實在不同行重複出現（如 71.0%）各算一個原子；frontmatter 的 rationale 欄位與延伸閱讀不另計。"
+}
