@@ -1,16 +1,16 @@
 ---
-title: 'Nền tảng Tham gia Chính sách Công cộng: Một phòng tập luyện dân chủ kỹ thuật số bắt đầu từ "Đề xuất ý tưởng"'
-description: 'Nền tảng JOIN ra mắt năm 2015, tham khảo từ trang web Nhà Trắng của Mỹ, thiết lập ngưỡng "5.000 chữ ký ủng hộ", cho phép bệnh nhân ung thư và học sinh trung học đều có thể trực tiếp tác động đến quyết định của chính phủ, trở thành trường thực nghiệm tiêu biểu của dân chủ kỹ thuật số Đài Loan.'
+title: 'Nền tảng tham gia chính sách công trực tuyến: Một "phòng tập thể dục" dân chủ kỹ thuật số bắt đầu từ việc "đề xuất ý tưởng"'
+description: 'Năm 2015, Ủy ban Phát triển Quốc gia đã thúc đẩy việc ra mắt Nền tảng tham gia chính sách công trực tuyến (Nền tảng JOIN), tham khảo trang web "We the People" của Nhà Trắng (Hoa Kỳ) nhằm giúp công dân giành lại một phần quyền thiết lập chương trình nghị sự. Các đề xuất "đề xuất ý tưởng" phải thu thập được 5.000 lượt ủng hộ trong vòng 60 ngày mới trở thành dự án chính thức; tính đến nay nền tảng đã tích lũy hơn 200 đề xuất được thông qua. Năm 2017, đề xuất về việc cấm dần đồ dùng một lần của học sinh trung học Vương Tuyên Như (Wang Xuan-ru) đã thúc đẩy Cục Bảo vệ Môi trường mở rộng hạn chế nhựa vào năm 2018; từ ngày 1 tháng 3 năm 2017, Bộ Kiểm toán thuộc Viện Giám sát cũng bắt đầu tham gia vào quá trình kiểm toán. Các đề xuất như thí điểm chế độ làm việc ba ngày nghỉ mỗi tuần vào năm 2023 đang thử thách mức độ phản hồi của chính sách.'
 date: 2026-06-19
 category: 'Society'
 tags:
   [
-    'dân chủ kỹ thuật số',
-    'chính phủ mở cửa',
-    'Đường Phượng',
-    'đề xuất ý tưởng',
-    'tham gia công dân',
-    'cuộc họp hợp tác',
+    'Dân chủ kỹ thuật số',
+    'Chính phủ mở',
+    'Đường Phụng',
+    'Đề xuất ý tưởng',
+    'Sự tham gia của công dân',
+    'Hội nghị hiệp lực',
     'OGP',
   ]
 subcategory: '民主與政治'
@@ -19,12 +19,12 @@ featured: false
 lastVerified: 2026-06-19
 lastHumanReview: false
 readingTime: 15
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Society/公共政策網路參與平臺.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e50c6305fdf357b3'
 sourceBodyHash: 'sha256:4fcd819359e5e6f4'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-18T17:08:23.255576+00:00'
 ---
 
 > **Tổng quan 30 giây:**

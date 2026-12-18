@@ -1,13 +1,13 @@
 ---
-title: 'Kho lưu trữ Văn hóa Quốc gia: Biên soạn Ký ức và Cộng tạo Văn hóa trong Thời đại Số'
-description: 'Kho lưu trữ Văn hóa Quốc gia không chỉ là nền tảng lưu trữ số, mà còn là một công trình xã hội đấu tranh với thời gian, thông qua cấp phép mở và cộng tạo, khiến ký ức thường dân của Đài Loan được tái sinh trong thời đại số.'
+title: 'Kho Ký ức Văn hóa Quốc gia: Biên soạn Ký ức và Văn hóa Cộng tạo trong Thời đại Số'
+description: 'Bộ Văn hóa đã khởi động Kho Ký ức Văn hóa Quốc gia vào năm 2017, hội tụ lực lượng từ chính quyền địa phương, các đơn vị dân sự, các bộ ban trung ương liên ngành và 12 bảo tàng trực thuộc Bộ Giáo dục, áp dụng cơ chế "kiểm kê, thu thập, lưu trữ, truy xuất, sử dụng" để bảo tồn ký ức của người thường. Kế hoạch thúc đẩy chuyển đổi 2.0 với mục tiêu "nền tảng thân thiện, nội dung chuyên đề, độc giả quốc tế", đồng thời dẫn nhập Xử lý ngôn ngữ tự nhiên (NLP) để cải thiện tìm kiếm. Các chủ đề trên nền tảng biên soạn trực tuyến như "Đại lý Du hành Thời không" và "Bàn Ăn Đảo Vượt Thời Không" biến ký ức thành vật liệu có thể trải nghiệm, trong khi việc cân bằng giữa bản quyền và giấy phép mở Creative Commons (CC) vẫn là thách thức liên tục.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'Kho lưu trữ Văn hóa Quốc gia',
+    'Kho Ký ức Văn hóa Quốc gia',
     'Lưu trữ số',
-    'Cộng tạo văn hóa',
+    'Văn hóa cộng tạo',
     'Ký ức Đài Loan',
     'Bản quyền',
     'Văn hóa thường dân',
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/國家文化記憶庫.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:6f90dbf2e1df699d'
 sourceBodyHash: 'sha256:f903cddb5dedf5bd'
-translatedAt: '2026-11-04T17:46:57.405904+00:00'
+translatedAt: '2026-12-18T17:20:08.696884+00:00'
 ---
 
 > ⚡ Tổng quan ba mươi giây

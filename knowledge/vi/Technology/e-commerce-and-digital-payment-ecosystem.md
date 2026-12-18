@@ -1,12 +1,12 @@
 ---
-title: 'Thương mại điện tử và thanh toán kỹ thuật số tại Đài Loan: Ba cuộc chiến thương mại trên một hòn đảo'
-description: 'Từ canh bạc giao hàng trong 24 giờ của Chiêm Hoành Chí, cuộc chiến trợ giá 3 tỷ Đài tệ của Shopee, đến sự đổ bộ của dịch vụ giao hàng siêu tốc Coupang — hai mươi năm thương mại điện tử Đài Loan là một vòng lặp "đổi mới bản địa bị vốn ngoại lật đổ, rồi lại bị một dòng vốn ngoại khác lật đổ".'
+title: 'Thương mại điện tử và Thanh toán số tại Đài Loan: Ba cuộc chiến thương mại trên một hòn đảo'
+description: 'Năm 2007, PChome của Trương Hoành Chí đặt cược vào mục tiêu "giao hàng toàn Đài Loan trong 24 giờ", đưa giá cổ phiếu chạm mức cao kỷ lục 537 NT$ vào năm 2015. Cùng tháng 10 năm đó, Shopee tiến quân vào thị trường, với ước tính chi phí trợ giá lên tới hơn 3 tỷ NT$; đến năm 2022, Coupang từ Hàn Quốc cũng gia nhập cuộc đua với dịch vụ giao hàng siêu tốc, dự kiến đưa vào vận hành trung tâm logistics thứ tư tại Đào Viên vào tháng 3 năm 2026. momo, đơn vị khởi nghiệp từ mua sắm qua truyền hình, đã chuyển mình sang thương mại điện tử trực tuyến từ năm 2005, với tổng vốn đầu tư xây dựng hệ thống logistics vượt quá 14 tỷ NT$ và đạt doanh thu 112,56 tỷ NT$ vào năm 2024; đến tháng 10 năm 2024, Tập đoàn Uni-President đã nắm giữ 30% cổ phần của PChome. Số lượng người dùng thanh toán số tại Đài Loan đã tăng từ 10 triệu người vào năm 2020 lên 34 triệu người vào năm 2025.'
 date: 2026-04-06
 category: 'Technology'
 tags:
   [
     'Thương mại điện tử',
-    'Thanh toán kỹ thuật số',
+    'Thanh toán số',
     'Shopee',
     'momo',
     'PChome',
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-11-18T00:50:30+08:00'
+translatedAt: '2026-12-18T17:04:26.228889+00:00'
 ---
 
 # Thương mại điện tử và thanh toán kỹ thuật số tại Đài Loan: Ba cuộc chiến thương mại trên một hòn đảo

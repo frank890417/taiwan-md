@@ -1,10 +1,9 @@
 ---
-title: 'Kaopow: Một chú mèo không giống mèo, cách trở thành ngôn ngữ trò chuyện của người Đài Loan'
-description: 'Từ bài đăng gốc năm 2014 đến tranh tranh, trò chơi, triển lãm và cửa hàng Kaopow, cách A-la để một nhân vật giống mèo và giống côn trùng lạ vào đời sống hội thoại hàng ngày của người Đài Loan.'
+title: 'Capo: Một chú mèo không giống mèo, đã trở thành ngôn ngữ trò chuyện của người Đài Loan như thế nào'
+description: 'Nhân vật Mèo Sâu (Mao Mao Chong) do Yala sáng tạo, có truyện tranh đầu tiên được đăng tải trên Bahamut vào năm 2014 và ra mắt bộ sticker LINE gốc đầu tiên trong cùng năm. Nhân vật màu xanh vừa giống mèo vừa giống sâu này có 6 chân, tính cách tham ăn, tinh nghịch, thậm chí có thể nuốt chửng cả bạn bè; năm 2015, nhân vật đã giành giải quán quân hạng mục sáng tác truyện ngắn tại cuộc thi LINE Webtoon, từ năm 2015 đến 2020 đã đăng tải liên tiếp 524 chương, đồng thời mở rộng sang các lĩnh vực trò chơi, sách, triển lãm, sản phẩm liên kết và Capo House. Từ việc trở thành biểu tượng phản hồi cảm xúc khi trò chuyện, nhân vật này đã phát triển thành một thương hiệu thực thể, chứng minh rằng sự đáng yêu không nhất thiết phải làm mất đi tính cá tính, mà vẫn có thể thay con người diễn đạt những cảm xúc đời thường khó nói thành lời.'
 date: 2026-08-15
 category: 'Culture'
-tags:
-  ['Kaopow', 'Mèo Côn Trùng', 'LINE Sticker', 'Nhân Vật Gốc Đài Loan', 'A-la']
+tags: ['Capo', 'Mèo Sâu', 'Sticker LINE', 'Nhân vật sáng tạo Đài Loan', 'Yala']
 subcategory: '網路文化與原創角色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +17,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TR_timetable_and_Bugcat_Capoo_suitcase_at_Platform_3,_Taipei_Station_20251026.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/咖波.md'
-sourceCommitSha: '6d762f5ac'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:00421195123cb8ed'
 sourceBodyHash: 'sha256:ce8848a5d2ba18da'
-translatedAt: '2026-09-17T06:43:40+08:00'
+translatedAt: '2026-12-18T17:31:56.654823+00:00'
 ---
 
 # Kaopow: Một chú mèo không giống mèo, cách trở thành ngôn ngữ trò chuyện của người Đài Loan
