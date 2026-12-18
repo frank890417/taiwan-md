@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T12:29:42+08:00",
-    "zhCommitHead": "2111dc854b",
+    "lastUpdated": "2026-12-18T12:40:53+08:00",
+    "zhCommitHead": "1d3ada4f11",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 3,
         "metadata_stale": 76,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "es": {
@@ -118019,7 +118019,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-18T08:29:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 37365,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -118059,8 +118072,8 @@
           "sourceContentHash": "sha256:1dd5debe2ad2116a",
           "sourceBodyHash": "sha256:04eaaa65abb64854",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1d3ada4f",
+          "translationLastModified": "2026-12-18T12:29:42+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 49942,
@@ -156002,8 +156015,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1d3ada4f",
+          "translationLastModified": "2026-12-18T12:29:42+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 53243,
@@ -219842,8 +219855,8 @@
           "sourceContentHash": "sha256:b631dff82babe572",
           "sourceBodyHash": "sha256:5e9e20f3b4030478",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1d3ada4f",
+          "translationLastModified": "2026-12-18T12:29:42+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 52479,
