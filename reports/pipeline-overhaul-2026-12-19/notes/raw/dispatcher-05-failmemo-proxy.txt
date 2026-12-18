@@ -78,3 +78,11 @@ ALL | 6674 | 1145 | 531 | 42 | 21 | 85%
 
 # all-time fail-count distribution (10 = ≥10): [(1, 2110), (2, 902), (3, 421), (4, 296), (5, 294), (6, 266), (7, 179), (8, 131), (9, 78), (10, 347)]
 # keys at/over cascade-exhausted threshold (8): 556
+
+# measured 2026-12-19 01:19:20 +0800  (pinned: a6ea58717f → de90517d8a)  — 「超過 5 次」= Δ≥6; counts are FAILURES (non-capacity), not attempts
+  Δ>=5: 42 lang:article keys, 28 distinct zh articles
+  Δ>=6: 33 lang:article keys, 22 distinct zh articles
+  Δ>=8: 21 lang:article keys, 16 distinct zh articles
+  Δ>=10: 14 lang:article keys, 11 distinct zh articles
+  Δ>=15: 13 lang:article keys, 10 distinct zh articles
+  Δ>=6 by lang: {'hi': 12, 'ar': 6, 'id': 2, 'fr': 2, 'de': 2, 'vi': 2, 'es': 2, 'ru': 2, 'pt': 1, 'ko': 1, 'ja': 1}

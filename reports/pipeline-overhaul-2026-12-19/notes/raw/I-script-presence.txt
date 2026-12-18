@@ -1,0 +1,8 @@
+✅ 14496 檔語言真偽檢查通過
+
+## 正控制：check_text 吃 en 譯文全文、分別當 ja 與 fr 判；再吃真 ja 譯文當 ja 判
+signature (body: 'str', lang: 'str')
+SUPPORTED ['ar', 'de', 'es', 'fr', 'hi', 'id', 'ja', 'ko', 'pt', 'ru', 'vi']
+en 當 ja: ('NO_NATIVE_SCRIPT', '0 個 ja 原生文字字元（本文 19493 字）')
+en 當 fr: ('NO_DIACRITICS', '0 個 fr 變音符號（本文 19493 字）')
+真 ja: None

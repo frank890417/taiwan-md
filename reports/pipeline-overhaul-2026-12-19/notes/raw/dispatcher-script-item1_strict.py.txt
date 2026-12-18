@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Item 1: daily commit cadence on origin/main, babel batch commits, files per batch.
+Usage: item1.py <repo> <since-iso> <until-iso>
+Read-only: only runs `git log`.
+"""
+import re, subprocess, sys, statistics, collections, datetime as dt
+
+repo, since, until = sys.argv[1], sys.argv[2], sys.argv[3]
+LANGS = ['en', 'ja', 'ko', 'es', 'fr', 'vi', 'id', 'pt', 'hi', 'ar', 'ru', 'de']
+TR = re.compile(r'^knowledge/(%s)/.+\.md$' % '|'.join(LANGS))
+
+fmt = '\x1e%H\x1f%P\x1f%ct\x1f%cn\x1f%an\x1f%s\x1f%(trailers:key=Semiont-Node,valueonly,separator=%x2C)'
+out = subprocess.run(
+    ['git', '-C', repo, 'log', 'origin/main', f'--since={since}', f'--until={until}',
+     f'--format={fmt}', '--name-status', '--no-renames'],
+    capture_output=True, text=True, check=True).stdout
+
+commits = []
+for blk in out.split('\x1e')[1:]:
+    head, _, rest = blk.partition('\n')
+    h, parents, ct, cn, an, subj, node = head.split('\x1f')
+    files = []
+    for line in rest.splitlines():
+        if not line.strip():
+            continue
+        parts = line.split('\t')
+        files.append((parts[0], parts[-1]))
+    d = dt.datetime.fromtimestamp(int(ct), dt.timezone(dt.timedelta(hours=8)))
+    commits.append(dict(h=h, merge=len(parents.split()) > 1, ts=int(ct), day=d.strftime('%Y-%m-%d'),
+                        hm=d.strftime('%H:%M:%S'), cn=cn, an=an, subj=subj, node=node.strip(), files=files))
+
+def is_babel(c):
+    return re.search(r'babel: (en|ja|ko|es|fr|vi|id|pt|hi|ar|ru|de) 批次', c['subj']) is not None
+
+def tr_files(c):
+    return [(s, p) for s, p in c['files'] if TR.match(p)]
+
+days = sorted({c['day'] for c in commits})
+print('# Item 1 raw — origin/main', since, '→', until, '(committer date, Asia/Taipei)')
+print('# total commits in window:', len(commits), ' merges:', sum(c['merge'] for c in commits))
+print()
+print('day | all | non-merge | merge | babel: | non-babel non-merge | babel tr-files(A/M/D) | babel tr-files uniq | all-commit tr-files A/M/D | files/batch median/min/max')
+tot = collections.Counter()
+for day in days:
+    cs = [c for c in commits if c['day'] == day]
+    b = [c for c in cs if is_babel(c)]
+    sizes = [len(tr_files(c)) for c in b]
+    st = collections.Counter(s for c in b for s, p in tr_files(c))
+    uniq = len({p for c in b for s, p in tr_files(c)})
+    ast = collections.Counter(s for c in cs for s, p in tr_files(c))
+    nm = sum(not c['merge'] for c in cs)
+    mg = sum(c['merge'] for c in cs)
+    med = statistics.median(sizes) if sizes else '-'
+    print(f"{day} | {len(cs)} | {nm} | {mg} | {len(b)} | {nm - len([c for c in b if not c['merge']])} | "
+          f"{sum(sizes)} ({st['A']}/{st['M']}/{st['D']}) | {uniq} | {ast['A']}/{ast['M']}/{ast['D']} | "
+          f"{med}/{min(sizes) if sizes else '-'}/{max(sizes) if sizes else '-'}")
+    tot['all'] += len(cs); tot['babel'] += len(b); tot['trf'] += sum(sizes)
+
+allsizes = [len(tr_files(c)) for c in commits if is_babel(c)]
+print()
+print('TOTAL all=%d babel=%d babel-tr-files=%d' % (tot['all'], tot['babel'], tot['trf']))
+if allsizes:
+    print('files/batch over window: median=%s min=%d max=%d mean=%.2f n=%d' % (
+        statistics.median(allsizes), min(allsizes), max(allsizes), statistics.mean(allsizes), len(allsizes)))
+print()
+# subject-claimed N vs actual files
+print('# babel commits whose subject 「N 篇」 != actual translation-file count')
+mism = 0
+for c in commits:
+    if not is_babel(c):
+        continue
+    m = re.search(r'(\d+)\s*篇', c['subj'])
+    n = len(tr_files(c))
+    if m and int(m.group(1)) != n:
+        mism += 1
+        print(f"{c['day']} {c['hm']} {c['h'][:10]} claimed={m.group(1)} actual={n} :: {c['subj'][:110]}")
+print('mismatch count:', mism)
+print()
+# babel commit authorship / node
+print('# babel commits by committer / Semiont-Node trailer')
+print(collections.Counter((c['cn'], c['node']) for c in commits if is_babel(c)))
+print('# babel subject lang distribution')
+lc = collections.Counter()
+for c in commits:
+    if is_babel(c):
+        m = re.search(r'babel:\s*([a-z,\-]+)', c['subj'])
+        lc[m.group(1) if m else '?'] += 1
+print(lc.most_common())
+print('# babel subject worker tag distribution')
+wc = collections.Counter()
+for c in commits:
+    if is_babel(c):
+        m = re.search(r'worker=([^）)]+)', c['subj'])
+        wc[m.group(1) if m else '(none)'] += 1
+print(wc.most_common())
+# non-babel commits that touched translation files
+print('# non-babel commits touching translation files (top 30 by count)')
+nb = [(len(tr_files(c)), c) for c in commits if not is_babel(c) and tr_files(c)]
+nb.sort(key=lambda x: -x[0])
+print('count of such commits:', len(nb), ' files:', sum(n for n, _ in nb))
+for n, c in nb[:30]:
+    print(f"{c['day']} {c['hm']} {c['h'][:10]} files={n} merge={c['merge']} :: {c['subj'][:100]}")

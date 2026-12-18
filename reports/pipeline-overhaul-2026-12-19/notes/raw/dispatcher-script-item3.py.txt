@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""Item 3: push cadence from GitHub activity API (activity_type=push, ref=main).
+Usage: item3.py <activity.tsv> <repo> <since-iso-utc>
+Read-only: git log only.
+"""
+import sys, subprocess, statistics, collections, datetime as dt, re
+
+tsv, repo, since = sys.argv[1], sys.argv[2], sys.argv[3]
+TZ = dt.timezone(dt.timedelta(hours=8))
+P = lambda s: dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+B = re.compile(r'babel: (en|ja|ko|es|fr|vi|id|pt|hi|ar|ru|de) 批次')
+S0 = P(since)
+rows = []
+for l in open(tsv):
+    ts, actor, before, after = l.rstrip('\n').split('\t')
+    t = P(ts)
+    if t >= S0:
+        rows.append((t, actor, before, after))
+rows.sort()
+print('# pushes to main since', since, ':', len(rows))
+
+def rng(a, b):
+    out = subprocess.run(['git', '-C', repo, 'log', '--format=%H\x1f%P\x1f%ct\x1f%cn\x1f%s', f'{a}..{b}'],
+                         capture_output=True, text=True)
+    if out.returncode != 0:
+        return None
+    res = []
+    for l in out.stdout.splitlines():
+        h, p, ct, cn, s = l.split('\x1f', 4)
+        res.append(dict(h=h, merge=len(p.split()) > 1, ct=int(ct), cn=cn, s=s))
+    return res
+
+per_day = collections.Counter(); per_day_b = collections.Counter()
+lat = []; nb_per_push = []; bpush_times = []; unresolved = 0; force_like = 0
+for t, actor, before, after in rows:
+    day = t.astimezone(TZ).strftime('%Y-%m-%d')
+    per_day[day] += 1
+    if set(before) == {'0'}:
+        continue
+    cs = rng(before, after)
+    if cs is None:
+        unresolved += 1
+        continue
+    bs = [c for c in cs if B.search(c['s'])]
+    if bs:
+        per_day_b[day] += 1
+        nb_per_push.append(len(bs))
+        bpush_times.append(t)
+        for c in bs:
+            lat.append((t.timestamp() - c['ct']) / 60)
+
+print('# unresolved ranges (sha not in local repo):', unresolved)
+print('day | pushes to main | pushes carrying ≥1 dispatcher batch')
+for d in sorted(per_day):
+    print(f'{d} | {per_day[d]} | {per_day_b[d]}')
+print()
+print('# pushes carrying dispatcher batches:', len(nb_per_push))
+if nb_per_push:
+    print('  batches per such push: median %s, max %d, min %d, total %d' % (
+        statistics.median(nb_per_push), max(nb_per_push), min(nb_per_push), sum(nb_per_push)))
+    q = sorted(lat)
+    print('  latency commit→push (minutes) over %d batch commits: median %.1f, p90 %.1f, max %.1f' % (
+        len(q), statistics.median(q), q[int(len(q) * 0.9)], q[-1]))
+    gaps = [(b - a).total_seconds() / 60 for a, b in zip(bpush_times, bpush_times[1:])]
+    g = sorted(gaps)
+    print('  gap between consecutive batch-carrying pushes (minutes): median %.1f, p90 %.1f, max %.1f' % (
+        statistics.median(g), g[int(len(g) * 0.9)], g[-1]))
+    big = sorted(zip(gaps, bpush_times, bpush_times[1:]), reverse=True)[:12]
+    print('  longest 12 gaps between batch-carrying pushes:')
+    for gm, a, b in big:
+        print(f'    {gm/60:6.1f} h  {a.astimezone(TZ):%m-%d %H:%M} → {b.astimezone(TZ):%m-%d %H:%M}')
+    bl = sorted(lat, reverse=True)[:5]
+    print('  top-5 latencies (h):', [round(x / 60, 1) for x in bl])

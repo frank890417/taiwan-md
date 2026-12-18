@@ -1,0 +1,25 @@
+import subprocess,sys,datetime as dt
+repo=sys.argv[1]
+out=subprocess.run(['git','-C',repo,'log','origin/main','--since=2026-11-20T00:00:00+08:00','--format=%ct%x1f%P%x1f%s'],capture_output=True,text=True,check=True).stdout
+rows=[]
+for l in out.splitlines():
+    ct,p,s=l.split('\x1f',2); rows.append((int(ct),len(p.split())>1,'babel:' in s))
+tz=dt.timezone(dt.timedelta(hours=8))
+def win(a,b,label):
+    sel=[r for r in rows if a<=r[0]<b]
+    nm=[r for r in sel if not r[1]]
+    print(f"{label:58s} all={len(sel):5d} nonmerge={len(nm):5d} babel={sum(r[2] for r in sel):5d} babel/all={sum(r[2] for r in sel)/max(1,len(sel)):.1%}")
+now=dt.datetime(2026,12,19,0,51,tzinfo=tz).timestamp()
+win(now-7*86400,now,'rolling 7d ending 12-19 00:51')
+for end in range(13,20):
+    e=dt.datetime(2026,12,end,0,0,tzinfo=tz).timestamp()
+    win(e-7*86400,e,f'calendar 7d {dt.datetime.fromtimestamp(e-7*86400,tz):%m-%d}..{dt.datetime.fromtimestamp(e-86400,tz):%m-%d} (Taipei)')
+# rolling 7d window that maximises closeness to 2018 / 1031
+best=[]
+for k in range(0,24*14):
+    e=now-k*3600; a=e-7*86400
+    sel=[r for r in rows if a<=r[0]<e]
+    best.append((abs(len(sel)-2018)+abs(sum(r[2] for r in sel)-1031),dt.datetime.fromtimestamp(a,tz),dt.datetime.fromtimestamp(e,tz),len(sel),sum(r[2] for r in sel)))
+best.sort()
+print('closest hourly-sliding 7d windows to (2018,1031):')
+for b in best[:5]: print('  ',b[1].strftime('%m-%d %H:%M'),'→',b[2].strftime('%m-%d %H:%M'),'all=',b[3],'babel=',b[4])
