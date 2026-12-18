@@ -30,6 +30,11 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 0
+          # 只抓 commit 與目錄結構，歷史檔案內容用到才抓（2026-12-19）。
+          # 這支只用 git diff 列出 PR 改了哪些檔、git show 讀少數幾個舊版檔，
+          # 卻每次下載 2.2GB 全部歷史內容，Checkout 佔掉 130–150 秒。
+          # deploy.yml 2026-08-04 起就是這樣抓。還原：刪掉下面這一行。
+          filter: blob:none
 
       - name: Get changed files
         id: files
