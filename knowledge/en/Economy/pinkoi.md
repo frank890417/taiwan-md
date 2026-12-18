@@ -1,6 +1,6 @@
 ---
-title: 'Pinkoi: How a Taiwanese Platform That Doesn’t Rush to Fill Shelves Sends Design Across the Sea'
-description: 'In August 2011, Yen Chun-ting and two partners launched Pinkoi from Taipei, choosing not to create another price-driven marketplace but instead using curation, community, cross-border logistics, and data services to connect non-standard goods with distant buyers. Its greatest challenge is also its enduring question: as platforms become better at recommending, how much space remains for human choice?'
+title: "Pinkoi: How a Taiwanese Platform That Doesn't Rush to Stock Products Sends Design Overseas"
+description: 'In August 2011, Yen Chun-ting, Li Rang, and Lin Yi-chun founded Pinkoi in Taipei. Through a vetting system, a designer community, cross-border logistics, and data tools, it helps hard-to-standardize design goods find buyers. In 2018, the platform had 4 million cross-border members; in 2023, overseas traffic exceeded 30% for the first time. 2024 reports say it has 52,000 brands, 2 million products, and 6.25 million members. In 2022, it entered crowdfunding. In 2023, using over 7.2 billion consumer behavior data points, it launched a lifestyle intelligence model. The line between achievement and choice is also under scrutiny.'
 date: 2026-08-15
 category: 'Economy'
 tags: ['Pinkoi', 'E-commerce', 'Design', 'Creative Economy', 'Taiwan Startups']
@@ -12,10 +12,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/Pinkoi.md'
-sourceCommitSha: 'bd1fd7a91'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:dadf1d689c0dbe2c'
 sourceBodyHash: 'sha256:2a507ef221850519'
-translatedAt: '2026-09-11T15:21:42+08:00'
+translatedAt: '2026-12-18T17:31:09.924115+00:00'
 ---
 
 > **30-Second Overview:** In August 2011, Yen Chun-ting, Li Rang, and Lin Yi-chun founded Pinkoi in Taipei. It handles originality through a curation system, manages cross-border operations with local teams and logistics, and transforms years of accumulated consumer data into recommendation and brand services. Pinkoi’s counter-intuitive approach is this: rather than prioritizing the maximum number of products, it first makes design items—those that are difficult to describe, ship, and find—into everyday goods that can be exchanged across borders. [^1] [^2]

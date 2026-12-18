@@ -1,15 +1,15 @@
 ---
-title: 'Kaohsiung Export Processing Zone: The 72 Hectare Industrial Testbed That Sent Taiwan to the World'
-description: "Established in 1966, the Kaohsiung Export Processing Zone compressed tax exemptions, a single window system, and export orders into one park, enabling female labor, foreign investment, and technology to co-write the beginning of Taiwan's globalization."
+title: 'Kaohsiung Export Processing Zone: The 72-Hectare Industrial Testbed That Put Taiwan on the World Stage'
+description: "On December 3, 1966, the Kaohsiung Qianzhen district established Taiwan's first, and according to Executive Yuan historical records, the world's first export processing zone, with a hinterland of 72 hectares. It attracted foreign investment through a single-window system, tax exemptions, and port systems, reaching saturation within two years and employing over 20,000 people. As of June 1976, the three export processing zones had 292 export-oriented enterprises, with investment of approximately US$186.55 million, exports exceeding US$2.2 billion, reaching 92 countries. After 1986, the park gradually shifted toward high-tech electronics and global logistics, and was renamed the Qianzhen Technology Industrial Park in 2021."
 date: 2026-08-16
 category: 'History'
 tags:
   [
     'Kaohsiung Export Processing Zone',
-    'Qianzhen Science Park',
-    'Taiwanese Economic Miracle',
+    'Qianzhen Technology Industrial Park',
+    'Taiwan Economic Miracle',
     'Female Labor',
-    'Export Orientation',
+    'Export-Oriented',
     'Industrial Transformation',
   ]
 subcategory: '經濟發展史'
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-07T04:18:18.498267+00:00'
+translatedAt: '2026-12-18T17:39:50.192616+00:00'
 ---
 
 **30-second overview:** On December 3, 1966, Taiwan's first export processing zone appeared in Kaohsiung's Qianzhen, and was also referred to in Executive Yuan historical materials as the world's first export processing zone. It combined the functions of an industrial park, a duty-free zone, and a free trade zone, and through a single window, tax incentives, and the port, it brought foreign capital, raw materials, factories, and export orders together in one place. Within two years, the zone had exceeded its original plan and employed over 20,000 people.[^1]
