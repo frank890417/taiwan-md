@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T07:52:41+08:00",
-    "zhCommitHead": "191f714265",
+    "lastUpdated": "2026-12-18T08:08:54+08:00",
+    "zhCommitHead": "46c90130f3",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1265,
-        "stale": 5,
+        "fresh": 1266,
+        "stale": 4,
         "metadata_stale": 36,
         "missing": 149,
         "orphan": 0
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1253,
-        "stale": 8,
+        "fresh": 1254,
+        "stale": 7,
         "metadata_stale": 45,
         "missing": 149,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1255,
+        "fresh": 1256,
         "stale": 6,
         "metadata_stale": 42,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1171,
+        "fresh": 1172,
         "stale": 30,
         "metadata_stale": 103,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       }
     },
@@ -1692,8 +1692,8 @@
           "sourceContentHash": "sha256:5db846192617822b",
           "sourceBodyHash": "sha256:27ed86e6339fc46b",
           "translatedAt": "2026-12-18T00:49:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "46c90130",
+          "translationLastModified": "2026-12-18T07:52:41+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 50999,
@@ -48027,8 +48027,8 @@
           "sourceContentHash": "sha256:724eba6353ba61e9",
           "sourceBodyHash": "sha256:c3165fe50a71279a",
           "translatedAt": "2026-12-18T00:49:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "46c90130",
+          "translationLastModified": "2026-12-18T07:52:41+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 55351,
@@ -104239,8 +104239,8 @@
           "sourceContentHash": "sha256:0bd63137abf1dfef",
           "sourceBodyHash": "sha256:e203c8658b6c19b7",
           "translatedAt": "2026-12-18T00:49:38+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "46c90130",
+          "translationLastModified": "2026-12-18T07:52:41+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 41385,
@@ -104760,10 +104760,36 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Nature/tsulo-tree-frog.md",
+          "translatedFrom": "Nature/諸羅樹蛙.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:0e449be8b238f11f",
+          "sourceBodyHash": "sha256:2698009a2983e1fa",
+          "translatedAt": "2026-12-18T07:46:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 41538,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Nature/tsulo-tree-frog.md",
+          "translatedFrom": "Nature/諸羅樹蛙.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:0e449be8b238f11f",
+          "sourceBodyHash": "sha256:2698009a2983e1fa",
+          "translatedAt": "2026-12-18T07:46:56+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 25296,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -132029,12 +132055,12 @@
           "sourceCommitSha": "ecc3316785",
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
-          "translatedAt": "2026-12-17T23:59:06+08:00",
+          "translatedAt": "2026-12-18T07:46:23+08:00",
           "translationLastCommit": "5cb7db02",
           "translationLastModified": "2026-12-18T01:37:56+08:00",
           "inferred": false,
           "footnoteDefs": 3,
-          "bytes": 11193,
+          "bytes": 10409,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -200744,20 +200770,18 @@
         "pt": {
           "path": "pt/History/green-island-prison.md",
           "translatedFrom": "History/綠島監獄.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:63c92f0dce6f2dff",
-          "sourceBodyHash": "sha256:cad7f5c77e571b29",
-          "translatedAt": "2026-07-26T23:43:20+08:00",
+          "sourceCommitSha": "425ed2f982",
+          "sourceContentHash": "sha256:360d500e46b23408",
+          "sourceBodyHash": "sha256:e0b11c2ce820011a",
+          "translatedAt": "2026-12-17T23:53:23.543096+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 23479,
+          "bytes": 24049,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/History/green-island-prison.md",
@@ -200780,20 +200804,18 @@
         "ar": {
           "path": "ar/History/green-island-prison.md",
           "translatedFrom": "History/綠島監獄.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:63c92f0dce6f2dff",
-          "sourceBodyHash": "sha256:cad7f5c77e571b29",
-          "translatedAt": "2026-07-29T21:48:09+08:00",
+          "sourceCommitSha": "425ed2f982",
+          "sourceContentHash": "sha256:360d500e46b23408",
+          "sourceBodyHash": "sha256:e0b11c2ce820011a",
+          "translatedAt": "2026-12-17T23:55:12.956145+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 28352,
+          "bytes": 28509,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/History/green-island-prison.md",
