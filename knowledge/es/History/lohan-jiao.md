@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-14T10:37:18.511387+00:00'
+translatedAt: '2026-12-18T02:28:28.499749+00:00'
 ---
 
 > **Resumen en 30 segundos:** El _Luohan-jia_ (羅漢腳) era el término coloquial en la Taiwán de la dinastía Qing para referirse a hombres nómadas solteros sin tierras, familia ni ocupación fija. Debido a las restricciones migratorias que limitaban el traslado de familiares, los primeros inmigrantes eran mayoritariamente hombres. Sumado a la necesidad de mano de obra para el cultivo de tierras y la exclusión de los pobres, un grupo de personas quedó marginado: trabajaban como cargadores o agricultores de día, y dormían en las entradas de los templos o al borde de los caminos por la noche. El término apareció por primera vez en poemas _zhizhi-ci_ en 1762; tras el incidente de la secta Huang en 1768, las autoridades los vincularon con el desorden social. En 1833, el _Wen-su-lu_ estimaba que había cientos en los grandes mercados y decenas en pueblos pequeños. Investigaciones recientes advierten que, en los archivos criminales, los solteros solo representaban el 20%; no eran fuentes naturales de caos ni héroes románticos de la frontera, sino personas creadas por una sociedad migratoria sin un lugar donde encajar. [^1][^4][^5]
@@ -156,12 +156,13 @@ Nota sobre la jerarquía de evidencia: las cláusulas de prohibición y la propo
 
 ## Lecturas adicionales
 
-- [Prohibición de migración a Taiwán](/history/渡臺禁令) — El sistema que creó a los hombres solteros mediante restricciones de permisos y familiares.
-- [Incidente de Lin Shuang-wen](/es/history/lin-shuang-wen-rebellion) — Evento representativo donde los informes oficiales vincularon a los _Luohan-jia_ con las revueltas civiles.
-- [Lin Shuang-wen](/es/people/lin-shuang-wen) — Líder de la Sociedad Tiandi conocido como el «Emperador de los Luohan-jia».
-- [Periodo de dominio Qing](/es/history/qing-dynasty-rule) — El contexto general de los más de doscientos años de administración Qing en Taiwán.
-- [Pueblos Pingpu](/es/history/pingpu-peoples) — La otra mitad del proverbio sobre la falta de madres de Tangshan.
-- [Festival de Zhongyuan](/es/culture/ghost-festival-zhongyuan) — Escenarios donde aparecieron por primera vez los términos relacionados con las festividades y el culto a las almas.
+- [Prohibición de cruzar a Taiwán](/es/history/taiwan-migration-ban) — La prohibición de viajar con permiso y familia, y el cruce clandestino: el sistema que produjo a quienes cruzaban el mar solos
+- [Incidente de Lin Shuang-wen](/es/history/lin-shuang-wen-rebellion) — El incidente representativo en que los informes oficiales de posconflicto vincularon a los luohan-jia con la revuelta popular
+- [Lin Shuang-wen](/es/people/lin-shuang-wen) — El líder de la Tiandihui conocido como el «emperador de los luohan-jia»
+- [Período Qing](/es/history/qing-dynasty-rule) — El contexto general de más de doscientos años de gobierno Qing en Taiwán
+- [Pueblos Pingpu](/es/history/pingpu-peoples) — La otra mitad del refrán «tener padre de Tangshan, no tener madre de Tangshan»
+- [Festival de Zhongyuan (Mes Fantasma)](/es/culture/ghost-festival-zhongyuan) — El qianggu y el culto a las almas solitarias, el escenario donde apareció por primera vez el término luohan-jia
+- [La travesía de sangre y lágrimas de los luohan-jia cruzando el mar](/history/羅漢腳渡海血淚) — Los cabecillas de pasajeros del cruce clandestino del Surco Negro, el sellado de bodegas y el «llenar de agua, soltar, plantar taro, alimentar peces»
 
 ## Fuentes de imágenes
 

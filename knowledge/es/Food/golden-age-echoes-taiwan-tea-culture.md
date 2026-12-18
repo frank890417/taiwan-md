@@ -1,6 +1,6 @@
 ---
-title: 'Cultura del té en Taiwán'
-description: 'Una pequeña isla excluida del Tratado Internacional de Limitación de la Producción de Té creó así el oro de la era del té, y terminó conquistando al mundo con una taza de té de leche con “pequeños bocados”'
+title: 'Cultura del té de Taiwán'
+description: 'En 1869, Dud de transportó 210,000 jin de «Formosa Oolong» desde Dadaocheng hacia Nueva York. En 1934, grandes productores de té negro como India y Sri Lanka firmaron el «Acuerdo Internacional de Limitación de la Producción de Té»; Taiwán, al quedar excluido, vivió una era dorada, con las exportaciones de té negro aumentando de 3.29 millones de kilogramos en 1934 a 5.8 millones de kilogramos en 1937, representando el 52% de las exportaciones de ese año. La interrupción de las exportaciones en 1975 marcó un punto de inflexión hacia el mercado interno; en 1983 se experimentó con el té con burbujas y en 1987 Lin Xiu-hui añadió perlas de tapioca al té con leche, dando inicio a la era de las bebidas preparadas. En 2024, la facturación de las bebidas preparadas en Taiwán alcanzó los NT$ 133,130 millones, con un total de 16,070 establecimientos en todo el país.'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Comida',
     'Cultura del té',
     'Té oolong',
-    'Té de montaña alta',
-    'Bebidas frías',
-    'Té de leche con bolitas',
+    'Té de alta montaña',
+    'Bebidas preparadas',
+    'Té con leche y perlas',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: 'Envase de té oolong "Formosa" de Jacksons of Piccadilly en Londres'
+imageAlt: 'Empaque de té oolong Formosa de la marca británica Jacksons of Piccadilly'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T22:11:50+08:00'
+translatedAt: '2026-12-18T01:31:31.686671+00:00'
 ---
 
 # Cultura del té en Taiwán
