@@ -1,10 +1,17 @@
 ---
-title: 'Shopee（蝦皮購物）：オレンジ色の帝国の拡張軌跡とデジタル社会の攻防'
-description: '2015年に台湾進出したShopee（蝦皮購物）は、送料無料補助でPChomeの牙城を崩し、さらに2,500店舗以上の「店到店（店舗間配送）」で物流のラストワンマイルを自社で掌握した。今や韓国のCoupang（酷澎）が後から追い上げている。オレンジ色の看板は路地裏まで広がったが、テンセント（騰訊）出資による中国資本疑惑、高リスクモール首位を独占し続ける詐欺の脆弱性、年間数万トンの包装廃棄物も、台湾のデジタル社会に残された課題だ。'
+title: 'Shopee（蝦皮購物）：オレンジ帝国の拡大軌跡とデジタル社会の攻防'
+description: '2015年に台湾へ進出したShopeeは、モバイルネイティブなインターフェースと送料無料キャンペーンでEC戦争を巻き起こしました。2020年以降はライブコマースへと舵を切り、2024年にはShopee Liveの月間平均視聴回数が3.5億回に達しています。2021年に開始した店舗受け取りサービス（店到店）は、2025年には展開店舗数が2,500を超え、受取ロッカーが配送量の7割以上を担っています。その利便性の裏側では、テンセントが出資する中国資本を巡る疑念、高リスクショップの首位を占める詐欺問題、そして年間5万トンを超えるEC梱包廃棄物の問題が未解決のまま残っており、2024年からは韓国発のCoupang（クパン）による強力な挑戦にも直面しています。'
 date: 2026-08-05
 category: 'Economy'
 tags:
-  ['EC', 'Shopee', 'ライブコマース', '物流革命', '中国資本問題', 'Coupang競争']
+  [
+    'EC',
+    'Shopee',
+    'ライブコマース',
+    '物流革命',
+    '中国資本論争',
+    'Coupangとの競争',
+  ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-06T18:32:27+08:00'
+translatedAt: '2026-12-18T15:06:54.423601+00:00'
 ---
 
 # Shopee（蝦皮購物）：オレンジ色の帝国の拡張軌跡とデジタル社会の攻防
@@ -77,7 +84,7 @@ Shopeeの台湾におけるこの10年間は、この島の消費リズムを根
 
 ## 参考資料
 
-[^1]: [PChome 挫咧等？淘寶台灣出奇招搶市占，狂燒上億主打「這件事」](https://www.storm.mg/lifestyle/2695558) — 風傳媒專文
+[^1]: [PChome 挫咧等？淘寶台灣出奇招搶市占，狂燒上億主打「這件事」](https://www.storm.mg/lifestyle/2695558) — 風傳媒專文：詳細はリンク先の原文を参照
 
 [^2]: [月吸 3.5 億觀看！蝦皮直播以三大關鍵深耕創造買、賣方共好購物環境](https://www.limedia.tw/comm/56191/) — 立報傳媒報導蝦皮直播 2024 年月均 3.5 億人次觀看的經營數據。
 
@@ -85,7 +92,7 @@ Shopeeの台湾におけるこの10年間は、この島の消費リズムを根
 
 [^4]: [最終受益人列入考量：蝦皮的中資騰訊持股僅 18%、未違反規定](https://tw.news.yahoo.com/%E6%9C%80%E7%B5%82%E5%8F%97%E7%9B%8A%E4%BA%BA%E5%88%97%E5%85%A5%E8%80%83%E9%87%8F-%E8%9D%A6%E7%9A%AE%E7%9A%84%E4%B8%AD%E8%B3%87%E9%A8%B0%E8%A8%8A%E6%8C%81%E8%82%A1%E5%83%8518-%E6%9C%AA%E9%81%95%E5%8F%8D%E8%A6%8F%E5%AE%9A-025227637.html) — Yahoo 新聞報導
 
-[^5]: [蝦皮支付是中資？ 投審會已收到補件將嚴審](https://www.cna.com.tw/news/afe/202103310194.aspx) — 中央社報導
+[^5]: [蝦皮支付是中資？ 投審會已收到補件將嚴審](https://www.cna.com.tw/news/afe/202103310194.aspx) — 中央社報導：詳細はリンク先の原文を参照
 
 [^6]: [蝦皮自曝：台灣店到店已正式突破 2,500 點，自取櫃佔總貨量 70%](https://www.inside.com.tw/feature/shopee-tenth-anniversary-taiwan/40045-shopee-reveals-taiwan-store-to-store-network-officially-surpasses-2500-locations) — INSIDE 報導蝦皮台灣店到店突破 2,500 點、自取櫃佔總貨量七成以上、並說明智取店的成本結構。
 

@@ -1,23 +1,23 @@
 ---
-title: 'IG：写真家のフィルターから台湾人の「脆」への不安へ'
-description: '2010年、メキシコのビーチで生まれた一つのフィルターが、15年後には台湾1,130万人の日常の儀式となった。IGは台湾において視覚的な避風港からアルゴリズムの戦場へと変貌し、Threads（脆）の台頭により、洗練された美学とリアルな論争との間の緊張が初めて表舞台に押し出された。'
-category: Technology
-subcategory: '社群與數位文化'
+title: 'IG：フォトグラファーのフィルターから台湾人の「Threads（脆）」への焦燥感へ'
+description: '2010年、ケビン・シストロムがメキシコのビーチを散歩した後に最初のフィルター「X-Pro II」を書き上げたInstagramは、その後1:1の正方形構図とレトロなフィルターによって台湾の文青（カルチャー志向）コミュニティに根付き、2025年には台湾で約1,130万人のユーザーを蓄積しています。DataReportalの統計によると、2025年の台湾における広告リーチ率は総人口の48.8%に達し、18歳以上の成人の56.2%がアクティブユーザーです。一方、TWNICの調査では自己申告による利用率が21.07%となり、前年より低下しています。Metaはコア指標を滞在時間へとシフトさせ、Reelsを重視しており、Threadsは4.57%のシェアで台湾第3位のSNSへと急成長しました。「IGは美しさを、Threadsは賑やかさを担う」という二極化したエコシステムが形成されています。'
+date: 2026-05-01
+category: 'Technology'
 tags:
   ['Instagram', 'Threads', 'ソーシャルメディア', 'デジタル文化', '台湾の現状']
+subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
-date: 2026-05-01
-readingTime: 8
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Technology/IG.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Technology/IG.md'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: 2026-05-02T13:31:21+08:00
-featured: false
+translatedAt: '2026-12-18T15:12:03.585919+00:00'
 ---
 
 > **30秒でわかる概要：**
