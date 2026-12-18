@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T14:03:38+08:00",
-    "zhCommitHead": "2aea75267a",
+    "lastUpdated": "2026-12-18T14:32:03+08:00",
+    "zhCommitHead": "28aee21881",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,42 +20,42 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1245,
+        "fresh": 1246,
         "stale": 3,
         "metadata_stale": 58,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1198,
+        "fresh": 1199,
         "stale": 1,
         "metadata_stale": 104,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 3,
         "metadata_stale": 76,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1241,
+        "fresh": 1242,
         "stale": 6,
         "metadata_stale": 56,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1236,
+        "fresh": 1237,
         "stale": 5,
         "metadata_stale": 62,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "vi": {
@@ -68,18 +68,18 @@
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 10,
         "metadata_stale": 107,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1231,
+        "fresh": 1232,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "hi": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1140,
+        "fresh": 1141,
         "stale": 28,
         "metadata_stale": 135,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       }
     },
@@ -107665,7 +107665,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:28:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 34598,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -122706,7 +122719,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 28672,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -129891,8 +129917,8 @@
           "sourceContentHash": "sha256:7104ce64fc4c83c9",
           "sourceBodyHash": "sha256:06152c60d26a630d",
           "translatedAt": "2026-12-18T08:28:52+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "28aee218",
+          "translationLastModified": "2026-12-18T14:03:38+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 35880,
@@ -129917,13 +129943,52 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 28378,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 36010,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38698,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -129945,7 +130010,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 36519,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -214884,8 +214962,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:28:52+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "28aee218",
+          "translationLastModified": "2026-12-18T14:03:38+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35333,
@@ -214894,7 +214972,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 37943,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -214909,7 +215000,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 38089,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
