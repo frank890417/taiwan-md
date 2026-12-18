@@ -3,8 +3,8 @@ title: 'DATA-REFRESH-PIPELINE'
 description: '資料更新 pipeline — git pull + 三源感知 + prebuild + GitHub stats，Heartbeat Beat 1 前置 (v2.2)'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v2.6'
-last_updated: 2026-11-06
+current_version: 'v2.7'
+last_updated: 2026-12-19
 last_session: '2026-10-23-202836-data-hub（資料台灣指標過期接進告警）'
 sister_docs:
   - 'STATS-PIPELINE.md'
@@ -91,19 +91,19 @@ upstream_canonical:
 
 ## 🚦 Hard Gate Inventory（一張表 audit 全 pipeline）
 
-| Gate                        | 觸發 step  | 條件                       | 工具                                  | 不過 = ?                     |
-| --------------------------- | ---------- | -------------------------- | ------------------------------------- | ---------------------------- |
-| cwd assertion               | Step 1     | 每次 refresh               | `cd $(git rev-parse --show-toplevel)` | refresh-data.sh wrapper 內建 |
-| Dirty tree auto-stash       | Step 1     | working tree dirty         | `git stash push --include-untracked`  | auto handle                  |
-| git pull rebase 成功        | Step 1     | sync 階段                  | `git pull --rebase origin main`       | hard abort（人類介入）       |
-| 三源 sense-fetch 200        | Step 2     | fetch GA/SC/CF             | per-source HTTP check                 | soft skip + LESSONS entry    |
-| immune v2 6-dim regen       | Step 6     | every refresh              | `generate-dashboard-immune.py`        | Step 11 freshness gate catch |
-| Dashboard fresh             | Step 11    | 整個 refresh 後            | mtime + analytics `lastUpdated` check | REFLEXES #43 silent failure  |
-| validate-spore-data 5 check | Step 12    | SSOT consistency           | `validate-spore-data.py`              | 阻 ship + 修補               |
-| sync-spore-links 從 SSOT    | Step 13    | knowledge sporeLinks regen | `sync-spore-links.py`                 | drift = manual override      |
-| 不手寫 knowledge sporeLinks | 全程       | knowledge/\*.md            | manual                                | 會被 Step 12 覆蓋            |
-| pre-commit hook             | git commit | refresh result commit      | `.husky/pre-commit`                   | 修補後重 commit              |
-| commit 範圍＋索引殘影       | commit 後  | 每次收官（尤其 pathspec）  | `lib/verify-commit-scope.sh --head N` | 範圍錯＝停；殘影自動 reset   |
+| Gate                        | 觸發 step  | 條件                       | 工具                                     | 不過 = ?                     |
+| --------------------------- | ---------- | -------------------------- | ---------------------------------------- | ---------------------------- |
+| cwd assertion               | Step 1     | 每次 refresh               | `cd $(git rev-parse --show-toplevel)`    | refresh-data.sh wrapper 內建 |
+| Dirty tree 不 stash（預設） | Step 1     | working tree dirty + 落後  | `git merge --ff-only`；`--sync` 才 stash | 蓋到本地改動 → exit 2        |
+| git pull rebase 成功        | Step 1     | sync 階段                  | `git pull --rebase origin main`          | hard abort（人類介入）       |
+| 三源 sense-fetch 200        | Step 2     | fetch GA/SC/CF             | per-source HTTP check                    | soft skip + LESSONS entry    |
+| immune v2 6-dim regen       | Step 6     | every refresh              | `generate-dashboard-immune.py`           | Step 11 freshness gate catch |
+| Dashboard fresh             | Step 11    | 整個 refresh 後            | mtime + analytics `lastUpdated` check    | REFLEXES #43 silent failure  |
+| validate-spore-data 5 check | Step 12    | SSOT consistency           | `validate-spore-data.py`                 | 阻 ship + 修補               |
+| sync-spore-links 從 SSOT    | Step 13    | knowledge sporeLinks regen | `sync-spore-links.py`                    | drift = manual override      |
+| 不手寫 knowledge sporeLinks | 全程       | knowledge/\*.md            | manual                                   | 會被 Step 12 覆蓋            |
+| pre-commit hook             | git commit | refresh result commit      | `.husky/pre-commit`                      | 修補後重 commit              |
+| commit 範圍＋索引殘影       | commit 後  | 每次收官（尤其 pathspec）  | `lib/verify-commit-scope.sh --head N`    | 範圍錯＝停；殘影自動 reset   |
 
 ---
 
@@ -162,9 +162,11 @@ bash scripts/tools/refresh-data.sh
 **失敗策略**：
 
 - cwd 不在 git toplevel → auto cd（防 worktree vs main repo 混淆）
-- working tree dirty → auto-stash + pop（不再 silent skip pull）
-- git pull 真失敗 → hard abort（人類介入）
-- **平行寫手（babel 等）正在寫工作樹** → `bash scripts/tools/refresh-data.sh --no-sync`（2026-11-22 起沒給旗標也會自己偵測寫手、不落後 origin 時自動走這條）：跳過 stash＋pull，只在本機不落後 origin/main 時放行，落後就 exit 2。groundtruth 印 `ACTOR_BUSY` 時用它；10-03～10-10 四班手拼 runner 跳 Step 1 後收成旗標（v2.4）
+- **Step 1 預設不 stash**（2026-12-19 v2.7 起）：沒給旗標時已同步就不動工作樹；落後且乾淨 → `pull --ff-only`；落後且工作樹有改動 → `merge --ff-only`，git 認為會蓋到本地改動就 exit 2。stash 堆疊與工作樹是所有 session 共用的，預設 stash 會收走別人寫到一半的檔案（10-08～10-22 主樹掛著〈沈伯洋〉兩檔、babel 寫手之外的 session 偵測不到）。每次跑都會印一行「Git sync 路徑：…」，看得出走了哪條
+- `--no-sync`：不落後才放行、落後 exit 2，連 ff 都不做。平行寫手（groundtruth 印 `ACTOR_BUSY`）時用它；10-03～10-10 四班手拼 runner 跳 Step 1 後收成旗標（v2.4）
+- `--sync`：**明講才走**舊的 stash＋`pull --rebase`＋pop。只有確定工作樹的改動全是自己的才用
+- git 同步真失敗 → hard abort（人類介入）
+- 實作與測試：`scripts/tools/lib/refresh-git-sync.sh`、`tests/test_refresh_git_sync.py`
 - 任何資料源失敗 → soft skip，心跳繼續用昨天的 cache
 
 **Step 11（verify dashboard freshness）** 是 2026-05-02 γ-late 加的閘門 — 跑完後檢查每個 `public/api/dashboard-*.json` 都有今天的 mtime；`dashboard-analytics.json` 另驗 `lastUpdated` 的齡（≤ 24h，含時區換算；2026-09-18 起不再跟本機日期字串比對——`lastUpdated` 是 UTC，台北 00:00–08:00 跑的每一輪都會撞「昨天」的假警報，09-08／09-09／09-18 三次確認後改尺），若內容被後段流程覆回舊快照就從 fresh sense cache 當場重生。mtime 只能證明檔案被碰過，不能單獨證明內容新鮮。任何 stale 表示有 generator 漏跑或後段覆寫（REFLEXES #43）。`dashboard-build-perf.json` 另讀 `status`（2026-09-30 起）：GitHub API 偶爾回一頁幾週前的舊 run，generator 自驗最新成功 run 超過 2 天就換查詢重抓，仍舊就寫 `stale-source`，Step 11 把非 `ok` 算進 stale。這之前 08-21／09-02／09-18／09-19／09-30 五次舊內容都以今天的 mtime 過關。
@@ -497,3 +499,5 @@ _v2.4 | 2026-10-10 twmd-data-refresh-am — `refresh-data.sh --no-sync`：平行
 _v2.6 | 2026-11-06 twmd-data-refresh-am — `refresh-data.sh` 第七步：失敗原因是 `prebuild:og` 時，略過它重跑其餘 prebuild。OG 圖只在本機，但 `run-p` 會在它失敗時停掉平行兄弟，連帶 vitals／organism／translations 過期、search／latest／redirects 沒跑。`npm run build` 的 OG 閘門不變。_
 
 _v2.5 | 2026-10-23 data-hub — 告警 §12 `data-hub-stale`：Step 7 的告警產生器讀 `data-hub-check.py --json`，/data 指標過期就掛黃燈、owner 本 routine；新增 §資料台灣指標過期 寫早班的處理方式。觸發：哲宇要過期的指標列進當天告警；舊版 /data 的數字卡兩年沒人動，沒有任何燈亮過。_
+
+_v2.7 | 2026-12-19 immune — `refresh-data.sh` Step 1 預設不再 stash：已同步不動、落後乾淨 `pull --ff-only`、落後有改動 `merge --ff-only`；`--sync` 才走舊的 stash＋pull＋pop。依據甦醒審核 D8 第 1 條（reports/wake-boot-audit-2026-12-19.md），把 11-22 的 babel 寫手偵測再往前推一步：偵測只認 pgrep 那組 pattern，別的 session 與人在主樹的未 commit 改動它看不見。_
