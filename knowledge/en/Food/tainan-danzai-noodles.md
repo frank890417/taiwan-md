@@ -1,14 +1,14 @@
 ---
-title: 'Bánh Mì Dan Zai: How a Noodle Dish Created to Survive the Off-Season Became a Tainan Daily Staple'
-description: 'In 1895, Hong Yutou balanced the livelihood of the fishing off-season on a shoulder pole; over a century later, Dan Zai noodles still preserve the rhythm of Tainan’s port, immigrant, and street food stall life through a small bowl of alkaline noodles, shrimp broth, and minced pork.'
+title: "Danzai Noodles: How a bowl of noodles made to survive the off-season became Tainan's daily staple"
+description: 'In 1895, during the fishing off-season, Hong Yu-tou carried a shoulder pole with noodles to set up a stall in front of Shuixian Temple. The name "Du Xiaoyue" (Surviving the Lean Months) refers to making it through those slow periods; in 1969, Lian Jing-chu recorded this origin in the article "A Brief History of Danzai Noodles" in Tainan Culture magazine using the phrase "it is said." A small bowl of noodles consisting of thin wheat noodles, minced pork, shrimp broth, and cilantro was originally a means of livelihood near ports and temple squares. According to a 2026 Tainan City Government press release, a Singaporean creator once challenged themselves to eat 30 bowls of Danzai noodles at a small park stall; this shop has a history of over 70 years.'
 date: 2026-08-18
 category: 'Food'
 tags:
   [
     'Food',
-    'Dan Zai Noodles',
+    'Danzai Noodles',
     'Tainan',
-    'Street Food',
+    'Snacks',
     'Immigrant Cuisine',
     'Minced Pork',
     'Shrimp Broth',
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'A bowl of danzai noodles at Du Hsiao Yueh (度小月) in Tainan'
+imageAlt: 'A bowl of Danzai noodles from Du Xiaoyue in Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-09T21:26:51+08:00'
+translatedAt: '2026-12-18T12:53:18.217229+00:00'
 ---
 
 # Dan Zai Noodles: How a Noodle Dish Created to Survive the Off-Season Became a Tainan Daily Staple

@@ -1,33 +1,44 @@
 ---
-title: 'Shopping Design: A Magazine That Teaches You to Curate Design, Ultimately Asking You to Judge Itself'
-description: "Launched in 2006 with a white-themed first issue, Shopping Design has spent two decades turning 'design' from an exhibition-bound noun into a daily verb for browsing and selecting goods. What it truly taught Taiwan is that 'discernment' can be cultivated as a skill—and it expanded this skill into an annual Top 100 list, a quarterly magazine, a carnival, and even onto its parent company's single 'magazine publishing + advertising services' license. Thus, this magazine that teaches you to discern ultimately asks you to discern itself."
+title: 'Shopping Design: A Magazine Teaching You the Art of Curated Purchasing, Ultimately Asking You to Distinguish Itself'
+description: 'Launched in December 2006, Shopping Design began with a white-themed inaugural issue, transforming design from an exhibition-based concept into a daily capability for browsing shops, selecting objects, and reading cities. Over twenty years, it has transitioned from a monthly to a quarterly publication, growing to include the Taiwan Design BEST100 annual list, Design Soiree, Style Economy Academy, and the DesignBIZ Fest carnival. Its parent company, Jusi Media, operates both magazine publishing and advertising services. As the print edition reaches its 156th issue in April 2026, this magazine—which teaches readers how to discern—returns the question of self-discernment back to the readers.'
 date: 2026-07-13
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '設計與媒體'
 tags:
-  - 'Design'
-  - 'Shopping Design'
-  - 'Design Curation Magazine'
-  - 'Huang Wei-jung'
-  - 'Li Hui-chen'
-  - 'Lifestyle Media'
-  - 'Business Next Media Group'
-  - 'Media Literacy'
+  [
+    'Design',
+    'Shopping Design',
+    'Design Procurement Magazine',
+    'Huang Wei-jung',
+    'Li Hui-chen',
+    'Lifestyle Media',
+    'Jusi Media Group',
+    'Media Literacy',
+  ]
+subcategory: '設計與媒體'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-07-13
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Culture/Shopping Design.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:ad45b627d00f528f'
-sourceBodyHash: 'sha256:da4269ea46f7ec77'
-translatedAt: '2026-07-15T00:51:51+08:00'
+researchReport: 'reports/research/2026-07/Shopping-Design.md'
+viewpoint_formed: true
+spine_type: '立體群像'
 image: '/article-images/culture/shopping-design-designbiz-2022-banner.jpg'
 imageCredit: 'Shopping Design／DesignBIZ Fest'
 imageLicense: 'Fair use（editorial commentary）'
 imageSource: 'https://designbiz.shoppingdesign.com.tw/2022/'
+rationale:
+  why_this_hook: '創刊號白色 vs 第 100 期「採購白色設計」——同樣的白隔十一年、多出「採購」兩個字＝把品味變成動作＝分辨。溫暖、具象、留懸念（最後要分辨的是它自己），不 bake in gotcha。'
+  whats_excluded: '廖立文暗線進腳註不展開；Podcast 具名集數壓成一句「觸角延伸到聲音」；DesignBIZ 講者名單壓成「一整排品牌高層」、職稱進腳註；母公司董事名單只留「雜誌出版＋廣告服務同一張執照」這個服務論點的證據；設計小聚場次、風格經濟學院併進「機制放大」一句。before 版把這些攤成八個可 shuffle 的獨立面向段，投影後壓成論證的一步。'
+  where_it_hedges: '季刊化寫「2019 年底改版＋第 134 期 2020 年 3 月首刊」雙時點；金鼎寫「第 40 屆（2016）雜誌類個人獎主編獎」不寫「最佳」；黃威融「打開五感、懂得品鑑」出自 is_ads 威士忌業配文、改用他本人 verified 素材，業配文放陰影段當案例並誠實標業配；「軟雜誌誕生的前鋒部隊」只引 6 字、La Vie/PPAPER 2004 用敘述句；詹宏志名言標「李惠貞轉引」；小日子寫「其後未見新刊」；SD 寫「少數走到現在的案例之一」；BEST100 類別數 9/10/11 逐年變、非官方獎；現任總編查無用「主編奕昕、副主編雅筠」。'
+  whos_pushing_back: '對生活風格媒體最合理的質疑：它是否把消費包裝成理想生活。本文不虛構外部負評（查無可承擔 claim 的公共爭議），只做結構提問＋業界自省（副總編包叔平談廣編倫理）＋產業結構（La Vie 同樣自辦獎、與巨思同源詹宏志），不升級為已發生爭議，也不把布迪厄理論寫成有人用它批評 SD。'
+relatedDiary: ['2026-07-13-214351-manual']
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Culture/Shopping Design.md'
+sourceCommitSha: 'a0c20e5cef'
+sourceContentHash: 'sha256:ad45b627d00f528f'
+sourceBodyHash: 'sha256:da4269ea46f7ec77'
+translatedAt: '2026-12-18T14:17:57.004152+00:00'
 ---
 
 > **30-Second Overview:** Launched in 2006, Shopping Design (Design Curation Magazine) has spent two decades turning "design" from a specialized term confined to exhibition halls into a daily practice for browsing stores and selecting objects. What it truly taught Taiwan is that "discernment" can be cultivated as a skill: recognizing the difference between this shade of white and that, and articulating why. It expanded the act of "discerning for you" from a single magazine into an annual Top 100 list, a quarterly publication, and a design carnival; it also expanded it onto its parent company's single "magazine publishing + advertising services" license. Thus, this magazine that teaches you to discern ultimately asks you to discern itself.
