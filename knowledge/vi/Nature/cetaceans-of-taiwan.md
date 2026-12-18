@@ -65,11 +65,11 @@ Theo dữ liệu mắc cạn và khảo sát trên biển qua các năm, vùng b
 
 ### Cá heo mỏ dài (Spinner Dolphin)
 
-**"Vũ công ba lê trên biển"**. Chúng thích nhất là cưỡi sóng trước mũi tàu, có thể nhảy vọt lên khỏi mặt nước và xoay vòng nhiều lần trên không, và là một trong những loài cá heo thường gặp nhất khi ngắm cá voi ở vùng biển phía đông. Cùng với cá heo Risso, chúng nằm trong nhóm được ghi nhận nhiều nhất ngoài khơi Hoa Liên và Đài Đông. Chúng hiếu động và thường xuất hiện thành đàn.
+**"Vũ công ba lê trên biển"**. Chúng thích nhất là cưỡi sóng trước mũi tàu, có thể nhảy vọt lên khỏi mặt nước và xoay vòng nhiều lần trên không, và là một trong những loài cá heo thường gặp nhất khi ngắm cá voi ở vùng biển phía đông. Chúng và cá heo Risso là hai loài được ghi nhận nhiều nhất ngoài khơi Hoa Liên và Đài Đông. Chúng hiếu động và thường xuất hiện thành đàn.
 
 ### Cá heo Risso (Risso's Dolphin)
 
-Loài này còn được gọi là **cá heo xám**. Trên bề mặt cơ thể phủ đầy những vết xước màu trắng (đó là "huân chương" để lại từ các tương tác xã hội), đầu tròn và cùn, thường điềm tĩnh hơn, thích hoạt động ở vùng nước sâu; các cá thể mắc cạn thỉnh thoảng được ghi nhận dọc bờ biển Đài Loan.
+Trong tiếng Hoa, loài này còn có tên **瑞氏海豚**. Trên bề mặt cơ thể phủ đầy những vết xước màu trắng (đó là "huân chương" để lại từ các tương tác xã hội), đầu tròn và cùn, thường điềm tĩnh hơn, thích hoạt động ở vùng nước sâu; các cá thể mắc cạn thỉnh thoảng được ghi nhận dọc bờ biển Đài Loan.
 
 ### Cá nhà táng (Sperm Whale)
 
@@ -85,7 +85,7 @@ Loài này còn được gọi là **cá heo xám**. Trên bề mặt cơ thể 
 
 ### Từ thời hậu chiến đến năm 1981: Thời kỳ săn cá voi
 
-Người Nhật bắt đầu săn cá voi thương mại ở vịnh Nam Loan, Khẩn Đinh, vào năm 1913. Theo Taipei Times, nghề này được nối lại vào năm 1955 sau chiến tranh. Sau đó, hoạt động săn cá voi chuyển đến **vịnh Hương Tiêu** (香蕉灣) ở Bình Đông. Tháng 7 năm 1981, việc săn cá voi bị cấm trước sức ép quốc tế. Phần lớn thịt và dầu cá voi được xuất sang Nhật Bản.[^8]
+Người Nhật bắt đầu săn cá voi thương mại ở vịnh Nam Loan, Khẩn Đinh, vào năm 1913. Theo phần mở đầu bài viết của Taipei Times, nghề này được nối lại vào năm 1955 sau chiến tranh. Sau đó, hoạt động săn cá voi chuyển đến **vịnh Hương Tiêu** (香蕉灣) ở Bình Đông. Tháng 7 năm 1981, việc săn cá voi bị cấm trước sức ép quốc tế. Phần lớn thịt và dầu cá voi được xuất sang Nhật Bản.[^8]
 
 ### 1990: Bước ngoặt của công tác bảo tồn
 

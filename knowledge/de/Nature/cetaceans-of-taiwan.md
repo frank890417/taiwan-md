@@ -65,7 +65,7 @@ Strandungsdaten und Sichtungserhebungen auf See der vergangenen Jahre zeigen: De
 
 ### Ostpazifischer Delfin (Spinner Dolphin)
 
-**Die „Balletttänzer des Meeres"**. Am liebsten reiten sie die Bugwelle; sie springen aus dem Wasser und drehen sich dabei mehrfach in der Luft. Beim Whale Watching im Osten zählen sie zu den häufigsten Delfinen. Vor Hualien und Taitung gehören sie zusammen mit den Rundkopfdelfinen zu den Arten mit den meisten Sichtungen. Sie sind lebhaft und oft in Gruppen unterwegs.
+**Die „Balletttänzer des Meeres"**. Am liebsten reiten sie die Bugwelle; sie springen aus dem Wasser und drehen sich dabei mehrfach in der Luft. Beim Whale Watching im Osten zählen sie zu den häufigsten Delfinen. Vor Hualien und Taitung teilen sie sich mit den Rundkopfdelfinen den Spitzenplatz bei den Sichtungen. Sie sind lebhaft und oft in Gruppen unterwegs.
 
 ### Rundkopfdelfin (Risso's Dolphin)
 
@@ -85,7 +85,7 @@ Auch **Risso-Delfin** genannt. Seine Haut ist von weißen Kratzspuren überzogen
 
 ### Nachkriegszeit bis 1981: die Zeit des Walfangs
 
-Der kommerzielle Walfang in Taiwan begann 1913 unter japanischer Herrschaft in der Nanwan-Bucht bei Kenting. Laut Taipei Times wurde er nach dem Krieg 1955 wieder aufgenommen. Später verlagerte sich der Walfang in die **Bananenbucht** (香蕉灣) im Landkreis Pingtung. Im Juli 1981 wurde der Walfang unter internationalem Druck verboten. Walfleisch und Walöl wurden überwiegend nach Japan ausgeführt.[^8]
+Der kommerzielle Walfang in Taiwan begann 1913 unter japanischer Herrschaft in der Nanwan-Bucht bei Kenting. Laut der Einleitung eines Berichts der Taipei Times wurde er nach dem Krieg 1955 wieder aufgenommen. Später verlagerte sich der Walfang in die **Bananenbucht** (香蕉灣) im Landkreis Pingtung. Im Juli 1981 wurde der Walfang unter internationalem Druck verboten. Walfleisch und Walöl wurden überwiegend nach Japan ausgeführt.[^8]
 
 ### 1990: die Wasserscheide des Artenschutzes
 
