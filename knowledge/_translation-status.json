@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T16:00:40+08:00",
-    "zhCommitHead": "94bcc42e01",
+    "lastUpdated": "2026-12-18T16:14:04+08:00",
+    "zhCommitHead": "67f23fa3c8",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1199,
+        "fresh": 1200,
         "stale": 1,
         "metadata_stale": 104,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ko": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "ru": {
@@ -107702,8 +107702,8 @@
           "sourceContentHash": "sha256:afadd8bd8e43376a",
           "sourceBodyHash": "sha256:ecd76791c3f1c072",
           "translatedAt": "2026-12-18T08:29:30+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "67f23fa3",
+          "translationLastModified": "2026-12-18T16:00:41+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35299,
@@ -107718,7 +107718,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T07:59:32.283225+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 49673,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -165197,7 +165210,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/james-soong.md",
+          "translatedFrom": "People/宋楚瑜.md",
+          "sourceCommitSha": "a56886de09",
+          "sourceContentHash": "sha256:f0deeb7ff8d12862",
+          "sourceBodyHash": "sha256:5b123ee7951385ef",
+          "translatedAt": "2026-12-18T08:29:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 35641,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -215136,8 +215162,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:29:30+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "67f23fa3",
+          "translationLastModified": "2026-12-18T16:00:41+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 38089,
