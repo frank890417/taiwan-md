@@ -1,10 +1,15 @@
 ---
-title: 'The Lin Shuangwen Rebellion: How the Qing Empire Relearned to Govern Taiwan'
-description: 'Beginning in central Taiwan in late 1786, the Lin Shuangwen Rebellion was more than just a localized uprising; it forced the empire to overhaul its policies on ports, militia, and fortifications.'
+title: 'The Lin Shuangwen Rebellion: How the Qing Empire Relearned How to Govern Taiwan'
+description: "In late 1786, Lin Shuangwen from Dali Kui, Changhua, became embroiled in a conflict due to the government's crackdown on the Tiandihui secret society. By early 1787, he had captured the Changhua county seat, with Datian in Nanlu Village responding in support. It took the Qing court over a year of mobilizing troops across the sea before Lin Shuangwen was finally captured in the spring of 1788. Following this event, the Qing Empire changed its governance of Taiwan by opening more northern ferry crossings, implementing the tun-ding (militia) system, and relaxing restrictions on city construction. Meanwhile, the 'Map of the Pacification of Taiwan' depicted the war as an imperial victory, and Jinniang, a woman from the Fengshan indigenous community, went down in history as a female military strategist."
 date: 2026-08-20
 category: 'History'
 tags:
-  ['Lin Shuangwen', 'Qing Dynasty', 'civil rebellion', 'governance of Taiwan']
+  [
+    'Lin Shuangwen',
+    'Qing Dynasty Period',
+    'Civil Uprising',
+    'Taiwan Governance',
+  ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'cc8c43d5f9'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:f71ad61008d61c9c'
 sourceBodyHash: 'sha256:c6270640e6c62260'
-translatedAt: '2026-12-06T05:21:55.361011+00:00'
+translatedAt: '2026-12-18T12:23:03.020476+00:00'
 ---
 
 > **30-Second Overview:** In late 1786, a local conflict in Daliqi, Changhua, escalated into one of the largest civil rebellions during the Qing period in Taiwan. The actions of figures such as Lin Shuangwen, Zhuang Datian, and Jin Niang forced the Qing court to mobilize troops across provinces and subsequently restructured policies regarding ferry ports, _tunding_ (militia), and city fortifications. Rather than treating this merely as "the Qing army suppressing a rebellion," this article investigates how a war fundamentally changed the empire's method of governing Taiwan.

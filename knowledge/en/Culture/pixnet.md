@@ -1,9 +1,9 @@
 ---
-title: 'PIXNET: How a Platform Preserves Taiwanese Daily Life into Public Memory'
-description: 'From a National Chiao Tung University photo album to a Taiwan lifestyle content platform, how does PIXNET continuously negotiate between creator freedom, commercialization, community governance, and digital memory preservation?'
+title: 'Pixnet: How One Platform Preserved the Daily Lives of Taiwanese People as Public Memory'
+description: "Starting from photo-sharing needs on the National Chiao Tung University campus in 2003, PIXNET added blogging in 2004 and became independent in 2006. In 2013, Taipei Times reported it as Taiwan's fifth most visited website, with the platform having accumulated approximately 190 million articles and 230 million photos at that time. After launching an ad revenue sharing program in 2012 and shifting toward interest-based communities in 2018, the platform ended its new-style article service in 2024. Following system restructuring and cloud migration at the end of 2025 which caused functional abnormalities, how to preserve articles, images, and links has become the platform's most difficult challenge."
 date: 2026-08-13
 category: 'Culture'
-tags: ['PIXNET', 'PIXNET', 'Blog', 'Internet Culture', 'Digital Memory']
+tags: ['Pixnet', 'PIXNET', 'Blogging', 'Internet Culture', 'Digital Memory']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-11T17:19:50+08:00'
+translatedAt: '2026-12-18T11:20:10.245523+00:00'
 ---
 
 # PIXNET: How a Platform Preserves Taiwanese Daily Life into Public Memory
