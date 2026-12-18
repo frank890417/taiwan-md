@@ -1,9 +1,9 @@
 ---
-title: 'PIXNET: Một nền tảng đã lưu giữ sinh hoạt thường nhật của người Đài Loan thành ký ức chung'
-description: 'Từ album ảnh trường Đại học Cao Hùng đến nền tảng nội dung đời sống Đài Loan, PIXNET đã liên tục thương lượng giữa sự tự do sáng tạo, tính thương mại hóa, quản trị cộng đồng và việc lưu trữ ký ức số.'
+title: 'PIXNET: Một nền tảng như thế nào biến nhật thường người Taiwan thành ký ức công cộng'
+description: "Năm 2003, PIXNET khởi đầu từ nhu cầu chia sẻ ảnh trong khuôn viên Đại học Giao thông, năm 2004 thêm tính năng blog, năm 2006 độc lập; năm 2013, 'Taipei Times' báo dẫn đây là trang web có lượng truy cập thứ năm tại Taiwan, lúc đó nền tảng tích lũy khoảng 190 triệu bài viết và 230 triệu bức ảnh. Năm 2012 tung ra kế hoạch chia sẻ doanh thu quảng cáo, năm 2018 chuyển hướng cộng đồng sở thích; năm 2024 kết thúc dịch vụ bài viết kiểu mới, cuối năm 2025 tái cấu trúc hệ thống và di chuyển đám mây gây ra sự cố chức năng, việc bảo lưu bài viết, hình ảnh và liên kết trở thành vấn đề nan giải nhất của nền tảng."
 date: 2026-08-13
 category: 'Culture'
-tags: ['PIXNET', 'blog', 'văn hóa mạng', 'ký ức số']
+tags: ['PIXNET', 'PIXNET', 'blog', 'văn hóa mạng', 'ký ức số']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-16T11:57:32+08:00'
+translatedAt: '2026-12-18T12:47:57.588802+00:00'
 ---
 
 # PIXNET: Một nền tảng đã lưu giữ sinh hoạt thường nhật của người Đài Loan thành ký ức chung

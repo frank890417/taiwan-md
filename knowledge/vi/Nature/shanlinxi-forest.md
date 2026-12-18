@@ -1,16 +1,16 @@
 ---
-title: 'Thượng Lâm Tây: Một thác nước, cách biến một khu rừng khai thác thành rừng sinh thái'
-description: 'Từ "xứ dưới sông" ở Chữ Bản (Nạn), vận chuyển gỗ và trận động đất 921, cho đến thác Sông Dương Nham, loài hoa Dương Tiên của Đài Loan và giáo dục tự nhiên, làm thế nào một thung lũng đã học cách sống chung với nước một lần nữa.'
+title: 'Sơn Lâm Khê: Một thác nước đã đưa khu lâm trường khai thác gỗ trở lại thành rừng xanh như thế nào'
+description: 'Sơn Lâm Khê nằm tại trấn Trúc Sơn, huyện Nam Đầu, độ cao khoảng 1.600 đến 1.800 mét, trải dài dọc hai bên bờ suối Gia Tẩu Liêu. Nơi đây từng là một lâm trường khai thác gỗ, việc khai thác đã dừng lại vào năm 1963 và tuyến đường dài khoảng 17 km từ Khê Đầu đến Sơn Lâm Khê được hoàn thành vào năm 1980. Trận động đất 921 năm 1999 đã làm gián đoạn con đường liên kết duy nhất, khiến khu vực này phải tạm ngừng hoạt động cho đến khi mở cửa trở lại vào năm 2003; Trung tâm Giáo dục Tự nhiên được thành lập vào năm 2011 và đạt chứng nhận cơ sở giáo dục môi trường vào năm 2012. Thác Thanh Long có độ cao chênh lệch 116 mét, cùng với đường đi bộ xuyên rừng dài khoảng 1.800 mét.'
 date: 2026-08-15
 category: 'Nature'
 tags:
   [
-    'Thượng Lâm Tây',
-    'Nạn',
-    'Chữ Bản',
-    'rừng',
-    'thác nước',
-    'giáo dục môi trường',
+    'Sơn Lâm Khê',
+    'Nam Đầu',
+    'Trúc Sơn',
+    'Rừng',
+    'Thác nước',
+    'Giáo dục môi trường',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-06T01:45:10.371237+00:00'
+translatedAt: '2026-12-18T12:18:07.828363+00:00'
 ---
 
 ![Thung lũng rừng và cảnh quan Thượng Lâm Tây](/article-images/nature/sun-link-sea-forest-valley.webp)

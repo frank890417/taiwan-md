@@ -1,19 +1,19 @@
 ---
-title: 'Đài Loan có những sở thú nào: Con vật sơ khai nhất không ở Mộc Cách, Cơ sở lớn nhất cũng không chỉ là sở thú'
-description: 'Từ Viên Tử đến cắm trại cơm Hải Sinh, sở thú Đài Loan không phải danh sách điểm đến gia đình, mà là một tuyến đường mà thành phố, du lịch và giáo dục biển biển phát triển cùng nhau.'
+title: 'Các vườn thú tại Đài Loan: Nơi lâu đời nhất không nằm ở Mộc Trạch, nơi lớn nhất cũng không chỉ là một vườn thú'
+description: 'Đài Loan chỉ có ba vườn thú công lập là: Vườn thú Đài Bắc được thành lập năm 1914 tại Viên Sơn và chuyển đến Mộc Trạch vào năm 1986; Vườn thú Tân Trúc thành lập năm 1936 và là nơi lâu đời nhất còn tồn tại tại địa điểm cũ; Thọ Sơn mở cửa trở lại vào năm 2022. Về khu vực tư nhân, Vườn thú Hoành Lục Thôn khởi thân từ Công viên Động vật hoang dã vào năm 1979, và Thế giới Hoàn Nhi (Playland) mở cửa vào năm 1994; về thủy cung, có Thủy cung Hải sinh khai trương năm 2000 và Xpark đặt cạnh ga tàu cao tốc Đào Viên vào năm 2020, Thế giới Đại dương Dã Liễu khai trương năm 1981, còn show diễn cá heo tại Công viên Đại dương Viễn Hùng sẽ kết thúc vào tháng 4 năm 2026.'
 date: 2026-04-25
 category: 'Society'
 tags:
   [
-    'sở thú',
-    'sở thú Đài Bắc',
-    'sở thú Tân Trúc',
-    'sở thú Thọ Sơn',
+    'Vườn thú',
+    'Vườn thú Đài Bắc',
+    'Vườn thú Tân Trúc',
+    'Vườn thú Thọ Sơn',
     'Xpark',
-    'Bảo tàng hải sinh',
-    'Lục Phước Làng',
-    'Hoàn Nghịch Thế Giới',
-    'Công viên biển Viễn Hùng',
+    'Thủy cung Hải sinh',
+    'Hoành Lục Thôn',
+    'Thế giới Hoàn Nhi',
+    'Công viên Đại dương Viễn Hùng',
   ]
 subcategory: '動物與倫理'
 author: 'p3nchan'
@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '497d584ab6'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:71551db4749c3273'
 sourceBodyHash: 'sha256:bdae8f77b941b865'
-translatedAt: '2026-12-05T09:34:44.152193+00:00'
+translatedAt: '2026-12-18T11:48:43.632825+00:00'
 ---
 
 # Đài Loan có những sở thú nào: Con vật sơ khai nhất không ở Mộc Cách, Cơ sở lớn nhất cũng không chỉ là sở thú
