@@ -1,0 +1,355 @@
+{
+  "article": "knowledge/Politics/黨產.md",
+  "arm": "C",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797618182,
+  "t_end": 1797619472,
+  "atoms_total": 169,
+  "atoms_checked": 169,
+  "not_checked": 0,
+  "counts": {
+    "✅": 133,
+    "⚠️": 12,
+    "❌": 9,
+    "🔴": 3,
+    "💬": 12,
+    "👻": 0
+  },
+  "fetches": 60,
+  "findings": [
+    {
+      "line": 3,
+      "sentence": "2016年7月25日，立法院以70票對33票三讀通過黨產條例",
+      "claim": "三讀票數70比33",
+      "verdict": "❌",
+      "correct": "三讀全案表決是在場101人、贊成72、反對29（立法院議事錄）。70比33比3是二讀時「法案名稱」那一次表決（議事錄：在場委員106人，贊成者70人，反對者33人，棄權者3人；fn1、fn11 也都寫明是名稱表決）",
+      "evidence_url": "https://service.taipower.com.tw/lungmen-info/TC/HT/2016年7月29日立法院議事錄.pdf",
+      "evidence_quote": "三讀時，均照二讀文字通過；全案並經在場委員101人，贊成均照二讀條文通過者72人，反對者29人，多數通過；並採記名表決方式",
+      "how": "curl+grep（議事錄PDF）＋腳註fn1、fn11原文比對",
+      "confidence": "高"
+    },
+    {
+      "line": 103,
+      "sentence": "以 70 票同意、33 票反對、3 票棄權三讀通過《政黨及其附隨組織不當取得財產處理條例》",
+      "claim": "三讀票數70/33/3",
+      "verdict": "❌",
+      "correct": "三讀全案表決是在場101人、贊成72、反對29（立法院議事錄）。70比33比3是二讀時「法案名稱」那一次表決（議事錄：在場委員106人，贊成者70人，反對者33人，棄權者3人；fn1、fn11 也都寫明是名稱表決）",
+      "evidence_url": "https://service.taipower.com.tw/lungmen-info/TC/HT/2016年7月29日立法院議事錄.pdf",
+      "evidence_quote": "三讀時，均照二讀文字通過；全案並經在場委員101人，贊成均照二讀條文通過者72人，反對者29人，多數通過；並採記名表決方式",
+      "how": "curl+grep（議事錄PDF）＋fn1、fn11",
+      "confidence": "高"
+    },
+    {
+      "line": 118,
+      "sentence": "2016 | 黨產條例三讀通過 | 70 票對 33 票，黨產會成立",
+      "claim": "時間軸三讀票數70對33",
+      "verdict": "❌",
+      "correct": "三讀全案表決是在場101人、贊成72、反對29（立法院議事錄）。70比33比3是二讀時「法案名稱」那一次表決（議事錄：在場委員106人，贊成者70人，反對者33人，棄權者3人；fn1、fn11 也都寫明是名稱表決）",
+      "evidence_url": "https://service.taipower.com.tw/lungmen-info/TC/HT/2016年7月29日立法院議事錄.pdf",
+      "evidence_quote": "三讀時，均照二讀文字通過；全案並經在場委員101人，贊成均照二讀條文通過者72人，反對者29人，多數通過；並採記名表決方式",
+      "how": "curl+grep（議事錄PDF）",
+      "confidence": "高"
+    },
+    {
+      "line": 3,
+      "sentence": "黨產會第一件處分追徵458筆轉帳撥用土地8.6億元",
+      "claim": "轉帳撥用案是黨產會第一件處分",
+      "verdict": "❌",
+      "correct": "黨產會成立後第一件實質處分不是轉帳撥用案：2016年11月29日已處分命國民黨移轉中投、欣裕台全部股權為國有（fn6 中國時報）。fn2 林峯正說「第一個處分的案件是轉帳撥用案」，與處分日期相反，故信心只給中",
+      "evidence_url": "https://www.chinatimes.com/newspapers/20240126000497-260106",
+      "evidence_quote": "2016年11月29日處分，命國民黨移轉中投及欣裕台公司的全部股權為國有。",
+      "how": "內建瀏覽器 textContent（curl 403）＋Taipei Times 2024-01-28 curl 佐證「The committee in 2016 declared that the two firms were illegally obtained assets」",
+      "confidence": "中"
+    },
+    {
+      "line": 45,
+      "sentence": "2017 年 6 月 14 日，不當黨產處理委員會做出成立後的第一件實質處分。",
+      "claim": "2017-06-14 處分是成立後第一件實質處分",
+      "verdict": "❌",
+      "correct": "黨產會成立後第一件實質處分不是轉帳撥用案：2016年11月29日已處分命國民黨移轉中投、欣裕台全部股權為國有（fn6 中國時報）。fn2 林峯正說「第一個處分的案件是轉帳撥用案」，與處分日期相反，故信心只給中",
+      "evidence_url": "https://www.taipeitimes.com/News/taiwan/archives/2024/01/28/2003812737",
+      "evidence_quote": "The committee in 2016 declared that the two firms were illegally obtained assets, prompting the KMT and executives from the companies to file three separate lawsuits against the decision.",
+      "how": "curl+grep＋fn6 內建瀏覽器",
+      "confidence": "中"
+    },
+    {
+      "line": 51,
+      "sentence": "最高行政法院 2024 年 3 月駁回上訴，全案確定，成為國民黨與黨產會之間第一件敗訴確定的案件。",
+      "claim": "458筆案是國民黨與黨產會間第一件敗訴確定案",
+      "verdict": "❌",
+      "correct": "中投、欣裕台股權案2024年1月25日最高行駁回國民黨上訴確定，早於458筆案（2024年3月）；中投、欣裕台附隨組織認定部分更早在2023年最高行判國民黨敗訴確定。文章照抄 fn4 中央社的「首件」說法，但同篇 L126 自己寫中投案 2024 年 1 月確定",
+      "evidence_url": "https://news.ltn.com.tw/news/politics/breakingnews/4563257",
+      "evidence_quote": "最高行今日駁回，全案確定，中投、欣裕台156億元股權須全部移轉國有。黨產會官員今日受訪表示，此為黨產會成立以來，首件訴訟確定收歸國有的不當黨產案件。",
+      "how": "curl+grep＋fn6 內建瀏覽器（「中投及欣裕台遭黨產會認定為國民黨附隨組織部分，2023年最高行政法院判國民黨敗訴確定」）",
+      "confidence": "中"
+    },
+    {
+      "line": 80,
+      "sentence": "國民黨 1984 年提出法人登記時，名下財產總額登錄 385 億元",
+      "claim": "1984年法人登記、385億",
+      "verdict": "❌",
+      "correct": "國民黨是1994年3月辦理社團法人登記，當時黨產淨值385億元（國民黨立院黨團2016年公布的報告）。fn7 林佳龍論文寫1984，與此不符",
+      "evidence_url": "https://www.storm.mg/article/85900",
+      "evidence_quote": "報告內容指出，1994年3月，國民黨辦理社團法人登記時，黨產淨值為新台幣385億元。",
+      "how": "curl+grep（獨立來源）對照 fn7",
+      "confidence": "中"
+    },
+    {
+      "line": 133,
+      "sentence": "2026 年最高行政法院以黨產會未就顯不相當對價提出具體說明與證據，撤銷處分定讞。",
+      "claim": "舊中央黨部案由最高行政法院撤銷處分",
+      "verdict": "⚠️",
+      "correct": "撤銷處分的是台北高等行政法院更一審（2024年8月26日）；最高行政法院2026年是駁回上訴人黨產會的上訴，撤銷因而定讞。理由部分與最高行新聞稿相符",
+      "evidence_url": "https://news.pts.org.tw/curation/129",
+      "evidence_quote": "台北高等行政法院於今年8月26日更一審改判國民黨勝訴，撤銷黨產會原處分，全案可上訴。",
+      "how": "curl+grep（fn10）＋最高行政法院2026-09-20新聞稿（本院受理上訴人黨產會…舊中國國民黨中央黨部案（113年度上字第695號））",
+      "confidence": "低"
+    },
+    {
+      "line": 83,
+      "sentence": "《財訊》雜誌 1987 年的報導則以六千億黨產稱霸全世界為題",
+      "claim": "1987年財訊報導以「六千億黨產稱霸全世界」為題",
+      "verdict": "⚠️",
+      "correct": "年份與題名對不上的可能性高，但沒找到 1987 年那篇的題名或書目，只能判寫法有疑。依所掛腳註 fn7：1987 年是財訊總編輯梁永煌首次報導黨產結構；「六千億黨產稱霸全世界」是梁永煌、田習如 2000 年出版品的題名。今周刊 2000 年報導亦以財訊出版社《拍賣國民黨》統計的約六千億元總資產為 2000 年前後的說法",
+      "evidence_url": "https://old.cipas.gov.tw/igpa.nat.gov.tw/public/Attachment/782810261071.pdf",
+      "evidence_quote": "關於國民黨黨產的詳細資產結構報告，最早是由《財訊雜誌》總編輯梁永煌於 1987 年於該刊報導提出，詳見《六千億黨產稱霸全世界--國民黨營事業總決算》（梁永煌、田習如，2000）。",
+      "how": "curl+pdftotext+grep；今周刊 businesstoday 200004060009 佐證",
+      "confidence": "中"
+    },
+    {
+      "line": 91,
+      "sentence": "![台北市八德路的中國國民黨中央黨部大樓](/article-images/politics/dang-chan-kmt-headquarters.webp)",
+      "claim": "圖片是八德路的國民黨中央黨部",
+      "verdict": "❌",
+      "correct": "照片是2005年6月17日拍的中山南路11號舊中央黨部大樓（Commons 原描述「中國國民黨中央委員會大樓與國家音樂廳」），國民黨2006年3月售予張榮發基金會、6月12日才遷到八德大樓。這棟正是本文舊中央黨部案的標的，圖說 L93「中國國民黨中央黨部」也會被讀成現址",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:KMT_Headquarters,_Taipei_(cropped).JPG",
+      "evidence_quote": "ImageDescription: 中國國民黨中央委員會大樓與國家音樂廳。DateTimeOriginal: 2005-06-17 15:34",
+      "how": "Commons API extmetadata＋zh維基〈中國國民黨中央黨部〉curl（「2006年3月，國民黨以新台幣23億元將中央黨部大樓售予張榮發基金會作為會址。同年6月12日，遷至臺北市中山區八德大樓」）＋親看圖檔",
+      "confidence": "高"
+    },
+    {
+      "line": 130,
+      "sentence": "救國團被認定為附隨組織，61 筆土地建物與現金移轉國有，訴訟經最高行政法院駁回確定。",
+      "claim": "救國團61筆土地建物與現金已移轉國有且訴訟確定",
+      "verdict": "⚠️",
+      "correct": "附隨組織認定確定為真（聯合報、Focus Taiwan：最高行2026年10月8日駁回救國團上訴；fn2 在09-20已稱勝訴確定，兩個日期互打）。但「61筆移轉國有」寫成已完成過頭：所掛 fn2 說移轉案仍在法院，Focus Taiwan 只寫 ordered transferred，資產是凍結。所掛 fn10 公視2024專題確有「全部移轉國有…2023年1月遭最高行政法院駁回」字面，與較新來源衝突，2023年1月駁回的是哪一件沒查到",
+      "evidence_url": "https://news.ltn.com.tw/news/politics/breakingnews/5580091",
+      "evidence_quote": "救國團部分，林峯正指出，救國團附隨組織案是黨產會勝訴確定，救國團土地及建物移轉案，2023年北高行裁定停止訴訟程序，目前仍在法院中。",
+      "how": "curl+grep（fn2、fn10）＋Focus Taiwan 202610090008、聯合報 9804137 多源比對",
+      "confidence": "中"
+    },
+    {
+      "line": 141,
+      "sentence": "![立法院議場建築外觀，黨產條例在此三讀通過](/article-images/politics/dang-chan-legislative-yuan.webp)",
+      "claim": "圖片是立法院議場外觀、黨產條例在此三讀",
+      "verdict": "❌",
+      "correct": "照片是2013年6月19日立法院內政委員會「兩岸互設辦事機構條例草案」公聽會的會議室內景，不是議場、也不是建築外觀；L143 圖說「2016 年 7 月 25 日黨產條例在此經 67 次表決三讀通過」與 L195 圖片來源「立法院議場」同錯",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:Legislative_Yuan_from_VOA.jpg",
+      "evidence_quote": "ImageDescription: 立法院內政委員會就兩岸互設辦事機構條例草案舉行公聽會。DateTimeOriginal: 2013-06-19 09:58:05",
+      "how": "Commons API extmetadata＋親看圖檔（紅布條「大陸地區處理兩岸人民往來事務機構在臺灣地區設立分支機構條例草案」公聽會）",
+      "confidence": "高"
+    },
+    {
+      "line": 2,
+      "sentence": "黨產：458筆土地只追回8.6億",
+      "claim": "「追回」8.6億",
+      "verdict": "⚠️",
+      "correct": "8.6億是追徵處分金額，不是已追回的錢。國民黨拒繳，行政執行查封法拍只收回一千多萬，2018年遭裁定停止執行；2024年確定後實際收回多少未查到",
+      "evidence_url": "https://www.stories.cipas.gov.tw/transferandallocation",
+      "evidence_quote": "雖然如此，但國民黨沒有打算把這筆錢繳回國庫，並向法院提起訴訟，於是黨產會將案件移送行政執行，查封房子法拍並收回 1 千多萬，",
+      "how": "curl+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 36,
+      "sentence": "推定非黨費、政治獻金、政黨補助金來源的財產為不當取得",
+      "claim": "推定例外項目含「政黨補助金」",
+      "verdict": "⚠️",
+      "correct": "條例第5條的例外是黨費、政治獻金、競選經費之捐贈、競選費用補助金及其孳息；沒有「政黨補助金」，概覽也漏掉競選經費捐贈",
+      "evidence_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030286",
+      "evidence_quote": "除黨費、政治獻金、競選經費之捐贈、競選費用補助金及其孳息外，推定為不當取得之財產。",
+      "how": "curl+grep（全國法規資料庫）",
+      "confidence": "中"
+    },
+    {
+      "line": 104,
+      "sentence": "政黨財產除黨費、政治獻金、政黨補助金、競選經費捐贈及孳息外，推定為不當取得",
+      "claim": "第5條例外項目寫成「政黨補助金」",
+      "verdict": "⚠️",
+      "correct": "法條用語是「競選費用補助金」；「政黨補助金」一詞來自 fn11 Newtalk 的轉述",
+      "evidence_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030286",
+      "evidence_quote": "除黨費、政治獻金、競選經費之捐贈、競選費用補助金及其孳息外，推定為不當取得之財產。",
+      "how": "curl+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 47,
+      "sentence": "一筆 1940 年代的帳面處理，七十年後要在行政法院裡逐筆核對土地登記簿",
+      "claim": "458筆土地是1940年代的帳面處理",
+      "verdict": "⚠️",
+      "correct": "1947年核定的是房屋轉帳；458筆基地是1954年才要求一併轉帳，判決認定國民黨1957至1961年間登記取得。同篇 L45 自己寫「1950 年代」",
+      "evidence_url": "https://news.ltn.com.tw/news/politics/breakingnews/4609553",
+      "evidence_quote": "台北高等行政法院審理後認為，國民黨於1957年至1961年間登記取得458筆土地所有權，過程中並未給付對價給國家",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 75,
+      "sentence": "研究黨產的學者與監察院調查把來源分成幾類",
+      "claim": "來源五分類出自學者與監察院調查",
+      "verdict": "⚠️",
+      "correct": "五分類出自 fn7，作者林佳龍當時是民進黨秘書長，論文是黨務立場的整理，不是監察院調查的分類",
+      "evidence_url": "https://old.cipas.gov.tw/igpa.nat.gov.tw/public/Attachment/782810261071.pdf",
+      "evidence_quote": "作者為美國耶魯大學政治學博士，曾任教於國立中正大學，現任民主進步黨秘書長。",
+      "how": "curl+pdftotext+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 81,
+      "sentence": "黨營事業遍布金融、傳播、營造等行業",
+      "claim": "黨營事業行業別含營造",
+      "verdict": "⚠️",
+      "correct": "fn7 只寫遍布各行各業共94家、多金融票券並偏愛傳播事業；「營造」不在來源",
+      "evidence_url": "https://old.cipas.gov.tw/igpa.nat.gov.tw/public/Attachment/782810261071.pdf",
+      "evidence_quote": "黨營事業遍布各行各業共 94 家",
+      "how": "curl+pdftotext+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 150,
+      "sentence": "婦聯會 387 億元、勞軍捐的定性、美齡樓的移轉，都還在法院裡。",
+      "claim": "美齡樓的移轉仍在法院",
+      "verdict": "⚠️",
+      "correct": "美齡樓已於2021年8月移轉登記為國有；懸而未決的是婦聯會不搬（國產署另提民事訴訟），所掛 fn2、fn8 都寫已移轉",
+      "evidence_url": "https://www.stories.cipas.gov.tw/nwl",
+      "evidence_quote": "美齡樓已於2021年8月移轉登記為國有。",
+      "how": "curl+grep（fn8）＋fn2「美齡樓土地及建物已移轉國有」",
+      "confidence": "中"
+    },
+    {
+      "line": 163,
+      "sentence": "救國團在戒嚴時期隸屬國防部總政治作戰部",
+      "claim": "救國團戒嚴時期隸屬國防部",
+      "verdict": "⚠️",
+      "correct": "救國團1952年成立時隸屬國防部（總政治部），1969年解除隸屬改由教育部輔導；戒嚴到1987年，句子讀起來像整個戒嚴期都隸屬國防部",
+      "evidence_url": "https://udn.com/news/story/6656/9804137",
+      "evidence_quote": "北高行指出，救國團一九六九年間解除與國防部隸屬關係，再於一九八九年間登記為公益社團法人",
+      "how": "curl+grep＋zh維基〈中國青年救國團〉",
+      "confidence": "低"
+    },
+    {
+      "line": 211,
+      "sentence": "[^7]: [國民黨歸還關於黨產的承諾](…782810261071.pdf) — 黨產研究論文整理黨產來源分類與早期估計",
+      "claim": "腳註標題與描述",
+      "verdict": "⚠️",
+      "correct": "PDF 實為林佳龍〈轉型，沒有正義；論國民黨黨產與台灣民主鞏固的挑戰〉，作者時任民進黨秘書長；腳註標題像是把文中「國民黨承諾歸還黨產時間表」一節誤當篇名",
+      "evidence_url": "https://old.cipas.gov.tw/igpa.nat.gov.tw/public/Attachment/782810261071.pdf",
+      "evidence_quote": "「轉型，沒有正義；論國民黨黨產與台灣民主鞏固的挑戰」",
+      "how": "curl+pdftotext",
+      "confidence": "中"
+    },
+    {
+      "line": 71,
+      "sentence": "法院的答案是不能，因為行憲之後黨與國就應分離。",
+      "claim": "法院判決理由是行憲後黨國分離",
+      "verdict": "🔴",
+      "correct": "讀到的判決報導（中央社 fn4、自由時報 2024-03-16）寫的理由是無償取得、非源自黨費等正當收入，依第5條第2項推定不當；「行憲後黨國分離」是黨產會記憶庫 fn5 的論述，沒找到法院採用這句的原文",
+      "evidence_url": "https://news.ltn.com.tw/news/politics/breakingnews/4609553",
+      "evidence_quote": "國民黨是無償取得該458筆土地，亦非源自其收受黨費等一般收入而來，加上未舉證以符合民主法治原則等方式合法取得土地，依黨產條例第5條第2項規定即應推定為不當取得財產。",
+      "how": "curl+grep（未取判決全文）",
+      "confidence": "低"
+    },
+    {
+      "line": 154,
+      "sentence": "法院確認了一件事：1947 年國防最高委員會的核定、1954 年行政院的函復，不能讓國產變成黨產，行憲之後黨與國必須分離。",
+      "claim": "法院確認行憲後黨國必須分離",
+      "verdict": "🔴",
+      "correct": "同 L71：法院理由的出處沒找到，現有判決報導只寫無償取得與推定",
+      "evidence_url": "https://news.ltn.com.tw/news/politics/breakingnews/4609553",
+      "evidence_quote": "最高行政法院認為，黨產會處分於法有據、北高行判決無誤，判國民黨敗訴確定。",
+      "how": "curl+grep（未取判決全文）",
+      "confidence": "低"
+    },
+    {
+      "line": 180,
+      "sentence": "德國處理東德統一社會黨黨產、西班牙與東歐國家處理威權政黨財產，都有特別立法與專責機構的先例，台灣的黨產條例在設計上參考了這些經驗",
+      "claim": "條例設計參考德、西、東歐先例",
+      "verdict": "🔴",
+      "correct": "無腳註。只查到黨產會事後把德國東德經驗列為借鏡的報告，以及 fn13 林峯正談西班牙處理佛朗哥象徵（不是黨產），找不到條例設計參考這些國家的來源",
+      "evidence_url": "https://www.taipeitimes.com/News/front/archives/2023/08/19/2003804959",
+      "evidence_quote": "Taiwan could learn from how Spain has dealt with local governments that refuse to dispose of icons of authoritarian figures, Lin said.",
+      "how": "WebSearch 線索＋curl fn13",
+      "confidence": "低"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 89,
+      "claim": "婦聯會主張勞軍捐是民間捐款",
+      "cited": "[^9] 中央社 2019-03-19",
+      "actually_in": "zh.wikipedia〈中華民國婦女聯合會〉（「婦聯會律師則表示，勞軍捐款是「民間捐款」」）；「慈惠團體」在 [^8]"
+    },
+    {
+      "line": 100,
+      "claim": "2008 年民進黨討黨產公投未通過",
+      "cited": "[^10] 公視專題",
+      "actually_in": "zh.wikipedia〈政黨及其附隨組織不當取得財產處理條例〉"
+    },
+    {
+      "line": 133,
+      "claim": "舊中央黨部案敗訴理由（未就顯不相當對價提出證據）",
+      "cited": "[^2][^10]",
+      "actually_in": "最高行政法院 2026-09-20 新聞稿 judicial.gov.tw cp-1693-1620055；中央社 202609200179"
+    },
+    {
+      "line": 134,
+      "claim": "大孝大樓案理由（並非無償或顯不相當對價取得）",
+      "cited": "[^2][^10]",
+      "actually_in": "最高行政法院 113年度上字第621號判決（2025-01-16）"
+    },
+    {
+      "line": 138,
+      "claim": "最高行回應：不能僅憑轉型正義口號之名行違法裁判之實",
+      "cited": "[^2] 自由時報 5580091",
+      "actually_in": "最高行政法院 2026-09-20 新聞稿；中央社 202609200179"
+    },
+    {
+      "line": 159,
+      "claim": "中廣、中影在脫離控制多年後被認定為附隨組織",
+      "cited": "[^12] 釋字793號新聞稿",
+      "actually_in": "[^2]、[^10]"
+    },
+    {
+      "line": 164,
+      "claim": "黨產會認定國民黨控制救國團至1999年，法院最終支持",
+      "cited": "[^14]（台中市黨部案報導，無救國團內容）",
+      "actually_in": "Focus Taiwan 202610090008；Taipei Times 2026-10-10 2003865729；聯合報 9804137"
+    },
+    {
+      "line": 165,
+      "claim": "救國團稱七十多年公益被污名化、國民黨批司法是橡皮圖章",
+      "cited": "[^14]（台中市黨部案報導）",
+      "actually_in": "Focus Taiwan 202610090008；Taipei Times 2026-10-10 2003865729"
+    },
+    {
+      "line": 168,
+      "claim": "中廣案命移轉13筆土地建物",
+      "cited": "[^10]（只寫追徵已移轉或出售的29筆）",
+      "actually_in": "zh.wikipedia〈不當黨產處理委員會〉"
+    },
+    {
+      "line": 169,
+      "claim": "前董事長趙少康感謝法官還原真相",
+      "cited": "[^10]",
+      "actually_in": "zh.wikipedia〈不當黨產處理委員會〉"
+    },
+    {
+      "line": 175,
+      "claim": "促轉基金由國家發展委員會管理",
+      "cited": "[^3] 央廣",
+      "actually_in": "Taipei Times 2024-01-28 2003812737（The Promoting Transitional Justice Fund, which is managed by the National Development Council）"
+    }
+  ],
+  "rewrite_needed": false,
+  "notes": "做法：FACTCHECK Full Mode。14 條腳註全部 curl（fn6 中國時報 newspapers 路徑回 403，改用內建瀏覽器 document.body.textContent 取到全文，fn7 PDF 用 pdftotext）；另抓約 45 個獨立來源（立法院議事錄 PDF、全國法規資料庫、最高行政法院新聞稿與 113上621 判決、zh 維基五頁、Commons API、自由時報、聯合報、Newtalk、風傳媒、Focus Taiwan、Taipei Times 等）。WebSearch 18 次只拿來找網址，不算進 fetches。9 個 ❌ 其實是 6 個不同的錯：三讀票數（L3、L103、L118 三處同錯）、第一件處分（L3、L45 兩處）、第一件敗訴確定、1984 法人登記、兩張圖的圖說。❌＋👻 = 9 / 157（扣 💬）= 5.7%，未達 10% 退回門檻；但開場鉤子的兩個「第一」都站不住，建議止血時一起改。最花時間的是三讀票數：兩條腳註寫明 70/33/3 是法案名稱表決，維基與三立卻寫成三讀票數，最後靠立法院議事錄（台電網站存的 PDF）定案。H2「立法走了二十四年」判 ✅，依據是風傳媒〈努力24年〉以 1992 年謝長廷提案起算；文章內文沒寫 1992，讀者從內文的 1990、2002 算不出 24。背景發現（不是文章錯誤，但現況描述可能要補）：2026-01-30 立法院三讀修正第4條（曾隸屬於國家者不在此限，溯及施行日），行政院 2026-03 不副署未公布；最高行 2026-10-08 以修正未公布為由駁回救國團上訴，附隨組織認定確定。fn14 報導的台中市黨部案 2026-11 黨產會勝訴確定，文章的勝訴名單沒列。盲區：約 30 個 ✅ 只對到所掛腳註一個來源（114處、85%、227次常會、梅屋敷6.5億、1990 大憲章、1995 聯盟、張清溪5000億、465億、轉帳撥用法規細節等）；已下載檔案補對到的有 5角/381億/6億（維基婦聯會）、6101萬/450筆/8億6488萬（自由時報）、2億3519萬（Newtalk）、黃煌雄報告（風傳媒、法務部文件）、中影9.5億（維基）。458 筆案 2024 年確定後實際收回多少沒查到；🔴 兩筆法院理由找不到 458 筆案判決字號，沒讀判決全文。"
+}

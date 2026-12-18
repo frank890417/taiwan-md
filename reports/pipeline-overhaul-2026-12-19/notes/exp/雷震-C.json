@@ -1,0 +1,364 @@
+{
+  "article": "knowledge/People/雷震.md",
+  "arm": "C",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797615670,
+  "t_end": 1797616991,
+  "atoms_total": 215,
+  "atoms_checked": 215,
+  "not_checked": 0,
+  "counts": {
+    "✅": 160,
+    "⚠️": 15,
+    "❌": 4,
+    "🔴": 2,
+    "💬": 34,
+    "👻": 0
+  },
+  "fetches": 72,
+  "findings": [
+    {
+      "line": 2,
+      "sentence": "雷震：他辦了十一年雜誌，換來十年軍人監獄",
+      "claim": "辦了十一年雜誌",
+      "verdict": "⚠️",
+      "correct": "1949-11-20 到 1960-09-01 是十年又九個多月（文章 L73 自己這樣寫），可寫「近十一年」",
+      "evidence_url": "https://zh.wikipedia.org/w/index.php?title=%E8%87%AA%E7%94%B1%E4%B8%AD%E5%9C%8B_(%E9%9B%9C%E8%AA%8C)&action=raw",
+      "evidence_quote": "至1960年9月1日，共刊出260期，存活十年又九个月",
+      "how": "curl+grep（zh.wikipedia〈自由中國 (雜誌)〉原始碼）＋日期相減",
+      "confidence": "低"
+    },
+    {
+      "line": 3,
+      "sentence": "2019年促轉會撤銷他的有罪判決，距離逮捕已五十九年",
+      "claim": "逮捕到撤銷五十九年",
+      "verdict": "⚠️",
+      "correct": "1960-09-04 到 2019-05-30 是 58 年又近 9 個月，可寫「近五十九年」或「五十多年」",
+      "evidence_url": "https://www.storm.mg/article/1338496",
+      "evidence_quote": "促轉會今天上午發布新聞稿表示，將於下午4時公布最新第四波刑事有罪判決撤銷名單",
+      "how": "curl+grep（fn9，公告日 2019-05-30）＋日期相減",
+      "confidence": "低"
+    },
+    {
+      "line": 36,
+      "sentence": "1949 年他在台北創辦自由中國半月刊，十一年間從擁蔣反共走到批評一黨專政",
+      "claim": "十一年間",
+      "verdict": "⚠️",
+      "correct": "十年又九個月（同 L2）",
+      "evidence_url": "https://zh.wikipedia.org/w/index.php?title=%E8%87%AA%E7%94%B1%E4%B8%AD%E5%9C%8B_(%E9%9B%9C%E8%AA%8C)&action=raw",
+      "evidence_quote": "至1960年9月1日，共刊出260期，存活十年又九个月",
+      "how": "curl+grep＋日期相減",
+      "confidence": "低"
+    },
+    {
+      "line": 41,
+      "sentence": "59 年 | 逮捕到撤銷判決 | 1960 年被捕，2019 年促轉會撤銷",
+      "claim": "tw-stat 59 年",
+      "verdict": "⚠️",
+      "correct": "58 年又近 9 個月（同 L3）",
+      "evidence_url": "https://www.storm.mg/article/1338496",
+      "evidence_quote": "促轉會今天上午發布新聞稿表示，將於下午4時公布最新第四波刑事有罪判決撤銷名單",
+      "how": "curl+grep（fn9）＋日期相減",
+      "confidence": "低"
+    },
+    {
+      "line": 45,
+      "sentence": "1960 年 9 月 1 日，自由中國半月刊第 23 卷第 9 期出刊，社論題目是大江東流擋不住，殷海光執筆",
+      "claim": "〈大江東流擋不住〉刊在第 23 卷第 9 期",
+      "verdict": "❌",
+      "correct": "第 23 卷第 5 期",
+      "evidence_url": "http://ww.w.taiwancenter.com/sdtca/articles/1-09/9.pdf",
+      "evidence_quote": "《自由中國》第23卷第5期發表了由殷海光執筆的社論＜大江東流擋不住＞",
+      "how": "curl+grep（fn5）；另以 curl 取 zh.wikipedia〈雷震事件〉原始碼：「1960年9月1日，《自由中國》第二十三卷第五期刊出殷海光執筆社論〈大江東流擋不住〉」；〈自由中國 (雜誌)〉同寫第二十三卷第五期。期號推算：祝壽專號是第 15 卷第 9 期（1956-11 期，fn5），每卷 12 期、半月一期，往後 92 期正好是 23 卷 5 期＝1960-09-01；23 卷 9 期會落在 1960-11，雜誌已停刊",
+      "confidence": "高"
+    },
+    {
+      "line": 45,
+      "sentence": "三天後，9 月 4 日清晨，警備總部逮捕發行人雷震、編輯傅正、經理馬之驌、會計劉子英",
+      "claim": "逮捕時間是清晨",
+      "verdict": "❌",
+      "correct": "9 月 4 日上午（九時廿九分，木柵寓所）",
+      "evidence_url": "https://tea.ntue.edu.tw/~xiangyang/chiyang/press3.htm",
+      "evidence_quote": "一九六○年九月四日上午九時廿九分，雷震在木柵寓所被捕了",
+      "how": "curl+grep（fn6，Big5 轉碼）；zh.wikipedia〈雷震 (1897年)〉註引王曉漁寫「上午八時剛過一點」，兩個說法都是上午，都不是清晨",
+      "confidence": "中"
+    },
+    {
+      "line": 47,
+      "sentence": "他不是地下反抗者，而是國民黨的資深黨員、做過政務委員的權貴",
+      "claim": "被捕時（1960）身分是國民黨資深黨員",
+      "verdict": "⚠️",
+      "correct": "被捕時已無黨籍（1954 年被註銷黨籍），宜寫「曾是國民黨資深黨員」",
+      "evidence_url": "https://leichencenter.nccu.edu.tw/pages1.php",
+      "evidence_quote": "雷震被註銷國民黨籍（雷震之前即未參加國民黨黨員歸隊登記）",
+      "how": "curl+grep（fn1）；同篇 L69 自己寫 1954 年開除黨籍，前後矛盾",
+      "confidence": "中"
+    },
+    {
+      "line": 55,
+      "sentence": "1926 年京都帝國大學法學部畢業，入研究院研究憲法，隔年返國",
+      "claim": "1927 年才返國",
+      "verdict": "⚠️",
+      "correct": "多數來源寫 1926 年返國（fn4 寫當年冬天、fn5 寫 1926、維基內文寫 1926 年夏回國休養、1927 年 2 月任三中校長）；只有 fn12 書目作者簡介寫「1927 返國任母校浙江省立三中校長」",
+      "evidence_url": "https://www.cmcarchive.org/figures/lei-chen",
+      "evidence_quote": "briefly did graduate research on constitutional law, and returned to China that winter.",
+      "how": "多源比對：curl+grep fn4、fn5（「1926年回到中國」）、fn12（瀏覽器 textContent：「1927 返國任母校浙江省立三中校長」）、zh.wikipedia〈雷震 (1897年)〉（「1926年夏，只唸了一個學期的雷震因為失眠不堪其擾，因此回國修養」）。所掛 [^1] 沒寫返國年、[^4] 寫 1926",
+      "confidence": "中"
+    },
+    {
+      "line": 71,
+      "sentence": "1956 年蔣中正七十壽辰，自由中國推出祝壽專號，胡適寫艾森豪總統的兩個故事，勸蔣中正效法華盛頓、不要連任",
+      "claim": "胡適那篇文章的勸告內容是效法華盛頓、不要連任",
+      "verdict": "❌",
+      "correct": "胡適那篇勸蔣「無智、無能、無為」、不要事必躬親；勸蔣像華盛頓一樣只做兩任的是同期社論〈壽總統蔣公〉",
+      "evidence_url": "http://ww.w.taiwancenter.com/sdtca/articles/1-09/9.pdf",
+      "evidence_quote": "胡適講艾森豪的故事，旨在告訴蔣介石，作為台灣的最高領導人，應該要將主要的時間和精力放在考慮大事方面，不要對下面管得太死，太多，太細。……在社論〈壽總統蔣公〉一文中……社論希望蔣介石能夠像美國的國父喬治華盛頓那樣，只任兩期就不要再任了。",
+      "how": "curl+grep（fn5，pdftotext 斷行已接回）；另 curl zh.wikisource 胡適原文：「还只能奉劝蒋先生要彻底想想“无智，无能，无为”的六字诀。……蒋先生还有近四年的任期，何不从现在起，试试……」，全文沒有勸效法華盛頓或不要連任",
+      "confidence": "高"
+    },
+    {
+      "line": 79,
+      "sentence": "5 月社論我們為什麼迫切需要一個強有力的反對黨，把主張講到最白",
+      "claim": "這篇是自由中國的「社論」",
+      "verdict": "⚠️",
+      "correct": "是雷震署名文章，不是社論；刊出月份來源不一（任育德註為 22 卷 10 期、1960-04-16；fn5 與維基寫 5 月 4 日；fn11 寫 5 月），月份本輪不判",
+      "evidence_url": "https://www.cuhk.edu.hk/ics/21c/media/articles/c183-201911008.pdf",
+      "evidence_quote": "雷震發表〈我們為甚麼迫切需要一個強有力的反對黨〉一文，正式主張「相信民主力量者」在選後組織強有力的反對黨",
+      "how": "curl+pdftotext+grep（任育德，《二十一世紀》2019，註 fr：雷震：〈我們為甚麼迫切需要一個強有力的反對黨〉，《自由中國》，第 22 卷第 10 期）；fn5 也寫「5月4日他發表了」，主詞是雷震",
+      "confidence": "中"
+    },
+    {
+      "line": 81,
+      "sentence": "這次組黨的意義在組合。外省自由派知識分子與本省政治菁英第一次公開合作，跨越省籍的反對聯盟雛形出現",
+      "claim": "1960 組黨是外省自由派與本省菁英第一次公開合作",
+      "verdict": "⚠️",
+      "correct": "1957 年選後檢討會、1958 年中國地方自治研究會已有公開合作；1960 年是第一次組黨層級的結合（fn5 稱「首度破天荒的大結合」）",
+      "evidence_url": "https://leichencenter.nccu.edu.tw/pages1.php",
+      "evidence_quote": "參與李萬居、吳三連、高玉樹等七十八人發起組織「中國地方自治研究會」",
+      "how": "curl+grep（fn1，1958 年條）；fn6：「雷震首次參與選後由李萬居、郭雨新、楊金虎、楊基振、高玉樹、石錫勳與余登發等參選人邀集的選舉檢討會」（1957）",
+      "confidence": "中"
+    },
+    {
+      "line": 85,
+      "sentence": "支持者指出他是當時唯一敢當面說逮捕不當的人",
+      "claim": "「唯一敢當面說逮捕不當」的說法與其出處",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "其他：fn1–fn7（fn7 用網頁存檔）、fn9–fn11、fn13、fn14 的 curl 文字檔 grep「唯一」只命中無關段落；fn8、fn12 用內建瀏覽器 textContent 計數，fn8「唯一」0 筆、fn12 兩筆皆無關（「唯一的遺憾是…回憶錄」與網站雜湊說明）。未具名的「支持者」查無出處。胡適 11/18 當面向蔣說逮捕不當有據（zh.wikipedia〈雷震事件〉），但「唯一」無從判",
+      "confidence": "中"
+    },
+    {
+      "line": 126,
+      "sentence": "判決等了五十九年才撤銷",
+      "claim": "判決到撤銷五十九年",
+      "verdict": "⚠️",
+      "correct": "1960-10-08 判決到 2019-05-30 撤銷是 58 年又近 8 個月",
+      "evidence_url": "https://www.storm.mg/article/1338496",
+      "evidence_quote": "促轉會今天上午發布新聞稿表示，將於下午4時公布最新第四波刑事有罪判決撤銷名單",
+      "how": "curl+grep（fn9）＋日期相減",
+      "confidence": "低"
+    },
+    {
+      "line": 143,
+      "sentence": "雜誌能存活十一年，靠的不只是勇氣，還有對邊界的精確判斷",
+      "claim": "存活十一年",
+      "verdict": "⚠️",
+      "correct": "十年又九個月；與同篇 L73「存活十年又九個月」前後不一",
+      "evidence_url": "https://zh.wikipedia.org/w/index.php?title=%E8%87%AA%E7%94%B1%E4%B8%AD%E5%9C%8B_(%E9%9B%9C%E8%AA%8C)&action=raw",
+      "evidence_quote": "至1960年9月1日，共刊出260期，存活十年又九个月",
+      "how": "curl+grep＋同篇比對",
+      "confidence": "低"
+    },
+    {
+      "line": 147,
+      "sentence": "雷案之後殷海光被監控，退居溫州街小屋，兩人的命運在 1960 年分岔",
+      "claim": "殷海光雷案後才退居溫州街",
+      "verdict": "⚠️",
+      "correct": "殷海光 1956 年春就已住進溫州街台大宿舍，不是雷案後才搬去",
+      "evidence_url": "https://paper.people.com.cn/rmrbhwb/html/2014-02/14/content_1390656.htm",
+      "evidence_quote": "1956年春天殷海光搬进台北温州街台大宿舍后，沿着院子西边挖了一条河。",
+      "how": "curl+grep；zh.wikipedia〈殷海光〉故居地址在溫州街 18 巷 16 弄",
+      "confidence": "中"
+    },
+    {
+      "line": 149,
+      "sentence": "1952 年他公開說自己是不發行的發行人，1953 年後發行人改由雷震擔任",
+      "claim": "1952 年胡適公開說自己是「不發行的發行人」",
+      "verdict": "⚠️",
+      "correct": "1952 年 12 月三週年紀念會致詞，胡適說感到「慚愧」、希望由實際負責的朋友擔任發行人；「不發行的發行人」這個說法查無原文",
+      "evidence_url": "https://www.thenewslens.com/article/155408",
+      "evidence_quote": "1952年12月，胡適在〈《自由中國》雜誌三週年紀念會上致詞〉又坦承感到「慚愧」，期望由實際負責的朋友（指雷震）擔任發行人。",
+      "how": "curl+grep；所掛 [^2][^11] 皆無此事；另兩次搜尋「不發行的發行人」無命中",
+      "confidence": "中"
+    },
+    {
+      "line": 149,
+      "sentence": "1952 年他公開說自己是不發行的發行人，1953 年後發行人改由雷震擔任",
+      "claim": "1953 年後發行人改由雷震擔任",
+      "verdict": "⚠️",
+      "correct": "1953 年初發行人先改為「以雷震為首的編輯委員會」（胡適列名委員），後來才由雷震個人具名（1959 年檔案已稱「發行人雷震」）",
+      "evidence_url": "https://www.thenewslens.com/article/155408",
+      "evidence_quote": "至1953年初，《自由中國》發行人才改為以雷震為首的編輯委員會（胡適列名委員）。",
+      "how": "curl+grep；東吳大學論文 PDF 亦寫胡適「於一九五三年辭去發行人」；雷震研究中心檔案目錄 1959 條「控告《自由中國》發行人雷震案」",
+      "confidence": "低"
+    },
+    {
+      "line": 155,
+      "sentence": "雷震全集 1989 年起由傅正主編推出，共四十三冊",
+      "claim": "雷震全集共四十三冊",
+      "verdict": "❌",
+      "correct": "共 47 冊（桂冠，1989.3–1990.9）",
+      "evidence_url": "https://ci.nii.ac.jp/ncid/BA68318333.json",
+      "evidence_quote": "\"dcterms:extent\": \"47冊\"",
+      "how": "curl+grep（CiNii 全集總書目）；所掛 [^6] 正文寫「計四十三冊之多」，但同文自己引用到「《雷震日記》：最後十年》三冊﹝第四五 ~ 四七冊﹞」，冊號編到 47，43 不可能是總數。CiNii 全集總書目「冊数」欄寫 47 冊，子書目列到第 45–47 冊（最後十年，1990.9 出版），冊號連續看不出缺號；但沒逐冊確認 1–47 每一冊都實際出版，所以信心降為中",
+      "confidence": "中"
+    },
+    {
+      "line": 159,
+      "sentence": "十年監獄期間，宋英獨自支撐家計、探監、奔走",
+      "claim": "宋英獨自支撐家計",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "其他：fn1–fn7、fn9–fn11、fn13、fn14 的 curl 文字檔與 fn8、fn12（瀏覽器 textContent）搜尋「家計」「支撐」皆 0 筆；未找到其他來源",
+      "confidence": "低"
+    },
+    {
+      "line": 167,
+      "sentence": "這些主張在當時被視為激進，後來許多成為現實，報禁解除、政治犯大赦、總統直選",
+      "claim": "總統直選是救亡圖存獻議的主張之一（句意）",
+      "verdict": "⚠️",
+      "correct": "獻議十點是改國名、蔣任滿引退、放棄一黨專政、減軍費、法治、整飭治安機關、解除報禁、簡化機構、廢省或省虛級化、大赦政治犯，沒有總統直選",
+      "evidence_url": "http://ww.w.taiwancenter.com/sdtca/articles/1-09/9.pdf",
+      "evidence_quote": "七：解除報禁。八：簡化機構。九：廢除省，或省級虛級化。十：大赦政治犯。",
+      "how": "curl+grep（fn5）；zh.wikipedia〈救亡圖存獻議〉十點亦無直選",
+      "confidence": "中"
+    },
+    {
+      "line": 180,
+      "sentence": "[^2]: 雷震與 1950 年代台灣政治發展 — 文化部研究專書，雷案判決與平反歷程",
+      "claim": "腳註描述的書名與性質",
+      "verdict": "⚠️",
+      "correct": "檔案實為《雷震晚年與台灣政治─以民主及人權的視角分析》的目次、處長序與緒論（18 頁，國立中正紀念堂管理處 2021 出版），不是《雷震與 1950 年代台灣政治發展》；內容也沒有平反歷程的正文",
+      "evidence_url": "https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjExMi9mMWZlM2Q2ZS1kMDQ2LTQ5MmItYjdkMS04NzUzMmZkYzgyMTEucGRm&n=6Zu36ZyH5pma5bm06IiH5Y%2bw54Gj5pS%2f5rK755uu6YyE5bqP6KuWLnBkZg%3d%3d",
+      "evidence_quote": "本書《雷震晚年與台灣政治─以民主及人權的視角分析》是政治大學臺灣史研究所薛化元教授團隊再次受本處委託執行研究案之最新成果。",
+      "how": "curl+pdftotext+grep；網址參數 n 解碼為「雷震晚年與台灣政治目錄序論.pdf」",
+      "confidence": "高"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 57,
+      "claim": "返國後任浙江省立三中校長",
+      "cited": "[^1][^4]",
+      "actually_in": "[^5]（湖州中學校長）、[^12]、zh.wikipedia〈雷震 (1897年)〉"
+    },
+    {
+      "line": 57,
+      "claim": "結識王世杰",
+      "cited": "[^1][^4]",
+      "actually_in": "[^12]（與時任局長之王世杰結為知己）"
+    },
+    {
+      "line": 57,
+      "claim": "1933 年與胡適等學界人士締交",
+      "cited": "[^1][^4]",
+      "actually_in": "[^12]"
+    },
+    {
+      "line": 59,
+      "claim": "獲二等景星勳章",
+      "cited": "[^1][^4]",
+      "actually_in": "[^12]"
+    },
+    {
+      "line": 65,
+      "claim": "與王世杰等人商議辦刊（王世杰）",
+      "cited": "[^1][^5]",
+      "actually_in": "[^4]、[^11]（[^5] 名單無王世杰）"
+    },
+    {
+      "line": 67,
+      "claim": "1951 年胡適從美國來信聲援",
+      "cited": "[^5]",
+      "actually_in": "非腳註：The News Lens 155408（1951 年 8 月胡適因〈政府不可誘民入罪〉辭發行人銜名）"
+    },
+    {
+      "line": 69,
+      "claim": "1953 年被免除國策顧問",
+      "cited": "[^5]",
+      "actually_in": "[^1]、[^11]"
+    },
+    {
+      "line": 73,
+      "claim": "共刊出 260 期、存活十年又九個月",
+      "cited": "[^1]",
+      "actually_in": "非腳註：zh.wikipedia〈自由中國 (雜誌)〉"
+    },
+    {
+      "line": 79,
+      "claim": "5 月社論〈我們為什麼迫切需要一個強有力的反對黨〉、地方選舉改進座談會",
+      "cited": "[^1][^2]",
+      "actually_in": "[^5]、[^11]"
+    },
+    {
+      "line": 81,
+      "claim": "警總 1958 年成立後開始蒐集材料、1959 年田雨專案起訴假想作業",
+      "cited": "[^4]",
+      "actually_in": "[^12]（兩件都有）、[^11]（1959 田雨專案）"
+    },
+    {
+      "line": 83,
+      "claim": "10 月 3 日辯論終結；當天下午警總高等軍法庭宣判",
+      "cited": "[^2][^3]",
+      "actually_in": "[^11]（只有這一條有，另找不到獨立來源）"
+    },
+    {
+      "line": 83,
+      "claim": "10 月 8 日「上午」蔣召集會議",
+      "cited": "[^2][^3]",
+      "actually_in": "[^5]、[^6]（[^3] 只寫 10 月 8 日）"
+    },
+    {
+      "line": 85,
+      "claim": "監察院組調查小組、1961 年提出糾正",
+      "cited": "[^2][^3]",
+      "actually_in": "[^11]；雷震研究中心檔案目錄（1961/3/28 行政院令國防部「准監察院函糾正雷震叛亂案」）"
+    },
+    {
+      "line": 85,
+      "claim": "胡適在美國發電抗議、返台當面向蔣求情",
+      "cited": "[^2][^3]",
+      "actually_in": "非腳註：zh.wikipedia〈雷震事件〉（9/4 致陳誠電、11/18 見蔣）；雷震研究中心檔案目錄有胡適致陳誠電"
+    },
+    {
+      "line": 102,
+      "claim": "宋英向國防部要求國家賠償被駁回",
+      "cited": "[^6][^7]",
+      "actually_in": "非腳註：zh.wikipedia〈雷震 (1897年)〉（引國史館雷震回憶錄焚毀案頁）"
+    },
+    {
+      "line": 118,
+      "claim": "安葬自由墓園、墓碑自題「自由中國半月刊發行人，中國民主黨籌備委員雷震之墓」",
+      "cited": "[^1][^4]",
+      "actually_in": "[^12]（墓碑文字只有這一條有）"
+    },
+    {
+      "line": 143,
+      "claim": "夏道平、毛子水為編委",
+      "cited": "[^2][^11]",
+      "actually_in": "非腳註：東吳大學論文 PDF（毛子水、杭立武、殷海光、夏道平、張佛泉、雷震為編輯委員）；[^2] 只有傅正為編輯委員"
+    },
+    {
+      "line": 149,
+      "claim": "胡適名字給雜誌保護、多次要求拿掉名字",
+      "cited": "[^2][^11]",
+      "actually_in": "非腳註：The News Lens 155408"
+    }
+  ],
+  "rewrite_needed": false,
+  "notes": "做法：FACTCHECK-PIPELINE Full Mode 的 Phase 2–5（不做 Phase 6、不寫 reports/research/）。14 條腳註全部取得原文：[^1][^3][^4][^5][^6][^9][^10][^11][^13][^14] curl 直接取得；[^2] PDF 用 pdftotext；[^6] 是 Big5 網頁，轉碼後 grep；[^7] curl 回 403（Cloudflare），改抓 web.archive.org 2020 年存檔的 PDF；[^8] curl 回 403，改用內建瀏覽器開頁、取 textContent；[^12] 內容由 JavaScript 產生，改用內建瀏覽器取 textContent。沒有真正失效的連結。\n獨立來源：zh.wikipedia〈雷震 (1897年)〉〈雷震事件〉〈自由中國 (雜誌)〉〈救亡圖存獻議〉〈胡適〉〈殷海光〉原始碼、維基資料 Q6518999（生卒 1897-06-25／1979-03-07）、雷震研究中心年表、傳略與檔案目錄、CiNii、zh.wikisource 胡適原文、The News Lens、東吳大學論文、人民日報海外版。fetches 約 65 次（含 curl、網頁存檔與瀏覽器），另有約 14 次搜尋。國家人權記憶庫、國史館 drnh 存檔頁（Flash，無文字）、監察院 cybsbox（Cloudflare 擋）都沒取到內容。\n判定說明：(1) 享年 81 判 ✅：[^1][^4][^12] 寫 83、[^5] 與維基寫 82，都是虛歲；照維基資料的生卒日算足歲是 81，不是錯。(2) 「十一年」（實為 10 年 9.5 個月，L2、L36、L143）與「五十九年」（逮捕到撤銷 58 年 9 個月、判決到撤銷 58 年 8 個月，L3、L41、L126）各處都判 ⚠️ 低信心：屬四捨五入，不算錯，但 L143「存活十一年」與 L73「存活十年又九個月」同篇不一。(3) 只有彙整站支撐、找不到第二個獨立來源的原子，照所掛腳註判 ✅，但可信度較低：10/3 辯論終結、當天下午宣判、審判程序對被告不利（只有 [^11] twinfo.huhm.cc）、1975 年投書明報反對台獨（只有 [^4] cmcarchive.org）、墓碑文字（只有 [^12]）。[^4][^11] 是無具名作者的英文彙整站，[^5] 是引用維基的彙編 PDF，三者都不宜當主力來源。(4) 來源自己的錯不算文章的錯：[^1] 把祝壽專號記在 1955（實為 1956，文章對）；[^3] 寫宋英 1998 年要求重查（實為 1988，[^6][^7] 可證，文章對）；[^7] 寫雷震 1969 年出獄（實為 1970）；維基〈雷震事件〉說黑皮書手稿交給陳菊，與 [^6] 引金陵序文的郭雨新說法不同，文章用 [^6]，判 ✅。(5) 「隔年返國」判 ⚠️ 不判 ❌：來源互相衝突，[^12] 支持 1927。\n最花時間的地方：腳註描述跟內容對不上（[^2] 掛錯書，正文只有 18 頁的目次與緒論；[^4] 被掛在許多它沒寫的細節上），要逐條找出真正出處（見 citation_mismatch，共 18 筆）。frontmatter 的 rationale 是內部欄位，沒有算進原子。\n重寫判斷：(❌4＋👻0)/(215−💬34)＝2.2%，低於 10% 門檻，不需要退回重寫；照 ❌ 與 ⚠️ 各點修補即可。\n補記：L79 那篇〈我們為什麼迫切需要一個強有力的反對黨〉的刊出日期，來源有三種說法（4/16、5/4、5 月），任育德註的 22 卷 10 期照半月刊推算應是 5/16，本輪只判「社論」這個身分，月份不判。〈雷震全集〉冊數：CiNii 總書目寫 47 冊，[^6] 寫 43 冊，判 ❌ 信心中。"
+}

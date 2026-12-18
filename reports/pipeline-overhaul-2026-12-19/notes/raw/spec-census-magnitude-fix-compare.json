@@ -1,0 +1,164 @@
+{
+  "what": "magnitude-conversion-check.py 修 frontmatter 雜湊誤報：修前修後同一時間、同一份工作樹全庫對跑（12 語各一次，兩版平行）",
+  "head": "868f44a6cdbd06892f43381564c03c2e7dbc2384",
+  "started": "2026-12-19T02:24:33+0800",
+  "ended": "2026-12-19T02:24:42+0800",
+  "knowledge_uncommitted_files_at_run": 4,
+  "old_command": "python3 <HEAD 版 magnitude-conversion-check.py 的副本> --lang <l>",
+  "new_command": "python3 scripts/tools/lang-sync/magnitude-conversion-check.py --lang <l>",
+  "before": {
+    "scanned": 15806,
+    "files": 659,
+    "hits": 2160,
+    "by_lang": {
+      "ar": {
+        "scanned": 1313,
+        "files": 65,
+        "hits": 169
+      },
+      "de": {
+        "scanned": 1323,
+        "files": 64,
+        "hits": 198
+      },
+      "en": {
+        "scanned": 1322,
+        "files": 24,
+        "hits": 49
+      },
+      "es": {
+        "scanned": 1320,
+        "files": 40,
+        "hits": 120
+      },
+      "fr": {
+        "scanned": 1315,
+        "files": 35,
+        "hits": 93
+      },
+      "hi": {
+        "scanned": 1323,
+        "files": 157,
+        "hits": 635
+      },
+      "id": {
+        "scanned": 1321,
+        "files": 71,
+        "hits": 174
+      },
+      "ja": {
+        "scanned": 1310,
+        "files": 5,
+        "hits": 6
+      },
+      "ko": {
+        "scanned": 1309,
+        "files": 5,
+        "hits": 10
+      },
+      "pt": {
+        "scanned": 1324,
+        "files": 51,
+        "hits": 164
+      },
+      "ru": {
+        "scanned": 1308,
+        "files": 23,
+        "hits": 45
+      },
+      "vi": {
+        "scanned": 1318,
+        "files": 119,
+        "hits": 497
+      }
+    }
+  },
+  "after": {
+    "scanned": 15806,
+    "files": 643,
+    "hits": 2144,
+    "by_lang": {
+      "ar": {
+        "scanned": 1313,
+        "files": 64,
+        "hits": 168
+      },
+      "de": {
+        "scanned": 1323,
+        "files": 63,
+        "hits": 197
+      },
+      "en": {
+        "scanned": 1322,
+        "files": 23,
+        "hits": 48
+      },
+      "es": {
+        "scanned": 1320,
+        "files": 39,
+        "hits": 119
+      },
+      "fr": {
+        "scanned": 1315,
+        "files": 34,
+        "hits": 92
+      },
+      "hi": {
+        "scanned": 1323,
+        "files": 156,
+        "hits": 634
+      },
+      "id": {
+        "scanned": 1321,
+        "files": 70,
+        "hits": 173
+      },
+      "ja": {
+        "scanned": 1310,
+        "files": 2,
+        "hits": 3
+      },
+      "ko": {
+        "scanned": 1309,
+        "files": 2,
+        "hits": 7
+      },
+      "pt": {
+        "scanned": 1324,
+        "files": 50,
+        "hits": 163
+      },
+      "ru": {
+        "scanned": 1308,
+        "files": 22,
+        "hits": 44
+      },
+      "vi": {
+        "scanned": 1318,
+        "files": 118,
+        "hits": 496
+      }
+    }
+  },
+  "removed_hits": [
+    "✅雜湊 x1 knowledge/ar/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/de/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/en/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/es/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/fr/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/hi/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/id/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/ja/Economy/tourism-industry.md:22 ｜ sourceBodyHash: 'sha256:668ec588580a9dc2' ｜ L22「588580」= 588,580，中文是 5,885,800（小 10 倍）",
+    "✅雜湊 x1 knowledge/ja/Nature/shanlinxi-forest.md:19 ｜ sourceContentHash: 'sha256:bc1981684ea96389' ｜ L19「1981684」= 1,981,684，中文是 198,168（大 10 倍）",
+    "✅雜湊 x1 knowledge/ja/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/ko/Economy/tourism-industry.md:30 ｜ sourceBodyHash: 'sha256:668ec588580a9dc2' ｜ L30「588580」= 588,580，中文是 5,885,800（小 10 倍）",
+    "✅雜湊 x1 knowledge/ko/Nature/shanlinxi-forest.md:19 ｜ sourceContentHash: 'sha256:bc1981684ea96389' ｜ L19「1981684」= 1,981,684，中文是 198,168（大 10 倍）",
+    "✅雜湊 x1 knowledge/ko/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/pt/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/ru/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）",
+    "✅雜湊 x1 knowledge/vi/People/koxinga.md:30 ｜ sourceBodyHash: 'sha256:fa9994749dd8a224' ｜ L30「9994749」= 9,994,749，中文是 999,475（大 10 倍）"
+  ],
+  "added_hits": [],
+  "removed_all_frontmatter_hash": true,
+  "checked_removed": "16/16（全部逐筆回原檔看那一行）"
+}

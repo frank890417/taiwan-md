@@ -1,0 +1,291 @@
+{
+  "article": "knowledge/People/湯德章.md",
+  "arm": "A",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797615655,
+  "t_end": 1797616467,
+  "atoms_total": 168,
+  "atoms_checked": 165,
+  "not_checked": 3,
+  "counts": {
+    "✅": 139,
+    "⚠️": 9,
+    "❌": 0,
+    "🔴": 1,
+    "💬": 16,
+    "👻": 0
+  },
+  "fetches": 27,
+  "findings": [
+    {
+      "line": 45,
+      "sentence": "紀念敘事稱此舉救下數千名台南菁英與工學院學生，確切人數無從核實，本文標明為紀念說法。",
+      "claim": "紀念敘事的說法是救下「數千名」",
+      "verdict": "⚠️",
+      "correct": "來源寫的是「許多」「眾多」「無數」，14 條腳註與維基都沒有「數千」；文章把一個沒人寫過的數字掛在「紀念敘事」名下（rationale 與正文同）",
+      "evidence_url": "https://web.tainan.gov.tw/tnwcdo/News_Content.aspx?n=26183&s=7725562",
+      "evidence_quote": "為保護臺南菁英，湯德章先生爭取在第一時間將相關資料燒毀，挽救本市眾多社會人士及臺南工學院（成功大學前身）學生。",
+      "how": "curl+grep（11 條腳註原文與維基 grep「數千」0 筆；[^2][^3][^5] curl 403，改用瀏覽器 textContent 計數「數千」0、正對照「湯德章」55／80／29）",
+      "confidence": "中"
+    },
+    {
+      "line": 47,
+      "sentence": "國軍逮捕他時，木牌上寫的是坂井德章，把他標記為日本人。",
+      "claim": "寫著坂井德章的木牌出現在逮捕時",
+      "verdict": "⚠️",
+      "correct": "木牌是 3 月 13 日遊街押赴刑場時插在背上（文章第 73 行自己也這樣寫），不是逮捕時",
+      "evidence_url": "https://www.ftvnews.com.tw/news/detail/2021313W0052",
+      "evidence_quote": "接著他被反綁雙腕、背後插著「坂井德章」的木牌，押上卡車繞行台南市區，再押往民生綠園（現在的湯德章紀念公園）槍決。",
+      "how": "其他（curl 403，內建瀏覽器 document.body.textContent 取原文）",
+      "confidence": "低"
+    },
+    {
+      "line": 53,
+      "sentence": "1926 年考取台南州乙種巡查，進入警察體系，歷任東石郡巡查、開山派出所次席巡查、警部補。",
+      "claim": "警職經歷：東石郡巡查、開山派出所次席巡查（第 118 行同寫「開山派出所次席巡查」）",
+      "verdict": "⚠️",
+      "correct": "所掛 [^1] 紀念協會年表：1927 北港郡勤務巡查、1929 開山町派出所巡查、1931 臺南州警察署次席巡查、1933 起警部補、1934 東石郡警務部巡查部長。維基的寫法與文章相同，兩個來源不一致，文章照維基寫而掛 [^1]",
+      "evidence_url": "https://thng-tik-tsiong.com/tang/",
+      "evidence_quote": "9月26日 湯德章派任「臺南州警察署次席巡查」。",
+      "how": "curl+grep；維基（zh.wikipedia 湯德章 原始碼）作第二說法",
+      "confidence": "低"
+    },
+    {
+      "line": 55,
+      "sentence": "此後他赴日本，以坂井德章之名就讀中央大學法科，1941 年通過高等文官司法科、1943 年通過行政科",
+      "claim": "就讀中央大學法科",
+      "verdict": "⚠️",
+      "correct": "在中央大學法學部是旁聽生，正式入學的是日本大學法學科專門部別科（紀念協會年表與 [^14] 文化部公告一致）；台南市政府 2015 新聞稿 [^7] 與博客來書頁李筱峰序寫中央大學",
+      "evidence_url": "https://thng-tik-tsiong.com/tang/",
+      "evidence_quote": "坂井德章11月通過「專檢」合格，後入學日本大學法學科專門部別科。",
+      "how": "curl+grep；[^14] PDF pdftotext 後 grep 交叉",
+      "confidence": "中"
+    },
+    {
+      "line": 75,
+      "sentence": "槍決後國軍不讓家屬收屍，遺體暴露公園三日，妻子守候在旁，經哀求才准以毛毯覆屍。",
+      "claim": "遺體暴露三日（第 103 行對照表同寫「遺體暴露公園三日」）",
+      "verdict": "⚠️",
+      "correct": "說法不一：文章自己的 [^14] 文化部公告寫暴屍 24 小時後准家屬收埋；[^5] 民視引郭一男回憶寫曝曬三日；所掛 [^3][^9] 都沒寫天數。文章在別處會並列異說，這裡寫成定論",
+      "evidence_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032214/ch05/type3/gov46/num17/Eg.pdf",
+      "evidence_quote": "送臺南市區遊街，後在民生綠園公開槍決，且暴屍示眾 24 小時後，始准家屬收埋。",
+      "how": "curl+pdftotext+grep；[^5] 以瀏覽器 textContent 取原文「任由屍體曝曬三日」",
+      "confidence": "中"
+    },
+    {
+      "line": 77,
+      "sentence": "1992 年 2 月 26 日民生綠園立起他的銅像，1998 年民生綠園改名湯德章紀念公園",
+      "claim": "1992 年 2 月 26 日立銅像（第 85 行時間軸同）",
+      "verdict": "⚠️",
+      "correct": "所掛 [^10][^11] 都沒有；[^1] 紀念協會與 [^2] 上報寫 1998 年改名時設立半身銅像；維基引 1992 年自立晚報寫 2 月 26 日塑像揭幕。兩說衝突，無法定奪",
+      "evidence_url": "https://thng-tik-tsiong.com/tang/",
+      "evidence_quote": "年臺南市政府將民生綠園改名為「湯德章紀念公園」並設立湯德章半身銅像。",
+      "how": "curl+grep；維基作第二說法",
+      "confidence": "低"
+    },
+    {
+      "line": 95,
+      "sentence": "2023 年中正路前段改名湯德章大道，正義與勇氣之路標示設置。",
+      "claim": "2023 年改名湯德章大道（第 139 行「2023 年湯德章大道命名後」同）",
+      "verdict": "⚠️",
+      "correct": "2022 年命名（所掛 [^14] 文化部公告、[^2] 上報、[^6] nippon.com 都寫 2022），2023 年初是更換圓環路牌（[^10]）；正義與勇氣之路標示是 2023 年 4 月",
+      "evidence_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032214/ch05/type3/gov46/num17/Eg.pdf",
+      "evidence_quote": "2022 年再將臺南市中正路前段 170 公尺命名為「湯德章大道」。",
+      "how": "curl+pdftotext+grep；多源比對（fn10「2023年初正式將中正路前段路牌更換」）",
+      "confidence": "中"
+    },
+    {
+      "line": 114,
+      "sentence": "每年 3 月 13 日正義與勇氣紀念日，市政府舉行追思會。",
+      "claim": "追思會由市政府舉行（第 139 行「台南市政府每年 3 月 13 日舉行追思會」同）",
+      "verdict": "⚠️",
+      "correct": "追思會由湯德章紀念協會主辦，市長出席致意（[^10] 2026 年、[^8] 2021 年兩篇一致）",
+      "evidence_url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8802333",
+      "evidence_quote": "今(13)日由臺南市湯德章紀念協會在湯德章紀念公園舉辦追思活動。市長黃偉哲親自出席致意，與台日來賓及各界代表共同緬懷湯德章律師犧牲小我的正義與勇氣。",
+      "how": "curl+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 122,
+      "sentence": "高等文官考試是日本帝國的菁英選拔，台灣人通過司法科者極少。",
+      "claim": "台灣人通過司法科者極少",
+      "verdict": "🔴",
+      "correct": "未知；所掛 [^3][^5] 與其餘腳註、維基都沒有通過人數或比例，只有 Taipei Times 說他個人「defied the odds」",
+      "evidence_url": "https://www.taipeitimes.com/News/feat/archives/2020/05/10/2003736125",
+      "evidence_quote": "As a former Tainan police officer who defied the odds and passed both bar and civil servant exams in Japan, Tang had plenty of promising job offers in Tokyo.",
+      "how": "curl+grep（11 條腳註與維基 grep「極少」0 筆；[^3][^5] 瀏覽器 textContent 計數 0）",
+      "confidence": "中"
+    },
+    {
+      "line": 186,
+      "sentence": "[^9]: [Tang Te-chang Profile](https://oftaiwan.org/taiwan-profiles/tang-te-chang/) — 英文人物頁整理湯德章無罪判決與紀念",
+      "claim": "腳註描述說該頁整理了無罪判決",
+      "verdict": "⚠️",
+      "correct": "該頁沒有提到無罪判決（grep acquit／innocent／not guilty／verdict／court 0 筆），還把公園改名年份寫成 1988；第 75 行無罪判決掛 [^9] 等於沒有出處，實際出處在 [^2][^5][^7]",
+      "evidence_url": "https://oftaiwan.org/taiwan-profiles/tang-te-chang/",
+      "evidence_quote": "Taisho Park was later renamed as the Tang Te-Chang Memorial Park in 1988 to remember his efforts and honor his heroic death.",
+      "how": "curl+grep",
+      "confidence": "高"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 36,
+      "claim": "柔道五段（第 53 行同）",
+      "cited": "[^1][^2]",
+      "actually_in": "zh.wikipedia 湯德章（14 條腳註皆無「五段」）"
+    },
+    {
+      "line": 45,
+      "claim": "3 月 11 日憲警闖入住所逮捕",
+      "cited": "[^2][^3]",
+      "actually_in": "[^5][^14]（[^2] 上報把闖入寫成 3 月 12 日）"
+    },
+    {
+      "line": 47,
+      "claim": "曾用日本名新居德章",
+      "cited": "[^1][^4]",
+      "actually_in": "[^11]"
+    },
+    {
+      "line": 51,
+      "claim": "新居德藏原姓坂井、熊本縣宇土市人、過繼新居家",
+      "cited": "[^1][^5]",
+      "actually_in": "[^7]（原姓坂井）、[^3]（熊本、給新居家當養子、宇土市）、維基"
+    },
+    {
+      "line": 51,
+      "claim": "母親為台南南化人、替人縫紉為生",
+      "cited": "[^1][^5]",
+      "actually_in": "[^2]（南化）、維基（縫紉）；所掛 [^5] 寫母親為鄒族原住民"
+    },
+    {
+      "line": 51,
+      "claim": "與姊姊湯柳被工友背負救出",
+      "cited": "[^1][^5]",
+      "actually_in": "維基（[^1] 只有姊姊湯柳）"
+    },
+    {
+      "line": 53,
+      "claim": "家境貧困、處理糾紛不偏袒日本人（第 118 行同）",
+      "cited": "[^1][^6]／[^5][^6]",
+      "actually_in": "[^4]"
+    },
+    {
+      "line": 55,
+      "claim": "1943 年 9 月向總督府登錄為律師",
+      "cited": "[^5][^6]",
+      "actually_in": "[^1][^14]"
+    },
+    {
+      "line": 61,
+      "claim": "以低收費甚至免費辯護",
+      "cited": "[^1][^7]",
+      "actually_in": "[^5][^14]"
+    },
+    {
+      "line": 61,
+      "claim": "辭職霍亂與不能兼任兩說、公文書面理由",
+      "cited": "[^1][^7]",
+      "actually_in": "維基（引國史館臺灣文獻館檔案）"
+    },
+    {
+      "line": 61,
+      "claim": "曾致函抨擊警察不當行為",
+      "cited": "[^1][^7]",
+      "actually_in": "[^6]"
+    },
+    {
+      "line": 61,
+      "claim": "同年加入中國國民黨",
+      "cited": "[^1][^7]",
+      "actually_in": "維基（1946 年 10 月，引國史館人事調查表）"
+    },
+    {
+      "line": 63,
+      "claim": "3 月 2 日台南群眾解除派出所武裝、市參議會組治安協助組織",
+      "cited": "[^7][^8]",
+      "actually_in": "[^2][^5]、維基"
+    },
+    {
+      "line": 63,
+      "claim": "3 月 6 日台南分會成立",
+      "cited": "[^7][^8]",
+      "actually_in": "[^1][^2][^3]"
+    },
+    {
+      "line": 65,
+      "claim": "改由工學院學生組成治安隊",
+      "cited": "[^1][^8]",
+      "actually_in": "[^2]"
+    },
+    {
+      "line": 65,
+      "claim": "以率領學生占領警察局罪名被捕",
+      "cited": "[^1][^8]",
+      "actually_in": "[^3]"
+    },
+    {
+      "line": 73,
+      "claim": "木牌上寫的是坂井德章",
+      "cited": "[^1][^3]",
+      "actually_in": "[^5]（[^3] 只寫「書寫姓名的木牌」）"
+    },
+    {
+      "line": 75,
+      "claim": "3 月中旬白崇禧來台、移送高等法院、判湯德章無罪",
+      "cited": "[^3][^9]",
+      "actually_in": "[^2][^5][^7]"
+    },
+    {
+      "line": 75,
+      "claim": "哀求後准以毛毯覆屍、妻子守候",
+      "cited": "[^3][^9]",
+      "actually_in": "[^2]（毛氈覆體）、維基（妻子守候）"
+    },
+    {
+      "line": 75,
+      "claim": "行政院二二八事件研究報告：同聲喊冤、贖罪羔羊（第 130 行同）",
+      "cited": "[^3][^9]／[^3][^9]",
+      "actually_in": "維基（引報告頁 326）；14 條腳註皆無"
+    },
+    {
+      "line": 77,
+      "claim": "1998 年改名湯德章紀念公園",
+      "cited": "[^10][^11]",
+      "actually_in": "[^1][^6][^14]"
+    },
+    {
+      "line": 93,
+      "claim": "1968 年由其子售予他人、提報暫定古蹟",
+      "cited": "[^12][^13]",
+      "actually_in": "[^14]（暫定古蹟另見 [^4]）"
+    },
+    {
+      "line": 93,
+      "claim": "審議認為大幅增改建、紀念協會尊重審議結果",
+      "cited": "[^12][^13]",
+      "actually_in": "維基（增改建）、[^8]（尊重審議）"
+    },
+    {
+      "line": 95,
+      "claim": "正義與勇氣之路標示設置",
+      "cited": "[^11][^14]",
+      "actually_in": "[^10]"
+    },
+    {
+      "line": 126,
+      "claim": "人民自由保障委員會是民間組織",
+      "cited": "[^6][^7]",
+      "actually_in": "[^2][^3]"
+    },
+    {
+      "line": 128,
+      "claim": "黨證字號有紀錄",
+      "cited": "[^1][^8]",
+      "actually_in": "維基（隆字第○六五七五號，引張若彤 2022）"
+    }
+  ],
+  "rewrite_needed": false,
+  "notes": "【做法】A 組照 FACTCHECK-PIPELINE Phase 1–4。Phase 1：判 A 級（真人、二二八）；研究檔硬門檻依守則跳過（守則禁止開 reports/research），查核結果不落 research 檔。Phase 2：全篇逐行抽 168 個原子（含標題、description、30 秒概覽、tw-stat、時間軸、對照表、圖說、腳註描述），表在 scratchpad tang-A/atoms.tsv，計數由腳本算出；同一錯誤在兩處出現的（三日、1992、2023、市政府追思會、次席巡查）併成一個原子，另一行寫在 claim 裡。Phase 3–4：14 條腳註全部 curl；[^2] 上報、[^3] 博客來、[^5] 民視回 403（Cloudflare），改用內建瀏覽器開頁取 document.body.textContent，判否定式前先用「湯德章」當正對照（55／80／29 筆）。[^14] 是 PDF，pdftotext 後 grep。沒有跑獨立的 Phase 5 交叉一致性掃描（守則只要 1–4），讀來源時撞到的矛盾當一般 Phase 4 判定處理。\n【第二來源】中文維基百科〈湯德章〉原始碼當第二說法，用來核對腳註沒寫到的細節（柔道五段、國民黨黨證、辭職兩說、工友救出、行政院研究報告引文、1992 銅像、增改建）；只靠維基支持的判 ✅ 並記一筆腳註掛錯，維基單獨不拿來判 ❌。另外額外試了二二八基金會頁（404）、taiwantt 頁與網頁存檔（存檔服務 503）、關鍵評論網一篇、兩次網路搜尋（只當線索、不當證據），這些超出 A 組平常做法，對判定沒有新增證據。\n【Phase 3 四維度】[^1] Y/Y/Y/部分（生平年表細，與文章職歷、中央大學、銅像年份有出入）；[^2] curl 403→瀏覽器可讀/Y/Y/部分（把憲警闖入寫成 3 月 12 日、刑求寫成整整 2 天）；[^3] curl 403→瀏覽器可讀/Y/Y/Y（李筱峰序支持罪名、刑求一夜、拒跪）；[^4] Y/Y/描述「紀念公園由來」略寬（只提市府以公園紀念他）/Y；[^5] curl 403→瀏覽器可讀/Y/Y/Y（母親寫鄒族原住民，與文章南化說不同，文章已標異說）；[^6] Y/Y/Y/Y；[^7] Y/Y/Y（實為中西區區公所轉載 2015 市政新聞）/Y；[^8] Y/Y/Y/部分（不含國民黨黨籍與治安組細節）；[^9] Y/Y/N（描述說整理無罪判決，頁面沒有；改名年份寫 1988）/N；[^10] Y/Y/Y/Y；[^11] Y/Y/Y/Y；[^12] Y/Y/Y/Y；[^13] Y/Y/Y/Y；[^14] Y/Y/Y（文化部公告刊於行政院公報）/Y。\n【結果】0 個 ❌、0 個 👻；退回門檻（❌＋👻）/（已查 165 − 💬 16）＝0%，不需重寫。主要問題是兩類：一是來源彼此打架而文章沒標異說（三日 vs 24 小時、1992 vs 1998 銅像、中央大學 vs 日本大學、職歷）；二是腳註掛錯很普遍，26 筆，其中 9 筆的事實只在維基、14 條腳註都沒有。未查 3 個：圖說的授權與提供者（沒開 Commons 頁）、「台南沒有發生大規模武裝衝突」、「銅像面對街道」。\n【花時間的地方】三條 Cloudflare 擋 curl 的腳註、以及把每個細節回頭對所掛腳註而不是對任何來源。scratchpad 根目錄的共用 h2t.py 中途被別的分身覆寫，之後改用 tang-A/ 裡自己的版本，前面 13 份腳註文字檔是覆寫前產生的。\n【fetches 計法】curl 19 次（14 腳註＋維基原始碼＋二二八基金會＋taiwantt 原址與存檔＋關鍵評論網）＋內建瀏覽器開頁 6 次（上報、民視、博客來各 2 次）＋網路搜尋 2 次＝27。\n【其他】依 BRIEF 不找別的審查角色；工作中呼叫 advisor 一次，只問做法（計數、證據規則、補洞），判定沒有交給它複查。"
+}

@@ -1,0 +1,48 @@
+二二八：12 篇譯文找不到認得出來的寫法（zh 正文提到次數）
+  knowledge/ko/History/first-steam-locomotive-tengyun.md  ×3
+  knowledge/ko/History/taipei-air-raid-1945.md  ×6
+  knowledge/ko/Nature/malayan-night-heron.md  ×1
+  knowledge/ko/People/qiu-fengjia.md  ×4
+  knowledge/es/Geography/taoyuan-city.md  ×1
+  knowledge/vi/Food/military-dependents-village-cuisine.md  ×1
+  knowledge/vi/Geography/taoyuan-city.md  ×1
+  knowledge/vi/Geography/yongkang-street.md  ×2
+  knowledge/ru/Culture/taiwanese-identity.md  ×1
+  knowledge/ru/Geography/yongkang-street.md  ×2
+  knowledge/ru/Nature/malayan-night-heron.md  ×1
+  knowledge/de/Culture/taiwanese-identity.md  ×1
+二二八：6 篇譯文有已確認的錯形式
+  knowledge/ko/History/first-steam-locomotive-tengyun.md  ['이얼바']
+  knowledge/ko/People/qiu-fengjia.md  ['이얼바']
+  knowledge/vi/Geography/taoyuan-city.md  ['Hai Hai Ba']
+  knowledge/ru/Culture/taiwanese-identity.md  ['22 февраля']
+  knowledge/ru/Geography/yongkang-street.md  ['22 февраля']
+  knowledge/de/People/chen-yi.md  ['22. März']
+九二一：0 篇譯文找不到認得出來的寫法（zh 正文提到次數）
+九二一：0 篇譯文有已確認的錯形式
+八八風災：5 篇譯文找不到認得出來的寫法（zh 正文提到次數）
+  knowledge/fr/Culture/taiwan-character-of-the-year.md  ×1
+  knowledge/vi/Culture/taiwan-character-of-the-year.md  ×1
+  knowledge/hi/Culture/taiwan-character-of-the-year.md  ×1
+  knowledge/ar/Culture/taiwan-character-of-the-year.md  ×1
+  knowledge/ru/Food/taiwan-banquet-culture.md  ×2
+八八風災：0 篇譯文有已確認的錯形式
+八二三：7 篇譯文找不到認得出來的寫法（zh 正文提到次數）
+  knowledge/ko/Geography/taitung-county.md  ×1
+  knowledge/es/Culture/taiwan-street-art-and-graffiti-culture.md  ×1
+  knowledge/id/Geography/taitung-county.md  ×1
+  knowledge/hi/Art/alien-art-centre.md  ×1
+  knowledge/ru/Culture/taiwan-street-art-and-graffiti-culture.md  ×1
+  knowledge/ru/People/monaneng.md  ×1
+  knowledge/de/Culture/taiwan-street-art-and-graffiti-culture.md  ×1
+八二三：4 篇譯文有已確認的錯形式
+  knowledge/ko/Geography/taitung-county.md  ['팔이삼']
+  knowledge/vi/Culture/taiwan-street-art-and-graffiti-culture.md  ['Bát Nhị Tam']
+  knowledge/vi/Geography/keelung-city.md  ['Bát Nhị Tam']
+  knowledge/vi/History/823-artillery-bombardment.md  ['Bát Nhị Tam']
+三一九：1 篇譯文找不到認得出來的寫法（zh 正文提到次數）
+  knowledge/hi/History/red-shirt-movement-and-chen-shui-bian-cases.md  ×2
+三一九：0 篇譯文有已確認的錯形式
+六四：1 篇譯文找不到認得出來的寫法（zh 正文提到次數）
+  knowledge/hi/Culture/renjian-magazine.md  ×1
+六四：0 篇譯文有已確認的錯形式

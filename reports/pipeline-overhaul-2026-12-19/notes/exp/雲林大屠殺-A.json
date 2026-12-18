@@ -1,0 +1,315 @@
+{
+  "article": "knowledge/History/雲林大屠殺.md",
+  "arm": "A",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797617112,
+  "t_end": 1797617863,
+  "atoms_total": 134,
+  "atoms_checked": 129,
+  "not_checked": 5,
+  "counts": {
+    "✅": 82,
+    "⚠️": 13,
+    "❌": 6,
+    "🔴": 3,
+    "💬": 25,
+    "👻": 0
+  },
+  "fetches": 31,
+  "findings": [
+    {
+      "line": 47,
+      "sentence": "梅坑人簡義是最早上山的首領之一，庵古坑的柯鐵那年 20 歲，人稱鐵虎。（L119 又寫「柯鐵就是庵古坑人」）",
+      "claim": "柯鐵是庵古坑人",
+      "verdict": "❌",
+      "correct": "柯鐵的父親柯錢是打貓東堡崁頭厝庄（今古坑鄉永光村）人，日治舊戶籍簿可證；各說裡有梅仔坑、甲仙、嘉義、溫盧庄、鐵國山，沒有庵古坑（庵古坑是今古坑村）",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "佐證古坑鄉戶政事務所提供的日治舊戶籍簿，確認柯鐵父親柯錢為打貓東堡崁頭厝庄（今古坑永光村）人。",
+      "how": "curl+grep（張素玢〈檔案‧文獻與歷史記憶：雲林事件在古坑〉，[^3] 論文列為參考文獻；維基〈柯鐵〉同作崁頭厝）",
+      "confidence": "中"
+    },
+    {
+      "line": 57,
+      "sentence": "6 月 30 日凌晨，抗日軍四面攻擊斗六街雲林支廳，松村力主堅守，支廳一度危急，直到 7 月 13 日大批部隊增援才解圍。",
+      "claim": "支廳守住、7 月 13 日援軍解圍",
+      "verdict": "❌",
+      "correct": "軍方堅持撤離，支廳行政與警察人員全部撤出斗六，斗六一度落入抗日軍手中；7 月 13 日是日軍動員大軍重新奪回斗六，不是解圍",
+      "evidence_url": "https://www.th.gov.tw/EpaperSend/113/104/",
+      "evidence_quote": "松村支廳長和守備隊協商力主堅守，但軍方人員並無鬥志，堅主撤離，事態如此，支廳人員包括行政人員、警察人員也不得不撤退。一直到7月13日，日軍才動員大批部隊取得斗六地方的控制權。",
+      "how": "curl+grep（[^2] 也寫 Tieguoshan struck back, capturing Douliu … Matsumura and Sato fled）",
+      "confidence": "高"
+    },
+    {
+      "line": 78,
+      "sentence": "張素玢研究雲林事件在古坑的檔案與歷史記憶，指出事件在地方社會留下長期創傷，庵古坑等村落的記憶與官方紀錄之間有巨大落差。（L119 同旨：「指出兩者在事件規模的描述上有落差，記憶放大了傷亡，檔案縮小了責任」）",
+      "claim": "張素玢指出地方記憶與官方紀錄有巨大落差、記憶放大傷亡",
+      "verdict": "❌",
+      "correct": "張素玢的結論相反：古坑耆老的歷史記憶與史料對照「有相當高的真實性」，碑碣與地方文書補上官方檔案沒有的資料；論文沒有「記憶放大了傷亡」的說法",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "4.古坑地區的耆老未稱反日份子為「土匪」，也沒有將柯鐵加以神話，在地民眾的歷史記憶與史料參照，有相當高的真實性。",
+      "how": "curl+grep（張素玢論文全文 grep「創傷」「放大」「誇大」皆 0 筆；文章掛的 [^3] 只在註腳列出張素玢的篇名，沒有談她的結論）",
+      "confidence": "高"
+    },
+    {
+      "line": 98,
+      "sentence": "1902 年 5 月 25 日上午 9 點，斗六、林杞埔、崁頭厝、土庫、他里霧、下湖口六處同時舉行歸順典禮。",
+      "claim": "六處歸順式場包括土庫、下湖口",
+      "verdict": "❌",
+      "correct": "六處式場是斗六、林圯埔、崁頭厝、西螺、他里霧、內林；土庫、下湖口是支廳名（兩位支廳長被召集準備），不是式場",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "1902年5月25日雲林地區在斗六、林圯埔、崁頭厝、西螺、他里霧支廳和內林派出所舉行的歸順式大掃蕩",
+      "how": "curl+grep，兩源一致：張素玢論文註 76；[^7] 引《警察沿革誌》頁457「決定斗六、林圯埔、崁頭厝、西螺、他里霧、內林的6個地方為式場」。文章所掛 [^6] 與無出處的維基〈歸順會場事變〉寫土庫、下湖口",
+      "confidence": "中"
+    },
+    {
+      "line": 135,
+      "sentence": "松村雄之進的討伐選擇繞過山區、燒平原村莊，戰術上是切斷義軍的糧食與情報來源，實際上把戰爭擴大到平民。",
+      "claim": "討伐繞過山區",
+      "verdict": "❌",
+      "correct": "日軍 6 月 18 日起先攻大坪頂，抗日軍已先撤離，撲空後才分向各庄掃蕩；不是繞過山區",
+      "evidence_url": "https://www.th.gov.tw/EpaperSend/113/104/",
+      "evidence_quote": "日方軍隊從18日起進行討伐，先攻大坪頂，熟悉地理情況的地方反抗部隊已事先撤離，日方部隊竟分向各庄進行掃蕩",
+      "how": "curl+grep（[^2] 亦寫 launched another attack on Dapingding on June 17 … Retreating from Dapingding, the troops torched residences）",
+      "confidence": "中"
+    },
+    {
+      "line": 145,
+      "sentence": "雲林大屠殺的檔案主要保存在日本。總督府的公文、軍方的報告、高野孟矩的書信，都在日本的檔案館與圖書館。",
+      "claim": "總督府公文都在日本",
+      "verdict": "❌",
+      "correct": "臺灣總督府公文類纂（含松村懲戒案）典藏於南投的國史館臺灣文獻館；[^1] 本身就是文獻館以館藏檔案寫的介紹",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "「雲林地方土匪討伐ニ關シ松村〔雄之進〕雲林支廳長懲戒處分ノ件」（1896-08-01），〈明治二十九年臺灣總督府公文類纂永久保存追加第三卷〉，《臺灣總督府檔案．總督府公文類纂》，國史館臺灣文獻館，典藏號：00000117004。",
+      "how": "curl+grep（[^3] 書目亦列「南投：國史館臺灣文獻館藏」）",
+      "confidence": "高"
+    },
+    {
+      "line": 47,
+      "sentence": "1896 年 6 月 14 日，簡義在山上設案祭告天地，立年號天運，旗上寫奉清征倭，自稱九千歲，把大坪頂改名鐵國山（時間軸 L102 同寫 6 月 14 日）",
+      "claim": "鐵國山立號日期 6 月 14 日",
+      "verdict": "⚠️",
+      "correct": "說法不一：張素玢與台北時報都把祭告天地、立天運元年放在 6 月 17 日小坪頂之役（或 18 日佐藤大隊被夾擊）之後；維基〈鐵國山〉引陳小沖作 6 月 14 日，維基〈簡義〉又作 1896 年 2 月。6 月 14 日同時是中村道明遇伏那天",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "反之，民軍連破來襲的日軍後，士氣大振，柯鐵和其下被稱為十七大王的部眾，推曾在黑旗軍髦下的簡義為首，祭告天地起事，將明治29年訂為「天運元年」",
+      "how": "curl+grep，多源比對（張素玢、[^2]、維基三頁）",
+      "confidence": "中"
+    },
+    {
+      "line": 57,
+      "sentence": "6 月 17 日日軍進攻小坪頂遇伏，中村益名中尉被活捉凌遲至死",
+      "claim": "中尉名字「中村益名」",
+      "verdict": "⚠️",
+      "correct": "張素玢論文作「中村益明」；維基引同一篇論文卻寫「益名」，可能是轉抄誤字",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "日軍進入小坪頂以後就遭伏兵，日軍中尉中村益明被活抓凌遲而死，懸屍山麓",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 63,
+      "sentence": "第一種說法來自台灣高等法院院長高野孟矩，他事後親自調查……他的數字是親自查證的最低限度（L129 又寫「親自到雲林查證」）",
+      "claim": "高野孟矩親自到雲林調查查證",
+      "verdict": "⚠️",
+      "correct": "來源只寫高野向首相松方正義等人投訴、提出〈關於臺灣施政之意見書〉；沒有一個來源寫他親赴雲林調查，「親自查證的最低限度」是寫法過頭",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "當時的臺灣總督府法院判官及高等法院院長高野孟矩，向總理大臣松方正義等中央政府高官投訴臺灣總督府各種虐政，並提出〈關於臺灣施政之意見書〉，指陳雲林事件原因",
+      "how": "curl+grep（[^2] 只寫 wrote to then-prime minister；[^8] 的 documented minimum 講的是 1895 年竹越的數字，不是高野；只有 [^6] 寫「事後親自調查」）",
+      "confidence": "中"
+    },
+    {
+      "line": 65,
+      "sentence": "第二種說法是許介鱗的研究，6000 人遇害，這個數字被台灣日本綜合研究所的研究引用，成為學界常見的估計。",
+      "claim": "6000 人出自許介鱗、被台灣日本綜合研究所引用",
+      "verdict": "⚠️",
+      "correct": "維基寫「台灣日本綜合研究所指出有6000人遇害」，出處是許介鱗〈日本武士道揭謎〉（《日本綜合情報》第5期）；許介鱗就是該所的人，「被引用」把關係寫反。[^7] 則把 6000 掛在總督府《陸軍幕僚歷史草案》與《警察沿革誌》，數字源頭不清",
+      "evidence_url": "https://zh.wikipedia.org/wiki/雲林大屠殺",
+      "evidence_quote": "至於犧牲人數，台灣日本綜合研究所指出有6000人遇害",
+      "how": "維基資料（raw）＋[^7] curl+grep「殘殺民眾6000人[16]」",
+      "confidence": "低"
+    },
+    {
+      "line": 65,
+      "sentence": "第三種是隨軍的今村平藏在《蠻煙瘴雨日誌》裡寫的一萬餘人（圖表來源列同名）",
+      "claim": "日記書名與一萬餘人出自日記",
+      "verdict": "⚠️",
+      "correct": "書名是〈蠻煙瘴雨日記〉（劉枝萬譯，《南投文獻叢輯》第2輯，1954）。張素玢引的日記原文寫「無數生靈」，沒有一萬；[^8] 把 10,000 歸給《雲林縣志稿》，維基也以《雲林縣誌稿》為出處",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "今村平藏手稿，劉枝萬譯，〈蠻煙瘴雨日記〉，《南投文獻叢輯》第2輯（南投：南投縣文獻委員會，1954年），頁177。",
+      "how": "curl+grep（張素玢論文；[^8]「10,000 (Yunlin county gazetteer draft)」）",
+      "confidence": "中"
+    },
+    {
+      "line": 65,
+      "sentence": "第四種是地方史家劉枝萬推估的三萬餘人，依據地方記憶與人口推算，口徑最寬。",
+      "claim": "三萬餘人是劉枝萬依地方記憶與人口推算",
+      "verdict": "⚠️",
+      "correct": "維基寫「近人劉枝萬推估約三萬餘眾」但掛的出處是尹章義〈日本人屠殺了多少無辜的台灣人？(三)〉，[^8] 直接寫 30,000 (Yin Chang-yi)；「依據地方記憶與人口推算」在所有腳註與維基都查無",
+      "evidence_url": "https://www.humanconflict.app/events/japanese-conquest-of-taiwan-1895-1896.html",
+      "evidence_quote": "estimates for the Yunlin massacre range from Takano's contemporary 'over 300' to 6,000 (Hsu Chieh-lin), 10,000 (Yunlin county gazetteer draft) and 30,000 (Yin Chang-yi)",
+      "how": "curl+grep，多源比對（[^8]、維基 raw）",
+      "confidence": "低"
+    },
+    {
+      "line": 78,
+      "sentence": "中研院台灣史研究期刊的論文指出……屠殺的國際壓力是政策轉向的直接原因。",
+      "claim": "國際壓力是招降政策轉向的直接原因",
+      "verdict": "⚠️",
+      "correct": "論文把救恤金、軍法會議、支廳長免職歸為回應英國壓力的善後，並說「相較於」這些，總督府更迫切的是另立新的土匪對策；沒有說國際壓力是政策轉向的直接原因",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvnJVVyS2MdWlogiaeeEXLv_ARLR3Fzmohy__EbMYkAk&imgType=Bn5sH4BGpJw=&key=tKLk70P_Pd6JQx_e1znZNpU-XsSEym9KuitO4RZ0ihkeVVU9OyINO4qBZJhLTxWd&xmlId=0008704646",
+      "evidence_quote": "在英國的強烈壓力下，作為善後措施，明治天皇下賜5萬圓救恤金，聯隊相關人員接受軍法會議審理，雲林支廳長則被處以懲戒免職。……對總督府而言，更為迫切的課題是如何擬定並施行一種新的「土匪」對策，而不只是單純的討伐。",
+      "how": "curl+pdftotext+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 82,
+      "sentence": "台北時報專欄指出，中國郵報當時的報導寫道，日軍為了消滅反抗者，抓不到人就燒村殺人。",
+      "claim": "「中國郵報」與前句《德臣西報》是兩份報紙",
+      "verdict": "⚠️",
+      "correct": "China Mail 的中文名就是《德臣西報》，這是同一份報紙 7 月 4 日的同一則報導，寫成兩個名字讀起來像兩家媒體",
+      "evidence_url": "https://www.taipeitimes.com/News/feat/archives/2026/06/21/2003859459",
+      "evidence_quote": "On July 4, the China Mail reported that the campaign aimed to wipe out the rebels, but “failing to catch them they burned down dozens of villages and butchered the inoffensive inhabitants.”",
+      "how": "curl+grep",
+      "confidence": "高"
+    },
+    {
+      "line": 98,
+      "sentence": "到場的 266 人是各地放下武器的首領與部屬……當場死亡 265 人，唯一活下來的是提早離席的簡水壽",
+      "claim": "266 人到場、265 人死亡",
+      "verdict": "⚠️",
+      "correct": "人數說法不一：[^7] 引《警察沿革誌》作約張大猷以下 265 名（各式場 60 餘、63、38、30、24、39 人）；[^4] 作 more than 250；266/265 只見於 [^6] 與無出處的維基頁",
+      "evidence_url": "http://www.buddhanet.idv.tw/aspboard/dispbbs.asp?boardID=12&ID=46907&page=30",
+      "evidence_quote": "約張大猷以下265名抗日分子，聲言分別在6 處舉行歸順式",
+      "how": "curl+grep（[^7] 原網址加 :443 會回 400，改用 http 去掉埠號抓到）",
+      "confidence": "低"
+    },
+    {
+      "line": 111,
+      "sentence": "張素玢的研究指出，古坑地方的歷史記憶與檔案文獻之間，需要學者長期田野才能接合。",
+      "claim": "張素玢的結論是記憶與檔案需要長期田野才能接合",
+      "verdict": "⚠️",
+      "correct": "張素玢的結論是耆老記憶與史料對照有相當高的真實性，另提醒歷史記憶已有斷層、中青世代不識柯鐵；「需要長期田野才能接合」不是她的論點",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "有關雲林事件的歷史記憶已經有所斷層，許多中青世代不識柯鐵為何人，雲林事件為何事。",
+      "how": "curl+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 115,
+      "sentence": "1896 年 6 月的四天，雲林的村莊在火裡消失，斗六街與石龜溪庄受害最重。",
+      "claim": "斗六街與石龜溪庄受害最重",
+      "verdict": "⚠️",
+      "correct": "依《雲林沿革史》受害最重是庵古坑 505 戶；斗六街 396 戶最多是《警察沿革誌》的說法（維基另作斗六街與石龜溪庄）。本文 L40、L45、L55、L119 都寫庵古坑最慘，同篇自相矛盾",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "根據《雲林沿革史》所記，遭焚燒最多的民屋為庵古坑505戶，而非《臺灣總督府警察沿革誌（二）》敘述的斗六街396戶。",
+      "how": "curl+grep，多源比對（張素玢、[^2]、維基）",
+      "confidence": "中"
+    },
+    {
+      "line": 121,
+      "sentence": "斗六是縣治，石龜溪是斗南的里名，庵古坑是古坑鄉的村落。",
+      "claim": "石龜溪是斗南的里名",
+      "verdict": "⚠️",
+      "correct": "今地名是斗南鎮石龜里，不是石龜溪里",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "石龜溪庄／斗南鎮石龜里",
+      "how": "curl+grep（張素玢表 1）",
+      "confidence": "中"
+    },
+    {
+      "line": 137,
+      "sentence": "高野孟矩的調查記下大量強暴案例，今村平藏的日誌寫到村民獻酒求饒被殺。",
+      "claim": "獻酒求饒被殺出自今村平藏日誌",
+      "verdict": "⚠️",
+      "correct": "這段在張素玢論文註 28 的出處是洪棄生《瀛海偕亡記》頁28；[^2] 把它放在 Chang writes 那一段，不是今村日記",
+      "evidence_url": "https://web.archive.org/web/20241204094804/https://www.th.gov.tw/new_site/05publish/03publishquery/02journal/01download.php?COLLECNUM=401072104",
+      "evidence_quote": "村人畏懼日軍，總理村民殺雞宰豬，備酒肆迎接，軍隊卻將庄民綑綁槍殺還放火焚屋，幾使庵古坑庄滅庄",
+      "how": "curl+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 43,
+      "sentence": "來源：國史館台灣文獻館，台北時報英文專欄，監察院檔案研究",
+      "claim": "數據來源之一是「監察院檔案研究」",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "（10 條腳註頁與張素玢論文 grep「監察院」皆 0 筆；正對照「雲林」在中文頁皆有命中）",
+      "how": "curl+grep 全部腳註頁；未做全網搜尋，所以不判 👻",
+      "confidence": "中"
+    },
+    {
+      "line": 119,
+      "sentence": "地方記憶裡，庵古坑的老人講起 1896 年的火，會提到祖先躲進甘蔗園、婦女跳井、屍體無人收埋的片段。",
+      "claim": "耆老口述：躲甘蔗園、婦女跳井、屍體無人收埋",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "（10 條腳註頁與張素玢的口述史論文 grep「甘蔗」「跳井」皆 0 筆；張素玢記錄的庵古坑口述是殺雞宰豬備酒迎接、校地撿到骨骸等）",
+      "how": "curl+grep 全部腳註頁＋張素玢論文",
+      "confidence": "中"
+    },
+    {
+      "line": 123,
+      "sentence": "戶籍資料顯示，1896 年前後雲林一帶的人口變化異常，許多家庭的戶長欄位在那幾年更換，這是屠殺留下的行政痕跡。",
+      "claim": "戶籍資料顯示 1896 年前後戶長欄位大量更換",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "（10 條腳註頁與張素玢論文 grep「戶長」皆 0 筆；「戶籍」只出現在張素玢用舊戶籍簿確認簡義、柯鐵籍貫處）",
+      "how": "curl+grep 全部腳註頁＋張素玢論文；另存疑：日治戶口調查簿約 1905 年後才建立，1896 年前後的戶長異動可能根本無簿可查（未取證，只當線索）",
+      "confidence": "中"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 47,
+      "claim": "1895 年 8 月八卦山之役、簡義梅坑人、6 月 14 日祭告天地、九千歲、一千餘人",
+      "cited": "[^2][^3]",
+      "actually_in": "[^6]（一千餘人另見 [^7]；八卦山三個月後之戰見 [^4]）"
+    },
+    {
+      "line": 49,
+      "claim": "中村道明率二十餘人進窺大坪頂、今村平藏以兵員短少又不諳地形勸阻",
+      "cited": "[^2][^4]",
+      "actually_in": "[^9]（亦見維基、張素玢；[^2] 只有中村受傷自盡）"
+    },
+    {
+      "line": 57,
+      "claim": "6 月 17 日小坪頂遇伏、中村中尉被活捉凌遲、電告請求增兵",
+      "cited": "[^1][^4]",
+      "actually_in": "[^2]（another Lieutenant Nakamura was captured, tortured to death）、張素玢論文"
+    },
+    {
+      "line": 65,
+      "claim": "許介鱗 6000、今村平藏一萬餘、劉枝萬三萬餘四說具名",
+      "cited": "[^4]",
+      "actually_in": "[^6]、[^8]（[^4] 只寫 the death toll varies from 700 to tens of thousands）"
+    },
+    {
+      "line": 82,
+      "claim": "7 月 4 日《德臣西報》報導燒毀數十村莊、屠殺無害居民",
+      "cited": "[^7][^8]",
+      "actually_in": "[^2]（[^7] 寫的是香港 Daily Press，[^8] 沒有日期）"
+    },
+    {
+      "line": 82,
+      "claim": "英日通商航海條約 1894 年簽訂、1899 年生效",
+      "cited": "[^2]",
+      "actually_in": "[^6]"
+    },
+    {
+      "line": 94,
+      "claim": "廢雲林改稱斗六",
+      "cited": "[^3][^6]",
+      "actually_in": "[^6]、[^9]（[^3] 沒有）"
+    },
+    {
+      "line": 96,
+      "claim": "柯鐵 1899 年 3 月 23 日歸順、未繳械留 600 挺槍三萬發子彈、1900 年 2 月 9 日病死 24 歲",
+      "cited": "[^10][^11][^3]",
+      "actually_in": "[^6]（[^10][^11] 只講六輕；[^3] 只支持簡義 1898 年身亡）"
+    }
+  ],
+  "rewrite_needed": false,
+  "notes": "做法：照 FACTCHECK-PIPELINE Phase 1-4。判為 A 級（約 6000 字、History 敏感題材），Phase 2 全列原子：事實原子 109 個（同一錯誤在多處重複的合併成一個，如柯鐵庵古坑 L47/L119、高野親自調查 L63/L129），另 💬 25 句。A 級「必有 research 檔」閘門依實驗守則跳過（不准開也不准寫 reports/research/）。未查 5 個：首圖攝影者與授權、二二八紀念日與紀念館、斗六是縣治、戰後恢復雲林縣名、沒有國家紀念日。退回門檻：(❌6＋👻0)/(129−25)=5.8%，未過 10%，所以 rewrite_needed=false；但〈庵古坑與石龜溪，地方記憶的保存〉一節的三個論點（張素玢結論、甘蔗園跳井口述、戶籍戶長異動）一個都站不住，這一節實際上需要重寫。Phase 3 四維度：[^1] Y/Y/Y/大致支持（4947、撤職全對；但它寫支廳撤離，文章寫成解圍）；[^2] Y/Y/Y/支持多數；[^3] Y/Y/⚠️描述寫「含張素玢論古坑地方記憶」，實際只在註腳列篇名/部分支持；[^4] Y/Y/Y/被掛在四說具名那句但沒有這些名字；[^5] 不存在（編號跳號）；[^6] Y/Y/Y/支持，但它是無出處的二手整理頁，文章 L45-49、L94-98 幾乎逐句照它寫，連它的錯（土庫、下湖口）一起帶進來；[^7] 原網址 http://…:443 回 400（http 打到 https 埠），去掉 :443 可讀，內容是 BBS 轉貼講義但有引《警察沿革誌》頁碼，反而是式場地名的關鍵證據；[^8] Y/Y/Y/部分支持（它的三萬掛尹章義、一萬掛縣志稿，跟文章具名不同）；[^9] Y/Y/Y/支持（痞客邦轉貼國史館電子報與維基）；[^10][^11] Y/Y/Y/只支持六輕一句，卻被掛在柯鐵歸順那段。最花時間也最有收穫的一步：用維基外部連結找到張素玢〈檔案‧文獻與歷史記憶：雲林事件在古坑〉全文（原網址 404，改抓 web.archive.org 存檔 PDF）。它一次定奪了柯鐵籍貫、庵古坑 505 戶 vs 斗六街 396 戶、日記書名、獻酒出處、式場地名、記憶可信度六件事。pdftotext 的 -layout 輸出有斷行與重複行，grep 前先去掉空白；英文腳註頁（[^2][^4][^8]）用羅馬拼音比對。日記書名查 NDL 目錄沒有結果，最後由張素玢論文註腳定案。另見但未列為錯誤：來源之間燒毀戶數不一（[^1][^2] 55 庄 4,947 戶；[^3] 新田論文 4,295 戶；《警察沿革誌》3,899 戶；維基 56 庄 4,925 戶），文章採 4,947 並寫明官方撫慰金紀錄，站得住；屠殺日期 19-22 日與 20-23 日兩說，文章 rationale 已註明。fetches 31 次＝腳註 10＋[^7] 重抓 2＋維基 raw 11＋NDL 5＋Google 1（無結果）＋張素玢論文 2。"
+}

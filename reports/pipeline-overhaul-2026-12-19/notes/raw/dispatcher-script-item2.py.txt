@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Item 2: deploy.yml runs in last 7 days. Read-only (git log / rev-list only).
+Usage: item2.py <runs.json> <repo>
+"""
+import json, sys, subprocess, statistics, collections, datetime as dt, re
+
+runs = json.load(open(sys.argv[1]))
+repo = sys.argv[2]
+TZ = dt.timezone(dt.timedelta(hours=8))
+P = lambda s: dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+BATCH = re.compile(r'babel: (en|ja|ko|es|fr|vi|id|pt|hi|ar|ru|de) 批次')
+
+runs.sort(key=lambda r: r['createdAt'])
+for r in runs:
+    r['day'] = P(r['createdAt']).astimezone(TZ).strftime('%Y-%m-%d')
+    r['dur'] = (P(r['updatedAt']) - P(r['startedAt'])).total_seconds() / 60 if r.get('startedAt') else None
+
+print('# runs fetched:', len(runs), 'first createdAt', runs[0]['createdAt'], 'last', runs[-1]['createdAt'])
+print('# events:', collections.Counter(r['event'] for r in runs))
+print('# conclusions:', collections.Counter((r['status'], r['conclusion']) for r in runs))
+print()
+print('day | runs | success | cancelled | failure | other | median min (success) | median min (cancelled)')
+for day in sorted({r['day'] for r in runs}):
+    rs = [r for r in runs if r['day'] == day]
+    c = collections.Counter(r['conclusion'] for r in rs)
+    sd = [r['dur'] for r in rs if r['conclusion'] == 'success' and r['dur'] is not None]
+    cd = [r['dur'] for r in rs if r['conclusion'] == 'cancelled' and r['dur'] is not None]
+    other = len(rs) - c['success'] - c['cancelled'] - c['failure']
+    print(f"{day} | {len(rs)} | {c['success']} | {c['cancelled']} | {c['failure']} | {other} | "
+          f"{statistics.median(sd):.1f} | {statistics.median(cd):.1f}" if sd and cd else
+          f"{day} | {len(rs)} | {c['success']} | {c['cancelled']} | {c['failure']} | {other} | "
+          f"{(statistics.median(sd) if sd else float('nan')):.1f} | {(statistics.median(cd) if cd else float('nan')):.1f}")
+c = collections.Counter(r['conclusion'] for r in runs)
+sd = [r['dur'] for r in runs if r['conclusion'] == 'success' and r['dur'] is not None]
+cd = [r['dur'] for r in runs if r['conclusion'] == 'cancelled' and r['dur'] is not None]
+print(f"TOTAL | {len(runs)} | {c['success']} | {c['cancelled']} | {c['failure']} | "
+      f"median success {statistics.median(sd):.1f} min (p90 {sorted(sd)[int(len(sd)*0.9)]:.1f}) | median cancelled {statistics.median(cd):.1f} min")
+print(f"cancelled ratio = {c['cancelled']}/{len(runs)} = {c['cancelled']/len(runs):.1%}")
+print()
+
+# push ranges: previous push-run headSha .. this headSha
+push = [r for r in runs if r['event'] == 'push']
+def commits_between(a, b):
+    out = subprocess.run(['git', '-C', repo, 'log', '--format=%H\x1f%P\x1f%s', f'{a}..{b}'],
+                         capture_output=True, text=True)
+    if out.returncode != 0:
+        return None
+    rows = []
+    for l in out.stdout.splitlines():
+        h, p, s = l.split('\x1f', 2)
+        rows.append((h, len(p.split()) > 1, s))
+    return rows
+
+cls = collections.Counter()
+cls_by_concl = collections.Counter()
+detail = []
+for i, r in enumerate(push):
+    if i == 0:
+        cls['(first run in window, range unknown)'] += 1
+        continue
+    rows = commits_between(push[i - 1]['headSha'], r['headSha'])
+    if rows is None:
+        cls['(range not resolvable)'] += 1
+        continue
+    nm = [x for x in rows if not x[1]]
+    if not rows:
+        k = 'empty range (same sha re-run)'
+    elif nm and all(BATCH.search(x[2]) for x in nm) and all(not x[1] for x in rows):
+        k = 'pure dispatcher batches (no merges)'
+    elif nm and all(BATCH.search(x[2]) for x in nm):
+        k = 'dispatcher batches + merge commit(s) only'
+    elif any(BATCH.search(x[2]) for x in nm):
+        k = 'mixed: batches + other commits'
+    else:
+        k = 'no dispatcher batch'
+    cls[k] += 1
+    cls_by_concl[(k, r['conclusion'])] += 1
+    detail.append((r['createdAt'], r['databaseId'], r['conclusion'], k, len(rows), sum(bool(BATCH.search(x[2])) for x in rows)))
+print('# push-triggered runs classified by the commits in their push range (prev run headSha..this headSha)')
+for k, v in cls.most_common():
+    print(f'  {k}: {v}')
+print('# by conclusion')
+for (k, cc), v in sorted(cls_by_concl.items()):
+    print(f'  {k} / {cc}: {v}')
+print()
+print('# range sizes: commits per push range (median / max)')
+sizes = [d[4] for d in detail]
+print('  median', statistics.median(sizes), 'max', max(sizes))
+print('# pushes per day (push-event runs)')
+for day, n in sorted(collections.Counter(r['day'] for r in push).items()):
+    print(' ', day, n)
+print()
+print('# per-run detail: createdAt runId conclusion class commits batches dur_min')
+for d, r in zip(detail, push[1:]):
+    print(' ', d[0], d[1], d[2], '|', d[3], '| commits', d[4], 'batches', d[5], '| dur', f"{r['dur']:.1f}" if r['dur'] else '-')

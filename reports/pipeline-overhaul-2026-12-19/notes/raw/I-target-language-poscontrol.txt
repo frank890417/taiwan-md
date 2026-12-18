@@ -1,0 +1,3 @@
+## 正控制：把 en 譯文（knowledge/en/Food/taiwanese-street-food.md 的副本）當成 de 判（REPO 改成 / 只為了讓 relative_to 不炸）；再把一份真 de 譯文當 de 判
+真 de: ok de
+en 當 de: fail en 

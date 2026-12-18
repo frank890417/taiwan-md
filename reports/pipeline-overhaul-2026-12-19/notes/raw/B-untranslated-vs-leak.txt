@@ -1,0 +1,17 @@
+## untranslated-line 命中檔直接餵產線閘門 cjk-leak-check（確認 untranslated-line ∩ leak = 0 不是解析誤差）
+檔：knowledge/ar/Lifestyle/tra-mingri-express.md
+
+0/1 files flagged for zh leakage
+exit=0
+檔：knowledge/de/Geography/hsinchu-county.md
+
+0/1 files flagged for zh leakage
+exit=0
+檔：knowledge/fr/Music/chthonic.md
+
+0/1 files flagged for zh leakage
+exit=0
+檔：knowledge/id/History/great-recall-movement-2024.md
+
+0/1 files flagged for zh leakage
+exit=0

@@ -1,0 +1,18 @@
+## orphan-translation-check.sh（寫死只掃 ja/ko/es，對照 _translations.json）
+
+🌐 orphan-translation-check v1.0 — 翻譯檔孤兒偵測
+   掃描: ja ko es
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━���━━━━━━━━━
+📊 總計: 3924 個翻譯檔
+   ✅ 有映���: 3924
+   ⚠️  孤兒（��映射）: 0
+   🔴 重複（同 ZH 多檔）: 0
+   🔗 EN→ZH 鏈斷裂: 2
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━��━━━━
+
+🔗 EN→ZH 鏈斷裂（有映射但缺 EN 對應，JA/KO route 無法生成）:
+   • ja/People/james-soong.md → People/宋楚瑜.md (no EN→ZH)
+   • ko/People/james-soong.md → People/宋楚瑜.md (no EN→ZH)
+
+exit=0

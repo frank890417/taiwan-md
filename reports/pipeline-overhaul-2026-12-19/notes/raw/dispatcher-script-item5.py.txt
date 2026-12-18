@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Item 5/8 proxy: fail-memo.json delta over the window + passes per language/worker from batch commits.
+Usage: item5.py <repo> <since-iso>
+Read-only: git show / git log only.
+"""
+import sys, subprocess, json, re, collections, statistics
+
+repo, since = sys.argv[1], sys.argv[2]
+LANGS = ['en', 'ja', 'ko', 'es', 'fr', 'vi', 'id', 'pt', 'hi', 'ar', 'ru', 'de']
+B = re.compile(r'babel: (en|ja|ko|es|fr|vi|id|pt|hi|ar|ru|de) 批次 \d+ 篇（unified dispatcher, worker=([^，）]+)')
+TR = re.compile(r'^knowledge/(%s)/.+\.md$' % '|'.join(LANGS))
+
+def git(*a):
+    return subprocess.run(['git', '-C', repo, *a], capture_output=True, text=True, check=True).stdout
+
+base = git('log', 'origin/main', f'--until={since}', '-1', '--format=%H %ci', '--', 'reports/babel/fail-memo.json').split()
+base_sha = base[0]
+head = git('log', 'origin/main', '-1', '--format=%H %ci', '--', 'reports/babel/fail-memo.json').split()
+old = json.loads(git('show', f'{base_sha}:reports/babel/fail-memo.json'))
+new = json.loads(git('show', f'origin/main:reports/babel/fail-memo.json'))
+print(f'# fail-memo baseline: {base_sha[:10]} ({" ".join(base[1:3])})  → origin/main last change {head[0][:10]} ({" ".join(head[1:3])})')
+print(f'# keys: baseline {len(old)}, now {len(new)}; keys that decreased (should be 0): {sum(1 for k in new if new[k] < old.get(k, 0))}; keys dropped: {sum(1 for k in old if k not in new)}')
+delta = {k: new[k] - old.get(k, 0) for k in new if new[k] - old.get(k, 0) > 0}
+print(f'# total recorded non-capacity failures in window (sum of increments): {sum(delta.values())} over {len(delta)} lang:article keys')
+print()
+
+# passes per lang from batch commits; worker attribution exact only for single-worker batches
+out = git('log', 'origin/main', f'--since={since}', '--format=\x1e%s', '--name-status', '--no-renames')
+passes = collections.Counter(); single = collections.Counter(); mixed = collections.Counter(); batches = collections.Counter()
+for blk in out.split('\x1e')[1:]:
+    subj, _, rest = blk.partition('\n')
+    m = B.search(subj)
+    if not m:
+        continue
+    lang, workers = m.group(1), m.group(2)
+    n = sum(1 for l in rest.splitlines() if l.strip() and TR.match(l.split('\t')[-1]))
+    passes[lang] += n
+    batches[(lang, workers)] += 1
+    if '+' in workers:
+        mixed[(lang, workers)] += n
+    else:
+        single[(lang, workers)] += n
+
+print('lang | committed translation files (passes landed) | failures recorded (fail-memo Δ) | keys failed | keys with Δ≥5 | keys with Δ≥8 | landed/(landed+fail)')
+for lang in LANGS:
+    ks = {k: v for k, v in delta.items() if k.startswith(lang + ':')}
+    f = sum(ks.values()); p = passes[lang]
+    print(f'{lang} | {p} | {f} | {len(ks)} | {sum(1 for v in ks.values() if v >= 5)} | {sum(1 for v in ks.values() if v >= 8)} | {p/(p+f):.0%}' if p + f else f'{lang} | 0 | 0 | 0 | 0 | 0 | -')
+tp = sum(passes.values()); tf = sum(delta.values())
+print(f'ALL | {tp} | {tf} | {len(delta)} | {sum(1 for v in delta.values() if v >= 5)} | {sum(1 for v in delta.values() if v >= 8)} | {tp/(tp+tf):.0%}')
+print()
+print('# landed translation files by worker tag (single-worker batches = exact attribution; "+" = mixed batch)')
+wt = collections.Counter()
+for (lang, w), n in list(single.items()) + list(mixed.items()):
+    wt[w] += n
+for w, n in wt.most_common():
+    print(f'  {w}: {n}')
+print('# single-worker batches, files per worker × lang')
+tab = collections.defaultdict(dict)
+for (lang, w), n in single.items():
+    tab[w][lang] = n
+for w in sorted(tab):
+    print(f'  {w}: ' + ', '.join(f'{l}={tab[w].get(l, 0)}' for l in LANGS))
+print()
+print('# top 20 lang:article by failures recorded in window (Δ) with all-time count')
+for k, v in sorted(delta.items(), key=lambda x: -x[1])[:20]:
+    print(f'  Δ{v:3d}  all-time {new[k]:3d}  {k}')
+print()
+print('# top 20 lang:article by all-time fail count (fail-memo now)')
+for k, v in sorted(new.items(), key=lambda x: -x[1])[:20]:
+    print(f'  all-time {v:3d}  Δwindow {delta.get(k, 0):3d}  {k}')
+print()
+dist = collections.Counter(min(v, 10) for v in new.values())
+print('# all-time fail-count distribution (10 = ≥10):', sorted(dist.items()))
+print('# keys at/over cascade-exhausted threshold (8):', sum(1 for v in new.values() if v >= 8))

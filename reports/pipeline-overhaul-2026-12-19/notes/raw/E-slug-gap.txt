@@ -1,0 +1,14 @@
+## slug-gap-check.py（commit ca53230ec2）
+✅ 沒有缺 slug 的中文檔名新文章
+exit=0
+
+## babel-preflight.check_slug_registration() 直接呼叫（不跑整支 preflight，避免讀憑證與探測外部算力）
+{
+ "available": true,
+ "unslugged": [],
+ "held": 144
+}
+exit=0
+
+## 正控制：把 REPO 指到 scratchpad 假庫（同一份三張對照表＋一篇中文檔名新文＋一篇 ASCII 檔名新文）
+{"available": true, "unslugged": ["History/正控制測試文章.md"], "held": 144}

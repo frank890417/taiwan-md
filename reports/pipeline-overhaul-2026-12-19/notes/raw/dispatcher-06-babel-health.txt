@@ -1,0 +1,86 @@
+# measured: 2026-12-19 01:02:01 +0800  cmd: (cd $WT && python3 scripts/tools/lang-sync/babel-health.py)  — reads committed knowledge/ in this worktree (= origin/main de90517d8a content); writes nothing. Corpus-level quality per language, NOT per model.
+🧬 babel-health（WARN 級儀器，exit 永遠 0）
+
+== coverage ==
+  en: {'total_zh': 1455, 'fresh': 1279, 'stale': 3, 'metadata_stale': 28, 'missing': 145, 'orphan': 0}
+  ja: {'total_zh': 1455, 'fresh': 1233, 'stale': 1, 'metadata_stale': 73, 'missing': 148, 'orphan': 0}
+  ko: {'total_zh': 1455, 'fresh': 1258, 'stale': 3, 'metadata_stale': 48, 'missing': 146, 'orphan': 0}
+  es: {'total_zh': 1455, 'fresh': 1274, 'stale': 6, 'metadata_stale': 28, 'missing': 147, 'orphan': 0}
+  fr: {'total_zh': 1455, 'fresh': 1272, 'stale': 5, 'metadata_stale': 33, 'missing': 145, 'orphan': 0}
+  vi: {'total_zh': 1455, 'fresh': 1244, 'stale': 11, 'metadata_stale': 50, 'missing': 150, 'orphan': 0}
+  id: {'total_zh': 1455, 'fresh': 1223, 'stale': 10, 'metadata_stale': 75, 'missing': 147, 'orphan': 0}
+  pt: {'total_zh': 1455, 'fresh': 1268, 'stale': 3, 'metadata_stale': 40, 'missing': 144, 'orphan': 0}
+  hi: {'total_zh': 1455, 'fresh': 1218, 'stale': 22, 'metadata_stale': 70, 'missing': 145, 'orphan': 0}
+  ar: {'total_zh': 1455, 'fresh': 1257, 'stale': 7, 'metadata_stale': 47, 'missing': 144, 'orphan': 0}
+  ru: {'total_zh': 1455, 'fresh': 1255, 'stale': 6, 'metadata_stale': 46, 'missing': 148, 'orphan': 0}
+  de: {'total_zh': 1455, 'fresh': 1174, 'stale': 27, 'metadata_stale': 109, 'missing': 145, 'orphan': 0}
+
+== yaml ==
+  ✅ en: total=1322 yaml-fail=0 (撇號家族 0) 缺欄位=16 translatedFrom斷鏈=0
+  ✅ ja: total=1310 yaml-fail=0 (撇號家族 0) 缺欄位=7 translatedFrom斷鏈=0
+  ✅ ko: total=1321 yaml-fail=0 (撇號家族 0) 缺欄位=16 translatedFrom斷鏈=0
+  ✅ es: total=1320 yaml-fail=0 (撇號家族 0) 缺欄位=16 translatedFrom斷鏈=0
+  ✅ fr: total=1315 yaml-fail=0 (撇號家族 0) 缺欄位=6 translatedFrom斷鏈=0
+  ✅ vi: total=1318 yaml-fail=0 (撇號家族 0) 缺欄位=17 translatedFrom斷鏈=0
+  ✅ id: total=1321 yaml-fail=0 (撇號家族 0) 缺欄位=17 translatedFrom斷鏈=0
+  ✅ pt: total=1324 yaml-fail=0 (撇號家族 0) 缺欄位=17 translatedFrom斷鏈=0
+  ✅ hi: total=1323 yaml-fail=0 (撇號家族 0) 缺欄位=17 translatedFrom斷鏈=0
+  ✅ ar: total=1313 yaml-fail=0 (撇號家族 0) 缺欄位=6 translatedFrom斷鏈=0
+  ✅ ru: total=1308 yaml-fail=0 (撇號家族 0) 缺欄位=5 translatedFrom斷鏈=0
+  ✅ de: total=1323 yaml-fail=0 (撇號家族 0) 缺欄位=17 translatedFrom斷鏈=0
+
+== footnote ==
+  ✅ en: 流失檔=0 流失定義=0 完全歸零=0
+  ✅ ja: 流失檔=0 流失定義=0 完全歸零=0
+  ✅ ko: 流失檔=1 流失定義=47 完全歸零=0
+  ✅ es: 流失檔=2 流失定義=150 完全歸零=0
+  ✅ fr: 流失檔=2 流失定義=147 完全歸零=0
+  ✅ vi: 流失檔=6 流失定義=166 完全歸零=0
+  ✅ id: 流失檔=3 流失定義=155 完全歸零=0
+  ✅ pt: 流失檔=1 流失定義=146 完全歸零=0
+  ✅ hi: 流失檔=6 流失定義=207 完全歸零=0
+  ⚠️ ar: 流失檔=3 流失定義=159 完全歸零=1
+  ✅ ru: 流失檔=1 流失定義=146 完全歸零=0
+  ⚠️ de: 流失檔=8 流失定義=323 完全歸零=1
+
+== ratio ==
+  ✅ en: n=1315 p5=1.17 median=1.3 p95=1.43 CRITICAL(<0.5)=0
+  ✅ ja: n=1304 p5=1.25 median=1.41 p95=1.56 CRITICAL(<0.5)=0
+  ✅ ko: n=1302 p5=1.21 median=1.34 p95=1.45 CRITICAL(<0.5)=0
+  ✅ es: n=1314 p5=1.28 median=1.46 p95=1.62 CRITICAL(<0.5)=0
+  ✅ fr: n=1308 p5=1.31 median=1.49 p95=1.66 CRITICAL(<0.5)=0
+  ✅ vi: n=1310 p5=1.48 median=1.66 p95=1.84 CRITICAL(<0.5)=0
+  ⚠️ id: n=1313 p5=1.15 median=1.33 p95=1.49 CRITICAL(<0.5)=1
+  ⚠️ pt: n=1317 p5=1.2 median=1.37 p95=1.53 CRITICAL(<0.5)=1
+  ⚠️ hi: n=1315 p5=2.44 median=2.83 p95=3.21 CRITICAL(<0.5)=1
+  ✅ ar: n=1305 p5=1.62 median=1.85 p95=2.1 CRITICAL(<0.5)=0
+  ✅ ru: n=1301 p5=1.87 median=2.18 p95=2.49 CRITICAL(<0.5)=0
+  ⚠️ de: n=1318 p5=1.23 median=1.4 p95=1.55 CRITICAL(<0.5)=2
+
+== zombie ==
+  ✅ en: 殭屍組=0 
+  ✅ ja: 殭屍組=0 
+  ✅ ko: 殭屍組=0 
+  ✅ es: 殭屍組=0 
+  ✅ fr: 殭屍組=0 
+  ✅ vi: 殭屍組=0 
+  ✅ id: 殭屍組=0 
+  ✅ pt: 殭屍組=0 
+  ✅ hi: 殭屍組=0 
+  ✅ ar: 殭屍組=0 
+  ✅ ru: 殭屍組=0 
+  ✅ de: 殭屍組=0 
+
+== stub ==
+  ✅ en: stub(<1KB)=0 
+  ✅ ja: stub(<1KB)=0 
+  ✅ ko: stub(<1KB)=0 
+  ✅ es: stub(<1KB)=0 
+  ✅ fr: stub(<1KB)=0 
+  ✅ vi: stub(<1KB)=0 
+  ✅ id: stub(<1KB)=0 
+  ✅ pt: stub(<1KB)=0 
+  ✅ hi: stub(<1KB)=0 
+  ✅ ar: stub(<1KB)=0 
+  ✅ ru: stub(<1KB)=0 
+  ✅ de: stub(<1KB)=0 

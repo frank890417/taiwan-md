@@ -1,0 +1,338 @@
+{
+  "article": "knowledge/History/二七部隊.md",
+  "arm": "D",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797615684,
+  "t_end": 1797616207,
+  "atoms_total": 138,
+  "atoms_checked": 136,
+  "not_checked": 2,
+  "counts": {
+    "✅": 84,
+    "⚠️": 18,
+    "❌": 3,
+    "🔴": 2,
+    "💬": 29,
+    "👻": 0
+  },
+  "fetches": 12,
+  "findings": [
+    {
+      "line": 3,
+      "sentence": "2019年干城公園立起紀念碑，飯丸野餐成為紀念儀式。",
+      "claim": "干城公園二七部隊紀念碑 2019 年立起",
+      "verdict": "❌",
+      "correct": "2017 年 3 月 4 日揭碑（二二八七十週年，新文化協會豎立後捐贈市府，鍾逸人、黃金島到場）。2019 年是碑前「食飯丸」活動的年份。本文 L114「從通緝名單到市定紀念，走了七十年」也對應 2017，同篇自相矛盾",
+      "evidence_url": "https://news.ltn.com.tw/news/politics/paper/1083156",
+      "evidence_quote": "今年是二二八事件七十週年，為表彰二七部隊愛鄉護民，台中市新文化協會在干城公園豎立紀念碑，昨天舉行揭碑儀式並捐贈給市府",
+      "how": "curl+grep（自由時報 2017/03/05）＋維基 wiki-zh「2017年，台中市新文化協會…推動在台中市干城公園設立《二七部隊紀念碑》」",
+      "confidence": "高"
+    },
+    {
+      "line": 80,
+      "sentence": "3 月 14 日謝雪紅離開埔里。",
+      "claim": "謝雪紅離開埔里的日期是 3 月 14 日",
+      "verdict": "❌",
+      "correct": "3 月 14 日下午才接到謝富傳達的撤退指令，3 月 15 日傍晚決定離隊、當晚隨古瑞雲夜襲隊往魚池離開（基金會：烏牛欄之戰前夕離隊）。所掛 [^3] 確實寫 3 月 14 日，但獨立來源三方都指 15 日",
+      "evidence_url": "https://web.archive.org/web/2022/https://www.thenewslens.com/feature/27cohort/62494",
+      "evidence_quote": "謝雪紅女士與其他共產黨相關人士，15日就因為接獲謝富傳來中共地下黨的指令，離開二七部隊隱蔽潛伏。",
+      "how": "多源比對：curl+grep（關鍵評論網二七部隊專題存檔）＋wiki-zh「謝雪紅和和楊克煌在3月15日傍晚也決定離開二七部隊」＋fn-1「領導者謝雪紅卻在烏牛欄之戰前夕離隊」",
+      "confidence": "中"
+    },
+    {
+      "line": 90,
+      "sentence": "烏牛欄戰役是二二八期間規模最大的武裝抵抗之一，也是最後一場有組織的戰鬥。",
+      "claim": "烏牛欄戰役是二二八期間最後一場有組織的戰鬥",
+      "verdict": "❌",
+      "correct": "3 月 16 日之後，陳篡地部隊在小梅、樟湖仍與 21 師 436 團激戰（16 日、18 日、20 日），游擊延續到 5 月 16 日解嚴後；本文自己的腳註 [^4] 就有記載。黃金島、蔡鐵城在二七部隊解散後還加入陳篡地部隊（wiki-zh）",
+      "evidence_url": "https://www.228.org.tw/incident-research1",
+      "evidence_quote": "過了兩日,436團第七連亦在小梅附近與殘眾百餘人激戰,擊斃60餘名,俘12名(並奪獲一批軍火彈藥)。",
+      "how": "來源包 fn-4.txt（工具已抓原文）grep，另以 wiki-zh〈解散〉段交叉",
+      "confidence": "中"
+    },
+    {
+      "line": 88,
+      "sentence": "對手為國軍兩百餘人，火力有重機槍，橋墩上掃射下來，隊員中彈犧牲或突圍散逃。",
+      "claim": "烏牛欄戰役國軍兵力兩百餘人（同說法見 L3、L36 直述為事實）",
+      "verdict": "⚠️",
+      "correct": "只有基金會 [^1] 寫兩百餘人；同掛的 [^3] 寫「上千」，[^6] 大事紀寫一個連（436 團第二營第六連），wiki-zh 寫約五百人／七百餘人。正文與 description 宜像 tw-stat 一樣標明「基金會記」",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "在烏牛欄戰役中你們不到40人卻力抗國民黨軍隊21師的上千兵力",
+      "how": "多源比對（fn-1、fn-3 非 AMP 版 curl、fn-6 PDF、wiki-zh）",
+      "confidence": "中"
+    },
+    {
+      "line": 48,
+      "sentence": "3 月 2 日台中戲院市民大會推舉謝雪紅為主席，會後群眾接管市政府、警察局、消防隊與飛機場。",
+      "claim": "市民大會後群眾接管消防隊與飛機場",
+      "verdict": "⚠️",
+      "correct": "來源只有市民大會後遊行用消防車鳴笛、佔領警察局等機關；水湳飛機場是 3 月 4 日談判、約定 3 月 6 日交出武器與營地，不是會後接管。所掛 [^2][^4] 都沒寫接管消防隊與飛機場",
+      "evidence_url": "https://www.228.org.tw/incident-research1",
+      "evidence_quote": "遊行群眾用消防車,鳴響警笛,呼籲市民響應起義,踴躍參加抵抗運動。",
+      "how": "來源包 fn-4 grep＋wiki-zh「3月4日上午10時，台中水湳「第三飛機製造廠」…約定在3月6日交出武器和營地」",
+      "confidence": "中"
+    },
+    {
+      "line": 58,
+      "sentence": "部隊紀律有三項原則，芬納恩整理台中自治期間的原則為保護外省人、保護公共財產、武器交到人民手裡。",
+      "claim": "三項原則是二七部隊的部隊紀律",
+      "verdict": "⚠️",
+      "correct": "芬納恩寫的是「台中自治那幾天」與謝雪紅訂下的三原則，沒說是二七部隊紀律；後半句的歸屬寫對了，前半句框成部隊紀律是過頭",
+      "evidence_url": "https://taiwaninsight.org/2019/08/23/hidden-women-of-history-hsieh-hsueh-hung-communist-champion-of-taiwanese-self-determination/",
+      "evidence_quote": "Taichung’s few days of independence are associated with three principles set down by her: protect mainlanders; protect public property; place weapons “in the hands of the people”.",
+      "how": "curl+grep（fn-5 來源包讀不到，自抓成功）",
+      "confidence": "中"
+    },
+    {
+      "line": 68,
+      "sentence": "3 月 9 日整編第二十一師登陸基隆，從北到南推進。",
+      "claim": "21 師 3 月 9 日登陸基隆（timeline L99 同；timeline 另把「部隊決定退守埔里」放在 3 月 9 日）",
+      "verdict": "⚠️",
+      "correct": "所掛 [^3] 寫 3 月 9 日，但本文腳註 [^4]（行政院報告）與中文維基〈二二八事件〉都寫 3 月 8 日起援軍登陸、21 師連續數日陸續登陸。退守埔里的決定，wiki-zh 記在 3 月 10 日幹部會議",
+      "evidence_url": "https://www.228.org.tw/incident-research1",
+      "evidence_quote": "各類報導與訪談紀錄均指證,自8日登陸基隆後,國軍即開始濫殺。",
+      "how": "多源比對（fn-3、fn-4、curl zh.wikipedia 二二八事件 raw：「3月8日，憲兵團自福建省抵達基隆市，劉雨卿所率…整編第二十一師等部隊亦陸續登陸」）",
+      "confidence": "中"
+    },
+    {
+      "line": 70,
+      "sentence": "撤退時人數已不到百人。",
+      "claim": "退守埔里時人數不到百人（timeline L100 同）",
+      "verdict": "⚠️",
+      "correct": "只有基金會 [^1] 寫不到百人；[^3] 寫兩百多人，wiki-zh 寫一百多人到不到兩百人、古瑞雲說兩百餘人。數字有爭議，宜標出處",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "之後集結為4百多人的「二七部隊」，2百多人退守埔里",
+      "how": "多源比對（fn-1、fn-3、wiki-zh）",
+      "confidence": "中"
+    },
+    {
+      "line": 78,
+      "sentence": "陳明忠到霧社找原住民，遇到謝雪紅才加入，增加到 30 多人，兵力仍嚴重不足。",
+      "claim": "兵力「增加到 30 多人」",
+      "verdict": "⚠️",
+      "correct": "同篇矛盾：L70 說撤到埔里時不到百人，這裡讀起來像總兵力增加到 30 多人。來源原句同樣含混，比較可能是指陳明忠帶的原住民青年那一隊（wiki-zh：霧社十多位青年下山、突擊隊十餘人）",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "剛好陳明忠到霧社找原住民，遇到謝雪紅才加入二七部隊並肩作戰，增加到30多人，但二七部隊兵力仍相當不足。",
+      "how": "curl+grep＋同篇比對",
+      "confidence": "低"
+    },
+    {
+      "line": 66,
+      "sentence": "台中市新文化協會的導覽把市民大會、教化會館之戰、干城集合、退守埔里串成一條紀念路線",
+      "claim": "新文化協會的導覽是一條串起四地的紀念路線",
+      "verdict": "⚠️",
+      "correct": "來源寫的是在紀念碑前的一場導覽解說，從民眾組織民軍講到烏牛欄戰役，不是一條路線，也沒提市民大會",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "台中市新文化協會陳彥斌執行長為大家導覽「二七部隊」紀念碑，從二二八事件後台中民眾組織民軍、教化會館之戰、謝雪紅領導民軍組成二七部隊、講到你們退守埔里烏牛欄戰役。",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 84,
+      "sentence": "他晚年每年在紀念碑前點名參加者、分贈飯丸、述說當年。",
+      "claim": "鍾逸人「每年」在紀念碑前點名",
+      "verdict": "⚠️",
+      "correct": "來源只記 2019 年那一場；紀念碑 2017 年才立，「每年」沒有出處",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "下午2點27分由90多歲的二七部隊部隊長鍾逸人一一點名70多位參加者、分贈「飯丸」、述說當年",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 90,
+      "sentence": "烏牛欄戰役是二二八期間規模最大的武裝抵抗之一",
+      "claim": "烏牛欄戰役規模最大之一",
+      "verdict": "⚠️",
+      "correct": "來源說的是「最激烈」（wiki-zh）或二七部隊「堅持最久」（[^4]）；民方不到 40 人，嘉義攻擊有約三千人，「規模最大」不成立",
+      "evidence_url": "https://www.228.org.tw/incident-research1",
+      "evidence_quote": "在中南部的武裝鬥爭中,以『二七部隊』的反抗堅持最久。",
+      "how": "來源包 fn-4 grep＋wiki-zh「這也是二二八事件中最激烈的一場軍事衝突」",
+      "confidence": "中"
+    },
+    {
+      "line": 92,
+      "sentence": "戰死者中有台中商業學校的學生，父親後來帶家人到台中山區悼念。",
+      "claim": "戰死學生的父親帶家人去悼念",
+      "verdict": "⚠️",
+      "correct": "來源是活動上一位民眾說，他父親帶他去悼念（父親）戰死的台中商業學校同學；不是戰死學生的父親",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "父親曾帶他到台中山區悼念戰死的台中商業學校同學。",
+      "how": "curl+grep",
+      "confidence": "中"
+    },
+    {
+      "line": 94,
+      "sentence": "大事紀是國家對這支隊伍的正式記錄，與隊員口述是兩種完全不同的文本，一種寫叛亂，一種寫守護家園。",
+      "claim": "檔案管理局大事紀以叛亂定性、代表追捕者視角（tw-versus L117–121 與 L166 同一說法）",
+      "verdict": "⚠️",
+      "correct": "這份大事紀自己註明資料取自吳三連臺灣史料基金會與二二八國家紀念館網站，只記「二七部隊成立」「正式編成武裝隊伍」與戰鬥經過，沒有用叛亂定性",
+      "evidence_url": "https://www.archives.gov.tw/wSite/public/Attachment/0/f1715674250881.pdf",
+      "evidence_quote": "一、資料來源：摘自吳三連臺灣史料基金會、二二八國家紀念館官方網站資訊。",
+      "how": "curl 下載 PDF＋pdftotext＋grep（來源包讀不到）",
+      "confidence": "中"
+    },
+    {
+      "line": 108,
+      "sentence": "周馥儀的文章提到，國民政府把武裝抵抗者冠上日倭皇奴的標籤。",
+      "claim": "貼「日倭皇奴」標籤的是國民政府",
+      "verdict": "⚠️",
+      "correct": "來源沒有指名是誰貼的標籤（文章寫於 2019 年，語境像是當代的說法），歸給國民政府沒有出處",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "武裝抵抗保護人民的你們，卻被冠上「日倭皇奴」，將你們貼上這標籤的人，無視你們不斷經歷的統治者壓迫。",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 110,
+      "sentence": "留在台灣的隊員面對清鄉與白色恐怖，黃金島的八仙山案、鍾逸人的長期監控，都是十天部隊的延長線。",
+      "claim": "鍾逸人事後遭遇是「長期監控」",
+      "verdict": "⚠️",
+      "correct": "鍾逸人被判 15 年，期滿再強迫勞改 2 年，前後入獄 17 年（1964 年獲釋）；寫成「監控」嚴重輕描",
+      "evidence_url": "https://zh.wikipedia.org/wiki/鍾逸人",
+      "evidence_quote": "到了1962年刑期屆滿，未經審判，即被移送小琉球的第三職訓總隊強迫勞改兩年，前後總共入獄服刑17年。",
+      "how": "curl+grep（中文維基 raw）",
+      "confidence": "中"
+    },
+    {
+      "line": 112,
+      "sentence": "祭拜的飯糰，後來變成干城公園的野餐儀式。",
+      "claim": "干城食飯丸活動源自黃金島祭拜用的飯糰",
+      "verdict": "⚠️",
+      "correct": "來源說食飯丸是要大家從當年克難的部隊伙食回想；且本文 L56 說儀式源頭是台中女中的後勤記憶，兩處說法不一",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "舉辦「食飯丸，回想二七部隊」，讓民眾從克難的二七部隊伙食，回想你們保衛台中的決心。",
+      "how": "curl+grep＋同篇比對",
+      "confidence": "低"
+    },
+    {
+      "line": 114,
+      "sentence": "台中市政府近年把二七部隊作為紀念二二八的主題，與民間團體合力推動二七部隊成為台中精神。",
+      "claim": "台中市政府「近年」以二七部隊為紀念主題",
+      "verdict": "⚠️",
+      "correct": "來源寫於 2019 年 3 月，「這幾年」指的是林佳龍市府時期，同文就提到 2018 年底市府已政黨輪替；放到 2026 年寫「近年」沒有對應的新來源",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "縱使去年底台中市政府改換國民黨執政，今年初黃金島前輩過世後，你們參與二七部隊的故事，台中市新文化協會仍接續說下去",
+      "how": "curl+grep（現在式比來源日期）",
+      "confidence": "低"
+    },
+    {
+      "line": 128,
+      "sentence": "周馥儀提醒，這樣的影視與紀念不該是台灣意識先行的英雄敘事，要結合考證，寫出青年在殖民與戰後之間被碾壓的處境。",
+      "claim": "周馥儀的提醒涵蓋「紀念」（L150 同）",
+      "verdict": "⚠️",
+      "correct": "來源只講二七部隊題材的電視劇或電影，沒有談紀念活動；本文拿來批評紀念儀式的消費化，屬延伸",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "但這樣的「二七部隊」電視劇或電影，不是台灣意識先行的英雄敘事，而是結合文學創作與二七部隊歷史考證",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 144,
+      "sentence": "陳明忠後來成為台灣民主運動的傳奇人物，他在二七部隊的經歷是起點。",
+      "claim": "陳明忠是台灣民主運動的傳奇人物",
+      "verdict": "⚠️",
+      "correct": "陳明忠兩度入獄、參與黨外運動，但後來組織中國統一聯盟、勞動黨，主張統一、反對台獨，媒體稱「左統派政治犯」。只寫「台灣民主運動傳奇」會誤導；所掛 [^3] 也沒有這句",
+      "evidence_url": "https://zh.wikipedia.org/wiki/陳明忠",
+      "evidence_quote": "黨外運動與社會運動參與者，參與組織台灣政治受難人互助會、中國統一聯盟、工黨、勞動黨，推动兩岸和平统一，反对台独",
+      "how": "curl+grep（中文維基 raw）",
+      "confidence": "中"
+    },
+    {
+      "line": 152,
+      "sentence": "通緝名冊、軍情報告、謝雪紅案檔案都在國家檔案裡，隊員名單的重建需要檔案與口述對照。",
+      "claim": "國家檔案裡有通緝名冊（掛 [^6][^13]）",
+      "verdict": "⚠️",
+      "correct": "[^13] 是軍情局「報謝君皮夾內搜出名冊」，名單是台中婦女會等成員，不是通緝名冊；[^6] 也沒有通緝名冊",
+      "evidence_url": "https://aa.archives.gov.tw/ELK/SearchDetailed?SystemID=MDAwMzk3OTA4OA==",
+      "evidence_quote": "案名謝雪紅機關分類號無案由報謝君皮夾內搜出名冊檔案產生日期民國36年03月31日",
+      "how": "來源包 fn-13 grep",
+      "confidence": "低"
+    },
+    {
+      "line": 70,
+      "sentence": "留下來的，是願意把命押上去的人，平均年齡不到二十歲。",
+      "claim": "留下的隊員平均年齡不到二十歲",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "https://www.228.org.tw/onlineexhibitscarland/14",
+      "evidence_quote": "（所掛 [^1] 無年齡資料；[^3] 只說全體隊員多是 17、18 或 18、19 歲中學生，沒有留守者的平均年齡）",
+      "how": "來源包 fn-1、fn-3 grep",
+      "confidence": "低"
+    },
+    {
+      "line": 110,
+      "sentence": "參與者名單在戒嚴年代是禁忌，家庭之間不敢談，許多人到解嚴後才知道父輩參加過。",
+      "claim": "許多人到解嚴後才知道父輩參加過",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "https://opinion.udn.com/opinion/story/12705/3696510",
+      "evidence_quote": "（所掛 [^2][^3] 都沒有這個說法）",
+      "how": "來源包 fn-2、自抓 fn-3 grep",
+      "confidence": "低"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 36,
+      "claim": "3 月 2 日台中戲院市民大會",
+      "cited": "[^1][^2][^3]",
+      "actually_in": "[^4]（行政院報告註24）"
+    },
+    {
+      "line": 46,
+      "claim": "部隊名稱紀念 2 月 27 日緝煙血案",
+      "cited": "[^1][^3]",
+      "actually_in": "wiki-zh（腳註都沒有）"
+    },
+    {
+      "line": 54,
+      "claim": "英文資料曾寫 4000 人",
+      "cited": "[^1][^3]",
+      "actually_in": "[^5]（Finnane：an armed force of 4,000 men）"
+    },
+    {
+      "line": 58,
+      "claim": "二二八期間各地有外省人遭毆打",
+      "cited": "[^5]",
+      "actually_in": "[^4]"
+    },
+    {
+      "line": 66,
+      "claim": "教化會館之戰是民軍與政府軍在市區交火",
+      "cited": "[^3]（只提名稱）",
+      "actually_in": "wiki-zh"
+    },
+    {
+      "line": 70,
+      "claim": "許多學生在市區階段就回家了",
+      "cited": "[^1]",
+      "actually_in": "wiki-zh"
+    },
+    {
+      "line": 90,
+      "claim": "戰鬥持續數小時",
+      "cited": "[^1]",
+      "actually_in": "wiki-zh（清晨五六點到下午四點）"
+    },
+    {
+      "line": 90,
+      "claim": "隊員埋藏武器各自逃亡",
+      "cited": "[^1]",
+      "actually_in": "[^4][^6]"
+    },
+    {
+      "line": 110,
+      "claim": "謝雪紅在香港創立台灣民主自治同盟",
+      "cited": "[^2][^3]",
+      "actually_in": "[^6]（另 [^5] 有提但年份寫 1948）"
+    },
+    {
+      "line": 164,
+      "claim": "學生先上街維持秩序、後來才走上武裝抵抗（歸給基金會）",
+      "cited": "[^1][^4]",
+      "actually_in": "[^3]（周馥儀），基金會兩頁沒有這個順序"
+    }
+  ],
+  "rewrite_needed": true,
+  "notes": "做法：整篇逐句讀，每句先對所掛腳註正文、再對 wiki-zh，不一致才上網找第三源。重複出現的同一事實（如 400 人、3/6、兩百餘人）只算一個原子，對應的其他行寫在 finding 的 claim 裡。來源包讀不到的三條自己抓：[^3] AMP 網址 HTTP 500，改非 AMP 網址 opinion.udn.com/opinion/story/12705/3696510 抓到全文（全篇最多句掛它，這一步是整輪的關鍵）；[^5] 換瀏覽器 UA 後 200；[^6] 下載 PDF 用 pdftotext 解析。第三源：自由時報 2017 揭碑報導（curl）、中文維基〈二二八事件〉〈鍾逸人〉〈陳明忠〉raw（curl）、關鍵評論網二七部隊專題（原站 403，改用 web.archive.org 存檔）。WebSearch 4 次只用來找網址，不當證據。fetches 計 12 次 curl（含 2 次 403 與 1 次 500）。最花時間的是 [^3]：來源包把它標成讀不到，但它撐起全文大半的句子，沒有它只能判 🔴。ledger 的『UNREACHABLE 66』多數因此而來，換網址後大多成立。ledger 沒列出的三個 ❌（2019 立碑、3/14 離隊、最後一場戰鬥）都要靠讀全文＋第二、三來源才看得出：2019 立碑在 description 沒腳註、ledger 只標『沒有腳註』；3/14 所掛來源字面支持，要靠 wiki 與第三源才知道有爭議；『最後一場』的反證就在本文自己的 [^4] 裡，但在另一個段落。數字爭議（敵軍兩百餘／上千／一個連；埔里不到百人／兩百多人）判 ⚠️ 不判 ❌，因為各源本來就不一，問題是本文把其中一說寫成事實。3/9 登陸基隆也判 ⚠️：所掛 [^3] 寫 9 日，[^4] 與維基寫 8 日起陸續登陸。同篇矛盾：L3 的 2019 立碑對 L114 的七十年（2017）；L56 與 L112 對飯丸儀式源頭說法不一；L70 不到百人對 L78 增加到 30 多人。鍾逸人『103 歲』照所掛來源判 ✅，但維基記他生於 1921-12-17，實足 101 歲，103 是嵩壽算法。未查：L74/L156『紀念碑鄰近台中火車站』（搜尋沒找到可引的出處）、圖片授權欄位。依派工說明沒有找其他審查角色複查（含 advisor）。"
+}

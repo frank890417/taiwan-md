@@ -1,0 +1,1832 @@
+{
+  "files": 15818,
+  "dead": 528,
+  "detail": {
+    "knowledge/ar/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/ar/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/ar/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/ar/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/ar/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/ar/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/ar/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/ar/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/ar/People/lim-giong.md": [
+      ["/ar/people/jia-yuyi/", "knowledge/ar/ 沒有 people/jia-yuyi.md"]
+    ],
+    "knowledge/ar/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/ar/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/de/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/de/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/de/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/de/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/de/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/de/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/de/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/de/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/de/People/mavis-fan-singer.md": [
+      ["/people/Chen-Jianqi/", "knowledge/ 沒有 people/Chen-Jianqi.md"],
+      ["/people/Yang-Chengling", "knowledge/ 沒有 people/Yang-Chengling.md"],
+      ["/people/Wei-Ruoxuan", "knowledge/ 沒有 people/Wei-Ruoxuan.md"],
+      ["/people/Chen-Jianqi", "knowledge/ 沒有 people/Chen-Jianqi.md"],
+      ["/people/Zheng-Yinong", "knowledge/ 沒有 people/Zheng-Yinong.md"],
+      ["/people/Ke-Zhitang", "knowledge/ 沒有 people/Ke-Zhitang.md"]
+    ],
+    "knowledge/de/People/tu-pan-fangke.md": [
+      ["/art/li-poetry-society/", "knowledge/ 沒有 art/li-poetry-society.md"],
+      ["/history/228-incident", "knowledge/ 沒有 history/228-incident.md"],
+      [
+        "/history/taiwanese-white-terror",
+        "knowledge/ 沒有 history/taiwanese-white-terror.md"
+      ],
+      [
+        "/art/taiwanese-literary-history",
+        "knowledge/ 沒有 art/taiwanese-literary-history.md"
+      ],
+      ["/people/monaneng", "knowledge/ 沒有 people/monaneng.md"],
+      [
+        "/art/taiwanese-modern-poetry",
+        "knowledge/ 沒有 art/taiwanese-modern-poetry.md"
+      ]
+    ],
+    "knowledge/de/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/de/Society/taiwan-unification-independence-spectrum.md": [
+      [
+        "/de/history/taiwan-democratic-transition/",
+        "knowledge/de/ 沒有 history/taiwan-democratic-transition.md"
+      ],
+      [
+        "/de/history/taiwan-strait-crises-and-cross-strait-development/",
+        "knowledge/de/ 沒有 history/taiwan-strait-crises-and-cross-strait-development.md"
+      ],
+      [
+        "/de/art/the-invisible-country/",
+        "knowledge/de/ 沒有 art/the-invisible-country.md"
+      ]
+    ],
+    "knowledge/de/Technology/miin-music-app.md": [
+      [
+        "/society/Informationskriegsführung",
+        "knowledge/ 沒有 society/Informationskriegsführung.md"
+      ],
+      [
+        "/technology/Geschichte_der_taiwanesischen_sozialen_Medien",
+        "knowledge/ 沒有 technology/Geschichte_der_taiwanesischen_sozialen_Medien.md"
+      ]
+    ],
+    "knowledge/de/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/en/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/en/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/en/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/en/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/en/History/375-rent-reduction.md": [
+      [
+        "/en/history/kmt-move-to-taiwan-and-post-war-reconstruction",
+        "knowledge/en/ 沒有 history/kmt-move-to-taiwan-and-post-war-reconstruction.md"
+      ],
+      ["/en/history/us-aid", "knowledge/en/ 沒有 history/us-aid.md"]
+    ],
+    "knowledge/en/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/en/History/three-foreigners-witness-1895-taiwan.md": [
+      ["/history/yi-wei-war", "knowledge/ 沒有 history/yi-wei-war.md"]
+    ],
+    "knowledge/en/Music/_Music Hub.md": [
+      ["/people/mayday", "knowledge/ 沒有 people/mayday.md"]
+    ],
+    "knowledge/en/Music/fire-ex.md": [
+      [
+        "/music/deserts-chang-anpu/",
+        "knowledge/ 沒有 music/deserts-chang-anpu.md"
+      ],
+      [
+        "/music/deserts-chang-anpu/",
+        "knowledge/ 沒有 music/deserts-chang-anpu.md"
+      ]
+    ],
+    "knowledge/en/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/en/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/en/People/rainie-yang.md": [
+      [
+        "/music/deserts-chang-anpu",
+        "knowledge/ 沒有 music/deserts-chang-anpu.md"
+      ],
+      ["/people/wei-ru-xuan", "knowledge/ 沒有 people/wei-ru-xuan.md"]
+    ],
+    "knowledge/en/People/stefanie-sun.md": [
+      ["/people/tanya-chua/", "knowledge/ 沒有 people/tanya-chua.md"]
+    ],
+    "knowledge/en/People/tai-yu-wu.md": [
+      [
+        "/en/taiwan-semiconductor-industry/",
+        "knowledge/en/ 沒有 taiwan-semiconductor-industry/taiwan-semiconductor-industry.md"
+      ],
+      [
+        "/en/taiwan-semiconductor-industry/",
+        "knowledge/en/ 沒有 taiwan-semiconductor-industry/taiwan-semiconductor-industry.md"
+      ]
+    ],
+    "knowledge/en/People/yu-tiao-musician.md": [
+      ["/people/shallow-pool", "knowledge/ 沒有 people/shallow-pool.md"],
+      ["/people/waa-wei", "knowledge/ 沒有 people/waa-wei.md"],
+      [
+        "/people/constant-curveball",
+        "knowledge/ 沒有 people/constant-curveball.md"
+      ]
+    ],
+    "knowledge/en/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/en/Society/taiwan-rural-education.md": [
+      ["/en/society/za-school/", "knowledge/en/ 沒有 society/za-school.md"]
+    ],
+    "knowledge/en/Society/taiwan-unification-independence-spectrum.md": [
+      [
+        "/history/taiwan-democratic-transition",
+        "knowledge/ 沒有 history/taiwan-democratic-transition.md"
+      ],
+      [
+        "/history/cross-strait-crisis-and-development-of-cross-strait-relations",
+        "knowledge/ 沒有 history/cross-strait-crisis-and-development-of-cross-strait-relations.md"
+      ]
+    ],
+    "knowledge/en/Society/taiwan-zoos.md": [
+      [
+        "/en/society/zoo-and-exron-animal-ethics/",
+        "knowledge/en/ 沒有 society/zoo-and-exron-animal-ethics.md"
+      ]
+    ],
+    "knowledge/en/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/taiwan-gaming-industry",
+        "knowledge/ 沒有 zh-tw/taiwan-gaming-industry.md"
+      ],
+      [
+        "/zh-tw/technology/red-candle-games",
+        "knowledge/ 沒有 zh-tw/red-candle-games.md"
+      ],
+      [
+        "/zh-tw/technology/taiwan-open-source-spirit",
+        "knowledge/ 沒有 zh-tw/taiwan-open-source-spirit.md"
+      ]
+    ],
+    "knowledge/es/Art/_Art Hub.md": [
+      ["/art/arte-contemporaneo", "knowledge/ 沒有 art/arte-contemporaneo.md"],
+      [
+        "/art/arte-de-nuevos-medios-taiwanes",
+        "knowledge/ 沒有 art/arte-de-nuevos-medios-taiwanes.md"
+      ],
+      [
+        "/art/arte-de-nuevos-medios",
+        "knowledge/ 沒有 art/arte-de-nuevos-medios.md"
+      ],
+      [
+        "/technology/industria-de-semiconductores",
+        "knowledge/ 沒有 technology/industria-de-semiconductores.md"
+      ],
+      [
+        "/art/arte-experimental-y-de-nuevos-medios-taiwanes",
+        "knowledge/ 沒有 art/arte-experimental-y-de-nuevos-medios-taiwanes.md"
+      ],
+      [
+        "/technology/industria-de-ia-inteligencia-artificial",
+        "knowledge/ 沒有 technology/industria-de-ia-inteligencia-artificial.md"
+      ],
+      [
+        "/art/arte-de-nuevos-medios-taiwanes",
+        "knowledge/ 沒有 art/arte-de-nuevos-medios-taiwanes.md"
+      ],
+      [
+        "/art/arte-experimental-y-de-nuevos-medios-taiwanes",
+        "knowledge/ 沒有 art/arte-experimental-y-de-nuevos-medios-taiwanes.md"
+      ],
+      [
+        "/art/arte-tradicional-taiwanes",
+        "knowledge/ 沒有 art/arte-tradicional-taiwanes.md"
+      ],
+      [
+        "/art/arte-tradicional-taiwanes",
+        "knowledge/ 沒有 art/arte-tradicional-taiwanes.md"
+      ]
+    ],
+    "knowledge/es/Culture/_Culture Hub.md": [
+      [
+        "/music/tradicion-musical-indigena-taiwanesa",
+        "knowledge/ 沒有 music/tradicion-musical-indigena-taiwanesa.md"
+      ],
+      [
+        "/lifestyle/cultura-del-cafe-taiwanes",
+        "knowledge/ 沒有 lifestyle/cultura-del-cafe-taiwanes.md"
+      ],
+      [
+        "/culture/cultura-indigena-taiwanesa",
+        "knowledge/ 沒有 culture/cultura-indigena-taiwanesa.md"
+      ],
+      [
+        "/culture/festivales-tradicionales-y-celebraciones",
+        "knowledge/ 沒有 culture/festivales-tradicionales-y-celebraciones.md"
+      ],
+      [
+        "/culture/cultura-indigena-taiwanesa",
+        "knowledge/ 沒有 culture/cultura-indigena-taiwanesa.md"
+      ],
+      [
+        "/culture/festivales-tradicionales-y-celebraciones",
+        "knowledge/ 沒有 culture/festivales-tradicionales-y-celebraciones.md"
+      ],
+      [
+        "/art/teatro-y-artes-escenicas-taiwanesas",
+        "knowledge/ 沒有 art/teatro-y-artes-escenicas-taiwanesas.md"
+      ],
+      [
+        "/culture/cultura-y-lengua-hakka",
+        "knowledge/ 沒有 culture/cultura-y-lengua-hakka.md"
+      ],
+      [
+        "/culture/cultura-y-lengua-hakka",
+        "knowledge/ 沒有 culture/cultura-y-lengua-hakka.md"
+      ],
+      [
+        "/culture/diversidad-linguistica-y-cultura-de-la-lengua-materna",
+        "knowledge/ 沒有 culture/diversidad-linguistica-y-cultura-de-la-lengua-materna.md"
+      ],
+      [
+        "/food/cultura-del-mercado-nocturno",
+        "knowledge/ 沒有 food/cultura-del-mercado-nocturno.md"
+      ],
+      ["/culture/grupos-etnicos", "knowledge/ 沒有 culture/grupos-etnicos.md"],
+      [
+        "/culture/religion-y-cultura-de-templos-taiwanesa",
+        "knowledge/ 沒有 culture/religion-y-cultura-de-templos-taiwanesa.md"
+      ],
+      [
+        "/lifestyle/religion-y-creencias-populares",
+        "knowledge/ 沒有 lifestyle/religion-y-creencias-populares.md"
+      ],
+      ["/history/democratizacion", "knowledge/ 沒有 history/democratizacion.md"]
+    ],
+    "knowledge/es/Economy/_Economy Hub.md": [
+      [
+        "/economy/台灣能源轉型與綠能產業",
+        "knowledge/ 沒有 economy/台灣能源轉型與綠能產業.md"
+      ]
+    ],
+    "knowledge/es/Economy/taiwan-stock-market.md": [
+      [
+        "/es/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/es/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ]
+    ],
+    "knowledge/es/Food/_Food Hub.md": [
+      [
+        "/food/sopa-de-fideos-con-carne",
+        "knowledge/ 沒有 food/sopa-de-fideos-con-carne.md"
+      ],
+      [
+        "/food/sopa-de-fideos-con-carne",
+        "knowledge/ 沒有 food/sopa-de-fideos-con-carne.md"
+      ],
+      ["/food/te-de-burbujas", "knowledge/ 沒有 food/te-de-burbujas.md"],
+      ["/food/te-de-burbujas", "knowledge/ 沒有 food/te-de-burbujas.md"],
+      ["/food/cultura-del-te", "knowledge/ 沒有 food/cultura-del-te.md"],
+      [
+        "/food/cultura-del-mercado-nocturno",
+        "knowledge/ 沒有 food/cultura-del-mercado-nocturno.md"
+      ],
+      [
+        "/food/cultura-del-mercado-nocturno",
+        "knowledge/ 沒有 food/cultura-del-mercado-nocturno.md"
+      ],
+      [
+        "/food/comida-callejera-taiwanesa",
+        "knowledge/ 沒有 food/comida-callejera-taiwanesa.md"
+      ],
+      [
+        "/food/cultura-alimentaria-indigena-taiwanesa",
+        "knowledge/ 沒有 food/cultura-alimentaria-indigena-taiwanesa.md"
+      ],
+      [
+        "/culture/cultura-y-lengua-hakka",
+        "knowledge/ 沒有 culture/cultura-y-lengua-hakka.md"
+      ],
+      [
+        "/food/cultura-alimentaria-indigena-taiwanesa",
+        "knowledge/ 沒有 food/cultura-alimentaria-indigena-taiwanesa.md"
+      ]
+    ],
+    "knowledge/es/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/es/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/es/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/es/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/es/History/_History Hub.md": [
+      ["/history/incidente-228", "knowledge/ 沒有 history/incidente-228.md"],
+      [
+        "/history/era-de-la-ley-marcial",
+        "knowledge/ 沒有 history/era-de-la-ley-marcial.md"
+      ],
+      [
+        "/history/democratizacion",
+        "knowledge/ 沒有 history/democratizacion.md"
+      ],
+      ["/history/incidente-228", "knowledge/ 沒有 history/incidente-228.md"],
+      [
+        "/history/era-de-la-ley-marcial",
+        "knowledge/ 沒有 history/era-de-la-ley-marcial.md"
+      ],
+      [
+        "/history/democratizacion",
+        "knowledge/ 沒有 history/democratizacion.md"
+      ],
+      [
+        "/history/era-prehistorica-y-pueblos-indigenas",
+        "knowledge/ 沒有 history/era-prehistorica-y-pueblos-indigenas.md"
+      ]
+    ],
+    "knowledge/es/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/es/Music/_Music Hub.md": [
+      [
+        "/music/musica-pop-y-golden-melody-awards",
+        "knowledge/ 沒有 music/musica-pop-y-golden-melody-awards.md"
+      ],
+      [
+        "/music/historia-del-desarrollo-del-rock-taiwanes",
+        "knowledge/ 沒有 music/historia-del-desarrollo-del-rock-taiwanes.md"
+      ],
+      [
+        "/lifestyle/vida-nocturna-y-cultura-ktv",
+        "knowledge/ 沒有 lifestyle/vida-nocturna-y-cultura-ktv.md"
+      ],
+      [
+        "/music/musica-pop-y-golden-melody-awards",
+        "knowledge/ 沒有 music/musica-pop-y-golden-melody-awards.md"
+      ],
+      [
+        "/music/musica-pop-y-golden-melody-awards",
+        "knowledge/ 沒有 music/musica-pop-y-golden-melody-awards.md"
+      ],
+      [
+        "/music/evolucion-de-la-escena-musical-independiente-taiwanesa",
+        "knowledge/ 沒有 music/evolucion-de-la-escena-musical-independiente-taiwanesa.md"
+      ],
+      [
+        "/music/musica-pop-y-golden-melody-awards",
+        "knowledge/ 沒有 music/musica-pop-y-golden-melody-awards.md"
+      ]
+    ],
+    "knowledge/es/Music/loh-tsui-kang-commune.md": [
+      [
+        "/es/music/taiwan-independent-music-scene-evolution/",
+        "knowledge/es/ 沒有 music/taiwan-independent-music-scene-evolution.md"
+      ]
+    ],
+    "knowledge/es/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/es/People/_People Hub.md": [
+      [
+        "/people/morris-chang-tsmc",
+        "knowledge/ 沒有 people/morris-chang-tsmc.md"
+      ],
+      [
+        "/people/morris-chang-tsmc",
+        "knowledge/ 沒有 people/morris-chang-tsmc.md"
+      ]
+    ],
+    "knowledge/es/People/chiang-kai-shek.md": [
+      [
+        "/es/history/february-28-incident-and-white-terror-taiwan-authoritarian-rule-trauma-and-memory/",
+        "knowledge/es/ 沒有 history/february-28-incident-and-white-terror-taiwan-authoritarian-rule-trauma-and-memory.md"
+      ],
+      [
+        "/es/history/february-28-incident-and-white-terror-taiwan-authoritarian-rule-trauma-and-memory/",
+        "knowledge/es/ 沒有 history/february-28-incident-and-white-terror-taiwan-authoritarian-rule-trauma-and-memory.md"
+      ]
+    ],
+    "knowledge/es/People/ethan-tu.md": [
+      [
+        "/es/technology/semiconductor-industry/",
+        "knowledge/es/ 沒有 technology/semiconductor-industry.md"
+      ]
+    ],
+    "knowledge/es/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/es/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/es/People/tai-yu-wu.md": [
+      [
+        "/es/technology/semiconductor-industry/",
+        "knowledge/es/ 沒有 technology/semiconductor-industry.md"
+      ]
+    ],
+    "knowledge/es/People/yu-tiao-musician.md": [
+      [
+        "/es/music/taiwan-independent-music-scene-evolution/",
+        "knowledge/es/ 沒有 music/taiwan-independent-music-scene-evolution.md"
+      ]
+    ],
+    "knowledge/es/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/es/Society/taiwan-zoos.md": [
+      [
+        "/es/society/zoos-and-performing-animal-ethics/",
+        "knowledge/es/ 沒有 society/zoos-and-performing-animal-ethics.md"
+      ]
+    ],
+    "knowledge/es/Technology/_Technology Hub.md": [
+      [
+        "/people/morris-chang-tsmc",
+        "knowledge/ 沒有 people/morris-chang-tsmc.md"
+      ],
+      [
+        "/technology/industria-de-semiconductores",
+        "knowledge/ 沒有 technology/industria-de-semiconductores.md"
+      ],
+      [
+        "/technology/industria-de-semiconductores",
+        "knowledge/ 沒有 technology/industria-de-semiconductores.md"
+      ],
+      [
+        "/people/morris-chang-tsmc",
+        "knowledge/ 沒有 people/morris-chang-tsmc.md"
+      ],
+      [
+        "/technology/desarrollo-de-parques-cientificos",
+        "knowledge/ 沒有 technology/desarrollo-de-parques-cientificos.md"
+      ],
+      [
+        "/technology/desarrollo-de-parques-cientificos",
+        "knowledge/ 沒有 technology/desarrollo-de-parques-cientificos.md"
+      ]
+    ],
+    "knowledge/es/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/fr/Culture/hakka-culture-and-language.md": [
+      [
+        "/fr/culture/indigo-dyeing",
+        "knowledge/fr/ 沒有 culture/indigo-dyeing.md"
+      ]
+    ],
+    "knowledge/fr/Economy/taiwan-stock-market.md": [
+      [
+        "/fr/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/fr/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ]
+    ],
+    "knowledge/fr/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/fr/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/fr/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/fr/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/fr/History/sino-french-war-in-taiwan.md": [
+      ["/history/太陽花學運", "knowledge/ 沒有 history/太陽花學運.md"]
+    ],
+    "knowledge/fr/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/fr/History/three-foreigners-witness-1895-taiwan.md": [
+      [
+        "/fr/history/japanese-taiwan-resistance-1895/",
+        "knowledge/fr/ 沒有 history/japanese-taiwan-resistance-1895.md"
+      ]
+    ],
+    "knowledge/fr/Music/loh-tsui-kang-commune.md": [
+      ["/fr/music/indie-music/", "knowledge/fr/ 沒有 music/indie-music.md"],
+      ["/fr/music/rock-history/", "knowledge/fr/ 沒有 music/rock-history.md"],
+      ["/fr/music/golden-melody/", "knowledge/fr/ 沒有 music/golden-melody.md"]
+    ],
+    "knowledge/fr/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/fr/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/fr/People/jensen-huang.md": [
+      [
+        "/fr/technology/taiwan-tech-stories",
+        "knowledge/fr/ 沒有 technology/taiwan-tech-stories.md"
+      ]
+    ],
+    "knowledge/fr/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/fr/People/tai-yu-wu.md": [
+      [
+        "/fr/technology/semiconductor-industry/",
+        "knowledge/fr/ 沒有 technology/semiconductor-industry.md"
+      ]
+    ],
+    "knowledge/fr/People/yu-tiao-musician.md": [
+      ["/fr/music/indie-music/", "knowledge/fr/ 沒有 music/indie-music.md"]
+    ],
+    "knowledge/fr/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/fr/Society/taiwan-unification-independence-spectrum.md": [
+      [
+        "/history/taiwans-elections-et-politique-partisane",
+        "knowledge/ 沒有 history/taiwans-elections-et-politique-partisane.md"
+      ],
+      [
+        "/history/taiwans-transition-democratique",
+        "knowledge/ 沒有 history/taiwans-transition-democratique.md"
+      ],
+      [
+        "/history/crise-trans-detroit-et-developpement-des-relations-sino-taiwanaises",
+        "knowledge/ 沒有 history/crise-trans-detroit-et-developpement-des-relations-sino-taiwanaises.md"
+      ],
+      ["/art/pays-invisible", "knowledge/ 沒有 art/pays-invisible.md"]
+    ],
+    "knowledge/fr/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/fr/Technology/taiwan-space-industry-development.md": [
+      [
+        "/fr/technology/semiconductor-industry/",
+        "knowledge/fr/ 沒有 technology/semiconductor-industry.md"
+      ],
+      [
+        "/fr/technology/disaster-medical-system/",
+        "knowledge/fr/ 沒有 technology/disaster-medical-system.md"
+      ],
+      [
+        "/fr/technology/semiconductor-industry/",
+        "knowledge/fr/ 沒有 technology/semiconductor-industry.md"
+      ],
+      [
+        "/fr/technology/semiconductor-industry/",
+        "knowledge/fr/ 沒有 technology/semiconductor-industry.md"
+      ],
+      [
+        "/fr/technology/startup-ecosystem/",
+        "knowledge/fr/ 沒有 technology/startup-ecosystem.md"
+      ],
+      [
+        "/fr/technology/semiconductor-industry/",
+        "knowledge/fr/ 沒有 technology/semiconductor-industry.md"
+      ],
+      [
+        "/fr/technology/ev-industry/",
+        "knowledge/fr/ 沒有 technology/ev-industry.md"
+      ]
+    ],
+    "knowledge/hi/Culture/penghu-folk-culture.md": [
+      [
+        "/hi/culture/taiwan-temple-festivals",
+        "knowledge/hi/ 沒有 culture/taiwan-temple-festivals.md"
+      ],
+      [
+        "/hi/culture/traditional-holidays-and-celebrations/",
+        "knowledge/hi/ 沒有 culture/traditional-holidays-and-celebrations.md"
+      ],
+      [
+        "/hi/culture/nine-heaven-female-deity",
+        "knowledge/hi/ 沒有 culture/nine-heaven-female-deity.md"
+      ]
+    ],
+    "knowledge/hi/Economy/_Economy Hub.md": [
+      [
+        "/economy/台灣能源轉型與綠能產業",
+        "knowledge/ 沒有 economy/台灣能源轉型與綠能產業.md"
+      ]
+    ],
+    "knowledge/hi/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/hi/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/hi/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/hi/Food/taiwanese-new-immigrant-culinary-fusion.md": [
+      [
+        "/food/ताइवान_के_ज़मीनी_खाने",
+        "knowledge/ 沒有 food/ताइवान_के_ज़मीनी_खाने.md"
+      ],
+      ["/society/पलायन", "knowledge/ 沒有 society/पलायन.md"]
+    ],
+    "knowledge/hi/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/hi/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/hi/Music/_Music Hub.md": [
+      ["/people/五月天", "knowledge/ 沒有 people/五月天.md"]
+    ],
+    "knowledge/hi/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/hi/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/hi/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/hi/Society/doublethink-lab.md": [
+      [
+        "/hi/society/cognitive-warfare",
+        "knowledge/hi/ 沒有 society/cognitive-warfare.md"
+      ],
+      [
+        "/hi/society/i-am-xx-person",
+        "knowledge/hi/ 沒有 society/i-am-xx-person.md"
+      ]
+    ],
+    "knowledge/hi/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/hi/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/id/Economy/_Economy Hub.md": [
+      [
+        "/economy/台灣能源轉型與綠能產業",
+        "knowledge/ 沒有 economy/台灣能源轉型與綠能產業.md"
+      ]
+    ],
+    "knowledge/id/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/id/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/id/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/id/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/id/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/id/Music/_Music Hub.md": [
+      ["/people/五月天", "knowledge/ 沒有 people/五月天.md"]
+    ],
+    "knowledge/id/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/id/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/id/People/jensen-huang.md": [
+      ["/id/economy/tsm/", "knowledge/id/ 沒有 economy/tsm.md"],
+      [
+        "/people/tsmc-morris-chang",
+        "knowledge/ 沒有 people/tsmc-morris-chang.md"
+      ],
+      ["/id/economy/tsm/", "knowledge/id/ 沒有 economy/tsm.md"],
+      [
+        "/technology/semiconductor-industry",
+        "knowledge/ 沒有 technology/semiconductor-industry.md"
+      ],
+      ["/people/ji-huai-xin", "knowledge/ 沒有 people/ji-huai-xin.md"],
+      [
+        "/people/chiang-chen-cheng",
+        "knowledge/ 沒有 people/chiang-chen-cheng.md"
+      ],
+      [
+        "/technology/taiwan-tech-stories",
+        "knowledge/ 沒有 technology/taiwan-tech-stories.md"
+      ]
+    ],
+    "knowledge/id/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/id/Politics/voting-rights-threshold-history.md": [
+      ["/history/太陽花學運", "knowledge/ 沒有 history/太陽花學運.md"]
+    ],
+    "knowledge/id/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/id/Society/taiwan-rural-education.md": [
+      [
+        "/society/taiwan-teaching-tft",
+        "knowledge/ 沒有 society/taiwan-teaching-tft.md"
+      ],
+      [
+        "/society/education-system-culture",
+        "knowledge/ 沒有 society/education-system-culture.md"
+      ],
+      [
+        "/society/taiwan-population-crisis",
+        "knowledge/ 沒有 society/taiwan-population-crisis.md"
+      ],
+      [
+        "/culture/indigenous-language-revival",
+        "knowledge/ 沒有 culture/indigenous-language-revival.md"
+      ],
+      ["/society/mixed-schools", "knowledge/ 沒有 society/mixed-schools.md"]
+    ],
+    "knowledge/id/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/ja/Art/contemporary-taiwanese-literature.md": [
+      [
+        "/ja/art/post-martial-law-literature/",
+        "knowledge/ja/ 沒有 art/post-martial-law-literature.md"
+      ],
+      [
+        "/ja/art/postwar-taiwan-literature/",
+        "knowledge/ja/ 沒有 art/postwar-taiwan-literature.md"
+      ],
+      [
+        "/ja/art/taiwan-literature-history/",
+        "knowledge/ja/ 沒有 art/taiwan-literature-history.md"
+      ]
+    ],
+    "knowledge/ja/Culture/indigenous-peoples-16-tribes-cultural-map.md": [
+      [
+        "/ja/history/indigenous-peoples-history-and-renaming/",
+        "knowledge/ja/ 沒有 history/indigenous-peoples-history-and-renaming.md"
+      ],
+      [
+        "/ja/society/indigenous-land-rights/",
+        "knowledge/ja/ 沒有 society/indigenous-land-rights.md"
+      ],
+      [
+        "/ja/culture/indigenous-language-revitalization/",
+        "knowledge/ja/ 沒有 culture/indigenous-language-revitalization.md"
+      ],
+      [
+        "/ja/food/taiwan-indigenous-food-culture/",
+        "knowledge/ja/ 沒有 food/taiwan-indigenous-food-culture.md"
+      ],
+      [
+        "/ja/art/indigenous-contemporary-art/",
+        "knowledge/ja/ 沒有 art/indigenous-contemporary-art.md"
+      ]
+    ],
+    "knowledge/ja/Culture/taiwan-new-idol-generation.md": [
+      ["/music/台湾流行音樂", "knowledge/ 沒有 music/台湾流行音樂.md"],
+      ["/culture/台湾棒球文化", "knowledge/ 沒有 culture/台湾棒球文化.md"]
+    ],
+    "knowledge/ja/Economy/taiwan-stock-market.md": [
+      [
+        "/ja/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/ja/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ]
+    ],
+    "knowledge/ja/Food/golden-croissant.md": [
+      ["/geography/三峽老街", "knowledge/ 沒有 geography/三峽老街.md"],
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/ja/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/ja/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/ja/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/ja/History/1895-taiwan-resistance-war.md": [
+      [
+        "/ja/history/qing-dynasty-era/",
+        "knowledge/ja/ 沒有 history/qing-dynasty-era.md"
+      ]
+    ],
+    "knowledge/ja/History/375-rent-reduction.md": [
+      ["/ja/history/美援", "knowledge/ja/ 沒有 history/美援.md"],
+      ["/ja/economy/經濟奇蹟", "knowledge/ja/ 沒有 economy/經濟奇蹟.md"]
+    ],
+    "knowledge/ja/History/formosa-historical-name.md": [
+      [
+        "/ja/history/island-centric-history/",
+        "knowledge/ja/ 沒有 history/island-centric-history.md"
+      ]
+    ],
+    "knowledge/ja/History/indigenous-peoples-history-and-naming-movement.md": [
+      [
+        "/ja/society/indigenous-land-rights/",
+        "knowledge/ja/ 沒有 society/indigenous-land-rights.md"
+      ],
+      [
+        "/ja/culture/taiwan-indigenous-16-peoples-cultural-map/",
+        "knowledge/ja/ 沒有 culture/taiwan-indigenous-16-peoples-cultural-map.md"
+      ],
+      [
+        "/ja/culture/indigenous-language-revitalization/",
+        "knowledge/ja/ 沒有 culture/indigenous-language-revitalization.md"
+      ],
+      [
+        "/ja/food/taiwan-indigenous-food-culture/",
+        "knowledge/ja/ 沒有 food/taiwan-indigenous-food-culture.md"
+      ],
+      [
+        "/ja/art/indigenous-contemporary-art/",
+        "knowledge/ja/ 沒有 art/indigenous-contemporary-art.md"
+      ]
+    ],
+    "knowledge/ja/History/kmt-government-relocation-and-postwar-reconstruction.md": [
+      [
+        "/ja/history/economic-miracle/",
+        "knowledge/ja/ 沒有 history/economic-miracle.md"
+      ]
+    ],
+    "knowledge/ja/History/rover-incident-and-tauketok.md": [
+      [
+        "/ja/history/qing-dynasty-era/",
+        "knowledge/ja/ 沒有 history/qing-dynasty-era.md"
+      ],
+      [
+        "/ja/history/qing-dynasty-era/",
+        "knowledge/ja/ 沒有 history/qing-dynasty-era.md"
+      ],
+      [
+        "/ja/history/indigenous-peoples-history-and-renaming/",
+        "knowledge/ja/ 沒有 history/indigenous-peoples-history-and-renaming.md"
+      ],
+      [
+        "/ja/history/qing-dynasty-era/",
+        "knowledge/ja/ 沒有 history/qing-dynasty-era.md"
+      ]
+    ],
+    "knowledge/ja/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/ja/Music/fire-ex.md": [
+      [
+        "/ja/music/taiwan-indie-music/",
+        "knowledge/ja/ 沒有 music/taiwan-indie-music.md"
+      ]
+    ],
+    "knowledge/ja/Music/loh-tsui-kang-commune.md": [
+      [
+        "/ja/music/taiwan-indie-music/",
+        "knowledge/ja/ 沒有 music/taiwan-indie-music.md"
+      ]
+    ],
+    "knowledge/ja/Nature/taiwanese-indigenous-ecological-wisdom-conservation.md": [
+      [
+        "/ja/history/indigenous-peoples-history-and-renaming/",
+        "knowledge/ja/ 沒有 history/indigenous-peoples-history-and-renaming.md"
+      ],
+      [
+        "/ja/society/indigenous-land-rights/",
+        "knowledge/ja/ 沒有 society/indigenous-land-rights.md"
+      ],
+      [
+        "/ja/culture/taiwan-indigenous-16-peoples-cultural-map/",
+        "knowledge/ja/ 沒有 culture/taiwan-indigenous-16-peoples-cultural-map.md"
+      ],
+      [
+        "/ja/culture/indigenous-language-revitalization/",
+        "knowledge/ja/ 沒有 culture/indigenous-language-revitalization.md"
+      ],
+      [
+        "/ja/food/taiwan-indigenous-food-culture/",
+        "knowledge/ja/ 沒有 food/taiwan-indigenous-food-culture.md"
+      ],
+      [
+        "/ja/art/indigenous-contemporary-art/",
+        "knowledge/ja/ 沒有 art/indigenous-contemporary-art.md"
+      ]
+    ],
+    "knowledge/ja/People/chang-yu-sheng-singer.md": [
+      [
+        "/ja/music/taiwan-pop-music/",
+        "knowledge/ja/ 沒有 music/taiwan-pop-music.md"
+      ]
+    ],
+    "knowledge/ja/People/charles-le-gendre.md": [
+      [
+        "/ja/history/qing-dynasty-era/",
+        "knowledge/ja/ 沒有 history/qing-dynasty-era.md"
+      ],
+      [
+        "/ja/history/indigenous-peoples-history-and-renaming/",
+        "knowledge/ja/ 沒有 history/indigenous-peoples-history-and-renaming.md"
+      ],
+      [
+        "/ja/history/indigenous-peoples-history-and-renaming/",
+        "knowledge/ja/ 沒有 history/indigenous-peoples-history-and-renaming.md"
+      ],
+      [
+        "/ja/history/qing-dynasty-era/",
+        "knowledge/ja/ 沒有 history/qing-dynasty-era.md"
+      ]
+    ],
+    "knowledge/ja/People/chen-cheng-po.md": [
+      [
+        "/ja/history/transitional-justice/",
+        "knowledge/ja/ 沒有 history/transitional-justice.md"
+      ]
+    ],
+    "knowledge/ja/People/crowd-lu-indie-folk-treasure.md": [
+      ["/music/台湾独立音楽", "knowledge/ 沒有 music/台湾独立音楽.md"],
+      [
+        "/music/台湾嘻哈與饒舌發展",
+        "knowledge/ 沒有 music/台湾嘻哈與饒舌發展.md"
+      ]
+    ],
+    "knowledge/ja/People/henry-lee-forensic.md": [
+      [
+        "/ja/history/white-terror/",
+        "knowledge/ja/ 沒有 history/white-terror.md"
+      ]
+    ],
+    "knowledge/ja/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/ja/People/jensen-huang.md": [
+      [
+        "/ja/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/ja/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ],
+      [
+        "/ja/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/ja/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ]
+    ],
+    "knowledge/ja/People/jeremy-lin.md": [
+      [
+        "/society/台湾とアメリカの関係",
+        "knowledge/ 沒有 society/台湾とアメリカの関係.md"
+      ]
+    ],
+    "knowledge/ja/People/tai-yu-wu.md": [
+      [
+        "/ja/technology/semiconductor-industry/",
+        "knowledge/ja/ 沒有 technology/semiconductor-industry.md"
+      ]
+    ],
+    "knowledge/ja/People/tzuyu.md": [
+      ["/culture/台湾感性", "knowledge/ 沒有 culture/台湾感性.md"],
+      ["/history/台湾民主轉型", "knowledge/ 沒有 history/台湾民主轉型.md"]
+    ],
+    "knowledge/ja/People/wang-shaudi.md": [
+      [
+        "/ja/art/production-theater/",
+        "knowledge/ja/ 沒有 art/production-theater.md"
+      ]
+    ],
+    "knowledge/ja/People/yu-tiao-musician.md": [
+      [
+        "/ja/music/taiwan-indie-music/",
+        "knowledge/ja/ 沒有 music/taiwan-indie-music.md"
+      ],
+      [
+        "/ja/music/taiwan-indie-music/",
+        "knowledge/ja/ 沒有 music/taiwan-indie-music.md"
+      ]
+    ],
+    "knowledge/ja/Politics/central-election-commission.md": [
+      [
+        "/ja/history/democratization/",
+        "knowledge/ja/ 沒有 history/democratization.md"
+      ],
+      [
+        "/ja/history/democratization/",
+        "knowledge/ja/ 沒有 history/democratization.md"
+      ]
+    ],
+    "knowledge/ja/Politics/indigenous-district-chief-system.md": [
+      ["/politics/中選会制度", "knowledge/ 沒有 politics/中選会制度.md"]
+    ],
+    "knowledge/ja/Politics/political-donation-transparency.md": [
+      ["/politics/中選会制度", "knowledge/ 沒有 politics/中選会制度.md"]
+    ],
+    "knowledge/ja/Society/indigenous-land-justice-and-traditional-territories.md": [
+      [
+        "/ja/history/indigenous-peoples-history-and-renaming/",
+        "knowledge/ja/ 沒有 history/indigenous-peoples-history-and-renaming.md"
+      ],
+      [
+        "/ja/culture/taiwan-indigenous-16-peoples-cultural-map/",
+        "knowledge/ja/ 沒有 culture/taiwan-indigenous-16-peoples-cultural-map.md"
+      ],
+      [
+        "/ja/culture/indigenous-language-revitalization/",
+        "knowledge/ja/ 沒有 culture/indigenous-language-revitalization.md"
+      ],
+      [
+        "/ja/food/taiwan-indigenous-food-culture/",
+        "knowledge/ja/ 沒有 food/taiwan-indigenous-food-culture.md"
+      ]
+    ],
+    "knowledge/ja/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/ja/Society/united-front-tour-groups.md": [
+      ["/society/認知作戦", "knowledge/ 沒有 society/認知作戦.md"],
+      [
+        "/society/毒馬鈴薯認知作戦",
+        "knowledge/ 沒有 society/毒馬鈴薯認知作戦.md"
+      ]
+    ],
+    "knowledge/ja/Society/volunteering-and-civic-charity-in-taiwan.md": [
+      [
+        "/ja/society/disaster-volunteers/",
+        "knowledge/ja/ 沒有 society/disaster-volunteers.md"
+      ]
+    ],
+    "knowledge/ja/Technology/open-culture-foundation.md": [
+      ["/technology/台湾開源精神", "knowledge/ 沒有 technology/台湾開源精神.md"]
+    ],
+    "knowledge/ja/Technology/taiwan-ai-labs.md": [
+      [
+        "/technology/台湾人工知能発展と将来戦略",
+        "knowledge/ 沒有 technology/台湾人工知能発展と将来戦略.md"
+      ]
+    ],
+    "knowledge/ko/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/ko/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/ko/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/ko/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/ko/History/rover-incident-and-tauketok.md": [
+      ["/history/청치시기", "knowledge/ 沒有 history/청치시기.md"]
+    ],
+    "knowledge/ko/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/ko/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/ko/People/charles-le-gendre.md": [
+      [
+        "/ko/history/qing-dynasty-era/",
+        "knowledge/ko/ 沒有 history/qing-dynasty-era.md"
+      ],
+      [
+        "/ko/history/indigenous-peoples-history/",
+        "knowledge/ko/ 沒有 history/indigenous-peoples-history.md"
+      ],
+      [
+        "/ko/people/robert-swinhoe/",
+        "knowledge/ko/ 沒有 people/robert-swinhoe.md"
+      ]
+    ],
+    "knowledge/ko/People/chen-shui-bian-controversial-president.md": [
+      ["/people/진정중", "knowledge/ 沒有 people/진정중.md"]
+    ],
+    "knowledge/ko/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/ko/People/jensen-huang.md": [
+      [
+        "/ko/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/ko/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ],
+      [
+        "/ko/economy/tsmc-taiwan-semiconductor/",
+        "knowledge/ko/ 沒有 economy/tsmc-taiwan-semiconductor.md"
+      ]
+    ],
+    "knowledge/ko/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/ko/People/yu-tiao-musician.md": [
+      ["/ko/music/indie-music/", "knowledge/ko/ 沒有 music/indie-music.md"],
+      ["/ko/music/indie-music/", "knowledge/ko/ 沒有 music/indie-music.md"]
+    ],
+    "knowledge/ko/Politics/indigenous-district-chief-system.md": [
+      ["/history/민주화", "knowledge/ 沒有 history/민주화.md"]
+    ],
+    "knowledge/ko/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/ko/Society/taiwan-rural-education.md": [
+      [
+        "/society/대만을위한교육TFT",
+        "knowledge/ 沒有 society/대만을위한교육TFT.md"
+      ],
+      [
+        "/society/교육제도와입시문화",
+        "knowledge/ 沒有 society/교육제도와입시문화.md"
+      ],
+      ["/society/대만저출생위기", "knowledge/ 沒有 society/대만저출생위기.md"],
+      [
+        "/culture/대만원주민언어부흥운동",
+        "knowledge/ 沒有 culture/대만원주민언어부흥운동.md"
+      ]
+    ],
+    "knowledge/ko/Society/taiwan-zoos.md": [
+      [
+        "/ko/geography/biodiversity-hotspots/",
+        "knowledge/ko/ 沒有 geography/biodiversity-hotspots.md"
+      ],
+      [
+        "/ko/society/zoo-and-animal-ethics/",
+        "knowledge/ko/ 沒有 society/zoo-and-animal-ethics.md"
+      ]
+    ],
+    "knowledge/ko/Society/united-front-tour-groups.md": [
+      ["/society/인지전", "knowledge/ 沒有 society/인지전.md"],
+      ["/society/대만의-파룬궁", "knowledge/ 沒有 society/대만의-파룬궁.md"],
+      ["/people/보터왕", "knowledge/ 沒有 people/보터왕.md"],
+      ["/people/바징", "knowledge/ 沒有 people/바징.md"],
+      ["/society/독-감자-인지전", "knowledge/ 沒有 society/독-감자-인지전.md"]
+    ],
+    "knowledge/ko/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/pt/Economy/_Economy Hub.md": [
+      [
+        "/economy/台灣能源轉型與綠能產業",
+        "knowledge/ 沒有 economy/台灣能源轉型與綠能產業.md"
+      ]
+    ],
+    "knowledge/pt/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/pt/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/pt/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/pt/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/pt/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/pt/Music/_Music Hub.md": [
+      ["/people/五月天", "knowledge/ 沒有 people/五月天.md"]
+    ],
+    "knowledge/pt/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/pt/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/pt/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/pt/People/robert-swinhoe-naturalist.md": [
+      [
+        "/nature/ornitologia-de-formosa",
+        "knowledge/ 沒有 nature/ornitologia-de-formosa.md"
+      ],
+      [
+        "/history/era-da-restauracao-chinesa",
+        "knowledge/ 沒有 history/era-da-restauracao-chinesa.md"
+      ],
+      [
+        "/nature/especies-endemicas-de-taiwan",
+        "knowledge/ 沒有 nature/especies-endemicas-de-taiwan.md"
+      ],
+      [
+        "/nature/magpie-azul-de-taiwan",
+        "knowledge/ 沒有 nature/magpie-azul-de-taiwan.md"
+      ],
+      ["/people/li-xianede", "knowledge/ 沒有 people/li-xianede.md"],
+      [
+        "/history/guerra-do-ambul-xix-século",
+        "knowledge/ 沒有 history/guerra-do-ambul-xix-século.md"
+      ]
+    ],
+    "knowledge/pt/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/pt/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/ru/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/ru/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/ru/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/ru/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/ru/History/social-movements-during-japanese-rule.md": [
+      [
+        "/knowledge/History/二二八事件",
+        "knowledge/ 沒有 knowledge/二二八事件.md"
+      ],
+      [
+        "/knowledge/History/台灣民主轉型",
+        "knowledge/ 沒有 knowledge/台灣民主轉型.md"
+      ]
+    ],
+    "knowledge/ru/Nature/the-ornithology-of-formosa.md": [
+      ["/zh-tw/people/史溫侯", "knowledge/ 沒有 zh-tw/史溫侯.md"],
+      [
+        "/zh-tw/nature/台灣島嶼博物學",
+        "knowledge/ 沒有 zh-tw/台灣島嶼博物學.md"
+      ],
+      ["/zh-tw/history/清法戰爭", "knowledge/ 沒有 zh-tw/清法戰爭.md"],
+      ["/zh-tw/people/李仙得", "knowledge/ 沒有 zh-tw/李仙得.md"],
+      ["/zh-tw/nature/黑冠麻鷺", "knowledge/ 沒有 zh-tw/黑冠麻鷺.md"]
+    ],
+    "knowledge/ru/People/ethan-tu.md": [
+      ["/ru/technology/miin/", "knowledge/ru/ 沒有 technology/miin.md"],
+      ["/ru/technology/miin/", "knowledge/ru/ 沒有 technology/miin.md"],
+      ["/ru/technology/miin/", "knowledge/ru/ 沒有 technology/miin.md"]
+    ],
+    "knowledge/ru/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/ru/People/hur-plus-band.md": [
+      ["/people/五月天", "knowledge/ 沒有 people/五月天.md"]
+    ],
+    "knowledge/ru/People/jeremy-lin.md": [
+      ["/society/台灣與美國關係", "knowledge/ 沒有 society/台灣與美國關係.md"]
+    ],
+    "knowledge/ru/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/ru/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ],
+    "knowledge/vi/Economy/_Economy Hub.md": [
+      [
+        "/economy/台灣能源轉型與綠能產業",
+        "knowledge/ 沒有 economy/台灣能源轉型與綠能產業.md"
+      ]
+    ],
+    "knowledge/vi/Food/golden-croissant.md": [
+      ["/economy/台灣伴手禮經濟", "knowledge/ 沒有 economy/台灣伴手禮經濟.md"]
+    ],
+    "knowledge/vi/Food/taiwan-fruit-kingdom.md": [
+      ["/food/台灣芒果", "knowledge/ 沒有 food/台灣芒果.md"],
+      ["/food/麻豆文旦", "knowledge/ 沒有 food/麻豆文旦.md"],
+      ["/politics/鳳梨釋迦事件", "knowledge/ 沒有 politics/鳳梨釋迦事件.md"],
+      ["/food/有機農業", "knowledge/ 沒有 food/有機農業.md"]
+    ],
+    "knowledge/vi/Food/taiwan-vegetarian-culture.md": [
+      [
+        "/technology/台灣食品科技產業",
+        "knowledge/ 沒有 technology/台灣食品科技產業.md"
+      ]
+    ],
+    "knowledge/vi/Geography/hsinchu-city.md": [
+      ["/history/冷戰時期的台灣", "knowledge/ 沒有 history/冷戰時期的台灣.md"],
+      ["/culture/雞籠中元祭", "knowledge/ 沒有 culture/雞籠中元祭.md"]
+    ],
+    "knowledge/vi/History/pingpu-peoples.md": [
+      [
+        "/vi/culture/16-indigenous-peoples-cultural-map/",
+        "knowledge/vi/ 沒有 culture/16-indigenous-peoples-cultural-map.md"
+      ]
+    ],
+    "knowledge/vi/History/taiwan-transitional-justice.md": [
+      ["/vi/history/", "knowledge/vi/ 沒有 history/history.md"]
+    ],
+    "knowledge/vi/Lifestyle/ezway.md": [
+      [
+        "/technology/thương-mại-điện-tử-và-hệ-sinh-thái-thanh-toán-số",
+        "knowledge/ 沒有 technology/thương-mại-điện-tử-và-hệ-sinh-thái-thanh-toán-số.md"
+      ],
+      [
+        "/economy/chính-sách-thương-mại-quốc-tế",
+        "knowledge/ 沒有 economy/chính-sách-thương-mại-quốc-tế.md"
+      ],
+      [
+        "/economy/doanh-nghiệp-đài-loan-truyền-thông-trung-hoa",
+        "knowledge/ 沒有 economy/doanh-nghiệp-đài-loan-truyền-thông-trung-hoa.md"
+      ]
+    ],
+    "knowledge/vi/Music/_Music Hub.md": [
+      ["/people/五月天", "knowledge/ 沒有 people/五月天.md"]
+    ],
+    "knowledge/vi/Music/fire-ex.md": [
+      [
+        "/vi/music/taiwanese-independent-music/",
+        "knowledge/vi/ 沒有 music/taiwanese-independent-music.md"
+      ],
+      [
+        "/vi/music/taiwan-rock-history/",
+        "knowledge/vi/ 沒有 music/taiwan-rock-history.md"
+      ],
+      [
+        "/vi/music/taiwan-music-festivals/",
+        "knowledge/vi/ 沒有 music/taiwan-music-festivals.md"
+      ],
+      [
+        "/vi/music/zhang-xuanyu-and-anpu/",
+        "knowledge/vi/ 沒有 music/zhang-xuanyu-and-anpu.md"
+      ],
+      [
+        "/vi/music/turbid-river-public-association/",
+        "knowledge/vi/ 沒有 music/turbid-river-public-association.md"
+      ]
+    ],
+    "knowledge/vi/People/frank-huang-psmc.md": [
+      ["/vi/people/", "knowledge/vi/ 沒有 people/people.md"],
+      ["/vi/people/", "knowledge/vi/ 沒有 people/people.md"],
+      ["/vi/people/", "knowledge/vi/ 沒有 people/people.md"]
+    ],
+    "knowledge/vi/People/huang-hung-cheng.md": [
+      ["/politics/台灣選舉制度", "knowledge/ 沒有 politics/台灣選舉制度.md"]
+    ],
+    "knowledge/vi/People/jeremy-lin.md": [
+      [
+        "/vi/society/taiwan-us-relations",
+        "knowledge/vi/ 沒有 society/taiwan-us-relations.md"
+      ]
+    ],
+    "knowledge/vi/People/mavis-fan-singer.md": [
+      ["/people/dương-thừa-lâm", "knowledge/ 沒有 people/dương-thừa-lâm.md"],
+      ["/people/ngụy-như-hiên", "knowledge/ 沒有 people/ngụy-như-hiên.md"],
+      ["/people/trần-kiến-kỳ", "knowledge/ 沒有 people/trần-kiến-kỳ.md"],
+      ["/people/trịnh-nghi-nông", "knowledge/ 沒有 people/trịnh-nghi-nông.md"],
+      ["/people/khả-trí-thường", "knowledge/ 沒有 people/khả-trí-thường.md"]
+    ],
+    "knowledge/vi/Politics/absentee-voting-taiwan.md": [
+      [
+        "/politics/lịch-sử-rào-cản-quyền-bầu-cử/",
+        "knowledge/ 沒有 politics/lịch-sử-rào-cản-quyền-bầu-cử.md"
+      ],
+      [
+        "/politics/quy-trình-bỏ-phiếu/",
+        "knowledge/ 沒有 politics/quy-trình-bỏ-phiếu.md"
+      ],
+      [
+        "/politics/chế-độ-ủy-ban-bầu-cử-trung-ương/",
+        "knowledge/ 沒有 politics/chế-độ-ủy-ban-bầu-cử-trung-ương.md"
+      ]
+    ],
+    "knowledge/vi/Politics/indigenous-district-chief-system.md": [
+      [
+        "/politics/2026-nine-in-one-election",
+        "knowledge/ 沒有 politics/2026-nine-in-one-election.md"
+      ],
+      [
+        "/politics/what-is-nine-in-one-election",
+        "knowledge/ 沒有 politics/what-is-nine-in-one-election.md"
+      ],
+      [
+        "/politics/council-member-system",
+        "knowledge/ 沒有 politics/council-member-system.md"
+      ],
+      [
+        "/politics/central-election-commission-system",
+        "knowledge/ 沒有 politics/central-election-commission-system.md"
+      ],
+      ["/history/democratization", "knowledge/ 沒有 history/democratization.md"]
+    ],
+    "knowledge/vi/Society/pts-public-television-service.md": [
+      [
+        "/society/phương-tiện-truyền-thông-đài-loan-và-tự-do-báo-chí",
+        "knowledge/ 沒有 society/phương-tiện-truyền-thông-đài-loan-và-tự-do-báo-chí.md"
+      ],
+      [
+        "/society/tạp-chí-thiên-hạ",
+        "knowledge/ 沒有 society/tạp-chí-thiên-hạ.md"
+      ],
+      [
+        "/culture/đài-loan-tổng-hợp",
+        "knowledge/ 沒有 culture/đài-loan-tổng-hợp.md"
+      ],
+      [
+        "/music/sáng-tác-phim-ảnh-truyền-hình-đài-loan",
+        "knowledge/ 沒有 music/sáng-tác-phim-ảnh-truyền-hình-đài-loan.md"
+      ],
+      [
+        "/economy/dùng-ngoài-phim-hoạt-hình-đài-loan",
+        "knowledge/ 沒有 economy/dùng-ngoài-phim-hoạt-hình-đài-loan.md"
+      ],
+      [
+        "/culture/tiết-mục-truyền-thống-và-lễ-kỷ-niệm",
+        "knowledge/ 沒有 culture/tiết-mục-truyền-thống-và-lễ-kỷ-niệm.md"
+      ],
+      [
+        "/society/viện-thiết-kế-đài-loan",
+        "knowledge/ 沒有 society/viện-thiết-kế-đài-loan.md"
+      ]
+    ],
+    "knowledge/vi/Society/stray-animal-culture.md": [
+      [
+        "/nature/bảo-tồn-mèo-rừng-đài-loan",
+        "knowledge/ 沒有 nature/bảo-tồn-mèo-rừng-đài-loan.md"
+      ],
+      [
+        "/nature/gấu-đen-đài-loan",
+        "knowledge/ 沒有 nature/gấu-đen-đài-loan.md"
+      ],
+      [
+        "/nature/chim-đất-đài-loan",
+        "knowledge/ 沒有 nature/chim-đất-đài-loan.md"
+      ],
+      [
+        "/nature/vấn-đề-kính-cửa-chim-đài-loan",
+        "knowledge/ 沒有 nature/vấn-đề-kính-cửa-chim-đài-loan.md"
+      ],
+      [
+        "/society/đạo-đức-vườn-bách-thú-và-động-vật-biểu-diễn",
+        "knowledge/ 沒有 society/đạo-đức-vườn-bách-thú-và-động-vật-biểu-diễn.md"
+      ]
+    ],
+    "knowledge/vi/Society/taiwan-regenerative-medicine-laws.md": [
+      [
+        "/technology/台灣生技產業發展",
+        "knowledge/ 沒有 technology/台灣生技產業發展.md"
+      ],
+      ["/economy/台灣醫療產業", "knowledge/ 沒有 economy/台灣醫療產業.md"]
+    ],
+    "knowledge/vi/Technology/taiwan-game-jam-community.md": [
+      [
+        "/zh-tw/technology/台灣遊戲產業與數位娛樂",
+        "knowledge/ 沒有 zh-tw/台灣遊戲產業與數位娛樂.md"
+      ],
+      ["/zh-tw/technology/赤燭遊戲", "knowledge/ 沒有 zh-tw/赤燭遊戲.md"],
+      [
+        "/zh-tw/technology/台灣開源精神",
+        "knowledge/ 沒有 zh-tw/台灣開源精神.md"
+      ]
+    ]
+  }
+}

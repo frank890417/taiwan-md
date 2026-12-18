@@ -1,0 +1,556 @@
+════ 122 人跨語言拼法不一致（共 235 人）════
+
+三毛  slug=People/san-mao
+    San Mao                              en,fr,id
+    Sanmao                               de,es,pt
+    Tam Mao                              vi
+
+何飛鵬  slug=People/he-feipeng
+    Ho Fei-peng                          fr,id,pt
+    He Feipeng                           de,es
+
+八炯  slug=People/pa-chiung-political-youtuber
+    Pa Chiung                            en,es,fr,id,pt
+    Ba Jeng                              vi
+
+八田與一  slug=People/hatta-yoichi
+    Yoichi Hatta                         de,en,es
+    Hatta Yoichi                         fr,pt
+    Yichi Hatta                          id
+
+劉安婷  slug=People/liu-an-ting-teach-for-taiwan
+    Liu An-ting                          en,es,pt
+    Liu An-Ting                          fr
+
+卓榮泰  slug=People/cho-jung-tai
+    Cho Jung-tai                         en,es,fr,pt
+    Zhao Rongtai                         vi
+
+南珉貞  slug=People/nam-min-jung
+    Nam Min-jeong                        de,id,pt
+    Nam Min-jung                         en,es,fr
+    Nam Minh Trinh                       vi
+
+吳大猷  slug=People/tai-yu-wu
+    Wu Ta-You                            id,pt
+    Tai Yu Wu                            es
+    Wu Da-You                            fr
+    Wu Ta-you                            en
+    Wu Ta-yu                             de
+
+周子瑜  slug=People/tzuyu
+    Tzuyu                                en,es,id,pt
+    Chou Tzu-yu                          de,fr
+
+嚴長壽  slug=People/stanley-yen
+    Stanley Yen                          en,es
+    Yan Chang-shou                       id,pt
+    Yen Chang-shou                       fr
+
+季麟連  slug=People/ji-lin-lian
+    Ji Lin-lian                          en,id,pt
+    Chi Lin-lien                         fr
+    Ji Linlian                           es
+
+孫燕姿  slug=People/stefanie-sun
+    Stefanie Sun                         de,en,es,fr,id,pt
+    Sun Yanzi                            vi
+
+安芝儇  slug=People/ahn-ji-hyun
+    Ahn Ji-hyun                          de,en,es,fr,vi
+    An Chi-hyun                          pt
+    An Ji-hyun                           id
+
+尹衍樑  slug=People/samuel-yin-yan-liang
+    Samuel Yin                           en,es,fr
+    Yin Yen-liang                        id,pt
+
+席慕蓉  slug=People/ximurong
+    Xi Murong                            de,en,fr,id,pt
+    Ximurong                             es
+
+張志祺  slug=People/shasha77-chang-chih-chi
+    Chang Chih-chi                       en,es,fr,pt
+    Zhang Zhiqi                          id
+
+彎彎  slug=People/wanwan-taiwan-blog-cartoonist
+    Wanwan                               en,es,fr
+    Wan-wan                              pt
+
+徐佳瑩  slug=People/lala-hsu-singer
+    Lala Hsu                             es,fr,pt
+    LaLa Hsu                             en,id
+
+施振榮  slug=People/stan-shih
+    Stan Shih                            en,fr,pt,vi
+    Shi Zhen-rong                        es
+
+施明德  slug=People/shih-ming-te
+    Shih Ming-teh                        de,es,fr,id,pt
+    Shih Ming-te                         en
+
+明華園  slug=People/ming-hua-yuan
+    Ming Hua Yuan                        en,es,fr
+    Ming Hwa Yuan                        de,id,pt
+
+曹興誠  slug=People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender
+    Tsao Hsing-cheng                     es,id
+    Cao Xingcheng                        pt
+    Morris Chang vs. Chang Hsin-cheng    en
+    Robert Tsao                          fr
+
+曾博恩  slug=People/bernard-tseng
+    Tseng Po-en                          es,fr,pt
+    Bernard Tseng                        vi
+    Brian Tseng                          en
+
+曾雅妮  slug=People/yani-tseng
+    Yani Tseng                           en,es,pt
+    Tseng Ya-ni                          fr,id
+
+朱一貴  slug=People/chu-yi-kuei-qing-rebel
+    King Duck Zhu Yigui                  en
+    Raja Bebek Zhu Yigui                 id
+
+朱天文  slug=People/chu-tien-wen
+    Chu Tien-wen                         de,en,fr,id,pt
+    Chu Tianwen                          es
+
+朱宗慶  slug=People/zhu-zong-qing
+    Chu Tsung-ching                      id
+    Ju Tzong-ching                       pt
+    Zhu Zong-qing                        en
+    Zhu Zongqing                         es
+
+朱經武  slug=People/chu-ching-wu
+    Chu Ching-wu                         es,fr
+    Paul Ching-Wu Chu                    en
+    Paul Chu                             id
+
+朴星垠  slug=People/park-sung-eun-actress
+    Park Seung-eun                       id,pt
+    Park Seong-eun                       de
+    Park Sung-eun                        vi
+
+李仙得  slug=People/charles-le-gendre
+    Charles Le Gendre                    en,es,id,pt
+    Le Gendre                            fr
+    Li Xian De                           vi
+
+李國修  slug=People/li-guoxiu
+    Li Guoxiu                            en,es,fr,id
+    Lee Kuo-hsiu                         pt
+
+李宗盛  slug=People/li-zongsheng
+    Jonathan Lee                         en,es,pt
+    Lee Tsung-sheng                      fr
+
+李昂  slug=People/li-ang
+    Li Ang                               de,en,fr,id,pt
+    Li-ang                               es
+
+李晧禎  slug=People/lee-ho-jung
+    Lee Ho-jung                          de,en,es,fr
+    Lee Ho-chen                          id
+    Li Hao-chen                          pt
+
+李智凱  slug=People/li-chih-kai
+    Li Chih-kai                          en,es,fr
+    Lee Chih-kai                         id,pt
+
+李珠珢  slug=People/lee-ju-eun
+    Lee Ju-yeon                          id,pt
+    Lee Ju-eun                           de
+
+李遠哲  slug=People/lee-yuan-tseh
+    Li Yuan-che                          de,en,es,fr
+    Lee Yuan-tseh                        id,pt
+
+李雅英  slug=People/lee-ah-young
+    Lee Ah-young                         de,en,es,fr
+    Lee A-yeong                          pt
+    Lee Ya-ying                          id
+
+杜奕瑾  slug=People/ethan-tu
+    Du Yi-Jin                            fr
+    Ethan Tu                             es
+
+杜潘芳格  slug=People/tu-pan-fangke
+    Du Pan Fang-ge                       en,pt
+    Tu Pan Fang-ke                       es
+
+杜聰明  slug=People/du-congming-founder-of-modern-medicine-in-taiwan
+    Du Congming                          en,es,pt
+    Du Cong-ming                         fr
+    Tu Tsung-ming                        id
+
+林啟維  slug=People/lin-chi-wei-social-innovator
+    Lin Chi-Wei                          en,es,fr
+    Chi-Wei Lin                          id
+    Lin Chi-wei                          pt
+
+林強  slug=People/lim-giong
+    Lim Giong                            de,en,es,fr,id
+    Lin Qiang                            pt
+
+林懷民  slug=People/lin-hwai-min
+    Lin Hwai-min                         de,fr,id,pt
+    Lin Hsui-min                         en
+
+林琪兒  slug=People/lin-chi-er-astronaut  zh 原文給：Kjell N. Lindgren
+    Kjell Lindgren                       fr
+    Kjell N. Lindgren                    id
+    Lin Chi-er                           en
+    Lin Kuei-er                          pt
+    Lin Qier                             es
+
+林百里  slug=People/lin-bai-li
+    Lin Bai-li                           de,en,es,pt
+    Lin Bai-Li                           fr
+    Lin Pai-li                           id
+
+林義傑  slug=People/kevin-lin-ultramarathon-desert-pioneer
+    Lin Yi-chie                          fr
+    Lin Yi-chieh                         en
+    Lin Yi-jie                           pt
+
+林義雄  slug=People/lin-yi-hsiung-democracy-advocate-tragedy-survivor
+    Lin Yi-hsiung                        fr,pt
+    Lin Yih-hsiung                       es
+    Lin Yixiong                          en
+
+林青霞  slug=People/brigitte-lin-legendary-actress
+    Brigitte Lin                         de,en,es,id
+    Brigitte Lin Ching-hsia              fr
+    Lin Ching-hsia                       pt
+
+桂綸鎂  slug=People/gwei-lun-mei-versatile-taiwanese-actress
+    Gwei Lun-mei                         es,id
+    Guei Lun-Mei                         fr
+    Gwei Lun Mei                         pt
+    Gwei Lun-Mei                         en
+
+楊勇緯  slug=People/yang-yung-wei-judo-olympic-silver
+    Yang Yung-wei                        de,es,fr,id,pt
+    Yang Yung-Wei                        en
+
+楊右任  slug=People/yang-you-ren-shoes-for-hope-taiwan-youth-hero
+    Yang You-ren                         en,es,fr
+    Yang Yu-jen                          pt
+
+楊德昌  slug=People/yang-dechang
+    Edward Yang                          en,es,id,pt
+    Yang Dechang                         fr
+
+楊深坑  slug=People/yang-shen-keng-educator
+    Yang Shen-keng                       es,fr,id,pt
+    Yang Shen-Keng                       en
+
+楊維哲  slug=People/yang-wei-cher
+    Yang Wei-cher                        en,es
+    Yang Wei-zhe                         id,pt
+    Yang Wei-che                         fr
+
+殷海光  slug=People/yin-haiguang-liberalism-philosopher
+    Yin Haiguang                         id,pt
+    Yin Hai-Guang                        en
+
+江蕙  slug=People/jody-chiang
+    Jody Chiang                          de,en,fr,pt
+    Jiang Hui                            id
+
+沈文程  slug=People/shen-wencheng
+    Shen Wencheng                        en,es,fr
+    Shen Wen-cheng                       id,pt
+
+沈聖博  slug=People/shen-sheng-po
+    Shen Sheng-po                        es,id,pt
+    Shen Sheng-Bo                        fr
+    Shen Sheng-Po                        en
+
+洪婕倪  slug=People/hung-chieh-ni
+    Hong Ni                              en,es,fr,id
+    Hong Li                              pt
+    Hung Chieh-ni                        de
+
+洪醒夫  slug=People/hung-hsing-fu
+    Hung Sing-fu                         de,en,es,fr
+    Hong Hsing-fu                        pt
+    Hong Xingfu                          id
+
+王小棣  slug=People/wang-shaudi
+    Wang Hsiao-ti                        fr,pt
+    Wang Shaudi                          en,es
+    Wang Shaodi                          id
+
+王建民  slug=People/chien-ming-wang-mlb-sinker-ace
+    Chien-Ming Wang                      en,es,fr,pt,vi
+    Wang Chien-ming                      de,id
+
+王永慶  slug=People/yung-ching-wang-formosa-plastics-founder
+    Wang Yung-ching                      de,es,fr,id,pt
+    Yung-ching Wang                      en
+
+王福瑞  slug=People/fujui-wang
+    Fujui Wang                           en,es,fr
+    Wang Fujui                           pt
+
+白先勇  slug=People/pai-hsien-yung-literary-master
+    Pai Hsien-yung                       de,en,es,id,pt
+    Bai Xianyong                         fr
+
+盧秀燕  slug=People/lu-hsiu-yan
+    Lu Hsiu-yan                          en,fr
+    Lu Hsiu-yen                          es,pt
+
+童子賢  slug=People/tung-tzu-hsien-tech-humanist
+    Tung Tzu-hsien                       es,fr
+    Tong Tzu-hsien                       pt
+    Tzu-Hsien Tung                       en
+
+簡立峰  slug=People/jamie-lin-ai-industry-pioneer
+    Lee-Feng Chien                       en,es,fr
+    Chien Li-feng                        pt
+    Jamie Lin                            id
+
+紀懷新  slug=People/chi-huai-hsin  zh 原文給：Ed H. Chi
+    Chi Huai-hsin                        es,fr,vi
+    Ed Chi                               en,pt
+
+聶永真  slug=People/nieh-yung-jen
+    Nieh Yung-jen                        es,fr,vi
+    Aaron Nieh                           en
+
+范曉萱  slug=People/mavis-fan-singer
+    Mavis Fan                            de,en,es,fr,id,vi
+    Fan Xiaoxuan                         pt
+
+莊智淵  slug=People/chuang-chih-yuan-table-tennis-legend
+    Chuang Chih-yuan                     es,fr,pt,vi
+    Chuang Chih-Yuan                     en
+    Zhuang Zhiyuan                       id
+
+莊朱玉女  slug=People/chuang-chu-yu-nu-ten-dollar-cafeteria-grandma
+    Chuang Chu Yu-nu                     en,id,pt
+    Chuang Chu-yu-nu                     es,fr
+
+莫那·魯道  slug=People/mona-rudao
+    Mona Ludo                            es,id
+    Mona Rudao                           de,fr
+    Mona Lodo                            en
+    Mona Ruata                           pt
+
+葉丙成  slug=People/yeh-ping-cheng-education-innovator
+    Yeh Bing-cheng                       de,en,fr
+    Bing-Cheng Yeh                       pt
+    Yeh Ping-cheng                       id
+
+葉國一  slug=People/yeh-kuo-yi-electronics-manufacturing-pioneer
+    Yeh Kuo-yi                           en,es,fr
+    Yeh Kuo-I                            pt
+
+蔡阿嘎  slug=People/tsai-a-ga-youtuber
+    Tsai A-ga                            es,fr,id,pt
+    Tsai A-Ga                            en
+
+蔡黑皮  slug=People/tsai-heipi
+    Cai Heipi                            en,es
+    Tsai Hei-pi                          de,pt
+    Tsai Hei Pi                          id
+    Tsai Heipi                           fr
+
+蔣為文  slug=People/chiung-wi-vun
+    Chiang Wei-wen                       fr,id,pt
+    Chang Wei-wen                        en
+    Tsai Wei-wen                         es
+
+蕭上農  slug=People/tony-hsiao-inside-founder
+    Tony Hsiao                           en,fr,pt
+    Hsiao Shang-nung                     id
+
+蕭美琴  slug=People/hsiao-bi-khim
+    Hsiao Bi-khim                        es,fr,id,pt
+    Bi-khim Hsiao                        en
+
+蕭青陽  slug=People/xiao-qing-yang-grammy-designer
+    Xiao Qing-yang                       de,es,fr
+    Hsiao Ching-yang                     pt
+    Xiao Qing-Yang                       en
+
+蘇巧慧  slug=People/su-chiao-hui
+    Su Chiao-hui                         en,es,fr,id,pt
+    Su Qiaowei                           vi
+
+許文龍  slug=People/xu-wen-long-chimei-founder-violin-entrepreneur
+    Hsu Wen-lung                         id,pt
+    Xu Wenlong                           es,fr
+    Xu Wen-long                          en
+
+許芳宜  slug=People/fang-yi-sheu-body-storyteller
+    Fang-Yi Sheu                         en,es,fr
+    Hsu Fang-yi                          id,pt
+
+謝淑薇  slug=People/su-wei-hsieh-wimbledon-champion
+    Hsieh Su-wei                         de,en,fr,id,pt
+    Su-wei Hsieh                         es
+
+豬哥亮  slug=People/zhuge-liang-showman
+    Chu Ke-liang                         en,fr,id
+    Chu Ko Liang                         es
+    Chu Ko-liang                         pt
+    Zhu Geliang                          de
+
+賈永婕  slug=People/chia-yung-chieh
+    Chia Yung-chieh                      en,es,fr
+    Janet Chia                           ja
+    Jenny Jia                            pt
+
+這群人  slug=People/tgop
+    Ce groupe                            fr
+    Diese Gruppe                         de
+    Este grupo                           es
+    TGOP                                 id
+    This Group                           en
+
+連穎  slug=People/lien-ying  zh 原文給：Erin
+    Lien Ying                            en,es,fr
+    Lian Ying                            pt
+
+邊荷律  slug=People/byun-ha-yul
+    Byun Ha-yul                          de,en,es,fr,vi
+    Byeon Ha-ryul                        id
+    Byun Ha-ryul                         pt
+
+郁永河  slug=People/yu-yong-he
+    Yu Yong-he                           es
+    Yu Yonghe                            en
+    Yu Yung-ho                           pt
+
+郭台銘  slug=People/terry-gou
+    Terry Gou                            de,en,es,fr,pt,vi
+    Kuo T'ai-ming                        id
+
+郭正光  slug=People/kuo-cheng-kuang
+    Kuo Cheng-kuang                      en,es,id
+    Kuo Cheng-Kuang                      fr
+    Mike Kuo                             pt
+
+郭泓志  slug=People/hong-chih-kuo-taiwanese-left-handed-pitcher
+    Hong-Chih Kuo                        en,es,fr
+    Kuo Hong-chih                        pt,vi
+    Kuo Hung-chih                        id
+
+鄧雨賢  slug=People/deng-yu-xian-taiwanese-song-composer
+    Deng Yuxian                          de,en,es,id
+    Deng Yu-xian                         fr
+    Teng Yu-hsien                        pt
+
+鄭南榕  slug=People/zheng-nanrong
+    Zheng Nanrong                        en,es,fr
+    Cheng Nan-jung                       de,pt
+
+鄭宜農  slug=People/cheng-i-nung  zh 原文給：Enno Cheng
+    Enno Cheng                           en,es,fr,id,pt
+    Zheng Yilong                         vi
+
+鄭愁予  slug=People/cheng-chou-yu-poet
+    Cheng Chou-yu                        en,es,fr,pt
+    Zheng Chou-yu                        id
+    Zheng Chouyu                         vi
+
+鄭文琦  slug=People/cheng-wen-chi
+    Cheng Wen-chi                        es,fr,pt
+    Chun Wen-chi                         en
+    Zheng Wenqi                          id
+
+鄭麗文  slug=People/cheng-li-wun
+    Cheng Li-wen                         en,fr,ja
+    Cheng Li-wun                         es,vi
+    Zheng Liwen                          pt
+
+金針菇  slug=People/jin-enoki  zh 原文給：Jin
+    Jin Enoki                            es
+    Jin-enoki                            fr
+
+鈕承澤  slug=People/niu-cheng-ze-controversial-filmmaker-monga-director
+    Doze Niu                             fr,pt
+    Niu Cheng-Ze                         en
+    Niu Chengze                          es
+
+鍾理和  slug=People/zhong-lihe-nativeland-eternal-seeker
+    Zhong Lihe                           de,en,es,fr
+    Chung Li-ho                          id,pt
+
+阿滴  slug=People/ray-du-english-youtuber
+    Ray Du                               en,es,fr,pt
+    A-Di                                 vi
+
+阿翰  slug=People/a-han
+    A-Han                                en,es,fr,pt
+    Ah Han                               id
+
+陳俊良  slug=People/chen-chun-liang-design-poet
+    Chen Chun-liang                      es,fr,pt
+    Chen Chun-Liang                      en
+
+陳偉殷  slug=People/chen-wei-yin-mlb-pitcher
+    Chen Wei-yin                         de,es,id
+    Wei-Yin Chen                         en,fr,pt
+    Chen Wei-Yin                         vi
+
+陳士駿  slug=People/steve-chen-youtube-cofounder
+    Steve Chen                           de,en,es,pt
+    Chen Shih-chun                       fr,id
+
+陳昇  slug=People/bobby-chen-indie-music-pioneer
+    Bobby Chen                           en,es,fr
+    Chen Sheng                           id,pt
+
+陳致中  slug=People/chen-chih-chung
+    Chen Chih-chung                      en,es,fr,id
+    Chen Zhi-zhong                       pt
+
+陽岱鋼  slug=People/yang-dai-kang-taiwanese-baseball-star-in-japan
+    Yang Dai-kang                        de,es,fr,id,pt
+    Yang Dai-Kang                        en
+
+馬偕  slug=People/george-leslie-mackay  zh 原文給：George Leslie Mackay
+    Lieber ausbrennen als verrosten      de
+    Preferir consumirse que oxidarse     es
+    Rather Burn Out Than Rust Out        en
+
+魏哲家  slug=People/cc-wei
+    C.C. Wei                             es,fr,id,pt
+    C. C. Wei                            en
+
+魏如萱  slug=People/waa-wei-singer
+    Waa Wei                              en,es,pt
+    Wei Ru-xuan                          fr
+
+黃光雄  slug=People/huang-guang-xiong-educator
+    Huang Guang-xiong                    en,id
+    Huang Guangxiong                     es,fr
+    Huang Kuang-hsiung                   pt,vi
+
+黃大煒  slug=People/david-wong
+    David Wong                           en,es,fr
+    David Huang                          id
+
+黃少雍  slug=People/huang-shao-yong-musician
+    Huang Shao-yong                      en,fr,id,pt
+    Huang Shaoyong                       es
+
+黃山料  slug=People/huang-shan-liao
+    Huang Shan-liao                      en,es,id,ja,ko,pt
+    Huang Shanliao                       fr
+
+黃氏兄弟  slug=People/huang-brothers-youtubers  zh 原文給：Huang Brothers
+    Hermanos Huang                       es
+    Huang Brothers                       en
+    Saudara Huang                        id
+
+龍應台  slug=People/lung-ying-tai
+    Lung Ying-tai                        de,en,id,pt
+    Long Yingtai                         es,fr
+
+哪個拼法是對的要人來定（OBSERVER-QUEUE #63）——這支不裁決。

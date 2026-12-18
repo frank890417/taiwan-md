@@ -1,0 +1,3 @@
+總命中 2160 檔 659
+落在 frontmatter 的命中 92 {'hi': 28, 'vi': 21, 'ar': 3, 'id': 8, 'de': 8, 'pt': 8, 'es': 2, 'en': 1, 'fr': 3, 'ru': 2, 'ko': 5, 'ja': 3} {'other-frontmatter': 76, 'hash': 16}
+扣掉 frontmatter 後仍有命中的檔 637

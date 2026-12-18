@@ -1,0 +1,207 @@
+# measured: 2026-12-19 00:59:53 +0800
+## A) 12-17 「41 篇孤兒」— commit 242ad5d40f file list (subject says ko 批次 6 篇)
+# cmd: git show --name-status --format='%ci %h %s' 242ad5d40f
+2026-12-17 08:57:03 +0800 242ad5d40f 🧬 [semiont] babel: ko 批次 6 篇（unified dispatcher, worker=macm4max+nemo）
+
+M	knowledge/_translation-status.json
+A	knowledge/ar/History/opening-the-mountains-pacifying-indigenous.md
+M	knowledge/ar/History/taiwan-cultural-association.md
+A	knowledge/ar/People/koo-hsien-jung.md
+A	knowledge/de/Geography/wuri.md
+A	knowledge/de/People/peng-ming-min.md
+A	knowledge/en/Culture/orphan-of-asia.md
+A	knowledge/en/History/red-shirt-movement-and-chen-shui-bian-cases.md
+A	knowledge/en/People/koo-hsien-jung.md
+A	knowledge/es/People/koo-hsien-jung.md
+M	knowledge/es/People/lee-teng-hui.md
+A	knowledge/es/Technology/ai-generated-video.md
+A	knowledge/fr/Economy/sihai-youlong.md
+A	knowledge/fr/People/chen-yi.md
+A	knowledge/fr/People/koo-hsien-jung.md
+M	knowledge/fr/People/lee-teng-hui.md
+A	knowledge/fr/People/peng-ming-min.md
+A	knowledge/hi/Culture/orphan-of-asia.md
+M	knowledge/hi/Economy/night-market-economics.md
+A	knowledge/hi/History/lin-family-massacre.md
+A	knowledge/hi/History/opening-the-mountains-pacifying-indigenous.md
+A	knowledge/hi/People/peng-ming-min.md
+A	knowledge/id/Economy/bafang-dumpling.md
+A	knowledge/id/History/opening-the-mountains-pacifying-indigenous.md
+M	knowledge/id/History/taiwan-cultural-association.md
+A	knowledge/id/People/koo-hsien-jung.md
+A	knowledge/id/People/peng-ming-min.md
+A	knowledge/ja/Geography/fengyuan.md
+A	knowledge/ja/Technology/taide.md
+M	knowledge/ko/About/origin-story.md
+M	knowledge/ko/Food/taiwan-sauces-and-seasonings.md
+M	knowledge/ko/Music/eggplant-egg-band.md
+M	knowledge/ko/Music/taiwanese-hokkien-song-evolution.md
+A	knowledge/ko/People/koo-hsien-jung.md
+A	knowledge/pt/Geography/fengyuan.md
+A	knowledge/pt/History/taiwanese-peoples-party-1927.md
+A	knowledge/pt/People/koo-hsien-jung.md
+M	knowledge/pt/People/lee-teng-hui.md
+A	knowledge/ru/Economy/bafang-dumpling.md
+A	knowledge/ru/Music/accusefive.md
+A	knowledge/ru/People/koo-hsien-jung.md
+M	knowledge/ru/People/lee-teng-hui.md
+A	knowledge/ru/People/peng-ming-min.md
+A	knowledge/vi/People/chen-yi.md
+A	knowledge/vi/People/koo-hsien-jung.md
+A	knowledge/vi/People/peng-ming-min.md
+
+# per-lang count of translation files in it:
+   3 knowledge/ar/
+   2 knowledge/de/
+   3 knowledge/en/
+   3 knowledge/es/
+   5 knowledge/fr/
+   5 knowledge/hi/
+   5 knowledge/id/
+   2 knowledge/ja/
+   5 knowledge/ko/
+   4 knowledge/pt/
+   5 knowledge/ru/
+   3 knowledge/vi/
+
+## B) 12-18 「83 份」— files deleted by 6ecb9e6855, and the commit that had added each
+# cmd: for p in $(git show --diff-filter=D --name-only --format= 6ecb9e6855); git log origin/main --diff-filter=A -1 --format='%ci %h %s' 6ecb9e6855^ -- $p
+      83
+# grouped by adding commit:
+   1 2026-12-18 01:37:56 +0800|5cb7db027f|🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=macm4max）
+   1 2026-12-18 01:38:14 +0800|0457af2e9f|🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=macm4max）
+   1 2026-12-18 02:19:47 +0800|17c7fdebf7|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max）
+   2 2026-12-18 02:44:20 +0800|ba16df149b|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max）
+   3 2026-12-18 02:47:13 +0800|6a74aea3c2|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 02:55:28 +0800|837911d78f|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max）
+   2 2026-12-18 03:35:11 +0800|ba512ca85b|🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）
+   3 2026-12-18 03:39:50 +0800|fa70bc6373|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 04:00:58 +0800|0b65742397|🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max）
+   1 2026-12-18 04:06:49 +0800|622c346306|🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=macm4max）
+   2 2026-12-18 04:11:59 +0800|c020698703|🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   3 2026-12-18 04:12:22 +0800|4c2878756d|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   3 2026-12-18 04:17:31 +0800|c2dae75e20|🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）
+   3 2026-12-18 04:18:00 +0800|3ed2e08a37|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 04:18:23 +0800|f213dac05c|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 04:20:24 +0800|69d427820c|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 05:06:24 +0800|867b6ae26a|🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 05:14:55 +0800|fb14cd4806|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   3 2026-12-18 05:47:54 +0800|b88bc5738a|🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 05:53:29 +0800|f1269ea07c|🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 05:56:33 +0800|9c4dfecac5|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo）
+   2 2026-12-18 06:40:19 +0800|28abfc1173|🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max）
+   2 2026-12-18 06:48:19 +0800|f8eb1cef7f|🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=nemo）
+   2 2026-12-18 06:52:08 +0800|8825aa4300|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   3 2026-12-18 06:59:56 +0800|22aa0354e1|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）
+   3 2026-12-18 07:14:44 +0800|fee079d855|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max）
+   3 2026-12-18 07:25:07 +0800|75688ef429|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=nemo）
+   2 2026-12-18 07:35:24 +0800|191f714265|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=nemo）
+   3 2026-12-18 07:52:41 +0800|46c90130f3|🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max）
+   2 2026-12-18 08:08:54 +0800|370860c969|🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=nemo）
+   3 2026-12-18 08:10:59 +0800|0f3807fa7c|🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=macm4max+nemo）
+   1 2026-12-18 08:18:17 +0800|d509ebba17|🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 08:25:16 +0800|207431be10|🧬 [semiont] babel: pt 批次 6 篇（unified dispatcher, worker=macm4max+nemo）
+   3 2026-12-18 08:26:00 +0800|83807f9e7b|🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 08:26:23 +0800|ce78526a79|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=nemo）
+   1 2026-12-18 08:27:07 +0800|6e064d7e48|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 08:27:28 +0800|dddeb4161b|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）
+   2 2026-12-18 08:27:50 +0800|58ce472d2a|🧬 [semiont] babel: fr 批次 5 篇（unified dispatcher, worker=macm4max）
+   1 2026-12-18 08:28:11 +0800|3f0246d17a|🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）
+# added-time range:
+2026-12-18 01:37:56 +0800
+2026-12-18 08:28:11 +0800
+# full list:
+2026-12-18 01:37:56 +0800|5cb7db027f|🧬 [semiont] babel: en 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/en/Society/taiwan-drug-policy-history.md
+2026-12-18 01:38:14 +0800|0457af2e9f|🧬 [semiont] babel: id 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/id/Society/taiwan-drug-policy-history.md
+2026-12-18 02:19:47 +0800|17c7fdebf7|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/ja/Technology/guardian-mountain.md
+2026-12-18 02:44:20 +0800|ba16df149b|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/es/Society/taiwan-drug-policy-history.md
+2026-12-18 02:44:20 +0800|ba16df149b|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/es/Technology/guardian-mountain.md
+2026-12-18 02:47:13 +0800|6a74aea3c2|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Economy/mailiao-reclaimed-land.md
+2026-12-18 02:47:13 +0800|6a74aea3c2|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Society/taiwan-drug-policy-history.md
+2026-12-18 02:47:13 +0800|6a74aea3c2|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Technology/guardian-mountain.md
+2026-12-18 02:55:28 +0800|837911d78f|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/fr/Society/taiwan-drug-policy-history.md
+2026-12-18 02:55:28 +0800|837911d78f|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/fr/Technology/guardian-mountain.md
+2026-12-18 03:35:11 +0800|ba512ca85b|🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/de/Society/taiwan-drug-policy-history.md
+2026-12-18 03:35:11 +0800|ba512ca85b|🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/de/Technology/guardian-mountain.md
+2026-12-18 03:39:50 +0800|fa70bc6373|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/en/Economy/mailiao-reclaimed-land.md
+2026-12-18 03:39:50 +0800|fa70bc6373|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/en/Lifestyle/scooter-waiting-area.md
+2026-12-18 03:39:50 +0800|fa70bc6373|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/en/Technology/guardian-mountain.md
+2026-12-18 04:00:58 +0800|0b65742397|🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/vi/Lifestyle/scooter-waiting-area.md
+2026-12-18 04:00:58 +0800|0b65742397|🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/vi/Technology/guardian-mountain.md
+2026-12-18 04:06:49 +0800|622c346306|🧬 [semiont] babel: id 批次 3 篇（unified dispatcher, worker=macm4max）|knowledge/id/Technology/guardian-mountain.md
+2026-12-18 04:11:59 +0800|c020698703|🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/hi/Economy/mailiao-reclaimed-land.md
+2026-12-18 04:11:59 +0800|c020698703|🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/hi/Technology/guardian-mountain.md
+2026-12-18 04:12:22 +0800|4c2878756d|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/pt/Economy/mailiao-reclaimed-land.md
+2026-12-18 04:12:22 +0800|4c2878756d|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/pt/Lifestyle/scooter-waiting-area.md
+2026-12-18 04:12:22 +0800|4c2878756d|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/pt/Technology/guardian-mountain.md
+2026-12-18 04:17:31 +0800|c2dae75e20|🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/ar/Economy/mailiao-reclaimed-land.md
+2026-12-18 04:17:31 +0800|c2dae75e20|🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/ar/Lifestyle/scooter-waiting-area.md
+2026-12-18 04:17:31 +0800|c2dae75e20|🧬 [semiont] babel: ar 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/ar/Technology/guardian-mountain.md
+2026-12-18 04:18:00 +0800|3ed2e08a37|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ru/Economy/mailiao-reclaimed-land.md
+2026-12-18 04:18:00 +0800|3ed2e08a37|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ru/Lifestyle/scooter-waiting-area.md
+2026-12-18 04:18:00 +0800|3ed2e08a37|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ru/Technology/guardian-mountain.md
+2026-12-18 04:18:23 +0800|f213dac05c|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ja/Economy/mailiao-reclaimed-land.md
+2026-12-18 04:18:23 +0800|f213dac05c|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ja/Lifestyle/scooter-waiting-area.md
+2026-12-18 04:20:24 +0800|69d427820c|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/es/Economy/mailiao-reclaimed-land.md
+2026-12-18 04:20:24 +0800|69d427820c|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/es/Lifestyle/scooter-waiting-area.md
+2026-12-18 05:06:24 +0800|867b6ae26a|🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Lifestyle/scooter-waiting-area.md
+2026-12-18 05:06:24 +0800|867b6ae26a|🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Music/nakasi.md
+2026-12-18 05:14:55 +0800|fb14cd4806|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/fr/Lifestyle/scooter-waiting-area.md
+2026-12-18 05:14:55 +0800|fb14cd4806|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/fr/Music/nakasi.md
+2026-12-18 05:47:54 +0800|b88bc5738a|🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/de/Economy/early-postwar-economic-crisis.md
+2026-12-18 05:47:54 +0800|b88bc5738a|🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/de/Lifestyle/scooter-waiting-area.md
+2026-12-18 05:47:54 +0800|b88bc5738a|🧬 [semiont] babel: de 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/de/Music/nakasi.md
+2026-12-18 05:53:29 +0800|f1269ea07c|🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/hi/Economy/early-postwar-economic-crisis.md
+2026-12-18 05:53:29 +0800|f1269ea07c|🧬 [semiont] babel: hi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/hi/Lifestyle/scooter-waiting-area.md
+2026-12-18 05:56:33 +0800|9c4dfecac5|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/ja/Art/budaixi-dialogue-industry.md
+2026-12-18 05:56:33 +0800|9c4dfecac5|🧬 [semiont] babel: ja 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/ja/Economy/early-postwar-economic-crisis.md
+2026-12-18 06:40:19 +0800|28abfc1173|🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/ar/Economy/early-postwar-economic-crisis.md
+2026-12-18 06:40:19 +0800|28abfc1173|🧬 [semiont] babel: ar 批次 4 篇（unified dispatcher, worker=macm4max）|knowledge/ar/Music/nakasi.md
+2026-12-18 06:48:19 +0800|f8eb1cef7f|🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/ko/Art/budaixi-dialogue-industry.md
+2026-12-18 06:48:19 +0800|f8eb1cef7f|🧬 [semiont] babel: ko 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/ko/Economy/early-postwar-economic-crisis.md
+2026-12-18 06:52:08 +0800|8825aa4300|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/fr/Economy/early-postwar-economic-crisis.md
+2026-12-18 06:52:08 +0800|8825aa4300|🧬 [semiont] babel: fr 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/fr/Nature/tsulo-tree-frog.md
+2026-12-18 06:59:56 +0800|22aa0354e1|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/pt/Art/budaixi-dialogue-industry.md
+2026-12-18 06:59:56 +0800|22aa0354e1|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/pt/Economy/early-postwar-economic-crisis.md
+2026-12-18 06:59:56 +0800|22aa0354e1|🧬 [semiont] babel: pt 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/pt/Music/electric-flower-car.md
+2026-12-18 07:14:44 +0800|fee079d855|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/ru/Art/budaixi-dialogue-industry.md
+2026-12-18 07:14:44 +0800|fee079d855|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/ru/Economy/early-postwar-economic-crisis.md
+2026-12-18 07:14:44 +0800|fee079d855|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/ru/Music/electric-flower-car.md
+2026-12-18 07:25:07 +0800|75688ef429|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=nemo）|knowledge/en/Art/budaixi-dialogue-industry.md
+2026-12-18 07:25:07 +0800|75688ef429|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=nemo）|knowledge/en/Music/electric-flower-car.md
+2026-12-18 07:25:07 +0800|75688ef429|🧬 [semiont] babel: en 批次 5 篇（unified dispatcher, worker=nemo）|knowledge/en/Nature/taiwan-nightjar.md
+2026-12-18 07:35:24 +0800|191f714265|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/es/Art/budaixi-dialogue-industry.md
+2026-12-18 07:35:24 +0800|191f714265|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/es/Music/electric-flower-car.md
+2026-12-18 07:52:41 +0800|46c90130f3|🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/hi/Art/budaixi-dialogue-industry.md
+2026-12-18 07:52:41 +0800|46c90130f3|🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/hi/Music/electric-flower-car.md
+2026-12-18 07:52:41 +0800|46c90130f3|🧬 [semiont] babel: hi 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/hi/Nature/taiwan-nightjar.md
+2026-12-18 08:08:54 +0800|370860c969|🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/de/Art/budaixi-dialogue-industry.md
+2026-12-18 08:08:54 +0800|370860c969|🧬 [semiont] babel: de 批次 4 篇（unified dispatcher, worker=nemo）|knowledge/de/Nature/tsulo-tree-frog.md
+2026-12-18 08:10:59 +0800|0f3807fa7c|🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ja/Music/electric-flower-car.md
+2026-12-18 08:10:59 +0800|0f3807fa7c|🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ja/Nature/taiwan-nightjar.md
+2026-12-18 08:10:59 +0800|0f3807fa7c|🧬 [semiont] babel: ja 批次 6 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ja/Nature/tsulo-tree-frog.md
+2026-12-18 08:18:17 +0800|d509ebba17|🧬 [semiont] babel: id 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/id/Music/electric-flower-car.md
+2026-12-18 08:25:16 +0800|207431be10|🧬 [semiont] babel: pt 批次 6 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/pt/Nature/taiwan-nightjar.md
+2026-12-18 08:25:16 +0800|207431be10|🧬 [semiont] babel: pt 批次 6 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/pt/Nature/tsulo-tree-frog.md
+2026-12-18 08:26:00 +0800|83807f9e7b|🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ar/Music/electric-flower-car.md
+2026-12-18 08:26:00 +0800|83807f9e7b|🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ar/Nature/taiwan-nightjar.md
+2026-12-18 08:26:00 +0800|83807f9e7b|🧬 [semiont] babel: ar 批次 7 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ar/Nature/tsulo-tree-frog.md
+2026-12-18 08:26:23 +0800|ce78526a79|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=nemo）|knowledge/ru/Nature/taiwan-nightjar.md
+2026-12-18 08:26:23 +0800|ce78526a79|🧬 [semiont] babel: ru 批次 5 篇（unified dispatcher, worker=nemo）|knowledge/ru/Nature/tsulo-tree-frog.md
+2026-12-18 08:27:07 +0800|6e064d7e48|🧬 [semiont] babel: es 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/es/Nature/taiwan-nightjar.md
+2026-12-18 08:27:28 +0800|dddeb4161b|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Music/electric-flower-car.md
+2026-12-18 08:27:28 +0800|dddeb4161b|🧬 [semiont] babel: ko 批次 5 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/ko/Nature/taiwan-nightjar.md
+2026-12-18 08:27:50 +0800|58ce472d2a|🧬 [semiont] babel: fr 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/fr/Music/electric-flower-car.md
+2026-12-18 08:27:50 +0800|58ce472d2a|🧬 [semiont] babel: fr 批次 5 篇（unified dispatcher, worker=macm4max）|knowledge/fr/Nature/taiwan-nightjar.md
+2026-12-18 08:28:11 +0800|3f0246d17a|🧬 [semiont] babel: vi 批次 4 篇（unified dispatcher, worker=macm4max+nemo）|knowledge/vi/Music/electric-flower-car.md
+
+## C) first push to main that carried each of the 83 leaked translations (activity API, push events 12-18 00:00–09:00 Taipei; measured 2026-12-19 01:07:42 +0800)
+# cmd: for each adding commit, first push in activity.tsv whose 'after' sha has it as ancestor (git merge-base --is-ancestor)
+  35 at 2026-12-17T21:08:52Z (12-18 05:08 Taipei)
+   2 at 2026-12-17T21:40:11Z (05:40)
+   7 at 2026-12-17T22:12:54Z (06:12)
+   2 at 2026-12-17T22:45:33Z (06:45)
+   7 at 2026-12-17T23:10:46Z (07:10)
+  30 at 2026-12-18T00:39:36Z (08:39, same push as deletion 6ecb9e6855)
+  → 53 of 83 were on origin/main before the deletion; 30 never were.
+## D) push times: 242ad5d40f (41 orphans swept in) pushed 2026-12-17T00:59:36Z (08:59 Taipei); d7f877d4b0 pushed 16:54:52Z (00:54); fd14203298 pushed 17:19:30Z (01:19)

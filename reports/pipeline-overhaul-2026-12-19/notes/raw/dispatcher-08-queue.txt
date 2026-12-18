@@ -1,0 +1,57 @@
+# measured: 2026-12-19 01:01:05 +0800
+# cmd: (cd $WT && python3 scripts/tools/lang-sync/status.py --json --no-write) → status.json (ran 2026-12-19 01:00:15–01:00:40 +0800, rc=0, zhCommitHead 7154e74d85, totalZh 1455; worktree = origin/main de90517d8a + 1 report-only commit; no file written)
+# then: python3 item8.py status.json $WT
+# status.py summary (as printed in _meta.summary)
+lang | fresh | stale | metadata_stale | missing | orphan
+en | 1279 | 3 | 28 | 145 | 0
+ja | 1233 | 1 | 73 | 148 | 0
+ko | 1255 | 3 | 51 | 146 | 0
+es | 1272 | 6 | 30 | 147 | 0
+fr | 1264 | 5 | 41 | 145 | 0
+vi | 1237 | 11 | 57 | 150 | 0
+id | 1223 | 10 | 75 | 147 | 0
+pt | 1260 | 3 | 48 | 144 | 0
+hi | 1215 | 22 | 73 | 145 | 0
+ar | 1250 | 7 | 54 | 144 | 0
+ru | 1252 | 6 | 49 | 148 | 0
+de | 1170 | 27 | 113 | 145 | 0
+
+# dispatchable queue (excl. _slug-hold; excl. missing without slug). NOT excluded: .taiwanmd/babel-exclude.tsv (on dispatcher machine), contributor-PR guard, --max-zh-bytes
+lang | missing | stale | metadata-stale | dispatchable total | held | missing-no-slug | of which fail-memo≥8
+en | 1 | 3 | 28 | 32 | 144 | 0 | 1
+ja | 4 | 1 | 73 | 78 | 144 | 0 | 9
+ko | 2 | 3 | 51 | 56 | 144 | 0 | 2
+es | 3 | 6 | 30 | 39 | 144 | 0 | 4
+fr | 1 | 5 | 41 | 47 | 144 | 0 | 7
+vi | 6 | 11 | 57 | 74 | 144 | 0 | 6
+id | 3 | 10 | 75 | 88 | 144 | 0 | 8
+pt | 0 | 3 | 48 | 51 | 144 | 0 | 14
+hi | 1 | 22 | 73 | 96 | 144 | 0 | 18
+ar | 0 | 7 | 54 | 61 | 144 | 0 | 12
+ru | 4 | 6 | 49 | 59 | 144 | 0 | 9
+de | 1 | 27 | 113 | 141 | 144 | 0 | 2
+ALL | 26 | 104 | 692 | 822 | 1728 | 0 | 92
+
+# top 20 dispatchable lang:article by all-time fail-memo count (still not fresh)
+  fail-memo  99  hi:Society/台灣新冠疫情與疫苗.md  status=stale
+  fail-memo  90  hi:Technology/Threads在台灣.md  status=stale
+  fail-memo  78  hi:Society/醫療法.md  status=stale
+  fail-memo  76  vi:Economy/新台幣.md  status=stale
+  fail-memo  51  de:Lifestyle/台灣醫療與全民健保.md  status=metadata-stale
+  fail-memo  32  hi:Culture/支語誤判學.md  status=stale
+  fail-memo  27  ar:People/莫那·魯道.md  status=stale
+  fail-memo  25  id:People/沈伯洋.md  status=stale
+  fail-memo  24  id:Society/苯駢芘食安事件.md  status=metadata-stale
+  fail-memo  24  ar:Society/苯駢芘食安事件.md  status=metadata-stale
+  fail-memo  22  hi:Music/蘇打綠.md  status=metadata-stale
+  fail-memo  21  vi:People/王建民.md  status=stale
+  fail-memo  21  hi:Society/認知作戰.md  status=stale
+  fail-memo  21  ar:Economy/台灣企業：大立光電.md  status=stale
+  fail-memo  20  id:Technology/台灣人工智慧發展與未來策略.md  status=stale
+  fail-memo  18  es:Society/認知作戰.md  status=stale
+  fail-memo  17  fr:Technology/台灣人工智慧發展與未來策略.md  status=stale
+  fail-memo  16  pt:Technology/PTT批踢踢.md  status=metadata-stale
+  fail-memo  16  hi:Technology/雷亞遊戲.md  status=metadata-stale
+  fail-memo  15  ru:Technology/雷亞遊戲.md  status=metadata-stale
+# dispatchable items with fail-memo ≥ 8 (cascade-exhausted threshold): 92
+# dispatchable items with fail-memo ≥ 20: 15

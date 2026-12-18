@@ -1,0 +1,49 @@
+articles in byArticle: 1455  其中 resources/: 2  hold: 144
+
+== 全庫狀態分佈（12 語 × 中文篇數）
+  fresh: 14910
+  missing: 1754
+  metadata-stale: 692
+  stale: 104
+
+== 狀態×原因
+  fresh           same-commit                  14646
+  missing                                      1754
+  metadata-stale  trailer-only-drift           692
+  fresh           hash-match-sha-lost          264
+  stale           body-drift                   47
+  stale           footnote-loss                41
+  stale           zh-moved-forward             11
+  stale           sha-lost-hash-mismatch       5
+
+== 各語言
+lang          fresh metadata-stale          stale        missing         orphan
+en             1279             28              3            145              0
+ja             1233             73              1            148              0
+ko             1255             51              3            146              0
+es             1272             30              6            147              0
+fr             1264             41              5            145              0
+vi             1237             57             11            150              0
+id             1223             75             10            147              0
+pt             1260             48              3            144              0
+hi             1215             73             22            145              0
+ar             1250             54              7            144              0
+ru             1252             49              6            148              0
+de             1170            113             27            145              0
+
+== missing 但不在暫不翻清單（hold）的：
+  en 1 ['People/宋楚瑜.md']
+  ja 4 ['Politics/本土化.md', 'People/鄭用錫.md', 'History/刑法一百條.md', 'History/苗栗事件.md']
+  ko 2 ['Politics/本土化.md', 'People/鄭用錫.md']
+  es 3 ['People/巴克禮.md', 'People/宋楚瑜.md', 'History/開港通商.md']
+  fr 1 ['People/巴克禮.md']
+  vi 6 ['People/巴克禮.md', 'People/鄭用錫.md', 'People/胡適.md', 'People/連戰.md', 'History/拉美島事件.md', 'History/開港通商.md']
+  id 3 ['People/鄭用錫.md', 'People/連戰.md', 'People/宋楚瑜.md']
+  pt 0 []
+  hi 1 ['Art/公共藝術.md']
+  ar 0 []
+  ru 4 ['People/宋楚瑜.md', 'History/二林事件.md', 'History/苗栗事件.md', 'Geography/淡水信義線.md']
+  de 1 ['People/宋楚瑜.md']
+
+_meta.summary（工具自己的匯總）:
+{"en": {"total_zh": 1455, "fresh": 1279, "stale": 3, "metadata_stale": 28, "missing": 145, "orphan": 0}, "ja": {"total_zh": 1455, "fresh": 1233, "stale": 1, "metadata_stale": 73, "missing": 148, "orphan": 0}, "ko": {"total_zh": 1455, "fresh": 1255, "stale": 3, "metadata_stale": 51, "missing": 146, "orphan": 0}, "es": {"total_zh": 1455, "fresh": 1272, "stale": 6, "metadata_stale": 30, "missing": 147, "orphan": 0}, "fr": {"total_zh": 1455, "fresh": 1264, "stale": 5, "metadata_stale": 41, "missing": 145, "orphan": 0}, "vi": {"total_zh": 1455, "fresh": 1237, "stale": 11, "metadata_stale": 57, "missing": 150, "orphan": 0}, "id": {"total_zh": 1455, "fresh": 1223, "stale": 10, "metadata_stale": 75, "missing": 147, "orphan": 0}, "pt": {"total_zh": 1455, "fresh": 1260, "stale": 3, "metadata_stale": 48, "missing": 144, "orphan": 0}, "hi": {"total_zh": 1455, "fresh": 1215, "stale": 22, "metadata_stale": 73, "missing": 145, "orphan": 0}, "ar": {"total_zh": 1455, "fresh": 1250, "stale": 7, "metadata_stale": 54, "missing": 144, "orphan": 0}, "ru": {"total_zh": 1455, "fresh": 1252, "stale": 6, "metadata_stale": 49, "missing": 148, "orphan": 0}, "de": {"total_zh": 1455, "fresh": 1170, "stale": 27, "metadata_stale": 113, "missing": 145, "orphan": 0}}

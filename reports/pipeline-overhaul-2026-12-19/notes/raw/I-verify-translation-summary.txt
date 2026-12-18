@@ -1,0 +1,23 @@
+掃描 15706 份（非 Hub、有 translatedFrom）
+exit 分佈 Counter({0: 14287, 2: 1158, 1: 261})
+解析不到 JSON 0  例外 0
+有 FAIL 的檔 261 {'ar': 14, 'de': 34, 'en': 42, 'es': 26, 'fr': 23, 'hi': 20, 'id': 13, 'ja': 24, 'ko': 14, 'pt': 17, 'ru': 12, 'vi': 22}
+FAIL 項目
+   URL count 180
+   passthrough fields 61
+   footnote count 44
+   tags ASCII 42
+   section count 25
+   translation ratio 21
+   tags not identical to zh 8
+   frontmatter not untranslated 7
+   sourceCommitSha 3
+   sourceContentHash 3
+WARN 項目（檔數）
+   translation ratio 706
+   frontmatter 欄位未遺漏 382
+   section count 283
+   no quoted scalar types 139
+   inline image paths 2
+
+有 FAIL 的檔 × status.py 狀態 Counter({'fresh': 177, 'stale': 56, 'metadata-stale': 28})

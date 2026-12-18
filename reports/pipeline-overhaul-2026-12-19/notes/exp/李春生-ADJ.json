@@ -1,0 +1,461 @@
+{
+  "article": "knowledge/People/李春生.md",
+  "article_sha_before": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "verdict_rule": "來源原文給出不同的值、而支持文章那個值的來源本身是從該原文轉述錯的（沒有獨立來源支持文章的值）→ 錯（茶價「一年內」：[^1][^4] 字面寫一年，但 [^4] 自註出處 Davidson 原句是 1867、1870 兩端點）；所掛腳註寫 A、文章寫只見於另一頁筆誤的 B → 錯（牛耳窗）。事件本身成立，只是加了來源沒有的最高級、把稱號寫成學者的承認、或把兩說寫成一說 → 寫法過頭。某組判查無或存疑、裁決以 curl 原文找到支持 → 不成立（比照雷震 5/6/12、鍾浩東 20），出處不在腳註的另列腳註清單。維基只當第二說。",
+  "issues": [
+    {
+      "id": 1,
+      "lines": [3, 40, 42, 45],
+      "sentence": "那一年蘇伊士運河開通，台灣茶第一次繞過舊轉口路線，直接以 Formosa Oolong 的名字進入美國市場，價格一年內由每擔 15 元漲到 30 元。（description 同寫；tw-stat 標籤「每擔茶價一年變化」）",
+      "issue": "15 元與 30 元是 1867 年與 1870 年的平均價，是三年間的變化，不是 1869 直航後一年內；所掛 [^1][^4] 字面寫一年，但 [^4] 自註出處是 Davidson，原書不是這樣寫，錯在來源鏈。",
+      "final": "錯",
+      "correct": "1867 到 1870 年間，平均價格由每擔 15 元漲到 30 元（同期出口量 2,030 擔→10,540 擔）",
+      "evidence_url": "https://archive.org/details/islandofformosap00daviuoft",
+      "evidence_quote": "From an export of 2030 piculs in 1867 the trade increased to 10,540 in 1870, and prices rose from an average of $15 a picul to $30.",
+      "evidence_note": "Davidson 1903 p.374，取自 archive.org 全文 djvu.txt（空白已正規化）。第二說：中文維基〈約翰·陶德〉「1870年輸出額增加到10,540擔，每擔均價30元（1867年的均價15元）」。支持文章值的：[^1]「一年間價格從原先每擔15元飛漲至30元」（民報轉載文，未標出處）、[^4]「the price of Taiwanese tea doubled within one year's time, from $15 per dan to $30 a dan … (Davidson 1972, p.259)」。Davidson 1972 中譯本頁 259 未取到。",
+      "found_by": {
+        "A": null,
+        "C": "❌",
+        "D": null
+      },
+      "fixed": true,
+      "fix_note": "description、tw-stat 標籤、L45 正文三處改成 1867 到 1870 年間的平均價；tw-stat 來源行補 Davidson；新增 [^17] Davidson（archive.org details 頁），L45 段尾補 [^17]。grep「一年內」「一年變化」無殘留。"
+    },
+    {
+      "id": 2,
+      "lines": [92],
+      "sentence": "教堂正面像一張臉，入口是嘴、牛耳窗是眼睛，站在茶商洋樓之間，提醒路人這條街的財富曾經與郵電、貿易和信仰一起運作。",
+      "issue": "建築術語寫錯：所掛 [^9] 與 [^16] 都是牛眼窗（oeil-de-boeuf），「牛耳窗」只出現在沒掛在這句的 [^15] 觀光署頁，應是該頁筆誤被沿用。",
+      "final": "錯",
+      "correct": "牛眼窗",
+      "evidence_url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=356",
+      "evidence_quote": "2樓有著兩扇對稱的牛眼窗(牛眼窗：具裝飾意味的圓形窗戶，常見於牆與圓頂上)",
+      "evidence_note": "[^16]「the organic lines of the ornamental clay work around the oeil-de-boeuf (ox-eye window) in the center gable」；中研院《藝術與建築索引典》https://aat.teldap.tw/AATFullDisplay/300069431 偏好詞「牛眼窗 (開口)」，非偏好詞小圓窗、圓窗、眼狀孔，無「牛耳窗」；[^15]「彷彿人的臉龐，入口為嘴，兩個牛耳窗為眼睛」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": "❌",
+        "D": "❌"
+      },
+      "fixed": true,
+      "fix_note": "「牛耳窗」改「牛眼窗」；段尾 [^8][^9] 補 [^15][^16]（臉、嘴、眼比喻的出處）。"
+    },
+    {
+      "id": 3,
+      "lines": [142],
+      "sentence": "學者指出這些反駁粗糙，卻也承認李春生是台灣最早系統回應西方哲學與科學的人之一。",
+      "issue": "[^6] 只支持「反駁粗糙」；全文沒有「最早」「第一」的定位（只有中西牛郎是第一位研究者），它的定位是清末民初中國教徒的思想代表人物之一。「第一位思想家」「第一部哲學著作」是 [^5][^9] 記的稱號，不是 [^6] 學者的承認。",
+      "final": "寫法過頭",
+      "correct": "學者指出這些反駁粗糙，也把他看作清末民初中國基督徒的代表思想人物之一",
+      "evidence_url": "https://chinese.thu.edu.tw/upload/newspaper_upload/19/19-10.pdf",
+      "evidence_quote": "如果以宗教史的觀點來看，則李春生則可代表清末民初中國教徒的思想代表人物之一",
+      "evidence_note": "pdftotext 後 grep「最早／第一／系統」：唯一相關為「中西牛郎可以說是第一位研究李春生哲學思維的學者」。[^5]「「東西哲衡」是台灣史上第一部哲學著作」；[^9]「有「臺灣茶葉之父」、「臺灣第一位思想家」等譽稱」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": "⚠️",
+        "D": "citation_mismatch"
+      },
+      "fixed": true,
+      "fix_note": "後半句改成 [^6] 撐得住的定位，腳註不變。"
+    },
+    {
+      "id": 4,
+      "lines": [86],
+      "sentence": "1886 至 1889 年間，他與林維源合資成立建昌公司，築建昌、千秋兩街出租給洋商，今貴德街一帶成為大稻埕最早的洋樓街。",
+      "issue": "來源支持建洋樓、洋商聚集，沒有任何來源寫「最早」；維基〈大稻埕〉把洋樓出現放在茶葉貿易興起時期，沒說建昌街是第一條。",
+      "final": "寫法過頭",
+      "correct": "今貴德街一帶成為洋商聚集的洋樓街",
+      "evidence_url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=356",
+      "evidence_quote": "並闢千秋、建昌二街，在大稻埕地區廣設洋樓店鋪，成為洋商聚集之地",
+      "evidence_note": "14 條腳註 grep「最早」：只有 [^2] 講大龍峒教會是臺北市最早創立的禮拜堂。[^11]「並興建洋樓，供洋商租賃」；[^5]「兩側建築略仿西式，洋商多居此」。 搜「\"最早的洋樓街\" 貴德街」只找到 2018 年個人部落格 https://blog.udn.com/jkt19813/114751926「很難想像此地曾經是台北最早的洋樓街囉」，不採為出處。",
+      "found_by": {
+        "A": "⚠️",
+        "C": "🔴",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "刪「大稻埕最早的」，改「洋商聚集的洋樓街」；段尾改掛 [^1][^5][^7][^11]。"
+    },
+    {
+      "id": 5,
+      "lines": [86],
+      "sentence": "李春生致富後不只經營茶葉，也進口煤油、布匹與洋貨，出口煤、樟腦、米與糖，財富可與板橋林本源家族相比。",
+      "issue": "所掛 [^7] 字面寫「可與板橋林本源匹敵」，但 [^1] 寫僅次於林本源家族，[^5] 引總督府調查李春生 120 萬圓、林維源 1000 萬圓排第一；文章只寫一說。",
+      "final": "寫法過頭",
+      "correct": "財富一說可與板橋林本源家族匹敵，總督府調查則把他列在林維源之後，為台北第二富豪",
+      "evidence_url": "https://edata.nlpi.edu.tw/CNH/event/event.aspx?ID=0003185",
+      "evidence_quote": "排名第2的是大稻埕「番勢－李春生」有資產120萬圓；排名第1的是板橋林家第4代林維源有資產1000萬圓",
+      "evidence_note": "另說：[^7]「他的財富可與板橋林本源匹敵」；[^1]「成為僅次於坂橋林本源家族的富商」。",
+      "found_by": {
+        "A": null,
+        "C": "⚠️",
+        "D": "✅（notes）"
+      },
+      "fixed": true,
+      "fix_note": "拆成兩句、兩說並列；段尾 [^2][^7] 改 [^1][^5][^7][^11]（撤 [^2]，本段內容它都沒有）。拆句也避開 article-health 新出現的長句提示。"
+    },
+    {
+      "id": 6,
+      "lines": [3, 45],
+      "sentence": "1869 年，兩艘大型飛剪船從淡水出發，船上裝著 2,131 擔烏龍茶，目的地不是廈門，而是紐約。",
+      "issue": "A 認為所有腳註都沒寫出發港（[^1] 只寫從台灣）。",
+      "final": "不成立",
+      "correct": "維持「從淡水」",
+      "evidence_url": "https://archive.org/download/CustomsGazettes1869/Quarterly_Returns_of_Trade%201869_djvu.txt",
+      "evidence_quote": "OFFICE OF MARITIME CUSTOMS, TAMSUI, October 5th, 1869 … Of Sailing Vessels cleared — … 2 were „ New York … Description op Goods. Hongkong. New York. … Tea, 2 968",
+      "evidence_note": "淡水關 1869 年第三季報表帆船出港欄 2 艘赴紐約、出口分配表茶欄讀作香港 2、紐約 968 擔；第四季（4th January, 1870）帆船出港欄「1 was „ New York」，出口分配表只剩「Camphor, Peculs / Tea, „ / 2,231 / 1,172」，欄位歸屬判讀不出。若 968 與 1,172 都是運紐約的茶，合計 2,140 擔，與 2,131 擔差 9 擔；赴紐約帆船兩季合計 3 艘，與「兩艘」不完全對得上。報表是淡水關（含雞籠子口）統計，OCR 欄位錯亂，屬間接證據，列交人判。出港地成立，出處不在腳註。",
+      "found_by": {
+        "A": "🔴",
+        "C": null,
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。"
+    },
+    {
+      "id": 7,
+      "lines": [136],
+      "sentence": "李春生送孫子赴日讀書，家族成員進入醫學、教育與教會領域。",
+      "issue": "14 條腳註與維基都沒有李家成員從醫、從教、任神職的記載；[^11] 只寫家憲要求子弟受中等以上教育、送孫子與親友之子到東京就學。",
+      "final": "查無出處",
+      "correct": "李春生送孫子赴日讀書，並在家憲中要求全族子弟受中等以上教育",
+      "evidence_url": "https://cirn.k12ea.gov.tw/web1228/List.aspx?fid=12703&pid=12669",
+      "evidence_quote": "他在《家憲》中載明全族子弟均須接受中等以上教育的規定，並利用赴日的良機，將孫子和親友之子送至東京就學。",
+      "evidence_note": "全部腳註 grep「醫」「牧師」：只有與李家無關的蔣渭水段（[^7]）與教會聘牧（[^2][^9]）。維基〈李春生〉後代段只列三子十四孫名字。",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "改成 [^11] 撐得住的家憲說法並補 [^11]；後一句「教育把社會地位轉成專業資格」屬作者詮釋，未動。"
+    },
+    {
+      "id": 8,
+      "lines": [67],
+      "sentence": "陶德與李春生引進設備，請福州、廈門製茶師傅到大稻埕精製，讓台灣茶在產地完成分級、烘焙與包裝。",
+      "issue": "D 認為來源只寫福建或沒寫地名，福州、廈門找不到。",
+      "final": "不成立",
+      "correct": "維持福州、廈門；所掛 [^4][^5] 沒有地名，屬腳註掛錯",
+      "evidence_url": "https://archive.org/details/islandofformosap00daviuoft",
+      "evidence_quote": "from 1868 onwards the total export was prepared for shipment direct to foreign lands, by skilled Chinese workmen brought from Amoy and Foochow.",
+      "evidence_note": "中文維基〈約翰·陶德〉「1868年，陶德引進廈門與福州技工精製烏龍茶」；[^10]「hired tea masters from Fujian, and produced high-class oolong tea in Dadaocheng」。",
+      "found_by": {
+        "A": "citation_mismatch",
+        "C": "citation_mismatch",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "正文不改；段尾 [^4][^5] 補 [^10][^17]。"
+    },
+    {
+      "id": 9,
+      "lines": [69],
+      "sentence": "北台灣丘陵種滿茶樹，大稻埕碼頭、茶行、洋樓與教堂一起長出來，台灣政治經濟重心逐漸由南向北移動。",
+      "issue": "D 認為所掛 [^4] 與來源包都沒有南北重心轉移的說法。",
+      "final": "不成立",
+      "correct": "說法成立，出處不在所掛 [^4]",
+      "evidence_url": "https://culture.hccg.gov.tw/uploaddowndoc?file=Publication%2F201809131838161.pdf&filedisplay=2%E7%AB%B9%E5%A1%B9%E6%96%87%E7%8D%BB%E9%9B%9C%E8%AA%8C55%E6%9C%9F-%E6%96%B0%E7%AB%B9%E6%B2%BF%E9%9D%A9%E8%88%87%E6%97%A5%E4%BA%BA%E6%BC%A2%E6%96%87%E5%AD%B8%E5%9C%A8%E8%87%BA%E7%99%BC%E5%B1%95%E6%A6%82%E8%BF%B0.pdf&flag=doc",
+      "evidence_quote": "清領臺灣後期由於經濟重心的北移，臺灣的政治重心與建設逐漸偏重北部。",
+      "evidence_note": "新竹市文化局《竹塹文獻雜誌》55 期，pdftotext 後 grep。搜尋線索指向林滿紅《茶、糖、樟腦業與臺灣之社會經濟變遷》為學術源頭，原書未取。",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": "citation_mismatch",
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。"
+    },
+    {
+      "id": 10,
+      "lines": [126],
+      "sentence": "李春生紀念教會仍在街角，茶行洋樓多已消失，烏龍茶也不再是台灣出口主力。",
+      "issue": "D 認為來源包沒有；包內 [^10] 寫全盛期之後仍有許多老店，方向不一。取證：前半有今周刊 2009 支持（貴德街老洋行都不在了，只剩陳天來故居），[^10] 講的是茶行生意還在，與建築多已消失是兩件事；後半有農業部資料支持。",
+      "final": "不成立",
+      "correct": "維持原句",
+      "evidence_url": "https://www.businesstoday.com.tw/article/category/80393/post/200901220030/",
+      "evidence_quote": "貴德街早期曾經賦予台灣經濟起飛的重要貿易點，其中有著德記洋行、怡和洋行等老洋行典故，但這些都不在了，惟一剩下的是當時的「陳天來故居」",
+      "evidence_note": "2018 年個人部落格 https://blog.udn.com/jkt19813/114751926「街上舊洋樓建築已不多見，唯一仍屹立於這條老街的巨宅僅剩陳天來故居」；後半出處 https://www.moa.gov.tw/ws.php?id=2448199「臺茶由外銷逐漸轉以內銷為重 ， 80 年代以後轉為淨進口國。」搜過的詞：「貴德街 洋樓 拆除 僅存 茶行 洋行 建築」「\"最早的洋樓街\" 貴德街」；travel.taipei curl 403 未採。來源早於寫作半年以上，但拆掉的建築不會回來，現在式不受影響。",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": null,
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。裁決中途曾依 [^10] 改寫前半，取證後已還原原句。"
+    },
+    {
+      "id": 11,
+      "lines": [132],
+      "sentence": "李春生晚年，台灣茶面臨印度、錫蘭茶競爭與國際價格波動，粗製濫造損害 Formosa Oolong 信譽。",
+      "issue": "D 認為印度、錫蘭茶競爭找不到出處（本段無腳註）。",
+      "final": "不成立",
+      "correct": "說法成立，時點約 1903 年（李春生 65 歲）",
+      "evidence_url": "https://archive.org/details/islandofformosap00daviuoft",
+      "evidence_quote": "Indian and Ceylon Teas have met with a brilliant success in the United Kingdom and have gained an entrance into America and continental Europe — all at the expense of China.",
+      "evidence_note": "同書：「points to the likelihood of even more intense competition in the future … still Japan and Formosa will also suffer」。中文維基〈大稻埕〉另寫戰後台茶不敵錫蘭紅茶。",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": null,
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。"
+    },
+    {
+      "id": 12,
+      "lines": [132],
+      "sentence": "李春生晚年，台灣茶面臨印度、錫蘭茶競爭與國際價格波動，粗製濫造損害 Formosa Oolong 信譽。",
+      "issue": "D 認為粗製濫造損害信譽找不到出處（本段無腳註）。",
+      "final": "不成立",
+      "correct": "說法成立；摻假危機引淡水關 1882–1892 十年報告，近年品質下滑寫於約 1903 年",
+      "evidence_url": "https://archive.org/details/islandofformosap00daviuoft",
+      "evidence_quote": "These malpractices were so glaring that, at one time, it was greatly feared the favorable reputation which Formosa Oolong possessed would be lost.",
+      "evidence_note": "同書：「It is claimed by tea experts that the better grades of Formosa Oolong have of late years shown a tendency to fall off in quality.」",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": null,
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。"
+    },
+    {
+      "id": 13,
+      "lines": [132],
+      "sentence": "茶商公會推動品質管制，李春生家族事業由第二代接手，茶業從開拓期進入守成期。",
+      "issue": "D 認為茶商公會推動品質管制找不到出處（本段無腳註；包內茶商公會只見陳天來任會長）。",
+      "final": "不成立",
+      "correct": "說法成立：1898 年總督府令茶業者組公會防摻假；1887 年茶郊永和興規約維持品質",
+      "evidence_url": "https://archive.org/details/islandofformosap00daviuoft",
+      "evidence_quote": "In 1898, the governor-general issued an ordinance, by the terms of which all those engaged in the Tea industry, either as planters, manufacturers, or dealers, are instructed to organize associations in their respective districts or towns, under the supervision of the government, with the object of preventing the manufacture and sale of adulterated Teas",
+      "evidence_note": "Davidson 目錄「Twatutia tea merchants with official assistance prevent adulteration」；中文維基〈大稻埕〉「成立「茶郊永和興」（今臺北市茶業公會）。當時茶郊訂有規約，以維持茶葉品質的穩定，並避免茶商做出摻粉等自壞品牌的行為」。家族事業由第二代接手見 [^11]「李春生晚年，將事業轉長子李景盛打理」。",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": null,
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。"
+    },
+    {
+      "id": 14,
+      "lines": [134],
+      "sentence": "大稻埕後來因淡水河淤積與鐵路貨運轉移而衰落，茶商家族的城市投資見證商業中心移動。",
+      "issue": "D 認為淤積與鐵路貨運轉移找不到出處（本段無腳註）。",
+      "final": "不成立",
+      "correct": "說法成立，時點約 1920 年代",
+      "evidence_url": "https://dadaochen.ylps.tp.edu.tw/content.php?titlename=wharf&output_menu=true",
+      "evidence_quote": "1920年代，淡水港因受淡水河上游開墾伐木、破壞水土保持而淤積的影響，以及日本人刻意經營基隆港和縱貫鐵路（基隆為起站）開通等因素，淡水港的功能日趨衰退，創造財富的大稻埕碼頭也漸漸沒落，走入歷史。",
+      "evidence_note": "國家文化記憶庫〈大稻埕碼頭〉https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=479689「更因為中法戰爭、鐵路建設的發展，讓茶葉外銷改以基隆為出口港，而使大稻埕碼頭失去其繁榮地位」；維基〈大稻埕〉同。",
+      "found_by": {
+        "A": "未查（not_checked）",
+        "C": null,
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不動正文；列入查核檔腳註清單。同段首句補 [^11]（財富轉向房地產與家族企業）。"
+    }
+  ],
+  "citation_mismatch_count": {
+    "A": 8,
+    "C": 10,
+    "D": 24,
+    "merged": 22
+  },
+  "citation_mismatch_merged": [
+    {
+      "lines": [36],
+      "claim": "引進製茶師傅",
+      "by": ["D"],
+      "actually_in": "[^4][^10]",
+      "action": "補 [^4]"
+    },
+    {
+      "lines": [55],
+      "claim": "沿街叫賣糖果",
+      "by": ["A", "C", "D"],
+      "actually_in": "[^1]（逐字）；[^11] 只寫賣糖",
+      "action": "段尾 [^2][^5] 改 [^1][^5][^11]"
+    },
+    {
+      "lines": [55],
+      "claim": "1851 年受洗",
+      "by": ["D"],
+      "actually_in": "[^11][^12][^6]",
+      "action": "同上"
+    },
+    {
+      "lines": [59],
+      "claim": "受洗 1852 一說",
+      "by": ["A", "D"],
+      "actually_in": "[^1]",
+      "action": "補 [^1]"
+    },
+    {
+      "lines": [61],
+      "claim": "番勢李仔春",
+      "by": ["D"],
+      "actually_in": "[^1][^7]",
+      "action": "補 [^1][^7]"
+    },
+    {
+      "lines": [67],
+      "claim": "福州、廈門製茶師傅",
+      "by": ["A", "C"],
+      "actually_in": "Davidson p.374、維基〈約翰·陶德〉；[^10] 只寫福建",
+      "action": "補 [^10][^17]"
+    },
+    {
+      "lines": [69],
+      "claim": "政治經濟重心由南向北",
+      "by": ["C"],
+      "actually_in": "《竹塹文獻雜誌》55 期",
+      "action": "不動"
+    },
+    {
+      "lines": [80],
+      "claim": "時間軸享年 87",
+      "by": ["D"],
+      "actually_in": "[^5][^6]",
+      "action": "來源行補「東海中文學報」"
+    },
+    {
+      "lines": [86],
+      "claim": "進口煤油布匹洋貨、出口煤樟腦米糖",
+      "by": ["A", "C", "D"],
+      "actually_in": "[^5]",
+      "action": "段尾改 [^1][^5][^7][^11]，撤 [^2]"
+    },
+    {
+      "lines": [86],
+      "claim": "建昌公司名稱與 1886 年",
+      "by": ["D"],
+      "actually_in": "[^1]（1886）、[^11]（1889）、[^9]（1885）",
+      "action": "同上"
+    },
+    {
+      "lines": [88],
+      "claim": "1878 年任築城委員",
+      "by": ["C", "D"],
+      "actually_in": "[^1][^6][^11][^12]",
+      "action": "補 [^6]"
+    },
+    {
+      "lines": [92],
+      "claim": "正面像臉、入口是嘴、窗是眼",
+      "by": ["A", "C", "D"],
+      "actually_in": "[^15][^16]",
+      "action": "補 [^15][^16]"
+    },
+    {
+      "lines": [96],
+      "claim": "協助馬偕、捐建濟南與大稻埕教會、1913 提案、1914 甘州街、內政部稱結合儒家",
+      "by": ["A", "C", "D"],
+      "actually_in": "[^2][^5][^9]",
+      "action": "[^10] 改 [^2][^5][^9]"
+    },
+    {
+      "lines": [102],
+      "claim": "送孫子赴日讀書",
+      "by": ["D"],
+      "actually_in": "[^11]",
+      "action": "補 [^11]"
+    },
+    {
+      "lines": [108],
+      "claim": "辜顯榮赴基隆、6 月 7 日日軍抵台北",
+      "by": ["A", "C", "D"],
+      "actually_in": "[^5][^12]（辜顯榮另見 [^1]）",
+      "action": "補 [^5][^12]"
+    },
+    {
+      "lines": [112],
+      "claim": "大稻埕保良總局會辦",
+      "by": ["C", "D"],
+      "actually_in": "[^12]",
+      "action": "補 [^12]"
+    },
+    {
+      "lines": [134],
+      "claim": "財富轉向房地產與家族企業",
+      "by": ["D"],
+      "actually_in": "[^11]",
+      "action": "句尾補 [^11]"
+    },
+    {
+      "lines": [142],
+      "claim": "學者承認最早系統回應西方哲學與科學",
+      "by": ["D"],
+      "actually_in": "不在 [^6]；近似稱號在 [^5][^9]",
+      "action": "併入問題點 3，改寫後 [^6] 撐得住"
+    },
+    {
+      "lines": [144],
+      "claim": "日本富強因包容基督教、中國衰弱因排教",
+      "by": ["D"],
+      "actually_in": "[^11]；[^6]「日本雖然非基督教國家，但明治維新後允許自由傳教，正是日本在亞洲興起的重要原因」",
+      "action": "補 [^6][^11]"
+    },
+    {
+      "lines": [146],
+      "claim": "主津新集政論：防務、移民、產業",
+      "by": ["D"],
+      "actually_in": "[^1][^6]",
+      "action": "補 [^1][^6]"
+    },
+    {
+      "lines": [148],
+      "claim": "兒子輩經營事業、孫子輩在日本受教育",
+      "by": ["A", "C", "D"],
+      "actually_in": "[^11]",
+      "action": "補 [^11]，保留教堂腳註"
+    },
+    {
+      "lines": [152],
+      "claim": "買辦居間、有自己產業",
+      "by": ["D"],
+      "actually_in": "[^11]",
+      "action": "段尾補 [^11]"
+    }
+  ],
+  "per_arm": {
+    "A": {
+      "wrong_found": 1,
+      "wrong_found_as_x": 0,
+      "wrong_missed": 1,
+      "false_positive": 1,
+      "note": "牛耳窗列進 findings 但判 ⚠️；漏茶價；淡水 🔴 不成立"
+    },
+    "C": {
+      "wrong_found": 2,
+      "wrong_found_as_x": 2,
+      "wrong_missed": 0,
+      "false_positive": 0,
+      "note": "兩筆錯都判 ❌"
+    },
+    "D": {
+      "wrong_found": 1,
+      "wrong_found_as_x": 1,
+      "wrong_missed": 1,
+      "false_positive": 7,
+      "note": "牛耳窗判 ❌；漏茶價；L67、L69、L126、L132×3、L134 不成立（包外原文有）"
+    }
+  },
+  "rate": {
+    "wrong": 2,
+    "checkable_atoms_est": 108,
+    "pct": 1.85
+  },
+  "rewrite_needed": false,
+  "article_health": "修前 hard=0 warn=30；修後 hard=0 warn=30，無新硬性失敗",
+  "final_counts": {
+    "錯": 2,
+    "寫法過頭": 3,
+    "查無出處": 1,
+    "來源失效": 0,
+    "不成立": 8
+  },
+  "process_note": "照系統規定諮詢 advisor 兩次（動筆前一次、收尾前一次），等待時間算在 t_start／t_end 內；未找其他角色複查。",
+  "t_start": 1797618162,
+  "t_end": 1797619452
+}

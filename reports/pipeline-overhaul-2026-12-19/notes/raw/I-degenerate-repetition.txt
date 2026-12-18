@@ -1,0 +1,15 @@
+✅ 17288 檔無退化重複
+
+## 正控制 --selftest
+🧪 正控制（門面 >= 5 / 正文 >= 6）
+  ✅ 門面 49 次（issue #2055 原形）: 命中=True 預期=True
+  ✅ 門面剛好 5 次: 命中=True 預期=True
+  ✅ 門面 4 次（門檻下，不該叫）: 命中=False 預期=False
+  ✅ 正文同音示範 5 次（fr 輸入法那篇，不該叫）: 命中=False 預期=False
+  ✅ 正文退化 12 次（該叫）: 命中=True 預期=True
+  ✅ 乾淨檔: 命中=False 預期=False
+  ✅ 數字重複不算（年份表排版）: 命中=False 預期=False
+🧪 讀不到 vs 退化（兩個出口不可共用）
+  ✅ 缺檔分類成 unreadable: ['unreadable'] 預期=['unreadable']
+  ✅ 缺檔不算退化命中: 命中=False 預期=False
+exit=0

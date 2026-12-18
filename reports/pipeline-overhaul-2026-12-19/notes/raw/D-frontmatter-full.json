@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "positiveControls": {
+      "title: 'L'histoire…' throws": true,
+      "title: 'ok' throws": false,
+      "title: a: b throws": true
+    },
+    "scanned": {
+      "en": 1322,
+      "ja": 1310,
+      "ko": 1321,
+      "es": 1320,
+      "fr": 1315,
+      "de": 1323,
+      "vi": 1318,
+      "id": 1321,
+      "pt": 1324,
+      "ru": 1308,
+      "ar": 1313,
+      "hi": 1323,
+      "zh": 1467
+    },
+    "scannedTotal": 17285,
+    "noFrontmatter": {
+      "total": 0,
+      "byLang": {}
+    },
+    "grayMatterFail": {
+      "total": 1,
+      "byLang": {
+        "hi": 1
+      },
+      "byCategory": {
+        "duplicated-key": 1
+      },
+      "byReason": {
+        "duplicated mapping key": 1
+      }
+    },
+    "jsyaml4Fail": {
+      "total": 1,
+      "byLang": {
+        "hi": 1
+      }
+    },
+    "diverge": 0,
+    "emptyData": {
+      "total": 0,
+      "byLang": {}
+    },
+    "titleBad": {
+      "total": 0,
+      "byLang": {},
+      "byType": {}
+    },
+    "descBad": {
+      "total": 0,
+      "byLang": {},
+      "byType": {}
+    },
+    "dateBad": {
+      "total": 0,
+      "byLang": {}
+    }
+  },
+  "detail": {
+    "positiveControls": {
+      "title: 'L'histoire…' throws": true,
+      "title: 'ok' throws": false,
+      "title: a: b throws": true
+    },
+    "scanned": {
+      "en": 1322,
+      "ja": 1310,
+      "ko": 1321,
+      "es": 1320,
+      "fr": 1315,
+      "de": 1323,
+      "vi": 1318,
+      "id": 1321,
+      "pt": 1324,
+      "ru": 1308,
+      "ar": 1313,
+      "hi": 1323,
+      "zh": 1467
+    },
+    "noFrontmatter": [],
+    "gmFail": [
+      {
+        "lang": "hi",
+        "file": "knowledge/hi/Technology/taide.md",
+        "reason": "duplicated mapping key",
+        "fileLine": 22,
+        "line": "sourceCommitSha: '335e1f28d6'",
+        "prev": "curation: incubating",
+        "category": "duplicated-key",
+        "apostropheLines": []
+      }
+    ],
+    "y4Fail": [
+      {
+        "lang": "hi",
+        "file": "knowledge/hi/Technology/taide.md",
+        "reason": "duplicated mapping key"
+      }
+    ],
+    "gmY4Diverge": [],
+    "titleBad": [],
+    "descBad": [],
+    "dateBad": [],
+    "emptyData": []
+  }
+}

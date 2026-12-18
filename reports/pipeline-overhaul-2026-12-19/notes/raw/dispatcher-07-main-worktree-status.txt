@@ -1,0 +1,13 @@
+# measured: 2026-12-19 00:59:40 +0800  host=ChedeMacBook-Pro (commander-macbook)  — NOTE: this is the main worktree on THIS machine, NOT the dispatcher machine (mouhouse-macmini /Users/musebase/Projects/taiwan-md)
+# cmd: git --no-optional-locks -C /Users/cheyuwu/Projects/taiwan-md status --porcelain | head -50 ; plus counts
+# branch: main  HEAD: de90517d8a 2026-12-19 00:35:39 +0800
+ M apps/ios/App/Resources/Web/article-modules.css
+ M apps/ios/App/Resources/Web/tokens.css
+ M apps/ios/TaiwanMD.xcodeproj/project.pbxproj
+?? reports/announcements/security-2026-12-15/
+?? reports/issue-pages-impact-2026-11-28.md
+?? reports/research/2026-08/比國家還大的演算藝術-media-staging/
+?? reports/research/2026-11/issue-pages-impact/
+# total porcelain lines:        7
+# translation-path lines (knowledge/<lang>/): 0
+# ahead/behind vs origin/main: 0	0

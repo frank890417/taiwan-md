@@ -1,0 +1,42 @@
+# measured: 2026-12-19 01:01:48 +0800  cmd: python3 (inline) reading git show origin/main:reports/babel/{fail-reasons,fail-memo,cascade-exhausted}.json + status.json
+# fail-reasons.json on origin/main last changed 2026-09-27 (a37cd932d3) — gate buckets below are cumulative UP TO 09-27 ONLY
+# keys in fail-reasons: 3944
+# all-time-to-09-27 top 15 gate buckets (bucket name before [):
+    6992  no output written by translate.py (exit=1)
+    3957  verify=1
+    1303  health
+     972  patch candidate rejected by verify trio (exit=1)
+     887  leak
+     441  verify=2
+     122  verify=4
+      78  verify=3
+      30  no backend available to translate.py (exit=1)
+      12  verify=5
+      12  no output written by translate.py (exit=-15)
+       5  foreign-script
+       5  wrong-language
+       1  verify=8
+
+# top 20 stuck (dispatchable now, by fail-memo) and their gate buckets as of 09-27 (if any)
+   99  hi:Society/台灣新冠疫情與疫苗.md [stale]  ← no output written by translate.py (exit=1)×5, verify=1 [no armor placeholder residue]×1
+   90  hi:Technology/Threads在台灣.md [stale]  ← no output written by translate.py (exit=1)×3
+   78  hi:Society/醫療法.md [stale]  ← no output written by translate.py (exit=1)×1
+   76  vi:Economy/新台幣.md [stale]  ← (no 09-27 record → failures after 09-27, gate unknown)
+   51  de:Lifestyle/台灣醫療與全民健保.md [metadata-stale]  ← no output written by translate.py (exit=1)×2
+   32  hi:Culture/支語誤判學.md [stale]  ← (no 09-27 record → failures after 09-27, gate unknown)
+   27  ar:People/莫那·魯道.md [stale]  ← no output written by translate.py (exit=1)×2
+   25  id:People/沈伯洋.md [stale]  ← no output written by translate.py (exit=1)×2, verify=1 [section count]×1, verify=1 [no armor placeholder residue]×1
+   24  id:Society/苯駢芘食安事件.md [metadata-stale]  ← no output written by translate.py (exit=1)×6, leak×1
+   24  ar:Society/苯駢芘食安事件.md [metadata-stale]  ← no output written by translate.py (exit=1)×5, verify=4 [translatedFrom, footnote count, section count, URL×1, verify=1 [URL count]×1
+   22  hi:Music/蘇打綠.md [metadata-stale]  ← no output written by translate.py (exit=1)×3, leak×1
+   21  vi:People/王建民.md [stale]  ← (no 09-27 record → failures after 09-27, gate unknown)
+   21  hi:Society/認知作戰.md [stale]  ← no output written by translate.py (exit=1)×5
+   21  ar:Economy/台灣企業：大立光電.md [stale]  ← (no 09-27 record → failures after 09-27, gate unknown)
+   20  id:Technology/台灣人工智慧發展與未來策略.md [stale]  ← no output written by translate.py (exit=1)×15
+   18  es:Society/認知作戰.md [stale]  ← (no 09-27 record → failures after 09-27, gate unknown)
+   17  fr:Technology/台灣人工智慧發展與未來策略.md [stale]  ← no output written by translate.py (exit=1)×9, patch candidate rejected by verify trio (exit=1)×5, verify=1 [section count]×1
+   16  pt:Technology/PTT批踢踢.md [metadata-stale]  ← verify=1 [tags ASCII]×2, verify=1 [frontmatter not untranslated]×2, health [wikilink-target]×1
+   16  hi:Technology/雷亞遊戲.md [metadata-stale]  ← (no 09-27 record → failures after 09-27, gate unknown)
+   15  ru:Technology/雷亞遊戲.md [metadata-stale]  ← no output written by translate.py (exit=1)×9, leak×1
+
+# cascade-exhausted.json (last changed 09-27) type/len: dict 312

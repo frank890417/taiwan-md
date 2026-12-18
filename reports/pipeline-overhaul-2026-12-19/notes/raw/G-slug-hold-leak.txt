@@ -1,0 +1,13 @@
+## G 暫不翻清單漏出（自算，scratchpad/efg_sets.py；commit 基準 de90517d8a，knowledge/ 零差異）
+hold 篇數 144 ；中文檔不存在的 0
+1. translatedFrom 指向 hold 文章的譯文： 0 []
+2. 檔名等於 hold 預留 slug 的譯文： 0 []
+3. _translations.json 指向 hold 文章： 0 []
+4. hold 文章同時在 _slug-map.json： 0 []
+
+## 正控制（scratchpad 假庫植入兩份漏出＋一份孤兒＋一筆幽靈登記）
+F1 [['en/History/orphan.md', 'History/不存在的母稿.md']]
+F2 ['en/History/ghost.md']
+F3 ['en/Art/leaked-by-tf.md', 'en/History/budaixi-dialogue-industry.md', 'en/History/orphan.md']
+G tf [['en/Art/leaked-by-tf.md', 'Art/布袋戲口白與產業.md']]
+G slug [['en/History/budaixi-dialogue-industry.md', 'Art/布袋戲口白與產業.md']]

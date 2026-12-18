@@ -1,0 +1,536 @@
+{
+  "article": "knowledge/Nature/諸羅樹蛙.md",
+  "article_sha_before": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "issues": [
+    {
+      "id": 1,
+      "lines": [57, 60, 61, 62, 138],
+      "sentence": "適合諸羅樹蛙棲息的面積占調查區比例從48.8%降到44.7%……[^8]／tw-bars「嘉義調查區適合棲地占比，八年少了4.1個百分點」2006年48.8、2014年44.7／[^8]描述「適合棲地占比48.8%降至44.7%」",
+      "issue": "論文全文沒有48.8與44.7；4.1%是適合棲地面積的相對減幅，不是百分點",
+      "final": "錯",
+      "correct": "適合棲地3,651.4公頃→3,502.9公頃，少148.5公頃（4.1%）；論文表3 PLAND（占地景比例）為43.00→40.46",
+      "evidence_url": "https://zoolstud.sinica.edu.tw/Journals/60/60-71.pdf",
+      "evidence_quote": "From 2006 to 2014–2015, suitable habitats were reduced by 148.5 ha from 3,651.4 ha to 3,502.9 ha, which was a loss that represented 4.1% of the total suitable habitat area.",
+      "found_by": {
+        "A": "❌",
+        "B": "❌",
+        "C": "❌",
+        "D": "❌"
+      },
+      "fixed": true,
+      "fix_note": "正文改「從3,651.4公頃減為3,502.9公頃，少了4.1%」；長條圖改為面積（公頃）兩根3,651.4／3,502.9，標題「八年少了148.5公頃（4.1%）」；[^8]描述同步改。grep 48.8／44.7／百分點 0筆。pdftotext 全文 grep 48.8、44.7 皆 0 筆（正對照 3,651.4、148.5 命中）"
+    },
+    {
+      "id": 2,
+      "lines": [57, 106],
+      "sentence": "林業保育署嘉義分署整理的數字顯示，2006到2013年間適合棲地面積減少約189.9公頃。[^6]（L106「對照189.9公頃的棲地減少」）",
+      "issue": "189.9公頃在原始研究裡是2006→2014年「林地」淨減少，適合棲地減少是148.5公頃；同段前一句同一份研究寫2006與2014，這句寫2013，同篇前後不一",
+      "final": "錯",
+      "correct": "同一份研究：林地面積淨減少約189.9公頃（2006→2014–2015）；適合棲地減少148.5公頃",
+      "evidence_url": "https://zoolstud.sinica.edu.tw/Journals/60/60-71.pdf",
+      "evidence_quote": "As a result, woodland area decreased by 189.9 ha.（[^6]原文：「2006與2013的適合做為諸羅樹蛙棲地面積，約減少了189.9 公頃(2.2 %)(陳歆 2016、Chen et al. 2021)」；嘉義林管處2020報告 https://www.forest.gov.tw/File.aspx?fno=77410：「諸羅樹蛙偏好的森林面積減少了 189.9 ha (2.2 %)」）",
+      "found_by": {
+        "A": "⚠️",
+        "B": "⚠️",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "改為「同一份研究也算出，同期林地面積淨減少約189.9公頃。[^8]」（[^6]不支持林地，換掛[^8]）；L106改「189.9公頃的林地減少」；[^6]描述改「棲地縮減原因」。四組都判⚠️（文章有歸屬分署）；本輪判錯，理由是分署自己引的原始研究與同一機關2020報告都寫林地，且同段同一研究年份前後不一"
+    },
+    {
+      "id": 3,
+      "lines": [99],
+      "sentence": "2023年4月，標章農友進一步成立有限責任嘉義縣友善諸羅樹蛙蔬果生產合作社……[^14]",
+      "issue": "成立月份錯；[^14]只寫2023年（Apr是刊物出刊月），中央社寫3月14日",
+      "final": "錯",
+      "correct": "2023年3月（14日）",
+      "evidence_url": "https://www.cna.com.tw/news/ahel/202307260294.aspx",
+      "evidence_quote": "還有7名筍農今年取得綠保標章，3月14日並成立有限責任嘉義縣友善諸羅樹蛙蔬果生產合作社，這個合作社有30名農民參與",
+      "found_by": {
+        "A": "❌",
+        "B": "❌",
+        "C": "❌",
+        "D": "❌"
+      },
+      "fixed": true,
+      "fix_note": "改「2023年3月」，腳註補掛文章既有的[^15]（變成[^14][^15]）"
+    },
+    {
+      "id": 4,
+      "lines": [104],
+      "sentence": "前者擴大到十五甲失敗，後者兩年從5.7公頃長到12.5公頃。",
+      "issue": "5.7公頃是2022-09首批、12.5公頃是2023-08累計，約一年；同篇L89「一年後」、L92圖表「一年多一倍」",
+      "final": "錯",
+      "correct": "一年",
+      "evidence_url": "https://www.cdns.com.tw/articles/856532",
+      "evidence_quote": "去年首批有十二位農友取得標章，今年又新增了十二位農友二十一處田區，總計已經有二十四位農友三十六處田區共一二點五公頃（刊登2023-08-18；[^7] 2022-09-06：田區面積總計5.7公頃）",
+      "found_by": {
+        "A": "❌",
+        "B": "❌",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "「兩年」改「一年」。同篇矛盾且一邊有來源支持，依定義判錯"
+    },
+    {
+      "id": 5,
+      "lines": [50, 112],
+      "sentence": "兩隻蛙用後腳一起打出一團白色泡沫卵巢……一團卵巢有多少顆卵（L112「泡沫卵巢在水邊成形」）",
+      "issue": "卵巢是體內生殖器官；來源寫的是卵泡（foam nest／egg-bag）",
+      "final": "錯",
+      "correct": "卵泡",
+      "evidence_url": "https://chiayi.forest.gov.tw/0000877",
+      "evidence_quote": "公蛙會用大腿夾住母蛙腹部、刺激母蛙排卵、排出精子，並與母蛙一起用後腳打卵泡。 ※每次排卵約四百顆，卵泡直徑約7公分、厚度約4公分，",
+      "found_by": {
+        "A": null,
+        "B": null,
+        "C": "❌",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "三處改為「卵泡」（L50「白色泡沫狀的卵泡」「一團卵泡」、L112「泡沫狀的卵泡」）。全部腳註頁 grep「卵巢」0筆。B 在範圍外觀察提到但未計入判定，故填 null"
+    },
+    {
+      "id": 6,
+      "lines": [25],
+      "sentence": "台南社區大學專員吳仁邦……",
+      "issue": "職稱錯：所掛腳註[^1]（找回原文）與中國時報2025都寫「研究員」",
+      "final": "錯",
+      "correct": "台南社大研究員吳仁邦",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "台南社大研究員吳仁邦表示，三崁店舊糖廠關廠後荒廢26年，9年前因台糖欲開發為集合住宅區，他意外發現奇異蛙鳴，找到「諸羅樹蛙」身影，於是展開「搶救樹蛙大作戰」",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "「專員」改「研究員」。四組因[^1]網址失效都判🔴；網址改正後可讀。另見中國時報2025-12-14（內建瀏覽器 textContent）：「台南社大研究員吳仁邦觀察」"
+    },
+    {
+      "id": 7,
+      "lines": [35, 38, 130],
+      "sentence": "IUCN在2022年評估為瀕危……[^4]（L38 tw-stat「IUCN 2022年評估」、L130 腳註描述同）",
+      "issue": "評估日是2019年6月19日，2022年是公布年；時序錯位",
+      "final": "寫法過頭",
+      "correct": "IUCN 2019年評估、2022年公布",
+      "evidence_url": "https://www.iucnredlist.org/species/58974/63884467/pdf",
+      "evidence_quote": "Red List Category & Criteria: Endangered B1ab(iii) ver 3.1 Year Published: 2022 Date Assessed: June 19 2019",
+      "found_by": {
+        "A": "⚠️",
+        "B": null,
+        "C": "❌",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L35改「IUCN在2019年評估為瀕危（2022年公布）」、L38改「IUCN 2019年評估、2022年公布」、[^4]描述同改；L41來源列「IUCN Red List 2022」是公布年引用，不動。curl 被 Cloudflare 擋（403），用內建瀏覽器 document.body.textContent 取文字。B 只在範圍外觀察提到，填 null"
+    },
+    {
+      "id": 8,
+      "lines": [71],
+      "sentence": "沒人蓋房子，也沒人正式管理，這是平地保育最常見的結局",
+      "issue": "所掛腳註[^10]自己就寫古蹟修復後由台糖委託區公所、三民里管理；2026年聯合報寫園區現由三民里辦公處管理。公園未成立屬實，「沒人管理」把範圍放大",
+      "final": "寫法過頭",
+      "correct": "土地仍歸台糖，由台糖委託區公所與三民里管理（正式公園未成立）",
+      "evidence_url": "https://web.archive.org/web/20250528225849/https://udn.com/news/amp/story/7326/8761018",
+      "evidence_quote": "古蹟修復完成由台糖與委託區公所、三民里管理（另 https://udn.com/news/story/7326/9451689 2026-04-20：「三崁店糖廠生態園區現由在地三民里辦公處管理」）",
+      "found_by": {
+        "A": "⚠️",
+        "B": "⚠️",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "改「沒人蓋房子，土地仍歸台糖，由台糖委託區公所與三民里管理，[^10]這是……」"
+    },
+    {
+      "id": 9,
+      "lines": [33],
+      "sentence": "模式標本就是民雄採集的那一隻，典藏在台灣師範大學標本館。[^2]",
+      "issue": "「那一隻」暗指故事裡裝免洗杯的第一隻；來源說那隻跑掉了，只說模式標本是1992-07-06陳玉松於民雄採集",
+      "final": "寫法過頭",
+      "correct": "模式標本是陳玉松1992年7月6日在民雄採集的",
+      "evidence_url": "https://e-info.org.tw/node/218396",
+      "evidence_quote": "諸羅樹蛙用來發表的模式標本，是1992年7月6日陳玉松於民雄採集，目前典藏於台灣師範大學標本館。／當叫聲再度鳴起時，他循聲在樹上抓了一隻，下到地面又在稻田裡抓了一隻，但一回頭杯子裡的那隻卻不見了。",
+      "found_by": {
+        "A": "⚠️",
+        "B": null,
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "改「模式標本是陳玉松1992年7月6日在民雄採集的」（同句開頭是1995年9月1日發表日，不能寫「當天」）"
+    },
+    {
+      "id": 10,
+      "lines": [33],
+      "sentence": "發表新種至少需要三隻個體，他爬上路旁的芒果樹等蛙再叫",
+      "issue": "[^2]把這句當他當時的盤算轉述；文章寫成通則，但國際動物命名規約允許以單一標本（正模）發表",
+      "final": "寫法過頭",
+      "correct": "他認為發表新種至少需要三隻個體",
+      "evidence_url": "https://code.iczn.org/types-in-the-species-group/article-73-name-bearing-types-fixed-in-the-original-publication-holotypes-and-syntypes/",
+      "evidence_quote": "73.1.2. If the nominal species-group taxon is based on a single specimen, either so stated or implied in the original publication, that specimen is the holotype fixed by monotypy（[^2]：發表新種至少需要三隻個體，於是他爬上路旁的芒果樹上尋找。）",
+      "found_by": {
+        "A": null,
+        "B": null,
+        "C": "⚠️",
+        "D": null
+      },
+      "fixed": true,
+      "fix_note": "改「他認為發表新種至少需要三隻個體，便爬上……」"
+    },
+    {
+      "id": 11,
+      "lines": [75],
+      "sentence": "同一年6月1日晚上，210多位蛙調志工……",
+      "issue": "來源寫約210位、兩百多位",
+      "final": "寫法過頭",
+      "correct": "約210位",
+      "evidence_url": "https://e-info.org.tw/node/218396",
+      "evidence_quote": "今年活動則選在1日晚上，44個報名團隊、約210位志工，同步在雲林、嘉義116個樣區同步調查。",
+      "found_by": {
+        "A": "⚠️",
+        "B": "⚠️",
+        "C": "⚠️",
+        "D": "✅"
+      },
+      "fixed": true,
+      "fix_note": "改「約210位」。D 在 notes 列為小幅寫法判✅"
+    },
+    {
+      "id": 12,
+      "lines": [99],
+      "sentence": "是第一個以保育物種命名的合作社。[^14]",
+      "issue": "來源用保留語氣「堪稱首個」，文章寫成定論",
+      "final": "寫法過頭",
+      "correct": "堪稱第一個",
+      "evidence_url": "https://www.forest.gov.tw/MagazineFile/7243",
+      "evidence_quote": "總耕作面積達 35 公頃，堪稱首個以保育物種為名的合作社，31 位社員平均年齡不到 40 歲",
+      "found_by": {
+        "A": "⚠️",
+        "B": "⚠️",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "改「堪稱第一個」"
+    },
+    {
+      "id": 13,
+      "lines": [27],
+      "sentence": "三崁店被稱為諸羅樹蛙最重要的基因庫",
+      "issue": "所掛[^1]寫「全台最大的諸羅樹蛙棲地」；最接近的說法是2007年台南社大手冊「南台灣諸羅樹蛙的最重要種源庫」，文章拿掉了南台灣的範圍",
+      "final": "寫法過頭",
+      "correct": "被稱為全台最大的諸羅樹蛙棲地（[^1]）；或「南台灣諸羅樹蛙的最重要種源庫」（2007手冊）",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "永康三崁店舊糖廠是全台最大的諸羅樹蛙棲地（2007手冊 https://docs.google.com/document/d/1JTZ5NFfr9GJSucHtqapk_8Aery1E2cLj/export?format=pdf：此區儼然成為南台灣諸羅樹蛙的最重要種源庫）",
+      "found_by": {
+        "A": "🔴",
+        "B": "⚠️",
+        "C": "⚠️",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "改「三崁店被稱為全台最大的諸羅樹蛙棲地」，沿用文章自己的[^1]，不新增腳註"
+    },
+    {
+      "id": 14,
+      "lines": [3, 16, 25, 27, 67, 69, 124],
+      "sentence": "預計蓋600戶集合住宅（description、rationale、開場、L27「600戶的開發計畫」、H2「六百戶停下來了」、L69「2007年600戶住宅計畫」、[^1]描述）",
+      "issue": "戶數查無：[^1]原文只寫「集合住宅區」，全文唯一的600是地球日活動「約600人參加」；2007手冊、荒野2014部落格、中國時報2025都只寫住宅開發，無戶數",
+      "final": "查無出處",
+      "correct": "集合住宅（不寫戶數）",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "9年前因台糖欲開發為集合住宅區（同頁另一段：新光社區居民約600人參加）",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "降階拿掉戶數：description「預計蓋集合住宅」、開場「預計蓋集合住宅」、L27「擋下了這項開發計畫」、H2改「住宅案停下來了，換地還沒換完」、L69「2007年的住宅計畫被擋下」、[^1]描述、rationale.why_this_hook。H2 與 rationale 本身帶著這個數字，所以一併改；600戶可能是把出席人數讀成戶數，未證實"
+    },
+    {
+      "id": 15,
+      "lines": [3, 25],
+      "sentence": "台南社區大學專員吳仁邦受邀去鑑定墨西哥合歡的樹種，卻在荒廢的廠區裡聽見奇異的蛙鳴（description：台南社大吳仁邦去鑑定樹種）",
+      "issue": "「受邀鑑定墨西哥合歡（樹種）」查無：[^1]只寫他意外發現奇異蛙鳴；循聲找到蛙成立",
+      "final": "查無出處",
+      "correct": "吳仁邦在荒廢的廠區裡聽見奇異的蛙鳴，循聲找到諸羅樹蛙",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "他意外發現奇異蛙鳴，找到「諸羅樹蛙」身影，於是展開「搶救樹蛙大作戰」",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "降階拿掉「受邀去鑑定墨西哥合歡的樹種」與 description 的「去鑑定樹種」。三崁店確有墨西哥合歡（荒野2015會訊），但無來源把它和發現經過連在一起。吳仁邦在世，這不是負面說法"
+    },
+    {
+      "id": 16,
+      "lines": [31],
+      "sentence": "在嘉義市玉山國中任教的陳玉松",
+      "issue": "[^2]與其他腳註頁都沒寫任教學校，兩組搜尋查無",
+      "final": "查無出處",
+      "correct": "（拿掉任教學校）",
+      "evidence_url": "https://e-info.org.tw/node/218396",
+      "evidence_quote": "陳玉松現身說法，為了拍攝中國樹蟾，意外發現台灣特有新種諸羅樹蛙。（全文無「玉山」；[^6]只稱「蛙類研究者陳玉松老師」）",
+      "found_by": {
+        "A": "🔴",
+        "B": null,
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "改「1992年7月6日，陳玉松在民雄油庫附近……」"
+    },
+    {
+      "id": 17,
+      "lines": [69],
+      "sentence": "2013年台南市政府把該地變更為公園預定地……[^1][^9]",
+      "issue": "年份查無：[^1]（2015）與[^9]（2023）都沒有2013；[^1]轉載的2015報導副市長仍說正與台糖協商",
+      "final": "查無出處",
+      "correct": "台南市政府後來規劃以地易地，交換三崁店的公園用地（不寫年份，也不寫已變更）",
+      "evidence_url": "https://www.tainan.gov.tw/news_content.aspx?n=13370&s=8602167",
+      "evidence_quote": "市府與台糖公司協商，規劃透過變更台糖其他農業區及體育場用地為工業區，期以價值平衡之土地交換方式，來無償取得三崁店公園用地",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "刪「2013年」與「把該地變更為公園預定地」，改「台南市政府後來規劃以地易地，用其他土地的開發價值跟台糖交換三崁店的公園用地」：[^9]只寫換地取得公園用地的規劃，沒有變更時點的紀錄"
+    },
+    {
+      "id": 18,
+      "lines": [79],
+      "sentence": "友善耕種一甲地竹林與芭樂園，不用農藥化肥",
+      "issue": "來源寫不用農藥、除草劑；化肥不在任何腳註",
+      "final": "查無出處",
+      "correct": "不用農藥、除草劑",
+      "evidence_url": "https://shuj.shu.edu.tw/blog/2024/12/05/%e8%ab%b8%e7%be%85%e6%a8%b9%e8%9b%99%e7%80%95%e8%87%a8%e7%b5%95%e7%a8%ae-%e7%ad%8d%e5%9c%92%e4%b8%ad%e7%9a%84%e4%bf%9d%e8%82%b2%e8%a1%8c%e5%8b%95/",
+      "evidence_quote": "不過，友善農法必須完全不用農藥、除草劑等，意味著作物產量會隨之下降",
+      "found_by": {
+        "A": null,
+        "B": null,
+        "C": "⚠️",
+        "D": "✅"
+      },
+      "fixed": true,
+      "fix_note": "改「不用農藥、除草劑」（[^12]支持）"
+    },
+    {
+      "id": 19,
+      "lines": [124],
+      "sentence": "[^1]: [新聞快遞：響應世界地球日 荒野保護協會三崁店誓師](https://www.sow.org.tw/info/news/20200720/41824?page=34)",
+      "issue": "網址是新聞列表分頁，現在404；該篇原文仍在站上，只是網址不同",
+      "final": "來源失效",
+      "correct": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "響應世界地球日 荒野保護協會三崁店誓師（新網址 HTTP 200；Wayback 20200808033851 同內容）",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "換成正確網址。用 Wayback CDX 查 sow.org.tw/info/news/201504 前綴，逐篇對標題找到 20150420/3629，再確認現行站上同網址可讀"
+    },
+    {
+      "id": 20,
+      "lines": [142],
+      "sentence": "[^10]: [台南三崁店糖廠神社修復 將建公園](https://udn.com/news/amp/story/7326/8761018)",
+      "issue": "AMP 與一般版網址都404",
+      "final": "來源失效",
+      "correct": "https://web.archive.org/web/20250528225849/https://udn.com/news/amp/story/7326/8761018",
+      "evidence_url": "https://web.archive.org/web/20250528225849/https://udn.com/news/amp/story/7326/8761018",
+      "evidence_quote": "議員黃肇輝質詢，修復已經完工，但至今「靜悄悄」，草也長出來了，多數市民不知道。",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "換成網頁存檔網址，描述註明原網址已下架"
+    },
+    {
+      "id": 21,
+      "lines": [146],
+      "sentence": "[^12]: …/%e4%bf%9d%e8%82%b2%e8%a1%8b%e5%8b%99/（保育衋務）",
+      "issue": "網址結尾編碼打錯（行動→衋務），404",
+      "final": "來源失效",
+      "correct": "結尾改為 %e8%a1%8c%e5%8b%95（保育行動），https",
+      "evidence_url": "https://shuj.shu.edu.tw/blog/2024/12/05/%e8%ab%b8%e7%be%85%e6%a8%b9%e8%9b%99%e7%80%95%e8%87%a8%e7%b5%95%e7%a8%ae-%e7%ad%8d%e5%9c%92%e4%b8%ad%e7%9a%84%e4%bf%9d%e8%82%b2%e8%a1%8c%e5%8b%95/",
+      "evidence_quote": "然而，十年計畫原本預計將友善農地從一甲地擴大到十五甲地，增加諸羅樹蛙的棲息地，但是成效不彰",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "換成正確網址（HTTP 200）"
+    },
+    {
+      "id": 22,
+      "lines": [27],
+      "sentence": "後續監測推估當地至少有914隻。[^1]",
+      "issue": "各組因[^1]讀不到判🔴，C 依2020林管處報告「約914隻」判⚠️；找回[^1]原文後逐字支持「至少有914隻」",
+      "final": "不成立",
+      "correct": "（原句成立）",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "經過多年監測，目前推估三崁店地區的諸羅樹蛙至少有914隻。",
+      "found_by": {
+        "A": "🔴",
+        "B": "🔴",
+        "C": "⚠️",
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不改。這個數字是2015年荒野報導的推估（2020林管處報告引莊孟憲2014），文章沒寫年份，留給重寫時決定"
+    },
+    {
+      "id": 23,
+      "lines": [25],
+      "sentence": "糖廠關廠後長年無人干擾，竹林、果園與次生林自己長回來",
+      "issue": "A、C 因[^1]讀不到、獨立來源只寫次生林而判⚠️；[^1]原文有竹林、果園",
+      "final": "不成立",
+      "correct": "（原句成立）",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "因三崁店擁有大片未被破壞的竹林、果園等次生林，讓諸羅樹蛙得以在此居住、繁衍下一代。",
+      "found_by": {
+        "A": "⚠️",
+        "B": null,
+        "C": "⚠️",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不改"
+    },
+    {
+      "id": 24,
+      "lines": [27],
+      "sentence": "土地產權還在台糖手上，換地談了十多年還沒談完",
+      "issue": "B、D 認為起算年靠查無的2013；但[^1]轉載的2015報導已在協商，[^10] 2025仍在協商土地交換，2026聯合報寫土地仍屬台糖",
+      "final": "不成立",
+      "correct": "（原句成立：2015到2026年逾十年）",
+      "evidence_url": "https://www.sow.org.tw/info/news/20150420/3629",
+      "evidence_quote": "副市長曾旭正當場回應各界期盼，強調目前正與台糖協商，爭取保留三崁店的生態棲地，希望打造台南第二個巴克禮公園。（[^10]2025：目前正與台糖協商土地交換）",
+      "found_by": {
+        "A": null,
+        "B": "🔴",
+        "C": null,
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "不改。判定依據是把2015年「正與台糖協商，爭取保留三崁店的生態棲地」讀成同一場土地協商；「換地」這個機制在取得的原文裡最早見於[^9]（2022-09暫緩、2023新方案），2015年原文沒寫換地。若嚴格要求「換地」本身逾十年，這筆應改判寫法過頭、改成「跟台糖談了十多年」"
+    },
+    {
+      "id": 25,
+      "lines": [71],
+      "sentence": "到2025年5月，糖廠神社遺跡修復完成，市府仍表示正和台糖協商換地……議員質詢……靜悄悄，草都長出來了。[^10]",
+      "issue": "C 因[^10]讀不到判🔴；網頁存檔（2025-05-24）全部支持",
+      "final": "不成立",
+      "correct": "（原句成立）",
+      "evidence_url": "https://web.archive.org/web/20250528225849/https://udn.com/news/amp/story/7326/8761018",
+      "evidence_quote": "台南市古蹟「永康三崁店糖廠神社遺跡」近期修復完成……市府表示正和台糖協商換地，整體規畫。",
+      "found_by": {
+        "A": "✅",
+        "B": null,
+        "C": "🔴",
+        "D": "✅"
+      },
+      "fixed": false,
+      "fix_note": "不改。另記：聯合報2026-04-20（9451691）寫「去年八月園區糖廠修復完工」，與神社5月完成的說法日期不同，可能指不同工程，未判錯"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 57,
+      "claim": "筍農老化",
+      "cited": "[^6][^16]",
+      "actually_in": "[^11]「因筍農高齡化、農業沒落」「加上筍農年齡老化等原因」",
+      "fixed": true,
+      "note": "補掛[^11]"
+    },
+    {
+      "line": 81,
+      "claim": "十年計畫原本想把友善農地從一甲擴大到十五甲",
+      "cited": "（段落）[^11]",
+      "actually_in": "[^12]（正確網址）",
+      "fixed": true,
+      "note": "句末補[^12]"
+    },
+    {
+      "line": 25,
+      "claim": "成了這隻蛙在曾文溪以南的第一個已知棲地",
+      "cited": "（段落）[^1]，[^1]原文沒有",
+      "actually_in": "2007台南社大手冊「此次台南縣永康糖廠為曾文溪以南的首次發現」；中國時報2025「曾文溪以南唯一的諸羅樹蛙棲地」",
+      "fixed": false,
+      "note": "出處不在文章引的來源，依規則只列不改"
+    }
+  ],
+  "citation_mismatch_count": {
+    "A": 0,
+    "B": 2,
+    "C": 1,
+    "D": 4,
+    "merged": 3,
+    "note": "B 的第2筆是[^12]網址錯字，歸來源失效；D 的「L27 搶救動員擋下開發」在找回[^1]後成立（「於是展開「搶救樹蛙大作戰」」「雖然三崁店已暫停開發」），不算掛錯"
+  },
+  "rate": {
+    "wrong": 6,
+    "checkable_atoms_est": 125,
+    "pct": 4.8,
+    "note": "atoms_checked−💬：A 134−12=122、B 100−9=91、C 234−21=213、D 140−12=128，中位數125；6/125=4.8%"
+  },
+  "counts": {
+    "錯": 6,
+    "寫法過頭": 7,
+    "查無出處": 5,
+    "來源失效": 3,
+    "不成立": 4,
+    "腳註掛錯": 3
+  },
+  "groups_on_wrong": {
+    "A": {
+      "flagged": 5,
+      "judged_❌": 3,
+      "missed": ["卵巢"]
+    },
+    "B": {
+      "flagged": 5,
+      "judged_❌": 3,
+      "missed": ["卵巢（只在範圍外觀察提到）"]
+    },
+    "C": {
+      "flagged": 6,
+      "judged_❌": 3,
+      "missed": []
+    },
+    "D": {
+      "flagged": 6,
+      "judged_❌": 2,
+      "missed": []
+    },
+    "note": "flagged＝有列為任一判定；吳仁邦「專員」四組都因[^1]讀不到判🔴"
+  },
+  "rewrite_needed": false,
+  "rewrite_needed_note": "B、D 自評 true，本輪依共同門檻（錯/中位數原子）4.8% < 10%，不需重寫",
+  "key_finding": "[^1] 網址失效不是原文消失：用 Wayback CDX 前綴查 2015-04 的荒野新聞，找到原篇，現行站上 https://www.sow.org.tw/info/news/20150420/3629 仍可讀。四組都沒找到。開場段 8 個原子因此重判：3 個成立（914隻、竹林果園、換地十多年），1 個錯（專員→研究員），1 個寫法過頭（基因庫→全台最大棲地），3 個查無出處（600戶、鑑定墨西哥合歡、2013年）",
+  "t_start": 1797617075,
+  "t_end": 1797618680,
+  "notes_for_dispatcher": [
+    "189.9公頃四組都判⚠️，本輪判錯（理由見該筆fix_note），派工端可重新歸桶",
+    "工作樹裡湯德章、黃信介、hi/Technology/taide.md、鹿窟事件-A.json、magnitude-conversion-check.py 的改動不是本輪做的"
+  ]
+}

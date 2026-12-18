@@ -1,0 +1,15 @@
+# measured: 2026-12-19 00:54:32 +0800  cmd: python3 item1b.py $WT  (git log origin/main, committer date; origin/main=de90517d8a)
+rolling 7d ending 12-19 00:51                              all= 2014 nonmerge= 1760 babel= 1026 babel/all=50.9%
+calendar 7d 12-06..12-12 (Taipei)                          all= 1073 nonmerge=  965 babel=  561 babel/all=52.3%
+calendar 7d 12-07..12-13 (Taipei)                          all= 1364 nonmerge= 1211 babel=  572 babel/all=41.9%
+calendar 7d 12-08..12-14 (Taipei)                          all= 1544 nonmerge= 1350 babel=  637 babel/all=41.3%
+calendar 7d 12-09..12-15 (Taipei)                          all= 1628 nonmerge= 1427 babel=  690 babel/all=42.4%
+calendar 7d 12-10..12-16 (Taipei)                          all= 1753 nonmerge= 1548 babel=  808 babel/all=46.1%
+calendar 7d 12-11..12-17 (Taipei)                          all= 1920 nonmerge= 1679 babel=  928 babel/all=48.3%
+calendar 7d 12-12..12-18 (Taipei)                          all= 2018 nonmerge= 1765 babel= 1031 babel/all=51.1%
+closest hourly-sliding 7d windows to (2018,1031):
+   12-11 23:51 → 12-18 23:51 all= 2016 babel= 1029
+   12-12 00:51 → 12-19 00:51 all= 2014 babel= 1026
+   12-11 22:51 → 12-18 22:51 all= 2008 babel= 1017
+   12-11 21:51 → 12-18 21:51 all= 2001 babel= 1010
+   12-11 20:51 → 12-18 20:51 all= 1990 babel= 999

@@ -1,0 +1,6 @@
+title: 2024            → titleBad(number)
+title: ''              → titleBad(string)
+description:（null）     → descBad(null)
+date: abc              → dateBad
+沒有 frontmatter         → noFrontmatter
+正常                     → （無旗標）
