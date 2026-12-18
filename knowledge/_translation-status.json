@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T14:37:46+08:00",
-    "zhCommitHead": "20cf0e0969",
+    "lastUpdated": "2026-12-18T14:55:44+08:00",
+    "zhCommitHead": "b47663b2bf",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "ru": {
@@ -156252,8 +156252,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "b47663b2",
+          "translationLastModified": "2026-12-18T14:37:47+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 62716,
@@ -215035,7 +215035,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 47904,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
