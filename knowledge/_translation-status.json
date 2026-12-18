@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T12:41:21+08:00",
-    "zhCommitHead": "b46452d0d8",
+    "lastUpdated": "2026-12-18T12:51:25+08:00",
+    "zhCommitHead": "ba11316e4d",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,18 +76,18 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1181,
+        "fresh": 1182,
         "stale": 23,
         "metadata_stale": 95,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "ar": {
@@ -118060,7 +118060,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36060,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -155958,8 +155971,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-18T08:29:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ba11316e",
+          "translationLastModified": "2026-12-18T12:41:21+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 39605,
@@ -156006,7 +156019,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 69431,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/lien-chan.md",
@@ -219772,8 +219798,8 @@
           "sourceContentHash": "sha256:b631dff82babe572",
           "sourceBodyHash": "sha256:5e9e20f3b4030478",
           "translatedAt": "2026-12-18T08:29:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ba11316e",
+          "translationLastModified": "2026-12-18T12:41:21+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 40110,
