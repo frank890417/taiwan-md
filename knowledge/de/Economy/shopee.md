@@ -1,16 +1,16 @@
 ---
-title: 'Shopee: Die Expansionskurve des orangen Imperiums und das Spiel in der digitalen Gesellschaft'
-description: 'Seit 2015 hat Shopee mit Gratisversand-Subventionen PChome erobert, dann die letzte Meile durch 2.500 Läden selbst übernommen; nun holt Coupang aus Korea nach. Die orangefarbene Marke ist überall präsent, doch chinesische Investitionszweifel, Betrugslücken und tonnenweise Verpackungsmüll bleiben in der taiwanesischen digitalen Gesellschaft bestehen.'
+title: 'Shopee: Die Expansionsstrategie des „Orange Imperiums“ und das Ringen in der digitalen Gesellschaft'
+description: 'Shopee trat 2015 in den taiwanischen Markt ein und löste mit einer mobil-nativen Benutzeroberfläche und Versandkosten-Subventionen einen E-Commerce-Krieg aus. Nach 2020 verlagerte sich der Fokus auf Live-Streaming und soziale Interaktion; im Jahr 2024 erreichte Shopee Live monatlich durchschnittlich 350 Millionen Aufrufe. Der 2021 eingeführte „Store-to-Store“-Service verfügte bis 2025 über mehr als 2.500 Filialen, wobei Abholstationen über 70 % des Liefervolumens bewältigten. Hinter dieser Bequemlichkeit verbergen sich jedoch ungeklärte Fragen zu chinesischem Kapital durch Tencent-Beteiligungen, anhaltende Betrugslücken, die Shopee oft als riskantesten Marktplatz ausweisen, sowie jährlich über 50.000 Tonnen Verpackungsmüll durch Online-Shopping. Seit 2024 sieht sich das Unternehmen zudem der starken Konkurrenz durch den koreanischen Anbieter Coupang gegenüber.'
 date: 2026-08-05
 category: 'Economy'
 tags:
   [
     'E-Commerce',
     'Shopee',
-    'Live-Shopping',
+    'Live-Commerce',
     'Logistikrevolution',
-    'Chinesisches Kapital',
-    'Coupang-Wettbewerb',
+    'Kontroverse um chinesisches Kapital',
+    'Wettbewerb mit Coupang',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-09-12T19:24:15+08:00'
+translatedAt: '2026-12-18T15:17:54.006252+00:00'
 ---
 
 # Shopee: Die Expansionskurve des orangen Imperiums und das Spiel in der digitalen Gesellschaft
