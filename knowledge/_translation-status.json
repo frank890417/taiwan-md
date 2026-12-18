@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T10:57:09+08:00",
-    "zhCommitHead": "d737fcce76",
+    "lastUpdated": "2026-12-18T11:04:54+08:00",
+    "zhCommitHead": "f3c1eb9f33",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1221,
+        "fresh": 1222,
         "stale": 3,
         "metadata_stale": 76,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "es": {
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "ru": {
@@ -104047,8 +104047,8 @@
           "sourceContentHash": "sha256:7b5c9a385e90141f",
           "sourceBodyHash": "sha256:e55bf8d3c335463a",
           "translatedAt": "2026-12-18T02:01:09.622803+00:00",
-          "translationLastCommit": "fcc1b4a7",
-          "translationLastModified": "2026-09-09T22:07:10+08:00",
+          "translationLastCommit": "f3c1eb9f",
+          "translationLastModified": "2026-12-18T10:57:10+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 9581,
@@ -131800,8 +131800,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-18T08:30:05+08:00",
-          "translationLastCommit": "2069bc83",
-          "translationLastModified": "2026-12-18T08:26:45+08:00",
+          "translationLastCommit": "f3c1eb9f",
+          "translationLastModified": "2026-12-18T10:57:10+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 12390,
@@ -155860,7 +155860,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 38194,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -155881,7 +155894,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 53243,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -205974,8 +206000,8 @@
           "sourceContentHash": "sha256:301b06a7685b1095",
           "sourceBodyHash": "sha256:1958ef1a3b94e5bf",
           "translatedAt": "2026-12-18T08:30:05+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "f3c1eb9f",
+          "translationLastModified": "2026-12-18T10:57:10+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 43102,
@@ -214800,11 +214826,11 @@
           "sourceContentHash": "sha256:b3ac0d657eed902d",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-18T02:54:50.467365+00:00",
-          "translationLastCommit": "52ed7400",
-          "translationLastModified": "2026-12-14T19:05:54+08:00",
+          "translationLastCommit": "f3c1eb9f",
+          "translationLastModified": "2026-12-18T10:57:10+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 31279,
+          "bytes": 31281,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -261150,8 +261176,8 @@
           "sourceContentHash": "sha256:8c92a1d3adbf5031",
           "sourceBodyHash": "sha256:79bbd46fe867d775",
           "translatedAt": "2026-12-18T08:30:05+08:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "f3c1eb9f",
+          "translationLastModified": "2026-12-18T10:57:10+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 16433,
@@ -271294,8 +271320,8 @@
           "sourceContentHash": "sha256:b43b81907a3c86ea",
           "sourceBodyHash": "sha256:cf68717b49d8561a",
           "translatedAt": "2026-12-18T01:55:07.002227+00:00",
-          "translationLastCommit": "0e41d12a",
-          "translationLastModified": "2026-11-20T12:59:41+08:00",
+          "translationLastCommit": "f3c1eb9f",
+          "translationLastModified": "2026-12-18T10:57:10+08:00",
           "inferred": false,
           "footnoteDefs": 8,
           "bytes": 10202,
