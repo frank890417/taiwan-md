@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T18:05:45+08:00",
-    "zhCommitHead": "35759bce02",
+    "lastUpdated": "2026-12-18T18:25:14+08:00",
+    "zhCommitHead": "dc66c7c4b4",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1249,
+        "fresh": 1250,
         "stale": 3,
         "metadata_stale": 57,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "ja": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1224,
+        "fresh": 1225,
         "stale": 7,
-        "metadata_stale": 78,
+        "metadata_stale": 77,
         "missing": 146,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 7,
         "metadata_stale": 72,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1144,
+        "fresh": 1145,
         "stale": 28,
         "metadata_stale": 135,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       }
     },
@@ -114114,7 +114114,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:28:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33182,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -165422,8 +165435,8 @@
           "sourceContentHash": "sha256:f0deeb7ff8d12862",
           "sourceBodyHash": "sha256:5b123ee7951385ef",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dc66c7c4",
+          "translationLastModified": "2026-12-18T18:05:45+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 45265,
@@ -211341,8 +211354,8 @@
           "sourceContentHash": "sha256:6778bf09528a8bfa",
           "sourceBodyHash": "sha256:581f50d9ee18deed",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "dc66c7c4",
+          "translationLastModified": "2026-12-18T18:05:45+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 48198,
@@ -211354,7 +211367,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/opening-ports-trade.md",
+          "translatedFrom": "History/開港通商.md",
+          "sourceCommitSha": "f0aa9f954f",
+          "sourceContentHash": "sha256:6778bf09528a8bfa",
+          "sourceBodyHash": "sha256:581f50d9ee18deed",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 34825,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -215493,7 +215519,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 55329,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/kalivan-incident.md",
@@ -251515,20 +251554,18 @@
         "ar": {
           "path": "ar/Culture/seediq-bale.md",
           "translatedFrom": "Culture/賽德克巴萊.md",
-          "sourceCommitSha": "a82e50e308",
-          "sourceContentHash": "sha256:8a4626e3ff4143a0",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
-          "translatedAt": "2026-12-15T08:55:45+08:00",
+          "translatedAt": "2026-12-18T10:06:13.205834+00:00",
           "translationLastCommit": "e173751e",
           "translationLastModified": "2026-12-16T01:48:00+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 44180,
+          "bytes": 44468,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Culture/seediq-bale.md",
