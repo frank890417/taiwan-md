@@ -1,11 +1,11 @@
 ---
 title: 'O som não tem endereço: como o rádio em Taiwan passou de alto-falante do Estado a espaço público local'
-description: 'Da transmissão experimental de 1925, passando pelas estações de radiodifusão do período japonês, pela "Voz de Taiwan" do pós-guerra, até às rádios privadas da era da lei marcial e às rádios clandestinas, traça-se como o rádio transmitia simultaneamente ordens governamentais, canções, línguas e experiências locais difíceis de silenciar.'
+description: 'Em junho de 1925, o Governo-Geral de Taiwan aproveitou o 30º aniversário do início da administração para realizar uma transmissão experimental de dez dias; em 1927, apenas 128 lares possuíam licenças registradas de recepção de rádio. Em 1928, foi criada a Estação de Radiodifusão de Taipei, e em 1931 a Associação de Radiodifusão de Taiwan começou a operar. Após a guerra, em junho de 1946, a Rádio Taiwan lançou "A Voz de Taiwan"; no final de 1947, a Segunda Radiodifusão passou a usar exclusivamente o minnan (hokkien). Em 1952, havia cerca de 50.000 rádios registrados; em 1962, já ultrapassava 1 milhão de aparelhos. Durante o período da lei marcial, ainda existiam mais de vinte estações privadas; em 1993, a rádio clandestina "Voz de Taiwan" inovou com a participação de ouvintes por telefone (call-in).'
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'História do rádio',
+    'História da radiodifusão',
     'História da mídia',
     'Lei marcial',
     'Taiwanês',
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-06T12:07:58.763619+00:00'
+translatedAt: '2026-12-18T17:42:22.355655+00:00'
 ---
 
 # O som não tem endereço: como o rádio em Taiwan passou de alto-falante do Estado a espaço público local

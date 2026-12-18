@@ -1,16 +1,16 @@
 ---
-title: 'Cultura Gastronômica Hakka (客家)'
-description: 'A rica e diversificada cultura alimentar dos Hakka, desde o aroma robusto do Lei Cha até a atmosfera campestre dos Zong de Flor de Gengibre Selvagem, demonstra a sabedoria de vida baseada na frugalidade e no aproveitamento local.'
+title: 'Cultura Gastronômica Hakka'
+description: 'A culinária Hakka responde ao trabalho agrícola com os sabores "salgado, gorduroso e aromático". De Leicha (chá batido) e bolinhos de arroz de lírio selvagem a pratos como o Salteado Hakka, vegetais em conserva e couve seca, ela demonstra a sabedoria de utilizar recursos locais e aproveitar ao máximo cada ingrediente. A origem do Leicha pode ter chegado com os imigrantes de Heyu, em Guangdong, após a guerra; a primeira loja especializada em Leicha de Taiwan abriu apenas em março de 1999 na Rua Antiga de Beipu. Os bolinhos de arroz de lírio selvagem de Neiwan utilizam o rizoma seco e moído como substituto do glutamato monossódico, recebendo destaque na mídia em 2009. A partir da mesma planta de mostarda, dependendo do grau de secagem ao sol e da quantidade de sal utilizada, podem ser produzidos vegetais salgados, vegetais em conserva ou couve seca.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'Comida',
     'Hakka',
-    'Lei Cha',
-    'Zong de Flor de Gengibre Selvagem',
-    'Delicatessen Tradicional',
-    'Cultura Étnica',
+    'Leicha',
+    'Bolinho de arroz de lírio selvagem',
+    'Gastronomia tradicional',
+    'Cultura étnica',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Experiência do Lei Cha Hakka em Minong Folk Village'
+imageAlt: 'Experiência de preparo de Leicha Hakka na Vila Folclórica de Meinong'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:02+08:00'
+translatedAt: '2026-12-18T18:44:27.895516+00:00'
 ---
 
 # Cultura Gastronômica Hakka
