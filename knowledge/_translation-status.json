@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T12:25:07+08:00",
-    "zhCommitHead": "67c12a852b",
+    "lastUpdated": "2026-12-18T12:29:42+08:00",
+    "zhCommitHead": "2111dc854b",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 3,
         "metadata_stale": 58,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ja": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1138,
+        "fresh": 1139,
         "stale": 28,
         "metadata_stale": 135,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       }
     },
@@ -10334,8 +10334,8 @@
           "sourceContentHash": "sha256:ef80e83dbdeec772",
           "sourceBodyHash": "sha256:d1eac76fa37ff661",
           "translatedAt": "2026-12-18T03:38:53.092153+00:00",
-          "translationLastCommit": "3f60a40a",
-          "translationLastModified": "2026-11-24T14:14:08+08:00",
+          "translationLastCommit": "2111dc85",
+          "translationLastModified": "2026-12-18T12:25:07+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 16055,
@@ -129794,7 +129794,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:28:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 35880,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -131832,8 +131845,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "ce78526a",
-          "translationLastModified": "2026-12-18T08:26:23+08:00",
+          "translationLastCommit": "2111dc85",
+          "translationLastModified": "2026-12-18T12:25:07+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 17548,
@@ -214921,11 +214934,11 @@
           "sourceContentHash": "sha256:b3ac0d657eed902d",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-18T04:23:44.081458+00:00",
-          "translationLastCommit": "098251c0",
-          "translationLastModified": "2026-12-14T19:05:34+08:00",
+          "translationLastCommit": "2111dc85",
+          "translationLastModified": "2026-12-18T12:25:07+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 66527,
+          "bytes": 66529,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -219842,7 +219855,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/miaoli-incident.md",
+          "translatedFrom": "History/苗栗事件.md",
+          "sourceCommitSha": "cfbfbe376e",
+          "sourceContentHash": "sha256:b631dff82babe572",
+          "sourceBodyHash": "sha256:5e9e20f3b4030478",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 37076,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
