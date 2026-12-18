@@ -1,12 +1,12 @@
 ---
-title: 'Nước ngọt HeySong và Sarsaparilla: Từ "hàng hạng ba" bị chế giễu đến việc đánh bại các đế chế Cola'
-description: 'Đây không chỉ là một chai nước giải khát có ga thông thường, mà là câu chuyện sinh tồn của tư bản dân tộc Đài Loan giữa sự kiểm soát thời kỳ Nhật thuộc và làn sóng toàn cầu hóa, bằng cách dựa vào "tài sản 17 Đài tệ" và tinh thần "tương lai của tôi không phải là mơ".'
+title: 'Nước giải khát Black Pine và Sarsaparilla: Từ món hàng "tầm thường" bị chế giễu đến việc đẩy lùi đế chế Coca-Cola'
+description: 'Năm 1924, Trương Văn Kỷ (Zhang Wenqi) ở tuổi 22 đã mua lại nhà máy "Nikoni Niko" chuyên sản xuất nước giải khát bi tại ga sau Đài Bắc và thành lập Thương hội Tiến Hinh vào năm 1925; trong thời kỳ các tổ hợp kiểm soát của Nhật Bản cai trị năm 1938, nhà máy Trung Luân được biên chế thành "Nhà máy số 8". Năm 1949, cuộc cải cách tiền tệ "40.000 Đài tệ cũ đổi 1 Đài tệ mới" đã khiến tài sản 680.000 Đài tệ cũ của Black Pine bị thu hẹp chỉ còn vỏn vẹn 17 Đài tệ mới. Năm 1950, Black Pine Sarsaparilla chính thức ra mắt; năm 1984, do sự cố Eugenol, sản phẩm đã được thu hồi toàn bộ để thay đổi công thức; năm 1988, quảng cáo với ca khúc "Tương lai của tôi không phải là giấc mơ" của Trương Vũ Sinh (Zhang Yusheng) đã trở thành ký ức tập thể, và năm 2025 sẽ kỷ niệm 100 năm thành lập.'
 date: 2026-04-16
 category: 'Food'
 tags:
   [
-    'Nước ngọt HeySong',
-    'HeySong Sarsaparilla',
+    'Nước giải khát Black Pine',
+    'Black Pine Sarsaparilla',
     'Thương hiệu Đài Loan',
     'Văn hóa ẩm thực',
     'Trương Vũ Sinh',
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-05T01:47:01.550478+00:00'
+translatedAt: '2026-12-18T01:15:47.080398+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:**

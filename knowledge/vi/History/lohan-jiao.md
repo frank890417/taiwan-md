@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-15T08:55:31+08:00'
+translatedAt: '2026-12-18T02:30:45.757756+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** La Hán Cước (羅漢腳) là tên gọi dân gian tại Đài Loan thời Thanh dành cho những người đàn ông độc thân vô gia cư, không có ruộng đất và không có nghề nghiệp cố định. Do lệnh hạn chế vượt biển không cho phép mang theo gia quyến, người di cư đầu thời Thanh đa số là nam giới, cộng với việc khai khẩn đất đai cần nhiều sức lao động nhưng lại đẩy người nghèo ra lề xã hội, khiến một nhóm người phải sống bên miếu và ven đường: ban ngày gánh thuê, khai hoang, khiêng kiệu; ban đêm ngủ tại cửa miếu hoặc ven đường. Năm 1762, thuật ngữ này lần đầu xuất hiện trong Trúc Chi Từ; sau sự kiện Hoàng Giáo năm 1768, quan phủ đã gắn kết họ với các cuộc bạo loạn; năm 1833, cuốn 《Vấn Tục Lục》 ghi nhận tại các chợ lớn có không dưới vài trăm người. Các nghiên cứu gần đây nhắc nhở rằng trong hồ sơ tội phạm, người độc thân chỉ chiếm 20%, họ không phải là nguồn cơn bạo loạn bẩm sinh, cũng không phải những anh hùng khai hoang lãng mạn, mà là những con người do xã hội di cư tạo ra nhưng không biết đặt họ vào đâu. [^1][^4][^5]
@@ -156,12 +156,13 @@ Cần làm rõ về cấp độ bằng chứng: các điều khoản lệnh cấ
 
 ## Đọc thêm
 
-- [Lệnh hạn chế vượt biển](/vi/history/taiwan-migration-ban) — Những quy định về giấy phép, mang theo gia quyến và việc vượt biển trái phép, tạo ra hệ thống khiến người di cư phải độc thân khi qua biển.
-- [Sự kiện Lâm Sảng Văn](/vi/history/lin-shuang-wen-rebellion) — Sự kiện tiêu biểu mà các báo cáo hậu quả của quan phủ đã gắn kết La Hán Cước với biến động dân sự.
-- [Lâm Sảng Văn](/vi/people/lin-shuang-wen) — Thủ lĩnh Thiên Địa Hội được mệnh danh là "Hoàng đế của La Hán Cước".
-- [Thời kỳ Thanh cai trị](/vi/history/qing-dynasty-rule) — Bối cảnh tổng thể về hơn hai trăm năm cai trị Đài Loan của nhà Thanh.
-- [Tộc Bình Phổ](/vi/history/pingpu-peoples) — Nửa còn lại trong câu tục ngữ "Có Đường Sơn Công không có Đường Sơn Mẫu".
-- [Lễ Trung Nguyên](/vi/culture/ghost-festival-zhongyuan) — Lễ cướp cô và tế lễ linh hồn cô độc, bối cảnh sớm nhất mà thuật ngữ La Hán Cước xuất hiện.
+- [Lệnh cấm vượt biển sang Đài](/vi/history/taiwan-migration-ban) — Lệnh cấm đối với người Triều Sơn, thân nhân và việc vượt biên trái phép; hệ thống đã tạo ra những người độc thân vượt biển.
+- [Sự kiện Lâm Sảng Văn](/vi/history/lin-shuang-wen-rebellion) — Sự kiện tiêu biểu khi báo cáo xử lý của quan chức đã gắn kết nhóm La Hán Cước với các cuộc biến loạn dân sự.
+- [Lâm Sảng Văn](/vi/people/lin-shuang-wen) — Thủ lĩnh Thiên Địa Hội, người được mệnh danh là "Hoàng đế của La Hán Cước".
+- [Thời kỳ nhà Thanh cai trị](/vi/history/qing-dynasty-rule) — Bối cảnh tổng thể về hơn hai trăm năm cai trị Đài Loan của triều đình nhà Thanh.
+- [Người Bình Phổ](/vi/history/pingpu-peoples) — Vế còn lại trong câu tục ngữ "Có Đường Sơn Công, không có Đường Sơn Mẫu".
+- [Lễ Trung Nguyên](/vi/culture/ghost-festival-zhongyuan) — Nghi thức tranh cô (giành đồ cúng) và tế lễ cô hồn, bối cảnh xuất hiện sớm nhất của thuật ngữ La Hán Cước.
+- [Máu và nước mắt của La Hán Cước khi vượt biển](/history/羅漢腳渡海血淚) — Những câu chuyện về khách hàng, việc phong kín khoang tàu và các thủ đoạn "bơm nước, phóng sinh, trồng khoai môn, làm mồi câu cá" khi vượt qua eo biển Đen (Hắc Thủy Câu).
 
 ## Nguồn ảnh
 
