@@ -1,16 +1,16 @@
 ---
-title: 'Banco Nacional de Memória Cultural: Curadoria de Memória e Co-criação Cultural na Era Digital'
-description: 'O Banco Nacional de Memória Cultural não é apenas uma plataforma de arquivo digital, mas uma engenharia social de cabo de guerra com o tempo, que, através de licenciamento aberto e co-criação, revitaliza e regenera as memórias do povo comum de Taiwan na era digital.'
+title: 'Repositório Nacional de Memória Cultural: Curadoria de Memória e Co-criação Cultural na Era Digital'
+description: 'O Ministério da Cultura lançou o Repositório Nacional de Memória Cultural em 2017, reunindo forças de governos municipais e de condado, organizações da sociedade civil, agências centrais interministeriais e 12 museus subordinados ao Ministério da Educação, com o mecanismo "inventariar, coletar, armazenar, acessar, utilizar" para preservar memórias do povo comum. O projeto promove a transformação 2.0, com os objetivos de "plataforma amigável, conteúdo temático, leitores internacionalizados", e introduz o processamento de linguagem natural (NLP) para melhorar a busca. Temas como as plataformas de curadoria online "Agência de Viagens Espaço-Tempo" e "Mesa de Jantar Insular Transcemporal" transformam memórias em materiais experienciáveis; o equilíbrio entre direitos autorais e licenciamento aberto CC permanece um desafio contínuo.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'Banco Nacional de Memória Cultural',
+    'Repositório Nacional de Memória Cultural',
     'Arquivo Digital',
     'Co-criação Cultural',
     'Memória de Taiwan',
     'Direitos Autorais',
-    'Cultura Popular',
+    'Cultura do Povo Comum',
   ]
 subcategory: '數位與網路'
 author: 'idlccp1984'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/國家文化記憶庫.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:6f90dbf2e1df699d'
 sourceBodyHash: 'sha256:f903cddb5dedf5bd'
-translatedAt: '2026-11-04T17:47:09.363513+00:00'
+translatedAt: '2026-12-18T17:20:25.599438+00:00'
 ---
 
 > ⚡ Visão geral em trinta segundos

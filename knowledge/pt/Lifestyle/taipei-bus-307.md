@@ -1,9 +1,9 @@
 ---
-title: '307 autocarro: sem usar autoestrada, carrega a infância de muita gente'
-description: 'A linha 12 da Dayou Bus de 1969, que depois se tornou a 307 a circular entre Songshan, Estação de Taipé, Ximending, Zhonghe e Banqiao. Sem usar autoestrada, liga escritórios, escolas, mercados e o caminho de volta para casa da escola. De bilhete de três secções para duas, da Dayou Bus à frota conjunta atual, em 2024 ainda transportou 16,39 milhões de passageiros, mantendo memórias urbanas de diferentes gerações nas ruas de superfície. O artigo acompanha a evolução da linha, dados operacionais e renovação de veículos.'
+title: 'Autocarro 307: Sem usar autoestradas, carregou as memórias de infância de muita gente'
+description: 'A linha Dayou 12 de 1969 tornou-se, mais tarde, a linha conjunta 307, que circula entre Songshan, Estação de Taipei, Ximending, Zhonghe e Banqiao. Sem precisar utilizar autoestradas, ela conecta centros comerciais, escolas, mercados e o caminho de volta para casa após as aulas; desde os bilhetes de três secções até aos de duas secções, da Dayou Bus à transição em 2013 para a Taipei Bus e Capital Bus. Em 2023, durante os horários de pico, o intervalo era de cerca de 3 a 5 minutos, com mais de metade dos 59 veículos já sendo elétricos; em 2024, registou aproximadamente 16,39 milhões de passageiros em toda a linha e uma receita superior a NT$ 380 milhões, preservando as memórias urbanas de diferentes gerações nas ruas da cidade.'
 date: 2026-08-21
 category: 'Lifestyle'
-tags: ['autocarro', 'Taipé', 'Nova Taipé', 'infância', 'transporte urbano']
+tags: ['autocarro', 'Taipei', 'New Taipei', 'infância', 'transporte urbano']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-28T23:06:04.441649+00:00'
+translatedAt: '2026-12-18T16:55:24.304812+00:00'
 ---
 
 ![2013 年行駛 307 路線的首都客運 027-U5](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

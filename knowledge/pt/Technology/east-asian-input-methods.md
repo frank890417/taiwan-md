@@ -1,19 +1,19 @@
 ---
-title: 'Conflito Civilizacional no Teclado: A Evolução de Cem Anos dos Métodos de Entrada de Caracteres do Leste Asiático'
-description: 'Quando todos os teclados do mundo são iguais, como diferentes civilizações conseguiram encaixar seus caracteres nos 26 alfabetos? De Zhuyin em Taiwan ao Dubeolsik na Coreia, o método de entrada é uma batalha silenciosa pela identidade cultural.'
+title: 'Conflito de civilizações no teclado: a evolução de um século dos métodos de entrada de caracteres do Leste Asiático'
+description: 'Enquanto os teclados de todo o mundo utilizam o layout QWERTY projetado para máquinas de escrever inglesas na década de 1870, os caracteres chineses possuem mais de 50.000 variações. Taiwan utiliza o Zhuyin: o alfabeto fonético estabelecido pela Conferência de Unificação de Pronúncia em 1913 e oficialmente publicado em 1918, totalmente independente do alfabeto latino. Em 1976, Zhu Bangfu inventou o método de entrada Cangjie baseado na decomposição de caracteres, abrindo mão da patente em 1982. A China promulgou o esquema Pinyin em 1958, promoveu os caracteres simplificados a partir de 1956 e introduziu o método Wubi de Wang Yongmin em 1983. A Coreia utiliza o Hangul, criado pelo Rei Sejong em 1443, com um layout de duas etapas que distribui as 24 letras entre as mãos esquerda e direita.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'MétodoDeEntrada',
-    'Tecnologia',
-    'Cultura',
+    'método de entrada',
+    'tecnologia',
+    'cultura',
     'Zhuyin',
     'Cangjie',
-    'Teclado',
-    'Digitalização',
+    'teclado',
+    'digitalização',
     'Leste Asiático',
-    'Escrita',
+    'escrita',
   ]
 subcategory: '文字與工具'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:53:13.889258+00:00'
+translatedAt: '2026-12-18T16:58:22.494262+00:00'
 ---
 
 # Conflito Civilizacional no Teclado: A Evolução de Cem Anos dos Métodos de Entrada de Caracteres do Leste Asiático

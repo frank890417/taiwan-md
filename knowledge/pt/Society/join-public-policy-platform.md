@@ -1,6 +1,6 @@
 ---
-title: 'Plataforma de Participação em Rede de Políticas Públicas: uma academia de democracia digital que começa com "propor ideias"'
-description: 'Lançada em 2015, a plataforma JOIN, inspirada no site de petições da Casa Branca dos EUA, estabeleceu um limite de "5.000 apoios", permitindo que pacientes de câncer e estudantes do ensino médio abalassem diretamente as decisões do governo, tornando-se o campo de experimentação emblemático da democracia digital de Taiwan.'
+title: "Plataforma de Participação Digital em Políticas Públicas: Uma academia de democracia digital que começa com o 'Sugerir Ideias'"
+description: "Em 2015, o Conselho Nacional para o Desenvolvimento foi responsável pelo lançamento da Plataforma de Participação Digital em Políticas Públicas (Plataforma JOIN), inspirada no site 'We the People' da Casa Branca dos EUA, permitindo que os cidadãos recuperassem parte do poder de definição de pautas. Para que uma sugestão seja formalizada, ela deve obter 5.000 apoios em até 60 dias; a plataforma já acumulou mais de 200 propostas aprovadas. Em 2017, a proposta da estudante Wang Hsuan-ju sobre a proibição gradual de utensílios descartáveis levou à expansão das restrições ao plástico pela Agência de Proteção Ambiental em 2018; desde 1º de março de 2017, o Departamento de Auditoria do Controle Yuan também passou a participar dos processos de auditoria. Propostas como o teste da semana de três dias de folga em 2023 testam agora a escala e a profundidade das respostas governamentais."
 date: 2026-06-19
 category: 'Society'
 tags:
@@ -8,9 +8,9 @@ tags:
     'democracia digital',
     'governo aberto',
     'Audrey Tang',
-    'propor ideias',
-    'participação cívica',
-    'reuniões colaborativas',
+    'sugerir ideias',
+    'participação cidadã',
+    'reuniões de colaboração',
     'OGP',
   ]
 subcategory: '民主與政治'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Society/公共政策網路參與平臺.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e50c6305fdf357b3'
 sourceBodyHash: 'sha256:4fcd819359e5e6f4'
-translatedAt: '2026-08-04T20:19:12+08:00'
+translatedAt: '2026-12-18T17:11:14.261967+00:00'
 ---
 
 > **Visão geral em 30 segundos:**
