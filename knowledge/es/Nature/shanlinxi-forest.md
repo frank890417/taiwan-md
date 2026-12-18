@@ -1,10 +1,10 @@
 ---
-title: 'Shilinxi: cómo una cascada devolvió un campo maderero al bosque'
-description: 'Desde el antiguo «Xidi» en Zhushan (Nantou), la explotación maderera y el terremoto de 1999, hasta la cascada Songlongyan, las azaleas taiwanesas y la educación natural: cómo el valle de Shilinxi ha vuelto a aprender a vivir con el agua.'
+title: 'Shanlinxi: Cómo una cascada devolvió un aserradero a la naturaleza'
+description: 'Situado en el pueblo de Zhushan, condado de Nantou, a una altitud de entre 1.600 y 1.800 metros, Shanlinxi se extiende a lo largo de las dos orillas del arroyo Jiazouliao. En el pasado fue un aserradero, pero la tala cesó en 1963, y en 1980 se completó la carretera de unos 17 km que conecta Xitou con Shanlinxi. El terremoto de Chi-Chi de 1999 interrumpió la única vía de acceso, lo que provocó el cierre del parque hasta su reapertura en 2003. En 2011 se fundó el Centro de Educación Natural y en 2012 obtuvo la certificación como instalación de educación ambiental. La cascada Qinglong tiene un desnivel de 116 metros y cuenta con una pasarela forestal de aproximadamente 1.800 metros.'
 date: 2026-08-15
 category: 'Nature'
 tags:
-  ['Shilinxi', 'Nantou', 'Zhushan', 'bosque', 'cascada', 'educación ambiental']
+  ['Shanlinxi', 'Nantou', 'Zhushan', 'bosque', 'cascada', 'educación ambiental']
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-06T07:12:52.242439+00:00'
+translatedAt: '2026-12-18T11:48:12.304899+00:00'
 ---
 
 ![Paisaje forestal y del valle de Shilinxi](/article-images/nature/sun-link-sea-forest-valley.webp)

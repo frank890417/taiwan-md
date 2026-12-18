@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-14T09:24:10+08:00'
+translatedAt: '2026-12-18T10:26:09.297654+00:00'
 ---
 
 > **Resumen en 30 segundos:** _Seediq Bale_ es la epopeya histórica que Wei Te-sheng estrenó en 2011. Adapta el incidente de Musha de 1930, y su título significa, en lengua seediq, "los verdaderos seres humanos". Las dos partes, _La bandera del sol_ y _El puente del arcoíris_, suman 276 minutos y costaron cerca de NT$700 millones, lo que la convierte en la producción más cara de la historia del cine taiwanés. El pastor atayal Lin Ching-tai interpreta al Mona Rudao de mediana edad, y buena parte del elenco está formado por actores aficionados indígenas. La película se habla principalmente en lengua seediq. Compitió en la sección principal de la 68.ª edición del Festival de Venecia, ganó el Premio Golden Horse a la mejor película dramática de la 48.ª edición y recaudó cerca de NT$810 millones en Taiwán. También fue candidata taiwanesa al Oscar a la mejor película de habla no inglesa, y llegó a los nueve finalistas. Convirtió el incidente de Musha, que en los libros de texto ocupaba dos líneas, en cuatro horas y media que todo Taiwán vio junto. Al mismo tiempo dejó una pregunta sin cerrar: quién tiene la autoridad para interpretar esta historia.[^1][^3][^6][^15]
@@ -160,12 +160,13 @@ El efecto de esta clase de historia para todos tiene dos caras. En lo positivo, 
 
 La otra cara es que, cuando la película se convierte en la única fuente con la que la mayoría conoce el incidente de Musha, su interpretación adquiere la autoridad de un libro de texto. Esa es la preocupación de Chiu Yun-fang: cómo explicarán los mayores del grupo Tgdaya esta historia a sus hijos. Cuanto más exitosa es la película, más aguda se vuelve la pregunta. Por eso el libro de Kuo, los comentarios académicos y los testimonios de la comunidad deben leerse junto con la película: las cuatro horas y media en pantalla son una puerta de entrada, no una conclusión.[^8]
 
-## Lectura adicional
+## Lecturas adicionales
 
-- [Wei Te-sheng](/es/people/wei-te-sheng-taiwanese-epic-filmmaker): el trayecto del director desde _Cape No. 7_ hasta la competencia principal de Venecia
-- [Mona Rudao](/es/people/mona-rudao): el arquetipo del protagonista de la película, el incidente de Musha y su memoria posterior
-- [Historia de los pueblos indígenas de Taiwán y el movimiento de reconocimiento oficial](/es/history/indigenous-peoples-history-and-naming-movement): el contexto del reconocimiento de los seediq en 2008
-- [Reconocimiento oficial de los pueblos indígenas](/es/politics/indigenous-name-rectification): el movimiento de reconocimiento y su marco institucional
+- [Wei Te-sheng](/es/people/wei-te-sheng-taiwanese-epic-filmmaker) — El recorrido del director desde 《海角七號》 hasta la Competición Oficial de Venecia
+- [Mona Rudao](/es/people/mona-rudao) — El prototipo del protagonista de la película, el Incidente de Wushe y la memoria posterior
+- [Historia de los pueblos indígenas de Taiwán y el movimiento de reconocimiento de nombres](/es/history/indigenous-peoples-history-and-naming-movement) — El contexto del reconocimiento oficial de los Seediq en 2008
+- [Reconocimiento de nombres de los pueblos indígenas](/es/politics/indigenous-name-rectification) — El movimiento de reconocimiento y sus instituciones
+- [Seediq](/culture/賽德克) — Los Seediq más allá de la película: el grupo de las tres lenguas, la migración tras el Incidente de Wushe y el reconocimiento en 2008
 
 ## Fuentes de las imágenes
 
