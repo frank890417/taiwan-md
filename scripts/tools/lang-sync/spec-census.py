@@ -835,7 +835,7 @@ MEASURES: List[dict] = [
          run="crosslang", parse=p_crosslang_bodylang, gate=GATE_AFTER, gate_note="沒有任何程式呼叫",
          sample_precision="0/1（F 族：唯一一筆 hi 是誤報）",
          unreliable={l: "語言表只認 zh/en/es/fr/ja/ko，其他一律套「拉丁字母 ≥50%」，這個語言結構上量錯（筆記 02 F 族）"
-                     for l in "hi ar ru".split()}),
+                     for l in "hi ar ru".split()}),  # 刻意的子集：cross-lang-audit 對這三語量錯，並非語言清單
     # T13
     dict(id="T13a", prop="T13", title="站內死連結", instrument="internal-link-check.py",
          run="ilink", parse=p_json_detail, gate=GATE_AFTER, gate_note="只在委派層跑（--vs-source）；調度器不叫", sample_precision=None),
