@@ -17,6 +17,7 @@
 import '../../../styles/names-tool.css';
 import boca from '../../../data/names/boca-table.json';
 import surnameReadings from '../../../data/names/surname-readings.json';
+import { pageUid } from '../../../utils/page-uid';
 import { useNames, toolStrings } from '../../../i18n/names';
 import { SYSTEMS, romanizeSyllable } from '../../../utils/names/romanize';
 import { zhuyinOf } from '../../../utils/names/page';
@@ -30,7 +31,7 @@ const { lang, variant = 'inline' } = Astro.props;
 const s = toolStrings(lang);
 const initial = useNames(lang)('anat.name');
 const full = variant !== 'inline';
-const uid = `np-${variant}-${Math.random().toString(36).slice(2, 8)}`;
+const uid = pageUid(Astro, `np-${variant}-`);
 const zhuyinList = (boca as any).rows.map((r: string[]) => r[0]);
 const local = (surnameReadings as any).rows.map((r: any) => [
   r.surname,

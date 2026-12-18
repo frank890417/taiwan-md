@@ -69,6 +69,10 @@ export async function GET() {
   // Take latest 50 articles
   const latestArticles = allArticles.slice(0, 50);
 
+  // 頻道的更新時間用「最新一篇的日期」，不用建置當下的時間：
+  // 內容沒變時，同一個 commit 建兩次要得到一模一樣的 feed.xml。
+  const channelDate = latestArticles[0]?.pubDate ?? new Date().toUTCString();
+
   // Generate RSS XML
   const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -77,8 +81,8 @@ export async function GET() {
     <description>讓全世界完整認識台灣 - 開源台灣知識庫，蒐集關於台灣的政治、經濟、文化、歷史、地理等各方面知識。</description>
     <link>${siteUrl}</link>
     <language>zh-TW</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
-    <pubDate>${new Date().toUTCString()}</pubDate>
+    <lastBuildDate>${channelDate}</lastBuildDate>
+    <pubDate>${channelDate}</pubDate>
     <managingEditor>taiwanmd@monoame.com (Taiwan.md)</managingEditor>
     <webMaster>taiwanmd@monoame.com (Taiwan.md)</webMaster>
     <atom:link href="${siteUrl}/feed.xml" rel="self" type="application/rss+xml" />

@@ -11,6 +11,7 @@ import '../../../styles/health.css';
 import rules from '../../../data/health/ltc-rules.json';
 import { checkEligibility } from '../../../utils/health/ltcCalc';
 import { useHealthT } from '../../../i18n/health';
+import { pageUid } from '../../../utils/page-uid';
 
 interface Props {
   lang?: string;
@@ -18,7 +19,7 @@ interface Props {
 }
 const { lang = 'zh-TW', variant = 'inline' } = Astro.props;
 const t = useHealthT(lang);
-const uid = `elig-${Math.random().toString(36).slice(2, 8)}`;
+const uid = pageUid(Astro, 'elig-');
 const E = rules.eligibility;
 const groupIds = ['elder', 'indigenous', 'disability', 'dementia', 'pac'];
 const labels = Object.fromEntries(groupIds.map((g) => [g, t(`elig.g.${g}`)]));
