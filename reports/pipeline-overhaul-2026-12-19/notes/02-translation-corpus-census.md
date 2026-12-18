@@ -1,21 +1,68 @@
 # 02 譯文全庫存量普查（用既有檢查器量）
 
 - 量測時間：2026-12-19 00:53 起（+0800）
-- 量測對象：開工時工作樹 `HEAD = ca53230ec2`；量到一半分支上又多了 `7154e74d85`（另一個 session 加的報告）。這兩個 commit 都只動 `reports/`，`git diff --quiet de90517d8a HEAD -- knowledge scripts src` 確認零差異，所以所有讀數等同基準 `de90517d8a`。
+- 量測對象：開工時工作樹 `HEAD = ca53230ec2`，收尾時是 `fddd73d233`。中間的 commit 都是同一個工作樹上的其他 session 加的。
+  - 這些 commit 只動了 `reports/`，另外新增兩支跟本次量測無關的工具：`scripts/tools/fact-ledger.py` 和 `scripts/tools/fact-source-pack.py`。
+  - 收尾時 `git diff --stat de90517d8a HEAD -- knowledge src scripts/tools/lang-sync scripts/tools/lib scripts/tools/article-health.py scripts/tools/slug-gap-check.py scripts/tools/sync-translations-json.py scripts/tools/orphan-translation-check.sh` 為**零差異**。
+  - 所以被量的語料和所有用到的量尺都等同基準 `de90517d8a`。
 - 原始輸出：`reports/pipeline-overhaul-2026-12-19/notes/raw/`
 - 規則：全程唯讀。沒有 commit、沒有動 `knowledge/`。會寫檔的旗標一律沒用，包括 `--requeue`、`--fix-split`、`--rebuild`、`--commit`。status.py 預設會寫檔，加了 `--no-write`；cross-lang-audit 預設會寫檔，用 `--out` 導到 raw/；sync-translations-json 裸跑會寫檔，只用 `--check`。
 - 抽驗亂數種子：`20261219`，一律跨語言分層抽，不挑命中最多的檔。
+- 自寫的唯讀腳本放在 `/private/tmp/claude-501/s/540207940221/scratchpad/`：
+  - `fm-census.mjs`：D 族
+  - `efg_sets.py`：E／F／G 族
+  - `a_proxy.py`：A 族行數旁證
+  - `h2diff.py`：A 族標題對照
+  - `vt_driver.py`：I 族的 verify-translation
+
+  scratchpad 可能被清掉，但它們的輸出都已經存進 raw/。E／F／G 的集合運算結果在 `raw/EFG-set-ops.json`，F／G 的正控制在 `raw/F-G-poscontrol.txt`。
 
 ## 分母
 
 - 譯文語言目錄是 **12 個**，不是 13 個：en ja ko es fr de vi id pt ru ar hi。任務方說的「13 語」應該是把中文算進去。
-- 譯文 .md 共 **15,818 份**。其中各語 Hub（`_` 開頭）122 份，一般文章 15,696 份。
+- 譯文 .md 共 **15,818 份**。其中各語 Hub（`_` 開頭）112 份，一般文章 15,706 份。
+  - 各語 Hub 數：en 12／ja 3／ko 12／es 12／fr 5／de 13／vi 13／id 13／pt 13／ru 1／ar 2／hi 13。
 - 各語檔數：en 1,322／ja 1,310／ko 1,321／es 1,320／fr 1,315／de 1,323／vi 1,318／id 1,321／pt 1,324／ru 1,308／ar 1,313／hi 1,323。
 - `_translations.json` 有 15,706 筆。跟 15,818 差 112 份，剛好是沒登記的 Hub。
 - 中文原文：分類資料夾內 1,467 份，其中 Hub 14 份、一般文章 1,453 份；另有 `knowledge/resources/` 2 份。status.py 的分母是 1,455，也就是 1,453 加 resources 的 2 份。
 - 「約 15,700」對得上 `_translations.json` 的 15,706；實際檔數是 15,818。
 
-（總表在全部量完後補在最上面）
+## 總表
+
+| 族                 | 全庫總數                                                                                                                                      | 檔數                       | 抽驗真問題率                                                                                                                                                                                | 指令（主尺）                                                                |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| A 整章不見         | 242 份少節（機器 237、人寫 5）；少一節 219、少兩節以上 23（全是 stale）                                                                       | 242                        | 隨機 10 份：正文整章不見 **0／10**，只掉標題 10／10。另把少 4 行以上的 24 份全看完：**正文整章不見 13**、書目／延伸閱讀整節不見 2、標題被吞且少 4–6 行 6、只掉標題 3。少 1–3 行的 36 份沒看 | `section-parity-check.py --lang <l> --tsv`                                  |
+| B 漢字黏拉丁字母   | **3,580 處**（#111 同口徑七語 3,520）                                                                                                         | **1,362**（七語 1,320）    | **10／10** 真漏譯（1 筆輕微邊界）                                                                                                                                                           | `cjk-adjacency-check.py --glob 'knowledge/<l>/**/*.md'`                     |
+| B 旁支             | residue 31,268 行／5,559 檔；untranslated-line 227 行／146 檔；leak 107 檔；body-simplified（ja/ko）54 處／53 檔                              | 見左                       | 未抽（只量重疊）                                                                                                                                                                            | 見 B 節                                                                     |
+| C 量級換算錯       | **2,160 處**（#101 時約 3,600）                                                                                                               | **659**                    | **7／10** 真錯；3 筆誤報，其中 2 筆是工具把 frontmatter 雜湊當數字                                                                                                                          | `magnitude-conversion-check.py --lang <l>`                                  |
+| C 旁支             | numeral-magnitude 363 處／167 檔；numeral-conversion（未校準）2,519／1,390；currency 2,259／283；ko「위안」1,269／197                         | 見左                       | 未抽                                                                                                                                                                                        | 見 C 節                                                                     |
+| D frontmatter 壞掉 | 解析失敗 **1**（重複鍵）；title／description 空或型別錯 0；撇號、冒號、縮排 0                                                                 | 1                          | 1／1 真                                                                                                                                                                                     | `scratchpad/fm-census.mjs`（gray-matter 4.0.3／js-yaml 3.15.2，站上同一顆） |
+| E 缺 slug          | **0**；另有 13 篇共 26 個語言格有 slug 卻沒譯文                                                                                               | 0                          | 無可抽；正控制 ✅                                                                                                                                                                           | `slug-gap-check.py`（＝`babel-preflight.check_slug_registration()`）        |
+| F 孤兒             | 指不到母稿 0；登記但檔不在 0；檔在但沒登記 112（全是 Hub）；cross-lang-audit 另報 57                                                          | 0（一般文章）              | 孤兒無可抽，正控制 ✅；cross-lang-audit 的 57 份：slug 不一致 8 真、語言判錯 1 誤報、About 頁缺 category 48 待定                                                                            | `sync-translations-json.py --check`＋`cross-lang-audit.py --out`＋自算      |
+| G 暫不翻漏出       | **0**（translatedFrom、slug 檔名、`_translations.json`、`_slug-map` 四種比對）                                                                | 0                          | 無可抽；正控制 ✅                                                                                                                                                                           | 自算（沒有現成工具）                                                        |
+| H 新鮮度           | fresh 14,910／metadata-stale 692／stale 104／missing 1,754（暫不翻 1,728 ＋ 26）／orphan 0                                                    | 17,460 格（12 語 × 1,455） | 不適用                                                                                                                                                                                      | `status.py --no-write --json`                                               |
+| I 其他檢查器       | 見 I 節，一支一行。主閘門 verify-translation 全庫 FAIL 261 檔，其中 177 份是 fresh；article-health pre-commit 有 hard 的 61 檔（35 份是 Hub） | —                          | 不抽                                                                                                                                                                                        | 見 I 節                                                                     |
+
+**沒量成或打折的**
+
+- A 族少 1–3 行的 36 份沒逐份看。
+- A、B、C 族的隨機抽樣都是各語等權（每語一筆）。A 與 C 的樣本裡沒有 hi、pt。所以 B 的 10／10、C 的 7／10 不能直接乘上全庫命中數當真實存量。
+- babel-health.py、audit-quality.py、babel-weak-lanes.py、diary-translation-audit.py 沒跑。前兩支量的是截斷與品質掃描，跟本次九族有部分重疊；最後一支只看日記。沒跑不等於 0。
+- rescue-orphans.py：沒跑。它量的是工作區沒 commit 的檔，不是孤兒。
+- semantic-noop-check、retranslation-drift-check：沒有全庫模式，寫「不適用」。
+- numeral-conversion-check：工具自述未校準，讀數僅供參考。
+- cross-lang-audit 的語言判定對 hi/ar/ru 結構上量錯。
+- sovereignty-lexicon 在 ar/fr/ja/ko 沒有詞表，等於沒掃。
+- person-fidelity 對 ja/ko 結構上必為 0。
+- orphan-translation-check.sh 寫死只掃 ja/ko/es。
+
+**跟舊數字比，最值得注意的兩件事**
+
+1. 現存 242 份「少一節」譯文，大多數是 `##` 標題被吞掉或降成粗體、內容還在。已確認真缺正文整章的有 13 份。
+   - 其中 ko、id、ar 三語〈台灣統獨光譜〉都缺「華統派」那一章（洪秀柱、一中各表那段），三份同一天（10-10）譯成。
+   - 真缺的 15 份裡有 2 份是 11、12 月的新產出，產線還在產生這種缺漏。
+   - status.py 把少一節的 219 份裡 209 份判 fresh。
+2. #111 漢字黏拉丁字母那一族沒有下降，七語從約 3,249 處變成 3,520 處。產線閘門 cjk-leak 只看得到其中 12／1,361 檔；對 untranslated-line 抓到的 146 份整行未翻，一份都看不到（另挑 4 份直接餵 cjk-leak，都回 0）。
 
 ---
 
@@ -28,11 +75,14 @@
 
 **讀數**
 
-- 全庫 **242 份**（機器譯文 237、人寫 5）。實掃 15,696 份非 Hub 譯文。
+- 全庫 **242 份**（機器譯文 237、人寫 5）。實掃 15,706 份非 Hub 譯文。
 - 少一節 219 份，全部是機器譯文。少兩節以上 23 份。
 - 各語言：id 38、ar 35、ja 28、hi 28、vi 20、de 19、es 16、pt 14、en 14、ru 11、fr 11、ko 8。
 - 跟 #113（2026-10-23）同口徑比：「機器譯文、不含 Hub」當時 326 份（少一節 321、兩節以上 5），現在 237 份（少一節 219、兩節以上 18）。
-- 跟 status.py 交叉：少一節的 219 份裡，**209 份 status.py 判 fresh**、8 份判 metadata-stale、2 份判 stale。產線不會再碰它們。少兩節以上的 23 份**全部已經是 stale**。它們集中在中文已經大改的篇：〈蔣萬安〉少 10–11 節 × 9 語、〈沈伯洋〉少 9–11 節 × 9 語。這些是「中文長大了、譯文還是舊版」，不是翻譯時漏章，本來就在重翻佇列裡。
+- 跟 status.py 交叉：少一節的 219 份裡，**209 份 status.py 判 fresh**、8 份判 metadata-stale、2 份判 stale。產線不會再碰它們。
+- 少兩節以上的 23 份**全部已經是 stale**，在重翻佇列裡。其中 18 份是〈蔣萬安〉（9 語各少 10–11 節）和〈沈伯洋〉（9 語各少 9–11 節）。這兩篇的 en/ja/ko 沒有被列出，看起來是中文改版後那 9 語還是舊版。這個判斷只看了列表形狀，沒有逐份驗。另外 5 份沒驗：de〈齊柏林〉〈江蕙〉（人寫）、vi 與 hi〈台灣電價機制與台電〉（人寫）、hi〈支語誤判學〉。
+- 譯成時間（status.py 的 `translatedAt`）：少一節的 219 份裡，**112 份是 2026-10-23 之後譯的**，107 份在那之前。
+- 10-23 之後的 git log 只看到兩次送回重翻：`cc99aece02` 送回 8 份，`9a5b0b0cd4` 送回韓文〈陳幸妤〉。#113 當時的存量沒有被整批送回。從 326 降到 237，推測是中文改版觸發的一般重翻帶走的，沒有逐份驗。
 
 **抽驗**：從少一節的 219 份分層抽 10 份，每語最多一份。逐份對照中文的 `##`／`###` 標題，再用該章的關鍵句去譯文裡找。
 
@@ -51,16 +101,32 @@
 
 結果：**正文整章不見 0／10**，**標題掉了但內容還在 10／10**。後者裡有 3 份掉的是篇尾的導覽標題（相關主題、延伸閱讀、參考資料）。
 
-這跟 #113 當時「抽 8 份、7 份整章不見」差很多，所以另外做了一個系統性旁證（`raw/A-section-parity-lineproxy.txt`）。做法是比正文行數：整章不見的話，譯文會少掉那章的行數；只掉標題的話，行數差不多。
+隨機 10 份全是「只掉標題」，所以另外做了行數旁證（`raw/A-section-parity-lineproxy.txt`）：整章不見的話，譯文會少掉那章的行數；只掉標題的話，行數差不多。
 
 - 基準：同語言、沒被列出的譯文，每語抽 40 份，共 480 份。行數差中位數 0，P5 是 -2。
 - 少一節的 219 份：行數不少的 159 份，少 1–3 行的 36 份，少 4–9 行的 18 份，少 10 行以上的 6 份。
-- 從少 4 行以上的 24 份再看 3 份：
-  - knowledge/es/Nature/orchid-island-ecosystem.md：「邊境的壓力」整章不見，觀光、核廢料那幾段都沒了，少 39 行。**真缺**。
-  - knowledge/vi/Economy/taiwan-solar-power.md：「以小博大」只剩標題，底下接的是結論那段；「回饋金與灰色地帶」整章不見。**真缺**。
-  - knowledge/ko/People/huai-te-indie-singer.md：〈Cazzo〉那章的標題掉了，但內容在（第 335 行）。只掉標題。
+- **少 4 行以上的 24 份全部人工看完**。方法是列出中文與譯文每一章的行數（`scratchpad/a_seclines.py`），找出缺口落在哪一章；可疑的再用關鍵句回譯文找。逐章行數和判定在 `raw/A-section-parity-24-handjudged.txt`。
 
-**結論**：工具列出的 242 份裡，真正正文整章不見的估計是**十幾到二十多份**，集中在行數少 4 行以上那 24 份，其中已看的 3 份有 2 份是真缺。其餘大多是「`##` 標題被模型吞掉或降成粗體，內容併進上一章」。這仍然是缺陷：目錄、錨點、章節導覽會壞，但讀者不會少讀到內容。#113 的 326 這個數字不能直接當成「326 份缺內容」。
+| 判定                          | 份數   | 檔案（括號是缺的那章）                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ----------------------------- | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **正文整章（或大半章）不見**  | **13** | es/Nature/orchid-island-ecosystem（邊境的壓力，少 39 行）；vi/Economy/taiwan-solar-power（以小博大的內文＋回饋金與灰色地帶）；fr/History/taiwan-migration-ban（攜眷的門開了又關，13 行）；fr 與 id/Geography/taichung-city（日本人帶來的「市」，7 行）；ko、id、ar/Society/taiwan-unification-independence-spectrum（**三語都缺「華統派」那章**，5 行）；ar/People/chiung-wi-vun（台越研究的意外專精，4 行）；hi/About/taiwan-md（孩子不只開始出生，12 行）；de、pt、ar/Geography/gongguan（拳山堡的「公館」，6 行裡約 4 行不見） |
+| **書目／延伸閱讀整節不見**    | 2      | ar/Economy/largan-precision-…（參考資料 5 行）；ja/Music/loh-tsui-kang-commune（延伸閱讀 4 行）                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| 標題被吞，併進的那段少 4–6 行 | 6      | en 與 id/People/frank-huang-psmc；ja/Economy/aama-taipei-cradle-program（這篇還有一個 `##` 標題整句留在中文）；ko/History/ponlai-rice；vi/People/cheng-wen-chi；hi/People/hu-shih                                                                                                                                                                                                                                                                                                                                                 |
+| 標題被吞、內容在              | 3      | ja/Technology/artificial-intelligence-development-strategy；ko 與 ru/People/huai-te-indie-singer                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+
+- 已確認真缺的 15 份裡，13 份譯於 2026-10-23 之前，是那批存量至今還在。2 份譯於之後：vi〈太陽光電〉11-19、fr〈渡臺禁令〉12-14。**產線到 12 月還在產出新的整章缺漏。**
+- 試過兩種自動判讀，都沒過正控制，所以不採用：
+  - 「每章的腳註參照與數字在譯文裡找不找得到」：已知真缺的 2 份它都沒叫，因為年份與數字常在摘要或別章重複出現。
+  - 「中文與譯文章節行數的序列對齊」：它把刪章和併章混在一起，還把只掉標題的 es〈奇拿富〉判成少行。
+  - 輸出留在 `raw/A-section-parity-anchors.txt`，當作失敗紀錄。
+
+**結論**（只講現存這 242 份的組成，不回頭推翻 #113 當時的抽驗）：
+
+- 已確認正文整章不見 **13 份**、書目／延伸閱讀整節不見 **2 份**。
+- 少 4 行以上的 24 份全部看完。
+- 少 1–3 行的 36 份**沒看**。整章不見的話，一般會少超過 3 行，但只有兩三行的短章或延伸閱讀可能藏在這裡。
+- 行數不少的 159 份，隨機看了 10 份，全是只掉標題。
+- 只掉標題的那一型仍然是缺陷，目錄、錨點、章節導覽都會壞，而 status.py 判它們 fresh。
 
 另外順手看到：knowledge/ja/History/taichung-prefectural-hall.md 有一個 `## 一棟建築如何留住矛盾` 標題整句留在中文沒翻。ja 不在 B 族拉丁字母檢查的掃描範圍內，這類缺陷目前沒有工具會叫。
 
@@ -79,6 +145,15 @@
 - `title: 'L'histoire de Taïwan'` 會丟錯 ✅
 - `title: Taiwan: an island` 會丟錯 ✅
 - `title: 'ok'` 不丟錯 ✅
+- 型別與欄位檢查的正控制（同一套判準餵記憶體字串，`raw/D-frontmatter-poscontrol.txt`）：
+  - `title: 2024` → titleBad(number)
+  - `title: ''` → titleBad
+  - `description:`（null）→ descBad(null)
+  - `date: abc` → dateBad
+  - 沒有 frontmatter → noFrontmatter
+  - 正常檔 → 無旗標
+
+  全部 ✅。所以下面這幾個 0 是量過的 0。
 
 **讀數**（掃 17,285 份：12 語譯文 15,818 份加中文 1,467 份）
 
@@ -162,7 +237,7 @@ orphan-translation-check.sh 另報「EN→ZH 鏈斷裂 2」：〈宋楚瑜〉有
 
 ## G. 暫不翻清單漏出
 
-**指令**：自算（`scratchpad/efg_sets.py`）。沒有現成工具在量這一項。
+**指令**：自算（`scratchpad/efg_sets.py`），沒有現成工具在量這一項。原始輸出在 `raw/G-slug-hold-leak.txt`，含正控制。
 
 **判準**：`_slug-hold.json` 的 `articles` 共 **144 篇**，其中中文檔不存在的 0 篇。比對了四種方式：
 
@@ -283,7 +358,10 @@ orphan-translation-check.sh 另報「EN→ZH 鏈斷裂 2」：〈宋楚瑜〉有
 - adjacency ∩ residue = 1,308：adjacency 的命中檔幾乎都被 residue 包住。
 - residue ∩ untranslated-line = 146：untranslated-line 的命中檔全部被 residue 包住。
 - adjacency ∩ untranslated-line = 29。
-- leak ∩ adjacency = 12；leak ∩ residue = 63；leak ∩ untranslated-line = 0。
+- leak ∩ adjacency = 12；leak ∩ residue = 63；**leak ∩ untranslated-line = 0**。
+  - 另挑 4 份 untranslated-line 命中檔直接餵 cjk-leak-check，都回 `0/1 files flagged`（`raw/B-untranslated-vs-leak.txt`），所以這不是解析誤差。
+  - 這 4 份是 ar/Lifestyle/tra-mingri-express、de/Geography/hsinchu-county、fr/Music/chthonic、id/History/great-recall-movement-2024。
+  - **產線閘門對整行未翻的這 146 份一份都看不到**。命中行裡有整句中文的圖片說明（alt）、中文標題的連結，也有夾著大段中文的正文句。
 - body-simplified 只掃 ja/ko，跟只掃非 ja/ko 的三支**結構上不可能重疊**，這不是發現。
 - 非 ja/ko 任一支命中的聯集 5,649 檔，其中 4,077 檔只被 residue 抓到，多半是書目保留中文原名。ja/ko 有 80 檔（leak 與 body-simplified 的聯集）。
 - **產線閘門 leak 只看得到 adjacency 命中檔的 12／1,361**。也就是說 #111 那一族在閘門上幾乎是隱形的。
@@ -291,18 +369,20 @@ orphan-translation-check.sh 另報「EN→ZH 鏈斷裂 2」：〈宋楚瑜〉有
 
 **抽驗**：adjacency 命中按語言分層抽 10 處，每語一處，逐處回中文原稿對照。
 
-| #   | 檔案                                              | 命中片段                       | 判定                                                                     |
-| --- | ------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------ |
-| 1   | knowledge/en/History/taiwan-piracy-era.md         | `Taiwan’s特殊性 (specialness)` | 真漏譯：普通名詞留中文，後面自己加了英文註解                             |
-| 2   | knowledge/es/Society/gsat-taiwan.md               | `en el现场 hay`                | 真漏譯，而且是簡體                                                       |
-| 3   | knowledge/ar/Culture/taiwan-meme-culture.md       | `YouTube / K岛`（表格）        | 真問題：原稿是 `K島`（第 43 行），譯文變成簡體 `岛`                      |
-| 4   | knowledge/pt/People/cheng-li-wun.md               | `a定位 (posicionamento)`       | 真漏譯                                                                   |
-| 5   | knowledge/id/Food/taiwan-canned-pineapple.md      | `hanya剩 pabrik`               | 真漏譯                                                                   |
-| 6   | knowledge/de/Culture/bamboo-hat-craft.md          | `aus dem藺草 (Lin-grass)`      | 邊界：植物名留中文、後附註解，不合「譯名（中文）」房規。算真問題，但輕微 |
-| 7   | knowledge/fr/Lifestyle/taiwan-passport.md         | `il faut原则上 présenter`      | 真漏譯，簡體                                                             |
-| 8   | knowledge/ru/Economy/net-night-economy-tourism.md | `NET采取了 совершенно`         | 真漏譯，簡體                                                             |
-| 9   | knowledge/hi/Food/dandan-hamburger.md             | `(chicken羹)`                  | 真漏譯                                                                   |
-| 10  | knowledge/vi/Art/taiwanese-photography.md         | `chính sách điển藏`            | 真漏譯：「典藏」翻一半                                                   |
+抽樣池是工具每檔印出的前 6 處，不是全部 3,580 處。每語一筆是各語等權，vi 佔全部命中的四成多，卻只抽到一筆。
+
+| #   | 檔案                                                        | 命中片段                       | 判定                                                                     |
+| --- | ----------------------------------------------------------- | ------------------------------ | ------------------------------------------------------------------------ |
+| 1   | knowledge/en/History/taiwan-piracy-era.md:149               | `Taiwan’s特殊性 (specialness)` | 真漏譯：普通名詞留中文，後面自己加了英文註解                             |
+| 2   | knowledge/es/Society/gsat-taiwan.md:110                     | `en el现场 hay`                | 真漏譯，而且是簡體                                                       |
+| 3   | knowledge/ar/Culture/taiwan-meme-culture.md:55（38、44 同） | `YouTube / K岛`（表格）        | 真問題：原稿是 `K島`（第 43 行），譯文變成簡體 `岛`                      |
+| 4   | knowledge/pt/People/cheng-li-wun.md:177（197 同）           | `a定位 (posicionamento)`       | 真漏譯                                                                   |
+| 5   | knowledge/id/Food/taiwan-canned-pineapple.md:66             | `hanya剩 pabrik`               | 真漏譯                                                                   |
+| 6   | knowledge/de/Culture/bamboo-hat-craft.md:85                 | `aus dem藺草 (Lin-grass)`      | 邊界：植物名留中文、後附註解，不合「譯名（中文）」房規。算真問題，但輕微 |
+| 7   | knowledge/fr/Lifestyle/taiwan-passport.md:74                | `il faut原则上 présenter`      | 真漏譯，簡體                                                             |
+| 8   | knowledge/ru/Economy/net-night-economy-tourism.md:46        | `NET采取了 совершенно`         | 真漏譯，簡體                                                             |
+| 9   | knowledge/hi/Food/dandan-hamburger.md:62                    | `(chicken羹)`                  | 真漏譯                                                                   |
+| 10  | knowledge/vi/Art/taiwanese-photography.md:125               | `chính sách điển藏`            | 真漏譯：「典藏」翻一半                                                   |
 
 結果：**真問題 10／10**，其中 1 筆輕微邊界；**誤報 0**。抽到的片段以簡體字居多，跟 #111 當時「18／18、多數是簡體」一致。
 
@@ -359,6 +439,57 @@ orphan-translation-check.sh 另報「EN→ZH 鏈斷裂 2」：〈宋楚瑜〉有
 | 9   | knowledge/ko/People/koxinga.md:30                                                      | `sourceBodyHash: 'sha256:fa9994749dd8a224'`    | —                                               | **誤報**：工具把雜湊當數字                     |
 | 10  | knowledge/vi/Geography/taiwan-urban-development-and-rural-urban-divide.md:266          | `461 tỷ đồng`（= 4.61×10¹¹）                   | 「數位建設：461億」（= 4.61×10¹⁰）              | 真錯，大 10 倍；幣別還寫成越南盾               |
 
-結果：**真錯 7／10，誤報 3／10**。誤報裡有 2 筆是雜湊；這個形狀全庫共 16 處，扣掉之後估計準確率接近工具自述的 83%。
+結果：**真錯 7／10，誤報 3／10**。誤報裡有 2 筆是雜湊；這個形狀全庫只有 16 處。
 
-（I 族量完後補在下面）
+抽樣配置是各語等權，偏差很大。hi 佔全部命中約三成（635／2,160），一筆都沒抽到。ja 加 ko 只有 16 處，卻佔了 2 筆，而且剛好都是雜湊誤報。所以 7／10 是「各語等權」的比率，不能直接乘上 2,160 當真實存量。照實記錄，沒有事後換樣本。
+
+---
+
+## I. 其他現成檢查器的全庫讀數（只給讀數，不抽驗）
+
+「閘門」欄的依據：
+
+- dispatcher 的 `verify_group`，見 `babel-dispatch.py` 第 510–513 行，依序是 target-language → verify-translation → cjk-leak → cjk-body-simplified（ja/ko）→ article-health pre-commit → currency-identity → numeral-magnitude → degenerate-repetition。
+- 委派層的 `verify-delegation-batch.sh`。
+- 另外 grep 過 `translate.py`、`patch-translate.py`、`babel-pulse.py`、`.husky/`、`.github/workflows/`。
+
+| 工具                         | 指令                                                                                                                                                    | 命中                                                                                              | 命中檔                                              | 實掃                                             | 是否為閘門                                                                                   | 0 讀數的正控制                                                                                                                       |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| target-language-check        | `--scan all --json`                                                                                                                                     | fail 0，warn 3（「韓文漂入」：hi 2、ja 1）                                                        | 3                                                   | 15,706                                           | **是**（dispatcher 第一道；patch-translate、委派層也叫）                                     | ✅ en 譯文副本當 de 判 → fail；真 de 譯文 → ok（`raw/I-target-language-poscontrol.txt`）                                             |
+| degenerate-repetition-check  | `--scan all`                                                                                                                                            | 0                                                                                                 | 0                                                   | 17,288（含中文）                                 | **是**（dispatcher）                                                                         | ✅ `--selftest` 全過                                                                                                                 |
+| script-presence-check        | `--lang all`                                                                                                                                            | 0                                                                                                 | 0                                                   | 14,496（11 語，不含 en）                         | translate.py 內嵌 `check_text`；babel-dispatch 不叫。translate.py 是否還在現行產線上：不確定 | ✅ en 全文當 ja → NO_NATIVE_SCRIPT；當 fr → NO_DIACRITICS；真 ja → 通過                                                              |
+| verify-translation           | 自寫 driver 在同一行程裡逐份呼叫 `main()`，12 語各切 3 份並行（`scratchpad/vt_driver.py`）                                                              | **FAIL 261 檔**；只有 WARN 的 1,158 檔                                                            | 261                                                 | 15,706                                           | **是**（dispatcher 主閘門）                                                                  | 不需要（非 0）                                                                                                                       |
+| article-health（pre-commit） | `article-health.py knowledge/<l>/*/*.md --profile=pre-commit --output json --quiet`，12 語分兩批並行。不加 `--fix`；寫檔只發生在各 plugin 的 `fix()` 裡 | hard 違規：wikilink-target 949、footnote-format 132、link-url-mangle 6、prettier-url-stability 3  | **61**（35 份是 Hub；一般文章 26 份裡 20 份 fresh） | 15,818                                           | **是**（dispatcher）                                                                         | 不需要。warn 最多的是 seo-meta 14,702 處、footnote-density 1,619、image-health 1,279（`raw/I-article-health-precommit-summary.txt`） |
+| sovereignty-lexicon-check    | `--scan all --json`                                                                                                                                     | 4,021（critical 53、high 33、medium 3,935）                                                       | 3,194                                               | 8 語有詞表；**ar/fr/ja/ko 沒有詞表，等於沒掃**   | 否（工具自述只能盤點，語境判不了）                                                           | 不需要                                                                                                                               |
+| internal-link-check          | `--all --json`                                                                                                                                          | 528 條死連結                                                                                      | 223                                                 | 15,818                                           | 只在委派層；dispatcher 不叫                                                                  | 不需要                                                                                                                               |
+| name-consistency-check       | 12 語逐檔＋`--audit`                                                                                                                                    | 規則 B（張冠李戴，硬失敗）0；規則 A（新拼法，需人看）404 檔；audit：235 人裡 122 人跨語言拼法不一 | 0／404                                              | 12 語                                            | 只在委派層                                                                                   | ✅ fr〈施振榮〉人物頁副本、標題改成 `Shih Ming-te` → 抓到「用了施明德的拼寫」                                                        |
+| person-fidelity-check        | `--lang <l>` ×12                                                                                                                                        | 332                                                                                               | 150                                                 | 12 語。ja/ko 的人名表沒有日韓寫法，結構上必為 0  | 否                                                                                           | ja/ko 的 0 是結構性的，不是乾淨                                                                                                      |
+| geo-fidelity-check           | `--lang <l>` ×12                                                                                                                                        | 684                                                                                               | 410                                                 | 12 語                                            | 否                                                                                           | 不需要                                                                                                                               |
+| name-absence-check           | 12 語逐檔                                                                                                                                               | 316                                                                                               | 291                                                 | 12 語                                            | 否（只報告）                                                                                 | 不需要                                                                                                                               |
+| name-substitution-check      | `--all --json`                                                                                                                                          | 557                                                                                               | 181                                                 | 全部譯文                                         | 否（babel-pulse 只拿來報告）                                                                 | 不需要                                                                                                                               |
+| numeric-event-check          | 預設全庫                                                                                                                                                | 認不出事件寫法 26 個「檔×事件」；已確認的錯形式 10（二二八 6、八二三 4）                          | —                                                   | 全部譯文                                         | 否                                                                                           | 不需要                                                                                                                               |
+| semantic-noop-check          | 不適用                                                                                                                                                  | —                                                                                                 | —                                                   | 要給單篇 zh＋譯文或 `--sha`，沒有全庫模式        | dispatcher 用它判斷「只差標點就直接蓋版本號」，是分流，不是品質閘門                          | —                                                                                                                                    |
+| retranslation-drift-check    | 不適用                                                                                                                                                  | —                                                                                                 | —                                                   | 必須指定 `--base <rev>` 比新舊兩版，沒有全庫讀數 | 否                                                                                           | —                                                                                                                                    |
+
+說明：
+
+- **verify-translation 的 FAIL**（`raw/I-verify-translation-summary.txt`、`raw/I-verify-translation.json`）
+  - 項目：URL count 180、passthrough fields 61、footnote count 44、tags ASCII 42、section count 25、translation ratio 21、其他 21。
+  - 跟 status.py 交叉：261 份裡 **177 份是 fresh**，也就是今天的主閘門會擋、但產線認為不必再碰的譯文。
+  - exit 2 就是「有 WARN 沒 FAIL」，共 1,158 份。最多的是 translation ratio 706、frontmatter 欄位未遺漏 382、section count 283。
+- **sovereignty-lexicon 的 critical 53 處**全在 de，絕大多數是 `Provinz Taiwan`（43）。抽看的幾處是歷史機關名，例如「Museum der Provinz Taiwan」（台灣省立博物館）、台灣省棒球協會，或地名並列「New York, Taiwan, China und Venedig」。語境決定對錯，正是工具自己說它不能當閘門的原因。
+- **person-fidelity／geo-fidelity／name-absence／name-substitution** 四支都是「線索不是裁決」型，docstring 各自記載了已知誤報族。數字只能當上限讀。
+
+---
+
+## 補充：量測過程中的狀況
+
+- 這個工作樹同時有別的 session 在用。量到一半時，`f27b079db0`（01:18）把我寫到一半的這份筆記和當時已產出的 raw/ 檔一起 commit 了，還加了 `scripts/tools/fact-ledger.py`。**那不是我 commit 的**，我全程沒有 commit。
+- 那些 commit 沒碰 `knowledge/`、`src/`，也沒改任何用到的檢查器，所以不影響讀數。收尾時的確認見開頭「量測對象」。
+- 有三次指令超過時限，被系統移到背景跑完：orphan-translation-check.sh、cjk-adjacency 的後五語、person-fidelity 與 geo-fidelity 那一輪。三次都只跑了一份，等它跑完才讀，輸出完整，沒有重跑。
+- **以磁碟上的檔為準**。別的 session 在量測中途把這份筆記的半成品和部分 raw 檔 commit 進 git，git 裡的版本不完整：
+  - `raw/I-person-fidelity.txt`、`raw/I-geo-fidelity.txt` 在 git 裡是跑到一半的版本：geo 停在 ar，person 停在 hi 中途。
+  - 筆記在 git 裡是舊版。收尾時磁碟版比 HEAD `fddd73d233` 多 152 行、少 26 行，包括總表、A 族補驗、I 族、article-health、D 族型別正控制。
+  - 收尾後新增的 raw 檔還沒被追蹤，包括 A 的 24 份手判、anchors、D 正控制、EFG、G、article-health 摘要、name-absence。
+  - 我沒有 commit，也沒有去改那些 commit。
+- name-absence-check 不帶參數一次跑全庫超過 110 秒，被我自己設的 alarm 中斷；改成 12 語逐一跑。中斷那次的空輸出已丟到垃圾桶。

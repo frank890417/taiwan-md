@@ -1050,3 +1050,38 @@ exit=1
 
 ❌ 56 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
 exit=1
+### lang=hi
+⚠️  knowledge/hi/Culture/taiwanese-identity.md
+    [Beijing 北京] L221: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/hi/Geography/beida-special-district-sanxia.md
+    [Beijing 北京] L236: [^31]: [MRT सानक्सिंग लाइन का संचालन जल्द ही शुरू होगा, बीजिंग यूनिवर्सिटी विशेष क्षेत्र म
+    [Beijing 北京] L240: [^33]: [बीजिंग यूनिवर्सिटी हाई स्कूल मॉडल यूनाइटेड नेशंस बच्चों को विश्व नागरिक बनाने हेतु
+    [Beijing 北京] L252: [^39]: [बीजिंग यूनिवर्सिटी विशेष क्षेत्र में पानी की कठोरता पर चर्चा - लव बीजिंग यूनिवर्सि
+    [Beijing 北京] L262: [^44]: [बीजिंग यूनिवर्सिटी विशेष क्षेत्र में जनसंख्या परिवर्तन, प्रति व्यक्ति आय और जीवन स
+    [Beijing 北京] L264: [^45]: [सैनक्सिया बीजिंग यूनिवर्सिटी में जनसंख्या में 10,000 से अधिक की भारी वृद्धि - ताइव
+⚠️  knowledge/hi/Geography/new-taipei-city.md
+    [Beijing 北京] L317: [^7]: [हुलु का युद्ध — नई बीजिंग दानशुई प्राचीन स्मारक संग्रहालय](https://www.tshs.ntpc.go
+    [Beijing 北京] L323: [^10]: [नई बीजिंग जनसंख्या सांख्यिकी — नई बीजिंग सरकार नागरिक मामले विभाग](https://www.ca.
+⚠️  knowledge/hi/Geography/ximending.md
+    [Beijing 北京 計數不符] L111: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/hi/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/hi/Music/sunset-rollercoaster.md
+    [Beijing 北京] L60: 2009 में, गुओगुओ ने Kevin Lee (ली पो-हाओ, जो उस समय अभी भी बीजिंग मेडिकल विश्वविद्यालय के 
+⚠️  knowledge/hi/People/frank-huang-psmc.md
+    [Beijing 北京] L384: [^58]: [सेटीवी न्यूज: वांग बी-शेंग हुआंग चोंग-रेन को शोक संदेश](https://www.setn.com/news/
+⚠️  knowledge/hi/People/fujui-wang.md
+    [Beijing 北京] L187: [^9]: [ये शिंग-रोउ 〈क्या विदेशी भूमि में विदेशी प्रतिध्वनि है? "यी श्यांग 2015—ताइपे-बीजिं
+⚠️  knowledge/hi/People/tieniu-jie-ge.md
+    [Shanghai 上海] L229: - [ताइवान मीम](/hi/culture/taiwan-meme-culture) — ताइवान के इंटरनेट के तीस वर्षों का मीम इ
+⚠️  knowledge/hi/People/tsai-ming-liang.md
+    [Beijing 北京] L54: _लव ट्रिल्लियन_ ने 51वें वेनीस इंटरनैशनल फ़िल्म फ़ेस्टिवल में मैसेडोनिया की फ़िल्म _बेफ़र 
+    [Beijing 北京] L94: [^4]: [गोल्डन लायन — विकिपीडिया](https://en.wikipedia.org/wiki/Golden_Lion) — गोल्डन लायन 
+⚠️  knowledge/hi/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Axios की रिपोर्ट: DTL की पूरी रिपोर्ट प्रकाशित（2021-05-24）](https://www.axios.com/
+    [Beijing 北京] L244: [^17]: [Beijing waged disinformation warfare on Taiwan in lead-up to elections: report（Hon
+⚠️  knowledge/hi/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist：As Taiwan voted, Beijing spammed AI avatars, faked paternity te
+
+❌ 19 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1

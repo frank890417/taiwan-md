@@ -1,0 +1,848 @@
+### lang=en
+👀 knowledge/en/People/a-han.md
+     需人看：阿翰：標題用「Ahan」，其他語言版本用 ['A-Han', 'Ah Han']
+👀 knowledge/en/People/a-mei.md
+     需人看：張惠妹：標題用「A-Mei」，其他語言版本用 ['A-mei']
+👀 knowledge/en/People/byun-ha-yul.md
+     需人看：邊荷律：只有 pt 拼成「Byun Ha-ryul」，另有 Byun Ha-yul(de,en,es,fr,vi)
+👀 knowledge/en/People/chen-yingzhen.md
+     需人看：陳映真：標題用「Chen Ying-zhen」，其他語言版本用 ['Chen Yingzhen']
+👀 knowledge/en/People/cheng-wen-chi.md
+     需人看：鄭文琦：只有 en 拼成「Chun Wen-chi」，另有 Cheng Wen-chi(es,fr,pt)
+👀 knowledge/en/People/chi-cheng-flying-antelope.md
+     需人看：紀政：標題用「Ji Cheng」，其他語言版本用 ['Chi Cheng']
+👀 knowledge/en/People/chi-huey-wong-glycoscience-pioneer.md
+     需人看：翁啟惠：標題用「Carolyn W. Bertozzi」，其他語言版本用 ['Chi-Huey Wong']
+👀 knowledge/en/People/chi-po-lin.md
+     需人看：齊柏林：標題用「Chih Pai-lin」，其他語言版本用 ['Chi Po-lin']
+👀 knowledge/en/People/chiang-wei-shui.md
+     需人看：蔣渭水：標題用「Chiang Wei-shiu」，其他語言版本用 ['Chiang Wei-shui']
+👀 knowledge/en/People/chiung-wi-vun.md
+     需人看：蔣為文：只有 en 拼成「Chang Wei-wen」，另有 Chiang Wei-wen(fr,id,pt)
+👀 knowledge/en/People/cho-yun-hsu-bridging-historian.md
+     需人看：許倬雲：標題用「Xu Zhuoyun」，其他語言版本用 ['Hsu Cho-yun']
+👀 knowledge/en/People/chuang-chu-yu-nu-ten-dollar-cafeteria-grandma.md
+     需人看：莊朱玉女：標題用「Zhuang Zhu Yunu」，其他語言版本用 ['Chuang Chu Yu-nu', 'Chuang Chu-yu-nu']
+👀 knowledge/en/People/deng-yu-xian-taiwanese-song-composer.md
+     需人看：鄧雨賢：只有 pt 拼成「Teng Yu-hsien」，另有 Deng Yuxian(de,en,es,id)
+👀 knowledge/en/People/du-congming-founder-of-modern-medicine-in-taiwan.md
+     需人看：杜聰明：只有 id 拼成「Tu Tsung-ming」，另有 Du Congming(en,es,pt)
+👀 knowledge/en/People/ethan-tu.md
+     需人看：杜奕瑾：標題用「Yi-Chin Tu」，其他語言版本用 ['Du Yi-Jin', 'Ethan Tu']
+👀 knowledge/en/People/frank-huang-psmc.md
+     需人看：黃崇仁：標題用「Huang Chongren」，其他語言版本用 ['Frank Huang']
+👀 knowledge/en/People/henry-lee-forensic.md
+     需人看：李昌鈺：標題用「Chi Chang-yu」，其他語言版本用 ['Henry Lee']
+👀 knowledge/en/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md
+     需人看：郭泓志：標題用「Chih-Wei Kuo」，其他語言版本用 ['Hong-Chih Kuo', 'Kuo Hong-chih', 'Kuo Hung-chih']
+👀 knowledge/en/People/hsiao-bi-khim.md
+     需人看：蕭美琴：只有 en 拼成「Bi-khim Hsiao」，另有 Hsiao Bi-khim(es,fr,id,pt)
+👀 knowledge/en/People/huang-shan-liao.md
+     需人看：黃山料：標題用「Huang Shan Liao」，其他語言版本用 ['Huang Shan-liao', 'Huang Shanliao']
+👀 knowledge/en/People/huang-zhen-nan-book-collector-historian.md
+     需人看：黃震南：標題用「Huang Chen-nan」，其他語言版本用 ['Huang Zhen-nan']
+👀 knowledge/en/People/hung-hsing-fu.md
+     需人看：洪醒夫：只有 id 拼成「Hong Xingfu」，另有 Hung Sing-fu(de,en,es,fr)
+👀 knowledge/en/People/jin-enoki.md
+     需人看：金針菇：標題用「Jin Zhen Gu」，其他語言版本用 ['Jin', 'Jin Enoki', 'Jin-enoki']
+👀 knowledge/en/People/lai-ho-father-of-taiwanese-literature.md
+     需人看：賴和：標題用「Lai He」，其他語言版本用 ['Lai Ho']
+👀 knowledge/en/People/lee-ah-young.md
+     需人看：李雅英：標題用「Lee Ya-young」，其他語言版本用 ['Lee A-yeong', 'Lee Ah-young', 'Lee Ya-ying']
+👀 knowledge/en/People/lee-ju-eun.md
+     需人看：李珠珢：只有 de 拼成「Lee Ju-eun」，另有 Lee Ju-yeon(id,pt)
+👀 knowledge/en/People/lee-yuan-tseh.md
+     需人看：李遠哲：標題用「Charles K. Kao」，其他語言版本用 ['Lee Yuan-tseh', 'Li Yuan-che']
+👀 knowledge/en/People/li-guoxiu.md
+     需人看：李國修：只有 pt 拼成「Lee Kuo-hsiu」，另有 Li Guoxiu(en,es,fr,id)
+👀 knowledge/en/People/liao-hung-chi-ocean-writer.md
+     需人看：廖鴻基：標題用「Liao Hong-ji」，其他語言版本用 ['Liao Hung-chi']
+👀 knowledge/en/People/lin-chi-wei-social-innovator.md
+     需人看：林啟維：只有 id 拼成「Chi-Wei Lin」，另有 Lin Chi-Wei(en,es,fr)
+👀 knowledge/en/People/lu-guan-wei-junyiacademy-founder.md
+     需人看：呂冠緯：標題用「Kuan-Wei Lu」，其他語言版本用 ['Lu Kuan-wei']
+👀 knowledge/en/People/mavis-fan-singer.md
+     需人看：范曉萱：標題用「Elva Hsiao」，其他語言版本用 ['Fan Xiaoxuan', 'Mavis Fan']
+👀 knowledge/en/People/mona-rudao.md
+     需人看：莫那·魯道：只有 en 拼成「Mona Lodo」，另有 Mona Ludo(es,id)、Mona Rudao(de,fr)
+👀 knowledge/en/People/nieh-yung-jen.md
+     需人看：聶永真：標題用「Nie Yung-chen」，其他語言版本用 ['Aaron Nieh', 'Nieh Yung-jen']
+👀 knowledge/en/People/niu-cheng-ze-controversial-filmmaker-monga-director.md
+     需人看：鈕承澤：標題用「Niu Cheng-ze」，其他語言版本用 ['Doze Niu', 'Niu Cheng-Ze', 'Niu Chengze']
+👀 knowledge/en/People/pa-chiung-political-youtuber.md
+     需人看：八炯：標題用「Ba Chiong」，其他語言版本用 ['Ba Jeng', 'Pa Chiung']
+👀 knowledge/en/People/pai-hsien-yung-literary-master.md
+     需人看：白先勇：只有 fr 拼成「Bai Xianyong」，另有 Pai Hsien-yung(de,en,es,id,pt)
+👀 knowledge/en/People/park-sung-eun-actress.md
+     需人看：朴星垠：只有 de 拼成「Park Seong-eun」，另有 Park Seung-eun(id,pt)
+👀 knowledge/en/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/en/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「Andrew」，其他語言版本用 ['Ashan']
+👀 knowledge/en/People/ricky-hsiao-singer.md
+     需人看：蕭煌奇：標題用「Hsiao Huang-chi」，其他語言版本用 ['Ricky Hsiao']
+👀 knowledge/en/People/shen-sheng-po.md
+     需人看：沈聖博：標題用「Sheng-Po Shen」，其他語言版本用 ['Shen Sheng-Bo', 'Shen Sheng-Po', 'Shen Sheng-po']
+👀 knowledge/en/People/shih-ming-te.md
+     需人看：施明德：只有 en 拼成「Shih Ming-te」，另有 Shih Ming-teh(de,es,fr,id,pt)
+👀 knowledge/en/People/stan-shih.md
+     需人看：施振榮：標題用「Shih Wei-ching」，其他語言版本用 ['Shi Zhen-rong', 'Stan Shih']
+👀 knowledge/en/People/stanley-yen.md
+     需人看：嚴長壽：標題用「Chang-Shou Yen」，其他語言版本用 ['Stanley Yen', 'Yan Chang-shou', 'Yen Chang-shou']
+👀 knowledge/en/People/tgop.md
+     需人看：這群人：標題用「The Most Popular Group」，其他語言版本用 ['Ce groupe', 'Diese Gruppe', 'Este grupo', 'TGOP', 'This Group']
+👀 knowledge/en/People/tony-hsiao-inside-founder.md
+     需人看：蕭上農：只有 id 拼成「Hsiao Shang-nung」，另有 Tony Hsiao(en,fr,pt)
+👀 knowledge/en/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md
+     需人看：曹興誠：只有 en 拼成「Morris Chang vs. Chang Hsin-cheng」，另有 Tsao Hsing-cheng(es,id)
+👀 knowledge/en/People/tung-tzu-hsien-tech-humanist.md
+     需人看：童子賢：標題用「T.H. Tung」，其他語言版本用 ['Tong Tzu-hsien', 'Tung Tzu-hsien', 'Tzu-Hsien Tung']
+👀 knowledge/en/People/tzuyu.md
+     需人看：周子瑜：標題用「Tzuyu Chou」，其他語言版本用 ['Chou Tzu-yu', 'Tzuyu']
+👀 knowledge/en/People/wanwan-taiwan-blog-cartoonist.md
+     需人看：彎彎：標題用「Wan Wan」，其他語言版本用 ['Wan-wan', 'Wanwan']
+👀 knowledge/en/People/xiao-qing-yang-grammy-designer.md
+     需人看：蕭青陽：只有 pt 拼成「Hsiao Ching-yang」，另有 Xiao Qing-yang(de,es,fr)
+👀 knowledge/en/People/yang-dai-kang-taiwanese-baseball-star-in-japan.md
+     需人看：陽岱鋼：標題用「Yang Dai-gang」，其他語言版本用 ['Yang Dai-Kang', 'Yang Dai-kang']
+👀 knowledge/en/People/yang-wei-cher.md
+     需人看：楊維哲：只有 fr 拼成「Yang Wei-che」，另有 Yang Wei-cher(en,es)、Yang Wei-zhe(id,pt)
+👀 knowledge/en/People/yang-you-ren-shoes-for-hope-taiwan-youth-hero.md
+     需人看：楊右任：只有 pt 拼成「Yang Yu-jen」，另有 Yang You-ren(en,es,fr)
+👀 knowledge/en/People/yin-haiguang-liberalism-philosopher.md
+     需人看：殷海光：標題用「Yin Hai-kung」，其他語言版本用 ['Yin Hai-Guang', 'Yin Haiguang']
+👀 knowledge/en/People/zheng-nanrong.md
+     需人看：鄭南榕：標題用「Cheng Nan-hsung」，其他語言版本用 ['Cheng Nan-jung', 'Zheng Nanrong']
+👀 knowledge/en/People/zhu-zong-qing.md
+     需人看：朱宗慶：標題用「Chou Chun-Ching」，其他語言版本用 ['Chu Tsung-ching', 'Ju Tzong-ching', 'Zhu Zong-qing', 'Zhu Zongqing']
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=es
+👀 knowledge/es/People/a-mei.md
+     需人看：張惠妹：標題用「A-Mei」，其他語言版本用 ['A-mei']
+👀 knowledge/es/People/barbie-hsu-actress.md
+     需人看：徐熙媛：標題用「Vivian Hsu」，其他語言版本用 ['Barbie Hsu']
+👀 knowledge/es/People/byun-ha-yul.md
+     需人看：邊荷律：只有 pt 拼成「Byun Ha-ryul」，另有 Byun Ha-yul(de,en,es,fr,vi)
+👀 knowledge/es/People/charles-le-gendre.md
+     需人看：李仙得：只有 fr 拼成「Le Gendre」，另有 Charles Le Gendre(en,es,id,pt)
+👀 knowledge/es/People/chen-chih-han-holger.md
+     需人看：館長陳之漢：標題用「Guanchang」，其他語言版本用 ['Kuan Chang']
+👀 knowledge/es/People/chi-po-lin.md
+     需人看：齊柏林：標題用「Chih Pai-lin」，其他語言版本用 ['Chi Po-lin']
+👀 knowledge/es/People/chiung-wi-vun.md
+     需人看：蔣為文：只有 es 拼成「Tsai Wei-wen」，另有 Chiang Wei-wen(fr,id,pt)
+👀 knowledge/es/People/cho-yun-hsu-bridging-historian.md
+     需人看：許倬雲：標題用「Xu Zhuoyun」，其他語言版本用 ['Hsu Cho-yun']
+👀 knowledge/es/People/daptoper-roblox-youtuber.md
+     需人看：有感筆電：標題用「Yougan Laptop」，其他語言版本用 ['Daptoper']
+👀 knowledge/es/People/du-congming-founder-of-modern-medicine-in-taiwan.md
+     需人看：杜聰明：只有 id 拼成「Tu Tsung-ming」，另有 Du Congming(en,es,pt)
+👀 knowledge/es/People/ethan-tu.md
+     需人看：杜奕瑾：標題用「Du Yi-chin」，其他語言版本用 ['Du Yi-Jin', 'Ethan Tu']
+👀 knowledge/es/People/frank-huang-psmc.md
+     需人看：黃崇仁：標題用「Huang Chonggren」，其他語言版本用 ['Frank Huang']
+👀 knowledge/es/People/fujui-wang.md
+     需人看：王福瑞：只有 pt 拼成「Wang Fujui」，另有 Fujui Wang(en,es,fr)
+👀 knowledge/es/People/george-leslie-mackay.md
+     需人看：馬偕：標題用「Preferir quemarse antes que oxidarse」，其他語言版本用 ['George Leslie Mackay', 'Lieber ausbrennen als verrosten', 'Preferir consumirse que oxidarse', 'Rather Burn Out Than Rust Out']
+👀 knowledge/es/People/he-feipeng.md
+     需人看：何飛鵬：標題用「He Fei-peng」，其他語言版本用 ['He Feipeng', 'Ho Fei-peng']
+👀 knowledge/es/People/henry-lee-forensic.md
+     需人看：李昌鈺：標題用「Lee Chang-yu」，其他語言版本用 ['Henry Lee']
+👀 knowledge/es/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md
+     需人看：郭泓志：標題用「Chih-Shiung Kuo」，其他語言版本用 ['Hong-Chih Kuo', 'Kuo Hong-chih', 'Kuo Hung-chih']
+👀 knowledge/es/People/huang-brothers-youtubers.md
+     需人看：黃氏兄弟：標題用「Los hermanos Huang」，其他語言版本用 ['Hermanos Huang', 'Huang Brothers', 'Saudara Huang']
+👀 knowledge/es/People/huang-shan-liao.md
+     需人看：黃山料：只有 fr 拼成「Huang Shanliao」，另有 Huang Shan-liao(en,es,id,ja,ko,pt)
+👀 knowledge/es/People/huang-shao-yong-musician.md
+     需人看：黃少雍：標題用「Huang Shao-yung」，其他語言版本用 ['Huang Shao-yong', 'Huang Shaoyong']
+👀 knowledge/es/People/hung-hsing-fu.md
+     需人看：洪醒夫：只有 id 拼成「Hong Xingfu」，另有 Hung Sing-fu(de,en,es,fr)
+👀 knowledge/es/People/ji-lin-lian.md
+     需人看：季麟連：只有 es 拼成「Ji Linlian」，另有 Ji Lin-lian(en,id,pt)
+👀 knowledge/es/People/jin-enoki.md
+     需人看：金針菇：標題用「Jin Zhen Gu」，其他語言版本用 ['Jin', 'Jin Enoki', 'Jin-enoki']
+👀 knowledge/es/People/kuo-cheng-kuang.md
+     需人看：郭正光：標題用「Guo Zhengguang」，其他語言版本用 ['Kuo Cheng-Kuang', 'Kuo Cheng-kuang', 'Mike Kuo']
+👀 knowledge/es/People/lee-ah-young.md
+     需人看：李雅英：標題用「Lee Ya-young」，其他語言版本用 ['Lee A-yeong', 'Lee Ah-young', 'Lee Ya-ying']
+👀 knowledge/es/People/lee-ju-eun.md
+     需人看：李珠珢：只有 de 拼成「Lee Ju-eun」，另有 Lee Ju-yeon(id,pt)
+👀 knowledge/es/People/lee-yuan-tseh.md
+     需人看：李遠哲：標題用「Li-Wen Chen」，其他語言版本用 ['Lee Yuan-tseh', 'Li Yuan-che']
+👀 knowledge/es/People/li-guoxiu.md
+     需人看：李國修：標題用「Li Kuo-hsiu」，其他語言版本用 ['Lee Kuo-hsiu', 'Li Guoxiu']
+👀 knowledge/es/People/lien-ying.md
+     需人看：連穎：只有 pt 拼成「Lian Ying」，另有 Lien Ying(en,es,fr)
+👀 knowledge/es/People/lin-chi-er-astronaut.md
+     需人看：林琪兒：標題用「Lillian Lin」，其他語言版本用 ['Kjell Lindgren', 'Kjell N. Lindgren', 'Lin Chi-er', 'Lin Kuei-er', 'Lin Qier']
+👀 knowledge/es/People/lin-chi-wei-social-innovator.md
+     需人看：林啟維：只有 id 拼成「Chi-Wei Lin」，另有 Lin Chi-Wei(en,es,fr)
+👀 knowledge/es/People/lin-hsien-tang.md
+     需人看：林獻堂：標題用「Lin Xiantang」，其他語言版本用 ['Lin Hsien-tang']
+👀 knowledge/es/People/lin-yi-hsiung-democracy-advocate-tragedy-survivor.md
+     需人看：林義雄：只有 es 拼成「Lin Yih-hsiung」，另有 Lin Yi-hsiung(fr,pt)
+👀 knowledge/es/People/lu-guan-wei-junyiacademy-founder.md
+     需人看：呂冠緯：標題用「Lu Guan-wei」，其他語言版本用 ['Lu Kuan-wei']
+👀 knowledge/es/People/mark-liu.md
+     需人看：劉德音：標題用「C.C. Wei」，其他語言版本用 ['Mark Liu']
+👀 knowledge/es/People/mavis-fan-singer.md
+     需人看：范曉萱：只有 pt 拼成「Fan Xiaoxuan」，另有 Mavis Fan(de,en,es,fr,id,vi)
+👀 knowledge/es/People/nieh-yung-jen.md
+     需人看：聶永真：標題用「Nieh Yung-chen」，其他語言版本用 ['Aaron Nieh', 'Nieh Yung-jen']
+👀 knowledge/es/People/niu-cheng-ze-controversial-filmmaker-monga-director.md
+     需人看：鈕承澤：標題用「Niu Cheng-ze」，其他語言版本用 ['Doze Niu', 'Niu Cheng-Ze', 'Niu Chengze']
+👀 knowledge/es/People/pa-chiung-political-youtuber.md
+     需人看：八炯：標題用「Ba-Jiong」，其他語言版本用 ['Ba Jeng', 'Pa Chiung']
+👀 knowledge/es/People/pai-hsien-yung-literary-master.md
+     需人看：白先勇：只有 fr 拼成「Bai Xianyong」，另有 Pai Hsien-yung(de,en,es,id,pt)
+👀 knowledge/es/People/park-sung-eun-actress.md
+     需人看：朴星垠：只有 de 拼成「Park Seong-eun」，另有 Park Seung-eun(id,pt)
+👀 knowledge/es/People/puma-shen.md
+     需人看：沈伯洋：標題用「Shen Bo-yang」，其他語言版本用 ['Puma Shen']
+👀 knowledge/es/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/es/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「A-Shen」，其他語言版本用 ['Ashan']
+👀 knowledge/es/People/ricky-hsiao-singer.md
+     需人看：蕭煌奇：標題用「Hsiao Huang-chi」，其他語言版本用 ['Ricky Hsiao']
+👀 knowledge/es/People/robert-swinhoe-naturalist.md
+     需人看：史溫侯：標題用「Swinhoe」，其他語言版本用 ['Robert Swinhoe']
+👀 knowledge/es/People/shen-sheng-po.md
+     需人看：沈聖博：標題用「Shen Sheng-bo」，其他語言版本用 ['Shen Sheng-Bo', 'Shen Sheng-Po', 'Shen Sheng-po']
+👀 knowledge/es/People/stan-shih.md
+     需人看：施振榮：標題用「Shi Jen-ching」，其他語言版本用 ['Shi Zhen-rong', 'Stan Shih']
+👀 knowledge/es/People/stanley-yen.md
+     需人看：嚴長壽：只有 fr 拼成「Yen Chang-shou」，另有 Stanley Yen(en,es)、Yan Chang-shou(id,pt)
+👀 knowledge/es/People/tony-hsiao-inside-founder.md
+     需人看：蕭上農：只有 id 拼成「Hsiao Shang-nung」，另有 Tony Hsiao(en,fr,pt)
+👀 knowledge/es/People/tsai-a-ga-youtuber.md
+     需人看：蔡阿嘎：標題用「A-Ga Tsai」，其他語言版本用 ['Tsai A-Ga', 'Tsai A-ga']
+👀 knowledge/es/People/tu-pan-fangke.md
+     需人看：杜潘芳格：只有 es 拼成「Tu Pan Fang-ke」，另有 Du Pan Fang-ge(en,pt)
+👀 knowledge/es/People/wanwan-taiwan-blog-cartoonist.md
+     需人看：彎彎：標題用「Wan Wan」，其他語言版本用 ['Wan-wan', 'Wanwan']
+👀 knowledge/es/People/xiao-qing-yang-grammy-designer.md
+     需人看：蕭青陽：只有 pt 拼成「Hsiao Ching-yang」，另有 Xiao Qing-yang(de,es,fr)
+👀 knowledge/es/People/xu-wen-long-chimei-founder-violin-entrepreneur.md
+     需人看：許文龍：標題用「Shi Wen-long」，其他語言版本用 ['Hsu Wen-lung', 'Xu Wen-long', 'Xu Wenlong']
+👀 knowledge/es/People/yang-wei-cher.md
+     需人看：楊維哲：只有 fr 拼成「Yang Wei-che」，另有 Yang Wei-cher(en,es)、Yang Wei-zhe(id,pt)
+👀 knowledge/es/People/yang-yung-wei-judo-olympic-silver.md
+     需人看：楊勇緯：標題用「Yang Yong-wei」，其他語言版本用 ['Yang Yung-Wei', 'Yang Yung-wei']
+👀 knowledge/es/People/yin-haiguang-liberalism-philosopher.md
+     需人看：殷海光：標題用「Yin Hai-kung」，其他語言版本用 ['Yin Hai-Guang', 'Yin Haiguang']
+👀 knowledge/es/People/zhu-zong-qing.md
+     需人看：朱宗慶：標題用「Chu Chung-ching」，其他語言版本用 ['Chu Tsung-ching', 'Ju Tzong-ching', 'Zhu Zong-qing', 'Zhu Zongqing']
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=fr
+👀 knowledge/fr/People/a-han.md
+     需人看：阿翰：標題用「Ahan」，其他語言版本用 ['A-Han', 'Ah Han']
+👀 knowledge/fr/People/ahn-ji-hyun.md
+     需人看：安芝儇：標題用「An Ji-yeong」，其他語言版本用 ['Ahn Ji-hyun', 'An Chi-hyun', 'An Ji-hyun']
+👀 knowledge/fr/People/audrey-tang.md
+     需人看：唐鳳：標題用「Tang Ping」，其他語言版本用 ['Audrey Tang']
+👀 knowledge/fr/People/barbie-hsu-actress.md
+     需人看：徐熙媛：標題用「Vivian Hsu」，其他語言版本用 ['Barbie Hsu']
+👀 knowledge/fr/People/bernard-tseng.md
+     需人看：曾博恩：只有 en 拼成「Brian Tseng」，另有 Tseng Po-en(es,fr,pt)
+👀 knowledge/fr/People/byun-ha-yul.md
+     需人看：邊荷律：只有 pt 拼成「Byun Ha-ryul」，另有 Byun Ha-yul(de,en,es,fr,vi)
+👀 knowledge/fr/People/cang-lan-ge-doctor.md
+     需人看：蒼藍鴿：標題用「Blue Pigeon」，其他語言版本用 ['Cang Lan Ge']
+👀 knowledge/fr/People/charles-le-gendre.md
+     需人看：李仙得：只有 fr 拼成「Le Gendre」，另有 Charles Le Gendre(en,es,id,pt)
+👀 knowledge/fr/People/chen-chu-democracy-activist.md
+     需人看：陳菊：標題用「Chen Ju」，其他語言版本用 ['Chen Chu']
+👀 knowledge/fr/People/chi-cheng-flying-antelope.md
+     需人看：紀政：標題用「Ji Cheng」，其他語言版本用 ['Chi Cheng']
+👀 knowledge/fr/People/chi-huey-wong-glycoscience-pioneer.md
+     需人看：翁啟惠：標題用「Weng Chi-huei」，其他語言版本用 ['Chi-Huey Wong']
+👀 knowledge/fr/People/chi-po-lin.md
+     需人看：齊柏林：標題用「Chih Pai-lin」，其他語言版本用 ['Chi Po-lin']
+👀 knowledge/fr/People/cho-yun-hsu-bridging-historian.md
+     需人看：許倬雲：標題用「Xu Zhuoyun」，其他語言版本用 ['Hsu Cho-yun']
+👀 knowledge/fr/People/chu-ching-wu.md
+     需人看：朱經武：只有 id 拼成「Paul Chu」，另有 Chu Ching-wu(es,fr)
+👀 knowledge/fr/People/chuang-chu-yu-nu-ten-dollar-cafeteria-grandma.md
+     需人看：莊朱玉女：標題用「Zhuang Zhu Yunu」，其他語言版本用 ['Chuang Chu Yu-nu', 'Chuang Chu-yu-nu']
+👀 knowledge/fr/People/du-congming-founder-of-modern-medicine-in-taiwan.md
+     需人看：杜聰明：只有 id 拼成「Tu Tsung-ming」，另有 Du Congming(en,es,pt)
+👀 knowledge/fr/People/ethan-tu.md
+     需人看：杜奕瑾：標題用「Du Yi-chin」，其他語言版本用 ['Du Yi-Jin', 'Ethan Tu']
+👀 knowledge/fr/People/frank-huang-psmc.md
+     需人看：黃崇仁：標題用「Huang Chung-jen」，其他語言版本用 ['Frank Huang']
+👀 knowledge/fr/People/henry-lee-forensic.md
+     需人看：李昌鈺：標題用「Lee Chang-yu」，其他語言版本用 ['Henry Lee']
+👀 knowledge/fr/People/huang-shan-liao.md
+     需人看：黃山料：標題用「L'histoire de Huang Shan」，其他語言版本用 ['Huang Shan-liao', 'Huang Shanliao']
+👀 knowledge/fr/People/hung-hsing-fu.md
+     需人看：洪醒夫：只有 id 拼成「Hong Xingfu」，另有 Hung Sing-fu(de,en,es,fr)
+👀 knowledge/fr/People/ji-lin-lian.md
+     需人看：季麟連：標題用「Ji Lin-lien」，其他語言版本用 ['Chi Lin-lien', 'Ji Lin-lian', 'Ji Linlian']
+👀 knowledge/fr/People/jin-enoki.md
+     需人看：金針菇：標題用「Jin Zhen Gu」，其他語言版本用 ['Jin', 'Jin Enoki', 'Jin-enoki']
+👀 knowledge/fr/People/lai-ho-father-of-taiwanese-literature.md
+     需人看：賴和：標題用「Lai He」，其他語言版本用 ['Lai Ho']
+👀 knowledge/fr/People/lee-ah-young.md
+     需人看：李雅英：標題用「Lee Ya-young」，其他語言版本用 ['Lee A-yeong', 'Lee Ah-young', 'Lee Ya-ying']
+👀 knowledge/fr/People/lee-ju-eun.md
+     需人看：李珠珢：只有 de 拼成「Lee Ju-eun」，另有 Lee Ju-yeon(id,pt)
+👀 knowledge/fr/People/lee-yuan-tseh.md
+     需人看：李遠哲：標題用「Li-Wen Chen」，其他語言版本用 ['Lee Yuan-tseh', 'Li Yuan-che']
+👀 knowledge/fr/People/li-guoxiu.md
+     需人看：李國修：標題用「Li Kuo-hsiu」，其他語言版本用 ['Lee Kuo-hsiu', 'Li Guoxiu']
+👀 knowledge/fr/People/li-zongsheng.md
+     需人看：李宗盛：只有 fr 拼成「Lee Tsung-sheng」，另有 Jonathan Lee(en,es,pt)
+👀 knowledge/fr/People/lin-bai-li.md
+     需人看：林百里：標題用「Lin Po-jul」，其他語言版本用 ['Lin Bai-Li', 'Lin Bai-li', 'Lin Pai-li']
+👀 knowledge/fr/People/lin-chi-er-astronaut.md
+     需人看：林琪兒：標題用「Chihaya Lim」，其他語言版本用 ['Kjell Lindgren', 'Kjell N. Lindgren', 'Lin Chi-er', 'Lin Kuei-er', 'Lin Qier']
+👀 knowledge/fr/People/liu-an-ting-teach-for-taiwan.md
+     需人看：[大小寫] 劉安婷：fr 用「Liu An-Ting」，多數用 Liu An-ting
+👀 knowledge/fr/People/lu-guan-wei-junyiacademy-founder.md
+     需人看：呂冠緯：標題用「Lu Guan-wei」，其他語言版本用 ['Lu Kuan-wei']
+👀 knowledge/fr/People/mark-liu.md
+     需人看：劉德音：標題用「Paul Liu」，其他語言版本用 ['Mark Liu']
+👀 knowledge/fr/People/mavis-fan-singer.md
+     需人看：范曉萱：只有 pt 拼成「Fan Xiaoxuan」，另有 Mavis Fan(de,en,es,fr,id,vi)
+👀 knowledge/fr/People/nieh-yung-jen.md
+     需人看：聶永真：標題用「Nie Yung-chen」，其他語言版本用 ['Aaron Nieh', 'Nieh Yung-jen']
+👀 knowledge/fr/People/niu-cheng-ze-controversial-filmmaker-monga-director.md
+     需人看：鈕承澤：標題用「Niu Cheng-ze」，其他語言版本用 ['Doze Niu', 'Niu Cheng-Ze', 'Niu Chengze']
+👀 knowledge/fr/People/pai-hsien-yung-literary-master.md
+     需人看：白先勇：只有 fr 拼成「Bai Xianyong」，另有 Pai Hsien-yung(de,en,es,id,pt)
+👀 knowledge/fr/People/park-sung-eun-actress.md
+     需人看：朴星垠：只有 de 拼成「Park Seong-eun」，另有 Park Seung-eun(id,pt)
+👀 knowledge/fr/People/puma-shen.md
+     需人看：沈伯洋：標題用「Shen Bo-yang」，其他語言版本用 ['Puma Shen']
+👀 knowledge/fr/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/fr/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「Ashen」，其他語言版本用 ['Ashan']
+👀 knowledge/fr/People/ricky-hsiao-singer.md
+     需人看：蕭煌奇：標題用「Hsiao Huang-chi」，其他語言版本用 ['Ricky Hsiao']
+👀 knowledge/fr/People/robert-swinhoe-naturalist.md
+     需人看：史溫侯：標題用「Swinhoe」，其他語言版本用 ['Robert Swinhoe']
+👀 knowledge/fr/People/shen-sheng-po.md
+     需人看：沈聖博：標題用「Sheng-Bo Shen」，其他語言版本用 ['Shen Sheng-Bo', 'Shen Sheng-Po', 'Shen Sheng-po']
+👀 knowledge/fr/People/stanley-yen.md
+     需人看：嚴長壽：標題用「Yan Changshou」，其他語言版本用 ['Stanley Yen', 'Yan Chang-shou', 'Yen Chang-shou']
+👀 knowledge/fr/People/steve-chang.md
+     需人看：張明正：標題用「Chang Ming-jen」，其他語言版本用 ['Steve Chang']
+👀 knowledge/fr/People/steve-chen-youtube-cofounder.md
+     需人看：陳士駿：標題用「Chen Shijun」，其他語言版本用 ['Chen Shih-chun', 'Steve Chen']
+👀 knowledge/fr/People/tanya-chua-singer.md
+     需人看：蔡健雅：標題用「Tsai Jian-ya」，其他語言版本用 ['Tanya Chua']
+👀 knowledge/fr/People/tony-hsiao-inside-founder.md
+     需人看：蕭上農：只有 id 拼成「Hsiao Shang-nung」，另有 Tony Hsiao(en,fr,pt)
+👀 knowledge/fr/People/tsai-a-ga-youtuber.md
+     需人看：蔡阿嘎：標題用「Aga Tsai」，其他語言版本用 ['Tsai A-Ga', 'Tsai A-ga']
+👀 knowledge/fr/People/tsai-jui-yueh.md
+     需人看：蔡瑞月：標題用「Tsai Jui-yue」，其他語言版本用 ['Tsai Jui-yueh']
+👀 knowledge/fr/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md
+     需人看：曹興誠：只有 pt 拼成「Cao Xingcheng」，另有 Tsao Hsing-cheng(es,id)
+👀 knowledge/fr/People/wang-shaudi.md
+     需人看：王小棣：標題用「Wang Xiao-di」，其他語言版本用 ['Wang Hsiao-ti', 'Wang Shaodi', 'Wang Shaudi']
+👀 knowledge/fr/People/xiao-qing-yang-grammy-designer.md
+     需人看：蕭青陽：只有 pt 拼成「Hsiao Ching-yang」，另有 Xiao Qing-yang(de,es,fr)
+👀 knowledge/fr/People/ximurong.md
+     需人看：席慕蓉：標題用「Xi Mu Rong」，其他語言版本用 ['Xi Murong', 'Ximurong']
+👀 knowledge/fr/People/yang-dechang.md
+     需人看：楊德昌：標題用「Yang De-chang」，其他語言版本用 ['Edward Yang', 'Yang Dechang']
+👀 knowledge/fr/People/yang-wei-cher.md
+     需人看：楊維哲：只有 fr 拼成「Yang Wei-che」，另有 Yang Wei-cher(en,es)、Yang Wei-zhe(id,pt)
+👀 knowledge/fr/People/yang-you-ren-shoes-for-hope-taiwan-youth-hero.md
+     需人看：楊右任：標題用「Yang You-jen」，其他語言版本用 ['Yang You-ren', 'Yang Yu-jen']
+👀 knowledge/fr/People/yang-yung-wei-judo-olympic-silver.md
+     需人看：楊勇緯：標題用「Yang Yong-wei」，其他語言版本用 ['Yang Yung-Wei', 'Yang Yung-wei']
+👀 knowledge/fr/People/yin-haiguang-liberalism-philosopher.md
+     需人看：殷海光：標題用「Yin Hai-kuang」，其他語言版本用 ['Yin Hai-Guang', 'Yin Haiguang']
+👀 knowledge/fr/People/zheng-nanrong.md
+     需人看：鄭南榕：標題用「Cheng Nan-rong」，其他語言版本用 ['Cheng Nan-jung', 'Zheng Nanrong']
+👀 knowledge/fr/People/zhu-zong-qing.md
+     需人看：朱宗慶：標題用「Chu Sheng-ching」，其他語言版本用 ['Chu Tsung-ching', 'Ju Tzong-ching', 'Zhu Zong-qing', 'Zhu Zongqing']
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=de
+👀 knowledge/de/People/ao-and-mountain-band.md
+     需人看：凹與山：標題用「Ao und Shan」，其他語言版本用 ['Ao dan Gunung', 'Our Shame']
+👀 knowledge/de/People/cang-lan-ge-doctor.md
+     需人看：蒼藍鴿：標題用「Canglan Ge」，其他語言版本用 ['Cang Lan Ge']
+👀 knowledge/de/People/chen-chien-chi-music-producer.md
+     需人看：陳建騏：標題用「Chen Chien-chiao」，其他語言版本用 ['Chen Chien-chi']
+👀 knowledge/de/People/chen-chien-jen.md
+     需人看：陳建仁：標題用「Chen Jen-ren」，其他語言版本用 ['Chen Chien-jen']
+👀 knowledge/de/People/cheng-chou-yu-poet.md
+     需人看：鄭愁予：只有 id 拼成「Zheng Chou-yu」，另有 Cheng Chou-yu(en,es,fr,pt)
+👀 knowledge/de/People/chu-ching-wu.md
+     需人看：朱經武：標題用「Chu Jingwu」，其他語言版本用 ['Chu Ching-wu', 'Paul Ching-Wu Chu', 'Paul Chu']
+👀 knowledge/de/People/crowd-lu-indie-folk-treasure.md
+     需人看：盧廣仲：標題用「Lu Guangzhong」，其他語言版本用 ['Crowd Lu']
+👀 knowledge/de/People/david-wong.md
+     需人看：黃大煒：標題用「Huang Da-Wei」，其他語言版本用 ['David Huang', 'David Wong']
+👀 knowledge/de/People/du-congming-founder-of-modern-medicine-in-taiwan.md
+     需人看：杜聰明：只有 id 拼成「Tu Tsung-ming」，另有 Du Congming(en,es,pt)
+👀 knowledge/de/People/ethan-tu.md
+     需人看：杜奕瑾：標題用「Du Yi-chin」，其他語言版本用 ['Du Yi-Jin', 'Ethan Tu']
+👀 knowledge/de/People/fang-hsu-chung.md
+     需人看：方序中：標題用「Joe Fang」，其他語言版本用 ['Fang Hsu-chung']
+👀 knowledge/de/People/fu-kun-chi.md
+     需人看：傅崐萁：標題用「Fujien-kuei」，其他語言版本用 ['Fu Kun-chi']
+👀 knowledge/de/People/fujui-wang.md
+     需人看：王福瑞：只有 pt 拼成「Wang Fujui」，另有 Fujui Wang(en,es,fr)
+👀 knowledge/de/People/hong-chih-kuo-taiwanese-left-handed-pitcher.md
+     需人看：郭泓志：標題用「Chien-Ming Kuo」，其他語言版本用 ['Hong-Chih Kuo', 'Kuo Hong-chih', 'Kuo Hung-chih']
+👀 knowledge/de/People/hung-hsing-fu.md
+     需人看：洪醒夫：只有 id 拼成「Hong Xingfu」，另有 Hung Sing-fu(de,en,es,fr)
+👀 knowledge/de/People/jamie-lin-ai-industry-pioneer.md
+     需人看：簡立峰：只有 pt 拼成「Chien Li-feng」，另有 Lee-Feng Chien(en,es,fr)
+👀 knowledge/de/People/ji-lin-lian.md
+     需人看：季麟連：只有 fr 拼成「Chi Lin-lien」，另有 Ji Lin-lian(en,id,pt)
+👀 knowledge/de/People/ke-zhi-tang-musician.md
+     需人看：柯智棠：標題用「Ko Chih-tang」，其他語言版本用 ['Kowen Ko']
+👀 knowledge/de/People/kuo-chin-fa-taiwanese-singer.md
+     需人看：郭金發：標題用「Guo Jinfat」，其他語言版本用 ['Kuo Chin-fa']
+👀 knowledge/de/People/lala-hsu-singer.md
+     需人看：徐佳瑩：標題用「Xu Jia-ying」，其他語言版本用 ['LaLa Hsu', 'Lala Hsu']
+👀 knowledge/de/People/lee-ju-eun.md
+     需人看：李珠珢：只有 de 拼成「Lee Ju-eun」，另有 Lee Ju-yeon(id,pt)
+👀 knowledge/de/People/li-guoxiu.md
+     需人看：李國修：標題用「Li Kuo-hsiu」，其他語言版本用 ['Lee Kuo-hsiu', 'Li Guoxiu']
+👀 knowledge/de/People/lien-ying.md
+     需人看：連穎：只有 pt 拼成「Lian Ying」，另有 Lien Ying(en,es,fr)
+👀 knowledge/de/People/lin-chi-er-astronaut.md
+     需人看：林琪兒：標題用「Chihaya Lim」，其他語言版本用 ['Kjell Lindgren', 'Kjell N. Lindgren', 'Lin Chi-er', 'Lin Kuei-er', 'Lin Qier']
+👀 knowledge/de/People/lin-chi-wei-social-innovator.md
+     需人看：林啟維：只有 id 拼成「Chi-Wei Lin」，另有 Lin Chi-Wei(en,es,fr)
+👀 knowledge/de/People/mavis-fan-singer.md
+     需人看：范曉萱：只有 pt 拼成「Fan Xiaoxuan」，另有 Mavis Fan(de,en,es,fr,id,vi)
+👀 knowledge/de/People/nieh-yung-jen.md
+     需人看：聶永真：標題用「Nie Yung-chen」，其他語言版本用 ['Aaron Nieh', 'Nieh Yung-jen']
+👀 knowledge/de/People/niu-cheng-ze-controversial-filmmaker-monga-director.md
+     需人看：鈕承澤：標題用「Niu Cheng-ze」，其他語言版本用 ['Doze Niu', 'Niu Cheng-Ze', 'Niu Chengze']
+👀 knowledge/de/People/pa-chiung-political-youtuber.md
+     需人看：八炯：標題用「Bao Jiong」，其他語言版本用 ['Ba Jeng', 'Pa Chiung']
+👀 knowledge/de/People/park-sung-eun-actress.md
+     需人看：朴星垠：只有 de 拼成「Park Seong-eun」，另有 Park Seung-eun(id,pt)
+👀 knowledge/de/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/de/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「AhShen」，其他語言版本用 ['Ashan']
+👀 knowledge/de/People/ricky-hsiao-singer.md
+     需人看：蕭煌奇：標題用「Hsiao Huang-chi」，其他語言版本用 ['Ricky Hsiao']
+👀 knowledge/de/People/samuel-yin-yan-liang.md
+     需人看：尹衍樑：標題用「Yin Hsien-liang」，其他語言版本用 ['Samuel Yin', 'Yin Yen-liang']
+👀 knowledge/de/People/shao-you-lian.md
+     需人看：邵友濂：標題用「Shao Youlian」，其他語言版本用 ['Shao You-lian']
+👀 knowledge/de/People/shen-sheng-po.md
+     需人看：沈聖博：標題用「Shen Sheng-bo」，其他語言版本用 ['Shen Sheng-Bo', 'Shen Sheng-Po', 'Shen Sheng-po']
+👀 knowledge/de/People/stanley-yen.md
+     需人看：嚴長壽：標題用「Yan Changshou」，其他語言版本用 ['Stanley Yen', 'Yan Chang-shou', 'Yen Chang-shou']
+👀 knowledge/de/People/steve-chang.md
+     需人看：張明正：標題用「Chang Ming-cheng」，其他語言版本用 ['Steve Chang']
+👀 knowledge/de/People/su-chiao-hui.md
+     需人看：蘇巧慧：標題用「Su Chao-hui」，其他語言版本用 ['Su Chiao-hui', 'Su Qiaowei']
+👀 knowledge/de/People/su-tseng-chang.md
+     需人看：蘇貞昌：標題用「Su Jen-chang」，其他語言版本用 ['Su Tseng-chang']
+👀 knowledge/de/People/tai-yu-wu.md
+     需人看：吳大猷：只有 de 拼成「Wu Ta-yu」，另有 Wu Ta-You(id,pt)
+👀 knowledge/de/People/tgop.md
+     需人看：這群人：標題用「The TGOP」，其他語言版本用 ['Ce groupe', 'Diese Gruppe', 'Este grupo', 'TGOP', 'This Group']
+👀 knowledge/de/People/tony-hsiao-inside-founder.md
+     需人看：蕭上農：標題用「Xiao Shangnong」，其他語言版本用 ['Hsiao Shang-nung', 'Tony Hsiao']
+👀 knowledge/de/People/tsai-a-ga-youtuber.md
+     需人看：蔡阿嘎：標題用「A-ga Tsai」，其他語言版本用 ['Tsai A-Ga', 'Tsai A-ga']
+👀 knowledge/de/People/tsai-jui-yueh.md
+     需人看：蔡瑞月：標題用「Tsai Jui-yue」，其他語言版本用 ['Tsai Jui-yueh']
+👀 knowledge/de/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md
+     需人看：曹興誠：標題用「Cao Hsing-cheng」，其他語言版本用 ['Cao Xingcheng', 'Morris Chang vs. Chang Hsin-cheng', 'Robert Tsao', 'Tsao Hsing-cheng']
+👀 knowledge/de/People/tung-tzu-hsien-tech-humanist.md
+     需人看：童子賢：標題用「Tong Zixian」，其他語言版本用 ['Tong Tzu-hsien', 'Tung Tzu-hsien', 'Tzu-Hsien Tung']
+👀 knowledge/de/People/wang-shaudi.md
+     需人看：王小棣：標題用「Wang Xiaodi」，其他語言版本用 ['Wang Hsiao-ti', 'Wang Shaodi', 'Wang Shaudi']
+👀 knowledge/de/People/ya-hsien-poet.md
+     需人看：瘂弦：標題用「Yu Hsien」，其他語言版本用 ['Ya Hsien']
+👀 knowledge/de/People/yang-wei-cher.md
+     需人看：楊維哲：只有 fr 拼成「Yang Wei-che」，另有 Yang Wei-cher(en,es)、Yang Wei-zhe(id,pt)
+👀 knowledge/de/People/yang-you-ren-shoes-for-hope-taiwan-youth-hero.md
+     需人看：楊右任：標題用「Yang You-jen」，其他語言版本用 ['Yang You-ren', 'Yang Yu-jen']
+👀 knowledge/de/People/yani-tseng.md
+     需人看：曾雅妮：標題用「Cheng Ya-chieh」，其他語言版本用 ['Tseng Ya-ni', 'Yani Tseng']
+👀 knowledge/de/People/yin-haiguang-liberalism-philosopher.md
+     需人看：殷海光：標題用「Yin Hai-kung」，其他語言版本用 ['Yin Hai-Guang', 'Yin Haiguang']
+👀 knowledge/de/People/zhu-zong-qing.md
+     需人看：朱宗慶：標題用「Chou Tsun-nin」，其他語言版本用 ['Chu Tsung-ching', 'Ju Tzong-ching', 'Zhu Zong-qing', 'Zhu Zongqing']
+👀 knowledge/de/People/zhuge-liang-showman.md
+     需人看：豬哥亮：只有 de 拼成「Zhu Geliang」，另有 Chu Ke-liang(en,fr,id)
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=vi
+👀 knowledge/vi/People/ahn-ji-hyun.md
+     需人看：安芝儇：標題用「An Chi-hyeon」，其他語言版本用 ['Ahn Ji-hyun', 'An Chi-hyun', 'An Ji-hyun']
+👀 knowledge/vi/People/byun-ha-yul.md
+     需人看：邊荷律：只有 pt 拼成「Byun Ha-ryul」，另有 Byun Ha-yul(de,en,es,fr,vi)
+👀 knowledge/vi/People/charles-le-gendre.md
+     需人看：李仙得：只有 vi 拼成「Li Xian De」，另有 Charles Le Gendre(en,es,id,pt)
+👀 knowledge/vi/People/cheng-chou-yu-poet.md
+     需人看：鄭愁予：只有 vi 拼成「Zheng Chouyu」，另有 Cheng Chou-yu(en,es,fr,pt)
+👀 knowledge/vi/People/cho-jung-tai.md
+     需人看：卓榮泰：只有 vi 拼成「Zhao Rongtai」，另有 Cho Jung-tai(en,es,fr,pt)
+👀 knowledge/vi/People/jerry-yang-yahoo-cofounder.md
+     需人看：楊致遠：標題用「Terry Yang」，其他語言版本用 ['Jerry Yang']
+👀 knowledge/vi/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/vi/People/tgop.md
+     需人看：這群人：標題用「The Group」，其他語言版本用 ['Ce groupe', 'Diese Gruppe', 'Este grupo', 'TGOP', 'This Group']
+👀 knowledge/vi/People/wanwan-taiwan-blog-cartoonist.md
+     需人看：彎彎：標題用「Wan Wan」，其他語言版本用 ['Wan-wan', 'Wanwan']
+👀 knowledge/vi/People/yin-haiguang-liberalism-philosopher.md
+     需人看：殷海光：標題用「Yin Hai-kuang」，其他語言版本用 ['Yin Hai-Guang', 'Yin Haiguang']
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=id
+👀 knowledge/id/People/a-mei.md
+     需人看：張惠妹：標題用「A-Mei」，其他語言版本用 ['A-mei']
+👀 knowledge/id/People/ahn-ji-hyun.md
+     需人看：安芝儇：標題用「An Ji-yeong」，其他語言版本用 ['Ahn Ji-hyun', 'An Chi-hyun', 'An Ji-hyun']
+👀 knowledge/id/People/barbie-hsu-actress.md
+     需人看：徐熙媛：標題用「Vivian Hsu」，其他語言版本用 ['Barbie Hsu']
+👀 knowledge/id/People/bernard-tseng.md
+     需人看：曾博恩：只有 vi 拼成「Bernard Tseng」，另有 Tseng Po-en(es,fr,pt)
+👀 knowledge/id/People/byun-ha-yul.md
+     需人看：邊荷律：只有 pt 拼成「Byun Ha-ryul」，另有 Byun Ha-yul(de,en,es,fr,vi)
+👀 knowledge/id/People/cc-wei.md
+     需人看：魏哲家：標題用「Will Wei」，其他語言版本用 ['C. C. Wei', 'C.C. Wei']
+👀 knowledge/id/People/che-yu-wu.md
+     需人看：吳哲宇：標題用「Wu Che-Yu」，其他語言版本用 ['Che-Yu Wu']
+👀 knowledge/id/People/chen-chien-nien.md
+     需人看：陳建年：標題用「Chen Jiannian」，其他語言版本用 ['Chen Chien-nien']
+👀 knowledge/id/People/chen-chih-han-holger.md
+     需人看：館長陳之漢：標題用「Kuan-chang」，其他語言版本用 ['Kuan Chang']
+👀 knowledge/id/People/cheng-chou-yu-poet.md
+     需人看：鄭愁予：只有 id 拼成「Zheng Chou-yu」，另有 Cheng Chou-yu(en,es,fr,pt)
+👀 knowledge/id/People/cheng-wen-chi.md
+     需人看：鄭文琦：只有 id 拼成「Zheng Wenqi」，另有 Cheng Wen-chi(es,fr,pt)
+👀 knowledge/id/People/chi-cheng-flying-antelope.md
+     需人看：紀政：標題用「Ji Cheng」，其他語言版本用 ['Chi Cheng']
+👀 knowledge/id/People/chi-huey-wong-glycoscience-pioneer.md
+     需人看：翁啟惠：標題用「Weng Chi-huei」，其他語言版本用 ['Chi-Huey Wong']
+👀 knowledge/id/People/chi-po-lin.md
+     需人看：齊柏林：標題用「Chih Pai-lin」，其他語言版本用 ['Chi Po-lin']
+👀 knowledge/id/People/chia-yung-chieh.md
+     需人看：賈永婕：標題用「Jia Yongjie」，其他語言版本用 ['Chia Yung-chieh', 'Janet Chia', 'Jenny Jia']
+👀 knowledge/id/People/cho-yun-hsu-bridging-historian.md
+     需人看：許倬雲：標題用「Xu Zhuoyun」，其他語言版本用 ['Hsu Cho-yun']
+👀 knowledge/id/People/chuang-chu-yu-nu-ten-dollar-cafeteria-grandma.md
+     需人看：莊朱玉女：標題用「Zhuang Zhu Yunu」，其他語言版本用 ['Chuang Chu Yu-nu', 'Chuang Chu-yu-nu']
+👀 knowledge/id/People/chung-chao-cheng.md
+     需人看：鍾肇政：標題用「Zhong Zhaozheng」，其他語言版本用 ['Chung Chao-cheng']
+👀 knowledge/id/People/daptoper-roblox-youtuber.md
+     需人看：有感筆電：標題用「Laptop Berasa」，其他語言版本用 ['Daptoper']
+👀 knowledge/id/People/david-wong.md
+     需人看：黃大煒：只有 id 拼成「David Huang」，另有 David Wong(en,es,fr)
+👀 knowledge/id/People/du-congming-founder-of-modern-medicine-in-taiwan.md
+     需人看：杜聰明：只有 fr 拼成「Du Cong-ming」，另有 Du Congming(en,es,pt)
+👀 knowledge/id/People/fang-hsu-chung.md
+     需人看：方序中：標題用「Fang Xu-zhong」，其他語言版本用 ['Fang Hsu-chung']
+👀 knowledge/id/People/frank-huang-psmc.md
+     需人看：黃崇仁：標題用「Huang Chun-Jen」，其他語言版本用 ['Frank Huang']
+👀 knowledge/id/People/fujui-wang.md
+     需人看：王福瑞：只有 pt 拼成「Wang Fujui」，另有 Fujui Wang(en,es,fr)
+👀 knowledge/id/People/hebe-tien-singer.md
+     需人看：田馥甄：標題用「Tian Fuzhen」，其他語言版本用 ['Hebe Tien']
+👀 knowledge/id/People/henry-lee-forensic.md
+     需人看：李昌鈺：標題用「Lee Chang-yu」，其他語言版本用 ['Henry Lee']
+👀 knowledge/id/People/huang-brothers-youtubers.md
+     需人看：黃氏兄弟：標題用「Bersaudara Huang」，其他語言版本用 ['Hermanos Huang', 'Huang Brothers', 'Saudara Huang']
+👀 knowledge/id/People/huang-kuo-chen.md
+     需人看：黃國珍：標題用「Huang Guozhen」，其他語言版本用 ['Huang Kuo-chen']
+👀 knowledge/id/People/hung-chieh-ni.md
+     需人看：洪婕倪：標題用「Hung Ni」，其他語言版本用 ['Hong Li', 'Hong Ni', 'Hung Chieh-ni']
+👀 knowledge/id/People/hung-hsing-fu.md
+     需人看：洪醒夫：只有 id 拼成「Hong Xingfu」，另有 Hung Sing-fu(de,en,es,fr)
+👀 knowledge/id/People/jamie-lin-ai-industry-pioneer.md
+     需人看：簡立峰：只有 id 拼成「Jamie Lin」，另有 Lee-Feng Chien(en,es,fr)
+👀 knowledge/id/People/jin-enoki.md
+     需人看：金針菇：標題用「Jin Zhen Gu」，其他語言版本用 ['Jin', 'Jin Enoki', 'Jin-enoki']
+👀 knowledge/id/People/ke-zhi-tang-musician.md
+     需人看：柯智棠：標題用「Koe Chiteng」，其他語言版本用 ['Kowen Ko']
+👀 knowledge/id/People/koxinga.md
+     需人看：鄭成功：標題用「Zheng Chenggong」，其他語言版本用 ['Koxinga']
+👀 knowledge/id/People/kuo-cheng-kuang.md
+     需人看：郭正光：標題用「Guo Zhengguang」，其他語言版本用 ['Kuo Cheng-Kuang', 'Kuo Cheng-kuang', 'Mike Kuo']
+👀 knowledge/id/People/kuo-chin-fa-taiwanese-singer.md
+     需人看：郭金發：標題用「Guo Jin-fa」，其他語言版本用 ['Kuo Chin-fa']
+👀 knowledge/id/People/kuo-hsing-chun-olympic-weightlifting-champion.md
+     需人看：郭婞淳：標題用「Kuo Hsing-Chun」，其他語言版本用 ['Kuo Hsing-chun']
+👀 knowledge/id/People/lai-ho-father-of-taiwanese-literature.md
+     需人看：賴和：標題用「Lai He」，其他語言版本用 ['Lai Ho']
+👀 knowledge/id/People/lee-ah-young.md
+     需人看：李雅英：標題用「Lee Ya-young」，其他語言版本用 ['Lee A-yeong', 'Lee Ah-young', 'Lee Ya-ying']
+👀 knowledge/id/People/lee-ho-jung.md
+     需人看：李晧禎：標題用「Li Hao-zhen」，其他語言版本用 ['Lee Ho-chen', 'Lee Ho-jung', 'Li Hao-chen']
+👀 knowledge/id/People/lee-ju-eun.md
+     需人看：李珠珢：只有 de 拼成「Lee Ju-eun」，另有 Lee Ju-yeon(id,pt)
+👀 knowledge/id/People/lee-yang-badminton.md
+     需人看：李洋：標題用「Li Yang」，其他語言版本用 ['Lee Yang']
+👀 knowledge/id/People/lee-yuan-tseh.md
+     需人看：李遠哲：標題用「Li Yuan-tseh」，其他語言版本用 ['Lee Yuan-tseh', 'Li Yuan-che']
+👀 knowledge/id/People/li-guoxiu.md
+     需人看：李國修：標題用「Li Kuo-hsiu」，其他語言版本用 ['Lee Kuo-hsiu', 'Li Guoxiu']
+👀 knowledge/id/People/li-zongsheng.md
+     需人看：李宗盛：標題用「Li Zongsheng」，其他語言版本用 ['Jonathan Lee', 'Lee Tsung-sheng']
+👀 knowledge/id/People/lim-giong.md
+     需人看：林強：標題用「Lin Chiang」，其他語言版本用 ['Lim Giong', 'Lin Qiang']
+👀 knowledge/id/People/lin-bai-li.md
+     需人看：林百里：標題用「Lin Bo-li」，其他語言版本用 ['Lin Bai-Li', 'Lin Bai-li', 'Lin Pai-li']
+👀 knowledge/id/People/lin-chi-er-astronaut.md
+     需人看：林琪兒：標題用「Lin Chien-er」，其他語言版本用 ['Kjell Lindgren', 'Kjell N. Lindgren', 'Lin Chi-er', 'Lin Kuei-er', 'Lin Qier']
+👀 knowledge/id/People/lin-chi-wei-social-innovator.md
+     需人看：林啟維：只有 id 拼成「Chi-Wei Lin」，另有 Lin Chi-Wei(en,es,fr)
+👀 knowledge/id/People/lu-guan-wei-junyiacademy-founder.md
+     需人看：呂冠緯：標題用「Lu Guanwei」，其他語言版本用 ['Lu Kuan-wei']
+👀 knowledge/id/People/mark-liu.md
+     需人看：劉德音：標題用「Paul K. Liu」，其他語言版本用 ['Mark Liu']
+👀 knowledge/id/People/mavis-fan-singer.md
+     需人看：范曉萱：只有 pt 拼成「Fan Xiaoxuan」，另有 Mavis Fan(de,en,es,fr,id,vi)
+👀 knowledge/id/People/nieh-yung-jen.md
+     需人看：聶永真：標題用「Nie Yung-chen」，其他語言版本用 ['Aaron Nieh', 'Nieh Yung-jen']
+👀 knowledge/id/People/niu-cheng-ze-controversial-filmmaker-monga-director.md
+     需人看：鈕承澤：標題用「Niu Cheng-ze」，其他語言版本用 ['Doze Niu', 'Niu Cheng-Ze', 'Niu Chengze']
+👀 knowledge/id/People/pai-hsien-yung-literary-master.md
+     需人看：白先勇：只有 fr 拼成「Bai Xianyong」，另有 Pai Hsien-yung(de,en,es,id,pt)
+👀 knowledge/id/People/park-sung-eun-actress.md
+     需人看：朴星垠：只有 de 拼成「Park Seong-eun」，另有 Park Seung-eun(id,pt)
+👀 knowledge/id/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/id/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「Alvin」，其他語言版本用 ['Ashan']
+👀 knowledge/id/People/ricky-hsiao-singer.md
+     需人看：蕭煌奇：標題用「Xiao Huangqi」，其他語言版本用 ['Ricky Hsiao']
+👀 knowledge/id/People/robert-swinhoe-naturalist.md
+     需人看：史溫侯：標題用「Swinhoe」，其他語言版本用 ['Robert Swinhoe']
+👀 knowledge/id/People/samuel-yin-yan-liang.md
+     需人看：尹衍樑：標題用「Yin Yan-liang」，其他語言版本用 ['Samuel Yin', 'Yin Yen-liang']
+👀 knowledge/id/People/shen-sheng-po.md
+     需人看：沈聖博：標題用「Shen Sheng-bo」，其他語言版本用 ['Shen Sheng-Bo', 'Shen Sheng-Po', 'Shen Sheng-po']
+👀 knowledge/id/People/stan-shih.md
+     需人看：施振榮：標題用「Shi Zhenrong」，其他語言版本用 ['Shi Zhen-rong', 'Stan Shih']
+👀 knowledge/id/People/stanley-yen.md
+     需人看：嚴長壽：標題用「Yan Changshou」，其他語言版本用 ['Stanley Yen', 'Yan Chang-shou', 'Yen Chang-shou']
+👀 knowledge/id/People/steve-chang.md
+     需人看：張明正：標題用「Chang Ming-cheng」，其他語言版本用 ['Steve Chang']
+👀 knowledge/id/People/steve-chen-youtube-cofounder.md
+     需人看：陳士駿：標題用「Chen Shijun」，其他語言版本用 ['Chen Shih-chun', 'Steve Chen']
+👀 knowledge/id/People/su-chiao-hui.md
+     需人看：蘇巧慧：標題用「Sue Chiao-hui」，其他語言版本用 ['Su Chiao-hui', 'Su Qiaowei']
+👀 knowledge/id/People/tai-yu-wu.md
+     需人看：吳大猷：標題用「Wu Da-you」，其他語言版本用 ['Tai Yu Wu', 'Wu Da-You', 'Wu Ta-You', 'Wu Ta-you', 'Wu Ta-yu']
+👀 knowledge/id/People/tanya-chua-singer.md
+     需人看：蔡健雅：標題用「Tsai Jian-ya」，其他語言版本用 ['Tanya Chua']
+👀 knowledge/id/People/terry-gou.md
+     需人看：郭台銘：只有 id 拼成「Kuo T'ai-ming」，另有 Terry Gou(de,en,es,fr,pt,vi)
+👀 knowledge/id/People/tony-hsiao-inside-founder.md
+     需人看：蕭上農：標題用「Xiao Shangnong」，其他語言版本用 ['Hsiao Shang-nung', 'Tony Hsiao']
+👀 knowledge/id/People/tsai-a-ga-youtuber.md
+     需人看：蔡阿嘎：標題用「A-Ga Tsai」，其他語言版本用 ['Tsai A-Ga', 'Tsai A-ga']
+👀 knowledge/id/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md
+     需人看：曹興誠：標題用「Cao Xing-cheng」，其他語言版本用 ['Cao Xingcheng', 'Morris Chang vs. Chang Hsin-cheng', 'Robert Tsao', 'Tsao Hsing-cheng']
+👀 knowledge/id/People/tung-tzu-hsien-tech-humanist.md
+     需人看：童子賢：標題用「Tong Zixian」，其他語言版本用 ['Tong Tzu-hsien', 'Tung Tzu-hsien', 'Tzu-Hsien Tung']
+👀 knowledge/id/People/wang-shaudi.md
+     需人看：王小棣：標題用「Wang Xiao-di」，其他語言版本用 ['Wang Hsiao-ti', 'Wang Shaodi', 'Wang Shaudi']
+👀 knowledge/id/People/xiao-qing-yang-grammy-designer.md
+     需人看：蕭青陽：標題用「Hsiao Cheng-yang」，其他語言版本用 ['Hsiao Ching-yang', 'Xiao Qing-Yang', 'Xiao Qing-yang']
+👀 knowledge/id/People/yang-wei-cher.md
+     需人看：楊維哲：只有 fr 拼成「Yang Wei-che」，另有 Yang Wei-cher(en,es)、Yang Wei-zhe(id,pt)
+👀 knowledge/id/People/yang-you-ren-shoes-for-hope-taiwan-youth-hero.md
+     需人看：楊右任：標題用「Yang You-jen」，其他語言版本用 ['Yang You-ren', 'Yang Yu-jen']
+👀 knowledge/id/People/yang-yung-wei-judo-olympic-silver.md
+     需人看：楊勇緯：標題用「Yang Yong-wei」，其他語言版本用 ['Yang Yung-Wei', 'Yang Yung-wei']
+👀 knowledge/id/People/yeh-ping-cheng-education-innovator.md
+     需人看：葉丙成：只有 id 拼成「Yeh Ping-cheng」，另有 Yeh Bing-cheng(de,en,fr)
+👀 knowledge/id/People/yin-haiguang-liberalism-philosopher.md
+     需人看：殷海光：標題用「Yin Hai-kung」，其他語言版本用 ['Yin Hai-Guang', 'Yin Haiguang']
+👀 knowledge/id/People/zhuge-liang-showman.md
+     需人看：豬哥亮：只有 pt 拼成「Chu Ko-liang」，另有 Chu Ke-liang(en,fr,id)
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=pt
+👀 knowledge/pt/People/a-han.md
+     需人看：阿翰：標題用「Ahan」，其他語言版本用 ['A-Han', 'Ah Han']
+👀 knowledge/pt/People/a-mei.md
+     需人看：張惠妹：標題用「A-Mei」，其他語言版本用 ['A-mei']
+👀 knowledge/pt/People/audrey-tang.md
+     需人看：唐鳳：標題用「Tang Ping」，其他語言版本用 ['Audrey Tang']
+👀 knowledge/pt/People/barbie-hsu-actress.md
+     需人看：徐熙媛：標題用「Vivian Hsu」，其他語言版本用 ['Barbie Hsu']
+👀 knowledge/pt/People/byun-ha-yul.md
+     需人看：邊荷律：標題用「Bian Ha-ryul」，其他語言版本用 ['Byeon Ha-ryul', 'Byun Ha-ryul', 'Byun Ha-yul']
+👀 knowledge/pt/People/chao-tzu-chiang-childrens-theater.md
+     需人看：趙自強：標題用「Zhao Ziqiang」，其他語言版本用 ['Chao Tzu-chiang']
+👀 knowledge/pt/People/chen-yingzhen.md
+     需人看：陳映真：標題用「Chen Ying-chen」，其他語言版本用 ['Chen Yingzhen']
+👀 knowledge/pt/People/cheng-li-wun.md
+     需人看：鄭麗文：只有 pt 拼成「Zheng Liwen」，另有 Cheng Li-wen(en,fr,ja)、Cheng Li-wun(es,vi)
+👀 knowledge/pt/People/chi-huey-wong-glycoscience-pioneer.md
+     需人看：翁啟惠：標題用「Weng Chi-huei」，其他語言版本用 ['Chi-Huey Wong']
+👀 knowledge/pt/People/chi-po-lin.md
+     需人看：齊柏林：標題用「Chih Pai-lin」，其他語言版本用 ['Chi Po-lin']
+👀 knowledge/pt/People/cho-yun-hsu-bridging-historian.md
+     需人看：許倬雲：標題用「Xu Zhuoyun」，其他語言版本用 ['Hsu Cho-yun']
+👀 knowledge/pt/People/chu-ching-wu.md
+     需人看：朱經武：標題用「Chu Kinh-wu」，其他語言版本用 ['Chu Ching-wu', 'Paul Ching-Wu Chu', 'Paul Chu']
+👀 knowledge/pt/People/chuang-chu-yu-nu-ten-dollar-cafeteria-grandma.md
+     需人看：莊朱玉女：標題用「Zhuang Zhu Yunu」，其他語言版本用 ['Chuang Chu Yu-nu', 'Chuang Chu-yu-nu']
+👀 knowledge/pt/People/ethan-tu.md
+     需人看：杜奕瑾：標題用「Du Yi-chin」，其他語言版本用 ['Du Yi-Jin', 'Ethan Tu']
+👀 knowledge/pt/People/frank-huang-psmc.md
+     需人看：黃崇仁：標題用「Huang Chongjen」，其他語言版本用 ['Frank Huang']
+👀 knowledge/pt/People/fujui-wang.md
+     需人看：王福瑞：只有 pt 拼成「Wang Fujui」，另有 Fujui Wang(en,es,fr)
+👀 knowledge/pt/People/george-leslie-mackay.md
+     需人看：馬偕：標題用「Preferir queimar do que enferrujar」，其他語言版本用 ['George Leslie Mackay', 'Lieber ausbrennen als verrosten', 'Preferir consumirse que oxidarse', 'Rather Burn Out Than Rust Out']
+👀 knowledge/pt/People/he-feipeng.md
+     需人看：何飛鵬：標題用「He Fei-peng」，其他語言版本用 ['He Feipeng', 'Ho Fei-peng']
+👀 knowledge/pt/People/henry-lee-forensic.md
+     需人看：李昌鈺：標題用「Lee Chang-yu」，其他語言版本用 ['Henry Lee']
+👀 knowledge/pt/People/hsu-chiao-hsin.md
+     需人看：徐巧芯：標題用「Xu Qiaoxin」，其他語言版本用 ['Hsu Chiao-hsin']
+👀 knowledge/pt/People/hung-hsing-fu.md
+     需人看：洪醒夫：只有 id 拼成「Hong Xingfu」，另有 Hung Sing-fu(de,en,es,fr)
+👀 knowledge/pt/People/jamie-lin-ai-industry-pioneer.md
+     需人看：簡立峰：只有 pt 拼成「Chien Li-feng」，另有 Lee-Feng Chien(en,es,fr)
+👀 knowledge/pt/People/jerry-yang-yahoo-cofounder.md
+     需人看：楊致遠：標題用「Terry Yang」，其他語言版本用 ['Jerry Yang']
+👀 knowledge/pt/People/jin-enoki.md
+     需人看：金針菇：標題用「Jin Zhen Gu」，其他語言版本用 ['Jin', 'Jin Enoki', 'Jin-enoki']
+👀 knowledge/pt/People/kevin-lin-ultramarathon-desert-pioneer.md
+     需人看：林義傑：標題用「Lin Yijie」，其他語言版本用 ['Lin Yi-chie', 'Lin Yi-chieh', 'Lin Yi-jie']
+👀 knowledge/pt/People/koxinga.md
+     需人看：鄭成功：標題用「Coxinga」，其他語言版本用 ['Koxinga']
+👀 knowledge/pt/People/kuo-chin-fa-taiwanese-singer.md
+     需人看：郭金發：標題用「Guo Jinfa」，其他語言版本用 ['Kuo Chin-fa']
+👀 knowledge/pt/People/lai-ho-father-of-taiwanese-literature.md
+     需人看：賴和：標題用「Lai He」，其他語言版本用 ['Lai Ho']
+👀 knowledge/pt/People/lee-ah-young.md
+     需人看：李雅英：標題用「Lee Ya-young」，其他語言版本用 ['Lee A-yeong', 'Lee Ah-young', 'Lee Ya-ying']
+👀 knowledge/pt/People/lee-ju-eun.md
+     需人看：李珠珢：只有 de 拼成「Lee Ju-eun」，另有 Lee Ju-yeon(id,pt)
+👀 knowledge/pt/People/lee-yuan-tseh.md
+     需人看：李遠哲：標題用「Li-Wen Chen」，其他語言版本用 ['Lee Yuan-tseh', 'Li Yuan-che']
+👀 knowledge/pt/People/li-guoxiu.md
+     需人看：李國修：標題用「Li Kuo-hsiu」，其他語言版本用 ['Lee Kuo-hsiu', 'Li Guoxiu']
+👀 knowledge/pt/People/lien-ying.md
+     需人看：連穎：只有 pt 拼成「Lian Ying」，另有 Lien Ying(en,es,fr)
+👀 knowledge/pt/People/lim-giong.md
+     需人看：林強：標題用「Lin Chiang」，其他語言版本用 ['Lim Giong', 'Lin Qiang']
+👀 knowledge/pt/People/lin-bai-li.md
+     需人看：林百里：標題用「Lin Baili」，其他語言版本用 ['Lin Bai-Li', 'Lin Bai-li', 'Lin Pai-li']
+👀 knowledge/pt/People/lin-chi-er-astronaut.md
+     需人看：林琪兒：標題用「Lin Chien-chi」，其他語言版本用 ['Kjell Lindgren', 'Kjell N. Lindgren', 'Lin Chi-er', 'Lin Kuei-er', 'Lin Qier']
+👀 knowledge/pt/People/lin-chi-wei-social-innovator.md
+     需人看：[大小寫] 林啟維：pt 用「Lin Chi-wei」，多數用 Lin Chi-Wei
+👀 knowledge/pt/People/lin-hsien-tang.md
+     需人看：林獻堂：標題用「Lin Hsientang」，其他語言版本用 ['Lin Hsien-tang']
+👀 knowledge/pt/People/mark-liu.md
+     需人看：劉德音：標題用「Morris Chang」，其他語言版本用 ['Mark Liu']
+👀 knowledge/pt/People/mavis-fan-singer.md
+     需人看：范曉萱：只有 pt 拼成「Fan Xiaoxuan」，另有 Mavis Fan(de,en,es,fr,id,vi)
+👀 knowledge/pt/People/nieh-yung-jen.md
+     需人看：聶永真：標題用「Nie Yung-chen」，其他語言版本用 ['Aaron Nieh', 'Nieh Yung-jen']
+👀 knowledge/pt/People/niu-cheng-ze-controversial-filmmaker-monga-director.md
+     需人看：鈕承澤：標題用「Niu Cheng-ze」，其他語言版本用 ['Doze Niu', 'Niu Cheng-Ze', 'Niu Chengze']
+👀 knowledge/pt/People/pa-chiung-political-youtuber.md
+     需人看：八炯：標題用「Ba Chiong」，其他語言版本用 ['Ba Jeng', 'Pa Chiung']
+👀 knowledge/pt/People/pai-hsien-yung-literary-master.md
+     需人看：白先勇：只有 fr 拼成「Bai Xianyong」，另有 Pai Hsien-yung(de,en,es,id,pt)
+👀 knowledge/pt/People/park-sung-eun-actress.md
+     需人看：朴星垠：只有 de 拼成「Park Seong-eun」，另有 Park Seung-eun(id,pt)
+👀 knowledge/pt/People/puma-shen.md
+     需人看：沈伯洋：標題用「Shen Bo-yang」，其他語言版本用 ['Puma Shen']
+👀 knowledge/pt/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/pt/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「Ashen」，其他語言版本用 ['Ashan']
+👀 knowledge/pt/People/ricky-hsiao-singer.md
+     需人看：蕭煌奇：標題用「Hsiao Huang-chi」，其他語言版本用 ['Ricky Hsiao']
+👀 knowledge/pt/People/robert-swinhoe-naturalist.md
+     需人看：史溫侯：標題用「Swinhoe」，其他語言版本用 ['Robert Swinhoe']
+👀 knowledge/pt/People/stanley-yen.md
+     需人看：嚴長壽：只有 fr 拼成「Yen Chang-shou」，另有 Stanley Yen(en,es)、Yan Chang-shou(id,pt)
+👀 knowledge/pt/People/steve-chang.md
+     需人看：張明正：標題用「Chang Ming-cheng」，其他語言版本用 ['Steve Chang']
+👀 knowledge/pt/People/steve-chen-youtube-cofounder.md
+     需人看：陳士駿：標題用「Chen Shijun」，其他語言版本用 ['Chen Shih-chun', 'Steve Chen']
+👀 knowledge/pt/People/tai-yu-wu.md
+     需人看：吳大猷：標題用「Wu Dayou」，其他語言版本用 ['Tai Yu Wu', 'Wu Da-You', 'Wu Ta-You', 'Wu Ta-you', 'Wu Ta-yu']
+👀 knowledge/pt/People/tgop.md
+     需人看：這群人：標題用「The Most Popular Group」，其他語言版本用 ['Ce groupe', 'Diese Gruppe', 'Este grupo', 'TGOP', 'This Group']
+👀 knowledge/pt/People/tony-hsiao-inside-founder.md
+     需人看：蕭上農：只有 id 拼成「Hsiao Shang-nung」，另有 Tony Hsiao(en,fr,pt)
+👀 knowledge/pt/People/tsai-a-ga-youtuber.md
+     需人看：蔡阿嘎：標題用「Cai A-ga」，其他語言版本用 ['Tsai A-Ga', 'Tsai A-ga']
+👀 knowledge/pt/People/tsai-jui-yueh.md
+     需人看：蔡瑞月：標題用「Tsai Jui-yue」，其他語言版本用 ['Tsai Jui-yueh']
+👀 knowledge/pt/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md
+     需人看：曹興誠：只有 pt 拼成「Cao Xingcheng」，另有 Tsao Hsing-cheng(es,id)
+👀 knowledge/pt/People/tu-pan-fangke.md
+     需人看：杜潘芳格：標題用「Du Pan Fangge」，其他語言版本用 ['Du Pan Fang-ge', 'Tu Pan Fang-ke']
+👀 knowledge/pt/People/waa-wei-singer.md
+     需人看：魏如萱：只有 fr 拼成「Wei Ru-xuan」，另有 Waa Wei(en,es,pt)
+👀 knowledge/pt/People/wang-shaudi.md
+     需人看：王小棣：標題用「Wang Xiao-di」，其他語言版本用 ['Wang Hsiao-ti', 'Wang Shaodi', 'Wang Shaudi']
+👀 knowledge/pt/People/wu-bao-chun.md
+     需人看：吳寶春：標題用「Wu Po-chun」，其他語言版本用 ['Wu Pao-chun']
+👀 knowledge/pt/People/xiao-qing-yang-grammy-designer.md
+     需人看：蕭青陽：只有 pt 拼成「Hsiao Ching-yang」，另有 Xiao Qing-yang(de,es,fr)
+👀 knowledge/pt/People/ximurong.md
+     需人看：席慕蓉：標題用「Xi Mu Rong」，其他語言版本用 ['Xi Murong', 'Ximurong']
+👀 knowledge/pt/People/yang-wei-cher.md
+     需人看：楊維哲：只有 fr 拼成「Yang Wei-che」，另有 Yang Wei-cher(en,es)、Yang Wei-zhe(id,pt)
+👀 knowledge/pt/People/yang-yung-wei-judo-olympic-silver.md
+     需人看：楊勇緯：標題用「Yang Yong-wei」，其他語言版本用 ['Yang Yung-Wei', 'Yang Yung-wei']
+👀 knowledge/pt/People/yeh-ping-cheng-education-innovator.md
+     需人看：葉丙成：只有 pt 拼成「Bing-Cheng Yeh」，另有 Yeh Bing-cheng(de,en,fr)
+👀 knowledge/pt/People/zhu-zong-qing.md
+     需人看：朱宗慶：標題用「Chu Tsun-nin」，其他語言版本用 ['Chu Tsung-ching', 'Ju Tzong-ching', 'Zhu Zong-qing', 'Zhu Zongqing']
+👀 knowledge/pt/People/zhuge-liang-showman.md
+     需人看：豬哥亮：標題用「Zhu Ge Liang」，其他語言版本用 ['Chu Ke-liang', 'Chu Ko Liang', 'Chu Ko-liang', 'Zhu Geliang']
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=ru
+👀 knowledge/ru/People/cang-lan-ge-doctor.md
+     需人看：蒼藍鴿：標題用「Canglan Ge」，其他語言版本用 ['Cang Lan Ge']
+👀 knowledge/ru/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=ar
+👀 knowledge/ar/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+👀 knowledge/ar/People/red-shin-minecraft-youtuber.md
+     需人看：阿神：標題用「A-Shen」，其他語言版本用 ['Ashan']
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=hi
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=ja
+👀 knowledge/ja/People/lien-ying.md
+     需人看：連穎：標題用「ERIN」，其他語言版本用 ['Erin', 'Lian Ying', 'Lien Ying']
+👀 knowledge/ja/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+✅ 沒有把某個人寫成另一個人
+exit=0
+### lang=ko
+👀 knowledge/ko/People/ray-du-english-youtuber.md
+     需人看：阿滴：只有 vi 拼成「A-Di」，另有 Ray Du(en,es,fr,pt)
+✅ 沒有把某個人寫成另一個人
+exit=0
+
+## 正控制：fr〈施振榮〉人物頁副本，標題改成施明德的拼寫 Shih Ming-te（docstring 的原始實例），REPO 指到 scratchpad 假庫
+假頁: (['這是 施振榮 的頁面，標題卻用了 施明德 的拼寫「Shih Ming-te」'], [])
+原頁: ([], [])

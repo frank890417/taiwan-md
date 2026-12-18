@@ -1,0 +1,245 @@
+{
+  "article": "knowledge/People/蔡阿信.md",
+  "arm": "D",
+  "article_sha": "730b698a823aa46ec669d3e54adc50e374e84d46",
+  "t_start": 1797615676,
+  "t_end": 1797616072,
+  "atoms_total": 123,
+  "atoms_checked": 120,
+  "not_checked": 3,
+  "counts": { "✅": 95, "⚠️": 7, "❌": 1, "🔴": 5, "💬": 12, "👻": 0 },
+  "fetches": 15,
+  "findings": [
+    {
+      "line": 115,
+      "sentence": "1980 年她捐出畢業證書等資料，設立相關基金。",
+      "claim": "1980 年捐出畢業證書等資料、另設相關基金",
+      "verdict": "❌",
+      "correct": "1980 年的事是她捐出畢生積蓄，與友人共同成立財團法人至誠社會服務基金會（1979 年返台探親時決定）。沒有任何來源提到捐畢業證書或另設基金；這句把成立基金會這件事寫歪成另一件事",
+      "evidence_url": "https://cirn.k12ea.gov.tw/web1228/List.aspx?fid=12727&pid=12670",
+      "evidence_quote": "1980年她返臺探親,捐出積蓄與好友共同成立成立「財團法人至誠社會服務基金會」,為臺灣各地喪偶的婦女提供心靈與實質上的支持。",
+      "how": "來源包 fn-1、fn-4、wiki-zh 全文 grep 都是「積蓄成立基金會」；所掛 fn-2、fn-7 無「畢業證書」；另 WebSearch「蔡阿信 畢業證書 捐贈」查無",
+      "confidence": "中"
+    },
+    {
+      "line": 107,
+      "sentence": "1938 年她停止醫院與學校事業，經日本前往美國，在哈佛醫學院等機構研究（另見 L3「1938年離台赴美進修」、L32「1938 年赴美進修」、L94 時間軸「1938 | 赴美進修」）",
+      "claim": "1938 年赴美",
+      "verdict": "⚠️",
+      "correct": "1938 年結束醫院與講習所有報導者書摘、女人屐痕、蘇上豪文與維基支持；但赴美年份所掛來源 [^5] 寫 1940，教育部平台 [^1] 寫 1939 年拿到哈佛觀摩許可後護照被吊銷、1940 年才從橫濱抵舊金山。標題、描述與時間軸寫成「1938 年赴美」過頭，宜改為「1938 年結束醫院，1940 年抵美」或並列兩說",
+      "evidence_url": "https://www.taipeitimes.com/News/feat/archives/2016/06/05/2003647903",
+      "evidence_quote": "Tsai closed her clinic and school and headed to North America in 1940, spending time at Harvard Medical School and later enrolling at the University of Toronto.",
+      "how": "來源包 fn-5、fn-1 對 fn-3、fn-4、wiki-zh；上網找第三來源（en.wikipedia、民報原文已 404、兩次 WebSearch）未能定奪",
+      "confidence": "中"
+    },
+    {
+      "line": 50,
+      "sentence": "她的意志再次勝過家人的反對，18 歲背起行囊獨自前往日本。",
+      "claim": "18 歲赴日",
+      "verdict": "⚠️",
+      "correct": "與本文自己的時序互相矛盾：本文採 1899 年生（L44），18 歲是 1917 年；但本文又寫 1914 年畢業（L50）、1916 年 6 月朝日新聞已介紹在日本的她（L52），再加立教兩年才入醫專、1921 年畢業。台北時報作 17 歲赴日（並列 1896 年生一說）。「18 歲」跟 1895/1896 年生的時序才對得上，需改寫或標註",
+      "evidence_url": "https://www.kingstone.com.tw/basic/freeread/2017330205744",
+      "evidence_quote": "1916年6月,《朝日新聞》也曾以專文介紹這位來自殖民地臺灣的女性。",
+      "how": "來源包 fn-6、fn-5、fn-4 對讀＋同篇時序推算",
+      "confidence": "中"
+    },
+    {
+      "line": 80,
+      "sentence": "蔡阿信的養母莊阿淡就是助產士，她從小耳濡目染，理解助產人員對台灣社會的重要性。",
+      "claim": "養母莊阿淡是助產士",
+      "verdict": "⚠️",
+      "correct": "「養母莊阿淡是助產士」出自金石堂試閱書 [^6]，但那本書的身世版本是「生於新竹林家、送到大稻埕蔡家當養女」。本文 L42 用的是另一個版本：大龍峒牧師家才是「養父母」，她走回去跟「母親」住。兩版混用後，讀者會以為她逃離的那位養母是助產士。照本文 L42 的版本，應寫「母親」（台北時報：her mother also received some professional training as a midwife）",
+      "evidence_url": "https://www.kingstone.com.tw/basic/freeread/2017330205744",
+      "evidence_quote": "蔡阿信原本生於新竹的林姓人家,因生父早逝,原生家庭將阿信送往大稻埕一戶蔡姓人家當養女。",
+      "how": "來源包 fn-6、fn-5、fn-1 對讀＋同篇前後比對",
+      "confidence": "中"
+    },
+    {
+      "line": 80,
+      "sentence": "當時產婆接生死亡率高，官方產婆養成受限於日籍婦女，台灣女性想受專業訓練，門路很少。",
+      "claim": "（1927 年當時）官方產婆養成受限於日籍婦女",
+      "verdict": "⚠️",
+      "correct": "限日籍的是 1902 年的產婆養成規則；1907 年總督府已設公費招台籍女性的助產婦速成科，1923 年起畢業於私立產婆講習所者也可應考。寫成 1927 年「當時」仍限日籍，時序過頭",
+      "evidence_url": "https://twepress.net/article_info/642",
+      "evidence_quote": "一九○七年台灣總督府制定「助產婦講習生規程」,另以公費招募台籍女性,設置台籍產婆的速成科,修業期限為一年。",
+      "how": "來源包 fn-4（所掛）、fn-9 對讀",
+      "confidence": "中"
+    },
+    {
+      "line": 117,
+      "sentence": "1990 年 3 月 5 日她在溫哥華辭世，享年約 91 歲。（另見 L109 小標「溫哥華的九十一歲」、L95 時間軸）",
+      "claim": "享年約 91 歲",
+      "verdict": "⚠️",
+      "correct": "照本文採用的 1899 年生，以維基資料的 1899-12-13 生、1990-03-05 卒計，足歲 90（虛歲 92）；91 是 1990 減 1899 的直接相減。教育部平台寫「享耆壽91歲」，有「約」字可以接受，但小標沒有「約」",
+      "evidence_url": "https://www.wikidata.org/wiki/Q3846884",
+      "evidence_quote": "出生日期 1899-12-13；逝世日期 1990-03-05",
+      "how": "來源包 wikidata.json＋fn-1 算術核對",
+      "confidence": "中"
+    },
+    {
+      "line": 101,
+      "sentence": "女性當時沒有參政權，模擬選舉測的是社會聲望，台中女醫師的聲望壓過所有男性政治人物。",
+      "claim": "聲望壓過所有男性政治人物",
+      "verdict": "⚠️",
+      "correct": "來源只寫她在模擬選舉「獲得最高票支持」，沒說是全島或某一州市的範圍；推成「壓過所有男性政治人物」超出來源",
+      "evidence_url": "https://www.twreporter.org/a/bookreview-taiwan-democratization-movement-under-japanese-rule",
+      "evidence_quote": "1930年底,《台灣新民報》舉辦台灣五州七市議員模擬選舉,以1,444票獲得最高票支持。",
+      "how": "來源包 fn-3 全文 grep（wiki-zh 沒寫這件事）",
+      "confidence": "低"
+    },
+    {
+      "line": 107,
+      "sentence": "後在溫哥華與哥倫比亞大學接受麻醉學訓練，成為台灣醫師中麻醉領域的早期先驅。",
+      "claim": "在哥倫比亞大學接受麻醉學訓練",
+      "verdict": "⚠️",
+      "correct": "中文維基這樣寫，但所掛的台北時報寫：她是困在北美的戰時受麻醉訓練，近 60 歲時去哥倫比亞大學讀的是公共衛生學院。兩邊說法不同，第三來源（朱真一原文）沒找到",
+      "evidence_url": "https://www.taipeitimes.com/News/feat/archives/2016/06/05/2003647903",
+      "evidence_quote": "Her desire to learn never ceased — even at almost 60 years old, she headed south to study at Columbia University’s School of Public Health.",
+      "how": "來源包 fn-5 對 wiki-zh",
+      "confidence": "低"
+    },
+    {
+      "line": 131,
+      "sentence": "五百名學員把無菌觀念、產前檢查與異常轉診帶回各鄉鎮。（L145 同義：產前檢查、消毒、異常狀況送醫）",
+      "claim": "學員帶回無菌觀念、產前檢查與異常轉診",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "所掛 fn-9、fn-10 與全部來源包 grep「無菌、消毒、產前、轉診」皆 0 筆",
+      "confidence": "中"
+    },
+    {
+      "line": 141,
+      "sentence": "台灣各地的女性看報紙報名，來台中住進醫院宿舍，一邊上課一邊實習。對許多學員來說，這是第一次離開家鄉，也是第一次取得專業身分的機會。",
+      "claim": "看報紙報名、住醫院宿舍、多數學員第一次離開家鄉",
+      "verdict": "🔴",
+      "correct": "來源只支持食宿由醫院提供、邊上課邊實習；「看報紙報名」「第一次離開家鄉」無來源",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "所掛 fn-2、fn-4 與全部來源包 grep 查無",
+      "confidence": "中"
+    },
+    {
+      "line": 143,
+      "sentence": "學員的背景多是尋常家庭的女性。產婆在當時是受人尊敬的職業，收入穩定，又能服務鄉里。",
+      "claim": "學員多出身尋常家庭；產婆受人尊敬、收入穩定",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "所掛 fn-7 與全部來源包查無",
+      "confidence": "中"
+    },
+    {
+      "line": 147,
+      "sentence": "1934 年清信醫院產婆講習修業留影，蔡阿信與學員在醫院正門前合影。",
+      "claim": "合影地點是醫院正門前",
+      "verdict": "🔴",
+      "correct": "年份 1934 有泛科學圖說與 Commons 檔案支持；「醫院正門前」沒有任何來源提到",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:1934_midwife_school_Taichu.jpg",
+      "evidence_quote": "description={{zh|1=清信醫院產婆講習所紀念留影}} |date=1934",
+      "how": "curl Commons 檔案說明＋來源包 grep",
+      "confidence": "低"
+    },
+    {
+      "line": 159,
+      "sentence": "台中清信醫院的舊址在民族路與自由路附近，建築已不存。",
+      "claim": "建築已不存",
+      "verdict": "🔴",
+      "correct": "舊址位置有女人屐痕支持（大正町＝今民族路與自由路附近）；「建築已不存」無來源。另 1928–29 年醫院已遷橘町，「舊址」指哪一處不清楚",
+      "evidence_url": "",
+      "evidence_quote": "",
+      "how": "所掛 fn-4、fn-6 與全部來源包查無",
+      "confidence": "中"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 44,
+      "claim": "出生年另有 1895 年一說",
+      "cited": "[^1][^5]",
+      "actually_in": "[^4]（[^5] 寫的是 1896 或 1899）"
+    },
+    {
+      "line": 32,
+      "claim": "1914 年淡水女學校畢業",
+      "cited": "[^1][^3][^5]",
+      "actually_in": "[^6]"
+    },
+    {
+      "line": 48,
+      "claim": "六歲上私塾、不到一個月背完三字經、物理數學英文名列前茅",
+      "cited": "[^2][^5]",
+      "actually_in": "[^7]（[^4]、[^1] 也有；[^4] 作不到一年）"
+    },
+    {
+      "line": 70,
+      "claim": "彭華英負責財務行政",
+      "cited": "[^3][^6]",
+      "actually_in": "[^4]、wiki-zh"
+    },
+    {
+      "line": 76,
+      "claim": "女醫師看婦產科，解除由男醫生接生的心理障礙",
+      "cited": "[^6][^8]",
+      "actually_in": "[^9]（[^8] 讀不到）"
+    },
+    {
+      "line": 80,
+      "claim": "養母莊阿淡是助產士",
+      "cited": "[^3][^4]",
+      "actually_in": "[^6]"
+    },
+    {
+      "line": 86,
+      "claim": "獨接生不如眾接生",
+      "cited": "[^7]",
+      "actually_in": "[^2]、[^10]"
+    },
+    {
+      "line": 107,
+      "claim": "1937 年進入戰時體制；1938 年停止醫院與學校事業",
+      "cited": "[^5][^8]",
+      "actually_in": "[^3]、[^4]、[^7]、wiki-zh（[^5] 寫 1940 年赴北美）"
+    },
+    {
+      "line": 107,
+      "claim": "溫哥華與哥倫比亞大學麻醉學訓練、麻醉領域早期先驅",
+      "cited": "[^5][^8]",
+      "actually_in": "wiki-zh（[^5] 只說戰時受過麻醉訓練）"
+    },
+    {
+      "line": 113,
+      "claim": "不再行醫仍常去醫院觀摩、度假時也到當地醫學機構觀摩",
+      "cited": "[^5]",
+      "actually_in": "wiki-zh、[^1]"
+    },
+    {
+      "line": 117,
+      "claim": "1990 年 3 月 5 日辭世、享年 91",
+      "cited": "[^4][^5]",
+      "actually_in": "[^1]、[^14]（[^4] 只有 1990 年與溫哥華）"
+    },
+    {
+      "line": 141,
+      "claim": "招生廣告登在 1930 年 8 月 9 日台灣新民報",
+      "cited": "[^2][^4]",
+      "actually_in": "wiki-zh 圖說、Wikimedia Commons File:Chhoa A-sin midwifery ad 1930.png（[^2] 只有圖、沒日期）"
+    },
+    {
+      "line": 147,
+      "claim": "1934 年清信醫院產婆講習修業留影",
+      "cited": "[^4]",
+      "actually_in": "[^2]、Wikimedia Commons"
+    },
+    {
+      "line": 151,
+      "claim": "許世賢是台灣第一位女性博士",
+      "cited": "[^5][^12]",
+      "actually_in": "zh.wikipedia 許世賢條目（1939 年九州帝大醫學博士）；[^5]、[^12] 都沒提許世賢"
+    }
+  ],
+  "rewrite_needed": true,
+  "notes": "做法：整篇逐句對來源包，先對所掛腳註正文，再對 wiki-zh。上網只做了：1938/1940 赴美年份（所掛 fn-5 與 wiki 不同）、許世賢女博士、1930/8/9 廣告日期、1934 合影說明、1980 畢業證書、基金會現況。\n\n來源狀況：fn-8（牙科期刊 PDF）讀不到，沒有重抓，掛 fn-8 的句子都在別條腳註或 wiki 找到。fn-12 是北醫英文新聞，只有一句「Taiwan’s first female physician」，沒有許世賢。fn-7 的腳註說明寫「記…至誠基金會」，但正文沒有至誠基金會（同句另掛的 fn-2 有，所以不算掛錯）。fn-5 把朱真一寫成「朱貞一」，文章用朱真一，對照 fn-1 參考資料是對的。fn-2 正文含大量同頁其他文章（失智症、鹿野忠雄），讀的時候要自己切開。\n\n最花時間的是 1938 vs 1940：教育部平台（1939 拿哈佛許可、護照被吊銷，1940 從橫濱到舊金山）和台北時報（1940）對上報導者、女人屐痕、維基（1938）。民報原文已 404，en.wikipedia 與兩次 WebSearch 都沒定奪，只能判 ⚠️。\n\n同篇一致性：抓到兩處前後矛盾，ledger 都沒叫出來。(1) 1899 年生＋1914 年畢業＋18 歲赴日＋1916 年已在日本，時序對不上；(2) L42 的「養父母」是大龍峒牧師家，L80 卻寫「養母莊阿淡」，這是金石堂試閱書另一套身世版本混進來。另外淡水女學校入學年齡，fn-2 作 11 歲，wiki、fn-4、fn-7 作 12 歲，fn-5 作未滿 12 歲；文章照所掛 fn-2 寫，判 ✅。\n\nledger 的用處與問題：它列的 MISS／NO_FOOTNOTE 幫我很快找到「第一次離開家鄉」「至今運作」這幾處。但有幾筆它標 MISS 的其實在所掛來源裡（L62「第一間由臺灣女性主掌」在 fn-6，只是寫成「臺」；L52「日本唯一」在 fn-4），應該是臺／台異體沒有正規化。最重要的 ❌（1980 畢業證書）ledger 標的是 ELSEWHERE「1980 在 [^1][^12] 找到」：它只對到年份，看不出那一年的事件完全不同；fn-12 的 1980 其實是北美台灣人教授協會的成立年，是假陽性。\n\n現在式：基金會「至今仍在運作」最新的來源是 fn-4（2024-09）和 fn-2（2023-02），離文章查核日約兩年，WebSearch 找不到基金會官網，判 ✅ 但沒有 2026 年的證據。\n\n沒查（3）：女性當時沒有參政權（L101）、戰後數十年女醫師才逐漸常見（L151）、名字出現在教科書與街道故事（L161）。計數方式：同一件事在標題、描述、概覽、時間軸重複出現只算一個細節；💬 算進已查。"
+}

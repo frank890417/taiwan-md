@@ -1,0 +1,566 @@
+{
+  "count": 181,
+  "files": {
+    "en/Art/indigenous-literature.md": {
+      "孫中山": 1
+    },
+    "en/Art/matsu-biennial.md": {
+      "蔣經國": 1
+    },
+    "en/Culture/taiwan-new-idol-generation.md": {
+      "唐鳳": 1
+    },
+    "en/Economy/mercuries-group.md": {
+      "中華台北": 1
+    },
+    "en/Geography/kaohsiung-city.md": {
+      "賴清德": 2
+    },
+    "en/Geography/tainan-city.md": {
+      "孫中山": 7
+    },
+    "en/Geography/taitung-county.md": {
+      "周杰倫": 3,
+      "蔡依林": 3
+    },
+    "en/Geography/taiwan-urban-development-and-rural-urban-divide.md": {
+      "蔣介石": 1
+    },
+    "en/Geography/zhongshan-north-road-tiaotong.md": {
+      "蔣經國": 1
+    },
+    "en/History/eight-immortals-dust-explosion.md": {
+      "中華台北": 1
+    },
+    "en/Lifestyle/taiwan-healthcare-and-national-health-insurance.md": {
+      "李登輝": 1
+    },
+    "en/Music/fire-ex.md": {
+      "鄧麗君": 1
+    },
+    "en/People/jay-chou.md": {
+      "蔡依林": 1
+    },
+    "en/People/lai-ching-te.md": {
+      "蔣經國": 2
+    },
+    "en/People/tanya-chua-singer.md": {
+      "周杰倫": 1
+    },
+    "en/People/xie-xuehong.md": {
+      "孫中山": 1
+    },
+    "en/Politics/puma-shen-wave.md": {
+      "唐鳳": 1
+    },
+    "ja/Music/fire-ex.md": {
+      "鄧麗君": 2
+    },
+    "ja/People/lee-yang-badminton.md": {
+      "蔣介石": 1
+    },
+    "ko/Culture/taiwanese-sensibility.md": {
+      "蔣介石": 1
+    },
+    "ko/History/taiwan-farmers-association-history.md": {
+      "陳水扁": 1
+    },
+    "ko/Lifestyle/national-highway-system.md": {
+      "蔣介石": 9
+    },
+    "ko/Lifestyle/taiwan-queuing-culture.md": {
+      "賴清德": 1
+    },
+    "ko/People/lee-hao-yu.md": {
+      "李登輝": 14
+    },
+    "ko/People/lee-yuan-tseh.md": {
+      "李登輝": 3
+    },
+    "ko/Politics/eternal-parliament.md": {
+      "賴清德": 1
+    },
+    "ko/Society/inclusive-travel-taiwan.md": {
+      "蔡英文": 6
+    },
+    "ko/Technology/threads-in-taiwan.md": {
+      "蔣介石": 1
+    },
+    "es/Culture/taiwanese-sensibility.md": {
+      "蔡英文": 1
+    },
+    "es/Music/fire-ex.md": {
+      "鄧麗君": 1
+    },
+    "es/People/chu-ching-wu.md": {
+      "孫中山": 1
+    },
+    "es/People/jay-chou.md": {
+      "蔡依林": 2
+    },
+    "es/People/lee-teng-hui.md": {
+      "蔣介石": 1
+    },
+    "es/People/tsai-ing-wen.md": {
+      "唐鳳": 1
+    },
+    "es/Society/national-museum-of-taiwan-history.md": {
+      "蔣經國": 1
+    },
+    "es/Society/taiwan-sports-olympics.md": {
+      "蔡英文": 1
+    },
+    "es/Society/whole-of-society-defense-resilience.md": {
+      "蔡英文": 1
+    },
+    "fr/Culture/taiwanese-sensibility.md": {
+      "蔡英文": 1
+    },
+    "fr/Economy/delta-electronics-taiwan-power-giant.md": {
+      "孫中山": 1
+    },
+    "fr/Music/fire-ex.md": {
+      "鄧麗君": 1
+    },
+    "fr/People/audrey-tang.md": {
+      "蔡英文": 1
+    },
+    "fr/People/ke-zhi-tang-musician.md": {
+      "周杰倫": 2
+    },
+    "fr/People/lai-ching-te.md": {
+      "李登輝": 2,
+      "陳水扁": 4
+    },
+    "fr/People/sun-yun-suan.md": {
+      "孫中山": 1
+    },
+    "fr/People/tanya-chua-singer.md": {
+      "鄧麗君": 6,
+      "周杰倫": 1
+    },
+    "de/Art/mountain-makers-tsmc-documentary.md": {
+      "蔣介石": 1
+    },
+    "de/Art/taiwan-travelogue.md": {
+      "蔣經國": 2
+    },
+    "de/Art/taiwanese-cinema.md": {
+      "蔣經國": 1
+    },
+    "de/Culture/bamboo-hat-craft.md": {
+      "周杰倫": 1
+    },
+    "de/Economy/acer-pc-industry-pioneer.md": {
+      "蔣經國": 1
+    },
+    "de/Geography/taitung-county.md": {
+      "周杰倫": 3,
+      "蔡依林": 3
+    },
+    "de/Geography/yongkang-street.md": {
+      "馬英九": 17
+    },
+    "de/History/taiwan-piracy-era.md": {
+      "蔣介石": 1
+    },
+    "de/Music/chou-hui.md": {
+      "周杰倫": 1
+    },
+    "de/People/chi-po-lin.md": {
+      "鄧麗君": 1
+    },
+    "de/People/froggy-chiu.md": {
+      "蔡英文": 1
+    },
+    "de/People/huai-te-indie-singer.md": {
+      "周杰倫": 1
+    },
+    "de/People/huang-shan-liao.md": {
+      "蔡英文": 1,
+      "蔣經國": 1
+    },
+    "de/People/jolin-tsai.md": {
+      "周杰倫": 2
+    },
+    "de/People/lin-chi-er-astronaut.md": {
+      "孫中山": 2
+    },
+    "de/People/tanya-chua-singer.md": {
+      "周杰倫": 1
+    },
+    "de/People/tsmc-morris-chang.md": {
+      "蔣介石": 1
+    },
+    "de/People/yang-shen-keng-educator.md": {
+      "孫中山": 9
+    },
+    "de/Society/encyclopedia-of-taiwan.md": {
+      "蔡英文": 1
+    },
+    "de/Society/kuma-academy-civil-defense-school.md": {
+      "張忠謀": 1
+    },
+    "de/Society/national-holidays.md": {
+      "蔣經國": 1
+    },
+    "de/Society/taiwan-political-landscape-and-electoral-system.md": {
+      "蔡英文": 1
+    },
+    "pt/About/how-an-article-is-born.md": {
+      "蔡英文": 3
+    },
+    "pt/Art/indigenous-literature.md": {
+      "孫中山": 1
+    },
+    "pt/Art/post-martial-law-taiwanese-literature.md": {
+      "蔣介石": 1
+    },
+    "pt/Culture/taiwan-character-of-the-year.md": {
+      "陳水扁": 1
+    },
+    "pt/Geography/taitung-county.md": {
+      "周杰倫": 1,
+      "蔡依林": 3
+    },
+    "pt/History/taiwan-fishery-modernization.md": {
+      "蔣經國": 1
+    },
+    "pt/Lifestyle/national-highway-system.md": {
+      "蔣介石": 3
+    },
+    "pt/Lifestyle/taiwan-hairstyles.md": {
+      "蔡英文": 4
+    },
+    "pt/Music/fire-ex.md": {
+      "鄧麗君": 1
+    },
+    "pt/People/audrey-tang.md": {
+      "蔡英文": 1
+    },
+    "pt/People/chen-shui-bian-controversial-president.md": {
+      "李登輝": 2
+    },
+    "pt/People/chu-ching-wu.md": {
+      "孫中山": 1
+    },
+    "pt/People/huang-shao-yong-musician.md": {
+      "周杰倫": 1
+    },
+    "pt/People/jay-chou.md": {
+      "蔡依林": 1
+    },
+    "pt/People/peng-ming-min.md": {
+      "蔣介石": 1
+    },
+    "pt/Society/taiwan-covid-pandemic-and-vaccines.md": {
+      "張忠謀": 1
+    },
+    "pt/Society/taiwan-sports-olympics.md": {
+      "蔡英文": 1
+    },
+    "vi/Art/taiwan-travelogue.md": {
+      "蔡英文": 3
+    },
+    "vi/Art/tehching-hsieh-performance-artist.md": {
+      "河內": 2
+    },
+    "vi/Culture/culinary-class-wars-in-taiwan.md": {
+      "胡志明市": 2
+    },
+    "vi/Culture/divine-pig-festival.md": {
+      "蔡英文": 3
+    },
+    "vi/Culture/eslite-bookstore.md": {
+      "胡志明市": 4
+    },
+    "vi/Culture/mandarin-language-movement.md": {
+      "蔣介石": 1
+    },
+    "vi/Culture/national-palace-museum.md": {
+      "蔣介石": 1
+    },
+    "vi/Culture/national-theater-and-concert-hall.md": {
+      "河內": 6
+    },
+    "vi/Culture/taiwanese-shadow-puppetry.md": {
+      "蔡英文": 2,
+      "賴清德": 1
+    },
+    "vi/Culture/walking-through-the-past-together.md": {
+      "賴清德": 1
+    },
+    "vi/Food/mingjian-puchung-tea.md": {
+      "河內": 1
+    },
+    "vi/Food/sanxia-tea.md": {
+      "蔡英文": 4,
+      "河內": 1
+    },
+    "vi/Geography/administrative-divisions-of-taiwan.md": {
+      "蔣介石": 5,
+      "河內": 3
+    },
+    "vi/Geography/dalongdong.md": {
+      "河內": 66
+    },
+    "vi/Geography/sun-moon-lake.md": {
+      "河內": 2
+    },
+    "vi/Geography/taipei-101.md": {
+      "蔡英文": 8,
+      "賴清德": 3
+    },
+    "vi/History/great-recall-movement-2024.md": {
+      "張忠謀": 1
+    },
+    "vi/History/taiwan-malaria-eradication.md": {
+      "蔣介石": 1
+    },
+    "vi/History/taiwan-piracy-era.md": {
+      "黃仁勳": 2
+    },
+    "vi/History/tamkang-high-school.md": {
+      "蔡英文": 4
+    },
+    "vi/History/treaty-of-shimonoseki.md": {
+      "蔣介石": 1
+    },
+    "vi/History/withdrawal-from-united-nations.md": {
+      "河內": 1,
+      "胡志明市": 8
+    },
+    "vi/Lifestyle/tour-bus.md": {
+      "河內": 5
+    },
+    "vi/Music/accusefive.md": {
+      "蔡英文": 1
+    },
+    "vi/Music/choir.md": {
+      "河內": 3
+    },
+    "vi/Music/elephant-gymnastics.md": {
+      "蔡英文": 4,
+      "胡志明市": 1
+    },
+    "vi/Music/fire-ex.md": {
+      "鄧麗君": 1
+    },
+    "vi/Music/hsien-ching-chen.md": {
+      "蔡英文": 1
+    },
+    "vi/Nature/formosan-rock-macaque.md": {
+      "蔡英文": 7
+    },
+    "vi/Nature/meiyu-stagnant-front.md": {
+      "河內": 1
+    },
+    "vi/People/ao-and-mountain-band.md": {
+      "蔡英文": 12,
+      "河內": 4
+    },
+    "vi/People/chen-chien-chi-music-producer.md": {
+      "河內": 1
+    },
+    "vi/People/cheng-i-nung.md": {
+      "河內": 5
+    },
+    "vi/People/chou-tien-chen-badminton.md": {
+      "河內": 7
+    },
+    "vi/People/crowd-lu-indie-folk-treasure.md": {
+      "河內": 5
+    },
+    "vi/People/dwagie.md": {
+      "河內": 1,
+      "胡志明市": 1
+    },
+    "vi/People/howhow.md": {
+      "河內": 3
+    },
+    "vi/People/huang-yu-chiao-democracy-elder.md": {
+      "河內": 4
+    },
+    "vi/People/jamie-lin-ai-industry-pioneer.md": {
+      "河內": 4
+    },
+    "vi/People/lin-liang-childrens-literature.md": {
+      "賴清德": 3
+    },
+    "vi/People/peng-ming-min.md": {
+      "蔣介石": 1
+    },
+    "vi/People/ricky-hsiao-singer.md": {
+      "河內": 1
+    },
+    "vi/People/shen-sheng-po.md": {
+      "河內": 2
+    },
+    "vi/People/stefanie-sun.md": {
+      "河內": 4
+    },
+    "vi/People/tanya-chua-singer.md": {
+      "河內": 1
+    },
+    "vi/People/tsai-heipi.md": {
+      "蔡英文": 8
+    },
+    "vi/People/tu-pan-fangke.md": {
+      "河內": 3
+    },
+    "vi/People/waa-wei-singer.md": {
+      "河內": 2
+    },
+    "vi/People/yin-haiguang-liberalism-philosopher.md": {
+      "蔡英文": 2
+    },
+    "vi/Society/encyclopedia-of-taiwan.md": {
+      "蔡英文": 1
+    },
+    "vi/Society/taiwan-environmental-justice-nimby-conflicts.md": {
+      "河內": 4
+    },
+    "vi/Society/taiwan-tv-content-rating-system.md": {
+      "蔡英文": 1
+    },
+    "vi/Society/taiwanese-overseas-and-diaspora.md": {
+      "黃仁勳": 1
+    },
+    "vi/Society/where-did-taiwan-moral-education-go.md": {
+      "河內": 1
+    },
+    "id/Economy/industrial-transformation-from-manufacturing-to-innovation.md": {
+      "李登輝": 2
+    },
+    "id/Geography/taitung-county.md": {
+      "蔡依林": 3
+    },
+    "id/Geography/yongkang-street.md": {
+      "馬英九": 15
+    },
+    "id/Geography/zhongshan-north-road-tiaotong.md": {
+      "蔣經國": 4
+    },
+    "id/Music/chou-hui.md": {
+      "周杰倫": 2
+    },
+    "id/People/jimmy-liao.md": {
+      "蔡依林": 1
+    },
+    "id/People/li-zongsheng.md": {
+      "周杰倫": 1
+    },
+    "id/People/lin-chia-chen-singer.md": {
+      "蔣介石": 1
+    },
+    "id/People/lu-hsiu-yan.md": {
+      "蔡英文": 1
+    },
+    "id/People/muyao4.md": {
+      "蔡英文": 1
+    },
+    "id/People/tanya-chua-singer.md": {
+      "鄧麗君": 1,
+      "周杰倫": 1,
+      "蔡依林": 4
+    },
+    "id/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md": {
+      "黃仁勳": 2
+    },
+    "id/Politics/political-donation-transparency.md": {
+      "賴清德": 1
+    },
+    "id/Society/generative-ai-and-taiwan-information-warfare.md": {
+      "孫中山": 1
+    },
+    "id/Technology/tasa-taiwan-space-agency.md": {
+      "蔡英文": 1
+    },
+    "ru/Art/matsu-biennial.md": {
+      "孫中山": 2
+    },
+    "ru/Culture/mandarin-language-movement.md": {
+      "蔣介石": 1
+    },
+    "ru/History/siraya.md": {
+      "孫中山": 1
+    },
+    "ru/History/treaty-of-shimonoseki.md": {
+      "蔣介石": 1
+    },
+    "ru/People/peng-ming-min.md": {
+      "蔣介石": 1
+    },
+    "ru/Society/taiwan-eswatini-relations.md": {
+      "蔣介石": 1
+    },
+    "hi/Culture/dragon-boat-festival.md": {
+      "德里": 3
+    },
+    "hi/Culture/taiwan-paper-umbrella.md": {
+      "蔡英文": 5
+    },
+    "hi/Culture/tatala-tao-plank-boat.md": {
+      "蔡英文": 1
+    },
+    "hi/Lifestyle/national-highway-system.md": {
+      "蔣介石": 1
+    },
+    "hi/Lifestyle/organ-donation.md": {
+      "蔣介石": 1
+    },
+    "hi/Lifestyle/taiwan-street-trees.md": {
+      "蔡英文": 1
+    },
+    "hi/Music/chou-hui.md": {
+      "蔡英文": 2
+    },
+    "hi/People/chiang-wan-an.md": {
+      "德里": 4
+    },
+    "hi/People/frank-huang-psmc.md": {
+      "德里": 2
+    },
+    "hi/People/lee-teng-hui.md": {
+      "蔣介石": 1
+    },
+    "hi/People/no-party-for-cao-dong.md": {
+      "蔡英文": 4
+    },
+    "hi/People/tsai-tung-jung.md": {
+      "蔡英文": 12
+    },
+    "hi/People/waa-wei-singer.md": {
+      "蔡英文": 2
+    },
+    "hi/People/ximurong.md": {
+      "蔡英文": 2,
+      "賴清德": 1,
+      "蔣介石": 1
+    },
+    "hi/Politics/eternal-parliament.md": {
+      "賴清德": 7
+    },
+    "hi/Technology/taiwan-ai-labs.md": {
+      "蔡英文": 17
+    },
+    "ar/Food/stinky-tofu.md": {
+      "蔣介石": 2
+    },
+    "ar/Lifestyle/taiwan-street-trees.md": {
+      "蔣介石": 1
+    },
+    "ar/Music/labor-exchange-band.md": {
+      "蔣介石": 1
+    },
+    "ar/Politics/dangwai.md": {
+      "蔡英文": 1
+    },
+    "ar/Society/taiwanese-in-china.md": {
+      "中華台北": 8
+    },
+    "ar/Technology/taiwan-semiconductor-industry.md": {
+      "蔣介石": 2
+    }
+  }
+}

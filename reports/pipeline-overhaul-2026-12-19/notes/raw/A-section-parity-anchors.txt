@@ -1,0 +1,28 @@
+少一節 219 份，譯成時間： {'≥2026-10-23': 112, '<2026-10-23': 107}
+其中錨點判「有一章內容不見」的 0 份；譯成時間： {}
+各語言： {}
+
+少兩節以上 23 份：
+  2026-10-20  machine  knowledge/es/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/es/People/puma-shen.md  少11  錨點疑缺：11 章
+  2026-10-20  machine  knowledge/fr/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/fr/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-08-13  HUMAN  knowledge/de/People/chi-po-lin.md  少2  錨點疑缺：5 章
+  2026-10-20  machine  knowledge/de/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-08-13  HUMAN  knowledge/de/People/jody-chiang.md  少4  錨點疑缺：2 章
+  2026-09-09  HUMAN  knowledge/de/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-10-17  HUMAN  knowledge/vi/Economy/taiwan-electricity-pricing-and-taipower.md  少2  錨點疑缺：2 章
+  2026-10-20  machine  knowledge/vi/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/vi/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-10-20  machine  knowledge/id/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-23  machine  knowledge/id/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-10-20  machine  knowledge/pt/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/pt/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-10-20  machine  knowledge/ru/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/ru/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-10-20  machine  knowledge/ar/People/chiang-wan-an.md  少11  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/ar/People/puma-shen.md  少9  錨點疑缺：11 章
+  2026-10-21  machine  knowledge/hi/Culture/china-term-misjudgment.md  少6  錨點疑缺：8 章
+  2026-10-16  HUMAN  knowledge/hi/Economy/taiwan-electricity-pricing-and-taipower.md  少2  錨點疑缺：2 章
+  2026-10-20  machine  knowledge/hi/People/chiang-wan-an.md  少10  錨點疑缺：7 章
+  2026-10-22  machine  knowledge/hi/People/puma-shen.md  少9  錨點疑缺：11 章
