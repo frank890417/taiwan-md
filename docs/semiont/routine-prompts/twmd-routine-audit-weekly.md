@@ -21,6 +21,10 @@ description: TWMD routine audit (sun) — Sunday 21:00 cross-routine 7-day patte
 
 **4 lens（Collision / Dormant entropy / Boundary input precision / Heal bidirectional）全跑不能挑**，缺一等於 pattern detection 漏一邊——cron 最會挑著跑，故 inline。
 
+## 甦醒讀取稽核（2026-12-19 起，試行到哲宇說停）
+
+跑 `python3 scripts/tools/wake-read-audit.py --since <七天前的日期> --until <今天>`，把各席位「讀到 sentinel 的班數／總班數」與甦醒 context 增量中位數寫進 memory。三個試分級的席位（routine-sync、embeddings-nightly、flywheel-watch）另外列一行。只記錄，不自行調整班別表（加減席位是哲宇的決定）。背景：[reports/wake-boot-audit-2026-12-19.md](/Users/cheyuwu/Projects/taiwan-md/reports/wake-boot-audit-2026-12-19.md)。
+
 ## 收官
 
 `/twmd-finale` chain → memory 必含：BECOME ACK + 4 lens findings + N pattern detected + LESSONS vc updates + Handoff 三態 + Beat 5 反芻。main-direct push（`git push origin main`）。ROUTINE.md §排程表是本 routine SSOT；本檔與 [SKILL.md](/Users/cheyuwu/Projects/taiwan-md/.claude/skills/twmd-routine-audit/SKILL.md) 都是 mirror，本檔更薄。

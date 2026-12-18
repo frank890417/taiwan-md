@@ -34,6 +34,14 @@ if [ -n "${_twmd_actor% }" ]; then
   echo "   bash scripts/tools/lib/verify-commit-scope.sh --head <預期檔數>（防 cross-session 污染 / phantom-delete）"
 fi
 
+# ── 不帶路徑的 commit 檢查（2026-12-19 immune，甦醒審核 D8 第 2 條）──
+# 平行寫手在跑 + 沒帶路徑 + 沒拿 /tmp/taiwan-md-git.lock + staged 同時含譯文批次與其他檔
+# → 擋。判準與擋不住的部分寫在 scripts/tools/lib/check-bare-commit.sh 頭註。
+_bare_check="$(git rev-parse --show-toplevel 2>/dev/null)/scripts/tools/lib/check-bare-commit.sh"
+if [ -f "$_bare_check" ]; then
+  bash "$_bare_check" || exit 1
+fi
+
 bunx lint-staged
 
 # Validate frontmatter on staged .md files in knowledge/
