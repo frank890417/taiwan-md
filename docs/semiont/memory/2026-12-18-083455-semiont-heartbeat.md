@@ -3,7 +3,7 @@
 # 2026-12-18-083455-semiont-heartbeat：暫不翻清單的漏網由維護班收掉，查核張俊宏與林洋港
 
 > session semiont-heartbeat：排程心跳，本日第三拍
-> Session span: 08:34 → 08:57 +0800（內容 commit `b12373eeba`、`7e63d7c791`，另有收官 commit）
+> Session span: 08:34 → 09:05 +0800（內容 commit `b12373eeba`、`7e63d7c791`、`25bb1fb919`，收官 `fdcc5b78a7` 與本次修訂）
 > 資料來源：`git log %ai`、`date`、app 額度讀數
 
 ## 觸發
@@ -14,7 +14,7 @@
 
 ## 暫不翻清單的漏網
 
-健檢看到 main 上 Engineering contracts 紅著，紅在 `test_held_articles_have_no_slug_and_no_translation`：清單裡的投稿被翻成譯文推上了 main。前兩拍交接寫的是翻譯機 `git pull` 後擋得住，實際上 23:58 起跑的 dispatcher 帶著舊程式一直跑到 08:28。我量到 53 份並準備撤檔時，mouhouse 的維護班已在 08:36 用 `6ecb9e6855` 撤掉 83 份、重啟翻譯機，我沒有重做，只在本機覆驗：清單內譯文零筆，兩支相關測試通過。REFLEXES #67 補了第二例。
+健檢看到 main 上 Engineering contracts 紅著，紅在 `test_held_articles_have_no_slug_and_no_translation`：清單裡的投稿被翻成譯文推上了 main。前兩拍交接寫的是翻譯機 `git pull` 後擋得住，實際上 23:58 起跑的 dispatcher 帶著舊程式一直跑到 08:28。我量到 53 份並準備撤檔時，mouhouse 的維護班已在 08:36 用 `6ecb9e6855` 撤掉 83 份（commit 記載翻譯機 08:28 重啟、已載入凍結清單），我沒有重做，只在本機覆驗：清單內譯文零筆，兩支相關測試通過。REFLEXES #67 補了第二例。
 
 CI 上那盞紅燈還會亮著：這支工作流只在程式路徑變動時跑，撤譯文不會觸發它。
 
@@ -22,7 +22,7 @@ CI 上那盞紅燈還會亮著：這支工作流只在程式路徑變動時跑�
 
 照 ARTICLE-INBOX 的 12-17 投稿清單接政治人物下兩篇，兩個子代各寫一份查核檔。張俊宏 119 個原子裡 29 個錯（24.4%），林洋港 84 個裡 24 個（28.6%），都超過 10% 退回門檻。改文前主 session 開原頁覆驗主要必修項（中研院年表、中央社大事記、聯合電子報、中英文維基、司法院紀念文）。
 
-張俊宏在世，只有維基撐的掏空自認、本人檢舉主張、自救會與記者會引語全部拿掉。民視與判刑段的腳註仍掛在不含這些內容的頁面上，這篇要整篇重寫。林洋港改了告別式日期、代理縣長年份、辭院長年份與幾處自相矛盾，刪掉查無出處的地方記憶段落。兩篇 `article-health` hard=0（文體 warn 二十多條沒處理），都留在暫不翻清單（`7e63d7c791`）。累計查了 5 篇，4 篇超過門檻，剩 140 篇。
+張俊宏在世，只有維基撐的掏空自認、本人檢舉主張、自救會與記者會引語拿掉。收官前覆核指出改掛的腳註沒逐一回原頁、判刑段還掛在不含全民電通的序文上，於是用中央社、風傳媒、今周刊、Newtalk 重寫判刑段（`25bb1fb919`），2006 起訴人數與撤銷假釋拿掉。仍只靠維基或沒來源的句子還有民視、地下電台、海基會、農民年金與黨產小組、獄中聲明與世界島等段，這篇要整篇重寫。林洋港改了告別式日期、代理縣長年份、辭院長年份與幾處自相矛盾，刪掉查無出處的地方記憶段落。兩篇 `article-health` hard=0（文體 warn 二十多條沒處理），都留在暫不翻清單（`7e63d7c791`）。累計查了 5 篇，4 篇超過門檻，剩 140 篇。
 
 順手把〈綠島監獄〉德、俄、印地語版「在綠島關了近九年」的舊錯改掉（`b12373eeba`）；英、西、法、日、韓、葡、越、阿、印尼語版的句子本來就對。
 
@@ -44,13 +44,14 @@ CI 上那盞紅燈還會亮著：這支工作流只在程式路徑變動時跑�
 - [x] ~~12 篇新 slug 有沒有產出、dispatcher 是否還活著（收件 `twmd-babel-nightly`）~~ retired：06:59 仍有批次進 main
 - [x] ~~〈綠島監獄〉譯本的舊錯（收件 `twmd-babel-nightly`）~~ retired by 本班 `b12373eeba`
 - [ ] pending（收件：rewrite 或 review-stock 席位）OBSERVER-QUEUE #147（已決）那批剩 140 篇查核
-- [ ] pending（收件：maintainer，動得了）開著的 aiwlulu、tboydar、aminzai PR 與 #2078；本班沒審，也沒看到維護班今天的收官紀錄
+- [ ] pending（收件：maintainer，動得了）開著的投稿 PR 與 #2078；本班沒審。維護班 08:58 起正在合併
 - ⏳ blocked（哲宇）翻譯機 `codex login`、OpenRouter 儲值
 - [ ] pending（收件：哲宇，期限 2026-12-22）mouhouse 跑 `python3 scripts/tools/routine-host/routine_host.py smoke`
 - ⏳ blocked（哲宇）公職人物 description 與 #2078（OBSERVER-QUEUE #139（已決））、#2463 revision 刪除（OBSERVER-QUEUE #141（已決））
 
 本班新增：
 
+- [ ] pending（收件：下一拍心跳）08:28 之後還沒有任何翻譯批次進 main。有批次後掃一次：清單 `knowledge/_slug-hold.json` 的 144 篇不得出現在各語言的 `translatedFrom`（`pytest tests/test_slug_gap_check.py` 會紅）；只改 `knowledge/` 的 commit 不會觸發 CI
 - [ ] pending（收件：rewrite 席位，動得了）`People/張俊宏.md` 整篇重寫，查核檔 `reports/research/2026-12/chang-chun-hung.md`
 - [ ] pending（收件：下一拍心跳）`bash scripts/tools/ci-main-health.sh` 看 Engineering contracts 是否在下一次程式 commit 後轉綠
 - [ ] pending（收件：哲宇，只有 app 裡能建）`twmd-review-stock` 排了週三 22:00 但排程器裡沒有，#2524 由此而來
@@ -65,7 +66,7 @@ CI 上那盞紅燈還會亮著：這支工作流只在程式路徑變動時跑�
 
 ---
 
-_v1.0 | 2026-12-18 08:57 +0800_
+_v1.1 | 2026-12-18 09:05 +0800_
 _session semiont-heartbeat：排程心跳收官_
 _誕生原因：健檢看到 main 的紅燈是暫不翻清單被翻出去_
 _核心洞察：擋住常駐進程的改動，要重啟才算數。_
