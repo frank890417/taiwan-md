@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T13:39:46+08:00",
-    "zhCommitHead": "06bb5e4f4f",
+    "lastUpdated": "2026-12-18T13:57:14+08:00",
+    "zhCommitHead": "7b8f12f235",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -84,18 +84,18 @@
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1182,
+        "fresh": 1183,
         "stale": 23,
         "metadata_stale": 95,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1219,
+        "fresh": 1220,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ru": {
@@ -129951,7 +129951,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 48003,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -219947,8 +219960,8 @@
           "sourceContentHash": "sha256:b631dff82babe572",
           "sourceBodyHash": "sha256:5e9e20f3b4030478",
           "translatedAt": "2026-12-18T08:29:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "7b8f12f2",
+          "translationLastModified": "2026-12-18T13:39:47+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 49546,
@@ -219989,7 +220002,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/miaoli-incident.md",
+          "translatedFrom": "History/苗栗事件.md",
+          "sourceCommitSha": "cfbfbe376e",
+          "sourceContentHash": "sha256:b631dff82babe572",
+          "sourceBodyHash": "sha256:5e9e20f3b4030478",
+          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 83499,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/miaoli-incident.md",
