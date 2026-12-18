@@ -1,10 +1,9 @@
 ---
-title: '韓国人在台湾：高雄韓僑学校からスマホ画面までの生活ネットワーク'
-description: '台湾における韓国人は、見られる influencer だけではありません。高雄の老舗コミュニティ、二言語教育、若者交流、留学生、そして家族が共に織り成す日常があります。'
+title: '韓国人の台湾生活：高雄韓国僑校からスマホ画面の生活ネットワークへ'
+description: '2013年、高雄韓国国際学校の午後クラスにはわずか20人の生徒しかおらず、子どもたちは午前中は台湾の小学校で授業を受け、午後は韓国語とサムルノリを学んでいました。2016年には高雄市に居留する韓国僑胞が402人、韓国人会の会員が120人いました。2024年には来台就学する韓国人学生が2,418人、渡韓する台湾人学生が2,150人となり、ハニャン大学が台湾の34大学と姉妹校提携を結んでいます。台韓ワーキングホリデー査証は2011年から実施され、申請年齢は18歳から34歳までです。近年は「胃酸人」「金針菇」などの台湾在住クリエイターたちによって、このコミュニティがより可視化されるようになりました。'
 date: 2026-08-21
 category: 'Society'
-tags:
-  ['台湾における韓国人', '韓国移民', '台韓交流', '高雄韓僑学校', '異文化生活']
+tags: ['台湾の韓国人', '韓国人移民', '台韓交流', '高雄韓国僑校', '異文化生活']
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -18,10 +17,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-19T11:59:02+08:00'
+translatedAt: '2026-12-18T11:20:26.166115+00:00'
 ---
 
 ![高雄の夜景。この都市は台湾の韓僨学校と地元の韓人会の重要な生活空間となっていました。](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)
