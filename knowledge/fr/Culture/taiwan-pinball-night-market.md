@@ -1,9 +1,9 @@
 ---
-title: "Flippers : De l'étal de saucisses à la mémoire mécanique"
-description: "Partant d'un flipper en bois placé près d'un stand de saucisses dans les années 1960, cet article retrace la manière dont les marchés de nuit taïwanais ont intégré nourriture, probabilité et sensibilité tactile dans une seule planche inclinée, tout en mettant en parallèle les tournants de la pinball occidentale : des soupçons de jeu d'argent aux innovations mécaniques, jusqu'à leur préservation muséale."
+title: 'Flipper : des stands de saucisses à la mémoire mécanique'
+description: "Dans les marchés nocturnes taïwanais des années 1960, une bille pouvait permettre d'échanger une saucisse, ou parfois seulement un « presque » ; le Musée d'histoire de Taïwan répertorie les flippers à levier comme des jeux datant d'après 1965. Côté occidental, la ville de New York a interdit les flippers en 1942, avant de lever l'interdiction en 1976 après une bataille juridique prouvant qu'il s'agissait d'un jeu de compétence ; en 1947, le modèle Humpty Dumpty de Gottlieb a introduit des volets, faisant passer la machine du statut de machine à sous à celui de jeu d'adresse. De 2019 à 2020, le National Science and Technology Museum a organisé l'exposition spéciale « SAY Night Market », plaçant le flipper aux côtés de la loterie et du jeu de divination Bei-Jiao pour discuter des probabilités."
 date: 2026-08-21
 category: 'Culture'
-tags: ['Flippers', 'Marchés de nuit', 'Jouets', 'Jeux']
+tags: ['flipper', 'marché nocturne', 'jouet', 'jeu']
 subcategory: '區域特色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留彈珠臺兼具技巧、機率與獎品交換的矛盾，不把它粉飾成單純無害的懷舊遊戲。'
 curation: 'incubating'
 translatedFrom: 'Culture/彈珠檯.md'
-sourceCommitSha: '9830f442a'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:4aad559049b3c7a7'
 sourceBodyHash: 'sha256:293b5ab02d696e13'
-translatedAt: '2026-09-11T08:00:38+08:00'
+translatedAt: '2026-12-18T15:40:24.778302+00:00'
 ---
 
 > **En 30 secondes** : Le flipper des marchés de nuit taïwanais, né dans les années 1960 comme un jeu en bois à côté des stands de saucisses, permettait d'échanger des billes contre de la nourriture ou des prix selon les trous. Il partage avec la pinball occidentale la planche inclinée et les rebonds, mais a emprunté une voie de vie différente. Le comprendre, c'est voir simultanément l'économie des vendeurs ambulants taïwanais, l'intuition probabiliste et une mémoire mécanique qui exige d'être entretenue par le toucher.

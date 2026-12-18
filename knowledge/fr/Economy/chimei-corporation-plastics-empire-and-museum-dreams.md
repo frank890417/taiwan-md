@@ -1,27 +1,27 @@
 ---
-title: "Chi Mei Corporation : l'empire de l'acrylique de Hsu Wen-long et le rêve du musée"
-description: "Partie d'une petite usine à Tainan (district de Rende) en 1960, Hsu Wen-long a consacré sa vie à bâtir le plus grand empire asiatique de résines ABS et a créé le musée Chi Mei pour rendre à la société. La preuve qu'une entreprise taïwanaise peut concilier succès commercial et engagement humaniste."
+title: "Chimei Corporation : Le royaume de l'acrylique et le rêve muséal de Hsu Wen-lung"
+description: "En 1960, Hsu Wen-lung, qui fabriquait initialement des moules en plastique, a fondé Chimei Corporation à Rende, Tainan, alors âgé de 34 ans, en commençant par la résine acrylique. Dans les années 1970, l'entreprise s'est lancée dans la résine ABS et figure aujourd'hui parmi les cinq plus grands fournisseurs mondiaux d'ABS, avec une part de marché d'environ 8 à 10 %. En 2024, sa capacité de production annuelle atteint 1 million de tonnes, avec plus de 2 000 types de produits et plus de 1 500 brevets déposés. Le groupe a fondé Chimei Electronics en 2002 et a fusionné avec Innolux Corporation en 2010. Hsu Wen-lung a investi NT$ 2 milliards pour créer le Musée Chimei, ouvert gratuitement en 2015 ; il s'est éteint le 27 février 2023 à l'âge de 94 ans."
 date: 2026-03-20
-author: 'Taiwan.md Contributors'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
-    'Economy',
+    'Économie',
     'Entreprise',
-    'Industrie chimie',
+    'Industrie chimique',
     'Matériaux polymères',
-    'Entreprise de Tainan',
+    'Entreprises de Tainan',
   ]
+subcategory: '企業列傳'
+author: 'Taiwan.md Contributors'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
-featured: false
 translatedFrom: 'Economy/台灣企業：奇美實業.md'
-sourceCommitSha: '18157ab5d'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:ae9b504389b6e4fd'
 sourceBodyHash: 'sha256:318b91e549ea3a09'
-translatedAt: '2026-05-15T15:39:40+08:00'
+translatedAt: '2026-12-18T16:17:43.290371+00:00'
 ---
 
 > **En 30 secondes :** Chi Mei Corporation a été fondée en 1960 par Hsu Wen-long. Partie d'une petite usine à Tainan (district de Rende), elle est devenue l'un des cinq plus grands fournisseurs mondiaux de résines ABS (en 2024), ses produits étant largement utilisés dans les industries automobile, électronique et électroménager. Hsu Wen-long a également fait don du musée Chi Mei, ouvert gratuitement au public en 2015, qui est l'un des plus grands musées polyvalents financés par un don privé à Taïwan.

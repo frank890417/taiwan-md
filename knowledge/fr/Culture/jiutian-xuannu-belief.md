@@ -1,30 +1,30 @@
 ---
-title: "Jiutian Xuannü : de conseillère militaire de l'Empereur Jaune à déesse tutélaire des jeunes troupes de temple à Taïwan"
-description: "Un directeur de troupe de temple sans diplôme supérieur, humilié pendant des années par les évaluateurs du ministère de la Culture, a mis 11 ans à décrocher un doctorat — uniquement pour prouver qu'apprendre la batterie à des décrocheurs scolaires est bien un art. Derrière lui se tient une déesse qui enseignait l'art de la guerre il y a quatre mille ans."
+title: "Jiutian Xuannü : de conseillère militaire de l'Empereur Jaune à la divinité protectrice des jeunes troupes de temple taïwanaises"
+description: "En 1995, Xu Zhenrong a fondé le groupe d'arts folkloriques Jiutian au temple de Jiutian Xuannü sur la montagne Dadu à Taichung, composé en grande partie d'élèves ayant abandonné l'école. Il lui a fallu 11 ans pour obtenir son doctorat. Au cours des trente dernières années, l'équipe a donné plus de 1 100 représentations dans plus de 100 villes sur cinq continents, se produisant notamment au Lincoln Center de New York en 2012. Le film de 2012 intitulé « Array » (Zhentou) s'est inspiré de l'histoire du groupe ; avec un budget de production inférieur à NT$40 millions, il a dépassé le milliard de dollars taïwanais au box-office en seulement 12 jours, pour atteindre finalement environ NT$320 millions. Le temple Chaofeng à Longjing, Taichung, dont la construction remonte à la première année du règne de Daoguang (1821), vénère Jiutian Xuannü à travers neuf statues de « Lianli Ma »."
 date: 2026-03-27
 category: 'Culture'
 tags:
   [
     'Jiutian Xuannü',
-    'troupes de temple',
-    'Nine Heaven Folk Arts Troupe',
-    'croyances populaires',
-    'culture des temples',
-    'Hsu Chen-jung',
+    'Zhentou',
+    "Groupe d'arts folkloriques Jiutian",
+    'Croyances populaires',
+    'Culture des temples',
+    'Xu Zhenrong',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-27
+lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/九天玄女信仰.md'
-readingTime: 12
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:1910ee0829efda65'
 sourceBodyHash: 'sha256:def52197e717a6f7'
-translatedAt: '2026-05-13T01:08:41Z'
-lastHumanReview: false
+translatedAt: '2026-12-18T16:11:25.885516+00:00'
 ---
 
 > **En 30 secondes :** Jiutian Xuannü est la conseillère militaire de la mythologie chinoise qui aida l'Empereur Jaune à vaincre Chiyou. Après avoir traversé le détroit pour Taïwan, elle est devenue la patronne des fabricants d'encens, remplaçante du dieu des amours, déesse porte-bonheur aux examens — une divinité polyvalente à tout faire. Mais le chapitre le plus touchant de son histoire à Taïwan, c'est celui d'un homme nommé Hsu Chen-jung, sur les collines de Dadu à Taichung, qui a utilisé son nom pour recueillir des jeunes abandonnés par l'école, a hissé les troupes de temple au rang d'art de scène jusqu'au Lincoln Center de New York, et a inspiré un film qui a rapporté 320 millions de dollars taïwanais au box-office.

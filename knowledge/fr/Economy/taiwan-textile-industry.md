@@ -1,17 +1,17 @@
 ---
-title: "L'industrie textile taïwanaise : des industries déclinantes aux champions cachés des vêtements techniques olympiques"
-description: "Comment un secteur traditionnel autrefois considéré comme « en déclin » a réussi, grâce au recyclage de bouteilles en plastique, de vieux filets de pêche et même à la capture des gaz d'usine, à fournir les tenues technologiques de pointe pour les équipes nationales lors des Jeux Olympiques de Paris 2024, illustrant ainsi la résilience de l'industrie manufacturière taïwanaise."
+title: "L'industrie textile taïwanaise : des industries déclinantes aux champions cachés des vêtements de performance olympiques"
+description: "L'industrie textile taïwanaise était le principal moteur de devises dans les années 1960, avant d'être étiquetée comme une « industrie déclinante » dans les années 1990 en raison de la pression sur les coûts. Grâce à une transformation technologique de 30 ans, elle fournit aujourd'hui plus de 70 % des tissus techniques sportifs mondiaux. Eclat (Eclat Textile) développe plus de 3 000 nouveaux types de tissus chaque année ; les tenues de l'équipe de Taipei chinois pour les Jeux Olympiques de Paris 2024 constituent la première tenue olympique au monde intégrant une technologie de capture du carbone ; et parmi les 48 équipes de la Coupe du Monde 2026, 23 utiliseront des fils taïwanais. Le taux de recyclage des bouteilles en PET à Taïwan atteint 95 %, bien que la stratégie de l'UE pour des textiles durables et circulaires pourrait mettre fin à la technologie « de la bouteille au vêtement » d'ici 2030."
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
     'industrie textile',
     'champion caché',
-    'Jeux olympiques',
+    'Jeux Olympiques',
     'économie circulaire',
     'Far Eastern New Century',
     'Eclat Textile',
-    'Ju Yang',
+    'Jiuhong',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-04T16:48:39.910332+00:00'
+translatedAt: '2026-12-18T16:23:05.781075+00:00'
 ---
 
 > Aperçu de 30 secondes : L'industrie textile de Taïwan était un moteur économique au XXe siècle, mais elle fut étiquetée comme une « industrie en déclin » dans les années 1990 sous la pression des coûts. Cependant, grâce à une transformation technologique de trois décennies, Taïwan fournit aujourd'hui plus de 70 % des tissus techniques pour le sport au monde entier[^1]. De la "confection à partir de gaz" pour l'équipe de Chine lors des JO de Paris 2024[^2] au fait que 23 des 48 équipes utiliseront du fil taïwanais lors des Jeux Mondiaux de 2026[^3], cette île redéfinit les normes de la mode durable mondiale grâce aux déchets et à la haute technologie.

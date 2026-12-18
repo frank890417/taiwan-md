@@ -1,15 +1,15 @@
 ---
-title: 'Chimei Industrial: Xu Wenlongs Königreich der Klarzähe und der Traum vom Museum'
-description: 'Von einem kleinen Betrieb in Ren’de, Tainan, im Jahr 1960 begann Xu Wenlong damit, das größte ABS-Materialreich Asiens aufzubauen, und gründete das Chimei Museum, um der Gesellschaft etwas zurückzugeben. Dies beweist, dass taiwanesische Unternehmen kommerziellen Erfolg und humanitäre Fürsorge vereinen können.'
+title: 'Chimei: Xu Wenlongs Acryl-Imperium und sein Museumstraum'
+description: 'Im Jahr 1960 gründete der damals 34-jährige Xu Wenlong, der ursprünglich Kunststoffformen herstellte, Chimei Industrial in Rende, Tainan, mit dem Fokus auf Acrylharz. In den 1970er Jahren stieg das Unternehmen in den Bereich ABS-Harz ein und zählt heute zu den fünf weltweit größten ABS-Lieferanten mit einem Marktanteil von etwa 8 bis 10 %. Im Jahr 2024 erreichte die jährliche Produktionskapazität 1 Million Tonnen mit über 2.000 Produktbezeichnungen und insgesamt mehr als 1.500 angemeldeten Patenten. Die Gruppe gründete 2002 Chimei Electronics und fusionierte 2010 mit Innolux Corporation. Xu Wenlong investierte NT$ 2 Milliarden in den Bau des Chimei Museum, das 2015 kostenlos geöffnet wurde; er verstarb am 27. Februar 2023 im Alter von 94 Jahren.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
     'Wirtschaft',
     'Unternehmen',
-    'Chemieindustrie',
-    'Hochleistungskunststoffe',
-    'Tainan-Unternehmen',
+    'Chemische Industrie',
+    'Polymere Materialien',
+    'Unternehmen aus Tainan',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：奇美實業.md'
-sourceCommitSha: '18157ab5d'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:ae9b504389b6e4fd'
 sourceBodyHash: 'sha256:318b91e549ea3a09'
-translatedAt: '2026-09-11T16:37:41+08:00'
+translatedAt: '2026-12-18T16:21:59.347527+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Chimei Industrial wurde 1960 von Xu Wenlong gegründet, angefangen bei einem kleinen Betrieb in Ren’de, Tainan, und ist heute zu einem der führenden Anbieter von ABS-Kunststoff weltweit gewachsen (Stand 2024). Die Produkte werden in der Automobilindustrie, Elektronik und Haushaltsgeräten eingesetzt. Xu Wenlong spendete auch das Chimei Museum, das 2015 kostenlos für die Öffentlichkeit geöffnet wurde und zu einem der größten privaten Museen Taiwans zählt.

@@ -1,6 +1,6 @@
 ---
-title: 'Nhà hát Quốc gia Đài Trung: "Hang Âm Thanh" của Toyo Ito và Cuộc Cách Mạng Kiến Trúc Tường Uốn Lượn Không Cột, Không Dầm'
-description: 'Nhà hát Quốc gia Đài Trung, được kiến trúc sư đoạt giải Nobel Toyo Ito thiết kế và mệnh danh là "tòa nhà khó xây nhất thế giới", đã tái định nghĩa lịch sử kiến trúc và tư duy thẩm mỹ hiện đại của Đài Loan bằng cấu trúc tường uốn lượn không cột, không dầm và triết lý hang động.'
+title: 'Nhà hát Quốc gia Đài Trung: "Vòm âm thanh" của Toyo Ito và cuộc cách mạng kiến trúc tường cong không cột không dầm'
+description: 'Năm 2005, đội ngũ của chủ nhân giải Pritzker Nhật Bản Toyo Ito đã giành chiến thắng trong cuộc thi thiết kế quốc tế với ý tưởng về một "vòm âm thanh" được cấu thành từ 58 bức tường cong hai chiều, hoàn toàn không sử dụng cột và dầm truyền thống. Công trình khởi công vào năm 2009, hoàn thành vào tháng 11 năm 2014 và chính thức mở cửa toàn bộ vào năm 2016; Nhà hát lớn có 2.007 chỗ ngồi và Nhà hát trung bình có 794 chỗ ngồi. Kiến trúc được đan xen bởi 58 bức tường cong hai chiều, được mệnh danh là một trong những công trình khó xây dựng nhất thế giới; từ năm 2026, cư dân đăng ký hộ khẩu tại Đài Trung có thể làm thẻ công dân NTT với giá 200 Đài tệ để được giảm giá 20%, công chúng có thể làm thẻ nhà hát với giá 350 Đài tệ để được giảm giá 10%.'
 date: 2026-08-17
 category: 'Art'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Nhà hát Quốc gia Đài Trung',
     'Toyo Ito',
     'Kiến trúc',
-    'Địa danh Đài Loan',
+    'Biểu tượng Đài Loan',
     'Nghệ thuật',
   ]
 subcategory: '建築'
@@ -23,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T15:54:44+08:00'
+translatedAt: '2026-12-18T16:44:13.233432+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Nhà hát Quốc gia Đài Trung tọa lạc tại khu tái phát triển Thất Kỳ, Đài Trung, được kiến trúc sư người Nhật đoạt giải Nobel Toyo Ito thiết kế. Hoàn thành vào năm 2014 và khai trương toàn bộ vào năm 2016, đây là tòa nhà đầu tiên trên thế giới sử dụng cấu trúc tường uốn lượn làm chủ thể chính, hoàn toàn không có cột và dầm, được truyền thông quốc tế ca ngợi là "kỳ tích trong lịch sử kiến trúc thế giới" và "tòa nhà khó xây nhất toàn cầu". Cốt lõi của công trình này không chỉ nằm ở vẻ ngoài tiên tiến mà còn thách thức giáo điều hộp vuông vức của chủ nghĩa hiện đại thông qua khái niệm "Hang Âm Thanh" và lỗ thở, định nghĩa lại cách đối thoại giữa con người, tự nhiên và không gian nghệ thuật công cộng.

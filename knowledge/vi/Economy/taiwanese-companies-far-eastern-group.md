@@ -1,15 +1,15 @@
 ---
-title: 'Tập đoàn Đông Viễn: Từ nhà máy dệt ở Thượng Hải đến đế chế kinh doanh đa dạng lớn nhất Đài Loan'
-description: 'Làm thế nào một nhà máy dệt nhỏ ở Thượng Hải 87 năm trước lại biến thành tập đoàn kinh doanh bao quát 10 ngành, tài sản vượt 3 nghìn tỷ đồng Đài Loan? Lịch sử phát triển của Tập đoàn Đông Viễn chứng kiến toàn bộ quỹ đạo từ vinh quang đến rủi ro chính trị của các doanh nhân Đài Loan'
+title: 'Tập đoàn Far Eastern: Từ xưởng dệt Thượng Hải đến đế chế kinh doanh đa dạng nhất Đài Loan'
+description: 'Năm 1937, ở tuổi 24, Từ Hữu Tường đã thành lập cửa hàng lương thực Đồng Mậu tại Thượng Hải; năm 1945 thành lập Xưởng dệt Far Eastern; năm 1949 tháo dỡ máy móc thiết bị vận chuyển sang Đài Loan để tái thiết và thành lập Công ty Dệt may Far Eastern vào năm 1953. Tập đoàn lần lượt thành lập Xi măng Á Châu vào năm 1957, khai trương Trung tâm thương mại Far Eastern vào năm 1967, sáng lập Đại học Nguyên Trí vào năm 1989 và thành lập Viễn Truyền Telecom (Far EasTone) vào năm 1996; năm 1993 Từ Húc Đông tiếp quản vị trí kế nhiệm. Vào tháng 11 năm 2021, tập đoàn đã bị Trung Quốc đại lục phạt nặng 474 triệu Nhân dân tệ (khoảng NT$2,06 tỷ). Tính đến cuối năm 2024, tổng tài sản đạt 3 nghìn 410 tỷ 400 triệu Đài tệ với mười công ty niêm yết trực thuộc.'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     'Doanh nghiệp',
     'Tập đoàn',
-    'Kinh doanh đa dạng',
-    'Ngành dệt',
-    'Doanh nhân Đài Loan',
+    'Kinh doanh đa ngành',
+    'Ngành dệt may',
+    'Thương nhân Đài Loan',
     'Rủi ro chính trị',
   ]
 subcategory: '企業列傳'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：遠東集團.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: '2026-11-18T19:40:14.569219+00:00'
+translatedAt: '2026-12-18T15:52:10.787575+00:00'
 ---
 
 Tháng 11 năm 2021, một tin tức rung chuyển giới kinh doanh Đài Loan truyền đi: Tập đoàn Đông Viễn bị chính phủ Trung Quốc phạt 474 triệu nhân dân tệ (khoảng 206 tỷ đồng Đài Loan), lý do là "vi phạm pháp luật về bảo vệ môi trường, sử dụng đất đai, sức khoẻ nghề nghiệp của công nhân". Nhưng tất cả mọi người đều hiểu, đây không phải là một vấn đề pháp luật đơn thuần.

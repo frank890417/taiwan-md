@@ -1,15 +1,16 @@
 ---
-title: 'Cinquante ans, comment écrire Taïwan pour le monde : du *Cahier de Taïwan* à la revue en ligne numérique'
-description: "Depuis sa création en 1976, en passant par les changements de nom et la publication translingue, jusqu'aux bases de données numériques et aux sites multilingues, la revue *Taïwan Panorama* continue d'expliquer Taïwan au monde à travers des images, des reportages et des traductions, tout en préservant les archives pour une réflexion intérieure sur l'époque."
+title: 'Un demi-siècle, comment présenter Taïwan au monde : de « Guanghua Pictorial » à Taiwan Panorama en ligne'
+description: "En 1976, le ministère des Affaires étrangères a fondé « Guanghua Pictorial », rebaptisé « Guanghua » en 1978, puis devenu officiellement « Taiwan Panorama » en 2006. Axée sur une édition papier bilingue chinois-anglais, elle a lancé sa première collection « Face aux figures contemporaines » en 1984, et a ajouté des bimestriels numériques en indonésien, thaï et vietnamien en décembre 2015. Le magazine est diffusé dans plus de cent pays, et ses trois cents numéros, représentant des dizaines de millions de mots, ont été compilés dans la base de données numérique « Treasures of Taiwan ». 2026 marque le 50e anniversaire de sa création ; les autorités retracent un demi-siècle de reportages à l'étranger à travers une rétrospective de photos d'époque et des perspectives sur la transformation numérique."
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
-    'about',
-    'Taïwan Panorama',
-    'revue',
+    'à propos',
+    'Taiwan Panorama',
+    'Taiwan Panorama',
+    'magazine',
     'édition',
-    'numérisation',
+    'transformation numérique',
     'diffusion culturelle',
     'histoires de Taïwan',
   ]
@@ -27,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-08T15:54:42+08:00'
+translatedAt: '2026-12-18T16:26:55.412009+00:00'
 ---
 
 # Cinquante ans, comment écrire Taïwan pour le monde : du _Cahier de Taïwan_ à la revue en ligne numérique

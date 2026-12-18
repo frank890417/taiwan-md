@@ -1,17 +1,17 @@
 ---
-title: 'Shopping Design: Das Magazin, das Sie zum Unterscheiden bringt – und sich selbst unterscheidet'
-description: '„Shopping Design“, gegründet 2006 mit der ersten Ausgabe über Weiß, hat in zwanzig Jahren die Gestaltung vom Fachbegriff im Ausstellungsbereich zu einem alltäglichen Verb beim Einkaufen gemacht. Es lehrte Taiwan nicht nur das „Unterscheiden“ als Fähigkeit – sondern es erweiterte diese Fähigkeit auf jährliche Top-100-Listen, Quartalszeitschriften und Design-Festivals, bis hin zur Lizenz des Mutterkonzerns für „Magazinpublikation + Werbedienstleistungen“. Und so ist das Magazin, das Ihnen lehrt zu unterscheiden, am Ende selbst der Gegenstand Ihrer Unterscheidung.'
+title: 'Shopping Design: Ein Magazin über Einkaufsdesign, das Sie am Ende lehrt, sich selbst zu unterscheiden'
+description: 'Das im Dezember 2006 gegründete „Shopping Design“ begann mit einem weißen Sonderheft und transformierte Design von einem Fachbegriff für Ausstellungen in die alltägliche Fähigkeit des Shoppens, der Auswahl von Objekten und dem Erkunden von Städten. In den letzten zwanzig Jahren wandelte es sich von einer Monats- zu einer Quartalszeitschrift und entwickelte Formate wie die „Taiwan Design BEST100“-Jahresliste, Design-Treffen, das Style Economy Institute und das DesignBIZ Fest. Das Mutterunternehmen Jusi Media umfasst sowohl den Zeitschriftenverlag als auch Werbedienstleistungen. Im April 2026 erscheint die 156. Printausgabe – ein Magazin, das die Leser lehrt, zu unterscheiden, und gleichzeitig die Frage nach der eigenen Unterscheidungsfähigkeit an sie zurückgibt.'
 date: 2026-07-13
 category: 'Culture'
 tags:
   [
     'Design',
     'Shopping Design',
-    'Designeinkaufsmagazin',
-    'Huang Wei-rong',
-    'Li Hui-ching',
+    'Einkaufsdesign-Magazin',
+    'Huang Wei-jung',
+    'Li Hui-chen',
     'Lifestyle-Medien',
-    'CJS Media Group',
+    'Jusi Media Group',
     'Medienkompetenz',
   ]
 subcategory: '設計與媒體'
@@ -35,10 +35,10 @@ relatedDiary: ['2026-07-13-214351-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/Shopping Design.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:ad45b627d00f528f'
 sourceBodyHash: 'sha256:da4269ea46f7ec77'
-translatedAt: '2026-09-21T00:58:38+08:00'
+translatedAt: '2026-12-18T16:27:45.242540+00:00'
 ---
 
 > **30-Sekunden-Überblick:** „Shopping Design“ (das Designeinkaufsmagazin) wurde 2006 gegründet und hat in zwanzig Jahren die „Gestaltung“ von einem Fachbegriff auf Messen zu einem alltäglichen Verb beim Einkaufen, dem Auswählen und der Betrachtung einer Stadt gemacht. Was es Taiwan wirklich lehrte, ist, dass das „Unterscheiden“ trainiert werden kann: man erkennt den Unterschied zwischen diesem Weiß und jenem Weiß und kann erklären, warum dieser Wert ist. Die Aktion des „Für Sie Unterscheidens“ wurde immer größer – von einem Magazin zu jährlichen Top-100-Listen, Quartalszeitschriften und Design-Festivals; sie wurde auch auf die Lizenz des Mutterkonzerns ausgeweitet, die sowohl für Magazinpublikation als auch für Werbedienstleistungen ausgestellt ist. Und so ist das Magazin, das Ihnen lehrt zu unterscheiden, am Ende selbst der Gegenstand Ihrer Unterscheidung.

@@ -1,17 +1,17 @@
 ---
-title: 'Equipe nacional de máscaras: 40 dias para conectar 92 linhas de produção e como a indústria fez Taiwan mudar de marcha durante a crise'
-description: 'Durante a escassez de máscaras em 2020, Taiwan conectou máquinas-ferramenta, têxteis, o exército e o governo em uma única cadeia de suprimentos, completando 92 linhas de produção em 40 dias. O que realmente vale a pena lembrar é essa capacidade de manufatura normalmente dispersa, mas que pode colaborar em tempos de crise.'
+title: 'Equipe Nacional de Máscaras: 92 linhas de produção conectadas em 40 dias, como a manufatura de Taiwan mudou de marcha na crise'
+description: 'Em janeiro de 2020, Taiwan só podia produzir cerca de 1,88 milhão de máscaras médicas e cirúrgicas por dia; a partir de 31 de janeiro, o centro de comando requisitou as máscaras relevantes, e a indústria de máquinas-ferramenta e as fábricas de máscaras, com a mobilização de cerca de 100 técnicos por seis semanas, concluíram 92 novas linhas de produção em 40 dias, elevando a capacidade diária de cerca de 2,71 milhões de peças para quase 20 milhões no final de maio. As 92 linhas de produção estavam distribuídas entre 15 empresas, mobilizando mais de 3.200 pessoas; em 26 de abril, a produção diária já atingia 16 milhões de peças, um aumento de cerca de 8,5 vezes em três meses. A partir de 1º de junho, passou-se a requisitar 8 milhões de peças por dia, liberando o restante para venda doméstica ou exportação.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
-    'Equipe nacional de máscaras',
-    'máquinas-ferramenta',
-    'manufatura de precisão',
+    'Equipe Nacional de Máscaras',
+    'Máquinas-Ferramenta',
+    'Fabricação de Precisão',
     'COVID-19',
-    'política industrial',
-    'cooperação internacional',
-    'diplomacia de máscaras',
+    'Política Industrial',
+    'Cooperação Internacional',
+    'Diplomacia das Máscaras',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-23T09:26:35+08:00'
+translatedAt: '2026-12-18T16:30:49.122276+00:00'
 ---
 
 > **30 segundos de visão geral:** Em janeiro de 2020, Taiwan podia produzir apenas cerca de 1,88 milhão de máscaras cirúrgicas e médicas por dia. O Centro de Comando de Epidemias da Administração Nacional de Saúde Pública começou a requisitar máscaras em 31 de janeiro, e as indústrias de máquinas-ferramenta e máscaras concluíram 92 novas linhas de produção em 40 dias, aumentando a capacidade diária de cerca de 2,71 milhões para quase 20 milhões no final de maio. [^1] [^2] [^3]
