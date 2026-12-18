@@ -1,16 +1,16 @@
 ---
-title: 'PTT: a praça pública mais teimosa de Taiwan'
-description: 'Um BBS criado em 1995 num dormitório, que trinta anos depois ainda opera com uma interface puramente textual, mas que moldou profundamente a linguagem da internet, o debate político e a memória coletiva de Taiwan.'
+title: 'PTT PTT: A praça pública mais resiliente de Taiwan'
+description: 'Uma praça pública que nasceu nos dormitórios. Em 1995, Du Yi-chin utilizou um computador 486 no dormitório masculino nº 8 para fundar o PTT. Com trinta anos de autonomia estudantil, caráter não lucrativo e sem anúncios, acumulou mais de 1,5 milhão de contas registradas e vinte mil fóruns (boards). Implementou o sistema de votação por nomeação antes mesmo do mecanismo do Reddit e tornou-se o centro de informação e mobilização do Movimento de Estudantes do Girassol em 2014. Termos como "Xiangmin" (habitante local/usuário) e "Dai Feng Xiang" (guiar a opinião pública) infiltraram-se na linguagem cotidiana de Taiwan, servindo como fonte de pautas para jornalistas. Em 2018, devido ao envolvimento de contas falsas em notícias falsas, a análise de novas contas foi suspensa, o que equivaleu a fechar as portas para a geração mais jovem; com a ascensão do Threads, a primeira reação ao "observar a tendência" já mudou de lugar.'
 date: 2026-03-21
 category: 'Technology'
 tags:
   [
     'PTT',
     'BBS',
-    'cultura da internet',
-    'aldeões',
-    'democracia digital',
-    'mídias sociais',
+    'Cultura da Internet',
+    'Xiangmin',
+    'Democracia Digital',
+    'Mídias Sociais',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T17:14:51.098070+00:00'
+translatedAt: '2026-12-18T20:17:57.655778+00:00'
 ---
 
 # PTT 批踢踢: a praça pública mais teimosa de Taiwan

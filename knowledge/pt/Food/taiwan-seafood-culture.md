@@ -1,6 +1,6 @@
 ---
 title: 'Cultura de Frutos do Mar em Taiwan'
-description: 'Dos portos pesqueiros aos pratos típicos como a omelete de ostra, explore a rica tradição gastronômica de uma ilha cercada pelo mar.'
+description: 'A mesa desta ilha cercada por mar oferece sabores que vão desde o leilão gestual nos mercados de peixe ao amanhecer até a ostra frita (Oa-a-chien) nas chapas das feiras noturnas, seguindo uma cadeia curta do "porto ao prato". O oeste de Taiwan cultiva ostras há centenas de anos, com Budai, Anping e Taixi sendo as principais regiões produtoras. A temporada de atum-rabilho em Donggang ocorre anualmente de maio a julho, onde um único exemplar de centenas de quilos pode atingir o valor de dezenas de milhares de NT$. Nos restaurantes de frutos do mar, os aquários garantem que os produtos sejam preparados na hora; lulas pequenas e lulas transparentes são iguarias populares e acessíveis, enquanto o cultivo de garoupas é voltado para a exportação para Hong Kong e China continental. Esta filosofia culinária centrada no frescor também enfrenta o desafio da sustentabilidade dos recursos marinhos.'
 date: 2026-03-20
 category: 'Food'
 tags:
@@ -8,7 +8,7 @@ tags:
     'frutos do mar',
     'porto pesqueiro',
     'cultura insular',
-    'omelete de ostra',
+    'ostra frita',
     'culinária de frutos do mar',
   ]
 subcategory: '食材與調味'
@@ -17,7 +17,7 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: 'Mercado de Peixes Turístico de Kanziding, Keelung'
+imageAlt: 'Mercado de Peixe Turístico de Kanziding, em Keelung'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -25,10 +25,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:44+08:00'
+translatedAt: '2026-12-18T19:27:31.976142+00:00'
 ---
 
 # Cultura de Frutos do Mar em Taiwan

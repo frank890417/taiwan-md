@@ -1,26 +1,26 @@
 ---
-title: 'Pão e bolos em Taiwan'
-description: 'Do campeão mundial de Wu Bao-chun ao expandão internacional da 85°C, explorando o encanto único do pão taiwanês'
+title: 'Pães e Panificação em Taiwan'
+description: 'De campeões mundiais a redes multinacionais, a panificação em Taiwan possui conquistas tanto no âmbito técnico quanto comercial: em 2010, Wu Pao-chun conquistou o título na categoria de pães europeus no World Bread Master Championship com o seu "Arroz Fermentado e Lichia"; a equipe de Taiwan venceu o World Bread Competition consecutivamente em 2015 e 2017, e em 2022 conquistou pela primeira vez o título mundial por equipes. A rede 85°C expandiu-se da sua primeira loja no condado de Taipei em 2004 para a Austrália, Xangai e Irvine, nos EUA. A estética taiwanesa "sem limites" dos pães com cebolinha e pão com carne desfiada (rousong) complementa, em vez de excluir, a tendência europeia que busca a pureza. Com técnicas originadas da Europa, América e Japão, a panificação taiwanesa evoluiu do lado da produção para o fortalecimento das marcas.'
 date: 2026-03-19
 category: 'Food'
-tags: ['pão', 'bolos', 'Wu Bao-chun', 'pão taiwanês', '85°C']
+tags: ['pão', 'panificação', 'Wu Pao-chun', 'pão ao estilo taiwanês', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: 'Tartlet de abacaxi de Taiwan'
+imageAlt: 'Bolo de abacaxi taiwanês'
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-18T19:08:35.131328+00:00'
 ---
 
 # Pão e bolos em Taiwan
