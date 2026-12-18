@@ -1,6 +1,6 @@
 ---
 title: 'Tsai Jui-yueh: de una celda en la isla Verde a un estudio de danza que el fuego no pudo borrar'
-description: 'Nacida en Tainan en 1921, Tsai Jui-yueh viajó a Japón a los 16 años para estudiar danza. En 1949 fue encarcelada por la persecución política contra su esposo Lei Shih-yu, y al salir de prisión siguió enseñando danza en la calle Zhongshan Norte. Dejó algo más que una técnica de baile: un estudio de danza que fue rescatado, incendiado y que hoy sigue en ensayo, además de la pregunta de cómo Taiwán conserva la memoria de sus víctimas políticas.'
+description: 'Tsai Jui-yueh coreografió Canción de la India en el barco de regreso a Taiwán en 1946. Pasó tres años presa en la isla Verde y volvió a enseñar danza en 1953. En 1994 se salvó su estudio de la demolición. En 1999, días después de que la ciudad lo declarara monumento, un incendio lo arrasó. «Fue como si hubiera perdido a una hija», dijo.'
 date: 2026-08-19
 category: 'People'
 tags:
@@ -24,15 +24,15 @@ rationale:
 readingTime: 9
 curation: incubating
 translatedFrom: 'People/蔡瑞月.md'
-sourceCommitSha: 'c462122e6'
-sourceContentHash: 'sha256:f91b55938ef411f1'
-sourceBodyHash: 'sha256:6b90253634145c2e'
-translatedAt: '2026-09-14T05:41:07+08:00'
+sourceCommitSha: 'e7e1bb573'
+sourceContentHash: 'sha256:2a7899aa5fbe66f0'
+sourceBodyHash: 'sha256:7f9bd688d1a76989'
+translatedAt: '2026-12-17T17:39:04+08:00'
 ---
 
 # Tsai Jui-yueh: de una celda en la isla Verde a un estudio de danza que el fuego no pudo borrar
 
-> **Panorama en 30 segundos**: Tsai Jui-yueh viajó de Tainan a Japón para estudiar danza. Al regresar a Taiwán fue encarcelada durante el Terror Blanco, y al salir de prisión siguió enseñando en la calle Zhongshan Norte. Su estudio de danza sobrevivió a una amenaza de demolición y a un incendio; hoy es a la vez un espacio de danza contemporánea y un lugar donde Taiwán conserva la memoria de sus víctimas políticas.
+> **Panorama en 30 segundos**: Tsai Jui-yueh dejó Tainan para estudiar danza en Japón. De regreso en Taiwán, fue encarcelada durante el Terror Blanco. Al recuperar la libertad, volvió a enseñar en la calle Zhongshan Norte de Taipéi. Su estudio se salvó de la demolición y, años después, sufrió un incendio. Hoy es un espacio para la danza moderna y para la memoria de las víctimas de la persecución política en Taiwán.
 
 En 1946, a los 25 años, Tsai Jui-yueh regresó a Taiwán en barco desde Japón, y durante la travesía coreografió _Canción de la India_. En 1949, su esposo, el poeta Lei Shih-yu, fue arrestado por el gobierno y deportado; unos meses después, ella también se convirtió en presa política y fue enviada a la isla Verde. Tras salir de prisión en 1953, volvió a abrir una escuela de danza, que finalmente instaló en un dormitorio de madera de estilo japonés en la calle Zhongshan Norte, en Taipéi.[^1] [^2] [^3]
 
@@ -46,7 +46,7 @@ Este camino no se parece al currículum que se esperaría de una bailarina. No s
 
 ## Una carta sin dirección
 
-Tsai Jui-yueh nació en Tainan en 1921. En la secundaria, vio en el teatro Kyūkoza de Tainan una presentación del bailarín japonés Baku Ishii, y a partir de entonces empezó a pensar que la danza podía ser el trabajo de toda su vida. Más tarde envió una carta a Japón para buscar un maestro. Esa carta ni siquiera llevaba dirección, pero gracias a la fama de Baku Ishii terminó llegando a sus manos. A los 16 años, dejó Tainan para entrar en la escuela de danza de Baku Ishii, y después estudió también con Midori Ishii.[^9]
+Tsai Jui-yueh nació en Tainan en 1921. En la secundaria, vio en el teatro Miyako-za de Tainan una presentación del bailarín japonés Baku Ishii, y a partir de entonces empezó a pensar que la danza podía ser el trabajo de toda su vida. Más tarde envió una carta a Japón para buscar un maestro. Esa carta ni siquiera llevaba dirección, pero gracias a la fama de Baku Ishii terminó llegando a sus manos. A los 16 años, dejó Tainan para entrar en la escuela de danza de Baku Ishii, y después estudió también con Midori Ishii.[^9]
 
 Este punto de partida es pequeño. Una adolescente en una ciudad colonial vio una función, escribió una carta, esperó una respuesta y luego convenció a su familia de dejarla salir del país. La historiografía posterior de la danza taiwanesa suele resumirla como "pionera", pero esa palabra termina aplanando el riesgo que asumió en su momento. Ella no estaba parada frente a un camino ya pavimentado: estaba, en un lugar sin camino previo, dando el primer paso con sus propios pies.
 
@@ -70,9 +70,7 @@ El valor de este edificio no proviene solo de quién vivió allí. Los archivos 
 
 ![Fachada del edificio del Instituto de Danza Tsai Jui-yueh](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)[^13]
 
-_Figura 2: Fachada del edificio del Instituto de Danza Tsai Jui-yueh. Fotografía: Lin Kao-chih, bajo licencia CC BY-SA 4.0. Enlace directo a la imagen original: [archivo original en Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Licencia y ficha del archivo: página del archivo en Wikimedia Commons. Sin modificaciones._
-
-[Página del archivo en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg)
+_Figura 2: Fachada del edificio del Instituto de Danza Tsai Jui-yueh._ Fotografía: Lin Kao-chih, bajo licencia CC BY-SA 4.0. Enlace directo a la imagen original: [archivo original en Wikimedia Commons](https://upload.wikimedia.org/wikipedia/commons/f/f3/%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Licencia y ficha del archivo: [página del archivo en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E8%94%A1%E7%91%9E%E6%9C%88%28%E8%88%9E%E8%B9%88%E7%A0%94%E7%A9%B6%E7%A4%BE%29_0432.jpg). Sin modificaciones.
 
 Los materiales conservados por el Archivo Nacional muestran que esta aula no era solo un cálido salón artístico y literario. Figuras como Huang Rong-can, Chin Tzu-hao y Lan Yin-ding solían frecuentar el lugar, donde se hablaba de literatura, de lengua y de cómo la danza podía crecer en Taiwán.[^4] Pero ese mismo contexto documental también muestra que las actividades artísticas estuvieron siempre bajo la mirada de los organismos policiales. En 1949, la compañía de canto y danza de Tsai Jui-yueh fue incluida entre los objetos de "vigilancia de elementos sospechosos" por el contenido de sus presentaciones. Documentos de la Dirección de Policía llegaron incluso a interpretar pasajes escénicos como capaces de provocar "nostalgia y fatiga de guerra" y "sospecha de propaganda a favor de bandidos comunistas".[^5]
 
