@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T19:37:09+08:00",
-    "zhCommitHead": "f59df4d4c9",
+    "lastUpdated": "2026-12-18T19:47:36+08:00",
+    "zhCommitHead": "49a21ff82f",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,26 +76,26 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1238,
+        "fresh": 1239,
         "stale": 4,
         "metadata_stale": 68,
-        "missing": 145,
+        "missing": 144,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1190,
+        "fresh": 1191,
         "stale": 23,
-        "metadata_stale": 95,
+        "metadata_stale": 94,
         "missing": 147,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 7,
         "metadata_stale": 76,
-        "missing": 145,
+        "missing": 144,
         "orphan": 0
       },
       "ru": {
@@ -10114,8 +10114,8 @@
           "sourceContentHash": "sha256:d25d9026ab841b3f",
           "sourceBodyHash": "sha256:ebbc94611dc1b8f9",
           "translatedAt": "2026-12-18T10:37:00.203975+00:00",
-          "translationLastCommit": "885cfbcf",
-          "translationLastModified": "2026-11-20T10:18:37+08:00",
+          "translationLastCommit": "49a21ff8",
+          "translationLastModified": "2026-12-18T19:37:09+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 49476,
@@ -114233,13 +114233,39 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34756,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 41899,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -126160,12 +126186,12 @@
           "sourceCommitSha": "6bca1263da",
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
-          "translatedAt": "2026-12-17T04:57:37+08:00",
+          "translatedAt": "2026-12-18T08:28:52+08:00",
           "translationLastCommit": "bfdc790b",
           "translationLastModified": "2026-12-17T06:30:30+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 22582,
+          "bytes": 21268,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -210996,8 +211022,8 @@
           "sourceContentHash": "sha256:5e692c36a081bbea",
           "sourceBodyHash": "sha256:82f48353c7b49d9a",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "49a21ff8",
+          "translationLastModified": "2026-12-18T19:37:09+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 44079,
@@ -251741,20 +251767,18 @@
         "hi": {
           "path": "hi/Culture/seediq-bale.md",
           "translatedFrom": "Culture/賽德克巴萊.md",
-          "sourceCommitSha": "a82e50e308",
-          "sourceContentHash": "sha256:8a4626e3ff4143a0",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
-          "translatedAt": "2026-12-14T09:24:26+08:00",
+          "translatedAt": "2026-12-18T11:37:36.026777+00:00",
           "translationLastCommit": "79ea4004",
           "translationLastModified": "2026-12-14T11:17:13+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 65082,
+          "bytes": 65392,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/seediq-bale.md",
@@ -251763,8 +251787,8 @@
           "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-18T10:06:13.205834+00:00",
-          "translationLastCommit": "e173751e",
-          "translationLastModified": "2026-12-16T01:48:00+08:00",
+          "translationLastCommit": "49a21ff8",
+          "translationLastModified": "2026-12-18T19:37:09+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 44468,
