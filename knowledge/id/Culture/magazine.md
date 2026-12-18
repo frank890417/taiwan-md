@@ -1,6 +1,6 @@
 ---
-title: 'Majalah Taiwan: Dari 《Ziyou Zhongguo (自由中國)》 ke 《Qiaolian Zhi (巧連智)》, Sejarah Membaca di Mana Halaman Dibalik Satu per Satu, Lalu Layar Diswipe'
-description: 'Pada 1960, Lei Zhen (雷震) dipenjara sepuluh tahun karena 《Ziyou Zhongguo (自由中國)》; pada 2024, 《Qiaolian Zhi (巧連智)》 yang telah menemani 1,83 juta keluarga selama 35 tahun menghentikan langganan cetak; pada 2025, 《Duzhe Wenzhai (讀者文摘)》 versi bahasa Tionghoa mati setelah 60 tahun terbit. Pembaca Taiwan yang dulu membalik halaman, kini menyentuh layar halaman demi halaman.'
+title: 'Majalah Taiwan: Dari Free China hingga Qiaolianzhi, Sejarah Membaca yang Dibalik Lembarannya dan Kini Hanya Digeser Layarnya'
+description: "Pada 4 September 1960, Lei Chen dijatuhi hukuman sepuluh tahun karena majalah Free China; pada Agustus 1979, majalah Formosa didirikan dan jumlah sirkulasinya dengan cepat melonjak hingga delapan puluh ribu eksemplar. Pada Juni 1981, majalah Common Wealth Magazine diluncurkan, di mana pendirinya, Yin Yun-peng, saat itu merupakan koresponden Wall Street Journal di Taiwan; pada 31 Mei 2001, versi Taiwan dari Next Magazine resmi beredar, sebelum akhirnya berhenti mencetak edisi cetak pada 4 April 2018. Pada Januari 2024, majalah bulanan Qiaolianzhi mengumumkan penghentian langganan cetak, mengakhiri masa bakti selama 35 tahun sejak didirikan pada 1989 yang telah menemani 1,83 juta keluarga; pada Juli 2025, edisi bahasa Mandarin Reader's Digest berhenti terbit setelah 60 tahun berdiri."
 date: 2026-05-11
 category: 'Culture'
 tags:
@@ -8,13 +8,13 @@ tags:
     'Majalah Taiwan',
     'Sejarah Media',
     'Transformasi Digital',
-    'Ziyou Zhongguo',
-    'Meilidao',
-    'Tianxia Zazhi',
-    'Yi Zhoukan',
-    'Duzhe Wenzhai',
-    'Qiaolian Zhi',
-    'Gerakan Dangwai',
+    'Free China',
+    'Formosa',
+    'Common Wealth Magazine',
+    'Next Magazine',
+    "Reader's Digest",
+    'Qiaolianzhi',
+    'Gerakan Non-Partai',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-07-27T04:27:38+08:00'
+translatedAt: '2026-12-18T15:28:42.360996+00:00'
 ---
 
 # Majalah Taiwan: Dari 《Ziyou Zhongguo (自由中國)》 ke 《Qiaolian Zhi (巧連智)》, Sejarah Membaca di Mana Halaman Dibalik Satu per Satu, Lalu Layar Diswipe

@@ -1,9 +1,9 @@
 ---
-title: 'Meja Pinball: Dari Kaki Lima Sosis ke Memori Mekanis'
-description: 'Melacak meja pinball kayu di samping kaki lima sosis pada 1960-an, bagaimana pasar malam Taiwan memasukkan makanan, probabilitas, dan sentuhan ke dalam satu papan miring, serta membandingkannya dengan perjalanan pinball Eropa-Amerika dari kecurigaan judi, inovasi mekanis, hingga preservasi museum.'
+title: 'Mesin Pinball: Dari Kedai Sosis hingga Memori Mekanis'
+description: 'Di pasar malam Taiwan tahun 1960-an, satu kelereng bisa ditukar dengan sebatang sosis, atau mungkin hanya menghasilkan satu kali kegagalan yang "nyaris menang"; Museum Sejarah Taiwan menandai mesin pinball tipe tuas sebagai perangkat permainan setelah tahun 1965. Di Barat, Kota New York melarang mesin pinball pada tahun 1942, dan baru mencabut larangan tersebut pada tahun 1976 setelah pertempuran hukum yang membuktikan bahwa pinball adalah permainan keterampilan; Pada tahun 1947, Humpty Dumpty dari Gottlieb memperkenalkan penghalang (bumper), mengubahnya dari mesin judi menjadi permainan keterampilan. Antara tahun 2019 hingga 2020, National Science and Technology Museum mengadakan pameran khusus "SAY Night Market", yang membahas probabilitas dengan menyandingkan mesin pinball bersama lotre dan melempar blok ramalan (jiaobei).'
 date: 2026-08-21
 category: 'Culture'
-tags: ['Meja pinball', 'pasar malam', 'mainan', 'permainan']
+tags: ['mesin pinball', 'pasar malam', 'mainan', 'permainan']
 subcategory: '區域特色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留彈珠臺兼具技巧、機率與獎品交換的矛盾，不把它粉飾成單純無害的懷舊遊戲。'
 curation: 'incubating'
 translatedFrom: 'Culture/彈珠檯.md'
-sourceCommitSha: '9830f442a'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:4aad559049b3c7a7'
 sourceBodyHash: 'sha256:293b5ab02d696e13'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-12-18T15:40:53.667050+00:00'
 ---
 
 > **Ringkasan 30 detik**: Meja pinball pasar malam Taiwan, bermula dari permainan kayu di samping kaki lima sosis pada 1960-an, memungkinkan bola pinball ditukar dengan makanan atau hadiah berdasarkan lubang yang tercapai. Ia berbagi bidang miring dan pantulan dengan pinball Eropa-Amerika, namun meniti jalur kehidupan yang berbeda. Memahaminya berarti sekaligus melihat ekonomi pedagang kaki lima Taiwan, intuisi probabilitas, dan semacam memori mekanis yang harus dijaga lewat sentuhan tangan.

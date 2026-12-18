@@ -1,6 +1,6 @@
 ---
-title: 'Kesehatan Masyarakat dan Sistem Pencegahan Wabah di Taiwan'
-description: 'Pada 2003, 30 orang meninggal saat Rumah Sakit Heping disegel. Sembilan belas tahun kemudian, saat COVID-19 mewabah global, Taiwan bertahan 18 bulan tanpa transmisi lokal berkat pelajaran bencana itu. Bagaimana sebuah trauma berubah menjadi memori imun sebuah pulau.'
+title: 'Sistem Kesehatan Masyarakat dan Pencegahan Penyakit di Taiwan'
+description: 'Pada 24 April 2003, Rumah Sakit Heping ditutup selama 14 hari yang menyebabkan 30 kematian, dengan total 73 kematian akibat SARS di Taiwan. Pasca-pandemi, pemerintah mengintegrasikan unit pencegahan penyakit menjadi Pusat Pengendalian Penyakit pada tahun 2004, yang kemudian ditingkatkan statusnya menjadi Pusat Pengendalian Penyakit (CDC) untuk mengoordinasikan pencegahan penyakit menular di seluruh negeri. Pada 31 Desember 2019, CDC telah melakukan karantina terhadap penumpang penerbangan langsung dari Wuhan, dan pada 20 Januari 2020, CECC diaktifkan, yang pada tahap awal berhasil menjaga tingkat infeksi komunitas tetap mendekati nol; namun pada Mei 2021, varian Alpha berhasil menembus pertahanan. Program Asuransi Kesehatan Nasional yang dimulai sejak 1995 mencakup 23,4 juta orang, menjadi dasar bagi sistem registrasi nama asli masker dan pelacakan riwayat perjalanan.'
 date: 2026-04-08
 category: 'Society'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Kesehatan Masyarakat',
     'SARS',
     'COVID-19',
-    'Pencegahan Wabah',
+    'Pencegahan Penyakit',
     'Asuransi Kesehatan Nasional',
-    'CDC',
+    'CDC Taiwan',
   ]
 subcategory: 'Society'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-18T20:43:23.553214+00:00'
+translatedAt: '2026-12-18T16:18:12.043207+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 2003, SARS di Taiwan menewaskan 73 orang, dan insiden penggelapan Rumah Sakit Heping menjadi trauma kolektif dalam sejarah kesehatan masyarakat. Kemudian Taiwan hampir membangun ulang seluruh sistem pencegahan wabahnya: Badan Pengendalian Penyakit (CDC) ditingkatkan, mekanisme Pusat Komando Epidemiologi Pusat (CECC) dilegalisasi, dan prosedur pengendalian infeksi direvisi menyeluruh. Pada 2020, saat COVID-19 menyebar global, Taiwan mempertahankan transmisi lokal hampir nol selama 18 bulan pertama, yang disebut komunitas internasional sebagai "Model Taiwan". Pada April 2026, Taiwan mencatat kasus pertama penularan flu burung H7N7 dari burung ke manusia secara lokal — sistem pencegahan wabah diuji kembali.

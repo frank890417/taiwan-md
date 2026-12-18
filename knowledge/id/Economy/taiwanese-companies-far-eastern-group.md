@@ -1,13 +1,13 @@
 ---
-title: 'Far Eastern Group: Dari Pabrik Tekstil Shanghai Menjadi Kekaisaran Bisnis Terdiversifikasi di Taiwan'
-description: 'Bagaimana sebuah pabrik tekstil kecil di Shanghai 87 tahun lalu berevolusi menjadi kekaisaran bisnis Taiwan yang melintasi sepuluh industri dengan aset lebih dari 3 triliun? Sejarah perkembangan Far Eastern Group menjadi saksi jejak lengkap pengusaha Taiwan dari kejayaan hingga risiko politik.'
+title: 'Far Eastern Group: Dari Pabrik Tekstil di Shanghai Menjadi Imperium Bisnis Paling Beragam di Taiwan'
+description: 'Pada tahun 1937, Xu Youxiang yang berusia 24 tahun mendirikan Toko Biji-bijian Tongmao di Shanghai. Pada tahun 1945, ia mendirikan Pabrik Tenun Far Eastern, dan pada tahun 1949 membongkar peralatan mesin untuk dibawa ke Taiwan guna membangun kembali bisnisnya, lalu mendirikan Far Eastern Textiles pada tahun 1953. Grup ini secara bertahap mendirikan Asia Cement pada tahun 1957, membuka Far Eastern Department Store pada tahun 1967, mendirikan Universitas Yuan Ze pada tahun 1989, dan mendirikan Far EasTone pada tahun 1996; Xu Hsi-tung mengambil alih kepemimpinan pada tahun 1993. Pada November 2021, grup ini dikenakan denda berat oleh Tiongkok daratan sebesar 474 juta RMB (sekitar NT$2,06 miliar). Pada akhir tahun 2024, total aset mencapai NT$3,4104 triliun dengan sepuluh perusahaan publik di bawah naungannya.'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     'Perusahaan',
-    'Grup Bisnis',
-    'Diversifikasi',
+    'Grup Perusahaan',
+    'Diversifikasi Bisnis',
     'Industri Tekstil',
     'Pengusaha Taiwan',
     'Risiko Politik',
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：遠東集團.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: '2026-11-18T16:55:31.551042+00:00'
+translatedAt: '2026-12-18T15:52:25.454836+00:00'
 ---
 
 Pada November 2021, sebuah kabar mengejutkan datang dari dunia bisnis Taiwan: Far Eastern Group dikenai denda sebesar 474 juta RMB (sekitar NT$2,06 miliar) oleh pemerintah Tiongkok Daratan, dengan alasan "pelanggaran hukum dan regulasi dalam hal perlindungan lingkungan, penggunaan lahan, dan kesehatan kerja karyawan". Namun, semua orang tahu, ini bukan sekadar masalah regulasi.

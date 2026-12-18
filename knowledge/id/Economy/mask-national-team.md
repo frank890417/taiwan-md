@@ -1,12 +1,12 @@
 ---
-title: 'Tim Nasional Masker: Menghubungkan 92 Garis Produksi dalam 40 Hari, Bagaimana Manufaktur Taiwan Berganti Mode di Tengah Krisis'
-description: 'Saat kekurangan masker pada 2020, Taiwan menghubungkan mesin alat, tekstil, militer, dan pemerintah menjadi satu rantai pasok, menyelesaikan 92 garis produksi dalam 40 hari. Yang paling patut diingat adalah kemampuan manufaktur yang biasanya tersebar, namun bisa berkolaborasi saat krisis.'
+title: 'Tim Nasional Masker: Menghubungkan 92 Lini Produksi dalam 40 Hari, Bagaimana Manufaktur Taiwan Melakukan Transformasi di Tengah Krisis'
+description: 'Pada Januari 2020, Taiwan hanya mampu memproduksi sekitar 1,88 juta masker medis dan bedah setiap harinya; mulai 31 Januari, Pusat Komando melakukan pengadaan masker terkait, di mana industri mesin perkakas dan pabrik masker, dengan keterlibatan sekitar 100 teknisi selama enam minggu, berhasil menyelesaikan 92 lini produksi baru dalam waktu 40 hari. Kapasitas produksi harian melonjak dari sekitar 2,71 juta lembar menjadi hampir 20 juta lembar pada akhir Mei. Ke-92 lini produksi tersebut tersebar di 15 perusahaan dengan mobilisasi lebih dari 3.200 tenaga kerja; pada 26 April, produksi harian telah mencapai 16 juta lembar, meningkat sekitar 8,5 kali lipat dalam tiga bulan. Mulai 1 Juni, sistem berubah menjadi pengadaan harian sebanyak 8 juta lembar, sementara sisanya dibuka untuk penjualan domestik atau ekspor.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
     'Tim Nasional Masker',
-    'Mesin Alat',
+    'Mesin Perkakas',
     'Manufaktur Presisi',
     'COVID-19',
     'Kebijakan Industri',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-23T09:26:35+08:00'
+translatedAt: '2026-12-18T15:21:16.291581+00:00'
 ---
 
 > **Ringkasan 30 detik:** Pada Januari 2020, Taiwan hanya dapat memproduksi sekitar 1,88 juta masker medis dan bedside masker per hari. Pusat Pengendalian dan Pencegahan Epidemi (CECC) mulai memaksa penggunaan masker pada 31 Januari, dan industri mesin alat serta produsen masker menyelesaikan 92 garis produksi baru dalam 40 hari, kapasitas harian naik dari sekitar 2,71 juta menjadi akhir Mei hampir 20 juta. [^1] [^2] [^3]
