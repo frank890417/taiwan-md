@@ -1,16 +1,16 @@
 ---
-title: 'Hakka-Essensküche: Die kulinarische Kultur der Hakka-Gemeinschaft'
-description: 'Die reiche und vielfältige Esskultur der Hakka, von dem reichen Aroma des Leicha bis zur Waldatmosphäre der Wildginger-Zongzi, zeigt die Lebensweisheit der Hakka in Fleiß und Sparsamkeit.'
+title: 'Hakka-Essenskultur'
+description: "Die Hakka-Küche reagiert auf die körperliche Arbeit in der Landwirtschaft mit den Geschmacksrichtungen „salzig, fettig und aromatisch“. Von Lei Cha (gestampfter Tee) und Wildlilien-Zongzi über Hakka-Pfannengerichte bis hin zu eingemachtem Gemüse wie Fucai oder Meigan-Gemüse zeigt sie die Weisheit der lokalen Ressourcenverwertung und Haltbarmachung. Der Ursprung von Lei Cha könnte mit den Migrationen aus der Region He'po in Guangdong nach dem Krieg zusammenhängen; das erste spezialisierte Lei-Cha-Geschäft Taiwans eröffnete erst im März 1999 in der alten Straße von Beipu. Die Wildlilien-Zongzi in Neiwan verwenden getrocknetes und gemahlenes Wurzelgemüse anstelle von Geschmacksverstärkern, was 2009 medial Aufmerksamkeit erregte. Dieselbe Senfpflanze kann je nach Trocknungsgrad und Salzgehalt zu salzigem Gemüse, Fucai oder Meigan-Gemüse verarbeitet werden."
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'Essen',
     'Hakka',
-    'Leicha',
-    'Wildginger-Zongzi',
-    'traditionelle Küche',
-    'Gruppenkultur',
+    'Lei Cha',
+    'Wildlilien-Zongzi',
+    'Traditionelle Küche',
+    'Ethnische Kultur',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Erlebnis des Leicha in dem Volksdorf Minong'
+imageAlt: 'Erlebnis eines Hakka Lei Cha im Meinong Folk Village'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:03+08:00'
+translatedAt: '2026-12-18T20:48:01.898658+00:00'
 ---
 
 # Hakka-Essensküche

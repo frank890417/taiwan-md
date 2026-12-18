@@ -1,6 +1,6 @@
 ---
-title: 'Die Esskultur der indigenen Völker Taiwans'
-description: 'Von den Flammen des AKAME bis zum Wildgemüse-Universum der Amis – wie die indigene Küche Taiwans nach 3.000 Jahren erneut die Weltöffentlichkeit fasziniert'
+title: 'Die kulinarische Kultur der indigenen Völker Taiwans'
+description: "Eine dreitausendjährige Geschichte der Insel-Ernährung: Die 16 offiziell anerkannten indigenen Völker Taiwans besitzen jeweils ihr eigenes kulinarisches Universum. Im Jahr 2023 erreichte das Restaurant AKAME – „Feuer“ auf Paiwan – in Sandimen, Pingtung, Platz 39 der „Asia's 50 Best Restaurants“. Der Paiwan-Chefkoch Peng Tian-en übersetzt Stammeserinnerungen auf den Teller, während Yang Bo-wei von Sinasera 24 Amis-Wildkräuter verwendet. Die Amis können über 200 essbare Wildkräuter unterscheiden; das Gebetlied der Bunun zur Hirseernte wurde von der UNESCO dokumentiert. Da der Anbau von Hirse bis in die 1970er Jahre fast vollständig zum Erliegen gekommen war, investierte der Council of Indigenous Peoples seit 2014 über NT$400 Millionen in die Förderung lokaler Stammesindustrien. Der wahre Countdown läuft jedoch gegen das Verschwinden des kulinarischen Wissens, das mit den Ältesten geht."
 date: 2026-03-29
 category: 'Food'
 tags:
@@ -8,10 +8,10 @@ tags:
     'Indigene Völker',
     'Esskultur',
     'Hirse',
-    'Wildgemüse',
+    'Wildkräuter',
     'Paiwan',
     'Amis',
-    'Yami',
+    'Yami (Tao)',
     'Stammesküche',
     'Kulinarische Renaissance',
   ]
@@ -23,17 +23,17 @@ featured: false
 lastVerified: 2026-03-29
 lastHumanReview: false
 image: '/article-images/food/amis-music-festival-dancers-2016.webp'
-imageAlt: 'Indigene Tänzerinnen beim Amis Musikfestival 2016'
+imageAlt: 'Indigene Tänzer beim Amis-Musikfestival im Jahr 2016'
 imageCredit: 'HaeB / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_at_Amis_Music_Festival_2016_IMF0936.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-19T12:04:40+08:00'
+translatedAt: '2026-12-18T21:11:37.273603+00:00'
 ---
 
 # Die Esskultur der indigenen Völker Taiwans

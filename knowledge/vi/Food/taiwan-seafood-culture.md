@@ -1,16 +1,16 @@
 ---
-title: 'Văn hóa hải sản Đài Loan'
-description: 'Từ cảng cá tươi sống đến các món ăn đặc trưng như hàu chiên, văn hóa hải sản phản ánh đặc điểm đảo quốc bốn bề giáp biển và truyền thống ẩm thực phong phú của Đài Loan.'
+title: 'Văn hóa hải sản Taiwan'
+description: 'Bàn ăn trên đảo bốn mặt biển, từ đấu giá bằng tín hiệu tại chợ cá sáng sớm đến bánh xèo hàu trên chảo sắt đêm hội, hương vị biển được chuyển giao thẳng theo chuỗi ngắn "từ cảng đến đĩa". Miền tây Taiwan nuôi hàu hàng trăm năm, Budai, Anping, Taixi đều là vùng sản xuất; mùa cá ngừ đen Đông Cảng hàng năm từ tháng 5 đến tháng 7, một con nặng vài trăm kilogram có thể đấu giá được hàng trăm nghìn NT$. Nhà hàng hải sản nuôi cá sống trong bể thủy sinh, đặt món làm ngay; mực nhỏ, mực thấu tru là hải sản giá rẻ cho người thường, cá mú nuôi còn xuất khẩu ra Hong Kong và Trung Quốc đại lục. Triết lý ẩm thực đặt chữ "tươi" lên hàng đầu, cũng phải quay lại đối mặt với bài toán bền vững của tài nguyên biển.'
 date: 2026-03-20
 category: 'Food'
-tags: ['hải sản', 'cảng cá', 'văn hóa đảo quốc', 'hàu chiên', 'ẩm thực hải sản']
+tags: ['Hải sản', 'Cảng cá', 'Văn hóa đảo', 'Bánh xèo hàu', 'Món ăn hải sản']
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: 'Chợ cá du lịch Kanziding tại Cơ Long'
+imageAlt: 'Chợ cá du lịch Kanzi Ding, Keelung'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -18,10 +18,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T10:50:20+08:00'
+translatedAt: '2026-12-18T20:46:01.427653+00:00'
 ---
 
 # Văn hóa hải sản Đài Loan

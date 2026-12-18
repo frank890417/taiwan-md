@@ -1,14 +1,14 @@
 ---
 title: 'タピオカミルクティー'
-description: '1987年、台中の一茶館での従業員会議で起こった偶然の行動が、この飲料を世界に征服させました。タピオカミルクティーの起源を巡る論争、文化政治、そして500kcalという健康論争について。'
+description: '1987年に台中にある春水堂の店長、林秀慧がタピオカをアッサムミルクティーに入れたことが、タピオカミルクティーの最も有力な起源とされています。一方、台南の翰林茶館の創設者である涂宗和は、1986年に自身が発明したと主張しています。両者は10年以上にわたって争いましたが、2019年の判決により、タピオカミルクティーは特許商品ではなく、誰でも作ることができるものとされました。2022年4月時点で台湾の飲料店は2万6,000軒に達し、10年間で67.6%成長しました。2024年の世界のタピオカミルクティー市場規模は約35億米ドル（約NT$1,120億）で、2034年には60億から70億米ドルまで成長すると予測されています。'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
     'グルメ',
     'タピオカミルクティー',
-    '手軽なドリンク',
-    'グローバリゼーション',
+    'テイクアウト飲料',
+    'グローバル化',
     'ソフトパワー',
     '文化外交',
   ]
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: '定番タピオカミルクティーのクローズアップ写真'
+imageAlt: '定番のタピオカミルクティーのアップ'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-23T14:55:53+08:00'
+translatedAt: '2026-12-18T20:27:38.264842+00:00'
 ---
 
 # タピオカミルクティー

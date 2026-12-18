@@ -1,27 +1,26 @@
 ---
-title: 'Bánh mì và nghệ thuật nướng bánh của Đài Loan'
-description: 'Từ vị chính vô địch thế giới của Wu Baochun đến sự mở rộng quốc tế của 85°C, khám phá sức hút độc đáo của bánh mì Đài Loan'
+title: 'Bánh mì và Nghề làm bánh tại Đài Loan'
+description: 'Từ những nhà vô địch thế giới đến các chuỗi cửa hàng đa quốc gia, ngành làm bánh Đài Loan đều đạt được những thành tựu đáng kể cả về kỹ thuật lẫn thương mại: Năm 2010, Ngô Bảo Xuân (Wu Pao-chun) đã giành chức vô địch hạng mục bánh mì Âu tại Giải vô địch Bánh mì Thế giới với tác phẩm "Gạo lên men hương vải"; đội tuyển Đài Loan cũng liên tiếp giành chức vô địch tại Giải vô địch Bánh mì Thế giới vào các năm 2015 và 2017, trước khi lần đầu tiên giành chức vô địch đồng đội thế giới vào năm 2022; thương hiệu 85°C đã mở rộng từ cửa hàng đầu tiên tại huyện Đài Bắc năm 2004 sang Úc, Thượng Hải và Irvine (Hoa Kỳ). Thẩm mỹ kiểu Đài Loan "không giới hạn" của bánh mì hành và bánh mì chà bông mang tính bổ trợ thay vì loại trừ phong cách Âu châu thuần túy; với kỹ thuật bắt nguồn từ Âu Mỹ và Nhật Bản, ngành làm bánh Đài Loan đã phát triển mạnh mẽ từ khâu sản xuất đến xây dựng thương hiệu.'
 date: 2026-03-19
 category: 'Food'
-tags:
-  ['bánh mì', 'nghệ thuật nướng bánh', 'Wu Baochun', 'bánh mì Đài Loan', '85°C']
+tags: ['bánh mì', 'nghề làm bánh', 'Ngô Bảo Xuân', 'bánh mì kiểu Đài', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: 'Bánh quy hạt dẻ của Đài Loan'
+imageAlt: 'Bánh dứa Đài Loan'
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-18T21:26:07.166274+00:00'
 ---
 
 # Bánh mì và nghệ thuật nướng bánh của Đài Loan
