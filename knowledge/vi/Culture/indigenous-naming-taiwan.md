@@ -1,11 +1,11 @@
 ---
-title: 'Tên của người bản địa: Từ tên thân mật đến "Đậu", "Phong" – Cách cái tên viết nên các mối quan hệ'
-description: 'Tên của người bản địa không chỉ gồm tên cá nhân mà còn gắn liền với tên cha mẹ, tên thị tộc, tên nhà và các giai đoạn cuộc đời. Những họ Hán hiếm gặp như "Đậu", "Phong" của người Saisiyat lưu giữ manh mối về sự giao thoa giữa tên thị tộc, đăng ký lịch sử và ký ức gia đình.'
+title: 'Tên của các dân tộc bản địa: Từ tên gọi thân mật đến "Đậu", "Phong", cách viết tên phản ánh mối quan hệ'
+description: '"Hướng dẫn sử dụng tên truyền thống của các dân tộc bản địa Đài Loan" công bố năm 2025 đã khái quát hệ thống tên truyền thống của 16 dân tộc thành năm cấu trúc. Các họ Hán hiếm gặp của người Saisiyat như "Đậu", "Phong", "Nhật", "Ti" đã lưu giữ lịch sử của tên thị tộc khi đưa vào hộ tịch theo kiểu Hán; nghiên cứu năm 2019 dựa trên dữ liệu hộ tịch năm 2013 cho thấy, ví dụ baba:i tương ứng với họ Phong có 905 người, họ Phong có 87 người và họ Đông có 23 người. Sau phong trào đổi tên của người Saisiyat dưới thời Nhật Bản vào năm 1940, đã có 97 họ kiểu Nhật được sử dụng; tháng 5 năm 2024, sửa đổi "Điều lệ Họ tên" đã được thông qua, cho phép các dân tộc bản địa có thể sử dụng chữ viết riêng của dân tộc mình để đăng ký họ tên.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Người bản địa',
+    'Dân tộc bản địa',
     'Tên truyền thống',
     'Người Saisiyat',
     'Thị tộc',
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T19:53:24+08:00'
+translatedAt: '2026-12-18T15:21:02.385981+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** "Hướng dẫn sử dụng tên truyền thống của các dân tộc bản địa Đài Loan" công bố năm 2025 đã khái quát hệ thống tên truyền thống của 16 dân tộc thành năm cấu trúc. Phần đứng sau tên cá nhân có thể là tên cha, tên mẹ, tên thị tộc, tên nhà, hoặc danh xưng thay đổi theo sự ra đời của con cái. Các họ Hán hiếm gặp như "Đậu" (豆), "Phong" (風), "Nhật" (日), "Ti" (絲) của người Saisiyat lưu giữ lịch sử về việc tên thị tộc được đưa vào hộ tịch theo kiểu Hán hóa. Khi đọc những cái tên này, đừng vội tách chúng thành "Họ + Tên"; điều quan trọng hơn là nhận diện xem nó đang chỉ về mối quan hệ thân tộc, nhà cửa hay bộ lạc nào. [^1]

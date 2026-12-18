@@ -1,16 +1,16 @@
 ---
-title: 'Shopee: Quỹ đạo mở rộng của Đế chế cam cam và trò chơi chiến lược của xã hội kỹ thuật số'
-description: 'Shopee lên sàn Đài Loan năm 2015 với chiến lược miễn phí vận chuyển đã phá vỡ tộc quốc PChome, sau đó dùng 2.500 điểm giao hàng để kiểm soát dặm cuối cùng của logistics, giờ đây Coupang từ Hàn Quốc lại tiếp cận từ phía sau. Biển hiệu cam đã xuất hiện khắp các con phố, nhưng bóng ma vốn có của Tencent, sự rò rỉ an toàn dữ liệu về những kẻ lừa đảo, và hàng chục nghìn tấn chất thải bao bì mỗi năm cũng vẫn còn ở lại trong xã hội kỹ thuật số của Đài Loan.'
+title: 'Shopee: Quỹ đạo mở rộng của đế chế màu cam và cuộc chơi trong xã hội số'
+description: 'Tiến quân vào Đài Loan năm 2015, Shopee đã khơi mào cuộc chiến thương mại điện tử bằng giao diện ưu tiên di động và trợ giá miễn phí vận chuyển. Sau năm 2020, nền tảng này chuyển hướng sang livestream tương tác xã hội; tính đến năm 2024, Shopee Live thu hút trung bình 350 triệu lượt xem mỗi tháng. Dịch vụ giao hàng tận cửa (store-to-store) triển khai từ năm 2021 đã đạt hơn 2.500 điểm giao nhận vào năm 2025, với tủ nhận hàng tự động đảm nhận hơn 70% lượng đơn hàng. Đằng sau sự tiện lợi đó là những nghi vấn về vốn Trung Quốc do Tencent nắm giữ, lỗ hổng lừa đảo khiến nền tảng này liên tục đứng đầu danh sách các gian hàng rủi ro cao, cùng vấn đề chưa được giải quyết về hơn 50.000 tấn rác thải bao bì mua sắm trực tuyến mỗi năm. Từ năm 2024, Shopee còn phải đối mặt với sự thách thức mạnh mẽ từ đối thủ Coupang đến từ Hàn Quốc.'
 date: 2026-08-05
 category: 'Economy'
 tags:
   [
-    'thương mại điện tử',
+    'Thương mại điện tử',
     'Shopee',
-    'livestream bán hàng',
-    'cách mạng logistics',
-    'tranh chấp vốn nước ngoài',
-    'cạnh tranh Coupang',
+    'Livestream bán hàng',
+    'Cách mạng logistics',
+    'Tranh cãi vốn Trung Quốc',
+    'Cạnh tranh với Coupang',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -18,12 +18,12 @@ featured: false
 lastVerified: 2026-08-05
 lastHumanReview: false
 readingTime: 15
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-09T08:07:25+08:00'
+translatedAt: '2026-12-18T15:13:02.292860+00:00'
 ---
 
 # Shopee: Quỹ đạo mở rộng của Đế chế cam cam và trò chơi chiến lược của xã hội kỹ thuật số

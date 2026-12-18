@@ -1,15 +1,15 @@
 ---
-title: 'Pinkoi: Một nền tảng Đài Loan không vội đẩy hàng vào để bán, nhưng gửi thiết kế qua biển'
-description: 'Tháng 8 năm 2011, Nhan Quân Đình cùng hai người bạn khởi nghiệp tại Đài Bắc. Thay vì biến Pinkoi thành thị trường giá rẻ hơn, họ dùng kiểm duyệt, cộng đồng, logistics xuyên biên giới và dịch vụ dữ liệu để tìm người mua cho những sản phẩm không chuẩn. Nơi khó nhất của nó cũng chính là vấn đề nó để lại: khi nền tảng ngày càng tốt ở việc đề xuất, lựa chọn giữa con người còn bao nhiêu không gian?'
+title: 'Pinkoi: một nền tảng Taiwan không vội nhồi nhét hàng hóa, làm sao để đưa thiết kế vượt biển'
+description: 'Tháng 8 năm 2011, Nham Quân Đình cùng Lý Nhượng và Lâm Di Quân thành lập Pinkoi tại Taipei, nhờ chế độ duyệt, cộng đồng nhà thiết kế, vận chuyển biên và công cụ dữ liệu, giúp các sản phẩm thiết kế khó chuẩn hóa tìm thấy người mua. Năm 2018, nền tảng có 4 triệu thành viên quốc tế; năm 2023, lưu lượng từ nước ngoài lần đầu vượt quá 30%; năm 2024, báo cáo cho biết có 52.000 thương hiệu, 2 triệu sản phẩm, 6,25 triệu thành viên. Năm 2022, Pinkoi tiến quân vào mảng huy động vốn từ đám đông; năm 2023, dựa trên hơn 7,2 tỷ bản ghi dữ liệu hành vi tiêu dùng ra mắt mô hình thông minh phong cách sống, ranh giới giữa thành tựu và quyền lựa chọn đồng thời bị đặt dưới sự kiểm nghiệm.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
     'Pinkoi',
-    'thương mại điện tử',
-    'thiết kế',
-    'nền kinh tế sáng tạo',
-    'khởi nghiệp Đài Loan',
+    'Thương mại điện tử',
+    'Thiết kế',
+    'Kinh tế sáng tạo',
+    'Khởi nghiệp Taiwan',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/Pinkoi.md'
-sourceCommitSha: 'bd1fd7a91'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:dadf1d689c0dbe2c'
 sourceBodyHash: 'sha256:2a507ef221850519'
-translatedAt: '2026-09-28T08:43:09+08:00'
+translatedAt: '2026-12-18T14:42:59.745684+00:00'
 ---
 
 > **30 giây tóm tắt:** Tháng 8 năm 2011, Nhan Quân Đình (Yan Junting), Lý Nhượng (Li Rang) và Lâm Di Quân (Lin Yijun) khởi nghiệp Pinkoi tại Đài Bắc. Nền tảng dùng hệ thống kiểm duyệt quản lý sản phẩm gốc sáng tạo, kết hợp đội ngũ địa phương và logistics xuyên biên giới, cuối cùng biến dữ liệu tiêu dùng tích lũy nhiều năm thành công cụ đề xuất và dịch vụ thương hiệu. Điều phi thường của Pinkoi là: một nền tảng thương mại điện tử không chạy theo số lượng sản phẩm tối đa, mà biến những thiết kế "khó mô tả, khó vận chuyển và khó tìm" thành hàng hóa hàng ngày có thể trao đổi qua biên giới.[^1] [^2]
