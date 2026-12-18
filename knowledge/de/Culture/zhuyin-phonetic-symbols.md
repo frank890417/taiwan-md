@@ -1,6 +1,6 @@
 ---
-title: 'Zhuyin-Zeichen: Der einzigartige Chiffre Taiwans'
-description: 'Nur Taiwan verwendet weltweit noch ein Schriftsystem, das vor hundert Jahren aus antiken Schriftzeichen entwickelt wurde – wie die 23 Millionen Menschen dieses Codes nutzen.'
+title: 'Zhuyin-Symbole: Taiwans einzigartiger Schriftschlüssel'
+description: 'Das im taiwanischen Alltag gebräuchliche Phonetiksystem, die Zhuyin-Symbole (Bopomofo), nahm auf der Konferenz zur Vereinheitlichung der Aussprache im Jahr 1913 Gestalt an, wurde 1918 offiziell veröffentlicht und erhielt 1930 seinen heutigen Namen. Die 37 Symbole basieren auf der phonetischen Struktur des Chinesischen und sind vereinfachte Formen alter Schriftzeichen. Nachdem in Festlandchina 1958 die Hanyu Pinyin eingeführt wurde, blieb Taiwan die einzige Region weltweit, in der dieses System noch massiv im Alltag verwendet wird. Es dient als erste Schreibschulung in den ersten zehn Schulwochen der Grundschule, und das Zhuyin-Eingabesystem ist die gängigste Methode zur chinesischen Texteingabe in Taiwan. Von Internet-Slang bis hin zu kreativen Designprodukten hat es sich von einem reinen Lautschreibwerkzeug zu einem gemeinsamen Code entwickelt, der kollektives Gedächtnis und kulturelle Identität trägt.'
 date: 2026-03-18
 category: 'Culture'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Zhuyin',
     'Sprache',
     'Bildung',
-    'kulturelle Identität',
+    'Kulturelle Identität',
     'Eingabemethode',
-    'BPO',
+    'Bopomofo',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/注音符號.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:60ed5696349fd181'
 sourceBodyHash: 'sha256:220255acfc6a8977'
-translatedAt: '2026-09-25T15:12:52+08:00'
+translatedAt: '2026-12-18T20:40:44.392388+00:00'
 ---
 
 # Zhuyin-Zeichen: Der einzigartige Chiffre Taiwans

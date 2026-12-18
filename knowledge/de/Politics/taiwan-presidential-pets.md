@@ -1,10 +1,10 @@
 ---
-title: 'Die Haustiere der Präsidenten: Vom autoritären Wolfshund zum „ersten Kater“ – gesellschaftliche Resonanz'
-description: 'Im Jahr 1951 wurde ein Wolfshund in der Amtresidenz von Chiang Kai-shek als Wächter gehalten; siebzig Jahre später übernahm Tsai Ing-wen die Katze „Xiangxiang“. Der Wandel von militärischen Wachhunden zu zivilen Hunden und Katzen spiegelt den Übergang dieser Insel von autoritärer Herrschaft zur demokratischen Vielfalt wider.'
+title: 'Haustiere der taiwanesischen Präsidenten: Von autoritären Schutzhunden im Amtssitz bis zur gesellschaftlichen Resonanz der „Ersten Katze“'
+description: 'Ein Porträt der wichtigsten Haustiere: Von den Schutzhunden, die um 1951 in das Shilin-Residenzgebäude einzogen, über Lee Teng-huis Zucht von über dreißig Golden Retrievern bis hin zu Chen Shuibians taiwanesischem Hund „Yong-ge“ – Haustiere wurden zunehmend zum Ausdruck des persönlichen Stils und der lokalen Identität. Ma Hsiao-chiu geriet durch Kontroversen um Sonderausgaben in den Fokus rechtlicher Auseinandersetzungen, Tsai Ing-wen nahm Straßenkatzen auf und adoptierte zudem ausgemusterte Blindenführhunde sowie Rettungshunde, während Lai Ching-te den Straßenhund Luke bis zu dessen Tod im Alter von 18 Jahren begleitete. Diese Tiere dienen nicht nur als Aushängeschild für das Image des Tierschutzes, sondern lenken auch immer wieder die öffentliche Debatte über staatliche Ressourcen und politische Verantwortung zurück in die Residenz.'
 date: 2026-06-01
 category: 'Politics'
 tags:
-  ['Präsidentenresidenz', 'Haustierpolitik', 'Tierschutz', 'Taiwan-Demokratie']
+  ['Präsidentenresidenz', 'Tierpolitik', 'Tierschutz', 'Taiwanische Demokratie']
 subcategory: '政治文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +14,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/總統的寵物.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:85d74441bcd20040'
 sourceBodyHash: 'sha256:a651681f805672fe'
-translatedAt: '2026-11-19T04:03:48.622501+00:00'
+translatedAt: '2026-12-18T20:44:08.359567+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die Haustiere der ehemaligen Präsidenten Taiwans waren nicht nur Familienmitglieder in der Residenz, sondern oft auch ein Spiegelbild des politischen Images und gesellschaftlicher Werte. Von den majestätischen Wölfen der Ära Chiang Kai-shek über die Golden Retriever von Lee Teng-hui, den Taiwan-Hund „Yongge“ von Chen Shui-bian bis zu Ma Ying-jeous Hund „Ma Xiaojiu“, dem Katzen- und Hunderudel von Tsai Ing-wen und dem streunenden Hund Luke von Lai Ching-te – diese Liste zeigt, wie das „erste Haustier“ von einem bloßen privaten Hobby zu einer politischen Sprache wurde, die den Tierschutz fördert und menschliche Wärme demonstriert.
