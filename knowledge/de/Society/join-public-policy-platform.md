@@ -1,16 +1,16 @@
 ---
-title: 'Plattform zur Bürgerbeteiligung in der öffentlichen Politik: Ein digitales Fitnessstudio, das mit „Ideen“ begann'
-description: 'Die 2015 eingeführte JOIN-Plattform, inspiriert durch die Petitionswebsites des Weißen Hauses der USA, etablierte eine Hürde von „5.000 Unterstützern“, wodurch auch Krebskranke und Highschooler staatliche Entscheidungen beeinflussen konnten – ein Paradebeispiel der digitalen Demokratie in Taiwan.'
+title: 'Plattform für digitale Beteiligung an öffentlicher Politik: Ein Fitnessstudio der digitalen Demokratie, das mit dem „Einreichen von Ideen“ beginnt'
+description: 'Im Jahr 2015 nahm das Nationale Entwicklungsrat die Plattform für digitale Beteiligung an öffentlicher Politik (JOIN-Plattform) unter Bezugnahme auf die Website „We the People“ des US-Weißen Hauses in Betrieb, um den Bürgern einen Teil der Agenda-Setting-Macht zurückzugeben. Eine Idee gilt als angenommen, wenn sie innerhalb von 60 Tagen 5.000 Unterstützungen erhält; die Plattform hat bereits über 200 erfolgreiche Vorschläge verzeichnet. Im Jahr 2017 führte der Vorschlag der Oberschülerin Wang Xuan-ru für eine schrittweise Verwendung von Einweggeschirr dazu, dass das Umweltministerium 2018 die Plastikbeschränkungen ausweitete. Seit dem 1. März 2017 beteiligt sich zudem die Rechnungsprüfungsabteilung des Kontrollrates an der Beteiligung. Vorschläge wie das Pilotprojekt zur Einführung einer 3-Tage-Woche im Jahr 2023 stellen nun das Ausmaß der politischen Reaktion auf die Probe.'
 date: 2026-06-19
 category: 'Society'
 tags:
   [
-    'digitale Demokratie',
+    'Digitale Demokratie',
     'Open Government',
-    'Audry Tang',
-    'Ideenfindung',
+    'Tang Fei',
+    'Ideen einreichen',
     'Bürgerbeteiligung',
-    'Kooperationsgespräche',
+    'Kollaborative Sitzungen',
     'OGP',
   ]
 subcategory: '民主與政治'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Society/公共政策網路參與平臺.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e50c6305fdf357b3'
 sourceBodyHash: 'sha256:4fcd819359e5e6f4'
-translatedAt: '2026-09-12T16:22:12+08:00'
+translatedAt: '2026-12-18T16:59:24.476145+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

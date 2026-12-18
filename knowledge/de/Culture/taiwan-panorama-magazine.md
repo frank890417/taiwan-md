@@ -1,17 +1,18 @@
 ---
-title: 'Ein halbes Jahrhundert, wie Taiwan der Welt präsentiert wurde: Von *Taiwan Panorama* zur Online-Zeitschrift Taiwan Panorama'
-description: 'Von der Gründung im Jahr 1976 und Namensänderungen bis hin zu digitalen Datenbanken und mehrsprachigen Websites – wie hat *Taiwan Panorama* durch Bilder, Berichte und Übersetzungen Taiwan kontinuierlich der Welt vorgestellt und gleichzeitig Materialien für die Selbstreflexion Taiwans bewahrt.'
+title: 'Ein halbes Jahrhundert: Wie Taiwan der Welt präsentiert wurde – von „Guanghua Pictorial“ zum digitalen Magazin „Taiwan Panorama“'
+description: 'Das Außenministerium gründete 1976 das „Guanghua Pictorial“, das 1978 in „Guanghua“ umbenannt wurde und 2006 offiziell den Namen „Taiwan Panorama“ erhielt. Mit dem Schwerpunkt auf zweisprachigen Printausgaben in Chinesisch und Englisch veröffentlichte es 1984 die erste Buchreihe „Contemporary Figures“. Im Dezember 2015 wurden digitale zweimonatliche Publikationen in Indonesisch, Thailändisch und Vietnamesisch hinzugefügt. Das Magazin wird in über hundert Länder vertrieben; zudem wurden 300 Ausgaben mit mehreren zehn Millionen Wörtern in der digitalen Datenbank „Treasures of Taiwan“ zusammengestellt. Im Jahr 2026 feiert das Magazin sein 50-jähriges Bestehen, wobei die offizielle Seite den Rückblick durch alte Fotografien und die Vision der digitalen Transformation nutzt, um ein halbes Jahrhundert Auslandsberichterstattung zu würdigen.'
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
-    'überblick',
+    'über',
     'Taiwan Panorama',
-    'Zeitschrift',
-    'Verlagswesen',
+    'Taiwan Panorama',
+    'Magazin',
+    'Publikation',
     'digitale Transformation',
-    'Kulturkommunikation',
-    'Taiwan-Geschichte',
+    'Kulturvermittlung',
+    'Geschichten aus Taiwan',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -27,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-08T15:54:57+08:00'
+translatedAt: '2026-12-18T16:36:24.173461+00:00'
 ---
 
 # Ein halbes Jahrhundert, wie Taiwan der Welt präsentiert wurde: Von _Taiwan Panorama_ zur Online-Zeitschrift Taiwan Panorama

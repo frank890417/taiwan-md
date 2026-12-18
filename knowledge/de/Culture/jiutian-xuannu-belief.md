@@ -1,16 +1,16 @@
 ---
-title: 'Die Neunhimmlische Xuan Nü (Jiutian Xuannu): Von der Militärberaterin des Kaiser Huang bis zum Schutzgeist junger Menschen in Taiwan'
-description: 'Ein Tempelgruppenleiter, der nach dem Abitur gedemütigt wurde, erlangte nach 11 Jahren einen Doktortitel, um zu beweisen, dass das Trommeln von Schulabbrechern auch Kunst sein kann. Hinter ihm steht eine Göttin, die vor vier Jahrtausenden Kaiser Huang beim Krieg lehrte.'
+title: 'Jiutian Xuannü: Von der Militärstrategin des Gelben Kaisers zur Schutzgöttin der taiwanesischen Tempelgruppen-Jugendlichen'
+description: '1995 gründete Xu Zhenrong im Jiutian-Xuannü-Tempel am Dadu-Berg in Taichung die Jiutian Folk Arts Troupe, deren Mitglieder überwiegend Schulabbrecher waren, die von ihren Schulen aufgegeben wurden. Er benötigte 11 Jahre, um seinen Doktortitel zu erlangen; das Ensemble trat in den letzten fast dreißig Jahren auf fünf Kontinenten in über 100 Städten mit mehr als 1.100 Auftritten auf und gastierte 2012 im Lincoln Center in New York. Der Film „Zhentou“ aus dem Jahr 2012 basiert auf der Geschichte des Ensembles; die Produktionskosten lagen bei weniger als NT$40 Millionen, während das Einspielergebnis nach nur 12 Tagen die NT$100-Millionen-Marke überschritt und schließlich etwa NT$320 Millionen erreichte. Der Chaofeng-Tempel in Longjing, Taichung, wurde im ersten Jahr der Daoguang-Ära der Qing-Dynastie (1821) errichtet und weiht neun „Lianli-Mütter“ zu Ehren von Jiutian Xuannü.'
 date: 2026-03-27
 category: 'Culture'
 tags:
   [
-    'Jiutian Xuannu',
-    'Zeremoniengruppen',
-    'Jiutian Folk Arts Group',
+    'Jiutian Xuannü',
+    'Zhentou',
+    'Jiutian Folk Arts Troupe',
     'Volksglaube',
     'Tempelkultur',
-    'Hsu Chen-rong',
+    'Xu Zhenrong',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/九天玄女信仰.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:1910ee0829efda65'
 sourceBodyHash: 'sha256:def52197e717a6f7'
-translatedAt: '2026-09-10T03:36:28+08:00'
+translatedAt: '2026-12-18T16:16:26.666281+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Die Neunhimmlische Xuan Nü ist in der chinesischen Mythologie die Kriegerin, die Kaiser Huang beim Sieg über Chi You lehrte. Nach ihrer Überfahrt nach Taiwan wurde sie zu einer Allwissenden Göttin, die den Parfümhandel schützt, als Ersatz für das Liebesglück und bei Prüfungen hilft. Ihr bewegendster Abschnitt spielt jedoch in einem Bergtempel in Taichung, wo ein Mann namens Hsu Chen-rong eine Gruppe von von der Schule verlassenen Kindern unter ihrer Schirmherrschaft sammelte und die Zeremoniengruppe zu einer Bühnenkunst formte, die einen Film mit 320 Millionen Tantiemen hervorbrachte.
