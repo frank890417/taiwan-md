@@ -1,0 +1,206 @@
+{
+  "article": "knowledge/History/澎湖七一三事件.md",
+  "arm": "A",
+  "article_sha": "fa1934d9de51ce3daef0a7939ce2c5021a7d2e4e",
+  "t_start": 1797617130,
+  "t_end": 0,
+  "atoms_total": 133,
+  "atoms_checked": 131,
+  "not_checked": 2,
+  "counts": {
+    "✅": 113,
+    "⚠️": 7,
+    "❌": 1,
+    "🔴": 3,
+    "💬": 7,
+    "👻": 0
+  },
+  "fetches": 45,
+  "findings": [
+    {
+      "line": 92,
+      "sentence": "中央研究院的整理寫，1949 年 11 月 10 日台灣保安司令部軍法處以破壞建軍等名義宣判七名師生死刑，12 月 11 日執行槍決。",
+      "claim": "宣判日期 1949-11-10",
+      "verdict": "❌",
+      "correct": "11 月 10 日是判決書做成日，11 月 14 日才當庭宣判（判決書〈（38）安戎字第009號〉日期為民國38年11月14日）。中研院外省人資料庫摘要寫「11月10」宣判，文章照抄；同篇自己掛的 [^10] 國史館論文依檔案更正為 14 日",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "案交臺灣保安司令部不到10日的審期，11月10日即做成判決書，14日當庭宣判。",
+      "how": "curl+grep（pdftotext 後搜尋）",
+      "confidence": "中"
+    },
+    {
+      "line": 57,
+      "sentence": "總統府 2004 年公布十大代表性政治冤案時寫八千多名師生，退輔會 2011 年的紀念報導也寫約八千餘名。",
+      "claim": "退輔會 2011 報導寫約八千餘名",
+      "verdict": "🔴",
+      "correct": "",
+      "evidence_url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "evidence_quote": "（取不到原文：epaper.vac.gov.tw 整站連線逾時，Wayback 無快照）",
+      "how": "curl 逾時＋Wayback 查無",
+      "confidence": "低"
+    },
+    {
+      "line": 65,
+      "sentence": "退輔會的紀念報導承認，當時澎湖地區駐軍兵源缺乏，師生被強迫徵召從軍。",
+      "claim": "退輔會報導承認兵源缺乏、強迫徵召",
+      "verdict": "🔴",
+      "correct": "「兵源不足」的說法在台北時報 [^4] 有（reportedly to bolster their thin ranks），但退輔會這個出處驗不到",
+      "evidence_url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "evidence_quote": "（取不到原文：epaper.vac.gov.tw 整站連線逾時，Wayback 無快照）",
+      "how": "curl 逾時＋Wayback 查無",
+      "confidence": "低"
+    },
+    {
+      "line": 122,
+      "sentence": "退輔會的報導寫，政府在 2000 年積極辦理補償後，張敏之等人冤案陸續平反。",
+      "claim": "退輔會報導寫 2000 年積極補償後陸續平反",
+      "verdict": "🔴",
+      "correct": "內容本身與紀念碑碑文一致（碑文：民國八十九年（西元2000年）政府積極辦理補償後，張校長等人冤案始陸續獲得平反），但退輔會這個出處驗不到",
+      "evidence_url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "evidence_quote": "（取不到原文：epaper.vac.gov.tw 整站連線逾時，Wayback 無快照）",
+      "how": "curl 逾時＋Wayback 查無；內容比對碑文照片",
+      "confidence": "低"
+    },
+    {
+      "line": 69,
+      "sentence": "張敏之之子張彤轉述的版本則說韓鳳儀放任士兵開槍引發流血衝突。",
+      "claim": "張彤轉述「韓鳳儀放任士兵開槍」",
+      "verdict": "⚠️",
+      "correct": "所掛 [^4] 台北時報無張彤、韓鳳儀、開槍說法（grep 0 筆）。此說出自中文維基百科〈山東流亡師生冤獄案〉，維基的出處是個人部落格；張彤本人 2007-07-16 自由時報〈我的父親張敏之〉寫的是「家父張敏之與司令官李振清激烈爭辯」、刺刀毆打與麻袋投海，沒有開槍，也沒點名韓鳳儀在現場",
+      "evidence_url": "https://zh.wikipedia.org/wiki/山東流亡師生冤獄案",
+      "evidence_quote": "據張敏之之子張彤所述，……韓鳳儀遂放任士兵開槍引發流血衝突。",
+      "how": "curl+grep（[^4]、維基原始碼、自由時報 2007 Wayback 存檔）",
+      "confidence": "中"
+    },
+    {
+      "line": 130,
+      "sentence": "當天傷亡，具名證詞確認唐克忠與李樹民被刺傷，開槍與麻袋投海僅有轉述與傳聞，目擊者群體證詞未提及。",
+      "claim": "開槍僅有轉述與傳聞",
+      "verdict": "⚠️",
+      "correct": "文章自己掛的 [^10] 國史館論文依唐克忠自述重建當天經過，記載士兵「鳴槍示警」。向學生開槍鎮壓確實只有傳聞（2011 年王文燮也說沒有開槍鎮壓），但「開槍」一概歸為傳聞寫過頭，應區分鳴槍示警與開槍傷人。第 69 行「當天是否有人開槍」同",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "此時，埋伏大院四周的士兵鳴槍示警，欲穩住情勢，頓時場內哭聲、怒罵、叫囂四起。",
+      "how": "curl+grep（pdftotext 後搜尋）",
+      "confidence": "中"
+    },
+    {
+      "line": 105,
+      "sentence": "國家人權委員會 2023 年的專案報告後來特別指出，澎湖山東煙台聯合中學事件涉及受教育權受侵害的態樣，值得深入檢視。",
+      "claim": "人權會報告「特別指出」澎湖案涉及受教育權受侵害",
+      "verdict": "⚠️",
+      "correct": "[^6] 點名澎湖案，講的是「權益受損事實不符過去補償法制」，全頁無「受教育」「教育權」（grep 0 筆）；[^12] 講報告揭露教育界受教育權侵害，是通論，沒點名澎湖案。兩頁拼起來才得到這句，報告原文未查到",
+      "evidence_url": "https://nhrc.cy.gov.tw/News_Content.aspx?n=7479&s=1762",
+      "evidence_quote": "人權會報告指出，過往針對「四六事件」、「澎湖山東煙台聯合中學事件」、「中華民國海軍白色恐怖事件」等調查案，共同背景是當事人權益受損的事實不符過去補（賠）償法制規範的範疇，而使他們負屈含冤",
+      "how": "curl+grep（原站 403，改抓 Wayback 2025-11-15 存檔）",
+      "confidence": "中"
+    },
+    {
+      "line": 122,
+      "sentence": "2004 年總統府人權諮詢委員會把山東流亡學生案列為戒嚴時期十大代表性政治冤案之首",
+      "claim": "列為十大冤案「之首」、由總統府人權諮詢委員會評選",
+      "verdict": "⚠️",
+      "correct": "新聞稿的十案依年份排列（1949 到 1979），山東案排第一是因為最早，不是排名第一；評選者是人權諮詢委員會、國史館、文建會、檔案局、補償基金會五個單位共同評選。description 也寫「之首」",
+      "evidence_url": "https://www.president.gov.tw/NEWS/9054",
+      "evidence_quote": "一、一九四九年山東流亡學生案",
+      "how": "curl+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 126,
+      "sentence": "展覽分為我們要讀書、澎湖七一三事件、山東過台灣、記憶與真相四個單元。",
+      "claim": "四個單元名稱",
+      "verdict": "⚠️",
+      "correct": "像是從文化部英文稿回譯。展示腳本的中文單元名：我們要讀書！／陽光下的刺刀──「713 事件」與「山東流亡師生冤獄案」／直把它鄉作故鄉──「山東」過「臺灣」／曲終人未散──記憶與真相",
+      "evidence_url": "https://hre.pro.edu.tw/storage/files/016-%E7%A4%BE%E6%9C%83%E9%A0%98%E5%9F%9F%E6%8E%A2%E7%A9%B6%E8%88%87%E5%AF%A6%E4%BD%9C-713%E7%89%B9%E5%B1%95%E8%85%B3%E6%9C%AC-%E6%9B%B2%E7%B5%82%E4%BA%BA%E6%9C%AA%E6%95%A3%E2%94%80%E2%94%80%E8%A8%98%E6%86%B6%E8%88%87%E7%9C%9F%E7%9B%B81.pdf",
+      "evidence_quote": "單元二、陽光下的刺刀──「713 事件」與「山東流亡師生冤獄案」",
+      "how": "curl+pdftotext+grep",
+      "confidence": "低"
+    },
+    {
+      "line": 133,
+      "sentence": "對山東師生而言，名譽畢業證書遲到了七十多年，卻正好回應他們當年的訴求，他們要的從來只是讀書。",
+      "claim": "山東師生拿到（或適用）名譽畢業證書",
+      "verdict": "⚠️",
+      "correct": "[^12] 只說教育部盤點 815 人（教育人員 560、學生 255）並訂原則，沒提山東流亡師生在名單內或已頒證；寫法把可能性寫成已發生",
+      "evidence_url": "https://nhrc.cy.gov.tw/en-US/News_Content.aspx?n=9897&sms=12375&s=7546",
+      "evidence_quote": "Among them, 560 were educators and 255 were students, with National Taiwan University having the highest number of cases at 76.",
+      "how": "curl+grep（原站 403，改抓 Wayback 2026-08-15 存檔）",
+      "confidence": "低"
+    },
+    {
+      "line": 143,
+      "sentence": "山東師生當年從海上來，校長們的遺體留在台北馬場町",
+      "claim": "校長遺體留在馬場町",
+      "verdict": "⚠️",
+      "correct": "馬場町是刑場；張敏之墓在陽明山（公視 2011 報導學生上陽明山為張敏之掃墓）。可改成「校長們在台北馬場町被槍決」",
+      "evidence_url": "https://news.pts.org.tw/article/82472",
+      "evidence_quote": "今天一起到陽明山上、為在事件中罹難的山東籍校長張敏之掃墓",
+      "how": "curl+grep",
+      "confidence": "低"
+    }
+  ],
+  "citation_mismatch": [
+    {
+      "line": 45,
+      "claim": "連十四、五歲的孩子也不放過",
+      "cited": "[^1][^4]",
+      "actually_in": "[^10] 國史館論文「及至十四、五歲的小男生被拉出編兵，卒引發高年生不滿」（[^4] 只寫 underage）"
+    },
+    {
+      "line": 45,
+      "claim": "唐克忠與李樹民站上司令台、李樹民手臂受傷",
+      "cited": "[^1][^4]",
+      "actually_in": "[^10]「唐克忠及2分校李樹民站上司令臺……李樹民自司令臺跳下，右臂遭刺刀刺傷」（[^4] 寫 flag-raising platform，另一名學生未具名；[^1] 只列被刺者姓名）"
+    },
+    {
+      "line": 45,
+      "claim": "幾天前從廣州搭船抵達馬公",
+      "cited": "[^1][^4]",
+      "actually_in": "[^10]（第二批 7 月 7 日抵馬公）、[^11]、[^17]「從廣州搭船到了澎湖……到達之後的幾天，也就是7月13號」"
+    },
+    {
+      "line": 67,
+      "claim": "高年級生才鼓譟抗議",
+      "cited": "[^1][^4]",
+      "actually_in": "[^10]「卒引發高年生不滿，開始鼓譟」"
+    },
+    {
+      "line": 51,
+      "claim": "流亡的目的是繼續讀書",
+      "cited": "[^8]",
+      "actually_in": "[^17] 陳曉怡「流亡是為了學生們想要讀書」（[^8] 只寫不願被共產黨統治）"
+    },
+    {
+      "line": 55,
+      "claim": "碑文：十七歲及齡男生從軍並續受中學課程，另成立子弟學校",
+      "cited": "[^1][^11]",
+      "actually_in": "紀念碑實物（Wikimedia Commons File:713-memorial-trail.jpg 照片可讀）；[^11] 展示腳本只有碑的縮圖、無碑文文字。同內容亦見 [^10] 引教育部穗中字第5411號訓令"
+    },
+    {
+      "line": 97,
+      "claim": "碑文記載七人 12/11 在台北馬場町處死刑；本案槍決地點為馬場町",
+      "cited": "[^4][^11][^15]",
+      "actually_in": "紀念碑碑文照片「於十二月十一日在臺北馬場町被處死刑」與 [^10]「11日，張敏之等7員押往臺北馬場町執行槍決」；[^15] 只講馬場町刑場通論，[^4] 無馬場町"
+    },
+    {
+      "line": 124,
+      "claim": "2009 年 8 月 6 日設置紀念公園",
+      "cited": "[^7][^11]",
+      "actually_in": "碑文落款「中華民國九十八年八月六日」；[^1] 寫 August 2009。[^7] 連不上，[^11] 反寫「2008 年澎湖縣政府於觀音亭西側海堤興建紀念碑」"
+    },
+    {
+      "line": 124,
+      "claim": "2007 年行政院核定興建紀念碑",
+      "cited": "[^7][^11]",
+      "actually_in": "[^10]「2007年7月，行政院秘書長陳景峻交行政院經濟建設委員會副主委張景森進行規劃」（[^11] 寫的是 2007 民進黨建議）"
+    },
+    {
+      "line": 124,
+      "claim": "2011-07-13 趙世璋弔祭、王若愚王文燮陪同、兩人官至上將",
+      "cited": "[^7][^11]",
+      "actually_in": "[^11] 只有「2011 年 7 月 13 日國防部在觀音亭紀念碑舉行弔祭儀式」；趙世璋見中文維基百科〈山東流亡師生冤獄案〉；王文燮、王若愚出席見中央社 2011-07-13 稿（大紀元轉載，Wayback）；二級上將見維基人物條目。[^7] 連不上無法確認"
+    }
+  ],
+  "rewrite_needed": false,
+  "notes": "做法：照 FACTCHECK-PIPELINE 判為 A 級（敏感人權、約 9,000 字）跑 Phase 1–4 加 Phase 5 一致性掃描；17 條腳註全部 curl，PDF 用 pdftotext 後壓平再 grep。 來源狀況：[^7] 退輔會電子報整站連線逾時（連首頁都 000），Wayback 無快照，三句「退輔會寫…」判 🔴；[^6][^12] 人權會原站 403，改抓 Wayback 存檔可讀；[^11] 展示腳本沒有碑文文字，碑文改用 Wikimedia Commons 的碑面照片（2000×1500）判讀，碑文落款 2009-08-06、內容含十七歲條款、七人姓名、馬場町。 最有用的是 [^10] 國史館黃翔瑜論文（文章有掛但很多句沒掛到它）：一句就推翻宣判日（11/10 判決書、11/14 宣判），也記載「鳴槍示警」，並給出第三個人數說法（約 7 千名師生赴澎）與台中事件 39 人被捕（文章依黃端禮寫 38，有標明出處，判 ✅）。 一致性：遷澎人數三說、38/39 人、四五百/碑文七百人，文章都有具名出處，不算矛盾。台北時報 [^4] 是 2016 年整理，七份目擊證詞「沒提開槍」這句忠實，但同篇另一來源 [^10] 有鳴槍示警，說明框寫成一概傳聞。 最花時間：[^7] 的替代來源與碑文原文。WebSearch 5 次，只當線索；判定都回到 curl 原文或碑面照片。共享 scratchpad 的 h2t.py 中途被別的分身覆寫，之後改用自己子資料夾的腳本，已產出的文字檔不受影響。 not_checked：第 143 行「紀念碑面對台灣海峽」、封面圖授權欄位。 退回門檻：（❌＋👻）/（已查−💬）= 1/124 = 0.8%，低於 10%。"
+}
