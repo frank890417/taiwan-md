@@ -168,7 +168,9 @@ jobs:
 
       # Cache prep (git-only, no Playwright): mv OG cache for renamed articles so a
       # rename is a cache hit, not a ~900-image re-render.
+      # 只有舊版需要：新版看內容指紋，改名只重畫那一張，舊檔名的圖留著給已分享的網址。
       - name: Sync OG cache for renamed articles
+        if: env.OG_ENGINE == 'browser'
         timeout-minutes: 2
         run: node scripts/tools/og-rename-sync.mjs --since '30 days ago'
 

@@ -113,12 +113,16 @@ related:
 - **6 張沒圖，會退回預設花磚圖**（舊版有圖）。原因是譯文本身混了不該有的字，修好文章就會自動畫出來：
   `ja/food/eel-noodles`（鳝）、`ja/food/taiwan-sauces-and-seasonings`（酱）、`ja/lifestyle/diabetes`（纳）、`ko/people/hong-chih-kuo-taiwanese-left-handed-pitcher`（垒）、`ko/economy/taiwan-beer`（专卖）、`ko/people/liao-chiung-chih`（混進泰文）。
 - 554 張（有照片的）比舊版大。
+- **`deploy.yml` 的新步驟還沒在真正的部署跑過**，只在暫時的 workflow 量過產生器與快取。合併後第一次部署應該看到：還原圖快取落空、Generate OG images 畫 5,791 張約一分鐘、Playwright 各步驟顯示 skipped、Save OG image cache 有跑。
+- **第一次部署要把約 5,800 張、282 MB 的新圖全部上傳到 Cloudflare**。平常一次只有幾百檔，這次會比平常久；「Deploy to Cloudflare (result)」最多等 15 分鐘，超過會判失敗（重跑即可，已上傳的不用再傳）。建議挑不趕著上線別的東西時合併。
+- 新圖是漸進式 JPEG，舊圖是基線式。主要平台都普遍支援，但沒有逐一實測。
 - 「部署時約 8 秒」是用分開量的步驟加起來的推估，要合併後看真正的部署才算數。沒動到文章的部署也會少掉還原瀏覽器快取的 3–5 秒。
 - 沒有在 LINE、Facebook、Threads、X 實際貼過。平台會快取舊圖，已分享過的連結要等它們重抓才會換。
 - 照片是自動裁切（找畫面重點），沒有逐張檢查臉有沒有被切到。
 - 只涵蓋四種語言，其他九語仍用預設花磚圖，跟舊版一樣。
 - PR 的兩道閘門（i18n-smoke-test、sticky-viewport-gate）還是會在動到分享圖時裝 Playwright，其實已經用不到，留給之後清。
-- 甦醒協議沒有讀完：只讀了 MANIFESTO 身份段與交接段，以及這次碰到的檔案的規範。
+- 副標的粗細與英文字體照哲宇選的第一版：副標仍是宋體粗體，英文用思源宋體的拉丁字。中途試過副標改細、英文換 Newsreader，只出現在花磚那版樣張。
+- 這班沒有寫記憶檔。甦醒協議沒有讀完：只讀了 MANIFESTO 身份段與交接段，以及這次碰到的檔案的規範。
 
 ## 八、順手發現
 
