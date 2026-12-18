@@ -1,9 +1,9 @@
 ---
-title: '杉林溪：一つの滝が、いかにして伐採場を森へと戻したか'
-description: '南投県竹山市の「渓底」、伐採と木材運搬、そして九二一地震から、松瀧岩瀑布、台湾ツツジ、自然教育に至るまで。杉林溪の谷がいかにして再び水と共に生きる術を学んだのかを描きます。'
+title: '杉林渓：一つの滝が、いかにして伐採場を森へと戻したか'
+description: '杉林渓は南投県竹山鎮に位置し、標高は約1,600〜1,800メートルで、加走寮渓の両岸に広がっています。かつては伐採場でしたが、民国52年（1963年）に伐採を停止し、民国69年（1980年）に溪頭から杉林渓までの約17キロメートルの道路が完成しました。1999年の九二一地震により唯一の連絡道路が寸断され、園区は2003年まで休業を余儀なくされました。民国100年（2011年）に自然教育センターを設立し、101年（2012年）には環境教育施設としての認定を取得しました。青龍瀑布は落差116メートルあり、森の中を通る遊歩道は約1,800メートルです。'
 date: 2026-08-15
 category: 'Nature'
-tags: ['杉林溪', '南投', '竹山', '森林', '滝', '環境教育']
+tags: ['杉林渓', '南投', '竹山', '森林', '滝', '環境教育']
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -15,10 +15,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-19T15:35:53.473588+00:00'
+translatedAt: '2026-12-18T21:34:02.439417+00:00'
 ---
 
 ![杉林渓の森と谷の景観](/article-images/nature/sun-link-sea-forest-valley.webp)

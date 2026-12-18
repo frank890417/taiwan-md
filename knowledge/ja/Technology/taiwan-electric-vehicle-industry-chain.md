@@ -1,9 +1,10 @@
 ---
-title: '台湾電動車産業チェーンの発展'
-description: '電池技術から充電インフラまで、台湾電動車産業の完全なエコシステムと2030年ネットゼロ転換戦略を探る'
+title: '台湾の電気自動車サプライチェーンの発展'
+description: 'ネットゼロ目標達成の鍵となる、台湾の電気自動車（EV）サプライチェーンは、半導体からモーター制御に至るまで独自の生態系を形成しています。運輸部門は温室効果ガス排出量の14%を占めています。政府は公共交通機関を先行させ、2030年までに市バスの電動化、乗用車とバイクの販売比率をそれぞれ30%、35%に引き上げ、2040年までの全面電動化を目指しています。鴻海（Hon Hai）のMIHプラットフォームには2,000社以上の企業が参画し、Gogoroのバッテリー交換ネットワークは2,500か所以上に及び、電動バイクの急速充電規格はIECの国際標準にも採用されました。しかし、電池セルに関しては中日韓との差が最も顕著であり、アジア太平洋地域のサプライチェーン拠点として定着できるかは、全固体電池の量産、車載用チップ、および充電インフラ整備のスピードにかかっています。'
 date: 2026-03-18
 category: 'Technology'
-tags: ['電動車', '電池技術', '充電インフラ', 'ネットゼロ転換', 'グリーン輸送']
+tags:
+  ['電気自動車', '電池技術', '充電インフラ', 'ネットゼロ転換', 'グリーン輸送']
 subcategory: '電動車與移動'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +15,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣電動車產業鏈發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:980bdc44c4cec7a3'
 sourceBodyHash: 'sha256:87a6d0a0e784adbe'
-translatedAt: '2026-10-03T02:34:18+08:00'
+translatedAt: '2026-12-18T21:48:52.177791+00:00'
 ---
 
 # 台湾電動車産業チェーンの発展

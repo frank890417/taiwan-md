@@ -1,9 +1,9 @@
 ---
-title: '客家料理文化'
-description: '客家人による豊かで多様な食文化。擂茶の奥深い香気から野姜花粽（やきょうかぞう）の山里の趣まで、客家の勤勉で地元の食材を活かす知恵が表現されています。'
+title: '客家の食文化'
+description: '客家の食文化は、農作業による労働に応えるべく「塩味、脂っこさ、香り」を特徴としています。擂茶（レイチャ）、野薑花（ノキョウカ）の粽、客家小炒から福菜や梅乾菜に至るまで、その土地の食材を活用し、無駄なく使い切る保存の知恵が示されています。擂茶は戦後の広東省河婆からの移民とともに伝わった可能性があり、台湾初の擂茶専門店は1999年3月に北埔老街に開店しました。内湾の野薑花粽は、根茎を乾燥させて粉末にすることで味の素の代わりとしており、2009年にメディアで紹介されました。同じ芥菜でも、天日干しの程度や塩分量によって、鹹菜、福菜、または梅乾菜へと変化します。'
 date: 2026-03-19
 category: 'Food'
-tags: ['食べ物', '客家', '擂茶', '野姜花粽', '伝統料理', '民族文化']
+tags: ['グルメ', '客家', '擂茶', '野薑花粽', '伝統料理', '民族文化']
 subcategory: '族群飲食'
 author: 'Taiwan.md'
 featured: false
@@ -19,10 +19,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:01+08:00'
+translatedAt: '2026-12-18T21:27:40.165648+00:00'
 ---
 
 # 客家料理文化
