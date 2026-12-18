@@ -37,10 +37,10 @@ sporeLinks:
     date: '2026-04-06'
     url: 'https://x.com/taiwandotmd/status/2041042663613608298'
 translatedFrom: 'Culture/台灣宗教與寺廟文化.md'
-sourceCommitSha: '51ca34811c'
-sourceContentHash: 'sha256:01c4f0dc3dfa933b'
-sourceBodyHash: 'sha256:c1ede9465642c15f'
-translatedAt: '2026-12-15T22:33:38.637366+00:00'
+sourceCommitSha: '5fc39a4a33'
+sourceContentHash: 'sha256:3e355227117bb9f8'
+sourceBodyHash: 'sha256:18b0585085e6d5fb'
+translatedAt: '2026-12-17T08:43:07+00:00'
 ---
 
 # Religiöses Glauben in Taiwan: Ein Imperium des Glaubens, das aus der Angst erwuchs
@@ -109,7 +109,7 @@ Auch Tudigong hat diesen Weg gegangen. Ursprünglich war er der Gott des Ackers 
 
 Jedes Jahr im dritten Mondmonat wird die gesamte Insel von einem religiösen Marsch übernommen.
 
-Die Mazu-Pilgerreise des Dajia Zhenlan-Tempels beginnt 2025 am Abend des 4. April um 22:45 Uhr und endet am 13. April mit der Rückkehr der Gottheit. Über neun Tage und acht Nächte durchquert sie 21 Gemeinden in den vier Landkreisen Taichung, Changhua, Yunlin und Chiayi, besucht fast hundert Tempel und legt eine Gesamtdistanz von 340 Kilometern zurück[^8]. Der Discovery Channel listete dies im Jahr 2004 als eines der drei größten religiösen Ereignisse der Welt auf[^9]. Im Jahr 2009 nahm die UNESCO den Mazu-Glauben in das Verzeichnis des immateriellen Kulturerbes der Menschheit auf[^10].
+Die Mazu-Pilgerreise des Dajia Zhenlan-Tempels beginnt 2025 am Abend des 4. April um 22:45 Uhr und endet am 13. April mit der Rückkehr der Gottheit. Über neun Tage und acht Nächte durchquert sie 21 Gemeinden in den vier Landkreisen Taichung, Changhua, Yunlin und Chiayi, besucht fast hundert Tempel und legt eine Gesamtdistanz von 340 Kilometern zurück[^8]. Der Discovery Channel listete dies im Jahr 2004 als eines der drei größten religiösen Ereignisse der Welt auf[^9]. 2009 nahm die UNESCO den von China nominierten Eintrag „Mazu-Glaube und -Bräuche“ in die Repräsentative Liste des immateriellen Kulturerbes der Menschheit auf. Die Beschreibung behandelt Glauben und Bräuche an der chinesischen Küste und auf der Insel Meizhou. Der Dajia-Zhenlan-Tempel und Taiwan werden darin nicht erwähnt[^10].
 
 Ein besonderes Merkmal während des Marsches sind die **Versorgungsposten entlang der Route**. Diese werden nicht vom Tempel organisiert, sondern von den Anwohnern spontan bereitgestellt: kostenlose Reisnudeln, Sesamöl-Hühnersuppe, Massagen, Schmerzmittel, Rasierer, Damenhygieneartikel und Sportgetränke. „Mazu zieht um, alle helfen mit.“[^11] Eine alte Großmutter spart vielleicht das ganze Jahr über Geld, nur um an diesen Tagen eine Suppe für hundert Menschen kochen zu können. Sie kennt diese Gläubigen nicht, und die Gläubigen kennen sie nicht, aber Mazu kennt sie alle.
 
