@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T19:31:18+08:00",
-    "zhCommitHead": "1dbe7bb175",
+    "lastUpdated": "2026-12-18T19:32:47+08:00",
+    "zhCommitHead": "0a2b6d299d",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 5,
         "metadata_stale": 61,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "vi": {
@@ -114187,7 +114187,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 36223,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -210905,8 +210918,8 @@
           "sourceContentHash": "sha256:5e692c36a081bbea",
           "sourceBodyHash": "sha256:82f48353c7b49d9a",
           "translatedAt": "2026-12-18T08:29:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0a2b6d29",
+          "translationLastModified": "2026-12-18T19:31:19+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 39658,
@@ -211478,8 +211491,8 @@
           "sourceContentHash": "sha256:6778bf09528a8bfa",
           "sourceBodyHash": "sha256:581f50d9ee18deed",
           "translatedAt": "2026-12-18T08:29:16+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "0a2b6d29",
+          "translationLastModified": "2026-12-18T19:31:19+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 36359,
@@ -251657,8 +251670,8 @@
           "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-18T10:26:24.230802+00:00",
-          "translationLastCommit": "9427203b",
-          "translationLastModified": "2026-12-14T11:06:48+08:00",
+          "translationLastCommit": "0a2b6d29",
+          "translationLastModified": "2026-12-18T19:31:19+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 34483,

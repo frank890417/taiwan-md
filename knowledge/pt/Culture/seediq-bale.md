@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-14T09:24:22+08:00'
+translatedAt: '2026-12-18T10:31:34.494893+00:00'
 ---
 
 > **Resumo em 30 segundos:** "Seediq Bale" é um épico histórico de 2011 dirigido por Wei Te-sheng, baseado no Incidente de Wushe de 1930. O título significa "pessoas verdadeiras" na língua Seediq. As duas partes, "A Bandeira do Sol" e "A Ponte do Arco-Íris", somam 276 minutos e custaram cerca de NT$700 milhões, sendo a produção mais cara da história do cinema de Taiwan. O pastor Atayal Lin Ching-tai interpreta o Moana·Ludao de meia-idade; a maioria dos atores principais são não profissionais de povos indígenas, e o filme é falado predominantemente em Seediq. Foi selecionado para a 68ª Competição Principal do Festival de Veneza, venceu o prêmio de Melhor Filme no 48º Golden Horse Awards e arrecadou cerca de NT$810 milhões em Taiwan, chegando também à lista de nove finalistas para o Oscar de Melhor Filme Estrangeiro. O filme transformou o Incidente de Wushe — que antes ocupava apenas duas linhas nos livros didáticos — em quatro horas e meia de reflexão coletiva para todo o país, deixando uma questão sem resposta: a quem pertence o direito de interpretar esta história? [^1][^3][^6][^15]
@@ -162,10 +162,11 @@ Por outro lado, quando o filme se torna a única fonte de conhecimento sobre o I
 
 ## Leitura Complementar
 
-- [Wei Te-sheng](/pt/people/wei-te-sheng-taiwanese-epic-filmmaker) — A trajetória do diretor de "Cape No. 7" até a Competição Principal de Veneza
-- [Moana·Ludao](/pt/people/mona-rudao) — O protótipo do protagonista, o Incidente de Wushe e as memórias subsequentes
-- [História e Movimento de Reconhecimento dos Povos Indígenas de Taiwan](/pt/history/indigenous-peoples-history-and-naming-movement) — O contexto do reconhecimento oficial dos Seediq em 2008
-- [Reconhecimento dos Povos Indígenas](/pt/politics/indigenous-name-rectification) — O movimento de reconhecimento e suas instituições
+- [Wei Te-sheng](/pt/people/wei-te-sheng-taiwanese-epic-filmmaker) — A trajetória do diretor de 《海角七號》 até a Competição Principal de Veneza
+- [Moana·Ludao](/pt/people/mona-rudao) — O protótipo do protagonista do filme, o Incidente de Wushe e as memórias subsequentes
+- [História dos Povos Indígenas de Taiwan e o Movimento de Redesignação](/pt/history/indigenous-peoples-history-and-naming-movement) — O contexto da redesignação do povo Seediq em 2008
+- [Redesignação dos Povos Indígenas](/pt/politics/indigenous-name-rectification) — O movimento de redesignação e suas instituições
+- [Seediq](/culture/賽德克) — O povo Seediq além do filme: os três grupos linguísticos, a migração após o Incidente de Wushe e a redesignação de 2008
 
 ## Fontes das Imagens
 
