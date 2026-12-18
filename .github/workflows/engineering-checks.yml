@@ -18,6 +18,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        # 只少抓大型圖檔與原始資料傾印（約 530MB／1.5GB），程式、文章、測試一個不少。
+        # 2026-12-19 在同規則的 clone 實跑對過：pytest、test:contracts 680 條、
+        # astro check 1,901 檔，數量與完整 checkout 相同。
+        # docs/brand、reports 底下有會被型別檢查掃到的程式檔，所以只排圖片副檔名。
+        # 新測試若要讀這些資料夾，會在 CI 直接找不到檔而紅，把那一行拿掉即可。
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/public/article-images/
+            !/public/images/
+            !/public/brand/
+            !/data/PanSci/
+            !/data/TFT/
+            !/data/NML/
+            !/data/NMTH-overseas/
+            !/docs/brand/**/*.png
+            !/docs/brand/**/*.jpg
+            !/docs/brand/**/*.webp
+            !/reports/announcements/**/*.png
+            !/reports/announcements/**/*.jpg
+            !/reports/assets/**/*.png
+            !/reports/assets/**/*.jpg
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
@@ -41,6 +64,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        # 只少抓大型圖檔與原始資料傾印（約 530MB／1.5GB），程式、文章、測試一個不少。
+        # 2026-12-19 在同規則的 clone 實跑對過：pytest、test:contracts 680 條、
+        # astro check 1,901 檔，數量與完整 checkout 相同。
+        # docs/brand、reports 底下有會被型別檢查掃到的程式檔，所以只排圖片副檔名。
+        # 新測試若要讀這些資料夾，會在 CI 直接找不到檔而紅，把那一行拿掉即可。
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/public/article-images/
+            !/public/images/
+            !/public/brand/
+            !/data/PanSci/
+            !/data/TFT/
+            !/data/NML/
+            !/data/NMTH-overseas/
+            !/docs/brand/**/*.png
+            !/docs/brand/**/*.jpg
+            !/docs/brand/**/*.webp
+            !/reports/announcements/**/*.png
+            !/reports/announcements/**/*.jpg
+            !/reports/assets/**/*.png
+            !/reports/assets/**/*.jpg
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
@@ -58,6 +104,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        # 四個子專案只需要自己的資料夾；cli 的測試會走訪真的 knowledge/ 並讀
+        # src/config/languages.mjs（少了會靜靜跳過兩條），所以這兩個也抓。
+        # 2026-12-19 同規則 clone 實跑：cli 77 條、workers/mcp 4 條、harvest/ui 30 檔，與完整版相同。
+        with:
+          sparse-checkout: |
+            docs/semiont/harvest
+            workers/mcp
+            cli
+            knowledge
+            src/config
       - uses: actions/setup-node@v5
         with:
           node-version-file: .nvmrc
