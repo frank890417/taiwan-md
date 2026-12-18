@@ -1,9 +1,9 @@
 ---
-title: '타이완 우주 산업 발전: 위성 제조 강국, 그러나 자국 로켓은 없다'
-description: '타이완은 매년 전 세계를 위해 수백억 원대의 전자 부품을 조립하지만, 2025년이 되어서야 첫 번째 서브미터급 해상도 위성을 궤도에 올렸다——기술 자립, 국제적 현실, 상업 우주 꿈에 관한 이야기'
+title: '대만 우주 산업의 발전: 위성 제조 강국이지만 자체 로켓은 없다'
+description: '1991년 정부는 국가과학기술위원회 산하에 국가우주계획실을 설립했습니다. 1999년 포사트-1호(FORMOSAT-1)가 발사되었으며, 2017년에는 포사트-5호의 핵심 부품 국산화율이 50%를 넘어섰습니다. 2025년 11월 21일에는 포사트-8호의 첫 번째 위성인 FS-8A가 SpaceX의 팰컨 9호에 실려 발사되었으며, 해상도는 서브미터급에 도달하고 핵심 부품 국산화율은 84%를 달성했습니다. 2019년에 확정된 제3기 우주 계획은 원래 NT$251억이었으나, 2025년 10월 행정원에서 이를 NT$710억으로 확대하고 기간을 2031년까지 연장했습니다. 포사트-8호 위성군은 총 8기로 구성되며, 2031년까지 배치를 완료할 예정입니다.'
 date: 2026-03-29
 category: 'Technology'
-tags: ['우주 산업', '위성', 'TASA', '포모샛', '우주 기술', '상업 우주']
+tags: ['우주 산업', '위성', 'TASA', '포사트', '우주 기술', '상업 우주']
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
 featured: true
@@ -13,10 +13,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-11-18T00:49:11+08:00'
+translatedAt: '2026-12-18T15:42:50.493187+00:00'
 ---
 
 # 타이완 우주 산업 발전: 위성 제조 강국, 그러나 자국 로켓은 없다

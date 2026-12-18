@@ -1,22 +1,23 @@
 ---
-title: '동방그룹: 상하이 방직공장에서 대만 최다 각형 상업제국까지'
-description: '87년 전 상하이의 작은 방직공장이 어떻게 10대 산업을 아우르고 자산 3조 원을 넘는 대만 상업제국으로 성장했는가? 동방그룹의 발전사는 대만 기업인의 영광에서 정치적 리스크에 이르는 궤적을 증명한다'
+title: 'Far Eastern Group: 상하이 방직 공장에서 대만에서 가장 다각화된 비즈니스 제국까지'
+description: '1937년 24세의 서유상(徐有庠)은 상하이에서 동무화량행을 설립하였고, 1945년에는 원동직조공장을 세웠으며, 1949년에는 기계 설비를 해체하여 대만으로 운반해 재건하였습니다. 1953년에는 원동방직을 설립했습니다. 그룹은 이후 1957년 아시아 시멘트 설립, 1967년 원동백화점 개설, 1989년 원지대학교 창립, 1996년 원전텔레콤 설립으로 사업을 확장해 나갔으며, 1993년 서욱동(徐旭東)이 경영권을 승계했습니다. 2021년 11월 그룹은 중국 본토로부터 4억 7,400만 위안(약 NT$20.6억)의 중벌을 받았습니다. 2024년 말 기준 총자산은 3조 4,104억 원에 달하며, 산하에 10개의 상장 및 비상장 기업을 두고 있습니다.'
 date: 2026-03-24
-category: Economy
-tags: [기업, 그룹기업, 다각경영, 방직업, 대만기업인, 정치적리스크]
+category: 'Economy'
+tags:
+  ['기업', '그룹 기업', '다각화 경영', '방직업', '대만 기업', '정치적 리스크']
 subcategory: '企業列傳'
-author: Taiwan.md
+author: 'Taiwan.md'
 readingTime: 8
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Economy/台灣企業：遠東集團.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Economy/台灣企業：遠東集團.md'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: 2026-05-01T22:19:01+08:00
+translatedAt: '2026-12-18T15:55:11.291493+00:00'
 ---
 
 2021년 11월, 대만 경계를 충격에 빠뜨린 소식이 전해졌다. 동방그룹이 중국 정부로부터 4억 7400만 위안(약 206억 신대만 달러)의 중징계를 받은 것이다. 이유는 "환경보호, 토지 이용, 직업 건강 등 위반 행위"였지만, 모든 사람이 알고 있듯 이것은 단순한 규제 문제가 아니었다.

@@ -1,10 +1,8 @@
 ---
-title: '대만 잡지: 《자유중국》에서 《차오롄즈》까지, 한 권씩 넘겨지고 다시 스쳐 지나간 독서사'
-description: '1960년 레이전은 《자유중국》 때문에 10년형을 선고받고 투옥되었다. 2024년에는 35년 동안 183만 가정과 함께한 《차오롄즈》가 종이책 구독을 중단했다. 2025년에는 창간 60년을 맞은 《리더스 다이제스트》 중문판이 막을 내렸다. 대만 독자들이 넘겨 읽던 것은 이제 한 페이지씩 밀어 넘겨진다.'
+title: '대만 잡지: 《자유중국》에서 《교련지》까지, 한 권 한 권 넘겨지고 다시 스크롤되는 독서사'
+description: '1960년 9월 4일 레이천이 《자유중국》 때문에 징역 10년을 선고받았다; 1979년 8월 《메이리다오》 잡지 창간, 발행량이 곧 8만 부로 치솟았다. 1981년 6월 《천하잡지》 창간, 창업자 인윈펑은 당시 《월스트리트 저널》 타이완 특파원이었다; 2001년 5월 31일 《일주간》 타이완판 출시, 2018년 4월 4일 종이판 중단. 2024년 1월 《교련지월간》이 종이 구독 중단을 발표, 1989년 창간 이래 35년, 183만 가정을 동행한 세월을 마감했다; 2025년 7월 《독자문집》 중문판이 창간 60년 만에 폐간됐다.'
 date: 2026-05-11
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '出版與媒體'
 tags:
   [
     '대만 잡지',
@@ -14,21 +12,23 @@ tags:
     '메이리다오',
     '천하잡지',
     '일주간',
-    '리더스 다이제스트',
-    '차오롄즈',
+    '독자문집',
+    '교련지',
     '당외운동',
   ]
-readingTime: 14
+subcategory: '出版與媒體'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-11
 lastHumanReview: false
-featured: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-05-12T21:49:54+08:00'
+translatedAt: '2026-12-18T15:33:57.357372+00:00'
 ---
 
 # 대만 잡지: 《자유중국》에서 《차오롄즈》까지, 한 권씩 넘겨지고 다시 스쳐 지나간 독서사
