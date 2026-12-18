@@ -1,17 +1,17 @@
 ---
-title: '半世紀、台湾を世界にどう伝えてきたか：『光華画報』から『台湾光華オンライン誌』へ'
-description: '1976年の創刊、改名、多言語出版から、デジタルデータベースと多言語ウェブサイトへ。『台湾光華』はいかに映像、報道、翻訳を通じて世界に台湾を説明し続け、また台湾自身が時代を振り返るための資料を保存してきたか。'
+title: '半世紀、いかにして台湾を世界へ伝えてきたか：『光華画報』から『台湾光華オンライン誌』まで'
+description: '1976年に外交部が『光華画報』を創刊し、1978年に『光華』へ改称、2006年には正式に『台湾光華雑誌』となりました。中英二ヶ国語の紙媒体を核とし、1984年には初の叢書『現代の人物に会う』を刊行、2015年12月にはインドネシア語、タイ語、ベトナム語によるデジタル隔月刊を追加しました。雑誌は100以上の国々で発行されており、300号分、数千万字に及ぶ内容をデジタルデータベース「Treasures of Taiwan」として整理しています。2026年には創刊50周年を迎えるにあたり、公式には古い写真による回顧とデジタル転換への展望を通じて、半世紀にわたる対外報道の歩みを振り返ります。'
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
-    'about',
+    '概要',
     '台湾光華',
     'Taiwan Panorama',
     '雑誌',
     '出版',
-    'デジタル変革',
-    '文化発信',
+    'デジタル転換',
+    '文化伝播',
     '台湾の物語',
   ]
 subcategory: '出版與媒體'
@@ -28,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-09T19:34:15+08:00'
+translatedAt: '2026-12-18T19:34:22.309811+00:00'
 ---
 
 # 半世紀、台湾を世界にどう伝えてきたか：『光華画報』から『台湾光華オンライン誌』へ
