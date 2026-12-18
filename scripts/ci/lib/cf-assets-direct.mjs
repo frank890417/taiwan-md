@@ -221,6 +221,7 @@ export async function deployDirect(o) {
       files: m.files,
       uploaded: need,
       uploadBytes,
+      manifest: m.manifest,
       result: res.result,
     };
   }
@@ -229,6 +230,7 @@ export async function deployDirect(o) {
     files: m.files,
     uploaded: need,
     uploadBytes,
+    manifest: m.manifest,
     completionJwt,
   };
 }
