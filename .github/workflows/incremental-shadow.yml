@@ -12,9 +12,12 @@ on:
 permissions:
   contents: read
   actions: read
+# 部署常被下一筆 push 取消，被取消的那次也會送事件過來（只會被下面的 if 跳過）。
+# 所以把部署的結果放進 group：跳過的那些自己一組，不會擠掉真正在對賬的。
+# 不取消進行中的：正在跑的做完，中間來的只留最新一筆排隊，基準才接得起來。
 concurrency:
-  group: incremental-shadow-${{ github.ref }}
-  cancel-in-progress: true
+  group: incremental-shadow-${{ github.event.workflow_run.conclusion || 'manual' }}
+  cancel-in-progress: false
 jobs:
   shadow:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
@@ -40,8 +43,9 @@ jobs:
       - name: 取回上一次的狀態（沒有就當第一次）
         run: |
           mkdir -p /tmp/prev
-          # 用名稱篩（檔名查詢要 workflow 已經在預設分支上才查得到）
-          id=$(gh run list --branch "${GITHUB_REF_NAME}" --status success --limit 30 --json databaseId,workflowName -q 'map(select(.workflowName == "Incremental build shadow"))[0].databaseId // empty' || true)
+          # 先用檔名查（workflow 在預設分支上才查得到）；查不到再退回用名稱篩
+          id=$(gh run list --workflow incremental-shadow.yml --branch "${GITHUB_REF_NAME}" --status success --limit 1 --json databaseId -q '.[0].databaseId // empty' 2>/dev/null || true)
+          [ -n "$id" ] || id=$(gh run list --branch "${GITHUB_REF_NAME}" --status success --limit 200 --json databaseId,workflowName -q 'map(select(.workflowName == "Incremental build shadow"))[0].databaseId // empty' || true)
           if [ -n "$id" ] && gh run download "$id" -n incremental-shadow-state -D /tmp/prev-dl 2>/dev/null; then
             tar -I zstd -xf /tmp/prev-dl/state.tar.zst -C /tmp/prev && echo "基準來自 run $id：$(cat /tmp/prev/sha)"
           else
