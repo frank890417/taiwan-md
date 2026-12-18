@@ -1,34 +1,34 @@
 ---
-title: 'Migrasi Pemerintah Republik Tiongkok ke Taiwan dan Rekonstruksi Pasca-Perang'
-description: 'Yen Chia-kan berjalan dari Fujian, menyaksikan sejarah migrasi Pemerintah Republik Tiongkok ke Taiwan pada tahun 1949. 1,2 juta militer dan warga sipil, 38 tahun darurat militer, reformasi lahan — bagaimana sejarah ini membentuk kembali Taiwan?'
+title: 'Pemindahan Pemerintah Nasional ke Taiwan dan Rekonstruksi Pasca-Perang'
+description: 'Setelah kekalahan dalam Perang Saudara Tiongkok pada tahun 1949, pemerintah Republik Tiongkok pindah ke Taipei pada tanggal 7 Desember, dengan sekitar 1,2 juta personel militer dan warga sipil yang ikut pindah ke Taiwan. Dekrit darurat militer yang diundangkan pada bulan Mei tahun yang sama berlangsung selama 38 tahun 2 bulan hingga dicabut oleh Chiang Ching-kuo pada tahun 1987, di mana sekitar 140.000 orang terlibat dalam kasus politik selama periode tersebut. Pemerintah secara bersamaan mendorong kebijakan pengurangan sewa 375, pelepasan tanah publik, dan program kepemilikan tanah bagi petani; reformasi moneter dilakukan pada Juni 1949 dengan penerbitan Dolar Baru Taiwan; menerima bantuan AS senilai US$1,482 miliar antara tahun 1951 hingga 1965; serta membangun desa militer (jun cun) untuk menempatkan keluarga tentara, yang membentuk kembali struktur populasi, pedesaan, dan ekonomi.'
 date: 2026-03-18
 category: 'History'
 tags:
   [
-    'Pemerintah Republik Tiongkok',
-    'Migrasi Pemerintah ke Taiwan',
+    'Pemerintah Nasional',
+    'Pemindahan Pemerintah ke Taiwan',
     'Rekonstruksi Pasca-Perang',
     '1949',
     'Perang Saudara Tiongkok',
-    'Migrasi Waishengren',
+    'Imigran Luar Provinsi',
     'Yen Chia-kan',
-    'Periode Darurat Militer',
+    'Masa Darurat Militer',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
-readingTime: 18
 image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-18T18:09:34.423193+00:00'
 ---
 
 # Migrasi Pemerintah Republik Tiongkok ke Taiwan dan Rekonstruksi Pasca-Perang

@@ -1,19 +1,19 @@
 ---
-title: 'Apa Saja Kebun Binatang di Taiwan: Yang Tertua Bukan di Muzak, dan yang Terbesar Bukan Hanya Kebun Binatang'
-description: 'Dari Yuanzai hingga menginap di akuarium laut, kebun binatang di Taiwan bukanlah daftar tempat wisata keluarga semata, melainkan rute pulau yang tumbuh bersama pendidikan kota, pariwisata, dan kelautan.'
+title: 'Kebun Binatang Apa Saja yang Ada di Taiwan: Yang Tertua Bukan di Muzah, yang Terbesar Juga Bukan Sekadar Kebun Binatang'
+description: 'Hanya ada tiga kebun binatang publik di Taiwan: Taipei, Hsinchu, dan Shou Shan di Kaohsiung. Kebun Binatang Taipei didirikan di Yuanshan pada tahun 1914 dan pindah ke Muzah pada tahun 1986; Kebun Binatang Hsinchu didirikan pada tahun 1936 dan merupakan yang tertua yang masih berada di lokasi aslinya; Shou Shan dibuka kembali pada tahun 2022. Sektor swasta mencakup Leofoo Village Safari Park yang bermula dari taman margasatwa pada tahun 1979, serta Leofoo Village Theme Park yang dibuka pada tahun 1994; untuk akuarium, terdapat National Museum of Marine Biology and Aquarium yang dibuka pada tahun 2000 dan Xpark yang terletak di samping Stasiun HSR Taoyuan pada tahun 2020, serta Yehliu Ocean World yang dibuka pada tahun 1981, sementara pertunjukan lumba-lumba di Formosa Ocean Park akan berakhir pada April 2026.'
 date: 2026-04-25
 category: 'Society'
 tags:
   [
     'kebun binatang',
-    'kebun binatang Taipei',
-    'kebun binatang Hsinchu',
-    'kebun binatang Shoushan',
+    'Kebun Binatang Taipei',
+    'Kebun Binatang Hsinchu',
+    'Kebun Binatang Shou Shan',
     'Xpark',
-    'akuarium laut',
-    'Afrocamp',
-    'Dunia Nakal',
-    'Taman Laut Farandau',
+    'Museum Nasional Biologi Laut dan Akuarium',
+    'Leofoo Village',
+    'Leofoo Village Theme Park',
+    'Formosa Ocean Park',
   ]
 subcategory: '動物與倫理'
 author: 'p3nchan'
@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '497d584ab6'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:71551db4749c3273'
 sourceBodyHash: 'sha256:bdae8f77b941b865'
-translatedAt: '2026-12-05T07:30:02.838888+00:00'
+translatedAt: '2026-12-18T17:29:29.368042+00:00'
 ---
 
 # Apa Saja Kebun Binatang di Taiwan: Yang Tertua Bukan di Muzak, dan yang Terbesar Bukan Hanya Kebun Binatang

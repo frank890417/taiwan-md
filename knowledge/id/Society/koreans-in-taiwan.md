@@ -1,15 +1,15 @@
 ---
-title: 'Orang Korea di Taiwan: Dari Sekolah Korea Kaohsiung ke Jaringan Hidup di Layar Ponsel'
-description: 'Orang Korea di Taiwan bukan sekadar sekelompok influencer yang terlihat, melainkan kehidupan sehari-hari yang teranyam dari komunitas lama di Kaohsiung, pendidikan bilingual, pertukaran pemuda, mahasiswa asing, dan keluarga.'
+title: 'Orang Korea di Taiwan: Dari Sekolah Korea di Kaohsiung hingga Jaringan Kehidupan Layar Ponsel'
+description: 'Pada tahun 2013, kelas sore di Sekolah Internasional Korea Kaohsiung hanya memiliki 20 siswa; anak-anak bersekolah di SD Taiwan pada pagi hari, lalu belajar bahasa Korea dan musik Siwu pada sore hari. Pada tahun 2016, terdapat 402 warga Korea yang tinggal di Kota Kaohsiung dan 120 anggota Asosiasi Korea. Pada tahun 2024, terdapat 2.418 siswa Korea yang datang ke Taiwan untuk belajar, sementara 2.150 siswa Taiwan pergi ke Korea, dengan Universitas Hanyang menjalin kemitraan dengan 34 universitas di Taiwan. Visa kerja musim panas Taiwan-Korea telah diterapkan sejak 2011 bagi pemohon berusia 18 hingga 34 tahun; belakangan ini, kreator konten di Taiwan seperti Weisuanren dan Jinzhengu membuat komunitas ini semakin dikenal luas.'
 date: 2026-08-21
 category: 'Society'
 tags:
   [
     'Orang Korea di Taiwan',
-    'imigran Korea',
-    'pertukaran Taiwan-Korea',
-    'Sekolah Korea Kaohsiung',
-    'kehidupan lintas budaya',
+    'Imigran Korea',
+    'Pertukaran Taiwan-Korea',
+    'Sekolah Internasional Korea Kaohsiung',
+    'Kehidupan Lintas Budaya',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-12-18T17:32:09.817496+00:00'
 ---
 
 ![Malam Kaohsiung. Kota ini pernah menjadi tempat kehidupan penting bagi Sekolah Korea Taiwan dan Persatuan Orang Korea Lokal.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)
