@@ -1,0 +1,668 @@
+{
+  "article": "knowledge/History/澎湖七一三事件.md",
+  "article_sha_before": "fa1934d9de51ce3daef0a7939ce2c5021a7d2e4e",
+  "verdict_rule": "文章的值只有一個轉述型來源支持（資料庫摘要、無註維基），而依原始檔案的研究、碑文或多個獨立來源給出不同的值 → 錯，即使文章標了「某某的整理寫」也一樣（比照後藤新平男爵 1903 照抄國圖、黃信介公正會照抄 [^1]、連葉只見 [^1]）：L92 宣判日、L103 38 人、L53 八校、紀念公園 2009-08-06、L99 獲釋。兩個同屬第一手的說法互相矛盾 → 並列不硬選，判寫法過頭（比照鹿窟事件供詞日期）：L99 年齡（本人口述 16、檔案名冊 19）、L3/L36 立碑年份（2008-12-15 揭碑 vs 文化部 2009 年 8 月與碑文落款）。事件本身成立、只是範圍、時序或語氣被放大，或場景細節只有維基轉引撐著（L139 倒地）→ 寫法過頭。某組判 🔴／⚠️ 而裁決在原文（含文章沒引的來源）找到支持 → 不成立，出處不在腳註的列腳註掛錯（比照後藤新平、李春生）。維基只當第二說，不單獨拿來判錯，也不單獨撐住文章。",
+  "issues": [
+    {
+      "id": 1,
+      "lines": [92],
+      "sentence": "中央研究院的整理寫，1949 年 11 月 10 日台灣保安司令部軍法處以破壞建軍等名義宣判七名師生死刑，12 月 11 日執行槍決。",
+      "issue": "11 月 10 日是判決書做成日，14 日才當庭宣判；判決書（38 安戎字第 009 號）本身標民國 38 年 11 月 14 日。只有 [^2] 中研院資料庫摘要把 10 日寫成宣判，文章照錄。",
+      "final": "錯",
+      "correct": "11 月 10 日做成判決書，14 日當庭宣判",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "案交臺灣保安司令部不到10日的審期，11月10日即做成判決書，14日當庭宣判。",
+      "evidence_note": "curl＋pdftotext＋grep。同文註 77：「「臺灣保安司令部判決書（38安戎字第009號）」（民國38年11月14日）」。另說：[^2]「1949年11月10台灣保安司令部軍法處以「破壞建軍」等名義宣判張敏生、鄒鑑等七名流亡師生死刑」。",
+      "found_by": {
+        "A": "❌",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L92 改「依軍法檔案，台灣保安司令部 1949 年 11 月 10 日做成判決書，14 日當庭宣判，以破壞建軍等名義判處七名師生死刑，12 月 11 日執行槍決。中央研究院的整理把 11 月 10 日寫成宣判日。」段尾已有 [^10]。 日期依 [^10] 所引判決書（38 安戎字第 009 號）與署詳字第 205 號檔案；「破壞建軍」見同文引判決理由「不僅破壞建軍」，判決主文罪名為叛亂罪。"
+    },
+    {
+      "id": 2,
+      "lines": [103],
+      "sentence": "黃端禮的口述補上導火線，……學生群情不平，引發抗議，該次事件共 38 名學生被捕。",
+      "issue": "1955 年台中事件被捕人數：只有 [^9] 黃端禮口述的資料庫摘要寫 38；[^10] 依檔案、紀念碑碑文、[^17] 策展人都寫 39。",
+      "final": "錯",
+      "correct": "39 名（口述摘要記為 38 名）",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "當日約有數百名學兵齊集臺中火車站前絕食抗議，而曹慕廷、洪連吉等39名遭憲兵逮捕，此謂「425臺中事件」。",
+      "evidence_note": "碑文（Wikimedia Commons File:713-memorial-trail.jpg 碑面照片判讀，lordway.com.tw/article/history/1938/ 轉錄 curl 對過）：「事後三十九人被捕管訓七個月」。[^17]「逮捕了領導參加的39名學生」。另說 [^9]：「此次事件共計有38名山東流亡學生遭到軍方逮捕」。 [^10] 此段出處為註 104 馬忠誠〈山東流亡師生奮鬥史〉、註 105 黃端禮〈山東流亡師生從編兵到復學的三大慘案〉與馬忠誠文。",
+      "found_by": {
+        "A": "❌",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L103 末句改「引發抗議。黃翔瑜論文、紀念碑碑文與特展策展人都記該次事件共 39 名學生被捕，黃端禮的口述摘要記為 38 名。」段尾補 [^10]。[^10] 的 39 名一段掛的是註 104、105（馬忠誠、黃端禮《山東文獻》文章），不是軍法檔案，故不寫「依檔案」。"
+    },
+    {
+      "id": 3,
+      "lines": [53],
+      "sentence": "教育部在 1949 年 6 月 20 日頒布訓令，核定煙台聯中、濟南第一至第六聯中、昌濰聯中等八校員生的安置方式。",
+      "issue": "只有 [^2] 摘要把辦法名寫成濟南一至六聯中；同句也掛的 [^10] 依檔案引的辦法名是濟南第 1 至 5、昌濰臨中等 8 校，並考定赴澎八校是濟南一至五、煙臺、昌濰、海岱，沒有濟南六聯中（維基同）。",
+      "final": "錯",
+      "correct": "煙台聯中、濟南第一至第五聯中、昌濰聯中等八校",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "其法源係據教育部頒布「穗中字第5411號訓令」與「山東煙臺聯中、濟南第1、2、3、4、5、昌濰臨中等8校員生安置辦法」兩項法規。",
+      "evidence_note": "同文：「由上析論，可確信1949年6月計有濟南第1、2、3、4、5聯中、煙臺聯中、昌濰臨中，及海岱臨中等8校師生，約7千名自穗赴澎。」另說 [^2]：「山東煙台聯中濟南第一、二、三、四、五、六聯中，昌濰聯中等八校員生安置辦法」。",
+      "found_by": {
+        "A": null,
+        "C": null,
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L53「濟南第一至第六聯中」改「濟南第一至第五聯中」，與 [^10] 引的辦法名一致（第八校未具名，不自行補海岱）。"
+    },
+    {
+      "id": 4,
+      "lines": [79, 95, 124, 141],
+      "sentence": "最後在 2009 年 8 月 6 日於馬公觀音亭海邊設置七一三事件紀念公園。（L79 時間軸、L95 圖說、L141「2009 年觀音亭海邊立起紀念公園」同）",
+      "issue": "紀念公園是 2008 年 12 月 15 日竣工啟用、落成揭碑（兩份地方報紙 12 月 16 日報導「昨天」）。2009-08-06 是現場碑文石的落款日期；讀得到的來源裡，「2009 年 8 月 6 日紀念公園設置完成」只見維基〈王若愚〉一句無註的話（所掛 [^7] 讀不到，其腳註描述自稱記有設置日期）。",
+      "final": "錯",
+      "correct": "紀念公園 2008 年 12 月 15 日落成揭碑；文化部轉載的展覽說明記 2009 年 8 月立碑",
+      "evidence_url": "https://taiwantrc.org/%E4%B8%83%E4%B8%80%E4%B8%89%E4%BA%8B%E4%BB%B6%E7%B4%80%E5%BF%B5%E5%85%AC%E5%9C%92%E7%AB%A3%E5%B7%A5/",
+      "evidence_quote": "內政部營建署在澎湖縣馬公市觀音亭海邊設置的「713事件紀念公園」昨天竣工啟用",
+      "evidence_note": "同頁轉載澎湖日報 200[8]/12/16：「斥資６７０萬５﹐１７４元興建的「７１３事件紀念公園」﹐昨天落成揭碑」。碑面照片落款「中華民國九十八年八月六日」。[^1]「In August 2009, the government also erected a monument at the Penghu Guanyin Temple」。所掛 [^7] 打不開，[^11] 寫「2008 年澎湖縣政府於觀音亭西側海堤興建紀念碑」。",
+      "found_by": {
+        "A": null,
+        "C": null,
+        "D": "❌"
+      },
+      "fixed": true,
+      "fix_note": "L124 改「最後紀念公園在 2008 年 12 月 15 日於馬公觀音亭海邊落成揭碑[^18]，文化部轉載的展覽說明則把立碑時間記為 2009 年 8 月[^1]」；L79 時間軸改「2008 | 觀音亭紀念公園落成 | 12 月 15 日於馬公海邊」，來源行補「澎湖日報」；L95 圖說改「2008 年 12 月，七一三事件紀念公園在觀音亭海邊落成」；L141 改「2008 年觀音亭海邊的紀念公園落成」並補 [^18]。新增 [^18]（真促會轉載 2008-12-16 報導）。grep「2009」「8 月 6 日」已無殘留（L124 保留文化部 2009 年 8 月一說）。"
+    },
+    {
+      "id": 5,
+      "lines": [99],
+      "sentence": "他回憶自己在法庭上哭著拒絕承認是匪諜，意外與另一名學生獲釋。",
+      "issue": "[^4] 原文是 spared（逃過一劫），不是釋放；[^10] 附錄的檔案刑度表把初福山列為「配內湖新生總隊」，台北這批除 7 死、2 病死、4 送綠島外，其餘 32 名交內湖新生總隊感化。",
+      "final": "錯",
+      "correct": "意外與另一名學生逃過一劫，黃翔瑜論文附錄名冊記載他被送往內湖新生總隊感化",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "37 初福山 中新青 區隊第 19 男 … 配內湖新生總隊 學生",
+      "evidence_note": "附錄〈1949年10月底運臺審判之45名山東師生刑度一覽表〉表格列，pdftotext -layout 版面還原（「被判刑度」欄跨兩行為「配內湖新／生總隊」）。正文：「餘32名於1950年3月5日交「內湖新生總隊」（今內湖國小）施以感化」。[^4]：「Surprisingly he and another student were spared.」",
+      "found_by": {
+        "A": null,
+        "C": null,
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L99 改「意外與另一名學生逃過一劫，同一份名冊記載他被送往內湖新生總隊感化」，段尾補 [^10]。附錄表的資料來源為「陸軍39師韓鳳儀致臺灣保安司令部函」（檔案管理局藏）與煙臺聯中校友會紀念冊，故寫「論文附錄的名冊」，不寫「檔案」。"
+    },
+    {
+      "id": 6,
+      "lines": [130, 69, 32],
+      "sentence": "當天傷亡，具名證詞確認唐克忠與李樹民被刺傷，開槍與麻袋投海僅有轉述與傳聞，目擊者群體證詞未提及。",
+      "issue": "[^10] 依唐克忠自述（《山東文獻》26 卷 2 期）重建當天經過，記有士兵鳴槍示警。向學生開槍確實只有轉述（台北時報七份證詞未提、王文燮 2011 年也說沒有開槍鎮壓），但「開槍」一概歸為傳聞寫過頭，應分開鳴槍示警與向人射擊。L69 正文同。",
+      "final": "寫法過頭",
+      "correct": "依唐克忠自述重建的經過記有士兵鳴槍示警；向學生開槍與麻袋投海僅有轉述與傳聞",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "此時，埋伏大院四周的士兵鳴槍示警，欲穩住情勢，頓時場內哭聲、怒罵、叫囂四起。",
+      "evidence_note": "同段段末註 46：唐克忠〈我對澎湖713編兵的一些記憶（二）〉，《山東文獻》26 卷 2 期，頁 111–113。中央社 2011-07-13（大紀元轉載，Wayback 20160330）王文燮：「並沒有爆發國軍開槍鎮壓的情況，只有2人遭刺刀刺傷」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": null,
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L130 改「具名證詞確認唐克忠與李樹民被刺傷；依唐克忠自述重建的經過記有士兵鳴槍示警，向學生開槍與麻袋投海則僅有轉述與傳聞，目擊者群體證詞未提及」；L69 加一句「國史館研究者黃翔瑜依唐克忠自述重建當天經過，寫到埋伏四周的士兵曾鳴槍示警」，段尾補 [^10]（與 issue 14 一併改）。frontmatter rationale L32「開槍與投海標明為轉述與傳聞」前加「向學生」（說明只保護 curation／lastHumanReview／lastVerified，同一錯每處都改）。"
+    },
+    {
+      "id": 7,
+      "lines": [122, 159],
+      "sentence": "2004 年總統府人權諮詢委員會把山東流亡學生案列為戒嚴時期十大代表性政治冤案之首",
+      "issue": "名單依年代排列（一、1949 山東流亡學生案 … 十、1979 美麗島事件），排第一是因為最早，不是評為最重；評選者是人權諮詢委員會、國史館、文建會、檔案局、補償基金會五個單位。[^5] 腳註描述也寫「之首」。",
+      "final": "寫法過頭",
+      "correct": "人權諮詢委員會等單位評選的十大冤案，依年代排列的名單上排第一案",
+      "evidence_url": "https://www.president.gov.tw/NEWS/9054",
+      "evidence_quote": "公布由總統府人權諮詢委員會、國史館、行政院文建會、國家檔案局及財團法人戒嚴時期不當叛亂及匪諜審判案件補償基金會共同評選出來的「戒嚴時期十大代表性政治冤案」",
+      "evidence_note": "同頁：「本次評選出來的戒嚴時期十大代表性政治冤案分別是：」「一、一九四九年山東流亡學生案」…「十、一九七九年美麗島事件」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L122 改「2004 年總統府人權諮詢委員會等單位評選戒嚴時期十大代表性政治冤案，依年代排列的名單上，山東流亡學生案排在第一案」；[^5] 描述「列十大冤案之首」改「列十大冤案名單第一案」。description 沒有「之首」。"
+    },
+    {
+      "id": 8,
+      "lines": [105, 141],
+      "sentence": "國家人權委員會 2023 年的專案報告後來特別指出，澎湖山東煙台聯合中學事件涉及受教育權受侵害的態樣，值得深入檢視。",
+      "issue": "[^6] 點名澎湖案，講的是權益受損不符過去補償法制範疇，全頁沒有受教育權；[^12] 講同一份報告揭露教育界的受教育權侵害，沒有點名澎湖案。兩件真事接成一句來源沒有的話。報告全文取不到（人權會站 Cloudflare 驗證頁，未繞過）。",
+      "final": "寫法過頭",
+      "correct": "報告點名澎湖案、指出權益受損不在過去補償法制範疇；同一份報告也揭露教育界的受教育權侵害",
+      "evidence_url": "http://web.archive.org/web/20251115092107/https://nhrc.cy.gov.tw/News_Content.aspx?n=7479&s=1762",
+      "evidence_quote": "人權會報告指出，過往針對「四六事件」、「澎湖山東煙台聯合中學事件」、「中華民國海軍白色恐怖事件」等調查案，共同背景是當事人權益受損的事實不符過去補（賠）償法制規範的範疇，而使他們負屈含冤",
+      "evidence_note": "[^12]（Wayback 20260815）：「shed light on human rights violations within the education sector during the period of authoritarian rule, particularly the violation of the right to education」；grep Penghu／Shandong／Yantai 0 筆。",
+      "found_by": {
+        "A": "⚠️",
+        "C": "⚠️",
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L105 改「國家人權委員會 2023 年的專案報告後來點名澎湖山東煙台聯合中學事件，指出當事人權益受損的事實不在過去補償法制的範疇，同一份報告也揭露威權時期教育界的受教育權侵害。兩者合看，案件從匪諜冤案延伸到教育權侵害……」段尾補 [^12]。L141「把受教育權侵害寫進專案報告」字面有 [^12] 支持，只補 [^12]。"
+    },
+    {
+      "id": 9,
+      "lines": [133],
+      "sentence": "對山東師生而言，名譽畢業證書遲到了七十多年，卻正好回應他們當年的訴求，他們要的從來只是讀書。",
+      "issue": "[^12] 只說教育部盤點 815 人（教育人員 560、學生 255）並訂名譽回復原則，沒有提山東師生在名單內或已頒證；寫法把可能性寫成已發生。搜尋也查無山東師生獲名譽畢業證書的報導。",
+      "final": "寫法過頭",
+      "correct": "名譽畢業證書這項措施即使用得上，也遲了七十多年",
+      "evidence_url": "http://web.archive.org/web/20260815043500/https://nhrc.cy.gov.tw/en-us/News_Content.aspx?n=9897&sms=12375&s=7546",
+      "evidence_quote": "Among them, 560 were educators and 255 were students, with National Taiwan University having the highest number of cases at 76.",
+      "found_by": {
+        "A": "⚠️",
+        "C": null,
+        "D": null
+      },
+      "fixed": true,
+      "fix_note": "L133 改「名譽畢業證書這項措施即使用得上，也遲了七十多年，卻正好回應他們當年的訴求」。"
+    },
+    {
+      "id": 10,
+      "lines": [143],
+      "sentence": "山東師生當年從海上來，校長們的遺體留在台北馬場町，倖存的學生在台灣落地生根",
+      "issue": "馬場町是刑場；公視報導學生上陽明山為張敏之掃墓。來源撐得住的是「在馬場町被槍決」，「遺體留在」把它延伸了。只找到公視一個來源講墓地，未判錯。",
+      "final": "寫法過頭",
+      "correct": "校長們在台北馬場町被槍決",
+      "evidence_url": "https://news.pts.org.tw/article/82472",
+      "evidence_quote": "今天一起到陽明山上、為在事件中罹難的山東籍校長張敏之掃墓",
+      "evidence_note": "公視頁面標 2011/8/2，內文卻在呼籲「新政府」立碑，像 2008 年舊稿；日期存疑，不影響墓在陽明山這一點。",
+      "found_by": {
+        "A": "⚠️",
+        "C": null,
+        "D": null
+      },
+      "fixed": true,
+      "fix_note": "L143 改「校長們在台北馬場町被槍決」。"
+    },
+    {
+      "id": 11,
+      "lines": [171],
+      "sentence": "[^11]: 山東流亡學生與713事件七十周年紀念特展展示腳本 — 教育部人權教育資源中心保存特展腳本，含紀念碑碑文與平反歷程整理。",
+      "issue": "九頁腳本只把「713 澎湖紀念設施碑文」的設立列為展示項目，沒有碑文內文；描述放大頁面內容。L55、L97 的碑文說法因此等於沒有腳註（列腳註掛錯）。",
+      "final": "寫法過頭",
+      "correct": "含紀念碑設立與平反歷程整理",
+      "evidence_url": "https://hre.pro.edu.tw/storage/files/016-%E7%A4%BE%E6%9C%83%E9%A0%98%E5%9F%9F%E6%8E%A2%E7%A9%B6%E8%88%87%E5%AF%A6%E4%BD%9C-713%E7%89%B9%E5%B1%95%E8%85%B3%E6%9C%AC-%E6%9B%B2%E7%B5%82%E4%BA%BA%E6%9C%AA%E6%95%A3%E2%94%80%E2%94%80%E8%A8%98%E6%86%B6%E8%88%87%E7%9C%9F%E7%9B%B81.pdf",
+      "evidence_quote": "4-1 不信公理喚不回 (新增《戒嚴時期不當叛亂暨匪諜審判案件補償條例》的制定、《十字架上校長》的由來、｢713 澎湖紀念設施碑文｣的設立",
+      "found_by": {
+        "A": null,
+        "C": "⚠️",
+        "D": null
+      },
+      "fixed": true,
+      "fix_note": "[^11] 描述改「含紀念碑設立與平反歷程整理」。"
+    },
+    {
+      "id": 12,
+      "lines": [3, 36],
+      "sentence": "1998年補償條例通過後冤案陸續平反，2009年觀音亭海邊立起紀念碑，2019年國家人權博物館辦七十週年特展。（L36 概覽同）",
+      "issue": "兩說：2008-12-15 紀念公園落成揭碑（地方報紙，園內有公園名碑及紀念碑）；[^1] 記 2009 年 8 月立碑，現場碑文落款 2009-08-06。文章把 2009 寫成定論。",
+      "final": "寫法過頭",
+      "correct": "2008 年底觀音亭海邊的紀念公園落成（2009 年 8 月一說留在 L124 並列）",
+      "evidence_url": "https://taiwantrc.org/%E4%B8%83%E4%B8%80%E4%B8%89%E4%BA%8B%E4%BB%B6%E7%B4%80%E5%BF%B5%E5%85%AC%E5%9C%92%E7%AB%A3%E5%B7%A5/",
+      "evidence_quote": "斥資６７０萬５﹐１７４元興建的「７１３事件紀念公園」﹐昨天落成揭碑",
+      "evidence_note": "同頁：「配合公園名碑及紀念碑﹐不但可供後人緬懷死難師生」。另說 [^1]：「In August 2009, the government also erected a monument at the Penghu Guanyin Temple」；碑面落款「中華民國九十八年八月六日」。",
+      "found_by": {
+        "A": null,
+        "C": null,
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "description 改「2008年底觀音亭海邊的紀念公園落成」（154 字，在 120–160 內）；L36 改「2008 年底馬公觀音亭海邊的紀念公園落成」，段尾補 [^10][^18]。"
+    },
+    {
+      "id": 13,
+      "lines": [99],
+      "sentence": "十六歲的初福山是被送往台北受審的學生之一。……一個十六歲的孩子站在軍法法庭上",
+      "issue": "16 歲是本人口述（[^4]）；[^10] 論文附錄名冊（資料來源為韓鳳儀致保安司令部函與校友會紀念冊）年齡欄記 19。兩個第一手說法互相矛盾，文章寫成定論。",
+      "final": "寫法過頭",
+      "correct": "自述當時十六歲，黃翔瑜論文附錄的名冊記為十九歲",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "37 初福山 中新青 區隊第 19 男",
+      "evidence_note": "表頭「編號 姓名 區別 職別 年齡 性別 籍貫」，同表 36 王振志 20、38 王志仁 19。另說 [^4]：「Chu Fu-shan (初福山), only 16 years old, was one of them.」",
+      "found_by": {
+        "A": null,
+        "C": null,
+        "D": "⚠️"
+      },
+      "fixed": true,
+      "fix_note": "L99 首句改「初福山是被送往台北受審的學生之一，他自述當時十六歲，黃翔瑜論文附錄的名冊記為十九歲」；後文「一個十六歲的孩子」改「一個十幾歲的孩子」。"
+    },
+    {
+      "id": 14,
+      "lines": [69],
+      "sentence": "張敏之之子張彤轉述的版本則說韓鳳儀放任士兵開槍引發流血衝突。",
+      "issue": "所掛 [^4] 沒有張彤與這段說法。全網只見中文維基〈山東流亡師生冤獄案〉一句「據張彤所述……韓鳳儀遂放任士兵開槍」，維基引的是管仁健部落格；該文寫的是李振清離場、放任士兵開槍，也沒有標為張彤所述。張彤本人 2007 年自由時報投書只寫刺刀毆打與麻袋投海，沒有開槍。",
+      "final": "查無出處",
+      "correct": "拿掉這句（並順改下一句「一為家屬轉述」）",
+      "evidence_url": "https://web.archive.org/web/20120719141810/http://www.libertytimes.com.tw/2007/new/jul/16/today-o6.htm",
+      "evidence_quote": "家父遠從山東家鄉，千里跋涉，來到澎湖，眼見這八千中學生，被兇悍軍人當眾用刺刀毆打，更有在半夜用麻袋把不聽話的學生拋入海中的事情。",
+      "evidence_note": "管仁健〈台灣的白色恐怖第一大案：澎湖案〉（Wayback 20200505）：「李振清氣急了，但不敢對張敏之動粗，竟然離開現場，放任士兵們學生開槍」。維基 wikitext：「據張敏之之子張彤所述，……韓鳳儀遂放任士兵開槍引發流血衝突」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": true,
+      "fix_note": "刪 L69 張彤句與「兩種說法一為目擊者群體證詞，一為家屬轉述，證據等級不同」，改放 issue 6 的鳴槍示警句；全檔 grep「張彤」0 筆。"
+    },
+    {
+      "id": 15,
+      "lines": [57],
+      "sentence": "總統府 2004 年公布十大代表性政治冤案時寫八千多名師生，退輔會 2011 年的紀念報導也寫約八千餘名。",
+      "issue": "[^7] 退輔會電子報主機連線逾時（curl https／http 各 25 秒、內建瀏覽器兩次逾時），Wayback availability 與 CDX 皆查無此篇快照，無法核對歸屬。八千多本身有 [^5] 支持。",
+      "final": "來源失效",
+      "correct": "",
+      "evidence_url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "evidence_quote": "（取不到原文）",
+      "evidence_note": "旁證：[^5]「一九四九年「山東煙台聯合中學」八千多名師生」；張彤 2007 投書「這八千中學生」。",
+      "found_by": {
+        "A": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "照說明不動，列入查核檔來源失效清單。"
+    },
+    {
+      "id": 16,
+      "lines": [65],
+      "sentence": "退輔會的紀念報導承認，當時澎湖地區駐軍兵源缺乏，師生被強迫徵召從軍。",
+      "issue": "[^7] 打不開，歸屬無法核對；事實面有旁證。",
+      "final": "來源失效",
+      "correct": "",
+      "evidence_url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "evidence_quote": "（取不到原文）",
+      "evidence_note": "旁證：澎湖日報 2008-12-16（真促會轉載）「因澎湖地區駐軍缺兵﹐強迫徵召這些學生入伍從軍」；[^4]「reportedly to bolster their thin ranks」。",
+      "found_by": {
+        "A": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "照說明不動，列入查核檔。"
+    },
+    {
+      "id": 17,
+      "lines": [122],
+      "sentence": "退輔會的報導寫，政府在 2000 年積極辦理補償後，張敏之等人冤案陸續平反。",
+      "issue": "[^7] 打不開，歸屬無法核對；內容與碑文幾乎同字。",
+      "final": "來源失效",
+      "correct": "",
+      "evidence_url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "evidence_quote": "（取不到原文）",
+      "evidence_note": "旁證：碑文「民國八十九年（西元2000年）政府積極辦理補償後，張校長等人冤案始陸續獲得平反」；維基〈王若愚 (1932年)〉同句。",
+      "found_by": {
+        "A": "🔴",
+        "C": "🔴",
+        "D": "🔴"
+      },
+      "fixed": false,
+      "fix_note": "照說明不動，列入查核檔。"
+    },
+    {
+      "id": 18,
+      "lines": [63, 61],
+      "sentence": "黃端禮回憶，他們詢問教師下落時，軍官回答你們已經是軍人了，讀書對打共產黨沒有幫助，連課本都被沒收。（L61 節標題「課本也被沒收」）",
+      "issue": "C 判查無；[^4] 原文就有黃端禮這句。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://www.taipeitimes.com/News/feat/archives/2016/07/10/2003650715",
+      "evidence_quote": "“They even confiscated our textbooks,” he adds.",
+      "found_by": {
+        "A": null,
+        "C": "🔴",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改。"
+    },
+    {
+      "id": 19,
+      "lines": [95],
+      "sentence": "紀念碑上刻著七位受難師生的名字。",
+      "issue": "C 判查無；碑文刻有七人姓名。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:713-memorial-trail.jpg",
+      "evidence_quote": "張敏之、鄒鑑兩校長及學生劉永祥、張世能、譚茂基、明同樂、王光耀共七人",
+      "evidence_note": "碑面照片（2000×1500，舟集 Boattoad 2015-06-01 攝，CC BY-SA 4.0）判讀，非 curl；以 lordway.com.tw/article/history/1938/ 轉錄 curl＋grep 對照一致（轉錄作「鄒鑒」「卅九人」）。",
+      "found_by": {
+        "A": null,
+        "C": "🔴",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改。圖說沒有腳註，出處只在碑面照片，列腳註掛錯不另補。"
+    },
+    {
+      "id": 20,
+      "lines": [55],
+      "sentence": "紀念碑碑文的版本更具體，十七歲及齡男生從軍並續受中學課程，其餘學生另成立子弟學校繼續接受教育。",
+      "issue": "C 判查無；碑文確有此句，只是所掛 [^1][^11] 都沒有碑文（腳註掛錯）。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:713-memorial-trail.jpg",
+      "evidence_quote": "十七歲及齡男生從軍並續受中學課程，另成立子弟學校安置其餘學生繼續接受教育",
+      "evidence_note": "碑面照片判讀＋lordway 轉錄 curl＋grep「十七歲」對照一致。",
+      "found_by": {
+        "A": null,
+        "C": "🔴",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改；列腳註掛錯。"
+    },
+    {
+      "id": 21,
+      "lines": [97],
+      "sentence": "紀念碑碑文記載七人於 12 月 11 日在台北馬場町被處死刑",
+      "issue": "C 判查無；碑文確有此句。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://commons.wikimedia.org/wiki/File:713-memorial-trail.jpg",
+      "evidence_quote": "於十二月十一日在臺北馬場町被處死刑",
+      "evidence_note": "碑面照片判讀＋lordway 轉錄 grep「馬場町」。事實另見 [^10]「11日，張敏之等7員押往臺北馬場町執行槍決」。",
+      "found_by": {
+        "A": null,
+        "C": "🔴",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改；L97 段尾補 [^10]（腳註掛錯處置）。"
+    },
+    {
+      "id": 22,
+      "lines": [124],
+      "sentence": "2007 年行政院核定興建紀念碑，選址過程歷經地方反對與政黨輪替",
+      "issue": "C 判查無；自由時報 2008-07-12 記縣府反對營建署選的第三漁港碑址、力主更換，lordway 文記紀念碑未動工即遇政黨輪替。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://web.archive.org/web/2014/http://www.libertytimes.com.tw/2008/new/jul/12/today-p5.htm",
+      "evidence_quote": "澎湖七一三事件建碑選址爭議，一度傳出家屬與縣府產生歧見，最後罹難校長張敏之之子張彤與縣長王乾發達成協議，同意縣府提供觀音亭西側海堤的興建地點。",
+      "evidence_note": "同文：「由於紀念碑設計，係以玄武岩建碑，並打上夜間燈光照明，對正全力發展觀光的澎湖縣，認為地點不妥，縣府力主更換地點。」lordway.com.tw/article/history/1938/：「12月6日奉行政院核定……然而，紀念碑尚未動工，即迎來政黨輪替，國民黨重新上臺，對此計畫敷衍塞責。」[^10] 只引自由時報這篇的標題。",
+      "found_by": {
+        "A": null,
+        "C": "🔴",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改；列腳註掛錯。"
+    },
+    {
+      "id": 23,
+      "lines": [124],
+      "sentence": "多位退役將領陪同，其中包括當年被迫入伍、後來升至上將的王若愚與王文燮。",
+      "issue": "C 判查無王文燮在場；中央社 2011-07-13 報導兩人都在澎湖致祭現場發言。兩人官至二級上將見維基人物條目。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://web.archive.org/web/20160330051923/http://www.epochtimes.com/b5/11/7/13/n3314365.htm",
+      "evidence_quote": "前國防部副部長王文燮今天表示，「澎湖713事件」發生當天，他就是在場被強行徵兵的山東流亡學生其中一員，當時只有兩名學生遭到刺刀刺傷",
+      "evidence_note": "同文：「前海巡部司令王若愚說，「我也自首過，每個人都要自首」」。趙世璋只見維基（引聯合報 2011-07-14），本稿沒提。",
+      "found_by": {
+        "A": null,
+        "C": "🔴",
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改；列腳註掛錯。"
+    },
+    {
+      "id": 24,
+      "lines": [45],
+      "sentence": "軍方卻開始按名冊把男學生編入部隊，連十四、五歲的孩子也不放過。",
+      "issue": "A 認為「名冊」是下午漁翁島的編兵方式；但唐克忠自述上午操場軍方也拿著名冊呼喚學生，[^17] 也說士兵立刻點名編兵。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://tsncku.com.tw/userfiles/files/20200430012346642.pdf",
+      "evidence_quote": "可是，一出了營房，到了大操場，四周全是士兵，而且士兵就立刻進行了點名跟編兵。",
+      "evidence_note": "中文維基〈澎湖七一三事件〉§唐克忠說法（引唐克忠〈我對澎湖713編兵的一些記憶（二）〉，《山東文獻》26 卷 2 期）：「起初軍方人員拿著名冊對學生呼來喚去尚沒有反應，直到連14、15歲的男學生被叫去編兵」。原刊未取得。",
+      "found_by": {
+        "A": "⚠️",
+        "C": null,
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改；列腳註掛錯。"
+    },
+    {
+      "id": 25,
+      "lines": [139],
+      "sentence": "7 月 13 日承諾在操場上被刺刀撕毀，唐克忠與李樹民流血倒地。",
+      "issue": "沒有讀得到的原文寫兩人倒地：[^10] 寫李樹民自司令臺跳下時右臂被刺、唐克忠右臀右大腿被刺，[^4] 寫兩人被刺後被綁走。倒地只見維基轉引黃端禮 2012 年書（原書未取得），而那個版本是兩人走向司令台途中從身後被刺，與文章 L45 採的唐克忠版（站上司令台後被刺）對不上。維基不單獨撐住文章。",
+      "final": "寫法過頭",
+      "correct": "唐克忠與李樹民被刺傷流血",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "李樹民自司令臺跳下，右臂遭刺刀刺傷，而唐克忠遭刺中右臀及右大腿兩處，雙方僵持至近午。",
+      "evidence_note": "[^4]：「“They tied us up and took us away, and we do not know what happened afterward,” Tang says.」維基 wikitext（引黃端禮《澎湖七一三的真相》頁 196–200）：「唐克忠、李樹民當場倒地」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": null,
+        "D": null
+      },
+      "fixed": true,
+      "fix_note": "L139「唐克忠與李樹民流血倒地」改「唐克忠與李樹民被刺傷流血」。"
+    },
+    {
+      "id": 26,
+      "lines": [126],
+      "sentence": "展覽分為我們要讀書、澎湖七一三事件、山東過台灣、記憶與真相四個單元。",
+      "issue": "A 認為單元名是從英文回譯；所掛 [^1] 的英文單元名照譯就是這四個，[^11] 腳本的中文單元名也含「我們要讀書」「「山東」過「臺灣」」「記憶與真相」。單元二正式名是「陽光下的刺刀──「713 事件」與「山東流亡師生冤獄案」」，屬可選的潤飾，不是事實錯。",
+      "final": "不成立",
+      "correct": "",
+      "evidence_url": "https://www.moc.gov.tw/en/News_Content2.aspx?n=468&s=17045",
+      "evidence_quote": "The \"70th Anniversary of the July 13 Penghu Incident\" exhibition will be offered in four sections — \"We Want to Study,\" \"July 13 Penghu Incident,\" \"From Shandong to Taiwan,\" and \"Memories and Truths.\"",
+      "evidence_note": "[^11]：「單元一、我們要讀書！」「單元二、陽光下的刺刀──「713 事件」與「山東流亡師生冤獄案」」「單元三、直把它鄉作故鄉──「山東」過「臺灣」」「單元四、曲終人未散──記憶與真相」。",
+      "found_by": {
+        "A": "⚠️",
+        "C": null,
+        "D": null
+      },
+      "fixed": false,
+      "fix_note": "不用改；中文正式單元名列查核檔供人參考。"
+    }
+  ],
+  "counts": {
+    "錯": 5,
+    "寫法過頭": 9,
+    "查無出處": 1,
+    "來源失效": 3,
+    "不成立": 8,
+    "腳註掛錯": 17
+  },
+  "citation_mismatch_count": {
+    "A": 10,
+    "C": 8,
+    "D": 6,
+    "merged": 17,
+    "merged_note": "三組合併去重 15 筆，加裁決時發現的 2 筆（L45 名冊、L124 選址爭議）；A 的 L124 三筆（8/6、2007、2011）各算一筆"
+  },
+  "citation_mismatch": [
+    {
+      "lines": "L45",
+      "claim": "連十四、五歲的孩子也不放過",
+      "listed_by": "A,C",
+      "actually_in": "[^10]「及至十四、五歲的小男生被拉出編兵」",
+      "action": "L45 段尾補 [^10]"
+    },
+    {
+      "lines": "L45/L67",
+      "claim": "唐克忠與李樹民具名同上司令台、刺傷部位",
+      "listed_by": "A,C",
+      "actually_in": "[^10]「唐克忠及2分校李樹民站上司令臺帶領抗爭」",
+      "action": "L45、L67 段尾補 [^10]"
+    },
+    {
+      "lines": "L45",
+      "claim": "幾天前才從廣州搭船抵達馬公",
+      "listed_by": "A",
+      "actually_in": "[^10]（第 2 批 7 月 7 日抵馬公）、[^17]",
+      "action": "L45 段尾補 [^10]"
+    },
+    {
+      "lines": "L67",
+      "claim": "高年級生才鼓譟抗議",
+      "listed_by": "A,C",
+      "actually_in": "[^10]「卒引發高年生不滿，開始鼓譟」",
+      "action": "L67 段尾補 [^10]"
+    },
+    {
+      "lines": "L51",
+      "claim": "流亡的目的是繼續讀書",
+      "listed_by": "A,C",
+      "actually_in": "[^17] 陳曉怡「流亡是為了學生們想要讀書」；[^8] 只寫不願被共產黨統治",
+      "action": "L51 補 [^17]"
+    },
+    {
+      "lines": "L55",
+      "claim": "碑文：十七歲及齡男生從軍並續受中學課程，另成立子弟學校",
+      "listed_by": "A,C,D",
+      "actually_in": "碑面（Commons File:713-memorial-trail.jpg）、lordway 轉錄；所掛 [^1][^11] 無碑文",
+      "action": "列表不動"
+    },
+    {
+      "lines": "L97",
+      "claim": "碑文記載七人 12/11 在台北馬場町被處死刑",
+      "listed_by": "A,C,D",
+      "actually_in": "碑面；事實見 [^10]",
+      "action": "L97 段尾補 [^10]"
+    },
+    {
+      "lines": "L97",
+      "claim": "官方報紙把刑場寫成慶典（掛 [^14]）",
+      "listed_by": "C",
+      "actually_in": "[^4]「everyone in the audience expressed their gratification」；[^14] 只支持中央日報標題",
+      "action": "[^14] 移到中央日報標題句後"
+    },
+    {
+      "lines": "L36",
+      "claim": "七人 12 月 11 日在台北馬場町槍決",
+      "listed_by": "D",
+      "actually_in": "[^2]（日期）、[^10]（馬場町）",
+      "action": "L36 補 [^10]"
+    },
+    {
+      "lines": "L36",
+      "claim": "1998 年補償條例通過",
+      "listed_by": "D",
+      "actually_in": "[^10]、[^13]",
+      "action": "L36 補 [^10]"
+    },
+    {
+      "lines": "L124",
+      "claim": "2007 年行政院核定興建紀念碑",
+      "listed_by": "A",
+      "actually_in": "[^10]（2007 年 7 月交經建會規劃）；核定日 2007-12-06 見 lordway 文",
+      "action": "L124 段尾補 [^10]"
+    },
+    {
+      "lines": "L124",
+      "claim": "2009 年 8 月 6 日設置紀念公園",
+      "listed_by": "A,C",
+      "actually_in": "碑文落款；公園落成日另見 issue 4",
+      "action": "併 issue 4 修正，新增 [^18]"
+    },
+    {
+      "lines": "L124",
+      "claim": "2011-07-13 趙世璋弔祭、王若愚王文燮陪同、官至上將",
+      "listed_by": "A,C",
+      "actually_in": "[^11] 只有 2011-07-13 國防部弔祭；王文燮、王若愚見中央社 2011-07-13（大紀元轉載存檔）；趙世璋見維基引聯合報 2011-07-14；上將見維基人物條目",
+      "action": "列表不動"
+    },
+    {
+      "lines": "L141",
+      "claim": "2019 年國家人權博物館辦七十週年特展",
+      "listed_by": "D",
+      "actually_in": "[^1]",
+      "action": "L141 補 [^1]"
+    },
+    {
+      "lines": "L141",
+      "claim": "2023 年國家人權委員會把受教育權侵害寫進專案報告",
+      "listed_by": "D",
+      "actually_in": "[^12]",
+      "action": "L141 補 [^12]"
+    },
+    {
+      "lines": "L45",
+      "claim": "按名冊編兵（裁決時發現）",
+      "listed_by": "ADJ",
+      "actually_in": "[^17]「點名跟編兵」；維基引唐克忠《山東文獻》26 卷 2 期「拿著名冊」",
+      "action": "列表不動"
+    },
+    {
+      "lines": "L124",
+      "claim": "選址歷經地方反對與政黨輪替（裁決時發現）",
+      "listed_by": "ADJ",
+      "actually_in": "自由時報 2008-07-12（存檔）、lordway 文；[^10] 只引該報導標題",
+      "action": "列表不動"
+    }
+  ],
+  "rate": {
+    "wrong": 5,
+    "checkable_atoms_est": 125,
+    "pct": 4.0,
+    "basis": "atoms_checked − 💬：A 131−6=125、C 172−20=152、D 97−10=87，中位數 125；5/125=4.0%"
+  },
+  "wrong_found_by": {
+    "A": {
+      "flagged": 2,
+      "as_❌": 2,
+      "missed": [3, 4, 5],
+      "note": "宣判日、38/39 判 ❌；紀念公園日期只在腳註掛錯表註記碑文落款，沒列為錯；另判 L139 倒地 ⚠️，裁決同為寫法過頭"
+    },
+    "C": {
+      "flagged": 2,
+      "as_❌": 0,
+      "missed": [3, 4, 5],
+      "note": "宣判日、38/39 判 ⚠️；紀念公園日期只列腳註掛錯"
+    },
+    "D": {
+      "flagged": 5,
+      "as_❌": 1,
+      "missed": [],
+      "note": "紀念公園判 ❌；宣判日、38/39、八校、初福山獲釋判 ⚠️"
+    }
+  },
+  "false_reports": {
+    "A": {
+      "count": 2,
+      "issues": [24, 26]
+    },
+    "C": {
+      "count": 6,
+      "issues": [18, 19, 20, 21, 22, 23]
+    },
+    "D": {
+      "count": 0,
+      "issues": []
+    },
+    "unit": "以各組一筆 finding 為單位，裁決判不成立者計誤報；判重判輕（如 A 的 ❌ 落在錯、C 的 🔴 落在查無出處）不算誤報"
+  },
+  "dead_links": [
+    {
+      "fn": "[^7]",
+      "url": "https://epaper.vac.gov.tw/zh-tw/C/197%7C1/14592/4/Publish.htm",
+      "status": "epaper.vac.gov.tw 連線逾時（curl https／http 各 25 秒、內建瀏覽器兩次逾時；www.vac.gov.tw 正常 200）；Wayback availability 無快照；CDX 收尾重查可用（同網域他篇有 2016 年快照），對 zh-tw/C/197|1/14592* 三種寫法皆 0 筆",
+      "lines": "L57、L65、L122（三處「退輔會寫」）、L124（與 [^11] 並掛）",
+      "action": "不動，列查核檔"
+    }
+  ],
+  "dead_links_note": "[^6][^12] 人權會原站 403（Cloudflare 驗證頁，未繞過），Wayback 存檔可讀，不算失效。其餘 14 條 curl 200。",
+  "article_health": {
+    "before": "hard=0 warn=16",
+    "after": "hard=0 warn=16（警告內容與修改前相同；中途新增的兩個全形分號與 R5 長段警告已改掉）"
+  },
+  "rewrite_needed": false,
+  "rewrite_note": "D 填 rewrite_needed: true，與它自己的數字（1 ❌／87 可查）矛盾，不沿用。",
+  "note_double_count": "issue 4 與腳註掛錯表 L124「2009 年 8 月 6 日」是同一件事；issue 11（[^11] 描述）與腳註掛錯表 L55 碑文是同一件事的兩面；issue 6 與 issue 14 同改 L69。統計時不要重複計。",
+  "t_start": 1797618413,
+  "t_end": 1797620487
+}
