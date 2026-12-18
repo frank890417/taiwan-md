@@ -354,6 +354,7 @@ jobs:
           pid=$(cat "$pid_file")
           # 背景行程不是這一步的子行程，不能用 wait，只能等它消失
           for _ in $(seq 1 450); do kill -0 "$pid" 2>/dev/null || break; sleep 2; done
+          cat "$RUNNER_TEMP/wrangler-warm.log" 2>/dev/null || true
           cat "$RUNNER_TEMP/cloudflare-deploy.log"
           grep -q "\[deploy-cloudflare\] 完成\|跳過 Cloudflare 部署" "$RUNNER_TEMP/cloudflare-deploy.log"
 
