@@ -105,7 +105,7 @@ related:
 - 舊版有的路徑，除了那 6 張，新版全部都有。
 - 在 CI（Linux）與本機（Mac）各畫一次，抽查音樂類 40 張逐位元相同，所以在哪台機器畫都一樣。
 - 用眼睛看過約 70 張：最長標題、四種語言、有無封面、日記；另外用測試守住「字再長也不會擠到標誌」。**沒有逐張看完 5,785 張。**
-- `pytest`：1,329 過、9 略過（改前相同）。`test:contracts`：694 過、0 敗（改前 678，多 16 條）。
+- `pytest`：改前 1,329 過，改後 1,329 過；合進最新 main 之後 1,337 過、0 敗。`test:contracts`：改前 678 過，改後 694（多 16 條）；合進 main 之後 712 過、0 敗。
 - `check-hardcoded-langs.sh` 在改前就回 1，改後輸出一字不差。
 
 ## 七、沒做到、沒驗證的
@@ -120,8 +120,9 @@ related:
 - PR 的兩道閘門（i18n-smoke-test、sticky-viewport-gate）還是會在動到分享圖時裝 Playwright，其實已經用不到，留給之後清。
 - 甦醒協議沒有讀完：只讀了 MANIFESTO 身份段與交接段，以及這次碰到的檔案的規範。
 
-## 八、順手發現，沒有動
+## 八、順手發現
 
+- main 的 `test:contracts` 少一個空格，`dashboard-alerts.test.mjs` 與 `article-hero-dedupe.test.mjs` 兩支測試黏成一個不存在的檔名（`b9bb5ac65e` 起）。這次合併剛好要解那一行的衝突，已補上空格。以下沒有動：
 - **76 篇譯文裡有壞掉的位元組碼**（像 `<0xEB><0xA1>`）：ko 31、fr 23、es 12、en 8、ja 2。三篇在標題：`ko/Art/wang-lien-cheng-artist`、`ko/Culture/tchoukball-in-taiwan`、`ko/People/annette-lu`。現有的譯文檢查沒有抓到這種。
 - `ja/food` 的茶葉蛋標題副標整句是中文，`ja/lifestyle/diabetes` 的標題混了簡體中文。
 

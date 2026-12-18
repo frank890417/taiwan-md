@@ -1,17 +1,17 @@
 ---
-title: 'Masken-Nationalteam: In 40 Tagen 92 Produktionslinien zusammengebaut – Wie Taiwan in der Krise umgeschaltet hat'
-description: 'Als es im Jahr 2020 zu einem Maskensengpass kam, band Taiwan Werkzeugmaschinenbau, Textilindustrie, Militär und Regierung zu einer Lieferkette zusammen und baute in 40 Tagen 92 Produktionslinien auf. Was wirklich bemerkenswert ist, ist diese Fertigungsfähigkeit, die im Normalbetrieb dezentral, aber in der Krise kooperativ war.'
+title: 'Das Masken-Nationalteam: In 40 Tagen 92 Produktionslinien aufgebaut – Wie Taiwan Manufacturing in der Krise umschaltete'
+description: 'Im Januar 2020 konnte Taiwan täglich nur etwa 1,88 Millionen medizinische und chirurgische Masken produzieren. Ab dem 31. Januar wurden entsprechende Masken durch das Kommandozentrum requiriert. Werkzeugmaschinenhersteller und Maskenfabriken schalteten nach dem Einsatz von etwa 100 Technikern über sechs Wochen innerhalb von 40 Tagen 92 neue Produktionslinien frei. Die tägliche Kapazität stieg von etwa 2,71 Millionen Stück auf fast 20 Millionen Stück Ende Mai. Diese 92 Linien verteilen sich auf 15 Unternehmen und mobilisierten über 3.200 Personaleinsätze. Am 26. April erreichte die Tagesproduktion bereits 16 Millionen Stück, was einer Steigerung um das etwa 8,5-Fache innerhalb von drei Monaten entspricht. Ab dem 1. Juni wurde die tägliche Requisition auf 8 Millionen Stück angepasst, während der Rest für den Inlands- oder Exportmarkt freigegeben wurde.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
     'Masken-Nationalteam',
-    'Werkzeugmaschinenbau',
+    'Werkzeugmaschinen',
     'Präzisionsfertigung',
     'COVID-19',
     'Industriepolitik',
     'Internationale Zusammenarbeit',
-    'Maskendiplomatie',
+    'Masken-Diplomatie',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-23T22:12:06+08:00'
+translatedAt: '2026-12-18T17:30:59.353708+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Im Januar 2020 konnte Taiwan täglich nur etwa 1,88 Millionen medizinische und chirurgische Masken produzieren. Das Zentrale Epidemie-Kontrollzentrum beschlagnahmte die relevanten Masken; der Werkzeugmaschinenbau und die Maskenindustrie bauten in den folgenden 40 Tagen 92 neue Produktionslinien auf, wodurch die Tagesleistung von etwa 2,71 Millionen auf fast 20 Millionen am Ende Mai anstieg. [^1] [^2] [^3]

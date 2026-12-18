@@ -1,17 +1,17 @@
 ---
-title: 'Taiwans Textilindustrie: Von der Sunset-Industrie zum verborgenen Champion der olympischen Funktionskleidung'
-description: 'Wie eine einst als „Sunset-Industrie“ geltende traditionelle Branche durch das Recyceln von PET-Flaschen, aufgegebenen Fischernetzen und sogar dem Einfangen von Fabrikabgasen die Hightech-Kampfanzüge der weltweiten Teams bei den Olympischen Spielen 2024 in Paris stellte und damit die Resilienz-Erzählung von Taiwans traditioneller Industrie umkehrte.'
+title: 'Taiwans Textilindustrie: Von der Sunset-Industrie zum Hidden Champion der olympischen Funktionskleidung'
+description: 'Taiwans Textilindustrie war in den 1960er Jahren der wichtigste Devisenbringer; in den 1990er Jahren wurde sie aufgrund von Kostendruck als „Sunset-Industrie“ abgestempelt. Durch 30 Jahre technologischen Wandels liefert sie heute über 70 % der weltweiten Sportfunktionsstoffe. Eclat entwickelt jährlich mehr als 3.000 neue Stoffe; die Einmarschkleidung des taiwanesischen Teams bei den Olympischen Spielen 2024 in Paris war die weltweit erste Olympiakleidung, die Kohlenstoffabscheidetechnologie integriert; bei der Fußball-Weltmeisterschaft 2026 verwenden 23 der 48 Mannschaften taiwanesisches Garn. Taiwans Recyclingquote für PET-Flaschen erreicht 95 %, die EU-Strategie für nachhaltige und kreislauffähige Textilien könnte die „Flasche-zu-Kleidung“-Technologie bis 2030 beenden.'
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
     'Textilindustrie',
-    'verborgene Champions',
+    'Hidden Champions',
     'Olympische Spiele',
     'Kreislaufwirtschaft',
     'Far Eastern New Century',
     'Eclat',
-    'Eternal',
+    'Ju Yang',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-05T05:35:40.206627+00:00'
+translatedAt: '2026-12-18T17:21:03.610831+00:00'
 ---
 
 > 30-Sekunden-Überblick: Taiwans Textilindustrie war in den 1960er Jahren eine Devisenbringerin, erhielt aber in den 1990er Jahren aufgrund von Kostendruck das Etikett „Sunset-Industrie“. Doch durch 30 Jahre technologischer Transformation liefert Taiwan heute über 70 % der weltweiten Sportfunktionsstoffe[^1]. Von den „Abfallgas-zu-Kleidung“-Anzügen des taiwanesischen Teams bei den Olympischen Spielen 2024 in Paris[^2] bis hin zu 23 von 48 Mannschaften bei der Fußball-WM 2026, die taiwanesisches Garn verwenden[^3] – die Insel definiert mit Abfall und Hightech die globalen Standards nachhaltiger Mode neu.

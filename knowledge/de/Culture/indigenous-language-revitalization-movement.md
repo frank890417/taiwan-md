@@ -1,15 +1,15 @@
 ---
-title: 'Die Wiederbelebung der indigenen Sprachen Taiwans'
-description: 'Mit nur vier muttersprachlichen Sprechern verbleibt die thao-Sprache, doch Taiwan hat begonnen, eine der dichtesten Sprachwiederbelebungsinitiativen weltweit zu schaffen. Von der Sprachentwicklungsgesetzgebung von 2017 bis zu digitalen Plattformen beschleunigt sich eine stille Rettungsaktion.'
+title: 'Bewegung zur Wiederbelebung der indigenen Sprachen Taiwans'
+description: 'Von den etwa 26 Sprachen der 16 indigenen Völker Taiwans sind mindestens 10 bereits ausgestorben. Als der Shao-Älteste Yuan Ming-zhi im Dezember 2014 verstarb, gab es in seinem gesamten Stamm über 800 Mitglieder, von denen jedoch weniger als fünf die Shao-Sprache vollständig beherrschen konnten, und alle waren über 60 Jahre alt. Seit der Einführung der Zertifizierung für Sprachkenntnisse im Jahr 2005 haben sich mehr als 30.000 Personen für die Prüfung angemeldet. Mit dem Gesetz zur Entwicklung der indigenen Sprachen im Jahr 2017 wurden die indigenen Sprachen zu Nationalsprachen erhoben, und landesweit wurden über 1.500 zertifizierte indigene Sprachlehrer ausgebildet. Das Programm E-Sprachparadies umfasst die Sprachen aller 16 Völker, und der Sender Taiwan Indigenous Broadcasting, der 2005 den Betrieb aufnahm, strahlt wöchentlich über 20 Stunden indigene Sprachinhalte aus.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'Indigenes Volk',
+    'Indigene Völker',
     'Sprachwiederbelebung',
-    'Muttersprachliche Bildung',
-    'Sprachenpolitik',
-    'Kulturelle Überlieferung',
+    'Indigene Sprachbildung',
+    'Sprachpolitik',
+    'Kulturelles Erbe',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-04T21:37:55.420223+00:00'
+translatedAt: '2026-12-18T17:06:48.724429+00:00'
 ---
 
 # Die Wiederbelebung der indigenen Sprachen Taiwans

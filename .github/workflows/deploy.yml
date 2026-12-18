@@ -373,6 +373,21 @@ jobs:
           cat "$RUNNER_TEMP/cloudflare-deploy.log"
           grep -q "\[deploy-cloudflare\] 完成\|跳過 Cloudflare 部署" "$RUNNER_TEMP/cloudflare-deploy.log"
 
+      # 影子對賬算出來的資產清單（路徑、指紋、大小，都是公開網站的內容）留三天。
+      # 用途：拿連續兩次部署的清單相減，才知道每次部署到底重傳了哪些檔、多少位元組
+      # （2026-12-19：改 506 檔與改 856 檔的上傳都是 25.8 秒，成因還沒查到）。
+      # 沒有這個檔或上傳失敗都不影響部署。
+      - name: Keep asset manifest (for upload analysis)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: cf-asset-manifest
+          path: ${{ runner.temp }}/cf-asset-manifest.json
+          if-no-files-found: ignore
+          retention-days: 3
+          compression-level: 6
+
   # 2026-11-17 CI 加速：這三道驗證原本排在 build job 的最前面、依序跑（約 33 秒），
   # 它們不讀 build 的任何產物，build 也不讀它們的。搬成同時跑的 job，
   # 步驟、指令、環境（完整歷史 blobless clone＋mtime 還原＋同一份 node_modules

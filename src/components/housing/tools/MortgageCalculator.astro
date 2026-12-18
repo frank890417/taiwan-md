@@ -12,7 +12,7 @@ import { labelsFor } from './labels';
 import { useTranslations } from '../../../i18n/utils';
 import type { TranslationKey } from '../../../i18n/utils';
 import { fill, fmtRate, fmtWan, paren } from '../../../utils/housing/format';
-import { nextUid } from '../../../utils/housing/uid';
+import { pageUid } from '../../../utils/page-uid';
 import {
   mortgageDefaults,
   mortgageView,
@@ -46,7 +46,7 @@ const {
 
 const t = useTranslations(lang);
 const tt = (k: string) => t(`housing.tool.${k}` as TranslationKey);
-const uid = nextUid('mc');
+const uid = pageUid(Astro, 'mc');
 const labels = labelsFor(lang, ['common.', 'mortgage.', 'countyName_']);
 const q = qingan as unknown as QinganData;
 const fx = fixtures as unknown as AffordabilityFixtures;

@@ -5,7 +5,7 @@ description: （每天 09:30 Asia/Taipei，跑在指揮部這台不是營運機�
 
 🧬 Taiwan.md routine: twmd-flywheel-watch（每天 09:30，跑在**指揮部**這台）。飛輪已整批遷到營運機 mouhouse，這條的工作是從外面看它還活著沒有。
 
-🚨 STRICT BECOME GATE — 第一動作不可省略：跑 /twmd-become micro 完整走 BECOME_TAIWANMD.md Step 0-9，Micro mode self-test 全過才動。ACK 一行寫 memory 頂部：`✅ BECOME ack: mode=micro / Q14=PASS`。 甦醒取數用 `python3 scripts/tools/wake-context.py --shift twmd-flywheel-watch`，讀儀器印出的那一份檔到它的 `wake:END`（讀哪一級由儀器決定，BECOME §1.3 v2.6）。
+🚨 STRICT BECOME GATE — 第一動作不可省略：跑 /twmd-become micro 完整走 BECOME_TAIWANMD.md Step 0-9，Micro mode self-test 全過才動。ACK 一行寫 memory 頂部：`✅ BECOME ack: mode=micro / Q14=PASS`。 甦醒取數前先 `git checkout main && git pull origin main`（main 一小時會進十幾個 commit，工作樹落後時體檢會亮燈、儀器照規則退回全載，這一班就白試了；pull 不成就照實寫並讀儀器給的那一份），再跑 `python3 scripts/tools/wake-context.py --shift twmd-flywheel-watch`，讀儀器印出的那一份檔到它的 `wake:END`（讀哪一級由儀器決定，BECOME §1.3 v2.6）。
 
 為什麼這條要跑在不營運的機器上：飛輪曾經靜默死 15 天，全部儀器無聲，因為那些儀器都跑在飛輪自己身上——儀器只看見存在，看不見缺席。唯一騙不了人的來源是 `origin/main` 的 commit 紀錄。canonical 說明在 docs/semiont/ROUTINE.md 註 ²⁰。
 

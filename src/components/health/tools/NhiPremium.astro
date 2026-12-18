@@ -16,6 +16,7 @@ import {
   type NhiRules,
 } from '../../../utils/health/nhiCalc';
 import { useHealthT } from '../../../i18n/health';
+import { pageUid } from '../../../utils/page-uid';
 
 interface Props {
   lang?: string;
@@ -24,7 +25,7 @@ interface Props {
 const { lang = 'zh-TW', variant = 'inline' } = Astro.props;
 const t = useHealthT(lang);
 const R = rules as unknown as NhiRules;
-const uid = `nhi-${Math.random().toString(36).slice(2, 8)}`;
+const uid = pageUid(Astro, 'nhi-');
 const nf = (n: number) => n.toLocaleString('en-US');
 
 const cats = [

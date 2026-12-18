@@ -1,0 +1,237 @@
+{
+  "generated": "2026-12-18T16:29:46Z",
+  "max_total": 2526,
+  "modules": [
+    {
+      "name": "home",
+      "langs": {
+        "zh-TW": 230,
+        "en": 230,
+        "ja": 230,
+        "ko": 230,
+        "es": 230,
+        "fr": 230,
+        "vi": 230,
+        "id": 230,
+        "pt": 230,
+        "hi": 230,
+        "ar": 230,
+        "ru": 230,
+        "de": 230
+      }
+    },
+    {
+      "name": "about",
+      "langs": {
+        "zh-TW": 345,
+        "en": 345,
+        "ja": 286,
+        "ko": 286,
+        "es": 280,
+        "fr": 280,
+        "vi": 280,
+        "id": 280,
+        "pt": 280,
+        "hi": 280,
+        "ar": 280,
+        "ru": 280,
+        "de": 286
+      }
+    },
+    {
+      "name": "contribute",
+      "langs": {
+        "zh-TW": 354,
+        "en": 354,
+        "ja": 354,
+        "ko": 354,
+        "es": 355,
+        "fr": 354,
+        "vi": 354,
+        "id": 354,
+        "pt": 354,
+        "hi": 354,
+        "ar": 354,
+        "ru": 354,
+        "de": 354
+      }
+    },
+    {
+      "name": "changelog",
+      "langs": {
+        "zh-TW": 13,
+        "en": 13,
+        "ja": 13,
+        "ko": 13,
+        "es": 13,
+        "fr": 13,
+        "vi": 13,
+        "id": 13,
+        "pt": 13,
+        "hi": 13,
+        "ar": 13,
+        "ru": 13,
+        "de": 13
+      }
+    },
+    {
+      "name": "dashboard",
+      "langs": {
+        "zh-TW": 168,
+        "en": 168,
+        "ja": 168,
+        "ko": 168,
+        "es": 168,
+        "fr": 168,
+        "vi": 168,
+        "id": 168,
+        "pt": 168,
+        "hi": 168,
+        "ar": 168,
+        "ru": 168,
+        "de": 168
+      }
+    },
+    {
+      "name": "data",
+      "langs": {
+        "zh-TW": 351,
+        "en": 351,
+        "ja": 341,
+        "ko": 341,
+        "es": 341,
+        "fr": 341,
+        "vi": 341,
+        "id": 341,
+        "pt": 341,
+        "hi": 341,
+        "ar": 341,
+        "ru": 341,
+        "de": 351
+      }
+    },
+    {
+      "name": "resources",
+      "langs": {
+        "zh-TW": 361,
+        "en": 361,
+        "ja": 361,
+        "ko": 361,
+        "es": 361,
+        "fr": 361,
+        "vi": 361,
+        "id": 361,
+        "pt": 361,
+        "hi": 361,
+        "ar": 361,
+        "ru": 361,
+        "de": 361
+      }
+    },
+    {
+      "name": "map",
+      "langs": {
+        "zh-TW": 455,
+        "en": 455,
+        "ja": 455,
+        "ko": 455,
+        "es": 455,
+        "fr": 455,
+        "vi": 455,
+        "id": 455,
+        "pt": 455,
+        "hi": 455,
+        "ar": 455,
+        "ru": 455,
+        "de": 455
+      }
+    },
+    {
+      "name": "assets",
+      "langs": {
+        "zh-TW": 34,
+        "en": 34,
+        "ja": 34,
+        "ko": 34,
+        "es": 34,
+        "fr": 34,
+        "vi": 34,
+        "id": 34,
+        "pt": 34,
+        "hi": 34,
+        "ar": 34,
+        "ru": 34,
+        "de": 34
+      }
+    },
+    {
+      "name": "notfound",
+      "langs": {
+        "zh-TW": 29,
+        "en": 29,
+        "ja": 29,
+        "ko": 29,
+        "es": 29,
+        "fr": 29,
+        "vi": 29,
+        "id": 29,
+        "pt": 29,
+        "hi": 29,
+        "ar": 29,
+        "ru": 29,
+        "de": 29
+      }
+    },
+    {
+      "name": "taiwanShape",
+      "langs": {
+        "zh-TW": 59,
+        "en": 59,
+        "ja": 59,
+        "ko": 59,
+        "es": 59,
+        "fr": 59,
+        "vi": 59,
+        "id": 59,
+        "pt": 59,
+        "hi": 59,
+        "ar": 59,
+        "ru": 59,
+        "de": 59
+      }
+    },
+    {
+      "name": "semiont",
+      "langs": {
+        "zh-TW": 127,
+        "en": 127,
+        "ja": 128,
+        "ko": 128,
+        "es": 127,
+        "fr": 127,
+        "vi": 127,
+        "id": 127,
+        "pt": 127,
+        "hi": 127,
+        "ar": 127,
+        "ru": 127,
+        "de": 127
+      }
+    }
+  ],
+  "lang_totals": {
+    "zh-TW": { "keys": 2526, "coverage_pct": 100.0 },
+    "en": { "keys": 2526, "coverage_pct": 100.0 },
+    "ja": { "keys": 2458, "coverage_pct": 97.31 },
+    "ko": { "keys": 2458, "coverage_pct": 97.31 },
+    "es": { "keys": 2452, "coverage_pct": 97.07 },
+    "fr": { "keys": 2451, "coverage_pct": 97.03 },
+    "vi": { "keys": 2451, "coverage_pct": 97.03 },
+    "id": { "keys": 2451, "coverage_pct": 97.03 },
+    "pt": { "keys": 2451, "coverage_pct": 97.03 },
+    "hi": { "keys": 2451, "coverage_pct": 97.03 },
+    "ar": { "keys": 2451, "coverage_pct": 97.03 },
+    "ru": { "keys": 2451, "coverage_pct": 97.03 },
+    "de": { "keys": 2467, "coverage_pct": 97.66 }
+  }
+}

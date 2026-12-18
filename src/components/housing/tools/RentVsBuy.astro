@@ -9,7 +9,7 @@ import Field from './Field.astro';
 import { labelsFor } from './labels';
 import { useTranslations } from '../../../i18n/utils';
 import type { TranslationKey } from '../../../i18n/utils';
-import { nextUid } from '../../../utils/housing/uid';
+import { pageUid } from '../../../utils/page-uid';
 import {
   rentBuyDefaults,
   rentBuyView,
@@ -38,7 +38,7 @@ const {
 
 const t = useTranslations(lang);
 const tt = (k: string) => t(`housing.tool.${k}` as TranslationKey);
-const uid = nextUid('rb');
+const uid = pageUid(Astro, 'rb');
 const labels = labelsFor(lang, ['common.', 'rentbuy.']);
 const q = qingan as unknown as QinganData;
 const fx = fixtures as unknown as AffordabilityFixtures;

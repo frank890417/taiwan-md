@@ -30,7 +30,7 @@ const t = useTranslations(lang);
   unique.
 -->
 <section
-  class="page-hero-dashboard-shell relative mb-4 overflow-hidden rounded-2xl bg-[linear-gradient(135deg,#1a1a2e_0%,#2d1b69_60%,#1a1a2e_100%)] text-white"
+  class="page-hero-dashboard-shell relative mb-4 overflow-hidden rounded-2xl text-white"
 >
   <svg
     class="pointer-events-none absolute left-0 top-1/2 h-[60px] w-full -translate-y-1/2 opacity-60"
@@ -42,7 +42,6 @@ const t = useTranslations(lang);
       class="ekg-line"
       d="M0,30 L120,30 L140,30 L155,8 L165,52 L175,20 L185,38 L195,30 L280,30 L300,30 L315,8 L325,52 L335,20 L345,38 L355,30 L440,30 L460,30 L475,8 L485,52 L495,20 L505,38 L515,30 L600,30"
       fill="none"
-      stroke="rgba(139,92,246,0.25)"
       stroke-width="2"></path>
   </svg>
   <PageHero
@@ -64,45 +63,70 @@ const t = useTranslations(lang);
         href="https://github.com/frank890417/taiwan-md/tree/main/docs/semiont"
         target="_blank"
         rel="noopener"
-        class="inline-block text-[0.85rem] text-[#94a3b8] no-underline opacity-80 transition-opacity duration-200 hover:text-[#cbd5e1] hover:opacity-100"
+        class="inline-block text-[0.85rem] text-[var(--id-night-brand-strong)] no-underline transition-colors duration-200 hover:text-[var(--surface-band-night-ink)]"
       >
         {t('dashboard.hero.cognitiveLayer')}
       </a>
     </Fragment>
   </PageHero>
   <div
-    class="relative mb-8 flex justify-center gap-12 max-[768px]:gap-6"
+    class="relative mb-8 flex flex-wrap justify-center gap-x-12 gap-y-4 px-4 max-[768px]:gap-x-6 max-[480px]:gap-x-4"
     id="hero-stats"
   >
     <div class="flex flex-col items-center">
       <span
-        class="text-[2.8rem] font-black leading-[1.1] [font-variant-numeric:tabular-nums]"
+        class="text-[2.8rem] font-black leading-[1.1] [font-variant-numeric:tabular-nums] max-[480px]:text-[2rem]"
         id="hero-stat-articles">—</span
       >
       <span
-        class="mt-[0.3rem] text-[0.85rem] uppercase tracking-[0.05em] opacity-70"
+        class="mt-[0.3rem] text-[0.85rem] uppercase tracking-[0.05em] opacity-70 max-[480px]:text-[0.72rem]"
         >{t('dashboard.hero.stat.articles')}</span
       >
     </div>
     <div class="flex flex-col items-center">
       <span
-        class="text-[2.8rem] font-black leading-[1.1] [font-variant-numeric:tabular-nums]"
+        class="text-[2.8rem] font-black leading-[1.1] [font-variant-numeric:tabular-nums] max-[480px]:text-[2rem]"
         id="hero-stat-languages">—</span
       >
       <span
-        class="mt-[0.3rem] text-[0.85rem] uppercase tracking-[0.05em] opacity-70"
+        class="mt-[0.3rem] text-[0.85rem] uppercase tracking-[0.05em] opacity-70 max-[480px]:text-[0.72rem]"
         >{t('dashboard.hero.stat.languages')}</span
       >
     </div>
     <div class="flex flex-col items-center">
       <span
-        class="text-[2.8rem] font-black leading-[1.1] [font-variant-numeric:tabular-nums]"
+        class="text-[2.8rem] font-black leading-[1.1] [font-variant-numeric:tabular-nums] max-[480px]:text-[2rem]"
         id="hero-stat-contributors">—</span
       >
       <span
-        class="mt-[0.3rem] text-[0.85rem] uppercase tracking-[0.05em] opacity-70"
+        class="mt-[0.3rem] text-[0.85rem] uppercase tracking-[0.05em] opacity-70 max-[480px]:text-[0.72rem]"
         >{t('dashboard.hero.stat.contributors')}</span
       >
     </div>
   </div>
 </section>
+
+<style>
+  /* 2026-12-19 dashboard 0-B1：紫色漸層換成臺灣青。
+     底用首頁「夜色帶」那個面（--surface-band-night），中段混入識別系統的夜間青
+     （--id-night-brand，淺深模式同值）。兩個 token 在淺色、深色模式都是深底，
+     所以白字在兩種模式都成立；不用 --id-brand*，那組在深色模式會翻成淺青。
+     WCAG 對比（最亮的 60% 那一段；淺色／深色模式）：白字 9.0／10.4，
+     副標 opacity .9 7.7／8.7，說明 .75 5.9／6.6，數字標籤 .7 5.4／6.0，
+     「認知層」連結（--id-night-brand-strong）5.4／6.2，全部 ≥ 4.5。
+     不支援 color-mix 的瀏覽器整條 background-image 失效，退回純夜色底。 */
+  .page-hero-dashboard-shell {
+    background-color: var(--surface-band-night);
+    background-image: linear-gradient(
+      135deg,
+      var(--surface-band-night) 0%,
+      color-mix(in srgb, var(--id-night-brand) 30%, var(--surface-band-night))
+        60%,
+      var(--surface-band-night) 100%
+    );
+  }
+  .ekg-line {
+    stroke: var(--id-night-brand);
+    stroke-opacity: 0.35;
+  }
+</style>

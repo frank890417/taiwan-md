@@ -1,4 +1,4 @@
-import { isEn, langPrefix } from './shared.js';
+import { t, langPrefix } from './shared.js';
 
 // ── Activity Feed ──
 function renderActivityFeed(articles) {
@@ -10,7 +10,7 @@ function renderActivityFeed(articles) {
     .slice(0, 10);
 
   if (recent.length === 0) {
-    feed.textContent = isEn ? 'No recent activity' : '暫無最近活動';
+    feed.textContent = t('dashboard.activity.empty');
     return;
   }
 

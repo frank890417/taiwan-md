@@ -1,17 +1,17 @@
 ---
-title: 'Quốc đoàn khẩu trang: 40 ngày kết nối 92 dây chuyền, sản xuất Đài Loan chuyển đổi trong khủng hoảng'
-description: 'Khi thiếu khẩu trang năm 2020, Đài Loan đã kết hợp máy công cụ, dệt may, quân đội và chính phủ thành một chuỗi cung ứng, hoàn thiện 92 dây chuyền trong 40 ngày. Điều đáng ghi nhớ là năng lực sản xuất có khả năng phối hợp khi khủng hoảng dù bình thường phân tán.'
+title: 'Biệt đội khẩu trang quốc gia: Kết nối 92 dây chuyền sản xuất trong 40 ngày, cách ngành chế tạo Đài Loan chuyển mình trong khủng hoảng'
+description: 'Vào tháng 1 năm 2020, Đài Loan chỉ có thể sản xuất khoảng 1,88 triệu chiếc khẩu trang y tế và khẩu trang phẫu thuật mỗi ngày; từ ngày 31 tháng 1, Trung tâm Chỉ huy bắt đầu trưng dụng các loại khẩu trang liên quan. Với sự tham gia của khoảng 100 kỹ thuật viên từ ngành máy công cụ và các nhà máy sản xuất khẩu trang trong vòng sáu tuần, 92 dây chuyền sản xuất mới đã được hoàn thành chỉ trong 40 ngày, đưa năng lực sản xuất hàng ngày từ khoảng 2,71 triệu chiếc lên gần 20 triệu chiếc vào cuối tháng 5. 92 dây chuyền này phân bổ tại 15 doanh nghiệp với hơn 3.200 lượt nhân sự tham gia huy động; tính đến ngày 26 tháng 4, sản lượng hàng ngày đã đạt 16 triệu chiếc, tăng khoảng 8,5 lần trong vòng ba tháng. Từ ngày 1 tháng 6, việc trưng dụng được điều chỉnh thành 8 triệu chiếc mỗi ngày, phần còn lại được phép bán trong nước hoặc xuất khẩu.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
-    'Quốc đoàn khẩu trang',
-    'máy công cụ',
-    'sản xuất tinh vi',
+    'Biệt đội khẩu trang quốc gia',
+    'Máy công cụ',
+    'Chế tạo chính xác',
     'COVID-19',
-    'chính sách công nghiệp',
-    'hợp tác quốc tế',
-    'ngoại giao khẩu trang',
+    'Chính sách công nghiệp',
+    'Hợp tác quốc tế',
+    'Ngoại giao khẩu trang',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-23T22:11:54+08:00'
+translatedAt: '2026-12-18T17:22:17.795216+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Tháng 1 năm 2020, Đài Loan chỉ có thể sản xuất khoảng 1,88 triệu chiếc khẩu trang y tế và phẫu thuật mỗi ngày. Trung tâm Chỉ huy Phòng chống Dịch bệnh Trung ương đã trưng dụng các loại khẩu trang liên quan; ngành máy công cụ và khẩu trang sau đó đã hoàn thành 92 dây chuyền mới trong vòng 40 ngày, nâng năng lực sản xuất hàng ngày từ khoảng 2,71 triệu lên gần 20 triệu vào cuối tháng 5. [^1] [^2] [^3]
