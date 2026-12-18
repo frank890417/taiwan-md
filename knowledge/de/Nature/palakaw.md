@@ -1,15 +1,15 @@
 ---
-title: 'Palakaw: Der dreistöckige Fisch-Wohnkomplex und der ökologische Vertrag des Mataian-Feuchtgebiets'
-description: 'Im Mataian-Feuchtgebiet in Hualien bauen die Amis mithilfe von „Abfall“ aus der Natur einen dreistöckigen Lebensraum für Fische und Garnelen. Diese traditionelle Fischereimethode namens „Palakaw“ verzichtet auf Jagd und Fang, sondern tauscht „Geben“ gegen die Gaben der Natur ein – sie verkörpert ein über tausend Jahre weitergegebenes ökologisches Wissen.'
+title: 'Palakaw: Das dreistöckige Fisch-Apartment und der ökologische Vertrag des Mataoan-Feuchtgebiets'
+description: 'Palakaw ist eine traditionelle Feuchtgebiet-Fischereimethode des Amis-Stammes im Mataoan-Dorf in Guangfu, Hualien. Der ursprüngliche Begriff in der indigenen Sprache bedeutet, Abfälle aus dem täglichen Leben in ein Zuhause für Fische und Garnelen zu verwandeln. Die Stammesmitglieder errichten mit großen Bambusröhren, Zweigen des Jiuxiong-Baumes und Wasserpflanzen dreistöckige Lebensräume, die es Aalen, kleinen Fischen sowie Garnelen und Tilapia ermöglichen, in verschiedenen Schichten zu leben, bevor sie mit Fischkörben oder Netzen geerntet werden. Die Lücken zwischen den Ästen und Blättern erlauben es Jungtieren zu entkommen, was eine nachhaltige und maßvolle Fischerei ermöglicht. Im Jahr 2021 wurde die Methode als exklusives geistiges Eigentum für traditionelle indigene Schöpfungen anerkannt und gilt als Pionierleistung für traditionelles ökologisches Wissen und künstliche Fischriffe.'
 date: 2026-05-08
 category: 'Nature'
 tags:
   [
     'Amis',
-    'Mataian',
+    'Mataoan',
     'Palakaw',
-    'ökologisches Wissen',
-    'traditionelle Fischereimethode',
+    'Ökologische Weisheit',
+    'Traditionelle Fischereimethoden',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-06T06:53:42+08:00'
+translatedAt: '2026-12-18T19:31:14.916789+00:00'
 ---
 
 > **30-Sekunden-Überblick:** „Palakaw“ ist das über tausend Jahre weitergegebene ökologische Fischereiwissen der Amis im Mataian-Stamm in Hualien. Die Stammesangehörigen nutzen Bambusröhren, Zweige und Wasserpflanzen, um im Feuchtgebiet einen „dreistöckigen Wohnkomplex“ für Fische und Garnelen zu errichten, der natürliche Lebensräume nachahmt und Lebewesen anlockt. Diese „Fanglose Fang“-Methode ist der Vorreiter der modernen künstlichen Fischriffe Taiwans und gilt in der heutigen akademischen Welt als globales Vorbild für traditionelles ökologisches Wissen (TEK) – ein Vertrag für das nachhaltige Zusammenleben von Mensch und Natur.

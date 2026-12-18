@@ -1,16 +1,16 @@
 ---
-title: 'Taiwans Musikindustrie im Streaming-Zeitalter: Der Weg vom Plattenladen zur digitalen Plattform'
-description: 'Wie Taiwans Musikindustrie vom goldenen Zeitalter der Plattenläden über die Piraterie-Krise zum eigenen monatlichen Streaming-Dienst KKBOX (2005) und heute zur Koexistenz mit Spotify und Apple Music fand.'
+title: 'Die taiwanische Musikindustrie und das Streaming-Zeitalter: Der Transformationsweg von Plattenläden zu digitalen Plattformen'
+description: 'Im Jahr 1997 erreichte der jährliche Produktionswert der taiwanischen Musikindustrie NT$ 12,3 Milliarden, schrumpfte jedoch bis 2003 aufgrund von Piraterie auf NT$ 4,5 Milliarden; Anfang der 2000er Jahre schwächten das Internet und P2P-Piraterie die physischen Plattenläden massiv. Im Oktober 2005 ging KKBOX in Taiwan online und bot legales Streaming im Abonnementmodell an; 2013 trat Spotify in den taiwanischen Markt ein, gefolgt vom Start von Apple Music im Februar 2016. Im Streaming-Zeitalter können unabhängige Musiker ihre Werke direkt veröffentlichen; das Musikvideo zu „Da Feng Chui“ von No Party For Cao Dong aus dem Album „Chou Nu Er“ erreichte etwa 16 Millionen Aufrufe; am 31. Mai 2020 verzeichnete das Online-Konzert von Mayday innerhalb eines Tages kumuliert etwa 42,44 Millionen Zuschauer.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
     'Musikindustrie',
-    'Streaming-Musik',
+    'Musik-Streaming',
     'KKBOX',
     'Digitale Musik',
-    'Plattenladen',
-    'Independent-Musik',
+    'Plattenläden',
+    'Independent Music',
   ]
 subcategory: '獨立與搖滾'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-10-03T04:11:36+08:00'
+translatedAt: '2026-12-18T20:38:08.601438+00:00'
 ---
 
 # Taiwans Musikindustrie im Streaming-Zeitalter: Der Weg vom Plattenladen zur digitalen Plattform

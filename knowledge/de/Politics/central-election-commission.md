@@ -1,6 +1,6 @@
 ---
-title: 'Das CEC-System: Ein gegenintuitives Design der doppelten exekutiv-legislativen Kontrolle'
-description: 'Die Zentrale Wahlkommission wird vom Premierminister nominiert und vom Legislativ-Yuan bestätigt; bei einer Minderheitsregierung kann die Nominierung scheitern. Dieses Design, das zwei politische Zweige gegenseitig in Schach hält, ist die letzte strukturelle Absicherung der Wahlfairness Taiwans – kein Fehler.'
+title: 'Das System der CEC: Ein kontraintuitives Design zur dualen Kontrolle durch Exekutive und Legislative'
+description: 'Die unabhängige Wahlbehörde Taiwans wurde 1980 gegründet, wobei das heutige Gefüge durch das Gesetz über die Organisation der Zentralen Wahlkommission im Jahr 2009 festgelegt wurde. Die 9 bis 11 Kommissare werden vom Premierminister nominiert, vom Legislativ-Yuan bestätigt und vom Präsidenten ernannt; ihre Amtszeit beträgt 4 Jahre ohne Möglichkeit der Wiederwahl, wobei Mitglieder derselben Partei ein Drittel nicht überschreiten dürfen. Von der Prüfung der Kandidatenqualifikationen bis zur Bekanntgabe der Wahlergebnisse koordiniert sie über 17.000 Wahllokale, während die praktische Durchführung der Wahl durch Beamte der lokalen zivilen Behörden erfolgt. Das System nimmt lieber eine Blockade bei der Nominierung in Kauf, wenn die Opposition im Parlament stärker ist, als es zuzulassen, dass eine einzelne Partei die Kontrolle über den Wahlprozess übernimmt.'
 date: 2026-05-27
 category: 'Politics'
 tags:
@@ -8,7 +8,7 @@ tags:
     'CEC',
     'Zentrale Wahlkommission',
     'Wahlsystem',
-    'unabhängige Behörde',
+    'Unabhängige Behörde',
     'Wahlen 2026',
   ]
 subcategory: '選舉制度'
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/中選會制度.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:7e5f1972948a38bd'
 sourceBodyHash: 'sha256:a1bf64af5a7a6426'
-translatedAt: '2026-09-25T14:32:57+08:00'
+translatedAt: '2026-12-18T20:16:16.880753+00:00'
 ---
 
 Seit drei Monaten fehlen Mitglieder in der CEC, Taiwans Wahlen konnten kaum durchgeführt werden.

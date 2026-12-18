@@ -1,17 +1,17 @@
 ---
-title: 'Danzai Mian: Wie eine Schüssel, die für die Nebensaison gedacht war, zum Alltag in Tainan wurde'
-description: 'Im Jahr 1895 trug Hong Yutou (洪芋頭) seinen Lebensunterhalt während der Fischfangsaison auf einem Tragebrett; über hundert Jahre später repräsentiert Danzai Mian mit einer kleinen Schüssel Nudeln, Garnelensuppe und Fleischsauce den Rhythmus des Hafens, der Einwanderung und der Straßenküchen in Tainan.'
+title: 'Dan-zai-mian: Wie eine Nudelsuppe, die ursprünglich für die Nebensaison gedacht war, zum Alltag in Tainan wurde'
+description: 'Im Jahr 1895 trug Hong Yutou während der Nebensaison des Fischfangs eine Stange mit Nudeln vor dem Shuixian-Tempel auf den Markt. Der Name „Du Xiaoyue“ bedeutet wörtlich, dass man die mageren Zeiten überbrückt; 1969 hielt Lian Jingchu diesen Ursprung in seinem Artikel „Geschichte der Dan-zai-mian“ in der Zeitschrift „Tainan Culture“ als „Legende“ fest. Eine Schale dieser kleinen Nudelsuppe besteht aus Eiernudeln, Fleischsauce (Rouzao), Garnelenbrühe und Koriander – ursprünglich eine Existenzgrundlage an Häfen und Tempelplätzen. Laut einer Pressemitteilung der Stadtverwaltung von Tainan für das Jahr 2026 versuchte ein singapurischer Creator in einem kleinen Park, 30 Schalen Dan-zai-mian auf einmal zu essen; dieses Geschäft blickt auf eine über 70-jährige Geschichte zurück.'
 date: 2026-08-18
 category: 'Food'
 tags:
   [
     'Essen',
-    'Danzai Mian',
+    'Dan-zai-mian',
     'Tainan',
-    'Streetfood',
-    'Migrantenküche',
+    'Snacks',
+    'Immigrationsküche',
     'Fleischsauce',
-    'Garnelensuppe',
+    'Garnelenbrühe',
   ]
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'Eine Schüssel Danzai Mian aus dem Monat der kleinen Mondphase in Tainan'
+imageAlt: 'Eine Schale Dan-zai-mian vom Du Xiaoyue in Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-23T20:45:29+08:00'
+translatedAt: '2026-12-18T20:31:27.728101+00:00'
 ---
 
 # Danzai Mian: Wie eine Schüssel, die für die Nebensaison gedacht war, zum Alltag in Tainan wurde
