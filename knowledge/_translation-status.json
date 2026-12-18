@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T15:44:31+08:00",
-    "zhCommitHead": "84adace643",
+    "lastUpdated": "2026-12-18T15:50:36+08:00",
+    "zhCommitHead": "265ed2c1ee",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1219,
+        "fresh": 1220,
         "stale": 7,
         "metadata_stale": 72,
-        "missing": 157,
+        "missing": 156,
         "orphan": 0
       },
       "de": {
@@ -107671,8 +107671,8 @@
           "sourceContentHash": "sha256:afadd8bd8e43376a",
           "sourceBodyHash": "sha256:ecd76791c3f1c072",
           "translatedAt": "2026-12-18T08:28:52+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "265ed2c1",
+          "translationLastModified": "2026-12-18T15:44:31+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 34598,
@@ -118134,7 +118134,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-18T08:29:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 58010,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/barclay.md",
