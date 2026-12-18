@@ -1,6 +1,6 @@
 ---
 title: 'Wale und Delfine vor Taiwan'
-description: 'Vor Taiwan leben 33 Wal- und Delfinarten. Im Osten tauchen Pottwale, im Westen lebt der vom Aussterben bedrohte „Mazu-Fisch“, ein Weißer Delfin mit nur noch etwa 45 bis 50 Tieren. Auf den Beginn des kommerziellen Walfangs 1913 folgten das Verbot 1981, die Unterschutzstellung aller Wal- und Delfinarten 1990 und die erste Whale-Watching-Fahrt 1997.'
+description: 'Vor Taiwan wurden 33 Wal- und Delfinarten erfasst. Im Osten tauchen Pottwale. Den Bestand des vom Aussterben bedrohten Weißen Delfins, des „Mazu-Fischs“ im Westen, schätzen Naturschutzgruppen auf etwa 45 bis 50 Tiere. Auf den Beginn des kommerziellen Walfangs 1913 folgten das Verbot 1981, die Unterschutzstellung aller Wal- und Delfinarten 1990 und die erste Whale-Watching-Fahrt 1997.'
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -51,7 +51,7 @@ Taiwan ist auf allen vier Seiten von Meer umgeben, doch die Bedingungen im Osten
 
 ### Die Gewässer im Osten: eine Tiefsee-Autobahn
 
-Die Ostküste fällt steil ab; schon wenig vor der Küste liegt die Wassertiefe über 1.000 Metern. Dazu zieht der Hauptstrom des **Kuroshio** dicht an der Ostküste nach Norden und bringt mit warmem Wasser große Mengen wandernder Fische und Kopffüßer heran. Hier ist das Paradies der tieftauchenden und hochseebewohnenden Arten: Pottwale, Schnabelwale und Delfine aller Art.
+Vor der Ostküste fällt der Meeresboden steil ab, sodass das Wasser schon nahe am Ufer tief ist. Der Hauptstrom des **Kuroshio** führt warmes Wasser durch die östlichen Gewässer. Hier ist das Paradies der tieftauchenden und hochseebewohnenden Arten: Pottwale, Schnabelwale und Delfine aller Art.
 
 ### Die Gewässer im Westen: eine Flachwasser-Kinderstube
 
@@ -65,7 +65,7 @@ Strandungsdaten und Sichtungserhebungen auf See der vergangenen Jahre zeigen: De
 
 ### Ostpazifischer Delfin (Spinner Dolphin)
 
-**Die „Balletttänzer des Meeres"**. Am liebsten reiten sie die Bugwelle; sie springen aus dem Wasser und drehen sich dabei mehrfach in der Luft. Beim Whale Watching im Osten sind sie die Art, der man am ehesten begegnet — lebhaft, bewegungsfreudig und meist in großen Gruppen unterwegs.
+**Die „Balletttänzer des Meeres"**. Am liebsten reiten sie die Bugwelle; sie springen aus dem Wasser und drehen sich dabei mehrfach in der Luft. Beim Whale Watching im Osten zählen sie zu den häufigsten Delfinen. Vor Hualien und Taitung gehören sie zusammen mit den Rundkopfdelfinen zu den Arten mit den meisten Sichtungen. Sie sind lebhaft und oft in Gruppen unterwegs.
 
 ### Rundkopfdelfin (Risso's Dolphin)
 
@@ -77,7 +77,7 @@ Auch **Risso-Delfin** genannt. Seine Haut ist von weißen Kratzspuren überzogen
 
 ### Chinesischer Weißer Delfin (Indo-Pacific Humpback Dolphin)
 
-**Der „Mazu-Fisch“ (媽祖魚)**. Er lebt an der Westküste zwischen Miaoli und Tainan. Fischer berichten, dass die Delfine um den Geburtstag der Göttin Mazu im dritten Mondmonat häufig zu sehen sind. Diese Unterart (_Sousa chinensis taiwanensis_), deren taxonomischer Status noch geklärt werden muss, ist **vom Aussterben bedroht** (Critically Endangered).[^2] Umweltschutzgruppen schätzen den Gesamtbestand auf etwa 45 bis 50 Tiere, von denen rund sechs von zehn sichtbare Verletzungen tragen (CNA, Juli 2025).[^1] Die Meeresnaturschutzbehörde schätzte den Bestand für 2024 anhand einer Fang-Wiederfang-Methode auf rund 48 Tiere.
+**Der „Mazu-Fisch“ (媽祖魚)**. Er lebt an der Westküste zwischen Miaoli und Tainan. Fischer berichten, dass die Delfine um den Geburtstag der Göttin Mazu im dritten Mondmonat in großer Zahl zu sehen sind. Diese Unterart (_Sousa chinensis taiwanensis_), deren taxonomischer Status noch geklärt werden muss, ist **vom Aussterben bedroht** (Critically Endangered).[^2] Umweltschutzgruppen schätzen den Gesamtbestand auf etwa 45 bis 50 Tiere, von denen rund sechs von zehn sichtbare Verletzungen tragen (CNA, Juli 2025).[^1] Die Meeresnaturschutzbehörde schätzte den Bestand für 2024 anhand einer Fang-Wiederfang-Methode auf rund 48 Tiere.
 
 ---
 
@@ -85,15 +85,15 @@ Auch **Risso-Delfin** genannt. Seine Haut ist von weißen Kratzspuren überzogen
 
 ### Nachkriegszeit bis 1981: die Zeit des Walfangs
 
-Der kommerzielle Walfang in Taiwan begann 1913 unter japanischer Herrschaft in der Nanwan-Bucht bei Kenting. Laut Taipei Times wurde er nach dem Krieg 1955 wieder aufgenommen. Zum Standort des Walfangs wurde die **Bananenbucht** (香蕉灣) im Landkreis Pingtung. Im Juli 1981 wurde der Walfang unter internationalem Druck verboten. Walfleisch und Walöl wurden überwiegend nach Japan ausgeführt.[^8]
+Der kommerzielle Walfang in Taiwan begann 1913 unter japanischer Herrschaft in der Nanwan-Bucht bei Kenting. Laut Taipei Times wurde er nach dem Krieg 1955 wieder aufgenommen. Später verlagerte sich der Walfang in die **Bananenbucht** (香蕉灣) im Landkreis Pingtung. Im Juli 1981 wurde der Walfang unter internationalem Druck verboten. Walfleisch und Walöl wurden überwiegend nach Japan ausgeführt.[^8]
 
 ### 1990: die Wasserscheide des Artenschutzes
 
-1990 berichteten internationale Medien, dass bei Shagang auf Penghu Delfine in großer Zahl zusammengetrieben und gefangen wurden.[^4] Die Berichte lösten im In- und Ausland Protest aus. Im August desselben Jahres wurden alle Arten der Ordnung der Wale unter Schutz gestellt. Fischer durften sie fortan nicht mehr jagen.
+1990 berichteten internationale Medien, dass bei Shagang auf Penghu Delfine in großer Zahl zusammengetrieben und gefangen wurden.[^4] Die Berichte erzeugten öffentlichen Druck im In- und Ausland. Das war ein Wendepunkt für den Schutz der Wale und Delfine in Taiwan. Im August desselben Jahres wurden alle Arten der Ordnung der Wale unter Schutz gestellt. Fischer durften sie fortan nicht mehr jagen.
 
 ### 1997: das erste Jahr des Whale Watching
 
-Im Juli 1997 lief in Shihtiping (石梯坪) bei Hualien mit der „Haijing Hao" (海鯨號) Taiwans erstes Whale-Watching-Schiff zu seiner Jungfernfahrt aus. Das markierte den Übergang im Verhältnis der Taiwaner zu Walen und Delfinen — vom „Jagen" zum „Betrachten". Das Whale Watching breitete sich rasch entlang der Ostküste aus (Wushi-Hafen in Yilan, Hafen Hualien, Shihti-Hafen in Hualien, Chenggong in Taitung) und brachte mehr Menschen dazu, die Meeresökologie kennenzulernen.[^3]
+Im Juli 1997 lief im Hafen von Shiti (石梯港) in Hualien mit der „Haijing Hao" (海鯨號) Taiwans erstes Whale-Watching-Schiff zu seiner Jungfernfahrt aus. Das markierte den Übergang im Verhältnis der Taiwaner zu Walen und Delfinen — vom „Jagen" zum „Betrachten". Das Whale Watching breitete sich rasch entlang der Ostküste aus (Wushi-Hafen in Yilan, Hafen Hualien, Shihti-Hafen in Hualien, Chenggong in Taitung) und brachte mehr Menschen dazu, die Meeresökologie kennenzulernen.[^3]
 
 ---
 
@@ -105,7 +105,7 @@ Seit den 1990er Jahren hat die Wal- und Delfinforschung in Taiwan tief Wurzeln g
 - **Museen**: das National Museum of Natural Science (mit der Forscherin Yao Chiou-ju).
 - **Zivilgesellschaftliche Organisationen**: unter anderem die Kuroshio Ocean Education Foundation (Hualien), die Taiwan Cetacean Society (Neu-Taipeh) und die Taiwanische Allianz zum Schutz des Mazu-Fisches.
 
-Diese Einrichtungen betreiben seit Langem Sichtungserhebungen auf See, Photo-ID zur Individuenerkennung, akustisches Monitoring, pathologische Strandungsanalysen und populationsökologische Studien. In den letzten Jahren kommt verstärkt **Citizen Science** hinzu: Whale-Watching-Gäste und Fischer werden ermutigt, Sichtungen zu melden, woraus eine umfangreiche Wal- und Delfindatenbank entsteht.
+Diese Einrichtungen betreiben seit Langem Sichtungserhebungen auf See, Photo-ID zur Individuenerkennung, akustisches Monitoring, pathologische Strandungsanalysen und populationsökologische Studien. In den letzten Jahren kommt verstärkt **Citizen Science** hinzu: Die Öffentlichkeit wird ermutigt, Sichtungen zu melden. Die Meeresnaturschutzbehörde bietet zudem ein Ausbildungsprogramm für Menschen an, die sich an mariner Bürgerforschung beteiligen wollen.
 
 ---
 
@@ -118,7 +118,7 @@ Zwar wird nicht mehr in großem Stil gejagt, doch Taiwans Wale und Delfine sind 
 3.  **Unterwasserlärm**: Der Lärm des Schiffsverkehrs und der Rammarbeiten stört Tiere, die zur Verständigung und Orientierung auf ihr Gehör angewiesen sind.
 4.  **Meeresverschmutzung**: verschluckter Plastikmüll sowie die Anreicherung von Schwermetallen und persistenten organischen Schadstoffen (POPs) in der Nahrungskette.
 
-Die Meeresnaturschutzbehörde des Ocean Affairs Council hat ein wichtiges Schutzgebiet für den Chinesischen Weißen Delfin ausgewiesen. Die Ausweisung gilt seit dem 1. September 2020 und umfasst Gewässer vor Miaoli, Taichung, Changhua und Yunlin. 2024 veröffentlichte die Behörde den „Schutzplan für Wale und Delfine“, der durch den Schutz wichtiger Lebensräume und die Regulierung von Eingriffen zum Überleben der Tiere beitragen soll.
+Die Meeresnaturschutzbehörde des Ocean Affairs Council hat ein wichtiges Wildtierhabitat für den Chinesischen Weißen Delfin ausgewiesen. Die Ausweisung gilt seit dem 1. September 2020 und umfasst Gewässer vor Miaoli, Taichung, Changhua und Yunlin. 2024 veröffentlichte die Behörde den „Schutzplan für Wale und Delfine“, der durch den Schutz wichtiger Lebensräume und die Regulierung von Eingriffen zum Überleben der Tiere beitragen soll.
 
 ---
 
@@ -148,4 +148,4 @@ Wale und Delfine zu schützen heißt nicht nur, eine Tiergruppe zu schützen. Es
 
 [^7]: [Ocean Conservation Administration, Ocean Affairs Council (海洋委員會海洋保育署)](https://www.oca.gov.tw/) — Taiwans zuständige Behörde für Meeresschutz; treibt den Schutz von Wal- und Delfinlebensräumen sowie die Regulierung von Eingriffen voran.
 
-[^8]: [Reportage zum Walfang in der Taipei Times](https://taipeitimes.com/News/feat/archives/2023/02/26/2003795049) — Beginn des kommerziellen Walfangs durch Japaner in Nanwan bei Kenting 1913, Wiederaufnahme 1955 und Verbot im Juli 1981. Fleisch und Öl gingen überwiegend nach Japan.
+[^8]: [Reportage zum Walfang in der Taipei Times](https://taipeitimes.com/News/feat/archives/2023/02/26/2003795049) — Beginn des kommerziellen Walfangs durch Japaner in Nanwan bei Kenting 1913, laut Einleitung der Reportage Wiederaufnahme 1955, Verbot im Juli 1981. Fleisch und Öl gingen überwiegend nach Japan.

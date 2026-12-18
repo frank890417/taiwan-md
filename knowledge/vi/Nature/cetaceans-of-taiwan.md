@@ -1,6 +1,6 @@
 ---
 title: 'Cá voi và cá heo tại Đài Loan'
-description: 'Vùng biển Đài Loan ghi nhận 33 loài cá voi và cá heo. Phía đông có cá nhà táng; phía tây còn khoảng 45–50 cá heo trắng Trung Hoa, hay “cá Mazu”. Đài Loan bắt đầu săn cá voi thương mại năm 1913, cấm hoạt động này năm 1981 và đưa cá voi, cá heo vào danh sách bảo vệ năm 1990. Tàu ngắm cá voi đầu tiên ra khơi năm 1997.'
+description: 'Vùng biển Đài Loan ghi nhận 33 loài cá voi và cá heo. Phía đông có cá nhà táng; ở phía tây, các nhóm bảo tồn ước tính còn khoảng 45–50 cá heo trắng Trung Hoa, hay “cá Mazu”. Đài Loan bắt đầu săn cá voi thương mại năm 1913, cấm hoạt động này năm 1981 và đưa cá voi, cá heo vào danh sách bảo vệ năm 1990. Tàu ngắm cá voi đầu tiên ra khơi năm 1997.'
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -51,7 +51,7 @@ Cá voi và cá heo đứng ở đỉnh chuỗi thức ăn biển, là **loài c
 
 ### Vùng biển phía Đông: Xa lộ biển sâu
 
-Bờ biển phía đông dốc đứng, độ sâu nước đã vượt quá 1.000 mét chỉ cách bờ không xa. Thêm vào đó, dòng chính của **hải lưu Kuroshio** áp sát bờ biển phía đông chảy lên phía bắc, mang theo dòng nước ấm cùng lượng lớn cá di cư và các loài chân đầu. Đây là thiên đường của các loài cá voi và cá heo ưa lặn sâu và sống ngoài khơi, như cá nhà táng, cá voi mỏ và nhiều loại cá heo khác nhau.
+Đáy biển phía đông dốc mạnh nên ngay gần bờ đã có vùng nước sâu. Dòng chính của **hải lưu Kuroshio** đi qua vùng biển phía đông, mang theo nước ấm. Đây là thiên đường của các loài cá voi và cá heo ưa lặn sâu và sống ngoài khơi, như cá nhà táng, cá voi mỏ và nhiều loại cá heo khác nhau.
 
 ### Vùng biển phía Tây: Nhà trẻ nước nông
 
@@ -65,11 +65,11 @@ Theo dữ liệu mắc cạn và khảo sát trên biển qua các năm, vùng b
 
 ### Cá heo mỏ dài (Spinner Dolphin)
 
-**"Vũ công ba lê trên biển"**. Chúng thích nhất là cưỡi sóng trước mũi tàu, có thể nhảy vọt lên khỏi mặt nước và xoay vòng nhiều lần trên không, là loài dễ gặp nhất khi ngắm cá voi ở vùng biển phía đông, hoạt bát năng động, thường xuất hiện thành từng đàn.
+**"Vũ công ba lê trên biển"**. Chúng thích nhất là cưỡi sóng trước mũi tàu, có thể nhảy vọt lên khỏi mặt nước và xoay vòng nhiều lần trên không, và là một trong những loài cá heo thường gặp nhất khi ngắm cá voi ở vùng biển phía đông. Cùng với cá heo Risso, chúng nằm trong nhóm được ghi nhận nhiều nhất ngoài khơi Hoa Liên và Đài Đông. Chúng hiếu động và thường xuất hiện thành đàn.
 
 ### Cá heo Risso (Risso's Dolphin)
 
-Còn gọi là **cá heo Risso**. Trên bề mặt cơ thể phủ đầy những vết xước màu trắng (đó là "huân chương" để lại từ các tương tác xã hội), đầu tròn và cùn, thường điềm tĩnh hơn, thích hoạt động ở vùng nước sâu; các cá thể mắc cạn thỉnh thoảng được ghi nhận dọc bờ biển Đài Loan.
+Loài này còn được gọi là **cá heo xám**. Trên bề mặt cơ thể phủ đầy những vết xước màu trắng (đó là "huân chương" để lại từ các tương tác xã hội), đầu tròn và cùn, thường điềm tĩnh hơn, thích hoạt động ở vùng nước sâu; các cá thể mắc cạn thỉnh thoảng được ghi nhận dọc bờ biển Đài Loan.
 
 ### Cá nhà táng (Sperm Whale)
 
@@ -85,7 +85,7 @@ Còn gọi là **cá heo Risso**. Trên bề mặt cơ thể phủ đầy nhữn
 
 ### Từ thời hậu chiến đến năm 1981: Thời kỳ săn cá voi
 
-Người Nhật bắt đầu săn cá voi thương mại ở vịnh Nam Loan, Khẩn Đinh, vào năm 1913. Theo Taipei Times, nghề này được nối lại vào năm 1955 sau chiến tranh. Cơ sở săn cá voi đặt tại **vịnh Hương Tiêu** (香蕉灣) ở Bình Đông. Tháng 7 năm 1981, việc săn cá voi bị cấm trước sức ép quốc tế. Phần lớn thịt và dầu cá voi được xuất sang Nhật Bản.[^8]
+Người Nhật bắt đầu săn cá voi thương mại ở vịnh Nam Loan, Khẩn Đinh, vào năm 1913. Theo Taipei Times, nghề này được nối lại vào năm 1955 sau chiến tranh. Sau đó, hoạt động săn cá voi chuyển đến **vịnh Hương Tiêu** (香蕉灣) ở Bình Đông. Tháng 7 năm 1981, việc săn cá voi bị cấm trước sức ép quốc tế. Phần lớn thịt và dầu cá voi được xuất sang Nhật Bản.[^8]
 
 ### 1990: Bước ngoặt của công tác bảo tồn
 
@@ -93,7 +93,7 @@ Năm 1990, báo chí quốc tế đưa tin cá heo bị lùa bắt hàng loạt 
 
 ### 1997: Năm đầu tiên của hoạt động ngắm cá voi
 
-Tháng 7 năm 1997, con tàu ngắm cá voi đầu tiên của Đài Loan mang tên "Hải Kình Hào" (海鯨號) đã khởi hành chuyến đầu tiên tại Thạch Thê Bình, Hoa Liên. Sự kiện này đánh dấu mối quan hệ giữa người Đài Loan và cá voi, cá heo đã chuyển từ "săn bắt" sang "chiêm ngưỡng". Hoạt động ngắm cá voi sau đó nhanh chóng mở rộng dọc bờ biển phía đông (cảng Ô Thạch ở Nghi Lan, cảng Hoa Liên, cảng Thạch Thê Bình ở Hoa Liên, Thành Công ở Đài Đông), thúc đẩy nhiều người hơn tìm hiểu về hệ sinh thái biển.[^3]
+Tháng 7 năm 1997, con tàu ngắm cá voi đầu tiên của Đài Loan mang tên "Hải Kình Hào" (海鯨號) đã khởi hành chuyến đầu tiên từ cảng Thạch Thê (石梯港), Hoa Liên. Sự kiện này đánh dấu mối quan hệ giữa người Đài Loan và cá voi, cá heo đã chuyển từ "săn bắt" sang "chiêm ngưỡng". Hoạt động ngắm cá voi sau đó nhanh chóng mở rộng dọc bờ biển phía đông (cảng Ô Thạch ở Nghi Lan, cảng Hoa Liên, cảng Thạch Thê ở Hoa Liên, Thành Công ở Đài Đông), thúc đẩy nhiều người hơn tìm hiểu về hệ sinh thái biển.[^3]
 
 ---
 
@@ -105,7 +105,7 @@ Từ những năm 1990, nghiên cứu khoa học về cá voi và cá heo của 
 - **Bảo tàng**: Bảo tàng Khoa học Tự nhiên Quốc gia (phó nghiên cứu viên Diêu Thu Như).
 - **Tổ chức dân sự**: Quỹ Văn hóa Giáo dục Biển Kuroshio (Hoa Liên), Hiệp hội Cá voi và Cá heo Đài Loan (Tân Bắc) và Liên minh Bảo tồn Cá Mazu Đài Loan.
 
-Các đơn vị này đã tiến hành lâu dài các cuộc khảo sát quan sát trên biển, nhận dạng cá thể qua Photo-ID, giám sát âm thanh thính giác, phân tích bệnh lý các cá thể mắc cạn và nghiên cứu sinh thái quần thể. Những năm gần đây, còn kết hợp thêm **khoa học công dân**, khuyến khích du khách ngắm cá voi và ngư dân báo cáo thông tin quan sát được, xây dựng nên một cơ sở dữ liệu đồ sộ về cá voi và cá heo.
+Các đơn vị này đã tiến hành lâu dài các cuộc khảo sát quan sát trên biển, nhận dạng cá thể qua Photo-ID, giám sát âm thanh thính giác, phân tích bệnh lý các cá thể mắc cạn và nghiên cứu sinh thái quần thể. Những năm gần đây, còn kết hợp thêm **khoa học công dân**, khuyến khích người dân báo cáo khi nhìn thấy cá voi hoặc cá heo. Cục Bảo tồn Biển cũng triển khai chương trình đào tạo người dân tham gia nghiên cứu khoa học về biển.
 
 ---
 
@@ -148,4 +148,4 @@ Bảo vệ cá voi và cá heo không chỉ là bảo vệ một loài động v
 
 [^7]: [Cục Bảo tồn Biển, Hội đồng Các vấn đề Đại dương](https://www.oca.gov.tw/) — Cơ quan chủ quản về bảo tồn biển của Đài Loan, thúc đẩy bảo vệ sinh cảnh và kiểm soát phát triển liên quan đến cá voi, cá heo.
 
-[^8]: [Bài chuyên đề về săn cá voi của Taipei Times](https://taipeitimes.com/News/feat/archives/2023/02/26/2003795049) — Người Nhật bắt đầu săn cá voi thương mại ở Nam Loan năm 1913; hoạt động được nối lại năm 1955 và bị cấm tháng 7 năm 1981. Phần lớn thịt và dầu được xuất sang Nhật Bản.
+[^8]: [Bài chuyên đề về săn cá voi của Taipei Times](https://taipeitimes.com/News/feat/archives/2023/02/26/2003795049) — Người Nhật bắt đầu săn cá voi thương mại ở Nam Loan năm 1913; theo phần mở đầu bài báo, hoạt động được nối lại năm 1955. Lệnh cấm có hiệu lực vào tháng 7 năm 1981. Phần lớn thịt và dầu được xuất sang Nhật Bản.
