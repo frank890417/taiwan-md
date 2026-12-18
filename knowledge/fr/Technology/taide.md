@@ -1,6 +1,6 @@
 ---
-title: 'TAIDE : 7 milliards de paramètres face à 175 milliards, pourquoi Taïwan tient-il à créer son propre modèle de langage'
-description: 'Le 14 juin 2023, le Conseil national des sciences et technologies (NSTC) présente le premier grand modèle de langage en chinois traditionnel de Taïwan, TAIDE, doté de 7 milliards de paramètres, face aux 175 milliards de ChatGPT. Trois ans plus tard, TAIDE a évolué depuis un modèle 7B vers des applications agricoles, un robot taïwanais, un correcteur de dissertations et un assistant administratif. Entraîné sur des données locales sous licence légale, il produit le chinois utilisé à Taïwan, mais se heurte aux murs de la puissance de calcul et des données, pariant sur la capacité de Taïwan à disposer de son propre choix.'
+title: 'TAIDE : 7 milliards de paramètres face à 175 milliards, pourquoi Taïwan doit-il encore créer son propre modèle de langage'
+description: "Le 14 juin 2023, le Conseil national des sciences et technologies a présenté TAIDE, le premier grand modèle de langage en chinois traditionnel de Taïwan, basé sur le modèle open source de Meta, avec seulement 7 milliards de paramètres ; en avril 2024, la version commerciale LX-7B et la version académique sur demande LX-13B ont été publiées. Entraîné sur des textes locaux sous licence légale, il s'est développé en assistant pour la recherche agricole, l'enseignement du taïwanais, la correction de dissertations et l'aide aux documents officiels, avec plus de 180 000 téléchargements, mais s'est heurté à deux obstacles : la puissance de calcul et les données en chinois traditionnel. À partir de 2025, le Centre national de calcul haute performance en assure la reprise, la stratégie ne visant plus la taille maximale, mais se tournant vers un corpus d'IA souverain et le déploiement sur terminaux."
 date: 2026-12-12
 category: 'Technology'
 tags:
@@ -26,10 +26,10 @@ rationale:
   where_it_hedges: '經費有 2 億多元與 2 至 3 億元兩種說法，文中用 2 億多元。新模型預計 2026 年底前公布，截稿時尚未見公開釋出紀錄。人工智慧基本法三讀日期多數來源為 2025 年 12 月 23 日，個別來源作 12 月 24 日，文中用 12 月 23 日。'
   whos_pushing_back: '受訪的資深 AI 專家認為 2、3 億元太少，30 億元還差不多。iThome 指出 TAIDE 至今尚未看到實際應用案例。'
 translatedFrom: 'Technology/TAIDE.md'
-sourceCommitSha: '335e1f28d6'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:68ab6c709395c55e'
 sourceBodyHash: 'sha256:04e1789e671b6987'
-translatedAt: '2026-12-13T09:10:10+08:00'
+translatedAt: '2026-12-18T17:38:33.961140+00:00'
 ---
 
 # TAIDE : 7 milliards de paramètres face à 175 milliards, pourquoi Taïwan tient-il à créer son propre modèle de langage

@@ -1,26 +1,26 @@
 ---
-title: 'Le pain et la boulangerie à Taïwan'
-description: "Du champion du monde de Wu Bao-chun à l'expansion internationale de 85°C, à la découverte de l'originalité du pain taïwanais"
+title: 'Pain et boulangerie à Taïwan'
+description: "Des champions du monde aux chaînes multinationales, la boulangerie taïwanaise excelle tant sur le plan technique que commercial : en 2010, Wu Pao-chun a remporté le titre de champion du monde dans la catégorie pain européen lors du Coupe du Monde de la Boulangerie avec son « Pain au riz et litchi » ; l'équipe taïwanaise a remporté le championnat du monde de boulangerie deux fois consécutives en 2015 et 2017, avant de décrocher pour la première fois le titre mondial par équipe en 2022. Par ailleurs, l'enseigne 85°C s'est développée depuis sa première boutique dans le comté de Taipei en 2004 jusqu'à son expansion en Australie, à Shanghai et à Irvine aux États-Unis. L'esthétique taïwanaise « sans limites », illustrée par le pain aux oignons verts ou le pain au floss (viande séchée), complète plutôt qu'elle n'exclut la tendance européenne axée sur la pureté. S'appuyant sur des techniques issues d'Europe, d'Amérique et du Japon, la boulangerie taïwanaise a évolué de la simple production vers une véritable force de marque."
 date: 2026-03-19
 category: 'Food'
-tags: ['pain', 'boulangerie', 'Wu Bao-chun', 'pain taïwanais', '85°C']
+tags: ['pain', 'boulangerie', 'Wu Pao-chun', 'pain taïwanais', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: 'Gâteau aux ananas taïwanais'
+imageAlt: "Gâteau à l'ananas taïwanais"
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-18T18:00:40.897442+00:00'
 ---
 
 # Le pain et la boulangerie à Taïwan
