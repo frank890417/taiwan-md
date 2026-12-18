@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan-Meeresschutz: Warum ein in 30 Jahren aufgebautes System eine Korallenbleiche nicht verhindern konnte'
-description: 'Im Jahr 2020 erlebten die Gewässer rund um Taiwan die größte Korallenbleiche der Geschichte. Von Xiaoliuqiu bis zum Dongsha-Atoll starben selbst Korallen in Schutzgebieten bei hohen Temperaturen. Welche Probleme deckt dies auf?'
+title: 'Meeresnaturschutz in Taiwan: Warum kann ein in 30 Jahren aufgebautes System eine Korallenbleiche nicht verhindern?'
+description: 'Im Sommer 2020 erlebte Taiwan die größte Korallenbleiche der Geschichte, da es im gesamten Jahr zum ersten Mal seit 56 Jahren keine Taifune gab, die das Land erreichten. Ein Forschungsteam dokumentierte an 62 Überwachungspunkten 28.250 Korallen; 52 % waren thermischem Stress ausgesetzt, wobei auf Xiaoliuqiu mit einem Verlust von 55 % der Korallen zu rechnen ist. Das Ozeanische Komitee wurde am 28. April 2018 gegründet, der Dongsha-Atoll-Nationalpark wurde bereits 2007 errichtet. Die Dichte des Meeresmülls an der Westküste Taiwans beträgt 102 kg pro Quadratkilometer; Drohnenuntersuchungen auf Xiaoliuqiu ergaben im Jahr 2024 durchschnittlich 637 Sichtungen von Meeresschildkröten entlang der Küste. Das Naturschutzwesen kann mit dem Anstieg der Meerestemperaturen dennoch nicht Schritt halten.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'Meeresschutz',
+    'Meeresnaturschutz',
     'Umweltschutz',
     'Meeresverschmutzung',
     'Korallenriffe',
-    'Meeresschutzparks',
+    'Meeresnationalpark',
   ]
 subcategory: '國家公園與步道'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Nature/台灣海洋保育與挑戰.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f5c7b68537fffdbb'
 sourceBodyHash: 'sha256:8a34ab63ff63d541'
-translatedAt: '2026-09-22T02:06:17+08:00'
+translatedAt: '2026-12-18T13:40:06.186877+00:00'
 ---
 
 # Taiwan-Meeresschutz: Warum ein in 30 Jahren aufgebautes System eine Korallenbleiche nicht verhindern konnte?

@@ -1,15 +1,15 @@
 ---
-title: 'Taiwan indigener Völker: Landrecht und traditionelle Gebiete'
-description: 'Analyse des historischen Kontexts, der rechtlichen Entwicklung, der umstrittenen Abgrenzung traditioneller Gebiete und der Arbeiten des Komitees für indigene Gerechtigkeit in Taiwan'
+title: 'Landgerechtigkeit und traditionelle Gebiete der indigenen Völker Taiwans'
+description: 'Die traditionellen Gebiete der indigenen Völker bildeten einst eine Einheit aus Ackerbauflächen, Jagdgründen und heiligen Räumen. Während der japanischen Kolonialzeit wurden durch Landvermessungen die meisten Flächen als Staatsbesitz deklariert, und die Zwangsumsiedlungen in den 1930er Jahren zwangen Stämme dazu, ihre angestammten Siedlungsgebiete zu verlassen. Nach dem Krieg umfassten die Reservate für Bergvölker etwa 260.000 Hektar, was weit unter den von den indigenen Völkern geforderten 1,8 Millionen Hektar liegt. Im Jahr 2016 wurde im Präsidialamt die Kommission für Übergangsjustiz der indigenen Völker eingerichtet; die im Jahr 2017 verabschiedeten Festlegungsrichtlinien lösten Proteste aus, da privates Land ausgeschlossen wurde. Der Bergbau durch Asia Cement in den traditionellen Gebieten des Taroko-Volkes seit über 40 Jahren bleibt ein zentraler Streitpunkt der Landgerechtigkeit.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
     'Indigene Völker',
-    'Landrecht',
-    'traditionelle Gebiete',
-    'Gerechtigkeit für indigene Völker',
-    'Umgerechtigkeit',
+    'Landgerechtigkeit',
+    'Traditionelle Gebiete',
+    'Übergangsjustiz',
+    'Kommission für Übergangsjustiz der indigenen Völker',
     'Landrechte',
   ]
 subcategory: '人權與平等'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-05T06:03:41.617704+00:00'
+translatedAt: '2026-12-18T13:29:55.317664+00:00'
 ---
 
 # Taiwan indigener Völker: Landrecht und traditionelle Gebiete

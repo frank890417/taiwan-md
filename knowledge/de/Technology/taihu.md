@@ -1,15 +1,15 @@
 ---
-title: 'TAIHU: Erst die historischen Quellen, dann die Antworten auf kulturelle Fragen Taiwans'
-description: 'Im Dezember 2026 veröffentlicht ein interuniversitäres Team der NTU das TAIHU-System, das es Nutzern ermöglicht, mit natürlicher Sprache Fragen zur Geschichte und Kultur Taiwans zu stellen. Es verbindet 16 lizenzierte humanwissenschaftliche Datenbanken, durchsucht Primärquellen und generiert Antworten mit paratextuellen Belegen, sodass jede Antwort auf eine historische Quelle zurückgeführt werden kann.'
+title: 'Tai-Gu: Erst historische Quellen finden, dann Fragen zur taiwanischen Kultur beantworten'
+description: 'Am 9. Dezember 2026 stellte ein interuniversitäres Team der Nationalen Taiwan-Universität das Tai-Gu-System vor. Das unter der Leitung von Yeh Su-ling entwickelte Projekt vereint Forscher der NTU, der Central University of National Taiwan und der National Taiwan Normal University und war etwa drei Jahre lang in der Entwicklung. Es verbindet sechzehn lizenzierte geisteswissenschaftliche Datenbanken, um mittels Retrieval-Augmented Generation (RAG) zuerst Originaldokumente zu finden und diese dann in Antworten zu strukturieren, die Quellenangaben sowie eine Satz-für-Satz-Überprüfung enthalten, sodass jede Antwort auf historische Belege zurückgeführt werden kann. Das Team plant zudem eine Zusammenarbeit mit dem Nationalen Taiwan-Museum für Geschichte, um generative Wissenstechnologien in das Nationale Archiv für Kulturerinnerungen einzubinden, und beabsichtigt, den Betrieb im Jahr 2028 an das NTU Centennial Hall zu übertragen.'
 date: 2026-12-10
 category: 'Technology'
 tags:
   [
     'Künstliche Intelligenz',
-    'Digital Humanities',
+    'Digitale Geisteswissenschaften',
     'Geschichtsforschung',
     'Retrieval-Augmented Generation',
-    'Kulturwissenschaften Taiwan',
+    'Taiwanische Kultur',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '涉及未來功能、資料庫擴充與 2028 年營運時使用「規劃」「預計」；涉及回答正確性時區分來源標示、查核功能與人文判讀。'
   whos_pushing_back: '研究者可能質疑對話介面會掩蓋史料脈絡，AI 使用者可能把引用誤認成正確保證。文章以原始資料回看、逐句查核、授權邊界與語意歧義回應這兩種疑慮。'
 translatedFrom: 'Technology/TAIHU.md'
-sourceCommitSha: '287b9b28ff'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:75c84e95bb4ba2b1'
 sourceBodyHash: 'sha256:080d3b2b10ae6772'
-translatedAt: '2026-12-11T10:11:30+08:00'
+translatedAt: '2026-12-18T14:38:26.842271+00:00'
 ---
 
 > **30-Sekunden-Überblick:** TAIHU ist ein von einem interuniversitären Team der National Taiwan University (NTU) entwickeltes System zur Erforschung der humanwissenschaftlichen Kenntnisse Taiwans. Es verbindet in Archivinstitutionen verteilte historische Quellen mit einer Dialogschnittstelle, sodass Nutzer Fragen in natürlicher Sprache stellen können, die mittels Retrieval-Augmented Generation (RAG) beantwortet werden. Jede Antwortabschnitt ist mit Quellenangaben versehen, wodurch die Verifizierung der Belege ermöglicht wird. [^1] [^2]

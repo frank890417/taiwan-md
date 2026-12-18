@@ -1,16 +1,16 @@
 ---
-title: 'Taiwans Aktien- und Kapitalmarkt: Vom 10.000-Punkte-Crash 1990 zur weltweit sechstgrößten Börse 2026 – eine Insel, auf der 44 % des Vermögens in einer einzigen Aktie stecken'
-description: 'Am 28. April 2026 meldete Bloomberg „Taiwan Overtakes Canada“. Eine Insel, die 1990 beim 10.000-Punkte-Crash 160.000 Menschen die Altersvorsorge kostete, kletterte 36 Jahre später zur sechstgrößten Börse der Welt – doch in den 4,47 Billionen Dollar Marktwert lastet fast die Hälfte auf einem einzigen Halbleiterkonzern.'
+title: 'Taiwans Aktienmarkt und Kapitalmarkt: vom 10.000-Punkte-Crash 1990 zur weltweit sechstgrößten Börse 2026 – eine Insel, auf der 44 % des Vermögens in einer einzigen Aktie gebunden sind'
+description: 'Am 12. Februar 1990 stieg der gewichtete Aktienindex auf 12.682 Punkte, acht Monate später fiel er auf 2.485 Punkte; am 9. Januar desselben Jahres stellte die Hongyuan Institution die Auszahlungen ein, über 160.000 Gläubiger verloren ihr gesamtes Kapital. Im Juni 2003 brachte Yuanta Investment Trust Taiwans ersten ETF 0050 auf den Markt. Am 5. Januar 2026 schloss der taiwanesische Aktienmarkt bei 30.105,04 Punkten; am 24. April lockerte die Finanzaufsichtskommission (FSC) die Obergrenze für die Beteiligung eines Fonds an einer einzelnen Aktie von 10 % auf 25 %, am 27. April erreichte der Index im Tagesverlauf 40.194,92 Punkte, am 28. April betrug die Gesamtmarktkapitalisierung 4,47 Billionen US-Dollar, womit Kanada übertroffen wurde und Taiwan zum sechstgrößten Aktienmarkt der Welt aufstieg; TSMCs Gewicht im gewichteten Index erreichte 45,0041 %.'
 date: 2026-05-03
 category: 'Economy'
 tags:
   [
-    'Taiwaner Aktienmarkt',
+    'Taiwan-Aktienmarkt',
     'Börse',
     'Kapitalmarkt',
     'ETF',
     'TSMC',
-    'Privatanleger',
+    'Kleinanleger',
     'KI',
   ]
 subcategory: 'Economy'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-18T00:52:56+08:00'
+translatedAt: '2026-12-18T14:44:30.169998+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Am 28. April 2026 kletterte die gesamte Marktkapitalisierung des taiwanischen Aktienmarkts auf 4,47 Billionen US-Dollar, überholte Kanada und wurde damit zur sechstgrößten Börse der Welt; bereits Mitte desselben Monats hatte man Großbritannien überholt. Der Treibstoff dahinter ist TSMC – mit einer Marktkapitalisierung von 1,8 Billionen Dollar und einem Gewicht von fast 45 % im gewichteten Index. Jener 10.000-Punkte-Crash vor 36 Jahren, der 4,6 Millionen Konten kollektiv verdampfen ließ, und jene Hong-Yuan-Firma, die mit 4 % Monatszins 160.000 Menschen in den Ruin trieb, sind im finanziellen Gedächtnis der Insel noch nicht verweht. Von den etwas mehr als zehn notierten Gesellschaften bei Gründung der Börse bis zu heute 13,93 Millionen Konten, die sich eine weltweit sechstgrößte Kapitalmarkt-Plattform teilen, brauchte Taiwan 64 Jahre. Doch dieser sechste Rang birgt ein strukturelles Paradox: Nimmt man TSMC heraus, reichen die restlichen 1.000-plus Titel zusammen gerade einmal für Platz 15 weltweit.

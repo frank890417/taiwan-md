@@ -1,6 +1,6 @@
 ---
-title: 'Pinkoi: Eine taiwanesische Plattform, die nicht einfach nur mehr Waren stopft — und wie sie Design über den Meer verschickt'
-description: 'Im August 2011 starteten Yan Junting (Janice Yan), Li Rang und Lin Yi-jun in Taipeh. Sie bauten kein weiteres Preis-Markt-Tool, sondern setzten auf Zensierung, Community, grenzüberschreitende Logistik und Datenanalyse, um ungewöhnliche Produkte bei Käufern im Ausland zu finden. Der schwierigste Teil war zugleich die größte Herausforderung: Je besser eine Plattform empfehlen kann, desto weniger Raum bleibt dem freien Willen der Menschen?'
+title: 'Pinkoi: Eine taiwanische Plattform, die es nicht eilt, Produkte zu überladen – Wie Design über Grenzen hinweg exportiert wird'
+description: 'Im August 2011 gründeten Yan Junting, Li Rang und Lin Yijun in Taipeh Pinkoi. Durch ein kuratiertes System, eine Designer-Community, grenzüberschreitende Logistik und Datenwerkzeuge hilft die Plattform Designobjekten, die sich schwer standardisieren lassen, Käufer zu finden. Im Jahr 2018 verfügte die Plattform über 4 Millionen internationale Mitglieder; 2023 überschritt der Auslandsverkehr zum ersten Mal die 30-Prozent-Marke. Berichten aus dem Jahr 2024 zufolge umfasst sie 52.000 Marken, 2 Millionen Produkte und 6,25 Millionen Mitglieder. Nach dem Einstieg in das Crowdfunding im Jahr 2022 führte Pinkoi 2023 ein Lifestyle-Intelligenzmodell auf Basis von über 7,2 Milliarden Transaktionsdaten ein, wodurch die Grenze zwischen Erfolg und Wahlfreiheit neu hinterfragt wird.'
 date: 2026-08-15
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'E-Commerce',
     'Design',
     'Kreativwirtschaft',
-    'taiwanesische Start-ups',
+    'Taiwanische Startups',
   ]
 subcategory: '新創經濟'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastVerified: 2026-08-15
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Economy/Pinkoi.md'
-sourceCommitSha: 'bd1fd7a91'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:dadf1d689c0dbe2c'
 sourceBodyHash: 'sha256:2a507ef221850519'
-translatedAt: '2026-09-12T20:32:31+08:00'
+translatedAt: '2026-12-18T14:49:20.422431+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Im August 2011 gründeten Yan Junting (Janice Yan), Li Rang und Lin Yi-jun in Taipeh Pinkoi. Die Plattform setzt auf Zensierung für originelle Produkte, lokale Teams und Logistik für grenzüberschreitenden Handel sowie Datenanalyse für personalisierte Empfehlungen und Markenservices. Der Gegenintuitivität von Pinkoi: Eine E-Commerce-Plattform versucht nicht zuerst, möglichst viele Produkte anzubieten, sondern zuerst Produkte, die schwer zu beschreiben, zu verschicken und zu finden sind, zu einem Handelsgut zu machen, das über Grenzen hinweg getauscht werden kann.[^1] [^2]

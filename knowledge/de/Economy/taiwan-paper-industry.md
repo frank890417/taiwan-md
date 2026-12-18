@@ -1,15 +1,15 @@
 ---
-title: 'Papierherstellung in Taiwan: Vom Zuckerrohrbagasse zur Recycling-Kreislaufwirtschaft – Wie das Papier eine Industriegeschichte schreibt'
-description: 'Bereits 1917 begann die Forschung an der Papierherstellung aus Zuckerrohrbagasse; 1935 wurde die Zhongxing Paper Company in Yilan eröffnet. Wie konnte diese Insel, die keinen eigenen Zellstoffbaumaterial hatte, ihren Weg in der Papierindustrie kontinuierlich neu gestalten – von Bagasse über importierte Holzschliff bis hin zu Kalksteinpapier?'
+title: 'Taiwanische Papierherstellung: Von der Nutzung von Zuckerbagasse bis zum Recycling-Kreislauf – Eine Industriegeschichte auf Papier'
+description: '1917 begannen Forscher mit der Suche nach Methoden zur Papierherstellung aus Zuckerbagasse; 1935 wurde die Taiwan Xingye Co., Ltd. in Wujie, Yilan, gegründet, die mit Bagasse und Elefantengras Zellstoff herstellte und einst die größte Papierfabrik Taiwans war. Nach dem Krieg schlossen sich fünf japanische Papierfabriken zur Taiwan Paper Industry Company zusammen; 1979 wurde eine neue Papiermaschine in Betrieb genommen, die eine Jahreskapazität von 50.000 Tonnen erreichte. In den 1970er Jahren gab es in Puli zeitweise über fünfzig handwerkliche Papierfabriken, die hauptsächlich nach Japan und Korea exportierten; 2014 revitalisierte das Landratsamt Yilan das alte Fabrikgelände zum Zhongxing Cultural and Creative Park. Im Jahr 2024 lag die gesamte Papierproduktion Taiwans bei etwa 3,896 Millionen Tonnen.'
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
     'Papierherstellung',
-    'Kalksteinpapier',
+    'Steinpapier',
     'Industriegeschichte',
     'Kreislaufwirtschaft',
-    'lokale Kultur',
+    'Lokalkultur',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-15T19:45:39+08:00'
+translatedAt: '2026-12-18T14:42:02.254975+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung:** Die Papierherstellung in Taiwan begann nicht mit einem Wald, sondern mit der Zuckerrohrbagasse, die nach dem Pressen des Zuckers übrig blieb. 1917 begannen Forscher, Methoden zur Papierherstellung aus Bagasse zu suchen. 1935 wurde der Vorläufer der Zhongxing Paper Company in Yilan gegründet, die Bagasse und Bambusschliff verwendete, um große Fabriken zu betreiben. Nach dem Krieg wurde die Industrie staatlich übernommen, mit US-Hilfe versorgt und Zeitungen produziert; später veränderte sie sich unter dem Druck von importiertem Holzschliff, Recyclingpapier und Digitalisierung. Das in jüngster Zeit aufkommende Kalksteinpapier mischt Mineralpulver (Calciumcarbonat) mit Harzen zu einem neuen Material zwischen Papier und Kunststoff. Es muss nicht als umweltfreundliches Wunder dargestellt werden, das alles ersetzt, sondern es zeigt, wie die Papierindustrie Taiwans weiterhin mit den Einschränkungen bei Rohstoffen, Wasserverbrauch, Recycling und Umweltverschmutzung umgeht. Wenn man heute ein Stück Papier liest, liest man eigentlich, wie eine Insel ihre Ressourcenbeschränkungen bewältigt hat.
