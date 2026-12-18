@@ -17,8 +17,9 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': 'Articles added/updated (7 days)',
     'dashboard.vitals.cells': 'Total Cells',
     'dashboard.vitals.cells.desc': 'zh-TW articles (SSOT)',
-    'dashboard.vitals.immunity': 'Immunity',
-    'dashboard.vitals.immunity.desc': 'Human-reviewed articles',
+    'dashboard.vitals.immunity': 'Human Reviewed',
+    'dashboard.vitals.immunity.desc':
+      'Articles reviewed by a person ÷ all articles',
     'dashboard.vitals.dna': 'DNA Diversity',
     'dashboard.vitals.dna.desc': 'Language coverage',
     'dashboard.vitals.revision': 'Revision Depth',
@@ -206,6 +207,13 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Spores published ≥7 days ago without metrics = OVERDUE',
     'dashboard.spores.weeklyPulse': '📅 Weekly Pulse',
+
+    // Client-side strings (2026-12-19 dashboard 0-B1): read by
+    // src/scripts/dashboard/*.js through the #dashboard-i18n payload — see
+    // dashboardClientKeys at the bottom of this file.
+    'dashboard.timestamp.updated': 'Updated {time} ({rel})',
+    'dashboard.activity.empty': 'No recent activity',
+    'dashboard.footer.generated': 'Data generated {time}',
   },
   ja: {
     // Meta
@@ -226,8 +234,8 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': '直近7日間の追加・更新記事',
     'dashboard.vitals.cells': '総細胞数',
     'dashboard.vitals.cells.desc': '中国語記事（SSOT）',
-    'dashboard.vitals.immunity': '免疫力',
-    'dashboard.vitals.immunity.desc': '人間によるレビュー済み割合',
+    'dashboard.vitals.immunity': '人間レビュー',
+    'dashboard.vitals.immunity.desc': '人がレビューした記事 ÷ 全記事',
     'dashboard.vitals.dna': 'DNA 多様性',
     'dashboard.vitals.dna.desc': '言語カバレッジ',
     'dashboard.vitals.revision': '修訂深度',
@@ -408,6 +416,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       '指標なしで7日以上前に公開された胞子 = 期限切れ',
     'dashboard.spores.weeklyPulse': '📅 週次パルス',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'データ更新 {time}（{rel}）',
+    'dashboard.activity.empty': '最近の活動なし',
+    'dashboard.footer.generated': 'データ生成日時：{time}',
   },
   ko: {
     // Meta
@@ -427,8 +440,8 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': '최근 7일간 추가/수정된 문서',
     'dashboard.vitals.cells': '총 세포 수',
     'dashboard.vitals.cells.desc': '중국어 문서 (SSOT)',
-    'dashboard.vitals.immunity': '면역력',
-    'dashboard.vitals.immunity.desc': '사람이 검토 완료한 비율',
+    'dashboard.vitals.immunity': '사람 검토',
+    'dashboard.vitals.immunity.desc': '사람이 검토한 문서 ÷ 전체 문서',
     'dashboard.vitals.dna': 'DNA 다양성',
     'dashboard.vitals.dna.desc': '언어 커버리지',
     'dashboard.vitals.revision': '수정 깊이',
@@ -611,6 +624,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       '지표 없이 7일 이상 게시된 포자 = OVERDUE',
     'dashboard.spores.weeklyPulse': '📅 주간 펄스',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': '데이터 업데이트 {time} ({rel})',
+    'dashboard.activity.empty': '최근 활동 없음',
+    'dashboard.footer.generated': '데이터 생성 시각: {time}',
   },
   vi: {
     // Meta
@@ -631,8 +649,9 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': 'Bài viết mới/cập nhật trong 7 ngày qua',
     'dashboard.vitals.cells': 'Tổng số tế bào',
     'dashboard.vitals.cells.desc': 'Bài viết tiếng Trung (SSOT)',
-    'dashboard.vitals.immunity': 'Khả năng miễn dịch',
-    'dashboard.vitals.immunity.desc': 'Tỷ lệ hoàn tất duyệt thủ công',
+    'dashboard.vitals.immunity': 'Duyệt thủ công',
+    'dashboard.vitals.immunity.desc':
+      'Bài viết đã được người duyệt ÷ tất cả bài viết',
     'dashboard.vitals.dna': 'Độ đa dạng DNA',
     'dashboard.vitals.dna.desc': 'Độ phủ ngôn ngữ',
     'dashboard.vitals.revision': 'Chiều sâu hiệu đính',
@@ -827,6 +846,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Bào tử được xuất bản ≥7 ngày trước mà không có số liệu = QUÁ HẠN',
     'dashboard.spores.weeklyPulse': '📅 Nhịp sống hàng tuần',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Cập nhật dữ liệu {time} ({rel})',
+    'dashboard.activity.empty': 'Chưa có hoạt động gần đây',
+    'dashboard.footer.generated': 'Dữ liệu được tạo lúc {time}',
   },
   id: {
     // Meta
@@ -848,9 +872,9 @@ export const dashboardUI = {
       'Artikel yang ditambahkan/diperbarui dalam 7 hari terakhir',
     'dashboard.vitals.cells': 'Jumlah sel',
     'dashboard.vitals.cells.desc': 'Artikel berbahasa Tionghoa (SSOT)',
-    'dashboard.vitals.immunity': 'Imunitas',
+    'dashboard.vitals.immunity': 'Peninjauan manual',
     'dashboard.vitals.immunity.desc':
-      'Persentase peninjauan manual yang selesai',
+      'Artikel yang sudah ditinjau manusia ÷ semua artikel',
     'dashboard.vitals.dna': 'Keragaman DNA',
     'dashboard.vitals.dna.desc': 'Cakupan bahasa',
     'dashboard.vitals.revision': 'Kedalaman revisi',
@@ -1047,6 +1071,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Spora yang diterbitkan ≥7 hari lalu tanpa metrik = TERLAMBAT',
     'dashboard.spores.weeklyPulse': '📅 Denyut Mingguan',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Data diperbarui {time} ({rel})',
+    'dashboard.activity.empty': 'Belum ada aktivitas terbaru',
+    'dashboard.footer.generated': 'Data dibuat pada {time}',
   },
   pt: {
     // Meta
@@ -1068,9 +1097,9 @@ export const dashboardUI = {
       'Artigos adicionados/atualizados nos últimos 7 dias',
     'dashboard.vitals.cells': 'Total de células',
     'dashboard.vitals.cells.desc': 'Artigos em chinês (SSOT)',
-    'dashboard.vitals.immunity': 'Imunidade',
+    'dashboard.vitals.immunity': 'Revisão humana',
     'dashboard.vitals.immunity.desc':
-      'Proporção de revisões humanas concluídas',
+      'Artigos revisados por uma pessoa ÷ todos os artigos',
     'dashboard.vitals.dna': 'Diversidade do DNA',
     'dashboard.vitals.dna.desc': 'Cobertura de idiomas',
     'dashboard.vitals.revision': 'Profundidade das revisões',
@@ -1266,6 +1295,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Esporos publicados há ≥7 dias sem métricas = ATRASADO',
     'dashboard.spores.weeklyPulse': '📅 Pulso semanal',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Dados atualizados em {time} ({rel})',
+    'dashboard.activity.empty': 'Nenhuma atividade recente',
+    'dashboard.footer.generated': 'Dados gerados em {time}',
   },
   hi: {
     // Meta
@@ -1286,8 +1320,9 @@ export const dashboardUI = {
       'पिछले 7 दिनों में जोड़े/अपडेट किए गए लेख',
     'dashboard.vitals.cells': 'कुल कोशिकाएँ',
     'dashboard.vitals.cells.desc': 'चीनी भाषा के लेख (SSOT)',
-    'dashboard.vitals.immunity': 'प्रतिरक्षा',
-    'dashboard.vitals.immunity.desc': 'मानवीय समीक्षा पूरी होने का अनुपात',
+    'dashboard.vitals.immunity': 'मानवीय समीक्षा',
+    'dashboard.vitals.immunity.desc':
+      'किसी व्यक्ति द्वारा समीक्षित लेख ÷ सभी लेख',
     'dashboard.vitals.dna': 'DNA विविधता',
     'dashboard.vitals.dna.desc': 'भाषा कवरेज',
     'dashboard.vitals.revision': 'संशोधन की गहराई',
@@ -1475,6 +1510,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       '7 दिन से अधिक पुराने मेट्रिक्स के बिना प्रकाशित बीजाणु = OVERDUE',
     'dashboard.spores.weeklyPulse': '📅 साप्ताहिक पल्स',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'डेटा अपडेट: {time} ({rel})',
+    'dashboard.activity.empty': 'हाल की कोई गतिविधि नहीं',
+    'dashboard.footer.generated': 'डेटा तैयार होने का समय: {time}',
   },
   ar: {
     // Meta
@@ -1495,8 +1535,9 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': 'مقالات جديدة/محدثة خلال آخر 7 أيام',
     'dashboard.vitals.cells': 'إجمالي عدد الخلايا',
     'dashboard.vitals.cells.desc': 'مقالات بالصينية (SSOT)',
-    'dashboard.vitals.immunity': 'المناعة',
-    'dashboard.vitals.immunity.desc': 'نسبة المراجعة البشرية المكتملة',
+    'dashboard.vitals.immunity': 'مراجعة بشرية',
+    'dashboard.vitals.immunity.desc':
+      'المقالات التي راجعها إنسان ÷ جميع المقالات',
     'dashboard.vitals.dna': 'تنوع الحمض النووي',
     'dashboard.vitals.dna.desc': 'تغطية اللغات',
     'dashboard.vitals.revision': 'عمق التعديل',
@@ -1681,6 +1722,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'الأبواغ المنشورة منذ ≥7 أيام بدون مقاييس = متأخر',
     'dashboard.spores.weeklyPulse': '📅 النبض الأسبوعي',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'تحديث البيانات {time} ({rel})',
+    'dashboard.activity.empty': 'لا يوجد نشاط حديث',
+    'dashboard.footer.generated': 'أُنشئت البيانات في {time}',
   },
   ru: {
     'dashboard.meta.title':
@@ -1701,8 +1747,9 @@ export const dashboardUI = {
       'Новые/обновлённые статьи за последние 7 дней',
     'dashboard.vitals.cells': 'Общее число клеток',
     'dashboard.vitals.cells.desc': 'Статьи на китайском языке (SSOT)',
-    'dashboard.vitals.immunity': 'Иммунитет',
-    'dashboard.vitals.immunity.desc': 'Доля завершённой ручной проверки',
+    'dashboard.vitals.immunity': 'Ручная проверка',
+    'dashboard.vitals.immunity.desc':
+      'Статьи, проверенные человеком ÷ все статьи',
     'dashboard.vitals.dna': 'Разнообразие ДНК',
     'dashboard.vitals.dna.desc': 'Охват языками',
     'dashboard.vitals.revision': 'Глубина правок',
@@ -1894,6 +1941,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Споры, опубликованные ≥7 дней назад без метрик = ПРОСРОЧЕНО',
     'dashboard.spores.weeklyPulse': '📅 Еженедельный пульс',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Данные обновлены {time} ({rel})',
+    'dashboard.activity.empty': 'Нет недавней активности',
+    'dashboard.footer.generated': 'Данные сформированы {time}',
   },
   de: {
     // Meta
@@ -1915,8 +1967,9 @@ export const dashboardUI = {
       'In den letzten 7 Tagen hinzugefügte/aktualisierte Artikel',
     'dashboard.vitals.cells': 'Gesamtzahl der Zellen',
     'dashboard.vitals.cells.desc': 'Chinesische Artikel (SSOT)',
-    'dashboard.vitals.immunity': 'Immunität',
-    'dashboard.vitals.immunity.desc': 'Anteil der manuell geprüften Artikel',
+    'dashboard.vitals.immunity': 'Manuell geprüft',
+    'dashboard.vitals.immunity.desc':
+      'Von Menschen geprüfte Artikel ÷ alle Artikel',
     'dashboard.vitals.dna': 'DNA-Vielfalt',
     'dashboard.vitals.dna.desc': 'Sprachabdeckung',
     'dashboard.vitals.revision': 'Überarbeitungstiefe',
@@ -2117,6 +2170,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Kennzahlen ≥7 Tage nach Veröffentlichung nicht nachgetragen = OVERDUE; die nächste Spore darf nicht veröffentlicht werden',
     'dashboard.spores.weeklyPulse': '📅 Wochenrhythmus',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Daten aktualisiert: {time} ({rel})',
+    'dashboard.activity.empty': 'Keine aktuellen Aktivitäten',
+    'dashboard.footer.generated': 'Daten erstellt am {time}',
   },
   'zh-TW': {
     // Meta
@@ -2136,8 +2194,8 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': '近 7 天新增/更新文章',
     'dashboard.vitals.cells': '總細胞數',
     'dashboard.vitals.cells.desc': '中文文章（SSOT）',
-    'dashboard.vitals.immunity': '免疫力',
-    'dashboard.vitals.immunity.desc': '人工審閱完成比例',
+    'dashboard.vitals.immunity': '人工審閱',
+    'dashboard.vitals.immunity.desc': '已有人審閱的文章 ÷ 全部文章',
     'dashboard.vitals.dna': 'DNA 多樣性',
     'dashboard.vitals.dna.desc': '語言覆蓋',
     'dashboard.vitals.revision': '修訂深度',
@@ -2316,6 +2374,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       '發布 ≥7 天沒回填指標 = OVERDUE，下一則孢子不准發',
     'dashboard.spores.weeklyPulse': '📅 週節律',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': '資料更新 {time}（{rel}）',
+    'dashboard.activity.empty': '暫無最近活動',
+    'dashboard.footer.generated': '資料產生於 {time}',
   },
   fr: {
     'dashboard.meta.title':
@@ -2331,8 +2394,9 @@ export const dashboardUI = {
     'dashboard.vitals.heartbeat.desc': 'Articles ajoutés/mis à jour (7 jours)',
     'dashboard.vitals.cells': 'Cellules totales',
     'dashboard.vitals.cells.desc': 'Articles zh-TW (SSOT)',
-    'dashboard.vitals.immunity': 'Immunité',
-    'dashboard.vitals.immunity.desc': 'Articles relus par un humain',
+    'dashboard.vitals.immunity': 'Relu par un humain',
+    'dashboard.vitals.immunity.desc':
+      'Articles relus par un humain ÷ tous les articles',
     'dashboard.vitals.dna': 'Diversité ADN',
     'dashboard.vitals.dna.desc': 'Couverture linguistique',
     'dashboard.vitals.revision': 'Profondeur de révision',
@@ -2520,6 +2584,11 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Spores publiées ≥ il y a 7 jours sans métriques = EN RETARD',
     'dashboard.spores.weeklyPulse': '📅 Pouls hebdomadaire',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Données mises à jour le {time} ({rel})',
+    'dashboard.activity.empty': 'Aucune activité récente',
+    'dashboard.footer.generated': 'Données générées le {time}',
   },
   es: {
     'dashboard.meta.title': 'Panel de control — Monitor del organismo digital',
@@ -2535,8 +2604,9 @@ export const dashboardUI = {
       'Artículos añadidos/actualizados (7 días)',
     'dashboard.vitals.cells': 'Células totales',
     'dashboard.vitals.cells.desc': 'Artículos zh-TW (SSOT)',
-    'dashboard.vitals.immunity': 'Inmunidad',
-    'dashboard.vitals.immunity.desc': 'Artículos revisados por humanos',
+    'dashboard.vitals.immunity': 'Revisado por humanos',
+    'dashboard.vitals.immunity.desc':
+      'Artículos revisados por una persona ÷ todos los artículos',
     'dashboard.vitals.dna': 'Diversidad de ADN',
     'dashboard.vitals.dna.desc': 'Cobertura de idiomas',
     'dashboard.vitals.revision': 'Profundidad de revisión',
@@ -2726,5 +2796,50 @@ export const dashboardUI = {
     'dashboard.spores.backfillStatus.desc':
       'Esporas publicadas ≥ hace 7 días sin métricas = VENCIDO',
     'dashboard.spores.weeklyPulse': '📅 Pulso semanal',
+
+    // Client-side strings — see dashboardClientKeys at the bottom.
+    'dashboard.timestamp.updated': 'Datos actualizados el {time} ({rel})',
+    'dashboard.activity.empty': 'No hay actividad reciente',
+    'dashboard.footer.generated': 'Datos generados el {time}',
   },
 };
+
+/**
+ * Keys the dashboard's client scripts (src/scripts/dashboard/*.js) read at
+ * runtime — 2026-12-19 dashboard 0-B1 string pipeline.
+ *
+ * dashboard.template.astro resolves ONLY these keys for the page's language
+ * (page language → en, at build time) and ships them as one small
+ * `<script type="application/json" id="dashboard-i18n">` blob; shared.js
+ * `t(key, vars)` reads it and falls back to the key name (+ one console.warn)
+ * for anything not shipped. The whole table is never shipped to the
+ * browser (2026-06-13 removed the per-page inline define:vars copy — keep it
+ * that way).
+ *
+ * To give a client script a new string: add the key to all 13 language
+ * blocks above, then append it here. tests/dashboard-client-i18n.test.mjs
+ * fails if a listed key is missing/empty in any language, or if a script
+ * calls t('…') with a key that is not listed.
+ *
+ * categoryConfig.* live in ui.ts (the site-wide category names); they ride
+ * the same pipeline so categoryLabels stops being a zh/en-only ternary.
+ */
+export const dashboardClientKeys = [
+  'dashboard.timestamp.updated',
+  'dashboard.activity.empty',
+  'dashboard.footer.generated',
+  'categoryConfig.about',
+  'categoryConfig.art',
+  'categoryConfig.culture',
+  'categoryConfig.economy',
+  'categoryConfig.food',
+  'categoryConfig.geography',
+  'categoryConfig.history',
+  'categoryConfig.lifestyle',
+  'categoryConfig.music',
+  'categoryConfig.nature',
+  'categoryConfig.people',
+  'categoryConfig.politics',
+  'categoryConfig.society',
+  'categoryConfig.technology',
+] as const;

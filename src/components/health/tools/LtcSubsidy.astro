@@ -17,6 +17,7 @@ import {
   type Welfare,
 } from '../../../utils/health/ltcCalc';
 import { useHealthT } from '../../../i18n/health';
+import { pageUid } from '../../../utils/page-uid';
 
 interface Props {
   lang?: string;
@@ -25,7 +26,7 @@ interface Props {
 const { lang = 'zh-TW', variant = 'inline' } = Astro.props;
 const t = useHealthT(lang);
 const R = rules as unknown as LtcRules;
-const uid = `ltc-${Math.random().toString(36).slice(2, 8)}`;
+const uid = pageUid(Astro, 'ltc-');
 
 const defaults = { level: 4, welfare: 'class3' as Welfare, county: '臺北市' };
 const d = calcLtc(R, defaults);

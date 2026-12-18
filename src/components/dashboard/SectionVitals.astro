@@ -26,8 +26,12 @@ const t = useTranslations(lang);
       <div class="vital-label">{t('dashboard.vitals.cells')}</div>
       <div class="vital-desc">{t('dashboard.vitals.cells.desc')}</div>
     </div>
+    <!-- 人工審閱卡：值＝humanReviewedPercent（有人審閱過的文章 ÷ 全部文章）。
+         id／data-vital 仍叫 immunity 是 vitals.js 與 vitals.css 的契約，畫面上
+         不再出現「免疫」（2026-12-19：免疫一詞只留給免疫系統那段的六維分數），
+         圖示也從盾牌（免疫系統段在用）換成眼睛。 -->
     <div class="vital-card" data-vital="immunity">
-      <div class="vital-emoji">🛡️</div>
+      <div class="vital-emoji">👁️</div>
       <div class="vital-value" id="vital-immunity">—</div>
       <div class="vital-label">{t('dashboard.vitals.immunity')}</div>
       <div class="vital-desc">{t('dashboard.vitals.immunity.desc')}</div>

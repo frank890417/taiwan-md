@@ -145,7 +145,7 @@ function cmdSummariesFromGit(rev, outDir) {
 // ── outputs ─────────────────────────────────────────────────────────────────
 // 樣式表檔名（/_astro/xxx.<hash>.css）會因為建置分組而變，不代表頁面內容變了。
 const CSS_NAME = /\/_astro\/[\w.@~+-]+?\.css/g;
-// 房屋工具（src/utils/housing/uid.ts）的 id 流水號跟「這個行程已經渲染過幾次」有關，
+// 房屋工具的 id 流水號以前跟「這個行程已經渲染過幾次」有關（2026-12-19 改成每頁自己編號，src/utils/page-uid.ts），
 // 同一份原始碼，頁面渲染順序一變編號就變（hst-qe7 ↔ hst-qe8）。只在 hst- 開頭的 id 上正規化。
 const HST_UID = /\b(hst-[a-z]{1,3})\d+/g;
 const normHtml = (t) =>
