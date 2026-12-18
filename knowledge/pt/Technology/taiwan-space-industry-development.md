@@ -1,14 +1,14 @@
 ---
-title: 'Desenvolvimento da Indústria Espacial de Taiwan: Uma Potência em Fabricação de Satélites, Mas Sem Própco Foguete'
-description: 'Taiwan fabrica componentes eletrônicos por bilhões anualmente, mas só conseguiu colocar seu primeiro satélite de resolução submetragem em órbita em 2025 — uma história sobre soberania tecnológica, realidade internacional e o sonho espacial comercial.'
+title: 'Desenvolvimento da Indústria Espacial de Taiwan: Uma Potência na Fabricação de Satélites, mas sem seus próprios Foguetes'
+description: 'Em 1991, o governo estabeleceu o Escritório do Programa Espacial Nacional sob o Conselho Nacional de Ciência e Tecnologia; em 1999, ocorreu o lançamento do FORMOSAT-1 e, em 2017, a taxa de componentes críticos fabricados localmente no FORMOSAT-5 ultrapassou 50%. Em 21 de novembro de 2025, a primeira unidade FS-8A da constelação FORMOSAT-8 foi lançada a bordo do Falcon 9 da SpaceX, alcançando resolução submetrica e uma taxa de fabricação local de componentes críticos de 84%. O terceiro estágio do programa espacial, aprovado em 2019, era originalmente de NT$ 25,1 bilhões; em outubro de 2025, o Executivo expandiu o orçamento para NT$ 71 bilhões e estendeu o cronograma até 2031. A constelação completa do FORMOSAT-8 contará com 8 satélites, com previsão de conclusão da implantação em 2031.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
     'indústria espacial',
-    'satélites',
+    'satélite',
     'TASA',
-    'Fox-Wei',
+    'FORMOSAT',
     'tecnologia espacial',
     'espaço comercial',
   ]
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-11-17T17:56:57.844428+00:00'
+translatedAt: '2026-12-18T15:41:08.240743+00:00'
 ---
 
 # Desenvolvimento da Indústria Espacial de Taiwan: Uma Potência em Fabricação de Satélites, Mas Sem Própco Foguete
