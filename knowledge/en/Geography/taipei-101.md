@@ -1,36 +1,36 @@
 ---
-title: "Taipei 101: From 'Watchdog' to 'Golden Snake' — The Political Economy and Feng Shui Gamble of a Landmark"
-description: "Taipei 101 is more than a building. It is the political-economic chess match between Chen Shui-bian and Peng Huan-nan, a feng shui experiment by C. Y. Lee, and the 'final boss' beneath Alex Honnold's feet. From 59 floors to 101, the evolution of this 'treasure basin' reveals the power and mystery behind the icon."
+title: 'Taipei 101: From "Watchdog" to "Golden Snake," the Political, Economic, and Feng Shui Gamble of a Landmark'
+description: "During the earthquake on March 31, 2002, a construction crane at the site, which had already reached the 56th floor, snapped, claiming the lives of five workers. Taipei 101 was Taiwan's first major BOT project; standing 508 meters tall, it held the title of the world's tallest building for six years after its completion in 2004. A 660-ton Tuned Mass Damper, 5.5 meters in diameter, is suspended between the 87th and 92nd floors, reducing sway by 30% to 40%. In 2014, Ting Hsin's attempt to sell shares to Malaysia's IOI Group failed due to government opposition. With a total construction cost of approximately NT$58 billion and a 70-year operating concession, it received dual Platinum certification for LEED v5 and WELL v2 in 2025. In January 2026, Alex Honnold completed a free solo ascent in 92 minutes."
 date: 2026-05-04
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '地標'
 tags:
   [
-    台北101,
-    李祖原,
-    陳水扁,
-    風水建築,
-    BOT,
-    股權爭議,
-    Alex Honnold,
-    阻尼器,
-    綠建築,
-    世界紀錄,
-    跨年煙火,
-    社會成本,
+    'Taipei 101',
+    'C.Y. Lee',
+    'Chen Shui-bian',
+    'Feng Shui Architecture',
+    'BOT',
+    'Equity Dispute',
+    'Alex Honnold',
+    'Damper',
+    'Green Building',
+    'World Record',
+    "New Year's Eve Fireworks",
+    'Social Cost',
   ]
-readingTime: 25
+subcategory: '地標'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Geography/台北101.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Geography/台北101.md'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: 2026-05-09T14:29:09+08:00
+translatedAt: '2026-12-18T16:05:02.764556+00:00'
 ---
 
 # Taipei 101: From "Watchdog" to "Golden Snake" — The Political Economy and Feng Shui Gamble of a Landmark

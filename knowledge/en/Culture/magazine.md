@@ -1,34 +1,34 @@
 ---
-title: 'Taiwanese Magazines: From Free China to Benesse Kids, a Reading History of Pages Turned and Swiped Past'
-description: "In 1960, Lei Chen was imprisoned for ten years because of Free China; in 2024, Benesse Kids, which had accompanied 1.83 million families for 35 years, ended print subscriptions; in 2025, the Chinese edition of Reader's Digest closed after 60 years in print. What Taiwanese readers once turned page by page is now swiped past one page at a time."
+title: "Taiwanese Magazines: A History of Reading, From 'Free China' to 'IQ Magazine', Once Flipped Through and Now Swiped Away"
+description: "On September 4, 1960, Lei Chen was sentenced to ten years in prison due to 'Free China'; in August 1979, 'Formosa Magazine' was founded, with its circulation quickly surging to 80,000 copies. In June 1981, 'CommonWealth Magazine' was launched by founder Yin Yun-peng, who was then the Wall Street Journal's correspondent in Taiwan; on May 31, 2001, the Taiwan edition of 'Next Magazine' was released before ceasing its print edition on April 4, 2018. In January 2024, 'IQ Monthly' announced the end of its print subscriptions, concluding a 35-year journey since its founding in 1989 that accompanied 1.83 million families; in July 2025, the Chinese edition of 'Reader's Digest' ceased publication after 60 years."
 date: 2026-05-11
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '出版與媒體'
 tags:
   [
-    'Taiwanese Magazines',
-    'Media History',
-    'Digital Transformation',
+    'Taiwanese magazines',
+    'Media history',
+    'Digital transformation',
     'Free China',
     'Formosa Magazine',
     'CommonWealth Magazine',
     'Next Magazine',
     "Reader's Digest",
-    'Benesse Kids',
+    'IQ Magazine',
     'Tangwai Movement',
   ]
-readingTime: 14
+subcategory: '出版與媒體'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-11
 lastHumanReview: false
-featured: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-05-12T21:49:54+08:00'
+translatedAt: '2026-12-18T15:50:51.158830+00:00'
 ---
 
 # Taiwanese Magazines: From Free China to Benesse Kids, a Reading History of Pages Turned and Swiped Past
