@@ -1,6 +1,6 @@
 ---
-title: 'Revistas de Taiwán: desde «China Libre» hasta «Qiaolianzhi», una historia de lectura que se hojeaba y ahora se desliza'
-description: "En 1960, Lei Chen fue encarcelado durante diez años por «China Libre»; en 2024, «Qiaolianzhi», que acompañó a 1,83 millones de hogares durante 35 años, dejó de ofrecer suscripción en papel; en 2025, la edición china de «Reader's Digest» se apagó tras 60 años de publicación. Lo que los lectores taiwaneses hojeaban, ahora se desliza página a página."
+title: 'Revistas de Taiwán: Una historia de lectura entre páginas pasadas y pantallas deslizadas, desde Libertad en China hasta IQ Pedia'
+description: "El 4 de septiembre de 1960, Lei Chen fue condenado a diez años de prisión por la revista Libertad en China; en agosto de 1979, se fundó la revista Formosa, cuya circulación alcanzó rápidamente las ochenta mil copias. En junio de 1981 se fundó la revista Commonwealth, cuyo fundador, Yin Yun-peng, era entonces corresponsal del Wall Street Journal en Taiwán; el 31 de mayo de 2001 se lanzó la edición taiwanesa de Next Magazine, que cesó su versión impresa el 4 de abril de 2018. En enero de 2024, la revista mensual IQ Pedia anunció el fin de sus suscripciones impresas, concluyendo un legado de 35 años desde su fundación en 1989 acompañando a 1.83 millones de familias; en julio de 2025, la edición en chino de Reader's Digest cesará su publicación tras 60 años de historia."
 date: 2026-05-11
 category: 'Culture'
 tags:
@@ -8,12 +8,12 @@ tags:
     'Revistas de Taiwán',
     'Historia de los medios',
     'Transformación digital',
-    'China Libre',
+    'Libertad en China',
     'Formosa',
-    'Revista CommonWealth',
-    'Revista Next',
+    'Commonwealth',
+    'Next Magazine',
     "Reader's Digest",
-    'Qiaolianzhi',
+    'IQ Pedia',
     'Movimiento Tangwai',
   ]
 subcategory: '出版與媒體'
@@ -25,10 +25,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-09-21T23:20:56.067490+00:00'
+translatedAt: '2026-12-18T17:38:34.934728+00:00'
 ---
 
 # Revistas de Taiwán: de 《自由中國》 a 《巧連智》, una historia de lectura hojeada y luego desplazada en pantalla
