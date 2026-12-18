@@ -1,15 +1,15 @@
 ---
-title: 'Masakan Desa Militer Taiwan: Rasa dari Berbagai Provinsi yang Datang Pasca-1949'
-description: 'Rasa khas dari berbagai provinsi yang dibawa oleh migrasi besar pasca-1949, mulai dari dapur di dalam pagar bambu hingga pelestarian rasa setelah relokasi desa militer.'
+title: 'Masakan Desa Militer Taiwan (Juancun Cai)'
+description: 'Cita rasa Taiwan yang tercipta dari percampuran di balik pagar bambu. Sekitar 1,2 juta warga sipil dan militer pindah ke Taiwan sekitar tahun 1949, dengan ratusan ribu orang tinggal di desa militer (juancun). Rasa khas Shandong, Sichuan, dan Jiangzhe berbenturan dalam satu komunitas yang sama, melahirkan masakan desa militer yang tidak dapat diklaim oleh satu provinsi tunggal. Mi daging sapi merah gaya Sichuan telah diteliti oleh Lu Yaodong sebagai asal-usul di Taiwan, dengan kedai mi gaya Sichuan tertua yang tercatat dibuka pada tahun 1962 di Gangshan, Kaohsiung. Perubahan regulasi rekonstruksi pada tahun 1996 mempercepat hilangnya fisik desa militer, menjadikan Si Si Nan Cun sebagai landmark rasa. Gambaran lengkapnya harus mencakup nostalgia keluarga militer yang pindah ke Taiwan, penerimaan oleh masyarakat lokal, serta pergeseran identitas generasi kedua, alih-alih hanya melihatnya sebagai paradigma tunggal "rasa luar provinsi".'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Masakan Desa Militer',
-    'Masakan Provinsi Lain',
-    '/id/food/beef-noodle-soup/',
-    'Migrasi Besar',
-    'Pagar Bambu',
+    'masakan desa militer',
+    'masakan luar provinsi',
+    'mi daging sapi',
+    'migrasi besar',
+    'pagar bambu',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ imageNote: '原圖僅 GFDL 授權（非 CC BY／CC BY-SA／CC0／公有領域）
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣眷村菜.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:242e3935197cb573'
 sourceBodyHash: 'sha256:0350ac703fba6030'
-translatedAt: '2026-10-09T09:18:29+08:00'
+translatedAt: '2026-12-18T21:26:23.960387+00:00'
 ---
 
 # Masakan Desa Militer Taiwan

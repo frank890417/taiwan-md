@@ -1,12 +1,12 @@
 ---
-title: 'Zona Pemrosesan Ekspor Kaohsiung: Lapangan Uji Industri Seluas 72 Hektar yang Mengirim Taiwan ke Dunia'
-description: 'Zona Pemrosesan Ekspor Kaohsiung, didirikan pada tahun 1966, memadatkan zona bebas bea, jendela tunggal, dan pesanan ekspor dalam satu kawasan, serta memungkinkan pekerja perempuan, modal asing, dan teknologi untuk menulis awal mula globalisasi Taiwan.'
+title: 'Zona Ekspor Proses Kaohsiung: Ladang Uji Coba Industri Seluas 72 Hektar yang Membawa Taiwan ke Dunia'
+description: 'Pada 3 Desember 1966, Zona Ekspor Proses pertama di Taiwan—yang juga disebut oleh catatan sejarah Eksekutif Yuan sebagai zona ekspor proses pertama di dunia—didirikan di Qianzhen, Kaohsiung. Dengan luas wilayah 72 hektar, kawasan ini menarik investasi asing melalui sistem jendela tunggal (single window), pembebasan pajak, dan sistem pelabuhan, hingga mencapai kapasitas penuh dalam dua tahun dan mempekerjakan lebih dari 20.000 orang. Hingga Juni 1976, tiga zona ekspor proses memiliki 292 perusahaan ekspor dengan investasi sekitar NT$186,55 juta, nilai ekspor melebihi NT$2,2 miliar, dan menjangkau 92 negara. Setelah tahun 1986, kawasan ini secara bertahap beralih ke industri elektronik teknologi tinggi dan logistik global, serta berganti nama menjadi Kawasan Industri Teknologi Qianzhen pada tahun 2021.'
 date: 2026-08-16
 category: 'History'
 tags:
   [
-    'Zona Pemrosesan Ekspor Kaohsiung',
-    'Kawasan Teknologi Qianzhen',
+    'Zona Ekspor Proses Kaohsiung',
+    'Kawasan Industri Teknologi Qianzhen',
     'Keajaiban Ekonomi Taiwan',
     'Tenaga Kerja Perempuan',
     'Berorientasi Ekspor',
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-19T18:03:33.684569+00:00'
+translatedAt: '2026-12-18T20:52:15.139026+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 3 Desember 1966, Zona Pemrosesan Ekspor pertama di Taiwan muncul di Qianzhen, Kaohsiung, yang juga disebut oleh arsip Eksekutif Yuan sebagai zona pemrosesan ekspor pertama di dunia. Kawasan ini menggabungkan fungsi kawasan industri, zona bebas pajak, dan zona perdagangan bebas; melalui sistem jendela tunggal (_single window_), insentif pajak, dan akses pelabuhan, kawasan ini menyatukan modal asing, bahan baku, pabrik, dan pesanan ekspor di satu lokasi yang sama. Dalam waktu dua tahun, kawasan ini telah melampaui rencana awal dan mempekerjakan lebih dari 20.000 orang. [^1]

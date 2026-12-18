@@ -1,17 +1,17 @@
 ---
-title: 'Gunung-gunung Taiwan dan Budaya Mendaki'
-description: '268 gunung di atas 3.000 meter terkompresi di satu pulau, namun orang Taiwan memerlukan setengah abad sebelum diizinkan mendaki gunung mereka sendiri dengan bebas'
+title: 'Pegunungan Taiwan dan Budaya Pendakian'
+description: 'Memiliki kepadatan pegunungan tertinggi di dunia, meskipun luas wilayah Taiwan kurang dari sembilan puluh persen Swiss, pulau ini menampung 268 puncak gunung yang tingginya melebihi tiga ribu meter, dengan Gunung Yushan setinggi 3.952 meter sebagai puncak tertinggi di Asia Timur Laut. Teknisi survei Lin Wen-an memilih daftar Seratus Puncak Taiwan, dan berdirinya Klub Seratus Puncak pada tahun 1972 menjadikan keberhasilan menaklukkan seluruhnya sebagai pencapa-an tertinggi bagi pendaki; kontrol akses masuk gunung yang telah berlangsung selama hampir tujuh puluh tahun sejak tahun 1950-an baru mulai dilonggarkan melalui kebijakan "Menghormati Gunung" pada tahun 2019, namun jumlah kecelakaan gunung melonjak drastis menjadi 454 kasus pada tahun berikutnya. Dari eksplorasi lapangan oleh Mori Ushinosuke dan reformasi pencarian serta penyelamatan pasca-kasus Chang Po-wei, hingga batas kapasitas daya tampung Danau Jiaming, pulau ini masih terus belajar untuk hidup berdampingan dengan pegunungan.'
 date: 2026-03-18
 category: 'Nature'
 tags:
   [
-    'gunung',
-    'budaya mendaki',
+    'Pegunungan',
+    'Budaya Pendakian',
     'Seratus Puncak',
-    'Danau Ciaming',
-    'kecelakaan gunung',
-    'pembebasan hutan',
-    'Mori Usuke',
+    'Danau Jiaming',
+    'Kecelakaan Gunung',
+    'Pembukaan Akses Hutan',
+    'Mori Ushinosuke',
     'Lin Wen-an',
   ]
 subcategory: '山岳與登山'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-07-25
 lastHumanReview: true
 translatedFrom: 'Nature/台灣山岳與登山文化.md'
-sourceCommitSha: '6d3808267'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:578491ed43f8d7d0'
 sourceBodyHash: 'sha256:be3b3f9150c7c64e'
-translatedAt: '2026-07-28T19:24:15+08:00'
+translatedAt: '2026-12-18T20:55:48.189858+00:00'
 ---
 
 # Gunung-gunung Taiwan dan Budaya Mendaki

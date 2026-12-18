@@ -1,192 +1,191 @@
 ---
-title: 'Budaya Pasar Malam Taiwan'
-description: '164 pasar malam terdaftar, Tainan rata-rata 3,8 juta orang memiliki satu pasar malam, dari kuil hingga destinasi wisata internasional'
+title: 'Budaya Pasar Malam'
+description: 'Mikrokosmos kehidupan rakyat Taiwan; pada tahun 2023 terdapat 164 pasar malam yang terdaftar, dengan Tainan mendominasi sebanyak 49 pasar malam, rata-rata satu pasar malam untuk setiap 38.000 orang. Berawal dari pasar malam lampu minyak di Dadaocheng pada masa Dinasti Qing, sejarahnya telah berjalan selama 150 tahun; pada tahun 1987, Pasar Malam Liuhe di Kaohsiung menjadi pasar malam wisata pertama yang direncanakan oleh pemerintah Taiwan. Semangkuk Oyster Omelet seharga NT$50 terhubung dengan industri budidaya tiram yang menghasilkan sekitar 20.000 metrik ton per tahun dan memasok sepertiga kebutuhan pasar malam; Takoyaki gaya Jepang telah diadaptasi menjadi gaya Taiwan di Fengjia, dan Bubble Tea adalah penemuan asli Taiwan. Pasar malam bukan sekadar tempat makan, melainkan bukti terbaik dari kekuatan lunak (soft power) Taiwan.'
 date: 2026-03-21
 category: 'Food'
-tags:
-  ['pasar malam', 'kuliner kecil', 'budaya', 'pariwisata', 'kehidupan rakyat']
+tags: ['pasar malam', 'jajanan', 'budaya', 'wisata', 'kehidupan rakyat']
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 image: '/article-images/food/shilin-night-market-crowd-2015.webp'
-imageAlt: 'Kerumunan pasar malam Shilin'
+imageAlt: 'Kerumunan orang di Pasar Malam Shilin'
 imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-25T10:23:44+08:00'
+translatedAt: '2026-12-19T03:34:36+08:00'
 ---
 
 # Budaya Pasar Malam Taiwan
 
-> **30 detik ikhtisar:** Pada 2023, Taiwan memiliki 164 pasar malam terdaftar, dengan 49 di kota Tainan — rata-rata setiap 3,8 juta orang memiliki satu pasar malam, kepadatan tertinggi di dunia. Dari pasar malam pelita minyak di Dadaocheng, Beijing pada masa Dinasti Qing hingga destinasi wisata internasional saat ini, pasar malam Taiwan telah melalui 150 tahun sejarah. Di balik sebuah mangkuk harga 50 yuan, terkandung makna kehidupan rakyat pulau ini, serta baktu lembut yang menarik jutaan wisatawan setiap tahun.
+> **Ringkasan 30 Detik:** Pada tahun 2023, Taiwan memiliki 164 pasar malam yang terdaftar, dengan Kota Tainan mendominasi sebanyak 49 pasar malam—rata-rata satu pasar malam untuk setiap 38.000 orang, kepadatan tertinggi di dunia. Dari pasar malam lampu minyak di Dadaocheng pada masa Dinasti Qing hingga destinasi wisata internasional saat ini, pasar malam Taiwan telah menempuh sejarah selama 150 tahun. Di balik semangkuk Oyster Omelet seharga NT$50, terdapat mikrokosmos kehidupan rakyat di pulau ini, sekaligus manifestasi kekuatan lunak yang setiap tahunnya menarik jutaan wisatawan.
 
-## Dari Pelita Minyak ke Lampu Neon: 150 Tahun
+## 150 Tahun dari Lampu Minyak ke Lampu Neon
 
-Di Beijing Dadaocheng pada 1870-an, matahari terbenam tidak berarti sepi. Para pedagang menyalakan lampu minyak untuk menghitung barang, dan para penjual makanan seperti mie daging dan roti daging ikut menyalakan lampu, memberikan makan malam yang hangat bagi para pekerja yang pulang larut malam dan para pelancong yang lewat. Ini mungkin merupakan bentuk awal dari "pasar malam" Taiwan.
+Di Dadaocheng, Taipei pada tahun 1870-an, suasana tidaklah sunyi setelah matahari terbenam. Para pekerja di toko menyalakan lampu minyak untuk melanjutkan penghitungan stok barang, sementara kedai mi gendong dan kedai bakso daging juga mulai menyalakan lampu, menyediakan makan malam hangat bagi para pekerja yang pulang larut malam serta para pedagang yang melintas. Ini mungkin merupakan prototipe "pasar malam" paling awal di Taiwan.
 
-Pasar malam yang tertuangkan dalam dokumen muncul pada 1908. <<Taiwan Daily News>> mencatat pasar malam di depan kuil Tianhou di Qijin, Kaohsiung, dengan jam operasional dari sore hingga tengah malam, menjual makanan kecil dan kebutuwa. "Nenek-nenek cooling" (ruang terbuka untuk bersantai) pada masa kolonial Jepang juga berperan — orang ramai berkumpul untuk bersantai dan menonton pertunjukan, dan para pedagang pun mengikuti.
+Pasar malam yang benar-benar tercatat dalam dokumen muncul pada tahun 1908. _Taiwan Nichinichi Shimpo_ mencatat adanya pasar malam di lahan kosong depan Kuil Tianhou, Qijin, Kaohsiung, dengan jam operasional dari pukul 6 sore hingga tengah malam, menjual jajanan dan barang kebutuhan sehari-hari. "Pertemuan Pendingin" (_Nalianghui_) pada masa pendudukan Jepang juga turut mendorong popularitasnya—masyarakat berkumpul di malam musim panas untuk mencari kesejukan sambil menonton pertunjukan, yang secara alami mengumpulkan para pedagang kaki lima.
 
-Pasca-perang, 1950-an menjadi era ledakan budaya pasar malam. Pada masa-masa ekonomi sulit, usaha kecil menjadi sumber penghidupan bagi banyak orang. Ruang kosong di depan kuil, ruang pasar tradisional yang telah ditutup, semuanya dihuni oleh para pedagang. Seiring berkembangnya urbanisasi, para pedagang yang tersebar di berbagai tempat pun perlahan bersatu, membentuk pasar malam yang kita kenal hari ini.
+Tahun 1950-an pasca-perang merupakan periode ledakan budaya pasar malam. Di masa ekonomi yang sulit, bisnis skala kecil menjadi sumber mata pencaharian bagi banyak orang. Lahan kosong di depan kuil dan ruang bekas pasar sayur setelah tutup, semuanya ditempati oleh pedagang. Seiring dengan perkembangan urbanisasi, pedagang yang tersebar ini perlahan-lahan terkonsentrasi, membentuk pasar malam yang kita kenal sekarang.
 
-## Fakta Nyata dari 164 Pasar Malam
+## Fakta Angka dari 164 Pasar Malam
 
-Menurut statistik Kantor Pusat Ekonomi Taiwan pada 2023, jumlah pasar malam terdaftar di seluruh pulau mencapai **164**. Angka ini belum termasuk pasar malam kecil yang tidak terdaftar dan pedagang keliling, sehingga jumlah sebenarnya mungkin melebihi 300.
+Berdasarkan statistik Kantor Pusat Tengah Kementerian Ekonomi tahun 2023, jumlah pasar malam yang terdaftar di seluruh Taiwan mencapai **164 lokasi**. Angka ini belum termasuk pasar malam kecil yang tidak terdaftar dan pedagang keliling, sehingga jumlah sebenarnya mungkin melebihi 300.
 
-**Tainan adalah kerajaan pasar malam**, dengan 49 pasar malam yang menyumbang sepertiga dari seluruh pulau. Hitunglah: populasi Tainan 1,85 juta, rata-rata setiap 3,8 juta orang memiliki satu pasar malam. Kepadatan ini tidak ada duanya di dunia. Filosofi hidup orang Tainan seolah-olah adalah "Hari ini ke pasar malam mana?"
+**Tainan adalah kerajaan pasar malam**, dengan 49 pasar malam yang mencakup hampir sepertiga dari total di Taiwan. Jika dihitung: dengan populasi Tainan sebanyak 1,85 juta jiwa, rata-rata terdapat satu pasar malam untuk setiap 38.000 orang. Kepadatan seperti ini tidak dapat ditemukan di tempat lain di dunia. Filosofi hidup orang Tainan seolah-olah adalah "Pasar malam mana yang akan kita kunjungi hari ini?"
 
-Sebaliknya, hanya ada 11 pasar malam terdaftar di Beijing, tetapi skala dan popularitasnya jauh lebih tinggi. **Pasar Malam Shilin** pada akhir pekan dapat menghadirkan hingga 100.000 orang, setara dengan seluruh penduduk sebuah kota kecil.
+Sebagai perbandingan, Kota Taipei hanya memiliki 11 pasar malam terdaftar, namun skala dan popularitasnya jauh lebih tinggi. **Pasar Malam Shilin** dapat menampung hingga 100.000 orang pada akhir pekan, setara dengan seluruh populasi sebuah kota kecil yang tumpah ruah ke satu tempat.
 
-## Tiga Pasar Malam Legendaris: Sebelum dan Sesudah
+## Masa Lalu dan Masa Kini Tiga Pasar Malam Legendaris
 
-### Pasar Malam Shilin: Dari Pasar Tradisional ke Merek Internasional
+### Pasar Malam Shilin: Dari Pasar Sayur Menjadi Merek Internasional
 
-Predesesor Pasar Malam Shilin adalah Pasar Shilin yang didirikan pada 1909. Pada 1950-an, para pedagang mulai berkumpul di luar pasar, dan perlahan membentuk pasar malam. Pada 1983, Jalan Bawah Tanah Makanan Enak di Jalan Jiuge resmi dibuka, menjadi fondasi bagi skema Pasar Malam Shilin.
+Cikal bakal Pasar Malam Shilin adalah Pasar Shilin yang didirikan pada tahun 1909. Pada tahun 1950-an, pedagang mulai berkumpul di luar pasar, yang secara bertahap membentuk pasar malam. Pembukaan jalan kuliner bawah tanah di Jalan Jihe pada tahun 1983 secara resmi menetapkan skala Pasar Malam Shilin.
 
-Hari ini, Pasar Malam Shilin terdiri dari dua bagian: lantai atas di sekitar bioskop Yangming menjual pakaian dan barang-barang kebutuhan, sementara jalan bawah tanah khusus makanan kecil. **Ayam goreng besar** adalah ikonnya — pada 1988, gerai pertama "Ayam Goreng Hao Da Da" membuka, menciptakan legenda ayam goreng yang lebih besar dari wajah. Potongan ayam seharga 90 yuan terdengar mahal, tetapi antrean tidak pernah kosong.
+Pasar Malam Shilin saat ini terbagi menjadi dua bagian: area sekitar Teater Yangming di permukaan menjual pakaian dan barang umum, sementara jalan kuliner bawah tanah berfokus pada jajanan. **Ayam Goreng Besar** (_Da Ji Pai_) adalah ikon di sini—pada tahun 1988, gerai "Hao Da Da Ji Pai" pertama mulai beroperasi, menciptakan legenda ayam goreng yang ukurannya lebih besar dari wajah manusia. Selembar ayam goreng seharga NT$90 mungkin terdengar tidak murah, namun antrean pengunjung tidak pernah terputus.
 
-### Pasar Malam Lihexin: Pelopor Pariwisata Internasional
+### Pasar Malam Liuhe: Pelopor Wisata Internasional
 
-Pasar Malam Lihexin bermula dari kumpulan pedagang di lahan kosong di Daguangpu pada awal 1950-an. Pada 1987, pemerintah kota Kaohsiung merencanakan 200 meter jalan Lihexin sebagai jalur kaki pejalan kaki, menjadikannya pasar malam pariwisata pertama yang direncanakan pemerintah di Taiwan.
+Pasar Malam Liuhe bermula dari kumpulan pedagang di lahan kosong Dagangpu pada awal 1950-an. Pada tahun 1987, Pemerintah Kota Kaohsiung merencanakan ruas jalan sepanjang 200 meter di Jalan Liuhe sebagai jalur khusus pejalan kaki, menjadikannya pasar malam wisata pertama yang direncanakan oleh pemerintah Taiwan.
 
-**Sup seafood** di sini benar-benar istimewa: udang, kepiting, tiram, dan daging ikan semuanya dimasukkan ke dalam panci, satu mangkuk seharga 120 yuan, favorit wisatawan asing. CNN pernah menilai Lihexin sebagai "pasar malam yang harus dikunjungi di dunia", terutama karena hidangan laut di sana.
+**Bubur Seafood** di sini menggunakan bahan-bahan yang melimpah: udang, kepiting, tiram, dan daging ikan semuanya dimasukkan ke dalam panci; semangkuk seharga NT$120 menjadi favorit wisatawan mancanegara. CNN pernah menobatkan Pasar Malam Liuhe sebagai "Pasar malam yang wajib dikunjungi di dunia", terutama karena hidangan lautnya tersebut.
 
-### Pasar Malang Fengjia: Laborator Inovasi Makanan Kecil
+### Pasar Malam Fengjia: Laboratorium Jajanan Inovatif
 
-Pasar Malam Fengjia mulai berkembang pada 1960-an, tetapi benar-benar meledak pada 1990-an. Banyak mahasiswa universitas Fengjia, konsumen yang kuat, dan generasi muda yang suka mencoba hal baru, membuatnya menjadi pusat inovasi makanan kecil.
+Pasar Malam Fengjia mulai berkembang pada tahun 1960-an, namun benar-benar meledak pada tahun 1990-an. Banyaknya mahasiswa Universitas Fengjia dengan daya beli yang kuat, ditambah kegemaran kaum muda untuk mencoba hal baru, menjadikan tempat ini sebagai pusat inovasi jajanan.
 
-**Takoyaki** adalah kreasi Pasar Malam Fengjia. Pada 1990-an, gerai pertama takoyaki mengadopsi teknik Jepang, tetapi menambahkan mayones Taiwan dan serbuk nori, menciptakan "takoyaki ala Taiwan". Sekarang, takoyaki dapat ditemukan di pasar malam di seluruh pulau, dan asal-usulnya ada di Fengjia.
+**Takoyaki** adalah inovasi dari Pasar Malam Fengjia. Pada tahun 1990-an, gerai takoyaki pertama memperkenalkan metode pembuatan ala Jepang, namun menambahkan mayones dan bubuk rumput laut gaya Taiwan, menciptakan "Takoyaki gaya Taiwan". Sekarang, takoyaki dapat ditemukan di seluruh pasar malam di Taiwan, dan sumbernya berasal dari Fengjia.
 
-## Rantai Pasok di Balik Mangkuk Kuit Asap
+## Rantai Industri di Balik Semangkuk Oyster Omelet
 
-Makanan kecil yang tampak sederhana sebenarnya didukung oleh rantai pasok yang besar. Mengambil kuit asap sebagai contoh:
+Jajanan pasar malam yang tampak sederhana ini didukung oleh rantai industri yang besar. Mengambil contoh Oyster Omelet:
 
-**Kuit** terutama berasal dari perusahaan aquakultur di pesisir Yunlin dan Jiayi. Produsen kuit Taiwan menghasilkan sekitar 20.000 ton setiap tahun, dengan sepertiga masuk ke pasar malam. Dari perairan ke laci penjual, kuit segar melalui proses panen, pencucian, pengangkutan, dan eceran, dan dapat sampai ke tangan pelanggan dalam 24 jam.
+**Tiram** utamanya berasal dari tambak budidaya di pesisir Yunlin dan Chiayi. Petani tiram Taiwan menghasilkan sekitar 20.000 metrik ton per tahun, di mana sepertiganya masuk ke pasar malam. Dari tepi laut hingga ke gerai pasar malam, melalui proses pemanenan, pencucian, transportasi, dan grosir, tiram segar dapat tersaji di depan pelanggan dalam waktu tercepat 24 jam.
 
-**Tepung ubi** berasal dari sawah ubi di Yilan dan Taichung. Tepung yang digunakan di pasar malam bukan tepung beras biasa, tetapi tepung ubi yang dicampur, memberikan tekstur kenyal yang khas.
+**Tepung Ubi Jalar** berasal dari ladang ubi jalar di daerah seperti Erlin, Changhua. Oyster Omelet di pasar malam tidak menggunakan tepung tapioka biasa, melainkan adonan yang diracik dari tepung ubi jalar; jenis tepung ini memberikan tekstur kenyal (_Q-彈_) yang khas pada telur gorengnya.
 
-**Sayuran** biasanya berupa sawi pak choi atau bayam, banyak berasal dari petani di Yunlin dan Taichung. Setiap laci kuit asap per hari dapat menjual 200 porsi, membutuhkan 10 kg kuit, 5 kg sayuran, dan 50 butir telur, yang semuanya terhubung dengan puluhan petani dan nelayan.
+**Sayuran** biasanya berupa sawi putih atau bunga krisan (_tonghao_), yang sebagian besar berasal dari petani sayur di Yunlin dan Changhua. Satu gerai Oyster Omelet dapat menjual 200 porsi sehari, yang membutuhkan 10 jin tiram, 5 jin sayuran, dan 50 butir telur; ini menghubungkan mata pencaharian puluhan petani dan nelayan.
 
-## Kode Rahasia Inovasi Makanan Kecil
+## Kode Inovasi Jajanan Pasar Malam
 
-Yang paling hebat dari pasar malam Taiwan adalah "inovasi lokal". Setiap makanan asing yang masuk ke Taiwan pasti akan berubah.
+Hal paling luar biasa dari pasar malam Taiwan adalah "inovasi lokalisasi". Makanan asing yang masuk ke Taiwan pasti akan mengalami perubahan.
 
-**Roti lada** awalnya adalah makanan kecil dari Fuzhou, tetapi versi Taiwan menggunakan lada hitam dan ditambahkan daun bawang, membuat rasanya lebih kuat. **Roti kelapa** belajar dari Fujian, tetapi Taiwan menambahkan sayuran asam, serbuk kacang tanah, dan ketumbar, membuat lapisannya lebih kaya.
+**Roti Lada Hitam** (_Hujiao Bing_) aslinya adalah jajanan Fuzhou, tetapi versi Taiwan menggunakan lada hitam dan tambahan irisan daun bawang dengan rasa yang lebih kuat. **Bao Daging Terpotong** (_Guabao_) dipelajari dari Fujian, tetapi di Taiwan ditambahkan sayur asin, bubuk kacang, dan ketumbar untuk menciptakan lapisan rasa yang lebih kaya.
 
-**Bubble tea** adalah penemuan khas Taiwan. Pada 1980-an, Spring Water Pavilion di Taichung menambahkan bola tepung beras ke dalam teh, menciptakan minuman yang populer di seluruh dunia. Sekarang, bubble tea di Jepang disebut "teh Taiwan", di Amerika disebut "Bubble Tea", semuanya menegaskan keterkaitannya dengan Taiwan.
+**Bubble Tea** adalah penemuan murni Taiwan. Pada tahun 1980-an, Chun Shui Tang di Taichung menambahkan mutiara tapioka ke dalam teh susu, menciptakan minuman yang mendunia. Sekarang, Bubble Tea disebut "Taiwan Milk Tea" di Jepang dan "Bubble Tea" di Amerika Serikat, semuanya menunjukkan garis keturunan dari Taiwan.
 
-**Roti roda** juga adalah inovasi Taiwan. Orang Jepang membuatnya dengan rasa kacang merah, tetapi orang Taiwan menciptakan puluhan rasa seperti selai mentega, coklat, ubi, dan matcha. Sejenak, sebuah laci roti roda dapat menawarkan 20 rasa, mimpi buruk bagi mereka yang sulit memilih.
+**Kue Roda** (_Chelun Bing_) juga merupakan inovasi Taiwan. Orang Jepang membuatnya dengan rasa kacang merah, tetapi orang Taiwan menciptakan puluhan isian seperti mentega, cokelat, talas, hingga matcha. Satu gerai kue roda dapat memiliki 20 jenis rasa, menjadi mimpi buruk bagi mereka yang sulit memilih.
 
-## Kehidupan Berkelana dari Pasar Malam Bergerak
+## Kehidupan Berkeliling Pasar Malam Mobile
 
-Selain pasar malam tetap, Taiwan juga memiliki sekitar 100 "pasar malam bergerak". Para pedagang membentuk armada, Senin di desa A, Selasa di desa B, dan seminggu mengunjungi 5-6 lokasi.
+Selain pasar malam tetap, Taiwan juga memiliki sekitar 100 "pasar malam mobile". Pedagang-pedagang ini membentuk konvoi kendaraan; hari Senin di kecamatan A, hari Selasa ke kecamatan B, berkeliling di 5-6 lokasi dalam seminggu.
 
-**Pasar Malam Nancai, Nanmen** adalah salah satunya. 40 mobil pedagang membentuk armada, Senin di Nancai, Selasa di Mingjian, Rabu di Zhushan, Kamis di JiJi, dan Jumat di Shuilin. Setiap kali tiba di suatu tempat, mereka akan membangun struktur sementara, dan setelah tengah malam, mereka akan membongkar dan pindah ke desa berikutnya.
+**Pasar Malam Mobile Caotun, Nantou** adalah salah satu perwakilannya. Konvoi yang terdiri dari 40 gerobak makanan akan berada di Caotun pada hari Senin, Mingjian pada hari Selasa, Zhushan pada hari Rabu, Jiji pada hari Kamis, dan Shuili pada hari Jumat. Mereka mendirikan tenda di lahan kosong saat tiba, lalu membongkarnya setelah tengah malam untuk pindah ke kecamatan berikutnya esok hari.
 
-Model bisnis ini memecahkan masalah kurangnya fasilitas di daerah terpencil. Bagi orang tua di pedesaan, pasar malam bergerak bukan hanya tempat belanja, tetapi juga pertemuan sosial seminggu sekali. Para pedagang semua mengenal pelanggan tetap, tahu siapa yang suka makan apa, dan tahu kabar apa yang terjadi di keluarga mereka.
+Model bisnis ini menyelesaikan masalah kurangnya fungsi komersial di daerah terpencil. Bagi lansia di pedesaan, pasar malam mobile bukan sekadar tempat belanja, melainkan ajang pertemuan sosial seminggu sekali. Pemilik gerai mengenal pelanggan tetap mereka, tahu apa yang disukai seseorang atau apa yang sedang terjadi di keluarga mereka.
 
-## Ekonomi Pasar Malam: Bagaimana Cara Keunti dari Kuit Asap 50 Yuan?
+## Ekonomi Pasar Malam: Bagaimana Mendapatkan Uang dari Oyster Omelet NT$50?
 
-Harga jual kuit asap 50 yuan, struktur biaya kira-kira seperti ini:
+Satu porsi Oyster Omelet dijual seharga NT$50, dengan struktur biaya kira-kira sebagai berikut:
 
-- Kuit: 15 yuan (6-8 ekor)
-- Telur: 5 yuan (1 butir)
-- Sayuran: 3 yuan
-- Tepung ubi, bumbu: 2 yuan
-- Sewa laci (dibagi): 8 yuan
-- Gas, listrik: 2 yuan
-- **Total biaya sekitar 35 yuan, keuntungan kotor 15 yuan**
+- Tiram: NT$15 (6-8 butir)
+- Telur: NT$5 (1 butir)
+- Sayuran: NT$3
+- Tepung ubi jalar & bumbu: NT$2
+- Sewa gerai (proporsional): NT$8
+- Gas & listrik: NT$2
+- **Total biaya sekitar NT$35, laba kotor NT$15**
 
-Sepertinya keuntianya kecil, tetapi laci yang ramai dapat menjual 200 porsi dalam satu malam, keuntungan kotor 3.000 yuan. Setelah dikurangi biaya tenaga kerja, pasangan suami istri yang mengelola laci kuit asap dapat mencapai pendapatan bulanan 50.000-80.000 yuan.
+Meskipun terlihat tipis, satu gerai populer dapat menjual 200 porsi dalam semalam, menghasilkan laba kotor NT$3.000. Setelah dikurangi biaya tenaga kerja, pasangan suami istri yang mengelola gerai Oyster Omelet dapat memperoleh pendapatan bulanan sebesar NT$50.000 hingga NT$80.000.
 
-Tentu saja, ini adalah skenario ideal. Secara nyata, para pedagang juga perlu menghadapi risiko seperti cuaca, persaingan, dan kenaikan harga bahan baku. Pada 2022, produksi kuit turun 30% akibat perubahan iklim, banyak pedagang terpaksa mengurangi penggunaan kuit atau menaikkan harga.
+Tentu saja, ini adalah kondisi ideal. Kenyataannya, mereka harus menghadapi risiko cuaca, persaingan, dan kenaikan harga bahan baku. Pada tahun 2022, produksi tiram turun 30% karena anomali iklim, memaksa banyak pedagang mengurangi jumlah tiram atau menaikkan harga.
 
-## Simbol Nama Taiwan bagi Pariwisata Internasional
+## Kartu Nama Taiwan untuk Wisata Internasional
 
-Bagi wisatawan asing, pasar malam adalah cara paling langsung untuk merasakan Taiwan. Sebelum pandemi pada 2019, Pasar Malam Shilin setiap tahun menarik lebih dari 10 juta wisatawan, dengan sepertiga di antaranya adalah wisatawan asing.
+Bagi wisatawan mancanegara, pasar malam adalah cara paling langsung untuk merasakan pengalaman di Taiwan. Sebelum pandemi tahun 2019, Pasar Malam Shilin menarik lebih dari 10 juta wisatawan setiap tahunnya, di mana sepertiganya adalah orang asing.
 
-Program makanan Netflix, dokumenter Anthony Bourdain, laporan perjalanan CNN, semuanya menempatkan pasar malam Taiwan sebagai tempat wajib dikunjungi. Pada 2018, Panduan Michelin pertama kali datang ke Taiwan, juga mencatat banyak laci pasar malam, membawa kuliner Taiwan ke panggung internasional.
+**Program kuliner Netflix**, **dokumenter Anthony Bourdain**, dan **laporan perjalanan CNN** semuanya mencantumkan pasar malam Taiwan sebagai destinasi wajib kunjung. Ketika Michelin Guide pertama kali datang ke Taiwan pada tahun 2018, mereka juga memasukkan beberapa gerai pasar malam, membawa jajanan Taiwan ke panggung internasional.
 
-Namun, internasionalisasi juga membawa tantangan. Untuk menyesuaikan diri dengan wisatawan asing, beberapa laci pasar malam mulai menyesuaikan rasa, menaikkan harga, dan menambahkan menu bahasa Inggris. Akibatnya, wisatawan asing merasa tidak cukup otentik, sementara penduduk lokal merasa terlalu mahal, menciptakan situasi yang tidak memuaskan.
+Namun, internasionalisasi juga membawa tantangan. Untuk menyesuaikan diri dengan wisatawan asing, beberapa gerai mulai menyesuaikan rasa, menaikkan harga, dan menyediakan menu bahasa Inggris. Akibatnya, orang asing merasa rasanya kurang autentik, sementara penduduk lokal merasa harganya terlalu mahal, menciptakan situasi yang tidak memuaskan kedua belah pihak.
 
-## Tantangan Inovasi dari Generasi Kedua
+## Tantangan Inovasi Generasi Kedua
 
-Pasar malam kini sedang menghadapi pergantian generasi. Banyak pedagang generasi pertama yang sudah tua, tetapi generasi kedua tidak selalu bersedia mengambil alih.
+Pasar malam sedang menghadapi pergantian generasi. Banyak pedagang generasi pertama sudah lanjut usia, namun generasi kedua belum tentu bersedia meneruskan usaha tersebut.
 
-**Tofu kotor keluarga Lin di Pasar Malam Shilin** adalah contoh. Pada 1975, Lin Chun-sheng mulai menjual tofu kotor. Putranya Lin Chih-hung lulusan universitas pernah bekerja di perusahaan teknologi, baru pada 2015 kembali untuk mengelola laci. Dia memperkenalkan sistem POS, mengembangkan layanan pengiriman, dan mengelola media sosial, dengan omzet tahunan tumbuh dari 2 juta hingga 5 juta yuan.
+**Tahu Busuk Keluarga Lin** adalah toko lama di Pasar Malam Shilin; pemilik generasi pertama, Lin Chun-sheng, mulai berjualan sejak tahun 1975. Putranya, Lin Chih-hung, sempat bekerja di perusahaan teknologi setelah lulus kuliah, dan baru kembali untuk mengambil alih gerai pada tahun 2015. Ia memperkenalkan sistem POS, mengembangkan layanan pengiriman, dan mengelola media sosial, yang menumbuhkan omzet tahunan dari NT$2 juta menjadi NT$5 juta.
 
-Namun, lebih banyak generasi kedua yang memilih untuk pergi. Bekerja di pasar malam sangat melelahkan — siapkan bahan makan pukul 4 sore, tutup laci pukul 1 pagi, dan setahun hanya bisa berlibur saat hari raya. Generasi muda lebih memilih untuk menjadi karyawan kantoran, tidak ingin menanggung gaya hidup ini.
+Namun, lebih banyak generasi kedua yang memilih untuk pergi. Pekerjaan di pasar malam sangat berat—mempersiapkan bahan pada jam 4 sore, menutup gerai pada jam 1 pagi, dan hanya libur beberapa hari saat Tahun Baru Imlek dalam setahun. Kaum muda lebih memilih menjadi karyawan kantor daripada menjalani gaya hidup seperti ini.
 
-Akibatnya, para pedagang semakin tua, inovasi semakin sedikit. Banyak laci yang selama 20 tahun tidak pernah mengubah menu, dan model bisnis masih tersisa di era transaksi tunai dan pencatatan manual.
+Akibatnya adalah penuaan pedagang dan kurangnya inovasi. Banyak gerai yang menunya tidak berubah selama 20 tahun, dengan model bisnis yang masih tertahan di era transaksi tunai dan pembukuan tulis tangan.
 
-## Sakit Saat Transformasi Digital
+## Rasa Sakit Transformasi Digital
 
-Pandemi mempercepat transformasi digital pasar malam. Platform pengiriman, pembayaran seluler, dan pemesanan online semakin populer, memaksa para pedagang tradisional untuk belajar teknologi baru.
+Pandemi mempercepat digitalisasi pasar malam. Masuknya platform pengiriman makanan, populernya pembayaran seluler, dan maraknya pemesanan daring memaksa pedagang tradisional untuk mempelajari teknologi baru.
 
-**Pasar Malam Nanya** adalah contoh transformasi yang baik. Pada 2020, diluncurkan "Pemesanan Online Pasar Malam Nanya", di mana pelanggan dapat memesan melalui internet dan mengambil di tempat, menghindari antrean. Di tahun yang sama, juga mengadopsi pembayaran digital "Taipei Pass", memungkinkan wisatawan untuk membayar dengan kartu atau kartu kredit.
+**Pasar Malam Ningxia** adalah model transformasi yang sukses. Pada tahun 2020, mereka meluncurkan "Pemesanan Daring Pasar Malam Ningxia", di mana pelanggan dapat memesan melalui internet dan mengambil makanan di lokasi untuk menghindari antrean. Di tahun yang sama, mereka memperkenalkan pembayaran digital "Taipei Pass" agar wisatawan dapat membayar menggunakan kartu EasyCard atau kartu kredit.
 
-**Pasar Malam Fengjia** juga bekerja sama dengan Uber Eats dan foodpanda, memungkinkan konsumen untuk menikmati makanan pasar malam di rumah. Selama masa pandemi, omzet pengiriman mencapai 20-30% dari total pendapatan, dan beberapa laci bahkan mengalami peningkatan pendapatan.
+**Pasar Malam Fengjia** bekerja sama dengan Uber Eats dan foodpanda, memungkinkan konsumen menikmati kuliner pasar malam dari rumah. Selama pandemi, omzet pengiriman makanan mencakup 20-30% dari total pendapatan, bahkan beberapa pedagang mengalami peningkatan pendapatan karenanya.
 
-Namun, transformasi digital juga memiliki biaya. Platform pengiriman mengambil komisi 25-30%, yang secara signifikan mengurangi keuntungan. Pembayaran seluler membutuhkan investasi peralatan dan biaya transaksi. Bagi para pedagang yang lebih tua, belajar teknologi baru saja adalah tantangan tersendiri.
+Namun, digitalisasi juga memiliki harga yang harus dibayar. Komisi platform pengiriman berkisar antara 25-30%, yang menekan margin keuntungan secara signifikan. Pembayaran seluler memerlukan investasi perangkat dan biaya administrasi. Bagi pedagang lansia, mempelajari teknologi baru itu sendiri adalah sebuah tantangan besar.
 
-## Dilema Keselamatan Makanan dan Lingkungan
+## Dilema Keamanan Pangan dan Lingkungan
 
-Masalah keselamatan makanan di pasar malam terkadang muncul. Pada 2019, sebuah pasar malam di Changhua mengalami wabah makanan, lebih dari 40 orang mengalami diare setelah mengonsumsi seafood tidak bersih. Pada 2021, sebuah pasar malam di Beijing juga ditemukan menggunakan bahan makanan kadaluarsa.
+Masalah keamanan pangan di pasar malam sesekali terdengar. Pada tahun 2019, sebuah insiden keracunan makanan meledak di sebuah pasar malam di Changhua, menyebabkan lebih dari 40 orang dirawat karena diare setelah mengonsumsi seafood yang tidak higienis. Pada tahun 2021, sebuah pasar malam di Taipei ditemukan menggunakan bahan makanan kedaluwarsa.
 
-Masalahnya terletak pada kesulitan pengawasan. Jumlah pedagang pasar malam sangat banyak, mobilitas tinggi, dan sumber daya petugas kesehatan terbatas. Selain itu, usaha kecil yang mengutamakan biaya rendah membuat sulit untuk mengontrol sumber dan kondisi penyimpanan bahan makanan.
+Masalahnya terletak pada sulitnya pengawasan. Jumlah pedagang pasar malam sangat besar dan mobilitasnya tinggi, sementara unit kesehatan memiliki keterbatasan personel. Ditambah lagi dengan bisnis skala kecil yang mengejar biaya rendah, sumber bahan baku dan kondisi penyimpanan menjadi sulit dikontrol.
 
-Tekanan lingkungan juga semakin meningkat. Pasar malam banyak menggunakan peralatan makan sekali pakai, menghasilkan sampah yang signifikan. Pada 2020, Beijing memaksa para pedagang pasar malam menyediakan layanan alat makan yang ramah lingkungan, tetapi efeknya terbatas — konsumen merasa tidak nyaman, dan pedagang merasa biayanya meningkat.
+Tekanan lingkungan juga meningkat. Pasar malam menggunakan alat makan sekali pakai dalam jumlah besar, menghasilkan sampah yang signifikan. Pada tahun 2020, Kota Taipei mewajibkan pedagang pasar malam menyediakan layanan penyewaan alat makan ramah lingkungan, namun efektivitasnya terbatas—konsumen merasa repot, dan pedagang merasa biaya bertambah.
 
-## Bentuk Baru Pasar Malam di Era Pasca-Pandemi
+## Wajah Baru Pasar Malam di Era Pasca-Pandemi
 
-Pandemi mengubah ekosistem pasar malam. Pengendalian aliran orang, pendaftaran nama, dan menjaga jarak sosial membuat pasar malang yang dulunya ramai dan sesak menjadi sepi. Banyak pedagang lama yang tidak tahan dan bangkrut, sementara darah baru masuk.
+Pandemi telah mengubah ekosistem pasar malam. Pembatasan arus orang, sistem registrasi nama asli, dan menjaga jarak sosial membuat pasar malam yang tadinya ramai menjadi sepi. Banyak pedagang lama tidak mampu bertahan melewati pandemi dan terpaksa tutup, namun ada juga darah baru yang memanfaatkan kesempatan ini untuk masuk.
 
-**Generasi muda** adalah tren yang jelas. Para pedagang baru biasanya berusia 30-40 tahun, memiliki latar belakang pendidikan yang baik, dan menguasai pemasaran melalui media sosial. Desain laci mereka lebih modern, menu lebih beragam, dan harga lebih tinggi.
+**Penuaan usia yang lebih muda** adalah tren yang nyata. Pedagang baru mayoritas berusia 30-40 tahun, memiliki latar belakang pendidikan yang baik, dan paham cara menggunakan pemasaran media sosial. Desain gerai mereka lebih modern, menu lebih beragam, dan harga juga lebih tinggi.
 
-**Produk premium** juga sedang berkembang. Beberapa laci pasar malam mulai menekankan bahan organik, pembuatan tangan, dan tanpa bahan pengawet, beralih ke jalur mewah dan berkualitas tinggi. Satu mangkuk "mie sapi premium" dapat dijual dengan harga 200 yuan, dengan konsumen yang bersedia membayar untuk kualitas.
+**Premiumisasi** juga sedang terjadi. Beberapa gerai pasar malam mulai menekankan penggunaan bahan organik, pembuatan tangan (_handmade_), dan tanpa bahan tambahan, mengikuti jalur harga tinggi yang eksklusif. Semangkuk "Mie Sapi Premium" dapat dijual seharga NT$200, dengan target konsumen yang bersedia membayar lebih untuk kualitas.
 
-**Tema** adalah tren lain. Pasar Malam Senchao di New Taipei menggabungkan seni kreatif, pertunjukan seni, dan kuliner. Pasar Malam Dongshan di Tainan merencanakan zona makanan internasional, mengundang masakan Thailand, Jepang, dan Korea.
+**Tematisasi** adalah tren lainnya. Pasar Malam Xiyao di Tamsui, New Taipei City, mengusung tema budaya kreatif, menggabungkan pertunjukan seni dan kuliner. Pasar Malam Dadong di Tainan merencanakan area kuliner internasional dengan memperkenalkan masakan Thailand, Jepang, dan Korea.
 
-## Filosofi Hidup Alternatif dari Pasar Malam Tainan
+## Filosofi Hidup Alternatif Pasar Malam Tainan
 
-Kembali ke angka pembuka: 49 pasar malam di Tainan, kepadatan tertinggi di pulau. Namun, setelah diperhatikan, pasar malam Tainan memiliki ciri khas — banyak yang tidak buka setiap hari.
+Kembali ke angka di awal: Tainan memiliki 49 pasar malam, kepadatan tertinggi di Taiwan. Namun jika diperhatikan lebih teliti, pasar malam Tainan memiliki satu ciri khas—banyak yang tidak buka setiap hari.
 
-**Pasar Malang Kebun** buka pada Kamis, Sabtu, dan Minggu; **Pasar Malam Dongshan** buka pada Senin, Selasa, dan Jumat; **Pasar Malang Wusheng** buka pada Rabu dan Sabtu. Orang Tainan menciptakan "sistem rotasi pasar malam", memungkinkan para pedagang untuk berkelana, dan konsumen dapat menemukan pasar malam setiap hari.
+**Pasar Malam Huayuan** buka pada hari Kamis, Sabtu, dan Minggu; **Pasar Malam Dadong** buka pada Senin, Selasa, dan Jumat; **Pasar Malam Wusheng** buka pada Rabu dan Sabtu. Orang Tainan menciptakan "sistem giliran pasar malam", yang memungkinkan pedagang berkeliling beroperasi, sehingga konsumen selalu memiliki pasar malam untuk dikunjungi setiap hari.
 
-Model ini mencerminkan gaya hidup orang Tainan. Berbeda dengan orang Beijing yang sibuk, orang Tainan memiliki waktu untuk menikmati secara perlahan. Hari ini pergi ke Pasar Malang Kebun untuk makan sup ikan, besok pergi ke Pasar Malang Dongshan untuk beli pakaian, lusa ke Pasar Malang Wusheng untuk berjalan-jalan, sehingga seminggu penuh aktivitas namun tidak terburu-buru.
+Model ini mencerminkan ritme hidup orang Tainan. Tidak seperti orang Taipei yang terburu-buru, orang Tainan punya waktu untuk menikmati hidup perlahan. Hari ini pergi ke Pasar Malam Huayuan untuk makan sup ikan, besok ke Pasar Malam Dadong untuk membeli pakaian, lusa jalan-jalan di Pasar Malam Wusheng; jadwal seminggu penuh namun tidak terasa tergesa-gesa.
 
-Pasar malam Tainan juga memiliki ciri khas — banyak laci yang hanya menjual satu jenis makanan. **Telur kukus keluarga Lin** hanya menjual telur kukus, **laci kembang roll** hanya menjual kembang roll, **laci mie kering** hanya menjual mie kering. Fokus pada satu hal menghasilkan kualitas yang sangat tinggi, dan setiap laci memiliki pelanggan setia.
+Pasar malam Tainan juga memiliki ciri khas lain—banyak gerai yang hanya menjual satu jenis makanan. **A-Mei Furong Egg** hanya menjual telur furong, **Gerai Lumpia** hanya menjual lumpia, **Gerai Nasi Ketan** hanya menjual nasi ketan. Spesialisasi pada satu item menghasilkan kualitas yang sangat tinggi, dan setiap gerai memiliki pelanggan setia.
 
 ## Imajinasi Masa Depan Budaya Pasar Malam
 
-Hari ini, pasar malam Taiwan sudah tidak hanya sekadar tempat makan, tetapi menjadi simbol budaya. Mereka mewakili kuliner rakyat, kehidupan sehari-hari, dan kehangatan hati orang Taiwan. Namun, di tengah perubahan zaman, pasar malam juga harus berubah.
+Pasar malam Taiwan telah sampai pada titik di mana ia bukan sekadar tempat makan, melainkan simbol budaya. Ia mewakili kuliner rakyat, kehidupan masyarakat, dan keramahan orang Taiwan. Namun menghadapi perubahan zaman, pasar malam juga harus berubah.
 
-**Berkelanjutan** adalah kunci. Mengurangi penggunaan peralatan makan sekali pakai, mendukung bahan baku lokal, dan mengurangi dampak lingkungan. Beberapa pasar malam mulai mendorong "Pasar Malam Hijau", mendorong para pedagang untuk menggunakan peralatan makan yang dapat digunakan kembali, mengatur tempat pengembalian, dan mengurangi pemborongan makanan.
+**Keberlanjutan operasional** adalah kunci. Mengurangi alat makan sekali pakai, mendukung bahan lokal, dan menurunkan dampak lingkungan. Beberapa pasar malam mulai mendorong proyek "Pasar Malam Hijau", mendorong pedagang menggunakan alat makan yang dapat digunakan kembali, menyediakan tempat daur ulang, dan mengurangi pemborosan makanan.
 
-**Pelestarian budaya** juga penting. Pasar malam tidak boleh hanya tersisa sebagai pusat perbelanjaan, tetapi juga harus mempertahankan makna budaya. Mencatat kisah para pedagang tua, meneruskan keterampilan tradisional, dan mempertahankan ciri khas lokal, agar pasar malam tidak berubah menjadi pusat perbelanjaan lain.
+**Pelestarian budaya** juga sama pentingnya. Pasar malam tidak boleh hanya menyisakan sisi komersial, tetapi harus mempertahankan konten budayanya. Mencatat kisah pedagang lama, mewariskan keahlian tradisional, dan menjaga karakteristik lokal agar pasar malam tidak berubah menjadi pusat perbelanjaan biasa.
 
-**Inovasi tanpa batas** juga diperlukan. Menggabungkan teknologi untuk meningkatkan efisiensi, mengembangkan model layanan baru, dan memperluas pasar internasional. Namun, inovasi tidak boleh kehilangan esensi — daya tarik pasar malam terletak pada interaksi hangat antar manusudia, bukan mesin otomatis yang dingin.
+**Inovasi untuk perubahan** juga tidak boleh diabaikan. Menggabungkan teknologi untuk meningkatkan efisiensi, mengembangkan jenis layanan baru, dan memperluas pasar internasional. Namun inovasi tidak boleh menghilangkan akar utamanya—daya tarik pasar malam terletak pada interaksi hangat antarmanusia, bukan mesin otomatis yang dingin.
 
-## Melihat Taiwan di Pasar Malam
+## Melihat Taiwan Melalui Pasar Malam
 
-Setiap orang Taiwan memiliki kenangan pasar malam sendiri. Pada masa SMA, pergi ke Pasar Malang Shilin bersama teman-teman, pada masa pacaran pergi ke Pasar Malang Fengjia bersama pasangan, dan membawa orang tua ke pasar malang lokal untuk makan makanan yang dikenal. Pasar malam adalah gudang kenangan bersama orang Taiwan, dan juga jendela bagi teman-teman asing untuk mengenal Taiwan.
+Setiap orang Taiwan memiliki memori pasar malamnya sendiri. Masa sekolah berjalan-jalan di Pasar Malam Shilin bersama teman sekelas, berkencan ke Pasar Malam Fengjia dengan pasangan, atau membawa orang tua ke pasar malam lokal untuk menikmati rasa yang akrab. Pasar malam adalah gudang memori kolektif orang Taiwan, sekaligus jendela bagi teman mancanegara untuk mengenal Taiwan.
 
-Segelas kuit asap 50 yuan, segelas bubble tea 30 yuan, sepotong ayam goreng 90 yuan, yang terdiri tidak hanya dari kenikmatan rasa, tetapi juga dari kebijaksanaan hidup orang Taiwan, semangat inovasi, dan kehangatan kebersamaan. Budaya pasar malam yang bertahan hingga kini dan menyebar ke seluruh dunia, adalah bukti terbaik dari kekuatan lunak Taiwan.
+Semangkuk Oyster Omelet NT$50, segelas Bubble Tea NT$30, sepotong ayam goreng NT$90; di baliknya bukan hanya kenikmatan rasa, tetapi juga kebijaksanaan hidup, semangat inovasi, dan kehangatan kemanusiaan orang Taiwan. Kemampuan budaya pasar malam untuk bertahan hingga kini dan melangkah ke dunia internasional adalah bukti terbaik dari kekuatan lunak Taiwan.
 
-Di tengah gelombang globalisasi, pasar malam membuat Taiwan tetap unik. Di tengah era perubahan yang cepat, pasar malam mengingatkan kita pada keindahan hidup yang perlahan. Di tengah dunia digital, pasar malang menyediakan kehangatan hubungan yang nyata. Inilah nilai berharga dari budaya pasar malam Taiwan — di laci kecil, kita dapat melihat jiwa dari sebuah pulau.
+Dalam gelombang globalisasi, pasar malam membuat Taiwan tetap unik. Di era yang berubah cepat, pasar malam mengingatkan orang akan indahnya hidup perlahan. Di dunia digital, pasar malam menyediakan kehangatan hubungan antarmanusia yang nyata. Inilah nilai berharga dari budaya pasar malam Taiwan—di dalam gerai-gerai kecil, kita dapat melihat jiwa sebuah pulau.
 
 ## Sumber Gambar
 
-- Hero: Kerumunan Pasar Malam Shilin, fotografi oleh Richy, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg), CC BY-SA 3.0。
+- Hero: Kerumunan orang di Pasar Malam Shilin, Fotografi oleh Richy, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg), CC BY-SA 3.0.
 
 ## Referensi
 
-- [Kantor Pusat Ekonomi - Aturan Pengelolaan Pasar Malam](https://www.moea.gov.tw/)
-- [Kementerian Luar Negeri - Laporan Khusus tentang Pariwisata ke Pasar Malam](https://nspp.mofa.gov.tw/nspp/news.php?unit=406&post=234073)
-- [Kementerian Pengangkutan dan Komunikasi - Panduan Pasar Malam Taiwan](https://www.taiwan.net.tw/)
-- [Sobat Kuliner - Ringkasan Lengkap Jam Operasional Pasar Malam di Seluruh Pulau](https://supertaste.tvbs.com.tw/pack/320927)
+- [Kantor Pusat Tengah Kementerian Ekonomi - Peraturan Manajemen Pasar Malam](https://www.moea.gov.tw/)
+- [Kementerian Luar Negeri - Laporan Khusus Menjelajahi Pasar Malam](https://nspp.mofa.gov.tw/nspp/news.php?unit=406&post=234073)
+- [Biro Pariwisata Kementerian Transportasi dan Komunikasi - Panduan Pasar Malam Taiwan](https://www.taiwan.net.tw/)
+- [Food Traveler - Ringkasan Jam Operasional Pasar Malam di Seluruh Taiwan](https://supertaste.tvbs.com.tw/pack/320927)
