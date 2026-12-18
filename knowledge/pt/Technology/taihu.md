@@ -1,6 +1,6 @@
 ---
-title: 'TAIHU: Primeiro busque os documentos históricos, depois responda às questões humanísticas de Taiwan'
-description: 'Em dezembro de 2026, uma equipe interuniversitária da Universidade Nacional de Taiwan lançou o TAIHU, permitindo que usuários usem linguagem cotidiana para explorar a história e a cultura de Taiwan. Ele integra 16 bases de dados humanísticos licenciados, realizando primeiro a busca em documentos originais e depois gerando respostas com citações parágrafo por parágrafo, garantindo que cada resposta remeta a uma fonte histórica. Como os registros de Taiwan estão dispersos em diferentes instituições com distintos critérios de acesso, o TAIHU abre um portal direto para perguntas.'
+title: 'Taihu: Primeiro busca em fontes históricas, depois responde a questões humanísticas sobre Taiwan'
+description: 'Em 9 de dezembro de 2026, uma equipe interuniversitária da Universidade Nacional de Taiwan apresentou o sistema Taihu. Liderado por Su-Ling Yeh, o projeto reuniu pesquisadores da Universidade Nacional de Taiwan, da Universidade Central das Filipinas e da Universidade Normal de Taiwan, após cerca de três anos de desenvolvimento. O sistema conecta dezesseis bases de dados humanísticos licenciados para utilizar a Geração Aumentada de Recuperação (RAG), buscando primeiro documentos originais para depois organizar respostas com fontes citadas e verificação frase a frase, garantindo que cada resposta possa ser rastreada até o material histórico. A equipe também planeja colaborar com o Museu Nacional de História de Taiwan para integrar tecnologias de geração de conhecimento ao Banco de Memória Cultural Nacional, com previsão de que a operação seja transferida para o Museu do Centenário da Universidade Nacional de Taiwan em 2028.'
 date: 2026-12-10
 category: 'Technology'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Inteligência Artificial',
     'Humanidades Digitais',
     'Pesquisa Histórica',
-    'Geração Aumentada de Recuperação (RAG)',
+    'Geração Aumentada de Recuperação',
     'Humanidades de Taiwan',
   ]
 subcategory: '人工智慧'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '涉及未來功能、資料庫擴充與 2028 年營運時使用「規劃」「預計」；涉及回答正確性時區分來源標示、查核功能與人文判讀。'
   whos_pushing_back: '研究者可能質疑對話介面會掩蓋史料脈絡，AI 使用者可能把引用誤認成正確保證。文章以原始資料回看、逐句查核、授權邊界與語意歧義回應這兩種疑慮。'
 translatedFrom: 'Technology/TAIHU.md'
-sourceCommitSha: '287b9b28ff'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:75c84e95bb4ba2b1'
 sourceBodyHash: 'sha256:080d3b2b10ae6772'
-translatedAt: '2026-12-11T10:11:27+08:00'
+translatedAt: '2026-12-18T14:37:43.950744+00:00'
 ---
 
 > **Resumo em 30 segundos:** O TAIHU é um sistema de exploração do conhecimento humanístico de Taiwan, desenvolvido por uma equipe interuniversitária da Universidade Nacional de Taiwan. Ele conecta documentos históricos dispersos em instituições de preservação a uma interface de diálogo, permitindo que os usuários façam perguntas em linguagem natural e recebam respostas organizadas pela tecnologia de Geração Aumentada de Recuperação (RAG). Cada parágrafo da resposta indica sua fonte, permitindo verificar se o conteúdo possui suporte documental. [^1] [^2]

@@ -1,14 +1,14 @@
 ---
-title: 'Pastéis de Nata: da ordem dos freires de Lisboa ao fenômeno de euforia coletiva em Taiwan'
-description: 'A “tormenta dos pastéis de nata” de 1998 não apenas definiu o comportamento de consumo “um-ninho” em Taiwan, mas forçou o KFC a se reinventar como uma “loja de pastéis de nata atrasada por causa do frango frito”.'
+title: "Tartes de Ovo: De um Mosteiro em Macau à Memória Coletiva da 'Febre' em Taiwan"
+description: 'Em 1989, o britânico Andrew fundou a Lord Stow''s Bakery na Ilha de Coloane, em Macau, aperfeiçoando a receita portuguesa que se tornaria a origem do boom das tartes de ovo portuguesas em Taiwan em 1998. Naquele ano, na Rua Dalian, em Taipei, as pessoas enfrentavam duas horas de fila sob o sol escaldante, e lojas de tartes de ovo surgiram como cogumelos por toda a ilha; contudo, em menos de um ano, centenas delas faliram, deixando para trás o termo "Efeito Tarte de Ovo". Antes de 1998, as tartes de ovo não constavam no menu do KFC em Taiwan, mas acabaram por ocupar esse nicho de mercado inesperadamente. Em 2024, Taiwan vive um novo entusiasmo com as tartes de camadas com padrão radial em formato de "florzinha".'
 date: 2026-06-01
 category: 'Food'
 tags:
   [
-    'pastel de nata',
-    'efeito pastel de nata',
+    'tarte de ovo',
+    'efeito tarte de ovo',
     'KFC',
-    'culinária de Taiwan',
+    'gastronomia de Taiwan',
     'psicologia do consumo',
   ]
 subcategory: '烘焙與甜點'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-23T22:11:58+08:00'
+translatedAt: '2026-12-18T13:25:13.037108+00:00'
 ---
 
 > **Resumo de 30 segundos:**

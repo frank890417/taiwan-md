@@ -1,16 +1,16 @@
 ---
-title: 'Justiça Territorial e Territórios Tradicionais dos Povos Indígenas de Taiwan'
-description: 'Explora o contexto histórico, o desenvolvimento legal, as controvérsias sobre a delimitação de territórios tradicionais e os resultados do trabalho da Comissão de Justiça de Transição dos Povos Indígenas de Taiwan'
+title: 'Justiça de Terra e Territórios Tradicionais dos Povos Indígenas de Taiwan'
+description: 'Os territórios tradicionais indígenas eram uma unidade composta por áreas agrícolas, zonas de caça e espaços sagrados. Durante o período do domínio japonês, os levantamentos de terras classificaram a maioria delas como propriedade estatal, e as migrações coletivas da década de 1930 forçaram as tribos a abandonar as suas terras ancestrais. Após a guerra, as reservas de montanha totalizavam cerca de 260 mil hectares, um valor muito inferior aos 1,8 milhão de hectares reivindicados pelos povos indígenas. Em 2016, a Presidência estabeleceu a Comissão de Justiça de Transição para os Assuntos Indígenas; em 2017, as regulamentações de delimitação geraram protestos por excluírem terras privadas. A exploração mineira da empresa Asia Cement no território tradicional do povo Taroko por mais de 40 anos continua sendo um ponto central na disputa pela justiça de terra.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
     'Povos Indígenas',
-    'Justiça Territorial',
+    'Justiça de Terra',
     'Territórios Tradicionais',
     'Justiça de Transição',
-    'Comissão de Justiça de Transição Indígena',
-    'Direitos Territoriais',
+    'Comissão de Justiça de Transição para os Assuntos Indígenas',
+    'Direitos à Terra',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣原住民族土地正義與傳統領域.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:28b04fa76413100e'
 sourceBodyHash: 'sha256:4f732aefea1fd604'
-translatedAt: '2026-11-06T14:36:50.345237+00:00'
+translatedAt: '2026-12-18T13:11:04.693220+00:00'
 ---
 
 # Justiça Territorial e Territórios Tradicionais dos Povos Indígenas de Taiwan
