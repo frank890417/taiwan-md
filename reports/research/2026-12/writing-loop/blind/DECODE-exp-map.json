@@ -1,0 +1,90 @@
+{
+  "T2": {
+    "2S830": {
+      "process": "P0",
+      "file": "T2/P0/draft.md"
+    },
+    "2M309": {
+      "process": "P1",
+      "file": "T2/P1/draft.md"
+    },
+    "2Q664": {
+      "process": "P2",
+      "file": "T2/P2/round-1.md"
+    },
+    "2J910": {
+      "process": "P3b",
+      "file": "T2/P3b/draft.md"
+    },
+    "2Z286": {
+      "process": "P3c",
+      "file": "T2/P3c/draft.md"
+    }
+  },
+  "T4": {
+    "4I275": {
+      "process": "P0",
+      "file": "T4/P0/draft.md"
+    },
+    "4W930": {
+      "process": "P1",
+      "file": "T4/P1/draft.md"
+    },
+    "4R191": {
+      "process": "P2",
+      "file": "T4/P2/round-1.md"
+    },
+    "4J383": {
+      "process": "P3b",
+      "file": "T4/P3b/draft.md"
+    },
+    "4Q192": {
+      "process": "P3c",
+      "file": "T4/P3c/draft.md"
+    }
+  },
+  "T3": {
+    "3A162": {
+      "process": "P0",
+      "file": "T3/P0/draft.md"
+    },
+    "3H425": {
+      "process": "P1",
+      "file": "T3/P1/draft.md"
+    },
+    "3G912": {
+      "process": "P2",
+      "file": "T3/P2/round-1.md"
+    },
+    "3X305": {
+      "process": "P3b",
+      "file": "T3/P3b/draft.md"
+    },
+    "3K935": {
+      "process": "P3c",
+      "file": "T3/P3c/draft.md"
+    }
+  },
+  "T1": {
+    "1B509": {
+      "process": "P0",
+      "file": "T1/P0/draft.md"
+    },
+    "1B665": {
+      "process": "P1",
+      "file": "T1/P1/draft.md"
+    },
+    "1D955": {
+      "process": "P2",
+      "file": "T1/P2/round-1.md"
+    },
+    "1S376": {
+      "process": "P3b",
+      "file": "T1/P3b/draft.md"
+    },
+    "1E887": {
+      "process": "P3c",
+      "file": "T1/P3c/draft.md"
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "draft": "4J383",
+  "start": "2026-12-19 02:07:42",
+  "end": "2026-12-19 02:13:42",
+  "items": [
+    {
+      "n": 1,
+      "class": "歸屬",
+      "sentence": "預報員曾昭誠說，這可能超過台北站 12 月的最高紀錄，也就是 1934 年 12 月 22 日的 31.5 度[^1]。",
+      "verdict": "符合",
+      "source": "02-focustaiwan-taipei-december-heat.txt",
+      "evidence": "CWA forecaster Tseng Chao-cheng (曾昭誠) said mostly sunny skies would bring summer-like weather to Taipei on Sunday, with temperatures likely to surpass the Taipei weather station's December record of 31.5 degrees, set on Dec. 22, 1934.",
+      "note": "人名、身份、紀錄值與日期都對。"
+    },
+    {
+      "n": 2,
+      "class": "歸屬",
+      "sentence": "12 月 7 日台北熱到 31.1 度那天，預報員賴欣國把這波異常溫暖歸給兩件事：聖嬰，加上比平常更強的太平洋副熱帶高壓[^2]。",
+      "verdict": "符合",
+      "source": "03-focustaiwan-taipei-dec7-temp.txt",
+      "evidence": "Lai attributed the unusually warm weather to the combined impact of El Niño and a stronger-than-normal Pacific subtropical high, which have continued to bring warm air over Taiwan.",
+      "note": "歸因的兩個因素與說話者都對。"
+    },
+    {
+      "n": 3,
+      "class": "歸屬",
+      "sentence": "11 月 26 日的冬季展望記者會上，氣象署預報中心主任黃椿喜說，今年海溫上升得格外快，以三個月平均來看，強度已經超過 1982 至 1983 年、1997 至 1998 年和 2015 至 2016 年那三次強聖嬰[^13]。",
+      "verdict": "符合",
+      "source": "15-tnl-strongest-elnino-76-years.txt",
+      "evidence": "在氣象署11月26日的冬季展望記者會上，氣象預報中心主任黃椿喜指出，以3個月平均來看，今年海溫上升格外迅速，強度已超越1982至1983年、1997至1998年及2015至2016年三次強聖嬰事件。",
+      "note": "場合、日期、職稱、三次聖嬰年份都對。"
+    },
+    {
+      "n": 4,
+      "class": "歸屬",
+      "sentence": "陳昭銘等人 2002 年發表在《大氣科學》的論文，早就在 1997/98 年那次聖嬰身上看過同一套機制：聖嬰成熟後，在台灣東南側的熱帶洋面激發出強烈的反氣旋，一路持續整個 1998 年，讓暖空氣更容易進來、冷空氣更難下來，台灣 1998 年因此全年偏暖[^15]。",
+      "verdict": "符合",
+      "source": "30-airiti-1998-taiwan-climate-elnino-paper-abstract.txt",
+      "evidence": "激發低層環流於台灣東南側熱帶洋面形成強烈反氣旋距平，此反氣旋距平搭配南海暖SST距平-熱帶西太平洋冷SST距平持續存在於整個1998年，並經由其西側環流系統影響台灣地區風場，造成暖平流增強或冷平流減弱效應，形成台灣地區1998年全年偏暖現象。",
+      "note": "作者、期刊、年份與機制都對；原文是「暖平流增強或冷平流減弱」，稿子寫成兩者並列，「同一套機制」是稿子拿來類比今年的說法。"
+    },
+    {
+      "n": 5,
+      "class": "歸屬",
+      "sentence": "台灣整合防災工程技術顧問公司總監賈新興統計，那個整體偏暖的冬天，期間仍有 5 波冷氣團和 3 波寒流[^13]。",
+      "verdict": "符合",
+      "source": "15-tnl-strongest-elnino-76-years.txt",
+      "evidence": "台灣整合防災工程技術顧問公司總監賈新興舉例，2015至2016年強聖嬰年冬季整體雖偏暖，期間仍出現5波冷氣團及3波寒流",
+      "note": "身份與數字都對；原文動詞是「舉例」，稿子寫「統計」，意思沒有轉向。"
+    },
+    {
+      "n": 6,
+      "class": "歸屬",
+      "sentence": "大樹區產銷班 24 班班長黃慶順說，他種荔枝 30 幾年沒遇過這樣，「玉荷包還稍微有開花，黑葉荔枝完全沒開花」[^10]。",
+      "verdict": "符合",
+      "source": "16-pts-2019-warmest-winter-lychee.txt",
+      "evidence": "高雄大樹區產銷班24班班長 黃慶順說：「以我種荔枝種30幾年沒有像今年這樣，玉荷包還稍微有開花，黑葉荔枝完全沒開花",
+      "note": "職稱與種植年資都對。"
+    },
+    {
+      "n": 7,
+      "class": "歸屬",
+      "sentence": "台中市農業觀光產業發展協會理事長羅進玉說，溫帶果樹需要低溫的深層休眠，「這一波寒流來講的話，對梨山人是很好的」[^20]。",
+      "verdict": "符合",
+      "source": "18-pts-2020-cold-snap-lychee-bloom.txt",
+      "evidence": "台中市農業觀光產業發展協會理事長羅進玉說：「溫帶果樹需要休眠、需要深層的休眠，它低溫的休眠，這一波寒流來講的話，對梨山人是很好的。」",
+      "note": "職稱跟所引的 2020 年公視稿一致（2019 年 4 月那篇公視稿寫成「農業觀光發展協會」，少了「產業」兩字）。"
+    },
+    {
+      "n": 8,
+      "class": "歸屬",
+      "sentence": "2017 年 2 月寒流又來，時任漁業署署長陳添壽說，最擔心的是嘉義、台南、高雄的虱目魚，養殖魚最怕 10 度以下持續兩、三天，虱目魚很怕冷，會凍昏、凍死[^11]。",
+      "verdict": "符合",
+      "source": "32-cna-2017-milkfish-cold-harvest.txt",
+      "evidence": "農委會漁業署署長陳添壽表示，最擔心嘉義、台南跟高雄的虱目魚，若連續2、3天以上在10度以下低溫，會傳寒害",
+      "note": "身份與發言內容都對；原文是「2、3 天以上」，稿子略去「以上」，無大礙。"
+    },
+    {
+      "n": 9,
+      "class": "歸屬",
+      "sentence": "業者蔡義柏卻認為，價格創新高最主要的原因還是光電，很多漁民寧可把魚塭轉作光電[^23]。",
+      "verdict": "符合",
+      "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt",
+      "evidence": "事實上，今年烏魚價格創新高，蔡義柏認為，最主要的原因還是跟光電有關。",
+      "note": "主張的歸屬正確。"
+    },
+    {
+      "n": 10,
+      "class": "歸屬",
+      "sentence": "他也因為烏魚結識了水產試驗所的黃朝盛博士，情誼長達 30 年，黃朝盛退休後由副研究員張致銜接手，繼續提供烏魚漁海況速報[^21]。",
+      "verdict": "符合",
+      "source": "22-tfri-mullet-fishery-xingda-harbor.txt",
+      "evidence": "吳船長與黃博士兩人因為烏魚結識，這份益師亦友的情誼長達 30 年。在黃博士退休後，由張致銜副研究員接續這項研究工作，持續提供烏魚漁海況速報服務",
+      "note": "兩人的頭銜、交棒關係與 30 年都對。"
+    },
+    {
+      "n": 11,
+      "class": "引語",
+      "sentence": "黃椿喜解釋，太平洋這一帶變成下沉區，南海到菲律賓會持續有反旋式環流：「反旋式的環流會造成第一個影響是東北季風稍微偏弱，另外一個是南邊來的水氣可能增多」[^6]。",
+      "verdict": "符合",
+      "source": "01-pts-cwa-elnino-warm-winter.txt",
+      "evidence": "氣象署預報中心主任黃椿喜指出，「太平洋這裡變成是一個下沉的區域，所以在南海一直到菲律賓這裡，在未來會還是持續會有一個反旋式的環流，反旋式的環流會造成第一個影響是東北季風稍微偏弱，另外一個是南邊來的水氣可能增多。」",
+      "note": "引號內逐字；前半句的轉述也忠於原話。"
+    },
+    {
+      "n": 12,
+      "class": "引語",
+      "sentence": "WMO 秘書長紹羅在 12 月 3 日說：「這是自1950年有現代資料以來最強的聖嬰」[^13]。",
+      "verdict": "符合",
+      "source": "15-tnl-strongest-elnino-76-years.txt",
+      "evidence": "WMO秘書長席列斯特・紹羅（Celeste Saulo）表示：「這是自1950年有現代資料以來最強的聖嬰。」",
+      "note": "與關鍵評論網的中譯逐字相同；WMO 12 月 3 日的新聞稿（05）裡也有這段話（簡中原句：「它是自1950年现代数据集建立以来最强的一次厄尔尼诺」），日期跟說話者都對。"
+    },
+    {
+      "n": 13,
+      "class": "引語",
+      "sentence": "大樹區產銷班 24 班班長黃慶順說，他種荔枝 30 幾年沒遇過這樣，「玉荷包還稍微有開花，黑葉荔枝完全沒開花」[^10]。",
+      "verdict": "符合",
+      "source": "16-pts-2019-warmest-winter-lychee.txt",
+      "evidence": "玉荷包還稍微有開花，黑葉荔枝完全沒開花",
+      "note": "逐字。"
+    },
+    {
+      "n": 14,
+      "class": "引語",
+      "sentence": "梨農朱水得種梨二、三十年，「第一次遇到沒開花的」，農藥行「什麼帳都不讓我們欠」，損失超過百萬元[^19]。",
+      "verdict": "符合",
+      "source": "17-pts-2019-lishan-pear-no-bloom.txt",
+      "evidence": "梨山梨農 朱水得表示，「（種梨子)二、三十年了，第一次遇到沒開花的，看政府能不能夠補助，農藥行啦，什麼帳都不讓我們欠，損失超過百萬(元)。」",
+      "note": "兩段引語都逐字，損失金額也對。"
+    },
+    {
+      "n": 15,
+      "class": "引語",
+      "sentence": "大樹的玉荷包農何秋招說：「今年比較冷，比較有冷就比較容易開花，不冷就不會開花」[^20]。",
+      "verdict": "符合",
+      "source": "18-pts-2020-cold-snap-lychee-bloom.txt",
+      "evidence": "高雄大樹玉荷包農何秋招表示，「去年是沒有量，今年量比較多，今年比較冷，比較有冷就比較容易開花，不冷就不會開花。」",
+      "note": "逐字（只截後半句）。"
+    },
+    {
+      "n": 16,
+      "class": "引語",
+      "sentence": "退休教師鄭滿俊在《烏魚》一書裡寫：「千百年來，烏魚幾乎從未遲到」[^21]。",
+      "verdict": "符合",
+      "source": "22-tfri-mullet-fishery-xingda-harbor.txt",
+      "evidence": "鄭滿俊老師於《烏魚》一書中提到「烏魚無疑是臺灣海域最具傳奇性的魚類，千百年來，烏魚幾乎從未遲到，",
+      "note": "引語取自原句中段，逐字；書名、作者身份都對。"
+    },
+    {
+      "n": 17,
+      "class": "引語",
+      "sentence": "漁民林登祥說：「抓烏魚就是要靠運氣，有時候出海去碰到就會有，如果沒遇到就沒了」[^22]。",
+      "verdict": "符合",
+      "source": "19-pts-2022-mullet-cold-surge-yunlin.txt",
+      "evidence": "雲林口湖漁民林登祥表示，「有啊，最好的有抓到幾百尾的。抓烏魚就是要靠運氣，有時候出海去碰到就會有，如果沒遇到就沒了，也是要有賺錢的運氣。」",
+      "note": "逐字。"
+    },
+    {
+      "n": 18,
+      "class": "引語",
+      "sentence": "公視 11 月 26 日的報導裡，北部民眾早就抱怨天氣忽冷忽熱，「好難穿衣服」[^6]。",
+      "verdict": "符合",
+      "source": "01-pts-cwa-elnino-warm-winter.txt",
+      "evidence": "近幾週天氣忽冷忽熱，不少民眾直言「好難穿衣服」。",
+      "note": "引語逐字；原文寫「不少民眾」，「北部」是從同段北部天氣的描述推出來的，不算轉向。"
+    },
+    {
+      "n": 19,
+      "class": "數字",
+      "sentence": "那個數字已經在第一名的位置上待了九十二年[^1]。",
+      "verdict": "推算正確",
+      "source": "02-focustaiwan-taipei-december-heat.txt",
+      "evidence": "December record of 31.5 degrees, set on Dec. 22, 1934.",
+      "note": "2026 − 1934 = 92 年。"
+    },
+    {
+      "n": 20,
+      "class": "數字",
+      "sentence": "同幾天，全台有 9 個氣象署的署屬測站創下 12 月最高溫紀錄，嘉義到了 33 度，連馬祖都有 27.5 度，比舊紀錄高了 1.7 度[^3][^2]。",
+      "verdict": "推算正確",
+      "source": "03-focustaiwan-taipei-dec7-temp.txt",
+      "evidence": "Matsu reached 27.5 degrees, breaking its previous December record of 25.8 degrees.",
+      "note": "27.5 − 25.8 = 1.7 度；9 個署屬站（06）、嘉義 33 度（03）也都對。"
+    },
+    {
+      "n": 21,
+      "class": "數字",
+      "sentence": "可是那一年秋天的 ONI 只有 0.82，不到今年的三分之一[^7]。",
+      "verdict": "推算正確",
+      "source": "12-noaa-cpc-oni-data-table.txt",
+      "evidence": " SON 2018 27.53 0.82 ／ SON 2026 29.44 2.73",
+      "note": "2.73 ÷ 3 = 0.91 > 0.82（用氣象署的 2.7 算是 0.90，結論一樣）。"
+    },
+    {
+      "n": 22,
+      "class": "數字",
+      "sentence": "2015/16 那個冬天，聖嬰強得多，秋天的 ONI 是 2.28，2015 年 12 月屏東佳冬的月均溫 22.2 度，比前兩年同期高了 3 度以上，高雄區農業改良場形容北方的冷空氣遲遲不來[^7][^17]。",
+      "verdict": "符合",
+      "source": "21-kdais-2016-warm-winter-fruit-trees.txt",
+      "evidence": "去(104)年 12 月平均氣溫為 22.2 度，相較於 103 年或 102 年同期的 19.2 和 18.6 度，高出了 3 度以上，北方的冷空氣遲遲不來",
+      "note": "22.2、「3 度以上」都照原文；ONI 2.28 也與 NOAA 表（SON 2015）相符。"
+    },
+    {
+      "n": 23,
+      "class": "數字",
+      "sentence": "那個冬天平均 19.4 度，比氣候值暖，寒流卻還是影響了 6 天，強烈大陸冷氣團 15 天，跟 1991 到 2020 年平均的 6.9 天、14.1 天相去不遠[^8]。",
+      "verdict": "符合",
+      "source": "29-cwa-annual-climate-report-2024.txt",
+      "evidence": "冬季大陸冷氣團、強烈大陸冷氣團與寒流影響臺灣日數分別為 26.3 日、14.1 日及 6.9 日……2023/2024 年冬季受強烈大陸冷氣團影響日數為 15 日，略多於氣候值；受大陸冷氣團影響日數為 25 日，寒流影響日數為 6 日",
+      "note": "19.4、6、15、6.9、14.1 都對，對應關係也沒有錯置。"
+    },
+    {
+      "n": 24,
+      "class": "數字",
+      "sentence": "那一次寒害，全台農林漁牧和民間設施的損失估計 42 億 3086 萬元，是 1999 年以來寒害類事件最高[^9]。其中將近 32.6 億元是漁產，佔 77%，受害的主要是虱目魚、石斑、吳郭魚、文蛤和鱸魚[^9]。",
+      "verdict": "符合",
+      "source": "23-ncdr-2016-january-cold-wave-analysis.txt",
+      "evidence": "本次寒害全臺農林漁牧業產物及民間設施估計損失總計 42 億 3086 萬元，為 1999 年以來寒害/低溫類事件類最高額損失。其中漁產損失估計近 32.6 億元（佔所有損失之 77.0%",
+      "note": "金額、比例、魚種都對。"
+    },
+    {
+      "n": 25,
+      "class": "數字",
+      "sentence": "高雄茄萣的吳聯明 13 歲就跟著父親和哥哥出海學捕烏魚，到 2023 年他 75 歲，捕烏資歷超過 60 年[^21]。",
+      "verdict": "推算正確",
+      "source": "22-tfri-mullet-fishery-xingda-harbor.txt",
+      "evidence": "今年已經 75 歲的吳船長，捕烏魚資歷已經超過 60 年",
+      "note": "原文刊在 2023 年 12 月，「今年 75 歲」換算成 2023 年 75 歲；75 − 13 = 62 年，與「超過 60 年」相符。"
+    },
+    {
+      "n": 26,
+      "class": "數字",
+      "sentence": "熱過之後，預報裡的冷很快就接上來：12 月 8 日的預報說，隔天起東北風系統會把降溫和雨帶到北部與東部，12 月 14 日起那一週，北部和宜蘭預報的高溫只剩 20 到 22 度，低溫 16 度左右[^4]。",
+      "verdict": "推算正確",
+      "source": "08-focustaiwan-taipei-four-days-record.txt",
+      "evidence": "Next week, temperatures will remain on the cool side, with highs of 20-22 and lows of around 16 degrees forecast for northern Taiwan and Yilan.",
+      "note": "原文只寫 \"next week\"；2026-12-08 是週二，下週一是 12 月 14 日，換算正確；20 到 22 度和 16 度照原文。"
+    },
+    {
+      "n": 27,
+      "class": "場景",
+      "sentence": "2026 年 12 月 5 日星期六，中央社發了一張照片：台北中正紀念堂裡，一名男子撐著傘，正在拍衛兵交接，圖說形容那天的天氣像夏天[^1]。",
+      "verdict": "符合",
+      "source": "02-focustaiwan-taipei-december-heat.txt",
+      "evidence": "A man photographs the changing of the guards at Chiang Kai-shek Memorial Hall while holding an umbrella amid summer-like weather in Taipei on Saturday. CNA photo Dec. 5, 2026",
+      "note": "人、地點、動作、日期都對（2026-12-05 確為週六）。"
+    },
+    {
+      "n": 28,
+      "class": "場景",
+      "sentence": "12 月 7 日下午兩點左右，台北站測到 31.1 度，是台北站 12 月的第三高溫，前兩名仍是 1934 年的 31.5 度和 1920 年 12 月 4 日的 31.2 度[^2]。",
+      "verdict": "符合",
+      "source": "03-focustaiwan-taipei-dec7-temp.txt",
+      "evidence": "31.1 degrees at around 2 p.m. Monday ... the third-highest temperature ever recorded at the Taipei station in December, behind 31.5 degrees on Dec. 22, 1934, and 31.2 degrees on Dec. 4, 1920",
+      "note": "時刻、溫度、名次與前兩名都對。"
+    },
+    {
+      "n": 29,
+      "class": "場景",
+      "sentence": "2019 年 3 月初，高雄大樹的荔枝園裡，農民隨手一指都是沒開花的玉荷包樹，往年這個時候，樹上應該開滿了花[^10]。",
+      "verdict": "符合",
+      "source": "16-pts-2019-warmest-winter-lychee.txt",
+      "evidence": "來到田裡，農民隨意一指，都能看到沒開花的玉荷包樹，往年這時候，玉荷包樹應該開滿花",
+      "note": "「3 月初」是照報導發布日（2019/3/4）寫的，場景描述跟原文一樣。"
+    },
+    {
+      "n": 30,
+      "class": "場景",
+      "sentence": "2020 年 2 月 1 日清晨，有民眾在梨山記錄到零下 6 度，當地的蔬果都結了冰[^20]。",
+      "verdict": "符合",
+      "source": "18-pts-2020-cold-snap-lychee-bloom.txt",
+      "evidence": "民眾紀錄到1號清晨，台中梨山地區只有零下6度的狀況。全台冷到有感，當地種植的蔬果都結冰",
+      "note": "「1號」配合報導日（2020/2/1）換成 2 月 1 日，換算正確。"
+    },
+    {
+      "n": 31,
+      "class": "場景",
+      "sentence": "台中大雪山林道上，一輛上山賞雪的車墜落山谷，2 人死亡[^9]。",
+      "verdict": "符合",
+      "source": "23-ncdr-2016-january-cold-wave-analysis.txt",
+      "evidence": "臺中市大雪山林道發生一輛賞雪車輛墜落山谷，造成 2 人死亡的憾事。",
+      "note": "地點、事件、死亡人數都對。"
+    },
+    {
+      "n": 32,
+      "class": "場景",
+      "sentence": "2022 年 12 月 28 日，南台灣最後一組巾著網捕烏船隊聯春滿號捕到約 1 萬 4 千尾烏魚，豎著一面國旗開回興達港卸魚[^21]。",
+      "verdict": "符合",
+      "source": "22-tfri-mullet-fishery-xingda-harbor.txt",
+      "evidence": "去 (2022) 年 12 月 28 日，聯春滿船隊捕烏魚大豐收，捕獲約 1 萬 4 千尾烏魚，氣勢洋洋地豎立一面國旗返回興達港卸魚",
+      "note": "日期、尾數、豎國旗返港都對；「南台灣最後一組」見圖 2 說明。"
+    },
+    {
+      "n": 33,
+      "class": "最高級",
+      "sentence": "破的是另一項紀錄：台北站從 12 月 5 日到 8 日連續四天都在 30 度以上，這在 12 月是有紀錄以來第一次[^3][^4]。",
+      "verdict": "符合",
+      "source": "08-focustaiwan-taipei-four-days-record.txt",
+      "evidence": "The snap of hot weather marked the first time on record temperatures in Taipei exceeded 30 degrees on four consecutive days in December, the CWA said.",
+      "note": "「有紀錄以來第一次」有原文；經濟日報（06）也寫「刷新紀錄」。"
+    },
+    {
+      "n": 34,
+      "class": "最高級",
+      "sentence": "聖嬰的強度卻預告不了台灣冬天的結局：秋天 ONI 只有 0.82 的 2018/19 是有紀錄以來最暖的冬天，ONI 2.28 的 2015/16 卻在 2016 年 1 月冷出 44 年來最低溫，造成 42 億元損失[^7][^8][^9]。",
+      "verdict": "不符",
+      "source": "29-cwa-annual-climate-report-2024.txt",
+      "evidence": "尤其是 2018/2019 冬季平均氣溫 20.5 度，較氣候值高出 1.8 度，是冬季最暖的一年。",
+      "note": "年報只說「冬季最暖的一年」，統計範圍是 1950/51 年起的 11 個平地站序列（圖 2.1.2）；公視（16）寫的是「72 年來最暖冬」。稿子寫成「有紀錄以來」，範圍說大了（台北站紀錄可追到 1920、1934 年）。表格 2018/19 那一列同樣寫「有紀錄以來最暖」；正文第二節的寫法「冬季最暖的一年」則沒有問題。"
+    },
+    {
+      "n": 35,
+      "class": "最高級",
+      "sentence": "海拔只有 600 公尺的竹子湖下了雪，新竹站設站以來第一次下霰，台北站和嘉義站第一次觀測到冰珠[^9]。",
+      "verdict": "符合",
+      "source": "23-ncdr-2016-january-cold-wave-analysis.txt",
+      "evidence": "竹子湖（海拔僅 600 公尺）等處的測站皆有降雪觀測紀錄，新竹站則是設站以來第一次下霰……而臺北站和嘉義站首次觀測到冰珠",
+      "note": "兩個「第一次」都有原文。"
+    },
+    {
+      "n": 36,
+      "class": "最高級",
+      "sentence": "今年秋天全台降雨日數只有 24 天，是 1951 年以來同期最少，雨量只有氣候平均的六成[^13]。",
+      "verdict": "符合",
+      "source": "15-tnl-strongest-elnino-76-years.txt",
+      "evidence": "今年9月至11月全台降雨日數僅24天，創下1951年有紀錄以來同期新低；秋季總雨量約325.8毫米，僅達氣候平均值的6成。",
+      "note": "範圍詞「1951 年以來」與原文一致。"
+    },
+    {
+      "n": 37,
+      "class": "因果",
+      "sentence": "反旋式環流是順時針轉的高壓，它把西南風加強，把熱帶的暖濕空氣往台灣送[^13]。",
+      "verdict": "符合",
+      "source": "15-tnl-strongest-elnino-76-years.txt",
+      "evidence": "聖嬰發展年的秋季至隔年春季，南海至菲律賓海一帶可能出現比常年更強的反氣旋（順時針旋轉的高壓）環流，進而增強西南風，將暖濕的熱帶空氣帶往台灣。",
+      "note": "因果鏈與原文一致；原文是「可能出現」的氣候統計說法，稿子寫成一般機制，方向沒變。"
+    },
+    {
+      "n": 38,
+      "class": "因果",
+      "sentence": "到了 4 月輪到梨山，暖冬再加上雨水不足，原本這個季節該開滿花的梨樹，滿園連花苞都沒有，有的只開兩三朵小花，連綠芽也凋萎了[^19]。",
+      "verdict": "符合",
+      "source": "17-pts-2019-lishan-pear-no-bloom.txt",
+      "evidence": "主要是受到去年入冬以來，平均溫度偏高加上雨水不足，不利果樹休眠，導致開花率創新低。",
+      "note": "原因（偏暖加上缺雨）與結果都是原文的說法。"
+    },
+    {
+      "n": 39,
+      "class": "因果",
+      "sentence": "這一次，養殖業者記取 2016 年 1 月的慘重損失，先搭防風棚、加溫水、加深池水，也有人提早把大尾的虱目魚撈起來收成[^11]。",
+      "verdict": "符合",
+      "source": "32-cna-2017-milkfish-cold-harvest.txt",
+      "evidence": "養殖業者有鑑於去（2016）年1月霸王級寒流襲台，造成養殖業慘烈損失，也已積極施作防風棚、加溫水、增加池水深度等防寒措施，並有部份業者已先將大尾的虱目魚撈起收成。",
+      "note": "「記取前次損失→先做防寒」的因果，原文用「有鑑於」直接寫出來。"
+    },
+    {
+      "n": 40,
+      "class": "因果",
+      "sentence": "今年的東北季風被聖嬰削弱了幾分[^6]，冷什麼時候到、待多久，台灣得比烏魚早一步知道。",
+      "verdict": "符合",
+      "source": "01-pts-cwa-elnino-warm-winter.txt",
+      "evidence": "太平洋這裡變成是一個下沉的區域，所以在南海一直到菲律賓這裡，在未來會還是持續會有一個反旋式的環流，反旋式的環流會造成第一個影響是東北季風稍微偏弱",
+      "note": "因果方向跟黃椿喜講的一致；不過原文是 11 月 26 日的預估（「未來會」「稍微偏弱」），稿子寫成已經發生，語氣略強。"
+    }
+  ],
+  "summary": {
+    "符合": 34,
+    "不符": 1,
+    "無出處": 0,
+    "推算正確": 5,
+    "推算錯誤": 0
+  }
+}

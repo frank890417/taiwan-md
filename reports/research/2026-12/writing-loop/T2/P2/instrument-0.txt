@@ -1,0 +1,5 @@
+{"draft": "/Users/cheyuwu/Projects/taiwan-md/.claude/worktrees/term-og-research-cff3e8/reports/research/2026-12/writing-loop/T2/P2/round-0.md", "cjk": 3831, "atoms": 114, "by_kind": {"year": 14, "num": 69, "quote": 31}, "by_status": {"ok": 110, "unsourced": 4}, "gap_rate": 0.0351}
+  [unsourced] num '十五位' ← ## 十五位律師,用手抄的卷宗
+  [unsourced] num '九天' ← ## 第一法庭,逐字見報的九天
+  [unsourced] num '二十週' ← 李筱峰在事件二十週年時寫,十減五在數學上等於五,可是用高壓除掉十個異議者裡的五個,剩下的不一定只有五個
+  [unsourced] num '四十二年' ← 從那句不敢講的話到這紙撤銷,隔了四十二年

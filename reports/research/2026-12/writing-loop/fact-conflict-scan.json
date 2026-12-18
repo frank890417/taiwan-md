@@ -1,0 +1,524 @@
+{
+  "summary": {
+    "files_scanned": 1455,
+    "titles_with_2to4_cjk_subject": 821,
+    "strong_lexicon_size": 354,
+    "bootstrap_lexicon_size": 231,
+    "triples_total": 682,
+    "triples_by_kind_attr": {
+      "narrative/birth": 222,
+      "narrative/death": 21,
+      "paren/birth": 260,
+      "paren/death": 179
+    },
+    "triples_by_name_method": {
+      "bounded": 416,
+      "lexicon": 4,
+      "surname3": 19,
+      "title_subject": 243
+    },
+    "paren_drops": {
+      "long_run_no_lexicon": 93,
+      "no_cjk_before_paren": 7,
+      "run_too_short": 11,
+      "stop_suffix": 14,
+      "translit_dot": 11
+    },
+    "name_attr_keys": 513,
+    "name_attr_keys_in_2plus_files": 37,
+    "name_attr_keys_in_2plus_files_agreeing": 31,
+    "multi_file_keys": [
+      "創業期/birth",
+      "創業期/death",
+      "吳哲宇/birth",
+      "巴克禮/birth",
+      "巴克禮/death",
+      "張照堂/birth",
+      "張照堂/death",
+      "後藤新平/birth",
+      "後藤新平/death",
+      "擴張期/birth",
+      "擴張期/death",
+      "施琅/birth",
+      "施琅/death",
+      "早期/birth",
+      "早期/death",
+      "楊傳廣/birth",
+      "楊逵/birth",
+      "楊逵/death",
+      "殷海光/birth",
+      "殷海光/death",
+      "王福瑞/birth",
+      "白先勇/birth",
+      "許家維/birth",
+      "賴和/birth",
+      "賴和/death",
+      "轉型期/birth",
+      "鄭愁予/birth",
+      "鍾肇政/death",
+      "陸森寶/birth",
+      "陸森寶/death",
+      "馬雅各/birth",
+      "馬雅各/death",
+      "黃土水/birth",
+      "黃塗山/birth",
+      "黃聲遠/birth",
+      "齊柏林/birth",
+      "齊柏林/death"
+    ],
+    "candidate_conflicts": 6,
+    "name_attr_keys_with_intra_file_conflict": 1,
+    "sample_size": 6,
+    "sample_seed": 20261219,
+    "sample_ids": ["C001", "C002", "C003", "C004", "C005", "C006"],
+    "loose_probe": {
+      "known_names": 430,
+      "window": 25,
+      "extra_triples": 70,
+      "name_attr_keys_in_2plus_files": 62,
+      "new_candidate_conflicts": 4,
+      "sample_size": 4,
+      "sample_ids": ["L001", "L002", "L003", "L004"]
+    },
+    "url_concentration": {
+      "footnote_definitions": 23227,
+      "footnote_definitions_with_url": 22868,
+      "distinct_urls": 20275,
+      "url_incidences": 23417,
+      "top10pct_k": 2028,
+      "top10pct_min_count": 1,
+      "top10pct_covered_footnotes": 5101,
+      "top10pct_coverage": 0.2231,
+      "urls_cited_once": 18278,
+      "urls_in_2plus_footnotes": 1997,
+      "footnotes_citing_repeated_url": 5070,
+      "urls_in_2plus_articles": 1056,
+      "footnotes_citing_cross_article_url": 2734,
+      "cross_article_coverage": 0.1196,
+      "reads_saved_if_each_url_read_once": 3142,
+      "reads_saved_cross_article_only": 1370,
+      "top20": [
+        {
+          "url": "cec.gov.tw",
+          "footnotes": 18,
+          "articles": 6
+        },
+        {
+          "url": "cip.gov.tw",
+          "footnotes": 16,
+          "articles": 9
+        },
+        {
+          "url": "twnelclub.ning.com/profiles/blogs/70",
+          "footnotes": 16,
+          "articles": 2
+        },
+        {
+          "url": "twreporter.org/a/after-covid-19-fading-taiwan-flavor-roadside-banquet-culture",
+          "footnotes": 15,
+          "articles": 3
+        },
+        {
+          "url": "en.wikipedia.org/wiki/Ang_Lee",
+          "footnotes": 14,
+          "articles": 1
+        },
+        {
+          "url": "twreporter.org",
+          "footnotes": 14,
+          "articles": 11
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/台灣鄉土文學論戰",
+          "footnotes": 14,
+          "articles": 3
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/霧社事件",
+          "footnotes": 14,
+          "articles": 3
+        },
+        {
+          "url": "mohw.gov.tw/dl-98589-4782a345-f250-4d14-8b78-c550439eb29e.html",
+          "footnotes": 13,
+          "articles": 13
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/孫燕姿",
+          "footnotes": 13,
+          "articles": 1
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/李安",
+          "footnotes": 13,
+          "articles": 2
+        },
+        {
+          "url": "web.cec.gov.tw",
+          "footnotes": 12,
+          "articles": 7
+        },
+        {
+          "url": "twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan",
+          "footnotes": 11,
+          "articles": 1
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/十大建設",
+          "footnotes": 11,
+          "articles": 4
+        },
+        {
+          "url": "bnext.com.tw",
+          "footnotes": 10,
+          "articles": 6
+        },
+        {
+          "url": "law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010",
+          "footnotes": 10,
+          "articles": 10
+        },
+        {
+          "url": "tdri.org.tw/about",
+          "footnotes": 10,
+          "articles": 1
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/張忠謀",
+          "footnotes": 10,
+          "articles": 2
+        },
+        {
+          "url": "zh.wikipedia.org/wiki/施振榮",
+          "footnotes": 10,
+          "articles": 2
+        },
+        {
+          "url": "hakka.gov.tw",
+          "footnotes": 9,
+          "articles": 7
+        }
+      ]
+    },
+    "review": {
+      "reviewer": "人工逐條（2026-12-19），兩篇對應行皆打開讀上下文",
+      "main": {
+        "reviewed": 6,
+        "真矛盾": 0,
+        "抽取錯": 6,
+        "合理雙說": 0,
+        "precision": 0.0
+      },
+      "loose": {
+        "reviewed": 4,
+        "真矛盾": 1,
+        "抽取錯": 3,
+        "合理雙說": 0,
+        "precision": 0.25
+      }
+    }
+  },
+  "candidates": [
+    {
+      "name": "創業期",
+      "attr": "birth",
+      "values": [1954, 1962],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/Economy/台灣企業：台塑集團.md",
+          "line": 74,
+          "value": 1954,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "創業期(1954-1970)",
+          "raw": "**創業期（1954-1970）**："
+        },
+        {
+          "file": "knowledge/Economy/台灣企業：國泰金控.md",
+          "line": 77,
+          "value": 1962,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "創業期(1962-1980)",
+          "raw": "**創業期（1962-1980）**："
+        }
+      ],
+      "id": "C001",
+      "judgment": "抽取錯",
+      "judgment_note": "兩家企業沿革的時期小標「創業期（年–年）」，不是人名"
+    },
+    {
+      "name": "創業期",
+      "attr": "death",
+      "values": [1970, 1980],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/Economy/台灣企業：台塑集團.md",
+          "line": 74,
+          "value": 1970,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "創業期(1954-1970)",
+          "raw": "**創業期（1954-1970）**："
+        },
+        {
+          "file": "knowledge/Economy/台灣企業：國泰金控.md",
+          "line": 77,
+          "value": 1980,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "創業期(1962-1980)",
+          "raw": "**創業期（1962-1980）**："
+        }
+      ],
+      "id": "C002",
+      "judgment": "抽取錯",
+      "judgment_note": "同上，時期小標"
+    },
+    {
+      "name": "擴張期",
+      "attr": "birth",
+      "values": [1970, 1980],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/Economy/台灣企業：台塑集團.md",
+          "line": 81,
+          "value": 1970,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "擴張期(1970-1990)",
+          "raw": "**擴張期（1970-1990）**："
+        },
+        {
+          "file": "knowledge/Art/台灣藝術教育與學院發展.md",
+          "line": 100,
+          "value": 1980,
+          "kind": "paren",
+          "method": "lexicon",
+          "match": "段:高等化擴張期(1980-2000)",
+          "raw": "### 第四階段：高等化擴張期（1980-2000）"
+        }
+      ],
+      "id": "C003",
+      "judgment": "抽取錯",
+      "judgment_note": "企業沿革與藝術教育史的時期小標，不是人名"
+    },
+    {
+      "name": "擴張期",
+      "attr": "death",
+      "values": [1990, 2000],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/Economy/台灣企業：台塑集團.md",
+          "line": 81,
+          "value": 1990,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "擴張期(1970-1990)",
+          "raw": "**擴張期（1970-1990）**："
+        },
+        {
+          "file": "knowledge/Art/台灣藝術教育與學院發展.md",
+          "line": 100,
+          "value": 2000,
+          "kind": "paren",
+          "method": "lexicon",
+          "match": "段:高等化擴張期(1980-2000)",
+          "raw": "### 第四階段：高等化擴張期（1980-2000）"
+        }
+      ],
+      "id": "C004",
+      "judgment": "抽取錯",
+      "judgment_note": "同上，時期小標"
+    },
+    {
+      "name": "早期",
+      "attr": "birth",
+      "values": [1924, 1988],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/People/李梅樹.md",
+          "line": 67,
+          "value": 1924,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "期:早期(1924-1948)",
+          "raw": "李梅樹的畫風可分三期：早期（1924-1948）的「外光派時期」，以《小憩之女》、《編物》等作品描繪台灣風土；中期的「台灣本土時期」，回歸真實視覺經驗；後期「回歸自然…"
+        },
+        {
+          "file": "knowledge/Society/台灣電視分級制度.md",
+          "line": 41,
+          "value": 1988,
+          "kind": "paren",
+          "method": "bounded",
+          "match": " 早期(1988–2015)",
+          "raw": "- **早期（1988–2015）**：標誌多以**圓形**為主，顏色與現今略有不同。限制級的「紅底白字」與普遍級的「綠底白字」奠定了台灣人對分級的直覺…"
+        }
+      ],
+      "id": "C005",
+      "judgment": "抽取錯",
+      "judgment_note": "李梅樹畫風分期與電視分級標誌分期，不是人名"
+    },
+    {
+      "name": "早期",
+      "attr": "death",
+      "values": [1948, 2015],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/People/李梅樹.md",
+          "line": 67,
+          "value": 1948,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "期:早期(1924-1948)",
+          "raw": "李梅樹的畫風可分三期：早期（1924-1948）的「外光派時期」，以《小憩之女》、《編物》等作品描繪台灣風土；中期的「台灣本土時期」，回歸真實視覺經驗；後期「回歸自然…"
+        },
+        {
+          "file": "knowledge/Society/台灣電視分級制度.md",
+          "line": 41,
+          "value": 2015,
+          "kind": "paren",
+          "method": "bounded",
+          "match": " 早期(1988–2015)",
+          "raw": "- **早期（1988–2015）**：標誌多以**圓形**為主，顏色與現今略有不同。限制級的「紅底白字」與普遍級的「綠底白字」奠定了台灣人對分級的直覺…"
+        }
+      ],
+      "id": "C006",
+      "judgment": "抽取錯",
+      "judgment_note": "同上，分期標記"
+    }
+  ],
+  "loose_candidates": [
+    {
+      "name": "劉永福",
+      "attr": "death",
+      "values": [1895, 1917],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/People/胡適.md",
+          "line": 52,
+          "value": 1895,
+          "kind": "loose",
+          "method": "known_name",
+          "match": "劉永福留了又留,最後放行,1895 年 8 月 22 日病逝",
+          "raw": "1895 年甲午戰敗，台灣割讓日本。胡傳先把家眷送回內地，自己留在台灣輾轉於東部山區與台南之間，腳氣病發作，雙腳不能行動，被劉永福留了又留，最後放行，1895 年 8 月 22 日病逝廈門，年五十五歲。胡適後來在回憶裡寫父親守到最後才離開後山，稱他是東亞第一個民主國的犧…"
+        },
+        {
+          "file": "knowledge/People/劉永福.md",
+          "line": 36,
+          "value": 1917,
+          "kind": "paren",
+          "method": "bounded",
+          "match": " 劉永福(1837–1917)",
+          "raw": "> **30 秒概覽：** 劉永福（1837–1917）出身貧寒，少年投入反清武裝，敗後率部進入越南，以黑底北斗七星旗號召部眾，成為黑旗軍首領。他受越南阮朝招攬對抗法軍，18…"
+        }
+      ],
+      "id": "L001",
+      "judgment": "抽取錯",
+      "judgment_note": "胡適.md 那句的 1895 年病逝是胡傳（胡適之父），劉永福只是同句前段的人物"
+    },
+    {
+      "name": "吳濁流",
+      "attr": "death",
+      "values": [1976, 2024],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/People/吳濁流.md",
+          "line": 36,
+          "value": 1976,
+          "kind": "paren",
+          "method": "bounded",
+          "match": " 吳濁流(1900–1976)",
+          "raw": "> **30 秒概覽：** 吳濁流（1900–1976）本名吳建田，新竹新埔客家人，總督府國語學校師範部畢業，公學校教師做了約二十年，後任記者。1945 年完成長篇小說亞細亞…"
+        },
+        {
+          "file": "knowledge/People/吳濁流.md",
+          "line": 108,
+          "value": 1976,
+          "kind": "loose",
+          "method": "known_name",
+          "match": "吳濁流晚年肺病纏身,六十歲後偶有咳血,1976 年 10 月 7 日病逝",
+          "raw": "吳濁流晚年肺病纏身，六十歲後偶有咳血，1976 年 10 月 7 日病逝。他留下兩千多首舊體詩、大量散文評論與書簡，許多未整理出版。2024 年新…"
+        },
+        {
+          "file": "knowledge/People/林宗源.md",
+          "line": 36,
+          "value": 2024,
+          "kind": "loose",
+          "method": "known_name",
+          "match": "吳濁流新詩獎、榮後台灣詩獎、台灣文學家牛津獎,2024 年逝世",
+          "raw": "…黃勁連創蕃薯詩社，發行台灣第一份台語純文學刊物蕃薯詩刊，1994 年辦第一屆南鯤鯓台語文學營。著有《力的建築》《補破網》《濁水溪》等詩集，獲吳濁流新詩獎、榮後台灣詩獎、台灣文學家牛津獎，2024 年逝世，獲總統褒揚令。[^1][^2]"
+        }
+      ],
+      "id": "L002",
+      "judgment": "抽取錯",
+      "judgment_note": "林宗源.md 那句的「吳濁流」是獎項名「吳濁流新詩獎」，2024 年逝世的是林宗源"
+    },
+    {
+      "name": "楊卓成",
+      "attr": "birth",
+      "values": [1914, 1915],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/Geography/大龍峒.md",
+          "line": 214,
+          "value": 1914,
+          "kind": "paren",
+          "method": "bounded",
+          "match": "楊卓成(1914-2006)",
+          "raw": "楊卓成（1914-2006）的代表作除了圓山大飯店，還有**中正紀念堂、國家音樂廳、國家戲劇院、慈湖陵寢**[^39]。這四座加上圓山大飯店，是楊…"
+        },
+        {
+          "file": "knowledge/Art/戰後台灣現代主義建築群像.md",
+          "line": 46,
+          "value": 1915,
+          "kind": "loose",
+          "method": "known_name",
+          "match": "楊卓成 1915 年生於",
+          "raw": "楊卓成 1915 年生於河北豐潤，讀過南開大學化學系與西南聯大機械工程，1939 年轉入中山大學，1941 年取得建築系學士。1946 年來台，任…"
+        }
+      ],
+      "id": "L003",
+      "judgment": "真矛盾",
+      "judgment_note": "大龍峒.md 寫 1914，戰後台灣現代主義建築群像.md 寫 1915；兩篇都引同一條維基百科，沒有一篇說有兩種說法"
+    },
+    {
+      "name": "陳昇",
+      "attr": "birth",
+      "values": [1958, 1976],
+      "files": 2,
+      "occurrences": [
+        {
+          "file": "knowledge/People/陳昇.md",
+          "line": 21,
+          "value": 1958,
+          "kind": "narrative",
+          "method": "title_subject",
+          "match": "陳昇本名陳志昇,1958年10月29日生於",
+          "raw": "> **30 秒概覽：** 陳昇本名陳志昇，1958年10月29日生於彰化縣溪州鄉。1988年發行首張個人專輯《擁擠的樂園》，以獨特的民謠搖滾風格和詩意歌詞立足台灣樂壇。1…"
+        },
+        {
+          "file": "knowledge/Technology/台灣人工智慧學校.md",
+          "line": 44,
+          "value": 1976,
+          "kind": "loose",
+          "method": "known_name",
+          "match": "陳昇瑋本名陳寬達,1976 年出生",
+          "raw": "陳昇瑋本名陳寬達，1976 年出生。台中一中念到清華大學資工系，清大資工碩士，台大電機博士，2006 年進中央研究院資訊所當助研究員，2011 …"
+        }
+      ],
+      "id": "L004",
+      "judgment": "抽取錯",
+      "judgment_note": "台灣人工智慧學校.md 的「陳昇瑋」被子字串比對成「陳昇」，同名前綴異人"
+    }
+  ]
+}

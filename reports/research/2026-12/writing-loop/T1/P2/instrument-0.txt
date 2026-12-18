@@ -1,0 +1,15 @@
+{"draft": "/Users/cheyuwu/Projects/taiwan-md/.claude/worktrees/term-og-research-cff3e8/reports/research/2026-12/writing-loop/T1/P2/round-0.md", "cjk": 3919, "atoms": 126, "by_kind": {"year": 60, "num": 45, "quote": 21}, "by_status": {"ok": 112, "unsourced": 14}, "gap_rate": 0.1111}
+  [unsourced] num '30 秒' ← > **30 秒概覽:** 林央敏 1955 年生於嘉義太保水牛厝的佃農家庭,師專、中文系出身,早年是得獎的華語作家
+  [unsourced] year '2022 年' ← 寫得出來之後,讀的人在哪裡,是他到 2022 年都還說「前途尚不容樂觀」的問題
+  [unsourced] num '十歲' ← 十歲讀到李白,他模仿著寫下人生第一首詩〈雨夜〉
+  [unsourced] num '十一歲' ← 十一歲放假在家,他用台語念《三字經》《昔時賢文》《百家姓》
+  [unsourced] year '2019 年' ← 2019 年他對公視回憶寫詩的原因,說當時台灣人「對自己沒有自信,對台灣沒有深刻的疼心」
+  [unsourced] num '1 月' ← 1988 年 1 月,這首歌被當局禁止在電台、電視台公開放送、演唱
+  [unsourced] year '2005 年' ← 2005 年他在自己的年表裡寫,當時「不認同外來統治者的獎賞」
+  [unsourced] year '2019 年' ← 2019 年他對公視說的是:「獎的意義是對個人,我覺得國家更重要,這片土地更重要
+  [unsourced] num '20 日' ← 1991 年 2 月 20 日,一封署名林宗源、黃勁連、李勤岸、陳明仁、林央敏等八人的發起函寄了出去
+  [unsourced] num '八人' ← 1991 年 2 月 20 日,一封署名林宗源、黃勁連、李勤岸、陳明仁、林央敏等八人的發起函寄了出去
+  [unsourced] year '2001 年' ← 2001 年初他從頭寫起,假日幾乎都關在書房,寒暑假還特地南下家鄉「閉門絕客」
+  [unsourced] year '1950 年' ← 故事穿過二二八,也寫到 1950 年代初的鹿窟武裝抗爭
+  [unsourced] num '十年' ← 不到十年,《胭脂淚》出版
+  [unsourced] num '五年' ← 五年後,2001 年的九年一貫課程把鄉土語言納入正式課程

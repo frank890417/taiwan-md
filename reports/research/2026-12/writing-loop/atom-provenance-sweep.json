@@ -1,0 +1,2988 @@
+{
+  "generated": "2026-12-19 01:24 +0800",
+  "head": "de90517d8a",
+  "params": {
+    "window": 90,
+    "min_shared_bigrams": 4,
+    "quote_min_cjk": 8
+  },
+  "population": {
+    "zh_files": 1455,
+    "with_researchReport": 227,
+    "report_exists": 209,
+    "report_missing": 18
+  },
+  "totals": {
+    "atoms": 34580,
+    "ap1": 2255,
+    "ap2": 7043,
+    "by_kind": {
+      "num": 19537,
+      "year": 11992,
+      "quote": 3051
+    },
+    "ap1_by_kind": {
+      "quote": 641,
+      "num": 999,
+      "year": 615
+    },
+    "ap2_by_kind": {
+      "num": 4683,
+      "year": 2360
+    },
+    "num_segments": {
+      "small": {
+        "AP2": 3868,
+        "ok": 11037,
+        "AP1": 469
+      },
+      "large": {
+        "ok": 2818,
+        "AP2": 815,
+        "AP1": 530
+      },
+      "cn_single": {
+        "ok": 2234,
+        "AP2": 979,
+        "AP1": 4
+      }
+    }
+  },
+  "known_answer_check": {
+    "spec": "66609dd54a^:knowledge/People/吳濁流.md",
+    "status": "no-researchReport",
+    "strings_present": {
+      "紅色的夢魘": [85],
+      "二十一年": [3, 36, 61, 65],
+      "1968 年完稿": [81]
+    }
+  },
+  "articles": [
+    {
+      "path": "knowledge/About/taiwan-md.md",
+      "report": "reports/research/2026-04/Taiwan-md.md",
+      "atoms": 84,
+      "by_kind": {
+        "year": 13,
+        "num": 66,
+        "quote": 5
+      },
+      "ap1": 9,
+      "ap2": 49,
+      "ap1_rate": 0.1071,
+      "ap2_rate": 0.5833
+    },
+    {
+      "path": "knowledge/About/比國家還大的演算藝術.md",
+      "report": "reports/research/2026-08/比國家還大的演算藝術.md",
+      "atoms": 192,
+      "by_kind": {
+        "year": 27,
+        "num": 143,
+        "quote": 22
+      },
+      "ap1": 3,
+      "ap2": 37,
+      "ap1_rate": 0.0156,
+      "ap2_rate": 0.1927
+    },
+    {
+      "path": "knowledge/About/為什麼台灣需要自己的知識庫.md",
+      "report": "reports/research/2026-07/為什麼台灣需要自己的知識庫.md",
+      "atoms": 69,
+      "by_kind": {
+        "year": 20,
+        "num": 44,
+        "quote": 5
+      },
+      "ap1": 1,
+      "ap2": 9,
+      "ap1_rate": 0.0145,
+      "ap2_rate": 0.1304
+    },
+    {
+      "path": "knowledge/Art/台灣電影.md",
+      "report": "reports/research/2026-06/台灣電影.md",
+      "atoms": 204,
+      "by_kind": {
+        "year": 85,
+        "num": 114,
+        "quote": 5
+      },
+      "ap1": 2,
+      "ap2": 25,
+      "ap1_rate": 0.0098,
+      "ap2_rate": 0.1225
+    },
+    {
+      "path": "knowledge/Art/戰後台灣文學.md",
+      "report": "reports/research/2026-04/戰後台灣文學.md",
+      "atoms": 194,
+      "by_kind": {
+        "year": 79,
+        "num": 108,
+        "quote": 7
+      },
+      "ap1": 3,
+      "ap2": 29,
+      "ap1_rate": 0.0155,
+      "ap2_rate": 0.1495
+    },
+    {
+      "path": "knowledge/Art/數位荒原.md",
+      "report": "reports/research/2026-05/數位荒原.md",
+      "atoms": 135,
+      "by_kind": {
+        "year": 55,
+        "num": 74,
+        "quote": 6
+      },
+      "ap1": 4,
+      "ap2": 28,
+      "ap1_rate": 0.0296,
+      "ap2_rate": 0.2074
+    },
+    {
+      "path": "knowledge/Art/林經堯.md",
+      "report": "reports/research/2026-04/林經堯.md",
+      "atoms": 25,
+      "by_kind": {
+        "year": 14,
+        "num": 8,
+        "quote": 3
+      },
+      "ap1": 0,
+      "ap2": 4,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.16
+    },
+    {
+      "path": "knowledge/Art/江賢二.md",
+      "report": "reports/research/2026-05/jiang-chien.md",
+      "atoms": 160,
+      "by_kind": {
+        "year": 53,
+        "num": 90,
+        "quote": 17
+      },
+      "ap1": 17,
+      "ap2": 62,
+      "ap1_rate": 0.1062,
+      "ap2_rate": 0.3875
+    },
+    {
+      "path": "knowledge/Art/王新仁.md",
+      "report": "reports/research/2026-04/王新仁.md",
+      "atoms": 114,
+      "by_kind": {
+        "year": 52,
+        "num": 57,
+        "quote": 5
+      },
+      "ap1": 8,
+      "ap2": 29,
+      "ap1_rate": 0.0702,
+      "ap2_rate": 0.2544
+    },
+    {
+      "path": "knowledge/Art/王連晟.md",
+      "report": "reports/research/2026-04/王連晟.md",
+      "atoms": 72,
+      "by_kind": {
+        "year": 35,
+        "num": 32,
+        "quote": 5
+      },
+      "ap1": 4,
+      "ap2": 14,
+      "ap1_rate": 0.0556,
+      "ap2_rate": 0.1944
+    },
+    {
+      "path": "knowledge/Art/當代台灣文學.md",
+      "report": "reports/research/2026-04/當代台灣文學.md",
+      "atoms": 79,
+      "by_kind": {
+        "year": 45,
+        "num": 32,
+        "quote": 2
+      },
+      "ap1": 3,
+      "ap2": 21,
+      "ap1_rate": 0.038,
+      "ap2_rate": 0.2658
+    },
+    {
+      "path": "knowledge/Art/看不見的國家.md",
+      "report": "reports/research/2026-06/看不見的國家.md",
+      "atoms": 127,
+      "by_kind": {
+        "year": 46,
+        "num": 75,
+        "quote": 6
+      },
+      "ap1": 8,
+      "ap2": 20,
+      "ap1_rate": 0.063,
+      "ap2_rate": 0.1575
+    },
+    {
+      "path": "knowledge/Art/笠詩社.md",
+      "report": "reports/research/2026-06/笠詩社.md",
+      "atoms": 176,
+      "by_kind": {
+        "year": 77,
+        "num": 80,
+        "quote": 19
+      },
+      "ap1": 16,
+      "ap2": 39,
+      "ap1_rate": 0.0909,
+      "ap2_rate": 0.2216
+    },
+    {
+      "path": "knowledge/Art/紀柏豪.md",
+      "report": "reports/research/2026-04/紀柏豪.md",
+      "atoms": 148,
+      "by_kind": {
+        "year": 82,
+        "num": 55,
+        "quote": 11
+      },
+      "ap1": 16,
+      "ap2": 83,
+      "ap1_rate": 0.1081,
+      "ap2_rate": 0.5608
+    },
+    {
+      "path": "knowledge/Art/臺灣漫遊錄.md",
+      "report": "reports/research/2026-05/taiwan-travelogue.md",
+      "atoms": 150,
+      "by_kind": {
+        "year": 43,
+        "num": 91,
+        "quote": 16
+      },
+      "ap1": 3,
+      "ap2": 41,
+      "ap1_rate": 0.02,
+      "ap2_rate": 0.2733
+    },
+    {
+      "path": "knowledge/Art/葉廷皓.md",
+      "report": "reports/research/2026-05/yeh-ting-hao.md",
+      "atoms": 145,
+      "by_kind": {
+        "year": 64,
+        "num": 47,
+        "quote": 34
+      },
+      "ap1": 22,
+      "ap2": 51,
+      "ap1_rate": 0.1517,
+      "ap2_rate": 0.3517
+    },
+    {
+      "path": "knowledge/Art/謝德慶.md",
+      "report": "reports/research/2026-04/謝德慶.md",
+      "atoms": 120,
+      "by_kind": {
+        "year": 41,
+        "num": 78,
+        "quote": 1
+      },
+      "ap1": 9,
+      "ap2": 54,
+      "ap1_rate": 0.075,
+      "ap2_rate": 0.45
+    },
+    {
+      "path": "knowledge/Art/造山者世紀的賭注.md",
+      "report": "reports/research/2026-06/造山者世紀的賭注-evolve-20260614.md",
+      "atoms": 141,
+      "by_kind": {
+        "year": 26,
+        "num": 86,
+        "quote": 29
+      },
+      "ap1": 6,
+      "ap2": 7,
+      "ap1_rate": 0.0426,
+      "ap2_rate": 0.0496
+    },
+    {
+      "path": "knowledge/Art/金馬獎.md",
+      "report": "reports/research/2026-11/金馬獎.md",
+      "atoms": 196,
+      "by_kind": {
+        "year": 85,
+        "num": 85,
+        "quote": 26
+      },
+      "ap1": 0,
+      "ap2": 9,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0459
+    },
+    {
+      "path": "knowledge/Art/馬祖國際藝術島.md",
+      "report": "reports/research/2026-08/matsu-biennial.md",
+      "atoms": 191,
+      "by_kind": {
+        "year": 43,
+        "num": 113,
+        "quote": 35
+      },
+      "ap1": 16,
+      "ap2": 29,
+      "ap1_rate": 0.0838,
+      "ap2_rate": 0.1518
+    },
+    {
+      "path": "knowledge/Culture/Shopping Design.md",
+      "report": "reports/research/2026-07/Shopping-Design.md",
+      "atoms": 73,
+      "by_kind": {
+        "year": 31,
+        "num": 26,
+        "quote": 16
+      },
+      "ap1": 1,
+      "ap2": 16,
+      "ap1_rate": 0.0137,
+      "ap2_rate": 0.2192
+    },
+    {
+      "path": "knowledge/Culture/一同走過從前.md",
+      "report": "reports/research/2026-10/一同走過從前.md",
+      "atoms": 169,
+      "by_kind": {
+        "year": 48,
+        "num": 88,
+        "quote": 33
+      },
+      "ap1": 6,
+      "ap2": 56,
+      "ap1_rate": 0.0355,
+      "ap2_rate": 0.3314
+    },
+    {
+      "path": "knowledge/Culture/台灣人小時候的英文名字.md",
+      "report": "reports/research/2026-06/台灣人小時候的英文名字.md",
+      "atoms": 177,
+      "by_kind": {
+        "year": 59,
+        "num": 94,
+        "quote": 24
+      },
+      "ap1": 4,
+      "ap2": 38,
+      "ap1_rate": 0.0226,
+      "ap2_rate": 0.2147
+    },
+    {
+      "path": "knowledge/Culture/台灣廣告史.md",
+      "report": "reports/research/2026-06/台灣廣告史.md",
+      "atoms": 122,
+      "by_kind": {
+        "year": 71,
+        "num": 36,
+        "quote": 15
+      },
+      "ap1": 4,
+      "ap2": 19,
+      "ap1_rate": 0.0328,
+      "ap2_rate": 0.1557
+    },
+    {
+      "path": "knowledge/Culture/台灣聲景.md",
+      "report": "reports/research/2026-06/台灣聲景.md",
+      "atoms": 48,
+      "by_kind": {
+        "year": 23,
+        "num": 18,
+        "quote": 7
+      },
+      "ap1": 1,
+      "ap2": 2,
+      "ap1_rate": 0.0208,
+      "ap2_rate": 0.0417
+    },
+    {
+      "path": "knowledge/Culture/台灣茶文化.md",
+      "report": "reports/research/2026-07/台灣茶文化-panorama.md",
+      "atoms": 142,
+      "by_kind": {
+        "year": 60,
+        "num": 68,
+        "quote": 14
+      },
+      "ap1": 2,
+      "ap2": 8,
+      "ap1_rate": 0.0141,
+      "ap2_rate": 0.0563
+    },
+    {
+      "path": "knowledge/Culture/無名小站.md",
+      "report": "reports/research/2026-06/無名小站.md",
+      "atoms": 120,
+      "by_kind": {
+        "year": 33,
+        "num": 75,
+        "quote": 12
+      },
+      "ap1": 3,
+      "ap2": 35,
+      "ap1_rate": 0.025,
+      "ap2_rate": 0.2917
+    },
+    {
+      "path": "knowledge/Culture/群島思維.md",
+      "report": "reports/research/2026-05/群島思維.md",
+      "atoms": 101,
+      "by_kind": {
+        "year": 24,
+        "num": 69,
+        "quote": 8
+      },
+      "ap1": 20,
+      "ap2": 36,
+      "ap1_rate": 0.198,
+      "ap2_rate": 0.3564
+    },
+    {
+      "path": "knowledge/Culture/藍染.md",
+      "report": "reports/research/2026-07/藍染.md",
+      "atoms": 108,
+      "by_kind": {
+        "year": 44,
+        "num": 57,
+        "quote": 7
+      },
+      "ap1": 11,
+      "ap2": 16,
+      "ap1_rate": 0.1019,
+      "ap2_rate": 0.1481
+    },
+    {
+      "path": "knowledge/Culture/金鐘獎.md",
+      "report": "reports/research/2026-09/金鐘獎.md",
+      "atoms": 133,
+      "by_kind": {
+        "year": 34,
+        "num": 81,
+        "quote": 18
+      },
+      "ap1": 0,
+      "ap2": 16,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1203
+    },
+    {
+      "path": "knowledge/Culture/黑白大廚在台灣.md",
+      "report": "reports/research/2026-04/heibai-kitchen-taiwan.md",
+      "atoms": 168,
+      "by_kind": {
+        "year": 33,
+        "num": 116,
+        "quote": 19
+      },
+      "ap1": 1,
+      "ap2": 16,
+      "ap1_rate": 0.006,
+      "ap2_rate": 0.0952
+    },
+    {
+      "path": "knowledge/Economy/AAMA台北搖籃計畫.md",
+      "report": "reports/research/2026-07/AAMA台北搖籃計畫.md",
+      "atoms": 81,
+      "by_kind": {
+        "year": 17,
+        "num": 49,
+        "quote": 15
+      },
+      "ap1": 1,
+      "ap2": 8,
+      "ap1_rate": 0.0123,
+      "ap2_rate": 0.0988
+    },
+    {
+      "path": "knowledge/Economy/SLP台北創業領導計畫.md",
+      "report": "reports/research/2026-07/SLP台北創業領導計畫.md",
+      "atoms": 126,
+      "by_kind": {
+        "year": 35,
+        "num": 81,
+        "quote": 10
+      },
+      "ap1": 5,
+      "ap2": 19,
+      "ap1_rate": 0.0397,
+      "ap2_rate": 0.1508
+    },
+    {
+      "path": "knowledge/Economy/台灣企業：台積電.md",
+      "report": "reports/research/2026-05/台灣企業：台積電.md",
+      "atoms": 194,
+      "by_kind": {
+        "year": 65,
+        "num": 122,
+        "quote": 7
+      },
+      "ap1": 13,
+      "ap2": 44,
+      "ap1_rate": 0.067,
+      "ap2_rate": 0.2268
+    },
+    {
+      "path": "knowledge/Economy/台灣企業：宏碁.md",
+      "report": "reports/research/2026-07/宏碁.md",
+      "atoms": 195,
+      "by_kind": {
+        "year": 66,
+        "num": 114,
+        "quote": 15
+      },
+      "ap1": 16,
+      "ap2": 51,
+      "ap1_rate": 0.0821,
+      "ap2_rate": 0.2615
+    },
+    {
+      "path": "knowledge/Economy/台灣企業：統一企業.md",
+      "report": "reports/research/2026-07/台灣企業：統一企業.md",
+      "atoms": 215,
+      "by_kind": {
+        "year": 72,
+        "num": 130,
+        "quote": 13
+      },
+      "ap1": 0,
+      "ap2": 8,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0372
+    },
+    {
+      "path": "knowledge/Economy/台灣企業：鴻海精密.md",
+      "report": "reports/research/2026-05/台灣企業：鴻海精密.md",
+      "atoms": 138,
+      "by_kind": {
+        "year": 42,
+        "num": 86,
+        "quote": 10
+      },
+      "ap1": 6,
+      "ap2": 29,
+      "ap1_rate": 0.0435,
+      "ap2_rate": 0.2101
+    },
+    {
+      "path": "knowledge/Economy/台灣油價機制與中油.md",
+      "report": "reports/research/2026-09/台灣油價機制與中油.md",
+      "atoms": 178,
+      "by_kind": {
+        "year": 24,
+        "num": 132,
+        "quote": 22
+      },
+      "ap1": 3,
+      "ap2": 34,
+      "ap1_rate": 0.0169,
+      "ap2_rate": 0.191
+    },
+    {
+      "path": "knowledge/Economy/台灣股市與資本市場.md",
+      "report": "reports/research/2026-05/台灣股市與資本市場.md",
+      "atoms": 208,
+      "by_kind": {
+        "year": 41,
+        "num": 162,
+        "quote": 5
+      },
+      "ap1": 31,
+      "ap2": 105,
+      "ap1_rate": 0.149,
+      "ap2_rate": 0.5048
+    },
+    {
+      "path": "knowledge/Economy/文化內容策進院.md",
+      "report": "reports/research/2026-08/文化內容策進院.md",
+      "atoms": 216,
+      "by_kind": {
+        "year": 58,
+        "num": 146,
+        "quote": 12
+      },
+      "ap1": 3,
+      "ap2": 32,
+      "ap1_rate": 0.0139,
+      "ap2_rate": 0.1481
+    },
+    {
+      "path": "knowledge/Economy/發票.md",
+      "report": "reports/research/2026-07/發票.md",
+      "atoms": 118,
+      "by_kind": {
+        "year": 42,
+        "num": 72,
+        "quote": 4
+      },
+      "ap1": 1,
+      "ap2": 24,
+      "ap1_rate": 0.0085,
+      "ap2_rate": 0.2034
+    },
+    {
+      "path": "knowledge/Economy/經濟奇蹟.md",
+      "report": "reports/research/2026-07/經濟奇蹟.md",
+      "atoms": 112,
+      "by_kind": {
+        "year": 44,
+        "num": 67,
+        "quote": 1
+      },
+      "ap1": 49,
+      "ap2": 50,
+      "ap1_rate": 0.4375,
+      "ap2_rate": 0.4464
+    },
+    {
+      "path": "knowledge/Food/台灣早餐文化.md",
+      "report": "reports/research/2026-08/台灣早餐文化.md",
+      "atoms": 96,
+      "by_kind": {
+        "year": 34,
+        "num": 54,
+        "quote": 8
+      },
+      "ap1": 1,
+      "ap2": 14,
+      "ap1_rate": 0.0104,
+      "ap2_rate": 0.1458
+    },
+    {
+      "path": "knowledge/Food/台灣水果王國.md",
+      "report": "reports/research/2026-07/台灣水果王國.md",
+      "atoms": 297,
+      "by_kind": {
+        "year": 86,
+        "num": 198,
+        "quote": 13
+      },
+      "ap1": 33,
+      "ap2": 100,
+      "ap1_rate": 0.1111,
+      "ap2_rate": 0.3367
+    },
+    {
+      "path": "knowledge/Food/台灣美食總覽.md",
+      "report": "reports/research/2026-05/台灣美食總覽.md",
+      "atoms": 210,
+      "by_kind": {
+        "year": 82,
+        "num": 119,
+        "quote": 9
+      },
+      "ap1": 106,
+      "ap2": 84,
+      "ap1_rate": 0.5048,
+      "ap2_rate": 0.4
+    },
+    {
+      "path": "knowledge/Food/台灣辦桌文化.md",
+      "report": "reports/research/2026-06/台灣辦桌文化.md",
+      "atoms": 71,
+      "by_kind": {
+        "year": 20,
+        "num": 33,
+        "quote": 18
+      },
+      "ap1": 7,
+      "ap2": 13,
+      "ap1_rate": 0.0986,
+      "ap2_rate": 0.1831
+    },
+    {
+      "path": "knowledge/Food/地瓜球.md",
+      "report": "reports/research/2026-11/地瓜球.md",
+      "atoms": 76,
+      "by_kind": {
+        "year": 22,
+        "num": 39,
+        "quote": 15
+      },
+      "ap1": 2,
+      "ap2": 3,
+      "ap1_rate": 0.0263,
+      "ap2_rate": 0.0395
+    },
+    {
+      "path": "knowledge/Food/奇拿富.md",
+      "report": "reports/research/2026-11/奇拿富.md",
+      "atoms": 58,
+      "by_kind": {
+        "year": 15,
+        "num": 34,
+        "quote": 9
+      },
+      "ap1": 0,
+      "ap2": 6,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1034
+    },
+    {
+      "path": "knowledge/Food/鱔魚意麵.md",
+      "report": "reports/research/2026-11/鱔魚意麵.md",
+      "atoms": 69,
+      "by_kind": {
+        "year": 26,
+        "num": 27,
+        "quote": 16
+      },
+      "ap1": 0,
+      "ap2": 6,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.087
+    },
+    {
+      "path": "knowledge/Geography/中山北路條通.md",
+      "report": "reports/research/2026-05/zhongshan-tongdori.md",
+      "atoms": 284,
+      "by_kind": {
+        "year": 156,
+        "num": 123,
+        "quote": 5
+      },
+      "ap1": 31,
+      "ap2": 64,
+      "ap1_rate": 0.1092,
+      "ap2_rate": 0.2254
+    },
+    {
+      "path": "knowledge/Geography/公館.md",
+      "report": "reports/research/2026-05/gongguan.md",
+      "atoms": 370,
+      "by_kind": {
+        "year": 185,
+        "num": 173,
+        "quote": 12
+      },
+      "ap1": 37,
+      "ap2": 95,
+      "ap1_rate": 0.1,
+      "ap2_rate": 0.2568
+    },
+    {
+      "path": "knowledge/Geography/北投溫泉街.md",
+      "report": "reports/research/2026-05/beitou-hot-spring.md",
+      "atoms": 329,
+      "by_kind": {
+        "year": 170,
+        "num": 139,
+        "quote": 20
+      },
+      "ap1": 39,
+      "ap2": 74,
+      "ap1_rate": 0.1185,
+      "ap2_rate": 0.2249
+    },
+    {
+      "path": "knowledge/Geography/南投縣.md",
+      "report": "reports/research/2026-05/南投縣.md",
+      "atoms": 312,
+      "by_kind": {
+        "year": 92,
+        "num": 198,
+        "quote": 22
+      },
+      "ap1": 4,
+      "ap2": 41,
+      "ap1_rate": 0.0128,
+      "ap2_rate": 0.1314
+    },
+    {
+      "path": "knowledge/Geography/台中市.md",
+      "report": "reports/research/2026-05/台中市.md",
+      "atoms": 360,
+      "by_kind": {
+        "year": 138,
+        "num": 185,
+        "quote": 37
+      },
+      "ap1": 42,
+      "ap2": 61,
+      "ap1_rate": 0.1167,
+      "ap2_rate": 0.1694
+    },
+    {
+      "path": "knowledge/Geography/台北市.md",
+      "report": "reports/research/2026-05/台北市.md",
+      "atoms": 413,
+      "by_kind": {
+        "year": 190,
+        "num": 198,
+        "quote": 25
+      },
+      "ap1": 25,
+      "ap2": 78,
+      "ap1_rate": 0.0605,
+      "ap2_rate": 0.1889
+    },
+    {
+      "path": "knowledge/Geography/台南市.md",
+      "report": "reports/research/2026-05/台南市.md",
+      "atoms": 426,
+      "by_kind": {
+        "year": 148,
+        "num": 259,
+        "quote": 19
+      },
+      "ap1": 7,
+      "ap2": 66,
+      "ap1_rate": 0.0164,
+      "ap2_rate": 0.1549
+    },
+    {
+      "path": "knowledge/Geography/台東縣.md",
+      "report": "reports/research/2026-05/台東縣.md",
+      "atoms": 233,
+      "by_kind": {
+        "year": 78,
+        "num": 143,
+        "quote": 12
+      },
+      "ap1": 3,
+      "ap2": 23,
+      "ap1_rate": 0.0129,
+      "ap2_rate": 0.0987
+    },
+    {
+      "path": "knowledge/Geography/嘉義市.md",
+      "report": "reports/research/2026-05/嘉義市.md",
+      "atoms": 197,
+      "by_kind": {
+        "year": 79,
+        "num": 93,
+        "quote": 25
+      },
+      "ap1": 11,
+      "ap2": 23,
+      "ap1_rate": 0.0558,
+      "ap2_rate": 0.1168
+    },
+    {
+      "path": "knowledge/Geography/嘉義縣.md",
+      "report": "reports/research/2026-05/嘉義縣.md",
+      "atoms": 257,
+      "by_kind": {
+        "year": 105,
+        "num": 136,
+        "quote": 16
+      },
+      "ap1": 13,
+      "ap2": 34,
+      "ap1_rate": 0.0506,
+      "ap2_rate": 0.1323
+    },
+    {
+      "path": "knowledge/Geography/四四南村.md",
+      "report": "reports/research/2026-05/sisi-south-village.md",
+      "atoms": 148,
+      "by_kind": {
+        "year": 71,
+        "num": 64,
+        "quote": 13
+      },
+      "ap1": 52,
+      "ap2": 57,
+      "ap1_rate": 0.3514,
+      "ap2_rate": 0.3851
+    },
+    {
+      "path": "knowledge/Geography/基隆市.md",
+      "report": "reports/research/2026-05/基隆市.md",
+      "atoms": 192,
+      "by_kind": {
+        "year": 90,
+        "num": 85,
+        "quote": 17
+      },
+      "ap1": 7,
+      "ap2": 43,
+      "ap1_rate": 0.0365,
+      "ap2_rate": 0.224
+    },
+    {
+      "path": "knowledge/Geography/士林.md",
+      "report": "reports/research/2026-05/shilin.md",
+      "atoms": 291,
+      "by_kind": {
+        "year": 151,
+        "num": 111,
+        "quote": 29
+      },
+      "ap1": 30,
+      "ap2": 72,
+      "ap1_rate": 0.1031,
+      "ap2_rate": 0.2474
+    },
+    {
+      "path": "knowledge/Geography/大稻埕.md",
+      "report": "reports/research/2026-05/dadaocheng.md",
+      "atoms": 246,
+      "by_kind": {
+        "year": 139,
+        "num": 105,
+        "quote": 2
+      },
+      "ap1": 43,
+      "ap2": 76,
+      "ap1_rate": 0.1748,
+      "ap2_rate": 0.3089
+    },
+    {
+      "path": "knowledge/Geography/大龍峒.md",
+      "report": "reports/research/2026-05/dalongdong.md",
+      "atoms": 315,
+      "by_kind": {
+        "year": 163,
+        "num": 131,
+        "quote": 21
+      },
+      "ap1": 67,
+      "ap2": 74,
+      "ap1_rate": 0.2127,
+      "ap2_rate": 0.2349
+    },
+    {
+      "path": "knowledge/Geography/宜蘭縣.md",
+      "report": "reports/research/2026-05/宜蘭縣.md",
+      "atoms": 409,
+      "by_kind": {
+        "year": 141,
+        "num": 240,
+        "quote": 28
+      },
+      "ap1": 0,
+      "ap2": 37,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0905
+    },
+    {
+      "path": "knowledge/Geography/寶藏巖.md",
+      "report": "reports/research/2026-05/treasure-hill.md",
+      "atoms": 303,
+      "by_kind": {
+        "year": 122,
+        "num": 165,
+        "quote": 16
+      },
+      "ap1": 63,
+      "ap2": 98,
+      "ap1_rate": 0.2079,
+      "ap2_rate": 0.3234
+    },
+    {
+      "path": "knowledge/Geography/屏東縣.md",
+      "report": "reports/research/2026-05/屏東縣.md",
+      "atoms": 270,
+      "by_kind": {
+        "year": 81,
+        "num": 159,
+        "quote": 30
+      },
+      "ap1": 11,
+      "ap2": 44,
+      "ap1_rate": 0.0407,
+      "ap2_rate": 0.163
+    },
+    {
+      "path": "knowledge/Geography/彰化縣.md",
+      "report": "reports/research/2026-05/彰化縣.md",
+      "atoms": 201,
+      "by_kind": {
+        "year": 84,
+        "num": 95,
+        "quote": 22
+      },
+      "ap1": 9,
+      "ap2": 33,
+      "ap1_rate": 0.0448,
+      "ap2_rate": 0.1642
+    },
+    {
+      "path": "knowledge/Geography/新北市.md",
+      "report": "reports/research/2026-05/新北市.md",
+      "atoms": 431,
+      "by_kind": {
+        "year": 217,
+        "num": 167,
+        "quote": 47
+      },
+      "ap1": 21,
+      "ap2": 78,
+      "ap1_rate": 0.0487,
+      "ap2_rate": 0.181
+    },
+    {
+      "path": "knowledge/Geography/新竹市.md",
+      "report": "reports/research/2026-05/新竹市.md",
+      "atoms": 286,
+      "by_kind": {
+        "year": 143,
+        "num": 123,
+        "quote": 20
+      },
+      "ap1": 19,
+      "ap2": 50,
+      "ap1_rate": 0.0664,
+      "ap2_rate": 0.1748
+    },
+    {
+      "path": "knowledge/Geography/新竹縣.md",
+      "report": "reports/research/2026-05/新竹縣.md",
+      "atoms": 225,
+      "by_kind": {
+        "year": 99,
+        "num": 114,
+        "quote": 12
+      },
+      "ap1": 5,
+      "ap2": 27,
+      "ap1_rate": 0.0222,
+      "ap2_rate": 0.12
+    },
+    {
+      "path": "knowledge/Geography/桃園市.md",
+      "report": "reports/research/2026-05/桃園市.md",
+      "atoms": 263,
+      "by_kind": {
+        "year": 82,
+        "num": 156,
+        "quote": 25
+      },
+      "ap1": 11,
+      "ap2": 34,
+      "ap1_rate": 0.0418,
+      "ap2_rate": 0.1293
+    },
+    {
+      "path": "knowledge/Geography/永康街.md",
+      "report": "reports/research/2026-05/yongkang.md",
+      "atoms": 255,
+      "by_kind": {
+        "year": 168,
+        "num": 85,
+        "quote": 2
+      },
+      "ap1": 53,
+      "ap2": 65,
+      "ap1_rate": 0.2078,
+      "ap2_rate": 0.2549
+    },
+    {
+      "path": "knowledge/Geography/澎湖縣.md",
+      "report": "reports/research/2026-05/澎湖縣.md",
+      "atoms": 280,
+      "by_kind": {
+        "year": 94,
+        "num": 162,
+        "quote": 24
+      },
+      "ap1": 10,
+      "ap2": 61,
+      "ap1_rate": 0.0357,
+      "ap2_rate": 0.2179
+    },
+    {
+      "path": "knowledge/Geography/牯嶺街.md",
+      "report": "reports/research/2026-05/guling-street.md",
+      "atoms": 237,
+      "by_kind": {
+        "year": 137,
+        "num": 96,
+        "quote": 4
+      },
+      "ap1": 16,
+      "ap2": 52,
+      "ap1_rate": 0.0675,
+      "ap2_rate": 0.2194
+    },
+    {
+      "path": "knowledge/Geography/艋舺.md",
+      "report": "reports/research/2026-05/wanhua.md",
+      "atoms": 233,
+      "by_kind": {
+        "year": 100,
+        "num": 110,
+        "quote": 23
+      },
+      "ap1": 92,
+      "ap2": 85,
+      "ap1_rate": 0.3948,
+      "ap2_rate": 0.3648
+    },
+    {
+      "path": "knowledge/Geography/花蓮縣.md",
+      "report": "reports/research/2026-05/花蓮縣.md",
+      "atoms": 388,
+      "by_kind": {
+        "year": 147,
+        "num": 222,
+        "quote": 19
+      },
+      "ap1": 8,
+      "ap2": 75,
+      "ap1_rate": 0.0206,
+      "ap2_rate": 0.1933
+    },
+    {
+      "path": "knowledge/Geography/苗栗縣.md",
+      "report": "reports/research/2026-05/苗栗縣.md",
+      "atoms": 261,
+      "by_kind": {
+        "year": 104,
+        "num": 141,
+        "quote": 16
+      },
+      "ap1": 5,
+      "ap2": 36,
+      "ap1_rate": 0.0192,
+      "ap2_rate": 0.1379
+    },
+    {
+      "path": "knowledge/Geography/西門町.md",
+      "report": "reports/research/2026-05/ximending.md",
+      "atoms": 281,
+      "by_kind": {
+        "year": 133,
+        "num": 138,
+        "quote": 10
+      },
+      "ap1": 29,
+      "ap2": 108,
+      "ap1_rate": 0.1032,
+      "ap2_rate": 0.3843
+    },
+    {
+      "path": "knowledge/Geography/連江縣.md",
+      "report": "reports/research/2026-05/連江縣.md",
+      "atoms": 210,
+      "by_kind": {
+        "year": 75,
+        "num": 117,
+        "quote": 18
+      },
+      "ap1": 5,
+      "ap2": 28,
+      "ap1_rate": 0.0238,
+      "ap2_rate": 0.1333
+    },
+    {
+      "path": "knowledge/Geography/金門縣.md",
+      "report": "reports/research/2026-05/金門縣.md",
+      "atoms": 211,
+      "by_kind": {
+        "year": 72,
+        "num": 133,
+        "quote": 6
+      },
+      "ap1": 9,
+      "ap2": 29,
+      "ap1_rate": 0.0427,
+      "ap2_rate": 0.1374
+    },
+    {
+      "path": "knowledge/Geography/雲林縣.md",
+      "report": "reports/research/2026-05/雲林縣.md",
+      "atoms": 289,
+      "by_kind": {
+        "year": 130,
+        "num": 148,
+        "quote": 11
+      },
+      "ap1": 13,
+      "ap2": 69,
+      "ap1_rate": 0.045,
+      "ap2_rate": 0.2388
+    },
+    {
+      "path": "knowledge/Geography/高雄市.md",
+      "report": "reports/research/2026-05/高雄市.md",
+      "atoms": 408,
+      "by_kind": {
+        "year": 133,
+        "num": 232,
+        "quote": 43
+      },
+      "ap1": 18,
+      "ap2": 86,
+      "ap1_rate": 0.0441,
+      "ap2_rate": 0.2108
+    },
+    {
+      "path": "knowledge/Geography/龜山島.md",
+      "report": "reports/research/2026-06/龜山島.md",
+      "atoms": 180,
+      "by_kind": {
+        "year": 57,
+        "num": 109,
+        "quote": 14
+      },
+      "ap1": 1,
+      "ap2": 31,
+      "ap1_rate": 0.0056,
+      "ap2_rate": 0.1722
+    },
+    {
+      "path": "knowledge/History/19世紀的樟腦戰爭.md",
+      "report": "reports/research/2026-04/19世紀的樟腦戰爭.md",
+      "atoms": 106,
+      "by_kind": {
+        "year": 47,
+        "num": 45,
+        "quote": 14
+      },
+      "ap1": 9,
+      "ap2": 22,
+      "ap1_rate": 0.0849,
+      "ap2_rate": 0.2075
+    },
+    {
+      "path": "knowledge/History/台灣島史觀.md",
+      "report": "reports/research/2026-07/台灣島史觀-rewrite-outline.md",
+      "atoms": 22,
+      "by_kind": {
+        "year": 17,
+        "num": 3,
+        "quote": 2
+      },
+      "ap1": 10,
+      "ap2": 3,
+      "ap1_rate": 0.4545,
+      "ap2_rate": 0.1364
+    },
+    {
+      "path": "knowledge/History/台灣鐵道史.md",
+      "report": "reports/research/2026-05/taiwan-railway-foreign-engineers.md",
+      "atoms": 134,
+      "by_kind": {
+        "year": 62,
+        "num": 70,
+        "quote": 2
+      },
+      "ap1": 48,
+      "ap2": 25,
+      "ap1_rate": 0.3582,
+      "ap2_rate": 0.1866
+    },
+    {
+      "path": "knowledge/History/大罷免.md",
+      "report": "reports/research/2026-07/大罷免.md",
+      "atoms": 177,
+      "by_kind": {
+        "year": 26,
+        "num": 134,
+        "quote": 17
+      },
+      "ap1": 6,
+      "ap2": 13,
+      "ap1_rate": 0.0339,
+      "ap2_rate": 0.0734
+    },
+    {
+      "path": "knowledge/History/羅發號事件與卓杞篤.md",
+      "report": "reports/research/2026-04/羅發號事件與卓杞篤.md",
+      "atoms": 58,
+      "by_kind": {
+        "year": 18,
+        "num": 35,
+        "quote": 5
+      },
+      "ap1": 1,
+      "ap2": 7,
+      "ap1_rate": 0.0172,
+      "ap2_rate": 0.1207
+    },
+    {
+      "path": "knowledge/History/鄉土文學論戰.md",
+      "report": "reports/research/2026-10/鄉土文學論戰.md",
+      "atoms": 105,
+      "by_kind": {
+        "year": 35,
+        "num": 55,
+        "quote": 15
+      },
+      "ap1": 11,
+      "ap2": 15,
+      "ap1_rate": 0.1048,
+      "ap2_rate": 0.1429
+    },
+    {
+      "path": "knowledge/Lifestyle/台灣海關報關制度與EZWAY.md",
+      "report": "reports/research/2026-08/台灣海關報關制度與EZWAY.md",
+      "atoms": 208,
+      "by_kind": {
+        "year": 42,
+        "num": 151,
+        "quote": 15
+      },
+      "ap1": 3,
+      "ap2": 26,
+      "ap1_rate": 0.0144,
+      "ap2_rate": 0.125
+    },
+    {
+      "path": "knowledge/Lifestyle/台灣的公車系統.md",
+      "report": "reports/research/2026-06/台灣的公車系統.md",
+      "atoms": 198,
+      "by_kind": {
+        "year": 53,
+        "num": 133,
+        "quote": 12
+      },
+      "ap1": 1,
+      "ap2": 22,
+      "ap1_rate": 0.0051,
+      "ap2_rate": 0.1111
+    },
+    {
+      "path": "knowledge/Lifestyle/台灣行道樹.md",
+      "report": "reports/research/2026-08/台灣行道樹.md",
+      "atoms": 231,
+      "by_kind": {
+        "year": 72,
+        "num": 135,
+        "quote": 24
+      },
+      "ap1": 0,
+      "ap2": 28,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1212
+    },
+    {
+      "path": "knowledge/Lifestyle/收費站.md",
+      "report": "reports/research/2026-07/收費站.md",
+      "atoms": 198,
+      "by_kind": {
+        "year": 54,
+        "num": 124,
+        "quote": 20
+      },
+      "ap1": 1,
+      "ap2": 22,
+      "ap1_rate": 0.0051,
+      "ap2_rate": 0.1111
+    },
+    {
+      "path": "knowledge/Music/台灣嘻哈與饒舌發展.md",
+      "report": "reports/research/2026-06/台灣嘻哈與饒舌發展.md",
+      "atoms": 106,
+      "by_kind": {
+        "year": 40,
+        "num": 43,
+        "quote": 23
+      },
+      "ap1": 4,
+      "ap2": 14,
+      "ap1_rate": 0.0377,
+      "ap2_rate": 0.1321
+    },
+    {
+      "path": "knowledge/Music/台灣樂器製造.md",
+      "report": "reports/research/2026-07/台灣樂器製造.md",
+      "atoms": 164,
+      "by_kind": {
+        "year": 74,
+        "num": 77,
+        "quote": 13
+      },
+      "ap1": 1,
+      "ap2": 20,
+      "ap1_rate": 0.0061,
+      "ap2_rate": 0.122
+    },
+    {
+      "path": "knowledge/Music/台灣流行音樂.md",
+      "report": "reports/research/2026-06/台灣流行音樂.md",
+      "atoms": 148,
+      "by_kind": {
+        "year": 67,
+        "num": 62,
+        "quote": 19
+      },
+      "ap1": 5,
+      "ap2": 14,
+      "ap1_rate": 0.0338,
+      "ap2_rate": 0.0946
+    },
+    {
+      "path": "knowledge/Music/大港開唱.md",
+      "report": "reports/research/2026-07/大港開唱-outline.md",
+      "atoms": 19,
+      "by_kind": {
+        "year": 14,
+        "num": 4,
+        "quote": 1
+      },
+      "ap1": 7,
+      "ap2": 6,
+      "ap1_rate": 0.3684,
+      "ap2_rate": 0.3158
+    },
+    {
+      "path": "knowledge/Music/大象體操.md",
+      "report": "reports/research/2026-06/大象體操.md",
+      "atoms": 193,
+      "by_kind": {
+        "year": 62,
+        "num": 110,
+        "quote": 21
+      },
+      "ap1": 3,
+      "ap2": 72,
+      "ap1_rate": 0.0155,
+      "ap2_rate": 0.3731
+    },
+    {
+      "path": "knowledge/Music/小虎隊.md",
+      "report": "reports/research/2026-06/小虎隊.md",
+      "atoms": 65,
+      "by_kind": {
+        "year": 24,
+        "num": 27,
+        "quote": 14
+      },
+      "ap1": 2,
+      "ap2": 11,
+      "ap1_rate": 0.0308,
+      "ap2_rate": 0.1692
+    },
+    {
+      "path": "knowledge/Music/閃靈.md",
+      "report": "reports/research/2026-07/閃靈-outline.md",
+      "atoms": 29,
+      "by_kind": {
+        "year": 21,
+        "num": 8,
+        "quote": 0
+      },
+      "ap1": 5,
+      "ap2": 7,
+      "ap1_rate": 0.1724,
+      "ap2_rate": 0.2414
+    },
+    {
+      "path": "knowledge/Music/陳嫺靜.md",
+      "report": "reports/research/2026-06/陳嫺靜.md",
+      "atoms": 104,
+      "by_kind": {
+        "year": 23,
+        "num": 58,
+        "quote": 23
+      },
+      "ap1": 9,
+      "ap2": 29,
+      "ap1_rate": 0.0865,
+      "ap2_rate": 0.2788
+    },
+    {
+      "path": "knowledge/Nature/大安溪倚天劍.md",
+      "report": "reports/research/2026-06/大安溪倚天劍.md",
+      "atoms": 104,
+      "by_kind": {
+        "year": 23,
+        "num": 74,
+        "quote": 7
+      },
+      "ap1": 0,
+      "ap2": 20,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1923
+    },
+    {
+      "path": "knowledge/Nature/梅雨.md",
+      "report": "reports/research/2026-05/梅雨.md",
+      "atoms": 94,
+      "by_kind": {
+        "year": 25,
+        "num": 63,
+        "quote": 6
+      },
+      "ap1": 16,
+      "ap2": 40,
+      "ap1_rate": 0.1702,
+      "ap2_rate": 0.4255
+    },
+    {
+      "path": "knowledge/Nature/颱風.md",
+      "report": "reports/research/2026-05/颱風-rewrite-research.md",
+      "atoms": 183,
+      "by_kind": {
+        "year": 52,
+        "num": 126,
+        "quote": 5
+      },
+      "ap1": 27,
+      "ap2": 52,
+      "ap1_rate": 0.1475,
+      "ap2_rate": 0.2842
+    },
+    {
+      "path": "knowledge/Nature/黃魚鴞.md",
+      "report": "reports/research/2026-05/黃魚鴞.md",
+      "atoms": 104,
+      "by_kind": {
+        "year": 35,
+        "num": 67,
+        "quote": 2
+      },
+      "ap1": 0,
+      "ap2": 11,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1058
+    },
+    {
+      "path": "knowledge/Nature/黑冠麻鷺.md",
+      "report": "reports/research/2026-04/黑冠麻鷺.md",
+      "atoms": 55,
+      "by_kind": {
+        "year": 27,
+        "num": 19,
+        "quote": 9
+      },
+      "ap1": 5,
+      "ap2": 3,
+      "ap1_rate": 0.0909,
+      "ap2_rate": 0.0545
+    },
+    {
+      "path": "knowledge/People/Cicada.md",
+      "report": "reports/research/2026-04/Cicada.md",
+      "atoms": 128,
+      "by_kind": {
+        "year": 60,
+        "num": 55,
+        "quote": 13
+      },
+      "ap1": 1,
+      "ap2": 45,
+      "ap1_rate": 0.0078,
+      "ap2_rate": 0.3516
+    },
+    {
+      "path": "knowledge/People/Hello-Nico.md",
+      "report": "reports/research/2026-04/Hello-Nico.md",
+      "atoms": 30,
+      "by_kind": {
+        "year": 13,
+        "num": 13,
+        "quote": 4
+      },
+      "ap1": 0,
+      "ap2": 10,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.3333
+    },
+    {
+      "path": "knowledge/People/VH.md",
+      "report": "reports/research/2026-04/VH.md",
+      "atoms": 55,
+      "by_kind": {
+        "year": 25,
+        "num": 23,
+        "quote": 7
+      },
+      "ap1": 2,
+      "ap2": 6,
+      "ap1_rate": 0.0364,
+      "ap2_rate": 0.1091
+    },
+    {
+      "path": "knowledge/People/凹與山.md",
+      "report": "reports/research/2026-04/凹與山.md",
+      "atoms": 57,
+      "by_kind": {
+        "year": 23,
+        "num": 29,
+        "quote": 5
+      },
+      "ap1": 1,
+      "ap2": 18,
+      "ap1_rate": 0.0175,
+      "ap2_rate": 0.3158
+    },
+    {
+      "path": "knowledge/People/區秀詒.md",
+      "report": "reports/research/2026-05/區秀詒.md",
+      "atoms": 124,
+      "by_kind": {
+        "year": 73,
+        "num": 40,
+        "quote": 11
+      },
+      "ap1": 18,
+      "ap2": 20,
+      "ap1_rate": 0.1452,
+      "ap2_rate": 0.1613
+    },
+    {
+      "path": "knowledge/People/卓榮泰.md",
+      "report": "reports/research/2026-05/卓榮泰.md",
+      "atoms": 247,
+      "by_kind": {
+        "year": 82,
+        "num": 153,
+        "quote": 12
+      },
+      "ap1": 14,
+      "ap2": 52,
+      "ap1_rate": 0.0567,
+      "ap2_rate": 0.2105
+    },
+    {
+      "path": "knowledge/People/史明.md",
+      "report": "reports/research/2026-07/史明-outline.md",
+      "atoms": 71,
+      "by_kind": {
+        "year": 32,
+        "num": 37,
+        "quote": 2
+      },
+      "ap1": 11,
+      "ap2": 19,
+      "ap1_rate": 0.1549,
+      "ap2_rate": 0.2676
+    },
+    {
+      "path": "knowledge/People/吳哲宇.md",
+      "report": "reports/research/2026-04/吳哲宇.md",
+      "atoms": 127,
+      "by_kind": {
+        "year": 32,
+        "num": 84,
+        "quote": 11
+      },
+      "ap1": 15,
+      "ap2": 69,
+      "ap1_rate": 0.1181,
+      "ap2_rate": 0.5433
+    },
+    {
+      "path": "knowledge/People/吳明益.md",
+      "report": "reports/research/2026-07/吳明益.md",
+      "atoms": 95,
+      "by_kind": {
+        "year": 48,
+        "num": 36,
+        "quote": 11
+      },
+      "ap1": 2,
+      "ap2": 13,
+      "ap1_rate": 0.0211,
+      "ap2_rate": 0.1368
+    },
+    {
+      "path": "knowledge/People/呂冠緯.md",
+      "report": "reports/research/2026-06/呂冠緯.md",
+      "atoms": 114,
+      "by_kind": {
+        "year": 24,
+        "num": 69,
+        "quote": 21
+      },
+      "ap1": 7,
+      "ap2": 18,
+      "ap1_rate": 0.0614,
+      "ap2_rate": 0.1579
+    },
+    {
+      "path": "knowledge/People/大支.md",
+      "report": "reports/research/2026-07/大支-outline.md",
+      "atoms": 32,
+      "by_kind": {
+        "year": 22,
+        "num": 8,
+        "quote": 2
+      },
+      "ap1": 9,
+      "ap2": 11,
+      "ap1_rate": 0.2812,
+      "ap2_rate": 0.3438
+    },
+    {
+      "path": "knowledge/People/季麟連.md",
+      "report": "reports/research/2026-05/季麟連.md",
+      "atoms": 170,
+      "by_kind": {
+        "year": 54,
+        "num": 103,
+        "quote": 13
+      },
+      "ap1": 18,
+      "ap2": 48,
+      "ap1_rate": 0.1059,
+      "ap2_rate": 0.2824
+    },
+    {
+      "path": "knowledge/People/尊.md",
+      "report": "reports/research/2026-07/尊.md",
+      "atoms": 55,
+      "by_kind": {
+        "year": 27,
+        "num": 24,
+        "quote": 4
+      },
+      "ap1": 2,
+      "ap2": 20,
+      "ap1_rate": 0.0364,
+      "ap2_rate": 0.3636
+    },
+    {
+      "path": "knowledge/People/尹衍樑.md",
+      "report": "reports/research/2026-05/尹衍樑.md",
+      "atoms": 161,
+      "by_kind": {
+        "year": 54,
+        "num": 97,
+        "quote": 10
+      },
+      "ap1": 3,
+      "ap2": 30,
+      "ap1_rate": 0.0186,
+      "ap2_rate": 0.1863
+    },
+    {
+      "path": "knowledge/People/康士坦的變化球.md",
+      "report": "reports/research/2026-04/康士坦的變化球.md",
+      "atoms": 93,
+      "by_kind": {
+        "year": 34,
+        "num": 52,
+        "quote": 7
+      },
+      "ap1": 4,
+      "ap2": 27,
+      "ap1_rate": 0.043,
+      "ap2_rate": 0.2903
+    },
+    {
+      "path": "knowledge/People/張雨生.md",
+      "report": "reports/research/2026-04/張雨生.md",
+      "atoms": 61,
+      "by_kind": {
+        "year": 20,
+        "num": 38,
+        "quote": 3
+      },
+      "ap1": 7,
+      "ap2": 12,
+      "ap1_rate": 0.1148,
+      "ap2_rate": 0.1967
+    },
+    {
+      "path": "knowledge/People/徐佳瑩.md",
+      "report": "reports/research/2026-04/徐佳瑩.md",
+      "atoms": 64,
+      "by_kind": {
+        "year": 28,
+        "num": 32,
+        "quote": 4
+      },
+      "ap1": 7,
+      "ap2": 7,
+      "ap1_rate": 0.1094,
+      "ap2_rate": 0.1094
+    },
+    {
+      "path": "knowledge/People/徐巧芯.md",
+      "report": "reports/research/2026-05/徐巧芯.md",
+      "atoms": 173,
+      "by_kind": {
+        "year": 41,
+        "num": 120,
+        "quote": 12
+      },
+      "ap1": 15,
+      "ap2": 51,
+      "ap1_rate": 0.0867,
+      "ap2_rate": 0.2948
+    },
+    {
+      "path": "knowledge/People/杜潘芳格.md",
+      "report": "reports/research/2026-07/杜潘芳格.md",
+      "atoms": 71,
+      "by_kind": {
+        "year": 43,
+        "num": 22,
+        "quote": 6
+      },
+      "ap1": 4,
+      "ap2": 17,
+      "ap1_rate": 0.0563,
+      "ap2_rate": 0.2394
+    },
+    {
+      "path": "knowledge/People/林宥嘉.md",
+      "report": "reports/research/2026-04/林宥嘉.md",
+      "atoms": 89,
+      "by_kind": {
+        "year": 26,
+        "num": 59,
+        "quote": 4
+      },
+      "ap1": 2,
+      "ap2": 28,
+      "ap1_rate": 0.0225,
+      "ap2_rate": 0.3146
+    },
+    {
+      "path": "knowledge/People/林琪兒.md",
+      "report": "reports/research/2026-04/lin-qi-er.md",
+      "atoms": 132,
+      "by_kind": {
+        "year": 29,
+        "num": 90,
+        "quote": 13
+      },
+      "ap1": 6,
+      "ap2": 44,
+      "ap1_rate": 0.0455,
+      "ap2_rate": 0.3333
+    },
+    {
+      "path": "knowledge/People/林良.md",
+      "report": "reports/research/2026-04/林良.md",
+      "atoms": 111,
+      "by_kind": {
+        "year": 41,
+        "num": 63,
+        "quote": 7
+      },
+      "ap1": 9,
+      "ap2": 26,
+      "ap1_rate": 0.0811,
+      "ap2_rate": 0.2342
+    },
+    {
+      "path": "knowledge/People/柯智棠.md",
+      "report": "reports/research/2026-04/柯智棠.md",
+      "atoms": 89,
+      "by_kind": {
+        "year": 27,
+        "num": 37,
+        "quote": 25
+      },
+      "ap1": 1,
+      "ap2": 6,
+      "ap1_rate": 0.0112,
+      "ap2_rate": 0.0674
+    },
+    {
+      "path": "knowledge/People/楊丞琳.md",
+      "report": "reports/research/2026-04/楊丞琳.md",
+      "atoms": 241,
+      "by_kind": {
+        "year": 83,
+        "num": 151,
+        "quote": 7
+      },
+      "ap1": 12,
+      "ap2": 96,
+      "ap1_rate": 0.0498,
+      "ap2_rate": 0.3983
+    },
+    {
+      "path": "knowledge/People/楊維哲.md",
+      "report": "reports/research/2026-11/楊維哲.md",
+      "atoms": 154,
+      "by_kind": {
+        "year": 50,
+        "num": 73,
+        "quote": 31
+      },
+      "ap1": 1,
+      "ap2": 6,
+      "ap1_rate": 0.0065,
+      "ap2_rate": 0.039
+    },
+    {
+      "path": "knowledge/People/殷海光.md",
+      "report": "reports/research/2026-05/殷海光.md",
+      "atoms": 57,
+      "by_kind": {
+        "year": 28,
+        "num": 27,
+        "quote": 2
+      },
+      "ap1": 6,
+      "ap2": 12,
+      "ap1_rate": 0.1053,
+      "ap2_rate": 0.2105
+    },
+    {
+      "path": "knowledge/People/江振誠.md",
+      "report": "reports/research/2026-07/江振誠.md",
+      "atoms": 109,
+      "by_kind": {
+        "year": 31,
+        "num": 56,
+        "quote": 22
+      },
+      "ap1": 4,
+      "ap2": 12,
+      "ap1_rate": 0.0367,
+      "ap2_rate": 0.1101
+    },
+    {
+      "path": "knowledge/People/沈伯洋.md",
+      "report": "reports/research/2026-11/沈伯洋.md",
+      "atoms": 544,
+      "by_kind": {
+        "year": 76,
+        "num": 357,
+        "quote": 111
+      },
+      "ap1": 63,
+      "ap2": 100,
+      "ap1_rate": 0.1158,
+      "ap2_rate": 0.1838
+    },
+    {
+      "path": "knowledge/People/王福瑞.md",
+      "report": "reports/research/2026-05/王福瑞.md",
+      "atoms": 126,
+      "by_kind": {
+        "year": 77,
+        "num": 37,
+        "quote": 12
+      },
+      "ap1": 8,
+      "ap2": 12,
+      "ap1_rate": 0.0635,
+      "ap2_rate": 0.0952
+    },
+    {
+      "path": "knowledge/People/瘂弦.md",
+      "report": "reports/research/2026-05/taiwan-poets-2-postwar-modernism.md",
+      "atoms": 138,
+      "by_kind": {
+        "year": 60,
+        "num": 58,
+        "quote": 20
+      },
+      "ap1": 33,
+      "ap2": 52,
+      "ap1_rate": 0.2391,
+      "ap2_rate": 0.3768
+    },
+    {
+      "path": "knowledge/People/盧秀燕.md",
+      "report": "reports/research/2026-05/盧秀燕.md",
+      "atoms": 231,
+      "by_kind": {
+        "year": 73,
+        "num": 144,
+        "quote": 14
+      },
+      "ap1": 15,
+      "ap2": 82,
+      "ap1_rate": 0.0649,
+      "ap2_rate": 0.355
+    },
+    {
+      "path": "knowledge/People/簡立峰.md",
+      "report": "reports/research/2026-07/簡立峰-outline.md",
+      "atoms": 49,
+      "by_kind": {
+        "year": 17,
+        "num": 27,
+        "quote": 5
+      },
+      "ap1": 8,
+      "ap2": 11,
+      "ap1_rate": 0.1633,
+      "ap2_rate": 0.2245
+    },
+    {
+      "path": "knowledge/People/紀懷新.md",
+      "report": "reports/research/2026-06/紀懷新.md",
+      "atoms": 55,
+      "by_kind": {
+        "year": 16,
+        "num": 23,
+        "quote": 16
+      },
+      "ap1": 14,
+      "ap2": 16,
+      "ap1_rate": 0.2545,
+      "ap2_rate": 0.2909
+    },
+    {
+      "path": "knowledge/People/羅大佑.md",
+      "report": "reports/research/2026-06/羅大佑.md",
+      "atoms": 73,
+      "by_kind": {
+        "year": 38,
+        "num": 21,
+        "quote": 14
+      },
+      "ap1": 5,
+      "ap2": 18,
+      "ap1_rate": 0.0685,
+      "ap2_rate": 0.2466
+    },
+    {
+      "path": "knowledge/People/聶永真.md",
+      "report": "reports/research/2026-05/聶永真.md",
+      "atoms": 185,
+      "by_kind": {
+        "year": 87,
+        "num": 72,
+        "quote": 26
+      },
+      "ap1": 8,
+      "ap2": 29,
+      "ap1_rate": 0.0432,
+      "ap2_rate": 0.1568
+    },
+    {
+      "path": "knowledge/People/范曉萱.md",
+      "report": "reports/research/2026-04/范曉萱.md",
+      "atoms": 95,
+      "by_kind": {
+        "year": 33,
+        "num": 58,
+        "quote": 4
+      },
+      "ap1": 1,
+      "ap2": 14,
+      "ap1_rate": 0.0105,
+      "ap2_rate": 0.1474
+    },
+    {
+      "path": "knowledge/People/草東沒有派對.md",
+      "report": "reports/research/2026-04/草東沒有派對.md",
+      "atoms": 167,
+      "by_kind": {
+        "year": 48,
+        "num": 99,
+        "quote": 20
+      },
+      "ap1": 13,
+      "ap2": 61,
+      "ap1_rate": 0.0778,
+      "ap2_rate": 0.3653
+    },
+    {
+      "path": "knowledge/People/莫那·魯道.md",
+      "report": "reports/research/2026-06/莫那·魯道.md",
+      "atoms": 163,
+      "by_kind": {
+        "year": 60,
+        "num": 99,
+        "quote": 4
+      },
+      "ap1": 2,
+      "ap2": 23,
+      "ap1_rate": 0.0123,
+      "ap2_rate": 0.1411
+    },
+    {
+      "path": "knowledge/People/莫那能.md",
+      "report": "reports/research/2026-06/莫那能.md",
+      "atoms": 121,
+      "by_kind": {
+        "year": 65,
+        "num": 51,
+        "quote": 5
+      },
+      "ap1": 4,
+      "ap2": 32,
+      "ap1_rate": 0.0331,
+      "ap2_rate": 0.2645
+    },
+    {
+      "path": "knowledge/People/蔡英文.md",
+      "report": "reports/research/2026-06/蔡英文-evolve-20260614.md",
+      "atoms": 99,
+      "by_kind": {
+        "year": 45,
+        "num": 51,
+        "quote": 3
+      },
+      "ap1": 0,
+      "ap2": 27,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.2727
+    },
+    {
+      "path": "knowledge/People/蔣萬安.md",
+      "report": "reports/research/2026-11/蔣萬安.md",
+      "atoms": 790,
+      "by_kind": {
+        "year": 96,
+        "num": 583,
+        "quote": 111
+      },
+      "ap1": 60,
+      "ap2": 182,
+      "ap1_rate": 0.0759,
+      "ap2_rate": 0.2304
+    },
+    {
+      "path": "knowledge/People/蕭上農.md",
+      "report": "reports/research/2026-04/蕭上農.md",
+      "atoms": 46,
+      "by_kind": {
+        "year": 24,
+        "num": 16,
+        "quote": 6
+      },
+      "ap1": 2,
+      "ap2": 3,
+      "ap1_rate": 0.0435,
+      "ap2_rate": 0.0652
+    },
+    {
+      "path": "knowledge/People/蘇巧慧.md",
+      "report": "reports/factcheck/2026-11/pr1963-蘇巧慧.md",
+      "atoms": 67,
+      "by_kind": {
+        "year": 30,
+        "num": 32,
+        "quote": 5
+      },
+      "ap1": 1,
+      "ap2": 13,
+      "ap1_rate": 0.0149,
+      "ap2_rate": 0.194
+    },
+    {
+      "path": "knowledge/People/賈永婕.md",
+      "report": "reports/research/2026-05/賈永婕-deep-evolve.md",
+      "atoms": 119,
+      "by_kind": {
+        "year": 38,
+        "num": 69,
+        "quote": 12
+      },
+      "ap1": 5,
+      "ap2": 34,
+      "ap1_rate": 0.042,
+      "ap2_rate": 0.2857
+    },
+    {
+      "path": "knowledge/People/賴瑞隆.md",
+      "report": "reports/research/2026-11/賴瑞隆.md",
+      "atoms": 39,
+      "by_kind": {
+        "year": 15,
+        "num": 24,
+        "quote": 0
+      },
+      "ap1": 11,
+      "ap2": 11,
+      "ap1_rate": 0.2821,
+      "ap2_rate": 0.2821
+    },
+    {
+      "path": "knowledge/People/這群人.md",
+      "report": "reports/research/2026-11/這群人.md",
+      "atoms": 241,
+      "by_kind": {
+        "year": 65,
+        "num": 134,
+        "quote": 42
+      },
+      "ap1": 3,
+      "ap2": 14,
+      "ap1_rate": 0.0124,
+      "ap2_rate": 0.0581
+    },
+    {
+      "path": "knowledge/People/鄧麗君.md",
+      "report": "reports/research/2026-04/鄧麗君.md",
+      "atoms": 123,
+      "by_kind": {
+        "year": 35,
+        "num": 78,
+        "quote": 10
+      },
+      "ap1": 5,
+      "ap2": 24,
+      "ap1_rate": 0.0407,
+      "ap2_rate": 0.1951
+    },
+    {
+      "path": "knowledge/People/鄭宜農.md",
+      "report": "reports/research/2026-04/鄭宜農.md",
+      "atoms": 125,
+      "by_kind": {
+        "year": 64,
+        "num": 51,
+        "quote": 10
+      },
+      "ap1": 7,
+      "ap2": 43,
+      "ap1_rate": 0.056,
+      "ap2_rate": 0.344
+    },
+    {
+      "path": "knowledge/People/鄭愁予.md",
+      "report": "reports/research/2026-05/taiwan-poets-2-postwar-modernism.md",
+      "atoms": 133,
+      "by_kind": {
+        "year": 69,
+        "num": 54,
+        "quote": 10
+      },
+      "ap1": 16,
+      "ap2": 58,
+      "ap1_rate": 0.1203,
+      "ap2_rate": 0.4361
+    },
+    {
+      "path": "knowledge/People/鄭文琦.md",
+      "report": "reports/research/2026-05/鄭文琦.md",
+      "atoms": 99,
+      "by_kind": {
+        "year": 51,
+        "num": 42,
+        "quote": 6
+      },
+      "ap1": 4,
+      "ap2": 20,
+      "ap1_rate": 0.0404,
+      "ap2_rate": 0.202
+    },
+    {
+      "path": "knowledge/People/鐵牛杰哥.md",
+      "report": "reports/research/2026-11/鐵牛杰哥.md",
+      "atoms": 150,
+      "by_kind": {
+        "year": 44,
+        "num": 63,
+        "quote": 43
+      },
+      "ap1": 3,
+      "ap2": 3,
+      "ap1_rate": 0.02,
+      "ap2_rate": 0.02
+    },
+    {
+      "path": "knowledge/People/阿爆.md",
+      "report": "reports/research/2026-04/阿爆.md",
+      "atoms": 88,
+      "by_kind": {
+        "year": 42,
+        "num": 35,
+        "quote": 11
+      },
+      "ap1": 10,
+      "ap2": 27,
+      "ap1_rate": 0.1136,
+      "ap2_rate": 0.3068
+    },
+    {
+      "path": "knowledge/People/阿神.md",
+      "report": "reports/research/2026-07/阿神.md",
+      "atoms": 112,
+      "by_kind": {
+        "year": 33,
+        "num": 73,
+        "quote": 6
+      },
+      "ap1": 0,
+      "ap2": 44,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.3929
+    },
+    {
+      "path": "knowledge/People/陳建騏.md",
+      "report": "reports/research/2026-04/陳建騏.md",
+      "atoms": 87,
+      "by_kind": {
+        "year": 41,
+        "num": 36,
+        "quote": 10
+      },
+      "ap1": 9,
+      "ap2": 17,
+      "ap1_rate": 0.1034,
+      "ap2_rate": 0.1954
+    },
+    {
+      "path": "knowledge/People/陳致中.md",
+      "report": "reports/research/2026-08/陳致中.md",
+      "atoms": 285,
+      "by_kind": {
+        "year": 62,
+        "num": 185,
+        "quote": 38
+      },
+      "ap1": 0,
+      "ap2": 10,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0351
+    },
+    {
+      "path": "knowledge/People/馬英九.md",
+      "report": "reports/research/2026-05/馬英九.md",
+      "atoms": 338,
+      "by_kind": {
+        "year": 98,
+        "num": 232,
+        "quote": 8
+      },
+      "ap1": 4,
+      "ap2": 65,
+      "ap1_rate": 0.0118,
+      "ap2_rate": 0.1923
+    },
+    {
+      "path": "knowledge/People/魏如萱.md",
+      "report": "reports/research/2026-04/魏如萱.md",
+      "atoms": 156,
+      "by_kind": {
+        "year": 58,
+        "num": 84,
+        "quote": 14
+      },
+      "ap1": 11,
+      "ap2": 67,
+      "ap1_rate": 0.0705,
+      "ap2_rate": 0.4295
+    },
+    {
+      "path": "knowledge/People/魚條.md",
+      "report": "reports/research/2026-04/魚條.md",
+      "atoms": 50,
+      "by_kind": {
+        "year": 16,
+        "num": 27,
+        "quote": 7
+      },
+      "ap1": 1,
+      "ap2": 9,
+      "ap1_rate": 0.02,
+      "ap2_rate": 0.18
+    },
+    {
+      "path": "knowledge/People/黃仁勳.md",
+      "report": "reports/research/2026-06/黃仁勳-evolve.md",
+      "atoms": 99,
+      "by_kind": {
+        "year": 38,
+        "num": 55,
+        "quote": 6
+      },
+      "ap1": 68,
+      "ap2": 23,
+      "ap1_rate": 0.6869,
+      "ap2_rate": 0.2323
+    },
+    {
+      "path": "knowledge/People/黃大煒.md",
+      "report": "reports/research/2026-06/黃大煒.md",
+      "atoms": 101,
+      "by_kind": {
+        "year": 32,
+        "num": 48,
+        "quote": 21
+      },
+      "ap1": 1,
+      "ap2": 16,
+      "ap1_rate": 0.0099,
+      "ap2_rate": 0.1584
+    },
+    {
+      "path": "knowledge/People/黃少雍.md",
+      "report": "reports/research/2026-04/黃少雍.md",
+      "atoms": 52,
+      "by_kind": {
+        "year": 15,
+        "num": 27,
+        "quote": 10
+      },
+      "ap1": 1,
+      "ap2": 5,
+      "ap1_rate": 0.0192,
+      "ap2_rate": 0.0962
+    },
+    {
+      "path": "knowledge/People/黃崇仁.md",
+      "report": "reports/research/2026-08/黃崇仁.md",
+      "atoms": 223,
+      "by_kind": {
+        "year": 64,
+        "num": 144,
+        "quote": 15
+      },
+      "ap1": 1,
+      "ap2": 25,
+      "ap1_rate": 0.0045,
+      "ap2_rate": 0.1121
+    },
+    {
+      "path": "knowledge/People/齊柏林.md",
+      "report": "reports/research/2026-11/齊柏林.md",
+      "atoms": 155,
+      "by_kind": {
+        "year": 38,
+        "num": 99,
+        "quote": 18
+      },
+      "ap1": 1,
+      "ap2": 1,
+      "ap1_rate": 0.0065,
+      "ap2_rate": 0.0065
+    },
+    {
+      "path": "knowledge/Society/中華台北.md",
+      "report": "reports/research/2026-06/中華台北.md",
+      "atoms": 112,
+      "by_kind": {
+        "year": 56,
+        "num": 42,
+        "quote": 14
+      },
+      "ap1": 5,
+      "ap2": 14,
+      "ap1_rate": 0.0446,
+      "ap2_rate": 0.125
+    },
+    {
+      "path": "knowledge/Society/台北吸菸室.md",
+      "report": "reports/research/2026-07/台北吸菸室.md",
+      "atoms": 158,
+      "by_kind": {
+        "year": 44,
+        "num": 98,
+        "quote": 16
+      },
+      "ap1": 1,
+      "ap2": 5,
+      "ap1_rate": 0.0063,
+      "ap2_rate": 0.0316
+    },
+    {
+      "path": "knowledge/Society/台灣少子化危機.md",
+      "report": "reports/research/2026-06/台灣少子化危機.md",
+      "atoms": 159,
+      "by_kind": {
+        "year": 45,
+        "num": 92,
+        "quote": 22
+      },
+      "ap1": 5,
+      "ap2": 51,
+      "ap1_rate": 0.0314,
+      "ap2_rate": 0.3208
+    },
+    {
+      "path": "knowledge/Society/台灣新冠疫情與疫苗.md",
+      "report": "reports/research/2026-08/台灣新冠疫情與疫苗.md",
+      "atoms": 575,
+      "by_kind": {
+        "year": 103,
+        "num": 444,
+        "quote": 28
+      },
+      "ap1": 4,
+      "ap2": 44,
+      "ap1_rate": 0.007,
+      "ap2_rate": 0.0765
+    },
+    {
+      "path": "knowledge/Society/台灣的年級生世代.md",
+      "report": "reports/research/2026-06/台灣的年級生世代.md",
+      "atoms": 175,
+      "by_kind": {
+        "year": 74,
+        "num": 96,
+        "quote": 5
+      },
+      "ap1": 0,
+      "ap2": 29,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1657
+    },
+    {
+      "path": "knowledge/Society/台灣與史瓦帝尼.md",
+      "report": "reports/research/2026-05/taiwan-eswatini.md",
+      "atoms": 191,
+      "by_kind": {
+        "year": 68,
+        "num": 119,
+        "quote": 4
+      },
+      "ap1": 2,
+      "ap2": 54,
+      "ap1_rate": 0.0105,
+      "ap2_rate": 0.2827
+    },
+    {
+      "path": "knowledge/Society/台灣與核能的討論.md",
+      "report": "reports/research/2026-11/台灣與核能的討論.md",
+      "atoms": 300,
+      "by_kind": {
+        "year": 40,
+        "num": 225,
+        "quote": 35
+      },
+      "ap1": 9,
+      "ap2": 9,
+      "ap1_rate": 0.03,
+      "ap2_rate": 0.03
+    },
+    {
+      "path": "knowledge/Society/台灣體育發展與奧運.md",
+      "report": "reports/research/2026-06/台灣體育與奧運.md",
+      "atoms": 214,
+      "by_kind": {
+        "year": 99,
+        "num": 112,
+        "quote": 3
+      },
+      "ap1": 11,
+      "ap2": 48,
+      "ap1_rate": 0.0514,
+      "ap2_rate": 0.2243
+    },
+    {
+      "path": "knowledge/Society/台灣高等教育擴張與退場.md",
+      "report": "reports/research/2026-07/台灣高等教育擴張與退場.md",
+      "atoms": 172,
+      "by_kind": {
+        "year": 54,
+        "num": 101,
+        "quote": 17
+      },
+      "ap1": 1,
+      "ap2": 26,
+      "ap1_rate": 0.0058,
+      "ap2_rate": 0.1512
+    },
+    {
+      "path": "knowledge/Society/國定假日.md",
+      "report": "reports/research/2026-06/國定假日.md",
+      "atoms": 241,
+      "by_kind": {
+        "year": 58,
+        "num": 159,
+        "quote": 24
+      },
+      "ap1": 11,
+      "ap2": 30,
+      "ap1_rate": 0.0456,
+      "ap2_rate": 0.1245
+    },
+    {
+      "path": "knowledge/Society/報導者.md",
+      "report": "reports/research/2026-06/報導者-evolve-20260614.md",
+      "atoms": 209,
+      "by_kind": {
+        "year": 50,
+        "num": 142,
+        "quote": 17
+      },
+      "ap1": 2,
+      "ap2": 16,
+      "ap1_rate": 0.0096,
+      "ap2_rate": 0.0766
+    },
+    {
+      "path": "knowledge/Society/外送專法.md",
+      "report": "reports/research/2026-07/外送專法.md",
+      "atoms": 311,
+      "by_kind": {
+        "year": 43,
+        "num": 224,
+        "quote": 44
+      },
+      "ap1": 6,
+      "ap2": 32,
+      "ap1_rate": 0.0193,
+      "ap2_rate": 0.1029
+    },
+    {
+      "path": "knowledge/Society/天下雜誌.md",
+      "report": "reports/research/2026-06/天下雜誌.md",
+      "atoms": 105,
+      "by_kind": {
+        "year": 52,
+        "num": 43,
+        "quote": 10
+      },
+      "ap1": 0,
+      "ap2": 24,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.2286
+    },
+    {
+      "path": "knowledge/Society/巴拉圭與台灣.md",
+      "report": "reports/research/2026-05/巴拉圭與台灣.md",
+      "atoms": 85,
+      "by_kind": {
+        "year": 30,
+        "num": 55,
+        "quote": 0
+      },
+      "ap1": 6,
+      "ap2": 13,
+      "ap1_rate": 0.0706,
+      "ap2_rate": 0.1529
+    },
+    {
+      "path": "knowledge/Society/想想論壇.md",
+      "report": "reports/research/2026-05/想想論壇.md",
+      "atoms": 200,
+      "by_kind": {
+        "year": 59,
+        "num": 125,
+        "quote": 16
+      },
+      "ap1": 17,
+      "ap2": 62,
+      "ap1_rate": 0.085,
+      "ap2_rate": 0.31
+    },
+    {
+      "path": "knowledge/Society/把法律當程式碼.md",
+      "report": "reports/research/2026-12/把法律當程式碼.md",
+      "atoms": 169,
+      "by_kind": {
+        "year": 31,
+        "num": 112,
+        "quote": 26
+      },
+      "ap1": 0,
+      "ap2": 5,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0296
+    },
+    {
+      "path": "knowledge/Society/法輪功在台灣.md",
+      "report": "reports/research/2026-05/法輪功在台灣.md",
+      "atoms": 47,
+      "by_kind": {
+        "year": 14,
+        "num": 32,
+        "quote": 1
+      },
+      "ap1": 4,
+      "ap2": 15,
+      "ap1_rate": 0.0851,
+      "ap2_rate": 0.3191
+    },
+    {
+      "path": "knowledge/Society/泛科學.md",
+      "report": "reports/research/2026-05/泛科學.md",
+      "atoms": 62,
+      "by_kind": {
+        "year": 34,
+        "num": 25,
+        "quote": 3
+      },
+      "ap1": 0,
+      "ap2": 12,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1935
+    },
+    {
+      "path": "knowledge/Society/統戰團.md",
+      "report": "reports/research/2026-05/統戰團.md",
+      "atoms": 43,
+      "by_kind": {
+        "year": 23,
+        "num": 16,
+        "quote": 4
+      },
+      "ap1": 6,
+      "ap2": 16,
+      "ap1_rate": 0.1395,
+      "ap2_rate": 0.3721
+    },
+    {
+      "path": "knowledge/Society/苯駢芘食安事件.md",
+      "report": "reports/research/2026-07/苯駢芘食安事件.md",
+      "atoms": 274,
+      "by_kind": {
+        "year": 21,
+        "num": 246,
+        "quote": 7
+      },
+      "ap1": 7,
+      "ap2": 51,
+      "ap1_rate": 0.0255,
+      "ap2_rate": 0.1861
+    },
+    {
+      "path": "knowledge/Society/複雜生活節.md",
+      "report": "reports/research/2026-06/複雜生活節.md",
+      "atoms": 133,
+      "by_kind": {
+        "year": 33,
+        "num": 72,
+        "quote": 28
+      },
+      "ap1": 5,
+      "ap2": 34,
+      "ap1_rate": 0.0376,
+      "ap2_rate": 0.2556
+    },
+    {
+      "path": "knowledge/Society/誰算低薪.md",
+      "report": "reports/research/2026-09/誰算低薪.md",
+      "atoms": 127,
+      "by_kind": {
+        "year": 9,
+        "num": 110,
+        "quote": 8
+      },
+      "ap1": 10,
+      "ap2": 13,
+      "ap1_rate": 0.0787,
+      "ap2_rate": 0.1024
+    },
+    {
+      "path": "knowledge/Society/醫療法.md",
+      "report": "reports/research/2026-07/醫療法-三班護病比深化.md",
+      "atoms": 324,
+      "by_kind": {
+        "year": 79,
+        "num": 225,
+        "quote": 20
+      },
+      "ap1": 32,
+      "ap2": 124,
+      "ap1_rate": 0.0988,
+      "ap2_rate": 0.3827
+    },
+    {
+      "path": "knowledge/Society/雜學校.md",
+      "report": "reports/research/2026-05/za-share.md",
+      "atoms": 124,
+      "by_kind": {
+        "year": 44,
+        "num": 68,
+        "quote": 12
+      },
+      "ap1": 2,
+      "ap2": 38,
+      "ap1_rate": 0.0161,
+      "ap2_rate": 0.3065
+    },
+    {
+      "path": "knowledge/Society/黑熊學院.md",
+      "report": "reports/research/2026-06/黑熊學院.md",
+      "atoms": 121,
+      "by_kind": {
+        "year": 21,
+        "num": 72,
+        "quote": 28
+      },
+      "ap1": 11,
+      "ap2": 17,
+      "ap1_rate": 0.0909,
+      "ap2_rate": 0.1405
+    },
+    {
+      "path": "knowledge/Technology/AI供應鏈海外設廠.md",
+      "report": "reports/research/2026-07/半導體供應鏈草稿地圖.md",
+      "atoms": 12,
+      "by_kind": {
+        "year": 5,
+        "num": 7,
+        "quote": 0
+      },
+      "ap1": 3,
+      "ap2": 5,
+      "ap1_rate": 0.25,
+      "ap2_rate": 0.4167
+    },
+    {
+      "path": "knowledge/Technology/AI硬體供應鏈.md",
+      "report": "reports/research/2026-07/半導體供應鏈草稿地圖.md",
+      "atoms": 9,
+      "by_kind": {
+        "year": 3,
+        "num": 6,
+        "quote": 0
+      },
+      "ap1": 0,
+      "ap2": 1,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.1111
+    },
+    {
+      "path": "knowledge/Technology/Computex.md",
+      "report": "reports/research/2026-12/computex-rewrite-2026-12-02.md",
+      "atoms": 211,
+      "by_kind": {
+        "year": 72,
+        "num": 122,
+        "quote": 17
+      },
+      "ap1": 0,
+      "ap2": 12,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0569
+    },
+    {
+      "path": "knowledge/Technology/NVIDIA在台灣.md",
+      "report": "reports/research/2026-06/NVIDIA在台灣.md",
+      "atoms": 219,
+      "by_kind": {
+        "year": 55,
+        "num": 143,
+        "quote": 21
+      },
+      "ap1": 6,
+      "ap2": 50,
+      "ap1_rate": 0.0274,
+      "ap2_rate": 0.2283
+    },
+    {
+      "path": "knowledge/Technology/justfont與台灣字體發展.md",
+      "report": "reports/research/2026-06/justfont與台灣字體發展.md",
+      "atoms": 166,
+      "by_kind": {
+        "year": 66,
+        "num": 82,
+        "quote": 18
+      },
+      "ap1": 4,
+      "ap2": 36,
+      "ap1_rate": 0.0241,
+      "ap2_rate": 0.2169
+    },
+    {
+      "path": "knowledge/Technology/半導體用水與台灣水資源.md",
+      "report": "reports/research/2026-07/半導體供應鏈草稿地圖.md",
+      "atoms": 6,
+      "by_kind": {
+        "year": 4,
+        "num": 2,
+        "quote": 0
+      },
+      "ap1": 2,
+      "ap2": 2,
+      "ap1_rate": 0.3333,
+      "ap2_rate": 0.3333
+    },
+    {
+      "path": "knowledge/Technology/台灣BIM與營建科技.md",
+      "report": "reports/research/2026-05/台灣BIM與營建科技.md",
+      "atoms": 189,
+      "by_kind": {
+        "year": 66,
+        "num": 96,
+        "quote": 27
+      },
+      "ap1": 18,
+      "ap2": 53,
+      "ap1_rate": 0.0952,
+      "ap2_rate": 0.2804
+    },
+    {
+      "path": "knowledge/Technology/台灣的電力與半導體.md",
+      "report": "reports/research/2026-07/半導體供應鏈草稿地圖.md",
+      "atoms": 14,
+      "by_kind": {
+        "year": 7,
+        "num": 7,
+        "quote": 0
+      },
+      "ap1": 5,
+      "ap2": 2,
+      "ap1_rate": 0.3571,
+      "ap2_rate": 0.1429
+    },
+    {
+      "path": "knowledge/Technology/台灣網路社群遷徙史.md",
+      "report": "reports/research/2026-06/台灣網路社群遷徙史-evolve-20260614.md",
+      "atoms": 201,
+      "by_kind": {
+        "year": 76,
+        "num": 115,
+        "quote": 10
+      },
+      "ap1": 4,
+      "ap2": 50,
+      "ap1_rate": 0.0199,
+      "ap2_rate": 0.2488
+    },
+    {
+      "path": "knowledge/Technology/台灣行動支付.md",
+      "report": "reports/research/2026-09/台灣行動支付.md",
+      "atoms": 42,
+      "by_kind": {
+        "year": 10,
+        "num": 31,
+        "quote": 1
+      },
+      "ap1": 0,
+      "ap2": 1,
+      "ap1_rate": 0.0,
+      "ap2_rate": 0.0238
+    },
+    {
+      "path": "knowledge/Technology/台灣鎢供應鏈.md",
+      "report": "reports/research/2026-07/台灣鎢供應鏈.md",
+      "atoms": 128,
+      "by_kind": {
+        "year": 28,
+        "num": 94,
+        "quote": 6
+      },
+      "ap1": 1,
+      "ap2": 12,
+      "ap1_rate": 0.0078,
+      "ap2_rate": 0.0938
+    },
+    {
+      "path": "knowledge/Technology/海底電纜.md",
+      "report": "reports/research/2026-04/海底電纜.md",
+      "atoms": 216,
+      "by_kind": {
+        "year": 47,
+        "num": 153,
+        "quote": 16
+      },
+      "ap1": 5,
+      "ap2": 22,
+      "ap1_rate": 0.0231,
+      "ap2_rate": 0.1019
+    },
+    {
+      "path": "knowledge/Technology/開放文化基金會.md",
+      "report": "reports/research/2026-06/開放文化基金會.md",
+      "atoms": 81,
+      "by_kind": {
+        "year": 25,
+        "num": 37,
+        "quote": 19
+      },
+      "ap1": 4,
+      "ap2": 20,
+      "ap1_rate": 0.0494,
+      "ap2_rate": 0.2469
+    },
+    {
+      "path": "knowledge/Technology/雷亞遊戲.md",
+      "report": "reports/research/2026-05/雷亞遊戲.md",
+      "atoms": 281,
+      "by_kind": {
+        "year": 108,
+        "num": 159,
+        "quote": 14
+      },
+      "ap1": 4,
+      "ap2": 64,
+      "ap1_rate": 0.0142,
+      "ap2_rate": 0.2278
+    }
+  ]
+}
