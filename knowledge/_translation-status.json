@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T19:47:36+08:00",
-    "zhCommitHead": "49a21ff82f",
+    "lastUpdated": "2026-12-18T19:57:00+08:00",
+    "zhCommitHead": "4e265d7825",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -28,73 +28,73 @@
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1204,
+        "fresh": 1205,
         "stale": 1,
-        "metadata_stale": 102,
+        "metadata_stale": 101,
         "missing": 148,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1231,
+        "fresh": 1232,
         "stale": 3,
-        "metadata_stale": 75,
+        "metadata_stale": 74,
         "missing": 146,
         "orphan": 0
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1247,
+        "fresh": 1248,
         "stale": 6,
-        "metadata_stale": 55,
+        "metadata_stale": 54,
         "missing": 147,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1244,
+        "fresh": 1245,
         "stale": 5,
-        "metadata_stale": 61,
+        "metadata_stale": 60,
         "missing": 145,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 11,
-        "metadata_stale": 78,
+        "metadata_stale": 77,
         "missing": 150,
         "orphan": 0
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1193,
+        "fresh": 1194,
         "stale": 10,
-        "metadata_stale": 105,
+        "metadata_stale": 104,
         "missing": 147,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1239,
+        "fresh": 1240,
         "stale": 4,
-        "metadata_stale": 68,
+        "metadata_stale": 67,
         "missing": 144,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 23,
         "metadata_stale": 94,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 7,
-        "metadata_stale": 76,
+        "metadata_stale": 75,
         "missing": 144,
         "orphan": 0
       },
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1147,
+        "fresh": 1149,
         "stale": 28,
-        "metadata_stale": 134,
-        "missing": 146,
+        "metadata_stale": 133,
+        "missing": 145,
         "orphan": 0
       }
     },
@@ -11598,20 +11598,18 @@
         "ja": {
           "path": "ja/Economy/taiwan-agricultural-modernization.md",
           "translatedFrom": "Economy/台灣農業現代化發展.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:8c2c2c2ee5f2b237",
           "sourceBodyHash": "sha256:c2c5a393d951d7c5",
-          "translatedAt": "2026-11-18T12:47:14.857546+00:00",
+          "translatedAt": "2026-12-18T11:47:58.816055+00:00",
           "translationLastCommit": "76e941bd",
           "translationLastModified": "2026-11-18T20:59:56+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 26241,
+          "bytes": 26910,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Economy/taiwan-agricultural-modernization.md",
@@ -89203,38 +89201,34 @@
         "fr": {
           "path": "fr/Society/taiwan-zoos.md",
           "translatedFrom": "Society/台灣有哪些動物園.md",
-          "sourceCommitSha": "497d584ab6",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:71551db4749c3273",
           "sourceBodyHash": "sha256:bdae8f77b941b865",
-          "translatedAt": "2026-12-05T10:20:31.315335+00:00",
+          "translatedAt": "2026-12-18T11:48:27.896406+00:00",
           "translationLastCommit": "77e33082",
           "translationLastModified": "2026-12-05T19:30:39+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 33697,
+          "bytes": 34237,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-zoos.md",
           "translatedFrom": "Society/台灣有哪些動物園.md",
-          "sourceCommitSha": "497d584ab6",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:71551db4749c3273",
           "sourceBodyHash": "sha256:bdae8f77b941b865",
-          "translatedAt": "2026-12-05T09:34:44.152193+00:00",
+          "translatedAt": "2026-12-18T11:48:43.632825+00:00",
           "translationLastCommit": "5df31de8",
           "translationLastModified": "2026-12-05T17:43:39+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 37006,
+          "bytes": 37644,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/taiwan-zoos.md",
@@ -89293,20 +89287,18 @@
         "ar": {
           "path": "ar/Society/taiwan-zoos.md",
           "translatedFrom": "Society/台灣有哪些動物園.md",
-          "sourceCommitSha": "497d584ab6",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:71551db4749c3273",
           "sourceBodyHash": "sha256:bdae8f77b941b865",
-          "translatedAt": "2026-12-05T09:09:43.591396+00:00",
+          "translatedAt": "2026-12-18T11:50:32.526599+00:00",
           "translationLastCommit": "cae8a5e5",
           "translationLastModified": "2026-12-05T17:44:29+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 43107,
+          "bytes": 43932,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Society/taiwan-zoos.md",
@@ -92877,20 +92869,18 @@
         "ko": {
           "path": "ko/Society/koreans-in-taiwan.md",
           "translatedFrom": "Society/韓國人在台灣.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:89564eca20ccb1a4",
           "sourceBodyHash": "sha256:aa22cde38abe8c50",
-          "translatedAt": "2026-09-12T19:49:07+08:00",
+          "translatedAt": "2026-12-18T11:48:31.141224+00:00",
           "translationLastCommit": "1dd00333",
           "translationLastModified": "2026-10-31T08:37:26+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 27640,
+          "bytes": 28180,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/koreans-in-taiwan.md",
@@ -93027,20 +93017,18 @@
         "de": {
           "path": "de/Society/koreans-in-taiwan.md",
           "translatedFrom": "Society/韓國人在台灣.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:89564eca20ccb1a4",
           "sourceBodyHash": "sha256:aa22cde38abe8c50",
-          "translatedAt": "2026-09-18T00:53:15+08:00",
+          "translatedAt": "2026-12-18T11:53:45.870253+00:00",
           "translationLastCommit": "77172bdf",
           "translationLastModified": "2026-10-10T23:15:27+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 29201,
+          "bytes": 29771,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -98593,20 +98581,18 @@
         "es": {
           "path": "es/Nature/shanlinxi-forest.md",
           "translatedFrom": "Nature/杉林溪.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:bc1981684ea96389",
           "sourceBodyHash": "sha256:8fca360e2bf80295",
-          "translatedAt": "2026-11-06T07:12:52.242439+00:00",
+          "translatedAt": "2026-12-18T11:48:12.304899+00:00",
           "translationLastCommit": "f1fd5706",
           "translationLastModified": "2026-11-06T16:44:21+08:00",
           "inferred": false,
           "footnoteDefs": 14,
-          "bytes": 31706,
+          "bytes": 32168,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Nature/shanlinxi-forest.md",
@@ -98663,20 +98649,18 @@
         "pt": {
           "path": "pt/Nature/shanlinxi-forest.md",
           "translatedFrom": "Nature/杉林溪.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:bc1981684ea96389",
           "sourceBodyHash": "sha256:8fca360e2bf80295",
-          "translatedAt": "2026-11-06T04:24:13.858704+00:00",
+          "translatedAt": "2026-12-18T11:48:57.032896+00:00",
           "translationLastCommit": "3cc33989",
           "translationLastModified": "2026-11-06T14:08:32+08:00",
           "inferred": false,
           "footnoteDefs": 14,
-          "bytes": 29267,
+          "bytes": 29789,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Nature/shanlinxi-forest.md",
@@ -114271,7 +114255,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 33833,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -170062,12 +170059,12 @@
           "sourceCommitSha": "5b88d3fbff",
           "sourceContentHash": "sha256:29ee16f25cde68b4",
           "sourceBodyHash": "sha256:fa9994749dd8a224",
-          "translatedAt": "2026-12-17T04:57:37+08:00",
+          "translatedAt": "2026-12-18T08:28:52+08:00",
           "translationLastCommit": "bfdc790b",
           "translationLastModified": "2026-12-17T06:30:30+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 21560,
+          "bytes": 21649,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -211013,7 +211010,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/criminal-code-article-100.md",
+          "translatedFrom": "History/刑法一百條.md",
+          "sourceCommitSha": "00af0dea11",
+          "sourceContentHash": "sha256:5e692c36a081bbea",
+          "sourceBodyHash": "sha256:82f48353c7b49d9a",
+          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 70477,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/criminal-code-article-100.md",
@@ -211041,8 +211051,8 @@
           "sourceContentHash": "sha256:5e692c36a081bbea",
           "sourceBodyHash": "sha256:82f48353c7b49d9a",
           "translatedAt": "2026-12-18T08:30:05+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4e265d78",
+          "translationLastModified": "2026-12-18T19:47:37+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35466,
@@ -211614,8 +211624,8 @@
           "sourceContentHash": "sha256:6778bf09528a8bfa",
           "sourceBodyHash": "sha256:581f50d9ee18deed",
           "translatedAt": "2026-12-18T08:30:05+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "4e265d78",
+          "translationLastModified": "2026-12-18T19:47:37+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 34825,
@@ -251821,8 +251831,8 @@
           "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-18T10:43:00.015189+00:00",
-          "translationLastCommit": "e834cfb9",
-          "translationLastModified": "2026-12-15T05:53:45+08:00",
+          "translationLastCommit": "4e265d78",
+          "translationLastModified": "2026-12-18T19:47:37+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 32899,
@@ -262753,20 +262763,18 @@
         "id": {
           "path": "id/Culture/atayal-people.md",
           "translatedFrom": "Culture/泰雅族.md",
-          "sourceCommitSha": "0cc9a79ae",
+          "sourceCommitSha": "f976b8001c",
           "sourceContentHash": "sha256:1c51bf71c790291d",
           "sourceBodyHash": "sha256:fe2d6808b4b9fb38",
-          "translatedAt": "2026-09-18T00:53:06+08:00",
+          "translatedAt": "2026-12-18T11:49:38.933790+00:00",
           "translationLastCommit": "f4892bab",
           "translationLastModified": "2026-09-19T11:51:58+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 25087,
+          "bytes": 25723,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/atayal-people.md",
