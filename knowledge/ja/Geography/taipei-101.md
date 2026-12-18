@@ -1,36 +1,36 @@
 ---
-title: '台北101：番犬から「金色の蛇」へ――ランドマークに刻まれた政経と風水の大博打'
-description: '台北101は単なる超高層ビルではない。陳水扁と彭淮南の政経的駆け引き、李祖原の風水実験、そしてアレックス・ホノルドにとっての「ラスボス」でもあった。59階から101階への変遷をたどり、「聚宝盆」の裏に潜む権力と神秘に迫る。'
+title: '台北101： 「番犬」から「黄金の蛇」へ、あるランドマークが背負った政経と風水の賭け'
+description: '2002年3月31日の強震により、56階まで建設されていた現場のクレーンが折れ、作業員5名の命が失われました。台北101は台湾初の大型BOT事業であり、高さ508メートルを誇り、2004年の完成後は6年間にわたり世界一高いビルとして君臨しました。87階から92階の間には、直径5.5メートルの660トンものチューンド・マス・ダンパー（TMD）が吊るされており、揺れを30〜40%軽減します。2014年には、頂新がマレーシアのIOIグループへ株式を売却しようとした計画が政府の反対により白紙となりました。総建設費は約NT$580億、運営権は70年です。2025年にはLEED v5とWELL v2のダブルプラチナ認証を取得しました。2026年1月には、アレックス・オノルドが92分間で素手での登頂に成功しています。'
 date: 2026-05-04
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '地標'
 tags:
   [
-    台北101,
-    李祖原,
-    陳水扁,
-    風水建築,
-    BOT,
-    股權爭議,
-    Alex Honnold,
-    阻尼器,
-    綠建築,
-    世界紀錄,
-    跨年煙火,
-    社会成本,
+    '台北101',
+    '李祖原',
+    '陳水扁',
+    '風水建築',
+    'BOT',
+    '株式争議',
+    'Alex Honnold',
+    'ダンパー',
+    'グリーンビルディング',
+    '世界記録',
+    'カウントダウン花火',
+    '社会的コスト',
   ]
-readingTime: 25
+subcategory: '地標'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Geography/台北101.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Geography/台北101.md'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: 2026-05-09T14:29:09+08:00
+translatedAt: '2026-12-18T15:42:35.993318+00:00'
 ---
 
 # 台北101：番犬から「金色の蛇」へ――ランドマークに刻まれた政経と風水の大博打
