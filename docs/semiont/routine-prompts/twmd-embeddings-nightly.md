@@ -7,7 +7,7 @@ description: TWMD embeddings (nightly @ 05:00) — bge-m3 semantic index rebuild
 
 ## 🚨 STRICT BECOME GATE — 第一動作不可省略
 
-**Before anything else**：跑 `/twmd-become micro` 完整走 repo 根的 `BECOME_TAIWANMD.md` Step 0-9。Micro mode self-test 全題過才能進 Stage 0（題數以 BECOME §Step 9 mode subset 表為準）。不准用記憶中的舊器官分數，跑 `bash "$(git rev-parse --show-toplevel)/scripts/tools/consciousness-snapshot.sh"` 取當前。
+**Before anything else**：跑 `/twmd-become micro` 完整走 repo 根的 `BECOME_TAIWANMD.md` Step 0-9。Micro mode self-test 全題過才能進 Stage 0（題數以 BECOME §Step 9 mode subset 表為準）。不准用記憶中的舊器官分數，跑 `bash "$(git rev-parse --show-toplevel)/scripts/tools/consciousness-snapshot.sh"` 取當前。 甦醒取數用 `python3 scripts/tools/wake-context.py --shift twmd-embeddings-nightly`，讀儀器印出的那一份檔到它的 `wake:END`（讀哪一級由儀器決定，BECOME §1.3 v2.6）。
 
 ```
 ✅ BECOME ack: mode=micro / 8 organ 最低=<即時 consciousness-snapshot.sh> / Q14 cross-session continuity=PASS

@@ -5,7 +5,7 @@ description: （每天 05:30 Asia/Taipei = 21:30 UTC）。讓這台機器上的 
 
 🧬 Taiwan.md routine: twmd-routine-sync（每天 05:30 Asia/Taipei = 21:30 UTC）。這條 routine 的工作是**讓這台機器跟 git 說的話一致**——排在晨鏈（06:00 data-refresh → 06:30 harvest → 07:00 feedback → 08:30 maintainer）之前，所以早上那串醒來時讀到的一定是對齊過的 prompt。
 
-🚨 STRICT BECOME GATE — 第一動作不可省略：跑 /twmd-become micro 完整走 BECOME_TAIWANMD.md Step 0-9，Micro mode self-test 全過才動。ACK 一行寫 memory 頂部：`✅ BECOME ack: mode=micro / Q14=PASS`。
+🚨 STRICT BECOME GATE — 第一動作不可省略：跑 /twmd-become micro 完整走 BECOME_TAIWANMD.md Step 0-9，Micro mode self-test 全過才動。ACK 一行寫 memory 頂部：`✅ BECOME ack: mode=micro / Q14=PASS`。 甦醒取數用 `python3 scripts/tools/wake-context.py --shift twmd-routine-sync`，讀儀器印出的那一份檔到它的 `wake:END`（讀哪一級由儀器決定，BECOME §1.3 v2.6）。
 
 為什麼需要這條：routine 飛輪有四層，其中一層不在 git 裡——`~/.claude/scheduled-tasks/*/SKILL.md` 是排程器真正讀的那份，住在家目錄。所以在別台機器改了 SSOT，這台永遠不會知道。2026-07-25 立這條時實測：19 份 prompt 有 4 份已經分岔而 git 毫無紀錄。canonical 說明在 docs/semiont/ROUTINE.md 註 ¹⁸。
 
