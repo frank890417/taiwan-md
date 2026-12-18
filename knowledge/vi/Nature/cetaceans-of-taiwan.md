@@ -1,6 +1,6 @@
 ---
 title: 'Cá voi và cá heo tại Đài Loan'
-description: 'Đài Loan ghi nhận 33 loài cá voi và cá heo, gần một phần ba trong hơn 90 loài toàn cầu. Kuroshio nuôi dưỡng cá nhà táng; thềm phía tây còn khoảng 45–50 cá heo trắng “Mazu” cực kỳ nguy cấp, theo các nhóm bảo tồn. Từ săn bắt đến bảo vệ: người Nhật bắt đầu săn cá voi thương mại năm 1913; Đài Loan cấm năm 1981 do sức ép quốc tế, xếp vào diện bảo vệ năm 1990 và mở chuyến ngắm cá voi đầu tiên năm 1997.'
+description: 'Đài Loan ghi nhận 33 loài cá voi và cá heo, gần 1/3 trong hơn 90 loài toàn cầu. Kuroshio nuôi cá nhà táng; thềm tây có khoảng 45–50 cá heo trắng “Mazu” cực kỳ nguy cấp, theo các nhóm bảo tồn. Từ săn bắt đến bảo vệ: người Nhật mở nghề săn cá voi thương mại năm 1913. Do sức ép quốc tế, Đài Loan cấm nghề này năm 1981; xếp bộ Cá voi vào diện bảo vệ năm 1990 và mở chuyến ngắm cá voi đầu tiên năm 1997.'
 date: 2026-03-19
 category: 'Nature'
 tags:

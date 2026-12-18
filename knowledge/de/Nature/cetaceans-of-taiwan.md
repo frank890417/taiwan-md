@@ -1,6 +1,6 @@
 ---
 title: 'Wale und Delfine vor Taiwan'
-description: 'Vor Taiwan sind 33 Wal- und Delfinarten erfasst, rund ein Drittel von weltweit über 90. Der Kuroshio nährt Pottwale; am Westschelf leben laut Schutzgruppen etwa 45–50 vom Aussterben bedrohte Weiße Delfine („Mazu-Fische“). Vom Fang zum Schutz: 1913 begannen Japaner den kommerziellen Walfang, 1981 wurde er auf internationalen Druck verboten. 1990 folgte Schutz, 1997 die erste Walbeobachtungsfahrt.'
+description: 'Vor Taiwan sind 33 Wal- und Delfinarten erfasst, rund ein Drittel von weltweit über 90. Der Kuroshio nährt Pottwale; am Westschelf leben laut Schutzgruppen etwa 45–50 vom Aussterben bedrohte Weiße Delfine („Mazu-Fische“). Vom Fang zum Schutz: 1913 begannen Japaner den kommerziellen Walfang, 1981 wurde er auf internationalen Druck verboten. Unter Schutz ab 1990, erste Walbeobachtungsfahrt 1997.'
 date: 2026-03-19
 category: 'Nature'
 tags:
