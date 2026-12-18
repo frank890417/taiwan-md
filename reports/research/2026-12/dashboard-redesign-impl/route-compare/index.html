@@ -1,0 +1,3052 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>/dashboard 改版：三條路線做完後的樣子（可點原型）· Taiwan.md</title>
+    <!--
+  給哲宇看的靜態原型。自足檔：不連外部資源，CSS 與 JS 都在這支檔裡。
+  唯一的外部檔案是同一個 repo 裡的兩張現況截圖（相對路徑 ../baseline-2026-12-19/screens/）。
+  數字一律取自 ../baseline-2026-12-19/json/（2026-12-19 00:31 線上快照），每筆在下方 CARDS 註明出處。
+  色彩照 src/styles/tokens.css 的識別系統 v2（--id-*）。
+-->
+    <style>
+      :root {
+        --paper: #ffffff;
+        --paper-2: #f3f6f5;
+        --paper-3: #e8eeec;
+        --line: #dce3e1;
+        --line-strong: #7f8d8c;
+        --ink-1: #13222a;
+        --ink-2: #435258;
+        --ink-3: #5d6c71;
+        --brand: #007864;
+        --brand-strong: #005a4b;
+        --brand-soft: #e0f0eb;
+        --signal: #b0125f;
+        --signal-soft: #fbe7f0;
+        --ok: #2f7a3e;
+        --warn: #9a5b00;
+        --bad: #b3261e;
+        --night-brand: #45c2ab;
+        --night-brand-strong: #7dd8c6;
+        --font-title:
+          'Noto Serif TC', 'Source Han Serif TC', 'Songti TC', 'PMingLiU', serif;
+        --font-ui:
+          'Noto Sans TC', 'Source Han Sans TC', 'PingFang TC', 'Heiti TC',
+          'Microsoft JhengHei', system-ui, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        --shadow-soft: 0 8px 30px rgba(15, 23, 42, 0.06);
+        --shadow-card: 0 16px 40px rgba(15, 23, 42, 0.08);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: var(--paper-2);
+        color: var(--ink-1);
+        font-family: var(--font-ui);
+        font-size: 16px;
+        line-height: 1.6;
+        overflow-wrap: break-word;
+      }
+      .wrap {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 clamp(16px, 3vw, 40px);
+      }
+      code {
+        font-family: var(--font-mono);
+        font-size: 0.86em;
+        background: var(--paper-2);
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        padding: 0 4px;
+        overflow-wrap: anywhere;
+      }
+      .sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+      }
+
+      /* ---------- 頁首與切換 ---------- */
+      .page-head {
+        padding-top: 44px;
+        padding-bottom: 26px;
+      }
+      .eyebrow {
+        margin: 0 0 12px;
+        font-size: 13px;
+        letter-spacing: 0.06em;
+        color: var(--ink-3);
+      }
+      .eyebrow b {
+        color: var(--brand-strong);
+        font-weight: 700;
+      }
+      h1 {
+        font-family: var(--font-title);
+        font-weight: 700;
+        font-size: clamp(26px, 3.1vw, 40px);
+        line-height: 1.28;
+        margin: 0 0 12px;
+        letter-spacing: 0.01em;
+      }
+      .lede {
+        max-width: 44em;
+        margin: 0 0 26px;
+        color: var(--ink-2);
+        font-size: 16.5px;
+      }
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        gap: 14px 28px;
+      }
+      .ctl {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+      .ctl-label {
+        font-size: 12.5px;
+        color: var(--ink-3);
+        letter-spacing: 0.04em;
+      }
+      .seg {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 3px;
+        padding: 4px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+      }
+      .seg button {
+        font: inherit;
+        font-size: 15px;
+        line-height: 1.3;
+        min-height: 40px;
+        padding: 8px 18px;
+        border: 0;
+        border-radius: 999px;
+        background: transparent;
+        color: var(--ink-2);
+        cursor: pointer;
+      }
+      .seg button:hover {
+        color: var(--ink-1);
+        background: var(--paper-2);
+      }
+      .seg button[aria-pressed='true'] {
+        background: var(--ink-1);
+        color: #fff;
+      }
+      .seg button:focus-visible {
+        outline: 3px solid var(--brand);
+        outline-offset: 2px;
+      }
+      .seg button:disabled {
+        opacity: 0.38;
+        cursor: not-allowed;
+        background: transparent;
+        color: var(--ink-2);
+      }
+      .ctl-note {
+        font-size: 12.5px;
+        color: var(--ink-3);
+        min-height: 1em;
+        margin: 0;
+      }
+      @media (max-width: 640px) {
+        .controls {
+          flex-direction: column;
+          align-items: stretch;
+        }
+        .seg {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          border-radius: 14px;
+        }
+        .seg button {
+          border-radius: 10px;
+          padding: 8px 10px;
+        }
+      }
+
+      /* ---------- 舞台 ---------- */
+      .stage {
+        padding: 26px 0 8px;
+        border-top: 1px solid var(--line);
+      }
+      .stage-head {
+        margin: 0 0 18px;
+      }
+      .stage-kicker {
+        margin: 0 0 6px;
+        font-family: var(--font-title);
+        font-size: 24px;
+        font-weight: 700;
+      }
+      .diff {
+        margin: 0;
+        font-size: 17.5px;
+        line-height: 1.7;
+        max-width: 52em;
+      }
+      .diff .tag {
+        display: inline-block;
+        margin-right: 10px;
+        padding: 1px 11px;
+        border-radius: 999px;
+        background: var(--brand-soft);
+        color: var(--brand-strong);
+        font-size: 13px;
+        font-weight: 700;
+        vertical-align: 2px;
+      }
+      .stage-body {
+        display: grid;
+        gap: 18px;
+      }
+      .stage-body.is-mobile {
+        grid-template-columns: minmax(0, 480px) 410px;
+        justify-content: center;
+        align-items: start;
+        gap: 56px;
+      }
+      .stage-body.is-mobile .notes {
+        grid-template-columns: 1fr;
+        align-self: start;
+      }
+      @media (max-width: 960px) {
+        .stage-body.is-mobile {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+      .notes {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 12px;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      }
+      .notes li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        padding: 14px 16px;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+      }
+      .notes b {
+        display: block;
+        font-size: 15.5px;
+        margin: 0 0 3px;
+      }
+      .notes p {
+        margin: 0;
+        font-size: 14.5px;
+        line-height: 1.7;
+        color: var(--ink-2);
+      }
+      .pin {
+        flex: none;
+        display: inline-grid;
+        place-items: center;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: var(--signal);
+        color: #fff;
+        font: 700 13px/1 var(--font-ui);
+        box-shadow: 0 0 0 3px #fff;
+      }
+      .legend {
+        margin: 12px 2px 0;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+      }
+      .legend b {
+        color: var(--ink-2);
+      }
+      .legend .shi {
+        display: inline-block;
+        padding: 0 6px;
+        margin-right: 4px;
+        border: 1px solid var(--line-strong);
+        border-radius: 4px;
+        font-size: 12px;
+        color: var(--ink-2);
+        background: #fff;
+      }
+
+      /* ---------- 裝置框 ---------- */
+      .device {
+        position: relative;
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: var(--shadow-card);
+        overflow: hidden;
+        min-width: 0;
+      }
+      .chrome {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        height: 38px;
+        padding: 0 14px;
+        background: #e9eeec;
+        border-bottom: 1px solid var(--line);
+      }
+      .chrome i {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: #cbd5d2;
+      }
+      .chrome .url {
+        margin-left: 12px;
+        flex: 1;
+        max-width: 420px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        border-radius: 7px;
+        background: #fff;
+        color: var(--ink-3);
+        font-size: 12.5px;
+        white-space: nowrap;
+        overflow: hidden;
+      }
+      .device.mobile {
+        width: 410px;
+        max-width: 100%;
+        justify-self: center;
+        border: 10px solid #1b2529;
+        border-radius: 48px;
+        background: #1b2529;
+      }
+      .device.mobile .chrome {
+        display: none;
+      }
+      .device.mobile .screen {
+        height: 844px;
+        overflow-y: auto;
+        border-radius: 38px;
+        overscroll-behavior: contain;
+      }
+      .frame-cap {
+        margin: 10px 0 0;
+        text-align: center;
+        font-size: 12.5px;
+        color: var(--ink-3);
+      }
+      @media (max-width: 560px) {
+        .device.mobile {
+          width: 100%;
+          border: 1px solid var(--line);
+          border-radius: 14px;
+          background: var(--paper);
+        }
+        .device.mobile .screen {
+          height: auto;
+          overflow: visible;
+          border-radius: 0;
+        }
+        .frame-hint {
+          display: none;
+        }
+      }
+      .screen {
+        container: screen / inline-size;
+        position: relative;
+        background: #f6f8f7;
+        color: var(--ink-1);
+      }
+      .fold {
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 0;
+        border-top: 2px dashed var(--signal);
+        z-index: 5;
+        pointer-events: none;
+      }
+      .fold span {
+        position: absolute;
+        right: 12px;
+        top: -12px;
+        padding: 1px 10px;
+        border-radius: 999px;
+        background: var(--signal);
+        color: #fff;
+        font-size: 11.5px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .screen.shot {
+        background: #fff;
+      }
+      .shot-wrap {
+        position: relative;
+      }
+      .shot-wrap img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .shot-wrap .pin {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        width: 28px;
+        height: 28px;
+        font-size: 14px;
+        box-shadow:
+          0 0 0 3px #fff,
+          0 4px 12px rgba(0, 0, 0, 0.25);
+      }
+
+      /* ---------- 改版後的畫面（方案一、三共用） ---------- */
+      .s-head {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        height: 56px;
+        padding: 0 26px;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+      }
+      .s-logo {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-family: var(--font-title);
+        font-weight: 700;
+        font-size: 21px;
+        letter-spacing: 0.01em;
+        white-space: nowrap;
+      }
+      .s-logo .md {
+        color: var(--brand);
+      }
+      .s-mark {
+        width: 19px;
+        height: 24px;
+        border-radius: 4px;
+        background: linear-gradient(135deg, var(--brand-strong), var(--brand));
+        position: relative;
+        overflow: hidden;
+      }
+      .s-mark::after {
+        content: '';
+        position: absolute;
+        left: 5px;
+        top: -4px;
+        width: 4px;
+        height: 34px;
+        background: #fff;
+        transform: rotate(18deg);
+        opacity: 0.9;
+      }
+      .s-nav {
+        display: flex;
+        gap: 20px;
+        margin-left: auto;
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--ink-2);
+        white-space: nowrap;
+      }
+      .s-nav .on {
+        color: var(--brand-strong);
+        box-shadow: inset 0 -2px 0 var(--brand);
+        padding-bottom: 2px;
+      }
+      .s-tools {
+        display: flex;
+        gap: 8px;
+      }
+      .s-ico {
+        width: 34px;
+        height: 34px;
+        display: grid;
+        place-items: center;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        color: var(--ink-2);
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .s-ico svg {
+        width: 16px;
+        height: 16px;
+      }
+      .s-body {
+        display: grid;
+        gap: 16px;
+        padding: 22px 28px 30px;
+      }
+
+      .s-hero {
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 26px 32px;
+        border-radius: 16px;
+        color: #fff;
+        background:
+          radial-gradient(
+            120% 160% at 88% -10%,
+            rgba(69, 194, 171, 0.38) 0%,
+            rgba(69, 194, 171, 0) 55%
+          ),
+          linear-gradient(135deg, #0b1517 0%, #0f2a27 55%, #00473b 100%);
+      }
+      .s-hero .ekg {
+        position: absolute;
+        left: 0;
+        top: 50%;
+        width: 100%;
+        height: 56px;
+        transform: translateY(-50%);
+        pointer-events: none;
+      }
+      .s-hero-main,
+      .s-hero-meta {
+        position: relative;
+      }
+      .s-hero h2 {
+        margin: 0 0 4px;
+        font-family: var(--font-title);
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        line-height: 1.3;
+      }
+      .s-hero p {
+        margin: 0;
+        font-size: 15px;
+        color: #c3dbd5;
+      }
+      .s-hero-meta {
+        text-align: right;
+        font-size: 13px;
+        color: #a9c9c1;
+        line-height: 1.55;
+      }
+      .s-hero-meta b {
+        display: block;
+        color: #fff;
+        font-size: 16px;
+        font-variant-numeric: tabular-nums;
+      }
+      .s-hero-meta span.link {
+        display: block;
+        margin-top: 6px;
+        color: var(--night-brand-strong);
+      }
+
+      .s-alerts {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        overflow: hidden;
+      }
+      .s-alerts > button {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        width: 100%;
+        padding: 12px 16px;
+        border: 0;
+        background: none;
+        font: inherit;
+        font-size: 14px;
+        color: inherit;
+        text-align: left;
+        cursor: pointer;
+      }
+      .s-alerts > button:focus-visible {
+        outline: 3px solid var(--brand);
+        outline-offset: -3px;
+      }
+      .a-title {
+        font-weight: 700;
+        margin-right: 2px;
+      }
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 2px 10px;
+        border-radius: 999px;
+        font-size: 12.5px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .chip::before {
+        content: '';
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: currentColor;
+      }
+      .chip.red {
+        background: #fbe9e7;
+        color: var(--bad);
+      }
+      .chip.zero {
+        opacity: 0.5;
+      }
+      .chip.yellow {
+        background: #fdf1dc;
+        color: var(--warn);
+      }
+      .chip.gray {
+        background: var(--paper-3);
+        color: var(--ink-3);
+      }
+      .chip .shi {
+        font-weight: 500;
+        font-size: 11px;
+        opacity: 0.85;
+      }
+      .a-latest {
+        flex: 1 1 260px;
+        min-width: 0;
+        color: var(--ink-2);
+      }
+      .a-toggle {
+        margin-left: auto;
+        color: var(--brand-strong);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .a-list {
+        list-style: none;
+        margin: 0;
+        padding: 2px 16px 10px;
+        border-top: 1px solid var(--line);
+      }
+      .a-list li {
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+        padding: 8px 0;
+        border-bottom: 1px dashed var(--line);
+        font-size: 13.5px;
+        color: var(--ink-2);
+      }
+      .a-list li:last-child {
+        border-bottom: 0;
+      }
+      .a-list .chip {
+        flex: none;
+      }
+
+      .s-sec-head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 4px 12px;
+        margin-top: 4px;
+      }
+      .s-sec-head h3 {
+        margin: 0;
+        font-family: var(--font-title);
+        font-size: 20px;
+      }
+      .s-sec-head span {
+        font-size: 12.5px;
+        color: var(--ink-3);
+      }
+      .s-cards {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .card {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+        padding: 14px 16px 12px;
+        text-align: left;
+        font: inherit;
+        color: inherit;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        cursor: pointer;
+        transition:
+          border-color 0.15s,
+          box-shadow 0.15s;
+      }
+      .card:hover {
+        border-color: var(--brand);
+        box-shadow: var(--shadow-soft);
+      }
+      .card:focus-visible {
+        outline: 3px solid var(--brand);
+        outline-offset: 2px;
+      }
+      .card[aria-expanded='true'] {
+        border-color: var(--brand);
+        box-shadow: 0 0 0 2px var(--brand);
+      }
+      .c-group {
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        color: var(--ink-3);
+      }
+      .c-label {
+        font-size: 13.5px;
+        font-weight: 700;
+        color: var(--ink-2);
+        padding-right: 24px;
+      }
+      .c-value {
+        margin-top: 2px;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+        font-variant-numeric: tabular-nums;
+      }
+      .c-value small {
+        margin-left: 4px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+        letter-spacing: 0;
+      }
+      .c-value.dash {
+        color: var(--ink-3);
+      }
+      .c-tag {
+        display: inline-block;
+        margin-left: 6px;
+        padding: 1px 8px;
+        border-radius: 999px;
+        background: #fdf1dc;
+        color: var(--warn);
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0;
+        vertical-align: 5px;
+      }
+      .c-sub {
+        font-size: 12.5px;
+        line-height: 1.55;
+        color: var(--ink-2);
+      }
+      .c-reason {
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--ink-2);
+      }
+      .c-spark {
+        position: relative;
+        height: 28px;
+        margin: 6px 0 4px;
+      }
+      .c-spark svg {
+        display: block;
+        width: 100%;
+        height: 28px;
+      }
+      .c-spark em {
+        position: absolute;
+        right: 0;
+        top: -6px;
+        padding: 0 4px;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: #fff;
+        font-style: normal;
+        font-size: 10px;
+        line-height: 1.5;
+        color: var(--ink-3);
+      }
+      .c-foot span {
+        white-space: nowrap;
+      }
+      .c-foot {
+        margin-top: auto;
+        padding-top: 6px;
+        border-top: 1px dashed var(--line);
+        font-size: 11.5px;
+        color: var(--ink-3);
+        font-variant-numeric: tabular-nums;
+      }
+      .c-info {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 18px;
+        height: 18px;
+        display: grid;
+        place-items: center;
+        border: 1.5px solid var(--ink-3);
+        border-radius: 50%;
+        color: var(--ink-3);
+        font: 700 11px/1 var(--font-ui);
+      }
+      .card .pin {
+        position: absolute;
+        top: -11px;
+        left: -9px;
+      }
+      .card.is-gray {
+        background: repeating-linear-gradient(
+          135deg,
+          #f2f5f4 0 8px,
+          #eaefed 8px 16px
+        );
+        border-style: dashed;
+        border-color: var(--line-strong);
+      }
+      .nodata {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        align-self: flex-start;
+        margin: 6px 0 4px;
+        padding: 3px 10px;
+        border: 1px solid var(--line-strong);
+        border-radius: 8px;
+        background: var(--paper-3);
+        color: var(--ink-2);
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .nodata::before {
+        content: '';
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--line-strong);
+      }
+
+      .s-groups {
+        display: grid;
+        gap: 8px;
+      }
+      .grp {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .grp > button {
+        display: grid;
+        grid-template-columns: 120px minmax(0, 1fr) auto auto;
+        align-items: center;
+        gap: 14px;
+        width: 100%;
+        padding: 13px 16px;
+        border: 0;
+        background: none;
+        font: inherit;
+        color: inherit;
+        text-align: left;
+        cursor: pointer;
+      }
+      .grp > button:hover {
+        background: #fafcfb;
+      }
+      .grp > button:focus-visible {
+        outline: 3px solid var(--brand);
+        outline-offset: -3px;
+      }
+      .g-name {
+        font-weight: 700;
+        font-size: 15px;
+      }
+      .g-sum {
+        font-size: 13.5px;
+        color: var(--ink-2);
+        font-variant-numeric: tabular-nums;
+      }
+      .g-count {
+        padding: 2px 9px;
+        border-radius: 999px;
+        background: var(--paper-2);
+        font-size: 12px;
+        color: var(--ink-3);
+        white-space: nowrap;
+      }
+      .g-chev {
+        color: var(--ink-3);
+        transition: transform 0.2s;
+      }
+      .grp.open .g-chev {
+        transform: rotate(180deg);
+      }
+      .g-body {
+        padding: 2px 16px 14px;
+        border-top: 1px dashed var(--line);
+      }
+      .g-body ul {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin: 12px 0 8px;
+        padding: 0;
+      }
+      .g-body li {
+        padding: 5px 11px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper-2);
+        font-size: 13px;
+      }
+      .g-body p {
+        margin: 0;
+        font-size: 12.5px;
+        color: var(--ink-3);
+      }
+
+      @container screen (max-width:980px) {
+        .s-nav {
+          gap: 14px;
+          font-size: 13px;
+        }
+        .s-cards {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @container screen (max-width:760px) {
+        .s-nav {
+          display: none;
+        }
+        .s-tools {
+          margin-left: auto;
+        }
+      }
+      @container screen (max-width:640px) {
+        .s-head {
+          height: 52px;
+          padding: 0 14px;
+          gap: 10px;
+        }
+        .s-logo {
+          font-size: 19px;
+        }
+        .s-body {
+          gap: 12px;
+          padding: 14px 14px 26px;
+        }
+        .s-hero {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 10px;
+          padding: 18px;
+          border-radius: 14px;
+        }
+        .s-hero h2 {
+          font-size: 22px;
+        }
+        .s-hero p {
+          font-size: 13.5px;
+        }
+        .s-hero-meta {
+          text-align: left;
+          font-size: 12.5px;
+        }
+        .s-hero-meta b {
+          display: inline;
+          margin: 0 4px;
+          font-size: 13.5px;
+        }
+        .s-hero-meta span.link {
+          display: block;
+          margin-top: 2px;
+        }
+        .s-alerts > button {
+          padding: 11px 12px;
+          gap: 6px 8px;
+          font-size: 13.5px;
+        }
+        .a-latest {
+          flex-basis: 100%;
+          order: 5;
+          font-size: 12.5px;
+        }
+        .a-list {
+          padding: 2px 12px 8px;
+        }
+        .s-sec-head h3 {
+          font-size: 18px;
+        }
+        .s-cards {
+          gap: 10px;
+        }
+        .card {
+          padding: 11px 12px 10px;
+          border-radius: 12px;
+        }
+        .c-label {
+          font-size: 12.5px;
+        }
+        .c-value {
+          font-size: 23px;
+        }
+        .c-value small {
+          font-size: 11.5px;
+        }
+        .c-tag {
+          vertical-align: 3px;
+          font-size: 10.5px;
+        }
+        .c-sub {
+          font-size: 11.5px;
+        }
+        .c-reason {
+          font-size: 11px;
+        }
+        .nodata {
+          font-size: 13.5px;
+          padding: 2px 8px;
+        }
+        .c-foot {
+          font-size: 10.5px;
+        }
+        .c-info {
+          top: 10px;
+          right: 10px;
+          width: 16px;
+          height: 16px;
+          font-size: 10px;
+        }
+        .grp > button {
+          grid-template-columns: minmax(0, 1fr) auto auto;
+          gap: 4px 10px;
+          padding: 11px 12px;
+        }
+        .g-sum {
+          grid-column: 1 / -1;
+          grid-row: 2;
+          font-size: 12.5px;
+        }
+        .g-body {
+          padding: 2px 12px 12px;
+        }
+      }
+
+      /* ---------- 定義卡（方案三）與說明（方案一） ---------- */
+      .backdrop {
+        position: absolute;
+        inset: 0;
+        z-index: 20;
+        background: rgba(19, 34, 42, 0.24);
+      }
+      .defn {
+        position: absolute;
+        z-index: 21;
+        width: min(450px, calc(100% - 32px));
+        padding: 18px 20px 16px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: 0 24px 60px rgba(15, 23, 42, 0.24);
+        font-size: 14px;
+      }
+      .defn.sheet {
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: auto;
+        width: auto;
+        max-height: 80%;
+        overflow: auto;
+        border-radius: 22px 22px 0 0;
+        padding: 14px 18px 22px;
+      }
+      .defn.sheet::before {
+        content: '';
+        display: block;
+        width: 44px;
+        height: 5px;
+        margin: 0 auto 10px;
+        border-radius: 3px;
+        background: var(--line);
+      }
+      @media (max-width: 560px) {
+        .backdrop {
+          position: fixed;
+        }
+        .defn.sheet {
+          position: fixed;
+          max-height: 82vh;
+        }
+      }
+      .d-top {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      .d-kicker {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: var(--brand-strong);
+      }
+      .d-kicker.p1 {
+        color: var(--ink-3);
+      }
+      .defn h4 {
+        margin: 2px 0 0;
+        font-family: var(--font-title);
+        font-size: 20px;
+        line-height: 1.35;
+      }
+      .d-close {
+        flex: none;
+        margin-left: auto;
+        width: 34px;
+        height: 34px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: #fff;
+        color: var(--ink-2);
+        font: 400 19px/1 var(--font-ui);
+        cursor: pointer;
+      }
+      .d-close:focus-visible {
+        outline: 3px solid var(--brand);
+        outline-offset: 2px;
+      }
+      .d-lede {
+        margin: 0 0 12px;
+        font-size: 15px;
+        line-height: 1.7;
+      }
+      .defn dl {
+        display: grid;
+        grid-template-columns: 76px minmax(0, 1fr);
+        gap: 8px 12px;
+        margin: 0;
+        font-size: 13.5px;
+      }
+      .defn dt {
+        color: var(--ink-3);
+        font-weight: 700;
+      }
+      .defn dd {
+        margin: 0;
+        line-height: 1.65;
+        overflow-wrap: anywhere;
+      }
+      .d-state {
+        display: inline-block;
+        margin-right: 6px;
+        padding: 0 8px;
+        border: 1px solid var(--line-strong);
+        border-radius: 6px;
+        background: var(--paper-3);
+        font-weight: 700;
+        color: var(--ink-2);
+      }
+      .d-foot {
+        margin: 14px 0 0;
+        padding-top: 10px;
+        border-top: 1px dashed var(--line);
+        font-size: 12.5px;
+        line-height: 1.65;
+        color: var(--ink-3);
+      }
+      .d-p1box {
+        margin-top: 12px;
+        padding: 12px 14px;
+        border: 1px dashed var(--line-strong);
+        border-radius: 12px;
+        background: var(--paper-2);
+        font-size: 13.5px;
+        line-height: 1.7;
+        color: var(--ink-2);
+      }
+      .d-p1box b {
+        display: block;
+        margin-bottom: 2px;
+        color: var(--ink-1);
+        font-size: 14.5px;
+      }
+
+      /* ---------- 方案二網站地圖 ---------- */
+      .sitemap {
+        padding: 34px clamp(16px, 3vw, 44px) 30px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: var(--shadow-soft);
+      }
+      .sm-root {
+        max-width: 440px;
+        margin: 0 auto;
+        padding: 16px 20px;
+        border-radius: 14px;
+        background: var(--ink-1);
+        color: #fff;
+        text-align: center;
+      }
+      .sm-root code {
+        background: transparent;
+        border: 0;
+        color: var(--night-brand-strong);
+        font-size: 14px;
+      }
+      .sm-root b {
+        display: block;
+        font-family: var(--font-title);
+        font-size: 21px;
+        margin: 2px 0;
+      }
+      .sm-root span {
+        font-size: 13.5px;
+        color: #c3d1d4;
+      }
+      .sm-trunk {
+        width: 2px;
+        height: 28px;
+        margin: 0 auto;
+        background: var(--line-strong);
+      }
+      .sm-kids {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 14px;
+        padding-top: 26px;
+      }
+      .sm-kids::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: calc(100% / 12);
+        right: calc(100% / 12);
+        height: 2px;
+        background: var(--line-strong);
+      }
+      .sm-kid {
+        position: relative;
+        padding: 12px 13px 14px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: var(--paper-2);
+        box-shadow:
+          5px 5px 0 -1px #fff,
+          5px 5px 0 0 var(--line),
+          10px 10px 0 -1px #fff,
+          10px 10px 0 0 var(--line);
+      }
+      .sm-kid::before {
+        content: '';
+        position: absolute;
+        top: -27px;
+        left: 50%;
+        width: 2px;
+        height: 26px;
+        background: var(--line-strong);
+      }
+      .sm-kid code {
+        background: transparent;
+        border: 0;
+        padding: 0;
+        color: var(--brand-strong);
+        font-size: 12px;
+        overflow-wrap: normal;
+        word-break: normal;
+      }
+      .sm-kid b {
+        display: block;
+        margin: 4px 0 4px;
+        font-size: 16px;
+      }
+      .sm-kid p {
+        margin: 0;
+        font-size: 12.5px;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .sm-extra {
+        max-width: 440px;
+        margin: 30px auto 0;
+        padding: 10px 14px;
+        border: 1.5px dashed var(--line-strong);
+        border-radius: 12px;
+        text-align: center;
+        font-size: 14px;
+        color: var(--ink-2);
+      }
+      .sm-extra b {
+        color: var(--ink-1);
+      }
+      .sm-lang {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        max-width: 680px;
+        margin: 22px auto 0;
+        padding: 12px 18px;
+        border-radius: 12px;
+        background: var(--brand-soft);
+        font-size: 14px;
+        line-height: 1.65;
+      }
+      .sm-lang .x {
+        flex: none;
+        font-family: var(--font-title);
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--brand-strong);
+        line-height: 1;
+      }
+      .sm-note {
+        margin: 16px 0 0;
+        text-align: center;
+        font-size: 12.5px;
+        color: var(--ink-3);
+      }
+      .sm-say {
+        margin: 18px 0 0;
+        font-size: 16.5px;
+        line-height: 1.75;
+        max-width: 46em;
+      }
+      @media (max-width: 1100px) {
+        .sm-kids {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          row-gap: 22px;
+        }
+        .sm-kids::before,
+        .sm-kid::before {
+          display: none;
+        }
+        .sm-trunk {
+          height: 18px;
+        }
+        .sm-kids {
+          padding-top: 12px;
+        }
+      }
+      @media (max-width: 560px) {
+        .sm-kids {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 16px 14px;
+        }
+        .sm-lang {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 6px;
+        }
+      }
+
+      /* ---------- 時間軸 ---------- */
+      .block {
+        padding: 34px 0 6px;
+        border-top: 1px solid var(--line);
+        margin-top: 34px;
+      }
+      .block h2 {
+        margin: 0 0 6px;
+        font-family: var(--font-title);
+        font-size: clamp(21px, 2.2vw, 26px);
+        line-height: 1.35;
+      }
+      .block .sub {
+        margin: 0 0 20px;
+        color: var(--ink-2);
+        font-size: 15.5px;
+        max-width: 48em;
+      }
+      .tl {
+        display: grid;
+        grid-template-columns: 104px repeat(4, minmax(0, 1fr));
+        gap: 12px;
+      }
+      .tl-h {
+        grid-row: 1;
+        align-self: end;
+        padding: 0 4px;
+        font-size: 13px;
+        font-weight: 700;
+        color: var(--ink-3);
+      }
+      .tl-lane {
+        align-self: center;
+        font-family: var(--font-title);
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.35;
+      }
+      .tl-lane small {
+        display: block;
+        font-family: var(--font-ui);
+        font-size: 12.5px;
+        font-weight: 400;
+        color: var(--ink-3);
+      }
+      .tl-cell {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        min-width: 0;
+        padding: 12px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+      }
+      .tl-cell h3 {
+        margin: 0;
+        font-size: 15.5px;
+        line-height: 1.4;
+      }
+      .tl-cell h3 small {
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .tl-cell p {
+        margin: 0;
+        font-size: 13.5px;
+        line-height: 1.65;
+        color: var(--ink-2);
+      }
+      .tl-cell ul {
+        margin: 0;
+        padding-left: 1.1em;
+        font-size: 13px;
+        line-height: 1.7;
+        color: var(--ink-2);
+      }
+      .tl-cell.shared {
+        background: var(--paper);
+        border-color: var(--line-strong);
+      }
+      .tl-cell.done {
+        border-color: var(--brand);
+        box-shadow: 0 0 0 1px var(--brand);
+      }
+      .tl-cell.later {
+        background: rgba(255, 255, 255, 0.55);
+        border-style: dashed;
+        border-color: var(--line-strong);
+      }
+      .tl-cell.empty {
+        display: grid;
+        place-items: center;
+        background: transparent;
+        border-style: dashed;
+        color: var(--ink-3);
+        font-size: 13px;
+        min-height: 80px;
+      }
+      .tl-done {
+        align-self: flex-start;
+        padding: 2px 10px;
+        border-radius: 999px;
+        background: var(--brand-soft);
+        color: var(--brand-strong);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .meter {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-top: auto;
+        font-size: 12.5px;
+        color: var(--ink-3);
+      }
+      .meter i {
+        width: 18px;
+        height: 7px;
+        border-radius: 4px;
+        background: var(--paper-3);
+      }
+      .meter i.on {
+        background: var(--brand);
+      }
+      .meter span {
+        margin-left: 4px;
+      }
+      .tl-shared {
+        grid-column: 2;
+        grid-row: 2 / span 2;
+      }
+      .tl-l1 {
+        grid-column: 1;
+        grid-row: 2;
+      }
+      .tl-11 {
+        grid-column: 3;
+        grid-row: 2;
+      }
+      .tl-12 {
+        grid-column: 4;
+        grid-row: 2;
+      }
+      .tl-1x {
+        grid-column: 5;
+        grid-row: 2;
+      }
+      .tl-l3 {
+        grid-column: 1;
+        grid-row: 3;
+      }
+      .tl-31 {
+        grid-column: 3;
+        grid-row: 3;
+      }
+      .tl-32 {
+        grid-column: 4;
+        grid-row: 3;
+      }
+      .tl-3x {
+        grid-column: 5;
+        grid-row: 3;
+      }
+      @media (max-width: 900px) {
+        .tl {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .tl > * {
+          grid-column: auto !important;
+          grid-row: auto !important;
+        }
+        .tl-h,
+        .tl-cell.empty {
+          display: none;
+        }
+        .tl-lane {
+          margin-top: 14px;
+          padding-top: 12px;
+          border-top: 1px solid var(--line);
+        }
+        .tl .th {
+          max-width: 300px;
+        }
+      }
+      /* 縮圖 */
+      .th {
+        aspect-ratio: 16 / 10;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+        padding: 6px;
+        overflow: hidden;
+        background: #f6f8f7;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .th .h {
+        flex: none;
+        height: 22%;
+        border-radius: 4px;
+        background: linear-gradient(135deg, #0b1517, #00473b);
+      }
+      .th .h.sm {
+        height: 15%;
+      }
+      .th .al {
+        flex: none;
+        height: 6%;
+        border-radius: 2px;
+        background: #f2d9a6;
+      }
+      .th .cs {
+        display: grid;
+        gap: 3px;
+      }
+      .th .c5 {
+        grid-template-columns: repeat(5, 1fr);
+      }
+      .th .c4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+      .th .c {
+        position: relative;
+        height: 13px;
+        border-radius: 2px;
+        background: #fff;
+        border: 1px solid var(--line);
+      }
+      .th .c.i::after {
+        content: '';
+        position: absolute;
+        top: 2px;
+        right: 2px;
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: var(--brand);
+      }
+      .th .c.d::before {
+        content: '';
+        position: absolute;
+        left: 2px;
+        right: 5px;
+        bottom: 2px;
+        height: 1px;
+        background: var(--brand);
+      }
+      .th .c.g {
+        background: #dfe5e3;
+        border-style: dashed;
+        border-color: var(--line-strong);
+      }
+      .th .ln {
+        flex: none;
+        height: 3px;
+        border-radius: 2px;
+        background: var(--line);
+      }
+      .th .gr {
+        flex: none;
+        height: 8%;
+        border-radius: 2px;
+        background: #fff;
+        border: 1px solid var(--line);
+      }
+      .th .mp {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 3px;
+        margin-top: 3px;
+      }
+      .th .mp i {
+        height: 18px;
+        border-radius: 2px;
+        background: #fff;
+        border: 1px solid var(--line);
+      }
+
+      /* ---------- 代價小表 ---------- */
+      .cost table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: separate;
+        border-spacing: 0;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        overflow: hidden;
+        font-size: 15px;
+      }
+      .cost th,
+      .cost td {
+        padding: 14px 18px;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid var(--line);
+        line-height: 1.6;
+      }
+      .cost tr:last-child th,
+      .cost tr:last-child td {
+        border-bottom: 0;
+      }
+      .cost thead th {
+        font-family: var(--font-title);
+        font-size: 17px;
+        background: var(--paper-2);
+      }
+      .cost thead th small {
+        display: block;
+        font-family: var(--font-ui);
+        font-size: 12.5px;
+        font-weight: 400;
+        color: var(--ink-3);
+      }
+      .cost thead th:first-child {
+        width: 17%;
+      }
+      .cost tbody th {
+        width: 17%;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--ink-3);
+      }
+      .cost td b {
+        font-variant-numeric: tabular-nums;
+      }
+      .cost .fn {
+        margin: 10px 2px 0;
+        font-size: 13px;
+        color: var(--ink-3);
+        line-height: 1.7;
+      }
+      @media (max-width: 720px) {
+        .cost table,
+        .cost tbody,
+        .cost tr,
+        .cost th,
+        .cost td {
+          display: block;
+          width: auto;
+        }
+        .cost thead {
+          display: none;
+        }
+        .cost tbody tr {
+          padding: 12px 16px;
+          border-bottom: 1px solid var(--line);
+        }
+        .cost tbody tr:last-child {
+          border-bottom: 0;
+        }
+        .cost tbody th {
+          padding: 0 0 6px;
+          border: 0;
+          width: auto;
+        }
+        .cost td {
+          padding: 3px 0;
+          border: 0;
+        }
+        .cost td::before {
+          content: attr(data-plan);
+          display: inline-block;
+          min-width: 4.2em;
+          margin-right: 8px;
+          font-weight: 700;
+          color: var(--ink-1);
+        }
+      }
+
+      .page-foot {
+        margin: 44px auto 0;
+        padding-top: 22px;
+        padding-bottom: 48px;
+        border-top: 1px solid var(--line);
+        font-size: 13px;
+        line-height: 1.8;
+        color: var(--ink-3);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="page-head wrap">
+      <p class="eyebrow">
+        <b>Taiwan.md</b> · /dashboard 改版 · 路線對照原型 ·
+        <span style="white-space: nowrap">2026-12-19</span>
+      </p>
+      <h1>三條路做完之後，打開 /dashboard 的第一個螢幕</h1>
+      <p class="lede">
+        把三條改版路線做完後的樣子擺在一起，方便你比較，這頁不替你選。數字是真值，大多取自
+        2026-12-19 00:31 的線上資料快照；標「示意」的地方不是真資料。
+      </p>
+      <div class="controls">
+        <div class="ctl">
+          <span class="ctl-label" id="lbl-view">看哪個畫面</span>
+          <div
+            class="seg"
+            role="group"
+            aria-labelledby="lbl-view"
+            data-seg="view"
+          >
+            <button type="button" data-view="now">現在</button>
+            <button type="button" data-view="p1">方案一做完</button>
+            <button type="button" data-view="p3">方案三做完</button>
+            <button type="button" data-view="p2">方案二（網站地圖）</button>
+          </div>
+        </div>
+        <div class="ctl">
+          <span class="ctl-label" id="lbl-device">裝置</span>
+          <div
+            class="seg"
+            role="group"
+            aria-labelledby="lbl-device"
+            data-seg="device"
+          >
+            <button type="button" data-device="desktop">桌機</button>
+            <button type="button" data-device="mobile">手機</button>
+          </div>
+        </div>
+        <p class="ctl-note" id="ctl-note" aria-live="polite"></p>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section
+        class="stage"
+        id="stage"
+        aria-labelledby="stage-kicker"
+      ></section>
+
+      <section class="block" id="timeline" aria-labelledby="tl-title">
+        <h2 id="tl-title">方案一跟方案三：第幾步看得到什麼</h2>
+        <p class="sub">
+          兩條路做完後的第一個螢幕幾乎一樣，差在先做哪一步。格子只代表先後順序，不代表每一步一樣久。
+        </p>
+        <div class="tl">
+          <span class="tl-h" style="grid-column: 2">起點</span>
+          <span class="tl-h" style="grid-column: 3">第 1 步</span>
+          <span class="tl-h" style="grid-column: 4">第 2 步</span>
+          <span class="tl-h" style="grid-column: 5">之後（可選）</span>
+
+          <div class="tl-cell shared tl-shared">
+            <div class="th" aria-hidden="true">
+              <div class="h"></div>
+              <div class="al"></div>
+              <div class="cs c5">
+                <i class="c"></i><i class="c"></i><i class="c"></i
+                ><i class="c"></i><i class="c"></i>
+              </div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+            </div>
+            <h3>共同起點<small>第 0 期，三條路都要做，正在進行</small></h3>
+            <ul>
+              <li>修掉算錯、標錯的數字</li>
+              <li>「免疫力」改叫「人工審閱」</li>
+              <li>Hero 換成臺灣青</li>
+              <li>各段補上更新時間</li>
+              <li>提醒上頁，多一盞「沒檢查」灰燈</li>
+            </ul>
+            <p>版面還是十六段的長頁。</p>
+            <div class="meter" aria-label="畫面變化：中">
+              <i class="on"></i><i class="on"></i><i></i
+              ><span>畫面變化：中</span>
+            </div>
+          </div>
+
+          <div class="tl-lane tl-l1">方案一<small>同一頁重排</small></div>
+          <div class="tl-cell done tl-11">
+            <div class="th" aria-hidden="true">
+              <div class="h sm"></div>
+              <div class="al"></div>
+              <div class="cs c4">
+                <i class="c"></i><i class="c"></i><i class="c"></i
+                ><i class="c"></i><i class="c"></i><i class="c"></i
+                ><i class="c"></i><i class="c"></i>
+              </div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+            </div>
+            <h3><small>第 1 步</small>重排</h3>
+            <p>頂端加「今天」總覽帶與提醒條，十六段收成五組、預設收合。</p>
+            <span class="tl-done">到這裡＝上面的「方案一做完」</span>
+            <div class="meter" aria-label="畫面變化：大">
+              <i class="on"></i><i class="on"></i><i class="on"></i
+              ><span>畫面變化：大</span>
+            </div>
+          </div>
+          <div class="tl-cell empty tl-12">已經做完</div>
+          <div class="tl-cell later tl-1x">
+            <div class="th" aria-hidden="true">
+              <div class="h sm"></div>
+              <div class="al"></div>
+              <div class="cs c4">
+                <i class="c i"></i><i class="c i"></i><i class="c i"></i
+                ><i class="c i"></i><i class="c i"></i><i class="c i"></i
+                ><i class="c i"></i><i class="c g"></i>
+              </div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+            </div>
+            <h3><small>想要的話</small>補登記簿</h3>
+            <p>卡片背後接上定義，點得開定義卡。總覽帶的卡片要再改一次。</p>
+            <div class="meter" aria-label="畫面變化：小">
+              <i class="on"></i><i></i><i></i><span>畫面變化：小</span>
+            </div>
+          </div>
+
+          <div class="tl-lane tl-l3">方案三<small>登記簿先行</small></div>
+          <div class="tl-cell tl-31">
+            <div class="th" aria-hidden="true">
+              <div class="h"></div>
+              <div class="al"></div>
+              <div class="cs c5">
+                <i class="c d"></i><i class="c d"></i><i class="c d"></i
+                ><i class="c d"></i><i class="c d"></i>
+              </div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+              <div class="ln"></div>
+            </div>
+            <h3><small>第 1 步</small>建登記簿</h3>
+            <p>
+              每個數字登記一筆定義。頁面只多出定義文字，版面不動，讀者幾乎看不出差別。
+            </p>
+            <div class="meter" aria-label="畫面變化：小">
+              <i class="on"></i><i></i><i></i><span>畫面變化：小</span>
+            </div>
+          </div>
+          <div class="tl-cell done tl-32">
+            <div class="th" aria-hidden="true">
+              <div class="h sm"></div>
+              <div class="al"></div>
+              <div class="cs c4">
+                <i class="c i"></i><i class="c i"></i><i class="c i"></i
+                ><i class="c i"></i><i class="c i"></i><i class="c i"></i
+                ><i class="c i"></i><i class="c g"></i>
+              </div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+              <div class="gr"></div>
+            </div>
+            <h3><small>第 2 步</small>重排</h3>
+            <p>
+              跟方案一第 1
+              步同一個版面。卡片直接讀登記簿，點得開定義卡，有灰色狀態。
+            </p>
+            <span class="tl-done">到這裡＝上面的「方案三做完」</span>
+            <div class="meter" aria-label="畫面變化：大">
+              <i class="on"></i><i class="on"></i><i class="on"></i
+              ><span>畫面變化：大</span>
+            </div>
+          </div>
+          <div class="tl-cell later tl-3x">
+            <div class="th" aria-hidden="true">
+              <div class="h sm"></div>
+              <div class="al"></div>
+              <div class="mp"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <h3><small>想要的話</small>拆子頁</h3>
+            <p>往方案二走。那時才動網址。</p>
+            <div class="meter" aria-label="畫面變化：大">
+              <i class="on"></i><i class="on"></i><i class="on"></i
+              ><span>畫面變化：大</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block cost" id="cost" aria-labelledby="cost-title">
+        <h2 id="cost-title">三條路的代價</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col"><span class="sr">項目</span></th>
+              <th scope="col">方案一<small>同一頁重排</small></th>
+              <th scope="col">方案三<small>登記簿先行，再重排</small></th>
+              <th scope="col">方案二<small>總覽加六個子頁</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">檔案量級</th>
+              <td data-plan="方案一"><b>約 43–55 檔</b></td>
+              <td data-plan="方案三"><b>約 75–100 檔次</b></td>
+              <td data-plan="方案二"><b>約 108–150 檔</b></td>
+            </tr>
+            <tr>
+              <th scope="row">要不要動網址</th>
+              <td data-plan="方案一">不用</td>
+              <td data-plan="方案三">不用</td>
+              <td data-plan="方案二">要，新開六個子頁和一頁指標定義</td>
+            </tr>
+            <tr>
+              <th scope="row">能不能輕易還原</th>
+              <td data-plan="方案一">容易，整批撤回</td>
+              <td data-plan="方案三">
+                中等，新的定義檔有外部工具在讀之後就撤不掉
+              </td>
+              <td data-plan="方案二">難，網址開了就有外部連結指進來</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="fn">
+          檔案量級都含三條路共同要付的字串搬遷。「檔次」是同一支檔在不同步驟改到各算一次。出處：<code
+            >reports/design-dashboard-redesign-2026-12-05.md</code
+          >
+          第四節。
+        </p>
+      </section>
+    </main>
+
+    <footer class="page-foot wrap">
+      數字來源：<code>reports/research/2026-12/dashboard-redesign-impl/baseline-2026-12-19/json/</code>（vitals、translations、immune、alerts、analytics、spores；多數
+      12-19 00:31 產生，流量與搜尋 12-18 06:02 抓取）。「144 篇暫不翻、可翻未翻
+      1 篇」是拿
+      <code>knowledge/_slug-hold.json</code> 跟缺譯清單逐篇對標題算的。「326
+      份缺章譯文」與「免疫量尺 07-10 改版」出自
+      <code>reports/design-dashboard-redesign-2026-12-05.md</code>；貢獻者「52
+      與 63」出自
+      <code>scripts/core/generate-dashboard-data.js</code>
+      的註解。現況截圖在同層 <code>baseline-2026-12-19/screens/</code>。<br />
+      這頁是靜態原型，不連外部資源。網址後面的
+      <code>#view=…&amp;device=…</code> 可以直接指到某個畫面。
+    </footer>
+
+    <script>
+      (function () {
+        'use strict';
+
+        /* ===== 數字（出處：baseline-2026-12-19/json/，2026-12-19 00:31 台北時間） ===== */
+        // 每張卡的 value、sub、foot 都是真值；spark 是示意。
+        var CARDS = [
+          {
+            id: 'articles',
+            group: '內容',
+            label: '文章',
+            value: '1,453',
+            unit: '篇', // vitals.totalArticles
+            sub: '近 7 天新增或更新 202 篇', // vitals.articlesLast7Days
+            foot: '累計 · 更新 12-19 00:31',
+            seed: 3,
+            p1: '中文文章的總數；副標是近 7 天新增或更新的篇數。',
+            def: {
+              lede: 'knowledge/ 底下的中文文章篇數，不含各語言譯文。',
+              rows: [
+                ['分子分母', '計數，沒有分母'],
+                ['時間窗', '累計，算到 2026-12-19 00:31'],
+                [
+                  '副標',
+                  '「近 7 天新增或更新」用每篇的最後修改日期算，巡邏修補過的舊文也算一篇。真正新進庫的篇數是另一個數字。',
+                ],
+                [
+                  '資料來源',
+                  '<code>dashboard-vitals.json</code> 的 totalArticles、articlesLast7Days，由 <code>generate-dashboard-data.js</code> 產生',
+                ],
+                ['上次更新', '2026-12-19 00:31（台北時間）'],
+                [
+                  '注意事項',
+                  '翻譯狀態檔記的中文篇數是 1,455，比這裡多 2 篇：資源區有兩頁被翻譯狀態檔算進去，修正進行中。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'reviewed',
+            group: '內容',
+            label: '人工審閱',
+            value: '13.5',
+            unit: '%', // vitals.humanReviewedPercent
+            sub: '1,453 篇裡 196 篇有人審過', // immune.tierBreakdown T1+T2+T3 reviewed 97+83+16；total 709+608+136
+            foot: '累計 · 更新 12-19 00:31',
+            seed: 7,
+            p1: '人工審閱完成的比例。',
+            def: {
+              lede: '有人工審閱紀錄的文章（frontmatter 有 lastHumanReview）佔全部文章的比例。',
+              rows: [
+                ['分子分母', '196 ／ 1,453 篇'],
+                ['時間窗', '累計，算到 2026-12-19 00:31'],
+                [
+                  '資料來源',
+                  '<code>dashboard-vitals.json</code> 的 humanReviewedPercent',
+                ],
+                ['上次更新', '2026-12-19 00:31（台北時間）'],
+                [
+                  '注意事項',
+                  '舊名叫「免疫力」，跟免疫分數 58 是兩個數。免疫分數裡用的人工審閱是 13.6，按文章層級加權過。近 30 天新進的 263 篇，目前審過 0 篇。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'en',
+            group: '語言',
+            label: '英文譯文（版本最新）',
+            value: '1,279',
+            unit: '篇', // translations.summary.en.fresh
+            sub: '缺譯 145 篇，其中 144 篇刻意暫不翻', // summary.en.missing；knowledge/_slug-hold.json 144 篇（逐篇對過標題）
+            foot: '快照 · 更新 12-19 00:31',
+            seed: 11,
+            p1: '英文譯文完整、最新的篇數。',
+            def: {
+              lede: '英文譯文的版本號跟中文原文對得上的篇數。',
+              rows: [
+                ['分子分母', '1,279 ／ 1,453 篇中文文章'],
+                ['四種狀態', '最新 1,279、只差中繼資料 28、舊版 3、缺譯 145'],
+                [
+                  '缺譯拆開',
+                  '144 篇刻意暫不翻（投稿先上站，查核完才翻），可翻未翻 1 篇',
+                ],
+                ['時間窗', '快照，算到 2026-12-19 00:31'],
+                [
+                  '資料來源',
+                  '<code>dashboard-translations.json</code>，底層是 <code>knowledge/_translation-status.json</code>；暫不翻清單在 <code>knowledge/_slug-hold.json</code>',
+                ],
+                ['上次更新', '2026-12-19 00:31（台北時間）'],
+                [
+                  '注意事項',
+                  '四種狀態加起來是 1,455 篇，比文章數多 2 篇：資源區有兩頁被算進去，修正後「最新」會是 1,277 篇。全站另有 326 份譯文缺了一整章，目前仍算「最新」，這件事待決。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'immune',
+            group: '營運',
+            label: '免疫分數',
+            value: '58',
+            unit: '/ 100',
+            tag: '漂移', // immune.immuneScore；immune.status
+            sub: '最大缺口：人工審閱，少 21.6 分', // immune.topGap
+            foot: '快照 · 更新 12-19 00:31',
+            seed: 19,
+            p1: '免疫系統的綜合分數。',
+            def: {
+              lede: '七項品質指標加權後的總分，0 到 100。',
+              rows: [
+                [
+                  '組成',
+                  '人工審閱 13.6（佔 25%）、文章檢查通過 70.2（20%）、檢查工具可用 97.6（15%）、引用密度 95.8（15%）、工具新鮮度 60（10%）、外部查核 8.5（10%）、漂移速度 90（5%）',
+                ],
+                ['時間窗', '快照；外部查核一項看近 90 天'],
+                [
+                  '資料來源',
+                  '<code>dashboard-immune.json</code> 的 immuneScore、components',
+                ],
+                ['上次更新', '2026-12-19 00:31（台北時間）'],
+                [
+                  '注意事項',
+                  '狀態是「漂移，多個面向一起退化」。量尺在 2026-07-10 改過版，跟更早的分數不能直接比。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'users',
+            group: '讀者與流量',
+            label: '28 天活躍使用者',
+            value: '208,146',
+            unit: '人', // analytics.ga.totals.activeUsers
+            sub: '扣掉疑似自動化：125,845 人', // analytics.ga.totalsExcludingSuspectedAutomation.activeUsers
+            foot: '11-20 至 12-18 · 更新 12-18 06:02',
+            seed: 23, // ga.startDate/endDate；sourceFreshness.ga.fetchedAt 22:02Z
+            p1: 'GA4 近 28 天的活躍使用者。',
+            def: {
+              lede: 'GA4 記到的活躍使用者人數。',
+              rows: [
+                ['分子分母', '計數，沒有分母'],
+                ['時間窗', '2026-11-20 至 12-18（GA 標為 28 天）'],
+                [
+                  '另一組',
+                  '扣掉疑似自動化流量後是 125,845 人。判定條件是一組指紋：中國、桌機、Windows、Chrome、螢幕 1280×1200、直接進站。兩組人數不能直接相減。',
+                ],
+                [
+                  '資料來源',
+                  '<code>dashboard-analytics.json</code> 的 ga.totals.activeUsers',
+                ],
+                ['上次更新', '2026-12-18 06:02（台北時間）'],
+                [
+                  '注意事項',
+                  '同一支檔頂層還有一組 totals（84,386），從 4 月起沒再更新，別拿來用。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'search',
+            group: '讀者與流量',
+            label: '7 天搜尋點擊',
+            value: '14,941',
+            unit: '次', // analytics.searchConsole7d.totals.clicks
+            sub: '曝光 1,435,251 次', // searchConsole7d.totals.impressions
+            foot: '12-10 至 12-16 · 更新 12-18 06:02',
+            seed: 29,
+            p1: 'Google 搜尋近 7 天的點擊。',
+            def: {
+              lede: '從 Google 搜尋結果點進本站的次數。',
+              rows: [
+                ['分子分母', '計數；曝光 1,435,251 次，點閱率 1.04%'],
+                ['時間窗', '2026-12-10 至 12-16，共 7 天'],
+                [
+                  '拆開',
+                  '品牌詞 32 次、非品牌 7,973 次，其餘 6,936 次是 Google 匿名化的查詢，分不出是哪一類',
+                ],
+                [
+                  '資料來源',
+                  '<code>dashboard-analytics.json</code> 的 searchConsole7d',
+                ],
+                ['上次更新', '2026-12-18 06:02（台北時間）'],
+                [
+                  '注意事項',
+                  '這個時間窗比活躍使用者那張早兩天結束，兩張卡不能直接對照。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'contributors',
+            group: '社群與傳播',
+            label: '貢獻者',
+            value: '87',
+            unit: '人', // vitals.contributors
+            sub: 'GitHub 貢獻者，不含機器人帳號',
+            foot: '累計 · 更新 12-19 00:31',
+            seed: 31,
+            p1: '專案的貢獻者人數。',
+            def: {
+              lede: 'GitHub 貢獻者清單上的人數，不含機器人帳號。',
+              rows: [
+                ['分子分母', '計數，沒有分母'],
+                ['時間窗', '累計'],
+                [
+                  '資料來源',
+                  '<code>dashboard-vitals.json</code> 的 contributors，底層是 <code>contributors.json</code>（GitHub API）',
+                ],
+                ['上次更新', '2026-12-19 00:31（台北時間）'],
+                [
+                  '注意事項',
+                  'contributors.json 還沒產生時會改用 git 作者數，兩種算法數字不同。6 月比對時，一邊 52 人、一邊 63 人。',
+                ],
+              ],
+            },
+          },
+          {
+            id: 'spores',
+            group: '社群與傳播',
+            label: '孢子近 7 天觀看',
+            nodata: true, // spores.weeklyPulse 最後一週 W49；recent 最新一批 2026-12-04（#179–182）
+            sub: '累計發出 172 則', // spores.totals.count
+            reason: '這 7 天沒有發新孢子',
+            foot: '12-12 至 12-18 · 更新 12-19 00:29',
+            seed: 37, // spores.lastUpdated 16:29Z
+            p1: '近 7 天發出孢子的平均觀看。',
+            def: {
+              lede: '這 7 天發出的孢子，平均每則的觀看數。',
+              rows: [
+                [
+                  '狀態',
+                  '<span class="d-state">沒資料</span>2026-12-12 至 12-18 沒有發新孢子，上一批 4 則在 12-04。沒有孢子可算，所以不寫 0。',
+                ],
+                ['時間窗', '2026-12-12 至 12-18，共 7 天'],
+                [
+                  '資料來源',
+                  '<code>dashboard-spores.json</code> 的 weeklyPulse',
+                ],
+                ['上次更新', '2026-12-19 00:29（台北時間）'],
+                [
+                  '注意事項',
+                  '每週紀錄從第 34 週直接跳到第 49 週，中間 14 週沒發孢子；現在的頁面把這些週略過，看起來像沒有中斷。累計發出 172 則。',
+                ],
+              ],
+            },
+          },
+        ];
+
+        // dashboard-alerts.json 的 4 則（全黃）。灰燈那則是示意：寄信通道的密鑰檢查在 CI 量不到（generate-dashboard-alerts.mjs 第 13 項）。
+        var ALERTS = [
+          {
+            sev: 'yellow',
+            text: '夜間翻譯排程上次執行後 24 小時沒留下任何提交（12-17 起）',
+          },
+          {
+            sev: 'yellow',
+            text: '記憶索引有 99 列，超過 80 列的上限（12-16 起）',
+          },
+          {
+            sev: 'yellow',
+            text: '資料台灣 66 個指標裡有 8 個數字過期（10-23 起）',
+          },
+          {
+            sev: 'yellow',
+            text: '免疫分數 58，漂移中，最大缺口是人工審閱（07-05 起）',
+          },
+          {
+            sev: 'gray',
+            text: '1 項沒檢查：要用本機才有的密鑰，線上建置時量不到。量不到不等於壞了。',
+          },
+        ];
+
+        // 十六段收成五組。分法是示意，報告只定了組名。
+        var GROUPS = [
+          {
+            name: '內容',
+            sum: '1,453 篇 · 近 30 天新增或更新 452 篇 · 引用評等 A 的 1,289 篇',
+            secs: [
+              '最近活動',
+              '文章總覽表',
+              '健康分布',
+              '成長時間軸',
+              '內容成長分析',
+            ],
+          },
+          {
+            name: '語言',
+            sum: '13 種語言 · 英文最新 1,279 篇 · 缺譯 145 篇（144 篇刻意暫不翻）',
+            secs: ['翻譯覆蓋', '介面翻譯'],
+          },
+          {
+            name: '社群與傳播',
+            sum: '貢獻者 87 人 · 孢子 172 則（Threads 87、X 77）· GitHub 星星 1,306',
+            secs: ['貢獻者排行', '孢子與成效', '贊助時間軸'],
+          },
+          {
+            name: '營運',
+            sum: '免疫分數 58（漂移）· 黃燈提醒 4 則',
+            secs: ['生命徵象', '器官解剖', '免疫系統', '營運狀態', '下一步'],
+          },
+          {
+            name: '讀者與流量',
+            sum: '28 天活躍使用者 208,146 · 7 天搜尋點擊 14,941',
+            secs: ['即時脈搏'],
+          },
+        ];
+
+        var VIEWS = {
+          now: {
+            kicker: '現在',
+            diff: '打開先看到一大片紫色和三個總數，想知道今天有沒有出事得往下捲很久。',
+          },
+          p1: {
+            kicker: '方案一做完',
+            diff: '打開就看到今天的數字和提醒，點一個數字，看到的是一句說明。',
+          },
+          p3: {
+            kicker: '方案三做完',
+            diff: '打開就看到今天的數字和提醒，點一個數字，看到的是它的定義、分母、時間窗和資料來源。',
+          },
+          p2: {
+            kicker: '方案二（網站地圖）',
+            diff: '打開是一頁總覽，要看細節就點進各有網址的主題頁。',
+          },
+        };
+
+        var NOW_NOTES = [
+          {
+            n: '1',
+            t: '紫色 Hero 佔掉一大塊',
+            p: '桌機上佔掉將近半個螢幕。三個總數只說規模，看不出今天好不好。',
+          },
+          {
+            n: '2',
+            t: '「免疫力 13.5%」名字撞了',
+            p: '這張卡量的是人工審閱的比例，免疫分數是另一個數（58），兩個都叫免疫。手機上要往下捲才看得到它。',
+          },
+          {
+            n: '3',
+            t: '十六段一路排下去',
+            p: '整頁約 27 個螢幕高，營運狀態在第 16 個螢幕。4 則黃燈提醒沒有放上這頁。',
+          },
+          {
+            n: '4',
+            t: '浮動按鈕蓋住卡片',
+            p: '右下角的按鈕壓在第一排卡片的說明文字上。',
+          },
+        ];
+        // 圓點位置（佔截圖寬高的百分比），對 1440×900 與 390×844 兩張截圖量的。
+        var NOW_PINS = {
+          desktop: {
+            img: '../baseline-2026-12-19/screens/live-zh-d1440-fold.webp',
+            w: 1440,
+            h: 900,
+            alt: '正式站 /dashboard 桌機首屏截圖：紫色 Hero 與三個總數，左側十六段快速導覽，下方五張生命徵象卡片',
+            pins: [
+              ['1', 96.2, 13.3],
+              ['2', 65.0, 74.4],
+              ['3', 14.4, 59.0],
+              ['4', 89.2, 89.6],
+            ],
+          },
+          mobile: {
+            img: '../baseline-2026-12-19/screens/live-zh-m390-fold.webp',
+            w: 390,
+            h: 844,
+            alt: '正式站 /dashboard 手機首屏截圖：紫色 Hero 佔掉上半，快速導覽橫排，下方兩張卡片被浮動按鈕蓋住',
+            pins: [
+              ['1', 90.0, 10.4],
+              ['3', 93.0, 48.6],
+              ['4', 69.0, 92.0],
+            ],
+          },
+        };
+
+        var PLAN_NOTES = {
+          p1: [
+            {
+              n: 'A',
+              t: '點卡片',
+              p: '跳出一段說明文字。定義、分母、資料來源寫在程式裡，頁面上看不到；AI 讀 JSON 拿得到數字，拿不到同一份定義。',
+            },
+            {
+              n: 'B',
+              t: '沒資料的時候',
+              p: '這張卡顯示「—」。沒發孢子跟資料沒抓到，長得一樣。也可以手寫原因，只是每段各寫各的。',
+            },
+            {
+              n: 'C',
+              t: '什麼時候看得到',
+              p: '重排是第一步，讀者最快看到變化。之後要補定義，總覽帶的卡片得再改一次。見下方時間軸。',
+            },
+          ],
+          p3: [
+            {
+              n: 'A',
+              t: '點卡片',
+              p: '打開一張定義卡：定義、分母、時間窗起訖、資料來源、上次更新、注意事項。AI 讀到的是同一份。',
+            },
+            {
+              n: 'B',
+              t: '沒資料的時候',
+              p: '卡片變灰，寫「沒資料」和原因。每張卡共用同一套灰色狀態。',
+            },
+            {
+              n: 'C',
+              t: '什麼時候看得到',
+              p: '第一步先建登記簿，畫面幾乎不變。第二步重排，才出現跟方案一一樣的版面。見下方時間軸。',
+            },
+          ],
+        };
+
+        /* ===== 狀態 ===== */
+        var state = { view: 'now', device: 'desktop', card: null };
+        var lastOpener = null;
+        var stage = document.getElementById('stage');
+
+        function readHash() {
+          var h = (location.hash || '').replace(/^#/, '');
+          h.split('&').forEach(function (kv) {
+            var p = kv.split('=');
+            var k = p[0],
+              v = decodeURIComponent(p[1] || '');
+            if (k === 'view' && VIEWS[v]) state.view = v;
+            if (k === 'device' && (v === 'desktop' || v === 'mobile'))
+              state.device = v;
+            if (
+              k === 'card' &&
+              CARDS.some(function (c) {
+                return c.id === v;
+              })
+            )
+              state.card = v;
+          });
+        }
+        function writeHash() {
+          var h =
+            '#view=' +
+            state.view +
+            '&device=' +
+            state.device +
+            (state.card ? '&card=' + state.card : '');
+          try {
+            history.replaceState(null, '', h);
+          } catch (e) {}
+        }
+
+        /* ===== 小工具 ===== */
+        function esc(s) {
+          return String(s).replace(/[&<>"]/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+          });
+        }
+
+        // 迷你趨勢線：沒有真實歷史，固定種子產生的平穩起伏，只為了看版面。
+        function spark(seed, empty) {
+          if (empty) {
+            return '<div class="c-spark"><svg viewBox="0 0 140 28" preserveAspectRatio="none" aria-hidden="true"><line x1="2" y1="16" x2="138" y2="16" stroke="#7f8d8c" stroke-width="1.5" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/></svg></div>';
+          }
+          var x = (seed * 7919) % 233280;
+          function rnd() {
+            x = (x * 9301 + 49297) % 233280;
+            return x / 233280;
+          }
+          var v = 0.5,
+            pts = [];
+          for (var i = 0; i < 14; i++) {
+            v += (rnd() - 0.5) * 0.22;
+            v = Math.max(0.15, Math.min(0.85, v));
+            pts.push(v);
+          }
+          var line = pts.map(function (p, i) {
+            return (
+              (2 + i * (136 / 13)).toFixed(1) + ',' + (26 - p * 22).toFixed(1)
+            );
+          });
+          var area = 'M' + line.join(' L') + ' L138,27 L2,27 Z';
+          return (
+            '<div class="c-spark"><svg viewBox="0 0 140 28" preserveAspectRatio="none" aria-hidden="true">' +
+            '<path d="' +
+            area +
+            '" fill="#e0f0eb"/>' +
+            '<polyline points="' +
+            line.join(' ') +
+            '" fill="none" stroke="#007864" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>' +
+            '</svg><em>示意</em></div>'
+          );
+        }
+
+        /* ===== 改版後的畫面（方案一、三共用同一個函式，只差 plan 旗標） ===== */
+        function cardHTML(c, plan) {
+          var pin =
+            c.id === 'en'
+              ? '<span class="pin" aria-hidden="true">A</span>'
+              : c.id === 'spores'
+                ? '<span class="pin" aria-hidden="true">B</span>'
+                : '';
+          var gray = c.nodata && plan === 'p3';
+          var val;
+          if (c.nodata) {
+            val = gray
+              ? '<span class="nodata">沒資料</span><span class="c-reason">' +
+                esc(c.reason) +
+                '</span>'
+              : '<span class="c-value dash" aria-label="沒有數值">—</span>';
+          } else {
+            val =
+              '<span class="c-value">' +
+              esc(c.value) +
+              '<small>' +
+              esc(c.unit) +
+              '</small>' +
+              (c.tag ? '<span class="c-tag">' + esc(c.tag) + '</span>' : '') +
+              '</span>';
+          }
+          return (
+            '<button type="button" class="card' +
+            (gray ? ' is-gray' : '') +
+            '" data-card="' +
+            c.id +
+            '" aria-haspopup="dialog" aria-expanded="false">' +
+            pin +
+            '<span class="c-info" aria-hidden="true">i</span>' +
+            '<span class="c-group">' +
+            esc(c.group) +
+            '</span>' +
+            '<span class="c-label">' +
+            esc(c.label) +
+            '</span>' +
+            val +
+            '<span class="c-sub">' +
+            esc(c.sub) +
+            '</span>' +
+            spark(c.seed, !!c.nodata) +
+            '<span class="c-foot">' +
+            c.foot
+              .split(' · ')
+              .map(function (x) {
+                return '<span>' + esc(x) + '</span>';
+              })
+              .join(' · ') +
+            '</span>' +
+            '</button>'
+          );
+        }
+
+        function siteHeader() {
+          return (
+            '<div class="s-head">' +
+            '<div class="s-logo"><span class="s-mark" aria-hidden="true"></span><span>Taiwan<span class="md">.md</span></span></div>' +
+            '<nav class="s-nav" aria-label="網站導覽（示意）"><span>關於</span><span>探索</span><span>地圖</span><span>資料</span><span>聲景</span><span>資源</span><span class="on">生命體</span><span>參與</span></nav>' +
+            '<div class="s-tools" aria-hidden="true">' +
+            '<span class="s-ico"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.8"/><path d="M10.6 10.6 14 14"/></svg></span>' +
+            '<span class="s-ico">中</span>' +
+            '</div>' +
+            '</div>'
+          );
+        }
+
+        function afterScreen(plan) {
+          var ekg =
+            'M0,30 L120,30 L140,30 L155,8 L165,52 L175,20 L185,38 L195,30 L280,30 L300,30 L315,8 L325,52 L335,20 L345,38 L355,30 L440,30 L460,30 L475,8 L485,52 L495,20 L505,38 L515,30 L600,30';
+          var yellow = ALERTS.filter(function (a) {
+            return a.sev === 'yellow';
+          }).length;
+          var alerts =
+            '<div class="s-alerts">' +
+            '<button type="button" data-alerts aria-expanded="false">' +
+            '<span class="a-title">今天的提醒</span>' +
+            '<span class="chip red zero">紅 0</span>' +
+            '<span class="chip yellow">黃 ' +
+            yellow +
+            '</span>' +
+            '<span class="chip gray">沒檢查 1 <span class="shi">示意</span></span>' +
+            '<span class="a-latest">最新：' +
+            esc(ALERTS[0].text) +
+            '</span>' +
+            '<span class="a-toggle">看全部 ▾</span>' +
+            '</button>' +
+            '<ul class="a-list" hidden>' +
+            ALERTS.map(function (a) {
+              return (
+                '<li><span class="chip ' +
+                a.sev +
+                '">' +
+                (a.sev === 'yellow' ? '黃' : '沒檢查') +
+                '</span><span>' +
+                esc(a.text) +
+                (a.sev === 'gray' ? '（示意）' : '') +
+                '</span></li>'
+              );
+            }).join('') +
+            '</ul>' +
+            '</div>';
+          var groups = GROUPS.map(function (g, i) {
+            return (
+              '<div class="grp">' +
+              '<button type="button" data-grp="' +
+              i +
+              '" aria-expanded="false">' +
+              '<span class="g-name">' +
+              esc(g.name) +
+              '</span>' +
+              '<span class="g-sum">' +
+              esc(g.sum) +
+              '</span>' +
+              '<span class="g-count">' +
+              g.secs.length +
+              ' 段</span>' +
+              '<span class="g-chev" aria-hidden="true">▾</span>' +
+              '</button>' +
+              '<div class="g-body" hidden><ul>' +
+              g.secs
+                .map(function (s) {
+                  return '<li>' + esc(s) + '</li>';
+                })
+                .join('') +
+              '</ul><p>點開後才載入這幾段的明細，這裡不重畫。哪段放哪組是示意。</p></div>' +
+              '</div>'
+            );
+          }).join('');
+          return (
+            siteHeader() +
+            '<div class="s-body">' +
+            '<section class="s-hero" aria-label="頁首">' +
+            '<svg class="ekg" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="' +
+            ekg +
+            '" fill="none" stroke="rgba(69,194,171,.32)" stroke-width="2"/></svg>' +
+            '<div class="s-hero-main"><h2>數位生命體即時監測</h2><p>Taiwan.md 的公開解剖室 · 13 種語言</p></div>' +
+            '<div class="s-hero-meta">資料更新<b>2026-12-19 00:31</b>台北時間<span class="link">→ 前往認知層</span></div>' +
+            '</section>' +
+            alerts +
+            '<div class="s-sec-head"><h3>今天</h3><span>8 個數字 · 點卡片看說明</span></div>' +
+            '<div class="s-cards">' +
+            CARDS.map(function (c) {
+              return cardHTML(c, plan);
+            }).join('') +
+            '</div>' +
+            '<div class="s-sec-head"><h3>五組明細</h3><span>預設收合，點開才載入</span></div>' +
+            '<div class="s-groups">' +
+            groups +
+            '</div>' +
+            '</div>'
+          );
+        }
+
+        function defnP3(c) {
+          var rows = c.def.rows
+            .map(function (r) {
+              return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>';
+            })
+            .join('');
+          return (
+            '<div class="d-top"><div><div class="d-kicker">指標定義（欄位文字示意，數字是真的）</div><h4 id="defn-title">' +
+            esc(c.label) +
+            '</h4></div>' +
+            '<button type="button" class="d-close" aria-label="關閉定義卡">×</button></div>' +
+            '<p class="d-lede">' +
+            esc(c.def.lede) +
+            '</p>' +
+            '<dl>' +
+            rows +
+            '</dl>' +
+            '<p class="d-foot">同一段定義也會寫進 <code>dashboard-metrics.json</code>（規劃中），AI 與外部工具讀到的跟這裡是同一份。</p>'
+          );
+        }
+        function defnP1(c) {
+          var extra = c.nodata
+            ? '<br>這張卡現在顯示「—」：沒發孢子跟資料沒抓到，從頁面上分不出來。'
+            : '';
+          return (
+            '<div class="d-top"><div><div class="d-kicker p1">說明</div><h4 id="defn-title">' +
+            esc(c.label) +
+            '</h4></div>' +
+            '<button type="button" class="d-close" aria-label="關閉說明">×</button></div>' +
+            '<p class="d-lede">' +
+            esc(c.p1) +
+            '</p>' +
+            '<div class="d-p1box"><b>定義寫在程式裡，這裡看不到</b>分母、時間窗起訖、資料來源和注意事項，要翻產生器與前端腳本才找得到。' +
+            extra +
+            '</div>'
+          );
+        }
+
+        /* ===== 現在 ===== */
+        function nowScreen(device) {
+          var d = NOW_PINS[device];
+          return (
+            '<div class="shot-wrap"><img src="' +
+            d.img +
+            '" width="' +
+            d.w +
+            '" height="' +
+            d.h +
+            '" alt="' +
+            esc(d.alt) +
+            '">' +
+            d.pins
+              .map(function (p) {
+                return (
+                  '<span class="pin" style="left:' +
+                  p[1] +
+                  '%;top:' +
+                  p[2] +
+                  '%" aria-hidden="true">' +
+                  p[0] +
+                  '</span>'
+                );
+              })
+              .join('') +
+            '</div>'
+          );
+        }
+
+        /* ===== 方案二 ===== */
+        function sitemap() {
+          var kids = [
+            [
+              '/dashboard/content',
+              '內容',
+              '最近活動、文章總覽表、健康分布、成長時間軸',
+            ],
+            ['/dashboard/language', '語言', '翻譯覆蓋、介面翻譯'],
+            ['/dashboard/community', '社群與傳播', '貢獻者、孢子、贊助'],
+            ['/dashboard/operations', '營運', '器官、免疫、營運狀態、下一步'],
+            ['/dashboard/audience', '讀者與流量', '即時脈搏'],
+            ['/dashboard/reports', '報告庫', '研究報告的索引'],
+          ];
+          return (
+            '<figure class="sitemap" style="margin:0" aria-label="方案二網站地圖">' +
+            '<div class="sm-root"><code>/dashboard/</code><b>總覽</b><span>一屏：今天的數字與提醒</span></div>' +
+            '<div class="sm-trunk"></div>' +
+            '<div class="sm-kids">' +
+            kids
+              .map(function (k) {
+                return (
+                  '<div class="sm-kid"><code>' +
+                  k[0].replace('/dashboard/', '/dashboard/<wbr>') +
+                  '</code><b>' +
+                  k[1] +
+                  '</b><p>' +
+                  k[2] +
+                  '</p></div>'
+                );
+              })
+              .join('') +
+            '</div>' +
+            '<div class="sm-extra"><b>指標定義</b>：另開一頁（網址未定）</div>' +
+            '<div class="sm-lang"><span class="x">×13</span><span>每一頁都有 13 個語言版本，例如 <code>/en/dashboard/content</code>。光六個主題子頁，就是 78 支新頁面。</span></div>' +
+            '<p class="sm-note">子頁底下放哪幾段是示意；網址照研究報告第四節。</p>' +
+            '</figure>' +
+            '<p class="sm-say">每個主題有自己的網址，可以單獨分享、被搜尋到；代價是要新開網址，十三個語言都跟著開，檔案量是三條路裡最大的。</p>'
+          );
+        }
+
+        /* ===== 組裝舞台 ===== */
+        function notesHTML(list) {
+          return (
+            '<ol class="notes">' +
+            list
+              .map(function (n) {
+                return (
+                  '<li><span class="pin" aria-hidden="true">' +
+                  n.n +
+                  '</span><div><b><span class="sr">標記 ' +
+                  n.n +
+                  '：</span>' +
+                  esc(n.t) +
+                  '</b><p>' +
+                  esc(n.p) +
+                  '</p></div></li>'
+                );
+              })
+              .join('') +
+            '</ol>'
+          );
+        }
+        // 第一個螢幕的界線：桌機視窗 900 高、手機 844 高（從站頭頂端量）
+        function foldHTML() {
+          var phone = state.device === 'mobile' || window.innerWidth <= 560;
+          return (
+            '<div class="fold" style="top:' +
+            (phone ? 844 : 900) +
+            'px" aria-hidden="true"><span>第一個螢幕到這裡（' +
+            (phone ? '手機 390×844' : '桌機 1440×900') +
+            '）</span></div>'
+          );
+        }
+        function deviceHTML(inner, isShot) {
+          var mobile = state.device === 'mobile';
+          return (
+            '<div class="device ' +
+            (mobile ? 'mobile' : 'desktop') +
+            '">' +
+            '<div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span class="url">taiwan.md/dashboard/</span></div>' +
+            '<div class="screen' +
+            (isShot ? ' shot' : '') +
+            '">' +
+            inner +
+            (isShot ? '' : foldHTML()) +
+            '</div>' +
+            '<div class="backdrop" hidden></div>' +
+            '<div class="defn" role="dialog" aria-labelledby="defn-title" hidden></div>' +
+            '</div>'
+          );
+        }
+
+        function render() {
+          closeDefn(true);
+          var v = state.view,
+            mobile = state.device === 'mobile';
+          var head =
+            '<div class="stage-head"><p class="stage-kicker" id="stage-kicker">' +
+            esc(VIEWS[v].kicker) +
+            '</p>' +
+            '<p class="diff"><span class="tag">你每天打開時會差在哪</span>' +
+            esc(VIEWS[v].diff) +
+            '</p></div>';
+          var body = '';
+          if (v === 'p2') {
+            body = sitemap();
+          } else if (v === 'now') {
+            var notes = notesHTML(NOW_NOTES);
+            var dev = deviceHTML(nowScreen(state.device), true);
+            body =
+              '<div class="stage-body' +
+              (mobile ? ' is-mobile' : '') +
+              '">' +
+              notes +
+              '<div>' +
+              dev +
+              '<p class="legend">正式站第一個螢幕的截圖，2026-12-19 凌晨拍。編號圓點是標出來的問題。' +
+              (mobile ? '手機上看不到第 2 點那張卡，要往下捲。' : '') +
+              '</p></div></div>';
+          } else {
+            var dev2 = deviceHTML(afterScreen(v), false);
+            body =
+              '<div class="stage-body' +
+              (mobile ? ' is-mobile' : '') +
+              '">' +
+              notesHTML(PLAN_NOTES[v]) +
+              '<div>' +
+              dev2 +
+              '<p class="legend"><span class="shi">示意</span>迷你趨勢線、青色 Hero 的樣子、定義卡的欄位文字、灰色狀態與「沒檢查」燈、卡片挑哪 8 張、十六段分進五組的分法。<b>數字是真值</b>，大多取自 12-19 00:31 的線上快照，流量與搜尋是 12-18 06:02 抓的；其他出處見頁尾。' +
+              (mobile
+                ? '<span class="frame-hint">手機框裡可以上下捲。</span>'
+                : '') +
+              '</p></div></div>';
+          }
+          stage.innerHTML = head + body;
+
+          document.querySelectorAll('[data-view]').forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b.dataset.view === v));
+          });
+          document.querySelectorAll('[data-device]').forEach(function (b) {
+            b.setAttribute(
+              'aria-pressed',
+              String(b.dataset.device === state.device && v !== 'p2'),
+            );
+            b.disabled = v === 'p2';
+          });
+          document.getElementById('ctl-note').textContent =
+            v === 'p2' ? '網站地圖不分桌機手機。' : '';
+          writeHash();
+          if (state.card && (v === 'p1' || v === 'p3')) {
+            var id = state.card;
+            requestAnimationFrame(function () {
+              openDefn(id);
+            });
+          } else {
+            state.card = null;
+            writeHash();
+          }
+        }
+
+        /* ===== 定義卡開關 ===== */
+        function openDefn(id) {
+          var dev = stage.querySelector('.device');
+          if (!dev) return;
+          var card = dev.querySelector('[data-card="' + id + '"]');
+          var c = CARDS.filter(function (x) {
+            return x.id === id;
+          })[0];
+          if (!card || !c) return;
+          var panel = dev.querySelector('.defn'),
+            bd = dev.querySelector('.backdrop');
+          dev
+            .querySelectorAll('.card[aria-expanded="true"]')
+            .forEach(function (x) {
+              x.setAttribute('aria-expanded', 'false');
+            });
+          panel.innerHTML = state.view === 'p3' ? defnP3(c) : defnP1(c);
+          panel.removeAttribute('style');
+          var narrow = state.device === 'mobile' || dev.clientWidth < 700;
+          panel.classList.toggle('sheet', narrow);
+          panel.hidden = false;
+          bd.hidden = false;
+          if (!narrow) {
+            var dr = dev.getBoundingClientRect(),
+              cr = card.getBoundingClientRect();
+            var pw = panel.offsetWidth;
+            // 卡片在右半邊就讓定義卡往左長，在左半邊就往右長
+            var cx = (cr.left + cr.right) / 2 - dr.left;
+            var left =
+              cx > dr.width / 2 ? cr.right - dr.left - pw : cr.left - dr.left;
+            left = Math.max(16, Math.min(left, dr.width - pw - 16));
+            panel.style.left = left + 'px';
+            panel.style.top = cr.bottom - dr.top + 10 + 'px';
+          }
+          card.setAttribute('aria-expanded', 'true');
+          lastOpener = card;
+          state.card = id;
+          writeHash();
+          var close = panel.querySelector('.d-close');
+          if (close) close.focus({ preventScroll: true });
+        }
+        function closeDefn(silent) {
+          var dev = stage.querySelector('.device');
+          if (!dev) return;
+          var panel = dev.querySelector('.defn'),
+            bd = dev.querySelector('.backdrop');
+          if (!panel || panel.hidden) return;
+          panel.hidden = true;
+          bd.hidden = true;
+          panel.innerHTML = '';
+          if (lastOpener) {
+            lastOpener.setAttribute('aria-expanded', 'false');
+            if (!silent) lastOpener.focus({ preventScroll: true });
+          }
+          if (!silent) {
+            state.card = null;
+            writeHash();
+          }
+        }
+
+        /* ===== 事件 ===== */
+        document.querySelectorAll('[data-view]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            state.view = b.dataset.view;
+            state.card = null;
+            render();
+          });
+        });
+        document.querySelectorAll('[data-device]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            if (b.disabled) return;
+            state.device = b.dataset.device;
+            state.card = null;
+            render();
+          });
+        });
+        // 方向鍵在同一組切換鈕之間移動
+        document.querySelectorAll('.seg').forEach(function (seg) {
+          seg.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            var btns = Array.prototype.filter.call(
+              seg.querySelectorAll('button'),
+              function (b) {
+                return !b.disabled;
+              },
+            );
+            var i = btns.indexOf(document.activeElement);
+            if (i < 0) return;
+            var n =
+              btns[
+                (i + (e.key === 'ArrowRight' ? 1 : btns.length - 1)) %
+                  btns.length
+              ];
+            n.focus();
+            n.click();
+            e.preventDefault();
+          });
+        });
+        stage.addEventListener('click', function (e) {
+          var t = e.target;
+          var card = t.closest('[data-card]');
+          if (card) {
+            if (card.getAttribute('aria-expanded') === 'true') {
+              closeDefn();
+            } else {
+              openDefn(card.dataset.card);
+            }
+            return;
+          }
+          if (t.closest('.d-close') || t.closest('.backdrop')) {
+            closeDefn();
+            return;
+          }
+          var al = t.closest('[data-alerts]');
+          if (al) {
+            var list = al.nextElementSibling;
+            var open = list.hidden;
+            list.hidden = !open;
+            al.setAttribute('aria-expanded', String(open));
+            al.querySelector('.a-toggle').textContent = open
+              ? '收起 ▴'
+              : '看全部 ▾';
+            return;
+          }
+          var g = t.closest('[data-grp]');
+          if (g) {
+            var body = g.nextElementSibling;
+            var op = body.hidden;
+            body.hidden = !op;
+            g.setAttribute('aria-expanded', String(op));
+            g.parentElement.classList.toggle('open', op);
+            return;
+          }
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeDefn();
+        });
+        var rz,
+          lastPhone = window.innerWidth <= 560;
+        window.addEventListener('resize', function () {
+          clearTimeout(rz);
+          rz = setTimeout(function () {
+            var phone = window.innerWidth <= 560;
+            if (phone !== lastPhone) {
+              lastPhone = phone;
+              render();
+              return;
+            }
+            if (state.card) {
+              var id = state.card;
+              openDefn(id);
+            }
+          }, 120);
+        });
+
+        readHash();
+        render();
+      })();
+    </script>
+  </body>
+</html>

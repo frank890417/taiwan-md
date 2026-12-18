@@ -34,11 +34,23 @@ this script rebuilds the section from it; an old cache without `last_day`
 leaves the section as it was (and says so).
   - sourcesUsed, lastUpdated (bumped here though)
 
+2026-12-19 legacy top-level keys: `totals` / `topPages` / `countries` were
+hand-assembled on 2026-04-09 (commit 26216f7373) as copies of ga.totals,
+ga.topPages and cloudflare24h.traffic.topCountries, for readers of the
+2026-03-28 schema. This script was born two days later and never wrote them,
+so they sat frozen (top-level activeUsers 84,386 while ga.totals moved on).
+They are now mirrored from their live counterparts on every run (see
+LEGACY_MIRRORS), and a `deprecated` list in the output says which key to
+read instead. `cloudflare24h` itself is still the frozen 2026-04-09 block;
+it gets a date-precision startDate/endDate inferred from git history and is
+listed in `deprecated` too.
+
 2026-04-11 session α — built to support the "GA top 20 clickable" + "SC 7-day"
 dashboard changes.
 """
 from __future__ import annotations
 
+import copy
 import json
 import re
 import sys
@@ -695,6 +707,70 @@ def build_cloudflare_section(cf_raw, preserve_ai_crawlers=None):
     return out
 
 
+# ── 舊格式頂層鍵（2026-12-19）────────────────────────────────────────────
+# 頂層 totals／topPages／countries 是 2026-03-28 舊格式的讀者留下的相容欄位，
+# 2026-04-09 手抄一次後就沒人寫（本產生器只寫自己擁有的區塊，其餘原樣帶過）。
+# 讀它們的地方：src/scripts/dashboard/analytics.js 三處 fallback、
+# cli/src/commands/sense.js 的 raw.topPages fallback 與 raw.countries（優先讀）。
+# 鍵不刪不改名，改成每次照右邊的活區塊整份鏡像；來源區塊不在時保留原值。
+LEGACY_MIRRORS = [
+    ("totals", ("ga", "totals"),
+     "2026-04-09 手抄後凍結（activeUsers 停在 84,386）；2026-12-19 起照 ga.totals 整份鏡像"),
+    ("topPages", ("ga", "topPages"),
+     "2026-04-09 手抄後凍結；2026-12-19 起照 ga.topPages 整份鏡像，每筆欄位跟著變成 "
+     "path／title／views／users／events，舊的 bounceRate 沒有了"),
+    ("countries", ("cloudflare7d", "traffic", "topCountries"),
+     "2026-04-09 從 cloudflare24h 手抄後凍結；2026-12-19 起照 cloudflare7d.traffic.topCountries "
+     "鏡像。來源是 Cloudflare 請求數不是 GA 使用者，時間窗跟 cloudflare7d 一樣，不是 24 小時"),
+]
+
+# cloudflare24h 是 2026-04-09 從 Cloudflare 後台手抄的「Last 24 hours (GMT+8)」，
+# 本產生器從沒寫過它。時間窗從 git 歷史推：commit 26216f7373 的
+# docs/semiont/memory/2026-04-09.md 記「Cloudflare AI Crawl + Traffic by Country
+# （2026-04-09 24h）」，當時檔案 lastUpdated 2026-04-09T16:30+08:00。
+# 只到日期精度，不編小時；只在缺欄位時補，不覆寫。
+CF24H_FROZEN_WINDOW = {"startDate": "2026-04-08", "endDate": "2026-04-09", "days": 1}
+CF24H_DEPRECATION = {
+    "key": "cloudflare24h",
+    "status": "frozen",
+    "frozenSince": "2026-04-09",
+    "readInstead": "cloudflare7d",
+    "note": "2026-04-09 從 Cloudflare 後台手抄的 24 小時讀數，產生器從沒寫過；"
+            "startDate／endDate 是從 git 歷史推的（日期精度）。aiCrawlers 只在 "
+            "cloudflare7d 抓不到 AI 爬蟲資料時被借用；404 率欄位從來不在這裡",
+}
+
+
+def _dig(doc, path):
+    cur = doc
+    for part in path:
+        if not isinstance(cur, dict) or part not in cur:
+            return None
+        cur = cur[part]
+    return cur
+
+
+def sync_legacy_mirrors(doc):
+    """Mirror the legacy top-level keys from their live blocks; return the
+    `deprecated` list describing every legacy key in `doc`."""
+    deprecated = []
+    for key, path, note in LEGACY_MIRRORS:
+        src = _dig(doc, path)
+        if src is None:
+            status, note = "unsynced", f"這次沒有 {'.'.join(path)} 可以鏡像，保留原值；{note}"
+        else:
+            doc[key] = copy.deepcopy(src)
+            status = "mirror"
+        deprecated.append({"key": key, "status": status,
+                           "readInstead": ".".join(path), "note": note})
+    cf24 = doc.get("cloudflare24h")
+    if isinstance(cf24, dict):
+        for k, v in CF24H_FROZEN_WINDOW.items():
+            cf24.setdefault(k, v)
+        deprecated.append(dict(CF24H_DEPRECATION))
+    return deprecated
+
+
 def main():
     ga_raw = load_json(CACHE / "ga4-latest.json")
     sc_raw = load_json(CACHE / "search-console-latest.json")
@@ -791,6 +867,11 @@ def main():
     if "sense-cache" not in sources:
         sources.append("sense-cache")
     existing["sourcesUsed"] = sources
+
+    # 最後才鏡像：讀的是這次寫完（或原樣帶過）的 ga／cloudflare7d
+    existing["deprecated"] = sync_legacy_mirrors(existing)
+    print("✅ legacy keys: " + ", ".join(
+        f"{d['key']}={d['status']}" for d in existing["deprecated"]))
 
     TARGET.parent.mkdir(parents=True, exist_ok=True)
     TARGET.write_text(json.dumps(existing, indent=2, ensure_ascii=False) + "\n")
