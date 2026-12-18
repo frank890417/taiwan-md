@@ -1,16 +1,16 @@
 ---
-title: 'Nombres de los pueblos indígenas: desde el nombre de parentesco hasta «Dou» y «Feng», cómo la escritura revela relaciones'
-description: 'Los nombres indígenas no solo consisten en un nombre personal, sino que pueden vincular nombres de parentesco, clanes, casas y etapas vitales. Los apellidos chinos poco comunes de los Saisiyat, como «Dou» o «Feng», preservan pistas sobre el cruce entre nombres de clan, registros históricos y memoria familiar.'
+title: 'Nombres de los pueblos indígenas: desde el nombre de pila hasta «Dou» y «Feng», cómo los nombres escriben las relaciones'
+description: 'La «Guía para la adopción de nombres tradicionales de los pueblos indígenas de Taiwán», publicada en 2025, resume los sistemas de nombres tradicionales de las 16 etnias en cinco estructuras. Apellidos chinos poco comunes de la etnia Saisiyat, como «Dou», «Feng», «Ri» o «Si», conservan la historia de cómo sus nombres de clan se integraron en el registro civil de estilo chino; un estudio de 2019 basado en datos del registro civil de 2013 muestra que baba:i corresponde a 905 personas con el apellido Feng, 87 con Feng (arce) y 23 con Dong. Tras el movimiento de cambio de nombres de la etnia Saisiyat durante la era japonesa en 1940, se utilizaron 97 apellidos japoneses; en mayo de 2024, se aprobó la enmienda de la «Ley de Nombres», permitiendo que los pueblos indígenas utilicen sus propios caracteres para registrar sus nombres de forma independiente.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Pueblos indígenas',
+    'pueblos indígenas',
     'nombres tradicionales',
-    'Saisiyat',
+    'etnia Saisiyat',
     'clan',
-    'nombre de casa',
-    'cultura de la nomenclatura',
+    'nombre de la casa',
+    'cultura de nombramiento',
     'lengua indígena',
     'identidad',
   ]
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T16:30:26+08:00'
+translatedAt: '2026-12-18T15:33:56.827191+00:00'
 ---
 
 > **Resumen en 30 segundos:** La «Guía para el uso de nombres tradicionales de los pueblos indígenas de Taiwán», publicada en 2025, resume los sistemas de nombres tradicionales de las 16 etnias en cinco estructuras. Las partes que siguen al nombre personal pueden ser el nombre del padre, de la madre, del clan, de la casa o un apelativo que cambia con el nacimiento de los hijos. Los apellidos chinos poco comunes de los Saisiyat, como «Dou» (豆), «Feng» (風), «Ri» (日) o «Si» (絲), conservan la historia de cómo los nombres de los clanes se integraron en los registros civiles de estilo chino. Al leer estos nombres, no hay que apresurarse a dividirlos en «apellido + nombre»; lo más importante es identificar a qué parentesco, casa o relación tribal apuntan. [^1]

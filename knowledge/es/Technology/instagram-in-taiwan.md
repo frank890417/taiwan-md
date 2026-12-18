@@ -1,29 +1,29 @@
 ---
-title: 'IG: Del filtro del fotógrafo a la ansiedad del "Cui" taiwanés'
-description: 'Un filtro en una playa mexicana en 2010 se convirtió, quince años después, en un ritual cotidiano para 11,3 millones de taiwaneses. IG en Taiwán pasó de ser un refugio visual a un campo de batalla algorítmico, y el auge del "Cui" en Threads llevó por primera vez a la superficie la tensión entre la estética depurada y la controversia auténtica.'
-category: Technology
-subcategory: '社群與數位文化'
+title: 'IG: Del filtro de los fotógrafos a la ansiedad por «Threads» de los taiwaneses'
+description: 'En 2010, tras pasear por una playa de México con su novia, Kevin Systrom creó el primer filtro X-Pro II. Instagram se arraigó en la comunidad creativa de Taiwán gracias a su composición cuadrada de 1:1 y sus filtros retro, acumulando aproximadamente 11,3 millones de usuarios en Taiwán para 2025. Según estadísticas de DataReportal, la tasa de alcance publicitario en Taiwán alcanzó el 48,8% de la población total en 2025, con un 56,2% de los adultos mayores de 18 años como usuarios activos; por su parte, una encuesta de TWNIC mostró que la tasa de uso declarada fue del 21,07%, lo que supone un descenso respecto al año anterior. Meta ha redirigido sus métricas principales hacia el tiempo de permanencia, apostando fuertemente por Reels, mientras que Threads ha ascendido hasta convertirse en la tercera red social más grande de Taiwán con un 4,57%, creando un ecosistema dual donde «IG se encarga de lo estético y Threads del ruido».'
+date: 2026-05-01
+category: 'Technology'
 tags:
   [
     'Instagram',
     'Threads',
     'Redes sociales',
     'Cultura digital',
-    'Situación actual de Taiwán',
+    'Situación actual en Taiwán',
   ]
+subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
-date: 2026-05-01
-readingTime: 8
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Technology/IG.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Technology/IG.md'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: 2026-05-02T13:31:21+08:00
-featured: false
+translatedAt: '2026-12-18T15:15:28.425335+00:00'
 ---
 
 > **Panorama en 30 segundos:**

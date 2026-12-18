@@ -1,30 +1,30 @@
 ---
-title: 'Far Eastern Group: de una fábrica textil en Shanghái al imperio empresarial más diversificado de Taiwán'
-description: '¿Cómo una pequeña fábrica textil en Shanghái hace 87 años se convirtió en un imperio empresarial taiwanés que abarca diez industrias y posee activos por más de 3 billones de dólares taiwaneses? La historia del Far Eastern Group traza la trayectoria completa de las empresas taiwanesas, desde la gloria hasta el riesgo político.'
+title: 'Far Eastern Group: De una fábrica textil en Shanghái al imperio comercial más diversificado de Taiwán'
+description: 'En 1937, Xu Youxiang fundó la tienda de textiles Tongmao en Shanghái a los 24 años. En 1945 estableció la fábrica Far Eastern Weaving y en 1949 trasladó la maquinaria desmantelada a Taiwán para reconstruir el negocio, fundando Far Eastern Textiles en 1953. El grupo expandió sus operaciones con la creación de Asia Cement en 1957, la apertura de Far Eastern Department Store en 1967, la fundación de la Universidad Yuan Ze en 1989 y el establecimiento de Far EasTone Telecommunications en 1996; Xu Hsiatung asumió el mando en 1993. En noviembre de 2021, el grupo fue multado por China continental con 474 millones de renminbi (aproximadamente NT$2.06 mil millones). A finales de 2024, sus activos totales alcanzaron los NT$3 billones 410.400 millones, con diez empresas cotizadas bajo su mando.'
 date: 2026-03-24
-author: Taiwan.md
-category: Economy
-subcategory: '企業列傳'
+category: 'Economy'
 tags:
   [
-    empresa,
-    conglomerado empresarial,
-    diversificación,
-    industria textil,
-    empresarios taiwaneses,
-    riesgo político,
+    'Empresa',
+    'Conglomerado',
+    'Diversificación de negocios',
+    'Industria textil',
+    'Empresas taiwanesas',
+    'Riesgo político',
   ]
+subcategory: '企業列傳'
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Economy/台灣企業：遠東集團.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Economy/台灣企業：遠東集團.md'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: 2026-05-01T22:19:10+08:00
+translatedAt: '2026-12-18T15:56:10.620353+00:00'
 ---
 
 En noviembre de 2021, una noticia sacudió el mundo empresarial taiwanés: el Far Eastern Group fue multado por el gobierno continental chino con 474 millones de yuanes (aproximadamente 2.060 millones de dólares taiwaneses) por supuestas "infracciones relacionadas con protección ambiental, uso del suelo y salud laboral de los empleados". Pero todos sabían que no se trataba simplemente de un asunto regulatorio.

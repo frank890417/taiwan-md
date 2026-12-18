@@ -1,36 +1,36 @@
 ---
-title: 'Taipei 101: Del "perro guardián" a la "serpiente dorada", la apuesta política, económica y feng shui de un ícono'
-description: 'Taipei 101 no es solo un rascacielos: es el tablero de juego político y económico entre Chen Shui-bian y Peng Huai-nan, el experimento feng shui de Lee Chung-yien, y el "jefe final" bajo los pies de Alex Honnold. De 59 a 101 pisos, la evolución de esta "cuenca de la prosperidad" revela el poder y el misterio detrás del símbolo.'
+title: 'Taipei 101: De «perro guardián» a «serpiente dorada», la apuesta política, económica y de feng shui de un hito'
+description: 'Durante el fuerte terremoto del 31 de marzo de 2002, una grúa de construcción que ya había alcanzado el piso 56 se rompió, cobrándose la vida de cinco trabajadores. Taipei 101 fue el primer gran proyecto BOT en Taiwán; con 508 metros de altura, mantuvo el título del edificio más alto del mundo durante seis años tras su finalización en 2004. Entre los pisos 87 y 92 cuelga un amortiguador de masa sintonizada de 660 toneladas y 5,5 metros de diámetro, capaz de reducir la oscilación entre un 30% y un 40%. En 2014, el intento de Ting Hsin de vender acciones al grupo malasio IOI fracasó debido a la oposición del gobierno. El coste total fue de aproximadamente NT$58.000 millones con una concesión operativa de 70 años; en 2025 obtuvo la doble certificación platino LEED v5 y WELL v2. En enero de 2026, Alex Honnold escaló la cima sin cuerdas en 92 minutos.'
 date: 2026-05-04
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '地標'
 tags:
   [
-    Taipei 101,
-    Lee Chung-yien,
-    Chen Shui-bian,
-    arquitectura feng shui,
-    BOT,
-    disputa accionaria,
-    Alex Honnold,
-    amortiguador de masa sintonizada,
-    construcción verde,
-    récords mundiales,
-    fuegos artificiales de Año Nuevo,
-    costo social,
+    'Taipei 101',
+    'C.Y. Lee',
+    'Chen Shui-bian',
+    'arquitectura feng shui',
+    'BOT',
+    'disputa de acciones',
+    'Alex Honnold',
+    'amortiguador de masa',
+    'arquitectura verde',
+    'récord mundial',
+    'fuegos artificiales de año nuevo',
+    'coste social',
   ]
-readingTime: 25
+subcategory: '地標'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Geography/台北101.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Geography/台北101.md'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: 2026-05-09T14:29:10+08:00
+translatedAt: '2026-12-18T15:51:38.966204+00:00'
 ---
 
 # Taipei 101: Del "perro guardián" a la "serpiente dorada", la apuesta política, económica y feng shui de un ícono
