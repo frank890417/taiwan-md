@@ -44,10 +44,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/雷亞遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e5ed571c162c298d'
+sourceCommitSha: '0856a8719a'
+sourceContentHash: 'sha256:85008af3e7264802'
 sourceBodyHash: 'sha256:11e8f9bacb021dde'
-translatedAt: '2026-10-22T02:45:05.838513+00:00'
+translatedAt: '2026-12-18T14:13:25.419341+00:00'
 ---
 
 > **30초 개요:** 2011년 9월, 타이완대학 전기정보학원 출신 여섯 젊은이가 타이베이 진산북로에서 레이아 게임즈를 설립했다. 자본금 NT$3,000만, 팀원 16명. 2012년 1월 《Cytus》가 iOS에 출시되어 한 달 만에 14개국 차트 1위에 올랐다. 뒤이어 《Deemo》가 일본 오리콘 차트에 올랐고, 《임플로전》이 2015년 iOS 올해의 게임상을 수상했으며, 《VOEZ》가 닌텐도 스위치 론칭 타이틀이 되었다. 14년 후 레이아는 누적 10종 이상의 게임을 출시하고 전 세계 다운로드 1억 3천만 회를 넘겼지만, 그들을 둘러싼 키워드는 '천재'에서 '안타까움'으로 바뀌었다. 《Sdorica 만상물어》가 8년간 버티다 2026년 2월 정식으로 유지보수 모드에 들어갔고, 《임플로전》 애니메이션은 2015년 킥스타터 모금부터 2026년까지 여전히 미완성 상태다. 2020년 ICE 모스 부호 사건 이후 레이아는 중국 시장에 맞춰 게임을 수정했다. 미학이 그들을 세계에 알렸지만, 음악 외 모든 영역에서 그들을 넘어뜨렸다.
@@ -288,112 +288,112 @@ ICE 사건은 '브랜드 순도' 논리가 직원에게까지 확장된 필연�
 
 ---
 
-## 참고자료
+## 참고 자료
 
-[^rayark-wiki]: [레이아 게임즈 — 위키백과](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — 여섯 명의 공동 창업자(종즈위안, 유밍양, 장스췬, 셰창옌, 양산융, 리용팅), 2011년 9월 설립, 진산북로, 16인 팀, 자본금 NT$3,000만, 제품 타임라인
+[^rayark-wiki]: [Rayark(雷亞遊戲) — 위키백과](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — 6인의 공동 창립자(종지원, 유명양, 장세군, 사창안, 양선영, 이용정), 2011년 9월 설립, 금산북로 소재, 16인 규모 팀, 자본금 NT$30,000,000, 제품 타임라인
 
-[^kopu]: [레이아: 대만의 몇 안 되는 자율 개발 및 독자적 스타일을 가진 모바일 게임사 — 과학 글쓰기 린](https://kopu.chat/rayark/) — Hypaa Studio THEIA 이야기, 유밍양 직접 인용 '화면과 음악이 중요하다', 회사 창업 배경
+[^kopu]: [Rayark: 대만의 소수 독자 개발 및 독특한 스타일을 가진 모바일 게임사 — Lynn의 과학 교실](https://kopu.chat/rayark/) — Hypaa Studio THEIA 이야기, 유명양의 직접 인용구 "화면과 음악이 중요하다", 회사 창업 배경
 
-[^csiecomm-2013]: [B92 유밍양 B91 양산융 B92 셰창옌(레이아 게임즈) — csiecomm 블로그](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — 2012-12-07 인터뷰; 유밍양 임학과 크로스 네트워크 미디어 연구소, 양산융 B91, 셰창옌 B92; 유밍양 '원래 컴퓨터공학과를 가고 싶었지만 시험을 잘 못 봐서 임학과를 갔다' 직접 인용
+[^csiecomm-2013]: [B92 유명양 B91 양선영 B92 사창안 (Rayark 게임사) — csiecomm 블로그](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — 2012-12-07 인터뷰; 유명양은 산림계 전공, 양선영 B91, 사창안 B92; 유명양의 직접 인용구 "원래는 컴퓨터공학을 전공하고 싶었지만, 시험 결과가 좋지 않아 산림계를 전공하게 되었다"
 
-[^ithome-rayark]: [레이아, PaaS에서 컨테이너로 전환, 3명으로 수백만 명 게임 운영 — iThome](https://www.ithome.com.tw/people/109212) — 종즈위안 CTO가 주도한 컨테이너화 전환, 레이아 GCP 50개 K8s 클러스터
+[^ithome-rayark]: [PaaS에서 컨테이너로 전환한 Rayark, 3명으로 백만 명 규모의 게임 운영 — iThome](https://www.ithome.com.tw/people/109212) — 종지원 CTO가 이끄는 컨테이너화 전환, Rayark GCP 내 50개의 K8s 클러스터
 
-[^sdorica-wiki]: [Sdorica 만상물어 — 위키백과](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — 2013 기획 / 2014 개발 / 2018-04-19 공개 테스트; 사전 예약 150만; 4/30 250만 다운로드 돌파; 5/11 500만 다운로드 돌파; 프로듀서 셰창옌
+[^sdorica-wiki]: [Sdorica 만상물어 — 위키백과](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — 2013 기획 / 2014 개발 / 2018-04-19 공개 테스트; 사전 예약 150만 명; 4/30 다운로드 250만 돌파; 5/11 다운로드 500만 돌파; 프로듀서 사창안
 
-[^bnext-rayark]: [레이아 게임즈: iOS 천 명 5성 평가 게임 Cytus의 숨은 공신 — 디지털 시대](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — 리용팅 감독 겸 회사 대변인, 유밍양 공동 창업자, 장스췬 공동 창업자
+[^bnext-rayark]: [Rayark 게임: iOS 천 명의 별 5개 평가를 받은 Cytus의 숨은 공신 — Digital Age](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — 이용정 디렉터 겸 회사 대변인, 유명양 공동 창립자, 장세군 공동 창립자
 
-[^cytus-wiki]: [Cytus — 위키백과](https://en.wikipedia.org/wiki/Cytus) — 2012-01-12 iOS / 4-13 Android 출시; 2015-04 100만 유료 다운로드 달성; 14개국 차트 1위; 일본 음악 게임 차트 29일 연속 1위
+[^cytus-wiki]: [Cytus — Wikipedia](https://en.wikipedia.org/wiki/Cytus) — 2012-01-12 iOS / 4-13 Android 출시; 2015-04 유료 다운로드 100만 달성; 14개국 차트 1위; 일본 음악 게임 차트 29일 연속 1위
 
-[^deemo-wiki]: [Deemo — 위키백과](https://en.wikipedia.org/wiki/Deemo) — 2013-11-13 iOS / 12-27 Android; 2015-06-24 Vita; 2014-10 누적 700만 다운로드; 2021 애니메이션 발표 시 2,800만 다운로드; 수상; DEEMO -Reborn-; DEEMO II; Memorial Keys 애니메이션; Nintendo Switch 버전 Metacritic 88
+[^deemo-wiki]: [Deemo — Wikipedia](https://en.wikipedia.org/wiki/Deemo) — 2013-11-13 iOS / 12-27 Android; 2015-06-24 Vita; 2014-10 누적 다운로드 700만; 2021 애니메이션 발표 시 다운로드 2,800만; 수상 내역; DEEMO -Reborn-; DEEMO II; Memorial Keys 애니메이션; Nintendo Switch 버전 Metacritic 88
 
-[^deemo2-gnn]: [레이아 게임즈 10주년 기념작 'DEEMO II' 전 세계 정식 출시 — 바하무트 GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — DEEMO II 2022-01-13 출시; 첫 주 100만 다운로드; 사전 예약 전 세계 100만 플레이어
+[^deemo2-gnn]: [Rayark 게임 10주년 기념작 《DEEMO II》 전 세계 정식 출시 — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — DEEMO II 2022-01-13 출시; 첫 주 백만 다운로드; 사전 예약 전 세계 100만 명 참여
 
-[^implosion-wiki]: [Implosion: Never Lose Hope — 위키백과](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — 2015-04-08 iOS/Android, 2017-07-06 Switch; 수상; Metacritic 93; 출시 첫 주 91.9% 5성; 2015 iOS Game of the Year Asia + 2015 바하 ACG 창작 대상 + 2014 Unity Awards Golden Cube; Zero Day 90분 애니메이션 제작 중
+[^implosion-wiki]: [Implosion: Never Lose Hope — Wikipedia](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — 2015-04-08 iOS/Android, 2017-07-06 Switch; 수상 내역; Metacritic 93; 출시 일주일 만에 별점 91.9% (5성); 2015 iOS Game of the Year Asia + 2015 바하 ACG 창작 대상 + 2014 Unity Awards Golden Cube; Zero Day 90분 애니메이션 제작 중
 
-[^voez-4gamers]: [레이아 'VOEZ' 닌텐도 스위치 출시 예정 — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — VOEZ 2017년 초 1,000만 다운로드 돌파; 2017-03-03 NS 출시 타이틀
+[^voez-4gamers]: [Rayark의 《VOEZ》 Nintendo Switch 출시 예정 — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — VOEZ는 2017년 초 다운로드 1,000만 돌파; 2017-03-03 NS 출시 게임
 
-[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Nintendo Life 평점 8/10 'NS 비밀 무기'
+[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Nintendo Life 평점 8/10 "NS의 비밀 병기"
 
-[^cytus2-gematsu]: [Cytus II, 스위치 2 및 스위치로 2027년 출시 예정 — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — 2026-05-22 NS/NS2 2027년 발매 발표; 전 세계 누적 1,800만 다운로드; 500+ 곡
+[^cytus2-gematsu]: [Cytus II, Switch 2 및 2027년 Switch 출시 예정 — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — 2026-05-22 NS / NS2 2027년 발매 발표; 전 세계 누적 다운로드 1,800만; 500개 이상의 수록곡
 
-[^cytus2-qooapp]: [레이아 인기 리듬 게임 'Cytus II' 스위치 2/스위치 버전 출시 확정 — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — 중문 뉴스 보도 확인; 2027년 발매
+[^cytus2-qooapp]: [Rayark 인기 리듬 게임 《Cytus II》 Switch 2 / Switch 버전 출시 확정 — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — 중문 뉴스 보충 확인; 2027년 발매
 
-[^moegirl-sdorica]: [Sdorica 만상물어 — 모에백과](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — 레이아 게임즈 개발 및 배급; 2018-04-19 출시; 프로듀서 셰창옌
+[^moegirl-sdorica]: [Sdorica 만상물어 — Moegirlpedia](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — Rayark 게임 개발 및 퍼블리싱; 2018-04-19 출시; 프로듀서 사창안
 
-[^sdorica-udn]: [《Sdorica 만상물어》 이벤트 빈번한 사고 — udn 게임 코너](https://game.udn.com/game/story/10453/3209024) — 2018년 6월 Sdorica 출시 후 서버 폭주, 가챠 풀 미개방, 단오절 글자 깨짐, 잔광 가루 미지급 등 일련의 운영 논란
+[^sdorica-udn]: [《Sdorica 만상물어》 이벤트 관련 논란 — udn 게임 코너](https://game.udn.com/game/story/10453/3209024) — 2018년 6월 Sdorica 출시 후 서버 폭주, 가차 라인업 시간 미준수, 단오절 깨진 글자 문제, 잔광 가루 미지급 등 일련의 운영 논란
 
-[^sdorica-bahamut-policy]: [《Sdorica 만상물어》 운영 방침 조정 공지 — 바하무트 할라판](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — 2026-02-11 유지보수 모드 중국어 공지; 2026-07 이후 신규 복각 미개방; 플레이어 커뮤니티 토론
+[^sdorica-bahamut-policy]: [《Sdorica 만상물어》 운영 방침 조정 통지 — Bahamut 하라판](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — 2026-02-11 유지보수 모드 중문 공지; 2026-07 이후 신규 복각 미실시; 유저 커뮤니티 토론
 
-[^sdorica-gachago]: [Sdorica, 마지막 캐릭터 출시 후 유지보수 모드 진입 — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — 2026-02-11 유지보수 모드; Valdrir DR + Chiyuki DR 마지막 두 캐릭터; 서버는 계속 운영됨; 인퓨즈 재실행 2026-07까지; "Sdorica 자발적 개발 수명 주기 종료"
+[^sdorica-gachago]: [Sdorica Enters Maintenance Mode After Final Character Releases — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — 2026-02-11 유지보수 모드; Valdrir DR + Chiyuki DR 마지막 두 캐릭터; 서버는 계속 운영됨; Infuse 복각은 2026-07까지; "Sdorica 능동 개발 라이프사이클 종료"
 
-[^silentblue-wilson-lam]: [윌슨 램 — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — ICE 본명 윌슨 램; 2014년 레이아 합류 음악 총감독; 2020년 퇴사 사건 기록
+[^silentblue-wilson-lam]: [Wilson Lam — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — ICE 본명 Wilson Lam; 2014년 Rayark 합류 및 음악 감독 역임; 2020년 퇴사 사건 기록
 
-[^itechpost-cytus2]: ['Cytus II', 작곡가의 곡에 숨겨진 친홍콩 모스 부호 메시지로 중국에서 삭제 — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — 영어 매체 관점의 ICE 사건 보도
+[^itechpost-cytus2]: ['Cytus II' Taken Down in China Due to a Composer's Song Containing Hidden Pro-Hong Kong Morse Code Message — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — 영어 매체의 ICE 사건 보도 관점
 
-[^udn-ice]: [작품에 모스 부호 '광복홍콩' 숨겨져 신고당함, 레이아 음악 총감독 사임 발표 — udn 게임 코너](https://game.udn.com/game/story/10453/4711560) — 2020-07-17 중국 네티즌 신상 털기; 모스 부호 해독 '홍콩인 힘내라, 광복홍콩, 시대혁명'; ICE 완전 사건 타임라인
+[^udn-ice]: [작품 내 모스 부호 '광복홍콩' 은닉 의혹 제기, Rayark 음악 감독 퇴사 발표 — udn 게임 코너](https://game.udn.com/game/story/10453/4711560) — 2020-07-17 중국 네티즌의 신상 공개; 모스 부호 해독 결과 "홍콩인 가자, 광복홍콩, 시대혁명"; ICE 사건 전체 타임라인
 
-[^newtalk-ice]: [신상 털린 음악에 반송중 구호 숨겨져, 레이아 음악 총감독 Ice 자진 사임 — Newtalk 뉴스](https://newtalk.tw/news/view/2020-07-18/437743) — 2020-07-18 Ice 완전 성명 전문 원문; 용연 공고 요점
+[^newtalk-ice]: [음악에 반(反)전중 슬로건 숨겨 논란, Rayark 음악 감독 Ice 사직 — Newtalk 뉴스](https://newtalk.tw/news/view/2020-07-18/437743) — 2020-07-18 Ice의 전체 성명 전문; 룡연(Longyuan) 공지 요점
 
-[^gnn-ice]: [레이아 게임 음악 총감독 Ice, 곡 논란으로 사임 발표 — 바하무트 GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — 바하무트 공식 보도; 레이아와 용연 연합 공고
+[^gnn-ice]: [Rayark 게임 음악 감독 Ice, 곡 관련 논란으로 퇴사 발표 — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — Bahamut 공식 보도; Rayark와 룡연의 공동 공지
 
-[^techorange-ice]: [음악 총감독 사적 창작으로 홍콩 지지, 레이아 게임 웨이보 거리두기 방식이 옳은가? — TechOrange 테크오렌지](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — 2020-07-20 레이아 당일까지 대만 공식 플랫폼에서 정식 설명 발표 안 함; 플레이어 커뮤니티 의문 제기
+[^techorange-ice]: [음악 감독의 개인 창작물이 홍콩을 지지, Rayark 게임의 웨이보 절단 방식은 정당한가? — TechOrange](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — 2020-07-20 Rayark가 당일까지 대만 공식 플랫폼에서 공식 설명을 내놓지 않음; 유저 커뮤니티 의구심 제기
 
-[^4gamers-cytus2-ice-removal]: [중국 'Cytus II' 삭제 정비, ICE 창작 곡 전곡 삭제 — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — 2021-05 6곡 ICE 곡 삭제; 기결제 플레이어 보상
+[^4gamers-cytus2-ice-removal]: [중국 《Cytus II》 서비스 중단 및 정비, ICE 창작 곡 전량 삭제 — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — 2021-05 ICE의 곡 6곡 삭제; 기존 결제 유저 대상 보상
 
-[^pocketgamer-cytus2]: [중국, 비밀 친민주주의 모스 부호 메시지로 Cytus II 앱스토어에서 삭제 — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — 영어 업계 미디어 프레이밍; 국제 미디어 관점
+[^pocketgamer-cytus2]: [China pulls Cytus II from the App Store for secret pro-democracy Morse code message — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — 영어 업계 매체의 프레이밍; 국제 매체의 관점
 
-[^inside-zero-day]: [레이아 게임 '임플로전' 각색 애니메이션 영화 '취폭: 제로일' 킥스타터 모금 예정 — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — 2015-12-05 킥스타터 시작; 48시간 만에 모금 목표 18% 달성
+[^inside-zero-day]: [Rayark 게임 《Implosion》 각색 애니메이션 영화 《聚爆：第零日(Implosion: Zero Day)》 Kickstarter 펀딩 진행 — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — 2015-12-05 Kickstarter 시작; 48시간 만에 목표 금액의 18% 달성
 
-[^implosion-zero-day-wiki]: [취폭: 제로일 — 위키백과](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — 10일 만에 NT$5,000,000 돌파; 원래 2018-08 완료 예정; 2020년 이후 새 공고 없음
+[^implosion-zero-day-wiki]: [聚爆：第零日(Implosion: Zero Day) — 위키백과](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — 10일 만에 NT$5,000,000 돌파; 원래 2018-08 완료 예정이었으나 2020년 이후 새로운 공지 없음
 
-[^disp-bbs-implosion]: [레이아 취폭 제로 영화 세 번째 연기 — Disp BBS ACG 판](https://disp.cc/b/ACG/b7Iw) — 2019-01-24 세 번째 연기 공고; 환불 방안; 플레이어 비판 인용문
+[^disp-bbs-implosion]: [Rayark 聚爆 zero 영화 세 차례 연기 — Disp BBS ACG 판](https://disp.cc/b/ACG/b7Iw) — 2019-01-24 세 번째 연기 공지; 환불 방안; 유저 비판 직접 인용구
 
-[^rayark-104]: [레이아 게임 주식회사 | 채용 중 — 104 인력은행](https://www.104.com.tw/company/1a2x6bj6qc) — 직원 270명; 자본금 NT$64,000,000; 누적 1억 3천만 다운로드; 제품 리스트
+[^rayark-104]: [Rayark 게임 주식회사 | 채용 중 — 104 인력은행](https://www.104.com.tw/company/1a2x6bj6qc) — 직원 270명; 자본금 NT$64,000,000; 누적 다운로드 1.3억 회; 제품 리스트
 
-[^rayark-twitter-ai]: [Rayark 공식 트위터 AI 아트 해명 공지](https://twitter.com/RayarkOfficial/status/1662466448709816331) — 2023-05-27 「AI를 통해 게임에 필요한 대량의 이미지를 제작하지 않았으며, 이로 인해 아트 팀을 해고하지도 않았다」 원문
+[^rayark-twitter-ai]: [Rayark 공식 트위터 AI 아트 관련 해명 공지](https://twitter.com/RayarkOfficial/status/1662466448709816331) — 2023-05-27 "AI를 통해 게임에 필요한 이미지를 대량으로 제작하지 않았으며, 이로 인해 아트 팀을 해고한 적도 없다" 전문
 
-[^gnn-rayark-ai]: [Rayark 게임, AI 기술 도입으로 대량 아트 인력 해고하지 않았다고 해명 — 바하무트 GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — Rayark 공식 해명 공고 전문 중국어
+[^gnn-rayark-ai]: [Rayark 게임, AI 기술 도입으로 인한 아트 인력 대량 해고 사실무근이라고 해명 — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — Rayark 공식 해명 공지 중문 전문
 
-[^rayark-concept-fb]: [Rayark Concept 페이스북](https://www.facebook.com/RayarkConcept/) — 2024-10-14 온라인 스토어 운영 종료 공지
+[^rayark-concept-fb]: [Rayark Concept Facebook](https://www.facebook.com/RayarkConcept/) — 2024-10-14 온라인 쇼핑몰 운영 종료 공지
 
-[^pentavision-wiki]: [Pentavision — 위키백과](https://zh.wikipedia.org/zh-hans/Pentavision) — 2006-04 네오위즈에 인수됨; 2008 DJ Max Technika; 2012 청산 폐업; 네오위즈가 완전히 흡수
+[^pentavision-wiki]: [Pentavision — 위키백과](https://zh.wikipedia.org/zh-hans/Pentavision) — 2006-04 Neowiz에 인수; 2008 DJ Max Technika; 2012 청산 및 폐업; Neowiz가 완전히 흡수
 
-[^digitaltoday-neowiz]: [네오위즈, 2025년 영업이익 600억 원 기록, 82.2% 증가 — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — 2024-12 DJ Max Respect V 600만 다운로드; 2025 네오위즈 연매출 신기록
+[^digitaltoday-neowiz]: [Neowiz, 2025년 영업이익 600억 원으로 82.2% 증가 — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — 2024-12 DJ Max Respect V 다운로드 600만 회; 2025 Neowiz 연간 매출 신기록
 
-[^deemo-movie-rayark]: [Rayark 게임 산하 음악 게임 'DEEMO' 애니메이션 극장판 'DEEMO THE MOVIE' — Rayark 공식](https://rayark.com/zh/news/20201113_deemomovie/) — DEEMO THE MOVIE 제작사 Production I.G + Signal.MD, 총감독 후지사키 준이치, 감독 마츠시타 슈헤이, 주제가 카지우라 유키
+[^deemo-movie-rayark]: [Rayark 게임 산하 음악 게임 《DEEMO》 애니메이션 극장판 「DEEMO THE MOVIE」 — Rayark 공식](https://rayark.com/zh/news/20201113_deemomovie/) — DEEMO THE MOVIE 제작사 Production I.G + Signal.MD, 총감독 후지사키 준이치, 감독 마츠시타 슈헤이, 주제가 카지우라 유키
 
-[^mozarc-fandom]: [사용자 블로그:JCEXE/Hypaa Studio 소사, Rayark 이전 팀 — Cytus 위키 팬덤](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — Hypaa Studio 전체 타임라인; 2010 Mozarc 6K 폴스타일 아케이드; Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight 이후 Cytus + Deemo로 이관
+[^mozarc-fandom]: [User blog:JCEXE/Small History of Hypaa Studio, pre-Rayark team — Cytus Wiki Fandom](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — Hypaa Studio 전체 타임라인; 2010 Mozarc 6K fall-style 아케이드; Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight 이후 Cytus + Deemo로 이관
 
-[^bahamut-mozarc]: [시제품 AC — MOZARC — 바하무트 창작](https://home.gamer.com.tw/artwork.php?sn=871313) — Mozarc 시제품 아케이드 기기 소개; 플레이어 커뮤니티 팬 창작
+[^bahamut-mozarc]: [시작형 AC — MOZARC — Bahamut 창작](https://home.gamer.com.tw/artwork.php?sn=871313) — Mozarc 시제품 아케이드 기기 소개; 유저 커뮤니티 동인 창작
 
-[^pttweb-mozarc-comment]: [Threads taiwandotmd #DYwMkzBgW8k donchuenbao 댓글](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 Rayark 글 Threads 플레이어 댓글: 「Hypaa에서 Rayark 사이에도 Mozarc라는 음게 아케이드가 있었다」 + 필름 버튼 고장률 세부 사항
+[^pttweb-mozarc-comment]: [Threads taiwandotmd #DYwMkzBgW8k donchuenbao 댓글](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 Rayark 관련 Threads 유저 댓글: "Hypaa에서 Rayark로 넘어가는 사이에 Mozarc라는 리듬 게임 아케이드가 있었다" + 플라스틱 버튼 고장률 상세 내용
 
-[^threads-cytus-arcade-comment]: [Threads taiwandotmd #DYwMkzBgW8k data_pythoness 댓글](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 플레이어 댓글 「Cytus도 아케이드 출시를 계획했었다니, 운 좋게 현장 체험을 해봤다. 그때 대만산 대형 음악 게임 기대를 많이 했다」— Cytus: Omega 로케이션 테스트 플레이어 체험 기록
+[^threads-cytus-arcade-comment]: [Threads taiwandotmd #DYwMkzBgW8k data_pythoness 댓글](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 유저 댓글: "Cytus도 아케이드로 나왔으면 좋겠다고 생각했다. 운 좋게 현장에서 체험해 본 적이 있는데, 대만에서 만든 대형 리듬 게임 기기를 정말 기대했었다" — Cytus: Omega 위치 테스트 유저 실제 체험 기록
 
-[^sdorica-blackpongji]: [Sdorica 검은 퐁지 사건 — Sdorica 만상물어 하라판 + catchtest pixnet 플레이 후기](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — 블랙 퐁지(Black Pongji) 좀비 메커니즘 + 조롱 1턴 1회 제한; 블랙 퐁지 + 안젤리아 SP 팀 조합 무용지물; Rayark가 버그 픽스라 주장하나 플레이어 불수용; 백퐁 스킨 출시 직후
+[^sdorica-blackpongji]: [Sdorica 블랙 퐁지 사건 — Sdorica 만상물어 하라판 + catchtest pixnet 후기](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — 블랙 퐁지(Black Pongji) 좀비 메커니즘 + 한 턴에 한 번만 가능하도록 조롱; 블랙 퐁지 + 안젤리아 SP 파티 구성 무력화; Rayark는 버그 수정이 유저들에게 받아들여지지 않았다고 주장; 화이트 퐁지 스킨 출시 직후 발생
 
-[^pttweb-rayark]: [PTT C_Chat Re: [정보] Sdorica 강캐 집단 암너프, 불타오르는 중](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — 2018-06-27 PTT C_Chat 토론 스레드 답글; npn1992「그러고 나서 백퐁 나오자마자 바로 너프해놓고, 전엔 버그였다고 하네, 공주 SP 나온 지 얼마나 됐다고」、「블랙퐁이랑 공주 SP 나온 지 얼마나 됐는데 이제야 갑자기 고치냐」、「오래 방치된 버그(?)가 백퐁 나온 지 얼마 안 돼서 고쳐지네, 진짜 효율적이네」——플레이어가 백퐁 스킨 출시와 구캐 너프의 선후 순서를 직접 대조함
+[^pttweb-rayark]: [PTT C_Chat Re: [정보] Sdorica 강력 캐릭터 집단 너프, 논란 예고](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — 2018-06-27 PTT C_Chat 토론 스레드 응답; npn1992 "그러더니 화이트 퐁지 나오자마자 바로 너프하네, 아까는 버그라고 하더니 공주 SP 나온 지가 언젠데", "블랙 퐁지랑 공주 SP 나온 지가 언젠데 이제 와서 갑자기 바꾸냐", "한참 방치했던 버그(?)를 화이트 퐁지 출시 직후에 고치다니, 참 효율적이네" —— 유저들이 화이트 퐁지 스킨 출시와 기존 캐릭터 너프의 선후 관계를 직접 비교함
 
-[^pttweb-rayark-thread]: [PTT C_Chat Rayark 게임: 미학으로 나라를 세운 음악 제국 GTES 전재 스레드](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — 2026-05-26 PTT C_Chat 플레이어 커뮤니티 토론 스레드; selfet「초기 Sdorica 길드에 서버 상위권 플레이어들이 검은 퐁지 너프 때문에 접음」; Jamer「ice 이후에도 계속 곡이 나왔지만, 이름이 식별 가능한 키워드가 되기엔 너무 어려움」
+[^pttweb-rayark-thread]: [PTT C_Chat Rayark 게임: 미학으로 세운 음악 제국 GTES 스레드 공유](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — 2026-05-26 PTT C_Chat 유저 커뮤니티 토론 스레드; selfet "가장 초기에 Sdorica를 했던 길드원들 중 서버 상위권 유저들이 블랙 퐁지 너프 때문에 탈퇴했다"; Jamer "ICE 이후에도 계속 곡을 냈지만, 단순히 이름이 인지도 높은 키워드가 아니었을 뿐이다"
 
-[^ettoday-vk-882323]: [게임 음악 창작자, VK 클로 표절 폭로: 음악과 일러스트 모두 표절, 용납 안 돼 — ETtoday 게임 클라우드](https://game.ettoday.net/article/882323.htm) — 2017-03-11 Waiting@H&&D 전체 폭로; '비 오는 시공간을 건너' → '시공간을 건너' → '여신연맹' 주제가 타임라인; 2016/5/14 상하이 콘서트 + 2017/2/4 창작 강연
+[^ettoday-vk-882323]: [게임 음악 창작자 VK 표절 폭로: 음악과 일러스트 모두 표절, 표절은 용납될 수 없다 — ETtoday 게임 클라우드](https://game.ettoday.net/article/882323.htm) — 2017-03-11 Waiting@H&&D의 전체 폭로; 穿越雨時空 → 穿越時空 → 女神聯盟 주제곡 타임라인; 2016/5/14 상하이 콘서트 + 2017/2/4 창작 강좌
 
-[^cts-vk-201703131858055]: [VK 클로, 작곡 표절로 폭로돼 Rayark: 사건 종결 전 협력 안 해 — CTS 뉴스](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — 2017-03-13 Rayark 페이스북 사과 성명 전문; 「해당 사건 발생 후, Rayark는 VK와의 오프라인 활동 협력을 전면 중단하지 않았다」+「향후 곡 수급과 동일한 기준을 적용해, 논란이 종결되기 전에는 어떤 형태로도 협력하지 않겠다」; '시공간을 건너' 마도카 마기카 표절 의혹
+[^cts-vk-201703131858055]: [VK 표절 의혹 폭로, Rayark: 사건이 마무리되기 전까지 협력 불가 — CTS 뉴스](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — 2017-03-13 Rayark FB 사과문 전문; "해당 사건 발생 후에도 Rayark가 VK와의 실체적 활동 협력을 전면 중단한 것은 아니다" + "향후 곡 수집과 동일한 기준을 적용할 것이며, 논란이 종결되기 전까지 어떤 형태로든 협력하지 않을 것이다"; 穿越時空은 마법소녀 마도카☆마기카 표절 의혹 있음
 
-[^plurk-waiting]: [Waiting 레이아 '작품 불사용' 성명서 Plurk](https://www.plurk.com/p/m4l9hh) — 2017 Waiting 공개적으로 레이아와의 협업 종료 발표; 작품 불사용 성명서 서명; 레이아 창업자 토니와의 중학교 동창 관계 언급
+[^plurk-waiting]: [Waiting Rayark "작품 미사용" 성명서 Plurk](https://www.plurk.com/p/m4l9hh) — 2017 Waiting이 Rayark와의 협력 종료를 공개 선언; 작품 미사용 성명서 서명; Rayark 창립자 Tony와 중학교 동창 관계임을 언급
 
-[^disp-bbs-vk]: [작곡가, 레이아가 표절 연루 V.K 클레르 지지 이유로 계약 해지 — Disp BBS 폭로](https://disp.cc/b/163-9Vfm) — 2017-03 PTT 가십판 폭로; Waiting과 레이아 창업자 토니의 중학교 동창 관계; 전체 사건 타임라인
+[^disp-bbs-vk]: [작곡가가 Rayark의 표절 의혹이 있는 V.K를 지지한다는 이유로 협력 해제 — Disp BBS 폭로](https://disp.cc/b/163-9Vfm) — 2017-03 PTT 팔괘판 폭로; Waiting과 Rayark 창립자 Tony는 중학교 동창 관계; 전체 사건 타임라인
 
-[^cedargames-wiki]: [레드 캔들 게임즈 — 위키백과](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 2019-02-23 《환원》 스팀 중국 지역 내려감; 2019-02-26 레드 캔들 완전 내려감 발표; 2019-04-19 상하이 주먀오 정보기술 입건 조사; 2019-06-17 양푸구 시장감독관리국 상하이 주먀오 영업허가 취소
+[^cedargames-wiki]: [Red Candle Games — 위키백과](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 2019-02-23 《Devotion(返校)》 Steam 중국 지역 판매 중단; 2019-02-26 Red Candle 전체 판매 중단 발표; 2019-04-19 상하이 橘喵信息科技 조사 착수; 2019-06-17 양푸구 시장감독관리국 상하이 橘喵 영업 허가 취소
 
-[^namuwiki-ice]: [Ice (작곡가) — 나무위키](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — 윌슨 람 aka Ice; 2014 레이아 입사; 2020-07-18 퇴사; 2022-07-17 아티클을 통해 실명 공개; 현재 스페이스포트 프로덕션에서 트랜스 + 하드코어 트랙 제작 활동 중
+[^namuwiki-ice]: [Ice (composer) — NamuWiki](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — Wilson Lam aka Ice; 2014년 Rayark 합류; 2020-07-18 퇴사; 2022-07-17 아티클을 통해 실제 신분 공개; 현재 Spaceport Productions에서 trance + hardcore 트랙 제작 중
 
-[^facebook-iceloki]: [Ice - Spaceport Productions 페이스북 페이지](https://www.facebook.com/iceloki/) — ICE 개인 페이스북 페이지, 이름 'Ice - Spaceport Productions' 표시, 지속적으로 음악 창작 발표
+[^facebook-iceloki]: [Ice - Spaceport Productions Facebook 페이지](https://www.facebook.com/iceloki/) — ICE 개인 FB 페이지, 표시 이름 "Ice - Spaceport Productions", 지속적으로 음악 창작물 발표
 
-[^x-iceloki]: [Ice@Spaceport Productions — X (트위터)](https://x.com/ice_loki) — ICE 개인 X 계정, 바이오 'Ice@Spaceport Productions', 홍콩 음악인
+[^x-iceloki]: [Ice@Spaceport Productions — X (Twitter)](https://x.com/ice_loki) — ICE 개인 X 계정, 프로필 "Ice@Spaceport Productions", 홍콩 뮤지션
 
-[^bnext-59103]: [개발 중 표절 의혹 휘말리기도, 레이아 4년 만에 '에덴의 영혼' 탄생! 일주일 만에 150만 다운로드 돌파 — 디지털타임스](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Soul of Eden 개발 4년 이상; 첫 주 150만 다운로드; 클래시 로얄 표절 지적 받음; 레이아 공식 입장
+[^bnext-59103]: [개발 중 표절 의혹에 빠졌으나, 4년을 견뎌낸 Rayark의 《Soul of Eden》! 일주일 만에 150만 다운로드 돌파 — Digital Age](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Soul of Eden 4년 이상 개발; 첫 주 150만 다운로드 달성; Clash Royale 표절 의혹 제기됨; Rayark 공식 대응
 
-[^steamcharts-deemo-reborn]: [DEEMO -Reborn- 스팀 차트 — Steambase](https://steambase.io/games/deemo-reborn/steam-charts) — DEEMO -Reborn- 스팀 2020-09-03 출시; 20K-50K 소유자; 3,242개 리뷰 '매우 긍정적'
+[^steamcharts-deemo-reborn]: [DEEMO -Reborn- — Steam](https://store.steampowered.com/app/1282210/DEEMO_Reborn/) — Steam 상점 페이지에 2020년 9월 3일 출시로 표시됨, 사용자 리뷰 "매우 긍정적(Very Positive)"
 
-[^udn-moastray]: [대만 팀 제작 'MO:Astray 세포의 미로' — UDN 게임 코너](https://game.udn.com/game/story/10451/4126084) — MO: Astray 2019-2020 평가 / 액션 퍼즐 장르
+[^udn-moastray]: [대만 팀 제작 《MO:Astray 세포미도》 — udn 게임 코너](https://game.udn.com/game/story/10451/4126084) — MO: Astray 2019-2020 평가 / 액션 퍼즐 장르
