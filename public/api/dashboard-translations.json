@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:30:42.140Z",
+  "lastUpdated": "2026-12-18T22:07:23.517Z",
   "languages": [
     "zh-TW",
     "en",
@@ -30,13 +30,13 @@
     "en": {
       "total": 1308,
       "percentage": 90,
-      "fresh": 1277,
-      "metadataStale": 28,
+      "fresh": 1293,
+      "metadataStale": 12,
       "stale": 3,
       "missing": 145,
       "orphan": 0,
       "deficit": 145,
-      "freshPct": 87.9,
+      "freshPct": 89,
       "bodyFreshPct": 89.8,
       "onHold": 144,
       "missingActionable": 1,
@@ -45,13 +45,13 @@
     "ja": {
       "total": 1305,
       "percentage": 89.8,
-      "fresh": 1231,
-      "metadataStale": 73,
+      "fresh": 1278,
+      "metadataStale": 26,
       "stale": 1,
       "missing": 148,
       "orphan": 0,
       "deficit": 148,
-      "freshPct": 84.7,
+      "freshPct": 88,
       "bodyFreshPct": 89.7,
       "onHold": 144,
       "missingActionable": 4,
@@ -60,13 +60,13 @@
     "ko": {
       "total": 1307,
       "percentage": 90,
-      "fresh": 1253,
-      "metadataStale": 51,
+      "fresh": 1285,
+      "metadataStale": 19,
       "stale": 3,
       "missing": 146,
       "orphan": 0,
       "deficit": 146,
-      "freshPct": 86.2,
+      "freshPct": 88.4,
       "bodyFreshPct": 89.7,
       "onHold": 144,
       "missingActionable": 2,
@@ -75,13 +75,13 @@
     "es": {
       "total": 1306,
       "percentage": 89.9,
-      "fresh": 1270,
-      "metadataStale": 30,
+      "fresh": 1287,
+      "metadataStale": 13,
       "stale": 6,
       "missing": 147,
       "orphan": 0,
       "deficit": 147,
-      "freshPct": 87.4,
+      "freshPct": 88.6,
       "bodyFreshPct": 89.5,
       "onHold": 144,
       "missingActionable": 3,
@@ -90,44 +90,44 @@
     "fr": {
       "total": 1308,
       "percentage": 90,
-      "fresh": 1262,
-      "metadataStale": 41,
+      "fresh": 1290,
+      "metadataStale": 13,
       "stale": 5,
       "missing": 145,
       "orphan": 0,
       "deficit": 145,
-      "freshPct": 86.9,
+      "freshPct": 88.8,
       "bodyFreshPct": 89.7,
       "onHold": 144,
       "missingActionable": 1,
       "zhTotal": 1453
     },
     "vi": {
-      "total": 1303,
+      "total": 1304,
       "percentage": 89.7,
-      "fresh": 1235,
-      "metadataStale": 57,
-      "stale": 11,
-      "missing": 150,
+      "fresh": 1284,
+      "metadataStale": 10,
+      "stale": 10,
+      "missing": 149,
       "orphan": 0,
-      "deficit": 150,
-      "freshPct": 85,
-      "bodyFreshPct": 88.9,
+      "deficit": 149,
+      "freshPct": 88.4,
+      "bodyFreshPct": 89.1,
       "onHold": 144,
-      "missingActionable": 6,
+      "missingActionable": 5,
       "zhTotal": 1453
     },
     "id": {
       "total": 1306,
       "percentage": 89.9,
-      "fresh": 1221,
-      "metadataStale": 75,
-      "stale": 10,
+      "fresh": 1271,
+      "metadataStale": 26,
+      "stale": 9,
       "missing": 147,
       "orphan": 0,
       "deficit": 147,
-      "freshPct": 84,
-      "bodyFreshPct": 89.2,
+      "freshPct": 87.5,
+      "bodyFreshPct": 89.3,
       "onHold": 144,
       "missingActionable": 3,
       "zhTotal": 1453
@@ -135,13 +135,13 @@
     "pt": {
       "total": 1309,
       "percentage": 90.1,
-      "fresh": 1258,
-      "metadataStale": 48,
+      "fresh": 1296,
+      "metadataStale": 10,
       "stale": 3,
       "missing": 144,
       "orphan": 0,
       "deficit": 144,
-      "freshPct": 86.6,
+      "freshPct": 89.2,
       "bodyFreshPct": 89.9,
       "onHold": 144,
       "missingActionable": 0,
@@ -150,14 +150,14 @@
     "hi": {
       "total": 1308,
       "percentage": 90,
-      "fresh": 1213,
-      "metadataStale": 73,
-      "stale": 22,
+      "fresh": 1260,
+      "metadataStale": 27,
+      "stale": 21,
       "missing": 145,
       "orphan": 0,
       "deficit": 145,
-      "freshPct": 83.5,
-      "bodyFreshPct": 88.5,
+      "freshPct": 86.7,
+      "bodyFreshPct": 88.6,
       "onHold": 144,
       "missingActionable": 1,
       "zhTotal": 1453
@@ -165,14 +165,14 @@
     "ar": {
       "total": 1309,
       "percentage": 90.1,
-      "fresh": 1248,
-      "metadataStale": 54,
-      "stale": 7,
+      "fresh": 1292,
+      "metadataStale": 12,
+      "stale": 5,
       "missing": 144,
       "orphan": 0,
       "deficit": 144,
-      "freshPct": 85.9,
-      "bodyFreshPct": 89.6,
+      "freshPct": 88.9,
+      "bodyFreshPct": 89.7,
       "onHold": 144,
       "missingActionable": 0,
       "zhTotal": 1453
@@ -180,14 +180,14 @@
     "ru": {
       "total": 1305,
       "percentage": 89.8,
-      "fresh": 1250,
-      "metadataStale": 49,
-      "stale": 6,
+      "fresh": 1287,
+      "metadataStale": 13,
+      "stale": 5,
       "missing": 148,
       "orphan": 0,
       "deficit": 148,
-      "freshPct": 86,
-      "bodyFreshPct": 89.4,
+      "freshPct": 88.6,
+      "bodyFreshPct": 89.5,
       "onHold": 144,
       "missingActionable": 4,
       "zhTotal": 1453
@@ -195,13 +195,13 @@
     "de": {
       "total": 1308,
       "percentage": 90,
-      "fresh": 1168,
-      "metadataStale": 113,
+      "fresh": 1218,
+      "metadataStale": 63,
       "stale": 27,
       "missing": 145,
       "orphan": 0,
       "deficit": 145,
-      "freshPct": 80.4,
+      "freshPct": 83.8,
       "bodyFreshPct": 88.2,
       "onHold": 144,
       "missingActionable": 1,
@@ -306,18 +306,18 @@
         "deficit": 2
       },
       "ja": {
-        "count": 47,
-        "fresh": 47,
+        "count": 53,
+        "fresh": 53,
         "stale": 0,
         "missing": 1,
-        "deficit": 7
+        "deficit": 1
       },
       "ko": {
-        "count": 52,
-        "fresh": 52,
+        "count": 53,
+        "fresh": 53,
         "stale": 0,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "es": {
         "count": 53,
@@ -334,32 +334,32 @@
         "deficit": 1
       },
       "vi": {
+        "count": 53,
+        "fresh": 52,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 1
+      },
+      "id": {
+        "count": 53,
+        "fresh": 51,
+        "stale": 2,
+        "missing": 1,
+        "deficit": 1
+      },
+      "pt": {
+        "count": 53,
+        "fresh": 53,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 1
+      },
+      "hi": {
         "count": 51,
         "fresh": 50,
         "stale": 1,
-        "missing": 1,
-        "deficit": 3
-      },
-      "id": {
-        "count": 51,
-        "fresh": 49,
-        "stale": 2,
-        "missing": 1,
-        "deficit": 3
-      },
-      "pt": {
-        "count": 52,
-        "fresh": 52,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 2
-      },
-      "hi": {
-        "count": 47,
-        "fresh": 46,
-        "stale": 1,
         "missing": 2,
-        "deficit": 7
+        "deficit": 3
       },
       "ar": {
         "count": 53,
@@ -369,192 +369,192 @@
         "deficit": 1
       },
       "ru": {
-        "count": 52,
-        "fresh": 52,
+        "count": 53,
+        "fresh": 53,
         "stale": 0,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "de": {
-        "count": 51,
-        "fresh": 50,
+        "count": 53,
+        "fresh": 52,
         "stale": 1,
         "missing": 1,
-        "deficit": 3
+        "deficit": 1
       }
     },
     "culture": {
       "zh-TW": 143,
       "en": {
+        "count": 134,
+        "fresh": 134,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 9
+      },
+      "ja": {
+        "count": 132,
+        "fresh": 132,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 11
+      },
+      "ko": {
+        "count": 131,
+        "fresh": 131,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 12
+      },
+      "es": {
+        "count": 133,
+        "fresh": 133,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 10
+      },
+      "fr": {
+        "count": 132,
+        "fresh": 132,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 11
+      },
+      "vi": {
+        "count": 133,
+        "fresh": 133,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 10
+      },
+      "id": {
+        "count": 131,
+        "fresh": 131,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 12
+      },
+      "pt": {
+        "count": 132,
+        "fresh": 132,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 11
+      },
+      "hi": {
+        "count": 132,
+        "fresh": 131,
+        "stale": 1,
+        "missing": 9,
+        "deficit": 11
+      },
+      "ar": {
+        "count": 133,
+        "fresh": 132,
+        "stale": 1,
+        "missing": 9,
+        "deficit": 10
+      },
+      "ru": {
+        "count": 131,
+        "fresh": 131,
+        "stale": 0,
+        "missing": 9,
+        "deficit": 12
+      },
+      "de": {
         "count": 130,
         "fresh": 130,
         "stale": 0,
         "missing": 9,
         "deficit": 13
-      },
-      "ja": {
-        "count": 124,
-        "fresh": 124,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 19
-      },
-      "ko": {
-        "count": 127,
-        "fresh": 127,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 16
-      },
-      "es": {
-        "count": 129,
-        "fresh": 129,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 14
-      },
-      "fr": {
-        "count": 127,
-        "fresh": 127,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 16
-      },
-      "vi": {
-        "count": 127,
-        "fresh": 127,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 16
-      },
-      "id": {
-        "count": 121,
-        "fresh": 121,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 22
-      },
-      "pt": {
-        "count": 125,
-        "fresh": 125,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 18
-      },
-      "hi": {
-        "count": 125,
-        "fresh": 124,
-        "stale": 1,
-        "missing": 9,
-        "deficit": 18
-      },
-      "ar": {
-        "count": 125,
-        "fresh": 124,
-        "stale": 1,
-        "missing": 9,
-        "deficit": 18
-      },
-      "ru": {
-        "count": 124,
-        "fresh": 124,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 19
-      },
-      "de": {
-        "count": 121,
-        "fresh": 121,
-        "stale": 0,
-        "missing": 9,
-        "deficit": 22
       }
     },
     "economy": {
       "zh-TW": 98,
       "en": {
-        "count": 92,
-        "fresh": 92,
+        "count": 96,
+        "fresh": 96,
         "stale": 0,
         "missing": 2,
-        "deficit": 6
+        "deficit": 2
       },
       "ja": {
-        "count": 93,
-        "fresh": 93,
+        "count": 96,
+        "fresh": 96,
         "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "ko": {
+        "count": 96,
+        "fresh": 96,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "es": {
+        "count": 96,
+        "fresh": 96,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "fr": {
+        "count": 96,
+        "fresh": 96,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "vi": {
+        "count": 95,
+        "fresh": 93,
+        "stale": 2,
+        "missing": 2,
+        "deficit": 3
+      },
+      "id": {
+        "count": 94,
+        "fresh": 94,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 4
+      },
+      "pt": {
+        "count": 96,
+        "fresh": 96,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "hi": {
+        "count": 93,
+        "fresh": 92,
+        "stale": 1,
         "missing": 2,
         "deficit": 5
       },
-      "ko": {
-        "count": 91,
-        "fresh": 91,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 7
-      },
-      "es": {
-        "count": 91,
-        "fresh": 91,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 7
-      },
-      "fr": {
-        "count": 90,
-        "fresh": 90,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 8
-      },
-      "vi": {
-        "count": 90,
-        "fresh": 88,
-        "stale": 2,
-        "missing": 2,
-        "deficit": 8
-      },
-      "id": {
-        "count": 90,
-        "fresh": 90,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 8
-      },
-      "pt": {
-        "count": 90,
-        "fresh": 90,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 8
-      },
-      "hi": {
-        "count": 89,
-        "fresh": 88,
-        "stale": 1,
-        "missing": 2,
-        "deficit": 9
-      },
       "ar": {
-        "count": 90,
-        "fresh": 89,
+        "count": 95,
+        "fresh": 94,
         "stale": 1,
         "missing": 2,
-        "deficit": 8
+        "deficit": 3
       },
       "ru": {
-        "count": 91,
-        "fresh": 91,
+        "count": 96,
+        "fresh": 96,
         "stale": 0,
         "missing": 2,
-        "deficit": 7
+        "deficit": 2
       },
       "de": {
-        "count": 92,
-        "fresh": 91,
+        "count": 96,
+        "fresh": 95,
         "stale": 1,
         "missing": 2,
-        "deficit": 6
+        "deficit": 2
       }
     },
     "food": {
@@ -567,18 +567,18 @@
         "deficit": 0
       },
       "ja": {
-        "count": 79,
-        "fresh": 79,
+        "count": 87,
+        "fresh": 87,
         "stale": 0,
         "missing": 0,
-        "deficit": 13
+        "deficit": 5
       },
       "ko": {
-        "count": 81,
-        "fresh": 81,
+        "count": 90,
+        "fresh": 90,
         "stale": 0,
         "missing": 0,
-        "deficit": 11
+        "deficit": 2
       },
       "es": {
         "count": 92,
@@ -588,60 +588,60 @@
         "deficit": 0
       },
       "fr": {
-        "count": 89,
-        "fresh": 89,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 3
+        "deficit": 0
       },
       "vi": {
-        "count": 82,
-        "fresh": 82,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 10
+        "deficit": 0
       },
       "id": {
-        "count": 79,
-        "fresh": 78,
+        "count": 85,
+        "fresh": 84,
         "stale": 1,
         "missing": 0,
-        "deficit": 13
+        "deficit": 7
       },
       "pt": {
-        "count": 82,
-        "fresh": 82,
+        "count": 91,
+        "fresh": 91,
         "stale": 0,
         "missing": 0,
-        "deficit": 10
+        "deficit": 1
       },
       "hi": {
-        "count": 81,
-        "fresh": 80,
+        "count": 87,
+        "fresh": 86,
         "stale": 1,
         "missing": 0,
-        "deficit": 11
+        "deficit": 5
       },
       "ar": {
-        "count": 80,
-        "fresh": 80,
+        "count": 91,
+        "fresh": 91,
         "stale": 0,
         "missing": 0,
-        "deficit": 12
+        "deficit": 1
       },
       "ru": {
-        "count": 81,
-        "fresh": 81,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 11
+        "deficit": 0
       },
       "de": {
-        "count": 80,
-        "fresh": 79,
+        "count": 91,
+        "fresh": 90,
         "stale": 1,
         "missing": 0,
-        "deficit": 12
+        "deficit": 1
       }
     },
     "geography": {
@@ -654,18 +654,18 @@
         "deficit": 0
       },
       "ja": {
-        "count": 89,
-        "fresh": 89,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 3
+        "deficit": 0
       },
       "ko": {
-        "count": 91,
-        "fresh": 91,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       },
       "es": {
         "count": 92,
@@ -675,51 +675,51 @@
         "deficit": 0
       },
       "fr": {
-        "count": 91,
-        "fresh": 91,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       },
       "vi": {
-        "count": 90,
-        "fresh": 90,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 2
+        "deficit": 0
       },
       "id": {
-        "count": 89,
-        "fresh": 88,
-        "stale": 1,
+        "count": 91,
+        "fresh": 91,
+        "stale": 0,
         "missing": 0,
-        "deficit": 3
+        "deficit": 1
       },
       "pt": {
-        "count": 91,
-        "fresh": 91,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       },
       "hi": {
-        "count": 89,
-        "fresh": 86,
+        "count": 92,
+        "fresh": 89,
         "stale": 3,
         "missing": 0,
-        "deficit": 3
+        "deficit": 0
       },
       "ar": {
-        "count": 91,
-        "fresh": 91,
+        "count": 92,
+        "fresh": 92,
         "stale": 0,
         "missing": 0,
-        "deficit": 1
+        "deficit": 0
       },
       "ru": {
         "count": 91,
-        "fresh": 90,
-        "stale": 1,
+        "fresh": 91,
+        "stale": 0,
         "missing": 1,
         "deficit": 1
       },
@@ -734,105 +734,105 @@
     "history": {
       "zh-TW": 181,
       "en": {
-        "count": 128,
-        "fresh": 128,
+        "count": 130,
+        "fresh": 130,
         "stale": 0,
         "missing": 51,
-        "deficit": 53
+        "deficit": 51
       },
       "ja": {
-        "count": 123,
-        "fresh": 123,
+        "count": 128,
+        "fresh": 128,
         "stale": 0,
         "missing": 53,
-        "deficit": 58
+        "deficit": 53
       },
       "ko": {
-        "count": 128,
-        "fresh": 128,
+        "count": 130,
+        "fresh": 130,
         "stale": 0,
         "missing": 51,
-        "deficit": 53
+        "deficit": 51
       },
       "es": {
-        "count": 127,
-        "fresh": 127,
+        "count": 128,
+        "fresh": 128,
         "stale": 0,
         "missing": 52,
-        "deficit": 54
+        "deficit": 53
       },
       "fr": {
-        "count": 128,
-        "fresh": 128,
+        "count": 130,
+        "fresh": 130,
         "stale": 0,
         "missing": 51,
-        "deficit": 53
+        "deficit": 51
       },
       "vi": {
-        "count": 126,
-        "fresh": 125,
+        "count": 128,
+        "fresh": 127,
         "stale": 1,
-        "missing": 53,
-        "deficit": 55
+        "missing": 52,
+        "deficit": 53
       },
       "id": {
-        "count": 126,
-        "fresh": 126,
+        "count": 130,
+        "fresh": 130,
         "stale": 0,
         "missing": 51,
-        "deficit": 55
+        "deficit": 51
       },
       "pt": {
+        "count": 130,
+        "fresh": 130,
+        "stale": 0,
+        "missing": 51,
+        "deficit": 51
+      },
+      "hi": {
+        "count": 130,
+        "fresh": 129,
+        "stale": 1,
+        "missing": 51,
+        "deficit": 51
+      },
+      "ar": {
+        "count": 130,
+        "fresh": 130,
+        "stale": 0,
+        "missing": 51,
+        "deficit": 51
+      },
+      "ru": {
         "count": 128,
         "fresh": 128,
         "stale": 0,
-        "missing": 51,
+        "missing": 53,
         "deficit": 53
       },
-      "hi": {
+      "de": {
         "count": 128,
         "fresh": 127,
         "stale": 1,
         "missing": 51,
         "deficit": 53
-      },
-      "ar": {
-        "count": 128,
-        "fresh": 128,
-        "stale": 0,
-        "missing": 51,
-        "deficit": 53
-      },
-      "ru": {
-        "count": 126,
-        "fresh": 126,
-        "stale": 0,
-        "missing": 53,
-        "deficit": 55
-      },
-      "de": {
-        "count": 125,
-        "fresh": 124,
-        "stale": 1,
-        "missing": 51,
-        "deficit": 56
       }
     },
     "lifestyle": {
       "zh-TW": 62,
       "en": {
-        "count": 60,
-        "fresh": 58,
+        "count": 61,
+        "fresh": 59,
         "stale": 2,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "ja": {
-        "count": 57,
-        "fresh": 57,
+        "count": 60,
+        "fresh": 60,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 2
       },
       "ko": {
         "count": 61,
@@ -842,67 +842,67 @@
         "deficit": 1
       },
       "es": {
-        "count": 60,
-        "fresh": 59,
+        "count": 61,
+        "fresh": 60,
         "stale": 1,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "fr": {
-        "count": 60,
-        "fresh": 60,
+        "count": 61,
+        "fresh": 61,
         "stale": 0,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "vi": {
-        "count": 59,
-        "fresh": 58,
+        "count": 61,
+        "fresh": 60,
         "stale": 1,
         "missing": 1,
-        "deficit": 3
+        "deficit": 1
       },
       "id": {
-        "count": 58,
-        "fresh": 57,
+        "count": 60,
+        "fresh": 59,
         "stale": 1,
         "missing": 1,
-        "deficit": 4
+        "deficit": 2
       },
       "pt": {
-        "count": 60,
-        "fresh": 59,
+        "count": 61,
+        "fresh": 60,
         "stale": 1,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "hi": {
-        "count": 59,
-        "fresh": 58,
+        "count": 61,
+        "fresh": 60,
         "stale": 1,
         "missing": 1,
-        "deficit": 3
+        "deficit": 1
       },
       "ar": {
-        "count": 59,
-        "fresh": 59,
+        "count": 61,
+        "fresh": 61,
         "stale": 0,
         "missing": 1,
-        "deficit": 3
+        "deficit": 1
       },
       "ru": {
-        "count": 60,
-        "fresh": 58,
+        "count": 61,
+        "fresh": 59,
         "stale": 2,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "de": {
-        "count": 59,
-        "fresh": 58,
+        "count": 60,
+        "fresh": 59,
         "stale": 1,
         "missing": 1,
-        "deficit": 3
+        "deficit": 2
       }
     },
     "music": {
@@ -943,32 +943,32 @@
         "deficit": 2
       },
       "vi": {
-        "count": 36,
-        "fresh": 36,
+        "count": 38,
+        "fresh": 38,
         "stale": 0,
         "missing": 2,
-        "deficit": 4
+        "deficit": 2
       },
       "id": {
-        "count": 37,
-        "fresh": 37,
+        "count": 38,
+        "fresh": 38,
         "stale": 0,
         "missing": 2,
-        "deficit": 3
+        "deficit": 2
       },
       "pt": {
+        "count": 38,
+        "fresh": 38,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "hi": {
         "count": 37,
         "fresh": 37,
         "stale": 0,
         "missing": 2,
         "deficit": 3
-      },
-      "hi": {
-        "count": 33,
-        "fresh": 33,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 7
       },
       "ar": {
         "count": 38,
@@ -978,18 +978,18 @@
         "deficit": 2
       },
       "ru": {
-        "count": 37,
-        "fresh": 37,
+        "count": 38,
+        "fresh": 38,
         "stale": 0,
         "missing": 2,
-        "deficit": 3
+        "deficit": 2
       },
       "de": {
-        "count": 34,
-        "fresh": 34,
+        "count": 38,
+        "fresh": 38,
         "stale": 0,
         "missing": 2,
-        "deficit": 6
+        "deficit": 2
       }
     },
     "nature": {
@@ -1002,18 +1002,18 @@
         "deficit": 2
       },
       "ja": {
-        "count": 38,
-        "fresh": 38,
+        "count": 40,
+        "fresh": 40,
         "stale": 0,
         "missing": 2,
-        "deficit": 6
+        "deficit": 4
       },
       "ko": {
-        "count": 41,
-        "fresh": 41,
+        "count": 42,
+        "fresh": 42,
         "stale": 0,
         "missing": 2,
-        "deficit": 3
+        "deficit": 2
       },
       "es": {
         "count": 42,
@@ -1030,18 +1030,18 @@
         "deficit": 2
       },
       "vi": {
-        "count": 41,
-        "fresh": 40,
+        "count": 42,
+        "fresh": 41,
         "stale": 1,
         "missing": 2,
-        "deficit": 3
+        "deficit": 2
       },
       "id": {
-        "count": 41,
-        "fresh": 41,
+        "count": 42,
+        "fresh": 42,
         "stale": 0,
         "missing": 2,
-        "deficit": 3
+        "deficit": 2
       },
       "pt": {
         "count": 42,
@@ -1051,32 +1051,32 @@
         "deficit": 2
       },
       "hi": {
-        "count": 40,
-        "fresh": 38,
-        "stale": 2,
-        "missing": 2,
-        "deficit": 4
-      },
-      "ar": {
-        "count": 40,
-        "fresh": 40,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 4
-      },
-      "ru": {
         "count": 41,
-        "fresh": 41,
-        "stale": 0,
+        "fresh": 39,
+        "stale": 2,
         "missing": 2,
         "deficit": 3
       },
+      "ar": {
+        "count": 42,
+        "fresh": 42,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
+      "ru": {
+        "count": 42,
+        "fresh": 42,
+        "stale": 0,
+        "missing": 2,
+        "deficit": 2
+      },
       "de": {
-        "count": 39,
-        "fresh": 38,
+        "count": 40,
+        "fresh": 39,
         "stale": 1,
         "missing": 2,
-        "deficit": 5
+        "deficit": 4
       }
     },
     "people": {
@@ -1089,18 +1089,18 @@
         "deficit": 81
       },
       "ja": {
-        "count": 307,
-        "fresh": 306,
+        "count": 309,
+        "fresh": 308,
         "stale": 1,
         "missing": 71,
-        "deficit": 82
+        "deficit": 80
       },
       "ko": {
-        "count": 308,
-        "fresh": 306,
+        "count": 309,
+        "fresh": 307,
         "stale": 2,
         "missing": 71,
-        "deficit": 81
+        "deficit": 80
       },
       "es": {
         "count": 310,
@@ -1117,18 +1117,18 @@
         "deficit": 78
       },
       "vi": {
-        "count": 305,
-        "fresh": 300,
-        "stale": 5,
+        "count": 308,
+        "fresh": 304,
+        "stale": 4,
         "missing": 74,
-        "deficit": 84
+        "deficit": 81
       },
       "id": {
-        "count": 306,
-        "fresh": 303,
+        "count": 308,
+        "fresh": 305,
         "stale": 3,
         "missing": 73,
-        "deficit": 83
+        "deficit": 81
       },
       "pt": {
         "count": 312,
@@ -1138,32 +1138,32 @@
         "deficit": 77
       },
       "hi": {
-        "count": 305,
-        "fresh": 299,
-        "stale": 6,
+        "count": 311,
+        "fresh": 306,
+        "stale": 5,
         "missing": 70,
-        "deficit": 84
+        "deficit": 78
       },
       "ar": {
-        "count": 310,
-        "fresh": 306,
-        "stale": 4,
+        "count": 312,
+        "fresh": 310,
+        "stale": 2,
         "missing": 70,
-        "deficit": 79
+        "deficit": 77
       },
       "ru": {
-        "count": 309,
-        "fresh": 307,
+        "count": 310,
+        "fresh": 308,
         "stale": 2,
         "missing": 71,
-        "deficit": 80
+        "deficit": 79
       },
       "de": {
-        "count": 266,
-        "fresh": 246,
+        "count": 267,
+        "fresh": 247,
         "stale": 20,
         "missing": 71,
-        "deficit": 123
+        "deficit": 122
       }
     },
     "politics": {
@@ -1183,11 +1183,11 @@
         "deficit": 5
       },
       "ko": {
-        "count": 28,
-        "fresh": 28,
+        "count": 29,
+        "fresh": 29,
         "stale": 0,
         "missing": 5,
-        "deficit": 6
+        "deficit": 5
       },
       "es": {
         "count": 30,
@@ -1204,18 +1204,18 @@
         "deficit": 4
       },
       "vi": {
-        "count": 29,
-        "fresh": 29,
+        "count": 30,
+        "fresh": 30,
         "stale": 0,
         "missing": 4,
-        "deficit": 5
+        "deficit": 4
       },
       "id": {
-        "count": 29,
-        "fresh": 29,
+        "count": 30,
+        "fresh": 30,
         "stale": 0,
         "missing": 4,
-        "deficit": 5
+        "deficit": 4
       },
       "pt": {
         "count": 30,
@@ -1246,185 +1246,185 @@
         "deficit": 4
       },
       "de": {
-        "count": 28,
-        "fresh": 28,
+        "count": 30,
+        "fresh": 30,
         "stale": 0,
         "missing": 4,
-        "deficit": 6
+        "deficit": 4
       }
     },
     "society": {
       "zh-TW": 139,
       "en": {
+        "count": 138,
+        "fresh": 138,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 1
+      },
+      "ja": {
         "count": 136,
         "fresh": 136,
         "stale": 0,
         "missing": 1,
         "deficit": 3
       },
-      "ja": {
-        "count": 132,
-        "fresh": 132,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 7
-      },
       "ko": {
-        "count": 134,
-        "fresh": 134,
+        "count": 137,
+        "fresh": 137,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 2
       },
       "es": {
-        "count": 135,
-        "fresh": 134,
+        "count": 138,
+        "fresh": 137,
         "stale": 1,
         "missing": 1,
-        "deficit": 4
+        "deficit": 1
       },
       "fr": {
-        "count": 134,
-        "fresh": 134,
+        "count": 138,
+        "fresh": 138,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 1
       },
       "vi": {
-        "count": 134,
-        "fresh": 134,
+        "count": 138,
+        "fresh": 138,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 1
       },
       "id": {
-        "count": 129,
-        "fresh": 129,
+        "count": 137,
+        "fresh": 137,
         "stale": 0,
         "missing": 1,
-        "deficit": 10
+        "deficit": 2
       },
       "pt": {
-        "count": 134,
-        "fresh": 134,
+        "count": 138,
+        "fresh": 138,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 1
       },
       "hi": {
-        "count": 130,
-        "fresh": 127,
+        "count": 134,
+        "fresh": 131,
         "stale": 3,
         "missing": 1,
-        "deficit": 9
+        "deficit": 5
       },
       "ar": {
-        "count": 134,
-        "fresh": 134,
+        "count": 137,
+        "fresh": 137,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 2
       },
       "ru": {
-        "count": 134,
-        "fresh": 134,
+        "count": 137,
+        "fresh": 137,
         "stale": 0,
         "missing": 1,
-        "deficit": 5
+        "deficit": 2
       },
       "de": {
-        "count": 133,
-        "fresh": 133,
+        "count": 137,
+        "fresh": 137,
         "stale": 0,
         "missing": 1,
-        "deficit": 6
+        "deficit": 2
       }
     },
     "technology": {
       "zh-TW": 76,
       "en": {
+        "count": 74,
+        "fresh": 74,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 2
+      },
+      "ja": {
+        "count": 72,
+        "fresh": 72,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 4
+      },
+      "ko": {
         "count": 71,
         "fresh": 71,
         "stale": 0,
         "missing": 1,
         "deficit": 5
       },
-      "ja": {
-        "count": 69,
-        "fresh": 69,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 7
-      },
-      "ko": {
-        "count": 67,
-        "fresh": 67,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 9
-      },
       "es": {
-        "count": 68,
-        "fresh": 67,
-        "stale": 1,
-        "missing": 1,
-        "deficit": 8
-      },
-      "fr": {
-        "count": 65,
-        "fresh": 63,
-        "stale": 2,
-        "missing": 1,
-        "deficit": 11
-      },
-      "vi": {
-        "count": 67,
-        "fresh": 67,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 9
-      },
-      "id": {
-        "count": 66,
-        "fresh": 64,
-        "stale": 2,
-        "missing": 1,
-        "deficit": 10
-      },
-      "pt": {
-        "count": 69,
-        "fresh": 69,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 7
-      },
-      "hi": {
-        "count": 71,
-        "fresh": 69,
-        "stale": 2,
-        "missing": 1,
-        "deficit": 5
-      },
-      "ar": {
-        "count": 68,
-        "fresh": 68,
-        "stale": 0,
-        "missing": 1,
-        "deficit": 8
-      },
-      "ru": {
         "count": 71,
         "fresh": 70,
         "stale": 1,
         "missing": 1,
         "deficit": 5
       },
-      "de": {
-        "count": 66,
-        "fresh": 65,
+      "fr": {
+        "count": 71,
+        "fresh": 69,
+        "stale": 2,
+        "missing": 1,
+        "deficit": 5
+      },
+      "vi": {
+        "count": 75,
+        "fresh": 75,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 1
+      },
+      "id": {
+        "count": 72,
+        "fresh": 70,
+        "stale": 2,
+        "missing": 1,
+        "deficit": 4
+      },
+      "pt": {
+        "count": 75,
+        "fresh": 75,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 1
+      },
+      "hi": {
+        "count": 74,
+        "fresh": 72,
+        "stale": 2,
+        "missing": 1,
+        "deficit": 2
+      },
+      "ar": {
+        "count": 74,
+        "fresh": 74,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 2
+      },
+      "ru": {
+        "count": 74,
+        "fresh": 73,
         "stale": 1,
         "missing": 1,
-        "deficit": 10
+        "deficit": 2
+      },
+      "de": {
+        "count": 74,
+        "fresh": 73,
+        "stale": 1,
+        "missing": 1,
+        "deficit": 2
       }
     }
   },
@@ -2187,7 +2187,6 @@
       "Politics/選舉補助款：一票三十元，輸了也能領，領了不用申報.md",
       "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "History/報禁與黨禁：三十一張報紙證照與三個政黨，鎖住台灣三十八年.md",
-      "History/拉美島事件：洞口被封住八天，一千人的島被公司清空.md",
       "History/新港文字的誕生：傳教士借羅馬字母拼西拉雅語，族人把字母留了下來.md",
       "History/新生訓導處：千人上岸自己蓋監獄，刺青運動把十四人送上刑場.md",
       "History/漢人移墾與原住民關係：一張契字把獵場寫成田，番租收了兩百年.md",

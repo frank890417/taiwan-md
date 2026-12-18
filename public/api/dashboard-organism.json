@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:30:42.140Z",
+  "lastUpdated": "2026-12-18T22:07:23.517Z",
   "organs": [
     {
       "id": "heart",
@@ -85,7 +85,7 @@
       "scoreBasis": "Workflow file count; execution health requires routine receipts",
       "trend": "stable",
       "metrics": {
-        "workflowCount": 13
+        "workflowCount": 14
       }
     },
     {
@@ -133,7 +133,7 @@
           "ko": 1307,
           "es": 1306,
           "fr": 1308,
-          "vi": 1303,
+          "vi": 1304,
           "id": 1306,
           "pt": 1309,
           "hi": 1308,
@@ -690,7 +690,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1303,
+              "count": 1304,
               "pct": 90
             },
             "score": 93

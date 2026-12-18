@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:30:56.352Z",
+  "lastUpdated": "2026-12-18T22:09:30.277Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
   "count": 4,
@@ -13,17 +13,17 @@
       "firstSeen": "2026-07-05"
     },
     {
-      "id": "memory-index-rows",
+      "id": "cf-404-phantom-2026-12-17",
       "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 99 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md",
-      "owner": "twmd-distill-weekly",
-      "firstSeen": "2026-12-16"
+      "message": "2026-12-17 phantom（CF 說 404 但 route 表裡頁面存在）1,140 > 50/day — 異常，需要單獨查",
+      "source": "reports/404-monitor/latest.json",
+      "owner": "twmd-maintainer",
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "routine-silent-twmd-babel-nightly",
       "severity": "yellow",
-      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-17T16:30 fire 後 25h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-19 00:30（台北）已過排程時間 1 小時（dump 可能還沒記到這次觸發）",
+      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-18T16:30 fire 後 5.7h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-20 00:30（台北），還有 18 小時",
       "source": "routine-live-state.json × git log",
       "owner": "twmd-babel-nightly",
       "firstSeen": "2026-12-17"
@@ -38,9 +38,9 @@
     }
   ],
   "summary": {
-    "ok": 10,
+    "ok": 9,
     "alert": 4,
-    "unchecked": 2
+    "unchecked": 3
   },
   "checks": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "404-monitor",
-      "status": "ok",
+      "status": "alert",
       "source": "reports/404-monitor/latest.json"
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "id": "memory-index",
-      "status": "alert",
+      "status": "ok",
       "source": "MEMORY.md"
     },
     {
@@ -122,8 +122,9 @@
     },
     {
       "id": "outbound-channel",
-      "status": "ok",
-      "source": "outbound-channel-check.py"
+      "status": "unchecked",
+      "source": "outbound-channel-check.py",
+      "reason": "量不到：cf-relay 這台機器沒有這把憑證"
     }
   ]
 }
