@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T19:19:47+08:00",
-    "zhCommitHead": "e913033be7",
+    "lastUpdated": "2026-12-18T19:31:18+08:00",
+    "zhCommitHead": "1dbe7bb175",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,34 +20,34 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1250,
+        "fresh": 1251,
         "stale": 3,
-        "metadata_stale": 57,
+        "metadata_stale": 56,
         "missing": 145,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1203,
+        "fresh": 1204,
         "stale": 1,
-        "metadata_stale": 103,
+        "metadata_stale": 102,
         "missing": 148,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1230,
+        "fresh": 1231,
         "stale": 3,
         "metadata_stale": 75,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1246,
+        "fresh": 1247,
         "stale": 6,
         "metadata_stale": 55,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "fr": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1146,
+        "fresh": 1147,
         "stale": 28,
         "metadata_stale": 134,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       }
     },
@@ -92861,20 +92861,18 @@
         "ja": {
           "path": "ja/Society/koreans-in-taiwan.md",
           "translatedFrom": "Society/韓國人在台灣.md",
-          "sourceCommitSha": "13c7fbcdb",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:89564eca20ccb1a4",
           "sourceBodyHash": "sha256:aa22cde38abe8c50",
-          "translatedAt": "2026-09-19T11:59:02+08:00",
+          "translatedAt": "2026-12-18T11:20:26.166115+00:00",
           "translationLastCommit": "00ef6a7a",
           "translationLastModified": "2026-09-22T00:50:05+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 30113,
+          "bytes": 30708,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Society/koreans-in-taiwan.md",
@@ -114147,8 +114145,8 @@
           "sourceContentHash": "sha256:5aaff0fc6083db5f",
           "sourceBodyHash": "sha256:2b9446d6dacbcd29",
           "translatedAt": "2026-12-18T08:29:00+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "1dbe7bb1",
+          "translationLastModified": "2026-12-18T19:19:48+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 33784,
@@ -114157,10 +114155,36 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34447,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 36159,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "status": "missing"
@@ -210961,7 +210985,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/History/criminal-code-article-100.md",
+          "translatedFrom": "History/刑法一百條.md",
+          "sourceCommitSha": "00af0dea11",
+          "sourceContentHash": "sha256:5e692c36a081bbea",
+          "sourceBodyHash": "sha256:82f48353c7b49d9a",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35466,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -251572,8 +251609,8 @@
           "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-18T09:47:03.180324+00:00",
-          "translationLastCommit": "0cc1b0b2",
-          "translationLastModified": "2026-12-14T10:58:46+08:00",
+          "translationLastCommit": "1dbe7bb1",
+          "translationLastModified": "2026-12-18T19:19:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 33525,
@@ -266926,20 +266963,18 @@
         "en": {
           "path": "en/Culture/pixnet.md",
           "translatedFrom": "Culture/痞客邦.md",
-          "sourceCommitSha": "65e6d03a4",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:5d755db85cc865b7",
           "sourceBodyHash": "sha256:260176da7ff3515f",
-          "translatedAt": "2026-09-11T17:19:50+08:00",
+          "translatedAt": "2026-12-18T11:20:10.245523+00:00",
           "translationLastCommit": "f31b930b",
           "translationLastModified": "2026-09-15T23:47:48+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 20230,
+          "bytes": 20735,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/pixnet.md",
