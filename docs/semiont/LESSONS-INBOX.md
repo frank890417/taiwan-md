@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-19 incremental-build — 讀檔結果存在模組層變數，依賴記帳就只記到第一個觸發的頁
+
+- **pattern**: memoized-read-hides-dependency-from-ledger
+- **原則**：靠攔截讀檔來記「這一頁讀了什麼」的帳，遇到模組層快取就會漏：第二頁起拿的是快取，沒有讀檔可攔。會快取的函式每次被呼叫都要自己報一次帳，建立快取的那段另外包起來不記。
+- **觸發**：2026-12-19 02:30–04:10 增量建置的重播與影子對賬。展廳挑文章、首頁資料、housing 與 industry 相關文章、分類目錄、changelog 月檔端點都是這一型；哪一頁先產不固定，所以同一個狀態建兩次帳也不同。抓法是把增量那一輪的帳併進上一次的帳，跟全站建置的帳逐頁比（`scripts/ci/incremental-shadow/ledgermerge.py`）。證據：[memory](memory/2026-12-19-004508-incremental-build.md)、[報告 12.3](../../reports/incremental-build-2026-12-19.md)。
+- **instances**：
+- **可能層級**：特有教訓（`src/utils/build-deps.ts` 的使用規則）
+- **相關**：REFLEXES #330 一帶（同名快取在另一個 scope 空轉），方向相反但同樣是「快取讓儀器看不到真實的讀取」
+- **verification_count**: 1
+
 ### 2026-12-17 maintainer-manual — 預設的投稿 heal 鏈把它沒見過的寫法改壞，淨效果是負的
 
 - **pattern**: `heal-chain-damages-shapes-it-never-saw`
