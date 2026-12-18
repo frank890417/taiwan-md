@@ -1,19 +1,19 @@
 ---
 title: '台湾の老街文化と商業街区'
-description: '清代の港の繁栄から日治期のバロック洋楼まで、台湾の老街は煉瓦と瓦で書かれた庶民の歴史です'
+description: '煉瓦と瓦で綴られた庶民の歴史。台湾全土で良好に保存されている老街は30ヶ所以上あります。清代の「一府二鹿三艋舺」は港によって栄え、日治時代の「市区改正」によって閩南式街屋にバロック様式の立面が加わり、「台湾式バロック」が生まれました。迪化街は1851年に開市し、台北城の建設より30年以上早い歴史を持ちます。衰退していた九份は、1989年の映画『悲情城市』がヴェネツィア国際映画祭金獅賞を受賞したことで再生しました。最大の課題は商業の同質化です。香腸と焼きイカが台湾全土で食べられ、老街が歴史的な外観だけの夜市になってしまいました。真の保存は時間を凍結することではなく、街区に人々が生活し続けられることにあります。'
 date: 2026-03-20
-author: 'Taiwan.md'
 category: 'Culture'
+tags: ['古い街並み', '歴史街区', '文化保存', '観光', '建築']
 subcategory: '老街與商圈'
-tags: ['老街', '歴史街区', '文化保存', '観光', '建築']
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
-featured: false
 translatedFrom: 'Culture/台灣老街文化與商業街區.md'
-sourceCommitSha: 'fa2ca2e8'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fa410e59dc40cf80'
 sourceBodyHash: 'sha256:4c28ceadc8ee9c09'
-translatedAt: '2026-05-20T05:08:29+08:00'
+translatedAt: '2026-12-18T17:34:01.651956+00:00'
 ---
 
 # 台湾の老街文化と商業街区
