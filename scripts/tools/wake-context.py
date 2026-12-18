@@ -669,7 +669,10 @@ def make_quiz(file_text, rng=None, n=3):
             continue
         flat = _norm(line)
         if (sec in (None, "selftest", "tier", "END") or len(flat) < 30 or "讀取憑證" in line
-                or counts[flat[:10]] != 1 or re.match(r"^[|\-:]+$", flat)):
+                or counts[flat[:10]] != 1 or re.match(r"^[|\-:]+$", flat)
+                # 答案含「|」的行不出題：--answer 用「|」分隔三題，這種答案永遠對不上
+                # （2026-12-19 data-refresh-am 連兩次抽到表格列，表格列一定以「|」結尾）。
+                or "|" in flat[-8:]):
             continue
         rows.append((i, sec, flat[:10], flat[-8:]))
     if len(rows) < n:
