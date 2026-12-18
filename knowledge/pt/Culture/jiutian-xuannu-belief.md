@@ -1,30 +1,30 @@
 ---
-title: 'Jiutian Xuannu: da conselheira militar do Imperador Amarelo à protetora dos jovens das trupas de templo em Taiwan'
-description: 'Um líder de trupe de templo com apenas o ensino médio, humilhado por avaliadores do Conselho de Assuntos Culturais por mais de uma década, passou 11 anos obtendo um doutorado para provar que ensinar jovens que abandonaram a escola a tocar tambor também é arte. Atrás dele está uma deusa que ensinou o Imperador Amarelo a fazer guerra há quatro mil anos.'
+title: 'Jiutian Xuannü: De estrategista do Imperador Amarelo a protetora dos jovens de grupos de performance tradicionais em Taiwan'
+description: 'Em 1995, Xu Zhenrong fundou o Grupo de Artes Folclóricas Jiutian no Templo Jiutian Xuannü, na montanha Dadu, em Taichung, composto majoritariamente por jovens que haviam abandonado a escola. Ele dedicou 11 anos para obter seu doutorado; nos últimos trinta anos, a equipe realizou mais de 1.100 apresentações em mais de 100 cidades nos cinco continentes, chegando ao Lincoln Center em Nova York em 2012. O filme de 2012 "Zhentou" foi baseado na história do grupo, com um custo de produção inferior a NT$ 40 milhões e uma bilheteria que ultrapassou NT$ 100 milhões em apenas 12 dias, atingindo finalmente cerca de NT$ 320 milhões. O Templo Chaofeng em Longjing, Taichung, foi construído originalmente no primeiro ano do reinado de Daoguang (1821) e venera Jiutian Xuannü através das nove divindades "Lianli Ma".'
 date: 2026-03-27
-author: 'Taiwan.md'
 category: 'Culture'
-subcategory: '宗教與民俗'
 tags:
   [
-    'Jiutian Xuannu',
+    'Jiutian Xuannü',
     'Zhentou',
-    'Tropa de Artes Folclóricas Jiutian',
+    'Grupo de Artes Folclóricas Jiutian',
     'Crenças populares',
     'Cultura de templos',
-    'Hsu Chen-jung',
+    'Xu Zhenrong',
   ]
-readingTime: 12
+subcategory: '宗教與民俗'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-03-27
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/九天玄女信仰.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:1910ee0829efda65'
 sourceBodyHash: 'sha256:def52197e717a6f7'
-translatedAt: '2026-07-24T23:02:19+08:00'
+translatedAt: '2026-12-18T15:59:41.428545+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Jiutian Xuannu (九天玄女) é a deusa da mitologia chinesa que ensinou o Imperador Amarelo a derrotar Ch'ih-yu (蚩尤); ao cruzar o mar para Taiwan, tornou-se padroeira da indústria do incenso, substituta do Yue Lao (月老, o "Velho da Lua" do casamento) e "garantia de aprovação" em exames. Mas seu capítulo mais comovente em Taiwan se passa na montanha Ta-tu-shan (大肚山), em Taichung, onde um homem chamado Hsu Chen-jung (許振榮) usou seu nome para acolher jovens descartados pela escola, transformou a trupe de templo (zhentou, 陣頭) em arte de palco apresentada no Lincoln Center de Nova York e inspirou um filme que arrecadou 320 milhões de novos dólares taiwaneses.

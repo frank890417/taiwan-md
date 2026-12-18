@@ -1,18 +1,18 @@
 ---
-title: 'Shopping Design：Tạp chí dạy bạn cách mua sắm thiết kế, rồi cuối cùng lại bắt bạn phải phân biệt chính nó'
-description: 'Được khởi động năm 2006, bắt đầu với số báo đầu tiên nói về màu trắng, trong hai mươi năm, Shopping Design đã biến thiết kế từ một thuật ngữ trong phòng trưng bày thành một động từ hàng ngày của việc mua sắm và chọn lựa. Nó thực sự dạy người Đài Loan rằng khả năng "phân biệt" có thể được rèn thành một kỹ năng — và nó mở rộng kỹ năng này thành danh sách hàng năm, tạp chí lưỡng nguyệt kỳ, lễ hội thiết kế, cũng như mở rộng nó vào công ty mẹ cùng một giấy phép "xuất bản tạp chí + dịch vụ quảng cáo". Vì vậy tạp chí dạy bạn cách phân biệt này cuối cùng lại bắt bạn phải phân biệt chính nó.'
+title: 'Shopping Design: Tạp chí dạy bạn cách mua sắm thiết kế, nhưng cuối cùng thứ cần phân biệt lại là chính nó'
+description: 'Ra mắt vào tháng 12 năm 2006, tạp chí «Shopping Design» bắt đầu với chuyên đề màu trắng trong số đầu tiên, biến thiết kế từ những thuật ngữ triển lãm thành năng lực thường nhật về dạo phố, chọn đồ và đọc hiểu thành phố. Trong suốt hai mươi năm qua, tạp chí đã chuyển từ định kỳ hàng tháng sang hàng quý, phát triển thêm danh sách thường niên Taiwan Design BEST100, các buổi gặp gỡ thiết kế (Design Gathering), Học viện Kinh tế Phong cách và lễ hội DesignBIZ Fest. Các hạng mục kinh doanh của công ty mẹ Jusi Culture bao gồm cả xuất bản tạp chí và dịch vụ quảng cáo. Đến số thứ 156 vào tháng 4 năm 2026, cuốn tạp chí dạy độc giả cách phân biệt này cũng đã gửi trả lại câu hỏi về việc tự phân biệt chính mình cho độc giả.'
 date: 2026-07-13
 category: 'Culture'
 tags:
   [
-    'thiết kế',
+    'Thiết kế',
     'Shopping Design',
-    'tạp chí mua sắm thiết kế',
+    'Tạp chí mua sắm thiết kế',
     'Hoàng Uy Dung',
     'Lý Huệ Trinh',
-    'phương tiện truyền thông phong cách sống',
-    'tập đoàn báo chí Cự Tư',
-    'hiểu biết về phương tiện truyền thông',
+    'Truyền thông phong cách sống',
+    'Tập đoàn truyền thông Jusi',
+    'Năng lực hiểu biết truyền thông',
   ]
 subcategory: '設計與媒體'
 author: 'Taiwan.md'
@@ -21,25 +21,24 @@ lastVerified: 2026-07-13
 lastHumanReview: false
 researchReport: 'reports/research/2026-07/Shopping-Design.md'
 viewpoint_formed: true
-spine_type: 'Nhân vật đa chiều'
+spine_type: '立體群像'
 image: '/article-images/culture/shopping-design-designbiz-2022-banner.jpg'
 imageCredit: 'Shopping Design／DesignBIZ Fest'
 imageLicense: 'Fair use（editorial commentary）'
 imageSource: 'https://designbiz.shoppingdesign.com.tw/2022/'
 rationale:
-  why_this_hook: 'Số báo đầu tiên màu trắng so với số báo thứ 100 "mua sắm thiết kế trắng" — cùng một màu trắng cách nhau mười một năm, thêm hai từ "mua sắm" = biến thị hiếu thành hành động = phân biệt. Ấm áp, cụ thể, để lại câu hỏi chưa trả lời (cuối cùng phải phân biệt chính nó), không bẫy sẵn.'
-  whats_excluded: 'Đường dây phụ của Liêu Lập Văn vào chú thích không triển khai; Podcast số tập có tên được nén thành một câu "mở rộng đến âm thanh"; danh sách diễn giả DesignBIZ được nén thành "một hàng cao cấp thương hiệu", chức danh vào chú thích; danh sách ban giám đốc công ty mẹ chỉ giữ "cùng một giấy phép xuất bản tạp chí + dịch vụ quảng cáo" là bằng chứng lý luận dịch vụ; số lần Design Gathering, Học viện Kinh tế Phong cách được gộp vào một câu "cơ chế phóng đại". Phiên bản trước trải rộng những điều này thành tám khía cạnh độc lập có thể xáo trộn, sau khi chiếu lại được nén thành một bước của luận chứng.'
-  where_it_hedges: 'Viết quý tạp chí "2019 cuối năm thay đổi bản + số 134 ngày 20 tháng 3 năm 2020 ra mắt lần đầu" hai điểm thời gian; viết Giải Kim Đỉnh "Giải thưởng lần thứ 40 (2016) Giải thưởng cá nhân lớp tạp chí Tổng biên tập" không viết "tốt nhất"; Hoàng Uy Dung "mở năm giác quan, biết cách thưởng thức" từ văn bản quảng cáo rượu whisky is_ads, thay thế bằng vật liệu đã xác minh của chính ông ta, tệp quảng cáo được đặt vào phần bóng tối làm ví dụ và gắn nhãn quảng cáo một cách trung thực; "đội tiên phong sinh ra tạp chí mềm" chỉ trích dẫn 6 chữ, La Vie/PPAPER năm 2004 sử dụng câu mô tả; danh ngôn của Trương Hùng Chí được ghi "được Lý Huệ Trinh trích dẫn lại"; Small Days viết "không thấy phát hành mới kể từ đó"; SD viết "một trong số ít trường hợp duy nhất kéo dài đến hiện tại"; hiện tại Tổng biên tập không có thông tin sử dụng "Chủ biên Dịch Tân, Phó chủ biên Nhã Huấn".'
-  whos_pushing_back: 'Nghi ngờ hợp lý nhất về phương tiện truyền thông phong cách sống: liệu nó có gói gọn tiêu dùng thành cuộc sống lý tưởng hay không. Bài viết này không bịa chuyện phê bình bên ngoài (không tìm thấy tranh chấp công khai có thể chịu trách nhiệm), chỉ đặt ra câu hỏi cấu trúc + tự phản tỉnh ngành (Phó Tổng Giám đốc Bao Thục Bình nói chuyện về đạo đức công bố quảng cáo) + cấu trúc ngành (La Vie cũng tự tổ chức giải thưởng, cùng nguồn gốc Cự Tư với Trương Hùng Chí), không nâng cấp thành tranh chấp đã xảy ra, cũng không viết lý thuyết Bourdieu như là những người nào đó sử dụng nó để chỉ trích SD.'
+  why_this_hook: '創刊號白色 vs 第 100 期「採購白色設計」——同樣的白隔十一年、多出「採購」兩個字＝把品味變成動作＝分辨。溫暖、具象、留懸念（最後要分辨的是它自己），不 bake in gotcha。'
+  whats_excluded: '廖立文暗線進腳註不展開；Podcast 具名集數壓成一句「觸角延伸到聲音」；DesignBIZ 講者名單壓成「一整排品牌高層」、職稱進腳註；母公司董事名單只留「雜誌出版＋廣告服務同一張執照」這個服務論點的證據；設計小聚場次、風格經濟學院併進「機制放大」一句。before 版把這些攤成八個可 shuffle 的獨立面向段，投影後壓成論證的一步。'
+  where_it_hedges: '季刊化寫「2019 年底改版＋第 134 期 2020 年 3 月首刊」雙時點；金鼎寫「第 40 屆（2016）雜誌類個人獎主編獎」不寫「最佳」；黃威融「打開五感、懂得品鑑」出自 is_ads 威士忌業配文、改用他本人 verified 素材，業配文放陰影段當案例並誠實標業配；「軟雜誌誕生的前鋒部隊」只引 6 字、La Vie/PPAPER 2004 用敘述句；詹宏志名言標「李惠貞轉引」；小日子寫「其後未見新刊」；SD 寫「少數走到現在的案例之一」；BEST100 類別數 9/10/11 逐年變、非官方獎；現任總編查無用「主編奕昕、副主編雅筠」。'
+  whos_pushing_back: '對生活風格媒體最合理的質疑：它是否把消費包裝成理想生活。本文不虛構外部負評（查無可承擔 claim 的公共爭議），只做結構提問＋業界自省（副總編包叔平談廣編倫理）＋產業結構（La Vie 同樣自辦獎、與巨思同源詹宏志），不升級為已發生爭議，也不把布迪厄理論寫成有人用它批評 SD。'
+relatedDiary: ['2026-07-13-214351-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/Shopping Design.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:ad45b627d00f528f'
 sourceBodyHash: 'sha256:da4269ea46f7ec77'
-translatedAt: '2026-08-09T08:07:25+08:00'
-relatedDiary:
-  - 2026-07-13-214351-manual
+translatedAt: '2026-12-18T16:27:00.229414+00:00'
 ---
 
 > **Tổng quan 30 giây：** Shopping Design (Tạp chí mua sắm thiết kế) được khởi động năm 2006, trong hai mươi năm, nó đã biến "thiết kế" từ một thuật ngữ chuyên ngành trong phòng trưng bày, thành một hành động hàng ngày của người bình thường khi mua sắm, chọn lựa, và đọc một thành phố. Nhưng nó thực sự dạy người Đài Loan rằng khả năng "phân biệt" có thể được rèn thành một kỹ năng: nhìn thấy được màu trắng này khác với màu trắng kia ở chỗ nào, nói được tại sao. Nó mở rộng động tác "phân biệt cho bạn" ngày càng lớn, từ một tạp chí phát triển thành danh sách hàng năm, tạp chí lưỡng nguyệt kỳ, lễ hội thiết kế; cũng mở rộng nó vào công ty mẹ cùng một giấy phép, một bên viết xuất bản tạp chí, một bên viết dịch vụ quảng cáo. Vì vậy tạp chí dạy bạn cách phân biệt này, cuối cùng đối tượng mà bạn phải phân biệt chính là chính nó.

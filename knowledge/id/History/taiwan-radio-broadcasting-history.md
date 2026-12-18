@@ -1,15 +1,15 @@
 ---
-title: 'Suara Tanpa Alamat: Bagaimana Penyiaran Taiwan Berubah dari Pengeras Suara Negara menjadi Ruang Publik Lokal'
-description: 'Dari siaran percobaan 1925, Stasiun Penyiaran Jepang, Suara Taiwan pasca-perang, hingga stasiun radio swasta era darurat militer dan penyiaran bawah tanah, melacak bagaimana radio menghantar perintah, lagu, bahasa, dan pengalaman lokal yang sulit dibungkam.'
+title: 'Suara Tanpa Alamat: Bagaimana Penyiaran Taiwan Berubah dari Corong Negara Menjadi Ruang Publik Lokal'
+description: 'Pada Juni 1925, Kantor Gubernur Jenderal Taiwan memanfaatkan peringatan ke-30 masa pemerintahan untuk melakukan eksperimen siaran selama sepuluh hari; pada tahun 1927, hanya ada 128 rumah tangga yang terdaftar memiliki lisensi mendengarkan radio. Stasiun Penyiaran Taipei didirikan pada tahun 1928, dan Asosiasi Penyiaran Taiwan mulai beroperasi pada tahun 1931. Pasca-perang, pada Juni 1946, Stasiun Radio Taiwan menerbitkan "Suara Taiwan", dan pada akhir tahun 1947, stasiun radio kedua sepenuhnya menggunakan bahasa Hokkien. Pada tahun 1952, terdapat sekitar 50.000 unit radio yang terdaftar, dan jumlahnya telah melampaui 1 juta unit pada tahun 1962; selama masa darurat militer, masih terdapat lebih dari dua puluh stasiun radio swasta, dan pada tahun 1993, stasiun radio bawah tanah "Suara Taiwan" mempelopori format interaksi pendengar (call-in).'
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'sejarah penyiaran',
-    'sejarah media',
-    'darurat militer',
-    'bahasa Taiwan',
-    'budaya populer',
+    'Sejarah Penyiaran',
+    'Sejarah Media',
+    'Darurat Militer',
+    'Bahasa Taiwan',
+    'Budaya Populer',
   ]
 subcategory: '媒體與社會'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-05T22:17:18.660628+00:00'
+translatedAt: '2026-12-18T16:55:09.722384+00:00'
 ---
 
 # Suara Tanpa Alamat: Bagaimana Penyiaran Taiwan Berubah dari Pengeras Suara Negara menjadi Ruang Publik Lokal

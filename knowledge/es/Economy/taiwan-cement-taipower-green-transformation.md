@@ -1,6 +1,6 @@
 ---
-title: 'TCC: La transformación verde de la primera empresa que cotizó en bolsa en Taiwán'
-description: 'La Bolsa de Valores de Taiwán nació en 1962 gracias a ella, y su código de acciones 1101 simboliza el origen del mercado de valores taiwanés. Tras 76 años de gestión por tres generaciones de la familia Ku, TCC ha sido testigo del milagro de la construcción en Taiwán a través de sus hornos de cemento; hoy se transforma en una empresa verde para enfrentar la era de la neutralidad de carbono.'
+title: 'TCC: La transición ecológica de la primera empresa que cotiza en bolsa en Taiwán'
+description: 'TCC fue fundada en 1946 y pasó de ser una empresa estatal a privada en noviembre de 1954, cuando la familia Ku de Lukang obtuvo los derechos de gestión. El 9 de febrero de 1962, con la apertura de la Bolsa de Valores de Taiwán, TCC se convirtió en una de las primeras empresas en cotizar con el código 1101. En 1973, Ku Chen-fu asumió oficialmente la presidencia; en 2003, Ku Cheng-yun le sucedió, y tras su fallecimiento en 2017, Chang An-ping tomó el relevo, proponiendo la transformación de "fabricante de cemento" a "empresa de ingeniería ambiental ecológica". En 2024, alcanzó unos ingresos de NT$154.6 mil millones y un beneficio neto de NT$15.6 mil millones, consolidando su estrategia de cuatro pilares: cemento en Taiwán y China continental, cemento bajo en carbono en Europa y África, nuevas energías y economía circular.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Industria del cemento',
     'Materiales de construcción',
     'Privatización',
-    'Transformación verde',
+    'Transición ecológica',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:10:15.389444+00:00'
+translatedAt: '2026-12-18T16:17:29.586273+00:00'
 ---
 
 > **Panorama en 30 segundos**

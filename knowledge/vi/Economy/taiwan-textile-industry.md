@@ -1,17 +1,17 @@
 ---
-title: 'Ngành dệt may Đài Loan: Từ ngành công nghiệp hoàng hôn đến nhà vô hình ẩn giấu trong trang phục thể thao của Thế vận hội'
-description: "Một ngành công nghiệp truyền thống từng bị coi là 'hoàng hôn', làm thế nào dựa vào việc tái chế chai PET, lưới đánh cá bỏ đi và thậm chí thu giữ khí thải nhà máy để tạo ra bộ trang phục công nghệ cao cho các đội tuyển toàn cầu tại Thế vận hội Paris 2024, qua đó lật ngược câu chuyện về sự kiên cường của ngành công nghiệp truyền thống Đài Loan."
+title: 'Ngành dệt may Đài Loan: Từ ngành công nghiệp hoàng hôn đến nhà vô địch ẩn mình trong trang phục thể thao Olympic'
+description: 'Ngành dệt may Đài Loan từng là trụ cột thu ngoại tệ vào những năm 1960, nhưng bị gắn mác "ngành công nghiệp hoàng hôn" do áp lực chi phí vào thập niên 1990; thông qua 30 năm chuyển đổi công nghệ, hiện nay ngành này cung cấp hơn 70% vải chức năng thể thao cho toàn cầu. Eclat Textile mỗi năm phát triển hơn 3.000 loại vải mới; trang phục tiến vào sân của đội tuyển Trung Hoa tại Olympic Paris 2024 là bộ đồng phục Olympic đầu tiên trên thế giới kết hợp công nghệ thu giữ carbon; trong số 48 đội tại World Cup 2026, có 23 đội sử dụng sợi dệt Đài Loan. Tỷ lệ tái chế chai nhựa PET của Đài Loan đạt tới 95%, tuy nhiên "Chiến lược dệt may bền vững và tuần hoàn" của EU có thể sẽ chấm dứt công nghệ "từ chai thành áo" vào năm 2030.'
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
     'Ngành dệt may',
-    'Nhà vô hình ẩn giấu',
-    'Thế vận hội',
+    'Nhà vô địch ẩn mình',
+    'Olympic',
     'Kinh tế tuần hoàn',
     'Far Eastern New Century',
-    'Eclat',
-    'Polymer',
+    'Eclat Textile',
+    'Ju Yang',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-04T16:55:50.956878+00:00'
+translatedAt: '2026-12-18T16:23:20.556264+00:00'
 ---
 
 > 30 giây tổng quan: Ngành dệt may Đài Loan từng là lực lượng chính tạo ngoại tệ vào những năm 1960, nhưng đến những năm 1990, do áp lực chi phí, ngành này bị dán nhãn là "ngành công nghiệp hoàng hôn". Tuy nhiên, thông qua 30 năm chuyển đổi công nghệ, Đài Loan hiện cung cấp hơn 70% loại vải thể thao chức năng cho toàn thế giới[^1]. Từ trang phục "chế từ khí thải" của đội Trung Hoa tại Thế vận hội Paris 2024[^2] đến việc 23 trong số 48 đội tham dự World Cup 2026 sử dụng sợi vải từ Đài Loan[^3], hòn đảo này đang dùng rác thải và công nghệ đen để định nghĩa lại tiêu chuẩn thời trang bền vững toàn cầu.

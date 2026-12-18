@@ -1,30 +1,30 @@
 ---
-title: "Far Eastern Group : d'une filature shanghaïenne à l'empire industriel de Taïwan"
-description: "Comment une modeste filature fondée à Shanghai il y a 87 ans est-elle devenue un empire commercial couvrant dix secteurs d'activité, avec des actifs dépassant 3 000 milliards de NT$ ? L'histoire du Far Eastern Group retrace l'intégralité du parcours des entrepreneurs taïwanais, des heures de gloire jusqu'aux risques politiques."
+title: "Far Eastern Group : d'une usine textile à Shanghai au plus grand empire commercial diversifié de Taïwan"
+description: "En 1937, à l'âge de 24 ans, Xu Youxiang fonde la maison Tongmao à Shanghai. En 1945, il crée l'usine de tissage Far Eastern, puis en 1949, il démonte et transporte les machines vers Taïwan pour reconstruire l'activité, menant à la création de Far Eastern Textiles en 1953. Le groupe s'est ensuite étendu avec la fondation d'Asia Cement en 1957, l'ouverture de Far Eastern Department Store en 1967, la création de l'Université Yuan Ze en 1989 et celle de Far EasTone Telecommunications en 1996 ; Xu Hsi-tung a pris la relève en 1993. En novembre 2021, le groupe a été sanctionné par la Chine continentale à hauteur de 474 millions de renminbi (environ NT$ 2,06 milliards). Fin 2024, l'actif total atteint NT$ 3 410,4 milliards, avec dix sociétés cotées sous sa direction."
 date: 2026-03-24
-category: Economy
+category: 'Economy'
 tags:
   [
-    entreprises,
-    conglomérats,
-    diversification,
-    industrie textile,
-    entrepreneurs taïwanais,
-    risque politique,
+    'entreprise',
+    'conglomérat',
+    'diversification des activités',
+    'industrie textile',
+    'entreprises taïwanaises',
+    'risque politique',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md'
 readingTime: 8
 featured: false
 lastVerified: 2026-03-24
+lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：遠東集團.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: '2026-04-14T19:21:16+08:00'
-lastHumanReview: false
+translatedAt: '2026-12-18T15:56:25.023028+00:00'
 ---
 
 En novembre 2021, une nouvelle ébranle le monde des affaires à Taïwan : le Far Eastern Group écope d'une amende de 474 millions de yuans (soit environ 2,06 milliards de NT$) infligée par les autorités chinoises, au motif de « violations des réglementations environnementales, d'utilisation des terres et de santé au travail ». Tout le monde savait pourtant que cette affaire dépassait largement le cadre réglementaire.

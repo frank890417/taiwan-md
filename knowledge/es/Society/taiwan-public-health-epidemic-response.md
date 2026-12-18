@@ -1,16 +1,16 @@
 ---
-title: 'El sistema de salud pública y prevención de epidemias en Taiwán'
-description: 'En 2003, el cierre del Hospital Heping resultó en 30 muertes. Diecisiete años después, con la explosión global del COVID-19, Taiwán resistió 18 meses sin contagios comunitarios gracias a las lecciones de aquella tragedia. Cómo un trauma se convirtió en la memoria inmunológica de una isla.'
+title: 'Sistema de salud pública y prevención de epidemias en Taiwán'
+description: 'El 24 de abril de 2003, el Hospital Heping fue clausurado durante 14 días, lo que resultó en 30 muertes; el recuento total de SARS en Taiwán fue de 73 fallecidos. Tras la epidemia, el gobierno integró las unidades de prevención en la CDC (Centro para el Control de Enfermedades) en 2004, que posteriormente fue elevada a la Agencia de Control de Enfermedades para coordinar la prevención de enfermedades infecciosas en todo el país. El 31 de diciembre de 2019, la Agencia de Control de Enfermedades ya implementaba cuarentenas en pasajeros de vuelos directos desde Wuhan; el 20 de enero de 2020 se activó el CECC, manteniendo inicialmente casi cero infecciones comunitarias, aunque la variante Alpha logró romper las defensas en mayo de 2021. El Seguro Nacional de Salud, iniciado en 1995, cubre a 23.4 millones de personas y sirvió como base para el sistema de registro nominal de mascarillas y el rastreo de antecedentes de viaje.'
 date: 2026-04-08
 category: 'Society'
 tags:
   [
-    'Salud pública',
+    'salud pública',
     'SARS',
     'COVID-19',
     'prevención de epidemias',
     'Seguro Nacional de Salud',
-    'CDC (Centro para el Control de Enfermedades)',
+    'Agencia de Control de Enfermedades',
   ]
 subcategory: 'Society'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-18T23:01:50.271508+00:00'
+translatedAt: '2026-12-18T17:07:42.807400+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 2003, el SARS causó 73 muertes en Taiwán; el incidente del cierre del Hospital Heping se convirtió en un trauma colectivo en la historia de la salud pública. Tras esto, Taiwán reconstruyó casi todo su sistema de prevención: la elevación de categoría del Centro para el Control de Enfermedades (CDC), la institucionalización del mecanismo del Centro de Comando de la Epidemia (CECC) y una reforma integral de los protocolos de control de infecciones. Con la expansión global del COVID-19 en 2020, Taiwán mantuvo casi cero contagios comunitarios durante los primeros 18 meses, lo que la comunidad internacional denominó el «Modelo de Taiwán». En abril de 2026, apareció el primer caso local de gripe aviar H7N7 con transmisión de ave a humano, poniendo a prueba el sistema de prevención una vez más.

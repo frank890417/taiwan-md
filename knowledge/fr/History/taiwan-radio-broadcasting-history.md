@@ -1,15 +1,15 @@
 ---
-title: "Les sons n'ont pas d'adresse : comment la radio taïwanaise est passée de mégaphone d'État à espace public local"
-description: "De la diffusion expérimentale de 1925, du Bureau de radiodiffusion de la période coloniale japonaise, à la voix de Taïwan de l'après-guerre, en passant par les radios privées sous la loi martiale et les ondes clandestines, on y suit comment le poste de radio a simultanément diffusé des directives politiques, des chansons, des langues et des expériences locales difficiles à faire taire."
+title: "Le son sans adresse : comment la radio taïwanaise est passée de haut-parleur d'État à espace public local"
+description: "En juin 1925, le Gouvernement général de Taïwan a mené une expérience de diffusion de dix jours pour commémorer le 30e anniversaire de son administration. En 1927, seuls 128 foyers possédaient une licence d'écoute de radio ; en 1928, la station de radiodiffusion de Taipei a été créée, et en 1931, l'Association de radiodiffusion de Taïwan a commencé son fonctionnement. Après la guerre, en juin 1946, la station de radio de Taïwan a lancé « La Voix de Taïwan », et fin 1947, la deuxième station utilisait exclusivement le taïwanais (Hokkien). En 1952, environ 50 000 radios étaient enregistrées, contre plus d'un million en 1962. Malgré la loi martiale, plus de vingt stations privées existaient encore, et en 1993, la station clandestine « La Voix de Taïwan » a instauré le concept d'appels d'auditeurs en direct."
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'Histoire de la radio',
-    'Histoire des médias',
-    'Loi martiale',
-    'Langue taïwanaise',
-    'Culture de masse',
+    'histoire de la radio',
+    'histoire des médias',
+    'loi martiale',
+    'taïwanais',
+    'culture populaire',
   ]
 subcategory: '媒體與社會'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-05T17:33:41.147754+00:00'
+translatedAt: '2026-12-18T16:43:58.976071+00:00'
 ---
 
 # Les sons n'ont pas d'adresse : comment la radio taïwanaise est passée de mégaphone d'État à espace public local

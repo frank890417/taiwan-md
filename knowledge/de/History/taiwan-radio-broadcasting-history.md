@@ -1,14 +1,14 @@
 ---
-title: 'Keine Adresse für den Klang: Wie das Radio in Taiwan vom Staatslautsprecher zum öffentlichen Raum wurde'
-description: 'Von den ersten Sendetests im Jahr 1925 über die japanische Kolonialzeit, das Nachkriegs-„Stimme Taiwans“ bis hin zu privaten und unterirdischen Rundsendungen während der Kriegsrechtsperiode: Eine Verfolgung, wie Radios gleichzeitig Regierungsanweisungen, Lieder, Sprachen und Orte vermittelte, die nicht stummgeschaltet werden konnten.'
+title: 'Stimmen ohne Adresse: Wie der taiwanische Rundfunk vom staatlichen Lautsprecher zum lokalen öffentlichen Raum wurde'
+description: 'Im Juni 1925 nutzte das Generalgouvernement von Taiwan die Feierlichkeiten zum 30. Jahrestag der Regierungsübernahme für ein zehntägiges experimentelles Rundfunkprogramm; im Jahr 1927 gab es nur 128 registrierte Hörfunk-Lizenzen. 1928 wurde die Taipei Broadcasting Station gegründet, und 1931 nahm die Taiwan Broadcasting Association den Betrieb auf. Nach dem Krieg, im Juni 1946, veröffentlichte der Taiwan Radio Station „Stimme Taiwans“, und Ende 1947 sendete der zweite Radiosender ausschließlich auf Minnan (Taiwanese). Bis 1952 waren etwa 50.000 Radiogeräte registriert, eine Zahl, die bis 1962 auf über 1 Million anstieg. Selbst während der Ära des Kriegsrechts gab es mehr als zwanzig private Radiosender, und 1993 ebnete der Untergrundsender „Stimme Taiwans“ den Weg für das Call-in-Format der Hörer.'
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'Radiogeschichte',
+    'Rundfunkgeschichte',
     'Mediengeschichte',
     'Kriegsrecht',
-    'Taiwanesische Sprache (Taiwanese)',
+    'Taiwanese (Min Nan)',
     'Populärkultur',
   ]
 subcategory: '媒體與社會'
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-04T23:39:07.475104+00:00'
+translatedAt: '2026-12-18T16:56:28.047331+00:00'
 ---
 
 # Keine Adresse für den Klang: Wie das Radio in Taiwan vom Staatslautsprecher zum öffentlichen Raum wurde

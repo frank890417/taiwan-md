@@ -1,17 +1,17 @@
 ---
-title: "L'Équipe nationale des masques : 40 jours pour relier 92 lignes de production, comment le « faites-en-vous » taïwanais change de vitesses dans la crise"
-description: "En 2020, durant la pénurie de masques, Taïwan a connecté machines-outils, textile, armée et gouvernement en une seule chaîne d'approvisionnement, achevant 92 lignes de production en 40 jours. Ce qui mérite vraiment d'être retenu, c'est ce savoir-faire manufacturier d'habitude dispersé, capable de se collaborer en cas de crise."
+title: "L'Équipe Nationale du Masque : Comment Taiwan a déployé 92 lignes de production en 40 jours et transformé sa fabrication face à la crise"
+description: "En janvier 2020, Taïwan ne produisait qu'environ 1,88 million de masques médicaux et chirurgicaux par jour. À partir du 31 janvier, le Centre de commandement a commencé à réquisitionner les stocks de masques. Grâce à l'implication d'environ 100 techniciens des secteurs de l'outillage machine et de la fabrication de masques, 92 nouvelles lignes de production ont été mises en place en seulement 40 jours. La capacité de production quotidienne est passée d'environ 2,71 millions à près de 20 millions de masques à la fin du mois de mai. Ces 92 lignes sont réparties entre 15 entreprises, mobilisant plus de 3 200 interventions humaines. Le 26 avril, la production quotidienne atteignait déjà 16 millions de masques, soit une augmentation d'environ 8,5 fois en trois mois. À partir du 1er juin, le système est passé à une réquisition quotidienne de 8 millions de masques, le reste étant disponible pour le marché intérieur ou l'exportation."
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
-    'Équipe nationale des masques',
-    'machines-outils',
-    'fabrication de précision',
+    'Équipe nationale du masque',
+    'Machines-outils',
+    'Fabrication de précision',
     'COVID-19',
-    'politique industrielle',
-    'coopération internationale',
-    'diplomatie des masques',
+    'Politique industrielle',
+    'Coopération internationale',
+    'Diplomatie des masques',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-23T09:26:56+08:00'
+translatedAt: '2026-12-18T17:28:09.530078+00:00'
 ---
 
 > **30 secondes d'aperçu :** En janvier 2020, Taïwan ne pouvait produire que 1,88 million de masques médicaux et chirurgicaux par jour. Le Centre de commandement des épidémies (CECC) a commencé à requérir des masques à partir du 31 janvier ; les machines-outils et l'industrie des masques se sont ensuite liées et ont achevé 92 nouvelles lignes de production en 40 jours, passant d'environ 2,71 millions de masques par jour à près de 20 millions fin mai.[^1] [^2] [^3]

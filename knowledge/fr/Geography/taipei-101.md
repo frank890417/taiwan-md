@@ -1,36 +1,36 @@
 ---
-title: "Taipei 101 : Du « chien de garde » au « serpent doré », le pari politico-économique et feng shui d'un monument emblématique"
-description: "Taipei 101 n'est pas simplement un gratte-ciel : c'est le jeu politico-économique entre Chen Shui-bian et Peng Huan-nan, l'expérience feng shui de Lee Chung-yuan, et le « boss final » sous les pieds d'Alex Honnold. De 59 à 101 étages, l'évolution de ce « bassin à trésors » révèle les rapports de pouvoir et les mystères qui se cachent derrière."
+title: "Taipei 101 : du « chien de garde » au « serpent doré », le pari politique, économique et feng shui d'un monument"
+description: "Lors du séisme du 31 mars 2002, une grue sur un chantier déjà élevé à 56 étages s'est brisée, coûtant la vie à cinq ouvriers. Taipei 101 est le premier grand projet BOT de Taïwan ; culminant à 508 mètres, il a été la plus haute structure du monde pendant six ans après son achèvement en 2004. Un amortisseur harmonique de masse de 660 tonnes, d'un diamètre de 5,5 mètres, est suspendu entre les 87e et 92e étages, permettant de réduire les oscillations de 30 à 40 %. En 2014, le projet de vente d'actions par Ting Hsin au groupe malaisien IOI a échoué suite à l'opposition du gouvernement. Le coût total s'élève à environ NT$ 58 milliards pour une concession d'exploitation de 70 ans ; en 2025, il a obtenu la double certification Platine LEED v5 et WELL v2. En janvier 2026, Alex Honnold a gravi le sommet à mains nues en 92 minutes."
 date: 2026-05-04
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '地標'
 tags:
   [
     'Taipei 101',
-    'Lee Chung-yuan',
+    'C.Y. Lee',
     'Chen Shui-bian',
-    'Architecture feng shui',
+    'architecture feng shui',
     'BOT',
-    'Conflit actionnarial',
+    "litige sur l'actionnariat",
     'Alex Honnold',
-    'Amortisseur',
-    'Bâtiment écologique',
-    'Records du monde',
-    "Feux d'artifice du Nouvel An",
-    'Coût social',
+    'amortisseur',
+    'bâtiment écologique',
+    'record du monde',
+    "feux d'artifice du Nouvel An",
+    'coût social',
   ]
-readingTime: 25
+subcategory: '地標'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台北101.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: '2026-05-09T14:29:10+08:00'
+translatedAt: '2026-12-18T15:51:55.241857+00:00'
 ---
 
 # Taipei 101 : Du « chien de garde » au « serpent doré », le pari politico-économique et feng shui d'un monument emblématique

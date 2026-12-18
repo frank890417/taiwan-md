@@ -1,6 +1,6 @@
 ---
-title: "Le développement de l'industrie spatiale taïwanaise : grande puissance de fabrication de satellites, mais sans ses propres fusées"
-description: "Taïwan assemble chaque année des dizaines de milliards de dollars de composants électroniques pour le monde entier, mais ce n'est qu'en 2025 qu'elle a mis en orbite son premier satellite à résolution submétrique — une histoire d'autonomie technologique, de réalités internationales et de rêve commercial de l'espace"
+title: "Développement de l'industrie spatiale taïwanaise : un géant de la fabrication de satellites, mais sans ses propres fusées"
+description: "En 1991, le gouvernement a créé le Bureau du Programme Spatial National sous l'égide du NSTC ; avec le lancement de FORMOSAT-1 en 1999, le taux d'auto-fabrication des composants clés de FORMOSAT-5 a dépassé 50 % en 2017. Le 21 novembre 2025, la première unité FS-8A de la série FORMOSAT-8 sera lancée à bord de la Falcon 9 de SpaceX, atteignant une résolution submétrique et un taux d'auto-fabrication des composants clés de 84 %. Initialement doté de NT$25,1 milliards, le troisième programme spatial approuvé en 2019 a été porté par l'Exécutif à NT$71 milliards en octobre 2025, avec une prolongation jusqu'en 2031 ; la constellation complète de FORMOSAT-8 comprendra 8 satellites et devrait être entièrement déployée d'ici 2031."
 date: 2026-03-29
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-11-17T17:56:32.634381+00:00'
+translatedAt: '2026-12-18T15:43:18.250245+00:00'
 ---
 
 # Le développement de l'industrie spatiale taïwanaise : grande puissance de fabrication de satellites, mais sans ses propres fusées

@@ -1,16 +1,16 @@
 ---
-title: 'Nationales Kulturgedächtnis: Kuratierung und kulturelle Kreation im digitalen Zeitalter'
-description: 'Das Nationale Kulturgedächtnis ist nicht nur eine digitale Sammlung, sondern ein gesellschaftliches Projekt, das durch freie Lizenzierung und gemeinschaftliche Schöpfung die Erinnerungen der einfachen Leute in Taiwan digital revitalisiert.'
+title: 'Nationales Kulturarchiv: Kuratierung von Erinnerungen und kulturelle Mitgestaltung im digitalen Zeitalter'
+description: 'Das Kulturministerium hat 2017 das Nationale Kulturarchiv ins Leben gerufen, um die Kräfte von Stadt- und Bezirksverwaltungen, zivilgesellschaftlichen Organisationen sowie zentralen interministeriellen Stellen und 12 Museen des Bildungsministeriums zu bündeln. Durch den Mechanismus „Sichten, Sammeln, Bewahren, Abrufen und Nutzen“ werden Erinnerungen des Alltags bewahrt. Das Projekt treibt derzeit die Transformation 2.0 voran, mit dem Ziel einer „plattformfreundlichen, thematisch fokussierten und international ausgerichteten“ Struktur sowie der Einführung von NLP (Natural Language Processing) zur Verbesserung der Suchfunktionen. Online-Kuratierungsplattformen wie „Zeit-Raum-Reisebüro“ und „Überzeitliche Insel-Tafel“ verwandeln Erinnerungen in erlebbare Inhalte, während die Balance zwischen Urheberrecht und CC-Open-Access-Lizenzen eine fortwährende Herausforderung bleibt.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'Nationales Kulturgedächtnis',
-    'Digitale Sammlung',
-    'Kulturelle Kreation',
-    'Taiwan-Erinnerung',
+    'Nationales Kulturarchiv',
+    'Digitale Archivierung',
+    'Kulturelle Mitgestaltung',
+    'Erinnerungen Taiwans',
     'Urheberrecht',
-    'Volkskultur',
+    'Alltagskultur',
   ]
 subcategory: '數位與網路'
 author: 'idlccp1984'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/國家文化記憶庫.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:6f90dbf2e1df699d'
 sourceBodyHash: 'sha256:f903cddb5dedf5bd'
-translatedAt: '2026-11-04T17:16:08.030896+00:00'
+translatedAt: '2026-12-18T16:24:45.112027+00:00'
 ---
 
 > ⚡ Kurzübersicht

@@ -1,19 +1,19 @@
 ---
-title: 'Taiwans E-Commerce und digitale Zahlungen: Drei Handelskriege einer Insel'
-description: 'Von Chan Hung-chis Wette auf 24-Stunden-Lieferung über Shopees 30-Milliarden-Subventionsschlacht bis zu Coupangs Rocket Delivery – Taiwans E-Commerce der letzten zwanzig Jahre ist eine Geschichte, in der lokale Innovation von ausländischem Kapital verdrängt und dieses wiederum vom nächsten ausländischen Akteur abgelöst wird.'
+title: 'Taiwanischer E-Commerce und digitale Zahlungen: Drei Wirtschaftskriege auf einer Insel'
+description: '2007 setzte James Hsu mit PChome auf „Lieferung in ganz Taiwan innerhalb von 24 Stunden“, woraufhin der Aktienkurs im Jahr 2015 ein Rekordhoch von NT$537 erreichte. Im Oktober desselben Jahres kam Shopee nach Taiwan, wobei Außenstehende schätzten, dass die Subventionen über NT$3 Milliarden verschlangen; 2022 drängte auch der koreanische Anbieter Coupang mit Raketen-Expresslieferungen auf den Markt und wird im März 2026 sein viertes Logistikzentrum in Taoyuan in Betrieb nehmen. momo, das aus dem Teleshopping hervorging, stieg 2005 in den Online-Handel ein, investierte kumuliert über NT$14 Milliarden in die Logistik und erreichte 2024 einen Umsatz von NT$112,56 Milliarden; im Oktober 2024 erwarb die Uni-President Group eine 30-prozentige Beteiligung an PChome. Die Zahl der Nutzer digitaler Zahlungen in Taiwan stieg von 10 Millionen im Jahr 2020 auf 34 Millionen im Jahr 2025.'
 date: 2026-04-06
 category: 'Technology'
 tags:
   [
     'E-Commerce',
-    'digitale Zahlungen',
+    'Digitale Zahlungen',
     'Shopee',
     'momo',
     'PChome',
     'Coupang',
     'LINE Pay',
     'JKOPAY',
-    'digitale Transformation',
+    'Digitale Transformation',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-11-17T19:25:12.105975+00:00'
+translatedAt: '2026-12-18T16:04:47.271758+00:00'
 ---
 
 # Taiwans E-Commerce und digitale Zahlungen: Drei Handelskriege einer Insel

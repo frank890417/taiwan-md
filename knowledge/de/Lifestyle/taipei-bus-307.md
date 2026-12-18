@@ -1,9 +1,9 @@
 ---
-title: 'Buslinie 307: Die Kindheitserinnerungen, die nicht auf der Autobahn reisten'
-description: "In den 1960er Jahren gab es in Da'yu zwölf Linien; später wurde daraus die Linie 307, die zwischen Songshan, Taipei Bahnhof, Ximending, Zhonghe und Banqiao pendelt. Sie nutzte keine Autobahnen, sondern verband Geschäftsgebiete, Schulen, Märkte und Heimwege. Von Dreiteil- zu Zweiteil-Tickets bis zur heutigen Gemeinschaftsflotte: Im Jahr 2024 transportierte sie 16,39 Millionen Fahrgäste und bewahrte städtische Erinnerungen auf den Straßen der verschiedenen Generationen. Der Artikel verfolgt die historische Entwicklung, Betriebsdaten und Fahrzeugaktualisierungen dieser Linie."
+title: 'Buslinie 307: Eine Kindheit ohne Autobahn'
+description: 'Die Linie Da-You 12 aus dem Jahr 1969 wurde später zur kooperativen Linie 307, die zwischen Songshan, dem Taipei Main Station, Ximending, Zhonghe und Banqiao pendelt. Obwohl sie keine Autobahnen nutzt, verbindet sie Bürokomplexe, Schulen, Märkte und die Heimwege nach der Schule miteinander; von Einweg- zu Zweistufen-Tickets, vom Da-You Bus bis zur Übernahme durch Taipei Bus und Capital Bus im Jahr 2013. Im Jahr 2023 verkehrte sie in Spitzenzeiten etwa alle 3 bis 5 Minuten, wobei mehr als die Hälfte der 59 Fahrzeuge bereits elektrifiziert war; 2024 beförderte sie auf der gesamten Strecke rund 16,39 Millionen Fahrgäste bei einem Umsatz von über NT$ 380 Millionen und bewahrte so die städtischen Erinnerungen verschiedener Generationen in den Straßen der Stadt.'
 date: 2026-08-21
 category: 'Lifestyle'
-tags: ['Bus', 'Taipei', 'New Taipei City', 'Kindheit', 'Stadtverkehr']
+tags: ['Bus', 'Taipeh', 'New Taipei', 'Kindheit', 'Stadtverkehr']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-29T00:16:25.133597+00:00'
+translatedAt: '2026-12-18T16:49:47.987817+00:00'
 ---
 
 ![首都客運 027-U5 行駛 307 路線的圖片](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

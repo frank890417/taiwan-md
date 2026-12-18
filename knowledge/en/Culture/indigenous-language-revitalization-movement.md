@@ -1,15 +1,15 @@
 ---
-title: "Taiwan's Indigenous Language Revitalization Movement"
-description: "The Thao people of Taiwan have only 4 remaining fluent speakers, yet Taiwan has become one of the world's most intensive language revitalization laboratories. From the 2017 Indigenous Languages Development Act to digital language platforms, a quiet rescue operation is accelerating."
+title: 'Taiwan Indigenous Language Revitalization Movement'
+description: "Among the approximately 26 Indigenous languages of Taiwan's 16 tribes, at least 10 are already extinct. When Saori elder Yuan Ming-chih passed away in December 2014, out of a tribe of over 800 people, fewer than five could speak Saori fluently, all of whom were over 60 years old. Since its inception in 2005, the Indigenous Language Proficiency Certification has seen over 30,000 applicants; in 2017, the Indigenous Languages Development Act elevated Indigenous languages to national languages, leading to the training of over 1,500 certified Indigenous language teachers nationwide. The 'Indigenous Language E-Paradise' archives the languages of all 16 tribes, and Taiwan Indigenous Television (TITV), launched in 2005, broadcasts over 20 hours of Indigenous language content weekly."
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'indigenous peoples',
-    'language revitalization',
-    'indigenous language education',
-    'language policy',
-    'cultural transmission',
+    'Indigenous Peoples',
+    'Language Revitalization',
+    'Indigenous Language Education',
+    'Language Policy',
+    'Cultural Heritage',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-05T07:41:39.020335+00:00'
+translatedAt: '2026-12-18T16:56:40.685838+00:00'
 ---
 
 # Taiwan's Indigenous Language Revitalization Movement

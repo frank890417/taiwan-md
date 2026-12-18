@@ -13,12 +13,13 @@
 //                            測試用的複本一定要開，不然會被當成重複內容。
 //
 // 用法：node scripts/ci/deploy-cloudflare.mjs [distDir]
+//       node scripts/ci/deploy-cloudflare.mjs --warm   （只預抓 wrangler）
 //
 // Cloudflare 只會上傳內容有變的檔（它拿每個檔的雜湊比對），所以改幾篇文章的
 // 部署只傳幾百個檔。wrangler 設定檔是每次在暫存目錄現產的，不留在 repo。
 // 背景：reports/cloudflare-migration-plan-2026-11-28.md
 
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import {
   existsSync,
   mkdtempSync,
@@ -40,6 +41,23 @@ if (!name) {
 if (process.env.CI && !process.env.CLOUDFLARE_API_TOKEN) {
   console.log(
     '[deploy-cloudflare] CI 上沒有 CLOUDFLARE_API_TOKEN，跳過 Cloudflare 部署。',
+  );
+  process.exit(0);
+}
+// --warm：只把 wrangler 抓進 npx 的快取就結束。deploy.yml 在建置開始前丟到背景跑，
+// 之後真的部署時就不用再等下載（2026-12-19 量到每次約 15 秒）。失敗也不擋任何事：
+// 部署那一步還是會自己再抓一次。
+if (process.argv.includes('--warm')) {
+  const t = Date.now();
+  const r = spawnSync(
+    'npx',
+    ['-y', `wrangler@${WRANGLER_VERSION}`, '--version'],
+    {
+      stdio: 'ignore',
+    },
+  );
+  console.log(
+    `[deploy-cloudflare] 預抓 wrangler ${((Date.now() - t) / 1000).toFixed(1)} 秒（結束碼 ${r.status}）`,
   );
   process.exit(0);
 }
@@ -87,22 +105,71 @@ const configPath = join(tmp, 'wrangler.json');
 writeFileSync(configPath, JSON.stringify(config, null, 2));
 
 const t0 = Date.now();
-const r = spawnSync(
+// 先單獨叫一次 --version：npx 沒有這個版本時會在這裡下載，下載花多久就量得出來，
+// 後面 deploy 的「開始輸出」剩下的就是純啟動時間。已經抓過的話這一步約一秒。
+const warm = spawnSync(
   'npx',
-  ['-y', `wrangler@${WRANGLER_VERSION}`, 'deploy', '--config', configPath],
-  { stdio: ['ignore', 'pipe', 'pipe'], encoding: 'utf8', cwd: tmp },
+  ['-y', `wrangler@${WRANGLER_VERSION}`, '--version'],
+  {
+    stdio: ['ignore', 'pipe', 'pipe'],
+    encoding: 'utf8',
+    cwd: tmp,
+  },
 );
+console.log(
+  `+${((Date.now() - t0) / 1000).toFixed(1)}s npx 備妥 wrangler（結束碼 ${warm.status}）`,
+);
+const elapsed = () => `+${((Date.now() - t0) / 1000).toFixed(1)}s`;
+// 只印摘要：逐檔清單太長，而且輸出裡的網址帶有帳號的子網域。
+// 每行前面標「從啟動算起第幾秒」，才看得出時間花在哪一段（2026-12-19：
+// 上傳 179 個檔只要 12 秒，整步卻要 77 秒，其餘是哪幾段一直沒有量過）：
+//   wrangler 第一行輸出  ＝ npx 抓工具＋啟動
+//   Found／No updated    ＝ 掃 dist 全部檔案算雜湊、跟 Cloudflare 對清單
+//   Success              ＝ 上傳有變的檔
+//   Uploaded <worker>    ＝ 建立新版本
+//   Version ID           ＝ 生效
+const KEEP =
+  /Found|Success|No updated|Uploaded|Deployed|ERROR|error|✘|Version ID/;
+const redact = (l) => l.replace(/https?:\/\/\S+/g, '<網址略>');
+let out = '';
+let sawFirstLine = false;
+const onLine = (line) => {
+  if (!line.trim()) return;
+  if (!sawFirstLine) {
+    sawFirstLine = true;
+    console.log(`${elapsed()} wrangler 開始輸出（之前是 npx 抓工具與啟動）`);
+  }
+  if (KEEP.test(line) && !/Uploaded \d+ of \d+/.test(line)) {
+    console.log(`${elapsed()} ${redact(line)}`);
+  }
+};
+const r = await new Promise((done) => {
+  const child = spawn(
+    'npx',
+    ['-y', `wrangler@${WRANGLER_VERSION}`, 'deploy', '--config', configPath],
+    { stdio: ['ignore', 'pipe', 'pipe'], cwd: tmp },
+  );
+  let pending = '';
+  const feed = (chunk) => {
+    const text = chunk.toString('utf8');
+    out += text;
+    pending += text;
+    const lines = pending.split('\n');
+    pending = lines.pop() ?? '';
+    lines.forEach(onLine);
+  };
+  child.stdout.on('data', feed);
+  child.stderr.on('data', feed);
+  child.on('error', (err) => {
+    out += `\n${err.message}`;
+    done({ status: 1 });
+  });
+  child.on('close', (status) => {
+    onLine(pending);
+    done({ status });
+  });
+});
 rmSync(tmp, { recursive: true, force: true });
-const out = `${r.stdout ?? ''}${r.stderr ?? ''}`;
-// 只印摘要：逐檔清單太長，而且輸出裡的網址帶有帳號的子網域
-const keep = out
-  .split('\n')
-  .filter((l) =>
-    /Found|Success|No updated|Uploaded|ERROR|error|✘|Version ID/.test(l),
-  )
-  .filter((l) => !/Uploaded \d+ of \d+/.test(l))
-  .map((l) => l.replace(/https?:\/\/\S+/g, '<網址略>'));
-console.log(keep.join('\n'));
 const secs = ((Date.now() - t0) / 1000).toFixed(1);
 if (r.status !== 0) {
   console.error(`[deploy-cloudflare] ⛔ 部署失敗（${secs} 秒）`);

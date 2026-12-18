@@ -1,6 +1,6 @@
 ---
 title: 'TCC: Sự chuyển đổi xanh của công ty niêm yết đầu tiên tại Đài Loan'
-description: 'Sàn giao dịch chứng khoán Đài Loan ra đời vào năm 1962 nhờ sự hiện diện của doanh nghiệp này, với mã cổ phiếu 1101 tượng trưng cho nguồn gốc của thị trường chứng khoán Đài Loan. Trải qua 76 năm quản lý qua ba thế hệ nhà họ Cô, TCC đã dùng những lò xi măng để minh chứng cho kỳ tích xây dựng Đài Loan, và giờ đây đang chuyển mình thành doanh nghiệp xanh để đối mặt với kỷ nguyên trung hòa carbon.'
+description: 'TCC được thành lập vào năm 1946, đến tháng 11 năm 1954 đã chuyển từ mô hình doanh nghiệp nhà nước sang tư nhân, với quyền điều hành thuộc về gia tộc Cô ở Lộc Cảng. Vào ngày 9 tháng 2 năm 1962, khi Sở Giao dịch Chứng khoán Đài Loan khai trương, TCC đã trở thành một trong những công ty đầu tiên niêm yết với mã chứng khoán 1101. Năm 1973, Cô Chấn Phủ chính thức tiếp nhiệm chức Chủ tịch Hội đồng quản trị; năm 2003, Cô Thành Doãn kế thừa; sau khi Cô Thành Doynh qua đời vào năm 2017, Trương An Bình đã tiếp nhận vị trí này và đề ra chiến lược chuyển đổi từ "nhà sản xuất xi măng" thành "công ty kỹ thuật môi trường xanh". Năm 2024, doanh thu đạt NT$ 154,6 tỷ, lợi nhuận ròng đạt NT$ 15,6 tỷ, đồng thời xác lập chiến lược "bốn trụ cột" bao gồm: xi măng tại Đài Loan và Trung Quốc đại lục, xi măng carbon thấp tại Châu Âu và Châu Phi, năng lượng mới và tuần hoàn tài nguyên.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:25:46.834957+00:00'
+translatedAt: '2026-12-18T16:17:58.340136+00:00'
 ---
 
 > **Tóm tắt 30 giây**

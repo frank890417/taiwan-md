@@ -1,30 +1,30 @@
 ---
-title: 'Grupo Far Eastern: de fábrica têxtil em Xangai ao império comercial mais diversificado de Taiwan'
-description: 'Como uma pequena fábrica têxtil em Xangai há 87 anos se transformou no império comercial de Taiwan que abrange dez grandes setores e possui ativos superiores a 3 trilhões? A história do Grupo Far Eastern testemunha a trajetória completa dos empresários taiwaneses, da glória ao risco político'
+title: 'Far Eastern Group: De uma fábrica têxtil em Xangai ao império comercial mais diversificado de Taiwan'
+description: 'Em 1937, aos 24 anos, Xu Youxiang fundou a Tongmao Flower and Grain em Xangai; em 1945, estabeleceu a Far Eastern Weaving; em 1949, desmontou o maquinário para reconstruir a operação em Taiwan e, em 1953, fundou a Far Eastern Textiles. O grupo expandiu-se sucessivamente com a criação da Asia Cement em 1957, a abertura dos Far Eastern Department Store em 1967, a fundação da Universidade Yuan Ze em 1989 e o estabelecimento da Far EasTone Telecom em 1996; Xu Xu Dong assumiu o comando em 1993. Em novembro de 2021, o grupo foi multado pela China continental em 474 milhões de renminbi (aproximadamente NT$ 2,06 bilhões). No final de 2024, o total de ativos atingiu NT$ 3,4104 trilhões, com dez empresas listadas sob seu controle.'
 date: 2026-03-24
-author: 'Taiwan.md'
 category: 'Economy'
-subcategory: '企業列傳'
 tags:
   [
     'Empresa',
     'Grupo empresarial',
-    'Diversificação',
+    'Operações diversificadas',
     'Indústria têxtil',
-    'Empresários taiwaneses',
+    'Empresas taiwanesas',
     'Risco político',
   ]
+subcategory: '企業列傳'
+author: 'Taiwan.md'
 readingTime: 8
+featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-featured: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：遠東集團.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: '2026-07-25T15:46:05+08:00'
+translatedAt: '2026-12-18T15:52:39.615261+00:00'
 ---
 
 Em novembro de 2021, uma notícia abalou o mundo empresarial de Taiwan: o Grupo Far Eastern foi multado em 474 milhões de yuans (aproximadamente 20,6 bilhões de novos dólares taiwaneses) pelo governo da China continental, sob a alegação de "violações em matéria de proteção ambiental, uso do solo e saúde ocupacional dos trabalhadores". Mas todos sabiam que não se tratava de um simples problema regulatório.

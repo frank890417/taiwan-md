@@ -1,6 +1,6 @@
 ---
 title: 'TCC: A Transição Verde da Primeira Empresa Listada de Taiwan'
-description: 'A Bolsa de Valores de Taiwan nasceu em 1962 por causa dela, e o código de ações 1101 simboliza a origem do mercado de ações de Taiwan. Gerida pela família Ku por três gerações ao longo de 76 anos, a TCC testemunhou o milagre da construção de Taiwan através de seus fornos de cimento; hoje, ela se transforma em uma empresa verde para enfrentar a era da neutralidade de carbono.'
+description: 'A TCC foi fundada em 1946 e, em novembro de 1954, passou de estatal para privada, com a família Gu de Lukang assumindo o controle operacional. Em 9 de fevereiro de 1962, com a abertura da Bolsa de Valores de Taiwan, a TCC tornou-se uma das primeiras empresas listadas sob o código 1101. Em 1973, Gu Zhenfu assumiu oficialmente o cargo de presidente; em 2003, Gu Chengyun sucedeu-o e, após o falecimento de Gu Chengyun em 2017, Zhang Anping assumiu a liderança, propondo a transformação de "fabricante de cimento" para "empresa de engenharia ambiental verde". Em 2024, a receita foi de NT$ 154,6 bilhões e o lucro líquido de NT$ 15,6 bilhões, consolidando a estratégia de quatro pilares: cimento em Taiwan e na China continental, cimento de baixo carbono na Europa e África, novas energias e economia circular.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:27:16.960783+00:00'
+translatedAt: '2026-12-18T16:18:25.378393+00:00'
 ---
 
 > **Visão geral em 30 segundos**

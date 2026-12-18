@@ -1,19 +1,19 @@
 ---
-title: 'Comércio Eletrónico e Pagamento Digital em Taiwan: As Três Guerras Comerciais de uma Ilha'
-description: 'De Jan Hung-chih a apostar na entrega em 24 horas, a Shopee a queimar 3 mil milhões em subsídios, até à entrega foguetão da Coupang a desembarcar — vinte anos de comércio eletrónico em Taiwan são uma história cíclica de "inovação local desestabilizada por capital estrangeiro, para depois ser desestabilizada pelo próximo capital estrangeiro".'
+title: 'E-commerce e Pagamentos Digitais em Taiwan: Três Guerras Comerciais em uma Ilha'
+description: 'Em 2007, a PChome de James Hsu apostou na "entrega em toda a ilha em 24 horas", com o preço das ações atingindo o recorde histórico de NT$537 em 2015. Naquele mesmo mês de outubro, a Shopee chegou a Taiwan, com estimativas externas de que os subsídios queimados superaram NT$3 bilhões; em 2022, a sul-coreana Coupang também desembarcou com entregas ultrarrápidas, ativando seu quarto centro logístico em Taoyuan em março de 2026. A momo, que começou com vendas por TV, entrou no e-commerce em 2005, acumulando investimentos superiores a NT$14 bilhões em logística, com uma receita de NT$112,56 bilhões em 2024; em outubro de 2024, o Uni-President Group adquiriu uma participação de 30% na PChome. O número de usuários de pagamentos digitais em Taiwan cresceu de 10 milhões em 2020 para 34 milhões em 2025.'
 date: 2026-04-06
 category: 'Technology'
 tags:
   [
-    'Comércio Eletrónico',
-    'Pagamento Digital',
+    'e-commerce',
+    'pagamentos digitais',
     'Shopee',
     'momo',
     'PChome',
     'Coupang',
     'LINE Pay',
     'JKOPAY',
-    'Transformação Digital',
+    'transformação digital',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-11-17T19:43:07.425701+00:00'
+translatedAt: '2026-12-18T17:04:55.175815+00:00'
 ---
 
 # Comércio Eletrónico e Pagamento Digital em Taiwan: As Três Guerras Comerciais de uma Ilha

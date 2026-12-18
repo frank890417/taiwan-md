@@ -1,6 +1,6 @@
 ---
-title: "Conflit civilisationnel sur le clavier : l'évolution centenaire des méthodes de saisie en Asie de l'Est"
-description: 'Quand tous les claviers du monde se ressemblent, comment différentes civilisations parviennent-elles à faire entrer leurs caractères dans 26 lettres latines ? De Zhuyin à Dubeolsik, la méthode de saisie est une bataille silencieuse pour la préservation culturelle.'
+title: "Conflit de civilisations sur le clavier : l'évolution séculaire des méthodes de saisie des caractères est-asiatiques"
+description: "Alors que les claviers du monde entier utilisent la disposition QWERTY conçue pour les machines à écrire anglaises dans les années 1870, les caractères chinois en comptent plus de 50 000. Taïwan utilise le Zhuyin : l'alphabet phonétique, défini lors de la Conférence sur l'unification de la prononciation en 1913 et officiellement publié en 1918, est totalement indépendant des lettres latines. En 1976, Chu Pong-fu a inventé la méthode de saisie Cangjie basée sur la décomposition des caractères, avant d'en renoncer publiquement au brevet en 1982. La Chine a promulgué le schéma du Pinyin en 1958, a commencé à promouvoir les caractères simplifiés dès 1956, et a vu apparaître la méthode Wubi de Wang Yongmin en 1983. La Corée utilise le Hangeul créé par le roi Sejong en 1443, avec une disposition en deux étapes répartissant les 24 lettres entre les mains gauche et droite."
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -13,7 +13,7 @@ tags:
     'clavier',
     'numérisation',
     "Asie de l'Est",
-    'caractères',
+    'écriture',
   ]
 subcategory: '文字與工具'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:47:14.857419+00:00'
+translatedAt: '2026-12-18T16:50:56.496772+00:00'
 ---
 
 # Conflit civilisationnel sur le clavier : l'évolution centenaire des méthodes de saisie en Asie de l'Est

@@ -1,15 +1,15 @@
 ---
 title: 'Movimento de Revitalização das Línguas Indígenas de Taiwan'
-description: 'O povo Thao de Taiwan tem apenas 4 falantes nativos, mas deu origem a um dos experimentos de revitalização linguística mais intensivos do mundo. Da Lei de Desenvolvimento das Línguas dos Povos Indígenas de 2017 às plataformas digitais de línguas indígenas, um resgate silencioso está se acelerando.'
+description: 'Entre as cerca de 26 línguas dos 16 povos indígenas de Taiwan, pelo menos 10 já foram extintas. Quando o ancião do povo Saori, Yuan Ming-chih, faleceu em dezembro de 2014, havia mais de 800 pessoas no grupo, mas menos de 5 eram capazes de falar a língua Saori fluentemente, e todas tinham mais de 60 anos. O sistema de certificação de proficiência linguística, iniciado em 2005, já acumulou mais de 30 mil candidatos; em 2017, a Lei de Desenvolvimento das Línguas Indígenas elevou as línguas indígenas ao status de línguas nacionais, com mais de 1.500 professores certificados treinados em todo o país. O portal E-Parque de Línguas Indígenas reúne os idiomas dos 16 povos, e a estação de TV para povos indígenas (Indigenous Peoples Television) transmite mais de 20 horas de conteúdo em línguas nativas por semana desde sua fundação em 2005.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
     'Povos Indígenas',
     'Revitalização Linguística',
-    'Educação em Línguas Indígenas',
+    'Educação de Línguas Nativas',
     'Política Linguística',
-    'Patrimônio Cultural',
+    'Transmissão Cultural',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-05T07:05:27.191062+00:00'
+translatedAt: '2026-12-18T17:15:45.554693+00:00'
 ---
 
 # Movimento de Revitalização das Línguas Indígenas de Taiwan
