@@ -19,6 +19,7 @@ import {
   type Commit,
 } from '../../../lib/commits';
 import { groupByMonth } from '../../../lib/changelog-window';
+import { recordDep } from '../../../utils/build-deps';
 
 export const getStaticPaths = (async () => {
   const { commits } = await fetchCommitFeed();
@@ -28,6 +29,8 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 export const GET: APIRoute<{ list: Commit[] }> = ({ params, props }) => {
+  // 頁面輸入帳：資料是 getStaticPaths 算好帶進來的（當下不屬於任何頁），在這裡補記
+  recordDep('src/data/changelog-feed.json');
   const body = JSON.stringify({
     month: params.month,
     count: props.list.length,

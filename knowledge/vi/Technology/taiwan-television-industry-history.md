@@ -1,16 +1,16 @@
 ---
-title: 'Lịch sử ngành truyền hình Đài Loan: Cuộc cách mạng dịu dàng từ Đài Truyền Hình Cổ (TTV) đến Thị Trường Điện Ảnh Q (Q Series Drama)'
-description: '54 năm của ngành truyền hình Đài Loan, từ khi TTV lên sóng năm 1962 đến Q Series Drama năm 2016: hành trình chuyển đổi từ "độc quyền chính trị-quân sự" sang "sự trỗi dậy của truyền thông công chúng". Làm thế nào một nền tảng không bán quảng cáo lại kể được những câu chuyện mà mọi người yêu thích?'
+title: 'Lịch sử ngành truyền hình Đài Loan: Từ ba đài truyền hình cũ đến cuộc cách mạng nhẹ nhàng của QTV'
+description: 'Lịch sử 54 năm ngành truyền hình Đài Loan là lịch sử biến thiên của "ai có quyền lực kể chuyện": năm 1962 Đài Truyền hình Đài Loan (TTV) khai phát, ba đài truyền hình cũ do tỉnh quản, đảng quản, nhà nước quản độc quyền thị trường 30 năm; năm 1998 Đài Truyền hình Công cộng Đài Loan (PTS) khai phát, phương tiện truyền thông công cộng phi thương mại đầu tiên của Đài Loan ra đời sau 18 năm đua ngựa; năm 2016 Vương Tiểu Đệ liên hợp tám đạo diễn khởi xướng QTV, tỷ lệ khán giả chỉ khoảng 0,5%, nhưng tại Giải thưởng Kim Chung 2017 được đề cử 24 hạng mục, giành 5 giải, giúp kịch truyền hình Đài Loan thoát khỏi khung sườn phim thần tượng và phim quê hương. Ngành công nghiệp trải qua việc ngừng phát sóng analog năm 2012 và tác động của OTT, tổng doanh thu năm 2021 đạt NT$162,5 tỷ — người kể chuyện đã thay đổi ba lượt, nhưng sân khấu càng ngày càng khó kinh doanh.'
 date: 2026-03-31
 category: 'Technology'
 tags:
   [
-    'truyền hình',
-    'truyền thông công chúng',
-    'Q Series Drama',
-    'Đài Truyền Hình Cổ (TTV)',
-    'cải cách truyền thông',
-    'kịch bản Đài Loan',
+    'Truyền hình',
+    'Đài Truyền hình Công cộng Đài Loan',
+    'QTV',
+    'Ba đài truyền hình cũ',
+    'Cải cách truyền thông',
+    'Kịch truyền hình Đài Loan',
   ]
 subcategory: '影視與媒體'
 author: 'Taiwan.md'
@@ -18,10 +18,10 @@ featured: true
 lastVerified: 2026-03-31
 lastHumanReview: true
 translatedFrom: 'Technology/台灣電視產業史.md'
-sourceCommitSha: '6b09bda3b'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:cb8e72badaad3e3c'
 sourceBodyHash: 'sha256:2f45cbda208db1c2'
-translatedAt: '2026-09-19T07:20:16.712695+00:00'
+translatedAt: '2026-12-18T17:48:15.854759+00:00'
 ---
 
 > **Tổng quan 30 giây:** TTV lên sóng năm 1962, đánh dấu kỷ nguyên truyền hình ở Đài Loan; Truyền thông công chúng đầu tiên ra đời vào năm 1998; Q Series Drama năm 2016 với tỷ suất người xem chỉ 0.5%, nhưng đã đưa kịch bản Đài Loan thoát khỏi khuôn khổ phim thần tượng và phim nông thôn. 54 năm của ngành truyền hình Đài Loan, từ "độc quyền chính trị-quân sự" đến "cuộc cách mạng dịu dàng", là một lịch sử về việc ai có quyền kể chuyện.

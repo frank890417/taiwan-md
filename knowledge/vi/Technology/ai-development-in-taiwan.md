@@ -1,6 +1,6 @@
 ---
 title: 'Sự trỗi dậy của quốc đảo AI: Khung chính sách trí tuệ nhân tạo của Đài Loan'
-description: 'Từ cú sốc AlphaGo đến làn sóng AI tạo sinh, Đài Loan đã làm thế nào để tìm ra vị thế độc bản trong lĩnh vực trí tuệ nhân tạo bằng chiến lược "quốc gia nhỏ, tầm nhìn lớn"'
+description: 'Một quốc đảo ứng phó bằng chiến lược "quốc gia nhỏ, tầm nhìn lớn về AI". Sau khi AlphaGo đánh bại Lý Thế Đôn với tỷ số 4-1 vào năm 2016, năm 2017, các kế hoạch cấp quốc gia đã được đề xuất với dự kiến đầu tư khoảng NT$16 tỷ. Năm 2018, Trường Trí tuệ nhân tạo Đài Loan chính thức khai giảng, đồng thời các trường Đại học Quốc lập Đài Loan, Thanh Hoa và Giao thông đã thành lập bốn trung tâm nghiên cứu đổi mới AI. Việc TSMC gia công chip cho các gã khổng lồ AI như NVIDIA đã chuyển hóa lợi thế bán dẫn thành tính không thể thay thế trong chuỗi cung ứng. Kế hoạch hành động AI 2.0 đặt mục tiêu trước năm 2026 sẽ tăng hiệu quả và giá trị sản lượng lên hơn NT$250 tỷ; Luật Cơ bản về Trí tuệ nhân tạo dự kiến sẽ được thông qua tại kỳ đọc lần ba vào tháng 12 năm 2025. Dù đã xây dựng được hệ sinh thái từ chip đến ứng dụng trong chưa đầy một thập kỷ, nhưng lộ trình này vẫn chưa hoàn thiện do tình trạng thiếu hụt nhân tài cao cấp và những căng thẳng về quy định dữ liệu chưa được giải quyết.'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-12T21:04:08.777808+00:00'
+translatedAt: '2026-12-18T18:59:03.625764+00:00'
 ---
 
 # Sự trỗi dậy của đảo quốc AI: Khung chính sách trí tuệ nhân tạo của Đài Loan

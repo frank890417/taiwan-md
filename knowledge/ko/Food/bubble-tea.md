@@ -1,26 +1,26 @@
 ---
-title: '타이완의 쩐주나이차(珍珠奶茶)'
-description: '1987년 타이중 한 차집에서 벌어진 직원 회의, 우연한 행동 하나가 전 세계를 정복했다. 쩐주나이차의 기원 논쟁, 문화 정치, 그리고 500칼로리 음료에 대한 건강 담론.'
+title: '버블티'
+description: '1987년 타이중 춘수당(Chun Shui Tang)의 점장 린슈훼이가 아삼 밀크티에 타피오카 펄을 넣은 것이 버블티 탄생의 가장 유력한 기원으로 꼽힙니다. 반면 타이난 한린차관(Hanlin Tea Room)의 창업자 투종허는 1986년에 먼저 발명했다고 주장합니다. 두 업체는 10년 넘게 법적 분쟁을 벌였으나, 2019년 법원은 버블티가 특허 상품이 아니며 누구나 제조할 수 있다고 판결했습니다. 2022년 4월 기준 대만의 음료 전문점은 2만 6천 개에 달해 10년 사이 67.6% 성장했으며, 2024년 전 세계 버블티 시장 규모는 약 35억 달러(약 NT$1,120억)로 추산되며 2034년에는 60억~70억 달러까지 성장할 것으로 전망됩니다.'
 date: 2026-03-30
 category: 'Food'
-tags: ['음식', '쩐주나이차', '수제음료', '세계화', '소프트파워', '문화외교']
+tags: ['미식', '버블티', '전통차 및 음료', '세계화', '소프트 파워', '문화 외교']
 subcategory: '飲品文化'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: '클래식 쩐주나이차 클로즈업 사진'
+imageAlt: '클래식한 버블티 근접 촬영'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-23T22:11:48+08:00'
+translatedAt: '2026-12-18T18:58:47.705648+00:00'
 ---
 
 # 쩐주나이차

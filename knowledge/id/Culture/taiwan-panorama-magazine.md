@@ -1,17 +1,18 @@
 ---
-title: 'Setengah Abad, Bagaimana Menuliskan Taiwan untuk Dunia: Dari Majalah Gambar ke Taiwan Panorama Online'
-description: 'Dari didirikan pada 1976, perubahan nama, hingga penerbitan lintas bahasa, hingga basis data digital dan situs multibahasa, Taiwan Panorama terus menjelaskan Taiwan ke dunia melalui gambar, laporan, dan terjemahan, sambil melestarikan arsip bagi Taiwan untuk merenung masa lalu.'
+title: 'Setengah Abad, Bagaimana Menulis Taiwan untuk Dunia: dari "Guanghua Pictorial" ke Taiwan Panorama Online Magazine'
+description: 'Pada tahun 1976, Kementerian Luar Negeri mendirikan "Guanghua Pictorial", pada 1978 berganti nama menjadi "Guanghua", dan pada 2006 resmi berubah menjadi "Taiwan Panorama Magazine". Majalah ini berpusat pada edisi cetak dwibahasa Mandarin-Inggris, pada 1984 menerbitkan seri buku pertama "Facing Contemporary Figures", dan pada Desember 2015 menambahkan edisi digital bulanan dalam bahasa Indonesia, Thailand, dan Vietnam. Majalah ini terbit ke lebih dari seratus negara, dan tiga ratus edisi serta puluhan juta kata disusun menjadi basis data digital "Treasures of Taiwan". Tahun 2026 menandai ulang tahun ke-50 terbitnya, dan resmi merangkai setengah abad laporan ke luar negeri melalui retrospektif foto lama dan prospek transformasi digital.'
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
     'tentang',
     'Taiwan Panorama',
+    'Taiwan Panorama',
     'majalah',
     'penerbitan',
     'transformasi digital',
     'penyebaran budaya',
-    'cerita Taiwan',
+    'kisah Taiwan',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -27,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-09T11:45:56+08:00'
+translatedAt: '2026-12-18T19:36:38.754597+00:00'
 ---
 
 # Setengah Abad, Bagaimana Menuliskan Taiwan untuk Dunia: Dari Majalah Gambar ke Taiwan Panorama Online

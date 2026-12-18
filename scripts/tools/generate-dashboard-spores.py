@@ -726,8 +726,21 @@ def compute_backfill_warnings(entries, today_iso=None):
     return {"warnings": warnings[:15], "noUrlHistorical": no_url_historical}
 
 
-def compute_weekly_pulse(entries, weeks=8):
-    """Group entries by ISO week, return last N weeks with publish count + avg views."""
+WEEKLY_PULSE_MAX_SPAN = 26  # 週數上限：孢子停很久時時間軸不會無限拉長
+
+
+def compute_weekly_pulse(entries, weeks=8, today=None, max_span=WEEKLY_PULSE_MAX_SPAN):
+    """Publish count + avg views per ISO week, on a continuous week axis.
+
+    2026-12-19 修：原本取「有資料的最後 N 週」（sorted(keys)[:N]），沒發孢子的週直接
+    消失——W28–W34 之後直接接 W49，圖表的時間軸看起來連續、其實跳了 14 週，最近
+    兩週沒發也看不出來。現在：
+      - 起點仍是「有資料的最後 N 週」裡最早那週（保留原本看得到的範圍）
+      - 終點是本週（台北時間）；有比本週更晚的資料就延到那週
+      - 中間每一週都在，沒發孢子的週 published／avgViews 補 0 並帶 noData: true
+      - 總長最多 max_span 週，超過就從終點往回取
+    以週一的日期分桶、每次加 7 天往前走，週次標籤用 isocalendar()，跨 W53 → W01 不會算錯。
+    """
     bucket = defaultdict(list)
     for e in entries:
         if not e.get("date"):
@@ -736,22 +749,33 @@ def compute_weekly_pulse(entries, weeks=8):
             d = date.fromisoformat(e["date"])
         except ValueError:
             continue
-        iso_year, iso_week, _ = d.isocalendar()
-        key = f"{iso_year}-W{iso_week:02d}"
-        bucket[key].append(e)
+        bucket[d - timedelta(days=d.weekday())].append(e)
+    if not bucket:
+        return []
 
-    keys_sorted = sorted(bucket.keys(), reverse=True)[:weeks]
+    today = today or datetime.now(TPE).date()
+    data_mondays = sorted(bucket)
+    end = max(today - timedelta(days=today.weekday()), data_mondays[-1])
+    start = max(data_mondays[-weeks:][0], end - timedelta(weeks=max_span - 1))
+
     out = []
-    for k in reversed(keys_sorted):
-        items = bucket[k]
-        # 2026-04-26 ε bug fix: use views_effective (7d || latest harvest D+N fallback)
-        # 原本只看 views_7d → 本週新 spore 沒到 D+7 都顯示 0。views_effective 兼容兩者。
-        views = [i.get("views_effective") for i in items if i.get("views_effective")]
-        out.append({
-            "week": k,
-            "published": len(items),
-            "avgViews": round(sum(views) / len(views)) if views else 0,
-        })
+    monday = start
+    while monday <= end:
+        iso_year, iso_week, _ = monday.isocalendar()
+        label = f"{iso_year}-W{iso_week:02d}"
+        items = bucket.get(monday)
+        if items:
+            # 2026-04-26 ε bug fix: use views_effective (7d || latest harvest D+N fallback)
+            # 原本只看 views_7d → 本週新 spore 沒到 D+7 都顯示 0。views_effective 兼容兩者。
+            views = [i.get("views_effective") for i in items if i.get("views_effective")]
+            out.append({
+                "week": label,
+                "published": len(items),
+                "avgViews": round(sum(views) / len(views)) if views else 0,
+            })
+        else:
+            out.append({"week": label, "published": 0, "avgViews": 0, "noData": True})
+        monday += timedelta(weeks=1)
     return out
 
 

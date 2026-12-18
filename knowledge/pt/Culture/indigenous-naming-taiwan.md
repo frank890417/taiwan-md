@@ -1,17 +1,17 @@
 ---
-title: 'Nomes dos Povos Indígenas: do nome de parentesco aos termos "Dou" e "Feng", como os nomes registram relações'
-description: 'Os nomes indígenas não consistem apenas em nomes individuais, mas podem incluir nomes de parentesco, clãs, casas e fases da vida. Os sobrenomes chineses raros dos Saisiyat, como "Dou" e "Feng", preservam pistas do encontro entre nomes de clãs, registros históricos e memórias familiares.'
+title: 'Nomes dos povos indígenas: dos nomes pessoais a "Feijão" "Vento", como os nomes escrevem relações'
+description: 'O "Guia para a Adoção de Nomes Tradicionais dos Povos Indígenas de Taiwan", publicado em 2025, resume os sistemas tradicionais de nomes das 16 etnias em cinco estruturas. Os raros sobrenomes chineses dos Saisiyat como "Feijão", "Vento", "Sol" e "Seda" preservam a história dos nomes de clã entrando no registro civil de estilo chinês; um estudo de 2019 baseado em dados de registro civil de 2013 mostra, por exemplo, que baba:i corresponde a "Vento" com 905 pessoas, "Bordo" com 87, "Leste" com 23. Em 1940, os Saisiyat adotaram 97 sobrenomes japoneses durante o movimento de mudança de nomes da era japonesa; em maio de 2024, a revisão da "Lei de Nomes" foi aprovada, permitindo que os povos indígenas usem a escrita indígena para nomes em coluna separada.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Povos Indígenas',
-    'Nomes Tradicionais',
+    'Povos indígenas',
+    'Nomes tradicionais',
     'Saisiyat',
     'Clã',
-    'Nome da Casa',
-    'Cultura de Nomenclatura',
-    'Língua Indígena',
+    'Nomes de casa',
+    'Cultura de nomeação',
+    'Línguas indígenas',
     'Identidade',
   ]
 subcategory: '族群文化'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T18:15:03+08:00'
+translatedAt: '2026-12-18T17:36:21.330391+00:00'
 ---
 
 > **Resumo em 30 segundos:** As "Diretrizes para o Uso de Nomes Tradicionais dos Povos Indígenas de Taiwan", publicadas em 2025, resumem os sistemas de nomes tradicionais de 16 povos em cinco estruturas. A parte que segue o nome individual pode ser o nome do pai, da mãe, o nome do clã, o nome da casa ou um título que muda com o nascimento de filhos. Sobrenomes chineses raros dos Saisiyat, como "Dou" (豆), "Feng" (風), "Ri" (日) e "Si" (絲), preservam a história de como os nomes dos clãs entraram nos registros civis de estilo chinês. Ao ler esses nomes, não tente separá-los imediatamente em "sobrenome + nome"; o mais importante é identificar a qual parentesco, casa ou relação tribal eles estão apontando. [^1]

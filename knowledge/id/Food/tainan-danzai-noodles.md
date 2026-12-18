@@ -1,17 +1,17 @@
 ---
-title: 'Danzai Noodles: Sebuah Mangkuk Mie untuk Melewati Musim Sepi, Bagaimana Ia Menjadi Keseharian Tainan'
-description: 'Pada 1895, Hong Yu-tou mengangkut penghidupannya di musim sepi menangkap ikan di atas pikulan; lebih dari seratus tahun kemudian, danzai noodles masih menggunakan sekecil-kecil mangkuk mie alkali, kaldu udang, dan daging bumbunya, mempertahankan ritme kehidupan pelabuhan, imigran, dan gerobak makanan ringan Tainan.'
+title: 'Mie Danzai: Semangkuk Mie untuk Melewati Musim Sepi, Bagaimana Cara Memasaknya Menjadi Hidangan Sehari-hari Tainan'
+description: 'Pada tahun 1895, Hong Yu-tou pada musim sepi menangkap ikan menggendong mie ke depan Kuil Shuihsien untuk berjualan; nama "Du Xiao Yue" justru bermakna musim sepi sebagai hari-hari yang bisa dilalui; pada 1969 Lian Jing-chu di "Kebudayaan Tainan" dalam "Sejarah Mie Danzai" mencatat asal-usul ini dengan kata "konon". Semangkuk mie kecil terbuat dari mie minyak, daging babi cincang, sup udang, dan daun ketumbar, awalnya adalah mata pencaharian di pinggir pelabuhan dan halaman kuil. Catatan pers resmi Pemerintah Kota Tainan tahun 2026 mencatat kreator dari Singapura di Mie Danzai Xiao Gongyuan menantang diri makan 30 mangkuk sekaligus; toko ini sudah berusia lebih dari 70 tahun.'
 date: 2026-08-18
 category: 'Food'
 tags:
   [
     'Makanan',
-    'Danzai Noodles',
+    'Mie Danzai',
     'Tainan',
-    'Makanan Ringan',
+    'Camilan',
     'Kuliner Imigran',
-    'Daging Bumbu',
-    'Kaldu Udang',
+    'Daging Babi Cincang',
+    'Sup Udang',
   ]
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'Semangkuk mi danzai di Du Hsiao Yueh (度小月), Tainan'
+imageAlt: 'Semangkuk Mie Danzai Du Xiao Yue di Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-09T19:34:15+08:00'
+translatedAt: '2026-12-18T20:26:54.769158+00:00'
 ---
 
 # Danzai Noodles: Sebuah Mangkuk Mie untuk Melewati Musim Sepi, Bagaimana Ia Menjadi Keseharian Tainan

@@ -1,6 +1,6 @@
 ---
-title: 'Hakka-Kultur und -Sprache'
-description: 'Eine Gruppe von Menschen marschierte 1988 mit einem Foto von Sun Yat-sen, das eine Maske trug, um das Recht auf ihre Muttersprache zu kämpfen – sie gewannen, doch die Sprache verschwindet weiter.'
+title: 'Hakka-Kultur und Sprache'
+description: 'Ein dreihundertjähriges Überlebensexperiment: 1988 gingen fast zehntausend Hakka mit Fotos von Sun Yat-sen, die Masken trugen, auf die Straße, um „unsere Muttersprache zurückzufordern“. Fünf Jahre später wurden die einschränkenden Bestimmungen für Dialekte im Rundfunk- und Fernsehgesetz gestrichen, und dreißig Jahre später wurde Hakka zur Nationalsprache erhoben. Eine Umfrage aus dem Jahr 2021 zeigt, dass von den 4,669 Millionen Menschen, die sich als Hakka identifizieren, nur noch 38,3 % Hakka sprechen, während das Hörverstehen bei Jugendlichen zwischen 13 und 18 Jahren zum ersten Mal seit 20 Jahren wieder ansteigt. Von der provisorischen Demokratie der Liudui-Region und dem „Hing-kiang“-Geist (Durchhaltevermögen), der sich von einer Beleidigung zu einem politischen Ehrenzeichen wandelte, bis hin zu Lin Sheng-xiang, der Hakka in Rockmusik für die Golden Melody Awards verwandelte – am Ende bleibt eine Frage, die niemand zu beantworten wagt: Ist eine Hakka-Kultur ohne ihre Sprache noch eine Hakka-Kultur?'
 date: 2026-03-24
 category: 'Culture'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Hakka',
     'Sprache',
     'Kultur',
-    'Hard-Neck-Geist',
+    'Hing-kiang-Geist',
     'Liudui',
-    '"Rückgabe meiner Muttersprache"-Bewegung',
+    'Bewegung zur Rückforderung der Muttersprache',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/客家文化與語言.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:b03d6ffbe269bd62'
 sourceBodyHash: 'sha256:b5324c6cea623600'
-translatedAt: '2026-09-25T01:48:24+08:00'
+translatedAt: '2026-12-18T19:19:50.276518+00:00'
 ---
 
 # Hakka-Kultur und -Sprache

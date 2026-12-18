@@ -1,9 +1,9 @@
 ---
-title: 'Bus 307: Masa Kecil yang Tidak Perlu Menggunakan Jalan Tol dan Menampung Banyak Orang'
-description: 'Pada tahun 1969, ada Bus Dayou 12 rute; kemudian menjadi 307 bolak-balik antara Songshan, Stasiun Taipei, Ximending, Zhonghe, dan Banqiao. Bus ini tidak menggunakan jalan tol, tetapi menghubungkan area komersial, sekolah, pasar sayur, dan perjalanan pulang sekolah. Dari tiket tiga zona ke dua zona, dari armada Dayou hingga armada bersama saat ini, pada tahun 2024 bus ini masih mengangkut 16,39 juta penumpang, menyimpan memori perkotaan lintas generasi di jalan darat. Artikel ini melacak sejarah rute, data operasional, dan pembaruan kendaraan.'
+title: 'Bus 307: Membawa Kenangan Masa Kecil Banyak Orang Tanpa Melewati Jalan Tol'
+description: 'Rute Dayou Jalur 12 pada tahun 1969 kemudian berkembang menjadi bus konsorsium 307 yang menghubungkan Songshan, Stasiun Taipei, Ximending, Zhonghe, dan Banqiao. Meskipun tidak melewati jalan tol, rute ini menghubungkan kawasan perkantoran, sekolah, pasar, dan perjalanan pulang sekolah; mulai dari sistem tiket tiga bagian hingga dua bagian, dari Dayou Bus hingga diambil alih oleh Taipei Bus dan Capital Bus pada tahun 2013. Pada tahun 2023, frekuensi pada jam sibuk sekitar 3 hingga 5 menit sekali, dengan lebih dari separuh dari 59 armada telah beralih ke tenaga listrik; pada tahun 2024, total penumpang mencapai sekitar 16,39 juta orang dengan pendapatan melebihi NT$380 juta, sekaligus meninggalkan memori kota bagi berbagai generasi di jalanan.'
 date: 2026-08-21
 category: 'Lifestyle'
-tags: ['Bus', 'Taipei', 'New Taipei', 'Masa Kecil', 'Transportasi Perkotaan']
+tags: ['bus', 'Taipei', 'New Taipei', 'masa kecil', 'transportasi kota']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-28T23:02:14.446635+00:00'
+translatedAt: '2026-12-18T17:38:48.601947+00:00'
 ---
 
 ![Citibusa Kota Bus Taipei City Bus 027-U5 yang Beroperasi di Rute 307 pada Tahun 2013](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

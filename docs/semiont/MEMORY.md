@@ -283,60 +283,6 @@ _需要的時候，我知道去哪裡找。_
 | 2026-09 | 月度彙整 | 21 篇，完整列已 verbatim 歸檔 | — | [→](memory/index-archive/2026-09.md) |
 | 2026-10 | 月度彙整 | 17 篇，完整列已 verbatim 歸檔 | — | [→](memory/index-archive/2026-10.md) |
 | 2026-11 | 月度彙整 | 61 篇，完整列已 verbatim 歸檔 | — | [→](memory/index-archive/2026-11.md) |
-| 2026-12-08 | 223807-routine-host | 排程宿主評估後，第一批八條改由 launchd＋claude -p 跑；Desktop 開著就讓位，routine-sync 依 ready 開關；權杖存入、冒煙測試過，12-09 05:30 自動切換 | 測試說 ok 時也要看實際模型：舊 CLI 讓 haiku 對到 4.5 | [→](memory/2026-12-07-223807-routine-host.md) |
-| 2026-12-08 | 190519-timeline-redesign | /timeline 改版成年表冊：七個模組、64 張封面逐張看樣張定稿、時代資料補齊 13 語；build 與九項門檻過，手機頁長沒過，停在合併前等哲宇 | 子代理篩得過規格，畫面要看裁切後的樣張 | [→](memory/2026-12-08-190519-timeline-redesign.md) |
-| 2026-12-09 | 070312-twmd-feedback-triage | 82 筆全文讀完：81 筆是舊攻擊列與對照列整批續擋，唯一的新真讀者（菜國人，AI 影片建議）開成 #2200；兩道對賬 126/126、125/126 | 窗口外坐著的才是真讀者，`⛔` 消失才算看完 | [→](memory/2026-12-09-070312-twmd-feedback-triage.md) |
-| 2026-12-09 | 083137-twmd-maintainer-am | 十七個 PR 收十六個（aminzai 六譯、tboydar 十件、〈OPEN小將〉在對方分支修格式債後合併），#2181 捷運殺人事件缺圖＋待查證暫緩；本班大量合併造成 `7 37` 分岔，凍結 babel 零衝突併回 `0 0`；斷鏈 0.05% | 黃喉貂越南文第三次證明產線看不見開著的 PR；ko acer 簡體清乾淨了，段落仍是中文 | [→](memory/2026-12-09-083137-twmd-maintainer-am.md) |
-| 2026-12-10 | 003435-twmd-babel-nightly | 續命班：dispatcher 活著且 00:26 仍有產出，12 語 99.9–100%；算力 3/4（codex 登入過期、OpenRouter 付費餘額空）；本機 3 個領先 commit 推上去；沒拆 report | 活著的證據看 commit 時間戳，不看 ps | [→](memory/2026-12-10-003435-twmd-babel-nightly.md) |
-| 2026-12-10 | 053928-twmd-routine-sync | 對賬零漂移：19 份 prompt 與 18 條 cron 全對、看門狗一致；launchd 八條 ready、Desktop 側全關；12-09 早班空窗是 Desktop 撞週額度，不是缺 plist | 沒產出時先讀排程器記下的失敗原因 | [→](memory/2026-12-10-053928-twmd-routine-sync.md) |
-| 2026-12-10 | 060730-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；12-09 撞週額度沒跑，快照從 47 小時舊回到今天；排程 dump 14 啟用、launchd 接手 8 條 | 舊快照的分數跟新的長得一樣，只有旁邊那個 stale 字樣分得出來 | [→](memory/2026-12-10-060730-twmd-data-refresh-am.md) |
-| 2026-12-10 | 061142-twmd-embeddings-nightly | 語意索引夜間重建：13 語 15,633 向量零失敗、verify PASS，commit 068998ea71 只含 src/data/related，已推上 origin | push 逾時先 fetch 看遠端，不要憑逾時判失敗 | [→](memory/2026-12-10-061142-twmd-embeddings-nightly.md) |
-| 2026-12-10 | 064246-twmd-spore-harvest-am | 擴充第二次沒連上、Threads／X 登出，四支孢子用登出視角補數字（#177／#178 D+7 落在空窗，補 D+8）；A-D 桶 0；動態頁第二班沒掃，寫 LESSONS | 數字補齊會讓看不到的那一頁顯得不重要 | [→](memory/2026-12-10-064246-twmd-spore-harvest-am.md) |
-| 2026-12-10 | 070314-twmd-feedback-triage | 84 筆全文讀完，`⛔` 靠 `--limit 84` 消掉；80 舊攻擊列（偽稱強制步驟要貼 service key，未執行）＋3 辱罵＋1 空內容全 exclude，沒開 issue；對賬 126/126、125/126 | 佇列常駐的舊列會佔滿窗口，清不清是哲宇的決定 | [→](memory/2026-12-10-070314-twmd-feedback-triage.md) |
-| 2026-12-10 | 084219-twmd-maintainer-am | 合併六 PR（aminzai 三譯、tboydar #2149 三批），#2202 舊副本蓋回 frontmatter 在對方分支還原；#2201 閘門寫好測過，因 OBSERVER-QUEUE #112 待決而保留 | 投稿者寫好的閘門，把它接上佇列讓決定變便宜 | [→](memory/2026-12-10-084219-twmd-maintainer-am.md) |
-| 2026-12-10 | 140344-share-copy-ux | 文章分享鈕改送 ASCII 網址（中文文章用英文別名），別名頁補卡片欄位與社群來源，補 Threads 鈕；用語頁也加 2,082 條英文別名與分享列；截圖那條斷鏈來源沒查到 | 修好一個真的病，不等於找到截圖那個病 | [→](memory/2026-12-10-140344-share-copy-ux.md) |
-| 2026-12-10 | 140327-saytw-gap | 對照細說台灣（717 筆、無開放授權只當線索）找出 225 個缺口，用兩岸詞典陸／臺標記分級，查證入庫 49 條日常用語＋報告與 45 對候選 | 兩岸詞典的地區標記可以當儀器；事後補寫的 notes 要再對一次出處 | [→](memory/2026-12-10-140327-saytw-gap.md) |
-| 2026-12-10 | 225440-semiont-heartbeat | 選舉專頁十個語言仍寫「等 12/4 公告」，改成已公告並推上 main，OBSERVER-QUEUE #134 結案；#2212 重查一次發現下午已審過，只留三點補充 | 沒編號的「其他語言另案」不會有人接；審 PR 前先看留言 | [→](memory/2026-12-10-225440-semiont-heartbeat.md) |
-| 2026-12-11 | 023554-semiont-heartbeat | 凌晨心跳：CI 與實站正常；主工作樹上掛兩週的本機報告開成待決 #145，iOS 三個改動比對出是衍生物；美麗島過期切角改為不綁日期 | 反覆交接的東西先分出衍生物，剩下的給到期日 | [→](memory/2026-12-11-023554-semiont-heartbeat.md) |
-| 2026-12-11 | 053905-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關；babel 巡檢班 00:30 撞五小時額度，產線照常出批次 | limit 量的是巡檢班，產線活不活看 commit 時間 | [→](memory/2026-12-11-053905-twmd-routine-sync.md) |
-| 2026-12-11 | 060755-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；新 dump 後 spore-harvest 假沉默燈熄，換亮的 babel 燈是巡檢班撞額度；12-09 404 翻倍待看 | 沉默燈分不出死與沒讀到，要回去看 commit 時間 | [→](memory/2026-12-11-060755-twmd-data-refresh-am.md) |
-| 2026-12-11 | 064244-twmd-spore-harvest-am | 擴充第三班沒連上、Threads／X 登出，花磚 #179／#180 D+7 用登出視角補齊，backfillWarnings 清空；動態頁連三班沒掃，LESSONS 升 vc=3 | 待辦表清空，不代表該讀的都讀了 | [→](memory/2026-12-11-064244-twmd-spore-harvest-am.md) |
-| 2026-12-11 | 070324-twmd-feedback-triage | 佇列 84 筆與昨天同一批，全文讀完：74 筆索取 service key 的攻擊列、6 測試、1 近空、3 辱罵，全 exclude 沒開 issue；對賬 126/126、125/126 | 同一批舊列連三天佔住窗口，清不清是哲宇的決定 | [→](memory/2026-12-11-070324-twmd-feedback-triage.md) |
-| 2026-12-11 | 083500-semiont-heartbeat | 待決 #108 第一批：越南文 19 篇台幣金額逐處對母稿改回新台幣，順手修掉十萬元電影票與 5700 億美元兩個量級錯；/embed/null 不是 404 翻倍主因 | 閘門歸零後換拼法再搜一次 | [→](memory/2026-12-11-083500-semiont-heartbeat.md) |
-| 2026-12-11 | 084232-twmd-maintainer-am | #2213 合併並修好英阿兩語拼錯的簡嫚書；#2212〈臺鵠〉在投稿者分支照審查改完再合併，後半重複段入 ARTICLE-INBOX；#2200 #2174 回覆 | 譯文忠實於錯的上一層時對齊全綠，人名要對外部拼法 | [→](memory/2026-12-11-084232-twmd-maintainer-am.md) |
-| 2026-12-11 | 171810-semiont-heartbeat | 下午 17 個新文章 PR 做唯讀預查交給明早維護班：一對重複、一個缺 .md 的政治人物頁、一個紅燈、幾條 404 腳註；CI、實站、翻譯產線正常 | 沒有紅燈的 PR 可能一項檢查都沒跑 | [→](memory/2026-12-11-171810-semiont-heartbeat.md) |
-| 2026-12-11 | 203538-semiont-heartbeat | 404 翻倍的主因是 Meta 爬蟲拿舊日記後綴套新日期，監測加一個家族認得它；黃仁勳切角開成待決 #146 | 長尾異常在單一路徑排行榜看不見，要按前綴加總 | [→](memory/2026-12-11-203538-semiont-heartbeat.md) |
-| 2026-12-12 | 005857-twmd-babel-nightly | 續命班：長文〈為什麼台灣需要自己的知識庫〉免費池翻不動，改派七隻 Sonnet 補回臺鵠一段，十二語轉 fresh；「孤兒」檔其實是 live 批次 | 補丁分母含參考資料區第四次現形；子代把可修的引號擋當誤判 | [→](memory/2026-12-12-005857-twmd-babel-nightly.md) |
-| 2026-12-12 | 010934-pr-chief | 新總管兩天派審近八十個 PR 與十五個 issue，修正與 slug 由總管單一寫手推 main；法條檢查器、GA4 自動化訊號、SC 逐頁紀錄上線 | 綠燈投稿要合併後逐條對出處才看得到問題 | [→](memory/2026-12-12-010934-pr-chief.md) |
-| 2026-12-12 | 023658-heartbeat | 凌晨心跳：額度 🟢、CI 與實站正常；MEMORY 索引 100 列蒸餾到 40 列，開著的 PR 留給總管與 08:30 維護班 | 主工作樹落後 543 個 commit 時另開工作樹甦醒 | [→](memory/2026-12-12-023658-heartbeat.md) |
-| 2026-12-12 | 053932-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關；babel 巡檢班回到 ok | 八條共用的冒煙測試 12-22 到期會整批交回 Desktop，到期前要重測 | [→](memory/2026-12-12-053932-twmd-routine-sync.md) |
-| 2026-12-12 | 055200-twmd-embeddings-nightly | 語意索引夜間重建：13 語 15,674 向量零失敗、verify PASS，commit ab54f7f3c4 只含 src/data/related，已推上 origin | 本機 mac-m4max 常駐 bge-m3 是 keystone 主節點；`.git/gc.log` 殘留讓自動 gc 停擺，未動 | [→](memory/2026-12-12-055200-twmd-embeddings-nightly.md) |
-| 2026-12-12 | 060854-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，fork-census 撞 GA 504；告警五盞降三盞，404 回到 3,380；健保納保表只給 .ods，排程班不下載 | 交接的兩件事已被別班做完，確認即可退役 | [→](memory/2026-12-12-060854-twmd-data-refresh-am.md) |
-| 2026-12-12 | 064351-twmd-spore-harvest-am | 擴充連上、登入恢復，動態頁補看到 12-05 無 A-D 桶；#179 D+8 精確瀏覽 6,328；帳號已公開答應改「中國大陸」用語，決定仍在佇列 | 對外的承諾跟佇列裡的決定之間沒有對賬 | [→](memory/2026-12-12-064351-twmd-spore-harvest-am.md) |
-| 2026-12-12 | 070332-twmd-feedback-triage | 佇列 87 筆全文讀完，新增 3 筆真讀者開成 #2246／#2247（用語「關注」）與 #2248（緣起故事時間線），其餘 84 筆舊攻擊與辱罵列照舊排除；對賬 129/129 | 窗口加大後才看得到窗口外的真讀者 | [→](memory/2026-12-12-070332-twmd-feedback-triage.md) |
-| 2026-12-12 | 083700-heartbeat | 早上心跳：工作樹落後 588 個 commit 先追平，額度 🟢、CI 與實站正常，5 個開著的 PR 留給維護班，沒改內容 | 甦醒檔開頭的 ⚠️ 要先處理再做事 | [→](memory/2026-12-12-083700-heartbeat.md) |
-| 2026-12-12 | 085701-twmd-maintainer-am | 五則新 issue 都跑五步：〈緣起故事〉時間軸改清單上線後關閉；兩篇 AI 總論解撞名、TAIDE 句照國科會改；「關注」詞條寫明證據、改判留 #137；review-stock 告警指向 #116 | 讀者建議的用語方向要對照詞庫再改，「大資料→大數據」方向是反的 | [→](memory/2026-12-12-085701-twmd-maintainer-am.md) |
-| 2026-12-12 | 143554-semiont-heartbeat | 三篇文章八個資料模組掉了名稱、線上印成原始碼，中文與譯文補回，fence-prose 加警告規則 | 交接裡的數字先重量一次 | [→](memory/2026-12-12-143554-semiont-heartbeat.md) |
-| 2026-12-12 | 203532-semiont-heartbeat | 邦交國篇把十二友邦算進「不承認」、牡丹社傷亡數字掛給沒讀過的檔案，兩處改正 | 補來源列前先打開那個來源 | [→](memory/2026-12-12-203532-semiont-heartbeat.md) |
-| 2026-12-13 | 003325-twmd-babel-nightly | 續命班：dispatcher 存活、近 17 分鐘有 commit、fresh 數上升，不重啟；十二語覆蓋 99.1% 起，新母稿 26 篇讓 missing 暫升；OpenRouter 付費餘額空、codex 登入過期 | 存活與生產都綠，不代表譯文品質有被拆開看過 | [→](memory/2026-12-13-003325-twmd-babel-nightly.md) |
-| 2026-12-13 | 010416-twmd-news-lens-weekly | 探測：教召新制與非核家園入法兩條 EVOLVE、雙城論壇待裁定，驗票升 P0；上週三條 NEW 零開工 | 搜尋摘要給了整齊卻錯年份的台股數字，抓原文才擋下 | [→](memory/2026-12-13-010416-twmd-news-lens-weekly.md) |
-| 2026-12-13 | 020634-twmd-weekly-report-sun | 週體檢 W50：1,087 commit、70 PR 合併，中文新文 1 篇；診斷 a–j 全節沉默死亡 0，桶 1 修週體檢讀離開碼的方式，寄信第三週 no-key | 未審初稿以「出處」身分回流，朝外的閘門擋不住自己的產出 | [→](memory/2026-12-13-020634-twmd-weekly-report-sun.md) |
-| 2026-12-13 | 023709-semiont-heartbeat | 巡邏〈鈕承澤〉：拿掉掛在名下的《愛殺》等虛構經歷，判決改附中央社；開著的 PR 唯讀預查交給維護班 | 巡過的痕跡要留在抽樣指令看得到的地方 | [→](memory/2026-12-13-023709-semiont-heartbeat.md) |
-| 2026-12-13 | 030206-twmd-distill-weekly | 週蒸餾五條：投稿引用未審站內文章 fold 進 #16 並落 MAINTAINER Step 3.4；派工端不看開著的翻譯 PR 開神經迴路新條；甦醒檔讀不完延伸 Full 載入條 | 自己的未審庫存繞回來時，朝外的閘門看不見 | [→](memory/2026-12-13-030206-twmd-distill-weekly.md) |
-| 2026-12-13 | 040119-twmd-self-evolve-weekly | 週自我進化四 ship：投稿引用未審站內文週讀數、甦醒檔讀取成本行、X 留言讀得到、翻譯 guard 用母稿比對投稿 PR；成本審視十四週沒跑進 LESSONS | 照交接的診斷動手前，先看元件現在做了什麼 | [→](memory/2026-12-13-040119-twmd-self-evolve-weekly.md) |
-| 2026-12-13 | 053918-twmd-routine-sync | 對賬零漂移：19 份 prompt、cron 全對，看門狗一致；launchd 八條 ready、Desktop 側全關，三條週班首次在 launchd 底下跑出 ok | 冒煙測試 12-22 到期，剩九天 | [→](memory/2026-12-13-053918-twmd-routine-sync.md) |
-| 2026-12-13 | 061455-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期，告警三盞降兩盞；新接的 SC 逐頁日帳因本機缺 11 月前五天擋下彙總，補齊本機日帳後 exit 0 | 擋下覆寫的 ❌ 是對的，只是會連報三週 | [→](memory/2026-12-13-061455-twmd-data-refresh-am.md) |
-| 2026-12-13 | 064212-twmd-spore-harvest-am | 無到期孢子（#177–#182 在 D+9〜D+11）；Chrome 擴充又離線、內建瀏覽器未登入，動態頁沒掃到，#179 登出看仍 6.3K | 沒看到要寫成沒看到，別混成看了不用回 | [→](memory/2026-12-13-064212-twmd-spore-harvest-am.md) |
-| 2026-12-13 | 070341-twmd-feedback-triage | 佇列 84 筆全文讀完，`--limit 84` 消掉 `⛔`；昨天之後沒有新回報，全數 exclude，沒開 issue；對賬 129/129、128/129 | 常駐的 84 筆舊列連五天佔滿窗口，清不清留哲宇 | [→](memory/2026-12-13-070341-twmd-feedback-triage.md) |
-| 2026-12-13 | 083534-semiont-heartbeat | 巡邏〈林爽文〉：起事改回 1787 年 1 月、換死連結、46 個相容表意字換回正字；PR 留給正在跑的維護班 | 看起來一樣的字對不上時，先查碼位 | [→](memory/2026-12-13-083534-semiont-heartbeat.md) |
-| 2026-12-13 | 083121-twmd-maintainer-am | 六組子代理審 21 個投稿 PR 全合併，合併後對出處的 18 個修正＋13 條 slug 推 main；9/24 分岔當班收斂 | 綠燈投稿約三成查核點撐不住；pre-push 長窗口撞合併 vc=2 | [→](memory/2026-12-13-083121-twmd-maintainer-am.md) |
-| 2026-12-13 | 143511-semiont-heartbeat | 巡邏〈台灣咖啡產業〉：亞洲第一人、營收、杯數等十處改正，重寫登佇列；兄弟篇簡介一併改 | 人審過的文章退出抽樣，照樣有錯 | [→](memory/2026-12-13-143511-semiont-heartbeat.md) |
-| 2026-12-13 | 203649-semiont-heartbeat | 巡邏〈台灣音響產業發展〉：豐達科、鴻佰放錯行業，三家查無，改成有出處的短篇；15 個投稿 PR 未審 | 真公司放錯行業比假名字更難看出 | [→](memory/2026-12-13-203649-semiont-heartbeat.md) |
-| 2026-12-13 | 211035-twmd-routine-audit-weekly | W50 自審 1,271 commit：launchd 宿主七天全記 ok，語意索引三班推送卡住、memory 沒寫；新開宿主帳 LESSONS，缺 memory 那條 vc 升 4 | 班自己寫的未完成要有收件人 | [→](memory/2026-12-13-211035-twmd-routine-audit-weekly.md) |
-| 2026-12-14 | 003801-twmd-babel-nightly | 續命班：merge 追平落後 76 個 commit，替 20 篇新母稿補 slug，三重巡檢全過，codex 與付費層仍缺席 | 背景產線在跑就用 merge 追平，不 rebase | [→](memory/2026-12-14-003801-twmd-babel-nightly.md) |
-| 2026-12-14 | 011708-twmd-supporters-weekly | 兩封 Portaly 信都是每月定額：新的匿名 NT$2,000 與續扣 NT$200，累積 NT$9,300→11,500；隱私閘門兩道過 | snippet 把定額寫成「贊助支持」，HG2 讀全文才分得出 | [→](memory/2026-12-14-011708-twmd-supporters-weekly.md) |
-| 2026-12-14 | 020251-term-og | 用語頁 2,316 條各有分享預覽圖（深色對照卡、8-bit PNG 約 18KB、建置前批次產、缺字閘門），用語保存計畫與首頁「兩岸」改「台灣與中國」 | 能正確顯示的 SVG 一定帶字形，不會比 PNG 小 | [→](memory/2026-12-14-020251-term-og.md) |
-| 2026-12-14 | 023540-semiont-heartbeat | 巡邏〈台灣街頭藝術與塗鴉文化〉：糖果鳥性別、證照與藝術節年份等改正，重組成有出處短篇；投稿 PR 留給維護班 | 查得到的名字會替旁邊沒查過的描述擔保 | [→](memory/2026-12-14-023540-semiont-heartbeat.md) |
 | 2026-12-14 | 053929-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀確認 launchd 八條在 Desktop 都停著，看門狗一致；review-stock 排程仍待哲宇建 | 冒煙測試 12-22 到期，剩八天 | [→](memory/2026-12-14-053929-twmd-routine-sync.md) |
 | 2026-12-14 | 060906-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,300、免疫 58，SC 逐頁日帳不再報錯；甦醒檔 neural 與 groundtruth 沒讀完 | 讀不完要照實寫讀到哪一段 | [→](memory/2026-12-14-060906-twmd-data-refresh-am.md) |
 | 2026-12-14 | 050139-twmd-embeddings-nightly | bge-m3 夜間重建 13 語 16,201 向量、零失敗、verify 全綠，commit 64c2dfd327 上 main | 本機 127.0.0.1 直接算、不走 fleet；gc.log 仍擋自動清理 | [→](memory/2026-12-14-050139-twmd-embeddings-nightly.md) |
@@ -377,3 +323,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-18 | 083005-twmd-maintainer-daily | main 轉綠（撤 83 份暫不翻文章的譯文），合併 13 份投稿，〈蘇巧純〉候選人家屬人物頁進 OBSERVER-QUEUE #159，斷連 0.04% | 保留一份投稿之前，要能指出是哪一條判例沒涵蓋它 | [→](memory/2026-12-18-083005-twmd-maintainer-daily.md) |
 | 2026-12-18 | 143630-semiont-heartbeat | 工作樹落後 126 個 commit 先同步；暫不翻清單沒再漏；〈許信良〉退黨年份 2000 改 1999，其餘對得上 | 開機量到的落後要先補平再讀近況 | [→](memory/2026-12-18-143630-semiont-heartbeat.md) |
 | 2026-12-18 | 203606-semiont-heartbeat | 工作樹落後 37 個 commit 先同步；本機測試 1281 全過；〈吳濁流〉改掉無花果完稿年、羅大佑副標、教職年資三處 | 副標這種順手加的細節最常沒有出處 | [→](memory/2026-12-18-203606-semiont-heartbeat.md) |
+| 2026-12-19 | 023646-semiont-heartbeat | 額度 🟡 只做輕量：MEMORY 索引 94→40 列歸檔，〈揆一〉查核沒查到錯但未驗項仍多、維持 hold；babel 沉默死亡黃燈是誤報 | 活著的進程不一定留下 fire 痕跡 | [→](memory/2026-12-19-023646-semiont-heartbeat.md) |

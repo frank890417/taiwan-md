@@ -1,9 +1,9 @@
 ---
-title: 'PIXNET: Bagaimana Sebuah Platform Melestarikan Kehidupan Sehari-hari Orang Taiwan sebagai Memori Kolektif'
-description: 'Dari album kampus NCTU hingga platform konten kehidupan Taiwan, bagaimana PIXNET secara berkelanjutan bernegosiasi di antara kebebasan kreator, komersialisasi, tata kelola komunitas, dan pelestarian memori digital?'
+title: 'PIXNET: Bagaimana Sebuah Platform Menyimpan Kehidupan Sehari-hari Orang Taiwan Menjadi Kenangan Publik'
+description: "Pada tahun 2003, PIXNET bermula dari kebutuhan berbagi foto di kampus Universitas Chiao Tong, pada 2004 menambahkan fitur blog, dan pada 2006 menjadi independen; pada 2013, 'Taipei Times' melaporkan bahwa ia adalah situs web kelima paling banyak dikunjungi di Taiwan, saat itu platform telah mengumpulkan sekitar 190 juta artikel dan 230 juta foto. Pada 2012 meluncurkan program berbagi pendapatan iklan, pada 2018 beralih ke komunitas minat; pada 2024 mengakhiri layanan artikel tipe baru, pada akhir 2025 pembangunan ulang sistem dan migrasi ke cloud menyebabkan gangguan fungsional, bagaimana menyimpan artikel, gambar, dan tautan menjadi masalah paling sulit yang dihadapi platform."
 date: 2026-08-13
 category: 'Culture'
-tags: ['PIXNET', 'PIXNET', 'blog', 'budaya daring', 'memori digital']
+tags: ['PIXNET', 'PIXNET', 'blog', 'budaya internet', 'memori digital']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-19T01:37:24+08:00'
+translatedAt: '2026-12-18T17:44:25.306194+00:00'
 ---
 
 # PIXNET: Bagaimana Sebuah Platform Melestarikan Kehidupan Sehari-hari Orang Taiwan sebagai Memori Kolektif

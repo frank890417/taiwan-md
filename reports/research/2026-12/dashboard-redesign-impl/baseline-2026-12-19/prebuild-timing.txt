@@ -1,0 +1,1 @@
+prebuild:dashboard 基線 2026-12-19 00:50 於 origin/main de90517d8a：real 130.0s（user 157.0s sys 9.6s，128% cpu）。機器：本機 macOS。

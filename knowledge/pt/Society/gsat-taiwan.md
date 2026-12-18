@@ -1,13 +1,13 @@
 ---
-title: 'Exame de Capacidade Escolar: uma prova de apenas três dias que condensa três anos de ensino médio numa única tabela de notas'
-description: 'Do Exame Unificado de 1954 ao Exame de Capacidade Escolar de 1994 e aos atuais Testes de Áreas Específicas, compreenda como o sistema de admissão universitária de Taiwan se ajustou entre um padrão único e a seleção diversificada de talentos, e esclareça as diferentes rotas do Exame de Capacidade Escolar, dos Testes de Áreas Específicas e da reavaliação.'
+title: 'Exame de Habilidades Escolares: um exame que dura apenas três dias, mas condensa três anos do ensino médio em uma única tabela de notas'
+description: 'O Exame de Capacidade de Aprendizagem Escolar foi realizado pela primeira vez em 1994. No ano letivo de 115 (2026), 121.535 pessoas se inscreveram, distribuídas em 35 áreas de exame, 93 subáreas e 3.536 locais de prova; o exame foi realizado de 17 a 19 de janeiro de 2026, abrangendo seis disciplinas em um total de sete sessões. O Exame Unificado de Admissão Universitária de Taiwan começou em 1954, e a partir de 2002 foi substituído em sua estrutura geral pelo Programa de Admissão Múltipla nas Universidades; a partir de 2018 (ano 107), o Teste de Redação em Chinês passou a ser aplicado em sessão separada. Os resultados do Exame de Habilidades Escolares são divulgados em 25 de fevereiro, enquanto o Exame por Disciplinas ocorre nos dias 11 e 12 de julho de 2026, abrangendo oito disciplinas, e a Recomendação Estrela, a Admissão por Candidatura e a Admissão por Distribuição utilizam as notas do Exame de Habilidades Escolares como base importante.'
 date: 2026-08-15
 category: 'Society'
 subcategory: '教育'
 tags:
   [
-    'Exame de Capacidade Escolar',
-    'Testes de Áreas Específicas',
+    'Exame de Habilidades Escolares',
+    'Exame por Disciplinas',
     'Exame Unificado de Admissão Universitária',
     'Admissão Universitária',
     'Educação',
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Society/學測.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:62d8e0ab4e0fd9d1'
 sourceBodyHash: 'sha256:52e4b8f287c1b0bb'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-18T17:32:11.227322+00:00'
 ---
 
 Em 1994, o Exame de Capacidade Escolar foi realizado pela primeira vez. No ano letivo 115 (2026), o número de inscritos foi de 121.535 pessoas, distribuídas em 35 áreas de exame, 93 subáreas e 3.536 salas de prova.[^1] Esta prova dura apenas três dias, mas move simultaneamente a Recomendação Estrela, a Admissão por Candidatura e a Admissão por Distribuição.[^2]

@@ -1,14 +1,14 @@
 ---
-title: 'La culture culinaire chinoise de Taïwan (Hakka)'
-description: 'La riche et variée culture culinaire Hakka de Taïwan, des arômes subtilement parfumés du thé battu aux paysages bucoliques des pains aux rhizomas sauvages, témoignant de la sagesse de vie pratique et économe de la communauté Hakka.'
+title: 'Culture culinaire Hakka'
+description: "La cuisine Hakka répond aux exigences du travail agricole par des saveurs « salées, riches et parfumées ». Des thés broyés (Lei Cha) et les zongzi à la fleur de gingembre sauvage aux plats de sauté Hakka, en passant par les légumes fermentés (Fu Cai) et le chou séché (Meigan Cai), elle témoigne d'une sagesse de conservation utilisant les ressources locales de manière optimale. L'origine du Lei Cha pourrait remonter à l'immigration des habitants d'Hépo dans le Guangdong après la guerre ; la première boutique spécialisée de Lei Cha à Taïwan n'a ouvert qu'en mars 1999 dans la vieille rue de Beipu. À Neiwan, les zongzi à la fleur de gingembre sauvage utilisent la racine séchée et réduite en poudre pour remplacer le glutamate, un fait médiatisé en 2009. Une même plante de moutarde peut être transformée en légumes salés, en Fu Cai ou en Meigan Cai selon son degré de séchage et la quantité de sel utilisée."
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Cuisine',
+    'Gastronomie',
     'Hakka',
-    'Thé battu',
-    'Pains aux rhizomas sauvages',
+    'Lei Cha',
+    'Zongzi à la fleur de gingembre sauvage',
     'Cuisine traditionnelle',
     'Culture ethnique',
   ]
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Expérience du thé battu Hakka au village folklorique de Meinong'
+imageAlt: 'Expérience de préparation du thé Hakka Lei Cha au village folklorique de Meinong'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:02+08:00'
+translatedAt: '2026-12-18T17:43:57.414935+00:00'
 ---
 
 # La culture culinaire Hakka de Taïwan

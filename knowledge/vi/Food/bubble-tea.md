@@ -1,16 +1,16 @@
 ---
-title: 'Trà trân châu: Hành trình chinh phục thế giới từ một cuộc họp nhân viên'
-description: 'Cuộc họp nhân viên tại Đài Trung năm 1987, một hành động vô tình đã khiến thức uống này chinh phục toàn cầu. Tranh cãi về nguồn gốc trà trân châu, chính trị văn hóa và cuộc tranh luận về sức khỏe của một ly đồ uống chứa 500 calo.'
+title: 'Trà sữa trân châu'
+description: 'Năm 1987, Lâm Tú Huệ, quản lý cửa hàng Chun Shui Tang tại Đài Trung, đã cho trân châu vào trà sữa Assam, tạo nên nguồn gốc gần như huyền thoại của trà sữa trân châu; trong khi đó, Đồ Tông Hòa, người sáng lập Hanlin Tea House tại Đài Nam, lại tuyên bố mình là người phát minh trước vào năm 1986. Hai bên đã kiện tụng nhau hơn mười năm, cho đến năm 2019, tòa án phán quyết trà sữa trân châu không phải là sản phẩm độc quyền và bất kỳ ai cũng có thể pha chế. Tính đến tháng 4 năm 2022, số lượng cửa hàng đồ uống tại Đài Loan đạt 26.000 cửa hàng, tăng trưởng 67,6% trong mười năm; vào năm 2024, quy mô thị trường trà sữa trân châu toàn cầu đạt khoảng 3,5 tỷ USD, tương đương khoảng NT$ 112 tỷ, dự kiến sẽ tăng lên mức 6 đến 7 tỷ USD vào năm 2034.'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
-    'ẩm thực',
-    'trà trân châu',
-    'trà sữa',
-    'toàn cầu hóa',
-    'mềm lực',
-    'ngoại giao văn hóa',
+    'Ẩm thực',
+    'Trà sữa trân châu',
+    'Đồ uống pha chế',
+    'Toàn cầu hóa',
+    'Sức mạnh mềm',
+    'Ngoại giao văn hóa',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: 'Ảnh cận cảnh trà trân châu kinh điển'
+imageAlt: 'Cận cảnh ly trà sữa trân châu kinh điển'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-23T02:56:16+08:00'
+translatedAt: '2026-12-18T20:27:52.707699+00:00'
 ---
 
 # Trà trân châu

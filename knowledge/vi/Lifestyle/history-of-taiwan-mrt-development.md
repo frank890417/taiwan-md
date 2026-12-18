@@ -1,21 +1,21 @@
 ---
-title: 'Lịch sử phát triển hệ thống tàu điện ngầm Đài Loan: Một luận thuyết tiến hóa đô thị được viết bằng máu và tiền bạc'
-description: '209 tấn dầm thép rơi xuống cướp đi 4 sinh mạng, đòi bồi thường 1.64 tỷ NTD; ngay cả tuyến MRT có lượng hành khách cao nhất ở Đài Bắc cũng không đủ tiền vận hành từ doanh thu vé—bản giá thực sự đằng sau hệ thống tàu điện ngầm toàn đảo'
+title: 'Lịch sử phát triển MRT Đài Loan: Một thuyết tiến hóa đô thị viết bằng máu và tiền'
+description: 'Hệ thống tàu điện ngầm (MRT) tại các đô thị Đài Loan là một thuyết tiến hóa được viết nên bởi máu và tiền: Trước khi tuyến Wuzhou thông xe vào năm 1996, đã có hai vụ hỏa hoạn tàu; tập đoàn Matra của Pháp theo đuổi kiện tụng kéo dài hơn 12 năm, khiến chính quyền thành phố Đài Bắc thua kiện và phải bồi thường NT$1.64 tỷ vào năm 2005; năm 2015, dầm thép nặng 209 tấn của tuyến Green Line tại Đài Trung rơi xuống trong giờ cao điểm, cướp đi sinh mạng của 4 người. Ngay cả hệ thống MRT Đài Bắc có lượng vận tải cao nhất, với doanh thu từ máy bán vé là NT$16.74 tỷ vào năm 2019 cũng không đủ bù đắp chi phí vận hành lên tới NT$18 tỷ, buộc phải dựa vào lợi nhuận từ quảng cáo và cho thuê mặt bằng. Toàn Đài Loan đã thông xe các tuyến với tổng vốn đầu tư hơn NT$1 nghìn tỷ, hiện còn hơn 20 tuyến đang trong quá trình xây dựng hoặc đánh giá với dự kiến đầu tư thêm NT$1.1 nghìn tỷ — Đài Loan đang dùng nguồn thu thuế của 30 năm tới để đặt cược vào một tầm nhìn đô thị chưa chắc chắn.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
-    'tàuđiệnngầm',
+    'Tàu điện ngầm',
     'MRT',
-    'giao thông',
+    'Giao thông',
     'Đài Bắc',
     'Cao Hùng',
     'Đào Viên',
     'Đài Trung',
-    'phát triểnđôthị',
-    'đờisống',
-    'antoàncôngnhiệ',
-    'tài chính',
+    'Phát triển đô thị',
+    'Cuộc sống',
+    'An toàn lao động',
+    'Tài chính',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md'
@@ -26,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T20:35:00.042029+00:00'
+translatedAt: '2026-12-18T18:43:55.265889+00:00'
 ---
 
 # Lịch sử phát triển hệ thống tàu điện ngầm Đài Loan: Một luận thuyết tiến hóa đô thị được viết bằng máu và tiền bạc

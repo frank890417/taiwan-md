@@ -1,16 +1,16 @@
 ---
-title: 'A cultura do chá em Taiwan'
-description: "Uma pequena ilha excluída do Pacto Internacional de Limitação da Produção de Chá criou uma era de ouro para o setor, e no fim conquistou o mundo com um copo de chá com leite e 'petiscos'"
+title: 'Cultura do Chá de Taiwan'
+description: 'Em 1869, Dud de transportou 210.000 jin de "Formosa Oolong" de Dadaocheng para Nova York. Em 1934, grandes produtores de chá preto como Índia e Sri Lanka assinaram o "Acordo Internacional de Limitação de Produção de Chá"; Taiwan, excluída do acordo, viveu uma era de ouro, com as exportações de chá preto subindo de 3,29 milhões de kg em 1934 para 5,80 milhões de kg em 1937, representando 52% das exportações daquele ano. A interrupção das exportações em 1975 marcou a transição para o mercado interno; em 1983, surgiram os experimentos com chá bubble, e em 1987, Lin Xiu-hui adicionou pérolas de tapioca ao chá com leite, iniciando a era das bebidas preparadas à mão. Em 2024, o faturamento das bebidas preparadas à mão em Taiwan atingiu NT$ 133,13 bilhões, com 16.070 estabelecimentos em todo o país.'
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Alimentação',
-    'cultura do chá',
-    'chá oolong',
-    'chá de montanha',
-    'bebidas geladas caseiras',
-    'chá com leite e pérolas',
+    'Comida',
+    'Cultura do chá',
+    'Chá Oolong',
+    'Chá de alta montanha',
+    'Bebidas preparadas à mão',
+    'Chá com pérolas',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: 'Embalagem de chá oolong "Formosa" da marca britânica Jacksons of Piccadilly, fotografada por Joost J. Bakker IJmuiden'
+imageAlt: 'Embalagem do chá Formosa Oolong da marca britânica Jacksons of Piccadilly'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T05:53:45+08:00'
+translatedAt: '2026-12-18T19:25:08.895422+00:00'
 ---
 
 # A cultura do chá em Taiwan

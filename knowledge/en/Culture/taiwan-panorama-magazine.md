@@ -1,18 +1,18 @@
 ---
-title: 'Half a Century of Writing Taiwan for the World: From _Guanghua Pictorial_ to Taiwan Panorama Online'
-description: 'From its 1976 founding and renaming to cross-language publishing, the digital database, and multilingual website, _Taiwan Panorama_ has continuously used images, reports, and translation to explain Taiwan to the world while preserving materials for Taiwan to reflect on its own era.'
+title: 'Half a Century of Writing Taiwan for the World: From Guang Hua Pictorial to Taiwan Panorama Online'
+description: "In 1976, the Ministry of Foreign Affairs founded 'Guang Hua Pictorial,' which was renamed 'Guang Hua' in 1978 and officially became 'Taiwan Panorama' in 2006. Centered on its bilingual Chinese-English print edition, it launched its first book series, 'Contemporary Figures,' in 1984, and expanded to include Indonesian, Thai, and Vietnamese digital bi-monthly editions in December 2015. Distributed to over a hundred countries, the magazine has compiled its 300 issues and tens of millions of words into the 'Treasures of Taiwan' digital database. As 2026 marks its 50th anniversary, the official platform uses vintage photographs and visions for digital transformation to connect half a century of international reporting."
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
     'about',
     'Taiwan Panorama',
-    'Taiwan Guanghua',
-    'Magazine',
-    'Publishing',
-    'Digital Transformation',
-    'Cultural Communication',
-    'Taiwan Stories',
+    'Taiwan Panorama',
+    'magazine',
+    'publishing',
+    'digital transformation',
+    'cultural communication',
+    'Taiwan stories',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-09T16:46:11+08:00'
+translatedAt: '2026-12-18T17:26:32.625264+00:00'
 ---
 
 # Half a Century of Writing Taiwan for the World: From _Guanghua Pictorial_ to Taiwan Panorama Online

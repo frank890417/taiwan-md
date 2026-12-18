@@ -1,6 +1,6 @@
 ---
-title: 'El comercio electrónico y los pagos digitales en Taiwán: tres batallas comerciales en una isla'
-description: 'Desde la apuesta de Zhan Hongzhi por la entrega en 24 horas, hasta la guerra de subsidios de Shopee con 3.000 millones en pérdidas, y el desembarco de Coupang con su entrega relámpago — veinte años de comercio electrónico taiwanés son una historia cíclica de "innovación local derribada por capital extranjero, y luego derribada por el siguiente capital extranjero".'
+title: 'Comercio electrónico y pagos digitales en Taiwán: tres guerras comerciales en una isla'
+description: 'En 2007, PChome de James Hsu apostó por la "entrega en toda la isla en 24 horas", logrando que el precio de sus acciones alcanzara un máximo histórico de NT$537 en 2015. En octubre de ese mismo año, Shopee llegó a Taiwán, con una estimación externa de subsidios superiores a los NT$3.000 millones; en 2022, la empresa coreana Coupang también aterrizó con su servicio de entrega ultra rápida, activando su cuarto centro logístico en Taoyuan en marzo de 2026. momo, que comenzó con las compras por televisión, se expandió al comercio electrónico en 2005, acumulando una inversión de más de NT$14.000 millones en logística y alcanzando unos ingresos de NT$112.560 millones en 2024; en octubre de 2024, el Grupo Uni-President adquirió una participación del 30% en PChome. El número de usuarios de pagos digitales en Taiwán aumentó de 10 millones en 2020 a 34 millones en 2025.'
 date: 2026-04-06
 category: 'Technology'
 tags:
@@ -12,7 +12,7 @@ tags:
     'PChome',
     'Coupang',
     'LINE Pay',
-    'JKO Pay',
+    'JKOPAY',
     'transformación digital',
   ]
 subcategory: '數位與網路'
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-09-18T23:23:29.037978+00:00'
+translatedAt: '2026-12-18T17:43:42.417322+00:00'
 ---
 
 # El comercio electrónico y los pagos digitales en Taiwán: tres batallas comerciales en una isla

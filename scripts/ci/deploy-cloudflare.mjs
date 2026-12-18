@@ -183,3 +183,74 @@ if (r.status !== 0) {
   process.exit(r.status ?? 1);
 }
 console.log(`[deploy-cloudflare] 完成，${secs} 秒`);
+
+// ── 影子對賬（2026-12-19）──────────────────────────────────────────────
+// 自己的上傳程式要取代 wrangler 之前，先證明它算出來的清單跟 wrangler 一樣：
+// 部署完成後，用自己平行算的指紋向 Cloudflare 開一次上傳工作階段。剛剛 wrangler
+// 才把同一份 dist 傳完，所以回覆應該是「0 個檔要傳」；只要有一個檔要傳，就代表
+// 指紋、路徑或忽略規則有地方跟 wrangler 不同。開工作階段不會改動線上版本
+// （要再帶完成憑證建立版本才會生效，這裡不做）。
+// 這段在網站已經上線之後才跑，失敗、逾時都不影響部署結果。TWMD_CF_SHADOW=0 可關。
+if (
+  process.env.TWMD_CF_SHADOW !== '0' &&
+  process.env.CLOUDFLARE_API_TOKEN &&
+  process.env.CLOUDFLARE_ACCOUNT_ID
+) {
+  const giveUp = setTimeout(() => {
+    console.log('[cf-shadow] 逾時 90 秒，放棄（不影響部署）');
+    process.exit(0);
+  }, 90_000);
+  try {
+    const { buildAssetManifest } = await import('./lib/cf-asset-manifest.mjs');
+    const t1 = Date.now();
+    const m = await buildAssetManifest(dist);
+    const hashSecs = ((Date.now() - t1) / 1000).toFixed(1);
+    console.log(
+      `[cf-shadow] 平行算指紋 ${hashSecs} 秒（${m.files} 檔、${(m.bytes / 2 ** 30).toFixed(2)} GB、${m.jobs} 個 worker）`,
+    );
+    if (process.env.RUNNER_TEMP) {
+      writeFileSync(
+        join(process.env.RUNNER_TEMP, 'cf-asset-manifest.json'),
+        JSON.stringify(m.manifest),
+      );
+    }
+    const t2 = Date.now();
+    const res = await fetch(
+      `${process.env.TWMD_CF_API_BASE ?? 'https://api.cloudflare.com/client/v4'}/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/workers/scripts/${name}/assets-upload-session`,
+      {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${process.env.CLOUDFLARE_API_TOKEN}`,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ manifest: m.manifest }),
+      },
+    );
+    const body = await res.json().catch(() => null);
+    const apiSecs = ((Date.now() - t2) / 1000).toFixed(1);
+    if (!res.ok || !body?.success) {
+      const codes = (body?.errors ?? []).map((e) => e.code).join(',');
+      console.log(
+        `[cf-shadow] 開工作階段失敗：HTTP ${res.status}，錯誤碼 ${codes || '無'}（${apiSecs} 秒）`,
+      );
+    } else {
+      const buckets = body.result?.buckets ?? [];
+      const need = buckets.reduce((n, b) => n + b.length, 0);
+      console.log(
+        `[cf-shadow] 對清單 ${apiSecs} 秒：Cloudflare 說還要傳 ${need} 個檔（${buckets.length} 批）。${need === 0 ? '✅ 與 wrangler 的清單一致' : '⚠️ 與 wrangler 的清單不一致'}`,
+      );
+      if (need > 0) {
+        const byHash = new Map(
+          Object.entries(m.manifest).map(([k, v]) => [v.hash, k]),
+        );
+        buckets
+          .flat()
+          .slice(0, 10)
+          .forEach((h) => console.log(`[cf-shadow]   要傳：${byHash.get(h)}`));
+      }
+    }
+  } catch (e) {
+    console.log(`[cf-shadow] 沒跑完：${e.message}（不影響部署）`);
+  }
+  clearTimeout(giveUp);
+}

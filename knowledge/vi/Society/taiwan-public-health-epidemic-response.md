@@ -1,6 +1,6 @@
 ---
-title: 'Hệ thống y tế công cộng và phòng dịch của Đài Loan'
-description: 'Năm 2003, Bệnh viện Heping bị phong tỏa, 30 người tử vong. Mười bảy năm sau, khi COVID-19 bùng phát toàn cầu, Đài Loan nhờ bài học từ thảm họa đó đã duy trì 18 tháng không ghi nhận ca nhiễm cộng đồng. Một vết thương như thế nào đã trở thành ký ức miễn dịch của một hòn đảo.'
+title: 'Hệ thống y tế công cộng và phòng chống dịch bệnh của Đài Loan'
+description: 'Vào ngày 24 tháng 4 năm 2003, Bệnh viện Hòa Bình đã phải phong tỏa trong 14 ngày, gây ra 30 ca tử vong, nâng tổng số ca tử vong do SARS tại Đài Loan lên 73 người. Sau đại dịch, chính phủ đã hợp nhất các đơn vị phòng chống dịch thành Cục Kiểm soát Dịch bệnh vào năm 2004, sau đó được nâng cấp thành Trung tâm Kiểm soát Trung ương nhằm điều phối công tác phòng chống bệnh truyền nhiễm trên toàn quốc. Vào ngày 31 tháng 12 năm 2019, Trung tâm Kiểm soát đã thực hiện kiểm dịch hành khách trên các chuyến bay trực tiếp từ Vũ Hán; ngày 20 tháng 1 năm 2020, Ủy ban Trung ương Phòng chống Dịch bệnh (CECC) được kích hoạt, giúp duy trì tình trạng gần như không có lây nhiễm cộng đồng trong giai đoạn đầu; tuy nhiên, biến thể Alpha vẫn vượt qua hàng rào phòng thủ vào tháng 5 năm 2021. Chương trình Bảo hiểm Y tế Quốc gia triển khai từ năm 1995 với độ bao phủ 23,4 triệu người đã trở thành nền tảng cho việc thực hiện chính sách đăng ký tên thật mua khẩu trang và truy vết lịch sử du lịch.'
 date: 2026-04-08
 category: 'Society'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Y tế công cộng',
     'SARS',
     'COVID-19',
-    'Phòng dịch',
-    'Bảo hiểm y tế toàn dân',
-    'Cục Kiểm soát Bệnh tật',
+    'Phòng chống dịch bệnh',
+    'Bảo hiểm Y tế Quốc gia',
+    'Trung tâm Kiểm soát Trung ương',
   ]
 subcategory: 'Society'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-19T03:58:48.077723+00:00'
+translatedAt: '2026-12-18T18:09:17.798634+00:00'
 ---
 
 **30 giây tổng quan:** Năm 2003, SARS tại Đài Loan gây ra 73 cái chết, sự kiện phong tỏa Bệnh viện Hòa Bình trở thành tổn thương tập thể trong lịch sử y tế công cộng. Sau đó, Đài Loan gần như xây dựng lại toàn bộ hệ thống phòng dịch: Cục Kiểm soát Bệnh tật được nâng cấp, cơ chế Trung tâm Chỉ huy Dịch bệnh Trung ương được pháp chế hóa, quy trình kiểm soát nhiễm trùng được sửa đổi toàn diện. Năm 2020, khi COVID-19 lan rộng toàn cầu, Đài Loan trong 18 tháng đầu tiên duy trì gần như không có ca nhiễm cộng đồng, được cộng đồng quốc tế gọi là «mô hình Đài Loan». Tháng 4 năm 2026, Đài Loan ghi nhận ca đầu tiên H7N7 cúm gia cầm bản địa «lây từ gia cầm sang người» — hệ thống phòng dịch một lần nữa bị thử thách.

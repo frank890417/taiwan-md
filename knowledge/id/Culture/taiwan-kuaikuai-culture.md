@@ -1,10 +1,10 @@
 ---
-title: 'Budaya Guai Guai Taiwan: Bagaimana Camilan Hijau Menjadi Penyelamat Industri Teknologi'
-description: 'Dari komputer mahasiswa pascasarjana ke mesin TSMC, mengapa orang Taiwan percaya Guai Guai hijau bisa membuat mesin beroperasi dengan baik?'
+title: 'Budaya Kuai Kuai Taiwan: Bagaimana Snack Hijau Menjadi Dewa Pelindung Industri Teknologi'
+description: "Di ruang server, jimat hijau diletakkan di mana-mana, dari server hingga ATM, setiap mesin disertai satu bungkus Kuai Kuai hijau agar mesin 'beroperasi dengan baik'. Tradisi ini dapat ditelusuri hingga sebelum tahun 1998 di Universitas Chiao Tung, namun baru pada 2003 China Times mencatatnya secara publik. Aturannya ketat: hanya menerima kemasan hijau rasa krim kelapa, tidak boleh kadaluarsa, dan dilarang dimakan; pada 2009 komputer imigrasi Bandara Taoyuan down selama 36 jam, warganet menyalahkan vendor karena memakan Kuai Kuai di ruang server. Pada 2021 bahkan BBC pun menerbitkan artikel khusus. Keyakinan insinyur adalah 'meski hanya ada satu peluang dari sepuluh ribu yang berguna, tetap layak dicoba' — komputer yang rusak tanpa sebab jelas tak terpecahkan, sang dewa Kuai Kuai akan terus ada."
 date: 2026-03-21
 category: 'Culture'
 tags:
-  ['Budaya Taiwan', 'Kepercayaan Rakyat', 'Industri Teknologi', 'Legenda Urban']
+  ['Budaya Taiwan', 'Kepercayaan rakyat', 'Industri teknologi', 'Legenda urban']
 subcategory: '庶民文化'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastVerified: 2026-03-21
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣乖乖文化.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:b95317cbf18e6ec7'
 sourceBodyHash: 'sha256:2856e1a6d3a978a3'
-translatedAt: '2026-08-05T06:07:22+08:00'
+translatedAt: '2026-12-18T20:44:21.877634+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Di Taiwan, dari alat presisi rumah sakit hingga ATM bank, di mana pun ada mesin, Anda mungkin akan melihat satu bungkus Guai Guai hijau. Budaya unik ini bermula pada akhir 1990-an, ketika insinyur percaya bahwa homonim "Guai Guai" bisa membuat peralatan "beroperasi dengan baik" (guai guai yunxing), dan kini bahkan BBC pun melaporkan fenomena unik Taiwan ini dalam artikel khusus.

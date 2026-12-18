@@ -1,13 +1,13 @@
 ---
-title: 'Chá de Perolada (Bubble Tea)'
-description: 'Um evento em uma loja de Taiwan em 1987, um gesto acidental conquistou o mundo. A controvérsia da origem do chá de perolada, a política cultural e o debate sobre saúde de uma bebida com 500 calorias.'
+title: 'Chá com Pérolas (Bubble Tea)'
+description: 'Em 1987, Lin Xiu-hui, gerente da loja Chun Shui Tang em Taichung, despejou pérolas de tapioca em chá preto Assam, criando o que é considerado a origem mais próxima do mito do Bubble Tea; por outro lado, Tu Tsung-ho, fundador do Hanlin Tea House em Tainan, afirmou tê-lo inventado primeiro em 1986. As duas empresas estiveram em disputa judicial por mais de dez anos, até que em 2019 o tribunal decidiu que o Bubble Tea não é um produto patenteável e pode ser preparado por qualquer pessoa. Em abril de 2022, Taiwan contava com 26.000 lojas de bebidas, um crescimento de 67,6% em dez anos; em 2024, o mercado global de Bubble Tea é de aproximadamente US$ 3,5 bilhões, cerca de NT$ 112 bilhões, com previsão de crescer para US$ 6 a 7 bilhões até 2034.'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
     'Gastronomia',
-    'Chá de Perolada',
-    'Bebida Artesanal',
+    'Bubble Tea',
+    'Bebidas preparadas à mão',
     'Globalização',
     'Soft Power',
     'Diplomacia Cultural',
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: 'Close-up do clássico chá de perolada'
+imageAlt: 'Close-up clássico de um chá com pérolas'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-22T17:40:22+08:00'
+translatedAt: '2026-12-18T18:01:24.497282+00:00'
 ---
 
 # Chá de Perolada

@@ -1,16 +1,16 @@
 ---
-title: "Rongeurs à Taipei : de l'édit de peste du gouverneur en 1896 au virus Hantavirus dans le district de Daan en 2026"
-description: "En janvier 2026, un homme âgé de soixante-dix ans est décédé d'une infection par le hantavirus dans le district de Daan, marquant le premier décès enregistré à Taïwan depuis 25 ans. Mais le véritable tournant de l'histoire fut l'interdiction des porcs nourris avec les déchets ménagers mise en place le même mois – lorsque les cochons n'ont plus mangé les restes alimentaires, les rats ont commencé à manger Taipei."
+title: "Infestation de rats à Taipei : de l'ordonnance anti-peste du Gouvernement général de 1896 au hantavirus du district de Daan en 2026"
+description: "Le 31 janvier 2026, le CDC a annoncé qu'un homme de plus de 70 ans du district de Daan est décédé du hantavirus, il s'agit du premier cas à Taïwan depuis 2001 ; deux rats des champs capturés près du domicile de la famille ont été testés positifs aux anticorps. À partir du 1er du même mois, en raison du premier cas de peste porcine africaine survenu à Taichung en octobre 2025, l'alimentation des porcs avec des déchets de cuisine des ménages a été totalement interdite ; les équipes de nettoyage de Taipei récupèrent environ 126 tonnes de déchets de cuisine des ménages chaque jour, tous sont désormais dirigés vers le compostage ou l'incinération. Le ministère de l'Agriculture, quant à lui, en raison de l'empoisonnement de milans noirs, a progressivement mis fin, à partir de 2015, à la semaine nationale d'éradication des rongeurs dans les terres agricoles qui durait depuis 40 ans."
 date: 2026-05-05
 category: 'Society'
 tags:
   [
-    'questions urbaines',
-    'santé publique',
-    'gestion environnementale',
+    'Enjeux urbains',
+    'Santé publique',
+    'Gouvernance environnementale',
     'Taipei',
-    'animaux',
-    'déchets alimentaires',
+    'Animaux',
+    'Déchets de cuisine',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T09:01:53.770258+00:00'
+translatedAt: '2026-12-18T17:35:16.182867+00:00'
 ---
 
 # La prolifération des rats à Taïpei : de l'édit antipeste du Gouvernement général en 1896 au virus Hantan à Da'an en 2026

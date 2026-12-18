@@ -1,9 +1,9 @@
 ---
-title: 'Nữu Thừa Trạch (Niu Cheng-ze)'
-description: 'Sinh năm 1966 tại Đài Bắc, Nữu Thừa Trạch bắt đầu sự nghiệp diễn xuất từ năm 9 tuổi, từng đóng chính trong "Câu chuyện của Tiểu Tất" và "Người đến từ Phong Quế". Sau đó ông chuyển sang làm đạo diễn, với tác phẩm "Mãng Giáp" đạt doanh thu vượt mốc 200 triệu Đài tệ vào năm 2010. Năm 2018, ông bị cáo buộc xâm hại tình dục nữ nhân viên đoàn phim; năm 2021, bản án 4 năm tù được tuyên chính thức và ông đã thụ án, sau đó được tha tù cho hưởng án treo vào tháng 1 năm 2025.'
+title: 'Niêu Thừa Trạch'
+description: 'Một đạo diễn xuất thân từ sao nhí, sinh năm 1966 tại Đài Bắc. Gia nhập ngành từ năm 9 tuổi, ông từng được đề cử Nam diễn viên phụ xuất sắc nhất tại Giải Kim Mã năm 1983 với bộ phim "Câu chuyện của Tiểu Tất" (Xiao Bi de gu shi) — tác phẩm được xem là một trong những cột mốc khởi đầu của Làn sóng Mới Đài Loan. Cùng năm đó, ông cũng góp mặt trong phim "Người từ Phong Quế đến" (Feng gui lai de ren) của đạo diễn Hầu Hiếu Hiền. Sau khi chuyển sang vai trò đạo diễn, bộ phim "Manga" (Man Ke) ra mắt năm 2010 đã đạt doanh thu phòng vé vượt quá NT$200 triệu; năm 2014, ông thực hiện "Quân trung nhạc viên" (Jun zhong yue yuan) khai thác đề tài về các khu giải trí trong quân đội. Tháng 11 năm 2018, ông bị cáo buộc xâm hại tình dục nữ nhân viên đoàn phim "Pao ma" (Pao ma), bị truy tố vào năm 2019 và nhận án tù 4 năm đã có hiệu lực thi hành vào năm 2021. Sau khi được tha tù cho hưởng án treo vào tháng 1 năm 2025, tài năng và những tranh cãi song hành đã khiến các tác phẩm của ông phải đối mặt với việc đánh giá lại.'
 date: 2026-03-19
 category: 'People'
-tags: ['Nữu Thừa Trạch', 'đạo diễn', 'diễn viên', 'Mãng Giáp', 'tranh cãi']
+tags: ['Niêu Thừa Trạch', 'Đạo diễn', 'Diễn viên', 'Manga', 'Tranh cãi']
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/鈕承澤.md'
-sourceCommitSha: 'bf144af686'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:ed2e7615adf7bcad'
 sourceBodyHash: 'sha256:5f58e2f339079c25'
-translatedAt: '2026-12-13T09:10:12+08:00'
+translatedAt: '2026-12-18T19:27:01.960203+00:00'
 ---
 
 # Nữu Thừa Trạch: Nhà làm phim tồn tại giữa tài năng và tranh cãi

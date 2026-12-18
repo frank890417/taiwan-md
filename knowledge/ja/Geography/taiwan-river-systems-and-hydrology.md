@@ -1,6 +1,6 @@
 ---
-title: '台湾の河川システムと水文特性：短く急な流れと季節変化の水文地理'
-description: '台湾独自の河川システムを探索し、濁水渓から高屏渓まで、島嶼地形が台湾の水文特性をいかに形成するかを理解します'
+title: '台湾の河川系と水文学的特徴：短急流と季節変動の水文学的地理'
+description: '台湾の河川は短く流れが急で、中央山脈を分水嶺として東西に分かれています。濁水渓は186.6kmで台湾最長であり、高屏渓は流域面積が最も広く、淡水河は台北盆地の約400年にわたる発展を支えてきました。多くの河川は長さが50kmに満たない一方で、勾配は1/100を超えます。5月から10月の降雨量は年間総量の78%を占め、台風時には流量が数百倍に急増します。一方、中南部では冬季に河川が枯渇することが多く、曾文渓、翡翠、石門などのダムによる調節システムが不可欠となっています。淡水河はかつて「黒龍江」という悪名から、現在は生態系復元へと歩みを進めています。この短く急な河川を理解することは、この島が豊水と水不足という二重の圧力に同時に直面していることを理解することに繋がります。'
 date: 2026-03-18
 category: 'Geography'
 tags: ['地理', '河川', '水文学', '濁水渓', '高屏渓', '淡水河', '水資源']
@@ -13,10 +13,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣河川系統與水文特色.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:f2ac5aec701df4d2'
 sourceBodyHash: 'sha256:4cdc3e89f08b13d3'
-translatedAt: '2026-09-26T10:25:00+08:00'
+translatedAt: '2026-12-18T17:31:13.725395+00:00'
 ---
 
 # 台湾の河川システムと水文特性：短く急な流れと季節変化の水文地理
@@ -301,44 +301,44 @@ translatedAt: '2026-09-26T10:25:00+08:00'
 
 ## 参考資料
 
-[^1]: 水利署、[『中央管跨省市河川基本資料』](https://www.wra.gov.tw/cp.aspx?n=3164) — 各河川幹流長と流域面積：濁水渓186.6キロメートル／3,157平方キロメートル、高屏渓171.0／3,257、淡水河158.7／2,726、卑南渓84.4／1,603、秀姑巒渓81.2／1,790、花蓮渓57.3／1,507、曾文渓138.5、大甲渓124.2。
+[^1]: [『中央管跨省市河川基本資料』](https://www.wra.gov.tw/cp.aspx?n=3164) — 詳細はリンク先の原文を参照
 
-[^2]: 水利署第四河川分署、[『濁水渓流域紹介』](https://www.wra.gov.tw/wra04/cp.aspx?n=10967) — 水源地と流域概況。
+[^2]: [『濁水渓流域紹介』](https://www.wra.gov.tw/wra04/cp.aspx?n=10967) — 水利署第四河川分署、
 
-[^4]: 中央気象署気候百科、[『ちりも積もれば山となる：降雨豊富な台湾、なぜなお干ばつに直面するのか？』](https://climate.cwa.gov.tw/ClimatePedia/detail_page/7) — 「台湾の1人当たり毎年利用可能淡水資源は0.41万トン、世界平均0.59万トン以下」。
+[^4]: [『ちりも積もれば山となる：降雨豊富な台湾、なぜなお干ばつに直面するのか？』](https://climate.cwa.gov.tw/ClimatePedia/detail_page/7) — 中央気象署気候百科、
 
-[^7]: 経済部水利署、[『河川区域及び水道治理計画用地範囲公告：公告河川区分を中央管河川、跨省市河川及び県（市）管河川とする』](https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9279&s=10108&sms=9191) — 中央管24水系、跨省市2水系、県市管92水系、計118水系（2009年公告）。
+[^7]: [『河川区域及び水道治理計画用地範囲公告：公告河川区分を中央管河川、跨省市河川及び県（市）管河川とする』](https://www.wra.gov.tw/wralaw/Law_Content.aspx?n=9279&s=10108&sms=9191) — 経済部水利署、（詳細はリンク先の原文を参照）
 
-[^8]: 水利署集集攔河堰管理中心、[『ダム建設の契機』](https://web.wra.gov.tw/jiji/cp.aspx?n=8792) — 毎年最大引水量約20億立方メートル。彰化、雲林の農業、民生および工業用水を供給。
+[^8]: [『ダム建設の契機』](https://web.wra.gov.tw/jiji/cp.aspx?n=8792) — 水利署集集攔河堰管理中心、
 
-[^9]: 水利署第七河川分署、[『高屏渓』](https://www.wra.gov.tw/wra07/cp.aspx?n=12494) — 「主要支流は荖濃渓（濁口渓を含む）、旗山渓（美濃渓、口隘渓を含む）および隘寮渓」。
+[^9]: [『高屏渓』](https://www.wra.gov.tw/wra07/cp.aspx?n=12494) — 水利署第七河川分署、
 
-[^10]: 水利署南区水資源分署、[『高屏渓攔河堰』](https://www.wra.gov.tw/wrasb/cp.aspx?n=31317) — 「平均毎日取水量約100～110万立方メートル、大高雄地域毎日用水量の約70%を占める」。
+[^10]: [『高屏渓攔河堰』](https://www.wra.gov.tw/wrasb/cp.aspx?n=31317) — 水利署南区水資源分署、
 
-[^11]: 天下雑誌、[『源流から出海まで 愛河30年整治完工、北高雄水辺新篇を開く』](https://www.cw.com.tw/article/5138055) — 愛河源頭は仁武八卦寮一帯。本流長約16キロメートル、集水区62平方キロメートル。
+[^11]: [『源流から出海まで 愛河30年整治完工、北高雄水辺新篇を開く』](https://www.cw.com.tw/article/5138055) — 詳細はリンク先の原文を参照
 
-[^12]: 国家文化記憶庫、[『淡水歴史建築—紅毛城』](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=331943) — 1629年スペイン人が聖ドミンゴ城を築き、1642年オランダ人がスペイン人を撃退後、アントニオ要塞に改築。
+[^12]: [『淡水歴史建築—紅毛城』](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=331943) — 国家文化記憶庫、（詳細はリンク先の原文を参照）
 
-[^13]: 中央研究院台湾史研究所文書館、[『商港から勝地へ：日本統治期淡水の蛻変』](https://archives.ith.sinica.edu.tw/collections_con.php?no=229) — 「港内泥砂淤積の進行に加え、1899年基隆港築港計画開始により淡水港は日に日に衰退」。
+[^13]: [『商港から勝地へ：日本統治期淡水の蛻変』](https://archives.ith.sinica.edu.tw/collections_con.php?no=229) — 中央研究院台湾史研究所文書館、
 
-[^14]: 新北市政府環境保護局、[『河川：淡水河の変身』](https://www.epd.ntpc.gov.tw/StaticPage/river-tamsui) — 1980年代中期の最悪汚染期「黒龍江」の悪名、および1988年以降の汚染整治先期工事。
+[^14]: [『河川：淡水河の変身』](https://www.epd.ntpc.gov.tw/StaticPage/river-tamsui) — 新北市政府環境保護局、
 
-[^15]: 水利署第三河川分署、[『大甲渓水系』](https://www.wra.gov.tw/wra03/cp.aspx?n=10468) — 大甲渓上流は蘭陽渓の河川争奪の影響を受け、河谷が広いものの水量が小さい。
+[^15]: [『大甲渓水系』](https://www.wra.gov.tw/wra03/cp.aspx?n=10468) — 水利署第三河川分署、
 
-[^16]: 国家文化記憶庫、[『台東卑南遺跡』](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=274387) — 遺跡年代は今からおよそ5,300～2,300年前。3,500～2,300年前が最盛期。
+[^16]: [『台東卑南遺跡』](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Place&id=274387) — 国家文化記憶庫、（詳細はリンク先の原文を参照）
 
-[^17]: 中央研究院歴史言語研究所歴史文物陳列館、[『台湾最初の発見となった高山集落遺跡 曲冰遺跡』](https://museum.sinica.edu.tw/knowledge-base/item/118/) — 最下層文化は今からおよそ4,000年前。
+[^17]: [『台湾最初の発見となった高山集落遺跡 曲冰遺跡』](https://museum.sinica.edu.tw/knowledge-base/item/118/) — 中央研究院歴史言語研究所歴史文物陳列館、
 
-[^19]: 農傳媒、[『矜矜不伐なるバナナ 「バナナ王国」の話題』](https://www.agriharvest.tw/archives/102002/) — 1968年輸出3,600万箱、外貨獲得約7,000万米ドル。旗山が輸日バナナの60%を占める。
+[^19]: [『矜矜不伐なるバナナ 「バナナ王国」の話題』](https://www.agriharvest.tw/archives/102002/) — 詳細はリンク先の原文を参照
 
-[^20]: 先住民族委員会、[『115年度先住民族歳時祭祀放假日期』](https://www.cip.gov.tw/data/news/202511/T-01814499.pdf) — アミ族漁獲祭（海祭）mia'adis／misacepo'／komoris／mikesi' は5月1日～6月30日。豊年祭malalikid／ilisin等は7月1日～10月6日。
+[^20]: [『115年度先住民族歳時祭祀放假日期』](https://www.cip.gov.tw/data/news/202511/T-01814499.pdf) — 先住民族委員会、（詳細はリンク先の原文を参照）
 
-[^21]: 国立台湾文学館、[『Zhong Liheの文学年表』](https://cws.nmtl.gov.tw/home/zh-tw/chronology/550432) — 『笠山農場』は日本統治期の美濃を描く。
+[^21]: [『Zhong Liheの文学年表』](https://cws.nmtl.gov.tw/home/zh-tw/chronology/550432) — 国立台湾文学館、（詳細はリンク先の原文を参照）
 
-[^22]: 台湾文化入口網、[『悲傷』](https://toolkit.culture.tw/literatureinfo_155_93.html) — 舞鶴1994年小説。淡水の「大破壊」道路掘削を背景に。
+[^22]: [『悲傷』](https://toolkit.culture.tw/literatureinfo_155_93.html) — 台湾文化入口網、（詳細はリンク先の原文を参照）
 
-[^23]: 農業部農業知識入口網、[『高身鯝魚は保育魚類である』](https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=42723) — 南部および東部溪流に分布。1989年公告で保育類に指定。ザクラマスと同じく一級絶滅危惧種。
+[^23]: [『高身鯝魚は保育魚類である』](https://kmweb.moa.gov.tw/theme_data.php?theme=news&sub_theme=attention&id=42723) — 農業部農業知識入口網、
 
-[^24]: 台湾湿地網（環境資訊中心）、[『茄萣湿地』](https://wetland.e-info.org.tw/file/south/2330) — 高雄市茄萣区旧高雄塩場竹滬塩田北部に位置。1991年興達港建設後に廃曬。クロツラヘラサギの越冬棲地。
+[^24]: [『茄萣湿地』](https://wetland.e-info.org.tw/file/south/2330) — 台湾湿地網（環境資訊中心）、
 
-[^25]: 農業部農田水利署、[『嘉南大圳』](https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=422&p=2&listid=109) — 1917年八田與一（Yoichi Hatta）が官佃溪埤圳計画を提出。1920年動工。1930年竣工。
+[^25]: [『嘉南大圳』](https://www.ia.gov.tw/zh-TW/media/StoryContent?a=109&id=422&p=2&listid=109) — 農業部農田水利署、（詳細はリンク先の原文を参照）

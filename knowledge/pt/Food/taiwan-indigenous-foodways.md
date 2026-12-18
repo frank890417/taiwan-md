@@ -1,19 +1,19 @@
 ---
 title: 'Cultura Alimentar dos Povos Indígenas de Taiwan'
-description: 'Da chama do AKAME ao universo de plantas silvestres dos Amis — como a alimentação indígena de Taiwan reacendeu o olhar do mundo após três mil anos'
+description: 'Três mil anos de linguagem alimentar insular: os 16 povos indígenas oficialmente reconhecidos em Taiwan possuem seus próprios universos gastronômicos. Em 2023, o AKAME — que significa "fogo" em língua Paiwan — em Sandimen, Pingtung, alcançou a 39ª posição na lista dos "Melhores 50 Restaurantes da Ásia". O chef Paiwan Peng Tian-en traduz as memórias de sua tribo para o prato, enquanto Yang Po-wei, do Sinasera 24, utiliza ervas silvestres da etnia Amis em suas receitas. Os Amis possuem mais de 200 tipos de ervas comestíveis; a canção de celebração da colheita do milhete dos Bunun foi registrada pela UNESCO, embora o cultivo desse grão tenha quase cessado na década de 1970. Desde 2014, o Conselho de Assuntos Indígenas investiu mais de NT$ 400 milhões para apoiar as indústrias tribais. A verdadeira contagem regressiva é o conhecimento alimentar que se perde com os anciãos.'
 date: 2026-03-29
 category: 'Food'
 tags:
   [
-    'Povos indígenas',
-    'cultura alimentar',
-    'painço',
-    'plantas silvestres',
+    'Povos Indígenas',
+    'Cultura Alimentar',
+    'Milhete',
+    'Ervas Silvestres',
     'Paiwan',
     'Amis',
-    'Tao',
-    'cozinhas tribais',
-    'renascimento culinário',
+    'Yami (Tao)',
+    'Cozinha Tribal',
+    'Renascimento Gastronômico',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ featured: false
 lastVerified: 2026-03-29
 lastHumanReview: false
 image: '/article-images/food/amis-music-festival-dancers-2016.webp'
-imageAlt: 'Dançarinos indígenas no Festival de Música Amis 2016'
+imageAlt: 'Dançarinos indígenas no Festival de Música Amis em 2016'
 imageCredit: 'HaeB / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_at_Amis_Music_Festival_2016_IMF0936.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-07T04:14:14.367118+00:00'
+translatedAt: '2026-12-18T19:00:16.435556+00:00'
 ---
 
 # Cultura Alimentar dos Povos Indígenas de Taiwan

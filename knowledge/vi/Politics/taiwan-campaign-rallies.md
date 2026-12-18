@@ -1,6 +1,6 @@
 ---
-title: 'Văn hóa vận động tranh cử và thẩm mỹ xe sân khấu tại Đài Loan: Quan sát xã hội học từ "Đông toán" đến lễ hội dân chủ'
-description: 'Mỗi kỳ bầu cử, đường phố Đài Loan lại biến thành một nhà hát dân chủ khổng lồ. Từ thẩm mỹ "Transformers" của xe sân khấu, hương vị xông khói của xúc xích dân chủ, đến ranh giới pháp lý của hộp cơm 30 NT$, văn hóa vận động tranh cử độc đáo này không chỉ là công cụ huy động chính trị mà còn là hình ảnh thu nhỏ sâu sắc về sức sống bình dân và sự biến đổi xã hội tại Đài Loan.'
+title: 'Văn hóa vận động tranh cử và thẩm mỹ xe sân khấu tại Đài Loan: Quan sát xã hội học từ khẩu hiệu "Đông toán" đến lễ hội dân chủ'
+description: 'Lễ hội dân chủ trên đường phố, với những chiếc xe sân khấu thủy lực tiến hóa từ các buổi lễ tế thần tại đền chùa hay đám cưới, đám tang; Thẩm Chiêu Lương đã ghi lại thẩm mỹ bình dân này qua tác phẩm 《STAGE》. Những xiên xúc xích nướng theo dòng người biểu tình vào thập niên 1980 đã trở thành "xúc xích dân chủ", và những hàng mì xào, canh thịt viên dùng để chiêu đãi bà con tại miền Trung và miền Nam cũng đã tỏa hương suốt hơn 30 năm qua. Khẩu hiệu "Đông toán" (đắc cử) được hô vang như một tiếng gọi tập thể dựa trên sự đồng âm trong tiếng Phúc Kiến; trong khi đó, nguyên tắc về các ấn phẩm quảng cáo dưới 30 Đài tệ theo giải thích của Bộ Tư pháp năm 2001 không phải là ranh giới tuyệt đối để phân biệt với hành vi mua chuộc cử tri. Dù meme trên mạng có thịnh hành đến đâu, hiệu ứng sân khấu của các buổi mít tinh trực tiếp vẫn là thứ khó có thể thay thế.'
 date: 2026-08-20
 category: 'Politics'
 tags:
@@ -12,10 +12,10 @@ lastVerified: 2026-08-19
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Politics/選舉造勢.md'
-sourceCommitSha: '650297302f'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:45c314ceb6ecba1a'
 sourceBodyHash: 'sha256:b2c8d53ba9aeeef9'
-translatedAt: '2026-11-21T10:48:03+08:00'
+translatedAt: '2026-12-18T17:44:14.675225+00:00'
 ---
 
 Mỗi khi cận kề đại tuyển, đường phố Đài Loan lại trải qua một sự biến đổi kỳ diệu. Những chiếc loa phóng thanh chói tai, những lá cờ tranh cử rực rỡ sắc màu, cùng với những "xe sân khấu" có khả năng "biến hình" từ xe tải bình thường thành sân khấu lung linh ánh đèn neon chỉ trong vài phút, đã cùng nhau kiến tạo nên một "văn hóa vận động tranh cử" độc nhất vô nhị trên thế giới[^1]. Đây không chỉ là cuộc đấu tranh chính trị để giành lấy phiếu bầu, mà còn là một "lễ hội dân chủ" kết hợp giữa thẩm mỹ bình dân, tâm lý học xã hội và các quy định pháp luật.

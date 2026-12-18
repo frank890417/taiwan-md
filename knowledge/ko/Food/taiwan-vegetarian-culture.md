@@ -1,26 +1,26 @@
 ---
-title: '타이완의 채식 문화'
-description: '타이완 채식 인구 비율 세계 상위권, 불교 채식 전통에서 현대 대체육 혁신까지의 문화적 진화'
+title: '대만 채식 문화'
+description: '채식 인구 세계 3위권인 대만은 불교 계율을 일상적인 식문화로 승화시켰습니다. 인구의 약 13~14%인 300만 명 이상이 채식을 하며, 1949년 이후 승려들의 유입과 자제(Tzu Chi) 재단의 활동이 종교적 기반을 마련했습니다. 대만 전역에는 약 6,000개의 채식 레스토랑이 있으며, CNN은 타이베이를 세계 10대 채식 친화 도시로 선정하기도 했습니다. 대두 단백질부터 완두콩, 버섯 단백질을 활용한 대체육 제조는 대만의 강점이며, 통일(Uni-President), 이메이(I-Mei), 송전(Song Zhen) 등의 기업은 중국과 동남아시아로 제품을 수출하고 있습니다. 미쉐린 가이드 타이베이 편에서도 다수의 채식 레스토랑을 추천하고 있습니다. 건강과 환경 보호가 종교적 동기를 이어받은 가운데, 대체육의 상업화 이후 대만이 기술 수출국이 될지 아니면 시장 수입국에 머물지가 관건입니다.'
 date: 2026-03-19
 category: 'Food'
-tags: ['채식', '불교', '대체육', '자제(慈濟)', '채식당']
+tags: ['채식', '불교', '대체육', '자제', '채식 레스토랑']
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: '타이완식 채식 간판'
+imageAlt: '대만식 채식 요리 간판'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-22T04:48:27+08:00'
+translatedAt: '2026-12-18T19:20:59.840669+00:00'
 ---
 
 # 타이완의 채식 문화

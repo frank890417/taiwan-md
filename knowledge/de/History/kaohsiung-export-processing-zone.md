@@ -1,16 +1,16 @@
 ---
-title: 'Kaohsiung Export Processing Zone: Taiwans 72 Hektar Industrieprüfstand'
-description: 'Der 1966 gegründete Kaohsiung Export Processing Zone bündelte Steuervergünstigungen, One-Stop-Administration und Exportaufträge in einem Garten – und brachte dort Frauenarbeit, ausländische Investitionen und Technologie zusammen, um den Start Taiwans in die Globalisierung zu schreiben.'
+title: 'Kaohsiung Exportverarbeitungszone: Das 72 Hektar große industrielle Testgelände, das Taiwan in die Welt brachte'
+description: 'Am 3. Dezember 1966 wurde in Qianzhen, Kaohsiung, Taiwans erste – laut Aufzeichnungen des Exekutivyuans auch weltweit erste – Exportverarbeitungszone gegründet, mit einem Areal von 72 Hektar. Durch ein Single-Window-System, Steuerbefreiungen und Hafensystem zog sie ausländische Investitionen an, war innerhalb von zwei Jahren ausgelastet und beschäftigte über 20.000 Menschen. Bis Juni 1976 gab es in den drei Exportverarbeitungszonen 292 exportorientierte Unternehmen mit Investitionen von rund 186,55 Millionen US-Dollar; die Exporte beliefen sich auf über 2,2 Milliarden US-Dollar und erreichten 92 Länder. Nach 1986 wandelte sich das Gelände schrittweise zur Hochtechnologie-Elektronikindustrie und globaler Logistik und wurde 2021 in Qianzhen Technology Industrial Park umbenannt.'
 date: 2026-08-16
 category: 'History'
 tags:
   [
-    'Kaohsiung Export Processing Zone',
-    'Nanzih Science Park',
-    'taiwanesisches Wirtschaftswunder',
+    'Kaohsiung Exportverarbeitungszone',
+    'Qianzhen Technology Industrial Park',
+    'Taiwans Wirtschaftswunder',
     'Frauenarbeit',
-    'exportorientiert',
-    'industrielle Transformation',
+    'Exportorientierung',
+    'Industrieller Wandel',
   ]
 subcategory: '經濟發展史'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-05T23:40:23.705836+00:00'
+translatedAt: '2026-12-18T20:20:52.641672+00:00'
 ---
 
 **30-Sekunden-Überblick:** Am 3. Dezember 1966 entstand in Qianzhen, Kaohsiung, Taiwans erste Exportverarbeitungszone – laut Regierungsdokumenten die weltweit erste ihrer Art. Sie vereinte die Funktionen eines Industriegebiets, einer Freizone und eines Freihandelsgebiets und brachte über ein Single-Window-System, Steuervorteile und den Hafen ausländisches Kapital, Rohstoffe, Fabriken und Exportaufträge an einem Ort zusammen. Innerhalb von zwei Jahren übertraf das Areal den ursprünglichen Plan und beschäftigte über 20.000 Menschen.[^1]

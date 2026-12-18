@@ -1,17 +1,10 @@
 ---
-title: 'Ekonomi Pasar Malam: Sebuah Keajaiban Bisnis Tanpa Brand'
-description: 'Menjelajahi bagaimana pasar malam Taiwan menciptakan keajaiban ekonomi dengan nilai produksi tahunan hampir NT$400 miliar tanpa brand, dekorasi, dan lokasi tetap'
+title: 'Ekonomi Pasar Malam: Sebuah Keajaiban Bisnis Tanpa Merek'
+description: "Ekonomi kedai pinggir jalan tanpa merek, di mana pada tahun 2023 sebanyak 233.000 gerai di seluruh Taiwan menghasilkan pendapatan sekitar NT$395,4 miliar dan menghidupi 470.000 keluarga; meskipun melanggar teori bisnis, hal ini justru menjadi kartu nama pariwisata resmi. Satu Pasar Malam Fengjia saja telah menghasilkan pendapatan sebesar NT$9,39 miliar pada tahun 2017; di antara 37 rekomendasi Michelin Bib Gourmand Taipei tahun 2025, 7 di antaranya adalah jajanan kaki lima pasar malam. Video influencer, ulasan Google, dan antrean pengunjung membentuk ekosistem pemasaran tanpa anggaran sendiri. Namun, dari tahun 2018 hingga 2023, jumlah pedagang di seluruh Taiwan berkurang hampir 100.000 gerai dalam lima tahun, di mana keamanan pangan dan penuaan populasi mendorong transformasi menuju model 'sedikit namun berkualitas'. Kebenaran bisnis yang dibuktikan oleh pasar malam sangatlah klasik: yang membuat pelanggan mengantre bukanlah merek, melainkan nilai."
 date: 2026-03-21
 category: 'Economy'
 tags:
-  [
-    'Ekonomi',
-    'Pasar Malam',
-    'Taiwan',
-    'Model Bisnis',
-    'Pariwisata',
-    'Makanan Ringan',
-  ]
+  ['ekonomi', 'pasar malam', 'Taiwan', 'model bisnis', 'pariwisata', 'jajanan']
 subcategory: '經濟發展'
 author: 'Taiwan.md'
 featured: false
@@ -35,10 +28,10 @@ datasets:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/夜市經濟學.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:da244b88fbe07468'
 sourceBodyHash: 'sha256:98c5fe7951ec5d9d'
-translatedAt: '2026-12-02T23:21:47+08:00'
+translatedAt: '2026-12-18T19:27:16.209780+00:00'
 ---
 
 > Setiap pukul 18.00, 233.000 kios di Taiwan menyalakan lampunya secara bersamaan. Tanpa brand terpadu, tanpa interior mewah, bahkan tanpa lokasi tetap, kios-kios kecil yang tampak "tidak profesional" ini menciptakan nilai produksi hampir NT$400 miliar per tahun, menopang 470.000 keluarga. Ini adalah model bisnis paling aneh di dunia, sekaligus eksperimen ekonomi paling sukses Taiwan.

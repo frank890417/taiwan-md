@@ -1,25 +1,24 @@
 ---
-title: 'Văn hóa chợ đêm Đài Loan'
-description: '164 khu chợ đêm được quản lý, Đài Nam có trung bình 38.000 người sở hữu một khu chợ đêm, từ sân chùa đến điểm du lịch quốc tế'
+title: 'Văn hóa chợ đêm'
+description: 'Hình ảnh thu nhỏ của đời sống bình dân Đài Loan. Năm 2023, toàn Đài Loan có 164 chợ đêm được đưa vào danh sách quản lý, trong đó Tainan chiếm tới 49 chợ, trung bình cứ 38.000 người lại có một chợ đêm. Kể từ thời chợ đèn dầu Đạt Đạo Đình (Dadaocheng) dưới triều đại nhà Thanh, lịch sử này đã trải qua 150 năm; vào năm 1987, chợ đêm Lục Hợp tại Cao Hùng đã trở thành chợ đêm du lịch đầu tiên do chính phủ Đài Loan quy hoạch. Một bát hàu chiên giá NT$50 là sợi dây kết nối với ngành nuôi hàu có sản lượng hàng năm khoảng 20.000 tấn, cung cấp một phần ba lượng hàu cho các chợ đêm; món takoyaki kiểu Nhật tại Phùng Giáp (Fengjia) đã được biến tấu thành phong cách Đài Loan, và trà sữa trân châu chính là phát minh thuần túy của người Đài Loan. Chợ đêm không chỉ là nơi để ăn uống, mà còn là minh chứng rõ nét nhất cho sức mạnh mềm của Đài Loan.'
 date: 2026-03-21
 category: 'Food'
-tags:
-  ['chợ đêm', 'ẩm thực đường phố', 'văn hóa', 'du lịch', 'sinh hoạt đời thường']
+tags: ['chợ đêm', 'món ăn nhẹ', 'văn hóa', 'du lịch', 'đời sống bình dân']
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 image: '/article-images/food/shilin-night-market-crowd-2015.webp'
-imageAlt: 'Đám đông tại chợ đêm Shilin'
+imageAlt: 'Dòng người đông đúc tại chợ đêm Thổ Nhĩ Lâm (Shilin)'
 imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-23T01:05:22+08:00'
+translatedAt: '2026-12-18T20:22:07.798479+00:00'
 ---
 
 # Văn hóa chợ đêm Đài Loan

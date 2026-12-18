@@ -1,16 +1,16 @@
 ---
-title: 'Zona de Processamento e Exportação de Kaohsiung: O Campo Experimental Industrial de 72 Hectares que Enviai Taiwan ao Mundo'
-description: 'A Zona de Processamento e Exportação de Kaohsiung, estabelecida em 1966, condensou zonas isentas de impostos, janela única e pedidos de exportação em um único parque industrial, permitindo que operárias, capital estrangeiro e tecnologia co-escrevessem o ponto de partida da globalização de Taiwan.'
+title: 'Zona de Processamento de Exportação de Kaohsiung: O campo de testes industrial de 72 hectares que impulsionou Taiwan para o mundo'
+description: 'Em 3 de dezembro de 1966, foi estabelecida em Qianzhen, Kaohsiung, a primeira zona de processamento de exportação de Taiwan — descrita pelos arquivos do Executivo como a primeira do mundo. Com uma área de 72 hectares, utilizou o sistema de janela única, isenções fiscais e regime portuário para atrair capital estrangeiro, atingindo a saturação em apenas dois anos e empregando mais de 20.000 pessoas. Até junho de 1976, as três zonas de processamento de exportação contavam com 292 empresas voltadas para a exportação, com um investimento de aproximadamente US$ 186,55 milhões, gerando exportações superiores a US$ 2,2 bilhões para 92 países. Após 1986, o parque industrial voltou-se gradualmente para a indústria eletrônica de alta tecnologia e logística global, sendo renomeado em 2021 como Parque Industrial Tecnológico de Qianzhen.'
 date: 2026-08-16
 category: 'History'
 tags:
   [
-    'Zona de Processamento e Exportação de Kaohsiung',
-    'Parque Tecnológico Qianzhen',
+    'Zona de Processamento de Exportação de Kaohsiung',
+    'Parque Industrial Tecnológico de Qianzhen',
     'Milagre Econômico de Taiwan',
     'Trabalho Feminino',
-    'Orientação à Exportação',
-    'Transição Industrial',
+    'Orientação para Exportação',
+    'Transformação Industrial',
   ]
 subcategory: '經濟發展史'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-07T03:53:14.939257+00:00'
+translatedAt: '2026-12-18T18:36:05.951227+00:00'
 ---
 
 **Resumo de 30 segundos:** Em 3 de dezembro de 1966, surgiu em Cianjhen, Kaohsiung, a primeira Zona de Processamento de Exportação (ZPE) de Taiwan, também designada pelos arquivos do Executivo Nacional como a primeira ZPE do mundo. Ela reuniu as funções de zona industrial, zona franca e zona de livre comércio, conectando, por meio de uma janela única, incentivos fiscais e porto, investimento estrangeiro, matérias-primas, fábricas e pedidos de exportação em um só local. Em dois anos, a zona já havia superado o plano original e empregava mais de vinte mil pessoas.[^1]

@@ -1,17 +1,17 @@
 ---
-title: 'Human Magazine: Eine stille Revolution, initiiert durch Fotografie und Text – der Ursprung der Reportageliteratur in Taiwan'
-description: '47 Ausgaben, vier Jahre, eine stille Revolution, die durch Fotografie und Text ausgelöst wurde – der Beginn der Reportageliteratur in Taiwan'
+title: 'Renjian-Magazin'
+description: 'Das von Chen Yingzhen gegründete Reportagemagazin wurde im November 1985 in Taipeh ins Leben gerufen. Es dokumentierte mit Fotografie und Text Bauern, Arbeiter, Ureinwohner und städtische Randgruppen und machte Bilder und Worte zu gleichberechtigten Erzählsprachen. In der 15. Ausgabe 1987 interviewte es Yan Wenshuan und deckte eine andere Seite des Taoyuan-Flughafen-Vorfalls auf; Wang Xin, Guan Xiaorong, Ruan Yizhong, Cai Mingde und andere legten die Tradition der Reportagefotografie. Im September 1989 stellte es aufgrund finanzieller Drucke den Betrieb ein, veröffentlichte in vier Jahren nur 47 Ausgaben, zog aber eine ganze Generation von Schöpfern wie Lan Bozhou heran und bewies, dass die Kraft stiller Aufzeichnung länger leben kann als die Lebensdauer eines Magazins.'
 date: 2026-03-19
 category: 'Culture'
 tags:
   [
-    'Human Magazine',
-    'Chen Ying-zhen',
+    'Renjian-Magazin',
+    'Chen Yingzhen',
     'Reportageliteratur',
     'Reportagefotografie',
-    'Sozialbewegung',
-    '1980er',
-    'Entspannung',
+    'soziale Bewegungen',
+    '1980er Jahre',
+    'Aufhebung des Kriegsrechts',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/人間雜誌.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'b5b5f55230'
 sourceContentHash: 'sha256:2ffcb35d7f3de902'
 sourceBodyHash: 'sha256:b931a657eacbce86'
-translatedAt: '2026-09-25T15:12:52+08:00'
+translatedAt: '2026-12-18T20:24:50.821309+00:00'
 ---
 
 # Human Magazine

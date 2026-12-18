@@ -1,14 +1,14 @@
 ---
-title: 'Soziale Bewegungen in Taiwan während der japanischen Kolonialzeit'
-description: 'In den Kontrollakten des Imperialpolizeibehörden ist eine Landkarte zu finden, wie die Menschen von Taiwan Widerstand leisteten. In den 1920er Jahren brachen drei Linien – parlamentarische Petitionen, Bauernvereinigungen und Untergrundparteien – gleichzeitig auf, doch sie brannten aufeinander.'
+title: 'Sozialbewegungen in Taiwan während der japanischen Kolonialzeit'
+description: 'Am 30. Januar 1921 reichte Lin Hsien-tang gemeinsam mit 178 Personen eine Petition an den japanischen Kaiserlichen Reichstag ein, in der die Einrichtung eines taiwanesischen Parlaments gefordert wurde. Am 17. Oktober desselben Jahres wurde die Taiwanesische Kulturvereinigung gegründet, mit Chiang Wei-shui als Geschäftsführer. Am 10. Juli 1927 wurde die Taiwanesische Volkspartei gegründet, die erste Partei der Taiwaner unter japanischer Herrschaft. 1925 wurden beim Erlin-Zuckerrohrbauern-Vorfall 93 Personen verhaftet. 1926 wurde der Taiwanesische Bauernverband gegründet, der in seiner Blütezeit 24.100 Mitglieder zählte. 1928 wurde die Taiwanesische Kommunistische Partei in Shanghai gegründet. Alle 15 Parlamentspetitionen scheiterten; drei politische Strömungen entstanden gleichzeitig, konkurrierten jedoch miteinander. 1931 starb Chiang Wei-shui an einer Krankheit.'
 date: 2026-04-27
 category: 'History'
 tags:
   [
     'Geschichte',
     'japanische Kolonialzeit',
-    'soziale Bewegungen',
-    'Chiang Wei-shu',
+    'Sozialbewegungen',
+    'Chiang Wei-shui',
     'Lin Hsien-tang',
     'Demokratisierung',
     'Kolonie',
@@ -18,17 +18,17 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-04-27
 lastHumanReview: false
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/police-law-incident-badges-2019.webp'
 imageCredit: '寺人孟子 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8B%E4%BB%B6%E5%85%A5%E7%8D%84%E6%AD%A3%E7%BE%A9%E7%AB%A0%E8%88%87%E5%87%BA%E7%8D%84%E7%B4%80%E5%BF%B5%E7%AB%A0.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:fbdfa92c6cd4f978'
 sourceBodyHash: 'sha256:404b899a07fee60d'
-translatedAt: '2026-09-23T20:45:09+08:00'
+translatedAt: '2026-12-18T17:43:12.377656+00:00'
 ---
 
 # Soziale Bewegungen in Taiwan während der japanischen Kolonialzeit

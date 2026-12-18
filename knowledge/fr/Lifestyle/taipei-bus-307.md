@@ -1,9 +1,9 @@
 ---
-title: 'Le bus 307 : une ligne de surface qui a porté l’enfance de nombreux Taipeiñois'
-description: "En 1969, le « Dayou 12 » est devenu le 307, reliant Songshan, la Gare de Taipei, Ximending, Zhonghe et Banqiao. Sans autoroute, il relie bureaux, écoles, marchés et chemins du retour. De la tarification à trois zones à deux zones, de Dayou Bus à la flotte actuelle, il transporte 16,39 millions de passagers en 2024, préservant la mémoire urbaine sur les rues. L'article retrace son histoire, ses données et ses véhicules."
+title: "Bus 307 : un transport sans autoroute qui a porté de nombreux souvenirs d'enfance"
+description: "La ligne Dayou 12 de 1969 est devenue plus tard la ligne conjointe 307, reliant Songshan, la gare de Taipei, Ximending, Zhonghe et Banqiao. Sans emprunter l'autoroute, elle relie les quartiers d'affaires, les écoles, les marchés et les chemins du retour de l'école. De l'époque des tickets à trois sections à celle des deux sections, de Dayou Bus à la reprise par Taipei Bus et Capital Bus en 2013. En 2023, la fréquence aux heures de pointe était d'environ un bus toutes les 3 à 5 minutes, avec plus de la moitié des 59 véhicules déjà électrifiés ; en 2024, la ligne a transporté environ 16,39 millions de passagers pour un chiffre d'affaires dépassant NT$ 380 millions, laissant derrière elle les souvenirs urbains de différentes générations dans les rues."
 date: 2026-08-21
 category: 'Lifestyle'
-tags: ['Bus', 'Taipei', 'Nouveau Taipei', 'Enfance', 'Transport urbain']
+tags: ['bus', 'Taipei', 'New Taipei', 'enfance', 'transport urbain']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-29T00:13:04.025132+00:00'
+translatedAt: '2026-12-18T17:31:41.885646+00:00'
 ---
 
 ![En 2013, le bus 027-U5 de Capital Bus circule sur la ligne 307](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

@@ -1,13 +1,13 @@
 ---
-title: 'Mäuse in Taipeh: Von der Pestordnung des Gouverneursamtes 1896 bis zum Hantavirus im Bezirk Daan 2026'
-description: 'Im Januar 2026 starb ein siebenzigjähriger Mann im Bezirk Daan an Hantavirus, was der erste Todesfall in Taiwan seit 25 Jahren war. Aber die wahre Wendung der Geschichte ist die „Verbotspflege von Schweinen mit Haushaltsresten“, die im selben Monat eingeführt wurde – als die Schweine nicht mehr Küchenabfälle fraßen, begannen die Ratten, Taipeh zu fressen.'
+title: "Taipeh-Rattenplage: Von der Pestverordnung des Generalgouverneurs 1896 bis zum Hantavirus in Da'an 2026"
+description: "Am 31. Januar 2026 gab das CDC Taiwan bekannt, dass ein Mann über 70 Jahre im Bezirk Da'an an Hantavirus gestorben ist – der erste Fall in Taiwan seit 2001; zwei in der Nähe des Wohnorts der Familie gefangene Wanderratten wiesen Antikörper auf. Ab dem 1. desselben Monats wurde Haushaltsküchenabfall aufgrund des ersten Ausbruchs der Afrikanischen Schweinepest in Taichung im Oktober 2025 vollständig für die Schweinefütterung verboten; die täglich von den Taipeher Reinigungsteams gesammelten rund 126 Tonnen Haushaltsküchenabfall werden nun vollständig kompostiert oder verbrannt. Das Landwirtschaftsministerium hob ab 2015 schrittweise die seit 40 Jahren landesweit durchgeführte Rattenbekämpfungswoche auf landwirtschaftlichen Flächen auf, nachdem Schwarzmilane vergiftet worden waren."
 date: 2026-05-05
 category: 'Society'
 tags:
   [
-    'Stadtthemen',
-    'öffentliche Gesundheit',
-    'Umweltmanagement',
+    'Städtische Themen',
+    'Öffentliche Gesundheit',
+    'Umweltgovernance',
     'Taipeh',
     'Tiere',
     'Küchenabfälle',
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T09:05:05.380854+00:00'
+translatedAt: '2026-12-18T17:33:24.057472+00:00'
 ---
 
 # Rattenbefall in Taipeh: Von der Pestordnung des Gouverneursamtes 1896 bis zum Hantavirus-Fall in Da'an 2026

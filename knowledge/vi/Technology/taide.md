@@ -1,14 +1,14 @@
 ---
-title: 'TAIDE: Đối đầu giữa 7 tỷ và 175 tỷ tham số, tại sao Đài Loan vẫn phải tự phát triển mô hình ngôn ngữ riêng?'
-description: 'Ngày 14/6/2023, Hội đồng Khoa học và Công nghệ Quốc gia (NSTC) đã trình diễn TAIDE, mô hình ngôn ngữ lớn tiếng Trung phồn thể đầu tiên của Đài Loan với 7 tỷ tham số, trong khi đối thủ ChatGPT có tới 175 tỷ. Sau ba năm, TAIDE từ một mô hình 7B đã phát triển thành trợ lý nông nghiệp, dạy tiếng Đài, chấm văn và hỗ trợ công văn. Được huấn luyện bằng dữ liệu bản địa được cấp phép hợp pháp tại Đài Loan để viết thứ tiếng Trung theo thói quen của người dân, nhưng dự án đang vấp phải hai rào cản về năng lực tính toán và dữ liệu; đây là một canh bạc về việc liệu người Đài Loan có thể sở hữu sự lựa chọn của riêng mình hay không.'
+title: 'TAIDE: Đối đầu giữa 7 tỷ tham số và 175 tỷ tham số, tại sao Đài Loan vẫn cần tự phát triển mô hình ngôn ngữ riêng'
+description: 'Ngày 14 tháng 6 năm 2023, Hội đồng Khoa học và Công nghệ Quốc gia (NSTC) đã trình làng TAIDE, mô hình ngôn ngữ lớn tiếng Trung phồn thể đầu tiên của Đài Loan. Dựa trên mô hình mã nguồn mở của Meta, mô hình này chỉ có 7 tỷ tham số; đến tháng 4 năm 2024, phiên bản thương mại LX-7B và phiên bản học thuật/nghiên cứu LX-13B đã được phát hành dưới dạng đăng ký cấp phép. Được huấn luyện bằng các văn bản bản địa có bản quyền hợp pháp, mô hình đã phát triển thành công các ứng dụng như truy vấn nông nghiệp, giảng dạy tiếng Đài Loan, chấm điểm bài luận và trợ lý công văn, với hơn 180.000 lượt tải xuống, đồng thời cũng vấp phải hai rào cản về năng lực tính toán và dữ liệu tiếng Trung phồn thể. Từ năm 2025, dự án sẽ do Trung tâm Mạng Quốc gia tiếp nhận, chiến lược không còn theo đuổi quy mô lớn nhất mà hướng tới xây dựng kho ngữ liệu AI chủ quyền và triển khai trên các thiết bị đầu cuối.'
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
     'TAIDE',
-    'mô hình ngôn ngữ lớn',
-    'tiếng Trung phồn thể',
-    'NSTC',
+    'Mô hình ngôn ngữ lớn',
+    'Tiếng Trung phồn thể',
+    'Hội đồng Khoa học và Công nghệ Quốc gia',
     'AI chủ quyền',
     'AI tạo sinh',
   ]
@@ -26,10 +26,10 @@ rationale:
   where_it_hedges: '經費有 2 億多元與 2 至 3 億元兩種說法，文中用 2 億多元。新模型預計 2026 年底前公布，截稿時尚未見公開釋出紀錄。人工智慧基本法三讀日期多數來源為 2025 年 12 月 23 日，個別來源作 12 月 24 日，文中用 12 月 23 日。'
   whos_pushing_back: '受訪的資深 AI 專家認為 2、3 億元太少，30 億元還差不多。iThome 指出 TAIDE 至今尚未看到實際應用案例。'
 translatedFrom: 'Technology/TAIDE.md'
-sourceCommitSha: '335e1f28d6'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:68ab6c709395c55e'
 sourceBodyHash: 'sha256:04e1789e671b6987'
-translatedAt: '2026-12-17T00:05:39+08:00'
+translatedAt: '2026-12-18T18:47:38.956505+00:00'
 ---
 
 # TAIDE: Đối đầu giữa 7 tỷ và 175 tỷ tham số, tại sao Đài Loan vẫn phải tự phát triển mô hình ngôn ngữ riêng?

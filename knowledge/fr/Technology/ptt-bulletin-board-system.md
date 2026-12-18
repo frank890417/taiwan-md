@@ -1,6 +1,6 @@
 ---
-title: 'PTT : la place publique la plus tenace de Taïwan'
-description: "Un BBS né dans un dortoir en 1995, qui fonctionne encore en interface purement textuelle trente ans plus tard, mais a profondément façonné le langage d'Internet, les débats politiques et la mémoire collective de Taïwan"
+title: 'PTT Bulletin Board System : la place publique la plus tenace de Taïwan'
+description: "Une place publique née dans les dortoirs. En 1995, Tu Yi-chin a lancé PTT depuis un ordinateur 486 dans le dortoir masculin n°8. Trente ans d'autonomie étudiante, à but non lucratif et sans publicité, ont permis de cumuler plus de 1,5 million de comptes enregistrés et vingt mille forums. Le système de vote par nom est apparu bien avant celui de Reddit, et en 2014, PTT est devenu le centre d'information et de mobilisation du mouvement des fleurs tournesols. Les termes « Xiangmin » (citoyen du net) et « Dai feng xiang » (orienter l'opinion) se sont infiltrés dans le langage quotidien taïwanais, et les journalistes l'utilisent comme source pour leurs sujets. En 2018, en raison de la propagation de fausses informations par des comptes fictifs, l'examen des nouveaux comptes a été suspendu, fermant ainsi la porte à la jeune génération. Avec l'ascension de Threads, le réflexe premier pour « prendre le pouls de l'opinion » a déjà changé."
 date: 2026-03-21
 category: 'Technology'
 tags:
@@ -8,7 +8,7 @@ tags:
     'PTT',
     'BBS',
     'culture Internet',
-    'xiāngmín',
+    'Xiangmin',
     'démocratie numérique',
     'médias sociaux',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T23:42:17+08:00'
+translatedAt: '2026-12-18T18:46:44.563819+00:00'
 ---
 
 # PTT 批踢踢 : la place publique la plus tenace de Taïwan
