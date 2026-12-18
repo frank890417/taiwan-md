@@ -4,7 +4,7 @@ description: '台灣中小企業超過171.5萬家，導入AI時卡住的很少�
 date: 2026-12-18
 category: 'Economy'
 tags: ["中小企業", "人工智慧", "AI導入", "數位轉型", "短影音"]
-subcategory: '中小企業'
+subcategory: '經濟發展'
 author: '林思翰'
 featured: false
 lastVerified: 2026-12-18
