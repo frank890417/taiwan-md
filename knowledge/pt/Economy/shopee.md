@@ -1,6 +1,6 @@
 ---
-title: 'Shopee: a trajetória de expansão do império laranja e o jogo da sociedade digital'
-description: 'A Shopee, que chegou a Taiwan em 2015, usou subsídios de frete grátis para derrubar o domínio da PChome e, depois, com mais de 2.500 pontos de retirada, assumiu o controle da última milha da logística; agora, a sul-coreana Coupang vem ganhando terreno por trás. A placa laranja já alcança as vielas, mas as suspeitas de capital continental via Tencent, as vulnerabilidades a golpes que a mantêm no topo do ranking de "marketplaces de alto risco" e as dezenas de milhares de toneladas anuais de resíduos de embalagem também ficaram na sociedade digital de Taiwan.'
+title: 'Shopee: A trajetória de expansão do império laranja e o jogo na sociedade digital'
+description: 'A Shopee, que entrou no mercado de Taiwan em 2015, desencadeou uma guerra do comércio eletrônico com sua interface nativa para dispositivos móveis e subsídios de frete grátis. Após 2020, a plataforma voltou-se para o live commerce social; em 2024, as transmissões ao vivo da Shopee atraíram uma média de 350 milhões de visualizações mensais. O serviço de entrega em pontos de conveniência (store-to-store), iniciado em 2021, ultrapassou 2.500 lojas em 2025, com armários de retirada processando mais de 70% do volume de entregas. Por trás da conveniência, persistem questões sobre o capital chinês via participação da Tencent, vulnerabilidades de fraude que mantêm a plataforma no topo dos rankings de alto risco e o problema não resolvido de mais de 50 mil toneladas anuais de resíduos de embalagens de compras online. A partir de 2024, a empresa também enfrenta o forte desafio da Coupang, da Coreia do Sul.'
 date: 2026-08-05
 category: 'Economy'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Shopee',
     'live commerce',
     'revolução logística',
-    'controvérsia de capital continental',
-    'competição com Coupang',
+    'controvérsia de capital chinês',
+    'competição com a Coupang',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-06T18:32:29+08:00'
+translatedAt: '2026-12-18T15:13:31.497080+00:00'
 ---
 
 # Shopee: a trajetória de expansão do império laranja e o jogo da sociedade digital

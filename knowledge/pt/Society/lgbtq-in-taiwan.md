@@ -1,10 +1,8 @@
 ---
-title: "A Rota Arco-Íris de Taiwan: Da Luta de Rua ao 'Planeta Wai-Meng' do Amor e da Igualdade"
-description: "A Interpretação nº 748 de 2017 do Yuan Judicial abriu o caminho para a legalização do casamento entre pessoas do mesmo sexo em Taiwan. Da luta solitária de Chi Chia-wei ao despertar da educação de gênero por Yeh Yung-chih, até a doçura cotidiana de 'Wai-Wai Meng-Meng', como a comunidade LGBTQ+ de Taiwan escreveu um novo capítulo de igualdade na Ásia com amor e resiliência?"
+title: "Caminho Arco-Íris de Taiwan: Da luta nas ruas ao amor e igualdade de 'Wei-Meng'"
+description: 'Em 1986, Chi Chia-wei peticionou ao Legislativo exigindo a legalização do casamento entre pessoas do mesmo sexo; em 2000, o caso de Yeh Yung-chih impulsionou a aprovação da Lei de Educação para a Igualdade de Gênero em 2004; em 2017, a Interpretação nº 748 do Tribunal Judicial declarou inconstitucional a falta de proteção ao casamento homoafetivo no Código Civil e, em 2019, o Legislativo aprovou uma lei especial, tornando Taiwan o primeiro país da Ásia a legalizar o casamento entre pessoas do mesmo sexo. Até o final de 2024, um total de 32.126 pessoas de casais do mesmo sexo registraram casamento em todo o país, sendo cerca de 22.330 mulheres; em 2025, o Executivo aprovou uma nova proposta de alteração à Lei de Reprodução Assistida para análise do Legislativo.'
 date: 2026-04-30
-author: 'Taiwan.md Contributors'
 category: 'Society'
-subcategory: '人權與平等'
 tags:
   [
     'LGBTQ+',
@@ -12,23 +10,25 @@ tags:
     'Taiwan',
     'Chi Chia-wei',
     'Yeh Yung-chih',
-    'Wai-Wai Meng-Meng',
+    'Wei-Meng',
     'Igualdade de direitos',
-    'Lei de reprodução assistida',
-    'Casamento entre pessoas do mesmo sexo transfronteiriço',
+    'Lei de Reprodução Assistida',
+    'Casamento homoafetivo internacional',
     'Adoção conjunta',
   ]
-readingTime: 12
+subcategory: '人權與平等'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
-featured: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/LGBTQ.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:2dceb8d4eac7775f'
 sourceBodyHash: 'sha256:693cd449aa89ed1d'
-translatedAt: '2026-07-25T12:13:33+08:00'
+translatedAt: '2026-12-18T15:01:56.593536+00:00'
 ---
 
 > **Visão geral em 30 segundos:** Em 2017, o Yuan Judicial de Taiwan emitiu a Interpretação nº 748, declarando inconstitucional a falha do Código Civil em proteger o casamento entre pessoas do mesmo sexo, escrevendo uma página fundamental para a legalização do casamento homoafetivo na Ásia. Esta rota arco-íris percorreu a luta solitária de décadas de Chi Chia-wei, o despertar da educação de gênero provocado pelo caso Yeh Yung-chih, e a lamentável partida do professor Pierre Binetruy, culminando na aprovação de uma lei especial em 2019. Até o final de 2024, mais de 30 mil casais do mesmo sexo já haviam completado o registro de casamento em todo o país. Hoje, com casais homoafetivos como "Wai-Wai Meng-Meng" exibindo seu amor cotidiano nas redes sociais, a compreensão e aceitação da comunidade LGBTQ+ de Taiwan continuam a se aprofundar, mas questões como a lei de reprodução assistida, direitos parentais transfronteiriços e legislação antidiscriminação ainda aguardam aperfeiçoamento.

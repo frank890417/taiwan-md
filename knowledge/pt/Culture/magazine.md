@@ -1,20 +1,20 @@
 ---
-title: 'Revistas de Taiwan: de "Liberdade da China" a "Perfil Inteligente", uma história de leitura virada página a página, agora deslizada página a página'
-description: 'Em 1960, Lei Chen foi preso por dez anos devido à "Liberdade da China"; em 2024, a "Perfil Inteligente", que acompanhou 1,83 milhão de famílias por 35 anos, encerrou as assinaturas impressas; em 2025, a "Seleções do Reader''s Digest" em chinês apagou-se após 60 anos. O que os leitores de Taiwan viravam páginas para ler, agora deslizam para passar.'
+title: "Revistas de Taiwan: De 'Liberdade na China' ao 'IQ Kids', uma história da leitura entre páginas folheadas e telas deslizadas"
+description: "Em 4 de setembro de 1960, Lei Chen foi condenado a dez anos de prisão devido à revista 'Liberdade na China'; em agosto de 1979, a revista 'Beautyland' foi lançada, alcançando rapidamente uma tiragem de 80 mil exemplares. Em junho de 1981, a 'CommonWealth Magazine' foi fundada por Yin Yun-peng, que na época era correspondente do Wall Street Journal em Taiwan; em 31 de maio de 2001, a edição taiwanesa da 'Next Magazine' foi lançada, encerrando sua versão impressa em 4 de abril de 2018. Em janeiro de 2024, a mensal 'IQ Kids' anunciou o fim das assinaturas impressas, encerrando um ciclo de 35 anos desde sua fundação em 1989, tendo acompanhado 1,83 milhão de famílias; em julho de 2025, a edição em chinês da 'Reader's Digest' encerrou suas atividades após 60 anos de publicação."
 date: 2026-05-11
 category: 'Culture'
 tags:
   [
-    'revistas de Taiwan',
-    'história da mídia',
-    'transformação digital',
-    'Liberdade da China',
-    'Ilha Formosa',
-    'Revista Global Views',
+    'Revistas de Taiwan',
+    'História da mídia',
+    'Transformação digital',
+    'Liberdade na China',
+    'Beautyland',
+    'CommonWealth Magazine',
     'Next Magazine',
-    "Seleções do Reader's Digest",
-    'Perfil Inteligente',
-    'movimento tangwai',
+    "Reader's Digest",
+    'IQ Kids',
+    'Movimento Tangwai',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-07-28T03:07:44+08:00'
+translatedAt: '2026-12-18T15:28:58.469520+00:00'
 ---
 
 # Revistas de Taiwan: de "Liberdade da China" a "Perfil Inteligente", uma história de leitura virada página a página, agora deslizada página a página
