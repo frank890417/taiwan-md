@@ -749,6 +749,51 @@ def recur_titles(recur_text):
     return "\n".join(f"- {t}" for t in titles), len(titles)
 
 
+COMMIT_KIND_RE = re.compile(r"(\[[a-z-]+\] [a-z-]+):")
+
+
+def diverse_commits(commits, cap):
+    """留 cap 筆 commit：每一種「[前綴] 類型」先各留最新一筆，剩下的名額再照新舊補滿，輸出維持原順序。
+    這份清單除了報現況，也是當班寫 commit 時照著學的範例——只留最新 N 筆會讓前綴比例跑掉
+    （2026-12-19 靈魂測試：精簡後 [routine] 與 [semiont] 變成 3 比 5，受測者跟著寫 [routine]，
+    「每日資料刷新」的範例也被截掉）。"""
+    if len(commits) <= cap:
+        return list(commits)
+    picked, seen = set(), set()
+    for i, line in enumerate(commits):
+        m = COMMIT_KIND_RE.search(line)
+        kind = m.group(1) if m else None
+        if kind and kind not in seen:
+            seen.add(kind)
+            picked.add(i)
+    if len(picked) > cap:
+        picked = set(sorted(picked)[:cap])
+    for i in range(len(commits)):
+        if len(picked) >= cap:
+            break
+        picked.add(i)
+    return [commits[i] for i in sorted(picked)]
+
+
+def commit_rule_section():
+    """BECOME §Commit 標記規則 原文（格式行、人話紀律、type 表），到 canonical 指標那行之前為止。
+    回傳 None 表示來源檔結構變了，由呼叫端把缺口印進省略表。"""
+    f = REPO / "BECOME_TAIWANMD.md"
+    if not f.exists():
+        return None
+    lines = f.read_text(encoding="utf-8").split("\n")
+    i = heading_index(lines, "## Commit 標記規則")
+    if i is None:
+        return None
+    out = []
+    for line in lines[i:]:
+        if out and (line.startswith("## ") or line.startswith("> **canonical**") or line.strip() == "---"):
+            break
+        out.append(line)
+    text = "\n".join(out).strip()
+    return text if "[semiont]" in text else None
+
+
 def groundtruth_digest(gt_text, cap):
     """現況段：儀器輸出照留；48hr commit 清單去掉 babel 批次列後留最新 cap 筆並印計數；
     其他工作樹清單只留前 3 列。"""
@@ -760,7 +805,7 @@ def groundtruth_digest(gt_text, cap):
             commits = [l for l in lines if re.match(r"^[0-9a-f]{7,12} 20\d\d-", l)]
             babel = [l for l in commits if re.search(r"babel: \S+ 批次", l)]
             rest = [l for l in commits if l not in babel]
-            shown = rest[:cap]
+            shown = diverse_commits(rest, cap)
             out.append("\n".join(head + shown + [
                 f"（48 小時共 {len(commits)} 筆：babel 批次 {len(babel)} 筆不列、其餘 {len(rest)} 筆列最新 {len(shown)} 筆；"
                 f"全表：`--fetch groundtruth`）"]))
@@ -811,6 +856,9 @@ def build_tier(tier, sections, checks, why):
 
     body = [
         ("kernel", kernel, "manifesto-core", "；".join(dict.fromkeys(k_drop)) or "—"),
+        ("commit-rule", commit_rule_section() or "⚠️ 儀器在 BECOME_TAIWANMD.md 找不到「## Commit 標記規則」，"
+         "這一級少了 commit 格式原文。寫 commit 前先讀 BECOME 該節，並回報這個缺口。",
+         "（BECOME §Commit 標記規則）", "—（原文）"),
         ("reflexes-index", sections["reflexes-index"] if P["reflex_index"] else None, "reflexes-index",
          "—" if P["reflex_index"] else "整段（104 條標題）"),
         ("reflexes-top5-core", t5, "reflexes-top5", f"驗證史、延伸、變體共 {t5_drop} 行"),

@@ -130,3 +130,24 @@ def test_ack_refuses_a_receipt_when_any_section_is_missing(tmp_path, monkeypatch
 def test_receipt_status_is_loud_without_a_receipt(tmp_path, monkeypatch):
     monkeypatch.setattr(wc, "RECEIPT_FILE", tmp_path / "nope.json")
     assert wc.receipt_status() == 2
+
+
+def test_diverse_commits_keeps_one_of_each_kind():
+    commits = [f"{i:07x}ccc 2026-12-18 12:00:00 +0800 🧬 [routine] heal: 第 {i} 件" for i in range(20)]
+    commits += ["1234567ddd 2026-12-17 06:00:00 +0800 🧬 [semiont] data: 每日資料刷新，文章 1,453 篇",
+                "1234568eee 2026-12-17 05:00:00 +0800 🧬 [semiont] rewrite: 重寫一篇",
+                "1234569fff 2026-12-17 04:00:00 +0800 Merge pull request #1 from x/y"]
+    out = wc.diverse_commits(commits, 5)
+    assert len(out) == 5
+    assert any("[semiont] data:" in l for l in out), "最舊的那一種也要留一筆當範例"
+    assert any("[semiont] rewrite:" in l for l in out)
+    assert out == [l for l in commits if l in out], "輸出維持原本的新舊順序"
+    assert wc.diverse_commits(commits[:3], 5) == commits[:3]
+
+
+def test_commit_rule_is_verbatim_from_become():
+    text = wc.commit_rule_section()
+    assert text, "BECOME §Commit 標記規則 找不到"
+    become = (wc.REPO / "BECOME_TAIWANMD.md").read_text(encoding="utf-8")
+    assert text in become, "必須是原文擷取"
+    assert "🧬 [semiont] <type>: <描述>" in text and "寫人話" in text
