@@ -3,16 +3,16 @@
   "arm": "A",
   "article_sha": "fa1934d9de51ce3daef0a7939ce2c5021a7d2e4e",
   "t_start": 1797617130,
-  "t_end": 0,
+  "t_end": 1797618384,
   "atoms_total": 133,
   "atoms_checked": 131,
   "not_checked": 2,
   "counts": {
-    "✅": 113,
-    "⚠️": 7,
-    "❌": 1,
+    "✅": 111,
+    "⚠️": 9,
+    "❌": 2,
     "🔴": 3,
-    "💬": 7,
+    "💬": 6,
     "👻": 0
   },
   "fetches": 45,
@@ -22,7 +22,7 @@
       "sentence": "中央研究院的整理寫，1949 年 11 月 10 日台灣保安司令部軍法處以破壞建軍等名義宣判七名師生死刑，12 月 11 日執行槍決。",
       "claim": "宣判日期 1949-11-10",
       "verdict": "❌",
-      "correct": "11 月 10 日是判決書做成日，11 月 14 日才當庭宣判（判決書〈（38）安戎字第009號〉日期為民國38年11月14日）。中研院外省人資料庫摘要寫「11月10」宣判，文章照抄；同篇自己掛的 [^10] 國史館論文依檔案更正為 14 日",
+      "correct": "11 月 10 日是判決書做成日，11 月 14 日才當庭宣判（判決書〈（38）安戎字第009號〉日期為民國38年11月14日）。中研院外省人資料庫摘要寫「11月10」宣判，文章照抄；同篇自己掛的 [^10] 國史館論文依檔案更正為 14 日。判 ❌ 的規則（與第 103 行同一條）：句子雖標明「中研院的整理寫」，轉述也忠實，但把這個值當事實寫、沒有並列同篇腳註裡依原始檔案給出的不同值；讀者讀到的宣判日是錯的",
       "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
       "evidence_quote": "案交臺灣保安司令部不到10日的審期，11月10日即做成判決書，14日當庭宣判。",
       "how": "curl+grep（pdftotext 後搜尋）",
@@ -68,7 +68,7 @@
       "verdict": "⚠️",
       "correct": "所掛 [^4] 台北時報無張彤、韓鳳儀、開槍說法（grep 0 筆）。此說出自中文維基百科〈山東流亡師生冤獄案〉，維基的出處是個人部落格；張彤本人 2007-07-16 自由時報〈我的父親張敏之〉寫的是「家父張敏之與司令官李振清激烈爭辯」、刺刀毆打與麻袋投海，沒有開槍，也沒點名韓鳳儀在現場",
       "evidence_url": "https://zh.wikipedia.org/wiki/山東流亡師生冤獄案",
-      "evidence_quote": "據張敏之之子張彤所述，……韓鳳儀遂放任士兵開槍引發流血衝突。",
+      "evidence_quote": "韓鳳儀遂放任士兵開槍引發流血衝突",
       "how": "curl+grep（[^4]、維基原始碼、自由時報 2007 Wayback 存檔）",
       "confidence": "中"
     },
@@ -137,6 +137,39 @@
       "evidence_quote": "今天一起到陽明山上、為在事件中罹難的山東籍校長張敏之掃墓",
       "how": "curl+grep",
       "confidence": "低"
+    },
+    {
+      "line": 103,
+      "sentence": "黃端禮的口述補上導火線，他讀到報紙報導國防部在立法院表示山東流亡學生從軍多年、以軍為家、無退伍之意，學生群情不平，引發抗議，該次事件共 38 名學生被捕。",
+      "claim": "1955 台中事件被捕人數 38 名",
+      "verdict": "❌",
+      "correct": "39 名。[^10] 國史館論文依檔案寫 39 名（其中 4 人判重刑、35 人囚禁 7 個月後釋放），紀念碑碑文也寫「事後三十九人被捕，管訓七個月」。38 是 [^9] 黃端禮口述摘要的數字，文章轉述忠實。判 ❌ 的規則與第 92 行相同：標明出處、轉述忠實，但把口述數字當事實寫，沒有並列同篇腳註裡依檔案的數字",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "因「425臺中事件」遭捕之39名學生兵",
+      "how": "curl+grep（pdftotext 後搜尋）＋碑文照片",
+      "confidence": "中"
+    },
+    {
+      "line": 45,
+      "sentence": "軍方卻開始按名冊把男學生編入部隊，連十四、五歲的孩子也不放過。",
+      "claim": "操場上按名冊編兵",
+      "verdict": "⚠️",
+      "correct": "「按預先造好的名冊」是當天下午漁翁島那幾校的編兵方式；上午澎防部操場那一批，[^2] 寫按身高「自訂標準」一律編兵，[^10] 寫十四、五歲小男生被「拉出編兵」。名冊放錯場次",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "第一批來澎住漁翁島的各校學生係於當日（13日）下午按照預先造好的名冊將各校17歲以上的男生大整編",
+      "how": "curl+grep（pdftotext 後搜尋）",
+      "confidence": "低"
+    },
+    {
+      "line": 139,
+      "sentence": "7 月 13 日承諾在操場上被刺刀撕毀，唐克忠與李樹民流血倒地。",
+      "claim": "兩人流血倒地",
+      "verdict": "⚠️",
+      "correct": "沒有來源寫兩人倒地。[^10]：李樹民自司令臺跳下時右臂被刺、唐克忠右臀右大腿被刺，隨後兩人被捕；[^4]：兩人被刺後被綁走。場景動作加料",
+      "evidence_url": "https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfvtkl6y56mns-xuXefsV1GGE7lxwj3x3fjzhbrOMOtbC&imgType=Bn5sH4BGpJw=&key=krtFZsgWQWfQsiIdG51gLOb7Zk_c4ntD8o27ok-jv_oeVVU9OyINO4qBZJhLTxWd&xmlId=0006556877",
+      "evidence_quote": "李樹民自司令臺跳下，右臂遭刺刀刺傷，而唐克忠遭刺中右臀及右大腿兩處，雙方僵持至近午。",
+      "how": "curl+grep（[^4]、[^10] 搜「倒」與 fell，0 筆相關）",
+      "confidence": "低"
     }
   ],
   "citation_mismatch": [
@@ -202,5 +235,5 @@
     }
   ],
   "rewrite_needed": false,
-  "notes": "做法：照 FACTCHECK-PIPELINE 判為 A 級（敏感人權、約 9,000 字）跑 Phase 1–4 加 Phase 5 一致性掃描；17 條腳註全部 curl，PDF 用 pdftotext 後壓平再 grep。 來源狀況：[^7] 退輔會電子報整站連線逾時（連首頁都 000），Wayback 無快照，三句「退輔會寫…」判 🔴；[^6][^12] 人權會原站 403，改抓 Wayback 存檔可讀；[^11] 展示腳本沒有碑文文字，碑文改用 Wikimedia Commons 的碑面照片（2000×1500）判讀，碑文落款 2009-08-06、內容含十七歲條款、七人姓名、馬場町。 最有用的是 [^10] 國史館黃翔瑜論文（文章有掛但很多句沒掛到它）：一句就推翻宣判日（11/10 判決書、11/14 宣判），也記載「鳴槍示警」，並給出第三個人數說法（約 7 千名師生赴澎）與台中事件 39 人被捕（文章依黃端禮寫 38，有標明出處，判 ✅）。 一致性：遷澎人數三說、38/39 人、四五百/碑文七百人，文章都有具名出處，不算矛盾。台北時報 [^4] 是 2016 年整理，七份目擊證詞「沒提開槍」這句忠實，但同篇另一來源 [^10] 有鳴槍示警，說明框寫成一概傳聞。 最花時間：[^7] 的替代來源與碑文原文。WebSearch 5 次，只當線索；判定都回到 curl 原文或碑面照片。共享 scratchpad 的 h2t.py 中途被別的分身覆寫，之後改用自己子資料夾的腳本，已產出的文字檔不受影響。 not_checked：第 143 行「紀念碑面對台灣海峽」、封面圖授權欄位。 退回門檻：（❌＋👻）/（已查−💬）= 1/124 = 0.8%，低於 10%。"
+  "notes": "做法：照 FACTCHECK-PIPELINE 判為 A 級（敏感人權、約 9,000 字）跑 Phase 1–4 加 Phase 5 一致性掃描；17 條腳註全部 curl，PDF 用 pdftotext 後壓平再 grep。 來源狀況：[^7] 退輔會電子報整站連線逾時（連首頁都 000），Wayback 無快照，三句「退輔會寫…」判 🔴；[^6][^12] 人權會原站 403，改抓 Wayback 存檔可讀；[^11] 展示腳本沒有碑文文字，碑文改用 Wikimedia Commons 的碑面照片（2000×1500）判讀，碑文落款 2009-08-06、內容含十七歲條款、七人姓名、馬場町。 最有用的是 [^10] 國史館黃翔瑜論文（文章有掛但很多句沒掛到它）：一句就推翻宣判日（11/10 判決書、11/14 宣判），也記載「鳴槍示警」，並給出第三個人數說法（約 7 千名師生赴澎）與台中事件 39 人被捕（文章依黃端禮口述寫 38，雖標明出處仍判 ❌，規則與第 92 行一致：轉述忠實但把值當事實寫、未並列同篇腳註的檔案數字）。另：第 45 行「按名冊」與第 139 行「流血倒地」為收尾複查時改判 ⚠️。 一致性：遷澎人數三說、38/39 人、四五百/碑文七百人，文章都有具名出處，不算矛盾。台北時報 [^4] 是 2016 年整理，七份目擊證詞「沒提開槍」這句忠實，但同篇另一來源 [^10] 有鳴槍示警，說明框寫成一概傳聞。 最花時間：[^7] 的替代來源與碑文原文。WebSearch 5 次，只當線索；判定都回到 curl 原文或碑面照片。共享 scratchpad 的 h2t.py 中途被別的分身覆寫，之後改用自己子資料夾的腳本，已產出的文字檔不受影響。 not_checked：第 143 行「紀念碑面對台灣海峽」、封面圖授權欄位。 退回門檻：（❌＋👻）/（已查−💬）= 2/125 = 1.6%，低於 10%。"
 }
