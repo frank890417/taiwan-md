@@ -1,17 +1,24 @@
 ---
-title: 'Taiwanische Teekultur'
-description: 'Eine Insel, die von den internationalen Teeherren ausgeschlossen war und dadurch ein goldenes Zeitalter der Tees geschaffen hat; schließlich eroberte sie die Welt mit einem Milchgetränk, das „kleine Snacks“ enthält.'
+title: 'Taiwanesische Teekultur'
+description: '1869 brachte John Dodd 210.000 Jin „Formosa Oolong“ von Dadaocheng nach New York. 1934 unterzeichneten Indien, Sri Lanka und andere Schwarztee-Großmächte das Internationale Teebegrenzungsabkommen; das ausgeschlossene Taiwan erlebte stattdessen eine goldene Ära: Der Schwarzteeexport stieg von 3,29 Millionen Kilogramm 1934 auf 5,8 Millionen Kilogramm 1937 und machte 52 % des Exports dieses Jahres aus. Der Exportstopp 1975 markierte die Wende zum Inlandsmarkt; 1983 experimentierte man mit Schaum-Schwarztee, 1987 fügte Lin Hsiu-hui Tapiokaperlen zur Milchtee hinzu und läutete die Ära der handgeschüttelten Getränke ein. 2024 erreichte der Umsatz taiwanesischer handgeschüttelter Getränke 133,13 Milliarden New Taiwan Dollar bei 16.070 Filialen landesweit.'
 date: 2026-03-23
 category: 'Food'
 tags:
-  ['Essen', 'Teekultur', 'Oolongtee', 'Bergtee', 'BubbleTea', 'Perlenmilchtee']
+  [
+    'Essen',
+    'Teekultur',
+    'Oolong-Tee',
+    'Hochlandtee',
+    'Handgeschüttelte Getränke',
+    'Perlmilchtee',
+  ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: 'Teebeutelverpackung von Formosa Oolong von Jacksons of Piccadilly in Großbritannien'
+imageAlt: 'Verpackung von Jacksons of Piccadilly Formosa Oolong aus Großbritannien'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -19,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T21:26:14+08:00'
+translatedAt: '2026-12-18T21:31:40.060085+00:00'
 ---
 
 # Taiwanische Teekultur
