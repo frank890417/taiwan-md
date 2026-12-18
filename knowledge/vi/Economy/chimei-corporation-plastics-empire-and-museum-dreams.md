@@ -1,20 +1,15 @@
 ---
-title: 'Công ty Chimei: Vương quốc acrylic của Hứa Văn Long và giấc mơ bảo tàng'
-description: 'Từ một nhà máy nhỏ tại Nhân Đức, Đài Nam năm 1960, Hứa Văn Long xây dựng một đế chế chất liệu ABS lớn nhất Châu Á, đồng thời sáng lập Bảo tàng Chimei để phục vụ xã hội. Chứng minh rằng doanh nghiệp Đài Loan có thể vừa thành công trong kinh doanh vừa quan tâm đến nhân văn'
-translatedFrom: 'Economy/台灣企業：奇美實業.md'
-sourceCommitSha: '18157ab5d'
-sourceContentHash: 'sha256:ae9b504389b6e4fd'
-sourceBodyHash: 'sha256:318b91e549ea3a09'
-translatedAt: '2026-08-09T12:06:28+08:00'
+title: 'Chimei: Vương quốc Acrylic và giấc mơ bảo tàng của Hứa Văn Long'
+description: 'Năm 1960, khi mới 34 tuổi, Hứa Văn Long từ một người làm khuôn nhựa đã thành lập Chimei tại Nhân Đức, Tainan, bắt đầu khởi nghiệp với nhựa acrylic. Vào thập niên 1970, doanh nghiệp lấn sân sang mảng nhựa ABS và hiện đã vươn lên trở thành một trong năm nhà cung cấp ABS lớn nhất thế giới với thị phần khoảng 8 đến 10%. Tính đến năm 2024, năng lực sản xuất hàng năm đạt 1 triệu tấn với hơn 2.000 mã sản phẩm và tích lũy hơn 1.500 bằng sáng chế đã đăng ký. Tập đoàn thành lập Chimei Electronics vào năm 2002 và sáp nhập với Innolux vào năm 2010. Ông Hứa Văn Long đã dành NT$2 tỷ để xây dựng Bảo tàng Chimei, mở cửa miễn phí từ năm 2015, và ông đã qua đời vào ngày 27 tháng 2 năm 2023 ở tuổi 94.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
-    'Economy',
-    'doanh nghiệp',
-    'hóa chất',
-    'chất liệu cao phân tử',
-    'doanh nghiệp Đài Nam',
+    'Kinh tế',
+    'Doanh nghiệp',
+    'Công nghiệp hóa chất',
+    'Vật liệu polymer',
+    'Doanh nghiệp Tainan',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -22,6 +17,11 @@ readingTime: 8
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
+translatedFrom: 'Economy/台灣企業：奇美實業.md'
+sourceCommitSha: 'c6a935a7c4'
+sourceContentHash: 'sha256:ae9b504389b6e4fd'
+sourceBodyHash: 'sha256:318b91e549ea3a09'
+translatedAt: '2026-12-18T16:11:40.007727+00:00'
 ---
 
 > **Tổng quan 30 giây:** Công ty Chimei do Hứa Văn Long thành lập năm 1960, khởi đầu từ một nhà máy nhỏ ở Nhân Đức, Đài Nam, phát triển thành nhà cung cấp nhựa ABS lớn thứ năm toàn cầu (tính đến năm 2024), sản phẩm được ứng dụng rộng rãi trong ngành ô tô, điện tử, đồ gia dụng. Hứa Văn Long cũng sáng lập Bảo tàng Chimei, mở cửa miễn phí cho công chúng từ năm 2015, là một trong những bảo tàng tổng hợp được tài trợ tư nhân lớn nhất Đài Loan.
