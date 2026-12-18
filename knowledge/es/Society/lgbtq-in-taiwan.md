@@ -1,33 +1,34 @@
 ---
-title: 'El arcoíris de Taiwán: de las protestas callejeras al amor y la igualdad en el "Planeta Weimeng"'
-description: 'En 2017, la Interpretación n.º 748 del Yuan Judicial de Taiwán abrió el camino hacia la legalización del matrimonio homosexual. Desde la lucha en solitario de Chi Chia-wei, pasando por la concienciación sobre educación de género a raíz del caso de Yeh Yong-chih, hasta la dulzura cotidiana de "Weimeng", ¿cómo ha escrito la comunidad LGBTQ+ de Taiwán un nuevo capítulo de igualdad en Asia con amor y resiliencia?'
+title: 'El camino arcoíris de Taiwán: de las protestas callejeras al amor y la igualdad de «Wei-Meng Planet»'
+description: 'En 1986, Chi Chia-wei presentó una petición ante el Legislativo exigiendo la legalización del matrimonio entre personas del mismo sexo; en el año 2000, el caso de Yeh Yung-chih impulsó la aprobación de la Ley de Educación sobre Igualdad de Género en 2004; en 2017, la Interpretación No. 748 del Judicial Yuan declaró inconstitucional que el Código Civil no protegiera el matrimonio igualitario, y en 2019 el Legislativo aprobó una ley especial, convirtiendo a Taiwán en el primer país de Asia en legalizar el matrimonio entre personas del mismo sexo. Hasta finales de 2024, un total de 32,126 personas de parejas del mismo sexo se han registrado para casarse, de las cuales aproximadamente 22,330 son mujeres; en 2025, el Yuan Ejecutivo aprobó nuevamente una propuesta de enmienda a la Ley de Reproducción Asistida para su revisión por parte del Legislativo.'
 date: 2026-04-30
-author: 'Taiwan.md Contributors'
-category: Society
+category: 'Society'
 tags:
   [
-    LGBTQ+,
-    matrimonio homosexual,
-    Taiwán,
-    Chi Chia-wei,
-    Yeh Yong-chih,
-    Weimeng,
-    igualdad,
-    Ley de Reproducción Asistida,
-    matrimonio homosexual transnacional,
-    adopción conjunta,
+    'LGBTQ+',
+    'Matrimonio entre personas del mismo sexo',
+    'Taiwán',
+    'Chi Chia-wei',
+    'Yeh Yung-chih',
+    'Wei-Wei Meng-Meng',
+    'Igualdad de derechos',
+    'Ley de Reproducción Asistida',
+    'Matrimonio igualitario transnacional',
+    'Adopción conjunta',
   ]
-readingTime: 12
+subcategory: '人權與平等'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Society/LGBTQ.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Society/LGBTQ.md'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:2dceb8d4eac7775f'
 sourceBodyHash: 'sha256:693cd449aa89ed1d'
-translatedAt: 2026-05-02T01:17:17+08:00
-featured: false
+translatedAt: '2026-12-18T14:57:52.953995+00:00'
 ---
 
 > **Resumen en 30 segundos:** En 2017, la Interpretación n.º 748 del Yuan Judicial de Taiwán declaró inconstitucional que el Código Civil no garantizara el matrimonio homosexual, marcando un hito clave en la legalización del matrimonio entre personas del mismo sexo en Asia. Este camino arcoíris ha recorrido décadas de lucha en solitario por parte de Chi Chia-wei, la concienciación sobre educación de género a raíz del caso de Yeh Yong-chih y la triste muerte del profesor Jacques Picoux, culminando en la aprobación de una ley especial en 2019. A finales de 2024, más de 30 000 parejas del mismo sexo habían registrado su matrimonio en todo el país. Hoy, con parejas LGBTQ+ como "Weimeng" que muestran su amor cotidiano a través de las redes sociales, la comprensión y aceptación de la comunidad LGBTQ+ en Taiwán continúan profundizándose, aunque cuestiones como la Ley de Reproducción Asistida, los derechos de las familias transnacionales y la legislación contra la discriminación aún requieren mejoras.

@@ -1,15 +1,15 @@
 ---
-title: 'Palakaw: El apartamento de tres niveles para peces y el contrato ecológico del humedal de Fataan'
-description: 'En el humedal de Fataan, en Hualien, el pueblo Amis utiliza "desechos" naturales para construir hábitats de tres niveles para peces y camarones. Esta técnica tradicional, llamada "Palakaw", no se basa en la caza, sino en el intercambio con la naturaleza a través de la "generosidad".'
+title: "Palakaw: El apartamento de tres niveles para peces y el contrato ecológico del humedal de Mata'an"
+description: "Palakaw es un método de pesca en humedales transmitido por la tribu Amis de Mata'an, en el municipio de Guangfu, Hualien. Su significado original en lengua indígena es transformar los desechos de la vida cotidiana en hogares para peces y camarones. Los miembros de la tribu construyen tres niveles de hábitats utilizando grandes tubos de bambú, ramas de árboles de ficus (jiuqiong) y plantas acuáticas, permitiendo que las anguilas, los peces pequeños y los camarones, y las tilapias vivan en diferentes estratos para luego ser recolectados con cestas o redes. Los espacios entre las ramas permiten que las crías escapen, creando un sistema de pesca sostenible y moderada. En 2021, obtuvo el derecho exclusivo de creación de sabiduría tradicional de los pueblos indígenas, siendo considerado un pionero del conocimiento ecológico tradicional y de los arrecifes artificiales."
 date: 2026-05-08
 category: 'Nature'
 tags:
   [
     'Pueblo Amis',
-    'Fataan',
+    "Mata'an",
     'Palakaw',
-    'sabiduría ecológica',
-    'técnicas de pesca tradicional',
+    'Sabiduría ecológica',
+    'Método de pesca tradicional',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-05T04:18:05+08:00'
+translatedAt: '2026-12-18T15:07:20.582379+00:00'
 ---
 
 > **Resumen en 30 segundos:** El «Palakaw» es una sabiduría ecológica de pesca transmitida durante milenios por el pueblo Amis de la tribu de Fataan, en Hualien. Los miembros de la comunidad utilizan tubos de bambú, ramas y plantas acuáticas para construir un «apartamento de tres niveles» en el humedal, simulando un hábitat natural para atraer a las especies. Este método de «pesca sin captura» es pionero en la tecnología de arrecifes artificiales en Taiwán y un modelo global de Conocimiento Ecológico Tradicional (TEK) ante los ojos de la academia moderna: un contrato sostenible de coexistencia entre el ser humano y la naturaleza.
