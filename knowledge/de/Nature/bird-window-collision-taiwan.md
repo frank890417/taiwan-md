@@ -1,16 +1,16 @@
 ---
-title: 'Vogelschläge in Taiwan: Unsichtbare Stadtkiller'
-description: 'Tiefgreifende Analyse der taiwanesischen Vogelschlag-Problematik durch Glasfassaden, wissenschaftliche Grundlagen, saisonale Auswirkungen, Fallstudien und Rechtsentwicklung für vogelfreundliche Gebäude.'
+title: 'Vogelschlag an Fenstern in Taiwan: Der unsichtbare Killer der Stadt'
+description: 'In den Meldungen über Taiwans Wildvögel, die durch Kollisionen mit Gebäudeglas sterben, macht der Taiwan-Bartvogel mit 17,67 % den größten Anteil aus, gefolgt von der Grünflügeltaube (9,59 %), dem Sperling (5,34 %), der Perlhalstaube (5,29 %) und dem Haubenhabicht. Frühling und Herbst während des Vogelzugs sowie der Sommer von Juni bis August, wenn Jungvögel fliegen lernen, sind die Hochphasen; die Forschungsgruppe für Fensterkollisionen der National Taiwan University (NTU) hat in den letzten fünf Jahren mehr als 300 Fälle auf dem Campus registriert, wobei einige als Grüngebäude zertifizierte Gebäude aufgrund ihrer großen Glasflächen zu Hotspots wurden. Das Architecture and Building Research Institute des Innenministeriums plant für 2026, vogelfreundliche Anti-Kollisions-Designs in die Bewertungsindikatoren für Grüngebäude aufzunehmen.'
 date: 2026-03-23
 category: 'Nature'
 tags:
   [
-    'Vogelschlag',
+    'Fensterkollisionen',
     'Vogelschutz',
-    'Ökologisch freundliche Architektur',
-    'Bürgerwissenschaft',
-    'Taiwan Raptor Research Committee',
-    'Grüne Gebäude',
+    'ökologisch verträgliches Bauen',
+    'Citizen Science',
+    'Taiwan Greifvogel-Forschungsgesellschaft',
+    'Grüngebäude',
   ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
@@ -18,12 +18,12 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 readingTime: 15
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Nature/台灣鳥類窗殺議題.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:7b5c9a385e90141f'
 sourceBodyHash: 'sha256:e55bf8d3c335463a'
-translatedAt: '2026-09-09T14:15:07+08:00'
+translatedAt: '2026-12-18T02:01:09.622803+00:00'
 ---
 
 > **30-Sekunden-Überblick**
