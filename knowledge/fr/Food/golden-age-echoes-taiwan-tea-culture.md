@@ -1,16 +1,16 @@
 ---
-title: 'La culture du thé à Taïwan'
-description: "Une petite île exclue du Pacte international de limitation des productions de thé a ainsi créé l'âge d'or de l'industrie du thé, pour finalement conquérir le monde avec une tasse de bubble tea servie avec des « petits pâtés »."
+title: 'Culture du thé à Taïwan'
+description: "En 1869, Dud de transporta 210 000 jin de « Formosa Oolong » de Dadaocheng vers New York. En 1934, alors que les grandes puissances productrices de thé noir comme l'Inde et le Sri Lanka signaient l'Accord international sur la limitation de la production de thé, Taïwan, exclue de cet accord, connut un âge d'or : les exportations de thé noir passèrent de 3,29 millions de kg en 1934 à 5,80 millions de kg en 1937, représentant 52 % des exportations de l'époque. L'arrêt des exportations en 1975 marqua un tournant vers le marché intérieur ; l'expérimentation du thé aux bulles en 1983 et l'ajout de perles de tapioca au thé au lait par Lin Xiu-hui en 1987 ont lancé l'ère des boissons à préparer à la main. En 2024, le chiffre d'affaires des boissons à préparer à la main à Taïwan a atteint NT$ 133,13 milliards, avec 16 070 établissements dans toute l'île."
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Alimentation',
-    'culture du thé',
-    'oolong',
-    'thé de montagne',
-    'boissons froides',
-    'bubble tea',
+    'Gastronomie',
+    'Culture du thé',
+    'Thé Oolong',
+    'Thé de haute montagne',
+    'Boissons à préparer à la main',
+    'Thé au lait aux perles',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: 'Emballage de thé oolong « Formosa » de la marque britannique Jacksons of Piccadilly'
+imageAlt: 'Emballage du thé Oolong Formosa de Jacksons of Piccadilly, Royaume-Uni'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T22:11:52+08:00'
+translatedAt: '2026-12-18T01:31:47.013174+00:00'
 ---
 
 # La culture du thé à Taïwan

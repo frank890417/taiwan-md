@@ -31,10 +31,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-14T09:24:13+08:00'
+translatedAt: '2026-12-18T02:30:15.960229+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le _luohankuo_ (羅漢腳) était le terme populaire utilisé à Taïwan sous la dynastie Qing pour désigner les hommes célibataires itinérants sans terres, sans famille et sans profession fixe. Les restrictions migratoires limitant l'arrivée des familles ont entraîné un déséquilibre hommes-femmes au début de l'ère Qing. Conjugués au manque de terres, ces hommes vivaient en marge : ils portaient des charges ou des palanquins le jour, et dormaient devant les temples ou sur le bord des routes la nuit. Le terme apparaît pour la première fois dans les _zhuzhici_ (poèmes courts) en 1762. Après l'incident Huangjiao en 1768, les autorités les ont associés aux troubles sociaux. En 1833, le _Wenxulu_ estimait leur nombre à plusieurs centaines dans les grands marchés. Des recherches récentes soulignent que les célibataires ne représentaient que 20 % des dossiers criminels ; ils n'étaient ni des sources de chaos innées, ni des héros romantiques de la conquête, mais des individus produits par une société migrante sans mode d'intégration. [^1][^4][^5]
@@ -155,12 +155,13 @@ Note sur la hiérarchie des preuves : les restrictions migratoires et le ratio d
 
 ## Lectures complémentaires
 
-- [Restrictions migratoires vers Taïwan](/fr/history/taiwan-migration-ban) — Le système qui a créé les migrants célibataires via les permis et l'interdiction des familles
-- [Incident Lin Shuang-wen](/fr/history/lin-shuang-wen-rebellion) — Un événement représentatif où les rapports officiels ont lié les _luohankuo_ aux révoltes populaires
-- [Lin Shuang-wen](/fr/people/lin-shuang-wen) — Le chef de la _Tiandihui_ surnommé « l'empereur des Luohankuo »
-- [Période Qing](/fr/history/qing-dynasty-rule) — Le contexte général de l'administration de Taïwan par la dynastie Qing pendant deux siècles
-- [Peuples Pingpu](/fr/history/pingpu-peoples) — L'autre moitié du proverbe sur les pères et mères de Tangshan
-- [Festival des fantômes (Zhongyuan)](/fr/culture/ghost-festival-zhongyuan) — Le contexte des festivals de capture de l'âme et du culte des âmes errantes, où le terme _luohankuo_ est apparu
+- [Interdiction de passage vers Taïwan](/fr/history/taiwan-migration-ban) — Le système des permis nominatifs, de l'interdiction d'amener sa famille et de la traversée clandestine, qui a fabriqué ces célibataires contraints de traverser la mer seuls
+- [Incident Lin Shuang-wen](/fr/history/lin-shuang-wen-rebellion) — L'événement emblématique où les rapports officiels de gestion d'après-crise ont lié les _luohankuo_ à la rébellion populaire
+- [Lin Shuang-wen](/fr/people/lin-shuang-wen) — Le chef de la Société du Ciel et de la Terre (Tiandihui) surnommé « l'empereur des _luohankuo_ »
+- [Période du règne des Qing](/fr/history/qing-dynasty-rule) — Le contexte global des plus de deux cents ans de gouvernance taïwanaise par la cour des Qing
+- [Peuples Pingpu](/fr/history/pingpu-peoples) — L'autre moitié du proverbe « avoir un père de Tangshan, mais pas de mère de Tangshan »
+- [Festival de Zhongyuan (Fête des Fantômes)](/fr/culture/ghost-festival-zhongyuan) — Le _qianggu_ et les rites pour les âmes errantes, le contexte où le terme _luohankuo_ apparaît pour la première fois
+- [Sang et larmes de la traversée des _luohankuo_](/history/羅漢腳渡海血淚) — Les passeurs de la traversée clandestine du « Gouffre Noir » (Heishuigou), les cales scellées et les supplices du « remplissage d'eau, relâcher, planter du taro, nourrir les poissons » (_guanshui, fangsheng, zhongyu, yiyu_)
 
 ## Sources des images
 
