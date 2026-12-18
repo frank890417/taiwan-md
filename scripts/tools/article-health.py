@@ -495,6 +495,13 @@ def main() -> int:
         help="Enable network-bound checks (footnote-url HEAD probes); same as "
              "ARTICLE_HEALTH_NETWORK=1. FACTCHECK-PIPELINE documents this flag.",
     )
+    parser.add_argument(
+        "--jobs",
+        type=int,
+        default=None,
+        help="同時跑幾個行程（預設自動：檔案少於 64 個單行程，否則用核心數、上限 8；"
+             "也可設 ARTICLE_HEALTH_JOBS）。1 = 單行程。輸出與順序不受影響。",
+    )
     args = parser.parse_args()
 
     # FACTCHECK-PIPELINE 寫的是 `--check=footnote-url --network`，2026-10-09 之前
@@ -556,16 +563,27 @@ def main() -> int:
         return 0
 
     config = load_config(args.config)
-    reports: list[HealthReport] = []
+    existing: list[Path] = []
     for f in files:
         if not f.exists():
             print(f"⚠️  {f}: not found", file=sys.stderr)
             continue
-        target = load_target(f)
-        report = run_checks(
-            target, config, profile_name=args.profile, check_name=args.check
-        )
-        reports.append(report)
+        existing.append(f)
+
+    # 全站掃描改多核心（lib/article_health/parallel.py）：每篇各自獨立，
+    # 報告內容與順序跟單行程相同。檔案少（pre-commit）或 --jobs 1 時走原路。
+    from lib.article_health.parallel import resolve_jobs, run_parallel  # noqa: E402
+    jobs = resolve_jobs(args.jobs, len(existing))
+    reports: list[HealthReport] = []
+    if jobs > 1:
+        reports = run_parallel(existing, args.config, args.profile, args.check, jobs)
+    else:
+        for f in existing:
+            target = load_target(f)
+            report = run_checks(
+                target, config, profile_name=args.profile, check_name=args.check
+            )
+            reports.append(report)
 
     # Sweep-mode baseline (see dispatch note above): derive from this sweep's
     # prose-health results, no second scan.
