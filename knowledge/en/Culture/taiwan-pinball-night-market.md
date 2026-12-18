@@ -1,9 +1,9 @@
 ---
-title: 'Pinball: From Sausage Stalls to Mechanical Memory'
-description: 'Starting from the wooden bead tables next to sausage stalls in the 1960s, this article traces how Taiwan’s night markets combined food, probability, and tactile feel into a single slanted board, while contrasting the Western pinball’s evolution from gambling suspicions and mechanical innovation to museum preservation.'
+title: 'Pinball Machines: From Sausage Stalls to Mechanical Memory'
+description: 'In 1960s Taiwanese night markets, a single marble could be exchanged for a sausage, or it might only result in a "so close" moment. The National Museum of Taiwan History labels lever-operated pinball machines as gaming sets from after 1965. In the West, New York City banned pinball in 1942, only lifting the ban in 1976 after a legal battle proved it to be a game of skill; in 1947, Gottlieb''s Humpty Dumpty introduced bumpers, shifting the machine from a gambling device toward a game of skill. From 2019 to 2020, the National Science and Technology Museum held the "SAY Night Market" special exhibition, discussing probability by placing pinball machines alongside lotteries and divination blocks.'
 date: 2026-08-21
 category: 'Culture'
-tags: ['Pinball', 'Night Markets', 'Toys', 'Games']
+tags: ['pinball machine', 'night market', 'toys', 'games']
 subcategory: '區域特色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留彈珠臺兼具技巧、機率與獎品交換的矛盾，不把它粉飾成單純無害的懷舊遊戲。'
 curation: 'incubating'
 translatedFrom: 'Culture/彈珠檯.md'
-sourceCommitSha: '9830f442a'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:4aad559049b3c7a7'
 sourceBodyHash: 'sha256:293b5ab02d696e13'
-translatedAt: '2026-09-11T04:36:48+08:00'
+translatedAt: '2026-12-18T16:36:35.894226+00:00'
 ---
 
 > **30-Second Overview**: Taiwan’s night market pinball machines began as wooden games next to sausage stalls in the 1960s, where marbles were exchanged for food or prizes based on the holes they entered. Sharing the slanted surface and rebound mechanics with Western pinball, it nonetheless charted a different path in everyday life. Understanding it reveals Taiwan’s vendor economy, intuitive grasp of probability, and a mechanical memory that must be maintained through tactile feel.

@@ -1,6 +1,6 @@
 ---
-title: 'A Clash of Civilizations on the Keyboard: A Century of Evolution in East Asian Text Input Methods'
-description: "When keyboards worldwide share the same layout, how have different civilizations squeezed their writing systems into 26 Latin letters? From Taiwan's bopomofo to Korea's Dubeolsik, input methods represent a quiet battle for cultural preservation."
+title: 'Clash of Civilizations on the Keyboard: The Century-Long Evolution of East Asian Input Methods'
+description: "While keyboards worldwide follow the QWERTY layout designed for English typewriters in the 1870s, Chinese characters number over 50,000. Taiwan uses Zhuyin: the phonetic symbols established by the 1913 Unification of Pronunciation Conference and officially promulgated in 1918, which are entirely independent of Latin letters. In 1976, Chu Bong-fu invented the Cangjie input method based on character decomposition, later releasing the patent to the public in 1982. China promulgated the Hanyu Pinyin scheme in 1958 and began promoting Simplified Chinese in 1956, with Wang Yongmin's Wubi input method appearing in 1983. South Korea uses Hangul, created by King Sejong the Great in 1443, utilizing a dual-layout system that distributes its 24 letters between the left and right hands."
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -8,12 +8,12 @@ tags:
     'input method',
     'technology',
     'culture',
-    'bopomofo',
+    'Zhuyin',
     'Cangjie',
     'keyboard',
     'digitization',
     'East Asia',
-    'writing',
+    'writing systems',
   ]
 subcategory: '文字與工具'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:57:11.687831+00:00'
+translatedAt: '2026-12-18T16:27:58.140913+00:00'
 ---
 
 # A Clash of Civilizations on the Keyboard: A Century of Evolution in East Asian Text Input Methods
