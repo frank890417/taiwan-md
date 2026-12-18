@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T11:04:54+08:00",
-    "zhCommitHead": "f3c1eb9f33",
+    "lastUpdated": "2026-12-18T11:44:22+08:00",
+    "zhCommitHead": "51a66103b1",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1238,
+        "fresh": 1239,
         "stale": 6,
         "metadata_stale": 56,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1233,
+        "fresh": 1234,
         "stale": 5,
         "metadata_stale": 62,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "vi": {
@@ -68,41 +68,41 @@
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1183,
+        "fresh": 1184,
         "stale": 10,
         "metadata_stale": 107,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1227,
+        "fresh": 1228,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1179,
+        "fresh": 1180,
         "stale": 23,
         "metadata_stale": 96,
-        "missing": 157,
+        "missing": 156,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1216,
+        "fresh": 1217,
         "stale": 7,
-        "metadata_stale": 74,
+        "metadata_stale": 73,
         "missing": 158,
         "orphan": 0
       },
@@ -10330,20 +10330,18 @@
         "ru": {
           "path": "ru/Economy/taiwan-creator-economy.md",
           "translatedFrom": "Economy/台灣動畫代工.md",
-          "sourceCommitSha": "4140a875d2",
+          "sourceCommitSha": "d828e6e640",
           "sourceContentHash": "sha256:ef80e83dbdeec772",
           "sourceBodyHash": "sha256:d1eac76fa37ff661",
-          "translatedAt": "2026-11-24T11:38:03+08:00",
+          "translatedAt": "2026-12-18T03:38:53.092153+00:00",
           "translationLastCommit": "3f60a40a",
           "translationLastModified": "2026-11-24T14:14:08+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 14832,
+          "bytes": 16055,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/taiwan-creator-economy.md",
@@ -103903,8 +103901,8 @@
           "sourceContentHash": "sha256:7b5c9a385e90141f",
           "sourceBodyHash": "sha256:e55bf8d3c335463a",
           "translatedAt": "2026-12-18T01:55:47.339270+00:00",
-          "translationLastCommit": "2a11deae",
-          "translationLastModified": "2026-09-09T22:38:42+08:00",
+          "translationLastCommit": "51a66103",
+          "translationLastModified": "2026-12-18T11:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 8549,
@@ -125348,8 +125346,8 @@
           "sourceContentHash": "sha256:b08d77d5c87852a1",
           "sourceBodyHash": "sha256:65e36904f67e17ed",
           "translatedAt": "2026-12-18T08:29:06+08:00",
-          "translationLastCommit": "dd79f9f4",
-          "translationLastModified": "2026-12-17T10:46:43+08:00",
+          "translationLastCommit": "51a66103",
+          "translationLastModified": "2026-12-18T11:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 11116,
@@ -151410,8 +151408,8 @@
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
           "translatedAt": "2026-12-18T08:29:06+08:00",
-          "translationLastCommit": "be364c9d",
-          "translationLastModified": "2026-12-17T09:45:20+08:00",
+          "translationLastCommit": "51a66103",
+          "translationLastModified": "2026-12-18T11:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 12793,
@@ -155866,8 +155864,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-18T08:29:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "51a66103",
+          "translationLastModified": "2026-12-18T11:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 38194,
@@ -155876,10 +155874,36 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 39605,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 38335,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -155888,7 +155912,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 37497,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -205882,8 +205919,8 @@
           "sourceContentHash": "sha256:301b06a7685b1095",
           "sourceBodyHash": "sha256:1958ef1a3b94e5bf",
           "translatedAt": "2026-12-18T08:29:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "51a66103",
+          "translationLastModified": "2026-12-18T11:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 43151,
@@ -205959,7 +205996,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/lamey-island-incident.md",
+          "translatedFrom": "History/拉美島事件.md",
+          "sourceCommitSha": "16cedf8792",
+          "sourceContentHash": "sha256:301b06a7685b1095",
+          "sourceBodyHash": "sha256:1958ef1a3b94e5bf",
+          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 86778,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/lamey-island-incident.md",
@@ -214678,11 +214728,11 @@
           "sourceContentHash": "sha256:b3ac0d657eed902d",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-18T02:27:45.186475+00:00",
-          "translationLastCommit": "9ff6f525",
-          "translationLastModified": "2026-12-14T20:06:38+08:00",
+          "translationLastCommit": "51a66103",
+          "translationLastModified": "2026-12-18T11:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 38139,
+          "bytes": 38141,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -219625,7 +219675,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/History/miaoli-incident.md",
+          "translatedFrom": "History/苗栗事件.md",
+          "sourceCommitSha": "cfbfbe376e",
+          "sourceContentHash": "sha256:b631dff82babe572",
+          "sourceBodyHash": "sha256:5e9e20f3b4030478",
+          "translatedAt": "2026-12-18T08:29:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 39550,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -219634,7 +219697,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/miaoli-incident.md",
+          "translatedFrom": "History/苗栗事件.md",
+          "sourceCommitSha": "cfbfbe376e",
+          "sourceContentHash": "sha256:b631dff82babe572",
+          "sourceBodyHash": "sha256:5e9e20f3b4030478",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 52479,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"

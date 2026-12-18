@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-15T08:55:35+08:00'
+translatedAt: '2026-12-18T02:11:23.978952+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Luo Han Jiao adalah istilah populer di Taiwan era Dinasti Qing untuk menyebut pengembara laki-laki lajang yang tidak memiliki tanah, keluarga, maupun pekerjaan tetap. Larangan migrasi ke Taiwan membatasi pembawa keluarga, menyebabkan imigran awal didominasi pria, ditambah lagi kebutuhan tenaga kerja untuk pembukaan lahan yang menyingkirkan orang miskin, sekelompok orang pun terpinggirkan: siang hari menjadi kuli panggul dan pembuka lahan, malam hari tidur di depan kuil atau pinggir jalan. Istilah ini pertama kali muncul dalam puisi Zhizhi Ci pada 1762; setelah Insiden Huang Jiao tahun 1768, pemerintah mengaitkan mereka dengan kerusuhan; pada 1833 buku _Wen Su Lu_ mencatat jumlahnya mencapai ratusan di pasar besar. Penelitian terbaru mengingatkan bahwa dalam catatan kriminal, orang lajang hanya mencakup 20%, mereka bukanlah sumber kekacauan alami maupun pahlawan perintis yang romantis, melainkan kelompok yang diciptakan oleh masyarakat imigran namun tidak tahu bagaimana cara menempatkan mereka secara layak. [^1][^4][^5]
@@ -154,14 +154,15 @@ Melihat kembali kelompok ini, mereka telah membuka lahan, memanggul garam, mengg
 
 Penjenjangan bukti telah dijelaskan sebelumnya: ketentuan larangan migrasi dan rasio gender awal era Qing adalah bagian dengan bukti terlemah; artikel ini menandai adanya perdebatan dan kutipan tunggal, serta tidak memberikan angka presisi palsu. Tahun 1762, 1767, dan 1833 memiliki dasar literatur bersama estimasi ratusan orang dalam _Wen Su Lu_. Angka 20% lajang dalam pengakuan kriminal berasal dari analisis satu penelitian terhadap 655 arsip; sampelnya adalah mereka yang tertangkap, sehingga tidak dapat disimpulkan untuk seluruh Luo Han Jiao, apalagi menyimpulkan bahwa orang lajang lebih patuh hukum. Setiap angka memiliki batasan; menggunakannya dalam batasan tersebut adalah bentuk penghormatan terhadap sumber sejarah. [^3][^4][^5]
 
-## Bacaan Lanjutan
+## Bacaan Lebih Lanjut
 
-- [Larangan Migrasi Taiwan](/id/history/taiwan-migration-ban) — Larangan izin, membawa keluarga, dan migrasi ilegal yang menciptakan para pembawa migrasi lajang
-- [Insiden Lin Shuang-wen](/id/history/lin-shuang-wen-rebellion) — Peristiwa representatif di mana laporan pejabat mengaitkan Luo Han Jiao dengan pemberontakan rakyat
-- [Lin Shuang-wen](/id/people/lin-shuang-wen) — Pemimpin Tiandi Hui yang dijuluki "Kaisar Luo Han Jiao"
-- [Era Pemerintahan Qing](/id/history/qing-dynasty-rule) — Konteks menyeluruh pemerintahan Qing di Taiwan selama lebih dari dua ratus tahun
-- [Suku Pingpu](/id/history/pingpu-peoples) — Sisi lain dari peribahasa "Memiliki Ayah Tangshan tanpa Ibu Tangshan"
-- [Festival Zhongyuan](/id/culture/ghost-festival-zhongyuan) — Ritual _Qiang Gu_ dan pemujaan arwah, latar tempat pertama kemunculan istilah Luo Han Jiao
+- [Larangan Menyeberang ke Taiwan](/id/history/taiwan-migration-ban) — Larangan berdasarkan surat izin dan larangan membawa keluarga serta pelayaran liar, sistem yang menciptakan orang-orang yang menyeberang lautan sendirian
+- [Peristiwa Lin Shuangwen](/id/history/lin-shuang-wen-rebellion) — Peristiwa representatif di mana laporan penanganan pasca pejabat mengikat Luo Han Jiao dengan pemberontakan rakyat
+- [Lin Shuangwen](/id/people/lin-shuang-wen) — Pemimpin Tian Di Hui yang disebut "Kaisar Luo Han Jiao"
+- [Era Pemerintahan Qing](/id/history/qing-dynasty-rule) — Konteks keseluruhan lebih dari dua ratus tahun pemerintahan Qing di Taiwan
+- [Suku Pingpu](/id/history/pingpu-peoples) — Separuh lain dari peribahasa "Memiliki Ayah Tangshan, tanpa Ibu Tangshan"
+- [Festival Zhongyuan](/id/culture/ghost-festival-zhongyuan) — Tradisi merampas tumpengan untuk arwah dan pengorbanan bagi arwah tanpa keturunan, tempat istilah Luo Han Jiao pertama kali muncul
+- [Air Mata dan Darah Luo Han Jiao Menyeberang Lautan](/history/羅漢腳渡海血淚) — Bos pelayaran pelayaran liar menyeberang Selat Hitam, mengunci ruang kapal, dan "mengisi air, melepaskan, menanam talas, mengumpan ikan"
 
 ## Sumber Gambar
 
