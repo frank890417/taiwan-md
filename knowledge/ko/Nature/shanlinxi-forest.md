@@ -1,9 +1,9 @@
 ---
-title: '산림시: 하나의 폭포가 어떻게 벌목 임장을 숲으로 되돌렸는가'
-description: "난터주 주산의 '시디(溪底)'에서 벌목 운송과 9·21 지진, 송강암 폭포, 대만 진달래와 자연교육에 이르기까지, 산림시의 계곡이 어떻게 물과 함께 사는 법을 다시 배웠는지."
+title: '산림계: 하나의 폭포가 어떻게 벌목장을 다시 숲으로 되돌렸나'
+description: '산림계는 난토우현 주산진에 위치하며, 해발 약 1,600~1,800m 지점에 가조랴오계 양옆을 따라 펼쳐져 있습니다. 과거에는 벌목장이었으나 민국 52년(1963년)에 벌목이 중단되었고, 민국 69년(1980년)에 시터우에서 산림계까지 이어지는 약 17km의 도로가 완공되었습니다. 1999년 921 대지진으로 유일한 외부 연결 도로가 끊기면서 공원이 폐쇄되었다가 2003년에야 재개장하였습니다. 민국 100년(2011년)에 자연교육센터를 설립하였고, 101년(2012년)에는 환경교육 시설 장소 인증을 받았습니다. 청룡폭포는 낙차가 116m에 달하며, 숲 사이로 이어진 산책로는 약 1,800m입니다.'
 date: 2026-08-15
 category: 'Nature'
-tags: ['산림시', '난터주', '주산', '숲', '폭포', '환경교육']
+tags: ['산림계', '난토우', '주산', '숲', '폭포', '환경교육']
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -15,10 +15,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-06T19:35:46.901975+00:00'
+translatedAt: '2026-12-18T17:27:39.926438+00:00'
 ---
 
 ![산림시 숲과 계곡 경관](/article-images/nature/sun-link-sea-forest-valley.webp)
