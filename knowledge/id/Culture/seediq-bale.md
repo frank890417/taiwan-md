@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-14T09:24:19+08:00'
+translatedAt: '2026-12-18T09:56:20.573212+00:00'
 ---
 
 > **Ringkasan 30 Detik:** _Seediq Bale_ adalah film epik sejarah karya Wei Te-sheng tahun 2011 yang mengadaptasi Peristiwa Wushe tahun 1930. Judulnya dalam bahasa Seediq berarti "manusia sejati". Terdiri dari dua bagian, _Flag of Sun_ dan _Rainbow Bridge_, dengan total durasi 276 menit dan biaya sekitar NT$700 juta, menjadikannya produksi dengan biaya tertinggi dalam sejarah perfilman Taiwan. Pendeta suku Atayal Lin Ching-tai berperan sebagai Mona Rudao paruh baya, dengan sebagian besar aktor utama adalah orang awam dari penduduk asli, dan dialog utamanya menggunakan bahasa Seediq. Film ini masuk nominasi kompetisi utama ke-68 Festival Film Venesia, memenangkan Film Cerita Terbaik di Golden Horse Awards ke-48, meraup sekitar NT$810 juta di Taiwan, dan mewakili Taiwan bersaing di Oscar untuk kategori Film Bahasa Asing Terbaik hingga masuk dalam sembilan besar. Film ini mengubah Peristiwa Wushe dari sekadar dua baris kalimat di buku teks menjadi empat setengah jam yang ditonton bersama seluruh Taiwan, sekaligus menyisakan pertanyaan yang belum terjawab: pada akhirnya, siapakah pemegang hak interpretasi atas sejarah ini? [^1][^3][^6][^15]
@@ -162,10 +162,11 @@ Sisi lainnya adalah, ketika film menjadi satu-satunya sumber bagi mayoritas oran
 
 ## Bacaan Lanjutan
 
-- [Wei Te-sheng](/id/people/wei-te-sheng-taiwanese-epic-filmmaker) — Perjalanan sutradara dari _Cape No. 7_ hingga kompetisi utama Venesia
-- [Mona Rudao](/id/people/mona-rudao) — Prototipe tokoh utama film, Peristiwa Wushe dan ingatan setelahnya
-- [Sejarah Penduduk Asli Taiwan dan Gerakan Pengakuan Nama Resmi](/id/history/indigenous-peoples-history-and-naming-movement) — Konteks pengakuan resmi suku Seediq pada tahun 2008
+- [Wei Te-sheng](/id/people/wei-te-sheng-taiwanese-epic-filmmaker) — Perjalanan sutradara dari 《Cape No. 7》 hingga kompetisi utama di Venesia
+- [Mona Rudao](/id/people/mona-rudao) — Prototipe tokoh utama film, Peristiwa Wushe, dan memori setelahnya
+- [Sejarah Penduduk Asli Taiwan dan Gerakan Pengakuan Nama Resmi](/id/history/indigenous-peoples-history-and-naming-movement) — Konteks pengakuan nama resmi suku Seediq pada tahun 2008
 - [Pengakuan Nama Resmi Penduduk Asli](/id/politics/indigenous-name-rectification) — Gerakan pengakuan nama resmi dan sistemnya
+- [Seediq](/culture/賽德克) — Suku Seediq di luar film: kelompok tiga bahasa, migrasi setelah Peristiwa Wushe, dan pengakuan nama resmi tahun 2008
 
 ## Sumber Gambar
 
