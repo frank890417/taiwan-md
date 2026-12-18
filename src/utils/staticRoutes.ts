@@ -15,7 +15,7 @@ import { readdirSync, statSync } from 'fs';
 import { resolve, join } from 'path';
 import type { Lang } from '../config/languages';
 import { LANGUAGES } from '../config/languages';
-import { recordDirDep, recordGroup, untracked } from './build-deps';
+import { recordGroup, recordSubdirsDep, untracked } from './build-deps';
 
 const NON_DEFAULT_LANGS = LANGUAGES.filter(
   (l) => l.enabled && !('isDefault' in l && l.isDefault),
@@ -38,17 +38,24 @@ interface PageNode {
 // 2026-07-24 起 export 給 getLangSwitchPath 判斷「兩段路徑是不是文章頁」共用。
 let _categorySlugs: Set<string> | null = null;
 export function getCategorySlugs(): Set<string> {
-  recordDirDep('knowledge'); // 頁面輸入帳：分類清單＝knowledge/ 第一層的目錄
+  recordSubdirsDep('knowledge'); // 頁面輸入帳：分類清單＝knowledge/ 第一層的目錄
   if (_categorySlugs) return _categorySlugs;
   const set = new Set<string>();
-  try {
-    for (const e of readdirSync(resolve(process.cwd(), 'knowledge'), {
-      withFileTypes: true,
-    })) {
-      if (e.isDirectory() && /^[A-Z]/.test(e.name))
-        set.add(e.name.toLowerCase());
-    }
-  } catch {}
+  // 快取建立段：上面已經記了 @subdirs，這裡的讀取不要再自動記到第一個觸發的頁
+  untracked(
+    'category-dirs',
+    () => {
+      try {
+        for (const e of readdirSync(resolve(process.cwd(), 'knowledge'), {
+          withFileTypes: true,
+        })) {
+          if (e.isDirectory() && /^[A-Z]/.test(e.name))
+            set.add(e.name.toLowerCase());
+        }
+      } catch {}
+    },
+    { silentFileReads: true },
+  );
   _categorySlugs = set;
   return set;
 }
@@ -62,17 +69,23 @@ let _categoryDirMap: Record<string, string> | null = null;
  * 修功能頁 /explore /latest /timeline… 全家族斷鏈）。
  */
 export function getCategoryDirMap(): Record<string, string> {
-  recordDirDep('knowledge');
+  recordSubdirsDep('knowledge');
   if (_categoryDirMap) return _categoryDirMap;
   const map: Record<string, string> = {};
-  try {
-    for (const e of readdirSync(resolve(process.cwd(), 'knowledge'), {
-      withFileTypes: true,
-    })) {
-      if (e.isDirectory() && /^[A-Z]/.test(e.name))
-        map[e.name.toLowerCase()] = e.name;
-    }
-  } catch {}
+  untracked(
+    'category-dirs',
+    () => {
+      try {
+        for (const e of readdirSync(resolve(process.cwd(), 'knowledge'), {
+          withFileTypes: true,
+        })) {
+          if (e.isDirectory() && /^[A-Z]/.test(e.name))
+            map[e.name.toLowerCase()] = e.name;
+        }
+      } catch {}
+    },
+    { silentFileReads: true },
+  );
   _categoryDirMap = map;
   return map;
 }
@@ -87,7 +100,7 @@ let _hubPresence: Record<string, string[]> | null = null;
 export function getTranslatedHubPresence(): Record<string, string[]> {
   // 頁面輸入帳：每個語言 × 分類各一個 Hub 檔的有無，合成一個群組（不逐筆記 180 條）
   recordGroup('hub-presence');
-  recordDirDep('knowledge');
+  recordSubdirsDep('knowledge');
   if (_hubPresence) return _hubPresence;
   return untracked('hub-presence', buildHubPresence);
 }

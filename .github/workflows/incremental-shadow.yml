@@ -1,0 +1,70 @@
+# 增量建置的影子對賬：每次正式部署成功後，在另一台機器上回答
+# 「如果這次只產輸入有變的頁，合出來的站跟全站建置一不一樣」。
+# 不部署、不碰正式站、不在部署流程的路上。結果寫在這次 run 的摘要。
+# 設計與量測：reports/incremental-build-2026-12-19.md
+name: Incremental build shadow
+on:
+  workflow_run:
+    workflows: ['Deploy to Cloudflare']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: incremental-shadow-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  shadow:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 40
+    env:
+      NODE_OPTIONS: --max-old-space-size=12288
+      LANG_SYNC_SKIP_DIFFSTAT: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 0
+          filter: blob:none
+      - run: python3 scripts/ci/restore-mtime.py --verify-min-ratio 0.9
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: pip install pyyaml >/dev/null 2>&1 || true
+      - name: 取回上一次的狀態（沒有就當第一次）
+        run: |
+          mkdir -p /tmp/prev
+          # 用名稱篩（檔名查詢要 workflow 已經在預設分支上才查得到）
+          id=$(gh run list --branch "${GITHUB_REF_NAME}" --status success --limit 30 --json databaseId,workflowName -q 'map(select(.workflowName == "Incremental build shadow"))[0].databaseId // empty' || true)
+          if [ -n "$id" ] && gh run download "$id" -n incremental-shadow-state -D /tmp/prev-dl 2>/dev/null; then
+            tar -I zstd -xf /tmp/prev-dl/state.tar.zst -C /tmp/prev && echo "基準來自 run $id：$(cat /tmp/prev/sha)"
+          else
+            echo "沒有可用的基準"
+          fi
+      - name: prebuild
+        # 失敗時印出真正的錯誤：OG 圖逐張的進度行很多，會把先失敗的那一支蓋掉
+        run: npm run prebuild > /tmp/prebuild.log 2>&1 || { grep -vE '^\[[0-9]+/[0-9]+\] w[0-9]' /tmp/prebuild.log | tail -150; exit 1; }
+      - name: 對賬
+        run: |
+          if [ -f /tmp/prev/ledger.json ]; then bash scripts/ci/incremental-shadow/run.sh /tmp/state /tmp/prev; else bash scripts/ci/incremental-shadow/run.sh /tmp/state; fi
+      - name: 存這次的狀態
+        id: save
+        if: always()
+        run: |
+          [ -f /tmp/state/ledger.json ] && [ -f /tmp/state/dist.tsv ] || { echo "這次沒有完整狀態，不存"; exit 0; }
+          tar -I 'zstd -3 -T0' -cf /tmp/state.tar.zst -C /tmp/state sha inputs ledger.json dist.tsv
+          ls -la /tmp/state.tar.zst
+          echo "saved=1" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.save.outputs.saved == '1'
+        with:
+          name: incremental-shadow-state
+          path: /tmp/state.tar.zst
+          retention-days: 5
+          compression-level: 0
