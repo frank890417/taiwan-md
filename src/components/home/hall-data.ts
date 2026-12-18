@@ -7,6 +7,7 @@
  */
 import matter from 'gray-matter';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { recordGroup, untracked } from '../../utils/build-deps';
 import { resolve, join, basename } from 'node:path';
 import type { HallId } from '../../data/halls';
 import { CONTENT_CATEGORY_FOLDERS } from '../../config/categories.mjs';
@@ -75,9 +76,22 @@ export function getHallPicks(
   max = 2,
 ): Record<string, PickArticle[]> {
   const memoKey = `${lang}:${max}`;
+  // 頁面輸入帳：這裡把整個語言的文章讀一遍再快取。讀到的檔記在群組裡，用到的每一頁
+  // 都記這個群組；否則只有第一個觸發的頁有帳，其餘用到的頁（展廳頁、首頁）會漏。
+  recordGroup(`hall-picks:${memoKey}`);
   const cached = picksMemo.get(memoKey);
   if (cached) return cached;
+  const built = untracked(`hall-picks:${memoKey}`, () =>
+    buildHallPicks(lang, max),
+  );
+  picksMemo.set(memoKey, built);
+  return built;
+}
 
+function buildHallPicks(
+  lang: string,
+  max: number,
+): Record<string, PickArticle[]> {
   const isZh = lang === 'zh-TW';
   const langUrlPrefix = isZh ? '' : `/${lang}`;
   const topPicks: Record<string, PickArticle[]> = {};
@@ -139,7 +153,6 @@ export function getHallPicks(
     }
   }
 
-  picksMemo.set(memoKey, topPicks);
   return topPicks;
 }
 

@@ -3,6 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Lang } from '../types';
+import { recordDep } from '../utils/build-deps';
 
 export interface ChangelogArticle {
   url: string;
@@ -221,6 +222,9 @@ const feedCache = new Map<number, Promise<CommitFeed>>();
  * 有 limit 時取最新的 limit 筆。
  */
 export function fetchCommitFeed(limit?: number): Promise<CommitFeed> {
+  // 頁面輸入帳：這裡直接讀 git 歷史，沒有檔可記；prebuild 用同一份歷史產的
+  // changelog-feed.json 每多一個 commit 就會變，拿它當「歷史有沒有變」的記號。
+  recordDep('src/data/changelog-feed.json');
   if (!import.meta.env.PROD) return loadCommitFeed(limit);
   const key = limit ?? 0;
   let feed = feedCache.get(key);
@@ -251,6 +255,9 @@ async function loadCommitFeed(limit?: number): Promise<CommitFeed> {
 }
 
 export async function fetchRecentCommits(perPage = 5): Promise<Commit[]> {
+  // 頁面輸入帳：這裡直接讀 git 歷史，沒有檔可記；prebuild 用同一份歷史產的
+  // changelog-feed.json 每多一個 commit 就會變，拿它當「歷史有沒有變」的記號。
+  recordDep('src/data/changelog-feed.json');
   return (await fetchCommitFeed(perPage)).commits;
 }
 
