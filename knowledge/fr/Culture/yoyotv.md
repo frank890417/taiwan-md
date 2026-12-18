@@ -1,16 +1,17 @@
 ---
-title: 'YOYO TV : la première chaîne pour enfants de Taïwan, un escargot qui accompagne les enfants depuis vingt-huit ans'
-description: "Le 1er janvier 1998, la chaîne Eastern Cartoon Channel commence à émettre ; Eastern Television se présente comme la première chaîne pour enfants de Taïwan, puis la rebaptise YOYO TV deux ans plus tard. Les « frères et sœurs » de la famille YOYO font chanter et danser les enfants ; Banana (林掄元) anime l'émission depuis 2000 et a remporté deux fois le Golden Bell du meilleur présentateur jeunesse ; Super Mobilization permet à des élèves de tout Taïwan de former des équipes pour passer à la télévision ; Momo Love propose une série à suspense magique destinée aux enfants d'âge préscolaire."
+title: 'EBC Kids: La première chaîne pour enfants de Taïwan, un escargot qui accompagne la croissance des enfants depuis vingt-huit ans'
+description: "La chaîne EBC Cartoon a débuté sa diffusion le jour de l'An 1998, l'EBC se revendiquant comme la première chaîne pour enfants de Taïwan. Elle est devenue EBC Kids en 2000 et a été fixée sur le canal 25 en 2005. La chaîne est célèbre pour son logo en forme d'escargot et sa famille de personnages fruités ; Lin Lun-yuan, l'animateur « Grand frère Banane », anime la chaîne depuis 2000 et a remporté deux fois le prix Golden Bell de la meilleure animation pour programmes jeunesse en 2010 et 2026. L'émission « YOYO Pointing » a sorti 13 albums, plus de 500 écoles primaires ont inscrit leurs élèves à « Super Mobilization », et la série « Mo Meng Academy » a été diffusée pendant six saisons. En 2025, une vidéo avec une chanson de danse TikTok a été retirée après les protestations des parents."
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
+    'EBC Kids',
     'YOYO TV',
-    'Eastern Television',
-    'famille YOYO',
-    'Banana',
-    'Momo Love',
-    'chaîne pour enfants',
+    'EBC TV',
+    'Famille YOYO',
+    'Grand frère Banane',
+    'Mo Meng Academy',
+    'Chaîne pour enfants',
     'Super Mobilization',
   ]
 subcategory: '出版與媒體'
@@ -22,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T05:00:23+08:00'
+translatedAt: '2026-12-18T14:42:46.351128+00:00'
 ---
 
 # YOYO TV : la première chaîne pour enfants de Taïwan, un escargot qui accompagne les enfants depuis vingt-huit ans

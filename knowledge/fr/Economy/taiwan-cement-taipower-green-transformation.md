@@ -1,6 +1,6 @@
 ---
 title: 'TCC : La transition verte de la première société cotée de Taïwan'
-description: "La Bourse de Taïwan est née en 1962 grâce à elle, et son code boursier 1101 symbolise les origines du marché taïwanais. Après 76 ans de gestion par trois générations de la famille Ku, TCC a vu le miracle de la construction de Taïwan à travers ses nombreux fours à ciment ; aujourd'hui, l'entreprise se transforme en une entité verte pour relever les défis de l'ère de la neutralité carbone."
+description: "Fondée en 1946, TCC est passée du secteur public au secteur privé en novembre 1954, la famille Ko de Lukang en prenant la gestion. Le 9 février 1962, lors de l'ouverture de la Bourse de Taïwan, TCC est devenue l'une des premières entreprises cotées sous le code boursier 1101. En 1973, Ko Chen-fu a officiellement pris la présidence, suivi par Ko Cheng-yun en 2003. Après le décès de Ko Cheng-yun en 2017, Chang An-ping lui a succédé, proposant la transformation de l'entreprise de « fabricant de ciment » en « entreprise d'ingénierie environnementale verte ». En 2024, avec un chiffre d'affaires de NT$ 154,6 milliards et un bénéfice net de NT$ 15,6 milliards, l'entreprise a établi sa stratégie à « quatre piliers » : le ciment à Taïwan et en Chine continentale, le ciment bas carbone en Europe et en Afrique, les nouvelles énergies et la circulation des ressources."
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:11:00.756990+00:00'
+translatedAt: '2026-12-18T15:08:03.709545+00:00'
 ---
 
 > **Aperçu en 30 secondes**

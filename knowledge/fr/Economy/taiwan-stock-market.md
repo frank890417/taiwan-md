@@ -1,16 +1,16 @@
 ---
-title: 'Bourse et marchés de capitaux à Taïwan : de l’effondrement des 10 000 points en 1990 à la 6e place mondiale en 2026, une île dont 44 % du patrimoine repose sur une seule valeur'
-description: 'Le 28 avril 2026, Bloomberg affichait « Taiwan Overtakes Canada ». Une île où l’effondrement des 10 000 points en 1990 avait emporté l’épargne-retraite de 160 000 personnes se hissait, trente-six ans plus tard, au 6e rang mondial des marchés boursiers — mais sur 4,47 billions de dollars de capitalisation, près de la moitié reposait sur une seule entreprise de semi-conducteurs.'
+title: 'Marché boursier et financier de Taïwan : du krach des 19 900 points en 1990 au 6e marché mondial en 2026, une île où 44 % de la richesse est concentrée sur un seul titre'
+description: "Le 12 février 1990, l'indice boursier a atteint 12 682 points, avant de chuter à 2 485 points huit mois plus tard ; le 9 janvier de la même année, l'institution Hongyuan a cessé ses décaissements, entraînant la perte totale des fonds de plus de 160 000 créanciers. En juin 2003, Yuanta Securities a lancé le premier ETF de Taïwan, le 0050. Le 5 janvier 2026, la clôture de la bourse de Taïwan a dépassé les 30 105,04 points ; le 24 avril, la FSC a assoupli la limite de détention d'une action unique par les fonds, passant de 10 % à 25 %. Le 27 avril, l'indice a touché 40 194,92 points en séance, et le 28 avril, avec une capitalisation boursière totale de 4,47 billions de dollars US, elle est devenue le 6e marché boursier mondial, dépassant le Canada, tandis que TSMC représentait 45,0041 % du poids de l'indice pondéré."
 date: 2026-05-03
 category: 'Economy'
 tags:
   [
-    'actions taïwanaises',
-    'Bourse',
-    'marchés de capitaux',
+    'Bourse de Taïwan',
+    'Bourse des valeurs',
+    'Marché des capitaux',
     'ETF',
     'TSMC',
-    'investisseurs particuliers',
+    'Investisseurs particuliers',
     'IA',
   ]
 subcategory: 'Economy'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-18T11:07:38.226185+00:00'
+translatedAt: '2026-12-18T14:39:36.634944+00:00'
 ---
 
 > **Vue d’ensemble en 30 secondes :** Le 28 avril 2026, la capitalisation totale du marché actions taïwanais atteignait 4,47 billions de dollars américains, dépassant le Canada pour devenir le 6e marché boursier mondial ; à la mi-avril, elle avait déjà dépassé celle du Royaume-Uni. Le moteur sous-jacent est TSMC : 1,8 billion de dollars de capitalisation et un poids proche de 45 % dans l’indice pondéré. L’effondrement des 10 000 points qui, trente-six ans plus tôt, avait fait disparaître collectivement 4,6 millions de comptes, et l’affaire Hung Yuan, cette institution qui promettait 4 % d’intérêt mensuel et ruina 160 000 personnes, ne sont pas encore sortis de la mémoire financière de l’île. Depuis la dizaine de sociétés cotées l’année de la création de la Bourse jusqu’aux 13,93 millions de comptes qui se partagent aujourd’hui le 6e marché de capitaux mondial, Taïwan a mis soixante-quatre ans. Mais cette 6e place contient un paradoxe structurel : sans TSMC, les plus de 1 000 autres valeurs réunies entreraient tout juste autour du 15e rang mondial.

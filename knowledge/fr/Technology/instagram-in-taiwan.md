@@ -1,29 +1,29 @@
 ---
-title: "IG : Du filtre du photographe à l'anxiété du « Cui » taïwanais"
-description: "Un filtre né sur une plage mexicaine en 2010 est devenu, quinze ans plus tard, un rituel quotidien pour 11,3 millions de Taïwanais. IG à Taïwan est passé de refuge visuel à champ de bataille algorithmique, et l'essor du « Cui » (Threads) a, pour la première fois, mis en lumière la tension entre esthétique soignée et authenticité controversée."
-category: Technology
-subcategory: '社群與數位文化'
+title: "IG : Du filtre des photographes à l'anxiété liée à « Threads » des Taïwanais"
+description: "En 2010, après une promenade sur une plage mexicaine avec sa petite amie, Kevin Systrom a créé le premier filtre X-Pro II. Instagram s'est ensuite enraciné dans la communauté artistique de Taïwan grâce à son format carré 1:1 et ses filtres rétro, comptant environ 11,3 millions d'utilisateurs à Taïwan en 2025. Selon les statistiques de DataReportal pour 2025, le taux de portée publicitaire à Taïwan atteint 48,8 % de la population totale, avec 56,2 % des adultes de plus de 18 ans étant des utilisateurs actifs ; une enquête du TWNIC montre quant à elle un taux d'utilisation déclaré de 21,07 %, en baisse par rapport à l'année précédente. Meta a réorienté ses indicateurs clés vers le temps passé sur l'application en misant massivement sur les Reels, tandis que Threads est devenu la troisième plateforme sociale la plus importante à Taïwan avec 4,57 %, créant un écosystème dual où « IG s'occupe de l'esthétique et Threads du bruit »."
+date: 2026-05-01
+category: 'Technology'
 tags:
   [
     'Instagram',
     'Threads',
-    'Médias sociaux',
+    'Réseaux sociaux',
     'Culture numérique',
-    'Situation à Taïwan',
+    'Situation actuelle à Taïwan',
   ]
+subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
-date: 2026-05-01
-readingTime: 8
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/IG.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: '2026-05-02T13:31:21+08:00'
-featured: false
+translatedAt: '2026-12-18T15:15:42.770063+00:00'
 ---
 
 > **En 30 secondes :**

@@ -1,14 +1,14 @@
 ---
-title: "Le Théâtre National de Taïwan : L'« Caverne Sonore » d'Toyo Ito et la Révolution Architecturale Sans Piliers ni Murs Droits"
-description: "Comment le Théâtre National de Taïwan, conçu par le lauréat du prix Nobel Toyo Ito et réputé « l'immeuble le plus difficile à construire au monde », a réécrit l'histoire et l'imaginaire architectural moderne de Taïwan grâce à son esthétique des murs courbes sans piliers ni poutres."
+title: 'Opéra National de Taichung : la « caverne lyrique » de Toyo Ito et la révolution architecturale des murs courbes sans colonnes ni poutres'
+description: "En 2005, l'équipe du lauréat du prix Pritzker japonais Toyo Ito a remporté le concours international en proposant une « caverne lyrique » composée de 58 murs courbes bidirectionnels, sans aucune colonne ou poutre traditionnelle. Le chantier a débuté en 2009, s'est achevé en novembre 2014 et l'établissement a ouvert ses portes au public en 2016 ; le Grand Théâtre dispose de 2 007 places et le Moyen Théâtre de 794 places. L'architecture, formée par l'entrelacement de 58 murs courbes bidirectionnels, est considérée comme l'une des constructions les plus complexes au monde. À partir de 2026, les résidents de Taichung peuvent obtenir une carte de citoyen NTT pour NT$200 afin de bénéficier d'une réduction de 20 %, tandis que le grand public peut obtenir une carte de théâtre pour NT$350 avec une réduction de 10 %."
 date: 2026-08-17
 category: 'Art'
 tags:
   [
-    'Théâtre National de Taïwan',
+    'Opéra National de Taichung',
     'Toyo Ito',
     'Architecture',
-    'Site emblématique de Taïwan',
+    'Monument de Taïwan',
     'Art',
   ]
 subcategory: '建築'
@@ -23,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T00:42:50+08:00'
+translatedAt: '2026-12-18T15:20:47.650142+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le Théâtre National de Taïwan est situé dans la zone de réaménagement de Qixing à Taïtung. Conçu par le prix Nobel japonais Toyo Ito, il a été achevé en 2014 et inauguré en 2016. C'est le premier bâtiment au monde dont la structure principale repose sur des murs courbes sans aucun pilier ni poutre, et qui est qualifié par les médias internationaux de « miracle de l'histoire de l'architecture » et d'« immeuble le plus difficile à construire au monde ». Le cœur de ce bâtiment ne réside pas seulement dans son apparence avant-gardiste, mais dans la manière dont il remet en question les dogmes du bâtiment moderniste en boîte carrée grâce aux concepts de « Caverne Sonore » et de trous de respiration, redéfinissant le dialogue entre l'humain, la nature et l'espace artistique public.

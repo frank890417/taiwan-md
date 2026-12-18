@@ -1,16 +1,16 @@
 ---
-title: 'Noms des peuples autochtones : du nom de parenté aux termes « Dou » ou « Feng », comment les noms tissent des liens'
-description: "Les noms autochtones ne se limitent pas à l'individu ; ils incluent souvent le nom d'un parent, du clan, de la maison ou marquent une étape de vie."
+title: 'Noms des peuples autochtones : du nom de baptême aux « Dou » et « Feng », comment les noms inscrivent les relations'
+description: "Les « Directives sur l'utilisation des noms traditionnels des peuples autochtones de Taïwan » publiées en 2025 synthétisent le système de dénomination traditionnelle des 16 groupes en cinq structures. Les noms de famille chinois rares des Saisiyat, tels que « Dou », « Feng », « Ri » ou « Si », conservent l'histoire de l'intégration des noms de clans dans les registres d'état civil de style chinois ; une étude de 2019 basée sur les données de 2013 montre par exemple que « baba:i » correspond à 905 personnes portant le nom Feng, 87 personnes au nom Feng (érable) et 23 personnes au nom Dong. Après le mouvement de changement de nom des Saisiyat sous l'occupation japonaise en 1940, 97 noms d'origine japonaise ont été adoptés ; en mai 2024, une modification de la « Loi sur les noms » a été approuvée, permettant aux peuples autochtones d'utiliser leurs propres écritures pour inscrire séparément leur nom."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Peuples autochtones',
+    'peuples autochtones',
     'noms traditionnels',
     'Saisiyat',
     'clan',
     'nom de maison',
-    'culture de la nomination',
+    'culture de la dénomination',
     'langue autochtone',
     'identité',
   ]
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T16:30:27+08:00'
+translatedAt: '2026-12-18T15:23:42.374736+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les « Directives pour l'adoption des noms traditionnels des peuples autochtones de Taïwan », publiées en 2025, synthétisent les systèmes de noms traditionnels des 16 groupes en cinq structures. La partie suivant le nom individuel peut être un nom de parent (père ou mère), un nom de clan, un nom de maison, ou une appellation changeant selon la naissance d'enfants. Les noms de famille chinois rares chez les Saisiyat, tels que « Dou » (豆), « Feng » (風), « Ri » (日) ou « Si » (絲), conservent les traces de l'histoire où les noms de clan ont été intégrés aux registres d'état civil de style chinois. En lisant ces noms, ne vous précipitez pas pour les diviser en « nom de famille + prénom » ; il est plus important d'identifier vers quelle parenté, quelle maison ou quel lien tribal ils pointent. [^1]
