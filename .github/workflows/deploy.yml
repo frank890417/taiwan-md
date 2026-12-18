@@ -332,6 +332,9 @@ jobs:
           TWMD_CF_WORKER_NAME: ${{ secrets.TWMD_CF_WORKER_NAME }}
           TWMD_CF_CUSTOM_DOMAIN: ${{ secrets.TWMD_CF_CUSTOM_DOMAIN }}
           TWMD_CF_NOINDEX: ${{ secrets.TWMD_CF_NOINDEX }}
+          # direct＝不經 wrangler，用自己的平行上傳（scripts/ci/lib/cf-assets-direct.mjs）。
+          # 失敗會自動改回 wrangler。拿掉這一行就完全回到 wrangler。
+          TWMD_CF_UPLOADER: direct
         run: |
           nohup bash scripts/ci/deploy-cloudflare-gated.sh dist > "$RUNNER_TEMP/cloudflare-deploy.log" 2>&1 &
           echo $! > "$RUNNER_TEMP/cloudflare-deploy.pid"

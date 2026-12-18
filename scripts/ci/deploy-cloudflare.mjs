@@ -100,6 +100,64 @@ const config = {
     not_found_handling: '404-page',
   },
 };
+// ── 直接上傳（2026-12-19）─────────────────────────────────────────────
+// TWMD_CF_UPLOADER=direct 時不經 wrangler，用 lib/cf-assets-direct.mjs 部署：
+// 指紋用多個執行緒算、上傳同時開多條連線。做的事跟 wrangler 一樣，只有比較快
+// （同一天在預覽 Worker 上兩種方式各部署一次，19 個網址的狀態碼、標頭、轉址、
+// 404 行為逐一比對相同）。
+// 任何一步沒成功，或部署後正式網域沒有回 200，就照舊交給下面的 wrangler 再部署
+// 一次——wrangler 也會重新套用網域設定。要完全停用：拿掉 TWMD_CF_UPLOADER。
+if (
+  process.env.TWMD_CF_UPLOADER === 'direct' &&
+  process.env.CLOUDFLARE_API_TOKEN &&
+  process.env.CLOUDFLARE_ACCOUNT_ID
+) {
+  const td = Date.now();
+  const at = () => `+${((Date.now() - td) / 1000).toFixed(1)}s`;
+  try {
+    const { deployDirect } = await import('./lib/cf-assets-direct.mjs');
+    const r = await deployDirect({
+      dist,
+      name,
+      accountId: process.env.CLOUDFLARE_ACCOUNT_ID,
+      token: process.env.CLOUDFLARE_API_TOKEN,
+      apiBase: process.env.TWMD_CF_API_BASE,
+      assetConfig: {
+        html_handling: config.assets.html_handling,
+        not_found_handling: config.assets.not_found_handling,
+      },
+      compatibilityDate: config.compatibility_date,
+      concurrency: Number(process.env.TWMD_CF_UPLOAD_CONCURRENCY) || 6,
+      log: (msg) => console.log(`${at()} ${msg}`),
+    });
+    if (process.env.RUNNER_TEMP) {
+      writeFileSync(
+        join(process.env.RUNNER_TEMP, 'cf-asset-manifest.json'),
+        JSON.stringify(r.manifest),
+      );
+    }
+    if (customDomain && !process.env.TWMD_CF_API_BASE) {
+      let status = 0;
+      for (let i = 0; i < 5 && status !== 200; i++) {
+        if (i) await new Promise((res) => setTimeout(res, 2000));
+        status = await fetch(`https://${customDomain}/`, { redirect: 'follow' })
+          .then((res) => res.status)
+          .catch(() => 0);
+      }
+      if (status !== 200) throw new Error(`部署後正式網域回 ${status}`);
+      console.log(`${at()} 正式網域回 200`);
+    }
+    console.log(
+      `[deploy-cloudflare] 完成，${((Date.now() - td) / 1000).toFixed(1)} 秒（直接上傳，傳了 ${r.uploaded} 個檔）`,
+    );
+    process.exit(0);
+  } catch (e) {
+    console.log(
+      `${at()} ⚠️ 直接上傳沒成功（${e.message}），改用 wrangler 重新部署`,
+    );
+  }
+}
+
 const tmp = mkdtempSync(join(tmpdir(), 'twmd-cf-'));
 const configPath = join(tmp, 'wrangler.json');
 writeFileSync(configPath, JSON.stringify(config, null, 2));
