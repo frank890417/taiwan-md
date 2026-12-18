@@ -2,9 +2,7 @@
 title: 'Prisión de Isla Verde: De los calabozos políticos a las capas de memoria del hogar de los capos'
 description: 'Isla Verde, esta isla solitaria en el Pacífico, fue un infierno para los presos políticos durante el Terror Blanco y también el destino final de los capos del hampa. Desde el Centro de Reeducación de Xinsheng hasta la Aldea Chongde, ¿cómo la historia de la prisión de Isla Verde refleja las contradicciones y la memoria de la sociedad taiwanesa?'
 date: 2026-05-15
-author: 'Taiwan.md Contributors'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
     'Prisión de Isla Verde',
@@ -19,10 +17,12 @@ tags:
     'Liugou',
     'Decimotercer Escuadrón',
   ]
-readingTime: 20
+subcategory: '戰後與威權'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-15
 lastHumanReview: false
-featured: false
+readingTime: 20
 image: '/article-images/history/green-island-memorial-park-2016.webp'
 imageCredit: 'Naplee12 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
@@ -30,10 +30,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Human_Rights_Memorial_Park
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/綠島監獄.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:63c92f0dce6f2dff'
-sourceBodyHash: 'sha256:cad7f5c77e571b29'
-translatedAt: '2026-06-14T00:35:00+08:00'
+sourceCommitSha: '425ed2f982'
+sourceContentHash: 'sha256:360d500e46b23408'
+sourceBodyHash: 'sha256:e0b11c2ce820011a'
+translatedAt: '2026-12-17T23:50:01.069142+00:00'
 ---
 
 ## Panorama en treinta segundos: Isla Verde, una isla solitaria cubierta de capas de memoria
@@ -70,15 +70,15 @@ _Los altos muros del Parque Conmemorativo del Terror Blanco de Isla Verde (antig
 
 La «Aldea Chongde», terminada el mismo año que Villa Oasis, es lo que hoy conocemos como la «Prisión de Isla Verde de la Agencia de Corrección del Ministerio de Justicia». El proceso de construcción de esta prisión en sí mismo está marcado por el sello de su época. Los preparativos comenzaron el 1 de julio de 1970; debido a las dificultades de transporte y la complicación del traslado de materiales de construcción a Isla Verde, el gobierno seleccionó a 80 reos con técnicas de construcción de diversas prisiones de Taiwán para formar un equipo de trabajo externo que construyera la prisión por sí mismo. Tras arduas obras y una inversión de más de 8 millones de dólares taiwaneses, la primera fase se completó y entró en funcionamiento en septiembre de 1972[^7]. La Aldea Chongde albergaba principalmente a los reos más difíciles de controlar y a figuras de alto rango del hampa (los «capos») de las prisiones de todo Taiwán, por lo que se la conocía como el «hogar de los capos»[^8].
 
-## La humanidad tras los muros: Lo absurdo, la resiliencia y el destello de libertad
+## La humanidad tras los muros: absurdo, resiliencia y destellos de libertad
 
-Tras los altos muros no solo había lágrimas y sangre de presos políticos, sino también lo absurdo y la resiliencia de la condición humana. El escritor Bo Yang fue recluido en Isla Verde durante casi nueve años. En prisión fue testigo de las penalidas del entorno, y posteriormente dejó un famoso epitafio en el Monumento a los Derechos Humanos: «En aquella época, ¿cuántas madres lloraron noches enteras por sus hijos encarcelados en esta isla?»[^13]. Estas palabras expresan el dolor de innumerables familias bajo el Terror Blanco.
+Tras los altos muros no solo quedaron las lágrimas y la sangre de los presos políticos, sino también el absurdo y la resiliencia de la condición humana. El escritor Bo Yang estuvo encarcelado durante más de nueve años, pasando la última etapa en Isla Verde; allí fue testigo de la dureza del entorno y, posteriormente, dejó una famosa inscripción en el monumento a los derechos humanos: «En aquella época, cuántas madres lloraron durante las largas noches por sus hijos encarcelados en esta isla».[^13] Estas palabras resumen el dolor de innumerables familias bajo el Terror Blanco.
 
-Shi Mingde, expresidente del Partido Democrático Progresista, pasó cinco años y medio en la prisión de Isla Verde, donde realizó huelgas de hambre en protesta contra las autoridades. En un entorno de extrema escasez de recursos, usó ropa interior vieja como papel higiénico e incluso se bañó con gachas de arroz diluidas[^14]. Durante una visita, ante la amenaza del subdirector de la prisión de poner fin al encuentro, Shi Mingde respondió simplemente con un «chiste»[^15], demostrando una voluntad indomable y una libertad espiritual frente a la opresión totalitaria. Él dijo una vez: «Pasé treinta años en prisión para que la próxima generación de jóvenes no tuviera que sacrificarse por la política…»[^16]
+Shi Mingde, ex presidente del Partido Progresista Democrático, realizó huelgas de hambre durante sus cinco años y medio en la prisión de Isla Verde para protestar contra las autoridades. En un entorno de extrema escasez de suministros, llegó a usar ropa interior vieja como papel higiénico e incluso a bañarse con arroz hervido[^14]. En una ocasión, ante la amenaza del subdirector de la prisión de interrumpir su visita, Shi Mingde respondió simplemente con un «chiste»[^15], demostrando una voluntad indomable y libertad espiritual frente a la opresión totalitaria. Él llegó a decir: «Pasé treinta años en la cárcel para que vuestra generación de jóvenes no tenga que volver a sacrificarse por la política...»[^16]
 
-📝 Nota del curador: En entornos extremos, el resplandor y la dignidad de la condición humana suelen brillar con mayor fuerza. El «chiste» de Shi Mingde no fue solo un desprecio hacia el opresor, sino también una afirmación de sus propias creencias. La vitalidad y creatividad que los presos políticos mostraron en prisión, como la contribución del equipo médico y la fabricación de violines, demuestran que incluso en el rincón más oscuro, la luz de la condición humana es difícil de extinguir por completo.
+📝 Nota del curador: En entornos extremos, el brillo y la dignidad de la humanidad suelen manifestarse con mayor fuerza. El «chiste» de Shi Mingde no fue solo un gesto de desprecio hacia los opresores, sino una muestra de firmeza en sus propias convicciones. La vitalidad y creatividad que los presos políticos demostraron en prisión —como las contribuciones del equipo médico o la fabricación de violines— prueban que, incluso en los rincones más oscuros, la luz de la humanidad es difícil de extinguir por completo.
 
-Los reos de la prisión de Isla Verde también participaron en la elaboración de katsuobushi (atún seco ahumado). La producción de katsuobushi en Isla Verde tiene una larga historia y fue una industria local importante. El taller de katsuobushi dentro de la prisión permitía a los reos aprender un oficio. Sin embargo, según relatos de antiguos reos, las láminas de katsuobushi producidas en la prisión eran «muy gruesas y grandes; si las láminas normales son tan finas como papel de seda, las suyas eran…»[^17], lo que refleja la diferencia entre la producción penitenciaria y la calidad del exterior. Incluso en 2025, un reo llamado Wang Tianyou, encarcelado por un caso de drogas, se fugó durante 8 horas, pero regresó arrastrándose por sí mismo a los dormitorios del centro penitenciario, vencido por el frío y el hambre. Cuando lo encontraron, solo dijo: «Hacía demasiado frío, me arrepiento.»[^18] Esta frase, aparentemente jocosa, también revela la dureza del entorno de Isla Verde y el enorme contraste psicológico entre los reos modernos y los presos políticos.
+Los reclusos de la prisión de Isla Verde también participaron en la producción de _katsuobushi_ (bonito seco). La elaboración de este producto tiene una larga historia en Isla Verde y fue una industria local importante. La fábrica de _katsuobushi_ dentro de la prisión permitía a los internos aprender un oficio. Sin embargo, según el relato de antiguos reclusos, las láminas de bonito que se producían en la cárcel «eran muy gruesas y grandes; si comparamos una lámina normal con la delgadez del papel de arroz, las de ellos eran...»[^17], lo que refleja la diferencia de calidad entre la producción carcelaria y la externa. Incluso en 2025, un recluso llamado Wang Tian-you, ingresado por un caso de drogas, escapó y, tras ocho horas, regresó por su cuenta a los dormitorios del centro debido al hambre y al frío; cuando lo encontraron, solo dijo: «Hace demasiado frío, me arrepiento».[^18] Estas palabras, que parecen jocosas, revelan la dureza del clima en Isla Verde y el enorme contraste psicológico entre los reclusos modernos y los presos políticos.
 
 ## La transformación de la memoria: Turismo, consumo y el peso de la historia
 
@@ -105,7 +105,7 @@ Este artículo utiliza 3 imágenes con licencia CC, todas almacenadas en `public
 
 [^1]: [https://www.nhrm.gov.tw/](https://www.nhrm.gov.tw/) — Véase el contenido complementario en el enlace original
 
-[^2]: [Threads. (22 de febrero de 2026). Isla del Fuego. — Obligación de los presos políticos a participar en el «movimiento de tatuajes». Recuperado de [](https://www.threads.com/@ce2_2l/post/DVDp5ZOkzeW/%E7%81%AB%E7%87%92%E5%B3%B61950-%E5%B9%B4%E4%BB%A3%E5%88%9D%E6%9C%9F%E7%9A%84%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%A2%AB%E7%A8%B1%E7%82%BA%E6%96%B0%E7%94%9F%E4%BB%96%E5%80%91%E5%88%B0%E7%B6%A0%E5%B3%B6%E7%9A%84%E7%AC%AC%E4%B8%80%E4%BB%B6%E4%BA%8B%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%97%9C%E8%80%8C%E6%98%AF%E5%BB%BA%E8%A8%AD%E7%95%B6%E6%99%82%E7%9A%84%E7%87%9F%E8%88%8D%E5%9C%8D%E7%89%86%E7%94%9A%E8%87%B3%E6%97%A5%E5%B8%B8%E4%BD%BF%E7%94%A8%E7%9A%84%E9%81%93%E8%B7%AF%E5%A4%A7%E5%A4%9A%E6%98%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E9%A0%82%E8%91%97%E7%83%88%E6%97%A5%E5%88%B0%E6%B5%B7%E9%82%8A%E6%90%AC%E9%81%8B%E6%B2%89%E9%87%8D%E7%9A%84%E7%9F%B3%E7%81%B0%E5%B2%A9%E8%88%87%E7%8F%8A%E7%91%9A%E7%A4%81)) — Véase el contenido complementario en el enlace original
+[^2]: [Threads. (22 de febrero de 2026). Isla del Fuego. — Obligación de los presos políticos a participar en el «movimiento de tatuajes». Recuperado de [](https://www.threads.com/@ce2_2l/post/DVDp5ZOkzeW/%E7%81%AB%E7%87%92%E5%B3%B61950-%E5%B9%B4%E4%BB%A3%E5%88%9D%E6%9C%9F%E7%9A%84%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%A2%AB%E7%A8%B1%E7%82%BA%E6%96%B0%E7%94%9F%E4%BB%96%E5%80%91%E5%88%B0%E7%B6%A0%E5%B3%B6%E7%9A%84%E7%AC%AC%E4%B8%80%E4%BB%B6%E4%BA%8B%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%97%9C%E8%80%8C%E6%98%AF%E5%BB%BA%E8%A8%AD%E7%95%B6%E6%99%82%E7%9A%84%E7%87%9F%E8%88%8D%E5%9C%8D%E7%89%86%E7%94%9A%E8%87%B3%E6%97%A5%E5%B8%B8%E4%BD%BF%E7%94%A8%E7%9A%84%E9%81%93%E8%B7%AF%E5%A4%A7%E5%A4%9A%E6%98%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E9%A0%82%E8%91%97%E7%83%88%E6%97%A5%E5%88%B0%E6%B5%B7%E9%82%8A%E6%90%AC%E9%81%8B%E6%B2%89%E9%87%8D%E7%9A%84%E7%9F%B3%E7%81%B0%E5%B2%A9%E8%88%87%E7%8F%8A%E7%91%9A%E7%A4%81) — ) — Véase el contenido complementario en el enlace original
 
 [^3]: [https://zh.wikipedia.org/zh-tw/%E7%B6%A0%E5%B3%B6%E7%8D%84%E4%B8%AD%E7%B5%84%E7%B9%94%E6%A1%88](https://zh.wikipedia.org/zh-tw/%E7%B6%A0%E5%B3%B6%E7%8D%84%E4%B8%AD%E7%B5%84%E7%B9%94%E6%A1%88) — Entrada de Wikipedia
 
@@ -127,7 +127,7 @@ Este artículo utiliza 3 imágenes con licencia CC, todas almacenadas en `public
 
 [^12]: [https://taitunglocale.com.tw/newsditial2.php?bID=1429&id=1429&action=hit](https://taitunglocale.com.tw/news_ditial2.php?bID=1429&id=1429&action=hit) — Véase el contenido complementario en el enlace original
 
-[^13]: [Threads. (22 de febrero de 2026). El famoso escritor Bo Yang fue encarcelado en 1968 y recluido en Isla Verde durante aproximadamente 9 años. Recuperado de [](https://www.threads.com/@ce2_2l/post/DVDqfH2k4Q1/%E8%91%97%E5%90%8D%E4%BD%9C%E5%AE%B6%E6%9F%8F%E6%A5%8A%E5%9C%A8-1968-%E5%B9%B4%E5%85%A5%E7%8D%84%E5%BE%8C%E8%A2%AB%E9%97%9C%E9%80%B2%E7%B6%A0%E5%B3%B6%E7%B4%84-9-%E5%B9%B4%E4%BB%96%E5%9C%A8%E7%8D%84%E4%B8%AD%E8%A6%8B%E8%AD%89%E4%BA%86%E7%92%B0%E5%A2%83%E7%9A%84%E8%89%B1%E9%9B%A3%E5%BE%8C%E4%BE%86%E5%9C%A8%E4%BA%BA%E6%AC%8A%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%8A%E7%95%99%E4%B8%8B%E4%BA%86%E8%91%97%E5%90%8D%E7%9A%84%E7%A2%91%E6%96%87%E5%9C%A8%E9%82%A3%E5%80%8B%E6%99%82%E4%BB%A3%E6%9C%89%E5%A4%9A%E5%B0%91%E6%AF%8D%E8%A6%AA%E7%82%BA%E5%A5%B9%E5%80%91%E5%9B%A0%E7%A6%81%E5%9C%A8%E9%80%99%E5%80%8B%E5%B3%B6%E4%B8%8A%E7%9A%84%E5%AD%A9%E5%AD%90%E9%95%B7)) — Véase el contenido complementario en el enlace original
+[^13]: [Threads. (22 de febrero de 2026). El famoso escritor Bo Yang fue encarcelado en 1968 y recluido en Isla Verde durante aproximadamente 9 años. Recuperado de [](https://www.threads.com/@ce2_2l/post/DVDqfH2k4Q1/%E8%91%97%E5%90%8D%E4%BD%9C%E5%AE%B6%E6%9F%8F%E6%A5%8A%E5%9C%A8-1968-%E5%B9%B4%E5%85%A5%E7%8D%84%E5%BE%8C%E8%A2%AB%E9%97%9C%E9%80%B2%E7%B6%A0%E5%B3%B6%E7%B4%84-9-%E5%B9%B4%E4%BB%96%E5%9C%A8%E7%8D%84%E4%B8%AD%E8%A6%8B%E8%AD%89%E4%BA%86%E7%92%B0%E5%A2%83%E7%9A%84%E8%89%B1%E9%9B%A3%E5%BE%8C%E4%BE%86%E5%9C%A8%E4%BA%BA%E6%AC%8A%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%8A%E7%95%99%E4%B8%8B%E4%BA%86%E8%91%97%E5%90%8D%E7%9A%84%E7%A2%91%E6%96%87%E5%9C%A8%E9%82%A3%E5%80%8B%E6%99%82%E4%BB%A3%E6%9C%89%E5%A4%9A%E5%B0%91%E6%AF%8D%E8%A6%AA%E7%82%BA%E5%A5%B9%E5%80%91%E5%9B%A0%E7%A6%81%E5%9C%A8%E9%80%99%E5%80%8B%E5%B3%B6%E4%B8%8A%E7%9A%84%E5%AD%A9%E5%AD%90%E9%95%B7) — ) — Véase el contenido complementario en el enlace original
 
 [^14]: [https://www.gvm.com.tw/article/3156](https://www.gvm.com.tw/article/3156) — Véase el contenido complementario en el enlace original
 
