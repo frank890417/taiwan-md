@@ -1,6 +1,6 @@
 ---
-title: 'Premios Caballo de Oro: de aceptar solo cine en mandarín a no preguntar la nacionalidad, el cine taiwanés pierde a menudo en casa sin que la puerta vuelva a cerrarse'
-description: 'En 1963, la actriz hongkonesa Ivy Ling Po vino a Taipéi a recoger su premio por interpretar, vestida de hombre, a Liang Shanbo; el jurado, sin decidir entre Mejor Actor y Mejor Actriz, le creó otro premio aparte. Este galardón que en 1962 solo aceptaba cine en mandarín y debía «alinearse con la política nacional» fue ampliando, edición tras edición, quién podía inscribirse: en 1996 entraron las películas de China continental, y desde 2007 incluso las que no son mayoritariamente en chino pueden competir si el director y la mitad de su equipo son de etnia china. Por eso el propio cine taiwanés pierde a menudo en casa el premio a Mejor Película, y la puerta nunca volvió a cerrarse. La 63.ª edición se revela el 22 de noviembre.'
+title: 'Premios Caballo de Oro: del mandarín a un concurso sin distinción de nacionalidad, aunque Taiwán suela perder en casa'
+description: 'En 1963, Ivy Ling Po interpretó a Liang Shanbo y recibió un premio especial: el jurado dudó entre actor y actriz. En 1962 solo se admitía cine en mandarín, conforme a la política estatal. En 1996 entró el cine de China continental y en 2007, filmes sin mayoría de diálogos en chino. Taiwán pierde a menudo y el certamen sigue abierto. En 2026 ganó la hongkonesa «We Are Born Good».'
 date: 2026-11-02
 category: 'Art'
 tags:
@@ -17,7 +17,7 @@ tags:
 subcategory: '電影'
 author: 'Taiwan.md'
 featured: false
-lastVerified: 2026-11-02
+lastVerified: 2026-12-04
 lastHumanReview: false
 researchReport: 'reports/research/2026-11/金馬獎.md'
 image: '/article-images/art/golden-horse-a-foggy-tale-best-film-2025.webp'
@@ -29,16 +29,19 @@ rationale:
   whats_excluded: '中國官媒「金馬政治化」社評只當立場文本，不引其未查證的事實主張；對傅榆致詞的褒貶評論不在範圍，本文只記事件；2010 年代「金馬大陸化」評論原文未取得，改以官方影片國別欄呈現同一件事；1996–97 開放大陸片時本地影人的反對聲音沒有可引用的文本；中國影人轉發「中國，一點都不能少」的逐人名單不列，避免點名成公審；鞏俐沒上台的原因眾說紛紜，只寫動作；杜琪峯 2025 年的道歉只見一家報導，未採；金雞獎與香港電影金像獎的比較不在範圍。'
   where_it_hedges: '傅榆的話採她隔天在臉書貼出的全文版；涂們只寫「中國台灣」一詞；杜琪峯請辭只寫執委會公告的合約理由；1962–2009 年得獎片沒有官方國別欄，正文以導演身分敘述，官方國別比較只從 2010 年起算；1981–1995 年的地區歸屬依導演、演員常見歸屬；2019–2022 台灣片連勝與中國缺席只寫時間重疊，不寫因果；1957 台語片影展的獎項數與參展片數各家說法不一，不寫數字；第一屆獎座的設計者，官網與楊英風數位典藏說法不一，兩說並列。'
   whos_pushing_back: '《外交政策》2018 年評論主張金馬從誕生就是國民黨爭取海外華人支持的政治工具，正文放在 1962 年辦法那一段；國台辦把 2019 年的暫停歸因於台灣的政治生態，正文照錄原話。'
+curation: incubating
+curationReason: unverified
 translatedFrom: 'Art/金馬獎.md'
-sourceCommitSha: '5a2bd85b0'
-sourceContentHash: 'sha256:593fb85bc3a75b2b'
-translatedAt: '2026-11-10T19:36:42.919650+00:00'
+sourceCommitSha: '8be271e4eb'
+sourceContentHash: 'sha256:c319037b014f6d92'
+sourceBodyHash: 'sha256:e70331ca189709d8'
+translatedAt: '2026-12-17T19:57:07+08:00'
 translatedFromInferred: false
 ---
 
-# Premios Caballo de Oro: de aceptar solo cine en mandarín a no preguntar la nacionalidad, el cine taiwanés pierde a menudo en casa sin que la puerta vuelva a cerrarse
+# Premios Caballo de Oro: del mandarín a un concurso sin distinción de nacionalidad, aunque Taiwán suela perder en casa
 
-> **Resumen en 30 segundos:** Los Premios Caballo de Oro fueron creados en 1962 por la Oficina de Información del Gobierno, y su nombre toma los primeros caracteres de Kinmen y Matsu. Al principio solo aceptaban películas en mandarín, y la primera ceremonia se programó justo el día del cumpleaños del presidente. En más de sesenta años, han ido ampliando, edición tras edición, quién puede inscribirse: primero dejaron entrar películas cuyos diálogos en taiwanés no superaban la mitad, luego aceptaron películas de China continental, en 1997 se definieron como una competencia global de cine en chino, y desde 2007 las películas que no son mayoritariamente en chino también pueden inscribirse siempre que el director y la mitad de su equipo creativo principal sean de etnia china. La puerta se abrió de más, y el cine taiwanés a menudo pierde en su propio premio el galardón a Mejor Película, pero el Caballo de Oro tampoco ha vuelto a cerrar la puerta. Después de que las autoridades chinas suspendieran en 2019 la participación de películas y personal chinos, la lista de premiados siguió incluyendo a cineastas de Singapur, Malasia y Hong Kong, además de directores chinos que se inscribieron como entradas extranjeras. Ya se anunciaron las nominaciones de la 63.ª edición de 2026; los ganadores se revelarán el 22 de noviembre.
+> **Resumen en 30 segundos:** Los Premios Caballo de Oro fueron creados en 1962 por la Oficina de Información del Gobierno, y su nombre toma los primeros caracteres de Kinmen y Matsu. Al principio solo aceptaban películas en mandarín, y la primera ceremonia se programó justo el día del cumpleaños del presidente. En más de sesenta años, han ido ampliando, edición tras edición, quién puede inscribirse: primero dejaron entrar películas cuyos diálogos en taiwanés no superaban la mitad, luego aceptaron películas de China continental, en 1997 se definieron como una competencia global de cine en chino, y desde 2007 las películas que no son mayoritariamente en chino también pueden inscribirse siempre que el director y la mitad de su equipo creativo principal sean de etnia china. La puerta se abrió de más, y el cine taiwanés a menudo pierde en su propio premio el galardón a Mejor Película, pero el Caballo de Oro tampoco ha vuelto a cerrar la puerta. Después de que las autoridades chinas suspendieran en 2019 la participación de películas y personal chinos, la lista de premiados siguió incluyendo a cineastas de Singapur, Malasia y Hong Kong, además de directores chinos que se inscribieron como entradas extranjeras. En la 63.ª edición, en 2026, la película hongkonesa _We Are Born Good_ (善男信女) ganó Mejor Película y la taiwanesa _Double Happiness_ (雙囍) obtuvo los premios a Mejor Dirección y Mejor Actor.
 
 En 1963, la actriz hongkonesa Ivy Ling Po vino a Taipéi a recibir su segundo Premio Caballo de Oro. En la película de ópera huangmei de Shaw Brothers, _The Love Eterne_ (梁山伯與祝英台), interpretó, vestida de hombre, el papel de Liang Shanbo. El jurado no conseguía decidirse entre Mejor Actor y Mejor Actriz, así que al final le otorgó, aparte, un «Premio Especial de Interpretación» [^1]. Durante los días en que vino a recoger el premio, las calles de Taipéi se vaciaron de tanta gente que salió a verla, y la prensa de Hong Kong bromeó llamando a Taipéi la «Ciudad de los Locos» [^1].
 
@@ -127,15 +130,15 @@ En 1997, el Caballo de Oro creó el «Gran Premio del Jurado» y el «Premio Esp
 > **📝 Nota de la curaduría**
 > Si uno quisiera proteger el cine propio, lo más sencillo sería cerrar un poco más la puerta: aceptar solo películas taiwanesas, o ponerle más obstáculos a las coproducciones. El Caballo de Oro tomó otro camino: dejaron la puerta abierta y, dentro, le pusieron una mesa aparte al cine taiwanés; cuando la coproducción se volvió la norma del cine en chino, retiraron incluso ese premio reservado solo para películas taiwanesas. Las listas de ganadores de los años siguientes sirven para contrastar esta elección.
 
-De las siete ediciones entre 2012 y 2018, la única Mejor Película cuyo país oficial figura solo como Taiwán fue _The Bold, the Corrupt, and the Beautiful_ (《血觀音》) en 2017 [^44]; _The Assassin_ (《刺客聶隱娘》), de 2015, fue una coproducción de Taiwán, Hong Kong y China [^45]. Entre 2019 y 2022, _A Sun_ (《陽光普照》), _My Missing Valentine_ (《消失的情人節》), _The Falls_ (《瀑布》) y 《一家子兒咕咕叫》 fueron películas taiwanesas durante cuatro ediciones consecutivas [^46][^47][^48][^49]. Contando de 2010 a 2025, de las dieciséis ediciones de Mejor Película, ocho tienen a Taiwán como único país oficial, otras siete corresponden a China, Singapur, Japón u otros lugares, o a coproducciones con ellos, y una más es una coproducción con participación taiwanesa [^50].
+De las siete ediciones entre 2012 y 2018, la única Mejor Película cuyo país oficial figura solo como Taiwán fue _The Bold, the Corrupt, and the Beautiful_ (《血觀音》) en 2017 [^44]; _The Assassin_ (《刺客聶隱娘》), de 2015, fue una coproducción de Taiwán, Hong Kong y China [^45]. Entre 2019 y 2022, _A Sun_ (《陽光普照》), _My Missing Valentine_ (《消失的情人節》), _The Falls_ (《瀑布》) y 《一家子兒咕咕叫》 fueron películas taiwanesas durante cuatro ediciones consecutivas [^46][^47][^48][^49]. Entre 2010 y 2026 hubo diecisiete ediciones. Ocho ganadoras figuran únicamente como taiwanesas en la ficha oficial, ocho se atribuyen a otros lugares —entre ellos China, Hong Kong, Singapur y Japón— o a coproducciones entre ellos, y una es una coproducción con participación taiwanesa [^50][^95].
 
 ```tw-stack
 País oficial de Mejor Película: de 2012 a 2018 solo una película figura únicamente como Taiwán; desde 2019 el cine taiwanés gana cuatro ediciones consecutivas
 Período | Solo Taiwán | Coproducción con participación taiwanesa | Otros países o regiones
 2010–2011 | 2 | 0 | 0
 2012–2018 | 1 | 1 | 5
-2019–2025 | 5 | 0 | 2
-Fuente: sitio oficial del Comité Ejecutivo del Festival de Cine Caballo de Oro de Taipéi, columna «País/Región» de la base de datos de películas, ganadoras de Mejor Película de 2010 a 2025
+2019–2026 | 5 | 0 | 3
+Fuente: sitio oficial del Comité Ejecutivo del Festival de Cine Caballo de Oro de Taipéi, columna «País/Región» de la base de datos de películas, ganadoras de Mejor Película de 2010 a 2026
 ```
 
 ## Dos discursos en el escenario, y los asientos que quedaron vacíos al año siguiente
@@ -181,14 +184,16 @@ Las películas taiwanesas ganaron Mejor Película cuatro ediciones consecutivas,
 
 _Canal oficial del Festival de Cine Caballo de Oro: en la 62.ª edición, el premio a Mejor Nuevo Director fue para Lloyd Lee CHOI por *Lucky Lu*, su primer largometraje como director, y él es el primer ganador de ese premio que no es de etnia china._
 
-## El más nominado de la 63.ª edición es la película del director japonés SABU
+## «We Are Born Good» ganó el premio a mejor largometraje de ficción en la 63.ª edición
 
 ![Chang Chen de pie en el escenario de la 62.ª edición de los Premios Caballo de Oro, sosteniendo un trofeo dorado frente al micrófono mientras da su discurso, con una pantalla gigante detrás que muestra, de un lado, una escena de película, y del otro, una versión ampliada del trofeo del caballo al galope](/article-images/art/golden-horse-chang-chen-best-actor-2025.webp)
 _22 de noviembre de 2025: Chang Chen gana por segunda vez el premio a Mejor Actor del Caballo de Oro con *Lucky Lu*; desde 2026 asume la presidencia del Comité Ejecutivo del Caballo de Oro. Foto: Jennifer 8. Lee / WikiPortraits / Wikimedia Commons, CC BY-SA 4.0._
 
-En 2026, la 63.ª edición, la película más nominada es _狂忘警探_, dirigida por el director japonés SABU, con 11 nominaciones[^43][^83]. Entre los nominados a Mejor Director también está Anthony Chen, el director singapurense que ganó Mejor Película en 2013[^83]. En esta edición se inscribieron 587 películas, de las cuales 92 son largometrajes de ficción[^43].
+La 63.ª edición de los Premios Caballo de Oro se celebró el 22 de noviembre de 2026 en el Taipei Music Center. La película _We Are Born Good_ (善男信女), dirigida por Yeung Leung-chuen (楊兩全) y registrada oficialmente como hongkonesa, cerró la ceremonia con el premio a mejor largometraje de ficción [^93][^94][^95]. La taiwanesa _Double Happiness_ (雙囍) ganó Mejor Dirección (Joseph Hsu Chen-chieh, 許承傑), Mejor Actor (Liu Kuan-ting, 劉冠廷) y Mejor Montaje. Angela Yuen (袁澧林) ganó Mejor Actriz por la película hongkonesa _Afterpiece_ (第四幕) [^93][^96][^97]. Wen Tien-hsiang (聞天祥), director ejecutivo del comité organizador, explicó que _Double Happiness_ fue la película que más se acercó a _We Are Born Good_ en la votación a mejor largometraje de ficción [^98].
 
-Judy Ongg (翁倩玉), coronada Mejor Actriz en 1972 por _真假千金_, está nominada esta vez a Mejor Actriz de Reparto por _陽光女子合唱團_, 54 años después[^84][^83]. Entre los nominados al mismo premio también está Lin Pin-tong (林品彤), quien ganó el título de Mejor Actriz en 2023 a los 12 años; la obra por la que está nominada, _Girl_ (女孩), es el primer largometraje de ficción que Shu Qi (舒淇) escribe y dirige ella misma, y Shu Qi también está nominada a Mejor Nuevo Director[^69][^83].
+Se presentaron 587 películas, entre ellas 92 largometrajes de ficción [^43]. _Arrested Memory_ (狂忘警探), del director japonés SABU, encabezó las nominaciones con once y ganó Mejor Dirección Artística y Mejor Sonido [^43][^83][^93]. Según la Agencia Central de Noticias (CNA), Zhang Puzhen (張樸真) fue el único ganador de nacionalidad china. Su obra _Deep End_ (深水區) ganó Mejor Cortometraje de Animación y figura en la ficha oficial como producción británica [^99][^100].
+
+Judy Ongg (翁倩玉), ganadora de Mejor Actriz en 1972 por _真假千金_, obtuvo Mejor Actriz de Reparto por _Sunshine Women’s Choir_ (陽光女子合唱團), 54 años después [^84][^93][^94]. Shu Qi (舒淇) ganó el premio a Mejor Dirección Novel por _Girl_ (女孩), el primer largometraje de ficción que escribió y dirigió. Lin Pin-tong (林品彤), ganadora de Mejor Actriz en 2023 a los doce años, compitió con Ongg en la categoría de reparto por su papel en _Girl_ [^69][^83][^93].
 
 La presidenta del jurado, [Sylvia Chang](/es/people/sylvia-chang), ha sido nominada al Caballo de Oro hasta 21 veces, y ganó Mejor Actriz tres veces con _我的爺爺_, _最愛_ y _[燈火闌珊](https://www.youtube.com/watch?v=_UDq8fZKbXg)_; esta es la primera vez en 15 años que vuelve a presidir el jurado[^85]. Ella se dirigió así a los cineastas de este año: "¡Bienvenidos al Caballo de Oro!". Dijo que aquí hay potros jóvenes y fogosos, caballos de mediana edad que galopan con firmeza, y también "viejos caballos que no hay que subestimar, que después de recorrer todos los caminos escarpados, siguen galopando con la misma pasión y la misma serenidad"[^85].
 
@@ -196,7 +201,7 @@ La presidencia del Comité Ejecutivo pasó a Chang Chen, quien ganó Mejor Actor
 
 El Premio a la Trayectoria ya se le entregó al director Yu Kan-ping (虞戡平), cuya película de 1983, _搭錯車_, le dio a Sun Yueh (孫越) el título de Mejor Actor del Caballo de Oro[^87][^88]. Hablando de este premio, dijo: "El cine me dejó quedarme con las historias de esta tierra que es Taiwán y de su gente, y también me hizo recordar esas voces fáciles de ignorar y la temperatura de cada época."[^87] El premio al Profesional Taiwanés Destacado del Año fue para el colorista Chou Chia-sheng (周佳聖); el jurado comenzó así su justificación: él se ha dedicado a la corrección de color en posproducción durante casi treinta años, abarcando desde la era de la película hasta la era digital[^43].
 
-La lista de ganadores se dará a conocer la noche del 22 de noviembre en el Taipei Music Center; desde este año, el Caballo de Oro cambia su ceremonia a los domingos, con transmisión simultánea de TTV[^85].
+A partir de esta edición, la ceremonia se celebra en domingo, con retransmisión simultánea de TTV [^85].
 
 ## Ese caballo sigue siendo el caballo de Yuyu Yang
 
@@ -415,3 +420,19 @@ Este artículo usa 5 imágenes con licencia Creative Commons, todas guardadas en
 [^91]: [Cronología 2020 (Comité Ejecutivo del Festival de Cine Caballo de Oro de Taipéi)](https://www.goldenhorse.org.tw/aboutus/history/?search_year=2020) — La entrada de la 57.ª edición en la cronología oficial, que registra que Mark Lee Ping-bing presidió el jurado, y que Chen Shu-fang, de 81 años, ganó al mismo tiempo Mejor Actriz y Mejor Actriz de Reparto por _Little Big Women_ y _Dear Tenant_.
 
 [^92]: [63 años después de su debut, Chen Shu-fang se corona en el Caballo de Oro: récord al ganar Mejor Actriz y Mejor Actriz de Reparto el mismo año (Agencia Central de Noticias, CNA)](https://www.cna.com.tw/news/firstnews/202011215017.aspx) — La CNA reportó, el 21 de noviembre de 2020, que Chen Shu-fang ganó Mejor Actriz, y registró que ella dijo en el escenario que recibía el premio en representación del equipo de _Little Big Women_, además de su broma sobre tener más de ochenta años y aun así tener que cargar un trofeo tan pesado, pero que de todas formas lo iba a abrazar fuerte.
+
+[^93]: [Ganadores y nominaciones de la 63.ª edición — Festival de Cine Caballo de Oro de Taipéi](https://www.goldenhorse.org.tw/awards/nw/?search_regist_year=2026) — Base de datos oficial de 2026. Identifica las obras y personas premiadas en cada categoría.
+
+[^94]: [Lista completa de ganadores de la 63.ª edición — CNA](https://www.cna.com.tw/news/amov/202611225003.aspx) — Lista publicada el 22 de noviembre de 2026, usada para contrastar el registro oficial.
+
+[^95]: [Ficha de 善男信女 — Festival de Cine Caballo de Oro de Taipéi](https://www.goldenhorse.org.tw/film/programme/films/detail/4464) — La ficha identifica Hong Kong como país o región y recoge las nominaciones y premios de 2026.
+
+[^96]: [Ficha de 雙囍 — Festival de Cine Caballo de Oro de Taipéi](https://www.goldenhorse.org.tw/film/programme/films/detail/4412) — La ficha identifica Taiwán como país o región y recoge los premios a Dirección, Actor, Montaje y Mejor Película del Público.
+
+[^97]: [Ficha de 第四幕 — Festival de Cine Caballo de Oro de Taipéi](https://www.goldenhorse.org.tw/film/programme/films/detail/4432) — La ficha identifica Hong Kong como país o región y recoge el premio a Mejor Actriz.
+
+[^98]: [Liu Kuan-ting y Angela Yuen ganan los premios de interpretación — CNA](https://www.cna.com.tw/news/amov/202611230004.aspx) — Entrevista del 23 de noviembre de 2026 a Wen Tien-hsiang sobre las deliberaciones del jurado.
+
+[^99]: [Zhang Puzhen ganó el premio a Mejor Cortometraje de Animación — CNA](https://www.cna.com.tw/news/amov/202611230021.aspx) — Crónica desde Pekín del 23 de noviembre de 2026. Identifica a Zhang como único ganador de nacionalidad china.
+
+[^100]: [Ficha de 深水區 — Festival de Cine Caballo de Oro de Taipéi](https://www.goldenhorse.org.tw/film/programme/films/detail/4566) — En el campo «País o región», la ficha indica Reino Unido.
