@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T12:07:55+08:00",
-    "zhCommitHead": "d0f32dcae7",
+    "lastUpdated": "2026-12-18T12:25:07+08:00",
+    "zhCommitHead": "67c12a852b",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -68,41 +68,41 @@
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1184,
+        "fresh": 1185,
         "stale": 10,
         "metadata_stale": 107,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1180,
+        "fresh": 1181,
         "stale": 23,
-        "metadata_stale": 96,
+        "metadata_stale": 95,
         "missing": 156,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1217,
+        "fresh": 1218,
         "stale": 7,
-        "metadata_stale": 73,
+        "metadata_stale": 72,
         "missing": 158,
         "orphan": 0
       },
@@ -118009,8 +118009,8 @@
           "sourceContentHash": "sha256:1dd5debe2ad2116a",
           "sourceBodyHash": "sha256:04eaaa65abb64854",
           "translatedAt": "2026-12-18T08:29:00+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "67c12a85",
+          "translationLastModified": "2026-12-18T12:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 37835,
@@ -118031,7 +118031,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-18T04:03:47.545417+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 36579,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -118040,7 +118053,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 49942,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -155874,8 +155900,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-18T08:29:00+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "67c12a85",
+          "translationLastModified": "2026-12-18T12:07:55+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 40833,
@@ -214859,20 +214885,18 @@
         "hi": {
           "path": "hi/History/lohan-jiao.md",
           "translatedFrom": "History/羅漢腳.md",
-          "sourceCommitSha": "abb6be3713",
-          "sourceContentHash": "sha256:1d845e1ea7b3dab8",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:b3ac0d657eed902d",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
-          "translatedAt": "2026-12-14T10:53:18.042814+00:00",
+          "translatedAt": "2026-12-18T04:18:46.601162+00:00",
           "translationLastCommit": "e038862c",
           "translationLastModified": "2026-12-14T20:18:11+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 69687,
+          "bytes": 70881,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/lohan-jiao.md",
@@ -214893,20 +214917,18 @@
         "ru": {
           "path": "ru/History/lohan-jiao.md",
           "translatedFrom": "History/羅漢腳.md",
-          "sourceCommitSha": "abb6be3713",
-          "sourceContentHash": "sha256:1d845e1ea7b3dab8",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:b3ac0d657eed902d",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
-          "translatedAt": "2026-12-14T10:23:45.172321+00:00",
+          "translatedAt": "2026-12-18T04:23:44.081458+00:00",
           "translationLastCommit": "098251c0",
           "translationLastModified": "2026-12-14T19:05:34+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 65998,
+          "bytes": 66527,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/History/lohan-jiao.md",
@@ -219782,7 +219804,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/miaoli-incident.md",
+          "translatedFrom": "History/苗栗事件.md",
+          "sourceCommitSha": "cfbfbe376e",
+          "sourceContentHash": "sha256:b631dff82babe572",
+          "sourceBodyHash": "sha256:5e9e20f3b4030478",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 37902,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
