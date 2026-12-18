@@ -1,11 +1,11 @@
 ---
-title: 'Reforma Agraria Taiwan: Petani Mendapat Tanah, Tanah Para Pemilik Berubah Menjadi Bentuk Modal Lain'
-description: 'Reforma agraria tiga tahap pada 1950-an mengubah petani pacht menjadi petani pemilik, sekaligus mencatat kompensasi pemilik tanah, sengketa tanah bersama, dan pergeseran modal pertanian ke industri di titik awal take-off ekonomi Taiwan.'
+title: 'Reformasi Agraria Taiwan: Petani Mendapatkan Tanah, Namun Tanah Tuan Tanah Berubah Menjadi Bentuk Modal Lain'
+description: "Reformasi agraria pada tahun 1950-an terdiri dari tiga langkah berurutan: Pengurangan Sewa 375 (Sanqi Wu) pada tahun 1949 yang menetapkan batas atas sewa sebesar 37,5% dari hasil panen; pelepasan tanah publik mulai tahun 1951; dan program 'Tanah untuk Petani' pada tahun 1953. Proporsi rumah tangga petani penyewa turun dari sekitar 38,7% pada tahun 1948 menjadi 12,61% pada tahun 1965; produksi beras cokelat meningkat sekitar 47% antara tahun 1948 hingga 1952. Pelepasan tanah publik hingga tahun 1964 memungkinkan sekitar 233.531 rumah tangga petani penyewa memperoleh 108.881,3 hektar lahan pertanian; program 'Tanah untuk Petani' menyita sekitar 139.249,5 hektar tanah sewaan dan menjualnya kembali kepada 194.823 rumah tangga petani penyewa, sementara tuan tanah menerima obligasi tanah dan saham perusahaan negara sebagai kompensasi."
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
 tags:
-  ['reforma agraria', 'duras tani miliknya', 'pedesaan', 'keajaiban ekonomi']
+  ['Reformasi Agraria', 'Tanah untuk Petani', 'Pedesaan', 'Keajaiban Ekonomi']
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-14
@@ -13,10 +13,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-12T19:57:13+08:00'
+translatedAt: '2026-12-18T12:18:22.384380+00:00'
 ---
 
 # Reforma Agraria Taiwan: Petani Mendapat Tanah, Tanah Para Pemilik Berubah Menjadi Bentuk Modal Lain

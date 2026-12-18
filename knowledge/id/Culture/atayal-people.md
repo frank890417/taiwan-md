@@ -1,9 +1,16 @@
 ---
-title: "Orang Atayal: Bagaimana Tenun Mengembalikan 'Gaga' ke Suku Setelah Tato Wajah Dilarang"
-description: 'Tato wajah pernah menjadi penanda kedewasaan bagi orang Atayal, namun dilarang pada awal abad ke-20; melalui perjalanan pencarian akar dari Yumadalu dan para penenun suku, kita melihat bagaimana budaya tumbuh kembali di ambang kepunahan.'
+title: 'Suku Atayal: Setelah Tato Wajah Dilarang, Bagaimana Penenunan Membawa Kembali Gaga ke Desa'
+description: "Tato wajah ptasan pernah menjadi tanda kedewasaan bagi orang Atayal, namun dilarang pada awal abad ke-20. Pada 2001, Yuma Taru mendirikan Asosiasi Pengembangan Kerajinan Orang Asli Kabupaten Miaoli di Desa Xiangbi, Kecamatan Tai'an, Miaoli. Pada 2003, program pengembangan lapangan kerja beragam diperkenalkan, memungkinkan wanita desa belajar kembali teknik tenun dan pewarnaan. Tim menghabiskan hampir dua puluh tahun melakukan penelitian lapangan, wawancara dengan tetua, dan mempelajari koleksi museum Jepang untuk merekonstruksi teknik. Pada 2008, katalog diterbitkan, mencakup delapan kelompok besar dan 217 pakaian tradisional; pada 2016, Sekolah Dasar Buwama didirikan. Pada 2020, Persatuan Bahasa Asli bekerja sama dengan 16 organisasi penggerak bahasa suku di seluruh Taiwan mengadakan kamp bahasa suku."
 date: 2026-08-15
 category: 'Culture'
-tags: ['Atayal', 'TatoWajah', 'Tenun', 'gaga', 'RevitalisasiBudaya']
+tags:
+  [
+    'Suku Atayal',
+    'Tato Wajah',
+    'Tenun dan Pewarnaan',
+    'gaga',
+    'Revitalisasi Budaya',
+  ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/泰雅族.md'
-sourceCommitSha: '0cc9a79ae'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1c51bf71c790291d'
 sourceBodyHash: 'sha256:fe2d6808b4b9fb38'
-translatedAt: '2026-09-18T00:53:06+08:00'
+translatedAt: '2026-12-18T11:49:38.933790+00:00'
 ---
 
 Pada tahun 2001, Yumadalu mendirikan Asosiasi Pengembangan Kerajinan Pribumi Kabupaten Miaoli di Desa Xiangbi, Kecamatan Taian, Miaoli. Pada tahun 2003, asosiasi tersebut memperkenalkan skema pengembangan pekerjaan yang beragam, memberikan kesempatan bagi para wanita suku untuk belajar menenun kembali. Titik awal perjalanan ini bukanlah sehelai pakaian indah, melainkan penemuan oleh orang Atayal bahwa mereka tidak mengenali karya tenun dari kelompok mereka sendiri.[^1]
