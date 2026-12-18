@@ -1,39 +1,39 @@
 ---
-title: 'Green Island Prison: Layered Memories from Political Black Jail to the Homeland of Big Brothers'
-description: "Green Island, a solitary island in the Pacific, was once a purgatory for political prisoners during the White Terror era and the final resting place for underworld 'big brothers.' From the New Life Training Center to Chongde New Village, how does the history of Green Island Prison reflect the contradictions and memories of Taiwanese society?"
+title: 'Green Island Prison: From Political Dungeon to the Layered Memories of Gangster Homelands'
+description: 'Green Island, an isolated island in the Pacific, was once a purgatory for political prisoners during the White Terror era and also the final destination for triad bosses. From the New Life Training Center to Chongde New Village, how does the history of Green Island Prison overlay the contradictions and memories of Taiwanese society?'
 date: 2026-05-15
-author: 'Taiwan.md Contributors'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
-    '綠島監獄',
-    '白色恐怖',
-    '綠洲山莊',
-    '崇德新村',
-    '施明德',
-    '柏楊',
-    '政治犯',
-    '大哥的故鄉',
-    '轉型正義',
-    '流麻溝',
-    '十三中隊',
+    'Green Island Prison',
+    'White Terror',
+    'Luzhou Villa',
+    'Chongde New Village',
+    'Shi Ming-te',
+    'Bai Yang',
+    'Political Prisoners',
+    'Homeland of the Bosses',
+    'Transitional Justice',
+    'Liu Magou',
+    '13th Detachment',
   ]
-readingTime: 20
+subcategory: '戰後與威權'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-15
 lastHumanReview: false
-featured: false
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'History/綠島監獄.md'
+readingTime: 20
 image: '/article-images/history/green-island-memorial-park-2016.webp'
 imageCredit: 'Naplee12 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Human_Rights_Memorial_Park_Lyudao.jpg'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:63c92f0dce6f2dff'
-sourceBodyHash: 'sha256:cad7f5c77e571b29'
-translatedAt: '2026-06-14T00:35:00+08:00'
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'History/綠島監獄.md'
+sourceCommitSha: '425ed2f982'
+sourceContentHash: 'sha256:360d500e46b23408'
+sourceBodyHash: 'sha256:e0b11c2ce820011a'
+translatedAt: '2026-12-17T23:47:52.255293+00:00'
 ---
 
 ## 30-Second Overview: Green Island, a Solitary Isle Layered with Memory
@@ -70,15 +70,15 @@ _The high walls of the Green Island White Terror Memorial Park (formerly the Min
 
 Completed in the same year as Oasis Villa, "Chongde New Village" is what we know today as the "Green Island Prison, Agency of Corrections, Ministry of Justice." The construction process itself was marked by the imprint of its era. Preparations began on July 1, 1970. Due to Green Island's remote transportation and the difficulty of shipping building materials, the government selected 80 inmates with construction skills from prisons across Taiwan to form an outside work crew to build it themselves. After great difficulty and an expenditure of over NT$8 million, the first phase was completed and the facility opened in September 1972.[^7] Chongde New Village primarily housed the most unruly violent criminals and underworld "big brothers" from prisons across Taiwan, earning it the nickname "the Homeland of Big Brothers."[^8]
 
-## Humanity Within the High Walls: Absurdity, Resilience, and the Glimmer of Freedom
+## Humanity Within the High Walls: Absurdity, Resilience, and Glimmers of Freedom
 
-Within the high walls, there was not only the blood and tears of political prisoners, but also the absurdity and resilience of human nature. Writer Bo Yang was imprisoned on Green Island for nearly nine years. He witnessed the harshness of the environment in prison and later left a famous inscription on the Human Rights Monument: "In that era, how many mothers wept through long nights for their children imprisoned on this island."[^13] These words captured the grief of countless families under the White Terror.
+Within these high walls lie not only the blood and tears of political prisoners but also the absurdity and resilience of human nature. The writer Bo Yang was imprisoned for over nine years in total, spending the latter part of his sentence on Green Island. Witnessing the hardships of the environment firsthand, he later left a famous inscription on a human rights memorial: "In that era, how many mothers wept through the long nights for their children imprisoned on this island."[^13] These words encapsulate the profound grief of countless families during the White Terror.
 
-Former Democratic Progressive Party chairman Shih Ming-teh spent five and a half years in Green Island Prison, during which he went on hunger strikes to protest the authorities. In an environment of extreme scarcity, he once used old underwear as toilet paper and even bathed in thin rice porridge.[^14] During a visit, when threatened by the deputy warden with termination of the meeting, Shih responded with only one word: "Joke."[^15] This demonstrated an unyielding will and spiritual freedom under the oppression of totalitarianism. He once said: "I spent thirty years in prison so that your next generation of young people would no longer need to sacrifice for politics…"[^16]
+Shih Ming-teh, former chairperson of the Democratic Progressive Party, spent five and a half years in Green Island Prison, during which he engaged in hunger strikes to protest the authorities. In an environment of extreme scarcity, he once used old underwear as toilet paper and even used rice congee to bathe.[^14] During one visit, when faced with a threat from the deputy warden to terminate the meeting, Shih responded with nothing more than the word "Joke,"[^15] demonstrating an unyielding will and spiritual freedom under totalitarian oppression. He once said: "I served thirty years in prison so that your next generation of young people would never have to sacrifice themselves for politics again..."[^16]
 
-📝 Curator's Note: In extreme environments, the brilliance and dignity of human nature often shine through even more. Shih Ming-teh's "joke" was not only contempt for the oppressor, but also a firm affirmation of his own beliefs. The vitality and creativity the prisoners displayed in prison — such as the medical team's contributions and the crafting of violins — proved that even in the darkest corners, the light of human nature is difficult to extinguish entirely.
+📝 Curator's Note: In extreme environments, the brilliance and dignity of humanity are often most vividly displayed. Shih Ming-teh's "joke" was not merely contempt for his oppressors, but a testament to the steadfastness of his own convictions. The vitality and creativity shown by political prisoners in prison—such as the contributions of medical teams or the crafting of violins—prove that even in the darkest corners, the light of humanity can hardly be fully extinguished.
 
-Inmates at Green Island Prison also participated in bonito (katsuobushi) production. Green Island has a long history of bonito processing, once a key local industry. The prison's bonito workshop allowed inmates to learn a trade. However, according to accounts from former prisoners, the bonito flakes produced in prison were "very coarse and large — if regular bonito flakes are as thin as rice paper, then theirs were…"[^17] This also reflected the gap between prison production and outside quality. Even in 2025, an inmate named Wang Tian-you, imprisoned on drug charges, escaped for eight hours before crawling back to the prison dormitory on his own, driven by hunger and cold. When discovered, he said only: "It was too cold. I regret it."[^18] This seemingly flippant remark also spoke to the harshness of Green Island's environment and the vast psychological gap between modern inmates and political prisoners of the past.
+Inmates at Green Island Prison also participated in the production of _katsuobushi_ (dried bonito flakes). The production of _katsuobushi_ has a long history on Green Island and was once a vital local industry. The prison's _katsuobushi_ factory allowed inmates to learn a trade. However, according to descriptions from former inmates, the bonito flakes produced in the prison were "very thick and large; if ordinary _katsuobushi_ flakes are as thin as Xuan paper, then theirs..."[^17] This reflects the disparity between prison production and external quality standards. Even as recently as 2025, an inmate named Wang Tien-yu, who was imprisoned on drug charges, escaped and, eight hours later, crawled back to the prison dormitory due to hunger and cold; when discovered, he said only one thing: "It's too cold, I regret it."[^18] This seemingly humorous remark speaks to the harshness of the Green Island environment and highlights the vast psychological contrast between modern inmates and the political prisoners of the past.
 
 ## The Transformation of Memory: Tourism, Consumption, and the Weight of History
 
@@ -105,7 +105,7 @@ This article uses 3 CC-licensed images, all cached under `public/article-images/
 
 [^1]: [https://www.nhrm.gov.tw/](https://www.nhrm.gov.tw/) — See original link for additional details
 
-[^2]: [Threads. (2026, February 22). Fire Island — Forcing political prisoners into the "tattoo movement." Retrieved from [](https://www.threads.com/@ce2_2l/post/DVDp5ZOkzeW/%E7%81%AB%E7%87%92%E5%B3%B61950-%E5%B9%B4%E4%BB%A3%E5%88%9D%E6%9C%9F%E7%9A%84%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%A2%AB%E7%A8%B1%E7%82%BA%E6%96%B0%E7%94%9F%E4%BB%96%E5%80%91%E5%88%B0%E7%B6%A0%E5%B3%B6%E7%9A%84%E7%AC%AC%E4%B8%80%E4%BB%B6%E4%BA%8B%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%97%9C%E8%80%8C%E6%98%AF%E5%BB%BA%E8%A8%AD%E7%95%B6%E6%99%82%E7%9A%84%E7%87%9F%E8%88%8D%E5%9C%8D%E7%89%86%E7%94%9A%E8%87%B3%E6%97%A5%E5%B8%B8%E4%BD%BF%E7%94%A8%E7%9A%84%E9%81%93%E8%B7%AF%E5%A4%A7%E5%A4%9A%E6%98%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E9%A0%82%E8%91%97%E7%83%88%E6%97%A5%E5%88%B0%E6%B5%B7%E9%82%8A%E6%90%AC%E9%81%8B%E6%B2%89%E9%87%8D%E7%9A%84%E7%9F%B3%E7%81%B0%E5%B2%A9%E8%88%87%E7%8F%8A%E7%91%9A%E7%A4%81)) — See original link for additional details
+[^2]: [Threads. (2026, February 22). Fire Island — Forcing political prisoners into the "tattoo movement." Retrieved from [](https://www.threads.com/@ce2_2l/post/DVDp5ZOkzeW/%E7%81%AB%E7%87%92%E5%B3%B61950-%E5%B9%B4%E4%BB%A3%E5%88%9D%E6%9C%9F%E7%9A%84%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%A2%AB%E7%A8%B1%E7%82%BA%E6%96%B0%E7%94%9F%E4%BB%96%E5%80%91%E5%88%B0%E7%B6%A0%E5%B3%B6%E7%9A%84%E7%AC%AC%E4%B8%80%E4%BB%B6%E4%BA%8B%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%97%9C%E8%80%8C%E6%98%AF%E5%BB%BA%E8%A8%AD%E7%95%B6%E6%99%82%E7%9A%84%E7%87%9F%E8%88%8D%E5%9C%8D%E7%89%86%E7%94%9A%E8%87%B3%E6%97%A5%E5%B8%B8%E4%BD%BF%E7%94%A8%E7%9A%84%E9%81%93%E8%B7%AF%E5%A4%A7%E5%A4%9A%E6%98%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E9%A0%82%E8%91%97%E7%83%88%E6%97%A5%E5%88%B0%E6%B5%B7%E9%82%8A%E6%90%AC%E9%81%8B%E6%B2%89%E9%87%8D%E7%9A%84%E7%9F%B3%E7%81%B0%E5%B2%A9%E8%88%87%E7%8F%8A%E7%91%9A%E7%A4%81) — ) — See original link for additional details
 
 [^3]: [https://zh.wikipedia.org/zh-tw/%E7%B6%A0%E5%B3%B6%E7%8D%84%E4%B8%AD%E7%B5%84%E7%B9%94%E6%A1%88](https://zh.wikipedia.org/zh-tw/%E7%B6%A0%E5%B3%B6%E7%8D%84%E4%B8%AD%E7%B5%84%E7%B9%94%E6%A1%88) — Wikipedia entry
 
@@ -127,7 +127,7 @@ This article uses 3 CC-licensed images, all cached under `public/article-images/
 
 [^12]: [https://taitunglocale.com.tw/newsditial2.php?bID=1429&id=1429&action=hit](https://taitunglocale.com.tw/news_ditial2.php?bID=1429&id=1429&action=hit) — See original link for additional details
 
-[^13]: [Threads. (2026, February 22). Renowned writer Bo Yang was imprisoned in 1968 and held on Green Island for approximately 9 years. Retrieved from [](https://www.threads.com/@ce2_2l/post/DVDqfH2k4Q1/%E8%91%97%E5%90%8D%E4%BD%9C%E5%AE%B6%E6%9F%8F%E6%A5%8A%E5%9C%A8-1968-%E5%B9%B4%E5%85%A5%E7%8D%84%E5%BE%8C%E8%A2%AB%E9%97%9C%E9%80%B2%E7%B6%A0%E5%B3%B6%E7%B4%84-9-%E5%B9%B4%E4%BB%96%E5%9C%A8%E7%8D%84%E4%B8%AD%E8%A6%8B%E8%AD%89%E4%BA%86%E7%92%B0%E5%A2%83%E7%9A%84%E8%89%B1%E9%9B%A3%E5%BE%8C%E4%BE%86%E5%9C%A8%E4%BA%BA%E6%AC%8A%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%8A%E7%95%99%E4%B8%8B%E4%BA%86%E8%91%97%E5%90%8D%E7%9A%84%E7%A2%91%E6%96%87%E5%9C%A8%E9%82%A3%E5%80%8B%E6%99%82%E4%BB%A3%E6%9C%89%E5%A4%9A%E5%B0%91%E6%AF%8D%E8%A6%AA%E7%82%BA%E5%A5%B9%E5%80%91%E5%9B%A0%E7%A6%81%E5%9C%A8%E9%80%99%E5%80%8B%E5%B3%B6%E4%B8%8A%E7%9A%84%E5%AD%A9%E5%AD%90%E9%95%B7)) — See original link for additional details
+[^13]: [Threads. (2026, February 22). Renowned writer Bo Yang was imprisoned in 1968 and held on Green Island for approximately 9 years. Retrieved from [](https://www.threads.com/@ce2_2l/post/DVDqfH2k4Q1/%E8%91%97%E5%90%8D%E4%BD%9C%E5%AE%B6%E6%9F%8F%E6%A5%8A%E5%9C%A8-1968-%E5%B9%B4%E5%85%A5%E7%8D%84%E5%BE%8C%E8%A2%AB%E9%97%9C%E9%80%B2%E7%B6%A0%E5%B3%B6%E7%B4%84-9-%E5%B9%B4%E4%BB%96%E5%9C%A8%E7%8D%84%E4%B8%AD%E8%A6%8B%E8%AD%89%E4%BA%86%E7%92%B0%E5%A2%83%E7%9A%84%E8%89%B1%E9%9B%A3%E5%BE%8C%E4%BE%86%E5%9C%A8%E4%BA%BA%E6%AC%8A%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%8A%E7%95%99%E4%B8%8B%E4%BA%86%E8%91%97%E5%90%8D%E7%9A%84%E7%A2%91%E6%96%87%E5%9C%A8%E9%82%A3%E5%80%8B%E6%99%82%E4%BB%A3%E6%9C%89%E5%A4%9A%E5%B0%91%E6%AF%8D%E8%A6%AA%E7%82%BA%E5%A5%B9%E5%80%91%E5%9B%A0%E7%A6%81%E5%9C%A8%E9%80%99%E5%80%8B%E5%B3%B6%E4%B8%8A%E7%9A%84%E5%AD%A9%E5%AD%90%E9%95%B7) — ) — See original link for additional details
 
 [^14]: [https://www.gvm.com.tw/article/3156](https://www.gvm.com.tw/article/3156) — See original link for additional details
 
