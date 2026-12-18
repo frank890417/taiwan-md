@@ -77,6 +77,128 @@ const TRANSLATION_STATUS_PATH = path.join(
   KNOWLEDGE_DIR,
   '_translation-status.json',
 );
+// 暫不翻清單（OBSERVER-QUEUE #147 B）：{ articles: { 'Category/中文檔名.md': 'slug' } }，
+// 不分語言。翻譯 summary 用它把 missing 拆成 onHold（刻意暫不翻）跟 missingActionable。
+const SLUG_HOLD_PATH = path.join(KNOWLEDGE_DIR, '_slug-hold.json');
+
+// dashboard-translations.json 頂層 definitions：每個 summary 欄位一句人話定義
+// （定義／分母／單位）。2026-12-19 口徑校正時補上，前端與 llms.txt 讀數以這份為準。
+export const TRANSLATION_DEFINITIONS = Object.freeze({
+  zhTotal: `這個語言用的分母：knowledge/ 底下 ${Object.keys(CATEGORY_FOLDERS).length} 個分類資料夾的中文文章篇數，跟 dashboard-vitals.json 的 totalArticles 同一個數（不含 knowledge/resources/ 的資源頁）；zh-TW 那列是原文本身。單位：篇。`,
+  total:
+    '已經有譯文的篇數，等於 fresh＋metadataStale＋stale，不分新舊。單位：篇。',
+  fresh:
+    '譯文記錄的中文來源版本跟現在的中文版一致，而且腳註數、長度比例、佔位符殘留三道檢查都過，判為最新。單位：篇。',
+  metadataStale:
+    '中文版之後有改，但只改了文末延伸閱讀、參考資料這類尾段，正文沒變；譯文正文仍可用，只差尾段。單位：篇。',
+  stale:
+    '中文正文改過，或譯文少了腳註、被截斷、殘留未還原的佔位符、缺來源版本紀錄，需要重翻。單位：篇。',
+  missing:
+    '這個語言還沒有譯文的中文文章篇數，包含刻意暫不翻的（見 onHold）。單位：篇。',
+  onHold:
+    'missing 裡面列在 knowledge/_slug-hold.json 暫不翻清單的篇數（投稿先以進化中狀態上站，查核完才翻；清單不分語言）。單位：篇。',
+  missingActionable: 'missing 減 onHold：可以翻、但還沒翻的篇數。單位：篇。',
+  percentage:
+    '覆蓋率，等於 total ÷ zhTotal × 100，只要有譯文就算、不分新舊。單位：%（小數一位）。',
+  freshPct:
+    '嚴格最新率，等於 fresh ÷ zhTotal × 100。單位：%（小數一位）。但書：版本對得上不代表內文完整，另有一批譯文缺章仍判為最新（待決）。',
+  bodyFreshPct:
+    '正文可用率，等於（fresh＋metadataStale）÷ zhTotal × 100，尾段落後但正文仍有效的也算。單位：%（小數一位）。',
+  deficit:
+    'zhTotal 減 total，距離每篇都有譯文還差幾篇；有翻譯狀態檔時等於 missing。單位：篇。',
+  orphan:
+    '中文原文已經不在、譯文還留著的篇數，直接取自 _translation-status.json 的全庫統計。單位：篇。',
+});
+
+/**
+ * 讀暫不翻清單，回傳中文路徑 Set（'Category/中文檔名.md'）。讀不到回空 Set（soft-fail）。
+ */
+function loadSlugHoldSet(holdPath = SLUG_HOLD_PATH) {
+  if (!fs.existsSync(holdPath)) return new Set();
+  try {
+    const raw = JSON.parse(fs.readFileSync(holdPath, 'utf8'));
+    return new Set(Object.keys(raw?.articles || {}));
+  } catch (e) {
+    console.warn(
+      `⚠️  Failed to parse _slug-hold.json: ${e.message} — onHold 一律算 0`,
+    );
+    return new Set();
+  }
+}
+
+/**
+ * 翻譯四態 summary（有 _translation-status.json 時用）。
+ *
+ * 分母只算 zhScope（本產生器自己掃的 14 個分類中文文章，跟 totalArticles／matrix／
+ * missing 清單同一個母體），不直接搬 status.py 的 _meta.summary——status.py 掃
+ * knowledge/*\/*.md，會多算 knowledge/resources/ 的資源頁，兩邊 totalZh 因此對不上
+ * （2026-12-19：1455 vs 1453）。
+ *
+ * @param {object} p
+ * @param {Map<string, Record<string, boolean>>} p.zhScope  中文路徑 → { lang: 譯文檔是否存在 }
+ * @param {Record<string, any>} p.statusByArticle  _translation-status.json byArticle
+ * @param {Record<string, any>|null} p.statusSummary  _translation-status.json _meta.summary（只拿 orphan）
+ * @param {Set<string>} p.holdSet  暫不翻清單
+ * @param {string[]} p.langs
+ * @returns {{ summary: Record<string, object>, notInStatus: string[] }}
+ */
+export function buildTranslationSummary({
+  zhScope,
+  statusByArticle,
+  statusSummary,
+  holdSet,
+  langs,
+}) {
+  const zhTotal = zhScope.size;
+  const pct = (n) =>
+    zhTotal > 0 ? parseFloat(((n / zhTotal) * 100).toFixed(1)) : 0;
+  // 中文新文章還沒進狀態檔（status.py 沒重跑）：沒譯文算 missing，有譯文但不知新舊
+  // 保守算 stale，並列在 scope.notInStatusFile 讓人看得見。
+  const notInStatus = [...zhScope.keys()].filter((p) => !statusByArticle[p]);
+  const summary = {};
+  for (const lang of langs) {
+    let fresh = 0;
+    let metadataStale = 0;
+    let stale = 0;
+    let miss = 0;
+    let onHold = 0;
+    for (const [zhPath, translations] of zhScope) {
+      const entry = statusByArticle[zhPath];
+      const status = entry
+        ? entry.translations?.[lang]?.status || 'missing'
+        : translations?.[lang]
+          ? 'stale'
+          : 'missing';
+      if (status === 'fresh') fresh++;
+      else if (status === 'metadata-stale') metadataStale++;
+      else if (status === 'missing') {
+        miss++;
+        if (holdSet.has(zhPath)) onHold++;
+      } else stale++;
+    }
+    // total = fresh + metadata-stale + stale（所有已存在翻譯）
+    const total = fresh + metadataStale + stale;
+    summary[lang] = {
+      total,
+      percentage: pct(total),
+      fresh,
+      metadataStale, // 三色 widget 中色 (yellow): body valid + metadata changed
+      stale, // 三色 widget 紅色 (red): true body drift, needs re-translate
+      missing: miss,
+      orphan: statusSummary?.[lang]?.orphan || 0,
+      // deficit = 距 zh 完全覆蓋還差幾篇
+      deficit: Math.max(0, zhTotal - total),
+      // freshPct = 嚴格 fresh%（仍然作為 strict 真實健康度）
+      freshPct: pct(fresh),
+      // bodyFreshPct = effective 健康度（fresh + metadata-stale，body 仍 valid）
+      bodyFreshPct: pct(fresh + metadataStale),
+      onHold,
+      missingActionable: miss - onHold,
+      zhTotal,
+    };
+  }
+  return { summary, notInStatus };
+}
 
 // 心臟「流量格」誠實化（reports/fortnight-deep-review-2026-09-05.md §2.5 / §4.2 E1）：
 // articlesLast7Days／30Days 量的是「進庫存量」，投稿 PR 併入跟 Taiwan.md 自己走完
@@ -624,6 +746,10 @@ async function main() {
 
   // Process each article
   const articles = [];
+  // 中文路徑 → { lang: 譯文檔是否存在 }；跟 articles 同一批（同一個 try 裡填），
+  // 翻譯 summary 的分母就是 zhScope.size === articles.length。不放進 article 物件，
+  // 免得多一個欄位進 dashboard-articles.json。
+  const zhScope = new Map();
   for (const raw of rawArticles) {
     try {
       const content = fs.readFileSync(raw.filePath, 'utf8');
@@ -736,6 +862,7 @@ async function main() {
         bodyInternalLinksZero: bodyInternalLinks.zero,
         ...mediaFields(censusMedia, raw.relativePath),
       });
+      zhScope.set(raw.relativePath, translations);
     } catch (err) {
       console.error(`Error processing ${raw.filePath}: ${err.message}`);
     }
@@ -962,6 +1089,11 @@ async function main() {
   }
 
   // Summary（含 3-state breakdown 與 deficit；有 status.json 則用真實，否則 fallback）
+  // 2026-12-19 口徑校正：四態改成在本產生器自己的中文母體（zhScope，14 個分類，
+  // = totalArticles）上逐篇數 byArticle，不再直接搬 status.py 的 _meta.summary
+  // （那份多算 knowledge/resources/，分母 1455 vs totalArticles 1453）。差異列在
+  // translationsData.scope。另加 onHold／missingActionable／zhTotal 三個新欄位。
+  const holdSet = loadSlugHoldSet();
   const summary = {
     'zh-TW': {
       total: articles.length,
@@ -970,43 +1102,34 @@ async function main() {
       stale: 0,
       missing: 0,
       deficit: 0,
+      onHold: 0,
+      missingActionable: 0,
+      zhTotal: articles.length,
     },
   };
+  const statusLangs = statusByArticle
+    ? TRANSLATION_LANGS.filter((l) => statusSummary && statusSummary[l])
+    : [];
+  const { summary: statusLangSummary, notInStatus } = statusLangs.length
+    ? buildTranslationSummary({
+        zhScope,
+        statusByArticle,
+        statusSummary,
+        holdSet,
+        langs: statusLangs,
+      })
+    : { summary: {}, notInStatus: [] };
   for (const lang of TRANSLATION_LANGS) {
-    if (statusSummary && statusSummary[lang]) {
-      const s = statusSummary[lang];
-      const fresh = s.fresh || 0;
-      const stale = s.stale || 0;
-      const metadataStale = s.metadata_stale || 0; // NEW (REFLEXES #38 第 2 次 instantiation)
-      const miss = s.missing || 0;
-      const orphan = s.orphan || 0;
-      const totalZh = s.total_zh || articles.length;
-      // total = fresh + metadata-stale + stale（所有已存在翻譯）
-      const total = fresh + metadataStale + stale;
-      // bodyFresh = fresh + metadata-stale (body 仍 valid，trailer 變動可走 patch)
-      const bodyFresh = fresh + metadataStale;
-      summary[lang] = {
-        total,
-        percentage:
-          totalZh > 0 ? parseFloat(((total / totalZh) * 100).toFixed(1)) : 0,
-        fresh,
-        metadataStale, // 三色 widget 中色 (yellow): body valid + metadata changed
-        stale, // 三色 widget 紅色 (red): true body drift, needs re-translate
-        missing: miss,
-        orphan,
-        // deficit = 距 zh 完全覆蓋還差幾篇（fresh+stale+metadata-stale 不到 totalZh）
-        deficit: Math.max(0, totalZh - total),
-        // freshPct = 嚴格 fresh%（仍然作為 strict 真實健康度）
-        freshPct:
-          totalZh > 0 ? parseFloat(((fresh / totalZh) * 100).toFixed(1)) : 0,
-        // bodyFreshPct = effective 健康度（fresh + metadata-stale，body 仍 valid）
-        bodyFreshPct:
-          totalZh > 0
-            ? parseFloat(((bodyFresh / totalZh) * 100).toFixed(1))
-            : 0,
-      };
+    if (statusLangSummary[lang]) {
+      summary[lang] = statusLangSummary[lang];
     } else {
       const total = languageCoverage[lang];
+      const fallbackMissing = Math.max(0, articles.length - total);
+      let fallbackOnHold = 0;
+      for (const [zhPath, translations] of zhScope) {
+        if (holdSet.has(zhPath) && !translations[lang]) fallbackOnHold++;
+      }
+      fallbackOnHold = Math.min(fallbackOnHold, fallbackMissing);
       summary[lang] = {
         total,
         percentage:
@@ -1022,6 +1145,9 @@ async function main() {
           articles.length > 0
             ? parseFloat(((total / articles.length) * 100).toFixed(1))
             : 0,
+        onHold: fallbackOnHold,
+        missingActionable: fallbackMissing - fallbackOnHold,
+        zhTotal: articles.length,
       };
     }
   }
@@ -1113,6 +1239,22 @@ async function main() {
     // 2026-05-01 γ-late2：surfacing status.py 來源 + orphan list（healthy = []）
     statusSource: statusByArticle ? 'translation-status.json' : 'existence',
     orphans: statusMeta?.orphans || {},
+    // 2026-12-19 口徑校正：summary 的中文母體跟 _translation-status.json 不同時，
+    // 差在哪幾篇列在這裡（status.py 掃 knowledge/*/*.md，多算 knowledge/resources/）。
+    scope: {
+      zhTotal: articles.length,
+      rule: `knowledge/ 底下 ${CATEGORIES.length} 個分類資料夾（src/config/categories.mjs）的中文文章，跟 dashboard-vitals.json totalArticles 同口徑`,
+      statusFileTotalZh: statusMeta?.totalZh ?? null,
+      outOfScopeInStatusFile: statusByArticle
+        ? Object.keys(statusByArticle)
+            .filter((p) => !zhScope.has(p))
+            .sort()
+        : [],
+      notInStatusFile: notInStatus,
+      holdListCount: holdSet.size,
+      note: '_translation-status.json（scripts/tools/lang-sync/status.py）掃 knowledge/*/*.md，會把 knowledge/resources/ 的資源頁也算成中文文章；本檔 summary 只算分類資料夾（src/config/categories.mjs），所以 statusFileTotalZh 可能比 zhTotal 多，多出來的就是 outOfScopeInStatusFile。notInStatusFile 是狀態檔還沒收錄的新文章（沒譯文算 missing、有譯文保守算 stale）。',
+    },
+    definitions: TRANSLATION_DEFINITIONS,
   };
 
   fs.writeFileSync(
@@ -1543,8 +1685,21 @@ async function main() {
   );
 }
 
-// Execute
-main().catch((error) => {
-  console.error('Error:', error);
-  process.exit(1);
-});
+// Execute — 只在直接執行時跑（`node scripts/core/generate-dashboard-data.js`）；
+// 測試 import buildTranslationSummary／TRANSLATION_DEFINITIONS 時不重生 public/api。
+const isDirectRun = (() => {
+  try {
+    return (
+      Boolean(process.argv[1]) &&
+      fs.realpathSync(process.argv[1]) === fs.realpathSync(__filename)
+    );
+  } catch {
+    return false;
+  }
+})();
+if (isDirectRun) {
+  main().catch((error) => {
+    console.error('Error:', error);
+    process.exit(1);
+  });
+}
