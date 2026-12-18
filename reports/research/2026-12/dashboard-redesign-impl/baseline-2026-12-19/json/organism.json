@@ -1,0 +1,1254 @@
+{
+  "lastUpdated": "2026-12-18T16:31:32.924Z",
+  "organs": [
+    {
+      "id": "heart",
+      "name": "Heart",
+      "nameZh": "心臟",
+      "metaphor": "內容引擎",
+      "emoji": "🫀",
+      "score": 90,
+      "trend": "up",
+      "metrics": {
+        "articlesLast7Days": 202,
+        "articlesLast30Days": 452,
+        "totalArticles": 1453,
+        "selfProducedLast7Days": 1,
+        "selfProducedLast30Days": 1,
+        "contributedLast7Days": 201,
+        "newArticlesLast7Days": 234,
+        "newArticlesLast30Days": 257,
+        "contributedNewLast7Days": 233,
+        "updatedNotNewLast7Days": 0,
+        "shadowScoreNewOnly": 90
+      }
+    },
+    {
+      "id": "immune",
+      "name": "Immune",
+      "nameZh": "免疫系統",
+      "metaphor": "品質防禦",
+      "emoji": "🛡️",
+      "score": 58,
+      "trend": "up",
+      "version": "v2-2026-05-16",
+      "metrics": {
+        "humanReviewedCount": 196,
+        "totalArticles": 1453,
+        "humanReviewedPercent": 13.5,
+        "v2Status": "漂移 — 多維度退化中",
+        "v2Components": {
+          "review_coverage": 13.6,
+          "plugin_pass_rate": 70.2,
+          "plugin_health": 97.6,
+          "citation_density": 95.8,
+          "tool_freshness": 60,
+          "drift_velocity": 90,
+          "external_rulers": 8.5
+        }
+      }
+    },
+    {
+      "id": "dna",
+      "name": "DNA",
+      "nameZh": "遺傳密碼",
+      "metaphor": "品質基因",
+      "emoji": "🧬",
+      "score": 80,
+      "scoreKind": "recency-indicator",
+      "scoreBasis": "Days since EDITORIAL.md was last modified; not quality health",
+      "trend": "up",
+      "metrics": {
+        "editorialLastModified": "2026-11-25T00:48:28.000Z"
+      }
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "nameZh": "骨骼系統",
+      "metaphor": "技術架構",
+      "emoji": "🦴",
+      "score": 90,
+      "scoreKind": "capability-indicator",
+      "scoreBasis": "Static architecture indicator; not runtime health",
+      "trend": "stable",
+      "metrics": {}
+    },
+    {
+      "id": "breath",
+      "name": "Breath",
+      "nameZh": "呼吸系統",
+      "metaphor": "自動化循環",
+      "emoji": "🫁",
+      "score": 85,
+      "scoreKind": "capability-indicator",
+      "scoreBasis": "Workflow file count; execution health requires routine receipts",
+      "trend": "stable",
+      "metrics": {
+        "workflowCount": 13
+      }
+    },
+    {
+      "id": "reproduce",
+      "name": "Reproduce",
+      "nameZh": "繁殖系統",
+      "metaphor": "社群繁殖力",
+      "emoji": "🧫",
+      "score": 100,
+      "trend": "up",
+      "metrics": {
+        "recentContributors": 17,
+        "recentSpores": 11,
+        "topPerformerCount": 5,
+        "topPerformerAvgViews": 239179,
+        "hasBlockbuster": true
+      }
+    },
+    {
+      "id": "senses",
+      "name": "Senses",
+      "nameZh": "感知器官",
+      "metaphor": "外部感知",
+      "emoji": "👁️",
+      "score": 90,
+      "trend": "stable",
+      "metrics": {
+        "hasGA": true,
+        "hasIssueTemplates": true
+      }
+    },
+    {
+      "id": "translation",
+      "name": "Translation",
+      "nameZh": "語言器官",
+      "metaphor": "多語言複製",
+      "emoji": "🌐",
+      "score": 88,
+      "trend": "stable",
+      "metrics": {
+        "languageCoverage": {
+          "zh-TW": 1453,
+          "en": 1308,
+          "ja": 1305,
+          "ko": 1307,
+          "es": 1306,
+          "fr": 1308,
+          "vi": 1303,
+          "id": 1306,
+          "pt": 1309,
+          "hi": 1308,
+          "ar": 1309,
+          "ru": 1305,
+          "de": 1308
+        },
+        "translationPct": 88,
+        "langHealthDetails": {
+          "en": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2081,
+              "total": 2081,
+              "pct": 100,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 345,
+                  "total": 345,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 351,
+                  "total": 351,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 12,
+              "total": 13,
+              "pct": 92
+            },
+            "articles": {
+              "count": 1308,
+              "pct": 90
+            },
+            "score": 93
+          },
+          "ja": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2012,
+              "total": 2081,
+              "pct": 97,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 286,
+                  "total": 345,
+                  "pct": 83,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 3,
+              "total": 13,
+              "pct": 23
+            },
+            "articles": {
+              "count": 1305,
+              "pct": 90
+            },
+            "score": 78
+          },
+          "ko": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2012,
+              "total": 2081,
+              "pct": 97,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 286,
+                  "total": 345,
+                  "pct": 83,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 12,
+              "total": 13,
+              "pct": 92
+            },
+            "articles": {
+              "count": 1307,
+              "pct": 90
+            },
+            "score": 92
+          },
+          "es": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 12,
+              "total": 13,
+              "pct": 92
+            },
+            "articles": {
+              "count": 1306,
+              "pct": 90
+            },
+            "score": 92
+          },
+          "fr": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 5,
+              "total": 13,
+              "pct": 38
+            },
+            "articles": {
+              "count": 1308,
+              "pct": 90
+            },
+            "score": 81
+          },
+          "vi": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 13,
+              "total": 13,
+              "pct": 100
+            },
+            "articles": {
+              "count": 1303,
+              "pct": 90
+            },
+            "score": 93
+          },
+          "id": {
+            "ui": {
+              "filled": 207,
+              "total": 235,
+              "pct": 88,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 13,
+              "total": 13,
+              "pct": 100
+            },
+            "articles": {
+              "count": 1306,
+              "pct": 90
+            },
+            "score": 93
+          },
+          "pt": {
+            "ui": {
+              "filled": 207,
+              "total": 235,
+              "pct": 88,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 13,
+              "total": 13,
+              "pct": 100
+            },
+            "articles": {
+              "count": 1309,
+              "pct": 90
+            },
+            "score": 93
+          },
+          "hi": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 13,
+              "total": 13,
+              "pct": 100
+            },
+            "articles": {
+              "count": 1308,
+              "pct": 90
+            },
+            "score": 93
+          },
+          "ar": {
+            "ui": {
+              "filled": 208,
+              "total": 235,
+              "pct": 89,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 2,
+              "total": 13,
+              "pct": 15
+            },
+            "articles": {
+              "count": 1309,
+              "pct": 90
+            },
+            "score": 76
+          },
+          "ru": {
+            "ui": {
+              "filled": 207,
+              "total": 235,
+              "pct": 88,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2006,
+              "total": 2081,
+              "pct": 96,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 280,
+                  "total": 345,
+                  "pct": 81,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 341,
+                  "total": 351,
+                  "pct": 97,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 1,
+              "total": 13,
+              "pct": 8
+            },
+            "articles": {
+              "count": 1305,
+              "pct": 90
+            },
+            "score": 75
+          },
+          "de": {
+            "ui": {
+              "filled": 233,
+              "total": 235,
+              "pct": 99,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false
+            },
+            "pages": {
+              "filled": 2022,
+              "total": 2081,
+              "pct": 97,
+              "kind": "explicit-key-presence",
+              "qualityVerified": false,
+              "details": [
+                {
+                  "page": "about",
+                  "filled": 286,
+                  "total": 345,
+                  "pct": 83,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "contribute",
+                  "filled": 354,
+                  "total": 354,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "dashboard",
+                  "filled": 168,
+                  "total": 168,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "data",
+                  "filled": 351,
+                  "total": 351,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "map",
+                  "filled": 455,
+                  "total": 455,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "resources",
+                  "filled": 361,
+                  "total": 361,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "changelog",
+                  "filled": 13,
+                  "total": 13,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                },
+                {
+                  "page": "assets",
+                  "filled": 34,
+                  "total": 34,
+                  "pct": 100,
+                  "kind": "explicit-key-presence",
+                  "qualityVerified": false
+                }
+              ]
+            },
+            "hubs": {
+              "filled": 13,
+              "total": 13,
+              "pct": 100
+            },
+            "articles": {
+              "count": 1308,
+              "pct": 90
+            },
+            "score": 95
+          }
+        }
+      }
+    }
+  ]
+}

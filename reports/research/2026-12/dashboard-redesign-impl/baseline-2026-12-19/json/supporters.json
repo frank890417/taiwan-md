@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-18T16:29:42.588Z",
+  "last_fetched": "2026-12-13T17:15:54Z",
+  "totals": {
+    "total_received_twd": 11500,
+    "transaction_count": 23,
+    "supporter_count": 17,
+    "monthly_subscriptions": 17,
+    "one_time": 6,
+    "anonymous_ratio": 0.6086956521739131
+  },
+  "first_date": "2026-04-19",
+  "latest_date": "2026-12-13",
+  "by_month": {
+    "2026-04": 2700,
+    "2026-05": 700,
+    "2026-06": 4000,
+    "2026-07": 1000,
+    "2026-10": 400,
+    "2026-11": 500,
+    "2026-12": 2200
+  },
+  "timeline": [
+    {
+      "date": "2026-04-19",
+      "timestamp": "2026-04-19T12:25:00Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 200
+    },
+    {
+      "date": "2026-04-19",
+      "timestamp": "2026-04-19T15:31:30Z",
+      "amount": 500,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 700
+    },
+    {
+      "date": "2026-04-20",
+      "timestamp": "2026-04-20T02:57:06Z",
+      "amount": 2000,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": true,
+      "running_total": 2700
+    },
+    {
+      "date": "2026-05-19",
+      "timestamp": "2026-05-19T00:01:02Z",
+      "amount": 500,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 3200
+    },
+    {
+      "date": "2026-05-19",
+      "timestamp": "2026-05-19T00:01:09Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 3400
+    },
+    {
+      "date": "2026-06-13",
+      "timestamp": "2026-06-13T16:26:56Z",
+      "amount": 100,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": true,
+      "running_total": 3500
+    },
+    {
+      "date": "2026-06-14",
+      "timestamp": "2026-06-14T04:04:59Z",
+      "amount": 500,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": true,
+      "running_total": 4000
+    },
+    {
+      "date": "2026-06-14",
+      "timestamp": "2026-06-14T04:40:50Z",
+      "amount": 2000,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": true,
+      "running_total": 6000
+    },
+    {
+      "date": "2026-06-16",
+      "timestamp": "2026-06-16T17:09:11Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 6200
+    },
+    {
+      "date": "2026-06-18",
+      "timestamp": "2026-06-18T00:01:02Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 6400
+    },
+    {
+      "date": "2026-06-18",
+      "timestamp": "2026-06-18T00:01:02Z",
+      "amount": 500,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 6900
+    },
+    {
+      "date": "2026-06-30",
+      "timestamp": "2026-06-30T11:17:44Z",
+      "amount": 500,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": true,
+      "running_total": 7400
+    },
+    {
+      "date": "2026-07-05",
+      "timestamp": "2026-07-05T11:24:24Z",
+      "amount": 500,
+      "currency": "TWD",
+      "type": "one-time",
+      "anonymous": false,
+      "running_total": 7900
+    },
+    {
+      "date": "2026-07-14",
+      "timestamp": "2026-07-14T19:12:36Z",
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 8000
+    },
+    {
+      "date": "2026-07-16",
+      "timestamp": "2026-07-16T00:01:12Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 8200
+    },
+    {
+      "date": "2026-07-18",
+      "timestamp": "2026-07-18T00:01:10Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 8400
+    },
+    {
+      "date": "2026-10-14",
+      "timestamp": "2026-10-14T00:01:11Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 8600
+    },
+    {
+      "date": "2026-10-16",
+      "timestamp": "2026-10-16T00:01:07Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 8800
+    },
+    {
+      "date": "2026-11-11",
+      "timestamp": "2026-11-11T00:01:03Z",
+      "amount": 100,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 8900
+    },
+    {
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T00:01:20Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 9100
+    },
+    {
+      "date": "2026-11-15",
+      "timestamp": "2026-11-15T00:01:09Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 9300
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T15:23:53Z",
+      "amount": 2000,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 11300
+    },
+    {
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T00:00:58Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": true,
+      "running_total": 11500
+    }
+  ]
+}
