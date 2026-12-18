@@ -106,3 +106,19 @@ const tocSections = [
     sectionEls.forEach((el) => observer.observe(el));
   })();
 </script>
+
+<style>
+  /* 2026-12-19 dashboard 0-B1：桌機上快速導覽是黏在左欄（ar 鏡像到右欄）的
+     sticky 清單，原本一路延伸到視窗底上方 2rem，最後幾項正好壓在固定在視窗底的
+     浮動鈕下面——ltr 被左下的「意見回饋」蓋住，ar 被右下的 Aa／.md 蓋住——而且
+     因為已經在可見範圍內，捲導覽也露不出來。這裡讓出一列浮動鈕的高度
+     （--fab-clear，tokens.css 定義的「浮動鈕列上緣再加一個間距」），被蓋的
+     那幾項改成在導覽內捲得到。浮動鈕本身（Layout.astro 的 .floating-md、
+     ReaderSettings、FeedbackWidget）是全站元件，不在這裡改。
+     ArticleSidebar.astro 用同一招（它讀 --floating-cluster-reserve）。 */
+  @media (min-width: 1025px) {
+    .dashboard-toc {
+      max-height: calc(100dvh - 6rem - var(--fab-clear));
+    }
+  }
+</style>

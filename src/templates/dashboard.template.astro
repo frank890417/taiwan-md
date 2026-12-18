@@ -6,6 +6,8 @@
 import Layout from '../layouts/Layout.astro';
 import '../styles/dashboard/index.css';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
+import { ui } from '../i18n/ui';
+import { dashboardClientKeys } from '../i18n/dashboard';
 import DashboardHero from '../components/dashboard/DashboardHero.astro';
 import DashboardQuickNav from '../components/dashboard/DashboardQuickNav.astro';
 import SectionVitals from '../components/dashboard/SectionVitals.astro';
@@ -27,6 +29,25 @@ import SectionNextSteps from '../components/dashboard/SectionNextSteps.astro';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+
+// Client string pipeline (2026-12-19 dashboard 0-B1): the client scripts read
+// their strings from #dashboard-i18n below via shared.js t(). Only the keys in
+// dashboardClientKeys ship, resolved here for this page's language
+// (page language → en), so each page carries ~1KB instead of the whole table.
+// A key with no value in either is left out, so the client falls back to the
+// key name and console.warns (tests/dashboard-client-i18n.test.mjs keeps every
+// key filled in all 13 languages). `<` is escaped so a value can never close
+// the script tag.
+const _dicts: Record<string, Partial<Record<string, string>>> = ui;
+const clientStrings = Object.fromEntries(
+  dashboardClientKeys
+    .map((key) => [key, _dicts[lang]?.[key] || _dicts.en?.[key]])
+    .filter(([, value]) => value),
+);
+const clientStringsJson = JSON.stringify(clientStrings).replace(
+  /</g,
+  '\\u003c',
+);
 ---
 
 <Layout
@@ -65,8 +86,37 @@ const t = useTranslations(lang);
 
     <!-- Footer timestamp -->
     <footer class="dashboard-footer" id="dashboard-footer"></footer>
+
+    <!-- Client strings for this page's language (see frontmatter). -->
+    <script
+      is:inline
+      type="application/json"
+      id="dashboard-i18n"
+      set:html={clientStringsJson}
+    />
   </main>
 </Layout>
+
+<style>
+  /* ≤1024px：快速導覽改成橫排後，它跟第一段之間的空白是四層間距疊起來的——
+     導覽自己的 padding-bottom 1rem＋margin-bottom 1.5rem、外層 grid 的
+     2.5rem 列間距、第一段 .section 的 margin-top 3rem，手機上約 160px
+     （所有語系都一樣，不是 ar 才有）。這裡只留一層：導覽下方 1rem，
+     第一段不再加上緣距離（分隔線與段內 padding-top 照舊）。
+     樣式在 src/styles/dashboard/base.css，那支這輪不動，所以從這裡覆寫。 */
+  @media (max-width: 1024px) {
+    .dashboard-body {
+      row-gap: 0;
+    }
+    .dashboard-body :global(.dashboard-toc) {
+      margin-bottom: 1rem;
+      padding-bottom: 0;
+    }
+    .dashboard-sections > :global(.section:first-child) {
+      margin-top: 0;
+    }
+  }
+</style>
 
 <!-- d3 + d3-cloud for Search Console word cloud layout (loaded globally as UMD,
      attach to window.d3 and window.d3.layout.cloud). is:inline keeps Astro from
