@@ -30,6 +30,7 @@ import { getLatestArticles } from '../../utils/articles-index';
 import { getCategoryConfigs } from '../../utils/categoryConfig';
 import { getCategoryDirMap } from '../../utils/staticRoutes';
 import { buildGitInfoCache } from '../../utils/contributors';
+import { recordDep } from '../../utils/build-deps';
 import { useHomeT } from './home-i18n';
 
 const lang = getLangFromUrl(Astro.url);
@@ -47,6 +48,8 @@ const cats = getCategoryConfigs(t) as Record<
 
 // 寫的人（只有中文首頁）：git-info 的第一位人類貢獻者
 const dirMap = isZh ? getCategoryDirMap() : {};
+// 頁面輸入帳：git-info.json 是模組載入時讀的，這裡補記（只有中文首頁用整份）
+if (isZh) recordDep('src/data/git-info.json');
 const gitInfo = isZh ? buildGitInfoCache('knowledge/') : null;
 function authorOf(a: { category: string; slug: string }): string {
   if (!gitInfo) return '';

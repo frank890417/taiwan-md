@@ -18,14 +18,10 @@ export interface RelCard {
   zhFallback: boolean;
 }
 
-const idxCache = new Map<
-  string,
-  Awaited<ReturnType<typeof getArticlesIndex>>
->();
-async function idx(lang: string) {
-  if (!idxCache.has(lang))
-    idxCache.set(lang, await getArticlesIndex(lang as any));
-  return idxCache.get(lang)!;
+// 不另外快取：getArticlesIndex 自己有快取，而且每次呼叫都會替目前這一頁記帳。
+// 這裡再包一層的話，快取命中的頁就少記 articles-index 群組（/en/housing/ 漏報的原因）。
+function idx(lang: string) {
+  return getArticlesIndex(lang as any);
 }
 
 export async function relatedCard(
