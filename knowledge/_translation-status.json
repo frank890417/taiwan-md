@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T17:19:17+08:00",
-    "zhCommitHead": "88f4f7364a",
+    "lastUpdated": "2026-12-18T17:25:15+08:00",
+    "zhCommitHead": "5ad110c7a9",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1223,
+        "fresh": 1224,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "ru": {
@@ -122820,8 +122820,8 @@
           "sourceContentHash": "sha256:3f1dacee2a60357e",
           "sourceBodyHash": "sha256:a020b00a1c20dafa",
           "translatedAt": "2026-12-18T08:29:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5ad110c7",
+          "translationLastModified": "2026-12-18T17:19:18+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 45349,
@@ -130175,8 +130175,8 @@
           "sourceContentHash": "sha256:7104ce64fc4c83c9",
           "sourceBodyHash": "sha256:06152c60d26a630d",
           "translatedAt": "2026-12-18T08:36:14.025134+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5ad110c7",
+          "translationLastModified": "2026-12-18T17:19:18+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 78686,
@@ -211244,7 +211244,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/opening-ports-trade.md",
+          "translatedFrom": "History/開港通商.md",
+          "sourceCommitSha": "f0aa9f954f",
+          "sourceContentHash": "sha256:6778bf09528a8bfa",
+          "sourceBodyHash": "sha256:581f50d9ee18deed",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 48198,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -215363,8 +215376,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:29:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5ad110c7",
+          "translationLastModified": "2026-12-18T17:19:18+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 75461,
