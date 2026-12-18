@@ -13,7 +13,7 @@
 # 三條路徑（印出來的第一行一定標明走哪條）：
 #   預設（沒給旗標）：從不 stash。
 #       已同步              → 不動工作樹
-#       落後、工作樹乾淨    → git pull --ff-only
+#       落後、工作樹乾淨    → git pull --ff-only；本機有未推的 commit 就改 pull --rebase（不涉及 stash）
 #       落後、工作樹有改動  → git merge --ff-only origin/main（git 自己拒絕會覆蓋
 #                             本地改動的情況）；不行就 exit 2，提示改用 --sync 或手動處理
 #   --no-sync：不落後才放行，落後直接 exit 2（工作樹留給平行寫手，連 ff 都不做）
@@ -63,9 +63,12 @@ refresh_git_sync() {
         dirty="$(git status --porcelain)"
         if [ -z "$dirty" ]; then
           echo -e "${DIM}   落後 ${behind} 個 commit、工作樹乾淨 → git pull --ff-only${RST}"
-          if ! git pull --ff-only origin main 2>&1 | tail -3; then
-            echo -e "${RED}❌ fast-forward 失敗（本機與 origin 分岔？）— 人類介入${RST}"
-            return 2
+          git pull --ff-only origin main 2>&1 | tail -3
+          if [ "$(_rgs_behind)" != "0" ]; then
+            # 本機有還沒推的 commit 時 ff 不成立。工作樹乾淨，rebase 不會碰到任何人
+            # 寫到一半的檔，跟舊行為相同；排程主機上別條 routine 剛 commit 還沒 push 時會走到這裡。
+            echo -e "${DIM}   fast-forward 不成立（本機有未推的 commit）、工作樹乾淨 → git pull --rebase${RST}"
+            git pull --rebase origin main 2>&1 | tail -3
           fi
           # 管線會吃掉 git 的結束碼，用落後數再驗一次
           if [ "$(_rgs_behind)" != "0" ]; then

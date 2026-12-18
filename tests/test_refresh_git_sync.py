@@ -126,3 +126,17 @@ def test_script_flag_parsing_and_lib_are_wired():
     assert "--sync)" in script and "--no-sync)" in script
     assert "refresh_git_sync \"$SYNC_MODE\"" in script
     assert "git stash push" not in script  # stash 只准住在 lib 的 --sync 分支
+
+
+def test_default_clean_with_unpushed_local_commit_rebases(repos):
+    """排程主機上別條 routine 剛 commit 還沒 push：ff 不成立，工作樹乾淨時改 rebase，不能卡住整班。"""
+    work, push = repos
+    (work / "local.txt").write_text("本機還沒推的 commit\n")
+    git(work, "add", "local.txt")
+    git(work, "commit", "-qm", "local only")
+    push("a.txt", "a2\n")
+    r = sync(work, "default")
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "git pull --rebase" in r.stdout
+    assert (work / "a.txt").read_text() == "a2\n" and (work / "local.txt").exists()
+    assert stash_count(work) == 0
