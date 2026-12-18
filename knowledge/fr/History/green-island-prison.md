@@ -2,9 +2,7 @@
 title: 'La prison de Green Island : des geôles politiques à la « terre des parrains », strates de mémoire'
 description: "Green Island, cet îlot isolé du Pacifique, fut autrefois un enfer pour les prisonniers politiques de la Terreur blanche et le dernier refuge des parrains du milieu. Du Centre de rééducation pour nouveaux détenus au village de Chongde, comment l'histoire de la prison de Green Island superpose-t-elle les contradictions et les mémoires de la société taïwanaise ?"
 date: 2026-05-15
-author: 'Taiwan.md Contributors'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
     'Prison de Green Island',
@@ -19,10 +17,12 @@ tags:
     'Ruisseau Liugou',
     'Treizième compagnie',
   ]
-readingTime: 20
+subcategory: '戰後與威權'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-15
 lastHumanReview: false
-featured: false
+readingTime: 20
 image: '/article-images/history/green-island-memorial-park-2016.webp'
 imageCredit: 'Naplee12 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
@@ -30,10 +30,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Human_Rights_Memorial_Park
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/綠島監獄.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:63c92f0dce6f2dff'
-sourceBodyHash: 'sha256:cad7f5c77e571b29'
-translatedAt: '2026-06-14T00:35:00+08:00'
+sourceCommitSha: '425ed2f982'
+sourceContentHash: 'sha256:360d500e46b23408'
+sourceBodyHash: 'sha256:e0b11c2ce820011a'
+translatedAt: '2026-12-17T23:50:45.338030+00:00'
 ---
 
 ## Vue d'ensemble en trente secondes : Green Island, un îlot stratifié par la mémoire
@@ -70,15 +70,15 @@ _Hauts murs du Mémorial de la Terreur blanche de Green Island (ancienne prison 
 
 Le « village de Chongde », achevé la même année que la Vallée de l'Oasis, est ce que nous appelons aujourd'hui la « Prison de Green Island de l'Agence de correction du ministère de la Justice ». Le processus de construction de cette prison porte lui-même la marque de l'époque. Les préparatifs débutèrent le 1er juillet 1970. En raison de l'isolement de Green Island et des difficultés de transport des matériaux, le gouvernement sélectionna 80 détenus possédant des compétences en construction dans les prisons de tout le pays pour former une équipe de travail extérieur chargée d'édifier eux-mêmes l'établissement. Après d'immenses difficultés, pour un coût de plus de 8 millions de dollars taïwanais, la première phase fut achevée et la prison inaugurée en septembre 1972[^7]. Le village de Chongde accueillait principalement les criminels les plus difficiles à gérer et les figures du milieu — les « parrains » — provenant des prisons de tout le pays, ce qui lui valut le surnom de « terre natale des parrains »[^8].
 
-## L'humanité derrière les murs : absurdité, résilience et lueurs de liberté
+## L'humanité derrière les hauts murs : absurdité, résilience et lueur de liberté
 
-Derrière les murs, il n'y eut pas seulement les larmes et le sang des prisonniers politiques, mais aussi l'absurdité et la résilience de la condition humaine. L'écrivain Bo Yang, détenu à Green Island pendant près de neuf ans, y fut témoin des conditions de vie extrêmement difficiles. Il grava plus tard sur le monument aux droits humains cette inscription célèbre : « En ce temps-là, combien de mères ont pleuré de longues nuits pour leurs enfants emprisonnés sur cette île. »[^13] Ces mots expriment toute la douleur d'innombrables familles sous la Terreur blanche.
+Derrière les hauts murs, il n'y a pas seulement les larmes et le sang des prisonniers politiques, mais aussi l'absurdité et la résilience de la nature humaine. L'écrivain Bo Yang fut emprisonné pendant plus de neuf ans, dont une partie à Green Island. En prison, il fut témoin de la dureté de l'environnement et laissa plus tard une inscription célèbre sur le monument des droits de l'homme : « À cette époque, combien de mères pleuraient durant les longues nuits pour leurs enfants emprisonnés sur cette île. »[^13] Cette phrase résume toute la douleur d'innombrables familles sous la Terreur blanche.
 
-Shi Mingde, ancien président du Parti démocrate progressif, purgea cinq ans et demi de prison à Green Island, durant lesquelles il mena des grèves de la faim pour protester contre les autorités. Dans des conditions de pénurie extrême, il utilisa de vieux sous-vêtements comme papier toilette et se lava même avec de la bouillie de riz diluée[^14]. Lors d'une visite, face à la menace du directeur adjoint de mettre fin à l'entretien, Shi Mingde répondit par un simple « C'est une plaisanterie »[^15], démontrant, sous l'oppression totalitaire, une volonté indomptable et une liberté d'esprit. Il déclara un jour : « J'ai passé trente ans en prison pour que la jeunesse de votre génération n'ait plus à se sacrifier pour la politique… »[^16]
+Shi Mingde, ancien président du Parti démocratique progressiste (DPP), a mené des grèves de la faim pour protester contre les autorités durant ses cinq ans et demi à la prison de Green Island. Dans un environnement où les ressources étaient extrêmement rares, il utilisait parfois de vieux sous-vêtements en guise de papier toilette ou se lavait même avec du porridge[^14]. Lors d'un entretien, face à la menace du directeur adjoint de la prison qui voulait mettre fin à la visite, Shi Mingde ne répondit que par une simple « plaisanterie »[^15], illustrant sa volonté indomptable et sa liberté d'esprit face à l'oppression totalitaire. Il a déclaré : « J'ai fait trente ans de prison pour que votre génération de jeunes n'ait plus jamais à se sacrifier pour la politique... »[^16]
 
-📝 Note du commissaire : Dans les conditions les plus extrêmes, la lumière et la dignité de l'humanité brillent souvent avec plus d'éclat. Le « mot d'esprit » de Shi Mingde n'est pas seulement un affront envers l'oppresseur, mais aussi l'affirmation de la force de ses convictions. La vitalité et la créativité dont firent preuve les prisonniers politiques en détention — qu'il s'agisse de la contribution de l'équipe médicale ou de la fabrication du violon — prouvent que même dans le recoin le plus sombre, la lumière humaine ne peut être entièrement éteinte.
+📝 Note du conservateur : Dans des conditions extrêmes, l'éclat et la dignité de l'humanité s'expriment souvent avec plus de force. La « plaisanterie » de Shi Mingde n'était pas seulement un mépris envers les oppresseurs, mais aussi une affirmation de ses propres convictions. La vitalité et la créativité dont les prisonniers politiques ont fait preuve en cellule — comme les contributions des équipes médicales ou la fabrication de violons — prouvent que même dans les recoins les plus sombres, la lumière de l'humanité ne peut être totalement éteinte.
 
-Les détenus de la prison de Green Island participèrent également à la production de katsuobushi (bonite séchée). La fabrication de katsuobushi à Green Island a une longue histoire et fut autrefois une industrie locale importante. L'atelier de katsuobushi de la prison permettait aux détenus d'apprendre un métier. Cependant, selon les récits d'anciens détenus, les copeaux de katsuobushi produits en prison étaient « très épais et très grands — si les copeaux ordinaires étaient fins comme du papier de riz, les leurs… »[^17], ce qui reflète l'écart de qualité entre la production carcérale et celle du monde extérieur. Encore en 2025, un détenu condamné pour trafic de drogue, Wang Tianyou, s'évada de la prison pendant huit heures, puis, transi et affamé, rampa de retour de lui-même jusqu'au dortoir de l'établissement. Lorsqu'on le découvrit, il se contenta de dire : « Il faisait trop froid, j'ai regretté. »[^18] Cette phrase en apparence moqueuse révèle aussi la rigueur de l'environnement de Green Island et le contraste frugal entre l'état d'esprit des détenus modernes et celui des prisonniers politiques.
+Les détenus de la prison de Green Island participaient également à la production de _katsuobushi_ (bonite séchée). La fabrication du _katsuobushi_ possède une longue histoire à Green Island et constituait autrefois une industrie locale importante. L'usine de _katsuobushi_ à l'intérieur de la prison permettait aux détenus d'apprendre un métier. Cependant, selon les descriptions d'anciens prisonniers, les lamelles de bonite produites par la prison étaient « très épaisses et de grandes tailles ; si l'on compare une lamelle ordinaire à la finesse du papier de riz, alors celles d'ici... »[^17], ce qui reflète la différence de qualité entre la production carcérale et celle du monde extérieur. Plus récemment, en 2025, un détenu nommé Wang Tian-you, incarcéré pour une affaire de drogue, s'est évadé. Huit heures après son évasion, accablé par la faim et le froid, il est revenu de lui-même ramper jusqu'aux dortoirs de l'établissement pénitentiaire ; lorsqu'il fut découvert, il ne dit qu'une phrase : « Il faisait trop froid, j'ai regretté. »[^18] Ces mots, en apparence dérisoires, témoignent de la rigueur du climat de Green Island et soulignent le contraste immense de mentalité entre les détenus modernes et les anciens prisonniers politiques.
 
 ## La transition mémorielle : tourisme, consommation et poids de l'histoire
 
@@ -105,7 +105,7 @@ Cet article utilise 3 images sous licence CC, toutes mises en cache dans `public
 
 [^1]: [https://www.nhrm.gov.tw/](https://www.nhrm.gov.tw/) — Voir le contenu original du lien pour les compléments d'information
 
-[^2]: [Threads. (22 février 2026). Île de Feu. — Les prisonniers politiques contraints de participer au « mouvement de tatouage ». Extrait de [](https://www.threads.com/@ce2_2l/post/DVDp5ZOkzeW/%E7%81%AB%E7%87%92%E5%B3%B61950-%E5%B9%B4%E4%BB%A3%E5%88%9D%E6%9C%9F%E7%9A%84%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%A2%AB%E7%A8%B1%E7%82%BA%E6%96%B0%E7%94%9F%E4%BB%96%E5%80%91%E5%88%B0%E7%B6%A0%E5%B3%B6%E7%9A%84%E7%AC%AC%E4%B8%80%E4%BB%B6%E4%BA%8B%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%97%9C%E8%80%8C%E6%98%AF%E5%BB%BA%E8%A8%AD%E7%95%B6%E6%99%82%E7%9A%84%E7%87%9F%E8%88%8D%E5%9C%8D%E7%89%86%E7%94%9A%E8%87%B3%E6%97%A5%E5%B8%B8%E4%BD%BF%E7%94%A8%E7%9A%84%E9%81%93%E8%B7%AF%E5%A4%A7%E5%A4%9A%E6%98%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E9%A0%82%E8%91%97%E7%83%88%E6%97%A5%E5%88%B0%E6%B5%B7%E9%82%8A%E6%90%AC%E9%81%8B%E6%B2%89%E9%87%8D%E7%9A%84%E7%9F%B3%E7%81%B0%E5%B2%A9%E8%88%87%E7%8F%8A%E7%91%9A%E7%A4%81)) — Voir le contenu original du lien pour les compléments d'information
+[^2]: [Threads. (22 février 2026). Île de Feu. — Les prisonniers politiques contraints de participer au « mouvement de tatouage ». Extrait de [](https://www.threads.com/@ce2_2l/post/DVDp5ZOkzeW/%E7%81%AB%E7%87%92%E5%B3%B61950-%E5%B9%B4%E4%BB%A3%E5%88%9D%E6%9C%9F%E7%9A%84%E6%94%BF%E6%B2%BB%E7%8A%AF%E8%A2%AB%E7%A8%B1%E7%82%BA%E6%96%B0%E7%94%9F%E4%BB%96%E5%80%91%E5%88%B0%E7%B6%A0%E5%B3%B6%E7%9A%84%E7%AC%AC%E4%B8%80%E4%BB%B6%E4%BA%8B%E4%B8%8D%E6%98%AF%E8%A2%AB%E9%97%9C%E8%80%8C%E6%98%AF%E5%BB%BA%E8%A8%AD%E7%95%B6%E6%99%82%E7%9A%84%E7%87%9F%E8%88%8D%E5%9C%8D%E7%89%86%E7%94%9A%E8%87%B3%E6%97%A5%E5%B8%B8%E4%BD%BF%E7%94%A8%E7%9A%84%E9%81%93%E8%B7%AF%E5%A4%A7%E5%A4%9A%E6%98%AF%E6%94%BF%E6%B2%BB%E7%8A%AF%E9%A0%82%E8%91%97%E7%83%88%E6%97%A5%E5%88%B0%E6%B5%B7%E9%82%8A%E6%90%AC%E9%81%8B%E6%B2%89%E9%87%8D%E7%9A%84%E7%9F%B3%E7%81%B0%E5%B2%A9%E8%88%87%E7%8F%8A%E7%91%9A%E7%A4%81) — ) — Voir le contenu original du lien pour les compléments d'information
 
 [^3]: [https://zh.wikipedia.org/zh-tw/%E7%B6%A0%E5%B3%B6%E7%8D%84%E4%B8%AD%E7%B5%84%E7%B9%94%E6%A1%88](https://zh.wikipedia.org/zh-tw/%E7%B6%A0%E5%B3%B6%E7%8D%84%E4%B8%AD%E7%B5%84%E7%B9%94%E6%A1%88) — Article Wikipédia
 
@@ -127,7 +127,7 @@ Cet article utilise 3 images sous licence CC, toutes mises en cache dans `public
 
 [^12]: [https://taitunglocale.com.tw/newsditial2.php?bID=1429&id=1429&action=hit](https://taitunglocale.com.tw/news_ditial2.php?bID=1429&id=1429&action=hit) — Voir le contenu original du lien pour les compléments d'information
 
-[^13]: [Threads. (22 février 2026). Le célèbre écrivain Bo Yang, emprisonné en 1968, fut détenu à Green Island pendant environ 9 ans. Extrait de [](https://www.threads.com/@ce2_2l/post/DVDqfH2k4Q1/%E8%91%97%E5%90%8D%E4%BD%9C%E5%AE%B6%E6%9F%8F%E6%A5%8A%E5%9C%A8-1968-%E5%B9%B4%E5%85%A5%E7%8D%84%E5%BE%8C%E8%A2%AB%E9%97%9C%E9%80%B2%E7%B6%A0%E5%B3%B6%E7%B4%84-9-%E5%B9%B4%E4%BB%96%E5%9C%A8%E7%8D%84%E4%B8%AD%E8%A6%8B%E8%AD%89%E4%BA%86%E7%92%B0%E5%A2%83%E7%9A%84%E8%89%B1%E9%9B%A3%E5%BE%8C%E4%BE%86%E5%9C%A8%E4%BA%BA%E6%AC%8A%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%8A%E7%95%99%E4%B8%8B%E4%BA%86%E8%91%97%E5%90%8D%E7%9A%84%E7%A2%91%E6%96%87%E5%9C%A8%E9%82%A3%E5%80%8B%E6%99%82%E4%BB%A3%E6%9C%89%E5%A4%9A%E5%B0%91%E6%AF%8D%E8%A6%AA%E7%82%BA%E5%A5%B9%E5%80%91%E5%9B%A0%E7%A6%81%E5%9C%A8%E9%80%99%E5%80%8B%E5%B3%B6%E4%B8%8A%E7%9A%84%E5%AD%A9%E5%AD%90%E9%95%B7)) — Voir le contenu original du lien pour les compléments d'information
+[^13]: [Threads. (22 février 2026). Le célèbre écrivain Bo Yang, emprisonné en 1968, fut détenu à Green Island pendant environ 9 ans. Extrait de [](https://www.threads.com/@ce2_2l/post/DVDqfH2k4Q1/%E8%91%97%E5%90%8D%E4%BD%9C%E5%AE%B6%E6%9F%8F%E6%A5%8A%E5%9C%A8-1968-%E5%B9%B4%E5%85%A5%E7%8D%84%E5%BE%8C%E8%A2%AB%E9%97%9C%E9%80%B2%E7%B6%A0%E5%B3%B6%E7%B4%84-9-%E5%B9%B4%E4%BB%96%E5%9C%A8%E7%8D%84%E4%B8%AD%E8%A6%8B%E8%AD%89%E4%BA%86%E7%92%B0%E5%A2%83%E7%9A%84%E8%89%B1%E9%9B%A3%E5%BE%8C%E4%BE%86%E5%9C%A8%E4%BA%BA%E6%AC%8A%E7%B4%80%E5%BF%B5%E7%A2%91%E4%B8%8A%E7%95%99%E4%B8%8B%E4%BA%86%E8%91%97%E5%90%8D%E7%9A%84%E7%A2%91%E6%96%87%E5%9C%A8%E9%82%A3%E5%80%8B%E6%99%82%E4%BB%A3%E6%9C%89%E5%A4%9A%E5%B0%91%E6%AF%8D%E8%A6%AA%E7%82%BA%E5%A5%B9%E5%80%91%E5%9B%A0%E7%A6%81%E5%9C%A8%E9%80%99%E5%80%8B%E5%B3%B6%E4%B8%8A%E7%9A%84%E5%AD%A9%E5%AD%90%E9%95%B7) — ) — Voir le contenu original du lien pour les compléments d'information
 
 [^14]: [https://www.gvm.com.tw/article/3156](https://www.gvm.com.tw/article/3156) — Voir le contenu original du lien pour les compléments d'information
 
