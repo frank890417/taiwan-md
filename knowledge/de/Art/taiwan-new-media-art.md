@@ -1,19 +1,19 @@
 ---
-title: 'Taiwan New Media Art'
-description: 'Von den Video-Vorreitern der 1980er bis zum Venise-VR-Preis: Der vollständige Zusammenhang von 16 Schlüsselkünstlern und 40 Jahren digitaler Kunstrevolution. Wie Taiwan mit Code Gedichte schrieb und sich einen Namen auf dem internationalen Kunstmarkt verdiente.'
+title: 'Taiwanesische Neue-Medien-Kunst'
+description: 'Von Videoexperimenten bis zum Metaversum hat die taiwanesische Neue-Medien-Kunst in vierzig Jahren einen einzigartigen Pfad eingeschlagen: Huang Hsin-chien gewann 2017 mit „Sand Room“ den ersten VR-Preis für das beste Erlebnis bei den Filmfestspielen von Venedig; Yuan Guang-ming brachte 2024 „Everyday War“ in den taiwanesischen Pavillon der Biennale; LuxuryLogico ließ 697 mechanische Blütenblätter im Rhythmus von Klang und Licht atmen; Huang Yis Mensch-Maschine-Tanz „Huang Yi & KUKA“ tourte durch mehr als zwanzig Städte. Trotz eines fragilen Sammlermarkts und einer von öffentlichen Fördermitteln abhängigen Ökologie gelang dieser Insel mit 23 Millionen Einwohnern eine Seltenheit: Maschinen eine Seele zu verleihen.'
 date: 2026-03-28
 category: 'Art'
 tags:
   [
-    'Neue Medien Kunst',
+    'Neue-Medien-Kunst',
     'Digitale Kunst',
-    'Hsin-Chien Huang',
-    'Kuan-Ming Yuan',
+    'Huang Hsin-chien',
+    'Yuan Guang-ming',
     'LuxuryLogico',
-    'Venedig Biennale',
-    'Taipeh Digital Art Festival',
-    'Technologie Kunst',
-    'VR Kunst',
+    'Biennale von Venedig',
+    'Taipei Digital Art Festival',
+    'Technologiekunst',
+    'VR-Kunst',
     'Generative Kunst',
     'C-LAB',
   ]
@@ -23,10 +23,10 @@ featured: true
 lastVerified: 2026-04-04
 lastHumanReview: true
 translatedFrom: 'Art/台灣新媒體藝術.md'
-sourceCommitSha: '160f6cb59'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:322922074ebc6f22'
 sourceBodyHash: 'sha256:532e9b8210a860d0'
-translatedAt: '2026-11-02T13:00:10.214535+00:00'
+translatedAt: '2026-12-18T18:39:25.720320+00:00'
 ---
 
 # Taiwan New Media Art
