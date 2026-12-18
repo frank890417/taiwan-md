@@ -1,14 +1,14 @@
 ---
-title: 'CMC Veryca: o "carro da fortuna" que sustentou a economia de Taiwan'
-description: 'Desde o "Varica" de desenvolvimento próprio em 1988 até o "Veryca" que dominou o mercado de veículos comerciais leves por duas décadas, como a CMC localizou o Minicab japonês, transformando-o no pilar econômico mais familiar das ruas e vielas de Taiwan?'
+title: 'China Motor Mitsubishi: o carro da fortuna que sustenta a economia de Taiwan'
+description: "A linhagem de veículos comerciais da China Motor começou em 1978 com a produção nacional da terceira geração do Minicab, o 'Bali'; em 1988, a China Motor investiu NT$1,4 bilhão para desenvolver independentemente o 'Willy', conquistando 80% de participação de mercado em três anos. Em 2000, o Mitsubishi assumiu, dominando por muito tempo o mercado de veículos comerciais leves; até 2022, quando o Toyota Town Ace entrou com força, quebrando o monopólio de 20 anos da Mitsubishi, forçando um redesign acelerado. Em 2024, uma grande reformulação renasceu sob o nome J Space, com potência aumentada para 107 cv, e a primeira introdução de um sistema de assistência à condução de nível 2."
 date: 2026-06-01
 category: 'Economy'
 tags:
   [
-    'CMC',
+    'China Motor',
     'veículos comerciais',
     'economia de Taiwan',
-    'indústria automobilística',
+    'indústria automotiva',
     'carro da fortuna',
   ]
 subcategory: '企業列傳'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-06T17:04:42+08:00'
+translatedAt: '2026-12-18T01:59:59.039919+00:00'
 ---
 
 > **Resumo de 30 segundos:**

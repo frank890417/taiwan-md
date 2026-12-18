@@ -31,10 +31,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-14T10:52:19.273842+00:00'
+translatedAt: '2026-12-18T02:31:14.142958+00:00'
 ---
 
 > **Resumo em 30 segundos:** Luohan-jia (羅漢腳) era o termo popular na Taiwan da dinastia Qing para designar homens nômades solteiros, sem terras, sem família e sem ocupação fixa. As restrições de migração limitavam o transporte de dependentes, resultando em uma proporção muito maior de homens do que mulheres no início do período Qing. Somado à necessidade de mão de obra para o cultivo de terras que excluía os mais pobres, um grupo de pessoas foi empurrado para as margens da sociedade: trabalhavam como carregadores ou desbravadores durante o dia e dormiam em frente a templos ou na beira das estradas à noite. O termo apareceu pela primeira vez em poemas _zhizhi-ci_ em 1762; após o Incidente Huang-jiao em 1768, as autoridades passaram a associá-los à desordem social; e em 1833, o registro _Wensu Lu_ estimou centenas deles nos grandes mercados. Estudos recentes lembram que, nos arquivos criminais, os solteiros representavam apenas 20% dos casos; eles não eram fontes naturais de caos, nem heróis românticos da fronteira, mas sim um grupo gerado pela própria estrutura da sociedade migrante e sem lugar para se estabelecer. [^1][^4][^5]
@@ -153,14 +153,15 @@ Olhando para trás, esses homens desbravaram terras, carregaram sal, ergueram li
 
 Esclarecemos primeiro os níveis de evidência: as cláusulas das restrições e a proporção de gênero no início da dinastia Qing são as partes mais fracas da evidência; este artigo indica controvérsias e relatos únicos, sem fornecer números falsamente precisos. Os anos 1762, 1767 e 1833, bem como a estimativa de centenas de pessoas no _Wensu Lu_, possuem base documental. O dado de que solteiros representavam 20% dos depoimentos criminais vem de um estudo único sobre 655 arquivos; a amostra é composta por pessoas capturadas, portanto não se pode generalizar para todos os Luohan-jia, nem concluir que solteiros eram mais cumpridores da lei. Os números têm seus limites, e usá-los dentro desses limites é o respeito devido aos registros históricos. [^3][^4][^5]
 
-## Leitura Adicional
+## Leitura Complementar
 
-- [Restrições de Migração para Taiwan](/pt/history/taiwan-migration-ban) — As regras sobre licenças, dependentes e migração clandestina que criaram a massa de migrantes solteiros.
-- [Incidente Lin Shuang-wen](/pt/history/lin-shuang-wen-rebellion) — Um evento representativo onde os oficiais ligaram Luohan-jia às revoltas populares.
-- [Lin Shuang-wen](/pt/people/lin-shuang-wen) — O líder da Tiandihui conhecido como o "Imperador dos Luohan-jia".
-- [Período de Administração Qing](/pt/history/qing-dynasty-rule) — O contexto geral dos mais de duzentos anos de governo da dinastia Qing em Taiwan.
-- [Povos Pingpu](/pt/history/pingpu-peoples) — A outra metade do provérbio sobre a ausência de mães de Tangshan.
-- [Festival de Zhongyuan](/pt/culture/ghost-festival-zhongyuan) — O cenário onde o termo Luohan-jia apareceu pela primeira vez, envolvendo rituais para almas solitárias.
+- [Proibição de travessia para Taiwan](/pt/history/taiwan-migration-ban) — As restrições para passageiros e acompanhantes, a imigração ilegal e o sistema que criou os solteiros atravessando o mar.
+- [Incidente Lin Shuang-wen](/pt/history/lin-shuang-wen-rebellion) — Um evento representativo em que os relatórios de contenção de danos dos oficiais associaram os Luohan-jia às revoltas populares.
+- [Lin Shuang-wen](/pt/people/lin-shuang-wen) — O líder da sociedade Tiandihui conhecido como o "Imperador dos Luohan-jia".
+- [Período de Governança Qing](/pt/history/qing-dynasty-rule) — O contexto geral do governo Qing em Taiwan por mais de duzentos anos.
+- [Povos Pingpu](/pt/history/pingpu-peoples) — A outra metade do provérbio que diz "ter um pai de Tangshan, mas não ter uma mãe de Tangshan".
+- [Festival de Zhongyuan](/pt/culture/ghost-festival-zhongyuan) — O ritual de _Qianggu_ (disputa por oferendas) e o sacrifício de almas errantes, cenários onde o termo Luohan-jia surgiu pela primeira vez.
+- [O sangue e as lágrimas dos Luohan-jia ao atravessar o mar](/history/羅漢腳渡海血淚) — Passageiros clandestinos cruzando o Estreito de Taiwan (_Heishuigou_), o lacre das cabines e as técnicas de "inundar, libertar seres vivos, plantar inhame e atrair peixes".
 
 ## Fontes das Imagens
 

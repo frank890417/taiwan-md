@@ -1,6 +1,6 @@
 ---
-title: 'Sun Yun-suan: o engenheiro-premier que iluminou Taiwan a partir da escuridão'
-description: 'Do milagre da restauração da energia em cinco meses nas ruínas do pós-guerra, até a visão de apostar na indústria de semicondutores, Sun Yun-suan, com o pragmatismo e a integridade de um engenheiro, lançou as bases da modernização de Taiwan.'
+title: 'Sun Yun-suan: O engenheiro que iluminou Taiwan a partir da escuridão'
+description: 'Do milagre da restauração elétrica em meio às ruínas do pós-guerra à visão estratégica na indústria de semicondutores, Sun Yun-suan estabeleceu os alicerces da modernização de Taiwan com pragmatismo e integridade.'
 date: 2026-04-30
 category: 'People'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Taiwan Power Company',
     'semicondutores',
     'ITRI',
-    'Dez Grandes Construções',
+    'Dez Grandes Projetos de Construção',
   ]
 subcategory: '政治與民主'
 author: 'Taiwan.md Contributors'
@@ -27,85 +27,85 @@ translatedFrom: 'People/孫運璿.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:9327b2569000f076'
 sourceBodyHash: 'sha256:b9a6db1720ddc955'
-translatedAt: '2026-12-17T04:58:11+08:00'
+translatedAt: '2026-12-18T08:29:35+08:00'
 ---
 
-> **Visão geral de 30 segundos:** No processo de modernização de Taiwan, **Sun Yun-suan** (1913–2006) é um nome inevitável. Ele é saudado como o "premier eterno", e sua imagem pública funde o profissionalismo do tecnocrata, uma personalidade íntegra e autodisciplinada, e a decisão corajosa nos momentos-chave da transformação nacional. Desde o início do pós-guerra, reparando a energia elétrica em meio às ruínas, até a década de 1970, quando venceu a oposição para impulsionar a indústria de semicondutores, a vida de Sun Yun-suan é praticamente uma história empreendedora de Taiwan, do ermo à prosperidade [^1][^2].
+> **Resumo em 30 segundos:** No processo de modernização de Taiwan, **Sun Yun-suan** (1913–2006) é um nome incontornável. Conhecido como o "Presidente do Executivo Eterno", sua imagem pública funde o profissionalismo de um tecnocrata, uma integridade inabalável e a determinação decisiva em momentos cruciais de transição nacional. Desde o esforço de reparação elétrica nas ruínas do pós-guerra até a promoção da indústria de semicondutores na década de 1970, apesar das oposições, a vida de Sun Yun-suan é quase uma história do empreendedorismo de Taiwan, partindo do abandono em direção à prosperidade [^1][^2].
 
-## Cinco meses na escuridão: o mito e a realidade da restauração da energia
+## Cinco meses na escuridão: O mito e a realidade da restauração elétrica
 
-Em 1945, ao final da Segunda Guerra Mundial, o sistema elétrico de Taiwan estava devastado pelos bombardeios aliados, com capacidade de geração inferior a um décimo da anterior à guerra. Os técnicos japoneses que se retiraram deixaram a sentença: "Daqui a três meses, Taiwan estará mergulhada na escuridão total". Aos 33 anos, Sun Yun-suan chegou a Taiwan com a missão de "receber" o sistema, enfrentando uma tarefa aparentemente impossível [^2][^3].
+Com o fim da Segunda Guerra Mundial em 1945, o sistema elétrico de Taiwan estava devastado pelos bombardeios dos Aliados, com uma capacidade de fornecimento inferior a um décimo do nível pré-guerra. Na época, técnicos japoneses que estavam deixando o país afirmaram: "Em três meses, Taiwan estará mergulhada na escuridão". Com apenas 33 anos, Sun Yun-suan chegou a Taiwan com a missão de assumir o controle, enfrentando uma tarefa que parecia impossível [^2][^3].
 
-Sun Yun-suan adotou táticas atípicas: recrutou centenas de estudantes ainda não formados do Instituto Industrial de Tainan (hoje Universidade Nacional Cheng Kung) e do Instituto Industrial de Taipé (hoje Universidade Tecnológica Nacional de Taipé), formando equipes de reparo de emergência. Esses jovens carregavam equipamentos por montanhas e vales, trabalhando lado a lado com engenheiros japoneses retidos e técnicos locais (como Chu Chiang-huai). No final, em cinco meses, restauraram 80% do fornecimento de energia em toda a ilha, pulverizando a "profecia da escuridão" [^3][^9].
+Sun Yun-suan adotou uma tática atípica: ele convocou centenas de estudantes ainda não graduados do Colégio de Engenharia de Tainan (atual Universidade Nacional Cheng Kung) e do Colégio de Engenharia de Taipé (atual Universidade de Tecnologia de Taipé) para formar equipes de reparação de emergência. Esses jovens carregavam equipamentos por montanhas e vales, trabalhando lado a lado com engenheiros japoneses que permaneceram no país e técnicos locais (como Zhu Jiang-huai). Ao final, eles restauraram 80% do fornecimento elétrico de toda Taiwan em apenas cinco meses, desmentindo a "profecia da escuridão" [^3][^9].
 
-> "Embora esses jovens tivessem experiência limitada, possuíam vigor físico e uma determinação de lutar até o fim. Eles tateavam na escuridão e devolveram a Taiwan seu primeiro feixe de luz." — Yang Ai-li, _Biografia de Sun Yun-suan_ [^3]
+> "Embora esses jovens tivessem pouca experiência, possuíam vigor físico e uma determinação incansável. Eles tatearam na escuridão para devolver a primeira luz a Taiwan." — Yang Ai-li, em _A Biografia de Sun Yun-suan_ [^3]
 
-Essa história foi depois moldada em um mito de heroísmo individual, mas, sob a perspectiva da pesquisa histórica, foi antes uma colaboração técnica transnacional e intergeracional. A contribuição de Sun Yun-suan residiu em sua excepcional capacidade organizacional e de mobilização, reagrupando forças técnicas fragmentadas [^9].
+Embora essa história tenha sido posteriormente moldada como um mito de heroísmo individual, sob o ponto de vista da pesquisa histórica, ela foi mais uma colaboração técnica transnacional e intergeracional. A contribuição de Sun Yun-suan residiu em sua excepcional capacidade de organização e mobilização, reunificando forças técnicas fragmentadas [^9].
 
-## O "pai da energia" da Nigéria
+## O "Pai da Eletricidade" na Nigéria
 
-Após quase vinte anos de serviço na Taipower, a competência profissional de Sun Yun-suan ganhou reconhecimento internacional. Em 1964, foi contratado pelo Banco Mundial para servir como diretor-geral da Companhia Nacional de Energia da Nigéria. Em seus três anos no cargo, aumentou a geração de energia em 88% e demonstrou sabedoria para lidar com complexos ambientes políticos [^2][^4].
+Após quase vinte anos de serviço na Taiwan Power Company, a competência profissional de Sun Yun-suan ganhou reconhecimento internacional. Em 1964, ele foi contratado pelo Banco Mundial para assumir o cargo de CEO da companhia nacional de eletricidade da Nigéria. Durante seus três anos no país, ele aumentou a geração de energia em 88% e demonstrou sabedoria ao lidar com um ambiente político complexo [^2][^4].
 
-Na época, os conflitos tribais na Nigéria eram intensos, e as usinas enfrentavam constantes ameaças de sabotagem. Sun Yun-suan visitou pessoalmente várias regiões, convidou líderes tribais para refeições e bebidas, e explicou-lhes a importância: "Se a usina for destruída, todos perdem o emprego e a vida entra em dificuldades." Essa "diplomacia ao estilo engenheiro" estabilizou com sucesso o fornecimento de energia, fazendo com que fosse profundamente respeitado pelos locais ao partir [^4].
+Na época, a Nigéria enfrentava intensos conflitos tribais, e as usinas elétricas eram frequentemente alvo de ameaças de destruição. Sun Yun-suan viajava pessoalmente por diversas regiões, convidando líderes tribais para comer e beber, explicando a importância do serviço: "Se a usina quebrar, todos perderão seus empregos e a vida se tornará difícil". Essa "diplomacia de engenheiro" estabilizou com sucesso o fornecimento de energia, fazendo com que ele fosse profundamente respeitado localmente ao deixar o cargo [^4].
 
-## Apostando no futuro: o catalisador da indústria de semicondutores
+## Apostando no futuro: O catalisador da indústria de semicondutores
 
-A partir de 1969, Sun Yun-suan serviu sucessivamente como Ministro de Assuntos Econômicos e Premier. Nesse período, Taiwan enfrentava dificuldades internas e externas, como a saída das Nações Unidas e as crises do petróleo. Sun Yun-suan compreendeu profundamente que, para sobreviver, Taiwan precisava transitar da indústria intensiva em mão de obra para a intensiva em tecnologia [^1][^6].
+A partir de 1969, Sun Yun-suan assumiu sucessivamente os cargos de Ministro da Economia e Presidente do Executivo. Durante este período, Taiwan enfrentava crises internas e externas, como a saída da ONU e a crise do petróleo. Sun Yun-suan sabia que, para sobreviver, Taiwan precisava migrar de uma economia intensiva em mão de obra para uma intensiva em tecnologia [^1][^6].
 
-### A reunião de café da manhã de sete pessoas na loja de leite de soja Xiao Xin Xin
+### O café da manhã dos sete na loja de soja "Xiao Xin Xin"
 
-Na manhã de 7 de fevereiro de 1974, na "Loja de Leite de Soja Xiao Xin Xin" na Rua Nanyang, em Taipé, ocorria uma reunião de café da manhã que mudaria o destino de Taiwan. Os participantes incluíam Sun Yun-suan, Pan Wen-yuan, Li Kuo-ting, Fei Hua e outros sete. Em apenas uma hora, chegaram ao consenso: Taiwan devia desenvolver a tecnologia de circuitos integrados (CI) [^11].
+Na manhã de 7 de fevereiro de 1974, na loja de soja "Xiao Xin Xin", na rua Nanyang, em Taipé, ocorria um encontro que mudaria o destino de Taiwan. Os participantes incluíam Sun Yun-suan, Pan Wen-yuan, Li Kuo-ting, Fei Hua e outros sete membros. Em apenas uma hora, eles chegaram a um consenso: Taiwan precisava desenvolver a tecnologia de circuitos integrados (IC) [^11].
 
-Em seguida, Sun Yun-suan impulsionou a criação do **Instituto de Pesquisa de Tecnologia Industrial (ITRI)** e enviou 19 jovens engenheiros aos EUA para aprender na RCA Corporation. Na ocasião, disse a eles: "Só é permitido o sucesso, não o fracasso." Esse grupo tornou-se posteriormente a espinha dorsal da indústria de semicondutores de Taiwan, incluindo a futura TSMC e UMC [^7][^10].
+Posteriormente, Sun Yun-suan impulsionou a criação do **Instituto de Pesquisa Industrial (ITRI)** e enviou 19 jovens engenheiros para os Estados Unidos para estudar na empresa RCA. Na época, ele disse a esse grupo: "Só é permitido o sucesso; o fracasso não é uma opção". Esses indivíduos tornaram-se posteriormente a espinha dorsal da indústria de semicondutores de Taiwan, incluindo as futuras TSMC e UMC [^7][^10].
 
-| Decisão-chave                                          | Impacto e realização                                                  |
-| :----------------------------------------------------- | :-------------------------------------------------------------------- |
-| **Criação do ITRI (1973)**                             | Estabeleceu a locomotiva da P&D autônoma de alta tecnologia de Taiwan |
-| **Introdução da tecnologia RCA (1976)**                | Ponto de partida tecnológico da indústria de semicondutores de Taiwan |
-| **Catalisação do Parque Científico de Hsinchu (1980)** | Construiu um cluster global de indústria de alta tecnologia           |
-| **Impulso às Dez Grandes Construções**                 | Lançou as bases da infraestrutura moderna de Taiwan                   |
+| Decisão Chave                                      | Impacto e Conquista                                                                   |
+| :------------------------------------------------- | :------------------------------------------------------------------------------------ |
+| **Criação do ITRI (1973)**                         | Estabeleceu a locomotiva para o desenvolvimento autônomo de alta tecnologia em Taiwan |
+| **Introdução da tecnologia RCA (1976)**            | O ponto de partida tecnológico para a indústria de semicondutores de Taiwan           |
+| **Impulso ao Parque Científico de Hsinchu (1980)** | Criou um polo global de indústria de alta tecnologia                                  |
+| **Promoção dos Dez Grandes Projetos**              | Estabeleceu as bases da infraestrutura moderna de Taiwan                              |
 
-## Integridade e espinha dorsal: paradigma de uma era
+## Integridade e Caráter: Um modelo de uma era
 
-Além de suas realizações administrativas, Sun Yun-suan é mais celebrado por sua integridade quase severa. Durante seu mandato em altos cargos, recusou comissões de empresários, convertendo-as em fundos de treinamento para engenheiros; recusou aumentos salariais, acreditando que deveria compartilhar as dificuldades com seus subordinados. Em uma época de inflação galopante, sua esposa Yu Hui-hsuan chegou a penhorar joias trazidas de Xangai para complementar a renda familiar [^3][^4].
+Além de seus feitos políticos, o que mais era admirado em Sun Yun-suan era sua integridade quase rigorosa. Durante seu tempo como alto funcionário, ele recusou subornos de fornecedores, convertendo esses valores em fundos para o treinamento de engenheiros; ele recusou aumentos salariais, acreditando que deveria compartilhar as dificuldades com seus subordinados. Em uma época de inflação galopante, sua esposa, Yu Hui-xuan, chegou a penhorar joias trazidas de Xangai para ajudar nas despesas domésticas [^3][^4].
 
-### Filho filial e pai amoroso
+### Um filho dedicado e um pai amoroso
 
-Sun Yun-suan era extremamente filial à mãe. Por mais ocupado que estivesse com assuntos públicos, ao voltar para casa à noite, sua primeira atitude era saudar a mãe e massagear-lhe as costas pessoalmente. Lamentava não ter podido cumprir o dever de sustento durante seu período de treinamento nos EUA; por isso, ao retornar a Taiwan, valorizava ainda mais o tempo com a mãe. Para os filhos, embora não pudesse oferecer roupas de luxo, criou um ambiente familiar repleto de amor e humor. Brincava de guerra de travesseiros com as filhas e, quando uma delas tinha espinhas na adolescência, aplicava-lhe limão no rosto pessoalmente, revelando o lado terno por trás da fachada severa do tecnocrata [^3].
+Sun Yun-suan era extremamente devoto à sua mãe. Mesmo com a agenda lotada de deveres públicos, ele sempre voltava para casa à noite para cumprimentá-la e massagear suas costas pessoalmente. Ele lamentava não ter podido cuidar plenamente dela durante seu treinamento nos Estados Unidos e, por isso, valorizava intensamente o tempo com ela após retornar a Taiwan. Para seus filhos, embora não pudesse oferecer luxos, ele criou um ambiente familiar repleto de amor e humor. Ele brincava de "guerra de travesseiros" com os filhos e, quando sua filha sofria com acne, ele mesmo usava limão para limpar o rosto dela, revelando um lado caloroso sob a aparência austera de tecnocrata [^3].
 
-Em 1984, no auge da carreira e visto como favorito à sucessão presidencial, Sun Yun-suan sofreu um derrame hemorrágico causado por excesso de trabalho. A doença encerrou sua vida política, mas inaugurou uma jornada de reabilitação de 22 anos. Mesmo com mobilidade reduzida, continuou a acompanhar os assuntos de Estado, e sua imagem resiliente permanece gravada na memória coletiva [^2][^5].
+Em 1984, no auge de sua carreira e visto como um forte candidato à sucessão presidencial, Sun Yun-suan sofreu um derrame cerebral devido ao excesso de trabalho. Essa doença grave encerrou sua carreira política, mas deu início a uma jornada de reabilitação de 22 anos. Mesmo com mobilidade reduzida, ele continuou interessado nos assuntos do país, e sua imagem de resiliência ficou profundamente gravada no coração das pessoas [^2][^5].
 
 ## Avaliação histórica e reflexão
 
-Sun Yun-suan representou a "era de ouro" do "governo por tecnocratas" em Taiwan. Ele aplicava a lógica de engenheiro à política, enfatizando dados, eficiência e planejamento de longo prazo. Embora tenha trabalhado sob um regime autoritário, sua aderência ao profissionalismo e seu senso de responsabilidade para com o povo permitiram-lhe transcender divisões políticas, conquistando respeito generalizado de diferentes espectros [^6][^8].
+Sun Yun-suan representa a era de ouro do "governo por tecnocratas" em Taiwan. Ele tratava a política com a lógica de um engenheiro, enfatizando dados, eficiência e planejamento de longo prazo. Embora tenha trabalhado sob um regime autoritário, sua insistência no profissionalismo e seu senso de responsabilidade para com o povo permitiram que ele transcendesse divisões políticas, ganhando o respeito de pessoas de diferentes espectros [^6][^8].
 
-Contudo, com a mudança dos tempos, alguns historiadores apontam que a mitologização excessiva do heroísmo individual pode ofuscar a contribuição de milhares de heróis anônimos da época. Mas é inegável que, naquela era turbulenta, Sun Yun-suan, com sua visão e integridade, acendeu a lanterna no caminho de Taiwan rumo à modernização [^9].
+No entanto, com a mudança dos tempos, alguns historiadores apontam que a mitificação excessiva do heroísmo individual pode ocultar as contribuições de milhares de heróis anônimos da época. Mas é inegável que, naquele período turbulento, Sun Yun-suan realmente usou sua visão e caráter para acender a luz no caminho rumo à modernização de Taiwan [^9].
 
-## Leitura complementar
+## Leitura Adicional
 
-- [Indústria de semicondutores](/pt/technology/taiwan-semiconductor-industry) — Aprofundar o entendimento da trajetória de alta tecnologia catalisada por Sun Yun-suan, Li Kuo-ting e o ITRI.
-- [Sistema de transporte de Taiwan](/pt/lifestyle/transportation-system) — Contrastar as Dez Grandes Construções e o pensamento de infraestrutura sob a governança tecnocrática do pós-guerra.
+- [Indústria de Semicondutores](/pt/technology/taiwan-semiconductor-industry) — Para entender melhor o caminho da indústria de alta tecnologia impulsionada por Sun Yun-suan, Li Kuo-ting e o ITRI.
+- [Sistema de Transporte de Taiwan](/pt/lifestyle/transportation-system) — Uma comparação entre os Dez Grandes Projetos de Construção e a mentalidade de infraestrutura sob o governo tecnocrata do pós-guerra.
 
 ## Referências
 
-[^1]: [Wikipédia: Sun Yun-suan](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^1]: [Wikipédia: Sun Yun-suan](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^2]: [Memorial Sun Yun-suan de Ciência e Humanidades: Sobre Sun Yun-suan](https://www.sysmm.org/about-sys.php) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^2]: [Museu Memorial de Tecnologia e Humanidades Sun Yun-suan: Sobre Sun Yun-suan](https://www.sysmm.org/about-sys.php) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^3]: [Revista Commonwealth: Yang Ai-li, _Biografia de Sun Yun-suan_](https://www.cw.com.tw/article/5104299) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^3]: [Magazine Taipei: A Biografia de Sun Yun-suan por Yang Ai-li](https://www.cw.com.tw/article/5104299) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^4]: [Fundação Acadêmica Sun Yun-suan: Vida e homenagem ao estadista Sun](https://sunyunsuan.org.tw/remembrance_5_01.php) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^4]: [Fundação Acadêmica Sun Yun-suan: Vida e Memória do Conselheiro Sun](https://sunyunsuan.org.tw/remembrance_5_01.php) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^5]: [Centro de Verificação de Fatos de Taiwan: Relatório de verificação da "carta de Sun Yun-suan ao filho" circulada na internet](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^5]: [Taiwan FactCheck Center: Relatório de verificação sobre "A carta de Sun Yun-suan ao seu filho" circulando na rede](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^6]: [Editora Commonwealth: Kao Hsi-chun, _Sun Yun-suan, o primeiro político de Taiwan com temperamento de engenheiro_](https://bookzone.cwgv.com.tw/article/30352) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^6]: [天下文化 (Tiānxià Wénhuà): _Sun Yun-suan, o político com personalidade de engenheiro da primeira geração de Taiwan_, por Gao Xi-jun](https://bookzone.cwgv.com.tw/article/30352) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^7]: [Boletim da Taipower: O eterno Sr. Sun](https://service.taipower.com.tw/tpcjournal/article/6655) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^7]: [Revista Mensal da Taiwan Power Company: O Eterno Diretor Sun](https://service.taipower.com.tw/tpcjournal/article/6655) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^8]: [Revista Commonwealth: Na era da IA, mais do que nunca devemos reler Sun Yun-suan](https://www.cw.com.tw/article/5140825) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^8]: [Magazine Taipei: Na era da IA, devemos reler Sun Yun-suan](https://www.cw.com.tw/article/5140825) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^9]: [Equipe de Exploração das Memórias de Taiwan: "Sun Yun-suan não deixou Taiwan parar nem um dia"? Recordando a verdadeira memória dos apagões em Taiwan](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^9]: [Exploradores de Memórias de Taiwan: "Sun Yun-suan não deixou Taiwan ficar um dia sem eletricidade"? Relembrando memórias reais de apagões em Taiwan](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^10]: [The News Lens: Como Sun Yun-suan foi da era dos apagões à era dourada dos semicondutores](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^10]: [Polis: Como Sun Yun-suan passou da era dos apagões para a era de ouro dos semicondutores](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
 
-[^11]: [PTS: A reunião de sete pessoas de Sun Yun-suan, que catalisou o milagre econômico dos chips de semicondutores da TSMC](https://issues.ptsplus.tv/articles/11177/) — Fornece o contexto, dados ou cronologia de eventos relacionados a este artigo, servindo de base para a narrativa e verificação.
+[^11]: [PTS (Public Television Service): O café da manhã dos sete de Sun Yun-suan, que gerou o milagre econômico dos chips de semicondutores da TSMC](https://issues.ptsplus.tv/articles/11177/) — Fornece o contexto, dados ou eventos relacionados para este artigo, servindo como base para a narrativa e verificação.
