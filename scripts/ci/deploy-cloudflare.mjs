@@ -13,6 +13,7 @@
 //                            測試用的複本一定要開，不然會被當成重複內容。
 //
 // 用法：node scripts/ci/deploy-cloudflare.mjs [distDir]
+//       node scripts/ci/deploy-cloudflare.mjs --warm   （只預抓 wrangler）
 //
 // Cloudflare 只會上傳內容有變的檔（它拿每個檔的雜湊比對），所以改幾篇文章的
 // 部署只傳幾百個檔。wrangler 設定檔是每次在暫存目錄現產的，不留在 repo。
@@ -40,6 +41,23 @@ if (!name) {
 if (process.env.CI && !process.env.CLOUDFLARE_API_TOKEN) {
   console.log(
     '[deploy-cloudflare] CI 上沒有 CLOUDFLARE_API_TOKEN，跳過 Cloudflare 部署。',
+  );
+  process.exit(0);
+}
+// --warm：只把 wrangler 抓進 npx 的快取就結束。deploy.yml 在建置開始前丟到背景跑，
+// 之後真的部署時就不用再等下載（2026-12-19 量到每次約 15 秒）。失敗也不擋任何事：
+// 部署那一步還是會自己再抓一次。
+if (process.argv.includes('--warm')) {
+  const t = Date.now();
+  const r = spawnSync(
+    'npx',
+    ['-y', `wrangler@${WRANGLER_VERSION}`, '--version'],
+    {
+      stdio: 'ignore',
+    },
+  );
+  console.log(
+    `[deploy-cloudflare] 預抓 wrangler ${((Date.now() - t) / 1000).toFixed(1)} 秒（結束碼 ${r.status}）`,
   );
   process.exit(0);
 }

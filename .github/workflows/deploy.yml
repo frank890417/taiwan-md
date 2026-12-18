@@ -277,6 +277,16 @@ jobs:
           restore-keys: |
             build-content-v1-
 
+      # 部署要用的 wrangler（連相依約 130MB）在建置期間先在背景抓好，
+      # 到「Deploy to Cloudflare」那步就不用再等下載（原本每次約 15 秒）。
+      # 沒設 Cloudflare 的 fork 會直接跳過；抓失敗也不影響，部署那步會自己再抓。
+      - name: Warm wrangler (background)
+        env:
+          TWMD_CF_WORKER_NAME: ${{ secrets.TWMD_CF_WORKER_NAME }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          nohup node scripts/ci/deploy-cloudflare.mjs --warm > "$RUNNER_TEMP/wrangler-warm.log" 2>&1 &
+
       - name: Build
         # Feedback widget config (2026-06-01). Unset → empty → resolveBackendKind()
         # falls back to 'github-only' (static GitHub-issue button), so the build is
@@ -344,6 +354,7 @@ jobs:
           pid=$(cat "$pid_file")
           # 背景行程不是這一步的子行程，不能用 wait，只能等它消失
           for _ in $(seq 1 450); do kill -0 "$pid" 2>/dev/null || break; sleep 2; done
+          cat "$RUNNER_TEMP/wrangler-warm.log" 2>/dev/null || true
           cat "$RUNNER_TEMP/cloudflare-deploy.log"
           grep -q "\[deploy-cloudflare\] 完成\|跳過 Cloudflare 部署" "$RUNNER_TEMP/cloudflare-deploy.log"
 
