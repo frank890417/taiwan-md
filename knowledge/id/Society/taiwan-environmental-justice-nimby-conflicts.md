@@ -1,17 +1,17 @@
 ---
-title: 'Keadilan Lingkungan dan Kontroversi NIMBY Taiwan'
-description: 'Mengeksplorasi fenomena ketidaksetaraan distribusi beban lingkungan di Taiwan, dari konflik NIMBY di fasilitas insinerator, limbah nuklir hingga industri petrokimia, menganalisis masalah ketidaksamaan lingkungan dan isu keadilan sosial'
+title: 'Keadilan Lingkungan dan Kontroversi NIMBY di Taiwan'
+description: 'Distribusi risiko lingkungan yang menghubungkan konflik NIMBY terkait insinerator, limbah nuklir, dan industri petrokimia di Taiwan. Kebijakan "satu kota satu insinerator" pada tahun 1990-an memicu protes; pada tahun 1982, Taipower mendirikan tempat penyimpanan limbah radioaktif tingkat rendah di Lanyu dengan kedok "pabrik kaleng ikan", yang menyebabkan masyarakat suku Tao melakukan perlawanan selama 40 tahun sementara limbah nuklir masih menunggu untuk dipindahkan; nilai produksi tahunan CPC melampaui NT$2 triliun, namun penduduk sekitar harus menanggung risiko polusi dan kesehatan. Masalahnya bukan hanya di mana fasilitas dibangun, tetapi juga tentang siapa yang mendapat manfaat, siapa yang menanggung beban, serta apakah kelompok rentan dapat mengetahui informasi dan berpartisipasi dalam pengambilan keputusan.'
 date: 2026-03-20
 category: 'Society'
 tags:
   [
-    'Keadilan lingkungan',
-    'Efek NIMBY',
-    'Ketidaksamaan lingkungan',
-    'Keadilan sosial',
-    'Insinerator',
-    'Limbah nuklir',
-    'Industri petrokimia',
+    'keadilan lingkungan',
+    'efek NIMBY',
+    'ketidaksetaraan lingkungan',
+    'keadilan sosial',
+    'insinerator',
+    'limbah nuklir',
+    'industri petrokimia',
   ]
 subcategory: '社會運動'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣環境正義與鄰避爭議.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:fde226895a6b4ce1'
 sourceBodyHash: 'sha256:a1ad7c8705807524'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-18T18:53:28.718673+00:00'
 ---
 
 # Keadilan Lingkungan dan Kontroversi NIMBY Taiwan

@@ -1,16 +1,16 @@
 ---
-title: 'Jalan Trans Kalangan: Bagaimana sebuah MRT mengubah kegagalan menjadi kehidupan kota'
-description: 'Sebelum menjadi Jalan Trans Kalangan, Jalan Kaybosan pernah dibungkam api, meletus ban, retak balok atas, dan dikelilingi kontroversi kontrak — namun justru di situlah kegagalan itu memaksa munculnya kemampuan operasional dan pemeliharaan MRT pertama di Taiwan.'
+title: 'Jalur Wenhu: Bagaimana Sebuah MRT Mengubah Kegagalan Menjadi Bagian dari Kehidupan Kota'
+description: 'Jalur Wuzhou, jalur MRT komersial pertama di Taiwan dengan panjang 10,9 km dan 12 stasiun, mengalami berbagai kendala sebelum beroperasi pada 28 Maret 1996, termasuk uji coba kebakaran tahun 1993, ban pecah, dan retakan pada balok atap pada tahun 1995. Dua bulan setelah beroperasi, Matra menarik diri tanpa peringatan dan membawa pergi manual perbaikan, yang memaksa Taipei Metro untuk membangun kemampuan pemeliharaan secara mandiri; setelah Jalur Neihu bergabung pada tahun 2009, keduanya disebut sebagai Jalur Wenhu. Nilai dari jalur cokelat ini bukan terletak pada statusnya sebagai yang "pertama", melainkan dalam membuktikan keandalan sistem publik melalui pengetahuan yang tidak disembunyikan setelah kegagalan terjadi.'
 date: 2026-08-21
 category: 'Geography'
 tags:
   [
-    'MRT Taipei',
-    'Jalan Trans Kalangan',
-    'Jalan Kaybosan',
-    'proyek infrastruktur publik',
-    'transportasi kota',
-    'manajemen proyek',
+    'Taipei Metro',
+    'Jalur Wenhu',
+    'Jalur Wuzhou',
+    'Proyek Publik',
+    'Transportasi Kota',
+    'Manajemen Proyek',
   ]
 subcategory: '交通與基礎設施'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:A_Taipei_Metro_VAL_256_tra
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Geography/文湖線.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:29a9bdcb5a7c80ff'
 sourceBodyHash: 'sha256:e1f4ab46f62a48fb'
-translatedAt: '2026-11-29T00:19:09.801047+00:00'
+translatedAt: '2026-12-18T18:47:52.202932+00:00'
 ---
 
 > **30 detik ringkasan:** Jalan Trans Kalangan hari ini sudah dikenal warga Taipei sebagai garis berwarna coklat, namun predesesornya, Jalan Kaybosan, pernah melalui kecelakaan api, meletus ban, retak balok atas, dan krisis kepercayaan sebelum mulai beroperasi. Artikel ini dilatar belakangi dengan berdirinya jaringan MRT pertama pada 1996, mengikuti bagaimana sebuah sistem asing bisa dipahami ulang, diperbaiki, dan akhirnya menjadi infrastruktur yang mengangkut penumpang melewati kota setiap hari. Fokusnya bukan pada label "MRT pertama", tetapi pada bagaimana sebuah sistem publik meneruskan pengetahuan dari kegagalan kepada perjalanan berikutnya.
