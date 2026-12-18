@@ -1,15 +1,15 @@
 ---
-title: 'Пузырьковый чай'
-description: '1987 год, Тайчжун, совещание сотрудников. Случайное движение покорило весь мир. Происхождение пузырькового чая, культурная политика и дебаты о напитке в 500 килокалорий.'
+title: 'Bubble Tea (Жемчужный чай)'
+description: 'В 1987 году Ли Сюйсюэй, управляющая магазином Chun Shui Tang в Тайчжуне, добавила шарики тапиоки в чай Ассам, что стало наиболее близкой к легенде историей происхождения bubble tea. Основатель Hanlin Tea House в Тайнане Ту Цзунхэ, напротив, утверждает, что изобрел его раньше, в 1986 году. Компании судились более десяти лет, и в 2019 году суд постановил, что bubble tea не является запатентованным товаром и может быть приготовлен кем угодно. В апреле 2022 года количество чайных лавок на Тайване достигло 26 000, увеличившись на 67,6% за десять лет. В 2024 году объем мирового рынка bubble tea составит около 3,5 млрд долларов США (приблизительно NT$ 112 млрд), и ожидается, что к 2034 году он вырастет до 6–7 млрд долларов США.'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
     'гастрономия',
-    'пузырьковый чай',
+    'bubble tea',
     'чайные напитки',
     'глобализация',
-    'мягкая мощь',
+    'мягкая сила',
     'культурная дипломатия',
   ]
 subcategory: '飲品文化'
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: 'Крупный план классического пузырькового чая'
+imageAlt: 'Крупный план классического bubble tea'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-09T15:33:03+08:00'
+translatedAt: '2026-12-18T19:19:34.466728+00:00'
 ---
 
 # Пузырьковый чай
