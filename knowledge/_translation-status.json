@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T08:08:54+08:00",
-    "zhCommitHead": "46c90130f3",
+    "lastUpdated": "2026-12-18T08:10:59+08:00",
+    "zhCommitHead": "370860c969",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1266,
+        "fresh": 1267,
         "stale": 4,
         "metadata_stale": 36,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "hi": {
@@ -48062,8 +48062,8 @@
           "sourceContentHash": "sha256:724eba6353ba61e9",
           "sourceBodyHash": "sha256:c3165fe50a71279a",
           "translatedAt": "2026-12-18T00:49:47+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "370860c9",
+          "translationLastModified": "2026-12-18T08:08:54+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 26864,
@@ -104751,7 +104751,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Nature/tsulo-tree-frog.md",
+          "translatedFrom": "Nature/諸羅樹蛙.md",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:0e449be8b238f11f",
+          "sourceBodyHash": "sha256:2698009a2983e1fa",
+          "translatedAt": "2026-12-18T07:46:45+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 27133,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -104782,8 +104795,8 @@
           "sourceContentHash": "sha256:0e449be8b238f11f",
           "sourceBodyHash": "sha256:2698009a2983e1fa",
           "translatedAt": "2026-12-18T07:46:56+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "370860c9",
+          "translationLastModified": "2026-12-18T08:08:54+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 25296,
