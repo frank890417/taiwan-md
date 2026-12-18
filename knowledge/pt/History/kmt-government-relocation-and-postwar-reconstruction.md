@@ -1,34 +1,34 @@
 ---
-title: 'O Governo Nacionalista Retira-se para Taiwan e a Reconstrução do Pós-Guerra'
-description: 'Yan Chia-kan veio de Fujian e testemunhou a retirada do Governo Nacionalista para Taiwan em 1949. 1,2 milhão de militares e civis, 38 anos de lei marcial, reforma agrária — como essa história reconfigurou Taiwan?'
+title: 'A Mudança do Governo Nacional para Taiwan e a Reconstrução Pós-Guerra'
+description: "Após a derrota na Guerra Civil entre o Kuomintang e o Partido Comunista em 1949, o governo da República da China mudou-se para Taipei em 7 de dezembro, trazendo consigo cerca de 1,2 milhão de militares e civis. O decreto de lei marcial, promulgado em maio do mesmo ano, durou 38 anos e 2 meses até ser levantado por Chiang Ching-kuo em 1987, período no qual cerca de 140 mil pessoas foram envolvidas em casos políticos. O governo promoveu simultaneamente a redução de aluguel de 37,5%, a liberação de terras públicas e o programa 'terra para quem cultiva'. Em junho de 1949, foi implementada uma reforma monetária com a emissão do Novo Dólar de Taiwan; entre 1951 e 1965, o país recebeu US$ 1,482 bilhão em ajuda dos EUA e utilizou vilas militares para acomodar famílias de militares, remodelando as estruturas populacional, rural e econômica."
 date: 2026-03-18
 category: 'History'
 tags:
   [
-    'Governo Nacionalista',
-    'retirada do governo para Taiwan',
-    'reconstrução do pós-guerra',
+    'Governo Nacional',
+    'Mudança do governo para Taiwan',
+    'Reconstrução pós-guerra',
     '1949',
     'Guerra Civil Chinesa',
-    'imigrantes do continente',
-    'Yan Chia-kan',
-    'período da lei marcial',
+    'Imigrantes de províncias externas',
+    'Yen Chia-kan',
+    'Período da Lei Marcial',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
-readingTime: 18
 image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-08-01T23:08:39+08:00'
+translatedAt: '2026-12-18T13:00:47.783533+00:00'
 ---
 
 # O Governo Nacionalista Retira-se para Taiwan e a Reconstrução do Pós-Guerra
