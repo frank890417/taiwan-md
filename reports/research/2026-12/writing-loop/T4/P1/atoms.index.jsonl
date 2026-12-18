@@ -1,0 +1,295 @@
+{"id": "a001", "kind": "num", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導，受超強聖嬰影響，台灣2026年9到11月氣溫偏高，創下史上同期第6高紀錄。", "snippet_chars": 43}
+{"id": "a002", "kind": "event", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導，氣象署預估，高溫偏暖型態將持續到2027年春季，未來2到3個月降雨也會增加。", "snippet_chars": 35}
+{"id": "a003", "kind": "scene", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "2026年11月26日北部陰雨綿綿，預報28日投票日又有一波東北風把溫度拉低；近幾週天氣忽冷忽熱，不少民眾直言「好難穿衣服」。", "snippet_chars": 80}
+{"id": "a004", "kind": "event", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導，氣象署預估超強聖嬰高峰落在2026年12月，整體高溫還會持續。", "snippet_chars": 27}
+{"id": "a005", "kind": "quote", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導引述，氣象署預報中心主任黃椿喜指出，太平洋變成下沉區域，南海到菲律賓一帶未來持續有反旋式環流，使東北季風稍微偏弱、南邊來的水氣可能增多。", "snippet_chars": 106}
+{"id": "a006", "kind": "num", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依氣象署資料（公視2026-11-26報導），2026年10月生成的颱風中有4個達強烈颱風等級，創近30年來同期最多紀錄。", "snippet_chars": 36}
+{"id": "a007", "kind": "event", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導，氣象專家指出這次堪稱最強聖嬰的現象與全球暖化加乘，偏高溫的天氣型態預估要到2027年春季才會慢慢趨緩。", "snippet_chars": 65}
+{"id": "a008", "kind": "quote", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導引述，天氣風險資深顧問吳聖宇說明，從夏天到秋天全球溫度一直走在歷史高點，超強聖嬰預計在接下來1到2個月達到顛峰。", "snippet_chars": 112}
+{"id": "a009", "kind": "event", "source": "01-pts-cwa-elnino-warm-winter.txt", "slot": "依公視2026-11-26報導，氣象署和專家強調，即使到2027年春季結束前整體偏暖，也不代表不會出現寒流或短時間強降雨；西半部、離島春季也可能出現濃霧。", "snippet_chars": 68}
+{"id": "a010", "kind": "scene", "source": "02-focustaiwan-taipei-december-heat.txt", "slot": "依中央社英文版圖說（英文轉述），2026年12月5日（週六）台北中正紀念堂，一名男子撐著傘拍攝衛兵交接，天氣如夏。", "snippet_chars": 151}
+{"id": "a011", "kind": "event", "source": "02-focustaiwan-taipei-december-heat.txt", "slot": "依中央社英文版2026-12-05報導（英文轉述），氣象署表示在溫暖的東南風到南風持續下，台北12月6日（週日）可能達32度，可能創12月紀錄。", "snippet_chars": 147}
+{"id": "a012", "kind": "num", "source": "02-focustaiwan-taipei-december-heat.txt", "slot": "依氣象署預報員曾昭誠（英文轉述，2026-12-05），台北站12月6日氣溫可能超越該站12月紀錄31.5度，該紀錄創於1934年12月22日。", "snippet_chars": 114}
+{"id": "a013", "kind": "year", "source": "02-focustaiwan-taipei-december-heat.txt", "slot": "依中央社英文版2026-12-05報導（英文轉述），台北站上一次在12月出現連續三天30度以上是2018年。", "snippet_chars": 102}
+{"id": "a014", "kind": "num", "source": "02-focustaiwan-taipei-december-heat.txt", "slot": "依中央社英文版2026-12-05報導，預報員曾昭誠說（英文轉述），12月6日全台白天氣溫預估30到34度，夜間低溫20到23度。", "snippet_chars": 142}
+{"id": "a015", "kind": "event", "source": "02-focustaiwan-taipei-december-heat.txt", "slot": "依中央社英文版2026-12-05報導，預報員曾昭誠說（英文轉述），伴隨東北季風的鋒面預計12月9日（週三）抵達台灣，天氣轉不穩定。", "snippet_chars": 143}
+{"id": "a016", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導（英文轉述），台北站12月7日（週一）測得31.1度，為該站12月第三高溫。", "snippet_chars": 143}
+{"id": "a017", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依預報員賴欣國對中央社所述（英文轉述），台北站12月5日30.3度、12月6日30.1度、12月7日下午2時左右31.1度（12月6日實測30.1度，與12-05預報的32度不同）。", "snippet_chars": 126}
+{"id": "a018", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依預報員賴欣國（英文轉述，2026-12-07），台北站12月最高溫前兩名為1934年12月22日的31.5度與1920年12月4日的31.2度，12月7日的31.1度排第三。", "snippet_chars": 89}
+{"id": "a019", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導（英文轉述），12月7日有4個氣象署人工站創12月最高溫紀錄，嘉義33度，超過舊紀錄32.5度（另見經濟日報12-17稱12/5–12/8期間共9站破紀錄）。", "snippet_chars": 162}
+{"id": "a020", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導（英文轉述），台南永康站12月7日達32.2度，超過舊紀錄32度。", "snippet_chars": 77}
+{"id": "a021", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導（英文轉述），12月7日台中31.9度（舊紀錄31.7度），馬祖27.5度（舊12月紀錄25.8度）。", "snippet_chars": 163}
+{"id": "a022", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導（英文轉述），不列入正式氣候紀錄的自動站讀數更高，雲林斗南鎮12月7日達34.3度。", "snippet_chars": 184}
+{"id": "a023", "kind": "num", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導（英文轉述），12月7日自動站中彰化田尾鄉與嘉義市東區皆達33.8度，僅次於斗南。", "snippet_chars": 102}
+{"id": "a024", "kind": "event", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導，預報員賴欣國將異常溫暖歸因於聖嬰與偏強的太平洋副熱帶高壓共同作用，持續把暖空氣帶到台灣（英文轉述）。", "snippet_chars": 180}
+{"id": "a025", "kind": "scene", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版圖說（英文轉述），2026年12月7日（週一）民眾在炎熱天氣中穿越台北信義區街道。", "snippet_chars": 75}
+{"id": "a026", "kind": "event", "source": "03-focustaiwan-taipei-dec7-temp.txt", "slot": "依中央社英文版2026-12-07報導，預報員賴欣國說（英文轉述），台北站12月8日能否連續第四天達30度，主要取決於白天雲量。", "snippet_chars": 155}
+{"id": "a027", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "中央氣象署2026年11月30日發布季長期天氣展望，預測2026年12月至2027年2月受聖嬰影響台灣氣溫整體偏暖，12月上旬受東風或東南風影響各地氣溫顯著偏高，影響持續到2027年春季。", "snippet_chars": 96}
+{"id": "a028", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，進入2027年1、2月後大陸冷高壓仍處於強盛階段，台灣仍有受寒流或強烈大陸冷氣團影響的機會。", "snippet_chars": 45}
+{"id": "a029", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，2026年12月至2027年1月受華南雲雨區影響，中南部雨量正常至偏多，2月各地降雨以接近正常值機率最大。", "snippet_chars": 62}
+{"id": "a030", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，過去超強聖嬰發展期間，12月至隔年2月菲律賓東側常受反氣旋環流距平影響，台灣附近呈西南風距平，西半部有雨量偏多的統計特徵，1至2月多數測站訊號更顯著。", "snippet_chars": 99}
+{"id": "a031", "kind": "num", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依NOWnews 2026-11-30圖說引氣象署，2026年熱帶太平洋達「超強聖嬰等級」，ONI升至2.2，刷新1950年以來同期最高紀錄（依此來源；氣象署11-18新聞稿稱8–10月ONI為2.5，12月月報稱9–11月為2.7）。", "snippet_chars": 61}
+{"id": "a032", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依NOWnews 2026-11-30報導，氣象署說明，冬季是大陸冷高壓最強盛的季節、台灣全年平均氣溫最低的時期，天氣以東北季風為主，冷空氣南下較強時容易出現低溫。", "snippet_chars": 64}
+{"id": "a033", "kind": "num", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，2026年12月各地氣溫以偏低機率最小；雨量北部及東部偏少、正常、偏多機率為20%、50%、30%，中部及南部為20%、40%、40%。", "snippet_chars": 97}
+{"id": "a034", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，2026年12月中旬以後轉受東北風影響，華南雲雨區東移至台灣，各地降雨機率增加。", "snippet_chars": 34}
+{"id": "a035", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，2027年1月是隆冬，偶有寒流或強烈大陸冷氣團影響，氣溫預測以接近正常的機率最大，沒有明顯偏暖或偏冷訊號。", "snippet_chars": 81}
+{"id": "a036", "kind": "num", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依NOWnews 2026-11-30報導，氣象署提醒「偏多雨」是與氣候正常值比較，以台南為例12月雨量正常範圍約4.2至14.2毫米，超過14.2毫米才算多雨。", "snippet_chars": 73}
+{"id": "a037", "kind": "event", "source": "04-nownews-cwa-seasonal-outlook-dec-feb.txt", "slot": "依氣象署2026-11-30季展望，動力模式預報未來一季台灣整體偏暖，但2027年1月華南沿岸偏暖訊號稍減；菲律賓周圍明顯偏乾，華南至日本一帶降雨訊號較明顯。", "snippet_chars": 68}
+{"id": "a038", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026年12月3日新聞稿，聖嬰預計在2026年12月至2027年1月達到峰值，但影響會在此後很長一段時間持續存在。", "snippet_chars": 38}
+{"id": "a039", "kind": "num", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，聖嬰狀態持續至2027年3月的可能性接近100%，2月至4月仍有90%，2027年3月至5月為80%。", "snippet_chars": 83}
+{"id": "a040", "kind": "quote", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "聯合國秘書長古特雷斯在WMO 2026-12-03新聞稿中說，有紀錄以來最強的聖嬰正把已過熱的世界變成巨大的高壓鍋，並呼籲停止使用化石燃料。", "snippet_chars": 155}
+{"id": "a041", "kind": "num", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，中東部赤道太平洋海表溫度預計2026年12月至2027年2月平均高出正常值3.6°C，逐月約3.7、3.8、3.4°C；部分區域次表層暖水高出平均8°C以上。", "snippet_chars": 132}
+{"id": "a042", "kind": "quote", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "WMO秘書長紹羅在2026-12-03新聞稿中說，2026/2027年聖嬰是1950年現代資料集建立以來最強的一次，WMO分級已沒有比「極強」更高的級別。", "snippet_chars": 125}
+{"id": "a043", "kind": "quote", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "WMO秘書長紹羅在2026-12-03新聞稿中以石頭投入池塘比喻聖嬰：水花轉瞬即逝，漣漪卻要很久才抵達岸邊（「她」指前段的紹羅）。", "snippet_chars": 109}
+{"id": "a044", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，WMO在2026年7月警告聖嬰將在下半年增強，到10月預報指出太平洋海溫將創紀錄。", "snippet_chars": 74}
+{"id": "a045", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，聖嬰發生在長期氣候變化背景下，2026年有望成為有紀錄以來最熱年份之一，預計聖嬰在2027年進一步推高溫度。", "snippet_chars": 77}
+{"id": "a046", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，太平洋聖嬰的強度並不決定每個國家受影響的嚴重程度，區域結果還取決於季節、當地脆弱性與其他氣候驅動因子。", "snippet_chars": 58}
+{"id": "a047", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，2026年12月至2027年2月幾乎全球陸地偏暖機率上升，但季節性偏暖展望並不排除期間出現階段性寒潮。", "snippet_chars": 28}
+{"id": "a048", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，東南亞和太平洋大範圍偏暖疊加降水虧缺，可能加劇高溫暴露，給農業和水資源帶來壓力，並增加野火與海洋熱浪風險。", "snippet_chars": 58}
+{"id": "a049", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，阿拉伯半島及亞洲中部和北部降水偏多的可能性上升，並向東亞沿海及毗鄰地區延伸。", "snippet_chars": 40}
+{"id": "a050", "kind": "num", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿引聯合國糧農組織與世界糧食計畫署，初步估計到2027年底聖嬰可能使另外4900萬人陷入急性糧食不安全。", "snippet_chars": 43}
+{"id": "a051", "kind": "event", "source": "05-wmo-record-elnino-until-march-2027.txt", "slot": "依WMO 2026-12-03新聞稿，秘魯因強降雨和洪水在數百個地區宣布緊急狀態，厄瓜多也採同樣措施；智利估計科金博大區重建需要5億美元。", "snippet_chars": 79}
+{"id": "a052", "kind": "event", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "中央社2026年12月17日報導，氣象署表示2026年冬天受超強聖嬰影響，東亞偏暖程度更顯著，台北站連續4天30度以上刷新紀錄，日韓、中國多處也創高溫紀錄。", "snippet_chars": 82}
+{"id": "a053", "kind": "event", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導，氣象署在臉書「報氣候」比對往年與2026年12月初的極端高溫分布，發現與歷史聖嬰期間全球偏暖區域分布相似，東亞偏暖更顯著。", "snippet_chars": 91}
+{"id": "a054", "kind": "event", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導，氣象署解釋，聖嬰透過海氣交互作用改變熱帶對流、影響全球大氣環流，進而影響暖濕空氣輸送、冷空氣南下與天氣系統發展。", "snippet_chars": 109}
+{"id": "a055", "kind": "num", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導，氣象署說明，12月5日至8日台北站連續4天超過30度刷新紀錄，全台共有9個署屬氣象站創下12月最高氣溫紀錄。", "snippet_chars": 63}
+{"id": "a056", "kind": "num", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導引氣象署整理，日本有近百個氣象站刷新或追平12月最高氣溫紀錄，另有237個站的日最低氣溫創下或追平同期最高紀錄。", "snippet_chars": 53}
+{"id": "a057", "kind": "num", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導引氣象署整理，韓國12月上旬3天內有39個氣象站（約4成）刷新或追平12月最高氣溫紀錄，部分地區超過25度。", "snippet_chars": 67}
+{"id": "a058", "kind": "num", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導引氣象署整理，中國共828個氣象站刷新或追平12月最高氣溫紀錄；香港最高28.9度、最低25.2度，雙雙刷新1884年以來12月紀錄。", "snippet_chars": 71}
+{"id": "a059", "kind": "scene", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "2026年12月5日至6日韓國出現強降雨，37個地區打破12月單日降雨紀錄，濟州島西歸浦一帶降下約1.5至3公分大的冰雹。", "snippet_chars": 59}
+{"id": "a060", "kind": "num", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "2026年12月6日日本九州強降雨，福岡縣英彥山24小時累積雨量176.5毫米，超過30個觀測站刷新12月紀錄。", "snippet_chars": 60}
+{"id": "a061", "kind": "event", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "依中央社2026-12-17報導，氣象署提醒，超強聖嬰伴隨的大尺度環流變化可能帶來異常高溫、強降雨，甚至強烈冷空氣等不同類型極端天氣。", "snippet_chars": 100}
+{"id": "a062", "kind": "event", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "經濟日報頁面側欄相關新聞標題（2026-12-16，為預報非觀測）：17日全台有雨，20日迎入冬首波大陸冷氣團。", "snippet_chars": 37}
+{"id": "a063", "kind": "event", "source": "06-cna-udn-east-asia-december-records.txt", "slot": "經濟日報頁面側欄相關新聞標題（2026-12-14）：股市、暖冬、選舉三大逆風，百貨業2026年第四季超難做。", "snippet_chars": 49}
+{"id": "a064", "kind": "event", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "中央社2026年7月5日報導，氣象署統計近年高溫以2020年百年大旱為最，當年台北站測得設站以來最高溫39.7度；2026年逢聖嬰年，預測將是暖冬，高溫趨勢遞延至2027年春夏。", "snippet_chars": 81}
+{"id": "a065", "kind": "role", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "依中央社2026-07-05報導，氣象署海象氣候組科長羅資婷對中央社記者說，北部高溫次數略高於南部，主因人工站多設於都會區，大台北盆地加上都市熱島效應蓄熱嚴重。", "snippet_chars": 98}
+{"id": "a066", "kind": "event", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "依中央社2026-07-05報導，羅資婷強調，極端高溫並非逐年線性上升，但「高溫日數」長期趨勢仍隨時間緩慢增加。", "snippet_chars": 46}
+{"id": "a067", "kind": "event", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "依中央社2026-07-05報導，台灣近年高溫最顯著在2020至2021年百年大旱期間，主因包含副熱帶高壓異常偏強、反聖嬰事件與區域海溫變化的複合結果。", "snippet_chars": 80}
+{"id": "a068", "kind": "num", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "依中央社2026-07-05報導，羅資婷指出，台北站2020年35度以上天數達100天為設站最多，2020年7月24日測得39.7度為設站以來最高溫。", "snippet_chars": 78}
+{"id": "a069", "kind": "date", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "依中央社2026-07-05報導，台灣有紀錄以來最高溫出現在2004年5月9日台東站及2020年7月25日大武站，皆為40.2度。", "snippet_chars": 51}
+{"id": "a070", "kind": "event", "source": "07-cna-udn-cwa-warm-winter-heat-into-2027.txt", "slot": "依中央社2026-07-05報導，羅資婷說明，依過往經驗聖嬰在秋冬達到巔峰後，台灣出現暖冬機會較高，高溫效應更會遞延至隔年春夏。", "snippet_chars": 77}
+{"id": "a071", "kind": "num", "source": "08-focustaiwan-taipei-four-days-record.txt", "slot": "依中央社英文版2026-12-08報導（英文轉述），台北站12月8日（週二）中午前後達30.2度，前一天12月7日為31.1度。", "snippet_chars": 125}
+{"id": "a072", "kind": "event", "source": "08-focustaiwan-taipei-four-days-record.txt", "slot": "依氣象署（中央社英文版2026-12-08，英文轉述），台北12月首次出現連續四天超過30度，為有紀錄以來第一次。", "snippet_chars": 150}
+{"id": "a073", "kind": "num", "source": "08-focustaiwan-taipei-four-days-record.txt", "slot": "依中央社英文版2026-12-08報導，預報員劉沛滕對中央社說（英文轉述），在溫暖西南風與少雲之下，當天嘉義、台南、高雄部分地區白天也達34度。", "snippet_chars": 193}
+{"id": "a074", "kind": "event", "source": "08-focustaiwan-taipei-four-days-record.txt", "slot": "依中央社英文版2026-12-08報導，預報員劉沛滕說（英文轉述），12月9日（週三）起東北風系統將為北部與東部帶來降溫與降雨，持續到週末。", "snippet_chars": 185}
+{"id": "a075", "kind": "num", "source": "08-focustaiwan-taipei-four-days-record.txt", "slot": "依中央社英文版2026-12-08報導（英文轉述），12月14日起那一週北部與宜蘭預報高溫20到22度、低溫約16度。", "snippet_chars": 143}
+{"id": "a076", "kind": "event", "source": "09-taipeitimes-three-days-above-30.txt", "slot": "依台北時報2026-12-03報導（英文轉述），氣象署12月2日表示，隨水氣減少、較暖的東南到南風移入，台北預計12月5日至7日白天氣溫超過30度。", "snippet_chars": 173}
+{"id": "a077", "kind": "num", "source": "09-taipeitimes-three-days-above-30.txt", "slot": "依台北時報2026-12-03報導，預報員鄭傑仁說（英文轉述），2018年12月2、3、4日台北連續三天超過30度，分別為30.5、30.4、30.3度。", "snippet_chars": 181}
+{"id": "a078", "kind": "date", "source": "09-taipeitimes-three-days-above-30.txt", "slot": "依台北時報2026-12-03報導，預報員鄭傑仁說（英文轉述），台北上一次在12月超過30度是2023年12月11日的30.2度。", "snippet_chars": 129}
+{"id": "a079", "kind": "role", "source": "09-taipeitimes-three-days-above-30.txt", "slot": "依台北時報2026-12-03報導，氣象署預報員鄭傑仁對記者說（英文轉述），台灣未來七天最溫暖的時段在12月5日至7日。", "snippet_chars": 164}
+{"id": "a080", "kind": "event", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），傳統ONI依賴相對30年平均的距平，難以跟上熱帶海溫的異常變化。", "snippet_chars": 156}
+{"id": "a081", "kind": "event", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），RONI以ONI相同的Niño-3.4海溫距平，減去南北緯20度之間全熱帶帶的平均海溫距平。", "snippet_chars": 197}
+{"id": "a082", "kind": "event", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），改用RONI後，±0.5°C門檻與連續五個重疊三個月期間的判定要求不變。", "snippet_chars": 153}
+{"id": "a083", "kind": "event", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），改用RONI後失去三個弱聖嬰冬季（1958-59、2014-15、2019-20），新增一個弱聖嬰冬季（1992-93）。", "snippet_chars": 143}
+{"id": "a084", "kind": "num", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），2023-24年聖嬰在RONI下數值較弱（+1.5°C對ONI的+2.1°C），但影響不變（依此來源；氣象署年報稱2023/24 ONI峰值2.0）。", "snippet_chars": 103}
+{"id": "a085", "kind": "event", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），RONI只是去除了溫度飆升中由海洋整體趨勢造成、而非ENSO循環本身的部分。", "snippet_chars": 134}
+{"id": "a086", "kind": "event", "source": "10-noaa-nws-roni-information-circular.txt", "slot": "依NOAA RONI說明文件（英文轉述），RONI現在是NOAA官方ENSO通報與分類的主要標準。", "snippet_chars": 96}
+{"id": "a087", "kind": "event", "source": "11-noaa-cpc-enso-diagnostic-discussion-dec2026.txt", "slot": "NOAA氣候預報中心2026年12月10日（英文轉述）維持聖嬰警報，強到非常強的聖嬰可能延續到2027年1–3月（機率仍高於81%），之後在北半球春季減弱。", "snippet_chars": 165}
+{"id": "a088", "kind": "num", "source": "11-noaa-cpc-enso-diagnostic-discussion-dec2026.txt", "slot": "依NOAA CPC 2026-12-10診斷討論（英文轉述），2026年11月Niño-3與Niño-1+2指數升至+3.6°C與+5.0°C，Niño-3.4為+2.3°C，比前月略降。", "snippet_chars": 168}
+{"id": "a089", "kind": "event", "source": "11-noaa-cpc-enso-diagnostic-discussion-dec2026.txt", "slot": "依NOAA CPC 2026-12-10（英文轉述），官方展望顯示非常強的聖嬰可能在未來一兩個月達到峰值，之後開始減弱。", "snippet_chars": 100}
+{"id": "a090", "kind": "num", "source": "11-noaa-cpc-enso-diagnostic-discussion-dec2026.txt", "slot": "依NOAA CPC 2026-12-10（英文轉述），11月至1月季RONI達到或超過+2.5°C的歷史級事件機率已降為四分之一。", "snippet_chars": 121}
+{"id": "a091", "kind": "event", "source": "11-noaa-cpc-enso-diagnostic-discussion-dec2026.txt", "slot": "依NOAA CPC 2026-12-10（英文轉述），儘管機率下修，目前的聖嬰已可比擬最強的事件，並將維持歷史級強度。", "snippet_chars": 123}
+{"id": "a092", "kind": "date", "source": "11-noaa-cpc-enso-diagnostic-discussion-dec2026.txt", "slot": "依NOAA CPC（英文轉述），下一次ENSO診斷討論預定於2027年1月14日發布。", "snippet_chars": 70}
+{"id": "a093", "kind": "num", "source": "12-noaa-cpc-oni-data-table.txt", "slot": "依NOAA CPC ONI資料表，2026年JAS季ONI 2.16、ASO季2.51、SON季2.73。", "snippet_chars": 59}
+{"id": "a094", "kind": "num", "source": "12-noaa-cpc-oni-data-table.txt", "slot": "依NOAA CPC ONI資料表，1997年SON季ONI 2.24、OND季2.34、NDJ季2.37。", "snippet_chars": 59}
+{"id": "a095", "kind": "num", "source": "12-noaa-cpc-oni-data-table.txt", "slot": "依NOAA CPC ONI資料表，2015年SON季ONI 2.28、OND季2.45、NDJ季2.59，2016年DJF季2.50。", "snippet_chars": 79}
+{"id": "a096", "kind": "num", "source": "12-noaa-cpc-oni-data-table.txt", "slot": "依NOAA CPC ONI資料表，1982年SON季ONI 1.82、OND季2.03、NDJ季2.12，1983年DJF季2.14。", "snippet_chars": 79}
+{"id": "a097", "kind": "num", "source": "12-noaa-cpc-oni-data-table.txt", "slot": "依NOAA CPC ONI資料表，2023年SON季ONI 1.74、OND季1.90、NDJ季1.99，2024年DJF季1.84。", "snippet_chars": 79}
+{"id": "a098", "kind": "num", "source": "12-noaa-cpc-oni-data-table.txt", "slot": "依NOAA CPC ONI資料表，2018年SON季ONI 0.82、OND季1.04、NDJ季1.05，2019年DJF季0.99。", "snippet_chars": 79}
+{"id": "a099", "kind": "num", "source": "13-noaa-cpc-roni-data-table.txt", "slot": "依NOAA CPC RONI資料表，2026年JAS季RONI 1.69、ASO季2.01、SON季2.15。", "snippet_chars": 41}
+{"id": "a100", "kind": "num", "source": "13-noaa-cpc-roni-data-table.txt", "slot": "依NOAA CPC RONI資料表，1982年SON季RONI 2.03、OND季2.24、NDJ季2.36，1983年DJF季2.40。", "snippet_chars": 55}
+{"id": "a101", "kind": "num", "source": "13-noaa-cpc-roni-data-table.txt", "slot": "依NOAA CPC RONI資料表，1997年SON季RONI 2.22、OND季2.25、NDJ季2.28，1998年DJF季2.13。", "snippet_chars": 55}
+{"id": "a102", "kind": "num", "source": "13-noaa-cpc-roni-data-table.txt", "slot": "依NOAA CPC RONI資料表，2015年SON季RONI 2.03、OND季2.18、NDJ季2.25，2016年DJF季2.14。", "snippet_chars": 55}
+{"id": "a103", "kind": "event", "source": "14-nownews-cwa-elnino-outlook-taiwan-impacts.txt", "slot": "依氣象署說明（NOWnews 2026-05-16），「聖嬰」一詞源自西班牙文，最早是秘魯、厄瓜多漁民形容聖誕節前後海水異常變暖，後來科學家發現是每隔2至7年發生於赤道東太平洋的海水異常增溫。", "snippet_chars": 112}
+{"id": "a104", "kind": "event", "source": "14-nownews-cwa-elnino-outlook-taiwan-impacts.txt", "slot": "依氣象署說明（NOWnews 2026-05-16），聖嬰完整名稱為「聖嬰南方振盪」（ENSO），赤道東太平洋海溫異常偏冷則稱「反聖嬰」。", "snippet_chars": 92}
+{"id": "a105", "kind": "event", "source": "14-nownews-cwa-elnino-outlook-taiwan-impacts.txt", "slot": "依NOWnews 2026-05-16報導，氣象專家林得恩在「林老師氣象站」引用美國氣候預報中心資料，指聖嬰5至7月發生機率升至8成以上、6至8月超過9成，可能至少維持到2027年2月。", "snippet_chars": 99}
+{"id": "a106", "kind": "event", "source": "14-nownews-cwa-elnino-outlook-taiwan-impacts.txt", "slot": "依NOWnews 2026-05-16轉述，氣象署強調，影響台灣氣候的因素不只熱帶洋面，ENSO類似年只能提供部分參考。", "snippet_chars": 59}
+{"id": "a107", "kind": "event", "source": "14-nownews-cwa-elnino-outlook-taiwan-impacts.txt", "slot": "依NOWnews 2026-05-16轉述，氣象署說明，聖嬰發生或發展時通常使台灣偏暖、容易出現暖冬，隔年春夏較易偏熱；降雨可能隔年春雨增加、夏雨減少。", "snippet_chars": 77}
+{"id": "a108", "kind": "event", "source": "14-nownews-cwa-elnino-outlook-taiwan-impacts.txt", "slot": "依NOWnews 2026-05-16轉述，氣象署指出，聖嬰與反聖嬰對颱風生成總數與侵台總數影響不大，差異在生成位置；聖嬰發展年夏秋颱風生成位置偏東南、離台灣較遠，強度略為偏強。", "snippet_chars": 115}
+{"id": "a109", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，WMO在2026年12月3日宣布這波聖嬰是1950年有現代紀錄以來最強，預計2026年12月至2027年1月達最高峰。", "snippet_chars": 88}
+{"id": "a110", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網引半島電視台與國際移民組織（2026-12），厄瓜多自2026年8月以來至少34人死於水災，受影響人數超過14萬4000人。", "snippet_chars": 66}
+{"id": "a111", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，氣象署預估2026年12月偏暖、冬季雨量正常至偏多，但寒流風險仍在，中南部仍處枯水期。", "snippet_chars": 49}
+{"id": "a112", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，判定聖嬰強弱主要看Niño-3.4區（北緯5度至南緯5度、西經120度至170度）海溫與30年氣候平均的差距。", "snippet_chars": 84}
+{"id": "a113", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，氣象署以ONI為判定標準，連續5個月維持+0.5°C以上即認定聖嬰成立。", "snippet_chars": 47}
+{"id": "a114", "kind": "scene", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "2026年11月26日氣象署冬季展望記者會上，預報中心主任黃椿喜說今年海溫上升格外迅速，以3個月平均看強度已超越1982–83、1997–98、2015–16三次強聖嬰。", "snippet_chars": 99}
+{"id": "a115", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，氣象署2026年11月30日公布ONI升至2.2，創1950年以來同期新高，官方稱此次為「超強聖嬰」（依此來源）。", "snippet_chars": 86}
+{"id": "a116", "kind": "quote", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "WMO秘書長紹羅（關鍵評論網2026-12-07中譯）說：「這是自1950年有現代資料以來最強的聖嬰。」", "snippet_chars": 54}
+{"id": "a117", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，日本氣象廳2026年11月也表示本次聖嬰強度創歷史新高。", "snippet_chars": 25}
+{"id": "a118", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，2026年初赤道太平洋仍處反聖嬰狀態，NOAA於2026年6月11日宣布聖嬰已形成，此後Niño-3.4距平逐次攀升。", "snippet_chars": 91}
+{"id": "a119", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07圖說，NOAA自2026年2月起以RONI為官方指標，台灣氣象署仍以ONI判定；RONI在2026年8至10月已升至2.0°C。", "snippet_chars": 73}
+{"id": "a120", "kind": "scene", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "2026年12月4日晚間起厄瓜多沿岸豪雨並在週末加劇，據半島電視台引當地緊急救援單位，至少1人死亡、3人失蹤，超過100戶房屋受影響。", "snippet_chars": 71}
+{"id": "a121", "kind": "quote", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導（中譯），國際移民組織美洲區域主任埃斯皮諾薩警告：「我們知道風險何在，而採取行動的時間窗口正在關閉。」", "snippet_chars": 125}
+{"id": "a122", "kind": "quote", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，聯合國秘書長古特瑞斯形容，有紀錄以來最強的聖嬰正讓過熱的世界變成「行星級壓力鍋」（關鍵評論網中譯）。", "snippet_chars": 90}
+{"id": "a123", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依法新社分析哥白尼計畫數據（關鍵評論網2026-12-07），2026年11月全球氣溫較工業化前高出2°C以上，為歷來首見。", "snippet_chars": 48}
+{"id": "a124", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，氣象署解釋，聖嬰發展年秋季至隔年春季，南海至菲律賓海可能出現比常年更強的反氣旋（順時針高壓）環流，增強西南風，把暖濕熱帶空氣帶往台灣。", "snippet_chars": 76}
+{"id": "a125", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依氣象署2026-11-30季展望（關鍵評論網轉述），2026年12月上旬受東風或東南風影響各地顯著偏高，12月全台氣溫偏高機率60%。", "snippet_chars": 45}
+{"id": "a126", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "氣象署2026年12月4日月長期展望指出，12月5日至11日北中南部氣溫偏高機率60%，隨後轉受東北季風影響，北部及東半部氣溫下滑。", "snippet_chars": 69}
+{"id": "a127", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，黃椿喜指出，2026年平流層異常增溫出現時間較早，冬季冷暖震盪可能加大。", "snippet_chars": 34}
+{"id": "a128", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "台灣整合防災工程技術顧問公司總監賈新興舉例，2015–16年強聖嬰冬季整體偏暖，仍出現5波冷氣團及3波寒流，2016年1月下旬「霸王級寒流」讓台北市區降下冰霰。", "snippet_chars": 89}
+{"id": "a129", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依氣象署（關鍵評論網2026-12-07），2026年9月至11月全台降雨日數僅24天，創1951年以來同期新低；秋季總雨量約325.8毫米，僅氣候平均的6成。", "snippet_chars": 61}
+{"id": "a130", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "經濟部水利署2026年10月28日表示，全台主要水庫截至10月27日蓄水率84%至100%，年底前公共用水及二期稻作供水穩定；2027年上半年仍須視東北季風及春雨研判。", "snippet_chars": 94}
+{"id": "a131", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網2026-12-07報導，黃椿喜提醒，金門、馬祖春季濃霧可能影響交通；氣象署強調每次聖嬰對台灣的影響程度不盡相同。", "snippet_chars": 49}
+{"id": "a132", "kind": "num", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依氣象署統計（關鍵評論網2026-12-07），2026年1至11月西北太平洋生成31個颱風，強颱數量30年來第2多僅次於1997年；11月僅生成1個，低於同期平均2.2個。", "snippet_chars": 72}
+{"id": "a133", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "依關鍵評論網引聯合報綜合外電，目前尚無證據顯示氣候變遷會增加聖嬰發生頻率或強度，但聖嬰帶來的額外熱量可能加劇暖化效應（依此來源；另見TechNews珊瑚研究）。", "snippet_chars": 62}
+{"id": "a134", "kind": "event", "source": "15-tnl-strongest-elnino-76-years.txt", "slot": "關鍵評論網頁面「最新發展」側欄標題（約2026年12月中）：超強聖嬰年「大雪」節氣暖如夏，疾管署籲持續登革熱防治。", "snippet_chars": 24}
+{"id": "a135", "kind": "event", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "依公視2019-03-04報導，2018–19年冬天是72年來最溫暖的冬天，高雄大樹玉荷包開花率平均2–3成，高雄青梅結果率只有2成，屏東洋蔥長不大。", "snippet_chars": 94}
+{"id": "a136", "kind": "scene", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "2019年3月初高雄大樹，農民在田裡隨意一指都是沒開花的玉荷包樹，往年此時應該開滿花。", "snippet_chars": 40}
+{"id": "a137", "kind": "num", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "依公視2019-03-04報導，玉荷包要17度以下、黑葉荔枝要15度以下才會開花，2018–19暖冬兩者都開不出花（依此來源；產銷班長黃慶順說要20度以下維持一星期）。", "snippet_chars": 43}
+{"id": "a138", "kind": "num", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "2019年一位高雄大樹農民三甲地種800欉玉荷包，只有80棵開花約1成；整體開花率平均2到3成，是40年來最糟。", "snippet_chars": 78}
+{"id": "a139", "kind": "quote", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "依公視2019-03-04報導，高雄大樹區產銷班24班班長黃慶順說，種荔枝30幾年沒遇過，玉荷包稍有開花、黑葉荔枝完全沒開，荔枝要在20度以下維持一星期才會開花。", "snippet_chars": 102}
+{"id": "a140", "kind": "scene", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "2019年3月高雄大樹，農耕30幾年的果農因玉荷包一年只一收，只得忍痛請人刨除枝幹等明年再長。", "snippet_chars": 41}
+{"id": "a141", "kind": "quote", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "依公視2019-03-04報導，高雄市農業局副局長鄭清福說，中央3月3日已公告全區依農業天然災害辦法辦理救助及低利貸款，受損25%即可申請。", "snippet_chars": 109}
+{"id": "a142", "kind": "num", "source": "16-pts-2019-warmest-winter-lychee.txt", "slot": "依公視2019-03-04報導，屏東洋蔥因暖冬加上溫暖南風長不大，農糧署初估這波暖冬農損1.9億元。", "snippet_chars": 58}
+{"id": "a143", "kind": "event", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "依公視2019-04-20報導，暖冬加上乾旱讓梨山梨農損失慘重，入春雨水不足、溫度偏高，開花率創新低，種雪梨的梨山果農八成以上受損。", "snippet_chars": 73}
+{"id": "a144", "kind": "scene", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "2019年4月梨山，農民看著掉光葉子卻不開花的梨樹皺緊眉頭，投資的成本都賠光了。", "snippet_chars": 41}
+{"id": "a145", "kind": "scene", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "2019年4月梨山，原本應開滿花的梨樹滿園連花苞也沒有，或只有小花兩三朵，甚至綠芽凋萎。", "snippet_chars": 50}
+{"id": "a146", "kind": "num", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "依公視2019-04-20報導，2018年入冬以來均溫偏高加上雨水不足，不利果樹休眠；梨山雪梨栽培面積超過850公頃，八成以上受災。", "snippet_chars": 76}
+{"id": "a147", "kind": "quote", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "依公視2019-04-20報導，梨山梨農朱水得說，種梨二三十年第一次遇到沒開花，農藥行什麼帳都不讓欠，損失超過百萬元。", "snippet_chars": 70}
+{"id": "a148", "kind": "quote", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "依公視2019-04-20報導，台中市農業觀光發展協會理事長羅進玉說，雪梨是大梨山主力，最少八成以上的人受影響（職稱依公視2019-04-20；2020-02-01報導作「農業觀光產業發展協會」）。", "snippet_chars": 52}
+{"id": "a149", "kind": "quote", "source": "17-pts-2019-lishan-pear-no-bloom.txt", "slot": "依公視2019-04-20報導，台中市農業局長蔡精強說，會調查災損面積範圍，依農業災害救助辦法給予現金救助。", "snippet_chars": 58}
+{"id": "a150", "kind": "num", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "依公視2020-02-01報導，高雄荔枝面積與產量全國之冠，玉荷包面積約2500公頃；2019年暖冬開花不到3成，2020年初低溫後幾乎全開花。", "snippet_chars": 73}
+{"id": "a151", "kind": "scene", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "2020年2月初高雄玉荷包果園裡，農民仔細疏花，避免養分供不應求影響果實發育。", "snippet_chars": 32}
+{"id": "a152", "kind": "quote", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "依公視2020-02-01報導，高雄大樹玉荷包農何秋招說：「今年比較冷，比較有冷就比較容易開花，不冷就不會開花。」", "snippet_chars": 56}
+{"id": "a153", "kind": "num", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "依公視2020-02-01報導，玉荷包開花一般至少要17度以下，高雄市農業局預估2020年開花率超過7成。", "snippet_chars": 60}
+{"id": "a154", "kind": "scene", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "2020年2月1日清晨民眾記錄到台中梨山零下6度，當地蔬果結冰，可望讓雪梨等溫帶水果花芽分化更好。", "snippet_chars": 80}
+{"id": "a155", "kind": "quote", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "依公視2020-02-01報導，台中市農業觀光產業發展協會理事長羅進玉說，溫帶果樹需要深層低溫休眠，這波寒流對梨山人很好。", "snippet_chars": 66}
+{"id": "a156", "kind": "num", "source": "18-pts-2020-cold-snap-lychee-bloom.txt", "slot": "依公視2020-02-01報導，2020年初低溫有助水蜜桃、雪梨等溫帶果樹開花結果，擺脫2019年暖冬結果率只有1成的窘境。", "snippet_chars": 42}
+{"id": "a157", "kind": "event", "source": "19-pts-2022-mullet-cold-surge-yunlin.txt", "slot": "依公視2022-12-21報導，冬至前後10天是野生烏魚旺季；2022年暖冬原預期漁獲不佳，寒流南下後烏魚群隨海流南下，雲林漁船返港捕獲數百尾。", "snippet_chars": 90}
+{"id": "a158", "kind": "scene", "source": "19-pts-2022-mullet-cold-surge-yunlin.txt", "slot": "2022年12月雲林口湖，寒流一波接一波，漁民趁這兩天出海，隨寒流報到陸續捕到當年第1批野生烏魚。", "snippet_chars": 77}
+{"id": "a159", "kind": "quote", "source": "19-pts-2022-mullet-cold-surge-yunlin.txt", "slot": "依公視2022-12-21報導，雲林口湖漁民林登祥說：「抓烏魚就是要靠運氣，有時候出海去碰到就會有，如果沒遇到就沒了。」", "snippet_chars": 69}
+{"id": "a160", "kind": "quote", "source": "19-pts-2022-mullet-cold-surge-yunlin.txt", "slot": "依公視2022-12-21報導，雲林區漁會總幹事林傳育說，烏魚子每斤成本至少漲200元，「這不是要跟消費者漲價，真的是在救本」。", "snippet_chars": 90}
+{"id": "a161", "kind": "event", "source": "19-pts-2022-mullet-cold-surge-yunlin.txt", "slot": "依公視2022-12-21報導，雲林區漁會說，暖冬使養殖烏魚結卵率低，烏魚子產量不足、價格攀高。", "snippet_chars": 37}
+{"id": "a162", "kind": "scene", "source": "19-pts-2022-mullet-cold-surge-yunlin.txt", "slot": "2022年12月21日上午，雲林區漁會舉辦烏魚子評鑑，有27間烏魚子加工業者參與。", "snippet_chars": 31}
+{"id": "a163", "kind": "scene", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "2022年12月某日早上六點，捕撈師傅沿魚塭池邊下網捕撈養殖烏魚；11月到隔年1月由新竹竹北往南收成到屏東，該年天氣不夠冷、結卵率低，烏魚子產地價創新高。", "snippet_chars": 106}
+{"id": "a164", "kind": "event", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "依公視2022-12-16報導，2022年受暖冬影響烏魚子產量減少、價格創新高；除氣候外，主因是飼料上漲與漁電共生使魚塭轉作光電、養殖面積減少。", "snippet_chars": 82}
+{"id": "a165", "kind": "quote", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "依公視2022-12-16報導，烏魚子業者蔡義柏說，當年八兩的烏魚子1050元，六兩的減一百變950元。", "snippet_chars": 51}
+{"id": "a166", "kind": "event", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "依公視2022-12-16報導，業者蔡義柏認為，烏魚價格創新高最主要原因跟光電有關。", "snippet_chars": 34}
+{"id": "a167", "kind": "quote", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "依公視2022-12-16報導，業者蔡義柏說，據嘉義縣政府公布，嘉義縣2022年有兩千多公頃魚塭或溼地參加太陽能種電，導致魚塭減少。", "snippet_chars": 80}
+{"id": "a168", "kind": "quote", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "依公視2022-12-16報導，嘉義縣義竹鄉漁民周銘修說：「單單租金就差了快10倍，所以一般的地主會想要種電，他不會想養殖了。」", "snippet_chars": 49}
+{"id": "a169", "kind": "quote", "source": "20-pts-2022-mullet-roe-warm-winter-yield.txt", "slot": "依公視2022-12-16報導，台南市七股區漁民邱創褘說，他一半魚塭是租的，若改與綠能公司做漁電共生會有很多問題，還沒看到有經濟規模的產出。", "snippet_chars": 100}
+{"id": "a170", "kind": "num", "source": "21-kdais-2016-warm-winter-fruit-trees.txt", "slot": "依高雄區農業改良場2016-01-08新聞稿，屏東佳冬站2015年12月平均氣溫22.2度，比2014、2013年同期的19.2、18.6度高3度以上，冷空氣遲遲不來。", "snippet_chars": 107}
+{"id": "a171", "kind": "event", "source": "21-kdais-2016-warm-winter-fruit-trees.txt", "slot": "依高雄農改場2016-01-08新聞稿，冬季高溫促進熱帶果樹抽梢、不利開花，加速果實發育導致早熟老化並增加疫病炭疽病；但木瓜等因冬天不冷較無寒害、品質提升。", "snippet_chars": 97}
+{"id": "a172", "kind": "num", "source": "21-kdais-2016-warm-winter-fruit-trees.txt", "slot": "依高雄農改場2016-01-08新聞稿，原訂1月中下旬採收的蓮霧和蜜棗因高溫加速成熟，1月初就上市，果實發育期縮短10到15天，個頭明顯小一號。", "snippet_chars": 66}
+{"id": "a173", "kind": "event", "source": "21-kdais-2016-warm-winter-fruit-trees.txt", "slot": "依高雄農改場黃場長（2016-01），高屏芒果、荔枝及泰國種蓮霧通常11月後停止抽梢，經冬季低溫乾旱休眠後春季開花；暖冬及偶發雨水使其間歇抽梢。", "snippet_chars": 84}
+{"id": "a174", "kind": "event", "source": "21-kdais-2016-warm-winter-fruit-trees.txt", "slot": "依高雄農改場2016-01-08新聞稿，高屏鳳梨（「高屏地區鳳梨因暖冬」在前一頁末，snippet 從下一頁起）因暖冬酸度降低、提早二週上市；冬季木瓜果皮斑點與苦味減少；紅龍果燈照催花率大增。", "snippet_chars": 113}
+{"id": "a175", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），茄萣興達港和梓官蚵仔寮漁港曾是南部兩大捕烏船隊集結基地（雙欄排版，下文接氣候變遷衝擊）。", "snippet_chars": 36}
+{"id": "a176", "kind": "num", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），野生烏魚產季從11月開始至翌年1月，以冬至前後為盛漁期（雙欄排版僅剪得單行）。", "snippet_chars": 24}
+{"id": "a177", "kind": "num", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），母烏魚最適產卵水溫約20–22℃，洄游烏魚群每年從長江口集結南下台灣海峽，在南台灣產卵後北返，習性是在東北季風強勁時洄游產卵。", "snippet_chars": 79}
+{"id": "a178", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），捕烏以兩艘船一組的巾著網作業，兩船合約20名船員，靠團隊合作才有穩定產量。", "snippet_chars": 59}
+{"id": "a179", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），漁民對海上氣象掌握有限，捕烏依賴求神問卜碰運氣，吳聯明船長家的船也依靠傳統信仰的出海指引。", "snippet_chars": 55}
+{"id": "a180", "kind": "scene", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "茄萣出生的吳聯明船長小時候不喜歡上學，13歲就跟隨父親與兄長出海學捕烏魚（水試專訊2023-12；雙欄排版僅剪得單行）。", "snippet_chars": 21}
+{"id": "a181", "kind": "role", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "截至2023年12月，吳聯明船長75歲，捕烏魚資歷超過60年（水試專訊；雙欄排版僅剪得單行，「超過60年」在下一行）。", "snippet_chars": 20}
+{"id": "a182", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），吳聯明船長與水試所黃朝盛博士因烏魚結識、情誼長達30年；黃博士退休後由張致銜副研究員接續提供烏魚漁海況速報。", "snippet_chars": 71}
+{"id": "a183", "kind": "scene", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "2022年12月28日，聯春滿號船隊捕烏大豐收，捕獲約1萬4千尾烏魚，豎立一面國旗返回興達港卸魚。", "snippet_chars": 66}
+{"id": "a184", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "2022年12月豐收後，吳聯明船長立即向張致銜通報好消息，並笑著說水試所的水溫預報是他（最重要的烏魚情報參考資料，見下一欄）。", "snippet_chars": 35}
+{"id": "a185", "kind": "scene", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12）圖說，聯春滿號是南台灣最後一組巾著網捕烏船隊，停靠在高雄茄萣興達港碼頭。", "snippet_chars": 35}
+{"id": "a186", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），連同中國船隊競爭等因素（前列的氣候變遷等因素在原文上一欄），野生烏魚產量銳減，漁村人口老化，巾著網捕烏船隊大量減少，昔日家家戶戶製曬烏魚乾、烏魚子的榮光不再。", "snippet_chars": 80}
+{"id": "a187", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），近年製作烏魚子的母烏魚大多來自台灣本土養殖，在地捕獲的洄游野生烏魚逐年減少。", "snippet_chars": 54}
+{"id": "a188", "kind": "quote", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "退休教師鄭滿俊在《烏魚》一書中寫道：「烏魚無疑是臺灣海域最具傳奇性的魚類，千百年來，烏魚幾乎從未遲到」（引文未完，後半句在圖說之後另起；水試專訊2023-12引）。", "snippet_chars": 48}
+{"id": "a189", "kind": "event", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），海況是左右烏魚洄游路徑的關鍵，台灣沿近海水文每年都有變化，須持續研究才能掌握魚群動態。", "snippet_chars": 117}
+{"id": "a190", "kind": "num", "source": "22-tfri-mullet-fishery-xingda-harbor.txt", "slot": "依水試專訊（2023-12），（海水溫度上升改變魚類）棲地並直接影響烏魚洄游路徑和時間，茄萣漁民面臨減產超過九成；2023年第6版《臺灣海鮮選擇指南》將野生烏魚列為警示紅燈（括號內主詞在前一行，中間夾圖說）。", "snippet_chars": 138}
+{"id": "a191", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依國家災害防救科技中心（2016-03），2016年1月23至26日寒流使台北連續62小時低於10度，為近44年最冷；高雄32小時低於10度；全台農損42億3086萬元。", "snippet_chars": 134}
+{"id": "a192", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月24日清晨平地最低溫為新竹2.8度，台北站最低4度；上次台北這麼冷是1972年3月2日的3.2度（依此段；同文氣象分析段記台北最低4.2°C）。", "snippet_chars": 100}
+{"id": "a193", "kind": "scene", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "2016年1月寒流期間，玉山（「玉」字在前一頁末）、阿里山、日月潭、鞍部及海拔僅600公尺的竹子湖皆有降雪紀錄，新竹站設站以來第一次下霰，台北站和嘉義站首次觀測到冰珠。", "snippet_chars": 91}
+{"id": "a194", "kind": "scene", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "2016年1月寒流期間，大台北、桃竹苗、台中、嘉義等地都有民眾在平地或市區看到下雪、下霰。", "snippet_chars": 42}
+{"id": "a195", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依農委會統計（災防科技中心2016-03），2016年1月寒害全台農林漁牧及民間設施損失42億3086萬元，為1999年以來寒害／低溫類最高。", "snippet_chars": 62}
+{"id": "a196", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月寒害漁產損失近32.6億元（77.0%），主要為虱目魚、石斑、吳郭魚、文蛤及鱸魚；農產損失近9.7億元（22.9%）。", "snippet_chars": 83}
+{"id": "a197", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月寒害農產損失以蓮霧、巨峰葡萄、高接梨穗與食用番茄較多。", "snippet_chars": 27}
+{"id": "a198", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月寒害縣市損失以台南市18.9億元最多、高雄市9.6億元第二、嘉義縣5.7億元第三（「臺南」二字在前頁末）。", "snippet_chars": 43}
+{"id": "a199", "kind": "scene", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "2016年1月寒流期間，各地中高海拔山區湧現賞雪車潮；台中市大雪山林道一輛賞雪車輛墜落山谷，造成2人死亡。", "snippet_chars": 77}
+{"id": "a200", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），低溫通常不是直接死因、無官方低溫致死統計；據新聞統計，2016年1月寒害全台因低溫引發疾病猝死約數十人。", "snippet_chars": 68}
+{"id": "a201", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心氣象分析（2016-03），台北2016年1月23日15時至26日5時皆低於10°C共62小時，24日5時達最低4.2°C（依此段；同文摘要段記4度）。", "snippet_chars": 80}
+{"id": "a202", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），高雄2016年1月24日3時至25日11時持續32小時低於10°C，25日2時觀測到7.1°C（依此段；同文表1記高雄7.0）。", "snippet_chars": 76}
+{"id": "a203", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），強烈大陸冷高壓南下是2016年1月寒流主因。", "snippet_chars": 28}
+{"id": "a204", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月23日大陸蒙古和西北部有一高壓，中心氣壓1080 hPa。", "snippet_chars": 70}
+{"id": "a205", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月寒流發生時台灣鄰近海溫正常或偏高，事件以大氣因素為主：強烈大陸冷氣團南下加上華南雲系帶來水氣。", "snippet_chars": 67}
+{"id": "a206", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月寒潮對北中南部而言都是過去至少三十年來溫度最低的一次。", "snippet_chars": 38}
+{"id": "a207", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），媒體以「帝王級」、「霸王級」形容2016年1月寒流的罕見程度。", "snippet_chars": 38}
+{"id": "a208", "kind": "num", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心表1，2016年1月事件台北最低4.0度，前次同等低溫為1972/03/02，距今44年；新竹2.8度，前次為1963/01/29。", "snippet_chars": 35}
+{"id": "a209", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心結語（2016-03），台灣少有如此大範圍、長時間低溫，民眾因缺乏經驗，即使得知預報仍不一定能立即採取防寒措施。", "snippet_chars": 56}
+{"id": "a210", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2016年1月寒流期間各地因雲層覆蓋、白天氣溫不易回升，使低溫持續較久。", "snippet_chars": 30}
+{"id": "a211", "kind": "event", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "依災防科技中心（2016-03），2008年2月澎湖寒害以澎湖海域持續低海溫造成野生與養殖魚群大量凍死為主。", "snippet_chars": 38}
+{"id": "a212", "kind": "scene", "source": "23-ncdr-2016-january-cold-wave-analysis.txt", "slot": "2016年1月寒流期間全台多處降雪，各地湧現賞雪熱潮，同時發生多起意外。", "snippet_chars": 34}
+{"id": "a213", "kind": "num", "source": "24-udn-elnino-typhoon-count-autumn-tracks.txt", "slot": "依聯合報2026-09-03報導，氣象署預報中心主任黃椿喜說，最新ONI達1.4，接近強聖嬰值1.5，創1950年以來同期新高，不排除朝「超強聖嬰」發展。", "snippet_chars": 80}
+{"id": "a214", "kind": "num", "source": "24-udn-elnino-typhoon-count-autumn-tracks.txt", "slot": "依氣象署統計（聯合報2026-09-03），2026年7、8月西北太平洋生成14個颱風，平均值9.3個，與1967、1994、1996及2018年並列最多。", "snippet_chars": 68}
+{"id": "a215", "kind": "num", "source": "24-udn-elnino-typhoon-count-autumn-tracks.txt", "slot": "依氣象署統計（聯合報2026-09-03），2026年截至8月西北太平洋生成22個颱風，氣候平均13.5個，為1958年來第三多，僅次於1965及1971年的23個。", "snippet_chars": 73}
+{"id": "a216", "kind": "event", "source": "24-udn-elnino-typhoon-count-autumn-tracks.txt", "slot": "依聯合報2026-09-03報導，強聖嬰使2026年太平洋高壓疲弱、西太平洋低壓帶不斷延伸，形成廣闊「颱風搖籃」。", "snippet_chars": 38}
+{"id": "a217", "kind": "event", "source": "24-udn-elnino-typhoon-count-autumn-tracks.txt", "slot": "依聯合報2026-09-03報導，黃椿喜指出，統計上聖嬰年與颱風生成數無顯著關聯；但依類似年統計，入秋後台灣附近有反氣旋環流，使颱風偏南或偏東北轉，侵台秋颱減少。", "snippet_chars": 109}
+{"id": "a218", "kind": "event", "source": "24-udn-elnino-typhoon-count-autumn-tracks.txt", "slot": "依聯合報2026-09-03報導，黃椿喜表示，秋颱撲台機率下降加上高壓影響，秋季氣溫明顯偏高、雨量稀少，10、11月偏乾趨勢更明顯。", "snippet_chars": 74}
+{"id": "a219", "kind": "event", "source": "25-cwa-seasonal-outlook-2025mar-may-format.txt", "slot": "依氣象署季長期天氣展望（2025-02-28版）說明，三分類是把歷年該月觀測值排序，依序取33%、33%、33%定義為偏低、正常、偏高。", "snippet_chars": 68}
+{"id": "a220", "kind": "event", "source": "25-cwa-seasonal-outlook-2025mar-may-format.txt", "slot": "依氣象署季展望（2025-02-28版）註記，1個月以上長期預報參考各類模式加上環流分析，不可能絕對準確，只能判斷何種類別機會較大。", "snippet_chars": 74}
+{"id": "a221", "kind": "event", "source": "25-cwa-seasonal-outlook-2025mar-may-format.txt", "slot": "依氣象署季展望（2025-02-28），歷史資料顯示反聖嬰隔年3至5月氣溫略偏低，但不同年份影響程度不同，雨量無明顯訊號。", "snippet_chars": 67}
+{"id": "a222", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，中研院關鍵議題中心執行長吳朝榮表示，今年情況特別，全球各氣象機構看法一致，認為聖嬰發生機率高達九成。", "snippet_chars": 73}
+{"id": "a223", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，吳朝榮解釋，聖嬰發生時某些地區又暖又乾，乾旱將導致小麥大量減產，影響糧食供應。", "snippet_chars": 53}
+{"id": "a224", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，吳朝榮認為，聖嬰本質上是一種震盪，持續不長就撐得過去，形成持續趨勢就比較麻煩。", "snippet_chars": 80}
+{"id": "a225", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，過去三次超級聖嬰在1972、1982及2015年；當時各國預測聖嬰機率62%、超級聖嬰25%（依此來源；氣象署稱超越的是1982–83、1997–98、2015–16）。", "snippet_chars": 103}
+{"id": "a226", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，氣象專家林得恩強調，海溫每增加1度C，大氣含水量增加7%，原本會下雨的地方可能降下更多雨。", "snippet_chars": 71}
+{"id": "a227", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，聖嬰對台灣天氣影響相對較小，但2015–16年超級聖嬰期間台灣先暖冬、再立刻出現霸王級寒流，當年春雨也比平均多。", "snippet_chars": 72}
+{"id": "a228", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，2026年第4號颱風辛樂克在2天半內從輕颱升為中颱，4月12日下午升為強烈颱風。", "snippet_chars": 60}
+{"id": "a229", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，TVBS氣象顧問鄭明典指出，根據過去分析，聖嬰年颱風轉向較多，影響日本機率較高。", "snippet_chars": 40}
+{"id": "a230", "kind": "event", "source": "26-tvbs-sinica-wu-chau-ron-super-elnino-food.txt", "slot": "依TVBS 2026-04-22報導，聖嬰發生後東太平洋沿岸變暖、易有暴雨，原本該下雨的地區反而乾旱；1997年聖嬰甚至造成嚴重霾害。", "snippet_chars": 136}
+{"id": "a231", "kind": "event", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯法新社（日期未標示），赤道太平洋聖嬰可能演成有紀錄以來最強，將超越2015、1997及1982年。", "snippet_chars": 57}
+{"id": "a232", "kind": "quote", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯法新社（中譯），《科學》期刊論文首席作者、密西根大學教授柯爾受訪說，對東太平洋而言這麼強的聖嬰在1000年來很罕見，強度遠高於工業革命前。", "snippet_chars": 138}
+{"id": "a233", "kind": "event", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯法新社，全球暖化是否加劇ENSO，學界長久以來並未達成共識。", "snippet_chars": 75}
+{"id": "a234", "kind": "event", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯法新社，加拉巴哥珊瑚每年生長約1到2公分，切片到公釐以下，可製作跨越千年的月度氣溫紀錄。", "snippet_chars": 57}
+{"id": "a235", "kind": "event", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依《科學》論文（TechNews編譯），ENSO變動幅度在1000至1850年前工業時期較小，19世紀末起增加，過去40年「大幅放大」。", "snippet_chars": 74}
+{"id": "a236", "kind": "num", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依《科學》論文（TechNews編譯），目前東太平洋赤道附近ENSO變異度約比前工業時期高36%。", "snippet_chars": 54}
+{"id": "a237", "kind": "quote", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯（中譯），柯爾表示：「這項加劇趨勢，與全球暖化同步，因此很可能與人為燃燒化石燃料導致的地球升溫有關。」", "snippet_chars": 46}
+{"id": "a238", "kind": "quote", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯（中譯），未參與研究的德州農工大學氣候科學家戴斯勒告訴法新社，這項發現強調必須加速從化石燃料過渡到再生能源。", "snippet_chars": 106}
+{"id": "a239", "kind": "quote", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews編譯（中譯），柯爾說：「珊瑚就是通往過去的時光機器，但不是通往未來。」並說這個趨勢正在發生、仍在持續。", "snippet_chars": 110}
+{"id": "a240", "kind": "scene", "source": "27-technews-coral-record-enso-science-study.txt", "slot": "依TechNews圖說（日期未標示），亞利桑那大學研究人員Diane Thompson正從一塊古老珊瑚中採樣。", "snippet_chars": 39}
+{"id": "a241", "kind": "event", "source": "28-pts-2022-la-nina-typhoon-shortage.txt", "slot": "依公視2022-08-24報導，賈新興指出，台灣從2020年夏天起進入長達3年的反聖嬰，西太平洋海溫偏低使颱風生成減少，2020年起連續3年1至8月沒有颱風侵擾。", "snippet_chars": 108}
+{"id": "a242", "kind": "event", "source": "28-pts-2022-la-nina-typhoon-shortage.txt", "slot": "依公視2022-08-24報導，氣象局推測，反聖嬰冷海溫偏西使西太平洋東風異常西伸，加上孟加拉灣至南海西風較弱，不利「季風槽」發展，是颱風少的原因之一。", "snippet_chars": 76}
+{"id": "a243", "kind": "event", "source": "28-pts-2022-la-nina-typhoon-shortage.txt", "slot": "依公視2022-08-24報導，台灣夏季雨水仰賴颱風，2022年7月起各地雨量跟著偏少。", "snippet_chars": 33}
+{"id": "a244", "kind": "quote", "source": "28-pts-2022-la-nina-typhoon-shortage.txt", "slot": "依公視2022-08-24報導，賈新興說：「颱風要侵台，太平洋高壓要『剛剛好』」，往往受颱風來臨前1至2日氣流影響。", "snippet_chars": 73}
+{"id": "a245", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2018/2019冬季平均氣溫20.5度，比氣候值高1.8度，是最暖冬季；2023/2024冬季平均19.4度，高於氣候值。", "snippet_chars": 90}
+{"id": "a246", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2023/2024冬季雨量160.3毫米，比氣候值少100.3毫米。", "snippet_chars": 49}
+{"id": "a247", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，冬季11個平地站平均氣溫氣候值為18.7度。", "snippet_chars": 31}
+{"id": "a248", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，以11個平地站平均，自1998年以來冬季平均氣溫大多高於氣候值。", "snippet_chars": 56}
+{"id": "a249", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，1991–2020年冬季大陸冷氣團、強烈大陸冷氣團與寒流影響日數分別為26.3、14.1、6.9日，強烈冷氣團與寒流日數1980年代晚期後有減少趨勢。", "snippet_chars": 119}
+{"id": "a250", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2023/2024冬季強烈大陸冷氣團影響15日、大陸冷氣團25日、寒流6日。", "snippet_chars": 84}
+{"id": "a251", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，西伯利亞高壓強時東亞低溫事件機率高；冬季台灣附近北風分量強時氣溫易冷。", "snippet_chars": 99}
+{"id": "a252", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2023/2024冬季東亞主槽偏弱、大陸冷高壓不顯著，冷空氣來源不強也不易南下，東亞至南亞沿岸偏暖。", "snippet_chars": 96}
+{"id": "a253", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2023/2024冬季台灣附近以南風至東南東風距平為主，不利冷空氣南下，降雨帶偏北集中於長江口北側至日本。", "snippet_chars": 56}
+{"id": "a254", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2023/24聖嬰在2023年底至2024年初成熟，ONI峰值2.0（依此來源；NOAA RONI文件稱ONI +2.1，ONI表NDJ 2023為1.99）。", "snippet_chars": 60}
+{"id": "a255", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，聖嬰通常導致全球氣溫上升，2015/16強聖嬰後2016年成為當時最熱的一年。", "snippet_chars": 58}
+{"id": "a256", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，大氣對海溫反應有滯後效應，2023/24聖嬰2024年5月轉中性後，全球月均溫下半年仍破紀錄，台灣2024年夏秋也顯著偏暖。", "snippet_chars": 153}
+{"id": "a257", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，在全球暖化背景下，聖嬰的短期增溫效應進一步推高2024年全球氣溫並加劇極端事件。", "snippet_chars": 64}
+{"id": "a258", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報附錄，3個月滑動平均Niño 3.4海溫距平連續5個月≧0.5時定義為聖嬰事件，連續5個月≦-0.5為反聖嬰。", "snippet_chars": 116}
+{"id": "a259", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報附錄，以台北日最低氣溫定義：大陸冷氣團12.5–14.4度、強烈大陸冷氣團10.5–12.4度、寒流≦10.4度。", "snippet_chars": 99}
+{"id": "a260", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，2024年台灣年均溫24.6度，比氣候值高0.7度，為氣象紀錄第1高。", "snippet_chars": 61}
+{"id": "a261", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，最近10年（至2024年）逐年平均氣溫均高於氣候值，為有紀錄以來最熱的十年。", "snippet_chars": 32}
+{"id": "a262", "kind": "event", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，自1960年代中期以來，台灣低溫日數呈逐漸減少趨勢。", "snippet_chars": 28}
+{"id": "a263", "kind": "num", "source": "29-cwa-annual-climate-report-2024.txt", "slot": "依氣象署113年氣候年報，測站2021年起更新儀器，在33度以上高溫環境中新儀器測得的日最高溫比舊儀器平均低約0.7度。", "snippet_chars": 93}
+{"id": "a264", "kind": "event", "source": "30-airiti-1998-taiwan-climate-elnino-paper-abstract.txt", "slot": "依陳昭銘等（《大氣科學》2002），1997–98年發生該文所稱「本世紀」最強的聖嬰（論文刊於2002年），台灣1998年亦發生顯著氣候變異。", "snippet_chars": 44}
+{"id": "a265", "kind": "event", "source": "30-airiti-1998-taiwan-climate-elnino-paper-abstract.txt", "slot": "依陳昭銘等（2002），1997/98聖嬰成熟後在台灣東南側熱帶洋面激發強烈反氣旋距平並持續整個1998年，增強暖平流或減弱冷平流，造成台灣1998年全年偏暖。", "snippet_chars": 132}
+{"id": "a266", "kind": "num", "source": "30-airiti-1998-taiwan-climate-elnino-paper-abstract.txt", "slot": "依陳昭銘等（2002），1970–98年十個聖嬰春季（2–4月）中台灣春雨7年偏少、3年偏多（含1998年），偏多年熱帶太平洋海溫距平明顯較強。", "snippet_chars": 78}
+{"id": "a267", "kind": "num", "source": "30-airiti-1998-taiwan-climate-elnino-paper-abstract.txt", "slot": "依陳昭銘等（2002），聖嬰春雨偏多年雨量平均增加多達一倍，偏少年平均僅減約三成，呈不對稱。", "snippet_chars": 43}
+{"id": "a268", "kind": "name", "source": "30-airiti-1998-taiwan-climate-elnino-paper-abstract.txt", "slot": "〈聖嬰現象與1998年台灣異常氣候〉作者為陳昭銘、汪鳳如、呂芳川、郭漱泠，刊於《大氣科學》30卷4期（2002/12）。", "snippet_chars": 72}
+{"id": "a269", "kind": "num", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署115年11月氣候監測報告，2026年9至11月ONI為2.7，已連續5期達1950年以來同期最高（依此來源；與11-30的2.2、11-18的2.5為不同期別或發布）。", "snippet_chars": 71}
+{"id": "a270", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年11月西北太平洋僅生成颱風查帕卡1個，少於氣候值2.2個；當月氣溫偏高時間長，但東北季風增強期間明顯偏低。", "snippet_chars": 82}
+{"id": "a271", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年11月9至10日東北季風增強各地明顯降溫；14至15日鋒面全台有雨，高雄因線狀對流有短延時強降雨。", "snippet_chars": 70}
+{"id": "a272", "kind": "scene", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "2026年11月28至30日受東北季風影響各地多雲到晴，清晨受輻射冷卻影響感受偏涼（氣象署11月監測報告）。", "snippet_chars": 51}
+{"id": "a273", "kind": "num", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年11月22個署屬站平均氣溫偏高3站、偏低2站、其餘17站正常。", "snippet_chars": 46}
+{"id": "a274", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年11月台灣整體氣溫正常，雨量雨日南多北少，日照西多東少。", "snippet_chars": 39}
+{"id": "a275", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告環流分析，2026年11月南海、菲律賓至赤道西太平洋為顯著對流抑制區；台灣附近主要吹偏東至東北風，水氣偏少。", "snippet_chars": 77}
+{"id": "a276", "kind": "num", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年11月換日線以東海溫持續升高，東太平洋暖海溫距平高達3.5度以上。", "snippet_chars": 53}
+{"id": "a277", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年1月底赤道東太平洋出現暖海溫距平，2月中旬中太平洋另一波暖距平東傳，兩者匯合使中東太平洋6月起明顯偏暖。", "snippet_chars": 79}
+{"id": "a278", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年3月中旬起赤道中太平洋轉為西風距平，5月中旬以來出現3波西風距平增強東伸，有助中東太平洋增溫。", "snippet_chars": 62}
+{"id": "a279", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年秋季9月大致正常、10月明顯偏暖、11月正常；整季22站皆高於氣候值，以玉山高出1.4度最顯著。", "snippet_chars": 91}
+{"id": "a280", "kind": "num", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年秋季宜蘭、花蓮、成功、恆春及蘭嶼累積雨量未達氣候值五成，花蓮不足兩成。", "snippet_chars": 55}
+{"id": "a281", "kind": "num", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年秋季除恆春外21站雨日少於氣候值，8站少10日以上，彭佳嶼與宜蘭少16日，皆為同期最少。", "snippet_chars": 89}
+{"id": "a282", "kind": "event", "source": "31-cwa-monthly-climate-report-2026-11.txt", "slot": "依氣象署11月監測報告，2026年秋季22站日照皆多於氣候值，嘉義站同期最多；整體秋季氣溫偏暖、雨量雨日偏少、日照偏多。", "snippet_chars": 82}
+{"id": "a283", "kind": "event", "source": "32-cna-2017-milkfish-cold-harvest.txt", "slot": "農委會漁業署署長陳添壽2017年2月9日表示，寒流下探8、9度，最擔心嘉義、台南、高雄的虱目魚，連續2、3天10度以下會傳寒害。", "snippet_chars": 83}
+{"id": "a284", "kind": "event", "source": "32-cna-2017-milkfish-cold-harvest.txt", "slot": "陳添壽2017年2月9日說，寒流預報9日到11日，養殖魚最怕10度以下持續2、3天以上，虱目魚很怕冷，會凍昏、凍死。", "snippet_chars": 64}
+{"id": "a285", "kind": "scene", "source": "32-cna-2017-milkfish-cold-harvest.txt", "slot": "2017年2月寒流來襲前，養殖業者鑑於2016年1月霸王級寒流慘重損失，積極施作防風棚、加溫水、加深池水，部分業者先把大尾虱目魚撈起收成。", "snippet_chars": 81}
+{"id": "a286", "kind": "event", "source": "32-cna-2017-milkfish-cold-harvest.txt", "slot": "依中央社2017-02-09報導，陳添壽說明，嘉義因地理位置「吃風」最多，台南、高雄也是虱目魚產區，是最擔心寒害的縣市；以石斑為主的屏東稍暖。", "snippet_chars": 102}
+{"id": "a287", "kind": "scene", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "氣象署2026年11月18日舉辦「超強聖嬰專家交流論壇」，邀集國內外研究人員（英文新聞稿轉述）。", "snippet_chars": 173}
+{"id": "a288", "kind": "num", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "依氣象署2026-11-18英文新聞稿（英文轉述），2026年8至10月ONI達2.5，最近連續四期皆創1950年以來同期新高（依此來源）。", "snippet_chars": 180}
+{"id": "a289", "kind": "event", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "依氣象署2026-11-18新聞稿（英文轉述），2026年春季以來赤道太平洋出現多次顯著西風異常，伴隨次表層海洋熱量累積與東傳。", "snippet_chars": 168}
+{"id": "a290", "kind": "event", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "氣象署2026年11月18日強調（英文轉述），聖嬰是影響季節氣候的重要因素，但不是台灣天氣氣候的唯一決定因素。", "snippet_chars": 148}
+{"id": "a291", "kind": "event", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "氣象署2026年11月18日說（英文轉述），冬季仍可能受東北季風、冷空氣爆發等影響，帶來短期寒冷或局部強降雨。", "snippet_chars": 180}
+{"id": "a292", "kind": "event", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "氣象署2026年11月18日提醒（英文轉述），個別天氣事件不應只依聖嬰強度判斷，應持續關注最新監測與預報。", "snippet_chars": 163}
+{"id": "a293", "kind": "event", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "2026年11月18日論壇也邀農業、水資源等部門代表，討論其氣候風險資訊需求（英文轉述）。", "snippet_chars": 175}
+{"id": "a294", "kind": "event", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "依氣象署2026-11-18英文新聞稿（英文轉述），規劃近期推出「聖嬰資訊專區」（El Niño Information Hub）。", "snippet_chars": 83}
+{"id": "a295", "kind": "role", "source": "33-cwa-press-release-super-elnino-forum-en.txt", "slot": "氣象署2026-11-18英文新聞稿聯絡人為海象氣候組組長Pan Chi（英文轉述，中文姓名未載）。", "snippet_chars": 64}

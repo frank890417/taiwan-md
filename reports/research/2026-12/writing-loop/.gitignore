@@ -1,0 +1,9 @@
+# 來源頁的逐字全文是別人的著作，只留在本機，不進公開 repo。
+# 重建方式：SOURCES-URLS.md 列了每個檔的網址，用 tools/fetch_source.py 取回。
+T*/sources/*.txt
+cloze/*/sources/
+__pycache__/
+# 原子表的逐字片段合計佔來源中位 20%、最高 56%，同樣不進 repo；atoms.index.jsonl 留編號、槽位與片段長度。
+T*/P1/atoms*.jsonl
+!T*/P1/atoms.index.jsonl
+T*/P1/*.bak*
