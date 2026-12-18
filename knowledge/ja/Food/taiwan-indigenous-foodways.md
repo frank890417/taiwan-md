@@ -1,19 +1,19 @@
 ---
-title: '台湾先住民の食文化'
-description: 'AKAMEの炎からアミ族の野草宇宙まで—台湾先住民の食が3千年を経て世界に再び光を灯す様'
+title: '台湾原住民の食文化'
+description: '3000年にわたる島の食の言語、台湾で公認されている16の原住民族は、それぞれ独自の食の宇宙を持っています。2023年、屏東県三地門にあるAKAME（パイワン語で「炎」の意）が『アジア・ベストレストラン50』の39位にランクインしました。パイワン族のシェフ彭天恩氏は部族の記憶を皿の上に表現し、Sinasera 24の楊柏偉氏はアミ族の山菜を料理に取り入れています。アミ族が食べられる山菜は200種類を超え、ブヌン族の「小米豊作祈祷歌」はユネスコ無形文化遺産に登録されています。小米（アワ）の栽培は1970年代に一度途絶えかけましたが、原住民族委員会は2014年からNT$4億以上を投じて部族産業の育成に取り組んでいます。真のカウントダウンは、長老たちが持ち去ってしまう食の知識なのです。'
 date: 2026-03-29
 category: 'Food'
 tags:
   [
-    '先住民',
+    '原住民族',
     '食文化',
-    '小米',
-    '野菜',
-    '排湾族',
+    '小米（アワ）',
+    '山菜',
+    'パイワン族',
     'アミ族',
     'タオ族',
-    '部落の台所',
-    '料理復興',
+    '部族のキッチン',
+    '料理の復興',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ featured: false
 lastVerified: 2026-03-29
 lastHumanReview: false
 image: '/article-images/food/amis-music-festival-dancers-2016.webp'
-imageAlt: '2016年アミ族音楽祭の先住民ダンサー'
+imageAlt: '2016年のアミ族音楽祭における原住民のダンサー'
 imageCredit: 'HaeB / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_at_Amis_Music_Festival_2016_IMF0936.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-06T21:18:34.383127+00:00'
+translatedAt: '2026-12-18T20:31:44.021679+00:00'
 ---
 
 # 台湾先住民の食文化
