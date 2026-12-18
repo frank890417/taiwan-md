@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T19:04:03+08:00",
-    "zhCommitHead": "f2f27c38c4",
+    "lastUpdated": "2026-12-18T19:18:53+08:00",
+    "zhCommitHead": "d2225747fc",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 5,
         "metadata_stale": 61,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "vi": {
@@ -68,34 +68,34 @@
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1191,
+        "fresh": 1192,
         "stale": 10,
         "metadata_stale": 106,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1237,
+        "fresh": 1238,
         "stale": 4,
         "metadata_stale": 68,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1189,
+        "fresh": 1190,
         "stale": 23,
         "metadata_stale": 95,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 7,
         "metadata_stale": 76,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "ru": {
@@ -107803,8 +107803,8 @@
           "sourceContentHash": "sha256:afadd8bd8e43376a",
           "sourceBodyHash": "sha256:ecd76791c3f1c072",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d2225747",
+          "translationLastModified": "2026-12-18T19:04:03+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 55604,
@@ -114169,7 +114169,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 36119,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -130257,8 +130270,8 @@
           "sourceContentHash": "sha256:7104ce64fc4c83c9",
           "sourceBodyHash": "sha256:06152c60d26a630d",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d2225747",
+          "translationLastModified": "2026-12-18T19:04:03+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 56148,
@@ -210862,7 +210875,20 @@
           "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/criminal-code-article-100.md",
+          "translatedFrom": "History/刑法一百條.md",
+          "sourceCommitSha": "00af0dea11",
+          "sourceContentHash": "sha256:5e692c36a081bbea",
+          "sourceBodyHash": "sha256:82f48353c7b49d9a",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 39658,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/History/criminal-code-article-100.md",
@@ -210897,13 +210923,39 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/criminal-code-article-100.md",
+          "translatedFrom": "History/刑法一百條.md",
+          "sourceCommitSha": "00af0dea11",
+          "sourceContentHash": "sha256:5e692c36a081bbea",
+          "sourceBodyHash": "sha256:82f48353c7b49d9a",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35389,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/History/criminal-code-article-100.md",
+          "translatedFrom": "History/刑法一百條.md",
+          "sourceCommitSha": "00af0dea11",
+          "sourceContentHash": "sha256:5e692c36a081bbea",
+          "sourceBodyHash": "sha256:82f48353c7b49d9a",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 44079,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -211434,7 +211486,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/opening-ports-trade.md",
+          "translatedFrom": "History/開港通商.md",
+          "sourceCommitSha": "f0aa9f954f",
+          "sourceContentHash": "sha256:6778bf09528a8bfa",
+          "sourceBodyHash": "sha256:581f50d9ee18deed",
+          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 73056,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/opening-ports-trade.md",
@@ -215614,8 +215679,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:29:54+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "d2225747",
+          "translationLastModified": "2026-12-18T19:04:03+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 55329,
