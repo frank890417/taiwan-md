@@ -1,15 +1,15 @@
 ---
-title: 'CMC Veryca: Mobil yang Menopang Ekonomi Taiwan, "Mobil Kaya"'
-description: 'Dari "Varica" hasil riset mandiri 1988 hingga "Veryca" yang mendominasi pasar mobil komersial ringan selama dua dekade, bagaimana CMC Motor melokalisasi Minicab Jepang menjadi tulang punggung ekonomi yang paling akrab di jalanan Taiwan?'
+title: 'Mitsubishi Lingli: Kendaraan Pencari Rezeki yang Menopang Ekonomi Taiwan'
+description: "Sejarah kendaraan komersial China Motor Corporation dimulai dari produksi lokal Minicab generasi ketiga pada 1978 yang bernama 'Baili'; pada 1988, China Motor Corporation menginvestasikan NT$1,4 miliar untuk mengembangkan secara mandiri 'Weili', dan dalam tiga tahun sejak diluncurkan berhasil merebut 80% pangsa pasar. Pada 2000, Lingli mengambil alih dan lama mendominasi pasar kendaraan komersial ringan; hingga 2022, Toyota Town Ace hadir dengan kuat, memecahkan kedudukan monopoli Lingli selama dua puluh tahun, sehingga terpaksa mempercepat pembaruan model. Pada 2024, pembaruan besar diluncurkan dengan nama J Space, tenaga naik menjadi 107 PS, dan pertama kali dilengkapi sistem bantuan mengemudi otomatis Level 2."
 date: 2026-06-01
 category: 'Economy'
 tags:
   [
-    'CMC Motor',
-    'mobil komersial',
+    'China Motor Corporation',
+    'kendaraan komersial',
     'ekonomi Taiwan',
     'industri otomotif',
-    'mobil kaya',
+    'kendaraan pencari rezeki',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/中華菱利.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f09bd1b5e0cdfbaf'
 sourceBodyHash: 'sha256:07b045abc563af32'
-translatedAt: '2026-11-19T18:15:02+08:00'
+translatedAt: '2026-12-18T01:58:52.815450+00:00'
 ---
 
 > **Ringkasan 30 Detik:**
