@@ -1,17 +1,17 @@
 ---
-title: 'Le test de capacité disciplinaire (Shuècè) : un examen de trois jours qui condense trois ans de lycée en un seul tableau de notes'
-description: "De l'examen unifié de 1954 au Shuècè de 1994, jusqu'aux tests de spécialisation actuels : comprendre comment le système d'admission universitaire à Taïwan ajuste l'équilibre entre standard unique et sélection diversifiée, et clarifier les différentes voies entre Shuècè, tests de spécialisation et redoublements."
+title: 'GSAT : un examen de trois jours qui résume trois années de lycée en un tableau de scores'
+description: "Le Test d'Aptitude Scolaire (GSAT) a été organisé pour la première fois en 1994. Pour l'année scolaire 115, 121 535 candidats se sont inscrits, répartis dans 35 zones d'examen, 93 sous-zones et 3 536 centres d'examen ; les épreuves se dérouleront du 17 au 19 janvier 2026, comprenant six matières réparties sur sept sessions. L'examen d'entrée commun aux universités a débuté en 1954, avant d'être remplacé dans sa structure globale par le système d'admission diversifiée des universités à partir de 2002 ; depuis l'année 107, l'épreuve de rédaction en chinois est devenue une session indépendante. Les résultats du GSAT seront publiés le 25 février, tandis que le test de spécialisation (AST) se tiendra les 11 et 12 juillet 2026 avec huit matières. Les recommandations par étoiles, l'admission sur dossier et l'admission par affectation utilisent tous les résultats du GSAT comme base essentielle."
 date: 2026-08-15
 category: 'Society'
 subcategory: '教育'
 tags:
   [
-    'Shuècè',
-    'tests de spécialisation',
-    'examen unifié universitaire',
-    'admission universitaire',
-    'éducation',
-    'lycéens',
+    'GSAT',
+    'AST (Test de spécialisation)',
+    "Examen d'entrée aux universités",
+    "Admission à l'université",
+    'Éducation',
+    'Lycéens',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Society/學測.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:62d8e0ab4e0fd9d1'
 sourceBodyHash: 'sha256:52e4b8f287c1b0bb'
-translatedAt: '2026-09-12T04:53:35+08:00'
+translatedAt: '2026-12-18T16:37:32.078078+00:00'
 ---
 
 En 1994, le _Shuècè_ (Test de capacité disciplinaire) fut organisé pour la première fois. Pour l'année académique 115 (2025-2026), le nombre de candidats s'élevait à 121 535 personnes, réparties dans 35 centres d'examen, 93 sous-centres et 3 536 salles d'examen. [^1] Cet examen, qui ne dure que trois jours, influence simultanément les admissions par recommandation « Étoiles filantes » (Fánxīng), les admissions sur dossier (shēnqǐng) et les admissions par distribution (fēnfā). [^2]

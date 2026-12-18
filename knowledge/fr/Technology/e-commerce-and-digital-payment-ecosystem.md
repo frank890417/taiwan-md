@@ -1,18 +1,18 @@
 ---
-title: 'Commerce en ligne et paiements numériques à Taïwan : trois batailles sur une île'
-description: "De la promesse risquée de Jan Hung-tze sur la livraison en 24 heures, à la guerre de subventions de 30 milliards de Shopee, jusqu'à l'offensive éclair de Coupang — vingt ans d'e-commerce à Taïwan, une histoire de pionniers locaux éclipsés par des capitaux étrangers, encore et encore."
+title: 'E-commerce et paiements numériques à Taïwan : trois guerres commerciales sur une île'
+description: "En 2007, le PChome de James Hsu a parié sur la « livraison en 24 heures dans toute l'île », propulsant son action au plus haut historique de NT$537 en 2015. En octobre de la même année, Shopee est arrivé à Taïwan, avec des subventions estimées par les observateurs à plus de NT$3 milliards ; en 2022, le géant coréen Coupang a également débarqué avec ses livraisons ultra-rapides, prévoyant l'ouverture de son quatrième centre logistique à Taoyuan en mars 2026. momo, qui a commencé par le téléachat, est passé au commerce électronique en 2005, investissant cumulativement plus de NT$14 milliards dans la logistique pour atteindre un chiffre d'affaires de NT$112,56 milliards en 2024 ; en octobre 2024, le groupe Uni-President a acquis une participation de 30 % dans PChome. Le nombre d'utilisateurs de paiements numériques à Taïwan est passé de 10 millions en 2020 à 34 millions en 2025."
 date: 2026-04-06
 category: 'Technology'
 tags:
   [
-    'commerce électronique',
+    'e-commerce',
     'paiement numérique',
     'Shopee',
     'momo',
     'PChome',
     'Coupang',
     'LINE Pay',
-    'Jkopay',
+    'JKOPAY',
     'transformation numérique',
   ]
 subcategory: '數位與網路'
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-11-17T19:22:17.416504+00:00'
+translatedAt: '2026-12-18T16:57:38.003121+00:00'
 ---
 
 # Commerce en ligne et paiements numériques à Taïwan : trois batailles sur une île
