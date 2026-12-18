@@ -1,6 +1,6 @@
 ---
 title: 'Wale und Delfine vor Taiwan'
-description: 'Vor Taiwan wurden 33 Wal- und Delfinarten erfasst. Im Osten tauchen Pottwale. Den Bestand des vom Aussterben bedrohten Weißen Delfins, des „Mazu-Fischs“ im Westen, schätzen Naturschutzgruppen auf etwa 45 bis 50 Tiere. Auf den Beginn des kommerziellen Walfangs 1913 folgten das Verbot 1981, die Unterschutzstellung aller Wal- und Delfinarten 1990 und die erste Whale-Watching-Fahrt 1997.'
+description: 'Vor Taiwan sind 33 Wal- und Delfinarten erfasst, rund ein Drittel von weltweit über 90. Der Kuroshio nährt Pottwale; am Westschelf leben laut Schutzgruppen etwa 45–50 vom Aussterben bedrohte Weiße Delfine („Mazu-Fische“). Vom Fang zum Schutz: 1913 begannen Japaner den kommerziellen Walfang, 1981 wurde er auf internationalen Druck verboten. 1990 folgte Schutz, 1997 die erste Walbeobachtungsfahrt.'
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -77,7 +77,7 @@ Auch **Risso-Delfin** genannt. Seine Haut ist von weißen Kratzspuren überzogen
 
 ### Chinesischer Weißer Delfin (Indo-Pacific Humpback Dolphin)
 
-**Der „Mazu-Fisch“ (媽祖魚)**. Er lebt an der Westküste zwischen Miaoli und Tainan. Fischer berichten, dass die Delfine um den Geburtstag der Göttin Mazu im dritten Mondmonat in großer Zahl zu sehen sind. Diese Unterart (_Sousa chinensis taiwanensis_), deren taxonomischer Status noch geklärt werden muss, ist **vom Aussterben bedroht** (Critically Endangered).[^2] Umweltschutzgruppen schätzen den Gesamtbestand auf etwa 45 bis 50 Tiere, von denen rund sechs von zehn sichtbare Verletzungen tragen (CNA, Juli 2025).[^1] Die Meeresnaturschutzbehörde schätzte den Bestand für 2024 anhand einer Fang-Wiederfang-Methode auf rund 48 Tiere.
+**Der „Mazu-Fisch“ (媽祖魚)**. Er lebt an der Westküste zwischen Miaoli und Tainan. Fischer berichten, dass die Delfine um den Geburtstag der Göttin Mazu im dritten Mondmonat in großer Zahl zu sehen sind. Daher stammt der Name „Mazu-Fisch“. Diese Unterart (_Sousa chinensis taiwanensis_), deren taxonomischer Status noch geklärt werden muss, ist **vom Aussterben bedroht** (Critically Endangered).[^2] Umweltschutzgruppen schätzen den Gesamtbestand auf etwa 45 bis 50 Tiere, von denen rund sechs von zehn sichtbare Verletzungen tragen, wie CNA im Juli 2025 berichtete.[^1] Die Meeresnaturschutzbehörde schätzte den Bestand für 2024 anhand einer Fang-Wiederfang-Methode auf rund 48 Tiere.
 
 ---
 
@@ -85,7 +85,7 @@ Auch **Risso-Delfin** genannt. Seine Haut ist von weißen Kratzspuren überzogen
 
 ### Nachkriegszeit bis 1981: die Zeit des Walfangs
 
-Der kommerzielle Walfang in Taiwan begann 1913 unter japanischer Herrschaft in der Nanwan-Bucht bei Kenting. Laut der Einleitung eines Berichts der Taipei Times wurde er nach dem Krieg 1955 wieder aufgenommen. Später verlagerte sich der Walfang in die **Bananenbucht** (香蕉灣) im Landkreis Pingtung. Im Juli 1981 wurde der Walfang unter internationalem Druck verboten. Walfleisch und Walöl wurden überwiegend nach Japan ausgeführt.[^8]
+Japaner begannen 1913 in der Nanwan-Bucht bei Kenting mit dem kommerziellen Walfang in Taiwan. Laut der Einleitung eines Berichts der Taipei Times wurde er nach dem Krieg 1955 wieder aufgenommen. Später verlagerte sich der Walfang in die **Bananenbucht** (香蕉灣) im Landkreis Pingtung. Im Juli 1981 wurde der Walfang unter internationalem Druck verboten. Walfleisch und Walöl wurden überwiegend nach Japan ausgeführt.[^8]
 
 ### 1990: die Wasserscheide des Artenschutzes
 
@@ -93,7 +93,7 @@ Der kommerzielle Walfang in Taiwan begann 1913 unter japanischer Herrschaft in d
 
 ### 1997: das erste Jahr des Whale Watching
 
-Im Juli 1997 lief im Hafen von Shiti (石梯港) in Hualien mit der „Haijing Hao" (海鯨號) Taiwans erstes Whale-Watching-Schiff zu seiner Jungfernfahrt aus. Das markierte den Übergang im Verhältnis der Taiwaner zu Walen und Delfinen — vom „Jagen" zum „Betrachten". Das Whale Watching breitete sich rasch entlang der Ostküste aus (Wushi-Hafen in Yilan, Hafen Hualien, Shihti-Hafen in Hualien, Chenggong in Taitung) und brachte mehr Menschen dazu, die Meeresökologie kennenzulernen.[^3]
+Im Juli 1997 lief im Hafen von Shiti (石梯港) in Hualien mit der „Haijing Hao" (海鯨號) Taiwans erstes Whale-Watching-Schiff zu seiner Jungfernfahrt aus. Das markierte den Übergang im Verhältnis der Taiwaner zu Walen und Delfinen — vom „Jagen" zum „Betrachten". Das Whale Watching breitete sich rasch entlang der Ostküste aus (Wushi-Hafen in Yilan, Hafen Hualien, Hafen von Shiti in Hualien, Chenggong in Taitung) und brachte mehr Menschen dazu, die Meeresökologie kennenzulernen.[^3]
 
 ---
 

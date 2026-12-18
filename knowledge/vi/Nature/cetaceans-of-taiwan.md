@@ -1,6 +1,6 @@
 ---
 title: 'Cá voi và cá heo tại Đài Loan'
-description: 'Vùng biển Đài Loan ghi nhận 33 loài cá voi và cá heo. Phía đông có cá nhà táng; ở phía tây, các nhóm bảo tồn ước tính còn khoảng 45–50 cá heo trắng Trung Hoa, hay “cá Mazu”. Đài Loan bắt đầu săn cá voi thương mại năm 1913, cấm hoạt động này năm 1981 và đưa cá voi, cá heo vào danh sách bảo vệ năm 1990. Tàu ngắm cá voi đầu tiên ra khơi năm 1997.'
+description: 'Đài Loan ghi nhận 33 loài cá voi và cá heo, gần một phần ba trong hơn 90 loài toàn cầu. Kuroshio nuôi dưỡng cá nhà táng; thềm phía tây còn khoảng 45–50 cá heo trắng “Mazu” cực kỳ nguy cấp, theo các nhóm bảo tồn. Từ săn bắt đến bảo vệ: người Nhật bắt đầu săn cá voi thương mại năm 1913; Đài Loan cấm năm 1981 do sức ép quốc tế, xếp vào diện bảo vệ năm 1990 và mở chuyến ngắm cá voi đầu tiên năm 1997.'
 date: 2026-03-19
 category: 'Nature'
 tags:
@@ -65,7 +65,7 @@ Theo dữ liệu mắc cạn và khảo sát trên biển qua các năm, vùng b
 
 ### Cá heo mỏ dài (Spinner Dolphin)
 
-**"Vũ công ba lê trên biển"**. Chúng thích nhất là cưỡi sóng trước mũi tàu, có thể nhảy vọt lên khỏi mặt nước và xoay vòng nhiều lần trên không, và là một trong những loài cá heo thường gặp nhất khi ngắm cá voi ở vùng biển phía đông. Chúng và cá heo Risso là hai loài được ghi nhận nhiều nhất ngoài khơi Hoa Liên và Đài Đông. Chúng hiếu động và thường xuất hiện thành đàn.
+**"Vũ công ba lê trên biển"**. Chúng thích nhất là cưỡi sóng trước mũi tàu, có thể nhảy vọt lên khỏi mặt nước và xoay vòng nhiều lần trên không, và là một trong những loài cá heo thường gặp nhất khi ngắm cá voi ở vùng biển phía đông. Chúng và cá heo Risso là hai loài có nhiều lượt quan sát được ghi nhận nhất ngoài khơi Hoa Liên và Đài Đông. Chúng hiếu động và thường xuất hiện thành đàn.
 
 ### Cá heo Risso (Risso's Dolphin)
 
@@ -77,7 +77,7 @@ Trong tiếng Hoa, loài này còn có tên **瑞氏海豚**. Trên bề mặt c
 
 ### Cá heo trắng Trung Hoa (Indo-Pacific Humpback Dolphin)
 
-**“Cá Mazu”** sinh sống dọc bờ tây từ Miêu Lật đến Đài Nam. Theo ngư dân, chúng thường xuất hiện đông vào dịp sinh nhật nữ thần Mazu, khoảng tháng ba âm lịch. Phân loài này (_Sousa chinensis taiwanensis_) được xếp ở mức **cực kỳ nguy cấp** (Critically Endangered), dù vị trí phân loại vẫn cần được làm rõ.[^2] Các tổ chức bảo tồn ước tính quần thể có khoảng 45–50 cá thể, trong đó khoảng sáu trên mười con có vết thương ngoài da rõ rệt (CNA, tháng 7 năm 2025).[^1] Cục Bảo tồn Biển dùng phương pháp đánh dấu và tái bắt, ước tính năm 2024 có khoảng 48 cá thể.
+**“Cá Mazu”** sinh sống dọc bờ tây từ Miêu Lật đến Đài Nam. Theo ngư dân, chúng thường xuất hiện đông vào dịp sinh nhật nữ thần Mazu, khoảng tháng ba âm lịch, nên có tên “cá Mazu”. Phân loài này (_Sousa chinensis taiwanensis_) được xếp ở mức **cực kỳ nguy cấp** (Critically Endangered), dù vị trí phân loại vẫn cần được làm rõ.[^2] Các tổ chức bảo tồn ước tính quần thể có khoảng 45–50 cá thể, trong đó khoảng sáu trên mười con có vết thương ngoài da rõ rệt, theo bản tin CNA tháng 7 năm 2025.[^1] Cục Bảo tồn Biển dùng phương pháp đánh dấu và tái bắt, ước tính năm 2024 có khoảng 48 cá thể.
 
 ---
 
