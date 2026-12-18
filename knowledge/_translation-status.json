@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T15:16:21+08:00",
-    "zhCommitHead": "bbcd8e963d",
+    "lastUpdated": "2026-12-18T15:40:42+08:00",
+    "zhCommitHead": "053c506579",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -44,42 +44,42 @@
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1242,
+        "fresh": 1243,
         "stale": 6,
         "metadata_stale": 56,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1237,
+        "fresh": 1238,
         "stale": 5,
         "metadata_stale": 62,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1210,
+        "fresh": 1211,
         "stale": 11,
         "metadata_stale": 79,
-        "missing": 155,
+        "missing": 154,
         "orphan": 0
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1187,
+        "fresh": 1188,
         "stale": 10,
         "metadata_stale": 107,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1232,
+        "fresh": 1233,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "hi": {
@@ -107696,7 +107696,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:29:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 35299,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -118095,8 +118108,8 @@
           "sourceContentHash": "sha256:1dd5debe2ad2116a",
           "sourceBodyHash": "sha256:04eaaa65abb64854",
           "translatedAt": "2026-12-18T08:29:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "053c5065",
+          "translationLastModified": "2026-12-18T15:16:21+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 76612,
@@ -215030,13 +215043,52 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 36350,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 37829,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 43983,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/kalivan-incident.md",
@@ -215055,7 +215107,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35591,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -220164,8 +220229,8 @@
           "sourceContentHash": "sha256:b631dff82babe572",
           "sourceBodyHash": "sha256:5e9e20f3b4030478",
           "translatedAt": "2026-12-18T08:29:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "053c5065",
+          "translationLastModified": "2026-12-18T15:16:21+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 83499,
