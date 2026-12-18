@@ -1,12 +1,12 @@
 ---
-title: "Soda HeySong dan Sarsaparilla: dari Diejek 'Barang Kelas Tiga' hingga Mengalahkan Raja Cola"
-description: "Ini bukan sekadar botol minuman berkarbonat biasa, melainkan sebuah kisah tentang modal etnis Taiwan yang bertahan di tengah penguasaan kolonial Jepang dan gelombang globalisasi, berkat 'aset NT$17' dan 'Masa Depanku Bukan Mimpi'."
+title: 'Blackjack Soda dan Sarsaparilla: Dari Produk "Kelas Tiga" yang Diejek hingga Menumbangkan Penguasa Cola'
+description: 'Pada tahun 1924, Zhang Wenqi yang berusia 22 tahun membeli pabrik "Nikoni-ko" yang memproduksi soda kelereng di dekat Stasiun Kereta Api Taipei, dan mendirikan Persekutuan Jinxin pada tahun 1925; selama periode kontrol koperasi Jepang pada tahun 1938, Pabrik Zhonglun ditetapkan sebagai "Pabrik Kedelapan". Pada reformasi moneter tahun 1949, melalui kebijakan "40.000 Taiwan Dolar Lama ditukar dengan 1 Taiwan Dolar Baru", aset Blackjack senilai NT$680.000 Taiwan Dolar Lama menyusut menjadi hanya NT$17. Sarsaparilla Blackjack diluncurkan pada tahun 1950, ditarik sepenuhnya dan diubah formulanya karena insiden safrol pada tahun 1984, iklan "Masa Depanku Bukan Mimpi" oleh Chang Yu-sheng menjadi memori kolektif pada tahun 1988, dan merayakan seratus tahun pada tahun 2025.'
 date: 2026-04-16
 category: 'Food'
 tags:
   [
-    'Soda HeySong',
-    'Sarsaparilla HeySong',
+    'Blackjack Soda',
+    'Blackjack Sarsaparilla',
     'Merek Taiwan',
     'Budaya Kuliner',
     'Chang Yu-sheng',
@@ -20,10 +20,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/黑松.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:764c87b479e4e9af'
 sourceBodyHash: 'sha256:6c2df9f7c1f07744'
-translatedAt: '2026-11-08T09:11:30.445947+00:00'
+translatedAt: '2026-12-18T14:06:19.852245+00:00'
 ---
 
 > **Ringkasan 30 Detik:**

@@ -1,16 +1,10 @@
 ---
-title: 'Industri dan Budaya YouTuber Taiwan: Sejarah Evolusi Budaya Digital Pulau dari Cai Agak hingga Chi Hsuan'
-description: 'Bagaimana seorang kreator yang memulai dari sulap menjadi YouTuber Taiwan pertama dengan sepuluh juta subscriber? Di baliknya adalah kisah lengkap tentang bagaimana budaya audio visual internet Taiwan berkembang dari hiburan lokal menjadi ekspor internasional'
+title: 'Industri dan Budaya YouTuber Taiwan: Dari Cai A-Ga hingga Chi Hsuan, Sejarah Evolusi Budaya Digital di Sebuah Pulau'
+description: 'Pada tahun 2008, Cai A-Ga mulai mengunggah video isu terkini yang mencintai Taiwan, dan pada tahun 2014 menjadi YouTuber pertama di Taiwan dengan satu juta pelanggan; pada tahun 2017, grup "Zhe Qun Ren" menembus 2 juta pelanggan, dan Penghargaan Walk of Fame (Zou Zhong Jiang) pertama kali diadakan pada tahun 2019. Pada 9 Maret 2024, kanal "Chi Hsuan Tricking" milik Wu Chi-hsuan menjadi kanal pertama di Taiwan dengan sepuluh juta pelanggan, dengan akumulasi penayangan melebihi 2,5 miliar kali pada tahun 2023. YouTube menjangkau lebih dari 95% pengguna internet di Taiwan, namun pendapatan iklan kreator hanya mencakup 20 hingga 40% dari total pendapatan, sehingga secara umum beralih ke konten bersponsor dan pengelolaan merek pribadi; pada tahun 2023, VTuber menempati 42 posisi dalam daftar 100 besar Super Chat di Taiwan dengan nilai sebesar 38%.'
 date: 2026-03-23
 category: 'Culture'
 tags:
-  [
-    'Budaya',
-    'Budaya digital',
-    'YouTuber',
-    'Audio visual internet',
-    'Dampak sosial',
-  ]
+  ['Budaya', 'Budaya Digital', 'YouTuber', 'Video Online', 'Pengaruh Sosial']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +13,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣YouTuber產業與文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:122a6c2001807860'
 sourceBodyHash: 'sha256:eba63aa2d26b3e9a'
-translatedAt: '2026-11-05T08:35:57.743372+00:00'
+translatedAt: '2026-12-18T13:36:48.396482+00:00'
 ---
 
 > **Gambaran 30 detik:** Pada Maret 2024, magician YouTuber Taiwan "Chi Hsuan Tricking" menjadi kreator pertama di seluruh Taiwan dengan sepuluh juta subscriber, menandai evolusi budaya YouTube Taiwan dari video berita pro-Taiwan Cai Agak tahun 2008 menjadi platform keluaran konten yang kompetitif secara internasional. YouTube mencapai lebih dari 95% pengguna internet di Taiwan, waktu tontonan Shorts sudah melampaui 75%, dan para kreator sedang dalam masa transisi dari produksi audio visual murni menuju branding dan monetisasi beragam.
