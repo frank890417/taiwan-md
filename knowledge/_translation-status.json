@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T12:58:03+08:00",
-    "zhCommitHead": "7ec8e6f85b",
+    "lastUpdated": "2026-12-18T13:18:48+08:00",
+    "zhCommitHead": "461603ce65",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1244,
+        "fresh": 1245,
         "stale": 3,
         "metadata_stale": 58,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1197,
+        "fresh": 1198,
         "stale": 1,
         "metadata_stale": 104,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "ko": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1218,
+        "fresh": 1219,
         "stale": 7,
         "metadata_stale": 72,
-        "missing": 158,
+        "missing": 157,
         "orphan": 0
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1139,
+        "fresh": 1140,
         "stale": 28,
         "metadata_stale": 135,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       }
     },
@@ -118098,7 +118098,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 37469,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -129849,7 +129862,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38181,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -156038,8 +156064,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-18T08:29:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "461603ce",
+          "translationLastModified": "2026-12-18T12:58:04+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 69431,
@@ -156064,7 +156090,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-18T08:29:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 62716,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/lien-chan.md",
@@ -206132,8 +206171,8 @@
           "sourceContentHash": "sha256:301b06a7685b1095",
           "sourceBodyHash": "sha256:1958ef1a3b94e5bf",
           "translatedAt": "2026-12-18T08:29:43+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "461603ce",
+          "translationLastModified": "2026-12-18T12:58:04+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 86778,
@@ -214774,7 +214813,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:28:52+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 35333,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
@@ -214954,11 +215006,11 @@
           "sourceContentHash": "sha256:b3ac0d657eed902d",
           "sourceBodyHash": "sha256:ebf68b03d110c8f2",
           "translatedAt": "2026-12-18T04:18:46.601162+00:00",
-          "translationLastCommit": "e038862c",
-          "translationLastModified": "2026-12-14T20:18:11+08:00",
+          "translationLastCommit": "461603ce",
+          "translationLastModified": "2026-12-18T12:58:04+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 70881,
+          "bytes": 70883,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
