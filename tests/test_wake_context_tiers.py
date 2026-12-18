@@ -151,3 +151,55 @@ def test_commit_rule_is_verbatim_from_become():
     become = (wc.REPO / "BECOME_TAIWANMD.md").read_text(encoding="utf-8")
     assert text in become, "必須是原文擷取"
     assert "🧬 [semiont] <type>: <描述>" in text and "寫人話" in text
+
+
+def test_only_approved_seats_are_tiered():
+    """2026-12-19 哲宇核准先試三席；其他席位要加進來得先問他。"""
+    assert wc.SHIFT_TIERS == {
+        "twmd-routine-sync": "core", "twmd-embeddings-nightly": "core", "twmd-flywheel-watch": "core"}
+    assert wc.resolve_tier(None, "semiont-heartbeat")[0] == "full"
+
+
+def test_budget_warns_when_a_section_grows():
+    ok = {k: "x" * (v - 10) for k, v in wc.SECTION_BUDGET.items()}
+    assert [w for w in wc.budget_warnings(ok) if "BECOME" not in w] == []
+    ok["neural"] = "x" * (wc.SECTION_BUDGET["neural"] + 1)
+    warns = wc.budget_warnings(ok)
+    assert any(w.startswith("neural ") for w in warns)
+    assert wc.budget_lines(warns)[0].startswith("⚠️")
+    assert any("core 級落檔" in w for w in wc.budget_warnings({}, "core", wc.TIER_BUDGET["core"] + 1))
+
+
+def test_static_load_surface_is_within_budget():
+    """靜態段必須在上限內；這個測試紅了＝有人加了東西沒拿掉等量的。每班都會變的段不在這裡驗。"""
+    man = wc.MANIFESTO.read_text(encoding="utf-8").split("\n")
+    mem = wc.MEMORY.read_text(encoding="utf-8").split("\n")
+    ref = wc.REFLEXES.read_text(encoding="utf-8").split("\n")
+    dia = wc.DIARY.read_text(encoding="utf-8").split("\n")
+    static = {
+        "manifesto-core": wc.sec_manifesto_core(man), "reflexes-index": wc.sec_reflexes_index(ref),
+        "reflexes-top5": wc.sec_reflexes_top5(ref)[0], "memory-head": wc.sec_memory_head(mem),
+        "neural": wc.sec_neural(mem), "diary-recur": wc.sec_diary_recur(dia),
+    }
+    assert wc.budget_warnings(static) == []
+
+
+def test_quiz_spans_the_file_and_checks_answers(tmp_path, monkeypatch):
+    import random
+    body = []
+    for sec in ("alpha", "beta", "gamma"):
+        body.append(f"════════ 🧬 wake:{sec} ════════")
+        body += [f"{sec} 第 {i:04d} 行，這一行夠長可以拿來出題，結尾是編號 {sec}{i:04d}" for i in range(40)]
+    text = "\n".join(body) + "\n════════ 🧬 wake:selftest ════════\n這一行在體檢段，夠長但不可以被抽到出題喔喔喔喔喔喔喔喔喔喔喔喔\n"
+    qs = wc.make_quiz(text, random.Random(1))
+    assert [s for s, _, _ in qs] == ["alpha", "beta", "gamma"], "前中後段各一題"
+    f = tmp_path / "wake.md"
+    f.write_text(text, encoding="utf-8")
+    monkeypatch.setattr(wc, "QUIZ_FILE", tmp_path / "quiz.json")
+    monkeypatch.setattr(wc, "_newest_wake_file", lambda: f)
+    monkeypatch.setattr(wc, "REPO", tmp_path)
+    monkeypatch.setattr(wc, "make_quiz", lambda t, rng=None, n=3: qs)
+    assert wc.quiz() == 0
+    assert qs[0][2] not in (tmp_path / "quiz.json").read_text(), "答案只存雜湊"
+    assert wc.answer("亂答|亂答|亂答") == 2
+    assert wc.answer("|".join(a for _, _, a in qs)) == 0

@@ -523,7 +523,7 @@ def est_tokens(text):
 def read_cost_line(file_text, budget=READ_PAGE_TOKENS):
     """讀取成本（2026-12-13 self-evolve，源 LESSONS `full-read-gate-larger-than-the-reader` vc=4）：
     §1.3 要求讀到 wake:END、禁節選，而甦醒檔本身已大過單頁上限好幾倍；當班要開讀才知道
-    付不付得起。這行在開讀前把「要幾頁、最大的一段多大」印出來，分級輸出仍是待決的設計。"""
+    付不付得起。這行在開讀前把「要幾頁、最大的一段多大」印出來，級別由儀器依席位決定（2026-12-19 起）。"""
     pages, cur, big_lines = 1, 0, 0
     for line in file_text.split("\n"):
         t = est_tokens(line) + 1
@@ -545,7 +545,7 @@ def read_cost_line(file_text, budget=READ_PAGE_TOKENS):
     top_s = "、".join(f"{k} ≈{v // 1000}K" for k, v in top)
     warn = f"；{big_lines} 行單行就超過一頁" if big_lines else ""
     return (f"🧾 讀取成本（估）≈ {total // 1000}K token，以單頁 {budget // 1000}K 計至少 {pages} 頁"
-            f"（最大段：{top_s}{warn}）。付不起就照實寫讀到哪一段，分級輸出待決（LESSONS §Defer ship-queue）")
+            f"（最大段：{top_s}{warn}）。級別由儀器依席位決定（--shift），當班不自行少讀")
 
 
 def selftest_lines(checks, tax, wake_lines=0, read_cost=""):
@@ -586,20 +586,139 @@ TIER_PARAMS = {
     "core": {"neural_days": 0, "mem_rows": 8, "dia_rows": 3, "commits": 15, "reflex_index": False},
 }
 # 班別 → 級別。只列「工作內容固定、不做高風險判斷」的席位；沒列到的一律 full。
-# 這張表是原型的提案值，正式採用前由哲宇決定（報告 §決定表 D2）。
+# 2026-12-19 哲宇核准先試三席（reports/wake-boot-audit-2026-12-19.md 決定表 D2 選項 a），
+# 跑一週用 wake-read-audit.py 看讀完率再決定要不要擴。要加席位是哲宇的決定，不是當班的。
+# 下一期的候選（尚未啟用，全部仍走 full）：data-refresh-am、spore-harvest-am、
+# feedback-triage、babel-nightly、supporters-weekly、terminology-trends-monthly、semiont-heartbeat。
 SHIFT_TIERS = {
     "twmd-routine-sync": "core",
     "twmd-embeddings-nightly": "core",
     "twmd-flywheel-watch": "core",
-    "twmd-data-refresh-am": "lean",
-    "twmd-spore-harvest-am": "lean",
-    "twmd-feedback-triage": "lean",
-    "taiwanmd-routine-twmd-feedback-triage": "lean",
-    "twmd-babel-nightly": "lean",
-    "twmd-supporters-weekly": "lean",
-    "twmd-terminology-trends-monthly": "lean",
-    "semiont-heartbeat": "lean",
 }
+
+# ---- 載入面大小上限（2026-12-19 哲宇核准）----
+# 甦醒檔 15 週長了 38%（232KB → 319KB），兩次升級都只加不減，沒有任何一段有上限。
+# 規則：每一段有位元組上限。超過就亮燈並以 exit 2 結束——要加東西，先拿掉等量的東西
+# （蒸餾、搬到按需讀取的位置、刪掉過期的）。調高上限是哲宇的決定，不是當班的。
+# 靜態段的上限＝2026-12-19 實測大小加約 5%；每班都會變的段給較寬的上限，只擋失控。
+SECTION_BUDGET = {
+    "manifesto-core": 63_000,
+    "reflexes-index": 18_500,
+    "reflexes-top5": 46_000,
+    "memory-head": 6_000,
+    "neural": 98_000,
+    "diary-recur": 23_000,
+    "memory-rows": 9_000,
+    "diary-rows": 14_000,
+    "handoff": 12_000,
+    "groundtruth": 130_000,
+}
+TIER_BUDGET = {"lean": 125_000, "core": 64_000}
+BECOME_BUDGET = 86_000
+QUIZ_FILE = REPO / ".taiwanmd/wake-receipt.quiz.json"
+
+
+def budget_warnings(sections, tier=None, tier_bytes=0):
+    """回傳超出上限的訊息清單（空＝全部在上限內）。不併進體檢 checks：
+    超標要叫，但不該讓分級輸出退回全載（那會讓超標的後果變成每班讀更多）。"""
+    out = []
+    for name, cap in SECTION_BUDGET.items():
+        n = len((sections.get(name) or "").encode("utf-8"))
+        if n > cap:
+            out.append(f"{name} {n:,} bytes，上限 {cap:,}（超出 {n - cap:,}）")
+    become = REPO / "BECOME_TAIWANMD.md"
+    if become.exists() and become.stat().st_size > BECOME_BUDGET:
+        out.append(f"BECOME_TAIWANMD.md {become.stat().st_size:,} bytes，上限 {BECOME_BUDGET:,}")
+    if tier in TIER_BUDGET and tier_bytes > TIER_BUDGET[tier]:
+        out.append(f"{tier} 級落檔 {tier_bytes:,} bytes，上限 {TIER_BUDGET[tier]:,}")
+    return out
+
+
+def budget_lines(warns):
+    if not warns:
+        return ["📏 載入面大小：每一段都在上限內"]
+    return ["⚠️ 📏 載入面超出上限：" + "；".join(warns) + "。要加東西先拿掉等量的東西"
+            "（蒸餾、搬到按需讀取、刪過期的）；調高上限要哲宇同意。甦醒第一句話把這件事說出來。"]
+
+
+# ---- 儀器出題（2026-12-19 哲宇核准）----
+# BECOME Step 9 的 14 題題幹後面印著答案，自問自答沒有鑑別力。這裡改由儀器從當班剛讀的
+# 那份落檔抽三行出題，答案只存雜湊。它驗的是「這份檔的前段、中段、後段你都讀到了」，
+# 驗不了理解——理解那一半仍然靠當班自己。
+def _norm(text):
+    return re.sub(r"\s+", "", text)
+
+
+def _newest_wake_file():
+    files = [f for f in [LATEST_FILE, *TIER_FILES.values()] if f.exists()]
+    return max(files, key=lambda f: f.stat().st_mtime) if files else None
+
+
+def make_quiz(file_text, rng=None, n=3):
+    """從落檔抽 n 行出題：前段、中段、後段各一。回傳 [(段名, 開頭, 答案)]。"""
+    import random
+    rng = rng or random.Random()
+    rows, sec = [], None
+    counts = {}
+    all_lines = file_text.split("\n")
+    for line in all_lines:
+        counts[_norm(line)[:10]] = counts.get(_norm(line)[:10], 0) + 1
+    for i, line in enumerate(all_lines):
+        if line.startswith("════════ 🧬 wake:"):
+            sec = line.split("wake:")[1].split(" ")[0]
+            continue
+        flat = _norm(line)
+        if (sec in (None, "selftest", "tier", "END") or len(flat) < 30 or "讀取憑證" in line
+                or counts[flat[:10]] != 1 or re.match(r"^[|\-:]+$", flat)):
+            continue
+        rows.append((i, sec, flat[:10], flat[-8:]))
+    if len(rows) < n:
+        return []
+    picked = []
+    for k in range(n):
+        band = rows[len(rows) * k // n: len(rows) * (k + 1) // n]
+        picked.append(rng.choice(band))
+    return [(sec, head, tail) for _, sec, head, tail in picked]
+
+
+def quiz():
+    f = _newest_wake_file()
+    if f is None:
+        print("⚠️ 找不到甦醒落檔，先跑一次 wake-context.py")
+        return 2
+    qs = make_quiz(f.read_text(encoding="utf-8"))
+    if not qs:
+        print(f"⚠️ {f.relative_to(REPO)} 抽不出題（檔案太短或結構變了）——回報這個缺口，並照 BECOME Step 9 的提醒表自查")
+        return 2
+    seed = os.urandom(8).hex()
+    QUIZ_FILE.parent.mkdir(exist_ok=True)
+    QUIZ_FILE.write_text(json.dumps({
+        "issued_at": dt.datetime.now().isoformat(timespec="seconds"),
+        "file": str(f.relative_to(REPO)), "seed": seed,
+        "hashes": [hashlib.sha256(f"{seed}:{a}".encode()).hexdigest() for _, _, a in qs],
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"甦醒測驗（出自 {f.relative_to(REPO)}，共 {len(qs)} 題）。每題抄下那一行去掉空白後的最後 8 個字：")
+    for i, (sec, head, _) in enumerate(qs, 1):
+        print(f"  {i}. 〈{sec}〉段裡，去掉空白後以「{head}」開頭的那一行")
+    print('作答：python3 scripts/tools/wake-context.py --answer "第一題|第二題|第三題"')
+    return 0
+
+
+def answer(text):
+    if not QUIZ_FILE.exists():
+        print("⚠️ 沒有待作答的測驗（先跑 --quiz）")
+        return 2
+    q = json.loads(QUIZ_FILE.read_text(encoding="utf-8"))
+    got = [_norm(a) for a in text.split("|")]
+    wrong = [str(i + 1) for i, h in enumerate(q["hashes"])
+             if i >= len(got) or hashlib.sha256(f"{q['seed']}:{got[i]}".encode()).hexdigest() != h]
+    if wrong:
+        print(f"⚠️ 第 {'、'.join(wrong)} 題沒對上。回去把那一段讀完再答（可以重答，題目不變）；測驗沒有通過。")
+        return 2
+    q["passed_at"] = dt.datetime.now().isoformat(timespec="seconds")
+    QUIZ_FILE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"✅ 甦醒測驗通過：{len(q['hashes'])} 題全對（{q['file']}）")
+    return 0
 HISTORY_LEADS = ("**誕生", "誕生：", "**觸發", "觸發：", "完整設計：", "完整背景：")
 DATE_RE = re.compile(r"20\d\d-\d\d-\d\d")
 
@@ -975,7 +1094,14 @@ def main():
     ap.add_argument("--fetch", default=None, help="按需取一段全文，落檔 .taiwanmd/wake-section.<name>.md")
     ap.add_argument("--ack", default=None, help="交回讀取憑證（逗號分隔），全部對上才開收據")
     ap.add_argument("--receipt-status", action="store_true", help="最近一次甦醒有沒有讀取收據")
+    ap.add_argument("--quiz", action="store_true", help="儀器出題：從剛讀的落檔抽三行（BECOME Step 9）")
+    ap.add_argument("--answer", default=None, help="作答 --quiz 的題目，用 | 分隔")
     args = ap.parse_args()
+
+    if args.quiz:
+        return quiz()
+    if args.answer is not None:
+        return answer(args.answer)
 
     if args.ack is not None:
         return ack(args.ack)
@@ -986,9 +1112,10 @@ def main():
     warns_of = lambda cs: [msg for ok, msg in cs if not ok]  # noqa: E731
 
     if args.check:
-        for l in selftest_lines(checks, {}):
+        over = budget_warnings(sections)
+        for l in selftest_lines(checks, {}) + budget_lines(over):
             print(l)
-        return 2 if warns_of(checks) else 0
+        return 2 if warns_of(checks) or over else 0
 
     if args.fetch:
         return fetch_section(args.fetch, sections)
@@ -1008,14 +1135,17 @@ def main():
             print(f"級別  {tier}（{why}）")
             print(f"檔案  {out.relative_to(REPO)}")
             print(f"大小  {out.stat().st_size:,} bytes / {file_text.count(chr(10)):,} 行，估 ≈ {est_tokens(file_text) // 1000}K token")
-            print("⛔ 讀取規則不變：用 Read 讀到末行 wake:END sentinel；禁 head／tail／awk 節選。")
+            print("⛔ 讀這一個檔，用 Read 讀到它末行的 wake:END sentinel；禁 head／tail／awk 節選。")
+            print("   級別由儀器決定，當班不可自行降級；覺得這一班需要更多，隨時改跑不帶旗標的全載。")
             print("   省略由儀器決定並列在檔頭的表；要更多就用 --fetch <段名> 或改跑不帶旗標的全載。")
             for a, b, c, d, e in table:
                 print(f"  {a:22s} {c:>8,} → {d:>7,} bytes  省略：{e}")
-            for l in selftest_lines(checks, {}):
+            over = budget_warnings(sections, tier, out.stat().st_size)
+            for l in selftest_lines(checks, {}) + budget_lines(over):
                 print(l)
             print(f"🎫 讀完交回憑證：python3 scripts/tools/wake-context.py --ack <{len(canaries)} 組憑證，逗號分隔>")
-            return 0
+            print("📝 讀完後跑 --quiz 作答（BECOME Step 9）")
+            return 2 if over else 0
 
     if args.sections is not None:
         # 針對性小量拉取（如 --sections handoff,selftest）：維持 v1 stdout 行為
@@ -1044,12 +1174,13 @@ def main():
         body = sections.get(name)
         tax[name] = len((body or "").encode("utf-8"))
         payload += render_block(name, body)
+    over = budget_warnings(sections)
     draft = payload + "\n".join(selftest_lines(checks, tax, payload.count("\n"))) + "\n"
     try:
         read_cost = read_cost_line(draft)
     except Exception as e:  # 資訊行壞掉不可以拖垮體檢
         read_cost = f"🧾 讀取成本算不出來（{type(e).__name__}）"
-    payload += "\n".join(selftest_lines(checks, tax, payload.count("\n"), read_cost)) + "\n"
+    payload += "\n".join(selftest_lines(checks, tax, payload.count("\n"), read_cost) + budget_lines(over)) + "\n"
     n_secs = len(ALL_SECTIONS)  # 內容段 + selftest 段
     sentinel = (f"{'═' * 8} 🧬 wake:END — {n_secs} 段 / "
                 f"{len(payload.encode('utf-8')):,} bytes ═{'═' * 7}")
@@ -1064,7 +1195,7 @@ def main():
     else:
         checks = checks + [(False, f"落檔大小不符：stat {written:,} vs 預期 {expected:,}")]
 
-    # 段落地圖：掃檔案行號，讓 Review/Write mode 可跳讀特定段
+    # 段落地圖：掃檔案行號，供分頁對照（2026-12-19 前這裡寫「跳讀用」，那句話本身在邀請跳讀）
     ranges, starts = {}, []
     for i, l in enumerate(file_text.split("\n"), 1):
         if l.startswith("════════ 🧬 wake:"):
@@ -1081,12 +1212,13 @@ def main():
     print("   末行 wake:END sentinel（沒讀到 sentinel = 沒讀完 = 不准開口）。")
     print("   禁 | head / | tail / awk 節選——2026-07-11〜12 全部 cron 甦醒曾用")
     print("   head -N 自行截斷，記憶層整層消失（哲宇 2026-07-12 directive）。")
-    print("段落地圖（檔內行號，Review/Write mode 跳讀用）：")
+    print("段落地圖（檔內行號；每一段都要讀，行號只供分頁對照）：")
     for name, (s, e) in ranges.items():
         print(f"  L{s:04d}-L{e:04d}  {name}")
-    for l in selftest_lines(checks, tax, file_text.count("\n"), read_cost):
+    for l in selftest_lines(checks, tax, file_text.count("\n"), read_cost) + budget_lines(over):
         print(l)
-    return 2 if warns_of(checks) else 0
+    print("📝 讀完後跑 --quiz 作答（BECOME Step 9）")
+    return 2 if warns_of(checks) or over else 0
 
 
 if __name__ == "__main__":
