@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T19:32:47+08:00",
-    "zhCommitHead": "0a2b6d299d",
+    "lastUpdated": "2026-12-18T19:36:42+08:00",
+    "zhCommitHead": "45d0a3340f",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -60,17 +60,17 @@
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1215,
+        "fresh": 1216,
         "stale": 11,
         "metadata_stale": 78,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1192,
+        "fresh": 1193,
         "stale": 10,
-        "metadata_stale": 106,
+        "metadata_stale": 105,
         "missing": 147,
         "orphan": 0
       },
@@ -98647,20 +98647,18 @@
         "id": {
           "path": "id/Nature/shanlinxi-forest.md",
           "translatedFrom": "Nature/杉林溪.md",
-          "sourceCommitSha": "67c4c72fc",
+          "sourceCommitSha": "203258babd",
           "sourceContentHash": "sha256:bc1981684ea96389",
           "sourceBodyHash": "sha256:8fca360e2bf80295",
-          "translatedAt": "2026-11-05T09:38:22.152855+00:00",
+          "translatedAt": "2026-12-18T11:34:07.982970+00:00",
           "translationLastCommit": "f8d58535",
           "translationLastModified": "2026-11-05T18:13:42+08:00",
           "inferred": false,
           "footnoteDefs": 14,
-          "bytes": 27132,
+          "bytes": 27609,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Nature/shanlinxi-forest.md",
@@ -114203,7 +114201,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/qiu-fengjia.md",
+          "translatedFrom": "People/丘逢甲.md",
+          "sourceCommitSha": "162c461783",
+          "sourceContentHash": "sha256:5aaff0fc6083db5f",
+          "sourceBodyHash": "sha256:2b9446d6dacbcd29",
+          "translatedAt": "2026-12-18T08:29:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 41651,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/qiu-fengjia.md",
@@ -210966,8 +210977,8 @@
           "sourceContentHash": "sha256:5e692c36a081bbea",
           "sourceBodyHash": "sha256:82f48353c7b49d9a",
           "translatedAt": "2026-12-18T08:29:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "45d0a334",
+          "translationLastModified": "2026-12-18T19:32:48+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35389,
@@ -211526,8 +211537,8 @@
           "sourceContentHash": "sha256:6778bf09528a8bfa",
           "sourceBodyHash": "sha256:581f50d9ee18deed",
           "translatedAt": "2026-12-18T08:29:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "45d0a334",
+          "translationLastModified": "2026-12-18T19:32:48+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 33567,
@@ -251718,8 +251729,8 @@
           "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
           "translatedAt": "2026-12-18T10:31:34.494893+00:00",
-          "translationLastCommit": "3d62ca9c",
-          "translationLastModified": "2026-12-14T11:06:20+08:00",
+          "translationLastCommit": "45d0a334",
+          "translationLastModified": "2026-12-18T19:32:48+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 32874,
