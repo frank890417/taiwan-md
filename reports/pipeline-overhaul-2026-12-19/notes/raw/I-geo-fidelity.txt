@@ -1,0 +1,1052 @@
+### lang=en
+⚠️  knowledge/en/Culture/puyuma.md
+    [Beijing 北京 計數不符] L41: 譯文 6 次 > zh 源 1 次（多 5）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/en/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/en/Food/_Food Hub.md
+    [Shanghai 上海] L50: The 1949 wave of mainland Chinese immigrants created what might be called a "mainland cuis
+⚠️  knowledge/en/Food/stinky-tofu.md
+    [Beijing 北京] L36: The birth of stinky tofu is legendarily a failed redemption. During the Kangxi era of the 
+⚠️  knowledge/en/History/march-19-shooting-incident.md
+    [Beijing 北京 計數不符] L134: 譯文 8 次 > zh 源 3 次（多 5）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/en/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/en/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/en/Lifestyle/toll-station.md
+    [Beijing 北京] L200: [^27]: [Beijing Workers Pioneer Online Historical Archive Exhibition](https://www.freeway.
+⚠️  knowledge/en/People/chen-yi.md
+    [Shanghai 上海 計數不符] L124: 譯文 5 次 > zh 源 1 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/en/People/puma-shen.md
+    [Beijing 北京 計數不符] L357: 譯文 26 次 > zh 源 23 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/en/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L98: 譯文 11 次 > zh 源 2 次（多 9）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/en/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Axios Report: DTL Full Report Released (2021-05-24)](https://www.axios.com/2021/05
+⚠️  knowledge/en/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: As Taiwan voted, Beijing spammed AI avatars, faked paternity t
+⚠️  knowledge/en/Society/thinking-taiwan-forum.md
+    [Beijing 北京] L65: The author composition had a particular tilt. Academics formed the majority: university pr
+    [Beijing 北京] L118: The editorial structure also changed. From the previous single-CEO-plus-editorial-departme
+
+❌ 15 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=ja
+⚠️  knowledge/ja/Art/taiwanese-cinema.md
+    [Beijing 北京] L211: この作品では、5つの言語が同時に話されます：国語（北京語）、台湾語、日本語、英語、パイワン語[^3]。落胆したバンドのボーカルは国語と台湾語を混ぜて話し、町民代表は生粋の台湾語で話
+⚠️  knowledge/ja/Culture/puyuma.md
+    [Beijing 北京 計數不符] L41: 譯文 5 次 > zh 源 1 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ja/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/ja/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/ja/Music/chou-hui.md
+    [Beijing 北京 計數不符] L121: 譯文 11 次 > zh 源 1 次（多 10）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ja/Music/fire-ex.md
+    [Beijing 北京] L50: 楊大正は1984年8月24日に高雄で生まれた。外省家庭出身で、父方には客家（はっか）の血筋がある[^3]。家では北京語（普通話）を話し、台語を排除しているわけではなく、ただ使う場が
+⚠️  knowledge/ja/Music/indie-music-scene.md
+    [Beijing 北京] L74: これらの音には共通の特徴があります：それらは西洋ロックの形式を借用し、そこに台湾独自の内容を注ぎ込んだのです。濁水渓公社は台湾語で政治家を罵り、閃靈（せんれい／チェンリン）はブラッ
+⚠️  knowledge/ja/People/chen-chien-nien.md
+    [Beijing 北京] L47: > **30秒概観：** 陳建年（プユマ語名 Pau-dull）は、1967年8月1日、台東県卑南郷南王部落に生まれました。[^1] 彼はプユマ族の歌謡の巨匠で、〈美麗的稻穗〉の作
+    [Beijing 北京] L85: 陳建年が求めたのは、当時の北京語ポップス界で流行していたR&B、バラード風の包装、シンセサイザーの重層ではありませんでした。彼が求めたのは、トビウオの声をシンセサイザーのように使う
+    [Beijing 北京] L99: 2000年4月29日、国父紀念館。第11回金曲奨授賞式。[^4][^5] 最優秀北京語男性歌手賞のノミネートリストには、張学友、庾澄慶、陶喆、王力宏、そして台東から来たプユマ族の警
+    [Beijing 北京] L101: 紀曉君は陳建年の姪です。家家（紀家盈）は紀曉君の妹で、同じく陳建年の姪です。[^14][^15] つまり、2000年の金曲奨は、南王部落全体のプユマ族音楽三世代を同時に北京語ポップ
+    [Beijing 北京] L126: つまり、2000年のあの北京語男性歌手賞と、2022年のあの原住民語アルバム賞の間には22年があります。この22年間、彼は大スターになるために外へ走り出すことはありませんでした。彼
+    [Beijing 北京] L199: さらに深い層には、世代を越えたリレーがあります。陸森宝が1950年代にプユマ語で書いた〈美麗的稻穗〉は、1970年代になってようやく胡徳夫の歌唱を通じて外の世界に聞かれました。[^
+⚠️  knowledge/ja/People/david-wong.md
+    [Beijing 北京] L53: ![黄大煒の1990年初の北京語アルバム『讓每個人都心碎』ジャケット](/article-images/people/huangdawei-rangmeigerendouxinsu
+    [Beijing 北京] L54: _1990年の『讓每個人都心碎』は、黄大煒にとって初の北京語アルバムで、同名タイトル曲によって台湾の聴衆は初めて彼の声を記憶しました。ジャケット © 可登唱片、fair use e
+    [Beijing 北京] L125: 2024年、60歳の黄大煒は、生涯で一度もやったことのないことをしました。演技です。公視のドラマ『化外之医』で、彼は祚家群という医療機器代理商を演じました。表向きには不法移民労働者
+⚠️  knowledge/ja/People/peng-ming-min.md
+    [Beijing 北京] L117: 1996年3月23日投票、中国人民解放軍が台湾海峡でミサイル発射演習を行う危機の中、彭明敏は2,274,586票、得票率21.13%を獲得し第2位、得票率54.00%の李登輝（りと
+⚠️  knowledge/ja/People/puma-shen.md
+    [Beijing 北京 計數不符] L357: 譯文 27 次 > zh 源 23 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ja/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L98: 譯文 11 次 > zh 源 2 次（多 9）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ja/People/su-beng.md
+    [Beijing 北京] L62: 1942年に早稲田を修了した後、友人の紹介で中国へ渡った。当時の社会主義や共産党による抗日革命は、日本の植民地支配を受け、かつ日本の軍国主義に反感を抱いていた多くの台湾の知識青年に
+⚠️  knowledge/ja/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Axios報道：DTLのフルレポートが公開（2021-05-24）](https://www.axios.com/2021/05/24/report-beijing
+    [Beijing 北京] L244: [^17]: [北京は選挙に向けて台湾に対しディスインフォメーション戦を展開：報告書（Hong Kong Free Press, 2021-05-27）](https://hong
+⚠️  knowledge/ja/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist：As Taiwan voted, Beijing spammed AI avatars, faked paternity te
+⚠️  knowledge/ja/Society/thinking-taiwan-forum.md
+    [Beijing 北京] L65: 執筆者の構成には特定の傾向があります。学者が最も多く、大学教授（政治大学新聞学系副教授の李怡志、北京大学経済学系副教授の陳妍蒨）、シンクタンク研究員（元金融研訓院院長の黃崇哲）、国
+    [Beijing 北京] L118: 編集体制も変わりました。従来の単一CEO＋編集部から、「異分野の専門家・学者で構成される編集委員会」[^25]へと移行しました。具体的なメンバーリストは公表されておらず、現時点では
+
+❌ 26 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=ko
+⚠️  knowledge/ko/Art/_Art Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Culture/_Culture Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/ko/Economy/_Economy Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Food/_Food Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Geography/_Geography Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/History/_History Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/ko/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/ko/Lifestyle/_Lifestyle Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Music/_Music Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Nature/_Nature Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/People/_People Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Society/_Society Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+⚠️  knowledge/ko/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Axios 보도: DTL 전체 보고서 발간（2021-05-24）](https://www.axios.com/2021/05/24/report-beiji
+    [Beijing 北京] L244: [^17]: [보고서: 베이징, 선거 앞두고 대만에 허위정보전 수행（Hong Kong Free Press，2021-05-27）](https://hongkongfp
+⚠️  knowledge/ko/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L192: [^7]: [ASPI 더 스트래티지스트: 대만 투표 당시 베이징, AI 아바타 스팸, 가짜 친자 확인서 유포, 가짜 문서 유출 (2024-01-18)](https
+⚠️  knowledge/ko/Technology/_Technology Hub.md
+    [NO_ZH_SOURCE] L0: translatedFrom 指向不存在的 zh 源
+
+❌ 18 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=es
+⚠️  knowledge/es/Culture/blue-white-slippers.md
+    [Beijing 北京] L134: [^6]: [La Universidad Nacional de Ciencia y Tecnología de Kaohsiung ejecuta el proyecto de
+⚠️  knowledge/es/Culture/eslite-bookstore.md
+    [China-mainland 中國大陸] L48: > **Resumen en 30 segundos:** Eslite Bookstore (Eslite Bookstore) es el referente espiritu
+    [China-mainland 中國大陸] L131: 5 | Países y regiones con operaciones globales | Incluye Taiwán, Hong Kong, China continen
+⚠️  knowledge/es/Culture/taiwan-prime-time-drama.md
+    [China-mainland 中國大陸] L44: La evolución de estos programas es un microcosmos de la atmósfera social de Taiwán. A fina
+⚠️  knowledge/es/Culture/taiwan-variety-shows.md
+    [China-mainland 中國大陸] L80: A partir de la década de 2010, el "declive de las variedades de Taiwán" casi se convirtió 
+⚠️  knowledge/es/Culture/taiwanese-childhood-english-names.md
+    [China-mainland 中國大陸] L115: Karen Hess 1983 / Gi-de-bao 1986 / Giraffe 1986 / Sesame Street 1987 | Fin de la ley marci
+    [China-mainland 中國大陸] L121: El estallido de estas cuatro cadenas de inglés infantil en un periodo de tres años coincid
+⚠️  knowledge/es/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/es/Economy/foxconn-precision-industry.md
+    [China-mainland 中國大陸] L107: La respuesta del Consejo de Asuntos de la China Continental (MAC) fue inusual en las notic
+⚠️  knowledge/es/Food/chiayi-turkey-rice.md
+    [China-mainland 中國大陸] L79: Tras la prohibición de los viajes libres para turistas de China continental, la mayoría de
+⚠️  knowledge/es/Food/taiwan-banquet-culture.md
+    [China-mainland 中國大陸] L154: El punto de inflexión ocurrió aproximadamente en 2003 (el tercer año del mandato de Chen S
+    [China-mainland 中國大陸] L279: [^21]: [Después de la pandemia, el sabor de Taiwán que desaparece gradualmente: La cultura
+⚠️  knowledge/es/Food/taiwan-vegetarian-culture.md
+    [China-mainland 中國大陸] L41: Las raíces de la cultura vegetariana de Taiwán se remontan a la tradición budista. El prec
+⚠️  knowledge/es/History/constituent-assembly-taiwan-delegates.md
+    [China-mainland 中國大陸] L100: El jurista Wang Tai-sheng señala que, aunque 17 representantes de la provincia de Taiwán p
+⚠️  knowledge/es/History/great-recall-movement-2024.md
+    [China-mainland 中國大陸] L226: La cuarta página presenta las interpretaciones externas; los análisis internacionales se c
+    [China-mainland 中國大陸] L343: [^44]: [Comisión de Asuntos de China Continental: Beijing interviene descaradamente y públ
+⚠️  knowledge/es/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/es/History/resolution-on-taiwans-future.md
+    [China-mainland 中國大陸 計數不符] L48: 譯文 25 次 > zh 源 2 次（多 23）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/es/History/taipei-first-girls-high-school.md
+    [China-mainland 中國大陸] L50: Mucha gente cree que el "uniforme verde" de Beiyi es por estética o para simbolizar la per
+    [China-mainland 中國大陸] L98: [^5]: [¿Por qué eligió Beiyi el color verde? La razón y la conexión con China continental]
+⚠️  knowledge/es/History/taiwan-migration-ban.md
+    [China-mainland 中國大陸] L43: Durante los inicios de la dinastía Qing, si alguien en el puerto de Xiamen quería ir a Tai
+    [China-mainland 中國大陸] L88: Los roles de los _shui-ke_ y los _ke-tou_ también merecen ser distinguidos. El _ke-tou_ se
+    [China-mainland 中國大陸] L120: El proverbio «Hay un abuelo de Tangshan, pero no hay una abuela de Tangshan» es el resumen
+⚠️  knowledge/es/History/taiwan-north-korea-relations.md
+    [China-mainland 中國大陸] L112: El cambio de paradigma de Corea del Norte hacia la "Teoría de los Dos Estados" demuestra q
+⚠️  knowledge/es/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/es/Lifestyle/tour-bus.md
+    [China-mainland 中國大陸] L93: **19 de julio de 2016**: en la vía de acceso al aeropuerto de la Autopista Nacional 2 en T
+⚠️  knowledge/es/Lifestyle/wang-a-piau-pog-cards.md
+    [China-mainland 中國大陸] L70: Cabe destacar que el wang-a-piao no es exclusivo de Taiwán, sino que también se encuentra 
+⚠️  knowledge/es/Music/chthonic.md
+    [China-mainland 中國大陸] L51: En una entrevista con el _Taipei Times_ en 2003, Freddy Lim ubicó el origen de la banda en
+    [China-mainland 中國大陸] L103: En 2007, tocaron 20 fechas en Ozzfest y en cada una explicaron al público en inglés la sit
+⚠️  knowledge/es/Music/elephant-gymnastics.md
+    [China-mainland 中國大陸] L91: En junio de 2014, lanzaron su primer álbum, 《角度 Angle》[^18]. La postproducción fue a Japón
+⚠️  knowledge/es/People/jimmy-liao.md
+    [China-mainland 中國大陸] L136: Más allá de los teatros, sus ilustraciones han permeado la propia ciudad. En el andén de l
+⚠️  knowledge/es/People/li-mei-shu.md
+    [China-mainland 中國大陸] L73: Tras la muerte de Li Mei-shu, el comité de gestión del Templo Zushi comenzó a adquirir col
+⚠️  knowledge/es/People/lim-giong.md
+    [China-mainland 中國大陸] L22: > **Resumen en 30 segundos:** El 7 de diciembre de 1990, Lim Chih-feng (林志峰), un joven de 
+⚠️  knowledge/es/People/tsai-ing-wen.md
+    [China-mainland 中國大陸] L60: Tras regresar a Taiwán, fue profesora de derecho comercial internacional en la universidad
+⚠️  knowledge/es/People/yoga-lin.md
+    [China-mainland 中國大陸] L55: En 2009, su tema 〈[說謊](https://www.youtube.com/watch?v=ftfJRzW0MPo)〉 del álbum 《感官/世界》, co
+⚠️  knowledge/es/Society/cognitive-warfare-against-taiwan.md
+    [China-mainland 中國大陸] L114: El costo de la narrativa llegó de inmediato. La cuenta de Weibo de Chen Po-yuan fue asedia
+    [China-mainland 中國大陸] L120: La represión siguió el mismo eje. El 14 de octubre de 2024, la Oficina de Asuntos de Taiwá
+⚠️  knowledge/es/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Informe de Axios: Publicación del informe completo de DTL (24-05-2021)](https://ww
+    [Beijing 北京] L244: [^17]: [Beijing libró una guerra de desinformación contra Taiwán antes de las elecciones: 
+⚠️  knowledge/es/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: Mientras Taiwán votaba, Beijing inundó con avatares de IA, fal
+⚠️  knowledge/es/Society/poisoned-potato-cognitive-warfare-taiwan.md
+    [China-mainland 中國大陸] L312: Wang Hung-en escribió una frase en _Thought Tank_ que puede servir como nota al pie de est
+⚠️  knowledge/es/Society/taiwan-fraud-and-anti-fraud.md
+    [China-mainland 中國大陸] L68: En lo que respecta a los números de teléfono, PTS News informó en agosto de 2023 sobre un 
+⚠️  knowledge/es/Society/taiwan-political-landscape-and-electoral-system.md
+    [China-mainland 中國大陸] L51: El panorama político de Taiwán está profundamente marcado por la doble presión de la memor
+    [China-mainland 中國大陸] L55: La división binaria "azul-verde" simplifica excesivamente el espectro de identidad naciona
+⚠️  knowledge/es/Technology/threads-in-taiwan.md
+    [China-mainland 中國大陸] L188: «Voy a _ven_ una vez más» nos recuerda especialmente que los memes no carecen de límites. 
+
+❌ 45 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=fr
+⚠️  knowledge/fr/Culture/taiwanese-identity.md
+    [Beijing 北京] L235: [^11]: [Pékin veut que les Taïwanais s'identifient comme Chinois. Mais comment les Taïwana
+⚠️  knowledge/fr/History/kmt-government-relocation-and-postwar-reconstruction.md
+    [Shanghai 上海] L55: Entre la fin de l'année 1948 et 1950, environ 1,2 million de soldats et de civils rejoigne
+⚠️  knowledge/fr/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/fr/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/fr/People/chen-yi.md
+    [Shanghai 上海 計數不符] L124: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/fr/People/frank-huang-psmc.md
+    [Beijing 北京] L233: Le lundi précédant son décès, il a dîné avec Wang Bishang, vice-ministre en charge des aff
+⚠️  knowledge/fr/People/howhow.md
+    [Beijing 北京] L50: _Howhow lors d’un entretien où il évoque sa création et sa philosophie du placement de pro
+⚠️  knowledge/fr/People/ting-jih-chang.md
+    [Shanghai 上海] L97: Il avait proposé de déplacer les matériaux du chemin de fer Songhu (Shanghai-Suzhou) déman
+⚠️  knowledge/fr/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Rapport Axios : Publication du rapport complet de DTL (2021-05-24)](https://www.ax
+    [Beijing 北京] L244: [^17]: [Pékin a mené une guerre de désinformation contre Taïwan avant les élections : rapp
+⚠️  knowledge/fr/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist : Alors que Taïwan votait, Pékin inonda d'avatars IA, de faux t
+
+❌ 11 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=de
+⚠️  knowledge/de/Art/invisible-nation.md
+    [China-mainland 中國大陸] L122: 2014 | Sonnenblumen-Bewegung | Studenten besetzen 24 Tage lang das Legislative Yuan als Pr
+    [China-mainland 中國大陸] L127: Jeder Knotenpunkt auf dieser Linie ist ein Akt des „Sichtbarmachens des Unsichtbaren“. Am 
+⚠️  knowledge/de/Art/taiwanese-cinema.md
+    [China-mainland 中國大陸 計數不符] L257: 譯文 5 次 > zh 源 2 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/de/Culture/eslite-bookstore.md
+    [China-mainland 中國大陸] L48: > **30-Sekunden-Überblick:** Die Eslite Buchhandlung ist ein geistiges Koordinatensystem d
+    [China-mainland 中國大陸] L131: 5 Länder | Globale Betriebsstandorte | Umfasst Taiwan, Hongkong, China (Festland), Japan u
+⚠️  knowledge/de/Culture/kavalan-people.md
+    [China-mainland 中國大陸] L35: Am 25. Dezember 2002 erklärte die Regierung die Kavalan zum elften indigenen Volk Taiwans.
+⚠️  knowledge/de/Culture/taiwan-prime-time-drama.md
+    [China-mainland 中國大陸] L44: Die Evolutionsgeschichte dieser Serien ist ein Spiegelbild der gesellschaftlichen Atmosphä
+⚠️  knowledge/de/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/de/Culture/taiwanese-tea-culture-and-living-aesthetics.md
+    [Beijing 北京] L108: > **📝 Kuratorennotiz**: Wenn man das Exportvolumenkurve aus einer begutachteten wissenscha
+⚠️  knowledge/de/Economy/buy123-life-market.md
+    [China-mainland 中國大陸] L76: Die offiziellen Dienstleistungsbedingungen beschreiben eine weitere Grenze klar: Die Webse
+    [China-mainland 中國大陸] L114: | Versandgrenzen             | Offizielle Bedingungen weisen darauf hin, dass der Versandb
+⚠️  knowledge/de/Food/chiayi-turkey-rice.md
+    [China-mainland 中國大陸] L77: Nach dem Verbot der Individualreisen für Festlandchinesen schloss Penshui den Großteil sei
+⚠️  knowledge/de/Food/hand-shaken-drink-culture.md
+    [Shanghai 上海] L164: - **Australien**: Shanghai (Sydney) und Melbourne mit starkem asiatischem Einfluss.
+⚠️  knowledge/de/Food/ma-wai-soup.md
+    [China-mainland 中國大陸] L84: Aber er erinnert uns an eine Sache: Es gab einmal eine Insel, die durch Anbau von Hanf, En
+⚠️  knowledge/de/Food/stinky-tofu.md
+    [Beijing 北京] L36: Die Geburt des Stinktofus wird als eine gescheiterte Erlösung erzählt. Während der Kangxi-
+⚠️  knowledge/de/Geography/ankeng-light-rail.md
+    [China-mainland 中國大陸] L94: Die vor der Inbetriebnahme geschätzte „bis zu 20 Minuten sparen“ klingt attraktiv, aber si
+    [China-mainland 中國大陸] L148: [^2]: [Zentralen Nachrichten: Ankeng-Linie beginnt den Betrieb, Verkehr in die Stadt des c
+⚠️  knowledge/de/Geography/beitou-hot-spring-street.md
+    [China-mainland 中國大陸] L168: Am 22. Dezember 1967 berichtete das US-Magazin TIME unter dem Titel „**Beitou, Land der Zä
+    [China-mainland 中國大陸] L182: Der politische Hintergrund dieser Entscheidung: 1971 zog sich die Republik China aus den V
+⚠️  knowledge/de/Geography/gueishan-island.md
+    [China-mainland 中國大陸 計數不符] L58: 譯文 6 次 > zh 源 2 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/de/Geography/jinguashi.md
+    [China-mainland 中國大陸] L110: Und Jack Edwards hatte noch ein Ende seiner Geschichte. Nach dem Krieg trat er in die Krie
+⚠️  knowledge/de/Geography/taitung-county.md
+    [China-mainland 中國大陸] L145: Im Kontext des Festlandes Taiwan umfasst diese Zeitspanne: den Paifang-Krieg (823), den Au
+⚠️  knowledge/de/History/chiang-state-funerals.md
+    [China-mainland 中國大陸] L50: Mit dem Unterhaltungsverbot schlossen Kinos, Sängerhallen und die dafür zugelassenen Tanzs
+⚠️  knowledge/de/History/lamey-island-incident.md
+    [China-mainland 中國大陸] L57: ## Die Menschen auf der Insel Tugin: Fischfang, Schweinezucht und Misstrauen gegenüber dem
+    [China-mainland 中國大陸] L84: Im Mai 1633 beschlossen Brouwer und Putmans eine militärische Vergeltung gegen die Lamey-I
+    [China-mainland 中國大陸] L86: Das Scheitern des ersten Feldzugs lehrte die Kompanie zwei Dinge: Erstens waren die Höhlen
+⚠️  knowledge/de/History/lohan-jiao.md
+    [China-mainland 中國大陸] L106: Ledigsein war oft keine Wahl, sondern das Ergebnis des Marktes. Der Mangel an Frauen trieb
+⚠️  knowledge/de/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/de/History/national-human-rights-museum.md
+    [China-mainland 中國大陸] L56: Vor 67 Jahren am selben Tag (17. Mai 1951) betraten er und fast tausend politische Häftlin
+⚠️  knowledge/de/History/taiwan-migration-ban.md
+    [China-mainland 中國大陸] L43: In der frühen Qing-Zeit musste eine Person aus dem Hafen von Xiamen, die nach Taiwan wollt
+    [China-mainland 中國大陸] L58: 1683 eroberte Shi Lang (施琅) die Penghu-Inseln, Zheng Kejiung ergab sich, und die Qing-Regi
+    [China-mainland 中國大陸] L88: Auch die Rollen der _Shuike_ (Wasserboten) und der Vermittler verdienen eine Unterscheidun
+    [China-mainland 中國大陸] L108: Der Lin Shuangwen-Aufstand von 1786 war einer der größten Unruhen in der Qing-Zeit auf Tai
+    [China-mainland 中國大陸] L110: Von Lan Dingyuan bis Fu Kang'an wurden die Argumente der Befürworter immer einheitlicher: 
+    [China-mainland 中國大陸] L120: Das Sprichwort „Es gibt einen Tangshan-Großvater, aber keine Tangshan-Großmutter“ ist die 
+⚠️  knowledge/de/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/de/History/zheng-keshuang.md
+    [China-mainland 中國大陸] L79: Die Finanzen von Dongning in seinen letzten Jahren stützten sich auf den Seehandel und die
+    [China-mainland 中國大陸] L127: Die taiwanesische Gesellschaft nach der Kapitulation erlebte eher einen Wechsel der Herrsc
+⚠️  knowledge/de/Lifestyle/tour-bus.md
+    [China-mainland 中國大陸] L40: 1945 war die Wiedergutmachung eine Phase des Chaos: Die japanischen Aktiengesellschaften w
+⚠️  knowledge/de/Lifestyle/wang-a-piau-pog-cards.md
+    [China-mainland 中國大陸] L65: Es ist erwähnenswert, dass A-Ziao-Biao auch in der Region des Großen China (einschließlich
+⚠️  knowledge/de/Music/taiwan-hip-hop-and-rap.md
+    [China-mainland 中國大陸] L207: Man muss ehrlich sein: Die Wahrheit und der Umfang dieser Blacklist sind unterschiedlich v
+⚠️  knowledge/de/Nature/tawny-fish-owl.md
+    [China-mainland 中國大陸] L51: Die Geschichte des Fischkauzes in der Vogelkunde Taiwans ist später als gedacht. Erst im J
+⚠️  knowledge/de/People/bernard-tseng.md
+    [China-mainland 中國大陸] L105: Doch diese Jahre bei Satire Entertainment waren nicht ruhig. Am 20. Januar 2024 lud „He Lo
+    [China-mainland 中國大陸] L219: [^42]: [Wang Zhi-an-Vorfall in der Show ‚He Long Ye Ye Show‘ – The Reporter](https://thein
+⚠️  knowledge/de/People/chen-yi.md
+    [Shanghai 上海 計數不符] L123: 譯文 5 次 > zh 源 1 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/de/People/cheng-chou-yu-poet.md
+    [Beijing 北京] L75: Zheng Chouyu stammt aus Ninghe, Hebei, geboren am 4. Dezember 1933 in Jinan, Shandong. Sei
+    [Beijing 北京] L153: - „Sandalen und Schlauchboot“ (1949, selbst finanziert, Beijing)
+    [China-mainland 中國大陸 計數不符] L43: 譯文 10 次 > zh 源 6 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/de/People/chi-po-lin.md
+    [China-mainland 中國大陸] L118: Am 8. Juni 2017 hielt Chi Po-lin die Auftaktpressekonferenz zu „Beyond Beauty – Taiwan Fro
+⚠️  knowledge/de/People/hebe-tien-singer.md
+    [China-mainland 中國大陸] L252: [^25]: [Hebe Tien soll einst 100 Mio. gefordert haben und ging trotzdem nicht — SETN Sanli
+⚠️  knowledge/de/People/hsu-mei-hua-financial-commentator.md
+    [China-mainland 中國大陸] L46: Das Ergebnis der Schlacht: Alle drei Fälle scheiterten. ChipMOS beendete die Transaktion A
+    [China-mainland 中國大陸] L135: [^3]: [Ziguang-Einstiegsfall und Legislativ-Yuan-parteiübergreifender Beschluss - CNA](htt
+    [China-mainland 中國大陸] L139: [^5]: [Sigurd-Fall vom Investitionsprüfungsausschuss technisch zurückgewiesen - Liberty Ti
+⚠️  knowledge/de/People/hung-hsing-fu.md
+    [China-mainland 中國大陸] L127: Doch das Schicksal spielte einen grausamen Scherz mit diesem begabten jungen Schriftstelle
+⚠️  knowledge/de/People/jj-lin-singaporean-mandopop-king.md
+    [China-mainland 中國大陸] L46: 2004 brachte JJ Lin sein zweites Album „Der zweite Himmel“ heraus, von dem etwa 1,8 Millio
+⚠️  knowledge/de/People/liao-hung-chi-ocean-writer.md
+    [China-mainland 中國大陸] L37: Liao Hongjis literarischer Weg begann mit der Flucht vor dem System des Festlands. Nach se
+⚠️  knowledge/de/People/qiu-fengjia.md
+    [China-mainland 中國大陸] L81: Die militärische Lage kollabierte schnell. Am 29. Mai landeten japanische Truppen in Aodi,
+    [China-mainland 中國大陸] L113: Der Zeitpunkt seines Weggangs ist der Ausgangspunkt der Kritik. Er unterschrieb das Memori
+    [China-mainland 中國大陸] L119: Auch die Zahl derer, die nach Festlandchina flohen, muss im Kontext betrachtet werden. For
+    [China-mainland 中國大陸] L124: Man sollte Qiu Fengjia auf drei Ebenen betrachten: bestätigte Fakten (Jinshi, Kommandeur d
+    [China-mainland 中國大陸] L181: [^11]: [Studien zur Geschichte der Überseeaktivitäten der Taiwaner in der japanischen Kolo
+⚠️  knowledge/de/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L96: 譯文 7 次 > zh 源 2 次（多 5）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/de/People/shen-pao-chen.md
+    [China-mainland 中國大陸] L124: Ohne Siedler würden „geöffnete Berge“ wieder von Wildwuchs verstopft; doch um Siedler anzu
+⚠️  knowledge/de/People/zheng-yong-xi.md
+    [Beijing 北京 計數不符] L41: 譯文 15 次 > zh 源 11 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/de/People/zhuge-liang-showman.md
+    [China-mainland 中國大陸] L57: Mitte der 1990er-Jahre musste Zhu wegen Spielschulden vorübergehend das Showbusiness verla
+⚠️  knowledge/de/Politics/central-government-general-budget.md
+    [China-mainland 中國大陸] L92: Die Kürzungsquote für das Geschäftsjahr 114 betrug 6,6 %, deutlich höher als in früheren J
+⚠️  knowledge/de/Society/chinese-taipei.md
+    [China-mainland 中國大陸] L145: Für Taiwan sind „Chinesisch Taipeh“ und „China Taipeh“ zwar nur ein Wort Unterschied, doch
+⚠️  knowledge/de/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Axios berichtet: Veröffentlichung des vollständigen DTL-Berichts (24.05.2021)](htt
+    [Beijing 北京] L244: [^17]: [Beijing führte im Vorfeld der Wahlen Desinformationskrieg gegen Taiwan: Bericht (H
+⚠️  knowledge/de/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: Während Taiwan wählte, flutete Peking das Netz mit KI-Avataren
+⚠️  knowledge/de/Society/kuma-academy-civil-defense-school.md
+    [China-mainland 中國大陸] L139: Auf der Seite des chinesischen Festlands ist es eine klare Eskalationskette. Am 14. Oktobe
+    [China-mainland 中國大陸] L146: 2024 | Das taiwanische Büro des chinesischen Festlands listet die Schwarzbär-Akademie als 
+    [China-mainland 中國大陸] L266: [^27]: [One-Penny News Net: Schwarze Bär Akademie reagiert auf Kontroverse um Notfallpaket
+⚠️  knowledge/de/Society/poisoned-potato-cognitive-warfare-taiwan.md
+    [China-mainland 中國大陸] L32: > **30-Sekunden-Überblick:** Am 29. April 2026 verwendete Chen Bin-hua, Sprecher des Taiwa
+    [China-mainland 中國大陸] L42: Zunächst muss klargestellt werden: „投名狀“ ist keineswegs ein Exklusivbegriff der KPCh. Sein
+    [China-mainland 中國大陸] L44: Wenige Stunden später antwortete Taipeh. Auch die Formulierung des Sprechers des Festlanda
+    [China-mainland 中國大陸] L201: Das sind keine Probleme, die automatisch verschwinden, nur weil das Festlandchina sie anpr
+    [China-mainland 中國大陸] L332: [^1]: [Liberty Times: Chinas Taiwan-Büro behauptet, „giftige Kartoffeln“ kämen auf taiwane
+    [China-mainland 中國大陸] L336: [^3]: [SETN: Festlandausschuss reagiert auf „giftige Kartoffeln“ des Taiwan-Büros](https:/
+⚠️  knowledge/de/Society/remote-area-schools-education-act.md
+    [China-mainland 中國大陸] L128: Was steckt hinter diesen Bestimmungen? In einigen Dörfern in Haidian, Taitung, braucht der
+⚠️  knowledge/de/Society/taiwan-regenerative-medicine-laws.md
+    [Beijing 北京] L145: ⚠️ **Kontroverse:** Die Wahl von Hochduan war im Grunde eine technische Realität. Taiwan v
+    [Beijing 北京] L332: [^20]: [〈Das Gesundheitsministerium und Beijing Genomics gründen 2021 eine mRNA-Impfstoffe
+⚠️  knowledge/de/Society/volunteer-firefighters-taiwan.md
+    [China-mainland 中國大陸] L61: Auch der Beitritt ist an Bedingungen geknüpft. Neue Mitglieder müssen mindestens 18 Jahre 
+⚠️  knowledge/de/Technology/digital-id-and-digital-government.md
+    [China-mainland 中國大陸] L69: „Die größte Herausforderung ist die Frage der digitalen Spuren. Physische Dokumente hinter
+⚠️  knowledge/de/Technology/facebook-in-taiwan.md
+    [China-mainland 中國大陸] L55: Im Jahr 2016 löste ein Vorfall um die Nationalflagge der Künstlerin Chou Tzu-yu dazu aus, 
+    [China-mainland 中國大陸] L112: [^11]: [Kaufen Kräfte von der Gegenseite taiwanesische Fanpages? Bureau of Investigation: 
+⚠️  knowledge/de/Technology/submarine-cables-taiwan-lifeline.md
+    [China-mainland 中國大陸] L116: Damals war Trump noch nicht im Amt. Seekabel zwischen dem chinesischen Festland und Hongko
+⚠️  knowledge/de/Technology/tasa-taiwan-space-agency.md
+    [China-mainland 中國大陸] L179: Außerhalb des Himmels verbirgt sich Taiwans Anfälligkeit auch unter Wasser. Im Februar 202
+⚠️  knowledge/de/Technology/threads-in-taiwan.md
+    [China-mainland 中國大陸] L595: [^35]: [Urban Studies: Was bedeutet der Meme „Ich ven es noch einmal“?](https://city.gvm.c
+
+❌ 91 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=vi
+⚠️  knowledge/vi/Art/ximen-red-house.md
+    [Shanghai 上海] L28: > **Tóm tắt 30 giây:** Năm 1908, Nhà Đỏ West Gate ban đầu không phải là nhà hát hay điểm đ
+    [Shanghai 上海] L30: Năm 1908, Tây phố chưa trở thành tên gọi hiện nay của những ánh đèn neon, rạp chiếu phim v
+    [Shanghai 上海] L50: Sự chuyển đổi này không chỉ là "một tòa nhà cũ thay đổi chức năng". Nó cũng phản ánh sự th
+    [Shanghai 上海] L58: Năm 2002, Quỹ Văn hóa Di động Đài Loan bắt đầu tái hiện lịch sử của nhà hát Nhà Đỏ West Ga
+    [Shanghai 上海] L62: Trang du lịch Thượng Hải từng ghi nhận rằng một bên của nhà thập giác của Nhà Đ West Gate 
+    [Shanghai 上海] L72: Loại giá trị thứ nhất là giá trị của tài sản văn hóa. Trang mạng Tài sản Văn hóa Quốc gia 
+⚠️  knowledge/vi/Culture/bamboo-hat-craft.md
+    [Beijing 北京] L46: ## Từ trường học truyền thống Bắc Kinh đến bản ghi hình tài liệu Hồng Kông: Thêm vài thợ r
+    [Beijing 北京] L50: **Vào cuối năm 1937, tỉnh Quảng Ngoài (Nanhô) đặt lập “Trường học truyền thống nguyên liệu
+    [Beijing 北京] L56: Đặt các tên này lên nhau: Lê Hồng Sơn (sinh 1926/Bắc Kinh), Trần Liên Thân (sinh 1928/Hạ L
+    [Beijing 北京] L84: - **Nanhô/Bắc Kinh | Xưởng dệt tre của Lê Hồng Sơn**: Con trai của Lê Hồng Sơn, Lê Kiên Th
+    [Beijing 北京] L85: - **Hồi Hước | Làng tre bảo tồn**: Các thanh niên của người Tiểu nguyên tộc Hoa thành lập 
+    [Beijing 北京] L179: [^26]: [Hiệp hội tre Đài Loan: Lê Hồng Sơn](https://www.taiwan-bamboo.org/tw/partner/huang
+⚠️  knowledge/vi/Culture/blue-white-slippers.md
+    [Shanghai 上海] L42: Không thể đơn giản hóa câu chuyện nguồn gốc thành "quân đội phát minh, dân sự sao chép". N
+⚠️  knowledge/vi/Culture/culinary-class-wars-in-taiwan.md
+    [Beijing 北京] L82: Tình hình rõ ràng hơn trong năm 2025. Từ tháng 5, "Thập Tứ" **tắt ba cửa hàng đô thị Bắc K
+    [Beijing 北京] L181: [^23]: [NOWnews — Thập Tứ đóng cửa các cửa hàng](https://www.nownews.com/news/6761030) — T
+⚠️  knowledge/vi/Culture/divine-pig-festival.md
+    [Beijing 北京] L48: Sự phát triển mạnh mẽ của cuộc thi lợn dâng lên Người Anh Hùng liên quan đến chính sách nu
+    [Beijing 北京] L122: [^3]: [Nông Dân Hội — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%BE%B2%E6%9C%83) — Ghi 
+⚠️  knowledge/vi/Culture/eslite-bookstore.md
+    [Shanghai 上海] L52: Sự ra đời của Eslite không phải là một kế hoạch kinh doanh tinh vi, mà là một sự tự suy ng
+    [Shanghai 上海] L95: Lịch sử phát triển của Eslite cũng là lịch sử thay đổi cảnh quan đô thị của Thượng Hải. Ng
+    [Shanghai 上海] L139: Thái Mãn Kiệt từng nói, đối thủ cạnh tranh của Eslite trong tương lai không phải là các cử
+    [Shanghai 上海] L143: Thành công của Eslite không chỉ giới hạn ở trong nước, mà còn trở thành phương tiện quan t
+    [Shanghai 上海] L145: Tại Thượng Hải, Eslite định vị là "bảo tàng đời sống thẩm mỹ cho việc khám phá nhân văn và
+    [Shanghai 上海] L175: 40+ | Tổng số địa điểm toàn cầu | Từ Thượng Hải mở rộng đến các thành phố lớn châu Á, trở 
+⚠️  knowledge/vi/Culture/taiwan-prime-time-drama.md
+    [China-mainland 中國大陸] L44: Lịch sử tiến hóa của phim giờ vàng cũng là hình ảnh thu nhỏ của bầu không khí xã hội Đài L
+⚠️  knowledge/vi/Culture/taiwan-variety-shows.md
+    [China-mainland 中國大陸] L80: Từ những năm 2010, "sự suy giảm của nghệ thuật truyền hình Đài Loan" gần như trở thành một
+⚠️  knowledge/vi/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Bắc Kinh muốn người Đài Loan tự nhận là người Trung Quốc. Nhưng người Đài Loan thự
+⚠️  knowledge/vi/Economy/mercuries-group.md
+    [Beijing 北京] L130: Tính tới cuối tháng 9 năm 2025, toàn bộ các cửa hàng Ba Thương Siêu thị ở Đài Loan đã đạt 
+    [Beijing 北京] L196: [^9]: [Trang web chính thức Ba Thương Siêu thị Tin tức: Chương trình chia lợi nhuận 2025 t
+⚠️  knowledge/vi/Food/taiwan-bread-and-baking.md
+    [Shanghai 上海 計數不符] L35: 譯文 6 次 > zh 源 2 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/Food/taiwan-rice-cuisine-culture.md
+    [Beijing 北京] L143: Ở một khu chợ đêm ở Bắc Kinh, một bà già 70 tuổi vẫn đang đóng gói và nấu bánh mì Hakka ng
+    [Shanghai 上海] L129: **Chiến lược thương hiệu hóa** cũng là con đường thoát khỏi khủng hoảng. Những thương hiệu
+    [Shanghai 上海] L163: - [Tiêu thụ gạo của người dân đạt mức thấp nhất lịch sử, thói quen ăn ngoài là nguyên nhân
+⚠️  knowledge/vi/Food/taiwanese-noodle-culture.md
+    [Shanghai 上海] L59: Trong khi đó, mỳ ẩm thực sau chiến tranh của khu tập trung tị nạn, chứng kiến một bưỗc chu
+    [Shanghai 上海] L71: Khu phố Thanh Khuê, Nam Đại Học ở Bắc Đài Loan, từng là trung tâm của mỳ ẩm thực khu tập t
+⚠️  knowledge/vi/Geography/bangka.md
+    [Beijing 北京] L144: ![Miếu Thanh Sơn Bangka, mỗi năm rằm tháng 10 ngày 20-22 "Bangka đại bái bái" lạn phòng cũ
+    [Beijing 北京] L157: Phạm vi khu phố cổ Bạ Bì Liêu: "**Bắc sát Trường tiểu học Lão Tùng, Đông tới phố Khôn Minh
+    [Beijing 北京] L165: Miếu Long Sơn bên cạnh có một hẻm ngắn không thể ngắn hơn, gọi **Hẻm Cỏ Xanh**, địa chỉ là
+    [Beijing 北京] L169: Một bên sân miếu khác là Miếu Thanh Sơn xây năm 1856 (Thanh Tàn Phong 6)[^29], một trong b
+    [Beijing 北京] L206: Ngày, công viên tụ tập những người nhàn đạo, chơi cờ, vận động giãn cơ của những cụ lâu ni
+    [Beijing 北京] L305: [^24]: [Vạn Hóa Phòng Trà Văn Hóa Phố Cổ (Phố Tây Viên) - Trang Web Du Lịch Đài Bắc](https
+⚠️  knowledge/vi/Geography/jinguashi.md
+    [Beijing 北京] L152: **Sự việc thứ nhất là Âm Dương Hải.** Du khách đứng trên quanh quan nhìn xuống sẽ thấy mặt
+    [Beijing 北京] L254: [^ltn-yinyang]: [Tự Do Thời Báo：Âm Dương Hải Là Hiện Tượng Tự Nhiên Chứ Không Phải Ô Nhiễm
+⚠️  knowledge/vi/Geography/kinmen-county.md
+    [Shanghai 上海] L44: > **30 giây tóm tắt:** Kim Môn cách bờ biển Hạ Môn chỉ khoảng 1.8 km, cách Bắc Đài 358 km 
+    [Shanghai 上海] L76: > **📝 Ghi chú biên tập viên:** Vào buổi lễ kỷ niệm 75 năm của Trận Cổ Ninh Đầu vào năm 202
+⚠️  knowledge/vi/Geography/miaoli-county.md
+    [Beijing 北京] L289: [^27]: [Khủng hoảng tài chính của huyện Miêu Lật năm 2015 — Wikipedia](https://zh.wikipedi
+⚠️  knowledge/vi/Geography/taiwan-coastal-landforms-and-seascapes.md
+    [Beijing 北京] L35: 15 năm trước, chu vi cổ của bà ấy còn 143 cm. Mỗi năm giảm 1-2 cm, theo tốc độ này, nữ hoà
+    [Beijing 北京] L120: 2. [Kỹ thuật gia cố cát đá giống như tự nhiên của Đại học Bắc Kinh — Liên hợp tin tức (202
+⚠️  knowledge/vi/Geography/taiwan-hot-springs-landscape.md
+    [Beijing 北京] L184: - [Tại sao Bắc Kinh lại có Bắc Đầu "mới"?](https://storystudio.tw/article/gushi/xinbeitou/
+⚠️  knowledge/vi/Geography/yunlin-county.md
+    [China-mainland 中國大陸] L46: > **Tóm tắt 30 giây:** Năm 1694, thời Khang Hi thứ 33 triều Thanh, tu sĩ Thụ Bích từ Miêu 
+    [China-mainland 中國大陸] L79: Thời Khang Hi thứ 33 triều Thanh, năm 1694 dương lịch, tu sĩ Thụ Bích Thiền sư từ Miêu Châ
+    [China-mainland 中國大陸] L260: [^1]: [Miếu Triêu Thiên Bắc Cảng — Wikipedia](https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B
+⚠️  knowledge/vi/History/alishan-empire-forest-and-uongu-yatauyungana.md
+    [Beijing 北京] L52: Ông không chỉ là nhà nhạc. Ông đã viết các bài ca như "Bài ca của người săn", "Cô gái phụ 
+    [Beijing 北京] L58: Ngày 10 tháng 9 năm 1952, Bộ an ninh lệnh quân sát nhập "họp hội bảo vệ nông thôn" nhằm mụ
+    [Beijing 北京] L64: Vào lúc 14h30 ngày 17 tháng 4 năm 1954, sáu người này bị quân đội Bắc Kinh buộc tới nhà tù
+⚠️  knowledge/vi/History/great-recall-movement-2024.md
+    [China-mainland 中國大陸] L226: Trang thứ tư là cách nhìn nhận từ bên ngoài, các phân tích quốc tế đa phần tập trung vào "
+    [China-mainland 中國大陸] L341: [^43]: [Văn phòng Đài Loan tại Trung Quốc Đại lục cho rằng đợt bãi miễn lớn đang tạo ra nỗ
+⚠️  knowledge/vi/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/vi/History/national-human-rights-museum.md
+    [Beijing 北京] L58: Trong trại giam, ông chứng kiến những người bạn bị bắn tử hình. Ngày 9 tháng 9 năm 1960 hế
+⚠️  knowledge/vi/History/port-of-taichung.md
+    [Shanghai 上海] L49: Vào những năm 1930, Chính quyền Toàn quyền Đế quốc Nhật Bản từng đưa Wufan vào kế hoạch "C
+⚠️  knowledge/vi/History/taiwan-military-dependents-villages-history.md
+    [Beijing 北京] L64: Thị trấn Trung thành mới thường bị nói là "khu cộng đồng quân sự đầu tiên do Chính phủ Quố
+    [Beijing 北京] L110: Mì bò là ví dụ điển hình. Sau khi Chính phủ Quốc Dân nhập khẩu, mì bò kiểu Sichuan bén rễ 
+    [Shanghai 上海] L38: Mùa thu năm 1954, ở miền trung của Thượng Hải và Trung Lương, Bộ Quốc phòng xây dựng khoản
+⚠️  knowledge/vi/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/vi/Lifestyle/bowling.md
+    [Beijing 北京] L71: [^1]: [Thời kỳ hoàng kim của bóng bảy trượt Đài Loan trở thành nỗi nhớ của thời đại: Quan 
+⚠️  knowledge/vi/Lifestyle/taiwan-healthcare-and-national-health-insurance.md
+    [Beijing 北京] L149: Đường cong già hóa dân số đang làm trầm trọng thêm vấn đề này. Độ tuổi trung bình của điều
+⚠️  knowledge/vi/Music/elephant-gymnastics.md
+    [Beijing 北京] L81: Ba người sau cùng đều lên Bắc Kinh học đại học. Tĩnh học trường Thương mại Đông Đông (học 
+    [Shanghai 上海] L101: Năm 2014 cũng là thời điểm họ hợp tác với Lin Hữ Kiệt (林宥嘉). Họ là khách mời đặc biệt tron
+    [Shanghai 上海] L219: So sánh với khoảng thời gian hai người chơi nhỏ bị mẹ đưa vào lớp đào nhạc cổ điển, tuổi t
+    [Shanghai 上海] L355: [^48]: [Đại Tượng Cơ Tác: Thực tế hơn giấc mơ Thông tin ra mắt (in89 siêu cung chiếu)](htt
+⚠️  knowledge/vi/Music/golden-melodies-legacy-taiwan-pop-music.md
+    [Beijing 北京 計數不符] L165: 譯文 6 次 > zh 源 3 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/Music/megaport-festival.md
+    [Beijing 北京] L55: Điểm khởi đầu của Megaport Festival có liên hệ rõ ràng với Yêtai Open Singing ở Bắc Kinh.
+    [Beijing 北京] L57: Trang ABOUT chính thức định vị Megaport là lễ hội âm nhạc được thành lập bởi đội ngũ chủ t
+    [Beijing 北京] L91: Tính công cộng này cũng mang lại tranh cãi. Năm 2019, trong phiên chất vấn của Hội đồng Th
+⚠️  knowledge/vi/Music/sodagreen.md
+    [Beijing 北京 計數不符] L36: 譯文 11 次 > zh 源 7 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/Music/sunset-rollercoaster.md
+    [Beijing 北京] L60: Năm 2009, Quốc Quốc cùng với Kevin Lee (Lý Bá Hào, lúc đó vẫn là sinh viên Trường Đại học 
+⚠️  knowledge/vi/Nature/meiyu-stagnant-front.md
+    [Beijing 北京] L133: [^14]: [Hồ Tây Bắc Kinh đổ đầy mưa lớn, lượng mưa tích lũy Sanxi đạt 600 milimet](https://
+    [Beijing 北京] L135: [^15]: [Cơn mưa lớn xuất hiện tại Bắc Kinh, 1 người chết và 1 người mất tích](https://www.
+⚠️  knowledge/vi/Nature/trail-culture-and-civic-stewardship.md
+    [Shanghai 上海] L52: Nền tảng của phong trào này là các cuộc khảo sát mặt bằng. Từ năm 2012, gần 60 tình nguyện
+    [Shanghai 上海] L54: Mười năm sau đó, Hội đồng bằng lối đi bộ ngàn dặm sử dụng cùng phương pháp để đi lại lại n
+    [Shanghai 上海] L176: [^9]: [Kết quả kiểm tra lại sau mười năm của khảo sát bề mặt đường ven đô thị Bắc Đài năm 
+    [Shanghai 上海] L178: [^10]: [Khảo sát bề mặt 1.0 - Mạng lưới Bảo vệ Con đường Đài Loan](https://itrail.tw/about
+⚠️  knowledge/vi/People/a-han.md
+    [Beijing 北京] L42: Người đó tên là Tăng Văn Hàn, sinh năm 1994 tại Hoa Liên, tốt nghiệp lớp mỹ thuật Trường H
+    [Beijing 北京] L48: Ạ-Hàn không phải học hỏi từ ngành sân khấu chuyên nghiệp. Anh học tại Khoa Hoạt hình Đại h
+    [Beijing 北京] L60: Sau đó, Ạ-Hàn được phỏng vấn nói rằng, ban đầu anh muốn từ chối lời mời này, nhưng vì đối 
+    [Beijing 北京] L106: [^1]: [Ạ-Hàn — Wikipedia](https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BF%B0) — Tên thật là 
+⚠️  knowledge/vi/People/audrey-tang.md
+    [Beijing 北京] L248: > ✦ "Bí thư Đảng ủy rất thành thạo về kiến trúc thông tin, chúng tôi đưa ra bất kỳ yêu cầu
+⚠️  knowledge/vi/People/charles-le-gendre.md
+    [Beijing 北京] L58: Tháng 9 năm 1867, Li Xian De cùng phiên dịch Bắc Kinh (William A. Pickering) và người hùng
+    [Beijing 北京] L142: [^6]: [Formosa Expedition, Wikipedia](https://en.wikipedia.org/wiki/Formosa_Expedition) — 
+⚠️  knowledge/vi/People/che-yu-wu.md
+    [Beijing 北京] L401: 2015 từ năm, anh bắt đầu dùng tên "Monoame" nhận dự án. Dự án đầu tiên là trang mạng chọn 
+⚠️  knowledge/vi/People/cheng-li-wun.md
+    [China-mainland 中國大陸 計數不符] L105: 譯文 8 次 > zh 源 1 次（多 7）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/People/crowd-lu-indie-folk-treasure.md
+    [Beijing 北京] L116: Tháng 3 năm 2026, Lư Quang Châu đã công bố vòng tour toàn quốc và thế giới (Vancouver, Los
+⚠️  knowledge/vi/People/dwagie.md
+    [Beijing 北京] L50: Anh kể lại trong phỏng vấn cho Central News Agency rằng từ sớm, anh tiếp xúc với các tác p
+    [Beijing 北京] L75: Sau album "Đáy Lạ Hoa", Đại Tứ không chỉ đi về phía thị trường giải trí ở Bắc Kinh. Anh tr
+⚠️  knowledge/vi/People/frank-huang-psmc.md
+    [Beijing 北京] L381: [^58]: [Tin tức phát sóng ba: Hoàn cảnh Phó bộ trưởng Y tế Wang Bi Sheng Frank Huang tưởng
+⚠️  knowledge/vi/People/fujui-wang.md
+    [Beijing 北京] L37: > **Tổng quan 30 giây:** Vương Phước Thuỵ (1969–) là một trong những kẻ tiên phong của âm 
+    [Beijing 北京] L88: Tiếp theo năm 2003, 2005, 2006, Thử Nghiệm Địa Phương lên kế hoạch "Âm Thanh Nghệ Thuật Tr
+    [Beijing 北京] L94: Khoảng năm 2005, ba nghệ sĩ Vương Trung Khôn, Yao Zhonghán, Trương Vĩnh Đạt nhập học theo 
+    [Beijing 北京] L105: > "Năm 2002, kể từ Diễn Đàn Nghệ Thuật Điện Tử Quốc Tế Đài Loan, các sự kiện âm thanh nghệ
+    [Beijing 北京] L155: - [Vương Liên Thắng](/vi/art/wang-lien-cheng-artist) — Nghệ sĩ âm thanh và truyền thông mớ
+    [Beijing 北京] L177: [^4]: [Vương Phước Thuỵ Trang Cá Nhân, Bộ Phận Tân Truyền Thông Đại học Nghệ Thuật Bắc Kin
+⚠️  knowledge/vi/People/hatta-yoichi.md
+    [China-mainland 中國大陸] L71: Sự kiện tượng đồng Hatta Yoichi bị phá hoại vào năm 2017 đã đẩy tính phức tạp của lịch sử 
+⚠️  knowledge/vi/People/hsu-shu-ching-olympic-weightlifting-champion.md
+    [Shanghai 上海] L93: [^2]: [Thượng Hải Tân Hoa: Hứa Thục Tĩnh giành huy chương vàng Olympic London 2012 (xác nh
+    [Shanghai 上海] L95: [^3]: [Thượng Hải Tân Hoa: Kết quả Olympic Rio của Hứa Thục Tĩnh](https://www.cna.com.tw/n
+⚠️  knowledge/vi/People/huang-chun-ming-taiwanese-literary-master.md
+    [Beijing 北京] L38: Sau khi tốt nghiệp ngành Nghệ thuật tại Trường Giáo học Bắc Kinh (nay là Đại học Giáo dục 
+⚠️  knowledge/vi/People/huang-guang-xiong-educator.md
+    [Beijing 北京] L38: Sự nghiệp học thuật của Huang Kuang-hsiung có thể được hiểu qua một đường đường đất: từ Đạ
+⚠️  knowledge/vi/People/lee-yang-badminton.md
+    [Beijing 北京] L148: ## Sinh viên khoa Quản trị kinh doanh năm 21 của Đại học Thương mại Bắc Kinh
+    [Beijing 北京] L150: Rất ít người biết rằng Lý Dương (Lee Yang) là một trong số ít vận động viên trong đội tuyể
+    [Beijing 北京] L154: Lịch trình của bốn năm đó luôn bị ép chặt mỗi ngày: 7 giờ sáng ăn sáng, từ 8 giờ rưỡi đến 
+⚠️  knowledge/vi/People/lin-hsien-tang.md
+    [Shanghai 上海] L68: Năm 1934, lần thứ năm mươi năm nộp đơn tiếp tục thất bại. Nhà hát Văn hóa Đài Loan ghi nhậ
+    [Shanghai 上海] L104: Tài liệu do Tổng thống phủ sắp xếp ghi nhận, ông từng tổ chức gây quỹ thành lập Trường Tru
+⚠️  knowledge/vi/People/liu-mingchuan.md
+    [Shanghai 上海] L83: [^7]: [https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447
+⚠️  knowledge/vi/People/ma-ying-jeou-cross-strait-reconciliation-leader.md
+    [Beijing 北京 計數不符] L46: 譯文 14 次 > zh 源 10 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/People/qiu-fengjia.md
+    [China-mainland 中國大陸] L81: Thế trận sụp đổ rất nhanh. Ngày 29 tháng 5, quân Nhật đổ bộ tại Áo Để, đầu tháng 6 chiếm đ
+⚠️  knowledge/vi/People/rainie-yang.md
+    [Shanghai 上海 計數不符] L38: 譯文 9 次 > zh 源 3 次（多 6）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L104: 譯文 5 次 > zh 源 2 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/People/san-mao.md
+    [Shanghai 上海 計數不符] L35: 譯文 5 次 > zh 源 1 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/vi/People/su-beng.md
+    [Beijing 北京] L62: Sau khi hoàn thành chương trình tại Waseda năm 1942, qua sự giới thiệu của bạn học, ông đã
+⚠️  knowledge/vi/People/tai-yu-wu.md
+    [Shanghai 上海] L85: [^4]: [Lý Chính Đạo — Tiển lưu trữ chính thức của Nobel](https://www.nobelprize.org/prizes
+⚠️  knowledge/vi/People/tsai-eng-meng.md
+    [Beijing 北京] L152: [^4]: [Tự do Thời báo: Thái Diễn Minh không hài lòng bị chỉ mua truyền thông để lấy lòng B
+⚠️  knowledge/vi/People/tu-pan-fangke.md
+    [Beijing 北京] L51: Đây không phải là tuổi thơ hai ngôn ngữ lãng mạn. Các tiểu sử bằng tiếng Trung và tiếng An
+⚠️  knowledge/vi/Politics/2026-local-elections-taiwan.md
+    [Beijing 北京] L439: [^14]: [Lịch sử thể chế thành phố trực thuộc trung ương Đài Loan](https://zh.wikipedia.org
+⚠️  knowledge/vi/Politics/taiwan-presidential-pets.md
+    [Beijing 北京] L90: [^5]: [Vụ án chi phí đặc biệt trong nhiệm kỳ Thị trưởng Bắc Kinh: Mã Anh Cửu không bị truy
+⚠️  knowledge/vi/Society/benzopyrene-food-safety-incident.md
+    [Beijing 北京] L209: Ở hai đầu của chiếc micro, thậm chí họ còn nói những ngôn ngữ khác nhau. Tại buổi họp báo 
+    [Beijing 北京] L306: [^3]: [Họp báo chuyên gia của Cục Thực phẩm và Dược phẩm: Chỉ số MOE lớn hơn 10.000 thuộc 
+    [Beijing 北京] L404: [^52]: [Lý Thanh Hạo: Chỉ số MOE lớn hơn 10.000, hiện đang trong phạm vi kiểm soát](https:
+⚠️  knowledge/vi/Society/cap-exam-taiwan.md
+    [Beijing 北京] L108: Nói cách khác, về mặt thiết kế hệ thống, Hội khảo đã bị cố tình đặt sau "Biểu hiện học tập
+    [Beijing 北京] L156: [^8]: [Dùng kết quả Hội khảo để xét tuyển không qua thi tuyển: Ước tính điểm trúng tuyển t
+⚠️  knowledge/vi/Society/democratic-system.md
+    [China-mainland 中國大陸] L58: Giai đoạn thể chế hóa (những năm 1990), Lý Đăng Huy đã thúc đẩy "Cuộc cách mạng thầm lặng"
+⚠️  knowledge/vi/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Axios đưa tin: Công bố báo cáo đầy đủ của DTL (24-05-2021)](https://www.axios.com/
+    [Beijing 北京] L244: [^17]: [Beijing đã tiến hành chiến tranh thông tin sai lệch nhắm vào Đài Loan trước thềm b
+    [Beijing 北京] L294: [^42]: [Sanli News (Chuyển tiếp từ Yahoo): Ủy viên lập pháp Thẩm Bá Dương bị nghị sĩ Tân B
+    [Beijing 北京] L296: [^43]: [Báo cáo của FTNN: Lý do kết thúc vụ án của Văn phòng Công tố Bắc Kinh (05-02-2026)
+⚠️  knowledge/vi/Society/encyclopedia-of-taiwan.md
+    [Shanghai 上海] L99: [^2]: [Phát triển biên tập truyền thống và Wikipedia — Tin tức Thư viện Đại học Thượng Hải
+⚠️  knowledge/vi/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: Khi Đài Loan bỏ phiếu, Bắc Kinh đã spam các MC ảo, làm giả xét
+⚠️  knowledge/vi/Society/mingjian-incinerator.md
+    [Beijing 北京] L63: 「Chỉ cần một lá trà bị kiểm tra phát hiện thuốc độc, thương hiệu trà của Tân Nhân sẽ bị ph
+⚠️  knowledge/vi/Society/social-movements-and-civic-participation.md
+    [Beijing 北京] L81: - **Phong trào nông dân 520 (1988):** Hơn 5,000 nông dân từ khắp nơi lên đường bộ ở Bắc Ki
+    [Beijing 北京] L315: [^7]: [Thông cáo của Thượng tầng Trung tâm: Ba mươi năm của phong trào nông dân 520](https
+⚠️  knowledge/vi/Society/taiwan-environmental-justice-nimby-conflicts.md
+    [Beijing 北京] L99: Các nhà mái hạt nhân ba trang thiểu tại Đài Loan đang dần được di dời, tạo ra lượng lớn ch
+⚠️  knowledge/vi/Society/taiwan-sports-olympics.md
+    [Shanghai 上海] L262: [^41]: [twbsball.dils.tku.edu.tw](https://twbsball.dils.tku.edu.tw/wiki/index.php/嘉義農林棒球隊)
+⚠️  knowledge/vi/Society/taiwan-yuelao-matchmaker-map.md
+    [Shanghai 上海] L49: > **Tóm tắt trong 30 giây:** Người Đài Loan nói "cúng Tháng Năm" là một khái niệm đa dạng.
+⚠️  knowledge/vi/Society/thinking-taiwan-forum.md
+    [Beijing 北京] L66: Thành phần tác giả có xu hướng nhất định. Học giả chiếm đại đa số: giáo sư đại học (phó gi
+    [Beijing 北京] L119: Cấu trúc biên tập cũng thay đổi. Từ mô hình Giám đốc điều hành duy nhất + bộ phận biên tập
+⚠️  knowledge/vi/Society/tzu-chi-foundation.md
+    [Beijing 北京] L70: Trận động đất Hoa Liên năm 2024 cung cấp một cửa sổ quan sát gần gũi với hiện tại hơn. Nhó
+    [Beijing 北京] L106: Nếu muốn tìm hiểu cách Tzu Chi mô tả điểm khởi đầu của mình, bạn có thể đọc [Lịch sử chính
+⚠️  knowledge/vi/Society/wild-lily-student-movement.md
+    [Beijing 北京] L57: Nhưng vào ngày thứ hai, tình hình bắt đầu thay đổi. Các báo chí báo chí, các trường đại họ
+⚠️  knowledge/vi/Technology/justfont-and-taiwan-typography.md
+    [Beijing 北京] L351: [^44]: [United News Agency: Tin tức về việc thay đổi biển báo tên ga tàu điện ngầm Bắc Kin
+    [China-mainland 中國大陸] L138: Định vị quốc tế của câu chuyện cũng ngày càng rõ ràng hơn: năm 2019, Tô Vĩ Tường đã mang J
+⚠️  knowledge/vi/Technology/lifting-of-press-ban.md
+    [Shanghai 上海] L82: Dòng thời gian này cho thấy rằng việc dỡ bỏ lệnh cấm báo không phải là một công tắc "định 
+⚠️  knowledge/vi/Technology/science-park-development.md
+    [Beijing 北京] L48: > **30 giây tóm tắt:** Vào năm 1979, một cánh đồng lúa ở đông Hsinchu bị đàn bẻ dẹt, một k
+    [Beijing 北京] L50: **Các con số chính:** Tổng doanh thu ba khu vực vào năm 2025 là 5.80 nghìn tỷ đồng (tăng 2
+    [Beijing 北京] L62: Hạt giống công nghệ đã được gieo sâu hơn. Vào tháng 3 năm 1976, Viện Nghiên cứu Công nghệ 
+    [Beijing 北京] L64: ![Cổng chính của khu vực Kinh tế Hoa Nghệ, Viện Nghiên cứu Công nghệ Hoa Kỳ. Viện Nghiên c
+    [Beijing 北京] L67: Thực sự bước ngoặt đến vào năm 1987. Năm đó, Trang Zhong-su, người đã nhận nhiệm vụ quản l
+    [Beijing 北京] L69: ![Tòa nhà quản lý khu vực khoa học Bắc Kinh. Mô hình này do chính phủ thiết lập, đồng nhất
+⚠️  knowledge/vi/Technology/taide.md
+    [China-mainland 中國大陸] L51: Vấn đề còn liên quan đến quan điểm. Trong dữ liệu huấn luyện AI toàn cầu, tiếng Trung giản
+⚠️  knowledge/vi/Technology/taiwan-vr-metaverse-rise-and-fall.md
+    [Beijing 北京] L201: Giới học thuật cũng để lại dấu tích. Cát Như Quân (Bảo Bác Sĩ, 2017-2022 làm trợ lý giáo s
+
+❌ 198 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=id
+⚠️  knowledge/id/Culture/eslite-bookstore.md
+    [China-mainland 中國大陸] L48: > **Ringkasan 30 Detik:** Toko Buku Eslite (Eslite Bookstore) adalah titik rujukan spiritu
+⚠️  knowledge/id/Culture/taiwan-prime-time-drama.md
+    [China-mainland 中國大陸] L38: Sejarah evolusi drama jam delapan malam juga merupakan miniatur dari suasana sosial Taiwan
+⚠️  knowledge/id/Culture/taiwan-temple-festivals-and-performance-troupes.md
+    [China-mainland 中國大陸] L32: > Prosesi Mazu Dajia menarik partisipasi 2 juta orang dengan nilai ekonomi melebihi 4 mili
+⚠️  knowledge/id/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/id/Culture/traditional-crafts-intangible-cultural-heritage.md
+    [Beijing 北京] L91: **Yingge (Keramik):** Tanah liat di kawasan Jianshan dan Dahu halus dan kental, bahan bagu
+⚠️  knowledge/id/Economy/aama-taipei-cradle-program.md
+    [China-mainland 中國大陸] L50: Untuk menjelaskan dari mana model ini berasal, perlu dulu membongkar satu kesalahpahaman y
+⚠️  knowledge/id/Economy/buy123-life-market.md
+    [China-mainland 中國大陸] L48: Pada tahun 2020, pasar e-commerce Taiwan tidak lesu karena dorongan pandemi. Namun, lapora
+    [China-mainland 中國大陸] L58: Pada tahun 2021, Cheers melaporkan tonggak sejarah dengan "nilai transaksi 30 miliar dolar
+    [China-mainland 中國大陸] L84: Komisi Perdagangan yang Adil menilai bahwa Shopple secara otomatis menghasilkan halaman ha
+    [China-mainland 中國大陸] L112: | Tonggak Transaksi        | Laporan Cheers tahun 2021 mencatat nilai transaksi 30 miliar 
+⚠️  knowledge/id/Economy/mediatek.md
+    [China-mainland 中國大陸] L47: Tsai mendengarkan nasihat itu. Dia memutuskan untuk tidak memaksa, tidak lagi mengetuk pin
+    [China-mainland 中國大陸] L49: Strategi ini membuat industri HP bajakan di Tiongkok daratan meledak. Pangsa pasar MediaTe
+⚠️  knowledge/id/Food/night-market-culture.md
+    [Beijing 北京] L27: > **30 detik ikhtisar:** Pada 2023, Taiwan memiliki 164 pasar malam terdaftar, dengan 49 d
+    [Beijing 北京] L31: Di Beijing Dadaocheng pada 1870-an, matahari terbenam tidak berarti sepi. Para pedagang me
+    [Beijing 北京] L43: Sebaliknya, hanya ada 11 pasar malam terdaftar di Beijing, tetapi skala dan popularitasnya
+    [Beijing 北京] L139: Masalah keselamatan makanan di pasar malam terkadang muncul. Pada 2019, sebuah pasar malam
+    [Beijing 北京] L143: Tekanan lingkungan juga semakin meningkat. Pasar malam banyak menggunakan peralatan makan 
+    [Beijing 北京] L161: Model ini mencerminkan gaya hidup orang Tainan. Berbeda dengan orang Beijing yang sibuk, o
+⚠️  knowledge/id/Food/stinky-tofu.md
+    [Beijing 北京] L36: Kejadian stinky tofu, kata legenda, adalah kegagalan yang menjadi penyelamatan. Selama mas
+⚠️  knowledge/id/Food/taiwanese-street-food.md
+    [China-mainland 中國大陸 計數不符] L38: 譯文 7 次 > zh 源 4 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/id/History/lohan-jiao.md
+    [China-mainland 中國大陸] L106: Menjadi lajang bukanlah sebuah pilihan, melainkan hasil dari kondisi pasar. Kelangkaan wan
+⚠️  knowledge/id/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/id/History/taiwan-migration-ban.md
+    [China-mainland 中國大陸] L43: Pada awal era Dinasti Qing, jika seseorang dari pelabuhan Xiamen ingin pergi ke Taiwan, ia
+⚠️  knowledge/id/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/id/Lifestyle/national-highway-system.md
+    [Beijing 北京] L258: [^5]: [Biro Manajemen Arsip Komite Pengembangan Nasional: Arsip Jalan Raya MacArthur](http
+    [Beijing 北京] L280: [^16]: [Kementerian Ketenagakerjaan (Komite Ketenagakerjaan) Siaran Pers (2006/6/7): Komit
+    [Beijing 北京] L282: [^17]: [Wikipedia: Monumen Peringatan Korban Meninggal Konstruksi Jalan Tol Beijing-Yinchu
+    [Beijing 北京] L286: [^19]: [Majalah Klasik (Laporan Khusus) Kutukan Xueshan vs. Semangat Taiwan](https://www.r
+⚠️  knowledge/id/Lifestyle/taiwan-bus-system.md
+    [China-mainland 中國大陸] L169: Kembali ke adegan di awal. Penarikan diri Hsinchu Bus dari wilayah Tao, Zhu, dan Miao hany
+⚠️  knowledge/id/Lifestyle/transportation-system.md
+    [China-mainland 中國大陸] L212: Kisah transportasi laut lebih dramatis. Pada 1980-an hingga 2000-an, Pelabuhan Kaohsiung p
+⚠️  knowledge/id/Music/elephant-gymnastics.md
+    [China-mainland 中國大陸] L91: Pada Juni 2014, mereka merilis album debut 《Angle》[^18]. Pasca-produksi dilakukan di Jepan
+⚠️  knowledge/id/Music/little-tigers-taiwan-boy-band.md
+    [China-mainland 中國大陸 計數不符] L104: 譯文 7 次 > zh 源 4 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/id/People/chen-yi.md
+    [Beijing 北京 計數不符] L124: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+    [Shanghai 上海 計數不符] L124: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/id/People/frank-huang-psmc.md
+    [Beijing 北京] L226: Pada hari Senin sebelum meninggal, ia makan siang dengan Wang Bi-Fusheng, wakil menteri Ke
+⚠️  knowledge/id/People/hatta-yoichi.md
+    [China-mainland 中國大陸] L71: Peristiwa pemenggalan patung tembaga Yichi Hatta yang terjadi pada tahun 2017, mendorong k
+⚠️  knowledge/id/People/koo-hsien-jung.md
+    [China-mainland 中國大陸] L112: Hal yang ironis, ia sendiri tidak mengenal bahasa Jepang, surat-menyuratnya banyak bergant
+⚠️  knowledge/id/People/liu-mingchuan.md
+    [Shanghai 上海] L44: Ketika Perang Sino-Prancis meletus pada tahun 1884, pasukan Prancis berniat merebut tamban
+    [Shanghai 上海] L85: [^7]: [https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447
+⚠️  knowledge/id/People/qiu-fengjia.md
+    [China-mainland 中國大陸] L81: Situasi perang runtuh dengan sangat cepat. Pada 29 Mei, tentara Jepang mendarat di Aodi, d
+    [China-mainland 中國大陸] L87: Setelah menyeberang ke Tiongkok daratan, Qiu Feng-chia kembali ke kampung halamannya di Zh
+    [China-mainland 中國大陸] L101: Karya puisinya tetap bertahan. Kumpulan puisi _Lingyun Hai Ri Lou Shi Chao_ terdiri dari 1
+    [China-mainland 中國大陸] L113: Waktu kepergiannya menjadi titik awal kritik. Ia menulis petisi dengan darah dan bersumpah
+    [China-mainland 中國大陸] L115: Mengenai status bukti: tidak ada catatan konkret yang mendukung tuduhan penggelapan dana t
+    [China-mainland 中國大陸] L119: Jumlah orang yang menyeberang ke Tiongkok daratan juga perlu dilihat dalam konteksnya. Par
+⚠️  knowledge/id/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L98: 譯文 11 次 > zh 源 2 次（多 9）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/id/People/su-beng.md
+    [Beijing 北京] L62: Setelah menyelesaikan studinya di Waseda pada tahun 1942, ia pergi ke Tiongkok melalui per
+⚠️  knowledge/id/People/tsai-jui-yueh.md
+    [China-mainland 中國大陸] L83: Pada tahun 1949, Lei Shih-yu ditangkap karena faktor politik dan kemudian dideportasi. Tsa
+⚠️  knowledge/id/Politics/first-direct-presidential-election.md
+    [China-mainland 中國大陸] L85: Basis data Akademia Sinica menyimpan sebuah penelitian survei terhadap pemilih presiden 19
+⚠️  knowledge/id/Politics/political-donation-transparency.md
+    [China-mainland 中國大陸] L93: - Rakyat, badan hukum, atau kelompok dari wilayah Republik Rakyat Tiongkok (Tiongkok darat
+⚠️  knowledge/id/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Laporan Axios: Perilisan Laporan Lengkap DTL (2021-05-24)](https://www.axios.com/2
+    [Beijing 北京] L244: [^17]: [Beijing melancarkan perang disinformasi terhadap Taiwan menjelang pemilihan: lapor
+⚠️  knowledge/id/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: Saat Taiwan memberikan suara, Beijing membanjiri dengan avatar
+⚠️  knowledge/id/Society/taiwan-regenerative-medicine-laws.md
+    [Beijing 北京] L145: ⚠️ **Sudut Pandang Kontroversial:** Pilihan High-end pada dasarnya adalah realitas teknik.
+⚠️  knowledge/id/Society/taiwanese-in-china.md
+    [China-mainland 中國大陸 計數不符] L42: 譯文 10 次 > zh 源 4 次（多 6）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/id/Society/wild-lily-student-movement.md
+    [Beijing 北京] L57: Namun, pada hari kedua, situasinya mulai berubah. Laporan media, mahasiswa dari berbagai u
+⚠️  knowledge/id/Technology/ai-supply-chain-overseas-manufacturing.md
+    [China-mainland 中國大陸] L48: Untuk waktu yang lama, ideal globalisasi sederhana: di mana barang dibuat dengan terbaik, 
+
+❌ 60 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=pt
+⚠️  knowledge/pt/Art/contemporary-art.md
+    [China-mainland 中國大陸] L56: Desde 1995, Taiwan participa continuamente da Bienal de Veneza.[^5] A partir de 2003, devi
+⚠️  knowledge/pt/Culture/china-term-misjudgment.md
+    [China-mainland 中國大陸 計數不符] L40: 譯文 43 次 > zh 源 39 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/Culture/puyuma.md
+    [Beijing 北京 計數不符] L41: 譯文 6 次 > zh 源 1 次（多 5）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/Culture/seediq-bale.md
+    [China-mainland 中國大陸] L71: "Seediq Bale" começou a ser filmado no final de outubro de 2009, com um período de produçã
+⚠️  knowledge/pt/Culture/taiwan-prime-time-drama.md
+    [China-mainland 中國大陸] L37: A história da evolução das novelas das oito é um microcosmo da atmosfera social de Taiwan.
+⚠️  knowledge/pt/Culture/taiwan-religion-and-temple-culture.md
+    [China-mainland 中國大陸] L112: A peregrinação de Mazu do Templo Zhenlan de Dajia começa às 22h45 do dia 4 de abril de 202
+    [China-mainland 中國大陸] L121: Nos últimos anos, a peregrinação tornou-se cada vez mais complexa. Em 2016, a "Cultura Maz
+⚠️  knowledge/pt/Culture/taiwanese-childhood-english-names.md
+    [China-mainland 中國大陸] L115: He Jia-ren 1983 / Chevady's 1986 / Giraffe 1986 / Sesame Street 1987 | Fim da Lei Marcial 
+    [China-mainland 中國大陸] L121: O surgimento explosivo dessas quatro redes de inglês infantil em apenas três anos ocorreu 
+⚠️  knowledge/pt/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Pequim quer que os taiwaneses se identifiquem como chineses. Mas como os taiwanese
+⚠️  knowledge/pt/Economy/giant-manufacturing-taiwan-bicycle-empire.md
+    [China-mainland 中國大陸] L34: > **Resumo em 30 segundos:** Em 1987, a centenária marca americana Schwinn abandonou sua f
+    [China-mainland 中國大陸] L36: Em 1987, quando a centenária marca americana Schwinn anunciou o fim do contrato de manufat
+    [China-mainland 中國大陸] L87: **A lógica central do A-Team subverteu o conceito tradicional de competição: em vez de lut
+    [China-mainland 中國大陸] L101: > Alguns críticos argumentam que o A-Team foi uma união de grandes empresas para criar um 
+    [China-mainland 中國大陸] L118: > A exportação de padrões tecnológicos cria uma vantagem competitiva sustentável. Quando f
+    [China-mainland 中國大陸] L126: Na Europa, a Giant estabeleceu uma fábrica na Holanda para atender ao mercado da União Eur
+⚠️  knowledge/pt/Economy/screw.md
+    [China-mainland 中國大陸] L61: A história da indústria de parafusos de Taiwan não foi feita apenas de vitórias. A onda de
+⚠️  knowledge/pt/Economy/taiwan-enterprise-ase-semiconductor.md
+    [China-mainland 中國大陸] L139: Empresas de OSAT da China continental, como JCET, TFME e Huatian, crescem rapidamente e po
+⚠️  knowledge/pt/Food/golden-age-echoes-taiwan-tea-culture.md
+    [China-mainland 中國大陸] L120: O tamanho do mercado global de bebidas geladas caseiras na Ásia-Pacífico atingiu 1,14 bilh
+⚠️  knowledge/pt/Food/military-dependents-village-cuisine.md
+    [Shanghai 上海] L32: > **Resumo em 30 segundos:** Por volta de 1949, cerca de 1,2 milhão de militares e civis v
+⚠️  knowledge/pt/Geography/taiwan-river-systems-and-hydrology.md
+    [China-mainland 中國大陸] L160: O rio Tamsui testemunhou quase 400 anos de história de Taiwan: em 1629, espanhóis construí
+⚠️  knowledge/pt/Geography/wuri.md
+    [China-mainland 中國大陸] L42: O bairro de Huri (湖日里) terá sido o primeiro núcleo de desenvolvimento han em Wuri. Na pare
+⚠️  knowledge/pt/History/bipartisan-good-policy.md
+    [China-mainland 中國大陸 計數不符] L123: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/History/erlin-incident.md
+    [China-mainland 中國大陸] L111: O Museu da Memória do Movimento de Nova Cultura de Taiwan registra que 25 pessoas foram fi
+⚠️  knowledge/pt/History/great-recall-movement-2024.md
+    [China-mainland 中國大陸] L226: A quarta página apresenta as interpretações externas; as análises internacionais focam maj
+⚠️  knowledge/pt/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/pt/History/taiwan-migration-ban.md
+    [China-mainland 中國大陸] L43: No início da dinastia Qing, se alguém em Xiamen quisesse ir para Taiwan, precisava primeir
+    [China-mainland 中國大陸] L88: Os papéis dos _shui-ke_ e dos _ke-tou_ também merecem distinção. O _ke-tou_ lidava com o n
+    [China-mainland 中國大陸] L120: O provérbio "Tem-se o avô de Tangshan, mas não a avó de Tangshan" é o resumo popular mais 
+⚠️  knowledge/pt/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+    [China-mainland 中國大陸] L86: O plano de Liu Ming-ch'uan para a província era abrangente. Na defesa, foram estabelecidos
+⚠️  knowledge/pt/History/treaty-of-shimonoseki.md
+    [Beijing 北京] L56: A causa da Guerra Sino-Japonesa não foi Taiwan. Em 1894, estourou a Revolta Donghak na Cor
+    [China-mainland 中國大陸] L117: A cessão de Taiwan também tornou-se uma ferida no meio intelectual chinês, com intelectuai
+⚠️  knowledge/pt/Lifestyle/wang-a-piau-pog-cards.md
+    [China-mainland 中國大陸] L65: Vale notar que o wang-a-piau circula em toda a região da Grande China (incluindo China con
+⚠️  knowledge/pt/Music/little-tigers-taiwan-boy-band.md
+    [China-mainland 中國大陸 計數不符] L104: 譯文 8 次 > zh 源 4 次（多 4）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/Music/sunset-rollercoaster.md
+    [Beijing 北京] L60: Em 2009, Nacio, junto com Kevin Lee (Li Pohsung, ainda estudante de medicina na Universida
+⚠️  knowledge/pt/Music/taiwan-campus-folk-song-movement.md
+    [Beijing 北京] L54: Em 6 de junho de 1975, Yang Xian, estudante do Instituto de Estudos Oceânicos da Universid
+⚠️  knowledge/pt/People/audrey-tang.md
+    [Beijing 北京] L248: > ✦ "A Secretária é muito habilidosa com arquitetura da informação; ela entende qualquer r
+⚠️  knowledge/pt/People/chen-chih-han-holger.md
+    [Beijing 北京] L34: > **Resumo em 30 segundos:** O Kuan Chang não começou como comentarista político, mas como
+    [Beijing 北京] L48: ## Da mobilização contra a mídia pró-Pequim ao microfone político
+    [Beijing 北京] L50: Em junho de 2019, o Kuan Chang (館長) e o então deputado do Novo Poder Huang Kuo-chang (黃國昌)
+    [Beijing 北京] L98: Portanto, entender o Kuan Chang (館長) não exige responder primeiro «afinal ele está de que 
+    [Beijing 北京] L110: [^3]: [Yahoo Notícias: 6 anos atrás com Huang Kuo-chang «anti-mídia vermelha» na Avenida K
+⚠️  knowledge/pt/People/chen-yi.md
+    [Beijing 北京 計數不符] L124: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+    [Shanghai 上海 計數不符] L124: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/People/jimmy-liao.md
+    [China-mainland 中國大陸] L136: Saindo dos teatros, suas ilustrações infiltraram-se na própria cidade. Na plataforma da es
+⚠️  knowledge/pt/People/kao-chun-ming.md
+    [China-mainland 中國大陸] L102: Este foi um dos manifestos políticos mais audaciosos durante a Lei Marcial. A Declaração a
+⚠️  knowledge/pt/People/mona-rudao.md
+    [China-mainland 中國大陸] L248: E a pergunta mais aguda foi deixada para a atualidade. Em 2025, 《Seediq Bale》 foi relançad
+⚠️  knowledge/pt/People/rainie-yang.md
+    [Shanghai 上海 計數不符] L38: 譯文 9 次 > zh 源 3 次（多 6）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L98: 譯文 12 次 > zh 源 2 次（多 10）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/People/su-beng.md
+    [Beijing 北京] L62: Após concluir seus estudos em Waseda em 1942, foi para a China por intermédio de colegas. 
+    [China-mainland 中國大陸] L43: > **Resumo em 30 segundos:** Su Beng (nome de nascimento Shi Chao-hui, 1918–2019) foi uma 
+    [China-mainland 中國大陸] L56: Para entender por que essa loja existiu, é preciso voltar muito no tempo — para Yan'an, na
+    [China-mainland 中國大陸] L66: Em maio de 1949, aproveitando uma inspeção de Mao Zedong, ele falsificou um passe para esc
+    [China-mainland 中國大陸] L70: Ao retornar a Taiwan, Su Beng deparou-se com uma ilha sob o regime militar de Chiang Kai-s
+⚠️  knowledge/pt/People/tieniu-jie-ge.md
+    [China-mainland 中國大陸] L57: > **Resumo de 30 segundos:** O vídeo educativo sobre igualdade de gênero 《Se soubéssemos a
+    [China-mainland 中國大陸] L130: Por volta de 2017, este vídeo foi amplamente editado e adaptado por internautas no bilibil
+⚠️  knowledge/pt/People/ting-jih-chang.md
+    [Shanghai 上海] L97: Ele chegou a propor reaproveitar em Taiwan os materiais da ferrovia Sung-hu (Xangai–Woosun
+⚠️  knowledge/pt/People/wu-ming-yi.md
+    [Beijing 北京] L203: Depois dos prêmios e traduções, os olhos compostos têm segunda vida: transmídia e lugar. _
+⚠️  knowledge/pt/People/zheng-yong-xi.md
+    [Beijing 北京 計數不符] L41: 譯文 14 次 > zh 源 11 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/People/zhuge-liang-showman.md
+    [China-mainland 中國大陸] L95: A maior parte da sua atividade artística foi realizada em taiwanês, conferindo-lhe fama en
+⚠️  knowledge/pt/Politics/2026-local-elections-taiwan.md
+    [China-mainland 中國大陸] L52: > **Resumo em 30 segundos:** Em 28 de novembro de 2026, nove cargos diferentes foram votad
+    [China-mainland 中國大陸] L64: Um relatório publicado pela OpenAI em fevereiro de 2026 revelou que a China continental já
+⚠️  knowledge/pt/Politics/election-bulletin-system.md
+    [Beijing 北京] L163: Em 2018, quando o referendo foi vinculado à eleição geral, dez casos de referendo (casamen
+⚠️  knowledge/pt/Politics/puma-shen-wave.md
+    [China-mainland 中國大陸] L36: Este artigo analisa o fenômeno da "Corrente Oceânica": como apoiadores, plataformas, equip
+    [China-mainland 中國大陸] L46: O histórico de Shen Po-yang facilitou a adesão ao termo. Ele é criminologista, cofundador 
+⚠️  knowledge/pt/Politics/taiwan-campaign-rallies.md
+    [China-mainland 中國大陸] L64: Com o envelhecimento da estrutura demográfica e a juventude dos eleitores, os brindes elei
+⚠️  knowledge/pt/Society/cognitive-warfare-against-taiwan.md
+    [China-mainland 中國大陸] L83: O significado desta decomposição reside em substituir o termo vago "forças externas" por u
+    [China-mainland 中國大陸] L124: O preço pela narrativa veio imediatamente. O Weibo de Chen Bo-yuan foi atacado por "Little
+    [China-mainland 中國大陸] L130: A retaliação seguiu a mesma lógica. Em 14 de outubro de 2024, o Escritório de Assuntos de 
+⚠️  knowledge/pt/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Reportagem da Axios: Publicação do relatório completo do DTL (24-05-2021)](https:/
+    [Beijing 北京] L244: [^17]: [Pequim travou guerra de desinformação contra Taiwan antes das eleições: relatório 
+⚠️  knowledge/pt/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: Enquanto Taiwan votava, Pequim inundou com avatares de IA, fal
+    [China-mainland 中國大陸] L165: Mas ainda há dificuldade em rastrear se o vídeo realmente provém da China continental.
+⚠️  knowledge/pt/Society/penguins-in-taiwan.md
+    [China-mainland 中國大陸] L123: A situação no Aquário de Vida Marinha é exatamente o oposto. Relatórios do final de 2007 i
+⚠️  knowledge/pt/Society/poisoned-potato-cognitive-warfare-taiwan.md
+    [China-mainland 中國大陸] L62: Os limites para o conteúdo de solanina em batatas comestíveis são basicamente semelhantes 
+    [China-mainland 中國大陸] L203: Nada disso são problemas que desaparecerão automaticamente apenas com as acusações da Chin
+    [China-mainland 中國大陸] L312: Wang Hung-en escreveu uma frase no _Thought Tank_ que pode servir como nota de rodapé para
+⚠️  knowledge/pt/Society/taiwan-fraud-and-anti-fraud.md
+    [China-mainland 中國大陸] L53: A Agência Central de Notícias noticiou em abril de 2018 que o Ministro da Justiça Chiu Tai
+⚠️  knowledge/pt/Society/taiwanese-in-china.md
+    [China-mainland 中國大陸 計數不符] L34: 譯文 10 次 > zh 源 4 次（多 6）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/pt/Technology/ai-supply-chain-overseas-manufacturing.md
+    [China-mainland 中國大陸] L48: Por muito tempo, o ideal da globalização era simples: produzia-se onde fosse melhor, mais 
+⚠️  knowledge/pt/Technology/computex.md
+    [China-mainland 中國大陸] L127: Outra fabricante taiwanesa de conectores de alta velocidade, a All Best Electronics, vende
+⚠️  knowledge/pt/Technology/digital-id-and-digital-government.md
+    [China-mainland 中國大陸] L69: "A maior razão é a questão do rastro digital. Algo físico, como papel, não deixa nenhum da
+⚠️  knowledge/pt/Technology/softstar-twin-classics.md
+    [Shanghai 上海] L119: Produzida pela Chinese Entertainment Shanghai, realizada por Lee Kwok-lap (李國立), escalou o
+⚠️  knowledge/pt/Technology/taiwan-gaming-industry.md
+    [China-mainland 中國大陸] L115: A indústria de jogos de Taiwan enfrenta desafios duplos: fuga de talentos e escassez de ca
+⚠️  knowledge/pt/Technology/threads-in-taiwan.md
+    [China-mainland 中國大陸] L188: O caso do "Eu ven de novo" serve especialmente como um lembrete de que os memes nem sempre
+
+❌ 86 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=ru
+⚠️  knowledge/ru/Art/golden-horse-awards.md
+    [Beijing 北京 計數不符] L43: 譯文 7 次 > zh 源 4 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ru/Art/matsu-biennial.md
+    [Beijing 北京] L143: От первой до третьей биеннале долгосрочные и постоянные произведения накопились до 31 штук
+⚠️  knowledge/ru/Art/qseries-drama-platform.md
+    [Beijing 北京] L40: Программа обучения включала пластику пекинской оперы, ритмику клоунской игры, современный 
+⚠️  knowledge/ru/Art/taiwanese-theater-and-performing-arts.md
+    [Beijing 北京] L30: > **30‑секундный обзор:** В 1973 году 26‑летний литературный молодой человек Лин Хуаймин (
+    [Beijing 北京] L62: Если «Облачный порог» начинал с западных современных танцевальных техник, путь «Современно
+    [Beijing 北京] L64: В 1986 году У Сингуо (吳興國) создал первую работу «Театр «Современная легенда»» «Желание гор
+    [Beijing 北京] L73: Более важно метод творчества: У Сингуо не просто исполнял западный сценарий в пекинской оп
+⚠️  knowledge/ru/Culture/golden-bell-awards.md
+    [Beijing 北京] L53: У гэцзайси раньше был свой боковой вход в «Золотой колокол»: в положении о премии 2007 год
+⚠️  knowledge/ru/Culture/puyuma.md
+    [Beijing 北京 計數不符] L41: 譯文 6 次 > zh 源 1 次（多 5）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ru/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/ru/Economy/taiwan-uniform-invoice.md
+    [Beijing 北京] L96: Почему его реально посадили — до сих пор нет единого мнения. Ходит несколько версий: одна 
+    [Beijing 北京] L216: [^6b]: [За делом Жэнь Сяньцзюня — борьба власти семьи Цзян и У Годжэня](https://www.thinki
+⚠️  knowledge/ru/Food/ah-po-iron-eggs.md
+    [Shanghai 上海] L45: Эта маленькая лавка на пристани, которую местные портовые работники (хайцзяо) прозвали «От
+⚠️  knowledge/ru/Food/oyster-omelet.md
+    [Beijing 北京] L38: > История тайваньского национального закусочного — омлета с устрицами — восходит к 1661 го
+    [Beijing 北京] L66: Что касается сопровождающих овощей, здесь проявляется любопытная региональная разница и ку
+⚠️  knowledge/ru/Food/stinky-tofu.md
+    [Beijing 北京] L36: Рождение чоу доуфу, по легенде, — это спасение через неудачу. В эпоху Канси (1662–1722) цз
+    [Beijing 北京] L52: Идеальная порция чоу доуфу немыслима без «тайваньской паоцай». Эта закуска на основе пекин
+⚠️  knowledge/ru/Food/taiwan-banquet-culture.md
+    [China-mainland 中國大陸] L154: Переломный момент наступил примерно в 2003 году (на третий год правления Чэнь Шуйбяня). Та
+    [China-mainland 中國大陸] L279: [^21]: [Исчезающий вкус Тайваня после пандемии — культура уличных баньчжо (The Reporter)](
+⚠️  knowledge/ru/Food/taiwan-pastry-culture.md
+    [China-mainland 中國大陸] L62: Перенесемся на север. В период японского правления между Тайбэем и Тайчжуном существовала 
+⚠️  knowledge/ru/Food/taiwanese-new-immigrant-culinary-fusion.md
+    [Beijing 北京] L325: Когда вьетнамская бабушка использует тайваньский пекинский капусту для более сладкого ролл
+⚠️  knowledge/ru/Geography/keelung-city.md
+    [Beijing 北京] L51: Аукционер («суи-шу») — душа этого рынка. Они стоят на деревянных ящиках и кричат своими бы
+⚠️  knowledge/ru/Geography/new-taipei-city.md
+    [Beijing 北京] L86: ## Пекинг-линь: первый случай тайваньского капитализма 1853 года
+    [Beijing 北京] L91: От Тяньбэйю к югу, полчася езды — это Пекинг-линь.
+    [Beijing 北京] L93: Если Тяньбэйю — международное окно Нового Тайбея, то Пекинг-линь — начало тайваньского кап
+    [Beijing 北京] L95: Линь Пиньхоу начал свой путь очень рано. «Линь Пиньхоу занимался перевозкой риса, и когда 
+    [Beijing 北京] L97: Семья Линь осела в Пекинг-линье поэтапно. Первый шаг: «В 27 году Даошуань (1847 год по нов
+    [Beijing 北京] L99: Затем последовали бои между северными и южными пекинцами. В 1857 году Линь Гуофань (младши
+⚠️  knowledge/ru/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [The Making of Taiwan Province, 1872–1887](https://doi.org/10.1163/9789004361003_02
+⚠️  knowledge/ru/History/treaty-of-shimonoseki.md
+    [Beijing 北京] L94: Известие об уступке Тайваня шокировало жителей острова; ученые и дворяне повсюду писали пр
+⚠️  knowledge/ru/Lifestyle/ezway.md
+    [China-mainland 中國大陸] L334: [^40]: [中國占小額免稅報單比率由 50.4% 升至 64.4%](https://www.ctee.com.tw/news/20250417700134-439901) —
+⚠️  knowledge/ru/Lifestyle/wang-a-piau-pog-cards.md
+    [China-mainland 中國大陸] L65: Стоит отметить, что «ван-цза-пяо» распространены в регионе Большого Китайства (включая мат
+⚠️  knowledge/ru/Music/taiwan-soundscape.md
+    [Beijing 北京] L98: **Современное положение:** Бэйгуань сталкивается с серьезным кризисом передачи традиции. М
+⚠️  knowledge/ru/People/bernard-tseng.md
+    [China-mainland 中國大陸] L113: Если отодвинуть камеру в более широкий план, взрыв тайваньского стендапа за эти десять лет
+⚠️  knowledge/ru/People/hung-hsing-fu.md
+    [Beijing 北京] L127: Однако судьба бросила жестокую шутку этому талантливому молодому писателю. В ночь с 31 июл
+⚠️  knowledge/ru/People/li-guoxiu.md
+    [Beijing 北京] L32: ## Сын мастера по изготовлению сапог для пекинской оперы
+    [Beijing 北京] L74: Его пьесы часто обращены к судьбе малых людей, сочувствуют тяготам социального дна. Будь т
+⚠️  knowledge/ru/People/lim-giong.md
+    [China-mainland 中國大陸] L28: > **Обзор за 30 секунд:** 7 декабря 1990 года 26-летний житель Чжанхуа Лин Чжунфэн песней 
+⚠️  knowledge/ru/People/lin-chi-er-astronaut.md
+    [Beijing 北京] L99: Вскоре после прибытия на МКС он взял под ответственность эксперимент Veg-01. Эксперимент з
+    [Beijing 北京] L251: [^13]: [Scientific American, Astronauts Take First Bites of Lettuce Grown in Space](https:
+⚠️  knowledge/ru/People/ma-ying-jeou-cross-strait-reconciliation-leader.md
+    [Shanghai 上海] L48: 7 ноября 2015 года в 15:00 в зале отдыха отеля Шанхай в Сингапуре, перед жёлтой вывеской с
+    [Shanghai 上海] L54: ![Ма Юньцзин и Си Цзиньпин 7 ноября 2015 года в закрытой встрече в отеле Шанхай в Сингапур
+    [Shanghai 上海] L55: _7 ноября 2015 года в 15:00 в отеле Шанхай в Сингапуре, Ма Юньцзин и Си Цзиньпин провели з
+⚠️  knowledge/ru/People/ting-jih-chang.md
+    [Shanghai 上海] L97: Он когда-то предлагал перенести на Тайвань материалы разобранной Шуньхуньской (Суньцзянь —
+⚠️  knowledge/ru/People/wu-ming-yi.md
+    [Beijing 北京] L203: После наград и переводов у фасеточного глаза вторая жизнь: кросмедиа и местность. 2014 год
+⚠️  knowledge/ru/People/yoga-lin.md
+    [Beijing 北京] L160: [^13]: [Википедия: Йога Лин idol Мировой концертный тур](https://zh.wikipedia.org/zh-hant/
+⚠️  knowledge/ru/Society/cognitive-warfare-against-taiwan.md
+    [China-mainland 中國大陸] L130: Репрессии также развивались по этой же линии. 14 октября 2024 года Бюро по делам Тайваня, 
+⚠️  knowledge/ru/Society/doublethink-lab.md
+    [Beijing 北京] L242: [^16]: [Репортаж Axios: публикация полного отчета DTL (2021-05-24)](https://www.axios.com/
+    [Beijing 北京] L244: [^17]: [Пекин вел дезинформационную войну против Тайваня в преддверии выборов: отчет (Hong
+⚠️  knowledge/ru/Society/dpp-founding.md
+    [Beijing 北京] L42: > **Обзор за 30 секунд:** 28 сентября 1986 года партийцы вне системы использовали конферен
+⚠️  knowledge/ru/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: Пока Тайвань голосовал, Пекин спамил ИИ-аватарами, фальсифицир
+⚠️  knowledge/ru/Society/poisoned-potato-cognitive-warfare-taiwan.md
+    [China-mainland 中國大陸] L308: В своей колонке в «Thought Tank» Ван Хунэнь написал фразу, которая может служить комментар
+⚠️  knowledge/ru/Society/taiwan-diplomatic-allies-and-international-relations.md
+    [Beijing 北京 計數不符] L67: 譯文 8 次 > zh 源 5 次（多 3）——疑似地名幻覺，逐行對照 zh
+
+❌ 59 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1
+### lang=ar
+⚠️  knowledge/ar/About/algorithmic-art-bigger-than-nations.md
+    [Beijing 北京] L533: [^73]: `docs/editorial/per-language/TRANSLATION-ru.md` (الإصدار v1.0، 2026-07-25، الحالة: 
+⚠️  knowledge/ar/About/why-taiwan-needs-its-own-knowledge-base.md
+    [China-mainland 中國大陸] L288: [^23]: تم حظر ويكيبيديا الصينية بالكامل في الصين منذ 2019-04-23، وأكدت مؤسسة ويكيميديا في 
+⚠️  knowledge/ar/Culture/taiwan-anime-culture.md
+    [Beijing 北京] L98: وهذا يسير على محورين مختلفين لكن متشابكين مع تطور [المانغا التايوانية](/ar/art/taiwanese-c
+⚠️  knowledge/ar/Culture/taiwan-prime-time-drama.md
+    [China-mainland 中國大陸] L44: تاريخ تطور مسلسلات الثامنة مساءً هو مرآة للمناخ الاجتماعي في تايوان. في أواخر الثمانينيات،
+⚠️  knowledge/ar/Culture/taiwan-soundscape.md
+    [Beijing 北京] L123: ومن الجدير بالذكر أن هذه الفكرة "لفهم تايوان عبر الاستماع" قد نمت لتصبح بحثًا أكاديميًا رس
+    [Beijing 北京] L190: [^24]: [بناء الروابط عبر الاستماع - الرحلة الصوتية للعاملين في المشهد الصوتي - أرشيف جامعة
+⚠️  knowledge/ar/Culture/taiwanese-identity.md
+    [Beijing 北京] L233: [^11]: [Beijing wants Taiwanese to identify as Chinese. But how do Taiwanese really feel?]
+⚠️  knowledge/ar/Culture/taiwanese-tea-culture-and-living-aesthetics.md
+    [Beijing 北京] L186: التالي في صناعة الشاي المعلب هو «بدون سكر». في عام 2001، عاد شاو وي لين من بكينا من تدريب 
+⚠️  knowledge/ar/Economy/aama-taipei-cradle-program.md
+    [Beijing 北京 計數不符] L37: 譯文 30 次 > zh 源 14 次（多 16）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ar/Food/chiayi-turkey-rice.md
+    [China-mainland 中國大陸] L79: بعد حظر الرحلات السياحية الحرة للقادمين من الصين القارية، أُغلقت معظم فروع بنسوي. قل عدد ا
+⚠️  knowledge/ar/Geography/chiayi-county.md
+    [Beijing 北京] L249: [^4]: [هبوط يان سيتشي في بنغان عام 1621 — مكتب بلدة شينغان بمحافظة جياي](https://www.singa
+⚠️  knowledge/ar/Geography/gueishan-island.md
+    [Beijing 北京] L290: [^20]: [منتدى قوسونغ الجديد — Village Taipei](https://www.villagetaipei.net/Post?PId=14800
+⚠️  knowledge/ar/Geography/urban-character-and-regional-culture.md
+    [Beijing 北京] L36: في عام 2010، تم رفع تصنيف نيغبي (نيو بكين تاو) وتاي تشونغ وتاي난، وتم دمج مقاطعة كاوهسيون ل
+    [Beijing 北京] L50: يشمل شمال تايوان مدناً مثل تايبيه ونيو بكين تاو وتاوآن وكيلونغ وشينتشو، ويبلغ إجمالي سكانه
+    [Beijing 北京] L57: **السكان:** حوالي 2.42 مليون نسمة (في عام 2026، مركز تايوان السياسي والثقافي. تحتل المرتبة
+    [Beijing 北京] L73: ### نيو بكين تاو: المدينة الساتلية المتنوعة
+    [Beijing 北京] L78: تحيط نيو بكين تاو بمدينة تايبيه، وتشمل تضاريس متنوعة مثل المناطق الجبلية والسواحل والمناطق
+    [Beijing 北京] L80: تمتلك نيو بكين تاو مساحة واسعة، ولكل منطقة مظهرها الخاص. وتُعد شوارع تانشوي القديمة وميناء
+⚠️  knowledge/ar/Geography/wuqiu.md
+    [Beijing 北京] L86: [^2]: [مناقشة حصرية حول معالجة النفايات النووية في ووتشيو بكينمن - تقرير حصري](https://www
+⚠️  knowledge/ar/History/miaoli-incident.md
+    [Shanghai 上海] L200: [^13]: [Shanghai Dock, The Shanghai Chapter](https://chenchengpo.ascdc.sinica.edu.tw/treas
+⚠️  knowledge/ar/History/national-human-rights-museum.md
+    [Beijing 北京] L72: > "في ذلك العصر، كم من أمٍ، لأجل أبنائها المسجونين في هذه الجزيرة، بكين طوال الليل." [^5]
+    [Beijing 北京] L354: [^5]: [مؤسسة تعليم حقوق الإنسان: نصب غرين التذكاري لحقوق الإنسان (نصب الدموع)](http://tech
+⚠️  knowledge/ar/History/taiwan-provincial-status.md
+    [Beijing 北京] L184: [^12]: [صنع مقاطعة تايوان، 1872-1887](https://doi.org/10.1163/9789004361003_023) — لين جيه
+⚠️  knowledge/ar/Lifestyle/mascot-culture-in-taiwan.md
+    [Beijing 北京] L91: كان مسار شونغ تسان (Xiong Zan) أقرب إلى الأحداث الحضرية. سجلت الوثائق الرسمية لحكومة مدينة
+    [Beijing 北京] L95: _شونغ تسان (Xiong Zan) وسياح منتزه يانمينغشان الوطني في يناير 2016، خلال أولدوضة بكين 2017
+⚠️  knowledge/ar/Lifestyle/national-highway-system.md
+    [Beijing 北京] L54: لم يكن اسمه الأصلي ماكساي؛ بل كان يُسمى "طريق بكين-كي لون الجديد" (Bei Ji Xin Lu). في 5 أب
+    [Beijing 北京] L286: [^16]: [بيان صحفي من وزارة العمل (لجنة العمل) (2006/6/7): لجنة العمل توضح وفيات حوادث العم
+    [Beijing 北京] L288: [^17]: [ويكيبيديا: نصب تذكاري للموتى في مشروع الطريق السريع بين بكين وتايوان](https://zh.w
+    [Beijing 北京] L292: [^19]: [مجلة كلاسيكال (تقرير خاص): لعنة شيويه مقابل الروح التايوانية](https://www.rhythmsm
+⚠️  knowledge/ar/Lifestyle/transportation-system.md
+    [Beijing 北京] L71: هذا الجدار الجغرافي شكل أولويات جميع مشاريع النقل الكبرى. قبل افتتاح نفق شويشان في 2006، ك
+    [Beijing 北京] L109: _منصة الخط الأحمر في محطة تايبيه الرئيسية للمترو، فبراير 2026. هنا نقطة التقاء خط تامشوي-ش
+⚠️  knowledge/ar/Music/taiwan-screen-scoring-from-cinema-to-games.md
+    [Beijing 北京] L137: في الألعاب، تخفي تايوان كوكبة من الملحنين. «الوفاء بالنذر» 2019 لفريق ريد كاندل، الملحن ال
+⚠️  knowledge/ar/Nature/cetaceans-of-taiwan.md
+    [Beijing 北京] L88: بدأ صيد الحيتان التجاري في تايوان على يد اليابانيين في خليج نانوان بكينتين عام 1913، واستؤ
+    [Beijing 北京] L151: [^8]: [تقرير Taipei Times حول صيد الحيتان](https://taipeitimes.com/News/feat/archives/2023
+⚠️  knowledge/ar/People/audrey-tang.md
+    [Beijing 北京] L389: استخدمت لاسم الكتاب «Plurality» رمزًا صينيًا واحدًا: ⿻ (يُكتب بالصينية «衆» وينطق بشكل مشاب
+⚠️  knowledge/ar/People/chen-yi.md
+    [Beijing 北京 計數不符] L124: 譯文 4 次 > zh 源 1 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ar/People/cheng-chou-yu-poet.md
+    [Beijing 北京] L110: صلة تشنغ تشو-يو بكينمن تعود لـ 1967. ذلك العام دُعي أول مرة من الجانب العسكري لزيارة جزيرة
+⚠️  knowledge/ar/People/freddy-lim.md
+    [Shanghai 上海] L200: - [«داغانغ كايشانغ» الماضي والحاضر (الجزء الأول): حياة قائد المهرجان الموسيقي بأسلوب هاي ب
+    [Shanghai 上海] L229: [^9]: ['داغانغ كايشانغ' الماضي والحاضر (الجزء الأول): حياة قائد المهرجان الموسيقي بأسلوب ه
+⚠️  knowledge/ar/People/lee-yang-badminton.md
+    [Beijing 北京] L317: [^3]: [أخبار اليوم NOWnews: لي يانغ من كينمن! والده لي جون-يو بـ«تربية صارمة» قال ذات مرة:
+⚠️  knowledge/ar/People/samuel-yin-yan-liang.md
+    [Beijing 北京 計數不符] L90: 譯文 13 次 > zh 源 2 次（多 11）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ar/People/su-beng.md
+    [Beijing 北京] L62: بعد تخرجه من واسيدا عام 1942، انتقل إلى الصين عن طريق تزكية من أحد زملائه. في ذلك العصر، ك
+⚠️  knowledge/ar/People/zheng-yong-xi.md
+    [Beijing 北京 計數不符] L41: 譯文 14 次 > zh 源 11 次（多 3）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ar/Society/benzopyrene-food-safety-incident.md
+    [Beijing 北京] L209: طرفا المايكروفون يتحدثان حتى بلغات مختلفة. في مؤتمر صحفي إدارة الغذاء والدواء في 6 يوليو، 
+⚠️  knowledge/ar/Society/doublethink-lab.md
+    [Beijing 北京] L248: [^16]: [تقرير أكسيوس: إصدار التقرير الكامل لـ DTL (2021-05-24)](https://www.axios.com/2021
+    [Beijing 北京] L250: [^17]: [بكين شنت حرب معلومات مضللة على تايوان قبل الانتخابات: تقرير (هونغ كونغ فري برس، 20
+⚠️  knowledge/ar/Society/generative-ai-and-taiwan-information-warfare.md
+    [Beijing 北京] L194: [^7]: [ASPI The Strategist: بينما كانت تايوان تصوت، قامت بكين بإغراق المنصات بصور رمزية لل
+⚠️  knowledge/ar/Society/media-and-press-freedom-in-taiwan.md
+    [Beijing 北京] L172: - [قسم الصحافة بجامعة بكين الوطنية](https://jschool.nccu.edu.tw/)، «مسح البيئة الإعلامية ا
+⚠️  knowledge/ar/Society/taiwan-unification-independence-spectrum.md
+    [Beijing 北京 計數不符] L40: 譯文 14 次 > zh 源 3 次（多 11）——疑似地名幻覺，逐行對照 zh
+⚠️  knowledge/ar/Society/thinking-taiwan-forum.md
+    [Beijing 北京] L63: تركيبة الكتّاب لها ميل محدد. الأكاديميون يشكلون الأغلبية: أساتذة جامعيون (الأستاذ المساعد 
+    [Beijing 北京] L116: الهيكل التحريري أيضًا تغير. من مدير تنفيذي واحد + قسم تحرير سابق، إلى \"لجنة تحرير مكونة م
+⚠️  knowledge/ar/Technology/ai-development-in-taiwan.md
+    [Shanghai 上海] L193: | **جامعة تشنغهاي (清華大學)** | مركز أبحاث الابتكار للذكاء الاصطناعي | التصنيع الذكي         
+    [Shanghai 上海] L324: [^5]: [أربع جامعات تايوان تنشئ مراكز أبحاث الذكاء الاصطناعي، ووزارة التكنولوجيا تستثمر 16 
+⚠️  knowledge/ar/Technology/digital-id-and-digital-government.md
+    [Beijing 北京] L99: > "لدى [唐鳳] سلطة القرار، ويمكنها تعديل الكود بنفسها، لذلك لا نحتاج إلى إبلاغ أي مسؤول في ب
+⚠️  knowledge/ar/Technology/taide.md
+    [China-mainland 中國大陸] L51: تتعلق المشكلة أيضًا بوجهة النظر؛ فمعظم بيانات تدريب الذكاء الاصطناعي العالمية باللغة الصين
+
+❌ 56 處可疑地理遷移（譯文提中國地點但 zh 源無對應原詞）— 需人審
+exit=1

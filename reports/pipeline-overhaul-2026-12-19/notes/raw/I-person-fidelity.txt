@@ -1,0 +1,409 @@
+### lang=en
+⚠️  knowledge/en/Art/matsu-biennial.md
+    [zh 源無「蔣經國」] L106: The Nan'ao Eight-Eight Tunnel has had four owners. It was originally a cave used by milita
+⚠️  knowledge/en/Geography/kaohsiung-city.md
+    [zh 源無「賴清德」] L228: However, attitudes toward urban rivers in Taiwan began to change around the time of the li
+    [zh 源無「賴清德」] L236: ![A tourist riverbank after Aihe remediation. In the 1960s, it was one of Taiwan's most se
+⚠️  knowledge/en/Geography/taiwan-urban-development-and-rural-urban-divide.md
+    [zh 源無「蔣介石」] L291: Chiang Kai-shek Expressway opened in 1978, rapidly developing cities along the route; Seco
+⚠️  knowledge/en/Geography/zhongshan-north-road-tiaotong.md
+    [zh 源無「蔣經國」] L169: **Grand Hotel Yuan Shan** (No. 1, Zhongshan North Road Section 4, Yuan Shan). This site wa
+⚠️  knowledge/en/Lifestyle/taiwan-healthcare-and-national-health-insurance.md
+    [zh 源無「李登輝」] L72: Tracing the timeline back, this system was actually in the making for 27 years. In 1968, t
+⚠️  knowledge/en/People/lai-ching-te.md
+    [zh 源無「蔣經國」] L38: Lai Ching-te, the 16th President of the Republic of China, was born in 1959 into a mining 
+    [zh 源無「蔣經國」] L188: [^2]: [Lai Ching-te — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B3%B4%E6%B8%85%E5%BE%B
+⚠️  knowledge/en/People/yang-chuan-kwang-asian-iron-man.md
+    [zh 源無「蔣經國」] L60: At the time, Taiwan was caught in international diplomatic isolation. When news of Yang's 
+⚠️  knowledge/en/People/zhu-zong-qing.md
+    [zh 源無「蔣介石」] L73: In 2001, Zhu assumed the directorship of the Chiang Kai-shek Cultural Center (the "Two Hal
+
+❌ 10 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=ja
+✅ 1310 檔無可疑人物替換
+exit=0
+### lang=ko
+✅ 1321 檔無可疑人物替換
+exit=0
+### lang=es
+⚠️  knowledge/es/Art/taiwan-public-art.md
+    [zh 源無「蔣介石」] L268: [^7]: [Wikipedia: Taipei 101/Estación World Trade Center](https://zh.wikipedia.org/zh-tw/%
+⚠️  knowledge/es/Culture/taiwanese-sensibility.md
+    [zh 源無「蔡英文」] L167: Aún más sutil es que la razón de la demolición expuesta públicamente por el alcalde [Tsai 
+⚠️  knowledge/es/Geography/keelung-city.md
+    [zh 源無「蔣介石」] L120: A partir de finales de los años 60, el puerto de Kaohsiung, gracias a su amplio hinterland
+⚠️  knowledge/es/History/ten-major-construction-projects.md
+    [zh 源無「蔣介石」] L40: «Si no lo hacemos hoy, nos arrepentiremos mañana». [^1] En noviembre de 1973, Chiang Kai-s
+    [zh 源無「蔣介石」] L58: En la narrativa oficial, los Diez Proyectos de Construcción a menudo se presentan como la 
+    [zh 源無「蔣介石」] L64: A pesar de ser considerado posteriormente un héroe del desarrollo económico, el entonces m
+    [zh 源無「蔣介石」] L102: [^1]: [Los Diez Proyectos de Construcción - Wikipedia](https://zh.wikipedia.org/zh-hant/%E
+    [zh 源無「蔣介石」] L118: [^10]: [Revelando la verdad histórica de los Diez Proyectos de Construcción de Chiang Kai-
+⚠️  knowledge/es/People/chen-shui-bian-controversial-president.md
+    [zh 源無「蔣介石」] L143: - «Aeropuerto Internacional Chiang Kai-shek» → «Aeropuerto Internacional Taiwan Taoyuan»
+⚠️  knowledge/es/People/lee-teng-hui.md
+    [zh 源無「蔣介石」] L64: Tras asumir la presidencia, Lee se enfrentó de inmediato a desafíos internos en el KMT. La
+⚠️  knowledge/es/Society/national-museum-of-taiwan-history.md
+    [zh 源無「蔣經國」] L55: En 1992, Lee Teng-hui visitó el Museo Provincial de Taiwán con Chiang Ching-kuo, y ordenó 
+⚠️  knowledge/es/Society/public-housing-justice.md
+    [zh 源無「蔣介石」] L149: También está Xinlong, junto al Salón Conmemorativo de Chiang Kai-shek: en 1986 costaba 47.
+    [zh 源無「蔣介石」] L360: [^9]: [新隆國宅（大家房屋）](https://www.great-home.com.tw/News/Detail.aspx?Num=4344) — Presentación
+⚠️  knowledge/es/Society/taiwan-sports-olympics.md
+    [zh 源無「蔡英文」] L85: La música es la misma, pero la letra es diferente. La misma melodía se canta en dos épocas
+⚠️  knowledge/es/Society/whole-of-society-defense-resilience.md
+    [zh 源無「蔡英文」] L45: La presidenta Tsai Ing-wen declaró en el Foro de Resiliencia Defensiva de Toda la Sociedad
+
+❌ 15 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=fr
+⚠️  knowledge/fr/Culture/taiwanese-sensibility.md
+    [zh 源無「蔡英文」] L167: Plus subtil encore, la raison de la démolition invoquée publiquement par le maire [Tsai In
+⚠️  knowledge/fr/Geography/keelung-city.md
+    [zh 源無「蔣介石」] L120: À partir de la fin des années 1960, le port de Kaohsiung, grâce à son vaste arrière-pays e
+⚠️  knowledge/fr/Geography/tamsui-xinyi-line.md
+    [zh 源無「蔣介石」] L63: Le tronçon Gare de Taipei-Mémorial national Chiang Kai-shek a ouvert le 24 décembre 1998. 
+    [zh 源無「蔣介石」] L65: Initialement, le tronçon Tamsui-Zhongshan a ouvert le 28 mars 1997, étant le premier segme
+    [zh 源無「蔣介石」] L67: Le 24 décembre 1998, le tronçon Gare de Taipei-Mémorial national Chiang Kai-shek a été off
+    [zh 源無「蔣介石」] L77: La période Beitou-Taipei Power Building s'est déroulée du 30 septembre 2012 au 23 novembre
+    [zh 源無「蔣介石」] L87: La ligne Xinyi est une ligne opérationnelle du Taipei Metro faisant partie de la ligne Tam
+    [zh 源無「蔣介石」] L91: La ligne Xinyi comprend 8 stations souterraines. Toutes les stations sont équipées de port
+⚠️  knowledge/fr/History/_History Hub.md
+    [zh 源無「蔣介石」] L53: ![Mémorial Chiang Kai-shek](/images/wiki/aeba97222b07.jpg)
+⚠️  knowledge/fr/History/criminal-code-article-100.md
+    [zh 源無「蔣介石」] L89: Les campus bougèrent les premiers. Les étudiants de Tsing-hua protestèrent contre l'entrée
+⚠️  knowledge/fr/History/taipei-air-raid-1945.md
+    [zh 源無「蔣介石」] L64: La mission du 31 mai fut exécutée par la 5e Air Force stationnée à Subic Bay, aux Philippi
+⚠️  knowledge/fr/History/taiwan-democratization-history.md
+    [zh 源無「蔣介石」] L80: Le 16 mars 1990, moins de neuf mois après les événements de Tiananmen, des étudiants de l'
+⚠️  knowledge/fr/History/taiwan-democratization.md
+    [zh 源無「蔣介石」] L165: Les chiffres sont flatteurs. Les défis sont bien réels. La guerre informationnelle en prov
+⚠️  knowledge/fr/History/white-shirt-army.md
+    [zh 源無「蔣介石」] L56: L'après-midi du 3 août 2013, Ketagalan Boulevard, devant la présidence à Taipei, a commenc
+⚠️  knowledge/fr/History/yuanshan-zoo.md
+    [zh 源無「蔣介石」] L130: Le 14 septembre 1986, sous les acclamations de centaines de milliers de citoyens, les anim
+⚠️  knowledge/fr/Nature/malayan-night-heron.md
+    [zh 源無「蔣介石」] L75: Le bihoreau malais a besoin de deux chose : une canopée haute pour nidifier et un sous-bas
+    [zh 源無「蔣介石」] L77: Ceci est précisément un sous-produit de la végétalisation de Taipei. Le parc forestière de
+⚠️  knowledge/fr/People/audrey-tang.md
+    [zh 源無「蔡英文」] L316: Après la fin du mouvement des fleurs, en avril 2014, Tsai Ing-wen, alors commissaire polit
+⚠️  knowledge/fr/People/chen-shui-bian-controversial-president.md
+    [zh 源無「蔣介石」] L143: - « Aéroport international Chiang Kai-shek » renommé « Aéroport international de Taïwan Ta
+⚠️  knowledge/fr/People/chi-po-lin.md
+    [zh 源無「蔣介石」] L98: Le 30 octobre 2013, un écran géant a été installé sur la Place de la Liberté du mémorial d
+⚠️  knowledge/fr/People/lai-ching-te.md
+    [zh 源無「陳水扁」] L54: En 1994, Lai Ching-te a été nommé directeur médical de l’hôpital universitaire de Cheng Ku
+    [zh 源無「陳水扁」] L58: ### L’inspiration de Chen Shui-bian : engagement dans la vie publique
+    [zh 源無「陳水扁」] L60: En 1994, Taïwan organisait ses premières élections législatives pour le poste de gouverneu
+    [zh 源無「李登輝」] L38: Lai Ching-te, 16e président de la République de Chine (Taïwan), est né en octobre 1959 dan
+    [zh 源無「李登輝」] L188: [^2]: [Lai Ching-te — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%B3%B4%E6%B8%85%E5%BE%B
+⚠️  knowledge/fr/People/lin-chi-er-astronaut.md
+    [zh 源無「蔣介石」] L179: > **✦** « En fait, nous sommes arrivés très tôt le dimanche, donc le dimanche et le lundi 
+    [zh 源無「蔣介石」] L206: L'enfant de deux ans et demi que ses parents avaient tenu dans leurs bras en quittant Taïw
+    [zh 源無「蔣介石」] L279: [^28]: [PTS News Network, Interview exclusive de l'astronaute taïwanais d'origine Kjell Li
+⚠️  knowledge/fr/People/lin-hwai-min.md
+    [zh 源無「蔣介石」] L84: Mais Lin Hwai-min n'oublie jamais sa responsabilité locale malgré le succès international.
+⚠️  knowledge/fr/Politics/eternal-parliament.md
+    [zh 源無「蔣介石」] L74: ![Étudiants du mouvement Wild Lily assis en protestation sur la place de la statue de Chia
+    [zh 源無「蔣介石」] L76: _Mars 1990, mouvement étudiant Wild Lily : des étudiants manifestent sur la place de la st
+    [zh 源無「蔣介石」] L108: Le 16 mars 1990, neuf étudiants de l'Université nationale de Taïwan s'assirent en protesta
+⚠️  knowledge/fr/Society/falun-gong-in-taiwan.md
+    [zh 源無「蔣介石」] L45: Le PCC justifiait sa répression par le caractère « hautement organisé » et le « grand nomb
+    [zh 源無「蔣介石」] L51: Un indicateur plus vérifiable est celui des grands événements. Le 18 octobre 2025, plus de
+    [zh 源無「蔣介石」] L94: [^7]: [Plus de cinq mille pratiquants de Falun Gong forment des caractères à la place de l
+⚠️  knowledge/fr/Society/social-movements-and-civic-participation.md
+    [zh 源無「蔣介石」] L90: **Lieu :** place du Mémorial Chiang Kai-shek (aujourd'hui place de la Liberté)
+    [zh 源無「蔣介石」] L303: [^1]: [Wikipédia : Mouvement des Lys sauvages](https://zh.wikipedia.org/zh-tw/%E9%87%8E%E7
+⚠️  knowledge/fr/Society/wild-lily-student-movement.md
+    [zh 源無「蔣介石」] L34: > **En 30 secondes :** En mars 1990, des étudiants universitaires taïwanais ont occupé la 
+    [zh 源無「蔣介石」] L36: Le 16 mars 1990, les premiers étudiants à s'installer sur la place du Mémorial de Chiang K
+
+❌ 43 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=de
+⚠️  knowledge/de/Art/mountain-makers-tsmc-documentary.md
+    [zh 源無「蔣介石」] L191: - [Chiang Kai-shek](/de/people/tsmc-morris-chang) — Der Protagonist, der nicht vor der Kam
+⚠️  knowledge/de/Art/taiwan-travelogue.md
+    [zh 源無「蔣經國」] L157: Fünf Jahre später, im Frühjahr 2020, veröffentlichte Chiang Ching-kuo[^34] ein Buch. Der E
+⚠️  knowledge/de/Art/taiwanese-cinema.md
+    [zh 源無「蔣經國」] L359: [^29]: [Golden Horse Awards – Wikipedia](https://zh.wikipedia.org/wiki/%E9%87%91%E9%A6%AC%
+⚠️  knowledge/de/Economy/acer-pc-industry-pioneer.md
+    [zh 源無「蔣經國」] L118: Ende 2004 trat Shih Zhen-rong (Chiang Ching-kuo) zurück und übergab das Ruder an Wang Zhen
+⚠️  knowledge/de/Geography/keelung-city.md
+    [zh 源無「蔣介石」] L120: Ab dem Ende der 1960er Jahre überholte der Hafen von Kaohsiung aufgrund seines weitläufige
+⚠️  knowledge/de/Geography/penghu-county.md
+    [zh 源無「蔣介石」] L128: Am 25. Mai 2002 um 15:28 Uhr startete China Airlines Flug 611 vom internationalen Flughafe
+⚠️  knowledge/de/Geography/yongkang-street.md
+    [zh 源無「馬英九」] L47: > **30-Sekunden-Überblick:** Die Yongkang-Straße erstreckt sich von der Xinyi Road Abschni
+    [zh 源無「馬英九」] L59: Zwei Minuten nördlich geht man zur Qingtian Street 7 Alley 6, wo **die japanische Wohnanla
+    [zh 源無「馬英九」] L83: Diese japanische Wohnanlage wurde **1931** (Shōwa 6) erbaut und ist ein „japanisch-westlic
+    [zh 源無「馬英九」] L87: Der Nachfolger war **Ma Ying-jeou** (geboren 1899, gestorben 1979), ein Geologe aus Liaoni
+    [zh 源無「馬英九」] L89: Von Adachi Hitoshi bis Ma Ying-jeou waren beide **Geologen, studierten an der Kaiserlichen
+    [zh 源無「馬英九」] L91: Nach dem Tod von Ma Ying-jeou im Jahr 1979 diente das Haus weiterhin als Wohnsitz für Mita
+⚠️  knowledge/de/History/taiwan-piracy-era.md
+    [zh 源無「蔣介石」] L124: Im Jahr 1987, fünf Jahre vor der großen Gesetzesänderung des Urheberrechts und im selben J
+⚠️  knowledge/de/People/froggy-chiu.md
+    [zh 源無「蔡英文」] L112: - [Die YouTube-Industrie und Kultur in Taiwan](/de/culture/taiwan-youtuber-industry) — Von
+⚠️  knowledge/de/People/huang-shan-liao.md
+    [zh 源無「蔡英文」] L109: Die Zahlen sind erstaunlich. Die offizielle jährliche Rangliste von Eslite bestätigt: 2021
+    [zh 源無「蔣經國」] L109: Die Zahlen sind erstaunlich. Die offizielle jährliche Rangliste von Eslite bestätigt: 2021
+⚠️  knowledge/de/People/tsmc-morris-chang.md
+    [zh 源無「蔣介石」] L234: # Morris Chang (Chiang Kai-shek)
+⚠️  knowledge/de/People/yang-chuan-kwang-asian-iron-man.md
+    [zh 源無「蔣經國」] L84: Seine Existenz beeinflusste die nachfolgende Generation der taiwanesischen Athleten, einsc
+    [zh 源無「蔣經國」] L86: Die Ausgangspunkte dieser beiden Wege sind sehr unterschiedlich: Yang Chuan-kwang war ein 
+⚠️  knowledge/de/People/zhu-zong-qing.md
+    [zh 源無「蔣介石」] L73: Im Jahr 2001 übernahm Chu Tsung-ching die Leitung des National Chiang Kai-shek Cultural Ce
+⚠️  knowledge/de/Society/encyclopedia-of-taiwan.md
+    [zh 源無「蔡英文」] L34: „Tsai Ing-wen war stets der Meinung, dass wir eine ‚Taiwan Enzyklopädie‘ benötigen, ein We
+⚠️  knowledge/de/Society/national-holidays.md
+    [zh 源無「蔣經國」] L266: [^13]: [Die Herkunft des Verfassungsfestes](https://www.thenewslens.com/) — Eine Zusammens
+⚠️  knowledge/de/Society/taiwan-disaster-volunteer-culture.md
+    [zh 源無「陳水扁」] L147: ## „Wir sind alle Menschen hier“: Die Prophezeiung Chen Shui-bians
+⚠️  knowledge/de/Society/taiwan-political-landscape-and-electoral-system.md
+    [zh 源無「蔡英文」] L69: Die Krise der Richterstellen war die schärfste konstitutionelle Herausforderung dieser Pha
+
+❌ 42 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=vi
+⚠️  knowledge/vi/Art/taiwan-travelogue.md
+    [zh 源無「蔡英文」] L155: Năm năm sau đó, vào mùa xuân năm 2020, nhà xuất bản Chương Sơn tung ra một cuốn sách. Bìa 
+    [zh 源無「蔡英文」] L168: - [Văn học thời kỳ Nhật thuần](/vi/art/taiwanese-literature-during-japanese-rule) — Bối cả
+⚠️  knowledge/vi/Culture/divine-pig-festival.md
+    [zh 源無「蔡英文」] L34: > **30 giây tóm tắt:** Văn hóa Thần Lợn là truyền thống tế tác của cộng đồng Hán Việt tại 
+    [zh 源無「蔡英文」] L44: Nguồn gốc của cuộc thi lợn dâng lên Người Anh Hùng có thể được theo dõi về năm 1847 (năm 2
+    [zh 源無「蔡英文」] L120: [^2]: [LỄ Người Anh Hùng Và Văn Hóa Thần Lợn — Cổng Thông Tin Kiến Thức Nông Nghiệp](https
+    [zh 源無「蔣介石」] L66: Lễ hội Thần Lợn tại khu vực Đại Xí có cấu trúc riêng biệt. Lê Kiến Băng (1858–1948) tổng g
+⚠️  knowledge/vi/Culture/national-palace-museum.md
+    [zh 源無「蔣介石」] L43: Năm 1965, kỷ niệm 100 năm sinh nhật của Tưởng Giới Thạch, Kinh tài trường Trung Hoa tại Ng
+⚠️  knowledge/vi/Culture/taiwanese-shadow-puppetry.md
+    [zh 源無「蔡英文」] L76: Thái Anh Văn (1995) khi qua đời, đã qua hơn bảy mươi năm kể từ lần đầu lên sân khấu biểu d
+    [zh 源無「賴清德」] L76: Thái Anh Văn (1995) khi qua đời, đã qua hơn bảy mươi năm kể từ lần đầu lên sân khấu biểu d
+⚠️  knowledge/vi/Culture/walking-through-the-past-together.md
+    [zh 源無「賴清德」] L191: Một năm rưỡi sau khi bộ phim kết thúc phát sóng, vào tháng 2 năm 1990, Tạp chí Thế giới (天
+⚠️  knowledge/vi/Food/sanxia-tea.md
+    [zh 源無「蔡英文」] L57: Trong khu vực Xuổng Sơn Trù, "Quán Trà Thành Phòng" được truyền lại qua nhiều thế hệ là b
+    [zh 源無「蔡英文」] L103: [^1]: [Đi sâu vào đời sống nông dân trà xuất sắc Thái Anh Văn](https://smiletaiwan.cw.com.
+⚠️  knowledge/vi/Food/stinky-tofu.md
+    [zh 源無「蔡英文」] L32: Vào thập niên 1950, phố đi bộ ở Đài Thành thường ngập trong mùi hương thơm đặc trưng từ qu
+⚠️  knowledge/vi/Geography/administrative-divisions-of-taiwan.md
+    [zh 源無「蔣介石」] L38: Vào năm 1684, sau khi Trung Quốc hiếu khách nhập thế giới, họ ban đầu thực hiện chính sách
+    [zh 源無「蔣介石」] L55: | **Thời kỳ cuối hiếu khách** | Tưởng Giới Thạch | Tỉnh Đài Loan                | Xây dựng
+    [zh 源無「蔣介石」] L64: - **Tỉnh ba quận** (Keo Kiên): Kỷ niệm Tưởng Giới Thạch (nhân vật năm 1885).
+    [zh 源無「蔣介石」] L92: [^5]: [Thời kỳ hiếu khách của Đài Loan - Ba Người](https://www.3people.com.tw/%E7%9F%A5%E8
+    [zh 源無「蔣介石」] L100: [^9]: [Gần như thành hiện thực "thành phố Bảo Văn": Những đề xuất hành chính của Đài Loan 
+⚠️  knowledge/vi/Geography/taipei-101.md
+    [zh 源無「蔡英文」] L130: [^5]: [Báo Tuổi Trẻ: Tái khai thác quá khứ của Thái Anh Văn](https://www.mirrormedia.mg/st
+    [zh 源無「蔡英文」] L132: [^6]: [Threads: Di dịch 101 diễn ra vào tháng 1 năm 1998, Thái Anh Văn là người đứng đầu](
+    [zh 源無「賴清德」] L130: [^5]: [Báo Tuổi Trẻ: Tái khai thác quá khứ của Thái Anh Văn](https://www.mirrormedia.mg/st
+⚠️  knowledge/vi/History/taiwan-malaria-eradication.md
+    [zh 源無「蔣介石」] L168: [^2]: Đại học Quốc gia Đài Loan (National Taiwan Normal University)，〈Tưởng Giới Thạch (Liê
+⚠️  knowledge/vi/History/tamkang-high-school.md
+    [zh 源無「蔡英文」] L46: Vào ngày 9 tháng 3 năm 1914, Trường Tân Trúc được thành lập và đã được chính phủ Nhật Bản 
+    [zh 源無「蔡英文」] L78: Chúng không phải là nền tảng ngoại cảnh, mà là những bằng chứng của lịch sử. Dữ liệu từ Tr
+    [zh 源無「蔡英文」] L110: [^3]: [Trung tâm Lịch sử Trường học Tamkang High School, «Trường Tân Trúc và Trường Nữ Tân
+    [zh 源無「蔡英文」] L116: [^6]: [Taiwan Tourism Administration, “Oxford College”](https://eng.taiwan.net.tw/m1.aspx?
+⚠️  knowledge/vi/Music/elephant-gymnastics.md
+    [zh 源無「蔡英文」] L97: Buổi biểu diễn cuối cùng mang tên «See You Then», diễn ra vào tháng 2 năm 2015. Năm 2016, 
+    [zh 源無「蔡英文」] L99: Sau khi Thái Anh Văn trở lại Kaohsiung vào năm 2016, anh từng nói: “Điều tôi muốn làm nhất
+    [zh 源無「蔡英文」] L148: Tại buổi diễn Elysium năm 2023, Kai-Hsiang (Thái Anh Văn) phát biểu bằng bản dịch, để lại 
+⚠️  knowledge/vi/Music/hsien-ching-chen.md
+    [zh 源無「蔡英文」] L178: Quay lại đêm 27 tháng 6 năm 2026. Lần thứ 37 của Giải Kim Khúc, Chen Hiên Tĩnh một lần nhậ
+⚠️  knowledge/vi/Nature/formosan-rock-macaque.md
+    [zh 源無「蔡英文」] L90: - [Thái Anh Văn: Khi nhà ngoại gia trở thành nhà khảo cổ](/vi/people/robert-swinhoe-natura
+    [zh 源無「蔡英文」] L101: [^4]: [Khỉ Đài Loan: Lần đầu tiên của Thái Anh Văn và đặt tên _Macaca cyclopis_ - Bảo tàng
+    [zh 源無「蔡英文」] L103: [^5]: [Thứ ăn hoang dã mà Thái Anh Văn thấy - Báo nông nghiệp](https://www.agriharvest.tw/
+⚠️  knowledge/vi/People/ao-and-mountain-band.md
+    [zh 源無「蔡英文」] L40: Thái Anh Văn vừa mua một chiếc synthesizer. Isan vừa mua một thiết bị Pad.
+    [zh 源無「蔡英文」] L48: Tên nhóm "Nẻo Và Núi" không có nền tảng địa phương hay người dân bản địa nào, chỉ là cách 
+    [zh 源無「蔡英文」] L65: Trong giai đoạn đại học, họ duy trì sự hợp tác nhóm, thứ cấu đơn giản: Thái Anh Văn chơi g
+    [zh 源無「蔡英文」] L95: Năm 2022 là một năm quan trọng với Nẻo Và Núi. Năm ấy, bạn thân của Thái Anh Văn khuất.
+    [zh 源無「蔡英文」] L97: Việc này có ảnh hưởng trực tiếp đến Thái Anh Văn: cô rời chính thức khỏi công việc; cô tập
+    [zh 源無「蔡英文」] L105: > **✦** Thái Anh Văn trong lời phỏng vấn nói rằng cô không muốn làm nhạc dance truyền thốn
+⚠️  knowledge/vi/People/lin-liang-childrens-literature.md
+    [zh 源無「賴清德」] L37: Mùa hè năm 1944 ở Tràm Châu, nam thanh 21 tuổi Lại Thanh Đức đứng bên bờ sông Kiều Long mộ
+    [zh 源無「賴清德」] L41: Gia đình mất đi trụ cột chính. Lại Thanh Đức với tư cách con trai lớn, dưới đây còn hai an
+    [zh 源無「賴清德」] L49: 📝 **Ghi chú của người tổ chức triển lãm:** Sự "nhẹ nhàng" suốt đời của Lại Thanh Đức cũng 
+⚠️  knowledge/vi/People/peng-ming-min.md
+    [zh 源無「蔣介石」] L79: Mùa hè năm 1964, Bành Minh Mẫn cùng các sinh viên Tạ Thông Mẫn và Ngụy Đình Triều đã cùng 
+⚠️  knowledge/vi/People/tsai-heipi.md
+    [zh 源無「蔡英文」] L112: > **✦** "Bởi vì bạn không bao giờ biết mình sẽ gặp những ai, nhìn thấy những cảnh đẹp nào 
+    [zh 源無「蔡英文」] L183: [^6]: [Facebook Hiệp hội Giao thông Đài Loan: Buổi nói chuyện chuyên đề giao thông 5/6 mời
+    [zh 源無「蔡英文」] L197: [^13]: [Đài phát thanh giáo dục quốc lập (Chuyển tiếp tin tức Yahoo): Giới thiệu giao thôn
+    [zh 源無「蔡英文」] L201: [^15]: [Threads: Bài đăng sách giáo khoa của Thái Anh Văn "Là Thái Hắc Bì!" (2026-07-28)](
+    [zh 源無「蔡英文」] L207: [^18]: [Instagram: Bài đăng tốt nghiệp của Thái Anh Văn (2026-05-08)](https://www.instagra
+⚠️  knowledge/vi/People/yin-haiguang-liberalism-philosopher.md
+    [zh 源無「蔡英文」] L56: Năm 1960 là một đoạn phân cách. Thái Anh Văn thông qua sửa đổi "Điều khoản tạm thời về chi
+⚠️  knowledge/vi/Society/encyclopedia-of-taiwan.md
+    [zh 源無「蔡英文」] L34: "Chủ tịch Tổng thống Chen Shui-bian (Thái Anh Văn) luôn tin rằng chúng ta cần có một bộ "E
+⚠️  knowledge/vi/Society/taiwan-tv-content-rating-system.md
+    [zh 源無「蔡英文」] L32: Tháng 7 năm 1993, cửa các rạp chiếu ở phố phường Đài Bắc lại xuất hiện một khung cảnh lạ: 
+
+❌ 55 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=id
+⚠️  knowledge/id/Economy/industrial-transformation-from-manufacturing-to-innovation.md
+    [zh 源無「李登輝」] L59: Pada awal 1960-an, Taiwan menghadapi hambatan skala pasar dalam industrialisasi penggantia
+    [zh 源無「李登輝」] L238: [^3]: [Kawasan Ekspor Pemrosesan Kaohsiung — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9
+⚠️  knowledge/id/Geography/songshan-xindian-line.md
+    [zh 源無「蔣介石」] L179: > Yang paling patut diperhatikan dari Jalur Wanda bukan karena ia baru selesai 2027, melai
+⚠️  knowledge/id/Geography/yongkang-street.md
+    [zh 源無「馬英九」] L83: Asrama bergaya Jepang ini dibangun pada **tahun 1931** (Tahun Showa ke-6) oleh Universitas
+    [zh 源無「馬英九」] L87: Penggantinya adalah **Ma Ying-jeou** (1899-1979), seorang Tiongkok dari Liaoning, yang mer
+    [zh 源無「馬英九」] L89: Dari Adachi Hitoshi ke Ma Ying-jeou, kedua penghuni rumah ini **adalah ahli geologi, kedua
+    [zh 源無「馬英九」] L91: Setelah kematian Ma Ying-jeou pada tahun 1979, rumah ini terus digunakan sebagai asrama st
+    [zh 源無「馬英九」] L93: ![Qing Tian No. 76 (Rumah Ma Ying-jeou), Qing Tian Street No. 76, Da'an District, Taipei C
+    [zh 源無「馬英九」] L98: Qing Tian No. 76, Casa Violet, dan rumah Ma Ying-jeou (di Wenzhou Street sebelah) serta ru
+⚠️  knowledge/id/Geography/zhongshan-north-road-tiaotong.md
+    [zh 源無「蔣經國」] L102: Pada tanggal 7 Desember 1949, pemerintah Nasionalis mengumumkan pemindahan ke Taiwan. Chia
+    [zh 源無「蔣經國」] L262: [^17]: [Arsip Nasional Taiwan - Pemindahan Pemerintah Nasionalis pada Tahun 1949](https://
+⚠️  knowledge/id/Nature/malayan-night-heron.md
+    [zh 源無「蔣介石」] L75: Malayan Night Heron membutuhkan dua hal: kanopi pohon tinggi untuk bersarang, dan lapisan 
+⚠️  knowledge/id/People/lin-chi-er-astronaut.md
+    [zh 源無「蔣介石」] L181: > **✦**「Kami sampai hari Minggu pagi sekali, jadi Minggu dan Senin dipakai untuk menjelaja
+⚠️  knowledge/id/People/lin-chia-chen-singer.md
+    [zh 源無「蔣介石」] L153: Gambar yang dipakai artikel ini semuanya bukan milik Lin Chia-chen sendiri atau lokasi per
+⚠️  knowledge/id/People/lu-hsiu-yan.md
+    [zh 源無「蔡英文」] L44: > **Ringkasan 30 detik**: Lu Hsiu-yen, lahir 31 Agustus 1961 di distrik Anli, Kota Keelung
+⚠️  knowledge/id/People/muyao4.md
+    [zh 源無「蔡英文」] L110: Oleh karena itu, "alami" dari Kamis bukan berarti tidak terdesain, melainkan desainnya dis
+⚠️  knowledge/id/Politics/political-donation-transparency.md
+    [zh 源無「賴清德」] L119: Pemilihan presiden ke-12 pada tahun 2008—Ma Ying-jeou melawan Lai Ching-te—adalah pemilu p
+⚠️  knowledge/id/Society/falun-gong-in-taiwan.md
+    [zh 源無「蔣介石」] L45: Alasan penindasan Partai Komunis Tiongkok adalah organisasinya yang "ketat" dan jumlah ang
+    [zh 源無「蔣介石」] L51: Sebuah "indikator aktif" yang relatif dapat diverifikasi adalah kegiatan besar mereka. 18 
+    [zh 源無「蔣介石」] L94: [^7]: [Lebih Lima Ribu Praktisi Falun Gong Susun Karakter di Taman Nasional Chiang Kai-she
+⚠️  knowledge/id/Society/public-housing-justice.md
+    [zh 源無「蔣介石」] L155: Masih ada Perumahan Negara Hsinlung, di sisi Cagar Peringatan Chiang Kai-shek, 1986 awalny
+    [zh 源無「蔣介石」] L372: [^9]: [Rumah Negara Xinlong (Dajia Fangwu)](https://www.great-home.com.tw/News/Detail.aspx
+⚠️  knowledge/id/Technology/tasa-taiwan-space-agency.md
+    [zh 源無「蔡英文」] L357: [^28]: [Executive Yuan: Pengumuman draf Regulasi Pendirian National Space Center](https://
+
+❌ 31 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=pt
+⚠️  knowledge/pt/About/how-an-article-is-born.md
+    [zh 源無「蔡英文」] L156: Tsai Ing-wen | Tsai Ing-wen
+    [zh 源無「蔡英文」] L157: Tsai Ing-wen: Da menina de Zuoying, Kaohsiung, à três vezes campeã mundial de badminton; a
+⚠️  knowledge/pt/Art/post-martial-law-taiwanese-literature.md
+    [zh 源無「蔣介石」] L31: Na noite de 15 de julho de 1987, Chiang Kai-shek anunciou a revogação da Lei Marcial[^1]. 
+⚠️  knowledge/pt/Culture/ethnic-groups.md
+    [zh 源無「蔣經國」] L34: A fumaça subia. Este é um ritual indígena: a fumaça guia os espíritos ancestrais para que 
+⚠️  knowledge/pt/Culture/taiwan-character-of-the-year.md
+    [zh 源無「陳水扁」] L57: A eleição da Palavra do Ano em Taiwan imita o "Kanji do Ano" do Japão. A primeira edição f
+⚠️  knowledge/pt/Geography/penghu-county.md
+    [zh 源無「蔣介石」] L130: Às 15h28 de 25 de maio de 2002, o voo 611 da China Airlines decolou do Aeroporto Internaci
+⚠️  knowledge/pt/History/taiwan-fishery-modernization.md
+    [zh 源無「蔣經國」] L167: [^9]: [臺灣漁業政策研究](https://www.ccasf.org.tw/Publications/Detail/dc3bd488b54c4a309e64220352b7
+⚠️  knowledge/pt/Lifestyle/national-highway-system.md
+    [zh 源無「蔣介石」] L65: Sobre a rodovia Sun Yat-sen, a versão mais conhecida é esta: com um só sinal de Chiang Kai
+    [zh 源無「蔣介石」] L72: > A narrativa comum comprime um processo de doze anos, três ministros das Comunicações e t
+    [zh 源無「蔣介石」] L74: A responsável pelo expropriação de terras para a rodovia era a "Seção de Direitos de Passa
+⚠️  knowledge/pt/Lifestyle/taiwan-hairstyles.md
+    [zh 源無「蔡英文」] L23: > **Visão geral em 30 segundos:** Em 1969, o Ministério da Educação da República da China 
+    [zh 源無「蔡英文」] L35: Em julho de 2005, centenas de estudantes protestaram diante do Ministério da Educação cont
+    [zh 源無「蔡英文」] L130: [^5]: O Taipei Times de 2021-01-17 cita a declaração do ministro Tsai Ing-wen após a manif
+⚠️  knowledge/pt/People/audrey-tang.md
+    [zh 源無「蔡英文」] L316: Após o Flores de Girassol, em abril de 2014, Tsai Ing-wen (a então comissária) participou 
+⚠️  knowledge/pt/People/chen-shui-bian-controversial-president.md
+    [zh 源無「李登輝」] L89: O Partido Nacionalista se dividiu: Lee Teng-hui, indicado pelo partido, e Song Qingchu, qu
+    [zh 源無「李登輝」] L97: > | Lee Teng-hui   | Partido Nacionalista             | 2.925.513 | 23,10%      |
+⚠️  knowledge/pt/People/hatta-yoichi.md
+    [zh 源無「蔣介石」] L71: O incidente de decapitação da estátua de Hatta Yoichi em 2017 levou a complexidade desta h
+⚠️  knowledge/pt/People/lin-chi-er-astronaut.md
+    [zh 源無「蔣介石」] L281: [^28]: [PTS News, entrevista exclusiva com astronauta taiwanês-americano da NASA Lin Kuei-
+⚠️  knowledge/pt/People/peng-ming-min.md
+    [zh 源無「蔣介石」] L79: No verão de 1964, Peng Ming-min e os estudantes Hsieh Tsung-min e Wei Ting-chao redigiram 
+⚠️  knowledge/pt/Politics/eternal-parliament.md
+    [zh 源無「蔣介石」] L74: ![Estudantes do Movimento Wild Lily sentados em protesto na Praça da Memória Chiang Kai-sh
+    [zh 源無「蔣介石」] L76: _Março de 1990, Movimento Wild Lily: estudantes realizam um protesto sentado na Praça da M
+    [zh 源無「蔣介石」] L108: Em 16 de março de 1990, nove estudantes da Universidade Nacional de Taiwan sentaram-se em 
+⚠️  knowledge/pt/Society/taiwan-sports-olympics.md
+    [zh 源無「蔡英文」] L85: A melodia é a mesma, mas as letras são diferentes. A mesma melodia foi cantada em dois tem
+
+❌ 23 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=ru
+⚠️  knowledge/ru/Art/golden-horse-awards.md
+    [zh 源無「蔣介石」] L145: ![Пресс-зона на красной дорожке 55-й премии «Золотая лошадь», на черных трибунах лишь неск
+    [zh 源無「蔣介石」] L146: _17 ноября 2018 года, день церемонии. Пресс-зона на красной дорожке 55-й премии «Золотая л
+    [zh 源無「蔣介石」] L275: [^19]: [Хроника событий 1979 (Исполнительный комитет кинофестиваля «Золотая кобыла» Тайбэй
+⚠️  knowledge/ru/Culture/mandarin-language-movement.md
+    [zh 源無「蔣介石」] L104: После отмены военного положения 15 июля 1987 года контроль над языком начал ослабевать. Со
+⚠️  knowledge/ru/Geography/songshan-xindian-line.md
+    [zh 源無「蔣介石」] L169: Линия Ваньда-Чжуньхо — это первый этап «линии Ваньда — Чжуньхо — Шюлинь» (кратко — линия В
+    [zh 源無「蔣介石」] L179: > Главное в линии Ваньда — не то, что она завершится только в 2027 году, а то, что она вли
+⚠️  knowledge/ru/History/white-shirt-army.md
+    [zh 源無「蔣介石」] L56: Днем 3 августа 2013 года проспект Кейдаолан перед Президентским дворцом в Тайбэе начал «бе
+⚠️  knowledge/ru/People/chi-po-lin.md
+    [zh 源無「蔣介石」] L98: 30 октября 2013 года на Площади Свободы у Мемориала Чан Кайши в Тайбэе был установлен огро
+⚠️  knowledge/ru/People/peng-ming-min.md
+    [zh 源無「蔣介石」] L79: Летом 1964 года Пэн Минминь совместно со студентами Се Цунминем и Вэй Тинчжао подготовил «
+⚠️  knowledge/ru/Society/taiwan-eswatini-relations.md
+    [zh 源無「蔣介石」] L200: Она прошла путь от соглашения о техническом сотрудничестве 1969 года до полки SUPERSPAR 20
+⚠️  knowledge/ru/Society/wild-lily-student-movement.md
+    [zh 源無「蔣介石」] L34: > **30-секундный обзор:** В марте 1990 года тайваньские студенты провели сидячую забастовк
+    [zh 源無「蔣介石」] L36: 16 марта 1990 года самые первые студенты, севшие на площадь Мемориального зала Чан Кайши, 
+    [zh 源無「蔣介石」] L55: 16 марта студенты Тайваньского университета Чжоу Кэжэнь, Ян Хунжэнь, Хэ Цуньсянь и несколь
+
+❌ 13 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=ar
+⚠️  knowledge/ar/Economy/acer-pc-industry-pioneer.md
+    [zh 源無「蔣經國」] L95: الشخص الذي فك العقدة كان المدير العام لين شينمينغ (Lin Chen-ming). لقد فكر طويلاً، وقدم لش
+    [zh 源無「蔣經國」] L118: في أواخر عام 2004، تقاعد شينغ رونغ (Chiang Ching-kuo) وسلم القيادة إلى وانغ تشانغتانغ (Wan
+    [zh 源無「蔣經國」] L182: > انفصلت Asus عن Acer بسبع سنوات. قامت Acer بتفويض التصنيع لـ Wistron في عام 2000، بينما ل
+⚠️  knowledge/ar/Food/stinky-tofu.md
+    [zh 源無「蔣介石」] L66: في متجر "تشيانغ كاي شيك" التقليدي، يعمل منذ عام 1956 في الموقف، حيث يُظهر التوفو الرائحة ا
+    [zh 源無「蔣介石」] L96: [^7]: [متجر "تشيانغ كاي شيك" مائة عام: تقديم وجبات التوفو الرائحة من جيل إلى جيل - مدونة ا
+⚠️  knowledge/ar/Geography/keelung-city.md
+    [zh 源無「蔣介石」] L120: بدءًا من أواخر الستينيات، تجاوز ميناء كاوهسيونغ ميناء كيلونغ المحدود بظهيره، مستفيدًا من ظ
+⚠️  knowledge/ar/Geography/penghu-county.md
+    [zh 源無「蔣介石」] L130: في 25 مايو 2002، الساعة 3:28 مساءً، أقلعت رحلة الخطوط الجوية الصينية رقم 611 من مطار تشيان
+⚠️  knowledge/ar/Geography/songshan-xindian-line.md
+    [zh 源無「蔣介石」] L53: خط شينديان من محطة قاعة تشيانغ كاي شيك التذكارية إلى محطة شينديان، بطول 11.2 كيلومترًا، اف
+    [zh 源無「蔣介石」] L57: في 24 ديسمبر 1998، افتتح مقطع خط شينديان الشمالي من قاعة تشيانغ كاي شيك التذكارية إلى غو ت
+    [zh 源無「蔣介石」] L63: بين شيمن وقاعة تشيانغ كاي شيك التذكارية، يمتد خط بطول 1.6 كيلومتر. خط شياونانمن بالكامل تح
+    [zh 源無「蔣介石」] L65: لكن خط شياونانمن لم يكن للركاب في البداية. سُمّي أصلًا "مسار الصيانة"، بُني بالتزامن مع خط
+    [zh 源無「蔣介石」] L69: في 24 ديسمبر 1999، مع افتتاح مقطع خط بانان من قاعة البلدية إلى لونغشان تسي، استُخدم الخط ق
+    [zh 源無「蔣介石」] L71: ركاب خط شياونانمن خلال فترة التشغيل المستقل، بجانب ركاب التنقل بين محطات شيمن، شياونانمن، 
+⚠️  knowledge/ar/History/_History Hub.md
+    [zh 源無「蔣介石」] L55: ![قصر تشيانغ كاي شيك التذكاري](/images/wiki/aeba97222b07.jpg)
+⚠️  knowledge/ar/History/criminal-code-article-100.md
+    [zh 源無「蔣介石」] L89: الحرم الجامعي تحرك أولاً. احتج طلاب تسينغ هوا على دخول مكتب التحقيق للحرم دون إخطار الجامع
+⚠️  knowledge/ar/History/white-shirt-army.md
+    [zh 源無「蔣介石」] L56: في ظهر 3 أغسطس 2013، بدأ شارع كيتاغالان أمام القصر الرئاسي في تايبيه يتحول إلى اللون الأبي
+⚠️  knowledge/ar/History/yuanshan-zoo.md
+    [zh 源無「蔣介石」] L130: في 14 سبتمبر 1986، انطلقت حيوانات يوان شان في وداع مئات الآلاف من المواطنين، وقطعت 14.3 كي
+⚠️  knowledge/ar/Music/labor-exchange-band.md
+    [zh 源無「蔣介石」] L42: بدأت حركة معارضة سد ميومون في أواخر عام 1992 [^3]. كانت الحكومة تخطط لبناء سد في ميومون بم
+⚠️  knowledge/ar/Music/sodagreen.md
+    [zh 源無「蔣介石」] L349: بعد ثلاثة أشهر، في 30 مايو 2023: عاد تاريخ 30 مايو مجددًا: أقامت Sodagreen حفلاً غنائيًا م
+⚠️  knowledge/ar/Nature/malayan-night-heron.md
+    [zh 源無「蔣介石」] L75: يحتاج مالك الحزين أسود التاج لشيئين: مظلة شجرية عالية للبناء العش، وطبقة سفلية مفتوحة من ا
+    [zh 源無「蔣介石」] L77: هذا بالضبط منتج ثانوي لتخضير تايبيه. حديقة دا آن للغابات التي افتتحت 1994، وأشجار الكافور 
+⚠️  knowledge/ar/People/chi-po-lin.md
+    [zh 源無「蔣介石」] L98: في 30 أكتوبر 2013، نُصبت شاشة عرض ضخمة في ساحة الحرية بساحة تشيانغ كاي شيك التذكارية في تا
+⚠️  knowledge/ar/People/lin-chi-er-astronaut.md
+    [zh 源無「蔣介石」] L186: > (وصلنا فعلياً باكراً جداً يوم الأحد، لذا استغلينا الأحد والاثنين للاستكشاف. اليوم الأول 
+    [zh 源無「蔣介石」] L217: ذلك الطفل الذي حملاه والداه وغادرا تايوان وعمره سنتان ونصف، طاف في الـ 46 من عمره على ارتف
+    [zh 源無「蔣介石」] L290: [^28]: [شبكة أخبار التلفزيون العام، مقابلة حصرية مع رائد فضاء ناسا التايواني الأصل كيل لين
+⚠️  knowledge/ar/Society/falun-gong-in-taiwan.md
+    [zh 源無「蔣介石」] L38: كان مبرر الحزب الشيوعي الصيني للقمع هو أن "تنظيمها محكم" و"أعدادها كبيرة" مما يهدد النظام.
+    [zh 源無「蔣介石」] L44: إن "مؤشر النشاط" الأكثر قابلية للتحقق هو فعالياتها الكبرى. في 18 أكتوبر 2025، اصطف أكثر من
+    [zh 源無「蔣介石」] L87: [^7]: [أكثر من خمسة آلاف ممارس لفالون غونغ يشكلون حروفاً في قاعة تشيانغ كاي شيك التذكارية 
+⚠️  knowledge/ar/Society/penguins-in-taiwan.md
+    [zh 源無「蔣介石」] L312: [^53]: [حديقة حيوان تايبيه البلدية: بيان صحفي <وصول بطاريق الأقدام السوداء> (2002-04-29)](
+⚠️  knowledge/ar/Society/social-movements-and-civic-participation.md
+    [zh 源無「蔣介石」] L90: **المكان:** ساحة نصب تشيانغ كاي شيك التذكاري (ساحة الحرية حاليًا).
+    [zh 源無「蔣介石」] L302: [^1]: [ويكيبيديا: حركة زهور الليلي الطلابية](https://zh.wikipedia.org/zh-tw/%E9%87%8E%E7%9
+⚠️  knowledge/ar/Society/wild-lily-student-movement.md
+    [zh 源無「蔣介石」] L27: > **نظرة سريعة في 30 ثانية:** في مارس 1990، جلس الطلاب في الجامعات على مقربة «تشيانغ كاي ش
+    [zh 源無「蔣介石」] L29: في 16 مارس 1990، كان عدد الطلاب الذين دخلوا ساحة مقربة «تشيانغ كاي شيك» في أوائل النهاية ل
+    [zh 源無「蔣介石」] L48: في 16 مارس، جلست الطلاب بيين شو تشيانغ، هو جونغ شيانغ، هو جونغ شيانغ وآخرون على مقربة «تشي
+⚠️  knowledge/ar/Technology/taiwan-semiconductor-industry.md
+    [zh 源無「蔣介石」] L251: في مختبر الكم التابع لمعهد الأبحاث في أكاديمية تشيانغ كاي شيك (Academia Sinica)، تحتاج رقا
+    [zh 源無「蔣介石」] L269: - [Wu Da-you](/ar/people/tai-yu-wu) — خلال سعي تايوان نحو أشباه الموصلات في الثمانينيات، ش
+
+❌ 44 處疑似人物張冠李戴（譯文提某總統但 zh 源無其名）— 需人審
+exit=1
+### lang=hi
