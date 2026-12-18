@@ -86,6 +86,8 @@ SINGLE_QUOTED_SCALARS = {
     "author",
 }
 
+# 下面幾個集合在 check() 裡一律 sorted() 走訪：set 的順序每次執行都不同，
+# 違規清單的順序跟著變，同一棵樹連跑兩次輸出就無法逐位元組比對（2026-12-19）。
 DATE_FIELDS = {"date", "lastVerified"}
 BOOL_FIELDS = {"featured", "lastHumanReview"}
 
@@ -219,7 +221,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
             editorial_ref=EDITORIAL_REF,
         )
 
-    for key in BOOL_FIELDS:
+    for key in sorted(BOOL_FIELDS):
         value = target.frontmatter.get(key)
         if key in target.frontmatter and not isinstance(value, bool):
             line = _line_for_key(lines, key)
@@ -279,7 +281,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
 
     # Style checks: quote scalar strings, keep date/bool/path values unquoted,
     # and force tags into Prettier-stable flow array style.
-    for key in SINGLE_QUOTED_SCALARS:
+    for key in sorted(SINGLE_QUOTED_SCALARS):
         line = _line_for_key(lines, key)
         if not line:
             continue
@@ -296,7 +298,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
                 editorial_ref=EDITORIAL_REF,
             )
 
-    for key in DATE_FIELDS:
+    for key in sorted(DATE_FIELDS):
         line = _line_for_key(lines, key)
         if not line:
             continue
@@ -322,7 +324,7 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
                 editorial_ref=EDITORIAL_REF,
             )
 
-    for key in BOOL_FIELDS:
+    for key in sorted(BOOL_FIELDS):
         line = _line_for_key(lines, key)
         if not line:
             continue
