@@ -1,19 +1,19 @@
 ---
-title: 'Thời kỳ Hà Lan – Tây Ban Nha – Minh Trị (Đài Loan)'
-description: 'Từ năm 1624, khi người Hà Lan thành lập thành trì Đắc Lợi tại Đài Nam, cho đến năm 1683, khi Tống Thái Bình lạch thủy xuất hiện ở Đảo Bạch — sáu mươi năm Đài Loan được vẽ vào bản đồ thương mại thế giới, và câu chuyện bốn nhà nước thay đổi quyền lực.'
+title: 'Thời kỳ Tây Ban Nha và Minh Trịnh'
+description: 'Năm 1624, Công ty Đông Ấn Hà Lan xây dựng thành Fort Zeelandia tại Đại Viên, Tainan; năm 1626, người Tây Ban Nha tiến vào Cơ Long và Đạm Thủy nhưng bị Hà Lan đánh bại vào năm 1642. Năm 1662, Trịnh Thành Công đánh bại Thống đốc Hà Lan là Coen, thiết lập Vương quốc Đông Ninh, trải qua sự lãnh đạo của ba vị thủ lĩnh gồm Trịnh Thành Công, Trịnh Kinh, Trịnh Khắc Sảng và cai trị trong 21 năm. Đến năm 1683, Thi Lang đánh chiếm Bành Hồ, nhà họ Trịnh đầu hàng nhà Thanh. Trong vòng 60 năm đã có sự luân chuyển của bốn chính quyền, dân số người Hán tăng từ khoảng 100.000 người thời Hà Lan lên khoảng 200.000 người thời Minh Trịnh, đưa Đài Loan cuốn vào mạng lưới thương mại hàng hải toàn cầu.'
 date: 2026-03-17
 category: 'History'
 tags:
   [
     'Lịch sử',
-    'Công ty Đông Ấn Đức Hà Lan',
+    'Công ty Đông Ấn Hà Lan',
     'Tây Ban Nha',
-    'Minh Trị',
-    'Chế Bảng',
-    'Chế Kinh',
-    'Tống Thái Bình',
-    'Nhà vua Đông Ninh',
-    'Thành trì Đắc Lợi',
+    'Minh Trịnh',
+    'Trịnh Thành Công',
+    'Trịnh Kinh',
+    'Thi Lang',
+    'Vương quốc Đông Ninh',
+    'Thành Fort Zeelandia',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ lastHumanReview: true
 created: 2026-03-17
 readingTime: 10
 translatedFrom: 'History/荷西明鄭時期.md'
-sourceCommitSha: '85926aa3b'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:63ac1f41561d9b5f'
 sourceBodyHash: 'sha256:b9a9258412d16bc5'
-translatedAt: '2026-09-15T19:45:27+08:00'
+translatedAt: '2026-12-18T13:22:52.116471+00:00'
 ---
 
 # Thời kỳ Hà Lan – Tây Ban Nha – Minh Trị (Đài Loan)

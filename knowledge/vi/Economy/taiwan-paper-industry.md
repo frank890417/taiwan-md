@@ -1,15 +1,15 @@
 ---
-title: 'Đài Loan làm giấy: Từ mỏm đường khai thác đến giấy tái chế tuần hoàn, giấy sẽ viết nên một lịch sử ngành'
-description: 'Năm 1917, người ta bắt đầu nghiên cứu cách dùng mỏm đường để làm giấy; năm 1935, nhà máy giấy Trung Hư ở Yilan đi vào hoạt động. Từ mỏm đường, nhập khẩu mủ giấy đến giấy đá cẩm thạch, một hòn đảo thiếu nguồn gỗ tự cung thế nào kiên trì viết lại con đường công nghiệp giấy của chính mình?'
+title: 'Ngành sản xuất giấy Đài Loan: Từ cuộc tranh giành bã mía đến vòng tuần hoàn giấy tái chế, lịch sử ngành công nghiệp được viết nên như thế nào'
+description: 'Năm 1917, các nhà nghiên cứu bắt đầu tìm kiếm phương pháp làm giấy từ bã mía; năm 1935, Công ty Cổ phần Hưng Nghiệp Đài Loan tại Ngũ Kết, Nghi Lan được thành lập, chuyên sản xuất bột giấy từ bã mía và cỏ lác, từng là nhà máy sản xuất giấy quy mô lớn nhất Đài Loan. Sau chiến tranh, năm nhà máy giấy thời Nhật thuộc đã hợp nhất thành Công ty Giấy Đài Loan; năm 1979, máy làm giấy mới hoàn tất chạy thử, công suất hàng năm đạt 50.000 tấn. Tại Phổ Lý, vào những năm 1970 từng có hơn 50 nhà máy sản xuất giấy thủ công, chủ yếu xuất khẩu sang Nhật Bản và Hàn Quốc; năm 2014, chính quyền huyện Nghi Lan đã cải tạo khu nhà máy cũ thành Khu sáng tạo văn hóa Trung Hưng. Năm 2024, tổng sản lượng các loại giấy tại Đài Loan đạt khoảng 3,896 triệu tấn.'
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'Làm giấy',
-    'giấy đá',
-    'lịch sử ngành',
-    'nền kinh tế tuần hoàn',
-    'văn hóa địa phương',
+    'Sản xuất giấy',
+    'Giấy đá',
+    'Lịch sử ngành công nghiệp',
+    'Kinh tế tuần hoàn',
+    'Văn hóa địa phương',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-15T06:51:28+08:00'
+translatedAt: '2026-12-18T14:39:52.486238+00:00'
 ---
 
 > **30 giây tóm tắt:** Ngành giấy Đài Loan không bắt đầu từ một khu rừng, mà là từ những mỏm đường còn lại sau khi nhà máy đường ép. Năm 1917, các nhà nghiên cứu bắt đầu tìm cách biến mỏm đường thành giấy. Năm 1935, nhà máy giấy Trung Hư ở Yilan, tiền thân là công ty Thượng Hư, bắt đầu sản xuất bằng mỏm đường và dây leo. Sau chiến tranh, ngành giấy được nhà nước tiếp quản, tiếp nhận viện trợ từ Mỹ, cung cấp giấy báo, rồi dần thay đổi dưới áp lực nhập khẩu mủ giấy, giấy tái chế và số hóa. Gần đây, giấy đá xuất hiện, pha trộn bột đá cẩm thạch với nhựa, tạo ra một vật liệu nằm giữa giấy và nhựa. Không cần phải trình bày như một phép màu bảo vệ môi trường thay thế mọi thứ, nhưng nó cho phép chúng ta thấy cách ngành giấy Đài Loan tiếp tục xử lý nguyên liệu, nước, tái chế và các hạn chế ô nhiễm. Hôm nay, khi bạn đọc một tờ giấy, thực sự bạn đang đọc cách một hòn đảo xử lý những giới hạn tài nguyên của chính nó.
