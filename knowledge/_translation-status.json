@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T16:54:27+08:00",
-    "zhCommitHead": "a4d045ccee",
+    "lastUpdated": "2026-12-18T17:00:19+08:00",
+    "zhCommitHead": "79315e388a",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1239,
+        "fresh": 1240,
         "stale": 5,
         "metadata_stale": 62,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "vi": {
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1185,
+        "fresh": 1186,
         "stale": 23,
         "metadata_stale": 95,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "ar": {
@@ -107693,8 +107693,8 @@
           "sourceContentHash": "sha256:afadd8bd8e43376a",
           "sourceBodyHash": "sha256:ecd76791c3f1c072",
           "translatedAt": "2026-12-18T08:29:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "79315e38",
+          "translationLastModified": "2026-12-18T16:54:27+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 36487,
@@ -130169,7 +130169,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:36:14.025134+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 78686,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/hu-shih.md",
@@ -165323,7 +165336,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/james-soong.md",
+          "translatedFrom": "People/宋楚瑜.md",
+          "sourceCommitSha": "a56886de09",
+          "sourceContentHash": "sha256:f0deeb7ff8d12862",
+          "sourceBodyHash": "sha256:5b123ee7951385ef",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 36476,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -215231,8 +215257,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:29:11+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "79315e38",
+          "translationLastModified": "2026-12-18T16:54:27+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 36350,
