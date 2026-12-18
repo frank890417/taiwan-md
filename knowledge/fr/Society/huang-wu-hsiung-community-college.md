@@ -1,15 +1,15 @@
 ---
-title: 'Huang Wu-xiong et les universités communautaires taïwanaises : intégrer la démocratie au-delà du scrutin dans les salles de classe'
-description: "En 1994, Huang Wu-xiong propose l'idée des universités communautaires ; la première école à Wenshan ouvre en 1998. Comment ce mouvement éducatif est passé de l'apprentissage des adultes à la participation publique locale et à l'institutionnalisation."
+title: 'Huang Wu-hsiung et les universités communautaires de Taïwan : apporter la démocratie au-delà du vote dans les salles de classe'
+description: "En 1994, Huang Wu-hsiung, professeur de mathématiques à l'Université nationale de Taïwan, a proposé le concept d'universités communautaires populaires, affirmant que la démocratisation ne peut reposer uniquement sur le vote, mais nécessite également une capacité de débat public. En 1998, la première université communautaire a été établie dans le district de Wenshan à Taipei, et en 1999, l'université communautaire de Yonghe a été fondée au collège junior de Fuhe, avec Huang Wu-hsiung comme directeur fondateur. Ces universités intègrent l'apprentissage au niveau local via trois types de cours : académiques, associatifs et compétences de vie. En 2018, la « Loi sur le développement des universités communautaires » a été adoptée, établissant un fondement juridique et faisant entrer ce mouvement dans une nouvelle phase institutionnalisée."
 date: 2026-08-20
 category: 'Society'
 tags:
   [
-    'Huang Wu-xiong',
-    'Universités communautaires',
-    'Société civile',
-    'Éducation des adultes',
-    'Études locales',
+    'Huang Wu-hsiung',
+    'université communautaire',
+    'société civile',
+    'éducation des adultes',
+    'études locales',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T09:33:22.263607+00:00'
+translatedAt: '2026-12-18T13:06:16.075126+00:00'
 ---
 
 # Huang Wu-xiong et les universités communautaires de Taïwan : faire entrer la démocratie au-delà du bulletin de vote dans la salle de classe

@@ -1,13 +1,13 @@
 ---
-title: 'Le thé à la perle (Bubble Tea)'
-description: "Un événement d'une réunion d'employés à Taïwan en 1987, un geste anodin a conquis le monde. L'origine controversée du bubble tea, sa politique culturelle et le débat sur sa santé avec ses 500 calories."
+title: 'Thé au lait aux perles'
+description: "En 1987, Lin Xiu-hui, directrice du restaurant Chun Shui Tang à Taichung, a versé des perles de tapioca dans du thé au lait Assam, marquant l'origine quasi mythique du thé au lait aux perles ; Tu Tsung-ho, fondateur de Hanlin Tea House à Tainan, affirme pour sa part l'avoir inventé dès 1986. Les deux établissements se sont poursuivis en justice pendant plus de dix ans, jusqu'à ce qu'un tribunal statue en 2019 que le thé aux perles n'est pas un produit brevetable et peut être préparé par n'importe qui. En avril 2022, le nombre de salons de thé à Taïwan atteignait 26 000, soit une croissance de 67,6 % en dix ans ; en 2024, la taille du marché mondial du thé aux perles est d'environ 3,5 milliards de dollars US, soit environ NT$ 112 milliards, et devrait atteindre 6 à 7 milliards de dollars US d'ici 2034."
 date: 2026-03-30
 category: 'Food'
 tags:
   [
     'Gastronomie',
-    'Bubble Tea',
-    'Boisson artisanale',
+    'Thé au lait aux perles',
+    'Boissons à emporter',
     'Mondialisation',
     'Soft power',
     'Diplomatie culturelle',
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: "Gros plan classique d'un thé à la perle"
+imageAlt: "Gros plan classique d'un thé au lait aux perles"
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-23T22:11:52+08:00'
+translatedAt: '2026-12-18T13:47:41.454616+00:00'
 ---
 
 # Le thé à la perle
