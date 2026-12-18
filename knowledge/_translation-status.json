@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T16:14:04+08:00",
-    "zhCommitHead": "67f23fa3c8",
+    "lastUpdated": "2026-12-18T16:54:27+08:00",
+    "zhCommitHead": "a4d045ccee",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -20,50 +20,50 @@
     "summary": {
       "en": {
         "total_zh": 1455,
-        "fresh": 1247,
+        "fresh": 1248,
         "stale": 3,
-        "metadata_stale": 58,
+        "metadata_stale": 57,
         "missing": 147,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1455,
-        "fresh": 1200,
+        "fresh": 1201,
         "stale": 1,
         "metadata_stale": 104,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1455,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 3,
         "metadata_stale": 76,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1243,
+        "fresh": 1244,
         "stale": 6,
         "metadata_stale": 56,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1238,
+        "fresh": 1239,
         "stale": 5,
         "metadata_stale": 62,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1455,
-        "fresh": 1211,
+        "fresh": 1212,
         "stale": 11,
         "metadata_stale": 79,
-        "missing": 154,
+        "missing": 153,
         "orphan": 0
       },
       "id": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1233,
+        "fresh": 1234,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "hi": {
@@ -92,26 +92,26 @@
       },
       "ar": {
         "total_zh": 1455,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 7,
         "metadata_stale": 78,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1455,
-        "fresh": 1220,
+        "fresh": 1221,
         "stale": 7,
         "metadata_stale": 72,
-        "missing": 156,
+        "missing": 155,
         "orphan": 0
       },
       "de": {
         "total_zh": 1455,
-        "fresh": 1143,
+        "fresh": 1144,
         "stale": 28,
         "metadata_stale": 135,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       }
     },
@@ -107687,13 +107687,52 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 36487,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 36953,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:29:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 44474,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Politics/taiwanization.md",
@@ -107712,7 +107751,20 @@
           "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 35337,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -107724,8 +107776,8 @@
           "sourceContentHash": "sha256:afadd8bd8e43376a",
           "sourceBodyHash": "sha256:ecd76791c3f1c072",
           "translatedAt": "2026-12-18T07:59:32.283225+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a4d045cc",
+          "translationLastModified": "2026-12-18T16:14:04+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 49673,
@@ -107737,7 +107789,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-18T08:30:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 37124,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -122781,7 +122846,20 @@
           "reason": "same-commit"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-18T08:29:54+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 42660,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/zheng-yong-xi.md",
@@ -165226,7 +165304,20 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/People/james-soong.md",
+          "translatedFrom": "People/宋楚瑜.md",
+          "sourceCommitSha": "a56886de09",
+          "sourceContentHash": "sha256:f0deeb7ff8d12862",
+          "sourceBodyHash": "sha256:5b123ee7951385ef",
+          "translatedAt": "2026-12-18T08:29:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34238,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
@@ -165247,7 +165338,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/People/james-soong.md",
+          "translatedFrom": "People/宋楚瑜.md",
+          "sourceCommitSha": "a56886de09",
+          "sourceContentHash": "sha256:f0deeb7ff8d12862",
+          "sourceBodyHash": "sha256:5b123ee7951385ef",
+          "translatedAt": "2026-12-18T08:29:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 45265,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -211051,7 +211155,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/History/opening-ports-trade.md",
+          "translatedFrom": "History/開港通商.md",
+          "sourceCommitSha": "f0aa9f954f",
+          "sourceContentHash": "sha256:6778bf09528a8bfa",
+          "sourceBodyHash": "sha256:581f50d9ee18deed",
+          "translatedAt": "2026-12-18T08:29:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 36127,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -215197,8 +215314,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:29:48+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "a4d045cc",
+          "translationLastModified": "2026-12-18T16:14:04+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 47904,
@@ -251073,20 +251190,18 @@
         "en": {
           "path": "en/Culture/seediq-bale.md",
           "translatedFrom": "Culture/賽德克巴萊.md",
-          "sourceCommitSha": "a82e50e308",
-          "sourceContentHash": "sha256:8a4626e3ff4143a0",
+          "sourceCommitSha": "730b698a82",
+          "sourceContentHash": "sha256:2e52cd1688fe8cbc",
           "sourceBodyHash": "sha256:1d31799ba79b988a",
-          "translatedAt": "2026-12-15T08:55:12+08:00",
+          "translatedAt": "2026-12-18T08:43:49.608151+00:00",
           "translationLastCommit": "9eaca56a",
           "translationLastModified": "2026-12-16T01:58:38+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 31376,
+          "bytes": 31611,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/seediq-bale.md",
