@@ -1,32 +1,32 @@
 ---
 title: '대만 문학사'
-description: '"대만에 문학이 있다고?"라는 의문에서 양규(楊逵)가 일본에서 최초로 수상하기까지, 언어의 속박에서 다중 목소리의 부활까지——소리가 문자를 찾고, 문자가 고향을 찾는 400년의 서사시'
+description: "1934년 양구이(楊逵)의 〈송보괴(送報伕)〉가 도쿄 《문학평론》에서 2등상을 수상하며(1등상은 결원), 대만 작가가 일본 문단에서 처음으로 수상하는 계기가 되었습니다. 일제 강점기인 1920년대에는 신구 문학 논쟁이 폭발했으며, 라이허(賴和)는 백화문 소설 〈투노열(鬥鬧熱)〉 등의 작품을 통해 '대만 신문학의 아버지'로 추앙받았습니다. 1977년 향토 문학 논쟁은 문학계에 가장 큰 정치적 폭풍을 일으켰으며, 해엄이 선포된 1987년에는 예스타오(葉石濤)의 《대만문학사강(台灣文學史綱)》이 출간되어 대만 문학의 정체성을 확립했습니다. 현재 대만 문학망에는 약 2,500여 명의 작가 자료가 수록되어 있습니다."
 date: 2026-03-24
+category: 'Art'
 tags:
   [
     '문학',
     '역사',
     '문화',
-    '賴和',
-    '白先勇',
+    '라이허',
+    '바이셴융',
     '원주민 문학',
     '향토 문학',
-    '문학 논전',
+    '문학 논쟁',
   ]
 subcategory: '文學'
-category: 'Art'
 author: 'Taiwan.md'
-readingTime: 13
 featured: true
 lastVerified: 2026-03-24
 lastHumanReview: false
+readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Art/台灣文學史.md
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:894f1af0d29b3b98'
+translatedFrom: 'Art/台灣文學史.md'
+sourceCommitSha: 'f976b8001c'
+sourceContentHash: 'sha256:db5be520a5e05dc7'
 sourceBodyHash: 'sha256:b3ce615995198c0c'
-translatedAt: 2026-05-01T20:54:10+08:00
+translatedAt: '2026-12-18T11:58:53.537210+00:00'
 ---
 
 # 대만 문학사
@@ -185,15 +185,16 @@ translatedAt: 2026-05-01T20:54:10+08:00
 
 ---
 
-## 더 읽기
+## 연장 독서
 
-- [일제강점기 문학](/ko/art/taiwanese-literature-during-japanese-rule) — 1895-1945 뇌화, 양규, 여하약, 장문환의 일본어 시대
-- [전후 대만 문학](/ko/art/postwar-taiwanese-literature) — 1945-1987 계엄 기간 실언, 모더니즘, 향토 논전에서 여성 각성까지의 42년
-- [해금 후 대만 문학](/ko/art/post-martial-law-taiwanese-literature) — 1987-2000 정치, 젠더, 모어의 다원적 폭발을 매개한 세대
-- [현대 대만 문학](/ko/art/contemporary-taiwanese-literature) — 21세기 국제화, 임이함(林奕含), 디지털 문학
-- [임양(林良)](/ko/people/lin-liang-childrens-literature) — 전후 대만 아동문학의 토대를 세운 인물, 1948-2019 "얕은 언어의 예술"로 "아이를 위한 글쓰기"가 엄밀한 작업임을 정의하다
-
----
+- [臺灣漫遊錄](/ko/art/taiwan-travelogue) — 양솽쯔(楊雙子)의 위역(pseudo-translation) 소설로, 2024년 미국 NBA와 2026년 인터내셔널 부커상을 석권한 타이완 문학 작품이다. 양솽쯔의 수상 소감에서 언급된 「타이완 문학 백 년의 탐구」를 담아내고 있다.
+- [일제강점기 문학](/ko/art/taiwanese-literature-during-japanese-rule) — 1895~1945년 라이허(賴和), 양쿠이(楊逵), 뤼허뤄(呂赫若), 장원환(張文環)의 일본어 시대
+- [타이완 신문학 운동](/ko/culture/taiwan-new-literature-movement) — 1920년부터 1945년까지 이어진 백화문, 타이완어, 일본어 세 언어 간의 투쟁
+- [아시아의 고아](/ko/culture/orphan-of-asia) — 우주류(吳濁流)가 1945년에 완성한 장편 소설로, 이후 「고아」는 타이완의 정체성 처지를 나타내는 비유가 되었다.
+- [전후 타이완 문학](/ko/art/postwar-taiwanese-literature) — 1945~1987년 계엄 기간 동안 침묵과 모더니즘, 향토론 논쟁에서 여성 각성에 이르기까지의 42년
+- [해금 후 타이완 문학](/ko/art/post-martial-law-taiwanese-literature) — 1987~2000년 정치, 성별, 모국어의 다양성이 폭발한 과도기 세대
+- [현대 타이완 문학](/ko/art/contemporary-taiwanese-literature) — 21세기 국제화, 린이한(林奕含), 디지털 문학
+- [린량(林良)](/ko/people/lin-liang-childrens-literature) — 전후 타이완 아동문학의 기틀을 마련한 인물로, 1948~2019년 동안 「쉬운 언어의 예술」을 통해 「아이들을 위해 쓰는 것」이 엄숙한 작업임을 정의했다.
 
 ## 참고 자료
 
