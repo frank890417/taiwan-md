@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T13:24:52+08:00",
-    "zhCommitHead": "e5927f834c",
+    "lastUpdated": "2026-12-18T13:39:46+08:00",
+    "zhCommitHead": "06bb5e4f4f",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -44,18 +44,18 @@
       },
       "es": {
         "total_zh": 1455,
-        "fresh": 1240,
+        "fresh": 1241,
         "stale": 6,
         "metadata_stale": 56,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1455,
-        "fresh": 1235,
+        "fresh": 1236,
         "stale": 5,
         "metadata_stale": 62,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "vi": {
@@ -68,18 +68,18 @@
       },
       "id": {
         "total_zh": 1455,
-        "fresh": 1185,
+        "fresh": 1186,
         "stale": 10,
         "metadata_stale": 107,
-        "missing": 153,
+        "missing": 152,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1455,
-        "fresh": 1230,
+        "fresh": 1231,
         "stale": 4,
         "metadata_stale": 69,
-        "missing": 152,
+        "missing": 151,
         "orphan": 0
       },
       "hi": {
@@ -118025,8 +118025,8 @@
           "sourceContentHash": "sha256:1dd5debe2ad2116a",
           "sourceBodyHash": "sha256:04eaaa65abb64854",
           "translatedAt": "2026-12-18T08:29:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "06bb5e4f",
+          "translationLastModified": "2026-12-18T13:24:53+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 37365,
@@ -122630,10 +122630,36 @@
           "status": "missing"
         },
         "es": {
-          "status": "missing"
+          "path": "es/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 40445,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-18T08:29:16+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 33994,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -122642,7 +122668,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-18T08:29:35+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37057,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -129890,7 +129929,20 @@
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/hu-shih.md",
+          "translatedFrom": "People/胡適.md",
+          "sourceCommitSha": "4b0753326d",
+          "sourceContentHash": "sha256:7104ce64fc4c83c9",
+          "sourceBodyHash": "sha256:06152c60d26a630d",
+          "translatedAt": "2026-12-18T08:29:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 38397,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -219847,8 +219899,8 @@
           "sourceContentHash": "sha256:b631dff82babe572",
           "sourceBodyHash": "sha256:5e9e20f3b4030478",
           "translatedAt": "2026-12-18T08:29:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "06bb5e4f",
+          "translationLastModified": "2026-12-18T13:24:53+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 34663,
