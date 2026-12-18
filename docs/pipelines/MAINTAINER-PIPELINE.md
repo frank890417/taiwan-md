@@ -3,8 +3,8 @@ title: 'MAINTAINER-PIPELINE'
 description: '日常維護者主流程 canonical — 4 stage 線性 / Step N.M 編號 / Default-action principle / Issue 要修不是要分類 / Git merge 優先 (merge-first-then-heal，P1 push-to-branch 是格式債 default) / Draft PR 處置 / §collect-and-merge / §collect-and-merge / §Close 前 hard gate / §雙向校正 / §[Content] issue digest sub-flow / §1d 審庫存（review-stock 預審 + verified 第二條路徑）'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v2.19'
-last_updated: 2026-12-13
+current_version: 'v2.20'
+last_updated: 2026-12-19
 last_session: '2026-12-13-030206-twmd-distill-weekly（Step 3.4 補腳註指回本站時先問那篇審過沒）'
 sister_docs:
   - 'CONTRIBUTOR-SYSTEM-PIPELINE.md'
@@ -353,6 +353,7 @@ auditRef: 'reports/research/YYYY-MM/{slug}.md'
 6. **Step 3.4 §Footnote source authority audit** — 外部 PR footnote 必抽樣 WebFetch ≥ 3 URL（防 Manus AI 虛構內部 source 紅旗）
 7. **Step 3.5 article-health.py 全 plugin gate** — B 路徑 hard gate 必跑，且**必帶 `--profile=ci-deploy`**（PR-side CI 不等於 main-side deploy CI；footnote-format / image-health 只在後者跑。不帶 profile 會漏掉破折號／全形分號硬門檻，回一個 CI 不認的 hard=0）。**commit 那一刻跑的是另一把**：pre-commit 用 `--profile=pre-commit`，兩個 profile 的檢查集合不相等（2026-09-23 九檔在 ci-deploy 全 hard=0，其中一篇在 pre-commit 是 hard=1）。heal 完兩把都跑，或直接 `--staged --profile=pre-commit` 模擬 commit 閘門（REFLEXES #100 規則 (c)）
 8. **Step 3.7 thank-you 用 `gh pr comment` 不是 `--body`** — `gh pr merge --body` 寫進 git log，貢獻者看不到
+9. **派工給分身（子代理／審核 session）用固定模板** — `python3 scripts/tools/maintainer-dispatch-template.py --task … --result-file …` 印出可直接貼的派工文，模板第一段就是第 7 項那條（兩把 profile 都跑）加上 2026-12-12 的反例：總管的派工說明只寫了 `ci-deploy`，審核班自己想起 pipeline 才補跑 `pre-commit`。自己寫的草稿用 `--check 草稿.md` 驗有沒有漏必帶規則（兩把 profile、路徑 commit、不 checkout PR 分支、結果檔）。派工說明是分身唯一讀到的規則，pipeline 裡寫了而派工文沒帶過去，就等於沒寫（2026-12-19 immune，測試 `tests/test_maintainer_dispatch_template.py`）
 
 ---
 
@@ -1747,3 +1748,5 @@ _最近 milestone（完整 changelog → `git log docs/pipelines/MAINTAINER-PIPE
 - **v1.2**（2026-05-10 gracious-blackwell）— §collect-and-merge SOP 升 canonical + maintainer 1d 2x（am 09:07 + pm 21:07）+ maintainer 是 routine PR backlog SSOT 收割者
 - **v1.1**（2026-04-26 β8）— §回覆 issue 必附 commit hash（已實作 vs 純討論分流）
 - **v1.0**（2026-03-31）— 從 Repo Maintainer 完整手冊 + Day 1-14 實戰經驗萃取
+
+_v2.20 | 2026-12-19 immune — Top 5 加第 9 項：派工給分身用固定模板（`scripts/tools/maintainer-dispatch-template.py`，含最常漏的兩把 profile 與 12-12 反例，`--check` 驗草稿）。依據甦醒審核 D8 第 3 條。_
