@@ -1,10 +1,16 @@
 ---
-title: 'Teater Nasional Taiwan: "Sound Cave" Toyo Ito dan Revolusi Arsitektur Dinding Melengkung Tanpa Pilar dan Balok'
-description: 'Bagaimana Teater Nasional Taiwan, yang dirancang oleh pemenang Hadiah Nobel Pratzek Toyo Ito dan dijuluki "bangunan tersulit di dunia," menulis ulang sejarah arsitektur modern dan imajinasi estetika Taiwan melalui dinding melengkung tanpa pilar dan konsep gua?'
+title: 'National Taichung Theater: "Bel Canto Cavern" karya Toyo Ito dan Revolusi Arsitektur Dinding Lengkung Tanpa Pilar dan Balok'
+description: 'Pada tahun 2005, tim peraih Pritzker Prize asal Jepang, Toyo Ito, memenangkan kompetisi internasional dengan mengusulkan konsep "Bel Canto Cavern" yang terdiri dari 58 dinding lengkung dua arah, sepenuhnya tanpa pilar dan balok tradisional. Konstruksi dimulai pada tahun 2009, selesai pada November 2014, dan dibuka sepenuhnya pada tahun 2016; Teater Besar memiliki 2.007 kursi, sedangkan Teater Menengah memiliki 794 kursi. Arsitektur yang terjalin dari 58 dinding lengkung dua arah ini dianggap sebagai salah satu bangunan tersulit di dunia untuk dibangun; pada tahun 2026, penduduk Taichung dapat membuat Kartu Warga NTT seharga NT$200 untuk mendapatkan diskon 20%, sementara masyarakat umum dapat membuat Kartu Teater seharga NT$350 untuk mendapatkan diskon 10%.'
 date: 2026-08-17
 category: 'Art'
 tags:
-  ['Teater Nasional Taiwan', 'Toyo Ito', 'Arsitektur', 'Ikon Taiwan', 'Seni']
+  [
+    'National Taichung Theater',
+    'Toyo Ito',
+    'Arsitektur',
+    'Landmark Taiwan',
+    'Seni',
+  ]
 subcategory: '建築'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T15:54:46+08:00'
+translatedAt: '2026-12-18T16:37:45.854922+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Teater Nasional Taiwan terletak di Zona Pengembangan Ketujuh Taichung. Dirancang oleh pemenang Hadiah Nobel Pratzek Jepang, Toyo Ito, bangunan ini selesai pada tahun 2014 dan dibuka secara penuh pada tahun 2016. Ini adalah bangunan pertama di dunia yang menggunakan struktur dinding melengkung sebagai substansi utama, sepenuhnya tanpa pilar atau balok, dan dipuji oleh media internasional sebagai "keajaiban dalam sejarah arsitektur dunia" dan "bangunan tersulit di dunia." Inti dari bangunan ini bukan hanya tampilan avant-garde-nya, tetapi juga menantang doktrin kotak modernisme yang kaku melalui konsep "Sound Cave" (Gua Suara) dan lubang pernapasan, mendefinisikan ulang dialog antara manusia, alam, dan ruang seni publik.

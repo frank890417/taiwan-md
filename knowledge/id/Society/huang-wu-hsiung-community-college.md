@@ -1,6 +1,6 @@
 ---
-title: 'Huang Wu-hsiung dan Universitas Komunitas Taiwan: Membawa Demokrasi di Luar Kotak Suara ke dalam Ruang Kelas'
-description: 'Pada 1994, Huang Wu-hsiung mengusulkan konsep Universitas Komunitas; kampus pertama Wenshan mulai beroperasi pada 1998. Bagaimana gerakan pendidikan ini berkembang dari pembelajaran dewasa menuju partisipasi publik lokal dan institutionalisasi.'
+title: 'Huang Wu-hsiung dan Universitas Komunitas Taiwan: Membawa Demokrasi ke Dalam Ruang Kelas di Luar Surat Suara'
+description: 'Pada tahun 1994, Profesor Departemen Matematika NTU, Huang Wu-hsiung, mengusulkan konsep universitas komunitas yang merakyat, dengan argumen bahwa demokratisasi tidak bisa hanya mengandalkan surat suara, tetapi juga membutuhkan kemampuan diskusi publik. Pada tahun 1998, universitas komunitas pertama didirikan di Distrik Wenshan, Kota Taipei, dan pada tahun 1999, Universitas Komunitas Yonghe didirikan di SMP Fuhe dengan Huang Wu-hsiung menjabat sebagai direktur pendiri. Universitas komunitas membawa pembelajaran ke tingkat lokal melalui tiga kategori kursus: akademik, klub, dan keterampilan hidup. Pada tahun 2018, "Undang-Undang Pengembangan Universitas Komunitas" disahkan dalam pembacaan ketiga, yang menetapkan dasar hukum sekaligus membawa gerakan ini ke tahap institusionalisasi yang baru.'
 date: 2026-08-20
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Huang Wu-hsiung',
     'Universitas Komunitas',
     'Masyarakat Sipil',
-    'Pendidikan Dewasa',
+    'Pendidikan Orang Dewasa',
     'Studi Lokal',
   ]
 subcategory: '教育'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T11:27:26.672987+00:00'
+translatedAt: '2026-12-18T17:04:39.696024+00:00'
 ---
 
 # Huang Wu-hsiung dan Komunitas Universitas Taiwan: Membawa Demokrasi di Luar Pemungutan Suara ke Kelas

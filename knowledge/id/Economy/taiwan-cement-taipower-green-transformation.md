@@ -1,6 +1,6 @@
 ---
 title: 'TCC: Transformasi Hijau Perusahaan Publik Pertama di Taiwan'
-description: 'Bursa Efek Taiwan lahir pada tahun 1962 karenanya, dengan kode saham 1101 yang melambangkan asal-usul pasar saham Taiwan. Dikelola oleh tiga generasi keluarga Ku selama 76 tahun, TCC telah menyaksikan keajaiban pembangunan Taiwan melalui deretan tanur semennya, dan kini bertransformasi menjadi perusahaan hijau untuk menghadapi era netralitas karbon.'
+description: 'TCC didirikan pada tahun 1946, dan pada November 1954 berubah dari perusahaan milik negara menjadi swasta dengan keluarga Gu dari Lukang memegang hak pengelolaan; pada 9 Februari 1962 saat Bursa Efek Taiwan dibuka, TCC menjadi salah satu perusahaan pertama yang terdaftar dengan kode saham 1101. Pada tahun 1973, Gu Zhenfu resmi menjabat sebagai ketua, kemudian digantikan oleh Gu Cheng-yun pada tahun 2003, dan setelah wafatnya Gu Cheng-yun pada tahun 2017, Zhang An-ping mengambil alih jabatan dengan mengusulkan transformasi dari "produsen semen" menjadi "perusahaan teknik lingkungan hijau". Pada tahun 2024, pendapatan mencapai NT$154,6 miliar dengan laba bersih NT$15,6 miliar, serta menetapkan strategi "empat pilar" yang mencakup semen di Taiwan dan Tiongkok daratan, semen rendah karbon di Eropa dan Afrika, energi baru, serta sirkulasi sumber daya.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -9,7 +9,7 @@ tags:
     'Perusahaan',
     'Industri Semen',
     'Bahan Bangunan',
-    'Privatisasi BUMN',
+    'Privatisasi',
     'Transformasi Hijau',
   ]
 subcategory: '企業列傳'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:26:31.611993+00:00'
+translatedAt: '2026-12-18T17:19:56.414222+00:00'
 ---
 
 > **Tinjauan 30 Detik**

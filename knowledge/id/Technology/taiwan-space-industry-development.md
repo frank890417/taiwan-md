@@ -1,16 +1,16 @@
 ---
-title: 'Perkembangan Industri Antariksa Taiwan: Negara Pembuat Satelit, Tanpa Roket Sendiri'
-description: 'Taiwan setiap tahun merakit komponen elektronik senilai miliaran dolar untuk dunia, namun baru meluncurkan satelit resolusi sub-meter pertama pada 2025—sebuah kisah tentang kemandirian teknologi, realitas internasional, dan mimpi antariksa komersial.'
+title: 'Pengembangan Industri Luar Angkasa Taiwan: Negara Besar Manufaktur Satelit, Namun Tidak Memiliki Roket Sendiri'
+description: 'Pada tahun 1991, pemerintah mendirikan Kantor Program Luar Angkasa Nasional di bawah NSTC; peluncuran FORMOSAT-1 dilakukan pada tahun 1999, dan pada tahun 2017 tingkat lokalisasi komponen kunci FORMOSAT-5 telah melampaui 50%. Pada 21 November 2025, satelit pertama dari seri FORMOSAT-8, FS-8A, diluncurkan menggunakan SpaceX Falcon 9 dengan resolusi mencapai tingkat sub-meter dan tingkat lokalisasi komponen kunci mencapai 84%. Program luar angkasa tahap ketiga yang disahkan pada tahun 2019 awalnya bernilai NT$25,1 miliar, namun pada Oktober 2025, Eksekutif Yuan memperluas anggarannya menjadi NT$71 miliar dengan jangka waktu diperpanjang hingga tahun 2031; konstelasi lengkap FORMOSAT-8 terdiri dari 8 satelit yang diproyeksikan selesai dibangun pada tahun 2031.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'industri antariksa',
+    'industri luar angkasa',
     'satelit',
     'TASA',
-    'Fuwei',
-    'teknologi antariksa',
-    'antariksa komersial',
+    'FORMOSAT',
+    'teknologi luar angkasa',
+    'luar angkasa komersial',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-09-16T11:57:33+08:00'
+translatedAt: '2026-12-18T16:58:08.180859+00:00'
 ---
 
 # Perkembangan Industri Antariksa Taiwan: Negara Pembuat Satelit, Tanpa Roket Sendiri
