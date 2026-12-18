@@ -1,6 +1,6 @@
 ---
-title: 'Wet Market Names'
-description: 'If you shouted "Shufen" or "Jia-hao" on a street in Taiwan, how many people would turn around? These names are a microcosm of Taiwanese society, recording the collective imagination of different generations regarding a "beautiful life."'
+title: 'Common Names in Wet Markets'
+description: "Statistical analysis of national names by the Ministry of the Interior shows that 'Shu-fen' ranks first among female names with 31,879 people; 'Chia-hao' and 'Shu-fen' have held the top spots for both males and females for over a decade. From the 1960s to the 1970s, names like Shu-fen and Chih-ming were popular, while from 1980 to 1995, Ya-ting and Yi-chun dominated. After 2010, trends shifted toward dreamlike novel-style names such as Cheng-en, Yung-ching, and Tzu-ching. In 2023, statistics for reduplicated names were recorded for the first time, with over 60,000 people nationwide; Bin-bin was the most common for males, and Ting-ting for females. Additionally, a promotion by Sushiro in March 2021 triggered a trend where 331 people changed their names to 'Salmon'."
 date: 2026-04-19
 category: 'Culture'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Ministry of the Interior',
     'Naming Culture',
     'Salmon Chaos',
-    'Shufen',
-    'Jia-hao',
+    'Shu-fen',
+    'Chia-hao',
     'Ya-ting',
   ]
 subcategory: '節慶與禮俗'
@@ -23,10 +23,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/菜市場名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:b43b81907a3c86ea'
 sourceBodyHash: 'sha256:cf68717b49d8561a'
-translatedAt: '2026-11-19T19:53:15+08:00'
+translatedAt: '2026-12-18T01:55:20.554365+00:00'
 ---
 
 # Wet Market Names

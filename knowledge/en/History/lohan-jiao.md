@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-14T10:33:21.954947+00:00'
+translatedAt: '2026-12-18T02:00:26.180097+00:00'
 ---
 
 > **30-Second Overview:** _Luohan-jia_ (羅漢腳) was a colloquial term in Qing Taiwan for landless, familyless, and unemployed single male vagrants. Migration bans restricted bringing dependents, leading to a male-dominated immigrant population. Combined with the need for labor and the displacement of the poor, a group was left on the fringes: working as porters or clearing land by day, and sleeping at temple entrances or roadsides by night. The term first appeared in _zhuzhi ci_ (bamboo branch lyrics) in 1762; after the Huang Jiao incident in 1768, officials linked them to social unrest. By 1833, records estimated hundreds in large markets and dozens in small villages. Recent research suggests single people accounted for only 20% of criminal records, implying they were neither natural sources of chaos nor romantic pioneers, but rather a group produced by—and left unaccommodated by—migrant society. [^1][^4][^5]
@@ -156,12 +156,13 @@ Regarding the hierarchy of evidence: the migration ban provisions and early Qing
 
 ## Further Reading
 
-- [Taiwan Migration Ban](/en/history/taiwan-migration-ban) — The system of permits, family restrictions, and illegal crossings that created single male migrants
-- [Lin Shuang-wen Incident](/en/history/lin-shuang-wen-rebellion) — A representative event where official reports linked _Luohan-jia_ to civil unrest
-- [Lin Shuang-wen](/en/people/lin-shuang-wen) — The _Tiandihui_ leader known as the "Emperor of Luohan-jia"
-- [Qing Period](/en/history/qing-dynasty-rule) — The overall context of over two hundred years of Qing rule in Taiwan
-- [Pingpu People](/en/history/pingpu-peoples) — The other half of the proverb "Tangshan Gong without Tangshan Ma"
-- [Zhongyuan Festival](/en/culture/ghost-festival-zhongyuan) — _Qianggu_ and the worship of wandering souls, the setting where the term _Luohan-jia_ first appeared
+- [Prohibitions on Crossing to Taiwan](/en/history/taiwan-migration-ban) — Bans on traveling alone or with family, and illegal crossings: the system that created single sea-crossers.
+- [Lin Shuang-wen Incident](/en/history/lin-shuang-wen-rebellion) — A representative case where official post-incident reports linked _luohan-jia_ with civil uprisings.
+- [Lin Shuang-wen](/en/people/lin-shuang-wen) — The Tiandihui leader known as the "Emperor of the _Luohan-jia_."
+- [Qing Dynasty Rule](/en/history/qing-dynasty-rule) — The overall historical context of Qing administration in Taiwan for over two hundred years.
+- [Pingpu Indigenous Peoples](/en/history/pingpu-peoples) — The other half of the proverb "Having _Tangshan Gong_ but no _Tangshan Ma_."
+- [Zhongyuan Festival](/en/culture/ghost-festival-zhongyuan) — _Qianggu_ (grabbing the orphan) and the ritual for wandering souls: the earliest context in which the term _luohan-jia_ appeared.
+- [The Blood and Tears of _Luohan-jia_ Crossing the Sea](/history/羅漢腳渡海血淚) — Illegal crossings through the Black Ditch, including passenger fees, cargo space, and practices like "taking on water, releasing life, planting taro, and baiting fish."
 
 ## Image Sources
 

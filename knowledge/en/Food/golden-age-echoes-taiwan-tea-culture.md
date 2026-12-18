@@ -1,6 +1,6 @@
 ---
 title: 'Taiwanese Tea Culture'
-description: 'A small island excluded from international tea quotas, which nevertheless created a golden age for the tea industry, ultimately conquering the world with a milk tea containing "small snacks."'
+description: 'In 1869, Dudande transported 210,000 jin of "Formosa Oolong" from Dadaocheng to New York. In 1934, when major black tea producers like India and Sri Lanka signed the International Tea Agreement, Taiwan was excluded, which instead ushered in a golden age; black tea exports rose from 3.29 million kg in 1934 to 5.8 million kg in 1937, accounting for 52% of total exports that year. The cessation of exports in 1975 marked a turning point toward domestic sales; the bubble tea experiment in 1983 and Lin Xiu-hui adding tapioca pearls to milk tea in 1987 launched the era of hand-shaken drinks. In 2024, the turnover for Taiwan''s hand-shaken drink industry reached NT$133.13 billion, with 16,070 stores across the island.'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Tea Culture',
     'Oolong Tea',
     'High Mountain Tea',
-    'Hand-shaken Drink',
-    'Bubble Milk Tea',
+    'Hand-shaken Drinks',
+    'Pearl Milk Tea',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: "Tea packaging of Formosa Oolong from Jackson's of Piccadilly, UK"
+imageAlt: 'Packaging for Jacksons of Piccadilly Formosa Oolong tea from the UK'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-22T02:06:12+08:00'
+translatedAt: '2026-12-18T01:10:02.856164+00:00'
 ---
 
 # Taiwanese Tea Culture
