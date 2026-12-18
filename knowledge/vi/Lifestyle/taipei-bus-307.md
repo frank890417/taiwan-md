@@ -1,9 +1,9 @@
 ---
-title: 'Xe buýt 307: Tuổi thơ không cần đi cao tốc, chở bao người'
-description: 'Ban đầu có 12 tuyến ở Đại Hữu vào năm 1969, sau này trở thành tuyến 307 chạy qua lại giữa Tùng Sơn, Ga Đài Bắc, Tây Môn Tràng, Trung Hòa và Bản Kiều. Tuy không đi cao tốc, nó kết nối khu thương mại, trường học, chợ rau củ và đường về nhà tan học. Từ vé ba đoạn đến vé hai đoạn, từ xe Đại Hữu đến đội xe liên vận ngày nay, năm 2024 nó vẫn chở 16,39 triệu lượt khách, lưu giữ ký ức đô thị của nhiều thế hệ trên những con phố mặt đất. Bài viết theo dõi lịch sử tuyến đường, dữ liệu vận hành và cập nhật phương tiện.'
+title: 'Tuyến xe buýt 307: Không cần lên đường cao tốc nhưng vẫn gánh vác tuổi thơ của nhiều người'
+description: 'Năm 1969, tuyến 12 của Đại Hữu sau này trở thành tuyến liên doanh 307 chạy khứ hồi giữa Sông Sơn, Ga Taipei, Tây Môn Đinh, Trung Hòa và Bàn Kiều. Tuy không chạy đường cao tốc, tuyến xe này lại nối liền các khu thương mại văn phòng, trường học, chợ bách hóa và con đường về nhà sau giờ học; từ vé ba đoạn sang vé hai đoạn, từ hãng Đại Hữu Bus đến năm 2013 chuyển cho Taipei Bus và Capital Bus tiếp quản. Năm 2023, giờ cao điểm khoảng 3 đến 5 phút một chuyến, trong 59 xe có hơn một nửa đã điện động hóa; năm 2024 toàn tuyến chở khoảng 16,39 triệu lượt khách, doanh thu vượt NT$380 triệu, cũng để lại ký ức thành phố của các thế hệ khác nhau trên những con đường mặt đất.'
 date: 2026-08-21
 category: 'Lifestyle'
-tags: ['Xe buýt', 'Đài Bắc', 'Tân Bắc', 'Tuổi thơ', 'Giao thông đô thị']
+tags: ['Xe buýt', 'Thái Bắc', 'Tân Bắc', 'Tuổi thơ', 'Giao thông đô thị']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-29T00:13:32.992611+00:00'
+translatedAt: '2026-12-18T19:36:03.402928+00:00'
 ---
 
 ![Ảnh xe 027-U5 của Thủ Đô Khách Vận chạy tuyến 307 năm 2013](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

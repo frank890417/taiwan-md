@@ -1,15 +1,9 @@
 ---
-title: 'Sự kiện Lâm Sảng Văn: Cách Đế quốc nhà Thanh học lại phương thức quản trị Đài Loan'
-description: 'Bắt đầu từ cuối năm 1786 tại miền trung, sự kiện Lâm Sảng Văn không chỉ là một cuộc biến loạn dân sự được triều đình nhà Thanh gọi là đã bình định, mà còn buộc đế quốc phải thay đổi chính sách cảng biển, chế độ đồn điền và xây dựng thành trì tại Đài Loan.'
+title: 'Sự kiện Lâm Sương Văn: Đế quốc Thanh học lại cách trị lý Đài Loan'
+description: 'Cuối năm 1786, Lâm Sương Văn tại Đại Lộ Dự, Tràng Hoá bị cuốn vào xung đột do quan phủ truy nã Thiên Địa Hội; đầu năm 1787 chiếm được thành Tràng Hoá, Nam Lộ Trang Đại Điền đồng thời hưởng ứng. Triều đình Thanh điều binh qua biển hơn một năm mới vào mùa xuân 1788 bắt sống Lâm Sương Văn. Sau sự kiện, Đế quốc Thanh mở thêm cảng đối độ phía Bắc, thực hiện chế độ quân điền và nới lỏng việc xây thành, thay đổi cách trị lý đối với Đài Loan; 《Bình Định Đài Loan Chiến Đồ》 lại miêu tả chiến tranh như thắng lợi của đế quốc, còn Phụng Sơn Kim Niáng với tư cách nữ quân sư để lại tên tuổi trong hồ sơ lưu.'
 date: 2026-08-20
 category: 'History'
-tags:
-  [
-    'Lâm Sảng Văn',
-    'thời kỳ nhà Thanh cai trị',
-    'biến loạn dân sự',
-    'quản trị Đài Loan',
-  ]
+tags: ['Lâm Sương Văn', 'Thời kỳ Thanh trị', 'Dân biến', 'Trị lý Đài Loan']
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'cc8c43d5f9'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:f71ad61008d61c9c'
 sourceBodyHash: 'sha256:c6270640e6c62260'
-translatedAt: '2026-12-06T08:20:24+08:00'
+translatedAt: '2026-12-18T20:11:46.591156+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Cuối năm 1786, xung đột địa phương tại Đại Lý Khôi (Dali Kui), Chương Hóa đã leo thang thành một trong những cuộc biến loạn dân sự quy mô lớn nhất thời kỳ nhà Thanh cai trị Đài Loan. Các hoạt động của Lâm Sảng Văn (Lin Shuangwen), Trang Đại Điền (Zhuang Datian) và Kim Nương (Jin Niang) đã buộc triều đình nhà Thanh phải điều binh vượt tỉnh, đồng thời tái sắp xếp các bến phà đối diện, chế độ đồn điền và chính sách xây dựng thành trì sau chiến tranh. Bài viết này không chỉ mô tả sự kiện như một cuộc "quân Thanh bình loạn", mà còn truy vấn cách một cuộc chiến đã thay đổi phương thức quản trị Đài Loan của đế quốc như thế nào.
