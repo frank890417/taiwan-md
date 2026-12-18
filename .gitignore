@@ -211,6 +211,11 @@ src/data/fork-graph.json
 .taiwanmd/MACHINE.local.md
 # wake-context 完整輸出落檔（每次甦醒重生，per BECOME §1.3 完整讀取鐵律）
 .taiwanmd/wake-context.latest.md
+# 分級輸出原型（2026-12-19 wake-audit）：分級落檔、按需取段、讀取憑證與收據
+.taiwanmd/wake-context.lean.md
+.taiwanmd/wake-context.core.md
+.taiwanmd/wake-section.*.md
+.taiwanmd/wake-receipt*.json
 
 # Semantic index (RAG Phase 1) — fleet bge-m3 build-output, regenerable via
 # scripts/core/build-embeddings.mjs. Deploy/steady-state architecture pending (見
