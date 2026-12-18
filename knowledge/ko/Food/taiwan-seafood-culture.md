@@ -1,16 +1,16 @@
 ---
-title: '타이완 해산물 문화'
-description: '어항에서 직송되는 신선한 해산물, 해산물 식당 문화, 굴전 등 해산물 요리를 통해 타이완의 사면이 바다로 둘러싸인 섬나라 특색과 풍부한 해산물 식문화 전통을 보여줍니다.'
+title: '대만 해산물 문화'
+description: "사면이 바다로 둘러싸인 섬나라의 식탁은 이른 아침 수산시장의 경매 손짓부터 야시장 철판 위의 굴전(오아젠)에 이르기까지, '항구에서 접시까지' 이어지는 짧은 유통 경로를 통해 바다의 맛을 신선하게 전달합니다. 대만 서부에서는 수백 년 동안 굴 양식을 해왔으며 부대, 안핑, 타이시는 대표적인 산지입니다. 동강(둥강)의 참치 시즌은 매년 5월부터 7월까지로, 수백 킬로그램에 달하는 한 마리가 NT$ 수십만 원에 낙찰되기도 합니다. 해산물 레스토랑의 수족관 속 활어는 주문 즉시 조리되며, 작은 오징어와 투명 오징어는 서민들이 즐기는 저렴한 별미입니다. 농양된 다금바리는 홍콩과 중국 본토로 수출되기도 합니다. '신선함'을 최우선으로 하는 이 요리 철학은 해양 자원의 지속 가능성이라는 과제와도 마주하고 있습니다."
 date: 2026-03-20
 category: 'Food'
-tags: ['해산물', '어항', '섬나라 문화', '굴전', '해산물 요리']
+tags: ['해산물', '어항', '섬 문화', '굴전', '해산물 요리']
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: '기륭 간자딩 관광 어시장'
+imageAlt: '지룽 칸쯔딩 관광 수산시장'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -18,10 +18,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:38+08:00'
+translatedAt: '2026-12-18T19:31:30.387781+00:00'
 ---
 
 # 타이완 해산물 문화

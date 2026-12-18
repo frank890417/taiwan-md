@@ -1,16 +1,16 @@
 ---
-title: '타이완의 차 문화'
-description: "국제 차업 강국들 사이에서 배제되었던 작은 섬이 차 산업 황금기를 만들고, 결국 '간식'을 곁들인 밀크티로 전 세계를 정복한 이야기"
+title: '대만 차 문화'
+description: "1869년 더드(Dudley)는 21만 근의 '포르모사 우롱차'를 다다오청에서 뉴욕으로 운송했습니다. 1934년 인도, 스리랑카 등 홍차 강국들이 《국제 차 생산 제한 협정》을 체결했을 당시, 제외되었던 대만은 오히려 황금기를 맞이했습니다. 홍차 수출량은 1934년 329만 kg에서 1937년 580만 kg으로 증가하며 당해 수출의 52%를 차지했습니다. 1975년 수출 중단은 내수 시장 전환의 분수령이 되었으며, 1983년 버블티 실험과 1987년 린슈훼이(林秀慧)가 밀크티에 타피오카 펄을 추가하면서 손쉬운 음료(手搖飲) 시대가 열렸습니다. 2024년 대만 손쉬운 음료의 매출액은 NT$1,331.3억에 달하며, 전국적으로 16,070개의 매장이 운영되고 있습니다."
 date: 2026-03-23
 category: 'Food'
-tags: ['음식', '차문화', '우롱차', '고산차', '핸드드링크', '버블티']
+tags: ['음식', '차 문화', '우롱차', '고산차', '손쉬운 음료', '버블티']
 subcategory: '飲品文化'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: '영국 잭슨스 오브 피카딜리 포모사 우롱차 포장'
+imageAlt: '영국 Jacksons of Piccadilly의 포르모사 우롱차 패키지'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -18,10 +18,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T22:11:48+08:00'
+translatedAt: '2026-12-18T19:26:43.922559+00:00'
 ---
 
 # 타이완의 차 문화
