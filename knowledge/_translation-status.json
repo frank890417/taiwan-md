@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-18T17:13:36+08:00",
-    "zhCommitHead": "5e41166483",
+    "lastUpdated": "2026-12-18T17:19:17+08:00",
+    "zhCommitHead": "88f4f7364a",
     "totalZh": 1455,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1455,
-        "fresh": 1186,
+        "fresh": 1187,
         "stale": 23,
         "metadata_stale": 95,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ar": {
@@ -107757,8 +107757,8 @@
           "sourceContentHash": "sha256:afadd8bd8e43376a",
           "sourceBodyHash": "sha256:ecd76791c3f1c072",
           "translatedAt": "2026-12-18T08:29:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "88f4f736",
+          "translationLastModified": "2026-12-18T17:13:36+08:00",
           "inferred": false,
           "footnoteDefs": 19,
           "bytes": 35337,
@@ -165364,8 +165364,8 @@
           "sourceContentHash": "sha256:f0deeb7ff8d12862",
           "sourceBodyHash": "sha256:5b123ee7951385ef",
           "translatedAt": "2026-12-18T08:29:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "88f4f736",
+          "translationLastModified": "2026-12-18T17:13:36+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 35547,
@@ -215347,8 +215347,8 @@
           "sourceContentHash": "sha256:35ad456c9914ffb2",
           "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
           "translatedAt": "2026-12-18T08:29:35+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "88f4f736",
+          "translationLastModified": "2026-12-18T17:13:36+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 35591,
@@ -215357,7 +215357,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/History/kalivan-incident.md",
+          "translatedFrom": "History/加禮宛事件.md",
+          "sourceCommitSha": "e627d654f0",
+          "sourceContentHash": "sha256:35ad456c9914ffb2",
+          "sourceBodyHash": "sha256:cd4ce0e363ddfbe2",
+          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 15,
+          "bytes": 75461,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/History/kalivan-incident.md",
