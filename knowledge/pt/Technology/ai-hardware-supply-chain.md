@@ -16,7 +16,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-07-11
+lastVerified: 2026-12-18
 lastHumanReview: false
 researchReport: 'reports/research/2026-07/半導體供應鏈草稿地圖.md'
 rationale:
@@ -30,29 +30,29 @@ imageLicense: 'CC BY-SA 4.0'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI硬體供應鏈.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:8e26b4c15a1d169a'
-sourceBodyHash: 'sha256:fb0ee951dd4978bf'
-translatedAt: '2026-11-18T20:32:58.730188+00:00'
+sourceCommitSha: '03073ffee3'
+sourceContentHash: 'sha256:eb085fd9d27da2df'
+sourceBodyHash: 'sha256:52ff0e707902e640'
+translatedAt: '2026-12-19T06:36:08.649086+00:00'
 ---
 
-# Cadeia de suprimentos de hardware de IA: Onde Taiwan transforma a nuvem em máquinas
+# Cadeia de fornecimento de hardware de IA: Taiwan transforma a nuvem em máquinas
 
-> **Resumo de 30 segundos:** A IA parece ser apenas responder perguntas em uma tela, mas por trás disso existe um longo revezamento físico. Alguém gera a demanda, alguém projeta o chip, alguém o fabrica, e alguém combina chips, memória, resfriamento, energia e placas-mãe para criar máquinas que são enviadas aos centros de dados. A importância de Taiwan não se resume ao fato de a "TSMC ser forte"; vários elos cruciais desse revezamento estão em Taiwan. Esse interesse comum é real, mas não é uma garantia; ele traz simultaneamente pressões sobre recursos hídricos, energia, emissões de carbono, distribuição de renda, fábricas no exterior e geopolítica.
+> **Resumo em 30 segundos:** A IA parece responder perguntas na tela, mas por trás há um longo revezamento físico. Alguém apresenta a demanda, alguém projeta os chips, alguém fabrica os chips, alguém monta chips, memória, refrigeração, energia e placas-mãe em uma máquina após outra, e por fim as envia para centros de dados. A importância de Taiwan não se resume a "a TSMC é forte"; vários bastões-chave desse revezamento estão em Taiwan. Esse interesse comum é real, mas não é uma garantia; ele traz simultaneamente pressões de água e energia, emissões de carbono, distribuição de renda, fábricas no exterior e geopolítica.
 
-Em 28 de maio de 2026, Jensen Huang (黄仁勋) organizou um jantar em Taipé. A mídia o chamou de "Jantar de Trilhões", devido ao valor de mercado astronômico das empresas representadas pelos convidados. Mas o que realmente vale a pena observar naquele jantar não é quem ocupava a mesa principal, nem o valor total dessas empresas.
+Em 28 de maio de 2026, Jensen Huang ofereceu um jantar em Taipé. A mídia o chamou de "Jantar de Trilhões", porque a soma do valor de mercado das empresas dos participantes era impressionante — esta é a narrativa de valor de mercado de maio de 2026; no final de 2026, o valor de mercado da NVIDIA já havia caído pela metade desde seu pico, e a impressionante soma de valores de mercado já diverge da situação atual; para ler sobre esse jantar, é preciso primeiro voltar o relógio. Mas o que mais vale a pena observar naquele jantar não é quem sentou na cabeceira, nem quanto valem essas empresas somadas.
 
-O que realmente importa é a lista de presença.
+O que realmente vale a pena observar é a lista de assentos.
 
-Na fabricação de wafers, temos Wei Zhe-jia (魏哲家) da TSMC; na montagem de servidores e racks de IA, temos Liu Yang-wei (刘扬伟) da Foxconn, Lin Bai-li (林百里) da Quanta, Lin Xian-ming (林宪铭) da Wistron e Hung Li-ning (洪丽宁) da Wiwynn. No design de ICs, temos Tsai Li-hsing (蔡力行) da MediaTek. Em energia e resfriamento, Zheng Ping (郑平) da Delta Electronics, Qiu Sen-bin (邱森彬) da Lite-On e Shen Qing-xing (沈庆行) da Auras Technology. Nas placas-mãe e marcas finais, temos Shi Chong-tang (施崇棠) da ASUS, Ye Pei-cheng (叶培城) da Gigabyte e Chen Jun-sheng (陈俊圣) da Acer. As categorias de cadeia de suprimentos listadas pela Central News Agency no relatório — desde fabricação de wafers, encapsulamento e teste, módulos de resfriamento, gerenciamento de energia e placas-mãe até montagem ODM/EMS e marcas — são quase um corte transversal de um servidor de IA aberto. [^1]
+Na fundição de wafers, a TSMC com C. C. Wei: na montagem de servidores e racks de IA, a Foxconn com Young Liu, a Quanta com Barry Lam, a Wistron com Simon Lin, a Wiwynn com Emily Hong. No design de IC, a MediaTek com Rick Tsai. Em energia e refrigeração, a Delta Electronics com Ping Cheng, a Lite-On com Forest Chiu, a Auras Technology com Chester Shum. Em placas-mãe e marcas de usuário final, a ASUS com Jonney Shih, a GIGABYTE com Pei-Cheng Yeh, a Acer com Jason Chen. A Central News Agency listou em sua reportagem categorias da cadeia de fornecimento, da fundição de wafers, embalagem e teste, módulos de refrigeração, gestão de energia, placas-mãe até montagem por contrato e marcas — quase um corte transversal de um servidor de IA desmontado.[^1]
 
-![Jensen Huang segurando uma GPU RTX Blackwell durante seu discurso principal na CES 2025; o logotipo da NVIDIA e o novo módulo de chip de IA podem ser vistos contra o fundo preto do palco](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
+![黃仁勳 2025 年 CES 主題演講中手持 RTX Blackwell GPU，黑色舞台背景上可見 NVIDIA 字樣與手中的新一代 AI 晶片模組](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
 
-_Jensen Huang exibindo a GPU RTX Blackwell em seu discurso na CES 2025. Esta imagem traz a "IA" da interface de software de volta para o hardware físico nas mãos. Foto: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
+_Jensen Huang exibe a GPU RTX Blackwell na palestra principal da CES 2025. Esta imagem traz a "IA" da interface de software de volta ao hardware na mão. Foto: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
 
-Não foi um jantar corporativo comum. Foi como colocar uma questão sobre a mesa: quando o mundo diz que precisa de Taiwan para a IA, do que exatamente ele precisa?
+Não foi um jantar corporativo comum. Parece colocar uma questão sobre a mesa: quando o mundo todo diz que a IA precisa de Taiwan, o que exatamente é necessário?
 
-A resposta não é apenas uma empresa, nem apenas um chip. É mais parecido com um caminho: começa com uma frase como "precisamos de mais poder computacional de IA" e percorre chips, fábricas, encapsulamento, energia, resfriamento, placas-mãe e racks, até chegar ao centro de dados. Taiwan está posicionada em vários pontos críticos desse caminho.
+A resposta não é uma única empresa, nem um único chip. É mais como um caminho: começa com uma frase "precisamos de mais poder de computação de IA", passa por chips, fábricas, embalagem, energia, refrigeração, placas-mãe, racks, e finalmente chega aos centros de dados. Taiwan está em vários pontos-chave dessa estrada.
 
 ## Primeiro, pense na IA como um serviço que precisa de um corpo
 

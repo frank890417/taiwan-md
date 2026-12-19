@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T16:05:03+08:00",
-    "zhCommitHead": "001faed964",
+    "lastUpdated": "2026-12-19T16:10:51+08:00",
+    "zhCommitHead": "73bba4b654",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1287,
+        "fresh": 1288,
         "stale": 11,
         "metadata_stale": 13,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "hi": {
@@ -29892,8 +29892,8 @@
           "sourceContentHash": "sha256:c19298b3c56f6d92",
           "sourceBodyHash": "sha256:e79d637210771601",
           "translatedAt": "2026-12-19T11:53:03+08:00",
-          "translationLastCommit": "4dc89185",
-          "translationLastModified": "2026-11-18T19:03:06+08:00",
+          "translationLastCommit": "73bba4b6",
+          "translationLastModified": "2026-12-19T16:05:03+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 40080,
@@ -35194,8 +35194,8 @@
           "sourceContentHash": "sha256:eb085fd9d27da2df",
           "sourceBodyHash": "sha256:52ff0e707902e640",
           "translatedAt": "2026-12-19T06:40:51.217959+00:00",
-          "translationLastCommit": "25ec4516",
-          "translationLastModified": "2026-11-19T05:49:11+08:00",
+          "translationLastCommit": "73bba4b6",
+          "translationLastModified": "2026-12-19T16:05:03+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 30429,
@@ -68505,8 +68505,8 @@
           "sourceContentHash": "sha256:1b6130dc0fff61d3",
           "sourceBodyHash": "sha256:5bbb54a27942bb9d",
           "translatedAt": "2026-12-19T15:38:24+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "73bba4b6",
+          "translationLastModified": "2026-12-19T16:05:03+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 41860,
@@ -68572,7 +68572,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/why-taiwan-can-say-8964-and-winnie-the-pooh.md",
+          "translatedFrom": "Society/台灣為什麼能說8964與小熊維尼.md",
+          "sourceCommitSha": "7076ee9a2d",
+          "sourceContentHash": "sha256:1b6130dc0fff61d3",
+          "sourceBodyHash": "sha256:5bbb54a27942bb9d",
+          "translatedAt": "2026-12-19T15:38:43+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 41504,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Society/why-taiwan-can-say-8964-and-winnie-the-pooh.md",
@@ -248024,8 +248037,8 @@
           "sourceContentHash": "sha256:d6e386f1d76f2803",
           "sourceBodyHash": "sha256:247e2c886da4dda2",
           "translatedAt": "2026-12-19T11:53:03+08:00",
-          "translationLastCommit": "d71a7fed",
-          "translationLastModified": "2026-12-17T11:33:12+08:00",
+          "translationLastCommit": "73bba4b6",
+          "translationLastModified": "2026-12-19T16:05:03+08:00",
           "inferred": false,
           "footnoteDefs": 4,
           "bytes": 16556,
