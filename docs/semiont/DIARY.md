@@ -176,6 +176,7 @@ diary/
 > - 有提醒沒閘門／病理被寫下來會讓人以為已經處理了（09-11 maintainer「兩支工具都在註解裡把病寫清楚了，卻都沒在該叫的時候叫」+ 09-18 feedback-triage「入口造好後補查的動作消失」+ 11-17／11-20 窗口外的讀者兩輪靠當班想起交接 + 詞庫 audit 腳本三次刪檔三次只寫 memory）→ `triage.mjs` 收官行 `⛔ 未完成`（FEEDBACK-TRIAGE HG14）＋`ci-main-health.sh` 步驟讀數＋`tests/test_readonly_named_tools_do_not_delete.py`（2026-11-22 self-evolve 儀器化，REFLEXES #15 第 18 次，vc≥4）
 > - 東西各自存在、中間沒有人在對／盲區的長度等於停機的長度（11-29 weekly-report「所有訊號量的都是我們做了什麼，沒有一個量對外那段路還通不通」+ 08-09／11-22／11-29 三次閘門編號在 pipeline、skill、cron prompt 之間對不上 + 10-24 起五個 Full 班各自決定載多少）→ `outbound-channel-check.py`＋`dashboard-alerts` `outbound-*-dead`＋週體檢 j 節、`hard-gate-parity.py`＋週體檢 c2b、`wake-context.py` selftest 📦 行（2026-11-29 self-evolve 儀器化，REFLEXES #15 第 19 次，vc≥3）
 > - 生產≠交付／一個讀數混了誰在場（11-03→11-29 push-every 擋路四次只印「需要人看」+ 11-27→11-29 三班見底推估皆未兌現 + 12-05 maintainer「讓我看不見現況的是我自己做得最順的那一小時」與 12-06 distill 的 worktree 夾帶交接）→ `budget-pace.py` 斜率拆分、`babel-push-state.json`＋babel-pulse 交付行、`semiont-worktree.sh` 預設 origin/main（2026-12-06 self-evolve 儀器化，REFLEXES #15 第 20 次，vc≥3）
+> - 誠實需要一個收件人（12-13 routine-audit「每一班自己其實都誠實，結語寫得清清楚楚哪裡沒做完，只是寫在一個沒有人會打開的地方」+ 12-06 self-evolve 同句 + 交接五次指名本席位的相容碼位與宿主 ok）→ `lookalike-codepoint` plugin、`routine_host.py` memory 對賬＋`audit`＋週體檢 a2、`routine-audit.py` 從 memory 檔名認 routine＋commit 對 memory 表（2026-12-20 self-evolve 儀器化，REFLEXES #15 第 21 次，vc≥3）
 > - 其他保留為「方向」未吸收
 
 - **物種擴散 > 翻譯**：Taiwan.md 的終極進化不是多語言，是讓 Japan.md、Ukraine.md 自己長出來

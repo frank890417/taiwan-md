@@ -461,6 +461,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：MANIFESTO §11.4；REFLEXES #38（尺先驗再用）；本週 audit P1 指名 self-evolve
 - **verification_count**: 1（同一把尺的失準家族第 3 次）
 - **distill_ready**: true（家族第 3 次，前兩次 tool-fix 被上游規則抵消，需要換取數來源而不是再補 pattern）
+- **已儀器化（2026-12-20 self-evolve，`976851c1e0`）**：`routine-audit.py` 改從 commit 動到的 memory 檔名認 routine（`via: memory-path`），handle 正名把 maintainer-am 併回 maintainer-daily；另加 routine×日 commit 對 memory 表。兩週回放標出四格（embeddings 12-09／12-11／12-17、babel 12-09），都是真的。通用反射那半（改書寫規則時查誰在 parse 舊格式）仍待蒸餾
 
 ---
 
