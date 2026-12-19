@@ -1,30 +1,30 @@
 ---
-title: 'Facebook: "작물 훔치기" 열풍부터 디지털 민주주의의 양날의 검까지, 20년간 대만 소셜을 정의한 파란 좌표'
-description: '2009년 《해피팜(開心農場)》이 대만에 작물 훔치기 열풍을 일으켰고, 2014년에는 해바라기 학생운동(太陽花學運)의 동원 신경망이 되었다. Facebook은 대만에서 "기반시설"과 "인지전 전장"이라는 두 가지 정체성을 거쳐왔으며, 2025년의 콘텐츠 심사 논란으로 또 하나의 이름을 얻었다: FB 난민의 출발점.'
+title: "Facebook: '농장 게임' 열풍부터 디지털 민주주의의 양날의 검까지, 대만 소셜 미디어 20년을 정의하는 블루 코디네이트"
+description: "2004년 하버드 기숙사에서 설립된 Facebook은 2009년 '팜빌(開心農場)' 열풍을 통해 대만의 전 연령층에 자리 잡았으며, 2014년 해바라기 학생 운동 당시 실시간 중계와 물자 모집의 동원 플랫폼으로 변모했습니다. 2015년 Meta 대만 사무소가 설립되었고 2019년에는 타이베이 난산 플라자로 이전했습니다. 이후 디바(帝吧)의 공격, 페이지 매수 의혹 및 알고리즘 논란 등을 거치며 공론의 장인 동시에 인지전의 최전선이 되었습니다. 2025년 검열 논란으로 약 2만 명 규모의 FB 난민 행렬이 발생했으며, 연말 도달률은 여전히 75%를 상회함에도 불구하고 시장 점유율은 2022년 61%에서 지속적으로 하락하고 있습니다."
 date: 2026-05-01
+category: 'Technology'
 tags:
   [
     'Facebook',
-    '소셜미디어',
+    '소셜 미디어',
     '디지털 민주주의',
-    '해바라기 학생운동',
-    '인지작전',
-    '가짜뉴스',
+    '해바라기 학생 운동',
+    '인지전',
+    '가짜 뉴스',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
-category: 'Technology'
-readingTime: 28
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-06-16T17:14:05Z'
-featured: false
+translatedAt: '2026-12-19T02:39:40.210962+00:00'
 ---
 
 > **30초 개요:**
