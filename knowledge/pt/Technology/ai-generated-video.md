@@ -1,16 +1,16 @@
 ---
-title: 'Deepfakes de IA em Taiwan: áudio falso pede 1 ano de prisão, pornografia com troca de rosto impulsiona mudança na lei'
-description: 'Em 30 de outubro de 2026, um vídeo com voz de IA imitando Shen Po-yang a acusar de receber propinas em compras militares circulou no Facebook; o homem que o repostou no Threads foi indiciado sob a Lei de Eleição e Revogação com pedido de pena de 1 ano. Anteriormente, o caso de pornografia deepfake da YouTuber Hsiao-yu levou ao crime de imagens sexuais falsas no Código Penal em 2023, e a eleição de 2024 viu deepfakes de Lai Ching-te, Hsi Chin-ping e Kuo Tai-ming. A lei alcança quem compartilha, mas os criadores originais muitas vezes permanecem desconhecidos.'
+title: 'Deepfakes de IA em Taiwan: áudio falso resulta em pedido de 1 ano de prisão e vídeos pornográficos com troca de rosto impulsionam mudanças na lei'
+description: 'Na madrugada de 30 de outubro de 2026, um vídeo utilizando IA para imitar a voz de Shen Po-yang, acusando-o de receber subornos em compras militares, circulou no Facebook. Um homem de sobrenome Zheng, que compartilhou o conteúdo no Threads, foi indiciado três semanas depois com base na Lei Eleitoral, enfrentando uma pena solicitada de 1 ano de prisão. Olhando para trás, os vídeos pornográficos com troca de rosto da YouTuber Xiao Yu levaram à inclusão do crime de imagens falsas no Código Penal em 2023; as eleições de 2024 também apresentaram áudios e vídeos falsos de Lai Ching-te, Xi Jinping e Terry Gou. Embora a Microsoft avalie que o impacto desse tipo de conteúdo ainda seja baixo, quem acaba sendo indiciado dois anos depois é quem compartilha o material, enquanto a conta original que publicou o vídeo permanece de identidade desconhecida.'
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
-    'deepfake',
-    'IA generativa',
-    'Lei de Eleição e Revogação',
-    'desinformação',
+    'Deepfake',
+    'IA Generativa',
+    'Lei Eleitoral',
+    'Desinformação',
     'Shen Po-yang',
-    'imagens sexuais falsas',
+    'Imagens Falsas',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '李秀姬公報案仍在偵辦，刑責是律師以「若查證屬實」為前提的說法；賴清德藍白合影片是剪輯加 AI 合成聲音，不是換臉深偽；微軟說的影響仍低是對這類內容的整體評估，不是專指台灣選民。'
   whos_pushing_back: '李秀姬表示圖是網友做的，自己只是分享；鄭姓男子供稱影片是從臉書下載，法院未認定他與製作者有共犯關係。'
 translatedFrom: 'Technology/ai-generated-video.md'
-sourceCommitSha: '6aa6fea775'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:810268e5ecdb794a'
 sourceBodyHash: 'sha256:eb82b0332d1f4033'
-translatedAt: '2026-12-16T02:46:08+08:00'
+translatedAt: '2026-12-19T12:48:09.047005+00:00'
 ---
 
 # Deepfakes de IA em Taiwan: áudio falso pede 1 ano de prisão, pornografia com troca de rosto impulsiona mudança na lei

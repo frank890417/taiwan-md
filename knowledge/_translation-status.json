@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T21:56:48+08:00",
-    "zhCommitHead": "2811db7c08",
+    "lastUpdated": "2026-12-19T22:52:01+08:00",
+    "zhCommitHead": "c3ed927506",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -36,9 +36,9 @@
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1286,
+        "fresh": 1287,
         "stale": 8,
-        "metadata_stale": 17,
+        "metadata_stale": 16,
         "missing": 148,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1222,
+        "fresh": 1223,
         "stale": 29,
-        "metadata_stale": 60,
+        "metadata_stale": 59,
         "missing": 148,
         "orphan": 0
       }
@@ -38490,8 +38490,8 @@
           "sourceContentHash": "sha256:810268e5ecdb794a",
           "sourceBodyHash": "sha256:eb82b0332d1f4033",
           "translatedAt": "2026-12-19T12:17:03.457837+00:00",
-          "translationLastCommit": "242ad5d4",
-          "translationLastModified": "2026-12-17T08:57:03+08:00",
+          "translationLastCommit": "c3ed9275",
+          "translationLastModified": "2026-12-19T21:56:48+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 20223,
@@ -145556,12 +145556,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-19T05:33:37+08:00",
+          "translatedAt": "2026-12-19T08:10:06+08:00",
           "translationLastCommit": "f707ed8c",
           "translationLastModified": "2026-12-19T06:36:09+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14159,
+          "bytes": 15073,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -145592,12 +145592,12 @@
           "sourceCommitSha": "22286539e8",
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
-          "translatedAt": "2026-12-18T08:29:11+08:00",
+          "translatedAt": "2026-12-19T08:10:15+08:00",
           "translationLastCommit": "a766651c",
           "translationLastModified": "2026-12-18T23:07:48+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 14883,
+          "bytes": 14819,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -193352,20 +193352,18 @@
         "ko": {
           "path": "ko/Food/zongzi-rice-dumpling.md",
           "translatedFrom": "Food/粽子.md",
-          "sourceCommitSha": "b1a5fea00",
+          "sourceCommitSha": "994ab45f81",
           "sourceContentHash": "sha256:417f55638e009ac3",
           "sourceBodyHash": "sha256:0a9c845f48a278d1",
-          "translatedAt": "2026-11-19T01:12:11+08:00",
+          "translatedAt": "2026-12-19T14:04:06.756844+00:00",
           "translationLastCommit": "0ce3c830",
           "translationLastModified": "2026-11-19T04:26:51+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 13518,
+          "bytes": 14141,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Food/zongzi-rice-dumpling.md",
@@ -209816,20 +209814,18 @@
         "de": {
           "path": "de/History/taiping-steamer-disaster.md",
           "translatedFrom": "History/太平輪.md",
-          "sourceCommitSha": "dab391c96",
+          "sourceCommitSha": "f976b8001c",
           "sourceContentHash": "sha256:dcae38bb957f233f",
           "sourceBodyHash": "sha256:aa5b842ed6990a96",
-          "translatedAt": "2026-09-15T06:51:35+08:00",
+          "translatedAt": "2026-12-19T13:59:47.526747+00:00",
           "translationLastCommit": "f4892bab",
           "translationLastModified": "2026-09-19T11:51:58+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 20802,
+          "bytes": 21378,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },

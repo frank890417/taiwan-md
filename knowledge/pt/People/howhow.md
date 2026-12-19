@@ -1,17 +1,17 @@
 ---
-title: 'Howhow: o homem que expôs a publi ao sol, e a honestidade cada vez mais cara que ele sustenta sozinho'
-description: 'Em 2015, um YouTuber com menos de cem mil inscritos foi levado pela Samsung a Nova York; ele achava que iria como fotógrafo e salvou o contato como "grande benfeitor". Chen Tzu-hao depois transformou a publi que criadores mais querem esconder em marca registrada com um "vamos direto ao assunto da publi!", sustentando sozinho — roteiro, direção, atuação, edição — 1,54 milhão de inscritos. Mas ele odeia solidão e sempre quis uma equipe; e os longas-metragens que insiste em fazer caíram justamente na trilha mais esmagada pelos vídeos curtos.'
+title: 'Howhow: quem expõe os patrocínios à luz do dia, e a honestidade cada vez mais cara que ele sustenta sozinho'
+description: 'Em 2015, um YouTuber com menos de 100 mil inscritos foi levado pela Samsung a Nova York; ele achava que iria trabalhar como fotógrafo e salvou o contato como "grande benfeitor". Chen Zihao depois usou a frase "Vamos direto ao assunto do patrocínio!" transformando o anúncio que os criadores mais querem esconder em sua marca registrada, sustentando sozinho — roteirizando, dirigindo, atuando e editando — 1,54 milhão de inscritos; em 2018 o canal ultrapassou um milhão. Mas ele odeia a solidão e sempre quis uma equipe; e os vídeos longos de entretenimento nos quais ele insiste estão justamente na trilha mais atingida pelos vídeos curtos.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'YouTuber',
-    'criação de vídeo',
-    'cultura da internet',
-    'rei da publi',
-    'Deng Fu-ju',
-    'SevenFat',
-    'Savannah College of Art and Design',
+    'Criação de vídeo',
+    'Cultura da internet',
+    'Rei dos patrocínios',
+    'Deng Fu-ru',
+    'Festival dos Fantasmas',
+    'Faculdade de Arte e Design de Savannah',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-22T04:57:37.105707+00:00'
+translatedAt: '2026-12-19T12:39:47.743073+00:00'
 ---
 
 > **Resumo em 30 segundos:** Chen Tzu-hao (Howhow) fez a coisa mais contra-intuitiva da história do YouTube em Taiwan. Enquanto todos tentam esconder a publi, ele usou uma legenda gigante com "vamos direto ao assunto da publi!", transformando a vergonha dos criadores em cartão de visita. Com uma equipe de uma pessoa só — roteiro, direção, atuação, edição — ele sustentou o canal HowFun com 1,54 milhão de inscritos e 7,6 bilhões de visualizações. Mas há três contradições que você talvez não espere: sua "publi honesta" celebrada é exatamente o que a academia chama de "publicidade que não parece publicidade", um mecanismo de engano; sua "equipe de um" é um rótulo colado pelos outros, ele odeia solidão e sempre quis equipe; e os longas de alto custo que ele insiste caíram justamente na categoria mais triturada pelos Shorts. Este texto conta como um criador guarda seu próprio ritmo, e como essa teimosia está ficando cara.
