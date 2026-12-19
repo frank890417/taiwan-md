@@ -1,16 +1,16 @@
 ---
-title: 'Facebook : de la folie du « vol de légumes » à la lame à double tranchant de la démocratie numérique, les coordonnées bleues de vingt ans de vie sociale à Taïwan'
-description: "En 2009, l'engouement pour Happy Farm secoue Taïwan ; en 2014, il devient le moteur de mobilisation du mouvement des tournesols. Entre infrastructures et champ de bataille cognitif, Facebook fait face en 2025 à une crise de confiance majeure."
+title: "Facebook : de la folie des jeux de ferme à l'arme à double tranchant de la démocratie numérique, le repère bleu qui a défini vingt ans de vie sociale à Taïwan"
+description: "Fondé en 2004 dans un dortoir de Harvard, Facebook est entré dans le quotidien de toutes les tranches d'âge à Taïwan en 2009 grâce au succès de « Happy Farm ». En 2014, lors du mouvement des tournesols, il est devenu une plateforme de mobilisation pour la diffusion en direct et la collecte de matériel. Après l'ouverture du bureau de Meta à Taïwan en 2015 et son déménagement au Nanshan Plaza de Taipei en 2019, les campagnes de désinformation, les soupçons d'achat de pages et les controverses sur les algorithmes ont fait de la plateforme à la fois une place publique de discussion et un front de guerre cognitive. En 2025, les polémiques sur la modération ont provoqué un exode de près de 20 000 utilisateurs vers d'autres réseaux ; bien que le taux de pénétration reste supérieur à 75 % en fin d'année, sa part de marché est en baisse constante par rapport aux 61 % enregistrés en 2022."
 date: 2026-05-01
 category: 'Technology'
 tags:
   [
     'Facebook',
-    'réseaux sociaux',
-    'démocratie numérique',
-    'mouvement des tournesols',
-    'guerre cognitive',
-    'désinformation',
+    'Réseaux sociaux',
+    'Démocratie numérique',
+    'Mouvement des tournesols',
+    'Guerre cognitive',
+    'Désinformation',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-10-11T01:05:45+08:00'
+translatedAt: '2026-12-19T02:30:02.615867+00:00'
 ---
 
 > **Aperçu en 30 secondes :**
