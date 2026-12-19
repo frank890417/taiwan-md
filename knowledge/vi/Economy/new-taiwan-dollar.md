@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/新台幣.md'
-sourceCommitSha: '28abca0209'
-sourceContentHash: 'sha256:82ff83a5974bef45'
-sourceBodyHash: 'sha256:f0e09241a66b11bc'
-translatedAt: '2026-12-06T12:52:53.440377+00:00'
+sourceCommitSha: '089ca3afe4'
+sourceContentHash: 'sha256:193071cbcf60cee1'
+sourceBodyHash: 'sha256:c1245d3578f85670'
+translatedAt: '2026-12-19T15:22:55.744945+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Ngày 15 tháng 6 năm 1949, Đài Loan đã dùng bốn vạn đồng cũ để đổi lấy một đồng mới, cố gắng nhấn nút dừng cho một cuộc lạm phát đã mất kiểm soát. Điều kỳ lạ là, loại tiền tệ thực tế được sử dụng hàng ngày này, lại phải đến tận năm 2000 mới chính thức được quy định là tiền tệ của Trung Hoa Dân Quốc. Do đó, câu chuyện về Đồng Đài Tệ không chỉ là việc đổi tiền, mà còn là một lịch sử về sự đuổi kịp giữa niềm tin, tên gọi pháp lý và đời sống sinh hoạt.
@@ -88,19 +88,19 @@ Chúng không phải là những chuyện lạ mà chỉ nhà sưu tập mới c
 
 Tiền tệ thường được hình dung như một vật phẩm được sử dụng trên toàn quốc, nhưng tiền giấy giới hạn tại Kim Môn đã in ra một điều khác: phạm vi sử dụng không phải là thứ tự nhiên hình thành, mà nó được quyết định bởi hệ thống, chiến tranh và thị trường. Tên địa danh trên tờ tiền đã trở thành chú thích địa lý của thời kỳ Chiến tranh Lạnh.
 
-## Tiền giấy bắt đầu vẽ nên một hòn đảo
+## Tiền giấy bắt đầu miêu tả một hòn đảo
 
-Hình ảnh trên các tờ Đồng Đài Tệ mới ban đầu chủ yếu liên quan đến nhân vật chính trị và cơ quan chính phủ. Trong những năm 1960, tiền giấy khổ ngang dần xuất hiện, với các cảnh như Cầu Tây La, Đường Cao Su Hoa và Hải đăng Nga Loan Tích đều được đưa vào các tờ tiền lưu hành. Khi đó, một tờ mười đồng không chỉ đại diện cho sức mua, mà còn mang theo các công trình công cộng và xây dựng giao thông vào ví của mỗi người. [^2]
+Hình ảnh trên các tờ tiền Tân Đài tệ sớm phần lớn gắn liền với các nhân vật chính trị và cơ quan chính phủ. Đến những năm 1960, các tờ tiền ngang dần xuất hiện, và các cảnh vật như Cầu Tây La, Đường tỉnh lộ Su-Hoa và Đèn hải đăng Ngỗ Loan Bí cũng được in trên các tờ tiền lưu thông. Lúc bấy giờ, một tờ mười nguyên (NT$10) không chỉ đại diện cho sức mua, mà còn mang các công trình công cộng và xây dựng giao thông vào ví của mỗi người.[^2]
 
-Năm 1980, Ngân hàng Trung ương lần đầu tiên phát hành mệnh giá lớn là năm trăm và một nghìn đồng. Năm 1988, tờ tiền một trăm đồng được đổi thành màu đỏ và cũng thêm chữ nổi để người khiếm thị dễ nhận biết mệnh giá hơn. Màu đỏ sau này lại gắn liền với tập quán dân gian cắm các tờ một trăm đồng thành chữ "Hỉ" trong đám cưới. [^2]
+Năm 1980, Ngân hàng Trung ương lần đầu phát hành các tờ tiền lớn năm trăm nguyên và một nghìn nguyên. Năm 1988, tờ một trăm nguyên đổi sang màu đỏ, cũng thêm chữ nổi để người khiếm thị dễ dàng nhận diện mệnh giá hơn. Màu đỏ sau đó cũng gắn liền với phong tục dân gian trong đám cưới, nơi người ta sắp xếp các tờ một trăm nguyên thành chữ 「囍」.[^2]
 
-Loạt tiền mới năm 2000 đã thay đổi hướng hình ảnh. Tài liệu của Ngân hàng Trung ương cho thấy, mệnh giá hiện hành bao gồm một trăm, hai trăm, năm trăm, một nghìn và hai nghìn đồng, và sử dụng công nghệ chống giả mới. Trong đó, ngọn núi Ngọc Sơn trên tờ một nghìn đồng, dãy Nam Hồ Đại Sơn trên tờ hai nghìn đồng, cùng với núi Đại Bá Tiên và chim Đế Trĩ trên tờ năm trăm đồng, đã đưa cảnh quan tự nhiên và các loài sinh vật trở thành một phần của đời sống quốc gia. [^4] [^7]
+Loạt tiền mới năm 2000 thì thay đổi hướng đi của hình ảnh. Theo tư liệu Ngân hàng Trung ương, các mệnh giá tiền hiện hành bao gồm một trăm, hai trăm, năm trăm, một nghìn và hai nghìn nguyên, và sử dụng công nghệ chống giả mới.[^4] Lật ba tờ tiền sau ra mặt sau, tờ năm trăm nguyên có núi Đại Bá Tinh Sơn và nai hoa mai, tờ một nghìn nguyên có Ngọc Sơn và trĩ thiên, tờ hai nghìn nguyên có Nam Hồ Đại Sơn và cá hồi móc cherry.[^7] [^10]
 
-Bảo tàng tiền tệ Ngân hàng Trung ương cũng giải thích sự thay đổi này rất rõ ràng: tiền giấy có thể giống như một quốc gia thu nhỏ, thông qua kiến trúc lịch sử, động thực vật bản địa và núi non để thể hiện hình ảnh mà một nơi muốn được ghi nhớ. [^7]
+Bảo tàng Tiền tệ Ngân hàng Trung ương trong lời giải thích về hình ảnh tiền giấy cũng nêu rõ sự thay đổi này: Tiền giấy có thể giống như một quốc gia thu nhỏ, thông qua kiến trúc lịch sử, động thực vật bản địa và núi non để trình bày diện mạo một nơi hy vọng được ghi nhớ.[^7]
 
-Điều này không có nghĩa là tiền giấy đã thoát khỏi chính trị. Phủ Tổng thống trên tờ hai trăm đồng vẫn là một công trình kiến trúc chính trị, còn ngọn núi Ngọc Sơn trên tờ một nghìn đồng cũng không chỉ là một bức ảnh phong cảnh đơn thuần. Việc chọn cái gì được đưa vào ví, và cái gì bị bỏ lại ngoài tiền giấy, vốn dĩ đã là một sự lựa chọn văn hóa. Chỉ là sau năm 2000, sự lựa chọn này không chỉ xoay quanh nhân vật chính trị, mà còn bắt đầu đặt hệ sinh thái, đất đai và cảnh quan bản địa lên cùng một tờ tiền. [^2] [^7]
+Điều này không có nghĩa là tiền giấy đã tách biệt khỏi chính trị. Tòa Tổng thống trên tờ hai trăm nguyên vẫn là công trình chính trị, Ngọc Sơn trên tờ một nghìn nguyên cũng không phải đơn thuần là bức ảnh phong cảnh. Chọn gì cho vào ví, gì để ngoài tờ tiền, vốn dĩ là một lựa chọn văn hóa. Chỉ là sau năm 2000, bộ lựa chọn này không còn chỉ xoay quanh các nhân vật chính trị, mà bắt đầu đưa cả sinh thái, đất đai và cảnh quan bản địa lên cùng một tờ tiền.[^2] [^7]
 
-📝 Ghi chú người biên tập: Mặt sau của tờ tiền không phải là khoảng trống. Nó sẽ bí mật nói với bạn rằng một thời đại muốn đưa những ngọn núi nào, những công trình kiến trúc nào và những con người nào vào tay mỗi người.
+📝 Ghi chú người bảo tàng: Mặt sau tiền giấy không phải là không gian trống. Nó sẽ lén lút cho bạn biết, một kỷ nguyên muốn đưa những núi nào, những công trình nào và những người nào vào tay mỗi người.
 
 ## Niềm tin không phải là mệnh giá cố định
 
@@ -132,20 +132,22 @@ Nhưng lịch sử mà Đồng Đài Tệ mới để lại vẫn còn trong ví
 
 ## Tài liệu tham khảo
 
-[^1]: [Cục Quản lý Văn bản Ủy ban Phát triển Quốc gia: 40.000 đổi 1: Phát hành và lưu thông Tân Đài tệ](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Dựa trên hồ sơ của Viện Hành chính, Ngân hàng Đài Loan và Ngân hàng Trung ương để giải thích cải cách chế độ tiền tệ năm 1949, tỷ giá 40.000 đổi 1, giới hạn phát hành, lạm phát dữ dội và tiền giấy giới hạn vùng Kinmen-Matsu.
+[^1]: [Cục Quản lý Văn kiện Ủy ban Phát triển Quốc gia: Bốn vạn đổi một nguyên – Phát hành và lưu thông Tân Đài tệ](https://www.archives.gov.tw/tw/arctw/69-1989.html) — Dựa trên hồ sơ của Viện Hành chính, Ngân hàng Đài Loan và Ngân hàng Trung ương giải thích cải cách chế độ tiền tệ năm 1949, bốn vạn đổi một nguyên, giới hạn phát hành, lạm phát dữ dội và tiền giấy giới hạn vùng Kinmen-Matsu.
 
-[^2]: [Cục Quản lý Văn bản Ủy ban Phát triển Quốc gia: Chuyển từ dọc sang ngang: Phát hành và diễn biến tiền giấy Tân Đài tệ](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Sử dụng hồ sơ quốc gia để theo dõi tiền giấy ngang, Ngân hàng Trung ương tái hoạt động, phát hành phân khu ngoại đảo, thiết kế tiền 100 nguyên và thay đổi thể chế phát hành trực tiếp năm 2000.
+[^2]: [Cục Quản lý Văn kiện Ủy ban Phát triển Quốc gia: Từ dọc sang ngang – Phát hành và diễn biến tiền giấy Tân Đài tệ](https://www.archives.gov.tw/tw/arctw/69-1766.html) — Dựa trên hồ sơ quốc gia theo dõi tiền giấy ngang, Ngân hàng Trung ương phục nghiệp, phát hành phân khu ngoại đảo, thiết kế tiền 100 nguyên và thay đổi thể chế phát hành trực tiếp năm 2000.
 
-[^3]: [Bảo tàng Bộ Tài chính: Ngân hàng Đài Loan phát hành tiền mẫu Tân Đài tệ](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Tài liệu lịch sử tiếng Anh của Bộ Tài chính tổng hợp lịch sử phát hành Đài tệ và Tân Đài tệ, chế độ chuẩn bị, thay đổi mệnh giá, Ngân hàng Trung ương tiếp quản và công nghệ in chống giả.
+[^3]: [Bảo tàng Bộ Tài chính: Ngân hàng Đài Loan phát hành tiền mẫu Tân Đài tệ](https://museum.mof.gov.tw/eng/singlehtml/009e91624d7848449733665a5bc46832?cntId=40b0615d3772461288a3145b9c474187) — Tài liệu sử liệu tiếng Anh của Bộ Tài chính tổng hợp lịch sử phát hành Đài tệ và Tân Đài tệ, chế độ dự trữ, thay đổi mệnh giá, Ngân hàng Trung ương tiếp quản và công nghệ in ấn chống giả.
 
-[^4]: [Ngân hàng Trung ương: Tiền giấy và tiền xu Tân Đài tệ](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Ngân hàng Trung ương giải thích về loạt tiền mới năm 2000, cấu thành mệnh giá, loại tiền xu và tỷ trọng các mệnh giá tiền giấy trong tổng giá trị lưu thông năm 2014.
+[^4]: [Ngân hàng Trung ương: Tiền giấy và tiền xu Tân Đài tệ](https://www.cbc.gov.tw/en/cp-503-944-F6444-2.html) — Ngân hàng Trung ương giải thích bộ tiền mới năm 2000, cấu thành mệnh giá, loại tiền xu và tỷ trọng các mệnh giá tiền giấy trong tổng giá trị lưu thông năm 2014.
 
-[^5]: [Taipei Times: Taiwan in Time: Làm thế nào Tân Đài tệ trở thành tiền tệ quốc gia](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Bài báo lịch sử tiếng Anh tổng hợp tranh chấp tên gọi của Tân Đài tệ từ tiền tệ địa phương thành tiền tệ pháp định, sự tái hoạt động của Ngân hàng Trung ương và định vị pháp lý năm 2000.
+[^5]: [Taipei Times: Taiwan in Time: Làm thế nào Tân Đài tệ trở thành tiền tệ quốc gia](https://www.taipeitimes.com/News/feat/archives/2024/06/09/2003819079) — Dựa trên báo cáo lịch sử tiếng Anh làm rõ tranh chấp tên gọi từ tiền tệ địa phương thành tiền tệ pháp định của Tân Đài tệ, việc Ngân hàng Trung ương phục nghiệp và định vị pháp lý năm 2000.
 
-[^6]: [G. E. Makinen: Lạm phát dữ dội tại Đài Loan và ổn định hóa năm 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Trang chi tiết bài báo kinh tế học được lập chỉ mục bởi RePEc, ghi lại thư mục và bối cảnh học thuật về nghiên cứu lạm phát và ổn định hóa tại Đài Loan năm 1945–1952.
+[^6]: [G. E. Makinen: Siêu lạm phát và ổn định hóa tại Đài Loan năm 1945–1952](https://ideas.repec.org/a/mcb/jmoncb/v21y1989i1p90-105.html) — Trang chi tiết bài báo kinh tế học được lập chỉ mục bởi RePEc, ghi lại thư mục và bối cảnh học thuật về nghiên cứu lạm phát và ổn định hóa tại Đài Loan từ 1945 đến 1952.
 
-[^7]: [Bảo tàng Tiền tệ Ngân hàng Trung ương: Tiền giấy và thiết kế của nó kể một câu chuyện](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Bảo tàng Tiền tệ Ngân hàng Trung ương giải thích về núi non, kiến trúc, loài bản địa và hình ảnh chống giả trên tiền giấy hiện hành, cũng như cung cấp bối cảnh cụ thể cho hình vẽ trên từng mệnh giá.
+[^7]: [Bảo tàng Tiền tệ Ngân hàng Trung ương: Tiền giấy và thiết kế của nó kể một câu chuyện](https://museum.cbc.gov.tw/web/en-us/circulation/picture-guide) — Bảo tàng Tiền tệ Ngân hàng Trung ương giải thích các núi non, kiến trúc, loài bản địa và hình ảnh chống giả trên tiền giấy hiện hành, cũng như cung cấp bối cảnh cụ thể cho hình ảnh từng mệnh giá.
 
-[^8]: [Viện Sử học Đài Loan, Viện Hàn lâm Trung Hoa: Lạm phát giá dữ dội sau chiến tại Đài Loan (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Trang thư mục học thuật của Viện Sử học Đài Loan, Viện Hàn lâm Trung Hoa, cung cấp tiêu đề chính thức, ấn bản và phạm vi thời gian của nghiên cứu về lạm phát giá dữ dội sau chiến của Ngô Thông Min.
+[^8]: [Viện Sử học Đài Loan Viện Hàn lâm Trung ương: Siêu tăng giá vật liệu tại Đài Loan sau chiến tranh (1945–1950)](https://www.ith.sinica.edu.tw/publish-data_classification_look.php?l=c&fY=35&fC=57&fS=207&ckY=1&ckAD=2&id=3351&sn=25&page=2&ps=20&print=print) — Trang thư mục học thuật của Viện Sử học Đài Loan Viện Hàn lâm Trung ương, cung cấp tiêu đề chính thức, ấn bản và phạm vi thời gian của nghiên cứu về siêu tăng giá vật liệu sau chiến tranh của Ngô Thông Min.
 
-[^9]: [Ngân hàng Đài Loan: Lịch sử ngân hàng](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Trang lịch sử tiếng Anh của Ngân hàng Đài Loan giải thích bối cảnh tổ chức của nó trong hệ thống tài chính thời kỳ Nhật trị và sau chiến, kho bạc quốc gia và nghiệp vụ phát hành tiền tệ.
+[^9]: [Ngân hàng Đài Loan: Lịch sử ngân hàng](https://www.bot.com.tw/en/about/bank-profiles/bank-history) — Trang lịch sử tiếng Anh của Ngân hàng Đài Loan giải thích bối cảnh tổ chức của nó trong hệ thống tài chính thời kỳ Nhật trị và sau chiến tranh, kho bạc quốc gia và nghiệp vụ phát hành tiền tệ.
+
+[^10]: [Ngân hàng Trung ương: «Tiền giấy Tân Đài tệ»](https://www.cbc.gov.tw/public/data/issue/MONEY/a1/t02.html) — Liệt kê từng mệnh giá hình ảnh mặt trước và mặt sau tiền giấy, có thể đối chiếu núi non và động vật trên mặt sau tiền 500, 1.000 và 2.000 nguyên.
