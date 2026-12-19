@@ -1,20 +1,20 @@
 ---
-title: 'TikTok'
-description: 'En 2017, ByteDance adquirió Musical.ly por 1.000 millones de dólares e integró la plataforma como TikTok, la cual utiliza su página de "Para ti" para realizar recomendaciones basadas en el comportamiento del usuario. El Yuan Ejecutivo ya ha prohibido su uso en dispositivos del sector público; sin embargo, durante las elecciones presidenciales de 2024, la plataforma estuvo saturada de vídeos que alegaban fraude por parte de la Comisión Electoral Central. Entre 2022 y 2023, el "desafío del coma" a nivel mundial causó la muerte de al menos 15 niños. Según una encuesta de 2025 del Taiwan Lab, los usuarios activos de TikTok muestran una afinidad por China significativamente mayor que los no usuarios. Lograr un equilibrio entre la seguridad nacional y la libertad de expresión es uno de los principales desafíos para Taiwán.'
+title: 'TikTok: de Musical.ly al dilema de seguridad nacional y libertad de expresión en Taiwán'
+description: 'En 2017, ByteDance adquirió Musical.ly por 1000 millones de dólares y la integró en TikTok, basándose en la página "Para ti" para recomendar contenido según el comportamiento. El Yuan Ejecutivo ha prohibido el uso de TikTok en dispositivos del sector público; durante las elecciones presidenciales de 2024, la plataforma seguía llena de videos que acusaban a la Comisión Electoral Central de fraude. Entre 2022 y 2023, el "desafío de la asfixia" global causó la muerte de al menos 15 niños; una encuesta de 2025 del Laboratorio de Democracia de Taiwán muestra que los usuarios activos de TikTok tienen una percepción significativamente más favorable de China que los no usuarios. Cómo equilibrar la seguridad nacional y la libertad de expresión es el principal desafío de Taiwán.'
 date: 2026-04-12
 category: 'Society'
 tags:
   [
     'TikTok',
     'Douyin',
-    'Desinformación',
-    'Guerra cognitiva',
-    'Algoritmo',
+    'desinformación',
+    'guerra cognitiva',
+    'algoritmo',
     'Taiwán',
-    'Riesgo de seguridad nacional',
-    'Salud infantil y juvenil',
-    'Escepticismo hacia EE. UU.',
-    'Socavamiento de la confianza en Taiwán',
+    'riesgo de seguridad nacional',
+    'salud de niños y adolescentes',
+    'escepticismo hacia EE. UU.',
+    'destruir la confianza en Taiwán',
   ]
 subcategory: '媒體與言論'
 author: 'idlccp1984'
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '66d82982de'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-12-17T03:13:40.033546+00:00'
+translatedAt: '2026-12-19T09:46:00.910364+00:00'
 ---
 
 > **Resumen en 30 segundos:** TikTok no es solo una plataforma de vídeos cortos que vuelve famosos a sus usuarios; en Taiwán es un experimento cognitivo «descentralizado». A través de una recomendación ultra personalizada, hace que los usuarios interioricen sin darse cuenta la agenda política ajena como su propia visión del mundo. Una encuesta de 2025 muestra que más del 70 % de los adolescentes taiwaneses de 15 a 18 años pasan más de dos horas al día en TikTok, y su buena disposición hacia China aumenta en silencio con cada deslizamiento del dedo, al tiempo que se profundiza su percepción negativa de la sociedad taiwanesa.
