@@ -1,6 +1,6 @@
 ---
-title: 'Ray(YouTuber)'
-description: '台灣素人實況主，本名許宸睿，2005 年生。2023 年 7 月在日本修學旅行時，一句「My name is Ray, I''m from Taiwan」讓這位淡江高中生瞬間爆紅，加入美國實況團體 AMP，Twitch 追隨者超過 270 萬、YouTube 訂閱 143 萬。2025 年他在 GQ 影片秀出中華民國護照、維力炸醬麵與珍奶，簽約 Adidas 推出個人品牌 RUEI，成為首位獲 The Streamer Awards「最佳實境實況主」的台灣創作者，被網友封為「最強外交官」。2025 年 10 月他宣布退出實況圈，轉投資亞特蘭大牙醫診所，證明台灣年輕人自己就能走出去、被世界看見。'
+title: 'Ray：在美國直播圈說出「我來自台灣」的台灣少年'
+description: "台灣素人實況主，本名許宸睿，2005 年生。2023 年 7 月在日本修學旅行時，一句「My name is Ray, I'm from Taiwan」讓這位淡江高中生瞬間爆紅，加入美國實況團體 AMP，Twitch 追隨者超過 270 萬、YouTube 訂閱 143 萬。2025 年他在 GQ 影片秀出中華民國護照、維力炸醬麵與珍奶，簽約 Adidas 推出個人品牌 RUEI，成為首位獲 The Streamer Awards「最佳實境實況主」的台灣創作者，被網友封為「最強外交官」。2025 年 10 月他宣布退出實況圈，轉投資亞特蘭大牙醫診所，證明台灣年輕人自己就能走出去、被世界看見。"
 date: 2026-03-23
 category: 'People'
 tags:
@@ -21,7 +21,8 @@ lastHumanReview: false
 readingTime: 9
 curation: incubating
 ---
-# Ray(YouTuber)
+
+# Ray：在美國直播圈說出「我來自台灣」的台灣少年
 
 > **30秒概覽：**  
 > 2005年10月31日出生於台灣的許宸睿（Rayasianboy），新北淡江高中學生。2023年7月在日本修學旅行時，在7-Eleven外大膽跟美國實況主Kai Cenat打招呼說「My name is Ray, I'm from Taiwan」，片段瞬間爆紅。他加入AMP團體，目前Twitch追隨者超過270萬、YouTube（RAY LIVE）143萬訂閱。2025年登上GQ影片秀台灣護照與美食、簽約Adidas推出個人服飾品牌RUEI，還在The Streamer Awards拿下「最佳實境實況主」獎，後來宣布退休轉投資亞特蘭大牙醫診所。
