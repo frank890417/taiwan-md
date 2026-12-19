@@ -1,12 +1,12 @@
 ---
-title: 'Dcard'
-description: "In 2011, Lin Yu-chin, a sophomore in the Department of Information Management at National Taiwan University, created Dcard in his dormitory. It attracted university students through school email verification and a midnight card-drawing mechanism. The company was established in 2015, and in 2020, it was selected for Forbes Asia 30 Under 30. In 2021, registration was opened to non-university students. By 2024, its membership exceeded 10 million with monthly unique visitors surpassing 22 million, making it Taiwan's largest homegrown social media platform. In 2025, it ended its services in Japan and Malaysia and began transitioning into what Lin Yu-chin calls an AI agent company, while simultaneously facing questions regarding declining traffic."
+title: 'Dcard: From NTU Dormitory Gacha Forum to an Anonymous Community with Ten Million Members'
+description: "In 2011, Lin Yu-chin, a sophomore in the Department of Information Management at NTU, created Dcard in his dormitory, attracting university students with school email verification and a midnight gacha mechanism. In 2015, the company was founded; in 2020, it was selected for Forbes Asia's 30 Under 30; in 2021, registration was opened to non-university students; in 2024, membership surpassed ten million, with monthly unique visitors exceeding 22 million, making it Taiwan's largest homegrown community by traffic. In 2025, it ended services in Japan and Malaysia, and the same year began transforming into what Lin Yu-chin calls an AI agent company, while facing skepticism over declining traffic."
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
     'Social Media',
-    'Taiwanese Startups',
+    'Taiwan Startup',
     'Young Generation',
     'Forum',
     'Anonymous',
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: 'a0c20e5cef'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-12-18T15:03:07.246570+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-19T09:50:36.783361+00:00'
 ---
 
-# Dcard
+# Dcard: From an NTU Dorm Card-Draw Forum to an Anonymous Community of Ten Million Members
 
 ## 30-Second Overview
 
