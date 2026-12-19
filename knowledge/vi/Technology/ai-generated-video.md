@@ -1,16 +1,16 @@
 ---
-title: 'Video Deepfake AI tại Đài Loan: Giả mạo âm thanh bị truy tố 1 năm tù, video khiêu dâm thay đổi khuôn mặt thúc đẩy sửa đổi luật'
-description: 'Rạng sáng ngày 30/10/2026, một video dùng AI giả giọng Thẩm Bá Dương (Shen Boyang) cáo buộc ông nhận hối lộ mua sắm quân sự đã lan truyền trên Facebook; người đàn ông chia sẻ lên Threads sau đó ba tuần đã bị truy tố theo Luật Bầu cử với mức án đề nghị 1 năm tù. Nhìn lại quá khứ, các video khiêu dâm thay đổi khuôn mặt của YouTuber Tiểu Ngọc (Xiao Yu) đã khiến Bộ luật Hình sự bổ sung tội danh hình ảnh không thực tế vào năm 2023; cuộc bầu cử năm 2024 cũng xuất hiện các video giả mạo Lại Thanh Đức (Lai Ching-te), Tập Cận Bình và Quách Đài Minh (Terry Gou). Pháp luật đã bắt được người chia sẻ, nhưng tài khoản tạo ra video gốc thường không thể truy vết.'
+title: 'Video deepfake AI tại Taiwan: Tập tin âm thanh giả bị truy tố 1 năm tù, video đổi mặt khiêu dâm thúc đẩy sửa đổi luật'
+description: 'Rạng sáng ngày 30 tháng 10 năm 2026, một video dùng AI mô phỏng giọng nói của Thâm Bách Dương, cáo buộc ông nhận hối lộ mua sắm quân sự, lan truyền trên Facebook. Một nam giới họ Trịnh chia sẻ lại video đó lên Threads, ba tuần sau bị khởi tố theo Luật Bầu cử và Bãi nhiệm, bị yêu cầu 1 năm tù. Quay ngược lại, video khiêu dâm đổi mặt của YouTuber Tiểu Ngọc khiến Bộ luật Hình sự năm 2023 bổ sung tội hình ảnh phi thực; đại chọn năm 2024 cũng xuất hiện các video giả của Lại Thanh Đức, Tập Cận Bình và Quách Đài Minh. Microsoft đánh giá tác động của loại nội dung này vẫn thấp, nhưng hai năm sau người bị khởi tố lại là người bấm chia sẻ, tài khoản đăng video sớm nhất vẫn chưa xác định danh tính.'
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
     'Deepfake',
     'AI tạo sinh',
-    'Luật Bầu cử',
+    'Luật Bầu cử và Bãi nhiệm',
     'Tin giả',
-    'Thẩm Bá Dương',
-    'Hình ảnh không thực tế',
+    'Thâm Bách Dương',
+    'Hình ảnh phi thực',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '李秀姬公報案仍在偵辦，刑責是律師以「若查證屬實」為前提的說法；賴清德藍白合影片是剪輯加 AI 合成聲音，不是換臉深偽；微軟說的影響仍低是對這類內容的整體評估，不是專指台灣選民。'
   whos_pushing_back: '李秀姬表示圖是網友做的，自己只是分享；鄭姓男子供稱影片是從臉書下載，法院未認定他與製作者有共犯關係。'
 translatedFrom: 'Technology/ai-generated-video.md'
-sourceCommitSha: '6aa6fea775'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:810268e5ecdb794a'
 sourceBodyHash: 'sha256:eb82b0332d1f4033'
-translatedAt: '2026-12-12T20:19:27+08:00'
+translatedAt: '2026-12-19T09:34:22.861175+00:00'
 ---
 
 # Video Deepfake AI tại Đài Loan: Giả mạo âm thanh bị truy tố 1 năm tù, video khiêu dâm thay đổi khuôn mặt thúc đẩy sửa đổi luật

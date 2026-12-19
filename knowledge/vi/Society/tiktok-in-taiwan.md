@@ -1,6 +1,6 @@
 ---
-title: 'TikTok'
-description: 'Năm 2017, ByteDance đã mua lại Musical.ly với giá 1 tỷ USD và hợp nhất thành TikTok, hoạt động dựa trên việc đẩy nội dung theo hành vi thông qua trang "Dành cho bạn". Viện Hành chính đã ban lệnh cấm sử dụng ứng dụng này trên các thiết bị của khu vực công; trong kỳ bầu cử tổng thống năm 2024, nền tảng này vẫn tràn ngập các video cáo buộc Ủy ban Bầu cử Trung ương gian lận phiếu bầu. Từ năm 2022 đến 2023, "thử thách hôn mê" trên toàn cầu đã khiến ít nhất 15 trẻ em tử vong; khảo sát năm 2025 của Phòng thí nghiệm Dân chủ Đài Loan cho thấy người dùng tích cực của TikTok có mức độ thiện cảm với Trung Quốc cao hơn đáng kể so với những người không sử dụng. Việc làm thế nào để đạt được sự cân bằng giữa an ninh quốc gia và tự do ngôn luận đang là thách thức lớn đối với Đài Loan.'
+title: 'TikTok: Từ Musical.ly đến những thách thức về an ninh quốc gia và tự do ngôn luận tại Đài Loan'
+description: 'Năm 2017, ByteDance đã mua lại Musical.ly với giá 1 tỷ USD để tích hợp thành TikTok, nền tảng dựa trên việc đẩy nội dung theo hành vi thông qua trang "Dành cho bạn". Hành chính viện đã cấm sử dụng thiết bị của khu vực công, tuy nhiên trong kỳ bầu cử tổng thống năm 2024, các video cáo buộc Ủy ban Bầu cử Trung ương gian lận phiếu bầu vẫn tràn lan. Từ năm 2022 đến 2023, "thử thách hôn mê" trên toàn cầu đã khiến ít nhất 15 trẻ em tử vong; khảo sát năm 2025 của Phòng thí nghiệm Dân chủ Đài Loan cho thấy người dùng tích cực TikTok có mức độ thiện cảm với Trung Quốc cao hơn đáng kể so với những người không sử dụng. Việc làm thế nào để đạt được sự cân bằng giữa an ninh quốc gia và tự do ngôn luận là thử thách lớn đối với Đài Loan.'
 date: 2026-04-12
 category: 'Society'
 tags:
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '66d82982de'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-12-17T03:15:51.833533+00:00'
+translatedAt: '2026-12-19T09:18:48.261066+00:00'
 ---
 
 > **Tổng quan 30 giây:** TikTok không chỉ là một nền tảng video ngắn giúp mọi người nổi tiếng, nó còn là một "thí nghiệm nhận thức phi tập trung" tại Đài Loan. Thông qua khả năng hiển thị được cá nhân hóa cực độ, nó để cho người dùng không hay biết, nội tâm hoá chương trình chính trị của những người khác thành thế giới quan của chính họ. Một cuộc khảo sát năm 2025 cho thấy rằng trong số thanh thiếu niên từ 15 đến 18 tuổi tại Đài Loan, hơn 70% dành hơn 2 giờ mỗi ngày trên TikTok, và lòng tốt của họ đối với Trung Quốc đang âm thầm gia tăng khi các ngón tay của họ trượt, đồng thời còn làm sâu sắc thêm cảm nhận tiêu cực của họ về xã hội Đài Loan.
