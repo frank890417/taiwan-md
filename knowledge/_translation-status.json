@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T11:28:05+08:00",
-    "zhCommitHead": "f7addb610f",
+    "lastUpdated": "2026-12-19T11:46:20+08:00",
+    "zhCommitHead": "07204144e4",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1275,
+        "fresh": 1276,
         "stale": 15,
         "metadata_stale": 19,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "ko": {
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1278,
+        "fresh": 1279,
         "stale": 17,
         "metadata_stale": 15,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "vi": {
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1262,
-        "stale": 23,
+        "fresh": 1264,
+        "stale": 22,
         "metadata_stale": 24,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "pt": {
@@ -26388,8 +26388,8 @@
           "sourceContentHash": "sha256:972cf4aaa92341f0",
           "sourceBodyHash": "sha256:b76f31d5c89bcc16",
           "translatedAt": "2026-12-19T08:10:37+08:00",
-          "translationLastCommit": "9797d238",
-          "translationLastModified": "2026-09-24T04:16:24+08:00",
+          "translationLastCommit": "07204144",
+          "translationLastModified": "2026-12-19T11:28:05+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 41824,
@@ -31198,18 +31198,18 @@
         "id": {
           "path": "id/Technology/artificial-intelligence-development-strategy.md",
           "translatedFrom": "Technology/台灣人工智慧發展與未來策略.md",
-          "sourceCommitSha": "b70d6d8c4",
-          "sourceContentHash": "sha256:36a555145d356c00",
-          "sourceBodyHash": "sha256:9929570d1f524d80",
-          "translatedAt": "2026-10-03T21:19:42.524283+00:00",
+          "sourceCommitSha": "b22767fc05",
+          "sourceContentHash": "sha256:712349c439e19c5e",
+          "sourceBodyHash": "sha256:c9bd2279625f6cd9",
+          "translatedAt": "2026-12-19T03:32:09.873880+00:00",
           "translationLastCommit": "1b64903a",
           "translationLastModified": "2026-10-04T06:51:15+08:00",
           "inferred": false,
-          "footnoteDefs": 41,
-          "bytes": 48041,
+          "footnoteDefs": 42,
+          "bytes": 48879,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→41)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/artificial-intelligence-development-strategy.md",
@@ -117722,7 +117722,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/People/thomas-barclay.md",
+          "translatedFrom": "People/巴克禮.md",
+          "sourceCommitSha": "7e0d8b18cf",
+          "sourceContentHash": "sha256:1dd5debe2ad2116a",
+          "sourceBodyHash": "sha256:04eaaa65abb64854",
+          "translatedAt": "2026-12-19T08:10:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 37946,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/thomas-barclay.md",
@@ -122347,7 +122360,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-19T08:10:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 37796,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -125668,12 +125694,12 @@
           "sourceCommitSha": "6bca1263da",
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
-          "translatedAt": "2026-12-18T08:28:52+08:00",
+          "translatedAt": "2026-12-19T08:10:03+08:00",
           "translationLastCommit": "e2036c96",
           "translationLastModified": "2026-12-18T20:52:06+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 21269,
+          "bytes": 22896,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -145583,8 +145609,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-19T08:10:37+08:00",
-          "translationLastCommit": "50ef4d93",
-          "translationLastModified": "2026-12-19T06:16:57+08:00",
+          "translationLastCommit": "07204144",
+          "translationLastModified": "2026-12-19T11:28:05+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 19122,
@@ -156003,7 +156029,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/People/lien-chan.md",
+          "translatedFrom": "People/連戰.md",
+          "sourceCommitSha": "3980cacd3f",
+          "sourceContentHash": "sha256:58b991be8ef989ec",
+          "sourceBodyHash": "sha256:fd83b5fc7d626e81",
+          "translatedAt": "2026-12-19T08:10:26+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 41735,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/lien-chan.md",
@@ -188907,8 +188946,8 @@
           "sourceContentHash": "sha256:764c87b479e4e9af",
           "sourceBodyHash": "sha256:6c2df9f7c1f07744",
           "translatedAt": "2026-12-19T02:49:46.803330+00:00",
-          "translationLastCommit": "fbf56044",
-          "translationLastModified": "2026-11-20T20:34:55+08:00",
+          "translationLastCommit": "07204144",
+          "translationLastModified": "2026-12-19T11:28:05+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 18171,
