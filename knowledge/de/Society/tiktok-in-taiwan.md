@@ -1,6 +1,6 @@
 ---
-title: 'TikTok'
-description: 'Im Jahr 2017 erwarb ByteDance Musical.ly für 1 Milliarde US-Dollar und integrierte es zu TikTok, das durch die „Für dich“-Seite verhaltensbasierte Empfehlungen nutzt. Die Exekutiv-Yuan hat die Nutzung auf Geräten des öffentlichen Sektors bereits untersagt; während der Präsidentschaftswahl 2024 war die Plattform zudem von Videos durchsetzt, die Manipulationen der Zentralen Wahlkommission behaupteten. Zwischen 2022 und 2023 forderte die globale „Blackout Challenge“ mindestens 15 Todesopfer unter Kindern. Eine Untersuchung des Taiwan Democracy Lab aus dem Jahr 2025 zeigt zudem, dass aktive TikTok-Nutzer eine signifikant höhere Sympathie für China aufweisen als Nicht-Nutzer. Die Frage, wie ein Gleichgewicht zwischen nationaler Sicherheit und Meinungsfreiheit gefunden werden kann, stellt Taiwan vor eine zentrale Herausforderung.'
+title: 'TikTok: Von Musical.ly zu den Herausforderungen für die nationale Sicherheit und die Meinungsfreiheit in Taiwan'
+description: 'Im Jahr 2017 erwarb ByteDance Musical.ly für 1 Milliarde US-Dollar und integrierte es zu TikTok, das durch die „Für dich“-Seite verhaltensbasiert Inhalte empfiehlt. Die Exekutiv-Yuan hat die Nutzung auf Geräten des öffentlichen Sektors bereits untersagt; während der Präsidentschaftswahlen 2024 war die Plattform dennoch von Videos durchzogen, die der Wahlkommission Wahlfälschung vorwarfen. Zwischen 2022 und 2023 forderte die globale „Blackout Challenge“ mindestens 15 Todesopfer unter Kindern. Eine Untersuchung des Taiwan Democracy Lab aus dem Jahr 2025 zeigt, dass aktive TikTok-Nutzer eine signifikant höhere Sympathie für China aufweisen als Nicht-Nutzer. Die Balance zwischen nationaler Sicherheit und Meinungsfreiheit zu finden, stellt Taiwans zentrale Herausforderung dar.'
 date: 2026-04-12
 category: 'Society'
 tags:
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '66d82982de'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-12-17T02:25:49.944486+00:00'
+translatedAt: '2026-12-19T09:40:13.621632+00:00'
 ---
 
 > **30-Sekunden-Überblick:** TikTok ist nicht nur eine Plattform für kurze Videos, die Berühmtheit verschaffen; es ist in Taiwan ein „dezentrales“ Kognitionsexperiment. Durch hyperpersonalisierte Verbreitung lassen Nutzer unbewusst fremde politische Agenden zu ihrer eigenen Weltsicht werden. Studien aus dem Jahr 2025 zeigen, dass über 70 % der Jugendlichen zwischen 15 und 18 Jahren täglich mehr als zwei Stunden auf TikTok verbringen, wobei ihre Sympathie für China leise zunimmt und gleichzeitig ihr negatives Bild von der taiwanesischen Gesellschaft vertieft wird.

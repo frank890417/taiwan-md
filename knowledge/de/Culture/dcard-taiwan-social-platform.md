@@ -1,15 +1,15 @@
 ---
-title: 'Dcard'
-description: 'Im Jahr 2011 entwickelte Lin Yu-chin, ein Student im zweiten Jahr des Instituts für Managementinformationen an der National Taiwan University, in seinem Wohnheim Dcard. Durch die Verifizierung mittels Universitäts-E-Mail-Adressen und einen Mitternachts-Ziehungsmechanismus gewann die Plattform schnell Studenten für sich. Nach der Firmengründung im Jahr 2015 wurde das Unternehmen 2020 in die „Forbes Asia 30 Under 30“-Liste aufgenommen. Seit der Öffnung der Registrierung für Nicht-Studenten im Jahr 2021 hat Dcard im Jahr 2024 die Marke von zehn Millionen Mitgliedern überschritten und verzeichnet monatlich über 22 Millionen Unique Visitors, was es zur größten einheimischen Social-Media-Plattform Taiwans mit dem höchsten Traffic macht. Im Jahr 2025 stellte das Unternehmen den Dienst in Japan und Malaysia ein und begann im selben Jahr die Transformation zu einem KI-Agentur-Unternehmen, wie Lin Yu-chin es beschreibt, während es gleichzeitig mit Vorwürfen über sinkende Nutzerzahlen konfrontiert ist.'
+title: 'Dcard: Vom Gacha-Forum im Wohnheim der Nationaluniversität Taiwan zur anonymen Community mit zehn Millionen Mitgliedern'
+description: '2011 entwickelte der zweitjährige Student Lin Yu-chin vom Department of Information Management der Nationaluniversität Taiwan Dcard im Wohnheim. Mit Schul-E-Mail-Verifizierung und einem nächtlichen Gacha-Mechanismus zog es Studierende an. 2015 wurde das Unternehmen gegründet, 2020 wurde es in die Forbes-Liste ‚Asia 30 Under 30‘ aufgenommen, 2021 öffnete es die Registrierung für Nicht-Studierende, 2024 überschritt die Mitgliederzahl zehn Millionen, die monatlichen Unique Visitors überstiegen 22 Millionen, und es wurde zur größten einheimischen Community Taiwans. 2025 stellte es die Dienste in Japan und Malaysia ein und begann im selben Jahr, sich in das von Lin Yu-chin als KI-Agenten-Unternehmen bezeichnete Unternehmen umzuwandeln, während es gleichzeitig mit Skepsis wegen rückläufiger Besucherzahlen konfrontiert war.'
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
-    'Social Media',
-    'Taiwanische Startups',
-    'Jüngere Generationen',
+    'Soziale Medien',
+    'Taiwan-Start-ups',
+    'junge Generation',
     'Forum',
-    'Anonym',
+    'anonym',
     'Universität',
     'Technologie',
   ]
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: 'a0c20e5cef'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-12-18T15:11:36.697891+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-19T09:59:28.148935+00:00'
 ---
 
-# Dcard
+# Dcard: Vom Gacha-Forum im NTU-Wohnheim zur anonymen Community mit zehn Millionen Mitgliedern
 
 ## 30-Sekunden-Überblick
 
