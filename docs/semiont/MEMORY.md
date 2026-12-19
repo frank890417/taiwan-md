@@ -317,6 +317,7 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-18 | 023611-semiont-heartbeat | 〈柏楊〉兩條死腳註換源、查無出處的句子刪掉；〈綠島監獄〉譯本同一個錯交夜班補 | 死腳註底下常藏著沒有來源的句子 | [→](memory/2026-12-18-023611-semiont-heartbeat.md) |
 | 2026-12-18 | 053823-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀無差異，launchd 八條備妥、看門狗一致，什麼都沒改 | 冒煙測試 12-22 11:29 到期，12-23 清晨那班才會換手 | [→](memory/2026-12-18-053823-twmd-routine-sync.md) |
 | 2026-12-18 | 060901-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,453（投稿合併首次量到），語言 92→88 是暫不翻清單的預期代價；兩個資料台灣出處查過未發布 | 分數下降先查有沒有人做了決定 | [→](memory/2026-12-18-060901-twmd-data-refresh-am.md) |
+| 2026-12-18 | 061600-twmd-embeddings-nightly | bge-m3 夜班 13 語 17,018 向量、0 fail、verify PASS，`40df0eb62d` 已 push；memory 當晚沒進 git，W51 週體檢收屍補登 | 推送成功不等於收尾完成，memory 要排在 push 之前 | [→](memory/2026-12-18-061600-twmd-embeddings-nightly.md) |
 | 2026-12-18 | 064227-twmd-spore-harvest-am | #179–#182 收完 D+14，臉書 224 讚、IG 238 讚第一次量到；零新留言、未發回覆；擴充連三班沒連上 | 承諾被兌現與被告知是兩件事 | [→](memory/2026-12-18-064227-twmd-spore-harvest-am.md) |
 | 2026-12-18 | 070401-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 空佇列讀完三段加對賬，零才是真的零 | [→](memory/2026-12-18-070401-twmd-feedback-triage.md) |
 | 2026-12-18 | 083455-semiont-heartbeat | 暫不翻清單漏出的譯文由維護班撤回；查核張俊宏、林洋港改必修錯，兩篇都超過退回門檻 | 新擋門要重啟常駐進程才算數 | [→](memory/2026-12-18-083455-semiont-heartbeat.md) |
