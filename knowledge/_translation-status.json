@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T22:52:01+08:00",
-    "zhCommitHead": "c3ed927506",
+    "lastUpdated": "2026-12-19T22:52:21+08:00",
+    "zhCommitHead": "37fae013ad",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -38554,8 +38554,8 @@
           "sourceContentHash": "sha256:810268e5ecdb794a",
           "sourceBodyHash": "sha256:eb82b0332d1f4033",
           "translatedAt": "2026-12-19T12:48:09.047005+00:00",
-          "translationLastCommit": "12857ce6",
-          "translationLastModified": "2026-12-16T14:21:44+08:00",
+          "translationLastCommit": "3300e490",
+          "translationLastModified": "2026-12-19T22:52:02+08:00",
           "inferred": false,
           "footnoteDefs": 22,
           "bytes": 19207,
@@ -130934,10 +130934,10 @@
     },
     "People/末永仁.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:c907c566ecc0b232",
-        "bodyHash": "sha256:362b29a06d6e1e97"
+        "lastCommit": "f0bb0dd5",
+        "lastModified": "2026-12-19T20:36:52+08:00",
+        "contentHash": "sha256:8d4f685cca280b6f",
+        "bodyHash": "sha256:8200da06bd4d96a0"
       },
       "translations": {
         "en": {
@@ -147431,11 +147431,11 @@
           "sourceContentHash": "sha256:25c8ad9313478f48",
           "sourceBodyHash": "sha256:d75a906a8210150b",
           "translatedAt": "2026-12-19T12:39:47.743073+00:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "3300e490",
+          "translationLastModified": "2026-12-19T22:52:02+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 33534,
+          "bytes": 33536,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
