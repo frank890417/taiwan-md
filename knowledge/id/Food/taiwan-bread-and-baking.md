@@ -1,26 +1,26 @@
 ---
-title: 'Roti dan Kue Taiwan'
-description: 'Dari kemenangan juara dunia Wu Pao-chun hingga ekspansi internasional 85°C, jelajahi keunikan roti Taiwan'
+title: 'Roti dan Panganan Panggang Taiwan'
+description: 'Dari juara dunia hingga rantai multinasional, industri panganan panggang Taiwan memiliki prestasi di kedua sisi teknis dan komersial: pada 2010 Wu Pao-chun dengan "Mi Niang Li Xiang" memenangkan kategori roti Eropa di Piala Dunia Master Roti, tim Taiwan pada 2015 dan 2017 dua kali berturut-turut memenangkan Kejuaraan Roti Dunia, 2022 pertama kali memenangkan juara tim Piala Dunia; 85°C dari toko pertamanya di Kabupaten Taipei 2004 membuka cabang di Australia, Shanghai, dan Irvine Amerika Serikat. Roti bawang daun, roti abon dengan estetika khas Taiwan "tanpa batas", saling melengkapi dengan aliran Eropa yang murni, bukan saling mengecualikan; teknik panganan panggang Taiwan yang berasal dari Eropa, Amerika, dan Jepang, telah berkembang dari sisi produksi ke sisi merek.'
 date: 2026-03-19
 category: 'Food'
-tags: ['roti', 'kue', 'Wu Pao-chun', 'roti Taiwan', '85°C']
+tags: ['Roti', 'Panganan Panggang', 'Wu Pao-chun', 'Roti Khas Taiwan', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: 'Kue nanas Taiwan'
+imageAlt: 'Kue Nanas Taiwan'
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T07:17:13+08:00'
+translatedAt: '2026-12-18T22:26:47.009905+00:00'
 ---
 
 # Roti dan Kue Taiwan

@@ -1,6 +1,6 @@
 ---
-title: 'Shao You-lian: Penjaga Tradisi Pasca-Liu Ming-chuan dan Penentu Sejati Ibu Kota Provinsi Taipei'
-description: 'Apakah ia adalah pendosa yang "mengakhiri kebijakan baru" atau penjaga fiskal paling pragmatis di Taiwan era Dinasti Qing? Setelah pembangunan besar-besaran Liu Ming-chuan, Shao You-lian menyelesaikan jalur kereta api dari Taipei ke Hsinchu di tengah krisis keuangan, secara resmi menetapkan ibu kota provinsi di Taipei, dan meninggalkan perdebatan: apakah menjaga tradisi adalah kemunduran atau bentuk tata kelola yang lebih realistis.'
+title: 'Shao Youlian: Pewaris di Balik Kilauan Liu Mingchuan, dan Penetapan Taipei sebagai Ibu Kota Provinsi yang Sebenarnya'
+description: 'Apakah ia adalah pelaku yang ditandai sejarah sebagai "pemberhenti kebijakan baru", atau penjaga keuangan paling pragmatis di Taiwan era Qing? Mengikuti proyek-proyek besar Liu Mingchuan, Shao Youlian dalam keuangan yang sangat tertekan menyelesaikan rel kereta api dari Taipei ke Hsinchu, secara resmi menegaskan Taipei sebagai ibu kota provinsi, dan meninggalkan sebuah perdebatan sulit bagi generasi mendatang: apakah pewarisan harta warisan hanyalah kemunduran, atau bentuk pengelolaan lain yang lebih dekat dengan realita?'
 date: 2026-06-16
 category: 'People'
 tags:
@@ -9,10 +9,10 @@ tags:
     'Gubernur Taiwan',
     'Pembangunan Kota Taipei',
     'Sejarah Kereta Api',
-    'Reformasi Fiskal',
-    'Tseng Ki-tze',
+    'Reformasi Keuangan',
+    'Zeng Jize',
     'Perjanjian Ili',
-    'Li Hung-chang',
+    'Li Hongzhang',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -26,99 +26,99 @@ translatedFrom: 'People/邵友濂.md'
 sourceCommitSha: '22286539e8'
 sourceContentHash: 'sha256:4246082bf9759556'
 sourceBodyHash: 'sha256:92194eb97c902d4f'
-translatedAt: '2026-12-16T02:46:05+08:00'
+translatedAt: '2026-12-18T22:30:59.616737+00:00'
 ---
 
-> **Ringkasan 30 Detik:** Pada tahun 1891, Gubernur pertama Taiwan, Liu Ming-chuan, mengundurkan diri karena sakit, meninggalkan Taiwan yang penuh dengan impian modernisasi namun menderita defisit anggaran. Penerusnya, Shao You-lian (邵友濂), sering digambarkan sebagai kaum konservatif yang "menghentikan semua kebijakan baru", namun ia sebenarnya berhasil menyelesaikan pengoperasian jalur kereta api segmen Taipei hingga Hsinchu di tengah keterbatasan lingkungan akibat terputusnya bantuan subsidi dari Fujian. Ia juga secara resmi memindahkan ibu kota provinsi ke Taipei pada tahun 1894. Sebagai diplomat yang pernah terlibat dalam negosiasi Perjanjian Ili dan memiliki hubungan kekerabatan dengan keluarga Li Hung-chang, ia menggunakan kecakapan birokratisnya yang pragmatis untuk menetapkan dasar pusat politik dan ekonomi Taiwan selama seratus tahun berikutnya.
+> **Ringkasan 30 Detik:** Pada 1891, gubernur pertama Taiwan Liu Ming-chuan mundur karena sakit, meninggalkan Taiwan dengan mimpi modernisasi namun defisit keuangan. Penerusnya Shao You-lian sering digambarkan sebagai konservatif yang "membatalkan semua kebijakan baru", tetapi sebenarnya ia dalam kondisi ekstrim pemutusan subsidi keuangan dari Fujian, menyelesaikan operasional rel kereta api Taipei–Hsinchu, dan pada 1894 secara resmi memindahkan ibu kota provinsi ke Taipei. Diplomat yang pernah berpartisipasi dalam negosiasi Perjanjian Ili dan memiliki latar belakang sebagai besan Li Hung-chang ini, dengan keahlian birokrasi yang pragmatis, menentukan nada politik dan ekonomi Taiwan untuk seratus tahun ke depan.
 
-Pada Juni 1891, saat Liu Ming-chuan meninggalkan Pelabuhan Keelung dengan impian "Kereta Api Seluruh Taiwan" yang belum tuntas, sosok yang mengambil alih pulau ini adalah Shao You-lian (邵友濂), yang sebelumnya menjabat sebagai Pejabat Sipil Taiwan dan saat itu menjabat sebagai Gubernur Hunan. [^1] Ia tidak menghadapi sebuah laboratorium eksperimen yang sedang berkembang pesat, melainkan sebuah jurang fiskal dengan defisit tahunan mencapai 400.000 tael perak, dan akan segera kehilangan dukungan subsidi dari Fujian. [^2]
+Pada Juni 1891, saat Liu Ming-chuan meninggalkan Pelabuhan Keelung dengan mimpi "rel kereta api seluruh Taiwan" yang belum terwujud, orang yang mengambil alih pulau ini adalah Shao You-lian, mantan Gubernur Tata Usaha (布政使) Taiwan dan saat itu Gubernur Hunan. [^1] Yang dihadapinya bukanlah laboratorium yang subur, melainkan lumpur keuangan dengan defisit tahunan setinggi 400.000 tael dan akan segera kehilangan dukungan subsidi keuangan dari Fujian. [^2]
 
-### Latar Belakang Terpandang dan Ketajaman Diplomatik
+### Kelahiran Terhormat dan Kejayaan Diplomatik
 
-Shao You-lian bukanlah birokrat konservatif yang membosankan seperti dalam kesan tradisional. Ia lahir dari keluarga pejabat di Yuyao, Zhejiang; ayahnya, Shao Can (邵燦), pernah menjabat sebagai Gubernur Jenderal Transportasi Air, dan kakak laki-lakinya, Shao Yue-lian (邵曰濂), juga merupakan menteri penting di akhir era Dinasti Qing. [^13] Keluarga Shao memiliki hubungan yang sangat dalam dengan keluarga Li Hung-chang yang paling berkuasa saat itu: putra sulung Shao You-lian, Shao Yi (邵頤), menikah dengan putri Li Zhao-qing (李昭慶), adik laki-laki Li Hung-chang, sehingga kedua keluarga menjadi besan. [^14] Latar belakang politik yang kuat ini membuatnya lebih cenderung pada "diplomasi pragmatis" dan "stabilitas fiskal" ala Li Hung-chang. Warisan keluarga ini bahkan membuahkan hasil literatur yang gemilang pada generasi berikutnya—penyair dan penulis terkenal Shao Xun-mei (邵洵美) adalah cucu kandung dari Shao You-lian. [^15]
+Shao You-lian bukan birokrat konservatif kering menurut citra tradisional. Ia lahir dalam keluarga birokrat terhormat di Yuyao, Zhejiang; ayahnya Shao Tsan pernah menjabat Gubernur Operasi Kanal, dan kakaknya Shao Yueh-lian juga menteri besar akhir Dinasti Qing. [^13] Keluarga Shao memiliki hubungan yang sangat dalam dengan keluarga Li Hung-chang yang paling berkuasa saat itu: putra sulung Shao You-lian, Shao Yi, menikahi putri Li Chao-ching, adik bungsu Li Hung-chang, menjadikan kedua keluarga besan. [^14] Latar belakang politik yang kuat ini membuatnya lebih condong pada "diplomasi pragmatis" dan "stabilitas keuangan" bergaya Li Hung-chang. Warisan keluarga ini kemudian mekar menjadi bunga sastra yang gemilang di generasi penerus—penyair dan penulis terkenal Shao Hsün-mei adalah paman Shao You-lian. [^15]
 
-Sebelum datang ke Taiwan, pencapaian Shao You-lian yang paling diakui adalah di bidang diplomasi. Pada tahun 1880, ia mendampingi Tseng Ki-tze (曾紀澤) ke Rusia untuk merevisi Perjanjian Rivlia (里瓦幾亞條約). Dalam negosiasi sulit yang penuh tekanan tersebut, Shao You-lian bertindak sebagai asisten yang membantu Tseng Ki-tze akhirnya menandatangani Perjanjian Tiongkok-Rusia (yaitu Perjanjian Ili), yang berhasil mengembalikan wilayah Ili. [^16] Pengalaman ini membuatnya sangat memahami hubungan antara kekuatan negara dan stabilitas fiskal di tengah kepungan kekuatan besar. Sebelum berangkat sebagai utusan, Tseng Ki-tze bahkan menulis puisi untuk Shao You-lian guna mengekspresikan tekad bersama mereka dalam mempertahankan wilayah kedaulatan. [^17]
+Sebelum datang ke Taiwan, prestasi paling termasyhur Shao You-lian berada di panggung diplomatik. Pada 1880, ia mengikuti Tseng Chi-tse ke Rusia untuk merevisi Perjanjian Livadia. Dalam negosiasi "mencabut makanan dari mulut harimau" yang sulit itu, Shao You-lian sebagai wakil membantu Tseng Chi-tse akhirnya menandatangani Perjanjian Revisi Tiongkok-Rusia (yaitu Perjanjian Ili), berhasil mengambil kembali Ili. [^16] Pengalaman ini membuatnya sangat sadar akan keterkaitan antara kekuatan negara dan stabilitas keuangan di tengah gejolak kekuatan besar. Sebelum keberangkatan, Tseng Chi-tse bahkan pernah menulis puisi untuk Shao You-lian, mengekspresikan komitmen bersama untuk mempertahankan wilayah. [^17]
 
-### "Pemangkas" di Tengah Musim Dingin Fiskal
+### "Pangkas" di Musim Dingin Keuangan
 
-Setelah menjabat, Shao You-lian segera menghadapi krisis penghentian bantuan dana lima tahunan dari Provinsi Fujian. Saat itu Taiwan harus mandiri secara finansial, namun pendapatan pajak era Qing pada masa Liu Ming-chuan belum mampu menopang biaya pembangunan yang sangat besar. [^3] Demi "memberi istirahat kepada rakyat" dan menjaga operasional pemerintah, Shao You-lian mengambil kebijakan pengetatan anggaran yang sangat kontroversial.
+Setelah menjabat, Shao You-lian segera menghadapi krisis putusnya subsidi keuangan lima tahun dari Provinsi Fujian. Saat itu Taiwan harus mandiri, namun penerimaan pajak bersih era Liu Ming-chuan belum mampu menopang pengeluaran pembangunan masif. [^3] Demi "istirahat bersama rakyat" dan mempertahankan operasional pemerintahan, Shao You-lian menerapkan kebijakan penghematan yang sangat kontroversial.
 
-Ia secara berturut-turut membubarkan Sekolah Barat (西學堂), Sekolah Telegraf (電報學堂), dan Sekolah Penerjemah (番學堂). [^4] Lembaga-lembaga yang dianggap sebagai pelopor pendidikan modern di Taiwan ini, di mata Shao You-lian, adalah beban karena "biaya tinggi namun hasilnya belum terlihat". Pada saat yang sama, ia juga mengurangi skala Biro Penanganan Penduduk Asli (撫墾局), mengubah kebijakan aktif "pembukaan lahan dan penundukan penduduk asli" menjadi pengepungan militer yang pasif. [^5] Lian Heng (連橫) dalam _Sejarah Umum Taiwan_ (_Taiwan Tongshi_) menyatakan ketidakpuasannya yang mendalam terhadap hal ini, dengan mengevaluasi: "Semua kebijakan baru dihentikan, dan vitalitas Taiwan pun merosot." [^1]
+Ia berturut-turut membubarkan Sekolah Ilmu Barat (西學堂), Sekolah Telegraf (電報學堂), dan Sekolah Suku Asli (番學堂). [^4] Lembaga-lembaga yang dianggap perintis pendidikan modern Taiwan, di mata Shao You-lian justru menjadi "beban biaya tidak kecil dengan hasil belum nyata". Di samping itu, ia juga mengecilkan skala Biro Pembukaan Lahan (撫墾局), mengubah "membuka gunung dan menenangkan suku asli" (開山撫番) yang awalnya aktif menjadi penggeledahan kekuatan militer yang pasif. [^5] Lien Heng dalam _Sejarah Lengkap Taiwan_ (《台灣通史》) sangat tidak puas dengan hal ini, menilai: "Semua kebijakan baru dibatalkan, dan kehidupan Taiwan terhambat sekali." [^1]
 
-> 📝 **Catatan Kurator:** Kita terbiasa memuja heroisme para perintis, namun sering kali mengabaikan kepedihan para penjaga tradisi yang harus memangkas dahan-dahan saat musim kering. Shao You-lian bukannya tidak menyukai kebijakan baru, melainkan ia lebih memahami bahwa: sebuah pemerintah yang bangkrut tidak akan mampu menopang impian apa pun.
+> 📝 **Catatan Kurator:** Kita terbiasa memuji heroisme para pendiri, namun sering mengabaikan rasa sakit para penjaga yang memangkas cabang-cabang di musim kemarau. Shao You-lian bukan tidak mencintai kebijakan baru, ia hanya lebih tahu: sebuah pemerintah yang bangkrut tidak bisa menopang mimpi apapun.
 
-### Penetapan Resmi Ibu Kota Provinsi Taipei dan Pembangunannya
+### Penetapan Resmi Ibu Kota Taipei dan Pembangunan
 
-Meskipun melakukan kemunduran besar dalam bidang pendidikan dan militer, Shao You-lian membuat keputusan administratif terpenting yang memengaruhi Taiwan selama seratus tahun ke depan: secara resmi menetapkan Taipei sebagai ibu kota provinsi.
+Meskipun mundur besar di bidang pendidikan dan militer, Shao You-lian justru membuat keputusan administratif paling penting yang memengaruhi Taiwan untuk seratus tahun ke depan: secara resmi mengukuhkan Taipei sebagai ibu kota.
 
-Walaupun pada masa Liu Ming-chuan terdapat rencana untuk membangun ibu kota provinsi di Taichung (Qiaozitu), namun karena skala proyek yang masif, kekurangan dana, serta fakta bahwa Taipei telah menjadi pusat politik dan ekonomi yang nyata akibat perdagangan teh, Shao You-lian secara resmi mengajukan permohonan pada tahun 1894 untuk memindahkan ibu kota provinsi ke Prefektur Taipei. [^6] Untuk menyempurnakan fungsi ibu kota, ia aktif melakukan pembangunan di dalam Kota Taipei, termasuk menyelesaikan kantor-kantor pemerintahan penting, memperluas ruang ujian (kaopeng) dan pusat administrasi (gongyuan), yang meletakkan dasar spasial bagi Taipei sebagai pusat administrasi dan pendidikan Taiwan di masa depan. [^18] Keputusan ini mengakhiri situasi canggung di mana ibu kota provinsi "secara nama berada di Taichung, namun secara nyata berada di Taipei", serta menetapkan posisi Taipei sebagai ibu kota pulau tersebut. [^7]
+Era Liu Ming-chuan memang merencanakan membangun kota provinsi di Taichung (Chiao-tzu-tu), tetapi karena proyek masif, dana tidak mencukupi, dan Taipei telah menjadi pusat politik dan ekonomi nyata berkat perdagangan teh, Shao You-lian pada 1894 resmi mengajukan pemindahan ibu kota ke Taipei Fu. [^6] Untuk menyempurnakan fungsi ibu kota, ia secara aktif membangun di dalam kota Taipei, termasuk penyelesaian kantor-kantor penting, perluasan gedung ujian dan kontribusi, meletakkan fondasi spasial bagi Taipei sebagai pusat administrasi dan pendidikan seluruh pulau ke depan. [^18] Keputusan ini mengakhiri situasi canggung "nama di Taichung, nyata di Taipei", menegaskan status Taipei sebagai ibu kota seluruh pulau. [^7]
 
-### Pertimbangan Realistis dalam Tata Kelola, Peradilan, dan Biro Mesin
+### Pertimbangan Realistis: Tata Kelola, Peradilan, dan Pabrik Mesin
 
-Di bawah label "penghentian kebijakan baru", upaya Shao You-lian dalam efisiensi administrasi sering kali terabaikan. Selama masa jabatannya, ia aktif membersihkan tata kelola birokrasi, menertibkan moral pejabat, dan mendorong reformasi peradilan awal. [^3]
+Di bawah label "membatalkan kebijakan baru", upaya Shao You-lian dalam efisiensi administrasi sering terabaikan. Selama jabatannya ia aktif membersihkan tata kelola pegawai, memperbaiki suasana birokrasi, dan mendorong reformasi peradilan awal. [^3]
 
-Hal yang patut disebutkan adalah sikapnya terhadap "Biro Mesin Taipei" (台北機器局). Meskipun ia dituduh mengurangi industri militer, pada kenyataannya pada tahun 1892 ia menambah mesin pencetak koin sebagai upaya menyelesaikan masalah fiskal melalui metode finansial. [^19] Namun, karena manajemen yang buruk dalam proses produksi, Biro Mesin tersebut pernah mengalami tiga kali ledakan serius yang menyebabkan korban jiwa dan kerugian harta benda yang besar. [^3] Insiden-insiden ini menjadi pemicu utama keputusannya untuk mengambil kebijakan pengetatan anggaran guna menghindari ekspansi skala industri yang berlebihan.
+Pantas diperhatikan sikapnya terhadap "Pabrik Mesin Taipei" (台北機器局). Meskipun dituding mengecilkan industri militer, sebenarnya ia pada 1892 menambah mesin pencetakan uang, berusaha memecahkan masalah keuangan melalui cara keuangan. [^19] Namun, pabrik mesin dalam proses produksi karena manajemen buruk pernah mengalami tiga kali ledakan parah, menimbulkan korban jiwa dan kerugian harta benda yang berat. [^3] Kecelakaan-kecelakaan ini menjadi pemicu kunci ia kemudian memutuskan kebijakan penghematan, menghindari perluasan skala industri berlebihan.
 
-### Kereta Api hingga Hsinchu: Titik Akhir yang Pragmatis
+### Kereta Api Sampai Hsinchu: Titik Akhir Pragmatis
 
-Mengenai jalur kereta api pertama di Taiwan, ingatan publik sebagian besar tertuju pada Liu Ming-chuan. Namun, sosok yang benar-benar membuat segmen Taipei hingga Hsinchu dapat beroperasi dan digunakan adalah Shao You-lian.
+Soal rel kereta api pertama Taiwan, kenangan massa banyak berhenti pada Liu Ming-chuan. Namun, yang benar-benar membuat segmen Taipei–Hsinchu selesai dan beroperasi justru adalah Shao You-lian.
 
-Pada Februari 1892, jalur kereta api segmen Taipei hingga Hsinchu resmi selesai dibangun, dengan total 16 stasiun di sepanjang jalur tersebut. [^8] Setelah melakukan inspeksi, Shao You-lian menilai bahwa meskipun kereta api itu praktis, proyek perpanjangan ke arah selatan menuju Changhua memerlukan penyeberangan Sungai Dajia yang sangat dalam; tingkat kesulitan teknis dan biaya yang dibutuhkan bukanlah sesuatu yang mampu ditanggung oleh Taiwan saat itu. [^2] Oleh karena itu, ia dengan tegas memutuskan untuk "menghentikan sementara" pembangunan kereta api, dan mengoperasikan jalur yang ada terlebih dahulu demi mencari keuntungan. [^9] Menurut catatan saat itu, rata-rata penjualan tiket harian di segmen tersebut mencapai lebih dari 50.000 lembar, membuktikan bahwa keputusan pragmatisnya memang memberikan efisiensi transportasi. [^10]
+Pada Februari 1892, rel kereta api Taipei–Hsinchu resmi selesai, seluruh jalur memiliki 16 loket tiket (stasiun). [^8] Setelah inspeksi, Shao You-lian berpendapat meskipun kereta api nyaman, namun proyek perlanjutan ke selatan menuju Changhua harus menyeberangi Sungai Dajia yang dalam, kesulitan teknis dan biaya keduanya melebihi kemampuan Taiwan saat itu. [^2] Oleh karena itu, ia putuskan dengan tegas kereta api "sementara dihentikan", mengoperasikan segmen yang ada untuk mencari keuntungan. [^9] Menurut catatan saat itu, segmen ini rata-rata menjual lebih dari 50.000 tiket per hari, membuktikan keputusan pragmatisnya memang mengeluarkan fungsi transportasi. [^10]
 
-### Perang Sino-Jepang dan Penghinaan di Hiroshima
+### Perang Sino-Jepang dan Kehinaan di Hiroshima
 
-Pada pertengahan tahun 1894, meletuslah Perang Sino-Jepang Pertama (Perang Jiawu). Dalam waktu yang sangat singkat, Shao You-lian menambah jumlah pasukan hingga mencapai sembilan puluh kamp dan menyiagakan pertahanan di titik-titik penting seluruh Taiwan. [^11] Ia bahkan mengeluarkan dana besar untuk mempekerjakan Liu Yong-fu (劉永福) guna memimpin Pasukan Bendera Hitam (_Black Flag Army_) ke Taiwan untuk membantu pertahanan. [^2]
+1894 pecah Perang Sino-Jepang, Shao You-lian dalam waktu singkat merekrut pasukan sukarela hingga lebih dari sembilan puluh regu, menempati gerbang-gerbang penting seluruh Taiwan. [^11] Ia bahkan dengan biaya besar mengundang Liu Yung-fu memimpin Pasukan Bendera Hitam ke Taiwan membantu pertahanan. [^2]
 
-Namun, pada akhir 1894 ia dipanggil kembali ke Hunan, dan segera diberi tugas berat oleh pemerintah Qing—bersama Zhang Yin-huan (張蔭桓) sebagai utusan dengan kekuasaan penuh untuk berunding damai dengan Jepang. Pada Februari 1895, Shao You-lian tiba di Hiroshima, Jepang, namun menghadapi penolakan dingin dari Ito Hirobumi dan Mutsu Munemitsu. Pihak Jepang beralasan bahwa Zhang dan Shao "tidak memiliki wewenang penuh" untuk menolak negosiasi substantif; alasan sebenarnya adalah menunggu pasukan Jepang merebut Weihaiwei guna mendapatkan posisi tawar yang lebih besar dalam negosiasi. [^20] Penghinaan "penolakan utusan di Hiroshima" ini menjadi catatan terakhir sekaligus yang paling berat dalam karier politiknya. [^21]
+Namun, akhir 1894 ia dipindahkan kembali ke Hunan, segera diberi tugas berat oleh Pemerintah Qing—bersama Chang Yin-huan sebagai Duta Besar Penuh Kuasa ke Jepang untuk negosiasi damai. Februari 1895, Shao You-lian tiba di Hiroshima, Jepang, justru mendapat penolakan dingin dari Ito Hirobumi dan Mutsu Munemitsu. Pihak Jepang dengan alasan Chang dan Shao "kuasa penuh tidak memadai", menolak negosiasi substantif, sebenarnya menunggu tentara Jepang merebut Weihaiwei untuk mendapatkan sandiwara tawar-menawar lebih besar. [^20] Kehinaan "Penolakan Duta di Hiroshima" ini menjadi catatan terakhir dan paling berat dalam karir politiknya. [^21]
 
-> 📝 **Catatan Kurator:** Kesiapan pertahanan Shao You-lian menjelang perang, serta penghinaan yang ia terima di Hiroshima setelahnya, membuktikan bahwa ia tidak sepenuhnya pasif. Ia adalah sosok birokrat diplomatik Dinasti Qing yang tipikal: mencari stabilitas di masa damai, mencari keselamatan di masa krisis, namun akhirnya sulit melawan arus zaman.
+> 📝 **Catatan Kurator:** Persiapan pertahanan aktif Shao You-lian sebelum perang, serta kehinaan yang dialaminya di Hiroshima kemudian, membuktikan ia bukan sekadar pasif. Ia adalah birokrat diplomatik khas akhir Dinasti Qing: mencari stabilitas di masa damai, berusaha mempertahankan keutuhan di masa krisis, namun akhirnya sulit menentang arus zaman.
 
-### Pembalikan Penilaian Sejarah: Konservatif atau Pragmatis?
+### Pembalikan Penilaian Sejarah: Konservatif Atau Pragmatis?
 
-Selama ini, Shao You-lian dalam sejarah Taiwan sering kali diposisikan sebagai kontras dari Liu Ming-chuan. Namun jika ditinjau dari sudut pandang fiskal dan geopolitik, ia lebih menyerupai seorang "pemangkas" yang di musim kering harus memotong sebagian dahan demi menjaga kelangsungan akar. Penetapan Taipei sebagai ibu kota provinsi dan pengoperasian kereta api yang ia tetapkan tetap menjadi tulang punggung berfungsinya pulau ini hingga saat ini.
+Sepanjang waktu, Shao You-lian dalam sejarah Taiwan berperan sebagai kontras Liu Ming-chuan. Tetapi jika ditinjau dari sudut keuangan dan geopolitik, ia lebih seperti "pangkas" yang di musim kemarau, untuk mempertahankan akar, terpaksa memangkas sebagian cabang. Ibu kota Taipei dan operasi kereta api yang ia tetapkan, hingga hari ini tetap menjadi tulang punggung operasi pulau ini.
 
 ---
 
 ### Referensi
 
-[^1]: [disusun oleh Laboratorium Ekonomi Bank Taiwan](https://zh.wikisource.org/zh-hant/%E8%87%BA%E7%81%A3%E9%80%9A%E5%8F%B2/%E5%8D%B711) — Lian Heng, _Sejarah Umum Taiwan: Catatan Anggaran_.
+[^1]: [disunting oleh Kantor Penelitian Ekonomi Bank Taiwan](https://zh.wikisource.org/zh-hant/%E8%87%BA%E7%81%A3%E9%80%9A%E5%8F%B2/%E5%8D%B711) — Lian Heng, "Taiwan Tongshi - Duzhi Zhi".
 
-[^2]: [Volume 8 Nomor 2, 2011](https://libap.nhu.edu.tw:8081/Ejournal/AO01080206.pdf) — Xie Ji-kang, 〈Diskusi Shao You-lian terhadap Pertahanan Taiwan (1891–1894) — Mengambil Contoh Pembangunan Layanan Asing〉, _Nankai Journal_.
+[^2]: [Jilid 8 Nomor 2, 2011](https://libap.nhu.edu.tw:8081/Ejournal/AO01080206.pdf) — Xie Jikang, "Diskusi Shao Youlian tentang Pertahanan Taiwan (1891-1894) - Mengambil Pembangunan Bergaul Barat sebagai Contoh", "Jurnal Nankai".
 
-[^3]: [Institut Sejarah Modern Academia Sinica](https://www.mh.sinica.edu.tw/Default.aspx) — Xu Xue-ji, 〈Shao You-lian dan Kebijakan Baru Penguatan Diri〉, dalam _Prosiding Seminar Gerakan Penguatan Diri Era Akhir Qing_.
+[^3]: [Institut Sejarah Modern, Akademia Sinica](https://www.mh.sinica.edu.tw/Default.aspx) — Xu Xueji, "Shao Youlian dan Kebijakan Baru Penguatan Diri", termuat dalam "Makalah Simposium Gerakan Penguatan Diri Akhir Dinasti Qing".
 
-[^4]: [Entri "Shao You-lian"](https://tm.ncl.edu.tw/) — Perpustakaan Nasional, Sistem _Memori Taiwan_.
+[^4]: [entri "Shao Youlian"](https://tm.ncl.edu.tw/) — Perpustakaan Nasional, sistem "Memori Taiwan".
 
-[^5]: [Zhengzhong Book Company, 1984](https://books.google.com.tw/books?id=0XQ-AAAAMAAJ) — Guo Ting-yi, _Ringkasan Peristiwa Sejarah Taiwan_.
+[^5]: [Penerbit Zhongzhong, 1984](https://books.google.com.tw/books?id=0XQ-AAAAMAAJ) — Guo Tingyi, "Ringkasan Peristiwa Sejarah Taiwan".
 
-[^6]: [dikutip dari dokumen sejarah](https://m2.allhistory.com/detail/591ac28f55b5427dfa017735) — Quan Zhishi, 〈Prefektur Taipei〉.
+[^6]: [dikutip dari bahan sejarah](https://m2.allhistory.com/detail/591ac28f55b5427dfa017735) — Quan Zhishi, "Prefektur Taipei".
 
-[^7]: [Pembelajaran Kata Kunci](https://www.ehanlin.com.tw/app/keyword/%E5%9C%8B%E4%B8%AD/%E6%AD%B7%E5%8F%B2/%E9%82%B5%E5%8F%8B%E6%BF%82.html) — Akademi Awan Hanlin, 〈Sejarah SMP: Shao You-lian〉.
+[^7]: [pembelajaran kata kunci](https://www.ehanlin.com.tw/app/keyword/%E5%9C%8B%E4%B8%AD/%E6%AD%B7%E5%8F%B2/%E9%82%B5%E5%8F%8B%E6%BF%82.html) — Akademi Awan Hanlin, "Sejarah SMP: Shao Youlian".
 
-[^8]: [Nomor 22, Juni 2015](http://www.observer-taipei.com/article.php?id=712) — Yang Peng-fei, 〈Membahas Stasiun Kereta Api Taiwan Era Qing〉, _Majalah Observasi_.
+[^8]: [Edisi 22, Juni 2015](http://www.observer-taipei.com/article.php?id=712) — Yang Pengfei, "Membahas Stasiun Kereta Api Taiwan Zaman Dinasti Qing", "Majalah Observasi".
 
-[^9]: [Tahun ke-18 Guangxu](https://zh.wikisource.org/zh-hant/%E6%B8%85%E5%AD%A3%E8%87%BA%E7%81%A3%E6%B4%8B%E5%8B%99%E5%8F%B2%E6%96%99) — Materi Sejarah Layanan Asing Taiwan Era Qing, 〈Laporan Gubernur Taiwan Shao You-lian mengenai Penghentian Sementara Jalur Kereta Api Taiwan hingga Hsinchu〉.
+[^9]: [Tahun ke-18 Guangxu](https://zh.wikisource.org/zh-hant/%E6%B8%85%E5%AD%A3%E8%87%BA%E7%81%A3%E6%B4%8B%E5%8B%99%E5%8F%B2%E6%96%99) — Bahan Sejarah Urusan Barat Taiwan Akhir Dinasti Qing, "Gubernur Taiwan Shao Youlian Melaporkan Kereta Api Taiwan Berhenti Sementara di Hsinchu".
 
-[^10]: [Arsip Dokumen Taiwan Academia Historica](https://www.th.gov.tw/) — Watanabe Keijin, _Buku Panduan Kereta Api Taiwan_, terjemahan Huang De-feng.
+[^10]: [Museum Dokumen Taiwan Museum Sejarah Nasional](https://www.th.gov.tw/) — Watanabe Keishin, "Buku Bacaan Kereta Api Taiwan", diterjemahkan oleh Huang Defeng.
 
-[^11]: [2 Februari 2023](https://column.chinadaily.com.cn/a/202302/02/WS63db6355a3102ada8b22d75e.html) — Wang Yi-fu, 〈Gubernur Terakhir Taiwan〉, _China Daily_.
+[^11]: [2 Februari 2023](https://column.chinadaily.com.cn/a/202302/02/WS63db6355a3102ada8b22d75e.html) — Wang Yifu, "Gubernur Taiwan Terakhir", "China Daily".
 
-[^12]: [Entri 〈Shao You-lian〉](https://zh.wikipedia.org/zh-hant/%E9%82%B5%E5%8F%8B%E6%BF%82) — Wikipedia.
+[^12]: [entri "Shao Youlian"](https://zh.wikipedia.org/zh-hant/%E9%82%B5%E5%8F%8B%E6%BF%82) — Wikipedia.
 
-[^13]: [Entri 〈Shao Can〉](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E7%81%BF) — Wikipedia.
+[^13]: [entri "Shao Can"](https://zh.wikipedia.org/zh-tw/%E9%82%B5%E7%81%BF) — Wikipedia.
 
-[^14]: [〈Mimpi yang Terputus di Jembatan Miring — Legenda Lima Generasi Keluarga Shao di Xieqiao〉](https://www.yuleshow.com/?p=448) — Kehidupan Bahagia di Mei Xi Ge Zhi.
+[^14]: ["Mimpi Hancur di Xiqiao - Legenda Lima Generasi Rumah Shao di Xiqiao"](https://www.yuleshow.com/?p=448) — Kehidupan Bahagia Meixige.
 
-[^15]: [Pengenalan Tokoh 〈Shao Xun-mei〉](https://www.dpm.org.cn/lemmas/241167.html) — Museum Istana Nasional.
+[^15]: [perkenalan tokoh "Shao Xunmei"](https://www.dpm.org.cn/lemmas/241167.html) — Museum Istana.
 
-[^16]: [Entri 〈Perjanjian Ili〉](https://zh.wikipedia.org/zh-hant/%E4%BC%8A%E7%8A%81%E6%A2%9D%E7%B4%84) — Wikipedia.
+[^16]: [entri 〈Traktat Ili〉](https://zh.wikipedia.org/zh-hant/%E4%BC%8A%E7%8A%81%E6%A2%9D%E7%B4%84) — Wikipedia.
 
-[^17]: [2006](https://www.sis.pku.edu.cn/teachers/docs/20190904102529178998.pdf) — Li Yang-fan, 〈Tseng Ki-tze: Baru Percaya Gunung Kunlun Memiliki Puncak Lain〉, dalam _Pengetahuan Dunia_.
+[^17]: [tahun 2006](https://www.sis.pku.edu.cn/teachers/docs/20190904102529178998.pdf) — Li Yangfan, 〈Zeng Jize: Baru Percaya Kunlun Memiliki Gunung Lain〉, termuat di 《World Knowledge》.
 
-[^18]: [〈Kota Taipei dan Shao You-lian〉](https://culture.gov.taipei/) — Biro Kebudayaan Kota Taipei.
+[^18]: [〈Kota Taipei dan Shao Youlian〉](https://culture.gov.taipei/) — Dinas Kebudayaan Kota Taipei.
 
-[^19]: [Entri 〈Biro Mesin Taipei〉](https://zh.wikipedia.org/zh-hant/%E5%8F%B0%E5%8C%97%E6%A9%9F%E5%99%A8%E5%B1%80) — Wikipedia.
+[^19]: [entri 〈Kantor Mesin Taipei〉](https://zh.wikipedia.org/zh-hant/%E5%8F%B0%E5%8C%97%E6%A9%9F%E5%99%A8%E5%B1%80) — Wikipedia.
 
-[^20]: [〈Pertemuan Hiroshima dan Kurangnya Wewenang Penuh〉](http://1872.cmhk.com/ziliaoku/5110.html) — Database Biro Perdagangan.
+[^20]: [〈Pertemuan Hiroshima dan Kekurangan Wewenang Penuh〉](http://1872.cmhk.com/ziliaoku/5110.html) — Database Zhaoshangju.
 
-[^21]: [〈Penolakan Utusan di Hiroshima — Pecahnya Mimpi Besar Dinasti di Bawah Awan Perang Sino-Jepang〉](https://view.inews.qq.com/k/20260508A01P7U00) — Tencent News.
+[^21]: [〈Hiroshima Menolak Utusan——Penghancuran Total Ilusi Tianchao di Bawah Awan Perang Jiawu〉](https://view.inews.qq.com/k/20260508A01P7U00) — Tencent News.

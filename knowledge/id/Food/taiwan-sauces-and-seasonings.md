@@ -1,9 +1,10 @@
 ---
 title: 'Saus dan Bumbu Taiwan'
-description: 'Kecap kental, saus satay, saus manis pedas, tauco, dan bumbu khas Taiwan lainnya membentuk dasar rasa unik pulau ini, mencerminkan falsafu penyedapan rasa yang memadukan keberagaman budaya.'
+description: 'Dapur Taiwan di mana saus adalah jiwanya: Kecap kental (soy sauce paste) adalah penemuan unik Taiwan yang manis, asin, dan kental karena tambahan gula serta pati; kecap tradisional umumnya dibuat dari kedelai hitam dan difermentasi selama lebih dari setengah tahun. Saus Shacha dari Asia Tenggara di Taiwan terasa lebih manis dan lembut dengan aroma kacang tanah dan wijen yang kuat, di mana merek Bull Head adalah memori kolektif masyarakat. Saus manis pedas Ai Zhi Wei adalah pendamping standar untuk jajanan lokal. Saus Douban yang dibawa oleh imigran dari luar provinsi memiliki versi Taiwan yang tingkat keasinannya lebih rendah dan kemanisannya lebih tinggi dibandingkan versi Sichuan. Saus cabai Hakka dan Makao menunjukkan cita rasa lokal, sementara tahu fermentasi (fermented bean curd) dan lobak asin (dried radish) adalah hasil dari proses fermentasi yang telaten. Bumbu-bumbu ini membawa pertemuan dan perpaduan budaya, mencerminkan karakter pulau Taiwan yang inklusif.'
 date: 2026-03-20
 category: 'Food'
-tags: ['Saus', 'Bumbu', 'Kuliner', 'Rasa Taiwan', 'Makanan fermentasi']
+tags:
+  ['saus', 'bumbu', 'budaya kuliner', 'cita rasa Taiwan', 'makanan fermentasi']
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +15,10 @@ readingTime: 7
 curation: 'incubating'
 imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（圖片是美國麻州家庭自製深盤披薩（加番茄糊與少許醬油），非台灣醬料/調味場景，主體錯誤）'
 translatedFrom: 'Food/台灣醬料與調味.md'
-sourceCommitSha: 'e974b4c9e'
-sourceContentHash: 'sha256:2aabcc7bbabb4a16'
+sourceCommitSha: '2456494561'
+sourceContentHash: 'sha256:80c0f5a5b4a4fc5f'
 sourceBodyHash: 'sha256:165e3d5c431f4c83'
-translatedAt: '2026-09-10T02:07:45.544787+00:00'
+translatedAt: '2026-12-18T22:34:40.447910+00:00'
 ---
 
 # Saus dan Bumbu Taiwan
