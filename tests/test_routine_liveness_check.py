@@ -191,3 +191,45 @@ def test_next_run_in_the_past_flags_stale_dump():
     phrase = MODULE.next_run_phrase({"nextRunAt": past.isoformat(), "untilNextHours": -2.0})
     assert "已過 2 小時" in phrase
     assert "dump 可能舊了" in phrase
+
+
+# ── 證據行要指向這條 routine 自己的 commit（2026-12-20 週體檢桶 1） ──────────────
+# 病史：隔壁班的不帶路徑 commit 把 embeddings 的 memory 檔一起收走，git log 由新到舊，
+# 於是證據行把語意索引班的存活記在 `[routine] twmd-spore-harvest: …` 底下。判定一直是對的，
+# 錯的是它舉的證。
+
+
+def test_evidence_prefers_own_subject_over_sibling_sweeping_my_memory_file(repo):
+    """標題自己帶 pattern 的 commit 優先當證據，即使隔壁班的 commit 比較新。"""
+    now = datetime.now(timezone.utc)
+    fire = now - timedelta(hours=5)
+    commit_at(repo, "base", fire - timedelta(hours=2))
+    # 自己的 commit（較舊，標題帶 embeddings）
+    commit_at(repo, "🧬 [routine] embeddings: nightly bge-m3 rebuild",
+              fire + timedelta(minutes=30))
+    # 隔壁班的 commit（較新，標題無關，但把我的 memory 檔掃進去了）
+    commit_at(repo, "🧬 [routine] twmd-spore-harvest: 0 支到期",
+              fire + timedelta(minutes=58),
+              memory_file="2026-12-19-061600-twmd-embeddings-nightly.md")
+    write_live_state(repo, "twmd-embeddings-nightly", fire)
+
+    row = _row_for("twmd-embeddings-nightly")
+    assert row["status"] == "traced"
+    assert "embeddings: nightly bge-m3 rebuild" in row["evidence"]
+    # 負面斷言：錯的那筆不可以留在證據行
+    assert "spore-harvest" not in row["evidence"]
+
+
+def test_evidence_still_falls_back_to_memory_filename_when_subject_never_matches(repo):
+    """2026-08-18 補的檔名那半不可以被這次改動關掉：標題從不帶 pattern 的 routine 照樣 traced。"""
+    now = datetime.now(timezone.utc)
+    fire = now - timedelta(hours=5)
+    commit_at(repo, "base", fire - timedelta(hours=2))
+    commit_at(repo, "🧬 [semiont] data: 每日資料刷新，文章 1,453 篇",
+              fire + timedelta(minutes=20),
+              memory_file="2026-12-19-061000-twmd-data-refresh-am.md")
+    write_live_state(repo, "twmd-data-refresh-am", fire)
+
+    row = _row_for("twmd-data-refresh-am")
+    assert row["status"] == "traced"
+    assert "每日資料刷新" in row["evidence"]

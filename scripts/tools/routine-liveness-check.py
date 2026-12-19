@@ -194,6 +194,22 @@ def check(grace_hours: float, window_hours: float) -> dict:
         hits = [s for s in subjects
                 if any(p.lower() in s.lower() for p in patterns)]
 
+        # 證據行要指向這條 routine 自己的 commit。`subjects` 的每一行是
+        # `<hash> <subject> | <它改到的 memory 檔名>`，兩邊都算命中（memory 檔名那半是
+        # 2026-08-18 刻意補的，救的是「只 ship 沒寫 memory 標題」那型）。但 git log 由新到舊，
+        # 於是當隔壁班的不帶路徑 commit 把我的 memory 檔一起收走時，最新的那筆會排在前面，
+        # 證據行就把我的存活記在別人的標題底下——2026-12-19 的語意索引班被記成
+        # `[routine] twmd-spore-harvest: …`（它確實把 embeddings 的 memory 檔掃進自己的 commit，
+        # LESSONS `pathless-commit-sweeps-the-shared-index`）。判定不變，只改挑哪一筆當證據：
+        # 標題自己就帶 pattern 的優先，沒有才退回只有檔名命中的那筆（REFLEXES #82／#38）。
+        def _subject_half(line: str) -> str:
+            return line.split(" | ", 1)[0]
+
+        own = [s for s in hits
+               if any(p.lower() in _subject_half(s).lower() for p in patterns)]
+        if own:
+            hits = own + [s for s in hits if s not in own]
+
         if hits:
             status = "traced"
         elif not registered:
