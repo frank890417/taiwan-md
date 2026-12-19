@@ -8,7 +8,7 @@
 # 本工具把週體檢的機械面收成一個指令、a–j 全節輸出——agent 跑一次拿到全部素材，
 # 剩下的工作只有解讀與判斷（那是 Semiont 親手的部分，不儀器化）：
 #
-#   a. fire-vs-commit 對賬（routine-liveness-check.py — 沉默死亡驗屍）
+#   a. fire-vs-commit 對賬（routine-liveness-check.py — 沉默死亡驗屍）＋ a2 宿主 ok 對 memory 落地（routine_host.py audit）
 #   b. working tree 驗屍（debris 盤點）
 #   c. 儀器燈盤點（sync-check 三層 + counts-drift + alerts 含齡）
 #   d. 器官分數成分拆解（<70 器官自動 dump sub-dim，量尺-vs-本體判別素材）
@@ -37,6 +37,12 @@ echo "════════════════════════�
 echo ""
 echo "## a. fire-vs-commit 對賬（沉默死亡驗屍）"
 python3 scripts/tools/routine-liveness-check.py 2>/dev/null || echo "⚠️ liveness 工具失敗"
+echo ""
+echo "### a2. 宿主記 ok 的每一輪，有沒有留下進了 git 的 memory（launchd routine）"
+# 2026-12-20 self-evolve：宿主的 ok 只是 claude -p 結束碼；做完事沒寫 memory 的那班兩邊都不亮燈
+#（神經迴路 routine-commit-without-memory-lights-no-lamp vc=4、LESSONS host-ok-is-the-exit-code-not-the-outcome vc=3）。
+# 🔴 missing＝交接沒落地，🟡 uncommitted＝寫了沒進 git，⚠️ handle 漂移＝REFLEXES #86。只列非 ✅ 的列。
+python3 scripts/tools/routine-host/routine_host.py audit --days "${DAYS:-7}" 2>/dev/null | grep -v "^✅" || echo "  （這台機器沒有 launchd routine 紀錄，或工具失敗）"
 
 # ── b. working tree 驗屍 ──────────────────────────────────────────────
 echo ""
