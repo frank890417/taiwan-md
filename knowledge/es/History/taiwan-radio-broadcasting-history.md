@@ -1,14 +1,14 @@
 ---
-title: 'La voz no tiene dirección: cómo la radio de Taiwán pasó de ser el altavoz del Estado a un espacio público local'
-description: 'Desde las emisiones experimentales de 1925, la Oficina de Radiodifusión de la época colonial japonesa, la posguerra "Voz de Taiwán" hasta las emisoras privadas bajo la ley marcial y la radio clandestina, se rastrea cómo la radio transmitió simultáneamente órdenes políticas, canciones, idiomas y experiencias locales difíciles de silenciar.'
+title: 'El sonido no tiene dirección: cómo la radio en Taiwán pasó de ser un megáfono estatal a un espacio público local'
+description: 'En junio de 1925, el Gobierno General de Taiwán realizó una transmisión experimental de diez días con motivo del trigésimo aniversario de su establecimiento; en 1927, solo había 128 hogares con licencia para escuchar la radio. En 1928 se fundó la Estación de Radiodifusión de Taipei y en 1931 comenzó a operar la Asociación de Radiodifusión de Taiwán. Tras la guerra, en junio de 1946, la Radio de Taiwán lanzó "La Voz de Taiwán", y a finales de 1947, la segunda emisora utilizaba completamente el taiwanés (Hokkien). En 1952 había unos 50,000 receptores registrados, cifra que superó el millón en 1962; durante el período de la ley marcial aún existían más de veinte emisoras privadas, y en 1993, la radio clandestina "La Voz de Taiwán" introdujo la participación de los oyentes mediante llamadas telefónicas.'
 date: 2026-08-20
 category: 'History'
 tags:
   [
     'Historia de la radio',
-    'Historia de los medios',
+    'Historia de los medios de comunicación',
     'Ley marcial',
-    'Idioma taiwanés (Hokkien)',
+    'Taiwanés',
     'Cultura popular',
   ]
 subcategory: '媒體與社會'
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-05T18:12:27.161180+00:00'
+translatedAt: '2026-12-19T02:39:54.797682+00:00'
 ---
 
 # La voz no tiene dirección: cómo la radio de Taiwán pasó de ser el altavoz del Estado a un espacio público local
