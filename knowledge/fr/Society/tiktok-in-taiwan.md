@@ -1,6 +1,6 @@
 ---
-title: 'TikTok'
-description: "En 2017, ByteDance a acquis Musical.ly pour 1 milliard de dollars américains, l'intégrant à TikTok, qui s'appuie sur la page « Pour vous » pour recommander du contenu selon le comportement des utilisateurs. L'Exécutif a interdit l'utilisation de TikTok sur les appareils du secteur public ; pendant l'élection présidentielle de 2024, des vidéos accusant la Commission électorale centrale de fraude pullulaient encore. De 2022 à 2023, le « défi de l'évanouissement » mondial a causé la mort d'au moins 15 enfants ; une enquête de 2025 du Taiwan Democracy Lab montre que les utilisateurs actifs de TikTok ont une opinion significativement plus favorable de la Chine que les non-utilisateurs. Trouver un équilibre entre sécurité nationale et liberté d'expression est le principal défi de Taïwan."
+title: "TikTok : de Musical.ly aux défis de sécurité nationale et de liberté d'expression à Taïwan"
+description: "En 2017, ByteDance a acquis Musical.ly pour 1 milliard de dollars américains, l'intégrant à TikTok, qui s'appuie sur la page « Pour vous » pour recommander du contenu selon le comportement des utilisateurs. L'Exécutif Yuan a interdit l'utilisation de TikTok sur les appareils du secteur public, pourtant, pendant l'élection présidentielle de 2024, la plateforme regorgeait de vidéos accusant la Commission électorale centrale de fraude. De 2022 à 2023, le « défi de l'évanouissement » mondial a causé la mort d'au moins 15 enfants ; une enquête 2025 du Taiwan Democracy Lab montre que les utilisateurs actifs de TikTok ont une opinion significativement plus favorable de la Chine que les non-utilisateurs. Comment concilier sécurité nationale et liberté d'expression est le principal défi de Taïwan."
 date: 2026-04-12
 category: 'Society'
 tags:
@@ -11,9 +11,9 @@ tags:
     'Guerre cognitive',
     'Algorithme',
     'Taïwan',
-    'Risques pour la sécurité nationale',
+    'Risques de sécurité nationale',
     'Santé des enfants et adolescents',
-    'Scepticisme anti-américain',
+    'Rhétorique anti-américaine',
     'Saper la confiance en Taïwan',
   ]
 subcategory: '媒體與言論'
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '66d82982de'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-12-17T03:14:10.322657+00:00'
+translatedAt: '2026-12-19T09:33:39.120341+00:00'
 ---
 
 > **Aperçu en 30 secondes :** TikTok n'est pas seulement une plateforme de vidéos courtes permettant de devenir célèbre ; à Taïwan, elle constitue une expérience cognitive « décentralisée ». Grâce à un flux ultra-personnalisé, elle permet aux utilisateurs d'intérioriser les agendas politiques d'autrui comme faisant partie de leur propre vision du monde, sans même s'en rendre compte. Des enquêtes de 2025 montrent que plus de 70 % des adolescents taïwanais âgés de 15 à 18 ans passent plus de deux heures par jour sur TikTok ; leur sympathie pour la Chine augmente silencieusement au rythme de leurs balayages d'écran, tout en approfondissant une perception négative de la société taïwanaise.
