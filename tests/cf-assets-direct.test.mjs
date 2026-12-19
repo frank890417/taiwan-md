@@ -281,3 +281,26 @@ test('deploy:false 只傳檔，不送建立版本的請求', async () => {
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('Cloudflare 不回應時會逾時丟錯（呼叫端才有機會改回 wrangler），而且不建立版本', async () => {
+  const dir = fixture();
+  const hang = http.createServer(() => {});
+  await new Promise((r) => hang.listen(0, '127.0.0.1', r));
+  try {
+    const t = Date.now();
+    await assert.rejects(
+      () =>
+        deployDirect(
+          opts(dir, `http://127.0.0.1:${hang.address().port}`, {
+            requestTimeoutMs: 300,
+          }),
+        ),
+      /開上傳工作階段：0\.3 秒沒有回應/,
+    );
+    assert.ok(Date.now() - t < 20_000);
+  } finally {
+    hang.closeAllConnections();
+    await new Promise((r) => hang.close(r));
+    rmSync(dir, { recursive: true, force: true });
+  }
+});

@@ -44,8 +44,16 @@ class ApiError extends Error {
 }
 
 /** 打一次 API；非 2xx 或 success:false 丟 ApiError（訊息不含網址與憑證）。 */
-async function call(what, url, init) {
-  const res = await fetch(url, init);
+async function call(what, url, init, timeoutMs = 60_000) {
+  // 一定要有逾時：連線掛住不丟錯的話，呼叫端等不到失敗，就不會改回 wrangler
+  const res = await fetch(url, {
+    ...init,
+    signal: AbortSignal.timeout(timeoutMs),
+  }).catch((e) => {
+    throw new Error(
+      `${what}：${e.name === 'TimeoutError' ? `${timeoutMs / 1000} 秒沒有回應` : '連線失敗'}`,
+    );
+  });
   const body = await res.json().catch(() => null);
   if (!res.ok || !body?.success) {
     const codes = (body?.errors ?? []).map((e) => e.code).join(',');
@@ -61,7 +69,7 @@ async function call(what, url, init) {
 }
 
 /** 429、5xx、連線失敗才重試；4xx 是請求本身有問題，重試沒有用。 */
-async function withRetry(fn, { attempts = 5, baseMs = 1000 } = {}) {
+async function withRetry(fn, { attempts = 4, baseMs = 1000 } = {}) {
   for (let i = 1; ; i++) {
     try {
       return await fn();
@@ -87,6 +95,7 @@ async function withRetry(fn, { attempts = 5, baseMs = 1000 } = {}) {
  * @param {boolean} [o.deploy] false＝只傳檔、不建立版本
  * @param {(msg: string) => void} [o.log]
  * @param {string} [o.apiBase] 測試用
+ * @param {number} [o.requestTimeoutMs] 單一請求逾時（預設：對清單與建立版本 60 秒、上傳 120 秒）
  */
 export async function deployDirect(o) {
   const log = o.log ?? (() => {});
@@ -121,6 +130,7 @@ export async function deployDirect(o) {
           },
           body: JSON.stringify({ manifest: m.manifest }),
         },
+        o.requestTimeoutMs,
       ),
     ),
   );
@@ -169,6 +179,7 @@ export async function deployDirect(o) {
                 headers: { Authorization: `Bearer ${session.result.jwt}` },
                 body: form,
               },
+              o.requestTimeoutMs ?? 120_000,
             );
           });
           if (r.result?.jwt) completionJwt = r.result.jwt;
@@ -212,6 +223,7 @@ export async function deployDirect(o) {
             headers: { Authorization: `Bearer ${o.token}` },
             body: form,
           },
+          o.requestTimeoutMs,
         );
       })(),
     );

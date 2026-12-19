@@ -140,7 +140,10 @@ if (
       let status = 0;
       for (let i = 0; i < 5 && status !== 200; i++) {
         if (i) await new Promise((res) => setTimeout(res, 2000));
-        status = await fetch(`https://${customDomain}/`, { redirect: 'follow' })
+        status = await fetch(`https://${customDomain}/`, {
+          redirect: 'follow',
+          signal: AbortSignal.timeout(10_000),
+        })
           .then((res) => res.status)
           .catch(() => 0);
       }
