@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T13:13:37+08:00",
-    "zhCommitHead": "c3b89cd663",
+    "lastUpdated": "2026-12-19T13:21:20+08:00",
+    "zhCommitHead": "ef53023d50",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1276,
-        "stale": 19,
+        "fresh": 1277,
+        "stale": 18,
         "metadata_stale": 13,
         "missing": 151,
         "orphan": 0
@@ -122392,8 +122392,8 @@
           "sourceContentHash": "sha256:3f1dacee2a60357e",
           "sourceBodyHash": "sha256:a020b00a1c20dafa",
           "translatedAt": "2026-12-19T08:10:06+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "ef53023d",
+          "translationLastModified": "2026-12-19T13:13:37+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 37796,
@@ -242933,11 +242933,11 @@
           "sourceContentHash": "sha256:033b74f55e59325b",
           "sourceBodyHash": "sha256:eac7d00bff2d59a7",
           "translatedAt": "2026-12-19T11:53:06+08:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "ef53023d",
+          "translationLastModified": "2026-12-19T13:13:37+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 50776,
+          "bytes": 50778,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -242961,18 +242961,18 @@
         "es": {
           "path": "es/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-06-16T02:24:16+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-19T11:53:12+08:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 64417,
+          "footnoteDefs": 25,
+          "bytes": 44088,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Geography/shilin.md",
