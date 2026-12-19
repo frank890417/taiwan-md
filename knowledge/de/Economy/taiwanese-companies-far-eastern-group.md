@@ -1,16 +1,16 @@
 ---
-title: 'Far Eastern Group: Vom Textilwerk in Shanghai zum diversifizierten Wirtschaftsimperium Taiwans'
-description: 'Wie ein kleines Textilunternehmen aus Shanghai vor 87 Jahren zu einem taiwanesischen Wirtschaftsimperium mit Vermögen von über 3 Billionen Dollar wurde? Die Geschichte der Far Eastern Group zeigt den vollständigen Weg der taiwanesischen Unternehmer vom Ruhm zum politischen Risiko.'
+title: 'Far Eastern Group: Vom Textilwerk in Shanghai zum vielfältigsten Wirtschaftsimperium Taiwans'
+description: '1937 gründete der 24-jährige Hsu Yu-hsiang das Tong Mao Blumen- und Lebensmittelgeschäft in Shanghai. 1945 wurde die Far Eastern Weaving Factory gegründet, woraufhin 1949 die Maschinen demontiert und nach Taiwan transportiert wurden, um den Betrieb dort wieder aufzunehmen; 1953 folgte die Gründung von Far Eastern Textiles. Die Gruppe weitete ihr Geschäft sukzessive aus: 1957 wurde Asia Cement gegründet, 1967 eröffneten die Far Eastern Department Stores, 1989 wurde die Yuan Ze University ins Leben gerufen und 1996 folgte die Gründung von Far EasTone Telecommunications. 1993 übernahm Hsu Hsu-tung die Nachfolge. Im November 2021 wurde die Gruppe in Festlandchina mit einer Strafe von 474 Millionen Renminbi (ca. NT$ 2,06 Milliarden) belegt. Ende 2024 belief sich das Gesamtvermögen auf NT$ 3,4104 Billionen, verteilt auf zehn börsennotierte Unternehmen der Gruppe.'
 date: 2026-03-24
 category: 'Economy'
 tags:
   [
     'Unternehmen',
-    'Konzern',
+    'Konglomerat',
     'Diversifizierung',
     'Textilindustrie',
-    'taiwanesische Unternehmer',
-    'politisches Risiko',
+    'Taiwanische Geschäftsleute',
+    'Politisches Risiko',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣企業：遠東集團.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:d6da6fce353b5bfa'
 sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: '2026-09-16T11:57:45+08:00'
+translatedAt: '2026-12-18T18:06:25.775997+00:00'
 ---
 
 Im November 2021 erreichte eine Nachricht, die die taiwanesische Wirtschaft erschütterte: Die Far Eastern Group (遠東集團) wurde von der chinesischen Regierung mit 474 Millionen RMB (ca. 2,06 Milliarden TWD) bestraft, weil sie „Verstöße gegen Umweltauflagen, Landnutzung und Arbeitnehmergesundheit“ begangen hatte. Doch alle wussten, dass es nicht nur um regulatorische Probleme ging.

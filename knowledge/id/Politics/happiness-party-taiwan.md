@@ -1,15 +1,15 @@
 ---
-title: 'Partai Ceria yang Tak Terbendung: Kue Bayam, Daftar Jeruk, dan Eksperimen Politik yang Belum Menyelesaikan Pendaftaran Badan Hukum'
-description: 'Pada November 2019, Chiu Wei-chieh, Zhang Zhiqi, dan Chen Zijian membawa kue bayam ke kongres pendirian partai, lalu mencantumkan anjing liar Yuzu dalam daftar kursi tidak terpilih. Mereka berjanji untuk menurunkan hambatan politik melalui kegembiraan, namun setahun setelah pendaftaran, mereka belum menyelesaikan pendaftaran badan hukum, sehingga eksperimen pendidikan kewargaan ini berhenti sebelum masuk ke prosedur hukum.'
+title: 'Partai Gembira Tanpa Hukum: Kue Koriander, Daftar Yuzu, dan Sebuah Eksperimen Politik yang Tidak Menyelesaikan Pendaftaran Badan Hukumnya'
+description: 'Eksperimen pembentukan partai oleh kreator internet, pada 14 November 2019, Qiu Weijie, Zhang Zhiqi, dan Chen Zijian menyelesaikan kongres pendirian partai dengan kue koriander dan pemilihan ketua partai, pada 21 bulan yang sama mereka menempatkan anjing Shiba Inu bernama Yuzu sebagai nomor urut pertama dalam daftar 13 kursi non-daerah. Qiu Weijie menyebut ini sebagai "kelas pendidikan kewarganegaraan berskala besar" yang tidak bermaksud ikut dalam pemilu 2020; pada 19 Februari 2021, Kementerian Dalam Negeri mencabut pendaftaran karena tidak menyelesaikan pendaftaran badan hukum dalam satu tahun setelah pendaftaran. Lelucon menurunkan ambang batas politik, namun tidak dapat menggantikan tanggung jawab organisasi, keuangan, dan representasi, meninggalkan pertanyaan bagaimana membuat orang mau berpartisipasi dan bertanggung jawab atas partisipasi tersebut.'
 date: 2026-08-16
 category: 'Politics'
 tags:
   [
-    'Partai Ceria yang Tak Terbendung',
+    'Partai Gembira Tanpa Hukum',
     'Partai Politik',
-    'Kreator Konten',
-    'Pendidikan Kewargaan',
-    'Chiu Wei-chieh',
+    'Kreator Internet',
+    'Pendidikan Kewarganegaraan',
+    'Qiu Weijie',
     'Zhang Zhiqi',
     'Chen Zijian',
   ]
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Politics/歡樂無法黨.md'
-sourceCommitSha: '418bd3410'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:787b4dca478a7872'
 sourceBodyHash: 'sha256:871a0c07dcb1e28f'
-translatedAt: '2026-09-22T08:09:29+08:00'
+translatedAt: '2026-12-18T20:12:32.062615+00:00'
 ---
 
 Pada 14 November 2019, wakil dewan kota Taipei Chiu Wei-chieh, YouTuber Zhang Zhiqi, dan pembawa acara "TV Pusat Mata" Chen Zijian mengadakan pengukuhan partai yang tidak terlalu seperti pengukuhan partai politik biasa. Di sana ada program partai, pemilihan ketua partai, dan sebuah kue bayam. Akhirnya, karena "makan baut" paling banyak, Chen Zijian yang paling membenci bayam justru harus memakannya.[^1]

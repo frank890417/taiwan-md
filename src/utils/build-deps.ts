@@ -194,6 +194,17 @@ export function recordDirDep(dir: string): void {
   if (rel) note(`@dir:${rel}`);
 }
 
+/**
+ * 「只看這個目錄底下有哪些子目錄」型的讀取（例如分類清單＝knowledge/ 第一層的目錄名）。
+ * 目錄裡多一個檔不算變；用 recordDirDep 的話，knowledge/ 根目錄多一個 JSON 就會讓
+ * 兩萬頁被判成要重產（2026-12-19 重播第 8→9 筆實測）。
+ */
+export function recordSubdirsDep(dir: string): void {
+  if (!DEPS_ENABLED) return;
+  const rel = toRel(dir);
+  if (rel) note(`@subdirs:${rel}`);
+}
+
 /** 具名的粗粒度輸入（例如 `@all-articles-frontmatter:en`）。 */
 export function recordInput(name: string): void {
   if (!DEPS_ENABLED) return;

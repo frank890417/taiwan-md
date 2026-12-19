@@ -1,17 +1,17 @@
 ---
-title: 'Kelompok Etnis (Min, Hakka, Masyarakat Adat, Waishengren, Pendatang Baru)'
-description: 'Satu upacara permintaan maaf, satu pawai sepuluh ribu orang, 570.000 keluarga pendatang — kisah kelompok etnis Taiwan jauh lebih rumit daripada sekadar "keberagaman inklusif".'
+title: 'Etnis (Hokkien, Hakka, Penduduk Asli, Waishengren, Penduduk Baru)'
+description: 'Hubungan etnis di Taiwan; "empat kelompok etnis utama" bukanlah pembentukan alami, melainkan kerangka narasi politik yang diajukan pada tahun 1993, yang membagi populasi menjadi Penduduk Asli, Hokkien, Hakka, dan Waishengren. Pada tahun 1994, istilah "Shanbao" (penduduk gunung) diubah secara resmi menjadi "Penduduk Asli", dan pada tahun 2016 Presiden mewakili pemerintah meminta maaf kepada masyarakat adat; pada tahun 1988, lebih dari sepuluh ribu orang berpartisipasi dalam gerakan pengembalian bahasa ibu Hakka, dan pada tahun 2024 jumlah penduduk baru telah mencapai 570.000 orang. Klasifikasi ini menyediakan bahasa deskripsi diri yang umum, namun juga mengabaikan kelompok seperti etnis Pingpu; ketika bahasa terus hilang serta perkawinan campur dan identitas ganda mengubah batasan yang ada, siapa yang dianggap sebagai "kita" tetap menjadi pertanyaan yang harus dibahas ulang oleh setiap generasi.'
 date: 2026-03-30
 category: 'Culture'
 tags:
   [
-    'budaya',
-    'kelompok etnis',
-    'masyarakat adat',
+    'Budaya',
+    'Etnis',
+    'Masyarakat Adat',
     'Hakka',
-    'Min',
-    'waishengren',
-    'pendatang baru',
+    'Hokkien',
+    'Waishengren',
+    'Penduduk Baru',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ featured: false
 lastVerified: 2026-03-30
 lastHumanReview: true
 translatedFrom: 'Culture/族群（閩南客家原住民外省新住民）.md'
-sourceCommitSha: '1febe45b7'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:f2be686b40b1bfa3'
 sourceBodyHash: 'sha256:85fe560e3164601c'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-18T19:24:53.459687+00:00'
 ---
 
 # Kelompok Etnis Taiwan

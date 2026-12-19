@@ -1,16 +1,16 @@
 ---
-title: 'Культura пitania kaitsev'
-description: "Bogataya i raznoobraznaya kul'tura pitania kaitsev — ot aromata chainogo syropa do lesnoy atmosfery yantarnykh koney, otrazhayushchiy trudolyubivyye i skromnyye zhiznennyye strategii kochegda"
+title: 'Кулинарная культура хакка'
+description: 'Кухня хакка, с её «солёным, жирным, ароматным» вкусом, отвечает на нужды тяжелого сельскохозяйственного труда. От лэйча и цзуна с диким имбирем и цветами до хакка-сяочао, фуцай и мэйганцай — она демонстрирует мудрость сохранения продуктов, используя местные ресурсы до последней капли. Происхождение лэйча, возможно, связано с иммигрантами-хэпо из Гуандуна после войны. Первый на всём острове специализированный магазин лэйча открылся лишь в марте 1999 года на старой улице Бэйпу. Цзун с диким имбирем и цветами из Нэйвань, в котором сушёные и смолотые в порошок корневища заменяют глютамат натрия, привлёк внимание СМИ в 2009 году. Из одной и той же горчицы, в зависимости от степени сушки и количества соли, получают синьцай, фуцай или мэйганцай.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Pitanie',
-    'Kaitcy',
-    'Chai syrup',
-    'Yantarnyye koni',
-    'Traditsionnaya kukhnya',
-    "Kul'turnaya etnicheskaya",
+    'Еда',
+    'Хакка',
+    'Лэйча',
+    'Цзун с диким имбирем и цветами',
+    'Традиционная кухня',
+    'Этническая культура',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Opyt chai syrupy v etnograficheskoy derevne Menong'
+imageAlt: 'Дегустация хакка лэйча в народном парке Мейнюн'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T16:54:48+08:00'
+translatedAt: '2026-12-18T20:27:41.537475+00:00'
 ---
 
 # Культура питания кайтцев

@@ -1,16 +1,16 @@
 ---
-title: 'Isu Penamaan Taiwan dalam Standar Internasional'
-description: 'Dari kode ISO hingga perangkat lunak sumber terbuka—bagaimana nama Taiwan ditulis, diperdebatkan, dan dikoreksi dalam infrastruktur digital global'
+title: 'Masalah Penamaan Taiwan dalam Standar Internasional'
+description: 'Sebuah tarik-ulur penamaan yang membentang dari Resolusi PBB Nomor 2758 tahun 1971 hingga infrastruktur digital global. Edisi pertama ISO 3166 pada tahun 1974 menandai Taiwan sebagai "Taiwan, Province of China", dengan kode TW yang masih digunakan hingga saat ini; laporan antarmuka mirror situs Ubuntu pada tahun 2013 membuat komunitas open-source terus memperjuangkan penamaan netral melalui bug report dan pull request. Taiwan pernah menghadiri Sidang Majelis Kesehatan Dunia selama 8 kali dengan status pengamat menggunakan nama "Chinese Taipei" antara tahun 2009 hingga 2016, namun tidak lagi diundang sejak tahun 2017; paspor versi baru diterbitkan pada Januari 2021 dengan memperbesar tulisan "TAIWAN". Standar teknis mengacu pada lanskap politik, sehingga setiap menu drop-down menjadi medan pertempuran tentang bagaimana kedaulatan dilihat.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'ISO 3166',
-    'standar internasional',
-    'perangkat lunak sumber terbuka',
+    'Standar Internasional',
+    'Perangkat Lunak Sumber Terbuka',
     'g0v',
-    'kedaulatan digital',
-    'penamaan Taiwan',
+    'Kedaulatan Digital',
+    'Penamaan Taiwan',
   ]
 subcategory: '國際關係'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣在國際標準中的標示問題.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '857b5cae79'
 sourceContentHash: 'sha256:c6d4e2074d20efa4'
 sourceBodyHash: 'sha256:234ae4c6ee15c7e0'
-translatedAt: '2026-09-27T05:04:34+08:00'
+translatedAt: '2026-12-18T21:33:03.946053+00:00'
 ---
 
 # Isu Penamaan Taiwan dalam Standar Internasional

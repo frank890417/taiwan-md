@@ -1,15 +1,15 @@
 ---
-title: 'Bubble Tea'
-description: 'Ein unbeabsichtigter Zufall in einem taiwanesischen Teehaus 1987 verwandelte ein Getränk in eine globale Erscheinung. Die Kontroverse um die Erfindung, kulturelle Politik und eine 500-Kalorien-Debatte.'
+title: 'Perlenmilchtee (Bubble Tea)'
+description: '1987 mischte Lin Xiu-hui, die Filialleiterin des Chun Shui Tang in Taichung, Tapiokaperlen in Assam-Milchtee, was als einer der Ursprünge des Perlenmilchtees gilt; Tu Tsung-ho, der Gründer des Hanlin Tea House in Tainan, behauptete hingegen, ihn bereits 1986 erfunden zu haben. Die beiden Parteien lieferten sich über zehn Jahre lang Rechtsstreitigkeiten, bis das Gericht im Jahr 2019 entschied, dass Perlenmilchtee kein patentiertes Produkt sei und von jedem zubereitet werden dürfe. Im April 2022 gab es in Taiwan 26.000 Getränkekioske, was einem Wachstum von 67,6 % in zehn Jahren entspricht; der weltweite Markt für Perlenmilchtee wird im Jahr 2024 auf etwa 3,5 Milliarden US-Dollar (ca. NT$ 112 Milliarden) geschätzt und soll bis 2034 auf 6 bis 7 Milliarden US-Dollar anwachsen.'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
-    'Esskultur',
+    'Gastronomie',
+    'Perlenmilchtee',
     'Bubble Tea',
-    'Getränke',
     'Globalisierung',
-    'weiche Macht',
+    'Soft Power',
     'Kulturdiplomatie',
   ]
 subcategory: '飲品文化'
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: 'Klassisches Bubble Tea Detail'
+imageAlt: 'Nahaufnahme eines klassischen Perlenmilchtees'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-23T21:59:29+08:00'
+translatedAt: '2026-12-18T21:00:04.458936+00:00'
 ---
 
 # Bubble Tea

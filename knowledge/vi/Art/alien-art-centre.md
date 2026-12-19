@@ -1,9 +1,15 @@
 ---
-title: 'Nhà hát đương đại khu nghỉ dương chính quyền — Từ trạm dừng chuyến ra tới khu nghỉ dưỡng nghệ thuật'
-description: 'Một tòa nhà quân sự được xây dựng năm 1967, trong 31 năm chứng kiến hàng ngàn người lính lên tàu đi tới đảo Kim Mã và Mã Tố, sau hai mươi năm bị bỏ quên được một cặp cha con đánh thức — nay là "nhà hát đương đại được đề xuất bởi Lonely Planet" tại Kaohsiung.'
+title: 'Bảo tàng Nghệ thuật Đương đại Kim Mã'
+description: 'Từng là trạm dừng chân quân sự trong thời kỳ Chiến tranh Lạnh, Nhà khách Kim Mã tại Cao Hùng được đưa vào sử dụng từ năm 1967, suốt 31 năm đã tiễn biệt các sĩ quan và binh lính lên đường tới Kim Môn và Mã Tổ. Sau khi hoàn thành sứ mệnh vào năm 1998 và bị bỏ trống từ năm 2012, nơi đây dần trở thành một phế tích. Hai cha con Thiệu Vĩnh Thiêm và Thiệu Nhã Mạn đã sử dụng các phương pháp thủ công truyền thống để phục hồi lớp đá mi và đá mài, chuyển đổi khu nhà quân sự khép kín thành hành lang hình chữ Khẩu đón ánh sáng và gió trời, rồi tái sinh thành một bảo tàng nghệ thuật đương đại tư nhân vào năm 2018. Năm 2020, nơi này được Lonely Planet bình chọn là bảo tàng nghệ thuật hàng đầu tại Cao Hùng; từ điểm tiễn quân trở thành không gian triển lãm quốc tế, bản thân kiến trúc này chính là một hiện vật về ký ức, sự lãng quên và sự hồi sinh.'
 date: 2026-03-22
 category: 'Art'
-tags: ['nghệ thuật đương đại', 'nhà hát', 'Kaohsiung', 'không gian văn hóa']
+tags:
+  [
+    'Nghệ thuật đương đại',
+    'Bảo tàng nghệ thuật',
+    'Cao Hùng',
+    'Không gian văn hóa',
+  ]
 subcategory: '策展與教育'
 author: 'Taiwan.md'
 featured: false
@@ -16,10 +22,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%A6%AC%E8%B3%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/金馬賓館當代美術館.md'
-sourceCommitSha: '22286539'
+sourceCommitSha: 'e70aa70f00'
 sourceContentHash: 'sha256:d009712e64112e84'
 sourceBodyHash: 'sha256:29bdbac4c38d6b83'
-translatedAt: '2026-09-08T15:54:44+08:00'
+translatedAt: '2026-12-18T18:00:55.984051+00:00'
 ---
 
 # Nhà hát đương đại khu nghỉ dương chính quyền — Từ trạm dừng chuyến ra tới khu nghỉ dưỡng nghệ thuật

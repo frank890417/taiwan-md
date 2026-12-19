@@ -1,27 +1,26 @@
 ---
-title: 'Brot und Backkunst aus Taiwan'
-description: 'Von Wu Bao-chun als Weltmeister bis zur internationalen Expansion bei 85°C: Eine Erkundung des einzigartigen Charmes der taiwanesischen Brote'
+title: 'Taiwanisches Brot und Backwaren'
+description: 'Von Weltmeistern bis hin zu multinationalen Ketten – das taiwanesische Backhandwerk hat sowohl technologisch als auch kommerziell Erfolge vorzuweisen: 2010 gewann Wu Pao-chun mit dem „Reis-Litschi-Brot“ den Titel im Bereich europäisches Brot bei der World Bread Masters Competition. Das taiwanesische Team gewann zudem in den Jahren 2015 und 2017 zwei aufeinanderfolgende Weltmeisterschaften im World Bread Competition und sicherte sich 2022 erstmals den Titel als Teamweltmeister. Die Kette 85°C expandierte von ihrer ersten Filiale im Landkreis Taipeh im Jahr 2004 bis nach Australien, Shanghai und Irvine in den USA. Die „grenzenlose“ taiwanesische Ästhetik von Frühlingszwiebel-Brot und Fleischfloskbrot ergänzt sich mit dem Trend zu reinem europäischem Stil, anstatt ihm entgegenzuwirken. Das Backhandwerk in Taiwan, dessen Techniken aus Europa, Amerika und Japan stammen, hat sich von der Produktion bis hin zur Markenbildung entwickelt.'
 date: 2026-03-19
 category: 'Food'
-tags:
-  ['Brot', 'Backen', 'Wu Bao-chun', 'Taiwanesisches Brot', '85 Grad Celsius']
+tags: ['Brot', 'Backwaren', 'Wu Pao-chun', 'Taiwanisches Brot', '85°C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: 'Taiwaner Marmorkuchen (Pineapple Cake)'
+imageAlt: 'Taiwanische Ananas-Kuchen'
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:44:32+08:00'
+translatedAt: '2026-12-18T21:19:06.748953+00:00'
 ---
 
 # Brot und Backkunst aus Taiwan

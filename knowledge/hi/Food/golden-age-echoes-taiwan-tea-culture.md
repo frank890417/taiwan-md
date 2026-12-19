@@ -1,16 +1,16 @@
 ---
 title: 'ताइवान की चाय संस्कृति'
-description: 'अंतरराष्ट्रीय चाय उत्पादन-सीमा समझौते से बाहर रखा गया एक छोटा द्वीप, जिसने फिर भी चाय उद्योग का स्वर्ण युग रच डाला—और आख़िरकार "छोटे नाश्ते" वाली एक दूध-चाय से पूरी दुनिया जीत ली'
+description: "1869 में डूड ने 2,10,000 jin 'Formosa Oolong' को दाडोचेंग से न्यूयॉर्क भेजा। 1934 में भारत और श्रीलंका जैसे प्रमुख ब्लैक टी देशों ने 'अंतर्राष्ट्रीय चाय उत्पादन सीमा समझौता' पर हस्ताक्षर किए, जिससे बाहर रह गए ताइवान के लिए स्वर्ण युग आ गया; ब्लैक टी का निर्यात 1934 के 32.9 लाख किलोग्राम से बढ़कर 1937 में 58 लाख किलोग्राम हो गया, जो उस वर्ष के कुल निर्यात का 52% था। 1975 में निर्यात का रुकना घरेलू बाजार की ओर मुड़ने का एक महत्वपूर्ण मोड़ बना; 1983 में बबल टी का प्रयोग और 1987 में लिन शुइहुई द्वारा मिल्क टी में टैपिओका पर्ल (tapioca pearls) जोड़ने से हैंड-शेक ड्रिंक के युग की शुरुआत हुई। 2024 में ताइवान के हैंड-शेक ड्रिंक्स का टर्नओवर NT$1,331.3 बिलियन तक पहुँच गया, जिसमें पूरे ताइवान में 16,070 दुकानें हैं।"
 date: 2026-03-23
 category: 'Food'
 tags:
   [
-    'Food',
+    'खाद्य पदार्थ',
     'चाय संस्कृति',
     'ऊलोंग चाय',
-    'पर्वतीय चाय',
-    'हैंड-शेकन ड्रिंक',
-    'बबल मिल्क टी',
+    'उच्च पर्वतीय चाय',
+    'हैंड-शेक ड्रिंक',
+    'बबल टी',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: 'ब्रिटेन की Jacksons of Piccadilly द्वारा बेची गई फ़ॉर्मोसा ऊलोंग चाय की पैकेजिंग'
+imageAlt: 'ब्रिटिश ब्रांड Jacksons of Piccadilly का फॉर्मोसा ऊलोंग चाय पैकेजिंग'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-29T05:25:57+08:00'
+translatedAt: '2026-12-18T22:33:26.462056+00:00'
 ---
 
 # ताइवान की चाय संस्कृति

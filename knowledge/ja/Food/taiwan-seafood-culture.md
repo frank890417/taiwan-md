@@ -1,16 +1,16 @@
 ---
-title: '台湾の海鮮文化'
-description: '漁港直送の新鮮な食材、海鮮レストランの文化、牡蠣お好み焼き（蚵仔煎）などの海産料理を通じ、四方を海に囲まれた島国・台湾の特色と豊かな食文化を紹介します。'
+title: '台湾のシーフード文化'
+description: '四方を海に囲まれた島の食卓。早朝の魚市場での手信号による競りから、夜市の鉄板で焼かれる牡蠣オムレツまで、海の幸は「港から皿へ」という短いサプライチェーンで直送されます。台湾西部では数百年にわたり牡蠣の養殖が行われており、布袋、安平、台西などがその産地です。東港のクロマグロ漁は毎年5月から7月にかけて行われ、数百キロある一尾が数十万NTドルで落札されることもあります。シーフードレストランの水槽では、注文を受けてから調理される活魚が並び、小イカやスルメイカは庶民に親しまれる手頃な海の幸です。また、ハタの養殖は香港や中国本土へも輸出されています。「鮮度」を最優先するこの料理哲学は、海洋資源の持続可能性という課題にも向き合っています。'
 date: 2026-03-20
 category: 'Food'
-tags: ['海鮮', '漁港', '島嶼文化', '牡蠣お好み焼き', '海鮮料理']
+tags: ['シーフード', '漁港', '島文化', '牡蠣オムレツ', '海鮮料理']
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: '基隆（キールン）崁仔頂（カンズィディン）観光魚市場'
+imageAlt: '基隆市の崁仔頂観光魚市場'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -18,10 +18,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:37+08:00'
+translatedAt: '2026-12-18T22:35:34.381135+00:00'
 ---
 
 # 台湾の海鮮文化

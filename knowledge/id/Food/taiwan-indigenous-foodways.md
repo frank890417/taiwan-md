@@ -1,19 +1,19 @@
 ---
-title: 'Budaya Kuliner Masyarakat Adat Taiwan'
-description: 'Dari Api AKAME ke Semesta Sayuran Liar Suku Amis—Bagaimana Kuliner Masyarakat Adat Taiwan Kembali Menarik Perhatian Dunia Setelah Tiga Ribu Tahun'
+title: 'Budaya Kuliner Suku Asli Taiwan'
+description: "Tiga ribu tahun bahasa kuliner pulau, 16 suku asli Taiwan yang diakui secara resmi masing-masing memiliki semesta makanan sendiri. Pada 2023, AKAME di Sandimen, Pingtung — bahasa Paiwan untuk 'api' — menduduki peringkat ke-39 di '50 Best Restaurants Asia', koki suku Paiwan Peng Tian-en menerjemahkan kenangan kampung ke piring, sedangkan Yang Bo-wei dari Sinasera 24 menggunakan sayuran liar suku Amis. Suku Amis memiliki lebih dari 200 jenis sayuran liar yang dapat dimakan, lagu doa panen millet suku Bunun dicatatkan oleh UNESCO, penanaman millet hampir terputus pada 1970-an, Dewan Masyarakat Asli sejak 2014 menginvestasikan lebih dari NT$400 juta untuk mendukung industri kampung. Hitungan mundur yang sebenarnya adalah pengetahuan makanan yang dibawa pergi oleh para tetua."
 date: 2026-03-29
 category: 'Food'
 tags:
   [
-    'Masyarakat Adat',
+    'Suku Asli',
     'Budaya Kuliner',
-    'Jagung Sorgum',
+    'Millet',
     'Sayuran Liar',
     'Suku Paiwan',
     'Suku Amis',
     'Suku Tao',
-    'Dapur Desa',
-    'Revitalisasi Kuliner',
+    'Dapur Kampung',
+    'Revival Kuliner',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ featured: false
 lastVerified: 2026-03-29
 lastHumanReview: false
 image: '/article-images/food/amis-music-festival-dancers-2016.webp'
-imageAlt: 'Penari Masyarakat Adat Suku Amis di Festival Musik 2016'
+imageAlt: 'Penari suku asli di Festival Musik Amis 2016'
 imageCredit: 'HaeB / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_at_Amis_Music_Festival_2016_IMF0936.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-07T05:50:21+08:00'
+translatedAt: '2026-12-18T21:29:38.286130+00:00'
 ---
 
 # Budaya Kuliner Masyarakat Adat Taiwan

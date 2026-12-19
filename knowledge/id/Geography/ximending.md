@@ -36,10 +36,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%96%80%E7%B4%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/西門町.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:527d6f6d267c802a'
-sourceBodyHash: 'sha256:08db5a34a2ebbaab'
-translatedAt: '2026-09-20T10:20:14.130026+00:00'
+sourceCommitSha: 'dee2cd3140'
+sourceContentHash: 'sha256:bb1bacc3d21bf1e0'
+sourceBodyHash: 'sha256:912be9845ed0e293'
+translatedAt: '2026-12-18T21:50:21.473685+00:00'
 ---
 
 # Ximen: Jalan Hiburan yang Dibangun oleh Jepang pada Tahun 1896, Masih Menjadi Jalan Termuda di Taipei Setelah 130 Tahun
@@ -155,41 +155,42 @@ Budaya jalanan Amerika mulai berakar di Ximen pada akhir tahun 1990-an. Toko pak
 
 Setelah dekade 2010-an, Pemerintah Kota Taipei secara proaktif meningkatkan penempatan subkultur — "Ximen Fun Festival Cosplay Battle" diadakan setiap September sejak 2013[^31], dan ximending Honglou mengadakan pasar kreatif setiap akhir pekan sejak 2007, sementara pabrik di Lantai 16 Gedung Cross pada tahun 2016 diubah menjadi department store budaya hidup[^14]. Pada dekade 2020-an, wisatawan utama Ximen berasal dari Korea, Jepang, Hong Kong, dan diaspora Tionghoa di luar negeri — mencapai 2,21 juta pengunjung dalam satu bulan pada tahun 2024, dengan total 20,21 juta pengunjung pada bulan Agustus saja sepanjang tahun, dua kali lipat lebih banyak daripada Taipei 101[^5]. Dalam daftar negara pembeli di toko Carrefour Guilin, wisatawan Korea mendominasi; mereka makan, membeli kosmetik, berfoto, dan membeli barang trendi di Ximen, hidup berdampingan dengan remaja lokal di area pejalan kaki[^32].
 
-## Remaja di Sepanjang Jalan yang Sama Selama 130 Tahun
+## Remaja di Jalan yang Sama Selama 130 Tahun
 
-![Keramaian di area pejalan kaki Ximending pada malam Natal, melewati lampu neon dan dekorasi](/article-images/geography/ximending-christmas-lights-2022.webp)
-_Area pejalan kaki Ximending pada malam Natal tahun 2022. Foto: 人生迷惘 (KUO TUNG YU), 14 Desember 2022. [Lisensi melalui Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
+![Kerumunan orang yang melintasi area pejalan kaki Ximen di bawah papan neon dan dekorasi lampu pada malam Natal, merupakan representasi kontemporer dari jalan yang sama di tahun 2026](/article-images/geography/ximending-christmas-lights-2022.webp)
+_Area pejalan kaki Ximen pada malam Natal, Desember 2022. Photo: 迷惘的人生 (KUO TUNG YU), 2022-12-14. [License via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Christmas_lights_at_Ximending_20221214.jpg) (CC BY-SA 2.0)._
 
-Pada tanggal 18 Oktober 1908, hari pertama Pasar Ximen dibuka. Seorang remaja lokal dari dialek Hokkien berusia 18 tahun berjalan mengikuti orang tuanya ke pintu masuk Pagoda Delapan Sudut yang dirancang oleh Kondō Jūrō, dan melihat pedagang Jepang menjual bumbu-bumbu yang belum pernah ia lihat sebelumnya. Ia tidak tahu bahwa bangunan bata merah ini akan berdiri di sini selama 100 tahun.
+Pada 18 Oktober 1908, hari pertama Pasar Ximen dibuka. Seorang remaja lokal keturunan Hokkien berusia 18 tahun berjalan bersama orang tuanya memasuki gerbang Pagoda Delapan Sudut yang dirancang oleh Kondō Jūrō, dan melihat pedagang Jepang menjual bumbu dapur yang belum pernah ia lihat sebelumnya. Ia tidak tahu bahwa gedung bata merah ini akan berdiri di sini selama 100 tahun.
 
-Pada suatu musim panas di tahun 1972, Lin Qingxia, yang berusia 17 tahun, pergi bersama teman-temannya ke Ximen untuk mengambil celana _bell-bottom_ pesanan khusus ketika ia dihentikan oleh seorang pencari bakat bernama Yang Qi—sore itu ia tidak mendapatkan celana tersebut, tetapi ia mendapatkan audisi untuk film 《Di Luar Jendela》. Film itu dirilis pada 24 Agustus 1973, dan ia menjadi sinonim dari film-film Qiong Yao[^33].
+Pada suatu musim panas tahun 1972, Brigitte Lin (Lin Ching-hsia) yang berusia 17 tahun pergi ke Ximending bersama teman sekolahnya untuk mengambil celana cutbray yang telah dipesan; ia kemudian dihentikan oleh seorang pencari bakat bernama Yang Qi — sore itu ia tidak mendapatkan celana cutbray tersebut, tetapi ia mendapatkan audisi untuk 《窗外》. Film tersebut dirilis pada 24 Agustus 1973, dan ia pun menjadi ikon film-film karya Qiong Yao[^33].
 
-Pada suatu hari setelah sekolah di tahun 1985, sekelompok siswa SMA diam-diam menyelinap ke ruang kecil U2 dengan tiket paket seharga 100 dolar untuk menonton film _New Wave_ Prancis yang tidak akan ditonton oleh orang tua mereka. Dunia dalam film itu sangat berbeda dari Taiwan yang berstatus darurat militer, tetapi pintu yang bisa ditutup itu membuat mereka percaya bahwa dunia memiliki kemungkinan lain[^27].
+Pada suatu sore setelah pulang sekolah tahun 1985, sekelompok siswa SMA menyelinap ke dalam bilik kecil U2 menggunakan tiket paket seharga NT$100 untuk menonton sebuah film French New Wave yang tidak akan diperbolehkan oleh orang tua mereka. Dunia di dalam film tersebut sangat berbeda dengan Taiwan di masa darurat militer, namun pintu yang dapat ditutup itu membuat mereka percaya bahwa dunia memiliki kemungkinan-kemungkinan lain[^27].
 
-Pada tanggal 24 Desember 1999, hari pembukaan jalur kereta bawah tanah Banan Line, para remaja yang keluar dari Stasiun Ximen melangkah ke area pejalan kaki yang baru ditetapkan kurang dari tiga bulan sebelumnya, dan menyadari bahwa rel di Jalan Zhonghua telah hilang—telah berubah menjadi jalan berkanopi. Mereka tidak ingat seperti apa rupa pusat perbelanjaan Zhonghua, tetapi mereka melihat sebuah jalan tanpa mobil, tempat mereka bisa berdiri sembarangan di tengah jalan[^4][^29].
+Pada 24 Desember 1999, hari saat jalur MRT Banan dibuka, para remaja yang membanjiri Stasiun Ximen melangkah ke area pejalan kaki yang baru ditetapkan kurang dari tiga bulan sebelumnya. Mereka mendapati bahwa rel kereta api di Zhonghua Road telah menghilang — berubah menjadi jalan berkanopi pepohonan. Mereka tidak ingat seperti apa rupa Zhonghua Department Store, tetapi mereka melihat sebuah jalan tanpa kendaraan di mana mereka bisa berdiri bebas di tengah jalan[^4][^29].
 
-Pada suatu Sabtu sore di tahun 2024, seorang gadis berusia 18 tahun sedang merapikan rok _Lolita_ pouf-nya di bawah dinding bata merah Plaza Selatan Ximen Honglou. Ia tidak tahu bahwa bangunan bata merah di sampingnya adalah pasar yang dibangun oleh orang Jepang untuk meniru Asakusa Tokyo 130 tahun lalu; ia tidak tahu bahwa Jalan Zhonghua, 1,1 kilometer di seberang, dulunya adalah delapan gedung pusat perbelanjaan selama 30 tahun; dan ia juga tidak tahu bahwa tanah tempatnya menginjak 50 tahun lalu adalah jalan sinema, dan 20 tahun lalu adalah lokasi pesta _dance_ elektronik.
+Pada suatu Sabtu sore tahun 2024, seorang gadis berusia 18 tahun sedang merapikan rok _Lolita puff_ miliknya di bawah dinding bata merah Lapangan Selatan Ximen Honglou. Ia tidak tahu bahwa gedung bata merah di sampingnya ini 130 tahun lalu dibangun oleh orang Jepang sebagai pasar untuk meniru Asakusa di Tokyo; ia tidak tahu bahwa Zhonghua Road yang berjarak 1,1 km di seberang jalan adalah delapan gedung Zhonghua Department Store 30 tahun yang lalu; ia juga tidak tahu bahwa tanah yang ia pijak ini adalah "jalan film" 50 tahun yang lalu, dan merupakan lokasi pesta musik elektronik 20 tahun yang lalu.
 
-Ia hanya tahu—ini adalah Ximen. Pada akhir pekan, ia akan datang ke sini bersama teman-temannya untuk berfoto.
+Ia hanya tahu — ini adalah Ximen. Pada akhir pekan, ia akan datang ke sini bersama teman-temannya untuk berfoto.
 
-> **✦** "Nama Ximen berasal dari distrik administratif yang baru ditetapkan saat Taipei City didirikan pada tahun 1922 di bawah pemerintahan Jepang—Ximen."[^9]. Nama distrik yang ditetapkan oleh Kekaisaran Jepang pada tahun 1922 ini masih menjadi nama tempat yang paling akrab bagi semua remaja berusia 18 tahun di Taipei hingga tahun 2026. Orang Jepang telah pergi selama 80 tahun, tetapi kata-kata Ximen belum hilang.
+> **✦** 「Nama Ximending berasal dari distrik administratif baru yang ditetapkan saat pembentukan Kota Taipei pada tahun 1922 selama masa penjajahan Jepang — Ximending」[^9]. Sebuah nama distrik (_machi_) yang ditetapkan oleh Kekaisaran Jepang pada tahun 1922, tetap menjadi kata ganti tempat yang paling akrab bagi semua remaja berusia 18 tahun di Taipei pada tahun 2026. Orang Jepang telah pergi selama 80 tahun, tetapi nama Ximending tidak pernah pergi.
 
-Kontradiksi inti dari Ximen adalah seperti ini: area hiburan yang direncanakan oleh Kekaisaran Jepang untuk bangsanya pada tahun 1896, setelah 100 tahun berubah menjadi ruang subkultur yang paling tak tergantikan bagi remaja lokal Taiwan. Resep material yang awalnya adalah "area konsumsi orang lain"—gang sempit, ambang rendah, tanpa penilaian kelas, dapat dicapai dengan berjalan kaki, dekat pusat transportasi—secara kebetulan memungkinkan subkultur (Cosplay, hip-hop, skateboard, tato, komunitas gay, _fashion_ trendi) di Taiwan pasca-1990 untuk menemukan tempat bernaung di sini.
+Kontradiksi inti dari Ximending adalah sebagai berikut: kawasan hiburan yang direncanakan oleh Kekaisaran Jepang untuk orang-orang mereka sendiri pada tahun 1896, berubah menjadi ruang subkultur yang tak tergantikan bagi remaja lokal Taiwan 100 tahun kemudian. Komposisi fisik yang awalnya merupakan "ranah konsumsi pihak asing" — gang-gang yang padat, ambang batas masuk yang rendah, tanpa penilaian kelas, dapat dijangkau dengan berjalan kaki, dan dekat dengan pusat transportasi — secara tidak sengaja memungkinkan subkultur Taiwan setelah tahun 1990-an (Cosplay, hip-hop, skateboard, tato, komunitas gay, merek _streetwear_) menemukan tempat bernaung di sini.
 
-Distrik Xinyi adalah area dewasa yang direncanakan oleh perencanaan modal pada tahun 2000-an; Distrik Dongqu adalah area kelas menengah yang muncul dari arus barang mewah pada tahun 1990-an; dan Dadaocheng adalah distrik bersejarah yang ditopang oleh perdagangan teh sejak tahun 1860-an. Hanya Ximen—"area hiburan muda" yang ditinggalkan oleh orang Jepang pada tahun 1896, DNA ini tidak dapat diubah selama 130 tahun. Lima generasi remaja pun tidak akan bisa mengubahnya.
+Distrik Perencanaan Xinyi adalah kawasan dewasa yang direncanakan oleh modal pada era 2000-an, Distrik Timur adalah kawasan kelas menengah yang muncul dari perputaran barang mewah pada era 1990-an, dan Dadaocheng adalah kawasan bersejarah yang ditopang oleh perdagangan teh pada era 1860-an. Hanya Ximending — yang merupakan "lahan hiburan muda" peninggalan Jepang tahun 1896, yang DNA-nya tidak dapat berubah selama 130 tahun. Bahkan jika diganti dengan lima generasi remaja sekalipun, hal itu tidak akan berubah.
 
-Jika Anda pernah melewati Pagoda Delapan Sudut di Ximen Honglou, luangkan waktu 30 detik untuk melihat bangunan bata merah itu. Tanah tempat Anda berdiri adalah pasar yang dibangun oleh orang Jepang untuk bangsanya 130 tahun lalu; hari ini, seorang gadis Taiwan berusia 18 tahun melakukan Cosplay di sini. Langit yang sama, tidak berubah selama 130 tahun.
+Jika lain kali Anda melewati Pagoda Delapan Sudut di Ximen Honglou, berhentilah selama 30 detik untuk melihat gedung bata merah tersebut. Tanah yang Anda pijak ini 130 tahun lalu adalah pasar yang dibangun orang Jepang untuk mereka sendiri, dan hari ini gadis Taiwan berusia 18 tahun melakukan _cosplay_ di sini. Langit yang sama, tidak berubah selama 130 tahun.
 
 **Bacaan Lanjutan**:
 
-- [Ruang Merokok Taipei: Kotak kaca bernapas di kota bebas asap](/id/society/taipei-smoking-room) — Ruang bertekanan negatif terbuka pertama di Taiwan, terletak di jalan keluar stasiun MRT Ximen.
-- [Kota Taipei: Tiga Waktu dalam Satu Kota, Longshan Temple 1738 Melihat 101 pada Tahun 2004](/id/geography/taipei-city) — Posisi Ximen dalam Distrik 12, berdampingan dengan garis waktu Wanhua, Dadaocheng, dan Xinyi.
-- [Budaya Anime Taiwan](/id/culture/taiwan-anime-culture) — Mengapa Cosplay selalu berkumpul di depan Ximen Honglou pada akhir pekan, terkait dengan asal usul Festival Anime tahun 1999.
-- [Seni Jalanan dan Budaya Grafiti Taiwan](/id/culture/taiwan-street-art-and-graffiti-culture) — Dinding biru Taman Bertema Film Ximen dan konteks munculnya budaya jalanan di Taiwan pasca-pencabutan status darurat militer.
-- [Budaya Jalan Tua dan Distrik Komersial Taiwan](/id/culture/taiwan-historic-streets-and-commercial-districts) — Perbedaan struktural antara Ximen sebagai area hiburan yang direncanakan Jepang, dengan jalan tua era Qing (Lukang, Wanhua, Dadaocheng).
-- [Wanhua](/id/geography/bangka) — Saudara distrik bersejarah dari batch 1; di samping Wanhua, pelabuhan tersibuk di Taiwan Utara era Qing ketika Ximen didesain oleh orang Jepang pada tahun 1896.
-- [Dadaocheng](/id/geography/dadaocheng) — Saudara distrik bersejarah dari batch 1; jalan komersial teh yang baru muncul setelah pembangunan pinggiran kota pada tahun 1853, berbeda dengan area hiburan Jepang di Ximen dalam "momen pembentukan jalan".
-- [Jalan Zhongshan Bei](/id/geography/zhongshan-north-road-tiaotong) — Jalan berkanopi "jalan resmi" era Jepang tahun 1898 menuju Kuil Taiwan Yuanshan, dan eksperimen kota yang direncanakan oleh orang Jepang pada periode yang sama tetapi berjalan sangat berbeda.
+- [Ruang Merokok Taipei: Di kota bebas rokok, kotak kaca yang bisa bernapas itu](/id/society/taipei-smoking-room) — Ruang merokok tekanan negatif luar ruangan pertama di Taiwan, berdiri tepat di jalan dekat pintu keluar MRT Ximen.
+
+- [Kota Taipei: Tiga waktu dalam satu kota, Kuil Longshan tahun 1738 melihat Taipei 101 tahun 2004](/id/geography/taipei-city) — Posisi Ximending di antara 12 distrik, bersanding dengan tiga garis waktu Manka, Dadaocheng, dan Xinyi.
+- [Budaya Anime Taiwan](/id/culture/taiwan-anime-culture) — Mengapa Cosplay selalu berkumpul di depan Ximen Honglou setiap akhir pekan, dan hubungannya dengan asal-usul festival anime sejak 1999.
+- [Seni Jalanan dan Budaya Grafiti Taiwan](/id/culture/taiwan-street-art-and-graffiti-culture) — Di mana semprotan cat jalanan boleh digambar, dan apa yang terjadi jika menggambar di tempat yang salah.
+- [Budaya Jalan Kuno dan Kawasan Komersial Taiwan](/id/culture/taiwan-historic-streets-and-commercial-districts) — Ximending sebagai kawasan hiburan perencanaan era Jepang, dan perbedaan strukturalnya dengan jalan kuno era Dinasti Qing (Lukang, Manka, Dadaocheng).
+- [Manka](/id/geography/bangka) — Saudara dari kelompok kawasan bersejarah yang sama; saat orang Jepang merencanakan Ximending pada tahun 1896, Manka di sampingnya adalah pelabuhan paling ramai di Taiwan utara era Dinasti Qing.
+- [Dadaocheng](/id/geography/dadaocheng) — Saudara dari kelompok kawasan bersejarah yang sama; jalan komersial teh yang baru muncul setelah peristiwa Dingxiaojiao tahun 1853, memiliki dua "momen pembentukan jalan" yang berbeda dengan kawasan hiburan era Jepang di Ximending.
+- [Jalan Tiao-tong di Zhongshan Bei Lu](/id/geography/zhongshan-north-road-tiaotong) — Jalan berkanopi pepohonan "Jalan Utusan Kekaisaran" era Jepang tahun 1898 menuju Kuil Taiwan Yuanshan, sebuah eksperimen perkotaan yang direncanakan pada periode yang sama dengan Ximending namun menempuh jalur yang sepenuhnya berbeda.
 
 ## Sumber Gambar
 

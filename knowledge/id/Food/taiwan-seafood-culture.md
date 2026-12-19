@@ -1,15 +1,15 @@
 ---
-title: 'Budaya Seafood Taiwan'
-description: 'Pengiriman segar langsung dari pelabuhan ikan, budaya restoran seafood, hidangan seafood seperti oyster omelet, menampilkan karakter kepulauan Taiwan yang dikelilingi laut dan tradisi kuliner seafood yang kaya'
+title: 'Budaya Makanan Laut Taiwan'
+description: 'Meja makan di pulau yang dikelilingi laut ini menyajikan cita rasa laut melalui rantai pendek "dari pelabuhan ke piring", mulai dari lelang tangan di pasar ikan saat fajar hingga tiram goreng (o-a-chien) di atas panggangan besi pasar malam. Wilayah barat Taiwan telah membudidayakan tiram selama ratusan tahun, dengan daerah penghasil utama seperti Budai, Anping, dan Taixi; sementara musim tuna sirip biru di Donggang berlangsung setiap bulan Mei hingga Juli, di mana satu ekor seberat ratusan kilogram dapat terjual seharga puluhan ribu NT$. Restoran makanan laut menyajikan hidangan laut hidup yang diambil langsung dari akuarium sesuai pesanan, dengan cumi-cumi kecil dan cumi-cumi transparan sebagai hidangan laut rakyat yang terjangkau, serta budidaya kerapu yang diekspor ke Hong Kong dan Tiongkok daratan. Filosofi kuliner yang mengutamakan "kesegaran" ini juga harus menghadapi tantangan keberlanjutan sumber daya laut.'
 date: 2026-03-20
 category: 'Food'
 tags:
   [
-    'seafood',
+    'makanan laut',
     'pelabuhan ikan',
-    'budaya kepulauan',
-    'oyster omelet',
-    'masakan seafood',
+    'budaya pulau',
+    'tiram goreng',
+    'masakan makanan laut',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -17,7 +17,7 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: 'Pasar Ikan Wisata Kham-á-téng Keelung'
+imageAlt: 'Pasar Ikan Wisata Kanziding di Keelung'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -25,10 +25,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:42+08:00'
+translatedAt: '2026-12-18T22:33:55.468871+00:00'
 ---
 
 # Budaya Seafood Taiwan

@@ -1,15 +1,15 @@
 ---
-title: 'Taiwanische vegetarische Kultur'
-description: 'Die kulturelle Entwicklung von buddhistischen Traditionen bis zur modernen Innovation bei pflanzlichen Lebensmitteln, mit Taiwan als einem der Top-Vegetarier-Standorte weltweit'
+title: 'Die vegetarische Kultur Taiwans'
+description: 'Mit einer der drei größten vegetarischen Bevölkerungen weltweit hat Taiwan buddhistische Gebote in den Alltag integriert. Etwa 13–14 % der Bevölkerung, also über 3 Millionen Menschen, leben vegetarisch. Nach 1949 legten die Ankunft von Mönchen und die Förderung durch Tzu Chi das religiöse Fundament. Mit rund 6.000 vegetarischen Restaurants in ganz Taiwan wählte CNN Taipeh zu einer der zehn vegetarisch freundlichsten Städte der Welt. Eine Stärke Taiwans ist die Herstellung von Fleischersatzprodukten aus Sojaprotein, Erbsen oder Pilzen; Unternehmen wie Uni-President, I-Mei und Song Zhen exportieren nach China und Südostasien, während der Michelin-Guide für Taipeh zahlreiche vegetarische Restaurants empfiehlt. Gesundheit und Umweltschutz folgen auf die religiöse Motivation – nach der Kommerzialisierung von Fleischersatz stellt sich die Frage, ob Taiwan bei der Technologie ein Exporteur oder lediglich ein Absatzmarkt sein wird.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'vegetarisch',
+    'Vegetarismus',
     'Buddhismus',
-    'pflanzliche Lebensmittel',
+    'Fleischersatz',
     'Tzu Chi',
-    'vegetarisches Restaurant',
+    'Vegetarische Restaurants',
   ]
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
@@ -17,17 +17,17 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: 'Taishanese vegetarisches Schild'
+imageAlt: 'Ein Schild für taiwanesisches vegetarisches Essen'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-23T20:45:48+08:00'
+translatedAt: '2026-12-18T21:27:01.036629+00:00'
 ---
 
 # Die vegetarische Kultur Taiwans

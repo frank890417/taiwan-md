@@ -1,15 +1,15 @@
 ---
-title: 'Pflanzen des Theaters: Wie ein Computermacher die taiwanesische Fernsehserie zum Wiederbeleben bringt'
-description: '2016 stellte der Technologie-Magnat Tsai Chi-hsien Geld zur Verfügung, damit Wang Hsiao-ti die führenden taiwanesischen Regisseure dazu brachte, etwas Gegenläufiges zu tun: keine großen Filme zu drehen, sondern nur neue Talente zu fördern.'
+title: 'Plant Theater: Wie ein Laptop-Hersteller den Samen für die Renaissance der taiwanesischen Serien säte'
+description: 'Ein Programm zur Förderung von Talenten in der taiwanesischen Fernsehbranche. Im August 2016 wurden acht Werke auf TTV, EBC und PTS ausgestrahlt: Wang Xiaodi holte sieben erfahrene Regisseure wie Tsai Ming-liang, Chen Yu-hsun und Qu Youning an Bord, um 24 Neulinge aus über 300 Bewerbern zu begleiten. Die Finanzierung stammte vom Chairman von Pegatron, Ting Tzu-hsien. Die acht Serien decken vier Genres mit insgesamt 52 Episoden ab und erhielten in zwei Ausgaben der Golden Bell Awards insgesamt 39 Nominierungen und 9 Preise. In „Marry My Dead Body“ übernahm Lü Guang-zhong sowohl die Hauptrolle als auch den Preis für den besten Newcomer; auch Greg Hsu, Chen Yu und Liu Kuan-ting machten hier ihre ersten Schritte. Was zurückbleibt, sind nicht nur einige gute Serien, sondern eine Antwort, die noch immer keimt: Taiwanesische Dramen müssen nicht nur so sein.'
 date: 2026-03-30
 category: 'Art'
 tags:
   [
-    'Pflanzen des Theaters',
-    'taiwanesische Fernsehserie',
-    'Wang Hsiao-ti',
-    'Xu Guang-han',
-    'Goldglöckchen-Preis',
+    'Plant Theater',
+    'Taiwanesische Fernsehserien',
+    'Wang Xiaodi',
+    'Greg Hsu',
+    'Golden Bell Awards',
   ]
 subcategory: '電影'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/植劇場.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '8eba24434a'
 sourceContentHash: 'sha256:fa35ce866d7f44e8'
 sourceBodyHash: 'sha256:449507a2e31a92cb'
-translatedAt: '2026-09-19T11:59:12+08:00'
+translatedAt: '2026-12-18T19:26:15.050587+00:00'
 ---
 
 # Pflanzen des Theaters: Wie ein Computermaker die taiwanesische Fernsehserie zum Wiederbeleben bringt

@@ -1,6 +1,6 @@
 ---
-title: 'Kebangkitan Negara AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan'
-description: 'Dari kejutan AlphaGo hingga gelombang AI generatif, bagaimana Taiwan menemukan posisi uniknya di bidang kecerdasan buatan melalui "Strategi Negara Kecil"'
+title: 'Kebangkitan Negara Kepulauan AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan'
+description: 'Sebuah negara kepulauan yang menghadapi tantangan dengan "Strategi Besar Negara Kecil AI". Setelah AlphaGo mengalahkan Lee Sedol dengan skor empat banding satu pada tahun 2016, rencana tingkat nasional diajukan pada tahun 2017 dengan perkiraan investasi sekitar NT$16 miliar. Pada tahun 2018, Sekolah Kecerdasan Buatan Taiwan resmi dibuka, dan universitas NTU, NCKU, serta NCTU mendirikan empat pusat penelitian inovasi AI. TSMC memproduksi chip untuk raksasa AI seperti NVIDIA, mengubah keunggulan semikonduktor menjadi posisi yang tak tergantikan dalam rantai pasokan. Rencana Aksi AI 2.0 menargetkan peningkatan manfaat dan nilai produksi lebih dari NT$250 miliar sebelum tahun 2026, sementara "Undang-Undang Dasar Kecerdasan Buatan" dijadwalkan melewati pembacaan ketiga pada Desember 2025. Dalam kurang dari sepuluh tahun, ekosistem dari chip hingga aplikasi telah terbentuk, namun jalur ini belum sepenuhnya lengkap karena kekurangan talenta tingkat tinggi dan ketegangan regulasi data yang belum terselesaikan.'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: 'cb9b9dacff'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:a7c10594c7b6fcd2'
 sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-13T01:01:44+08:00'
+translatedAt: '2026-12-18T19:00:00.080374+00:00'
 ---
 
 # Kebangkitan Negara AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan

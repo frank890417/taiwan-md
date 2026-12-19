@@ -1,9 +1,9 @@
 ---
-title: '台湾のパンとベーキング'
-description: '世界チャンピオンである呉宝春（ウー・チャオシエ）から85度Cによる国際展開まで、台式パンの独特な魅力を探ります'
+title: '台湾のパンとベーカリー'
+description: '世界チャンピオンから多国籍チェーンまで、台湾のベーカリー業界は技術とビジネスの両面で実績があります。2010年には呉宝春（ウー・バオチュン）氏が「米醸荔香」でワールド・ブレッド・マスターズの欧州パン部門で優勝し、台湾チームは2015年と2017年に世界パン大会で2年連続優勝、2022年には初めてワールドカップの団体戦で優勝を果たしました。また、85度C（エイトティーシー）は2004年の台北県での初出店以来、オーストラリア、上海、アメリカのアーバインへと進出しています。ネギパンや肉鬆パン（ラッシュパン）に見られる「型にとらわれない」台湾流の美学は、純粋さを追求する欧州スタイルと相反することなく互いを補完し合っています。欧米や日本の技法をルーツとする台湾のベーカリー文化は、製造からブランドへと大きく成長を遂げました。'
 date: 2026-03-19
 category: 'Food'
-tags: ['パン', 'ベーキング', '呉宝春', '台式パン', '85度C']
+tags: ['パン', 'ベーカリー', '呉宝春', '台湾風パン', '85度C']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-18T20:38:52.097940+00:00'
 ---
 
 # 台湾のパンとベーキング

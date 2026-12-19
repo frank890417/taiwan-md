@@ -1,15 +1,15 @@
 ---
-title: 'Budaya Makanan dan Kehidupan Harian Kemasan (Hakka)'
-description: 'Budaya makanan Kemasan yang kaya dan beragam, dari aroma teh yang kental hingga nuansa hutan madu jahe liar, menampilkan kebijaksanaan hidup yang hemat dan ramah lingkungan dari komunitas Kemasan.'
+title: 'Budaya Kuliner Hakka'
+description: 'Kuliner Hakka menggunakan cita rasa "asin, berlemak, dan harum" untuk menunjang kerja fisik di pertanian. Mulai dari Lei Cha (teh tumbuk), Bakcang Bunga Lili Liar, tumis kecil khas Hakka, hingga sayur Fu Cai dan Mei Gan Cai, semuanya menunjukkan kearifan lokal dalam memanfaatkan bahan alam secara maksimal. Asal-usul Lei Cha kemungkinan dibawa oleh imigran dari He''po, Guangdong setelah perang; toko spesialis Lei Cha pertama di Taiwan baru dibuka di Jalan Tua Beipu pada Maret 1999. Bakcang Bunga Lili Liar di Neiwan menggunakan bubuk umbi bunga lili yang dikeringkan sebagai pengganti MSG, yang diliput media pada tahun 2009. Tanaman sawi yang sama dapat diolah menjadi sayur asin (Xian Cai), Fu Cai, atau Mei Gan Cai tergantung pada tingkat pengeringan dan jumlah garam yang digunakan.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'Makanan',
-    'Kemasan',
-    'Teh Hakka',
-    'Madu Jahe Liar',
-    'Makanan Tradisional',
+    'Hakka',
+    'Lei Cha',
+    'Bakcang Bunga Lili Liar',
+    'Kuliner Tradisional',
     'Budaya Etnis',
   ]
 subcategory: '族群飲食'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Pengalaman Teh Hakka di Kamp Budaya Minong'
+imageAlt: 'Pengalaman membuat Lei Cha khas Hakka di Desa Budaya Meinong'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T11:05:03+08:00'
+translatedAt: '2026-12-18T21:10:41.094867+00:00'
 ---
 
 # Budaya Makanan dan Kehidupan Harian Kemasan (Hakka)

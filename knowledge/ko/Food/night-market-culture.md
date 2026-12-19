@@ -1,24 +1,24 @@
 ---
 title: '야시장 문화'
-description: '164개로 등록된 야시장의 모습, 타이난은 평균 3만 8천 명당 하나의 야시장을 보유하며 사찰 광장에서 국제 관광 명소까지 그 역사를 이어가고 있다.'
+description: '대만 서민 생활의 축소판으로, 2023년 기준 대만 전역에 164개의 지정 야시장이 있으며 그중 타이난이 49개를 차지해 평균 3.8만 명당 하나의 야시장을 보유하고 있습니다. 청나라 시대 다다오청의 등불 야시장부터 시작해 150년의 역사를 이어왔으며, 1987년 가오슝 루허 야시장은 대만 최초의 정부 계획 관광 야시장이 되었습니다. NT$50짜리 굴전 한 그릇은 연간 약 2만 톤을 생산하며 그중 3분의 1을 야시장에 공급하는 양식업과 연결되어 있습니다. 일본식 타코야키는 펑자 야시장에서 대만식으로 변모했고, 버블티는 순수 대만의 발명품입니다. 야시장은 단순히 음식을 먹는 곳을 넘어 대만의 소프트파워를 가장 잘 보여주는 증거입니다.'
 date: 2026-03-21
 category: 'Food'
-tags: ['야시장', '길거리음식', '문화', '관광', '서민생활']
+tags: ['야시장', '간식', '문화', '관광', '서민 생활']
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 image: '/article-images/food/shilin-night-market-crowd-2015.webp'
-imageAlt: '스린 야시장 인파'
+imageAlt: '인파로 북적이는 스린 야시장'
 imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-23T22:11:48+08:00'
+translatedAt: '2026-12-18T20:17:10.398890+00:00'
 ---
 
 # 타이완 야시장 문화

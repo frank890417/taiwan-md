@@ -1,9 +1,9 @@
 ---
-title: 'Generasi Slash Taiwan — Hidup dan Pilihan Seseorang dengan Banyak Pekerjaan'
-description: 'Ketika gelar magister hanya bisa menebus sewa apartemen studio di Taipei, menjadi slash bukan pilihan, melainkan soal matematika untuk bertahan hidup'
+title: 'Generasi Slash di Taiwan—Kelangsungan Hidup dan Pilihan Pekerjaan Multiperan'
+description: "Matematika kelangsungan hidup kaum muda berupah rendah; pengiriman makanan dan kerja lepas bukanlah karier ganda yang gemerlap, melainkan penyangga saat gaji utama tidak mencukupi. Median upah rutin seluruh karyawan pada tahun 2025 adalah NT$38.319, sementara rata-rata sewa bulanan studio mandiri di Kota Taipei adalah NT$14.400; survei pada tahun yang sama menunjukkan bahwa 39% pekerja memiliki pekerjaan sampingan, dan angka ini mencapai 57% pada Generasi Z, dengan alasan utama untuk menambah penghasilan. Jumlah kurir pengiriman meningkat dari 45.000 orang pada tahun 2019 menjadi 145.000 orang pada tahun 2022, namun mereka terus kekurangan jaminan asuransi kesehatan dan kecelakaan kerja dalam jangka panjang. Menjadi pekerja 'slash' dapat menutupi celah pendapatan dan pengeluaran untuk sementara, tetapi tidak mampu mengejar kesenjangan antara harga rumah dan gaji; upaya individu seharusnya tidak diagungkan sebagai jawaban atas masalah struktural."
 date: 2026-03-29
 category: 'Society'
-tags: ['slash', 'ekonomi gig', 'gaji', 'harga rumah', 'ketenagakerjaan muda']
+tags: ['Slash', 'Ekonomi Gig', 'Gaji', 'Harga Rumah', 'Lapangan Kerja Pemuda']
 subcategory: '世代與社會'
 author: 'p3nchan'
 featured: false
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣斜槓世代.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:627811afe042fd80'
 sourceBodyHash: 'sha256:1cd85dacd9f6f3a7'
-translatedAt: '2026-11-06T17:04:37+08:00'
+translatedAt: '2026-12-18T20:37:21.884429+00:00'
 ---
 
 > Warga muda Taiwan usia 25–35 tahun sedang mengalami sebuah eksperimen bertahan hidup yang tidak pernah diumumkan dimulainya. Median gaji stagnan di NT$38.000, namun sewa apartemen studio di Taipei mulai dari NT$14.000. Satu pekerjaan penuh waktu tidak cukup, maka setelah jam kerja mereka membuka aplikasi pengiriman makanan, akhir pekan mengejar proyek freelance, malam hari menyunting video. Ini bukan "tren slash", melainkan strategi bertahan hidup yang dilahirkan oleh kemacetan struktural.

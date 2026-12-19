@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-18 06:07
+last_generated: 2026-12-19 06:08
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,13 +12,13 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-18 06:07** · 頂層 \*.md 共 **360** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-19 06:08** · 頂層 \*.md 共 **363** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |  1035 | 52.4 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |  1084 | 54.2 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
@@ -26,14 +26,15 @@ type: auto-index
 | `weekly/`                        |    52 | 11.5 MB  | Self-evolve weekly digest                            |
 | `article-projection/`            |    49 | 868.5 KB | —                                                    |
 | `factcheck/`                     |    46 | 2.2 MB   | —                                                    |
+| `routine-prompt-drift/`          |    45 | 149.5 KB | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
-| `routine-prompt-drift/`          |    42 | 139.6 KB | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
 | `archive/`                       |    28 | 372.2 KB | 歸檔位置 (per audit Layer 4)                         |
 | `project-deep-audit-2026-09-07/` |    22 | 528.3 KB | —                                                    |
 | `babel/`                         |    20 | 9.3 MB   | —                                                    |
 | `announcements/`                 |    17 | 29.6 MB  | —                                                    |
 | `maintainer/`                    |    16 | 308.9 KB | —                                                    |
+| `wake-boot-audit-2026-12-19/`    |    16 | 64.2 KB  | —                                                    |
 | `probe/`                         |    15 | 300.0 KB | BECOME §Step 7 探測器報告                            |
 | `news-lens/`                     |    13 | 256.7 KB | —                                                    |
 | `cover-image-health/`            |    10 | 895.1 KB | —                                                    |
@@ -51,7 +52,7 @@ type: auto-index
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 214.4 KB | —                                                    |
+| `404-monitor/`                   |     2 | 233.3 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
@@ -183,8 +184,9 @@ type: auto-index
 - `2026-04-18` [ai-crawler-404-analysis-2026-04-18](ai-crawler-404-analysis-2026-04-18.md)
 - `2026-04-12` [traffic-analysis-2026-04-12](traffic-analysis-2026-04-12.md)
 
-### audit (22)
+### audit (23)
 
+- `2026-12-19` [wake-boot-audit-2026-12-19](wake-boot-audit-2026-12-19.md)
 - `2026-09-07` [design-audit-upgrade-2026-09-07](design-audit-upgrade-2026-09-07.md) — 深度檢查修復實作與驗收紀錄
 - `2026-09-07` [project-deep-audit-2026-09-07](project-deep-audit-2026-09-07.md) — Taiwan.md 深度檢查、研究與進化整理策略
 - `2026-08-06` [newsroom-organ-audit-2026-08-06](newsroom-organ-audit-2026-08-06.md)
@@ -277,8 +279,10 @@ type: auto-index
 - `2026-04-12` [NMTH-overseas-semiont-analysis-2026-04-12](NMTH-overseas-semiont-analysis-2026-04-12.md)
 - `2026-04-11` [TFT-semiont-analysis-2026-04-11](TFT-semiont-analysis-2026-04-11.md)
 
-### ops (174)
+### ops (176)
 
+- `2026-12-19` [design-dashboard-redesign-impl-2026-12-19](design-dashboard-redesign-impl-2026-12-19.md) — /dashboard 改版實作報告（接續 12-05 研究）
+- `2026-12-19` [incremental-build-2026-12-19](incremental-build-2026-12-19.md)
 - `2026-12-17` [analysis-sc-sitemap-ga-2026-12-17](analysis-sc-sitemap-ga-2026-12-17.md) — Search Console、sitemap 收錄與 GA4 體檢（2026-12-17）
 - `2026-12-17` [idlccp-batch-review-2026-12-17](idlccp-batch-review-2026-12-17.md) — idlccp1984 一百四十五篇投稿合併後的查核狀態（2026-12-17）
 - `2026-12-15` [security-threat-model-2026-12-15](security-threat-model-2026-12-15.md) — Taiwan.md 還會怎麼被攻擊、怎麼防：威脅模型（2026-12-15）
@@ -462,9 +466,12 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (25 files)
+### 2026-12 (28 files)
 
-- Type breakdown: ops: 22 / audit-routine: 2 / evolution: 1
+- Type breakdown: ops: 24 / audit-routine: 2 / audit: 1 / evolution: 1
+  - `2026-12-19` [design-dashboard-redesign-impl-2026-12-19](design-dashboard-redesign-impl-2026-12-19.md)
+  - `2026-12-19` [incremental-build-2026-12-19](incremental-build-2026-12-19.md)
+  - `2026-12-19` [wake-boot-audit-2026-12-19](wake-boot-audit-2026-12-19.md)
   - `2026-12-17` [analysis-sc-sitemap-ga-2026-12-17](analysis-sc-sitemap-ga-2026-12-17.md)
   - `2026-12-17` [idlccp-batch-review-2026-12-17](idlccp-batch-review-2026-12-17.md)
   - `2026-12-15` [security-threat-model-2026-12-15](security-threat-model-2026-12-15.md)

@@ -1,15 +1,15 @@
 ---
 title: 'Molhos e Temperos de Taiwan'
-description: 'Molho de soja espesso, molho satay, molho agridoce, doubanjiang e outros temperos característicos de Taiwan formam a base do sabor único da ilha, refletindo uma filosofia de tempero que funde múltiplas culturas'
+description: 'A cozinha taiwanesa, onde os molhos são a alma: o molho de soja espesso é uma invenção única de Taiwan, com adição de açúcar e amido, doce, salgado e viscoso; o molho de soja tradicional é frequentemente feito com soja preta e fermentado por mais de seis meses; o molho satay vindo do Sudeste Asiático, em Taiwan, torna-se mais doce e suave, com aroma de amendoim e gergelim, a marca Cabeça de Boi é uma memória coletiva; o molho agridoce picante da marca I-Mei é o acompanhamento padrão de petiscos; o molho de feijão fermentado trazido por imigrantes da China continental — a versão taiwanesa é menos salgada e mais doce que a de Sichuan. Os molhos de pimenta hakka e de maqaw refletem o terroir local, o tofu fermentado e o rabanete preservado são produtos de fermentação lenta. Os temperos carregam o encontro e a fusão de culturas, refletindo o caráter inclusivo da ilha.'
 date: 2026-03-20
 category: 'Food'
 tags:
   [
     'Molhos',
-    'Temperos',
-    'Cultura Alimentar',
+    'Condimentos',
+    'Cultura gastronômica',
     'Sabor de Taiwan',
-    'Alimentos Fermentados',
+    'Alimentos fermentados',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 7
 curation: 'incubating'
 imageNote: '原 Wikimedia 圖與文章主題不符，未收進庫，待換圖（圖片是美國麻州家庭自製深盤披薩（加番茄糊與少許醬油），非台灣醬料/調味場景，主體錯誤）'
 translatedFrom: 'Food/台灣醬料與調味.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:80c0f5a5b4a4fc5f'
 sourceBodyHash: 'sha256:165e3d5c431f4c83'
-translatedAt: '2026-09-09T19:34:16+08:00'
+translatedAt: '2026-12-18T19:32:41.200320+00:00'
 ---
 
 # Molhos e Temperos de Taiwan

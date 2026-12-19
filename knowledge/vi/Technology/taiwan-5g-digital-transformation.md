@@ -1,6 +1,6 @@
 ---
-title: 'Xây dựng mạng 5G và chuyển đổi số của Đài Loan'
-description: 'Hành trình khám phá chiến lược quốc gia về chuyển đổi số và sự phát triển ứng dụng thông minh, từ việc dẫn đầu 4G đến bố trí 5G tại Đài Loan.'
+title: 'Việc xây dựng mạng 5G và chuyển đổi số tại Đài Loan'
+description: 'Với tổng giá thầu vượt quá NT$100 tỷ, Đài Loan đã triển khai 5G vào ngày 30 tháng 6 năm 2020 do Chunghwa Telecom dẫn đầu, và đến tháng 10 năm 2020, năm nhà cung cấp đã toàn bộ khai trương. Tổng giá thầu đấu thầu cho dải tần 3,5 GHz và 28 GHz đạt NT$142,191 tỷ; đến quý 1 năm 2022, số trạm phát sóng đạt 29.087 trạm, tỷ lệ phủ sóng dân số đạt 94,36%. Chính phủ đã vạch ra chiến lược tổng thể chuyển đổi số thông qua kế hoạch DIGI+, và Bộ Phát triển Số được thành lập vào tháng 8 năm 2022 để điều phối. Tuy nhiên, trạm phát sóng được xây dựng nhanh nhưng người dùng theo kịp chậm; đến cuối năm 2022, tỷ lệ thâm nhập mới vượt 25%, và năm nhà viễn thông còn hợp nhất thành ba nhà vào cuối năm 2023. Khoảng cách giữa tốc độ xây dựng và tốc độ áp dụng ứng dụng chính là vấn đề cốt lõi nhất của chính sách 5G tại Đài Loan ở giai đoạn hiện nay.'
 date: 2026-03-18
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-10-02T07:53:56+08:00'
+translatedAt: '2026-12-18T17:41:46.360864+00:00'
 ---
 
 # Xây dựng mạng 5G và chuyển đổi số của Đài Loan

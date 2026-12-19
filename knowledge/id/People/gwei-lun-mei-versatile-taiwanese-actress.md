@@ -1,15 +1,15 @@
 ---
 title: 'Gwei Lun-mei'
-description: 'Lahir tahun 1983, lulusan Departemen Sastra Prancis Universitas Tamkang; memulai debut melalui "Blue Gate Crossing" karya Yi Chih-yen pada 2002; dikenal luas lewat "Secret" pada 2007; memenangkan Penghargaan Aktris Terbaik Golden Horse dan Asia Pacific Film Festival melalui "Girlfriend, Boyfriend" pada 2012, serta merambah festival film internasional melalui film seperti "Black Coal, Thin Ice".'
+description: 'Aktris film indie, lulusan Departemen Sastra Prancis dari Tamkang University. Ia memulai debutnya pada tahun 2002 melalui film "Blue Gate Crossing" produksi Easybar. Namanya semakin dikenal luas setelah membintangi film "Secret" karya Jay Chou pada tahun 2007. Pada tahun 2012, ia memenangkan penghargaan Aktris Terbaik di Golden Horse Awards ke-49 dan Asia Pacific Film Festival ke-55 melalui film "Girlfriend, Boyfriend". Ia juga merambah festival film internasional lewat film "Black Coal, Thin Ice" yang memenangkan Golden Bear di Festival Film Berlin. Ia berhasil masuk nominasi Aktris Terbaik Golden Horse selama tiga tahun berturut-turut, dan pada tahun 2020 kembali masuk nominasi untuk keempat kalinya melalui film "Legs". Di luar dunia akting, ia aktif dalam berbagai gerakan sosial, mulai dari kampanye anti-nuklir hingga advokasi hak asasi tunawisma.'
 date: 2026-03-19
 category: 'People'
 tags:
   [
     'Gwei Lun-mei',
-    'Aktor',
+    'Aktris',
     'Secret',
     'Festival Film Internasional',
-    'Aktor Karakter',
+    'Aktris Karismatik',
   ]
 subcategory: '電影與戲劇'
 author: 'Taiwan.md'
@@ -19,10 +19,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/桂綸鎂.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:e251e2c4f0adef8b'
 sourceBodyHash: 'sha256:5d6fb52db605d429'
-translatedAt: '2026-10-22T18:31:58+08:00'
+translatedAt: '2026-12-18T20:44:36.006142+00:00'
 ---
 
 # Gwei Lun-mei: Aktris Karakter yang Rendah Hati dan Tangguh

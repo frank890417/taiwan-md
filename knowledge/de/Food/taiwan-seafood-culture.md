@@ -1,15 +1,15 @@
 ---
-title: 'Taiwans Meeresfrüchtekultur'
-description: 'Frisch vom Fischereihafen, Meeresfrüchte-Restaurant-Kultur, Austernomelett und andere Meeresdelikatessen zeigen Taiwans Insularcharakter als von Meer umgebene Insel und seine reiche Meeresfrüchte-Esskultur'
+title: 'Die taiwanesische Meeresfrüchte-Kultur'
+description: 'Auf dem Tisch dieser vom Meer umgebenen Insel reicht das Spektrum von der morgendlichen Handschlag-Auktion auf den Fischmärkten bis hin zum Austeromelett auf den Grillplatten der Nachtmärkte – die Meeresfrüchte gelangen über kurze Lieferketten direkt „vom Hafen auf den Teller“. An der Westküste Taiwans wird seit Jahrhunderten Austern gezüchtet, wobei Budai, Anping und Taixi wichtige Produktionsgebiete sind. In Donggang dauert die Bluefin-Thunfisch-Saison jährlich von Mai bis Juli; ein einzelnes Exemplar mit mehreren hundert Kilogramm kann für mehrere hunderttausend NT$ versteigert werden. In Meeresfrüchte-Restaurants werden lebende Tiere aus den Aquarien frisch zubereitet, während Tintenfisch und kleine Kalmare erschwingliche Delikatessen des Volkes sind. Die Zucht von Zackenbarschen wird zudem nach Hongkong und Festlandchina exportiert. Diese auf Frische basierende kulinarische Philosophie steht jedoch auch vor der Herausforderung der Nachhaltigkeit der Meeresressourcen.'
 date: 2026-03-20
 category: 'Food'
 tags:
   [
     'Meeresfrüchte',
-    'Fischereihafen',
-    'Insularkultur',
-    'Austernomelett',
-    'Meeresfrüchtegerichte',
+    'Fischerhafen',
+    'Inselkultur',
+    'Osteromelett',
+    'Meeresfrüchte-Küche',
   ]
 subcategory: '食材與調味'
 author: 'Taiwan.md Contributors'
@@ -17,7 +17,7 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: false
 image: '/article-images/food/keelung-kanziding-fish-market-2007.webp'
-imageAlt: 'Keelung Kanziding Touristischer Fischmarkt'
+imageAlt: 'Der touristische Fischmarkt Kanziding in Keelung'
 imageCredit: 'Jay Fang / Wikimedia Commons'
 difficulty: 'beginner'
 readingTime: 8
@@ -25,10 +25,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E5%B4%81%E4%BB%94%E9%A0%82%E8%A7%80%E5%85%89%E9%AD%9A%E5%B8%82_-_panoramio.jpg'
 translatedFrom: 'Food/台灣海鮮文化.md'
-sourceCommitSha: 'b93c68757e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:259c74ed7072711c'
 sourceBodyHash: 'sha256:cd4714a5226da35e'
-translatedAt: '2026-11-23T08:46:49+08:00'
+translatedAt: '2026-12-18T21:33:23.420565+00:00'
 ---
 
 # Taiwans Meeresfrüchtekultur

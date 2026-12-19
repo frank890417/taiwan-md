@@ -1,6 +1,6 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-17T22:06:35Z",
+  "timestamp": "2026-12-18T22:07:09Z",
   "total": 1455,
   "flagged": 906,
   "files": [
@@ -1830,11 +1830,6 @@
       "reasons": "空洞詞6個; 未人工審核; 塑膠句1個; 英式短句開場4處"
     },
     {
-      "file": "people/張俊宏.md",
-      "score": 4,
-      "reasons": "空洞詞5個; 未人工審核; 塑膠句3個"
-    },
-    {
       "file": "people/吳寶春.md",
       "score": 5,
       "reasons": "未人工審核; 塑膠句1個; 破折號7個; 分號5個; 稀薄段落×1"
@@ -2668,6 +2663,11 @@
       "file": "people/Ray.md",
       "score": 6,
       "reasons": "年份2個; 未人工審核; 後段清單堆砌50%; 稀薄段落×1"
+    },
+    {
+      "file": "people/林洋港.md",
+      "score": 5,
+      "reasons": "未人工審核; 塑膠句2個; 分號4個; 英式短句開場3處; 稀薄段落×1"
     },
     {
       "file": "people/諸葛四郎.md",

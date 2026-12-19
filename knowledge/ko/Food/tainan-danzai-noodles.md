@@ -1,27 +1,35 @@
 ---
-title: '단자면: 한 시즌의 생계를 위해 끓여진 국수가 어떻게 타이난의 일상이 되었는가'
-description: '1895년, 훙위투우(洪芋頭)는 어업의 비수기를 견디기 위해 생계를 지팡이에 메었습니다. 100여 년이 지난 지금, 단자면은 여전히 작은 그릇의 알칼리 면, 새우 국물, 그리고 육소(肉燥)를 통해 타이난 항구, 이민, 그리고 노점상들의 생활 리듬을 보존하고 있습니다.'
+title: '단자면: 비수기를 나기 위한 국수 한 그릇이 어떻게 타이난의 일상이 되었나'
+description: "1895년 홍우두(洪芋頭)가 어획 비수기에 국수 광주리를 짊어지고 수선궁 앞에 노점을 차렸습니다. '도소월(度小月)'이라는 이름은 바로 이 비수기를 잘 버텨내자는 의미에서 유래되었습니다. 1969년 롄징추(連景初)는 《타이난 문화》의 〈단자면 사화〉를 통해 '전해지는 바에 따르면'이라며 이 기원을 기록했습니다. 유면(油麵), 고기 볶음(肉燥), 새우 육수와 고수를 조합한 이 작은 국수는 본래 항구와 사찰 앞마당 근처의 생계 수단이었습니다. 타이난시 정부의 2026년 보도자료에 따르면, 한 싱가포르 크리에이터가 소공원 단자면 가게에서 30그릇 먹기에 도전하기도 했습니다. 이 가게는 이미 70년 이상의 역사를 가지고 있습니다."
 date: 2026-08-18
 category: 'Food'
 tags:
-  ['음식', '단자면', '타이난', '간식(小吃)', '이민 음식', '육소', '새우 국물']
+  [
+    '음식',
+    '단자면',
+    '타이난',
+    '간식',
+    '이주민 음식 문화',
+    '고기 볶음',
+    '새우 육수',
+  ]
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: '타이난 두샤오웨(度小月)의 단자면 한 그릇'
+imageAlt: '타이난 도소월 단자면의 국수 한 그릇'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-09T22:08:55+08:00'
+translatedAt: '2026-12-18T18:52:59.608804+00:00'
 ---
 
 # 단자면: 한 시즌의 생계를 위해 끓여진 국수가 어떻게 타이난의 일상이 되었는가

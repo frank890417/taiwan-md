@@ -1,6 +1,6 @@
 ---
-title: 'Taiwanischer Hotpot: Die Geschmacksevolution einer Insel, ein Topf voller Seele'
-description: 'Vom Symbol der Zivilisation in der Kolonialzeit zum heutigen Nationalgericht: Taiwans Hotpot ist nicht nur ein Wandel des Geschmacks, sondern auch ein Mikrokosmos gesellschaftlichen Wandels und ethnischer Verschmelzung.'
+title: 'Taiwanesischer Hotpot: Die Evolutionsgeschichte der Insel-Gaumen, die in einem Topf die Seele einfangen'
+description: 'Ein Topf, der die Seele einfängt – ein nationales kulinarisches Erbe mit einem Jahresumsatz von mehreren Milliarden. 1926 begann Yu Shui-sheng in Gangshan, Lammfleisch mit einer Tragestange zu verkaufen und eröffnete eines der ältesten noch bestehenden taiwanesischen Hotpot-Restaurants, das Da-Xin-Lammfleisch-Hotpot. Während der japanischen Kolonialzeit wurde „Chu-Shao“ (ein Grillgericht) zum Trend und galt als „zivilisiertes Essen“. Nach 1949 brachten Einwanderer aus verschiedenen Provinzen Sichuan-Hotpot (mala) und „Da-Bian-Lu“ (kantonesischer Hotpot) mit; die Teochew-Satay-Sauce wurde durch „erneute Lokalisierung“ zur Seele der Dipsauce. 1979 eröffnete Chiang Lu-ning, der ehemalige Hofkoch von Chiang Kai-shek, Taiwans erstes Mala-Hotpot-Restaurant „Ning Ji“. 1981 läutete Tenjoy Mini-Hotpot die Ära des Einzel-Hotpots ein. Die Entwicklung des Hotpots ist ein Spiegelbild des gesellschaftlichen Wandels und der ethnischen Verschmelzung auf der Insel.'
 date: 2026-04-18
 category: 'Food'
 tags: ['Hotpot', 'Taiwanesische Küche', 'Satay-Sauce', 'Esskultur']
@@ -13,10 +13,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Food/台灣火鍋.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:94b3cc7ad435a8c7'
 sourceBodyHash: 'sha256:e301e6416dd3bfb4'
-translatedAt: '2026-11-06T08:28:35.409257+00:00'
+translatedAt: '2026-12-18T21:32:53.476208+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Taiwans Hotpot-Markt erzielt ein jährliches Marktvolumen von mehreren zehn Milliarden NT-Dollar und ist nicht nur ein winterliches Wohlfühlgericht der ganzen Nation, sondern eine Esskultur, die zu jeder Jahreszeit passt. Von der „Sukiyaki"-Küche (鋤燒) der japanischen Kolonialzeit über die vielfältigen Eintopfgerichte, welche die Nachkriegseinwanderer aus den verschiedenen chinesischen Provinzen mitbrachten, bis hin zu den heutigen individuellen Mini-Hotpots und Premium-Töpfen: Die Evolutionsgeschichte des taiwanischen Hotpots spiegelt den gesellschaftlichen Wandel und die ethnische Verschmelzung dieser Insel wider und köchelt am Ende zu einem einzigartigen „taiwanischen Geschmack" (台味) zusammen.

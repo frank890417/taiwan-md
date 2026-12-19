@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan VR in zehn Jahren: Von Wang Xuehongs Proklamation des Jahres eins bis zum Verkauf des Teams an Google'
-description: 'Im Jahr 2016 stellte HTC Vive in Barcelona vor, und Wang Xuehong nannte dies das VR-Jahr. Neun Jahre später verkaufte HTC das XR-Team für 250 Millionen US-Dollar an Google. Was dazwischen geschah, war ein kollektives Wetten und eine kollektive Abkühlung einer ganzen Insel.'
+title: 'Zehn Jahre VR in Taiwan: Vom Startjahr nach Wang Xuehongs Proklamation bis zum Verkauf des Teams an Google'
+description: 'Die Geschichte des Aufstiegs und Falls der VR-Branche in Taiwan, von dem Moment, als Wang Xuehong das erste Jahr ausrief, bis hin zur vollständigen Entwicklung mit dem Verkauf des Teams an Google. Im Jahr 2016 stellte HTC in Barcelona die Vive vor; im selben Jahr entstanden das erste VR-Internetcafé, der VIVELAND-Park und der TAVAR-Verband. Neun Jahre später, im Januar 2025, verkaufte HTC sein XR-Forschungsteam für 250 Millionen US-Dollar an Google, während der Marktanteil von 35 % auf unter 2 % sank. Trotz des Scheiterns der Hardware hat die Kunst überlebt – Huang Xin-jian und Chen Hsin-yi gewannen zweimal den Preis für die beste VR-Erfahrung in Venedig, und das Kaohsiung VR FILM LAB wurde zur widerstandsfähigsten Lebensader. Es ist die Geschichte einer ganzen Insel, die auf das „nächste große Ding“ setzte und dabei an Temperatur verlor.'
 date: 2026-04-23
 category: 'Technology'
 tags:
@@ -22,250 +22,252 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣VR元宇宙興衰史.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:59f706d4d55d0ff9'
 sourceBodyHash: 'sha256:e56340a36684b82b'
-translatedAt: '2026-09-25T08:38:16.632760+00:00'
+translatedAt: '2026-12-18T20:08:01.097239+00:00'
 ---
 
-Im Jahr 2016 stellte HTC auf der MWC in Barcelona die Konsumenten-Vive vor, und Wang Xuehong verkündete das „VR-Jahr“. Im selben Jahr entstanden in Taiwan der erste VR/AR-Industrieverband, das erste VR-Internetcafé und der erste VR-Park. Neun Jahre später, im Januar 2025, verkaufte HTC sein XR-Forschungsteam für 250 Millionen US-Dollar an Google. Während dieser Zeit gewannen taiwanesische Künstler zweimal den Preis für die beste VR-Erfahrung auf der Biennale Venedig, doch der Marktanteil von VR-Hardware in Taiwan sank von dreinhalb Prozent auf unter zwei Prozent. Dieser Artikel verfolgt das Wetten, die Expansion und die Abkühlung einer Insel hinsichtlich des „nächsten großen Dinges“.
+Im Jahr 2016 präsentierte HTC auf der MWC in Barcelona die Consumer-Version von Vive, woraufhin Wang Xuehong das „Jahr des VR“ ausrief. Im selben Jahr entstanden in Taiwan der erste Branchenverband für VR/AR, das erste VR-Internetcafé und der erste VR-Freizeitpark. Neun Jahre später, im Januar 2025, verkaufte HTC sein XR-Forschungsteam für 250 Millionen US-Dollar an Google. In diesem Zeitraum gewannen taiwanesische Künstler zweimal den Preis für die beste VR-Erfahrung bei den Filmfestspielen von Venedig, doch der Marktanteil Taiwans an VR-Hardware sank von 35 % auf weniger als 2 %. Dieser Artikel verfolgt die Wette, das Aufblähen und das Abkühlen einer Insel gegenüber dem „nächsten großen Ding“.
 
-## Der große Wurf in Barcelona
+## Das große Wagnis in Barcelona
 
-Am 18. Dezember 2015 fand die HTC VIVE UNBOUND Entwicklerkonferenz statt. Der Vorsitzende von HTC, Wang Xuehong, trat auf, während ein riesiger Bildschirm hinter ihr eine schwarze Headset-Anzeige zeigte. Sie sagte: „Das Jahr 2016 wird das VR-Jahr sein.“ Zwei Monate später wurde Vive offiziell auf der MWC in Barcelona vorgestellt.[^1]
+Am 18. Dezember 2015 fand der HTC VIVE UNBOUND Developer Summit statt. HTC-Vorsitzende Wang Xuehong betrat die Bühne, hinter ihr auf der Leinwand eine riesige Projektion eines schwarzen Headsets. Sie erklärte: „2016 wird das Jahr der VR sein.“ Zwei Monate später wurde Vive auf der MWC in Barcelona offiziell vorgestellt. [^1]
 
-Damals brauchte HTC einen großen Wurf. Das Mobilgeräteimperium, dessen Aktienkurse vor fünf Jahren über tausend gestiegen waren, war zusammengebrochen; der Jahresumsatz 2015 lag unter einem Drittel des Höchststandes. Wang Xuehong setzte die Würfel auf das Vive-Headset, das in Zusammenarbeit mit dem Spieleunternehmen Valve entwickelt wurde. Die Logik war klar: HTC nutzte die Hardwarefertigung und verband sie mit der SteamVR-Softwareplattform von Valve, ähnlich wie bei der Kooperation mit Google Android in jener Zeit.[^2]
+Zu diesem Zeitpunkt brauchte HTC ein großes Wagnis. Das Smartphone-Imperium, dessen Aktienkurs fünf Jahre zuvor noch die 1.000er-Marke durchbrochen hatte, war bereits kollabiert; der Gesamtumsatz des Jahres 2015 lag bei weniger als einem Drittel des Höchststandes. Wang Xuehong setzte alles auf das Vive-Headset, das in Zusammenarbeit mit dem Spieleunternehmen Valve entwickelt worden war. Die Logik dahinter war klar: die Softwareplattform SteamVR von Valve mit der Hardware-Fertigung von HTC zu kombinieren, um das Kooperationsmodell mit Google Android nachzuahmen. [^2]
 
-Im April 2016 wurde die Konsumentenversion von HTC Vive offiziell ausgeliefert, zum Preis von 799 US-Dollar. Zwei Handcontroller und zwei Lighthouse-Basisstationen wurden als Zubehör beigefügt, was eine räumliche Ortung auf Millimeterebene im Raum ermöglichte. Im selben Jahr kamen auch Oculus Rift und PlayStation VR auf den Markt. Die drei starteten gleichzeitig, aber die „Raumskalige“ Nachverfolgungstechnologie von Vive war damals einzigartig auf dem Markt.[^3]
+Im April 2016 wurde die Consumer-Version von HTC Vive offiziell ausgeliefert, zum Preis von 799 US-Dollar. Im Lieferumfang enthalten waren zwei Handcontroller und zwei Lighthouse-Basisstationen, die eine millimetergenaue räumliche Positionierung im Raum ermöglichten. Im selben Jahr kamen auch Oculus Rift und PlayStation VR auf den Markt. Alle drei starteten gleichzeitig, doch die „Room-Scale“-Tracking-Technologie von Vive war zu jener Zeit marktführend. [^3]
 
-Wang Xuehong gab im Oktober bekannt, dass der Absatz von Vive „weit über 140.000 Stück“ lag. TrendForce schätzte weltweit 2,91 Millionen VR-Geräteauslieferungen für 2016 ein, wobei Vive etwa 420.000 davon erreichte.[^4] Die Zahlen waren nicht spektakulär, aber die Vorstellungskraft der ganzen Insel war entfacht worden.
+Im Oktober enthüllte Wang Xuehong, dass die Verkaufszahlen von Vive „weit über 140.000 Einheiten“ lagen. TrendForce schätzte die weltweiten VR-Auslieferungen für das Jahr 2016 auf 2,91 Millionen Geräte, wovon Vive etwa 420.000 Einheiten auf sich vereinte. [^4] Die Zahlen waren nicht gerade spektakulär, aber die Vorstellungskraft der gesamten Insel war bereits entfacht worden.
 
 ## 2016: Der VR-Goldrausch auf einer Insel
 
-Die Geschwindigkeit des Aufkeimens des VR-Ökosystems in Taiwan in diesem Jahr ist rückblickend fast unglaublich.
+Rückblickend betrachtet war die Geschwindigkeit, mit der das VR-Ökosystem in Taiwan in jenem Jahr entstand, fast schon surreal.
 
-Im März gründeten eine Gruppe enthusiastischer Unternehmer in Taipeh den **TAVAR** (Taiwan Virtual and Augmented Reality Industry Association), den ersten VR/AR-Industrieverband Taiwans, der Ende des Jahres einen Branchenbericht veröffentlichte.[^5] Gleichzeitig wurde „Geek's Nest“, gesponsert von Asus, Acer, MSI und Gigabyte, zur ersten Entwicklerunterstützungsbasis für VR/AR in Taiwan, mit technischer Zusammenarbeit von Unity und NVIDIA.
+Im März gründete eine Gruppe enthusiastischer Unternehmer in Taipeh den **TAVAR** (Taiwan Virtual and Augmented Reality Industry Association), den ersten Branchenverband für VR/AR in Taiwan, der bereits Ende des Jahres ein Whitepaper zur Branche veröffentlichte. [^5] Zur gleichen Zeit wurde „Geek-Wo“ – gemeinsam gesponsert von ASUS, Acer, MSI und Gigabyte – zur ersten Unterstützungsbasis für VR/AR-Entwickler in Taiwan, wobei Unity und NVIDIA als Technologiepartner fungierten.
 
-Im April startete HTC die Asia Pacific Virtual Reality Alliance (APVRA) und den Vive X Accelerator, unterstützt durch einen globalen VR-Investitionsfonds im Wert von über 100 Millionen US-Dollar. Im Juni bildeten weitere 28 internationale Venture-Capital-Firmen die Virtual Reality Venture Capital Association (VRVCA), die angeblich „zehn Milliarden Dollar in VR-Inhalte“ investierte.[^6]
+Im April rief HTC die Asia Pacific Virtual Reality Alliance (APVRA) und den Vive X Accelerator ins Leben, unterstützt durch einen globalen VR-Investmentfonds von über 100 Millionen US-Dollar. Im Juni schloss sich zudem ein Konsortium aus 28 internationalen Risikokapitalgebern zur Virtual Reality Venture Capital Alliance (VRVCA) zusammen, mit dem Ziel, „Milliardenbeträge in VR-Inhalte zu investieren“. [^6]
 
-Auch offline gab es Explosionen. „Ganjue Vision“ in Zhongli wurde das erste VR-Internetcafé Taiwans mit 80 Pingen und neun Erlebnisbereichen, in Zusammenarbeit mit Asus. HTC eröffnete in San Tsang in Taipeh den 100 Pinge großen Virtual Reality Park VIVELAND. World Jumbo in Jianhu installierte die erste VR-Achterbahn Asiens, und Lifecamp modifizierte den freien Fall mit VR.[^7]
+Auch im Offline-Bereich gab es einen regelrechten Boom. „Gage Vision“ in Zhongli wurde zum ersten VR-Internetcafé Taiwans mit 80 Ping (ca. 265 m²) Fläche und neun Erlebnisräumen in Zusammenarbeit mit ASUS. HTC selbst eröffnete im Syntrend in Taipeh den 100 Ping (ca. 330 m²) großen VIVELAND Virtual Reality Park. Der Erlebnispark Formosan Funland installierte die erste VR-Achterbahn Asiens, und auch Leofoo Village nutzte VR, um das Freefall-Tower-Fahrgeschäft zu transformieren. [^7]
 
-Im Oktober nutzte der Golden Bell Awards zum ersten Mal eine 360-Grad-Panoramaübertragung. Bereits im Februar hatte PTT ein VR-Forum eingerichtet, wobei die Nutzer schon früher als die Industrie ernsthaft über Kopfhörerkäufe und Entwicklungserfahrungen diskutierten. Im Informationsmonat Dezember veröffentlichte TAVAR das Themenmuseum „Virtual Dojo“, bei dem Präsidentin Tsai Ing-wen eine Papp-VR-Brille erprobte.
+Im Oktober wurde bei den Golden Bell Awards erstmals ein 360-Grad-Panorama-Livestream eingesetzt. Bereits im Februar hatte das PTT-Forum ein eigenes VR-Board ins Leben gerufen, wo die Nutzer – noch vor der eigentlichen Industrie – ernsthaft über die Auswahl von Headsets und Entwicklungserfahrungen diskutierten. Während der Computer Show im Dezember präsentierte TAVAR eine Themenhalle unter dem Titel „Virtueller Dojo“, bei der Präsidentin Tsai Ing-wen eine VR-Brille aus Karton aufsetzte, um das Erlebnis zu testen.
 
-> **📝 Kuratorennotiz**
-> Die VR-Szene in Taiwan im Jahr 2016 hatte eine besondere Atmosphäre: Alle glaubten, am richtigen historischen Standpunkt zu stehen. HTC hatte die Hardware, Taiwan verfügte über die Zulieferkette, die Regierung bot Subventionen und die jungen Leute hatten Leidenschaft. Was fehlte, war eine Frage, die niemand wagte zu stellen – wollen Konsumenten wirklich ein Kilogramm schweres Gerät an ihr Gesicht binden?
+> **📝 Notizen des Kurators**
+> In der taiwanischen VR-Szene des Jahres 2016 herrschte eine ganz besondere Atmosphäre: Jeder glaubte fest daran, auf der richtigen Seite der Geschichte zu stehen. HTC lieferte die Hardware, Taiwan verfügte über die Lieferketten für die Fertigung, die Regierung bot Subventionen und die Jugend war voller Leidenschaft. Das Einzige, was fehlte, war eine Frage, die sich niemand zu stellen traute: Wollen die Konsumenten wirklich ein Kilo schweres Gerät am Kopf befestigen?
+
+## Der Höhepunkt des goldenen Zeitalters: Regierungs-Wetten und künstlerische Durchbrüche
+
+Zwischen 2017 und 2018 erhöhte die Regierung ihre Einsätze.
+
+Im Rahmen des „Forward-looking Infrastructure Development and Regional Revitalization“-Programms des Exekutiviums wurden NT$1 Milliarde bereitgestellt, um in Kaohsiung eine „Basis für haptische Technologie“ (Immersive Technology Base) zu schaffen. Das Kulturministerium startete das „Projekt zur Produktion von Inhalten für neue Medien über verschiedene Plattformen hinweg“, um die Erstellung von Film- und Videoinhalten mittels VR/AR zu fördern. Zudem veranstalteten das Büro zur Förderung der digitalen Content-Industrie des Wirtschaftsministeriums und der TAVAR-Verband gemeinsam einen VR-Hackathon. [^8] Von der Zentralregierung bis hin zur lokalen Ebene wurden die zwei Buchstaben „VR“ zum magischen Zauberspruch für die Budgetgenehmigung.
+
+Doch was Taiwan international wirklich unvergesslich machte, war die Kunst.
+
+Im Jahr 2017 wurde bei den Filmfestspielen von Venedig erstmals eine VR-Wettbewerbskategorie eingeführt. Das Werk 《The Room in the Sand》, eine Zusammenarbeit zwischen dem New-Media-Künstler Huang Hsin-chien und der US-amerikanischen Musikerin Laurie Anderson, gewann den Preis für die beste VR-Erfahrung. Das Werk besteht aus acht Räumen, in denen die Zuschauer durch ein Labyrinth aus Schiefertafeln schweben, das die Erinnerung symbolisiert. [^9] Zum ersten Mal tauchte der Name Taiwans in der internationalen höchsten Tempel der VR-Kunst auf.
+
+Im Jahr 2018 nahm das **VR-Haptik-Theater** im Pier-2 Art Center in Kaohsiung den offiziellen Betrieb auf und wurde als das weltweit einzige stereoskopische 8K-VR-Theater beworben. Dahinter stand das Förderprogramm **VR FILM LAB** des Kaohsiung Film Archive, das seit 2017 in originäre taiwanische VR-Filme investierte. Dieses Programm entwickelte sich später zur widerstandsfähigsten Lebensader für taiwanische VR-Inhalte. [^10]
+
+Im selben Jahr präsentierte HTC auf der CES den VIVE Pro und fegte mit 24 Auszeichnungen über die Bühne. Rein buchhalterisch gesehen befand sich alles im Aufstieg.
+
+Doch die Markttemperatur und der Lärm der Messen sind zwei verschiedene Dinge.
 
 ---
 
-## Höhepunkt der Goldene Ära: Staatliche Investitionen und künstlerischer Durchbruch
+## Dämpfer: Die Konsumenten kaufen nicht mit
 
-Zwischen 2017 und 2018 intensivierte die staatliche Förderung.
+Im Jahr 2019 belief sich der Jahresumsatz von HTC auf 10,015 Milliarden NT$, was einem drastischen Rückgang von 84 % gegenüber dem Jahr 2017 entspricht. [^11] VR war nicht der einzige Grund; die Hauptursache war der anhaltende Umsatzverlust im Smartphone-Geschäft, aber auch VR erwies sich nicht als Rettungsanker.
 
-Der Vorwärts-Infrastrukturplan des Executive Yuan stellte 1 Milliarde Dollar für den Bau eines „Immersiven Technologiezentrums“ in Kaohsiung bereit. Das Ministerium für Kultur startete das „Cross-Plattform-Content-Produktionsprojekt für neue Medien“, um die Erstellung von Videoinhalten mittels VR/AR zu fördern. Die Abteilung für digitale Inhalte des Wirtschaftsministeriums und TAVAR organisierten einen VR-Hackathon. [^8] Von der Zentralregierung bis zur lokalen Ebene wurde das Kürzel „VR“ zum magischen Passwort für die Budgetfreigabe.
+Wo liegt das Problem? Laut IDC-Statistiken beliefen sich die weltweiten Auslieferungen von VR/AR-Geräten im Jahr 2019 auf lediglich 7,6 Millionen Einheiten. Im Vergleich zu den jährlich über einer Milliarde ausgelieferten Smartphones weltweit ist der VR-Markt noch ein Baby-Markt. [^12] Die Vive kostet 799 US-Dollar, benötigt einen High-End-PC und erfordert für die Installation der Basisstationen eine ganze freie Zimmerfläche. Als teures Spielzeug für Core-Gamer ist es noch weit davon entfernt, ein Massenkonsumgut zu sein.
 
-Doch was Taiwan international wirklich bekannt machte, war die Kunst.
+Auch in Taiwan findet unter den VR-Erlebniszentren ein Umbruch statt. Die VR-Internetcafés und Erlebnisräume, die 2016 eröffnet wurden, waren bis 2019 bereits deutlich seltener geworden. Konsumenten empfanden das Erlebnis einmal als neuartig, aber nur wenige kehrten für einen zweiten Besuch zurück. VIVELAND zog vom Syntrend in Taipeh zum Zhanqi-Lager in Kaohsiung um, verkleinerte dabei seine Größe und wandelte sich von der „VR-Trendfront“ zu einer „Attraktion für Familien und Touristen“.
 
-Im Jahr 2017 führte das Filmfestival von Venedig erstmals eine VR-Wettbewerbskategorie ein. Das Werk 《Raum des Sandes》, eine Zusammenarbeit der Medienkünstlerin Huang Xinjian und der amerikanischen Musikerin Laurie Anderson, gewann den Preis für das beste VR-Erlebnis. Das Werk besteht aus acht Räumen, in denen der Betrachter durch einen Kreidemonsterwald schwebt, der die Erinnerung symbolisiert. [^9] Der Name Taiwan tauchte zum ersten Mal im internationalen Spitzensegment der VR-Kunst auf.
+> **💡 Wussten Sie schon?**
+> Sony PS VR hatte bis 2019 bereits kumuliert 5 Millionen Einheiten verkauft, was vor allem auf den riesigen Spielekatalog von PlayStation zurückzuführen ist. HTC verfügt nicht über einen solchen Content-Burggraben; eine Killer-App für die Vive ist bisher ausgeblieben.
 
-Im Jahr 2018 nahm das **VR-Erlebnistheater** des Pier-Art-Distrikts in Kaohsiung offiziell Betrieb auf und gab sich als einziges stereoskopisches 8K-VR-Theater der Welt aus. Dahinter stand das Förderprogramm **VR FILM LAB** des Kaohsiung Film Center, das ab 2017 in taiwanesische Original-VR-Filme investierte. Dieses Programm wurde zur widerstandsfähigsten Lebensader für VR-Inhalte in Taiwan. [^10]
-
-Im selben Jahr präsentierte HTC auf der CES die VIVE Pro und gewann 24 große Preise. Auf dem Papier stieg alles an.
-
-Doch die Markttemperatur ist eine andere Sache als der Rummel auf den Messen.
-
-## Kalte Dusche: Konsumenten kaufen nicht ein
-
-Im Jahr 2019 belief sich der Jahresumsatz von HTC auf 10,015 Milliarden NTD, was einem Einbruch von 84 % gegenüber 2017 entsprach.[^11] VR war nicht der einzige Grund; die anhaltenden Verluste im Mobilgeschäft waren das Hauptproblem, aber auch bei VR gab es keine Rettungsleine.
-
-Wo lag das Problem? IDC statistierte, dass der globale Versand von VR/AR-Geräten 2019 nur bei 7,6 Millionen Stück lag. Im Vergleich zu den jährlich über einer Milliarde verkauften Smartphones war VR immer noch ein Kindermarkt.[^12] Die Vive kostete 799 US-Dollar und erforderte einen High-End-PC sowie einen ganzen Raum für die Installation der Basisstationen. Dieses teure Spielzeug für Hardcore-Gamer war weit von einem Massenkonsumgut entfernt.
-
-Auch die VR-Erlebnisgeschäfte in Taiwan waren im Wandel begriffen. Die VR-Internetcafés und Erlebnisräume, die 2016 eröffnet worden waren, waren bis 2019 deutlich zurückgegangen. Konsumenten fanden das erste Erlebnis zwar spannend, aber nur wenige kauften ein zweites Mal nach. VIVELAND zog von Taipei Xindao nach Kaohsiung Zhanqi Ku und verkleinerte sein Ausmaß; seine Positionierung wandelte sich von „VR-Trendspitze“ zu einem „Familienausflugsziel“.
-
-> **💡 Wussten Sie?**
-> Sony PS VR hatte 2019 kumulativ 5 Millionen Einheiten verkauft, dank des riesigen Spieleinhaltskatalogs von PlayStation. HTC besaß diesen Inhaltsgraben nicht; die Killer-App für Vive tauchte nie auf.
-
-## Das Paralleluniversum des ehemaligen HTC-Geschäftsführers
+## Das Paralleluniversum des ehemaligen HTC-CEOs
 
 Im Jahr 2017 verließ eine Person HTC.
 
-Zhou Yongming, die technische Seele der Ära von PDA bis zum Smartphone bei HTC und ehemaliger Geschäftsführer, gründete **XRSPACE**. Sein Ehrgeiz war größer als der von HTC – sein Ziel ging über Hardware hinaus: Er wollte eine „soziale VR-Plattform“ bauen, ein taiwanesisches Pendant zu 《Einsteigerprofi》[^13].
+Chou Yung-ming, die technologische Schlüsselfigur und ehemalige CEO von HTC während der Ära vom PDA zum Smartphone, gründete **XRSPACE**. Seine Ambitionen waren größer als die von HTC – sein Ziel war es, über Hardware hinauszugehen und eine „soziale VR-Plattform“ zu schaffen; er wollte ein taiwanesisches Äquivalent zu „Ready Player One“ aufbauen. [^13]
 
-Im Mai 2020 veröffentlichte XRSPACE die All-in-One-Geräte MOVA und die virtuelle Sozialplattform MANOVA. Im Juli ging er mit Chunghwa Telecom zusammen und bot VR-Headsets für 1.990 Yuan an, basierend auf einer 5G-Lösung. Zhou Yongming sagte: „In Zukunft werden 70 Prozent der Erfahrungen in XR stattfinden, nur noch 30 Prozent im Smartphone.“[^14]
+Im Mai 2020 veröffentlichte XRSPACE das MOVA All-in-One-Gerät sowie die virtuelle soziale Plattform MANOVA. Im Juli kooperierte das Unternehmen mit Chunghwa Telecom, um im Rahmen eines 5G-Pakets ein VR-Headset für nur NT$1.990 anzubieten. Chou Yung-ming sagte: „In Zukunft werden 70 % der Erlebnisse in XR stattfinden, das Smartphone wird nur noch 30 % ausmachen.“ [^14]
 
-Im Februar 2022 kündigte Foxconn eine Investition in XRSPACE an, zunächst 15 Millionen US-Dollar, mit einem Gesamtvolumen von bis zu 100 Millionen US-Dollar.[^15] Im November desselben Jahres baute XRSPACE auf der GOXR-Plattform einen virtuellen Beigang-Pagoda-Tempel (Bei Gang Chaotian Gong), der angeblich über 30.000 unabhängige Besucher hatte.
+Im Februar 2022 gab Hon Hai bekannt, in XRSPACE zu investieren – in einer ersten Phase mit 15 Millionen US-Dollar, wobei die Gesamtsumme bis zu 100 Millionen US-Dollar erreichen kann. [^15] Im November desselben Jahres errichtete XRSPACE auf der GOXR-Plattform einen virtuellen Beigang Chaotian-Tempel, der angeblich über 30.000 unabhängige Besucher verzeichnete.
 
-Doch das Kernproblem des „VR-Socialings“ wurde nie gelöst: Es ist schwer, gewöhnliche Menschen davon zu überzeugen, täglich einen Helm aufzusetzen und mit virtuellen Puppen zu chatten. Metas Horizon Worlds verfügt über die größte globale VR-Nutzerbasis, aber nach drei Monaten Online-Präsenz hatte es nur 300.000 aktive Nutzer.[^16] Die Nutzerzahlen von XRSPACE wurden nie veröffentlicht, und spätere Nachrichten wurden immer seltener.
+Doch das Kernproblem des „VR-Sozialens“ wurde nie gelöst: Es ist schwierig, Durchschnittsbürger davon zu überzeugen, täglich ein Headset aufzusetzen, um mit virtuellen Avataren zu chatten. Selbst Meta mit Horizon Worlds, das über die weltweit größte VR-Nutzerbasis verfügt, erreichte nach drei Monaten Laufzeit lediglich 300.000 monatlich aktive Nutzer. [^16] Die Nutzerzahlen von XRSPACE wurden nie öffentlich bekannt gegeben, und in der Folge gab es immer weniger Nachrichten über das Unternehmen.
 
-## 2021: Der Moment der größten Blase
+## 2021: Der Moment, in dem die Blase ihr Maximum erreichte
 
-Am 28. Oktober 2021 benannte Zuckerberg Facebook in **Meta** um und verkündete eine volle Wette auf das Metaverse. Das Adrenalin der globalen Technologiebranche schoss sofort in die Höhe.[^17]
+Am 28. Oktober 2021 änderte Zuckerberg den Namen von Facebook in **Meta** und kündigte an, alles auf das Metaverse zu setzen. Das Adrenalin in der weltweiten Technologiebranche schoss augenblicklich in die Höhe. [^17]
 
-HTC folgte prompt. Auf der MWC im Jahr 2022 stellte Wang Xuehong die Metaverse-Plattform **VIVERSE** vor, die VR, AR, KI, Blockchain und 5G in einer einzigen offenen Umgebung integrieren sollte.[^18] Im selben Sommer veröffentlichte HTC das Smartphone Desire 22 Pro mit dem Slogan „Ein Zugang zum Metaverse“, ausgestattet mit VIVERSE-Apps und NFT-Blindboxen.
+HTC zog sofort nach. Auf der MWC 2022 stellte Wang Xuehong die Metaverse-Plattform **VIVERSE** vor, die VR, AR, KI, Blockchain und 5G in einer einzigen offenen Umgebung integrieren sollte. [^18] Im Sommer desselben Jahres wurde das Smartphone HTC Desire 22 Pro auf den Markt gebracht, das als „Einstiegstor zum Metaverse“ beworben wurde und VIVERSE-Anwendungen sowie NFT-Blindboxen integriert hatte.
 
-Die VR-Szene in Taiwan kochte erneut über. „Metaverse“ wurde zum am häufigsten verwendeten Schlagwort der Technologie-Medien im Jahr 2022. Ein Pitch Deck eines Start-ups, das Metaverse enthielt, konnte bereits ein Treffen sichern.
+In der taiwanesischen VR-Szene brodelte es erneut. „Metaverse“ wurde zum am häufigsten verwendeten Begriff in den Technologiemedien des Jahres 2022. Pitch Decks von Startups konnten allein durch die Erwähnung des Metaverse Meetings erhalten.
 
-Doch wenn man die Zahlen genauer betrachtet, dreht sich die Geschichte um.
+Doch bei genauerer Betrachtung der Zahlen begann sich die Geschichte bereits zu wenden.
 
-## Zusammenbruch
+---
 
-Im November 2022 entließ Meta 11.000 Mitarbeiter. Reality Labs (Metaverse-Abteilung) verzeichnete im ganzen Jahr Verluste in Höhe von 13,7 Milliarden US-Dollar.[^19]
+## Der Zusammenbruch
 
-Im Januar 2023 wurde die XR-Sparte von Tencent, die erst sechs Monate alt war, angeblich vollständig eingestellt. Im Februar wurde der Teamabbau offiziell bestätigt. Eine globale Welle von Entlassungen im Bereich XR setzte ein.
+Im November 2022 entließ Meta 11.000 Mitarbeiter. Reality Labs (die Metaverse-Sparte) verzeichnete im gesamten Jahr einen Verlust von 13,7 Milliarden US-Dollar. [^19]
 
-| Q1 2017                                                  | Q1 2023                               |
-| :------------------------------------------------------- | :------------------------------------ |
-| HTC Vive PC VR erreichte zu Beginn über 30 % des Marktes | Gesamtmarktanteil von HTC bei VR < 2% |
+Im Januar 2023 gab es Gerüchte über eine vollständige Einstellung der XR-Abteilung von Tencent, die erst seit sechs Monaten bestand. Im Februar wurde die Auflösung des Teams offiziell bestätigt. Eine weltweite Kette von Entlassungen im XR-Sektor brach aus.
 
-Der Einbruch des Marktanteils von HTC Vive ist ein Mikrokosmos der strukturellen Wende auf dem gesamten VR-Markt. Meta eroberte den Konsummarkt mit seinem Quest 2 zum Preis von 299 US-Dollar und dominierte den globalen VR-Markt im Jahr 2023.[^20] HTC zog sich in den gewerblichen Markt zurück, doch auch die Budgets der Firmenkunden schrumpften aufgrund der wirtschaftlichen Verlangsamung.
+| 2017 Q1                                                              | 2023 Q1                            |
+| -------------------------------------------------------------------- | ---------------------------------- |
+| Der frühe Marktanteil von HTC Vive PC VR lag zeitweise bei über 30 % | HTCs gesamter VR-Marktanteil < 2 % |
 
-Die Nutzerzahlen der VIVERSE-Plattform wurden nie veröffentlicht. In den am häufigsten genutzten Metaverse-Plattformen (VRChat, Resonite, Cluster) erreichte VIVERSE nie eine Spitzenposition. Das von HTC mit großen Ressourcen geschaffene „offene Metaverse“ endete wie eine virtuelle Stadt ohne Besucher.
+Der Absturz des Marktanteils von HTC Vive ist ein Mikrokosmos für die Umkehrung der gesamten Struktur des VR-Marktes. Meta eroberte mit dem Preis von 299 US-Dollar für das Quest 2 den Konsumgütermarkt und führte 2023 den weltweiten VR-Markt an. [^20] HTC zog sich auf den Enterprise-Markt zurück, doch auch die Budgets der Firmenkunden schrumpften angesichts der wirtschaftlichen Verlangsamung.
 
-> **⚠️ Kontroverse Ansicht**
-> Einige argumentieren, dass die VR-Transformation von HTC „richtig gerichtet, aber zu früh“ sei und erst bei der Verbreitung von VR die Vorteile des Pioniergebernseins einholen werde. Eine andere Sichtweise ist jedoch brutaler: Das Problem von HTC sei tiefer, nämlich dass es zu spät erkannt habe, dass ihm das Inhaltsecosystem fehle. Hardware kann führend sein, aber ohne einen Grund, warum Menschen jeden Tag den Headset tragen wollten, bleibt die Hardware nur eine teure Maske.
+Die Nutzerzahlen der VIVERSE-Plattform wurden nie veröffentlicht. In den Rankings der am häufigsten genutzten Metaverse-Plattformen (VRChat, Resonite, Cluster) hat VIVERSE nie die vorderen Plätze erreicht. Das von HTC mit enormen Ressourcen geschaffene „offene Metaverse“ gleicht letztlich einer virtuellen Stadt, in die niemand kommt.
+
+> **⚠️ Kontroverser Standpunkt**
+> Einige sind der Meinung, dass HTCs VR-Transformation „richtig ausgerichtet, aber zu früh“ war und man darauf warten müsse, bis sich VR durchsetzt, um dann von den Frühervorteilen zu profitieren. Eine andere, grausamere Sichtweise besagt: HTCs Probleme liegen tiefer; das Unternehmen habe zu spät erkannt, dass ihm ein Inhalts-Ökosystem fehlt. Hardware mag führend sein, aber ohne einen Grund, der Menschen dazu bewegt, das Headset täglich aufzusetzen, bleibt Hardware lediglich eine teure Maske.
 
 ## Januar 2025: Verkauf an Google
 
-Am 23. Januar 2025 kündigte HTC die Unterzeichnung einer Vereinbarung mit Google an.[^21]
+Am 23. Januar 2025 gab HTC die Unterzeichnung einer Vereinbarung mit Google bekannt. [^21]
 
-Die Kernbedingungen waren: Google zahlte **250 Millionen US-Dollar** in bar, und einige Mitglieder des XR-F&E-Teams von HTC traten zu Google bei, um die Android XR Plattform zu entwickeln. HTC gewährte Google eine **nicht exklusive Lizenz** für das XR-geistige Eigentum.[^21]
+Die Kernbedingungen: Google zahlt **250 Millionen US-Dollar** in bar, während Teile des XR-Forschungsteams von HTC zu Google wechseln, um bei der Entwicklung der Android-XR-Plattform zu helfen. HTC gewährt Google eine **nicht-exklusive Lizenz** zur Nutzung seiner XR-geistigen Eigentumsrechte.
 
-Dies war nahezu eine Wiederholung der Situation aus dem Jahr 2017. Damals zahlte Google 1,1 Milliarden US-Dollar für die 2.000 Ingenieure der HTC-Handymarke.[^22] Die Geschichte wiederholte sich, allerdings zu einem Viertel des Preises, und dieses Mal wurde das letzte technische Kapital von HTC verkauft.
+Dies ist fast eine Wiederholung des Jahres 2017. Damals zahlte Google 1,1 Milliarden US-Dollar für 2.000 Ingenieure aus der Smartphone-Sparte von HTC. [^22] Die Geschichte wiederholt sich, allerdings zu einem Preis, der um drei Viertel niedriger liegt, und diesmal wird HTCs letzte technologische Trumpfkarte verkauft.
 
-HTC erklärte, dass die Marke VIVE unverändert bleibe und die Produktlinie fortgesetzt werde, aber der Markt hatte das Signal verstanden: Die Hardware-Geschichte von HTC war im Grunde beendet. Anfang 2026 belief sich der Umsatz von HTC in den letzten 12 Monaten auf etwa 93 Millionen US-Dollar, und die Marktbewertung sank auf 37 Milliarden NT$-Dollar – weniger als 4 % des Höchststandes von 2011.
+HTC erklärte, dass die Marke VIVE unverändert bleibt und die Produktlinien fortgesetzt werden, doch der Markt hat das Signal bereits verstanden: Die Geschichte von HTC im Bereich der VR-Hardware ist im Wesentlichen zu Ende. Anfang 2026 belief sich der Umsatz von HTC in den vorangegangenen 12 Monaten auf etwa 93 Millionen US-Dollar, während der Marktwert auf 37 Milliarden NT$ geschrumpft ist – weniger als 4 % des Höchststandes von 2011.
 
-## Doch eine Sache überlebte
+## Doch eines hat überlebt
 
-Das seltsamste Ende der VR-Geschichte in Taiwan ist: Die Hardware brach zusammen, aber die Kunst überlebte.
+Das paradoxeste Ende der zehnjährigen Geschichte von VR in Taiwan ist: Während die Hardware flächendeckend versagt hat, hat die Kunst überlebt.
 
-Im Jahr 2022 gewann die von Regisseurin Chen Xinyi mit 8K VR 360 Technologie gedrehte Produktion „Die Unverlassenen“ (《無法離開的人》), die das Thema der weißen Terrorherrschaft behandelt, den **Besten VR-Erlebnispreis** beim 79. Filmfestival von Venedig [^23]. Dies war der zweite Mal in Taiwan, dass ein Name bei einem der höchsten VR-Preise in Venedig genannt wurde, nachdem Huang Xinjian im Jahr 2017 erfolgreich war.
+Im Jahr 2022 gewann der Film „People Who Cannot Leave“, ein Werk über die Ära des Weißen Terrors, das von Regisseurin Chen Hsin-yi mit 8K-VR-360-Technologie gedreht wurde, den **Preis für die beste VR-Erfahrung** bei den 79. Filmfestspielen von Venedig. [^23] Dies war nach Huang Hsin-chien im Jahr 2017 das zweite Mal, dass Taiwan seinen Namen in der höchsten Auszeichnung für VR in Venedig verewigte.
 
-Das Kaohsiung VR FILM LAB produzierte bis Ende 2024 insgesamt über 35 originäre und internationale VR-Werke, die auf Festivals wie Venedig, Japan Film Awards, Southwest Asia und Cannery Screenplay Market vorgestellt wurden. Das „XR Infinite Realm“ (「XR 無限幻境」) beim Kaohsiung International Film Festival 2024 war bereits der größte XR-Wettbewerb Asiens [^24].
+Bis Ende 2024 hat das Kaohsiung VR FILM LAB insgesamt über 35 originäre und international kooperative VR-Werke produziert, die bei den Filmfestspielen von Venedig, Sundance, dem South by Southwest (SXSW) und dem Marché du Film in Cannes Auswahl fanden. Der Wettbewerb „XR Infinite Illusion“ beim Kaohsiung Film Festival 2024 hat sich bereits zum größten XR-Wettbewerb Asiens entwickelt. [^24]
 
-Die Art und Weise, wie VR in Taiwan überlebte, entsprach nicht den Erwartungen aller. Die Hardwarehersteller zogen sich zurück, die Metaverse-Plattformen kühlen ab, und die VR-Internetcafés schlossen ihre Türen. Was am Ende übrig blieb, waren diejenigen, die mit Kamera und Code Geschichten erzählten.
-
-## Hollywood sieht Taiwan
-
-Die Leistung von VR-Inhalten aus Taiwan hat die internationalen Medien der Unterhaltungsindustrie in Interesse gebracht.
-
-Bei den Wettbewerben des Filmfestivals Venedig im Jahr 2021 wurden 7 der 37 eingereichten Werke von Taiwan stammen, was einen Rekord für ein einzelnes Land oder eine Region darstellt. Die amerikanische Publikation 《Variety》 (eines der einflussreichsten Branchenmedien Hollywoods) berichtete unter dem Titel „Aufstieg des taiwanesischen Contents im VR-Segment Venedig“ und wies darauf hin, dass taiwanische Kreative in einem relativ offenen Schöpfungsumfeld agieren und mutig experimentieren. [^26]
-
-Die Berichterstattung von 《Hollywood Reporter》 (einer weiteren renommierten Publikation Hollywoods) war noch direkter: „Venedig: Die virtuelle Realitätsindustrie Taiwans erobert das Festival“. Der Bericht analysierte die Wettbewerbsvorteile der taiwanesischen VR-Inhalte: die Hardware-Fertigungsbasis, die durch die weltweit größte Halbleiterindustrie entsteht, die politische Finanzierung durch TAICCA (Taiwan International Creative Industries Council) und die künstlerische Freiheit der Schöpfer – „Dies verschafft Taiwan einen signifikanten Vorteil gegenüber der Kreativindustrie des chinesischen Festlands“. [^27]
-
-Der Podcast 《Voices of VR》 (einer der einflussreichsten VR-Industrie-Podcasts weltweit) widmete eine spezielle Folge, in der Vertreter von TAICCA und dem Kaohsiung Film Festival interviewt wurden, um die innovativen Modelle des immersiven Storytellings Taiwans zu erörtern. [^28]
-
-> **📊 Datenquelle**
-> Im Jahr 2022 errichtete TAICCA auf der Messe Venedig einen Taiwan-Stand und präsentierte 74 immersive Inhalte, Projekte, Veranstaltungsorte und Technologieunternehmen. Diese Zahl machte Taiwan zu einem der größten Länderstände auf dem immersiven Markt in Venedig.
+Die Art und Weise, wie VR in Taiwan überlebt hat, unterscheidet sich von den Erwartungen aller Beteiligten. Die Hardware-Hersteller haben sich zurückgezogen, die Metaverse-Plattformen sind abgekühlt und die VR-Internetcafés haben geschlossen. Was am Ende geblieben ist, sind jene, die mit Kameras und Code Geschichten erzählen.
 
 ---
 
-## Ein anderer Weg für HTC: Virtuelle Idole
+## Was Hollywood über Taiwan sieht
 
-HTC, dessen Hardware-Marktanteil am Tiefpunkt war, fand einen unerwarteten neuen Absatzmarkt für VR-Technologie: VTuber und virtuelle Konzerte.
+Der Erfolg taiwanesischer VR-Inhalte hat die Aufmerksamkeit internationaler Medien der Unterhaltungsindustrie auf sich gezogen.
 
-Im September 2021 brachte HTC VIVE ORIGINALS BEATDAY auf den Markt, eine der weltweit ersten holografische Musikplattform. Diese Plattform nutzte die Volumetrische Erfassung (Volumetric Capture) von verschiedenen Blickwinkeln, um Darsteller einzufangen und dem Publikum zu ermöglichen, in einen 360-Grad-holografischen Konzertraum als virtuelle Avatare einzutauchen.[^29]
+Im VR-Wettbewerbssektor der Filmfestspiele von Venedig im Jahr 2021 stammten 7 der 37 ausgewählten Werke aus Taiwan, was einen Rekord für ein einzelnes Land oder eine einzelne Region darstellte. Das US-Magazin 《Variety》 (eines der einflussreichsten Branchenmagazine Hollywoods) berichtete unter dem Titel „Aufstieg taiwanesischer Inhalte im VR-Sektor von Venedig“, dass taiwanesische Kreative von einem relativ offenen kreativen Umfeld profitierten und mutig experimentierten. [^26]
 
-Der technische Kern stammte aus den bereits starken Tracking-Systemen von VIVE: Lighthouse-Basisstationen für die Positionsbestimmung, VIVE Tracker zur Bewegungsaufnahme und Gesichtstracker konnten 38 Gesichtsformen (Lippen, Zähne, Zunge, Kinn, Wangen) in Echtzeit erfassen mit einer Bildwiederholrate von 60 Hz.[^30] Diese ursprünglich für die VR-Spieleentwicklung vorgesehenen Technologien wurden für das Motion Tracking virtueller Idole neu eingesetzt.
+Die Schlagzeile des 《Hollywood Reporter》 (einer weiteren maßgeblichen Publikation aus Hollywood) war noch direkter: „Venedig: Taiwans Virtual-Reality-Industrie erobert das Festival“. Der Bericht analysierte die Wettbewerbsvorteile taiwanesischer VR-Inhalte: die durch die weltweit größte Halbleiterindustrie geschaffene Hardware-Fertigungsgrundlage, die politische und finanzielle Unterstützung durch das Taiwan Creative Content Agency (TAICCA) sowie die künstlerische Freiheit der Urheber – „Dies verschafft Taiwan einen signifikanten Vorteil gegenüber der Kreativwirtschaft auf dem chinesischen Festland“. [^27]
 
-Im Jahr 2025 veröffentlichte VIVE ORIGINALS zusammen mit dem Studio Chunyu VTuber „Juesha Banban“, genannt der erste großformatige VTuber XR-Musikfilm. Im selben Jahr trat die virtuelle Künstlerin NANA von Warner Music Taiwan über das VIVE Mars virtuelle Produktionssystem in den Metaverse-Raum VIVERSE ein.[^31]
+Der 《Voices of VR Podcast》 (einer der weltweit einflussreichsten Podcasts der VR-Branche) widmete eine ganze Episode dem Thema und interviewte Vertreter von TAICCA und den Kaohsiung Film Festival, um die innovativen Modelle des immersiven Storytellings in Taiwan zu erörtern. [^28]
 
-Der Verkauf von Headsets war nicht mehr tragbar, aber die Tracking- und Positionsbestimmungstechnologien blieben Kernkompetenzen von HTC. Die Umstellung von „dir ermöglichen, durch einen Headset in eine virtuelle Welt einzutauchen“ hin zu „virtuelle Charaktere auf reale Bühnen zu bringen“ war ein stiller, aber präziser Wandel.
+> **📊 Datenquelle**
+> TAICCA errichtete im Jahr 2022 einen Taiwan-Pavillon auf dem Venice Immersive Market, der 74 immersive Inhalte, Projekte, Veranstaltungsorte und Technologieunternehmen präsentierte. Diese Zahl machte Taiwan zu einem der größten nationalen Ausstellungsbereiche auf dem Venice Immersive Market.
+
+## Der andere Weg von HTC: Virtuelle Idole
+
+HTC, dessen Marktanteil bei Hardware auf den Tiefpunkt gesunken ist, hat in einer unerwarteten Richtung einen neuen Ausweg für die VR-Technologie gefunden: VTuber und virtuelle Konzerte.
+
+Im September 2021 brachte HTC VIVE ORIGINALS BEATDAY auf den Markt, die weltweit erste holografische Musikplattform. Diese Plattform nutzt Volumetric-Capture-Technologie, um Performer aus verschiedenen Blickwinkeln einzufangen, sodass Zuschauer mit einem virtuellen Avatar in einen 360-Grad-Hologramm-Konzertraum eintreten können. [^29]
+
+Der technologische Kern stammt aus dem ohnehin leistungsstarken Tracking-System von VIVE: Lighthouse-Basisstationen zur Positionierung, VIVE Tracker für Motion Capture und ein Face Tracker, der in Echtzeit 38 Gesichtsmischformen (Lippen, Zähne, Zunge, Kinn, Wangen) mit einer Bildwiederholrate von 60 Hz erfassen kann. [^30] Diese Technologien, die ursprünglich für die Entwicklung von VR-Spielen konzipiert wurden, werden nun für das Motion Capture virtueller Idole neu eingesetzt.
+
+Im Jahr 2025 brachte VIVE ORIGINALS in Zusammenarbeit mit dem Chunyu VTuber Studio 《追殺闆闆》 heraus, was als der weltweit erste großflächige VTuber XR-Musikfilm beworben wird. Im selben Jahr betrat NANA, ein virtueller Künstler von Warner Music Taiwan, über das virtuelle Produktionssystem VIVE Mars den Metaverse-Raum von VIVERSE. [^31]
+
+Der Weg über den Verkauf von Headsets ist erschöpft, doch die Tracking- und Raumpositionierungstechnologien bleiben die Kernkompetenzen von HTC. Die Umstellung dieser Technologien von „lässt dich mit einem Headset in eine virtuelle Welt eintauchen“ hin zu „lässt virtuelle Charaktere auf eine reale Bühne treten“, ist eine stille, aber präzise Neuausrichtung.
 
 ## Die Landkarte in zehn Jahren
 
-Wenn man zehn Jahre zurückblickt, verlief die Kurve der taiwanesischen VR fast synchron mit der globalen, doch es gab einige Aspekte, die einzigartig für Taiwan waren.
+Blickt man zehn Jahre zurück, verlief die Kurve der VR-Entwicklung in Taiwan fast synchron mit dem globalen Trend, doch es gibt einige für Taiwan einzigartige Facetten.
 
-Taiwan war einer der wenigen Orte, an dem sowohl ein Hardware-Gigant (HTC) als auch internationale VR-Inhalte (Huang Xinjian, Chen Xinyi, VR FILM LAB) existierten. Doch Hardware und Inhalt scheinten nie wirklich zusammenzukommen. Das Ökosystem von HTC konzentrierte sich auf Spiele und Unternehmensanwendungen, während die VR-Filme und Kunstprojekte aus Kaohsiung ihre eigene Richtung einschlugen – zwei Linien, die getrennt voranschritten, mit einer Leere dazwischen.
+Taiwan ist einer der wenigen Orte, die gleichzeitig einen führenden VR-Hardwarehersteller (HTC) und internationale VR-Inhalte (Huang Hsin-chien, Chen Hsin-yi, VR FILM LAB) besitzen. Doch Hardware und Inhalte sind nie wirklich aufeinandergetroffen. Das Ökosystem von HTC konzentriert sich auf Gaming und Unternehmensanwendungen, während die VR-Filme aus Kaohsiung den Weg über Filmfestivals und die Kunstszene einschlagen; beide Linien bewegen sich getrennt voneinander vorwärts, wobei dazwischen eine Leere klafft.
 
-Innerhalb des ersten Jahres nach der Gründung entwickelte der TAVAR-Verein eine erstaunliche Menge an Grundlagenarbeit: 112 Mitglieder (69 Einzelpersonen, 43 Organisationen), das erste VR/AR-Industrie-Whitepaper Taiwans, die erste VR HackFest (150 Anmeldungen, 19 Teams) und Kooperationen mit dem koreanischen VR-Förderinstitut in Cheollado. [^33] Dies bildete das Fundament des taiwanesischen VR-Ökosystems. Später kühlt der Industrieschwerpunkt ab, und auch die Präsenz des Vereins nahm ab, aber das Fundament verschwand nicht – jedes nachfolgende VR-Projekt, das Fördermittel erhielt, baute auf diesem Fundament auf.
+Der Verband TAVAR leistete innerhalb des ersten Jahres nach seiner Gründung erstaunliche Grundlagenarbeit: 112 Mitglieder (69 Einzelpersonen, 43 Organisationen), das erste VR/AR-Branchen-Whitepaper Taiwans, das erste VR HackFest (150 Anmeldungen, 19 teilnehmende Teams), die Unterstützung von Start-up-Teams beim Eintritt in den BoostVC-Beschleuniger im Silicon Valley sowie die Zusammenarbeit mit dem VR Industry Promotion Agency der Provinz Jeolla in Südkorea. [^33] Dies bildete das Fundament für das taiwanische VR-Ökosystem. Als die Branchenbegeisterung später nachließ, ebbte auch die Präsenz des Verbandes ab, doch das Fundament verschwand nicht – jedes spätere VR-Projekt, das Fördermittel aus dem „Foresight Program“ erhielt, baute auf diesem Fundament auf.
 
-Auch die akademische Welt hinterließ Spuren. Das Labor von Ge Ju-chun (Dr. Bao, Assistenzprofessor am Department für Interaktives Design der Northern University of Technology von 2017 bis 2022, derzeit Abgeordneter), sammelte umfangreiche Forschung in den Bereichen VR-Inhaltskreation und immersives Erlebnisdesign, einschließlich des „Tag der Arbeit“ 360°-VR-Arbeitsplatzerlebnisprojekts in Zusammenarbeit mit dem Bildungsministerium, das 25 hochauflösende Panoramafilme produzierte. [^34] Nachdem die anfängliche Begeisterung aus der Industrie abgeklungen war, wurde die Forschungskraft aus dem akademischen Bereich zur stabilsten Schicht des taiwanesischen VR-Wissenssystems.
+Auch in der akademischen Welt wurden Spuren hinterlassen. Das Labor von Ko Ju-chun (Dr. Bao, Assistenzprofessor am Department of Interactive Design der NTUST von 2017 bis 2022, heute Mitglied des Legislativ-Yuans) sammelte umfangreiche Forschungsergebnisse in den Bereichen VR-Content-Erstellung und immersives Erlebniskonzept. Dazu gehörte das in Zusammenarbeit mit dem Bildungsministerium durchgeführte Projekt „Baigong Yiri“ (Ein Tag im Berufsleben), eine 360°-VR-Arbeitswelt-Erfahrung, die 25 hochauflösende Panoramafilme hervorbrachte. [^34] Nachdem das Kapital aus der Industrie abgezogen war, erwies sich die Forschungsenergie aus dem akademischen Bereich als die stabilste Schicht des taiwanischen VR-Wissenssystems.
 
-Zhou Yongming von XRSPACE wollte „soziales VR“ schaffen, und Wang Xuehong von HTC wollte ein „offenes Metaverse“ erschaffen – zwei ehemalige Mitarbeiter von HTC liefen eigenständig und stießen schließlich in eine Wüste.
+Chou Yung-ming von XRSPACE wollte „Social VR“ schaffen, während Wang Xuehong von HTC ein „offenes Metaverse“ anstrebte. Zwei ehemalige HTC-Mitarbeiter rannten in unterschiedliche Richtungen und landeten schließlich beide in derselben Einöde.
 
-Doch die Geschichte endete nicht in der Wüste. Die Künstler reisten nach Venedig, und die Medien aus Hollywood bemerkten dies. Die Tracking-Technologie von HTC wechselte vom Headset zu virtuellen Idolen. Das VR-Erlebnistheater in Kaohsiung funktionierte weiter.
+Doch die Geschichte endet nicht in der Einöde. Die Künstler gingen nach Venedig, und die Hollywood-Medien wurden aufmerksam. Die Tracking-Technologie von HTC entwickelte sich von Headsets hin zu virtuellen Idolen weiter. Das VR-Haptik-Theater in Kaohsiung ist immer noch in Betrieb.
 
-> **✦** „Wohin wird VR die Welt führen?“ – diese Frage wurde Huang Xinjian, Chen Xinyi und Cai Mingliang im Gespräch für die Zeitschrift VERSE gestellt. Ihre Antwort war ruhig und konkret: Der Kern von VR ist, dass man wirklich an der Stelle eines anderen stehen kann. Diese Antwort klang 2026 schwerer als jeder Metaverse-Slogan. [^32]
+> **✦** „Wohin wird VR die Welt führen?“ Diese Frage wurde Huang Hsin-chien, Chen Hsin-yi und Tsai Ming-liang in einem Gespräch im Magazin VERSE gestellt. Ihre Antwort war leise und konkret: Der Kern von VR besteht darin, dass man wirklich am Platz eines anderen Menschen steht. Im Jahr 2026 klingt diese Antwort gewichtiger als jeder Metaverse-Slogan. [^32]
 
-Im Januar 2025 nahmen Google für 250 Millionen US-Dollar die XR-Ingenieure von HTC mit. Im Pier-Messegelände in Kaohsiung lief Chen Xinyis Werk im VR-Erlebnistheater weiter. Ein Besucher trug ein Headset und ging in das Gefängnis auf Green Island aus den 1950er Jahren. In einem angrenzenden Ausstellungsraum tanzte ein virtuelles Idol mit VIVE Tracker.
+Im Januar 2025 holte Google mit 250 Millionen US-Dollar die XR-Ingenieure von HTC ab. In den Pier-2 Kunstzentren in Kaohsiung zeigt das VR-Haptik-Theater immer noch Werke von Chen Hsin-yi. Ein Besucher setzt ein Headset auf und betritt das Gefängnis von Green Island in den 1950er Jahren. Im benachbarten Ausstellungsraum tanzt ein virtuelles Idol mit einem VIVE Tracker.
 
-Zwei Räume, dieselbe Technologie, zwei Zukünfte.
-
----
-
-## Weiterführende Lektüre
-
-- [Taiwanische Unternehmen: Wistron](/de/economy/htc-android-pioneer-vr-transformation) — Die Unternehmensbiografie von HTC vom Android-Handy zum VR-Wandel
-- [Taiwanesischer Open-Source-Geist](/de/technology/taiwan-open-source-spirit) — Eine weitere Geschichte einer taiwanesischen Tech-Community, die „Energie durch Liebe“ erzeugt
-- [Taiwanische Digitalbild- und Animationsindustrie](/de/technology/taiwan-digital-animation-industry) — Die technische und personelle Grundlage hinter VR-Inhalten
+Zwei Räume, dieselbe Technologie, zwei verschiedene Zukünfte.
 
 ---
 
-## Quellenverzeichnis
+## Weiterführende Literatur
 
-[^1]: [SOGI Handy King: Wang Xuehong: HTC Vive hat unendliches Geschäftspotenzial, 2016 ist das VR-Jahr](https://www.sogi.com.tw/articles/htc_vive/6245430) — Wang Xuehong verkündet das VR-Jahr bei MWC im Jahr 2016
+- [Taiwanische Unternehmen: HTC](/de/economy/htc-android-pioneer-vr-transformation) — Die Unternehmensbiografie von HTC, vom Android-Smartphone zur Transformation in den VR-Bereich
+- [Taiwans Open-Source-Geist](/de/technology/taiwan-open-source-spirit) — Eine weitere Geschichte über die taiwanische Tech-Community und das Motto „Strom durch Liebe erzeugen“
+- [Taiwans digitale Bild- und Animationsindustrie](/de/technology/taiwan-digital-animation-industry) — Die technologische und personelle Basis hinter VR-Inhalten
 
-[^2]: [Asia Times: HTC, der VR-Helfer von Facebook, überwältigt](https://www.cw.com.tw/article/5119481) — Der Entwicklungsprozess von Vive durch die Zusammenarbeit zwischen HTC und Valve
+---
 
-[^3]: [Wikipedia: HTC Vive](https://en.wikipedia.org/wiki/HTC_Vive) — Spezifikationen, Preise und Lighthouse-Technologie der Konsumentenversion von Vive
+## Referenzen
 
-[^4]: [BusinessWire/TrendForce: Globale VR-Lieferungen 2016](https://www.businesswire.com/news/home/20161215005444/en/) — Globale VR-Auslieferung im Jahr 2016 betrug 2,91 Millionen Einheiten
+[^1]: [SOGI Mobile: Wang Xuehong: HTC Vive bietet unbegrenztes Geschäftspotenzial, 2016 wird das Jahr der VR](https://www.sogi.com.tw/articles/htc_vive/6245430) — Auf der MWC 2016 erklärte Wang Xuehong 2016 zum Jahr der VR.
 
-[^5]: [Digital Age: Rückblick auf wichtige Ereignisse der AR/VR-Industrie in Taiwan 2016](https://www.bnext.com.tw/article/42600/review-2016-taiwan-ar-vr-industry-key-events) — Ereignisse von 2016 wie die Gründung von TAVAR, Geek窩 und VR Hackathons
+[^2]: [CommonWealth Magazine: HTC als VR-Unterstützer, der Facebook übertrifft](https://www.cw.com.tw/article/5119481) — Der Entscheidungsprozess hinter der Zusammenarbeit von HTC und Valve bei der Entwicklung von Vive.
 
-[^6]: [Offizielle Website des TAVAR-Vereins](https://www.tavar.tw/about_tavar.aspx) — Hintergrund und Mission des Vereins: siehe den Inhalt des Originallinks
+[^3]: [Wikipedia: HTC Vive](https://en.wikipedia.org/wiki/HTC_Vive) — Spezifikationen, Preisgestaltung und Lighthouse-Technologie der Consumer-Version von Vive.
 
-[^7]: [Digital Age: Rückblick auf wichtige Ereignisse der AR/VR-Industrie in Taiwan 2016](https://www.bnext.com.tw/article/42600/review-2016-taiwan-ar-vr-industry-key-events) — VR-Internetcafés, VIVELAND und VR-Attraktionen in Themenparks
+[^4]: [BusinessWire/TrendForce: Globale VR-Auslieferungen 2016](https://www.businesswire.com/news/home/20161215005444/en/) — Die weltweiten VR-Auslieferungen beliefen sich im Jahr 2016 auf 2,91 Millionen Einheiten.
 
-[^8]: [Industrial Research Institute: Trends und Strategienentwicklung in der AR/VR-Industrie](https://ictjournal.itri.org.tw/Content/Messagess/contents.aspx?MmmID=654304432122064271&MSID=745130503603125472) — Vorwärtsplanungspläne der Regierung und Subventionen für digitale Inhalte
+[^5]: [Digital Age: Rückblick auf wichtige Ereignisse der AR/VR-Branche in Taiwan 2016](https://www.bnext.com.tw/article/42600/review-2016-taiwan-ar-vr-industry-key-events) — Ereignisse des Jahres 2016 wie die Gründung von TAVAR, Geek-Nest und VR-Hackathons.
 
-[^9]: [Ministerium für Kultur: Gewinner des Venedig VR Awards, 'Room of Sand'](https://www.moc.gov.tw/information_250_82998.html) — Huang Xinjian und Laurie Anderson gewinnen den besten VR-Erlebnispreis in Venedig 2017
+[^6]: [Offizielle Website des TAVAR-Verbandes](https://www.tavar.tw/about_tavar.aspx) — Hintergrund der Verbandsgründung und dessen Mission: Details siehe Originalverlinkung.
 
-[^10]: [Offizielle Website von VR FILM LAB](https://vrfilmlab.tw/en/) — VR-Erlebniskino in Kaohsiung und das Förderprogramm von VR FILM LAB
+[^7]: [Digital Age: Rückblick auf wichtige Ereignisse der AR/VR-Branche in Taiwan 2016](https://www.bnext.com.tw/article/42600/review-2016-taiwan-ar-vr-industry-key-events) — VR-Internetcafés, VIVELAND und VR-Anlagen in Themenparks.
 
-[^11]: [TechNews: Kann HTC durch VR wiederbelebt werden?](https://ccc.technews.tw/2020/01/10/vr-cant-save-htc/) — Analyse der Schwierigkeiten des VR-Marktes nach dem starken Umsatzrückgang von 84 % bei HTC im Jahr 2019
+[^8]: [ITRI: Entwicklungstrends und Strategieerkundung der AR/VR-Industrie](https://ictjournal.itri.org.tw/Content/Messagess/contents.aspx?MmmID=654304432122064271&MSID=745130503603125472) — Regierungsprogramme zur Zukunftsvorsorge und Subventionen für digitale Inhalte.
 
-[^12]: [TechNews: Kann HTC durch VR wiederbelebt werden?](https://ccc.technews.tw/2020/01/10/vr-cant-save-htc/) — IDC meldet globale VR/AR-Lieferungen von 7,6 Millionen Einheiten im Jahr 2019
+[^9]: [Ministerium für Kultur: Das Werk „The Room in the Sand“ gewann den Venedig VR Award](https://www.moc.gov.tw/information_250_82998.html) — Hsin-Jen Huang und Laurie Anderson erhielten 2017 den Preis für die beste VR-Erfahrung in Venedig.
 
-[^13]: [Mirror Weekly: Zhou Yongming erobert das Metaverse](https://www.mirrormedia.mg/story/20211124ind002) — Hintergrund der Gründung von XRSPACE und die Metaversum-Ambitionen von Zhou Yongming
+[^10]: [Offizielle Website von VR FILM LAB](https://vrfilmlab.tw/en/) — Das VR-Somatosensorik-Theater in Kaohsiung und das Förderprogramm von VR FILM LAB.
 
-[^14]: [Digital Age: 5G löst das Problem der Einsamkeit bei VR](https://www.bnext.com.tw/article/59059/xrspace-vr5g) — Die Vorhersage von Zhou Yongming über die Zukunft von XR
+[^11]: [TechNews: Kann HTC durch VR wirklich wieder auferstehen?](https://ccc.technews.tw/2020/01/10/vr-cant-save-htc/) — Analyse des Umsatzrückgangs von HTC um 84 % im Jahr 2019 und der Schwierigkeiten auf dem VR-Markt.
 
-[^15]: [United News Agency: Foxconn tritt in das Metaverse ein und investiert in XRSPACE](https://udn.com/news/story/7240/6116175) — Foxconn investiert 15 Millionen US-Dollar in XRSPACE
+[^12]: [TechNews: Kann HTC durch VR wirklich wieder auferstehen?](https://ccc.technews.tw/2020/01/10/vr-cant-save-htc/) — Weltweite VR/AR-Auslieferungen laut IDC im Jahr 2019 beliefen sich auf 7,6 Millionen Einheiten.
 
-[^16]: [CNBC: VR-Markt schrumpft weiter](https://www.cnbc.com/2023/12/19/vr-market-shrinking-as-meta-pours-billions-of-dollars-into-metaverse.html) — Meta Horizon Worlds erreicht 300.000 aktive Nutzer, der globale VR-Markt schrumpft
+[^13]: [Mirror Media: Chou Yung-ming erobert das Metaverse](https://www.mirrormedia.mg/story/20211124ind002) — Hintergrund der Gründung von XRSPACE und Chou Yung-mings Ambitionen im Metaverse.
 
-[^17]: [TechNews: Facebook wird zu Meta](https://finance.technews.tw/2021/11/07/zuckerberg-plan-is-not-just-for-metaverse/) — Analyse des Namenswechsels von Zuckerberg: siehe Originalartikel für Details
+[^14]: [Digital Age: 5G löst das Problem der Einsamkeit in VR](https://www.bnext.com.tw/article/59059/xrspace-vr5g) — Chou Yung-mings Prognosen für die Zukunft von XR.
 
-[^18]: [Kinhuotai Daily: HTC stellt Metaverse-Plattform VIVERSE vor](https://money.udn.com/money/story/5612/6143543) — VIVERSE vorgestellt auf der MWC 2022
+[^15]: [UDN: Hon Hai investiert in Metaverse durch Beteiligung an XRSPACE](https://udn.com/news/story/7240/6116175) — Hon Hai investierte 15 Millionen US-Dollar in XRSPACE.
 
-[^19]: [TechNews: Meta verzeichnete im letzten Jahr Verluste von 13,7 Milliarden US-Dollar bei Metaverse](https://technews.tw/2023/02/04/meta-reality-labs-lost-13-7-billion-on-vr-and-ar-last-year/) — Verlustdaten von Reality Labs für 2022
+[^16]: [CNBC: Der VR-Markt schrumpft weiter](https://www.cnbc.com/2023/12/19/vr-market-shrinking-as-meta-pours-billions-of-dollars-into-metaverse.html) — Meta Horizon Worlds erreicht 300.000 monatlich aktive Nutzer, während der globale VR-Markt schrumpft
 
-[^20]: [The Small Business Blog: VR Headset Market Share 2026](https://thesmallbusinessblog.com/vr-headset-sales-and-market-share/) — HTC Marktanteil sinkt von 35,7 % auf 1,4 %, Meta Quest hält 55%
+[^17]: [TechNews: Facebook benennt sich in Meta um](https://finance.technews.tw/2021/11/07/zuckerberg-plan-is-not-just-for-metaverse/) — Analyse der Beweggründe für Zuckerbergs Umbenennung: Details im Originalartikel
 
-[^21]: [TechNews: Honor verkauft XR-Geschäft an Google](https://technews.tw/2025/01/23/google-htc-xr/) — Transaktionsbedingungen für 250 Millionen US-Dollar, IP ist keine exklusive Lizenz
+[^18]: [Economic Daily News: HTC stellt Metaverse-Plattform VIVERSE vor](https://money.udn.com/money/story/5612/6143543) — Präsentation von VIVERSE auf der MWC 2022
 
-[^22]: [Bahamut: Google übernimmt HTC XR-Forschungsteam für 8,19 Milliarden Yuan](https://gnn.gamer.com.tw/detail.php?sn=280056) — Details der Transaktion und die Entwicklung der Android XR Plattform
+[^19]: [TechNews: Meta verzeichnete im letzten Jahr einen Verlust von 13,7 Milliarden US-Dollar bei der Metaverse-Entwicklung](https://technews.tw/2023/02/04/meta-reality-labs-lost-13-7-billion-on-vr-and-ar-last-year/) — Verlustdaten von Reality Labs für das Jahr 2022
 
-[^23]: [La Vie: Chen Xinyi's 'The Unleaveable' gewinnt großen Preis beim Filmfestival von Venedig in VR](https://www.wowlavie.com/article/ae2201446) — Preis für das beste VR-Erlebnis beim 79. Filmfestival von Venedig
+[^20]: [The Small Business Blog: Marktanteile von VR-Headsets im Jahr 2026](https://thesmallbusinessblog.com/vr-headset-sales-and-market-share/) — HTC-Marktanteil sinkt von 35,7 % auf 1,4 %, Meta Quest hält 55 %
 
-[^24]: [YingCG: Das größte XR-Wettbewerb beim高雄 Film Festival 2024](https://www.incgmedia.com/festival-event/ttxc-kff-xr-competition) — Die Dimension des XR Unendlichen Traums beim Kaohsiung Film Festival
+[^21]: [TechNews: HTC verkauft XR-Sparte an Google](https://technews.tw/2025/01/23/google-htc-xr/) — Bedingungen der Transaktion über NT$250 Millionen sowie nicht-exklusive IP-Lizenzen
 
-[^25]: [VERSE: Huang Xinjian × Chen Xinyi × Cai Mingliang: Wohin wird VR die Welt führen?](https://www.verse.com.tw/article/vr-create-authenticity) — Drei Kreative sprechen über VR und immersives Storytelling
+[^22]: [Bahamut: Google übernimmt HTC XR-Entwicklungsteam für NT$8,19 Milliarden](https://gnn.gamer.com.tw/detail.php?sn=280056) — Details zur Transaktion und zur Entwicklung der Android XR-Plattform
 
-[^26]: [Variety: Taiwan Content nimmt zu, da der VR-Bereich des Festivals zum Venice Immersive wird](https://variety.com/2022/digital/news/taiwan-vr-content-venice-immersive-1235355214/) — 37 Nominierte im Jahr 2021, 7 stammen aus Taiwan, 'Technologie umarmen und mutig experimentieren'
+[^23]: [La Vie: Chen Hsin-yi gewinnt mit neuem VR-Werk „People Who Cannot Leave“ einen Preis bei den Filmfestspielen von Venedig](https://www.wowlavie.com/article/ae2201446) — Preis für die beste VR-Erfahrung bei den 79. Filmfestspielen von Venedig
 
-[^27]: [Hollywood Reporter: Venedig: Taiwans Virtual Reality Industrie erobert das Festival](https://www.hollywoodreporter.com/movies/movie-news/venice-film-festival-taiwan-virtual-reality-1235007841/) — Taiwaneroberung von Venedig, Halbleiterbasis + TAICCA-Finanzierung + künstlerische Freiheit
+[^24]: [映CG: Das größte asiatische XR-Wettbewerb beim Kaohsiung Film Festival 2024](https://www.incgmedia.com/festival-event/ttxc-kff-xr-competition) — Umfang des XR-Bereichs „Infinite Illusion“ beim Kaohsiung Film Festival
 
-[^28]: [Voices of VR Podcast #1131: Unpacking Taiwan's Immersive Storytelling Innovations](https://voicesofvr.com/1131-unpacking-taiwans-immersive-storytelling-innovations-with-taiwan-creative-content-agency-kaohsiung-film-festival/) — Interviews mit Vertretern des Wenshiyuan und des Kaohsiung Film Festivals
+[^25]: [VERSE: Huang Hsin-chien × Chen Hsin-yi × Tsai Ming-liang: Wohin wird VR die Welt führen?](https://www.verse.com.tw/article/vr-create-authenticity) — Drei Kreative sprechen über VR und immersives Storytelling
 
-[^29]: [YingCG: BEATDAY öffnet 6DoF-Plattform weltweit, HTC VIVE ORIGINALS vertikal platziert VTuber Industrie](https://www.incgmedia.com/spotlight/htc-vive-originals-expands-into-the-vtuber-industry) — BEATDAY holografische Konzertplattform, VTuber Industriepositionierung
+[^26]: [Variety: Taiwanische Inhalte steigern ihr Niveau, während der VR-Bereich des Festivals zu Venice Immersive wird](https://variety.com/2022/digital/news/taiwan-vr-content-venice-immersive-1235355214/) — Von 37 ausgewählten Werken im Jahr 2021 stammten 7 aus Taiwan; „Technologie umarmen und mutig experimentieren“
 
-[^30]: [HTC VIVE Blog: Full Face Tracker CES 2024](https://blog.vive.com/us/experience-ultimate-vr-immersion-with-htc-vive-full-face-tracker-ces-2024/) — 38 Gesichtsformen, Echtzeit-Tracking mit 60Hz
+[^27]: [Hollywood Reporter: Venedig: Taiwans Virtual-Reality-Industrie erobert das Festival](https://www.hollywoodreporter.com/movies/movie-news/venice-film-festival-taiwan-virtual-reality-1235007841/) — Taiwans VR-Erfolg durch Halbleiterbasis, TAICCA-Förderung und künstlerische Freiheit
 
-[^31]: [CG-Projekt: HTC VIVE ORIGINALS schafft den ersten globalen VTuber XR Musikfilm](https://www.incgmedia.com/spotlight/htc-vive-lbe-xr-movie-2025-vtuber) — „Chase Boss“ + Warner Music Virtual Artist NANA
+[^28]: [Voices of VR Podcast #1131: Taiwans Innovationen im immersiven Storytelling entschlüsseln](https://voicesofvr.com/1131-unpacking-taiwans-immersive-storytelling-innovations-with-taiwan-creative-content-agency-kaohsiung-film-festival/) — Interview mit Vertretern des TAICCA und des Kaohsiung Film Festival
 
-[^32]: [VERSE: Huang Xinjian × Chen Xinyi × Cai Mingliang: Wohin wird die VR die Welt führen?](https://www.verse.com.tw/article/vr-create-authenticity) — Zitat „Lass dich wirklich an die Stelle eines anderen setzen“
+[^29]: [映CG: BEATDAY öffnet 6DoF-Plattform für die Welt, HTC VIVE ORIGINALS baut vertikale Struktur in der VTuber-Industrie auf](https://www.incgmedia.com/spotlight/htc-vive-originals-expands-into-the-vtuber-industry) — BEATDAY holografische Konzertplattform und strategische Ausrichtung in der VTuber-Branche
 
-[^33]: [Offizielle Website des TAVAR-Vereins](https://www.tavar.tw/about_tavar.aspx) — Informationen über den Hintergrund und die Mission des Vereins; Mitgliederdaten, VR HackFest, Silicon Valley Accelerator und koreanische Kooperation stammen aus dem Bericht der zweiten Mitgliedsversammlung von TAVAR (23.03.2017)
+[^30]: [HTC VIVE Blog: Full Face Tracker CES 2024](https://blog.vive.com/us/experience-ultimate-vr-immersion-with-htc-vive-full-face-tracker-ces-2024/) — 38 verschiedene Gesichtsmischformen, Echtzeit-Tracking mit 60 Hz
 
-[^34]: [Webseite des festangestellten Lehrers des Fachbereichs Interaktives Design an der Northern University of Technology](https://ixd.ntut.edu.tw/p/403-1089-1713.php?Lang=zh-tw) — Assistant Professor Ge Rujun, dessen Forschungsbereiche VR/AR/HCI umfassen; [Northern University of Technology CRIEP: Interview mit Ge Rujun](https://criep.ntut.edu.tw/p/406-1044-109700,r1503.php?Lang=zh-tw) — 25 360°-Umgebungsvideos des „Ein Tag für alle Berufe“ VR-Arbeitserlebnisprojekts
+[^31]: [映CG: HTC VIVE ORIGINALS erschafft den weltweit ersten VTuber XR-Musikfilm](https://www.incgmedia.com/spotlight/htc-vive-lbe-xr-movie-2025-vtuber) — „Kill the Boss“ + der virtuelle Warner Music Künstler NANA
+
+[^32]: [VERSE: Huang Hsin-chien × Chen Hsin-yi × Tsai Ming-liang: Wohin wird VR die Welt führen?](https://www.verse.com.tw/article/vr-create-authenticity) — Das Zitat „Es ermöglicht dir, wirklich an der Stelle eines anderen Menschen zu stehen“
+
+[^33]: [Offizielle Website des TAVAR-Verbandes](https://www.tavar.tw/about_tavar.aspx) — Hintergrund und Mission des Verbandes; Informationen zu Mitgliederzahlen, VR HackFest, Silicon Valley Beschleunigungsprogramm und Kooperationen in Korea stammen aus dem Bericht der ersten zweiten Mitgliederversammlung von TAVAR (23.03.2017)
+
+[^34]: [Seite der Dozenten des Fachbereichs Interaktives Design der NTUST](https://ixd.ntut.edu.tw/p/403-1089-1713.php?Lang=zh-tw) — Assistenzprofessor Ge Ru-jun, Forschungsgebiete umfassen VR/AR/HCI; [NTUST CRIEP: Interview mit Ge Ru-jun](https://criep.ntut.edu.tw/p/406-1044-109700,r1503.php?Lang=zh-tw) — Das Projekt „Einsatz in hundert Berufen“ zur VR-Arbeitswelt mit 25 360°-Panorama-Videos

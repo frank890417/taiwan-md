@@ -332,6 +332,36 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-19 twmd-data-refresh-am — 只差排版的暫存殘影，擋下一次沒碰那個檔的合併
+
+- **pattern**: formatting-only-index-residue-blocks-non-ff-merge
+- **原則**：非快轉的合併只要暫存區有任何一個檔跟 HEAD 不同就整個拒絕，不管進來的 commit 有沒有碰它。批次 commit 經過 lint-staged 後留在暫存區的「排版前版本」（REFLEXES #100 (e)）內容等於 HEAD，卻足以讓推送迴圈卡住；訊息寫的是「本地改動會被覆蓋」，照字面讀會以為有東西要保護。
+- **觸發**：2026-12-19 06:04 本機領先 3、落後 8（落後的 8 個只動四個文件檔），`babel-push-every.py --sync` 被 `reports/babel/fail-memo.json` 擋住。HEAD 5,027 行、暫存區同內容壓成一行（解析後逐鍵相同）、工作樹是 dispatcher 的新版。拿共用鎖 `git reset -q HEAD -- <檔>` 後合併通過。平常 origin 只有 babel 自己的 commit，推送是快轉，這格不現形；別的席位推了東西的那幾分鐘才會撞上。證據：[memory](memory/2026-12-19-061000-twmd-data-refresh-am.md)。
+- **instances**：
+- **可能層級**：特有教訓（`babel-push-every.py` 的 `merge_origin()`；候選機械化是合併前把「解析後等於 HEAD」的暫存殘影 reset 掉）
+- **相關**：REFLEXES #100 (e) 索引殘影、MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住」（11-03→11-29 四次，擋路檔不同、形狀相同）
+- **verification_count**: 1
+
+### 2026-12-19 twmd-data-refresh-am — 測驗的答案裡有作答格式的分隔符
+
+- **pattern**: quiz-answer-contains-its-own-separator
+- **原則**：出題的儀器從資料裡抽答案、作答格式又用某個字元分隔時，出題條件要排除含那個字元的答案。兩邊各自都對，接起來才壞，各自的測試都測不到。
+- **觸發**：2026-12-19 06:03 `wake-context.py --quiz` 連兩次抽到表格列（去空白後必以「|」結尾），`--answer` 用「|」切三題，那一題永遠對不上，且會把後面兩題一起擠錯位。當班補了一行出題條件（`"|" in flat[-8:]` 不出題），今天的甦醒檔抽 300 次零命中。上線第一天就遇到，全載的甦醒檔約七分之一是表格列。證據：[memory](memory/2026-12-19-061000-twmd-data-refresh-am.md)。
+- **instances**：
+- **可能層級**：特有教訓（已修；留作「新儀器上線第一週要看誰先撞到」的一例）
+- **相關**：REFLEXES #99 尺先驗再用、#66 用真實產出校準
+- **verification_count**: 1
+
+### 2026-12-19 incremental-build — 讀檔結果存在模組層變數，依賴記帳就只記到第一個觸發的頁
+
+- **pattern**: memoized-read-hides-dependency-from-ledger
+- **原則**：靠攔截讀檔來記「這一頁讀了什麼」的帳，遇到模組層快取就會漏：第二頁起拿的是快取，沒有讀檔可攔。會快取的函式每次被呼叫都要自己報一次帳，建立快取的那段另外包起來不記。
+- **觸發**：2026-12-19 02:30–04:10 增量建置的重播與影子對賬。展廳挑文章、首頁資料、housing 與 industry 相關文章、分類目錄、changelog 月檔端點都是這一型；哪一頁先產不固定，所以同一個狀態建兩次帳也不同。抓法是把增量那一輪的帳併進上一次的帳，跟全站建置的帳逐頁比（`scripts/ci/incremental-shadow/ledgermerge.py`）。證據：[memory](memory/2026-12-19-004508-incremental-build.md)、[報告 12.3](../../reports/incremental-build-2026-12-19.md)。
+- **instances**：
+- **可能層級**：特有教訓（`src/utils/build-deps.ts` 的使用規則）
+- **相關**：REFLEXES #330 一帶（同名快取在另一個 scope 空轉），方向相反但同樣是「快取讓儀器看不到真實的讀取」
+- **verification_count**: 1
+
 ### 2026-12-17 maintainer-manual — 預設的投稿 heal 鏈把它沒見過的寫法改壞，淨效果是負的
 
 - **pattern**: `heal-chain-damages-shapes-it-never-saw`
@@ -464,7 +494,8 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **12-11 第三班**：`list_connected_browsers` 仍回空陣列，內建瀏覽器 Threads／X 仍登出（Threads 頁面右上是「Log in」，X 側欄是登入框）。#179／#180 的 D+7 在登出視角補到了，動態頁連三班沒掃，回看缺口從 12-07 拉長到五天。escalation 表第三格（連 3 次）寫的是暫停 routine＋告警；本班數字仍補得到，quality gate 算通過，所以沒有暫停，改發一則推播提醒。
 - **12-13、12-16、12-17 又三班**：12-12 恢復後隔天就斷，12-14、12-15 連得上，12-16、12-17 連兩班又回空陣列。這次 Chrome 仍是 11-17 啟動的 pid 428、沒有 `--no-startup-window`，`open -a` 等 15 秒重探仍空。同一個 Chrome 進程底下連得上與連不上交替出現，所以「Chrome 沒開」解釋不了，原因沒查到；內建瀏覽器仍未登入 Threads。
 - **12-18 第三連班**：`list_connected_browsers` 仍回空陣列（12-16、12-17、12-18 連三班）。登出視角補到 #179–#182 的 D+14，#181／#182 是發佈以來第一次有數字；動態頁回看缺口從 12-15 06:30 起算已三天。數字補得到、quality gate 通過，照 12-11 先例不暫停 routine。
-- **verification_count**: 7（12-08、12-10、12-11、12-13、12-16、12-17、12-18）
+- **12-19 第四連班**：仍回空陣列（12-16 至 12-19），Chrome 進程仍是 11-17 啟動的 pid 428，內建瀏覽器的 Threads 仍是登入頁。今天沒有到期孢子，損失只有動態頁，回看缺口從 12-15 06:30 起算滿四天。
+- **verification_count**: 8（12-08、12-10、12-11、12-13、12-16、12-17、12-18、12-19）
 - **distill_ready**: false（等哲宇處理環境，處理後第一班確認是否恢復）
 
 ---

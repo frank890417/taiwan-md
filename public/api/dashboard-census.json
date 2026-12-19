@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "generator": "scripts/tools/article-census.py",
-  "head": "9c4dfecac",
+  "head": "d60a90a68",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1453,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-20",
-      "end": "2026-12-18",
+      "start": "2026-11-21",
+      "end": "2026-12-19",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,7 +38,7 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 11, "C": 887, "D": 219 },
+  "tier_counts": { "A": 5, "B": 15, "C": 887, "D": 219 },
   "curation_counts": { "none": 141, "incubating": 1309, "verified": 3 },
   "curation_reason_counts": { "none": 601, "unverified": 596, "thin": 112 },
   "cover_counts": { "local": 566, "none": 887 },
@@ -55,7 +55,7 @@
         "p75": 4744,
         "p90": 5792,
         "n": 1444,
-        "mean": 3716.4
+        "mean": 3715.9
       },
       "fn_defs": {
         "p5": 0,
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 843,
+      "n": 839,
       "cjk": {
         "p5": 1272,
         "p10": 1480,
         "p25": 2030,
-        "p33": 2445,
-        "p50": 3338,
-        "p75": 4538,
-        "p90": 4986,
-        "n": 843,
-        "mean": 3359.5
+        "p33": 2435,
+        "p50": 3322,
+        "p75": 4537,
+        "p90": 4970,
+        "n": 839,
+        "mean": 3353.2
       },
       "fn_defs": {
         "p5": 0,
@@ -115,7 +115,7 @@
         "p50": 12,
         "p75": 15,
         "p90": 20,
-        "n": 843,
+        "n": 839,
         "mean": 12.3
       }
     },
@@ -130,7 +130,7 @@
         "p75": 4758,
         "p90": 5779,
         "n": 1309,
-        "mean": 3725.1
+        "mean": 3724.6
       },
       "fn_defs": {
         "p5": 0,
@@ -145,17 +145,17 @@
       }
     },
     "recent_45d": {
-      "n": 296,
+      "n": 294,
       "cjk": {
         "p5": 1288,
         "p10": 2128,
-        "p25": 3806,
-        "p33": 4234,
-        "p50": 4507,
-        "p75": 4830,
+        "p25": 3848,
+        "p33": 4242,
+        "p50": 4505,
+        "p75": 4838,
         "p90": 5168,
-        "n": 296,
-        "mean": 4154.2
+        "n": 294,
+        "mean": 4161.6
       },
       "fn_defs": {
         "p5": 2,
@@ -165,8 +165,8 @@
         "p50": 14,
         "p75": 17,
         "p90": 21,
-        "n": 296,
-        "mean": 14.6
+        "n": 294,
+        "mean": 14.7
       }
     }
   },
@@ -307,6 +307,39 @@
         "fn": 11
       },
       {
+        "path": "knowledge/People/吳濁流.md",
+        "title": "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4267",
+        "cover": "local",
+        "cjk": 4267,
+        "fn": 14
+      },
+      {
+        "path": "knowledge/People/張俊宏.md",
+        "title": "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 15、字數 3995",
+        "cover": "local",
+        "cjk": 3995,
+        "fn": 15
+      },
+      {
+        "path": "knowledge/People/林洋港.md",
+        "title": "林洋港：水牛伯從基層稅吏做到司法院長，最後被自己人開除黨籍",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 11、字數 4281",
+        "cover": "local",
+        "cjk": 4281,
+        "fn": 11
+      },
+      {
         "path": "knowledge/People/柏楊.md",
         "title": "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
         "category": "People",
@@ -338,6 +371,17 @@
         "cover": "local",
         "cjk": 4826,
         "fn": 22
+      },
+      {
+        "path": "knowledge/People/許信良.md",
+        "title": "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 13、字數 5583",
+        "cover": "local",
+        "cjk": 5583,
+        "fn": 13
       },
       {
         "path": "knowledge/People/謝長廷.md",
@@ -2882,11 +2926,10 @@
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/田馥甄.md",
     "knowledge/People/魏哲家.md",
-    "knowledge/People/許美華.md",
     "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/People/陳樹菊.md",
     "knowledge/Geography/台灣五大地形與地理結構.md",
-    "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
+    "knowledge/People/許美華.md",
     "knowledge/Politics/議員制度.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/Food/台灣醬料與調味.md",
@@ -3274,6 +3317,7 @@
     "knowledge/Music/陳嫺靜.md",
     "knowledge/Music/電子花車.md",
     "knowledge/Nature/Palakaw.md",
+    "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
     "knowledge/Nature/台灣國家公園.md",
     "knowledge/Nature/台灣山岳與登山文化.md",
     "knowledge/Nature/台灣山椒魚.md",

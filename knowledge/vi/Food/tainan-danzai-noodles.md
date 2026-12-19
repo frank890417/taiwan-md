@@ -1,17 +1,17 @@
 ---
-title: 'Mì dạo tay: Từ một tô mì để vượt qua mùa cơm hàng ngày, sau cùng thành nét riêng của Đài Nam'
-description: 'Năm 1895, Hùng Ngô Đầu đặt niên kế của một người đánh cá mùa yếu ẩm lên cái giáo; hơn một trăm năm sau, mì dạo tay vẫn dùng một tô mì kiềm nhỏ, canh tôm và mỡ lợn để giữ lại nhịp sống hằng ngày của cảng Đài Nam, người nhập cư và quần ăn vỉa hè.'
+title: 'Mì Danzai: Từ một bát mì để vượt qua mùa thấp điểm trở thành nét ẩm thực thường nhật của Tainan'
+description: 'Năm 1895, trong mùa đánh bắt cá thấp điểm, ông Hồng Dụ Đầu đã gánh một chậu mì đến bày bán trước đền Thủy Tiên. Cái tên "Độ Tiểu Nguyệt" chính là cách nói về những ngày tháng vượt qua giai đoạn khó khăn; năm 1969, Liên Cảnh Sơ đã ghi lại nguồn gốc này trong bài viết "Lịch sử mì Danzai" trên tạp chí Tainan Culture với cụm từ "tương truyền rằng". Một bát mì nhỏ kết hợp giữa sợi mì dầu, thịt băm, nước dùng tôm và rau mùi, vốn dĩ là kế sinh nhai bên cạnh các cảng biển và sân đền. Theo thông cáo báo chí năm 2026 của chính quyền thành phố Tainan, một nhà sáng tạo nội dung người Singapore đã thử thách ăn hết 30 bát mì Danzai tại Tiểu Công Viên; cửa hàng này đã có lịch sử hơn 70 năm.'
 date: 2026-08-18
 category: 'Food'
 tags:
   [
     'Ẩm thực',
-    'Mì dạo tay',
-    'Đài Nam',
-    'Đặc sản địa phương',
-    'Ẩm thực nhập cư',
-    'Mỡ lợn',
-    'Canh tôm',
+    'Mì Danzai',
+    'Tainan',
+    'Món ăn nhẹ',
+    'Ẩm thực di dân',
+    'Thịt băm',
+    'Nước dùng tôm',
   ]
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'Một tô mì dạo tay của Độ Tiểu Nguyệt ở Đài Nam'
+imageAlt: 'Một bát mì Danzai tại tiệm Độ Tiểu Nguyệt ở Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
-curation: incubating
+curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-18T20:26:22.475723+00:00'
 ---
 
 # Mì dạo tay: Từ một tô mì để vượt qua mùa cơm hàng ngày, sau cùng thành nét riêng của Đài Nam

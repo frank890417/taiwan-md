@@ -1,18 +1,18 @@
 ---
-title: 'Die Entwicklung der taiwanesischen Hokkien-Lieder: Vom "Alte-Männer-Song" zum Trendthema der Hipster'
-description: 'Nachverfolgung der Entwicklung der taiwanesischen Hokkien-Lieder von der Ära von Naka-Si, Hong Yih-Feng und Jody Chiang bis zu den innovativen Interpretationen der neuen Generationen wie Eggplant Egg und Sorry Youth, und Erkundung, wie Hokkien-Musik die junge Generation wieder erlangt hat'
+title: 'Die Evolution der taiwanesischen Lieder: Vom „Onkel-Song“ zum neuen Liebling der Indie-Szene'
+description: 'Die taiwanische Popmusik begann mit dem Nachkriegs-Nakahsi-Straßenliedersang, wobei Hung Yi-feng die Straßenstimmen in die Musikindustrie brachte und Wen Hsia durch ihre Kompositionen Klassiker schuf. 1972 waren Fernsehprogramme in der Landessprache auf eine Stunde pro Tag und nur zwei taiwanische Lieder begrenzt; das Rundfunk- und Fernsehgesetz von 1976 forderte zudem eine jährliche Reduzierung der Dialekte, doch Tempelfeste und Straßenmusik hielten die Tradition am Leben. Jolin Tsai wurde mit „Abschied am Ufer“ berühmt und gewann 2005 mit „Liebe“ den ersten Goldenen Qind-Award für das beste taiwanische Album; Bands wie EggPlantEgg, Pa-Sia Boy und Collage ziehen heute junge Menschen mit Rock, Elektronik und multilingualen Collagen an und lassen den einst als „Onkel-Song“ belächelten Stil zu einer kreativen Sprache der kulturellen Identität werden.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'Hokkien-Lieder',
-    'Naka-Si',
-    'Hong Yih-Feng',
-    'Jody Chiang',
-    'Eggplant Egg',
-    'Sorry Youth',
+    'Taiwanische Lieder',
+    'Nakahsi',
+    'Hung Yi-feng',
+    'Jolin Tsai',
+    'EggPlantEgg',
+    'Pa-Sia Boy',
     'Collage',
-    'Goldene Melodie-Preise',
+    'Golden Melody Awards',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-10-03T00:56:57+08:00'
+translatedAt: '2026-12-18T20:27:24.250721+00:00'
 ---
 
 # Die Entwicklung der taiwanesischen Hokkien-Lieder: Vom "Alte-Männer-Song" zum Trendthema der Hipster

@@ -1,16 +1,16 @@
 ---
-title: 'Văn hóa ẩm thực Kiều Hoa'
-description: 'Văn hóa ẩm thực Kiều Hoa đa dạng và phong phú, từ mùi thơm đậm đà của trà xay cho tới không khí núi rừng của bánh lá chuối hoài dương, phản ánh trí tuệ sinh hoạt gần gũi và tiết kiệm của cộng đồng Kiều Hoa.'
+title: 'Văn hóa ẩm thực người Khách Gia'
+description: 'Ẩm thực Khách Gia lấy đặc trưng "mặn, béo, thơm" để đáp ứng nhu cầu lao động nông nghiệp, từ trà lôi (léicha), bánh chưng hoa huệ dại, món xào Khách Gia cho đến các loại rau muối Phúc thái hay Mai can thái, thể hiện trí tuệ bảo quản thực phẩm tận dụng nguyên liệu tại chỗ. Nguồn gốc của trà lôi có thể theo chân dòng người di cư từ Hà Bà, Quảng Đông sau chiến tranh truyền vào; cửa hàng chuyên doanh trà lôi đầu tiên tại Đài Loan phải đến tháng 3 năm 1999 mới khai trương tại phố cổ Bắc Phủ. Món bánh chưng hoa huệ dại ở Nội Loan sử dụng phần thân củ phơi khô xay thành bột để thay thế mì chính, đã được truyền thông đưa tin vào năm 2009. Cùng một loại cải thảo, tùy vào mức độ phơi khô và lượng muối sử dụng mà có thể chế biến thành dưa muối mặn, Phúc thái hoặc Mai can thái.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'Ẩm thực',
-    'Kiều Hoa',
-    'Trà xay',
-    'Bánh lá chuối hoài dương',
-    'Ẩm thực truyền thống',
-    'Văn hóa dân tộc',
+    'Khách Gia',
+    'Trà lôi',
+    'Bánh chưng hoa huệ dại',
+    'Món ăn truyền thống',
+    'Văn hóa tộc người',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Trải nghiệm trà xay tại làng lễ hội mỹ nông'
+imageAlt: 'Trải nghiệm làm trà lôi Khách Gia tại làng dân tộc Mỹ Nông'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T11:05:03+08:00'
+translatedAt: '2026-12-18T20:17:26.280873+00:00'
 ---
 
 # Văn hóa ẩm thực Kiều Hoa

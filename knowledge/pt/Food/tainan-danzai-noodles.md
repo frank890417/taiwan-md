@@ -1,17 +1,17 @@
 ---
-title: 'Danzai mian: um prato de macarrão para passar a temporada baixa e como se tornou parte da rotina de Tainan'
-description: 'Em 1895, Hong Yutou carregou a renda da temporada de pesca em uma cesta; mais de um século depois, o danzai mian ainda usa uma pequena taça de macarrão alcalino, sopa de camarão e carne picada para preservar o ritmo de vida do porto de Tainan, imigrantes e bares de comida de rua.'
+title: 'Danzai Noodles: Como uma tigela de macarrão feita para superar a entressafra se tornou o cotidiano de Tainan'
+description: 'Em 1895, Hong Yu-tu carregava uma vara com tigelas de macarrão para montar uma barraca em frente ao Templo Shuixian durante a baixa temporada da pesca; o nome "Du Xiao Yue" surgiu justamente para expressar o desejo de superar os dias difíceis. Em 1969, Lian Jing-chu registrou essa origem no artigo "História do Danzai Noodles" da revista Tainan Culture, citando como uma lenda local. Composta por macarrão de óleo, carne picada (rouzao), caldo de camarão e coentro, esta pequena refeição era originalmente o sustento de quem vivia perto dos portos e templos. De acordo com um comunicado de imprensa da prefeitura de Tainan de 2026, um criador de conteúdo de Singapura desafiou o limite ao comer 30 tigelas de Danzai Noodles em um pequeno parque; esta loja já possui mais de 70 anos de história.'
 date: 2026-08-18
 category: 'Food'
 tags:
   [
     'Comida',
-    'Danzai mian',
+    'Danzai Noodles',
     'Tainan',
-    'Comida de rua',
-    'Alimentação de imigrantes',
+    'Petiscos',
+    'Culinária de imigrantes',
     'Carne picada',
-    'Sopa de camarão',
+    'Caldo de camarão',
   ]
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'Uma taça de danzai mian de Dushixiao Yue em Tainan'
+imageAlt: 'Uma tigela de Danzai Noodles do restaurante Du Xiao Yue em Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-22T17:41:08+08:00'
+translatedAt: '2026-12-18T18:53:44.794091+00:00'
 ---
 
 # Danzai mian: um prato de macarrão para passar a temporada baixa e como se tornou parte da rotina de Tainan

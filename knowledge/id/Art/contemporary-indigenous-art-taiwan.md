@@ -1,11 +1,11 @@
 ---
-title: 'Seni Kontemporer Pribumi Taiwan'
-description: 'Dari kerajinan tradisional hingga kreasi kontemporer, mengeksplorasi bagaimana seniman pribumi Taiwan bersuara di panggung seni global, mendefinisikan ulang identitas pribumi dan dialog dengan seni kontemporer.'
+title: 'Seni Kontemporer Penduduk Asli Taiwan'
+description: 'Dari kerajinan suku menuju panggung kontemporer, seni penduduk asli Taiwan telah mengembangkan bahasanya sendiri selama 30 tahun terakhir: Sagaliu menjadi seniman pribumi pertama yang menerima Penghargaan Seni Nasional kategori seni rupa pada tahun 2018, sebelum kualifikasinya dicabut setelah keputusan hukum tetap pada tahun 2026; An Sheng-hui adalah satu-satunya seniman pribumi yang diundang untuk pameran lima tahunan di Galeri Nasional Kanada pada tahun 2019; Lin Jie-wen dua kali memenangkan penghargaan utama Pulima; dan Teater Ran Er Shan tampil di Edinburgh Festival Fringe pada tahun 2014. Di luar warisan budaya, karya-karya ini membuktikan bahwa budaya penduduk asli adalah kekuatan kontemporer yang mampu berdialog dengan seluruh dunia.'
 date: 2026-03-20
 category: 'Art'
 tags:
   [
-    'Pribumi',
+    'Penduduk Asli',
     'Seni Kontemporer',
     'Kerajinan Tradisional',
     'Identitas',
@@ -21,10 +21,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/台灣原住民當代藝術.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:95cf1ca6d1302123'
 sourceBodyHash: 'sha256:a6d8e0ae74d03252'
-translatedAt: '2026-09-19T11:59:07+08:00'
+translatedAt: '2026-12-18T19:16:37.913488+00:00'
 ---
 
 # Seni Kontemporer Pribumi Taiwan

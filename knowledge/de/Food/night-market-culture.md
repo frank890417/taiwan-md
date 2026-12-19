@@ -1,24 +1,24 @@
 ---
-title: 'Nachtmarktkultur'
-description: '164 verwaltete Nachtmärkte, in Tainan kommt durchschnittlich ein Nachtmarkt auf 38.000 Einwohner – von Tempelhöfen zu internationalen Tourismusattraktionen'
+title: 'Nachtmarkt-Kultur'
+description: 'Ein Spiegelbild des täglichen Lebens der einfachen Bevölkerung in Taiwan. Im Jahr 2023 gab es landesweit 164 registrierte Nachtmärkte, von denen allein Tainan 49 besaß – im Durchschnitt ein Markt pro 38.000 Einwohner. Die Geschichte reicht über 150 Jahre zurück, beginnend mit den Kerosinlampen-Märkten in Dadaocheng während der Qing-Dynastie. 1987 wurde der Lihe-Nachtmarkt in Kaohsiung zum ersten staatlich geplanten Touristen-Nachtmarkt Taiwans. Eine Schale Auster-Omelett für NT$50 verbindet die Konsumenten mit der Austernzuchtindustrie, die jährlich etwa 20.000 Tonnen produziert, wovon ein Drittel an Nachtmärkte geliefert wird; japanische Takoyaki wurden in Fengjia zu taiwanesischen Varianten umgewandelt, und Bubble Tea ist eine reine taiwanische Erfindung. Nachtmärkte sind nicht nur Orte zum Essen, sondern der beste Beweis für Taiwans Soft Power.'
 date: 2026-03-21
 category: 'Food'
-tags: ['Nachtmarkt', 'Straßenküche', 'Kultur', 'Tourismus', 'Volksleben']
+tags: ['Nachtmarkt', 'Snacks', 'Kultur', 'Tourismus', 'Alltagskultur']
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 image: '/article-images/food/shilin-night-market-crowd-2015.webp'
-imageAlt: 'Menschenmengen am Shilin-Nachtmarkt'
+imageAlt: 'Menschenmassen auf dem Shilin-Nachtmarkt'
 imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-09T14:15:07+08:00'
+translatedAt: '2026-12-18T20:53:53.918757+00:00'
 ---
 
 # Nachtmarktkultur Taiwans

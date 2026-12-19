@@ -1,21 +1,21 @@
 ---
-title: 'Trà thảo dược: Một cửa hàng thuốc dân gian không bảng hiệu của Đài Loan'
-description: 'Trà thảo dược không phải một công thức cố định, mà là một cách để đưa cỏ hoang, chợ địa phương, tình cảm người thân và niềm tin về sức khỏe vào đời sống hằng ngày của Đài Loan.'
+title: 'Trà thảo mộc: Một hiệu thuốc dân gian không biển hiệu tại Đài Loan'
+description: 'Một hiệu thuốc dân gian không biển hiệu tại Đài Loan, trà thảo mộc không có công thức cố định nhưng đã trở thành hương vị quen thuộc qua nhiều thế hệ. Có hơn 200 loại thực vật dược liệu có thể dùng làm trà, trong đó khoảng gần 100 loại được sử dụng thường xuyên; ngõ Thanh Thảo (Qingcao Xiang) tại phố Tây Xương, khu Wanhua đã gói gọn nguyên liệu, tri thức và sự tin tưởng vào cùng một khu phố, nơi tiệm trà thảo mộc Lão Tế An còn chuyển mình thành một quán trà thảo mộc theo phong cách chữa lành. "Giải nhiệt, hạ hỏa" là ngôn ngữ của đời sống chứ không phải lời cam kết y tế, khi mà vào năm 2023, Cục Quản lý Thực phẩm và Dược phẩm đã thực hiện dự án thanh tra kiểm tra 371 cơ sở kinh doanh đồ uống pha chế tại chỗ. Thành phần thực sự của tách trà này không phải là cỏ cây, mà là ký ức về một địa danh nơi "có người biết cách kết hợp chúng lại với nhau".'
 date: 2026-08-25
 category: 'Food'
-tags: ['trà thảo dược', 'kiến thức dân gian', 'Hoàn Hóa']
+tags: ['Trà thảo mộc', 'Tri thức dân gian', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-25
 lastHumanReview: false
 readingTime: 8
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-18T18:53:14.380486+00:00'
 ---
 
 Vào mùa hè ở Hoàn Hóa, Đài Bắc, khu vực phố Tây Xương vẫn có thể nhìn thấy những bó lá to buộc chặt treo ở cửa cửa hàng. Những chiếc lá này không phải trang trí của cửa hàng hoa, mà là kệ hàng của cửa hàng thảo dược. Những cái lọ, kéo, cân và nồi lớn trong cửa hàng biến một loại "uống trà" thành giống như một cuộc khám phá. Điều kỳ lạ nhất ở trà thảo dược ở Đài Loan, chính là nó không có công thức cố định, nhưng lại được nhiều thế hệ công nhân viên công nhân công nhân viên công nhân công nhân viên công nhân nhận biết như là cùng một loại hương vị. [^1] [^2]
