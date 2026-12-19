@@ -1,16 +1,16 @@
 ---
-title: 'Ray (YouTuber)'
-description: 'O estudante do ensino médio de Taiwan nascido em 2005, Hsu Chen-jui (許宸睿), tornou-se viral durante uma viagem escolar ao Japão com a frase "My name is Ray, I''m from Taiwan". Atualmente com mais de 2,7 milhões de seguidores na Twitch e 1,43 milhão de inscritos no YouTube, ele levou o passaporte de Taiwan, macarrão com carne bovina e chá de bolhas para um vídeo popular da GQ americana, assinou com a Adidas para lançar sua marca pessoal RUEI, e mais tarde anunciou a aposentadoria para investir em uma clínica odontológica, mostrando ao mundo as possibilidades dos jovens de Taiwan.'
+title: 'Ray: O jovem taiwanês que disse "Eu venho de Taiwan" no cenário de streaming dos EUA'
+description: 'Streamer amador de Taiwan, Ray (Hsu Chen-jui), nasceu em 2005. Em julho de 2023, durante uma viagem escolar ao Japão, sua frase "My name is Ray, I''m from Taiwan" o tornou viral, levando-o ao grupo AMP e a milhões de seguidores. Em 2025, exibiu seu passaporte da República da China (Taiwan) na GQ, lançou a marca RUEI com a Adidas e venceu o The Streamer Awards. Após anunciar sua aposentadoria em outubro de 2025 para investir em uma clínica odontológica em Atlanta, ele provou que os jovens de Taiwan podem conquistar o mundo.'
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'YouTuber',
-    'streamer',
+    'Streamer',
     'Twitch',
     'Kai Cenat',
-    'criador digital',
-    'imagem internacional de Taiwan',
+    'Criador Digital',
+    'Imagem Internacional de Taiwan',
     'AMP',
   ]
 subcategory: '數位與媒體'
@@ -21,65 +21,65 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/Ray.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:7bb33d5e90715777'
-sourceBodyHash: 'sha256:bfea2eb77a7d1c05'
-translatedAt: '2026-08-05T00:31:25+08:00'
+sourceCommitSha: 'eefa7d218d'
+sourceContentHash: 'sha256:43af240dcd6499a6'
+sourceBodyHash: 'sha256:8534564c871aadef'
+translatedAt: '2026-12-19T15:38:43+08:00'
 ---
 
-# Ray (YouTuber)
+# Ray: O jovem taiwanês que disse "Eu venho de Taiwan" no cenário de streaming dos EUA
 
 > **Resumo em 30 segundos:**  
-> Nascido em 31 de outubro de 2005 em Taiwan, Hsu Chen-jui (Rayasianboy), estudante da Tamkang Senior High School (淡江高中) em Nova Taipé. Em julho de 2023, durante uma viagem escolar ao Japão, abordou ousadamente o streamer americano Kai Cenat do lado de fora de um 7-Eleven dizendo "My name is Ray, I'm from Taiwan"; o trecho explodiu instantaneamente. Ele juntou-se ao grupo AMP, acumulando atualmente mais de 2,7 milhões de seguidores na Twitch e 1,43 milhão de inscritos no YouTube (RAY LIVE). Em 2025, apareceu em vídeo da GQ exibindo o passaporte de Taiwan e a culinária local, assinou com a Adidas para lançar a marca de vestuário pessoal RUEI, ganhou o prêmio "Best IRL Streamer" no The Streamer Awards e, posteriormente, anunciou a aposentadoria do streaming para investir em uma clínica odontológica em Atlanta.
+> Hsu Chen-jui (Rayasianboy), nascido em 31 de outubro de 2005, em Taiwan, é um estudante do colégio Tamkang, em Nova Taipei. Em julho de 2023, durante uma viagem escolar ao Japão, ele abordou corajosamente o streamer americano Kai Cenat em frente a uma loja 7-Eleven dizendo: "My name is Ray, I'm from Taiwan", e o vídeo viralizou instantaneamente. Ele juntou-se ao grupo AMP e atualmente possui mais de 2,7 milhões de seguidores na Twitch e 1,43 milhão de inscritos no YouTube (RAY LIVE). Em 2025, apareceu em um vídeo da GQ exibindo seu passaporte taiwanês e gastronomia local; assinou com a Adidas para lançar sua marca de roupas RUEI e venceu o prêmio de "Melhor Streamer de IRL" no The Streamer Awards, antes de anunciar sua aposentadoria para investir em uma clínica odontológica em Atlanta.
 
-## Por que é importante
+## Por que isso é importante
 
-Um estudante comum do ensino médio de Taiwan, sem agência de talentos, sem embalagem de celebridade, apenas com uma frase em inglês e uma dose de coragem na rua, foi da Tamkang High School para o círculo de streaming dos EUA, brincando com Kai Cenat e membros da AMP, e levando o cotidiano de Taiwan diretamente para as lentes internacionais. Não é apenas uma história de explosão pessoal de popularidade; permite ver a trajetória real dos jovens de Taiwan na era digital — se você se atreve a sair, o mundo responde.
+Um estudante comum de Taiwan, sem agência de talentos ou marketing profissional, usou apenas um pouco de inglês e coragem nas ruas para sair do colégio Tamkang e entrar no cenário de streaming dos EUA. Ao interagir com Kai Cenat e membros da AMP, ele levou o cotidiano de Taiwan diretamente para as câmeras internacionais. Isso não é apenas uma história de fama individual, mas um exemplo do caminho real que os jovens de Taiwan percorrem na era digital: se você tiver a coragem de se posicionar, o mundo responderá.
 
-## Conteúdo principal
+## Conteúdo Principal
 
-### Origem: da quadra de basquete às ruas do Japão
+### Origem: Da quadra de basquete às ruas do Japão
 
-Ray gostava de esportes desde criança, jogou futebol primeiro e depois migrou para o basquete, atuando como armador na equipe da Tamkang High School. Em julho de 2023, durante a viagem escolar a Tóquio, encontrou Kai Cenat transmitindo ao vivo em frente a uma loja de conveniência; aproximou-se e se apresentou. O breve diálogo foi capturado pela transmissão e viralizou rapidamente nas comunidades ocidentais. Kai chegou a voar até Taiwan para participar da formatura de Ray em junho de 2024; essa amizade transfronteiriça foi apelidada pela mídia de versão moderna da dupla de _Hora do Rush_ (尖峰時刻).
+Ray sempre gostou de esportes; começou no futebol e depois migrou para o basquete, atuando como armador na equipe do colégio Tamkang. Em julho de 2023, durante uma viagem escolar a Tóquio, no Japão, ele encontrou Kai Cenat fazendo uma transmissão ao vivo em frente a uma loja de conveniência. Ray aproximou-se para se apresentar e esse breve diálogo foi capturado pela live, espalhando-se rapidamente pelas redes sociais do Ocidente. Posteriormente, Kai viajou especialmente para Taiwan para participar da formatura de Ray em junho de 2024, uma amizade transnacional que a mídia descreveu como uma versão moderna de uma dupla de filmes de comédia.
 
-### Virada-chave: de anônimo a fenômeno internacional
+### A virada: De amador a fenômeno internacional
 
-A partir de 2024, lançou oficialmente o canal na Twitch _rayasianboy_, com conteúdo focado em interação diária, jogos e vlogs; integrou-se rapidamente ao coletivo americano AMP e tornou-se membro da Clover House. Trabalhos representativos incluem o vídeo "10 Things Ray Can't Live Without" da GQ Sports (abril de 2025), no qual exibiu o passaporte da República da China (Taiwan), o macarrão zhajiangmian da Wei Lih (維力炸醬麵) e chá de bolhas; o vídeo entrou no top 5 dos mais vistos do YouTube nos EUA.
+A partir de 2024, ele abriu oficialmente o canal na Twitch `rayasianboy`, focando em interações cotidianas, jogos e vlogs, integrando-se rapidamente ao grupo de streamers americano AMP e tornando-se membro da Clover House. Um de seus trabalhos de destaque foi o vídeo "10 Things Ray Can't Live Without" para a GQ Sports (abril de 2025), no qual ele apresentou seu passaporte da República da China (Taiwan), macarrão instantâneo Wei Lile Zhajiang e chá com pérolas (bubble tea); o vídeo chegou ao top 5 de tendências do YouTube nos EUA.
 
-Em 2025, assinou parceria de longo prazo com a Adidas Basketball e lançou a marca de vestuário pessoal "RUEI" (derivado de seu nome próprio Ruei), que esgotou no lançamento; também colaborou com a BAPE como modelo. Em junho do mesmo ano, participou do jogo beneficente de basquete de criadores em Houston, acertando quatro bolas de três pontos (incluindo um arremesso do logotipo central da quadra); o narrador repetia "vindo de Taiwan", e o trecho espalhou-se amplamente nas redes. No fim de 2025, conquistou o prêmio "Best IRL Streamer" no The Streamer Awards, tornando-se o primeiro criador de Taiwan a receber a honraria.
+Em 2025, ele assinou uma parceria de longo prazo com a Adidas Basketball e lançou sua marca pessoal de vestuário, "RUEI" (derivado de seu nome original, Ruei), que esgotou imediatamente após o lançamento; ele também atuou como modelo em uma colaboração com a BAPE. Em junho do mesmo ano, participou de um jogo de basquete beneficente para criadores em Houston, onde acertou quatro cestas de três pontos (incluindo um "logo shot" do meio da quadra), com os narradores enfatizando constantemente que ele "vinha de Taiwan". No final de 2025, ele conquistou o prêmio de "Melhor Streamer de IRL" no The Streamer Awards, tornando-se o primeiro criador de Taiwan a receber tal honraria.
 
-### Situação atual: vida nos EUA e nova direção
+### Situação atual: Vida nos EUA e novos rumos
 
-Posteriormente, Ray mudou-se para Atlanta, EUA, morando na mansão de conteúdo presenteada por Kai. Continua transmitindo na Twitch e no YouTube (RAY LIVE acumula mais de 430 milhões de visualizações); em outubro de 2025 anunciou a saída do mundo do streaming para investir em uma clínica odontológica em Atlanta, perseguindo o sonho de tornar-se dentista. No início de 2026, comprou à vista um Lamborghini Urus por cerca de 300 mil dólares.
+Ray mudou-se para Atlanta, nos Estados Unidos, residindo em uma mansão de conteúdo presenteada por Kai. Ele continuou suas transmissões na Twitch e no YouTube (o canal RAY LIVE acumulou mais de 430 milhões de visualizações), mas em outubro de 2025 anunciou sua saída do mundo do streaming para investir em uma clínica odontológica em Atlanta, buscando seu sonho de se tornar dentista. No início de 2026, ele comprou um Lamborghini Urus à vista por aproximadamente NT$ 9,5 milhões (cerca de US$ 300 mil).
 
 ### Desafios e controvérsias
 
-A ascensão meteórica trouxe pressão. Em março de 2025, pausou as transmissões alegando motivos de saúde mental (_mental break_), não serviço militar. Parte da linguagem usada nas lives, influenciada pela AMP, e a fala no programa de Logan Paul descrevendo a sociedade de Taiwan como "como NPCs" geraram discussão na comunidade taiwanesa. No fim de 2025, durante a premiação, perguntou à VTuber Ironmouse sobre sua "aparência real", gerando controvérsia de privacidade; Ray pediu desculpas depois, mas disse não entender o problema. A esses episódios, costuma responder com "cada um tem sua própria opinião".
+A fama rápida trouxe pressões. Em março de 2025, ele interrompeu as transmissões para esclarecer que se tratava de uma pausa para saúde mental (_mental break_), e não por serviço militar. Alguns de seus comentários influenciados pelo estilo da AMP, bem como uma declaração em um programa de Logan Paul descrevendo a sociedade de Taiwan como "parecida com NPCs", geraram debates na comunidade taiwanesa. No final de 2025, uma pergunta feita à VTuber Ironmouse sobre sua "aparência real" durante uma cerimônia de premiação também causou controvérsia sobre privacidade; Ray pediu desculpas posteriormente, embora tenha expressado confusão sobre o ocorrido. Ele costuma responder a esses incidentes dizendo que "cada um tem sua própria opinião".
 
-### Significado para Taiwan
+### O significado para Taiwan
 
-Toda vez que aparece diante de lentes internacionais, Ray menciona naturalmente ser de Taiwan, sendo apelidado pelos internautas de "melhor diplomata". De "estudante do ensino médio mais forte de Taiwan" a levar a gastronomia e a cultura taiwanesas para vídeos em alta nos EUA, ele prova que os jovens de Taiwan não precisam esperar que alguém os descubra — podem sair por conta própria e ser vistos pelo mundo.
+Sempre que aparece diante das câmeras internacionais, Ray menciona naturalmente que vem de Taiwan, o que lhe rendeu o apelido de "o diplomata mais forte" pelos internautas. De "estudante de ensino médio mais forte de Taiwan" a levar a culinária e a cultura do país para vídeos populares nos EUA, ele provou que os jovens taiwaneses não precisam esperar ser descobertos; eles podem ir até o mundo e serem vistos por ele.
 
 ## Referências
 
-- [Canal Ray na Twitch](https://www.twitch.tv/rayasianboy)
-- [Canal oficial RAY LIVE no YouTube](https://www.youtube.com/@RayLiveee)
-- [Instagram do Ray](https://www.instagram.com/rayasianboy_)
-- [Entrevista e vídeos da GQ Taiwan](https://www.gq.com.tw/article/gq-hype-ray-2025)
-- [História do YouTube em Taiwan ou artigos sobre criadores digitais (link futuro, se houver)]
+- [Canal da Twitch de Ray](https://www.twitch.tv/rayasianboy)
+- [Canal oficial do YouTube RAY LIVE](https://www.youtube.com/@RayLiveee)
+- [Instagram de Ray](https://www.instagram.com/rayasianboy_)
+- [Entrevista e vídeo da GQ Taiwan](https://www.gq.com.tw/article/gq-hype-ray-2025)
+- [História do YouTube em Taiwan ou artigos relacionados a criadores digitais (links futuros)]
 
-## Notas de rodapé
+## Referências
 
-1. Wikipédia (chinês) - Ray (YouTuber de Taiwan) (versão mais recente de 2026)  
-   https://zh.wikipedia.org/zh-tw/Ray_(%E8%87%BA%E7%81%A3YouTuber
+1. Wikipédia (Chinês) - Ray (YouTuber de Taiwan) (versão mais recente de 2026)  
+   https://zh.wikipedia.org/zh-tw/Ray_(%E8%87%BA%E7%81%A3YouTuber)
 
-2. Wikipédia (inglês) - Rayasianboy  
+2. Wikipédia (Inglês) - Rayasianboy  
    https://en.wikipedia.org/wiki/Rayasianboy
 
-3. GQ Taiwan / GQ Sports - Entrevista e vídeos de 2025  
+3. GQ Taiwan / GQ Sports Entrevista e vídeo de 2025  
    https://www.gq.com.tw/article/gq-hype-ray-2025
 
-4. The Streamer Awards - Registros oficiais (lista de vencedores de 2025)
+4. Registros oficiais do The Streamer Awards (lista de vencedores de 2025)
 
 5. SocialCounts / Social Blade (dados mais recentes de março de 2026)  
    Twitch: mais de 2,7 milhões de seguidores; YouTube RAY LIVE: 1,43 milhão de inscritos, 436 milhões de visualizações
