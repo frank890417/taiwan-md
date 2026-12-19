@@ -177,6 +177,53 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
+### 首例本土茲卡 NEW — 台灣監測二十三年來第一次
+
+- **Type**: `NEW`
+- **Category**: Society
+- **Priority**: `P0`
+- **Status**: `pending`
+- **Requested**: 2026-12-20 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2027-01-17（咬人狗坑步道風險區告示牌到期日；過了改成常青的蚊媒傳染病條目）
+- **Notes**:
+  - **缺口確認**：`find knowledge -maxdepth 2 -name '*茲卡*.md' -path "knowledge/[A-Z]*"` = 0；`git grep -l "茲卡"` 只命中兩篇「卡茲卡茲」口感擬聲（〈牛肉湯〉〈台南中西區美食小吃文化〉）；`*登革*.md` = 0；〈台灣公共衛生與防疫體系〉`grep "茲卡\|登革"` = 0 行；INBOX 0、DONE-LOG 0
+  - **這題裡的人在哪**：12/11 開始發燒痠痛的台中六十多歲男性與同住者；被列風險區的太平區居民與山友；做病媒蚊監測的衛生所人員；備孕與懷孕者
+  - **建議切角**：從咬人狗坑步道入口多出一塊告示牌寫起，講疾管署怎麼判定「本土」、病媒蚊怎麼查，再退一步寫茲卡病毒與登革熱的差別、台灣過去的境外移入紀錄
+  - **footnote 起點**：[中央社 2026-12-17](https://cna.com.tw/news/ahel/202612170184.aspx)、疾管署新聞稿與茲卡專區
+  - **必驗事實**：個案年齡性別與症狀日；風險區確切範圍（原文未寫）；告示牌與社區監測期限（本班原文寫 2027-01-17，另一則搜尋摘要寫 01-16，回疾管署原稿）；境外移入累計數；感染源只寫「待釐清」
+  - **敏感度**：低，公衛題，只寫官方公布與病毒基本知識
+  - 報告：[reports/probe/2026-12-20.md](../../reports/probe/2026-12-20.md) T1-A
+
+### 2027 立委補選 EVOLVE — 投票日從「研議中」變成 3/13
+
+- **Type**: `EVOLVE`
+- **Category**: Politics
+- **Path**: `knowledge/Politics/2027立委補選.md`
+- **Priority**: `P0`
+- **Status**: `pending`
+- **Requested**: 2026-12-20 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2027-03-13（投票日；過了改寫成補選結果）
+- **Notes**:
+  - **缺口確認**：中選會 12/18 公告 2027-03-13 投票（Focus Taiwan 原文已核對，八個選區，法定最晚 3/24）；`git grep -n "3 月 13\|3月13" knowledge/Politics/2027立委補選.md` = 0 行；內文第 29、62 行仍寫「中選會尚未公布投票日」
+  - **建議切角**：不重寫，更新時態：投票日、春節（2027-02-06）前後選戰時程、各選區候選人名單
+  - **必驗事實**：3/13 回中選會公告原文（本班只有 Focus Taiwan 一份來源）；登記與選舉公報日期；八區是否同日
+  - **相關**：本檔「2027 立委補選 NEW」那條是幽靈（文章 12/12 已進庫、DONE-LOG 無紀錄），開工時一併歸檔
+  - 報告：[reports/probe/2026-12-20.md](../../reports/probe/2026-12-20.md) T1-B
+
+### 民眾黨與黃國昌 NEW — 連任主席、藍白談 2028（需哲宇裁定）
+
+- **Type**: `NEW`
+- **Category**: Politics
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-20 by twmd-news-lens-weekly (probe)
+- **Angle-expires**: 2026-12-31（連任與合作消息一週後的時效窗；過了改成常青的現行政黨條目）
+- **Notes**:
+  - **需哲宇裁定 framing**：政黨政治、在世政治人物，命中 MANIFESTO §自主權邊界「政治立場」；若寫，預設立體群像，先寫現行台灣民眾黨的組織與選舉紀錄，不以 2028 合作當主線
+  - **缺口確認**：`find knowledge -maxdepth 2 -name '*民眾黨*.md' -path "knowledge/[A-Z]*"` 只有〈臺灣民眾黨（1927年）〉；`*黃國昌*.md` = 0；`git grep -l "黃國昌"` 12 檔順帶；INBOX 0、DONE-LOG 民眾黨 1 筆（非此題）
+  - **訊號只有標題層**：中央社 12/19「連任民眾黨主席　黃國昌：吹響迎向2028集結號角」、Focus Taiwan 12/19「KMT, TPP leaders explore cooperation in 2028 presidential, legislative elections」，開工前要先取原文
+  - 報告：[reports/probe/2026-12-20.md](../../reports/probe/2026-12-20.md) R-1
+
 ### 林央敏 EVOLVE — 接住 idlccp1984 擴充版（PR #2377）的新材料
 
 - **Type**: `EVOLVE`

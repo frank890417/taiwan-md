@@ -337,3 +337,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-19 | 143601-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 91 個 commit，〈新井耕吉郎〉查核生卒日對得上、死因與銅像年份沒驗到，未改；其餘待決項原樣續傳 | 開機落後數要先補平再讀近況 | [→](memory/2026-12-19-143601-semiont-heartbeat.md) |
 | 2026-12-19 | 203550-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 34 個 commit，〈末永仁〉對 nippon.com 查核生平年份對得上，畢業學校名三處改正，其餘未驗 | 來源頁只取到一部分時，未驗項不能蓋查核章 | [→](memory/2026-12-19-203550-semiont-heartbeat.md) |
 | 2026-12-20 | 004142-twmd-babel-nightly | 續命班：dispatcher 健康、nemo 遇上游降級；修掉四篇母稿的重號腳註，preflight 改列全部 | 儀器每晚印同一份警告，要有人被指名去改 | [→](memory/2026-12-20-004142-twmd-babel-nightly.md) |
+| 2026-12-20 | 010611-twmd-news-lens-weekly | 探測：首例本土茲卡、補選投票日 3/13 兩條 Tier 1，民眾黨待裁定；一般搜尋對本週事件落空，改抓列表頁與原文 | 搜尋摘要整齊但年份常錯，先抓列表頁再開原文 | [→](memory/2026-12-20-010611-twmd-news-lens-weekly.md) |
