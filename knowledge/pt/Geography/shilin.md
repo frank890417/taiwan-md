@@ -1,33 +1,33 @@
 ---
-title: 'Shilin: a terra dos Ketagalan, o templo das lutas entre Zhangzhou e Quanzhou, e agora o mercado noturno mais concorrido de Taipé todas as noites'
-description: 'Às 19h30, turistas coreanos no cruzamento do Mercado Noturno de Shilin tiram selfies com frango frito gigante, enquanto ao lado o Templo Cixian, no nº 84 da Rua Danan, completa 230 anos desde sua fundação no primeiro ano de Jiaqing (1796). Em 1859, nono ano de Xianfeng, gente de Zhangzhou foi expulsa desta rua pelo fogo posto por gente de Quanzhou; em 1860, ano gengshen, Pan Yongqing traçou no Xiashulin as quatro ruas ortogonais Dongs, Dans, Xis e Beis, colocando o templo exatamente no centro. Em 1909, os japoneses construíram um mercado defronte ao templo; em 1955, o Cinema Yangming inaugurou na Rua Wenlin; em 1992, o frango frito gigante Hot-Star foi inventado em Taichung; em 1999, entrou em Shilin. Em 2002, demoliram as ampliações do pós-guerra; em 2011, o novo mercado entrou em operação; a praça de alimentação subterrânea funciona em dois turnos, da manhã à noite. O templo permanece no local original, mas a seus pés duas cidades se revezam a cada dia.'
+title: 'Shilin: Território de Ke-ta-gra-lan, o templo dos conflitos entre Zhangzhou e Quanzhou e a noite mais movimentada de Taipé'
+description: 'Às 19h30, turistas coreanos tiram selfies com frango frito no Shilin Night Market; ao lado, o Templo Cixian (nº 84 da Danan Road) completa 230 anos em 2026. De conflitos de clãs em 1859 à modernização do mercado, a história de Shilin sobrepõe camadas de tempo sob os pés dos visitantes.'
 date: 2026-05-21
 category: 'Geography'
 tags:
   [
     'Shilin',
-    'Mercado Noturno de Shilin',
+    'Shilin Night Market',
     'Taipé',
     'Templo Cixian',
-    'bairro histórico',
-    'Bazhilan',
-    'Comunidade Mashaowong',
-    'povo Ketagalan',
-    'lutas Zhangzhou-Quanzhou',
-    'Pan Yongqing',
+    'distrito histórico',
+    'Bazilan',
+    'Comunidade Ma-shao-weng',
+    'povo Ke-ta-gra-lan',
+    'conflitos Zhangzhou-Quanzhou',
+    'Pan Yong-qing',
     'Mercado de Shilin',
-    'Cinema Yangming',
-    'Qishan',
-    'Seis Senhores',
+    'Cinema Yang-ming',
+    'Zhishan Yan',
+    'Seis Mestres',
     'Residência Oficial de Shilin',
-    'Templo Shennong',
-    'Hot-Star Frango Frito',
-    'série bairros históricos',
+    'Templo Shen-nong',
+    'Hot-Star Large Fried Chicken',
+    'série distritos históricos',
   ]
 subcategory: '歷史街區 / 台北市士林區'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-05-21
+lastVerified: 2026-12-18
 lastHumanReview: false
 readingTime: 22
 researchReport: 'reports/research/2026-05/shilin.md'
@@ -39,263 +39,265 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_20100
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/士林.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:fa3c9da0d146b3a4'
-sourceBodyHash: 'sha256:18f3978bd2f84e6f'
-translatedAt: '2026-07-30T03:55:56+08:00'
+sourceCommitSha: '43ce7023e3'
+sourceContentHash: 'sha256:033b74f55e59325b'
+sourceBodyHash: 'sha256:eac7d00bff2d59a7'
+translatedAt: '2026-12-19T11:53:25+08:00'
 ---
 
-# Shilin: a terra dos Ketagalan, o templo das lutas entre Zhangzhou e Quanzhou, e agora o mercado noturno mais concorrido de Taipé todas as noites
+# Shilin: Território de Ke-ta-gra-lan, o templo dos conflitos entre Zhangzhou e Quanzhou e a noite mais movimentada de Taipé
 
-> **Visão geral em 30 segundos:** Shilin chamava-se originalmente "Bazhilan" (Pattsiran), transliteração do ketagalan para "fonte termal"; antes da chegada dos han, era o território da comunidade Mashaowong. No primeiro ano de Jiaqing (1796), gente de Zhangzhou ergueu o Templo Tianhou na Rua Zhilan; no nono ano de Xianfeng (1859), gente de Quanzhou invadiu e queimou a rua inteira junto com o templo. O gentry Pan Yongqing (1820-1873) liderou, em 1860 (ano gengshen), a mudança da vila para Xiashulin, reconstruindo o templo no centro e traçando as quatro ruas ortogonais Dongs, Dans, Xis e Beis; nos cantos das ruas instalou pequenas portas de defesa contra novo ataque dos quanzhou[^1]. Em 1864 (terceiro ano de Tongzhi), o templo foi reconstruído no local atual; em 1880 (sexto ano de Guangxu), adotou do _Livro dos Documentos_ "xian yu xiaomin" ("harmonia com o povo miúdo") o nome "Cixian"[^2]. Em 1909, os japoneses instalaram um mercado defronte ao templo; em 1915, o mercado de tijolos ficou pronto; ambulantes foram ocupando o adro até o templo erguer muro para preservar um estreito pedaço de terra[^3]. Em 1955, o Cinema Yangming inaugurou na Rua Wenlin; em 1992, o frango frito gigante Hot-Star foi inventado em Taichung; em 1999, entrou no Mercado Noturno de Shilin. Em 2002, a prefeitura demoliu as coberturas do pós-guerra; em 2011, o novo mercado entrou em operação; em 24 de dezembro de 2011, a praça de alimentação subterrânea iniciou operação experimental[^3]. Em 2024, pesquisa de turismo mostrou que Shilin foi ultrapassado por Raohe, caindo para segundo em Taipé[^4], mas o Cixian, desde sua mudança para o local atual em 1864, já completou 162 anos na Rua Danan nº 84. Este artigo quer dizer: às 19h30, quando você está no cruzamento do Mercado Noturno de Shilin mordendo o frango frito, sob seus pés pisam simultaneamente o asfalto da Rua Wenlin, a área de atividade dos Ketagalan de Mashaowong 400 anos atrás, o local escolhido pelo Cixian 230 anos atrás, a malha deixada pelo mercado de 1909 dos japoneses. Três camadas de tempo comprimidas em 400 metros, ninguém te mostra, mas todas estão lá.
+> **Resumo em 30 segundos:** O antigo nome de Shilin era "Bazilan" (Pattsiran), uma transliteração do termo Ke-ta-gra-lan para "águas termais". Antes da chegada dos Han, esta era a terra da comunidade Ma-shao-weng. Em 1796, no primeiro ano do reinado de Jiaqing, pessoas de Zhangzhou construíram o Templo Tianhou na rua Zhilan; em 1859, no nono ano de Xianfeng, pessoas de Quanzhou invadiram e queimaram toda a rua, incluindo o templo. Em 1860, o cavalheiro Pan Yong-qing (潘永清) liderou a migração da vila para Xiaoshulin, desenhando quatro ruas retas — Dadong, Danan, Daxin e Dabe — com o templo no centro, instalando pequenos portões nos cantos para evitar novas invasões de Quanzhou[^1]. Em 1864, o templo foi reconstruído no local atual; em 1880, o nome foi alterado para Templo Cixian (慈諴宮), inspirado nos clássicos sobre "confortar o povo"[^2]. Em 1909, os japoneses construíram um mercado em frente ao templo; em 1915, o mercado de tijolos foi concluído, e os vendedores ocuparam a praça do templo até que este construísse muros para preservar um pequeno espaço[^3]. Em 1955, o Cinema Yang-ming inaugurou na Wenlin Road; em 1992, o Hot-Star Large Fried Chicken foi inventado em Taichung e chegou ao Shilin Night Market em 1999. Em 2002, as estruturas de cobertura do pós-guerra foram demolidas; em 2011, o novo mercado foi inaugurado e a praça gastronômica subterrânea iniciou operações[^3]. Em 2024, pesquisas turísticas mostraram que Shilin caiu para o segundo lugar em popularidade em Taipé, atrás de Raohe, e em 2025 caiu para o terceiro lugar[^4]. No entanto, desde que o Templo Cixian se estabeleceu no local atual em 1864, ele permanece no nº 84 da Danan Road há 162 anos. O que este artigo quer dizer é: às 19h30, quando você estiver na entrada do Shilin Night Market mordendo um frango frito, o que você pisa não é apenas o asfalto da Wenlin Road, mas a área de atividade da comunidade Ke-ta-gra-lan Ma-shao-weng de 400 anos atrás, o local escolhido pelo Templo Cixian há 230 anos e o traçado do mercado deixado pelos japoneses em 1909. Três camadas de tempo comprimidas em 400 metros; ninguém te mostra isso, mas tudo está lá.
 
-![Fachada do Sanchuan do Templo Cixian de Shilin, reconstruído no local atual em 1864 (terceiro ano de Tongzhi), arquitetura minnan preservada na grande reforma de 1927-1937. O Cixian, desde sua fundação no primeiro ano de Jiaqing (1796) até 2026, completa 230 anos, 79 anos antes da criação da Prefeitura de Taipé pela corte Qing em 1875.](/article-images/geography/shilin-cixian-temple-2010.webp)
-_Templo Cixian de Shilin, Sanchuan. Foto: 龍本, 2010-02-13. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_20100213.jpg) (CC BY-SA 3.0)._
+![Fachada do Salão Sanchuan do Templo Cixian, reconstruído no local atual em 1864 (terceiro ano de Tongzhi). Uma arquitetura de estilo Minnan preservada após uma grande reforma entre 1927 e 1937.](/article-images/geography/shilin-cixian-temple-2010.webp)
+_Salão Sanchuan do Templo Cixian, Shilin. Foto: Longben, 13-02-2010. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_20100213.jpg) (CC BY-SA 3.0)._
 
-## Às 19h30, o sino do Cixian ressoa
+## Às 19h30, o sino do Templo Cixian ressoa
 
-Saindo da Estação Jiantan, saída 1, em direção ao Mercado Noturno de Shilin, depois de cruzar o semáforo da Rua Behe, você entra por volta das 18h30 no "mercado noturno de Taipé". As ruas Wenlin, Dongda e Danda delimitam este quarteirão; barracas se alinham bumper-to-bumper, brasas de linguiça grelhada começam a subir, chapas de omelete de ostra começam a aquecer. Por volta das 19h30, a multidão atinge o primeiro pico: turistas coreanos com celulares, grupos japoneses seguindo bandeirinhas de guias, famílias do Sudeste Asiático saindo da Jiantan, universitários taipeses entrando das estações de transferência na periferia. No ar, cheiro misto de fritura, açúcar, pimenta, fezes (cuidado com tampas de bueiro ao seu lado).
+Ao sair da saída 1 da estação metro Jiantan em direção ao Shilin Night Market e atravessar o semáforo na Jihé Road, você provavelmente entrará na "Taipé noturna" por volta das 18h30. O espaço delimitado pelas ruas Wenlin, Dadong e Danan começa a ganhar vida: carrinhos de comida são posicionados um após o outro, o carvão para as salsichas começa a fumegar e as chapas para as omeletes de ostra começam a aquecer. Por volta das 19h30, a multidão atinge o primeiro pico: turistas coreanos com seus celulares, grupos japoneses seguindo bandeiras de guias, famílias do sudeste asiático saindo da estação Jiantan e estudantes universitários locais vindos dos terminais de ônibus periféricos. O ar é uma mistura de fritura, açúcar, pimenta e... esgoto (cuidado onde pisa para não acertar um bueiro).
 
-Se neste momento você virar a esquina e entrar no nº 84 da Rua Danda, ouvirá outro som.
+Se, nesse horário, você virar a esquina em direção ao nº 84 da Danan Road, ouvirá um som diferente.
 
-O Sanchuan do Cixian está aceso[^5]. O salão principal venera Mazu; naquela noite não havia festa, mas o templo recebia fiéis esparsos. Do adro olha-se para fora: a leste, além da Rua Wenlin; ao norte, além da Rua Beida; ao sul, além da Rua Danda; a oeste, além da Rua Xida: as quatro ruas cercam o templo num centro ortogonal perfeito. Quem queima incenso no salão principal ergue a cabeça e vê a placa de karaokê na diagonal, o vapor de óleo da barraca de frango ao lado, ouve o dono da barraca gritar "Coreano OK" para turistas.
+O Salão Sanchuan do Templo Cixian está iluminado[^5]. O salão principal é dedicado à Deusa Mazu; embora não seja um dia de festival, ainda há fiéis ocasionais. Olhando da praça do templo para fora: a leste está a Wenlin Road, ao norte a Dabe Road, ao sul a Danan Road e a oeste a Daxin Road. As quatro ruas cercam o templo como um centro retangular perfeito. Quem acende incenso no salão principal pode ver o letreiro de uma KTV na diagonal, sentir o cheiro da fritura das barracas vizinhas e ouvir os donos de bancas gritando para os turistas: "Korean OK!".
 
-Mas quem fica no centro do adro são sobretudo idosos moradores da redondeza, famílias jovens, trabalhadores que saem tarde. Para eles, **o mercado noturno é "lá fora", o templo é "aqui dentro"**.
+Mas a maioria das pessoas na praça do templo são idosos que moram por perto, famílias jovens ou trabalhadores que saíram tarde do escritório. Para eles, **o mercado noturno é o "lado de fora", mas o templo é o "interior"**.
 
-Há quanto tempo o templo reza? No primeiro ano de Jiaqing (1796), gente de Zhangzhou ergueu o Templo Tianhou na Velha Rua Zhilan (antecessor do Cixian); até 2026, 230 anos[^1]. 79 anos antes da corte Qing criar a Prefeitura de Taipé em 1875[^6], 99 anos antes da chegada dos japoneses em 1895, 153 anos antes da retirada do Governo Nacionalista para Taiwan em 1949.
+Há quanto tempo o templo existe? Em 1796, no primeiro ano de Jiaqing, os Zhangzhouenses construíram o Templo Tianhou na antiga rua Zhilan (precursor do Cixian); em 2026, ele completará 230 anos[^1]. Isso é 79 anos antes da administração Qing estabelecer a Prefeitura de Taipé em 1875[^6], 99 anos antes dos japoneses chegarem a Taiwan em 1895 e 153 anos antes da transferência do governo nacional para Taiwan em 1949.
 
-> **📝 Nota do curador:** Guias turísticos descrevem o Mercado Noturno de Shilin como "o maior de Taiwan", "visita obrigatória para turistas internacionais", e param por aí. Mas essa narrativa omite uma coisa: o mercado noturno é subproduto de um templo de 230 anos. Em 1864, quando o Cixian foi reconstruído no local atual, Pan Yongqing planejou a praça diante do templo como "local de comércio agrícola e pesqueiro"[^7], ou seja, templo e feira nasceram como uma mesma receita espacial. Em 1909, os japoneses puseram o mercado defronte; no pós-guerra, o mercado noturno transbordou das imediações do mercado; nos anos 1990, começou a turistificação; tudo isso são resultados físicos daquela malha ortogonal de 1860. **O mercado noturno é filho que o templo gerou, só que o filho agora é muito mais alto que a mãe.**
+> **📝 Nota do Curador:** Os guias turísticos descrevem o Shilin Night Market como "o maior de Taiwan" ou "parada obrigatória para turistas internacionais", e param por aí. Mas essa narrativa omite um fato: o mercado noturno é um subproduto de um templo de 230 anos. No momento em que o Templo Cixian foi reconstruído no local atual em 1864, Pan Yong-qing planejou a praça à frente do templo como um "local de comércio agrícola e pesqueiro"[^7]. Isso significa que o templo e o mercado sempre foram parte da mesma fórmula espacial. O mercado japonês em 1909, o transbordamento das barracas para os arredores após a guerra e a turistificação nos anos 1990 são todos resultados físicos do planejamento de grade feito em 1860. **O mercado noturno é o filho que nasceu do templo; apenas o filho cresceu muito mais que a mãe.**
 
-## A fonte termal de Mashaowong, Bazhilan, Shilin
+## As águas termais da comunidade Ma-shao-weng, Bazilan e Shilin
 
-"Shilin" (Floresta de Eruditos) é nome posterior.
+"Shilin" é um nome posterior.
 
-Antes dos han, esta terra era da comunidade Mashaowong dos Ketagalan. A Wikipédia resume em uma frase: "O distrito de Shilin era originalmente área de residência da comunidade pingpu 'Mashaowong'"[^8]. Mashaowong (transliteração do chinês; pinyin ketagalan comum em Kimassauw, Kimasaon, entre outras grafias) era um importante aglomerado ketagalan no norte da bacia de Taipé[^8]. Hoje, da Estação Jiantan a Qishan, era sua área de pesca, caça e cultivo de milho.
+Antes da chegada dos Han, esta terra pertencia à comunidade Ma-shao-weng do povo Ke-ta-gra-lan. A Wikipédia descreve brevemente: "O distrito de Shilin era originalmente o local de residência da comunidade 'Ma-shao-weng' do povo indígena de planície"[^8]. A comunidade Ma-shao-weng (transliterada para caracteres chineses, com variações como Kimassauw ou Kimasaon no sistema Ke-ta-gra-lan) era um assentamento importante ao norte da bacia de Taipé[^8]. Hoje, a área entre a estação Jiantan e Zhishan Yan era o território onde eles pescavam, caçavam e cultivavam milhete.
 
-Com a entrada dos han, o lugar passou a chamar-se "Bazhilan". "O distrito de Shilin chamava-se antigamente 'Bazhilan' (Pattsiran), que em ketagalan significa 'fonte termal'"[^8], cita a Wikipédia textualmente. Pattsiran transliterado para caracteres chineses sobrepôs-se à descrição han de "floresta exuberante", virando "Bazhilianlin", "Bazhilanlin", depois simplificado para "Bazhilan", "Bazhilan" ou apenas "Zhilan"[^8]. Uma única palavra ketagalan, transliterada pelos han em quatro variantes, cada uma carregando um pouco da imaginação han.
+Após a colonização Han, o local foi chamado de "Bazilan". A Wikipédia cita: "O antigo nome do distrito de Shilin era 'Bazilan' (Pattsiran), que significa 'águas termais' em Ke-ta-gra-lan"[^8]. O termo _Pattsiran_, ao ser transliterado para caracteres chineses, fundiu-se com a descrição Han de "floresta densa", tornando-se variações como "Bazilan Lin" ou apenas "Zhilan"[^8]. Uma única palavra Ke-ta-gra-lan foi transformada em quatro variantes pelos Han, cada uma adicionando um pouco da imaginação chinesa.
 
-"Shilin" surge só no fim do século XIX.
+O nome "Shilin" surgiu apenas no final do século XIX.
 
-Após as lutas Zhangzhou-Quanzhou de 1859 (detalhadas na próxima seção), gente de Zhangzhou fugiu da "Velha Rua Zhilan" (hoje arredores do Templo Shennong) e reconstruiu no "Xiashulin"[^9]. "Xiashulin" era apenas descritivo: margem sul do rio Keelung, trecho a jusante com mais árvores. Mas em minnan "shulin" (floresta) e "shilin" (floresta de eruditos) soam igual; somado ao fato de Pan Yongqing (1820-1873) e seus conterrâneos, sob sua liderança, valorizarem educação, academias e exames imperiais, a gentry rebatizou a nova rua "Shilin", no sentido de "eruditos como floresta"[^10].
+Após os conflitos entre Zhangzhou e Quanzhou em 1859 (detalhados adiante), os Zhangzhouenses fugiram da antiga rua Zhilan (onde hoje fica o Templo Shen-nong) e reconstruíram-se na área de Xiaoshulin[^9]. "Xiaoshulin" era apenas descritivo: a parte baixa do rio Keelung com mais árvores. No entanto, em dialeto Minnan, "Shulin" (floresta) soa como "Shilin". Somado ao fato de que o cavalheiro Pan Yong-qing (1820-1873) incentivou a educação e os exames literários sob seu planejamento, os intelectuais renomearam a nova rua como "Shilin", com o sentido de "eruditos como uma floresta" (士子如林)[^10].
 
-O nome desta terra nunca parou de ser sobreposto. Ketagalan "fonte termal" (Pattsiran) → han "Bazhilan"/"Zhilan" (transliteração + imaginação florestal) → nova rua de refugiados pós-guerra "Xiashulin"/"Shilin" (topografia + eruditos) → Rua Shilin, Distrito Qixing, Província de Taipé, era japonesa (1933) → Vila Shilin, Condado de Taipé, pós-guerra (1946) → 1968, incorporada a Taipé, vira "Distrito Shilin"[^11].
+Os nomes desta terra foram sendo sobrepostos: Ke-ta-gra-lan "águas termais" (_Pattsiran_) $\rightarrow$ Han "Bazilan/Zhilan" (transliteração + imaginação de floresta) $\rightarrow$ Pós-guerra "Xiaoshulin/Shilin" (topografia + eruditos) $\rightarrow$ Período japonês "Rua Shilin, Distrito de Shichisei, Província de Taihoku" (1933) $\rightarrow$ Pós-guerra "Vila Shilin, Condado de Taipé" (1946) $\rightarrow$ 1968, torna-se o "Distrito de Shilin" em Taipé[^11].
 
 Sete nomes, quatrocentos anos, a mesma terra.
 
-## 1859: Gente de Quanzhou queimou a Velha Rua Zhilan
+## 1859: Os Quanzhouenses queimaram a antiga rua Zhilan
 
-A narrativa corrente das lutas faccionais de Taipé põe como protagonista o "Confronto Top-Down" (頂下郊拼) de 1853 em Mengjia[^12]. Gente das Três Cidades (Jinjiang, Nan'an, Hui'an) e gente de Tong'an (mesmo Quanzhou, mas condados diferentes) brigaram por cais; os tong'an derrotados fugiram para Dadaocheng e abriram novo porto comercial; essa linha de história é famosa.
+A narrativa comum sobre os conflitos em Taipé foca no confronto de 1853 em艋舺 (Bangka)[^12]. O conflito entre as pessoas de San-yi (Jinjiang, Nan'an, Huian) e Tong'an (da mesma província de Quanzhou, mas outro condado) pelo controle do porto é muito famoso.
 
-A luta de Shilin veio seis anos depois, em 1859, com oponentes diferentes. 1859, nono ano de Xianfeng, foi Zhangzhou vs. Quanzhou (entre condados, não só condados dentro de Quanzhou), campos de batalha dispersos em vários aglomerados zhangzhou da Grande Taipé: "No nono ano de Xianfeng (1859), gente de Quanzhou atacou a Rua Zhilan (arredores do Templo Shennong, também chamada Velha Rua), saqueou e queimou em grande escala, o quarteirão inteiro junto com o Templo Tianhou foi reduzido a cinzas"[^9].
+O conflito de Shilin ocorreu seis anos depois, em 1859, e os oponentes eram diferentes. Foi um confronto entre Zhangzhou vs. Quanzhou (entre condados distintos), espalhado por vários assentamentos de Zhangzhou na bacia de Taipé: "Em 1859, os Quanzhouenses invadiram a rua Zhilan (área do Templo Shen-nong, também chamada de Rua Antiga), saqueando e queimando todo o bairro, incluindo o Templo Tianhou"[^9].
 
-Onde ficava a rua queimada?
+Onde ficava essa rua queimada?
 
-Não é a posição atual do Mercado Noturno de Shilin. Antes de 1859, a Velha Rua Zhilan ficava nos arredores do atual Templo Shennong (Templo Shennong de Shilin, antigamente Templo Zhilan), na divisa entre a Rua Danda e a Rua Xiaodong[^13]. O próprio Shennong tem história mais antiga que o Cixian: em 1709, na entrada dos han, já existia um Templo Fude; em 1741, por causa de enchente, mudou-se para a posição da Rua Zhilan[^13]. Ou seja, a luta de 1859 queimou uma rua que existia pelo menos desde 1741.
+Não era onde hoje é o Shilin Night Market. A antiga rua Zhilan ficava ao redor do atual Templo Shen-nong (antigo Templo Zhilan), no nº 74 da Qianjie Road[^13]. O próprio Templo Shen-nong é mais antigo que o Cixian: já possuía um santuário de Fude em 1709, tendo sido movido para a rua Zhilan em 1741 devido a inundações[^13]. Em outras palavras, o conflito de 1859 destruiu uma rua que estava lá desde pelo menos 1741.
 
-Qual a escala da luta? Segundo o "Registro de Calamidades Militares" do _Gazeteer da Subprefeitura de Tamsui_: "Rua Fangliao (Zhonghe) pegou fogo, luta Zhangzhou-Quanzhou, gente de Zhangzhou queimou Gangzizui (Banciao Puxian), Wayao (hoje divisa Zhonghe-Yonghe), Jianazai (hoje Xiyuan-Dongyuan de Taipé)… em seguida Baiposhan (hoje Banciao), Fortes Zhilan 1 e 2 (hoje Shilin), todos tiveram casas completamente destruídas"[^14]. Ambos os lados queimaram simultaneamente em vários pontos da Grande Taipé, retaliação mútua, bases zhangzhou (incluindo Shilin) atacadas e queimadas pelos quanzhou.
+Qual foi a escala do conflito? Segundo os registros históricos: "O fogo se espalhou por Fangliao (Zhonghe)... os Zhangzhouenses foram atacados pelos Quanzhouenses... e as vilas de Zhilan (Shilin) também tiveram suas casas totalmente destruídas"[^14]. Ambos os lados atacavam assentamentos simultaneamente em várias partes da bacia de Taipé.
 
-Depois, anciãos da vila começaram a discutir o que fazer.
+Após o caos, os anciãos da vila decidiram o que fazer.
 
-O gentry Pan Yongqing subiu então ao topo do Yuanshanzai (hoje Qishan) e olhou para a planície de Shilin[^7]; viu que a velha rua ficava em terreno baixo, alagadiço (o Shennong já tinha mudado uma vez por enchente), e estava na linha de frente das lutas. Propôs a mudança: deslocar todo o aglomerado zhangzhou para o "Xiashulin" na margem sul do velho rio Keelung, terreno mais alto, menos alagadiço, separado do aglomerado quanzhou do outro lado do rio, mais fácil de defender.
+O cavalheiro Pan Yong-qing olhou do topo de Yuanshan (atual Zhishan Yan) para a planície de Shilin[^7]. Ele viu que a antiga rua era baixa e propensa a inundações, além de estar na linha de frente dos conflitos. Ele propôs a mudança: mover todo o assentamento de Zhangzhou para "Xiaoshulin", na margem sul do antigo rio Keelung, uma área mais alta, menos inundável e separada dos Quanzhouenses pelo rio, facilitando a defesa.
 
-1860, décimo ano de Xianfeng, foi ano gengshen (ano do macaco). Havia o dito "macaco descansa na árvore é presságio auspicioso"[^15]; somado ao fato de que naquele ano zhangzhou e quanzhou não travaram nova grande luta, Pan Yongqing julgou chegada a hora. Primeiro procurou o grande proprietário do Xiashulin, Cao Qihe, para negociar doação de terra; a família Cao aceitou, e as famílias Lin, Yang, Wei seguiram doando terra e construindo casas. **A primeira ação da nova rua foi erguer o templo**, reconstruindo o Templo Tianhou queimado em 1859 na nova posição; o templo reconstruído, concluído no terceiro ano de Tongzhi (1864), é o atual Cixian[^1].
+Em 1860 (ano do Macaco), houve um ditado local de que o ano era auspicioso[^15]. Como não houve novos grandes conflitos naquele ano, Pan Yong-qing decidiu que era o momento. Ele negociou terras com os grandes proprietários locais e as famílias Lin, Yang e Wei seguiram o exemplo. **A primeira ação da nova rua foi construir um templo**, reconstruindo o Templo Tianhou queimado em 1859 no novo local; este templo tornou-se o Templo Cixian, concluído em 1864[^1].
 
-> **📝 Nota do curador:** Livros de história separam as lutas de 1853 e 1859, mas visto de Shilin são dois elos da mesma cadeia estrutural. Em 1853, tong'an foram batidos de Mengjia para Dadaocheng; com a saída deles, a força quanzhou em Mengjia se consolidou. Seis anos depois, em 1859, os quanzhou consolidados enfrentaram os zhangzhou em guerra intercondados em grande escala; a rua de Shilin queimou nessa guerra. **Depois de 1853 vem 1859**. O mapa étnico minnan do norte de Taiwan completou duas reorganizações nesses seis anos, deixando três "cidades" separadas: Shilin (zhangzhou), Dadaocheng (tong'an), Mengjia (três cidades). Esse triângulo ainda se lê na malha viária de Taipé hoje.
+> **📝 Nota do Curador:** Os livros de história costumam tratar os conflitos de 1853 e 1859 separadamente, mas sob a perspectiva de Shilin, eles são partes da mesma cadeia estrutural. Após o conflito de 1853 em Bangka, a influência de Quanzhou lá se consolidou. Seis anos depois, em 1859, os Quanzhouenses já organizados iniciaram uma guerra de escala inter-condado contra Zhangzhou, e a rua de Shilin foi queimada nesse processo. **O que veio após 1853 foi 1859.** O mapa étnico Minnan do norte de Taiwan foi reorganizado nessas seis décadas, resultando em três núcleos distintos: Shilin (Zhangzhou), Dadaocheng (Tong'an) e Bangka (San-yi). Esse triângulo ainda pode ser lido na malha urbana de Taipé hoje.
 
-## A malha ortogonal de Pan Yongqing: 1860, ano gengshen, traçou templo + mercado + quatro grandes ruas
+## A grade de Pan Yong-qing: Templo + Mercado + Quatro Grandes Ruas planejados em 1860
 
-Pan Yongqing na história de Shilin costuma ser resumido como "o gentry que decidiu a mudança da vila"; ele foi mais um planejador com visão.
+Pan Yong-qing é frequentemente resumido como "o cavalheiro que decidiu mudar a vila", mas ele foi mais um urbanista visionário.
 
-A página oficial do Escritório de Turismo descrevendo a vida de Pan Yongqing diz: "Pan Yongqing, com formação em projeto e construção, para tornar todo o mercado ortogonal e uniforme, tomou o Cixian como centro, planejou a praça diante do templo como local de comércio agrícola e pesqueiro; depois definiu alinhamentos, valas, delimitou lojas, instalou as ortogonais Rua Danda, Rua Xida, Rua Beida, Rua Dongs"[^7].
+A página oficial do Bureau de Turismo descreve sua contribuição: "Com experiência em design e construção, Pan Yong-qing planejou o mercado para ser retangular e equilibrado, usando o Templo Cixian como centro; ele definiu rotas, canais de drenagem, lotes comerciais e estabeleceu as ruas retas de Danan, Daxin, Dabe e Dadong"[^7].
 
-Decompondo, o planejamento de 1860 fez quatro coisas:
+Essa organização de 1860 fez quatro coisas:
 
-Primeiro, **pôs o templo no centro absoluto**. O Cixian fica no nº 84 da Rua Danda; a leste a Rua Wenlin (alargada no pós-guerra), a oeste a Rua Xida, ao sul a Rua Danda, ao norte a Rua Beida; estas quatro ruas em 1860 chamavam-se "Rua Dongs, Rua Danda, Rua Xida, Rua Beida"[^7]. Do templo a qualquer direção a distância é a mesma. Configuração "simétrica de quatro pontos" comum em cidades zhangzhou.
+Primeiro, **colocou o templo no centro absoluto**. O Templo Cixian fica no nº 84 da Danan Road; as quatro ruas (Danan, Daxin, Dabe e Dadong) foram planejadas para que a distância do templo até qualquer direção fosse igual. Este é um layout de "simetria de quatro pontos" comum em cidades de Zhangzhou.
 
-Segundo, **a praça diante do templo era "local de comércio agrícola e pesqueiro"**. Em 1860, moradores do Xiashulin ainda eram agricultores e pescadores. O rio Keelung passava perto; o velho rio Keelung (porto de Jiantan) e afluentes a jusante até Tamsui eram navegáveis; pescado, arroz, hortaliças podiam convergir dali para o comércio diante do templo. Templo e mercado eram o mesmo espaço físico; esse desenho decidiu diretamente onde os japoneses, 50 anos depois, em 1909, instalariam seu mercado.
+Segundo, **a praça do templo era um "local de comércio agrícola e pesqueiro"**. Em 1860, os residentes eram agricultores e pescadores. Com o rio Keelung por perto, produtos como peixe, arroz e vegetais chegavam para serem negociados na frente do templo. Assim, o templo e o mercado compartilhavam o mesmo espaço físico; esse design determinou onde os japoneses construiriam o mercado em 1909.
 
-Terceiro, **valas e alinhamentos de lojas traçados com regularidade**. O _Taipei Walker_ cita observação de historiador local: "Leste, oeste, sul, norte são hoje as quatro grandes ruas e quatro vielas importantes ao redor do Cixian; com o templo por centro, a malha defensiva ortogonal se expande para fora, moldando o contorno viário atual"[^16]. Hoje você anda na Rua Dongs, Viela Xiaodong, Viela 101 da Rua Wenlin; percebe que o espaçamento entre vielas é muito regular, totalmente diferente das ruas curvas seguindo o rio como a Rua Dihua de Dadaocheng; é a malha ortogonal de 1860 que permanece.
+Terceiro, **canais de drenagem e lotes comerciais organizados**. Observadores locais notam que as ruas atuais ao redor do Templo Cixian mantêm essa estrutura defensiva retangular que moldou o contorno das ruas modernas[^16]. Ao caminhar pelas ruelas de Shilin, você nota que os espaçamentos são muito regulares, diferente das ruas curvas ao longo do rio em Dadaocheng; isso é a grade de 1860.
 
-Quarto, **cantos das ruas tinham pequenas portas de defesa**. O mesmo _Taipei Walker_ escreve: "Antigamente nos cruzamentos ainda havia pequenas portas de defesa para impedir ataque dos quanzhou"[^16]. Essas portas já foram demolidas, mas a posição do Templo Fude da Rua Shilin no cruzamento da Rua Beida com a Rua Wenlin, segundo pesquisa, seria uma dessas portas reconstruída[^17].
+Quarto, **pequenos portões defensivos nos cantos**. Antigamente, havia portões nos cruzamentos para impedir ataques de Quanzhou[^16]. Embora removidos, acredita-se que o local do Templo Fude na esquina da Dabe Road com a Wenlin Road seja um desses antigos pontos de defesa[^17].
 
-Em suma, **Pan Yongqing em 1860 projetou uma "nova cidade" tríplice: defesa + comércio + fé**, não apenas reconstruiu uma rua.
+Em suma, **em 1860, Pan Yong-qing estava projetando uma nova cidade "defesa + comércio + fé"**, não apenas reconstruindo uma rua.
 
-O templo concluiu-se no terceiro ano de Tongzhi (1864)[^1]; só no sexto ano de Guangxu (1880) adotou do _Livro dos Documentos_ "xian yu xiaomin" o nome "Cixian"[^1]. Contando desde o primeiro ano de Jiaqing (1796) na velha rua até 2026, o Cixian atravessa 230 anos; desde 1864 no local atual até 2026, o templo está nesta posição há 162 anos. Em 1927-1937 (era Showa), passou por uma grande reforma de dez anos: "Iniciada pelo comitê de reconstrução, presidente Pan Guangkai, diretor He Bingkui, obra vasta, dez anos para concluir; a feição atual do Cixian data desta reforma"[^1]. O que você vê hoje como corpo principal do templo definiu-se no fim da era japonesa, mas a posição do templo e da praça diante dele foi decidida no planejamento de Pan Yongqing em 1860.
+O templo foi concluído em 1864[^1], mas só recebeu o nome "Cixian" em 1880[^1]. Desde a fundação da antiga rua em 1796 até 2026, o Templo Cixian atravessa 230 anos; desde sua reconstrução no local atual em 1864, ele está aqui há 162 anos. Entre 1927 e 1937, durante o período japonês, passou por uma grande reforma de dez anos que definiu sua aparência atual[^1]. O local e a praça, porém, foram decididos pelo plano de Pan Yong-qing em 1860.
 
-![Detalhe decorativo do telhado do Cixian, recortes e encaixes na cumeeira de cauda de andorinha, artesanato minnan preservado na reforma de dez anos iniciada em 1927 (segundo ano de Showa).](/article-images/geography/shilin-cixian-temple-roof-2019.webp)
-_Decoração do telhado do Cixian. Foto: Adam Jones from Kelowna, BC, Canada, 2019-05-17. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_roof_20190517.jpg) (CC BY-SA 2.0)._
+![Detalhes decorativos da cumeeira do telhado do Templo Cixian, exibindo o artesanato Minnan preservado após a grande reforma de 1927.](/article-images/geography/shilin-cixian-temple-roof-2019.webp)
+_Decoração do telhado do Templo Cixian. Foto: Adam Jones de Kelowna, BC, Canadá, 17-05-2019. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_roof_20190517.jpg) (CC BY-SA 2.0)._
 
-## O mercado de tijolos vermelhos de 1909, o Cinema Yangming de 1955, o frango frito gigante de 1992
+## O mercado de tijolos de 1909, o Cinema Yang-ming de 1955 e o frango frito de 1992
 
-Feita a malha ortogonal de 1860, o próximo a transformar esta terra foram os japoneses.
+Após a grade de 1860, quem mudou esta terra foram os japoneses.
 
-Em 1895, o Japão recebeu Taiwan; em 1909, o governo colonial planejou na Rua Shilin (então Subprefeitura Shilin da Prefeitura de Taipé) o "Mercado de Shilin"[^3]. Onde? Justamente defronte ao Cixian, a oeste (hoje posição do antigo edifício do Mercado de Shilin). Por que ali? Porque a praça diante do templo já tinha 49 anos de tradição de feira. Os japoneses não quiseram mudar essa estrutura, apenas **fixaram** a feira ambulante: construíram um edifício dentro de padrões sanitários.
+Com a administração japonesa em Taiwan a partir de 1895, o governo planejou o "Mercado de Shilin" em 1909[^3]. Onde? Exatamente à oeste do Templo Cixian (onde hoje fica o antigo edifício do Mercado de Shilin). Por que ali? Porque a praça do templo já tinha uma tradição de 49 anos de comércio. Os japoneses não mudaram a estrutura, apenas a **formalizaram**: construíram um edifício que atendesse aos padrões sanitários.
 
-Começaram em 1913, inauguraram em 1915 (quarto ano de Taisho). "O Mercado de Shilin inaugurado em 1915 era edifício de tijolos com estrutura de madeira, corpo principal em tijolo vermelho, telhado com treliça de madeira, saliência superior servindo de janela de ventilação"[^3]. Partes deste mercado de tijolos vermelhos de 1915 permanecem no conjunto reconstruído em 2011, classificadas como monumento municipal.
+Iniciado em 1913 e inaugurado em 1915, o mercado era uma construção de tijolos e madeira[^3]. Partes desse mercado de 1915 ainda existem no complexo reconstruído em 2011 e são listadas como monumentos municipais.
 
-Mas mal o mercado ficou pronto, o adro do Cixian começou a ser comprimido. "Antigamente o comércio concentrava-se principalmente na praça diante do Cixian; porém ambulantes do mercado foram invadindo gradualmente o terreno do templo; por isso o Cixian ergueu muro preservando apenas o estreito terreno restante, o muro só pôde deixar os ambulantes usarem"[^3]. Ambulantes comprimidos do adro para o mercado, mercado lotado transbordou de volta ao entorno do templo, templo só pôde erguer muro; esse processo de compressão física durou todo o século XX.
+Mas com a construção do mercado, a praça do templo começou a ser pressionada. "Antigamente, o comércio concentrava-se na praça do Templo Cixian, mas os vendedores do mercado gradualmente ocuparam o terreno do templo, forçando este a construir muros para preservar o pouco espaço restante"[^3]. Esse processo de compressão física durou todo o século XX.
 
-Segundo marco do pós-guerra: Cinema Yangming.
+O segundo marco foi o Cinema Yang-ming no pós-guerra.
 
-Em 15 de maio de 1955, às 13h30, "financiado por magnatas do comércio de Shilin Zhao Huomu, Su Fuzhong, Chen Chengyan, com mais de 1 milhão de yuans, construído ao lado da Rua Wenlin, inaugurado formalmente"[^18]. Na época a Rua Wenlin ainda não tinha sido alargada: "Naquele tempo a Rua Wenlin era chamada 'Estrada Grande', mas na verdade era apenas uma estradinha de cascalho"[^18]. Após a inauguração do Yangming, a multidão atraída fez ambulantes se aglomerarem ao redor; "com o Cinema Yangming como centro, a área comercial foi crescendo vigorosamente, tornando-se a feição do atual Mercado Noturno de Shilin"[^18].
+Em 15 de maio de 1955, o cinema foi inaugurado na Wenlin Road com um investimento de mais de NT$1 milhão por empresários locais[^18]. Na época, a Wenlin Road ainda era uma pequena estrada de cascalho[^18]. O cinema atraiu multidões e as barracas começaram a se agrupar ao seu redor, criando o núcleo comercial que daria ao Shilin Night Market sua face atual[^18].
 
-Ou seja: o mercado dos japoneses em 1909 + o cinema do pós-guerra em 1955 são a verdadeira espinha dorsal material do Mercado Noturno de Shilin. Sem esses dois núcleos, ambulantes não se aglomerariam nesta posição.
+Em resumo: o mercado japonês de 1909 + o cinema de 1955 formaram o esqueleto material do Shilin Night Market. Sem esses dois núcleos, as barracas não teriam se concentrado aqui.
 
-Anos 1980 em diante, cinema nacional declinou, cinemas de Shilin passaram a exibir filmes de segunda rodada. O Yangming aguentou até 15 de setembro de 2019, quando encerrou atividades; logo depois iniciou demolição; no local ergue-se agora edifício comercial de 2 subsolos e 7 andares[^18]. Um cinema de 64 anos, da estradinha de cascalho da "Estrada Grande" viveu até a era de marcas globais.
+Nos anos 1980, com o declínio do cinema local, o Yang-ming resistiu até encerrar atividades em 15 de setembro de 2019, sendo posteriormente demolido para dar lugar a um edifício comercial moderno[^18]. Um cinema de 64 anos que viveu desde os tempos das estradas de cascalho até a era das marcas globais.
 
-Terceiro objeto: o frango frito.
+O terceiro elemento é o frango frito.
 
-1992, Wang Qinglong, perto do Colégio nº 1 de Taichung e do Edifício de Recursos Hídricos, montou barraca "Frango Frito Grande do Pequeno Wang", com o método "fatiar em três o peito de frango e abrir", criando o primeiro frango frito gigante de Taiwan[^19]. Esta barraca em 1999 entrou no Mercado Noturno de Shilin renomeada "Hot-Star Frango Frito" (depois abreviado para Hot-Star), "rapidamente estourou, tornando-se um dos petiscos famosos do Mercado Noturno de Shilin"[^19]. Desde 1999, o frango frito ficou atado a Shilin. Turistas coreanos, grupos japoneses, famílias do Sudeste Asiático: o primeiro "petisco para check-in" em Shilin é quase sempre esta fatia maior que o rosto.
+Em 1992, Wang Ching-lung começou uma barraca em Taichung chamada "Xiao Wang Da Ji Pai", usando a técnica de abrir o peito de frango em três cortes para criar pedaços enormes[^19]. Em 1999, essa barraca chegou ao Shilin Night Market com o nome "Hot-Star Large Fried Chicken" (豪大大雞排) e tornou-se instantaneamente famosa[^19]. Desde então, o frango frito e o mercado são inseparáveis. Para muitos turistas, é a primeira comida "instagramável" ao chegar.
 
-![Vista noturna da Rua Dongs do Mercado Noturno de Shilin, junho de 2024, fim de semana, multidão entupindo vielas. A "Rua Dongs" planejada por Pan Yongqing em 1860 completou 164 anos.](/article-images/geography/shilin-night-market-dadong-road-2024.webp)
-_Junho de 2024, Rua Dongs do Mercado Noturno de Shilin. Foto: Ganmatthew, 2024-06-04. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Dadong_Road.jpg) (CC BY 4.0)._
+![Vista noturna da Dadong Road no Shilin Night Market em junho de 2024, com multidões lotando as ruelas em uma noite de fim de semana. A "Rua Dadong" planejada por Pan Yong-qing em 1860 completou 164 anos.](/article-images/geography/shilin-night-market-dadong-road-2024.webp)
+_Dadong Road no Shilin Night Market, junho de 2024. Foto: Ganmatthew, 04-06-2024. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Dadong_Road.jpg) (CC BY 4.0)._
 
-## 2002: demoliram as velhas coberturas; 2011: ergueram o novo prédio; a praça de alimentação subterrânea e suas duas cidades
+## Os quiosques demolidos em 2002, o novo prédio de 2011 e as duas cidades da praça gastronômica subterrânea
 
-Fim do século XX, o mercado de tijolos vermelhos de 1915 já não aguentava 50 anos de ampliações acumuladas do pós-guerra. "Ventilação, higiene, ambiente, segurança pública" todos atingiram ponto crítico[^3].
+No final do século XX, o mercado de tijolos de 1915 não aguentava mais as expansões do pós-guerra. Problemas de ventilação, higiene e segurança pública atingiram o limite[^3].
 
-Em 14 de outubro de 2002, a prefeitura iniciou demolição das partes ampliadas no pós-guerra, preservando e restaurando apenas o edifício da era japonesa[^3]. Comerciantes transferidos para o "Mercado Provisório de Shilin", na esquina da Rua Wenlin com a Rua Behe, defronte à Estação Jiantan. Este provisório durou nove anos, até a conclusão do novo mercado em dezembro de 2011.
+Em 14 de outubro de 2002, a prefeitura de Taipé começou a demolir as partes adicionadas após a guerra, preservando apenas a estrutura original de tijolos da era japonesa[^3]. Os vendedores foram movidos para um "Mercado Temporário de Shilin" por nove anos, até que o novo mercado fosse concluído em dezembro de 2011.
 
 Como é o novo mercado?
 
-"O Mercado de Shilin reconstruído tem térreo e três subsolos; o térreo lembra o mercado noturno turístico da Rua Huaxi, com estrutura fixa de aço central, mais os dois edifícios originais classificados como monumentos nas laterais, comportando 288 bancas; pela manhã funciona como supermercado de frescos, da tarde à noite cede a ambulantes de artigos variados e turísticos, bancas em rodízio; o primeiro subsolo tem 94 bancas, para ambulantes de petiscos"[^3].
+"O Mercado de Shilin reconstruído possui um andar térreo e três subsolos; o primeiro andar assemelha-se ao visual do Mercado Noturno de Huaxi Street, com uma estrutura de aço fixa no centro, além dos dois edifícios originais preservados como monumentos. Pode acomodar 288 barracas: pela manhã funciona como supermercado de produtos frescos e, à tarde/noite, para vestuário e variedades; as barracas alternam o uso. O primeiro subsolo (B1) possui 94 barracas dedicadas à comida de rua"[^3].
 
-Dois desenhos-chave:
+Dois designs cruciais:
 
-Primeiro, **o térreo "dia vs. noite" roda dois turnos**. Manhã vende frescos para moradores locais; tarde e noite vira artigos variados e turísticos: mesmo chão, duas gentes, uso alternado. Este rodízio de dois turnos é arranjo especial que os outros mercados noturnos de Taipé não têm.
+Primeiro, **o andar térreo tem dois turnos: "dia vs noite"**. Pela manhã, vende produtos frescos para residentes; à tarde/noite, torna-se um mercado de roupas e turismo. É o mesmo espaço, mas com dois públicos diferentes. Esse sistema de turnos é uma característica única de Shilin.
 
-Segundo, **o primeiro subsolo dedicado a petiscos**. Em 24 de dezembro de 2011, à tarde, a praça de alimentação subterrânea iniciou operação experimental: "ocupa mais de 300 ping, planejadas 53 lojas"[^3]. É o que turistas chamam depois de "Praça de Alimentação Subterrânea de Shilin". Frango frito, omelete de ostra, macarrão frio picante, costela ensopada medicinal, baozi frito na chapa — tudo enfiado no primeiro subsolo; o térreo fica para outros ambulantes.
+Segundo, **o subsolo (B1) é exclusivo para comida**. Em 24 de dezembro de 2011, a praça gastronômica subterrânea iniciou operações com 53 lojas[^3]. Isso criou o que os turistas chamam de "Shilin Underground Food Street", concentrando frango frito, omeletes de ostra e outras iguarias no subsolo para deixar o andar térreo livre para outros tipos de comércio.
 
-Mas a reconstrução de 2011 não recuperou a posição turística de Shilin.
+Mas a reforma de 2011 não salvou o status turístico de Shilin.
 
-Pesquisa "Consumo e Tendências de Visitantes a Taiwan" de 2024 do Escritório de Turismo mostra: "Raohe com 35,6% em 1º; Shilin com 31,09% em 2º; comparado à pesquisa de 2023, Shilin então ainda com 37,86% em 1º, enquanto Raohe com 28,61% em 2º"[^4]. Dez anos atrás Shilin era o nº 1 dos mercados noturnos turísticos de Taipé; 2024 foi ultrapassado por Raohe. Razões não são uma só: ascensão do distrito comercial Xinyi roubou jovens locais; transporte inconveniente fez grupos internacionais mudarem para Raohe; a "praça-de-alimentação-ização" do subsolo tirou a crueza original das vielas; ambulantes reclamam aluguel alto, pressão de ponto[^4].
+Dados de 2024 mostram que o mercado de Raohe ultrapassou Shilin em popularidade, ocupando o 1º lugar com 35,6%, enquanto Shilin ficou em 2º com 31,09%[^4]. Em 2025, Shilin caiu para o terceiro lugar (atrás de Raohe e Ningxia) na proporção de turistas que lembram de ter visitado o local[^25]. As razões são variadas: a ascensão do distrito de Xinyi atraindo jovens locais, a conveniência de transporte favorecendo Raohe, a perda da "vibe" autêntica das ruelas devido à "gastronomia de shopping" no subsolo e os altos custos de aluguel para os comerciantes[^4].
 
-Em 17 de abril de 2025, a prefeitura investiu mais de 100 milhões para reformar a praça de alimentação subterrânea, reabriu ao público: "após reforma, planejadas 35 lojas"[^3]. Das 53 de 2024 para 35 de 2025, encolheu um terço. Notícias dizem que 2025 "proporção de turistas cerca de 50% estrangeiros", voltou movimento mas "não chega ao auge de 10 anos atrás"[^4].
+Em 17 de abril de 2025, a prefeitura investiu mais de NT$100 milhões para reformar o subsolo, reduzindo o número de lojas de 53 para 35[^3]. Embora o fluxo de turistas estrangeiros tenha retornado, diz-se que não atinge os níveis de dez anos atrás[^4].
 
-> **📝 Nota do curador:** O declínio turístico de Shilin é um espelho que reflete mais o deslocamento de placas da economia turística de Taipé do que problemas do próprio mercado. Após o fim da era de grupos da China nos anos 2010, turistas internacionais hoje se dispersam por Raohe, Ningxia, Linjiang, até Huaxi em Wanhua; simultaneamente, a lógica de "ponto viral no Instagram/TikTok" não depende mais de um mercado conseguir atrair "ônibus de excursão grandes"; jovens querem "vielas que só locais conhecem", "recomendado Bib Gourmand Michelin", pontos dispersos. **Shilin passou de "uma marca" de volta a "um distrito"; para o Cixian de 230 anos, essa volta é mais parecida com o ritmo que ele conhece**. O templo nunca dependeu de fluxo de turistas; o templo se sustenta no incenso diário dos idosos da vizinhança. Marés turísticas sobem e descem; o templo continua lá.
+> **📝 Nota do Curador:** O declínio turístico de Shilin é um espelho da mudança na economia turística de Taipé. Com o fim da era dos grandes grupos de turistas chineses, os visitantes internacionais agora se dispersam por mais opções como Raohe ou Ningxia. Além disso, na era do Instagram e TikTok, o interesse mudou de "grandes ônibus de excursão" para "ruelas que só os locais conhecem". **O Shilin Night Market deixou de ser "uma marca" para voltar a ser "um distrito"; para o Templo Cixian de 230 anos, esse ritmo é muito mais familiar.** O templo não depende do volume de turistas; ele sobrevive pela fé dos idosos locais que acendem incenso todos os dias. As marés turísticas sobem e descem, mas o templo permanece lá.
 
-![Registro visual de novembro de 2012: bancas do Mercado Noturno de Shilin e Cixian lado a lado, estado de transbordamento de ambulantes na borda do adro.](/article-images/geography/shilin-night-market-cixian-temple-2012.webp)
-_Novembro de 2012, mercado noturno e Cixian lado a lado. Foto: Maya-Anaïs Y., 2012-11-19. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012-11-19_night_market_and_the_Shilin_Cixian_Temple.jpg) (CC BY 2.0)._
+![Registro visual de novembro de 2012 mostrando as barracas do Shilin Night Market lado a lado com o Templo Cixian, ilustrando o transbordamento das barracas para a praça do templo.](/article-images/geography/shilin-night-market-cixian-temple-2012.webp)
+_Mercado noturno e Templo Cixian lado a lado, novembro de 2012. Foto: Maya-Anaïs Y., 19-11-2012. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012-11-19_night_market_and_the_Shilin_Cixian_Temple.jpg) (CC BY 2.0)._
 
-## O que locais te levariam a ver: Shennong, Qishan, Residência Oficial de Shilin
+## O que os locais te mostrariam: Templo Shen-nong, Zhishan Yan e Residência Oficial de Shilin
 
-Se você vem a Shilin só para o mercado noturno e o Cixian, vê o Shilin do Escritório de Turismo.
+Se você vier a Shilin apenas para o mercado e o templo Cixian, verá apenas o Shilin "turístico".
 
-Locais te levariam a mais três lugares.
+Os locais te levariam a três outros lugares.
 
-**Primeiro, o Templo Shennong** (Templo Shennong de Shilin, Velha Rua). Endereço defronte ao Cixian no nº 84 da Rua Danda, mais uns passos a leste na Rua Danda (cruzamento Rua Xiaodong, Rua Danda)[^13]. O Shennong venera Shennong Dadi; antecedente é o Templo Fude de 1709, quando han entraram; em 1741, por enchente, mudou para a posição da Rua Zhilan, templo central da "Velha Rua" de Shilin[^13]. Em 1859, quanzhou atacaram; este templo junto com casas do entorno queimou; depois reconstruído no local; em 2005, classificado como monumento municipal. **Percorrer Shennong e Cixian mostra dois eixos temporais: "Velha Rua vs. Nova Rua": um de 1741, outro de 1864**. Duas ruas a ~400 metros, mas 99% dos turistas do mercado noturno não chegam ao Shennong.
+**O primeiro é o Templo Shen-nong** (Shilin Shen-nong Gong). Localizado na Qianjie Road, nº 74, ele é o centro da "Rua Antiga"[^13]. O templo é dedicado ao Imperador Shen-nong e é mais antigo que o Cixian, tendo sido movido para este local em 1741 devido a inundações. **Ao visitar os templos Shen-nong e Cixian, você verá duas linhas do tempo: uma de 1741 e outra de 1864**[^13]. Eles estão a 400 metros de distância, mas 99% dos turistas não chegam até aqui.
 
-**Segundo, Qishan**. Da Estação Jiantan, ônibus ou 20 min a pé, endereço na Rua Zhicheng Sec. 2[^20]. Qishan é colina de ~53 m, com três camadas históricas empilhadas:
+**O segundo é Zhishan Yan**. Pode-se chegar lá em 20 minutos de ônibus ou caminhando da estação Jiantan[^20]. É uma pequena colina de 53 metros de altitude com três camadas históricas:
 
-- Pré-história: 1896, professor japonês Denno Tsunenojo descobriu machados de pedra ao pé; é o **primeiro sítio pré-histórico descoberto em Taiwan**[^21]. Depois, arqueologia confirmou no morro vestígios da "Cultura Qishan", "Cultura Yuanshan", 4000-5000 anos atrás.
-- Era japonesa: 1895, junho, Departamento de Educação do Governo-Geral mudou de Dadaocheng para o Templo Huiji em Qishan, abriu nos fundos a Escola Qishan; é o **"berço da educação em Taiwan na era japonesa"**[^22].
-- 1º janeiro 1896: seis professores japoneses (Katorimichi Akari 38, Nagataro Sekiguchi 37, Nagayoshi Nakajima 25, Kintaro Katsura 27, Junnosuke Ihara 23, Kazuma Hirai 17) queriam ir ao Governo-Geral passar o ano-novo; no caminho encontrados por resistentes, decapitados; chamado "Incidente dos Seis Senhores"[^22]. 1930 (quinto ano de Showa), japoneses ergueram perto do cemitério original o Santuário Qishan; "fixaram 1º de fevereiro como festa anual"; "transformaram os 'Seis Senhores' em centro espiritual de todos educadores japoneses em Taiwan, o chamado espírito Qishan"[^22].
+- **Pré-história:** Em 1896, um professor japonês descobriu machados de pedra no sopé da colina, marcando o **sítio pré-histórico mais antigo descoberto em Taiwan**[^21]. Arqueólogos confirmaram vestígios das culturas Zhishan Yan e Yuanshan de 4.000 a 5.000 anos atrás.
+- **Período Japonês:** Em junho de 1895, o Departamento de Educação do Governo Geral de Taiwan mudou-se para o Templo Huiji em Zhishan Yan, estabelecendo a Escola Zhishan Yan, considerada o "berço da educação em Taiwan" durante o período colonial[^22].
+- **O Incidente dos Seis Mestres:** Em 1º de janeiro de 1896, seis professores japoneses foram decapitados por ativistas anti-japoneses no caminho para o Governo Geral[^22]. Em 1930, um santuário foi erguido perto do local para homenageá-los, transformando os "Seis Mestres" em um símbolo espiritual da educação japonesa em Taiwan[^22].
 
-Pós-guerra, o Santuário Qishan foi demolido, mas túmulos dos Seis Senhores basicamente preservados; depois órgão de cultura acrescentou monumento. Hoje em Qishan você vê Templo Huiji (construído no 17º ano de Qianlong, 1752), placas do sítio pré-histórico, monumento aos Seis Senhores: três camadas lado a lado neste morro de 53 m. **A Escola Primária Shilin foi criada no ano do Incidente dos Seis Senhores (1896); 1898 renomeada "Escola Pública Bazhilan"; 1921 "Escola Pública Shilin"; 1941 "Escola Nacional Shilin"**[^23], até hoje 130 anos, a mais antiga escola primária de Taiwan.
+Embora o santuário original tenha sido demolido no pós-guerra, os túmulos foram preservados. Hoje, Zhishan Yan oferece uma visão de três camadas: o Templo Huiji (construído em 1752), os sítios pré-históricos e o memorial dos Seis Mestres. **A Escola Primária de Shilin foi fundada no ano do incidente (1896), passando por nomes como Escola Pública Bazilan e Escola Primária Shilin, sendo a escola primária mais antiga de Taiwan**[^23].
 
-![Mansão principal da Residência Oficial de Shilin, onde Chiang Kai-shek e Soong Meiling viveram 1950-1975; 1996 parte do parque aberta; 2011 mansão aberta para visita agendada.](/article-images/geography/shilin-official-residence-chiang.webp)
-_Residência Oficial de Shilin, mansão principal. Foto: Kuailong. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Shilin_Residence.JPG) (CC BY-SA 3.0)._
+![Edifício principal da Residência Oficial de Shilin, onde Chiang Kai-shek e Soong Mei-ling residiram entre 1950 e 1975. Parte do parque aberta em 1996 e o edifício principal aberto para visitas agendadas desde 2011.](/article-images/geography/shilin-official-residence-chiang.webp)
+_Edifício principal da Residência Oficial de Shilin. Foto: Kuailong. [Licença via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Shilin_Residence.JPG) (CC BY-SA 3.0)._
 
-**Terceiro, a Residência Oficial de Shilin**. Endereço nº 60 da Rua Fulin, ~10 min a pé da Jiantan[^24]. Era japonesa era "Filial Experimental de Horticultura de Shilin"; pós-guerra 1950, Chiang Kai-shek e Soong Meiling mudaram da Residência de Caoshan para Shilin, moraram até 1975, morte de Chiang, total 26 anos[^24]. 1996, após 46 anos fechada pelo regime de lei marcial, abriu parte do parque, virou "primeiro parque ecológico de Taipé"[^24]; Soong faleceu 2003, mansão ociosa; 2011, após restauração, abriu para visita agendada.
+**O terceiro é a Residência Oficial de Shilin**. Localizada na Fulin Road, nº 60[^24]. Durante o período japonês, era uma estação experimental de jardinagem. Em 1950, Chiang Kai-shek e Soong Mei-ling mudaram-se para cá, residindo por 26 anos até a morte de Chiang em 1975[^24]. Após a abertura parcial do parque em 1996, tornou-se o primeiro parque ecológico de Taipé. O edifício principal foi aberto ao público em 2011.
 
-O hall de entrada da mansão preserva móveis dos anos 1950; vê-se sala de recepção de dignitários, ateliê de Soong, escritório de Chiang. Mas o significado político da arquitetura vai além dos móveis: **1950-1975, estes 26 anos são todo o tempo em que a esposa do presidente da República da China morou nesta rua**. Para proteger a família Chiang, Rua Fulin, Rua Zhongshan N. Sec. 5, Mercado Noturno de Shilin, toda a área tinha camadas de controle. 1996, na abertura, esta rua voltou de "zona de controle político" a "rua de cidadãos".
+A residência preserva móveis da década de 1950 e salas que mostram a vida da primeira-dama. Mas o significado político vai além do mobiliário: **os anos de 1950 a 1975 representam todo o período em que a esposa do presidente da República da China (Taiwan) residiu nesta rua**. Na época, a área era estritamente controlada para proteger a família Chiang. A abertura em 1996 marcou a transição desta rua de uma "zona de controle político" para uma "rua de cidadãos".
 
-> **📝 Nota do curador:** Três lugares lado a lado: Shennong 1741, Escola Qishan 1895, Residência Oficial 1950, aproximadamente a cada 100 anos uma nova camada. Shennong representa camada de colonização han no Qing; Escola Qishan representa camada de educação colonial japonesa; Residência Oficial representa camada de autoritarismo do Governo Nacionalista pós-guerra. Três camadas todas na borda do distrito de Shilin, dentro de 1,5 km, mas 99% dos turistas do mercado noturno não pisam em nenhuma. **A espessura de Shilin não está no mercado noturno; está nestes cantos "não iluminados pelos holofotes" fora do mercado.**
+> **📝 Nota do Curador:** Olhando para os três locais: Templo Shen-nong (1741), Escola Zhishan Yan (1895) e Residência de Shilin (1950) — há uma nova camada a cada 100 anos aproximadamente. O Shen-nong representa a colonização Han, o Zhishan Yan representa a educação colonial japonesa e a Residência de Shilin representa o período autoritário do pós-guerra. Tudo isso está a apenas 1,5 km de Shilin, mas os turistas do mercado não veem nada disso. **A profundidade de Shilin não está no mercado, mas nestes cantos "não iluminados" pelas luzes de neon.**
 
-## O templo continua lá, já 230 anos
+## O templo continua lá, há 230 anos
 
-Voltemos às 19h30 do Cixian.
+Voltando ao Templo Cixian às 19h30.
 
-Última onda de turistas acaba de sair da Jiantan; donos de barracas começam segunda rodada. Frente ao Hot-Star, fila de 30 pessoas; chapa de omelete de ostra virando; panela de costela medicinal fumegando. Do adro olha-se para fora: o Mercado Noturno de Shilin de 2026 e o mercado de tijolos vermelhos de 1909 já não se parecem muito; bancas cresceram de ~100 em 1915 para 288 no térreo + 53 no subsolo na reconstrução de 2011; depois subsolo encolheu para 35 em 2025; térreo maioria ainda lá.
+A última onda de turistas acaba de sair da estação Jiantan e os vendedores começam o segundo turno. Há filas para o frango frito e o vapor sobe das panelas de sopa. Olhando para fora, o Shilin Night Market de 2026 parece diferente do mercado de tijolos de 1909; o número de barracas cresceu de 100 em 1915 para centenas hoje.
 
-Mas o templo permanece na posição original.
+Mas o templo permanece no mesmo lugar.
 
-Em 1864 (terceiro ano de Tongzhi), Pan Yongqing doou terra, Cao Qihe doou fundos, fiéis uniram forças para erguer o templo naquela posição[^1]; até 2026, 162 anos. Contando desde o primeiro ano de Jiaqing (1796), quando zhangzhou ergueram o primeiro Templo Tianhou na Velha Rua Zhilan, 230 anos. **O solo sob o templo, ou seja, a coordenada nº 84 da Rua Danda, desde 1860 (ano gengshen) quando Pan Yongqing traçou a primeira linha, 166 anos sem ser movido**.
+O local onde Pan Yong-qing planejou tudo em 1860[^1] é o mesmo há 162 anos. Desde a primeira construção do Templo Tianhou em 1796, são 230 anos de história. **A base do templo, no nº 84 da Danan Road, não foi movida desde que Pan Yong-qing traçou a primeira linha em 1860; são 166 anos de imobilidade.**
 
 O templo também viu o mercado crescer.
 
-1909, mercado instalado pela primeira vez; 1915, mercado de tijolos inaugurado; templo viu ambulantes da feira comprimidos do adro para o edifício defronte. 1949, Governo Nacionalista retira para Taiwan, população de fora da província afflui a Shilin, Rua Wenlin começa a ser alargada; templo viu clientes taiwaneses familiares diminuírem, clientes de sichuanês e mandarim aumentarem. 1955, Cinema Yangming inaugurado; cinemas de segunda rodada do pós-guerra; cultura juvenil invade Rua Wenlin; templo viu estudantes de boca-de-sino reunidos fora do templo esperando ingresso. 1992, primeiro frango frito inventado em Taichung; 1999, Hot-Star entra; templo viu uma fatia de frango frito maior que o rosto virar símbolo turístico desta cidade. 2002 demolição, 2011 reconstrução, 2024 ranking turístico cai, 2025 praça de alimentação reformada; templo viu o próprio mercado passar por rodadas de reestruturação.
+Viu os japoneses instalarem o mercado em 1909 e as barracas ocuparem a praça. Viu a chegada da população do pós-guerra, a expansão da Wenlin Road e a mudança dos clientes de dialeto taiwanês para mandarim. Viu o cinema Yang-ming atrair jovens nos anos 50 e o frango frito tornar-se um ícone global nos anos 90. Viu as reformas do mercado em 2002, 2011 e as mudanças turísticas de 2024/2025.
 
-Mas o templo continua venerando a mesma Mazu. 1796, trazida de Zhangzhou; 1859, resgatada do Templo Tianhou incendiado; 1864, reinstalada no local atual, a mesma imagem[^1].
+Mas a divindade é a mesma: a mesma estátua de Mazu trazida de Zhangzhou em 1796, resgatada do incêndio de 1859 e reinstalada aqui em 1864[^1].
 
-Do adro olha-se para norte, pela Rua Beida: defronte barraca de frango, loja de bubble tea, estúdio de tatuagem, uma atrás da outra. Mais adiante — Rua Wenlin, Estação Jiantan, Centro de Artes do Norte (antigo Mercado Provisório de Shilin demolido e reconstruído), mais a leste Rua Behe.
+Olhando para o norte, na Dabe Road, vê-se uma sucessão de lojas de chá e tatuagens. Mas se olhar mais longe — Wenlin Road, a estação Jiantan, o Centro de Artes de Taipé e a Jihé Road — você verá a cidade moderna.
 
-Nos olhos de fora, Shilin é mercado noturno turístico, frango frito gigante, "queda do pedestal" no 2º lugar do ranking. Mas quem vive em Shilin vive outro eixo: todo dia 8h da manhã os tios do taichi no Shennong; toda semana a cerimônia no Cixian; subir Qishan ver corte geológico de 4500 anos; exposição de rosas no jardim da Residência Oficial todo novembro; tias no mercado da Rua Fulin; ambulantes de Shilin às 3h da madrugada recolhendo barracas, voltando pra casa, aquele cigarro antes de dormir.
+Para um estranho, Shilin é o mercado noturno, o frango frito e o terceiro lugar no ranking turístico. Mas para quem vive aqui, Shilin é outra coisa: os senhores praticando Tai Chi no Templo Shen-nong às 8h, as cerimências do Cixian aos sábados, a geologia de Zhishan Yan ou o jardim de rosas da Residência de Shilin em novembro.
 
-**Esta rua se formou há 162 anos. Desde 1860 (ano gengshen) quando Pan Yongqing pôs o templo no centro e traçou quatro grandes ruas, até 2026 hoje, o templo continua naquela coordenada, já 230 anos.**
+**Esta rua tem 162 anos de forma urbana. Desde que Pan Yong-qing colocou o templo no centro e desenhou as quatro ruas em 1860, até hoje em 2026, o templo permanece no mesmo ponto há 230 anos.**
 
-Da próxima vez que você estiver às 19h30 na entrada do Mercado Noturno de Shilin segurando o frango frito gigante, lembre de virar a esquina e andar 100 metros até o nº 84 da Rua Danda. O sino do Cixian ainda toca; aquele templo de 230 anos também continua lá.
+Na próxima vez que você estiver no Shilin Night Market às 19h30 com um frango frito na mão, lembre-se de virar a esquina e caminhar 100 metros até o nº 84 da Danan Road. O sino do Templo Cixian ainda ressoa, e o templo de 230 anos continua lá.
 
 ---
 
-**Leitura complementar**:
+**Leituras Adicionais**:
 
-- [Taipé](/pt/geography/taipei-city) — panorama dos 12 distritos; Shilin antes de incorporar-se a Taipé em 1968 era sob Administração de Yangmingshan
-- [Cultura de velhas ruas e distritos comerciais de Taiwan](/pt/culture/taiwan-historic-streets-and-commercial-districts) — arquivo principal de cultura de velhas ruas; a Nova Rua de Shilin é das poucas em Taiwan que remonta ao plano de 1860 (ano gengshen)
-- [Mengjia](/pt/geography/bangka) — sibling do mesmo lote 1; o Confronto Top-Down de 1853 é prelúdio das lutas Zhangzhou-Quanzhou de 1859; outro canto do triângulo das três cidades-mercado
-- [Dadaocheng](/pt/geography/dadaocheng) — sibling do mesmo lote 1; 1853 tong'an refugiaram-se aqui e abriram porto comercial; mesma cadeia estrutural dos zhangzhou de Shilin fugindo da velha para a nova rua
-- [Ximending](/pt/geography/ximending) — sibling do mesmo lote 1; 1896 distrito de entretenimento japonês vs. 1909 mercado civil japonês de Shilin; duas estruturas materiais deixadas por japoneses
-- [Religião e cultura de templos em Taiwan](/pt/culture/taiwan-religion-and-temple-culture) — Cixian é nó importante da fé em Mazu no norte de Taipé, junto com Cidade Oculta Xiahai de Dadaocheng e Longshan de Mengjia
-- [Incidente 228](/pt/history/228-incident) — 1947, após 228, população de fora da província affluiu a Shilin, Rua Wenlin alargada, Residência Oficial criada; contexto da época
-- [Era Qing](/pt/history/qing-dynasty-rule) — 1796-1895 colonização han, lutas Zhangzhou-Quanzhou, planejamento da nova rua por Pan Yongqing; pano de fundo de cem anos do Qing
-- [Dalongdong](/pt/geography/dalongdong) — 1853, tong'an derrotados no Confronto Top-Down recuaram para centro defensivo; junto com lutas Zhangzhou-Quanzhou de 1859 em Shilin, duas paisagens de lutas faccionais no norte de Taiwan no Qing
+- [Taipé](/pt/geography/taipei-city) — Panorama dos 12 distritos; Shilin era parte da Administração de Yangmingshan antes de ser integrada em 1968.
+- [Cultura de Ruas Antigas e Distritos Comerciais de Taiwan](/pt/culture/taiwan-historic-streets-and-commercial-districts) — Arquivo principal sobre ruas antigas; a nova rua de Shilin é um dos poucos conjuntos urbanos que remonta ao plano de 1860.
+- [Bangka (艋舺)](/pt/geography/bangka) — O conflito de 1853 em Bangka foi o prelúdio para o de 1859 em Shilin; outro canto do triângulo comercial do norte.
+- [Dadaocheng (大稻埕)](/pt/geography/dadaocheng) — Os refugiados de Tong'an fugiram para cá em 1853, seguendo a mesma lógica estrutural dos Zhangzhouenses em Shilin.
+- [Ximending (西門町)](/pt/geography/ximending) — Área de entretenimento japonesa de 1896 vs o mercado civil japonês de Shilin de 1909; duas estruturas materiais diferentes deixadas pelo período colonial.
+- [Religião e Cultura de Templos em Taiwan](/pt/culture/taiwan-religion-and-temple-culture) — O Templo Cixian é um nó importante da fé em Mazu, ao lado do Templo Xiahai Cheng Huang e do Templo Longshan.
+- [Incidente 228 (二二八事件)](/pt/history/228-incident) — O contexto histórico de migração pós-1947 que influenciou a expansão de Shilin e a Residência Oficial.
+- [Período Qing (清治時期)](/pt/history/qing-dynasty-rule) — O pano de fundo de 1796-1895 para a colonização Han e os conflitos de clãs.
+- [Dalongdong (大龍峒)](/pt/geography/dalongdong) — Centro defensivo para os Tong'an após 1853; outro cenário de conflitos étnicos no norte de Taiwan.
 
-## Fontes das imagens
+## Fontes das Imagens
 
-Este artigo usa 5 imagens CC do Wikimedia Commons (capa + 4 inline), todas em cache em `public/article-images/geography/` para evitar hotlink:
+Este artigo utiliza 5 imagens com licença CC da Wikimedia Commons:
 
-- [File:Shilin Cixian Temple 20100213.jpg](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_20100213.jpg) — Sanchuan do Templo Cixian de Shilin, Foto: 龍本, 2010-02-13, CC BY-SA 3.0
-- [File:2012-11-19 night market and the Shilin Cixian Temple.jpg](https://commons.wikimedia.org/wiki/File:2012-11-19_night_market_and_the_Shilin_Cixian_Temple.jpg) — Mercado Noturno de Shilin e Cixian lado a lado, Foto: Maya-Anaïs Y., 2012-11-19, CC BY 2.0
-- [File:Shilin Night Market Dadong Road.jpg](https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Dadong_Road.jpg) — Vista noturna da Rua Dongs do Mercado Noturno de Shilin, Foto: Ganmatthew, 2024-06-04, CC BY 4.0
-- [File:Shilin Cixian Temple roof 20190517.jpg](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_roof_20190517.jpg) — Decoração de recortes no telhado do Cixian, Foto: Adam Jones from Kelowna, BC, Canada, 2019-05-17, CC BY-SA 2.0
-- [File:Chiang Kai-shek Shilin Residence.JPG](https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Shilin_Residence.JPG) — Mansão principal da Residência Oficial de Shilin, Foto: Kuailong, CC BY-SA 3.0
+- [File:Shilin Cixian Temple 20100213.jpg](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_20100213.jpg) — Salão Sanchuan do Templo Cixian, Foto: Longben, 13-02-2010, CC BY-SA 3.0
+- [File:2012-11-19 night market and the Shilin Cixian Temple.jpg](https://commons.wikimedia.org/wiki/File:2012-11-19_night_market_and_the_Shilin_Cixian_Temple.jpg) — Mercado noturno e Templo Cixian lado a lado, Foto: Maya-Anaïs Y., 19-11-2012, CC BY 2.0
+- [File:Shilin Night Market Dadong Road.jpg](https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_Dadong_Road.jpg) — Vista noturna da Dadong Road no Shilin Night Market, Foto: Ganmatthew, 04-06-2024, CC BY 4.0
+- [File:Shilin Cixian Temple roof 20190517.jpg](https://commons.wikimedia.org/wiki/File:Shilin_Cixian_Temple_roof_20190517.jpg) — Decoração do telhado do Templo Cixian, Foto: Adam Jones de Kelowna, BC, Canadá, 17-05-2019, CC BY-SA 2.0
+- [File:Chiang Kai-shek Shilin Residence.JPG](https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Shilin_Residence.JPG) — Edifício principal da Residência Oficial de Shilin, Foto: Kuailong, CC BY-SA 3.0
 
 ## Referências
 
-[^1]: [Templo Cixian de Shilin — Mapa Cultural Religioso de Taiwan](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=64) — Página oficial de ativos culturais religiosos do Ministério do Interior; registra textualmente "Templo Cixian de Shilin fundado no primeiro ano de Jiaqing da dinastia Qing (1796)"; "no terceiro ano de Tongzhi (1864) reconstruído no local atual graças à doação de terra do ancestral Pan Yongqing (1821-1873) e generosa contribuição de Cao Qihe (anos de nascimento/morte desconhecidos) e fiéis"; "sexto ano de Guangxu (1880) adotou do _Livro dos Documentos_ 'xian yu xiaomin', com o sentido de Mazu compassiva, harmoniosa com o povo, nomeado Cixian"; "segundo ano de Showa (1927) comitê de reconstrução, presidente Pan Guangkai, diretor He Bingkui, iniciaram reconstrução, obra vasta, dez anos para concluir; a feição atual do Cixian data desta reconstrução"; "em 1985 (ano 74 da República) classificado pelo Ministério do Interior como monumento nacional de 3º nível; após revisão da Lei de Patrimônio Cultural em 1997 (ano 86 da República) reclassificado como monumento municipal de Taipé"; linha do tempo completa.
+[^1]: [Templo Cixian de Shilin — Mapa da Cultura Religiosa de Taiwan](https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=64) — Página oficial do Ministério do Interior; fornece a cronologia completa desde a fundação em 1796 até a designação como monumento municipal.
 
-[^2]: [Templo Cixian de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E6%85%88%E8%AB%B4%E5%AE%AE) — Wikipédia registra "Cixian fundado na era Qing, primeiro ano de Jiaqing (1796)"; "porém nos anos de Xianfeng, lutas Zhangzhou-Quanzhou"; "só no terceiro ano de Tongzhi (1864) reconstruído no local atual"; e fonte oficial do endereço "Rua Danda nº 84".
+[^2]: [Templo Cixian de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E6%85%88%E8%AB%B4%E5%AE%AE) — Fonte para a reconstrução no local atual em 1864 após os conflitos Zhangzhou-Quanzhou.
 
-[^3]: [Mercado Noturno de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82) — Wikipédia registra "1909, estabelecido 'Mercado de Shilin'"; "1913, construção do Mercado de Shilin"; "1915, inauguração do Mercado de Shilin"; "Mercado de Shilin inaugurado em 1915 era edifício de tijolos com estrutura de madeira, corpo principal em tijolo vermelho, telhado com treliça de madeira, saliência superior servindo de janela de ventilação"; "14 de outubro de 2002, por problemas de ventilação, higiene, ambiente, segurança pública, ambulantes do mercado original transferidos para 'Mercado Provisório de Shilin'"; "dezembro de 2011, reconstrução do Mercado de Shilin concluída"; "24 de dezembro de 2011, tarde, primeiro subsolo (B1) do Mercado de Shilin, praça de alimentação, operação experimental, mais de 300 ping, 53 lojas planejadas"; "antigamente comércio concentrava-se principalmente na praça diante do Cixian; porém ambulantes do mercado foram invadindo gradualmente o terreno do templo; por isso o Cixian ergueu muro preservando apenas o estreito terreno restante, o muro só pôde deixar os ambulantes usarem"; "17 de abril de 2025, praça de alimentação B1 do Mercado de Shilin reaberta ao público, após reforma planejadas 35 lojas"; área do mercado noturno "a leste até Rua Wenlin, a oeste até Rua Behe, a norte até triângulo Viela Xiaobei e Viela Xiaoxi" — registro completo.
+[^3]: [Shilin Night Market — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%A4%9C%E5%B8%82) — Detalhes sobre o mercado japonês de 1915, a reforma de 2002 e a abertura da praça gastronômica subterrânea em 2011.
 
-[^4]: [Shilin caiu do pedestal? Turistas mudam para aqui — Dados mais recentes — ETToday 2024](https://news.ebc.net.tw/news/living/542966) — + [Shilin reviveu! Mês único atrai 660 mil visitantes — NOWnews 2025](https://www.nownews.com/news/6801176) — Pesquisa 2024 do Escritório de Turismo: "Raohe 35,6% em 1º; Shilin 31,09% em 2º; comparado a 2023, Shilin então 37,86% em 1º, Raohe 28,61% em 2º"; dados atuais de abril 2025: reabertura da praça de alimentação após reforma, proporção de turistas estrangeiros ~50%
+[^4]: [Shilin Night Market perdeu o topo? Novos dados de turistas — EBC News 2024](https://news.ebc.net.tw/news/living/542966) — + [O renascimento do Shilin Night Market! — NOWnews 2025](https://www.nownews.com/news/6801176) — Dados da pesquisa de consumo de turistas de 2024/2025 mostrando a mudança na preferência para o mercado de Raohe
 
-[^5]: [Taipé. Monumento municipal Cixian de Shilin — Reportagem de viagem Vocus](https://vocus.cc/article/6193635cfd89780001c4cbb0) — Horário de funcionamento cotidiano do Cixian e descrição de suas funções; "templo bicentenário de Shilin, nó importante do Festival de Cultura Mazu do Norte de Taiwan, base importante de turismo do distrito de Shilin"; introdução contemporânea do templo.
+[^5]: [Taipé • Templo Cixian (Monumento Municipal) — Vocus Travel](https://vocus.cc/article/6193635cfd89780001c4cbb0) — Informações sobre horários e funções do templo.
 
-[^6]: [Prefeitura de Taipé — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E5%BA%9C) — 1875 (primeiro ano de Guangxu), Shen Baozhen memorializou criação da Prefeitura de Taipé; 79 anos depois do primeiro ano de Jiaqing (1796) da fundação do Cixian; posição relativa na linha do tempo de 230 anos do Cixian.
+[^6]: [Prefeitura de Taipé — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E5%BA%9C) — Referência para a criação da Prefeitura de Taipé em 1875.
 
-[^7]: [Leitura da cidade — O patriarca de Shilin Pan Yongqing — Escritório de Comunicação Turística de Taipé](https://miniculturaltrips.gov.taipei/News_Content.aspx?n=E27F22368C2F58B9&sms=C6CCAFCDA51DA127&s=50F05C85F66C6586) — Página oficial do Escritório de Turismo de Taipé descrevendo vida de Pan Yongqing e planejamento da nova rua; registra textualmente "Gentry Pan Yongqing (1820-1873)"; "nono ano de Xianfeng (1859) quanzhou atacaram Rua Zhilan (arredores do Shennong, também chamada Velha Rua), saquearam e queimaram em grande escala, quarteirão inteiro junto com Templo Tianhou reduzido a cinzas"; "Pan Yongqing, com formação em projeto e construção, para tornar todo o mercado ortogonal e uniforme, tomou o Cixian como centro, planejou a praça diante do templo como local de comércio agrícola e pesqueiro; depois definiu alinhamentos, valas, delimitou lojas, instalou as ortogonais Rua Danda, Rua Xida, Rua Beida, Rua Dongs"; registro completo.
+[^7]: [Crônicas da Cidade — Pan Yong-qing, o protetor de Shilin — Bureau de Comunicação de Taipé](https://miniculturaltrips.gov.taipei/News_Content.aspx?n=E27F22368C2F58B9&sms=C6CCAFCDA51DA127&s=50F05C85F66C6586) — Descrição oficial do planejamento urbano de Pan Yong-qing.
 
-[^8]: [Distrito de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%8D%80) — Wikipédia: "Distrito de Shilin chamava-se antigamente 'Bazhilan' (Pattsiran), que em ketagalan significa 'fonte termal'"; "era área de residência da comunidade pingpu ketagalan 'Mashaowong'"; "1º de julho de 1968, Administração de Yangmingshan incorporada a Taipé, Vila Shilin vira 'Distrito Shilin'"; "área total 62,3682 km²"; registros oficiais e etimologia dos nomes.
+[^8]: [Distrito de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%8D%80) — Informações sobre a origem do nome "Bazilan" e a comunidade Ma-shao-weng.
 
-[^9]: [Lutas Zhangzhou-Quanzhou — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%BC%B3%E6%B3%89%E6%A2%B0%E9%AC%A5) — Wikipédia registra detalhes e escala das lutas de Shilin em 1859 (nono ano de Xianfeng): "Nono ano de Xianfeng (1859), grande luta reacendeu; quanzhou de Xinzhuang, Mengjia etc. atacaram em massa zhangzhou de Shilin e base zhangzhou da família Lin Benyuan de Banciao Zhonghe-Yonghe; Velha Rua Zhilan de Shilin, Gangzizui (Banciao Puxian), Wayao (hoje divisa Zhonghe-Yonghe), Jianazai (hoje Xiyuan-Dongyuan de Taipé) etc., todos reduzidos a cinzas"; narrativa histórica oficial.
+[^9]: [Conflitos Zhangzhou-Quanzhou — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%BC%B3%E6%B3%89%E6%A2%B0%E9%AC%A5) — Detalhes históricos sobre o conflito de 1859 em Shilin.
 
-[^10]: [Origem do nome Shilin — Liberty Times](https://news.ltn.com.tw/news/local/paper/457128) — Explicação da evolução de "Xiashulin" para "Shilin"; minnan "shulin" e "shilin" homófonos; somado à quantidade de graduados em exames imperiais na região de Shilin no fim do século XIX, ênfase educacional de Pan Yongqing, nova rua batizada "Shilin" no sentido de "eruditos como floresta"; pesquisa etimológica.
+[^10]: [Origem do nome Shilin — Liberty Times](https://news.ltn.com.tw/news/local/paper/457128) — Explicação da transição de "Xiaoshulin" para "Shilin".
 
-[^11]: [Escritório Distrital de Shilin de Taipé — Conhecendo a evolução histórica de Shilin](https://sldo.gov.taipei/News_Content.aspx?n=0B28F6DC02F5914C&sms=3F7FFD3F3FBC3EAC&s=C10EF582DBAA65C3) — Evolução histórica oficial do Escritório Distrital de Shilin de Taipé; inclui "Distrito de Shilin era originalmente área de residência da comunidade pingpu 'Mashaowong', antigamente chamado 'Bazhilan', traduzido do idioma pingpu (Pattsiran), significa 'fonte termal'"; "1º de julho de 1968, incorporado a Taipé, Vila Shilin vira Distrito Shilin, torna-se um dos 16 distritos administrativos de Taipé"; texto oficial original.
+[^11]: [Escritório do Distrito de Shilin — História de Shilin](https://sldo.gov.taipei/News_Content.aspx?n=0B28F6DC02F5914C&sms=3F7FFD3F3FBC3EAC&s=C10EF582DBAA65C3) — Registro oficial da integração de Shilin em Taipé em 1968.
 
-[^12]: [Confronto Top-Down — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%A0%82%E4%B8%8B%E9%83%8A%E6%8B%9A) — História detalhada das lutas de 1853 em Mengjia: Três Cidades vs. Tong'an; distinção das lutas de 1859 em Shilin: Zhangzhou vs. Quanzhou — oponentes diferentes, anos diferentes, lugares diferentes, mas estruturalmente elos diferentes da mesma cadeia de lutas faccionais do norte de Taiwan.
+[^12]: [Dingxiaojiao (頂下郊拼) — Wikipédia](https://zh.wikipedia.org/zh-tw/%E9%A0%82%E4%B8%8B%E9%83%8A%E6%8B%9A) — Detalhes sobre o conflito de 1853 em Bangka.
 
-[^13]: [Templo Shennong de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E7%A5%9E%E8%BE%B2%E5%AE%AE) — + [Templo Shennong de Shilin (Templo Zhilan) — Rede Nacional de Ativos Culturais](https://nchdb.boch.gov.tw/assets/overview/monument/20160130000001) — História oficial do Shennong (templo central da Velha Rua de Shilin); "mais antigo remonta a 1709 (48º ano de Kangxi) Templo Fude"; "1741, por enchente, mudou para posição da Rua Zhilan"; 2005 classificado como monumento municipal de Taipé; é o templo central da "Velha Rua" de Shilin, formando com o Cixian (Nova Rua) estrutura de templos gêmeos a 400 metros
+[^13]: [Templo Shen-nong de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E7%A5%9E%E8%BE%B2%E5%AE%AE) — + [Templo Shen-nong (Templo Zhilan) — Rede de Patrimônio Cultural Nacional](https://nchdb.boch.gov.tw/assets/overview/monument/20160130000001) — História do Templo Shen-nong e sua localização na Rua Antiga
 
-[^14]: [Canção das Lutas Zhangzhou-Quanzhou — Rede de Poesia, Museu Nacional de Literatura de Taiwan](https://ipoem.nmtl.gov.tw/nmtlpoem?uid=54&pid=667) — _Gazeteer da Subprefeitura de Tamsui_ "Registro de Calamidades Militares" sobre as lutas de 1859 na Grande Taipé; texto original: "Rua Fangliao (Zhonghe) pegou fogo, luta Zhangzhou-Quanzhou, zhangzhou queimaram Gangzizui (Banciao Puxian), Wayao (hoje divisa Zhonghe-Yonghe), Jianazai (hoje Xiyuan-Dongyuan de Taipé)… em seguida Baiposhan (hoje Banciao), Fortes Zhilan 1 e 2 (hoje Shilin), todos tiveram casas completamente destruídas"; documento histórico oficial.
+[^14]: [Canção dos Conflitos Zhangzhou-Quanzhou — National Taiwan Literature Council](https://ipoem.nmtl.gov.tw/nmtlpoem?uid=54&pid=667) — Documentação histórica sobre a escala dos incêndios em 1859.
 
-[^15]: [Nova Rua — Rede de ensino local da Escola Primária Shilin](http://country.slps.tp.edu.tw/b/01/1_2.htm) — Material didático de história local compilado pela Escola Primária Shilin; registra "Décimo ano de Xianfeng (1860) calhou de ser ano do macaco; todos diziam 'macaco descansa na árvore é bom presságio'; e naquele ano não houve lutas faccionais; sob o que consideravam símbolo auspicioso, iniciaram planejamento da construção da nova rua"; contexto folclórico do ano gengshen.
+[^15]: [Nova Rua — Site Educacional da Escola Primária de Shilin](http://country.slps.tp.edu.tw/b/01/1_2.htm) — Contexto cultural sobre o planejamento da nova rua no ano do Macaco (1860).
 
-[^16]: [Caminhando por Taipé: Leste-oeste-sul-norte do Mercado Noturno de Shilin têm segredos — Taipei Walker](https://taipeiwalker.walkerland.com.tw/articles/view/2506) — Reportagem de história do Taipei Walker; inclui "Leste, oeste, sul, norte são hoje as quatro grandes ruas e quatro vielas importantes ao redor do Cixian; com o templo por centro, a malha defensiva ortogonal se expande para fora, moldando o contorno viário atual; e antigamente nos cruzamentos ainda havia pequenas portas de defesa para impedir ataque dos quanzhou"; análise espacial do planejamento da nova rua de 1860 (ano gengshen).
+[^16]: [Caminhando por Taipé: Os segredos de Shilin Night Market — Taipei Walker](https://taipeiwalker.walkerland.com.tw/articles/view/2506) — Análise espacial do plano urbano de 1860.
 
-[^17]: [Templo Fude da Rua Shilin — Registro de história em blog udn](https://blog.udn.com/rickyshiu/180213540) — Posição do Templo Fude da Rua Shilin no cruzamento Rua Beida/Rua Wenlin e hipótese de sítio de porta de defesa; corrobora reportagem do Taipei Walker sobre estrutura defensiva da nova rua de 1860.
+[^17]: [Templo Fude da Rua Shilin — Blog udn](https://blog.udn.com/rickyshiu/180213540) — Discussão sobre os antigos portões defensivos.
 
-[^18]: [Cinema mais antigo de Taipé "Yangming" vai fechar e se transformar — Cidade Estudos / Visão de Longo Prazo](https://city.gvm.com.tw/article/67811) — História completa do Yangming; inclui "Yangming inaugurou em 15 de maio de 1955 às 13h30, financiado por magnatas Zhao Huomu, Su Fuzhong, Chen Chengyan, com mais de 1 milhão de yuans, construído ao lado da Rua Wenlin, inaugurado formalmente"; "Naquele tempo a Rua Wenlin era chamada 'Estrada Grande', mas na verdade era apenas uma estradinha de cascalho"; "Com o Yangming como centro, a área comercial foi crescendo vigorosamente, tornando-se a feição do atual Mercado Noturno de Shilin"; "15 de setembro de 2019 encerrou atividades e imediatamente iniciou demolição"; registro completo.
+[^18]: [O cinema mais antigo de Taipé, "Yang-ming", encerrará atividades — City Studies](https://city.gvm.com.tw/article/67811) — História completa do Cinema Yang-ming.
 
-[^19]: [Perfil da empresa Hot-Star Frango Frito — Site oficial Hot Star](http://www.hotstar.com.tw/tw/AboutUs/ugC_Company.asp) — + [De barraca de mercado noturno ao mundo: a luz do petisco taiwanês Hot-Star Frango Frito — Food NEXT](https://www.foodnext.net/news/newsnow/paper/5975129939) — Ano de fundação e trajetória do Hot-Star; "1992 Wang Qinglong perto do Colégio nº 1 de Taichung e Edifício de Recursos Hídricos montou barraca 'Frango Frito Grande do Pequeno Wang'"; "criou método único de fatiar em três o peito de frango e abrir"; "1999 montou Hot-Star no Mercado Noturno de Shilin"; "2003 registrou marca na Coreia, Japão, Singapura, China e Hong Kong"; histórico completo da marca
+[^19]: [Perfil da Empresa Hot-Star — Site Oficial](http://www.hotstar.com.tw/tw/AboutUs/ugC_Company.asp) — + [A luz do snack taiwanês: Hot-Star — Food NEXT](https://www.foodnext.net/news/newsnow/paper/5975129939) — História da marca de frango frito
 
-[^20]: [Sítio Qishan — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%8A%9D%E5%B1%B1%E5%B2%A9%E9%81%BA%E5%9D%80) — + [Sítio Qishan — Banco Nacional de Dados Culturais](https://nrch.culture.tw/twpedia.aspx?id=1185) — Dados básicos do sítio Qishan, posição geográfica, altitude; marco histórico de 1896: professor japonês Denno Tsunenojo descobriu machados de pedra, inaugurou arqueologia em Taiwan; inclui "Cultura Qishan, Cultura Yuanshan, possivelmente Cultura Dapenkeng mais antiga, ~4000-5000 anos atrás ou mais" — datação arqueológica
+[^20]: [Sítio Arqueológico Zhishan Yan — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%8A%9D%E5%B1%B1%E5%B2%A9%E9%81%BA%E5%9D%80) — + [Sítio Arqueológico Zhishan Yan — Base de Dados Cultural Nacional](https://nrch.culture.tw/twpedia.aspx?id=1185) — Informações sobre a cultura pré-histórica da região
 
-[^21]: [Qishan pré-histórico — Rede Qishan](<https://1taoveijamraafkccloyyw.on.drv.tw/102%20ynes/csy(%E6%9A%A2%E9%81%8A%E7%B6%B2%E8%B7%AF%E8%8A%9D%E5%B1%B1%E5%B2%A9)/history1.htm>) — Introdução completa das camadas culturais pré-históricas de Qishan; inclui Cultura Qishan (~4000 anos atrás, neolítico tardio), Cultura Yuanshan (3200-2300 anos atrás), Cultura Dapenkeng (6200+ anos atrás); estrutura estratigráfica em camadas.
+[^21]: [O Zhishan Yan Pré-histórico — Web Zhishan Yan](<https://1taoveijamraafkccloyyw.on.drv.tw/102%20ynes/csy(%E6%9A%A2%E9%81%8A%E7%B6%B2%E8%B7%AF%E8%8A%9D%E5%B1%B1%E5%B2%A9)/history1.htm>) — Detalhes sobre as camadas arqueológicas (culturas Zhishan Yan, Yuanshan e Dapengkeng).
 
-[^22]: [Seis Senhores — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%85%AD%E6%B0%8F%E5%85%88%E7%94%9F) — Registro detalhado do incidente de 1º janeiro 1896: seis professores japoneses decapitados; inclui seis nomes e idades (Katorimichi Akari 38, Nagataro Sekiguchi 37, Nagayoshi Nakajima 25, Kintaro Katsura 27, Junnosuke Ihara 23, Kazuma Hirai 17); "26 de junho de 1895 (outra versão 12 de julho de 1895), dada a atmosfera educacional densa em Bazhilan, Departamento de Educação do Governo-Geral mudou especialmente de Dadaocheng para Templo Huiji em Qishan, abriu nos fundos a Escola Qishan"; "1930, perto do cemitério original dos Seis Senhores, ergueram santuário Qishan de algumas dezenas de ping; fixaram 1º de fevereiro como festa anual"; "por isso aqui é o 'berço da educação em Taiwan na era japonesa'"; "transformaram os 'Seis Senhores' em centro espiritual de todos educadores japoneses em Taiwan, o chamado espírito Qishan"; registro completo do evento.
+[^22]: [Os Seis Mestres — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%85%AD%E6%B0%8F%E5%85%88%E7%94%9F) — Relato do incidente de 1896 envolvendo os professores japoneses.
 
-[^23]: [Escola Primária Shilin do Distrito de Shilin de Taipé — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A3%AB%E6%9E%97%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8) — + [Escola primária mais antiga de Taiwan fica em Shilin — Notícia CNA](https://www.cna.com.tw/postwrite/chi/319349) — História completa da Escola Primária Shilin: "1895 fundada em Qishan. 1º janeiro 1896 Incidente dos Seis Senhores, 22 de abril renomeada 'Escola Anexa de Qishan da Escola de Língua Nacional', 1º junho 'Primeira Escola Anexa da Escola de Língua Nacional'; 1º outubro 1898 'Escola Pública Bazhilan'"; "1921 'Escola Pública Shilin'. 1941 'Escola Nacional Shilin'"; "Esta escola fundada em 1895 como 'Escola Qishan', até hoje 130 anos, é a mais antiga escola primária de Taiwan"; registro oficial completo
+[^23]: [Escola Primária de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A3%AB%E6%9E%97%E5%9C%8B%E6%B0%91%E5%B0%8F%E5%AD%B8) — + [A escola primária mais antiga de Taiwan está em Shilin — CNA](https://www.cna.com.tw/postwrite/chi/319349) — História da instituição desde sua fundação em 1895
 
-[^24]: [Residência Oficial de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8) — + [Residência Oficial de Shilin de Chiang Kai-shek e Soong Meiling — Guia panorâmico de monumento nacional](https://view.boch.gov.tw/NationalHistorical/itemspage.aspx?id=8) — História completa da Residência Oficial; era japonesa era "Filial Experimental de Horticultura de Shilin"; 1950 Chiang Kai-shek e Soong Meiling entraram até 1975 morte de Chiang, 26 anos; Soong faleceu 2003; 1996 parte do parque aberta ao público "virou primeiro parque ecológico de Taipé"; 2011 mansão aberta para visita agendada; linha do tempo completa e evolução administrativa
+[^24]: [Residência Oficial de Shilin — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8) — + [Residência de Chiang Kai-shek e Soong Mei-ling — Guia de Monumentos](https://view.boch.gov.tw/NationalHistorical/itemspage.aspx?id=8) — Cronologia da residência oficial
+
+[^25]: [Relatório de ranking do Shilin Night Market 2025](https://www.blocktempo.com/shilin-night-market-ghost-town-threads-post-sparks-netizen-debate/) — Dados sobre a proporção de turistas que visitam o mercado.
