@@ -1,15 +1,15 @@
 ---
-title: 'Video Deepfake AI di Taiwan: Rekaman Suara Palsu Dituntut 1 Tahun Penjara, Video Porno Face-swap Mendorong Perubahan Undang-Undang'
-description: 'Pada dini hari 30 Oktober 2026, sebuah video yang menggunakan AI untuk meniru suara Shen Po-yang beredar di Facebook; pria yang membagikannya ke Threads dituntut 1 tahun penjara berdasarkan UU Pemilu. Menilik ke belakang, video porno face-swap YouTuber Xiao Yu menyebabkan penambahan pasal citra tidak benar dalam KUHP pada 2023, sementara pemilu 2024 juga menampilkan video palsu Lai Ching-te, Xi Jinping, dan Guo Taiming. Hukum berhasil menjerat penyebar, namun akun pembuat asli sering kali tidak terlacak.'
+title: 'Deepfake AI di Taiwan: Rekaman Suara Palsu Diancam Hukuman 1 Tahun, Video Porno Face-swap Mendorong Perubahan Undang-Undang'
+description: 'Pada dini hari 30 Oktober 2026, sebuah video yang menggunakan AI untuk meniru suara Shen Bo-yang dan menuduhnya menerima suap pembelian militer tersebar di Facebook. Seorang pria bermarga Zheng yang membagikan ulang video tersebut ke Threads didakwa berdasarkan Undang-Undang Pemilihan Umum dengan tuntutan hukuman 1 tahun penjara. Menilik ke belakang, video porno face-swap YouTuber Xiao Yu menyebabkan penambahan delik citra tidak benar dalam Hukum Pidana pada tahun 2023. Pada pemilu 2024, muncul pula video palsu yang melibatkan Lai Ching-te, Xi Jinping, dan Terry Gou; meskipun Microsoft menilai dampak konten semacam ini masih rendah, orang yang didakwa dua tahun kemudian justru adalah mereka yang menekan tombol bagikan, sementara akun pertama yang mengunggah video tersebut masih tidak diketahui identitasnya.'
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
     'Deepfake',
     'AI Generatif',
-    'UU Pemilu',
+    'Undang-Undang Pemilihan Umum',
     'Misinformasi',
-    'Shen Po-yang',
+    'Shen Bo-yang',
     'Citra Tidak Benar',
   ]
 subcategory: '人工智慧'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '李秀姬公報案仍在偵辦，刑責是律師以「若查證屬實」為前提的說法；賴清德藍白合影片是剪輯加 AI 合成聲音，不是換臉深偽；微軟說的影響仍低是對這類內容的整體評估，不是專指台灣選民。'
   whos_pushing_back: '李秀姬表示圖是網友做的，自己只是分享；鄭姓男子供稱影片是從臉書下載，法院未認定他與製作者有共犯關係。'
 translatedFrom: 'Technology/ai-generated-video.md'
-sourceCommitSha: '6aa6fea775'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:810268e5ecdb794a'
 sourceBodyHash: 'sha256:eb82b0332d1f4033'
-translatedAt: '2026-12-12T20:19:29+08:00'
+translatedAt: '2026-12-19T09:48:18.657888+00:00'
 ---
 
 # Video Deepfake AI di Taiwan: Rekaman Suara Palsu Dituntut 1 Tahun Penjara, Video Porno Face-swap Mendorong Perubahan Undang-Undang
