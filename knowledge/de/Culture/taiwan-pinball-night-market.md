@@ -1,9 +1,9 @@
 ---
-title: 'Pinball: Vom Wurststand zum mechanischen Gedächtnis'
-description: 'Von den Holzspielautomaten neben den Wurstständen der 1960er Jahre in Taiwan bis zur Analyse des Nachtmarktes, wie Essen, Wahrscheinlichkeit und Haptik auf einer schrägen Platte gebündelt wurden – ein Vergleich mit dem Wandel von Pinball in Europa und Nordamerika.'
+title: 'Pinball: Vom Würstchenstand zum mechanischen Gedächtnis'
+description: 'Auf den taiwanischen Nachtmärkten der 1960er Jahre konnte eine Murmel gegen eine Wurst eingetauscht werden, oder man blieb beim „fast geschafft“ hängen. Das Nationalmuseum des Wahren Taiwan klassifiziert Hebel-Pinball-Automaten als Spielgeräte aus der Zeit nach 1965. In Europa und den USA verbot New York City Pinball im Jahr 1942; erst 1976 wurde das Verbot nach einem Rechtsstreit aufgehoben, in dem bewiesen wurde, dass Pinball ein Geschicklichkeitsspiel ist. 1947 führte Gottlieb mit „Humpty Dumpty“ Flipper-Haken ein, wodurch sich das Gerät vom Glücksspiel zum Geschicklichkeitsspiel wandelte. Zwischen 2019 und 2020 thematisierte das National Science and Technology Museum in der Sonderausstellung „SAY Night Market“ die Wahrscheinlichkeit anhand von Pinball, Lotto und dem Werfen von Ji-Bao-Steinen.'
 date: 2026-08-21
 category: 'Culture'
-tags: ['Pinball', 'Nachtmarkt', 'Spielzeug', 'Spiel']
+tags: ['Pinball', 'Nachtmarkt', 'Spielzeug', 'Spiele']
 subcategory: '區域特色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留彈珠臺兼具技巧、機率與獎品交換的矛盾，不把它粉飾成單純無害的懷舊遊戲。'
 curation: 'incubating'
 translatedFrom: 'Culture/彈珠檯.md'
-sourceCommitSha: '9830f442a'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:4aad559049b3c7a7'
 sourceBodyHash: 'sha256:293b5ab02d696e13'
-translatedAt: '2026-09-13T17:52:07+08:00'
+translatedAt: '2026-12-19T03:50:06.979141+00:00'
 ---
 
 > **30-Sekunden-Zusammenfassung**: Die Pinballautomaten der taiwanesischen Nachtmärkte begannen in den 1960er Jahren mit Holzspielen neben Wurstständen, bei denen die Spielkugeln durch Löcher gegen Essen oder Preise eingetauscht wurden. Sie teilen die Schräge und das Abprallen mit dem europäischen und amerikanischen Pinball, folgen aber unterschiedlichen Lebenswegen. Wer sie versteht, sieht gleichzeitig die Händlerökonomie Taiwans, die intuitive Wahrscheinlichkeit und ein mechanisches Gedächtnis, das durch die Haptik aufrechterhalten werden muss.
