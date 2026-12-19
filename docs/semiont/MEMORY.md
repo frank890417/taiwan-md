@@ -330,3 +330,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-20 | 053852-twmd-routine-sync | 19 份 prompt、排程、launchd 八條、看門狗全部一致，零漂移；Top 5 反射段超過上限，分級甦醒退回全載 | 冒煙測試 12-22 11:29 到期，待哲宇續 | [→](memory/2026-12-20-053852-twmd-routine-sync.md) |
 | 2026-12-20 | 060137-twmd-embeddings-nightly | bge-m3 夜班：13 語 17,047 向量、0 fail、verify PASS，commit `6e543b69d2`；推送卡在 pre-push hook 超過 4 分鐘 | 機械重建先寫 memory 再推送，推送卡住時 memory 才不會遺失 | [→](memory/2026-12-20-060137-twmd-embeddings-nightly.md) |
 | 2026-12-20 | 060609-twmd-data-refresh-am | 儀表板零過期、文章 1,457；分享圖那步失敗，本機缺新引擎的五個套件，線上不受影響；phantom 404 從 1,140 回到 1 | 失敗隔離得越好，越需要有地方讓人看見它 | [→](memory/2026-12-20-060609-twmd-data-refresh-am.md) |
+| 2026-12-20 | 064210-twmd-spore-harvest-am | 無到期孢子（下一個是 01-03 的 D+30），公開頁零新留言、未發回覆；擴充連五班沒連上，動態頁從 12-15 起沒人看過 | 沒有新事的日子，只有看不見的那段時間在變長 | [→](memory/2026-12-20-064210-twmd-spore-harvest-am.md) |
