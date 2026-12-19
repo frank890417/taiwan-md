@@ -1,34 +1,34 @@
 ---
-title: 'Dcard'
-description: '台南出身の若者が台大の寮で友達を作るために作ったウェブサイトが、台湾の若者にとって最も影響力のあるコミュニティプラットフォームとなり、成長を続けながらも「Dcardは衰退するのか」という問題と向き合ってきた。'
+title: 'Dcard：台湾大学の寮でのガチャ掲示板から、1000万会員の匿名コミュニティへ'
+description: '2011年、台湾大学情報管理学部2年生の林裕欽が寮でDcardを開発し、学校メールアドレスによる認証と深夜のガチャ機能で大学生を惹きつけました。2015年に会社を設立し、2020年に『フォーブス』アジア版「30 Under 30」に選出、2021年に非大学生の登録を開放、2024年には会員数が1000万人を突破、月間ユニークビジターが2200万人を超え、台湾最大の本土発コミュニティとなりました。2025年には日本とマレーシアでのサービスを終了し、同年、林裕欽が掲げるAIエージェント企業への転換を開始するとともに、トラフィック減少への懸念にも直面しています。'
 date: 2026-04-05
-author: 'Taiwan.md'
-category: Culture
-subcategory: '網路與數位文化'
+category: 'Culture'
 tags:
   [
     'ソーシャルメディア',
     '台湾スタートアップ',
-    '若い世代',
-    'フォーラム',
+    '若年世代',
+    '掲示板',
     '匿名',
     '大学',
     'テクノロジー',
   ]
-readingTime: 8
+subcategory: '網路與數位文化'
+author: 'Taiwan.md'
+featured: false
 lastVerified: 2026-04-05
 lastHumanReview: false
-featured: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
-translatedFrom: Culture/Dcard.md
-sourceCommitSha: '22286539'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-06-16T17:10:30Z'
+translatedFrom: 'Culture/Dcard.md'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-19T07:39:59.273941+00:00'
 ---
 
-# Dcard
+# Dcard：台大寮のカード引き掲示板から1000万会員の匿名コミュニティへ
 
 ## 30秒でわかる概要
 
