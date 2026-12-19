@@ -1,16 +1,16 @@
 ---
-title: 'Zheng Chenggong'
-description: 'O filho de um pirata, mestiço de japoneses e chineses, que conquistou Taiwan e fundou um reino em apenas 37 anos de vida.'
+title: 'Koxinga'
+description: 'Um filho de pirata sino-japonês, que usou dezasseis anos a resistir aos Qing, nove meses a atacar Taiwan, cinco meses a fundar um país, e depois morreu violentamente aos trinta e sete anos — o seu nome é ainda hoje reivindicado por quatro regimes.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
-    'Zheng Chenggong',
-    'Dinastia Ming de Taiwan',
+    'Koxinga',
+    'Ming-Zheng',
     'Companhia Holandesa das Índias Orientais',
-    'História de Taiwan',
-    'Império Marítimo',
-    'Fort Zeelandia',
+    'história de Taiwan',
+    'império marítimo',
+    'Fortaleza de Zeelandia',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -28,140 +28,140 @@ translatedFrom: 'People/鄭成功.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:29ee16f25cde68b4'
 sourceBodyHash: 'sha256:fa9994749dd8a224'
-translatedAt: '2026-12-19T00:26:07+08:00'
+translatedAt: '2026-12-19T08:10:29+08:00'
 ---
 
-# Zheng Chenggong: Nascido no Japão, crescido na China e morto em Taiwan aos 37 anos
+# Koxinga: nascido no Japão, crescido na China, morto em Taiwan aos trinta e sete anos
 
-> **Resumo em 30 segundos:** Zheng Chenggong (1624–1662) foi filho de um pirata, mestiço de japoneses e chineses, general da Dinastia Ming do Sul e conquistador de Taiwan — e viveu apenas trinta e sete anos. Antes dos sete anos, era chamado de "Fukumatsu" no Japão; aos vinte e um, recebeu o sobrenome imperial "Zhu"; aos trinta e sete, conquistou a Taiwan holandesa e morreu subitamente cinco meses depois. Durante quatrocentos anos, a dinastia Qing chamou-o de rebelde, o Japão de herói mestiço, o Governo Nacionalista de "Rei Sagrado da Abertura de Taiwan", enquanto as terras sob seus pés eram habitadas por povos indígenas cujas histórias foram frequentemente silenciadas.
+> **Resumo em 30 segundos:** Koxinga (1624-1662) foi filho de pirata, mestiço sino-japonês, general da Ming do Sul, conquistador de Taiwan — e viveu apenas trinta e sete anos. Aos sete anos chamava-se «Fukumatsu» no Japão, aos vinte e um o imperador deu-lhe o sobrenome imperial «Chu», aos trinta e sete conquistou Taiwan dos holandeses, e cinco meses depois morreu subitamente. Quatrocentos anos depois, a dinastia Qing chamava-lhe rebelde e pirata, o Japão chama-lhe herói mestiço, o Governo Nacionalista chama-lhe «Santo Rei Fundador de Taiwan», enquanto na terra que pisou viviam povos indígenas que ninguém menciona.
 
-Em 2 de abril de 1661, quatrocentos veleiros surgiram no mar ao largo de Lu'ermen, em Tainan.
+A 2 de Abril de 1661, quatrocentos navios à vela apareceram ao largo de Luermen, em Tainan.
 
-Frederick Coyett (揆一), o governador da Companhia Holandesa das Índias Orientais em Taiwan, observava do alto das muralhas de Fort Zeelandia a iminente perda da ilha que ele defendia há cinco anos. O castelo contava com apenas 905 soldados; à frente deles, estavam 25.000 militares do exército de Zheng Chenggong, que atravessaram o mar vindos de Kinmen. Em suas memórias, _Neglected Formosa_, Coyett escreveu que esses soldados vestiam armaduras de escamas de ferro, "com as cabeças baixas escondidas atrás dos escudos, avançando com uma coragem incomparável e feroz... progredindo constantemente como cães loucos, sem sequer olhar para trás para ver se seus companheiros os acompanhavam". (Citado das memórias de Coyett, _Neglected Formosa_)
+O governador da Companhia Holandesa das Índias Orientais em Taiwan, Frederick Coyett, estava sobre os muros da Fortaleza de Zeelandia, a ver a ilha que guardava há cinco anos prestes a mudar de dono. Dentro do forte havia apenas 905 soldados; do outro lado, 25.000 homens do exército Ming-Zheng que tinham cruzado o mar desde Kinmen. Anos mais tarde, Coyett escreveu nas suas memórias _Neglected Formosa_ que estes soldados usavam armadura de escamas de ferro, «curvando a cabeça atrás dos escudos, avançando com coragem incomparavelmente feroz e destemida… empurrando incessantemente para a frente, como cães raivosos, sem sequer olhar para trás para ver se os companheiros os seguiam.» (citado nas memórias de Coyett, _Neglected Formosa_)
 
-O homem que liderava este exército era o mesmo que, antes dos sete anos, colhia conchas nas praias do Japão com o nome de Fukumatsu.
+O homem que liderava este exército, sete anos antes, ainda apanhava conchas na praia japonesa, e chamava-se Fukumatsu.
 
-## O filho do pirata na praia de Senrihama
+## O filho de pirata na praia de Senrihama
 
-Em 27 de agosto de 1624, na praia de Senrihama, em Urara, na ilha de Hirado, Kyushu (Japão), uma mulher japonesa chamada Tagawa (田川氏) deu à luz um filho nas rochas à beira-mar. Diz a lenda que ela sentiu dores abdominais enquanto colhia conchas e deu à luz ali mesmo: aquela rocha passou a ser conhecida como a "Rocha do Nascimento" (兒誕石), sendo até hoje um ponto turístico em Hirado.
+A 27 de Agosto de 1624, na praia de Senrihama, em Kawachiura, na ilha de Hirado, em Kyushu, uma mulher japonesa chamada Tagawa deu à luz uma criança sobre as rochas à beira-mar. A lenda diz que ela estava a apanhar conchas quando sentiu dores de parto repentinas e deu à luz ali mesmo: essa rocha passou a chamar-se «Pedra do Nascimento da Criança» e continua a ser um ponto turístico de Hirado.
 
-O pai da criança, Zheng Zhilong (鄭芝龍), não estava presente. Este chinês de Nan'an, Fujian, estava ocupado administrando seu império marítimo: embora fosse chamado de mercador, era na verdade um dos líderes do maior grupo pirata do Leste Asiático. Ele monopolizava as rotas comerciais da costa da China até Nagasaki, no Japão; até a Companhia Holandesa das Índias Orientais sofreu uma derrota esmagadora diante dele na [Batalha de Liaoluo Bay](/pt/history/taiwan-maritime-trade-history/).
+O pai da criança, Cheng Chih-lung, não estava presente. Este homem de Nan'an, em Fukien, estava ocupado a gerir o seu império marítimo: dizia-se comerciante, mas era na verdade um dos maiores chefes piratas do Leste Asiático. Controlava as rotas marítimas entre a costa chinesa e Nagasaki, no Japão, e a própria Companhia Holandesa das Índias Orientais tinha sido severamente derrotada por ele na [Batalha da Baía de Liaoluo](/pt/history/taiwan-maritime-trade-history/) em 1633.
 
-Fukumatsu passou sete anos de infância tranquila em Hirado. Em 1631, seu pai o levou de volta para a cidade de Anping, em Fujian, e mudou seu nome para Zheng Sen (鄭森). Uma criança criada no Japão foi subitamente inserida no sistema de exames imperiais da China: e ele se adaptou surpreendentemente bem. Em 1638, passou nos exames de _xiucai_; em 1644, ingressou na Academia Imperial de Nanjing e tornou-se discípulo do grande erudito de Jiangsu e Zhejiang, Qian Qianyi (錢謙益). Para encorajar seu aluno, Qian Qianyi deu-lhe o nome de cortesia "Damu" (大木).
+Fukumatsu passou sete anos despreocupados em Hirado. Em 1631, o pai levou-o de volta a Anping, em Fukien, e mudou-lhe o nome para Cheng Sen. Uma criança criada no Japão, de repente atirada para o sistema de exames imperiais chineses: adaptou-se surpreendentemente bem. Em 1638 passou no exame de _xiucai_, em 1644 entrou no Colégio Imperial de Nanking, tornando-se discípulo do grande erudito Chiang-Che Chien Chien-yi. Para encorajar este aluno, Chien deu-lhe o nome de cortesia «Ta-mu».
 
-Se a dinastia Ming não tivesse caído, Zheng Sen poderia ter se tornado um funcionário civil, sem deixar rastros na história.
+Se a dinastia Ming não tivesse caído, Cheng Sen poderia ter-se tornado um funcionário público, sem deixar rasto na história.
 
-## De estudioso a guerreiro: uma nação em ruínas
+## De estudioso a guerreiro: uma nação destruída, uma família arruinada
 
-Em 1644, tudo desmoronou. Li Zicheng invadiu Pequim e o Imperador Chongzhen suicidou-se. A Dinastia Ming do Sul estabeleceu um governo no exílio em Fuzhou, com a ascensão do Imperador Longwu: um poder sustentado pela força militar e riqueza de Zheng Zhilong.
+1644: tudo desmorona. Li Tzu-cheng entra em Pequim, o imperador Chongzhen enforca-se. A Ming do Sul estabelece um governo no exílio em Foochow, o imperador Longwu sobe ao trono: apoiado na força militar e no dinheiro de Cheng Chih-lung.
 
-O Imperador Longwu estimava profundamente o jovem Zheng Sen, concedendo-lhe o sobrenome imperial "Zhu" (朱) e mudando seu nome para "Chenggong" (成功). A partir de então, ele se autodenominou "Guoxing Chenggong" (o Sucesso com Sobrenome Imperial), título que manteve por toda a vida: é daí que vem o epíteto _Koxinga_. O mundo ocidental adotou a pronúncia do dialeto Min Nan, transcrevendo-o como Koxinga, tornando-se seu nome mais conhecido na historiografia internacional.
+O imperador Longwu admirava enormemente o jovem Cheng Sen, concedeu-lhe o sobrenome imperial «Chu» e mudou-lhe o nome para «Cheng-kung» (Sucesso). Desde então, ele autodenominou-se «Chu Cheng-kung» (Sucesso do Sobrenome Imperial), mantendo-o até à morte: daí vem o título «Koxinga» (Senhor do Sobrenome Imperial). O mundo ocidental adoptou a pronúncia do dialeto Hokkien, escrevendo _Koxinga_, que se tornou o seu nome mais conhecido na historiografia internacional.
 
-Mas Zheng Zhilong tinha outros planos. Em 1646, as forças Qing avançaram para o sul de Fujian; o pai, de origem pirata, aceitou a promessa vazia da corte Qing de ser nomeado "Governador Geral de Min-Yue" e rendeu-se. Zheng Chenggong não conseguiu dissuadi-lo e entrou no Templo de Confúcio em Nan'an, queimou suas vestes de estudioso e, diante do altar de Confúcio, jurou chorando: "Antes eu era um filho dedicado; agora sou um súdito solitário. Para onde eu vá ou o que eu faça, cada um seguirá seu caminho. Renuncio às minhas vestes de erudito e peço ao Mestre que testemunhe meu juramento." (Citado de _Taiwan Waiji_)
+Mas Cheng Chih-lung tinha outros planos. Em 1646, o exército Qing desceu sobre Fukien. Este pai de origem pirata aceitou a promessa vã de «Governador-Geral de Min e Yue» da corte Qing e rendeu-se com as suas tropas. Koxinga tentou dissuadi-lo sem sucesso, entrou no Templo de Confúcio de Nan'an, queimou as suas vestes de estudioso, chorou diante da placa de Confúcio e jurou: «Outrora fui discípulo, agora sou ministro órfão; partir ou ficar, cada qual segue o seu caminho; devolvo respeitosamente as vestes de estudioso, rogo ao Mestre Fundador que testemunhe.» (citado em _Taiwan Waiji_)
 
-Aos vinte e dois anos, ele abandonou os livros para seguir as armas.
+Largou a pena e abraçou a espada, aos vinte e dois anos.
 
-Um golpe ainda mais cruel veio em seguida. Na primavera de 1647, o exército Qing invadiu Anping, a terra natal da família Zheng. A mãe de Zheng Chenggong, Tagawa: a mulher japonesa que o deu à luz nas rochas de Senrihama: recusou-se a seguir o marido na rendição aos Qing. Quando as forças Qing romperam a cidade, ela cometeu suicídio.
+Um golpe ainda mais cruel se seguiu. Na primavera de 1647, o exército Qing atacou Anping, a terra natal da família Cheng. A mãe de Koxinga, Tagawa — aquela mulher japonesa que o dera à luz nas rochas de Senrihama — recusou-se a seguir o marido na rendição aos Qing. Quando a cidade caiu, suicidou-se.
 
-Esse trauma tornou-se o combustível central para os dezesseis anos de resistência de Zheng Chenggong contra a dinastia Qing.
+Este trauma tornou-se o combustível central dos dezasseis anos de resistência anti-Qing de Koxinga.
 
-## Império Marítimo: uma máquina de guerra com capital em Xiamen
+## Império marítimo: a máquina de guerra com capital em Amoy
 
-Zheng Chenggong herdou o poder marítimo de seu pai, mas o início foi difícil. Seu primeiro inimigo não foram os Qing, mas seus próprios parentes. No Festival do Meio do Outono de 1650, ele planejou uma visita ao tio Zheng Lian (鄭聯) em Xiamen e, aproveitando-se de um momento de distração, assassinou-o para tomar Xiamen e Kinmen como bases. O irmão de Zheng Lian, Zheng Cai (鄭彩), ao saber da notícia, não ousou resistir e entregou o comando militar pacificamente.
+Koxinga herdou o poder marítimo deixado pelo pai, mas o início foi difícil. O seu primeiro inimigo não foi o exército Qing, mas os seus próprios parentes. No Festival do Meio do Outono de 1650, ele combinou ir a Amoy visitar o tio Cheng Lien, apanhou-o de surpresa e assassinou-o, apoderando-se de Amoy e Kinmen como bases. O irmão mais velho de Cheng Lien, Cheng Tsai, ao saber da notícia, não ousou resistir e entregou docilmente o comando das tropas.
 
-O império marítimo dos Zheng não era apenas força militar: era uma das maiores redes de contrabando do Leste Asiático. A família controlava as rotas entre a costa de Fujian, Nagasaki (Japão) e o Sudeste Asiático, cobrando "taxas de rota marítima" de navios mercantes, com receitas anuais na casa dos milhões. A divisão da Companhia Holandesa das Índias Orientais em Taiwan relatou diversas vezes que a frota de Zheng superava toda a força naval da VOC (Companhia Holandesa das Índias Orientais) na Ásia. Esse modelo de usar o comércio para financiar a guerra e a guerra para proteger o comércio permitiu que Zheng Chenggong mantivesse um exército enorme por dez anos, mesmo sem um território fixo.
+O império marítimo dos Cheng não era apenas força militar: era uma das maiores redes de comércio de contrabando do Leste Asiático. A família controlava as rotas marítimas desde a costa de Fukien até Nagasaki, no Japão, e o Sudeste Asiático, cobrando «imposto de rota marítima» aos navios mercantes que passavam, com receitas anuais na casa dos milhões. A delegação de Taiwan da Companhia Holandesa das Índias Orientais reportou várias vezes que a frota de Cheng superava em escala toda a força naval da VOC na Ásia. Este modelo de usar o comércio para financiar a guerra e a guerra para proteger o comércio permitiu a Koxinga manter um enorme exército durante dez anos sem território fixo.
 
-Nos dez anos seguintes, ele usou sua superioridade naval para travar uma luta de desgaste contra os Qing na costa de Fujian. Entre 1651 e 1652, as forças de Zheng venceram sucessivamente em Cizao, Qianshan, Xiaoyingling e Jiangdongqiao. Na batalha de Jiangdongqiao, aproveitando o conhecimento do terreno Min Nan, Zheng Chenggong armou uma emboscada perto de uma ponte, derrotando o comandante Qing Chen Jin (陳錦) e cercando Zhangzhou por meio ano. A tragédia dentro da cidade foi registrada pelo inspetor de Fujian, Wang Yingyuan (王應元): "O preço do arroz chegou a quinhentas e cinquenta taéis por medida; raízes, folhas, ratos, pássaros, gado e cavalos foram todos consumidos, seguidos pela carne humana. Pais e filhos comiam uns aos outros, e não houve fumaça de fogão por mais de um mês." (Citado do relatório de Wang Yingyuan)
+Durante a década seguinte, ele usou a superioridade naval para travar uma guerra de vai-e-vem com o exército Qing ao longo da costa de Fukien. Em 1651-1652, o exército de Cheng venceu consecutivamente em Tzu-tsao, Chien-shan, Hsiao-ying-ling e Chiang-tung-chiao. Na batalha da Ponte de Chiang-tung, Koxinga usou o seu conhecimento do terreno do sul de Fukien para emboscar junto à ponte, infligindo uma grande derrota ao comandante-chefe Qing Chen Chin, e de seguida cercou Changchow por meio ano. A situação terrível dentro da cidade foi registada pelo censor imperial de Fukien Wang Ying-yuan: «Cada _shih_ de arroz custava quinhentas e cinquenta _taels_; raízes de erva, folhas de árvore, ratos, pardais, bois e cavalos foram todos comidos; seguiu-se a carne humana. Pais e filhos comiam-se uns aos outros; durante mais de um mês não se via fumo nas chaminés.» (citado no memorial de Wang Ying-yuan)
 
-Mas a vitória não foi linear. No final de 1652, o general Qing Jin Li (金礪) liderou um contra-ataque com dez mil homens, decifrando a tática de emboscada que Zheng Chenggong usara em Jiangdong. Na confusão, cinco comandantes e generais de Zheng morreram. Na batalha de Haicheng, em 1653, Zheng Chenggong foi pessoalmente à linha de frente para negociar, correndo o risco de ser atingido por artilharia; ele só salvou sua base ao perceber que a pólvora dos Qing estava acabando e contra-atacou com fogo enquanto eles atravessavam o rio.
+Mas as vitórias não foram lineares. No final de 1652, o famoso general Qing Chin Li liderou um exército de dez mil homens num contra-ataque, descobriu a mesma táctica de emboscada de Chiang-tung. Na confusão, cinco almirantes e generais de Cheng morreram. Na batalha de Hai-cheng em 1653, Koxinga foi pessoalmente à linha da frente gritar ordens, quase atingido por artilharia: só se salvou ao perceber que a pólvora Qing se tinha esgotado, contra-atacando com fogo quando estes atravessavam o rio, mantendo assim a base.
 
-O Imperador Shunzhi enviou embaixadores duas vezes para nomeá-lo "Duque de Haicheng", mas Zheng Chenggong recusou. As negociações de paz entre as partes falharam novamente.
+O imperador Shunzhi enviou duas vezes emissários para o enobrecer como «Visconde de Hai-cheng», Koxinga recusou. Negociaram a paz e romperam novamente.
 
-### A Batalha de Nanjing: o momento mais próximo da virada histórica
+### A campanha de Nanking: o momento mais próximo de virar o jogo
 
-A Batalha de Nanjing em 1659 foi o momento em que Zheng Chenggong esteve mais perto de reescrever a história. Ele reuniu a elite de sua marinha, atacou o Rio Yangtze por via marítima e conquistou cidades costeiras como Zhenjiang, aproximando-se da antiga capital da Dinastia Ming do Sul, Nanjing.
+A campanha de Nanking de 1659 foi o momento em que Koxinga esteve mais perto de reescrever a história. Reuniu a elite naval, atacou pelo mar o Yangtzé, conquistou sucessivamente cidades costeiras como Chinkiang, e marchou directo sobre Nanking, a antiga capital da Ming do Sul.
 
-O pânico se espalhou pela capital Qing. Um missionário francês registrou em 1671 que a nobreza manchu chegou a considerar abandonar Pequim para transferir a capital de volta ao nordeste. Um oficial Qing em Pequim escreveu para sua família em Nanjing dizendo que "todas as notícias e comunicações vindas de Nanjing foram interrompidas" e que os rumores sobre o "exército de ferro de Zheng Chenggong eram invencíveis", instruindo a família a se preparar para se juntar às forças de Zheng: ele próprio estava preparando uma deserção. As tropas de Zheng interceptaram essas cartas.
+O pânico espalhou-se pela capital Qing. Um missionário francês registou em 1671 que a nobreza Manchu chegou a considerar abandonar Pequim e mudar a capital de volta para o Nordeste. Um funcionário Qing em Pequim escreveu à família em Nanking dizendo que «todas as notícias e comunicações vindas de Nanking foram cortadas», que o «exército de ferro de Koxinga era invencível segundo os rumores», e pedia à família que se preparasse para se juntar às forças de Cheng: ele próprio preparava a deserção. As tropas de Koxinga intercetaram estas cartas.
 
-Contudo, Zheng Chenggong cometeu um erro estratégico fatal. Desejando repetir a glória de seu pai na Batalha de Liaoluo Bay, que decidiu o destino de uma era, ele insistiu em esperar por uma grande batalha decisiva em vez de aproveitar o caos para tomar a cidade rapidamente. Nanjing foi cercada por quase três semanas, começando em 24 de agosto, mas as forças de Zheng não conseguiram completar o cerco, permitindo que os Qing recebessem suprimentos e reforços. Quando a cavalaria Qing saiu da cidade, as tropas de Zheng recuaram para seus navios.
+Mas Koxinga cometeu um erro estratégico fatal. Queria repetir a glória do pai na Batalha da Baía de Liaoluo, de decidir tudo numa única batalha decisiva, insistindo em esperar um grande confronto em vez de aproveitar o caos para atacar a cidade rapidamente. O cerco a Nanking durou quase três semanas: começou a 24 de Agosto, mas o exército de Cheng não conseguiu completar o cerco, permitindo ao exército Qing receber suprimentos e reforços. Quando a cavalaria Qing saiu da cidade para atacar, o exército de Cheng colapsou e retirou para os navios.
 
-Ao ler aquelas cartas interceptadas, Zheng Chenggong pode ter começado a se arrepender de sua demora. Mas já era tarde demais.
+Ao ler as cartas intercetadas, Koxinga talvez já tivesse começado a arrepender-se da sua hesitação. Mas já era tarde demais.
 
-Após o recuo para Xiamen, a dinastia Qing decretou a "Ordem de Evacuação da Costa", forçando todos os residentes em um raio de trinta li da costa a se mudarem para o interior, queimando casas e navios para cortar totalmente o apoio às forças de Zheng. A costa do sudeste tornou-se uma terra arrasada. Zheng Chenggong precisava de uma nova base, caso contrário seu império marítimo sufocaria sob o bloqueio.
+Após retirar para Amoy, a corte Qing promulgou a «Ordem de Deslocamento da Fronteira», forçando todos os habitantes num raio de trinta _li_ (cerca de 15 km) da costa a deslocarem-se para o interior, queimando casas e barcos, cortando completamente o abastecimento ao exército de Cheng. O sudeste costeiro transformou-se em terra queimada. Koxinga precisava de uma nova base, senão o seu império marítimo sufocaria no bloqueio.
 
-## Nove meses: do desembarque à fundação de um reino
+## Nove meses: do desembarque à fundação do país
 
-Em 1659, um homem chamado He Bin (何斌) fugiu dos holandeses para Xiamen, trazendo consigo um mapa de Taiwan e uma proposta: conquistar Taiwan.
+Em 1659, um homem chamado Ho Pin fugiu dos holandeses para Amoy, trazendo um mapa de Taiwan e uma proposta: tomar a ilha.
 
-A motivação de Zheng Chenggong era prática: o problema do abastecimento de alimentos. No entanto, seu ultimato aos holandeses foi repleto de linguagem imperial: "Taiwan pertence à China desde tempos imemoriais; os holandeses são apenas ocupantes temporários. Agora que a China precisa deste lugar, os estrangeiros devem abrir caminho." (Citado de documentos holandeses)
+A motivação de Koxinga era muito prática: o problema do abastecimento alimentar. Mas o seu ultimato final aos holandeses estava cheio de linguagem imperial: «Taiwan pertence à China desde a antiguidade; os holandeses não passam de hóspedes temporários. Agora a China precisa desta terra, os forasteiros devem dar lugar.» (citado em fontes holandesas)
 
-Em 23 de março de 1661, as forças de Zheng partiram de Liaoluo Bay, em Kinmen. Quatrocentos veleiros transportando cerca de 25.000 soldados atravessaram o estreito de Taiwan por canais rasos desconhecidos pelos holandeses, chegando diretamente a Tainan.
+A 23 de Março de 1661, o exército de Cheng partiu da Baía de Liaoluo em Kinmen. Quatrocentos navios transportando cerca de 25.000 soldados cruzaram o Estreito de Taiwan, passaram pelo canal raso de Luermen que os holandeses desconheciam, e chegaram directamente a Tainan.
 
-[A resistência holandesa](/pt/history/dutch-spanish-and-koxinga-era/) foi muito mais tenaz do que o esperado. No dia do desembarque, após as tropas de Zheng passarem pelos canais rasos, três navios de guerra holandeses interceptaram a frota: afundaram vários veleiros, mas o navio capitânia _Hector_ explodiu devido ao fogo da artilharia atingindo o depósito de munição e afundou, fazendo com que os holandeses perdessem o controle do mar.
+[A resistência dos holandeses](/pt/history/dutch-spanish-and-koxinga-era/) foi muito mais tenaz do que o esperado. No dia do desembarque, depois de o exército de Cheng passar pelo canal raso desconhecido dos holandeses, três navios de guerra holandeses saíram a interceptar: afundaram vários navios à vela, mas o navio-almirante _Hector_ explodiu e afundou durante o combate quando o fogo de artilharia incendiou o paiol, e os holandeses perderam o controlo do mar.
 
-A guarnição de Fort Provintia (Chihkan Tower) tinha apenas 140 homens e rendeu-se em quatro dias. Mas Fort Zeelandia era outra história: esta fortaleza europeia de múltiplas muralhas era defendida por 905 soldados holandeses e equipada com grande quantidade de artilharia. As armaduras de escamas e as armas brancas das tropas de Zheng pagaram um preço alto diante dos canhões. O cerco durou nove meses inteiros.
+A guarnição do Forte Provintia (Torre de Chihkan) tinha apenas 140 homens, rendeu-se em quatro dias. Mas a Fortaleza de Zeelandia era outra história: esta fortaleza de estilo europeu com muros em vários níveis era defendida por 905 soldados holandeses, com abundante artilharia. A armadura de escamas de ferro e as armas brancas do exército de Cheng pagaram um preço terrível perante a artilharia. O cerco durou nove meses inteiros.
 
-Durante esses nove meses, o maior inimigo de Zheng não foram os holandeses, mas as doenças. Dos 25.000 soldados, cerca de 12.500 foram perdidos por doença ou deserção durante o cerco — uma taxa de perda de 50%. Uma frota de reforço enviada pelos holandeses de Batávia, com 12 navios e 700 marinheiros, também foi esmagada em batalha naval: um navio afundou, dois foram abandonados e três foram capturados.
+Durante esses nove meses, o maior inimigo do exército de Cheng não foram os holandeses, mas a doença. Dos 25.000 soldados, cerca de 12.500 foram baixas por doença ou deserção durante o cerco — uma taxa de perdas de 50%. Os holandeses enviaram de Batávia uma frota de socorro de 12 navios e 700 marinheiros, que também foi derrotada numa batalha naval: 1 navio de guerra afundado, 2 abandonados, 3 capturados.
 
-Em 1º de fevereiro de 1662, Coyett finalmente assinou o tratado de rendição. Os holandeses encerraram seu domínio colonial de 38 anos em Taiwan.
+A 1 de Fevereiro de 1662, Coyett finalmente assinou o tratado de rendição. Os holandeses puseram fim a 38 anos de domínio colonial em Taiwan.
 
-Zheng Chenggong declarou a "fundação do país e da família", estabelecendo o Governo de Chengtian, com a capital em Dawan (atual Tainan), dividido em dois condados (Tianxing e Wannian). Ele implementou o sistema de agricultura militar (_tuntian_), onde o exército cultivava a terra para ser autossuficiente. Introduziu o sistema administrativo chinês, sistemas fiscais e os exames imperiais, mantendo simultaneamente sua rede de comércio marítimo.
+Koxinga declarou «fundação do estado», estabeleceu a Prefeitura de Chengtian, com Tayouan (actual Tainan) como capital, criou uma prefeitura e dois condados (Tien-hsing e Wan-nien), implementou o sistema de _tun-tien_ (campos de guarnição) — o exército cultivava localmente, auto-suficiente. Introduziu o sistema administrativo chinês, regime fiscal e exames imperiais, mantendo simultaneamente a rede de comércio marítimo.
 
-Mas o território do "Reino de Dongning" não se limitava a Taiwan. Segundo pesquisas do Museu da História de Taiwan, no início, o domínio dos Zheng incluía ilhas como Kinmen, Xiamen, Tongshan e Nan'ao na costa de Fujian e Guangdong; Taiwan era uma expansão do reino, não sua totalidade. Nominalmente, eles ainda respeitavam a era do Imperador Yongli da Dinastia Ming do Sul, imprimindo o próprio calendário "Calendário da Grande Restauração da Dinastia Ming, Era Yongli". Uma cópia deste calendário de 1677 está preservada na Biblioteca Bodleian da Universidade de Oxford, testemunhando as relações comerciais em que a Companhia Britânica das Índias Orientais foi convidada a estabelecer um posto comercial em Taiwan durante a era de Zheng Jing.
+Mas o «Reino de Tungning» não se limitava a Taiwan. Segundo investigação do Museu Nacional de História de Taiwan, o território inicial dos Cheng incluía ainda as ilhas costeiras de Kinmen, Amoy, Tung-shan e Nan-ao, em Fukien e Kwangtung; Taiwan era a expansão do reino, não a sua totalidade. Nominalmente, continuava a reconhecer o ano de reinado Yongli do imperador Ming do Sul, mandando imprimir o «Calendário Estatutário da Grande Ming, Restauração Yongli» — acrescentando os dois caracteres «Restauração», sublinhando a vontade de continuar a linhagem Ming e restaurar a dinastia. Um exemplar de 1677 deste calendário encontra-se hoje na Biblioteca Bodleian de Oxford, atestando que a Companhia Britânica das Índias Orientais foi convidada a estabelecer uma feitoria em Taiwan na era de Cheng Ching, testemunhando as relações comerciais.
 
-Este regime marítimo centrado em Taiwan iniciou um período de vinte e um anos de governo da [Dinastia Ming de Taiwan](/pt/history/dutch-spanish-and-koxinga-era/), até ser conquistado pelas forças Qing em 1683.
+Este regime marítimo centrado em Taiwan inaugurou os [três gerações Ming-Zheng](/pt/history/dutch-spanish-and-koxinga-era/) de vinte e um anos de governo (o Museu Nacional de História de Taiwan fixa em 21 anos), até ser destruído pelo exército Qing em 1683.
 
-## A página omitida: as pessoas sob seus pés
+## A página omitida: o povo debaixo dos pés
 
-Na narrativa do "Rei Sagrado da Abertura de Taiwan", um grupo de pessoas quase desaparece por completo.
+Na narrativa do «Santo Rei Fundador de Taiwan», um grupo de pessoas quase desaparece por completo.
 
-Quando o exército de Zheng desembarcou em Taiwan, centenas de milhares de [povos indígenas](/pt/history/indigenous-peoples-history-and-naming-movement/) habitavam a ilha. O regime de Ming de Taiwan implementou o sistema de agricultura militar, e com a grande imigração de chineses, as terras indígenas foram sistematicamente requisitadas. De acordo com registros holandeses e Qing, as baixas causadas pelas campanhas contra tribos indígenas são difíceis de quantificar com precisão, mas durante o período do cerco, mais de 2.200 indígenas morreram em conflitos.
+Quando o exército de Cheng desembarcou em Taiwan, a ilha era habitada por centenas de milhares de [povos indígenas](/pt/history/indigenous-peoples-history-and-naming-movement/). O regime Ming-Zheng implementou o sistema de _tun-tien_, uma grande vaga de imigrantes Han entrou, e as terras indígenas foram sistematicamente requisitadas. Segundo registos holandeses e Qing, é difícil quantificar com precisão as baixas causadas pelas campanhas contra tribos indígenas no período Ming-Zheng, mas só durante o cerco mais de 2.200 indígenas morreram em confrontos.
 
-Zheng Chenggong é chamado de aquele que "abriu Taiwan", mas para os povos indígenas, ele abriu o prólogo de uma longa história de perda de terras. Essa contradição ainda não é amplamente discutida — enquanto o Templo do Príncipe de Yanping em Tainan é fervorosamente venerado e existem 63 templos dedicados ao Rei Sagrado em toda a ilha com festivais anuais, o discurso sobre a violência colonial da era Ming de Taiwan permanece marginalizado.
+Koxinga é chamado «fundador de Taiwan», mas para os povos indígenas ele abriu o prólogo de uma longa história de perda de terras. Esta contradição nunca foi suficientemente discutida — o Templo do Príncipe de Yenping em Tainan tem incenso constante, as 63 templos do Santo Rei Fundador por toda Taiwan realizam festivais anuais, mas o discurso sobre a violência colonial Ming-Zheng permanece marginal.
 
-## Trinta e sete anos: uma morte sem respostas
+## Trinta e sete anos: uma morte sem resposta
 
-Cinco meses após fundar o reino, em 23 de junho de 1662, Zheng Chenggong morreu subitamente em Anping. Tinha trinta e sete anos.
+Cinco meses após fundar o país, a 23 de Junho de 1662, Koxinga morreu subitamente em Anping. Tinha trinta e sete anos.
 
-A causa da morte permanece um mistério. Os registros oficiais dizem que foi uma doença súbita. As lendas populares são mais dramáticas — diz-se que, ao saber que seu filho Zheng Jing (鄭經) mantinha um caso com sua ama em Xiamen e gerara um filho ilegítimo, ele teria morrido de fúria, "batendo os pés, esfregando as mãos e mordendo os dedos em agonia". Alguns estudiosos suspeitam de malária ou colapso mental.
+A causa da morte continua um mistério. Os registos oficiais dizem que foi doença súbita. As lendas populares são mais dramáticas — diz-se que soube que o filho Cheng Ching em Amoy tinha tido um caso com a ama, gerando um filho ilegítimo, e numa fúria «bateu com o pé, torceu as mãos, roeu os dedos, gritou e morreu». Há académicos que suspeitam de malária, ou colapso mental.
 
-Antes de morrer, ele planejava algo ainda maior: invadir a ilha de Luzon, nas Filipinas (então colonizada pela Espanha), para vingar os chineses massacrados lá (o Quarto Massacre de Chineses, 1662). Se tivesse vivido mais dez anos, a história do Sudeste Asiático poderia ter sido completamente reescrita.
+Antes de morrer, planeava algo maior: invadir a ilha filipina de Luzon, sob domínio espanhol, para vingar os chineses massacrados lá (o quarto massacre de chineses, 1662). Se tivesse vivido mais dez anos, a história do Sudeste Asiático poderia ter sido completamente reescrita.
 
-Mas ele não viveu. Após a sucessão de Zheng Jing, a dinastia Ming de Taiwan resistiu por mais vinte e um anos, até ser destruída em 1683 por Shi Lang (施琅) — o general que havia servido ao pai e ao irmão de Zheng Chenggong antes de traí-los — liderando as forças Qing.
+Mas não viveu. Cheng Ching sucedeu-lhe, a dinastia Ming-Zheng aguentou mais vinte e um anos, até 1683, quando Shi Lang — o general desertor cujo pai e irmão Koxinga tinha mandado matar — liderou o exército Qing para a destruir.
 
-## Quatro regimes, quatro Zheng Chenggongs
+## Quatro regimes, quatro Koxinga
 
-O mais intrigante é como o destino de Zheng Chenggong foi reescrito repetidamente após sua morte.
+O mais intrigante é o destino de Koxinga, reescrito repetidamente após a morte.
 
-**A dinastia Qing** chamava-o de "Zheng Chenggong" — este nome em si era uma operação política. Ele passou a vida se autodenominando "Zhu Chenggong" (usando o sobrenome imperial concedido pelo imperador), mas como a corte Qing não reconhecia a legitimidade da Dinastia Ming do Sul, eles forçaram o uso de seu sobrenome original. Para eles, ele era um rebelde e um pirata.
+A **dinastia Qing** chamava-lhe «Cheng Cheng-kung» — o próprio nome é uma operação política. Ele autodenominou-se «Chu Cheng-kung» (sobrenome imperial concedido pelo imperador) até ao fim; a corte Qing, não reconhecendo a legitimidade da Ming do Sul, impôs-lhe de volta o sobrenome original. Era um rebelde, um pirata marítimo.
 
-**O Japão**, após a Restauração Meiji, redescobriu este "herói mestiço". A peça de Kabuki _Kokusen'ya Kassen_ (A Batalha do Senhor de Sobrenome Imperial), de Chikamatsu Monzaemon (1715), ainda é encenada. A Rocha do Nascimento em Hirado tornou-se um ponto turístico. Para o Japão, Zheng Chenggong provava a superioridade do sangue japonês.
+O **Japão**, após a Restauração Meiji, redescobriu este «herói mestiço». A peça de kabuki _Kokusen'ya Kassen_ (1715) de Chikamatsu Monzaemon continua em cena. A Pedra do Nascimento em Hirado tornou-se atracção turística. Para o Japão, Koxinga provava a superioridade do sangue japonês.
 
-**O Governo Nacionalista**, ao chegar em Taiwan, moldou Zheng Chenggong como um precursor espiritual da "contraofensiva contra o continente" — um modelo histórico de alguém que recuou do continente para Taiwan e usou a ilha como base para planejar o retorno. O Templo do Príncipe de Yanping foi reconstruído em 1963 com arquitetura de estilo palaciano chinês (originalmente era de estilo Min Nan), transformando até a própria arquitetura por razões políticas.
+O **Governo Nacionalista**, ao chegar a Taiwan, moldou Koxinga como pioneiro espiritual da «reconquista do continente» — um modelo histórico de quem recua do continente para Taiwan e usa a ilha como base para planear o contra-ataque. O Templo do Príncipe de Yenping foi reconstruído em 1963 em estilo palaciano chinês (originalmente era de estilo Hokkien); a própria arquitectura foi politicamente reescrita.
 
-**A Taiwan contemporânea** enfrenta uma situação mais complexa: Zheng Chenggong é o ponto de partida da história da imigração Han, mas também o ponto de partida da perda de terras dos povos indígenas. Ele foi um "abridor de caminhos" ou um "colonizador"? A veneração nos 63 templos em toda a ilha e as reivindicações de justiça transicional dos povos indígenas coexistem na mesma ilha. Desde 2016, uma "perspectiva histórica pluralista" tem entrado gradualmente nos livros didáticos; os capítulos sobre Zheng Chenggong não trazem apenas a narrativa heroica, mas também mencionam a requisição de terras de povos _Pihun_ pelo regime Ming de Taiwan.
+A **Taiwan contemporânea** enfrenta uma situação mais complexa: Koxinga é o ponto de partida da história da imigração Han, e também o ponto de partida da história da perda de terras indígenas. É «fundador» ou «colonizador»? O incenso dos 63 templos do Santo Rei Fundador coexiste com as exigências de justiça transicional dos povos indígenas na mesma ilha. Após 2016, a «visão histórica plural» entrou gradualmente nos manuais escolares; os capítulos sobre Koxinga deixaram de ter apenas a narrativa heróica, começando a mencionar a apropriação de terras dos _Pingpu_ pelo regime Ming-Zheng.
 
-Historiadores de Taiwan já sugeriram rebatizar "Zheng Chenggong" como "Zhu Chenggong" — afinal, ele mesmo usou esse nome a vida toda e nunca se chamou de "Zheng" — mas como o nome "Zheng Chenggong" já está consolidado no uso comum, o Comitê de Documentação da Cidade de Tainan não aceitou a proposta.
+Historiadores de Taiwan propuseram rectificar «Cheng Cheng-kung» para «Chu Cheng-kung» — afinal, ele usou este nome toda a vida, nunca se autodenominou «Cheng» — mas como «Cheng Cheng-kung» já é uso consolidado, a Comissão de Documentos Históricos de Tainan não aceitou.
 
-O fato de um homem ter seu próprio nome decidido por seus inimigos talvez seja o reflexo mais preciso de seu destino. Nasceu no Japão, mas não era considerado japonês; cresceu na China, mas escolheu um caminho oposto ao de seu pai; fundou um país em Taiwan, mas morreu apenas cinco meses depois. Trinta e sete anos, três pátrias, nenhuma delas lhe pertenceu inteiramente.
+Um homem cujo nome é decidido pelos inimigos, talvez seja o retrato mais preciso do seu destino. Nasceu no Japão mas não foi tratado como japonês; cresceu na China mas escolheu um caminho oposto ao do pai; fundou um país em Taiwan mas morreu cinco meses depois. Trinta e sete anos, três pátrias, nenhuma lhe pertenceu totalmente.
 
-Em Anping, Tainan, quatrocentos anos depois, a estátua de Zheng Chenggong diante do Templo do Príncipe de Yanping está voltada para o oeste — voltada para a China continental que ele passou a vida tentando recuperar, mas que nunca pisou. E a ilha sob seus pés desenvolveu algo que ele jamais poderia ter imaginado.
+Quatrocentos anos depois, em Anping, Tainan, a estátua de Koxinga diante do Templo do Príncipe de Yenping olha para oeste — na direcção do continente chinês que passou a vida a querer reconquistar, mas onde nunca pôs os pés. E a ilha debaixo dos seus pés, mais tarde, fez nascer coisas que ele nunca conseguiu imaginar.
 
 ---
 
 ## Referências
 
-1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Fonte acadêmica abrangente em inglês
-2. [Wikipedia: Siege of Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Detalhes militares do cerco
-3. [Wikipedia em chinês: Zheng Chenggong](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Citações de fontes históricas em chinês
-4. [National Digital Memory Bank: Zheng Chenggong e Taiwan](https://memory.culture.tw/) — Arquivo digital oficial do Ministério da Cultura
-5. [Instituto de Pesquisa de História de Taiwan, Academia Sinica](https://www.ith.sinica.edu.tw/) — Pesquisa acadêmica sobre a história de Taiwan
-6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Publicado pela Universidade de Princeton, a obra acadêmica em inglês mais detalhada sobre o cerco de Fort Zeelandia
-7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — Memórias do último governador holandês, fonte primária
-8. [Chikamatsu Monzaemon, 《Kokusen'ya Kassen》](https://www.kabuki21.com/kokusenyakassen.php) — Peça de Kabuki de 1715, a visão japonesa de Zheng Chenggong
-9. [Associação de Turismo de Hirado: Local de Nascimento de Zheng Chenggong](https://www.hirado-net.com/) — Relacionado à Rocha do Nascimento e sítios históricos de Hirado
-10. [Templo do Príncipe de Yanping — Departamento de Cultura de Tainan](https://culture.tainan.gov.tw/) — Local de veneração mais representativo de Zheng Chenggong em Taiwan
-11. [Wills, John E. Jr., "Maritime Asia, 1500-1800: The Interactive Emergence of European Domination"](https://www.jstor.org/) — A família Zheng no sistema de comércio marítimo do Leste Asiático
-12. [《Taiwan Waiji》](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Escrito por Jiang Rishang, documento original sobre o juramento de queimar as vestes de Zheng Chenggong
-13. [Museu Nacional de História de Taiwan "Vila de Iniciantes": 2-4 Reino de Dongning — Os 21 anos da dinastia Zheng](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Recurso educacional oficial do Museu Nacional de História de Taiwan
-14. [Calendário da 31ª Era Yongli do Grande Ming (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Coleção da Biblioteca Bodleian da Universidade de Oxford, testemunhando a relação comercial entre a Companhia Britânica das Índias Orientais e o Reino de Dongning
+1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — fontes académicas inglesas abrangentes
+2. [Wikipedia: Cerco da Fortaleza de Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — detalhes militares do cerco
+3. [Wikipédia chinesa: Koxinga](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — citações de fontes históricas chinesas
+4. [Banco Nacional de Memória Cultural: Koxinga e Taiwan](https://memory.culture.tw/) — arquivo digital oficial do Ministério da Cultura
+5. [Instituto de História de Taiwan da Academia Sinica](https://www.ith.sinica.edu.tw/) — investigação académica de história de Taiwan
+6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — publicado pela Princeton University Press, obra académica inglesa mais detalhada sobre o cerco da Fortaleza de Zeelandia
+7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — memórias do último governador holandês Coyett, fonte primária
+8. [Chikamatsu Monzaemon, _Kokusen'ya Kassen_](https://www.kabuki21.com/kokusenyakassen.php) — peça de kabuki de 1715, perspectiva japonesa de Koxinga
+9. [Associação de Turismo de Hirado: local de nascimento de Koxinga](https://www.hirado-net.com/) — Pedra do Nascimento e sítios históricos relacionados em Hirado
+10. [Templo do Príncipe de Yenping — Bureau Cultural da Cidade de Tainan](https://culture.tainan.gov.tw/) — local de culto a Koxinga mais representativo de Taiwan
+11. [Wills, John E. Jr., "Maritime Asia, 1500-1800: The Interactive Emergence of European Domination"](https://www.jstor.org/) — a família Cheng no sistema de comércio marítimo do Leste Asiático
+12. [_Taiwan Waiji_](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — de Chiang Jih-sheng, documento original sobre o juramento de Koxinga ao queimar as vestes
+13. [Museu Nacional de História de Taiwan «Aldeia de Iniciação à História de Taiwan»: 2-4 Reino de Tungning — os 21 anos da dinastia Cheng](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — recurso educativo oficial do Museu Nacional de História de Taiwan
+14. [Calendário Estatutário do 31º ano de Yongli da Grande Ming (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — acervo da Biblioteca Bodleian de Oxford, testemunha das relações comerciais entre a Companhia Britânica das Índias Orientais e o Reino de Tungning
