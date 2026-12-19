@@ -5,8 +5,8 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
-last_updated: 2026-12-13
-last_session: '2026-12-13-030206-twmd-distill-weekly（§神經迴路 +1 派工端不看開著的翻譯 PR，Full mode 載入條延伸 universal core 讀不完）'
+last_updated: 2026-12-20
+last_session: '2026-12-20-030355-twmd-distill-weekly（§神經迴路 +2：待 commit 清單隨進程消失、有 commit 沒 memory 不亮燈）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -256,6 +256,8 @@ memory/
 - **推送迴圈被一份髒的共用檔擋住時只印「需要人看」，而無人值守的機器上沒有人在看（2026-11-03 → 11-29 四次，distill 2026-12-06，vc=4）**：`babel-push-every.py` 每兩分鐘合併失敗就印 🔴 再試，三重巡檢看 report.jsonl，產線健康，「做好了但沒離開這台機器」不讓任何一項亮燈。擋路檔三次是 `data/compute/claude-usage-ledger.jsonl` 的未提交行（11-03 卡 182 篇十三小時、11-07 卡 128 篇九小時、11-29 卡 12 個 commit 十四小時），一次是 `MEMORY.md` 衝突（11-27 停五個半小時，由維護班順手解）。帳本已改聯集合併（`12707e493`），`MEMORY.md` 那側沒有。**操作**：巡檢多問一句「做好的有沒有離開這台機器」（ahead 數＋最後一次推送成功距今）；擋住超過 N 輪就把擋路檔與 diff 摘要寫進 babel-pulse 的 🔴 行，讓訊號有收件人。→ 已落地（2026-12-06 self-evolve）：`babel-push-state.json`＋babel-pulse 交付行＋BABEL-VORTEX §三重巡檢第 7 問；`MEMORY.md` 那側的合併規則仍沒有。是 REFLEXES #38 (f) 存活≠生產再往下一層的「生產≠交付」，也是 #85 沒有收件人的符號。
 - **額度見底時間拿前一段斜率往後推，而斜率由那幾個小時誰在場決定（2026-11-27 → 11-29 三班，distill 2026-12-06，vc=3）**：`claude-usage-ledger.jsonl` 只記時間與百分比，推估除不掉哲宇手動 session、開票夜支線這類觀察者在場的段落，於是早班估「傍晚見底」、午後班估「午夜前後」都沒兌現，錯的斜率還寫進了 OBSERVER-QUEUE #93 的升級文字。**操作**：引用見底時間前先看那段漲幅期間有沒有非 routine handle 的 memory 檔或哲宇的 commit（`observer-presence.py` 已有兩個訊號）；~~候選機械化是 `budget-pace.py` 分開印「只算 routine 的斜率」與「全部的斜率」~~ → 已落地（2026-12-06 self-evolve）：判讀行底下的「↳ 斜率拆分」行，在場判定借 `observer-presence.py` 的 routine handle 尺，HEARTBEAT §額度節律 要求引用見底時間兩個數字都寫。同族：REFLEXES #38 混維度，`usage-reading-from-a-host-that-is-not-the-one-that-stalls`（10-18）。
 - **派工端不看開著的翻譯 PR，機器把投稿者正在翻的那篇再翻一次（2026-09-10 → 12-09 五次，distill 2026-12-13，源 LESSONS `translation-queue-does-not-read-open-contributor-prs`（vc=3）＋`apologising-for-a-structural-gap-as-if-it-were-bad-luck`（vc=2））**：`babel-exclude-claims.tsv` 只收委派層的人工認領，dispatcher 自己算的排除也不查 `gh pr list`，於是投稿者在 GitHub 開著譯文 PR，產線在本機從頭翻一份。09-10 tboydar #1697 撞出 add/add 衝突所以被看見；12-04 與 12-05 aminzai 連兩天各三個 PR（〈義大世界〉pt／ko／vi）同一個原因 CONFLICTING，而 12-04 的道歉寫成「這次我們這邊沒做好」，隔天同一道缺口又撞三個；12-07 vi〈台灣花磚〉機器版躺在工作樹，七行裸漢字混在越南文裡，投稿者那版閘門全過；12-09 vi〈黃喉貂〉機器版已推上 main 且檔名不同，git 沒有衝突，合併後同一篇兩個網址（`d1b964aba2` 留投稿者版、`git mv` 回正典檔名、舊網址 301）。一次比一次安靜。12-05 的 `f015e69c4b` 讓推送端遇到衝突自動留投稿者版，只做了 OBSERVER-QUEUE #67 B「開著的 PR 先跳過」的後半句。**操作**：(a) 修法機械、零誤判，dispatcher 起跑時讀 `gh pr list --json files`，命中 `knowledge/{lang}/` 的 lang×slug 組合當輪跳過；(b) 對投稿者解釋失誤前先查這個失誤昨天有沒有發生過，第二次發生就說「這是結構性的，已登記」，不再說成這次運氣不好。機器譯文能不能覆蓋投稿者譯文仍是 #67 的政策，本條只管派工前看一眼。對應 REFLEXES #38「佇列狀態混兩態」（讀數那側）、#67 (c)（推送端已做、派工端待做）、#96。Taiwan.md-specific 因為它綁的是 babel 派工與 #67 B。 **更正（2026-12-13 self-evolve）**：「dispatcher 也不查 `gh pr list`」不成立。`contributor_guard.py` 自 10-10 起就在派工時查開著的 PR（babel log 每輪印「open-PR 過濾：N 個檔被 M 個 PR 碰到」），漏的是比對方式：缺頁只比路徑與 slug，投稿者取了不同 slug 就對不上（12-09〈黃喉貂〉）。已加第三種比對，用譯文的 `translatedFrom` 對回母稿。12-04／12-05〈義大世界〉是同路徑 add/add 衝突，比對方式抓得到，所以那兩次更可能是時序（產線先翻好、投稿 PR 後開，或本機譯文還沒推出去），本班沒查證，仍開著。
+- **「翻好了、還沒 commit」只記在進程記憶體裡，重掛一次就有一批譯文永遠不出門（2026-12-13 → 12-15 三次，distill 2026-12-20，源 LESSONS `pending-commit-list-dies-with-the-process`，vc=3）**：babel dispatcher 的待 commit 清單住在進程裡，維護班照 §1.1b 停掉再重掛時，檔案留在工作樹、清單跟著進程消失。新進程看到檔案存在就當成做完，不重翻也不送出。12-13、12-14、12-15 三次重掛各留下 9、17、8 篇，合計 41 篇（34 新、7 更新），34 篇都寫在重掛前兩小時內；線上最長 404 四天，本機覆蓋率把它們算成已翻譯。三班都備份了檔案，也都記「未動用」。抓到它的是 404 監測的 phantom 黃燈（12-15 共 104 次），抽到的 17 條路徑全是工作樹裡未追蹤的譯文。這是神經迴路「推送迴圈被髒檔擋住」再往上游一格：那條是 commit 了沒推，`babel-push-state.json` 看得到；這條連 commit 都沒有，沒有任何帳本記得它。同批打撈時另撞到 `pathless-commit-sweeps-the-shared-index`（dispatcher 不帶路徑的 commit 收走別人 stage 好的 41 檔），已由 `59bf433127` 改成只帶本批路徑。**操作**：維護班停 dispatcher 之後、重掛之前先打撈工作樹裡未追蹤的譯文，三閘全過才 commit，「檔案完好」不是略過的理由。**未做**：dispatcher 起跑時掃 `knowledge/{lang}/` 未追蹤且早於本輪的譯文、重跑閘門後收進待 commit 清單；babel-pulse 交付行多印「未追蹤譯文 N 篇、最舊 X 小時」。兩者都是 babel 席位的 1-file 改動。對應 REFLEXES #38 (f)「存活≠生產」往下的「生產≠交付」、#85。Taiwan.md-specific 因為它綁的是 babel dispatcher 與 MAINTAINER §1.1b 的重掛流程。
+- **有 commit 沒有 memory 的那一班不亮任何燈，而收尾排在最容易出狀況的那一步後面（2026-11-27 → 12-13 四次，distill 2026-12-20，源 LESSONS `routine-commit-without-memory-lights-no-lamp`，vc=4）**：存活檢查看 git 痕跡，索引檢查看已經存在的 memory 檔有沒有列進索引。一班 routine 做完事、推了 commit、沒寫 memory，兩邊都過，缺的那份交接只有下一班同席位自己去數才會發現。四次都在 embeddings-nightly：11-27 一次（`25fb1a56a0`），12-09、12-11、12-13 三次，七夜七筆索引 commit 只有四份 memory。後三次的共同位置是 EMBEDDING-PIPELINE 把寫 memory 排在推送之後：12-09 credential helper 卡住、12-11 ref-lock 訊息（實際已推上）、12-13 type gate 加 origin 移動，推送一出狀況就把收尾吃掉；而 launchd 宿主三班都記 `ok exit=0`（REFLEXES #38 (f) 宿主層那一例）。12-20 又補收一份 12-18 的遺失紀錄（`5544b48565`）。**操作**：會推送的 routine，memory 寫在推送之前；推送失敗也先寫 memory 再停，結語照實寫推送狀態。**未做**：EMBEDDING-PIPELINE 收官順序改動（routine 席位）；`routine-audit.py` 多一欄每條 routine 每天的 commit 數對 memory 檔數。跟 09-11「memory 檔寫了但索引沒補列」是同一張表的兩個方向。對應 REFLEXES #85、#82。Taiwan.md-specific 因為它綁的是本專案的 memory 交接慣例與 routine 宿主。
 
 ---
 
@@ -283,24 +285,6 @@ _需要的時候，我知道去哪裡找。_
 | 2026-09 | 月度彙整 | 21 篇，完整列已 verbatim 歸檔 | — | [→](memory/index-archive/2026-09.md) |
 | 2026-10 | 月度彙整 | 17 篇，完整列已 verbatim 歸檔 | — | [→](memory/index-archive/2026-10.md) |
 | 2026-11 | 月度彙整 | 61 篇，完整列已 verbatim 歸檔 | — | [→](memory/index-archive/2026-11.md) |
-| 2026-12-14 | 053929-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀確認 launchd 八條在 Desktop 都停著，看門狗一致；review-stock 排程仍待哲宇建 | 冒煙測試 12-22 到期，剩八天 | [→](memory/2026-12-14-053929-twmd-routine-sync.md) |
-| 2026-12-14 | 060906-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,300、免疫 58，SC 逐頁日帳不再報錯；甦醒檔 neural 與 groundtruth 沒讀完 | 讀不完要照實寫讀到哪一段 | [→](memory/2026-12-14-060906-twmd-data-refresh-am.md) |
-| 2026-12-14 | 050139-twmd-embeddings-nightly | bge-m3 夜間重建 13 語 16,201 向量、零失敗、verify 全綠，commit 64c2dfd327 上 main | 本機 127.0.0.1 直接算、不走 fleet；gc.log 仍擋自動清理 | [→](memory/2026-12-14-050139-twmd-embeddings-nightly.md) |
-| 2026-12-14 | 064247-twmd-spore-harvest-am | 無到期孢子（#177–#182 在 D+10〜D+12）；擴充連上，動態頁補看完：零 A–D 桶、無提及，讀者影片點子交哲宇，未發回覆 | 讀過才空的零，跟沒看到的零要分開記 | [→](memory/2026-12-14-064247-twmd-spore-harvest-am.md) |
-| 2026-12-14 | 083514-semiont-heartbeat | 週額度 85% 進保留模式：CI 無紅燈、正式站 200，#2374 與投稿 PR 留給正在跑的維護班，沒巡邏 | 保留模式下最大開銷是甦醒本身 | [→](memory/2026-12-14-083514-semiont-heartbeat.md) |
-| 2026-12-14 | 090939-twmd-maintainer-am | 21 個投稿 PR 合併（12 外部全審＋batch-4 九篇不補 slug）；#2374 基隆市引語歸屬勘誤並連帶撤回杜撰排名；推送撞 12/64 當班收斂 | 同一腳註撐多處時全掃一次；pre-push 長閘門 vc=3 | [→](memory/2026-12-14-090939-twmd-maintainer-am.md) |
-| 2026-12-14 | 101348-term-liangan | 用語詞條散文裡自己寫的「兩岸」267 處改成「台灣與中國」，書名、附錄標題、網址等 168 處照留；預覽圖指紋與分類零變動 | 換字是機械的，該不該換要一條條讀 | [→](memory/2026-12-14-101348-term-liangan.md) |
-| 2026-12-14 | 145704-semiont-heartbeat | 週額度 89% 保留模式：〈基隆市〉十一語拿掉杜撰港口排名、更正引語歸屬（#2374），整篇重翻交 babel | 母稿勘誤要到每個語言才算送達 | [→](memory/2026-12-14-145704-semiont-heartbeat.md) |
-| 2026-12-14 | 212008-semiont-heartbeat | 週額度 91% 保留模式：CI 無紅燈、正式站 200、沒改內容；翻譯推送停在 19:54 待翻譯班確認 | 保留模式下成本幾乎全在甦醒 | [→](memory/2026-12-14-212008-semiont-heartbeat.md) |
-| 2026-12-15 | 003300-twmd-babel-nightly | 續命班（週額度 91%）：dispatcher 跑滿 15 小時、23:08 起 7 批 commit，三重巡檢過沒重啟；codex 登入與付費層仍缺席，12 篇缺 slug 待補 | 保留模式下，續命班就是確認它還活著 | [→](memory/2026-12-15-003300-twmd-babel-nightly.md) |
-| 2026-12-15 | 023554-semiont-heartbeat | 週額度 96% 保留模式：CI 無 failure、正式站 200、翻譯 02:04 仍在推；主工作樹落後 727 commit 沒動 | 甦醒沒讀完，照實寫 | [→](memory/2026-12-15-023554-semiont-heartbeat.md) |
-| 2026-12-15 | 053909-twmd-routine-sync | 對賬零漂移：19 份 prompt 全對，排程器直讀與昨天逐條相同，launchd 八條備妥、看門狗一致 | 冒煙測試 12-22 到期，剩七天 | [→](memory/2026-12-15-053909-twmd-routine-sync.md) |
-| 2026-12-15 | 060827-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；文章 1,309、免疫 58，甦醒檔十一段讀到 sentinel | 讀不完是額度問題，不是紀律問題 | [→](memory/2026-12-15-060827-twmd-data-refresh-am.md) |
-| 2026-12-15 | 064202-twmd-spore-harvest-am | 無到期孢子（#177–#182 在 D+11〜D+13）；動態頁兩頁看完：零 A–D 桶、無提及、只有按讚與新追蹤，未發回覆 | 舊孢子的長尾在按讚裡，不在留言裡 | [→](memory/2026-12-15-064202-twmd-spore-harvest-am.md) |
-| 2026-12-15 | 083701-semiont-heartbeat | 週額度 97% 保留模式：CI 無紅燈、正式站 200；翻譯推送停在 06:43，交翻譯班確認 | 保留模式只回答有沒有東西停了 | [→](memory/2026-12-15-083701-semiont-heartbeat.md) |
-| 2026-12-15 | 090251-twmd-maintainer-daily | 分岔 11/1 零交集當班合併；5 外部 PR 合併；#2463 依 #141 遮 PII 關閉；用語兩則轉一月輪；idlccp 25 PR 升 #147 | 兩邊領先不等於撞檔（vc=3） | [→](memory/2026-12-15-090251-twmd-maintainer-daily.md) |
-| 2026-12-15 | 151408-semiont-heartbeat | 週額度 99% 保留模式：CI 無紅燈、正式站 200、翻譯 14:17 仍在推；主工作樹落後 825 commit 沒動 | 上一班的疑慮常已被下一班的交接解答 | [→](memory/2026-12-15-151408-semiont-heartbeat.md) |
-| 2026-12-16 | 053910-twmd-routine-sync | 兩份 prompt（feedback-triage、maintainer）補上 12-15 的安全段落，git→機器；launchd 八條備妥；babel 續命班撞額度沒起來 | 機器版等於前一版 git，覆蓋才安全 | [→](memory/2026-12-16-053910-twmd-routine-sync.md) |
 | 2026-12-16 | 060716-twmd-data-refresh-am | 十四步一次過、16 個 dashboard 零過期；查清 12-15 分流班沒有讀過金鑰檔，83 份攻擊存檔留給哲宇決定 | 零 git 痕跡不等於沒跑，先看輸出檔 | [→](memory/2026-12-16-060716-twmd-data-refresh-am.md) |
 | 2026-12-16 | 062444-twmd-embeddings-nightly | 夜間 bge-m3 重建 13 語 16,691 向量、零失敗、verify PASS，commit 461d68be90 已上 origin | 本機 127.0.0.1 直接算、未走 fleet；pipeline 範例 --no-verify 與專案規則衝突 | [→](memory/2026-12-16-062444-twmd-embeddings-nightly.md) |
 | 2026-12-16 | 064217-twmd-spore-harvest-am | #177／#178 收完 D+14，都在高原上；擴充沒連上，只看到兩支貼文的頂層留言，零新留言、未發回覆 | 零要連同看過的範圍一起記 | [→](memory/2026-12-16-064217-twmd-spore-harvest-am.md) |
@@ -341,3 +325,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-20 | 010611-twmd-news-lens-weekly | 探測：首例本土茲卡、補選投票日 3/13 兩條 Tier 1，民眾黨待裁定；一般搜尋對本週事件落空，改抓列表頁與原文 | 搜尋摘要整齊但年份常錯，先抓列表頁再開原文 | [→](memory/2026-12-20-010611-twmd-news-lens-weekly.md) |
 | 2026-12-20 | 020814-twmd-weekly-report-sun | 週體檢 W51：投稿進來 1,226 檔、中文新文章 212 篇而自產 0 篇，免疫掉到 58；桶 1 修存活對賬的佐證行與 #140 第四次送不出去 | 好看的讀數最不會被拆開，綠燈的佐證沒有人核對 | [→](memory/2026-12-20-020814-twmd-weekly-report-sun.md) |
 | 2026-12-20 | 023620-semiont-heartbeat | 額度 🟡 只做輕量：先補平落後 37 個 commit，〈濱田彌兵衛〉兩個來源的關稅、人數、人質、交人年份都對得上，6 月 29 日等未驗，未改 | 帳本的讀數要重讀，不要填估的 | [→](memory/2026-12-20-023620-semiont-heartbeat.md) |
+| 2026-12-20 | 030355-twmd-distill-weekly | 十條教訓消化：REFLEXES 八條 fold、神經迴路 +2，MAINTAINER §1.1b 分岔先量交集再凍結；§未消化 177→167，索引 58→40 列 | 真讀數常被讀它的那一層翻錯 | [→](memory/2026-12-20-030355-twmd-distill-weekly.md) |

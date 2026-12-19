@@ -441,6 +441,7 @@ git fetch -q origin && git rev-list --left-right --count main...origin/main   # 
 - `0 B`：純落後，`git pull --ff-only`，不是分岔
 - `A 0`：純領先，push（pre-push 會自己 rebase）
 - `A B` 兩邊都 > 0：**真分岔，本班修，不留 handoff、不進 OBSERVER-QUEUE**
+  - **先量交集再凍結**（2026-12-20 distill，LESSONS `divergence-detector-counts-designed-push-lag` vc=3）：`comm -12 <(git diff --name-only origin/main...main | sort) <(git diff --name-only main...origin/main | sort) | wc -l`。交集為 0（常見情形：本機只有 babel 譯文、origin 只有投稿或回報檔，push-every 最多延遲三小時才推）→ 跑 `babel-push-every --once --min 1` 收斂，**不凍結寫入者、不中止跑到一半的 worker**；交集大於 0 才走下面 12 步。12-13、12-14、12-15 三班兩側交集都是 0，其中一班照 12 步凍結，中止了兩個翻到一半的 worker。
 
 **修法 = 策略 B（origin 版優先），照下面順序跑；機械步驟由 [`scripts/tools/merge-divergence.py`](../../scripts/tools/merge-divergence.py) 做，判斷步驟自己做**：
 

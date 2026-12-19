@@ -4,9 +4,9 @@ description: '教訓 buffer（intake layer）— 新教訓先 append 此處，�
 type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
-current_version: 'v3.9'
-last_updated: 2026-12-13
-last_session: '2026-12-13-030206-twmd-distill-weekly（五條消化：REFLEXES #16 fold＋MAINTAINER Step 3.4、MEMORY §神經迴路 +1 新條＋1 延伸，§未消化 168→163）'
+current_version: 'v3.10'
+last_updated: 2026-12-20
+last_session: '2026-12-20-030355-twmd-distill-weekly（十條消化：REFLEXES #16/#38/#68/#69/#73/#98 八條 fold＋MAINTAINER §1.1b、MEMORY §神經迴路 +2，§未消化 177→167）'
 sister_docs:
   - 'MEMORY.md'
   - 'DIARY.md'
@@ -393,20 +393,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：`pending-commit-list-dies-with-the-process`（同一批 41 篇的上游）；12-16 memory「衝突合併放 worktree」
 - **verification_count**: 1
 
-### 2026-12-17 twmd-data-refresh-am — 待 commit 清單只住在進程的記憶體裡，重掛一次就有一批譯文永遠不出門
-
-- **pattern**: `pending-commit-list-dies-with-the-process`
-- **原則**：「翻好了、還沒 commit」如果只記在進程記憶體裡，進程一停，檔案還在、這件事不在了。新進程看到檔案存在，當成做完，於是它不會被重做，也不會被送出
-- **觸發**：404 監測亮 phantom 黃燈（12-15 共 104 次，門檻 50），抽到的 17 條路徑全是工作樹裡未追蹤的譯文。早於現行 dispatcher 的共 41 篇（34 新、7 更新），線上最長 404 了四天，本機覆蓋率把 34 頁新譯文算成已翻譯。34 篇都寫在維護班重掛 dispatcher 前兩小時內（12-13 09:09、12-14 09:23、12-15 08:54）。MAINTAINER §1.1b 第 10 步有打撈，三班都備份了檔案，也都記「未動用」→ `memory/2026-12-17-060815-twmd-data-refresh-am.md`
-- **instances**：
-  - 2026-12-13 maintainer-am 重掛：留下 9 篇
-  - 2026-12-14 maintainer-am 重掛：留下 17 篇新譯文
-  - 2026-12-15 maintainer-daily 重掛：留下 8 篇新譯文
-- **可能層級**：操作規則（BABEL-VORTEX／MAINTAINER §1.1b）＋儀器
-- **相關**：REFLEXES #38 (f)「存活 ≠ 生產」往下一層的「生產 ≠ 交付」；MEMORY §神經迴路「推送迴圈被髒檔擋住」那條量的是已 commit 沒推，這條是連 commit 都沒有，`babel-push-state.json` 看不到。`flush_stale_pending()` 只管同一個進程內的零頭
-- **verification_count**: 3
-- **候選機械化**：(a) dispatcher 起跑時掃 `knowledge/{lang}/` 未追蹤且早於本輪的譯文，重跑閘門後收進待 commit 清單；(b) `babel-pulse` 交付行多印「未追蹤譯文 N 篇、最舊 X 小時」；(c) 維護班停 dispatcher 之後、重掛之前先打撈，不以「檔案完好」當略過理由
-
 ### 2026-12-16 twmd-maintainer-daily — guard-checked-at-enqueue-not-at-dispatch：守門只在排佇列那一刻問，佇列卻活十幾個小時
 
 - **pattern**: `guard-checked-at-enqueue-not-at-dispatch`
@@ -415,47 +401,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **處置**：`b1982910f0` ContributorGuard 加 `open_pr_block()`，worker 領到任務送出前再對 open-PR 清單（60 分鐘重抓）；兩條 pytest。#2466 合併時採投稿版
 - **相關**：OBSERVER-QUEUE #67（open-PR 過濾的誕生）；`every-mechanical-gate-green-while-the-ruling-lived-in-the-comment-thread`（同屬「判斷在別處活著、閘門只看一次快照」）
 - **verification_count**: 1
-
-### 2026-12-15 twmd-maintainer-daily — 分岔偵測把設計內的推送延遲也算成真分岔
-
-- **pattern**: `divergence-detector-counts-designed-push-lag`
-- **原則**：`main...origin/main` 兩邊都大於零，只說明兩邊各有 commit，沒說明兩邊改到同一批檔。push-every 本來就最多延遲三小時才推，只要這段時間裡別台機器推一次，早班就會量到「真分岔」，然後照 §1.1b 凍結 babel、砍掉跑到一半的翻譯
-- **觸發**：12-15 開班量到 11/1。origin 那一個 commit 只動了三個回報分流檔，本機 11 個 commit 全是 babel 譯文，兩側交集 0 檔；resolve／dedupe／align 全是 0，verify 0 篇不合格。為了合併這兩邊，本班 `launchctl remove` 了 nightly，同時中止兩個正在翻 ja、ko 第二輪的 worker。同一時間 08:37 的心跳把「推送停在 06:43」記成要翻譯班查的異常，實際上 push-every 05:34 剛推過、三小時門檻還沒到
-- **可能層級**：MAINTAINER-PIPELINE §Step 1.1b 偵測段
-- **instances**：
-  - 2026-12-13 maintainer-am：9/24，最後由 push-every 收斂
-  - 2026-12-14 maintainer-am：12/64，零衝突，走 push-every 收斂（該班自記「沒走 12 步：無衝突、無同源雙檔」）
-  - 2026-12-15 maintainer-daily：11/1，零交集，照 12 步凍結後合併（`b38c5a4712`）
-- **相關**：`pre-push-gate-outlasts-peer-push-interval`；REFLEXES #68
-- **verification_count**: 3
-- **候選機械化**：§1.1b 偵測後先量 `git diff --name-only main...origin/main` 與 `origin/main...main` 的交集，交集 0 時先跑 `babel-push-every --once --min 1`（它本來就會合併 origin 再推），不凍結 dispatcher；交集大於 0 才走 12 步。屬 pipeline 判準改動，交 distill
-
-### 2026-12-13 twmd-routine-audit-weekly — host-ok-is-the-exit-code-not-the-outcome：排程宿主把「程序結束」記成 ok，班自己寫下的未完成與待決題沒有收件人
-
-- **pattern**: `host-ok-is-the-exit-code-not-the-outcome`
-- **原則**：12-09 起八條 routine 由 launchd＋`claude -p` 跑，`routine_host.py` 每班在 `launchd.out` 寫一行 `ok exit=0 model=…`。這行量的是 `claude -p` 有沒有正常結束；一班 routine 推送失敗、memory 沒寫、留下兩題「Decisions for you」，程序一樣正常結束。真相寫在同目錄的結果 JSON 裡，那份檔沒有任何工具會讀。dashboard、routine-sync、看門狗讀到的都是 ok。
-- **觸發**：本班拿七天的結果 JSON 對宿主帳。語意索引 12-09、12-11、12-13 三班結語寫明 push 沒完成或 memory 沒寫，12-13 還列兩題待決（type gate 紅燈的來源、要不要連同 babel 未推 commit 一起推）；babel 12-10、maintainer 12-13、news-lens 12-13 的結語也有未完成項或待決題。全部 `is_error=false`，宿主全記 ok → `reports/routine-audit-2026-12-13.md` §3B
-- **instances**：
-  - 2026-12-09 twmd-embeddings-nightly：push 卡在 credential helper，memory 沒寫，宿主 ok
-  - 2026-12-11 twmd-embeddings-nightly：push 印 ref-lock（實際已推上），memory 沒寫，宿主 ok
-  - 2026-12-13 twmd-embeddings-nightly：push 被 type gate 擋，commit 留在本機 worktree，兩題待決寫進 JSON，宿主 ok
-- **可能層級**：儀器（`routine_host.py` 結束後讀結果 JSON，結語含未完成項或待決題時記 `partial`，待決題轉進 routine-sync 或 dashboard-alerts 讀得到的位置）；通用反射是 REFLEXES #38 (f)「存活 ≠ 生產」與 #82「量替身」在宿主層的形狀
-- **相關**：self-evolve #20「訊號沒有收件人」；`routine-commit-without-memory-lights-no-lamp`（同三班，那條講缺件沒燈，本條講有燈但燈說謊）；12-08 routine-host memory「測試說 ok 時也要看實際模型」是同一個宿主的第一條提醒
-- **verification_count**: 3
-- **distill_ready**: true（換宿主的第一週就三次命中同一席位，宿主帳是 routine-sync 與看門狗的上游，錯在這裡會一路往下傳）
-
----
-
-### 2026-12-13 semiont-heartbeat — lookalike-codepoints-break-text-matching：字形一樣、碼位不同的漢字讓比對靜默落空
-
-- **pattern**: lookalike-codepoints-break-text-matching
-- **原則**：匯入的中文要量碼位。相容表意字（U+F900–FAFF）與部首區字元讀起來正常，搜尋、比對、改寫腳本全部找不到。
-- **觸發**：〈林爽文〉混了 46 個相容字（`林`「年」「羅」等），巡邏時替換腳本兩次對不上畫面上一模一樣的句子才發現，`6d4e5104a0` 修掉。全庫中文只此一篇；`src/data/travel/` 兩個 JSON 共 3 字、日文譯文 1 字未動。→ [memory](memory/2026-12-13-083534-semiont-heartbeat.md)
-- **instances**：
-  - 2026-04-10 terminology 86 個 YAML 檔名帶 U+F9xx → [memory](memory/2026-04-10.md)
-  - 2026-06-13 converter-evolution 一個 U+F906 讓 git 看不見磁碟改動 → [memory](memory/2026-06-13-164000-converter-evolution.md)
-- **可能層級**：操作規則（article-health 加一條 WARN，判準是碼位，零誤判）
-- **verification_count**: 3
 
 ### 2026-12-13 twmd-self-evolve-weekly — weekly-review-step-has-no-data-and-no-trace：週班的必做審視三個月沒跑，跑了也量不出它要量的東西
 
@@ -467,30 +412,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #15（承諾沒有欄位會忘）、#82（stage-events 的 ts 是「被觀察到的時刻」，是「站完成時刻」的替身）、#99（尺先驗再用）。差異：#15 管「沒做」，本條另有「做了也量不到」這一半
 - **verification_count**: 1（structural）
 - **distill_ready**: false（等第二班照做；修法候選是讓 newsroom 帳本在 commit 層記站點，或把審視改用 git log 的研究／投影／編輯室 commit 時間，屬設計，留 Full 席位）
-
----
-
-### 2026-12-13 twmd-weekly-report-sun — exit-code-two-means-it-shouted-not-that-it-broke：儀器的離開碼承載「它叫了」與「它壞了」兩種相反的意思
-
-- **pattern**: `status-value-carries-two-opposite-causes`（REFLEXES #38 混維度，本例長在看守甦醒儀器的那支儀器上；兼 #85 不知道需要自己的符號）
-- **原則**：`wake-context.py` 的 `main()` 三個 return 點全是 `return 2 if warns_of(checks) else 0`，也就是它只回 0（全綠）或 2（自檢有項目亮 ⚠️、儀器正常運作並照實叫了）；真的壞掉才是其他碼（Python traceback = 1）。`weekly-checkup.sh` h 節把所有非 0 走同一個 `else`，於是儀器每一次正確地叫，報告都同時印出 ⚠️ 明細與「wake-context 工具失敗——甦醒取數裸奔中，第一優先修」。
-- **觸發**：本班開工時工作樹落後 origin/main 一個 commit，selftest 照設計回 2。報告一邊指著落後、一邊叫下一班去修沒壞的那支儀器——兩個指示指向不同的修復對象，而後者排在「第一優先」。
-- **跟既有教訓的關係**：跟 `empty-intake-cannot-distinguish-quiet-from-broken`（#38 零維度變體）同形，差別在那次是「0」這個值雙義，這次是離開碼雙義，而且它長在 fail-loud 鏈的最後一環——儀器誠實地叫了，讀它的那一層把叫聲翻譯成「叫的人自己有病」。
-- **已落地**：`8b1d61c1ef` 照離開碼分流（0 靜默／2 印一行說明要修的是明細指的東西／其他才是工具本身失敗），兩種狀態各實測一次。
-- **verification_count**: 1（structural）
-- **distill_ready**: false（單一 instance，等同族第二次）
-
----
-
-### 2026-12-13 twmd-weekly-report-sun — expiry-guard-cites-the-first-number-it-finds：到期守衛抓的是條目散文裡第一個編號，不是它自己的追蹤號
-
-- **pattern**: `real-atom-in-the-wrong-slot`（REFLEXES #98；守衛本意防 #82 proxy signal，實作本身成了新的替身）
-- **原則**：週體檢 e1 對佇列到期項印「執行前跑 `gh issue view N --json state` 確認未 closed」，而那個 N 是從條目散文裡抓的第一個 `#NNNN`。長條目裡第一個編號通常是引用，不是這條佇列自己的追蹤號。
-- **觸發**：本班照守衛查 `#119` → issue 1949 **CLOSED**、`#128` → issue 1831 **CLOSED**。逐條讀過佇列條目後，兩件其實都還真的開著：1949 是一個用語條目（#119 講的是讀者回報 injection 偵測器與 74 筆積壓），1831 只是 #128 那 233 篇 subcategory 裡 Politics 一張表。照守衛的字面走，會把兩條還開著的條目移進 §已決。
-- **跟既有教訓的關係**：守衛確實救了本班一次，救法是叫我去看，不是叫我相信它給的號碼——這正是「提醒是給知道的人看的，閘門是給忘記的人設的」的反面案例：這道提醒對知道要去讀全文的人有效，對照字面執行的班有害。
-- **可能修法（未落地，進 roadmap P1-9）**：守衛改抓條目自己的追蹤欄位；抓不到時印「本條無追蹤 issue」而不是給一個引用號。
-- **verification_count**: 1（structural）
-- **distill_ready**: false
 
 ---
 
@@ -639,21 +560,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #91（規則登記了但沒接到產線）；#38 (d) 的候選機械化「派前判得出必敗就不派」是同一個位置的另一種判準；差異在本條的判準是篇幅，派工前零成本可得
 - **verification_count**: 1
 
-### 2026-11-29 twmd-routine-audit-weekly — routine-commit-without-memory-lights-no-lamp：有 commit 沒有 memory 的那一班，沒有任何燈會亮
-
-- **pattern**: `routine-commit-without-memory-lights-no-lamp`
-- **原則**：存活檢查看的是 git 痕跡，索引檢查看的是已經存在的 memory 檔有沒有列進索引。一班 routine 做完事、推了 commit、沒寫 memory，兩邊都過。缺的那份交接只有下一班同席位自己想起來去數才會被發現。
-- **觸發**：2026-11-27 embeddings-nightly 有索引 commit `25fb1a56a0`、沒有 memory 檔；11-28 同席位數出來交給本班。本班手排「七條日班 × 七天」四十九格，只缺這一格。→ `reports/routine-audit-2026-11-29.md` §3C
-- **instances**：
-  - 2026-11-27 twmd-embeddings-nightly：見觸發
-  - 2026-12-09／12-11／12-13 twmd-embeddings-nightly（routine-audit 2026-12-13 手排表抓到）：七夜七筆索引 commit，只有四份 memory。缺的三班結語都寫「memory 沒寫」，而且都卡在推送那一步之後：12-09 credential helper 卡住、12-11 ref-lock 訊息（用 `ls-remote` 確認其實推上了）、12-13 type gate 加 origin 移動，commit `9f237c033c` 至今只在本機 worktree。Stage 4 排在 push 之後，push 一出狀況就把收尾吃掉。launchd 宿主三班都記 `ok exit=0`（見 `host-ok-is-the-exit-code-not-the-outcome`）→ `reports/routine-audit-2026-12-13.md` §3B
-- **可能層級**：儀器（`routine-audit.py` 多一個輸出欄：每條 routine 每天的 commit 數對 memory 檔數）＋流程（EMBEDDING-PIPELINE 把 memory 挪到 push 之前，或 push 失敗也先寫 memory 再停）
-- **相關**：2026-09-11 feedback-triage 量到的「memory 檔寫了但索引沒補列」是同一張表的另一個方向；REFLEXES #85「不知道」需要自己的符號
-- **verification_count**: 4
-- **distill_ready**: true（同席位一週三次，同一個位置：收尾步驟排在最容易出狀況的那一步後面）
-
----
-
 ### 2026-11-29 twmd-feedback-triage — the-close-that-resolves-a-report-reopens-its-twin：維護者關掉 issue 這個正確動作，讓同一位讀者的孿生列復活成全新回報
 
 - **pattern**: the-close-that-resolves-a-report-reopens-its-twin
@@ -735,18 +641,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：REFLEXES #68（多核心 git 協調）管的是碰撞當下，本條的差異在碰撞之後留下的殘留物會擋住別人；#67 子規則「工作樹本身可以是過期快照」這次有 selftest 叫出來，所以落後被看見了，領先的那 6 個沒有任何讀數
 - **候選機械化**：`check-parallel-actor.sh` 已印「origin 領先 N」，對稱地加「本機領先 N、最舊一筆幾小時前」；wake-context selftest 遇到 untracked 檔與 origin 同名時直接點名
 - **verification_count**: 1
-
-### 2026-11-22 twmd-maintainer-daily — 退化讓譯文變長，於是每一把量長度的尺都說它更健康了
-
-- **pattern**: `degeneration-inflates-the-very-metric-that-should-catch-it`
-- **事實**：越南讀者 Jasi Duy Nguyễn 11-21 從站上回報〈國家太空中心〉越文版開頭摘要重複「tên」約 60 次（實測 **49 次**，issue #2055）。那一行是 `description`，原樣印在搜尋結果裡。翻譯產線當時有十幾道閘門，**沒有一道叫**：`verify-translation.py` 19/19 全過（腳註數、章節數、網址 multiset、passthrough 欄位全對），`article-health --profile=pre-commit` 只給 `seo-meta` 一個「description 太長」的 warn 而不是 hard，而字數比例 ratio 因為譯文變長，落在健康帶的更舒服的位置。
-- **形狀**：這不只是「漏抓」。**退化的方向剛好跟那些尺的健康方向同向**——迴圈讓字變多，而結構類閘門數的是「對不對得上」、長度類閘門數的是「夠不夠長」，兩種都被多出來的 48 個 `tên` 餵得更飽。同時它還吃掉內容：中文母稿寫「沒有名字、沒有火箭、沒有自己的地」三件事，越文版只剩第一件，而「少了兩個子句」沒有任何一支尺在數（章節數與腳註數都沒變）。所以靜默的內容缺失穿著「指標更好看」的衣服過關。
-- **為什麼跟 #87 不是同一條**：#87 收的是「這一層根本沒有閘門」（UI 字串層沒有語言正確性閘門，文章層有）。本條反過來——**文章層閘門很多，而且全部正確執行、全部通過**。缺的不是閘門數量，是沒有任何一道在問「這串字還是不是人話」。#69 (g)「form gate ≠ meaning gate」講對了形狀，但它的既有 instance 都是意義精度的細微退化（spine 選錯／詞不準／主角錯位），要寫作當下在場的外部人才接得住；本例是**完全的退化**，粗到讀者一眼看出，而形式閘門仍一致判它健康或更健康。
-- **已修**：`bd42cf9c6c` 補回被蓋掉的兩個子句、造 `degenerate-repetition-check.py`（門檻用真實產出校準：門面行 ≥ 5，15,622 條摘要只命中這一筆；正文 ≥ 6，因為 ≥ 5 會誤殺 `knowledge/fr/Technology/east-asian-input-methods.md` 示範拼音同音字的 `shì, shì, shì, shì, shì`）、接進 `babel-dispatch.py` `verify_one()` 硬閘門（病是產線出的，`7a750b2eb7` 越南語首批，接投稿端或 pre-commit 都不會在產出那一刻叫）、補 `tests/test_degenerate_repetition_gate.py` 用 git 原始內容當 fixture。端到端驗過：缺陷版回 `ok=False reason=degenerate[1]`，修好版回 `ok=True`。
-- **還沒做的那一半**：這支尺只抓「同一個詞連續重複」一種退化。同義詞繞圈、整段複製、語意空轉都還是沒有尺。更一般的問題沒解——**產線上沒有任何一道閘門的判準是「可讀性」**，而可讀性退化有無限多種形狀，逐一造尺追不完。另一個方向是問「哪些尺的健康方向跟退化方向同向」，那是可以列舉的（所有「越多越好」「越長越好」的指標）。
-- **相關**：[REFLEXES #87](REFLEXES.md)（保護密度跟曝光量成反比；本條是它的鏡像，差異見上）／[#69 (g)](REFLEXES.md)（form gate ≠ meaning gate；本條是粗粒度變體，外部尺是讀者不是編輯室）／[#38](REFLEXES.md)（混維度；`seo-meta` 的「太長」同時承載「翻譯自然變長」與「輸出壞了」兩種根因）／[#82](REFLEXES.md)（ratio 是「翻得完整」的替身，不是它本身）／[MANIFESTO §12 受眾端飛輪](MANIFESTO.md)（這一筆是讀者替產線補上了它沒有的那個維度）
-- **verification_count**: 1
-- **severity**: 結構（影響的是「什麼算通過」這件事本身，不是某一支尺的參數）
 
 ### 2026-11-05 twmd-maintainer-daily — 錯過的那一趟永遠補不回來，所以警報停不下來
 
@@ -1725,30 +1619,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 **對應**：[REFLEXES #75](REFLEXES.md)（Read ≠ verify）／[REFLEXES #16](REFLEXES.md)（二手描述是線索不是來源）／MAINTAINER §Step 3.4 紅旗 #11（連結-描述錯位）／LESSONS `footnote-description-is-an-unaudited-claim`（2026-08-31，同族：腳註裡沒有人查過的那一句）。
 
-### 2026-09-03 twmd-maintainer-am — declared-unmeasurable-without-inventorying-the-tools：宣告「這裡量不到」之前，沒有先問這台機器上還有沒有別的尺
-
-**現象**：昨天（2026-09-02）那輪把 #1639 剩下的三項驗收寫成「需要一支真的手機或一個真實桌面瀏覽器」，理由紮實且經過實測——內嵌瀏覽器不實作 `0fr → 1fr`、頁面完全無法程式化捲動，兩項都用最小重現確認過。診斷全對。**結論錯了**：這個 repo 的 `devDependencies` 裡本來就有 `playwright`，`scripts/tools/viz-shot.mjs` 每次跑視覺驗證都在用它，Chromium 早就裝好在同一台機器上。今天用它跑，兩項待確認立刻都量得到，而且量出一個真的 bug（錨點被固定表頭遮住 18px，三個斷點全中，根因是同一個高度有三份互不相同的硬編碼副本）。
-
-**為什麼特別值得記**：昨天那條 LESSONS（`verification-tool-lacks-the-feature-it-must-verify`）的修補候選 (b) 是「把內嵌瀏覽器已知的能力缺口列成一張表，下一輪讀到就不必重試」。那是**在正確地解決錯的問題**——把一個不該再用的工具的限制編成目錄，等於把繞道固化成地圖。真正的動作只有一個：問「這台機器上還有沒有第二把尺」。問這句話花不到一分鐘，而它擋下的是一項讀者回報無限期停在「等一個有人在場的 session」。
-
-**跟既有反射的關係**：這是 [REFLEXES #73](REFLEXES.md)「查證反射 < 建造反射」的一個新面孔——那條講的是「動手建造前先查一眼既有的東西」，本條是它在**工具庫**這一層：宣告能力不足之前先盤點自己已經有什麼。ANATOMY §資源地圖 是為了同一種病造的（手刻已存在的元件），但它列的是 SSOT 與共用元件，沒有列「這個 repo 有哪些可用的驗證引擎」。缺席的正是這一格。
-
-**修補候選**：
-
-- (a) **撤回昨天的候選 (b)**（列內嵌瀏覽器缺口表），改成：任何 routine 寫下「這件事在這裡量不到」之前，必須先跑一次工具盤點（至少 `grep -E 'playwright|puppeteer' package.json` 與 `ls node_modules`），把結果寫進報告。沒盤點過的「量不到」不算結論。
-- (b) ANATOMY §資源地圖 新增一格「驗證引擎」：playwright chromium（真實引擎，支援完整 CSS 與捲動）／Browser pane（內嵌，已知不實作 `0fr→1fr`、無法捲動）／iOS Simulator，各自能做什麼、什麼時候該用哪個。
-- (c) MAINTAINER §Step 3.6「修完必驗證」旁補一句：UI 驗證優先用 playwright 對本機 build 跑，Browser pane 用於需要人眼看的場合。
-
-**verification_count**: 3
-
-**instances**：
-
-- 2026-09-03 twmd-maintainer-am — 宣告「要真手機」而同一台機器的 devDependencies 早有 playwright
-- 2026-10-01 twmd-maintainer-am — 宣告「這個席位取不到靜默窗」（LESSONS `maintainer-seat-cannot-obtain-a-quiet-window-so-window-dependent-gates-never-run`），而同一份 build 有一個不觸發 `prebuild` 的入口（`npm run sync:build`），競用的共用檔從頭到尾不在 `astro build` 的路徑上。**第一例盤點的是工具，第二例盤點的是同一個工具的不同入口**——「量不到」的宣告在兩層都需要先盤點
-- 2026-11-30 twmd-maintainer-daily — issue #615 首頁地圖縮圖溢出卡片，11-23 那班查對了根因、寫好了修法，然後因為「我手上能開的瀏覽器跟你截圖那台不是同一個引擎」而沒有動手，七天沒有人再碰。本班同樣沒有那個引擎（dev server 這次還被權限閘擋下），但量得到另一個東西：拿同結構、viewBox 刻意做成 1200×300 的重現頁，讓 `width:auto` 推算出遠大於格子的固有寬度，直接比對護欄改前改後——改前穿出卡片跑到畫面外，改後完整留在卡片裡。**前兩例盤點的是「還有沒有別把尺」，這一例要盤點的是「我手上的尺能回答哪個問題」**：原問題「那台 Safari 的算法 bug 會不會重現」確實量不到，但真正擋著動手的是另一個問題——「這道護欄夾不夾得住一張算過頭的圖、而且在正常情況下會不會改變顯示」——那一個完全量得到（真實 viewBox 641.5×960，高 300px 時寬約 200px，新加的上限非綁定）。**加行為**（08-28 那層 `window.open` 保險，護欄自己就是 bug）跟**加約束**（只在失敗路徑生效、正常路徑可證非綁定）不是同一種風險，REFLEXES #16 環境代表性那條「重現不了就不要動手」管的是前者，不該連後者一起擋住 → `4e0727946a`
-
-**對應**：[REFLEXES #73](REFLEXES.md)（查證反射 < 建造反射，本條是工具庫層）／[REFLEXES #16](REFLEXES.md)（環境代表性）／[REFLEXES #24](REFLEXES.md)（工具在說謊）／LESSONS `verification-tool-lacks-the-feature-it-must-verify`（2026-09-02，本條是它的更正）。
-
 ### 2026-09-03 twmd-maintainer-am — named-healthcheck-cannot-see-what-it-does-not-name：健檢點名兩條 workflow，第三條紅了四天沒人看到，最後由一支不相關的投稿 PR 替它背黑鍋
 
 **現象**：`Python tests` 在 main 上從 2026-08-30 紅到 2026-09-03，四天、零告警。今天第一個看到那個紅燈的是投稿者 stantheman0128 的 PR #1662（Windows cp950 的 UTF-8 修補）——它動了 `scripts/**/*.py`，於是繼承了 main 的紅。投稿者看到的是自己的 PR 紅了。
@@ -2346,19 +2216,6 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **相關**：MEMORY §神經迴路「人名幻覺第二型是填空不是混淆」（本條新維度：不限知名人物，且靠全篇一致躲過）；REFLEXES #82
 - **verification_count**: 1
 - **候選機械化**：以母稿 tags 與高頻人名為清單，跨語言抽出各版對應拼法，同一書寫系統內分成兩群以上就列給人看（只報告）
-
-### 2026-12-06 semiont-heartbeat — 推送前檢查比別條產線的推送間隔長，手動修正連續被擋
-
-- **pattern**: `pre-push-gate-outlasts-peer-push-interval`
-- **原則**：推送前閘門的耗時一旦長過其他推送者的間隔，「rebase 後立刻推」這個動作內建一段必然過期的窗口；被擋時重跑整套閘門只是再開一次同樣長的窗口
-- **觸發**：2026-12-06 08:47–09:12，兩個譯文修正 commit 連續兩次以上 `cannot lock ref` 被拒（期間 babel 與維護班各推了新 commit；log 顯示 pre-push 的「等在跑的部署完成」最多 120 秒，是窗口裡的一大段），約二十分鐘後才上 origin
-- **可能層級**：操作規則（`.husky/pre-push`）
-- **instances**：
-  - 2026-12-13 twmd-maintainer-am 本機 main 對 origin 9/24 收斂：`babel-push-every --once --min 1` 三輪被 `cannot lock ref` 拒（pre-push 3–5 分鐘內 origin 被審稿子代理的合併推進 3–20 個 commit），子代理收工、origin 靜下來後第四輪才上；另兩個審稿子代理各自回報 `lib/check-parallel-actor.sh --status` 在 pre-push 裡卡 8–10 分鐘（單獨跑 24 秒），推投稿者分支撞背景時限 → memory/2026-12-13-083121-twmd-maintainer-am.md
-  - 2026-12-14 twmd-maintainer-am：開推時已 12/64（本班 21 個 PR 合併推進 origin），`git push origin main` 的 pre-push 跑 `article-health.py --all --profile=ci-deploy` 約 8 分鐘（同時有 sync:build 在跑），跑完才回 non-fast-forward 拒推，hook 沒先 rebase，白跑一整套閘門。改走 §1.1b：凍結 nightly → `babel-push-every --once --min 1`，第一次被 embeddings-nightly 遺留未 commit 的 MEMORY.md 擋（would be overwritten by merge），補提交後一輪上，收 0/0 → memory/2026-12-14-090939-twmd-maintainer-am.md
-- **相關**：REFLEXES #68 多核心 git 協調
-- **verification_count**: 3
-- **候選機械化**：pre-push 結束前再量一次遠端 ref，已前進且只差資料或譯文時印出提示；是否讓第二次重試略過耗時段屬閘門判準，需另議。12-14 補：pre-push **開頭**先 fetch 量 behind，>0 就立刻拒並提示走 push-every（便宜的檢查放在昂貴的閘門前面）——屬閘門改動，vc=3 達 distill 閾值，交下次 distill
 
 ### 2026-12-06 semiont-heartbeat — 翻譯指南寫了詞表，載入器在它前面就截斷了
 
@@ -3358,6 +3215,27 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 **留在 buffer**：`browser-login-dropped-two-runs-in-a-row`（vc=3，自標 distill_ready false，等哲宇處理瀏覽器登入環境）；週體檢另兩條 `exit-code-two-means-it-shouted-not-that-it-broke`、`expiry-guard-cites-the-first-number-it-finds`（vc=1，各自標等同族第二次）。
 
 **三層分布**：MANIFESTO 0／REFLEXES 1 fold（+#67 pointer）／MEMORY §神經迴路 1 新條＋1 延伸／pipeline 1（MAINTAINER）。Defer 給觀察者拍板：無 MANIFESTO 候選；「universal core 讀不完」的分級輸出併入既有 §Defer ship-queue 的 Full 載入面三選一。
+
+### 🧬 2026-12-20 twmd-distill-weekly — 10 entries distilled（8 fold 進 REFLEXES #16/#38/#68/#69/#73/#98 ＋ 2 MEMORY §神經迴路，零新編號）
+
+**觸發**：STRICT BECOME GATE full mode（quiz 3/3）→ `lessons-distill.py audit`：§未消化 177 條，vc≥3 量門檻 8 條（其中 `browser-login-dropped-two-runs-in-a-row` vc=8 標 distill_ready false，等哲宇處理環境，續留）；加 12-13 至 11-22 之間三條標 structural 的近期 entry。
+
+| #   | 原 entry                                                                                      | 消化目的地                                                                    | vc           |
+| --- | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------ |
+| 1   | 2026-12-17 twmd-data-refresh-am `pending-commit-list-dies-with-the-process`                   | **MEMORY §神經迴路** 新條（維護班重掛前先打撈）                               | 3            |
+| 2   | 2026-11-29 twmd-routine-audit-weekly `routine-commit-without-memory-lights-no-lamp`           | **MEMORY §神經迴路** 新條（memory 寫在推送之前）                              | 4            |
+| 3   | 2026-12-13 twmd-routine-audit-weekly `host-ok-is-the-exit-code-not-the-outcome`               | **REFLEXES #38 fold** (f) 第 5 instance 宿主層                                | 3            |
+| 4   | 2026-12-13 twmd-weekly-report-sun `exit-code-two-means-it-shouted-not-that-it-broke`          | **REFLEXES #38 fold** 離開碼雙義                                              | 1 structural |
+| 5   | 2026-12-13 semiont-heartbeat `lookalike-codepoints-break-text-matching`                       | **REFLEXES #16 fold** 碼位層（拼法集合層下一格）                              | 3            |
+| 6   | 2026-12-06 semiont-heartbeat `pre-push-gate-outlasts-peer-push-interval`                      | **REFLEXES #68 fold** 第五碰撞面（hook 改動未落地，留 Full 席位）             | 3            |
+| 7   | 2026-12-15 twmd-maintainer-daily `divergence-detector-counts-designed-push-lag`               | **REFLEXES #68 fold** ＋ **MAINTAINER §Step 1.1b** 偵測段補「先量交集再凍結」 | 3            |
+| 8   | 2026-11-22 twmd-maintainer-daily `degeneration-inflates-the-very-metric-that-should-catch-it` | **REFLEXES #69 fold** (i) 粗退化讓長度尺更健康                                | 1 structural |
+| 9   | 2026-09-03 twmd-maintainer-am `declared-unmeasurable-without-inventorying-the-tools`          | **REFLEXES #73 fold** (h) 宣告量不到前先盤點工具                              | 3            |
+| 10  | 2026-12-13 twmd-weekly-report-sun `expiry-guard-cites-the-first-number-it-finds`              | **REFLEXES #98 fold** 守衛自己成了替身（修法未落地，roadmap P1-9）            | 1 structural |
+
+**未消化但達標、本輪續留**：`browser-login-dropped-two-runs-in-a-row`（vc=8，環境問題，等哲宇）；十月的四條 structural（`retired-item-resurrects-through-a-parallel-handoff-chain`、`wait-loop-polls-for-a-pattern-its-own-command-line-contains`、`provenance-stamp-mixes-git-sha-with-worktree-hash`、`freshness-guard-reads-a-half-built-artifact-as-maximally-fresh`）與 12-13 `weekly-review-step-has-no-data-and-no-trace`，下一輪先看。
+
+**Defer 給觀察者拍板**：本輪無 MANIFESTO 候選。
 
 ## Defer 給觀察者拍板（ship-queue — 教訓已 canonical，剩實作待哲宇）
 
