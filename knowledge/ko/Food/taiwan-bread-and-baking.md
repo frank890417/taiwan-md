@@ -1,26 +1,26 @@
 ---
-title: '타이완의 빵과 제빵: 세계 챔피언 우바오춘부터 85도C의 국제적 확장까지, 타이식 빵의 독특한 매력을 탐구하다'
-description: '세계 챔피언인 우바오춘(吳寶春)부터 85도C의 국제적인 확장에 이르기까지, 타이식 빵이 지닌 독특한 매력을 탐색한다.'
+title: '대만 빵과 제빵'
+description: "세계 챔피언에서 다국적 체인으로, 대만 제빵은 기술과 상업 양쪽 모두에서 실적을 쌓았습니다: 2010년 우바오춘이 '미니앙 리샹'으로 세계빵마스터대회 유럽식 빵 부문 우승, 대만팀이 2015년과 2017년 연속 두 차례 세계빵대회 우승, 2022년 최초로 세계컵 단체 우승을 차지했습니다; 85도씨는 2004년 신베이시 1호점에서 호주, 상하이, 미국 어바인으로 진출했습니다. 파송빵, 육송빵의 '제한 없는' 대만식 미학과 순수를 추구하는 유럽식 트렌드가 상호 보완적이며 배타적이지 않고, 유럽·미국·일본에서 유래한 기술로 대만 제빵이 생산단에서 브랜드단으로 성장했습니다."
 date: 2026-03-19
 category: 'Food'
-tags: ['빵', '제빵', '우바오춘', '타이식 빵', '85도C']
+tags: ['빵', '제빵', '우바오춘', '대만식 빵', '85도씨']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/taiwanese-pineapple-cake.webp'
-imageAlt: '타이완 파인애플 케이크'
+imageAlt: '대만 파인애플 케이크'
 imageCredit: 'Kwb / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TaiwanesePineappleCake.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣麵包與烘焙.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:a603b4a8bf5b1742'
 sourceBodyHash: 'sha256:05bf89cfacdb7f7b'
-translatedAt: '2026-10-10T03:02:07+08:00'
+translatedAt: '2026-12-19T10:09:49.867252+00:00'
 ---
 
 # 타이완의 빵과 제빵
