@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T16:11:27+08:00",
-    "zhCommitHead": "b32947158e",
+    "lastUpdated": "2026-12-19T16:34:44+08:00",
+    "zhCommitHead": "c9a1c8d10a",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1282,
-        "stale": 14,
+        "fresh": 1283,
+        "stale": 13,
         "metadata_stale": 15,
         "missing": 148,
         "orphan": 0
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 15,
         "metadata_stale": 24,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "pt": {
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1261,
-        "stale": 29,
+        "fresh": 1262,
+        "stale": 28,
         "metadata_stale": 21,
         "missing": 148,
         "orphan": 0
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1282,
-        "stale": 12,
+        "fresh": 1283,
+        "stale": 11,
         "metadata_stale": 14,
         "missing": 151,
         "orphan": 0
@@ -29244,8 +29244,8 @@
           "sourceContentHash": "sha256:f5b35f114fe675dc",
           "sourceBodyHash": "sha256:39cbc104a81fc8bd",
           "translatedAt": "2026-12-19T11:53:34+08:00",
-          "translationLastCommit": "72a699dc",
-          "translationLastModified": "2026-12-13T01:32:59+08:00",
+          "translationLastCommit": "c9a1c8d1",
+          "translationLastModified": "2026-12-19T16:11:27+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 28891,
@@ -30016,18 +30016,18 @@
         "hi": {
           "path": "hi/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:3a5079e89062b618",
-          "sourceBodyHash": "sha256:ad278436f9c42b34",
-          "translatedAt": "2026-11-19T03:34:35.479598+00:00",
+          "sourceCommitSha": "03073ffee3",
+          "sourceContentHash": "sha256:c19298b3c56f6d92",
+          "sourceBodyHash": "sha256:e79d637210771601",
+          "translatedAt": "2026-12-19T08:13:39.851948+00:00",
           "translationLastCommit": "753dcf50",
           "translationLastModified": "2026-11-19T11:56:03+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 88938,
+          "footnoteDefs": 25,
+          "bytes": 90345,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/science-park-development.md",
@@ -36174,8 +36174,8 @@
           "sourceContentHash": "sha256:1c20959a1fe94ad1",
           "sourceBodyHash": "sha256:de03570f15136828",
           "translatedAt": "2026-12-19T11:53:34+08:00",
-          "translationLastCommit": "a68e18e1",
-          "translationLastModified": "2026-12-16T15:59:48+08:00",
+          "translationLastCommit": "c9a1c8d1",
+          "translationLastModified": "2026-12-19T16:11:27+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 42307,
@@ -68569,7 +68569,20 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/why-taiwan-can-say-8964-and-winnie-the-pooh.md",
+          "translatedFrom": "Society/台灣為什麼能說8964與小熊維尼.md",
+          "sourceCommitSha": "7076ee9a2d",
+          "sourceContentHash": "sha256:1b6130dc0fff61d3",
+          "sourceBodyHash": "sha256:5bbb54a27942bb9d",
+          "translatedAt": "2026-12-19T07:58:07.226099+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 41935,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/why-taiwan-can-say-8964-and-winnie-the-pooh.md",
@@ -234833,8 +234846,8 @@
           "sourceContentHash": "sha256:4ad59e38dfeb8d3e",
           "sourceBodyHash": "sha256:9c1f66970e49f394",
           "translatedAt": "2026-12-19T11:53:34+08:00",
-          "translationLastCommit": "d1bc92be",
-          "translationLastModified": "2026-12-16T17:46:02+08:00",
+          "translationLastCommit": "c9a1c8d1",
+          "translationLastModified": "2026-12-19T16:11:27+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 28641,
@@ -243115,18 +243128,18 @@
         "ru": {
           "path": "ru/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-08-01T23:08:41+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-19T15:38:51+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 90273,
+          "footnoteDefs": 25,
+          "bytes": 66196,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/shilin.md",
@@ -248197,8 +248210,8 @@
           "sourceContentHash": "sha256:d6e386f1d76f2803",
           "sourceBodyHash": "sha256:247e2c886da4dda2",
           "translatedAt": "2026-12-19T11:53:34+08:00",
-          "translationLastCommit": "b20dca2d",
-          "translationLastModified": "2026-12-17T10:48:36+08:00",
+          "translationLastCommit": "c9a1c8d1",
+          "translationLastModified": "2026-12-19T16:11:27+08:00",
           "inferred": false,
           "footnoteDefs": 4,
           "bytes": 28495,
@@ -263883,18 +263896,18 @@
         "en": {
           "path": "en/Culture/taiwan-lantern-festival.md",
           "translatedFrom": "Culture/燈會.md",
-          "sourceCommitSha": "98d54f4a0",
-          "sourceContentHash": "sha256:767425123798426e",
-          "sourceBodyHash": "sha256:efd4dce4c6d7acb4",
-          "translatedAt": "2026-09-11T01:53:09+08:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:9ee3f6a4e6743c4b",
+          "sourceBodyHash": "sha256:2011fab7c2f0fd21",
+          "translatedAt": "2026-12-19T15:38:24+08:00",
           "translationLastCommit": "8c2e0fd9",
           "translationLastModified": "2026-09-22T00:49:58+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 28568,
+          "footnoteDefs": 11,
+          "bytes": 28848,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/taiwan-lantern-festival.md",
