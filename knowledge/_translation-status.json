@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T12:38:51+08:00",
-    "zhCommitHead": "2c02be28c8",
+    "lastUpdated": "2026-12-19T13:13:37+08:00",
+    "zhCommitHead": "c3b89cd663",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1276,
-        "stale": 15,
+        "fresh": 1277,
+        "stale": 14,
         "metadata_stale": 19,
         "missing": 149,
         "orphan": 0
@@ -68,26 +68,26 @@
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1264,
-        "stale": 22,
+        "fresh": 1265,
+        "stale": 21,
         "metadata_stale": 24,
         "missing": 149,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1281,
-        "stale": 17,
+        "fresh": 1282,
+        "stale": 16,
         "metadata_stale": 13,
         "missing": 148,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1255,
+        "fresh": 1256,
         "stale": 32,
         "metadata_stale": 23,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       },
       "ar": {
@@ -100,18 +100,18 @@
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1275,
-        "stale": 19,
+        "fresh": 1276,
+        "stale": 18,
         "metadata_stale": 14,
         "missing": 151,
         "orphan": 0
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1208,
+        "fresh": 1209,
         "stale": 39,
         "metadata_stale": 63,
-        "missing": 149,
+        "missing": 148,
         "orphan": 0
       }
     },
@@ -1797,10 +1797,10 @@
     },
     "Music/那卡西.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:27ba4d0f1f8da7bd",
-        "bodyHash": "sha256:0984083117a0fdab"
+        "lastCommit": "a86c4437",
+        "lastModified": "2026-12-19T03:13:41+08:00",
+        "contentHash": "sha256:3a4a403cacbe9226",
+        "bodyHash": "sha256:d9deff17af38c0b9"
       },
       "translations": {
         "en": {
@@ -29984,18 +29984,18 @@
         "id": {
           "path": "id/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:3a5079e89062b618",
-          "sourceBodyHash": "sha256:ad278436f9c42b34",
-          "translatedAt": "2026-11-18T09:50:55.096845+00:00",
+          "sourceCommitSha": "03073ffee3",
+          "sourceContentHash": "sha256:c19298b3c56f6d92",
+          "sourceBodyHash": "sha256:e79d637210771601",
+          "translatedAt": "2026-12-19T04:42:04.599621+00:00",
           "translationLastCommit": "5ce16d3b",
           "translationLastModified": "2026-11-18T18:55:25+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 38320,
+          "footnoteDefs": 25,
+          "bytes": 40458,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/science-park-development.md",
@@ -30048,18 +30048,18 @@
         "ru": {
           "path": "ru/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:3a5079e89062b618",
-          "sourceBodyHash": "sha256:ad278436f9c42b34",
-          "translatedAt": "2026-11-18T04:48:10.902471+00:00",
+          "sourceCommitSha": "03073ffee3",
+          "sourceContentHash": "sha256:c19298b3c56f6d92",
+          "sourceBodyHash": "sha256:e79d637210771601",
+          "translatedAt": "2026-12-19T05:00:47.063487+00:00",
           "translationLastCommit": "ce9b723a",
           "translationLastModified": "2026-11-18T12:49:52+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 63649,
+          "footnoteDefs": 25,
+          "bytes": 66696,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/science-park-development.md",
@@ -33317,10 +33317,10 @@
     },
     "Technology/護國神山.md": {
       "zh": {
-        "lastCommit": "03073ffe",
-        "lastModified": "2026-12-18T23:33:53+08:00",
-        "contentHash": "sha256:4230dc1917e8723c",
-        "bodyHash": "sha256:296c2b242c34438d"
+        "lastCommit": "240a0451",
+        "lastModified": "2026-12-19T11:10:46+08:00",
+        "contentHash": "sha256:460f35b4c965eef1",
+        "bodyHash": "sha256:3d0d834f4e181398"
       },
       "translations": {
         "en": {
@@ -40034,11 +40034,11 @@
           "sourceContentHash": "sha256:68ab6c709395c55e",
           "sourceBodyHash": "",
           "translatedAt": "2026-12-17T03:58:55+08:00",
-          "translationLastCommit": "2aee6793",
-          "translationLastModified": "2026-12-17T03:59:22+08:00",
+          "translationLastCommit": "1005b80c",
+          "translationLastModified": "2026-12-19T02:51:45+08:00",
           "inferred": false,
           "footnoteDefs": 16,
-          "bytes": 48135,
+          "bytes": 48145,
           "armorResidue": 0,
           "status": "stale",
           "reason": "zh-moved-forward",
@@ -68541,7 +68541,20 @@
           "status": "missing"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/why-taiwan-can-say-8964-and-winnie-the-pooh.md",
+          "translatedFrom": "Society/台灣為什麼能說8964與小熊維尼.md",
+          "sourceCommitSha": "7076ee9a2d",
+          "sourceContentHash": "sha256:1b6130dc0fff61d3",
+          "sourceBodyHash": "sha256:5bbb54a27942bb9d",
+          "translatedAt": "2026-12-19T11:53:28+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 95829,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -68550,7 +68563,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/why-taiwan-can-say-8964-and-winnie-the-pooh.md",
+          "translatedFrom": "Society/台灣為什麼能說8964與小熊維尼.md",
+          "sourceCommitSha": "7076ee9a2d",
+          "sourceContentHash": "sha256:1b6130dc0fff61d3",
+          "sourceBodyHash": "sha256:5bbb54a27942bb9d",
+          "translatedAt": "2026-12-19T11:53:37+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 20,
+          "bytes": 45898,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -103664,10 +103690,10 @@
     },
     "Nature/諸羅樹蛙.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:0e449be8b238f11f",
-        "bodyHash": "sha256:2698009a2983e1fa"
+        "lastCommit": "34ee93ad",
+        "lastModified": "2026-12-19T02:31:56+08:00",
+        "contentHash": "sha256:62c0d7b8855b9955",
+        "bodyHash": "sha256:9b61cb56fa5b5f3d"
       },
       "translations": {
         "en": {
@@ -105982,10 +106008,10 @@
     },
     "Politics/黨產.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:fe49d60cdf441fc7",
-        "bodyHash": "sha256:fbc458f3e3e634ed"
+        "lastCommit": "4567ec28",
+        "lastModified": "2026-12-19T03:21:19+08:00",
+        "contentHash": "sha256:5c4e4fd0d5e90221",
+        "bodyHash": "sha256:a4f7029188aa957d"
       },
       "translations": {
         "en": {
@@ -125303,8 +125329,8 @@
           "sourceContentHash": "sha256:b08d77d5c87852a1",
           "sourceBodyHash": "sha256:65e36904f67e17ed",
           "translatedAt": "2026-12-19T08:10:11+08:00",
-          "translationLastCommit": "51a66103",
-          "translationLastModified": "2026-12-18T11:04:54+08:00",
+          "translationLastCommit": "d165a74d",
+          "translationLastModified": "2026-12-19T12:38:51+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 11738,
@@ -133792,10 +133818,10 @@
     },
     "People/蔡阿信.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:14d2bb9c0683e671",
-        "bodyHash": "sha256:026dd823bbb1ff6a"
+        "lastCommit": "38ad47b2",
+        "lastModified": "2026-12-19T02:22:10+08:00",
+        "contentHash": "sha256:f43e5fced11fc29b",
+        "bodyHash": "sha256:7ca94a9eb024de7f"
       },
       "translations": {
         "en": {
@@ -138946,10 +138972,10 @@
     },
     "People/雷震.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:c1c0342e435ac5ec",
-        "bodyHash": "sha256:36be32e956cf418f"
+        "lastCommit": "47092e03",
+        "lastModified": "2026-12-19T02:18:20+08:00",
+        "contentHash": "sha256:a58d6d4797df96ee",
+        "bodyHash": "sha256:0fda87e2f0009c33"
       },
       "translations": {
         "en": {
@@ -143384,10 +143410,10 @@
     },
     "People/李春生.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:8564d12270682f50",
-        "bodyHash": "sha256:731df29dbbd8870e"
+        "lastCommit": "a84c2376",
+        "lastModified": "2026-12-19T02:45:23+08:00",
+        "contentHash": "sha256:428e83d8e0634968",
+        "bodyHash": "sha256:47605a38a9116497"
       },
       "translations": {
         "en": {
@@ -143430,10 +143456,10 @@
     },
     "People/湯德章.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:74da503ce0b79d45",
-        "bodyHash": "sha256:53c0beee67fd2925"
+        "lastCommit": "bf7f509f",
+        "lastModified": "2026-12-19T02:26:33+08:00",
+        "contentHash": "sha256:30d72f9970087fba",
+        "bodyHash": "sha256:a1ead01cba296698"
       },
       "translations": {
         "en": {
@@ -143476,10 +143502,10 @@
     },
     "People/後藤新平.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:451ba3c5053ae9af",
-        "bodyHash": "sha256:d2bcb09839878109"
+        "lastCommit": "45d1945e",
+        "lastModified": "2026-12-19T02:47:06+08:00",
+        "contentHash": "sha256:63b00b09007d027d",
+        "bodyHash": "sha256:055a724bf73c5623"
       },
       "translations": {
         "en": {
@@ -145483,8 +145509,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-19T08:10:11+08:00",
-          "translationLastCommit": "9d8a966b",
-          "translationLastModified": "2026-12-13T21:32:36+08:00",
+          "translationLastCommit": "d165a74d",
+          "translationLastModified": "2026-12-19T12:38:51+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14373,
@@ -149758,10 +149784,10 @@
     },
     "People/黃信介.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:f6836b2448c1aff3",
-        "bodyHash": "sha256:8df7c6865ef76b6b"
+        "lastCommit": "7f03d1f5",
+        "lastModified": "2026-12-19T02:25:15+08:00",
+        "contentHash": "sha256:9d91e0747c30fe43",
+        "bodyHash": "sha256:e5093b77e243c6a2"
       },
       "translations": {
         "en": {
@@ -155273,11 +155299,11 @@
           "sourceContentHash": "sha256:f186f3081f703176",
           "sourceBodyHash": "sha256:169c56cb9e4f77d3",
           "translatedAt": "2026-11-27T01:06:31.526245+00:00",
-          "translationLastCommit": "85b02ead",
-          "translationLastModified": "2026-11-27T10:12:18+08:00",
+          "translationLastCommit": "7a430f38",
+          "translationLastModified": "2026-12-19T11:16:49+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 22929,
+          "bytes": 22919,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -157638,10 +157664,10 @@
     },
     "People/鍾浩東.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:76f1925efa7ff510",
-        "bodyHash": "sha256:72c23b45176e6367"
+        "lastCommit": "f5ef2cd4",
+        "lastModified": "2026-12-19T02:19:26+08:00",
+        "contentHash": "sha256:aa2509bed249c1ab",
+        "bodyHash": "sha256:17bdb5eb783fb3cd"
       },
       "translations": {
         "en": {
@@ -203713,10 +203739,10 @@
     },
     "History/二七部隊.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:79264be13cf49d2d",
-        "bodyHash": "sha256:6d8f44ec5d0f78e9"
+        "lastCommit": "e9085fdb",
+        "lastModified": "2026-12-19T02:18:23+08:00",
+        "contentHash": "sha256:e34c39cb15077f28",
+        "bodyHash": "sha256:ff989b65a678f18e"
       },
       "translations": {
         "en": {
@@ -209517,10 +209543,10 @@
     },
     "History/雲林大屠殺.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:2a94ebdc8323dfc2",
-        "bodyHash": "sha256:a1cabed6aaee157c"
+        "lastCommit": "e597fe30",
+        "lastModified": "2026-12-19T02:54:43+08:00",
+        "contentHash": "sha256:a92ca112430f4648",
+        "bodyHash": "sha256:59607f95f8deaba3"
       },
       "translations": {
         "en": {
@@ -213240,10 +213266,10 @@
     },
     "History/鹿窟事件.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:a4ab20ded66c7423",
-        "bodyHash": "sha256:87036fab51331de7"
+        "lastCommit": "3fab1078",
+        "lastModified": "2026-12-19T02:48:44+08:00",
+        "contentHash": "sha256:bbf1c52f8a7261c2",
+        "bodyHash": "sha256:fbe70438141845f8"
       },
       "translations": {
         "en": {
@@ -220739,10 +220765,10 @@
     },
     "History/澎湖七一三事件.md": {
       "zh": {
-        "lastCommit": "fa1934d9",
-        "lastModified": "2026-12-14T00:47:56+08:00",
-        "contentHash": "sha256:d198fdc408e1d873",
-        "bodyHash": "sha256:3924d41b87151be8"
+        "lastCommit": "cc8a1e32",
+        "lastModified": "2026-12-19T03:02:06+08:00",
+        "contentHash": "sha256:e78a209451410269",
+        "bodyHash": "sha256:5db5b849681ad37f"
       },
       "translations": {
         "en": {
@@ -242903,18 +242929,18 @@
         "ja": {
           "path": "ja/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-06-16T00:44:26+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-19T11:53:06+08:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 59038,
+          "footnoteDefs": 25,
+          "bytes": 50776,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Geography/shilin.md",
@@ -242999,18 +243025,18 @@
         "pt": {
           "path": "pt/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-07-30T03:55:56+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-19T11:53:25+08:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 54571,
+          "footnoteDefs": 25,
+          "bytes": 38605,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/shilin.md",
