@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T19:39:53+08:00",
-    "zhCommitHead": "f2ad7bf3b4",
+    "lastUpdated": "2026-12-19T20:57:03+08:00",
+    "zhCommitHead": "686a37d0f9",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,9 +20,9 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1289,
-        "stale": 9,
-        "metadata_stale": 13,
+        "fresh": 1291,
+        "stale": 8,
+        "metadata_stale": 12,
         "missing": 148,
         "orphan": 0
       },
@@ -44,25 +44,25 @@
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1288,
+        "fresh": 1289,
         "stale": 10,
-        "metadata_stale": 11,
+        "metadata_stale": 10,
         "missing": 150,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1290,
-        "stale": 9,
-        "metadata_stale": 13,
+        "fresh": 1292,
+        "stale": 8,
+        "metadata_stale": 12,
         "missing": 147,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1285,
+        "fresh": 1286,
         "stale": 18,
-        "metadata_stale": 8,
+        "metadata_stale": 7,
         "missing": 148,
         "orphan": 0
       },
@@ -76,9 +76,9 @@
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1293,
+        "fresh": 1295,
         "stale": 7,
-        "metadata_stale": 12,
+        "metadata_stale": 10,
         "missing": 147,
         "orphan": 0
       },
@@ -92,24 +92,24 @@
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1288,
-        "stale": 13,
-        "metadata_stale": 11,
+        "fresh": 1290,
+        "stale": 12,
+        "metadata_stale": 10,
         "missing": 147,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1288,
+        "fresh": 1289,
         "stale": 9,
-        "metadata_stale": 12,
+        "metadata_stale": 11,
         "missing": 150,
         "orphan": 0
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1220,
-        "stale": 31,
+        "fresh": 1222,
+        "stale": 29,
         "metadata_stale": 60,
         "missing": 148,
         "orphan": 0
@@ -35342,20 +35342,18 @@
         "ar": {
           "path": "ar/Technology/ai-hardware-supply-chain.md",
           "translatedFrom": "Technology/AI硬體供應鏈.md",
-          "sourceCommitSha": "be13f0452",
-          "sourceContentHash": "sha256:8e26b4c15a1d169a",
-          "sourceBodyHash": "sha256:fb0ee951dd4978bf",
-          "translatedAt": "2026-11-19T05:48:00.373287+00:00",
+          "sourceCommitSha": "03073ffee3",
+          "sourceContentHash": "sha256:eb085fd9d27da2df",
+          "sourceBodyHash": "sha256:52ff0e707902e640",
+          "translatedAt": "2026-12-19T11:51:07.450703+00:00",
           "translationLastCommit": "d6ed3fdb",
           "translationLastModified": "2026-11-19T14:07:56+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 45925,
+          "bytes": 46019,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/ai-hardware-supply-chain.md",
@@ -36184,18 +36182,18 @@
         "de": {
           "path": "de/Technology/ai-development-in-taiwan.md",
           "translatedFrom": "Technology/AI發展.md",
-          "sourceCommitSha": "02a02dd2a7",
-          "sourceContentHash": "sha256:a7c10594c7b6fcd2",
-          "sourceBodyHash": "sha256:9bf66f1bef15c614",
-          "translatedAt": "2026-12-16T18:16:06.234245+00:00",
+          "sourceCommitSha": "d5f49a444c",
+          "sourceContentHash": "sha256:1c20959a1fe94ad1",
+          "sourceBodyHash": "sha256:de03570f15136828",
+          "translatedAt": "2026-12-19T18:11:07+08:00",
           "translationLastCommit": "32f397c1",
           "translationLastModified": "2026-12-17T03:39:20+08:00",
           "inferred": false,
-          "footnoteDefs": 12,
-          "bytes": 23994,
+          "footnoteDefs": 13,
+          "bytes": 24667,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (13→12)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -38488,20 +38486,18 @@
         "es": {
           "path": "es/Technology/ai-generated-video.md",
           "translatedFrom": "Technology/ai-generated-video.md",
-          "sourceCommitSha": "6aa6fea775",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:810268e5ecdb794a",
           "sourceBodyHash": "sha256:eb82b0332d1f4033",
-          "translatedAt": "2026-12-13T05:30:37+08:00",
+          "translatedAt": "2026-12-19T12:17:03.457837+00:00",
           "translationLastCommit": "242ad5d4",
           "translationLastModified": "2026-12-17T08:57:03+08:00",
           "inferred": false,
           "footnoteDefs": 22,
-          "bytes": 20041,
+          "bytes": 20223,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/ai-generated-video.md",
@@ -38554,20 +38550,18 @@
         "pt": {
           "path": "pt/Technology/ai-generated-video.md",
           "translatedFrom": "Technology/ai-generated-video.md",
-          "sourceCommitSha": "6aa6fea775",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:810268e5ecdb794a",
           "sourceBodyHash": "sha256:eb82b0332d1f4033",
-          "translatedAt": "2026-12-16T02:46:08+08:00",
+          "translatedAt": "2026-12-19T12:48:09.047005+00:00",
           "translationLastCommit": "12857ce6",
           "translationLastModified": "2026-12-16T14:21:44+08:00",
           "inferred": false,
           "footnoteDefs": 22,
-          "bytes": 18899,
+          "bytes": 19207,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/ai-generated-video.md",
@@ -38588,20 +38582,18 @@
         "ar": {
           "path": "ar/Technology/ai-generated-video.md",
           "translatedFrom": "Technology/ai-generated-video.md",
-          "sourceCommitSha": "6aa6fea775",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:810268e5ecdb794a",
           "sourceBodyHash": "sha256:eb82b0332d1f4033",
-          "translatedAt": "2026-12-15T04:54:30.894299+00:00",
+          "translatedAt": "2026-12-19T12:40:42.302812+00:00",
           "translationLastCommit": "90b692a7",
           "translationLastModified": "2026-12-15T14:16:13+08:00",
           "inferred": false,
           "footnoteDefs": 22,
-          "bytes": 27812,
+          "bytes": 28073,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/ai-generated-video.md",
@@ -68059,20 +68051,18 @@
         "en": {
           "path": "en/Society/tiktok-in-taiwan.md",
           "translatedFrom": "Society/TikTok.md",
-          "sourceCommitSha": "66d82982de",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:dfdfbf0a5674de0a",
           "sourceBodyHash": "sha256:6054d2cc1d83cb36",
-          "translatedAt": "2026-12-17T03:14:57.564176+00:00",
+          "translatedAt": "2026-12-19T12:16:08.980750+00:00",
           "translationLastCommit": "d71a7fed",
           "translationLastModified": "2026-12-17T11:33:12+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 17013,
+          "bytes": 17038,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/tiktok-in-taiwan.md",
@@ -147393,38 +147383,34 @@
         "fr": {
           "path": "fr/People/howhow.md",
           "translatedFrom": "People/Howhow.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:25c8ad9313478f48",
           "sourceBodyHash": "sha256:d75a906a8210150b",
-          "translatedAt": "2026-09-18T13:17:12.106657+00:00",
+          "translatedAt": "2026-12-19T11:40:53.821679+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 44109,
+          "bytes": 44126,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/howhow.md",
           "translatedFrom": "People/Howhow.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:25c8ad9313478f48",
           "sourceBodyHash": "sha256:d75a906a8210150b",
-          "translatedAt": "2026-09-22T07:55:48.733350+00:00",
+          "translatedAt": "2026-12-19T11:41:09.152785+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 44045,
+          "bytes": 44398,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/howhow.md",
@@ -147445,20 +147431,18 @@
         "pt": {
           "path": "pt/People/howhow.md",
           "translatedFrom": "People/Howhow.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:25c8ad9313478f48",
           "sourceBodyHash": "sha256:d75a906a8210150b",
-          "translatedAt": "2026-09-22T04:57:37.105707+00:00",
+          "translatedAt": "2026-12-19T12:39:47.743073+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 33406,
+          "bytes": 33534,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/howhow.md",
@@ -147495,20 +147479,18 @@
         "ru": {
           "path": "ru/People/howhow.md",
           "translatedFrom": "People/Howhow.md",
-          "sourceCommitSha": "be13f045",
+          "sourceCommitSha": "eefa7d218d",
           "sourceContentHash": "sha256:25c8ad9313478f48",
           "sourceBodyHash": "sha256:d75a906a8210150b",
-          "translatedAt": "2026-09-09T15:33:03+08:00",
+          "translatedAt": "2026-12-19T12:41:01.788229+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 60413,
+          "bytes": 60713,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/howhow.md",
@@ -160645,18 +160627,18 @@
         "en": {
           "path": "en/People/ray-youtuber.md",
           "translatedFrom": "People/Ray.md",
-          "sourceCommitSha": "03b3aaae8",
-          "sourceContentHash": "sha256:7bb33d5e90715777",
-          "sourceBodyHash": "sha256:bfea2eb77a7d1c05",
-          "translatedAt": "2026-08-04T14:32:57+08:00",
+          "sourceCommitSha": "eefa7d218d",
+          "sourceContentHash": "sha256:43af240dcd6499a6",
+          "sourceBodyHash": "sha256:8534564c871aadef",
+          "translatedAt": "2026-12-19T18:10:40+08:00",
           "translationLastCommit": "5fce2646",
           "translationLastModified": "2026-11-17T10:17:48+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 6778,
+          "bytes": 6756,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "sha-lost-hash-mismatch"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/ray-youtuber.md",
@@ -160709,18 +160691,18 @@
         "fr": {
           "path": "fr/People/ray-youtuber.md",
           "translatedFrom": "People/Ray.md",
-          "sourceCommitSha": "03b3aaae8",
-          "sourceContentHash": "sha256:7bb33d5e90715777",
-          "sourceBodyHash": "sha256:bfea2eb77a7d1c05",
-          "translatedAt": "2026-08-04T14:32:57+08:00",
+          "sourceCommitSha": "eefa7d218d",
+          "sourceContentHash": "sha256:43af240dcd6499a6",
+          "sourceBodyHash": "sha256:8534564c871aadef",
+          "translatedAt": "2026-12-19T18:10:49+08:00",
           "translationLastCommit": "e5078c7a",
           "translationLastModified": "2026-08-04T15:23:59+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 7476,
+          "bytes": 7968,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "sha-lost-hash-mismatch"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/People/ray-youtuber.md",
@@ -160809,8 +160791,8 @@
           "sourceContentHash": "sha256:43af240dcd6499a6",
           "sourceBodyHash": "sha256:8534564c871aadef",
           "translatedAt": "2026-12-19T10:09:02.610104+00:00",
-          "translationLastCommit": "79729a92",
-          "translationLastModified": "2026-08-04T21:00:05+08:00",
+          "translationLastCommit": "686a37d0",
+          "translationLastModified": "2026-12-19T19:39:53+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 11502,
@@ -243135,18 +243117,18 @@
         "de": {
           "path": "de/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-09-21T00:58:38+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-19T18:11:07+08:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 49749,
+          "footnoteDefs": 25,
+          "bytes": 55437,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
