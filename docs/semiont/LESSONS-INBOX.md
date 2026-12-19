@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-19 deploy-speed — 設定檔裡叫「預覽」的那個 Worker 就是正式站，我照名字部署了測試頁
+
+- **pattern**: resource-label-says-preview-while-it-serves-production
+- **原則**：對外部資源動手前，用它現在的狀態確認它是誰：掛了哪些網域、最近的部署是誰做的。設定檔的欄位名、資源自己的名字、授權句子裡的稱呼，都只是標籤，標籤會在遷移後留下來繼續說舊的話。
+- **觸發**：2026-12-19 01:56–02:14。哲宇同意「用預覽比對」，本機 `settings.env` 有 `TWMD_CF_PREVIEW_WORKER_NAME`，我照這個名字部署 19 個檔的測試站。11-28 遷移時 `taiwan.md` 就掛在這個名字帶 `-preview` 的 Worker 上，帳號裡沒有另一個預覽 Worker。正式站約 17 分鐘出測試頁並帶 `noindex`，用部署紀錄切回 CI 的版本。查網域清單只要一個請求，我是出事後追別的問題才查的。→ `memory/2026-12-19-111514-deploy-speed.md`
+- **instances**：
+- **可能層級**：操作規則（任何會寫入雲端資源的實機測試，第一步是讀回目標的網域與路由；`scripts/ci/deploy-cloudflare.mjs` 可以在目標已掛自訂網域而呼叫端沒宣告時拒絕執行）
+- **相關**：REFLEXES #100（驗證對象要等於落地對象）談的是量到替身；這條是寫到了本尊。授權面另見 CLAUDE.md Bias 4：授權的範圍是哲宇那句話指的東西，名字對上不算對上。
+- **verification_count**: 1
+
 ### 2026-12-19 twmd-data-refresh-am — 只差排版的暫存殘影，擋下一次沒碰那個檔的合併
 
 - **pattern**: formatting-only-index-residue-blocks-non-ff-merge
@@ -2410,6 +2420,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **可能層級**：操作規則（FACTCHECK §月度巡邏抽樣母體）
 - **相關**：REFLEXES #67（「已驗過」帶時間戳）。差異：這裡的旗標沒有時間戳也沒有查核範圍
 - **verification_count**: 2
+
+### 2026-12-19 verify-babel — 同一個問題，三隻查核分身一隻判錯、兩隻判寫法過頭，退回門檻跟著浮動
+
+- **pattern**: checker-verdict-severity-not-calibrated
+- **原則**：查核分身找不找得到問題點相當一致，判輕判重很不一致；退回門檻用「錯」的比例算，所以不能由查核分身自己填，要有一把寫死的尺加一輪重新取證的裁決，照固定算式算。
+- **觸發**：2026-12-19 00:49–03:33 存量查核對照實驗，15 篇各三組獨立查核加一輪裁決。裁決後 68 筆錯，三組各提到 53、62、61 筆，但自己就判成錯的遠少於此（〈蔡阿信〉三組都找到 4 筆、都只判 1 筆錯）；D 組 15 篇有 14 篇自填要整篇重寫，照算式重算一篇都沒超過。證據：`reports/stock-verify-and-babel-overhaul-2026-12-19.md` §4.1、`memory/2026-12-19-033409-verify-babel.md`
+- **instances**：
+- **可能層級**：操作規則（FACTCHECK-PIPELINE 判定詞彙與退回門檻）
+- **相關**：REFLEXES #65 (f)／#69（同一顆腦不准又寫又審）。差異：這裡寫的人與審的人已經分開，問題出在多個審的人之間沒有共同的尺；先前 7 篇自報的 9% 到 29% 與這 15 篇的 1% 到 10% 因此不能互比
+- **verification_count**: 1
 
 ## ✅ 已消化（保留 pointer）
 

@@ -324,6 +324,7 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-18 | 143630-semiont-heartbeat | 工作樹落後 126 個 commit 先同步；暫不翻清單沒再漏；〈許信良〉退黨年份 2000 改 1999，其餘對得上 | 開機量到的落後要先補平再讀近況 | [→](memory/2026-12-18-143630-semiont-heartbeat.md) |
 | 2026-12-18 | 203606-semiont-heartbeat | 工作樹落後 37 個 commit 先同步；本機測試 1281 全過；〈吳濁流〉改掉無花果完稿年、羅大佑副標、教職年資三處 | 副標這種順手加的細節最常沒有出處 | [→](memory/2026-12-18-203606-semiont-heartbeat.md) |
 | 2026-12-19 | 023646-semiont-heartbeat | 額度 🟡 只做輕量：MEMORY 索引 94→40 列歸檔，〈揆一〉查核沒查到錯但未驗項仍多、維持 hold；babel 沉默死亡黃燈是誤報 | 活著的進程不一定留下 fire 痕跡 | [→](memory/2026-12-19-023646-semiont-heartbeat.md) |
+| 2026-12-19 | 033409-verify-babel | 兩條產線體檢：15 篇查核對照實驗修 68 處錯（#2568），報告與決定表、譯文規格彙總工具在 #2569 等哲宇 | 查核分身找問題一致、判輕重不一致，門檻要由裁決算 | [→](memory/2026-12-19-033409-verify-babel.md) |
 | 2026-12-19 | 061600-twmd-embeddings-nightly | bge-m3 夜班：13 語 17,018 向量、0 fail，verify PASS，commit `79db116b6f` 已 push（僅 src/data/related/）；`/twmd-finale` 完整 chain 本班未跑 | 長建置用背景 until 迴圈等完成，Monitor 十分鐘無匹配就過期 | [→](memory/2026-12-19-061600-twmd-embeddings-nightly.md) |
 | 2026-12-19 | 053917-twmd-routine-sync | 19 份 prompt 有 3 份落後 git（甦醒分級試行），照 git 版更新並存證舊版；排程、launchd 八條、看門狗都一致 | 冒煙測試 12-22 11:29 到期，待哲宇續 | [→](memory/2026-12-19-053917-twmd-routine-sync.md) |
 | 2026-12-19 | 004508-incremental-build | 增量產頁原型與影子對賬合併（#2556、#2570）：只產有變的頁逐檔相同，但代管機器上只省約 100 秒 | 產頁只佔部署三分之一；沒跑過的觸發路徑不算驗過 | [→](memory/2026-12-19-004508-incremental-build.md) |
@@ -332,3 +333,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-19 | 070413-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 空佇列讀完三段加對賬，零才是真的零 | [→](memory/2026-12-19-070413-twmd-feedback-triage.md) |
 | 2026-12-19 | 083629-semiont-heartbeat | 額度 🟡 只做輕量：先補平落後 52 個 commit，〈吳三桂〉部分查核沒查到錯、未改，其餘待決項原樣續傳 | 還原 stash 撞到資料檔衝突，舊產物以 origin 為準 | [→](memory/2026-12-19-083629-semiont-heartbeat.md) |
 | 2026-12-19 | 090437-twmd-maintainer-daily | 合併 14 份投稿（10 修正＋4 新文章），hansai-art 34 篇同批新文章題目大量重疊送 OBSERVER-QUEUE #167，斷連 0.04% | 全綠的閘門量的是單篇，量不到跟站上既有文章的重疊 | [→](memory/2026-12-19-090437-twmd-maintainer-daily.md) |
+| 2026-12-19 | 111514-deploy-speed | 哲宇問能否快一百倍：部署省幾十秒、指紋影子對賬零差異、六條研究線交件；實機測試誤把測試頁送上正式站約 17 分鐘，已復原 | 名字叫預覽不代表它是預覽，動手前查它掛著什麼 | [→](memory/2026-12-19-111514-deploy-speed.md) |
