@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T14:20:01+08:00",
-    "zhCommitHead": "7f84b20d3e",
+    "lastUpdated": "2026-12-19T14:28:03+08:00",
+    "zhCommitHead": "df674f9565",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1278,
-        "stale": 17,
+        "fresh": 1279,
+        "stale": 16,
         "metadata_stale": 15,
         "missing": 149,
         "orphan": 0
@@ -36,16 +36,16 @@
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1276,
-        "stale": 15,
+        "fresh": 1277,
+        "stale": 14,
         "metadata_stale": 19,
         "missing": 149,
         "orphan": 0
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1278,
-        "stale": 17,
+        "fresh": 1279,
+        "stale": 16,
         "metadata_stale": 13,
         "missing": 151,
         "orphan": 0
@@ -29888,18 +29888,18 @@
         "en": {
           "path": "en/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:3a5079e89062b618",
-          "sourceBodyHash": "sha256:ad278436f9c42b34",
-          "translatedAt": "2026-11-18T10:01:21.047182+00:00",
+          "sourceCommitSha": "03073ffee3",
+          "sourceContentHash": "sha256:c19298b3c56f6d92",
+          "sourceBodyHash": "sha256:e79d637210771601",
+          "translatedAt": "2026-12-19T11:53:03+08:00",
           "translationLastCommit": "4dc89185",
           "translationLastModified": "2026-11-18T19:03:06+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 44139,
+          "footnoteDefs": 25,
+          "bytes": 40080,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/science-park-development.md",
@@ -30004,8 +30004,8 @@
           "sourceContentHash": "sha256:c19298b3c56f6d92",
           "sourceBodyHash": "sha256:e79d637210771601",
           "translatedAt": "2026-12-19T11:53:25+08:00",
-          "translationLastCommit": "ab229510",
-          "translationLastModified": "2026-11-18T19:33:23+08:00",
+          "translationLastCommit": "df674f95",
+          "translationLastModified": "2026-12-19T14:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 42232,
@@ -243034,11 +243034,11 @@
           "sourceContentHash": "sha256:033b74f55e59325b",
           "sourceBodyHash": "sha256:eac7d00bff2d59a7",
           "translatedAt": "2026-12-19T11:53:25+08:00",
-          "translationLastCommit": "2639f9bd",
-          "translationLastModified": "2026-11-19T01:22:19+08:00",
+          "translationLastCommit": "df674f95",
+          "translationLastModified": "2026-12-19T14:20:01+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 38605,
+          "bytes": 38607,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -263880,34 +263880,34 @@
         "ko": {
           "path": "ko/Culture/taiwan-lantern-festival.md",
           "translatedFrom": "Culture/燈會.md",
-          "sourceCommitSha": "98d54f4a0",
-          "sourceContentHash": "sha256:767425123798426e",
-          "sourceBodyHash": "sha256:efd4dce4c6d7acb4",
-          "translatedAt": "2026-09-12T09:55:36+08:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:9ee3f6a4e6743c4b",
+          "sourceBodyHash": "sha256:2011fab7c2f0fd21",
+          "translatedAt": "2026-12-19T11:53:09+08:00",
           "translationLastCommit": "317a9094",
           "translationLastModified": "2026-10-31T09:39:52+09:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 29151,
+          "footnoteDefs": 11,
+          "bytes": 31300,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Culture/taiwan-lantern-festival.md",
           "translatedFrom": "Culture/燈會.md",
-          "sourceCommitSha": "98d54f4a0",
-          "sourceContentHash": "sha256:767425123798426e",
-          "sourceBodyHash": "sha256:efd4dce4c6d7acb4",
-          "translatedAt": "2026-09-11T01:53:10+08:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:9ee3f6a4e6743c4b",
+          "sourceBodyHash": "sha256:2011fab7c2f0fd21",
+          "translatedAt": "2026-12-19T11:53:12+08:00",
           "translationLastCommit": "db8c390c",
           "translationLastModified": "2026-09-22T00:50:12+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 33382,
+          "footnoteDefs": 11,
+          "bytes": 32322,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (11→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/taiwan-lantern-festival.md",
