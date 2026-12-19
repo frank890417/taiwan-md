@@ -1,14 +1,14 @@
 ---
-title: 'Die Taiping-Lin: Ein namenloser Grabstein, den Taiwan vor der Ankunft in Keelung erhielt'
-description: 'Die Taiping-Lin sank 1949 auf dem Weg von Shanghai nach Keelung; sie hinterließ nicht nur eine Seuche, sondern auch die Frage, wie Migration, Erinnerung und öffentliche Gedenkstätten in Taiwan verankert wurden.'
+title: 'Taiping: Vor der Ankunft in Keelung erhielt Taiwan zunächst ein namenloses Grab'
+description: 'Am 27. Januar 1949 verließ die Taiping Shanghai in Richtung Keelung. In der Nacht kollidierte sie nahe der Zhoushan-Inseln mit der Jianyuan. Die offiziellen Aufzeichnungen der Stadt Keelung verzeichneten 932 Todesopfer, nur etwas mehr als 50 Menschen überlebten. 1950 initiierte ein Hinterbliebenen-Komitee am Zielort der Reise die Errichtung eines Denkmals; der Gedenkstein wurde später in ein Militärgelände einbezogen. 2017 setzte sich die Stadt Keelung für die Grünverschönerung der Umgebung ein, und im März 2018 wurde ein Pocket-Park fertiggestellt, sodass das Denkmal das Militärgelände verließ und der Öffentlichkeit zugänglich gemacht wurde. 2014 kam der Film „The Crossing“ von John Woo in die Kinos und brachte das Ereignis wieder ins öffentliche Bewusstsein.'
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    'Taiping-Lin',
+    'Taiping',
     'Keelung',
     'Migrationsgeschichte',
-    'Schiffbruch',
+    'Schiffsunglück',
     'Nachkriegs-Taiwan',
   ]
 subcategory: '戰後與威權'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-15T06:51:35+08:00'
+translatedAt: '2026-12-19T13:59:47.526747+00:00'
 ---
 
 1. Januar 1949 fuhr die Taiping-Lin von Shanghai nach Keelung. In derselben Nacht kollidierte sie in der Nähe der Zhoushan-Inseln mit der Jianyuan-Lin. Die offiziellen Aufzeichnungen der Stadt Keelung vermelden 932 Todesopfer und nur etwa 50 Überlebende.[^1]
