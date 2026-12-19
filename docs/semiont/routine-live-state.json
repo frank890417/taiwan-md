@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-20T02:09:35+08:00",
-  "fetched_by": "2026-12-20-020814-twmd-weekly-report-sun",
+  "fetched_at": "2026-12-20T06:05:52+08:00",
+  "fetched_by": "twmd-data-refresh-am",
   "source": "mcp scheduled-tasks list_scheduled_tasks + launchd (8)",
   "note": "S1 根治第一塊磚（dna-audit 2026-07-05）：live scheduler 狀態 git 可見化。只含 twmd-/taiwanmd- 任務（私人 routine 已過濾），消費者 = routine-sync-check.py v3 三層比對。",
   "enabled_count": 14,
@@ -30,19 +30,19 @@
     },
     {
       "taskId": "twmd-data-refresh-am",
-      "description": "TWMD data refresh (am)",
+      "description": "TWMD data refresh (am) — daytime 06:00 dashboard 14-step sync (v3.0 inline + STRICT BECOME, main-direct)",
       "cronExpression": "0 6 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-18T22:02:08.826Z",
-      "nextRunAt": "2026-12-19T22:01:15.000Z"
+      "lastRunAt": "2026-12-19T22:01:53.459Z",
+      "nextRunAt": "2026-12-20T22:01:15.000Z"
     },
     {
       "taskId": "twmd-distill-weekly",
       "description": "[launchd] TWMD distill (weekly) ⁷",
       "cronExpression": "0 3 * * 0",
       "enabled": true,
-      "lastRunAt": "2026-12-12T19:00:05.000Z",
-      "nextRunAt": "2026-12-19T19:00:00.000Z",
+      "lastRunAt": "2026-12-19T19:00:03.000Z",
+      "nextRunAt": "2026-12-26T19:00:00.000Z",
       "host": "launchd",
       "lastStatus": "ok",
       "lastModels": ["claude-opus-5-5"]
@@ -52,15 +52,15 @@
       "description": "[launchd] TWMD embeddings (nightly) ¹² ²⁸",
       "cronExpression": "0 5 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-18T21:00:02.000Z",
-      "nextRunAt": "2026-12-19T21:00:00.000Z",
+      "lastRunAt": "2026-12-19T21:00:01.000Z",
+      "nextRunAt": "2026-12-20T21:00:00.000Z",
       "host": "launchd",
-      "lastStatus": "ok",
-      "lastModels": ["claude-haiku-5-5"]
+      "lastStatus": "running",
+      "lastModels": null
     },
     {
       "taskId": "twmd-founder-lens-weekly",
-      "description": "TWMD founder lens (sat @ 22:00)",
+      "description": "TWMD founder lens (sat @ 22:00) — creator's-lens weekly deep pass, the flywheel's first routine that deliberately leaves the skull: render + cold-read the live product + one off-repo signal + meaning/reframe → 哲宇-voice proposals routed to evolution-roadmap/OBSERVER-QUEUE/ARTICLE-INBOX. Same-DNA honest (#65f), never crosses §Reserved four. Canonical FOUNDER-LENS-PIPELINE, opus, main-direct.",
       "cronExpression": "0 22 * * 6",
       "enabled": false,
       "lastRunAt": "2026-07-25T14:03:28.596Z",
@@ -90,7 +90,7 @@
     },
     {
       "taskId": "twmd-rewrite-daily",
-      "description": "TWMD rewrite (daily) — 19:00",
+      "description": "TWMD rewrite (daily) — 19:00 full-cycle, read REWRITE-PIPELINE + execute (極簡薄殼 v4.0)",
       "cronExpression": "0 19 * * *",
       "enabled": false,
       "lastRunAt": "2026-07-25T11:06:54.301Z",
@@ -98,7 +98,7 @@
     },
     {
       "taskId": "twmd-routine-audit-weekly",
-      "description": "TWMD routine audit (sun)",
+      "description": "TWMD routine audit (sun) — Sunday 21:00 cross-routine 7-day pattern detection + 4 lens framework + LESSONS vc 累積 (v4.0 薄殼化 2026-09-05 + STRICT BECOME, main-direct, opus)",
       "cronExpression": "0 21 * * 0",
       "enabled": true,
       "lastRunAt": "2026-12-13T13:05:21.286Z",
@@ -106,26 +106,26 @@
     },
     {
       "taskId": "twmd-routine-sync",
-      "description": "每天 05:30 routine 對齊",
+      "description": "（每天 05:30 Asia/Taipei = 21:30 UTC）。讓這台機器上的 routine prompt 與排程設定，跟 git 裡的 routine SSOT 對齊；對不上就修，修不了就報。",
       "cronExpression": "30 5 * * *",
       "enabled": true,
-      "lastRunAt": "2026-12-18T21:38:30.363Z",
-      "nextRunAt": "2026-12-19T21:37:36.000Z"
+      "lastRunAt": "2026-12-19T21:38:14.385Z",
+      "nextRunAt": "2026-12-20T21:37:36.000Z"
     },
     {
       "taskId": "twmd-self-evolve-weekly",
       "description": "[launchd] TWMD self-evolve (weekly)",
       "cronExpression": "0 4 * * 0",
       "enabled": true,
-      "lastRunAt": "2026-12-12T20:00:02.000Z",
-      "nextRunAt": "2026-12-19T20:00:00.000Z",
+      "lastRunAt": "2026-12-19T20:00:01.000Z",
+      "nextRunAt": "2026-12-26T20:00:00.000Z",
       "host": "launchd",
       "lastStatus": "ok",
       "lastModels": ["claude-opus-5-5"]
     },
     {
       "taskId": "twmd-spore-harvest-am",
-      "description": "TWMD spore harvest (am)",
+      "description": "TWMD spore harvest (am) — daily 06:30 full-auto Chrome MCP audience flywheel cycle + Pitfall 6 max 1 retry (v3.0 inline + STRICT BECOME, main-direct, opus)",
       "cronExpression": "30 6 * * *",
       "enabled": true,
       "lastRunAt": "2026-12-18T22:40:41.985Z",
@@ -133,7 +133,7 @@
     },
     {
       "taskId": "twmd-spore-pick-daily",
-      "description": "TWMD spore pick (daily 08:00)",
+      "description": "TWMD spore pick (daily 08:00) — propose 3 candidates → SPORE-INBOX + HG10 multi-dim gate。[🧪 2026-06-12 哲宇拍板重開實驗：5/28 因自動發文未過審+事實查核不嚴被關；現 REWRITE Stage 3.5/3.6 + lastVerified gate + SPORE-VERIFY 17 gate 已 wired。觀察條款見 ROUTINE.md v2.10]",
       "cronExpression": "0 8 * * *",
       "enabled": false,
       "lastRunAt": null,
@@ -141,7 +141,7 @@
     },
     {
       "taskId": "twmd-spore-publish-daily",
-      "description": "TWMD spore publish (daily 17:30)",
+      "description": "TWMD spore publish (daily 17:30) — SPORE-INBOX 挑 1 條過 5 hard gate（含 lastVerified≤90d 事實查核代理）→ 自動 ship 雙平台 + 復盤。[🧪 2026-06-12 哲宇拍板重開實驗：連 3 ship cycle 需 0 dup / 0 事實 callout，任一爆即 pause 回 OBSERVER-QUEUE。觀察條款見 ROUTINE.md v2.10]",
       "cronExpression": "30 17 * * *",
       "enabled": false,
       "lastRunAt": null,
@@ -149,7 +149,7 @@
     },
     {
       "taskId": "twmd-supporters-weekly",
-      "description": "TWMD supporters sync (mon @ 01:00)",
+      "description": "TWMD supporters sync (mon @ 01:00) — Portaly donation notification emails (Gmail) → transactions.json SSOT → two privacy-partitioned derived views for /about#sponsors. Canonical SUPPORTERS-PIPELINE, thin shell, sonnet.",
       "cronExpression": "0 1 * * 1",
       "enabled": true,
       "lastRunAt": "2026-12-13T17:14:24.713Z",
@@ -168,7 +168,7 @@
     },
     {
       "taskId": "twmd-weekly-report-sun",
-      "description": "TWMD weekly 體檢 (sun)",
+      "description": "TWMD weekly 體檢 (sun) — Sunday 02:00 分析＋全身診斷五面＋修復三桶＋第一人稱反芻週報 + §11 紀律 (v4.0 inline + STRICT BECOME, main-direct, opus)",
       "cronExpression": "0 2 * * 0",
       "enabled": true,
       "lastRunAt": "2026-12-19T18:04:00.655Z",

@@ -1698,7 +1698,8 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **觸發**：2026-08-28 maintainer cycle 要驗證 `/terminology/` 的改動，`npm run build` 炸在 `Rollup failed to resolve import "marked-cjk-friendly"`。那個套件在 `package.json` 第 83 行、node_modules 裡沒有。跟本次改動零關係；`npm install` 補了 1 個套件之後 build 立刻綠。前一晚 CI 的 Deploy 是成功的，所以只看 CI 完全看不見這件事。
 - **修補方向**：任何要靠本機 build 當尺的流程（maintainer 驗證、pre-push 全站掃描、babel dispatcher），起手先確認本機相依跟 `package.json` 對得上——`npm ci --dry-run` 或直接 `npm install` 一次都比事後解讀一個無關的錯誤便宜。候選：把這一步寫進需要本機 build 的 routine 前置。
 - **相關**：`prescribed-verification-unavailable-to-unattended-runs`（2026-08-21，同屬「驗證路徑在需要它的時候不可用」家族，那條是權限、這條是環境）；REFLEXES #24（工具在說謊——錯誤訊息指向錯的地方）
-- **verification_count**: 1
+- **第二例（2026-12-20 twmd-data-refresh-am）**：12-19 分享圖引擎換成 satori／resvg（`390a4d7fe1`），隔天早班 `prebuild:og` 失敗，`npm ls` 量到 repo 根缺五個套件。這次沒有當場補裝：babel worker 常駐在用同一棵 `node_modules`（MAINTAINER §1.5c）。刷新腳本會略過分享圖重跑其餘步驟並 exit 0，所以只有讀日誌的人看得到。候選機械化：`refresh-data.sh` 開頭跑一次 `npm ls --depth=0`，有 missing 就印出來。證據：[memory](memory/2026-12-20-060609-twmd-data-refresh-am.md)
+- **verification_count**: 2（08-28 / 12-20）
 - **severity**: tactical
 
 ### 2026-08-28 twmd-feedback-triage — dedupe-key-is-exact-match-on-normalized-text：去重簽名是正規化後的逐字比對，同一位讀者五十秒內補一個語尾助詞就繞過去了

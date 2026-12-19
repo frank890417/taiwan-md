@@ -3,16 +3,16 @@
     "About": 108,
     "Art": 636,
     "Culture": 1617,
-    "Economy": 1154,
+    "Economy": 1155,
     "Food": 1104,
     "Geography": 1103,
-    "History": 1605,
+    "History": 1608,
     "Lifestyle": 733,
     "Music": 458,
     "Nature": 506,
-    "People": 3884,
-    "Politics": 362,
-    "Society": 1657,
+    "People": 3892,
+    "Politics": 364,
+    "Society": 1670,
     "Technology": 901,
     "resources": 24
   },
@@ -983,12 +983,12 @@
     },
     {
       "date": "2026-12-18",
-      "count": 106
+      "count": 107
     },
     {
       "date": "2026-12-19",
-      "count": 1
+      "count": 24
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

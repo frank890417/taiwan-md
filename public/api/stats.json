@@ -1,16 +1,16 @@
 {
-  "totalArticles": 17162,
+  "totalArticles": 17190,
   "totalCategories": 15,
   "estimatedContributors": 87,
-  "totalTags": 9362,
+  "totalTags": 9366,
   "categories": [
     {
       "name": "people",
-      "count": 4202
+      "count": 4210
     },
     {
       "name": "society",
-      "count": 1795
+      "count": 1809
     },
     {
       "name": "culture",
@@ -18,11 +18,11 @@
     },
     {
       "name": "history",
-      "count": 1735
+      "count": 1738
     },
     {
       "name": "economy",
-      "count": 1250
+      "count": 1251
     },
     {
       "name": "food",
@@ -54,7 +54,7 @@
     },
     {
       "name": "politics",
-      "count": 392
+      "count": 394
     },
     {
       "name": "about",
@@ -100,7 +100,7 @@
     },
     {
       "name": "AI",
-      "count": 28
+      "count": 27
     },
     {
       "name": "文化",
@@ -116,7 +116,7 @@
     },
     {
       "name": "教育",
-      "count": 24
+      "count": 25
     },
     {
       "name": "飲食文化",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1308,
-    "hi": 1310,
-    "ko": 1309,
-    "en": 1310,
-    "pt": 1311,
-    "ja": 1307,
-    "vi": 1306,
-    "de": 1310,
-    "fr": 1310,
-    "ru": 1307,
-    "zh-TW": 1455,
-    "id": 1308,
-    "ar": 1311
+    "es": 1309,
+    "hi": 1311,
+    "ko": 1311,
+    "en": 1311,
+    "pt": 1312,
+    "ja": 1311,
+    "vi": 1311,
+    "de": 1311,
+    "fr": 1312,
+    "ru": 1309,
+    "zh-TW": 1459,
+    "id": 1311,
+    "ar": 1312
   },
-  "lastUpdated": "2026-12-18T22:07:03.982Z",
+  "lastUpdated": "2026-12-19T22:04:39.059Z",
   "stars": 1306,
   "forks": 201,
-  "zhPages": 1453,
+  "zhPages": 1457,
   "languagePages": {
-    "zh-TW": 1453,
-    "en": 1310,
-    "ja": 1307,
-    "ko": 1309,
-    "es": 1308,
-    "fr": 1310,
-    "vi": 1306,
-    "id": 1308,
-    "pt": 1311,
-    "hi": 1310,
-    "ar": 1311,
-    "ru": 1307,
-    "de": 1310
+    "zh-TW": 1457,
+    "en": 1311,
+    "ja": 1311,
+    "ko": 1311,
+    "es": 1309,
+    "fr": 1312,
+    "vi": 1311,
+    "id": 1311,
+    "pt": 1312,
+    "hi": 1311,
+    "ar": 1312,
+    "ru": 1309,
+    "de": 1311
   },
-  "enPages": 1310,
-  "totalPages": 1453
+  "enPages": 1311,
+  "totalPages": 1457
 }

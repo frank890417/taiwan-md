@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T22:07:23.517Z",
+  "lastUpdated": "2026-12-19T22:04:56.404Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 202,
-        "articlesLast30Days": 452,
-        "totalArticles": 1453,
+        "articlesLast7Days": 230,
+        "articlesLast30Days": 476,
+        "totalArticles": 1457,
         "selfProducedLast7Days": 1,
         "selfProducedLast30Days": 1,
-        "contributedLast7Days": 201,
-        "newArticlesLast7Days": 234,
-        "newArticlesLast30Days": 257,
-        "contributedNewLast7Days": 233,
-        "updatedNotNewLast7Days": 0,
+        "contributedLast7Days": 229,
+        "newArticlesLast7Days": 219,
+        "newArticlesLast30Days": 261,
+        "contributedNewLast7Days": 218,
+        "updatedNotNewLast7Days": 11,
         "shadowScoreNewOnly": 90
       }
     },
@@ -34,17 +34,17 @@
       "version": "v2-2026-05-16",
       "metrics": {
         "humanReviewedCount": 196,
-        "totalArticles": 1453,
+        "totalArticles": 1457,
         "humanReviewedPercent": 13.5,
         "v2Status": "漂移 — 多維度退化中",
         "v2Components": {
           "review_coverage": 13.6,
           "plugin_pass_rate": 70.2,
-          "plugin_health": 97.6,
-          "citation_density": 95.8,
+          "plugin_health": 97.7,
+          "citation_density": 95.9,
           "tool_freshness": 60,
           "drift_velocity": 90,
-          "external_rulers": 8.5
+          "external_rulers": 9.4
         }
       }
     },
@@ -97,7 +97,7 @@
       "score": 70,
       "trend": "up",
       "metrics": {
-        "recentContributors": 17,
+        "recentContributors": 18,
         "recentSpores": 0,
         "topPerformerCount": 5,
         "topPerformerAvgViews": 239179,
@@ -127,19 +127,19 @@
       "trend": "stable",
       "metrics": {
         "languageCoverage": {
-          "zh-TW": 1453,
-          "en": 1308,
-          "ja": 1305,
-          "ko": 1307,
-          "es": 1306,
-          "fr": 1308,
-          "vi": 1304,
-          "id": 1306,
-          "pt": 1309,
-          "hi": 1308,
-          "ar": 1309,
-          "ru": 1305,
-          "de": 1308
+          "zh-TW": 1457,
+          "en": 1309,
+          "ja": 1309,
+          "ko": 1309,
+          "es": 1307,
+          "fr": 1310,
+          "vi": 1309,
+          "id": 1309,
+          "pt": 1310,
+          "hi": 1309,
+          "ar": 1310,
+          "ru": 1307,
+          "de": 1309
         },
         "translationPct": 88,
         "langHealthDetails": {
@@ -230,7 +230,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1308,
+              "count": 1309,
               "pct": 90
             },
             "score": 93
@@ -322,7 +322,7 @@
               "pct": 23
             },
             "articles": {
-              "count": 1305,
+              "count": 1309,
               "pct": 90
             },
             "score": 78
@@ -414,7 +414,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1307,
+              "count": 1309,
               "pct": 90
             },
             "score": 92
@@ -506,7 +506,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1306,
+              "count": 1307,
               "pct": 90
             },
             "score": 92
@@ -598,7 +598,7 @@
               "pct": 38
             },
             "articles": {
-              "count": 1308,
+              "count": 1310,
               "pct": 90
             },
             "score": 81
@@ -690,7 +690,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1304,
+              "count": 1309,
               "pct": 90
             },
             "score": 93
@@ -782,7 +782,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1306,
+              "count": 1309,
               "pct": 90
             },
             "score": 93
@@ -874,7 +874,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1309,
+              "count": 1310,
               "pct": 90
             },
             "score": 93
@@ -966,7 +966,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1308,
+              "count": 1309,
               "pct": 90
             },
             "score": 93
@@ -1058,7 +1058,7 @@
               "pct": 15
             },
             "articles": {
-              "count": 1309,
+              "count": 1310,
               "pct": 90
             },
             "score": 76
@@ -1150,7 +1150,7 @@
               "pct": 8
             },
             "articles": {
-              "count": 1305,
+              "count": 1307,
               "pct": 90
             },
             "score": 75
@@ -1242,7 +1242,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1308,
+              "count": 1309,
               "pct": 90
             },
             "score": 95
