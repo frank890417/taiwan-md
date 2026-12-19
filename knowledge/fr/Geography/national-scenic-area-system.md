@@ -1,176 +1,180 @@
 ---
-title: 'Système des zones paysagères nationales de Taïwan'
-description: "Le système des zones paysagères nationales, axé principalement sur le développement touristique, a débuté en 1984 par le cap Nord-Est. Aujourd'hui, il couvre environ 700 000 hectares répartis sur 13 zones terrestres et maritimes, dont 11 ont été créées entre 1995 et 2005. Contrairement aux parcs nationaux qui privilégient la conservation écologique, ces zones sont gérées par l'Administration du Tourisme du Ministère des Transports et de la Communication, avec pour mission première le tourisme : en 2023, Alishan a attiré 5,47 millions de visiteurs, générant environ NT$ 11,8 milliards de revenus touristiques ; à Qingjing, sur 134 maisons d'hôtes, seules 34 sont légales, et les eaux usées sont directement rejetées dans la rivière Zhuoshui. Concilier rentabilité et protection est le plus grand défi de gestion du tourisme taïwanais depuis 40 ans."
+title: 'Le système des zones paysagères nationales de Taïwan'
+description: "Un système axé sur le développement touristique, débuté en 1984 à l'extrémité nord-est, couvrant aujourd'hui 700 000 hectares répartis sur 13 sites."
 date: 2026-03-23
 category: 'Geography'
 tags:
   [
-    'Zones paysagères nationales',
-    'Politique touristique',
-    "Conservation de l'environnement",
-    'Tourisme durable',
-    'Planification territoriale',
+    'zones paysagères nationales',
+    'politique touristique',
+    "conservation de l'environnement",
+    'tourisme durable',
+    'aménagement du territoire',
   ]
 subcategory: '生態地理'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-10-08
+lastVerified: 2026-12-18
 lastHumanReview: false
 difficulty: 'intermediate'
 readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣國家風景區系統.md'
-sourceCommitSha: '480f878ed5'
-sourceContentHash: 'sha256:843b11dd2d549d80'
-sourceBodyHash: 'sha256:4e1aac3f956352d4'
-translatedAt: '2026-12-16T09:43:07.209352+00:00'
+sourceCommitSha: '43ce7023e3'
+sourceContentHash: 'sha256:4ad59e38dfeb8d3e'
+sourceBodyHash: 'sha256:9c1f66970e49f394'
+translatedAt: '2026-12-19T11:53:15+08:00'
 ---
 
-# Le système des parcs nationaux de Taïwan
+# Le système des zones paysagères nationales de Taïwan
 
-> **30 secondes d’aperçu :** Taïwan compte 13 « parcs nationaux », dont le premier a été créé en 1984 à la côte nord-est. Ils couvrent environ 700 000 hectares, terres émergées et maritimes confondues, et accueillent chaque année plusieurs dizaines de millions de visiteurs. Mais contrairement aux « parcs nationaux », la mission première de ces sites n’est pas la conservation, c’est le tourisme — une contradiction apparente qui représente le plus grand défi de gestion du tourisme à Taïwan depuis quarante ans.
+> **Aperçu en 30 secondes :** Taïwan compte 13 « zones paysagères nationales », créées à partir de 1984 dans le coin nord-est.
+> Elles couvrent un total d'environ 700 000 hectares terrestres et maritimes (somme approximative des surfaces des 13 zones selon l'Exécutif en 2025), accueillant chaque année des dizaines de millions de visiteurs. Cependant, contrairement aux « parcs nationaux »,
+> la mission première de ces zones est le tourisme et non la conservation — cette position apparemment contradictoire
+> constitue le plus grand défi de gestion des 40 dernières années du développement touristique à Taïwan.
 
-Qu’attendez-vous d’un lieu qui porte le mot « nation » ? Des normes de protection à l’échelle mondiale ? Un contrôle environnemental strict ?
+Que vous attendez-vous d'un lieu portant l'appellation « nationale » ? Des standards de protection de classe mondiale ? Un contrôle environnemental strict ?
 
-La réponse que vous donneront les parcs nationaux de Taïwan pourrait vous surprendre : **leur objectif premier n’est pas de protéger, c’est de gagner de l’argent.**
+La réponse que les zones paysagères nationales de Taïwan vous donneront pourrait vous surprendre : **leur but n'est pas de protéger, mais de générer des revenus.**
 
-En 1984, le premier parc national de Taïwan voit le jour sur la côte nord-est. C’était trois ans avant la levée de la censure, une période de forte croissance économique, et le gouvernement commence à réaliser que le tourisme pourrait devenir la prochaine industrie phare. Ainsi naît un système de parcs conçu autour de l’idée d’« exploitation touristique ».
+En 1984, la première zone paysagère nationale de Taïwan est née sur la côte nord-est. C'était trois ans avant la levée de la loi martiale ; l'économie était en plein essor et le gouvernement réalisait que le tourisme pourrait être la prochaine industrie d'or. Ainsi, un système de zones paysagères axé sur le « développement touristique » a vu le jour.
 
-Quarante ans plus tard, ces 13 parcs sont devenus un pilier essentiel du tourisme à Taïwan, mais ils doivent faire face à un défi sans précédent : comment concilier profit et préservation ?
+40 ans plus tard, ces 13 zones sont devenues des piliers essentiels du tourisme à Taïwan, mais elles font face à un défi sans précédent : comment trouver l'équilibre entre profit et protection ?
 
-## Un début paradoxal
+## Le début d'une contradiction
 
-La base juridique des parcs nationaux repose sur la « Loi sur le développement du tourisme » publiée en 1969, qui permet au ministère des Transports et des Communications de délimiter des « zones de paysage spécifiques ». La logique était simple : **Taïwan possède des paysages magnifiques, pourquoi ne pas les développer pour le tourisme ?**
+Le fondement juridique des zones paysagères nationales est la _Loi sur le développement du tourisme_ promulguée en 1969, qui permet au ministère des Transports de délimiter des « zones paysagères spécifiques ». À l'époque, la réflexion était directe : **Taïwan possède de magnifiques paysages, pourquoi ne pas les utiliser pour développer le tourisme ?**
 
-En juin 1984, le bureau de gestion de la zone côtière de la nord-est est créé, marquant le début de la construction systématique des parcs nationaux. Le choix de la nord-est n’était pas anodin : à seulement une heure de route de Taipei, cette région offre des formations côtières uniques, ainsi que des sites historiques tels que Jioufen et Jinbu, ce qui en faisait un terrain d’essai idéal pour le développement touristique.
+En juin 1984, le bureau de gestion de la zone paysagère spécifique de la côte nord-est est créé, marquant le début de la construction systématique des zones paysagères à Taïwan. Le choix du nord-est n'était pas fortuit : situé à seulement une heure de route de Taipei, ce site présente un relief d'érosion marine unique et se trouve à proximité des sites historiques de Jiufen et de Jinguashi, ce qui en faisait un terrain d'expérimentation idéal pour le tourisme.
 
-> **💡 Saviez-vous ?**
-> La principale différence entre les parcs nationaux et les parcs nationaux de Taïwan réside dans leurs objectifs de gestion : les parcs nationaux sont gérés par l’Agence nationale des parcs sous le ministère de l’Intérieur, avec pour mission principale la conservation écologique ; les parcs nationaux de Taïwan sont gérés par l’Office du tourisme du ministère des Transports et des Communications, avec pour mission principale le développement touristique.
-> Portant le même sceau de « nation », leurs normes de protection diffèrent considérablement.
+> **💡 Le saviez-vous ?**
+> La principale différence entre les zones paysagères nationales et les parcs nationaux réside dans leurs objectifs de gestion : les parcs nationaux sont gérés par l'Administration des parcs nationaux du ministère de l'Intérieur et privilégient la conservation écologique ; les zones paysagères nationales sont gérées par l'Administration du tourisme du ministère des Transports et privilégient le développement touristique.
+> Bien qu'elles portent toutes deux l'étiquette « nationale », leurs standards de protection sont radicalement différents.
 
-Mais cette conception institutionnelle a semé dès le départ les graines de la contradiction.
+Mais cette conception du système a semé, dès le départ, les graines de la contradiction.
 
-L’association Environnement Info résume les choses avec précision : « Actuellement, les parcs nationaux de Taïwan tels qu’Ali Mountain ou Sun Moon Lake ne font que porter le nom de parc national sans offrir de normes de gestion correspondantes, tout en construisant de beaux centres de visiteurs. Ils manquent d’informations touristiques intégrées, d’activités approfondies et d’explications complètes. »
+La critique du Centre d'information environnementale est sans détour : « Actuellement, des lieux comme Alishan ou le lac Sun Moon (Rìyuètan) ne font que porter vainement l'appellation de zone paysagère nationale et ajouter de beaux centres d'accueil pour les visiteurs, mais ils manquent d'informations touristiques globales, de contenus et d'activités approfondis, ainsi que de services de guidage complets. »
 
-Autrement dit, **Taïwan a donné à ces lieux une réputation de « niveau national », mais n’a pas imposé de normes de gestion à leur niveau.**
+En d'autres termes, **Taïwan a donné à ces lieux un titre de « niveau national », mais n'a pas instauré les standards de gestion correspondants.**
 
-## Une décennie d’expansion rapide
+## L'ère de l'expansion rapide
 
-Après le lancement de la côte est en 1988, la demande en tourisme de loisirs augmente rapidement dans les années 1990, et le gouvernement accélère la création de parcs nationaux. Onze des treize parcs ont été établis entre 1995 et 2005 :
+Après le suivi de la côte est en 1988, la demande pour le tourisme de loisirs a explosé à la fin des années 1990, poussant le gouvernement à accélérer la construction des zones paysagères. Onze des treize zones ont été créées durant la décennie 1995-2005 :
 
-- **1995** : Parc national de Pékin (Pescadores)
-- **1996** : Parc national de la vallée de l’est (Huatung Valley)
-- **1997** : Parc national de la baie de Dapeng (Dapeng Bay)
-- **1999** : Parc national de Matsu
-- **2000** : Parc national du lac Sun Moon (Sun Moon Lake) et parc national de Sancha (Sancha)
-- **2001** : Parc national d’Ali Mountain (Ali Mountain) et parc national de Meinong (Meinong)
-- **2002** : Parc national de la côte nord et du mont Guang’ao (Guang’ao)
-- **2003** : Parc national de la côte sud de Yunlin et Gaoping (Yunlin-Gaoping)
-- **2005** : Parc national de la montagne Alishan (Alishan)
+- **1995** : Zone paysagère nationale de Penghu
+- **1996** : Zone paysagère nationale de la vallée de l'Est (Huadong)
+- **1997** : Zone paysagère nationale de la baie de Dapeng
+- **1999** : Zone paysagère nationale de Matsu
+- **2000** : Zones paysagères nationales du lac Sun Moon et de Canshan
+- **2001** : Zones paysagères nationales d'Alishan et de Maolin
+- **2002** : Zone paysagère nationale de la côte nord et de Guanyinshan
+- **2003** : Zone paysagère nationale des zones côtières de Yunlin, Changhua et Tainan
+- **2005** : Zone paysagère nationale Siraya
 
-La création de chaque parc reflète l’importance accordée par le gouvernement à l’industrie touristique. Mais cela signifie aussi qu’un nombre croissant d’espaces autrefois préservés sont intégrés dans le cadre de « l’exploitation et du développement ».
+La création de chaque zone représente l'importance accordée par le gouvernement à l'industrie touristique. Cela signifie également qu'un nombre croissant d'environnements naturels, autrefois relativement vierges, sont désormais intégrés dans le périmètre de « développement et exploitation ».
 
-Ce processus n’a pas été exempt de controverses. Prenons l’exemple du parc national de Sancha, qui englobe trois régions de nature très différente : le mont Lion, le mont Baguazhang et la vallée de Lishan. Lishan, située à environ 2 000 mètres d’altitude, a connu un développement agricole dès l’ouverture de la route transmontagne dans les années 1960, grâce à des vétérans qui ont exploité les terres. Le gouvernement y a introduit des cultures de température modérée, et les vergers sont apparus quarante ans avant la création du parc national. L’association de ces vergers de montagne avec le flux touristique a toujours été une source d’inquiétude en matière de conservation des sols.
+Ce processus n'est pas sans controverse. Prenons l'exemple de la zone paysagère nationale de Canshan, qui comprend trois zones aux natures totalement différentes : Shitou, Bagua et Lishan. Lishan se situe à environ 2 000 mètres d'altitude ; après l'ouverture de la route centrale transversale en 1960, les vétérans militaires (rongmin) ont colonisé la région pour l'agriculture. Le gouvernement y a introduit des fruits de zone tempérée, et les vergers existaient déjà quarante ans avant la création de la zone paysagère nationale. Avec l'ajout des vergers de montagne et de la foule touristique, la conservation des sols est restée une préoccupation constante.
 
-**Le conflit fondamental réside dans le fait que les parcs nationaux doivent « protéger » le paysage tout en le « développant ».** Ces deux objectifs sont intrinsèquement contradictoires.
+**La contradiction clé est la suivante : la zone paysagère doit « protéger » le paysage, tout en devant « développer » ce même paysage.** Ces deux objectifs sont intrinsèquement conflictuels.
 
-## L’état actuel des 13 parcs
+## Le présent des 13 zones paysagères
 
-Aujourd’hui, le système des parcs nationaux de Taïwan comprend 13 bureaux de gestion, couvrant des zones allant du niveau de la mer jusqu’à plus de 2 000 mètres d’altitude, et incluant des géologies volcaniques et des écosystèmes de récifs coralliens. Le tout couvre presque tous les types de paysages de Taïwan.
+Le système actuel des zones paysagères nationales de Taïwan comprend 13 bureaux de gestion, allant des côtes à 0 mètre d'altitude aux hautes montagnes dépassant les 2 000 mètres, couvrant presque tous les types de paysages de Taïwan, des géologies volcaniques aux écosystèmes de récifs coralliens.
 
-Selon le rapport de l’Office du tourisme du ministère des Transports et des Communications pour 2023, ces parcs connaissent une reprise progressive après la pandémie :
+Selon le rapport 2023 de l'Administration du tourisme du ministère des Transports, ces zones se sont progressivement remises de la pandémie :
 
 **Données clés (2023) :**
 
-- Côte nord-est et côte d’Yilan : 159 207 passagers sur les trois lignes du train de Taïwan
-- Lac Sun Moon : plus de 78 000 consultations touristiques, 769 323 passagers sur le train du lac Sun Moon
-- Mont Alishan : 5,47 millions de visiteurs, générant environ 1,18 milliard de revenus touristiques
-- Pékin (Pescadores) : plus de 100 000 visiteurs pour diverses activités, créant une valeur économique de 52 millions de NT$
+- Côte nord-est et côte d'Yilan : les trois lignes du service « Taiwan Tourist Shuttle » ont transporté un total de 159 207 passagers.
+- Lac Sun Moon : plus de 78 000 services de conseil touristique, et 769 323 passagers sur la ligne « Taiwan Tourist Shuttle » du lac Sun Moon.
+- Alishan : en 2025, elle a attiré 5,11 millions de visiteurs, générant une valeur touristique globale d'environ NT$11,8 milliards (selon les chiffres du _Rapport annuel sur l'activité touristique de Taïwan de la République de Chine, année 114_, notez que l'année diffère des données de 2023 citées plus haut).
+- Penghu : diverses activités ont attiré plus de 100 000 touristes, générant une valeur économique de NT$520 millions.
 
-Ces chiffres paraissent impressionnants, mais la pression qu’ils génèrent est réelle.
+Ces chiffres semblent impressionnants, mais la pression sous-jacente est bien réelle.
 
-> **⚠️ Point de vue contestable**
-> En 2023, le parc national de Pékin (Pescadores) a nettoyé 1 650,9 tonnes de déchets sur les plages et 1 894 kilomètres de littoral.
-> Ce chiffre montre à la fois l’engagement des gestionnaires, mais révèle également l’impact réel de la pression touristique sur l’environnement.
+> **⚠️ Point de vue controversé**
+> En 2023, la zone paysagère nationale de Penghu a nettoyé 1 650,9 tonnes de déchets sur le littoral, couvrant 1 894 km de côte.
+> Ce chiffre montre d'une part les efforts de l'unité de gestion, mais révèle d'autre part l'impact réel de la pression touristique sur l'environnement.
 
-## Les coûts cachés
+## Les coûts invisibles
 
-Le succès des parcs nationaux de Taïwan est souvent mesuré en « fréquentation » et en « revenus touristiques ». Mais certains coûts ne peuvent pas être exprimés en chiffres.
+Le succès des zones paysagères nationales de Taïwan est souvent mesuré par le « nombre de visiteurs » et les « revenus touristiques ». Mais certains coûts ne figurent pas dans les chiffres.
 
-Le coût du développement touristique en zone montagneuse est illustré par Qingjing (Qingjing Nongchang). Dans un rayon de seulement 4 kilomètres autour de la ferme de Qingjing, dans la ville de Ren’ai, plus de 100 établissements de charme européens ont vu le jour. Selon les statistiques du gouvernement du comté de Nantou, il existe 134 établissements de charme dans la zone de Qingjing, dont seulement 34 sont légaux. La plupart de ces établissements sont construits sur des pentes raides couvrant 50 à 60 % de la surface, bien au-delà de la limite légale de 30 %.
+L'un des exemples les plus frappants du coût du développement touristique en montagne est **Qingjing**. Dans le canton de Ren'ai, où se trouve la ferme de Qingjing, on compte plus de 100 maisons d'hôtes de style européen sur seulement 4 kilomètres. Lors d'une enquête de _Our Island_ en 2011, il y avait 134 maisons d'hôtes répertoriées dans la région de Qingjing ; 112 possédaient un permis de construire légal, mais le taux d'extensions illégales après l'obtention du permis s'élevait à 90 %. La plupart de ces établissements sont construits sur des pentes raides de 50 à 60 %, dépassant largement la limite de 30 % prescrite par la loi.
 
-Pire encore, la zone de Qingjing ne dispose d’aucun système d’assainissement, et toutes les eaux usées sont déversées directement dans la rivière Zhuoshui. Le développement intensif a accru la surface imperméabilisée, entraînant un important érosion des sols et une sédimentation sévère du réservoir Wan’an en aval.
+Plus grave encore, lors de l'enquête de 2011, la région de Qingjing ne disposait pas de système de traitement des eaux usées, et les eaux étaient rejetées sans traitement dans la rivière Zhuoshui. Depuis lors, des progrès ont été faits concernant le plan de la zone paysagère spécifique de Qingjing et les installations d'assainissement ; l'état actuel nécessite une vérification distincte, on ne peut présenter l'état de 2011 comme étant celui du présent. Le développement intensif a augmenté la surface des zones imperméables, entraînant un lessivage important des sols qui provoque l'envasement sévère du réservoir de Wanda en aval.
 
-Les images filmées par le réalisateur de « Voir la Taïwan » (Qingjing) sont impressionnantes : près de la gare de bus de l’Alishan, de vastes pentes sont en train de s’effondrer.
+Les images enregistrées par le réalisateur Tsai Po-lin dans le documentaire _Seeing Taiwan_ sont saisissantes : à côté de la gare de Zhushan à Alishan, on peut voir des pans entiers de pentes montagneuses menacer d'effondrement.
 
-**C’est ainsi que le système des parcs nationaux de Taïwan est confronté à un dilemme fondamental : le tourisme génère des revenus, mais aussi des coûts environnementaux. Et ces coûts sont souvent supportés par les générations futures.**
+**C'est là le dilemme fondamental du système des zones paysagères nationales de Taïwan : le tourisme apporte des revenus, mais il génère aussi des coûts environnementaux. Et ces coûts sont souvent supportés par les générations futures.**
 
-> **📝 Note de l’auteur**
-> Le narrateur du documentaire « Voir la Taïwan », Wu Nianzhen, a déclaré publiquement : « Lorsque nous consommons des chambres d’hôtes, des thés de montagne et des légumes de montagne comme s’il s’agissait de loisirs branchés, nous sommes tous complices de la destruction de cette terre. »
-> Cette déclaration souligne une vérité cruelle : les choix des consommateurs déterminent l’avenir de l’environnement.
+> **📝 Note du commissaire d'exposition**
+> Wu Nien-jen, qui a prêté sa voix au documentaire _Seeing Taiwan_, a averti publiquement : « Lorsque nous considérons le fait de séjourner en maison d'hôtes, de boire du thé de montagne ou de manger des légumes de montagne comme un loisir branché, nous devenons en réalité les complices de la destruction de cette terre. »
+> Cette phrase souligne une vérité cruelle : les choix des consommateurs déterminent l'avenir de l'environnement.
 
 ## Les efforts de transformation
 
-Face à ces pressions environnementales, le système des parcs nationaux ne reste pas passif. Ces dernières années, le « développement durable », le « tourisme écologique » et la « certification verte » sont devenus les priorités de chaque parc.
+Face aux défis de la pression environnementale, le système des zones paysagères nationales ne reste pas passif. Ces dernières années, le « développement durable », le « tourisme écologique » et la « certification verte » sont devenus les priorités de développement de chaque zone.
 
-**Les actions concrètes comprennent :**
+**Les actions concrètes incluent :**
 
-- **Côte nord-est** : obtention du label Green Destinations (2024-2026), avec 14 entreprises certifiées au label de tourisme vert
-- **Yunlin-Gaoping** : obtention du label de destination verte niveau bronze (2024-2026), le site des marais de Kouhu inclus dans les 100 meilleures destinations durables mondiales 2023
-- **Pékin (Pescadores)** : le projet « Découvrir Pékin – Protéger les récifs » a remporté le prix des 100 meilleures destinations durables mondiales 2023
-- **Lac Sun Moon** : obtention du label de destination verte niveau argent, le centre d’éducation environnementale a reçu une évaluation excellente
+- **Nord-est** : Obtention de la certification Gold de _Green Destinations_ (2024-2026), avec l'incitation de 14 opérateurs à obtenir le label de tourisme vert.
+- **Yunlin, Changhua et Tainan** : Obtention de la certification Bronze de destination de tourisme vert (2024-2026) ; les zones humides de Kuwu à Kouhu (Yunlin) ont été sélectionnées parmi les 100 meilleures histoires de durabilité mondiale en 2023.
+- **Penghu** : Le projet « Explorer Penghu • Protéger les Shi-du » a remporté le prix des 100 meilleures histoires de durabilité mondiale en 2023.
+- **Lac Sun Moon** : Obtention de la certification Silver de destination de tourisme vert mondiale, et le centre d'éducation environnementale a passé une évaluation de niveau « excellent ».
 
-Mais le véritable défi ne réside pas dans la technologie, mais dans la mentalité.
+Mais le véritable défi n'est pas technique, il est conceptuel.
 
-**Comment faire comprendre aux visiteurs la valeur du « lent » ?** Comment convaincre les entrepreneurs d’accepter une « moindre » rentabilité ? Comment amener le gouvernement à reconnaître que la « croissance économique » n’est pas le seul indicateur du développement touristique ?
+**Comment faire comprendre aux visiteurs la valeur de la « lenteur » ? Comment amener les opérateurs à accepter des profits « moindres » ? Comment faire reconnaître au gouvernement que la « croissance économique » n'est pas l'unique indicateur du développement touristique ?**
 
-La réponse à ces questions déterminera l’avenir du système des parcs nationaux de Taïwan.
+Les réponses à ces questions détermineront l'avenir du système des zones paysagères nationales de Taïwan.
 
-## Les nouvelles possibilités de l’ère numérique
+## Les nouvelles possibilités de l'ère numérique
 
-En 2023, chaque parc national a lancé des initiatives de « tourisme intelligent ». La côte est a mis en place une analyse en temps réel du flux de personnes lors du festival de musique de la nuit (Moonlight Music Festival), ainsi qu’un service mobile multilingue (chinois, anglais, japonais). La côte nord a proposé des images en temps réel des attractions populaires, des alertes de circulation et des informations de stationnement.
+En 2023, toutes les zones paysagères ont commencé à promouvoir le « tourisme intelligent ». Sur la côte est, lors des concerts de Yueguanghai, des caméras existantes sont utilisées pour établir une analyse en temps réel des flux de personnes, et un service de voyage mobile PWA en trois langues (chinois, anglais, japonais) a été lancé. La côte nord propose des images en direct des sites populaires, des alertes sur le trafic routier et des informations sur le stationnement.
 
-Ces applications technologiques ne visent pas seulement à faciliter les visiteurs, mais surtout à **gérer les flux**. Grâce à des données en temps réel, les gestionnaires peuvent anticiper les surcharges, orienter les flux et réduire l’impact environnemental.
+Ces applications technologiques ne servent pas seulement à faciliter la vie des touristes ; elles sont surtout cruciales pour la **gestion de la capacité de charge**. Grâce aux données en temps réel, les unités de gestion peuvent émettre des alertes précoces en cas de surfréquentation et guider la répartition des flux afin de réduire la pression environnementale.
 
-Mais la technologie n’est qu’un outil, et le changement de mentalité reste la clé.
+Cependant, la technologie n'est qu'un outil ; le point clé reste le changement de mentalité de gestion.
 
-> **💡 Saviez-vous ?**
-> En 2023, le parc national du lac Sun Moon comptait 59 toilettes publiques certifiées d’excellence par le ministère de l’Environnement.
-> Ce chiffre apparence anodin reflète en réalité l’amélioration de la qualité des infrastructures. Une bonne toilette publique ne fait pas seulement partie de l’expérience touristique, c’est aussi une pratique concrète de l’hygiène environnementale et de la gestion durable.
+> **💡 Le saviez-vous ?**
+> En 2023, rien que pour la zone paysagère nationale du lac Sun Moon, 59 toilettes publiques ont reçu la certification « excellent » du ministère de l'Environnement. Ce chiffre, qui peut sembler insignifiant, reflète en réalité l'amélioration de la qualité des infrastructures. De bonnes toilettes publiques ne font pas seulement partie de l'expérience du visiteur ; elles sont une mise en pratique concrète de l'hygiène environnementale et de la gestion durable.
 
 ## Réflexion après 40 ans
 
-De 1984 à 2024, le système des parcs nationaux de Taïwan a parcouru quarante ans de chemin. Il a réussi à faire découvrir les paysages de Taïwan à un public plus vaste, à générer des retombées économiques considérables, et à former une génération entière de professionnels du tourisme.
+De 1984 à 2024, le système des zones paysagères nationales de Taïwan a parcouru 40 ans. Il a réussi à faire découvrir les beautés de Taïwan à un plus grand nombre de personnes, a généré des bénéfices économiques considérables et a formé toute une génération de professionnels du tourisme.
 
-Mais quarante ans de développement ont également mis en lumière des problèmes structurels : **le conflit fondamental entre tourisme et conservation, les difficultés de coordination entre l’État central et les collectivités locales, et les tensions entre intérêts à court terme et durabilité à long terme.**
+Mais ces 40 années de développement ont également mis en lumière des problèmes systémiques : **la contradiction fondamentale entre tourisme et conservation, la difficulté de coordination entre le gouvernement central et les autorités locales, et le conflit entre intérêts à court terme et durabilité à long terme.**
 
-L’critique d’Environnement Info publiée en 2004 reste d’actualité : « Les parcs nationaux sont la porte d’entrée du tourisme et des loisirs pour les habitants. Si ces parcs nationaux peuvent intégrer les informations, appliquer des visites guidées et réduire leur impact sur l’environnement naturel, ils constitueront un excellent modèle et un point de départ pour promouvoir le tourisme approfondi. »
+La critique du Centre d'information environnementale de 2004 est toujours d'actualité aujourd'hui : « Les zones paysagères nationales sont la porte d'entrée des loisirs touristiques pour les citoyens. Si ces zones de niveau national pouvaient intégrer l'information, mettre en œuvre un véritable travail de guidage et réduire radicalement l'impact sur l'environnement naturel, elles constitueraient un excellent modèle et un point de départ pour promouvoir le tourisme de profondeur. »
 
-Vingt ans ont passé — dans quelle mesure avons-nous atteint cet objectif ?
+Vingt ans ont passé, qu'avons-nous accompli ?
 
 ## Les 40 prochaines années
 
-Le changement climatique, les chocs pandémiques et la concurrence internationale rendent les défis auxquels doit faire face le système des parcs nationaux plus complexes que jamais. Mais les opportunités sont également plus nombreuses.
+Changement climatique, impact de la pandémie, concurrence internationale : les défis auxquels fait face le système des zones paysagères nationales de Taïwan sont plus complexes que jamais. Mais les opportunités le sont aussi.
 
-**Les nouveaux voyageurs accordent davantage d’importance à la durabilité, sont prêts à payer pour la qualité, et souhaitent vivre une expérience authentique plutôt qu’un tour d’ensemble superficiel.** Cela offre aux parcs nationaux de Taïwan une chance de se transformer.
+**La nouvelle génération de voyageurs accorde plus d'importance à la durabilité, est prête à payer pour la qualité et souhaite vivre des expériences profondes plutôt que de simplement passer rapidement.** Cela offre une opportunité de transformation pour les zones paysagères nationales de Taïwan.
 
-La question est de savoir si nous pouvons passer d’une croissance quantitative à une amélioration qualitative ? Si nous pouvons changer d’une mentalité de « développement » à une mentalité de « gestion » ? Si nous pouvons privilégier la « valeur à long terme » plutôt que le « profit à court terme » ?
+La question est de savoir si nous pouvons passer d'une croissance de la « quantité » à une amélioration de la « qualité » ? Pouvons-nous passer d'une mentalité de « développement » à une mentalité de « gestion » ? Pouvons-nous passer des « revenus à court terme » à la « valeur à long terme » ?
 
-L’avenir du système des parcs nationaux de Taïwan ne concerne pas seulement ces 13 sites, mais reflète aussi la manière dont Taïwan affrontera à jamais le dilemme entre développement et préservation.
+L'avenir du système des zones paysagères nationales de Taïwan ne concerne pas seulement ces 13 sites ; c'est un microcosme de la manière dont l'ensemble de Taïwan fera face au conflit éternel entre développement et protection.
 
-**Sur cette île magnifique, chacun de nous est une partie du paysage, et aussi un gardien du paysage.**
+**Sur cette magnifique île, chacun d'entre nous fait partie du paysage, et chacun d'entre nous en est aussi le gardien.**
 
 ---
 
-## Sources
+## Références
 
-- [Ministère des Transports et des Communications – Office du tourisme](https://www.taiwan.net.tw/) — Politiques et statistiques des parcs nationaux
-- [« Rapport annuel du tourisme de Taïwan 2023 »](https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2023_htm/en/04_Management_of_National_Scenic_Areas.html) — Données de fonctionnement des parcs nationaux
-- [Parcs nationaux vs. parcs nationaux de Taïwan](https://e-info.org.tw/node/7330) — Environnement Info, 2004
-- [« Voir la Taïwan : ne voyez-vous pas les problèmes de développement des pentes ? »](https://e-info.org.tw/node/95128) — Environnement Info, 2013
-- [Zones de paysage spécifiques](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E7%B4%9A%E9%A2%A8%E6%99%AF%E7%89%B9%E5%AE%9A%E5%8D%80) — Wikipédia
-- [Présentation des 13 parcs nationaux sous la tutelle du ministère des Transports et des Communications](https://www.ey.gov.tw/state/F5581D43B76205AA/168f050f-8c51-4f99-b849-f3705901ba8f) — Conseil exécutif, 2025, portée et superficie de chaque zone
-- [Historique de création et d’extension des zones de paysage spécifiques](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/46896) — Rapport d’enquête de la Cour des comptes, annexe, dates de création et superficie de chaque zone
-- [Historique de la Loi sur le développement du tourisme](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0110001) — Base de données juridiques nationales, publiée le 30 juillet 1969
-- [Base de données statistiques du tourisme](https://stat.taiwan.net.tw/) — Ministère des Transports et des Communications
+- [Administration du tourisme du ministère des Transports](https://www.taiwan.net.tw/) — Politiques et statistiques des zones paysagères nationales
+- [《Rapport annuel sur l'activité touristique de Taïwan, année 112 de la République de Chine》](https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2023_htm/en/04_Management_of_National_Scenic_Areas.html) — Données d'exploitation des zones paysagères en 2023
+- [Parcs nationaux VS Zones paysagères nationales](https://e-info.org.tw/node/7330) — Centre d'information environnementale, 2004
+- [《Seeing Taiwan》 : Ne voyez-vous toujours pas le problème du développement des pentes ?](https://e-info.org.tw/node/95128) — Centre d'information environnementale, 2013
+- [Zones paysagères spécifiques de niveau national](https://zh.wikipedia.org/zh-tw/%E5%9C%8B%E5%AE%B6%E7%B4%9A%E9%A2%A8%E6%99%AF%E7%89%B9%E5%AE%9A%E5%8D%80) — Wikipédia
+- [Présentation des 13 zones paysagères nationales relevant de l'Administration du tourisme](https://www.ey.gov.tw/state/F5581D43B76205AA/168f050f-8c51-4f99-b849-f3705901ba8f) — Exécutif, 2025, périmètres et surfaces par zone
+- [Tableau général de la création et de l'extension des zones paysagères spécifiques de niveau national](https://cybsbox.cy.gov.tw/CYBSBoxSSL/edoc/download/46896) — Annexe du rapport d'enquête du Conseil de contrôle, dates de création et surfaces par zone
+- [Évolution de la Loi sur le développement du tourisme](https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0110001) — Base de données législatives nationale, promulguée le 30 juillet 1969
+- [Base de données statistiques du tourisme](https://stat.taiwan.net.tw/) — Administration du tourisme du ministère des Transports
+- [Le miracle de Qingjing](https://www.e-info.org.tw/node/68800) — Reprise par le Centre d'information environnementale de l'enquête _Our Island_ de 2011 : 134 établissements répertoriés, 112 avec permis, 90 % d'extensions illégales
+- [《Rapport annuel sur l'activité touristique de Taïwan, année 114 de la République de Chine》 Zones paysagères nationales](https://admin.taiwan.net.tw/upload/contentFile/auser/b/annual_2025_htm/scenic-area/national-scenic-area.html) — Alishan en 2025 : 5,11 millions de visiteurs, NT$11,8 milliards
