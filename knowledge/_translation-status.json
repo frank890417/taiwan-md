@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T15:00:21+08:00",
-    "zhCommitHead": "e3c4d1550a",
+    "lastUpdated": "2026-12-19T15:07:49+08:00",
+    "zhCommitHead": "1046f21cf7",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1280,
-        "stale": 15,
+        "fresh": 1281,
+        "stale": 14,
         "metadata_stale": 15,
         "missing": 149,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1280,
-        "stale": 11,
+        "fresh": 1281,
+        "stale": 10,
         "metadata_stale": 19,
         "missing": 149,
         "orphan": 0
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1268,
-        "stale": 18,
+        "fresh": 1269,
+        "stale": 17,
         "metadata_stale": 24,
         "missing": 149,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1279,
-        "stale": 15,
+        "fresh": 1280,
+        "stale": 14,
         "metadata_stale": 14,
         "missing": 151,
         "orphan": 0
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1212,
-        "stale": 36,
+        "fresh": 1213,
+        "stale": 35,
         "metadata_stale": 63,
         "missing": 148,
         "orphan": 0
@@ -35298,8 +35298,8 @@
           "sourceContentHash": "sha256:eb085fd9d27da2df",
           "sourceBodyHash": "sha256:52ff0e707902e640",
           "translatedAt": "2026-12-19T05:28:27.014437+00:00",
-          "translationLastCommit": "dbff51c5",
-          "translationLastModified": "2026-11-19T05:05:32+08:00",
+          "translationLastCommit": "1046f21c",
+          "translationLastModified": "2026-12-19T15:00:22+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 33246,
@@ -234616,20 +234616,18 @@
         "ja": {
           "path": "ja/Geography/national-scenic-area-system.md",
           "translatedFrom": "Geography/台灣國家風景區系統.md",
-          "sourceCommitSha": "480f878ed5",
-          "sourceContentHash": "sha256:843b11dd2d549d80",
-          "sourceBodyHash": "sha256:4e1aac3f956352d4",
-          "translatedAt": "2026-12-16T07:56:34.565645+00:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:4ad59e38dfeb8d3e",
+          "sourceBodyHash": "sha256:9c1f66970e49f394",
+          "translatedAt": "2026-12-19T11:53:06+08:00",
           "translationLastCommit": "86e31a4b",
           "translationLastModified": "2026-12-16T16:06:04+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 15807,
+          "bytes": 17351,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+8 -6"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Geography/national-scenic-area-system.md",
@@ -247988,18 +247986,18 @@
         "en": {
           "path": "en/Culture/traditional-festivals-and-celebrations.md",
           "translatedFrom": "Culture/傳統節慶與慶典.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:55e2604caefc9359",
-          "sourceBodyHash": "sha256:07a60df05ee1ce0d",
-          "translatedAt": "2026-12-17T10:49:00+08:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:d6e386f1d76f2803",
+          "sourceBodyHash": "sha256:247e2c886da4dda2",
+          "translatedAt": "2026-12-19T11:53:03+08:00",
           "translationLastCommit": "d71a7fed",
           "translationLastModified": "2026-12-17T11:33:12+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 15753,
+          "footnoteDefs": 4,
+          "bytes": 16556,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/traditional-festivals-and-celebrations.md",
@@ -248084,18 +248082,18 @@
         "id": {
           "path": "id/Culture/traditional-festivals-and-celebrations.md",
           "translatedFrom": "Culture/傳統節慶與慶典.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:55e2604caefc9359",
-          "sourceBodyHash": "sha256:07a60df05ee1ce0d",
-          "translatedAt": "2026-12-17T01:37:09.112671+00:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:d6e386f1d76f2803",
+          "sourceBodyHash": "sha256:247e2c886da4dda2",
+          "translatedAt": "2026-12-19T06:56:04.535322+00:00",
           "translationLastCommit": "d1536685",
           "translationLastModified": "2026-12-17T09:46:04+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 15160,
+          "footnoteDefs": 4,
+          "bytes": 16636,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Culture/traditional-festivals-and-celebrations.md",
@@ -248148,34 +248146,34 @@
         "ru": {
           "path": "ru/Culture/traditional-festivals-and-celebrations.md",
           "translatedFrom": "Culture/傳統節慶與慶典.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:55e2604caefc9359",
-          "sourceBodyHash": "sha256:07a60df05ee1ce0d",
-          "translatedAt": "2026-12-17T02:39:43.065645+00:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:d6e386f1d76f2803",
+          "sourceBodyHash": "sha256:247e2c886da4dda2",
+          "translatedAt": "2026-12-19T11:53:34+08:00",
           "translationLastCommit": "b20dca2d",
           "translationLastModified": "2026-12-17T10:48:36+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 26544,
+          "footnoteDefs": 4,
+          "bytes": 28495,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Culture/traditional-festivals-and-celebrations.md",
           "translatedFrom": "Culture/傳統節慶與慶典.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:55e2604caefc9359",
-          "sourceBodyHash": "sha256:07a60df05ee1ce0d",
-          "translatedAt": "2026-12-17T02:43:53.574521+00:00",
+          "sourceCommitSha": "4cf8dde9ce",
+          "sourceContentHash": "sha256:d6e386f1d76f2803",
+          "sourceBodyHash": "sha256:247e2c886da4dda2",
+          "translatedAt": "2026-12-19T11:53:37+08:00",
           "translationLastCommit": "d738d7f7",
           "translationLastModified": "2026-12-17T11:00:21+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 16653,
+          "footnoteDefs": 4,
+          "bytes": 17438,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (4→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -249958,8 +249956,8 @@
           "sourceContentHash": "sha256:3c646589c0c0d893",
           "sourceBodyHash": "sha256:a234aa796046ed57",
           "translatedAt": "2026-12-19T11:53:22+08:00",
-          "translationLastCommit": "a112c995",
-          "translationLastModified": "2026-12-06T09:38:07+08:00",
+          "translationLastCommit": "1046f21c",
+          "translationLastModified": "2026-12-19T15:00:22+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 29226,
@@ -263938,11 +263936,11 @@
           "sourceContentHash": "sha256:9ee3f6a4e6743c4b",
           "sourceBodyHash": "sha256:2011fab7c2f0fd21",
           "translatedAt": "2026-12-19T11:53:22+08:00",
-          "translationLastCommit": "c504c031",
-          "translationLastModified": "2026-09-22T00:50:34+08:00",
+          "translationLastCommit": "1046f21c",
+          "translationLastModified": "2026-12-19T15:00:22+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 28475,
+          "bytes": 28476,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"

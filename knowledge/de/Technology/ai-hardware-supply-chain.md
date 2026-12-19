@@ -16,7 +16,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-07-11
+lastVerified: 2026-12-18
 lastHumanReview: false
 researchReport: 'reports/research/2026-07/半導體供應鏈草稿地圖.md'
 rationale:
@@ -30,29 +30,29 @@ imageLicense: 'CC BY-SA 4.0'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI硬體供應鏈.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:8e26b4c15a1d169a'
-sourceBodyHash: 'sha256:fb0ee951dd4978bf'
-translatedAt: '2026-11-18T19:24:02.980726+00:00'
+sourceCommitSha: '03073ffee3'
+sourceContentHash: 'sha256:eb085fd9d27da2df'
+sourceBodyHash: 'sha256:52ff0e707902e640'
+translatedAt: '2026-12-19T05:36:26.888224+00:00'
 ---
 
-# KI-Hardware-Lieferkette: Wie Taiwan die Cloud in Maschinen verwandelt
+# KI-Hardware-Lieferkette: Taiwan macht die Cloud zu einem Ort der Maschinen
 
-> **30-Sekunden-Überblick:** KI wirkt wie eine Antwort auf einem Bildschirm, basiert aber auf einer langen physischen Staffelübergabe. Jemand stellt die Nachfrage, jemand designt den Chip, jemand fertigt ihn, und wieder andere kombinieren Chips, Speicher, Kühlung, Stromversorgung und Mainboards zu Maschinen für Rechenzentren. Taiwans Bedeutung lässt sich nicht allein mit „TSMC ist stark“ erklären; viele entscheidende Etappen dieser Kette liegen in Taiwan. Diese gemeinsamen Interessen sind real, aber kein Freibrief; sie bringen auch Druck durch Wasser-, Strom-, CO2-Verbrauch, Einkommensverteilung, Auslandsinvestitionen und geopolitische Risiken mit sich.
+> **30-Sekunden-Überblick:** KI sieht so aus, als würde sie Fragen auf einem Bildschirm beantworten, aber dahinter steckt eine lange physische Staffelübergabe. Jemand stellt die Nachfrage, jemand entwirft den Chip, jemand fertigt ihn an, jemand kombiniert Chips, Speicher, Kühlung, Stromversorgung und Motherboards zu Maschinen und liefert diese schließlich in Rechenzentren aus. Die Bedeutung Taiwans lässt sich nicht allein mit dem Satz „TSMC ist sehr stark“ zusammenfassen; in dieser Staffelübergabe liegen mehrere entscheidende Etappen in Taiwan. Dieser gemeinsame Nutzen ist real, aber er ist kein Garantieschein; er bringt gleichzeitig Druck in den Bereichen Wasser- und Stromversorgung, CO2-Emissionen, Einkommensverteilung, Übersee-Produktionsstätten und Geopolitik mit sich.
 
-Am 28. Mai 2026 veranstaltete Jensen Huang ein Bankett in Taipeh. Die Medien nannten es das „Billionen-Dollar-Bankett“, da der kombinierte Marktwert der anwesenden Unternehmen astronomisch war. Doch das Interessanteste an diesem Abend war nicht, wer am Ehrentisch saß oder wie viel diese Firmen wert sind.
+Am 28. Mai 2026 veranstaltete Jensen Huang ein Bankett in Taipeh. Die Medien nannten es das „Billionen-Dollar-Bankett“, da die kumulierten Marktkapitalisierungen der anwesenden Unternehmen astronomisch waren. Dies ist eine Erzählung über die Marktkapitalisierung vom Mai 2026; bis Ende 2026 war der Marktwert von NVIDIA bereits von seinem Höchststand um die Hälfte gesunken, sodass die Dimensionen des Gesamtwerts im Vergleich zur aktuellen Situation bereits abweichen – man muss beim Lesen dieses Berichts die Zeit also zurückdrehen. Doch das Interessanteste an diesem Bankett ist nicht, wer am Ehrenplatz saß oder wie viel diese Unternehmen zusammen wert waren.
 
-Das eigentlich Bemerkenswerte war die Sitzordnung.
+Das wirklich Interessante war der Sitzplan.
 
-Für die Waferfertigung saß C.C. Wei von TSMC dort; für den Bau von KI-Servern und Racks saßen Liu Yang-wei (Foxconn), Lin Pai-li (Quanta), Lin Hsien-ming (Wistron) und Hung Li-ning (Wiwynn. ) dabei. Im Bereich IC-Design war Tsai Li-hsing von MediaTek vertreten. Für Stromversorgung und Kühlung saßen Cheng Ping (Delta Electronics), Chiu Sen-pin (Lite-On) und Shen Ching-hsing (AVC) am Tisch. Die Mainboards und Endmarken wurden durch Schih Chung-tang (ASUS), Yeh Pei-cheng (Gigabyte) und Chen Chun-sheng (Acer) repräsentiert. Die von der Central News Agency (CNA) aufgeführten Lieferkettenkategorien – von Waferfertigung, Packaging und Test über Kühlmodule, Energiemanagement und Mainboards bis hin zu ODM/EMS-Dienstleistungen und Marken – bilden fast einen Querschnitt durch einen auseinandergenommenen KI-Server. [^1]
+Bei der Wafer-Foundry-Fertigung saß C.C. Wei von TSMC; bei der Montage von KI-Servern und Racks saßen Liu Yang-wei von Hon Hai, Lin Pai-li von Quanta, Lin Hsien-ming von Wistron und Hung Li-ning von Wiwynn. Im Bereich IC-Design war Tsai Li-hsing von MediaTek vertreten. Für Stromversorgung und Kühlung saßen Zheng Ping von Delta Electronics, Chiu Sen-pin von Lite-On und Shen Ching-hsing von Auras Technology am Tisch. Bei Motherboards und Endgeräten-Marken waren Shi Chung-tang von ASUS, Yeh Pei-cheng von Gigabyte und Chen Chun-sheng von Acer anwesend. Die von der CNA in dem Bericht aufgeführten Lieferkettenkategorien – von Wafer-Foundry über Packaging & Testing, Kühlmodule, Power Management und Motherboards bis hin zu Montage-Dienstleistungen (EMS) und Markenherstellern – gleichen fast einem Querschnitt durch einen auseinandergenommenen KI-Server. [^1]
 
-![Jensen Huang hält während seiner Keynote auf der CES 2025 eine RTX Blackwell GPU in der Hand; im schwarzen Bühnenhintergrund sind der NVIDIA-Schriftzug und das neue KI-Chipmodul zu sehen](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
+![Jensen Huang hält während seiner Keynote auf der CES 2025 eine RTX Blackwell GPU in der Hand; auf dem schwarzen Bühnenhintergrund ist der NVIDIA-Schriftzug sowie das neue KI-Chipmodul zu sehen](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
 
-_Jensen Huang präsentiert die RTX Blackwell GPU bei der CES 2025 Keynote. Dieses Bild holt „KI“ von der Softwareoberfläche zurück zur physischen Hardware in der Hand. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
+_Jensen Huang präsentiert die RTX Blackwell GPU während seiner Keynote auf der CES 2025. Dieses Bild holt „KI“ von der Software-Schnittstelle zurück zur physischen Hardware in der Hand. Foto: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
 
-Dies war kein gewöhnliches Geschäftsessen. Es war, als würde man eine fundamentale Frage auf den Tisch legen: Wenn die Welt sagt, dass KI Taiwan braucht, was genau ist damit gemeint?
+Dies war kein gewöhnliches Geschäftsessen. Es wirkte vielmehr so, als würde eine fundamentale Frage auf den Tisch gelegt: Wenn die ganze Welt sagt, dass KI Taiwan braucht, was genau ist dann gemeint?
 
-Die Antwort besteht nicht nur aus einem Unternehmen oder einem einzigen Chip. Es gleicht eher einer Straße: Sie beginnt mit dem Satz „Wir brauchen mehr KI-Rechenleistung“ und führt über Chips, Fabriken, Packaging, Strom, Kühlung, Mainboards und Racks bis hin zum Rechenzentrum. Taiwan kontrolliert mehrere wichtige Passagen auf diesem Weg.
+Die Antwort besteht nicht nur aus einem einzigen Unternehmen und auch nicht nur aus einem einzelnen Chip. Es gleicht eher einem Pfad: Er beginnt mit dem Satz „Wir brauchen mehr KI-Rechenleistung“ und führt über Chips, Fabriken, Packaging, Stromversorgung, Kühlung, Motherboards und Racks bis hin zum Rechenzentrum. Taiwan bewacht mehrere Kontrollpunkte auf diesem Weg.
 
 ## Betrachten Sie KI als einen Dienst, der einen Körper benötigt
 
