@@ -16,7 +16,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-07-11
+lastVerified: 2026-12-18
 lastHumanReview: false
 researchReport: 'reports/research/2026-07/半導體供應鏈草稿地圖.md'
 rationale:
@@ -30,29 +30,29 @@ imageLicense: 'CC BY-SA 4.0'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI硬體供應鏈.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:8e26b4c15a1d169a'
-sourceBodyHash: 'sha256:fb0ee951dd4978bf'
-translatedAt: '2026-11-18T19:34:21.046907+00:00'
+sourceCommitSha: '03073ffee3'
+sourceContentHash: 'sha256:eb085fd9d27da2df'
+sourceBodyHash: 'sha256:52ff0e707902e640'
+translatedAt: '2026-12-19T05:28:27.014437+00:00'
 ---
 
-# Rantai Pasok Perangkat Keras AI: Tempat Taiwan Mengubah Cloud Menjadi Mesin
+# Rantai Pasokan Perangkat Keras AI: Taiwan Mengubah Cloud Menjadi Mesin Fisik
 
-> **Ringkasan 30 Detik:** AI tampak seperti menjawab pertanyaan di layar, namun di baliknya terdapat estafet fisik yang sangat panjang. Ada yang mengajukan permintaan, ada yang merancang chip, ada yang memproduksi chip, ada yang menyusun chip, memori, pendingin, daya, dan papan induk menjadi mesin, hingga akhirnya dikirim ke pusat data. Pentingnya Taiwan tidak bisa hanya dijelaskan dengan "TSMC sangat kuat"; dalam estafet ini, beberapa tongkat kunci berada di Taiwan. Kepentingan bersama ini nyata, tetapi bukan jaminan mutlak; ia juga membawa tekanan terkait air, listrik, emisi karbon, distribusi pendapatan, pembangunan pabrik di luar negeri, dan geopolitik.
+> **Ringkasan 30 Detik:** AI tampak seperti menjawab pertanyaan di layar, namun sebenarnya di baliknya terdapat estafet fisik yang sangat panjang. Ada yang mengajukan permintaan, ada yang merancang chip, ada yang memproduksi chip, ada yang menyusun chip, memori, pendingin, catu daya, dan papan induk menjadi mesin-mesin, hingga akhirnya dikirim ke pusat data. Pentingnya Taiwan tidak bisa hanya dijelaskan dengan kalimat "TSMC sangat kuat"; dalam estafet ini, terdapat beberapa tongkat kunci yang berada di Taiwan. Kepentingan bersama ini nyata, tetapi bukan sebuah jaminan; hal ini juga membawa tekanan terkait pasokan air dan listrik, emisi karbon, distribusi pendapatan, pembangunan pabrik di luar negeri, serta geopolitik.
 
-Pada 28 Mei 2026, Jensen Huang (黃仁勳) mengadakan jamuan makan di Taipei. Media menyebutnya sebagai "Perjamuan Triliun Dollar", karena total nilai pasar perusahaan-perusahaan yang hadir sangatlah fantastis. Namun, hal paling menarik dari jamuan tersebut bukanlah siapa yang duduk di kursi utama, atau berapa total kekayaan perusahaan-perusahaan tersebut.
+Pada 28 Mei 2026, Jensen Huang mengadakan perjamuan makan di Taipei. Media menyebutnya sebagai "Perjamuan Triliun Dolar", karena total kapitalisasi pasar perusahaan-perusahaan yang hadir sangatlah mengejutkan. Ini adalah narasi nilai pasar pada Mei 2026; pada akhir tahun 2026, nilai pasar NVIDIA telah turun setengah dari titik tertingginya, sehingga tingkat total kapitalisasi pasar saat ini berbeda dengan saat itu. Untuk membaca konteks perjamuan ini, Anda harus memutar balik waktu terlebih dahulu. Namun, hal yang paling layak diperhatikan dari perjamuan tersebut bukanlah siapa yang duduk di kursi utama, bukan pula berapa nilai gabungan perusahaan-perusahaan tersebut.
 
-Hal yang benar-benar layak diperhatikan adalah daftar tamu yang hadir.
+Yang benar-benar layak diperhatikan adalah daftar tamu yang hadir.
 
-Untuk manufaktur wafer ada Wei Zhe-jia (魏哲家) dari TSMC; untuk perakitan server AI dan rak server ada Liu Yang-wei (劉揚偉) dari Hon Hai, Lin Bai-li (林百里) dari Quanta, Lin Xian-ming (林憲銘) dari Wistron, dan Hung Li-ning (洪麗寗) dari Wiwynn. Untuk desain IC ada Tsai Li-hsing (蔡力行) dari MediaTek. Untuk daya dan pendinginan ada Zheng Ping (鄭平) dari Delta Electronics, Chiu Sen-pin (邱森彬) dari Lite-On, dan Shen Qing-xing (沈慶行) dari Auras Technology. Untuk papan induk dan merek terminal ada Shi Chong-tang (施崇棠) dari ASUS, Ye Pei-cheng (葉培城) dari Gigabyte, dan Chen Chun-sheng (陳俊聖) dari Acer. Kategori rantai pasok yang dicantumkan oleh Central News Agency dalam laporannya—mulai dari manufaktur wafer, pengemasan dan pengujian, modul pendingin, manajemen daya, papan induk, hingga perakitan ODM/EMS dan merek—hampir menyerupai diagram bedah dari sebuah server AI. [^1]
+Dalam manufaktur wafer terdapat Wei Zhe-jia dari TSMC; dalam perakitan server AI dan rak terdapat Liu Yang-wei dari Hon Hai, Lin Pai-li dari Quanta, Lin Hsien-ming dari Wistron, dan Hung Li-ning dari Wiwynn. Dalam desain IC terdapat Tsai Li-hsing dari MediaTek. Dalam catu daya dan pendinginan terdapat Cheng Ping dari Delta Electronics, Chiu Sen-pin dari Lite-On, dan Shen Ching-hsing dari AVC. Dalam papan induk dan merek terminal terdapat Shih Chung-tang dari ASUS, Yeh Pei-cheng dari Gigabyte, dan Chen Chun-sheng dari Acer. Kategori rantai pasokan yang dicantumkan oleh Central News Agency dalam laporannya—mulai dari manufaktur wafer, pengujian dan pengemasan (OSAT), modul pendingin, manajemen daya, papan induk, hingga perakitan kontrak dan merek—hampir menyerupai diagram penampang sebuah server AI yang dibongkar. [^1]
 
-![Jensen Huang memegang GPU RTX Blackwell dalam pidato utama CES 2025, dengan tulisan NVIDIA dan modul chip AI generasi baru terlihat di latar belakang panggung hitam](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
+![Jensen Huang memegang GPU RTX Blackwell dalam pidato utama CES 2025, di latar belakang panggung hitam terlihat tulisan NVIDIA dan modul chip AI generasi baru di tangannya](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
 
-_Jensen Huang menunjukkan GPU RTX Blackwell dalam pidato utama CES 2025. Gambar ini menarik "AI" dari antarmuka perangkat lunak kembali ke perangkat keras di tangan. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
+_Jensen Huang menunjukkan GPU RTX Blackwell dalam pidato utama CES 2025. Gambar ini menarik "AI" kembali dari antarmuka perangkat lunak ke perangkat keras fisik di tangan. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
 
-Itu bukan sekadar jamuan makan bisnis biasa. Itu seperti meletakkan sebuah pertanyaan di atas meja: Ketika seluruh dunia mengatakan AI membutuhkan Taiwan, apa sebenarnya yang mereka butuhkan?
+Itu bukan sekadar jamuan makan bisnis biasa. Perjamuan itu seolah meletakkan sebuah pertanyaan di atas meja: Ketika seluruh dunia mengatakan bahwa AI membutuhkan Taiwan, apa sebenarnya yang mereka butuhkan?
 
-Jawabannya bukan hanya satu perusahaan, juga bukan hanya satu chip. Ini lebih menyerupai sebuah jalur: dimulai dari kalimat "kita butuh lebih banyak daya komputasi AI", melewati chip, pabrik, pengemasan, listrik, pendinginan, papan induk, rak server, hingga akhirnya tiba di pusat data. Taiwan berdiri di beberapa titik kritis dalam jalur ini.
+Jawabannya tidak hanya terdiri dari satu perusahaan, juga tidak hanya berupa satu buah chip. Jawabannya lebih menyerupai sebuah jalur: dimulai dari kalimat "kita butuh lebih banyak daya komputasi AI", melewati chip, pabrik, pengemasan, listrik, pendinginan, papan induk, rak server, hingga akhirnya tiba di pusat data. Taiwan berdiri di beberapa titik krusial dalam jalur ini.
 
 ## Bayangkan AI sebagai Layanan yang Membutuhkan Tubuh
 
