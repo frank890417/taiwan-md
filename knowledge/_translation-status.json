@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T09:53:09+08:00",
-    "zhCommitHead": "cbef85009b",
+    "lastUpdated": "2026-12-19T09:58:08+08:00",
+    "zhCommitHead": "cf18b5f7d3",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 15,
         "metadata_stale": 19,
-        "missing": 151,
+        "missing": 150,
         "orphan": 0
       },
       "ko": {
@@ -107075,7 +107075,20 @@
           "reason": "same-commit"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Politics/taiwanization.md",
+          "translatedFrom": "Politics/本土化.md",
+          "sourceCommitSha": "2150f2f487",
+          "sourceContentHash": "sha256:afadd8bd8e43376a",
+          "sourceBodyHash": "sha256:ecd76791c3f1c072",
+          "translatedAt": "2026-12-19T08:10:06+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 19,
+          "bytes": 37154,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Politics/taiwanization.md",
@@ -117732,8 +117745,8 @@
           "sourceContentHash": "sha256:1dd5debe2ad2116a",
           "sourceBodyHash": "sha256:04eaaa65abb64854",
           "translatedAt": "2026-12-19T01:20:46.118556+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cf18b5f7",
+          "translationLastModified": "2026-12-19T09:53:09+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 42470,
@@ -122392,8 +122405,8 @@
           "sourceContentHash": "sha256:3f1dacee2a60357e",
           "sourceBodyHash": "sha256:a020b00a1c20dafa",
           "translatedAt": "2026-12-19T08:10:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cf18b5f7",
+          "translationLastModified": "2026-12-19T09:53:09+08:00",
           "inferred": false,
           "footnoteDefs": 18,
           "bytes": 46394,
@@ -155981,8 +155994,8 @@
           "sourceContentHash": "sha256:58b991be8ef989ec",
           "sourceBodyHash": "sha256:fd83b5fc7d626e81",
           "translatedAt": "2026-12-19T08:10:22+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cf18b5f7",
+          "translationLastModified": "2026-12-19T09:53:09+08:00",
           "inferred": false,
           "footnoteDefs": 20,
           "bytes": 50425,
