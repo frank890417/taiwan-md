@@ -1,6 +1,6 @@
 ---
-title: 'Der Aufstieg der KI-Insel: Der politische Rahmen für Künstliche Intelligenz in Taiwan'
-description: 'Ein Inselstaat, der mit der Strategie „Kleines Land, große KI-Strategie“ antwortet. Nachdem AlphaGo 2016 Lee Sedol mit 4:1 besiegt hatte, wurde 2017 ein nationales Programm mit einem geplanten Investitionsvolumen von etwa NT$16 Milliarden vorgestellt. 2018 begann der Betrieb der Taiwan AI School und die Universitäten NTU, NTHU und NCTU errichteten vier KI-Innovationsforschungszentren. Da TSMC Chips für KI-Giganten wie NVIDIA fertigt, hat sich der Halbleiter-Vorteil in eine Unverzichtbarkeit innerhalb der Lieferkette verwandelt. Der KI-Aktionsplan 2.0 zielt darauf ab, den Nutzen und die Wertschöpfung bis 2026 um über NT$250 Milliarden zu steigern; das „KI-Grundgesetz“ soll im Dezember 2025 die dritte Lesung erreichen. In weniger als zehn Jahren wurde ein Ökosystem von den Chips bis zur Anwendung aufgebaut, doch der Mangel an hochqualifizierten Fachkräften und die Spannungen bei den Datenregulierungen bleiben ungelöst – dieser Weg ist noch nicht vollendet.'
+title: 'Aufstieg der KI-Inselnation: Der politische Rahmen für Künstliche Intelligenz in Taiwan'
+description: 'Ein Inselstaat mit der „Großen Strategie für ein kleines KI-Land“: Nach AlphaGos Sieg gegen Lee Sedol im Jahr 2016 wurden 2017 nationale Pläne mit einem Volumen von ca. NT$16 Milliarden initiiert. Mit der Gründung der Taiwan AI School und vier Forschungszentren sowie der Auftragsfertigung für NVIDIA durch TSMC wurde ein unverzichtbares Ökosystem geschaffen. Das „AI Action Plan 2.0“ strebt bis 2026 eine Wertschöpfungssteigerung von über NT$250 Milliarden an.'
 date: 2026-03-19
 category: 'Technology'
 tags:
@@ -9,330 +9,330 @@ tags:
     'KI-Politik',
     'Halbleiter',
     'Technologiepolitik',
-    'Digitale Transformation',
+    'digitale Transformation',
     'Innovation',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-03-19
+lastVerified: 2026-12-18
 lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:a7c10594c7b6fcd2'
-sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-16T18:16:06.234245+00:00'
+sourceCommitSha: 'd5f49a444c'
+sourceContentHash: 'sha256:1c20959a1fe94ad1'
+sourceBodyHash: 'sha256:de03570f15136828'
+translatedAt: '2026-12-19T18:11:07+08:00'
 ---
 
-# Der Aufstieg einer KI-Inselnation: Der politische Rahmen für Künstliche Intelligenz in Taiwan
+# Aufstieg der KI-Inselnation: Der politische Rahmen für Künstliche Intelligenz in Taiwan
 
-## 30-Sekunden-Überblick
+> **30-Sekunden-Überblick:** Taiwan verfolgt im Bereich der Künstlichen Intelligenz (KI) eine „Große Strategie für ein kleines KI-Land“ und nutzt seine Vorteile in der Halbleiterfertigung sowie die vollständige ICT-Industriekette. Nach dem Schock durch AlphaGo im Jahr 2016 wurden schnell nationale KI-Förderprogramme gestartet. Durch die Gründung der Taiwan AI School, die Einrichtung von KI-Innovationsforschungszentren und den „AI Action Plan 2.0“ strebt das Land an, ein Zentrum für KI-Anwendungen und Talentförderung im asiatisch-pazifischen Raum zu werden. Angesichts des globalen Wettbewerbs nutzt Taiwan seine Halbleitertechnologie als „Schutzwall der Nation“, um Vorteile bei KI-Chips und Edge Computing auszubauen.
 
-Taiwan verfolgt in der KI einen „KI-Strategie der kleinen Nation" und nutzt seine Halbleiterfertigungsvorteile sowie die vollständige ICT-Branche. Nach dem Schock durch AlphaGo 2016 startete Taiwan rasch ein staatliches KI-Förderungsprogramm. Es gründete die Taiwan AI School und setzte AI-Innovationszentren ein, um den „AI Action Plan 2.0" zu realisieren, mit dem Ziel, zum KI-Zentrum für Anwendung und Talent in der Region zu werden. Angesichts des globalen KI-Wettbewerbs nutzt Taiwan seine Halbleitertechnologie als „Schutzberg" und entwickelt KI-Chips sowie Edge-Computing-Vorteile.
+**Schlüsselwörter**: Strategie für ein kleines KI-Land, Halbleitervorteil, Talentförderung, industrielle KI-Integration, Edge Computing
 
-**Schlüsselbegriffe**: KI-Strategie der kleinen Nation, Halbleitervorteil, Talentförderung, industrielle KI, Edge-Computing
+## Die Lehren von AlphaGo: Der entscheidende Moment für Taiwans KI-Erwachen
 
-## AlphaGos Lehre: Der entscheidende Moment der taiwanesischen KI-Erweckung
+### Ein historischer Wendepunkt im Jahr 2016
 
-### Der historische Wendepunkt 2016
+Im März 2016 besiegte AlphaGo von Google DeepMind den Spitzenprofi Lee Sedol mit 4:1. Dieser „Kampf Mensch gegen Maschine“ erschütterte nicht nur die Welt, sondern wurde zum entscheidenden Impuls für die KI-Entwicklung in Taiwan. Als die Welt sah, wie eine KI erstmals einen menschlichen Experten in einem komplexen Strategiespiel deklassierte, erkannte die technologische Elite Taiwans: Dies war nicht nur eine technische Evolution, sondern die „vierte industrielle Revolution“, die das globale Wettbewerbsgefüge verändern würde.
 
-Im März 2016 besiegte Googles DeepMind-AlphaGo mit 4:1 den Profi-Lee Sedol. Dieser „Mensch-gegen-Maschine-Kampf" schockierte die Welt und wurde zum Schlüsselmoment für Taiwans KI-Entwicklung. Als die Menschheit erstmals sah, wie KI in einem komplexen Strategiespiel die besten Menschen schlug, begann Taiwans Tech-Szene zu verstehen: Es geht nicht nur um technische Fortschritte, sondern um die „vierte industrielle Revolution", die die globale Wettbewerbslandschaft verändern kann.
+Die Bedeutung von AlphaGo lag darin, dass sie das Potenzial von Deep Learning und Big Data weit über den Erwartungen bewies, zeigte, dass KI komplexe Entscheidungen treffen kann, und ankündigte, dass Labortechnologien in industrielle Anwendungen übergehen würden. Für Taiwan war es der Weckruf: „Wer sich nicht transformiert, wird abgehängt“.
 
-AlphaGos Bedeutung liegt in mehreren Aspekten: Es bewies, dass Deep Learning und Big Data weit mehr können als erwartet, zeigte, dass KI komplexe Entscheidungen treffen kann, und verkündete, dass Labortechnologie nun in der Industrie angewendet wird — und gab Taiwan die Warnung: „Ohne Transformation wird man zurückfallen."
+### Der Moment des Erwachens
 
-### Taiwans KI-Erweckungsmoment
+Nach dem AlphaGo-Ereignis bildeten die Regierung und die Industrie Taiwans schnell einen Konsens: **Taiwan darf diese KI-Welle nicht verpassen**. Im August 2017 schlug der damalige Technologieminister Chen Liang-chi die „Große Strategie für ein kleines KI-Land“ vor, mit geplanten Investitionen von etwa NT$16 Milliarden innerhalb von vier bis fünf Jahren. Im Januar 2018 rief der Exekutiv-Yuan den „Taiwan AI Action Plan“ ins Leben. [^2][^3] Diese Entscheidung basierte auf der klaren Erkenntnis: Obwohl Taiwan ein kleiner Staat ist, besitzt er einzigartige technologische Vorteile und eine strategische Lage.
 
-Nach dem AlphaGo-Ereignis einigten sich Taiwan Regierung und Industrie schnell auf ein klares Ziel: **Taiwan darf diese KI-Welle nicht verpassen**. Im August 2017 stellte der Minister für Wissenschaft und Technologie, Chen Liangji, die „Strategie der kleinen Nation, große Strategie" vor, mit einem geplanten Budget von etwa 1,6 Milliarden NT$ innerhalb von vier bis fünf Jahren. Im Januar 2018 folgte der „Taiwan AI Action Plan" der Regierung. [^2][^3] Diese Entscheidung basiert auf einem klaren Verständnis: Obwohl Taiwan eine kleine Nation ist, verfügt es über einzigartige technologische Vorteile und strategische Positionen.
+## Taiwans einzigartiger Vorteil: Das Halbleiter-Ökosystem als strategisches Fundament
 
-## Taiwans einzigartige KI-Vorteile: Die strategische Grundlage des Halbleitersystems
+### Der natürliche Vorteil des Halbleiter-Ökosystems
 
-### Taiwans natürliche Vorteile im Halbleitersystem
+Der größte Wettbewerbsvorteil der KI-Entwicklung Taiwans resultiert aus der weltweit führenden Halbleiterfertigungskapazität. **TSMC (Taiwan Semiconductor Manufacturing Company)** ist nicht nur der weltweit größte Auftragsfertiger, sondern auch ein entscheidender Partner bei der Herstellung von KI-Chips:
 
-Taiwans größter Wettbewerbsvorteil in der KI-Entwicklung kommt von seiner weltweit führenden Halbleiterfertigung. **TSMC** ist nicht nur der größte Wafer-Fertiger der Welt, sondern auch ein Schlüsselpartner für KI-Chips:
+TSMC fertigt High-End-Chips für KI-Giganten wie NVIDIA, Google und Apple. Dieser Halbleitervorteil übersetzt sich direkt in eine Unverzichtbarkeit innerhalb der globalen KI-Lieferkette. Darauf aufbauend erweitern taiwanische Unternehmen ihre Aktivitäten in drei Richtungen: energieeffiziente Edge-AI-Chips, AIoT (Artificial Intelligence of Things)-Anwendungen und 5G+AI-Echtzeit-Infrastrukturen, was einen „Halbleiter × KI-Multiplikatoreffekt“ erzeugt.
 
-TSMC fertigt für KI-Riesen wie NVIDIA, Google und Apple hochwertige Chips. Der Halbleitervorteil wird direkt in die Unersetzlichkeit der KI-Lieferkette umgewandelt. Auf dieser Basis erweitern taiwanesische Unternehmen in drei Richtungen: niedrige Leistungs-KI-Chips für Edge-Computing, KIoT-Anwendungen und 5G+KI-Infrastrukturen für Echtzeit-Computing — und schaffen so eine Multiplikationseffekte von „Halbleiter × KI".
+### Die vollständige ICT-Industriekette
 
-### Das vollständige ICT-Ökosystem
+Taiwan verfügt über eine lückenlose ICT-Kette (Informations- und Kommunikationstechnologie) von der Chip-Entwicklung bis zur Systemintegration, was ideale Bedingungen für die Industrialisierung der KI bietet:
 
-Taiwan verfügt über eine vollständige ICT-Branche von der Chip-Designphase bis zur Systemintegration, was ideale Voraussetzungen für die Industrialisierung der KI bietet:
+| Branchensegment        | Beispielunternehmen       | KI-Anwendung                            |
+| :--------------------- | :------------------------ | :-------------------------------------- |
+| **Chip-Design**        | MediaTek, Realtek         | KI-Spezialchips, NPU                    |
+| **Wafer-Fertigung**    | TSMC, UMC                 | KI-Chips in fortschrittlichen Prozessen |
+| **Packaging & Test**   | ASE Group, Powertech      | Packaging und Testing von KI-Chips      |
+| **Systemmontage**      | Foxconn, Quanta, Inventec | KI-Server, Edge-Geräte                  |
+| **Software/Anwendung** | Trend Micro, ITRI         | KI-Cybersicherheit, Smart Applications  |
 
-| Branche                | Vertreter               | KI-Anwendung                            |
-| ---------------------- | ----------------------- | --------------------------------------- |
-| **Chip-Design**        | MediaTek, Realtek       | KI-spezifische Chips, NPU               |
-| **Wafer-Fertigung**    | TSMC, UMC               | Fortschrittliche Prozess-KI-Chips       |
-| **Verpackung & Test**  | SPIL, Powertech         | KI-Chip-Verpackung & Test               |
-| **Systemmontage**      | Foxconn, Quanta, Compal | KI-Server, Edge-Geräte                  |
-| **Software-Anwendung** | Trend Micro, III        | KI-Sicherheit, intelligente Anwendungen |
+## Nationale Strategie: Der politische Rahmen der „Großen Strategie für ein kleines KI-Land“
 
-## Staatliche Strategie: Die politische Architektur der „KI-Strategie der kleinen Nation"
-
-### Phase Eins: Gründungszeit (2017–2020)
+### Phase 1: Aufbauphase (2017–2020)
 
 **Taiwan AI Action Plan (2018–2021)** [^1]
 
-- **Budget**: jährlich 900–1 Milliarde NT$ geplant [^3]
-- **Fünf Strategien**: KI-Talent, Technologie, Plattform, Industrie, Institution
+- **Budget**: Geplante jährliche Investitionen von 9 bis 10 Milliarden NT$ [^3]
+- **Fünf Strategien**: KI-Talente, Technologie, Anwendungsbereiche, Industrie, Institutionen
 
-**Hauptergebnisse:**
+**Kernresultate des Aufbaus:**
 
 1. **Taiwan AI School** (gegründet 2018)
-   - Geleitet von Academia Sinica-Direktor Liao Junzhi, Academia Sinica-Mitglied und Harvard-Bill & Melinda Gates-Professor Kong Xiangzhong sowie Academia Sinica-Forscher Chen Shengwei [^4]
-   - Schaffung eines akademischen Kooperationsmodells für KI-Talentförderung
+   - Vorangetrieben durch Experten wie Liao Chun-chih (Direktor des Academia Sinica), Kong Xiang-chung (Professor am Harvard University) und Chen Sheng-wei (Forscher am Academia Sinica); Eröffnung im Januar 2018 [^4].
+   - Etablierung eines Modells zur Talentförderung durch Kooperation zwischen Industrie und Wissenschaft.
 
-2. **AI-Innovationszentren**
-   - Seit 2018 von der Wissenschaftsministerium an National Taiwan University, Tsing Hua University, National Chiao Tung University und National Cheng Kung University eingerichtet [^5]
-   - Forschungskooperationen mit der Industrie
+2. **KI-Innovationsforschungszentren**
+   - Das Technologieministerium errichtete ab 2018 an der NTU, NTHU, NYCU und NCKU jeweils ein KI-Innovationsforschungszentrum [^5].
+   - Forschungspläne in Zusammenarbeit mit der Industrie.
 
-3. **KI-Krankenhausprojekt**
-   - Beteiligt: National Taiwan University Hospital, Chang Gung Hospital
-   - Entwicklung medizinischer KI-Anwendungen und Datenmanagement
+3. **KI-Teaching Hospital Projekt**
+   - Beteiligung von Krankenhäusern wie dem NTU Hospital und dem Chang Gung Memorial Hospital.
+   - Entwicklung von medizinischen KI-Anwendungen und Data Governance.
 
-### Phase Zwei: AI Action Plan 2.0 (2023–2026)
+### Phase 2: AI Action Plan 2.0 (2023–2026)
 
 **AI Action Plan 2.0** [^1]
 
-- **GesamtZiel**: Effizienzsteigerung durch KI-Anwendung in der Industrie und Steigerung des KI-Hardware- und Software-Werts um mehr als 250 Milliarden NT$ [^1]
-- **Schwerpunkte**: präzise Gesundheit, intelligente Fertigung, intelligente Städte, digitale Regierung
+- **Gesamtziel**: Steigerung der wirtschaftlichen Vorteile durch KI-Integration sowie des Umsatzes von KI-Hardware und -Software um über NT$250 Milliarden [^1] (Planungszeitraum 2023 bis 2026; die offiziellen Abschlusszahlen für Dezember 2026 stehen noch aus).
+- **Schwerpunkte**: Präzisionsgesundheit, intelligente Fertigung, Smart Cities, digitale Governance.
 
-**Durchbrüche:**
+**Durchbruchartige Entwicklungen:**
 
 1. **Internationale KI-Kooperation**
-   - Aufbau von KI-Partnerschaften mit den USA, Japan und der EU
-   - Teilnahme an internationalen KI-Standardisierungen
+   - Aufbau von Partnerschaften mit den USA, Japan und der EU.
+   - Beteiligung an der internationalen Standardisierung von KI.
 
-2. **Beschleunigte industrielle KI-Anwendung**
-   - Einführung von KI in traditionelle Fertigung
-   - KI-Anwendungen in Finanzen, Einzelhandel und Logistik
+2. **Beschleunigung der industriellen KI-Integration**
+   - Transformation des traditionellen verarbeitenden Gewerbes durch KI.
+   - KI-Anwendungen in Dienstleistungssektoren wie Finanzen, Einzelhandel und Logistik.
 
-3. **Regulierungsumfeld**
-   - Überarbeitung des Datenschutzgesetzes
-   - Veröffentlichung von KI-Ethischen Richtlinien
-   - Etablierung von Sandbox-Mechanismen
+3. **Verbesserung des regulatorischen Umfelds**
+   - Überarbeitung des Datenschutzgesetzes.
+   - Veröffentlichung von KI-Ethikrichtlinien.
+   - Einrichtung von Regulatory Sandboxes.
 
-## Taiwans fünf strategische KI-Felder
+## Fünf strategische Bereiche der taiwanischen KI
 
-### 1. Präzise Gesundheit: Taiwans Vorsprung in medizinischer KI
+### 1. Präzisionsgesundheit: Globaler Vorreiter in medizinischer KI
 
-Taiwan verfügt durch seine Gesundheitsversicherungsdatenbank und hochwertiges medizinisches System über einzigartige Vorteile in medizinischer KI:
+Durch die Kombination aus den Big Data der nationalen Krankenversicherung und einem erstklassigen Gesundheitssystem besitzt Taiwan einzigartige Vorteile in der medizinischen KI:
 
-**Typische Ergebnisse:**
+**Repräsentative Erfolge:**
 
-- **Nationales Taiwan University Hospital**: Zusammenarbeit mit Tech-Unternehmen und Pharmafirmen zur Entwicklung von KI-gestützten Diagnose-Softwaren für diabetische Retinopathie, Genauigkeit über 95% [^6]
-- **Cloudwick**: Digitale Pathologie und medizinische Bild-KI, digitales Pathologie-Bildverwaltungssystem erhielt FDA-Zulassung der USA [^7]
+- **NTU Hospital**: Zusammenarbeit mit Technologie- und Pharmaunternehmen zur Entwicklung von KI-Software für die Diagnose der diabetischen Retinopathie, mit einer Genauigkeit von über 95 % [^6].
+- **CloudMile (Yunxiang Technology)**: Digitale Pathologie und medizinische Bildverarbeitung; das System zur Verwaltung digitaler Pathologiebilder hat die US-FDA-Zertifizierung erhalten [^7].
 
 **Wettbewerbsvorteile:**
 
-- Umfassende Datenbank der Gesundheitsversicherung
-- Hochwertiges medizinisches System
-- Relativ offenes Regulierungsumfeld
+- Umfassende Datenbank der nationalen Krankenversicherung.
+- Hochwertiges Gesundheitssystem.
+- Relativ offenes regulatorisches Umfeld.
 
-### 2. Intelligente Fertigung: Taiwans praktische Umsetzung von Industry 4.0
+### 2. Intelligente Fertigung: Taiwans Umsetzung von Industrie 4.0
 
-Taiwan verfügt in der Fertigungsindustrie über Vorteile in Präzisionsbearbeitung und Qualitätskontrolle. KI-Integration hat messbare Wettbewerbsvorteile geschaffen:
+Die taiwanische Fertigungsindustrie verfügt über Vorteile in der Präzisionsverarbeitung und Qualitätskontrolle; die Einführung von KI hat bereits zu quantifizierbaren Wettbewerbssteigerungen geführt:
 
 **Anwendungsbeispiele:**
 
-- **TSMC**: KI-optimierte Wafer-Fertigung, Steigerung der Ausbeute
-- **Foxconn**: Intelligente Fabrik-KI-Qualitätskontrolle
-- **Delta Electronics**: KI-Steuerungslösungen
+- **TSMC**: KI-Optimierung der Wafer-Prozesse zur Steigerung der Ausbeute.
+- **Foxconn**: KI-basierte Qualitätsprüfung in Smart Factories.
+- **Delta Electronics**: KI-Lösungen für die industrielle Automatisierung.
 
 **Technische Merkmale:**
 
-- Edge-Computing kombiniert mit Prozesssteuerung
-- Maschinelles Sehen für Qualitätskontrolle
-- Prädiktive Wartungssysteme
+- Kombination von Edge Computing mit Prozesssteuerung.
+- Machine Vision zur Qualitätskontrolle.
+- Predictive Maintenance (vorausschauende Wartung).
 
-### 3. Intelligente Stadt: Innovative Experimente in digitaler Regierung
+### 3. Smart Cities: Innovationsexperimente in digitaler Governance
 
-Taiwan ist dicht besiedelt und verfügt über eine ausgezeichnete digitale Infrastruktur, was intelligente Städte zur idealen Testumgebung für KI-Anwendungen macht:
+Die hohe Bevölkerungsdichte und die ausgebaute digitale Infrastruktur machen Taiwans Städte zu idealen Testfeldern für Smart-City-KI-Anwendungen:
 
-Zum Beispiel startete 2015 das Tainan City Government gemeinsam mit Far EasTone eine „Tainan 4G Smart City"-Initiative mit dem Ziel, innerhalb von drei Jahren 20 Anwendungen zu realisieren. [^8]
+Beispielsweise starteten die Stadtverwaltung von Tainan und der Mobilfunkanbieter Far EasTone im Jahr 2015 das „Tainan 4G Smart City Flagship Project“ mit dem Ziel, innerhalb von drei Jahren zwanzig Anwendungen zu implementieren. [^8]
 
-### 4. FinTech: Innovative Durchbrüche durch Aufsichtssandkästen
+### 4. Fintech: Durchbrüche in der Regulatory Sandbox
 
-Das Finanzmarktaufsichtsamt Taiwans etablierte das „Aufsichtssandkästen"-System, das FinTech und KI-Finanzinnovationen eine Testumgebung bietet:
+Die Finanzaufsichtsbehörde Taiwans hat ein „Regulatory Sandbox“-System etabliert, um Testumgebungen für FinTech und KI-Finanzinnovationen zu bieten:
 
 **Innovative Anwendungen:**
 
-- **KI-Risikokontrolle**: Kreditbewertung, Geldwäscheprävention
-- **Intelligente Asset Management**: Personalisierte Anlageberatung
-- **InsurTech**: Automatisierte Schadensregulierung, Versicherungsprodukt-Empfehlung
+- **KI-Risikokontrolle**: Kreditscoring, Geldwäscheprävention.
+- **Robo-Advisory**: Personalisierte Anlageberatung.
+- **InsurTech**: Automatisierung der Schadensregulierung, Versicherungsempfehlungen.
 
-### 5. Agrartechnologie: Taiwans Modell für präzise Landwirtschaft
+### 5. Agrartechnologie: Das taiwanische Modell für Precision Farming
 
-Durch Kombination von IoT-Sensoren und KI-Analyse entwickelte Taiwan intelligente Lösungen für kleine, hochwertige Landwirtschaftsbetriebe:
+Durch die Kombination von IoT-Sensoren und KI-Analysen hat Taiwan intelligente Lösungen für die kleinteilige, hochwertige Landwirtschaft entwickelt:
 
 **Technische Highlights:**
 
-- **KI-Schädlingsdiagnose**: Pflanzenbild-Erkennung
-- **Intelligente Gewächshäuser**: Automatische Umweltparametersteuerung
-- **Landwirtschaftliche Verkaufsprognosen**: Nachfragevorhersage und Preisanalyse
+- **KI-Schädlingsdiagnose**: Bilderkennung bei Nutzpflanzen.
+- **Smart Greenhouses**: Automatische Steuerung von Umweltparametern.
+- **Ernteprognosen**: Bedarfsvorhersage und Preisanalysen.
 
-## Talentförderung: Das Fundament der taiwanesischen KI-Entwicklung
+## Talentförderung: Das Fundament der KI-Entwicklung
 
-### Taiwan AI School: Branchenorientierte Talentförderung
+### Taiwan AI School: Branchenorientierte Talententwicklung
 
-Das Talentförderungsprogramm der Taiwan AI School schuf ein einzigartiges Training-Modell von „Ingenieur + KI":
+Das von der Taiwan AI School angeführte Programm nutzt ein einzigartiges „Engineer + AI“-Trainingsmodell:
 
 **Trainingsmerkmale:**
 
-- **Branchenorientiert**: Unterricht direkt auf Unternehmensbedarf zugeschnitten
-- **Praxisnah**: Abschlussarbeiten verknüpft mit echten Unternehmensprojekten
-- **Vielfältige Kanäle**: Technologie-Führung-Kurs, Manager-Kurs
+- **Branchenfokus**: Lehrpläne sind direkt auf die Bedürfnisse der Unternehmen zugeschnitten.
+- **Praxisorientierung**: Abschlussarbeiten basieren auf realen Problemstellungen aus der Industrie.
+- **Diverse Kanäle**: Programme für technische Führungskräfte und Manager.
 
-### KI-Innovationszentren an Universitäten
+### KI-Innovationsforschungszentren an Universitäten
 
-Seit 2018 etablierte das Wissenschaftsministerium KI-Innovationszentren an vier Universitäten, jeweils mit spezifischen Aufgabenbereichen: [^5]
+Das Technologieministerium errichtete ab 2018 an vier Universitäten Forschungszentren mit unterschiedlichen Schwerpunkten: [^5]
 
-| Universität                        | Forschungszentrum     | Verantwortungsbereich                       |
-| ---------------------------------- | --------------------- | ------------------------------------------- |
-| **National Taiwan University**     | KI-Innovationszentrum | KI-Kern-Technologie, Biotechnologie-Medizin |
-| **Tsing Hua University**           | KI-Innovationszentrum | Intelligente Fertigung                      |
-| **National Chiao Tung University** | KI-Innovationszentrum | Intelligente Dienstleistungen               |
-| **National Cheng Kung University** | KI-Innovationszentrum | Biotechnologie-Medizin                      |
+| Universität                                    | Forschungszentrum               | Verantwortlicher Bereich            |
+| :--------------------------------------------- | :------------------------------ | :---------------------------------- |
+| **National Taiwan University (NTU)**           | KI-Innovationsforschungszentrum | Kerntechnologien, Biotech & Medizin |
+| **National Tsing Hua University (NTHU)**       | KI-Innovationsforschungszentrum | Intelligente Fertigung              |
+| **National Chiao Tung University (NCTU/NYCU)** | KI-Innovationsforschungszentrum | Intelligente Dienstleistungen       |
+| **National Cheng Kung University (NCKU)**      | KI-Innovationsforschungszentrum | Biotech & Medizin                   |
 
-### Internationale Talentakquise
+### Gewinnung internationaler Talente
 
-Taiwan nutzt verschiedene Mechanismen zur Akquise internationaler KI-Talente:
+Taiwan nutzt verschiedene Mechanismen, um internationale KI-Talente anzuziehen:
 
-- **Yushan-Programm**: Anziehung führender KI-Forscher nach Taiwan
-- **Gesetz zur Beschäftigung ausländischer Fachkräfte**: Lockerung von Arbeitsgenehmigungen für KI-Talent
-- **Start-up-Visum**: Ermutigung internationaler KI-Teams zum Gründungsstart in Taiwan
+- **Yushan Scholar Programm**: Anziehung führender KI-Wissenschaftler nach Taiwan.
+- **Gesetz zur Anwerbung ausländischer Fachkräfte**: Erleichterte Arbeitsgenehmigungen für KI-Experten.
+- **Startup-Visa**: Förderung internationaler KI-Teams zur Gründung in Taiwan.
 
-## Branchenanwendung: Die praktische Umsetzung von KI in Taiwan
+## Industrielle Anwendung: Die praktische Umsetzung der KI in Taiwan
 
-### KI-Start-up-Ökosystem
+### Das KI-Startup-Ökosystem
 
-Die Anzahl der KI-Start-ups in Taiwan ist seit 2016 stark angestiegen:
+Die Anzahl der KI-Startups in Taiwan ist seit 2016 massiv gestiegen:
 
-**Typische KI-Start-ups:**
+**Repräsentative KI-Startups:**
 
-1. **Appier (Pai Xing Interactive)**
-   - Oft als „Taiwans erstes Einhorn" bezeichnet [^9]
-   - Börsengang am 3. März 2021 an der Tokioer Wertpapierbörse Mothers-Sektor [^10]
-   - Geschäftsfeld: KI und Datenanalyse
+1. **Appier**
+   - Wird oft als „Taiwans erstes Unicorn“ bezeichnet [^9].
+   - Börsengang an der Tokioter Börse im März 2021 [^10].
+   - Geschäftsbereiche umfassen KI und Datenanalyse.
 
-2. **Cloudwick**
-   - Digitale Pathologie und medizinische Bild-KI
-   - Digitales Pathologie-Bildverwaltungssystem erhielt FDA-Zulassung der USA und EU-IVDR-Zertifizierung [^7]
+2. **CloudMile (Yunxiang Technology)**
+   - Digitale Pathologie und medizinische Bildverarbeitung.
+   - Das System zur Verwaltung digitaler Pathologiebilder hat die US-FDA- und EU-IVDR-Zertifizierung erhalten [^7].
 
-### KI-Transformation großer Unternehmen
+### KI-Transformation in Großunternehmen
 
-Taiwan große traditionelle Unternehmen haben KI-Technologie großflächig implementiert:
+Traditionelle taiwanische Großkonzerne haben KI bereits in großem Maßstab implementiert:
 
-**Fertigungsmodelle:**
+**Beispiele aus der Fertigung:**
 
-- **TSMC**: KI-optimierte Fertigung
-- **Delta Electronics**: KI-Energieeinsparungslösungen
-- **AU Optronics**: KI-Qualitätskontrolle
+- **TSMC**: Prozessoptimierung durch KI.
+- **Delta Electronics**: KI-basierte Energieeffizienz-Lösungen.
+- **AUO**: KI-gestützte Qualitätsprüfung.
 
-**Dienstleistungsinnovation:**
+**Innovationen im Dienstleistungssektor:**
 
-- **Chunghwa Telecom**: KI-Kundenservice, Netzwerk-Optimierung
-- **Cathay United Holdings**: KI-Finanzberatung, Risikomanagement
-- **FamilyMart**: KI-Nachschub, Verbraucherverhaltensanalyse
+- **Chunghwa Telecom**: KI-Kundenservice, Netzwerkoptimierung.
+- **Cathay Financial Holding**: KI-Vermögensverwaltung, Risikomanagement.
+- **7-Eleven (Uni-President)**: KI-basierte Warenbestellung, Analyse des Konsumentenverhaltens.
 
-## Internationale Zusammenarbeit: Taiwans globale KI-Verbindungen
+## Internationale Kooperation: Die globale Vernetzung der taiwanischen KI
 
-### Taiwans KI-Kooperation mit den USA
+### Taiwan-USA KI-Kooperation
 
-**Wichtige Kooperationsbereiche:**
+**Wichtige Kooperationsprojekte:**
 
-- **Halbleiter-KI-Chips**: Enge Zusammenarbeit mit US-Tech-Riesen
-- **Cybersicherheit KI**: Gemeinsamer Kampf gegen Netzbedrohungen
-- **Medizinische KI**: FDA-Zulassung und Technologieaustausch
+- **Halbleiter-KI-Chips**: Tiefe Zusammenarbeit mit US-Technologiegiganten.
+- **KI-Cybersicherheit**: Gemeinsame Bekämpfung von Cyberbedrohungen.
+- **Medizinische KI**: Austausch über FDA-Zertifizierungen und Technologien.
 
-### Taiwans KI-Partnerschaft mit Japan
+### Taiwan-Japan KI-Partnerschaft
 
-**Kooperationsbereiche:**
+**Kooperationsfelder:**
 
-- **Intelligente Fertigung**: KI-Forschung und -Entwicklung bei Toyota, Panasonic in Taiwan
-- **Pflege-Technologie**: Reaktion auf die Herausforderungen einer alternden Gesellschaft
-- **Katastrophenschutz-KI**: Erdbeben- und Taifun-Warnsysteme
+- **Intelligente Fertigung**: KI-Forschung von Toyota und Panasonic in Taiwan.
+- **Elderly Care Tech**: Reaktion auf die Herausforderungen der alternden Gesellschaft.
+- **Katastrophenschutz-KI**: Frühwarnsysteme für Erdbeben und Taifune.
 
-### EU-KI-Ethik-Kooperation
+### EU-Kooperation bei KI-Ethik
 
-Taiwan hat Delegierte an EU-Diskussionen über KI-Ethikstandards teilnehmen lassen und KI-Ethik-Richtlinien domestisch veröffentlicht, wobei Menschenrechte und Transparenz in KI-Entwicklungsstandards einbezogen wurden.
+Taiwan entsendet Vertreter zu Diskussionen über EU-KI-Ethikstandards und hat nationale KI-Ethikrichtlinien veröffentlicht, die Menschenrechte und Transparenz in die KI-Entwicklung integrieren.
 
-## Herausforderungen und Chancen: Strategische Perspektive 2024–2030
+## Herausforderungen und Chancen: Strategischer Ausblick 2024–2030
 
-### Die wichtigsten Herausforderungen
+### Zentrale Herausforderungen
 
-Taiwan KI-Entwicklung steht vor vier zentralen Herausforderungen: Mangel an hochqualifizierten KI-Forschern und Wettbewerb um Talent mit Singapur und Festlandchina; Spannungen zwischen Datenschutzgesetzgebung und Datenoffenheitsanforderungen, was die Integration domänenübergreifender Daten erschwert; Komplexität der Lieferketten durch den US-China-Technologiekonflikt; ungleichmäßige KI-Implementierung in traditionellen Industrien und KMU, was zu digitalen Kluften führt.
+Die KI-Entwicklung Taiwans steht vor vier Kernproblemen: Ein Mangel an hochqualifizierten KI-Forschungstalenten, die mit Singapur und Festlandchina um Fachkräfte konkurrieren; Spannungen zwischen Datenschutzgesetzen und dem Bedarf an offenen Daten sowie Schwierigkeiten bei der branchenübergreifenden Datenintegration; die Komplexität der Lieferkettenwahl aufgrund des Technologiekriegs zwischen den USA und China; sowie eine ungleichmäßige Geschwindigkeit der KI-Adoption bei traditionellen Industrien und KMUs, was zu einer digitalen Kluft führt.
 
-### Zukünftige Entwicklungschancen
+### Zukünftige Chancen
 
-Die Welle der generativen KI eröffnet neue Anwendungsmöglichkeiten in spezifischen Branchen. Taiwan ist in Bereichen mit Daten und Testumgebungen wie Medizin, Fertigung und Landwirtschaft am besten positioniert. Im Edge-Computing-Bereich schafft die Verbreitung von 5G und die Intelligentisierung von IoT-Geräte enormen Chip-Bedarf, was perfekt zu den technischen Vorteilen von TSMC und MediaTek passt. Der globalen Trend zur Neuordnung der Lieferketten („Freundliche Lieferung") macht Taiwans Position als verlässlicher Partner wertvoller; das Ziel der Klimaneutralität schafft Märkte für KI-gestützte Energieeffizienz.
+Die Welle der generativen KI eröffnet neue Räume für vertikale Anwendungen. Taiwan hat in den Bereichen Medizin, Fertigung und Landwirtschaft die besten Voraussetzungen durch vorhandene Daten und Anwendungsfelder. Im Bereich Edge Computing wird die Verbreitung von 5G und intelligenten IoT-Geräten eine enorme Chipnachfrage auslösen, was genau den technologischen Stärken von TSMC und MediaTek entspricht. Der Trend zum „Friend-shoring“ (Umstrukturierung der Lieferketten hin zu vertrauenswürdigen Partnern) wertet Taiwans Position als verlässlicher Partner auf; zudem schafft das Ziel der Netto-Null-Emissionen neue Märkte für KI-gestützte Energieeffizienz.
 
-## Vision 2030: Taiwans KI-Blaupause
+## Vision 2030: Der Masterplan für ein „KI-Taiwan“
 
-### Strategische Ziele von „KI-Taiwan"
+### Strategische Ziele für „KI-Taiwan“
 
-Die offiziellen quantitativen Ziele bestehen aus zwei Ebenen: AI Action Plan 2.0 soll bis 2026 die Effizienzsteigerung durch KI-Anwendung in der Industrie und den Wert von KI-Hardware und -Software um mehr als 250 Milliarden NT$ erhöhen [^1]; 2025 veröffentlichte das Amt für Wissenschaft und Technologie den Plan „Neue zehn KI-Konstruktionen", mit dem Ziel, bis 2040 einen Wert von 15 Billionen NT$ zu schaffen [^11]. Die qualitativen Ziele konzentrieren sich auf die Entwicklung Taiwans zum KI-Zentrum für Anwendung in der Region, die Schaffung globaler Qualitätsstandards für KI + Fertigung sowie die Stärkung nachhaltiger Entwicklung durch KI-gestützte Resilienz.
+Die offiziellen quantitativen Ziele sind zweistufig: Das Ziel des AI Action Plan 2.0 ist es, die wirtschaftlichen Vorteile und den Umsatz von KI-Hardware/Software bis 2026 um über NT$250 Milliarden zu steigern [^1] (das Zieljahr 2026 ist erreicht; die finalen Zahlen für Dezember 2026 stehen noch aus). Die Regierung hat zudem 2025 die „Neuen Zehn Großen KI-Bauprojekte“ vorgeschlagen, mit dem Ziel, bis 2040 einen Wertschöpfungswert von NT$15 Billionen zu schaffen [^11]. Qualitativ liegt der Fokus darauf, ein Zentrum für KI-Anwendungen im asiatisch-pazifischen Raum zu werden, globale Qualitätsstandards für „KI + Fertigung“ zu setzen und die nachhaltige Entwicklung durch das Ziel einer resilienten KI-Gesellschaft zu stärken.
 
-### Wichtige strategische Maßnahmen
+### Zentrale strategische Maßnahmen
 
-1. **KI-Souveränität Cloud**
-   - Aufbau nationaler KI-Rechenressourcen
-   - Sicherstellung der Autonomie kritischer KI-Dienste
+1. **Aufbau einer staatlichen KI-Sovereign Cloud**
+   - Schaffung nationaler KI-Rechenressourcen.
+   - Sicherstellung der Autonomie bei kritischen KI-Diensten.
 
-2. **KI-Rechtsvorschriften**
-   - KI-Grundgesetz erhielt am 23. Dezember 2025 endgültige Zustimmung, Nationalrat für Wissenschaft und Technologie als Aufsichtsbehörde [^12]
-   - Übergreifende KI-Governance-Mechanismen
+2. **Perfektionierung der KI-Gesetzgebung**
+   - Das „Gesetz über die Grundlagen der Künstlichen Intelligenz“ wurde am 23. Dezember 2025 in der dritten Lesung verabschiedet; das National Science and Technology Council (NSTC) ist die zuständige Behörde [^12]. Es tritt am 16. Januar 2026 in Kraft [^13].
+   - Interministerielle KI-Governance-Mechanismen.
 
-3. **Internationale KI-Allianz**
-   - Vertiefung demokratischer KI-Partnerschaften
-   - Förderung internationaler KI-Standardisierung
+3. **Internationale KI-Allianzen**
+   - Vertiefung von Partnerschaften für demokratische KI.
+   - Förderung der internationalen Zusammenarbeit bei KI-Standards.
 
-4. **Allgemeine KI-Kompetenz**
-   - Verbreitung von KI-Grundausbildung
-   - Ausgleich digitaler Klupten
+4. **KI-Kompetenz für alle (AI Literacy)**
+   - Verbreitung von KI-Grundbildung.
+   - Überbrückung der digitalen Kluft.
 
-## Die globale Bedeutung des taiwanesischen KI-Modells
+## Die weltweite Bedeutung des taiwanischen KI-Modells
 
-Taiwans KI-Weg bietet ein Referenzmodell für die Strategie der „kleinen Nation, große Strategie": Durch Fokussierung auf Halbleitervorteile, Stärkung internationaler Zusammenarbeit und Schaffung branchenorientierter Talentförderung kann auch eine mittelgroße Wirtschaft in der KI einzigartige Positionen einnehmen.
+Taiwans Weg bietet ein Referenzmodell für eine „Große Strategie für ein kleines Land“: Durch die Konzentration auf Halbleiter-Vorteile, die Stärkung internationaler Kooperationen und eine branchenorientierte Talentförderung können auch kleine Volkswirtschaften eine unverzichtbare Position im KI-Sektor einnehmen.
 
-Taiwans Entwicklung zeigt auch eine weitere Dimension: In KI-Ethik-Richtlinien, Datenschutzrahmen und Aufsichtssandkästen versucht Taiwan, demokratische und transparente Prinzipien als Standards für KI-Entwicklung zu etablieren — im Gegensatz zu autoritären Modellen. Diese Haltung hat in globalen KI-Governance-Diskussionen Referenzwert, obwohl die Institutionalisierung noch nicht abgeschlossen ist und die Ergebnisse langfristig beobachtet werden müssen.
+Die Entwicklung zeigt zudem eine weitere Dimension: Bei der KI-Ethik, dem Datenschutz und den Regulatory Sandboxes versucht Taiwan, Standards für die KI-Entwicklung auf Basis demokratischer Transparenz zu setzen – ein Kontrast zu den Entwicklungsmodellen autoritärer Staaten. Diese Position ist für die globale Debatte über KI-Governance von Bedeutung, auch wenn der institutionelle Aufbau noch nicht abgeschlossen ist und die langfristigen Ergebnisse abgewartet werden müssen.
 
 ## Fazit
 
-Vom Schockmoment durch AlphaGo im Jahr 2016 bis zur Verbreitung der generativen KI im Jahr 2024 hat Taiwan in weniger als zehn Jahren ein KI-Ökosystem aufgebaut, das die Chipproduktion, die Talentförderung und industrielle Anwendungen umfasst. TSMC ist einer der Hauptauftragsfertiger für KI-Chips von Unternehmen wie NVIDIA, während die Taiwan AI School seit 2018 tausende von Ingenieuren und Managern in Fortbildungen geschult hat. In vertikalen Bereichen wie medizinischer KI, intelligenter Fertigung und Fintech gibt es bereits konkrete Anwendungsfälle.
+Vom Schock durch AlphaGo 2016 bis zur Verbreitung generativer KI im Jahr 2024 hat Taiwan in weniger als einem Jahrzehnt ein KI-Ökosystem aufgebaut, das von der Chipfertigung über die Talentförderung bis hin zu industriellen Anwendungen reicht. TSMC ist der Hauptauftragsfertiger für Chips von Unternehmen wie NVIDIA; die Taiwan AI School hat seit 2018 tausende Ingenieure und Manager ausgebildet; und in vertikalen Bereichen wie medizinischer KI, intelligenter Fertigung und Fintech gibt es bereits konkrete Erfolgsgeschichten.
 
-Dieser Weg ist jedoch noch nicht vollständig: Es mangelt weiterhin an hochqualifizierten Talenten für die KI-Forschung, das Spannungsfeld zwischen dem Schutz personenbezogener Daten und der Offenlegung von Daten ist noch nicht gelöst, und die Geschwindigkeit der KI-Adaption in kleinen und mittleren Unternehmen variiert stark. Dennoch hat Taiwan auf der Grundlage seiner Halbleiter-Expertise die Unverzichtbarkeit seiner KI-Lieferkette etabliert und sich durch seine Positionierung als „demokratischer Partner“ eine Nische im technologischen Wettbewerb zwischen den USA und China gesichert.
+Der Weg ist jedoch noch nicht vollendet: Es mangelt weiterhin an hochqualifizierten KI-Forschungstalenten, die Spannung zwischen Datenschutz und Datenoffenheit ist ungelöst, und die Geschwindigkeit der KI-Integration in KMUs variiert stark. Dennoch hat Taiwan auf Basis seiner Halbleiterstärke eine unverzichtbare Rolle in der KI-Lieferkette etabliert und sich im technologischen Wettbewerb zwischen den USA und China als „demokratischer Partner“ positioniert.
 
 **Weiterführende Literatur**:
 
-- [Taiwans KI-Entwicklung und zukünftige Strategien: Das Hardware-Ticket ist gelöst, wo findet die nächste Schlacht statt](/de/technology/artificial-intelligence-development-strategy) — Ein Artikel über politische Rahmenbedingungen sowie eine erzählende Perspektive: Zwei KI-Nobelpreise im Jahr 2024, ein Abendessen auf dem Ningxia-Nachtmarkt und die Lücken Taiwans auf der Software-Ebene.
-- [KI-Industrie](/de/technology/artificial-intelligence-industry) — Die Unternehmensperspektive: Wie Branchen wie Medizin, Fertigung und Finanzen KI in die Praxis umsetzen.
-- [TAIDE: 7 Milliarden Parameter gegen 175 Milliarden – Warum Taiwan dennoch eigene Sprachmodelle entwickelt](/technology/TAIDE) — Das vom National Science and Technology Council (NSTC) unterstützte Sprachmodell für traditionelles Chinesisch, von der Projektplanung im Jahr 2023 bis hin zu Anwendungen wie Shennong oder taiwanischen Robotern.
-- [Wu Che-yu](/de/people/che-yu-wu) — Wie ein New-Media-Künstler in einer „Ära der KI-generierten Flut“ als Uhrmacher bestehen bleibt; eine kreative Perspektive abseits der KI-Industrie.
-- [Taiwan AI School](/de/technology/taiwan-ai-academy) — Von Chen Sheng-wei und den 180 Millionen NT$ an privaten Spenden: Ein Blick darauf, wie die Talentproduktion außerhalb der staatlichen KI-Strategie die Lücken schließt.
+- [Taiwans KI-Entwicklung und zukünftige Strategien: Das Hardware-Ticket ist gelöst, wo findet der nächste Kampf statt?](/de/technology/artificial-intelligence-development-strategy) — Ein Artikel über Politik vs. Erzählung: Die Nobelpreise für KI 2024, das Essen auf dem Ningxia Night Market und die Lücke in der Software-Ebene Taiwans.
+- [Die KI-Industrie](/de/technology/artificial-intelligence-industry) — Die Unternehmensperspektive: Wie Branchen wie Medizin, Fertigung und Finanzen KI vor Ort einsetzen.
+- [TAIDE: 7 Milliarden Parameter gegen 175 Milliarden – Warum Taiwan eigene Sprachmodelle braucht](/de/technology/taide) — Das vom NSTC unterstützte traditionell chinesische Sprachmodell, von der Planung 2023 bis hin zu Anwendungen wie Shennong oder Tai-Sprach-Robotern.
+- [Wu Che-yu](/de/people/che-yu-wu) — Wie ein New-Media-Künstler im „Zeitalter der KI-Generierung“ als Uhrmacher bestehen bleibt; eine kreative Perspektive abseits der Industrie.
+- [Taiwan AI School](/de/technology/taiwan-ai-academy) — Ein Blick auf die Talentproduktion außerhalb staatlicher Strategien, basierend auf Chen Sheng-weis Weg und privaten Spenden in Höhe von 180 Millionen NT$.
 
 ## Referenzen
 
-[^1]: [Amt für Wissenschaft und Technologie „KI-Taiwan Action Plan" Offizielle Webseite](https://english.ey.gov.tw/News3/9E5540D592A5FECD/1dec0902-e02a-49c6-870d-e77208481667) — Offizielle Erläuterung des Taiwan AI Action Plans (2018–2021); siehe auch [Taiwan AI Action Plan 2.0 (2023–2026) Genehmigungsdokument](https://digi.nstc.gov.tw/File/7C71629D702E2D89) (Nationalrat für Wissenschaft und Technologie, Februar 2023), GesamtZiel: „Steigerung der Effizienz durch KI-Anwendung in der Industrie und Erhöhung des KI-Hardware- und Software-Werts um mehr als 250 Milliarden NT$"
+[^1]: [Offizielle Seite des Exekutiv-Yuans zum „AI Taiwan Action Plan“](https://english.ey.gov.tw/News3/9E5540D592A5FECD/1dec0902-e02a-49c6-870d-e77208481667) — Offizielle Erläuterung zum Taiwan AI Action Plan (2018–2021); siehe auch [Genehmigte Fassung des Taiwan AI Action Plan 2.0 (2023–2026)](https://digi.nstc.gov.tw/File/7C71629D702E2D89) (NSTC, Februar 2023), Gesamtziel: „Steigerung der wirtschaftlichen Vorteile durch KI-Integration sowie des Umsatzes von KI-Hardware und -Software um über NT$250 Milliarden“.
 
-[^2]: [Halbleiter-Mondlandung, Technologie-Wettbewerb Chen Liangji: 1,6 Milliarden NT$ für Taiwans KI — Future Media, 2017](https://www.gvm.com.tw/article/39819) — Minister für Wissenschaft und Technologie Chen Liangji stellte im August 2017 die Strategie der „kleinen Nation, große Strategie" vor, mit geplanten 1,6 Milliarden NT$ innerhalb von vier bis fünf Jahren
+[^2]: [Halbleiter-Offensive und Tech-Wettbewerb – Chen Liang-chi: 16 Milliarden für Taiwans KI — View Magazine, 2017](https://www.gvm.com.tw/article/39819) — Technologieminister Chen Liang-chi schlug Mitte August 2017 die „Große Strategie für ein kleines KI-Land“ mit geplanten Investitionen von ca. 16 Milliarden NT$ vor.
 
-[^3]: [Regierung startet KI-Aktionsplan, jährlich fast 1 Milliarde NT$ investiert — Science and Technology Daily, 18. Januar 2018](https://technews.tw/2018/01/18/taiwan-ai-operation-project-2018-2021/) — Der Taiwan AI Action Plan plant jährlich 900–1 Milliarde NT$
+[^3]: [Exekutiv-Yuan startet KI-Aktionsplan, jährliche Investitionen nahe 10 Milliarden — TechNews, 2018-01-18](https://technews.tw/2018/01/18/taiwan-ai-operation-project-2018-2021/) — Der Taiwan AI Action Plan sieht jährliche Investitionen von 9 bis 10 Milliarden NT$ vor.
 
-[^4]: [Vision und Mission der Taiwan AI School](https://aiacademy.tw/vision/) — Gründungsteam und Start im Januar 2018
+[^4]: [Vision und Mission der Taiwan AI School](https://aiacademy.tw/vision/) — Das Gründungsteam und die Eröffnung im Januar 2018.
 
-[^5]: [Einrichtung von KI-Innovationszentren an vier Universitäten, Wissenschaftsministerium investiert 1,6 Milliarden NT$ in fünf Jahren — Science and Technology Daily, 22. Dezember 2017](https://technews.tw/2017/12/22/taiwan-ai-research-center/) — Aufteilung der vier KI-Innovationszentren: NTU KI-Kern-Technologie und Biotechnologie-Medizin, NCKU Biotechnologie-Medizin, Tsing Hua Intelligente Fertigung, Chiao Tung Intelligente Dienstleistungen
+[^5]: [KI-Innovationszentren an vier Universitäten eingerichtet, Technologieminister investiert 16 Milliarden NT$ über 5 Jahre — TechNews, 2017-12-22](https://technews.tw/2017/12/22/taiwan-ai-research-center/) — Arbeitsteilung der Zentren: NTU (Kerntechnologie/Biotech), NCKU (Biotech), NTHU (Intelligente Fertigung), NCTU (Intelligente Dienste).
 
-[^6]: [Diabetische Blindheit 25-mal höher! NTU entwickelt KI-gestützte Diagnose-Software — TVBS Health 2.0, 2020](https://health.tvbs.com.tw/medical/325359) — Nationales Taiwan University Hospital entwickelte KI-gestützte Diagnose-Software für diabetische Retinopathie, Genauigkeit über 95%
+[^6]: [Diabetische Blindheit um das 25-fache erhöht! NTU entwickelt KI-Diagnosesoftware — TVBS Health 2.0, 2020](https://health.tvbs.com.tw/medical/325359) — Das NTU Hospital entwickelte eine KI-Software zur Diagnose der diabetischen Retinopathie mit über 95 % Genauigkeit.
 
-[^7]: [Markt für globale KI-Digitalpathologie im Wert von mehreren Milliarden! Cloudwick erhält Börsengang — Science and Technology Daily, 22. April 2026](https://technews.tw/2026/04/22/aetherslide/) — Cloudwick digitales Pathologie-Bildverwaltungssystem erhielt EU-IVDR- und FDA-Zertifizierung
+[^7]: [Angriff auf den globalen Milliardenmarkt für digitale Pathologie! CloudMile geht an die Börse — TechNews, 2026-04-22](https://technews.tw/2026/04/22/aetherslide/) — Das System zur Verwaltung digitaler Pathologiebilder von CloudMile erhielt EU-IVDR- und US-FDA-Zertifizierungen.
 
-[^8]: [Tainan City Government und Far EasTone starten Smart-City-Initiative, 20 Anwendungen innerhalb von drei Jahren live — Digital Era, 12. August 2015](https://www.bnext.com.tw/article/37018/BN-2015-08-12-132525-117) — Tainan 4G Smart City Leitprojekt
+[^8]: [Stadtverwaltung Tainan und Far EasTone starten Smart-City-Projekt, 20 Anwendungen innerhalb von 3 Jahren — Digital Age, 2015-08-12](https://www.bnext.com.tw/article/37018/BN-2015-08-12-132525-117) — Das Tainan 4G Smart City Flagship Project.
 
-[^9]: [Taiwan hat ein Einhorn? Appier-Geschäftsführer direkt: Egal, ob es ein Horn hat oder nicht — Digital Era, November 2019](https://www.bnext.com.tw/article/55645/about-appier-d-round) — Appier erhielt den Titel „Taiwans erstes Einhorn"
+[^9]: [Ein Unicorn in Taiwan? Appier CEO antwortet selbstbewusst: Es ist egal, ob es Hörner hat — Digital Age, 2019-11](https://www.bnext.com.tw/article/55645/about-appier-d-round) — Appier wurde als „Taiwans erstes Unicorn“ bezeichnet.
 
-[^10]: [Pai Xing Interactive — Wikipedia](https://zh.wikipedia.org/wiki/Appier) — Börsengang am 30. März 2021 an der Tokioer Wertpapierbörse Mothers-Sektor
+[^10]: [Appier — Wikipedia](https://zh.wikipedia.org/wiki/Appier) — Börsengang am 30. März 2021 an der Mothers-Plattform der Tokioter Börse.
 
-[^11]: [Zhuo Rongtai: Förderung der neuen zehn KI-Konstruktionen, Ziel 2040: 15 Billionen NT$ Wertschöpfung — Central News Agency, 20. Juni 2025](https://www.cna.com.tw/news/aipl/202506200074.aspx) — Wertschöpfungspotenzial der neuen zehn KI-Konstruktionen
+[^11]: [Cho Jung-tai: Neue zehn großen KI-Bauprojekte vorantreiben, Ziel: NT$15 Billionen Wertschöpfung bis 2040 — CNA, 2025-06-20](https://www.cna.com.tw/news/aipl/202506200074.aspx) — Wertschöpfungsziel der neuen zehn KI-Bauprojekte.
 
-[^12]: [Parlamentarische endgültige Zustimmung zum KI-Grundgesetz, Nationalrat für Wissenschaft und Technologie als Aufsichtsbehörde — Science and Technology Daily, 23. Dezember 2025](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — Endgültige Zustimmung zum KI-Grundgesetz
+[^12]: [Legislative verabschiedet KI-Grundsatzgesetz, NSTC ist zuständige Behörde — TechNews, 2025-12-23](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — Dritte Lesung des „Gesetzes über die Grundlagen der Künstlichen Intelligenz“.
+
+[^13]: [Legislative verabschiedet KI-Grundsatzgesetz, NSTC ist zuständige Behörde — CNA, 2025-12-23](https://www.cna.com.tw/news/aipl/202512230036.aspx?topic=3396) — Das Gesetz wurde am 23. Dezember 2025 in dritter Lesung verabschiedet und tritt am 16. Januar 2026 in Kraft.
