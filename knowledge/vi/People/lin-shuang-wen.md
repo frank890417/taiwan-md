@@ -1,18 +1,18 @@
 ---
-title: 'Lâm Sương Văn: Hoàng đế của La Hán Giảo, nhưng không thể làm vua của Đài Loan'
-description: 'Sau Chu Nhất Quý, vị lãnh tụ này của Thiên Địa Hội từ Đại Lý khởi nghiệp, năm 1787 lãnh đạo cuộc khởi nghĩa nông dân, một thời quét sạch Đài Loan, nhưng sau một năm thất bại do sự phân chia giữa các nhóm người Chương Châu, Tuyên Châu, Khách Gia, cuối cùng bị xử tử bằng hình thức linh chi. Ngoài ra, sau khi ông qua đời còn xảy ra những việc gì nữa.'
+title: 'Lâm Sảng Văn: Vị hoàng đế của tầng lớp "La Hán Cước", nhưng chẳng thể trở thành vua của Đài Loan'
+description: 'Thủ lĩnh Thiên Địa Hội xuất thân từ nghề bổ khoái, năm 1773 vượt biển từ Chương Châu đến định cư tại Đại Lý Khôi. Năm 1787, dưới áp lực thanh trừng của quan phủ, ông đã khởi nghĩa, đánh chiếm Chương Hóa rồi tự phong Đại nguyên soái, lập niên hiệu "Thuận Thiên", tiến quân từ Trúc Trạm đến Chư La, trở thành một trong những cuộc biến loạn dân sự quy mô lớn nhất thời nhà Thanh. Tuy nhiên, do nguồn gốc Chương Châu khiến ông bị các lực lượng nghĩa dân Tuyền Châu và người Khách Gia cùng triều đình liên thủ vây quét; sau khi Phúc Khang An đến Đài Loan, lực lượng dân binh tan rã, ông bị bắt tại Lão Cù Kỳ, Miêu Lịch, giải về Bắc Kinh chịu hình phạt lăng trì, thân tộc cũng bị liên lụy. Triều đình nhà Thanh đã nhận ra lợi ích từ sự chia rẽ sắc tộc và áp dụng chính sách "chia để trị" kể từ đó; trong khi con đường Sảng Văn tại Đại Lý cho đến nay vẫn còn lưu giữ cái tên này.'
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lâm Sương Văn',
+    'Lâm Sảng Văn',
     'Lịch sử Đài Loan',
-    'Thời kỳ cai trị của nhà Thanh',
-    'Khởi nghĩa nông dân',
+    'Thời kỳ Thanh trị',
+    'Biến loạn dân sự',
     'Đại Lý',
-    'Sự kiện Lâm Sương Văn',
-    'Trị lý Đài Loan',
+    'Sự kiện Lâm Sảng Văn',
+    'Quản trị Đài Loan',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -35,153 +35,155 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '35697babb9'
-sourceContentHash: 'sha256:75540e2637099df6'
-sourceBodyHash: 'sha256:8f50f19bc6275741'
-translatedAt: '2026-12-07T23:54:15.876211+00:00'
+sourceCommitSha: 'b490ef2cf9'
+sourceContentHash: 'sha256:d5944d4b7a8d5162'
+sourceBodyHash: 'sha256:ec0089e022e1cf75'
+translatedAt: '2026-12-19T08:10:22+08:00'
 ---
 
-# Lâm Sương Văn: Hoàng đế La Hán Giảo, nhưng không làm được vua của Đài Loan
+# Lâm Sảng Văn: Vị hoàng đế của tầng lớp "La Hán Cước", nhưng chẳng thể trở thành vua của Đài Loan
 
-> **Tóm tắt 30 giây:** Trên đường Sương Văn tại Đại Lý, Đài Trung, phía sau là một người đàn ông đã khởi xướng một trong những cuộc nổi dậy dân biến quy mô lớn nhất dưới triều Thanh. Năm 1787, ông lãnh đạo hội Thiên Địa Hội bí mật chủ đạo cuộc nổi dậy, từ Chương Hóa một đường席卷 đến Chiayi. Nhưng cuối cùng không chống nổi các đội "Nghĩa dân" của các nhóm dân tộc đối địch khắp nơi, bị bắt và giải송 đến Bắc Kinh xử tử bằng hình ling chi.
+> **Tóm tắt trong 30 giây:** Tại đường Sảng Văn ở Đại Lý, Đài Trung, ẩn sau cái tên ấy là một người đàn ông đã phát động một trong những cuộc biến loạn dân sự quy mô lớn nhất thời nhà Thanh. Năm 1787, ông dẫn dắt tổ chức bí mật Thiên Địa Hội chủ đạo cuộc khởi nghĩa, quét qua từ Chương Hóa đến Gia Nghĩa. Tuy nhiên, cuối cùng ông không địch nổi các đội quân "nghĩa dân" từ các sắc tộc đối địch tại địa phương, sau khi bị bắt đã bị giải về Bắc Kinh và chịu án lăng trì.
 
 ## Một con đường ở Đài Trung
 
-Từ ga Đài Trung của Đài Thiết đi theo tuyến tỉnh lộ 3, sau khi qua một con suối nhỏ, không khó phát hiện con đường lớn tuyến 3 này xung quanh nhà cao tầng mọc lên, có xe máy ô tô bận rộn giao hàng, cặp đôi thời trang đến dạo phố, cũng như các bà mẹ đẩy xe con mua sắm. Mức độ phồn hoa không kém gì khu vực quanh ga Đài Trung. Từ con đường lớn này rẽ sang phía tây, bạn sẽ phát hiện một con đường tên khá thú vị, gọi là "đường Sương Văn". Bên cạnh còn có một trường học, gọi là "Trung học cơ sở Sương Văn"——
+Đi dọc theo Quốc lộ 3 từ ga Đài Trung của đường sắt Đài Loan, băng qua một con suối nhỏ, không khó để nhận thấy xung quanh trục đường chính này là các tòa nhà cao tầng san sát, có xe cộ tấp nập giao hàng, những cặp đôi sành điệu đang dạo phố, và cả những người mẹ đang đẩy xe nôi mua sắm. Mức độ phồn hoa không kém gì khu vực gần ga Đài Trung. Đi về phía Tây của con đường lớn này, bạn sẽ thấy một cái tên khá thú vị: "đường Sảng Văn" (Shuangwen Road). Bên cạnh còn có một ngôi trường mang tên "Trường Trung học cơ sở Sảng Văn" ——
 
-Không, mảnh đất này không phải trung tâm thành phố. Đây là quận Đại Lý, trước đây là một phần của huyện Đài Trung, lúc đó gọi là thị xã Đại Lý; rồi, không, con đường này không liên quan gì đến phim truyền hình hay kịch vở; con đường này tên là đường Sương Văn, liên quan đến một người dân Đại Lý.
+Không, khu đất này không thuộc nội thành. Đây là quận Đại Lý, trước đây là một phần của huyện Đài Trung, thời đó gọi là thành phố Đại Lý; và không, con đường này chẳng liên quan gì đến phim ngôn tình hay truyện sảng văn cả; lý do con đường này mang tên Sảng Văn có liên quan mật thiết đến một người dân Đại Lý.
 
-Người dân Đại Lý này tên là Lâm Sương Văn, chính là nhân vật chính của bài viết này.
+Người dân Đại Lý đó chính là Lâm Sảng Văn (Lin Shuangwen), nhân vật chính của bài viết này.
 
-## Cuộc đời "nhập cư trái phép" kiểu slash
+## Cuộc đời "đa năng" của kẻ vượt biên
 
-Hãy cùng quay lại mấy trăm năm trước trên mảnh đất này. Lúc bấy giờ, nơi đây dựa theo một con sông lớn, những chiếc 뗏 tre được buộc ở cột gỗ chờ khởi hành. Vì thế người xưa gọi mảnh đất này là 「大里杙」; mà 「大里」 là tên mà người bản địa gọi mảnh đất này. Lúc bấy giờ triều Thanh không mấy quan tâm đến Đài Loan, lại ra lệnh đàn ông không được mang vợ con sang Đài Loan; nên đàn ông hoặc không mang theo phụ nữ, hoặc lén lút mang theo phụ nữ dưới mắt quan viên. Vị Lâm Sương Văn của chúng ta, chính là năm 1773, từ tỉnh Phúc Kiến, Chiêu Châu, lén lút theo cha mẹ sang Đài Loan, cuối cùng định cư tại Đại Lý Địch.[^3]
+Hãy cùng quay trở lại vùng đất này hơn hai trăm năm trước. Khi đó, ven một dòng sông lớn, những chiếc bè tre được buộc vào cọc gỗ chờ ra khơi. Vì vậy, người thời đó gọi vùng đất này là "Đại Lý Khôi" (Dali Kui); còn "Đại Lý" là tên gọi của vùng đất này theo ngôn ngữ của người bản địa. Triều đình nhà Thanh khi ấy vốn không mấy mặn mà với việc quản lý Đài Loan, đã ra lệnh đàn ông không được đưa gia quyến sang đây; vì vậy đàn ông hoặc là đi một mình, hoặc là lén lút đưa vợ con dưới mắt quan lại. Lâm Sảng Văn của chúng ta, vào năm 1773, đã bí mật cùng cha mẹ từ Chương Châu, tỉnh Phúc Kiến vượt biển đến Đài Loan và cuối cùng định cư tại Đại Lý Khôi. [^3]
 
-Lúc đó hắn mới mười bảy tuổi.[^3]
+Khi đó ông mới mười bảy tuổi. [^3]
 
-Vị thiếu niên này ở Đài Loan cày ruộng, chăn bò, làm bắt nhanh — tức là cảnh sát ngày nay — còn tại đây tìm thấy một chỗ nương tựa tên là Thiên Địa Hội, sau đó率领 đám đông khởi xướng một cuộc nổi dậy dân biến lớn có thể sánh ngang với Chu Nhất Quý, Đãi Triều Xuân, gọi là ba cuộc dân biến lớn. Cuối cùng hắn thất bại, bị bắt, bị xử tử tại Bắc Kinh.[^3]
+Cậu thiếu niên này tại Đài Loan đã làm đủ nghề từ cày ruộng, chăn bò cho đến làm bổ khoái — tức là cảnh sát ngày nay — và còn tìm thấy nơi nương tựa trong tổ chức Thiên Địa Hội, để rồi sau đó dẫn dắt đám đông phát động một cuộc biến loạn dân sự lớn thứ ba, có thể sánh ngang với Chu Nhất Quý (Zhu Yigui) và Đới Triều Xuân (Dai Chaochun). Cuối cùng ông thất bại, bị bắt và bị xử tử tại Bắc Kinh. [^3]
 
-## Tam giáo cửu lưu đều là phe nhóm của ta
+## Tam giáo cửu lưu đều là bằng hữu
 
-Nhân cách của người này ra sao? Từ các văn헌 cổ của Đài Loan来看——[^1]
+Tính cách của người này ra sao? Dựa trên các văn bản cổ về Đài Loan —— [^1]
 
-> Sương Văn sinh ra đã âm hiểm, gian trá. Trưởng thành, lẫn danh vào dịch vụ huyện Chương Hóa, lợi dụng cơ hội kết giao những thanh niên vô làn. Phàm ai bị giam cầm, Sương Văn đều lấy tiền ra cứu. Bởi vậy lay động lòng người cùng quê. - 《平臺紀事本末》
-> Thiếu năm làm bắt nhanh huyện, gian trá hung hãn, kết đảng với quan吏 gian tà, nhân viên tham nhũng, lòng tư không lường được. Sau bỏ việc bắt nhanh, thường với những kẻ nhàn rỗi, côn đồ âm thầm cướp bóc, liên tiếp gây hại cho dân. - 《海濱大事記》
+> Sảng Văn sinh ra đã có tính âm hiểm xảo quyệt. Khi trưởng thành, hắn làm việc tại huyện Chương Hóa, càng thêm âm mưu kết giao với đám lưu manh thiếu niên. Phàm là những kẻ vướng vào lao lý, Sảng Văn đều bỏ tiền túi ra giúp đỡ. Chính vì thế mà hắn thu phục được dân chúng trong vùng. - _Bình Đài Kỷ Sự Bản Mạt_
+> Thuở trẻ làm bổ khoái huyện, tính cách xảo trá hung hăng, cấu kết với đám lại nhũng và quan lại tham lam, ý đồ khó lường. Sau đó rời bỏ chức bổ khoái, dẫn đầu đám lưu manh đi cướp bóc, gây hại cho dân chúng liên tiếp. - _Hải Tân Đại Sự Ký_
 
-> **📝 Ghi chú người biên soạn**
-> Tất nhiên, rất khó nghe. Với cuộc động loạn lớn của Lâm Sương Văn, triều Thanh恨不得 giết hắn nghìn dao, sau chết viết sử cũng không tha hắn. Nhưng từ đây có thể biết, Lâm Sương Văn là một người biết dùng tiền cứu người khỏi tù, quan hệ với quan viên khá tốt, còn được những người Hán yêu quý. Sau khi Lâm Sương Văn gia nhập Thiên Địa Hội cũng khá được欢迎, cuối cùng trở thành một lực lượng xung kích triều Thanh.
+> **📝 Ghi chú của người biên soạn**
+> Tất nhiên, những lời này nghe rất khó lọt tai. Với việc gây ra đại loạn, triều đình nhà Thanh hận không thể băm vằn Lâm Sảng Văn thành ngàn mảnh, và ngay cả khi viết sử sau này cũng không tha cho ông. Nhưng từ đây có thể thấy, Lâm Sảng Văn là người biết dùng tiền để cứu giúp những kẻ đang lâm nguy, có quan hệ tốt với quan lại, và còn được lòng tầng lớp "La Hán Cước". Sau khi gia nhập Thiên Địa Hội, ông rất được lòng mọi người và cuối cùng trở thành một động lực mạnh mẽ tấn công triều đình nhà Thanh.
 
-## Bình Huỳnh Quế Trên Biển
+## Thùng thuốc súng trên biển
 
-Đợi đã, ai là La Hán Giảo? Thiên Địa Hội là gì? Đại Động Loạn là gì?
+Khoan đã, "La Hán Cước" là ai? Thiên Địa Hội là gì? Và đại loạn là thế nào?
 
-Trước hãy tạm dừng cuộc đời ông ta, để xem xét Đài Loan thời bấy giờ là nơi như thế nào. Điều này buộc phải quay lại nói về những người đàn ông không mang theo phụ nữ như đã đề cập — những người đàn ông không có phụ nữ đến Đài Loan, không có gia đình, không có kỹ năng nghề nghiệp, và cũng vì người quá đông nên không có ruộng đất. Đa số những người đàn ông này tàu đậu sang Đài, đương nhiên cũng không có khái niệm tuân pháp. Vì vậy họ đến Đài Loan chỉ du thủ hảo nhàn, cờ bạc xong thì đánh nhau. Với ai đánh nhau? Nhiều lắm — người Hán giữa Chương Châu, Toàn Châu, người Khách Gia sẽ đánh nhau nội bộ, còn phải đánh với người bản địa bên ngoài — muốn đánh nhau thì phải tụ tập thành nhóm mới thắng được, nên thời nhà Thanh có rất nhiều hội bái bả kết nghĩa. Những người này, chính là những kẻ mà hậu thế gọi là 「La Hán Giảo」。[^1]
+Hãy tạm dừng cuộc đời ông ấy lại một chút để xem Đài Loan thời đó là nơi như thế nào. Điều này dẫn chúng ta quay lại câu chuyện về những người đàn ông không mang theo phụ nữ phía trên —— những người đàn ông không có gia quyến, không có kỹ năng nghề nghiệp, và vì quá đông đúc nên cũng chẳng có ruộng đất. Đa số họ đều vượt biên trái phép đến Đài Loan, dĩ nhiên là không có khái niệm tuân thủ pháp luật. Vì vậy khi đến Đài Loan, họ sống đời du đãng, đánh bạc xong là đánh nhau. Đánh với ai? Rất nhiều đối tượng —— giữa những người Hán, các nhóm Chương Châu, Tuyền Châu và người Khách Gia sẽ đấu đá lẫn nhau, lại còn phải đấu với cả người bản địa bên ngoài —— mà muốn đánh nhau thì phải lập hội mới thắng được, vì thế thời nhà Thanh có rất nhiều bang phái kết nghĩa. Những người này chính là tầng lớp sau này gọi là "La Hán Cước" (Luo Han Jiao). [^1]
 
-Triều Thanh不管 à? Đúng,不管 — triều Thanh chỉ mong mảnh đất này đừng loạn thôi. Do đó Đài Loan khắp nơi đầy tham quan ô lại, thậm chí tống tiền dân thường. Dù chính phủ cấm tụ tập, mọi người vẫn tụ tập như không có chuyện gì. Thậm chí cả Lâm Sương Văn cũng từng là bổ nhanh. [^1]
+Triều đình có quản không? Có, họ không quản —— triều đình chỉ mong vùng đất này đừng loạn là được. Do đó Đài Loan đầy rẫy tham quan ô lại, thậm chí còn tống tiền dân thường. Dù chính quyền nói không được lập hội, mọi người vẫn cứ lập. Thậm chí ngay cả Lâm Sảng Văn cũng từng là một bổ khoái. [^1]
 
-> **📝 Ghi Chú Người Biên Soạn**
-> Vậy Đài Loan thời bấy giờ, đúng ra là nơi như thế nào? Theo từ ngữ ngày nay, đây là nơi khắp nơi là đàn ông độc thân, thích thành bang phái, còn rất hay dùng mạnh (17 của 8+9), phía trên cũng toàn là những tham quan ô lại không có khái niệm pháp trị, không quan tâm chỉ muốn tham nhũng một phen. Nếu là quận Đại Lĩ hiện nay, mọi người có thể dùng phiếu bầu, truyền thông, hoặc biểu tình抗 nghị để phát tiết cơn giận; nhưng thời bấy giờ tại Đại Lĩ Địch, mọi người chỉ có thể thành phe khái đấu thôi.
+> **📝 Ghi chú của người biên soạn**
+> Vậy Đài Loan thời đó là nơi như thế nào? Theo cách dùng từ hiện nay, đây là nơi đầy rẫy những gã độc thân, thích lập băng đảng, rất trọng "anh em xã hội", cấp trên thì toàn là đám tham quan ô lại không có khái niệm pháp trị, chỉ muốn vơ vét một mẻ lớn. Nếu là quận Đại Lý ngày nay, mọi người có thể dùng lá phiếu, truyền thông hoặc biểu tình để trút giận; nhưng tại Đại Lý Khôi thời đó, mọi người chỉ còn cách lập bang phái để đấu vũ trang.
 
-Tiếp theo hãy nói về Thiên Địa Hội. Đây là một tổ chức bí mật khởi nguồn từ Tứ Xuyên, truyền đến Quảng Đông, Triệu An, cuối cùng du nhập vào Đài Loan, phát triển mạnh khắp nơi. Triều Thanh đương nhiên không thích Đài Loan có người tụ tập thành nhóm, nhưng không ai quan tâm — trong xã hội khắp nơi khái đấu lại vô lệ dựa dẫm, Lâm Sương Văn cần một tổ chức có thể giúp đỡ mình, mà Thiên Địa Hội có thể cùng nhau chia sẻ 환難, chính như vậy đã thỏa mãn nhu cầu của Lâm Sương Văn. Mặt khác, Lâm Sương Văn mang khí chất giang hồ, trong Thiên Địa Hội cũng rất được nể, cuối cùng ông tự nhiên trở thành lãnh袖 của Thiên Địa Hội. [^1]
+Tiếp theo hãy nói về Thiên Địa Hội. Đây là một tổ chức bí mật vốn đã rất nổi tiếng ở vùng Chương Châu, Tuyền Châu thuộc Phúc Kiến, sau đó theo dòng người di cư vào Đài Loan và phát triển mạnh mẽ khắp nơi. [^3] Triều đình tất nhiên không thích việc có người lập hội tại Đài Loan, nhưng chẳng ai quan tâm cả —— trong một xã hội đầy rẫy các cuộc đấu vũ trang và thiếu sự nương tựa, Lâm Sảng Văn cần một tổ chức có thể giúp đỡ mình, và Thiên Địa Hội với tinh thần tương trợ lúc hoạn nạn đã đáp ứng được nhu cầu đó. Mặt khác, một người có khí chất giang hồ như Lâm Sảng Văn cũng rất được lòng trong Thiên Địa Hội, và cuối cùng ông tự nhiên trở thành thủ lĩnh của tổ chức này. [^1]
 
 ## Xung đột bên bờ sông
 
-Việc phải bắt đầu từ năm 1786, một vụ xung đột nhỏ xảy ra tại Đấu Liễu, Vân Lâm ngày nay.
+Mọi chuyện bắt đầu từ một cuộc xung đột nhỏ vào năm 1786 tại vùng Đậu Lục, Vân Lâm ngày nay.
 
-Ở đây có một cặp anh em, bắt đầu bất mãn vì chia tài sản và tranh giành tình yêu của cha. Bất mãn đến mức cuối cùng, họ tập hợp phe phái chuẩn bị đánh nhau. Tin tức truyền đến triều đình Thanh, đương nhiên phải bắt giữ. Kết quả, nhiều người bị bắt, một số người thì cướp tù giết quan. Những tên trốn tội cướp tù giết quan phần lớn bị bắt, nhưng một số người chạy đến Đại Lý, đầu hàng Thiên Địa Hội của Lâm Sương Văn. Triều đình Thanh quyết định bắt những người này, nhân dịp dọn dẹp Thiên Địa Hội. Cuộc loạn chia tài sản ở Vân Lâm này như vậy đã dính líu đến Thiên Địa Hội. [^1][^2]
+Tại đây có hai anh em bắt đầu bất hòa vì tranh chấp tài sản và sự quan tâm của người cha. Sự bất mãn lên đến đỉnh điểm khiến họ lập hội chuẩn bị đấu vũ trang. Tin tức này lọt đến tai triều đình, dĩ nhiên là phải bắt giữ. Kết quả là nhiều người bị bắt, một số kẻ khác lại cướp tù giết quan. Phần lớn tội phạm cướp tù giết quan đều bị bắt, nhưng có một số người đã chạy đến Đại Lý Khôi, đầu quân cho Thiên Địa Hội của Lâm Sảng Văn. Triều đình quyết định phải bắt hết những người này và nhân cơ hội đó dẹp tan Thiên Địa Hội. Cuộc loạn tranh chấp tài sản ở Vân Lâm cứ thế liên đới với Thiên Địa Hội. [^1][^2]
 
-Một cuộc xung đột sắp xảy ra.
+Một cơn bão xung đột đang cận kề.
 
-Ban đầu Thiên Địa Hội của Lâm Sương Văn cũng không có ý định khởi sự chống quan, thậm chí còn chạy đến Vụ Phong ngày nay để trú ẩn. Vấn đề là, những quan nhân này bắt được đảng nhân Thiên Địa Hội là đánh chết, dọc đường đốt nhà, còn tống tiền hối lộ. Nơi nào quân quan đến, dân cư khổ đau không thể tả. Vậy thì áp lực tại Đại Lý ngày càng lớn. [^1][^2]
+Vốn dĩ Lâm Sảng Văn và Thiên Địa Hội cũng không có ý định khởi nghĩa chống quan. Theo lời khai sau khi bị bắt, các bậc trưởng bối trong gia đình đã từng giấu ông vào núi, không cho ông ra ngoài. [^6] Vấn đề là, những quan viên này hễ bắt được thành viên Thiên Địa Hội là đánh chết họ, đốt nhà dọc đường, lại còn tống tiền đòi hối lộ. Nơi nào binh lính đến, nơi đó dân chúng khổ không thấu. Vì vậy áp lực tại Đại Lý Khôi ngày càng lớn. [^1][^2]
 
-Việc cuối cùng bùng nổ vào tháng 11 năm 1787. Lúc này, dân làng phẫn nộ cùng đảng nhân Thiên Địa Hội giết quan binh, rồi một không làm hai không休, công chiếm Tràng Hoa ngày nay. Đảng nhân Thiên Địa Hội hưng phấn như vậy tại Tràng Hoa, mời lãnh tụ của họ Lâm Sương Văn lãnh đạo. Vậy Lâm Sương Văn chỉ好 tại Tràng Hoa tự phong Đại Nguyên Soái, kiến niên hiệu 「Thuận Thiên」, rồi mặc triều phục hoàng đế, dưới đình đám quần chúng hô vạn tuế. [^1]
+Sự việc cuối cùng bùng phát vào cuối tháng 11 năm Càn Long thứ 51, tức là tháng 1 năm 1787 dương lịch. Lúc này, những dân làng phẫn nộ và các thành viên Thiên Địa Hội đã giết chết binh lính, sau đó quyết tâm làm tới cùng, đánh chiếm Chương Hóa ngày nay. Các thành viên Thiên Địa Hội đang hưng phấn đã mời thủ lĩnh Lâm Sảng Văn của họ lãnh đạo tại Chương Hóa. Thế là Lâm Sảng Văn đành phải tự phong làm Đại nguyên soái tại Chương Hóa, lập niên hiệu "Thuận Thiên", mặc lễ phục hoàng đế, trong khi đám đông bên dưới hô vang vạn tuế. [^1][^4]
 
-> **📝 Ghi chú người bảo tàng**
-> Khi đứng trên đình mặc triều phục, nghe tiếng hô hào của đám laohan, Lâm Sương Văn đang nghĩ gì? Anh vui hay sợ? Không ai biết, và cũng sẽ không ai biết.
+> **📝 Ghi chú của người biên soạn**
+> Khi mặc lễ phục đứng trên điện và đón nhận tiếng hô gọi của tầng lớp La Hán Cước, Lâm Sảng Văn đã nghĩ gì? Ông có vui không? Hay là đang sợ hãi? Không ai biết, và cũng sẽ chẳng ai biết được.
 
-## Lũy thành mang tên dân tộc
+## Pháo đài mang tên sắc tộc
 
-Sau khi được phong làm Nguyên soái, Lâm Sương Văn tập hợp đội quân tấn công Trúc Chiêm Thành ở phía Bắc và Trư La ở phía Nam. Sau đó, ở Trung bộ Đài Loan bắt đầu xuất hiện những người theo học Lâm Sương Văn, giết quan chiếm đất, phong Lâm Sương Văn làm vua. Lâm Sương Văn từng đánh đến Trư La, nhưng dừng lại ở Phủ Thành. Trúc Chiêm Thành là Tân Trúc ngày nay, Phủ Thành là Đài Nam, còn Trư La là đâu?[^1]
+Sau khi trở thành Nguyên soái, Lâm Sảng Văn lập đội tấn công thành Trúc Trạm ở phía Bắc và Chư La ở phía Nam. Tiếp đó, miền Trung Đài Loan bắt đầu xuất hiện những người học theo Lâm Sảng Văn, giết quan chiếm đất và tôn Lâm Sảng Văn làm vua. Lâm Sảng Văn có lúc đánh đến tận Chư La nhưng phải dừng bước tại phủ thành. Thành Trúc Trạm chính là Tân Trúc ngày nay, còn phủ thành là Đài Nam, nhưng Chư La hiện nay nằm ở đâu? [^1]
 
-Hãy để ta bán ải một chút.
+Hãy để tôi giữ bí mật một chút.
 
-Như đã nói trước, Đài Loan là nơi Chương Châu, Tuyên Châu, Khách Gia và người bản địa Đài Loan hỗn chiến. Lâm Sương Văn là người Chương Châu, nên người Tuyên Châu rất ghét hắn. Lộc Cảng lại là địa bàn của người Tuyên Châu, nên họ tổ chức nghĩa quân đẩy lùi quân Lâm. Phía Bắc, người Khách Gia cũng tập hợp liên quân với quan binh đánh bại quân Lâm, thu hồi Trúc Chiêm Thành. Mặt khác, nghĩa quân người Tuyên Châu liên hợp với nghĩa quân Khách Gia từng công hạ Chương Hóa Khỉnh thành. Trên đường phản công, cũng vì căm thù từ các cuộc đấu đá, thấy người Chương Châu là giết, thấy nhà người Chương Châu là đốt. Người Chương Châu đương nhiên cũng bắt đầu gia nhập phe Lâm Sương Văn. Chương Hóa Khỉnh từ trạng thái quan dân đối lập ban đầu, rơi vào trạng thái đấu đá biến tướng. Phía Nam, nghĩa quân cũng bắt đầu phản công, thu hồi lại Trư La.[^1][^2]
+Như đã nói trước đó, Đài Loan là nơi diễn ra sự tranh đấu dữ dội giữa người Chương Châu, Tuyền Châu, người Khách Gia và người bản địa Đài Loan. Lâm Sảng Văn là người Chương Châu, nên người Tuyền Châu rất ghét ông. Lộc Cảng lại là địa bàn của người Tuyền Châu, vì vậy họ đã lập đội nghĩa dân đánh lui quân Lâm. Ở phía Bắc, người Khách Gia cũng lập đội liên kết với quan binh để đánh bại quân Lâm và thu hồi thành Trúc Trạm. Ở một diễn biến khác, các nghĩa dân Tuyền Châu liên minh với nghĩa dân Khách Gia đã có lúc đánh chiếm được huyện thành Chương Hóa. Trên đường phản công, vì bất mãn với người Chương Châu trong các cuộc đấu vũ trang, họ hễ thấy người Chương Châu là giết, thấy nhà người Chương Châu là đốt. Người Chương Châu dĩ nhiên cũng bắt đầu gia nhập phe Lâm Sảng Văn. Do đó, huyện Chương Hóa từ thế đối lập giữa quan và dân đã rơi vào cảnh đấu đá sắc tộc biến tướng. Các nghĩa dân ở phía Nam cũng bắt đầu phản công, thu hồi lại Chư La. [^1][^2]
 
-Thanh triều đương nhiên cũng vui vẻ tận dụng xung đột dân tộc tại Đài Loan, lớn lượng chiêu mộ nghĩa quân, lại trọng dụng người bản địa, nhằm đánh tan Lâm Sương Văn.[^4]
+Triều đình nhà Thanh tất nhiên cũng rất sẵn lòng lợi dụng sự xung đột sắc tộc tại Đài Loan, huy động các đội quân nghĩa dân và trọng dụng người bản địa nhằm đánh tan Lâm Sảng Văn. [^4]
 
-## Kinh thành hồi ứng
+## Phản ứng từ kinh thành
 
-Hoàng đế Càn Long rất nhanh chú ý đến "sự tích" của Lâm Sương Văn. Ban đầu ông phái Hoàng Thực Giản phản công, Nhậm Thừa Ân cũng tự nguyện dẫn quân, nhưng hai người quá tiêu cực, lùi chụp nhau quan sát, hoàn toàn chọc giận Càn Long, nên thay bằng Thường Thanh đến Đài. Thường Thanh có chút thành quả, nhưng cuối cùng vẫn không bình định được Lâm Sương Văn. Vậy Càn Long chỉ nhờ Phúc Khang An mang tinh binh đến Đài. Lúc này, Trư La Khỉnh thành đã bị quân Lâm bao vây nửa năm, mạng treo sợi tóc. Phúc Khang An cuối cùng dùng kế phản công, cuối cùng cứu được Trư La lúc bấy giờ, sau đó thế như hái lộc, đánh tan quân dân quân của Lâm Sương Văn.[^1]
+Hoàng đế Càn Long nhanh chóng chú ý đến "chiến tích" của Lâm Sảng Văn. Ban đầu ông phái Hoàng Sĩ Giản đi phản công, Nhậm Thừa Ân cũng tự xin dẫn binh, nhưng cả hai đều quá thụ động, quan sát lẫn nhau, điều này đã làm Càn Long nổi giận, thế là đổi sang Thường Thanh đến Đài Loan. Thường Thanh có một vài thành tựu nhất định, nhưng cuối cùng vẫn không thể bình định được Lâm Sảng Văn. Vì vậy Càn Long đành mời Phúc Khang An dẫn theo đội quân tinh nhuệ đến Đài Loan. Lúc này, huyện thành Chư La đã bị quân Lâm bao vây hơn nửa năm, tính mạng ngàn cân treo sợi tóc. Cuối cùng Phúc Khang An dùng kế phản công, cứu được Chư La, sau đó với thế như gió quét lá mùa thu, đánh tan lực lượng dân binh của Lâm Sảng Văn. [^1]
 
-Khi Phúc Khang An suất quân đến Đài, Hoàng đế Càn Long chú ý đến nghĩa cử của Trư La thành, ban sắc lệnh đổi tên Trư La thành Gia Nghĩa, để khen ngợi người địa phương 「急公嚮義，眾志成城，應錫嘉名，以旌斯邑」—— đó chính là nguồn gốc tên "Gia Nghĩa". Trư La ngày xưa, chính là Gia Nghĩa ngày nay.[^1]
+Khi Phúc Khang An dẫn quân đến Đài Loan, Hoàng đế Càn Long đã chú ý đến nghĩa cử tại thành Chư La, nên đã hạ chiếu đổi tên Chư La thành Gia Nghĩa (Chiayi), để khen ngợi người dân địa phương "nóng lòng vì việc công, hướng tới nghĩa hiệp, đồng lòng như thành trì, xứng đáng được ban danh hiệu tốt đẹp để tôn vinh vùng đất này" —— và đó chính là nguồn gốc của cái tên "Gia Nghĩa". Chư La thời đó chính là Gia Nghĩa ngày nay. [^1]
 
 ## Tiếng kèn cuối cùng
 
-Khi Chư La biến thành Gia Nghĩa, Phúc Khang An đánh tan dân quân, những dân quân kháng cự bắt đầu dao động. Lâm Sương Văn quay về Vân Lâm Đẩu Lục trấn thủ, nhưng Phúc Khang An cuối cùng cũng không phải kẻ dễ đối phó. Sau khi ông tấn chiếm Vân Lâm, Lâm Sương Văn buộc phải trốn về Đại Lý, thậm chí đến Nam Đầu. Sau khi Nam Đầu bị tấn chiếm, ông lại lang thang trong núi rừng Đài Loan. Cuối cùng, Lâm Sương Văn tại Miêu Lịch bị nghĩa dân bắt獲. Sau vài lần dọn dẹp, sự kiện Lâm Sương Văn cuối cùng được bình định vào khoảng tháng 3 năm 1788. [^1]
+Khi Chư La trở thành Gia Nghĩa và Phúc Khang An đánh tan dân binh, các lực lượng kháng chiến bắt đầu dao động. Lâm Sảng Văn quay về trấn giữ Đậu Lục, Vân Lâm, nhưng Phúc Khang An rốt cuộc cũng không phải hạng vừa. Sau khi đánh chiếm Vân Lâm, Lâm Sảng Văn buộc phải chạy về Đại Lý rồi đến Nam Đầu. Sau khi Nam Đầu thất thủ, ông lại lẩn trốn trong núi rừng Đài Loan. Cuối cùng, Lâm Sảng Văn bị bắt tại khu vực Lão Cù Kỳ, Miêu Lịch ngày nay. Sau nhiều đợt truy quét, sự kiện Lâm Sảng Văn cuối cùng đã được bình định vào khoảng tháng 3 năm 1788. [^1]
 
-Sau khi bình định Lâm Sương Văn, Phúc Khang An và các quan viên khác cũng được phong tước và ban thưởng. Những nghĩa dân địa phương chống lại Lâm Sương Văn được ban chức danh, đỉnh dài, quân công và các phần thưởng khác, cuối cùng cũng có chỗ đứng tại Đài Loan. [^1]
+Sau khi bình định Lâm Sảng Văn, các quan viên như Phúc Khang An đã được ban tước vị và phần thưởng. Ở địa phương, những nghĩa dân phản kháng Lâm Sảng Văn cũng được ban chức danh, phẩm hàm, quân công và cuối cùng có được một chỗ đứng tại Đài Loan. [^1]
 
-Còn Lâm Sương Văn? Ông bị giải đến Bắc Kinh, xử tử bằng hình lăng trì — tức là dùng dao từng nhát một cạo thịt người, khiến hắn chịu đựng đau đớn, mất máu quá nhiều mà chết. Thanh triều cũng giết cha và em trai ông. Mộ tổ tiên của Lâm Sương Văn tại Chương Châu cũng bị đào bới. Còn hơn một trăm cậu bé Đài Loan cũng bị bắt đến Bắc Kinh làm thái giám. Còn những quan viên vô lực xử lý, cũng hoặc bị lưu đày hoặc bị giết. [^1][^5]
+Còn Lâm Sảng Văn thì sao? Ông bị giải về Bắc Kinh và chịu án lăng trì —— tức là bị cắt từng miếng thịt trên cơ thể, khiến ông phải chịu đựng đau đớn tột cùng và chết vì mất máu quá nhiều. Thân tộc của ông cũng bị liên lụy, mộ tổ tiên ở Chương Châu bị đào xới. Những bé trai dưới 15 tuổi trong gia đình những kẻ tham gia đều bị giải về Bắc Kinh để thiến, làm thái giám. Còn những quan lại không thể xử lý được thì hoặc bị giáng chức, hoặc bị giết. [^1][^5]
 
-> **📝 Ghi chú người bảo tàng**
-> Để xóa bỏ con người này, Thanh triều quả thực tàn khốc vô cùng.
+> **📝 Ghi chú của người biên soạn**
+> Để xóa sạch dấu vết của con người này, triều đình nhà Thanh có thể nói là cực kỳ tàn khốc.
 
-Sau đó, Phúc Khang An để cải cách trừ trừ, đã đề xuất không ít biện pháp cải thiện. Cuối cùng các biện pháp này có cải thiện xã hội Đài Loan không? Theo luận văn của La Vinh Minh, một số hiệu quả rất nhỏ, nhưng một số lại tác động lớn đến xã hội Đài Loan — ví dụ, tầng lớp tinh anh Đài Loan phát hiện có thể thông qua bình loạn, để nâng cao địa vị của mình trong xã hội. Vì vậy sau này họ toàn lực hỗ trợ tiêu diệt phiến loạn, để đạt được địa vị trong khoa cử. Điều này cũng hình thành hình ảnh tầng lớp tinh anh bản địa thời Thanh tại Đài Loan. [^1] Mặt khác, nhà nghiên cứu Viện Hàn lâm Kha Chí Minh, thì phát hiện Thanh triều đã nếm được lợi ích từ sự phân chia dân tộc Đài Loan, cũng khéo léo lợi dụng mâu thuẫn nội bộ của Đài Loan, thực hiện chính sách chia để trị. [^4]
+Sau Phúc Khang An, để thay đổi và loại bỏ các mầm mống tai họa, đã đưa ra không ít biện pháp cải thiện. Cuối cùng những biện pháp này có cải thiện được xã hội Đài Loan hay không? Theo luận văn của La Vinh Minh (Luo Rongming), có những biện pháp hiệu quả rất ít, nhưng có những biện pháp lại gây ảnh hưởng to lớn đến xã hội Đài Loan —— ví dụ như tầng lớp tinh hoa ở Đài Loan đã nhận ra rằng họ có thể thông qua việc dẹp loạn để nâng cao địa vị xã hội của mình. Vì vậy sau này họ dốc sức ủng hộ việc dẹp loạn để giành lấy địa vị trong khoa cử. Điều này cũng hình thành nên chân dung tầng lớp tinh hoa bản địa tại Đài Loan thời nhà Thanh. [^1] Mặt khác, nghiên cứu viên Kha Chí Minh (Ke Chih-ming) của Viện Nghiên cứu Trung ương (Academia Sinica) nhận thấy rằng triều đình nhà Thanh sau khi nếm trải "vị ngọt" từ sự chia rẽ sắc tộc tại Đài Loan đã tận dụng tốt các mâu thuẫn nội bộ để thực hiện chính sách cai trị chia để trị. [^4]
 
-## Hậu sự
+## Hậu thế
 
-Quay lại Đài Loan hai trăm năm sau. Con đường này từ Hành chính viện Đài Bắc đến Đại Lý Đài Trung, theo Tuyến tỉnh lộ 3 tiếp tục hướng nam, đi qua Nam Đầu, Vân Lâm, Chiayi, Đài Nam, Cao Hùng, cho đến khi kết thúc hành trình tại một trạm xăng ở trung tâm thành phố Binh Đông.
+Quay trở lại với Đài Loan hơn hai trăm năm sau. Con đường Quốc lộ 3 chạy từ Viện Hành chính ở Đài Bắc đến Đại Lý, Đài Trung này tiếp tục đi về phía Nam, đi qua Nam Đầu, Vân Lâm, Gia Nghĩa, Đài Nam, Cao Hùng, cho đến cuối cùng kết thúc hành trình tại một trạm xăng ở thành phố Bình Đông.
 
-Mà tại Xích Khảm Lâu (Chihkan Tower) Đài Nam, có một nhóm sinh vật giống như rùa, gánh trên lưng những tấm bia đá lớn khắc chữ Hán và chữ Mân. Những sinh vật này gọi là Bối Hí, nội dung trên bia đá chính là Hoàng đế Càn Long khen ngợi Phúc Khang An bình định Lâm Sương Văn. Phía kia, tại Đại Lý ngày nay cũng xuất hiện Đường Sương Văn và Trường THCS Sương Văn.
+Và tại lầu Xích Khảm (Chihkan Tower) ở Đài Nam, có một nhóm động vật trông giống như rùa, đang cõng trên lưng những phiến đá lớn khắc chữ Hán và chữ Mãn. Những con vật này được gọi là Bỉ Kỵ (Bixi), trên những phiến đá lớn đó viết về chiến tích của Hoàng đế Càn Long khen ngợi Phúc Khang An đã bình định Lâm Sảng Văn. Ở một phía khác, tại Đại Lý cũng xuất hiện đường Sảng Văn và trường Trung học cơ sở Sảng Văn ngày nay.
 
-Sau khi hồi顾 câu chuyện này, đứng trên phố Đại Lý, bạn nghĩ đến điều gì? Có phải con đường Sương Văn kỳ lạ đó? Hay là huy hiệu trường THCS Sương Văn với mũi tên chỉ lên trên? Bạn có nhớ đến Đường Ích Dân bên phía đông Tuyến tỉnh lộ 3 không? Hay là quán cơm gà tây Chiayi dọc theo Tuyến tỉnh lộ 3?
+Sau khi nhìn lại câu chuyện này, bạn đang đứng trên đường phố Đại Lý sẽ nghĩ gì? Là con đường Sảng Văn kỳ lạ kia? Hay là logo hình mũi tên hướng lên của trường Trung học cơ sở Sảng Văn? Bạn có nghĩ đến đường Ích Dân ở phía đông Quốc lộ 3 không? Hay là những quán cơm gà Gia Nghĩa nằm dọc theo Quốc lộ 3?
 
-Còn tôi nghĩ đến Guy Fawkes xa ở Anh — hắn vì tôn giáo mình, định dùng thuốc nổ giết vua dị giáo tại Anh; cuối cùng bị bại lộ, bắt giữ, cũng bị tra tấn tử hình — nhưng Fawkes chết trước đã tránh được phần đau đớn nhất, khuôn mặt hắn trở thành mặt nạ của 《V怪客》 (V for Vendetta); mặt nạ Fawkes, cũng nhờ 《V怪客》, trở thành một trong những biểu tượng kháng cự lan rộng toàn cầu thời hiện đại. Hình tượng Fawkes, đúng là phù hợp với câu chuyện của Anh.
+Điều tôi nghĩ đến lại là Guy Fawkes ở tận nước Anh —— vì tôn giáo của mình, ông đã định cho nổ tung quốc vương dị giáo tại Anh; nhưng cuối cùng thất bại và bị bắt, cũng chịu cực hình rồi bị xử tử —— nhưng trước khi chết, Fawkes đã tránh được phần đau đớn nhất, và khuôn mặt của ông đã trở thành chiếc mặt nạ trong phim _V for Vendetta_; và chiếc mặt nạ của Fawkes, thông qua bộ phim đó, đã trở thành một trong những biểu tượng phản kháng phổ biến toàn cầu đương đại. Hình ảnh của Fawkes lại vô tình trùng khớp với câu chuyện ở Anh.
 
-Còn Lâm Sương Văn? Hắn có lý tưởng gì không? Có ai nguyện viết câu chuyện của hắn không? Hắn có cơ hội nào, đoàn kết những nhóm người đã chia rẽ, để Đài Loan viết một lịch sử khác không? Phải biết, con đường hòa hợp dân tộc cực kỳ gian nan, vẫn sẽ có kẻ tận cơ hội, từ sự chia rẽ dân tộc mà trục lợi.
+Còn Lâm Sảng Văn? Ông có lý tưởng gì không? Có ai sẵn lòng viết về câu chuyện của ông không? Liệu ông có cơ hội đoàn kết những sắc tộc đã bị chia rẽ, để Đài Loan viết nên một lịch sử khác hay không? Cần biết rằng, con đường dẫn đến sự hòa hợp sắc tộc vô cùng gian nan, và sẽ luôn có kẻ lợi dụng sự chia rẽ đó để trục lợi.
 
-Cuối cùng, trích một bản tấu chương mật của triều Thanh làm kết: [^4]
+Cuối cùng, xin kết thúc bằng một bản tấu chương bí mật của triều đình nhà Thanh: [^4]
 
-> Địa phương Đài Loan hướng phân Chương, Tuyền, Việt tam trang, bọn chúng tụ loại phân nhóm, gặp sự việc thì lẫn nhau khuyết chế. … Nơi đó dân tình bất mục, cũng chỉ được để tự nhiên, … Ý này trấn đạo chỉ nên thầm ghi trong lòng, lại không thể để người Chương, người Tuyền biết觉, lại khởi kết đảng làm ác. Thiết sử tam tịch liên thành một khí, tại hải ngoại 요 địa, chuyển phi sở宜.
+> Vùng Đài Loan chia thành ba trấn Chương, Tuyền, Việt, dân chúng tụ tập theo nhóm, hễ có biến cố là sẽ kiềm chế lẫn nhau... Tình hình dân tình địa phương không hòa hợp, cũng chỉ đành để mặc tự nhiên... Ý này các quan đạo trấn cần phải ghi nhớ trong lòng, nhưng tuyệt đối không được để người Chương, người Tuyền biết được, kẻo họ lại kết bè kết phái làm điều gian ác. Nếu ba nhóm này liên kết thành một khối, tại vùng đất trọng yếu hải ngoại này, sẽ không phải là điều nên có.
 
-Đoạn này đại khái nghĩa là: Người Đài Loan chia thành Chương, Tuyền, Việt (người Hakka), tụ theo loại, phân theo nhóm, có việc thì牽 chế lẫn nhau. Tình trạng chia rẽ, không hòa hợp của địa phương chỉ được để tự nhiên — trị lý khi nhớ điểm này, đồng thời không được để người ta biết, để tránh họ đoàn kết lại.
+Ý nghĩa đại khái của đoạn này là: Người Đài Loan chia thành các nhóm Chương, Tuyền, Việt (người Khách Gia), tụ tập theo nhóm, khi có chuyện sẽ kiềm chế lẫn nhau. Tình trạng chia rẽ sắc tộc, không hòa hợp tại địa phương đành phải để mặc tự nhiên —— khi thực thi chính sách cần ghi nhớ điều này, đồng thời không được để họ biết, nhằm tránh việc họ đoàn kết lại với nhau.
 
 ## Tài liệu tham khảo
 
-- [Thấy Đại Lịch Y](https://www.dali.taichung.gov.tw/media/325621/843016193971.pdf)
-- [Sự kiện Lâm Sương Văn: Tác động của dân biến](https://curation.culture.tw/curation/public?id=1722)
-- [Di tích di sản sự kiện Lâm Sương Văn](https://wwwacc.ntl.edu.tw/public/Attachment/871316485356.pdf)
-- [Trận chiến Trưởng Hoa trong sự kiện Lâm Sương Văn: Cũng luận đối lập quần chúng và chiến lược tiêu an của quan phương](https://www.th.gov.tw/News_Content/128/4081/)
-- [Kỷ sự Càn Long tam định Đài Loan](https://taicool.ith.sinica.edu.tw/browse-ebook.html?id=EB0000000017)
-- [Khảo thích Đông Thế Giác mộ vạn quân dân Lâm Sương Văn](https://www.ios.sinica.edu.tw/people/personal/ka/%E8%80%83%E9%87%8B%E6%9D%B1%E5%8B%A2%E8%A7%92%E6%9E%97%E7%88%BD%E6%96%87%E8%BB%8D%E6%B0%91%E8%90%AC%E4%BA%BA%E5%A1%9A%EF%BC%88%E8%87%BA%E7%81%A3%E9%A2%A8%E7%89%A9%EF%BC%89.pdf)
+[^1]: [Sự kiện Lâm Sảng Văn và sự biến đổi xã hội Đài Loan](https://hdl.handle.net/11296/6r478z) — Phân tích chi tiết về sự kiện Lâm Sảng Văn
+
+[^2]: [【Đài Loan Thông Sử】Nguồn gốc của "Nghĩa dân" và "Gia Nghĩa" —— Sự kiện Lâm Sảng Văn làm chấn động Hoàng đế Càn Long](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen-rebellion) — Xem thêm thông tin bổ sung trong liên kết gốc
+
+[^3]: [【Đài Loan Thông Sử】Là phản tặc hay anh hùng? Hào kiệt giang hồ Lâm Sảng Văn, người lãnh đạo hội kín và gây ra cuộc biến loạn dân sự lớn nhất thời Thanh](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen) — Xem thêm thông tin bổ sung trong liên kết gốc
+
+[^4]: [Giải mã bí ẩn vạn bộ hài cốt? Tâm kế cai trị Đài Loan của Hoàng đế Càn Long và sự thật lịch sử —— Phỏng vấn chuyên sâu Kha Chí Minh](https://web.archive.org/web/20260510144220/https://reading.udn.com/read/story/7009/7633064) — Bài phỏng vấn chuyên sâu nghiên cứu viên Kha Chí Minh thuộc Viện Nghiên cứu Trung ương (địa chỉ web cũ đã hỏng, đây là bản lưu trữ Wayback Machine), ghi nhận sự kiện bùng phát vào năm Càn Long thứ 51 (16/01/1787), và trích dẫn tấu chương nhà Thanh giải thích việc sử dụng phân loại Chương, Tuyền, Việt để kiềm chế sau sự kiện
+
+[^5]: [Cái chết của một thái giám Đài Loan: Nhật ký về các vụ thiến tập thể trẻ em thời Thanh](https://books.google.com.tw/books?id=cy5eDgAAQBAJ) — Xem thêm thông tin bổ sung trong liên kết gốc
+
+[^6]: [【Lịch sử Đài Loan nhỏ】"Tiên Cô" trong sự kiện Lâm Sảng Văn —— Người phụ nữ tộc Phi Kim Nương](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion) — StoryStudio, trích dẫn lời khai sau khi Lâm Sảng Văn bị bắt, ghi nhận việc dựng cờ kháng quan vào cuối năm 1786 (tháng 11 năm Càn Long thứ 51), và đánh chiếm Chương Hóa vào tháng 1 năm 1787
+
+- [Nhìn thấy Đại Lý Khôi](https://www.dali.taichung.gov.tw/media/325621/843016193971.pdf)
+- [Sự kiện Lâm Sảng Văn: Những ảnh hưởng từ biến loạn dân sự](https://curation.culture.tw/curation/public?id=1722)
+- [Di tích còn lại của sự kiện Lâm Sảng Văn](https://wwwacc.ntl.edu.tw/public/Attachment/871316485356.pdf)
+- [Chiến dịch Chương Hóa trong sự kiện Lâm Sảng Văn: Bàn về sự đối lập giữa các nhóm người và chiến lược dẹp loạn của chính quyền](https://www.th.gov.tw/News_Content/128/4081/)
+- [Ghi chép về ba lần định đoạt Đài Loan của Càn Long](https://taicool.ith.sinica.edu.tw/browse-ebook.html?id=EB0000000017)
+- [Khảo cứu mộ vạn người dân và quân Lâm Sảng Văn tại Đông Thế Giác](https://www.ios.sinica.edu.tw/people/personal/ka/%E8%80%83%E9%87%8B%E6%9D%B1%E5%8B%A2%E8%A7%92%E6%9E%97%E7%88%BD%E6%96%87%E8%BB%8D%E6%B0%91%E8%90%AC%E4%BA%BA%E5%A1%9A%EF%BC%88%E8%87%BA%E7%81%A3%E9%A2%A8%E7%89%A9%EF%BC%89.pdf)
 
 ### Liên quan đến Guy Fawkes
 
-- [Mặt nạ Guy Fawkes - Wikipedia](https://en.wikipedia.org/wiki/Guy_Fawkes_mask)
-- [Góc nhìn: V for Vendetta và sự trỗi dậy của Anonymous](https://www.bbc.co.uk/news/technology-16968689)
-- ["Tôi không nghĩ anh ta mong đợi tôi sẽ đồng ý": Mặt nạ biểu tượng của V for Vendetta ban đầu chỉ là một đùa cợt](https://screenrant.com/v-for-vendetta-iconic-mask-originally-a-joke/)
+- [Guy Fawkes mask - Wikipedia](https://en.wikipedia.org/wiki/Guy_Fawkes_mask)
+- [Viewpoint: V for Vendetta and the rise of Anonymous](https://www.bbc.co.uk/news/technology-16968689)
+- ["I Don't Think He Expected Me to Go Along With It": V for Vendetta's Iconic Mask Started Out as a Joke](https://screenrant.com/v-for-vendetta-iconic-mask-originally-a-joke/)
 
 ## Đọc thêm
 
-### Những người thú vị khác
+### Những nhân vật thú vị khác
 
-- [Wikipedia: Đái Triều Xuân](https://zh.wikipedia.org/wiki/%E6%88%B4%E6%BD%AE%E6%98%A5)
+- [Wikipedia: Đới Triều Xuân](https://zh.wikipedia.org/wiki/%E6%88%B4%E6%BD%AE%E6%98%A5)
 - [Wikipedia: Trang Đại Điền](https://zh.wikipedia.org/wiki/%E8%8E%8A%E5%A4%A7%E7%94%B0)
 - [Wikipedia: Kim Nương](https://zh.wikipedia.org/wiki/%E9%87%91%E5%A8%98)
-  - [【Tiểu sử Đài Loan】「Tiên cô」 trong sự kiện Lâm Sương Văn──Phu nhân番Kim Nương](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion/)
+  - [【Lịch sử Đài Loan nhỏ】"Tiên Cô" trong sự kiện Lâm Sảng Văn —— Người phụ nữ tộc Phi Kim Nương](https://storystudio.tw/article/gushi/jin-niang-in-lin-shuang-wen-rebellion/)
 
 ### Chủ đề liên quan
 
-- [Sự kiện Lâm Sương Văn](/vi/history/lin-shuang-wen-rebellion) — Chi tiết sự kiện do Lâm Sương Văn phát động
-- [Chu Nhất Quý](/vi/people/chu-yi-kuei-qing-rebel) — Trước Lâm Sương Văn, cũng là vị đại vương phát động dân biến chống lại nhà Thanh
-- [Mona Rudao](/vi/people/mona-rudao) — Tương tự Lâm Sương Văn, dũng cảm đối đầu với người Nhật mạnh mẽ, cuối cùng thi hài bị trưng bày công khai của người Sediq
-
-[^1]: [Sự kiện Lâm Sương Văn và biến đổi xã hội Đài Loan](https://hdl.handle.net/11296/6r478z) — Phân tích chi tiết sự kiện Lâm Sương Văn
-
-[^2]: [【Đài Loan Thông sử】Nguồn gốc của 「Nghĩa dân」 và 「Gia Nghĩa」──Sự kiện Lâm Sương Văn khiến hoàng đế Càn Long chấn động](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen-rebellion) — Xem chi tiết tại liên kết gốc để bổ sung tài liệu
-
-[^3]: [【Đài Loan Thông sử】Kẻ phản loạn hay anh hùng? Lâm Sương Văn, hào hiệp cỏn cỏ lãnh đạo hội đảng ngầm, dẫn phát cuộc nổi dậy dân biến lớn nhất thời Thanh](https://storystudio.tw/article/gushi/the-story-of-Lin-Shuangwen) — Xem chi tiết tại liên kết gốc để bổ sung tài liệu
-
-[^4]: [Giải mã bí ẩn hàng vạn hài cốt? Mưu mô trị lý Đài Loan của hoàng đế Càn Long và sự thật lịch sử──Phỏng vấn độc quyền Kha Chí Minh](https://reading.udn.com/read/story/7009/7633064) — Xem chi tiết tại liên kết gốc để bổ sung tài liệu
-
-[^5]: [Cái chết của một thái giám Đài Loan: Hồ sơ vụ việc tập thể hoạn nam nhi thời Thanh](https://books.google.com.tw/books?id=cy5eDgAAQBAJ) — Xem chi tiết tại liên kết gốc để bổ sung tài liệu
+- [Sự kiện Lâm Sảng Văn](/vi/history/lin-shuang-wen-rebellion) — Chi tiết về sự kiện do Lâm Sảng Văn phát động
+- [Chu Nhất Quý](/vi/people/chu-yi-kuei-qing-rebel) — Vị đại vương cũng phát động biến loạn chống nhà Thanh trước thời Lâm Sảng Văn
+- [Mona Rudao](/vi/people/mona-rudao) — Người tộc Seediq đã đứng lên chống lại thực dân Nhật mạnh mẽ giống như Lâm Sảng Văn, cuối cùng hài cốt bị đem ra trưng bày công khai
