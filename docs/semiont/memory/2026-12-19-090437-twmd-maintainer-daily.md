@@ -14,16 +14,16 @@ am 08:30 排程維護班。前一晚到清晨進了 25 個投稿 PR（tboydar、
 
 ## Stage 1 — SCAN
 
-| 項目 | 狀態 |
-| --- | --- |
-| 分岔 | `main...origin/main` = 2 0 → 只有本機領先，不是真分岔，不用修 |
-| open PR | 31（投稿 25／觀察者 6）；本班結束剩 17 |
-| open issue | 12，昨天以來沒有新的投稿者留言；#2524 是 Actions 自動重開 |
-| 過去 24h commit | 255（大部分是 babel 批次） |
-| 過去 48h commit | 530 |
-| build／CI | `ci-main-health.sh`：20 條 active workflow，RED 0；OFF-BRANCH 失敗 2（zz CI speed bench 等，不在 main） |
-| i18n smoke | 綠（PR #2565 檢查列同款 job 也綠） |
-| 免疫器官 | 🛡️58，八器官最低 |
+| 項目            | 狀態                                                                                                    |
+| --------------- | ------------------------------------------------------------------------------------------------------- |
+| 分岔            | 開班 `main...origin/main` = 2 0（只有本機領先）；收班前再量變成 **2 40**，兩邊都領先，本班修掉（見下）  |
+| open PR         | 31（投稿 25／觀察者 6）；本班結束剩 17                                                                  |
+| open issue      | 12，昨天以來沒有新的投稿者留言；#2524 是 Actions 自動重開                                               |
+| 過去 24h commit | 255（大部分是 babel 批次）                                                                              |
+| 過去 48h commit | 530                                                                                                     |
+| build／CI       | `ci-main-health.sh`：20 條 active workflow，RED 0；OFF-BRANCH 失敗 2（zz CI speed bench 等，不在 main） |
+| i18n smoke      | 綠（PR #2565 檢查列同款 job 也綠）                                                                      |
+| 免疫器官        | 🛡️58，八器官最低                                                                                        |
 
 ## Stage 2–3 — TRIAGE／ACT
 
@@ -46,18 +46,20 @@ am 08:30 排程維護班。前一晚到清晨進了 25 個投稿 PR（tboydar、
 
 **Issue**：#2524 是 Actions 自動重開，唯一 WARN 仍是 review-stock 沒註冊排程，已在 OBSERVER-QUEUE #116，本班不另處置。其餘 11 則沒有新的投稿者留言。
 
+**收班前的分岔**：本機多出的 2 個是 babel 批次 commit（15 篇譯文，還沒到 push-every 的 50 篇門檻），origin 這段時間又前進 40 個。`babel-push-every.py --once --min 1` 合併 origin 時失敗，因為 dispatcher 沒提交的 `fail-memo.json`、`_translations.json`、`_translation-status.json` 三個檔 origin 也改過，合併被擋。昨天卡住的也是同一個檔。push-every 的狀態檔最後一次推成功停在 04:48，之後四個半小時每一輪都過不去。這次沒有走策略 B 停掉 dispatcher，因為只有這三個檔重疊：先備份到 /tmp，只 stash 這三個檔，`git merge origin/main`，再 pop（自動合併成功，三個 JSON 都驗過能解析）。然後 push-every 推出 15 篇，結果 0 0。dispatcher（pid 99460）全程沒停。
+
 ## Stage 4 — 品質閘
 
-| Gate | 結果 |
-| --- | --- |
-| open issues 都有 status label／assignee | ✅ |
-| open PRs ≤ 5d 都有 review comment | ✅（新文章批次與 #2535 有留言；觀察者 PR 掛 label） |
-| broken-link gated ratio < 7% | ✅ 0.04%（all-langs 0.04%，verify-internal-links.sh，worktree 全站 build 24,561 頁） |
-| build green | ✅ RED 0 |
-| BECOME ACK 一行在頂 | ✅ |
-| 連續空場 ≥3 有 LESSONS | ✅ 不適用：vc=0，本班不是空場 |
-| 有 fresh issue 的 cycle 至少一件修掉或寫明為何不修 | ✅ #2524 寫明（等 #116） |
-| 本機與 origin 無真分岔 | ✅ 2 0 |
+| Gate                                               | 結果                                                                                 |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| open issues 都有 status label／assignee            | ✅                                                                                   |
+| open PRs ≤ 5d 都有 review comment                  | ✅（新文章批次與 #2535 有留言；觀察者 PR 掛 label）                                  |
+| broken-link gated ratio < 7%                       | ✅ 0.04%（all-langs 0.04%，verify-internal-links.sh，worktree 全站 build 24,561 頁） |
+| build green                                        | ✅ RED 0                                                                             |
+| BECOME ACK 一行在頂                                | ✅                                                                                   |
+| 連續空場 ≥3 有 LESSONS                             | ✅ 不適用：vc=0，本班不是空場                                                        |
+| 有 fresh issue 的 cycle 至少一件修掉或寫明為何不修 | ✅ #2524 寫明（等 #116）                                                             |
+| 本機與 origin 無真分岔                             | ✅ 收班前 2 40 → 當班修到 0 0                                                        |
 
 **連續空場 vc=0**
 
@@ -69,7 +71,7 @@ am 08:30 排程維護班。前一晚到清晨進了 25 個投稿 PR（tboydar、
 - [ ] **哲宇**：五篇公職人物 description，OBSERVER-QUEUE #139
 - [ ] **哲宇（admin）**：#2463 revision 刪除
 - [ ] 回報分流扣住名單改成檔案（沿用）
-- [ ] babel-dispatch.py `commit_batch` 改帶路徑（沿用 12-17；本班又被它擋了一次 pull）
+- [ ] **babel：dispatcher 沒提交的 `fail-memo.json` 連兩天擋住 push-every 合併 origin**，04:48 之後每輪都失敗、而且沒人知道，本班用手動 stash 推掉。根因候選是 `commit_batch` 不帶路徑，加上 fail-memo 不跟批次一起提交。要嘛讓 push-every 合併前自己 stash 這幾個 babel 狀態檔，要嘛讓 dispatcher 每批一起提交。收件：下一個 babel 工具班（沿用 12-17，升級）
 - [ ] 〈雷亞遊戲〉九語 DEEMO 腳註（沿用，babel）
 - [ ] zh Hub 缺 category／author（沿用）
 - [ ] 01-05 用語月度輪：#2465、#2375
