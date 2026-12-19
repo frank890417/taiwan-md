@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-20T00:00:02+08:00",
-    "zhCommitHead": "fc20f713dd",
+    "lastUpdated": "2026-12-20T01:08:42+08:00",
+    "zhCommitHead": "778050687f",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1291,
-        "stale": 8,
+        "fresh": 1290,
+        "stale": 9,
         "metadata_stale": 12,
         "missing": 148,
         "orphan": 0
@@ -36,72 +36,72 @@
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1287,
-        "stale": 8,
+        "fresh": 1286,
+        "stale": 9,
         "metadata_stale": 16,
         "missing": 148,
         "orphan": 0
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1289,
-        "stale": 10,
+        "fresh": 1288,
+        "stale": 11,
         "metadata_stale": 10,
         "missing": 150,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1292,
-        "stale": 8,
+        "fresh": 1291,
+        "stale": 9,
         "metadata_stale": 12,
         "missing": 147,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1287,
-        "stale": 17,
+        "fresh": 1286,
+        "stale": 18,
         "metadata_stale": 7,
         "missing": 148,
         "orphan": 0
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1277,
-        "stale": 13,
+        "fresh": 1276,
+        "stale": 14,
         "metadata_stale": 21,
         "missing": 148,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1295,
-        "stale": 7,
+        "fresh": 1294,
+        "stale": 8,
         "metadata_stale": 10,
         "missing": 147,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1269,
-        "stale": 24,
+        "fresh": 1268,
+        "stale": 25,
         "metadata_stale": 18,
         "missing": 148,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1290,
-        "stale": 12,
+        "fresh": 1289,
+        "stale": 13,
         "metadata_stale": 10,
         "missing": 147,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1290,
-        "stale": 8,
+        "fresh": 1289,
+        "stale": 9,
         "metadata_stale": 11,
         "missing": 150,
         "orphan": 0
@@ -29879,10 +29879,10 @@
     },
     "Technology/科技園區發展.md": {
       "zh": {
-        "lastCommit": "03073ffe",
-        "lastModified": "2026-12-18T23:33:53+08:00",
-        "contentHash": "sha256:c19298b3c56f6d92",
-        "bodyHash": "sha256:e79d637210771601"
+        "lastCommit": "0167b3f7",
+        "lastModified": "2026-12-20T00:38:28+08:00",
+        "contentHash": "sha256:72e9d63a27ab6596",
+        "bodyHash": "sha256:b99d87d067e9af08"
       },
       "translations": {
         "en": {
@@ -29898,8 +29898,10 @@
           "footnoteDefs": 25,
           "bytes": 40080,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ja": {
           "path": "ja/Technology/science-park-development.md",
@@ -29930,8 +29932,10 @@
           "footnoteDefs": 25,
           "bytes": 43700,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "es": {
           "path": "es/Technology/science-park-development.md",
@@ -29946,8 +29950,10 @@
           "footnoteDefs": 25,
           "bytes": 48205,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "fr": {
           "path": "fr/Technology/science-park-development.md",
@@ -29962,8 +29968,10 @@
           "footnoteDefs": 25,
           "bytes": 45514,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "vi": {
           "path": "vi/Technology/science-park-development.md",
@@ -29978,8 +29986,10 @@
           "footnoteDefs": 25,
           "bytes": 50423,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "id": {
           "path": "id/Technology/science-park-development.md",
@@ -29994,8 +30004,10 @@
           "footnoteDefs": 25,
           "bytes": 40458,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "pt": {
           "path": "pt/Technology/science-park-development.md",
@@ -30010,8 +30022,10 @@
           "footnoteDefs": 25,
           "bytes": 42232,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "hi": {
           "path": "hi/Technology/science-park-development.md",
@@ -30026,8 +30040,10 @@
           "footnoteDefs": 25,
           "bytes": 90345,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ar": {
           "path": "ar/Technology/science-park-development.md",
@@ -30042,8 +30058,10 @@
           "footnoteDefs": 25,
           "bytes": 60527,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ru": {
           "path": "ru/Technology/science-park-development.md",
@@ -30058,8 +30076,10 @@
           "footnoteDefs": 25,
           "bytes": 66696,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "de": {
           "path": "de/Technology/science-park-development.md",
@@ -39035,10 +39055,10 @@
     },
     "Technology/NVIDIA在台灣.md": {
       "zh": {
-        "lastCommit": "03073ffe",
-        "lastModified": "2026-12-18T23:33:53+08:00",
-        "contentHash": "sha256:e47c95bd3b9e8b64",
-        "bodyHash": "sha256:d3fbe7093f731a71"
+        "lastCommit": "0167b3f7",
+        "lastModified": "2026-12-20T00:38:28+08:00",
+        "contentHash": "sha256:94109025627100ea",
+        "bodyHash": "sha256:0d136597d665ffbd"
       },
       "translations": {
         "en": {
@@ -40463,10 +40483,10 @@
     },
     "Technology/半導體產業.md": {
       "zh": {
-        "lastCommit": "03073ffe",
-        "lastModified": "2026-12-18T23:33:53+08:00",
-        "contentHash": "sha256:b8a464b0b246ea2a",
-        "bodyHash": "sha256:104b9f472dcde342"
+        "lastCommit": "0167b3f7",
+        "lastModified": "2026-12-20T00:38:28+08:00",
+        "contentHash": "sha256:488a87fd00753634",
+        "bodyHash": "sha256:62653b3db6855e1b"
       },
       "translations": {
         "en": {
@@ -51618,10 +51638,10 @@
     },
     "Art/馬祖國際藝術島.md": {
       "zh": {
-        "lastCommit": "d4e6707a",
-        "lastModified": "2026-12-18T23:32:18+08:00",
-        "contentHash": "sha256:1af3cafa46876d69",
-        "bodyHash": "sha256:f6b4e7147dce4bc2"
+        "lastCommit": "0167b3f7",
+        "lastModified": "2026-12-20T00:38:28+08:00",
+        "contentHash": "sha256:1663582aa3f08b10",
+        "bodyHash": "sha256:cac77260880e0444"
       },
       "translations": {
         "en": {
@@ -145589,8 +145609,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-19T08:10:15+08:00",
-          "translationLastCommit": "a766651c",
-          "translationLastModified": "2026-12-18T23:07:48+08:00",
+          "translationLastCommit": "b3c51026",
+          "translationLastModified": "2026-12-20T00:00:03+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14819,
@@ -151601,8 +151621,8 @@
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
           "translatedAt": "2026-12-19T08:10:15+08:00",
-          "translationLastCommit": "68d2ed7d",
-          "translationLastModified": "2026-12-18T10:51:55+08:00",
+          "translationLastCommit": "b3c51026",
+          "translationLastModified": "2026-12-20T00:00:03+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 12799,
