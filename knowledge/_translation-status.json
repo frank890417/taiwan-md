@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-19T09:46:38+08:00",
-    "zhCommitHead": "7519a17169",
+    "lastUpdated": "2026-12-19T09:53:09+08:00",
+    "zhCommitHead": "cbef85009b",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1273,
+        "fresh": 1274,
         "stale": 23,
         "metadata_stale": 13,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "id": {
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1277,
+        "fresh": 1278,
         "stale": 19,
-        "metadata_stale": 15,
+        "metadata_stale": 14,
         "missing": 148,
         "orphan": 0
       },
@@ -26388,20 +26388,18 @@
         "ar": {
           "path": "ar/Economy/mask-national-team.md",
           "translatedFrom": "Economy/口罩國家隊.md",
-          "sourceCommitSha": "7255b3ab1",
+          "sourceCommitSha": "c6a935a7c4",
           "sourceContentHash": "sha256:972cf4aaa92341f0",
           "sourceBodyHash": "sha256:b76f31d5c89bcc16",
-          "translatedAt": "2026-09-23T22:12:02+08:00",
+          "translatedAt": "2026-12-19T08:10:37+08:00",
           "translationLastCommit": "9797d238",
           "translationLastModified": "2026-09-24T04:16:24+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 37328,
+          "bytes": 41824,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Economy/mask-national-team.md",
@@ -42194,11 +42192,11 @@
           "sourceContentHash": "sha256:85008af3e7264802",
           "sourceBodyHash": "sha256:11e8f9bacb021dde",
           "translatedAt": "2026-12-19T00:15:55.954791+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "cbef8500",
+          "translationLastModified": "2026-12-19T09:46:38+08:00",
           "inferred": false,
           "footnoteDefs": 54,
-          "bytes": 65824,
+          "bytes": 65826,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -122388,7 +122386,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/People/zheng-yong-xi.md",
+          "translatedFrom": "People/鄭用錫.md",
+          "sourceCommitSha": "582bb55e0d",
+          "sourceContentHash": "sha256:3f1dacee2a60357e",
+          "sourceBodyHash": "sha256:a020b00a1c20dafa",
+          "translatedAt": "2026-12-19T08:10:22+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 18,
+          "bytes": 46394,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "status": "missing"
