@@ -1,6 +1,6 @@
 ---
-title: 'Dcard'
-description: 'Em 2011, Lin Yu-chin, um estudante do segundo ano de Gestão de Informação da Universidade Nacional Taiwan, criou o Dcard em seu dormitório. A plataforma atraiu universitários através da verificação por e-mail acadêmico e de um mecanismo de sorteio à meia-noite. A empresa foi fundada em 2015 e, em 2020, foi incluída na lista Forbes 30 Under 30 Ásia. Em 2021, permitiu o registro de pessoas que não eram universitárias. Em 2024, o número de membros ultrapassou dez milhões e os visitantes mensais únicos excederam 22 milhões, tornando-se a maior rede social nativa de Taiwan em termos de tráfego. Em 2025, encerrou os serviços no Japão e na Malásia e iniciou sua transformação para o que Lin Yu-chin chama de uma empresa de agentes de IA, ao mesmo tempo em que enfrenta questionamentos sobre a queda no tráfego.'
+title: 'Dcard: De um fórum de sorteio em dormitórios da NTU a uma comunidade anônima com milhões de membros'
+description: 'Em 2011, Lin Yu-chin, então estudante do segundo ano de Gestão de Informação na Universidade Nacional Taiwan (NTU), criou o Dcard em seu dormitório, atraindo universitários por meio da verificação de e-mails acadêmicos e um mecanismo de sorteio à meia-noite. A empresa foi fundada em 2015 e, em 2020, foi incluída na lista Forbes 30 Under 30 Ásia. Em 2021, abriu o registro para não universitários; em 2024, ultrapassou os dez milhões de membros e registrou mais de 22 milhões de visitantes mensais únicos, tornando-se a maior rede social nativa de Taiwan em termos de tráfego. Em 2025, encerrou seus serviços no Japão e na Malásia e iniciou sua transição para o que Lin Yu-chin chama de uma empresa de agentes de IA, ao mesmo tempo em que enfrenta questionamentos sobre a queda de seu tráfego.'
 date: 2026-04-05
 category: 'Culture'
 tags:
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: 'a0c20e5cef'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-12-18T15:05:27.502988+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-20T15:49:50.815108+00:00'
 ---
 
-# Dcard
+# Dcard: de um fórum de sorteio de cartas em dormitórios da NTU a uma comunidade anônima com milhões de membros
 
 ## Visão geral em 30 segundos
 
