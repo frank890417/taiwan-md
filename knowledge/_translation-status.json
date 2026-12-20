@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T04:54:15+08:00",
-    "zhCommitHead": "a801e07d24",
+    "lastUpdated": "2026-12-21T05:30:56+08:00",
+    "zhCommitHead": "28da9f92cd",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1294,
+        "fresh": 1295,
         "stale": 8,
         "metadata_stale": 10,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "ru": {
@@ -1857,7 +1857,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Music/nakashi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "0a389e0f20",
+          "sourceContentHash": "sha256:c06e81d3ea02845f",
+          "sourceBodyHash": "sha256:d9deff17af38c0b9",
+          "translatedAt": "2026-12-21T01:33:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 42076,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
@@ -29964,8 +29977,8 @@
           "sourceContentHash": "sha256:72e9d63a27ab6596",
           "sourceBodyHash": "sha256:b99d87d067e9af08",
           "translatedAt": "2026-12-20T19:22:16.676648+00:00",
-          "translationLastCommit": "c62eccab",
-          "translationLastModified": "2026-12-19T14:51:56+08:00",
+          "translationLastCommit": "28da9f92",
+          "translationLastModified": "2026-12-21T04:54:15+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 48477,
@@ -117097,12 +117110,12 @@
           "sourceCommitSha": "67c4c72fc4",
           "sourceContentHash": "sha256:14b3fdc10f7aebe5",
           "sourceBodyHash": "sha256:c809a24a3b6ba0e4",
-          "translatedAt": "2026-12-19T08:10:15+08:00",
+          "translatedAt": "2026-12-21T01:33:46+08:00",
           "translationLastCommit": "f72fc1e8",
           "translationLastModified": "2026-12-19T12:04:02+08:00",
           "inferred": false,
           "footnoteDefs": 12,
-          "bytes": 24266,
+          "bytes": 23700,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -131985,12 +131998,12 @@
           "sourceCommitSha": "ecc3316785",
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
-          "translatedAt": "2026-12-19T08:10:18+08:00",
+          "translatedAt": "2026-12-21T01:33:48+08:00",
           "translationLastCommit": "025c63bf",
           "translationLastModified": "2026-12-19T11:46:26+08:00",
           "inferred": false,
           "footnoteDefs": 3,
-          "bytes": 12430,
+          "bytes": 12453,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
