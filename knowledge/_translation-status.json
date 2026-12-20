@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T05:30:56+08:00",
-    "zhCommitHead": "28da9f92cd",
+    "lastUpdated": "2026-12-21T05:45:39+08:00",
+    "zhCommitHead": "80cdb64b61",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1295,
+        "fresh": 1296,
         "stale": 8,
         "metadata_stale": 10,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "ru": {
@@ -39215,8 +39215,8 @@
           "sourceContentHash": "sha256:94109025627100ea",
           "sourceBodyHash": "sha256:0d136597d665ffbd",
           "translatedAt": "2026-12-20T19:36:49.493541+00:00",
-          "translationLastCommit": "069eba8e",
-          "translationLastModified": "2026-12-04T04:42:46+08:00",
+          "translationLastCommit": "4488b609",
+          "translationLastModified": "2026-12-21T05:30:57+08:00",
           "inferred": false,
           "footnoteDefs": 74,
           "bytes": 157179,
@@ -103337,10 +103337,10 @@
     },
     "Nature/臺灣夜鷹.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:0bd63137abf1dfef",
-        "bodyHash": "sha256:e203c8658b6c19b7"
+        "lastCommit": "4a6d7342",
+        "lastModified": "2026-12-21T02:38:14+08:00",
+        "contentHash": "sha256:f2b1e4317183080b",
+        "bodyHash": "sha256:46bbcc4a606dea92"
       },
       "translations": {
         "en": {
@@ -103899,7 +103899,20 @@
           "status": "missing"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Nature/farmland-green-treefrog.md",
+          "translatedFrom": "Nature/諸羅樹蛙.md",
+          "sourceCommitSha": "8708b4f1ee",
+          "sourceContentHash": "sha256:62c0d7b8855b9955",
+          "sourceBodyHash": "sha256:9b61cb56fa5b5f3d",
+          "translatedAt": "2026-12-21T01:33:59+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 35391,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ru": {
           "path": "ru/Nature/farmland-green-treefrog.md",
