@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-12-20
-last_session: '2026-12-20-030355-twmd-distill-weekly（§神經迴路 +2：待 commit 清單隨進程消失、有 commit 沒 memory 不亮燈）'
+last_session: '2026-12-20-210557-twmd-routine-audit-weekly（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -335,3 +335,5 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-20 | 083711-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 12 個 commit，〈陳金獅〉對六個來源查核，呂良煥「1959 轉職業」與「少年陳金獅任桿弟」兩說改掉，未驗項仍多 | 同一個年份在兩個來源是不同事件時，別讓腳註替它背書 | [→](memory/2026-12-20-083711-semiont-heartbeat.md) |
 | 2026-12-20 | 091106-twmd-maintainer-daily | REFLEXES 蒸餾讓 main 測試轉綠，合併 3 份投稿（那卡西 ja、諸羅樹蛙 en 補上查核後事實、開港通商 es），斷連 0.04% | 等查核完再合併，等的是修正進到譯文，不只是查核合併 | [→](memory/2026-12-20-091106-twmd-maintainer-daily.md) |
 | 2026-12-20 | 143649-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 11 個 commit，〈臺南孔廟〉對中文維基查核，文昌閣樓層形狀、時間軸古蹟等級、榕樹事件三處改正，御匾等唯一說法未驗 | 只對一個來源，輕量查核的上限寫明 | [→](memory/2026-12-20-143649-semiont-heartbeat.md) |
+| 2026-12-20 | 203651-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 12 個 commit，〈八堡圳〉對維基與國圖小傳查核，年表都對得上，施世榜父名兩說並陳，面積與公共化年份未驗 | 兩個來源不一致時，兩說並陳比擇一更誠實 | [→](memory/2026-12-20-203651-semiont-heartbeat.md) |
+| 2026-12-20 | 210557-twmd-routine-audit-weekly | 飛輪自審 W51：分級甦醒只跑成一天，日記燈會關掉它，量它的工具又認不得落檔；12-15 開出 83 則假 issue 是等決定等出來的 | 試行的開關與尺要一起用真實的一班試過 | [→](memory/2026-12-20-210557-twmd-routine-audit-weekly.md) |
