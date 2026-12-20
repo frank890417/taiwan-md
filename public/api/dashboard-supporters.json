@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-19T22:04:31.846Z",
-  "last_fetched": "2026-12-13T17:15:54Z",
+  "last_updated": "2026-12-20T17:15:30.289Z",
+  "last_fetched": "2026-12-20T17:15:30Z",
   "totals": {
-    "total_received_twd": 11500,
-    "transaction_count": 23,
+    "total_received_twd": 11700,
+    "transaction_count": 24,
     "supporter_count": 17,
-    "monthly_subscriptions": 17,
+    "monthly_subscriptions": 18,
     "one_time": 6,
-    "anonymous_ratio": 0.6086956521739131
+    "anonymous_ratio": 0.5833333333333334
   },
   "first_date": "2026-04-19",
-  "latest_date": "2026-12-13",
+  "latest_date": "2026-12-15",
   "by_month": {
     "2026-04": 2700,
     "2026-05": 700,
@@ -19,7 +19,7 @@
     "2026-07": 1000,
     "2026-10": 400,
     "2026-11": 500,
-    "2026-12": 2200
+    "2026-12": 2400
   },
   "timeline": [
     {
@@ -228,6 +228,15 @@
       "type": "monthly",
       "anonymous": true,
       "running_total": 11500
+    },
+    {
+      "date": "2026-12-15",
+      "timestamp": "2026-12-15T00:01:01Z",
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "anonymous": false,
+      "running_total": 11700
     }
   ]
 }

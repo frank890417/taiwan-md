@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_fetched": "2026-12-13T17:15:54Z",
+  "last_fetched": "2026-12-20T17:15:30Z",
   "notes": "Layer 1 SSOT — append-only 流水帳，每筆 transaction 為基本單位。id = Portaly 支持編號（stable dedupe key）。Derived views 由 scripts/core/generate-supporters-data.js 從本檔聚合。禁止手動編輯 id / gmail_message_id。privacy：絕不存 email / 付款方式 / 信用卡資訊。",
   "transactions": [
     {
@@ -347,6 +347,21 @@
       "subscription_id": null,
       "status": "received",
       "gmail_message_id": "1a26cb3ef5f687ba"
+    },
+    {
+      "id": "vpgT64gRECOfWJR39GQ2",
+      "source": "portaly",
+      "timestamp": "2026-12-15T00:01:01Z",
+      "date": "2026-12-15",
+      "name": "沈宗杰",
+      "anonymous": false,
+      "amount": 200,
+      "currency": "TWD",
+      "type": "monthly",
+      "message": "無",
+      "subscription_id": null,
+      "status": "received",
+      "gmail_message_id": "1a27700b67165a63"
     }
   ]
 }
