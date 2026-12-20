@@ -16,7 +16,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-07-11
+lastVerified: 2026-12-18
 lastHumanReview: false
 researchReport: 'reports/research/2026-07/半導體供應鏈草稿地圖.md'
 rationale:
@@ -30,29 +30,29 @@ imageLicense: 'CC BY-SA 4.0'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI硬體供應鏈.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:8e26b4c15a1d169a'
-sourceBodyHash: 'sha256:fb0ee951dd4978bf'
-translatedAt: '2026-11-18T19:20:24.432976+00:00'
+sourceCommitSha: '03073ffee3'
+sourceContentHash: 'sha256:eb085fd9d27da2df'
+sourceBodyHash: 'sha256:52ff0e707902e640'
+translatedAt: '2026-12-20T08:43:15.294842+00:00'
 ---
 
-# Chuỗi cung ứng phần cứng AI: Nơi Đài Loan biến đám mây thành máy móc
+# Chuỗi cung ứng phần cứng AI: Đài Loan biến điện toán đám mây thành nơi vận hành máy móc
 
-> **Tóm tắt 30 giây:** AI trông như thể đang trả lời câu hỏi trên màn hình, thực tế phía sau là một chuỗi tiếp sức thực thể rất dài. Có người đưa ra nhu cầu, có người thiết kế chip, có người chế tạo chip, có người lắp ráp chip, bộ nhớ, tản nhiệt, nguồn điện và bo mạch chủ thành từng chiếc máy, cuối cùng đưa vào trung tâm dữ liệu. Tầm quan trọng của Đài Loan không thể chỉ nói «TSMC rất mạnh»; trong chuỗi tiếp sức này có vài chốt then chốt đều ở Đài Loan. Lợi ích chung này là thật, nhưng không phải là bảo chứng; nó đồng thời mang lại áp lực về nước điện, phát thải carbon, phân phối thu nhập, thiết lập nhà máy ở nước ngoài và địa chính trị.
+> **Tóm tắt trong 30 giây:** AI trông có vẻ như đang trả lời các câu hỏi trên màn hình, nhưng thực chất đằng sau đó là một cuộc chạy tiếp sức vật lý kéo dài. Có người đưa ra nhu cầu, có người thiết kế chip, có người chế tạo chip, có người kết hợp chip, bộ nhớ, tản nhiệt, nguồn điện và bo mạch chủ thành từng cỗ máy, để rồi cuối cùng đưa chúng vào các trung tâm dữ liệu. Tầm quan trọng của Đài Loan không thể chỉ gói gọn trong câu "TSMC rất mạnh"; trong cuộc chạy tiếp sức này, có nhiều mắt xích then chốt đều nằm tại Đài Loan. Sự gắn kết lợi ích chung này là có thật, nhưng nó không phải là một tờ giấy bảo chứng; đồng thời, nó cũng mang lại những áp lực về điện nước, phát thải carbon, phân phối thu nhập, việc thiết lập nhà máy ở nước ngoài và địa chính trị.
 
-Ngày 28 tháng 5 năm 2026, Hoàng Nhân Huấn tại Đài Bắc đã mở một bàn tiệc. Truyền thông gọi đó là «Tiệc ngàn tỷ», vì tổng giá trị thị trường của các công ty mà các người tham dự đại diện đạt con số kinh người. Nhưng điều đáng xem nhất ở bàn tiệc đó không phải là ai ngồi vị trí chủ tọa, cũng không phải các công ty này cộng lại giá trị bao nhiêu.
+Ngày 28 tháng 5 năm 2026, Jensen Huang (Hoàng Nhân Huấn) đã tổ chức một bữa tiệc tại Đài Bắc. Truyền thông gọi đó là "Bữa tiệc nghìn tỷ", bởi tổng giá trị vốn hóa của các công ty có đại diện tham dự là con số kinh ngạc. Đây là câu chuyện về giá trị vốn hóa vào tháng 5 năm 2026; tính đến cuối năm 2026, vốn hóa của NVIDIA đã giảm một nửa so với mức đỉnh, nên mức độ kinh ngạc của tổng vốn hóa có sự khác biệt so với hiện tại, người đọc cần quay ngược thời gian khi xem xét bữa tiệc này. Tuy nhiên, điều đáng xem nhất ở bữa tiệc đó không phải là ai ngồi ở ghế chủ tọa, cũng không phải các công ty này cộng lại trị giá bao nhiêu tiền.
 
-Điều thực sự đáng xem là biểu đồ chỗ ngồi.
+Điều thực sự đáng xem chính là sơ đồ chỗ ngồi.
 
-Về gia công tấm wafer có TSMC Ngụy Triết Gia: lắp ráp máy chủ AI và máy chủ rack có Foxconn Lương Dương Vĩ, Quanta Lâm Bách Lý, Wistron Lâm Hiến Minh, Wiwynn Hồng Lệ Ninh. Thiết kế IC có MediaTek Thái Lực Hành. Nguồn điện và tản nhiệt có Delta Electronics Trịnh Bình, Lite-On Khâu Sâm Tinh, AcBel Trần Khánh Hành. Bo mạch chủ và thương hiệu cuối cùng có Asus Thi Sùng Đường, Gigabyte Diệp Bối Thành, Acer Trần Tuấn Thánh. Trung ương Thông tấn xã trong báo dẫn liệt kê các loại chuỗi cung ứng, từ gia công tấm wafer, đóng gói kiểm thử, mô-đun tản nhiệt, quản lý nguồn điện, bo mạch chủ đến gia công lắp ráp và thương hiệu, gần như là bức mặt cắt ngang của một máy chủ AI được tháo ra.[^1]
+Về đúc chip (wafer foundry), có Wei Zhe-jia (Ngụy Triết Gia) của TSMC; về lắp ráp máy chủ và tủ rack AI, có Liu Yang-wei (Lưu Dương Vĩ) của Foxconn, Lin Bai-li (Lâm Bách Lý) của Quanta, Lin Xian-ming (Lâm Hiến Minh) của Wistron và Hung Li-ning (Hồng Lệ Ninh) của Wiwynn. Về thiết kế IC, có Cai Li-xing (Thái Lực Hành) của MediaTek. Về nguồn điện và tản nhiệt, có Zheng Ping (Trịnh Bình) của Delta Electronics, Qiu Sen-bin (Khâu Sâm Bân) của Lite-On và Shen Qing-xing (Thẩm Khánh Hành) của Auras. Về bo mạch chủ và các thương hiệu thiết bị đầu cuối, có Shi Chong-tang (Thi Thích Sùng Đường) của ASUS, Ye Pei-cheng (Diệp Bồi Thành) của Gigabyte và Chen Jun-sheng (Trần Tuấn Thánh) của Acer. Các danh mục chuỗi cung ứng mà Trung ương Thông tấn xã liệt kê trong báo cáo — từ đúc chip, đóng gói và kiểm thử (OSAT), mô-đun tản nhiệt, quản lý nguồn, bo mạch chủ cho đến lắp ráp gia công và thương hiệu — gần như là một bản vẽ mặt cắt sau khi tháo rời một máy chủ AI. [^1]
 
-![Hoàng Nhân Huấn trong bài phát biểu chính CES 2025 cầm trên tay RTX Blackwell GPU, nền sân khấu đen nhìn thấy chữ NVIDIA và mô-đun chip AI thế hệ mới trên tay](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
+![Jensen Huang cầm GPU RTX Blackwell trong bài diễn thuyết chính tại CES 2025, trên nền sân khấu đen có thể thấy chữ NVIDIA và mô-đun chip AI thế hệ mới trên tay](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
 
-_Hoàng Nhân Huấn trình diễn RTX Blackwell GPU trong bài phát biểu chính CES 2025. Bức ảnh này kéo «AI» từ giao diện phần mềm trở lại phần cứng trên tay. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
+_Jensen Huang trình diễn GPU RTX Blackwell trong bài diễn thuyết chính tại CES 2025. Hình ảnh này đưa "AI" từ giao diện phần mềm trở lại với phần cứng cầm trên tay. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
 
-Đó không phải là một bữa tiệc doanh nghiệp bình thường. Nó như đặt một vấn đề lên bàn: khi cả thế giới nói AI cần Đài Loan, thì到底 cần的是 gì？
+Đó không phải là một bữa tiệc doanh nghiệp thông thường. Nó giống như việc đặt ra một vấn đề lên bàn nghị sự: Khi cả thế giới nói rằng AI cần Đài Loan, thì thực chất họ đang cần điều gì?
 
-Câu trả lời không chỉ là một công ty, cũng không chỉ là một chiếc chip. Thà là giống một con đường: bắt đầu từ câu «chúng ta cần thêm sức tính toán AI», đi qua chip, nhà máy, đóng gói, điện lực, tản nhiệt, bo mạch chủ, máy chủ rack, cuối cùng đến trung tâm dữ liệu. Đài Loan đứng tại nhiều chốt then chốt trên con đường này.
+Câu trả lời sẽ không chỉ nằm ở một công ty duy nhất, cũng không chỉ ở một con chip duy nhất. Nó giống như một lộ trình: Bắt đầu từ câu nói "Chúng ta cần thêm năng lực tính toán AI", đi qua chip, nhà máy, đóng gói, điện năng, tản nhiệt, bo mạch chủ, tủ rack, và cuối cùng là đến trung tâm dữ liệu. Đài Loan đang đứng tại nhiều cửa ngõ quan trọng trên lộ trình này.
 
 ## Hãy trước hết tưởng tượng AI như một dịch vụ cần có cơ thể
 
