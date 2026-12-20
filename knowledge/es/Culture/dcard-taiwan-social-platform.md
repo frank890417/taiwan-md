@@ -1,6 +1,6 @@
 ---
-title: 'Dcard'
-description: 'En 2011, Lin Yu-chin, un estudiante de segundo año del Departamento de Gestión de la Información de la Universidad Nacional de Taiwán, creó Dcard en su dormitorio. La plataforma atrajo a estudiantes universitarios mediante la verificación con correos electrónicos institucionales y un mecanismo de sorteo de tarjetas a medianoche. Tras fundar la empresa en 2015, fue incluida en la lista Forbes 30 Under 30 Asia en 2020. En 2021 permitió el registro de personas ajenas a la universidad y, para 2024, superó los diez millones de miembros con más de 22 millones de visitantes únicos mensuales, convirtiéndose en la red social nativa con mayor tráfico en Taiwán. En 2025 finalizó sus servicios en Japón y Malasia, iniciando ese mismo año una transformación hacia lo que Lin Yu-chin denomina una empresa de agentes de IA, mientras enfrenta cuestionamientos sobre la disminución de su tráfico.'
+title: 'Dcard: De un foro de sorteos en los dormitorios de la NTU a una comunidad anónima con millones de miembros'
+description: 'En 2011, Lin Yu-chin, un estudiante de segundo año del Departamento de Gestión de la Información de la Universidad Nacional de Taiwán (NTU), creó Dcard en su dormitorio, atrayendo a estudiantes universitarios mediante la verificación por correo electrónico institucional y un mecanismo de sorteos a medianoche. Tras fundar la empresa en 2015, fue incluido en la lista Forbes Asia 30 Under 30 en 2020. En 2021 permitió el registro de personas ajenas a la universidad y, para 2024, superó los diez millones de miembros con más de 22 millones de visitantes únicos mensuales, convirtiéndose en la comunidad nativa local con mayor tráfico en Taiwán. En 2025 finalizó sus servicios en Japón y Malasia, comenzando ese mismo año su transformación hacia lo que Lin Yu-chin denomina una empresa de agentes de IA, mientras enfrenta cuestionamientos sobre la disminución de su tráfico.'
 date: 2026-04-05
 category: 'Culture'
 tags:
@@ -8,7 +8,7 @@ tags:
     'redes sociales',
     'startups taiwanesas',
     'generación joven',
-    'foro',
+    'foros',
     'anónimo',
     'universidad',
     'tecnología',
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: 'a0c20e5cef'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-12-18T15:04:33.888766+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-20T11:13:38.268320+00:00'
 ---
 
-# Dcard
+# Dcard: De un foro de sorteo de tarjetas en los dormitorios de la NTU a una comunidad anónima con diez millones de miembros
 
 ## Panorama en 30 segundos
 
