@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-20T15:34:55+08:00",
-    "zhCommitHead": "4383c102bc",
+    "lastUpdated": "2026-12-20T15:50:16+08:00",
+    "zhCommitHead": "f13d4d4480",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1293,
-        "stale": 7,
+        "fresh": 1294,
+        "stale": 6,
         "metadata_stale": 12,
         "missing": 147,
         "orphan": 0
@@ -29971,20 +29971,18 @@
         "fr": {
           "path": "fr/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "03073ffee3",
-          "sourceContentHash": "sha256:c19298b3c56f6d92",
-          "sourceBodyHash": "sha256:e79d637210771601",
-          "translatedAt": "2026-12-19T11:53:15+08:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:72e9d63a27ab6596",
+          "sourceBodyHash": "sha256:b99d87d067e9af08",
+          "translatedAt": "2026-12-20T07:37:00.063127+00:00",
           "translationLastCommit": "e3c4d155",
           "translationLastModified": "2026-12-19T14:59:55+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 45514,
+          "bytes": 46237,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Technology/science-park-development.md",
@@ -39145,8 +39143,8 @@
           "sourceContentHash": "sha256:94109025627100ea",
           "sourceBodyHash": "sha256:0d136597d665ffbd",
           "translatedAt": "2026-12-20T05:36:13.757503+00:00",
-          "translationLastCommit": "296d007d",
-          "translationLastModified": "2026-12-02T19:18:06+08:00",
+          "translationLastCommit": "f13d4d44",
+          "translationLastModified": "2026-12-20T15:34:55+08:00",
           "inferred": false,
           "footnoteDefs": 74,
           "bytes": 87093,
@@ -51726,8 +51724,8 @@
           "sourceContentHash": "sha256:1663582aa3f08b10",
           "sourceBodyHash": "sha256:cac77260880e0444",
           "translatedAt": "2026-12-20T06:24:53.361346+00:00",
-          "translationLastCommit": "96ddb296",
-          "translationLastModified": "2026-10-10T22:58:04+08:00",
+          "translationLastCommit": "f13d4d44",
+          "translationLastModified": "2026-12-20T15:34:55+08:00",
           "inferred": false,
           "footnoteDefs": 49,
           "bytes": 85362,

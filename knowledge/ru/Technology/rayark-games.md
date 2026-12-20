@@ -44,10 +44,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/雷亞遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e5ed571c162c298d'
+sourceCommitSha: '0856a8719a'
+sourceContentHash: 'sha256:85008af3e7264802'
 sourceBodyHash: 'sha256:11e8f9bacb021dde'
-translatedAt: '2026-10-22T09:54:33.324109+00:00'
+translatedAt: '2026-12-20T07:20:40.101264+00:00'
 ---
 
 > **30-секундный обзор:** В сентябре 2011 года шестеро молодых людей, выпускников Колледжа электротехники и информатики Национального университета Тайваня, основали Rayark Games на северной улице Цзиньшань в Тайбэе, с уставным капиталом NT$30 млн и командой из 16 человек. В январе 2012 года Cytus вышел в iOS App Store и за месяц возглавил чарты в 14 странах. Последующая Deemo возглавила японские чарты Oricon, Implosion получила награду «Лучшая игра года 2015 в iOS», а VOEZ стала одной из игр запуска Nintendo Switch. Четырнадцать лет спустя Rayark выпустила более десяти игр, общее количество загрузок по всему миру превысило 130 млн, но ключевые слова, окружающие их, уже сменились с «гении» на «жаль». Sdorica Ваньсянцюй, продержившаяся восемь лет, в феврале 2026 года официально перешла в режим обслуживания, анимационный фильм по Implosion от сбора средств на Kickstarter в 2015 году до 2026 года так и не был выпущен, а после инцидента 2020 года с азбукой Морзе в композиции ICE Rayark изменила игру, подстраиваясь под китайский рынок. Эстетика сделала их видимыми для всего мира, но также заставила их падать в каждой сфере, не связанной с музыкой.
@@ -276,112 +276,112 @@ PENTAVISION выжила через «присоединение к большо
 
 ---
 
-## Источники
+## Ссылки и источники
 
-[^rayark-wiki]: [Rayark Games — Википедия](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — Шесть сооснователей (Чжун Чжиюань, Ю Мянъян, Чжан Шицюнь, Ся Чанъянь, Ян Шаньюн, Ли Юнтин), основана в сентябре 2011 года, улица Цзиньшаньбэйлю, команда из 16 человек, уставной капитал NT$30 млн, хронология продуктов
+[^rayark-wiki]: [Rayark Games — Википедия](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — Шесть соучредителей (Чжун Чжиюань, Ю Минъян, Чжан Шицюнь, Се Чанъань, Ян Шаньюн, Ли Юнтин), основана в сентябре 2011 года, ул. Цзиньшань Бэй, команда из 16 человек, уставный капитал NT$30 миллионов, хронология продуктов
 
-[^kopu]: [Rayark: одна из немногих в Тайване студий, самостоятельно разрабатывающих мобильные игры со своим уникальным стилем — блог «Научпоп» Линн](https://kopu.chat/rayark/) — История Hypaa Studio THEIA, прямая цитата Ю Мянъяна «Графика и музыка очень важны», история основания компании
+[^kopu]: [Rayark: одна из немногих тайваньских студий мобильных игр с собственным уникальным стилем — Lynn's Pop Science](https://kopu.chat/rayark/) — История Hypaa Studio THEIA, прямая цитата Ю Минъяна «Визуал и музыка очень важны», история основания компании
 
-[^csiecomm-2013]: [B92 Ю Мянъян, B91 Ян Шаньюн, B92 Ся Чанъянь (компания Rayark Games) — блог csiecomm](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — Интервью 07.12.2012; Ю Мянъян — факультет лесного хозяйства, междисциплинарный институт сетевых медиа, Ян Шаньюн B91, Ся Чанъянь B92; прямая цитата Ю Мянъяна: «Изначально хотел поступить на факультет информатики, но из-за плохих экзаменационных результатов поступил на лесное хозяйство»
+[^csiecomm-2013]: [B92 Ю Минъян, B91 Ян Шаньюн, B92 Се Чанъань (компания Rayark Games) — блог csiecomm](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — Интервью от 07.12.2012; Ю Минъян — факультет лесной промышленности и медиа-технологий, Ян Шаньюн B91, Се Чанъань B92; прямая цитата Ю Минъяна: «Изначально я хотел учиться на факультете компьютерных наук, но из-за плохих результатов экзаменов поступил на лесной факультет»
 
-[^ithome-rayark]: [Rayark перешла с PaaS на контейнеры, трем людям достаточно для поддержки игр миллионов пользователей — iThome](https://www.ithome.com.tw/people/109212) — Технический директор Чжун Чжиюань возглавил переход на контейнеры, у Rayark 50 кластеров K8s в GCP
+[^ithome-rayark]: [Rayark переходит от PaaS к контейнерам: 3 человека могут обслуживать игру с миллионами пользователей — iThome](https://www.ithome.com.tw/people/109212) — Технический директор Чжун Чжиюань возглавляет трансформацию в сторону контейнеризации, Rayark использует 50 K8s-кластеров в GCP
 
-[^sdorica-wiki]: [Sdorica Ваньсянцюй — Википедия](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — Планирование 2013 / разработка 2014 / открытое тестирование 19.04.2018; предварительная регистрация 1,5 млн; к 30.04 превышено 2,5 млн загрузок; к 11.05 превышено 5 млн загрузок; продюсер Ся Чанъянь
+[^sdorica-wiki]: [Sdorica: Tales of the Endless — Википедия](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — Планирование в 2013 / Разработка в 2014 / Открытое бета-тестирование 19.04.2018; 1,5 млн предрегистраций; более 2,5 млн скачиваний к 30 апреля; более 5 млн скачиваний к 11 мая; продюсер Се Чанъань
 
-[^bnext-rayark]: [Rayark Games: невидимые герои игры Cytus с тысячами 5-звездочных оценок в iOS — Business Next](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — Ли Юнтин — режиссер и представитель компании, Ю Мянъян — сооснователь, Чжан Шицюнь — сооснователь
+[^bnext-rayark]: [Rayark Games: создатели Cytus, игры с рейтингом 5 звезд от тысяч пользователей на iOS — Digital Age](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — Режиссер и официальный представитель компании Ли Юнтин, соучредитель Ю Минъян, соучредитель Чжан Шицюнь
 
-[^cytus-wiki]: [Cytus — Википедия](https://en.wikipedia.org/wiki/Cytus) — Запуск 12.01.2012 на iOS / 13.04 на Android; к 04.2015 достигнуто 1 млн платных загрузок; первое место в 14 странах; 29 дней подряд возглавлял японский рейтинг музыкальных игр
+[^cytus-wiki]: [Cytus — Wikipedia](https://en.wikipedia.org/wiki/Cytus) — Запуск на iOS 12.01.2012 / на Android 13.04; достигла 1 млн платных скачиваний в апреле 2015 г.; первое место в чартах 14 стран; 29 дней подряд удерживала лидерство в японских музыкальных игровых чартах
 
-[^deemo-wiki]: [Deemo — Википедия](https://en.wikipedia.org/wiki/Deemo) — Запуск 13.11.2013 на iOS / 27.12 на Android; 24.06.2015 на Vita; к 10.2014 накоплено 7 млн загрузок; к анонсу аниме 2021 года — 28 млн загрузок; награды; DEEMO -Reborn-; DEEMO II; аниме Memorial Keys; версия Nintendo Switch Metacritic 88
+[^deemo-wiki]: [Deemo — Wikipedia](https://en.wikipedia.org/wiki/Deemo) — iOS 13.11.2013 / Android 27.12; Vita 24.06.2015; накоплено 7 млн скачиваний к октябрю 2014 г.; 28 млн скачиваний на момент анонса анимации в 2021 г.; награды; DEEMO -Reborn-; DEEMO II; анимация Memorial Keys; версия для Nintendo Switch с рейтингом Metacritic 88
 
-[^deemo2-gnn]: [Юбилейная игра Rayark к 10-летию «DEEMO II» вышла по всему миру — Бахамут GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — DEEMO II запущена 13.01.2022; 1 млн загрузок за первую неделю; 1 млн игроков предварительной регистрации по всему миру
+[^deemo2-gnn]: [Десятилетие Rayark Games: юбилейный проект «DEEMO II» официально вышел на мировой рынок — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — Запуск DEEMO II 13.01.2022; миллион скачиваний за первую неделю; 1 млн игроков в мировом предрегистрации
 
-[^implosion-wiki]: [Implosion: Never Lose Hope — Википедия](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — Запуск 08.04.2015 на iOS/Android, 06.07.2017 на Switch; награды; Metacritic 93; 91,9% пятизвездочных оценок за первую неделю; iOS Game of the Year Asia 2015 + премия Bahamut ACG 2015 + Unity Awards Golden Cube 2014; 90-минутное аниме Zero Day в производстве
+[^implosion-wiki]: [Implosion: Never Lose Hope — Wikipedia](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — iOS/Android 08.04.2015, Switch 06.07.2017; награды; Metacritic 93; 91,9% оценок «5 звезд» в первую неделю после выхода; 2015 iOS Game of the Year Asia + 2015 Bahamut ACG Creation Award + 2014 Unity Awards Golden Cube; в разработке 90-минутная анимация Zero Day
 
-[^voez-4gamers]: [VOEZ от Rayark скоро выйдет на Nintendo Switch — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — К началу 2017 года VOEZ преодолел 10 млн загрузок; 03.03.2017 — игра в составе запуска NS
+[^voez-4gamers]: [Rayark выпустит «VOEZ» на Nintendo Switch — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — К началу 2017 года VOEZ преодолела отметку в 10 млн скачиваний; стартовая игра для NS в марте 2017 г.
 
-[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Nintendo Life оценил 8/10 «Секретное оружие NS»
+[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Оценка Nintendo Life 8/10: «Секретное оружие для NS»
 
-[^cytus2-gematsu]: [Cytus II выйдет на Switch 2 и Switch в 2027 году — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — Анонс 22.05.2026: выход на NS / NS2 в 2027 году; глобальные накопленные загрузки 18 млн; 500+ треков
+[^cytus2-gematsu]: [Cytus II выйдет на Switch 2 и Switch в 2027 году — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — Анонс выхода на NS / NS2 в мае 2026 г. (релиз в 2027 г.); общее количество скачиваний по всему миру — 18 млн; более 500 треков
 
-[^cytus2-qooapp]: [Популярная ритм-игра Rayark «Cytus II» подтверждена для Switch 2 / Switch — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — Подтверждение в китайских новостях; выход в 2027 году
+[^cytus2-qooapp]: [Популярная ритм-игра Rayark «Cytus II» подтверждена для выхода на Switch 2 / Switch — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — Дополнительное подтверждение в китайских новостях; выход в 2027 году
 
-[^moegirl-sdorica]: [Sdorica Ваньсянцюй — Moegirlpedia](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — Разработка и издание Rayark Games; запуск 19.04.2018; продюсер Ся Чанъянь
+[^moegirl-sdorica]: [Sdorica: Tales of the Endless — Moegirlpedia](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — Разработка и издание Rayark Games; запуск 19.04.2018; продюсер Се Чанъань
 
-[^sdorica-udn]: [«Sdorica Ваньсян монугатари»: частые сбои на мероприятиях — udn Игровой уголок](https://game.udn.com/game/story/10453/3209024) — В июне 2018 года после запуска Sdorica серверы перегрузились, gacha-пулы не открылись вовремя, на День драконьих лодок появились кракозябры, порошок затухающего света не был выдан и другие операционные споры
+[^sdorica-udn]: [Проблемы с сервисом «Sdorica: Tales of the Endless» — udn Game Corner](https://game.udn.com/game/story/10453/3209024) — Серия операционных споров после запуска Sdorica в июне 2018 г.: перегрузка серверов, задержки открытия баннеров, ошибки кодировки в Праздник драконьих лодок, невыдача ресурсов «Residual Light Powder» и др.
 
-[^sdorica-bahamut-policy]: [«Sdorica Ваньсян монугатари»: уведомление об изменении операционной политики — Бахамут Халабан](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — 11 февраля 2026 года китайское объявление о режиме обслуживания; после июля 2026 года больше не будет открываться новых репринтов; обсуждение в игроком сообществе
+[^sdorica-bahamut-policy]: [Уведомление об изменении политики обслуживания «Sdorica: Tales of the Endless» — Bahamut Forum](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — Объявление о режиме технического обслуживания на китайском языке от 11.02.2026; прекращение новых реранов после июля 2026 г.; обсуждения в сообществе игроков
 
-[^sdorica-gachago]: [Sdorica входит в режим обслуживания после выпуска последних персонажей — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — 11 февраля 2026 года режим обслуживания; Valdrir DR + Chiyuki DR — последние два персонажа; серверы остаются работоспособными; повторный запуск Infuse до июля 2026 года; «Жизненный цикл активной разработки Sdorica завершён»
+[^sdorica-gachago]: [Sdorica переходит в режим технического обслуживания после выпуска последних персонажей — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — Режим техобслуживания с 11.02.2026; последние два персонажа: Valdrir DR + Chiyuki DR; серверы остаются в работе; реран Infuse продлен до июля 2026 г.; «Цикл активной разработки Sdorica завершен»
 
-[^silentblue-wilson-lam]: [Wilson Lam — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — ICE настоящее имя Wilson Lam; в 2014 году присоединился к Rayark как музыкальный директор; запись об уходе в 2020 году
+[^silentblue-wilson-lam]: [Wilson Lam — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — ICE (настоящее имя Wilson Lam); присоединился к Rayark в 2014 году в качестве музыкального директора; запись об увольнении в 2020 году
 
-[^itechpost-cytus2]: [«Cytus II» удалён в Китае из-за песни композитора, содержащей скрытое прожонконгское сообщение в азбуке Морзе — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — Освещение инцидента с ICE с точки зрения англоязычных СМИ
+[^itechpost-cytus2]: ['Cytus II' удалена в Китае из-за скрытого прогонного сообщения на азбуке Морзе в песне композитора — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — Репортаж англоязычных СМИ о ситуации с ICE
 
-[^udn-ice]: [После доноса о скрытом в произведении коде Морзе «Возвратите Гонконг» музыкальный директор Rayark объявил об уходе — udn Игровой уголок](https://game.udn.com/game/story/10453/4711560) — 17 июля 2020 года китайские интернет-пользователи раскрыли личность; декодирование кода Морзе: «Гонконгцы, держитесь», «Возвратите Гонконг», «Революция нашего времени»; полная хронология инцидента с ICE
+[^udn-ice]: [В работе обнаружена скрытая азбука Морзе «Вернем Гонконг»; музыкальный директор Rayark объявил об увольнении — udn Game Corner](https://game.udn.com/game/story/10453/4711560) — Разоблачение китайскими пользователями сети 17.07.2020; расшифровка азбуки Морзе: «Гонконгцы, добавьте сил, вернем Гонконг, эпоха революции»; полная хронология событий ICE
 
-[^newtalk-ice]: [После раскрытия личности музыка скрывала лозунги против экстрадиции в Китай, музыкальный директор Rayark Ice подал заявление об уходе — Newtalk Новости](https://newtalk.tw/news/view/2020-07-18/437743) — 18 июля 2020 года полный текст заявления Ice слово в слово; ключевые пункты объявления Longyuan
+[^newtalk-ice]: [Из-за обнаруженных в музыке лозунгов в поддержку протестов в Гонконге музыкальный директор Rayark Ice подал в отставку — Newtalk News](https://newtalk.tw/news/view/2020-07-18/437743) — Полный текст заявления Ice от 18.07.2020; основные пункты объявления Longyuan
 
-[^gnn-ice]: [Музыкальный директор Rayark Ice объявил об уходе из-за споров вокруг композиции — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — Официальный репортаж Bahamut; совместное объявление Rayark и Longyuan
+[^gnn-ice]: [Музыкальный директор Rayark Games Ice объявил об увольнении из-за споров вокруг музыкального произведения — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — Официальный репортаж Bahamut; совместное заявление Rayark и Longyuan
 
-[^techorange-ice]: [Частное творчество музыкального директора поддержало Гонконг, правильно ли Rayark Games открестились в Weibo? — TechOrange Техно-репортю](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — 20 июля 2020 года к тому дню Rayark не выпустила официального заявления на официальных платформах в Тайване; сомнения игроком сообщества
+[^techorange-ice]: [Частое творчество музыкального директора в поддержку Гонконга: правильно ли поступила Rayark Games, дистанцировавшись через Weibo? — TechOrange](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — По состоянию на 20.07.2020 Rayark не выпустила официальных разъяснений на тайваньских платформах; сомнения игрового сообщества
 
-[^4gamers-cytus2-ice-removal]: [Китайская версия «Cytus II» снята для исправлений, все композиции ICE будут удалены — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — Май 2021 года: удалены 6 треков ICE; компенсация для уже заплативших игроков
+[^4gamers-cytus2-ice-removal]: [В Китае «Cytus II» удалена для исправления нарушений, все композиции ICE будут удалены — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — Удаление 6 треков ICE в мае 2021 г.; компенсация игрокам, совершившим покупки
 
-[^pocketgamer-cytus2]: [Китай удаляет Cytus II из App Store из-за секретного продиверсионного сообщения в азбуке Морзе — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — Фрейминг англоязычных отраслевых СМИ; международный медиа-угол
+[^pocketgamer-cytus2]: [Китай удаляет Cytus II из App Store из-за скрытого продемократического сообщения на азбуке Морзе — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — Подача материала англоязычными отраслевыми СМИ; взгляд международных медиа
 
-[^inside-zero-day]: [Адаптация игры Rayark «Implosion» в анимационный фильм «Implosion: Zero Day» выйдет на Kickstarter для сбора средств — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — 5 декабря 2015 года запуск на Kickstarter; за 48 часов достигнуто 18% цели сбора средств
+[^inside-zero-day]: [Анимационный фильм по игре Rayark Games «Implosion» под названием «Implosion: Zero Day» поступит на Kickstarter для сбора средств — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — Запуск кампании на Kickstarter 05.12.2015; достигнуто 18% целевого сбора за 48 часов
 
-[^implosion-zero-day-wiki]: [«Implosion: Zero Day» — Википедия](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — За 10 дней преодолено NT$5 million; изначально планировалось завершение в августе 2018 года; после 2020 года никаких новых объявлений
+[^implosion-zero-day-wiki]: [Implosion: Zero Day — Википедия](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — Превышение сбора в NT$5 миллионов за 10 дней; изначально планировалось завершить к 08.08.2018; новых объявлений после 2020 года не поступало
 
-[^disp-bbs-implosion]: [Rayark: фильм «Implosion: Zero Day» третий раз переносится — Disp BBS ACG-раздел](https://disp.cc/b/ACG/b7Iw) — 24 января 2019 года объявление о третьем переносе; план возврата средств; дословные цитаты критики игроков
+[^disp-bbs-implosion]: [Фильм Rayark «Implosion Zero» переносился трижды — Disp BBS ACG Board](https://disp.cc/b/ACG/b7Iw) — Объявление о третьем переносе 24.01.2019; схема возврата средств; цитаты критики со стороны игроков
 
-[^rayark-104]: [Rayark Games Co., Ltd. | Набор персонала — 104 Кадровый банк](https://www.104.com.tw/company/1a2x6bj6qc) — Сотрудники: 270 человек; уставный капитал NT$64 million; накопительно 1,3 млрд загрузок; список продуктов
+[^rayark-104]: [Rayark Games Co., Ltd. | Вакансии — 104 Job Bank](https://www.104.com.tw/company/1a2x6bj6qc) — 270 сотрудников; уставный капитал NT$64 миллионов; суммарно 130 млн скачиваний; список продуктов
 
-[^rayark-twitter-ai]: [Официальный Twitter Rayark: заявление по вопросу AI-художественного оформления](https://twitter.com/RayarkOfficial/status/1662466448709816331) — 2023-05-27 оригинал заявления: «Не использовали ИИ для создания большого количества игровых изображений, а также не уволили художественную команду по этой причине»
+[^rayark-twitter-ai]: [Официальное разъяснение Rayark в Twitter по поводу ИИ-арта](https://twitter.com/RayarkOfficial/status/1662466448709816331) — Оригинал заявления от 27.05.2023: «Мы не создаем массово изображения для игр с помощью ИИ и тем более не увольняем команду художников по этой причине»
 
-[^gnn-rayark-ai]: [Rayark Games прояснила, что не уволила массово художников из-за внедрения AI-технологий — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — Полный китайский текст официального прояснения Rayark
+[^gnn-rayark-ai]: [Rayark Games разъясняет, что массовых увольнений художников из-за внедрения технологий ИИ не было — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — Полный текст официального разъяснения Rayark на китайском языке
 
-[^rayark-concept-fb]: [Rayark Concept Facebook](https://www.facebook.com/RayarkConcept/) — 2024-10-14 объявление о завершении работы онлайн-магазина
+[^rayark-concept-fb]: [Rayark Concept Facebook](https://www.facebook.com/RayarkConcept/) — Объявление о прекращении работы онлайн-магазина от 14.10.2024
 
-[^pentavision-wiki]: [Pentavision — Википедия](https://zh.wikipedia.org/zh-hans/Pentavision) — 2006-04 приобретена Neowiz; 2008 DJ Max Technika; 2012 ликвидация и банкротство; Neowiz полностью поглотила
+[^pentavision-wiki]: [Pentavision — Википедия](https://zh.wikipedia.org/zh-hans/Pentavision) — Поглощена Neowiz в апреле 2006 г.; DJ Max Technika в 2008 г.; ликвидация и банкротство в 2012 г.; полное поглощение компанией Neowiz
 
-[^digitaltoday-neowiz]: [Neowiz зафиксировала операционную прибыль 60 млрд вон в 2025 году, рост 82,2 % — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — 2024-12 DJ Max Respect V 6 млн загрузок; 2025 годовая выручка Neowiz достигла исторического максимума
+[^digitaltoday-neowiz]: [Операционная прибыль Neowiz составила 60 миллиардов вон в 2025 году, рост на 82,2% — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — 6 млн скачиваний DJ Max Respect V в декабре 2024 г.; годовая выручка Neowiz в 2025 году достигла рекорда
 
-[^deemo-movie-rayark]: [Анимационный фильм по музыкальной игре DEEMO от Rayark Games «DEEMO THE MOVIE» — официальный Rayark](https://rayark.com/zh/news/20201113_deemomovie/) — Компании-производители DEEMO THE MOVIE: Production I.G + Signal.MD; генеральный режиссер Фудзаки Дзюнити; режиссер Мацусита Шухей; тематическая песня Кадзура Юки
+[^deemo-movie-rayark]: [Музыкальная игра Rayark «DEEMO» — полнометражный анимационный фильм «DEEMO THE MOVIE» — Официальный сайт Rayark](https://rayark.com/zh/news/20201113_deemomovie/) — Производственная компания DEEMO THE MOVIE: Production I.G + Signal.MD; главный режиссер Дзюнъити Фудзисаки, режиссер Сюхэй Мацусита, тема песни — Юки Кадзиура
 
-[^mozarc-fandom]: [Блог пользователя JCEXE: Краткая история Hypaa Studio, команда до Rayark — Cytus Wiki Fandom](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — Полная хронология Hypaa Studio; 2010 Mozarc 6K fall-style аркада; Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight позже перенесены в Cytus + Deemo
+[^mozarc-fandom]: [User blog: JCEXE/Small History of Hypaa Studio, pre-Rayark team — Cytus Wiki Fandom](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — Полная хронология Hypaa Studio; аркадный автомат Mozarc в стиле 6K (2010); Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight позже перенесены в Cytus + Deemo
 
-[^bahamut-mozarc]: [Прототип AC — MOZARC — творчество Bahamut](https://home.gamer.com.tw/artwork.php?sn=871313) — Введение в прототип аркадного автомата Mozarc; фанатские творчества игрового сообщества
+[^bahamut-mozarc]: [Прототип AC — MOZARC — Bahamut Creation](https://home.gamer.com.tw/artwork.php?sn=871313) — Описание прототипа аркадного автомата Mozarc; фанатское творчество игрового сообщества
 
-[^pttweb-mozarc-comment]: [Комментарий donchuenbao в Threads taiwandotmd #DYwMkzBgW8k](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 комментарий игрока в Threads к посту Rayark: «Между Hypaa и Rayark была ещё одна ритм-игра для аркад под названием Mozarc» + детали о частоте поломок пластиковых клавиш
+[^pttweb-mozarc-comment]: [Threads taiwandotmd #DYwMkzBgW8k donchuenbao комментарий](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — Комментарий игрока в Threads к статье о Rayark (26.05.2026): «Между Hypaa и Rayark был еще один музыкальный аркадный автомат под названием Mozarc» + детали о высокой частоте поломок пластиковых кнопок
 
-[^threads-cytus-arcade-comment]: [Комментарий data_pythoness в Threads taiwandotmd #DYwMkzBgW8k](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 комментарий игрока: «Cytus тоже планировали выпустить в аркадах, повезло поучаствовать в локационном тестировании, тогда очень ждали крупную музыкальную аркадную машину из Тайваня» — запись личного опыта участия в локационном тестировании Cytus: Omega
+[^threads-cytus-arcade-comment]: [Threads taiwandotmd #DYwMkzBgW8k data_pythoness комментарий](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — Комментарий игрока (26.05.2026): «У Cytus тоже были планы на аркадный автомат. Мне посчастливилось испытать его лично, тогда я очень ждал появления крупного музыкального автомата из Тайваня» — личный опыт тестирования локации Cytus: Omega
 
-[^sdorica-blackpongji]: [Инцидент с ослаблением Черного Пугджи в Sdorica — форум Sdorica 萬象物語 + впечатления catchtest на Pixnet](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — Механика зомби Черного Пугджи (Black Pongji) + насмешка ограничена раз за ход; команда с Черным Пугджи и Анджелией SP стала бесполезной; Rayark назвала это исправлением бага, игроки не приняли; вскоре после выхода скина Белого Пугджи
+[^sdorica-blackpongji]: [Инцидент с удалением Black Pongji в Sdorica — форум Sdorica + отзыв на catchtest pixnet](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — Механика зомби Black Pongji + насмешка (ограничение до одного раза за ход); связка Black Pongji + Angelia SP стала неэффективной; Rayark заявила, что исправление бага не было принято игроками; вскоре после выхода скина White Pongji
 
-[^pttweb-rayark]: [PTT C_Chat Re: [Информация] Sdorica: коллективное скрытое ослабление сильных персонажей, разгорается скандал](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — 2018-06-27 ответ в теме обсуждения PTT C_Chat; npn1992: «Потом как только вышел Белый Пугджи, сразу ослабили, а потом говорят, что это был баг, сколько времени уже существует Принцесса SP?», «Черный Пугджи и Принцесса SP сколько времени уже есть, сейчас вдруг изменили», «Баг висел долго(?), вскоре после выхода Белого Пугджи исправили, какая эффективность» — игроки самостоятельно сопоставили хронологию выхода скина Белого Пугджи и ослабления старых персонажей
+[^pttweb-rayark]: [PTT C_Chat Re: [Инфо] Коллективное ослабление сильных персонажей в Sdorica, назревает скандал](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — ответ в ветке обсуждения PTT C_Chat от 27.06.2018; npn1992: «А потом сразу после выхода White Pongji его ослабили, и говорят, что это был баг, хотя Princess SP вышла давно», «Black Pongji и Princess SP вышли давно, почему решили изменить сейчас?», «Баг висел долго, а исправили сразу после выхода скина White Pongji, какая эффективность» — игроки самостоятельно сопоставили выход скина White Pongji и ослабление старых персонажей
 
-[^pttweb-rayark-thread]: [PTT C_Chat: Rayark Games — музыкальная империя, основанная на эстетике, GTES перепостил тред](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — 2026-05-26 тема обсуждения игроков PTT C_Chat; selfet: «Ранние игроки Sdorica, в гильдии было много игроков из топа всего сервера, ушли из-за ослабления Черного Пугджи»; Jamer: «После ice продолжали выпускать песни, просто имя трудно использовать как узнаваемое ключевое слово»
+[^pttweb-rayark-thread]: [PTT C_Chat Rayark Games: Музыкальная империя, построенная на эстетике (репост ветки GTES)](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — Обсуждение в сообществе PTT C_Chat от 26.05.2026; selfet: «В самом начале многие игроки из топовых гильдий Sdorica покинули игру из-за ослабления Black Pongji»; Jamer: «ICE продолжал выпускать музыку позже, просто его имя сложно использовать как узнаваемый ключевой запрос»
 
-[^ettoday-vk-882323]: [Создатель игровой музыки раскрыл плагиат VK Ke: и музыка, и иллюстрации — плагиат недопустим — ETtoday Game Cloud](https://game.ettoday.net/article/882323.htm) — 2017-03-11 полное разоблачение Waiting@H&&D; хронология: «Сквозь дождь и время» → «Сквозь время» → тема «Союз богинь»; 2016/5/14 концерт в Шанхае + 2017/2/4 лекция по творчеству
+[^ettoday-vk-882323]: [Создатель игровой музыки обвиняет VK в плагиате: музыка и иллюстрации скопированы, плагиат не должен оставаться безнаказанным — ETtoday Game Cloud](https://game.ettoday.net/article/882323.htm) — Полное разоблачение от Waiting@H&&D (11.03.2017); хронология: «Crossing Through Time» → «Time Travel» → тема Goddess Alliance; концерт в Шанхае 14.05.2016 + лекция по творчеству 04.02.2017
 
-[^cts-vk-201703131858055]: [VK Ke обвинен в плагиате композиции; Rayark: не будем сотрудничать до завершения расследования — CTS News](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — 2017-03-13 полный текст извинительного заявления Rayark на Facebook: «После возникновения инцидента Rayark не прекращала полностью сотрудничество с VK в офлайн-мероприятиях» + «В будущем будем применять те же стандарты, что и при отборе композиций: до завершения спора не будем сотрудничать в какой бы то ни было форме»; «Сквозь время» подозревается в плагиате «Магической девочки Мадоки»
+[^cts-vk-201703131858055]: [VK обвинен в плагиате композиции; Rayark: не будем сотрудничать, пока инцидент не будет исчерпан — CTS News](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — Полный текст извинения Rayark на FB от 13.03.2017; «После этого инцидента Rayark не прекращала все виды физического сотрудничества с VK»; «В будущем мы будем применять те же стандарты, что и к музыкальным произведениям, и не будем сотрудничать в любой форме до завершения спора»; подозрение на плагиат Madoka Magica в «Time Travel»
 
-[^plurk-waiting]: [Waiting Rayark «Заявление о неиспользовании произведений» Plurk](https://www.plurk.com/p/m4l9hh) — 2017 Waiting публично объявил о прекращении сотрудничества с Rayark; подписал заявление о неиспользовании произведений; упомянул отношения одноклассников средней школы с основателем Rayark Tony
+[^plurk-waiting]: [Заявление Waiting о «неиспользовании произведений» Rayark — Plurk](https://www.plurk.com/p/m4l9hh) — Waiting публично объявил о прекращении сотрудничества с Rayark в 2017 году; подписал заявление об отказе от использования произведений; упомянул о школьной дружбе с соучредителем Rayark, Tony
 
-[^disp-bbs-vk]: [Композитор прекратил сотрудничество из-за поддержки Rayark подозреваемого в плагиате V.K. Ke — Disp BBS: взрывная новость](https://disp.cc/b/163-9Vfm) — Март 2017: взрывная новость на PTT Gossiping; отношения Waiting с основателем Rayark Tony как одноклассники средней школы; полная хронология событий
+[^disp-bbs-vk]: [Композитор прекратил сотрудничество из-за поддержки обвиняемого в плагиате V.K 克 компанией Rayark — Disp BBS Gossip](https://disp.cc/b/163-9Vfm) — Обсуждение на PTT Gossip от марта 2017 г.; связь Waiting и соучредителя Rayark, Tony, через школу; полная хронология событий
 
-[^cedargames-wiki]: [Red Candle Games — Википедия](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 23 февраля 2019: «Devotion» снята с Steam в китайском регионе; 26 февраля 2019: Red Candle объявила о полном снятии; 19 апреля 2019: Шанхайская компания Ju Miao Information Technology подала дело на расследование; 17 июня 2019: Управление по надзору за рынком района Янпу отозвало бизнес-лицензию у шанхайской Ju Miao
+[^cedargames-wiki]: [Red Candle Games — Википедия](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 20.02.2019 «Devotion» удалена из Steam в китайском регионе; 26.02.2019 Red Candle объявила о полном прекращении продаж; 19.04.2019 начало расследования в отношении Shanghai Orange Cat Information Technology; 17.06.2019 отзыв лицензии на ведение деятельности у Shanghai Orange Cat Управлением по надзору за рынком района Янпу
 
-[^namuwiki-ice]: [Ice (композитор) — NamuWiki](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — Wilson Lam aka Ice; 2014 присоединился к Rayark; 18 июля 2020 уволился; 17 июля 2022 через статью раскрыл свою настоящую личность; в настоящее время активен в Spaceport Productions, создает треки в стилях транс и хардкор
+[^namuwiki-ice]: [Ice (composer) — NamuWiki](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — Wilson Lam, также известный как Ice; присоединился к Rayark в 2014 году; уволился 18.07.2020; раскрыл свою личность через статью 17.07.2022; в настоящее время активен в Spaceport Productions, создавая trance и hardcore треки
 
-[^facebook-iceloki]: [Ice - Spaceport Productions страница на Facebook](https://www.facebook.com/iceloki/) — Личная страница ICE на Facebook, отображает название «Ice - Spaceport Productions», регулярно публикует музыкальные произведения
+[^facebook-iceloki]: [Ice - Страница Facebook Spaceport Productions](https://www.facebook.com/iceloki/) — Личная страница ICE в FB под именем «Ice - Spaceport Productions», продолжает публиковать музыкальные работы
 
-[^x-iceloki]: [Ice@Spaceport Productions — X (Twitter)](https://x.com/ice_loki) — Личный аккаунт ICE на X, био «Ice@Spaceport Productions», музыкант из Гонконга
+[^x-iceloki]: [Ice@Spaceport Productions — X (Twitter)](https://x.com/ice_loki) — Личный аккаунт ICE в X, био: «Ice@Spaceport Productions», музыкант из Гонконга
 
-[^bnext-59103]: [Во время разработки возникли подозрения плагиата, Rayark выдержал 4 года и вывел «Soul of Eden»! За неделю преодолено 1,5 млн загрузок — Digital Era](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Разработка Soul of Eden 4+ лет; 1,5 млн загрузок за первую неделю; обвиняли в копировании Clash Royale; официальный ответ Rayark
+[^bnext-59103]: [После подозрений в плагиате на этапе разработки, Rayark потратила 4 года на создание «Soul of Eden»! Более 1,5 млн скачиваний за первую неделю — Digital Age](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Разработка Soul of Eden заняла более 4 лет; 1,5 млн скачиваний за первую неделю; ранее обвинялась в копировании Clash Royale; официальный ответ Rayark
 
-[^steamcharts-deemo-reborn]: [DEEMO -Reborn- Steam Charts — Steambase](https://steambase.io/games/deemo-reborn/steam-charts) — DEEMO -Reborn- на Steam выпущен 3 сентября 2020; 20–50 тыс. владельцев; 3242 отзыва «Very Positive»
+[^steamcharts-deemo-reborn]: [DEEMO -Reborn- — Steam](https://store.steampowered.com/app/1282210/DEEMO_Reborn/) — В магазине Steam указана дата выхода 03.09.2020, отзывы пользователей: «Очень положительные» (Very Positive)
 
-[^udn-moastray]: [Команда из Тайваня создала «MO: Astray» — udn Game Corner](https://game.udn.com/game/story/10451/4126084) — MO: Astray оценки 2019-2020 / жанр экшен-головоломка
+[^udn-moastray]: [Тайваньская команда создала «MO:Astray» — udn Game Corner](https://game.udn.com/game/story/10451/4126084) — Оценка MO: Astray за 2019–2020 гг. / жанр экшен-головоломка
