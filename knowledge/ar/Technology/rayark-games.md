@@ -44,10 +44,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/雷亞遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e5ed571c162c298d'
+sourceCommitSha: '0856a8719a'
+sourceContentHash: 'sha256:85008af3e7264802'
 sourceBodyHash: 'sha256:11e8f9bacb021dde'
-translatedAt: '2026-10-22T07:25:43.411868+00:00'
+translatedAt: '2026-12-20T22:44:11.819549+00:00'
 ---
 
 > **نظرة عامة في 30 ثانية：** في سبتمبر 2011، أسس ستة شباب من خريجي كلية الهندسة الكهربائية وعلوم الحاسوب في جامعة تايوان الوطنية شركة راياك للألعاب في طريق جينشان الشمالي في تايبيه، برأسمال قدره 30 مليون دولار تايواني جديد، وفريق مكون من 16 شخصًا. في يناير 2012، أُطلقت «Cytus» على نظام iOS، واحتلت المركز الأول في قوائم 14 دولة خلال شهر. تبعتها «Deemo» التي تصدرت قوائم أوريكون اليابانية، وفازت «Implosion» بلقب أفضل لعبة iOS لعام 2015، وأصبحت «VOEZ» لعبة إطلاق لجهاز Nintendo Switch. بعد أربعة عشر عامًا، أطلقت راياك أكثر من عشر ألعاب بشكل تراكمي، وتجاوزت التنزيلات العالمية 130 مليون مرة، لكن الكلمات المفتاحية المحيطة بهم تغيرت من «عباقرة» إلى «للأسف». دخلت «Sdorica 萬象物語» رسميًا في وضع الصيانة في فبراير 2026 بعد أن صمدت ثماني سنوات، ولم يُسلَّم فيلم أنمي «Implosion» رغم جمعه التمويل على كيكستارتر منذ 2015 وحتى 2026، وبعد حادثة رمز مورس الخاصة بـ ICE في 2020، عدّلت راياك ألعابها لتتوافق مع السوق الصينية. فأورثتهم الجمالية شهرة عالمية، لكنها أوقعتهم في كل مجال غير موسيقي.
@@ -286,110 +286,110 @@ _ملصق ترويجي لـ «إمبلوجن: نيفر لوز هوب» — لع�
 
 ## المراجع
 
-[^rayark-wiki]: [Rayark Games — ويكيبيديا](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — ستة مؤسسين مشاركين (Chung Chih-yuan، Yu Ming-yang، Chang Shih-chun، Hsieh Chang-yen، Yang Shan-yung، Li Yung-ting)، تأسست في سبتمبر 2011، طريق جينشان الشمالي، فريق من 16 شخصًا، رأس مال 30 مليون، خط زمني للمنتجات
+[^rayark-wiki]: [Rayark Games — ويكيبيديا](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — ستة مؤسسين مشاركين (Chung Chih-yuan، You Ming-yang، Chang Shih-chun، Hsieh Chang-yen، Yang Shan-ying، Li Yung-ting)، تأسست في سبتمبر 2011، طريق Jinshan North، فريق مكون من 16 شخصًا، رأس مال قدره 30 مليون دولار تايواني جديد، الجدول الزمني للمنتجات
 
-[^kopu]: [Rayark: أحد مطوري الألعاب المحمولة القلائل في تايوان الذين يطورون ذاتيًا بأسلوب مميز — كتابة العلوم الشعبية Lynn](https://kopu.chat/rayark/) — قصة استوديو Hypaa Studio THEIA، اقتباس مباشر من Yu Ming-yang: "الرسومات والموسيقى مهمة جدًا"، خلفية تأسيس الشركة
+[^kopu]: [Rayark: واحدة من شركات ألعاب الهاتف المحمول القليلة في تايوان التي تطور بشكل مستقل وتتمتع بأسلوب فريد — Lynn Science Pop](https://kopu.chat/rayark/) — قصة Hypaa Studio THEIA، اقتباس مباشر من You Ming-yang "الرسومات والموسيقى مهمتان للغاية"، خلفية تأسيس الشركة
 
-[^csiecomm-2013]: [B92 Yu Ming-yang، B91 Yang Shan-yung، B92 Hsieh Chang-yen (شركة Rayark Games) — مدونة csiecomm](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — مقابلة في 7 ديسمبر 2012؛ Yu Ming-yang من قسم الغابات عبر معهد الوسائط الشبكية، Yang Shan-yung B91، Hsieh Chang-yen B92؛ اقتباس مباشر من Yu Ming-yang: "في الأصل أردت دراسة قسم هندسة الحاسوب، لكن لأنني لم أنجح في الامتحان ذهبت لدراسة قسم الغابات"
+[^csiecomm-2013]: [B92 You Ming-yang، B91 Yang Shan-ying، B92 Hsieh Chang-yen (شركة Rayark Games) — مدونة csiecomm](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — مقابلة بتاريخ 07-12-2012؛ You Ming-yang من قسم الإعلام عبر الشبكة في كلية الغابات، Yang Shan-ying B91، Hsieh Chang-yen B92؛ اقتباس مباشر لـ You Ming-yang "كنت أرغب في الأصل دراسة هندسة الحاسوب، ولكن لأنني لم أؤدِ جيدًا في الامتحان، ذهبت لدراسة علوم الغابات"
 
-[^ithome-rayark]: [Rayark تتحول من PaaS إلى تبني الحاويات، 3 أشخاص فقط يمكنهم تشغيل لعبة لملايين المستخدمين — iThome](https://www.ithome.com.tw/people/109212) — قائد التقنية Chung Chih-yuan يقود التحول إلى الحاويات، Rayark تدير 50 مجموعة K8s على GCP
+[^ithome-rayark]: [Rayark تنتقل من PaaS لتبني الحاويات (Containers)، 3 أشخاص فقط يمكنهم تشغيل ألعاب بملايين المستخدمين — iThome](https://www.ithome.com.tw/people/109212) — المدير التقني Chung Chih-yuan يقود التحول نحو الحاويات، Rayark تمتلك 50 عنقود K8s على GCP
 
-[^sdorica-wiki]: [Sdorica 萬象物語 — ويكيبيديا](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — تخطيط 2013 / تطوير 2014 / اختبار عام في 19 أبريل 2018؛ تسجيل مسبق 1.5 مليون؛ في 30 أبريل تجاوز 2.5 مليون تنزيل؛ في 11 مايو تجاوز 5 ملايين تنزيل؛ المنتج Hsieh Chang-yen
+[^sdorica-wiki]: [Sdorica — ويكيبيديا](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — التخطيط في 2013 / التطوير في 2014 / الإطلاق التجريبي في 19-04-2018؛ التسجيل المسبق وصل إلى 1.5 مليون؛ تجاوز 2.5 مليون تحميل في 30 أبريل؛ تجاوز 5 ملايين تحميل في 11 مايو؛ المنتج Hsieh Chang-yen
 
-[^bnext-rayark]: [Rayark Games: أبطال لعبة Cytus الحاصلة على تقييم 5 نجوم من آلاف مستخدمي iOS — العصر الرقمي](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — Li Yung-ting مخرج ومتحدث باسم الشركة، Yu Ming-yang مؤسس مشارك، Chang Shih-chun مؤسس مشارك
+[^bnext-rayark]: [Rayark Games: الجنود المجهولون وراء لعبة Cytus التي حصلت على تقييم 5 نجوم من آلاف المستخدمين على iOS — Digital Age](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — Li Yung-ting مخرج ومتحدث باسم الشركة، You Ming-yang مؤسس مشارك، Chang Shih-chun مؤسس مشارك
 
-[^cytus-wiki]: [Cytus — ويكيبيديا](https://en.wikipedia.org/wiki/Cytus) — إصدار iOS في 12 يناير 2012 / Android في 13 أبريل؛ في أبريل 2015 وصلت إلى 1 مليون تنزيل مدفوع؛ المركز الأول في 14 دولة؛ سيطرت على قائمة ألعاب الموسيقى اليابانية لمدة 29 يومًا متتاليًا
+[^cytus-wiki]: [Cytus — ويكيبيديا](https://en.wikipedia.org/wiki/Cytus) — الإطلاق على iOS في 12-01-2012 / وعلى Android في 13 أبريل؛ وصل إلى مليون تحميل مدفوع في أبريل 2015؛ المركز الأول في قوائم التصنيف في 14 دولة؛ تصدر قائمة ألعاب الموسيقى في اليابان لمدة 29 يومًا متتالية
 
-[^deemo-wiki]: [Deemo — ويكيبيديا](https://en.wikipedia.org/wiki/Deemo) — iOS في 13 نوفمبر 2013 / Android في 27 ديسمبر؛ Vita في 24 يونيو 2015؛ تراكمي 7 ملايين تنزيل في أكتوبر 2014؛ 28 مليون تنزيل عند إعلان الأنمي في 2021؛ جوائز؛ DEEMO -Reborn-؛ DEEMO II؛ أنمي Memorial Keys؛ نسخة Nintendo Switch Metacritic 88
+[^deemo-wiki]: [Deemo — ويكيبيديا](https://en.wikipedia.org/wiki/Deemo) — الإطلاق على iOS في 13-11-2013 / وعلى Android في 27 ديسمبر؛ على Vita في 24-06-2015؛ إجمالي التحميلات 7 ملايين في أكتوبر 2014؛ 28 مليون تحميل عند الإعلان عن الأنمي في 2021؛ الجوائز؛ DEEMO -Reborn-؛ DEEMO II؛ أنمي Memorial Keys؛ نسخة Nintendo Switch حصلت على تقييم 88 في Metacritic
 
-[^deemo2-gnn]: [لعبة Rayark للذكرى العاشرة 'DEEMO II' تصدر عالميًا رسميًا — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — إصدار DEEMO II في 13 يناير 2022؛ مليون تنزيل في الأسبوع الأول؛ تسجيل مسبق عالمي لـ 1 مليون لاعب
+[^deemo2-gnn]: [العمل الاحتفالي بالذكرى العاشرة لشركة Rayark Games "DEEMO II" يُطرح رسميًا عالميًا — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — إطلاق DEEMO II في 13-01-2022؛ مليون تحميل في الأسبوع الأول؛ 1 مليون لاعب في التسجيل المسبق عالميًا
 
-[^implosion-wiki]: [Implosion: Never Lose Hope — ويكيبيديا](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — iOS/Android في 8 أبريل 2015، Switch في 6 يوليو 2017؛ جوائز؛ Metacritic 93؛ 91.9% تقييم 5 نجوم في أسبوع الإصدار؛ لعبة iOS للعام 2015 في آسيا + جائزة Bahamut ACG للإبداع 2015 + جائزة Unity Awards المكعب الذهبي 2014؛ أنمي Zero Day مدته 90 دقيقة قيد الإنتاج
+[^implosion-wiki]: [Implosion: Never Lose Hope — ويكيبيديا](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — الإطلاق على iOS/Android في 08-04-2015، وعلى Switch في 06-07-2017؛ الجوائز؛ Metacritic 93؛ تقييم 91.9% بـ 5 نجوم في الأسبوع الأول من الإطلاق؛ جائزة لعبة العام لـ iOS في آسيا لعام 2015 + جائزة Bahamut ACG للإبداع لعام 2015 + جائزة Unity Golden Cube لعام 2014؛ أنمي Zero Day مدته 90 دقيقة قيد التنفيذ
 
-[^voez-4gamers]: [لعبة Rayark 'VOEZ' ستصدر قريبًا على Nintendo Switch — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — VOEZ تجاوزت 10 ملايين تنزيل في أوائل 2017؛ لعبة إطلاق NS في 3 مارس 2017
+[^voez-4gamers]: [لعبة Rayark "VOEZ" ستصل قريبًا إلى Nintendo Switch — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — تجاوزت VOEZ حاجز 10 ملايين تحميل في أوائل عام 2017؛ لعبة إطلاق لجهاز NS في 03-03-2017
 
-[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Nintendo Life تقييم 8/10 "سلاح NS السري"
+[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — قيمتها Nintendo Life بـ 8/10 ووصفها بأنها "السلاح السري لجهاز NS"
 
-[^cytus2-gematsu]: [Cytus II قادمة إلى Switch 2 و Switch في 2027 — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — إعلان في 22 مايو 2026 عن إصدار NS/NS2 في 2027؛ تراكمي عالمي 18 مليون تنزيل؛ 500+ مقطع موسيقي
+[^cytus2-gematsu]: [Cytus II ستصل إلى Switch 2، وSwitch في عام 2027 — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — الإعلان في 22-05-2026 عن الإصدار لجهازي NS / NS2 في عام 2027؛ إجمالي التحميلات العالمي 18 مليون؛ أكثر من 500 مقطوعة موسيقية
 
-[^cytus2-qooapp]: [لعبة الإيقاع الشهيرة من Rayark 'Cytus II' تؤكد إصدار نسخة Switch 2/Switch — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — تأكيد من الأخبار الصينية؛ إصدار في 2027
+[^cytus2-qooapp]: [تأكيد إصدار لعبة الإيقاع الشهيرة لشركة Rayark "Cytus II" على Switch 2 / Switch — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — تأكيد الخبر باللغة الصينية؛ الإصدار في عام 2027
 
-[^moegirl-sdorica]: [Sdorica 萬象物語 — موسوعة Moegirl](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — تطوير ونشر Rayark Games؛ إصدار في 19 أبريل 2018؛ المنتج Hsieh Chang-yen
+[^moegirl-sdorica]: [Sdorica — Moegirl Wiki](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — تطوير ونشر Rayark Games؛ الإطلاق في 19-04-2018؛ المنتج Hsieh Chang-yen
 
-[^sdorica-udn]: [《Sdorica 萬象物語》 سلسلة أخطاء في الفعاليات — زاوية ألعاب udn](https://game.udn.com/game/story/10453/3209024) — في يونيو 2018، بعد إطلاق Sdorica، سلسلة من الخلافات التشغيلية: تعطل الخوادم، عدم فتح غاتشا (card pool) في الوقت المحدد، رموز غير قابلة للقراءة في مهرجان دوانوو، عدم توزيع مسحوق الضوء المتبقي، إلخ.
+[^sdorica-udn]: [سلسلة من المشكلات في فعاليات "Sdorica" — udn Game Corner](https://game.udn.com/game/story/10453/3209024) — سلسلة من الجدل التشغيلي بعد إطلاق Sdorica في يونيو 2018، بما في ذلك ازدحام الخوادم، وعدم فتح صناديق الحظ (Gacha) في الوقت المحدد، ورموز غير مفهومة في مهرجان قوارب التنين، وعدم توزيع مسحوق الضوء المتبقي، إلخ
 
-[^sdorica-bahamut-policy]: [《Sdorica 萬象物語》 إشعار تعديل سياسة التشغيل — منتدى Bahamut](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — إعلان صيني عن وضع الصيانة في 11 فبراير 2026؛ بعد يوليو 2026 لن يتم فتح إعادة إصدار جديدة؛ مناقشات مجتمع اللاعبين
+[^sdorica-bahamut-policy]: [إشعار بتعديل سياسة التشغيل لـ "Sdorica" — Bahamut Forum](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — إعلان باللغة الصينية لوضع الصيانة في 11-02-2026؛ عدم فتح إعادة إصدارات (reruns) جديدة بعد يوليو 2026؛ نقاشات مجتمع اللاعبين
 
-[^sdorica-gachago]: [Sdorica تدخل وضع الصيانة بعد إصدار الشخصيات النهائية — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — وضع الصيانة في 11 فبراير 2026؛ فالدرير DR + تشيوكي DR آخر شخصيتين؛ الخوادم تظل تعمل؛ إعادة تشغيل Infuse حتى يوليو 2026؛ "انتهاء دورة حياة التطوير النشط لـ Sdorica"
+[^sdorica-gachago]: [Sdorica تدخل وضع الصيانة بعد الإصدار النهائي للشخصيات — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — وضع الصيانة في 11-02-2026؛ آخر شخصيتين Valdrir DR + Chiyuki DR؛ الخوادم تظل قيد التشغيل؛ استمرار إعادة عرض Infuse حتى يوليو 2026؛ "نهاية دورة التطوير النشط لـ Sdorica"
 
-[^silentblue-wilson-lam]: [ويلسون لام — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — الاسم الحقيقي لـ ICE هو ويلسون لام؛ انضم إلى راياك (Rayark) كمدير موسيقي في 2014؛ سجل أحداث استقالته في 2020
+[^silentblue-wilson-lam]: [Wilson Lam — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — الاسم الحقيقي لـ ICE هو Wilson Lam؛ انضم إلى Rayark كمدير موسيقي في 2014؛ سجل واقعة استقالته في 2020
 
-[^itechpost-cytus2]: [إزالة 'Cytus II' في الصين بسبب أغنية ملحن تحتوي على رسالة مورس مخفية مؤيدة لهونغ كونغ — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — تقرير من زاوية وسائل الإعلام الإنجليزية حول أحداث ICE
+[^itechpost-cytus2]: ['Cytus II' Taken Down in China Due to a Composer's Song Containing Hidden Pro-Hong Kong Morse Code Message — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — تقرير من منظور وسائل الإعلام الإنجليزية حول حادثة ICE
 
-[^udn-ice]: [تم الإبلاغ عن عمل يخفي رمز مورس "استعادة هونغ كونغ" مدير الموسيقى في راياك يعلن استقالته — زاوية ألعاب udn](https://game.udn.com/game/story/10453/4711560) — في 17 يوليو 2020، مستخدمو الإنترنت الصينيون يكشفون الهوية؛ فك رمز مورس: "شعب هونغ كونغ، قاوم؛ استعادة هونغ كونغ؛ ثورة العصر"؛ خط زمني كامل لأحداث ICE
+[^udn-ice]: [الإبلاغ عن عمل يحتوي على شفرة مورس سرية "استعيدوا هونج كونج"؛ المدير الموسيقي لشركة Rayark يعلن استقالته — udn Game Corner](https://game.udn.com/game/story/10453/4711560) — كشف هوية من قبل مستخدمي الإنترنت في الصين بتاريخ 17-07-2020؛ فك شفرة مورس: "هونج كونج تكاتفوا، استعيدوا هونج كونج، ثورة العصر"؛ الجدول الزمني الكامل لواقعة ICE
 
-[^newtalk-ice]: [بعد كشف موسيقاه التي تخفي شعارات مناهضة لقانون التسليم، مدير موسيقى راياك Ice يطلب الاستقالة — أخبار Newtalk](https://newtalk.tw/news/view/2020-07-18/437743) — في 18 يوليو 2020، النص الكامل لبيان Ice كلمة بكلمة؛ النقاط الرئيسية لإعلان لونغ يوان (Dragon Abyss)
+[^newtalk-ice]: [التعرض للكشف بسبب وجود شعارات مؤيدة لحركة هونج كونج في الموسيقى؛ المدير الموسيقي لشركة Rayark، Ice، يطلب الاستقالة — Newtalk News](https://newtalk.tw/news/view/2020-07-18/437743) — النص الكامل لبيان Ice بتاريخ 18-07-2020؛ النقاط الرئيسية لإعلان Longyuan
 
-[^gnn-ice]: [مدير موسيقى راياك للألعاب Ice يعلن استقالته بسبب جدل حول مقطوعة — GNN من Bahamut](https://gnn.gamer.com.tw/detail.php?sn=200246) — تقرير رسمي من Bahamut؛ إعلان مشترك من راياك ولونغ يوان
+[^gnn-ice]: [المدير الموسيقي لشركة Rayark Games، Ice، يعلن استقالته بسبب الجدل المثار حول مقطوعة موسيقية — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — تقرير رسمي من Bahamut؛ بيان مشترك بين Rayark وLongyuan
 
-[^techorange-ice]: [إبداع مدير الموسيقى الشخصي يدعم هونغ كونغ، هل طريقة راياك للألعاب في النأي بالنفس على ويبو صحيحة؟ — TechOrange](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — في 20 يوليو 2020، حتى ذلك اليوم لم تصدر راياك بياناً رسمياً على منصاتها الرسمية في تايوان؛ تساؤلات مجتمع اللاعبين
+[^techorange-ice]: [الإبداع الشخصي للمدير الموسيقي يدعم هونج كونج، هل كان تصرف شركة Rayark بالانفصال عبر Weibo صحيحًا؟ — TechOrange](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — حتى تاريخ 20-07-2020، لم تصدر Rayark توضيحًا رسميًا على منصاتها الرسمية في تايوان؛ تشكيك من مجتمع اللاعبين
 
-[^4gamers-cytus2-ice-removal]: [الصين تزيل 《Cytus II》 للإصلاح، سيتم حذف جميع مقطوعات ICE — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — مايو 2021، حذف 6 مقطوعات لـ ICE؛ تعويض للاعبين الذين دفعوا بالفعل
+[^4gamers-cytus2-ice-removal]: [سحب "Cytus II" من الصين لإجراء إصلاحات، وسيتم حذف جميع مقطوعات ICE الموسيقية — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — حذف 6 مقطوعات لـ ICE في مايو 2021؛ تعويض اللاعبين الذين دفعوا مسبقًا
 
-[^pocketgamer-cytus2]: [الصين تسحب Cytus II من متجر التطبيقات بسبب رسالة مورس سرية مؤيدة للديمقراطية — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — إطار وسائل الإعلام الصناعية الإنجليزية؛ زاوية وسائل الإعلام الدولية
+[^pocketgamer-cytus2]: [China pulls Cytus II from the App Store for secret pro-democracy Morse code message — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — تأطير من وسائل الإعلام المتخصصة الإنجليزية؛ منظور وسائل الإعلام الدولية
 
-[^inside-zero-day]: [فيلم أنمي مقتبس من 《Implosion》 لألعاب راياك "聚爆：第零日" سيطلق حملة تمويل على Kickstarter — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — انطلاق Kickstarter في 5 ديسمبر 2015؛ تحقيق 18% من هدف التمويل في 48 ساعة
+[^inside-zero-day]: [فيلم الأنمي المقتبس من لعبة Rayark Games "Implosion" بعنوان "Implosion: Zero Day" سيطرح لجمع التبرعات على Kickstarter — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — بدء حملة Kickstarter في 05-12-2015؛ تحقيق 18% من هدف التمويل خلال 48 ساعة
 
-[^implosion-zero-day-wiki]: [聚爆：第零日 — ويكيبيديا](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — في 10 أيام تجاوزت NT$5,000,000؛ كان من المقرر الانتهاء في أغسطس 2018؛ لا إعلانات جديدة بعد 2020
+[^implosion-zero-day-wiki]: [Implosion: Zero Day — ويكيبيديا](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — تجاوز 5 ملايين دولار تايواني جديد في 10 أيام؛ كان من المقرر الانتهاء في 2018-08؛ لا توجد إعلانات جديدة بعد عام 2020
 
-[^disp-bbs-implosion]: [راياك، فيلم 聚爆 zero، تأجيل ثلاث مرات — منتدى ACG في Disp BBS](https://disp.cc/b/ACG/b7Iw) — إعلان التأجيل الثالث في 24 يناير 2019؛ خطة استرداد؛ اقتباسات حرفية لانتقادات اللاعبين
+[^disp-bbs-implosion]: [فيلم Rayark Implosion Zero يتأخر للمرة الثالثة — Disp BBS ACG Board](https://disp.cc/b/ACG/b7Iw) — إعلان التأجيل للمرة الثالثة في 24-01-2019؛ خطة استرداد الأموال؛ اقتباسات مباشرة لانتقادات اللاعبين
 
-[^rayark-104]: [شركة راياك للألعاب المحدودة | توظيف — بنك المواهب 104](https://www.104.com.tw/company/1a2x6bj6qc) — 270 موظفاً؛ رأس المال NT$64,000,000؛ إجمالي 130 مليون تنزيل؛ قائمة المنتجات
+[^rayark-104]: [Rayark Games Co., Ltd. | وظائف شاغرة — 104 Job Bank](https://www.104.com.tw/company/1a2x6bj6qc) — عدد الموظفين 270؛ رأس المال 64 مليون دولار تايواني جديد؛ إجمالي التحميلات 130 مليون؛ قائمة المنتجات
 
-[^rayark-twitter-ai]: [إعلان توضيحي رسمي من رايارك على تويتر بشأن فن الذكاء الاصطناعي](https://twitter.com/RayarkOfficial/status/1662466448709816331) — 2023-05-27 النص الأصلي: «لم نستخدم الذكاء الاصطناعي لإنشاء كميات كبيرة من الصور المطلوبة للألعاب، ولم نقم بفصل فريق الفن لهذا السبب»
+[^rayark-twitter-ai]: [إعلان توضيح من حساب Rayark الرسمي على تويتر بشأن الفن المولد بالذكاء الاصطناعي (AI)](https://twitter.com/RayarkOfficial/status/1662466448709816331) — النص الأصلي بتاريخ 27-05-2023: "لم نستخدم الذكاء الاصطناعي لإنشاء كميات كبيرة من الصور اللازمة للألعاب، ولم يتم فصل فريق الفنون لهذا السبب"
 
-[^gnn-rayark-ai]: [توضح رايارك للألعاب أنها لم تفصل موظفي الفن بشكل جماعي بسبب تبني تقنية الذكاء الاصطناعي — GNN بهاموت](https://gnn.gamer.com.tw/detail.php?sn=250502) — النص الكامل للإعلان التوضيحي الرسمي من رايارك باللغة الصينية
+[^gnn-rayark-ai]: [شركة Rayark Games توضح أنها لم تفصل موظفي الفنون بكميات كبيرة بسبب إدخال تقنيات الذكاء الاصطناعي — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — الإعلان الرسمي الكامل لشركة Rayark باللغة الصينية
 
-[^rayark-concept-fb]: [فيسبوك رايارك كونسبت (Rayark Concept)](https://www.facebook.com/RayarkConcept/) — 2024-10-14 إعلان إنهاء عمليات المتجر الإلكتروني
+[^rayark-concept-fb]: [Rayark Concept Facebook](https://www.facebook.com/RayarkConcept/) — إعلان انتهاء تشغيل المتجر الإلكتروني بتاريخ 14-10-2024
 
-[^pentavision-wiki]: [بنتافيجن (Pentavision) — ويكيبيديا](https://zh.wikipedia.org/zh-hans/Pentavision) — أبريل 2006: استحواذ نيونيز (Neowiz)؛ 2008: دي جي ماكس تكنيكا (DJ Max Technika)؛ 2012: تصفية وإفلاس؛ امتصاص كامل من نيونيز
+[^pentavision-wiki]: [Pentavision — ويكيبيديا](https://zh.wikipedia.org/zh-hans/Pentavision) — تم الاستحواذ عليها من قبل Neowiz في 04-04-2006؛ DJ Max Technika في 2008؛ التصفية والإغلاق في 2012؛ امتصاص كامل من قبل Neowiz
 
-[^digitaltoday-neowiz]: [نيونيز تسجل 60 مليار وون أرباح تشغيلية في 2025، بزيادة 82.2% — ديجيتال توداي (DigitalToday)](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — ديسمبر 2024: 6 ملايين تحميل لـ DJ Max Respect V؛ 2025: إيرادات نيونيز السنوية تسجل مستوى قياسياً جديداً
+[^digitaltoday-neowiz]: [Neowiz تسجل أرباحًا تشغيلية قدرها 60 مليار وون لعام 2025، بزيادة 82.2 بالمائة — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — 6 ملايين تحميل للعبة DJ Max Respect V في ديسمبر 2024؛ إيرادات Neowiz السنوية تحقق رقمًا قياسيًا جديدًا في 2025
 
-[^deemo-movie-rayark]: [الفيلم الأنيمي لـ «DEEMO» لعبة الموسيقى التابعة لرايارك للألعاب «DEEMO THE MOVIE» — رسمي من رايارك](https://rayark.com/zh/news/20201113_deemomovie/) — شركات إنتاج فيلم DEEMO THE MOVIE: برودكشن آي جي (Production I.G) + سيجنال إم دي (Signal.MD)، المخرج العام: توشياكي فوجيساكي (藤咲淳一)، المخرج: شوهي ماتسوشيتا (松下周平)، أغنية الموضوع: يوكي كاجيورا (梶浦由記)
+[^deemo-movie-rayark]: [فيلم الأنمي للعبة الموسيقى التابعة لشركة Rayark "DEEMO" بعنوان "DEEMO THE MOVIE" — Rayark الرسمي](https://rayark.com/zh/news/20201113_deemomovie/) — شركات الإنتاج لـ DEEMO THE MOVIE هي Production I.G + Signal.MD؛ المخرج العام Junichi Fujisaki، المخرج Shuhei Matsushita، الأغنية الرئيسية من تأليف Yuki Kajiura
 
-[^mozarc-fandom]: [مدونة مستخدم: JCEXE/تاريخ صغير لاستوديو هيبا (Hypaa Studio)، الفريق السابق لرايارك — ويكي سايتوس فاندوم (Cytus Wiki Fandom)](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — الخط الزمني الكامل لاستوديو هيبا؛ 2010: جهاز أركيد موزارك (Mozarc) 6K بأسلوب السقوط؛ بلودي بيوريتي (Bloody Purity) / كولورفل سكايز (Colorful Skies) / ساييكا (Saika) / بيوند (Beyond) / 생크تيتي (Sanctity) / هولي نايت (Holy Knight) نُقلت لاحقاً إلى سايتوس (Cytus) + ديمو (Deemo)
+[^mozarc-fandom]: [مدونة المستخدم: JCEXE/تاريخ قصير لـ Hypaa Studio، فريق ما قبل Rayark — Cytus Wiki Fandom](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — الجدول الزمني الكامل لـ Hypaa Studio؛ ألعاب Arcade بنمط سقوط 6K في Mozarc عام 2010؛ Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight انتقلت لاحقًا إلى Cytus + Deemo
 
-[^bahamut-mozarc]: [نموذج أولي AC — موزارك (MOZARC) — إبداعات بهاموت](https://home.gamer.com.tw/artwork.php?sn=871313) — مقدمة لجهاز أركيد موزارك التجريبي؛ إبداعات معجبين من مجتمع اللاعبين
+[^bahamut-mozarc]: [آلة AC تجريبية — MOZARC — إبداع Bahamut](https://home.gamer.com.tw/artwork.php?sn=871313) — مقدمة عن آلة Mozarc التجريبية؛ أعمال المعجبين من مجتمع اللاعبين
 
-[^pttweb-mozarc-comment]: [تعليق على ثريدز (Threads) taiwandotmd #DYwMkzBgW8k من donchuenbao](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 تعليق لاعب على مقال رايارك على ثريدز: «بين هيبا (Hypaa) ورايارك (Rayark) كانت هناك لعبة أركيد موسيقية تسمى موزارك (Mozarc)» + تفاصيل معدل أعطال مفاتيح الأغطية البلاستيكية
+[^pttweb-mozarc-comment]: [تعليق donchuenbao على Threads taiwandotmd #DYwMkzBgW8k](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — تعليق لاعب في مقال Rayark بتاريخ 26-05-2026: "بين Hypaa وRayark، كانت هناك لعبة إيقاع Arcade تسمى Mozarc" + تفاصيل حول معدل تعطل أزرار الأغطية البلاستيكية
 
-[^threads-cytus-arcade-comment]: [تعليق على ثريدز (Threads) taiwandotmd #DYwMkzBgW8k من data_pythoness](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 تعليق لاعب: «سايتوس (Cytus) كانت تخطط لإصدار جهاز أركيد، حظيت بفرصة تجربته في الموقع، في ذلك الوقت كنت أتطلع لجهاز لعبة موسيقية كبير من تايوان» — سجل تجربة شخصية لاختبار موقع سايتوس: أوميغا (Cytus: Omega location testing)
+[^threads-cytus-arcade-comment]: [تعليق data_pythoness على Threads taiwandotmd #DYwMkzBgW8k](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — تعليق لاعب بتاريخ 26-05-2026: "كان هناك تفكير في إصدار Cytus كآلة Arcade، لحسن الحظ حظيت بتجربة ميدانية، كنت أتطلع حينها لوجود آلة ألعاب موسيقى ضخمة من تايوان" — سجل تجربة اللاعب الشخصية لاختبار موقع Cytus: Omega
 
-[^sdorica-blackpongji]: [حادثة نيرف بلاك بونغجي (Black Pongji) في سدوريكا (Sdorica) — منتدى سدوريكا 만상물어 (Sdorica 萬象物語哈啦板) + انطباعات catchtest على بيكسنيت (pixnet)](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — آلية الزومبي لبلاك بونغجي (Black Pongji) + السخرية محدودة بمرة واحدة لكل دور؛ تشكيلة فريق بلاك بونغجي + أنجيليا SP (Angelia SP) أصبحت عديمة الفائدة؛ رايارك تصفها بأنها إصلاح خطأ (bug fix) لم يقبله اللاعبون؛ بعد فترة وجيزة من طرح جلد (skin) باي باو (白龐)
+[^sdorica-blackpongji]: [حادثة حذف Black Pongji في Sdorica — منتدى Sdorica + مراجعة catchtest pixnet](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — آلية زومبي Black Pongji + السخرية من كونها مرة واحدة لكل دور؛ جعل تشكيلة فريق Black Pongji + Angelia SP غير فعالة؛ Rayark ادعت أن إصلاح الخطأ (bug fix) لم يُقبل من اللاعبين؛ حدث ذلك بعد فترة وجيزة من إطلاق skin لـ Bai Pang
 
-[^pttweb-rayark]: [PTT C_Chat Re: [情報] سدوريكا (Sdorica) شخصيات قوية تتعرض لنيرف جماعي خفي، جدل يتصاعد](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — 2018-06-27 ردود على سلسلة نقاش PTT C_Chat؛ npn1992: «ثم بمجرد طرح باي باو (白龐) تم نيرفها مباشرة، ثم قالوا إنها كانت خطأ (bug) سابقاً، منذ متى خرجت الأميرة إس بي (Princess SP)؟» «بلاك بونغ (黑普) والأميرة إس بي خرجتا منذ متى، والآن فجأة يتم تعديلهما؟» «خطأ (bug?) ترك لفترة طويلة، بمجرد خروج باي باو بفترة قصيرة تم تعديله، كفاءة حقيقية» — لاعبون يقارنون بأنفسهم تسلسل طرح جلد باي باو ونيرف الشخصيات القديمة
+[^pttweb-rayark]: [PTT C_Chat Re: [معلومات] تقليص جماعي للشخصيات القوية في Sdorica، غضب يلوح في الأفق](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — ردود على سلسلة نقاش PTT C_Chat بتاريخ 27-06-2018؛ npn1992: "ثم بمجرد صدور Bai Pang تم التقليص مباشرة، والادعاء بأن الأمر كان خطأً سابقًا، بينما صدرت الأميرة SP منذ فترة طويلة"، "منذ متى صدر Black Pongji والأميرة SP، ولماذا التغيير المفاجئ الآن؟"، "خطأ (؟) ترك لفترة طويلة، وتم تغييره بعد صدور Bai Pang بفترة وجيزة، يا لها من كفاءة" — مقارنة اللاعبين بين تاريخ إصدار skin Bai Pang وتوقيت تقليص الشخصيات القديمة
 
-[^pttweb-rayark-thread]: [PTT C_Chat رايارك للألعاب: إمبراطورية موسيقية تأسست على الجماليات — إعادة نشر ثريد (thread) من GTES](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — 2026-05-26 سلسلة نقاش مجتمع اللاعبين على PTT C_Chat؛ selfet: «أقدم لاعبي سدوريكا (sdorica)، كان هناك العديد من اللاعبين المتصدرين في الغيلد (guild) تركوا اللعبة بسبب نيرف بلاك بونغجي (黑普吉)»؛ Jamer: «بعد آيس (ice) استمر في إصدار أغانٍ، فقط الاسم صعب أن يكون كلمة مفتاحية قابلة للتمييز»
+[^pttweb-rayark-thread]: [PTT C_Chat Rayark Games: إمبراطورية الموسيقى التي تأسست على الجماليات GTES (إعادة نشر thread)](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — سلسلة نقاشات مجتمع لاعبي PTT C_Chat بتاريخ 26-05-2026؛ selfet: "في بدايات sdorica، غادر الكثير من اللاعبين المتصدرين عالميًا النقابة بسبب تقليص Black Pongji"؛ Jamer: "ICE استمر في إصدار الأغاني لاحقًا، المسألة كانت مجرد أن اسمه كان كلمة مفتاحية يصعب التعرف عليها"
 
-[^ettoday-vk-882323]: [مبدع موسيقى ألعاب يكشف سرقة VK كيه (VK 克) للتلحين: الموسيقى والرسوم التوضيحية مسروقة، لا ينبغي التسامح — إي توداي (ETtoday) سحابة الألعاب](https://game.ettoday.net/article/882323.htm) — 2017-03-11 إفصاح كامل من Waiting@H&&D؛ خط زمني: عبور المطر عبر الزمان (穿越雨時空) → عبور الزمان (穿越時空) → أغنية موضوع إلهة التحالف (女神聯盟主題曲)؛ 2016/5/14 حفل موسيقي في شنغهاي + 2017/2/4 محاضرة إبداعية
+[^ettoday-vk-882323]: [مبدع موسيقى ألعاب يفضح VK بتهمة الانتحال: الموسيقى والرسومات معًا، لا يجب التهاون مع الانتحال — ETtoday Game Cloud](https://game.ettoday.net/article/882323.htm) — كشف كامل من Waiting@H&&D بتاريخ 11-03-2017؛ الجدول الزمني لـ "Crossing Time and Space" ← "Crossing Time" ← أغنية مسلسل Goddess Alliance؛ حفل شنغهاي في 14-05-2016 + محاضرة إبداعية في 04-02-2017
 
-[^cts-vk-201703131858055]: [في كي كيه (VK 克) تتعرض لفضيحة سرقة تلحين؛ رايارك: لا تعاون قبل انتهاء القضية — شبكة أخبار الصين التلفزيونية (CTS)](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — 2017-03-13 نص كامل لبيان اعتذار رايارك على فيسبوك كلمة بكلمة؛ «بعد وقوع الحادث، لم توقف رايارك بالكامل التعاون مع في كي كيه في الأنشطة الواقعية» + «في المستقبل، سنتبنى نفس معايير قبول المقطوعات، وقبل انتهاء الجدل، لن نتعاون بأي شكل من الأشكال»؛ يُشتبه أن «عبور الزمان» (穿越時空) مسروقة من «فتاة السحر مادوكا» (魔法少女小圓)
+[^cts-vk-201703131858055]: [فضح انتحال V.K 克 للموسيقى؛ Rayark: لن نتعاون حتى تنتهي الحادثة — CTS News](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — النص الكامل لبيان اعتذار Rayark على فيسبوك بتاريخ 13-03-2017؛ "بعد وقوع الحادثة، لم توقف Rayark تعاونها المادي مع VK بشكل كامل" + "في المستقبل سنتبع نفس المعايير لتلقي الألحان، ولن نتعاون بأي شكل من الأشكال حتى تنتهي الجدل"؛ اشتباه في انتحال أغنية Puella Magi Madoka Magica في "Crossing Time"
 
-[^plurk-waiting]: [بيان رايا "عدم استخدام الأعمال" من Waiting على بليرك](https://www.plurk.com/p/m4l9hh) — 2017 أعلنت Waiting علناً إنهاء تعاونها مع رايا؛ وقعت بيان عدم استخدام الأعمال؛ ذكرت علاقة زمالة المدرسة الثانوية مع مؤسس رايا توني
+[^plurk-waiting]: [بيان Waiting لشركة Rayark حول "عدم استخدام الأعمال" على Plurk](https://www.plurk.com/p/m4l9hh) — أعلن Waiting علنًا في عام 2017 إنهاء التعاون مع Rayark؛ توقيع بيان عدم استخدام الأعمال؛ ذكر علاقته بزميل الدراسة Tony، المؤسس المشارك لـ Rayark
 
-[^disp-bbs-vk]: [المؤلف ينهي تعاونه بسبب دعم رايا لـ V.K المتهم بالسرقة الأدبية — كشف ديسب بي بي إس](https://disp.cc/b/163-9Vfm) — مارس 2017 كشف في لوحة الثرثرة في PTT؛ علاقة Waiting مع مؤسس رايا توني كزملاء في المدرسة الثانوية؛ جدول زمني كامل للأحداث
+[^disp-bbs-vk]: [الملحن ينهي تعاونه مع Rayark لدعم V.K 克 المتهم بالانتحال — Disp BBS Gossip](https://disp.cc/b/163-9Vfm) — انفجار الخبر في قسم Gossip بـ PTT في مارس 2017؛ علاقة Waiting بزميل الدراسة Tony مؤسس Rayark؛ الجدول الزمني الكامل للواقعة
 
-[^cedargames-wiki]: [ريد كاندل غيمز — ويكيبيديا](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 23 فبراير 2019 إزالة "ديفوشن" من منطقة الصين في ستيم؛ 26 فبراير 2019 إعلان ريد كاندل عن الإزالة الكاملة؛ 19 أبريل 2019 فتح تحقيق ضد شركة شانغهاي جوميAO للتكنولوجيا؛ 17 يونيو 2019 مكتب مراقبة السوق في منطقة يانغبو يلغي رخصة عمل شركة شانغهاي جوميAO
+[^cedargames-wiki]: [Red Candle Games — ويكيبيديا](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — سحب لعبة "Devotion" من Steam في الصين بتاريخ 23-02-2019؛ أعلنت Red Candle سحب جميع أعمالها بالكامل في 26-02-2019؛ بدء تحقيق رسمي ضد شركة Shanghai Orange Cat Information Technology في 19-04-2019؛ إلغاء رخصة عمل شركة Shanghai Orange Cat من قبل إدارة الرقابة السوقية في منطقة Yangpu في 17-06-2019
 
-[^namuwiki-ice]: [آيس (ملحن) — ناميوكي](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — ويلسون لام المعروف بآيس؛ 2014 انضم إلى رايا؛ 18 يوليو 2020 استقال؛ 17 يوليو 2022 كشف هويته الحقيقية عبر مقال؛ نشط حالياً في سبيسبورت برودكشنز ينتج مسارات ترانس وهاردكور
+[^namuwiki-ice]: [Ice (composer) — NamuWiki](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — Wilson Lam المعروف باسم Ice؛ انضم إلى Rayark في 2014؛ استقال في 18-07-2020؛ كشف عن هويته الحقيقية عبر مقال في 17-07-2022؛ نشط حاليًا في Spaceport Productions لإنتاج مقطوعات trance + hardcore
 
-[^facebook-iceloki]: [صفحة آيس - سبيسبورت برودكشنز على فيسبوك](https://www.facebook.com/iceloki/) — صفحة آيس الشخصية على فيسبوك، تعرض اسم "آيس - سبيسبورت برودكشنز"، تنشر أعمالاً موسيقية باستمرار
+[^facebook-iceloki]: [Ice - Spaceport Productions Facebook Page](https://www.facebook.com/iceloki/) — صفحة Ice الشخصية على فيسبوك، يظهر الاسم "Ice - Spaceport Productions"، ويستمر في نشر إبداعاته الموسيقية
 
-[^x-iceloki]: [آيس@سبيسبورت برودكشنز — إكس (تويتر)](https://x.com/ice_loki) — حساب آيس الشخصي على إكس، السيرة الذاتية "آيس@سبيسبورت برودكشنز"، موسيقي من هونغ كونغ
+[^x-iceloki]: [Ice@Spaceport Productions — X (Twitter)](https://x.com/ice_loki) — حساب ICE الشخصي على X، السيرة الذاتية "Ice@Spaceport Productions"، موسيقي من هونج كونج
 
-[^bnext-59103]: [خلال التطوير واجهت شبهة سرقة أدبية، رايا تصبر 4 سنوات لتخرج "روح إيدن"! تتجاوز 1.5 مليون تحميل في أسبوع — العصر الرقمي](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — تطوير Soul of Eden لأكثر من 4 سنوات؛ 1.5 مليون تحميل في الأسبوع الأول؛ اتهمت سابقاً بنسخ كلاش رويال؛ رد رسمي من رايا
+[^bnext-59103]: [بعد الغرق في شكوك الانتحال أثناء التطوير، Rayark صمدت 4 سنوات لتخرج "Soul of Eden"! تجاوزت 1.5 مليون تحميل في أسبوع واحد — Digital Age](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — تطوير Soul of Eden استغرق أكثر من 4 سنوات؛ تحقيق 1.5 مليون تحميل في الأسبوع الأول؛ اتُهمت سابقًا بتقليد Clash Royale؛ رد Rayark الرسمي
 
-[^steamcharts-deemo-reborn]: [مخططات ستيم لـ DEEMO -Reborn- — ستيمبيس](https://steambase.io/games/deemo-reborn/steam-charts) — إصدار DEEMO -Reborn- على ستيم في 3 سبتمبر 2020؛ 20-50 ألف مالك؛ 3,242 تقييم "إيجابي جداً"
+[^steamcharts-deemo-reborn]: [DEEMO -Reborn- — Steam](https://store.steampowered.com/app/1282210/DEEMO_Reborn/) — تشير صفحة متجر Steam إلى الإصدار في 3 سبتمبر 2020، وتقييم المستخدمين هو "Very Positive" (إيجابي للغاية)
 
-[^udn-moastray]: [فريق تايواني ينتج "MO: Astray خلية ضائعة" — زاوية ألعاب UDN](https://game.udn.com/game/story/10451/4126084) — تقييمات MO: Astray 2019-2020 / نوع لعبة حركة وألغاز
+[^udn-moastray]: [فريق تايواني ينتج "MO:Astray" — udn Game Corner](https://game.udn.com/game/story/10451/4126084) — تقييم MO: Astray في 2019-2020 / نوع الأكشن والألغاز
