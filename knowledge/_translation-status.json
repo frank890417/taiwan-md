@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T01:33:14+08:00",
-    "zhCommitHead": "a44173eaf4",
+    "lastUpdated": "2026-12-21T01:59:18+08:00",
+    "zhCommitHead": "aa178bedb5",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1292,
-        "stale": 8,
+        "fresh": 1293,
+        "stale": 7,
         "metadata_stale": 12,
         "missing": 147,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1297,
-        "stale": 6,
+        "fresh": 1298,
+        "stale": 5,
         "metadata_stale": 10,
         "missing": 146,
         "orphan": 0
@@ -39080,18 +39080,18 @@
         "en": {
           "path": "en/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T08:12:45.960722+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T17:34:27.628030+00:00",
           "translationLastCommit": "a8abae0b",
           "translationLastModified": "2026-12-02T16:25:33+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 69907,
+          "footnoteDefs": 74,
+          "bytes": 73783,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/nvidia-in-taiwan.md",
@@ -39192,18 +39192,18 @@
         "pt": {
           "path": "pt/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T19:07:30.087374+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T17:45:27.434660+00:00",
           "translationLastCommit": "890f49e4",
           "translationLastModified": "2026-12-03T04:04:54+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 78177,
+          "footnoteDefs": 74,
+          "bytes": 79948,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/nvidia-in-taiwan.md",
@@ -248055,8 +248055,8 @@
           "sourceContentHash": "sha256:8c7a9b7128506de9",
           "sourceBodyHash": "sha256:b153d8c65673ebfa",
           "translatedAt": "2026-12-20T15:49:50.815108+00:00",
-          "translationLastCommit": "f970a17b",
-          "translationLastModified": "2026-12-18T23:29:37+08:00",
+          "translationLastCommit": "aa178bed",
+          "translationLastModified": "2026-12-21T01:33:14+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 15218,
