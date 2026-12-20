@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-20T18:14:40+08:00",
-    "zhCommitHead": "d0e9b9ff73",
+    "lastUpdated": "2026-12-20T18:19:04+08:00",
+    "zhCommitHead": "7c89f346d8",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -60,10 +60,10 @@
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1289,
+        "fresh": 1290,
         "stale": 16,
         "metadata_stale": 7,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "id": {
@@ -1838,8 +1838,8 @@
           "sourceContentHash": "sha256:3a4a403cacbe9226",
           "sourceBodyHash": "sha256:d9deff17af38c0b9",
           "translatedAt": "2026-12-20T13:19:12+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "869b9460",
+          "translationLastModified": "2026-12-20T18:14:40+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 36678,
@@ -35322,8 +35322,8 @@
           "sourceContentHash": "sha256:eb085fd9d27da2df",
           "sourceBodyHash": "sha256:52ff0e707902e640",
           "translatedAt": "2026-12-20T08:43:15.294842+00:00",
-          "translationLastCommit": "9a081fec",
-          "translationLastModified": "2026-11-19T04:31:27+08:00",
+          "translationLastCommit": "869b9460",
+          "translationLastModified": "2026-12-20T18:14:40+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 40253,
@@ -103851,7 +103851,20 @@
           "reason": "hash-match-sha-lost"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/Nature/farmland-green-treefrog.md",
+          "translatedFrom": "Nature/諸羅樹蛙.md",
+          "sourceCommitSha": "8708b4f1ee",
+          "sourceContentHash": "sha256:62c0d7b8855b9955",
+          "sourceBodyHash": "sha256:9b61cb56fa5b5f3d",
+          "translatedAt": "2026-12-20T13:19:12+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 31923,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "id": {
           "status": "missing"
@@ -266209,10 +266222,10 @@
     },
     "Culture/臺南孔廟.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:4327059f09f87c07",
-        "bodyHash": "sha256:1535f5a96f7deca4"
+        "lastCommit": "cdd29220",
+        "lastModified": "2026-12-20T14:38:12+08:00",
+        "contentHash": "sha256:0af6d24d19fb4985",
+        "bodyHash": "sha256:61d6971c275c425c"
       },
       "translations": {
         "en": {
