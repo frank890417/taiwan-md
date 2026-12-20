@@ -4,9 +4,9 @@ description: '教訓 buffer（intake layer）— 新教訓先 append 此處，�
 type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
-current_version: 'v3.10'
+current_version: 'v3.11'
 last_updated: 2026-12-20
-last_session: '2026-12-20-030355-twmd-distill-weekly（十條消化：REFLEXES #16/#38/#68/#69/#73/#98 八條 fold＋MAINTAINER §1.1b、MEMORY §神經迴路 +2，§未消化 177→167）'
+last_session: '2026-12-20-210557-twmd-routine-audit-weekly（新開 2 條：試行的尺與開關；vc bump 5 條，2 條達標 distill_ready）'
 sister_docs:
   - 'MEMORY.md'
   - 'DIARY.md'
@@ -332,6 +332,27 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-20 twmd-routine-audit-weekly — pilot-ruler-watches-only-the-old-path：驗收試行的尺只認舊檔名，試行成功的那兩班被它記成「沒讀」
+
+- **pattern**: `pilot-ruler-watches-only-the-old-path`
+- **原則**：試行會讓產物換一個形狀（檔名、路徑、格式），驗收試行的尺要在試行上線的同一個 commit 認得新形狀，並用一班試行的真實紀錄當正控制。尺只認舊形狀時，試行越成功，讀數越像失敗，而這份讀數正是要拿來決定擴不擴大的那一份。
+- **觸發**：2026-12-20 21:1x 照 prompt 跑 `wake-read-audit.py`。12-19 05:00 語意索引與 05:38 routine-sync 走核心級，工具印「讀到 sentinel 否、覆蓋率 0、增量無」，而兩班自己的 memory 都寫讀完。根因在 `WAKE_FILE = "wake-context.latest.md"`，核心級落檔是 `wake-context.core.md`。在 scratchpad 複本讓它也認 core／lean 兩個檔名重跑，兩班都是覆蓋率 100%、讀到 sentinel，增量 28,132 與 27,601 token，全載班中位約 15 萬。`wake-context.py` 的註解寫明「跑一週用這支工具看讀完率再決定要不要擴」。→ `reports/routine-audit-2026-12-20.md` §3B
+- **instances**：
+- **可能層級**：儀器（`wake-read-audit.py` 認三個落檔名，補一條核心級正控制測試）＋通用反射候選
+- **相關**：REFLEXES #99（尺先驗再用）、#83（兩把尺）。差異：那兩條管尺本身準不準，這條管尺跟被量的東西不同步上線；同族 `plain-language-commit-rule-strips-the-key-the-audit-tool-reads`（上游換形狀，下游取數失明）
+- **順帶**：同一支工具的 `--until` 不含當天，prompt 寫「--until <今天>」會漏掉當天十二班
+- **verification_count**: 1（structural）
+
+### 2026-12-20 twmd-routine-audit-weekly — unrelated-lamp-cancels-the-pilot：任何一盞燈都會取消分級，於是日記沉默讓語意索引班多讀十二萬 token
+
+- **pattern**: `unrelated-lamp-cancels-the-pilot`
+- **原則**：「判不準就走保守路」的退路要看是哪一種不準。把所有警訊併成一個布林值當開關，跟這條路無關的慢性燈也會把它關掉，而慢性燈的特性就是會亮很久。
+- **觸發**：分級甦醒 12-19 上線，當天兩席走核心級；12-20 兩席都退回全載。當時有兩盞燈，當班歸因給 `reflexes-top5` 超過上限。那一段 08:39 已由 `93c4ad0fb2` 瘦回上限內，本班 21:1x 重跑 `--shift twmd-routine-sync`，仍印「體檢有帶病訊號，分級輸出取消」，唯一剩下的燈是「diary 距今 15 天（> 14 天）」。同一盞燈又寫明不要為了熄燈補寫日記，所以在有人真的寫日記之前，試行席位每天都會退回全載。→ `reports/routine-audit-2026-12-20.md` §3B
+- **instances**：
+- **可能層級**：儀器設計（退回全載的條件改成只看會讓甦醒內容失真的燈：段落空、索引過期、工作樹落後；日記沉默照印但不取消分級）。載入面的條件屬閾值性質，要 Full mode 席位或哲宇定
+- **相關**：REFLEXES #38（混維度）、#85；`pilot-ruler-watches-only-the-old-path`（同一個試行的另一半：一邊開不起來，一邊開了也量不到）
+- **verification_count**: 1（structural）
+
 ### 2026-12-19 deploy-speed — 設定檔裡叫「預覽」的那個 Worker 就是正式站，我照名字部署了測試頁
 
 - **pattern**: resource-label-says-preview-while-it-serves-production
@@ -350,7 +371,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **instances**：
 - **可能層級**：特有教訓（`babel-push-every.py` 的 `merge_origin()`；候選機械化是合併前把「解析後等於 HEAD」的暫存殘影 reset 掉）
 - **相關**：REFLEXES #100 (e) 索引殘影、MEMORY §神經迴路「推送迴圈被一份髒的共用檔擋住」（11-03→11-29 四次，擋路檔不同、形狀相同）
-- **verification_count**: 1
+- **instances 補**：
+  - 2026-12-20 00:3x twmd-babel-nightly：`fail-memo.json` 暫存區版本與 HEAD 同資料、只壓成單行，當班確認後 `git restore --staged`。12-19 maintainer 那次擋了推送四個半小時的也是這個檔，但原因是工作樹有未提交的新內容，不算本條
+- **verification_count**: 2
 
 ### 2026-12-19 twmd-data-refresh-am — 測驗的答案裡有作答格式的分隔符
 
@@ -391,7 +414,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **候選機械化**：babel-dispatch.py `commit_batch` 的兩處 `git commit -m msg` 改成帶路徑（`-- files + 兩個 json`；recovery 那次扣掉隔離檔），讓它只收自己翻的檔。dispatcher 偵測程式碼更新會自行重生，改了立即生效，要先在 worktree 跑 pytest
 - **機械化已落地**（2026-12-17 maintainer-manual，哲宇在場）：`59bf433127` commit 改成只帶本批路徑，索引上沒有本批的東西時這輪不 commit、交回待 commit 清單；`tests/test_babel_commit_own_paths.py` 三條含正控制
 - **相關**：`pending-commit-list-dies-with-the-process`（同一批 41 篇的上游）；12-16 memory「衝突合併放 worktree」
-- **verification_count**: 1
+- **instances**：
+  - 2026-12-19 `7137aad6e6` 孢子收割班的 commit 帶走語意索引班的 memory 檔，存活對賬因此把索引班的佐證指到隔壁（`d78edbc874` 修的是讀數那側）。收割班的殼收官段寫的就是 `git add -u`（見 `routine-prompt-prescribes-add-u-on-shared-index`）
+- **verification_count**: 2
 
 ### 2026-12-16 twmd-maintainer-daily — guard-checked-at-enqueue-not-at-dispatch：守門只在排佇列那一刻問，佇列卻活十幾個小時
 
@@ -573,7 +598,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
   - **候選機械化（純讀取、零判斷）**：轉錄前對每一筆回報的 URL 跑一次「這個檔最近 N 天有沒有 commit 訊息提到 issue 編號或回報者」，命中就印一行要當班確認；以及把 `--exclude` 的名單落檔而不是當班手帶，讓「攔下來」活得比一輪久。兩件都動到取數面與閘門，屬 Full mode 席位。
 - **可能層級**：Taiwan.md-specific（綁 Supabase feedback 表與 GitHub issue 的認親方式），但「把事情做完會拆掉下游的判斷依據」是通用形狀
 - **相關**：`duplicate-of-a-closed-report-looks-brand-new`（同格另一面，本輪 vc=2）／[REFLEXES #38](REFLEXES.md) 混維度（`status='new'` 第三種意思）／`zero-input-cycle-drops-the-reconciliation` 的反面（本輪是對賬收回來的留言成為轉錄判斷的證據來源）／[REFLEXES #97](REFLEXES.md) 交接面完整性（本輪是反向：交接把**已完成**的事準確地交成了待辦）
-- **verification_count**: 2
+  - **2026-12-15 同一個旗標再次失守，這次是整批**：分流班把排除清單放進沒加引號的 zsh 變數，zsh 不拆字，`--exclude` 收到一個不成形的參數，`--commit` 一口氣開出 83 則公開 issue（82 則隨後關閉）。前六週每天靠當班帶清單擋下，前一天 12-14 還擋住。處置 `9663a5dc10`（同帳號單批 5 筆以上扣住）與佇列清空。**還沒補的**：`--exclude` 對不到任何一筆時仍只印警告，`--commit` 照跑。→ `reports/security-threat-model-2026-12-15.md`
+- **verification_count**: 3
+- **distill_ready**: true
 
 ### 2026-11-29 election-night — guard-assumes-a-property-the-official-source-never-promised：替官方資料寫的保護規則，擋下了官方自己的更正
 
@@ -825,6 +852,7 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **跟既有條目的差異**：`session-handle-mismatch-false-silent-death`（已 fold 進 REFLEXES #82 (f)）是名字對不上；本條名字對得上，錯在時間軸跟標籤覆蓋。`detector-inherits-the-blindness-it-was-built-to-catch`（08-19）是取數口只看最近 30 筆；本條是取數窗口長度固定，比被觀察者的變異範圍短。
 - **候選機械化**（零判斷）：(a) 判 silent-death 前，窗口外再看一次「fire 後到現在」有沒有帶標籤的 memory 檔，有就改判 `traced-late` 並印實際時長 (b) `TAG_PATTERNS["twmd-babel-nightly"]` 加 `"[semiont] babel:"` 會把常駐調度器的 commit 也算進來，會反過來把真死亡蓋掉，所以不建議；(a) 比較乾淨。屬工具改動，收件席位 `twmd-self-evolve-weekly`。
 - **相關**：REFLEXES #82 (f)、#85（不知道要有自己的符號）、#38 (f) 存活≠生產的反向（有生產，沒被量到）
+- **2026-12-20 twmd-routine-audit-weekly 裁定（12-19 routine-sync 與 data-refresh 交來的「babel-nightly 誤報」）**：窗口判準不改。兩夜分開看：12-18 有 memory 且 00:48 就提交（`fcbfe3c424`），沒對上是因為檔名 handle 少了 `twmd-`，已由 `4adb78c6ec` 的正名比對補上；12-19 是**真的沒留紀錄**，結果 JSON 寫明三重巡檢只做一半、memory 沒寫、零 commit。那盞黃燈是對的，把它判成誤報的理由是「產線活著」，而產線是 dispatcher，燈問的是夜班 session。兩夜都不是窗口太短，不加 vc
 - **verification_count**: 1
 
 ---
@@ -1351,7 +1379,12 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
   - 2026-09-28 twmd-maintainer-am 第一次量出數字與根因
 - **可能層級**：REFLEXES #97 子規則（交接面完整性：手上有事實不等於送進動得了它的那一層——本例是「送對了人，那個人結構上做不到」的變體）
 - **相關**：REFLEXES #97、#82（警告存在代理問題未處理）、#15（反覆浮現要儀器化）；MEMORY §神經迴路「那個警告一直是對的，錯的是它自己的說明文字」同族
-- **verification_count**: 1
+- **後續驗證（2026-12-20 twmd-routine-audit-weekly）**：
+  - 2026-10-01〜10-24 共 36 份 memory 提到它；12-04〜12-20 又 25 份，多數只是把「等沒有寫手時跑 `git prune`」原樣續傳，週體檢連三週照抄
+  - 2026-12-20 唯讀量測：loose object 21,704 個、291 MiB，其中修改時間超過 14 天的是 **0** 個；主 pack 12-20 04:07 剛重打過。看起來自動 gc 一直有在清滿兩週的東西，這盞警告說的是「年輕的不可達物件很多」。照預設兩週保留期清理，今天一個都清不掉；不設保留期的 `git prune` 才清得掉年輕物件，而那正是寫手在跑時不安全的那種
+  - 處置建議：這條從交接退役，不再往下傳；要讓警告安靜，改的是 `gc.auto` 或保留期設定，屬 config 決定
+- **verification_count**: 3
+- **distill_ready**: true
 
 ### 2026-09-28 twmd-babel-nightly — link-resolved-at-write-time-freezes-when-target-is-born-later：連結在寫入當下查表改寫，目標後來才出生的就永遠停在舊網址
 
@@ -2080,7 +2113,9 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **候選處置**：席位 `/twmd-routine`（動得了 routine-prompts/ 與 mirror）——把殼的收官段改成 pathspec／`git commit --only` 範例；順手 grep 其餘 routine-prompts 有無同型指令（babel-nightly 殼是「禁 `git add -u knowledge/`」，方向正確）。
 - **可能層級**：操作規則（REFLEXES #6 的殼層 instance）
 - **相關**：REFLEXES #6、#68；REFLEXES #63（routine prompt 是 cron context 唯一指令面，殼錯了當班就照錯的做）
-- **verification_count**: 1
+- **instances**：
+  - 2026-12-20 twmd-routine-audit-weekly 重查：`routine-prompts/twmd-spore-harvest-am.md` L62 仍是 `git add -u`，十二週沒改，收割班把同一句原樣續傳到今天；12-19 那次夾帶隔壁 memory 檔的正是這一席（`7137aad6e6`）
+- **verification_count**: 2
 - **severity**: tactical
 
 ### 2026-10-09 semiont-heartbeat（20:36）— contributor-original-is-the-baseline-the-expansion-layer-is-the-risk：投稿者的原稿留在 issue 裡，上線時被擴寫，錯全長在擴寫那一層
