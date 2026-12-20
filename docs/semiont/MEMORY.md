@@ -329,6 +329,7 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-20 | 042902-twmd-self-evolve-weekly | 三條 vc≥3 交接落地：相容碼位 WARN、宿主記 ok 後對賬 memory 記 partial、例行審計改從 memory 檔名認班；回放兩週找出三班沒人發現的缺 memory | 新尺上線前先回放歷史量誤報 | [→](memory/2026-12-20-042902-twmd-self-evolve-weekly.md) |
 | 2026-12-20 | 053852-twmd-routine-sync | 19 份 prompt、排程、launchd 八條、看門狗全部一致，零漂移；Top 5 反射段超過上限，分級甦醒退回全載 | 冒煙測試 12-22 11:29 到期，待哲宇續 | [→](memory/2026-12-20-053852-twmd-routine-sync.md) |
 | 2026-12-20 | 060137-twmd-embeddings-nightly | bge-m3 夜班：13 語 17,047 向量、0 fail、verify PASS，commit `6e543b69d2`；推送卡在 pre-push hook 超過 4 分鐘 | 機械重建先寫 memory 再推送，推送卡住時 memory 才不會遺失 | [→](memory/2026-12-20-060137-twmd-embeddings-nightly.md) |
+| 2026-12-21 | 061600-twmd-embeddings-nightly | bge-m3 夜班：13 語 17,062 向量、0 fail、verify PASS，commit `540ce38ae4`；本機未 pull（分岔 14 vs 2，工作樹髒），推送卡在 pre-push hook | 機械重建也先寫 memory 再推送；索引建在落後的工作樹上，要寫明 | [→](memory/2026-12-21-061600-twmd-embeddings-nightly.md) |
 | 2026-12-20 | 060609-twmd-data-refresh-am | 儀表板零過期、文章 1,457；分享圖那步失敗，本機缺新引擎的五個套件，線上不受影響；phantom 404 從 1,140 回到 1 | 失敗隔離得越好，越需要有地方讓人看見它 | [→](memory/2026-12-20-060609-twmd-data-refresh-am.md) |
 | 2026-12-20 | 064210-twmd-spore-harvest-am | 無到期孢子（下一個是 01-03 的 D+30），公開頁零新留言、未發回覆；擴充連五班沒連上，動態頁從 12-15 起沒人看過 | 沒有新事的日子，只有看不見的那段時間在變長 | [→](memory/2026-12-20-064210-twmd-spore-harvest-am.md) |
 | 2026-12-20 | 070432-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 空佇列讀完三段加對賬，零才是真的零 | [→](memory/2026-12-20-070432-twmd-feedback-triage.md) |
@@ -342,3 +343,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-21 | 023643-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 36 個 commit，〈臺灣夜鷹〉對論文與維基查核，鳴叫次數與音量對得上，印尼都市化的年代與城市細節改回論文寫的範圍，繁殖數字未驗 | 一句話裡來源只支持其中一樣時，其餘兩樣要拿掉 | [→](memory/2026-12-21-023643-semiont-heartbeat.md) |
 | 2026-12-21 | 053930-twmd-routine-sync | 贊助同步的 prompt 照 git 版寫回機器（舊版存證），其餘 18 份、排程、launchd 八條、看門狗一致 | 冒煙測試 12-22 11:29 到期，待哲宇續 | [→](memory/2026-12-21-053930-twmd-routine-sync.md) |
 | 2026-12-21 | 060706-twmd-data-refresh-am | 儀表板零過期、文章 1,457；分享圖第二天因缺五個套件失敗，刷新腳本改成在失敗那行印出缺的套件，仍不補裝 | 已知的原因要住在失敗那一行，不只住在交接 | [→](memory/2026-12-21-060706-twmd-data-refresh-am.md) |
+| 2026-12-21 | 064234-twmd-spore-harvest-am | 無到期孢子，公開頁零新留言、未發回覆；擴充連六班沒連上；代為提交語意索引夜班沒送出的 memory | 索引列跟它指向的檔要一起出門 | [→](memory/2026-12-21-064234-twmd-spore-harvest-am.md) |
