@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T02:36:28+08:00",
-    "zhCommitHead": "2e7c783d2b",
+    "lastUpdated": "2026-12-21T03:18:00+08:00",
+    "zhCommitHead": "fd9acaa861",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1293,
-        "stale": 7,
+        "fresh": 1294,
+        "stale": 6,
         "metadata_stale": 12,
         "missing": 147,
         "orphan": 0
@@ -60,24 +60,24 @@
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1294,
-        "stale": 11,
+        "fresh": 1295,
+        "stale": 10,
         "metadata_stale": 8,
         "missing": 146,
         "orphan": 0
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1278,
-        "stale": 13,
+        "fresh": 1279,
+        "stale": 12,
         "metadata_stale": 21,
         "missing": 147,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1298,
-        "stale": 5,
+        "fresh": 1299,
+        "stale": 4,
         "metadata_stale": 10,
         "missing": 146,
         "orphan": 0
@@ -29996,20 +29996,18 @@
         "vi": {
           "path": "vi/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "03073ffee3",
-          "sourceContentHash": "sha256:c19298b3c56f6d92",
-          "sourceBodyHash": "sha256:e79d637210771601",
-          "translatedAt": "2026-12-19T06:32:01.468198+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:72e9d63a27ab6596",
+          "sourceBodyHash": "sha256:b99d87d067e9af08",
+          "translatedAt": "2026-12-20T18:44:50.070175+00:00",
           "translationLastCommit": "001faed9",
           "translationLastModified": "2026-12-19T16:04:35+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 50423,
+          "bytes": 50908,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Technology/science-park-development.md",
@@ -40508,18 +40506,18 @@
         "en": {
           "path": "en/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:53204fc8cdcc05a0",
-          "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-06T09:56:00.888775+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:488a87fd00753634",
+          "sourceBodyHash": "sha256:62653b3db6855e1b",
+          "translatedAt": "2026-12-20T19:08:09.122593+00:00",
           "translationLastCommit": "f126a332",
           "translationLastModified": "2026-12-06T19:41:50+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 53145,
+          "footnoteDefs": 33,
+          "bytes": 58451,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Technology/taiwan-semiconductor-industry.md",
@@ -40620,18 +40618,18 @@
         "pt": {
           "path": "pt/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:53204fc8cdcc05a0",
-          "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-06T09:57:49.131152+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:488a87fd00753634",
+          "sourceBodyHash": "sha256:62653b3db6855e1b",
+          "translatedAt": "2026-12-20T18:56:54.151824+00:00",
           "translationLastCommit": "f4987550",
           "translationLastModified": "2026-12-06T18:54:11+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 50162,
+          "footnoteDefs": 33,
+          "bytes": 65111,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-semiconductor-industry.md",
@@ -51757,18 +51755,18 @@
         "id": {
           "path": "id/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:799ca5362c21601f",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-09-22T17:13:35.500997+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-20T18:45:12.759793+00:00",
           "translationLastCommit": "1ca7e953",
           "translationLastModified": "2026-10-10T23:17:53+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 72529,
+          "footnoteDefs": 49,
+          "bytes": 78632,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Art/matsu-biennial.md",
@@ -125586,8 +125584,8 @@
           "sourceContentHash": "sha256:b08d77d5c87852a1",
           "sourceBodyHash": "sha256:65e36904f67e17ed",
           "translatedAt": "2026-12-20T13:19:14+08:00",
-          "translationLastCommit": "15488eb1",
-          "translationLastModified": "2026-12-19T23:05:04+08:00",
+          "translationLastCommit": "fd9acaa8",
+          "translationLastModified": "2026-12-21T02:36:28+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 11968,
