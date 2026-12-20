@@ -1,29 +1,30 @@
 ---
-title: '남민정: 푸방에서 시즌을 넘겨 남은 한국 멤버'
-description: '‘단기 열기’를 프로 치어로 ‘예측 가능한 출연’으로 바꾼다.'
+title: '남민정'
+description: "한국인 치어리더로, 이아영, 이주은과 함께 푸방 가디언즈 Fubon Angels의 한국인 핵심 멤버를 구성하고 있다. 그녀의 키워드는 '폭발적 인기'가 아닌 '지속성'이다. 2026년 푸방이 한국인 핵심 전력을 유지할 때 여전히 주전 라인업에 포함되어 있다는 점은, 그녀의 역할이 단기적인 시장 실험을 넘어 하나의 제도로 정착되었음을 의미한다. 시즌 개막 기자회견에서 여러 한국인 멤버들이 중국어로 인사를 건네고, 그녀는 대만어(민남어)로 자기소개를 하기도 했다. 그녀는 '한국인 치어리더'라는 존재에서 일시적인 느낌을 걷어내고 직업적인 일상성을 부여했다. 첫 번째 한국인 치어리더 물결이 신선함이었다면, 그녀의 물결은 일상성(Normalcy)이며, 진정으로 문화 구조를 변화시키는 힘은 바로 이 일상성에서 나온다."
 date: 2026-05-13
-category: People
-subcategory: '流行人物'
+category: 'People'
 tags:
   [
-    '팝 문화',
+    '유행 인물',
     '남민정',
     '한국',
-    '치어리딩',
-    '푸방 가디언스',
-    '푸방 엔젤스',
+    '치어리더',
+    '푸방 가디언즈',
+    'Fubon Angels',
     'CPBL',
   ]
+subcategory: '流行人物'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
-translatedFrom: 'People/南珉貞.md'
+lastHumanReview: false
 readingTime: 8
-sourceCommitSha: '69b3afd91'
+curation: 'incubating'
+translatedFrom: 'People/南珉貞.md'
+sourceCommitSha: '1553701c77'
 sourceContentHash: 'sha256:6b588911c485c4d9'
 sourceBodyHash: 'sha256:3582a490ea4120f2'
-translatedAt: '2026-05-17T06:30:00Z'
-lastHumanReview: false
+translatedAt: '2026-12-20T12:14:44.401015+00:00'
 ---
 
 > **30초 요약:** 남민정의 키워드는 ‘바이럴 스파이크’가 아니라 ‘머물렀다’다. 그녀는 푸방에서 시즌을 넘겨 높은 가시 슬롯을 지켰고, 대만 한국 서포트를 일회성 버즈에서 예측 가능한 프로 루틴으로 바꿨다.

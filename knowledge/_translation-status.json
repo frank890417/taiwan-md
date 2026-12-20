@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-20T21:41:39+08:00",
-    "zhCommitHead": "729c27c887",
+    "lastUpdated": "2026-12-20T21:54:32+08:00",
+    "zhCommitHead": "33c758e8be",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1270,
-        "stale": 24,
+        "fresh": 1271,
+        "stale": 23,
         "metadata_stale": 17,
         "missing": 148,
         "orphan": 0
@@ -51791,18 +51791,18 @@
         "hi": {
           "path": "hi/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:799ca5362c21601f",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-09-26T13:34:49.299462+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-20T13:42:02.118251+00:00",
           "translationLastCommit": "d29ad571",
           "translationLastModified": "2026-10-10T22:58:21+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 155229,
+          "footnoteDefs": 49,
+          "bytes": 163022,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Art/matsu-biennial.md",
@@ -132034,8 +132034,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-20T13:19:14+08:00",
-          "translationLastCommit": "023f5d2b",
-          "translationLastModified": "2026-12-20T01:09:32+08:00",
+          "translationLastCommit": "33c758e8",
+          "translationLastModified": "2026-12-20T21:41:39+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 12285,
