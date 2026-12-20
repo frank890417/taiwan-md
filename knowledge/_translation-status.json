@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T06:39:35+08:00",
-    "zhCommitHead": "150e115c4a",
+    "lastUpdated": "2026-12-21T07:21:34+08:00",
+    "zhCommitHead": "0f4f980a47",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1294,
+        "fresh": 1295,
         "stale": 6,
         "metadata_stale": 12,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "ja": {
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1293,
-        "stale": 8,
+        "fresh": 1294,
+        "stale": 7,
         "metadata_stale": 10,
         "missing": 148,
         "orphan": 0
@@ -92,9 +92,9 @@
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1296,
+        "fresh": 1297,
         "stale": 8,
-        "metadata_stale": 10,
+        "metadata_stale": 9,
         "missing": 145,
         "orphan": 0
       },
@@ -108,9 +108,9 @@
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1226,
+        "fresh": 1227,
         "stale": 27,
-        "metadata_stale": 58,
+        "metadata_stale": 57,
         "missing": 148,
         "orphan": 0
       }
@@ -1804,7 +1804,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Music/nakashi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "0a389e0f20",
+          "sourceContentHash": "sha256:c06e81d3ea02845f",
+          "sourceBodyHash": "sha256:d9deff17af38c0b9",
+          "translatedAt": "2026-12-21T01:33:39+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 28969,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Music/nakashi.md",
@@ -39129,18 +39142,18 @@
         "es": {
           "path": "es/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T10:42:20.212992+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T22:28:38.857925+00:00",
           "translationLastCommit": "52892ace",
           "translationLastModified": "2026-12-02T19:39:35+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 75236,
+          "footnoteDefs": 74,
+          "bytes": 83867,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/nvidia-in-taiwan.md",
@@ -42271,20 +42284,18 @@
         "ar": {
           "path": "ar/Technology/rayark-games.md",
           "translatedFrom": "Technology/雷亞遊戲.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:e5ed571c162c298d",
+          "sourceCommitSha": "0856a8719a",
+          "sourceContentHash": "sha256:85008af3e7264802",
           "sourceBodyHash": "sha256:11e8f9bacb021dde",
-          "translatedAt": "2026-10-22T07:25:43.411868+00:00",
+          "translatedAt": "2026-12-20T22:44:11.819549+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
           "footnoteDefs": 54,
-          "bytes": 81231,
+          "bytes": 80479,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/rayark-games.md",
@@ -126027,12 +126038,12 @@
           "sourceCommitSha": "6bca1263da",
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
-          "translatedAt": "2026-12-19T08:10:26+08:00",
+          "translatedAt": "2026-12-21T01:33:52+08:00",
           "translationLastCommit": "72c334f1",
           "translationLastModified": "2026-12-19T13:21:20+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 24985,
+          "bytes": 24704,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -126099,12 +126110,12 @@
           "sourceCommitSha": "6bca1263da",
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
-          "translatedAt": "2026-12-19T08:10:40+08:00",
+          "translatedAt": "2026-12-21T01:34:01+08:00",
           "translationLastCommit": "b689c0d4",
           "translationLastModified": "2026-12-19T12:04:19+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 37956,
+          "bytes": 37882,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -132010,8 +132021,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-21T01:33:48+08:00",
-          "translationLastCommit": "025c63bf",
-          "translationLastModified": "2026-12-19T11:46:26+08:00",
+          "translationLastCommit": "7d7c65d3",
+          "translationLastModified": "2026-12-21T06:39:36+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 12453,
@@ -210799,20 +210810,18 @@
         "de": {
           "path": "de/History/19th-century-camphor-wars.md",
           "translatedFrom": "History/19世紀的樟腦戰爭.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:04245348572d70d0",
+          "sourceCommitSha": "66d82982de",
+          "sourceContentHash": "sha256:1fb97352398fac5d",
           "sourceBodyHash": "sha256:308ab8066ca9a9d0",
-          "translatedAt": "2026-09-12T19:24:15+08:00",
+          "translatedAt": "2026-12-21T01:34:03+08:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 24188,
+          "bytes": 24377,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+2 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
