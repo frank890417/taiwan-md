@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-20T01:40:02+08:00",
-    "zhCommitHead": "023f5d2b55",
+    "lastUpdated": "2026-12-20T15:14:16+08:00",
+    "zhCommitHead": "658f391adc",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,18 +20,18 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1290,
+        "fresh": 1291,
         "stale": 9,
         "metadata_stale": 12,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1288,
-        "stale": 6,
+        "fresh": 1291,
+        "stale": 4,
         "metadata_stale": 17,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "ko": {
@@ -44,24 +44,24 @@
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1288,
-        "stale": 11,
+        "fresh": 1290,
+        "stale": 10,
         "metadata_stale": 10,
-        "missing": 150,
+        "missing": 149,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1291,
-        "stale": 9,
+        "fresh": 1293,
+        "stale": 7,
         "metadata_stale": 12,
         "missing": 147,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1286,
-        "stale": 18,
+        "fresh": 1287,
+        "stale": 17,
         "metadata_stale": 7,
         "missing": 148,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1289,
-        "stale": 9,
+        "fresh": 1290,
+        "stale": 8,
         "metadata_stale": 11,
         "missing": 150,
         "orphan": 0
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1224,
-        "stale": 29,
+        "fresh": 1225,
+        "stale": 28,
         "metadata_stale": 58,
         "missing": 148,
         "orphan": 0
@@ -1807,7 +1807,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Music/nakashi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "8f9a40f726",
+          "sourceContentHash": "sha256:3a4a403cacbe9226",
+          "sourceBodyHash": "sha256:d9deff17af38c0b9",
+          "translatedAt": "2026-12-17T18:56:46+08:00",
+          "translationLastCommit": "6125d644",
+          "translationLastModified": "2026-12-20T08:53:47+08:00",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 26839,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ko": {
           "status": "missing"
@@ -39080,18 +39093,18 @@
         "ja": {
           "path": "ja/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T10:58:49.730257+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T05:19:56.891576+00:00",
           "translationLastCommit": "373465b6",
           "translationLastModified": "2026-12-02T19:52:22+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 79677,
+          "footnoteDefs": 74,
+          "bytes": 88873,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/nvidia-in-taiwan.md",
@@ -39128,18 +39141,18 @@
         "fr": {
           "path": "fr/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T10:41:53.164380+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T05:36:13.757503+00:00",
           "translationLastCommit": "296d007d",
           "translationLastModified": "2026-12-02T19:18:06+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 79091,
+          "footnoteDefs": 74,
+          "bytes": 87093,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Technology/nvidia-in-taiwan.md",
@@ -39224,34 +39237,34 @@
         "ru": {
           "path": "ru/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T19:28:37.409248+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T05:53:27.162363+00:00",
           "translationLastCommit": "6e075311",
           "translationLastModified": "2026-12-03T04:05:39+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 127454,
+          "footnoteDefs": 74,
+          "bytes": 129647,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-02T13:46:55.945334+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T06:08:38.317809+00:00",
           "translationLastCommit": "3cb9af4f",
           "translationLastModified": "2026-12-02T22:35:33+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 81720,
+          "footnoteDefs": 74,
+          "bytes": 83517,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -40508,18 +40521,18 @@
         "ja": {
           "path": "ja/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:53204fc8cdcc05a0",
-          "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-06T02:14:24.975509+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:488a87fd00753634",
+          "sourceBodyHash": "sha256:62653b3db6855e1b",
+          "translatedAt": "2026-12-20T06:51:32.425704+00:00",
           "translationLastCommit": "1ecebba0",
           "translationLastModified": "2026-12-06T10:55:35+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 61823,
+          "footnoteDefs": 33,
+          "bytes": 70216,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Technology/taiwan-semiconductor-industry.md",
@@ -40540,18 +40553,18 @@
         "es": {
           "path": "es/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:53204fc8cdcc05a0",
-          "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-06T10:03:30.856813+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:488a87fd00753634",
+          "sourceBodyHash": "sha256:62653b3db6855e1b",
+          "translatedAt": "2026-12-20T07:03:08.352571+00:00",
           "translationLastCommit": "6d6f3625",
           "translationLastModified": "2026-12-06T19:41:20+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 50458,
+          "footnoteDefs": 33,
+          "bytes": 67128,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/taiwan-semiconductor-industry.md",
@@ -51711,34 +51724,34 @@
         "fr": {
           "path": "fr/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:799ca5362c21601f",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-09-26T01:57:55.385899+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-20T06:24:53.361346+00:00",
           "translationLastCommit": "96ddb296",
           "translationLastModified": "2026-10-10T22:58:04+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 78590,
+          "footnoteDefs": 49,
+          "bytes": 85362,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:40a2b482c1a66f16",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-08-09T08:07:25+08:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-20T06:37:08.988386+00:00",
           "translationLastCommit": "12f09560",
           "translationLastModified": "2026-10-10T23:20:50+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 90813,
+          "footnoteDefs": 49,
+          "bytes": 94772,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Art/matsu-biennial.md",
@@ -89515,8 +89528,8 @@
           "sourceContentHash": "sha256:62d8e0ab4e0fd9d1",
           "sourceBodyHash": "sha256:52e4b8f287c1b0bb",
           "translatedAt": "2026-12-19T15:36:26.797856+00:00",
-          "translationLastCommit": "f4892bab",
-          "translationLastModified": "2026-09-19T11:51:58+08:00",
+          "translationLastCommit": "62cb3dfe",
+          "translationLastModified": "2026-12-20T01:40:02+08:00",
           "inferred": false,
           "footnoteDefs": 16,
           "bytes": 66140,
@@ -103779,7 +103792,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Nature/farmland-green-treefrog.md",
+          "translatedFrom": "Nature/諸羅樹蛙.md",
+          "sourceCommitSha": "8708b4f1ee",
+          "sourceContentHash": "sha256:62c0d7b8855b9955",
+          "sourceBodyHash": "sha256:9b61cb56fa5b5f3d",
+          "translatedAt": "2026-12-17T08:21:31Z",
+          "translationLastCommit": "6125d644",
+          "translationLastModified": "2026-12-20T08:53:47+08:00",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 19982,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "hash-match-sha-lost"
         },
         "ja": {
           "status": "missing"
@@ -112974,10 +113000,10 @@
     },
     "People/陳金獅.md": {
       "zh": {
-        "lastCommit": "730b698a",
-        "lastModified": "2026-12-17T11:12:04+08:00",
-        "contentHash": "sha256:9c721479eb31c78e",
-        "bodyHash": "sha256:8352138f17dc0d6b"
+        "lastCommit": "dde65223",
+        "lastModified": "2026-12-20T08:38:49+08:00",
+        "contentHash": "sha256:105e6452aa59044c",
+        "bodyHash": "sha256:e3e3dfe22192b67f"
       },
       "translations": {
         "en": {
@@ -151710,12 +151736,12 @@
           "sourceCommitSha": "5b88d3fbff",
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
-          "translatedAt": "2026-12-18T08:29:43+08:00",
+          "translatedAt": "2026-12-20T13:19:18+08:00",
           "translationLastCommit": "e78dff24",
           "translationLastModified": "2026-12-18T10:52:31+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 25931,
+          "bytes": 25854,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -210947,7 +210973,20 @@
           "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/History/opening-ports-trade.md",
+          "translatedFrom": "History/開港通商.md",
+          "sourceCommitSha": "f0aa9f954f",
+          "sourceContentHash": "sha256:6778bf09528a8bfa",
+          "sourceBodyHash": "",
+          "translatedAt": "2026-12-20T02:16:52+08:00",
+          "translationLastCommit": "644d710f",
+          "translationLastModified": "2026-12-20T02:17:47+08:00",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 38675,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/History/opening-ports-trade.md",
