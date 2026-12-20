@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T03:18:00+08:00",
-    "zhCommitHead": "fd9acaa861",
+    "lastUpdated": "2026-12-21T03:36:17+08:00",
+    "zhCommitHead": "b25acb1cac",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -36,16 +36,16 @@
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1288,
-        "stale": 9,
+        "fresh": 1289,
+        "stale": 8,
         "metadata_stale": 14,
         "missing": 148,
         "orphan": 0
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1292,
-        "stale": 9,
+        "fresh": 1293,
+        "stale": 8,
         "metadata_stale": 10,
         "missing": 148,
         "orphan": 0
@@ -60,16 +60,16 @@
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1295,
+        "fresh": 1296,
         "stale": 10,
         "metadata_stale": 8,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1279,
-        "stale": 12,
+        "fresh": 1280,
+        "stale": 11,
         "metadata_stale": 21,
         "missing": 147,
         "orphan": 0
@@ -29944,38 +29944,34 @@
         "ko": {
           "path": "ko/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "03073ffee3",
-          "sourceContentHash": "sha256:c19298b3c56f6d92",
-          "sourceBodyHash": "sha256:e79d637210771601",
-          "translatedAt": "2026-12-19T05:41:23.942038+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:72e9d63a27ab6596",
+          "sourceBodyHash": "sha256:b99d87d067e9af08",
+          "translatedAt": "2026-12-20T19:20:10.942032+00:00",
           "translationLastCommit": "47ba05ee",
           "translationLastModified": "2026-12-19T14:56:04+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 43700,
+          "bytes": 43997,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "03073ffee3",
-          "sourceContentHash": "sha256:c19298b3c56f6d92",
-          "sourceBodyHash": "sha256:e79d637210771601",
-          "translatedAt": "2026-12-19T05:43:29.361613+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:72e9d63a27ab6596",
+          "sourceBodyHash": "sha256:b99d87d067e9af08",
+          "translatedAt": "2026-12-20T19:22:16.676648+00:00",
           "translationLastCommit": "c62eccab",
           "translationLastModified": "2026-12-19T14:51:56+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 48205,
+          "bytes": 48477,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/science-park-development.md",
@@ -39082,8 +39078,8 @@
           "sourceContentHash": "sha256:94109025627100ea",
           "sourceBodyHash": "sha256:0d136597d665ffbd",
           "translatedAt": "2026-12-20T17:34:27.628030+00:00",
-          "translationLastCommit": "a8abae0b",
-          "translationLastModified": "2026-12-02T16:25:33+08:00",
+          "translationLastCommit": "b25acb1c",
+          "translationLastModified": "2026-12-21T03:18:00+08:00",
           "inferred": false,
           "footnoteDefs": 74,
           "bytes": 73783,
@@ -40510,8 +40506,8 @@
           "sourceContentHash": "sha256:488a87fd00753634",
           "sourceBodyHash": "sha256:62653b3db6855e1b",
           "translatedAt": "2026-12-20T19:08:09.122593+00:00",
-          "translationLastCommit": "f126a332",
-          "translationLastModified": "2026-12-06T19:41:50+08:00",
+          "translationLastCommit": "b25acb1c",
+          "translationLastModified": "2026-12-21T03:18:00+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 58451,
@@ -211091,7 +211087,20 @@
           "reason": "same-commit"
         },
         "vi": {
-          "status": "missing"
+          "path": "vi/History/opening-ports-trade.md",
+          "translatedFrom": "History/開港通商.md",
+          "sourceCommitSha": "f0aa9f954f",
+          "sourceContentHash": "sha256:6778bf09528a8bfa",
+          "sourceBodyHash": "sha256:581f50d9ee18deed",
+          "translatedAt": "2026-12-21T01:33:50+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 16,
+          "bytes": 44505,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/opening-ports-trade.md",
@@ -243179,18 +243188,18 @@
         "id": {
           "path": "id/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-09-26T19:13:16+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-21T01:33:52+08:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 60333,
+          "footnoteDefs": 25,
+          "bytes": 52537,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/shilin.md",
