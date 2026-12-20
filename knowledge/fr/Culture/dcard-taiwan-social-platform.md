@@ -1,12 +1,12 @@
 ---
-title: 'Dcard'
-description: "En 2011, Lin Yu-chin, alors étudiant en deuxième année au département d'informatique de l'Université nationale de Taiwan, a créé Dcard dans sa chambre d'étudiant. La plateforme a attiré les étudiants universitaires grâce à une vérification par adresse e-mail académique et un mécanisme de tirage au sort à minuit. Après la création de l'entreprise en 2015, elle a été sélectionnée dans la liste Forbes « 30 Under 30 » Asie en 2020. En 2021, l'inscription a été ouverte aux non-étudiants. En 2024, le nombre de membres a dépassé les dix millions avec plus de 22 millions de visiteurs uniques mensuels, devenant ainsi le réseau social local le plus important de Taïwan en termes de trafic. En 2025, l'entreprise a mis fin à ses services au Japon et en Malaisie et a entamé sa transformation en une entreprise d'agents IA, selon Lin Yu-chin, tout en faisant face à des interrogations concernant la baisse de son trafic."
+title: "Dcard : d'un forum de tirage au sort dans les dortoirs de l'Université nationale de Taiwan à une communauté anonyme de dix millions de membres"
+description: "En 2011, Lin Yu-chin, alors étudiant en deuxième année au département d'informatique de l'Université nationale de Taiwan, a créé Dcard depuis son dortoir, attirant les étudiants grâce à la vérification par e-mail universitaire et un mécanisme de tirage au sort à minuit. L'entreprise a été fondée en 2015, Lin a été sélectionné dans la liste Forbes Asia 30 Under 30 en 2020, l'inscription aux non-étudiants a été ouverte en 2021, et en 2024, le nombre de membres a dépassé les dix millions avec plus de 22 millions de visiteurs uniques mensuels, devenant ainsi la plateforme sociale locale la plus importante de Taïwan en termes de trafic. En 2025, l'entreprise a mis fin à ses services au Japon et en Malaisie et a commencé la même année sa transition vers ce que Lin Yu-chin appelle une entreprise d'agents IA, tout en faisant face à des interrogations sur la baisse de son trafic."
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
     'médias sociaux',
-    'start-up taïwanaise',
+    'startup taïwanaise',
     'jeune génération',
     'forum',
     'anonymat',
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: 'a0c20e5cef'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-12-18T14:58:07.138178+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-20T16:53:14.893520+00:00'
 ---
 
-# Dcard
+# Dcard : d'un forum de tirage au sort dans les dortoirs de NTU à une communauté anonyme de millions de membres
 
 ## En 30 secondes
 
