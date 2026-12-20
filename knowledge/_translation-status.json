@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T03:36:17+08:00",
-    "zhCommitHead": "b25acb1cac",
+    "lastUpdated": "2026-12-21T04:15:50+08:00",
+    "zhCommitHead": "c5313ba970",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1280,
-        "stale": 11,
+        "fresh": 1282,
+        "stale": 9,
         "metadata_stale": 21,
         "missing": 147,
         "orphan": 0
@@ -84,16 +84,16 @@
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1271,
-        "stale": 23,
+        "fresh": 1272,
+        "stale": 22,
         "metadata_stale": 17,
         "missing": 148,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1291,
-        "stale": 11,
+        "fresh": 1292,
+        "stale": 10,
         "metadata_stale": 10,
         "missing": 147,
         "orphan": 0
@@ -30008,20 +30008,18 @@
         "id": {
           "path": "id/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "03073ffee3",
-          "sourceContentHash": "sha256:c19298b3c56f6d92",
-          "sourceBodyHash": "sha256:e79d637210771601",
-          "translatedAt": "2026-12-19T04:42:04.599621+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:72e9d63a27ab6596",
+          "sourceBodyHash": "sha256:b99d87d067e9af08",
+          "translatedAt": "2026-12-20T20:15:17.157381+00:00",
           "translationLastCommit": "72c334f1",
           "translationLastModified": "2026-12-19T13:21:20+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 40458,
+          "bytes": 40719,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/science-park-development.md",
@@ -39190,8 +39188,8 @@
           "sourceContentHash": "sha256:94109025627100ea",
           "sourceBodyHash": "sha256:0d136597d665ffbd",
           "translatedAt": "2026-12-20T17:45:27.434660+00:00",
-          "translationLastCommit": "890f49e4",
-          "translationLastModified": "2026-12-03T04:04:54+08:00",
+          "translationLastCommit": "c5313ba9",
+          "translationLastModified": "2026-12-21T03:36:17+08:00",
           "inferred": false,
           "footnoteDefs": 74,
           "bytes": 79948,
@@ -39202,18 +39200,18 @@
         "hi": {
           "path": "hi/Technology/nvidia-in-taiwan.md",
           "translatedFrom": "Technology/NVIDIA在台灣.md",
-          "sourceCommitSha": "8b1c9d0b01",
-          "sourceContentHash": "sha256:6b7167435cce6612",
-          "sourceBodyHash": "sha256:fbb78c00e4d22a5b",
-          "translatedAt": "2026-12-03T18:58:10.387763+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:94109025627100ea",
+          "sourceBodyHash": "sha256:0d136597d665ffbd",
+          "translatedAt": "2026-12-20T19:36:49.493541+00:00",
           "translationLastCommit": "069eba8e",
           "translationLastModified": "2026-12-04T04:42:46+08:00",
           "inferred": false,
-          "footnoteDefs": 71,
-          "bytes": 153083,
+          "footnoteDefs": 74,
+          "bytes": 157179,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (74→71)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/nvidia-in-taiwan.md",
@@ -40598,18 +40596,18 @@
         "id": {
           "path": "id/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:53204fc8cdcc05a0",
-          "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-05T09:01:34.698218+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:488a87fd00753634",
+          "sourceBodyHash": "sha256:62653b3db6855e1b",
+          "translatedAt": "2026-12-20T19:50:46.998290+00:00",
           "translationLastCommit": "709e7b2f",
           "translationLastModified": "2026-12-05T17:44:05+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 53160,
+          "footnoteDefs": 33,
+          "bytes": 62838,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/taiwan-semiconductor-industry.md",
@@ -40618,8 +40616,8 @@
           "sourceContentHash": "sha256:488a87fd00753634",
           "sourceBodyHash": "sha256:62653b3db6855e1b",
           "translatedAt": "2026-12-20T18:56:54.151824+00:00",
-          "translationLastCommit": "f4987550",
-          "translationLastModified": "2026-12-06T18:54:11+08:00",
+          "translationLastCommit": "c5313ba9",
+          "translationLastModified": "2026-12-21T03:36:17+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 65111,
@@ -243236,18 +243234,18 @@
         "ar": {
           "path": "ar/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-07-31T22:46:21+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-21T01:33:59+08:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 73530,
+          "footnoteDefs": 25,
+          "bytes": 65740,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Geography/shilin.md",
