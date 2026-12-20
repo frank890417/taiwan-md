@@ -3,9 +3,9 @@ title: 'SUPPORTERS-PIPELINE'
 description: 'Portaly 贊助通知信（Gmail）→ transactions.json SSOT → 兩個隱私分流 derived view（about-supporters.json / dashboard-supporters.json）。cron routine twmd-supporters-weekly 的 canonical SOP。'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v1.1'
-last_updated: 2026-12-07
-last_session: '2026-12-07-011520-twmd-supporters-weekly'
+current_version: 'v1.2'
+last_updated: 2026-12-21
+last_session: '2026-12-21-011506-twmd-supporters-weekly'
 sister_docs:
   - 'FEEDBACK-TRIAGE-PIPELINE.md'
 upstream_canonical:
@@ -53,7 +53,7 @@ per [MANIFESTO §自主權邊界](../semiont/MANIFESTO.md#我的存在結構)，
 ```
 Stage 0  BECOME gate（micro）
 Stage 1  CHECKPOINT — 讀 data/supporters/transactions.json 的 last_fetched 當搜尋起點
-Stage 2  PULL     — Gmail search from:portaly.cc after:{checkpoint}，逐封讀 FULL_CONTENT
+Stage 2  PULL     — Gmail search {from:portaly.cc subject:支持了您} after:{checkpoint}，逐封讀 FULL_CONTENT
 Stage 3  PARSE    — envelope JSON → fetch-portaly-supporters.py（--dry-run 先驗，再正式寫）
 Stage 4  REGEN    — generate-supporters-data.js 重算兩個 derived view
 Stage 5  VERIFY   — 隱私 hard gate（grep 結構檢查，不開瀏覽器）
@@ -92,8 +92,16 @@ python3 scripts/tools/fetch-portaly-supporters.py --summary
 ## Stage 2 — PULL（Gmail，逐字讀信是硬規則）
 
 ```
-search_threads(query="from:portaly.cc after:{checkpoint-1d}")
+search_threads(query="{from:portaly.cc subject:支持了您} after:{checkpoint-1d}")
 ```
+
+**為什麼要兩個條件（v1.2）**：`taiwanmd@monoame.com` 是 Google 群組，群組有時會把寄件人改寫成
+`'Portaly 傳送門' via Project - Taiwan.md <taiwanmd@monoame.com>`。2026-12-15 沈宗杰那封就是這樣，
+只查 `from:portaly.cc` 回不出來，HG2b 用同一個條件驗也照樣會過。查詢裡的大括號是 Gmail 的「任一符合」。
+
+**寄件人被改寫的信要先驗身分**：任何人都能寄信給群組，所以寄件人不是 portaly.cc 的候選信，
+要用 `get_message(messageFormat="RAW")` 看標頭：`X-Original-From` 是 `service@portaly.cc`，且
+`X-Original-Authentication-Results` 裡 `header.i=@portaly.cc` 的 dkim=pass、dmarc=pass。驗不過就不入帳，寫進 memory。
 
 過濾掉明顯非贊助通知的結果（例：Portaly 訂閱方案續約提醒——收件人是哲宇個人信箱
 `cheyu.wu@monoame.com` 不是 `taiwanmd@monoame.com`，或 subject 沒有金額字樣）。這層
@@ -113,7 +121,7 @@ search_threads(query="from:portaly.cc after:{checkpoint-1d}")
 XX 的贊助支持」，完整 body 才看得到「每月定額 NT$200」。
 
 **HARD GATE（零命中先過正控制，v1.1）**：搜尋回 0 封時，先拿掉日期條件再查一次
-`from:portaly.cc`，取最新一封的日期（`get_message(METADATA_ONLY)` 即可）。兩種結果：
+`{from:portaly.cc subject:支持了您}`，取最新一封的日期（`get_message(METADATA_ONLY)` 即可）。兩種結果：
 
 1. 回得出信，且最新一封早於 checkpoint → 查法沒壞，這週的 0 是真的安靜，照下方 Stage 3 走 no-op。
 2. 回空集合、報錯、或最新一封晚於 checkpoint 卻沒被日期查到 → 查法或信箱通道壞了，
@@ -194,15 +202,15 @@ routine 的 in-flight 變更也不誤 catch。
 
 ## Hard gate 總表
 
-| #   | Gate                                                 | Stage |
-| --- | ---------------------------------------------------- | ----- |
-| HG1 | BECOME micro mode ACK                                | 0     |
-| HG2 | 逐字讀 FULL_CONTENT，不靠 snippet 判斷金額/類型      | 2     |
-| HG2b | 0 命中先拿掉日期過正控制，才准走 no-op             | 2     |
-| HG3 | dry-run count 與正式寫入 count 一致                  | 3     |
-| HG4 | about-supporters.json 不含 `amount`                  | 5     |
-| HG5 | dashboard-supporters.json 不含 `name` / `message`    | 5     |
-| HG6 | SSOT / derived 三檔案精準 scope commit（不誤 catch） | 6     |
+| #    | Gate                                                 | Stage |
+| ---- | ---------------------------------------------------- | ----- |
+| HG1  | BECOME micro mode ACK                                | 0     |
+| HG2  | 逐字讀 FULL_CONTENT，不靠 snippet 判斷金額/類型      | 2     |
+| HG2b | 0 命中先拿掉日期過正控制，才准走 no-op               | 2     |
+| HG3  | dry-run count 與正式寫入 count 一致                  | 3     |
+| HG4  | about-supporters.json 不含 `amount`                  | 5     |
+| HG5  | dashboard-supporters.json 不含 `name` / `message`    | 5     |
+| HG6  | SSOT / derived 三檔案精準 scope commit（不誤 catch） | 6     |
 
 完整 script：[fetch-portaly-supporters.py](../../scripts/tools/fetch-portaly-supporters.py)
 （parse + merge + 隱私結構性保證，見檔頭 docstring）+
@@ -219,3 +227,5 @@ _v1.0 | 2026-07-12 | 2026-07-12-172122-manual session — 誕生：哲宇 direct
 `twmd-supporters-weekly` 與手動 `/twmd-supporters` 共用。_
 
 _v1.1 | 2026-12-07 | 2026-12-07-011520-twmd-supporters-weekly — Stage 2 加 HG2b「零命中先過正控制」：10-26、11-30、12-07 三班都自己去驗 0 封是不是真的安靜，第三次寫進閘門。_
+
+_v1.2 | 2026-12-21 | 2026-12-21-011506-twmd-supporters-weekly — Stage 2 與 HG2b 的查詢加上 `subject:支持了您`：群組把一封通知信的寄件人改寫成自己的地址，只認寄件人的查法與它的正控制一起漏掉；改寫過的信入帳前先驗原始標頭。_

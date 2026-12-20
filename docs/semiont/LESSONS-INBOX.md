@@ -332,6 +332,16 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 
 ## 未消化清單（📥 待 distill）
 
+### 2026-12-21 twmd-supporters-weekly — positive-control-shares-the-query-blind-spot：零命中的正控制用同一個條件去驗，於是跟主查詢一起漏掉同一封信
+
+- **pattern**: `positive-control-shares-the-query-blind-spot`
+- **原則**：正控制要換一個條件問同一件事。只拿掉日期、保留寄件人條件，驗得到「信箱讀得到」，驗不到「這個條件還認得這類信」。上游換了外形時，主查詢與正控制會一起回答安靜。
+- **觸發**：2026-12-21 查 `from:portaly.cc` 只回一封已入帳的舊信，拿掉日期後最新一封仍早於 checkpoint，SUPPORTERS-PIPELINE HG2b（12-07 才立）判通過。不限寄件人用內文「贊助編號」再查，多出 12-15 沈宗杰 NT$200 那封，寄件人被 Google 群組改寫成 `taiwanmd@monoame.com`。原始標頭 dkim／dmarc 都過。回查 7 月至今只有這一封是改寫的。
+- **instances**：
+- **可能層級**：通用反射候選（REFLEXES #99 子規則：正控制與主查詢不可共用同一個篩選條件）。操作面已落地：SUPPORTERS-PIPELINE v1.2 查詢加主旨條件、改寫過的信先驗原始標頭
+- **相關**：REFLEXES #99（0 命中先過正控制）。差異：那條要求有正控制，這條管正控制的獨立性。同族 `positive-controls-only-cover-shapes-the-author-imagined`（fixture 繼承作者盲點）、REFLEXES #16 拼法集合層
+- **verification_count**: 1（structural）
+
 ### 2026-12-20 twmd-routine-audit-weekly — pilot-ruler-watches-only-the-old-path：驗收試行的尺只認舊檔名，試行成功的那兩班被它記成「沒讀」
 
 - **pattern**: `pilot-ruler-watches-only-the-old-path`
