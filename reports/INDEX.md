@@ -1,7 +1,7 @@
 ---
 title: 'reports/ INDEX — auto-generated'
 description: '頂層 *.md 按 9 type bucket × 月份 雙軸索引 + 子目錄 status summary'
-last_generated: 2026-12-20 06:05
+last_generated: 2026-12-21 06:06
 generator: scripts/tools/generate-reports-index.py
 ssot: reports/reports-archival-audit-2026-05-27.md §4 Layer 3
 type: auto-index
@@ -12,13 +12,13 @@ type: auto-index
 > **本 file 由 `scripts/tools/generate-reports-index.py` 完全 overwrite**。
 > 不要人工編輯（會被下一次 cron 覆蓋）。
 >
-> Last generated: **2026-12-20 06:05** · 頂層 \*.md 共 **364** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
+> Last generated: **2026-12-21 06:06** · 頂層 \*.md 共 **365** files · SSOT: [reports-archival-audit-2026-05-27.md §4 Layer 3](reports-archival-audit-2026-05-27.md)
 
 ## 📦 子目錄 status
 
 | Subdir                           | Files | Size     | 用途                                                 |
 | -------------------------------- | ----: | -------- | ---------------------------------------------------- |
-| `research/`                      |  1106 | 56.4 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
+| `research/`                      |  1110 | 56.4 MB  | REWRITE-PIPELINE Stage 1 canonical (year-month 分槽) |
 | `staging/`                       |   283 | 4.6 MB   | —                                                    |
 | `assets/`                        |   187 | 16.0 MB  | —                                                    |
 | `evaluation/`                    |   173 | 4.9 MB   | —                                                    |
@@ -26,7 +26,7 @@ type: auto-index
 | `weekly/`                        |    54 | 12.6 MB  | Self-evolve weekly digest                            |
 | `article-projection/`            |    49 | 868.5 KB | —                                                    |
 | `factcheck/`                     |    46 | 2.2 MB   | —                                                    |
-| `routine-prompt-drift/`          |    45 | 149.5 KB | —                                                    |
+| `routine-prompt-drift/`          |    46 | 152.1 KB | —                                                    |
 | `article-evolve/`                |    43 | 1.7 MB   | —                                                    |
 | `rewrite-guide/`                 |    32 | 408.8 KB | —                                                    |
 | `archive/`                       |    28 | 372.2 KB | 歸檔位置 (per audit Layer 4)                         |
@@ -52,12 +52,12 @@ type: auto-index
 | `og-tile-share-2026-12-06/`      |     4 | 431.1 KB | —                                                    |
 | `terminology-trends/`            |     4 | 45.0 KB  | —                                                    |
 | `x-mentions/`                    |     3 | 21.3 KB  | —                                                    |
-| `404-monitor/`                   |     2 | 202.3 KB | —                                                    |
+| `404-monitor/`                   |     2 | 200.3 KB | —                                                    |
 | `article-staging/`               |     2 | 104.9 KB | —                                                    |
 | `audit/`                         |     2 | 50.6 KB  | —                                                    |
 | `fork-census/`                   |     2 | 40.1 KB  | —                                                    |
 | `harvest/`                       |     2 | 14.3 KB  | Harvest engine 紀錄                                  |
-| `newsroom/`                      |     2 | 147.3 KB | —                                                    |
+| `newsroom/`                      |     2 | 147.4 KB | —                                                    |
 | `orphan-rescue/`                 |     1 | 52.5 KB  | —                                                    |
 | `visual/`                        |     1 | 5.7 KB   | Visual smoke test 基線 (partial gitignored)          |
 
@@ -210,8 +210,9 @@ type: auto-index
 - `2026-04-17` [cron-schedule-snapshot-2026-04-17](cron-schedule-snapshot-2026-04-17.md)
 - `2026-04-12` [i18n-qa-audit-2026-04-12](i18n-qa-audit-2026-04-12.md)
 
-### audit-routine (38)
+### audit-routine (39)
 
+- `2026-12-20` [routine-audit-2026-12-20](routine-audit-2026-12-20.md) — Routine audit 2026-12-20 (W51)
 - `2026-12-13` [routine-audit-2026-12-13](routine-audit-2026-12-13.md) — Routine audit 2026-12-13 (W50)
 - `2026-12-06` [routine-audit-2026-12-06](routine-audit-2026-12-06.md) — Routine audit 2026-12-06 (W49)
 - `2026-11-29` [routine-audit-2026-11-29](routine-audit-2026-11-29.md) — Routine audit 2026-11-29 (W48)
@@ -467,9 +468,10 @@ type: auto-index
   - `????` [README](README.md)
   - `????` [punct-cleanup-dispatch-prompts](punct-cleanup-dispatch-prompts.md)
 
-### 2026-12 (29 files)
+### 2026-12 (30 files)
 
-- Type breakdown: ops: 25 / audit-routine: 2 / audit: 1 / evolution: 1
+- Type breakdown: ops: 25 / audit-routine: 3 / audit: 1 / evolution: 1
+  - `2026-12-20` [routine-audit-2026-12-20](routine-audit-2026-12-20.md)
   - `2026-12-19` [design-dashboard-redesign-impl-2026-12-19](design-dashboard-redesign-impl-2026-12-19.md)
   - `2026-12-19` [incremental-build-2026-12-19](incremental-build-2026-12-19.md)
   - `2026-12-19` [og-image-optimization-2026-12-19](og-image-optimization-2026-12-19.md)

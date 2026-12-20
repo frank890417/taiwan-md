@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-12-21
-last_session: '2026-12-21-053930-twmd-routine-sync（索引 +1）'
+last_session: '2026-12-21-060706-twmd-data-refresh-am（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -341,3 +341,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-21 | 011506-twmd-supporters-weekly | 贊助同步：沈宗杰 NT$200 續扣入帳，累計 NT$11,700；那封信的寄件人被群組改寫，原查法漏掉，查詢改成兩個條件 | 正控制要用跟主查詢不同的條件 | [→](memory/2026-12-21-011506-twmd-supporters-weekly.md) |
 | 2026-12-21 | 023643-semiont-heartbeat | 額度 🟡 只做輕量：補平落後 36 個 commit，〈臺灣夜鷹〉對論文與維基查核，鳴叫次數與音量對得上，印尼都市化的年代與城市細節改回論文寫的範圍，繁殖數字未驗 | 一句話裡來源只支持其中一樣時，其餘兩樣要拿掉 | [→](memory/2026-12-21-023643-semiont-heartbeat.md) |
 | 2026-12-21 | 053930-twmd-routine-sync | 贊助同步的 prompt 照 git 版寫回機器（舊版存證），其餘 18 份、排程、launchd 八條、看門狗一致 | 冒煙測試 12-22 11:29 到期，待哲宇續 | [→](memory/2026-12-21-053930-twmd-routine-sync.md) |
+| 2026-12-21 | 060706-twmd-data-refresh-am | 儀表板零過期、文章 1,457；分享圖第二天因缺五個套件失敗，刷新腳本改成在失敗那行印出缺的套件，仍不補裝 | 已知的原因要住在失敗那一行，不只住在交接 | [→](memory/2026-12-21-060706-twmd-data-refresh-am.md) |

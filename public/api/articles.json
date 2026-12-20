@@ -6959,8 +6959,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "半導体産業：RCA技術移転から窒化ガリウムと量子パッケージングへの50年間の材料革命",
-    "description": "1973年、工業技術研究院が450万米ドルを投じて米国RCAから集積回路技術を購入し、19人のエンジニアを米国へ派遣して研修を受けさせた。この学費が台湾半導体王国の第一の基石となった。1987年、張忠謀（モリス・チャン）がTSMCを創業し、前例のない純粋なファウンドリモデルを確立した。40年後、2ナノメートルプロセスが高雄で量産され世界をリードし、窒化ガリウムが急速充電器を小型化し、CoWoSパッケージングがNVIDIAのAIチップを支え、次の戦場は量子チップと材料科学へと広がっているが、量子時代のファウンドリポジションにおいて台湾はまだ獲得していない。",
+    "title": "半導体産業：RCAの技術移転からGaN、量子パッケージングに至る50年の材料革命",
+    "description": "1973年、ITRI（工業技術研究院）は450万米ドルを投じて米国のRCAから集積回路技術を購入し、19名のエンジニアを米国へ派遣して研修を行いました。この「授業料」が台湾の半導体王国における最初の礎となりました。1987年には張忠謀（モリス・チャン）氏がTSMCを設立し、前例のないファウンドリ・モデルを切り拓きました。それから40年後、2nmプロセスが高雄で量産され世界をリードし、GaN（窒化ガリウム）が急速充電器を小型化させ、CoWoSパッケージングがNVIDIAのAIチップを支えています。次の戦場は量子チップと材料科学へと広がっていますが、量子時代のファウンドリとしての地位は、台湾はまだ手にしていないのです。",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/ja/technology/taiwan-semiconductor-industry",
@@ -8538,8 +8538,8 @@
     "categorySlug": "art"
   },
   {
-    "title": "台湾科学園区：一帯の田んぼに賭けた命運、世界の生命線となり、同時に急所ともなる",
-    "description": "1979年、新竹金山面。IBMから台湾へ戻ったエンジニア、何宜慈（ホー・イーツ）は、田んぼの上にアジア初の科学園区を築いた。45年後、竹科・南科・中科の年間売上高はNT$5.8兆を超え、世界最先端のチップが量産されている。しかし、この島最強の護身符は、最も脆弱な急所でもある。",
+    "title": "台湾科学園区：一片の田んぼに懸けた賭け、世界の命脈となり、同時に急所ともなる",
+    "description": "1979年、新竹金山面。IBMから台湾へ戻ったエンジニア何宜慈（ホー・イーツ）は、田んぼの上にアジア初の科学園区を築いた。45年後、竹科・南科・中科の年間売上高はNT$5.8兆を超え、世界最先端のチップが量産されている。しかし、この島最強の護身符は、最も脆弱な急所でもある。",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/ja/technology/science-park-development",
@@ -9478,19 +9478,6 @@
     "path": "ja/Society/taiwan-animal-drug-controversy.md",
     "lang": "ja",
     "categorySlug": "society"
-  },
-  {
-    "title": "台湾におけるNVIDIA：世界で最も高価な企業は、一つのチップも自社で作っていません",
-    "description": "2025年5月のComputexで、黄仁勲（こう・じんくん／ジェンスン・フアン）は革ジャンを着て登壇し、背面スクリーンには台湾企業55社のロゴが一斉に点灯しました。米国企業が公衆の面前で、この島全体の産業を自らの身体として名指ししたのです。1996年に張忠謀（ちょう・ちゅうぼう／モリス・チャン）へ送ったあの手紙から、時価総額が5兆米ドルを突破し、台北市政府が44.34億元を支払って土地を確保するまで、NVIDIAはその身体全体を台湾に預けてきました。台湾はその結果、世界が切ることのできないスイッチを握っています。しかし粗利はわずか5%、水と電力は吸い上げられ、戦争リスクは島の上に置かれています。離れられないことは、台湾が決定権を持つことと同じではありません。",
-    "category": "Technology",
-    "tags": [],
-    "url": "https://taiwan.md/ja/technology/nvidia-in-taiwan",
-    "readingTime": 70,
-    "featured": true,
-    "date": "2026-06-22",
-    "path": "ja/Technology/nvidia-in-taiwan.md",
-    "lang": "ja",
-    "categorySlug": "technology"
   },
   {
     "title": "台湾におけるThreads：「ちょっと食べる」からエジプトの学生証まで、一本のタイムラインがいかにデジタル夜市へと成長したか",
@@ -20237,6 +20224,19 @@
     "categorySlug": "history"
   },
   {
+    "title": "刑法第100条： 「陰謀」の二文字が台湾を40年間縛り、「強暴・脅迫」の四文字が言論を解放した",
+    "description": "1935年に公布された刑法第100条は、内乱罪の予備・陰謀を規定し、1949年以降は「懲治叛乱条例」による唯一の死刑と結びついた。1991年の独台会事件を経て、1992年に「強暴または脅迫」による実行のみを対象とし、「陰謀」を削除する改正が行われた。これは台湾が思想罪や言論叛乱から脱し、平和的な主張の非犯罪化へと歩んだ歴史である。",
+    "category": "History",
+    "tags": [],
+    "url": "https://taiwan.md/ja/history/criminal-code-article-100",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-13",
+    "path": "ja/History/criminal-code-article-100.md",
+    "lang": "ja",
+    "categorySlug": "history"
+  },
+  {
     "title": "合作社：消失在校門口的民主實驗與肉包香",
     "description": "1989 年台大學生會長羅文嘉發起包圍福利社行動，要求改制為師生共同持股的合作社；隔年教育部頒布政策，全台校園「員生消費合作社」高峰期超過 5,000 家。三十年後，建中、景美等名校合作社相繼熄燈，被外送平台、食品禁令與少子化夾擊退場。這篇追問：當 10 元入社股金消失時，台灣失去的不只是肉包香氣，還有一堂未完成的公民與勞動教育課。",
     "category": "Lifestyle",
@@ -23510,6 +23510,25 @@
     "categorySlug": "music"
   },
   {
+    "title": "那卡西（ナカシ）：客が歌い、伴奏者は個室で次の曲を待つ",
+    "description": "台北の賓王大飯店では、客が拍より早く歌い出しても、鍵盤奏者の李勝泉が応じる。日本語の「流し」に由来する那卡西は、1960年代から1980年代にかけて北投の温泉旅館で栄えた。1979年に北投で公娼制度が廃止され、カラオケが広まると、マイクは歌手から客の手へ。客に合わせて調や拍を変える技は今も残るが、実地で学べる場所は少ない。",
+    "category": "Music",
+    "tags": [
+      "那卡西",
+      "北投温泉",
+      "台湾語の歌",
+      "流し",
+      "カラオケ"
+    ],
+    "url": "https://taiwan.md/ja/music/nakashi",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-16",
+    "path": "ja/Music/nakashi.md",
+    "lang": "ja",
+    "categorySlug": "music"
+  },
+  {
     "title": "防空避難：一枚地図に示された、台湾がまだ答えを出していない問い",
     "description": "2025年春、内政部は台湾全土に8万2千以上の防空避難所があると発表。台北市の地下駐車場、地下鉄、ショッピングモールは、警報が鳴った際には別の都市の地図へと姿を変えます。問題は単なる収容能力だけでなく、高層マンションの住民、高齢者、子ども、移動困難な人々が3分以内に本当に通れて、入ることができ、留まることができる道を見つけられるかという点にあります。",
     "category": "Society",
@@ -24963,7 +24982,7 @@
   },
   {
     "title": "林央敏（りん・ようびん）：〈毋通嫌台灣〉の作者と、9000行に及ぶ台湾語の叙事詩",
-    "description": "1987年、32歳の林央敏は〈毋通嫌台灣〉を書き上げました。この詩は後に楽曲となり、民国105年の国慶祝典でも歌い継がれました。1991年には許景淳（きょ・けいじゅん）がこの曲で金曲奨の最優秀台湾語女性歌手賞を受賞し、作詞者の林央敏も最優秀方言歌曲作詞賞を受賞しましたが、彼は授賞式には出席しませんでした。彼が綴った台湾語叙事詩『胭脂淚（えんしるい）』は9000行、11万字に及び、台湾文学史上最長の詩です。1991年には林宗源（りん・そうげん）や黄勁連（こう・けいれん）らと共に「蕃薯詩社」を設立し、母語による創作を提唱した台湾初の団体となりました。",
+    "description": "1987年、32歳の林央敏は〈毋通嫌台灣〉を書き上げました。この詩は後に楽曲となり、民国105年の国慶祝典でも歌い継がれました。1991年には許景淳（きょ・けいじゅん）がこの曲で金曲奨の最優秀台湾語女性歌手賞を受賞し、作詞者の林央敏も最優秀方言歌曲作詞賞を受賞しましたが、彼は授賞式に出席しませんでした。彼が綴った台湾語叙事詩『胭脂淚（えんしるい）』は9000行、11万字に及び、台湾文学史上最長の詩です。1991年には林宗源（りん・そうげん）や黄勁連（こう・けいれん）らと共に「蕃薯詩社」を設立し、母語による創作を提唱した台湾初の団体を立ち上げました。",
     "category": "People",
     "tags": [
       "人物",
@@ -26084,8 +26103,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "邵友濂（しょう・ゆうれん／シャオ・ヨウリエン）：劉銘傳（りゅう・めいでん／リウ・ミンチュアン）の光環の後の守成者、そして台北省会の真の定着",
-    "description": "彼は歴史によって「新政を終結させた」罪人として烙印を押されたのか、それとも清代台湾で最も実務的な財政の門番だったのか？ 劉銘傳の大規模土木事業の後に就任し、極めて逼迫した財政の中で台北から新竹までの鉄道を完成させ、台湾省会を正式に台北に定着させ、後世に難解な議論を残した：守成とは果たして後退なのか、それとも現実により密着したもう一つの統治なのか。",
+    "title": "邵友濂（しょう・ゆうれん）：劉銘傳の光芒に隠れた守成者、そして台北省都の真の定着者",
+    "description": "彼は「新政を終わらせた」罪人なのか、それとも清代台湾における最も現実的な財政の番人だったのか。劉銘傳による大規模な建設事業の後、極度の財政難の中で邵友濂は台北から新竹に至る鉄道を完成させ、台湾の省都を正式に台北へと定着させた。彼は後世に「守成とは退歩なのか、それとも現実的な統治の別形態なのか」という難解な議論を残している。",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ja/people/shao-you-lian",
@@ -27397,7 +27416,7 @@
   },
   {
     "title": "施琅（しこう）：鄭氏の部将から清軍の主将へ、台湾の留保を独断では決められなかった男",
-    "description": "1683年の澎湖海戦において、施琅は清軍を率いて鄭氏水師を撃破しました。しかし、鄭成功の配下から清朝へと転じたこの将軍が残した真の論争は、戦場だけでなく「台湾を留める価値があるか」、そして「誰がその歴史を記述する権利を持つのか」という点にあります。",
+    "description": "1683年の澎湖海戦において、施琅は清軍を率いて鄭氏水師を撃破しました。しかし、鄭成功の配下から清朝へと転じたこの将軍が残した真の論争は、戦場だけでなく「台湾を留める価値があるか」、そして「誰がその歴史を記す権利を持つのか」という点にあります。",
     "category": "People",
     "tags": [
       "施琅",
@@ -28753,8 +28772,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "孫運璿（そん・うんせん）：暗闇の中に台湾の光を灯したエンジニア院長",
-    "description": "戦後の廃墟における5ヶ月間の復電奇跡から、半導体産業への先見的な投資まで。孫運璿はエンジニアとしての実務能力と清廉さをもって、台湾近代化の礎を築いた。",
+    "title": "孫運璿（そん・うんせん）：暗闇の中で台湾に光を灯したエンジニア院長",
+    "description": "戦後の廃墟から5ヶ月での復電奇跡、そして半導体産業への先見的な投資まで。孫運璿はエンジニアとしての実務能力と清廉さをもって、台湾近代化の礎を築きました。",
     "category": "People",
     "tags": [
       "孫運璿",
@@ -30005,6 +30024,19 @@
     "path": "ja/Society/ma-ying-jeou-meme.md",
     "lang": "ja",
     "categorySlug": "society"
+  },
+  {
+    "title": "馬祖国際芸術島：展示館を持たない美術館、列島全体を展示会場として活用",
+    "description": "作品は養鶏場や雑貨店、予約必須のレストラン、さらには南竿島へ向かう船の中にまで置かれています。連江県政府と中華文化総会が共同開催する「馬祖国際芸術島」は、10年間で5回開催され、4つの郷と5つの島々に点在しています。自前の展示館を建てることなく、かつての戦跡である坑道や軍の映画館、商店、そして船便までもが展示会場として借り出されており、開館時間は各店舗の営業時間に準じます。これは県知事が語る「島嶼博物館」の最も具体的な姿であり、それら借り出された空間の中では、すでに多くの物語が語り始められています。",
+    "category": "Art",
+    "tags": [],
+    "url": "https://taiwan.md/ja/art/matsu-biennial",
+    "readingTime": 17,
+    "featured": false,
+    "date": "2026-08-05",
+    "path": "ja/Art/matsu-biennial.md",
+    "lang": "ja",
+    "categorySlug": "art"
   },
   {
     "title": "馬祖國際藝術島：一座沒有展館的美術館，把整座列島借來當展場",
@@ -39007,8 +39039,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "劉銘傳（りゅう・めいでん）：台湾に最初の灯をともした、権力と論争の中で駆け抜けた近代化の先駆者",
-    "description": "塩商の息子から台湾初の巡撫へ。劉銘傳が台湾に滞在した6年間は、鉄道や郵便の推進のみならず、台北の街に大清帝国初の電灯を灯した時代でもあった。しかし、「基隆を退いて滬尾を援える」という戦略的決断や、急進的な理蕃政策・徴税政策は、歴史の中に深い議論と影を残している。",
+    "title": "劉銘傳（りゅう・めいぜん）：台湾に最初の灯をともした、権力と論争の中で駆け抜けた近代化の先駆者",
+    "description": "塩商の息子から台湾初の巡撫へ。劉銘傳が台湾に滞在した6年間は、鉄道や郵便の推進のみならず、台北の街に大清帝国で最初の電灯を灯した時代でもあった。しかし、「基隆を放棄し滬尾（現在の淡水）を援護する」という戦略的決断や、急進的な理蕃・徴税政策は、歴史の中で今なお深い議論と影を残している。",
     "category": "People",
     "tags": [
       "劉銘傳",
@@ -40331,8 +40363,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "鄭成功：日本生まれ、中国育ち、台湾で死んだ三十七年",
-    "description": "中日混血の海賊の息子が、十六年抗清、九ヶ月で台湾攻略、五ヶ月で建国、そして三十七歳で暴死——その名は四百年経った今も四つの政権に取り合われている",
+    "title": "鄭成功（てい・せいこう／コキングァ）",
+    "description": "日中混血の海賊の息子。清への抵抗に16年、台湾征服に9ヶ月、建国に5ヶ月を費やし、37歳で急逝――彼の名は今なお4つの政権によって争われている。",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ja/people/koxinga",
@@ -48072,6 +48104,19 @@
     "featured": false,
     "date": "2026-12-13",
     "path": "es/History/opening-the-mountains-pacifying-indigenous.md",
+    "lang": "es",
+    "categorySlug": "history"
+  },
+  {
+    "title": "Apertura de puertos y comercio: los tratados mencionaban dos, pero cuatro puertos llevaron el té, el azúcar y el alcanfor al mercado mundial",
+    "description": "El Tratado de Tianjín de 1858 solo fijaba Tainan y Tamsui; tras el Tratado de Pekín de 1860, Keelung y Takao se añadieron mediante negociación. Entre 1862 y 1865 cuatro puertos abrieron para cobrar aranceles. Casas comerciales extranjeras, inspectores de aduanas, compradores y comerciantes locales se repartieron de nuevo el trabajo en el puerto. Entre 1868 y 1895, el té, el azúcar y el alcanfor sumaron cerca del 94 % de las exportaciones, mientras el opio seguía siendo la gran importación. La apertura dio a los productos de Taiwán un precio mundial, pero empujó la presión hacia los alcanforales de la montaña y las tierras de los pueblos indígenas.",
+    "category": "History",
+    "tags": [],
+    "url": "https://taiwan.md/es/history/opening-ports-trade",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-13",
+    "path": "es/History/opening-ports-trade.md",
     "lang": "es",
     "categorySlug": "history"
   },
@@ -61906,7 +61951,7 @@
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/vi/technology/ai-hardware-supply-chain",
-    "readingTime": 57,
+    "readingTime": 59,
     "featured": false,
     "date": "2026-07-11",
     "path": "vi/Technology/ai-hardware-supply-chain.md",
@@ -67709,8 +67754,8 @@
     "categorySlug": "food"
   },
   {
-    "title": "Đảo Mã Tổ - Bảo tàng nghệ thuật quốc tế: Một bảo tàng không có tòa nhà triển lãm, mượn cả quần đảo làm không gian trưng bày",
-    "description": "Các tác phẩm được đặt trong chuồng gà, cửa hàng tạp hóa, một nhà hàng phải đặt chỗ trước mới vào được, và một tác phẩm trên tàu chạy tới Nam Tuyền. Liên Giang huyện chính phủ và Tổng hội Văn hóa Trung Hoa hợp tác tổ chức Bảo tàng Nghệ thuật Quốc tế Đảo Mã Tổ, mười năm năm lần triển lãm phân tán trên năm bốn huyện. Không tự xây dựng tòa nhà triển lãm, những đường hầm đã từng là chiến trường, rạp chiếu phim quân đội, cửa hàng và tuyến tàu đều được mượn làm không gian triển lãm, thời gian mở cửa theo lịch của cửa hàng. Đây là hình ảnh cụ thể nhất của \"bảo tàng đảo\" mà trưởng huyện nói đến, và những không gian được mượn đó đã có người nói chuyện từ trước.",
+    "title": "Đảo Nghệ thuật Quốc tế Mã Tổ: Một bảo tàng không có nhà triển lãm, mượn cả quần đảo làm không gian trưng bày",
+    "description": "Các tác phẩm được đặt tại những trang trại nuôi gà, cửa hàng tạp hóa, một nhà hàng phải đặt trước mới có thể vào được, và thậm chí có một tác phẩm nằm trên chuyến tàu hướng về Nam Cán. Dự án Đảo Nghệ thuật Quốc tế Mã Tổ do chính quyền huyện Liên Giang phối hợp cùng Tổng hội Văn hóa Trung Hoa tổ chức, trải qua 10 năm với 5 kỳ triển lãm rải rác khắp bốn hương năm đảo. Thay vì xây dựng một nhà triển lãm riêng biệt, dự án đã mượn các hầm hào từng trải qua chiến tranh, rạp chiếu phim trong quân đội, cùng các cửa hàng và chuyến tàu để làm không gian trưng bày, với thời gian mở cửa linh hoạt theo lịch trình của các hộ kinh doanh. Đây chính là hình thái cụ thể nhất của khái niệm \"bảo tàng đảo\" mà vị Huyện trưởng đã đề cập, và trong những không gian mượn tạm ấy, từ lâu đã có những tiếng nói đang vang lên.",
     "category": "Art",
     "tags": [],
     "url": "https://taiwan.md/vi/art/matsu-biennial",
@@ -68428,58 +68473,6 @@
   },
   {
     "title": "Dcard",
-    "description": "في عام 2011، قام لين يو-تشين، وهو طالب في السنة الثانية بقسم نظم المعلومات بجامعة تايوان، بإنشاء Dcard في سكنه الطلابي، حيث جذب طلاب الجامعات من خلال التحقق عبر البريد الإلكتروني الجامعي وآلية سحب البطاقات في منتصف الليل. تأسست الشركة في عام 2015، واختيرت في عام 2020 ضمن قائمة فوربس \"30 تحت سن 30\" في آسيا. وفي عام 2021، فُتح باب التسجيل لغير طلاب الجامعات، وبحلول عام 2024، تجاوز عدد الأعضاء عشرة ملايين، وتخطى عدد الزوار الشهريين الفريدين 22 مليوناً، لتصبح أكبر منصة تواصل اجتماعي محلية من حيث حركة المرور في تايوان. وفي عام 2025، أنهت خدماتها في اليابان وماليزيا، وبدأت في نفس العام التحول إلى ما وصفه لين يو-تشين بشركة وكلاء الذكاء الاصطناعي (AI Agents)، بينما تواجه في الوقت نفسه تساؤلات حول انخفاض حركة المرور.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/ar/culture/dcard-taiwan-social-platform",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-04-05",
-    "path": "ar/Culture/dcard-taiwan-social-platform.md",
-    "lang": "ar",
-    "categorySlug": "culture"
-  },
-  {
-    "title": "Dcard",
-    "description": "En 2011, Lin Yu-chin, un estudiante de segundo año del Departamento de Gestión de la Información de la Universidad Nacional de Taiwán, creó Dcard en su dormitorio. La plataforma atrajo a estudiantes universitarios mediante la verificación con correos electrónicos institucionales y un mecanismo de sorteo de tarjetas a medianoche. Tras fundar la empresa en 2015, fue incluida en la lista Forbes 30 Under 30 Asia en 2020. En 2021 permitió el registro de personas ajenas a la universidad y, para 2024, superó los diez millones de miembros con más de 22 millones de visitantes únicos mensuales, convirtiéndose en la red social nativa con mayor tráfico en Taiwán. En 2025 finalizó sus servicios en Japón y Malasia, iniciando ese mismo año una transformación hacia lo que Lin Yu-chin denomina una empresa de agentes de IA, mientras enfrenta cuestionamientos sobre la disminución de su tráfico.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/es/culture/dcard-taiwan-social-platform",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-04-05",
-    "path": "es/Culture/dcard-taiwan-social-platform.md",
-    "lang": "es",
-    "categorySlug": "culture"
-  },
-  {
-    "title": "Dcard",
-    "description": "En 2011, Lin Yu-chin, alors étudiant en deuxième année au département d'informatique de l'Université nationale de Taiwan, a créé Dcard dans sa chambre d'étudiant. La plateforme a attiré les étudiants universitaires grâce à une vérification par adresse e-mail académique et un mécanisme de tirage au sort à minuit. Après la création de l'entreprise en 2015, elle a été sélectionnée dans la liste Forbes « 30 Under 30 » Asie en 2020. En 2021, l'inscription a été ouverte aux non-étudiants. En 2024, le nombre de membres a dépassé les dix millions avec plus de 22 millions de visiteurs uniques mensuels, devenant ainsi le réseau social local le plus important de Taïwan en termes de trafic. En 2025, l'entreprise a mis fin à ses services au Japon et en Malaisie et a entamé sa transformation en une entreprise d'agents IA, selon Lin Yu-chin, tout en faisant face à des interrogations concernant la baisse de son trafic.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/fr/culture/dcard-taiwan-social-platform",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-04-05",
-    "path": "fr/Culture/dcard-taiwan-social-platform.md",
-    "lang": "fr",
-    "categorySlug": "culture"
-  },
-  {
-    "title": "Dcard",
-    "description": "2011 में, ताइपे नेशनल यूनिवर्सिटी के सूचना प्रबंधन विभाग के दूसरे वर्ष के छात्र लिन यू-चिन ने हॉस्टल में Dcard लिखा था, जिसने स्कूल ईमेल सत्यापन और आधी रात को कार्ड निकालने की प्रणाली के माध्यम से विश्वविद्यालय के छात्रों को आकर्षित किया। 2015 में कंपनी की स्थापना हुई, 2020 में इसे फोर्ब्स एशिया 30 अंडर 30 में शामिल किया गया, 2021 में गैर-विश्वविद्यालय छात्रों के लिए पंजीकरण खोल दिया गया, और 2024 में इसके सदस्यों की संख्या एक करोड़ को पार कर गई तथा मासिक अद्वितीय आगंतुक 2.2 करोड़ से अधिक हो गए, जिससे यह ताइवान का सबसे बड़ा स्थानीय मूल सोशल मीडिया प्लेटफॉर्म बन गया। 2025 में इसने जापान और मलेशिया में अपनी सेवाएँ समाप्त कर दीं, और उसी वर्ष लिन यू-चिन द्वारा वर्णित एक AI एजेंट कंपनी के रूप में परिवर्तन करना शुरू किया, जबकि साथ ही इसे ट्रैफ़िक में गिरावट के संदेहों का सामना भी करना पड़ रहा है।",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/hi/culture/dcard-taiwan-social-platform",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-04-05",
-    "path": "hi/Culture/dcard-taiwan-social-platform.md",
-    "lang": "hi",
-    "categorySlug": "culture"
-  },
-  {
-    "title": "Dcard",
     "description": "대만 남부 출신의 한 대학생이 기숙사에서 친구를 사귀려고 만든 웹사이트가, 대만 청년층 최대의 소셜 플랫폼이 되었다. 그리고 성장을 거듭하는 한편, \"Dcard는 사라지는 걸까?\"라는 질문과 끊임없이 씨름하고 있다.",
     "category": "Culture",
     "tags": [
@@ -68500,29 +68493,16 @@
     "categorySlug": "culture"
   },
   {
-    "title": "Dcard",
-    "description": "Em 2011, Lin Yu-chin, um estudante do segundo ano de Gestão de Informação da Universidade Nacional Taiwan, criou o Dcard em seu dormitório. A plataforma atraiu universitários através da verificação por e-mail acadêmico e de um mecanismo de sorteio à meia-noite. A empresa foi fundada em 2015 e, em 2020, foi incluída na lista Forbes 30 Under 30 Ásia. Em 2021, permitiu o registro de pessoas que não eram universitárias. Em 2024, o número de membros ultrapassou dez milhões e os visitantes mensais únicos excederam 22 milhões, tornando-se a maior rede social nativa de Taiwan em termos de tráfego. Em 2025, encerrou os serviços no Japão e na Malásia e iniciou sua transformação para o que Lin Yu-chin chama de uma empresa de agentes de IA, ao mesmo tempo em que enfrenta questionamentos sobre a queda no tráfego.",
+    "title": "Dcard : d'un forum de tirage au sort dans les dortoirs de l'Université nationale de Taiwan à une communauté anonyme de dix millions de membres",
+    "description": "En 2011, Lin Yu-chin, alors étudiant en deuxième année au département d'informatique de l'Université nationale de Taiwan, a créé Dcard depuis son dortoir, attirant les étudiants grâce à la vérification par e-mail universitaire et un mécanisme de tirage au sort à minuit. L'entreprise a été fondée en 2015, Lin a été sélectionné dans la liste Forbes Asia 30 Under 30 en 2020, l'inscription aux non-étudiants a été ouverte en 2021, et en 2024, le nombre de membres a dépassé les dix millions avec plus de 22 millions de visiteurs uniques mensuels, devenant ainsi la plateforme sociale locale la plus importante de Taïwan en termes de trafic. En 2025, l'entreprise a mis fin à ses services au Japon et en Malaisie et a commencé la même année sa transition vers ce que Lin Yu-chin appelle une entreprise d'agents IA, tout en faisant face à des interrogations sur la baisse de son trafic.",
     "category": "Culture",
     "tags": [],
-    "url": "https://taiwan.md/pt/culture/dcard-taiwan-social-platform",
+    "url": "https://taiwan.md/fr/culture/dcard-taiwan-social-platform",
     "readingTime": 8,
     "featured": false,
     "date": "2026-04-05",
-    "path": "pt/Culture/dcard-taiwan-social-platform.md",
-    "lang": "pt",
-    "categorySlug": "culture"
-  },
-  {
-    "title": "Dcard",
-    "description": "Năm 2011, Lâm Dụ Khâm (Lin Yu-chin), sinh viên năm hai khoa Quản lý Thông tin tại Đại học Quốc gia Đài Loan, đã viết nên Dcard trong ký túc xá. Nền tảng này thu hút sinh viên đại học thông qua cơ chế xác thực bằng email trường học và rút thẻ vào nửa đêm. Công ty được thành lập vào năm 2015, năm 2020 lọt vào danh sách Forbes Asia 30 Under 30. Năm 2021, Dcard mở rộng cho phép người không phải sinh viên đăng ký. Đến năm 2024, số lượng thành viên đã vượt mốc 10 triệu, lượng khách truy cập hàng tháng không trùng lặp vượt quá 22 triệu, trở thành mạng xã hội bản địa có lưu lượng truy cập lớn nhất Đài Loan. Năm 2025, nền tảng này kết thúc dịch vụ tại Nhật Bản và Malaysia, đồng thời bắt đầu chuyển đổi sang mô hình công ty đại lý AI như cách gọi của Lâm Dụ Khâm, trong khi phải đối mặt với những nghi vấn về sự sụt giảm lưu lượng truy cập.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/vi/culture/dcard-taiwan-social-platform",
-    "readingTime": 8,
-    "featured": false,
-    "date": "2026-04-05",
-    "path": "vi/Culture/dcard-taiwan-social-platform.md",
-    "lang": "vi",
+    "path": "fr/Culture/dcard-taiwan-social-platform.md",
+    "lang": "fr",
     "categorySlug": "culture"
   },
   {
@@ -68539,6 +68519,32 @@
     "categorySlug": "culture"
   },
   {
+    "title": "Dcard: De um fórum de sorteio em dormitórios da NTU a uma comunidade anônima com milhões de membros",
+    "description": "Em 2011, Lin Yu-chin, então estudante do segundo ano de Gestão de Informação na Universidade Nacional Taiwan (NTU), criou o Dcard em seu dormitório, atraindo universitários por meio da verificação de e-mails acadêmicos e um mecanismo de sorteio à meia-noite. A empresa foi fundada em 2015 e, em 2020, foi incluída na lista Forbes 30 Under 30 Ásia. Em 2021, abriu o registro para não universitários; em 2024, ultrapassou os dez milhões de membros e registrou mais de 22 milhões de visitantes mensais únicos, tornando-se a maior rede social nativa de Taiwan em termos de tráfego. Em 2025, encerrou seus serviços no Japão e na Malásia e iniciou sua transição para o que Lin Yu-chin chama de uma empresa de agentes de IA, ao mesmo tempo em que enfrenta questionamentos sobre a queda de seu tráfego.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/pt/culture/dcard-taiwan-social-platform",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-04-05",
+    "path": "pt/Culture/dcard-taiwan-social-platform.md",
+    "lang": "pt",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Dcard: De un foro de sorteos en los dormitorios de la NTU a una comunidad anónima con millones de miembros",
+    "description": "En 2011, Lin Yu-chin, un estudiante de segundo año del Departamento de Gestión de la Información de la Universidad Nacional de Taiwán (NTU), creó Dcard en su dormitorio, atrayendo a estudiantes universitarios mediante la verificación por correo electrónico institucional y un mecanismo de sorteos a medianoche. Tras fundar la empresa en 2015, fue incluido en la lista Forbes Asia 30 Under 30 en 2020. En 2021 permitió el registro de personas ajenas a la universidad y, para 2024, superó los diez millones de miembros con más de 22 millones de visitantes únicos mensuales, convirtiéndose en la comunidad nativa local con mayor tráfico en Taiwán. En 2025 finalizó sus servicios en Japón y Malasia, comenzando ese mismo año su transformación hacia lo que Lin Yu-chin denomina una empresa de agentes de IA, mientras enfrenta cuestionamientos sobre la disminución de su tráfico.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/es/culture/dcard-taiwan-social-platform",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-04-05",
+    "path": "es/Culture/dcard-taiwan-social-platform.md",
+    "lang": "es",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Dcard: From NTU Dormitory Gacha Forum to an Anonymous Community with Ten Million Members",
     "description": "In 2011, Lin Yu-chin, a sophomore in the Department of Information Management at NTU, created Dcard in his dormitory, attracting university students with school email verification and a midnight gacha mechanism. In 2015, the company was founded; in 2020, it was selected for Forbes Asia's 30 Under 30; in 2021, registration was opened to non-university students; in 2024, membership surpassed ten million, with monthly unique visitors exceeding 22 million, making it Taiwan's largest homegrown community by traffic. In 2025, it ended services in Japan and Malaysia, and the same year began transforming into what Lin Yu-chin calls an AI agent company, while facing skepticism over declining traffic.",
     "category": "Culture",
@@ -68549,6 +68555,19 @@
     "date": "2026-04-05",
     "path": "en/Culture/dcard-taiwan-social-platform.md",
     "lang": "en",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Dcard: Từ diễn đàn bốc thăm thẻ tại ký túc xá Đại học Quốc gia Đài Loan đến cộng đồng ẩn danh với hàng chục triệu thành viên",
+    "description": "Năm 2011, Lâm Dụ Khâm (Lin Yu-chin), sinh viên năm hai khoa Quản lý Thông tin tại Đại học Quốc gia Đài Loan, đã viết nên Dcard ngay tại ký túc xá, thu hút sinh viên đại học thông qua cơ chế xác thực bằng email trường học và bốc thăm thẻ vào nửa đêm. Công ty được thành lập vào năm 2015, năm 2020 lọt vào danh sách Forbes Asia 30 Under 30, năm 2021 mở rộng cho phép người không phải sinh viên đăng ký. Đến năm 2024, số lượng thành viên đã vượt mốc 10 triệu, lượng khách truy cập hàng tháng không trùng lặp vượt quá 22 triệu, trở thành cộng đồng bản địa có lưu lượng truy cập lớn nhất Đài Loan. Năm 2025, nền tảng này chấm dứt dịch vụ tại Nhật Bản và Malaysia, đồng thời bắt đầu chuyển mình thành một công ty đại lý AI như cách gọi của Lâm Dụ Khâm, trong bối cảnh đối mặt với những nghi vấn về sự sụt giảm lưu lượng truy cập.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/vi/culture/dcard-taiwan-social-platform",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-04-05",
+    "path": "vi/Culture/dcard-taiwan-social-platform.md",
+    "lang": "vi",
     "categorySlug": "culture"
   },
   {
@@ -68575,6 +68594,32 @@
     "date": "2026-04-05",
     "path": "ru/Culture/dcard-taiwan-social-platform.md",
     "lang": "ru",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Dcard: من منتدى لسحب البطاقات في سكن جامعة تايوان إلى مجتمع مجهول الهوية يضم عشرات الملايين من الأعضاء",
+    "description": "في عام 2011، أنشأ لين يو-تشين، وهو طالب في السنة الثانية بقسم نظم المعلومات بجامعة تايوان، منصة Dcard في سكنه الجامعي، حيث جذبت طلاب الجامعات عبر آلية التحقق من البريد الإلكتروني الجامعي ونظام سحب البطاقات في منتصف الليل. تأسست الشركة في عام 2015، واختير لين في قائمة فوربس \"30 تحت سن 30\" لآسيا عام 2020. وفي عام 2021، فُتح باب التسجيل لغير طلاب الجامعات، وبحلول عام 2024، تجاوز عدد الأعضاء عشرة ملايين مع وصول عدد الزوار الشهريين الفريدين إلى أكثر من 22 مليوناً، لتصبح أكبر منصة اجتماعية محلية من حيث حركة المرور في تايوان. وفي عام 2025، أنهت المنصة خدماتها في اليابان وماليزيا، وبدأت في نفس العام التحول إلى ما وصفه لين يو-تشين بشركة وكلاء ذكاء اصطناعي (AI Agents)، بينما تواجه في الوقت ذاته تساؤلات حول انخفاض حركة المرور.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ar/culture/dcard-taiwan-social-platform",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-04-05",
+    "path": "ar/Culture/dcard-taiwan-social-platform.md",
+    "lang": "ar",
+    "categorySlug": "culture"
+  },
+  {
+    "title": "Dcard: ताइपे नेशनल यूनिवर्सिटी के छात्रावास के कार्ड-ड्रॉइंग फोरम से लेकर करोड़ों सदस्यों वाले गुमनाम सोशल नेटवर्क तक",
+    "description": "2011 में, ताइपे नेशनल यूनिवर्सिटी के सूचना प्रबंधन विभाग के दूसरे वर्ष के छात्र लिन यू-चिन ने छात्रावास में Dcard लिखा था, जिसने स्कूल ईमेल सत्यापन और आधी रात को कार्ड-ड्रॉइंग तंत्र के माध्यम से विश्वविद्यालय के छात्रों को आकर्षित किया। 2015 में कंपनी की स्थापना हुई, 2020 में फोर्ब्स एशिया 30 अंडर 30 में शामिल हुए, 2021 में गैर-विश्वविद्यालय छात्रों के लिए पंजीकरण खोला गया, और 2024 में सदस्यों की संख्या एक करोड़ को पार कर गई तथा मासिक अद्वितीय आगंतुक 2.2 करोड़ से अधिक हो गए, जिससे यह ताइवान का सबसे बड़ा स्थानीय मूल सोशल नेटवर्क बन गया। 2025 में जापान और मलेशिया में सेवा समाप्त करने के बाद, उसी वर्ष लिन यू-चिन द्वारा वर्णित AI एजेंट कंपनी के रूप में परिवर्तन शुरू किया, जबकि साथ ही ट्रैफ़िक में गिरावट के संदेहों का सामना भी कर रहा है।",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/hi/culture/dcard-taiwan-social-platform",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-04-05",
+    "path": "hi/Culture/dcard-taiwan-social-platform.md",
+    "lang": "hi",
     "categorySlug": "culture"
   },
   {
@@ -74310,6 +74355,19 @@
     "path": "ja/Culture/yoyotv.md",
     "lang": "ja",
     "categorySlug": "culture"
+  },
+  {
+    "title": "Ếch cây Chư La: Loài chỉ có tại vùng Vân-Gia-Nam, nhưng nhà lại nằm trên bản đồ của các chủ đầu tư",
+    "description": "Năm 2007, dự án xây dựng khu dân cư tại nhà máy đường cũ Tam Khán Điếm (Tainan) đã làm dấy lên lo ngại về môi trường. Nhà nghiên cứu Ngô Nhân Băng (Wu Jen-pang) đã phát hiện loài ếch cây Chư La (Zhangixalus arvalis) tại đây. Loài này chỉ sinh sống tại các rừng trúc và vườn cây ăn trái thuộc vùng đồng bằng Vân Lâm, Gia Nghĩa và Đài Nam; sự tồn vong của chúng phụ thuộc vào việc nông dân có duy trì rừng trúc hay không.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/vi/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "vi/Nature/farmland-green-treefrog.md",
+    "lang": "vi",
+    "categorySlug": "nature"
   },
   {
     "title": "Economia Circular e Reutilização de Recursos em Taiwan",
@@ -80137,6 +80195,19 @@
     "categorySlug": "economy"
   },
   {
+    "title": "Farmland Green Treefrog: An Endangered Frog in Taiwan’s Bamboo Groves",
+    "description": "A stalled housing development in Tainan harbors the endangered farmland green treefrog. Found only in lowland Yunlin, Chiayi and Tainan, it breeds in bamboo groves and orchards. Growers and conservationists have tried farm contracts and a habitat label to keep those breeding sites intact.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/en/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "en/Nature/farmland-green-treefrog.md",
+    "lang": "en",
+    "categorySlug": "nature"
+  },
+  {
     "title": "Faroles de cielo: señal de paz en 1820, 326 kilogramos de basura forestal en 2019, el mismo pueblo de Pingxi cargando dos identidades",
     "description": "En la década de 1820, la familia Hu lanzó el primer farol de cielo en Shifenliao como señal de paz y seguridad. Doscientos años después, en el Festival de los Faroles de 2019, voluntarios estadounidenses recogieron 326 kilogramos de restos de faroles en las vías del tren de Pingxi en apenas dos horas. Unos ganan, otros pierden, otros limpian: el presidente de la Asociación de Faroles de Cielo se apellida Hu, y la víctima cuya casa se quemó también se apellida Hu. La vendedora de 88 años del casco antiguo, mamá Tsai, y Chen Chien-chih de la Alianza para la Protección del Río Keelung beben del mismo río. En 2025 se aprobó en tercera lectura la ordenanza autónoma. La gente de Pingxi está probando el cuarto camino: la transformación del festival.",
     "category": "Culture",
@@ -84257,7 +84328,7 @@
   },
   {
     "title": "Gua Ji: From \"Running for Village Chief\" to the Lights Going Out on \"Don''t Watch at Work\"—What Did This Political Experiment Leave Behind?",
-    "description": "Gua Ji turned a planned reality show about running for village chief into a \"democratic unboxing\" that moved from the internet to the city council. His story is not just about influencers entering politics, but how personal charisma becomes public communication and how a content team can be exhausted by the tension between traffic, political stances, and organizational costs.",
+    "description": "Gua Ji turned a reality show concept about running for village chief into a \"democratic unboxing\" that moved from the internet to the city council. His story is not just about influencer politics, but how personal charisma becomes public communication and how a content team can be exhausted by traffic, political stances, and organizational costs.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/froggy-chiu",
@@ -84269,21 +84340,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Gua Ji: من مشروع \"انتخاب رئيس الحي\" إلى إغلاق \"Don''t Watch at Work\"، ماذا تركت التجربة السياسية خلفها؟",
-    "description": "حول Gua Ji مشروعه الذي كان يهدف لتصوير برنامج واقع عن انتخابات رؤساء الأحياء إلى تجربة ديمقراطية نقلت الجمهور من الإنترنت إلى البرلمان. قصته لا تتعلق فقط بمشاركة المؤثرين في السياسة، بل بكيفية تحول الكاريزما الشخصية إلى تواصل عام، وكيف يمكن لفريق محتوى أن يستنزف بين حركة المرور (Traffic)، والمواقف السياسية، والتكاليف التنظيمية.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/ar/people/froggy-chiu",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-08-17",
-    "path": "ar/People/froggy-chiu.md",
-    "lang": "ar",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Guaji: Dari Proyek \"Pilih Ketua Lingkungan\" hingga Berakhirnya \"Jangan Lihat Saat Bekerja\", Apa yang Ditinggalkan oleh Eksperimen Politik Ini?",
-    "description": "Guaji mengubah proyek pemilihan ketua lingkungan yang awalnya direncanakan sebagai reality show menjadi sebuah \"unboxing demokrasi\" dari internet ke parlemen. Kisahnya bukan hanya tentang keterlibatan YouTuber dalam politik, tetapi juga tentang bagaimana pesona pribadi berubah menjadi komunikasi publik, dan bagaimana sebuah tim konten bisa terkuras di antara trafik, pernyataan politik, dan biaya organisasi.",
+    "title": "Guaji: Dari Proyek \"Pemilihan Ketua Lingkungan\" hingga Berakhirnya \"Jangan Menonton Saat Bekerja\", Apa yang Ditinggalkan oleh Eksperimen Politik Ini?",
+    "description": "Guaji mengubah proyek pemilihan ketua lingkungan yang awalnya direncanakan sebagai reality show menjadi sebuah \"unboxing demokrasi\" dari internet ke parlemen. Kisahnya bukan sekadar tentang keterlibatan YouTuber dalam politik, melainkan tentang bagaimana pesona pribadi berubah menjadi komunikasi publik, dan bagaimana sebuah tim konten bisa terkuras di antara trafik, pernyataan politik, dan biaya organisasi.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/froggy-chiu",
@@ -84308,8 +84366,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Guaji: Từ dự án \"Ứng cử Trưởng thôn\" đến việc ngừng hoạt động của \"Đi làm đừng xem\", cuộc thử nghiệm chính trị đã để lại gì?",
-    "description": "Guaji đã biến dự án \"Ứng cử Trưởng thôn\" vốn định quay thành show thực tế thành một cuộc \"đập hộp dân chủ\" từ internet tiến vào nghị viện. Câu chuyện của anh không chỉ về việc người nổi tiếng tham chính, mà còn về cách sức hút cá nhân trở thành truyền thông công cộng và cách một đội ngũ nội dung kiệt quệ giữa lưu lượng truy cập, lập trường chính trị và chi phí tổ chức.",
+    "title": "Guaji: Từ kế hoạch \"tuyển tổ trưởng họ\" đến việc ngừng hoạt động của \"Đi làm đừng xem\", cuộc thử nghiệm chính trị đã để lại gì?",
+    "description": "Guaji đã biến dự án tuyển tổ trưởng vốn định quay thành show thực tế thành một cuộc \"đập hộp dân chủ\" từ mạng xã hội tiến vào nghị viện. Câu chuyện của anh không chỉ về việc YouTuber tham chính, mà còn về cách sức hút cá nhân trở thành truyền thông công cộng và cách một đội ngũ nội dung kiệt quệ giữa lưu lượng truy cập, lập trường chính trị và chi phí tổ chức.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/froggy-chiu",
@@ -84322,7 +84380,7 @@
   },
   {
     "title": "Guajie: Del proyecto «Elegir a un jefe de barrio» al cierre de «No mires en el trabajo», ¿qué dejó el experimento político?",
-    "description": "Guajie transformó una idea de reality show en un ejercicio democrático que pasó de internet al consejo municipal. Su historia trata sobre la transición del carisma digital a la comunicación pública y los costes de la política.",
+    "description": "Guajie transformó una idea de reality show en una incursión democrática desde internet hasta el consejo municipal. Su historia trata sobre la transición del carisma digital a la comunicación pública y los costes de organizar contenido entre tráfico, política y finanzas.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/es/people/froggy-chiu",
@@ -85701,7 +85759,7 @@
   },
   {
     "title": "Hệ thống Khu danh lam thắng cảnh quốc gia Đài Loan",
-    "description": "Lấy phát triển du lịch làm trục chính, hệ thống khu danh lam thắng cảnh quốc gia bắt đầu từ Đông Bắc Giác vào năm 1984. Hiện nay, 13 khu danh lam thắng cảnh bao gồm cả vùng biển và đất liền có diện tích khoảng 700.000 ha, trong đó 11 khu được thành lập tập trung trong giai đoạn từ năm 1995 đến 2005. Khác với các vườn quốc gia lấy bảo tồn sinh thái làm trọng tâm, các khu danh lam thắng cảnh này do Cục Du lịch thuộc Bộ Giao thông vận tải quản lý, với nhiệm vụ hàng đầu là du lịch: Alishan đã thu hút 5,47 triệu lượt khách và tạo ra doanh thu du lịch khoảng NT$11,8 tỷ vào năm 2023; trong khi đó tại Qingjing, chỉ có 34 trên tổng số 134 homestay là hợp pháp, dẫn đến tình trạng nước thải xả trực tiếp ra sông Zhuoshui. Việc cân bằng giữa lợi nhuận và bảo tồn là thách thức quản lý lớn nhất của ngành du lịch Đài Loan trong suốt 40 năm qua.",
+    "description": "Hệ thống khu danh lam thắng cảnh lấy phát triển du lịch làm trọng tâm, bắt đầu từ Đông Bắc Giác năm 1984, hiện có 13 khu vực với diện tích khoảng 700.000 ha.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/vi/geography/national-scenic-area-system",
@@ -91487,8 +91545,8 @@
     "categorySlug": "geography"
   },
   {
-    "title": "Île artistique internationale de Mazu : un musée sans galerie qui emprunte l'île entière comme exposition",
-    "description": "Les œuvres sont exposées dans des poulaillers, des épiceries, un restaurant où il faut réserver à l'avance, et même sur un bateau en route vers Nan'ao. L'Île artistique internationale de Mazu, organisée par le gouvernement du comté de Lienchiang et la Société culturelle chinoise, est dispersée dans quatre villages et cinq îles depuis dix ans. Sans construire son propre musée, elle utilise des galeries de guerre, des cinémas militaires, des boutiques et des lignes maritimes comme lieux d'exposition, avec des horaires dictés par les commerces locaux. C'est la forme concrète du « musée insulaire » mentionnée par le chef du comté, et ces espaces empruntés parlent déjà.",
+    "title": "Île d'art internationale de Matsu : un musée sans pavillons, utilisant l'archipel tout entier comme espace d'exposition",
+    "description": "Les œuvres sont installées dans des élevages de poulets, des épiceries, des restaurants nécessitant une réservation préalable, et même sur un ferry en direction de Nangan. Co-organisé par le gouvernement du comté de Lienchiang et l'Association culturelle de Chine, l'événement Matsu International Art Island s'est déployé sur cinq éditions à travers quatre paroisses et cinq îles en dix ans. Sans avoir construit de pavillon dédié, il utilise des tunnels de guerre, des cinémas militaires, des commerces et des liaisons maritimes comme lieux d'exposition, dont les horaires suivent ceux des établissements locaux. C'est la forme la plus concrète du « musée insulaire » évoqué par le magistrat, et dans ces espaces empruntés, des voix s'élèvent déjà.",
     "category": "Art",
     "tags": [],
     "url": "https://taiwan.md/fr/art/matsu-biennial",
@@ -92162,7 +92220,7 @@
   },
   {
     "title": "Industri Semikonduktor: Revolusi Material 50 Tahun dari Transfer Teknologi RCA hingga Gallium Nitrida dan Pengemasan Kuantum",
-    "description": "Pada tahun 1973, ITRI menghabiskan NT$4,5 juta untuk membeli teknologi sirkuit terpadu dari RCA Amerika Serikat dan mengirim 19 insinyur ke AS untuk pelatihan; biaya pendidikan ini menjadi batu penjuru pertama bagi kerajaan semikonduktor Taiwan. Pada tahun 1987, Morris Chang mendirikan TSMC, mempelopori model manufaktur murni (pure-play foundry) yang belum pernah ada sebelumnya. Empat puluh tahun kemudian, proses 2nm memimpin dunia dengan produksi massal di Kaohsiung; Gallium Nitrida memperkecil kepala pengisi daya cepat Anda, pengemasan CoWoS menopang chip AI NVIDIA, dan medan tempur berikutnya telah meluas ke chip kuantum serta ilmu material, namun Taiwan belum mengamankan posisi manufaktur dalam era kuantum.",
+    "description": "Pada tahun 1973, ITRI menghabiskan 4,5 juta dolar AS untuk membeli teknologi sirkuit terpadu dari RCA Amerika Serikat dan mengirim 19 insinyur ke Amerika Serikat untuk pelatihan; biaya pendidikan ini menjadi batu penjuru pertama bagi kerajaan semikonduktor Taiwan. Pada tahun 1987, Morris Chang mendirikan TSMC, mempelopori model manufaktur murni yang belum pernah ada sebelumnya. Empat puluh tahun kemudian, proses 2 nanometer memimpin dunia dengan produksi massal di Kaohsiung, Gallium Nitrida memperkecil kepala pengisi daya cepat Anda, pengemasan CoWoS menopang chip AI NVIDIA, dan medan perang berikutnya telah meluas ke chip kuantum serta ilmu material, namun Taiwan belum mengamankan posisi manufaktur untuk era kuantum.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/id/technology/taiwan-semiconductor-industry",
@@ -92327,8 +92385,8 @@
     "categorySlug": "economy"
   },
   {
-    "title": "Industria de semiconductores: de la transferencia tecnológica de RCA al nitruro de galio y el encapsulado cuántico, 50 años de revolución de materiales",
-    "description": "En 1973, el ITRI gastó 4,5 millones de dólares estadounidenses para comprar tecnología de circuitos integrados a la estadounidense RCA, envió a 19 ingenieros a EE. UU. para recibir formación; esa matrícula se convirtió en la primera piedra del reino de semiconductores de Taiwán. En 1987, Morris Chang fundó TSMC, inauguró el inédito modelo de fundición pura; cuarenta años después, la producción en masa de 2 nm en Kaohsiung lidera a nivel mundial, el nitruro de galio reduce el tamaño de tu cargador rápido, el encapsulado CoWoS respalda los chips de IA de NVIDIA, el próximo campo de batalla ya se extiende a los chips cuánticos y la ciencia de materiales, pero Taiwán aún no ha asegurado su posición como fundición en la era cuántica.",
+    "title": "Industria de semiconductores: 50 años de revolución de materiales, desde la transferencia tecnológica de RCA hasta el nitruro de galio y el encapsulado cuántico",
+    "description": "En 1973, el ITRI invirtió 4.5 millones de dólares para adquirir tecnología de circuitos integrados de la estadounidense RCA y envió a 19 ingenieros a Estados Unidos para su formación; esta inversión se convirtió en la primera piedra del reino de los semiconductores en Taiwán. En 1987, Morris Chang fundó TSMC, creando un modelo de fabricación pura sin precedentes. Cuarenta años después, el proceso de 2 nanómetros lidera el mundo con producción masiva en Kaohsiung; el nitruro de galio reduce el tamaño de tus cargadores rápidos y el encapsulado CoWoS sostiene los chips de IA de NVIDIA. El próximo campo de batalla se ha extendido a los chips cuánticos y la ciencia de materiales, pero Taiwán aún no ha asegurado su posición en la fabricación para la era cuántica.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/es/technology/taiwan-semiconductor-industry",
@@ -92340,8 +92398,8 @@
     "categorySlug": "technology"
   },
   {
-    "title": "Indústria de semicondutores: da transferência de tecnologia da RCA ao nitreto de gálio e encapsulamento quântico — 50 anos de revolução em materiais",
-    "description": "Em 1973, o ITRI gastou 4,5 milhões de dólares para comprar tecnologia de circuitos integrados da RCA dos EUA, enviando 19 engenheiros para treinamento nos EUA; essa taxa de matrícula tornou-se a primeira pedra angular do reino dos semicondutores de Taiwan. Em 1987, Morris Chang fundou a TSMC, criando o inédito modelo de pure-play foundry; quarenta anos depois, a produção em massa de 2 nm em Kaohsiung lidera o mundo, o nitreto de gálio encolhe seu carregador rápido, a encapsulamento CoWoS sustenta os chips de IA da NVIDIA, o próximo campo de batalha já se estende a chips quânticos e ciência dos materiais, mas a posição de foundry na era quântica, Taiwan ainda não conquistou.",
+    "title": "Indústria de Semicondutores: Uma Revolução de Materiais de 50 Anos, da Transferência de Tecnologia da RCA ao Nitreto de Gálio e Empacotamento Quântico",
+    "description": "Em 1973, o ITRI gastou US$ 4,5 milhões para adquirir a tecnologia de circuitos integrados da RCA dos Estados Unidos e enviou 19 engenheiros para treinamento nos EUA; esse investimento tornou-se a primeira pedra fundamental do reino dos semicondutores de Taiwan. Em 1987, Morris Chang fundou a TSMC, criando o modelo de fundição pura sem precedentes. Quarenta anos depois, a produção em massa de 2 nanômetros em Kaohsiung lidera o mundo, o nitreto de gálio reduz o tamanho dos seus carregadores rápidos e o empacotamento CoWoS sustenta os chips de IA da NVIDIA. O próximo campo de batalha estendeu-se para chips quânticos e ciência dos materiais, mas Taiwan ainda não conquistou sua posição na fundição da era quântica.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/pt/technology/taiwan-semiconductor-industry",
@@ -96293,6 +96351,19 @@
     "categorySlug": "culture"
   },
   {
+    "title": "Katakak Pohon Zhuluo: Hanya Ada di Dataran Yun-Chia-Nan, Namun Rumahnya Berada di Peta Pengembang",
+    "description": "Pada 2007, rencana pembangunan perumahan di bekas pabrik gula Sankandian, Yongkang, Tainan memicu keprihatinan. Peneliti Wu Jen-pang menemukan Katak Pohon Zhuluo yang merupakan spesies endemik yang hanya hidup di dataran Yunlin, Chiayi, dan Tainan.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/id/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "id/Nature/farmland-green-treefrog.md",
+    "lang": "id",
+    "categorySlug": "nature"
+  },
+  {
     "title": "Katalog Modul Visualisasi: Sembilan Belas Cara Melihat Data Taiwan",
     "description": "Contoh modul visualisasi artikel Taiwan.md—menggunakan data nyata tentang hunian, populasi, medis, dan parlemen di Taiwan untuk merender setiap modul visualisasi tw-* sekali, dipadukan dengan sintaks dan prinsip desain graph.md.",
     "category": "About",
@@ -96410,8 +96481,8 @@
     "categorySlug": "nature"
   },
   {
-    "title": "Kebangkitan Negara Kepulauan AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan",
-    "description": "Sebuah negara kepulauan yang menghadapi tantangan dengan \"Strategi Besar Negara Kecil AI\". Setelah AlphaGo mengalahkan Lee Sedol dengan skor empat banding satu pada tahun 2016, rencana tingkat nasional diajukan pada tahun 2017 dengan perkiraan investasi sekitar NT$16 miliar. Pada tahun 2018, Sekolah Kecerdasan Buatan Taiwan resmi dibuka, dan universitas NTU, NCKU, serta NCTU mendirikan empat pusat penelitian inovasi AI. TSMC memproduksi chip untuk raksasa AI seperti NVIDIA, mengubah keunggulan semikonduktor menjadi posisi yang tak tergantikan dalam rantai pasokan. Rencana Aksi AI 2.0 menargetkan peningkatan manfaat dan nilai produksi lebih dari NT$250 miliar sebelum tahun 2026, sementara \"Undang-Undang Dasar Kecerdasan Buatan\" dijadwalkan melewati pembacaan ketiga pada Desember 2025. Dalam kurang dari sepuluh tahun, ekosistem dari chip hingga aplikasi telah terbentuk, namun jalur ini belum sepenuhnya lengkap karena kekurangan talenta tingkat tinggi dan ketegangan regulasi data yang belum terselesaikan.",
+    "title": "Kebangkitan Negara Pulau AI: Kerangka Kebijakan Kecerdasan Buatan Taiwan",
+    "description": "Negara pulau yang merespons dengan \"Strategi Besar Negara Kecil AI\"; setelah AlphaGo mengalahkan Lee Sedol 4-1 pada 2016, rencana tingkat nasional diajukan pada 2017 dengan investasi sekitar NT$16 miliar. Pada 2018, Sekolah AI Taiwan dibuka dan empat pusat penelitian inovasi AI didirikan di NTU, NTHU, NCTU, dan NCKU; TSMC memproduksi chip untuk raksasa AI seperti NVIDIA, mengubah keunggulan semikonduktor menjadi posisi tak tergantikan dalam rantai pasok. Program Aksi AI 2.0 menargetkan peningkatan manfaat dan nilai produksi lebih dari NT$250 miliar sebelum 2026; \"Undang-Undang Dasar Kecerdasan Buatan\" akan melewati pembacaan ketiga pada Desember 2025 dan berlaku Januari 2026. Ekosistem dari chip hingga aplikasi terbentuk dalam kurang dari satu dekade, namun kekurangan talenta tingkat tinggi dan ketegangan regulasi data masih menjadi tantangan yang belum terselesaikan.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/id/technology/ai-development-in-taiwan",
@@ -98426,7 +98497,20 @@
   },
   {
     "title": "Koxinga",
-    "description": "The son of a pirate, half-Japanese and half-Chinese, who spent 16 years resisting the Qing, 9 months conquering Taiwan, and 5 months building a kingdom before dying at age 37—his name is still claimed by four different regimes.",
+    "description": "Der Sohn eines Piraten, ein japanisch-chinesischer Halbbruder: 16 Jahre Widerstand gegen die Qing, 9 Monate Eroberung Taiwans und 5 Monate Staatsgründung – sein Name wird bis heute von vier Regimen beansprucht.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/de/people/koxinga",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-03-27",
+    "path": "de/People/koxinga.md",
+    "lang": "de",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Koxinga",
+    "description": "The son of a pirate and a mixed Japanese-Chinese heritage, who spent sixteen years resisting the Qing, nine months conquering Taiwan, and five months building a kingdom before dying at thirty-seven—his name remains claimed by four different regimes.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/koxinga",
@@ -98435,19 +98519,6 @@
     "date": "2026-03-27",
     "path": "en/People/koxinga.md",
     "lang": "en",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Koxinga",
-    "description": "Um filho de pirata sino-japonês, que usou dezasseis anos a resistir aos Qing, nove meses a atacar Taiwan, cinco meses a fundar um país, e depois morreu violentamente aos trinta e sete anos — o seu nome é ainda hoje reivindicado por quatro regimes.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/pt/people/koxinga",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-03-27",
-    "path": "pt/People/koxinga.md",
-    "lang": "pt",
     "categorySlug": "people"
   },
   {
@@ -98474,32 +98545,6 @@
     "date": "2026-03-27",
     "path": "fr/People/koxinga.md",
     "lang": "fr",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Koxinga: Anak Bajak Laut Campuran Cina-Jepang yang Melawan Dinasti Qing Selama 16 Tahun, Menguasai Taiwan dalam 9 Bulan, Membangun Negara dalam 5 Bulan, Lalu Meninggal Dunia di Usia 37 Tahun — Namanya Hingga Kini Diincar oleh Empat Rezim",
-    "description": "Koxinga (1624-1662) lahir di Jepang, besar di Cina, mati di Taiwan — hidup hanya 37 tahun tapi meninggalkan warisan yang diklaim oleh Qing, Jepang, Pemerintah Nasionalis, dan Taiwan kontemporer.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/id/people/koxinga",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-03-27",
-    "path": "id/People/koxinga.md",
-    "lang": "id",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Koxinga: Ein japanisch-chinesischer Piratensohn, der sechzehn Jahre gegen die Qing kämpfte, neun Monate Taiwan eroberte, fünf Monate einen Staat gründete und dann mit 37 Jahren starb – sein Name wird bis heute von vier Regimen beansprucht",
-    "description": "Ein japanisch-chinesischer Piratensohn, der sechzehn Jahre gegen die Qing kämpfte, neun Monate Taiwan eroberte, fünf Monate einen Staat gründete und dann mit 37 Jahren starb – sein Name wird bis heute von vier Regimen beansprucht",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/de/people/koxinga",
-    "readingTime": 12,
-    "featured": false,
-    "date": "2026-03-27",
-    "path": "de/People/koxinga.md",
-    "lang": "de",
     "categorySlug": "people"
   },
   {
@@ -98685,7 +98730,7 @@
   },
   {
     "title": "Kuajie: Vom „Vorsteher-Wahl“-Projekt bis zum Ende von „Don't Watch at Work“ – Was bleibt von einem politischen Experiment?",
-    "description": "Kuajie transformierte ein geplantes Reality-TV-Format über die Wahl von Dorfvorstehern in eine demokratische „Unboxing“-Erfahrung, die den Weg vom Internet in das Parlament ebnete. Seine Geschichte handelt nicht nur vom politischen Engagement von Influencern, sondern auch davon, wie persönlicher Charisma zu öffentlicher Kommunikation wird und wie ein Content-Team zwischen Reichweite, politischer Positionierung und Organisationskosten erschöpft werden kann.",
+    "description": "Kuajie transformierte ein geplantes Reality-TV-Format über Dorfvorsteher-Wahlen in eine demokratische „Unboxing“-Erfahrung, die den Weg vom Internet in das Parlament ebnete. Seine Geschichte handelt nicht nur vom politischen Engagement von Influencern, sondern auch davon, wie persönlicher Charisma zu öffentlicher Kommunikation wird und wie ein Content-Team zwischen Reichweite, politischer Positionierung und Organisationskosten erschöpft werden kann.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/de/people/froggy-chiu",
@@ -102277,6 +102322,19 @@
     "categorySlug": "society"
   },
   {
+    "title": "La rainette de Chu-lo : une espèce mondiale unique nichée dans les plaines de Taïwan, mais menacée par l'urbanisme",
+    "description": "En 2007, un projet immobilier à l'ancienne sucrerie de Sankandian (Tainan) a révélé la présence de la rainette de Chu-lo. Cette espèce endémique ne vit que dans les plaines de Yunlin, Chiayi et Tainan. Son destin dépend moins des réserves naturelles que de la volonté des agriculteurs à préserver les bambouseraies.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/fr/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "fr/Nature/farmland-green-treefrog.md",
+    "lang": "fr",
+    "categorySlug": "nature"
+  },
+  {
     "title": "La réduction des fermages à 37,5 % : un bail qui a plafonné la rente à 37,5 % de la récolte, et qui n'a toujours pas disparu soixante-dix-sept ans plus tard",
     "description": "Le 14 avril 1949, le gouvernement provincial de Taïwan promulgue le Règlement sur la location des terres agricoles privées, plafonnant le fermage à 37,5 % de la récolte annuelle des cultures principales. En trois mois, 296 043 foyers signent de nouveaux baux couvrant 256 557 hectares. En 1951, la réduction s'inscrit dans la loi, avec un bail minimal de six ans et l'obligation d'enregistrement écrit. La réforme a permis aux fermiers de conserver une plus grande part de leur récolte, mais a privé les propriétaires de la liberté d'ajuster les loyers ou de résilier les baux — une controverse qui perdure aujourd'hui à travers les quelque 20 000 baux encore en vigueur, transformant un dispositif de protection des fermiers en un héritage historique qu'il faut expliquer à chaque transaction foncière.",
     "category": "History",
@@ -103329,8 +103387,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lâm Ương Mẫn: Tác giả của \"Mỗ thâu hiềm Đài Loan\" và bản sử thi tiếng Đài 9.000 dòng",
-    "description": "Năm 1987, Lâm Ương Mẫn viết nên \"Mỗ thâu hiềm Đài Loan\", bài thơ sau này được phổ nhạc và vang lên trong lễ Quốc khánh năm 2016. Năm 1991, ông giành giải Tác giả lời bài hát tiếng phương ngôn xuất sắc nhất tại Giải Kim Khúc nhưng đã từ chối nhận giải. Bản sử thi \"Yên Chi Lệ\" gồm 9.000 dòng và 110.000 chữ của ông là tác phẩm dài nhất trong lịch sử văn học Đài Loan.",
+    "title": "Lâm Ương Mẫn: Tác giả của \"Mỗ thâu hiên Đài Loan\" và bản sử thi tiếng Đài 9.000 dòng",
+    "description": "Năm 1987, Lâm Ương Mẫn viết nên \"Mỗ thâu hiên Đài Loan\", bài thơ sau này được phổ nhạc và vang lên trong lễ Quốc khánh năm 2016. Năm 1991, ông giành giải Tác giả lời bài hát tiếng phương ngữ xuất sắc nhất tại Giải Kim Khúc nhưng đã từ chối nhận giải. Bản sử thi \"Yên Chi Lệ\" của ông dài 9.000 dòng với 110.000 chữ, là tác phẩm thơ dài nhất trong lịch sử văn học Đài Loan.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/lin-yang-min",
@@ -103888,19 +103946,6 @@
     "path": "fr/Food/chishang-bento.md",
     "lang": "fr",
     "categorySlug": "food"
-  },
-  {
-    "title": "Le budaixi : de l'interdiction sur le parvis des temples à l'univers de marionnettes de Thunderbolt Fantasy",
-    "description": "Le 2 mars 1970, le Shi Yan-wen de Huang Jun-xiong a paralysé les usines, fait sécher les cours et atteint 97 % de part d'audience à Taïwan ; quatre ans plus tard, le gouvernement l'a interdit pour « perturbation du repos normal des ouvriers et paysans ». Cet art de marionnettes à gaine, après l'oppression de la kominka, l'interdiction télévisée et la révolution de la cassette vidéo, a finalement ouvert les portes du marché mondial de l'animation avec Thunderbolt Fantasy.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/fr/culture/taiwanese-glove-puppetry-budaixi",
-    "readingTime": 28,
-    "featured": false,
-    "date": "2026-05-02",
-    "path": "fr/Culture/taiwanese-glove-puppetry-budaixi.md",
-    "lang": "fr",
-    "categorySlug": "culture"
   },
   {
     "title": "Le cerf sambar de Taïwan : de la « divinité disparue des montagnes » à l'ingénieur écologique de basse altitude",
@@ -109476,8 +109521,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lin Yang-min : l'auteur de 〈Mbu-thang hiâm Taïwan〉 et une épopée en taïwanais de 9 000 vers",
-    "description": "En 1987, Lin Yang-min écrit 〈Mbu-thang hiâm Taïwan〉, un poème devenu chanson. En 1991, il reçoit un prix aux Golden Melody Awards mais refuse de l'accepter. Son épopée 《Yānzhī lèi》 est le plus long poème de l'histoire littéraire de Taïwan.",
+    "title": "Lin Yang-min : l'auteur de 〈M̀-thang hiàm Tâi-oân〉 et une épopée en taïwanais de 9 000 vers",
+    "description": "En 1987, Lin Yang-min écrit 〈M̀-thang hiàm Tâi-oân〉, un poème devenu chanson. En 1991, il reçoit un prix aux Golden Melody Awards mais refuse de l'accepter. Son épopée « Les larmes de rouge à lèvres » est le plus long poème de l'histoire littéraire de Taïwan.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/fr/people/lin-yang-min",
@@ -109489,8 +109534,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lin Yang-min: Author of \"Don''t Disparage Taiwan\" and a 9,000-Line Taiwanese Epic",
-    "description": "In 1987, 32-year-old Lin Yang-min wrote \"Don''t Disparage Taiwan\"; the poem was later set to music and continues to be sung, including at the 2016 National Day ceremony. In 1991, Hsu Ching-chun won Best Taiwanese Female Singer at the Golden Melody Awards with this song, while Lin simultaneously received Best Dialect Song Lyricist but did not attend to accept the award. His Taiwanese epic \"Rouge Tears\" spans 9,000 lines and 110,000 characters, the longest poem in Taiwan''s literary history. In 1991, he co-founded the Sweet Potato Poetry Society with Lin Tsung-yuan, Huang Chin-lien, and others—Taiwan''s first organization advocating mother-tongue writing.",
+    "title": "Lin Yang-min: Author of \"Don''t Complain About Taiwan\" and a 9,000-Line Tâi-gí Epic",
+    "description": "In 1987, 32-year-old Lin Yang-min wrote \"Don''t Complain About Taiwan,\" a poem later set to music and performed at the 2016 National Day celebrations. In 1991, Hsu Ching-chun won the Golden Melody Award for Best Taiwanese Female Singer for this song, while lyricist Lin Yang-min won Best Lyricist for Dialect Songs but chose not to attend the ceremony. His Tâi-gí epic, *Yanzhi Lei* (Tears of Rouge), consists of 9,000 lines and 110,000 words, making it the longest poem in Taiwan''s literary history. In 1991, he co-founded the Fan-su Poetry Society, Taiwan''s first organization to advocate for writing in one''s mother tongue.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/lin-yang-min",
@@ -109502,8 +109547,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lin Yang-min: Autor von „Mô-thàng hiám Tâi-uân“ und ein 9000-zeiliges taiwanesisches Epos",
-    "description": "1987 schrieb der damals 32-jährige Lin Yang-min das Gedicht „Mô-thàng hiám Tâi-uân“, das später vertont wurde und bei den Nationalfeiertagsfeierlichkeiten im Jahr 2016 erneut gesungen wurde. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, während Lin als Texter den Preis für den besten Liedtexter in Dialekt erhielt, jedoch nicht zur Verleihung erschien. Sein 9000 Zeilen und 110.000 Wörter umfassendes Epos „Yân-tsih lē“ ist das längste Werk der taiwanesischen Literaturgeschichte. 1991 gründete er mit Lin Tsung-yuan, Huang Chin-lien und anderen die Fan-su-Poesiegesellschaft, die erste Vereinigung in Taiwan, die das Schreiben in der Muttersprache forderte.",
+    "title": "Lin Yang-min: Autor von „Mô-thàng hiàm Tâi-oân“ und ein taiwanesisches Epos mit 9.000 Zeilen",
+    "description": "1987 schrieb der damals 32-jährige Lin Yang-min das Gedicht „Mô-thàng hiàm Tâi-oân“, das später vertont wurde und bei den Nationalfeiertagsfeierlichkeiten im Jahr 2016 erneut gesungen wurde. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, während Lin als Texter den Preis für den besten Liedtexter in Dialekt erhielt, jedoch nicht zur Verleihung erschien. Sein taiwanesisches Epos „Yānzhī lèi“ umfasst 9.000 Zeilen und 110.000 Wörter und ist das längste Gedicht der Literaturgeschichte Taiwans. 1991 gründete er mit Lin Tsung-yuan, Huang Chin-lien und anderen die Fan-su-Poesiegesellschaft, die erste Organisation in Taiwan, die das Schreiben in der Muttersprache forderte.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/de/people/lin-yang-min",
@@ -109516,7 +109561,7 @@
   },
   {
     "title": "Lin Yang-min: O autor de 〈Mǔ-thang hiàn Taiwan〉 e um épico em taiwanês de 9.000 versos",
-    "description": "Em 1987, aos 32 anos, Lin Yang-min escreveu 〈Mǔ-thang hiàn Taiwan〉, poema que se tornou canção e foi entoado na celebração do Dia Nacional em 2016. Em 1991, Hsu Ching-chun venceu o Golden Melody Award de Melhor Cantora de Taiwan com esta obra; Lin Yang-min também recebeu o prêmio de Melhor Letrista de Canções Dialetais, mas não compareceu à cerimônia. Seu épico em taiwanês, 《Yānzhī lèi》 (Lágrimas de Carmim), possui 9 mil versos e 110 mil palavras, sendo o poema mais longo da história literária de Taiwan. Em 1991, ele fundou o Clube de Poesia Fenshu com Lin Tsung-yuan e Huang Chin-lien, o primeiro grupo em Taiwan a defender a escrita na língua materna.",
+    "description": "Em 1987, aos 32 anos, Lin Yang-min escreveu 〈Mǔ-thang hiàn Taiwan〉, poema que se tornou canção e foi entoado na celebração do Dia Nacional em 2016. Em 1991, Hsu Ching-chun venceu o Golden Melody Award de Melhor Cantora de Taiwan com esta obra; Lin Yang-min também recebeu o prêmio de Melhor Letrista de Canções Dialetais, mas não compareceu à cerimônia. Seu épico em taiwanês, 《Yānzhī lèi》 (Lágrimas de Carmim), possui 9.000 versos e 110.000 caracteres, sendo o poema mais longo da história literária de Taiwan. Em 1991, ele fundou o Clube de Poesia Fan-shù com Lin Tsung-yuan e Huang Chin-lien, a primeira organização em Taiwan a defender a escrita na língua materna.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/pt/people/lin-yang-min",
@@ -109528,8 +109573,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lin Yang-min: Penulis \"M̄-thang Liām Tâi-uân\", dan Sebuah Epik Bahasa Taiwan 9.000 Baris",
-    "description": "Pada 1987, Lin Yang-min berusia 32 tahun menulis \"M̄-thang Liām Tâi-uân\", puisi ini kemudian dilagukan dan terus dinyanyikan pada upacara Hari Kemerdekaan Republik Tiongkok (Taiwan) tahun 2016. Pada 1991, Hsu Ching-chun memenangkan Anugerah Lagu Emas untuk Penyanyi Wanita Terbaik Bahasa Taiwan dengan lagu ini, dan Lin Yang-min sekaligus memperoleh penghargaan Penulis Lirik Terbaik Lagu Dialek, namun ia tidak hadir menerima penghargaan. Epik bahasa Taiwan yang ia tulis, \"Yān-zhī Lèi\", memiliki 9.000 baris dan 110.000 karakter, merupakan puisi terpanjang dalam sejarah sastra Taiwan. Pada 1991, ia bersama Lin Tsung-yuan, Huang Chin-lien, dan lainnya mendirikan Persatuan Puisi Fan-shu (蕃薯詩社), organisasi pertama di Taiwan yang mengadvokasi penulisan dalam bahasa ibu.",
+    "title": "Lin Yang-min: Penulis 〈Mbu-thang Hiàn Taiwan〉 dan sebuah Epik Bahasa Taiwan setebal 9.000 Baris",
+    "description": "Pada tahun 1987, Lin Yang-min yang berusia 32 tahun menulis 〈Mbu-thang Hiàn Taiwan〉, puisi yang kemudian digubah menjadi lagu dan terus dinyanyikan dalam upacara Hari Nasional Republik Tiongkok (Taiwan) tahun 115. Pada tahun 1991, Hsu Ching-chun memenangkan penghargaan Penyanyi Wanita Terbaik Bahasa Taiwan di Golden Melody Awards melalui lagu ini; Lin Yang-min sebagai penulis lirik juga meraih penghargaan Penulis Lirik Lagu Dialek Terbaik, namun ia tidak hadir untuk menerimanya. Epik bahasa Taiwan karyanya, 《Yanzhi Lei》 (Air Mata Rouge), terdiri dari 9.000 baris dan 110.000 kata, menjadikannya puisi terpanjang dalam sejarah sastra Taiwan. Pada tahun 1991, ia bersama Lin Tsung-yuan, Huang Chin-lien, dan lainnya mendirikan Klub Puisi Fanshu, organisasi pertama di Taiwan yang memperjuangkan penulisan dalam bahasa ibu.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/lin-yang-min",
@@ -110700,8 +110745,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Liu Ming-chuan : allumer la première lampe électrique de Taïwan, un pionnier de la modernisation courant au milieu du pouvoir et des controverses",
-    "description": "Du fils de contrebandier de sel au premier gouverneur de Taïwan, Liu Ming-chuan a non seulement promu le chemin de fer et la poste durant ses six ans sur l'île, mais a aussi allumé la première lampe électrique de l'empire Qing dans la ville de Taipei. Toutefois, sa décision stratégique de « retirer les troupes de Keelung pour secourir Hobe » et ses politiques précipitées d'assimilation des autochtones et de cadastre fiscal ont laissé de profonds débats et ombres dans l'histoire.",
+    "title": "Liu Ming-chuan : l'homme qui a allumé la première lampe de Taïwan, un pionnier de la modernisation entre pouvoir et controverses",
+    "description": "D'enfant de marchand de sel à premier gouverneur de Taïwan, Liu Ming-chuan a non seulement lancé les chemins de fer et la poste, mais a aussi allumé la première lampe électrique de l'Empire Qing à Taipei.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/fr/people/liu-mingchuan",
@@ -110727,7 +110772,7 @@
   },
   {
     "title": "Liu Ming-chuan: El pionero de la modernización que encendió la primera luz eléctrica en Taiwán entre el poder y la controversia",
-    "description": "De hijo de un magnate de la sal a primer gobernador de Taiwán, Liu Ming-chuan impulsó ferrocarriles y correos, y trajo la electricidad a Taipéi. Sin embargo, sus decisiones estratégicas y políticas sociales dejaron una huella de debate histórico.",
+    "description": "De hijo de un magnate de la sal a primer gobernador de Taiwán, Liu Ming-chuan impulsó ferrocarriles y correos, y trajo la electricidad a Taipéi. Sin embargo, su estrategia militar y sus políticas sociales dejaron profundas huellas de debate histórico.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/es/people/liu-mingchuan",
@@ -110736,6 +110781,32 @@
     "date": "2026-06-16",
     "path": "es/People/liu-mingchuan.md",
     "lang": "es",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Liu Ming-chuan: Menyalakan Lampu Listrik Pertama di Taiwan, Pionir Modernisasi yang Berlari di Antara Kekuasaan dan Kontroversi",
+    "description": "Dari putra pengusaha garam hingga menjadi Gubernur pertama Taiwan, enam tahun masa jabatan Liu Ming-chuan tidak hanya mendorong pembangunan kereta api dan pos, tetapi juga menyalakan lampu listrik pertama di Kota Taipei. Namun, keputusan strategis \"menarik pasukan dari Keelung untuk membantu Shanghai\" serta kebijakan pajak dan pengelolaan penduduk asli yang terburu-buru meninggalkan perdebatan mendalam dalam sejarah.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/id/people/liu-mingchuan",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-06-16",
+    "path": "id/People/liu-mingchuan.md",
+    "lang": "id",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Liu Ming-chuan: O pioneiro da modernização que acendeu a primeira lâmpada de Taiwan, correndo entre o poder e a controvérsia",
+    "description": "De filho de um magnata do sal ao primeiro governador de Taiwan, Liu Ming-chuan não apenas promoveu ferrovias e correios, mas também acendeu a primeira lâmpada elétrica da Dinastia Qing em Taipei.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/pt/people/liu-mingchuan",
+    "readingTime": 14,
+    "featured": false,
+    "date": "2026-06-16",
+    "path": "pt/People/liu-mingchuan.md",
+    "lang": "pt",
     "categorySlug": "people"
   },
   {
@@ -110749,32 +110820,6 @@
     "date": "2026-06-16",
     "path": "en/People/liu-mingchuan.md",
     "lang": "en",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Liu Mingchuan: acendendo a primeira lâmpada elétrica de Taiwan, o pioneiro da modernização correndo entre poder e controvérsia",
-    "description": "Do filho de contrabandista de sal a primeiro governador de Taiwan, Liu Mingchuan em seus seis anos na ilha não apenas impulsionou ferrovias e correios, mas também acendeu a primeira lâmpada elétrica do Grande Império Qing em Taipé. No entanto, sua decisão estratégica de \"retirar de Keelung para defender Tamsui\" e suas políticas apressadas de \"pacificação dos aborígenes\" e recadastramento de terras deixaram debates profundos e sombras na história.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/pt/people/liu-mingchuan",
-    "readingTime": 14,
-    "featured": false,
-    "date": "2026-06-16",
-    "path": "pt/People/liu-mingchuan.md",
-    "lang": "pt",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Liu Mingchuan: Menyalakan Lampu Listrik Pertama Taiwan, Pelopor Modernisasi yang Berlari di Tengah Kekuasaan dan Kontroversi",
-    "description": "Dari anak penyelundup garam hingga menjadi Gubernur pertama Taiwan, Liu Mingchuan selama enam tahun di Taiwan tidak hanya mendorong pembangunan kereta api dan pos, tetapi juga menyalakan lampu listrik pertama Kekaisaran Qing di Kota Taipei. Namun, keputusan strategisnya menarik pasukan dari Keelung untuk menolong Shanghai serta kebijakan pengelolaan suku asli dan pajak yang tergesa-gesa, juga meninggalkan perdebatan dan bayang-bayang yang mendalam dalam sejarah.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/id/people/liu-mingchuan",
-    "readingTime": 14,
-    "featured": false,
-    "date": "2026-06-16",
-    "path": "id/People/liu-mingchuan.md",
-    "lang": "id",
     "categorySlug": "people"
   },
   {
@@ -112330,8 +112375,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Lưu Minh Truyền: Người thắp lên ngọn đèn điện đầu tiên tại Đài Loan, người tiên phong hiện đại hóa giữa quyền lực và tranh cãi",
-    "description": "Từ con trai một thương gia muối đến Tuần phủ đầu tiên của Đài Loan, sáu năm tại đây Lưu Minh Truyền không chỉ thúc đẩy đường sắt và bưu chính mà còn thắp lên ngọn đèn điện đầu tiên tại thành Đài Bắc. Tuy nhiên, quyết sách chiến lược \"rút Cơ Long cứu Hộ Vĩ\" cùng các chính sách cải cách thuế và quản lý dân tộc nóng vội cũng để lại những tranh luận sâu sắc trong lịch sử.",
+    "title": "Lưu Minh Truyền: Người thắp lên ngọn đèn điện đầu tiên tại Đài Loan, tiền bối hiện đại hóa chạy giữa quyền lực và tranh cãi",
+    "description": "Từ con trai của một thương gia muối đến Tổng đốc đầu tiên của Đài Loan, sáu năm tại đây Lưu Minh Truyền không chỉ thúc đẩy đường sắt và bưu chính mà còn thắp lên ngọn đèn điện đầu tiên tại thành Đài Bắc. Tuy nhiên, quyết sách chiến lược \"rút Cơ Long cứu Hộ Vĩ\" cùng các chính sách quản lý sắc tộc và thuế khóa nóng vội cũng để lại những tranh luận sâu sắc trong dòng chảy lịch sử.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/liu-mingchuan",
@@ -115756,6 +115801,19 @@
     "categorySlug": "culture"
   },
   {
+    "title": "Mở cảng thông thương: Điều ước chỉ ghi hai cửa, bốn bến cảng đưa trà, đường và long não ra thị trường thế giới",
+    "description": "Năm 1858, Điều ước Thiên Tân chỉ quy định Đài Loan phủ và Đạm Thủy là hai cửa khẩu; sau Điều ước Bắc Kinh năm 1860, Kế Lung và Đả Cẩu mới trở thành các cửa khẩu chính thức. Từ 1862 đến 1865, bốn cảng lần lượt mở cửa thu thuế, tái định hình sự phân công giữa thương xá, hải quan, người môi giới (mãi bản) và thương nhân địa phương. Giai đoạn 1868–1895, trà, đường và long não chiếm tới 94% tổng giá trị xuất khẩu, trong khi thuốc phiện luôn là mặt hàng nhập khẩu chủ lực. Việc mở cảng đã đưa sản vật Đài Loan lên mức giá thế giới, nhưng cũng đẩy xung đột vào vùng núi nội sơn và đất đai của các dân tộc bản địa.",
+    "category": "History",
+    "tags": [],
+    "url": "https://taiwan.md/vi/history/opening-ports-trade",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-13",
+    "path": "vi/History/opening-ports-trade.md",
+    "lang": "vi",
+    "categorySlug": "history"
+  },
+  {
     "title": "Mobil tur: Kotak besi yang membawa rakyat Taiwan naik gunung turun laut selama enam puluh tahun, mengapa selalu terjadi kecelakaan?",
     "description": "Dari Yuki Liu (余劉菊蘭) yang naik kereta pukul 14 tahun di masa kolonial Jepang, ke Kinhama (金馬號) yang melintasi pusat Taiwan pada 1959, hingga mobil liar (野雞車) yang berkeliaran di jalan tol pada 1980-an, hingga kecelakaan api di jalan tol Senayan pada 2017 yang menewaskan 33 orang, hingga mobil terbakar di jalan nasional satu dan jatuh di lembah pada 2025, mobil tur telah mengangkut semua mimpi wisata, pengajaran luar kelas, dan perjalanan ziarah Taiwan pasca-perang. Namun, sistem kebergantungan (靠行), kompetisi biaya tur murah, dan jam kerja panjang membuat kotak besi ini juga menjadi salah satu alat transportasi paling berbahaya di pulau ini. Dapatkah sistem identitas pengemudi baru yang mulai berlaku pada 1 Januari 2026 mengakhiri siklus ini?",
     "category": "Lifestyle",
@@ -117956,6 +118014,25 @@
     "path": "fr/Society/dpp-founding.md",
     "lang": "fr",
     "categorySlug": "society"
+  },
+  {
+    "title": "Nakashi: Khi ca sĩ chính trở thành khách hàng, còn người đệm nhạc vẫn đợi bài tiếp theo trong phòng bao",
+    "description": "Trong các phòng bao của Khách sạn Binwang trên đường Nam Kinh Tây, dù khách cầm micro hát nhanh đến đâu, thầy dạy keyboard Lý Thắng Tuyền (Li Shengquan) đã làm nghề hơn 30 năm vẫn có thể theo kịp. Nghề này vốn là từ phiên âm của \"Nagashi\" trong tiếng Nhật, từng đạt đỉnh cao tại các lữ quán suối nước nóng ở Bắc Đầu vào thập niên 1960-1980, nơi nhạc công mang theo hàng ngàn bài hát tiếng Quốc ngữ, tiếng Đài và tiếng Nhật di chuyển giữa các phòng bao. Sau khi lệnh cấm mại dâm năm 1979 và sự trỗi dậy của Karaoke thay đổi vận mệnh, ca sĩ chính đã được thay thế bởi khách hàng, trong khi người đệm nhạc vẫn ở lại trong phòng chờ bài tiếp theo; kỹ nghệ vẫn còn đó, nhưng thể chế thì chưa kịp thích nghi.",
+    "category": "Music",
+    "tags": [
+      "Nakashi",
+      "Bắc Đầu",
+      "Nhạc Đài ngữ",
+      "Hát rong",
+      "Karaoke"
+    ],
+    "url": "https://taiwan.md/vi/music/nakashi",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-16",
+    "path": "vi/Music/nakashi.md",
+    "lang": "vi",
+    "categorySlug": "music"
   },
   {
     "title": "Năm dạng địa hình và cấu trúc địa lý của Đài Loan: Từ dãy núi đến đồng bằng trên diện mạo một hòn đảo",
@@ -121300,12 +121377,12 @@
     "categorySlug": "technology"
   },
   {
-    "title": "NVIDIA à Taïwan : l'entreprise la plus chère du monde ne fabrique elle-même aucune puce",
-    "description": "En mai 2025, à Computex, Jensen Huang apparaît en blouson de cuir ; derrière lui, les logos de 55 entreprises taïwanaises s'allument d'un seul coup : une société américaine désigne publiquement toute l'industrie de l'île comme son propre corps. De la lettre adressée à Morris Chang en 1996 à une capitalisation boursière franchissant les cinq billions de dollars, jusqu'aux 4,434 milliards de dollars taïwanais déboursés par la municipalité de Taipei pour lui dégager un terrain, NVIDIA a déposé tout son corps à Taïwan. Taïwan tient ainsi l'interrupteur que le monde entier ne peut pas éteindre ; mais ses marges ne sont que de 5 %, son eau et son électricité sont aspirées, et le risque de guerre est placé sur l'île : être indispensable ne signifie pas que Taïwan décide.",
+    "title": "NVIDIA à Taïwan : l'entreprise la plus chère au monde, sans produire un seul de ses propres puces",
+    "description": "Lors du Computex en mai 2025, Jensen Huang, vêtu de son blouson en cuir, a fait apparaître les logos de 55 fournisseurs taïwanais sur l'écran géant — une entreprise américaine désignant publiquement toute l'industrie de l'île comme faisant partie intégrante de son propre corps. De la lettre écrite à Morris Chang en 1996 jusqu'à une capitalisation boursière dépassant les cinq billions de dollars, et le fait que la municipalité de Taipei ait débloqué NT$4,434 millions pour lui libérer un terrain, NVIDIA a déposé l'intégralité de son existence à Taïwan. En conséquence, Taïwan détient l'interrupteur mondial que personne ne peut éteindre, mais avec une marge brute de seulement 5 %, des ressources en eau et en électricité épuisées, et un risque de guerre pesant sur l'île : être indispensable ne signifie pas que Taïwan a le dernier mot.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/fr/technology/nvidia-in-taiwan",
-    "readingTime": 145,
+    "readingTime": 165,
     "featured": true,
     "date": "2026-06-22",
     "path": "fr/Technology/nvidia-in-taiwan.md",
@@ -121326,12 +121403,12 @@
     "categorySlug": "technology"
   },
   {
-    "title": "NVIDIA em Taiwan: a empresa mais valiosa do mundo, sem produzir um único chip por conta própria",
-    "description": "Na Computex de maio de 2025, Jensen Huang vestiu sua jaqueta de couro enquanto o painel exibia simultaneamente os logotipos de 55 fornecedores taiwaneses — uma empresa americana nomeando publicamente toda a indústria da ilha como parte de seu próprio corpo. Desde aquela carta escrita a Morris Chang em 1996, até atingir um valor de mercado superior a 5 trilhões de dólares e o governo de Taipei investir NT$ 443,4 milhões para liberar um terreno para ela, a NVIDIA depositou todo o seu organismo em Taiwan. Por causa disso, Taiwan detém o interruptor global que ninguém pode desligar, mas com uma margem bruta de apenas 5%, recursos hídricos e elétricos sendo drenados e o risco de guerra concentrado na ilha: ser indispensável para ela não significa que Taiwan tem o controle.",
+    "title": "NVIDIA em Taiwan: A empresa mais valiosa do mundo, sem produzir um único chip por conta própria",
+    "description": "Na Computex de maio de 2025, Jensen Huang vestiu seu casaco de couro enquanto o painel exibia simultaneamente os logotipos de 55 fornecedores taiwaneses — uma empresa americana nomeando publicamente toda a indústria da ilha como parte de seu próprio corpo. Desde aquela carta escrita para Morris Chang em 1996, até o valor de mercado ultrapassar os 5 trilhões de dólares e o governo de Taipei investir NT$ 443,4 milhões para liberar um terreno para ela, a NVIDIA depositou toda a sua estrutura operacional em Taiwan. Por causa disso, Taiwan detém o interruptor que o mundo não pode desligar, mas as margens de lucro são de apenas 5%, os recursos hídricos e elétricos são drenados e o risco de guerra está concentrado na ilha: ser indispensável para ela não significa que Taiwan tem o controle.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/pt/technology/nvidia-in-taiwan",
-    "readingTime": 148,
+    "readingTime": 152,
     "featured": true,
     "date": "2026-06-22",
     "path": "pt/Technology/nvidia-in-taiwan.md",
@@ -121353,11 +121430,11 @@
   },
   {
     "title": "NVIDIA in Taiwan: Das wertvollste Unternehmen der Welt, ohne einen einzigen selbst hergestellten Chip",
-    "description": "Auf der Computex im Mai 2025 erschien Jensen Huang in seiner ikonischen Lederjacke, während im Hintergrund die Logos von 55 taiwanischen Unternehmen aufleuchteten – ein US-Unternehmen, das öffentlich die gesamte Industrie der Insel als seinen eigenen Körper deklarierte. Von dem Brief an Morris Chang im Jahr 1996 bis hin zu einer Marktkapitalisierung von über fünf Billionen US-Dollar und den NT$4,434 Milliarden, die die Stadtverwaltung Taipeh aufwandte, um ihm ein Grundstück freizumachen: NVIDIA hat seinen gesamten Organismus in Taiwan deponiert. Taiwan hält dadurch den Schalter in der Hand, den die Welt nicht umlegen kann, doch die Bruttomarge liegt nur bei 5 %, Wasser- und Stromressourcen werden aufgezehrt und das Kriegsrisiko ist auf der Insel konzentriert: Unverzichtbar zu sein bedeutet nicht gleichbedeutend, dass Taiwan das Sagen hat.",
+    "description": "Auf der Computex im Mai 2025 erschien Jensen Huang in seiner charakteristischen Lederjacke, während im Hintergrund die Logos von 55 taiwanischen Unternehmen aufleuchteten – ein US-Unternehmen, das die gesamte Industrie der Insel öffentlich als seinen eigenen Körper deklarierte. Von dem Brief an Morris Chang im Jahr 1996 bis hin zu einer Marktkapitalisierung von über fünf Billionen US-Dollar und der Bereitstellung eines Grundstücks durch die Stadtverwaltung von Taipeh im Wert von NT$4,434 Milliarden: NVIDIA hat seinen gesamten Organismus in Taiwan deponiert. Dadurch hält Taiwan den Schalter in der Hand, den die Welt nicht umlegen kann, doch die Bruttomarge liegt nur bei 5 %, Wasser- und Stromressourcen werden erschöpft und das Kriegsrisiko liegt auf der Insel: Unverzichtbar zu sein bedeutet nicht gleichbedeutend, dass Taiwan das Sagen hat.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/de/technology/nvidia-in-taiwan",
-    "readingTime": 156,
+    "readingTime": 160,
     "featured": true,
     "date": "2026-06-22",
     "path": "de/Technology/nvidia-in-taiwan.md",
@@ -121365,12 +121442,12 @@
     "categorySlug": "technology"
   },
   {
-    "title": "NVIDIA in Taiwan: The World's Most Valuable Company Does Not Make a Single Chip Itself",
-    "description": "At Computex in May 2025, Jensen Huang walked onstage in a leather jacket as the backdrop lit up with the logos of 55 Taiwanese companies: an American company publicly named an entire island's industries as its own physical body. From the 1996 letter to Morris Chang, to a market value breaking US$5 trillion, to the Taipei City Government spending NT$4.434 billion to clear a parcel of land for it, NVIDIA has lodged its entire body in Taiwan. Taiwan therefore holds the switch the world cannot turn off. Yet its gross margin is only 5%, its water and electricity are drained, and war risk is placed on the island: being indispensable to NVIDIA does not mean Taiwan calls the shots.",
+    "title": "NVIDIA in Taiwan: The World's Most Valuable Company, Without Making a Single Chip Itself",
+    "description": "At Computex in May 2025, Jensen Huang appeared in his signature leather jacket as the backdrop lit up with the logos of 55 Taiwanese companies—an American firm publicly identifying an entire island's industry as its own body. From that 1996 letter to Morris Chang to a market capitalization exceeding $5 trillion and the Taipei City Government allocating NT$4.434 billion to clear land for it, NVIDIA has effectively deposited its entire existence in Taiwan. Consequently, Taiwan holds the switch that the world cannot turn off, yet gross margins are only 5%, utilities are being drained, and war risks are staked on the island: being inseparable from them does not mean Taiwan is in control.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/en/technology/nvidia-in-taiwan",
-    "readingTime": 136,
+    "readingTime": 143,
     "featured": true,
     "date": "2026-06-22",
     "path": "en/Technology/nvidia-in-taiwan.md",
@@ -121379,11 +121456,11 @@
   },
   {
     "title": "NVIDIA tại Đài Loan: Công ty đắt giá nhất thế giới nhưng không tự sản xuất một con chip nào",
-    "description": "Tại Computex tháng 5 năm 2025, Jensen Huang trong chiếc áo khoác da đã khiến màn hình phía sau rực sáng logo của 55 nhà cung cấp Đài Loan — một công ty Mỹ đã công khai gọi tên toàn bộ ngành công nghiệp của hòn đảo này như chính cơ thể mình. Từ lá thư gửi Trương Trung Mưu năm 1996, đến việc vốn hóa thị trường vượt ngưỡng 5 nghìn tỷ USD và chính quyền thành phố Đài Bắc chi 4,434 tỷ Đài tệ để dọn dẹp mặt bằng cho hãng, NVIDIA đã đặt toàn bộ sự tồn tại của mình tại Đài Loan. Nhờ đó, Đài Loan nắm giữ công tắc không thể tắt của cả thế giới, nhưng biên lợi nhuận gộp chỉ đạt 5%, nguồn điện nước bị vắt kiệt và rủi ro chiến tranh lại đè nặng lên hòn đảo: Không thể tách rời không đồng nghĩa với việc Đài Loan có quyền quyết định.",
+    "description": "Tại Computex tháng 5 năm 2025, Jensen Huang trong chiếc áo khoác da đã khiến màn hình lớn rực sáng logo của 55 nhà cung cấp Đài Loan — một công ty Mỹ đã công khai gọi tên toàn bộ ngành công nghiệp của hòn đảo này như chính cơ thể mình. Từ lá thư gửi Trương Trung Mưu năm 1996, cho đến khi giá trị vốn hóa vượt ngưỡng 5 nghìn tỷ USD và chính quyền thành phố Đài Bắc chi 4,434 tỷ NT$ để dọn dẹp mặt bằng cho họ, NVIDIA đã gửi gắm toàn bộ thực thể của mình tại Đài Loan. Nhờ đó, Đài Loan nắm giữ chiếc công tắc không thể tắt của cả thế giới, nhưng biên lợi nhuận chỉ đạt 5%, nguồn điện nước bị vắt kiệt và rủi ro chiến tranh đặt cược lên hòn đảo này: Không thể tách rời không đồng nghĩa với việc Đài Loan có quyền quyết định.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/vi/technology/nvidia-in-taiwan",
-    "readingTime": 150,
+    "readingTime": 153,
     "featured": true,
     "date": "2026-06-22",
     "path": "vi/Technology/nvidia-in-taiwan.md",
@@ -121392,11 +121469,11 @@
   },
   {
     "title": "NVIDIA в Тайване: самая дорогая компания в мире, которая не производит ни одного собственного чипа",
-    "description": "На выставке Computex в мае 2025 года Дженсен Хуанг в своей кожаной куртке предстал перед публикой, когда на заднем плане одновременно загорелись логотипы 55 тайваньских компаний — американская корпорация открыто представила промышленность всего острова как часть своего собственного организма. От письма Чан Чжун-мэну в 1996 году до рыночной капитализации, превышающей 5 триллионов долларов, и выделения мэрией Тайбэя участка земли стоимостью NT$4,434 млн для её нужд — NVIDIA фактически разместила всё своё существование на Тайване. Благодаря этому Тайвань держит в руках переключатель, который невозможно выключить во всем мире, однако маржа составляет всего 5%, ресурсы электроэнергии и воды истощаются, а риски войны возложены на остров: зависимость от компании не означает, что Тайвань полностью контролирует ситуацию.",
+    "description": "На выставке Computex в мае 2025 года Дженсен Хуанг в своей кожаной куртке предстал перед публикой, а на заднем плане одновременно вспыхнули логотипы 55 тайваньских компаний — американская корпорация фактически назвала всю промышленную мощь острова своим продолжением. От письма Чан Чжун-му в 1996 году до рыночной капитализации, превышающей 5 триллионов долларов, и выделения мэрией Тайбэя участка земли стоимостью NT$4,434 млн — NVIDIA фактически разместила все свои жизненно важные процессы на Тайване. Благодаря этому Тайвань держит в руках «выключатель», который невозможно выключить во всем мире, однако маржинальность составляет всего 5%, ресурсы электроэнергии и воды истощаются, а риски войны сосредоточены на острове: зависимость от компании не означает, что Тайвань полностью контролирует ситуацию.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/ru/technology/nvidia-in-taiwan",
-    "readingTime": 149,
+    "readingTime": 151,
     "featured": true,
     "date": "2026-06-22",
     "path": "ru/Technology/nvidia-in-taiwan.md",
@@ -121405,11 +121482,11 @@
   },
   {
     "title": "NVIDIA ताइवान में: दुनिया की सबसे महंगी कंपनी, जिसका एक भी चिप खुद का नहीं बना है",
-    "description": "मई 2025 के Computex में, जब जेनसन हुआंग चमड़े की जैकेट पहने मंच पर आए, तो बैकबोर्ड पर एक साथ 55 ताइवानी कंपनियों के लोगो चमक उठे—एक अमेरिकी कंपनी ने सार्वजनिक रूप से पूरे द्वीप के उद्योग को अपना शरीर बना लिया। 1996 में मॉरिस चांग को लिखे गए उस पत्र से लेकर, 5 ट्रिलियन डॉलर के बाजार पूंजीकरण तक, और ताइपे शहर सरकार द्वारा इसके लिए NT$4.434 बिलियन खर्च करके जमीन खाली कराने तक, NVIDIA ने अपना पूरा अस्तित्व ताइवान के पास जमा कर दिया है। इस वजह से ताइवान के पास दुनिया का वह स्विच है जिसे कोई बंद नहीं कर सकता, लेकिन सकल लाभ मार्जिन केवल 5% है, बिजली और पानी की खपत बढ़ गई है, और युद्ध का जोखिम इस द्वीप पर टिका है: इससे अलग न हो पाना, इसका मतलब यह नहीं है कि ताइवान के पास नियंत्रण है।",
+    "description": "मई 2025 के Computex में, जब जेनसन हुआंग ने चमड़े की जैकेट पहनी थी, तब बैकबोर्ड पर एक साथ 55 ताइवानी कंपनियों के लोगो चमक उठे—एक अमेरिकी कंपनी ने सार्वजनिक रूप से पूरे द्वीप के उद्योग को अपना शरीर घोषित कर दिया। 1996 में मॉरिस चांग को लिखे गए उस पत्र से लेकर, 5 ट्रिलियन डॉलर से अधिक के बाजार मूल्य और ताइपे शहर सरकार द्वारा इसके लिए NT$4.434 बिलियन खर्च करके जमीन खाली कराने तक, NVIDIA ने अपना पूरा अस्तित्व ताइवान की देखरेख में छोड़ दिया है। इस वजह से ताइवान के पास दुनिया का वह स्विच है जिसे कोई बंद नहीं कर सकता, लेकिन सकल लाभ मार्जिन केवल 5% है, बिजली और पानी की खपत बढ़ गई है, और युद्ध का जोखिम द्वीप पर टिका है: इसके बिना काम नहीं चल सकता, इसका मतलब यह नहीं कि ताइवान के पास नियंत्रण है।",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/hi/technology/nvidia-in-taiwan",
-    "readingTime": 135,
+    "readingTime": 139,
     "featured": true,
     "date": "2026-06-22",
     "path": "hi/Technology/nvidia-in-taiwan.md",
@@ -121427,6 +121504,19 @@
     "date": "2026-06-22",
     "path": "ko/Technology/nvidia-in-taiwan.md",
     "lang": "ko",
+    "categorySlug": "technology"
+  },
+  {
+    "title": "NVIDIAと台湾：世界で最も高価な企業、自社製造のチップは一つもない",
+    "description": "2025年5月のComputex、ジェンスン・ファンがレザージャケットを身にまとい、背後のパネルに一斉に55社の台湾企業のロゴが映し出された。あるアメリカ企業が、島全体の産業を自らの肉体として公然と指名した瞬間だった。1996年にモリス・チャン（張忠謀）へ送った一通の手紙から、時価総額が5兆ドルを突破し、台北市政府がNT$44.34億を投じて用地を確保するに至るまで、NVIDIAはその存在のすべてを台湾に預けている。その結果、台湾は世界が止めることのできないスイッチを握ることになったが、粗利益率はわずか5%にとどまり、電力や水資源は枯渇し、戦争のリスクは島の上に置かれている。NVIDIAを手放せないことは、台湾が主導権を握っていることを意味しない。",
+    "category": "Technology",
+    "tags": [],
+    "url": "https://taiwan.md/ja/technology/nvidia-in-taiwan",
+    "readingTime": 76,
+    "featured": true,
+    "date": "2026-06-22",
+    "path": "ja/Technology/nvidia-in-taiwan.md",
+    "lang": "ja",
     "categorySlug": "technology"
   },
   {
@@ -122675,6 +122765,19 @@
     "categorySlug": "culture"
   },
   {
+    "title": "OPEN-chan: Космический пес, превративший круглосуточные магазины в театральную сцену",
+    "description": "Космический пес OPEN-chan от сети супермаркетов 7-ELEVEN начал свой путь в 2005 году с рекламных плакатов, коллекционных подарков и упаковки для попкорна, постепенно расширяя присутствие через тематические магазины, забеги, парады с воздушными шарами, мобильные игры и фильм «OPEN! OPEN!». В рамках программы OPEN!CARES в период с 2010 по 2019 год персонаж посетил более 100 больниц, проявив заботу о более чем 7000 детях-пациентах. После 2023 года основным партнером персонажа стала зайчиха Бобо вместо Сяотао, что вызвало споры среди фанатов об отношениях между героями и стиле рисовки. Двадцать лет трансмедийной экспансии — это настоящее испытание на умение обновляться, не теряя своей узнаваемости.",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/ru/culture/openchan",
+    "readingTime": 9,
+    "featured": false,
+    "date": "2026-12-08",
+    "path": "ru/Culture/openchan.md",
+    "lang": "ru",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Open-Source-Community und g0v",
     "description": "Am 6. Februar 2020 gab die Regierung die Öffnung der Maskenbestandsdaten von 13.000 Vertragsapotheken in ganz Taiwan bekannt. Zwei Tage später ging die erste Maskenkarte online, und am Tag nach dem Launch gab es bereits über 100 Versionen. Die Geschichte beginnt im Oktober 2012, als Kao Chia-liang beim Ansehen eines von der Regierung für über 40 Millionen NT$ produzierten Werbefilms immer wütender wurde und das „o“ in gov.tw in eine „0“ änderte. Ohne Chef, ohne Budget, ohne Büro visualisierte g0v zunächst ein über 500 Seiten umfassendes Budgetbuch und lieferte dann während der 24 Tage der Sonnenblumen-Bewegung einen ununterbrochenen Livestream. Das Fazit dieses Experiments: Die Regierung zu forken bedeutet nicht, sie zu stürzen, sondern zu beweisen, dass es bessere Möglichkeiten gibt.",
     "category": "Technology",
@@ -122691,19 +122794,6 @@
     "path": "de/Technology/open-source-and-g0v.md",
     "lang": "de",
     "categorySlug": "technology"
-  },
-  {
-    "title": "OPEN-сяоцзян: космическая собака, превратившая магазин удобств в сцену для персонажей",
-    "description": "OPEN-сяоцзян, дебютировавший в 2005 году, прошёл путь от подарков за баллы 7-ELEVEN и упаковки попкорна до тематических магазинов, беговых мероприятий, парадов больших воздушных шаров, благотворительных проектов и кросс-брендовых лицензий. Когда изменились отношения между персонажами Сяотао и Сюэлинь ту Бобо, это вызвало споры фанатов об арт-стиле, пропорциях и брендовой памяти. Статья проверяет официальные настройки, публичные мероприятия и верифицируемые отчёты, разделяя факты и наблюдения фанатов.",
-    "category": "Culture",
-    "tags": [],
-    "url": "https://taiwan.md/ru/culture/openchan",
-    "readingTime": 9,
-    "featured": false,
-    "date": "2026-12-08",
-    "path": "ru/Culture/openchan.md",
-    "lang": "ru",
-    "categorySlug": "culture"
   },
   {
     "title": "OPEN小将：コンビニエンスストアをキャラクターの舞台に変えた宇宙犬",
@@ -129216,6 +129306,19 @@
     "categorySlug": "art"
   },
   {
+    "title": "Pote-hi : de l'interdiction dans les temples à l'univers de poche de « Thunderbolt Fantasy »",
+    "description": "Le 2 mars 1970, la série de Huang Chun-hsiung atteignit 97 % d'audience, provoquant grèves et absentéisme scolaire. Après une interdiction gouvernementale, cet art de marionnettes a conquis le marché mondial via « Thunderbolt Fantasy ».",
+    "category": "Culture",
+    "tags": [],
+    "url": "https://taiwan.md/fr/culture/taiwanese-glove-puppetry-budaixi",
+    "readingTime": 25,
+    "featured": false,
+    "date": "2026-05-02",
+    "path": "fr/Culture/taiwanese-glove-puppetry-budaixi.md",
+    "lang": "fr",
+    "categorySlug": "culture"
+  },
+  {
     "title": "Poteaux électriques et transformateurs : Taïwan suspend sa vie moderne au coin des rues tout en y dessinant ses souvenirs locaux",
     "description": "Les objets en arrière-plan du paysage urbain taïwanais sont les nœuds de systèmes toujours opérationnels dans chaque quartier : depuis la mise en service de la première centrale hydroélectrique en 1905, les poteaux électriques ont apporté l'électricité, le téléphone et l'éclairage public dans les rues, tandis que les transformateurs convertissent la haute tension en 110 ou 220 volts pour un usage domestique. On compte environ 1,39 million de transformateurs à travers Taïwan, et Taipower a organisé sa première exposition dédiée en 2019. Si l'enfouissement des câbles libère le ciel, les coûts d'ingénierie et de maintenance sont environ 8 à 12 fois plus élevés que pour les lignes aériennes, avec plus de 170 000 kilomètres de lignes souterraines. À Tainan, on y dessine des bibliothèques et des tourne-disques ; au parc scientifique de Syuan, des vaches laitières ; à Wuqi, des créatures marines — l'invisibilité ou l'embellissement ne signifient pas la disparition du système d'alimentation électrique.",
     "category": "Lifestyle",
@@ -130508,8 +130611,8 @@
     "categorySlug": "lifestyle"
   },
   {
-    "title": "Pulau Seni Internasional Mazu: Galeri Tanpa Gedung yang Meminjam Seluruh Pulau sebagai Pameran",
-    "description": "Karya-karya dipajang di peternakan ayam, toko kelontong, restoran yang harus reservasi terlebih dahulu, dan bahkan di kapal menuju Nan'ao. Pulau Seni Internasional Mazu, yang diselenggarakan bersama oleh Pemerintah Kabupaten Lienchiang dan Asosiasi Budaya Tiongkok, tersebar di empat desa dan lima pulau selama sepuluh tahun dalam lima edisi, tanpa membangun galeri sendiri; mereka meminjam terowongan perang, bioskop militer, toko, dan layanan kapal sebagai tempat pameran, dengan jam buka mengikuti pemilik tempat. Ini adalah gambaran paling konkret dari 'museum pulau' yang dikatakan oleh kepala kabupaten, dan di ruang-ruang pinjaman tersebut, sudah ada suara-suara yang berbicara.",
+    "title": "Pulau Seni Internasional Matsu: Sebuah museum tanpa gedung pameran, meminjam seluruh kepulauan sebagai ruang eksibisi",
+    "description": "Karya seni ditempatkan di peternakan ayam, toko kelontong, restoran yang mengharuskan reservasi terlebih dahulu, dan bahkan satu karya berada di atas kapal menuju Nangan. Pulau Seni Internasional Matsu, hasil kolaborasi Pemerintah Kabupaten Lienchiang dan Asosiasi Kebudayaan Tionghoa, telah berlangsung selama lima edisi dalam sepuluh tahun yang tersebar di empat kecamatan dan lima pulau. Tanpa membangun gedung pameran sendiri, mereka meminjam terowongan bekas medan perang, bioskop militer, toko-toko, hingga jadwal kapal sebagai ruang pameran, dengan waktu operasional yang mengikuti jam buka toko tersebut. Inilah wujud paling konkret dari \"Museum Kepulauan\" yang disebutkan oleh bupati, di mana di dalam ruang-ruang pinjaman tersebut, sudah ada suara-suara yang berbicara.",
     "category": "Art",
     "tags": [],
     "url": "https://taiwan.md/id/art/matsu-biennial",
@@ -131491,6 +131594,19 @@
     "categorySlug": "technology"
   },
   {
+    "title": "Rã-árvore de Zhuolu: existe apenas nas planícies de Yunlin, Chiayi e Tainan, mas sua casa está no mapa dos incorporadores",
+    "description": "Em 2007, uma antiga usina de açúcar em Sankandian, Tainan, seria convertida em habitação coletiva, mas um pesquisador ouviu coaxares estranhos. A rã-árvore de Zhuolu, descoberta em 1992 e descrita como nova espécie em 1995, vive apenas em bambuzais e pomares das planícies de Yunlin, Chiayi e Tainan; seu nome científico reflete sua dependência de terras agrícolas. O sucesso de sua conservação não depende de reservas naturais, mas da vontade dos produtores de bambu em manter os bambuzais.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/pt/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "pt/Nature/farmland-green-treefrog.md",
+    "lang": "pt",
+    "categorySlug": "nature"
+  },
+  {
     "title": "Rác thải hạt nhân tại Lanyu: Hứa hẹn năm 2002, để lại bốn thập kỷ với những thùng chứa màu vàng",
     "description": "Năm 1982, rác thải phóng xạ thấp được đưa đến quê hương của người Tao; năm 1998, người dân yêu cầu di dời để \"xua đuổi tà linh\", và Taipower từng cam kết sẽ chuyển đi trước cuối năm 2002. Hơn 40 năm sau, thứ còn lại ở Lanyu không chỉ là một bãi lưu trữ, mà là một cuộc thương lượng chưa hồi kết về sự an toàn, quyền đồng thuận và ai là người có quyền quyết định vận mệnh quê hương.",
     "category": "History",
@@ -131699,6 +131815,19 @@
     "categorySlug": "food"
   },
   {
+    "title": "Rana de árbol de Zhuolu: existe solo en las llanuras de Yunlin, Chiayi y Tainan, pero su hogar está en el mapa de los promotores inmobiliarios",
+    "description": "En 2007, se planeó construir viviendas en la antigua fábrica de azúcar de Sankandian, Tainan, pero un investigador escuchó cantos extraños. La rana de árbol de Zhuolu es una especie endémica que habita solo en llanuras agrícolas; su destino depende de si los agricultores deciden conservar los bosques de bambú.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/es/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "es/Nature/farmland-green-treefrog.md",
+    "lang": "es",
+    "categorySlug": "nature"
+  },
+  {
     "title": "Rantai Pasok AI Pabrik Luar Negeri: Kemampuan Taiwan Diminta Keluar oleh Dunia",
     "description": "Pembangunan pabrik luar negeri dalam rantai pasok perangkat keras AI bukan hanya tentang TSMC yang pergi ke AS, Jepang, dan Jerman, tetapi juga tentang Foxconn, Wistron, Delta, serta pemasok pengujian dan server yang ditarik ke AS, Jepang, Eropa, India, Asia Tenggara, dan Meksiko oleh pelanggan, tarif, subsidi, dan geopolitik. Artikel ini menjelaskan dari sudut globalisasi, de-risking, dan permainan rantai pasok: perusahaan Taiwan yang pergi ke luar negeri adalah perpanjangan kemampuan, sekaligus tindakan dunia untuk mengurangi ketergantungan pada satu titik, bukan sekadar perpindahan perusahaan.",
     "category": "Technology",
@@ -131803,8 +131932,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Ray (YouTuber)",
-    "description": "Sinh năm 2005, học sinh trung học phổ thông tại Đài Loan, Khải Xương Tây (Ray) tên thật là Từ Thiên Phong, bùng nổ khi đang đi du học ở Nhật, nói câu \"Tên tôi là Ray, tôi đến từ Đài Loan\". Hiện nay, anh sở hữu hơn 2,7 triệu người theo dõi trên Twitch và 1,43 triệu người đăng ký trên YouTube, đưa hộ chiếu Đài Loan, mì bò và nước mía vào video hot của Vogue, ký hợp đồng với Adidas ra mắt thương hiệu cá nhân RUEI, sau đó công bố nghỉ hưu để đầu tư vào phòng khám nha khoa ở Atlanta, cho thế giới thấy tiềm năng của người trẻ Đài Loan.",
+    "title": "Ray: Chàng trai Đài Loan gây tiếng vang trong giới livestream tại Mỹ với câu nói \"Tôi đến từ Đài Loan\"",
+    "description": "Streamer nghiệp dư người Đài Loan, tên thật là Hứa Thần Duệ (Xu Chenrui), sinh năm 2005. Năm 2023, chỉ với câu nói \"My name is Ray, I''m from Taiwan\" trong chuyến du lịch Nhật Bản, nam sinh trường Trung học Tam Giang đã trở nên nổi tiếng toàn cầu, gia nhập nhóm AMP, đạt hơn 2,7 triệu người theo dõi trên Twitch và 1,43 triệu đăng ký YouTube. Năm 2025, anh xuất hiện trong video của GQ với hộ chiếu Trung Hoa Dân Quốc cùng mì tương đen Weili và trà sữa trân châu, ký hợp đồng với Adidas ra mắt thương hiệu cá nhân RUEI, trở thành nhà sáng tạo nội dung Đài Loan đầu tiên giành giải \"Streamer thực tế xuất sắc nhất\" tại The Streamer Awards. Tháng 10/2025, anh tuyên bố giải nghệ để chuyển sang đầu tư phòng khám nha khoa tại Atlanta, minh chứng cho việc người trẻ Đài Loan có thể tự tin bước ra thế giới.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/ray-youtuber",
@@ -135214,8 +135343,8 @@
     "categorySlug": "technology"
   },
   {
-    "title": "Semiconductor Industry: 50-Year Materials Revolution from RCA Technology Transfer to Gallium Nitride and Quantum Packaging",
-    "description": "In 1973, ITRI spent US$4.5 million to acquire integrated circuit technology from RCA in the United States, sending 19 engineers to the U.S. for training; this tuition became the first cornerstone of Taiwan's semiconductor kingdom. In 1987, Morris Chang founded TSMC, pioneering the unprecedented pure-play foundry model; four decades later, 2-nanometer mass production in Kaohsiung leads the world, gallium nitride shrinks your fast charger, CoWoS packaging supports NVIDIA's AI chips, the next battlefield has extended to quantum chips and materials science, but Taiwan has yet to secure its foundry position in the quantum era.",
+    "title": "Semiconductor Industry: A 50-Year Material Revolution from RCA Technology Transfer to GaN and Quantum Packaging",
+    "description": "In 1973, ITRI spent NT$4.5 million to purchase integrated circuit technology from RCA in the United States and sent 19 engineers to the U.S. for training; this investment became the first cornerstone of Taiwan's semiconductor kingdom. In 1987, Morris Chang founded TSMC, pioneering an unprecedented pure-play foundry model. Forty years later, 2nm mass production in Kaohsiung leads the world, Gallium Nitride (GaN) shrinks your fast chargers, and CoWoS packaging supports NVIDIA's AI chips. The next battlefield has extended to quantum chips and material science, but Taiwan has yet to secure its position in the foundry landscape of the quantum era.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/en/technology/taiwan-semiconductor-industry",
@@ -135570,8 +135699,8 @@
     "categorySlug": "nature"
   },
   {
-    "title": "Shao You-lian : le conservateur après l'éclat de Liu Ming-chuan, et l'ancrage véritable de la capitale de Taïwan",
-    "description": "A-t-il été le coupable de la « fin des réformes » ou le gestionnaire financier le plus pragmatique de Taïwan sous la dynastie Qing ? Après les grands travaux de Liu Ming-chuan, Shao You-lian a achevé la ligne de chemin de fer entre Taipei et Hsinchu malgré des finances exsangues, ancrant officiellement la capitale à Taipei.",
+    "title": "Shao You-lian : le conservateur après l'éclat de Liu Ming-chuan, et l'ancrage réel de la capitale de Taïwan",
+    "description": "Était-il le coupable responsable de la « fin des réformes » ou le gestionnaire financier le plus pragmatique de Taïwan sous la dynastie Qing ? Après les grands travaux de Liu Ming-chuan, Shao You-lian a achevé la ligne de chemin de fer entre Taipei et Hsinchu malgré des finances exsangues, ancrant officiellement la capitale à Taipei.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/fr/people/shao-you-lian",
@@ -135583,8 +135712,21 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: el sucesor a la sombra de Liu Ming-chuan y el verdadero anclaje de Taipéi como capital provincial",
-    "description": "¿Fue el pecador que la historia señala como el «terminador de las nuevas políticas» o el guardián fiscal más pragmático del Taiwán de la dinastía Qing? Tras la frenética construcción de Liu Ming-chuan, Shao You-lian completó el ferrocarril de Taipéi a Hsinchu bajo una extrema escasez financiera, ancló oficialmente la capital provincial en Taipéi y dejó a la posteridad un debate irresoluto: ¿es la consolidación un retroceso o una forma de gobernar más ajustada a la realidad?",
+    "title": "Shao You-lian: Der Bewahrer nach dem Glanz von Liu Ming-chuan und der wahre Anker der Provinzhauptstadt Taipeh",
+    "description": "War er der Sündenbock, der das Ende der Reformen markierte, oder der pragmatischste Finanzwächter des Qing-Taiwan? Nach den Großprojekten Liu Ming-chuans vollendete Shao You-lian unter extremem Sparzwang die Eisenbahn von Taipeh nach Hsinchu und verankerte die Provinzhauptstadt dauerhaft in Taipeh.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/de/people/shao-you-lian",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-06-16",
+    "path": "de/People/shao-you-lian.md",
+    "lang": "de",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Shao You-lian: El preservador tras el esplendor de Liu Ming-chuan y el verdadero anclaje de la capital de Taiwán",
+    "description": "¿Fue el responsable del \"fin de las nuevas políticas\" o el fiscal más pragmático de la Taiwán de la dinastía Qing? Tras las grandes obras de Liu Ming-chuan, Shao You-lian completó el ferrocarril de Taipéi a Hsinchu en un contexto de extrema precariedad financiera, ancló oficialmente la capital en Taipéi y dejó un debate abierto: si preservar lo existente es retroceder o una forma de gobernanza más realista.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/es/people/shao-you-lian",
@@ -135596,8 +135738,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: O guardião após o brilho de Liu Ming-chuan e a verdadeira ancoragem da capital de Taiwan",
-    "description": "Ele foi marcado pela história como o culpado pelo \"fim das novas políticas\" ou o mais pragmático gestor fiscal da Taiwan na era Qing? Após as grandes obras de Liu Ming-chuan, Shao You-lian concluiu a ferrovia de Taipei a Hsinchu sob extrema escassez financeira e estabeleceu oficialmente a capital em Taipei.",
+    "title": "Shao You-lian: O conservador após o brilho de Liu Ming-chuan e a verdadeira ancoragem da capital de Taiwan",
+    "description": "Ele foi marcado pela história como o culpado pelo \"fim das reformas\", ou foi o gestor financeiro mais pragmático de Taiwan na era Qing? Após as grandes obras de Liu Ming-chuan, Shao You-lian completou a ferrovia de Taipei a Hsinchu sob extrema escassez financeira e estabeleceu oficialmente a capital em Taipei.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/pt/people/shao-you-lian",
@@ -135609,8 +135751,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: Penjaga Warisan Pasca-Liu Ming-chuan dan Penentu Sejati Ibu Kota Provinsi Taipei",
-    "description": "Apakah ia adalah pendosa yang \"mengakhiri kebijakan baru\", atau penjaga fiskal paling pragmatis di Taiwan era Dinasti Qing? Setelah pembangunan besar-besaran Liu Ming-chuan, Shao You-lian menyelesaikan jalur kereta api dari Taipei ke Hsinchu di tengah krisis keuangan yang ekstrem, secara resmi menetapkan ibu kota provinsi di Taipei, dan meninggalkan perdebatan bagi generasi mendatang: apakah menjaga warisan adalah sebuah kemunduran, atau bentuk tata kelola lain yang lebih realistis.",
+    "title": "Shao You-lian: Penjaga Stabilitas Pasca-Liu Ming-chuan dan Penentu Sejati Ibu Kota Provinsi Taipei",
+    "description": "Apakah ia adalah pendosa yang \"mengakhiri kebijakan baru\", atau penjaga keuangan paling pragmatis di Taiwan era Dinasti Qing? Setelah pembangunan besar-besaran Liu Ming-chuan, Shao You-lian menyelesaikan jalur kereta api dari Taipei ke Hsinchu di tengah krisis fiskal yang ekstrem, secara resmi menetapkan ibu kota provinsi di Taipei, dan meninggalkan debat bagi generasi mendatang: apakah menjaga stabilitas adalah kemunduran, atau bentuk tata kelola lain yang lebih realistis.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/shao-you-lian",
@@ -135622,8 +135764,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shao You-lian: The Preserver in the Shadow of Liu Ming-chuan and the True Anchor of the Provincial Capital",
-    "description": "Was he the villain who \"ended the New Policies,\" or the most pragmatic fiscal gatekeeper of Qing-era Taiwan? Following Liu Ming-chuan''s massive construction projects, Shao You-lian completed the railway from Taipei to Hsinchu under extreme austerity, officially anchoring the provincial capital in Taipei and leaving behind a difficult debate: is preservation a regression, or a more realistic form of governance?",
+    "title": "Shao You-lian: The Preserver Following Liu Ming-chuan's Glory and the True Anchor of the Taiwan Provincial Capital",
+    "description": "Was he the villain marked by history for \"ending the New Policies,\" or the most pragmatic fiscal gatekeeper of Qing-era Taiwan? Following Liu Ming-chuan''s massive construction projects, Shao You-lian completed the railway from Taipei to Hsinchu amidst extreme financial hardship and formally anchored the provincial capital in Taipei, leaving behind a difficult debate: is preservation a regression, or another form of governance closer to reality?",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/shao-you-lian",
@@ -135632,19 +135774,6 @@
     "date": "2026-06-16",
     "path": "en/People/shao-you-lian.md",
     "lang": "en",
-    "categorySlug": "people"
-  },
-  {
-    "title": "Shao Youlian: Der Bewahrer nach dem Glanz von Liu Ming-chuan und der wahre Anker der Provinzhauptstadt Taipeh",
-    "description": "War er der Sündenbock, der die „neuen Reformen“ beendete, oder der pragmatischste Finanzwächter des Qing-Taiwan? Nach den massiven Bauprojekten Liu Ming-chuans vollendete Shao Youlian unter extremer finanzieller Not die Eisenbahn von Taipeh nach Hsinchu und verankerte die Provinzhauptstadt endgültig in Taipeh.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/de/people/shao-you-lian",
-    "readingTime": 15,
-    "featured": false,
-    "date": "2026-06-16",
-    "path": "de/People/shao-you-lian.md",
-    "lang": "de",
     "categorySlug": "people"
   },
   {
@@ -135948,12 +136077,12 @@
   },
   {
     "title": "Shi Lang : d'officier sous les Zheng à général de l'armée Qing, seul incapable de décider du sort de Taïwan",
-    "description": "Lors de la bataille de Penghu en 1683, Shi Lang mène les forces Qing contre la flotte des Zheng ; mais ce général, passé des rangs de Zheng Chenggong à la cour Qing, laisse une controverse qui dépasse le champ de bataille.",
+    "description": "Lors de la bataille de Penghu en 1683, Shi Lang mène les forces Qing contre la flotte des Zheng ; mais ce général, passé des rangs de Zheng Chenggong au service de la cour Qing, laisse une controverse qui dépasse le champ de bataille : la valeur de Taïwan et le droit d'écrire son histoire.",
     "category": "People",
     "tags": [
       "Shi Lang",
-      "bataille de Penghu",
-      "Taïwan sous la dynastie Qing"
+      "Bataille de Penghu",
+      "Taïwan sous les Qing"
     ],
     "url": "https://taiwan.md/fr/people/shi-lang-admiral",
     "readingTime": 10,
@@ -135981,13 +136110,13 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shi Lang: de subordinado del clan Zheng a general de la dinastía Qing, no pudo decidir por sí solo el destino de Taiwán",
-    "description": "En la batalla de Penghu de 1683, Shi Lang lideró al ejército Qing contra la armada Zheng; pero este general dejó una controversia que va más allá del campo de batalla: si Taiwán merecía ser retenida y quién tenía el derecho de escribir su historia.",
+    "title": "Shi Lang: de general de los Zheng a comandante de la armada Qing, no pudo decidir solo el destino de Taiwán",
+    "description": "En la batalla de Penghu de 1683, Shi Lang lideró las fuerzas Qing contra la flota de los Zheng; pero este general, que pasó del mando de Zheng Chenggong al de la corte Qing, dejó una controversia que va más allá del campo de batalla: si Taiwán merecía ser retenida y quién tenía el derecho de escribir esta historia.",
     "category": "People",
     "tags": [
       "Shi Lang",
       "Batalla de Penghu",
-      "Taiwán en la era Qing"
+      "Taiwán en la dinastía Qing"
     ],
     "url": "https://taiwan.md/es/people/shi-lang-admiral",
     "readingTime": 10,
@@ -135998,13 +136127,13 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shi Lang: de subordinado do clã Zheng a comandante da dinastia Qing, sem o poder de decidir sozinho o destino de Taiwan",
+    "title": "Shi Lang: de oficial do clã Zheng a comandante Qing, sem poder decidir sozinho o destino de Taiwan",
     "description": "Na Batalha de Penghu em 1683, Shi Lang liderou as forças Qing contra a marinha Zheng; mas este general, que passou do comando de Zheng Chenggong para a corte Qing, deixou um legado de controvérsia que vai além do campo de batalha.",
     "category": "People",
     "tags": [
       "Shi Lang",
       "Batalha de Penghu",
-      "Taiwan na era Qing"
+      "Taiwan na Dinastia Qing"
     ],
     "url": "https://taiwan.md/pt/people/shi-lang-admiral",
     "readingTime": 10,
@@ -136016,7 +136145,7 @@
   },
   {
     "title": "Shi Lang: From Zheng Clan General to Qing Commander, He Could Not Decide Taiwan's Fate Alone",
-    "description": "In the 1683 Battle of Penghu, Shi Lang led Qing forces to defeat the Zheng navy; but this general, who transitioned from Koxinga's service to the Qing court, left a controversy that extends beyond the battlefield to whether Taiwan was worth keeping and who has the right to write its history.",
+    "description": "In the 1683 Battle of Penghu, Shi Lang led Qing forces to defeat the Zheng navy; but the controversy left by this general—who transitioned from Koxinga's command to the Qing court—lies not just on the battlefield, but in whether Taiwan was worth keeping and who has the right to write its history.",
     "category": "People",
     "tags": [
       "Shi Lang",
@@ -136032,13 +136161,13 @@
     "categorySlug": "people"
   },
   {
-    "title": "Shi Lang: Vom Zheng-General zum Qing-Hauptfeldherrn – doch er konnte Taiwans Verbleib nicht allein entscheiden",
-    "description": "1683 besiegte Shi Lang in der Seeschlacht von Penghu die Zheng-Flotte; doch der General, der von Zheng Chenggongs Kommando zum Qing-Hof überlief, hinterließ Kontroversen nicht nur auf dem Schlachtfeld, sondern auch darüber, ob Taiwan behalten werden sollte und wer das Recht hat, diese Geschichte zu schreiben.",
+    "title": "Shi Lang: Vom Zheng-Unteroffizier zum Qing-General – Er konnte nicht allein über das Schicksal Taiwans entscheiden",
+    "description": "In der Seeschlacht von Penghu 1683 besiegte Shi Lang mit den Qing-Truppen die Flotte der Zheng-Familie; doch die Kontroverse um diesen General, der von Zheng Chenggongs Seite zur Qing-Dynastie wechselte, liegt nicht nur auf dem Schlachtfeld, sondern auch in der Frage, ob Taiwan es wert war, behalten zu werden, und wer das Recht hat, diese Geschichte zu schreiben.",
     "category": "People",
     "tags": [
       "Shi Lang",
       "Seeschlacht von Penghu",
-      "Qing-Zeit Taiwan"
+      "Taiwan in der Qing-Zeit"
     ],
     "url": "https://taiwan.md/de/people/shi-lang-admiral",
     "readingTime": 10,
@@ -136205,8 +136334,8 @@
     "categorySlug": "geography"
   },
   {
-    "title": "Shilin: Tanah Suku Ketagalan, Kuil Pertempuran Zhangquan, dan Pasar Malam Paling Ramai di Taipei Setiap Malam",
-    "description": "Pukul 19:30 malam, turis Korea di persimpangan pasar malam Shilin mengangkat potongan ayam besar untuk selfie, sementara Kuil Cixian di Jalan Danan No. 84 telah berdiri sejak tahun 1796 (tahun pertama era Jiaqing) hingga 2026, berusia 230 tahun. Pada tahun 1859 (tahun kesembilan era Xianfeng), orang Zhangzhou diusir keluar jalan ini oleh orang Quanzhou, lalu pada tahun 1860 (tahun Gengchen), Pan Yongqing merencanakan empat jalan yang rapi—Jalan Dadong, Danan, Daxi, dan Dabei—dengan menempatkan kuil di pusat. Pada tahun 1909 Jepang membangun pasar di depan kuil, pada tahun 1955 Teater Yangming dibuka di Jalan Wenlin, pada tahun 1992 Hot-Star Large Chicken Cutlet diciptakan di Taichung, dan pada tahun 1999 masuk ke Shilin. Pada tahun 2002 gubur kota merobohkan bangunan tambahan pasca-perang, pada tahun 2011 pasar baru beroperasi dengan food court bawah tanah yang berganti dua shift setiap hari. Kuil masih di lokasi aslinya, tetapi setiap hari dua kota bergantian di kakinya.",
+    "title": "Shilin: Tanah Suku Ketagalan, Kuil Konflik Zhang-Quan, dan Pasar Malam Terpadat di Taipei Setiap Malam",
+    "description": "Pukul 19.30, turis Korea berswafoto dengan ayam goreng besar di persimpangan Pasar Malam Shilin; di sampingnya, Cixian Gong di No. 84 Jalan Dan berdiri sejak 1796 hingga berusia 230 tahun pada 2026. Pada 1859, orang Zhangzhou diusir dari jalan ini oleh orang Quanzhou dengan api; pada 1860, Pan Yongqing merancang empat jalan lurus di Xiaoshulin dengan kuil sebagai pusatnya. Tahun 1909 pasar dibangun di depan kuil, tahun 1955 bioskop Yangming dibuka, tahun 1992 ayam goreng Hao Da Da ditemukan di Taichung dan masuk ke Shilin pada 1999. Tahun 2002 kios pasca-perang dibongkar, tahun 2011 pasar baru beroperasi dengan area kuliner bawah tanah yang sibuk. Kuil tetap di tempatnya, namun setiap hari ia menyaksikan dua dunia yang bergantian di kakinya.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/id/geography/shilin",
@@ -139602,7 +139731,7 @@
   },
   {
     "title": "Sự trỗi dậy của quốc đảo AI: Khung chính sách trí tuệ nhân tạo của Đài Loan",
-    "description": "Một quốc đảo ứng phó bằng chiến lược \"quốc gia nhỏ, tầm nhìn lớn về AI\". Sau khi AlphaGo đánh bại Lý Thế Đôn với tỷ số 4-1 vào năm 2016, năm 2017, các kế hoạch cấp quốc gia đã được đề xuất với dự kiến đầu tư khoảng NT$16 tỷ. Năm 2018, Trường Trí tuệ nhân tạo Đài Loan chính thức khai giảng, đồng thời các trường Đại học Quốc lập Đài Loan, Thanh Hoa và Giao thông đã thành lập bốn trung tâm nghiên cứu đổi mới AI. Việc TSMC gia công chip cho các gã khổng lồ AI như NVIDIA đã chuyển hóa lợi thế bán dẫn thành tính không thể thay thế trong chuỗi cung ứng. Kế hoạch hành động AI 2.0 đặt mục tiêu trước năm 2026 sẽ tăng hiệu quả và giá trị sản lượng lên hơn NT$250 tỷ; Luật Cơ bản về Trí tuệ nhân tạo dự kiến sẽ được thông qua tại kỳ đọc lần ba vào tháng 12 năm 2025. Dù đã xây dựng được hệ sinh thái từ chip đến ứng dụng trong chưa đầy một thập kỷ, nhưng lộ trình này vẫn chưa hoàn thiện do tình trạng thiếu hụt nhân tài cao cấp và những căng thẳng về quy định dữ liệu chưa được giải quyết.",
+    "description": "Quốc đảo ứng phó bằng \"Chiến lược quốc gia nhỏ cho AI lớn\": sau khi AlphaGo đánh bại Lee Sedol năm 2016, Đài Loan đã đề xuất kế hoạch cấp quốc gia vào năm 2017 với ngân sách khoảng NT$16 tỷ; thành lập Trường Trí tuệ nhân tạo Đài Loan và bốn trung tâm nghiên cứu đổi mới AI tại các trường đại học trọng điểm vào năm 2018. Với lợi thế bán dẫn giúp TSMC trở thành mắt xích không thể thay thế trong chuỗi cung ứng cho NVIDIA, mục tiêu của Kế hoạch Hành động AI 2.0 là tăng giá trị sản lượng hơn NT$250 tỷ trước năm 2026. Dù đã xây dựng được hệ sinh thái từ chip đến ứng dụng trong chưa đầy một thập kỷ, nhưng sự thiếu hụt nhân tài cao cấp và căng thẳng về quy định dữ liệu vẫn là những thách thức chưa được giải quyết.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/vi/technology/ai-development-in-taiwan",
@@ -140003,7 +140132,7 @@
     "categorySlug": "geography"
   },
   {
-    "title": "Sun Yun-suan : l'ingénieur-président qui a éclairé Taïwan depuis les ténèbres",
+    "title": "Sun Yun-suan : l'ingénieur président qui a éclairé Taïwan depuis les ténèbres",
     "description": "Des cinq mois de miracle électrique dans les ruines d'après-guerre à sa vision stratégique pour l'industrie des semi-conducteurs, Sun Yun-suan a posé les bases de la modernisation de Taïwan par son pragmatisme et son intégrité.",
     "category": "People",
     "tags": [],
@@ -140029,8 +140158,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Sun Yun-suan: el ingeniero que iluminó Taiwán desde la oscuridad",
-    "description": "Desde el milagro de restablecer la electricidad en cinco meses entre las ruinas de la posguerra, hasta la visión de apostar por la industria de semiconductores, Sun Yun-suan, con el pragmatismo y la integridad de un ingeniero, sentó las bases de la modernización de Taiwán.",
+    "title": "Sun Yun-suan: El ingeniero que iluminó Taiwán desde la oscuridad",
+    "description": "Desde el milagro de restaurar la electricidad en las ruinas de la posguerra hasta su visión estratégica de la industria de semiconductores, Sun Yun-suan sentó las bases de la modernización de Taiwán con pragmatismo e integridad.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/es/people/sun-yun-suan",
@@ -140042,8 +140171,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Sun Yun-suan: Insinyur Perdana Menteri yang Menyalakan Taiwan dari Kegelapan",
-    "description": "Dari keajaiban pemulihan listrik lima bulan di reruntuhan pasca perang, hingga visi mempertaruhkan industri semi-konduktor, Sun Yun-suan dengan pragmatisme dan integritas seorang insinyur, meletakkan batu angin modernisasi Taiwan.",
+    "title": "Sun Yun-suan: Insinyur dan Direktur yang Menerangi Taiwan dari Kegelapan",
+    "description": "Dari keajaiban pemulihan listrik dalam lima bulan di tengah reruntuhan pascaperang, hingga visi strategis pada industri semikonduktor, Sun Yun-suan meletakkan fondasi modernisasi Taiwan dengan pragmatisme dan integritas seorang insinyur.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/id/people/sun-yun-suan",
@@ -140068,8 +140197,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Sun Yun-suan: The Engineer-Premier Who Lit Up Taiwan from Darkness",
-    "description": "From the five-month power restoration miracle in postwar ruins to the foresight that bet on the semiconductor industry, Sun Yun-suan laid the foundation of Taiwan's modernization with an engineer's pragmatism and integrity.",
+    "title": "Sun Yun-suan: The Engineer-Director Who Lit Up Taiwan from the Darkness",
+    "description": "From a five-month post-war power restoration miracle to his visionary bet on the semiconductor industry, Sun Yun-suan laid the foundation for Taiwan's modernization through engineering pragmatism and integrity.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/en/people/sun-yun-suan",
@@ -154644,8 +154773,8 @@
     "categorySlug": "art"
   },
   {
-    "title": "Thi Lang: Từ tướng dưới trướng nhà Trịnh đến chủ tướng quân Thanh, không thể đơn độc quyết định việc giữ hay bỏ Đài Loan",
-    "description": "Trận hải chiến Bành Hồ năm 1683, Thi Lang dẫn quân Thanh đánh bại thủy quân nhà Trịnh; nhưng tranh cãi về vị tướng từ phe Trịnh sang phe Thanh này không chỉ nằm ở chiến trường, mà còn ở việc liệu Đài Loan có đáng để giữ lại hay không và ai có quyền viết nên lịch sử này.",
+    "title": "Thi Lang: Từ tướng dưới trướng họ Trịnh đến chủ tướng quân Thanh, không thể đơn độc quyết định việc giữ hay bỏ Đài Loan",
+    "description": "Trận hải chiến Bành Hồ năm 1683, Thi Lang dẫn quân Thanh đánh bại thủy quân họ Trịnh; nhưng tranh cãi về vị tướng từ phe Trịnh sang phe Thanh này không chỉ nằm ở chiến trường, mà còn ở việc liệu Đài Loan có đáng để giữ lại hay không và ai có quyền viết nên lịch sử này.",
     "category": "People",
     "tags": [
       "Thi Lang",
@@ -154714,7 +154843,7 @@
   },
   {
     "title": "Thiệu Hữu Liêm: Người kế thừa sau hào quang của Lưu Minh Truyền và sự định vị thực sự cho thủ phủ Đài Bắc",
-    "description": "Ông là kẻ tội đồ bị lịch sử ghi dấu vì \"chấm dứt tân chính\", hay là người gác cổng tài chính thực dụng nhất của Đài Loan thời nhà Thanh? Tiếp nối những công trình xây dựng quy mô lớn của Lưu Minh Truyền, Thiệu Hữu Liêm đã hoàn thành tuyến đường sắt từ Đài Bắc đến Tân Trúc trong bối cảnh ngân sách cực kỳ thắt chặt, chính thức định vị thủ phủ tỉnh tại Đài Bắc và để lại một cuộc tranh luận khó giải cho hậu thế: Sự bảo thủ là bước lùi, hay là một phương thức quản trị thực tế hơn.",
+    "description": "Ông là người bị lịch sử ghi dấu là \"kẻ chấm dứt tân chính\", hay là người gác cổng tài chính thực dụng nhất của Đài Loan thời nhà Thanh? Tiếp nối những công trình xây dựng quy mô lớn của Lưu Minh Truyền, Thiệu Hữu Liêm đã hoàn thành tuyến đường sắt từ Đài Bắc đến Tân Trúc trong bối cảnh tài chính cực kỳ kiệt quệ, chính thức định vị thủ phủ tỉnh tại Đài Bắc và để lại một cuộc tranh luận khó giải cho hậu thế: Bảo thủ là sự thụt lùi, hay là một phương thức quản trị thực tế hơn.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/shao-you-lian",
@@ -155633,6 +155762,19 @@
     "date": "2026-04-12",
     "path": "en/Society/tiktok-in-taiwan.md",
     "lang": "en",
+    "categorySlug": "society"
+  },
+  {
+    "title": "TikTok: Musical.ly에서 시작된 타이완의 국가 안보와 표현의 자유 문제",
+    "description": "2017년 바이트댄스가 10억 달러에 Musical.ly를 인수하여 TikTok으로 통합한 이후, '추천' 피드를 통한 행동 기반 푸시가 강화되었다. 행정원은 공공 부문 기기의 사용을 금지했으나, 2024년 총통 선거 기간에도 중앙선관위의 부정 투표 의혹 영상이 범람했다. 2022~2023년 전 세계적으로 '블랙아웃 챌린지'로 최소 15명의 어린이가 사망했으며, 타이완 민주실험실의 2025년 조사에 따르면 TikTok 활성 사용자는 비사용자보다 중국에 대한 호감도가 현저히 높았다. 국가 안보와 표현의 자유 사이에서 어떻게 균형을 잡을 것인가는 타이완의 주요 과제이다.",
+    "category": "Society",
+    "tags": [],
+    "url": "https://taiwan.md/ko/society/tiktok-in-taiwan",
+    "readingTime": 10,
+    "featured": false,
+    "date": "2026-04-12",
+    "path": "ko/Society/tiktok-in-taiwan.md",
+    "lang": "ko",
     "categorySlug": "society"
   },
   {
@@ -157705,7 +157847,7 @@
   },
   {
     "title": "Trịnh Thành Công",
-    "description": "Con trai của một hải tặc lai Nhật-Trung, dành 16 năm kháng Thanh, 9 tháng công chiếm Đài Loan và 5 tháng lập quốc trước khi đột tử ở tuổi 37 — tên tuổi ông vẫn bị bốn chế độ tranh giành quyền sở hữu.",
+    "description": "Con trai của một hải tặc lai Nhật-Trung, dành 16 năm kháng Thanh, 9 tháng công chiếm Đài Loan và 5 tháng lập quốc, rồi đột tử ở tuổi 37 — cái tên của ông vẫn được bốn chế độ chính trị tranh giành quyền sở hữu.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/vi/people/koxinga",
@@ -168803,6 +168945,32 @@
     "categorySlug": "people"
   },
   {
+    "title": "Zheng Chenggong",
+    "description": "Putra bajak laut berdarah campuran Jepang-Tiongkok yang melawan Dinasti Qing selama 16 tahun, menaklukkan Taiwan dalam 9 bulan, dan mendirikan negara selama 5 bulan sebelum wafat di usia 37 tahun—namanya hingga kini diperebutkan oleh empat rezim.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/id/people/koxinga",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-03-27",
+    "path": "id/People/koxinga.md",
+    "lang": "id",
+    "categorySlug": "people"
+  },
+  {
+    "title": "Zheng Chenggong",
+    "description": "O filho de um pirata, mestiço sino-japonês, que conquistou Taiwan e fundou um reino em apenas nove meses — e cuja identidade foi disputada por quatro regimes diferentes.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/pt/people/koxinga",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-03-27",
+    "path": "pt/People/koxinga.md",
+    "lang": "pt",
+    "categorySlug": "people"
+  },
+  {
     "title": "Zheng Chou-yu: Der Sünder, der „Fehler“ schrieb, und sein letzter Wohnsitz in Kinmen",
     "description": "1955 schrieb der 22-jährige Zheng Chou-yu in „Traumterrasse“: „Mein zauderes Maultier ist ein schöner Fehler.“ Taiwanesische Leser lasen es 70 Jahre als Liebeslied. Doch im Alter räumte er ein, es sei ein Antikriegslied – die Mutter, die während des Krieges auf dem chinesischen Festland auf den Vater wartete. 2005 trat er von Yale in den Ruhestand zurück nach Taiwan und setzte seine Registrierung in Kinmen ein. Am 13. Juni 2025 starb er im Alter von 91 Jahren im Ausland an Herzversagen.",
     "category": "People",
@@ -171544,7 +171712,7 @@
     "categorySlug": "people"
   },
   {
-    "title": "Гуацзи: от проекта «Выборы главы района» до закрытия канала «Не смотри на работу» — что осталось от политического эксперимента",
+    "title": "Гуацзи: от проекта «Выборы главы микрорайона» до закрытия канала «Не смотри на работу» — что оставил после себя этот политический эксперимент",
     "description": "Гуацзи превратил проект о выборах в реалити-шоу в процесс «демократической распаковки», перейдя из интернета в парламент. Его история — не только об участии блогеров в политике, но и о том, как личное обаяние становится инструментом публичной коммуникации и как контент-команда истощается между трафиком, политической позицией и организационными расходами.",
     "category": "People",
     "tags": [],
@@ -171977,6 +172145,19 @@
     "path": "ru/People/jason-wu-fashion-designer.md",
     "lang": "ru",
     "categorySlug": "people"
+  },
+  {
+    "title": "Джуро (Zhangixalus arvalis): лягушка, обитающая только на равнинах Юньлиня, Цзяи и Тайнаня, чей дом отмечен на картах застройщиков",
+    "description": "В 2007 году на месте старого сахарного завода Саньканьдянь в Тайнане планировалось строительство жилого комплекса, но исследователь У Инбан услышал там необычные звуки. Лягушка Джуро, открытая в 1992 году в Цзяи, обитает исключительно в бамбуковых рощах и садах равнин Юньлиня, Цзяи и Тайнаня; её научное название прямо указывает на зависимость от сельхозугодий. Успех её сохранения зависит не от создания заповедников, а от готовности фермеров сохранять бамбуковые рощи.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/ru/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "ru/Nature/farmland-green-treefrog.md",
+    "lang": "ru",
+    "categorySlug": "nature"
   },
   {
     "title": "Дзаги (Dwagie): из тренировочной комнаты в Тяньчжэне — директор тайваньского рэпа на тайваньском диалекте",
@@ -172930,6 +173111,19 @@
     "featured": true,
     "date": "2026-03-31",
     "path": "ru/History/228-incident.md",
+    "lang": "ru",
+    "categorySlug": "history"
+  },
+  {
+    "title": "Инцидент в Мяоли: пять восстаний не успели начаться, а временный суд уже изучил списки",
+    "description": "В ноябре 1912 года Ло Фусин организовал тайваньский филиал Танминхуэй в Мяоли; после кражи 37 ружей в Даху в сентябре 1913 года все ячейки были раскрыты. 3 марта 1914 года Ло Фусин и другие были казнены через повешение; число смертных приговоров варьируется от 6 до 20 человек, а в старых книгах упоминается даже 221 человек.",
+    "category": "History",
+    "tags": [],
+    "url": "https://taiwan.md/ru/history/miaoli-incident",
+    "readingTime": 16,
+    "featured": false,
+    "date": "2026-12-13",
+    "path": "ru/History/miaoli-incident.md",
     "lang": "ru",
     "categorySlug": "history"
   },
@@ -175269,8 +175463,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Линь Янминь: Автор «Нельзя презирать Тайвань» и создатель тайваньского эпоса в 9000 строк",
-    "description": "В 1987 году 32-летний Линь Янминь написал стихотворение «Нельзя презирать Тайвань», ставшее песней. В 1991 году он был номинирован на премию Золотых песен, а его эпос «Слезы румян» стал самым длинным произведением в истории тайваньской литературы.",
+    "title": "Линь Янминь: автор произведения «Нельзя презирать Тайвань» и создатель 9000-строчного эпоса на тайваньском языке",
+    "description": "В 1987 году 32-летний Линь Янминь написал стихотворение «Нельзя презирать Тайвань», которое позже стало песней. В 1991 году Сюй Цзинчунь получила за неё премию Золотого кубка, а Линь Янминь был признан лучшим автором текста, хотя и не пришел на награждение. Его эпос «Слезы румян» состоит из 9000 строк — это самое длинное произведение в истории тайваньской литературы.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/lin-yang-min",
@@ -175790,6 +175984,19 @@
     "path": "ru/Economy/mask-national-team.md",
     "lang": "ru",
     "categorySlug": "economy"
+  },
+  {
+    "title": "Мацзу — международный остров искусств: музей без выставочных залов, использующий весь архипелаг в качестве площадки",
+    "description": "Произведения искусства размещены на птицефабриках, в продуктовых лавках, в ресторанах, куда можно попасть только по предварительной записи, и даже на пароме, следующем на Наньгань. Международный остров искусств Мацзу, организованный совместно правительством уезда Ляньцзян и Всекитайской культурной ассоциацией, за десять лет провел пять выставок, рассредоточенных по четырем уездам и пяти островам. Не построив ни одного собственного выставочного зала, проект использует бывшие военные туннели, армейские кинотеатры, магазины и пассажирские суда в качестве выставочных пространств, а время работы приурочено к графику местных заведений. Это наиболее наглядное воплощение концепции «острова-музея», о которой говорит глава уезда, и в этих заимствованных пространствах искусство уже давно ведет свой диалог.",
+    "category": "Art",
+    "tags": [],
+    "url": "https://taiwan.md/ru/art/matsu-biennial",
+    "readingTime": 17,
+    "featured": false,
+    "date": "2026-08-05",
+    "path": "ru/Art/matsu-biennial.md",
+    "lang": "ru",
+    "categorySlug": "art"
   },
   {
     "title": "Машина для термозаварки напитков: от вдохновения миской супа из дайкона до технологического фундамента глобального хэньяоинь",
@@ -177091,19 +177298,6 @@
     "path": "ru/Geography/offshore-islands-and-maritime-culture.md",
     "lang": "ru",
     "categorySlug": "geography"
-  },
-  {
-    "title": "Острова Мацзу как международный фестиваль искусства: музей без стен, остров в качестве выставочного пространства",
-    "description": "Работы размещены в птичнике, магазине, на паме и в одной из них на борту корабля. Архипелаг Мацзу во время каждого фестиваля превращается в огромный музей без специальных зданий и стен, организуемый уездным правительством Ляньцзяна и Центром китайской культуры.",
-    "category": "Art",
-    "tags": [],
-    "url": "https://taiwan.md/ru/art/matsu-biennial",
-    "readingTime": 17,
-    "featured": false,
-    "date": "2026-08-05",
-    "path": "ru/Art/matsu-biennial.md",
-    "lang": "ru",
-    "categorySlug": "art"
   },
   {
     "title": "От «Острова убийцы собак» к нулевому убийству: сорокалетний путь искупления Тайваня в области защиты животных",
@@ -179654,8 +179848,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "Сунь Юньсюань: инженер, осветивший путь Тайваня из тьмы",
-    "description": "От пятимесячного чуда восстановления электроснабжения на послевоенных руинах до прозорливости в ставке на полупроводниковую индустрию — Сунь Юньсюань заложил основы модернизации Тайваня, сочетая прагматизм инженера с неподкупностью.",
+    "title": "Сунь Юньсюань: инженер и глава правительства, осветивший путь Тайваня из тьмы",
+    "description": "От пятимесячного подвига по восстановлению электроснабжения на руинах после войны до стратегической ставки на полупроводниковую индустрию — Сунь Юньсюань заложил основы модернизации Тайваня своим прагматизмом и честностью.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/sun-yun-suan",
@@ -180265,12 +180459,12 @@
     "categorySlug": "music"
   },
   {
-    "title": "Тайваньская декоративная плитка: как товар из японских каталогов превратился в символ благополучия на крышах домов",
-    "description": "Тайваньская декоративная плитка — это импортная из Японии цветная рельефная глазурованная плитка периода японского правления, наиболее распространенная в 1915–1935 гг. Из промышленного товара она превратилась в символ богатства на фасадах домов. История о том, как Музей тайваньской декоративной плитки в Цзяи спасает эти артефакты ценой огромных усилий и споров.",
+    "title": "Тайваньская декоративная плитка: как товар из каталогов японских заводов превратился в символ благополучия на крышах домов",
+    "description": "Тайваньская декоративная плитка — это цветная рельефная глазурованная плитка, импортируемая из Японии в период японского правления (распространена в 1915–1935 гг.), производство которой прекратилось во время войны. Из серийного товара она превратилась в символ богатства на фасадах домов. История о том, как Музей тайваньской декоративной плитки в Цзяи спасает эти артефакты ценой огромных усилий и споров.",
     "category": "Culture",
     "tags": [],
     "url": "https://taiwan.md/ru/culture/taiwan-flower-tiles",
-    "readingTime": 7,
+    "readingTime": 11,
     "featured": false,
     "date": "2026-12-05",
     "path": "ru/Culture/taiwan-flower-tiles.md",
@@ -180781,8 +180975,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "Тайваньские журналы: от «Свободного Китая» до «Кяолианьчжи» — история чтения, где страницы перелистывались, а теперь пролистываются",
-    "description": "В 1960 году Лэй Чжэнь был посажен в тюрьму на 10 лет за журнал «Свободный Китай»; в 2024 году «Кяолианьчжи», сопровождавший 1,83 млн семей 35 лет, прекратил бумажные подписки; в 2025 году китайская версия «Читательского дайджеста» погасла через 60 лет после основания. То, что тайваньские читатели перелистывали, теперь они пролистывают пальцем.",
+    "title": "Тайваньские журналы: история чтения — от «Свободного Китая» до «Qiaolianzhi», которые перелистывали и пролистывали",
+    "description": "4 сентября 1960 года Лэй Чжэнь был приговорен к десяти годам тюремного заключения из-за журнала «Свободный Китай»; в августе 1979 года начал издаваться журнал «Прекрасный остров», тираж которого быстро достиг восьмидесяти тысяч экземпляров. В июне 1981 года был основан журнал «Тянься», учредитель Инь Юньпэн на тот момент работал корреспондентом Wall Street Journal на Тайване; 31 мая 2001 года на рынок вышла тайваньская версия журнала «Weekly News», которая прекратила печатное издание 4 апреля 2018 года. В январе 2024 года ежемесячник «Qiaolianzhi» объявил о прекращении подписки на печатную версию, завершив 35-летнюю историю с момента основания в 1989 году и сопровождая 1,83 миллиона семей; в июле 2025 года китайское издание Reader's Digest прекратит свое существование спустя 60 лет после основания.",
     "category": "Culture",
     "tags": [],
     "url": "https://taiwan.md/ru/culture/magazine",
@@ -184550,8 +184744,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "Чжэн Чэньгун",
-    "description": "Сын китайско-японского пирата, который шестнадцать лет противостоял Цин, девять месяцев штурмовал Тайвань, пять месяцев строил государство, а затем внезапно умер в тридцать семь лет — его имя до сих пор претендуют четыре режима.",
+    "title": "Чжэн Чэнгун",
+    "description": "Сын пирата, наполовину японец, завоеватель Тайваня и основатель государства — его имя оспаривают четыре режима",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/koxinga",
@@ -185058,7 +185252,7 @@
   },
   {
     "title": "Шао Юлянь: хранитель наследия после эпохи Лю Минчжуаня и истинный создатель административного центра Тайбэя",
-    "description": "Был ли он виновником «свертывания реформ» или самым прагматичным финансовым управляющим Тайваня в эпоху Цин? После масштабных строек Лю Минчжуаня Шао Юлянь завершил строительство железной дороги от Тайбэя до Синьчжу в условиях крайнего дефицита и официально закрепил статус столицы провинции за Тайбэем, оставив потомкам сложную дискуссию: является ли сохранение стабильности регрессом или иным, более реалистичным подходом к управлению.",
+    "description": "Был ли он виновником «свертывания реформ» или самым прагматичным финансовым управляющим Тайваня в эпоху Цин? После масштабных строек Лю Минчжуаня Шао Юлянь завершил строительство железной дороги от Тайбэя до Синьчжу в условиях крайнего дефицита и официально закрепил статус столицы провинции за Тайбэем, оставив историкам вопрос: было ли его правление регрессом или иным, более реалистичным подходом к управлению.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ru/people/shao-you-lian",
@@ -191892,7 +192086,7 @@
   },
   {
     "title": "تشنغ تشنغ غونغ (Zheng Chenggong)",
-    "description": "ابن قرصان من أصل صيني ياباني، قاوم سلالة تشينغ لستة عشر عامًا، وغزا تايوان في تسعة أشهر، وأسس دولة في خمسة أشهر، ثم توفي فجأة في سن السابعة والثلاثين — اسمٌ تتنازع عليه أربعة أنظمة سياسية حتى اليوم.",
+    "description": "ابن قرصان من أصول صينية ويابانية، قاوم سلالة تشينغ لستة عشر عامًا، وغزا تايوان في تسعة أشهر، وأسس دولة في خمسة أشهر، ثم مات فجأة في سن السابعة والثلاثين — اسمٌ تتنافس عليه أربعة أنظمة سياسية حتى اليوم.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/koxinga",
@@ -196296,8 +196490,8 @@
     "categorySlug": "nature"
   },
   {
-    "title": "شاو يو ليان: الحارس الذي حافظ على المكتسبات بعد بريق ليو مينغ تشوان، والراسخ الحقيقي لعاصمة تايوان",
-    "description": "هل كان \"المذنب\" الذي أنهى الإصلاحات الجديدة، أم كان الحارس المالي الأكثر واقعية في تايوان إبان عهد أسرة تشينغ؟ بعد طفرة البناء التي قادها ليو مينغ تشوان، أتم شاو يو ليان تشغيل السكك الحديدية من تايبيه إلى هسينشو وسط ضائقة مالية شديدة، وثبّت عاصمة المقاطعة رسميًا في تايبيه، تاركًا وراءه جدلًا تاريخيًا: هل كان الحفاظ على المكتسبات تراجعًا، أم نوعًا آخر من الحكم الأكثر واقعية؟",
+    "title": "شاو يو ليان: الحارس الذي حافظ على المكتسبات بعد بريق ليو مينغ تشوان، والمثبت الحقيقي لعاصمة تايوان",
+    "description": "هل كان \"المذنب\" الذي أنهى الإصلاحات الجديدة، أم كان الحارس المالي الأكثر واقعية في تايوان خلال عهد أسرة تشينغ؟ بعد طموحات ليو مينغ تشوان العمرانية الضخمة، أتم شاو يو ليان تشغيل السكك الحديدية من تايبيه إلى هسينشو وسط ضائقة مالية شديدة، وثبّت عاصمة المقاطعة رسميًا في تايبيه، تاركًا وراءه جدلًا تاريخيًا: هل كان الحفاظ على المكتسبات تراجعًا، أم نوعًا آخر من الحكم الأكثر واقعية؟",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/shao-you-lian",
@@ -196816,7 +197010,7 @@
     "categorySlug": "people"
   },
   {
-    "title": "شي لانغ: من قائد في جيش عائلة تشنغ إلى جنرال لجيش أسرة تشينغ؛ لم يكن بمفرده من قرر مصير تايوان",
+    "title": "شي لانغ: من قائد في جيش عائلة تشنغ إلى جنرال لجيش أسرة تشينغ، لم يكن بمفرده من قرر مصير تايوان",
     "description": "في معركة بنغهو البحرية عام 1683، قاد شي لانغ قوات تشينغ لهزيمة أسطول عائلة تشنغ؛ لكن هذا القائد الذي انتقل من خدمة تشنغ تشنغ غونغ إلى البلاط الإمبراطوري لأسرة تشينغ، لم يترك جدلاً في ساحة المعركة فحسب، بل في مدى استحقاق تايوان للبقاء ومن يملك الحق في كتابة هذا التاريخ.",
     "category": "People",
     "tags": [
@@ -196924,8 +197118,8 @@
     "categorySlug": "geography"
   },
   {
-    "title": "شيلين: أرض كيتاغالان، معبد صراع تشانغ-تشوان، والليلة الأكثر ازدحامًا في تايبيه",
-    "description": "في السابعة والنصف مساءً، سياح كوريون يلتقطون صور السيلفي مع الدجاج المقلي الضخم عند مدخل سوق شيلين الليلي، بينما يقف معبد تسي شيان في رقم 84 شارع دا نان منذ عام 1796 ويكمل 230 عامًا في 2026. عام 1859 حرق أهل تشوان تشو شارع تشي لان القديم، وعام 1860 رسم بان يونغ تشينغ الشوارع الأربع المستقيمة حول المعبد. 1909 بنى اليابانيون سوقًا مقابل المعبد، 1955 افتتح مسرح يانغ مينغ، 1992 اخترع دجاج هوت ستار في تايتشونغ، 1999 دخل شيلين. 2002 أزيلت الأكواخ، 2011 افتتح السوق الجديد، الشارع السفلي للمأكولات يعمل بنوبتين من الفجر للمساء. المعبد لا يزال في مكانه، لكن تحت قدميه تتعاقب مدينتان كل يوم.",
+    "title": "شيلين: أرض شعب الكيداجراند، ومعبد نزاعات تشانغ-تشوان، وأكثر الأسواق الليلية ازدحامًا في تايبيه كل مساء",
+    "description": "في السابعة والنصف مساءً، يلتقط سياح كوريون صورًا ذاتية مع قطع الدجاج المقلي الضخمة عند تقاطع سوق شيلين الليلي؛ وبجانبهم، يقف معبد تسي-تشين (Cixian Temple) في شارع دานان رقم 84 صامدًا منذ عام 1796 (السنة الأولى من عهد جييا تشينغ)، ليتم عام 2026 مئتي وثلاثين عامًا من عمره. في عام 1859 (السنة التاسعة من عهد شيان فنغ)، طُرد سكان تشانغتشو من هذا الشارع على يد سكان تشوانتشو، وفي عام 1860 (سنة غينغ شين)، قام بان يونغ-تشينغ بتخطيط أربعة شوارع مستقيمة في منطقة شيا شو لين: شارع داتونغ، وشارع دانان، وشارع داشي، وشارع دابي، واضعًا المعبد في المركز تمامًا. في عام 1909، بنى اليابانيون سوقًا مقابل المعبد؛ وفي عام 1955، افتتح سينما يانغمينغ في شارع وينلين؛ وفي عام 1992، اختُرعت قطع الدجاج الضخمة \"هاو دا دا\" في تايتشونغ ثم انتقلت إلى شيلين عام 1999. في عام 2002، أُزيلت الأكواخ التي أضيفت بعد الحرب؛ وفي عام 2011، افتتح السوق الجديد وبدأ تشغيل ممر الطعام تحت الأرض بنظام المناوبات من الصباح حتى المساء. لا يزال المعبد في مكانه الأصلي، لكن تحت قدميك تتناوب مدينتان كل يوم.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ar/geography/shilin",
@@ -197093,8 +197287,8 @@
     "categorySlug": "technology"
   },
   {
-    "title": "صناعة أشباه الموصلات: من نقل تكنولوجيا RCA إلى نيتريد الغاليوم والتغليف الكمي - 50 عاماً من ثورة المواد",
-    "description": "في عام 1973، أنفق معهد بحوث التكنولوجيا الصناعية (ITRI) 4.5 مليون دولار لشراء تكنولوجيا الدوائر المتكاملة من شركة RCA الأمريكية، وأرسل 19 مهندساً إلى الولايات المتحدة للتدريب؛ أصبحت هذه التكلفة أول حجر أساس لمملكة أشباه الموصلات في تايوان. في عام 1987، أسس موريس تشانغ شركة TSMC، رائداً نموذج التصنيع النقي (Pure-play Foundry) الذي لم يسبق له مثيل؛ وبعد أربعين عاماً، تقدمت تايوان عالمياً بإنتاج 2 نانومتر بكميات كبيرة في كاوهسيونغ، وصغّر نيتريد الغاليوم رأس الشحن السريع خاصتك، ودعم تغليف CoWoS رقائق الذكاء الاصطناعي لـ NVIDIA، وامتدت ساحة المعركة التالية إلى الرقائق الكمية وعلوم المواد، لكن موقع التصنيع التعاقدي في العصر الكمي لم تحسمه تايوان بعد.",
+    "title": "صناعة أشباه الموصلات: ثورة المواد على مدار 50 عاماً، من نقل تقنية RCA إلى نتريد الغاليوم والتغليف الكمي",
+    "description": "في عام 1973، أنفق معهد البحث في تايوان (ITRI) 4.5 مليون دولار أمريكي لشراء تقنيات الدوائر المتكاملة من شركة RCA الأمريكية، وأرسل 19 مهندساً إلى الولايات المتحدة للتدريب، لتصبح هذه الرسوم الدراسية حجر الزاوية الأول لمملكة أشباه الموصلات في تايوان. وفي عام 1987، أسس موريس تشان شركة TSMC، مبتكراً نموذج التصنيع التعاقدي الصرف غير المسبوق. وبعد أربعين عاماً، تقود تايوان العالم بإنتاج تقنية 2 نانومتر على نطاق تجاري في كاوهسيونغ؛ بينما يعمل نتريد الغاليوم على تصغير رؤوس الشحن السريع، ويدعم تغليف CoWoS رقائق الذكاء الاصطناعي لشركة NVIDIA. لقد امتدت ساحة المعركة التالية إلى الرقائق الكمية وعلم المواد، لكن تايوان لم تحسم بعد موقعها في التصنيع لعصر الكم.",
     "category": "Technology",
     "tags": [],
     "url": "https://taiwan.md/ar/technology/taiwan-semiconductor-industry",
@@ -197351,6 +197545,19 @@
     "path": "ar/Culture/elder-greeting-images.md",
     "lang": "ar",
     "categorySlug": "culture"
+  },
+  {
+    "title": "ضفدع شجر تشولو: موجود فقط في سهول يونلينغ-جياي-تنان، ومنزله على خرائط المطورين العقاريين",
+    "description": "في عام 2007، خُطط لبناء مجمعات سكنية في مصنع سكر قديم في سانكان ديان بتانان، لكن الباحث وو رين بانج سمع نقيق ضفادع غريبًا هناك. اكتُشف ضفدع شجر تشولو (Zhuluo tree frog) في جياي عام 1992 وأُعلن كنوع جديد عام 1995؛ يعيش فقط في غابات الخيزران والبساتين في سهول يونلينغ-جياي-تنان، واسمه العلمي يشير صراحةً إلى ارتباطه بالأراضي الزراعية. نجاح حمايته لا يعتمد على المناطق المحمية، بل على رغبة مزارعي الخيزران في الحفاظ على غاباتهم.",
+    "category": "Nature",
+    "tags": [],
+    "url": "https://taiwan.md/ar/nature/farmland-green-treefrog",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-17",
+    "path": "ar/Nature/farmland-green-treefrog.md",
+    "lang": "ar",
+    "categorySlug": "nature"
   },
   {
     "title": "طائرة يونغ ينغ التدريبية المتقدمة: المرة الثانية التي تصنع فيها دولة طائرتها بنفسها، بفاصل ثلاثين سنة",
@@ -197708,6 +197915,19 @@
     "path": "ar/Lifestyle/dialysis.md",
     "lang": "ar",
     "categorySlug": "lifestyle"
+  },
+  {
+    "title": "غو-جي (Guaji): من مشروع \"انتخاب رئيس الحي\" إلى إغلاق قناة \"لا تشاهد أثناء العمل\"، ماذا تركت التجربة السياسية؟",
+    "description": "حول غو-جي مشروعه الذي كان يهدف لإنتاج برنامج واقع عن انتخابات رؤساء الأحياء إلى تجربة ديمقراطية انتقلت من الإنترنت إلى البرلمان. قصته لا تتعلق فقط بمشاركة المؤثرين في السياسة، بل بكيفية تحول الكاريزما الشخصية إلى تواصل عام، وكيف يمكن لفريق محتوى أن يستنزف بين تدفق المشاهدات، والمواقف السياسية، والتكاليف التنظيمية.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/ar/people/froggy-chiu",
+    "readingTime": 12,
+    "featured": false,
+    "date": "2026-08-17",
+    "path": "ar/People/froggy-chiu.md",
+    "lang": "ar",
+    "categorySlug": "people"
   },
   {
     "title": "غوا باو: من \"هو كا تي\" في فوتشو إلى رمز ميشلان في باو لندن",
@@ -199588,8 +199808,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "لين يانغ-مين: مؤلف \"لا تشتكِ من تايوان\" وصاحب الملحمة التايوانية المكونة من 9000 سطر",
-    "description": "في عام 1987، كتب لين يانغ-مين (Lin Yang-min) قصيدة \"لا تشتكِ من تايوان\" التي لحنت لاحقًا، وغنيت في احتفالات اليوم الوطني لعام 2016. وفي عام 1991، فازت شو جينغ-شون (Xu Jingchun) بجائزة أفضل مغنية باللغة التايوانية عن هذه الأغنية، بينما نال لين جائزة أفضل كاتب كلمات للأغاني بلهجة محلية لكنه لم يحضر لتسلمها. وتعد ملحمته \"دموع الياقوت\" (Yanzhi Lei) أطول قصيدة في تاريخ الأدب التايواني بـ 9000 سطر و110 ألف كلمة.",
+    "title": "لين يانغ-مين: مؤلف \"لا تذم تايوان\" وصاحب الملحمة التايوانية المكونة من 9000 سطر",
+    "description": "في عام 1987، كتب لين يانغ-مين (Lin Yang-min) قصيدة \"لا تذم تايوان\" التي لحنت لاحقًا وغنيت في احتفالات اليوم الوطني لجمهورية الصين (تايوان). وفي عام 1991، فازت شو جينغ-شون (Xu Jing-chun) بجائزة أفضل مغنية باللغة التايوانية عن هذه الأغنية، بينما نال لين جائزة أفضل كاتب كلمات للأغاني بلهجة محلية لكنه لم يحضر لاستلامها. وتعد ملحمته \"دموع الياقوت\" (Yanzhi Lei) أطول قصيدة في تاريخ الأدب التايواني بـ 9000 سطر و110 ألف كلمة.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/lin-yang-min",
@@ -199705,8 +199925,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "ليو مينغ تشوان: من أضاء أول مصباح كهربائي في تايوان، رائد التحديث الذي ركض وسط السلطة والجدل",
-    "description": "من ابن مهرب ملح إلى أول حاكم عام لتايوان، دفع ليو مينغ تشوان في ست سنوات بتطوير السكك الحديدية والبريد، وأضاء أول مصباح كهربائي في تايبيه ضمن إمبراطورية تشينغ الكبرى. غير أن قراره الاستراتيجي «الانسحاب من كيلونغ لنجدة هووي» وسياساته المتسرعة في «تهدئة السكان الأصليين» وإصلاح سجلات الأراضي، تركت جدلاً عميقاً وظلالاً في مجرى التاريخ.",
+    "title": "ليو مينغ-تشوان (Liu Ming-chuan): الرجل الذي أضاء أول مصباح في تايوان، رائد التحديث الذي ركض بين السلطة والجدل",
+    "description": "من ابن تاجر ملح إلى أول حاكم لتايوان، لم يكتفِ ليو مينغ-تشوان خلال سنواته الست في الجزيرة بدفع عجلة السكك الحديدية والبريد فحسب، بل أضاء أيضًا أول مصباح كهربائي في مدينة تايبيه تحت حكم سلالة تشينغ. ومع ذلك، فإن قراراته الاستراتيجية بـ \"الانسحاب من كيلون لدعم شنغهاي\" وسياساته المتسرعة تجاه السكان الأصليين والضرائب تركت نقاشات وظلالًا عميقة في التاريخ.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ar/people/liu-mingchuan",
@@ -201612,6 +201832,25 @@
     "categorySlug": "technology"
   },
   {
+    "title": "ناكاشي: المغني أصبح الزبون، بينما لا يزال العازفون ينتظرون الأغنية التالية في الغرفة الخاصة",
+    "description": "في غرف فندق بين وانغ (Binwang) بشارع نانجينغ الغربي، يمسك الزبائن بالميكروفونات ويسبقون الإيقاع، لكن معلم الكيبورد لي شينغ تشوان (Li Shengquan)، الذي يعمل منذ أكثر من ثلاثين عامًا، يستطيع مواكبتهم. هذه المهنة المستوحاة من المصطلح الياباني \"ناغاشي\" (Nagashi) بلغت ذروتها في نزل ينابيع بيتو (Beitou) الساخنة بين الستينيات والثمانينيات، حيث كان الموسيقيون يتنقلون بين الغرف الخاصة حاملين آلاف الأغاني باللغات الصينية والتايوانية واليابانية. ومع إلغاء الدعارة عام 1979 وظهور الكاريوكي، تغير مصيرها؛ تحول المغني من فنان إلى زبون، بينما ظل العازفون في الغرف ينتظرون الطلب التالي؛ المهارة لا تزال موجودة، لكن النظام لم يواكبها بعد.",
+    "category": "Music",
+    "tags": [
+      "ناكاشي",
+      "بيتو",
+      "الأغاني التايوانية",
+      "الغناء المتجول",
+      "كاريوكي"
+    ],
+    "url": "https://taiwan.md/ar/music/nakashi",
+    "readingTime": 8,
+    "featured": false,
+    "date": "2026-12-16",
+    "path": "ar/Music/nakashi.md",
+    "lang": "ar",
+    "categorySlug": "music"
+  },
+  {
     "title": "نام مين-جونغ",
     "description": "عضوة فرقة تشجيع كورية، تشكل مع لي آه-يونغ ولي جو-أون المحور الأساسي للاعبات الكوريات في فريق Fubon Angels. كلمتها المفتاحية ليست الانتشار السريع، بل الاستمرارية: ففي عام 2026، عندما استمر فريق Fubon في اعتماد التشكيلة الأساسية من اللاعبات الكوريات، كانت لا تزال ضمن المجموعة الرئيسية، مما يعني أن دورها أصبح جزءاً مؤسسياً وليس مجرد تجربة سوقية قصيرة المدى. خلال المؤتمر الصحفي لبداية الموسم، قامت العديد من العضوات الكوريات بإلقاء التحية باللغة الصينية، بينما قدمت هي نفسها باللغة التايوانية. لقد جعلت مفهوم \"اللاعبات الكوريات\" أقل شعوراً بالمؤقت وأكثر شعوراً بالروتين المهني؛ فبينما كانت الموجة الأولى من اللاعبات الكوريات تمثل عنصر المفاجأة، فإن موجتها هي تمثل الوضع الطبيعي، والوضع الطبيعي هو القوة الحقيقية التي تغير البنية الثقافية.",
     "category": "People",
@@ -201781,8 +202020,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "نظام المناطق المناظر الطبيعية الوطنية في تايوان",
-    "description": "نظام المناطق المناظر الطبيعية الوطنية الذي يرتكز بشكل أساسي على التطوير السياحي، بدأ من الزاوية الشمالية الشرقية في عام 1984. تضم هذه المناطق اليوم حوالي 700,000 هكتار من المساحات البحرية والبرية موزعة على 13 منطقة، تم إنشاء 11 منها بين عامي 1995 و2005. وبخلاف المتنزهات الوطنية التي تركز على الحماية البيئية، تُدار هذه المناطق من قبل إدارة السياحة التابعة لوزارة النقل والاتصالات، وتتمثل مهمتها الأولى في السياحة: فقد استقطبت منطقة أليشان 5.47 مليون زائر في عام 2023، وحققت عوائد سياحية بلغت حوالي 11.8 مليار دولار تايواني جديد، بينما يوجد في تشينغ جينغ 134 نزلًا للإقامة فقط 34 منها مرخصة قانونيًا، حيث تُصرف مياه الصرف الصحي مباشرة في نهر تشوشوي. إن كيفية تحقيق التوازن بين الربح والحماية يمثل أكبر تحدٍ إداري واجه السياحة في تايوان على مدار 40 عامًا.",
+    "title": "نظام المناطق الطبيعية الوطنية في تايوان",
+    "description": "نظام للمناطق الطبيعية يرتكز على التطوير السياحي؛ بدأ من الزاوية الشمالية الشرقية عام 1984، ويغطي اليوم 13 منطقة بمساحة 700 ألف هكتار بحري وبري. تختلف عن المتنزهات الوطنية بكونها تُدار من قبل إدارة السياحة بوزارة النقل، ومهمتها الأولى هي السياحة.",
     "category": "Geography",
     "tags": [],
     "url": "https://taiwan.md/ar/geography/national-scenic-area-system",
@@ -206785,7 +207024,7 @@
   },
   {
     "title": "झेंग चेंगगोंग (Zheng Chenggong)",
-    "description": "एक जापानी-चीनी मिश्रित समुद्री डाकू का पुत्र, जिसने किंग राजवंश के खिलाफ 16 वर्ष, ताइवान पर आक्रमण में 9 महीने और एक राष्ट्र बनाने में 5 महीने लगाए, और फिर 37 वर्ष की आयु में अचानक मृत्यु हो गई—उसका नाम आज भी चार अलग-अलग शासनों द्वारा अपनाए जाने के लिए संघर्ष कर रहा है।",
+    "description": "एक चीनी-जापानी मिश्रित समुद्री डाकू का पुत्र, जिसने किंग राजवंश के विरुद्ध 16 वर्ष, ताइवान पर आक्रमण में 9 महीने और एक राष्ट्र के निर्माण में 5 महीने लगाए, और फिर 37 वर्ष की आयु में अचानक मृत्यु हो गई—उसका नाम आज भी चार अलग-अलग शासन व्यवस्थाओं द्वारा अपनाए जाने के लिए संघर्ष कर रहा है।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/koxinga",
@@ -214913,8 +215152,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "माझु अंतर्राष्ट्रीय कला द्वीप: एक संग्रहालय के बिना एक आर्ट गैलरी, जो पूरे द्वीपसमूह को प्रदर्शनी स्थल के रूप में उपयोग करती है",
-    "description": "कलाकृतियाँ मुर्गीपालन के खेत, किराने की दुकान, एक रेस्तरां में जहाँ आपको पहले से बुकिंग करनी पड़ती है, और नानगान जाने वाले जहाज पर रखी गई हैं। लियनजियांग काउंटी सरकार और चीनी सांस्कृतिक संघ द्वारा संयुक्त रूप से आयोजित माझु अंतर्राष्ट्रीय कला द्वीप, दस वर्षों में पाँच संस्करणों के साथ चार टाउनशिप और पाँच द्वीपों में बिखरा हुआ है। इसने अपने लिए कोई संग्रहालय नहीं बनाया है, बल्कि युद्ध के समय की सुरंगें, सैन्य सिनेमा हॉल, दुकानें और नाव सेवाएँ सभी को प्रदर्शनी स्थल के रूप में उपयोग किया है, खुलने का समय दुकानों के साथ बदलता रहता है। यह काउंटी प्रशासक द्वारा कहा गया \"द्वीप संग्रहालय\" का सबसे ठोस रूप है, और उन उधार लिए गए स्थानों में, लोग पहले से ही बातें कर रहे हैं।",
+    "title": "मात्सु अंतर्राष्ट्रीय कला द्वीप: एक ऐसा संग्रहालय जिसमें कोई प्रदर्शनी हॉल नहीं है, जिसने पूरे द्वीप समूह को ही प्रदर्शनी स्थल के रूप में उधार ले लिया है",
+    "description": "कलाकृतियाँ पोल्ट्री फार्म, किराना दुकानों, एक ऐसे रेस्तरां में रखी गई हैं जहाँ प्रवेश के लिए पहले से आरक्षण करना आवश्यक है, और एक कृति तो नानगान जाने वाली नाव पर भी है। लियनजियांग काउंटी सरकार और चाइना कल्चरल एसोसिएशन द्वारा संयुक्त रूप से आयोजित मात्सु अंतर्राष्ट्रीय कला द्वीप, पिछले दस वर्षों में पांच सत्रों में चार टापुओं और पांच गांवों में फैला हुआ है। इसने अपने लिए कोई प्रदर्शनी हॉल नहीं बनाया है; इसके बजाय, युद्ध के पुराने टनल, सैन्य सिनेमाघर, स्थानीय दुकानें और नाव सेवाओं को प्रदर्शनी स्थल के रूप में उधार लिया गया है, और इनके खुलने का समय स्थानीय दुकानों के समय पर निर्भर करता है। यह काउंटी मजिस्ट्रेट द्वारा वर्णित 'द्वीप संग्रहालय' का सबसे मूर्त रूप है, और उन उधार लिए गए स्थानों में, कला पहले से ही संवाद कर रही है।",
     "category": "Art",
     "tags": [],
     "url": "https://taiwan.md/hi/art/matsu-biennial",
@@ -216552,8 +216791,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "लिन यांग-मिन: 〈वू-थोंग-शिएन-ताइवान〉 के लेखक और 9,000 पंक्तियों का एक ताइवानी महाकाव्य",
-    "description": "1987 में, 32 वर्षीय लिन यांग-मिन ने 〈वू-थोंग-शिएन-ताइवान〉 लिखा, जिसे बाद में गीत में ढाल दिया गया और वर्ष 2016 के राष्ट्रीय दिवस समारोहों में भी गाया गया। 1991 में शु जिंग-चुन ने इस गीत के लिए सर्वश्रेष्ठ ताइवानी गायिका का गोल्डन रिकॉर्ड पुरस्कार जीता, जबकि गीतकार लिन यांग-मिन को सर्वश्रेष्ठ बोली गीतकार का पुरस्कार मिला, लेकिन वे पुरस्कार लेने नहीं गए। उनका ताइवानी महाकाव्य \"यैनज़ी लुई\" (胭脂淚) 9,000 पंक्तियों और 1.1 लाख शब्दों का है, जो ताइवान के साहित्यिक इतिहास की सबसे लंबी कविता है। 1991 में उन्होंने लिन ज़ोंग-युआन और हुआंग जिन-लियन के साथ ''फैनशु पोएट्री सोसाइटी'' की स्थापना की, जो मातृभाषा में लेखन का समर्थन करने वाला ताइवान का पहला समूह था।",
+    "title": "लिन यांग-मिन: 〈वू-थोंग शिएन ताइवान〉 के लेखक और 9,000 पंक्तियों का एक ताइवानी महाकाव्य",
+    "description": "1987 में, 32 वर्षीय लिन यांग-मिन ने 〈वू-थोंग शिएन ताइवान〉 लिखा, जिसे बाद में गीत में ढाल दिया गया और गणतंत्र वर्ष 105 के राष्ट्रीय दिवस समारोह में भी गाया गया। 1991 में शु जिंग-चुन ने इस गीत के लिए सर्वश्रेष्ठ ताइवानी गायिका का गोल्डन डिस्क पुरस्कार जीता, और इसके गीतकार लिन यांग-मिन को सर्वश्रेष्ठ बोली (डायलेक्ट) गीतकार का पुरस्कार मिला, लेकिन वे पुरस्कार लेने नहीं गए। उनका लिखा ताइवानी महाकाव्य \"यैन झी लुई\" (胭脂淚) 9,000 पंक्तियों और 1.1 लाख शब्दों का है, जो ताइवान के साहित्यिक इतिहास की सबसे लंबी कविता है। 1991 में उन्होंने लिन ज़ोंग-युआन और हुआंग जिन-लियन आदि के साथ ''फैन-शू पोएट्री सोसाइटी'' की स्थापना की, जो मातृभाषा में लेखन का समर्थन करने वाला ताइवान का पहला समूह था।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/lin-yang-min",
@@ -216776,8 +217015,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "लियू मिंग-चुआन (Liu Ming-chuan): ताइवान का पहला बिजली का बल्ब जलाने वाले, सत्ता और विवादों के बीच दौड़ते आधुनिकीकरण के अग्रदूत",
-    "description": "एक नमक व्यापारी के पुत्र से लेकर ताइवान के पहले गवर्नर तक, लियू मिंग-चुआन ने अपने छह वर्षों के कार्यकाल में न केवल रेलवे और डाक सेवा को बढ़ावा दिया, बल्कि ताइपे शहर में किंग साम्राज्य का पहला बिजली का बल्ब भी जलाया। हालाँकि, उनके \"कीलोंग को छोड़कर हुवेई की रक्षा करने\" के रणनीतिक निर्णय और जल्दबाजी वाली स्वदेशी जनजातियों के प्रबंधन तथा कर नीतियों ने इतिहास में गहरी बहस और छाया भी छोड़ी है।",
+    "title": "लियू मिंग-चुआन: ताइवान का पहला बिजली का बल्ब जलाने वाले, सत्ता और विवादों के बीच दौड़ते आधुनिकीकरण के अग्रदूत",
+    "description": "एक नमक व्यापारी के पुत्र से लेकर ताइवान के पहले गवर्नर तक, लियू मिंग-चुआन ने अपने छह वर्षों के कार्यकाल में न केवल रेलवे और डाक सेवा को बढ़ावा दिया, बल्कि ताइपे शहर में किंग साम्राज्य का पहला बिजली का बल्ब भी जलाया। हालाँकि, उनके \"कीलोंग को छोड़कर हुवेई की रक्षा करने\" के रणनीतिक निर्णय और जल्दबाजी में लिए गए स्वदेशी जनजातियों के प्रबंधन एवं कर नीतियों ने इतिहास में गहरी बहस और विवाद भी पैदा किए।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/liu-mingchuan",
@@ -217988,8 +218227,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "शाओ यू-लियन: लियू मिंग-चुआन के गौरवशाली युग के बाद के संरक्षक और ताइपे को वास्तविक राजधानी बनाने वाले सूत्रधार",
-    "description": "क्या उन्हें इतिहास में \"नए सुधारों को समाप्त करने वाले\" अपराधी के रूप में देखा जाना चाहिए, या वे किंग राजवंश के दौरान ताइवान के सबसे व्यावहारिक राजकोषीय रक्षक थे? लियू मिंग-चुआन के बड़े निर्माण कार्यों के बाद, शाओ यू-लियन ने अत्यधिक वित्तीय संकट के बीच ताइपे से ह्सिनचू तक रेलवे का संचालन पूरा किया और ताइवान की राजधानी को आधिकारिक रूप से ताइपे में स्थापित किया।",
+    "title": "शाओ यू-लियान: लियू मिंग-चुआन के गौरवशाली युग के बाद व्यवस्था को संभालने वाले और ताइपे को वास्तविक राजधानी बनाने वाले प्रशासक",
+    "description": "क्या उन्हें इतिहास ने \"नए सुधारों को समाप्त करने\" वाले अपराधी के रूप में चिह्नित किया है, या वे किंग राजवंश के दौरान ताइवान के सबसे व्यावहारिक राजकोषीय संरक्षक थे? लियू मिंग-चुआन के बड़े निर्माण कार्यों के बाद, शाओ यू-लियान ने अत्यधिक वित्तीय संकट के बीच ताइपे से ह्सिनचू तक रेलवे का संचालन पूरा किया और ताइवान की राजधानी को आधिकारिक रूप से ताइपे में स्थापित किया।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/shao-you-lian",
@@ -218216,8 +218455,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "शी लांग: झेंग राजवंश के सेनापति से किंग सेना के मुख्य जनरल तक, ताइवान का भविष्य अकेले तय नहीं किया जा सकता था",
-    "description": "1683 के पेंगहू समुद्री युद्ध में शी लांग ने किंग सेना का नेतृत्व करते हुए झेंग नौसेना को हराया; लेकिन झेंग चेंग-गोंग के अधीन से किंग दरबार तक पहुँचने वाले इस जनरल की असली बहस केवल युद्ध के मैदान तक सीमित नहीं है, बल्कि इसमें यह भी शामिल है कि क्या ताइवान पर अधिकार करना उचित था और इस इतिहास को लिखने का अधिकार किसके पास है।",
+    "title": "शी लांग: झेंग राजवंश के सेनापति से किंग सेना के मुख्य कमांडर तक, ताइवान का भविष्य अकेले तय नहीं किया जा सकता था",
+    "description": "1683 के पेंगहू समुद्री युद्ध में, शी लांग ने किंग सेना का नेतृत्व करते हुए झेंग नौसेना को हराया; लेकिन झेंग चेंग-गोंग के अधीन से किंग दरबार तक पहुँचने वाले इस जनरल की असली बहस केवल युद्धक्षेत्र तक सीमित नहीं है, बल्कि यह भी है कि क्या ताइवान पर कब्जा करना उचित था और इस इतिहास को लिखने का अधिकार किसके पास है।",
     "category": "People",
     "tags": [
       "शी लांग",
@@ -218435,8 +218674,8 @@
     "categorySlug": "culture"
   },
   {
-    "title": "शोपी शॉपिंग: नारंगी साम्राज्य के विस्तार का इतिहास और डिजिटल समाज की बाजी",
-    "description": "2015 में ताइवान में आई शोपी ने मुफ्त शिपिंग सब्सिडी से PChome का साम्राज्य ढहाया, फिर 2,500 स्टोर-टू-स्टोर पॉइंट्स के साथ लॉजिस्टिक्स का लास्ट माइल अपने हाथ में ले लिया, अब कोरियाई कूपांग पीछे से पकड़ रहा है। नारंगी साइनबोर्ड अब गली-मोहल्ले तक पहुंच गए हैं, लेकिन टेंसेंट की हिस्सेदारी वाले मुख्यभूमि पूंजी के संदेह, लगातार उच्च-जोखिम मार्केटप्लेस में शीर्ष पर रहने वाले धोखाधड़ी के छेद, और हर साल हजारों टन पैकेजिंग कचरा भी ताइवान के डिजिटल समाज में रह गए हैं।",
+    "title": "शॉपी (Shopee): नारंगी साम्राज्य के विस्तार का पथ और डिजिटल समाज का संघर्ष",
+    "description": "2015 में ताइवान में प्रवेश करने वाली शॉपी ने मोबाइल-फर्स्ट इंटरफेस और मुफ्त शिपिंग सब्सिडी के साथ ई-कॉमर्स युद्ध छेड़ दिया; 2020 के बाद यह लाइव-स्ट्रीमिंग सोशल कॉमर्स की ओर मुड़ गई, और 2024 तक शॉपी लाइव औसतन प्रति माह 35 करोड़ व्यूज आकर्षित कर रहा है। 2021 में शुरू हुई 'शॉपी स्टोर-टू-स्टोर' सेवा ने 2025 तक 2,500 से अधिक स्टोर खोल लिए हैं, और इसके पिकअप काउंटर 70% से अधिक डिलीवरी वॉल्यूम संभाल रहे हैं। इस सुविधा के पीछे, टेनसेंट (Tencent) की हिस्सेदारी को लेकर चीनी निवेश का संदेह, उच्च-जोखिम वाले मार्केटप्लेस में धोखाधड़ी के मामले और सालाना 50,000 टन से अधिक पैकेजिंग कचरे जैसी चुनौतियां बनी हुई हैं, जबकि 2024 से इसे दक्षिण कोरियाई कुपेंग (Coupang) से कड़ी चुनौती मिल रही है।",
     "category": "Economy",
     "tags": [],
     "url": "https://taiwan.md/hi/economy/shopee",
@@ -219026,7 +219265,7 @@
   },
   {
     "title": "सुन युन-शुआन: अंधेरे से ताइवान को रोशन करने वाले इंजीनियर प्रशासक",
-    "description": "युद्ध के बाद के मलबे में पांच महीने के भीतर बिजली बहाली के चमत्कार से लेकर सेमीकंडक्टर उद्योग पर दांव लगाने की दूरदर्शिता तक, सुन युन-शुआन ने एक इंजीनियर की व्यावहारिकता और ईमानदारी के साथ ताइवान के आधुनिकीकरण की नींव रखी।",
+    "description": "युद्ध के बाद के मलबे में बिजली बहाली के पांच महीने के चमत्कार से लेकर सेमीकंडक्टर उद्योग पर दांव लगाने की दूरदर्शिता तक, सुन युन-शुआन ने एक इंजीनियर की व्यावहारिकता और ईमानदारी के साथ ताइवान के आधुनिकीकरण की नींव रखी।",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/hi/people/sun-yun-suan",
@@ -220750,8 +220989,8 @@
     "categorySlug": "people"
   },
   {
-    "title": "구아지: '촌장 출마' 기획에서 '상반돈룩' 폐간까지, 정치 실험이 남긴 것",
-    "description": "구아지가 본래 리얼리티 쇼로 기획했던 '촌장 출마' 프로젝트를 의회로 진입한 민주주의 언박싱으로 발전시킨 과정. 그의 이야기는 단순히 유튜버의 정계 진출에 그치지 않고, 개인의 매력이 어떻게 공적 소통으로 전환되는지, 그리고 한 콘텐츠 팀이 트래픽·정치적 입장 표명·조직 운영 비용 사이에서 어떻게 소진되었는지를 보여준다.",
+    "title": "구아지(呱吉): '이장 선거' 기획에서 '출근할 땐 보지 마' 중단까지, 정치 실험이 남긴 것",
+    "description": "리얼리티 쇼로 기획했던 이장 선거 프로젝트를 인터넷에서 의회로 이어지는 '민주주의 언박싱'으로 발전시킨 구아지의 이야기. 유튜버의 정치 참여뿐만 아니라 개인의 매력이 공적 소통으로 변모하는 과정, 그리고 콘텐츠 팀이 트래픽과 정치적 입장 표명, 조직 비용 사이에서 어떻게 소진되는지를 다룬다.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ko/people/froggy-chiu",
@@ -221474,8 +221713,8 @@
     "categorySlug": "food"
   },
   {
-    "title": "남민정: 푸방에서 시즌을 넘겨 남은 한국 멤버",
-    "description": "‘단기 열기’를 프로 치어로 ‘예측 가능한 출연’으로 바꾼다.",
+    "title": "남민정",
+    "description": "한국인 치어리더로, 이아영, 이주은과 함께 푸방 가디언즈 Fubon Angels의 한국인 핵심 멤버를 구성하고 있다. 그녀의 키워드는 '폭발적 인기'가 아닌 '지속성'이다. 2026년 푸방이 한국인 핵심 전력을 유지할 때 여전히 주전 라인업에 포함되어 있다는 점은, 그녀의 역할이 단기적인 시장 실험을 넘어 하나의 제도로 정착되었음을 의미한다. 시즌 개막 기자회견에서 여러 한국인 멤버들이 중국어로 인사를 건네고, 그녀는 대만어(민남어)로 자기소개를 하기도 했다. 그녀는 '한국인 치어리더'라는 존재에서 일시적인 느낌을 걷어내고 직업적인 일상성을 부여했다. 첫 번째 한국인 치어리더 물결이 신선함이었다면, 그녀의 물결은 일상성(Normalcy)이며, 진정으로 문화 구조를 변화시키는 힘은 바로 이 일상성에서 나온다.",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ko/people/nam-min-jung",
@@ -224472,19 +224711,6 @@
     "path": "ko/Music/ktv-culture.md",
     "lang": "ko",
     "categorySlug": "music"
-  },
-  {
-    "title": "대만의 TikTok: 15초의 즐거움과 보이지 않는 인지전",
-    "description": "15초의 행복에서 보이지 않는 인지전까지. TikTok이 극도로 개인화된 알고리즘 추천과 \"바다 채우기 전술\"로 어떻게 대만 청소년의 세계관과 정치적 정체성을 조용히 재형성하고 있는가.",
-    "category": "Society",
-    "tags": [],
-    "url": "https://taiwan.md/ko/society/tiktok-in-taiwan",
-    "readingTime": 10,
-    "featured": false,
-    "date": "2026-04-12",
-    "path": "ko/Society/tiktok-in-taiwan.md",
-    "lang": "ko",
-    "categorySlug": "society"
   },
   {
     "title": "대만의 경조사와 인생 관습",
@@ -228351,19 +228577,6 @@
     "categorySlug": "culture"
   },
   {
-    "title": "사우롄(邵友濂): 유명전의 광채 뒤에 가려진 수성자, 그리고 타이베이 성도의 진정한 정착",
-    "description": "역사에는 '신정(新政)을 종결시킨 죄인'으로 기록되었으나, 그는 청대 타이완에서 가장 실무적이었던 재정 파수꾼이었는가? 유명전의 대규모 토목 공사 이후, 사우롄은 극도로 궁핍한 재정 상황 속에서도 타이베이-신주 구간 철도 운행을 완수하고 타이완 성도를 타이베이에 공식적으로 정착시켰다. 그는 후대에 '수성(守成)이란 퇴보인가, 아니면 현실에 더 가까운 통치인가'라는 난해한 논쟁을 남겼다.",
-    "category": "People",
-    "tags": [],
-    "url": "https://taiwan.md/ko/people/shao-you-lian",
-    "readingTime": 15,
-    "featured": false,
-    "date": "2026-06-16",
-    "path": "ko/People/shao-you-lian.md",
-    "lang": "ko",
-    "categorySlug": "people"
-  },
-  {
     "title": "사해유룡(四海遊龍): '무각와우'가 파는 군만두, 타이완 최초의 군만두 체인점은 어떻게 1위 자리를 내주었나",
     "description": "1992년 '무각와우(無殼蝸牛)' 운동 발기인 리싱창(李幸長)이 입법위원 선거에서 낙선하며 70여만 대만 달러의 채무를 지게 되자, 낮에는 교사로 일하고 밤에는 중허 황혼시장에서 노점을 운영했다. 이듬해 그는 선거 총괄 간사인 천우뎨오(陳武貂)와 함께 융허에 '사해유룡'을 설립하여 군만두 체인점의 시조로 불리며 10년 내 71개 매장을 확장했다. 그러나 점장 및 간부에게만 가맹을 허용하는 방식을 택한 결과, 5년 뒤 출발한 파팡윈지(八方雲集)에 추월당했고 이후 분가, 지분 분쟁, 경영권 다툼을 겪었다. 30년이 지난 지금 타이완 내 매장은 300여 개에 달하지만, 업계 선두는 이미 바뀌었다.",
     "category": "Economy",
@@ -228685,6 +228898,19 @@
     "featured": false,
     "date": "2026-04-27",
     "path": "ko/People/tony-hsiao-inside-founder.md",
+    "lang": "ko",
+    "categorySlug": "people"
+  },
+  {
+    "title": "샤오유롄(邵友濂): 류밍촨의 광채 뒤에 가려진 수성자, 그리고 타이베이 성도의 진정한 정착",
+    "description": "역사적으로 '신정(新政)을 종결시킨 죄인'으로 기록되었는가, 아니면 청대 타이완에서 가장 실무적이었던 재정 파수꾼이었는가? 류밍촨의 대규모 토목 공사 이후, 샤오유롄은 극심한 재정난 속에서도 타이베이-신주 구간 철도 운행을 완수하고 타이완 성도를 타이베이에 공식적으로 정착시켰다. 그는 후대에 '수성(守成)이란 퇴보인가, 아니면 현실에 더 가까운 통치 방식인가'라는 난해한 논쟁을 남겼다.",
+    "category": "People",
+    "tags": [],
+    "url": "https://taiwan.md/ko/people/shao-you-lian",
+    "readingTime": 15,
+    "featured": false,
+    "date": "2026-06-16",
+    "path": "ko/People/shao-you-lian.md",
     "lang": "ko",
     "categorySlug": "people"
   },
@@ -229340,7 +229566,7 @@
     "categorySlug": "food"
   },
   {
-    "title": "스랑(施琅): 정씨 세력의 부장에서 청군 주장으로, 타이완의 잔류 여부를 홀로 결정할 수는 없었다",
+    "title": "스랑(施琅): 정씨 세력의 부장에서 청군 주장으로, 타이완의 존치 여부를 홀로 결정할 수는 없었다",
     "description": "1683년 펑후 해전에서 스랑은 청군을 이끌고 정씨 수군을 격파했다. 하지만 정성공의 휘하에서 청 조정으로 넘어간 이 장군의 진정한 논쟁은 전장뿐만 아니라, 타이완을 남겨둘 가치가 있는지, 그리고 누가 이 역사를 기록할 권한이 있는지에 있다.",
     "category": "People",
     "tags": [
@@ -232938,7 +233164,7 @@
   },
   {
     "title": "정성공",
-    "description": "중일 혼혈 해적의 아들, 16년의 항청과 9개월의 대만 정복, 5개월의 건국 후 37세에 급사한 인물 — 그의 이름은 오늘날까지 네 개의 정권이 서로 자신의 것이라 주장하고 있다",
+    "description": "중일 혼혈 해적의 아들, 16년의 항청과 9개월의 대만 정복, 5개월의 건국 후 37세에 요절한 인물 — 그의 이름은 오늘날까지 네 개의 정권이 서로 자신의 것이라 주장하고 있다",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ko/people/koxinga",
@@ -239483,7 +239709,7 @@
   },
   {
     "title": "グアジ： 「里長選挙」企画から「上班不要看」の終焉まで、政治実験が残したもの",
-    "description": "リアリティショーとして企画された里長選挙を、ネットから議会へと繋がる民主主義の「開封体験」へと進化させたグアジ。彼の物語は、インフルエンサーの政界進出だけでなく、個人の魅力がいかに公共コミュニケーションへと変容し、コンテンツチームがトラフィック、政治的表明、組織コストの間でいかに消耗していくかを描き出す。",
+    "description": "リアリティショーとして企画された「里長選挙」を、ネットから議会へと繋がる民主主義の「開封（アンボクシング）」へと昇華させたグアジ。彼の物語は、インフルエンサーの政界進出だけでなく、個人の魅力がいかに公共コミュニケーションへと変容し、コンテンツチームがトラフィック、政治的表明、組織コストの間でいかに消耗していくかを描き出す。",
     "category": "People",
     "tags": [],
     "url": "https://taiwan.md/ja/people/froggy-chiu",
@@ -240605,26 +240831,6 @@
     "path": "ja/Culture/mazu-dadaogong-legend.md",
     "lang": "ja",
     "categorySlug": "culture"
-  },
-  {
-    "title": "マツ国際芸術島：展示館のない美術館、島嶼全体を借りて展示場にする",
-    "description": "作品は養鶏場、雑貨店、予約しないと入れないレストランに置かれ、もう一件は南竿行きの船の上にある。連江県政府と中華文化総会が共催するマツ国際芸術島は、10年間で5回、4郷5島に点在し、自前の展示館を建てず、戦火をくぐった坑道、軍の映画館、店舗、船便すべてを借りて展示場とし、開館時間は店に合わせる。これが県知事の言う「島嶼博物館」の最も具体的な姿であり、そしてそれら借りた空間には、すでに誰かが語りかけていた。",
-    "category": "Art",
-    "tags": [
-      "マツ国際芸術島",
-      "連江県",
-      "策展",
-      "戦地文化",
-      "離島",
-      "文化ガバナンス"
-    ],
-    "url": "https://taiwan.md/ja/art/matsu-biennial",
-    "readingTime": 17,
-    "featured": false,
-    "date": "2026-08-05",
-    "path": "ja/Art/matsu-biennial.md",
-    "lang": "ja",
-    "categorySlug": "art"
   },
   {
     "title": "メンタルヘルスと自殺防止：3,951人、そして死因トップ10へ戻ったあの曲線",

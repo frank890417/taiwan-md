@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T22:04:56.404Z",
+  "lastUpdated": "2026-12-20T22:05:49.688Z",
   "organs": [
     {
       "id": "heart",
@@ -10,16 +10,16 @@
       "score": 90,
       "trend": "up",
       "metrics": {
-        "articlesLast7Days": 230,
-        "articlesLast30Days": 476,
+        "articlesLast7Days": 195,
+        "articlesLast30Days": 474,
         "totalArticles": 1457,
-        "selfProducedLast7Days": 1,
+        "selfProducedLast7Days": 0,
         "selfProducedLast30Days": 1,
-        "contributedLast7Days": 229,
-        "newArticlesLast7Days": 219,
-        "newArticlesLast30Days": 261,
-        "contributedNewLast7Days": 218,
-        "updatedNotNewLast7Days": 11,
+        "contributedLast7Days": 195,
+        "newArticlesLast7Days": 210,
+        "newArticlesLast30Days": 260,
+        "contributedNewLast7Days": 210,
+        "updatedNotNewLast7Days": 0,
         "shadowScoreNewOnly": 90
       }
     },
@@ -128,17 +128,17 @@
       "metrics": {
         "languageCoverage": {
           "zh-TW": 1457,
-          "en": 1309,
-          "ja": 1309,
+          "en": 1310,
+          "ja": 1311,
           "ko": 1309,
-          "es": 1307,
-          "fr": 1310,
-          "vi": 1309,
-          "id": 1309,
-          "pt": 1310,
+          "es": 1309,
+          "fr": 1311,
+          "vi": 1312,
+          "id": 1310,
+          "pt": 1311,
           "hi": 1309,
-          "ar": 1310,
-          "ru": 1307,
+          "ar": 1312,
+          "ru": 1309,
           "de": 1309
         },
         "translationPct": 88,
@@ -230,7 +230,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1309,
+              "count": 1310,
               "pct": 90
             },
             "score": 93
@@ -322,7 +322,7 @@
               "pct": 23
             },
             "articles": {
-              "count": 1309,
+              "count": 1311,
               "pct": 90
             },
             "score": 78
@@ -506,7 +506,7 @@
               "pct": 92
             },
             "articles": {
-              "count": 1307,
+              "count": 1309,
               "pct": 90
             },
             "score": 92
@@ -598,7 +598,7 @@
               "pct": 38
             },
             "articles": {
-              "count": 1310,
+              "count": 1311,
               "pct": 90
             },
             "score": 81
@@ -690,7 +690,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1309,
+              "count": 1312,
               "pct": 90
             },
             "score": 93
@@ -782,7 +782,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1309,
+              "count": 1310,
               "pct": 90
             },
             "score": 93
@@ -874,7 +874,7 @@
               "pct": 100
             },
             "articles": {
-              "count": 1310,
+              "count": 1311,
               "pct": 90
             },
             "score": 93
@@ -1058,7 +1058,7 @@
               "pct": 15
             },
             "articles": {
-              "count": 1310,
+              "count": 1312,
               "pct": 90
             },
             "score": 76
@@ -1150,7 +1150,7 @@
               "pct": 8
             },
             "articles": {
-              "count": 1307,
+              "count": 1309,
               "pct": 90
             },
             "score": 75

@@ -1,8 +1,53 @@
 {
-  "_generated": "2026-12-19T22:04:50.448Z",
+  "_generated": "2026-12-20T22:05:43.506Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
+      {
+        "title": "臺灣夜鷹：河床沒了，牠在你家屋頂下蛋",
+        "desc": "半夜兩點，窗外傳來一聲接一聲的追追追，居民打電話向市政府申訴，鳥卻在自家屋頂上。臺灣夜鷹是南亞夜鷹的特有亞種，2000年前在台灣還算稀有，河床棲地消失後牠把平屋頂當成礫石灘，不築巢，直接在混凝土上下兩顆蛋。雄鳥一晚鳴叫可達一萬三千多次，城市的牆壁還幫牠擴音，路燈幫牠聚餐，衝突的解法全在人的行為調整。",
+        "category": "nature",
+        "href": "/nature/%E8%87%BA%E7%81%A3%E5%A4%9C%E9%B7%B9",
+        "date": "2026-12-21T02:38:14+08:00",
+        "readingTime": "8 分鐘",
+        "image": ""
+      },
+      {
+        "title": "那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首",
+        "desc": "南京西路的賓王大飯店包廂裡，客人握著麥克風搶拍，做了三十幾年的鍵盤老師李勝泉跟得住。這個從日文流し音譯來的行業，1960到1980年代在北投溫泉旅館站上高峰，樂手背著上千首國台日語歌在包廂之間流動。1979年廢娼與卡拉OK先後改寫它的命運，主唱從歌手換成客人，伴奏的人還在包廂裡等下一首，技藝還在，制度還沒跟上。",
+        "category": "music",
+        "href": "/music/%E9%82%A3%E5%8D%A1%E8%A5%BF",
+        "date": "2026-12-21T00:37:00+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉",
+        "desc": "1709年施世榜在彰化平原動工開鑿施厝圳，1719年完工引濁水溪水灌田，1721年黃仕卿再築十五庄圳。兩圳後來合稱八堡圳，灌區約2.1萬公頃，幹線與支分線合計637公里。從清代家族收水租、日治公共化，到戰後農田水利會與今日二水跑水節，這條圳三百年來決定了彰化平原的田、水與聚落，也留下土地、水租與分水爭議的未完課題。",
+        "category": "history",
+        "href": "/history/%E5%85%AB%E5%A0%A1%E5%9C%B3",
+        "date": "2026-12-20T20:38:37+08:00",
+        "readingTime": 16,
+        "image": "/article-images/history/babao-canal-lin-temple-2017.webp"
+      },
+      {
+        "title": "臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔",
+        "desc": "1665年陳永華建議鄭經在承天府南建立先師聖廟，旁設明倫堂，1666年正月舉行初次祭孔。1685年清廷改為臺灣府學，左學右廟成為全臺童生入學之所。日治時期孔廟曾作駐軍、宿舍與公學校，1917年解體重建形成今日格局，1977年重建大成殿。至今春秋兩祭仍在清晨舉行，以成書院禮樂生與忠義國小三十六名佾生，依清制行六佾舞。",
+        "category": "culture",
+        "href": "/culture/%E8%87%BA%E5%8D%97%E5%AD%94%E5%BB%9F",
+        "date": "2026-12-20T14:38:12+08:00",
+        "readingTime": 16,
+        "image": "/article-images/culture/tainan-confucius-temple-dacheng-hall-2013.webp"
+      },
+      {
+        "title": "陳金獅：淡水球場邊的桿弟少年，教出一代又一代台灣高爾夫球員",
+        "desc": "1911年生於淡水大莊的陳金獅，從台灣高爾夫俱樂部桿弟做起，戰後成為老淡水球場的教練與設計者，指導謝永郁、陳清波、呂良煥、謝敏男、郭吉雄與涂阿玉，1992年逝世後被稱為台灣高爾夫之父。他設計林口、新淡水與南投松柏嶺等球場，松柏嶺前九洞1980年完成。他的故事是殖民菁英運動邊緣的台灣少年，如何把背球袋學來的本事變成傳承。",
+        "category": "people",
+        "href": "/people/%E9%99%B3%E9%87%91%E7%8D%85",
+        "date": "2026-12-20T08:38:49+08:00",
+        "readingTime": 15,
+        "image": "/article-images/people/chen-chin-shih-taiwan-golf-course-2024.webp"
+      },
       {
         "title": "馬祖國際藝術島：一座沒有展館的美術館，把整座列島借來當展場",
         "desc": "作品放在養雞場、雜貨店、一家得先訂位才進得去的餐廳，還有一件在開往南竿的船上。連江縣政府與中華文化總會合辦的馬祖國際藝術島，十年五屆散在四鄉五島，沒有為自己蓋一座展館，打過仗的坑道、軍中電影院、店家與船班全部借來當展場，開放時間跟著店家走。這是縣長說的「島嶼博物館」最具體的樣子，而那些借來的空間裡，早就有人在說話。",
@@ -94,15 +139,6 @@
         "image": "/article-images/politics/dang-chan-kmt-headquarters.webp"
       },
       {
-        "title": "那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首",
-        "desc": "南京西路的賓王大飯店包廂裡，客人握著麥克風搶拍，做了三十幾年的鍵盤老師李勝泉跟得住。這個從日文流し音譯來的行業，1960到1980年代在北投溫泉旅館站上高峰，樂手背著上千首國台日語歌在包廂之間流動。1979年廢娼與卡拉OK先後改寫它的命運，主唱從歌手換成客人，伴奏的人還在包廂裡等下一首，技藝還在，制度還沒跟上。",
-        "category": "music",
-        "href": "/music/%E9%82%A3%E5%8D%A1%E8%A5%BF",
-        "date": "2026-12-19T03:13:41+08:00",
-        "readingTime": "8 分鐘",
-        "image": ""
-      },
-      {
         "title": "澎湖七一三事件：半讀半訓的承諾在操場上翻臉，兩位校長與五名學生死在馬場町",
         "desc": "1949年7月13日，澎湖防衛司令部操場上，山東流亡學生唐克忠與李樹民被刺刀刺傷，半讀半訓的承諾當場破裂。此後百餘名師生被捕刑求，校長張敏之、鄒鑑與五名學生同年12月11日在台北馬場町槍決，另有兩名學生死於獄中。1998年補償條例通過後冤案陸續平反，2008年底觀音亭海邊的紀念公園落成，2019年國家人權博物館辦七十週年特展。這群逃離共產黨的師生，最後被自己投靠的政權當成匪諜。",
         "category": "history",
@@ -153,7 +189,7 @@
         "category": "nature",
         "href": "/nature/%E8%AB%B8%E7%BE%85%E6%A8%B9%E8%9B%99",
         "date": "2026-12-19T02:31:56+08:00",
-        "readingTime": "8 分鐘",
+        "readingTime": 8,
         "image": ""
       },
       {
@@ -236,45 +272,18 @@
         "date": "2026-12-18T23:31:44+08:00",
         "readingTime": 22,
         "image": "/article-images/geography/shilin-cixian-temple-2010.webp"
-      },
-      {
-        "title": "當瘟疫消散，煙火成了傳統：台灣節慶文化的意外進化",
-        "desc": "台灣節慶的意外進化史，鹽水蜂炮源自 1885 年對抗瘟疫的鞭炮，140 年後被澳洲 ABC 電視台評為全球十大最危險祭典之一，大甲媽祖遭甲午戰爭切斷湄洲航線，改道新港後走出九天八夜、沿途估計每年約 200 萬人次的進香路，白沙屯進香連路線都交給媽祖決定；中秋烤肉是 1980 年代廣告炒出的新傳統，如今烤肉成了中秋的代名詞。台灣節慶因不斷被改寫而存續。",
-        "category": "culture",
-        "href": "/culture/%E5%82%B3%E7%B5%B1%E7%AF%80%E6%85%B6%E8%88%87%E6%85%B6%E5%85%B8",
-        "date": "2026-12-18T23:31:10+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "台灣燈會：一座會移動的國家級節慶舞台",
-        "desc": "台灣燈會從 1990 年台北的元宵燈會出發，經過主辦城市輪替、地方創意與數位科技加入，逐漸成為結合民俗、藝術、觀光與公共治理的國家級節慶。它不只是在夜裡點亮一座主燈，也把每一座城市的地景、產業、交通與集體想像帶到全台灣，並留下大型文化活動如何與日常生活協商的治理課題。",
-        "category": "culture",
-        "href": "/culture/%E7%87%88%E6%9C%83",
-        "date": "2026-12-18T23:31:10+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
-        "desc": "1900年吳濁流生於新竹新埔客家庄，本名吳建田，公學校教師做了約二十年，1941年赴南京任記者，1945年完成亞細亞的孤兒，寫殖民地知識青年胡太明在台灣、日本與中國之間無處歸依。1964年他獨資創辦臺灣文藝，1969年捐出十萬元退休金成立吳濁流文學獎。無花果寫二二八，1970年出版即成禁書，1988年才公開發行。他被稱為鐵血詩人，一生在語言與政權的夾縫裡替台灣人留證詞。",
-        "category": "people",
-        "href": "/people/%E5%90%B3%E6%BF%81%E6%B5%81",
-        "date": "2026-12-18T20:40:10+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/wu-zhuoliu-house-xinpu.webp"
-      },
-      {
-        "title": "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
-        "desc": "1977年11月19日，桃園縣長選舉投開票所傳出作票，群眾包圍中壢分局並縱火，違紀參選的許信良以22萬票對13萬票當選。他1941年生於中壢客家家庭，曾是國民黨栽培的省議員，1979年因橋頭事件被休職，美麗島事件後流亡美國近10年，1989年偷渡返台被判刑，兩度擔任民進黨主席，又因大膽西進與黨內決裂。他一生在體制內外反覆進出，策略始終走在隊伍前面，也因此屢屢被隊伍拋下。",
-        "category": "people",
-        "href": "/people/%E8%A8%B1%E4%BF%A1%E8%89%AF",
-        "date": "2026-12-18T15:28:36+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/xu-xinliang-president-direct-election.webp"
       }
     ],
     "en": [
+      {
+        "title": "Farmland Green Treefrog: An Endangered Frog in Taiwan’s Bamboo Groves",
+        "desc": "A stalled housing development in Tainan harbors the endangered farmland green treefrog. Found only in lowland Yunlin, Chiayi and Tainan, it breeds in bamboo groves and orchards. Growers and conservationists have tried farm contracts and a habitat label to keep those breeding sites intact.",
+        "category": "nature",
+        "href": "/en/nature/farmland-green-treefrog",
+        "date": "2026-12-20T08:53:47+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
       {
         "title": "Thomas Barclay: A Lantern at Tainan’s Gate, a Press for Taiwanese Hokkien",
         "desc": "In 1895, Thomas Barclay and Duncan Ferguson carried a petition out of Tainan by lantern light and helped avert a siege. Over 60 years in Taiwan, Barclay also helped establish its first privately printed newspaper, trained local ministers and translated the Bible into romanized Taiwanese Hokkien.",
@@ -535,18 +544,18 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 8,
         "image": "/article-images/people/george-leslie-mackay-portrait.webp"
-      },
-      {
-        "title": "Yoichi Hatta: From Hydraulic Engineering to the \"Man-Eating Canal,\" The Colonial Imprint of a Technocrat",
-        "desc": "In the 1920s, Japanese engineer Yoichi Hatta constructed the Wushentou Reservoir and the Chianan Irrigation System in Taiwan's Chianan Plain. While this world-class engineering project brought agricultural abundance, it was also dubbed the \"Man-Eating Canal\" by some farmers due to its colonial exploitative nature and the heavy burden placed on them. This article explores the merits and faults of Yoichi Hatta, the duality of his management philosophy, and the complex historical imprint left on Taiwanese society.",
-        "category": "people",
-        "href": "/en/people/hatta-yoichi",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/hatta-yoichi-briefing-ishizuka-wushantou-1929.webp"
       }
     ],
     "ja": [
+      {
+        "title": "那卡西（ナカシ）：客が歌い、伴奏者は個室で次の曲を待つ",
+        "desc": "台北の賓王大飯店では、客が拍より早く歌い出しても、鍵盤奏者の李勝泉が応じる。日本語の「流し」に由来する那卡西は、1960年代から1980年代にかけて北投の温泉旅館で栄えた。1979年に北投で公娼制度が廃止され、カラオケが広まると、マイクは歌手から客の手へ。客に合わせて調や拍を変える技は今も残るが、実地で学べる場所は少ない。",
+        "category": "music",
+        "href": "/ja/music/nakashi",
+        "date": "2026-12-20T08:53:47+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
       {
         "title": "「番界」と台湾先住民族：清朝が山麓に引いた四つの境界線",
         "desc": "清朝は1722年、台湾西部の山麓54か所に石を立て、漢人が先住民族の領域に入るのを禁じた。赤・青・紫・緑の境界案は無許可の開墾に押されて山側に移り、紫線は未確定に終わった。「番界」は先住民族の土地の権利、集団の隔離、清朝の統治の限界を示した。青線の土牛溝や地名に痕跡が残る。立ち入りの禁令は1875年に解除された。",
@@ -807,15 +816,6 @@
         "date": "2026-12-12T11:34:01+08:00",
         "readingTime": 15,
         "image": ""
-      },
-      {
-        "title": "宜蘭県：二度と自らの運命を選択し、蘭陽平原はもはや振り返らない",
-        "desc": "1987年12月13日夜、陳定南は華視スタジオで王永慶と対峙し、六軽（第六軽油熱裂工場）を蘭陽平原から追い出した。199年後の2006年6月16日、雪山トンネルが開通し、台北から宜蘭までの所要時間は2時間から40分に短縮された。開通から10年の間にこの米倉には6,137棟の農舎が建ち、坪単価は4,000元から20,000元へと跳ね上がった。2023年、宜蘭県は全台の農舎建築許可の35%を発行した。ある土地が歴史の岐路で二度と選択を行い、蘭陽平原は代償と贈り物の両方を受け取った。",
-        "category": "geography",
-        "href": "/ja/geography/yilan-county",
-        "date": "2026-12-12T11:25:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/geography/yilan-hero.webp"
       }
     ],
     "ko": [

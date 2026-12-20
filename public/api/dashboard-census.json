@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "generator": "scripts/tools/article-census.py",
-  "head": "6e543b69d",
+  "head": "75bc253cd",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1457,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-22",
-      "end": "2026-12-20",
+      "start": "2026-11-23",
+      "end": "2026-12-21",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,7 +38,7 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 17, "C": 890, "D": 219 },
+  "tier_counts": { "A": 5, "B": 20, "C": 890, "D": 219 },
   "curation_counts": { "none": 141, "incubating": 1313, "verified": 3 },
   "curation_reason_counts": { "none": 604, "unverified": 597, "thin": 112 },
   "cover_counts": { "local": 567, "none": 890 },
@@ -55,7 +55,7 @@
         "p75": 4749,
         "p90": 5792,
         "n": 1448,
-        "mean": 3721.4
+        "mean": 3721.5
       },
       "fn_defs": {
         "p5": 0,
@@ -95,17 +95,17 @@
       }
     },
     "no_evidence": {
-      "n": 827,
+      "n": 824,
       "cjk": {
         "p5": 1262,
         "p10": 1470,
         "p25": 2008,
-        "p33": 2426,
-        "p50": 3308,
-        "p75": 4523,
+        "p33": 2414,
+        "p50": 3306,
+        "p75": 4516,
         "p90": 4969,
-        "n": 827,
-        "mean": 3337.0
+        "n": 824,
+        "mean": 3331.4
       },
       "fn_defs": {
         "p5": 0,
@@ -113,9 +113,9 @@
         "p25": 8,
         "p33": 9,
         "p50": 12,
-        "p75": 16,
+        "p75": 15,
         "p90": 20,
-        "n": 827,
+        "n": 824,
         "mean": 12.3
       }
     },
@@ -130,7 +130,7 @@
         "p75": 4760,
         "p90": 5780,
         "n": 1313,
-        "mean": 3730.5
+        "mean": 3730.6
       },
       "fn_defs": {
         "p5": 0,
@@ -155,7 +155,7 @@
         "p75": 4840,
         "p90": 5301,
         "n": 296,
-        "mean": 4186.0
+        "mean": 4186.2
       },
       "fn_defs": {
         "p5": 2,
@@ -274,6 +274,17 @@
         "fn": 21
       },
       {
+        "path": "knowledge/Culture/臺南孔廟.md",
+        "title": "臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔",
+        "category": "Culture",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 4625",
+        "cover": "local",
+        "cjk": 4625,
+        "fn": 16
+      },
+      {
         "path": "knowledge/Geography/西門町.md",
         "title": "西門町：日本人 1896 蓋的娛樂街，130 年後還是台北最年輕的街",
         "category": "Geography",
@@ -283,6 +294,17 @@
         "cover": "local",
         "cjk": 7301,
         "fn": 33
+      },
+      {
+        "path": "knowledge/History/八堡圳.md",
+        "title": "八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉",
+        "category": "History",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 16、字數 5333",
+        "cover": "local",
+        "cjk": 5333,
+        "fn": 16
       },
       {
         "path": "knowledge/History/西拉雅.md",
@@ -415,6 +437,17 @@
         "cover": "local",
         "cjk": 4843,
         "fn": 21
+      },
+      {
+        "path": "knowledge/People/陳金獅.md",
+        "title": "陳金獅：淡水球場邊的桿弟少年，教出一代又一代台灣高爾夫球員",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-20；腳註 14、字數 4716",
+        "cover": "local",
+        "cjk": 4716,
+        "fn": 14
       }
     ],
     "D": [
@@ -2830,7 +2863,6 @@
     ]
   },
   "tier_C_paths": [
-    "knowledge/People/張峻.md",
     "knowledge/Culture/國語運動.md",
     "knowledge/Geography/彰化縣.md",
     "knowledge/History/1935新竹臺中地震.md",
@@ -2841,10 +2873,12 @@
     "knowledge/History/開山撫番.md",
     "knowledge/People/何欣純.md",
     "knowledge/People/余清芳.md",
+    "knowledge/People/張峻.md",
     "knowledge/People/李宗盛.md",
     "knowledge/Politics/歡樂無法黨.md",
     "knowledge/Society/電網韌性.md",
     "knowledge/Technology/超級電腦.md",
+    "knowledge/History/台北車站.md",
     "knowledge/Art/歌仔戲.md",
     "knowledge/Art/總統府.md",
     "knowledge/Culture/原住民織布.md",
@@ -2889,7 +2923,6 @@
     "knowledge/History/中壢事件.md",
     "knowledge/History/亞泥新城山礦場事件.md",
     "knowledge/History/台中港.md",
-    "knowledge/History/台北車站.md",
     "knowledge/History/台灣漁業起源.md",
     "knowledge/History/台灣盜版史.md",
     "knowledge/History/嘉義農林.md",
@@ -2946,14 +2979,16 @@
     "knowledge/Technology/台灣顯示器產業.md",
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/People/田馥甄.md",
+    "knowledge/People/魏哲家.md",
+    "knowledge/Society/台灣邦交國與國際外交.md",
+    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/People/陳樹菊.md",
     "knowledge/Politics/2027立委補選.md",
-    "knowledge/People/許美華.md",
-    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Politics/議員制度.md",
     "knowledge/Music/張懸與安溥.md",
+    "knowledge/Geography/台灣五大地形與地理結構.md",
+    "knowledge/Culture/人間雜誌.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/Food/台灣醬料與調味.md",
     "knowledge/About/台灣官方網站資源.md",
@@ -3006,7 +3041,6 @@
     "knowledge/Culture/中秋.md",
     "knowledge/Culture/中華職棒.md",
     "knowledge/Culture/九天玄女信仰.md",
-    "knowledge/Culture/人間雜誌.md",
     "knowledge/Culture/伊斯蘭教在台灣.md",
     "knowledge/Culture/傳統節慶與慶典.md",
     "knowledge/Culture/兩廳院.md",
@@ -3205,7 +3239,6 @@
     "knowledge/Geography/北大特區.md",
     "knowledge/Geography/北捷環狀線.md",
     "knowledge/Geography/台北101.md",
-    "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/Geography/台灣國家風景區系統.md",
     "knowledge/Geography/台灣地圖怎麼讀.md",
     "knowledge/Geography/台灣島嶼地理特色與形成.md",
@@ -3507,6 +3540,7 @@
     "knowledge/People/蘇貞昌.md",
     "knowledge/People/許文龍.md",
     "knowledge/People/許淑淨.md",
+    "knowledge/People/許美華.md",
     "knowledge/People/許芳宜.md",
     "knowledge/People/謝淑薇.md",
     "knowledge/People/豬哥亮.md",
@@ -3634,7 +3668,6 @@
     "knowledge/Society/台灣與亞運.md",
     "knowledge/Society/台灣與立陶宛.md",
     "knowledge/Society/台灣補習班文化.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/Society/台灣長期照顧制度發展.md",
     "knowledge/Society/台灣電視分級制度.md",
     "knowledge/Society/台灣青年的生涯迷航.md",

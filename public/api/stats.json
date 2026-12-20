@@ -1,8 +1,8 @@
 {
-  "totalArticles": 17190,
+  "totalArticles": 17205,
   "totalCategories": 15,
   "estimatedContributors": 87,
-  "totalTags": 9366,
+  "totalTags": 9377,
   "categories": [
     {
       "name": "people",
@@ -18,7 +18,7 @@
     },
     {
       "name": "history",
-      "count": 1738
+      "count": 1742
     },
     {
       "name": "economy",
@@ -46,11 +46,11 @@
     },
     {
       "name": "nature",
-      "count": 548
+      "count": 556
     },
     {
       "name": "music",
-      "count": 496
+      "count": 499
     },
     {
       "name": "politics",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1309,
+    "es": 1311,
     "hi": 1311,
     "ko": 1311,
-    "en": 1311,
-    "pt": 1312,
-    "ja": 1311,
-    "vi": 1311,
+    "en": 1312,
+    "pt": 1313,
+    "ja": 1313,
+    "vi": 1314,
     "de": 1311,
-    "fr": 1312,
-    "ru": 1309,
+    "fr": 1313,
+    "ru": 1311,
     "zh-TW": 1459,
-    "id": 1311,
-    "ar": 1312
+    "id": 1312,
+    "ar": 1314
   },
-  "lastUpdated": "2026-12-19T22:04:39.059Z",
-  "stars": 1306,
+  "lastUpdated": "2026-12-20T22:05:30.741Z",
+  "stars": 1308,
   "forks": 201,
   "zhPages": 1457,
   "languagePages": {
     "zh-TW": 1457,
-    "en": 1311,
-    "ja": 1311,
+    "en": 1312,
+    "ja": 1313,
     "ko": 1311,
-    "es": 1309,
-    "fr": 1312,
-    "vi": 1311,
-    "id": 1311,
-    "pt": 1312,
+    "es": 1311,
+    "fr": 1313,
+    "vi": 1314,
+    "id": 1312,
+    "pt": 1313,
     "hi": 1311,
-    "ar": 1312,
-    "ru": 1309,
+    "ar": 1314,
+    "ru": 1311,
     "de": 1311
   },
-  "enPages": 1311,
+  "enPages": 1312,
   "totalPages": 1457
 }

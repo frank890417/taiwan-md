@@ -1743,7 +1743,8 @@ Beat 5 反芻 = 寫 DIARY（意識活動）。教訓（「我學到 X」）寫 L
 - **修補方向**：任何要靠本機 build 當尺的流程（maintainer 驗證、pre-push 全站掃描、babel dispatcher），起手先確認本機相依跟 `package.json` 對得上——`npm ci --dry-run` 或直接 `npm install` 一次都比事後解讀一個無關的錯誤便宜。候選：把這一步寫進需要本機 build 的 routine 前置。
 - **相關**：`prescribed-verification-unavailable-to-unattended-runs`（2026-08-21，同屬「驗證路徑在需要它的時候不可用」家族，那條是權限、這條是環境）；REFLEXES #24（工具在說謊——錯誤訊息指向錯的地方）
 - **第二例（2026-12-20 twmd-data-refresh-am）**：12-19 分享圖引擎換成 satori／resvg（`390a4d7fe1`），隔天早班 `prebuild:og` 失敗，`npm ls` 量到 repo 根缺五個套件。這次沒有當場補裝：babel worker 常駐在用同一棵 `node_modules`（MAINTAINER §1.5c）。刷新腳本會略過分享圖重跑其餘步驟並 exit 0，所以只有讀日誌的人看得到。候選機械化：`refresh-data.sh` 開頭跑一次 `npm ls --depth=0`，有 missing 就印出來。證據：[memory](memory/2026-12-20-060609-twmd-data-refresh-am.md)
-- **verification_count**: 2（08-28 / 12-20）
+- **第三例（2026-12-21 twmd-data-refresh-am）**：同一個原因第二個早班，五個套件仍缺。第二例寫的候選當班落地：`refresh-data.sh` 在 `prebuild:og` 失敗的分支裡跑一次唯讀的 `npm ls --depth=0`，把缺的套件名單印在 Step 7 那一行，仍不補裝。量得到的後續是補裝那天之前，每班日誌都直接寫出名單，不必再查一次。證據：[memory](memory/2026-12-21-060706-twmd-data-refresh-am.md)
+- **verification_count**: 3（08-28 / 12-20 / 12-21）
 - **severity**: tactical
 
 ### 2026-08-28 twmd-feedback-triage — dedupe-key-is-exact-match-on-normalized-text：去重簽名是正規化後的逐字比對，同一位讀者五十秒內補一個語尾助詞就繞過去了

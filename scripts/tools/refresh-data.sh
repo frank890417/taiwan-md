@@ -204,6 +204,13 @@ else
   # 這裡只救儀表板：清單從 package.json 取，不複寫。npm run build 的 OG 閘門不變。
   if grep -q 'ERROR: "prebuild:og" exited' /tmp/prebuild.log; then
     echo -e "${YEL}   ↻ 失敗的是 prebuild:og，跳過它重跑其餘 prebuild（OG 圖今天未更新）${RST}"
+    # 本機相依跟 package.json 對不上時，把缺的套件印出來（唯讀，不裝；babel worker 共用這棵 node_modules，
+    # 補裝留給有人在場或停掉 dispatcher 的班，MAINTAINER §1.5c）。12-20、12-21 連兩班同一個原因，
+    # 第二班才在日誌裡看到名單（LESSONS local-deps-drift-makes-local-build-red-while-ci-green）。
+    MISSING_DEPS=$(npm ls --depth=0 2>&1 | sed -n 's/.*UNMET DEPENDENCY \(.*\)$/\1/p' | tr '\n' ' ')
+    if [ -n "$MISSING_DEPS" ]; then
+      echo -e "${YEL}   ⚠️ 本機 node_modules 缺套件：${MISSING_DEPS}— 補裝前先停 babel dispatcher，再 npm ci${RST}"
+    fi
     REST_CMD=$(node -e "const m=require('./package.json').scripts.prebuild.match(/run-p ([^&]+?) &&(.*)\$/);console.log('npx run-p '+m[1].split(/\s+/).filter(x=>x&&x!=='prebuild:og').join(' ')+' &&'+m[2])")
     if bash -c "$REST_CMD" > /tmp/prebuild-rest.log 2>&1; then
       echo -e "${DIM}   ✓ 其餘 prebuild 完成，dashboard JSON 已重生${RST}"
