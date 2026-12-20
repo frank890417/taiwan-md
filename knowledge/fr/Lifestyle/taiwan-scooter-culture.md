@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:ff83bac329b1d058'
-sourceBodyHash: 'sha256:def6d4350630584a'
-translatedAt: '2026-12-17T02:15:07.081274+00:00'
+sourceCommitSha: '337a92a4e4'
+sourceContentHash: 'sha256:7bf785fb0bab1d33'
+sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
+translatedAt: '2026-12-20T04:43:29+00:00'
 ---
 
 # La culture du scooter à Taïwan
@@ -104,7 +104,7 @@ Kymco a lancé son propre système d'échange Ionex au lieu de rejoindre le camp
 
 L'impulsion du gouvernement est forte. Les subventions à l'achat, cumulées entre le gouvernement central et les autorités locales, peuvent atteindre jusqu'à NT$30 000 ; de plus, les scooters électriques sont exonérés de la taxe sur les plaques d'immatriculation et bénéficient de tarifs de stationnement préférentiels. Toutefois, l'objectif d'interdire totalement la vente de scooters à essence d'ici 2035 est passé du statut de « certitude » à celui de « direction » sous la pression de l'industrie.
 
-La réalité est la suivante : parmi les 700 000 scooters nouvellement immatriculés à Taïwan en 2025, la part des véhicules électriques est en croissance, mais elle n'a pas encore acquis d'avantage écrasant. Les infrastructures de recharge (ou d'échange de batteries) demeurent insuffisantes en dehors des zones urbaines. Dans les petites villes et villages, les propriétaires d'ateliers de réparation sont habitués à réparer des carburateurs et ne sont pas familiers avec l'utilisation de câbles de diagnostic. La transition industrielle n'est pas seulement une question technique ; c'est une question de subsistance pour environ 20 000 ateliers de réparation (selon les données du Bureau de l'industrie de 2021).
+La réalité est la suivante : parmi les 700 000 scooters nouvellement immatriculés à Taïwan en 2025, la part des véhicules électriques est en croissance, mais elle n'a pas encore acquis d'avantage écrasant. Les infrastructures de recharge (ou d'échange de batteries) demeurent insuffisantes en dehors des zones urbaines. Dans les petites villes et villages, les propriétaires d'ateliers de réparation sont habitués à réparer des carburateurs et ne sont pas familiers avec l'utilisation de câbles de diagnostic. La transition industrielle ne pose pas seulement un problème technique : elle touche aussi les moyens de subsistance d’environ 20 000 commerces de motos. L’estimation du Bureau du développement industriel, citée dans le rapport de novembre 2021 du Centre du budget du Yuan législatif, englobe les magasins monomarques agréés par les constructeurs, les commerces indépendants non agréés et les grands distributeurs monomarques.
 
 ## Le mécanicien du quartier
 
