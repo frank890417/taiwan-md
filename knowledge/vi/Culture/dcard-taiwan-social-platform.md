@@ -1,6 +1,6 @@
 ---
-title: 'Dcard'
-description: 'Năm 2011, Lâm Dụ Khâm (Lin Yu-chin), sinh viên năm hai khoa Quản lý Thông tin tại Đại học Quốc gia Đài Loan, đã viết nên Dcard trong ký túc xá. Nền tảng này thu hút sinh viên đại học thông qua cơ chế xác thực bằng email trường học và rút thẻ vào nửa đêm. Công ty được thành lập vào năm 2015, năm 2020 lọt vào danh sách Forbes Asia 30 Under 30. Năm 2021, Dcard mở rộng cho phép người không phải sinh viên đăng ký. Đến năm 2024, số lượng thành viên đã vượt mốc 10 triệu, lượng khách truy cập hàng tháng không trùng lặp vượt quá 22 triệu, trở thành mạng xã hội bản địa có lưu lượng truy cập lớn nhất Đài Loan. Năm 2025, nền tảng này kết thúc dịch vụ tại Nhật Bản và Malaysia, đồng thời bắt đầu chuyển đổi sang mô hình công ty đại lý AI như cách gọi của Lâm Dụ Khâm, trong khi phải đối mặt với những nghi vấn về sự sụt giảm lưu lượng truy cập.'
+title: 'Dcard: Từ diễn đàn bốc thăm thẻ tại ký túc xá Đại học Quốc gia Đài Loan đến cộng đồng ẩn danh với hàng chục triệu thành viên'
+description: 'Năm 2011, Lâm Dụ Khâm (Lin Yu-chin), sinh viên năm hai khoa Quản lý Thông tin tại Đại học Quốc gia Đài Loan, đã viết nên Dcard ngay tại ký túc xá, thu hút sinh viên đại học thông qua cơ chế xác thực bằng email trường học và bốc thăm thẻ vào nửa đêm. Công ty được thành lập vào năm 2015, năm 2020 lọt vào danh sách Forbes Asia 30 Under 30, năm 2021 mở rộng cho phép người không phải sinh viên đăng ký. Đến năm 2024, số lượng thành viên đã vượt mốc 10 triệu, lượng khách truy cập hàng tháng không trùng lặp vượt quá 22 triệu, trở thành cộng đồng bản địa có lưu lượng truy cập lớn nhất Đài Loan. Năm 2025, nền tảng này chấm dứt dịch vụ tại Nhật Bản và Malaysia, đồng thời bắt đầu chuyển mình thành một công ty đại lý AI như cách gọi của Lâm Dụ Khâm, trong bối cảnh đối mặt với những nghi vấn về sự sụt giảm lưu lượng truy cập.'
 date: 2026-04-05
 category: 'Culture'
 tags:
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: 'a0c20e5cef'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-12-18T15:05:01.740492+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-20T16:50:31.913621+00:00'
 ---
 
-# Dcard
+# Dcard: Từ diễn đàn bốc bài tại ký túc xá Đài Đại đến cộng đồng ẩn danh với hàng chục triệu thành viên
 
 ## 30 giây tổng quan
 
