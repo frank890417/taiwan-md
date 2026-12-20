@@ -445,6 +445,14 @@ export default {
     if (request.method === 'OPTIONS')
       return new Response(null, { headers: CORS });
     if (request.method === 'GET') {
+      // MCP 用戶端會先用 GET 問「有沒有 SSE 串流」。這個服務是無狀態的、沒有串流，
+      // 規格要求回 405；回 200 的話用戶端會當成串流剛斷線，每秒重連、永不停止
+      // （2026-12-20：兩三個用戶端一天就打了 213 萬次）。瀏覽器照樣看到說明頁。
+      if ((request.headers.get('Accept') || '').includes('text/event-stream'))
+        return new Response('This server does not offer an SSE stream.', {
+          status: 405,
+          headers: { Allow: 'POST, OPTIONS', ...CORS },
+        });
       return new Response(INFO_HTML, {
         headers: { 'Content-Type': 'text/html; charset=utf-8', ...CORS },
       });
