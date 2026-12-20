@@ -1,15 +1,15 @@
 ---
-title: 'Sun Yun-suan: Insinyur Perdana Menteri yang Menyalakan Taiwan dari Kegelapan'
-description: 'Dari keajaiban pemulihan listrik lima bulan di reruntuhan pasca perang, hingga visi mempertaruhkan industri semi-konduktor, Sun Yun-suan dengan pragmatisme dan integritas seorang insinyur, meletakkan batu angin modernisasi Taiwan.'
+title: 'Sun Yun-suan: Insinyur dan Direktur yang Menerangi Taiwan dari Kegelapan'
+description: 'Dari keajaiban pemulihan listrik dalam lima bulan di tengah reruntuhan pascaperang, hingga visi strategis pada industri semikonduktor, Sun Yun-suan meletakkan fondasi modernisasi Taiwan dengan pragmatisme dan integritas seorang insinyur.'
 date: 2026-04-30
 category: 'People'
 tags:
   [
     'Sun Yun-suan',
-    'Perusahaan Listrik Taiwan',
-    'semi-konduktor',
+    'Taiwan Power Company',
+    'semikonduktor',
     'ITRI',
-    'Sepuluh Proyek Pembangunan Utama',
+    'Sepuluh Proyek Pembangunan Besar',
   ]
 subcategory: '政治與民主'
 author: 'Taiwan.md Contributors'
@@ -27,85 +27,85 @@ translatedFrom: 'People/孫運璿.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:9327b2569000f076'
 sourceBodyHash: 'sha256:b9a6db1720ddc955'
-translatedAt: '2026-12-19T08:10:26+08:00'
+translatedAt: '2026-12-20T13:19:14+08:00'
 ---
 
-> **Ringkasan 30 Detik:** Dalam proses modernisasi **Taiwan**, **Sun Yun-suan** (1913–2006) adalah nama yang tak terelakkan. Ia dijuluki "Perdana Menteri Abadi", dan citra publiknya memadukan profesionalisme birokrat teknis, kepribadian bersih dan mandiri, serta keputusan tegas pada momen krusial transformasi negara. Mulai dari memperbaiki listrik di tengah reruntuhan pasca perang, hingga mendorong industri semi-konduktor di tahun 1970-an menentang banyak pendapat, hidup Sun Yun-suan hampir merupakan sejarah pembangunan Taiwan dari kering menuju kemakmuran [^1][^2].
+> **Ringkasan 30 Detik:** Dalam proses modernisasi Taiwan, **Sun Yun-suan** (1913–2006) adalah nama yang tidak dapat diabaikan. Ia dijuluki sebagai "Presiden Eksekutif Abadi", dengan citra publik yang memadukan profesionalisme teknokrat, integritas pribadi yang bersih, serta ketegasan dalam pengambilan keputusan pada momen-momen krusial transformasi negara. Dari upaya perbaikan darurat listrik di tengah reruntuhan pascaperang hingga mendorong industri semikonduktor pada tahun 1970-an meskipun menghadapi banyak tentangan, kehidupan Sun Yun-suan hampir merupakan sejarah kewirausahaan Taiwan dari kondisi terbelakang menuju kemakmuran [^1][^2].
 
 ## Lima Bulan dalam Kegelapan: Mitos dan Realitas Pemulihan Listrik
 
-1945, Perang Dunia II berakhir, sistem listrik Taiwan hancur berantakan akibat bombardemen sekutu, kapasitas pasokan tidak mencapai sepersepuluh masa pra-perang. Teknisi Jepang yang menarik diri sempat meyakini "tiga bulan lagi Taiwan akan gelap gulita". Sun Yun-suan yang baru berusia 33 tahun, datang ke Taiwan dengan misi "pengambilan alih", menghadapi tugas yang mustahil [^2][^3].
+Setelah berakhirnya Perang Dunia II pada tahun 1945, sistem kelistrikan Taiwan hancur lebur akibat pengeboman pasukan Sekutu, dengan kapasitas pasokan listrik kurang dari sepersepuluh dari masa sebelum perang. Saat itu, teknisi Jepang yang dievakuasi sempat menyatakan bahwa "Taiwan akan berada dalam kegelapan total setelah tiga bulan". Sun Yun-suan, yang saat itu baru berusia 33 tahun, datang ke Taiwan dengan misi untuk "mengambil alih", menghadapi tugas yang tampak mustahil [^2][^3].
 
-Sun Yun-suan menerapkan taktik non-konvensional: ia merekrut ratusan siswa yang belum lulus dari Sekolah Teknik Tainan (sekarang Universitas Cheng Kung) dan Sekolah Teknik Taipei (sekarang Universitas Teknologi Taipei), membentuk tim darurat. Para pemuda ini menggendong peralatan melintasi gunung dan lembah, berjuang bahu membahu dengan insinyur Jepang yang ditahan dan tenaga teknis lokal (seperti Zhu Jiang-huai). Akhirnya, mereka memulihkan 80% pasokan listrik seluruh Taiwan dalam lima bulan, menghancurkan "ramalan kegelapan" [^3][^9].
+Sun Yun-suan menerapkan taktik yang tidak konvensional: ia mengerahkan ratusan mahasiswa yang belum lulus dari Sekolah Menengah Teknik Tainan (sekarang National Cheng Kung University) dan Sekolah Menengah Teknik Taipei (sekarang Taipei University of Technology) untuk membentuk tim perbaikan darurat. Sekelompok anak muda ini memanggul peralatan melintasi pegunungan, bekerja bahu-membahu dengan insinyur Jepang yang tetap tinggal serta teknisi lokal (seperti Zhu Jiang-huai dan lainnya). Akhirnya, dalam lima bulan, mereka berhasil memulihkan 80% pasokan listrik di seluruh Taiwan, mematahkan "ramalan kegelapan" tersebut [^3][^9].
 
-> "Para pemuda ini meski pengalaman terbatas, memiliki daya tahan fisik dan semangat juang hingga akhir. Mereka meraba-raba dalam kegelapan, menemukan kembali sinar cahaya pertama bagi Taiwan." —— Yang Ai-li, _Biografi Sun Yun-suan_ [^3]
+> "Meskipun pengalaman para pemuda ini terbatas, mereka memiliki stamina dan semangat untuk berjuang hingga akhir. Mereka meraba-raba dalam kegelapan demi menemukan cahaya pertama bagi Taiwan." — Yang Ai-li, _Biografi Sun Yun-suan_ [^3]
 
-Sejarah ini kemudian dibentuk menjadi mitos heroisme personal, tetapi dari sudut penelitian sejarah, ini justru merupakan kolaborasi teknis lintas kewarganegaraan dan lintas generasi. Kontribusi Sun Yun-suan terletak pada kemampuan organisasi dan mobilisasi yang luar biasa, menyatukan kembali kekuatan teknis yang hancur berkeping-keping [^9].
+Sejarah ini kemudian dibentuk menjadi mitos kepahlawanan individu, namun dari sudut pandang penelitian sejarah, ini lebih merupakan kolaborasi teknis lintas negara dan lintas generasi. Kontribusi Sun Yun-suan terletak pada kemampuan organisasi dan mobilisasi yang luar biasa, menyatukan kembali kekuatan teknis yang terfragmentasi [^9].
 
-## "Ayah Listrik" Nigeria
+## "Bapak Kelistrikan" di Nigeria
 
-Setelah berkhidmat di Perusahaan Listrik Taiwan hampir dua puluh tahun, keahlian Sun Yun-suan mendapat pengakuan internasional. 1964, ia diundang Bank Dunia menjabat Direktur Eksekutif Perusahaan Listrik Nasional Nigeria. Selama tiga tahun jabatan, ia meningkatkan pembangkitan listrik 88%, serta menunjukkan kebijaksanaan menangani lingkungan politik kompleks [^2][^4].
+Setelah mengabdi selama hampir dua puluh tahun di Taiwan Power Company (Taipower), keahlian profesional Sun Yun-suan mendapat pengakuan internasional. Pada tahun 1964, ia direkrut oleh Bank Dunia untuk menjabat sebagai CEO perusahaan listrik nasional Nigeria. Selama masa jabatannya yang tiga tahun di sana, ia berhasil meningkatkan kapasitas pembangkit listrik sebesar 88%, sekaligus menunjukkan kebijaksanaan dalam menangani lingkungan politik yang kompleks [^2][^4].
 
-Saat itu konflik suku di Nigeria hebat, pabrik pembangkit sering terancam sabotase. Sun Yun-suan turun ke lapangan, mengunjungi pemimpin suku, mengundang makan minum, membujuk dengan alasan logis: "Kalau pabrik rusak, semuanya kehilangan pekerjaan, kehidupan jadi sulit." "Diplomasi bergaya insinyur" ini berhasil menstabilkan pasokan listrik, membuatnya sangat dihormati saat berpisah [^4].
+Saat itu, konflik suku di Nigeria sangat sengit, dan pembangkit listrik sering menghadapi ancaman sabotase. Sun Yun-suan secara pribadi mengunjungi berbagai daerah, mengajak para pemimpin suku makan dan minum bersama, serta memberikan pemahaman demi kepentingan umum: "Jika pembangkit listrik rusak, semua orang akan kehilangan pekerjaan dan kehidupan akan jatuh dalam kesulitan." "Diplomasi ala insinyur" ini berhasil menstabilkan pasokan listrik, membuatnya sangat dihormati oleh penduduk setempat saat menyelesaikan masa jabatannya [^4].
 
-## Bertaruh pada Masa Depan: Katalisator Industri Semi-konduktor
+## Bertaruh pada Masa Depan: Pencetus Industri Semikonduktor
 
-Mulai 1969, Sun Yun-suan berturut-turut menjabat Menteri Ekonomi dan Perdana Menteri. Periode ini Taiwan menghadapi krisis dalam dan luar negeri: keluar dari PBB, krisis minyak. Sun Yun-suan sadar, Taiwan ingin bertahan harus beralih dari padat tenaga ke padat teknologi [^1][^6].
+Mulai tahun 1969, Sun Yun-suan menjabat sebagai Menteri Ekonomi dan kemudian sebagai Presiden Eksekutif (Premier). Selama periode ini, Taiwan menghadapi situasi sulit baik secara domestik maupun internasional, seperti keluarnya dari PBB dan krisis minyak. Sun Yun-suan sangat menyadari bahwa jika Taiwan ingin bertahan hidup, ia harus beralih dari industri padat karya ke industri padat teknologi [^1][^6].
 
-### Rapat Sarapan Tujuh Orang di Warung Tauhu "Xiao Xin Xin"
+### Pertemuan Sarapan Tujuh Orang di Kedai Susu Kedelai Xiao Xin Xin
 
-Pagi 7 Februari 1974, di "Xiao Xin Xin Tauhu" Jalan Nan Yang Taipei, berlangsung rapat sarapan yang mengubah nasib Taiwan. Pesertanya meliputi Sun Yun-suan, Pan Wen-yuan, Li Kuo-ting, Fei Hua, tujuh orang. Dalam waktu satu jam, mereka mencapai konsensus: Taiwan harus mengembangkan teknologi sirkuit terpadu (IC) [^11].
+Pada pagi hari tanggal 7 Februari 1974, di "Kedai Susu Kedelai Xiao Xin Xin" di Jalan Nanyang, Kota Taipei, sebuah pertemuan sarapan yang mengubah nasib Taiwan sedang berlangsung. Pesertanya termasuk Sun Yun-suan, Pan Wen-yuan, Li Kuo-ting, Fei Hua, dan empat orang lainnya. Dalam waktu singkat satu jam, mereka mencapai konsensus: Taiwan harus mengembangkan teknologi sirkuit terpadu (IC) [^11].
 
-Kemudian, Sun Yun-suan mendorong pendirian **Lembaga Penelitian Teknologi Industri (ITRI)**, dan mengirim 19 insinyur muda ke perusahaan RCA di AS belajar. Saat itu ia berkata kepada mereka: "Hanya boleh berhasil, tidak boleh gagal." Kelompok ini kemudian menjadi tulang punggung industri semi-konduktor Taiwan, termasuk TSMC dan UMC yang didirikan kemudian [^7][^10].
+Setelah itu, Sun Yun-suan mendorong pendirian **Institute of Industrial Technology (ITRI)**, dan mengirimkan 19 insinyur muda ke Amerika Serikat untuk belajar di perusahaan RCA. Saat itu ia berkata kepada para pemuda ini: "Hanya boleh sukses, tidak boleh gagal." Kelompok orang ini kemudian menjadi tulang punggung industri semikonduktor Taiwan, termasuk perusahaan seperti TSMC dan UMC di masa depan [^7][^10].
 
-| Keputusan Kunci                                | Dampak dan Pencapaian                                   |
-| :--------------------------------------------- | :------------------------------------------------------ |
-| **Mendirikan ITRI (1973)**                     | Membangun lokomotif R&D mandiri teknologi tinggi Taiwan |
-| **Mengimpor Teknologi RCA (1976)**             | Titik awal teknis industri semi-konduktor Taiwan        |
-| **Mendorong Taman Sains Hsinchu (1980)**       | Membangun klaster industri teknologi tinggi global      |
-| **Mendorong Sepuluh Proyek Pembangunan Utama** | Meletakkan fondasi infrastruktur modernisasi Taiwan     |
+| Keputusan Kunci                                | Dampak dan Pencapaian                                     |
+| :--------------------------------------------- | :-------------------------------------------------------- |
+| **Pendirian ITRI (1973)**                      | Membangun lokomotif riset mandiri teknologi tinggi Taiwan |
+| **Introduksi Teknologi RCA (1976)**            | Titik awal teknis industri semikonduktor Taiwan           |
+| **Pencetus Hsinchu Science Park (1980)**       | Menciptakan klaster industri teknologi tinggi global      |
+| **Mendorong Sepuluh Proyek Pembangunan Besar** | Meletakkan dasar infrastruktur modernisasi Taiwan         |
 
-## Integritas dan Tulang Punggung: Teladan Satu Era
+## Integritas dan Karakter: Teladan Sebuah Era
 
-Terpuji dari Sun Yun-suan selain prestasi kerjanya, adalah integritasnya yang近乎 ketat. Saat menjabat pejabat tinggi, ia menolak uang suap dari pengusaha, mengalihkannya menjadi dana pelatihan insinyur; ia menolak kenaikan gaji, berpendapat harus berbagi susah senang dengan bawahan. Di era harga melonjak, istrinya Yu Hui-xuan bahkan harus menggadaikan perhiasan bawaannya dari Shanghai untuk menopang kebutuhan rumah tangga [^3][^4].
+Selain prestasi politiknya, hal yang paling dikagumi dari Sun Yun-suan adalah integritasnya yang hampir sangat ketat. Selama menjabat sebagai pejabat tinggi, ia menolak suap dari vendor dan mengalihkannya menjadi dana pelatihan bagi para insinyur; ia menolak kenaikan gaji karena percaya harus berbagi suka dan duka dengan bawahannya. Di era saat harga barang melonjak tajam, istrinya, Yu Hui-hsuan, bahkan harus menggadaikan perhiasan yang dibawa dari Shanghai untuk membantu biaya rumah tangga [^3][^4].
 
-### Anak Bungsu yang Sholeh dan Ayah yang Penyayang
+### Anak yang Berbakti dan Ayah yang Penyayang
 
-Sun Yun-suan sangat sholeh kepada ibunya. Meski tugas pemerintahan menumpuk, setiap malam pulang wajib minta kabar ke ibu, dan memijat punggungnya sendiri. Ia pernah mengeluh, masa pelatihan di AS tidak bisa memenuhi kewajiban berbakti, sehingga kembali ke Taiwan lebih menghargai waktu bersama ibu. Bagi anak-anaknya, meski tak bisa memberikan pakaian mewah, ia menciptakan suasana keluarga penuh cinta dan humor. Ia main bantal dengan anak-anak, bahkan saat putrinya berjerawat, ia sendiri menggosokkan lemon di wajahnya, menampilkan sisi hangat di balik wajah birokrat teknis yang dingin [^3].
+Sun Yun-suan sangat berbakti kepada ibunya. Meskipun sibuk dengan urusan negara, setiap malam setelah pulang ke rumah, ia selalu memberi salam kepada ibunya dan memijat punggungnya secara langsung. Ia pernah mengeluh bahwa selama masa pelatihan di Amerika Serikat, ia tidak dapat menjalankan kewajiban berbakti secara maksimal, sehingga setelah kembali ke Taiwan, ia sangat menghargai waktu bersama ibunya. Bagi anak-anaknya, meskipun ia tidak mampu memberikan kemewahan materi, ia menciptakan lingkungan keluarga yang penuh kasih dan humor. Ia sering bermain perang bantal dengan anak-anaknya, bahkan ketika putrinya mengalami jerawat, ia secara pribadi menggunakan lemon untuk mengusap wajah putrinya, menunjukkan sisi hangat di balik penampilan teknokrat yang dingin [^3].
 
-1984, puncak karir dan dijuluki calon presiden terpanas, Sun Yun-suan terserang stroke pendarahan otak akibat kelelahan kerja. Penyakit berat ini mengakhiri karir politiknya, namun membuka perjalanan rehabilitasi 22 tahun. Meski gerak terbatas, ia tetap peduli urusan negara, sikap teguhnya tertanam dalam hati rakyat [^2][^5].
+Pada tahun 1984, saat berada di puncak karier dan dianggap sebagai kandidat kuat penerus presiden, Sun Yun-suan menderita stroke akibat pendarahan otak karena kelelahan bekerja. Penyakit berat ini mengakhiri karier politiknya, namun membuka jalan rehabilitasi selama 22 tahun. Meskipun mengalami keterbatasan gerak, ia tetap terus memperhatikan urusan negara, dan citra keteguhannya tertanam dalam hati masyarakat [^2][^5].
 
-## Penilaian dan Refleksi Sejarah
+## Evaluasi Sejarah dan Refleksi
 
-Sun Yun-suan mewakili "emasnya era birokrat teknis memerintah negara" di Taiwan. Ia menangani politik dengan logika insinyur, menekankan data, efisiensi, dan perencanaan jangka panjang. Meski bekerja di bawah sistem otoriter, keteguhannya pada profesionalisme dan rasa tanggung jawab kepada rakyat, membuatnya melintasi jurang politik, menghormati dari berbagai pihak [^6][^8].
+Sun Yun-suan mewakili "era emas pemerintahan teknokrat" di Taiwan. Ia menangani politik dengan logika insinyur, menekankan pada data, efisiensi, dan perencanaan jangka panjang. Meskipun bekerja di bawah sistem otoriter, keteguhannya pada profesionalisme dan rasa tanggung jawabnya terhadap rakyat membuatnya mampu melampaui jurang politik dan mendapatkan penghormatan luas dari berbagai pihak yang berbeda pandangan [^6][^8].
 
-Namun, seiring berubahnya zaman, ada sarjana sejarah menilai, mitos heroisme personal yang berlebihan mungkin menutupi kontribusi ribuan pahlawan tanpa nama saat itu. Tetapi tidak bisa disangkal, di era kacau itu, Sun Yun-suan memang dengan visi dan tulang punggunya, menyalakan lampu di jalan menuju modernisasi Taiwan [^9].
+Namun, seiring perubahan zaman, beberapa sejarawan menunjukkan bahwa mitos kepahlawanan individu yang berlebihan dapat menutupi kontribusi ribuan pahlawan tanpa nama pada masa itu. Namun tidak dapat dipungkiri bahwa di era yang penuh gejolak tersebut, Sun Yun-suan memang dengan visi dan karakternya telah menyalakan cahaya bagi jalan Taiwan menuju modernisasi [^9].
 
 ## Bacaan Lanjutan
 
-- [Industri Semi-konduktor](/id/technology/taiwan-semiconductor-industry) — Memperdalam pemahaman jalur industri teknologi tinggi yang dikatalisasi Sun Yun-suan, Li Kuo-ting, dan ITRI.
-- [Sistem Transportasi Taiwan](/id/lifestyle/transportation-system) — Membandingkan pemikiran infrastruktur di bawah birokrat teknis pasca perang dengan Sepuluh Proyek Pembangunan Utama.
+- [Industri Semikonduktor](/id/technology/taiwan-semiconductor-industry) — Pemahaman lebih lanjut mengenai jalur industri teknologi tinggi yang dipicu oleh Sun Yun-suan, Li Kuo-ting, dan ITRI.
+- [Sistem Transportasi Taiwan](/id/lifestyle/transportation-system) — Perbandingan antara Sepuluh Proyek Pembangunan Besar dengan pemikiran infrastruktur di bawah pemerintahan teknokrat pascaperang.
 
 ## Referensi
 
-[^1]: [Wikipedia: Sun Yun-suan](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^1]: [Wikipedia: Sun Yun-suan](https://zh.wikipedia.org/zh-tw/%E5%AD%AB%E9%81%8B%E7%92%BF) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^2]: [Museum Sains dan Humaniora Sun Yun-suan: Tentang Sun Yun-suan](https://www.sysmm.org/about-sys.php) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^2]: [Museum Peringatan Teknologi dan Humaniora Sun Yun-suan: Tentang Sun Yun-suan](https://www.sysmm.org/about-sys.php) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^3]: [Majalah Tian Xia: _Biografi Sun Yun-suan_ karya Yang Ai-li](https://www.cw.com.tw/article/5104299) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^3]: [Majalah Common Wealth: Biografi Sun Yun-suan oleh Yang Ai-li](https://www.cw.com.tw/article/5104299) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^4]: [Yayasan Akademik Sun Yun-suan: Hidup dan Kenangan Sun Zi-zheng](https://sunyunsuan.org.tw/remembrance_5_01.php) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^4]: [Yayasan Akademik Sun Yun-suan: Kehidupan dan Peringatan Sun Yun-suan](https://sunyunsuan.org.tw/remembrance_5_01.php) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^5]: [Pusat Verifikasi Fakta Taiwan: Laporan Verifikasi "Surat Sun Yun-suan untuk Anaknya" yang Beredar di Jaringan](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^5]: [Taiwan FactCheck Center: Laporan Verifikasi "Surat Sun Yun-suan kepada Putranya" yang Beredar di Internet](https://tfc-taiwan.org.tw/fact-check-reports/migration-6764) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^6]: [Budaya Tian Xia: _Sun Yun-suan, Politisi Pertama Taiwan dengan Karakter Insinyur_ karya Gao Xi-jun](https://bookzone.cwgv.com.tw/article/30352) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^6]: [Commonwealth Culture: _Sun Yun-suan, Politisi dengan Karakter Insinyur Pertama di Taiwan_ oleh Gao Xi-jun](https://bookzone.cwgv.com.tw/article/30352) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^7]: [Majalah Bulanan Taipower: Sun Lao-zong yang Abadi](https://service.taipower.com.tw/tpcjournal/article/6655) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^7]: [Majalah Bulanan Taipower: Sang Direktur Sun yang Abadi](https://service.taipower.com.tw/tpcjournal/article/6655) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^8]: [Majalah Tian Xia: Era AI Lebih Harus Membaca Ulang Sun Yun-suan](https://www.cw.com.tw/article/5140825) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^8]: [Majalah Common Wealth: Di Era AI, Semakin Penting Membaca Ulang Sun Yun-suan](https://www.cw.com.tw/article/5140825) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^9]: [Tim Petualangan Kenangan Taiwan: "Sun Yun-suan Tak Pernah Membiarkan Taiwan Padam Sehari"? Mengingat Kenangan Nyata Pemadaman Listrik Taiwan](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^9]: [Tim Eksplorasi Kenangan Taiwan: "Apakah Sun Yun-suan Tidak Pernah Membiarkan Taiwan Mati Lampu Sehari Pun?"? Mengenang Memori Pemadaman Listrik Taiwan yang Nyata](https://www.twmemory.org/%E3%80%8C%E5%AD%AB%E9%81%8B%E7%92%BF%E6%B2%92%E6%9C%89%E8%AE%93%E8%87%BA%E7%81%A3%E5%81%9C%E4%B8%80%E5%A4%A9%E9%9B%BB%E3%80%8D%EF%BC%9F%E5%9B%9E%E6%86%B6%E7%9C%9F%E5%AF%A6%E7%9A%84%E8%87%BA%E7%81%A3/) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^10]: [The Reporter: Bagaimana Sun Yun-suan dari Era Pemadaman Menuju Kejayaan Semi-konduktor](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^10]: [Polis: Bagaimana Sun Yun-suan Berjalan dari Era Pemadaman Listrik menuju Kejayaan Semikonduktor](https://vocus.cc/article/69f1dcc2fd89780001360cde) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
 
-[^11]: [PTS: Rapat Sarapan Tujuh Orang Sun Yun-suan, Mengelahirkan Keajaiban Ekonomi Chip Semi-konduktor TSMC](https://issues.ptsplus.tv/articles/11177/) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini, sebagai dasar narasi dan verifikasi entri.
+[^11]: [PTS: Pertemuan Sarapan Tujuh Orang Sun Yun-suan, Memicu Keajaiban Ekonomi Chip Semikonduktor TSMC](https://issues.ptsplus.tv/articles/11177/) — Menyediakan latar belakang, data, atau konteks peristiwa terkait artikel ini sebagai dasar deskripsi dan verifikasi.
