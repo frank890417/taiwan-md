@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-20T20:42:43+08:00",
-    "zhCommitHead": "2e47261c15",
+    "lastUpdated": "2026-12-20T20:46:26+08:00",
+    "zhCommitHead": "0c4f1cc704",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1268,
-        "stale": 25,
+        "fresh": 1269,
+        "stale": 24,
         "metadata_stale": 18,
         "missing": 148,
         "orphan": 0
@@ -131928,8 +131928,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-20T13:19:01+08:00",
-          "translationLastCommit": "0fe77988",
-          "translationLastModified": "2026-12-19T12:04:37+08:00",
+          "translationLastCommit": "0c4f1cc7",
+          "translationLastModified": "2026-12-20T20:42:43+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 11106,
@@ -151672,8 +151672,8 @@
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
           "translatedAt": "2026-12-20T13:19:01+08:00",
-          "translationLastCommit": "0fe77988",
-          "translationLastModified": "2026-12-19T12:04:37+08:00",
+          "translationLastCommit": "0c4f1cc7",
+          "translationLastModified": "2026-12-20T20:42:43+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 12166,
@@ -248051,20 +248051,18 @@
         "hi": {
           "path": "hi/Culture/dcard-taiwan-social-platform.md",
           "translatedFrom": "Culture/Dcard.md",
-          "sourceCommitSha": "a0c20e5cef",
-          "sourceContentHash": "sha256:a0a6e4b6f985e523",
-          "sourceBodyHash": "sha256:0cbd55ce25cb1102",
-          "translatedAt": "2026-12-18T15:02:10.945994+00:00",
+          "sourceCommitSha": "0acd81e5c3",
+          "sourceContentHash": "sha256:8c7a9b7128506de9",
+          "sourceBodyHash": "sha256:b153d8c65673ebfa",
+          "translatedAt": "2026-12-20T12:45:54.022181+00:00",
           "translationLastCommit": "d66804ec",
           "translationLastModified": "2026-12-19T00:02:58+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 32449,
+          "bytes": 32926,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Culture/dcard-taiwan-social-platform.md",
