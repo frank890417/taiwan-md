@@ -1,26 +1,26 @@
 ---
-title: '台湾の素食文化'
-description: '台湾の素食人口比率は世界トップレベルで、宗教的素食伝統から現代の素肉技術革新まで文化の進化を遂げている'
+title: '台湾のベジタリアン文化'
+description: 'ベジタリアンの人口は世界トップクラスであり、台湾では仏教の戒律が日常の食生活に溶け込んでいます。人口の約13〜14％にあたる300万人以上が菜食主義者です。1949年以降、僧侶の来台や慈済による普及活動が宗教的な基盤を築きました。台湾全土には約6,000軒のベジタリアンレストランがあり、CNNは台北を世界十大ベジタリアンフレンドリーシティの一つに選出しています。大豆タンパクからエンドウ豆、キノコ由来のタンパク質を用いた代替肉技術は台湾の強みであり、統一、義美、松珍などの企業が中国や東南アジアへ輸出しています。ミシュランガイド台北版でも多くのベジタリアンレストランが推奨されています。現在は宗教的な動機に代わり、健康と環境保護が新たな潮流となっており、代替肉の商業化が進む中で、台湾が技術輸出側となるか市場受け入れ側となるかが注目されています。'
 date: 2026-03-19
 category: 'Food'
-tags: ['素食', '仏教', '素肉', '慈濟', '素食レストラン']
+tags: ['ベジタリアン', '仏教', '代替肉', '慈済', 'ベジタリアンレストラン']
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: '台式の素食店の看板'
+imageAlt: '台湾風のベジタリアン料理の看板'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-23T13:51:50+08:00'
+translatedAt: '2026-12-18T20:40:59.087098+00:00'
 ---
 
 # 台湾の素食文化

@@ -1,33 +1,34 @@
 ---
-title: "La voie arc-en-ciel de Taïwan : des luttes de rue à l'amour et à l'égalité dans « la planète Wei-Meng »"
-description: "En 2017, l'interprétation n° 748 du Conseil constitutionnel taïwanais a ouvert la voie à la légalisation du mariage entre personnes de même sexe à Taïwan. Du combat solitaire de Chi Chia-wei à l'éveil de l'éducation au genre suscité par l'affaire Yeh Yong-cai, en passant par la tendresse quotidienne de « Wei Wei et Meng Meng », comment la communauté LGBTQ+ taïwanaise a-t-elle écrit un nouveau chapitre de l'égalité en Asie, avec amour et résilience ?"
+title: "Le chemin arc-en-ciel de Taïwan : des luttes de rue à l'amour et à l'égalité de « Wei-Meng Planet »"
+description: "En 1986, Chi Chia-wei a pétitionné le Yuan législatif pour demander la légalisation du mariage homosexuel ; en 2000, l'affaire Yeh Yung-chih a favorisé l'adoption de la « Loi sur l'éducation à l'égalité des sexes » en 2004 ; en 2017, l'interprétation n° 748 de la Cour constitutionnelle a déclaré inconstitutionnel le fait que le Code civil ne protégeait pas le mariage homosexuel, et en 2019, le Yuan législatif a adopté une loi spéciale, faisant de Taïwan le premier pays d'Asie à légaliser le mariage homosexuel. À la fin de l'année 2024, un total de 32 126 personnes issues de couples de même sexe se sont mariées dans tout le pays, dont environ 22 330 femmes ; en 2025, l'Exécutif a de nouveau adopté un projet d'amendement à la « Loi sur la procréation assistée » pour examen par le Yuan législatif."
 date: 2026-04-30
-author: 'Taiwan.md Contributors'
-category: Society
+category: 'Society'
 tags:
   [
-    LGBTQ+,
-    mariage entre personnes de même sexe,
-    Taïwan,
-    Chi Chia-wei,
-    Yeh Yong-cai,
-    Wei Wei et Meng Meng,
-    égalité,
-    loi sur la procréation médicalement assistée,
-    mariage transnational entre personnes de même sexe,
-    adoption conjointe,
+    'LGBTQ+',
+    'mariage homosexuel',
+    'Taïwan',
+    'Chi Chia-wei',
+    'Yeh Yung-chih',
+    'Wei-Wei Meng-Meng',
+    'égalité des droits',
+    'Loi sur la procréation assistée',
+    'mariage homosexuel transnational',
+    'adoption conjointe',
   ]
-readingTime: 12
+subcategory: '人權與平等'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-04-30
 lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Society/LGBTQ.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Society/LGBTQ.md'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:2dceb8d4eac7775f'
 sourceBodyHash: 'sha256:693cd449aa89ed1d'
-translatedAt: 2026-05-01T22:19:06+08:00
-featured: false
+translatedAt: '2026-12-18T14:52:35.385707+00:00'
 ---
 
 > **En 30 secondes :** En 2017, l'interprétation n° 748 du Conseil constitutionnel taïwanais a déclaré que l'absence de protection du mariage entre personnes de même sexe dans le Code civil était inconstitutionnelle, marquant une étape décisive vers la légalisation du mariage homosexuel en Asie. Cette voie arc-en-ciel a été tracée par le combat solitaire de Chi Chia-wei pendant plusieurs décennies, par l'éveil de l'éducation au genre provoqué par l'affaire Yeh Yong-cai, et par le départ regretté du professeur Jacques Picoux, avant d'aboutir à l'adoption d'une loi spéciale en 2019. Fin 2024, plus de 30 000 couples de même sexe avaient enregistré leur mariage dans tout le pays. Aujourd'hui, avec des couples LGBTQ+ comme « Wei Wei et Meng Meng » qui partagent leur quotidien amoureux sur les réseaux sociaux, la compréhension et l'acceptation de la communauté LGBTQ+ par la société taïwanaise continuent de s'approfondir. Toutefois, des questions telles que la loi sur la procréation médicalement assistée, les droits parentaux transnationaux et la législation anti-discrimination restent à perfectionner.
@@ -86,7 +87,7 @@ La voie arc-en-ciel de Taïwan est un chemin jalonné de défis mais aussi rempl
 
 [^6]: [Affaire de l'interprétation constitutionnelle sur le mariage homosexuel à Taïwan — Wikipédia](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB%E9%87%8B%E6%86%B2%E6%A1%88) — Chronologie de l'affaire d'interprétation et de la législation subséquente.
 
-[^7]: 'La pluie a cessé, pour que les êtres qui s''aiment ne soient plus seuls ! Taïwan ouvre la voie en Asie en reconnaissant le mariage homosexuel — CommonWealth Magazine (2019-05-17)' — Reportage au moment de l'adoption de la première loi spéciale sur le mariage homosexuel en Asie. [雨停了，讓相愛的人不再孤單！台灣引領亞洲承認同志婚姻 — 天下雜誌（2019-05-17）](https://www.cw.com.tw/article/5095222)
+[^7]: [雨停了，讓相愛的人不再孤單！台灣引領亞洲承認同志婚姻 — 天下雜誌（2019-05-17）](https://www.cw.com.tw/article/5095222) — 'La pluie a cessé, pour que les êtres qui s''aiment ne soient plus seuls ! Taïwan ouvre la voie en Asie en reconnaissant le mariage homosexuel — CommonWealth Magazine (2019-05-17)' — Reportage au moment de l'adoption de la première loi spéciale sur le mariage homosexuel en Asie
 
 [^8]: [Le nombre d'enregistrements de mariages entre personnes de même sexe à Taïwan atteint 32 126 fin 2024 — Yahoo News (2026-01-10)](https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E5%90%88%E6%B3%95%E7%99%BB%E8%A8%98%E8%87%B32024%E5%B9%B4%E5%BA%953%E8%90%AC2126%E4%BA%BA-083126067.html) — Statistiques les plus récentes du ministère de l'Intérieur, incluant les chiffres du mariage transnational entre personnes de même sexe.
 

@@ -1,6 +1,6 @@
 ---
-title: '한국인의 대만 생활: 가오슝 한국교민학교에서 스마트폰 화면의 일상 네트워크까지'
-description: '대만의 한국인은 단순한 눈에 띄는 인플루언서가 아니라, 가오슝의 구(舊) 커뮤니티, 바이링 교육, 청년 교류, 해외 유학생 및 가족이 함께 엮어낸 일상이다.'
+title: '대만 거주 한국인: 가오슝 한국교민학교에서 스마트폰 화면의 생활 네트워크까지'
+description: '2013년 가오슝 한국국제학교 오후반에는 학생 20명뿐이었고, 아이들은 오전에 대만 초등학교에서 수업을 받고 오후에는 한국어와 사물놀이를 배웠습니다. 2016년 가오슝시 거주 한국 교민은 402명, 한인회 회원은 120명이었습니다. 2024년 대만으로 유학 온 한국 학생은 2,418명, 한국으로 유학 간 대만 학생은 2,150명이었으며, 한양대학교가 대만 34개 대학과 자매결연을 맺었습니다. 대만-한국 워킹홀리데이 비자는 2011년부터 시행되어 지원자 연령은 18세부터 34세까지입니다. 최근 위산인, 금침고 등 대만 여행 크리에이터들이 이 커뮤니티를 더 널리 알리게 되었습니다.'
 date: 2026-08-21
 category: 'Society'
 tags:
@@ -9,7 +9,7 @@ tags:
     '한국 이민',
     '대만-한국 교류',
     '가오슝 한국교민학교',
-    '교차 문화 생활',
+    '다문화 생활',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -24,10 +24,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/韓國人在台灣.md'
-sourceCommitSha: '13c7fbcdb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:89564eca20ccb1a4'
 sourceBodyHash: 'sha256:aa22cde38abe8c50'
-translatedAt: '2026-09-12T19:49:07+08:00'
+translatedAt: '2026-12-18T11:48:31.141224+00:00'
 ---
 
 ![가오슝의 야경. 이 도시는 대만 한국교민학교와 지역 한국인회 등 한국인의 주요 생활 무대였다.](https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaohsiung_Skyline_2020.jpg)

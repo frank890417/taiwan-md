@@ -1,6 +1,6 @@
 ---
-title: "Taïhu : d'abord trouver les sources, puis répondre aux questions humaines de Taïwan"
-description: "En décembre 2026, l'équipe interuniversitaire de l'Université nationale de Taïwan publie Taïhu TAIHU, permettant aux utilisateurs d'interroger l'histoire et la culture de Taïwan en langage courant. Elle relie 16 bases de données en sciences humaines dûment autorisées, récupère d'abord les sources primaires, puis génère des réponses avec citations par segment, afin que chaque réponse renvoie à une source. Les sources historiques de Taïwan sont dispersées dans différentes institutions de conservation, chacune avec ses propres seuils de recherche ; Taïhu leur ouvre une porte d'entrée par question directe."
+title: "Tai-Gu : d'abord chercher les sources historiques, ensuite répondre aux questions humanistes sur Taïwan"
+description: "Le 9 décembre 2026, une équipe interuniversitaire de l'Université nationale de Taïwan a présenté le système Tai-Gu. Dirigé par Yeh Su-ling, ce projet réunit des chercheurs de l'Université nationale de Taïwan, de l'Université centrale et de l'Université nationale de Taïwan Normal, après environ trois ans de développement. Il connecte seize bases de données humanistes sous licence pour utiliser la génération augmentée par récupération (RAG) afin de trouver d'abord les documents originaux, puis de structurer des réponses incluant les sources et une vérification phrase par phrase, permettant à chaque réponse de s'appuyer sur des sources historiques. L'équipe prévoit également de collaborer avec le Musée national d'histoire de Taïwan pour intégrer la technologie de génération de connaissances dans la Mémoire culturelle nationale, avec une mise en service prévue au Musée du centenaire de l'Université nationale de Taïwan en 2028."
 date: 2026-12-10
 category: 'Technology'
 tags:
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '涉及未來功能、資料庫擴充與 2028 年營運時使用「規劃」「預計」；涉及回答正確性時區分來源標示、查核功能與人文判讀。'
   whos_pushing_back: '研究者可能質疑對話介面會掩蓋史料脈絡，AI 使用者可能把引用誤認成正確保證。文章以原始資料回看、逐句查核、授權邊界與語意歧義回應這兩種疑慮。'
 translatedFrom: 'Technology/TAIHU.md'
-sourceCommitSha: '287b9b28ff'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:75c84e95bb4ba2b1'
 sourceBodyHash: 'sha256:080d3b2b10ae6772'
-translatedAt: '2026-12-11T10:11:24+08:00'
+translatedAt: '2026-12-18T14:32:01.473305+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Taïhu est un système d'exploration des connaissances en humanités taïwanaises développé par l'équipe interuniversitaire de l'Université nationale de Taïwan. Il connecte les sources historiques dispersées dans les institutions de conservation à une interface conversationnelle, permettant aux utilisateurs de poser des questions en langage naturel, puis organise les réponses grâce à la technologie de génération augmentée par récupération. Chaque segment de réponse indique sa source, et l'utilisateur peut également vérifier si les énoncés sont étayés par la documentation.[^1] [^2]

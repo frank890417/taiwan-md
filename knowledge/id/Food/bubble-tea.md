@@ -1,12 +1,12 @@
 ---
-title: 'Teh Boba (珍珠奶茶)'
-description: 'Persaingan asal-usul teh boba yang dimulai dari rapat karyawan di Taiwan pada tahun 1987, membahas politik budaya dan perdebatan kesehatan seputar minuman dengan kandungan 500 kalori.'
+title: 'Teh Susu Mutiara'
+description: 'Pada tahun 1987, Lin Xiu-hui, manajer toko Chun Shui Tang di Taichung, memasukkan mutiara tapioka ke dalam teh susu Assam, yang menjadi asal-usul paling mendekati legenda bagi teh susu mutiara; sementara pendiri Hanlin Tea House di Tainan, Tu Zong-he, mengklaim telah menemukannya lebih dulu pada tahun 1986. Kedua belah pihak saling menuntut selama lebih dari sepuluh tahun, hingga akhirnya pada tahun 2019 pengadilan memutuskan bahwa teh susu mutiara bukanlah produk paten dan siapa pun boleh meraciknya. Pada April 2022, jumlah toko minuman di Taiwan mencapai 26.000 gerai, tumbuh sebesar 67,6% dalam sepuluh tahun; pada tahun 2024, skala pasar teh susu mutiara global diperkirakan sekitar US$3,5 miliar atau sekitar NT$112 miliar, dan diproyeksikan akan tumbuh menjadi US$6 hingga US$7 miliar pada tahun 2034.'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
     'Kuliner',
-    'Teh Boba',
+    'Teh Susu Mutiara',
     'Minuman Kekinian',
     'Globalisasi',
     'Soft Power',
@@ -18,17 +18,17 @@ featured: true
 lastVerified: 2026-03-30
 lastHumanReview: false
 image: '/article-images/food/classic-bubble-tea-2013.webp'
-imageAlt: 'Foto close-up teh boba klasik'
+imageAlt: 'Close-up klasik teh susu mutiara'
 imageCredit: 'Oqmilteashop / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-23T13:51:51+08:00'
+translatedAt: '2026-12-18T21:19:58.402078+00:00'
 ---
 
 # Teh Boba (珍珠奶茶)

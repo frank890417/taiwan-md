@@ -93,7 +93,9 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
     #   "self → X is symmetric" iff X is one of self's referrers
     #   ⇔ X in inverse[self_slug]
     referrers_of_self = inverse.get(self_slug, set())
-    for target_slug in outgoing:
+    # sorted：set 的走訪順序每次執行都不同（字串雜湊加鹽），同一棵樹連跑兩次
+    # 輸出就對不上，沒辦法逐位元組比對（2026-12-19 改多核心時量到）。
+    for target_slug in sorted(outgoing):
         if target_slug == self_slug:
             continue
         if target_slug in referrers_of_self:

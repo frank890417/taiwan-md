@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's AI Deepfakes: One-Year Sentence for Fake Audio, Face-Swapping Pornography Drives Legal Reform"
-description: 'In the early hours of October 30, 2026, an AI-generated video impersonating Shen Po-yang''s voice circulated on Facebook; a man who reposted it to Threads was indicted under the Election and Referendum Act and faces one year in prison. Looking back, YouTuber Xiao Yu''s face-swapped pornographic videos led to the 2023 addition of "Offensive Sexual Privacy and False Imagery" to the Criminal Code, while the 2024 election saw deepfake videos of Lai Ching-te, Xi Jinping, and Terry Gou. While the law catches those who repost, the original creators often remain untraceable.'
+title: 'AI Deepfakes in Taiwan: Fake Audio Leads to 1-Year Prison Sentence, Face-Swapping Pornography Drives Legal Reform'
+description: "In the early hours of October 30, 2026, a video using AI to mimic Shen Po-yang's voice, accusing him of receiving kickbacks from military procurement, circulated on Facebook. A man surnamed Cheng, who reposted it to Threads, was indicted under the Election and Recall Act three weeks later and faces one year in prison. Looking back, face-swapping pornographic videos featuring YouTuber Xiao Yu led to the 2023 amendment of the Criminal Code to include crimes involving non-consensual deepfake imagery. The 2024 election also saw fake videos of Lai Ching-te, Xi Jinping, and Terry Gou; while Microsoft assessed the impact of such content as low, it was those who pressed 'repost' who faced indictment two years later, while the identity of the account that first posted the video remains unknown."
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
     'Deepfake',
     'Generative AI',
-    'Election and Referendum Act',
+    'Election and Recall Act',
     'Misinformation',
     'Shen Po-yang',
-    'False Imagery',
+    'Non-consensual deepfake imagery',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '李秀姬公報案仍在偵辦，刑責是律師以「若查證屬實」為前提的說法；賴清德藍白合影片是剪輯加 AI 合成聲音，不是換臉深偽；微軟說的影響仍低是對這類內容的整體評估，不是專指台灣選民。'
   whos_pushing_back: '李秀姬表示圖是網友做的，自己只是分享；鄭姓男子供稱影片是從臉書下載，法院未認定他與製作者有共犯關係。'
 translatedFrom: 'Technology/ai-generated-video.md'
-sourceCommitSha: '6aa6fea775'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:810268e5ecdb794a'
 sourceBodyHash: 'sha256:eb82b0332d1f4033'
-translatedAt: '2026-12-12T20:19:19+08:00'
+translatedAt: '2026-12-19T09:40:27.044455+00:00'
 ---
 
 # Taiwan's AI Deepfakes: One-Year Sentence for Fake Audio, Face-Swapping Pornography Drives Legal Reform

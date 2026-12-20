@@ -1,6 +1,6 @@
 ---
-title: 'Facebook: Vom „Gemüseklau“-Hype zum zweischneidigen Schwert der digitalen Demokratie – Die blauen Koordinaten von Taiwans sozialen zwei Jahrzehnten'
-description: '2009 löste „Happy Farm“ in Taiwan einen Hype aus; 2014 wurde es zum Mobilisierungsinstrument der Sonnenblumenbewegung. Facebook wandelte sich von einer Infrastruktur zu einem Schlachtfeld der kognitiven Kriegsführung, das 2025 durch Zensurdebatten neue „FB-Flüchtlinge“ hervorbrachte.'
+title: 'Facebook: Vom „FarmVille“-Hype zum zweischneidigen Schwert der digitalen Demokratie – Die blaue Koordinate, die Taiwans soziale Medien seit zwei Jahrzehnten definiert'
+description: 'Facebook wurde 2004 in einem Harvard-Wohnheim gegründet, erlangte 2009 durch „FarmVille“ bei allen Altersgruppen in Taiwan Bekanntheit und wurde während der Sonnenblumenbewegung 2014 zu einer Mobilisierungsplattform für Live-Übertragungen und Sachspenden. Nach der Gründung des Meta-Büros in Taiwan im Jahr 2015 und dem Umzug in den Nanshan Plaza in Taipeh im Jahr 2019 machten Vorfälle wie die „Diba“-Kampagnen, Zweifel an der Bestechung von Fanseiten und algorithmische Kontroversen das Unternehmen gleichzeitig zum öffentlichen Diskursforum und zur Frontlinie des kognitiven Krieges. Im Jahr 2025 lösten Moderationsstreitigkeiten eine Fluchtbewegung von etwa 20.000 Facebook-Nutzern aus; obwohl die Reichweite Ende des Jahres immer noch über 75 % lag, ist der Marktanteil seit 61 % im Jahr 2022 kontinuierlich gesunken.'
 date: 2026-05-01
 category: 'Technology'
 tags:
@@ -21,10 +21,10 @@ readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-11-19T01:12:22+08:00'
+translatedAt: '2026-12-18T15:02:55.642915+00:00'
 ---
 
 > **30-Sekunden-Überblick:**

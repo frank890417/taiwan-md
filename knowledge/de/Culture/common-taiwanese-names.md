@@ -1,17 +1,17 @@
 ---
-title: 'Marktnamen'
-description: 'Wenn man in Taiwans Straßen „Shu-fen“ oder „Chia-hao“ ruft, wie viele Menschen drehen sich um? Diese Namen sind ein Abbild der taiwanesischen Gesellschaft und dokumentieren die kollektiven Vorstellungen verschiedener Generationen vom „guten Leben“.'
+title: 'Beliebte Vornamen'
+description: "Eine statistische Analyse des Innenministeriums zeigt, dass Shufen mit 31.879 Frauen der am häufigsten vergebene Vorname ist; „Jiahao“ und „Shufen“ halten seit über zehn Jahren die Spitzenplätze für Männer und Frauen. In den 1960er bis 1970er Jahren waren Namen wie Shufen und Zhiming populär, während zwischen 1980 und 1995 Yating und Yijun dominierten. Nach 2010 verschob sich der Trend hin zu romantischen Roman-Namen wie Cheng'en, Yongqing oder Ziqing. Im Jahr 2023 wurden erstmals Reduplikativnamen (doppelte Silben) erfasst: Über 60.000 Menschen in Taiwan tragen solche Namen, wobei Binbin bei den Männern und Tingting bei den Frauen am häufigsten vorkommen. Zudem löste eine Werbeaktion von Sushiro im März 2021 einen Hype aus, bei dem 331 Personen ihren Namen in „Lachs“ änderten."
 date: 2026-04-19
 category: 'Culture'
 tags:
   [
-    'Gesellschaftskultur',
+    'Soziokultur',
     'Innenministerium',
-    'Namensgebungskultur',
-    'Lachs-Chaos',
-    'Shu-fen',
-    'Chia-hao',
-    'Ya-ting',
+    'Namenskultur',
+    'Lachs-Hype',
+    'Shufen',
+    'Jiahao',
+    'Yating',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 6
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/菜市場名.md'
-sourceCommitSha: 'f024e87e7a'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:b43b81907a3c86ea'
 sourceBodyHash: 'sha256:cf68717b49d8561a'
-translatedAt: '2026-11-20T03:28:19.196503+00:00'
+translatedAt: '2026-12-18T01:55:07.002227+00:00'
 ---
 
 # Marktnamen

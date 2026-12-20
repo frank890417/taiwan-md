@@ -1,9 +1,9 @@
 ---
-title: 'Đền Thành Hoàng Thành Phố Tân Trúc: Trước tiên có đền, sau đó có chính phủ'
-description: 'Đền Thành Hoàng Thành Phố Tân Trúc hoàn thành năm 1748, sớm hơn Tòa Nhân Hành Tỉnh Đạm Thủy (hoàn thành năm 1756); nó không chỉ bảo tồn một di tích cổ, mà còn chồng lên nhau công quyền, tế lễ, thủ công, và ký ức thành phố của người dân Tân Trúc trên cùng một sân đền.'
+title: 'Đền Thành Hoàng Đô thành Hsinchu: Trung tâm đô thị Trúc Khiệm, nơi thần linh có trước chính quyền'
+description: 'Năm 1747, Đạm Thủy Đồng tri Tăng Viết Anh đã quyết định chuyển dinh thự hành chính đến Trúc Khiệm và đề xướng xây dựng đền thờ. Đền Thành Hoàng được hoàn thành vào năm 1748, sớm hơn cả dinh thự Đạm Thủy sảnh được hoàn tất vào năm 1756. Cấp bậc của Thành Hoàng Hsinchu thay đổi theo sự điều chỉnh của các khu hành chính, và vào khoảng năm 1889, nơi đây đã trở thành Đền Thành Hoàng Đô thành duy nhất tại Đài Loan. Từ năm 1924 đến 1926, Trịnh Triệu Cơ chủ trì đại trùng tu, để lại những tác phẩm chạm khắc gỗ của Vương Ích Thuận và điêu khắc đá của Tân A Cứu. Năm 1985, đền được công bố là di tích lịch sử; năm 2009, nghi lễ tế Thành Hoàng Trung Nguyên Trúc Khiệm được ghi danh là di sản dân gian. Vào ngày rằm tháng Bảy, lộ trình tuần hành theo sắc chỉ dài khoảng 7 đến 8 km.'
 date: 2026-08-24
 category: 'Culture'
-tags: ['Tân Trúc', 'Thành Hoàng', 'Đền thờ', 'Trúc Kiến', 'Di sản văn hóa']
+tags: ['Hsinchu', 'Thành Hoàng', 'Miếu thờ', 'Trúc Khiệm', 'Di sản văn hóa']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,12 +14,12 @@ image: '/article-images/culture/hsinchu-city-god-temple-2018.webp'
 imageCredit: 'Taiwankengo / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-18T12:02:27.820220+00:00'
 ---
 
 ## 30 Giây Tóm Lược

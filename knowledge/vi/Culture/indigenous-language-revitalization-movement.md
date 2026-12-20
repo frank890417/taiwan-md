@@ -1,15 +1,15 @@
 ---
-title: 'Cuộc vận động phục hồi ngôn ngữ người bản địa Đài Loan'
-description: 'Người Thái của Đài Loan chỉ còn bốn người sử dụng ngôn ngữ mẹ đẻ, nhưng đã sinh ra một trong những thí nghiệm phục hồi ngôn ngữ sűt nhất trên thế giới. Từ Luật Phát triển Ngôn ngữ Người Bản địa Đài Loan năm 2017 đến nền tảng ngôn ngữ số, một cuộc cứu trợ yên lặng đang được đẩy nhanh.'
+title: 'Phong trào phục hưng ngôn ngữ bản địa Đài Loan'
+description: 'Trong số khoảng 26 ngôn ngữ của 16 dân tộc bản địa tại Đài Loan, có ít nhất 10 ngôn ngữ đã tuyệt chủng. Khi trưởng lão người tộc Shao là Viên Minh Trí qua đời vào tháng 12 năm 2014, trong tổng số hơn 800 người của bộ tộc, chỉ có chưa đầy 5 người có thể nói trọn vẹn tiếng Shao và tất cả đều trên 60 tuổi. Chứng nhận năng lực ngôn ngữ dân tộc được triển khai từ năm 2005 đã thu hút hơn 30.000 lượt đăng ký dự thi; năm 2017, Luật Phát triển Ngôn ngữ Dân tộc Bản địa đã nâng tầm ngôn ngữ bản địa lên thành ngôn ngữ quốc gia, đào tạo hơn 1.500 giáo viên ngôn ngữ dân tộc được cấp chứng nhận trên toàn quốc. Thiên đường âm nhạc ngôn ngữ dân tộc lưu trữ ngôn ngữ của cả 16 dân tộc, trong khi Đài truyền hình Bản địa (Indigenous Television) ra mắt từ năm 2005 và phát sóng hơn 20 giờ nội dung ngôn ngữ dân tộc mỗi tuần.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'Người Bản địa',
-    'Phục hồi Ngôn ngữ',
-    'Giáo dục Ngôn ngữ Người Bản địa',
-    'Chính sách Ngôn ngữ',
-    'Truyền thừa Văn hoá',
+    'Dân tộc bản địa',
+    'Phục hưng ngôn ngữ',
+    'Giáo dục ngôn ngữ dân tộc',
+    'Chính sách ngôn ngữ',
+    'Kế thừa văn hóa',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-05T05:56:47.666988+00:00'
+translatedAt: '2026-12-18T17:14:58.803115+00:00'
 ---
 
 # Cuộc vận động phục hồi ngôn ngữ người bản địa Đài Loan

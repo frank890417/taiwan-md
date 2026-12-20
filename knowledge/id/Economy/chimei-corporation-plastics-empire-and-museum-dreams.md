@@ -1,6 +1,6 @@
 ---
-title: 'Chi Mei Corporation: Kerajaan Akrilik Hsu Wen-lung dan Mimpi Museum'
-description: 'Bermula dari pabrik kecil di Rende, Tainan pada 1960, Hsu Wen-lung menghabiskan hidupnya membangun kerajaan material ABS terbesar di Asia, serta mendirikan Museum Chimei untuk kembali kepada masyarakat. Membuktikan bahwa perusahaan Taiwan dapat menyeimbangkan kesuksesan bisnis dengan kepedulian humanis.'
+title: 'Chimei Industrial: Kerajaan Akrilik dan Impian Museum Xu Wen-long'
+description: 'Pada tahun 1960, Xu Wen-long yang awalnya bergerak di bidang cetakan plastik mendirikan Chimei Industrial di Rende, Tainan, pada usia 34 tahun, dimulai dari resin akrilik; memasuki pasar resin ABS pada tahun 1970-an, kini telah menjadi salah satu dari lima pemasok ABS terbesar di dunia dengan pangsa pasar sekitar 8 hingga 10%. Pada tahun 2024, kapasitas produksi tahunannya mencapai 1 juta metrik ton dengan lebih dari 2.000 jenis produk dan telah mengajukan lebih dari 1.500 paten secara kumulatif. Grup ini mendirikan Chimei Electronics pada tahun 2002 dan melakukan merger dengan Innolux Corporation pada tahun 2010. Xu Wen-long menghabiskan NT$2 miliar untuk membangun Museum Chimei yang dibuka gratis pada tahun 2015, dan beliau wafat pada 27 Februari 2023 di usia 94 tahun.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：奇美實業.md'
-sourceCommitSha: '18157ab5d'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:ae9b504389b6e4fd'
 sourceBodyHash: 'sha256:318b91e549ea3a09'
-translatedAt: '2026-09-13T05:56:48+08:00'
+translatedAt: '2026-12-18T16:23:33.948184+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Chi Mei Corporation didirikan oleh Hsu Wen-lung pada 1960, bermula dari pabrik kecil di Rende, Tainan, berkembang menjadi salah satu lima besar pemasok resin ABS global (per 2024), dengan produk yang luas diterapkan di industri otomotif, elektronik, perangkat rumah tangga, dan sebagainya. Hsu Wen-lung juga mendanai pembangunan Museum Chimei, yang dibuka gratis untuk publik pada 2015, menjadi salah satu museum komprehensif tipe donasi swasta terbesar di Taiwan.

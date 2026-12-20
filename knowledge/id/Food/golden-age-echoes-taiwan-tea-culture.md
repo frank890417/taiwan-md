@@ -1,6 +1,6 @@
 ---
 title: 'Budaya Teh Taiwan'
-description: 'Pulau kecil yang dikucili karena dikecualikan dari Perjanjian Produksi Teh Internasional justru menciptakan Era Emas industri teh, dan akhirnya menaklukkan dunia dengan segelas teh susu yang ditambah "kue kecil"'
+description: 'Pada tahun 1869, Dud de mengangkut 210.000 jin "Formosa Oolong" dari Dadaocheng ke New York. Pada tahun 1934, negara-negara produsen teh hitam besar seperti India dan Sri Lanka menandatangani "Perjanjian Pembatasan Produksi Teh Internasional". Taiwan yang dikecualikan dari perjanjian tersebut justru memasuki era keemasan, di mana ekspor teh hitam meningkat dari 3,29 juta kg pada tahun 1934 menjadi 5,80 juta kg pada tahun 1937, mencakup 52% dari total ekspor saat itu. Penghentian ekspor pada tahun 1975 menjadi titik balik peralihan ke pasar domestik; eksperimen bubble tea pada tahun 1983 dan penambahan boba ke dalam teh susu oleh Lin Xiu-hui pada tahun 1987 menandai dimulainya era minuman kekinian. Pada tahun 2024, omzet industri minuman kekinian di Taiwan mencapai NT$133,13 miliar dengan total 16.070 gerai di seluruh Taiwan.'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Budaya Teh',
     'Teh Oolong',
     'Teh Pegunungan Tinggi',
-    'Minuman Seru',
-    'Teh Susu dengan Bola',
+    'Minuman Kekinian',
+    'Teh Susu Boba',
   ]
 subcategory: '飲品文化'
 author: 'Taiwan.md'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: 'Kemasan teh oolong Formosa dari Jacksons of Piccadilly, Inggris'
+imageAlt: 'Kemasan teh celup Formosa Oolong dari Jacksons of Piccadilly Inggris'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T14:55:55+08:00'
+translatedAt: '2026-12-18T22:33:11.058822+00:00'
 ---
 
 # Budaya Teh Taiwan

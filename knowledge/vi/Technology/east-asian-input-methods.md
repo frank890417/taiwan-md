@@ -1,19 +1,19 @@
 ---
-title: 'Xung đột văn hóa trên bàn phím: Sự tiến hóa hàng trăm năm của các phương pháp nhập liệu văn bản Đông Á'
-description: 'Khi mọi bàn phím trên thế giới đều giống nhau, cách các nền văn hóa khác nhau đưa chữ viết của họ vào 26 ký tự tiếng Anh? Từ bộ chữ phiên âm Đài Loan đến hệ thống hai bộ phân tử Hàn Quốc, phương pháp nhập liệu là một cuộc chiến bảo vệ văn hóa thầm lặng'
+title: 'Xung đột văn minh trên bàn phím: Sự tiến hóa trăm năm của các phương thức nhập liệu chữ viết Đông Á'
+description: 'Trong khi bàn phím toàn thế giới vẫn sử dụng bố cục QWERTY được thiết kế cho máy đánh chữ tiếng Anh từ những năm 1870, thì chữ Hán lại có tới hơn 50.000 ký tự. Đài Loan sử dụng chú âm: hệ thống chữ cái chú âm được xác định tại Hội nghị Thống nhất Phát âm năm 1913 và chính thức công bố vào năm 1918, hoàn toàn độc lập với bảng chữ cái Latinh. Năm 1976, Chu Bang Phục đã phát minh ra phương thức nhập liệu Thương Hiệt dựa trên việc phân tách bộ thủ, và đã từ bỏ bản quyền vào năm 1982. Trung Quốc ban hành phương án Hán ngữ Pinyin vào năm 1958, thúc đẩy chữ Giản thể từ năm 1956, và có thêm phương thức Ngũ bút của Vương Vĩnh Dân vào năm 1983. Hàn Quốc sử dụng chữ Hangul do vua Sejong Đại vương sáng tạo vào năm 1443, với kiểu gõ hai lần chia 24 chữ cái cho hai tay trái và phải.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'phương pháp nhập liệu',
+    'phương thức nhập liệu',
     'công nghệ',
     'văn hóa',
-    'bộ chữ phiên âm',
-    'Cửu Giác',
+    'chú âm',
+    'thương hiệt',
     'bàn phím',
     'số hóa',
     'Đông Á',
-    'văn bản',
+    'chữ viết',
   ]
 subcategory: '文字與工具'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:56:54.356084+00:00'
+translatedAt: '2026-12-18T16:57:53.766205+00:00'
 ---
 
 # Xung đột văn hóa trên bàn phím: Sự tiến hóa hàng trăm năm của các phương pháp nhập liệu văn bản Đông Á

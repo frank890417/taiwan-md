@@ -1,10 +1,16 @@
 ---
-title: 'IG: do filtro do fotógrafo à "ansiedade frágil" dos taiwaneses'
-description: 'Um filtro numa praia mexicana em 2010, quinze anos depois tornou-se o ritual diário de 11,3 milhões de taiwaneses. O IG em Taiwan passou de refúgio visual a campo de batalha algorítmico, e a ascensão do "Frágil" do Threads trouxe pela primeira vez à tona a tensão entre estética refinada e controvérsia real.'
+title: 'IG: Dos filtros de fotógrafos à ansiedade do "Threads" dos taiwaneses'
+description: 'Em 2010, após um passeio na praia no México com a sua namorada, Kevin Systrom criou o primeiro filtro, o X-Pro II. O Instagram consolidou-se na comunidade artística de Taiwan através da composição quadrada 1:1 e dos seus filtros vintage, acumulando cerca de 11,3 milhões de utilizadores em Taiwan até 2025. Segundo estatísticas da DataReportal, a taxa de alcance publicitário em Taiwan em 2025 atingiu 48,8% da população total, com 56,2% dos adultos acima de 18 anos a serem utilizadores ativos; por outro lado, uma pesquisa da TWNIC mostra que o uso declarado caiu para 21,07%, uma descida em relação ao ano anterior. A Meta redirecionou as suas métricas principais para o tempo de permanência, apostando fortemente nos Reels, enquanto o Threads saltou para o terceiro maior ecossistema social em Taiwan com 4,57%, criando um ecossistema dual onde "o IG cuida da estética e o Threads do debate".'
 date: 2026-05-01
 category: 'Technology'
 tags:
-  ['Instagram', 'Threads', 'mídia social', 'cultura digital', 'Taiwan atual']
+  [
+    'Instagram',
+    'Threads',
+    'Redes Sociais',
+    'Cultura Digital',
+    'Situação Atual de Taiwan',
+  ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/IG.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: '2026-07-30T03:55:56+08:00'
+translatedAt: '2026-12-18T15:16:56.809383+00:00'
 ---
 
 > **Resumo em 30 segundos:**

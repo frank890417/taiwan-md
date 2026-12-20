@@ -1,14 +1,14 @@
 ---
-title: 'Peristiwa Lin Shuangwen: Bagaimana Kekaisaran Qing Belajar Kembali Mengelola Taiwan'
-description: 'Pada akhir 1786, peristiwa Lin Shuangwen yang bermula di Taiwan tengah bukan sekadar pemberontakan rakyat yang disebut "ditenangkan" oleh pengadilan Qing, tetapi juga memaksa kekaisaran mengubah kebijakan pelabuhan, sistem tunten, dan pembangunan benteng di Taiwan.'
+title: 'Insiden Lin Shuangwen: Bagaimana Kekaisaran Qing Belajar Kembali Mengelola Taiwan'
+description: 'Pada akhir tahun 1786, Lin Shuangwen dari Dali Kui, Changhua, terlibat dalam konflik akibat pengejaran organisasi Tiandihui oleh pemerintah. Pada awal tahun 1787, ia berhasil merebut kota Changhua, yang kemudian didukung oleh Datian di Nanluzhuang. Kekaisaran Qing membutuhkan waktu lebih dari satu tahun untuk mengirim pasukan melintasi laut sebelum akhirnya berhasil menangkap Lin Shuangwen pada musim semi tahun 1788. Pasca insiden ini, Kekaisaran Qing mengubah metode tata kelola Taiwan dengan membuka lebih banyak pelabuhan penyeberangan di utara, menerapkan sistem militer-petani (tunding), dan melonggarkan aturan pembangunan tembok kota; sementara itu, "Peta Perang Penumpasan Taiwan" menggambarkan perang tersebut sebagai kemenangan kekaisaran, dan Jinniang, seorang wanita suku pribumi dari Fengshan, tercatat dalam arsip sebagai penasihat militer wanita.'
 date: 2026-08-20
 category: 'History'
 tags:
   [
     'Lin Shuangwen',
-    'masa pemerintahan Qing',
-    'pemberontakan rakyat',
-    'pengelolaan Taiwan',
+    'Era Pemerintahan Qing',
+    'Pemberontakan Rakyat',
+    'Tata Kelola Taiwan',
   ]
 subcategory: '殖民與帝國'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/林爽文事件.md'
-sourceCommitSha: 'cc8c43d5f9'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:f71ad61008d61c9c'
 sourceBodyHash: 'sha256:c6270640e6c62260'
-translatedAt: '2026-12-06T05:46:33.018384+00:00'
+translatedAt: '2026-12-18T18:01:10.058964+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Akhir 1786, konflik lokal di Daliyi, Changhua, melebar menjadi salah satu pemberontakan rakyat terbesar pada masa pemerintahan Qing di Taiwan. Tindakan Lin Shuangwen, Zhuang Datian, Jin Niang, dan lainnya memaksa pemerintah Qing mengirim pasukan dari provinsi lain, dan setelah perang mengatur ulang kebijakan pelabuhan lintas, pasukan tuna, dan pembangunan benteng. Artikel ini tidak hanya mengisahkan peristiwa sebagai «penindakan pemberontakan oleh pasukan Qing», melainkan menanyakan bagaimana sebuah perang mengubah cara kekaisaran memerintah Taiwan.

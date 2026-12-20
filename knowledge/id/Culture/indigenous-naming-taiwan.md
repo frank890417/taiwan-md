@@ -1,14 +1,14 @@
 ---
-title: 'Nama Masyarakat Adat: Dari Nama Kerabat hingga "Dou" dan "Feng", Bagaimana Nama Menunjukkan Hubungan'
-description: 'Nama masyarakat adat tidak hanya terdiri dari nama pribadi, tetapi juga dapat mencakup nama kerabat, nama klan, nama rumah, serta tahapan kehidupan. Marga Tionghoa yang jarang ditemukan pada suku Saisiyat seperti "Dou" dan "Feng" menyimpan petunjuk pertemuan antara nama klan, registrasi sejarah, dan memori keluarga.'
+title: 'Nama Masyarakat Adat: Dari Nama Pribadi ke "Dou" "Feng", Bagaimana Nama Mencatat Hubungan'
+description: 'Pedoman Pengambilan Nama Tradisional Masyarakat Adat Taiwan yang diumumkan pada tahun 2025 merangkum sistem penamaan tradisional 16 suku menjadi lima struktur. Nama keluarga Cina yang jarang seperti "Dou", "Feng", "Ri", "Si" milik suku Saisiyat mempertahankan sejarah nama marga masuk ke dalam kependudukan bergaya Cina; penelitian tahun 2019 mengolah data kependudukan tahun 2013, misalnya baba:i sesuai dengan "Feng" 905 orang, "Feng" 87 orang, "Dong" 23 orang. Pada tahun 1940, suku Saisiyat di era Jepang pernah mengadopsi 97 nama keluarga bergaya Jepang setelah gerakan penggantian nama; revisi "Undang-Undang Nama" pada Mei 2024 disahkan, masyarakat adat dapat menggunakan teks masyarakat adat untuk nama terpisah.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
     'Masyarakat Adat',
     'Nama Tradisional',
-    'Saisiyat',
-    'Klan',
+    'Suku Saisiyat',
+    'Marga',
     'Nama Rumah',
     'Budaya Penamaan',
     'Bahasa Suku',
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T19:53:26+08:00'
+translatedAt: '2026-12-18T17:36:09.243561+00:00'
 ---
 
 > **Ringkasan 30 Detik:** _Panduan Penggunaan Nama Tradisional Masyarakat Adat Taiwan_ yang diterbitkan tahun 2025 merangkum sistem penamaan tradisional dari 16 suku ke dalam lima struktur. Bagian yang mengikuti nama pribadi dalam sebuah nama mungkin merupakan nama ayah, ibu, klan, rumah, atau sebutan yang berubah seiring kelahiran anak. Marga Tionghoa yang jarang ditemukan pada suku Saisiyat seperti "Dou" (豆), "Feng" (風), "Ri" (日), dan "Si" (絲) melestarikan sejarah masuknya nama klan ke dalam registrasi kependudukan bergaya Tionghoa. Saat membaca nama-nama ini, jangan terburu-buru membaginya menjadi "marga + nama"; yang lebih penting adalah mengenali hubungan kerabat, rumah, dan suku mana yang sedang dituju. [^1]

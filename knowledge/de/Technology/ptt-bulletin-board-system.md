@@ -1,6 +1,6 @@
 ---
-title: 'PTT: Taiwans hartnäckigster öffentlicher Platz'
-description: 'Ein 1995 in einem Wohnheim gegründetes BBS, das drei Jahrzehnte später immer noch mit einer reinen Textschnittstelle betrieben wird, aber Taiwans Internetsprache, politische Diskussionen und kollektives Gedächtnis tiefgreifend geprägt hat.'
+title: 'PTT PTT: Taiwans hartnäckigster öffentlicher Platz'
+description: 'Ein öffentlicher Platz, der in einem Studentenwohnheim entstand: 1995 errichtete Du Yi-chin mit einem 486er-Computer das PTT. Dreißig Jahre studentische Selbstverwaltung, Gemeinnützigkeit und werbefrei haben über 1,5 Millionen registrierte Konten und zwanzigtausend Foren (Boards) hervorgebracht. Das System der namentlichen Registrierung wurde früher als der Abstimmungsmechanismus von Reddit eingeführt, und 2014 diente es als Informations- und Mobilisierungszentrum der Sonnenblumenbewegung. Begriffe wie „Xiangmin“ (Internetnutzer) und „Dai Feng Xiang“ (die Stimmung beeinflussen) sind in die taiwanische Alltagssprache übergegangen, und Journalisten nutzen es als primäre Nachrichtenquelle. Im Jahr 2018 wurde die Prüfung neuer Konten aufgrund von Fake-News durch Fake-Accounts vorübergehend ausgesetzt, was faktisch die Tür für die jüngere Generation schloss; nach dem Aufstieg von Threads hat sich die erste Reaktion beim „Beobachten der Stimmung“ bereits verschoben.'
 date: 2026-03-21
 category: 'Technology'
 tags:
@@ -9,8 +9,8 @@ tags:
     'BBS',
     'Internetkultur',
     'Xiangmin',
-    'digitale Demokratie',
-    'soziale Medien',
+    'Digitale Demokratie',
+    'Soziale Medien',
   ]
 subcategory: '社群與數位文化'
 author: 'p3nchan'
@@ -20,10 +20,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '4140a875d2'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:60611b82daa63ad0'
 sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-11-24T13:29:59+08:00'
+translatedAt: '2026-12-18T19:33:22.379329+00:00'
 ---
 
 # PTT: Taiwans hartnäckigster öffentlicher Platz

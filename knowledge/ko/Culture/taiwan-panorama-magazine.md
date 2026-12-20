@@ -1,18 +1,18 @@
 ---
-title: '반세기의 기록, 타이완을 세계에 쓰다: 《광화화보》에서 타이완 광화 온라인지까지'
-description: '1976년 창간부터 명칭 변경 및 다국어 출판, 디지털 데이터베이스와 다국어 웹사이트에 이르기까지, 《타이완 광화》는 영상, 보도, 번역을 통해 세계에 타이완을 알리고 스스로 시대를 되돌아보는 자료를 보존해 왔다.'
+title: '반세기, 어떻게 대만을 세계에 알렸는가: 《광화화보》에서 《대만 광화 온라인 잡지》까지'
+description: '1976년 외교부가 《광화화보》를 창간하고, 1978년 《광화》로 개명했으며, 2006년 정식으로 《대만 광화 잡지》로 변경했다. 이 잡지는 중영 이중 언어 종이판을 핵심으로 삼아 1984년 첫 총서 《당대 인물을 마주하다》를 출간했고, 2015년 12월에는 인도네시아어·태국어·베트남어 디지털 격월간을 추가했다. 잡지는 100여 개국에 발행되며, 300여 호·수천만 자 분량을 「Treasures of Taiwan」 디지털 데이터베이스로 정리했다. 2026년 창간 50주년을 맞아 공식적으로 옛 사진 회고와 디지털 전환 전망을 통해 반세기 대외 보도를 잇고 있다.'
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
     '소개',
-    '타이완광화',
-    'Taiwan Panorama',
+    '대만 광화',
+    '타이완 파노라마',
     '잡지',
     '출판',
     '디지털 전환',
     '문화 전파',
-    '타이완 이야기',
+    '대만 이야기',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -28,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-08T15:54:37+08:00'
+translatedAt: '2026-12-18T16:29:38.672691+00:00'
 ---
 
 # 반세기의 기록, 타이완을 세계에 쓰다: 《광화화보》에서 타이완 광화 온라인지까지

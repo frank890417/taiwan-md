@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-14T09:24:13+08:00'
+translatedAt: '2026-12-18T10:26:24.230802+00:00'
 ---
 
 > **Aperçu en 30 secondes :** _Seediq Bale_ est un film épique historique de Wei Te-sheng sorti en 2011, adapté de l'incident de Wushe de 1930. Le titre signifie « les vrais hommes » en langue Seediq. Les deux parties, _Le Drapeau du Soleil_ et _Le Pont Arc-en-ciel_, totalisent 276 minutes pour un coût d'environ 700 millions de NT$, ce qui en fait la production la plus coûteuse de l'histoire du cinéma taïwanais. Le pasteur Atayal Lin Ching-tai incarne le Mona Rudao mûr, et la plupart des acteurs principaux sont des non-professionnels issus des populations autochtones ; les dialogues sont principalement en langue Seediq. Le film a été sélectionné en compétition principale à la 68e Mostra de Venise, a remporté le prix du meilleur film de fiction aux 48e Golden Horse Awards et a généré environ 810 millions de NT$ au box-office taïwanais, représentant Taïwan pour l'Oscar du meilleur film en langue étrangère où il a atteint les neuf finalistes. Il a transformé l'incident de Wushe, autrefois résumé en deux lignes dans les manuels scolaires, en quatre heures et demie de visionnage collectif pour tout le pays, tout en laissant une question sans réponse : à qui appartient le droit d'interpréter cette histoire ? [^1][^3][^6][^15]
@@ -162,10 +162,11 @@ D'un autre côté, lorsque le film devient la seule source de connaissance de l'
 
 ## Lectures complémentaires
 
-- [Wei Te-sheng](/fr/people/wei-te-sheng-taiwanese-epic-filmmaker) — Le parcours du réalisateur, de _Cape No. 7_ à la compétition de Venise
-- [Mona Rudao](/fr/people/mona-rudao) — Le prototype du protagoniste, l'incident de Wushe et la mémoire ultérieure
-- [Histoire des peuples autochtones de Taïwan et mouvement de reconnaissance officielle](/fr/history/indigenous-peoples-history-and-naming-movement) — Le contexte de la reconnaissance des Seediq en 2008
-- [Reconnaissance officielle des peuples autochtones](/fr/politics/indigenous-name-rectification) — Mouvement de reconnaissance et cadre institutionnel
+- [Wei Te-sheng](/fr/people/wei-te-sheng-taiwanese-epic-filmmaker) — Le parcours du réalisateur, de 《海角七號》 (Cape No. 7) à la compétition officielle de Venise
+- [Mona Rudao](/fr/people/mona-rudao) — Le modèle du protagoniste du film, l'incident de Wushe et la mémoire ultérieure
+- [L'histoire des peuples autochtones de Taïwan et le mouvement de reconnaissance de l'identité](/fr/history/indigenous-peoples-history-and-naming-movement) — Le contexte de la reconnaissance officielle du peuple Seediq en 2008
+- [La reconnaissance de l'identité autochtone](/fr/politics/indigenous-name-rectification) — Les mouvements de reconnaissance et les cadres institutionnels
+- [Seediq](/culture/賽德克) — Le peuple Seediq au-delà du film : les groupes trilingues, les migrations après l'incident de Wushe et la reconnaissance de 2008
 
 ## Sources des images
 

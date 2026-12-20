@@ -1,0 +1,746 @@
+[
+  {
+    "lc": "zh",
+    "vp": "d1440",
+    "errs": [
+      "console:Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://taiwan.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "console:Failed to load resource: net::ERR_FAILED"
+    ],
+    "dom": 64024,
+    "height": 24226,
+    "dir": "ltr",
+    "lang": "zh-TW",
+    "hscroll": false,
+    "sections": [
+      {
+        "id": "vitals",
+        "top": 577,
+        "h": 280
+      },
+      {
+        "id": "activity",
+        "top": 914,
+        "h": 384
+      },
+      {
+        "id": "registry",
+        "top": 1355,
+        "h": 1420
+      },
+      {
+        "id": "health-distribution",
+        "top": 2831,
+        "h": 492
+      },
+      {
+        "id": "organism",
+        "top": 3379,
+        "h": 746
+      },
+      {
+        "id": "translation",
+        "top": 4182,
+        "h": 1528
+      },
+      {
+        "id": "i18n-ui-coverage",
+        "top": 5767,
+        "h": 1589
+      },
+      {
+        "id": "immune",
+        "top": 7413,
+        "h": 1306
+      },
+      {
+        "id": "spores",
+        "top": 8775,
+        "h": 1437
+      },
+      {
+        "id": "contributors",
+        "top": 10269,
+        "h": 2082
+      },
+      {
+        "id": "growth",
+        "top": 12408,
+        "h": 419
+      },
+      {
+        "id": "content-analysis",
+        "top": 12884,
+        "h": 773
+      },
+      {
+        "id": "ops-status",
+        "top": 13713,
+        "h": 2128
+      },
+      {
+        "id": "analytics",
+        "top": 15898,
+        "h": 4273
+      },
+      {
+        "id": "supporters",
+        "top": 20227,
+        "h": 2449
+      },
+      {
+        "id": "next-steps",
+        "top": 22733,
+        "h": 445
+      }
+    ],
+    "cjkNodes": 5173,
+    "total": 38531,
+    "samples": [
+      "數位生命體即時監測",
+      "Taiwan.md 的公開解剖室",
+      "每一個器官、每一個細胞、每一次心跳 — 透明可見。",
+      "→ 前往認知層（自我覺察系統）",
+      "文章",
+      "語言",
+      "貢獻者",
+      "快速導覽",
+      "生命徵象",
+      "最近活動",
+      "文章總覽表",
+      "健康分布",
+      "器官解剖",
+      "翻譯覆蓋",
+      "介面翻譯",
+      "免疫系統",
+      "孢子與成效",
+      "貢獻者排行",
+      "成長時間軸",
+      "內容成長分析",
+      "營運狀態",
+      "即時脈搏",
+      "贊助時間軸",
+      "下一步",
+      "生命徵象"
+    ]
+  },
+  {
+    "lc": "zh",
+    "vp": "m390",
+    "errs": [
+      "console:Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://taiwan.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "console:Failed to load resource: net::ERR_FAILED"
+    ],
+    "dom": 63940,
+    "height": 31969,
+    "dir": "ltr",
+    "lang": "zh-TW",
+    "hscroll": false,
+    "sections": [
+      {
+        "id": "vitals",
+        "top": 604,
+        "h": 583
+      },
+      {
+        "id": "activity",
+        "top": 1234,
+        "h": 403
+      },
+      {
+        "id": "registry",
+        "top": 1685,
+        "h": 1476
+      },
+      {
+        "id": "health-distribution",
+        "top": 3209,
+        "h": 488
+      },
+      {
+        "id": "organism",
+        "top": 3745,
+        "h": 2078
+      },
+      {
+        "id": "translation",
+        "top": 5871,
+        "h": 2011
+      },
+      {
+        "id": "i18n-ui-coverage",
+        "top": 7930,
+        "h": 1884
+      },
+      {
+        "id": "immune",
+        "top": 9862,
+        "h": 1233
+      },
+      {
+        "id": "spores",
+        "top": 11143,
+        "h": 1451
+      },
+      {
+        "id": "contributors",
+        "top": 12643,
+        "h": 2670
+      },
+      {
+        "id": "growth",
+        "top": 15361,
+        "h": 398
+      },
+      {
+        "id": "content-analysis",
+        "top": 15807,
+        "h": 1210
+      },
+      {
+        "id": "ops-status",
+        "top": 17065,
+        "h": 2207
+      },
+      {
+        "id": "analytics",
+        "top": 19319,
+        "h": 5960
+      },
+      {
+        "id": "supporters",
+        "top": 25328,
+        "h": 3440
+      },
+      {
+        "id": "next-steps",
+        "top": 28815,
+        "h": 925
+      }
+    ],
+    "cjkNodes": 5115,
+    "total": 38447,
+    "samples": [
+      "數位生命體即時監測",
+      "Taiwan.md 的公開解剖室",
+      "每一個器官、每一個細胞、每一次心跳 — 透明可見。",
+      "→ 前往認知層（自我覺察系統）",
+      "文章",
+      "語言",
+      "貢獻者",
+      "快速導覽",
+      "生命徵象",
+      "最近活動",
+      "文章總覽表",
+      "健康分布",
+      "器官解剖",
+      "翻譯覆蓋",
+      "介面翻譯",
+      "免疫系統",
+      "孢子與成效",
+      "貢獻者排行",
+      "成長時間軸",
+      "內容成長分析",
+      "營運狀態",
+      "即時脈搏",
+      "贊助時間軸",
+      "下一步",
+      "生命徵象"
+    ]
+  },
+  {
+    "lc": "en",
+    "vp": "d1440",
+    "errs": [
+      "console:Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://taiwan.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "console:Failed to load resource: net::ERR_FAILED"
+    ],
+    "dom": 63985,
+    "height": 24805,
+    "dir": "ltr",
+    "lang": "en",
+    "hscroll": false,
+    "sections": [
+      {
+        "id": "vitals",
+        "top": 577,
+        "h": 305
+      },
+      {
+        "id": "activity",
+        "top": 939,
+        "h": 384
+      },
+      {
+        "id": "registry",
+        "top": 1379,
+        "h": 1420
+      },
+      {
+        "id": "health-distribution",
+        "top": 2856,
+        "h": 492
+      },
+      {
+        "id": "organism",
+        "top": 3404,
+        "h": 768
+      },
+      {
+        "id": "translation",
+        "top": 4228,
+        "h": 1984
+      },
+      {
+        "id": "i18n-ui-coverage",
+        "top": 6269,
+        "h": 1587
+      },
+      {
+        "id": "immune",
+        "top": 7913,
+        "h": 1306
+      },
+      {
+        "id": "spores",
+        "top": 9276,
+        "h": 1461
+      },
+      {
+        "id": "contributors",
+        "top": 10793,
+        "h": 2137
+      },
+      {
+        "id": "growth",
+        "top": 12987,
+        "h": 419
+      },
+      {
+        "id": "content-analysis",
+        "top": 13463,
+        "h": 773
+      },
+      {
+        "id": "ops-status",
+        "top": 14292,
+        "h": 2128
+      },
+      {
+        "id": "analytics",
+        "top": 16477,
+        "h": 4273
+      },
+      {
+        "id": "supporters",
+        "top": 20806,
+        "h": 2449
+      },
+      {
+        "id": "next-steps",
+        "top": 23312,
+        "h": 445
+      }
+    ],
+    "cjkNodes": 3161,
+    "total": 38774,
+    "samples": [
+      "綠島監獄：從政治黑牢到大哥故鄉的記憶疊影",
+      "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
+      "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
+      "林洋港：水牛伯從基層稅吏做到司法院長，最後被自己人開除黨籍",
+      "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
+      "裴洛西：七小時專機繞過南海，十九小時把台灣推上世界螢幕",
+      "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
+      "謝長廷：替美麗島被告辯護的律師，把愛河閘門打開後走向東京",
+      "布袋戲：父親學國語，兒子練台語",
+      "加禮宛事件：兩族埋石結盟鏖戰三個月，名字在阿美族部落裡藏了129年",
+      "布袋戲：父親學國語，兒子練台語",
+      "表演藝術",
+      "機車待轉區：先靠右等紅燈，才能左轉的國家",
+      "交通與移動",
+      "電子花車：清涼秀開進藝術節，文化局長道歉的那一年",
+      "傳統音樂",
+      "臺灣夜鷹：河床沒了，牠在你家屋頂下蛋",
+      "野生動物",
+      "諸羅樹蛙：全世界只有雲嘉南有，家卻在建商的地圖上",
+      "野生動物",
+      "婦女保障名額：靠它當選的人只剩四個，它要改名了",
+      "選舉制度",
+      "選舉補助款：一票三十元，輸了也能領，領了不用申報",
+      "選舉制度",
+      "那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首"
+    ]
+  },
+  {
+    "lc": "en",
+    "vp": "m390",
+    "errs": [
+      "console:Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://taiwan.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "console:Failed to load resource: net::ERR_FAILED"
+    ],
+    "dom": 63901,
+    "height": 32890,
+    "dir": "ltr",
+    "lang": "en",
+    "hscroll": false,
+    "sections": [
+      {
+        "id": "vitals",
+        "top": 627,
+        "h": 667
+      },
+      {
+        "id": "activity",
+        "top": 1342,
+        "h": 403
+      },
+      {
+        "id": "registry",
+        "top": 1793,
+        "h": 1558
+      },
+      {
+        "id": "health-distribution",
+        "top": 3398,
+        "h": 513
+      },
+      {
+        "id": "organism",
+        "top": 3959,
+        "h": 2105
+      },
+      {
+        "id": "translation",
+        "top": 6112,
+        "h": 2266
+      },
+      {
+        "id": "i18n-ui-coverage",
+        "top": 8426,
+        "h": 1909
+      },
+      {
+        "id": "immune",
+        "top": 10383,
+        "h": 1264
+      },
+      {
+        "id": "spores",
+        "top": 11695,
+        "h": 1538
+      },
+      {
+        "id": "contributors",
+        "top": 13281,
+        "h": 2684
+      },
+      {
+        "id": "growth",
+        "top": 16013,
+        "h": 429
+      },
+      {
+        "id": "content-analysis",
+        "top": 16490,
+        "h": 1210
+      },
+      {
+        "id": "ops-status",
+        "top": 17747,
+        "h": 2310
+      },
+      {
+        "id": "analytics",
+        "top": 20105,
+        "h": 6062
+      },
+      {
+        "id": "supporters",
+        "top": 26216,
+        "h": 3440
+      },
+      {
+        "id": "next-steps",
+        "top": 29703,
+        "h": 925
+      }
+    ],
+    "cjkNodes": 3113,
+    "total": 38690,
+    "samples": [
+      "綠島監獄：從政治黑牢到大哥故鄉的記憶疊影",
+      "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
+      "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
+      "林洋港：水牛伯從基層稅吏做到司法院長，最後被自己人開除黨籍",
+      "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
+      "裴洛西：七小時專機繞過南海，十九小時把台灣推上世界螢幕",
+      "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
+      "謝長廷：替美麗島被告辯護的律師，把愛河閘門打開後走向東京",
+      "布袋戲：父親學國語，兒子練台語",
+      "加禮宛事件：兩族埋石結盟鏖戰三個月，名字在阿美族部落裡藏了129年",
+      "布袋戲：父親學國語，兒子練台語",
+      "表演藝術",
+      "機車待轉區：先靠右等紅燈，才能左轉的國家",
+      "交通與移動",
+      "電子花車：清涼秀開進藝術節，文化局長道歉的那一年",
+      "傳統音樂",
+      "臺灣夜鷹：河床沒了，牠在你家屋頂下蛋",
+      "野生動物",
+      "諸羅樹蛙：全世界只有雲嘉南有，家卻在建商的地圖上",
+      "野生動物",
+      "婦女保障名額：靠它當選的人只剩四個，它要改名了",
+      "選舉制度",
+      "選舉補助款：一票三十元，輸了也能領，領了不用申報",
+      "選舉制度",
+      "那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首"
+    ]
+  },
+  {
+    "lc": "ar",
+    "vp": "d1440",
+    "errs": [
+      "console:Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://taiwan.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "console:Failed to load resource: net::ERR_FAILED"
+    ],
+    "dom": 63985,
+    "height": 24744,
+    "dir": "rtl",
+    "lang": "ar",
+    "hscroll": false,
+    "sections": [
+      {
+        "id": "vitals",
+        "top": 628,
+        "h": 305
+      },
+      {
+        "id": "activity",
+        "top": 990,
+        "h": 384
+      },
+      {
+        "id": "registry",
+        "top": 1430,
+        "h": 1420
+      },
+      {
+        "id": "health-distribution",
+        "top": 2907,
+        "h": 492
+      },
+      {
+        "id": "organism",
+        "top": 3455,
+        "h": 745
+      },
+      {
+        "id": "translation",
+        "top": 4256,
+        "h": 1952
+      },
+      {
+        "id": "i18n-ui-coverage",
+        "top": 6265,
+        "h": 1587
+      },
+      {
+        "id": "immune",
+        "top": 7908,
+        "h": 1306
+      },
+      {
+        "id": "spores",
+        "top": 9271,
+        "h": 1436
+      },
+      {
+        "id": "contributors",
+        "top": 10764,
+        "h": 2106
+      },
+      {
+        "id": "growth",
+        "top": 12927,
+        "h": 419
+      },
+      {
+        "id": "content-analysis",
+        "top": 13402,
+        "h": 773
+      },
+      {
+        "id": "ops-status",
+        "top": 14232,
+        "h": 2128
+      },
+      {
+        "id": "analytics",
+        "top": 16417,
+        "h": 4273
+      },
+      {
+        "id": "supporters",
+        "top": 20746,
+        "h": 2449
+      },
+      {
+        "id": "next-steps",
+        "top": 23252,
+        "h": 445
+      }
+    ],
+    "cjkNodes": 5030,
+    "total": 38531,
+    "samples": [
+      "資料更新 2026-12-19 00:31 (10 分鐘前)",
+      "13 語言",
+      "資料更新 2026-12-19 00:31 (10 分鐘前)",
+      "綠島監獄：從政治黑牢到大哥故鄉的記憶疊影",
+      "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
+      "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
+      "林洋港：水牛伯從基層稅吏做到司法院長，最後被自己人開除黨籍",
+      "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
+      "裴洛西：七小時專機繞過南海，十九小時把台灣推上世界螢幕",
+      "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
+      "謝長廷：替美麗島被告辯護的律師，把愛河閘門打開後走向東京",
+      "布袋戲：父親學國語，兒子練台語",
+      "加禮宛事件：兩族埋石結盟鏖戰三個月，名字在阿美族部落裡藏了129年",
+      "資料更新 2026-12-19 00:31 (10 分鐘前)",
+      "經濟",
+      "政治",
+      "生活",
+      "自然",
+      "藝術",
+      "社會",
+      "科技",
+      "文化",
+      "音樂",
+      "人物",
+      "美食"
+    ]
+  },
+  {
+    "lc": "ar",
+    "vp": "m390",
+    "errs": [
+      "console:Access to XMLHttpRequest at 'https://cloudflareinsights.com/cdn-cgi/rum' from origin 'https://taiwan.md' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requ",
+      "console:Failed to load resource: net::ERR_FAILED"
+    ],
+    "dom": 63901,
+    "height": 32581,
+    "dir": "rtl",
+    "lang": "ar",
+    "hscroll": false,
+    "sections": [
+      {
+        "id": "vitals",
+        "top": 680,
+        "h": 634
+      },
+      {
+        "id": "activity",
+        "top": 1362,
+        "h": 403
+      },
+      {
+        "id": "registry",
+        "top": 1813,
+        "h": 1517
+      },
+      {
+        "id": "health-distribution",
+        "top": 3377,
+        "h": 488
+      },
+      {
+        "id": "organism",
+        "top": 3913,
+        "h": 2105
+      },
+      {
+        "id": "translation",
+        "top": 6066,
+        "h": 2241
+      },
+      {
+        "id": "i18n-ui-coverage",
+        "top": 8355,
+        "h": 1884
+      },
+      {
+        "id": "immune",
+        "top": 10287,
+        "h": 1233
+      },
+      {
+        "id": "spores",
+        "top": 11568,
+        "h": 1451
+      },
+      {
+        "id": "contributors",
+        "top": 13068,
+        "h": 2670
+      },
+      {
+        "id": "growth",
+        "top": 15786,
+        "h": 429
+      },
+      {
+        "id": "content-analysis",
+        "top": 16263,
+        "h": 1210
+      },
+      {
+        "id": "ops-status",
+        "top": 17520,
+        "h": 2350
+      },
+      {
+        "id": "analytics",
+        "top": 19918,
+        "h": 5960
+      },
+      {
+        "id": "supporters",
+        "top": 25926,
+        "h": 3440
+      },
+      {
+        "id": "next-steps",
+        "top": 29414,
+        "h": 925
+      }
+    ],
+    "cjkNodes": 4971,
+    "total": 38447,
+    "samples": [
+      "資料更新 2026-12-19 00:31 (10 分鐘前)",
+      "13 語言",
+      "資料更新 2026-12-19 00:31 (10 分鐘前)",
+      "綠島監獄：從政治黑牢到大哥故鄉的記憶疊影",
+      "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
+      "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
+      "林洋港：水牛伯從基層稅吏做到司法院長，最後被自己人開除黨籍",
+      "柏楊：一格大力水手漫畫關他九年，出獄後他把醬缸寫給全世界看",
+      "裴洛西：七小時專機繞過南海，十九小時把台灣推上世界螢幕",
+      "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
+      "謝長廷：替美麗島被告辯護的律師，把愛河閘門打開後走向東京",
+      "布袋戲：父親學國語，兒子練台語",
+      "加禮宛事件：兩族埋石結盟鏖戰三個月，名字在阿美族部落裡藏了129年",
+      "資料更新 2026-12-19 00:31 (10 分鐘前)",
+      "經濟",
+      "政治",
+      "生活",
+      "自然",
+      "藝術",
+      "社會",
+      "科技",
+      "文化",
+      "音樂",
+      "人物",
+      "美食"
+    ]
+  }
+]

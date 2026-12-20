@@ -1,17 +1,17 @@
 ---
-title: "Taiwan's Textile Industry: From Sunset Industry to Hidden Champion of Olympic Performance Wear"
-description: 'How a traditional industry once labeled a "sunset" sector leveraged recycled PET bottles, discarded fishing nets, and even captured factory waste gas to supply the cutting-edge high-tech uniforms for national teams at the 2024 Paris Olympics, rewriting the resilience narrative of Taiwan''s traditional industries.'
+title: "Taiwan's Textile Industry: From a Sunset Industry to the Invisible Champion of Olympic Performance Apparel"
+description: 'Taiwan''s textile industry was once a primary driver of foreign exchange in the 1960s, but was labeled a "sunset industry" in the 1990s due to cost pressures. Through 30 years of technological transformation, it now supplies over 70% of the world''s functional sportswear fabrics. Eclat Textile develops over 3,000 new fabric types annually; the Chinese Taipei team''s attire for the 2024 Paris Olympics was the world''s first Olympic uniform to incorporate carbon capture technology; and among the 48 teams in the 2026 World Cup, 23 will use Taiwanese yarn. Taiwan''s PET bottle recycling rate is as high as 95%, though the EU''s "EU Strategy for Sustainable and Circular Textiles" may impact the "bottle-to-clothing" technology by 2030.'
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
     'Textile Industry',
-    'Hidden Champion',
+    'Invisible Champion',
     'Olympics',
     'Circular Economy',
     'Far Eastern New Century',
-    'Eclat',
-    'Everest Textile',
+    'Eclat Textile',
+    'Jiuan',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-05T01:16:53+08:00'
+translatedAt: '2026-12-18T16:22:11.243404+00:00'
 ---
 
 > 30-Second Overview: Taiwan's textile industry was a foreign-exchange powerhouse in the 1960s, yet by the 1990s it was tagged a "sunset industry" due to cost pressures. However, through 30 years of technological transformation, Taiwan now supplies over 70% of the world's sports performance fabrics[^1]. From the "waste-gas-to-garment" uniforms of Taiwan (competing as Chinese Taipei) at the 2024 Paris Olympics[^2] to 23 of the 48 teams at the 2026 FIFA World Cup using Taiwan-made yarn[^3], this island is redefining global sustainable fashion standards with waste and high-tech innovation.

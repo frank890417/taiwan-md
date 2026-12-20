@@ -1,15 +1,15 @@
 ---
-title: 'Guan Sheng Di Jun: Wie ein besiegter General zu Taiwans allzuständigem Gott wurde'
-description: 'Der Drei-Reiche-General Guan Yu wurde nach seiner Niederlage hingerichtet, doch in Taiwan entwickelte er sich zum weltweit einzigartigen Glaubenssystem des "En Zhu Gong" – und der meistbesuchte Guan-Di-Tempel der Insel lässt nicht einmal ein einziges Räucherstäbchen zu.'
+title: 'Guan Sheng Di Jun: Wie ein besiegter General zum Allmächtigen Gott Taiwans wurde'
+description: 'Im Jahr 1665 errichtete Zheng Jing in der Stadt Chengtian die Guandi-Halle, den heutigen Sidian Wumiao; 1727 erhob die Qing-Regierung sie zu einem offiziellen Kultort. In Taiwan entwickelte sich Guan Gong vom „Großen Kaiser zur Unterwerfung von Dämonen“ zum Schutzgott für Bildung, Wirtschaft und Polizei: Der Konfuzianismus verehrt ihn als den heiligen Kaiser der literarischen Balance, während traditionelle Kaufleute ihn durch die Buchführung als Schutzpatron des Handels ehren. In den 1950er Jahren gab es in ganz Taiwan fast 200 Guandi-Tempel, heute sind es über 400; im Enzhu-Glauben nimmt Guan Sheng Di Jun die führende Position unter den fünf Enzhu ein. Der Xingtian-Tempel in Taipeh verzeichnet jährlich über 6 Millionen Besucher; im Jahr 2014 wurden alle Räuchergefäße und Opfertische entfernt, um traditionelle Räucherstäbchen durch „moralisches Herzensrauchen“ zu ersetzen.'
 date: 2026-03-26
 category: 'Culture'
 tags:
   [
     'Guan Sheng Di Jun',
-    'En Zhu Gong',
+    'Enzhu-Glaube',
     'Xingtian-Tempel',
     'Volksglaube',
-    'Tempeltkultur',
+    'Tempelkultur',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/關聖帝君信仰.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:0c930d5c5db17f02'
 sourceBodyHash: 'sha256:03854077db2ba606'
-translatedAt: '2026-11-05T14:00:33.313988+00:00'
+translatedAt: '2026-12-18T14:07:35.435429+00:00'
 ---
 
 # Guan Sheng Di Jun: Wie ein besiegter General zu Taiwans allzuständigem Gott wurde

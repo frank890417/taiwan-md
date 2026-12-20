@@ -1,15 +1,15 @@
 ---
-title: "Le Tai-p'ing-lun : Avant d'arriver à Keelung, Taïwan a reçu un tombeau sans nom"
-description: "En 1949, le Tai-p'ing-lun naviguait de Shanghai vers Keelung et coula dans les eaux de Zhoushan ; son héritage n'est pas seulement un naufrage, mais aussi la question de savoir comment l'arrivée des immigrants, la mémoire des familles et la commémoration publique se sont ancrées à Taïwan."
+title: "Le Pacific : Avant d'arriver à Keelung, Taïwan a reçu une tombe sans nom"
+description: "Le 27 janvier 1949, le paquebot Pacific partait de Shanghai pour Keelung lorsqu'il est entré en collision avec le Jianyuan près de l'archipel de Zhoushan au milieu de la nuit. Les registres officiels de la ville de Keelung font état de 932 victimes et de seulement plus de 50 survivants. En 1950, un comité de gestion des familles des victimes a érigé une stèle à l'arrivée du voyage, laquelle fut par la suite intégrée dans une zone militaire ; en 2017, la ville de Keelung a lancé un projet de verdissement des environs et en mars 2018, après l'achèvement d'un parc de poche, le monument commémoratif a pu quitter l'enceinte militaire pour être ouvert au public. La sortie du film Le Pacific d'John Woo en 2014 a replacé cet événement sous les projecteurs de l'opinion publique."
 date: 2026-08-17
 category: 'History'
 tags:
   [
-    "Tai-p'ing-lun",
+    'Le Pacific',
     'Keelung',
-    "histoire de l'immigration",
-    'naufrage',
-    "Taïwan d'après-guerre",
+    "Histoire de l'immigration",
+    'Naufrage',
+    "Taïwan de l'après-guerre",
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/太平輪.md'
-sourceCommitSha: 'dab391c96'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:dcae38bb957f233f'
 sourceBodyHash: 'sha256:aa5b842ed6990a96'
-translatedAt: '2026-09-11T09:49:58+08:00'
+translatedAt: '2026-12-18T13:22:36.505400+00:00'
 ---
 
 Le 27 janvier 1949, le Tai-p'ing-lun quitta Shanghai pour se rendre à Keelung. Dans la nuit du même jour, il percuta le Jian-yuan-lun près des îles Zhoushan. Les registres officiels de la ville de Keelung recensent 932 victimes, dont seulement une cinquantaine de survivants. [^1]

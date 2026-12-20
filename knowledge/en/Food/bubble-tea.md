@@ -1,13 +1,13 @@
 ---
 title: 'Bubble Tea'
-description: 'A beverage that conquered the globe from a casual action during an employee meeting in Taichung in 1987. The controversy surrounding the origin of bubble tea, cultural politics, and the debate over a 500-calorie health drink.'
+description: 'In 1987, Lin Hsiu-hui, the manager of Chun Shui Tang in Taichung, poured tapioca pearls into Assam milk tea, creating the closest thing to an origin myth for bubble tea; Tu Tsung-ho, founder of Hanlin Tea Room in Tainan, claimed to have invented it first in 1986. The two sued each other for over a decade, and in 2019 the court ruled that bubble tea is not a patentable product, meaning anyone can make it. As of April 2022, Taiwan had 26,000 beverage shops, a 67.6% increase over ten years; the global bubble tea market size was approximately US$3.5 billion (about NT$112 billion) in 2024, projected to grow to US$6–7 billion by 2034.'
 date: 2026-03-30
 category: 'Food'
 tags:
   [
     'Food',
     'Bubble Tea',
-    'Handcrafted Drinks',
+    'Hand-shaken Drinks',
     'Globalization',
     'Soft Power',
     'Cultural Diplomacy',
@@ -25,10 +25,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Classic_bubble_tea.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/珍珠奶茶.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:4b6c70d0fd8de132'
 sourceBodyHash: 'sha256:402d0d087252b30e'
-translatedAt: '2026-09-22T02:06:12+08:00'
+translatedAt: '2026-12-18T13:05:47.061240+00:00'
 ---
 
 # Bubble Tea

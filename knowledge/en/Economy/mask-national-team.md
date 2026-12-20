@@ -1,6 +1,6 @@
 ---
-title: "Taiwan's Mask National Team: How Taiwan Connected 92 Production Lines in 40 Days"
-description: 'In 2020, when masks ran short, Taiwan assembled machine-tool makers, textile mills, the military, and government into a supply chain. In 40 days, 92 production lines came online. What matters most is the manufacturing resilience that emerges when normally competing makers collaborate under one shared deadline.'
+title: 'The Mask National Team: Setting up 92 Production Lines in 40 Days—How Taiwan Manufacturing Shifted Gears During a Crisis'
+description: 'In January 2020, Taiwan could only produce approximately 1.88 million medical and surgical masks per day. Starting January 31, the Command Center began requisitioning relevant masks; with about 100 technicians deployed for six weeks, machine tool companies and mask factories completed 92 new production lines within 40 days. Daily capacity surged from approximately 2.71 million masks to nearly 20 million by the end of May. These 92 lines were distributed across 15 companies, mobilizing over 3,200 personnel. By April 26, daily production reached 16 million masks, an increase of about 8.5 times in three months. Starting June 1, the requisition amount was adjusted to 8 million masks per day, with the remainder released for domestic or international sale.'
 date: 2026-08-15
 category: 'Economy'
 tags:
@@ -19,12 +19,12 @@ featured: false
 lastVerified: 2026-08-15
 lastHumanReview: false
 readingTime: 12
-curation: incubating
+curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-26T10:24:59+08:00'
+translatedAt: '2026-12-18T17:21:10.562465+00:00'
 ---
 
 > **30-Second Overview:** In January 2020, Taiwan's daily production of medical and surgical masks was about 1.88 million pieces. After the Central Epidemic Command Center requisitioned masks on January 31, machine-tool makers and mask manufacturers completed 92 new production lines in 40 days, pushing daily capacity from roughly 2.71 million to close to 20 million by late May.[^1] [^2] [^3]

@@ -1,10 +1,16 @@
 ---
-title: 'Instagram: Từ bộ lọc của nhiếp ảnh gia đến nỗi lo "mong manh" của người Đài Loan'
-description: 'Một bộ lọc trên bãi biển Mexico năm 2010 đã trở thành nghi thức hàng ngày của 11,3 triệu người dân Đài Loan sau mười lăm năm. Instagram chuyển từ nơi trú ẩn thị giác sang chiến trường thuật toán tại Đài Loan, và sự trỗi dậy của văn hóa "mong manh" (脆) trên Threads đã lần đầu tiên đẩy căng thẳng giữa thẩm mỹ tinh tế và tranh cãi chân thực ra ánh sáng.'
+title: 'IG: Từ bộ lọc của nhiếp ảnh gia đến nỗi lo âu mang tên "Threads" của người Đài Loan'
+description: 'Năm 2010, sau khi đi dạo trên bãi biển Mexico cùng bạn gái, Kevin Systrom đã viết nên bộ lọc đầu tiên X-Pro II. Instagram sau đó đã bén rễ trong cộng đồng giới trẻ yêu nghệ thuật tại Đài Loan nhờ bố cục hình vuông 1:1 và các bộ lọc cổ điển, tính đến năm 2025 đã tích lũy khoảng 11,3 triệu người dùng tại đây. Theo thống kê từ DataReportal, tỷ lệ tiếp cận quảng cáo tại Đài Loan năm 2025 đạt 48,8% tổng dân số, với 56,2% người trưởng thành trên 18 tuổi là người dùng hoạt động; trong khi đó khảo sát của TWNIC cho thấy tỷ lệ tự báo cáo sử dụng là 21,07%, giảm so với năm trước. Meta đã chuyển dịch các chỉ số cốt lõi sang thời gian lưu trú và tập trung mạnh vào Reels, giúp Threads vươn lên trở thành mạng xã hội lớn thứ ba tại Đài Loan với tỷ lệ 4,57%, tạo nên một hệ sinh thái song hành: "IG lo phần đẹp, Threads lo phần náo nhiệt".'
 date: 2026-05-01
 category: 'Technology'
 tags:
-  ['Instagram', 'Threads', 'mạng xã hội', 'văn hóa số', 'tình hình Đài Loan']
+  [
+    'Instagram',
+    'Threads',
+    'Mạng xã hội',
+    'Văn hóa kỹ thuật số',
+    'Thực trạng Đài Loan',
+  ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/IG.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: '2026-09-09T11:45:55+08:00'
+translatedAt: '2026-12-18T15:15:57.034765+00:00'
 ---
 
 > **Tóm tắt 30 giây:**

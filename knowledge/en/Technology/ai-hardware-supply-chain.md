@@ -16,7 +16,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md Contributors'
 featured: false
-lastVerified: 2026-07-11
+lastVerified: 2026-12-18
 lastHumanReview: false
 researchReport: 'reports/research/2026-07/半導體供應鏈草稿地圖.md'
 rationale:
@@ -30,29 +30,29 @@ imageLicense: 'CC BY-SA 4.0'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI硬體供應鏈.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:8e26b4c15a1d169a'
-sourceBodyHash: 'sha256:fb0ee951dd4978bf'
-translatedAt: '2026-11-18T20:18:28.796849+00:00'
+sourceCommitSha: '03073ffee3'
+sourceContentHash: 'sha256:eb085fd9d27da2df'
+sourceBodyHash: 'sha256:52ff0e707902e640'
+translatedAt: '2026-12-19T06:40:51.217959+00:00'
 ---
 
-# AI Hardware Supply Chain: How Taiwan Turns the Cloud into Machines
+# AI Hardware Supply Chain: Taiwan Turns the Cloud into Machines
 
-> **30-Second Overview:** AI may look like it is simply answering questions on a screen, but behind it lies a long physical relay race. Someone identifies the demand, someone designs the chip, someone manufactures the chip, and others assemble the chips, memory, cooling, power, and motherboards into machines that are finally delivered to data centers. Taiwan's importance cannot be summarized by "TSMC is strong" alone; several critical legs of this relay take place in Taiwan. This shared interest is real, but it is not a guarantee; it simultaneously brings pressures regarding water, electricity, carbon emissions, income distribution, overseas manufacturing, and geopolitics.
+> **30-Second Overview:** AI might look like it's just answering questions on a screen, but behind the scenes, it is a long physical relay race. Someone identifies the demand, someone designs the chip, someone manufactures the chip, and someone assembles the chips, memory, cooling, power supplies, and motherboards into machines to be sent into data centers. Taiwan's importance cannot be summarized simply by saying "TSMC is strong"; several key stages of this relay take place in Taiwan. This shared interest is real, but it is not a guarantee; it simultaneously brings pressures regarding water and electricity, carbon emissions, income distribution, overseas manufacturing, and geopolitics.
 
-On May 28, 2026, Jensen Huang hosted a dinner in Taipei. The media called it the "Trillion-Dollar Banquet" because of the staggering combined market capitalization of the attendees' companies. But what was most worth watching at that table was not who sat in the seat of honor, nor how much those companies were worth in total.
+On May 28, 2026, Jensen Huang hosted a dinner in Taipei. The media called it the "Trillion-Dollar Banquet" because the combined market capitalization of the attendees' companies was staggering. This is a narrative of market value from May 2026; by the end of 2026, NVIDIA's market cap had halved from its peak, so there is a discrepancy between the scale of that banquet and current reality—to read about this dinner, one must first travel back in time. But the most noteworthy thing about that table was not who sat in the seat of honor, nor how much those companies were worth combined.
 
-What was truly worth watching was the seating chart.
+The truly noteworthy thing was the seating chart.
 
-For wafer fabrication, there was TSMC's C.C. Wei; for AI server and rack assembly, there were Foxconn's Young Liu, Quanta's Jason Lin, Wistron's Jason Lin, and Wiwynn's Lisa Chang; for IC design, there was MediaTek's Kai-Heng Tsai; for power and cooling, there were Delta Electronics' Cheng Ping, Lite-On's Chiu Sen-pin, and Auras Technology's Shen Ching-hsing; for motherboards and terminal brands, there were ASUS's Shih Chung-tang, Gigabyte's Yeh Pei-cheng, and Acer's Chen Chun-sheng. The supply chain categories listed in the CNA report—from wafer fabrication, packaging and testing, thermal modules, power management, and motherboards to assembly, ODM/EMS, and branding—are almost a cross-section of an AI server once it is disassembled. [^1]
+In foundry services, there was TSMC's C.C. Wei; for AI server and rack assembly, there were Foxconn's Young Liu, Quanta's Lin Po-li, Wistron's Lin Hsien-ming, and Wiwynn's Hung Li-ning. In IC design, there was MediaTek's Cai Li-hsing. For power and cooling, there were Delta Electronics' Cheng Ping, Lite-On's Chiu Sen-pin, and AVC's Shen Ching-hsing. For motherboards and end-user brands, there were ASUS's Shih Chung-tang, Gigabyte's Yeh Pei-cheng, and Acer's Chen Chun-sheng. The supply chain categories listed in the CNA report—ranging from wafer foundry, packaging and testing, thermal modules, and power management to motherboards, assembly/contract manufacturing, and brands—are almost a cross-section diagram of an AI server once it is taken apart. [^1]
 
 ![Jensen Huang holding an RTX Blackwell GPU during his 2025 CES keynote; the NVIDIA logo and the next-generation AI chip module are visible against a black stage background](/article-images/technology/jensen-huang-ces-2025-blackwell.webp)
 
-_Jensen Huang demonstrates the RTX Blackwell GPU during his CES 2025 keynote. This image pulls "AI" back from software interfaces to the hardware in hand. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
+_Jensen Huang demonstrates the RTX Blackwell GPU during his CES 2025 keynote. This image pulls "AI" away from software interfaces and back to the hardware in hand. Photo: Steve Jurvetson. CC BY 2.0 via Wikimedia Commons._
 
-This was no ordinary corporate dinner. It was as if a question had been placed on the table: When the world says AI needs Taiwan, what exactly does it need?
+That was no ordinary corporate dinner. It was like placing a question on the table: When the whole world says AI needs Taiwan, what exactly do they need?
 
-The answer is not just one company, nor is it just one chip. It is more like a road: starting from the phrase "we need more AI computing power," traveling through chips, factories, packaging, electricity, cooling, motherboards, and racks, finally arriving at the data center. Taiwan stands at several checkpoints along this path.
+The answer is not just one company, nor is it just a single chip. It is more like a path: starting from the sentence "We need more AI computing power," traveling through chips, factories, packaging, electricity, cooling, motherboards, and racks, finally arriving at the data center. Taiwan stands at several checkpoints along this path.
 
 ## First, Think of AI as a Service That Needs a Body
 

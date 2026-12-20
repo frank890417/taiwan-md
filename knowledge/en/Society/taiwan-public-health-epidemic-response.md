@@ -1,14 +1,14 @@
 ---
-title: "Taiwan's Public Health and Epidemic Response System"
-description: "In 2003, a botched hospital lockdown at Hoping Hospital killed 30 people. Seventeen years later, when COVID-19 swept the globe, Taiwan drew on that trauma to hold zero community transmission for 18 months. How a national wound became an island's immune memory."
+title: "Taiwan's Public Health and Epidemic Prevention System"
+description: 'On April 24, 2003, Heping Hospital was quarantined for 14 days, resulting in 30 deaths; Taiwan recorded a cumulative total of 73 SARS deaths. Following the epidemic, the government integrated epidemic prevention units into the Bureau of Disease Control in 2004, which was later upgraded to the Centers for Disease Control (CDC) to coordinate nationwide infectious disease prevention. On December 31, 2019, the CDC implemented quarantine measures for passengers on direct flights from Wuhan; on January 20, 2020, the Central Epidemic Command Center (CECC) was activated, maintaining near-zero community transmission in the early stages; however, the Alpha variant breached defenses in May 2021. The National Health Insurance system, established in 1995 and covering 23.4 million people, served as the foundation for the mask real-name registration system and travel history tracking.'
 date: 2026-04-08
 category: 'Society'
 tags:
   [
-    'public health',
+    'Public Health',
     'SARS',
     'COVID-19',
-    'epidemic response',
+    'Epidemic Prevention',
     'National Health Insurance',
     'CDC',
   ]
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-18T23:35:32.175876+00:00'
+translatedAt: '2026-12-18T17:07:01.991534+00:00'
 ---
 
 > **30-second overview:** In 2003, SARS killed 73 people in Taiwan, and the Hoping Hospital lockdown became a collective trauma in public health history. Taiwan subsequently rebuilt its entire epidemic response system: the Taiwan CDC was elevated in status, the Central Epidemic Command Center (CECC) mechanism was codified in law, and infection control procedures were comprehensively revised. When COVID-19 spread globally in 2020, Taiwan maintained near-zero community transmission for the first 18 months — hailed by the international community as "the Taiwan Model." In April 2026, Taiwan's first domestic human case of H7N7 avian influenza was confirmed — the epidemic response system was tested once again.

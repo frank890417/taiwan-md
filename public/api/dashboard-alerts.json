@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-17T22:08:28.616Z",
+  "lastUpdated": "2026-12-19T22:05:53.031Z",
   "generator": "scripts/core/generate-dashboard-alerts.mjs",
   "note": "derived 警報層 — CONSCIOUSNESS §警報 的機械接管 (audit 2026-06-10 A-3)",
-  "count": 4,
+  "count": 2,
   "alerts": [
     {
       "id": "immune-status",
@@ -13,28 +13,102 @@
       "firstSeen": "2026-07-05"
     },
     {
-      "id": "memory-index-rows",
-      "severity": "yellow",
-      "message": "MEMORY.md 索引 inline 92 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
-      "source": "MEMORY.md",
-      "owner": "twmd-distill-weekly",
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "routine-silent-twmd-babel-nightly",
-      "severity": "yellow",
-      "message": "routine twmd-babel-nightly 沉默死亡：2026-12-17T16:30 fire 後 5.6h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-19 00:30（台北），還有 18 小時",
-      "source": "routine-live-state.json × git log",
-      "owner": "twmd-babel-nightly",
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "data-hub-stale",
       "severity": "yellow",
-      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 717 天）、rd-gdp（年資料，期間到 2024-12-31，已 717 天）、ghg-emissions（年資料，期間到 2024-12-31，已 717 天）、museums（年資料，期間到 2024-12-31，已 717 天）、isbn-titles（年資料，期間到 2024-12-31，已 717 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "message": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 719 天）、rd-gdp（年資料，期間到 2024-12-31，已 719 天）、ghg-emissions（年資料，期間到 2024-12-31，已 719 天）、museums（年資料，期間到 2024-12-31，已 719 天）、isbn-titles（年資料，期間到 2024-12-31，已 719 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
       "source": "data-hub-check.py × src/data/data-hub/indicators.json",
       "owner": "twmd-data-refresh",
       "firstSeen": "2026-10-23"
+    }
+  ],
+  "summary": {
+    "ok": 11,
+    "alert": 2,
+    "unchecked": 3
+  },
+  "checks": [
+    {
+      "id": "organ-scores",
+      "status": "ok",
+      "source": "dashboard-organism.json"
+    },
+    {
+      "id": "immune-status",
+      "status": "alert",
+      "source": "dashboard-immune.json"
+    },
+    {
+      "id": "cf-404-rate",
+      "status": "unchecked",
+      "source": "dashboard-analytics.json",
+      "reason": "cloudflare24h 沒有 404 率欄位（notFoundRate／404Rate），這區塊是 2026-04-09 手抄後凍結的；每天更新的 404 率在 cloudflare7d.fourOhFourRate，這裡還沒改讀"
+    },
+    {
+      "id": "404-monitor",
+      "status": "ok",
+      "source": "reports/404-monitor/latest.json"
+    },
+    {
+      "id": "unknowns-exp-due",
+      "status": "ok",
+      "source": "UNKNOWNS.md"
+    },
+    {
+      "id": "lessons-inbox",
+      "status": "ok",
+      "source": "LESSONS-INBOX.md"
+    },
+    {
+      "id": "memory-index",
+      "status": "ok",
+      "source": "MEMORY.md"
+    },
+    {
+      "id": "inbox-ghosts",
+      "status": "ok",
+      "source": "ARTICLE-INBOX.md"
+    },
+    {
+      "id": "vitals-freshness",
+      "status": "ok",
+      "source": "dashboard-vitals.json"
+    },
+    {
+      "id": "spore-harvest",
+      "status": "unchecked",
+      "source": "dashboard-spores.json",
+      "reason": "harvestStatus 每筆都沒有 status 欄位，數不到 OVERDUE（OVERDUE 標在 backfillWarnings[].status，這裡還沒改讀）"
+    },
+    {
+      "id": "routine-liveness",
+      "status": "ok",
+      "source": "routine-liveness-check.py"
+    },
+    {
+      "id": "observer-presence",
+      "status": "ok",
+      "source": "observer-presence.py"
+    },
+    {
+      "id": "probe-freshness",
+      "status": "ok",
+      "source": "reports/probe/"
+    },
+    {
+      "id": "data-hub",
+      "status": "alert",
+      "source": "data-hub-check.py"
+    },
+    {
+      "id": "travel-facts",
+      "status": "ok",
+      "source": "travel-fact-check.py"
+    },
+    {
+      "id": "outbound-channel",
+      "status": "unchecked",
+      "source": "outbound-channel-check.py",
+      "reason": "量不到：cf-relay 這台機器沒有這把憑證"
     }
   ]
 }

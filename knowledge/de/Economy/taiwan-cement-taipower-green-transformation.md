@@ -1,6 +1,6 @@
 ---
-title: 'TCC: Die grüne Transformation des ersten börsennotierten Unternehmens Taiwans'
-description: 'Die Taiwan Stock Exchange wurde 1962 für es geschaffen; die Aktiencode 1101 symbolisiert den Ursprung des taiwanesischen Aktienmarktes. Nach 76 Jahren Familienführung durch drei Generationen der Familie Ku haben die Zementöwarte von TCC das Wunder des taiwanesischen Infrastrukturbaus bezeugt. Heute transformiert sich das Unternehmen zu einem grünen Betrieb, um die Ära der CO2-Neutralität zu meistern.'
+title: 'TCC: Die grüne Transformation Taiwans erstnotierter Aktiengesellschaft'
+description: 'TCC wurde 1946 gegründet und im November 1954 von einem Staatsbetrieb in ein Privatunternehmen umgewandelt, wobei die Familie Gu aus Lukang die Betriebsrechte übernahm. Am 9. Februar 1962, dem Eröffnungstag der Taiwan Stock Exchange, wurde TCC mit der Aktiencode 1101 als eines der ersten Unternehmen gelistet. 1973 übernahm Gu Zhenfu offiziell den Vorsitz des Aufsichtsrats, gefolgt von Gu Chengyun im Jahr 2003. Nach dem Tod von Gu Chengyun im Jahr 2017 übernahm Chang An-ping das Amt und formulierte die Vision, sich vom „Zementhersteller“ zu einem „grünen Umwelttechnikunternehmen“ zu transformieren. Im Jahr 2024 belief sich der Umsatz auf NT$ 154,6 Milliarden und der Nettogewinn auf NT$ 15,6 Milliarden. Das Unternehmen hat zudem die „Vier-Säulen-Strategie“ etabliert: Zement in Taiwan und Festlandchina, kohlenstoffarmer Zement in Europa und Afrika, neue Energien sowie Ressourcenkreislauf.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:06:36.022428+00:00'
+translatedAt: '2026-12-18T15:14:33.201621+00:00'
 ---
 
 > **30-Sekunden-Überblick**

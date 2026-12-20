@@ -1,20 +1,20 @@
 ---
-title: 'Taiwan-Magazine: Eine Lesegeschichte vom *Free China* bis zum *Qiaolianzhi*, Seite für Seite umgeblättert und gescrollt'
-description: "Im Jahr 1960 wurde Lei Zhen wegen eines Leitartikels in *Free China* zehn Jahre im Gefängnis; 2024 beendete *Qiaolianzhi* nach 35 Jahren die gedruckte Abonnementslieferung für 1,83 Millionen Haushalte; 2025 wird die chinesische Ausgabe von *Reader's Digest* nach 60 Jahren eingestellt. Was Leser in Taiwan umblättert haben, wird nun Seite für Seite gescrollt."
+title: 'Taiwanische Zeitschriften: Eine Geschichte des Lesens – vom Umblättern zum Wischen'
+description: "Am 4. September 1960 wurde Lei Zhen wegen der Zeitschrift „Freies China“ zu zehn Jahren Haft verurteilt; im August 1979 wurde das Magazin „Meilidao“ gegründet und erreichte schnell eine Auflage von 80.000 Exemplaren. Im Juni 1981 wurde das Magazin „CommonWealth“ gegründet, wobei der Gründer Yin Yun-peng damals Korrespondent des Wall Street Journal in Taiwan war; am 31. Mai 2001 erschien die taiwanesische Ausgabe von „Next Magazine“, die am 4. April 2018 die Printauflage einstellte. Im Januar 2024 gab das Monatsmagazin „IQ Kids“ das Ende der Print-Abonnements bekannt und beendete damit eine 35-jährige Ära seit der Gründung 1989, in der es 1,83 Millionen Familien begleitete; im Juli 2025 wird die chinesische Ausgabe des Reader's Digest nach 60 Jahren den Betrieb einstellen."
 date: 2026-05-11
 category: 'Culture'
 tags:
   [
-    'Taiwan-Magazine',
+    'Taiwanische Zeitschriften',
     'Mediengeschichte',
-    'digitale Transformation',
-    'Free China',
-    'Beilidong',
-    'Tianxia Magazine',
-    'Yi Zhoukan',
+    'Digitale Transformation',
+    'Freies China',
+    'Meilidao',
+    'CommonWealth Magazine',
+    'Next Magazine',
     "Reader's Digest",
-    'Qiaolianzhi',
-    'Oppositionelle Bewegung',
+    'IQ Kids',
+    'Parteifreie Bewegung',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-09-12T09:12:49+08:00'
+translatedAt: '2026-12-18T15:36:21.254114+00:00'
 ---
 
 # Taiwan-Magazine: Eine Lesegeschichte vom _Free China_ bis zum _Qiaolianzhi_, Seite für Seite umgeblättert und gescrollt

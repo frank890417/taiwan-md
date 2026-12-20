@@ -1,14 +1,14 @@
 ---
-title: 'National Taichung Theater: Toyo Itos „Sound Cave“ und die revolutionäre Architektur ohne Säulen oder Mauern'
-description: 'Wie das vom Pristerner-Preisträger Toyo Ito entworfene National Taichung Theater, bekannt als „global schwierigstes Bauwerk“, durch seine organische Wandoberfläche und Höhlenästhetik die moderne Architekturgeschichte und Vorstellungswelt Taiwans neu definiert hat.'
+title: 'Nationaltheater Taichung: Toyo Itos „Belcanto-Gewölbe“ und die architektonische Revolution der säulenlosen Kurvenwände'
+description: 'Das Team um den japanischen Pritzker-Preisträger Toyo Ito gewann 2005 den internationalen Architekturwettbewerb mit dem Konzept eines „Belcanto-Gewölbes“, das aus 58 doppelt gekrümmten Wänden besteht und völlig ohne traditionelle Säulen oder Balken auskommt. Der Bau begann 2009, wurde im November 2014 fertiggestellt und im Jahr 2016 vollständig eröffnet. Das Große Theater bietet 2.007 Sitzplätze, das Mittlere Theater 794 Plätze. Die Architektur, die durch das Ineinandergreifen von 58 doppelt gekrümmten Wänden besticht, gilt als eines der am schwierigsten zu bauenden Gebäude weltweit. Ab 2026 können Einwohner Taichungs für NT$200 eine NTT-Bürgerkarte beantragen, um 20 % Rabatt zu erhalten; die allgemeine Theaterkarte kostet NT$350 und gewährt 10 % Rabatt.'
 date: 2026-08-17
 category: 'Art'
 tags:
   [
-    'National Taichung Theater',
+    'Nationaltheater Taichung',
     'Toyo Ito',
     'Architektur',
-    'taiwanesisches Wahrzeichen',
+    'Taiwan Wahrzeichen',
     'Kunst',
   ]
 subcategory: '建築'
@@ -23,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T00:42:59+08:00'
+translatedAt: '2026-12-18T15:22:31.466971+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Das National Taichung Theater in der Reentwicklungszone von Taichung wurde vom japanischen Pristerner-Preisträger Toyo Ito entworfen und 2014 fertiggestellt, mit Eröffnung im Jahr 2016. Es ist das weltweit erste Bauwerk, dessen Hauptstruktur aus gewellten Wänden besteht und das vollständig ohne Säulen oder tragende Mauern auskommt; internationale Medien nannten es „Wunder der Weltarchitektur“ und „das schwierigste zu bauende Gebäude“. Der Kern dieses Bauwerks liegt nicht nur in seiner avantgardistischen Ästhetik, sondern auch darin, wie es durch das Konzept der „Sound Cave“ und Lüftungsöffnungen die architektonischen Dogmen des modernen Kubus herausfordert und den Dialog zwischen Mensch, Natur und öffentlichem Kunstraum neu definiert.

@@ -1,26 +1,26 @@
 ---
-title: 'Văn hóa chay Đài Loan'
-description: 'Sự tiến hóa văn hóa từ truyền thống chay Phật giáo đến sự đổi mới nguyên liệu hiện đại, với tỷ lệ dân số ăn chay trong top ba toàn cầu'
+title: 'Văn hóa ăn chay tại Đài Loan'
+description: 'Đài Loan nằm trong top 3 thế giới về tỷ lệ dân số ăn chay, nơi các giới luật Phật giáo được đưa vào đời sống thường nhật. Với khoảng 13-14% dân số ăn chay (hơn 3 triệu người), nền tảng tôn giáo đã được thiết lập từ sau năm 1949 thông qua sự hiện diện của các tăng sĩ và sự thúc đẩy của tổ chức Từ Tế. Toàn Đài Loan có khoảng 6.000 nhà hàng chay, và CNN đã bình chọn Taipei là một trong mười thành phố thân thiện với người ăn chay nhất thế giới. Thế mạnh của Đài Loan nằm ở các loại thực phẩm giả mặn làm từ protein đậu nành, đậu hà lan và nấm; các thương hiệu như Uni-President, I-Mei và Song Zhen đã xuất khẩu sang Trung Quốc và Đông Nam Á. Cẩm nang Michelin phiên bản Taipei cũng đề xuất nhiều nhà hàng chay chất lượng. Khi động lực chuyển dịch từ tôn giáo sang sức khỏe và bảo vệ môi trường — sau khi thịt nhân tạo được thương mại hóa, Đài Loan sẽ đứng ở vị thế xuất khẩu công nghệ hay chỉ là bên tiếp nhận thị trường?'
 date: 2026-03-19
 category: 'Food'
-tags: ['chay', 'Phật giáo', 'nguyên liệu thực vật', 'Từ Tế', 'nhà hàng chay']
+tags: ['ăn chay', 'Phật giáo', 'thực phẩm chay', 'Từ Tế', 'nhà hàng chay']
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: 'Biển hiệu đồ ăn chay kiểu Đài Loan'
+imageAlt: 'Biển hiệu món ăn chay kiểu Đài Loan'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-23T01:05:22+08:00'
+translatedAt: '2026-12-18T20:39:07.601157+00:00'
 ---
 
 # Văn hóa chay Đài Loan

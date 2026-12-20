@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-15T05:54:54+08:00'
+translatedAt: '2026-12-18T10:26:51.363006+00:00'
 ---
 
 > **Tóm tắt 30 giây:** _Seediq Bale_ là bộ phim sử thi lịch sử năm 2011 của đạo diễn Ngụy Đức Thánh (Wei Te-sheng), chuyển thể từ Sự kiện Wushe năm 1930; tiêu đề phim trong tiếng Seediq có nghĩa là "người thực thụ". Hai phần _Cờ Mặt Trời_ và _Cầu Vồng_ với tổng thời lượng 276 phút, kinh phí khoảng 700 triệu NT$, là tác phẩm có chi phí sản xuất cao nhất lịch sử điện ảnh Đài Loan. Mục sư người tộc Atayal Lâm Khánh Đài (Lin Ching-tai) thủ vai Mona Rudao thời trung niên, hầu hết diễn viên chính đều là những gương mặt mới từ các dân tộc bản địa, và phim chủ yếu sử dụng tiếng Seediq. Tác phẩm đã lọt vào danh sách tranh giải chính tại Liên hoan phim Venice lần thứ 68, giành giải Phim truyện xuất sắc nhất tại Giải Kim Mã lần thứ 48, đạt doanh thu khoảng 810 triệu NT$ tại Đài Loan và đại diện Đài Loan tiến vào top 9 ứng cử viên cho giải Oscar cho Phim nói tiếng nước ngoài hay nhất. Bộ phim đã biến Sự kiện Wushe từ hai dòng chữ ngắn ngủi trong sách giáo khoa thành bốn tiếng rưỡi đồng hồ mà cả Đài Loan cùng theo dõi, đồng thời để lại một câu hỏi chưa có lời đáp: Quyền diễn giải lịch sử này thực sự nằm trong tay ai? [^1][^3][^6][^15]
@@ -162,10 +162,11 @@ Mặt khác, khi bộ phim trở thành nguồn duy nhất để đa số mọi 
 
 ## Đọc thêm
 
-- [Ngụy Đức Thánh](/vi/people/wei-te-sheng-taiwanese-epic-filmmaker) — Hành trình của đạo diễn từ _Cape No. 7_ đến danh sách tranh giải chính tại Venice
-- [Mona Rudao](/vi/people/mona-rudao) — Nguyên mẫu nhân vật chính trong phim, ký ức về Sự kiện Wushe và những gì sau đó
-- [Lịch sử và phong trào chính danh dân tộc bản địa Đài Loan](/vi/history/indigenous-peoples-history-and-naming-movement) — Bối cảnh việc chính danh hóa tộc Seediq năm 2008
-- [Chính danh dân tộc bản địa](/vi/politics/indigenous-name-rectification) — Phong trào chính danh và các chế độ
+- [Ngụy Đức Thánh (Wei Te-sheng)](/vi/people/wei-te-sheng-taiwanese-epic-filmmaker) — Hành trình của đạo diễn từ 《Cape No. 7》 đến vòng tranh giải chính tại Venice
+- [Mona Rudao](/vi/people/mona-rudao) — Nguyên mẫu nhân vật chính trong phim, Sự kiện Wushe và những ký ức về sau
+- [Lịch sử và phong trào xác lập danh tính dân tộc bản địa Đài Loan](/vi/history/indigenous-peoples-history-and-naming-movement) — Bối cảnh xác lập danh tính của người Seediq vào năm 2008
+- [Xác lập danh tính dân tộc bản địa](/vi/politics/indigenous-name-rectification) — Phong trào xác lập danh tính và các thể chế liên quan
+- [Người Seediq](/culture/賽德克) — Tộc người Seediq bên ngoài khuôn khổ điện ảnh: Nhóm ba ngôn ngữ, sự di cư sau Sự kiện Wushe và việc xác lập danh tính năm 2008
 
 ## Nguồn ảnh
 

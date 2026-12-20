@@ -1,15 +1,15 @@
 ---
-title: 'Evolusi Bahasa Mandarin Taiwan — Stratigrafi Bahasa Empat Ratus Tahun'
-description: 'Berapa banyak sejarah yang tersembunyi dalam satu kotak bento? Mengikuti perjalanan kata ini, jelajahi bahasa yang tumbuh alami di pulau ini selama empat ratus tahun.'
+title: 'Evolusi Mandarin Taiwan — Stratigrafi Bahasa Empat Ratus Tahun'
+description: 'Mandarin Taiwan bukan desain kebijakan, melainkan lapisan bahasa yang terendap dari kehidupan pulau selama empat ratus tahun: nama tempat bahasa Austronesia, kosakata Hokkien dan Hakka, serta pinjaman bahasa Jepang yang berlapis-lapis. Bento dan obasan adalah hasil penetrasi lima puluh tahun penjajahan Jepang 1895–1945; perbedaan antara "bento" dan "hefan", "pinzhi" dan "zhiliang", percabangan terjadi di lima puluh tahun itu; pola kalimat "wo you chi fan le" dengan kata "you" adalah jejak gramatikal yang ditopang oleh bahasa Taiwan di lapisan bawah. Pasca-1949, dua kamus berpisah jalan, dan kosakata umum sudah memiliki lebih dari 300 entri perbedaan. Munculnya "polisi bahasa Zhiyu" di era internet menunjukkan bahwa banyak orang Taiwan mulai menyadari asal kata-kata yang mereka ucapkan.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'Bahasa Mandarin Taiwan',
-    'evolusi bahasa',
-    'pinjaman bahasa Jepang',
-    'istilah lintas selat',
-    'identitas bahasa',
+    'Mandarin Taiwan',
+    'Evolusi Bahasa',
+    'Pinjaman Bahasa Jepang',
+    'Istilah Kedua Sisi Selat',
+    'Identitas Bahasa',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ terminology_exempt: true
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣華語的演化.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '2456494561'
 sourceContentHash: 'sha256:2b37211d946c848c'
 sourceBodyHash: 'sha256:0b62bbb2f4c7cd6b'
-translatedAt: '2026-11-06T08:39:44.852142+00:00'
+translatedAt: '2026-12-18T20:28:40.216729+00:00'
 ---
 
 > **Ringkasan 30 detik:** Mengapa bahasa Mandarin yang dituturkan orang Taiwan berbentuk seperti ini? Bukan hasil desain kebijakan, melainkan stratigrafi bahasa yang tersedimen secara alami dari empat ratus tahun kehidupan pulau. Mulai dari nama tempat warisan orang Belanda, penetrasi pinjaman bahasa Jepang selama lima puluh tahun, perpecahan kosa kata tahun 1949, hingga tarik-menarik bahasa era internet — setiap lapisan adalah jejak kehidupan nyata, bukan posisi politik.

@@ -1,16 +1,16 @@
 ---
-title: 'Facebook: da febre do "roubo de vegetais" à faca de dois gumes da democracia digital, a coordenada azul que define vinte anos de redes sociais em Taiwan'
-description: 'Em 2009, o "Happy Farm" incendiou a febre do "roubo de vegetais" em Taiwan; em 2014, tornou-se o nervo de mobilização do Movimento dos Girassóis. O Facebook em Taiwan percorreu duas identidades: "infraestrutura" e "campo de batalha cognitivo". A controvérsia de moderação de 2025 deu-lhe um novo epíteto: ponto de partida dos "refugiados do FB".'
+title: 'Facebook: Da febre do "fazendinha" à faca de dois gumes da democracia digital, definindo as coordenadas azuis das redes sociais em Taiwan nas últimas duas décadas'
+description: 'Fundado em 2004 em um dormitório de Harvard, o Facebook chegou a todas as faixas etárias em Taiwan em 2009 devido ao sucesso do jogo "FarmVille". Em 2014, durante o Movimento do Girassol, tornou-se uma plataforma de mobilização para transmissões ao vivo e arrecadação de suprimentos. Com a fundação do escritório da Meta em Taiwan em 2015 e sua mudança para o Nanshan Plaza em Taipei em 2019, a plataforma passou a enfrentar desafios como ataques coordenados, suspeitas de compra de páginas e controvérsias sobre algoritmos, tornando-se simultaneamente uma praça de debate público e uma linha de frente contra operações de influência. Em 2025, disputas sobre moderação de conteúdo desencadearam um êxodo de cerca de 20 mil usuários para outras redes; embora a taxa de alcance ainda supere 75% no final do ano, sua participação de mercado vem caindo continuamente desde os 61% registrados em 2022.'
 date: 2026-05-01
 category: 'Technology'
 tags:
   [
     'Facebook',
-    'redes sociais',
-    'democracia digital',
-    'Movimento dos Girassóis',
-    'operações cognitivas',
-    'desinformação',
+    'Redes Sociais',
+    'Democracia Digital',
+    'Movimento do Girassol',
+    'Operações de Influência',
+    'Desinformação',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-07-28T22:24:23+08:00'
+translatedAt: '2026-12-18T14:53:20.807771+00:00'
 ---
 
 > **Visão geral em 30 segundos:**

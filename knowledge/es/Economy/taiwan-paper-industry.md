@@ -1,15 +1,15 @@
 ---
-title: 'La industria papelera de Taiwán: De la competencia por el bagazo de caña de azúcar al reciclaje, cómo el papel escribió una historia industrial'
-description: 'En 1917 se comenzó a investigar el uso del bagazo de caña de azúcar para fabricar papel; en 1935 se puso en marcha la Fábrica de Papel Zhongxing en Yilan. Desde el bagazo y la pasta de madera importada hasta el papel de piedra de carbonato de calcio, ¿cómo ha logrado una isla sin autosuficiencia en madera para pasta de papel reescribir continuamente su camino industrial?'
+title: 'La industria papelera de Taiwán: desde la disputa por el bagazo de caña hasta el reciclaje, cómo el papel ha escrito la historia de una industria'
+description: 'En 1917, los investigadores comenzaron a buscar métodos para fabricar papel con bagazo de caña; en 1935 se fundó la empresa Taiwan Xingye en Wujie, Yilan, que utilizaba bagazo y grama para la pulpa, siendo en su momento la fábrica de papel más grande de Taiwán. Tras la guerra, cinco fábricas de la era japonesa se fusionaron para formar la Taiwan Paper Industry Company; en 1979, una nueva máquina de papel completó sus pruebas con una producción anual de 50,000 toneladas métricas. En la década de 1970, Puli llegó a tener más de cincuenta fábricas de papel artesanal que exportaban principalmente a Japón y Corea; en 2014, el gobierno del condado de Yilan revitalizó la antigua zona industrial como el Parque Cultural y Creativo Zhongxing. En 2024, la producción total de papel en Taiwán fue de aproximadamente 3.896 millones de toneladas métricas.'
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'Industria papelera',
-    'Papel de piedra',
-    'Historia industrial',
-    'Economía circular',
-    'Cultura local',
+    'fabricación de papel',
+    'papel de piedra',
+    'historia industrial',
+    'economía circular',
+    'cultura local',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-11T05:08:02+08:00'
+translatedAt: '2026-12-18T14:39:20.074506+00:00'
 ---
 
 > **Resumen en 30 segundos:** La industria papelera de Taiwán no comenzó con un bosque, sino con el bagazo de caña de azúcar que quedaba después de que las fábricas de azúcar lo extrajeran. En 1917, los investigadores comenzaron a buscar métodos para fabricar papel a partir de este bagazo. En 1935, la predecesora de la Fábrica de Papel Zhongxing en Yilan utilizó bagazo y _Miscanthus sinensis_ (guimang) para producir pasta, convirtiéndose en una gran fábrica. Después de la guerra, la industria papelera fue asumida por el Estado, recibió ayuda de EE. UU. y suministró papel de imprenta; más tarde, bajo la presión de la pasta de madera importada, el papel reciclado y la digitalización, la industria cambió. El papel de piedra emergente en años recientes mezcla polvo de mineral de carbonato de calcio con resinas, creando un nuevo material entre el papel y el plástico. No necesita ser escrito como un milagro ecológico que lo reemplace todo, pero permite ver cómo la industria papelera de Taiwán continúa manejando las limitaciones de materias primas, agua, reciclaje y contaminación. Leer una hoja de papel hoy es, en realidad, leer cómo una isla maneja sus limitaciones de recursos.

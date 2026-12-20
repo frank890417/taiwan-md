@@ -1,17 +1,17 @@
 ---
-title: 'El equipo nacional de mascarillas: Cómo Taiwán reconfiguró 92 líneas de producción en 40 días y la transformación manufacturera en crisis'
-description: 'Durante la escasez de mascarillas en 2020, Taiwán conectó maquinaria, textiles, militares y gobierno en una cadena de suministro, completando 92 líneas en 40 días. Lo verdaderamente memorable es esta capacidad productiva que opera dispersa normalmente y colabora en crisis.'
+title: 'El Equipo Nacional de Mascarillas: Cómo conectar 92 líneas de producción en 40 días y cómo la fabricación taiwanesa cambió de marcha ante la crisis'
+description: 'En enero de 2020, Taiwán solo podía producir unos 1.88 millones de mascarillas médicas y quirúrgicas al día; a partir del 31 de enero, el Centro de Mando comenzó la requisición de mascarillas relacionadas. Gracias a la intervención de unos 100 técnicos de la industria de máquinas herramienta y fábricas de mascarillas, se completaron 92 nuevas líneas de producción en 40 días tras seis semanas de trabajo, elevando la capacidad diaria de aproximadamente 2.71 millones de unidades a casi 20 millones para finales de mayo. Estas 92 líneas de producción están distribuidas entre 15 empresas y movilizaron a más de 3,200 personas; para el 26 de abril, la producción diaria ya alcanzaba los 16 millones de unidades, un aumento de aproximadamente 8.5 veces en tres meses. A partir del 1 de junio, se cambió el sistema a una requisición diaria de 8 millones de unidades, permitiendo que el resto se destine al mercado interno o a la exportación.'
 date: 2026-08-15
 category: 'Economy'
 tags:
   [
-    'Equipo nacional de mascarillas',
-    'maquinaria herramienta',
-    'manufactura de precisión',
+    'Equipo Nacional de Mascarillas',
+    'Máquinas herramienta',
+    'Fabricación de precisión',
     'COVID-19',
-    'política industrial',
-    'cooperación internacional',
-    'diplomacia de las mascarillas',
+    'Política industrial',
+    'Cooperación internacional',
+    'Diplomacia de las mascarillas',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 12
 curation: 'incubating'
 translatedFrom: 'Economy/口罩國家隊.md'
-sourceCommitSha: '7255b3ab1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:972cf4aaa92341f0'
 sourceBodyHash: 'sha256:b76f31d5c89bcc16'
-translatedAt: '2026-09-23T22:11:50+08:00'
+translatedAt: '2026-12-18T17:27:54.406731+00:00'
 ---
 
 > **Resumen de 30 segundos:** En enero de 2020, Taiwán solo podía producir alrededor de 1.88 millones de mascarillas médicas y quirúrgicas por día. El Centro de Comando de Control de Epidemias se apoderó de las mascarillas relacionadas; la industria de maquinaria herramienta y la de mascarillas completaron 92 nuevas líneas en 40 días, aumentando la capacidad diaria de unos 2.71 millones a casi 20 millones para finales de mayo. [^1] [^2] [^3]

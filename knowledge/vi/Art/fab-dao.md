@@ -1,17 +1,17 @@
 ---
-title: 'Động lực bất tận của sự quyên góp: Thí nghiệm xã hội của FAB DAO và Dự án Bách Nhạc'
-description: 'Một bác sĩ đã nghỉ việc làm thế nào để mở ra một ý niệm hoàn toàn mới về công ích Web3 tại Đài Loan bằng lá cờ "bóng nén" (squash ball flag). FAB DAO và Dự án Bách Nhạc định nghĩa lại bản chất của sự quyên góp: sở hữu chính là đóng góp, nghệ thuật chính là hành động xã hội.'
+title: 'Động lực quyên góp vĩnh cửu: Thí nghiệm xã hội của FAB DAO và Dự án Bách Nhạc'
+description: 'Năm 2022, bác sĩ đã nghỉ việc Hoàng Đậu Nê (Huang Dou Ni) cùng nghệ sĩ truyền thông mới đang sống tại New York Ngô Triết Vũ (Wu Zhe Yu) đã đồng sáng lập FAB DAO (Ngân hàng Nghệ thuật Formosa), cố gắng biến nghệ thuật thành hành động xã hội thông qua mô hình "sưu tầm chính là quyên góp" khi bong bóng NFT tan vỡ. Dự án "Bách Nhạc" của họ đã phát hành 10.101 tác phẩm nghệ thuật tạo sinh (generative art) NFT, bao gồm 10.000 mã %-Vạn Lãm, 100 mã %-Bách Nhạc và các ấn phẩm không bán %-Nhất Tuyến, dành từ 20% đến 45% nguồn vốn làm quỹ mua công khai. Năm 2022, dự án đã được giới thiệu tại Liên hoan Nghệ thuật Điện tử Linz, trình diễn ra quốc tế những thử nghiệm về đổi mới xã hội Web3 của Đài Loan.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'NFT',
     'Nghệ thuật blockchain',
-    'Sáng tạo xã hội',
+    'Đổi mới xã hội',
     'Công ích',
     'Nghệ thuật tạo sinh',
-    'Các bậc thầy Đài Loan',
-    'Nghệ thuật số',
+    'Bách Nhạc Đài Loan',
+    'Nghệ thuật kỹ thuật số',
   ]
 subcategory: 'digital-art'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T15:54:44+08:00'
+translatedAt: '2026-12-18T14:06:02.346608+00:00'
 ---
 
 # Động lực bất tận của sự quyên góp: Thí nghiệm xã hội của FAB DAO và Dự án Bách Nhạc

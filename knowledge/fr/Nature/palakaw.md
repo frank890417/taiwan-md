@@ -1,10 +1,16 @@
 ---
-title: "Palakaw : l'immeuble à poissons à trois étages et le pacte écologique des zones humides de Mata'an"
-description: "Dans les zones humides de Mata'an à Hualien, les Amis utilisent les « déchets » de la nature pour construire un habitat à trois étages pour les poissons et les crevettes. Cette méthode de pêche traditionnelle appelée « Palakaw » ne repose pas sur la poursuite et la capture, mais sur le « don » pour obtenir les cadeaux de la nature, incarnant une sagesse écologique transmise depuis des millénaires."
+title: "Palakaw : l'appartement à trois étages pour poissons et le contrat écologique des zones humides de Mata'an"
+description: "Le Palakaw est une méthode de pêche en zone humide transmise par le peuple Amis du village de Mata'an, dans la commune de Guangfu, Hualien. En langue autochtone, cela signifie transformer les déchets de la vie quotidienne en habitats pour poissons et crevettes. Les membres de la communauté construisent des habitats à trois niveaux à l'aide de grands tubes de bambou, de branches de cây khương (Litsea cubeba) et de plantes aquatiques, permettant aux anguilles, aux petits poissons/crevettes et aux tilapias de cohabiter par strates, avant d'être récoltés avec des paniers ou des filets. Les interstices entre les branches permettent aux juvéniles de s'échapper, créant ainsi une pêche durable et réglementée. En 2021, cette méthode a obtenu un droit exclusif de création de savoir traditionnel autochtone, étant considérée comme un pionnier des connaissances écologiques traditionnelles et des récifs artificiels."
 date: 2026-05-08
 category: 'Nature'
 tags:
-  ['Amis', "Mata'an", 'Palakaw', 'sagesse écologique', 'pêche traditionnelle']
+  [
+    'Peuple Amis',
+    "Mata'an",
+    'Palakaw',
+    'Sagesse écologique',
+    'Méthode de pêche traditionnelle',
+  ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -14,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-05T04:18:09+08:00'
+translatedAt: '2026-12-18T15:04:47.561514+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Le « Palakaw » est une sagesse écologique de pêche transmise depuis des millénaires par les Amis du village de Mata'an à Hualien. Les villageois utilisent des tubes de bambou, des branches et des plantes aquatiques pour construire dans les zones humides un « immeuble à trois étages » pour les poissons et les crevettes, imitant l'habitat naturel pour attirer les espèces. Cette technique de « non-capture qui capture » est la pionnière de la technologie taïwanaise des récifs artificiels, et constitue un modèle mondial de connaissance écologique traditionnelle (TEK) aux yeux du monde académique contemporain — un pacte de coexistence durable entre l'humain et la nature.

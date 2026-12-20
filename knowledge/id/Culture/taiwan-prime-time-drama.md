@@ -1,10 +1,10 @@
 ---
-title: 'Drama Jam Delapan Malam: Sebuah Korek Api yang Membakar Kultus dan Nostalgia di Ruang Tamu Taiwan'
-description: 'Dari melodrama ala Qiong Yao pada 1990-an hingga meme "Pili Huo" pada 2000-an, drama jam delapan malam bukan sekadar latar suara kehidupan orang Taiwan, melainkan keajaiban industri "syuting dan tayang langsung" yang sinkron dengan realitas.'
+title: 'Drama Jam 8 Malam: Sebatang Korek Api yang Membakar Kultus dan Nostalgia di Ruang Tamu Taiwan'
+description: 'Pada tahun 2003, ucapan Qin Yang dalam serial "Taiwan Thunderbolt" yaitu "Memberimu seember bensin dan sebatang korek api" membakar semangat seluruh Taiwan, menjadikan drama jam 8 malam yang diproduksi sambil tayang sebagai sebuah fenomena. Biaya produksi per episode berkisar antara NT$1,3 juta hingga NT$1,5 juta, jauh lebih rendah daripada drama Korea, namun mampu mencetak rating di atas 15%. Kru menggunakan sistem empat hingga lima kamera untuk menghasilkan 2 hingga 3 jam konten setiap hari, dan jika rating tidak sesuai harapan, alur cerita dapat diubah dalam waktu 48 jam. Adegan seperti pukulan jeruk Lei Hong atau Michael yang terbang telah menjadi meme lintas generasi di era media sosial, dengan rating dalam beberapa tahun terakhir umumnya berada di angka 2% hingga 4%.'
 date: 2026-07-25
 category: 'Culture'
 tags:
-  ['Film & TV', 'Budaya Populer', 'Bahasa Taiwan', 'Meme', 'Observasi Sosial']
+  ['Film & TV', 'Budaya Populer', 'Bahasa Hokkien', 'Meme', 'Observasi Sosial']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +13,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/八點檔.md'
-sourceCommitSha: 'e2e11f405'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:22e3e267ff9a4757'
 sourceBodyHash: 'sha256:9b9e8a536b91f801'
-translatedAt: '2026-11-03T04:51:24+08:00'
+translatedAt: '2026-12-18T20:39:21.346076+00:00'
 ---
 
 > **Ringkasan 30 Detik**: Drama jam delapan malam adalah pendamping paling setia dalam sejarah televisi Taiwan. Intinya terletak pada industrialisasi ekstrem "syuting dan tayang langsung", yang memungkinkan alur cerita fiksi bernapas secara sinkron dengan peristiwa terkini di dunia nyata. Sebagai "pabrik manufaktur" berbiaya rendah ini, meskipun anggarannya hanya seperdelapan dari drama Korea, ia berhasil berevolusi menjadi sebuah "meme kultus" yang unik di era media sosial berkat fleksibilitas narasi yang tinggi dan konten yang tajam. Dari "Tinju Jeruk" hingga "Michael yang Terbang", drama jam delapan malam bukan sekadar latar suara di ruang tamu generasi menengah ke atas, melainkan juga gudang materi penting bagi generasi muda untuk mengolah dan mendekonstruksi subjektivitas budaya Taiwan.

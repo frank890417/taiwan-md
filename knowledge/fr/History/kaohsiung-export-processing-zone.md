@@ -1,16 +1,16 @@
 ---
-title: "La zone de libre-export de Kaohsiung : un terrain d'essai industriel de 72 hectares qui a lancé la mondialisation de Taïwan"
-description: "Créée en 1966, la zone de libre-export de Kaohsiung a condensé l'exemption fiscale, le guichet unique et les commandes d'exportation dans un seul parc industriel, où les ouvrières, les capitaux étrangers et la technologie ont coécrit le début de la mondialisation de Taïwan."
+title: "Zone d'exportation de Kaohsiung : les 72 hectares de terrain d'essai industriel qui ont propulsé Taïwan sur la scène mondiale"
+description: "Le 3 décembre 1966, la zone d'exportation de Kaohsiung, à Cianjhen, est devenue la première de Taïwan — et, selon les archives de l'Yuan exécutif, la première au monde — s'étendant sur 72 hectares. Grâce à son guichet unique, ses exonérations fiscales et son régime portuaire, elle a attiré les investissements étrangers et a atteint la saturation en deux ans, employant plus de 20 000 personnes. En juin 1976, les trois zones d'exportation comptaient 292 entreprises tournées vers l'export, pour un investissement d'environ 186,55 millions USD, des exportations dépassant 2,2 milliards USD vers 92 pays. Après 1986, le parc s'est progressivement orienté vers l'électronique de haute technologie et la logistique mondiale, et a été renommé en 2021 en parc technologique de Cianjhen."
 date: 2026-08-16
 category: 'History'
 tags:
   [
-    'zone de libre-export de Kaohsiung',
-    'parc industriel de Fengshan',
-    'miracle économique taïwanais',
-    "main-d'œuvre féminine",
-    'orientation exportatrice',
-    'transformation industrielle',
+    "Zone d'exportation de Kaohsiung",
+    'Parc technologique de Cianjhen',
+    'Miracle économique de Taïwan',
+    "Main-d'œuvre féminine",
+    'Orientation exportatrice',
+    'Transformation industrielle',
   ]
 subcategory: '經濟發展史'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-07T04:12:46.668194+00:00'
+translatedAt: '2026-12-18T17:41:02.488169+00:00'
 ---
 
 **Aperçu en 30 secondes :** Le 3 décembre 1966, la première zone de libre-export de Taïwan a vu le jour à Qianzhen, Kaohsiung ; selon les archives du Conseil des ministres, il s'agirait même de la première au monde. Elle combine les fonctions de zone industrielle, de zone franche et de zone de libre-échange, et relie, via un guichet unique, des avantages fiscaux et le port, les investissements étrangers, les matières premières, les usines et les commandes d'exportation en un seul lieu. En deux ans, le parc a dépassé les prévisions initiales et employait plus de vingt mille personnes.[^1]

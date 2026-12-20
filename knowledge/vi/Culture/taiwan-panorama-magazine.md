@@ -1,17 +1,17 @@
 ---
-title: 'Nửa thế kỷ, làm thế nào để viết Đài Loan cho thế giới: Từ Báo Quang Hoa đến Tạp chí Đài Loan Quang Hoa Online'
-description: 'Từ sáng lập năm 1976, thay đổi tên gọi và xuất bản đa ngôn ngữ, đến cơ sở dữ liệu kỹ thuật số và trang web đa ngôn ngữ, Tạp chí Đài Loan Quang Hoa đã lâu như thế nào tiếp tục giải thích Đài Loan với thế giới thông qua hình ảnh, báo cáo và dịch thuật, đồng thời lưu giữ tài liệu để con người có thể nhìn lại thời đại.'
+title: 'Nửa thế kỷ viết về Đài Loan cho thế giới: Từ tờ "Quang Hoa Họa Báo" đến tạp chí trực tuyến Taiwan Panorama'
+description: 'Năm 1976, Bộ Ngoại giao thành lập tờ "Quang Hoa Họa Báo", năm 1978 đổi tên thành "Quang Hoa", và chính thức chuyển sang tên "Tạp chí Taiwan Panorama" vào năm 2006. Lấy ấn bản giấy song ngữ Trung - Anh làm cốt lõi, tạp chí đã ra mắt bộ sách đầu tiên "Đối mặt với nhân vật đương đại" vào năm 1984, và đến tháng 12 năm 2015 đã bổ sung thêm các ấn phẩm kỹ thuật số định kỳ hai tháng một lần bằng tiếng Indonesia, tiếng Thái và tiếng Việt. Tạp chí được phát hành tới hơn 100 quốc gia, đồng thời hệ thống hóa 300 số báo với hàng chục triệu chữ thành cơ sở dữ liệu kỹ thuật số "Treasures of Taiwan". Năm 2026 đánh dấu kỷ niệm 50 năm thành lập, phía ban quản lý đã sử dụng những bức ảnh cũ để hồi tưởng và đưa ra triển vọng chuyển đổi số, kết nối nửa thế kỷ báo cáo đối ngoại.'
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
-    'thông tin về',
-    'Đài Loan Quang Hoa',
+    'giới thiệu',
+    'Taiwan Panorama',
     'Taiwan Panorama',
     'tạp chí',
     'xuất bản',
-    'chuyển đổi kỹ thuật số',
-    'truyền bá văn hóa',
+    'chuyển đổi số',
+    'truyền thông văn hóa',
     'câu chuyện Đài Loan',
   ]
 subcategory: '出版與媒體'
@@ -19,19 +19,19 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-27
 lastHumanReview: false
-researchReport: reports/research/2026-08/台灣光華雜誌.md
+researchReport: 'reports/research/2026-08/台灣光華雜誌.md'
 image: '/article-images/culture/roc-national-central-library-building-2009.webp'
 imageCredit: '玄史生 / Wikimedia Commons'
 readingTime: 14
 difficulty: 'intermediate'
-curation: incubating
+curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-09T15:01:50+08:00'
+translatedAt: '2026-12-18T17:29:02.431859+00:00'
 ---
 
 # Nửa thế kỷ, làm thế nào để viết Đài Loan cho thế giới: Từ Báo Quang Hoa đến Tạp chí Đài Loan Quang Hoa Online

@@ -1,16 +1,16 @@
 ---
-title: "Shopee : trajectoire d'expansion de l'empire orange et enjeux de la société numérique"
-description: 'Arrivé à Taïwan en 2015, Shopee a conquis le marché de PChome grâce aux subventions de livraison gratuite, puis a pris le contrôle du dernier kilomètre avec 2 500 points de retrait ; aujourd''hui, le géant coréen Coupang gagne du terrain. Si l''enseigne orange est désormais omniprésente, les incertitudes sur les capitaux chinois (Tencent), la vulnérabilité face aux fraudes et les tonnes de déchets d''emballage pèsent sur la société numérique taïwana\\u200dwanaise.'
+title: "Shopee : la trajectoire d'expansion de l'empire orange et les enjeux de la société numérique"
+description: "Arrivée à Taïwan en 2015, Shopee a déclenché une guerre du commerce électronique grâce à son interface mobile native et ses subventions de livraison gratuite. Après 2020, la plateforme s'est tournée vers le live streaming social ; en 2024, Shopee Live attirait en moyenne 350 millions de vues par mois. Le service de livraison en point relais lancé en 2021 comptait plus de 2 500 points de vente en 2025, les casiers de retrait prenant en charge plus de 70 % du volume de livraison. Derrière cette commodité subsistent des zones d'ombre : l'influence des capitaux chinois via Tencent, la persistance de failles liées aux fraudes (Shopee restant souvent en tête des boutiques à haut risque) et le problème non résolu des plus de 50 000 tonnes de déchets d'emballages générés chaque année par les achats en ligne. Depuis 2024, l'entreprise fait également face au défi majeur de l'arrivée de Coupang en provenance de Corée."
 date: 2026-08-05
 category: 'Economy'
 tags:
   [
-    'E-commerce',
+    'commerce électronique',
     'Shopee',
-    'Live shopping',
-    'Révolution logistique',
-    'Controverses capitaux chinois',
-    'Concurrence Coupang',
+    'live shopping',
+    'révolution logistique',
+    'controverse sur les capitaux chinois',
+    'concurrence avec Coupang',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-06T14:56:38+08:00'
+translatedAt: '2026-12-18T15:12:46.946895+00:00'
 ---
 
 # Shopee : trajectoire d'expansion de l'empire orange et enjeux de la société numérique

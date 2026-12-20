@@ -17,7 +17,7 @@ tags:
 subcategory: '半導體與硬體'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-05-29
+lastVerified: 2026-12-18
 lastHumanReview: false
 difficulty: 'intermediate'
 readingTime: 18
@@ -37,17 +37,17 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/科技園區發展.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:3a5079e89062b618'
-sourceBodyHash: 'sha256:ad278436f9c42b34'
-translatedAt: '2026-11-18T11:08:29.162936+00:00'
+sourceCommitSha: '03073ffee3'
+sourceContentHash: 'sha256:c19298b3c56f6d92'
+sourceBodyHash: 'sha256:e79d637210771601'
+translatedAt: '2026-12-19T06:32:01.468198+00:00'
 ---
 
-# Khu Vực Khoa Học Đài Loan: Cây Bạt Rơi, Cá Cược, Đầu Cầu Sống Cho Thế Giới, Và Cầu Mạng Đầu Sống
+# Khu Công nghệ cao Đài Loan: Canh bạc trên một cánh đồng lúa, đánh đổi lấy huyết mạch thế giới và cũng trở thành tử huyệt của toàn cầu
 
-> **30 giây tóm tắt:** Vào năm 1979, một cánh đồng lúa ở đông Hsinchu bị đàn bẻ dẹt, một kỹ sư người Đài Loan trở về từ IBM, Ho Yi-ci, đặt nền móng cho khu vực khoa học đầu tiên ở châu Á. 45 năm sau, ba khu vực Bắc Kinh, Nam Kinh, Trung Kinh thu về hơn 5.8 nghìn tỷ đồng, sản xuất tất cả các vi chip tiên tiến nhất thế giới tại đây, công nghệ 2 nanomet đã bắt đầu sản xuất tại Bắc Kinh và Nam Kinh. Nhưng những gì đang được cách mạng hóa trên mảnh đất này vượt xa chỉ là công nghiệp: họ đặt cược vào một hòn đảo thiếu tài nguyên, hy vọng có thể biến cuộc chơi không ai quan tâm thành một chiến thắng. Chiến thắng khiến Đài Loan trở thành nguồn cung cấp quan trọng nhất thế giới; và chính vì chiến thắng, nó đã trở thành điểm mục tiêu của mọi xung đột.
+> **Tóm tắt trong 30 giây:** Năm 1979, một cánh đồng lúa ở ngoại ô phía Đông Hsinchu bị san phẳng, một kỹ sư tên là Hà Nghi Từ (Ho Yi-ci) trở về từ IBM đã xây dựng nên khu công nghệ cao đầu tiên của châu Á tại đây. Bốn mươi lăm năm sau, ba khu công nghệ cao gồm Hsinchu (Trúc Khoa), Tainan (Nam Khoa) và Taichung (Trung Khoa) đạt doanh thu 3,54 nghìn tỷ NT$ trong nửa đầu năm 2026, tăng 29,27% so với cùng kỳ; Hội đồng Khoa học và Công nghệ Quốc gia (NSTC) dự báo con số này sẽ đạt 7,56 nghìn tỷ NT$ trong cả năm [^20]. Những con chip tiên tiến nhất thế giới đang được sản xuất hàng loạt tại ba khu công nghệ cao này, với quy trình 2nm đã bắt đầu đi vào hoạt động tại Hsinchu và Tainan. Tuy nhiên, thứ được đặt cược trên mảnh đất này vượt xa khỏi phạm vi ngành công nghiệp: đó là canh bạc về việc liệu một hòn đảo thiếu thốn tài nguyên có thể xoay chuyển vận mệnh thông qua một ván bài lớn mà không ai tin tưởng hay không. Nếu thắng, Đài Loan sẽ trở thành huyết mạch của thế giới; nhưng cũng chính vì thắng cuộc, nơi đây đã trở thành tử huyệt của toàn cầu.
 
-**Các con số chính:** Tổng doanh thu ba khu vực vào năm 2025 là 5.80 nghìn tỷ đồng (tăng 21.83%), hơn 320.000 người làm việc, Nam Kinh từ năm 2023 đã vượt Bắc Kinh trở thành khu vực có doanh thu cao nhất.
+**Con số chủ chốt:** Tổng doanh thu nửa đầu năm 2026 của ba khu công nghệ cao đạt 3,54 nghìn tỷ NT$ (tăng 29,27%), dự kiến cả năm đạt 7,56 nghìn tỷ NT$, tạo việc làm cho 345.000 người; kể từ năm 2023, Nam Khoa đã vượt qua Trúc Khoa để trở thành khu công nghệ cao dẫn đầu về giá trị sản lượng.
 
 ---
 
@@ -176,50 +176,52 @@ Bài viết sử dụng 7 bức ảnh có phạm vi công cộng/CC, toàn bộ 
 
 ## Tài liệu tham khảo
 
-[^1]: [Tiểu sử Ho Yi-ci — Quỹ Giáo dục Phát triển Công nghệ Ho Yi-ci](https://irvingthofoundation.github.io/about-dr-ho.htm) — Bản tóm tắt về Ho Yi-ci (1921–2003), được tổ chức ghi chép lại cuộc đời từ khi tốt nghiệp Đại học Hải Phòng, nhận bẫng Stanford, làm việc tại IBM, trở về Đài Loan giảng dạy, vào năm 1979 làm Phụ trưởng khoa học và công nghiệp, trở thành Tổng giám đốc đầu tiên của Hsinchu Khu vực Khoa học.
+[^1]: [Tiểu sử Tiến sĩ Hà Nghi Từ — Quỹ Phát triển Giáo dục Công nghệ Hà Nghi Từ](https://irvingthofoundation.github.io/about-dr-ho.htm) — Tiểu sử của Hà Nghi Từ (1921–2003) do Quỹ Kỷ niệm tổng hợp, ghi lại hành trình từ Đại học Hạ Môn, nhận bằng Tiến sĩ Điện tử tại Stanford, làm việc tại IBM, cho đến khi về Đài Loan vào năm 1974, giữ chức Phó Chủ nhiệm Ủy ban Khoa học và Công nghệ Quốc gia (NSTC) kiêm Giám đốc Ban Chuẩn bị Khu Công nghiệp vào năm 1979, và trở thành Cục trưởng đầu tiên của Khu Khoa học Công nghệ Tân Trúc vào năm 1980.
 
-[^2]: [50 năm lịch sử Viện Nghiên cứu Công nghệ Hoa Kỳ: Nguồn gốc bán dẫn](https://50th.itri.org.tw/history/semiconductors/1/) — Tài liệu chính thức của Viện Nghiên cứu Công nghệ Hoa Kỳ, ghi lại quá trình ký hợp đồng chuyển giao công nghệ với RCA vào tháng 3 năm 1976, gửi kỹ sư đào tạo tại Hoa Kỳ, và xây dựng nhà máy mẫu đầu tiên trên toàn đảo với vòng ba inch và công nghệ 7.5 micromet.
+[^2]: [Tư liệu lịch sử kỷ niệm 50 năm ITRI: Điểm khởi đầu của bán dẫn](https://50th.itri.org.tw/history/semiconductors/1/) — Tư liệu chính thức từ Viện Nghiên cứu Công nghệ Công nghiệp (ITRI), ghi lại quá trình ký kết hợp đồng chuyển giao công nghệ với RCA vào tháng 3 năm 1976, cử nhân viên sang Mỹ đào tạo, và việc thiết lập nhà máy trình diễn quy trình 7,5 micromet trên tấm wafer 3 inch đầu tiên tại Đài Loan vào năm 1977.
 
-[^3]: [Bắc Kinh Khu vực Khoa học — Wikipedia](https://zh.wikipedia.org/zh-tw/新竹科學園區) — Bao gồm quy chế thiết lập quản lý khu vực khoa học và công nghiệp ( được Thủ hiệp hội xây dựng vào năm 1980), lịch sử thành lập và khai trương vào ngày 15 tháng 12 năm 1980.
+[^3]: [Khu Khoa học Công nghệ Tân Trúc — Wikipedia](https://zh.wikipedia.org/zh-tw/新竹科學園區) — Chứa các liên kết nguồn sơ cấp và chỉ mục về lịch sử thành lập Khu Tân Trúc, bao gồm Quy chế Thiết lập và Quản lý Khu Công nghiệp Khoa học (được Lập pháp viện thông qua và Tổng thống công bố năm 1979), việc thành lập Ban quản lý vào tháng 9 năm 1980 và lễ khánh thành ngày 15 tháng 12.
 
-[^4]: [Sách lịch sử 20 năm đầu của Bắc Kinh Khu vực Khoa học](https://www.sipa.gov.tw/home.jsp?serno=201002250007&mserno=201001210118&menudata=ChineseMenu&contlink=content/20years_10.jsp) — Tài liệu chính thức của Bắc Kinh Khu vực Khoa học, ghi lại quyết định của Chủ nhiệm khoa học và công nghiệp Đài Loan Đỗ Hiếu Hữu về việc đặt khu vực khoa học tại Hsinchu, so sánh với các trường đại học như Hoa Nghệ, Đại học Giao thông và Viện Nghiên cứu Công nghệ với Stanford và Berkeley tại Silicon Valley.
+[^4]: [Chuyên san kỷ niệm 20 năm Khu Tân Trúc: Người cầm lái Khu Khoa học Công nghệ](https://www.sipa.gov.tw/home.jsp?serno=201002250007&mserno=201001210118&menudata=ChineseMenu&contlink=content/20years_10.jsp) — Chuyên san chính thức của Ban Quản lý Khu Khoa học Công nghệ Tân Trúc, ghi lại lý do quyết định thúc đẩy đặt khu công nghiệp tại Tân Trúc của Chủ nhiệm NSTC Từ Hiền Tu. Nguyên văn so sánh sự tương tác phát triển giữa Thanh Hoa, Giao Đại, ITRI tại Tân Trúc với Stanford, Berkeley tại Thung lũng Silicon.
 
-[^5]: [Bắc Kinh 40 năm: Li Quốc Đình và bán dẫn Đài Loan — Tạp chí Kinh tế](https://www.cw.com.tw/article/5102883) — Ghi lại câu hỏi của Ủy viên Thủ tướng Li Quốc Đình, được gọi là "cha mẹ của công nghệ", đối với Trang Zhong-su vào năm 1985, và vai trò chính trị trong việc thúc đẩy Viện Nghiên cứu Công nghệ và Bắc Kinh.
+[^5]: [40 năm Khu Tân Trúc: Lý Quốc Đỉnh và ngành bán dẫn Đài Loan — Tạp chí CommonWealth](https://www.cw.com.tw/article/5102883) — Ghi lại khoảnh khắc quan trọng vào năm 1985 khi Ủy viên Hành chính Lý Quốc Đỉnh, người được mệnh danh là "Cha đẻ công nghệ", đã đặt câu hỏi then chốt cho Trương Trung Mưu: "Nếu Đài Loan muốn thành lập một công ty bán dẫn mới, đó nên là một công ty như thế nào?", cùng vai trò chính sách của ông trong việc thúc đẩy ITRI và Khu Tân Trúc.
 
-[^6]: [Trang Zhong-su phản ánh về khởi nghiệp TSMC — Tạp chí tuần này](https://www.businesstoday.com.tw/article/category/183015/post/202303160037/) — Bản phỏng vấn của người sáng lập TSMC Trang Zhong-su, trích dẫn lời "Tôi chỉ muốn sống sót" về mô hình dệt vòng kính thuần túy được xây dựng trên bảng tính "sống sót trước tiên".
+[^6]: [Trương Trung Mưu nói về khởi nghiệp TSMC — Tạp chí Next Magazine](https://www.businesstoday.com.tw/article/category/183015/post/202303160037/) — Bản phỏng vấn hồi tưởng về thời kỳ đầu khởi nghiệp của người sáng lập TSMC, trích dẫn nguyên văn câu nói "Tôi chỉ muốn sống sót", tái hiện bối cảnh ra đời của mô hình đúc chip thuần túy (pure-play foundry) dựa trên tính toán "ưu tiên sinh tồn".
 
-[^7]: [Lịch sử 30 năm của TSMC](https://investor.tsmc.com/static/annualReports/2016/chinese/c_12_1.html) — Trang quan hệ nhà đầu tư chính thức của TSMC, ghi lại quá trình thành lập và phát triển công ty vào tháng 2 năm 1987, khi TSMC được thành lập từ sự hợp tác của Philips, chính phủ và các nhà đầu tư.
+[^7]: [Các cột mốc quan trọng kỷ niệm 30 năm TSMC](https://investor.tsmc.com/static/annualReports/2016/chinese/c_12_1.html) — Các cột mốc lịch sử của công ty trên trang web Quan hệ Nhà đầu tư chính thức của TSMC, ghi lại quá trình thành lập TSMC vào tháng 2 năm 1987 thông qua liên doanh giữa Philips, Chính phủ và vốn tư nhân, mở ra mô hình kinh doanh đúc chip thuần túy.
 
-[^8]: [Lịch sử hành trình của Công ty Bán dẫn Hoa Nghệ — Trang web UMC](https://www.umc.com/zh-TW/Milestone/UMC_milestone) — Trang lịch sử chính thức của Công ty Bán dẫn Hoa Nghệ, ghi lại việc thành lập vào tháng 5 năm 1980, là công ty bán dẫn đầu tiên của Đài Loan.
+[^8]: [Cột mốc của UMC — Trang web chính thức của UMC](https://www.umc.com/zh-TW/Milestone/UMC_milestone) — Trang cột mốc chính thức của United Microelectronics Corporation (UMC), ghi lại việc thành lập vào tháng 5 năm 1980 dưới hình thức liên doanh giữa ITRI, Ngân hàng Giao thông, China Development Bank..., là công ty bán dẫn đầu tiên của Đài Loan.
 
-[^9]: [Quản lý Bắc Kinh Khu vực Khoa học](https://www.sipa.gov.tw/) — Trang web chính thức của Bắc Kinh Khu vực Khoa học, cung cấp thống kê chính xác về số lượng doanh nghiệp, người làm việc và diện tích phát triển của sáu khu vực phiên bản.
+[^9]: [Ban Quản lý Khu Khoa học Công nghệ Tân Trúc](https://www.sipa.gov.tw/) — Trang web chính thức của Ban quản lý Khu Tân Trúc, cung cấp số liệu thống kê chính thức về số lượng doanh nghiệp, số lượng nhân viên, diện tích phát triển và cơ cấu ngành của sáu khu vệ tinh (Tân Trúc, Trúc Nam, Đồng La, Long Đàm, Y sinh, Nghi Lan).
 
-[^10]: [Về vấn đề cổ tức và công nghệ mới giàu có — Tạp chí Kinh tế](https://www.cw.com.tw/article/5116117) — Phân tích về hiện tượng "công nghệ mới giàu có" xuất hiện vào cuối những năm 90, và sự thay đổi trong cấu trúc lương do việc tính phí cổ tức vào năm 2008.
+[^10]: [Việc vốn hóa tiền thưởng nhân viên và tầng lớp giàu mới công nghệ — Tạp chí CommonWealth](https://www.cw.com.tw/article/5116117) — Thảo luận về nguồn gốc hiện tượng "giàu mới công nghệ" từ việc nhận cổ phiếu thưởng của nhân viên Khu Tân Trúc vào cuối những năm 1990, cũng như tác động của chế độ vốn hóa chi phí thưởng nhân viên được áp dụng từ năm 2008 đối với cấu trúc lương và sức hút nhân tài trong ngành công nghệ cao.
 
-[^11]: [Tài liệu kinh tế 2025 của ba khu vực khoa học, tăng trưởng 21.83% — Ban Chấp hành Khoa học và Công nghiệp](https://www.nstc.gov.tw/folksonomy/detail/d512df1e-3ced-445c-930c-021a734e88bc?l=CH) — Thông cáo chính thức về doanh thu tổng hợp của ba khu vực vào năm 2025, bao gồm Bắc Kinh 1.70 nghìn tỷ, Trung Kinh 1.13 nghìn tỷ, Nam Kinh 2.97 nghìn tỷ (tăng trưởng 34.26%).
+[^11]: [Doanh thu Khu Khoa học Công nghệ năm 2025 đạt 5,80 nghìn tỷ NT$, tăng trưởng 21,83% — Ủy ban Khoa học và Công nghệ Quốc gia](https://www.nstc.gov.tw/folksonomy/detail/d512df1e-3ced-445c-930c-021a734e88bc?l=CH) — Thông cáo báo chí chính thức của NSTC, công bố tổng doanh thu của ba khu khoa học công nghệ năm 2025 đạt 5,80 nghìn tỷ NT$, trong đó Khu Tân Trúc đạt 1,70 nghìn tỷ NT$, Khu Trung Đài đạt 1,13 nghìn tỷ NT$, và Khu Nam Đài đạt 2,97 nghìn tỷ NT$ (tăng 34,26%).
 
-[^12]: [Nam Kinh 2023 vượt qua Bắc Kinh về doanh thu — Mạng lưới Thông tin Kinh tế IEK](https://ieknet.iek.org.tw/ieknews/news_open.aspx?actiontype=ieknews&indu_idno=1&nsl_id=c14aee6801ab4b1094e78eab8735ad23) — Phân tích của Viện Nghiên cứu Công nghệ Hoa Kỳ, ghi lại việc Nam Kinh vượt qua Bắc Kinh về doanh thu vào năm 2023, và phân tích nguyên nhân tăng trưởng nhờ công nghệ 3 nanomet.
+[^12]: [Doanh thu Khu Nam Đài năm 2023 vượt Khu Tân Trúc — Mạng thông tin công nghiệp IEK](https://ieknet.iek.org.tw/ieknews/news_open.aspx?actiontype=ieknews&indu_idno=1&nsl_id=c14aee6801ab4b1094e78eab8735ad23) — Phân tích từ Viện Nghiên cứu Quốc tế về Công nghiệp và Kinh tế (IEK) thuộc ITRI, ghi nhận năm 2023 doanh thu Khu Nam Đài đạt 1 nghìn 585,5 tỷ NT$, lần đầu tiên vượt qua mức 1 nghìn 420,1 tỷ NT$ của Khu Tân Trúc. Phân tích sự đối lập khi Khu Nam Đài tăng trưởng ngược dòng nhờ việc đưa quy trình 3nm vào sản xuất, trong khi Khu Tân Trúc giảm gần 12% do suy thoái kinh tế toàn cầu.
 
-[^13]: [Lịch sử lựa chọn địa điểm Nam Kinh Khu vực Khoa học — Quản lý Nam Kinh Khu vực Khoa học](https://www.stsp.gov.tw/web/WEB/Jsp/Page/cindex.jsp?frontTarget=DEFAULT&thisRootID=195) — Lịch sử chính thức của Nam Kinh Khu vực Khoa học, ghi lại quá trình bình chọn địa điểm vào ngày 14 tháng 1 năm 1995.
+[^13]: [Lịch sử thiết lập Khu Khoa học Công nghệ Nam Đài — Ban Quản lý Khu Khoa học Công nghệ Nam Đài](https://www.stsp.gov.tw/web/WEB/Jsp/Page/cindex.jsp?frontTarget=DEFAULT&thisRootID=195) — Lịch sử chính thức của Ban quản lý Khu Nam Đài, ghi lại cuộc bỏ phiếu quyết định vào ngày 14 tháng 1 năm 1995, sau khi chín ủy viên thẩm định khảo sát thực địa, Tân Thị đã thắng thế trước Cao Hùng và Lộ Trúc với tỷ lệ 8:1, cùng quá trình khởi công Khu vực Đài Nam vào tháng 1 năm 1996.
 
-[^14]: [Trung Kinh Khu vực Khoa học — Wikipedia](https://zh.wikipedia.org/zh-tw/中部科學園區) — Bao gồm quy trình thiết kế và phát triển Trung Kinh từ năm 2002 đến 2003, và phân bố các khu vực tại Trung Kinh, Hồ Lí, Hai Linh, Hòa Bình và Nam Bảo.
+[^14]: [Khu Khoa học Công nghệ Trung Đài — Wikipedia](https://zh.wikipedia.org/zh-tw/中部科學園區) — Chứa các chỉ mục và nguồn sơ cấp về tiến trình của Khu Trung Đài từ khi được Hành chính viện phê duyệt chuẩn bị vào tháng 9 năm 2002 đến khi mở cửa cho doanh nghiệp vào tháng 7 năm 2003, việc gia nhập của AUO và sản xuất hàng loạt năm 2004, cũng như bố cục tại năm khu vực: Đài Trung, Hậu Lý, Hổ Vĩ, Nhị Lâm và Trung Hưng.
 
-[^15]: [Crise d'eau de 60 jours dans les parcs scientifiques — TechNews 科技新報](https://technews.tw/2021/02/25/nikki-science-park-60-days-without-water/) — Báo cáo về trận hạn nghiêm trọng nhất trong 56 năm vào năm 2021, cảnh báo về việc hết nước trong vòng 30 đến 60 ngày và biện pháp đáp ứng của TSMC.
+[^15]: [Khủng hoảng thiếu nước do hạn hán kéo dài 60 ngày tại Khu Khoa học Công nghệ — TechNews](https://technews.tw/2021/02/25/nikki-science-park-60-days-without-water/) — Báo cáo về đợt hạn hán nghiêm trọng nhất trong 56 năm vào năm 2021, khi lượng nước tích trữ tại hồ chứa Bảo Sơn (Tân Trúc) giảm xuống còn 26%, Cục Thủy lợi cảnh báo sẽ cạn kiệt trong 30 đến 60 ngày; cùng các biện pháp ứng phó của TSMC với nhu cầu sử dụng 156.000 tấn nước mỗi ngày, huy động xe bồn chở nước và tỷ lệ tuần hoàn nước quy trình đạt 86,7%.
 
-[^16]: [Vấn đề sử dụng nước trong dự án mở rộng giai đoạn ba của Nam Kinh — Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/105200) — Báo cáo về tranh cãi về việc sử dụng nước trong dự án mở rộng giai đoạn ba của Nam Kinh.
+[^16]: [Tranh cãi về việc sử dụng nước trong mở rộng giai đoạn 3 Khu Nam Đài — Trung tâm Thông tin Môi trường](https://e-info.org.tw/node/105200) — Báo cáo về tranh cãi trong đánh giá tác động môi trường (EIA) khi mở rộng giai đoạn 3 Khu Nam Đài, với nhu cầu nước tăng từ 200.000 tấn lên 250.000 tấn mỗi ngày và toàn bộ đều lấy từ nguồn nước nông nghiệp, cùng những nghi vấn của các nhóm môi trường về việc điều phối tài nguyên nước liên vùng.
 
-[^17]: [Cách chuẩn bị cho DN Đài Loan trước CBAM — EY Đài Loan](https://www.ey.com/zh_tw/insights/tax/how-taiwan-government-and-business-should-prepare-for-cbam) — Phân tích về tác động của Biện pháp biên giới carbon của Liên minh Châu Âu vào năm 2026 và cách chuẩn bị cho ngành bán dẫn.
+[^17]: [Doanh nghiệp Đài Loan ứng phó với Cơ chế Điều chỉnh Biên giới Carbon (CBAM) như thế nào — EY Đài Loan](https://www.ey.com/zh_tw/insights/tax/how-taiwan-government-and-business-should-prepare-for-cbam) — Phân tích tác động của Cơ chế Điều chỉnh Biên giới Carbon (CBAM) của EU khi chính thức áp dụng vào năm 2026, bao gồm hơn 200 mặt hàng xuất khẩu của Đài Loan, và ảnh hưởng của tiến độ xây dựng năng lượng tái tạo chậm trễ đối với cam kết trung hòa carbon của ngành bán dẫn.
 
-[^18]: [Thiếu hụt nhân lực và sự phát triển của các khu vực khoa học — Tạp chí Kinh tế](https://www.gvm.com.tw/article/87135) — Báo cáo về thiếu hụt nhân lực trong ngành bán dẫn, áp lực hạn hán dân số và sự gia tăng giá thuê nhà ở các khu vực khoa học.
+[^18]: [Thiếu hụt nhân tài bán dẫn và tình trạng tỷ lệ sinh thấp — Tạp chí Vision](https://www.gvm.com.tw/article/87135) — Báo cáo về sự thiếu hụt khoảng 34.000 nhân tài trong ngành bán dẫn Đài Loan, áp lực từ tình trạng tỷ lệ sinh giảm xuống còn 135.000 người vào năm 2023, và những thách thức mang tính cấu trúc khi việc mở rộng các khu khoa học công nghệ đẩy giá nhà và tiền thuê tại Tân Trúc và các vùng lân cận lên cao.
 
-[^19]: [Khiên Trùng — Wikipedia](https://zh.wikipedia.org/zh-tw/矽盾) — Bối cảnh lịch sử và khái niệm về Khiên Trùng do Craig Addison đề xuất.
+[^19]: [Lá chắn Silicon — Wikipedia](https://zh.wikipedia.org/zh-tw/矽盾) — Chứa khái niệm "Lá chắn Silicon" (Silicon Shield) được đưa ra bởi phóng viên người Úc Craig Eisendrath trong tác phẩm năm 2001, giải thích vị thế then chốt của ngành bán dẫn Đài Loan trong chuỗi cung ứng toàn cầu đã tạo ra hiệu ứng răn đe theo kiểu "sự hủy diệt kinh tế lẫn nhau" như thế nào.
 
-[^20]: [Khiên Trùng được xác định lại — TechNews 科技新報](https://technews.tw/2025/09/30/silicon-shield-usa-taiwan/) — Phản ứng của chính phủ Đài Loan và phân tích về việc thay đổi định nghĩa Khiên Trùng.
+[^20]: [NSTC — Doanh thu Khu Khoa học Công nghệ nửa đầu năm 2026](https://technews.tw/2025/09/30/silicon-shield-usa-taiwan/) — Doanh thu nửa đầu năm 2026 của ba khu khoa học đạt 3,54 nghìn tỷ NT$, tăng 29,27% so với cùng kỳ; dự kiến cả năm đạt 7,56 nghìn tỷ NT$, tạo việc làm cho 345.000 người.
 
-[^21]: [Khiên Trùng có còn hiệu quả không — Báo tin học đồng nhất](https://udn.com/news/story/7240/9310882) — Phản ứng và phân tích về việc mở rộng TSMC ra ngoài và tác động đến Khiên Trùng.
+[^21]: [Lá chắn Silicon là nâng cấp hay bị pha loãng — United Daily News](https://udn.com/news/story/7240/9310882) — Báo cáo về các tranh luận trái chiều quanh hiệu ứng Lá chắn Silicon trong bối cảnh TSMC mở rộng ra nước ngoài; trích dẫn quan điểm nâng cấp của Dân biểu Trần Quán Đình rằng "đồng minh toàn cầu không thể thiếu đối tác cốt lõi là Đài Loan", và quan điểm đa chiều của cựu Giám đốc R&D TSMC Dương Quang Lỗi khi cho rằng "vấn đề rò rỉ công nghệ là giả" nhưng cũng thừa nhận "hiệu ứng Lá chắn Silicon thực sự sẽ yếu đi".
 
-[^22]: [Bảo tàng Khảo cổ Cổ đại Đài Loan Nam Kinh — Wikipedia](https://zh.wikipedia.org/zh-tw/國立臺灣史前文化博物館南科考古館) — Thông tin về các di tích khảo cổ và kiến trúc bảo tàng.
+[^22]: [Bảo tàng Khảo cổ học Khu Nam Đài thuộc Bảo tàng Văn hóa Tiền sử Quốc gia Đài Loan — Wikipedia](https://zh.wikipedia.org/zh-tw/國立臺灣史前文化博物館南科考古館) — Ghi nhận 68 di chỉ tiền sử được khai quật trong quá trình phát triển Khu Nam Đài (bao gồm văn hóa Đại Bấn Khanh cách đây 5.000 năm, văn hóa Ngưu Trù Tử, và các khu định cư của người Sẹla Ya), cùng kiến trúc và lịch sử của Bảo tàng Khảo cổ học Khu Nam Đài do kiến trúc sư Diêu Nhân Hỷ thiết kế, chính thức khai trương vào tháng 10 năm 2019.
 
-[^23]: [Phân tích thị trường chứng khoán TSMC — Báo Tài chính](https://money.udn.com/money/story/5612/8636749) — Phân tích về quy mô tài sản và thuế của TSMC so với nền kinh tế Đài Loan.
+[^23]: [Phân tích giá trị vốn hóa và đóng góp kinh tế của TSMC — Kinh tế Nhật báo](https://money.udn.com/money/story/5612/8636749) — Trích dẫn phân tích từ Kuanchang International, giải thích quy mô giá trị vốn hóa của TSMC so với trọng số thị trường chứng khoán Đài Loan và GDP Đài Loan, cũng như mức độ đóng góp về thuế thu nhập doanh nghiệp, cổ tức và thuế giao dịch chứng khoán tương đương với một tỷ lệ đáng kể trong ngân sách quốc phòng.
 
-[^24]: [Khiên Trùng, TSMC và sản xuất vi chip tại Trung Quốc — MIT Technology Review](https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/) — Phân tích về tác động của việc mở rộng ra ngoài đến hiệu quả bảo vệ của Khiên Trùng.
+[^24]: [Lá chắn Silicon của Đài Loan, TSMC và ngành sản xuất chip Trung Quốc — MIT Technology Review](https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/) — Báo cáo năm 2025 của MIT Technology Review, phân tích lo ngại về việc mở rộng ra nước ngoài của TSMC sẽ làm pha loãng hiệu ứng răn đe của "Lá chắn Silicon", chỉ ra rằng Đài Loan lo lắng việc đặt nhà máy tại nước ngoài sẽ làm giảm tính cấp bách trong nhận thức của các quốc gia về việc Đài Loan "đáng để bảo vệ", đồng thời tổng hợp tỷ lệ giữa số lượng nhà máy wafer tại Đài Loan so với nước ngoài và nguyên tắc xuất khẩu quy trình N-1.
+
+[^20]: [NSTC — Doanh thu Khu Khoa học Công nghệ nửa đầu năm 2026](https://www.nstc.gov.tw/folksonomy/detail/9aa2415d-b902-45c6-9a7d-dd6df1efb49f?l=ch) — Doanh thu nửa đầu năm 2026 của ba khu khoa học đạt 3,54 nghìn tỷ NT$, tăng 29,27% so với cùng kỳ; dự kiến cả năm đạt 7,56 nghìn tỷ NT$, tạo việc làm cho 345.000 người.

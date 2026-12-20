@@ -1,16 +1,16 @@
 ---
-title: 'Taïwan : vidéos deepfake IA, un an de prison requis pour un faux audio, le porno deepface entraîne une réforme législative'
-description: "Le 30 octobre 2026 à l'aube, une vidéo imitant la voix de Shen Bo-yang par IA et l'accusant de toucher des rétrocommissions sur des achats d'armes circule sur Facebook ; l'homme qui la repartage sur Threads est poursuivi trois semaines plus tard sous la loi électorale, avec un an de prison requis. En remontant le fil, la vidéo porno deepfake de la YouTubeur Xiao Yu a conduit au vote en 2023 du délit d'images sexuelles truquées, et l'élection présidentielle de 2024 a vu apparaître de faux contenus audio-vidéo de Lai Ching-te, Xi Jinping et Kuo Tai-ming. La loi rattrape les partageurs, mais les créateurs originaux restent souvent introuvables."
+title: 'Deepfakes IA à Taïwan : un faux audio réclame un an de prison, la pornographie par échange de visage entraîne une modification législative'
+description: "Le 30 octobre 2026 à l'aube, une vidéo imitant la voix de Shen Bo-yang par IA, l'accusant d'avoir reçu des pots-de-vin sur des achats d'armes, a circulé sur Facebook. Un homme nommé Zheng, qui l'a repostée sur Threads, a été poursuivi trois semaines plus tard en vertu de la loi sur les élections et la destitution, avec une peine requise d'un an de prison. En remontant le fil, la pornographie par échange de visage de la YouTubeur Xiao Yu a conduit à l'ajout en 2023 du délit de fausses images dans le code pénal ; l'élection présidentielle de 2024 a également vu apparaître de faux contenus audiovisuels mettant en scène Lai Ching-te, Xi Jinping et Terry Gou. Microsoft évalue que l'impact de ce type de contenu reste faible, mais deux ans plus tard, c'est la personne ayant cliqué sur « partager » qui est poursuivie, tandis que le compte ayant publié la vidéo à l'origine reste inconnu."
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
     'deepfake',
     'IA générative',
-    'loi électorale',
-    'désinformation',
+    'Loi sur les élections et la destitution',
+    'Fausses informations',
     'Shen Bo-yang',
-    'images truquées à caractère sexuel',
+    'Fausses images',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '李秀姬公報案仍在偵辦，刑責是律師以「若查證屬實」為前提的說法；賴清德藍白合影片是剪輯加 AI 合成聲音，不是換臉深偽；微軟說的影響仍低是對這類內容的整體評估，不是專指台灣選民。'
   whos_pushing_back: '李秀姬表示圖是網友做的，自己只是分享；鄭姓男子供稱影片是從臉書下載，法院未認定他與製作者有共犯關係。'
 translatedFrom: 'Technology/ai-generated-video.md'
-sourceCommitSha: '6aa6fea775'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:810268e5ecdb794a'
 sourceBodyHash: 'sha256:eb82b0332d1f4033'
-translatedAt: '2026-12-12T20:19:25+08:00'
+translatedAt: '2026-12-19T09:47:12.492772+00:00'
 ---
 
 # Taïwan : vidéos deepfake IA, un an de prison requis pour un faux audio, le porno deepface entraîne une réforme législative

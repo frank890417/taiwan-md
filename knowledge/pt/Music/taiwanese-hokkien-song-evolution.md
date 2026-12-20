@@ -1,18 +1,18 @@
 ---
-title: 'Evolução da música em tâmil de Taiwan: da música popular de rua à voz da nova elite intelectual'
-description: 'Traça a evolução da música em tâmil de Taiwan, da era de Nakashi, Hong Yifeng e Jiang Hui até as novas bandas como EggPlant, Sorry Youth e Kolor, explorando como a música em tâmil recuperou o reconhecimento da nova geração'
+title: "A Evolução das Canções em Taiwanês: Da 'Música de Tio' ao Novo Favorito da Geração Indie"
+description: 'A música pop em taiwanês começou com as apresentações itinerantes de Nakasi no pós-guerra; Hung Yi-feng trouxe os cantos das ruas para a indústria fonográfica, e Wen Hsia deixou clássicos através de suas composições. Em 1972, programas de TV em taiwanês eram limitados a uma hora por dia com apenas duas canções permitidas; em 1976, a Lei de Radiodifusão e Televisão exigiu a redução gradual do uso de dialetos, mas os festivais de templos e os cantores itinerantes mantiveram a tradição viva. Jody Chiang tornou-se famosa com "A Costa da Despedida" e, em 2005, conquistou o primeiro prêmio de Álbum de Taiwanês no Golden Melody Awards com "Amando". Atualmente, bandas como EggPlantEgg, Paxi Boy e Collage atraem os jovens com rock, eletrônica e colagens multilingues, transformando as antigas "músicas de tio" em uma linguagem criativa de identidade cultural.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'música em tâmil',
-    'Nakashi',
-    'Hong Yifeng',
-    'Jiang Hui',
-    'EggPlant',
-    'Sorry Youth',
-    'Kolor',
-    'Prêmio Golden Melody',
+    'canções em taiwanês',
+    'Nakasi',
+    'Hung Yi-feng',
+    'Jody Chiang',
+    'EggPlantEgg',
+    'Paxi Boy',
+    'Collage',
+    'Golden Melody Awards',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-10-03T00:56:57+08:00'
+translatedAt: '2026-12-18T18:48:08.028010+00:00'
 ---
 
 # Evolução da música em tâmil de Taiwan: da música popular de rua à voz da nova elite intelectual

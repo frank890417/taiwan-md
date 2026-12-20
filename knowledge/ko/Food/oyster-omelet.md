@@ -1,37 +1,37 @@
 ---
-title: '굴전：빈곤에서 국민미식으로의 미각 변천사'
-description: '식량 부족에서 시작된 타이완 길거리 음식이 정성공 시기의 ‘전병’에서 오늘날 전 세계적으로 사랑받는 국민미식으로 변모한 과정과 그 뒤에 숨은 전분물과 소스의 미각 비밀을 탐구한다.'
+title: '굴전: 빈곤에서 국민 미식으로의 미각 변천사'
+description: '굴전의 기원 전설은 1661년 정성이 열란차성을 포위 공격했을 때, 식량 부족으로 고구마 전분 반죽과 굴을 부쳐 전추를 만들어 군량으로 삼은 데서 거슬러 올라간다. 정씨가 대만을 다스린 후 굴을 세수에 포함시켜 굴세라 불렀다. 반죽은 고구마 전분과 감자 전분을 약 1:2 비율로 배합하며, 북부에서는 주로 청경채를 쓰고 타이난에서는 콩나물을 고집한다. 크로스오버 대표작은 1986년 출시된 화위안 굴전 감자칩으로, 40년간 장수하며 연간 판매량 1억 2000만 봉지, 월간 최고 1000만 봉지를 돌파했다.'
 date: 2026-04-26
 category: 'Food'
 tags:
   [
     '굴전',
-    '타이완 길거리 음식',
+    '대만 간식',
     '역사',
-    '음식',
+    '미식',
     '문화',
-    '정성공',
-    '전분물',
+    '정성',
+    '전분 물',
     '소스',
-    '화원 굴전 감자칩',
+    '화위안 감자칩',
   ]
 subcategory: '經典小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-04-26
 lastHumanReview: false
-readingTime: 12
-curation: 'incubating'
-curationReason: 'thin'
 image: '/article-images/food/oyster-omelette-liuhe-night-market-2015.webp'
 imageCredit: 'Chi-Hung Lin / Wikimedia Commons'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Oyster_omelette_closeup_in_Liouho_Night_Market.jpg'
+readingTime: 12
+curation: 'incubating'
+curationReason: 'thin'
 translatedFrom: 'Food/蚵仔煎.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:2d7f3f53fc22a03b'
 sourceBodyHash: 'sha256:dfebf81490e7a3d9'
-translatedAt: '2026-11-05T03:58:06.165022+00:00'
+translatedAt: '2026-12-18T13:35:30.452674+00:00'
 ---
 
 > **30초 개요**  

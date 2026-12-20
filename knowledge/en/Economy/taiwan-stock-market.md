@@ -1,16 +1,16 @@
 ---
-title: 'Taiwan’s Stock Market and Capital Market: From the 1990 Collapse at 10,000 Points to the World’s Sixth Largest in 2026, an Island with 44% of Its Net Worth Staked on One Stock'
-description: 'On April 28, 2026, Bloomberg flashed the headline “Taiwan Overtakes Canada.” An island whose 1990 collapse from the 10,000-point level wiped out the retirement savings of 160,000 people climbed, thirty-six years later, to become the world’s sixth-largest stock market — but of its US$4.47 trillion in market capitalization, nearly half rested on a single semiconductor company.'
+title: "Taiwan's Stock Market and Capital Markets: From the 1990 Crash to Becoming the World's 6th Largest by 2026, an Island Where 44% of Wealth is Concentrated in a Single Stock"
+description: "On February 12, 1990, the TAIEX surged to 12,682 points, only to plummet to 2,485 points eight months later; on January 9 of the same year, Hung Yuan Institution stopped fund withdrawals, leaving over 160,000 creditors with nothing. In June 2003, Yuanta Securities Investment Trust launched Taiwan's first ETF, 0050. On January 5, 2026, the Taiwan stock market closed above 30,105.04 points; on April 24, the FSC relaxed the limit on single-stock holdings by funds from 10% to 25%; on April 27, intraday trading touched 40,194.92 points; and on April 28, with a total market capitalization of US$4.47 trillion, it surpassed Canada to become the world's 6th largest stock market, with TSMC accounting for 45.0041% of the TAIEX weight."
 date: 2026-05-03
 category: 'Economy'
 tags:
   [
-    'Taiwan stocks',
-    'stock exchange',
-    'capital market',
+    'Taiwan Stock Market',
+    'Stock Exchange',
+    'Capital Markets',
     'ETF',
     'TSMC',
-    'retail investors',
+    'Retail Investors',
     'AI',
   ]
 subcategory: 'Economy'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-18T11:49:13.150113+00:00'
+translatedAt: '2026-12-18T15:22:45.621913+00:00'
 ---
 
 > **30-second overview:** On April 28, 2026, Taiwan’s total stock-market capitalization rose to US$4.47 trillion, overtaking Canada to become the world’s sixth-largest stock market; in mid-April, it had already surpassed the United Kingdom. The force behind it was TSMC — with a market capitalization of US$1.8 trillion and a weight of nearly 45% in the capitalization-weighted index. The 10,000-point crash thirty-six years earlier, which collectively erased 4.6 million accounts, and the Hung Yuan Group, which promised 4% monthly interest and ruined 160,000 people, have not yet dried out of the island’s financial memory. From just over a dozen listed companies in the year the stock exchange was founded to 13.93 million accounts sharing in the world’s sixth-largest capital market today, Taiwan took sixty-four years. But this sixth-place ranking contains a structural paradox: take away TSMC, and the other 1,000-plus stocks combined would probably just squeeze into roughly fifteenth place globally.

@@ -1,16 +1,16 @@
 ---
-title: 'Zona de Procesamiento para la Exportación de Kaohsiung: 72 hectáreas de laboratorio industrial que llevaron a Taiwán al mundo'
-description: 'Establecida en 1966, la Zona de Procesamiento para la Exportación de Kaohsiung concentró exenciones fiscales, ventanilla única y órdenes de exportación en un solo parque, permitiendo que mujeres trabajadoras, capital extranjero y tecnología escribieran juntos el punto de partida de la globalización de Taiwán.'
+title: 'Zona de Procesamiento de Exportación de Kaohsiung: los 72 hectáreas del campo de pruebas industrial que llevó a Taiwán al mundo'
+description: 'El 3 de diciembre de 1966, se estableció en Qianzhen, Kaohsiung, la primera zona de procesamiento de exportación de Taiwán, que según los archivos del Yuan Ejecutivo también fue la primera del mundo, con una superficie de 72 hectáreas. Atrajo inversión extranjera mediante un sistema de ventanilla única, exenciones fiscales y régimen portuario, alcanzando la saturación en dos años y empleando a más de 20.000 personas. Para junio de 1976, las tres zonas de procesamiento de exportación contaban con 292 empresas orientadas a la exportación, una inversión de aproximadamente 186,55 millones de dólares estadounidenses, exportaciones que superaban los 2.200 millones de dólares y alcanzaban 92 países. Después de 1986, los parques se orientaron gradualmente hacia la industria electrónica de alta tecnología y la logística global, y en 2021 se renombraron como Parque Industrial Tecnológico de Qianzhen.'
 date: 2026-08-16
 category: 'History'
 tags:
   [
-    'Zona de Procesamiento para la Exportación de Kaohsiung',
-    'Parque Industrial de Tecnología de Ciancheng',
-    'milagro económico taiwanés',
-    'trabajo femenino',
-    'orientación exportadora',
-    'transformación industrial',
+    'Zona de Procesamiento de Exportación de Kaohsiung',
+    'Parque Industrial Tecnológico de Qianzhen',
+    'Milagro económico de Taiwán',
+    'Mano de obra femenina',
+    'Orientación a la exportación',
+    'Transformación industrial',
   ]
 subcategory: '經濟發展史'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 8
 viewpoint_formed: true
 curation: 'incubating'
 translatedFrom: 'History/高雄加工出口區.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:a9963ff9a33f5a20'
 sourceBodyHash: 'sha256:d5f5e51d67ab4274'
-translatedAt: '2026-11-07T04:11:29.246482+00:00'
+translatedAt: '2026-12-18T17:40:48.600390+00:00'
 ---
 
 **Resumen en 30 segundos:** 3 de diciembre de 1966, apareció en Qianzhen, Kaohsiung, la primera zona de procesamiento para la exportación de Taiwán, también denominada por los archivos del Yuan Ejecutivo como la primera zona de procesamiento para la exportación del mundo. Combina las funciones de zona industrial, zona libre de impuestos y zona de libre comercio; a través de una ventanilla única, incentivos fiscales y el puerto, reúne en un solo lugar inversión extranjera, materias primas, fábricas y pedidos de exportación. En dos años, el parque superó el plan original y empleaba a más de veinte mil personas.[^1]

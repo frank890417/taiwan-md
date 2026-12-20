@@ -1,18 +1,18 @@
 ---
-title: 'Evolusi Lagu Taiwan Hokkien: Transformasi Identitas dari "Lagu Paman" Menjadi Favorit Kaum Intelektual'
-description: 'Menelusuri perjalanan evolusi lagu Taiwan Hokkien, mulai dari era Nakashi, Hong Yi-feng, dan Jody Chiang hingga band generasi baru seperti Eggplant Egg Band dan Sorry Youth Band, untuk mengeksplorasi bagaimana musik dialek ini mendapatkan kembali pengakuan kaum muda.'
+title: "Evolusi Lagu Hokkien Taiwan: Perubahan Identitas dari 'Lagu Paman' Menjadi Favorit Kaum Indie"
+description: 'Musik populer Hokkien bermula dari tradisi nyanyian keliling Nakasi, di mana Hung Yi-feng membawa suara jalanan ke dalam industri rekaman, dan Wen Hsia meninggalkan warisan melalui karya ciptaannya. Pada tahun 1972, program televisi berbahasa Hokkien dibatasi hanya satu jam setiap hari dengan maksimal dua lagu Hokkien; kemudian pada tahun 1976, Undang-Undang Penyiaran Radio dan Televisi menuntut pengurangan penggunaan dialek secara bertahap, namun tradisi festival kuil dan nyanyian keliling tetap menjaga keberlangsungannya. Jolin Jiang (Jiang Hui) menjadi populer melalui "Pantai Perpisahan", dan pada tahun 2005 memenangkan Penghargaan Album Hokkien terbaik di Golden Melody Awards lewat album "Ai Zhe A". Kini, grup seperti EggPlantEgg, Paxi Boy, dan Collage menarik minat generasi muda melalui genre rock, elektronik, dan kolase multibahasa, mengubah citra "lagu paman" menjadi bahasa kreatif bagi identitas budaya.'
 date: 2026-03-19
 category: 'Music'
 tags:
   [
-    'Lagu Taiwan Hokkien',
-    'Nakashi',
-    'Hong Yi-feng',
-    'Jody Chiang',
-    'Eggplant Egg Band',
-    'Sorry Youth Band',
-    'Kolachi',
-    'Penghargaan Golden Melody',
+    'Lagu Hokkien',
+    'Nakasi',
+    'Hung Yi-feng',
+    'Jiang Hui',
+    'EggPlantEgg',
+    'Paxi Boy',
+    'Collage',
+    'Golden Melody Awards',
   ]
 subcategory: '流行音樂'
 author: 'Taiwan.md'
@@ -23,10 +23,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣台語歌曲演進.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '1ae67afd34'
 sourceContentHash: 'sha256:d424949afdcc0ad2'
 sourceBodyHash: 'sha256:f3b6a62bd1b3e3fe'
-translatedAt: '2026-10-03T03:51:21+08:00'
+translatedAt: '2026-12-18T20:22:23.552732+00:00'
 ---
 
 # Evolusi Lagu Taiwan Hokkien: Transformasi Identitas dari "Lagu Paman" Menjadi Favorit Kaum Intelektual

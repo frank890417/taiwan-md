@@ -1,19 +1,19 @@
 ---
-title: "Quels zoos à Taïwan : le plus ancien n'est pas à Muzha, le plus grand n'est pas qu'un zoo"
-description: "De Yuan Zai à la nuit à l'Académie des Sciences Marines, les zoos de Taïwan ne sont pas une simple liste d'attractions familiales, mais une route insulaire née de la convergence entre ville, tourisme et éducation marine."
+title: "Quels sont les zoos à Taïwan : le plus ancien n'est pas à Wuzhu, et le plus grand n'est pas qu'un simple zoo"
+description: "Il n'existe que trois zoos publics à Taïwan : Taipei, Hsinchu et Shoushan à Kaohsiung. Le zoo de Taipei a été fondé en 1914 à Yuanshan avant d'être transféré à Wuzhu en 1986 ; le zoo de Hsinchu a été fondé en 1936 et reste le plus ancien sur son site d'origine ; Shoushan a rouvert ses portes en 2022. Dans le secteur privé, le parc animalier Leofoo Village a débuté en 1979 à partir d'un parc de faune sauvage, tandis que Formosa Fun Coast a ouvert en 1994. Concernant les aquariums, on compte l'aquarium de la vie marine (SIM) ouvert en 2000 et Xpark situé près de la gare du TGV de Taoyuan en 2020 ; le parc marin de Yehliu a ouvert en 1981, et le spectacle de dauphins de l'Ocean Park de Farglory prendra fin en avril 2026."
 date: 2026-04-25
 category: 'Society'
 tags:
   [
-    'zoos',
+    'zoo',
     'zoo de Taipei',
     'zoo de Hsinchu',
     'zoo de Shoushan',
     'Xpark',
-    'Académie des Sciences Marines',
+    'aquarium de la vie marine',
     'Leofoo Village',
-    'Wanpi World',
-    'Ocean Park Far Eastern',
+    'Formosa Fun Coast',
+    'Ocean Park de Farglory',
   ]
 subcategory: '動物與倫理'
 author: 'p3nchan'
@@ -24,10 +24,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣有哪些動物園.md'
-sourceCommitSha: '497d584ab6'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:71551db4749c3273'
 sourceBodyHash: 'sha256:bdae8f77b941b865'
-translatedAt: '2026-12-05T10:20:31.315335+00:00'
+translatedAt: '2026-12-18T11:48:27.896406+00:00'
 ---
 
 # Quels zoos à Taïwan : le plus ancien n'est pas à Muzha, le plus grand n'est pas qu'un zoo

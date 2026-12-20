@@ -1,6 +1,6 @@
 ---
-title: 'Thị trường chứng khoán và vốn Đài Loan: Từ cú sụp đổ vạn điểm năm 1990 đến vị thế thứ 6 toàn cầu năm 2026, hòn đảo với 44% tài sản đặt cược vào một mã cổ phiếu'
-description: 'Ngày 28 tháng 4 năm 2026, Bloomberg đưa tin "Taiwan Overtakes Canada". Một hòn đảo từng chứng kiến cú sụp đổ vạn điểm năm 1990 cuốn trôi tiền hưu trí của 160.000 người, sau 36 năm đã vươn lên trở thành thị trường chứng khoán lớn thứ 6 thế giới — nhưng trong tổng vốn hóa 4,47 nghìn tỷ USD, gần một nửa lại dồn vào một công ty bán dẫn duy nhất.'
+title: 'Thị trường chứng khoán và thị trường vốn Đài Loan: Từ cú sụp đổ 19.900 điểm đến vị thế lớn thứ 6 toàn cầu vào năm 2026, hòn đảo với 44% tài sản đặt cược vào một mã cổ phiếu'
+description: 'Ngày 12 tháng 2 năm 1990, chỉ số giá cổ phiếu hợp nhất đã vọt lên mức 12.682 điểm, nhưng tám tháng sau đó đã rơi xuống còn 2.485 điểm; cùng năm đó vào ngày 9 tháng 1, tổ chức Hong Yuan ngừng rút vốn, khiến hơn 160.000 chủ nợ mất trắng tài sản. Tháng 6 năm 2003, Yuanta Securities phát hành quỹ ETF đầu tiên của Đài Loan là mã 0050. Ngày 5 tháng 1 năm 2026, thị trường chứng khoán Đài Loan đóng cửa ở mức 30.105,04 điểm; ngày 24 tháng 4, Ủy ban Quản lý Tài chính nới lỏng giới hạn nắm giữ cổ phiếu đơn lẻ của quỹ từ 10% lên 25%, ngày 27 tháng 4 giá trong phiên chạm mốc 40.194,92 điểm, và đến ngày 28 tháng 4, với tổng vốn hóa đạt 4,47 nghìn tỷ USD, thị trường đã vượt qua Canada để trở thành thị trường chứng khoán lớn thứ 6 toàn cầu, trong đó TSMC chiếm trọng số 45,0041% trong chỉ số hợp nhất.'
 date: 2026-05-03
 category: 'Economy'
 tags:
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-19T08:01:11+08:00'
+translatedAt: '2026-12-19T02:15:37.595371+00:00'
 ---
 
 > **Tóm tắt trong 30 giây:** Ngày 28 tháng 4 năm 2026, tổng vốn hóa thị trường chứng khoán Đài Loan đã chạm mốc 4,47 nghìn tỷ USD, vượt qua Canada để trở thành thị trường chứng khoán lớn thứ 6 thế giới; trước đó vào giữa tháng, Đài Loan cũng đã vượt qua Anh. Động lực đằng sau chính là TSMC — với vốn hóa 1,8 nghìn tỷ USD, chiếm trọng số gần 45% trong chỉ số gia quyền (TAIEX). Ký ức tài chính của hòn đảo này vẫn chưa hề phai nhạt về cú sụp đổ vạn điểm 36 năm trước khiến 4,6 triệu tài khoản bốc hơi, hay vụ tổ chức Hồng Nguyên (Hóngyuán) với lãi suất tháng 4% đã đẩy 160.000 người vào cảnh trắng tay. Từ hơn mười công ty niêm yết trong năm đầu thành lập Sở giao dịch chứng khoán, đến nay 13,93 triệu tài khoản đang cùng chia sẻ một thị trường vốn lớn thứ 6 thế giới, Đài Loan đã mất 64 năm để đạt được điều này. Tuy nhiên, vị trí thứ 6 này có một sự nghịch lý về cấu trúc: nếu loại bỏ TSMC, hơn 1.000 mã cổ phiếu còn lại cộng lại cũng chỉ vừa vặn lọt vào top 15 thế giới.

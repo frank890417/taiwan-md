@@ -44,10 +44,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/雷亞遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e5ed571c162c298d'
+sourceCommitSha: '0856a8719a'
+sourceContentHash: 'sha256:85008af3e7264802'
 sourceBodyHash: 'sha256:11e8f9bacb021dde'
-translatedAt: '2026-10-22T03:15:13.840338+00:00'
+translatedAt: '2026-12-18T17:24:55.357442+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada September 2011, enam pemuda lulusan Fakultas Teknik Elektro dan Ilmu Komputer Universitas Nasional Taiwan (NTU) mendirikan Rayark Games di Jalan Jinshan Bei, Taipei, dengan modal NT$30 juta dan tim beranggotakan 16 orang. Pada Januari 2012, 《Cytus》dirilis di iOS dan dalam satu bulan berhasil mencapai peringkat pertama di tangga lagu 14 negara. Selanjutnya, 《Deemo》naik ke tangga lagu Oricon Jepang, 《Cytus: Opus》memenangkan penghargaan Game Terbaik iOS tahun 2015, dan 《VOEZ》menjadi salah satu game peluncuran untuk Nintendo Switch. Empat belas tahun kemudian, Rayark telah merilis lebih dari sepuluh judul game dengan total unduhan global melampaui 130 juta kali, namun kata kunci yang menyelimuti mereka telah berubah dari "jenius" menjadi "sayang sekali". Setelah bertahan selama delapan tahun, 《Sdorica》resmi memasuki mode pemeliharaan pada Februari 2026; animasi 《Cytus: Opus》yang memulai penggalangan dana di Kickstarter sejak 2015 hingga kini di tahun 2026 masih belum diselesaikan; dan setelah insiden kode Morse ICE pada tahun 2020, Rayark menyesuaikan game mereka demi pasar Tiongkok. Estetika membuat mereka dikenal dunia, namun juga membuat mereka terjatuh di setiap bidang yang bukan merupakan ranah musik.
@@ -276,110 +276,110 @@ Artikel ini menggunakan 8 gambar berlisensi, semuanya telah di-cache di `public/
 
 ## Referensi
 
-[^rayark-wiki]: [Rayark Games — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — Enam pendiri bersama (Zhong Zhiyuan, You Mingyang, Zhang Shiqun, Xie Changyan, Yang Shanyong, Li Yongting), didirikan pada September 2011, Jinshan North Road, tim beranggotakan 16 orang, modal terdaftar NT$30 juta, lini masa produk
+[^rayark-wiki]: [Rayark Games — Wikipedia](https://zh.wikipedia.org/zh-tw/%E9%9B%B7%E4%BA%9E%E9%81%8A%E6%88%B2) — Enam pendiri bersama (Zhong Zhiyuan, You Mingyang, Zhang Shiqun, Xie Changyan, Yang Shanyong, Li Yongting), didirikan pada September 2011, Jinshan North Road, tim beranggotakan 16 orang, modal NT$30 juta, lini masa produk
 
-[^kopu]: [Rayark: Salah satu dari sedikit pengembang game seluler mandiri di Taiwan dengan gaya yang unik — Lynn Science Pop](https://kopu.chat/rayark/) — Cerita Hypaa Studio THEIA, kutipan langsung You Mingyang "visual dan musik itu penting", latar belakang pendirian perusahaan
+[^kopu]: [Rayark: Salah satu dari sedikit pengembang game seluler mandiri di Taiwan dengan gaya yang unik — Lynn Science Pop](https://kopu.chat/rayark/) — Kisah Hypaa Studio THEIA, kutipan langsung You Mingyang "Visual dan musik itu penting", latar belakang pendirian perusahaan
 
-[^csiecomm-2013]: [B92 You Mingyang B91 Yang Shanyong B92 Xie Changyan (Rayark Games) — Blog csiecomm](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — Wawancara 07-12-2012; You Mingyang dari jurusan kehutanan lintas media web, Yang Shanyong B91, Xie Changyan B92; kutipan langsung You Mingyang "Awalnya saya ingin belajar teknik komputer, tetapi karena hasil ujian yang kurang baik, saya akhirnya mengambil jurusan kehutanan"
+[^csiecomm-2013]: [B92 You Mingyang B91 Yang Shanyong B92 Xie Changyan (Perusahaan Rayark Games) — Blog csiecomm](http://csiecomm.blogspot.com/2013/07/b92-b91-b92.html) — Wawancara 07-12-2012; You Mingyang dari jurusan kehutanan media lintas platform, Yang Shanyong B91, Xie Changyan B92; kutipan langsung You Mingyang "Awalnya saya ingin mengambil jurusan Teknik Informatika, tetapi karena hasil ujian yang kurang baik, saya akhirnya masuk ke jurusan kehutanan"
 
-[^ithome-rayark]: [Rayark beralih dari PaaS untuk merangkul kontainer, 3 orang sudah cukup untuk mengoperasikan game dengan jutaan pengguna — iThome](https://www.ithome.com.tw/people/109212) — CTO Zhong Zhiyuan memimpin transformasi kontainerisasi, Rayark memiliki 50 klaster K8s di GCP
+[^ithome-rayark]: [Rayark beralih dari PaaS untuk merangkul kontainer, 3 orang dapat mengoperasikan game dengan jutaan pengguna — iThome](https://www.ithome.com.tw/people/109212) — CTO Zhong Zhiyuan memimpin transformasi kontainerisasi, Rayark memiliki 50 klaster K8s di GCP
 
-[^sdorica-wiki]: [Sdorica — Wikipedia](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — Perencanaan 2013 / Pengembangan 2014 / Open Beta 19-04-2018; pendaftaran awal 1,5 juta; menembus 2,5 juta unduhan pada 30/4; menembus 5 juta unduhan pada 11/5; produser Xie Changyan
+[^sdorica-wiki]: [Sdorica: Tales of the Endless — Wikipedia](https://zh.wikipedia.org/zh-hant/Sdorica_%E8%90%AC%E8%B1%A1%E7%89%A9%E8%AA%9E) — Perencanaan 2013 / Pengembangan 2014 / Open Beta 19-04-2018; Pra-registrasi 1,5 juta; Menembus 2,5 juta unduhan pada 30/4; Menembus 5 juta unduhan pada 11/5; Produser Xie Changyan
 
 [^bnext-rayark]: [Rayark Games: Sosok di balik Cytus, game iOS dengan ribuan ulasan bintang 5 — Digital Age](https://www.bnext.com.tw/article/22202/BN-ARTICLE-22202) — Li Yongting sebagai sutradara sekaligus juru bicara perusahaan, You Mingyang sebagai pendiri bersama, Zhang Shiqun sebagai pendiri bersama
 
-[^cytus-wiki]: [Cytus — Wikipedia](https://en.wikipedia.org/wiki/Cytus) — Rilis iOS pada 12-01-2012 / Android pada 13-04; mencapai 1 juta unduhan berbayar pada April 2015; peringkat pertama di 14 negara; memuncaki tangga lagu game musik Jepang selama 29 hari
+[^cytus-wiki]: [Cytus — Wikipedia](https://en.wikipedia.org/wiki/Cytus) — Rilis iOS 12-01-2012 / Android 13-04; Mencapai 1 juta unduhan berbayar pada April 2015; Peringkat pertama di 14 negara; Memuncaki tangga lagu game musik Jepang selama 29 hari
 
-[^deemo-wiki]: [Deemo — Wikipedia](https://en.wikipedia.org/wiki/Deemo) — iOS 13-11-2013 / Android 27-12; Vita 24-06-2015; akumulasi 7 juta unduhan pada Oktober 2014; 28 juta unduhan saat pengumuman anime pada tahun 2021; penghargaan; DEEMO -Reborn-; DEEMO II; anime Memorial Keys; Metacritic 88 untuk versi Nintendo Switch
+[^deemo-wiki]: [Deemo — Wikipedia](https://en.wikipedia.org/wiki/Deemo) — iOS 13-11-2013 / Android 27-12; Vita 24-06-2015; Akumulasi 7 juta unduhan pada Oktober 2014; 28 juta unduhan saat pengumuman anime pada tahun 2021; Penghargaan; DEEMO -Reborn-; DEEMO II; Animasi Memorial Keys; Versi Nintendo Switch dengan Metacritic 88
 
-[^deemo2-gnn]: [Karya peringatan sepuluh tahun Rayark Games "DEEMO II" resmi dirilis secara global — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — DEEMO II rilis pada 13-01-2022; satu juta unduhan di minggu pertama; 1 juta pemain melakukan pendaftaran awal secara global
+[^deemo2-gnn]: [Karya peringatan sepuluh tahun Rayark Games "DEEMO II" resmi dirilis secara global — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=226618) — DEEMO II rilis 13-01-2022; Satu juta unduhan pada minggu pertama; Pra-registrasi mencapai 1 juta pemain secara global
 
-[^implosion-wiki]: [Implosion: Never Lose Hope — Wikipedia](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — iOS/Android 08-04-2015, Switch 06-07-2017; penghargaan; Metacritic 93; 91,9% ulasan bintang lima pada minggu pertama rilis; iOS Game of the Year Asia 2015 + Penghargaan Kreatif ACG Bahamut 2015 + Unity Awards Golden Cube 2014; animasi Zero Day berdurasi 90 menit sedang dalam pengerjaan
+[^implosion-wiki]: [Implosion: Never Lose Hope — Wikipedia](https://en.wikipedia.org/wiki/Implosion:_Never_Lose_Hope) — iOS/Android 08-04-2015, Switch 06-07-2017; Penghargaan; Metacritic 93; 91,9% ulasan bintang lima pada minggu pertama rilis; 2015 iOS Game of the Year Asia + 2015 Penghargaan Kreatif ACG Bahamut + 2014 Unity Awards Golden Cube; Animasi Zero Day berdurasi 90 menit sedang dalam proses
 
-[^voez-4gamers]: [VOEZ karya Rayark akan segera hadir di Nintendo Switch — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — VOEZ menembus 10 juta unduhan pada awal 2017; game peluncuran untuk NS pada 03-03-2017
+[^voez-4gamers]: [VOEZ dari Rayark akan segera hadir di Nintendo Switch — 4Gamers](https://www.4gamers.com.tw/news/detail/31551/voze-achieved-10-million-download-and-will-be-launch-in-nintendo-switch) — VOEZ menembus 10 juta unduhan pada awal 2017; Game peluncuran NS pada 03-03-2017
 
-[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Nintendo Life memberi nilai 8/10 "Senjata rahasia NS"
+[^voez-nintendo-life]: [VOEZ (2017) — Nintendo Life](https://www.nintendolife.com/games/switch-eshop/voez) — Nintendo Life memberi skor 8/10 "Senjata rahasia NS"
 
-[^cytus2-gematsu]: [Cytus II akan hadir di Switch 2, Switch pada 2027 — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — Diumumkan pada 22-05-2026 untuk rilis NS / NS2 tahun 2027; akumulasi global 18 juta unduhan; lebih dari 500 lagu
+[^cytus2-gematsu]: [Cytus II akan hadir di Switch 2, Switch pada tahun 2027 — Gematsu](https://www.gematsu.com/2026/05/cytus-ii-coming-to-switch-2-switch-in-2027) — Diumumkan 22-05-2026 untuk rilis NS / NS2 pada 2027; Akumulasi global 18 juta unduhan; 500+ lagu pertama
 
-[^cytus2-qooapp]: [Game ritme populer Rayark "Cytus II" dipastikan akan merilis versi Switch 2/Switch — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — Konfirmasi tambahan dari berita berbahasa Mandarin; rilis pada tahun 2027
+[^cytus2-qooapp]: [Game ritme populer Rayark "Cytus II" dipastikan akan dirilis untuk versi Switch 2/Switch — QooApp](https://news.qoo-app.com/post/436892/cytus-ii-switch) — Konfirmasi tambahan dari berita berbahasa Mandarin; Rilis tahun 2027
 
-[^moegirl-sdorica]: [Sdorica — Moegirlpedia](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — Dikembangkan dan diterbitkan oleh Rayark Games; rilis pada 19-04-2018; produser Xie Changyan
+[^moegirl-sdorica]: [Sdorica: Tales of the Endless — Moegirlpedia](https://zh.moegirl.tw/%E4%B8%87%E8%B1%A1%E7%89%A9%E8%AF%AD) — Dikembangkan dan diterbitkan oleh Rayark Games; Rilis 19-04-2018; Produser Xie Changyan
 
-[^sdorica-udn]: [Serangkaian Masalah pada Aktivitas 《Sdorica》 — udn Game Corner](https://game.udn.com/game/story/10453/3209024) — Serangkaian kontroversi operasional setelah Sdorica diluncurkan pada Juni 2018, seperti server yang penuh sesak, banner yang tidak dibuka sesuai jadwal, kode error saat Festival Peh Cun, dan kegagalan pembagian residu cahaya.
+[^sdorica-udn]: [Serangkaian masalah operasional "Sdorica: Tales of the Endless" — udn Game Corner](https://game.udn.com/game/story/10453/3209024) — Setelah rilis Sdorica pada Juni 2018, server mengalami kelebihan beban, banner gacha tidak dibuka sesuai jadwal, kesalahan karakter (mojibake) saat Festival Perahu Naga, kegagalan distribusi Powder of Remnant, dan serangkaian kontroversi operasional lainnya
 
-[^sdorica-bahamut-policy]: [Pemberitahuan Penyesuaian Kebijakan Operasional 《Sdorica》 — Bahamut Forum](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — Pengumuman mode pemeliharaan dalam bahasa Mandarin pada 11-02-2026; tidak ada rerun baru setelah Juli 2026; diskusi komunitas pemain.
+[^sdorica-bahamut-policy]: [Pemberitahuan penyesuaian kebijakan operasional "Sdorica: Tales of the Endless" — Forum Bahamut](https://forum.gamer.com.tw/C.php?bsn=29560&snA=11124) — Pengumuman mode pemeliharaan dalam bahasa Mandarin pada 11-02-2026; Tidak akan ada rerun baru setelah Juli 2026; Diskusi komunitas pemain
 
-[^sdorica-gachago]: [Sdorica Memasuki Mode Pemeliharaan Setelah Rilis Karakter Terakhir — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — Mode pemeliharaan pada 11-02-2026; Valdrir DR + Chiyuki DR sebagai dua karakter terakhir; server tetap beroperasi; rerun Infuse hingga Juli 2026; "Siklus pengembangan aktif Sdorica berakhir".
+[^sdorica-gachago]: [Sdorica Memasuki Mode Pemeliharaan Setelah Rilis Karakter Terakhir — Gacha Go!](https://gachago.com/en/news/sdorica-enters-maintenance-mode-after-final-character-releases) — Mode pemeliharaan pada 11-02-2026; Dua karakter terakhir Valdrir DR + Chiyuki DR; server tetap beroperasi; Rerun Infuse hingga Juli 2026; "Siklus pengembangan aktif Sdorica telah berakhir"
 
-[^silentblue-wilson-lam]: [Wilson Lam — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — Nama asli ICE adalah Wilson Lam; bergabung dengan Rayark pada tahun 2014 sebagai Direktur Musik; catatan peristiwa pengunduran dirinya pada tahun 2020.
+[^silentblue-wilson-lam]: [Wilson Lam — SilentBlue.RemyWiki](https://silentblue.remywiki.com/Wilson_Lam) — Nama asli ICE adalah Wilson Lam; Bergabung dengan Rayark pada 2014 sebagai Direktur Musik; Catatan kejadian pengunduran diri pada tahun 2020
 
-[^itechpost-cytus2]: ['Cytus II' Ditarik dari Tiongkok Karena Lagu Komposer Mengandung Pesan Kode Morse Pro-Hong Kong Tersembunyi — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — Laporan peristiwa ICE dari sudut pandang media berbahasa Inggris.
+[^itechpost-cytus2]: ['Cytus II' Ditarik di Tiongkok Karena Lagu Komposer Mengandung Pesan Kode Morse Pro-Hong Kong — iTechPost](https://www.itechpost.com/articles/103452/20200722/cytus-ii-taken-down-in-china-due-to-a-composers-song-containing-hidden-pro-hong-kong-morse-code-message.htm) — Laporan dari sudut pandang media berbahasa Inggris mengenai insiden ICE
 
-[^udn-ice]: [Karya yang Dilaporkan Menyembunyikan Kode Morse 'Pulihkan Hong Kong', Direktur Musik Rayark Mengumumkan Pengunduran Diri — udn Game Corner](https://game.udn.com/game/story/10453/4711560) — Identifikasi oleh netizen Tiongkok pada 17-07-2020; dekode kode Morse "Hong Kongers, tambah semangat, pulihkan Hong Kong, revolusi zaman"; lini masa lengkap peristiwa ICE.
+[^udn-ice]: [Karya yang dilaporkan menyembunyikan kode Morse "Pemulihan Hong Kong", Direktur Musik Rayark mengumumkan pengunduran diri — udn Game Corner](https://game.udn.com/game/story/10453/4711560) — Identifikasi oleh netizen Tiongkok pada 17-07-2020; Dekode kode Morse "Hong Kongers, semangat, Pulihkan Hong Kong, Revolusi Zaman"; Lini masa lengkap insiden ICE
 
-[^newtalk-ice]: [Musik yang Terungkap Menyembunyikan Slogan Anti-Ekstradisi, Direktur Musik Rayark Ice Mengundurkan Diri — Newtalk News](https://newtalk.tw/news/view/2020-07-18/437743) — Teks asli pernyataan lengkap Ice pada 18-07-2020; poin-poin utama pengumuman Longyuan.
+[^newtalk-ice]: [Terungkap menyembunyikan slogan anti-pengiriman Hong Kong dalam musik, Direktur Musik Rayark Ice mengundurkan diri — Newtalk News](https://newtalk.tw/news/view/2020-07-18/437743) — Teks asli lengkap pernyataan Ice pada 18-07-2020; Poin utama pengumuman Longyuan
 
-[^gnn-ice]: [Direktur Musik Game Rayark, Ice, Mengumumkan Pengunduran Diri Karena Kontroversi Lagu — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — Laporan resmi Bahamut; pengumuman bersama antara Rayark dan Longyuan.
+[^gnn-ice]: [Direktur Musik Rayark Games, Ice, mengumumkan pengunduran diri karena kontroversi lagu — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=200246) — Laporan resmi Bahamut; Pengumuman bersama Rayark dan Longyuan
 
-[^techorange-ice]: [Karya Pribadi Direktur Musik Mendukung Hong Kong, Apakah Cara Rayark Memutus Hubungan di Weibo Sudah Benar? — TechOrange](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — Hingga tanggal 20-07-2020, Rayark belum mengeluarkan penjelasan resmi di platform resmi Taiwan; keraguan dari komunitas pemain.
+[^techorange-ice]: [Karya pribadi Direktur Musik mendukung Hong Kong, apakah cara Rayark Games memutus hubungan melalui Weibo sudah benar? — TechOrange](https://techorange.com/2020/07/20/rayark-ice-support-hk-resign/) — Hingga 20-07-2020, Rayark belum mengeluarkan penjelasan resmi di platform resmi Taiwan; Pertanyaan dari komunitas pemain
 
-[^4gamers-cytus2-ice-removal]: [《Cytus II》 di Tiongkok Ditarik untuk Perbaikan, Semua Lagu Karya ICE Akan Dihapus — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — Penghapusan 6 lagu karya ICE pada Mei 2021; kompensasi bagi pemain yang telah membayar.
+[^4gamers-cytus2-ice-removal]: [Cytus II di Tiongkok ditarik untuk perbaikan, semua lagu karya ICE akan dihapus — 4Gamers](https://www.4gamers.com.tw/news/detail/44034/cytus-ii-ban-songs-by-ice-in-china) — Penghapusan 6 lagu karya ICE pada Mei 2021; Kompensasi bagi pemain yang telah membayar
 
-[^pocketgamer-cytus2]: [China menarik Cytus II dari App Store karena pesan kode Morse pro-demokrasi rahasia — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — Pembingkaian oleh media industri berbahasa Inggris; sudut pandang media internasional.
+[^pocketgamer-cytus2]: [China pulls Cytus II from the App Store for secret pro-democracy Morse code message — PocketGamer.biz](https://www.pocketgamer.biz/asia/news/73974/china-pulls-cytus-ii-from-app-store/) — Pembingkaian oleh media industri berbahasa Inggris; Sudut pandang media internasional
 
-[^inside-zero-day]: [Film Animasi Adaptasi Game Rayark 《Implosion》, 'Implosion: Zero Day', Akan Meluncurkan Penggalangan Dana di Kickstarter — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — Kickstarter dimulai pada 05-12-2015; mencapai 18% dari target pendanaan dalam 48 jam.
+[^inside-zero-day]: [Film animasi adaptasi game Rayark Games "Implosion", "Implosion: Zero Day" akan memulai penggalangan dana di Kickstarter — INSIDE](https://www.inside.com.tw/article/5271-implosion-zero) — Kickstarter dimulai pada 05-12-2015; Mencapai 18% dari target pendanaan dalam 48 jam
 
-[^implosion-zero-day-wiki]: [Implosion: Zero Day — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — Menembus NT$5 juta dalam 10 hari; awalnya ditargetkan selesai pada Agustus 2018; tidak ada pengumuman baru setelah tahun 2020.
+[^implosion-zero-day-wiki]: [Implosion: Zero Day — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%81%9A%E7%88%86%EF%BC%9A%E7%AC%AC%E9%9B%B6%E6%97%A5) — Menembus NT$5 juta dalam 10 hari; Awalnya dijadwalkan selesai pada 08-08-2018; Tidak ada pengumuman baru setelah tahun 2020
 
-[^disp-bbs-implosion]: [Film Rayark Implosion Zero Tunda Jadwal Tiga Kali — Disp BBS ACG Board](https://disp.cc/b/ACG/b7Iw) — Pengumuman penundaan ketiga pada 24-01-2019; skema pengembalian dana; kutipan langsung kritik dari pemain.
+[^disp-bbs-implosion]: [Film Rayark Implosion Zero ditunda tiga kali — Disp BBS ACG Board](https://disp.cc/b/ACG/b7Iw) — Pengumuman penundaan ketiga pada 24-01-2019; Skema pengembalian dana; Kutipan langsung kritik pemain
 
-[^rayark-104]: [Rayark Co., Ltd. | Sedang Membuka Lowongan — 104 Job Bank](https://www.104.com.tw/company/1a2x6bj6qc) — Jumlah karyawan 270 orang; modal terdaftar NT$64 juta; akumulasi 130 juta unduhan; daftar produk.
+[^rayark-104]: [Rayark Games Co., Ltd. | Sedang Rekrutmen — 104 Job Bank](https://www.104.com.tw/company/1a2x6bj6qc) — 270 karyawan; Modal NT$64 juta; Akumulasi 130 juta unduhan; Daftar produk
 
-[^rayark-twitter-ai]: [Pengumuman Klarifikasi Seni AI dari Twitter Resmi Rayark](https://twitter.com/RayarkOfficial/status/1662466448709816331) — 2023-05-27 Teks asli: "Tidak menggunakan AI untuk membuat gambar dalam jumlah besar yang diperlukan permainan, dan tidak memecat tim seni karena hal tersebut"
+[^rayark-twitter-ai]: [Pengumuman klarifikasi seni AI dari Twitter resmi Rayark](https://twitter.com/RayarkOfficial/status/1662466448709816331) — Teks asli 27-05-2023 "Tidak menggunakan AI untuk membuat gambar dalam jumlah besar yang dibutuhkan game, dan tidak memecat tim seni karena hal tersebut"
 
-[^gnn-rayark-ai]: [Rayark Mengklarifikasi Bahwa Tidak Ada Pemecatan Massal Staf Seni Akibat Penggunaan Teknologi AI — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — Pengumuman klarifikasi resmi Rayark dalam bahasa Mandarin lengkap
+[^gnn-rayark-ai]: [Rayark Games mengklarifikasi bahwa mereka tidak melakukan pemecatan massal staf seni karena penerapan teknologi AI — Bahamut GNN](https://gnn.gamer.com.tw/detail.php?sn=250502) — Pengumuman klarifikasi resmi Rayark dalam bahasa Mandarin lengkap
 
-[^rayark-concept-fb]: [Rayark Concept Facebook](https://www.facebook.com/RayarkConcept/) — 2024-10-14 Pengumuman penghentian operasional toko daring
+[^rayark-concept-fb]: [Rayark Concept Facebook](https://www.facebook.com/RayarkConcept/) — Pengumuman penghentian operasional toko online pada 14-10-2024
 
-[^pentavision-wiki]: [Pentavision — Wikipedia](https://zh.wikipedia.org/zh-hans/Pentavision) — Diakuisisi oleh Neowiz pada 2006-04; DJ Max Technika pada 2008; likuidasi dan bangkrut pada 2012; diserap sepenuhnya oleh Neowiz
+[^pentavision-wiki]: [Pentavision — Wikipedia](https://zh.wikipedia.org/zh-hans/Pentavision) — Diakuisisi oleh Neowiz pada April 2006; DJ Max Technika pada 2008; Likuidasi dan bangkrut pada 2012; Diserap sepenuhnya oleh Neowiz
 
-[^digitaltoday-neowiz]: [Neowiz mencatat laba operasional 60 miliar won pada tahun 2025, naik 82,2 persen — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — 2024-12 DJ Max Respect V mencapai 6 juta unduhan; pendapatan tahunan Neowiz pada 2025 mencapai rekor tertinggi
+[^digitaltoday-neowiz]: [Neowiz mencatat laba operasional 60 miliar won untuk tahun 2025, naik 82,2 persen — DigitalToday](https://www.digitaltoday.co.kr/en/view/3459/neowiz-2025-operating-profit-60-billion-won-up-822-percent) — DJ Max Respect V mencapai 6 juta unduhan pada Desember 2024; Pendapatan tahunan Neowiz mencapai rekor tertinggi pada 2025
 
-[^deemo-movie-rayark]: [Film Animasi Game Musik Rayark "DEEMO THE MOVIE" — Resmi Rayark](https://rayark.com/zh/news/20201113_deemomovie/) — Perusahaan produksi DEEMO THE MOVIE adalah Production I.G + Signal.MD, sutradara utama Junichi Fujisaki, sutradara Shuhei Matsushita, lagu tema oleh Yuki Kajiura
+[^deemo-movie-rayark]: [Film teater animasi game musik milik Rayark Games "DEEMO THE MOVIE" — Resmi Rayark](https://rayark.com/zh/news/20201113_deemomovie/) — Perusahaan produksi DEEMO THE MOVIE: Production I.G + Signal.MD, Sutradara Utama Junichi Fujisaki, Sutradara Shuhei Matsushita, Lagu Tema oleh Yuki Kajiura
 
-[^mozarc-fandom]: [Blog Pengguna: JCEXE/Sejarah Singkat Hypaa Studio, tim sebelum Rayark — Cytus Wiki Fandom](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — Garis waktu lengkap Hypaa Studio; mesin arkade gaya fall 6K Mozarc pada 2010; Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight yang kemudian dipindahkan ke Cytus + Deemo
+[^mozarc-fandom]: [User blog: JCEXE/Small History of Hypaa Studio, pre-Rayark team — Cytus Wiki Fandom](https://cytus.fandom.com/wiki/User_blog:JCEXE/Small_History_of_Hypaa_Studio,_pre-Rayark_team) — Lini masa lengkap Hypaa Studio; Arcade gaya fall 6K Mozarc pada 2010; Bloody Purity / Colorful Skies / Saika / Beyond / Sanctity / Holy Knight kemudian dipindahkan ke Cytus + Deemo
 
-[^bahamut-mozarc]: [Prototipe AC — MOZARC — Kreasi Bahamut](https://home.gamer.com.tw/artwork.php?sn=871313) — Pengenalan mesin arkade prototipe Mozarc; kreasi penggemar komunitas pemain
+[^bahamut-mozarc]: [Prototipe AC — MOZARC — Kreasi Bahamut](https://home.gamer.com.tw/artwork.php?sn=871313) — Pengenalan mesin arcade prototipe Mozarc; Karya penggemar komunitas pemain
 
-[^pttweb-mozarc-comment]: [Komentar Threads taiwandotmd #DYwMkzBgW8k donchuenbao](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 Komentar pemain di Threads pada artikel Rayark: "Di antara Hypaa dan Rayark, ada satu lagi game musik arkade bernama Mozarc" + detail tingkat kegagalan tombol plastik
+[^pttweb-mozarc-comment]: [Threads taiwandotmd #DYwMkzBgW8k donchuenbao Komentar](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — Komentar pemain pada artikel Rayark di Threads tanggal 26-05-2026: "Di antara Hypaa dan Rayark, ada satu lagi game musik arcade bernama Mozarc" + detail tingkat kegagalan tombol plastik
 
-[^threads-cytus-arcade-comment]: [Komentar Threads taiwandotmd #DYwMkzBgW8k data_pythoness](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — 2026-05-26 Komentar pemain: "Cytus juga pernah ingin merilis versi arkade, saya beruntung sempat mencobanya langsung, saat itu saya sangat menantikan adanya mesin game musik skala besar dari Taiwan" — Catatan pengalaman pribadi pemain Cytus: Omega location testing
+[^threads-cytus-arcade-comment]: [Threads taiwandotmd #DYwMkzBgW8k data_pythoness Komentar](https://www.threads.com/@taiwandotmd/post/DYwMkzBgW8k) — Komentar pemain pada 26-05-2026: "Cytus juga pernah ingin membuat arcade, beruntung saya sempat merasakannya langsung, saat itu saya sangat menantikan mesin game musik besar dari Taiwan" — Catatan pengalaman pribadi pemain Cytus: Omega location testing
 
-[^sdorica-blackpongji]: [Insiden Pengurangan Black Pongji di Sdorica — Forum Sdorica Wanxiang Wuli + ulasan catchtest pixnet](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — Mekanisme zombie Black Pongji + ejekan hanya sekali per giliran; konfigurasi tim Black Pongji + Angelia SP menjadi tidak berguna; Rayark menyatakan perbaikan bug tidak diterima oleh pemain; tak lama setelah perilisan skin Bai Pang
+[^sdorica-blackpongji]: [Insiden penghapusan Black Pongji di Sdorica — Forum Sdorica + catchtest pixnet ulasan setelah bermain](https://forum.gamer.com.tw/C.php?bsn=29560&snA=6674) — Mekanisme zombie Black Pongji + ejekan pembatasan satu kali per giliran; Konfigurasi tim Black Pongji + Angelia SP menjadi tidak berguna; Rayark menyatakan bug fix tidak diterima oleh pemain; Tak lama setelah perilisan skin White Pongji
 
-[^pttweb-rayark]: [PTT C_Chat Re: [Informasi] Karakter kuat Sdorica dikurangi secara masif, sedang dalam proses kemarahan publik](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — 2018-06-27 Tanggapan utas diskusi PTT C_Chat; npn1992: "Lalu setelah Bai Pang rilis langsung dikurangi, katanya sebelumnya itu bug, padahal Princess SP sudah keluar berapa lama" / "Black Pongji dan Princess SP sudah keluar berapa lama, baru sekarang tiba-tiba diubah" / "Bug yang dibiarkan sekian lama(?) ternyata baru diubah tak lama setelah Bai Pang rilis, sangat efisien" — Pemain membandingkan sendiri urutan perilisan skin Bai Pang dengan pengurangan karakter lama
+[^pttweb-rayark]: [PTT C_Chat Re: [Info] Karakter kuat Sdorica mengalami nerf massal, memicu kemarahan — 27-06-2018](https://www.pttweb.cc/bbs/C_Chat/M.1530091682.A.168) — Tanggapan thread diskusi PTT C_Chat; npn1992 "Lalu setelah White Pongji rilis langsung di-nerf, katanya sebelumnya itu bug, padahal Princess SP sudah lama keluar" "Sudah berapa lama Black Pongji dan Princess SP ada, baru sekarang tiba-tiba diubah" "Bug yang dibiarkan lama baru diubah setelah White Pongji rilis, sangat efisien" — Pemain membandingkan urutan perilisan skin White Pongji dengan nerf karakter lama
 
-[^pttweb-rayark-thread]: [PTT C_Chat Game Rayark: Kekaisaran Musik yang Berdiri di Atas Estetika, thread repost GTES](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — 2026-05-26 Utas diskusi komunitas pemain PTT C_Chat; selfet: "Dulu saat main Sdorica, banyak pemain top server di guild keluar karena pengurangan Black Pongji"; Jamer: "ice masih terus merilis lagu setelah itu, murni karena namanya sulit dijadikan kata kunci yang mudah dikenali"
+[^pttweb-rayark-thread]: [PTT C_Chat Rayark Games: Kekaisaran Musik yang Berdiri di Atas Estetika, thread repost GTES](https://www.pttweb.cc/bbs/C_Chat/M.1779745322.A.35D) — Thread diskusi komunitas pemain PTT C_Chat pada 26-05-2026; selfet "Dulu banyak pemain top guild Sdorica berhenti bermain karena nerf Black Pongji"; Jamer "ICE masih terus merilis lagu setelahnya, itu murni karena namanya sulit dijadikan kata kunci yang mudah dikenali"
 
-[^ettoday-vk-882323]: [Kreator Musik Game Meledak di VK Terkait Tuduhan Plagiarisme: Musik dan Ilustrasi Sama, Plagiarisme Tidak Boleh Dibiarkan — ETtoday Game Cloud](https://game.ettoday.net/article/882323.htm) — 2011-03-11 Pengungkapan lengkap oleh Waiting@H&&D; alur waktu dari Transcending Rain Time → Transcending Time → Lagu tema Goddess Alliance; konser Shanghai 2016/5/14 + kuliah kreasi 2017/2/4
+[^ettoday-vk-882323]: [Kreator musik game membongkar plagiarisme VK: Musik dan ilustrasi sama, plagiarisme tidak boleh dibiarkan — ETtoday Game Cloud](https://game.ettoday.net/article/882323.htm) — Pembongkaran lengkap oleh Waiting@H&&D pada 11-03-2017; Lini masa lagu "Crossing Through Time" → "Through Time" → Lagu tema Goddess Alliance; Konser Shanghai 14/5/2016 + Seminar kreasi 4/2/2017
 
-[^cts-vk-201703131858055]: [VK Terungkap Melakukan Plagiarisme Komposisi, Rayark: Tidak Akan Bekerja Sama Sebelum Insiden Berakhir — CTS News](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — 2017-03-13 Transkrip lengkap pernyataan maaf di FB Rayark; "Setelah insiden tersebut terjadi, Rayark tidak menghentikan seluruh kerja sama kegiatan fisik dengan VK" + "Di masa depan akan menerapkan standar yang sama dengan pengumpulan lagu, sebelum kontroversi berakhir, kami tidak akan bekerja sama dalam bentuk apa pun"; Transcending Time diduga meniru Puella Magi Madoka Magica
+[^cts-vk-201703131858055]: [VK terungkap melakukan plagiarisme komposisi, Rayark: Tidak akan bekerja sama sebelum insiden berakhir — CTS News](https://news.cts.com.tw/mol/campus/201703/201703131858055.html) — Teks lengkap pernyataan maaf FB Rayark pada 13-03-2017; "Setelah insiden tersebut terjadi, Rayark tidak menghentikan seluruh kerja sama kegiatan fisik dengan VK" + "Di masa depan akan menerapkan standar yang sama dengan lagu yang dipermasalahkan, dan sebelum kontroversi berakhir, tidak akan bekerja sama dalam bentuk apa pun"; Lagu "Through Time" diduga menjiplak Puella Magi Madoka Magica
 
-[^plurk-waiting]: [Waiting Pernyataan "Tidak Menggunakan Karya" Rayark Plurk](https://www.plurk.com/p/m4l9hh) — 2017 Waiting secara terbuka mengumumkan penghentian kerja sama dengan Rayark; menandatangani surat pernyataan tidak menggunakan karya; menyebutkan hubungan teman sekolah menengah dengan pendiri Rayark, Tony
+[^plurk-waiting]: [Pernyataan Waiting tentang Rayark "Tidak Menggunakan Karya" di Plurk](https://www.plurk.com/p/m4l9hh) — Waiting mengumumkan secara terbuka penghentian kerja sama dengan Rayark pada tahun 2017; Menandatangani pernyataan tidak menggunakan karya; Menyebutkan hubungan teman sekolah menengah dengan pendiri Rayark, Tony
 
-[^disp-bbs-vk]: [Komposer V.K memutus kerja sama karena dukungan Rayark terhadap tuduhan plagiarisme — Disp BBS](https://disp.cc/b/163-9Vfm) — 2017-03 Diskusi di PTT Gossiping Board; hubungan Waiting dengan pendiri Rayark, Tony, sebagai teman sekolah menengah; lini masa lengkap kejadian
+[^disp-bbs-vk]: [Komposer mengakhiri kerja sama karena mendukung V.K yang terlibat plagiarisme dari Rayark — Disp BBS Gossip](https://disp.cc/b/163-9Vfm) — Pembongkaran di PTT Gossip pada Maret 2017; Hubungan Waiting dengan pendiri Rayark, Tony, sebagai teman sekolah menengah; Lini masa lengkap insiden
 
-[^cedargames-wiki]: [Red Candle Games — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 2019-02-23 "Devotion" ditarik dari Steam wilayah Tiongkok; 2019-02-26 Red Candle mengumumkan penarikan sepenuhnya; 2019-04-19 Shanghai Orange Cat Information Technology diselidiki secara hukum; 2019-06-17 Biro Pengawas dan Administrasi Pasar Distrik Yangpu mencabut izin usaha Shanghai Orange Cat
+[^cedargames-wiki]: [Red Candle Games — Wikipedia](https://zh.wikipedia.org/zh-tw/%E8%B5%A4%E7%83%9B%E9%81%8A%E6%88%B2) — 20-02-2019 "Devotion" ditarik dari Steam wilayah Tiongkok; 26-02-2019 Red Candle mengumumkan penarikan total; 19-04-2019 Shanghai Orange Cat Information Technology diselidiki; 17-06-2019 Biro Pengawasan Pasar Distrik Yangpu mencabut izin usaha Shanghai Orange Cat
 
-[^namuwiki-ice]: [Ice (komposer) — NamuWiki](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — Wilson Lam alias Ice; bergabung dengan Rayark pada 2014; mengundurkan diri pada 2020-07-18; mengungkap identitas asli melalui artikel pada 2022-07-17; saat ini aktif di Spaceport Productions memproduksi trek trance + hardcore
+[^namuwiki-ice]: [Ice (composer) — NamuWiki](<https://en.namu.wiki/w/Ice(%EC%9E%91%EA%B3%A1%EA%B0%80)>) — Wilson Lam alias Ice; Bergabung dengan Rayark pada 2014; Mengundurkan diri pada 18-07-2020; Mengungkap identitas asli melalui artikel pada 17-07-2022; Saat ini aktif di Spaceport Productions memproduksi trek trance + hardcore
 
 [^facebook-iceloki]: [Ice - Halaman Facebook Spaceport Productions](https://www.facebook.com/iceloki/) — Halaman FB pribadi ICE, menampilkan nama "Ice - Spaceport Productions", terus merilis karya musik
 
 [^x-iceloki]: [Ice@Spaceport Productions — X (Twitter)](https://x.com/ice_loki) — Akun X pribadi ICE, bio "Ice@Spaceport Productions", musisi Hong Kong
 
-[^bnext-59103]: [Sempat Terjerat Kecurigaan Plagiarisme Saat Pengembangan, Rayark Menghabiskan 4 Tahun untuk Melahirkan "Soul of Eden"! Tembus 1,5 Juta Unduhan dalam Seminggu — Digital Age](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Soul of Eden dikembangkan selama lebih dari 4 tahun; mencapai 1,5 juta unduhan pada minggu pertama; pernah dituduh meniru Clash Royale; tanggapan resmi Rayark
+[^bnext-59103]: [Sempat terjebak dalam kecurigaan plagiarisme saat pengembangan, Rayark butuh 4 tahun untuk melahirkan "Soul of Eden"! Menembus 1,5 juta unduhan dalam seminggu — Digital Age](https://www.bnext.com.tw/article/59103/rayark-soul-of-eden) — Pengembangan Soul of Eden selama 4+ tahun; Jumlah unduhan 1,5 juta pada minggu pertama; Pernah dituduh menjiplak Clash Royale; Tanggapan resmi Rayark
 
-[^steamcharts-deemo-reborn]: [DEEMO -Reborn- Steam Charts — Steambase](https://steambase.io/games/deemo-reborn/steam-charts) — DEEMO -Reborn- dirilis di Steam pada 2020-09-03; memiliki 20K-50K pemilik; 3.242 ulasan "Very Positive"
+[^steamcharts-deemo-reborn]: [DEEMO -Reborn- — Steam](https://store.steampowered.com/app/1282210/DEEMO_Reborn/) — Halaman toko Steam mencantumkan rilis pada 3 September 2020, ulasan pengguna adalah "Very Positive" (Sangat Positif)
 
-[^udn-moastray]: [Tim Taiwan Memproduksi "MO:Astray" — udn Game Corner](https://game.udn.com/game/story/10451/4126084) — Ulasan MO: Astray tahun 2019-2020 / genre aksi teka-teki
+[^udn-moastray]: [Tim Taiwan membuat "MO:Astray" — udn Game Corner](https://game.udn.com/game/story/10451/4126084) — Evaluasi MO: Astray 2019-2020 / Genre aksi teka-teki

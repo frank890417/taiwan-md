@@ -1,18 +1,18 @@
 ---
-title: 'Lin Shuang-wen: Kaisar para "Lo Han Kiok", Tetapi Tidak Dapat Menjadi Raja Taiwan'
-description: 'Setelah Chu Yi-kuei, pemimpin Tian Di Hui ini bangkit dari Dali, memimpin pemberontakan rakyat pada 1787 yang sempat menyapu Taiwan, tetapi dikalahkan dalam setahun oleh pecah belah etnis Zhangzhou, Quanzhou, dan Hakka, hingga dieksekusi dengan lingchi. Juga diceritakan apa yang terjadi setelah kematiannya.'
+title: 'Lin Shuangwen: Kaisar bagi Rakyat Jelata, Namun Tak Dapat Menjadi Raja Taiwan'
+description: "Seorang pemimpin Tiandihui yang berasal dari latar belakang penegak hukum, ia menyelundup ke Taiwan dari Zhangzhou pada tahun 1773 dan menetap di Dali Kui. Pada tahun 1787, di bawah tekanan pembersihan oleh pemerintah, ia memulai pemberontakan, merebut Changhua, lalu mengangkat dirinya sebagai Marsekal Agung dengan gelar 'Shuntian'. Pasukannya menyerang dari Zhuguan hingga Zhuluo, menjadikannya salah satu pemberontakan rakyat terbesar pada masa Dinasti Qing. Sayangnya, asal-usulnya dari Zhangzhou menyebabkan ia dikepung oleh aliansi antara penduduk Quanzhou, warga Hakka, dan pemerintah Qing. Setelah Fu Kang'an tiba di Taiwan, milisi rakyat pun kocar-kacir; ia akhirnya ditangkap di Laoquqi, Miaoli, lalu dibawa ke Beijing untuk dieksekusi dengan hukuman lingchi, sementara kerabatnya turut terseret dalam hukuman tersebut. Pemerintah Qing merasakan keuntungan dari perpecahan etnis ini dan menerapkan kebijakan pecah belah setelahnya; namun, Jalan Shuangwen di Dali hingga kini masih menyandang nama tersebut."
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lin Shuang-wen',
+    'Lin Shuangwen',
     'Sejarah Taiwan',
     'Masa Pemerintahan Qing',
     'Pemberontakan Rakyat',
     'Dali',
-    'Peristiwa Lin Shuang-wen',
-    'Pemerintahan Taiwan',
+    'Peristiwa Lin Shuangwen',
+    'Tata Kelola Taiwan',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -35,10 +35,10 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:d5944d4b7a8d5162'
 sourceBodyHash: 'sha256:ec0089e022e1cf75'
-translatedAt: '2026-12-13T09:10:14+08:00'
+translatedAt: '2026-12-18T20:17:42.797640+00:00'
 ---
 
 # Lin Shuang-wen: Kaisar para "Lo Han Kiok", Tetapi Tidak Dapat Menjadi Raja Taiwan

@@ -1,13 +1,13 @@
 ---
-title: 'Hakka Food Culture'
-description: "The rich and diverse culinary culture of the Hakka people, from the mellow aroma of *leicha* (ground tea) to the mountain charm of wild ginger flower zongzi, embodies the Hakka family's thriftiness, resourcefulness, and wisdom in utilizing local ingredients."
+title: 'Hakka Culinary Culture'
+description: 'Hakka cuisine responds to agricultural labor with "salty, rich, and fragrant" flavors. From lei cha (pounded tea), wild ginger flower zongzi, Hakka stir-fry, to fu cai (preserved mustard greens) and mei gan cai (dried pickled mustard greens), it demonstrates the preservation wisdom of using local ingredients and making full use of everything. Lei cha may have been introduced by post-war Guangdong Hakka immigrants; Taiwan''s first dedicated lei cha shop only opened on Beipu Old Street in March 1999. Neiwan''s wild ginger flower zongzi uses dried and powdered rhizomes instead of MSG, which gained media attention in 2009. Depending on the degree of sun-drying and amount of salt used, the same mustard green plant can be made into salted vegetables, fu cai, or mei gan cai.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'Food',
     'Hakka',
-    'Leicha',
+    'Lei Cha',
     'Wild Ginger Flower Zongzi',
     'Traditional Cuisine',
     'Ethnic Culture',
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'A taste experience of Hakka leicha at Minong Folk Village'
+imageAlt: 'Hakka lei cha experience at Meinong Folk Village'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:00+08:00'
+translatedAt: '2026-12-18T12:39:09.738067+00:00'
 ---
 
 # Hakka Food Culture

@@ -1,17 +1,17 @@
 ---
-title: 'Indigene Namen in Taiwan: Vom Eigenname zu „Dou“ und „Feng“ – wie Namen Beziehungen verschriftlichen'
-description: 'Indigene Namen bestehen nicht nur aus einem Personennamen, sondern können auch Vatersnamen, Mutternamen, Clannamen, Hausnamen und Lebensphasenbezeichnungen umfassen. Die seltenen chinesischen Familiennamen der Saisiyat wie „Dou“ und „Feng“ bewahren Spuren der Überschneidung von Clannamen, historischer Registrierung und familiärer Erinnerung.'
+title: 'Indigene Namen: Von traditionellen Namen zu „Dou“ und „Feng“ – wie Namen Beziehungen niederschreiben'
+description: 'Der 2025 veröffentlichte Leitfaden für die Annahme traditioneller Namen der indigenen Völker Taiwans fasst die traditionellen Namenssysteme der 16 Völker in fünf Strukturen zusammen. Seltene chinesische Familiennamen der Saisiyat wie „Dou“, „Feng“, „Ri“ und „Si“ bewahren die Geschichte der Clannamen nach deren Aufnahme in das chinesische Haushaltsregister; eine Studie von 2019 wertete Haushaltsregisterdaten von 2013 aus, so entspricht baba:i beispielsweise den Familiennamen „Feng“ (Wind) bei 905 Personen, „Feng“ (Ahorn) bei 87 Personen und „Dong“ bei 23 Personen. Nach der Namensänderungskampagne während der japanischen Ära 1940 nahmen die Saisiyat einst 97 japanische Familiennamen an; im Mai 2024 wurde die Novelle des Namensgesetzes verabschiedet, sodass indigene Völker ihre Namen nun in indigener Schrift gesondert führen können.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Indigene Völker',
+    'indigene Völker',
     'traditionelle Namen',
     'Saisiyat',
-    'Clan',
-    'Hausname',
-    'Namensgebungskultur',
-    'indigene Sprache',
+    'Clans',
+    'Hausnamen',
+    'Namenskultur',
+    'indigene Sprachen',
     'Identität',
   ]
 subcategory: '族群文化'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T19:53:34+08:00'
+translatedAt: '2026-12-18T15:33:39.400112+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Der 2025 veröffentlichte „Leitfaden für die Annahme traditioneller Namen der indigenen Völker Taiwans“ fasst die traditionellen Namenssysteme der 16 Völker in fünf Strukturen zusammen. Der Teil des Namens, der auf den Personennamen folgt, kann Vatersname, Muttername, Clanname, Hausname oder eine durch die Geburt von Kindern veränderte Anrede sein. Die seltenen chinesischen Familiennamen der Saisiyat wie „Dou“, „Feng“, „Ri“ und „Si“ bewahren die Geschichte des Eintritts von Clannamen in die chinesische Haushaltsregistrierung. Beim Lesen dieser Namen sollte man nicht voreilig in „Familienname + Vorname“ zerlegen; wichtiger ist es zu erkennen, auf welchen Abschnitt von Verwandtschaft, Haus und Dorfgemeinschaft der Name verweist.[^1]

@@ -1,16 +1,16 @@
 ---
-title: 'Mercado bursátil y mercado de capitales de Taiwán: de la caída desde los diez mil puntos en 1990 al sexto lugar mundial en 2026, una isla con el 44% de su patrimonio concentrado en una sola acción'
-description: 'El 28 de abril de 2026, Bloomberg publicó el titular “Taiwan Overtakes Canada”. Una isla donde la caída desde los diez mil puntos en 1990 se llevó los fondos de jubilación de 160.000 personas ascendió, treinta y seis años después, al sexto mercado bursátil más grande del mundo; pero, dentro de una capitalización de 4,47 billones de dólares, casi la mitad descansa sobre una sola empresa de semiconductores.'
+title: 'La bolsa de Taiwán y el mercado de capitales: desde el colapso de los 19,000 puntos en 1990 hasta convertirse en la sexta mayor del mundo en 2026, una isla con el 44% de su riqueza concentrada en una sola empresa'
+description: 'El 12 de febrero de 1990, el índice de precios de las acciones ponderadas alcanzó los 12,682 puntos, para caer a 2,485 puntos ocho meses después; el 9 de enero de ese mismo año, la institución Hongyuan dejó de realizar desembolsos, dejando a más de 160,000 acreedores sin nada. En junio de 2003, Yuanta Securities lanzó el primer ETF de Taiwán, el 0050. El 5 de enero de 2026, la bolsa taiwanesa cerró por encima de los 30,105.04 puntos; el 24 de abril, la Comisión de Supervisión Financiera flexibilizó el límite de tenencia de acciones individuales por parte de los fondos del 10% al 25%, alcanzando los 40,194.92 puntos durante la sesión del 27 de abril; el 28 de abril, con una capitalización bursátil total de NT$4.47 billones, superó a Canadá para convertirse en la sexta mayor bolsa del mundo, con TSMC representando un 45.0041% del peso del índice ponderado.'
 date: 2026-05-03
 category: 'Economy'
 tags:
   [
-    'bolsa taiwanesa',
-    'bolsa de valores',
-    'mercado de capitales',
+    'Bolsa de Taiwán',
+    'Bolsa de valores',
+    'Mercado de capitales',
     'ETF',
     'TSMC',
-    'inversores minoristas',
+    'Inversores minoristas',
     'IA',
   ]
 subcategory: 'Economy'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-18T12:17:35.673645+00:00'
+translatedAt: '2026-12-18T15:20:33.207494+00:00'
 ---
 
 > **Panorama en 30 segundos:** El 28 de abril de 2026, la capitalización total del mercado bursátil taiwanés llegó a 4,47 billones de dólares y superó a Canadá para convertirse en el sexto mercado bursátil más grande del mundo; a mediados del mismo mes ya había superado al Reino Unido. La fuerza detrás de ese avance fue TSMC: una capitalización de 1,8 billones de dólares y un peso cercano al 45% en el índice ponderado. En la memoria financiera de esta isla todavía no se ha secado del todo la huella de la caída desde los diez mil puntos de hace treinta y seis años, que evaporó colectivamente 4,6 millones de cuentas, ni la de Hung Yuan, la entidad que, con intereses mensuales de 4%, arruinó a 160.000 personas. Desde la decena larga de empresas cotizadas del año en que se fundó la bolsa hasta las 13,93 millones de cuentas que hoy comparten el sexto mercado de capitales más grande del mundo, Taiwán tardó sesenta y cuatro años. Pero este sexto lugar encierra una paradoja estructural: si se excluye TSMC, las más de 1.000 acciones restantes juntas apenas entrarían, aproximadamente, en el puesto 15 del mundo.

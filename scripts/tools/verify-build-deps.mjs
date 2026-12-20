@@ -145,7 +145,7 @@ function cmdSummariesFromGit(rev, outDir) {
 // ── outputs ─────────────────────────────────────────────────────────────────
 // 樣式表檔名（/_astro/xxx.<hash>.css）會因為建置分組而變，不代表頁面內容變了。
 const CSS_NAME = /\/_astro\/[\w.@~+-]+?\.css/g;
-// 房屋工具（src/utils/housing/uid.ts）的 id 流水號跟「這個行程已經渲染過幾次」有關，
+// 房屋工具的 id 流水號以前跟「這個行程已經渲染過幾次」有關（2026-12-19 改成每頁自己編號，src/utils/page-uid.ts），
 // 同一份原始碼，頁面渲染順序一變編號就變（hst-qe7 ↔ hst-qe8）。只在 hst- 開頭的 id 上正規化。
 const HST_UID = /\b(hst-[a-z]{1,3})\d+/g;
 const normHtml = (t) =>
@@ -255,6 +255,15 @@ function makeChangeTester(A, B, groups, ignore = new Set()) {
       const a = [...(A.listing.get(d) ?? [])].sort().join('\0');
       const b = [...(B.listing.get(d) ?? [])].sort().join('\0');
       r = a !== b;
+    } else if (dep.startsWith('@subdirs:')) {
+      // 只比子目錄的名字（有子項的才是目錄）
+      const d = dep.slice('@subdirs:'.length);
+      const subdirs = (S) =>
+        [...(S.listing.get(d) ?? [])]
+          .filter((n) => S.listing.has(d ? `${d}/${n}` : n))
+          .sort()
+          .join('\0');
+      r = subdirs(A) !== subdirs(B);
     } else if (dep.startsWith('@nonempty-md:')) {
       const d = dep.slice('@nonempty-md:'.length);
       r = mdKids(A, d) !== mdKids(B, d);
@@ -489,6 +498,8 @@ function cmdCompare(argv) {
       predicted: res.predicted.size,
       miss: e.miss.length,
       extra: e.extra.length,
+      missPages: e.miss,
+      predictedPages: [...res.predicted],
     };
     line('');
     line(`── ${res.label} ──`);
@@ -553,13 +564,170 @@ function cmdCompare(argv) {
   line('');
   line(`A→B 輸入檔有差異：${changedInputs.length} 個`);
   report.changedInputs = changedInputs.length;
+  report.changedInputFiles = changedInputs;
+  report.nonPageChanged = nonPageChanged;
+  report.pagesA = ledgerA ? pagesOf(ledgerA).length : null;
+  report.newPages = ledgerA ? pagesB.filter((p) => !(p in ledgerA)) : [];
+  report.gonePages = ledgerA
+    ? pagesOf(ledgerA).filter((p) => !(p in ledgerB))
+    : [];
   report.actualPages = actualPages.size;
   report.noisyFiles = noisy.size;
   report.misses = eB.miss;
   if (o.json) writeFileSync(o.json, JSON.stringify(report, null, 1));
 }
 
+// ── plan ────────────────────────────────────────────────────────────────────
+// 增量建置的「這次要產哪些頁」。只用上一次的帳（A）與兩張輸入快照，不需要先把 B 建出來。
+//   plan --a-inputs DIR --b-inputs DIR --ledger-a F --out plan.json
+// 輸出 { full, fullReasons, pages, why: {頁: [命中的記號…]}, changedInputs }。
+// full=true 表示不能增量（動到程式、模板、設定、依賴，或帳裡有判斷不了的記號），要全站建。
+// 新增的頁不在這裡：產頁時「上一次的帳裡沒有的路徑」一律照產（astro.config 的 twmd-only-pages）。
+
+/** 變了就一定全站重建的輸入（程式、模板、設定、依賴）。資料檔不在這裡，由帳逐頁判斷。 */
+const GLOBAL_INPUT = [
+  /^src\/(?!content\/|data\/)/, // 元件、版型、頁面、工具、樣式、i18n 字串
+  /^astro\.config\.mjs$/,
+  /^package(-lock)?\.json$/,
+  /^tsconfig.*\.json$/,
+  /^scripts\/core\/build-/, // 建置腳本本身
+  /^scripts\/core\/resolve-redirect-targets\.mjs$/, // astro.config.mjs 直接匯入
+];
+/** 不會進到產物的輸入：變了可以不理（它們若影響產物，一定是透過 prebuild 產出的檔，那些檔另外會被比到）。 */
+const INERT_INPUT = [
+  /^src\/data\/i18n-progress\.json$/, // 只有 scripts/utils/i18n-status.py 在讀，不進產物
+  /^src\/data\/content-stats\.json$/, // 只有 scripts/tools 的統計腳本在讀
+  /^\.cache\//, // prebuild 的快取，產物另外會被比到
+  /^docs\//,
+  /^reports\//,
+  /^\.github\//,
+  /^tests?\//,
+  /^knowledge\//, // SSOT；產頁讀的是同步後的 src/content
+  /^scripts\//,
+  /^data\//,
+  /^[^/]+\.md$/,
+  /^\.[^/]+$/,
+];
+
+function cmdPlan(argv) {
+  const o = parseOpts(argv);
+  const A = loadState(o['a-inputs']);
+  const B = loadState(o['b-inputs']);
+  const ledger = loadJson(o['ledger-a']);
+  const changedInputs = Object.keys({ ...A.hashes, ...B.hashes }).filter(
+    (r) => A.hashes[r] !== B.hashes[r],
+  );
+  const fullReasons = [];
+  const globals = changedInputs.filter((r) =>
+    GLOBAL_INPUT.some((re) => re.test(r)),
+  );
+  if (globals.length)
+    fullReasons.push(
+      `動到程式／模板／設定／依賴 ${globals.length} 個檔（例：${globals.slice(0, 5).join('、')}）`,
+    );
+
+  const pages = Object.keys(ledger).filter((k) => k.startsWith('/'));
+  const groups = new Map(
+    Object.keys(ledger)
+      .filter((k) => k.startsWith('@group:'))
+      .map((k) => [k, ledger[k]]),
+  );
+  const test = makeChangeTester(A, B, groups);
+  const fineGlobal = new Set();
+  for (const p of pages)
+    for (const d of ledger[p])
+      if (d.includes('#') && !d.startsWith('@'))
+        fineGlobal.add(d.slice(0, d.indexOf('#')));
+  const why = {};
+  const unknown = new Set();
+  const tracked = new Set(); // 帳裡出現過的輸入檔
+  const noteTracked = (d) => {
+    if (d.startsWith('@group:')) return;
+    if (d.startsWith('@dir:')) return tracked.add(d.slice(5) + '/');
+    if (d.startsWith('@subdirs:'))
+      return tracked.add(d.slice('@subdirs:'.length) + '/');
+    if (d.startsWith('@nonempty-md:'))
+      return tracked.add(d.slice('@nonempty-md:'.length) + '/');
+    if (!d.startsWith('@'))
+      tracked.add(d.includes('#') ? d.slice(0, d.indexOf('#')) : d);
+  };
+  for (const items of groups.values()) for (const d of items) noteTracked(d);
+  for (const p of pages) {
+    const fine = new Set(
+      ledger[p]
+        .filter((d) => d.includes('#'))
+        .map((d) => d.slice(0, d.indexOf('#'))),
+    );
+    const hits = [];
+    for (const dep of ledger[p]) {
+      noteTracked(dep);
+      let r;
+      if (dep.startsWith('@group:static:')) {
+        const items = ledger[dep];
+        r = !Array.isArray(items)
+          ? 'unknown'
+          : items.some(
+              (f) => !fineGlobal.has(f) && !fine.has(f) && test(f) !== false,
+            );
+      } else r = test(dep);
+      if (r === 'unknown') unknown.add(dep);
+      if (r !== false) hits.push(dep);
+    }
+    if (hits.length) why[p] = hits;
+  }
+  if (unknown.size)
+    fullReasons.push(
+      `帳裡有判斷不了的記號 ${unknown.size} 個（例：${[...unknown].slice(0, 5).join('、')}）`,
+    );
+  // 變了、但帳沒記過、也不在「不會進產物」名單裡的輸入：依賴不明，保守全站
+  const isTracked = (r) => {
+    if (tracked.has(r)) return true;
+    const parts = r.split('/');
+    for (let i = parts.length - 1; i > 0; i--)
+      if (tracked.has(parts.slice(0, i).join('/') + '/')) return true;
+    return false;
+  };
+  // src/content/ 是 knowledge/ 同步過去的副本，帳記的是 knowledge/ 那一邊。
+  // 同名的 knowledge 檔這次也有變，才算有對到；沒對到的照樣當依賴不明。
+  const knowledgeChanged = new Set(
+    changedInputs
+      .filter((r) => r.startsWith('knowledge/'))
+      .map((r) => r.slice(r.lastIndexOf('/') + 1).toLowerCase()),
+  );
+  const mirrored = (r) =>
+    r.startsWith('src/content/') &&
+    knowledgeChanged.has(r.slice(r.lastIndexOf('/') + 1).toLowerCase());
+  const orphan = changedInputs.filter(
+    (r) =>
+      !GLOBAL_INPUT.some((re) => re.test(r)) &&
+      !INERT_INPUT.some((re) => re.test(r)) &&
+      !r.startsWith('public/') && // public/ 是原樣複製的檔，逐檔處理，不經過頁面
+      !mirrored(r) &&
+      !isTracked(r),
+  );
+  if (orphan.length)
+    fullReasons.push(
+      `有 ${orphan.length} 個變動的輸入帳裡沒記過（例：${orphan.slice(0, 5).join('、')}）`,
+    );
+  const plan = {
+    full: fullReasons.length > 0,
+    fullReasons,
+    pages: Object.keys(why),
+    ledgerPages: pages,
+    changedInputs,
+    publicChanged: changedInputs.filter((r) => r.startsWith('public/')),
+    why,
+  };
+  writeFileSync(o.out, JSON.stringify(plan));
+  console.log(
+    plan.full
+      ? `全站重建：${fullReasons.join('；')}`
+      : `增量：${plan.pages.length}／${pages.length} 頁要重產（輸入變了 ${changedInputs.length} 個檔）`,
+  );
+}
+
 if (cmd === 'inputs') cmdInputs(rest[0]);
+else if (cmd === 'plan') cmdPlan(rest);
 else if (cmd === 'summaries-from-git') cmdSummariesFromGit(rest[0], rest[1]);
 else if (cmd === 'outputs') cmdOutputs(rest[0], rest[1]);
 else if (cmd === 'compare') cmdCompare(rest);

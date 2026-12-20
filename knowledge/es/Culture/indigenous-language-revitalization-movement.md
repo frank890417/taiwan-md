@@ -1,15 +1,15 @@
 ---
-title: 'El movimiento de revitalización de las lenguas indígenas de Taiwán'
-description: 'Solo quedan 4 hablantes nativos del pueblo Thao en Taiwán, sin embargo, ha surgido uno de los experimentos de revitalización lingüística más densos del mundo. Desde la Ley de Desarrollo de Lenguas Indígenas de 2017 hasta las plataformas digitales de lenguas étnicas, un rescate silencioso se está acelerando.'
+title: 'Movimiento de revitalización de las lenguas indígenas de Taiwán'
+description: 'De las aproximadamente 26 lenguas de los 16 pueblos indígenas de Taiwán, al menos 10 se han extinguido. Cuando el anciano de la etnia Saori, Yuan Ming-chih, falleció en diciembre de 2014, de una población total de más de 800 personas, menos de 5 podían hablar el idioma saori con fluidez, y todos tenían más de 60 años. El sistema de certificación de competencia lingüística indígena, iniciado en 2005, ha acumulado más de 30,000 solicitudes; en 2017, la Ley de Desarrollo de las Lenguas Indígenas elevó estas lenguas al estatus de lenguas nacionales, capacitando a más de 1,500 maestros certificados en todo el país. El paraíso lingüístico indígena recopila los idiomas de los 16 pueblos, y el canal de televisión para asuntos indígenas transmite más de 20 horas semanales de contenido en lenguas nativas desde su lanzamiento en 2005.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'pueblos indígenas',
-    'revitalización lingüística',
-    'educación en lenguas étnicas',
-    'política lingüística',
-    'transmisión cultural',
+    'Pueblos indígenas',
+    'Revitalización lingüística',
+    'Educación de lenguas indígenas',
+    'Política lingüística',
+    'Transmisión cultural',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-05T07:45:23.470807+00:00'
+translatedAt: '2026-12-18T17:03:54.708822+00:00'
 ---
 
 # El movimiento de revitalización de las lenguas indígenas de Taiwán

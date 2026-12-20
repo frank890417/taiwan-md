@@ -1,9 +1,9 @@
 ---
-title: '新竹都城隍廟：先に神明あり、後に官府ありの竹塹城市中心'
-description: '1748年に竣工した新竹都城隍廟は、1756年に完成した淡水廳署に先行しました。それは単なる古蹟の保存ではなく、官府、祭典、工芸、そして新竹市民の都市記憶を同じ廟埕に重ねています。'
+title: '新竹都城隍廟：神が先にあり、官府が後にあった竹塹の都市中心'
+description: '1747年、淡水同知の曾曰瑛が庁治を竹塹に移すことを決定し、廟の建立を提唱しました。城隍廟は1748年に落成し、1756年にようやく完成した淡水庁舎よりも早かったです。新竹城隍の位階は行政区の調整に伴い、1889年前後には台湾唯一の都城隍廟となりました。1924年から1926年にかけて鄭肇基が主持して重修が行われ、王益順の木彫りと辛阿救の石彫りが残されました。1985年に古蹟として告示され、2009年には竹塹中元城隍祭典が民俗として登録されました。7月15日の奉旨遶境（巡行）ルートは約7〜8キロメートルです。'
 date: 2026-08-24
 category: 'Culture'
-tags: ['新竹', '城隍', '廟宇', '竹塹', '文化資産']
+tags: ['新竹', '城隍', '寺院', '竹塹', '文化財']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-26T10:22:46+08:00'
+translatedAt: '2026-12-18T20:46:39.716348+00:00'
 ---
 
 ## 30秒概覽

@@ -1,26 +1,27 @@
 ---
-title: '担仔麺：不漁業の閑散期を乗り切る一皿が、いかにして台南の日常となったか'
-description: '1895年、洪芋頭（ホン・イートウ）は漁の閑散期の生計を扁担に託しました。百余年後も、担仔麺は少量のアルカリ麺、エビスープ、肉燥で、台南港町の生活リズム、移民文化、そして屋台の営みを保存し続けています。'
+title: '担仔麺：淡季を乗り切るための一杯の麺が、いかにして台南の日常となったか'
+description: '1895年、洪芋頭が漁の淡季に一担の麺を担いで水仙宮前で屋台を開き、「度小月」の名は淡季を乗り切れる日々を意味した。1969年、連景初が『台南文化』の「担仔麺史話」で「据说」としてこの起源を記録した。一杯の小さな麺は、油麺、肉燥、エビスープ、パクチーの組み合わせで、元々は港や廟の広場での生計手段だった。台南市政府の2026年プレスリリースによると、シンガポールのクリエイターが小公園担仔麺で一度に30杯食べる挑戦をした。この店はすでに70年以上の歴史がある。'
 date: 2026-08-18
 category: 'Food'
-tags: ['グルメ', '担仔麺', '台南', '小吃', '移民食', '肉燥', 'エビスープ']
+tags:
+  ['食べ物', '担仔麺', '台南', '屋台料理', '移民食文化', '肉燥', 'エビスープ']
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: '台南の閑散期を乗り切る一皿、担仔麺'
+imageAlt: '台南の度小月の担仔麺の一杯'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-22T17:40:42+08:00'
+translatedAt: '2026-12-18T20:25:20.517864+00:00'
 ---
 
 # 担仔麺：不漁業の閑散期を乗り切る一皿が、いかにして台南の日常となったか

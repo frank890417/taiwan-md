@@ -1,15 +1,15 @@
 ---
-title: 'The College Entrance Examination: A Three-Day Test That Condenses Three Years of High School into a Single Score Sheet'
-description: 'From the 1954 Joint Entrance Examination to the 1994 College Entrance Examination and today’s Subject-Based Test, understanding how Taiwan’s university admissions system balances single-standard metrics with diversified talent selection, and clarifying the distinct paths of the CET, SBAT, and retakes.'
+title: 'GSAT: A Three-Day Exam That Condenses Three Years of High School into a Single Score Report'
+description: "The General Scholastic Ability Test was first held in 1994. For the 115th academic year, 121,535 examinees registered, distributed across 35 test zones, 93 sub-zones, and 3,536 test venues; the exam took place from January 17 to 19, 2026, covering six subjects in seven sessions. Taiwan's Joint College Entrance Examination began in 1954, and its overall structure was replaced by the Multiple College Admission Program starting in 2002; since 2018, the Chinese writing test has been administered as a separate session. GSAT results are announced on February 25, while the Advanced Subjects Test will be held on July 11 and 12, 2026, covering eight subjects, and the Star Recommendation, Application Admission, and Placement Admission all use GSAT scores as a key criterion."
 date: 2026-08-15
 category: 'Society'
 subcategory: '教育'
 tags:
   [
-    'College Entrance Examination',
-    'Subject-Based Test',
-    'Joint University Entrance Examination',
-    'University Admissions',
+    'GSAT',
+    'Advanced Subjects Test',
+    'Joint College Entrance Examination',
+    'College Admission',
     'Education',
     'High School Students',
   ]
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Society/學測.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:62d8e0ab4e0fd9d1'
 sourceBodyHash: 'sha256:52e4b8f287c1b0bb'
-translatedAt: '2026-09-11T15:43:59+08:00'
+translatedAt: '2026-12-18T16:25:39.100790+00:00'
 ---
 
 In 1994, the College Entrance Examination (CET) was held for the first time. By the 2026–2027 academic year, the number of applicants was 121,535, distributed across 35 testing centers, 93 sub-centers, and 3,536 examination rooms. [^1] This three-day exam simultaneously influences the Star Program Recommendation, application-based admissions, and distribution-based admissions. [^2]

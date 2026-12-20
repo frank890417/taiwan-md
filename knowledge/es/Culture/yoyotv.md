@@ -1,18 +1,18 @@
 ---
-title: 'YOYO TV: el primer canal infantil de Taiwán, un caracol que ha acompañado a los niños durante veintiocho años'
-description: 'El 1 de enero de 1998, EBC Cartoon Channel comenzó sus transmisiones; EBC se autodenomina el primer canal infantil de Taiwán, y dos años después cambió su nombre a YOYO TV. Los hermanos y hermanas mayores de la familia YOYO llevan a los niños a cantar y bailar; el Hermano Plátano ha sido presentador desde 2000 hasta la actualidad, ganando dos veces el premio Golden Bell a mejor presentador de programas infantiles y juveniles; Super Total Mobilization permite que las escuelas primarias de toda Taiwán formen equipos y aparezcan en televisión; Momo Love produce dramas de ídolos mágicos para niños en edad preescolar.'
+title: 'ETTV Kids: El primer canal infantil de Taiwán, un caracol que ha acompañado el crecimiento de los niños durante veintiocho años'
+description: 'El canal ETTV Cartoon se lanzó en el Año Nuevo de 1998, y ETTV se autodenominó como el primer canal infantil de Taiwán. En el año 2000 cambió su nombre a ETTV Kids y en 2005 se fijó en el canal 25. El canal es conocido por su logotipo con forma de caracol y la familia de personajes frutales; Lin Lun-yuan, conocido como el Hermano Plátano, ha sido el presentador desde el año 2000 y ha ganado dos veces el Premio Golden Bell al mejor presentador de programas infantiles en 2010 y 2026. El programa «YOYO Dian Dian Ming» ha lanzado 13 álbumes, más de 500 escuelas primarias se inscribieron en «Super Mobilization» y «The Mộng Academy» tuvo seis temporadas. En 2025, un video con una canción de baile para TikTok fue retirado tras las protestas de los padres.'
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
+    'ETTV Kids',
     'YOYO TV',
-    'YOYO TV',
-    'EBC',
-    'familia YOYO',
+    'ETTV',
+    'Familia YOYO',
     'Hermano Plátano',
-    'Momo Love',
-    'canal infantil',
-    'Super Total Mobilization',
+    'The Mộng Academy',
+    'Canal infantil',
+    'Super Mobilization',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T05:00:22+08:00'
+translatedAt: '2026-12-18T14:42:32.041564+00:00'
 ---
 
 # YOYO TV: el primer canal infantil de Taiwán, un caracol que ha acompañado a los niños durante veintiocho años

@@ -1,6 +1,6 @@
 ---
-title: 'Santé publique et système de lutte contre les épidémies à Taïwan'
-description: "En 2003, la mise en quarantaine de l'hôpital Hoping a causé la mort de 30 personnes. Dix-sept ans plus tard, lorsque la COVID-19 a déferlé sur le monde, Taïwan a tenu 18 mois sans transmission communautaire grâce aux leçons douloureuses de cette catastrophe. Comment un traumatisme collectif est devenu la mémoire immunitaire d'une île."
+title: 'Système de santé publique et de prévention des épidémies à Taïwan'
+description: "Le 24 avril 2003, la mise en quarantaine de l'hôpital Heping pendant 14 jours a entraîné 30 décès, portant le bilan total du SRAS à Taïwan à 73 morts. Après l'épidémie, le gouvernement a regroupé les unités de prévention pour créer le Centre de contrôle des maladies en 2004, avant de le transformer en Centre de contrôle des maladies (CDC), chargé de coordonner la lutte contre les maladies infectieuses à l'échelle nationale. Le 31 décembre 2019, le CDC a commencé le contrôle sanitaire des passagers sur les vols directs en provenance de Wuhan, et le 20 janvier 2020, le CECC a été activé, maintenant initialement un niveau de transmission communautaire proche de zéro ; cependant, le variant Alpha a franchi les lignes de défense en mai 2021. L'assurance santé nationale, lancée en 1995 et couvrant 23,4 millions de personnes, a servi de base au système d'enregistrement nominatif des masques et au suivi des antécédents de voyage."
 date: 2026-04-08
 category: 'Society'
 tags:
@@ -8,9 +8,9 @@ tags:
     'santé publique',
     'SRAS',
     'COVID-19',
-    'épidémie',
-    'assurance maladie universelle',
-    'CDC Taïwan',
+    'prévention des épidémies',
+    'assurance santé nationale',
+    'CDC',
   ]
 subcategory: 'Society'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-18T22:45:39.371063+00:00'
+translatedAt: '2026-12-18T17:14:44.390475+00:00'
 ---
 
 > **En 30 secondes :** En 2003, le SRAS a tué 73 personnes à Taïwan, et la mise en quarantaine précipitée de l'hôpital Hoping est restée comme un traumatisme collectif dans l'histoire de la santé publique du pays. Taïwan a ensuite reconstruit de fond en comble tout son système épidémiologique : le Centre de contrôle des maladies a été élevé en rang, le mécanisme du Centre de commandement central des épidémies (CECC) a été inscrit dans la loi, et les protocoles de contrôle des infections ont été entièrement revus. Lorsque la COVID-19 s'est propagée à l'échelle mondiale en 2020, Taïwan a maintenu une transmission communautaire quasi nulle pendant les 18 premiers mois — un exploit salué internationalement sous le nom de « modèle taïwanais ». En avril 2026, Taïwan a enregistré son premier cas autochtone de grippe aviaire H7N7 transmise à l'humain : le système de lutte contre les épidémies est à nouveau mis à l'épreuve.

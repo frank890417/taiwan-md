@@ -1,16 +1,16 @@
 ---
-title: 'Shi Lin Xi : comment une cascade a permis à une ancienne exploitation forestière de redevenir une forêt'
-description: "De « Xi Di » à Zhushan, Nantou, aux opérations de transport du bois et au séisme de 1999, jusqu'aux cascades de Songlongyan, aux azalées taïwanaises et à l'éducation à la nature : comment la vallée de Shi Lin Xi a appris à nouveau à vivre avec l'eau."
+title: 'Shanlinxi : comment une cascade a permis de transformer une exploitation forestière en forêt'
+description: "Situé dans la ville de Zhushan, comté de Nantou, à une altitude comprise entre 1 600 et 1 800 mètres, Shanlinxi s'étend le long des deux rives de la rivière Jiazouliao. Autrefois exploitation forestière, l'abattage a cessé en 1963, et la route de 17 km reliant Xitou à Shanlinxi a été achevée en 1980. Le séisme de 921 en 1999 a coupé l'unique route d'accès, entraînant la fermeture du parc jusqu'à sa réouverture en 2003. Un centre d'éducation naturelle a été fondé en 2011, et le site a obtenu la certification d'installation d'éducation environnementale en 2012. La cascade Qinglong présente un dénivelé de 116 mètres, avec une passerelle forestière d'environ 1 800 mètres."
 date: 2026-08-15
 category: 'Nature'
 tags:
   [
-    'Shi Lin Xi',
+    'Shanlinxi',
     'Nantou',
     'Zhushan',
-    'Forêt',
-    'Cascade',
-    'Éducation environnementale',
+    'forêt',
+    'cascade',
+    'éducation environnementale',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-06T08:22:10.953034+00:00'
+translatedAt: '2026-12-18T12:17:52.960249+00:00'
 ---
 
 ![Paysage forestier et vallonné de Shi Lin Xi](/article-images/nature/sun-link-sea-forest-valley.webp)

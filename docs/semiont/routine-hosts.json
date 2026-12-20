@@ -42,6 +42,7 @@
       "why": "第一批：產線 dispatcher 由 launchctl submit 持有，routine 只巡檢"
     },
     "twmd-maintainer-daily": {
+      "memory_aliases": ["twmd-maintainer-am"],
       "host": "launchd",
       "since": "2026-12-07",
       "why": "第一批：pipeline 不依賴 Desktop 工具；部分班次自選的內建瀏覽器預覽在 CLI 沒有"

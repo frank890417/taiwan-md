@@ -1,6 +1,6 @@
 ---
 title: '台湾の茶文化'
-description: '国際的な茶業界の大国から排除されていた小さな島が、茶業の黄金時代を築き上げ、最終的には「おやつ」を加えたミルクティーで世界を征服した物語'
+description: '1869年、デュデは21万斤の「フォルモサ・ウーロン茶」を大稲埕からニューヨークへと運びました。1934年にインドやスリランカなどの紅茶大国が《国際茶葉限産協定》を締結した際、その枠組みから外れた台湾は逆に黄金時代を迎え、紅茶の輸出量は1934年の329万キログラムから1937年には580万キログラムへと増加し、当時の輸出の52%を占めました。1975年の輸出中断は内需への転換点となり、1983年のタピオカミルクティーの試作、1987年に林秀慧がタピオカをミルクティーに加えたことで、ドリンクスタンド（手搖飲）時代が幕を開けました。2024年、台湾のドリンクスタンドの売上高はNT$1,331.3億に達し、全台で16,070店舗が存在しています。'
 date: 2026-03-23
 category: 'Food'
 tags:
@@ -9,7 +9,7 @@ tags:
     '茶文化',
     'ウーロン茶',
     '高山茶',
-    '台湾式ドリンク',
+    'ドリンクスタンド',
     'タピオカミルクティー',
   ]
 subcategory: '飲品文化'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-23
 lastHumanReview: false
 image: '/article-images/food/formosa-oolong-tea-jacksons.webp'
-imageAlt: '英国ジャクソンス・オブ・ピカデリーのフォーモサ烏ロン茶パッケージ'
+imageAlt: 'イギリスのJacksons of Piccadillyによるフォルモサ・ウーロン茶のパッケージ'
 imageCredit: 'Joost J. Bakker  IJmuiden / Wikimedia Commons'
 created: 2026-03-23
 readingTime: 12
@@ -26,10 +26,10 @@ curation: 'incubating'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Jacksons_of_Piccadilly_Formosa_Oolong_Tea_(51878727206).jpg'
 translatedFrom: 'Food/茶文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:86fb5241b5393f5b'
 sourceBodyHash: 'sha256:add135df68f1784c'
-translatedAt: '2026-09-23T18:01:35+08:00'
+translatedAt: '2026-12-18T22:32:55.629095+00:00'
 ---
 
 # 台湾の茶文化

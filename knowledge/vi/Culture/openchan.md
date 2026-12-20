@@ -1,16 +1,16 @@
 ---
-title: 'OPEN Tiểu Tướng: chú chó vũ trụ biến cửa hàng tiện lợi thành sân khấu nhân vật'
-description: 'OPEN Tiểu Tướng (OPEN小將) xuất hiện năm 2005, đi từ quà tặng tích điểm và bao bì bắp rang của 7-ELEVEN đến cửa hàng chủ đề, chạy bộ, đoàn khinh khí cầu, hợp tác công ích và cấp phép đa thương hiệu. Khi quan hệ giữa Tiểu Đào và Tuyết Linh Thỏ Ba Ba (雪鈴兔波波) thay đổi, người hâm mộ cũng tranh luận về phong cách vẽ, tỷ lệ hình thể và ký ức thương hiệu. Bài viết đối chiếu thiết lập chính thức, hoạt động công khai và báo chí có thể kiểm chứng, tách bạch sự kiện với quan sát của người hâm mộ.'
+title: 'OPEN Little General: Chú chó vũ trụ biến cửa hàng tiện lợi thành sân khấu nhân vật'
+description: 'Nhân vật chú chó vũ trụ OPEN Little General của chuỗi cửa hàng tiện lợi 7-ELEVEN, bắt đầu từ các áp phích quảng cáo, quà tặng tích điểm và bao bì bắp rang bơ vào năm 2005, đã từng bước mở rộng sang mô hình cửa hàng chủ đề, chạy bộ đường phố, diễu hành khinh khí cầu, trò chơi di động và phim điện ảnh OPEN! OPEN!. Trong giai đoạn từ 2010 đến 2019, chương trình OPEN! CARES đã đến thăm hơn 100 bệnh viện và quan tâm đến hơn 7.000 bệnh nhi. Từ sau năm 2023, đối tượng xuất hiện cùng nhân vật chính đã chuyển từ Xiao Tao sang thỏ tuyết Bobo, gây ra những tranh cãi trong cộng đồng người hâm mộ về mối quan hệ giữa các nhân vật và phong cách vẽ; sự mở rộng đa phương tiện suốt hai mươi năm là bài kiểm tra thực sự về việc làm thế nào để đổi mới mà không làm mất đi bản sắc cốt lõi.'
 category: 'Culture'
 subcategory: '品牌與角色'
 tags:
   [
-    'OPEN Tiểu Tướng',
-    'OPEN Tướng',
-    'OPEN Tương',
+    'OPEN Little General',
+    'OPEN tướng',
+    'OPEN-chan',
     '7-ELEVEN',
     'IP thương hiệu',
-    'cửa hàng tiện lợi',
+    'Cửa hàng tiện lợi',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/openchan.md'
-sourceCommitSha: 'b2dd345088'
+sourceCommitSha: 'b9ce1cad5c'
 sourceContentHash: 'sha256:62f6fd495af53008'
 sourceBodyHash: 'sha256:c1b9c7e5ddcd77c5'
-translatedAt: '2026-12-10T04:56:38+08:00'
+translatedAt: '2026-12-18T18:28:12.035426+00:00'
 ---
 
 > **Tóm lược 30 giây:** OPEN Tiểu Tướng không chỉ là linh vật in trên sản phẩm. Đó là một hệ thống nhân vật mà 7-ELEVEN (統一超商) phát triển lâu dài từ năm 2005: một chú chó vũ trụ đến từ hành tinh OPEN, có thể dùng "phép thuật OPEN" để mở bất cứ thứ gì. Bên cạnh là em gái Please Mỹ Mỹ, đối thủ LOCK, Tiểu Đào (小桃) màu hồng thầm yêu OPEN, cùng mèo mã vạch, Tiểu Trúc Luân và Tiểu Nhục Tông. Từ đợt quà tặng đầu tiên, bao bì thực phẩm và hoạt động tích điểm, cả gia đình OPEN dần bước vào cửa hàng chủ đề, chạy bộ, đoàn khinh khí cầu, hợp tác công ích và cấp phép đa thương hiệu. Khi Tuyết Linh Thỏ Ba Ba tham gia thường xuyên vào các nội dung có mặt cả nhóm, người hâm mộ bắt đầu hỏi: nhân vật có thể đổi mới đến mức nào mà không đánh mất hình ảnh từng được ghi nhớ?

@@ -1,12 +1,12 @@
 ---
-title: 'Papeterie taïwanaise : De la concurrence des résidus de canne à sucre au recyclage, comment le papier écrit une histoire industrielle'
-description: "En 1917, des recherches débutent sur l'utilisation des résidus de canne à sucre pour fabriquer du papier ; en 1935, l'usine Zhongxing de Yilan entre en service. Des résidus de canne à sucre à la pâte de bois importée, jusqu'au papier pierre au carbonate de calcium, comment une île dépourvue d'autosuffisance en bois pour la pâte de papier a-t-elle continué à réécrire sa voie papetière ?"
+title: "L'industrie papetière à Taïwan : de la compétition pour les résidus de canne à sucre au recyclage, comment le papier a écrit l'histoire d'une industrie"
+description: "En 1917, des chercheurs ont commencé à explorer des méthodes de fabrication de papier à partir de résidus de canne à sucre ; en 1935, la société Taiwan Kogyo Kabushiki Kaisha a été fondée à Wujie, Yilan, utilisant les résidus de canne à sucre et le vétiver pour la pâte à papier, ce qui en faisait autrefois la plus grande usine de papier de Taïwan. Après la guerre, cinq papeteries de l'époque japonaise se sont regroupées pour former la Taiwan Paper Company ; en 1979, une nouvelle machine à papier a été mise en service, portant la production annuelle à 50 000 tonnes métriques. Dans les années 1970, Puli comptait plus de cinquante usines de papier artisanal exportant principalement vers le Japon et la Corée du Sud ; en 2014, le gouvernement du comté de Yilan a revitalisé l'ancien site industriel pour en faire le parc culturel et créatif de Zhongxing. En 2024, la production totale de papier à Taïwan s'élevait à environ 3,896 millions de tonnes métriques."
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'papeterie',
-    'papier pierre',
+    'fabrication de papier',
+    'papier de pierre',
     'histoire industrielle',
     'économie circulaire',
     'culture locale',
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-11T09:22:37+08:00'
+translatedAt: '2026-12-18T17:22:02.909035+00:00'
 ---
 
 > **En 30 secondes :** La papeterie taïwanaise ne commence pas par une forêt, mais par les résidus de canne à sucre laissés après l'extraction du jus. En 1917, les chercheurs cherchent des méthodes pour transformer ces résidus en papier. En 1935, l'ancêtre de l'usine Zhongxing à Yilan produit de la pâte à partir de résidus de canne et de _Miscanthus sinensis_, devenant une grande usine. Après la guerre, l'industrie papetière est nationalisée, bénéficie de l'aide américaine, fournit du papier journal, puis évolue sous la pression de la pâte de bois importée, du recyclage et du numérique. Le papier pierre récent, mélangeant poudre de carbonate de calcium et résines, crée un nouveau matériau intermédiaire entre le papier et le plastique. Il ne s'agit pas de le présenter comme un miracle écologique remplaçant tout, mais de montrer comment l'industrie papetière taïwanaise gère toujours les limites des matières premières, de l'eau, du recyclage et de la pollution. Lire une feuille de papier aujourd'hui, c'est en réalité lire la manière dont une île gère ses propres limites en ressources.

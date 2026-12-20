@@ -1,20 +1,20 @@
 ---
-title: 'TikTok'
-description: 'Pada tahun 2017, ByteDance mengakuisisi Musical.ly senilai US$1 miliar dan mengintegrasikannya menjadi TikTok, yang mengandalkan halaman "Untuk Anda" untuk mendorong konten berdasarkan perilaku pengguna. Eksekutif Yuan telah melarang penggunaan aplikasi ini pada perangkat sektor publik, namun selama pemilihan presiden tahun 2024, platform ini masih dipenuhi video yang menuduh Komisi Pemilihan Umum melakukan kecurangan. Antara tahun 2022 hingga 2023, "tantangan pingsan" (blackout challenge) secara global setidaknya menyebabkan kematian 15 anak; survei Taiwan Democracy Lab tahun 2025 menunjukkan bahwa pengguna aktif TikTok memiliki sentimen positif terhadap Tiongkok yang signifikan lebih tinggi dibandingkan non-pengguna. Bagaimana mencapai keseimbangan antara keamanan nasional dan kebebasan berbicara merupakan tantangan utama bagi Taiwan.'
+title: 'TikTok: Dari Musical.ly ke Dilema Keamanan Nasional dan Kebebasan Berbicara di Taiwan'
+description: 'Pada tahun 2017, ByteDance mengakuisisi Musical.ly seharga 1 miliar dolar AS dan mengintegrasikannya menjadi TikTok, yang mengandalkan halaman "Untukmu" untuk merekomendasikan konten berdasarkan perilaku pengguna. Pemerintah Pusat telah melarang penggunaan TikTok pada perangkat sektor publik. Selama pemilihan presiden 2024, video yang menuduh KPU melakukan kecurangan suara tetap beredar luas. Tahun 2022 hingga 2023, "tantangan pingsan" global setidaknya menewaskan 15 anak; survei Laboratorium Demokrasi Taiwan tahun 2025 menunjukkan bahwa pengguna aktif TikTok memiliki kecenderungan rasa suka terhadap China yang signifikan lebih tinggi dibanding non-pengguna. Bagaimana mencapai keseimbangan antara keamanan nasional dan kebebasan berbicara menjadi ujian utama bagi Taiwan.'
 date: 2026-04-12
 category: 'Society'
 tags:
   [
     'TikTok',
     'Douyin',
-    'Misinformasi',
+    'Informasi Palsu',
     'Perang Kognitif',
     'Algoritma',
     'Taiwan',
     'Risiko Keamanan Nasional',
     'Kesehatan Anak dan Remaja',
-    'Teori Keraguan terhadap AS',
-    'Merusak Kepercayaan terhadap Taiwan',
+    'Skeptisisme terhadap AS',
+    'Menghancurkan Kepercayaan terhadap Taiwan',
   ]
 subcategory: '媒體與言論'
 author: 'idlccp1984'
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '66d82982de'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-12-17T02:32:06.104283+00:00'
+translatedAt: '2026-12-19T09:35:13.823566+00:00'
 ---
 
 > **Ringkasan 30 detik:** TikTok bukan sekadar platform video pendek yang membuat orang terkenal, di Taiwan ia lebih merupakan sebuah "eksperimen kognitif terdesentralisasi". Melalui rekomendasi personalisasi ekstrem, ia membuat pengguna tanpa sadar menginternalisasi agenda politik orang lain sebagai pandangan dunia mereka sendiri. Survei 2025 menunjukkan, di kalangan remaja Taiwan usia 15 hingga 18 tahun, lebih dari 70 persen menghabiskan lebih dari 2 jam per hari di TikTok, dan rasa suka mereka terhadap Tiongkok naik diam-dami seiring jari yang menggeser, sementara pandangan negatif terhadap masyarakat Taiwan pun semakin dalam.

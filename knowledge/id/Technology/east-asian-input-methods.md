@@ -1,19 +1,19 @@
 ---
-title: 'Konflik Peradaban di Papan Ketik: Evolusi Input Teks Asia Timur Selama Seratus Tahun'
-description: 'Ketika semua papan ketik di dunia terlihat sama, bagaimana peradaban yang berbeda memasukkan aksara mereka ke dalam 26 huruf Latin? Dari Zhuyin Taiwan hingga Dubeolsik Korea, input teks adalah medan perang pemeliharaan budaya yang sunyi.'
+title: 'Konflik Peradaban di Atas Papan Ketik: Evolusi Seratus Tahun Metode Input Aksara Asia Timur'
+description: 'Papan ketik di seluruh dunia menggunakan tata letak QWERTY yang dirancang untuk mesin tik bahasa Inggris pada tahun 1870-an, namun karakter Han memiliki lebih dari 50.000 variasi. Taiwan menggunakan Zhuyin: alfabet Zhuyin yang ditetapkan dalam Konferensi Unifikasi Pengucapan tahun 1913 dan diumumkan secara resmi pada tahun 1918, sepenuhnya independen dari huruf Latin. Pada tahun 1976, Zhu Bang-fu menemukan metode input Cangjie yang berbasis dekonstruksi karakter, dan secara terbuka melepaskan patennya pada tahun 1982. Tiongkok mengeluarkan skema Pinyin pada tahun 1958, mempromosikan karakter sederhana sejak tahun 1956, dan memiliki metode Wubi milik Wang Yongmin pada tahun 1983. Korea menggunakan Hangul yang diciptakan oleh Raja Sejong pada tahun 1443, dengan sistem dua tahap yang membagi 24 huruf ke tangan kiri dan kanan.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Input Teks',
-    'Teknologi',
-    'Budaya',
+    'metode input',
+    'teknologi',
+    'budaya',
     'Zhuyin',
     'Cangjie',
-    'Papan Ketik',
-    'Digitalisasi',
+    'papan ketik',
+    'digitalisasi',
     'Asia Timur',
-    'Aksara',
+    'aksara',
   ]
 subcategory: '文字與工具'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:56:36.968298+00:00'
+translatedAt: '2026-12-18T15:34:27.114940+00:00'
 ---
 
 # Konflik Peradaban di Papan Ketik: Evolusi Input Teks Asia Timur Selama Seratus Tahun

@@ -1,17 +1,17 @@
 ---
-title: 'Examen de Capacidad Académica: Un examen de tres días que condensa tres años de preparatoria en una tabla de puntuaciones'
-description: 'Desde el examen unificado de 1954, el Examen de Capacidad Académica (JSEC) de 1994 hasta el Examen de Áreas Temáticas actual, comprender cómo el sistema de admisión universitaria de Taiwán se ajusta entre un estándar único y la selección diversificada de talentos, aclarando también las distintas vías del JSEC, el Examen de Áreas Temáticas y la repetición de exámenes.'
+title: 'Examen de Aptitud Académica: Un examen de solo tres días que resume tres años de secundaria en una tabla de puntuaciones'
+description: 'El Examen de Aptitud Académica se celebró por primera vez en 1994. Para el año académico 115, hubo 121,535 inscritos distribuidos en 35 zonas de examen, 93 subzonas y 3,536 centros de examen; las pruebas se llevarán a cabo del 17 al 19 de enero de 2026, cubriendo seis asignaturas en siete sesiones. El Examen de Admisión Conjunta para la Universidad comenzó en 1954, pero desde 2002 fue sustituido estructuralmente por el programa de admisión universitaria diversificada; a partir del año 107, la prueba de redacción en chino se convirtió en una sección independiente. Los resultados del examen se publicarán el 25 de febrero, mientras que el Examen de Asignaturas Específicas se realizará los días 11 y 12 de julio de 2026 con ocho asignaturas; tanto la recomendación por excelencia académica como la admisión mediante solicitud y la asignación por distribución utilizan los resultados del examen de aptitud como base fundamental.'
 date: 2026-08-15
 category: 'Society'
 subcategory: '教育'
 tags:
   [
-    'Examen de Capacidad Académica',
-    'Examen de Áreas Temáticas',
-    'Examen Unificado Universitario',
+    'Examen de Aptitud Académica',
+    'Examen de Asignaturas Específicas',
+    'Examen de Admisión Conjunta',
     'Admisión Universitaria',
     'Educación',
-    'Estudiantes de Preparatoria',
+    'Estudiantes de secundaria',
   ]
 author: 'Taiwan.md Contributors'
 featured: false
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Society/學測.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:62d8e0ab4e0fd9d1'
 sourceBodyHash: 'sha256:52e4b8f287c1b0bb'
-translatedAt: '2026-09-12T15:46:44+08:00'
+translatedAt: '2026-12-18T17:31:28.613533+00:00'
 ---
 
 En 1994, se realizó por primera vez el Examen de Capacidad Académica (JSEC). Para el año académico 115 (2025-2026), el número de inscritos fue de 121.535 personas, distribuidas en 35 zonas de examen, 93 subzonas y 3.536 salas de examen. [^1] Este examen, que dura solo tres días, influye simultáneamente en las recomendaciones por estrellas (繁星推薦), la admisión por solicitud (申請入學) y la asignación por puntaje (分發入學). [^2]

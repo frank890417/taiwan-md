@@ -1,6 +1,6 @@
 ---
-title: 'TAIHU: Temukan Sumber Sejarah Terlebih Dahulu, Baru Jawab Pertanyaan Humaniora Taiwan'
-description: 'Pada Desember 2026, tim lintas universitas NTU meluncurkan TAIHU, memungkinkan pengguna menanyakan sejarah dan budaya Taiwan dalam bahasa sehari-hari. Sistem ini menghubungkan 16 basis data humaniora berlisensi, melakukan pencarian dokumen asli terlebih dahulu, lalu menghasilkan jawaban dengan kutipan per paragraf agar setiap jawaban dapat merujuk kembali ke sumber sejarah.'
+title: 'Taihu: Cari Sumber Sejarah Terlebih Dahulu, Baru Jawab Pertanyaan Humaniora Taiwan'
+description: 'Pada 9 Desember 2026, tim lintas universitas dari Universitas Nasional Taiwan merilis sistem Taihu. Dipimpin oleh Ye Su-ling, proyek ini melibatkan peneliti dari Universitas Nasional Taiwan, Universitas Central, dan Universitas Normal Taiwan yang dikembangkan selama sekitar tiga tahun. Sistem ini menghubungkan enam belas basis data humaniora berlisensi untuk menggunakan Retrieval-Augmented Generation (RAG) guna menemukan dokumen asli terlebih dahulu, kemudian menyusun jawaban lengkap dengan sumber dan verifikasi kalimat demi kalimat, sehingga setiap jawaban dapat merujuk kembali ke sumber sejarah. Tim juga merencanakan kerja sama dengan Museum Sejarah Nasional Taiwan untuk mengintegrasikan teknologi generatif pengetahuan ke dalam National Cultural Memory Bank, dan dijadwalkan akan dioperasikan oleh Museum Peringatan 100 Tahun Universitas Nasional Taiwan pada tahun 2028.'
 date: 2026-12-10
 category: 'Technology'
 tags:
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '涉及未來功能、資料庫擴充與 2028 年營運時使用「規劃」「預計」；涉及回答正確性時區分來源標示、查核功能與人文判讀。'
   whos_pushing_back: '研究者可能質疑對話介面會掩蓋史料脈絡，AI 使用者可能把引用誤認成正確保證。文章以原始資料回看、逐句查核、授權邊界與語意歧義回應這兩種疑慮。'
 translatedFrom: 'Technology/TAIHU.md'
-sourceCommitSha: '287b9b28ff'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:75c84e95bb4ba2b1'
 sourceBodyHash: 'sha256:080d3b2b10ae6772'
-translatedAt: '2026-12-11T10:11:26+08:00'
+translatedAt: '2026-12-18T14:37:29.991820+00:00'
 ---
 
 > **Ringkasan 30 Detik:** TAIHU adalah sistem eksplorasi pengetahuan humaniora Taiwan yang dikembangkan oleh tim lintas universitas di Taiwan. Sistem ini menghubungkan sumber sejarah yang tersebar di berbagai lembaga arsip ke dalam antarmuka percakapan, memungkinkan pengguna mengajukan pertanyaan dalam bahasa alami, lalu menyusun jawaban menggunakan teknologi _Retrieval-Augmented Generation_ (RAG). Setiap paragraf jawaban mencantumkan sumbernya, sehingga pengguna dapat memverifikasi apakah kalimat tersebut didukung oleh dokumen asli. [^1] [^2]

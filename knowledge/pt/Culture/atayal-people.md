@@ -1,15 +1,15 @@
 ---
-title: 'Tayal: Após a proibição das tatuagens faciais, como a tecelagem trouxe o gaga de volta à aldeia'
-description: 'A tatuagem facial era a marca da maioridade do povo Tayal, mas foi proibida no início do século XX; a partir da jornada de raízes de Yuma Taru e das tecelãs da aldeia, vê-se como a cultura renasce no cotidiano à beira da perda.'
+title: 'Povos Atayal: Como a tecelagem trouxe o gaga de volta à tribo após a proibição das tatuagens faciais'
+description: "As tatuagens faciais ptasan foram outrora o símbolo da maturidade para o povo Atayal, mas foram proibidas no início do século XX. Em 2001, Yuma Daru fundou a Associação de Desenvolvimento de Artesanato Indígena do Condado de Miaoli na aldeia Xiangbi, em Tai'an, Miaoli. Em 2003, introduziu o programa de desenvolvimento de ocupação diversificada, permitindo que as mulheres da tribo voltassem a aprender técnicas de tingimento e tecelagem. A equipe dedicou quase vinte anos à pesquisa de campo, entrevistas com anciãos e reconstrução de técnicas através de objetos antigos em museus japoneses, publicando um catálogo em 2008 que reúne trajes tradicionais de oito subgrupos e 217 peças; em 2016, foi fundada a Escola Nacional Boyuma. Em 2020, o conselho de línguas indígenas colaborou com organizações de promoção de línguas nativas de 16 regiões de Taiwan para realizar acampamentos linguísticos."
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Tayal',
-    'tatuagem facial',
-    'tecelagem e tingimento',
+    'Atayal',
+    'Tatuagem facial',
+    'Tingimento e tecelagem',
     'gaga',
-    'revitalização cultural',
+    'Revitalização cultural',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Culture/泰雅族.md'
-sourceCommitSha: '0cc9a79ae'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:1c51bf71c790291d'
 sourceBodyHash: 'sha256:fe2d6808b4b9fb38'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-18T12:06:08.547898+00:00'
 ---
 
 Em 2001, Yuma Taru fundou a Associação de Desenvolvimento de Artesanato Indígena do Condado de Miaoli na aldeia de Siangbi, no município de Taian, em Miaoli. Em 2003, a associação aderiu ao Programa de Desenvolvimento de Emprego Diversificado, dando às mulheres da aldeia a oportunidade de reaprender a tingir e tecer. O ponto de partida desse caminho não foi uma bela peça de roupa, mas a descoberta, por uma pessoa Tayal, de que ela não conhecia os tecidos de seu próprio povo.[^1]

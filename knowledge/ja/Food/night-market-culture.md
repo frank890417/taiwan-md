@@ -1,24 +1,24 @@
 ---
-title: '台湾の夜市文化'
-description: '164軒に上る夜市、台南では平均3.8人に1軒。廟の広場から国際的な観光名所まで'
+title: '夜市文化'
+description: '台湾の庶民生活の縮図であり、2023年時点で全台湾の指定夜市は164か所、そのうち台南だけで49か所を占め、平均3.8万人に1か所の夜市があります。清朝時代の大稻埕（だいとうてい）の石油ランプ夜市から数えてすでに150年が経過し、1987年には高雄六合夜市が台湾初の政府計画による観光夜市となりました。一杯NT$50の牡蠣オムレツは、年間約2万トン、うち3分の1が夜市向けに供給される牡蠣養殖産業と結びついています。日本風たこ焼きが逢甲（フェンジア）で台湾風にアレンジされ、タピオカミルクティーは純粋な台湾発明です。夜市は単なる食事の場ではなく、台湾のソフトパワーを最もよく証明するものです。'
 date: 2026-03-21
 category: 'Food'
-tags: ['夜市', '小吃', '文化', '觀光', '庶民生活']
+tags: ['夜市', '軽食・屋台料理', '文化', '観光', '庶民の生活']
 subcategory: '飲食場景'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-21
 lastHumanReview: true
 image: '/article-images/food/shilin-night-market-crowd-2015.webp'
-imageAlt: '士林夜市の賑わい'
+imageAlt: '士林夜市の人混み'
 imageCredit: 'Richy / Wikimedia Commons'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:TWShiLinNightMarketRichy2.jpg'
 translatedFrom: 'Food/夜市文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:86820d44ddf9a31a'
 sourceBodyHash: 'sha256:d37208c6e0c05c9c'
-translatedAt: '2026-09-23T11:48:21+08:00'
+translatedAt: '2026-12-18T20:21:24.093316+00:00'
 ---
 
 # 台湾の夜市文化

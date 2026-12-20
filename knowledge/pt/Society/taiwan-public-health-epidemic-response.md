@@ -1,15 +1,15 @@
 ---
-title: 'Saúde Pública e Sistema de Prevenção de Epidemias de Taiwan'
-description: 'Em 2003, o fechamento do Hospital Heping matou 30 pessoas. Dezessete anos depois, na explosão global da COVID-19, Taiwan segurou 18 meses sem transmissão comunitária graças às lições daquele desastre. Como um trauma se tornou a memória imunológica de uma ilha.'
+title: 'Sistema de Saúde Pública e Prevenção de Epidemias de Taiwan'
+description: 'Em 24 de abril de 2003, o Hospital Heping foi fechado por 14 dias, resultando em 30 mortes; o total de fatalidades por SARS em Taiwan foi de 73. Após a epidemia, o governo integrou as unidades de prevenção em 2004 para formar o Centro de Controle de Doenças, que posteriormente foi elevado ao status de Centro de Controle de Doenças (CDC), coordenando a prevenção de doenças infecciosas em todo o país. Em 31 de dezembro de 2019, o CDC já realizava quarentena de passageiros em voos diretos de Wuhan; em 20 de janeiro de 2020, o CECC foi ativado, mantendo inicialmente quase zero infecções comunitárias; em maio de 2021, a variante Alpha conseguiu romper as barreiras de defesa. O Seguro Nacional de Saúde, implementado em 1995, cobre 23,4 milhões de pessoas e serviu como base para o sistema de registro nominal de máscaras e o rastreamento de histórico de viagens.'
 date: 2026-04-08
 category: 'Society'
 tags:
   [
-    'saúde pública',
+    'Saúde Pública',
     'SARS',
     'COVID-19',
-    'prevenção de epidemias',
-    'seguro nacional de saúde',
+    'Prevenção de Epidemias',
+    'Seguro Nacional de Saúde',
     'CDC',
   ]
 subcategory: 'Society'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-19T06:02:41.640162+00:00'
+translatedAt: '2026-12-18T18:09:48.107670+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 2003, a SARS causou 73 mortes em Taiwan; o fechamento do Hospital Heping tornou-se um trauma coletivo na história da saúde pública. Depois disso, Taiwan reconstruiu quase todo o seu sistema de prevenção de epidemias: o CDC foi elevado, o mecanismo do Centro de Comando Central de Epidemias (CECC) foi legalizado, os processos de controle de infecção foram totalmente reformulados. Em 2020, quando a COVID-19 se espalhou globalmente, Taiwan manteve transmissão comunitária próxima de zero nos primeiros 18 meses, sendo chamada pela comunidade internacional de "modelo de Taiwan". Em abril de 2026, Taiwan registrou o primeiro caso autóctone de "transmissão de ave para humano" de H7N7 — o sistema de prevenção foi testado novamente.

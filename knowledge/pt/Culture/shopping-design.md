@@ -1,18 +1,18 @@
 ---
-title: 'Shopping Design: a revista que ensina a comprar design e que, no fim, pede que você distinga a ela mesma'
-description: 'Fundada em 2006, com uma primeira edição dedicada ao branco, a Shopping Design transformou em vinte anos o design de termo de feira em verbo cotidiano de quem passeia por lojas e escolhe objetos. O que ela realmente ensinou a Taiwan é que o discernimento pode ser treinado como habilidade, e ela o ampliou em lista anual dos cem melhores, revista trimestral e festival, e também até a licença da empresa-mãe, que registra ao mesmo tempo edição de revistas e serviços de publicidade. Assim, a revista que ensina você a distinguir acaba pedindo que você distinga a ela mesma.'
+title: 'Shopping Design: Uma revista que te ensina a arte de comprar design, mas que no fim exige que você saiba distinguir a si mesmo'
+description: 'Lançada em dezembro de 2006, a revista Shopping Design começou com uma edição especial sobre a cor branca, transformando o conceito de design de um termo técnico de exposições em uma habilidade cotidiana de visitar lojas, selecionar objetos e compreender cidades. Ao longo de vinte anos, passou de mensal para trimestral e expandiu seu ecossistema com o Taiwan Design BEST100, encontros de design, a Style Economy Academy e o festival DesignBIZ Fest. Sua empresa controladora, a Jusi Media, atua tanto na publicação de revistas quanto em serviços publicitários. Com a chegada da 156ª edição impressa em abril de 2026, esta revista que ensina os leitores a discernir acaba devolvendo ao leitor o desafio de discernir a si mesmo.'
 date: 2026-07-13
 category: 'Culture'
 tags:
   [
     'design',
     'Shopping Design',
-    'revista de compras de design',
+    'revista de curadoria de design',
     'Huang Wei-jung',
     'Li Hui-chen',
-    'mídia de estilo de vida',
-    'Grupo Business Next Media',
-    'alfabetização midiática',
+    'mídia de lifestyle',
+    'Jusi Media Group',
+    'letramento midiático',
   ]
 subcategory: '設計與媒體'
 author: 'Taiwan.md'
@@ -31,15 +31,14 @@ rationale:
   whats_excluded: '廖立文暗線進腳註不展開；Podcast 具名集數壓成一句「觸角延伸到聲音」；DesignBIZ 講者名單壓成「一整排品牌高層」、職稱進腳註；母公司董事名單只留「雜誌出版＋廣告服務同一張執照」這個服務論點的證據；設計小聚場次、風格經濟學院併進「機制放大」一句。before 版把這些攤成八個可 shuffle 的獨立面向段，投影後壓成論證的一步。'
   where_it_hedges: '季刊化寫「2019 年底改版＋第 134 期 2020 年 3 月首刊」雙時點；金鼎寫「第 40 屆（2016）雜誌類個人獎主編獎」不寫「最佳」；黃威融「打開五感、懂得品鑑」出自 is_ads 威士忌業配文、改用他本人 verified 素材，業配文放陰影段當案例並誠實標業配；「軟雜誌誕生的前鋒部隊」只引 6 字、La Vie/PPAPER 2004 用敘述句；詹宏志名言標「李惠貞轉引」；小日子寫「其後未見新刊」；SD 寫「少數走到現在的案例之一」；BEST100 類別數 9/10/11 逐年變、非官方獎；現任總編查無用「主編奕昕、副主編雅筠」。'
   whos_pushing_back: '對生活風格媒體最合理的質疑：它是否把消費包裝成理想生活。本文不虛構外部負評（查無可承擔 claim 的公共爭議），只做結構提問＋業界自省（副總編包叔平談廣編倫理）＋產業結構（La Vie 同樣自辦獎、與巨思同源詹宏志），不升級為已發生爭議，也不把布迪厄理論寫成有人用它批評 SD。'
-relatedDiary:
-  - 2026-07-13-214351-manual
+relatedDiary: ['2026-07-13-214351-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/Shopping Design.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:ad45b627d00f528f'
 sourceBodyHash: 'sha256:da4269ea46f7ec77'
-translatedAt: '2026-10-26T01:08:13+08:00'
+translatedAt: '2026-12-18T17:25:18.350908+00:00'
 ---
 
 > **Resumo em 30 segundos:** a Shopping Design (設計採買誌) foi fundada em 2006 e, em vinte anos, fez algo simples: tirou o "design" do jargão profissional das feiras e o transformou no modo cotidiano de as pessoas passearem por lojas, escolherem objetos e lerem uma cidade. O que ela realmente ensinou a Taiwan, porém, é que o "discernimento" pode ser treinado como habilidade: perceber a diferença entre este branco e aquele, e saber dizer por quê. Ela foi ampliando esse gesto de "distinguir por você", de uma revista para uma lista anual dos cem melhores, para uma revista trimestral com tema, para um festival de design; e também o ampliou até a licença da empresa-mãe, que registra de um lado a edição de revistas e de outro os serviços de publicidade. Assim, a revista que ensina você a distinguir acaba tendo como objeto de discernimento a ela mesma.

@@ -1,8 +1,8 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-17T22:06:35Z",
-  "total": 1455,
-  "flagged": 906,
+  "timestamp": "2026-12-19T22:04:44Z",
+  "total": 1459,
+  "flagged": 904,
   "files": [
     {
       "file": "music/台灣KTV文化.md",
@@ -450,11 +450,6 @@
       "reasons": "空洞詞7個; 未人工審核; 分號11個; 英式短句開場8處"
     },
     {
-      "file": "technology/AI人工智慧產業.md",
-      "score": 4,
-      "reasons": "年份3個; 塑膠句1個; 英式短句開場4處; 首先其次三件套"
-    },
-    {
       "file": "technology/均一教育平台.md",
       "score": 5,
       "reasons": "空洞詞10個; 未人工審核; 塑膠句1個; 英式短句開場3處"
@@ -547,7 +542,7 @@
     {
       "file": "technology/AI發展.md",
       "score": 4,
-      "reasons": "未人工審核; 分號5個; 稀薄段落×5"
+      "reasons": "未人工審核; 分號5個; 稀薄段落×4"
     },
     {
       "file": "technology/東亞文字輸入法.md",
@@ -575,11 +570,6 @@
       "reasons": "未人工審核; 塑膠句3個; 分號12個"
     },
     {
-      "file": "technology/NVIDIA在台灣.md",
-      "score": 4,
-      "reasons": "未人工審核; 破折號6個; 分號12個"
-    },
-    {
       "file": "technology/TAIDE.md",
       "score": 4,
       "reasons": "空洞詞5個; 未人工審核; 塑膠句1個; 英式短句開場5處"
@@ -588,11 +578,6 @@
       "file": "technology/PTT批踢踢.md",
       "score": 4,
       "reasons": "破折號13個; 稀薄段落×3"
-    },
-    {
-      "file": "technology/半導體產業.md",
-      "score": 4,
-      "reasons": "破折號7個; 分號9個; 稀薄段落×1"
     },
     {
       "file": "technology/國家文化記憶庫.md",
@@ -1113,6 +1098,11 @@
       "file": "society/賽鴿.md",
       "score": 5,
       "reasons": "未人工審核; 塑膠句4個; 英式短句開場8處"
+    },
+    {
+      "file": "society/台灣為什麼能說8964與小熊維尼.md",
+      "score": 9,
+      "reasons": "空洞詞9個; 未人工審核; 塑膠句9個; 英式短句開場6處"
     },
     {
       "file": "society/社區大學黃武雄.md",
@@ -1691,8 +1681,8 @@
     },
     {
       "file": "nature/諸羅樹蛙.md",
-      "score": 6,
-      "reasons": "空洞詞5個; 未人工審核; 英式短句開場4處; 教科書開場; 稀薄段落×1"
+      "score": 5,
+      "reasons": "未人工審核; 英式短句開場4處; 教科書開場; 稀薄段落×1"
     },
     {
       "file": "nature/生態多樣性.md",
@@ -1828,11 +1818,6 @@
       "file": "people/松木幹一郎.md",
       "score": 4,
       "reasons": "空洞詞6個; 未人工審核; 塑膠句1個; 英式短句開場4處"
-    },
-    {
-      "file": "people/張俊宏.md",
-      "score": 4,
-      "reasons": "空洞詞5個; 未人工審核; 塑膠句3個"
     },
     {
       "file": "people/吳寶春.md",
@@ -2668,6 +2653,11 @@
       "file": "people/Ray.md",
       "score": 6,
       "reasons": "年份2個; 未人工審核; 後段清單堆砌50%; 稀薄段落×1"
+    },
+    {
+      "file": "people/林洋港.md",
+      "score": 5,
+      "reasons": "未人工審核; 塑膠句2個; 分號4個; 英式短句開場3處; 稀薄段落×1"
     },
     {
       "file": "people/諸葛四郎.md",
@@ -3512,7 +3502,7 @@
     {
       "file": "history/鹿窟事件.md",
       "score": 4,
-      "reasons": "空洞詞7個; 未人工審核; 英式短句開場9處"
+      "reasons": "空洞詞6個; 未人工審核; 英式短句開場9處"
     },
     {
       "file": "history/台灣轉型正義.md",
@@ -3876,8 +3866,8 @@
     },
     {
       "file": "geography/台灣國家風景區系統.md",
-      "score": 5,
-      "reasons": "未人工審核; 連續bullet9行; 塑膠句1個; 無腳註"
+      "score": 7,
+      "reasons": "未人工審核; 連續bullet9行; 塑膠句1個; 後段清單堆砌34%; 無腳註"
     },
     {
       "file": "geography/中和新蘆線.md",
@@ -4106,8 +4096,8 @@
     },
     {
       "file": "culture/傳統節慶與慶典.md",
-      "score": 10,
-      "reasons": "空洞詞5個; 未人工審核; 連續bullet4行; 塑膠句1個; 教科書開場; 後段清單堆砌41%; 稀薄段落×1; 無腳註"
+      "score": 9,
+      "reasons": "空洞詞6個; 未人工審核; 連續bullet4行; 塑膠句1個; 教科書開場; 後段清單堆砌40%; 稀薄段落×1"
     },
     {
       "file": "culture/台灣獨立書店.md",
@@ -4141,8 +4131,8 @@
     },
     {
       "file": "culture/台灣花磚.md",
-      "score": 6,
-      "reasons": "未人工審核; 塑膠句1個; 分號7個; 英式短句開場6處; 稀薄段落×1"
+      "score": 5,
+      "reasons": "未人工審核; 塑膠句1個; 分號6個; 英式短句開場7處"
     },
     {
       "file": "culture/台灣原住民族16族文化地圖.md",

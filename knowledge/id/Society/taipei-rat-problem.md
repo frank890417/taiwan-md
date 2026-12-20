@@ -1,16 +1,16 @@
 ---
-title: "Masalah Tikus di Taipei: Dari Perintah Wabah Tikus Kantor Gubernur 1896 hingga Virus Hantan di Distrik Da'an 2026"
-description: "Pada Januari 2026, seorang pria berusia tujuh puluh tahun di Distrik Da'an meninggal akibat virus Hantan, kasus kematian pertama dalam 25 tahun di Taiwan. Namun, titik balik sebenarnya adalah kebijakan 'Larangan Penggunaan Limbah Rumah Tangga untuk Ternak Babi' yang dimulai pada bulan yang sama — ketika babi tidak lagi memakan limbah, tikus mulai 'memakan' Taipei."
+title: "Masalah Tikus di Taipei: Dari Dekrit Pes Tahun 1896 oleh Kantor Gubernur Jenderal, hingga Virus Hantavirus di Distrik Da'an pada 2026"
+description: "Pada 31 Januari 2026, CDC mengumumkan bahwa seorang pria berusia 70-an tahun di Distrik Da'an meninggal dunia akibat virus Hantavirus, yang merupakan kasus pertama di Taiwan sejak tahun 2001; dua ekor tikus got yang ditangkap di sekitar tempat tinggal keluarga tersebut dinyatakan positif antibodi. Mulai tanggal 1 bulan yang sama, karena wabah pertama African Swine Fever di Taichung pada Oktober 2025, pemeliharaan babi menggunakan sisa makanan rumah tangga telah dilarang sepenuhnya; tim kebersihan Taipei setiap hari mengumpulkan sekitar 126 metrik ton sisa makanan rumah tangga, yang kini seluruhnya dialihkan untuk pengomposan atau insinerasi. Sementara itu, Kementerian Pertanian secara bertahap mulai membatalkan pelaksanaan Pekan Pemberantasan Tikus di Lahan Pertanian Nasional yang telah berlangsung selama 40 tahun sejak 2015 akibat keracunan burung Elang Hitam."
 date: 2026-05-05
 category: 'Society'
 tags:
   [
     'Isu Perkotaan',
     'Kesehatan Masyarakat',
-    'Pengelolaan Lingkungan',
+    'Tata Kelola Lingkungan',
     'Taipei',
     'Hewan',
-    'Limbah Rumah Tangga',
+    'Sisa Makanan',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T09:03:24.627965+00:00'
+translatedAt: '2026-12-18T14:43:00.460036+00:00'
 ---
 
 # Masalah Tikus di Taipei: Dari Perintah Wabah Tikus Kantor Gubernur 1896 hingga Virus Hantan di Distrik Da'an 2026

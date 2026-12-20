@@ -1,29 +1,29 @@
 ---
-title: "IG: From Photographers' Filters to Taiwan's 'Fragile' Anxiety"
-description: "A filter from a beach in Mexico in 2010 has become the daily ritual for 11.3 million people in Taiwan fifteen years later. IG has evolved from a visual safe haven into an algorithmic battlefield in Taiwan, and the rise of 'fragile' Threads has forced the tension between refined aesthetics and real controversy to the surface for the first time."
+title: 'IG: From Photographer''s Filters to the "Threads" Anxiety of Taiwanese People'
+description: 'After walking on a beach in Mexico with his girlfriend in 2010, Kevin Systrom wrote the first filter, X-Pro II. Instagram later took root in Taiwan''s hipster community through its 1:1 square composition and vintage filters, accumulating approximately 11.3 million users in Taiwan by 2025. DataReportal statistics show that in 2025, advertising reach in Taiwan reached 48.8% of the total population, with 56.2% of adults aged 18 and over being active users; meanwhile, a TWNIC survey shows self-reported usage at 21.07%, a decline from the previous year. As Meta shifts its core metrics toward dwell time and doubles down on Reels, Threads has surged to become Taiwan''s third-largest social media platform with 4.57% market share, creating a dual ecosystem where "IG is for aesthetics, while Threads is for noise."'
 date: 2026-05-01
+category: 'Technology'
 tags:
   [
     'Instagram',
     'Threads',
     'Social Media',
     'Digital Culture',
-    'Taiwan Current Affairs',
+    'Taiwan Situation',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
-category: 'Technology'
-readingTime: 8
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/IG.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: '2026-05-02T13:44:29+08:00'
-featured: false
+translatedAt: '2026-12-18T15:14:45.835971+00:00'
 ---
 
 > **30-Second Overview:**

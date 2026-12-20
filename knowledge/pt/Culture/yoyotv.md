@@ -1,17 +1,17 @@
 ---
-title: 'EBC YOYO TV: O primeiro canal infantil de Taiwan, uma caracolejando com as crianças por 28 anos'
-description: 'Em 1º de janeiro de 1998, o EBC Cartoon Channel foi lançado; a EBC autodenomina-se o primeiro canal infantil de Taiwan, mudando o nome para EBC YOYO TV dois anos depois. Os apresentadores da família YOYO trazem música e dança para as crianças, com o "Irmão Banana" apresentando desde 2000 e tendo vencido duas vezes o prêmio Golden Bell de melhor apresentador de programas infantis; o programa Super Mobilization reuniu escolas de todo o país na TV, e o Meng Xue Yuan trouxe dramas de ídolos mágicos para crianças em idade pré-escolar.'
+title: 'ETTV Kids: O primeiro canal infantil de Taiwan, um caracol que acompanhou o crescimento das crianças por vinte e oito anos'
+description: "O ETTV Cartoon Channel estreou no Ano Novo de 1998, com a ETTV autodenominando-se o primeiro canal infantil de Taiwan. Em 2000, foi renomeado para ETTV Kids e, em 2005, fixou-se no canal 25. O canal é famoso pelo seu logotipo em formato de caracol e pela 'Família das Frutas'. O apresentador Lin Lun-yuan (Banana Brother) apresenta o canal desde 2000, tendo vencido o prêmio de Melhor Apresentador de Programas Infantis do Golden Bell Awards em 2010 e 2026. O programa 'YOYO Dian Dian Ming' lançou 13 álbuns, o 'Super Mobilization' teve inscrições de mais de 500 escolas primárias e 'The Moca School' foi exibido por seis temporadas. Em 2025, um vídeo com uma música de dança do TikTok foi removido após protestos de pais."
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
-    'EBC YOYO TV',
+    'ETTV Kids',
     'YOYO TV',
-    'EBC Television',
+    'ETTV',
     'Família YOYO',
-    'Irmão Banana',
-    'Meng Xue Yuan',
-    'Canal Infantil',
+    'Banana Brother',
+    'The Moca School',
+    'Canal infantil',
     'Super Mobilization',
   ]
 subcategory: '出版與媒體'
@@ -23,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T05:00:26+08:00'
+translatedAt: '2026-12-18T14:46:01.649745+00:00'
 ---
 
 # EBC YOYO TV: O primeiro canal infantil de Taiwan, uma caracolejando com as crianças por 28 anos

@@ -1,6 +1,6 @@
 ---
 title: 'Dcard'
-description: "Un étudiant de Tainan, installé dans un dortoir de l'Université nationale de Taïwan, crée un site pour se faire plus facilement des amis. Ce site devient la plateforme sociale la plus influente pour les jeunes Taïwanais — tout en continuant de grandir face à la question récurrente : « Dcard est-il en train de décliner ? »"
+description: "En 2011, Lin Yu-chin, alors étudiant en deuxième année au département d'informatique de l'Université nationale de Taiwan, a créé Dcard dans sa chambre d'étudiant. La plateforme a attiré les étudiants universitaires grâce à une vérification par adresse e-mail académique et un mécanisme de tirage au sort à minuit. Après la création de l'entreprise en 2015, elle a été sélectionnée dans la liste Forbes « 30 Under 30 » Asie en 2020. En 2021, l'inscription a été ouverte aux non-étudiants. En 2024, le nombre de membres a dépassé les dix millions avec plus de 22 millions de visiteurs uniques mensuels, devenant ainsi le réseau social local le plus important de Taïwan en termes de trafic. En 2025, l'entreprise a mis fin à ses services au Japon et en Malaisie et a entamé sa transformation en une entreprise d'agents IA, selon Lin Yu-chin, tout en faisant face à des interrogations concernant la baisse de son trafic."
 date: 2026-04-05
 category: 'Culture'
 tags:
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a0a6e4b6f985e523'
 sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-11-05T07:03:33.820447+00:00'
+translatedAt: '2026-12-18T14:58:07.138178+00:00'
 ---
 
 # Dcard

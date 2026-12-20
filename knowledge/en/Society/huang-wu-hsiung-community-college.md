@@ -1,12 +1,12 @@
 ---
-title: 'Huang Wu-shiong and Taiwan’s Community Colleges: Bringing Democracy Beyond the Ballot into the Classroom'
-description: 'In 1994, Huang Wu-shiong proposed the concept of community colleges; the first school in Wenshan began classes in 1998. This article traces how this educational movement evolved from adult learning into local public participation and institutionalization.'
+title: "Huang Wu-hsiung and Taiwan's Community Colleges: Bringing Democracy Beyond the Ballot Box into the Classroom"
+description: "In 1994, Huang Wu-hsiung, a professor in the Department of Mathematics at National Taiwan University, proposed the concept of democratizing community colleges, arguing that democratization cannot rely solely on votes but also requires the capacity for public discussion. In 1998, the first community college was established in Wenshan District, Taipei City; in 1999, Yonghe Community College was founded at Fuhe Junior High School, with Huang Wu-hsiung serving as its founding director. By offering three types of courses—academic, club-based, and life skills—community colleges bring learning into local communities. The passing of the third reading of the 'Community College Development Act' in 2018 established a legal basis and moved the movement into a new stage of institutionalization."
 date: 2026-08-20
 category: 'Society'
 tags:
   [
-    'Huang Wu-shiong',
-    'Community Colleges',
+    'Huang Wu-hsiung',
+    'Community College',
     'Civil Society',
     'Adult Education',
     'Local Studies',
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T13:15:12.723133+00:00'
+translatedAt: '2026-12-18T12:17:04.488690+00:00'
 ---
 
 # Huang Wu-hsiung and Taiwan's Community Colleges: Bringing Democracy Beyond the Ballot Box into the Classroom

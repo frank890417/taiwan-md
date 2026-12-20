@@ -1,19 +1,19 @@
 ---
-title: "Taiwan's E-Commerce and Digital Payments: Three Trade Wars on One Island"
-description: "From Jan Hung-tze's bet on 24-hour delivery, to Shopee burning through NT$3 billion in subsidies, to Coupang's Rocket Delivery landing — twenty years of Taiwanese e-commerce is a history of 'domestic innovation disrupted by foreign capital, then disrupted again by the next wave of foreign capital.'"
+title: 'Taiwan E-commerce and Digital Payments: Three Commercial Battles on an Island'
+description: 'In 2007, James Hsu''s PChome bet on "24-hour delivery across Taiwan," leading its stock price to a historical high of NT$537 in 2015. In October of the same year, Shopee entered the market, with external estimates suggesting subsidies exceeded NT$3 billion. In 2022, South Korea''s Coupang also arrived with rocket delivery, scheduled to launch its fourth logistics center in Taoyuan by March 2026. momo, which started from TV shopping, transitioned to e-commerce in 2005, investing over NT$14 billion in logistics, reaching a revenue of NT$112.56 billion in 2024; in October 2024, Uni-President Group acquired a 30% stake in PChome. The number of digital payment users in Taiwan grew from 10 million in 2020 to 34 million in 2025.'
 date: 2026-04-06
 category: 'Technology'
 tags:
   [
-    'e-commerce',
-    'digital payments',
+    'E-commerce',
+    'Digital Payments',
     'Shopee',
     'momo',
     'PChome',
     'Coupang',
     'LINE Pay',
-    'Jkopay',
-    'digital transformation',
+    'JKOPAY',
+    'Digital Transformation',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-11-17T19:25:15.602310+00:00'
+translatedAt: '2026-12-18T16:50:01.277042+00:00'
 ---
 
 # Taiwan's E-Commerce and Digital Payments: Three Trade Wars on One Island

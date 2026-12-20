@@ -1,38 +1,20 @@
 ---
-title: 'Taiwan: Jalan Pelangi Menuju Kesetaraan — Dari Perjuangan Hukum hingga Cinta Sehari-hari'
-description: 'Perjalanan Taiwan menuju kesetaraan LGBTQ+: dari perjuangan hukum sejarah seperti putusan MK No. 748 dan legalisasi pernikahan sejenis, hingga tantangan terkini seperti hak adopsi bersama, hak reproduksi lintas negara, dan hak transgender. Menceritakan juga kisah cinta sehari-hari pasangan "WaiWai MengMeng" yang menginspirasi generasi pelangi baru.'
+title: "Jalan Pelangi Taiwan: Dari Perjuangan Jalanan hingga Cinta dan Kesetaraan di 'Planet Wai-Meng'"
+description: 'Pada tahun 1986, Chi Chia-wei mengajukan petisi ke Legislatif untuk menuntut legalisasi pernikahan sesama jenis; insiden Yeh Yung-chih pada tahun 2000 mendorong pengesahan Undang-Undang Pendidikan Kesetaraan Gender pada tahun 2004; Interpretasi No. 748 Mahkamah Agung menyatakan bahwa tidak adanya perlindungan pernikahan sesama jenis dalam hukum perdata adalah inkonstitusional, dan pada tahun 2019, Legislatif mengesahkan undang-undang khusus, menjadikan Taiwan negara pertama di Asia yang melegalkan pernikahan sesama jenis. Hingga akhir tahun 2024, total pasangan sesama jenis yang terdaftar menikah secara nasional berjumlah 32.126 orang, dengan sekitar 22.330 di antaranya adalah perempuan; pada tahun 2025, Eksekutif kembali meloloskan draf amandemen Undang-Undang Reproduksi Berbantuan untuk ditinjau oleh Legislatif.'
 date: 2026-04-30
 category: 'Society'
 tags:
   [
-    'Taiwan',
     'LGBTQ+',
-    'kesetaraan pernikahan',
-    'hak LGBTQ+',
-    'pernikahan sejenis',
-    'adopsi bersama',
-    'hak reproduksi',
-    'hak transgender',
-    'hak LGBTQ+ lintas negara',
-    'undang-undang reproduksi asistif',
-    'generasi pelangi',
-    'WaiWai MengMeng',
-    'kesetaraan pernikahan Asia',
-    'hak LGBTQ+ Asia',
-    'hak asasi manusia',
-    'hak sipil',
-    'reformasi hukum',
-    'inklusivitas LGBTQ+',
-    'pernikahan lintas negara',
-    'adopsi anak angkat',
-    'reproduksi asistif',
-    'hak transgender',
-    'inklusivitas tempat kerja',
-    'inklusivitas sekolah',
-    'DEI',
-    'gerakan sosial',
-    'reformasi hukum',
-    'hak asasi manusia Asia',
+    'Pernikahan Sesama Jenis',
+    'Taiwan',
+    'Chi Chia-wei',
+    'Yeh Yung-chih',
+    'Wai-Wai Meng-Meng',
+    'Kesetaraan Hak',
+    'Undang-Undang Reproduksi Berbantuan',
+    'Pernikahan Sesama Jenis Lintas Negara',
+    'Adopsi Bersama',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -43,10 +25,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/LGBTQ.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:2dceb8d4eac7775f'
 sourceBodyHash: 'sha256:693cd449aa89ed1d'
-translatedAt: '2026-07-26T19:07:45+08:00'
+translatedAt: '2026-12-18T15:01:41.324861+00:00'
 ---
 
 Perjalanan Taiwan menuju kesetaraan LGBTQ+: dari perjuangan hukum sejarah seperti Putusan Mahkamah Konstitusi Nomor 748 dan legalisasi pernikahan sejenis, hingga tantangan terkini seperti hak adopsi bersama, hak reproduksi lintas negara, dan hak transgender. Menceritakan juga kisah cinta sehari-hari pasangan "WaiWai MengMeng" yang menginspirasi generasi pelangi baru.

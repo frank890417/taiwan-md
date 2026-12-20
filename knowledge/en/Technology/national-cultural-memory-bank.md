@@ -1,16 +1,16 @@
 ---
 title: 'National Cultural Memory Bank: Memory Curation and Cultural Co-creation in the Digital Age'
-description: "The National Cultural Memory Bank is more than a digital archive platform; it is a social engineering project wrestling with time, revitalizing Taiwan's vernacular memories in the digital era through open licensing and co-creation."
+description: 'Launched by the Ministry of Culture in 2017, the National Cultural Memory Bank leverages the collective strength of local governments, civil organizations, central government inter-agency bodies, and 12 museums under the Ministry of Education. It preserves grassroots memories through a mechanism of "surveying, collecting, storing, retrieving, and utilizing." The project is currently undergoing a 2.0 transformation aimed at "platform friendliness, thematic content, and internationalizing readers," while incorporating NLP (Natural Language Processing) to improve search capabilities. Online curation platforms such as "Time Travel Agency" and "Spacetime Island Dining Table" transform memories into experiential materials, though balancing copyright with Creative Commons open licensing remains an ongoing challenge.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
     'National Cultural Memory Bank',
-    'digital archives',
-    'cultural co-creation',
-    'Taiwan memory',
-    'copyright',
-    'vernacular culture',
+    'Digital Archiving',
+    'Cultural Co-creation',
+    'Taiwanese Memory',
+    'Copyright',
+    'Grassroots Culture',
   ]
 subcategory: '數位與網路'
 author: 'idlccp1984'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/國家文化記憶庫.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:6f90dbf2e1df699d'
 sourceBodyHash: 'sha256:f903cddb5dedf5bd'
-translatedAt: '2026-11-05T01:48:21+08:00'
+translatedAt: '2026-12-18T17:18:49.410161+00:00'
 ---
 
 > ⚡ Thirty-Second Overview

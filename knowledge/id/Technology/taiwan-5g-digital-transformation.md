@@ -1,15 +1,15 @@
 ---
-title: 'Pembangunan Jaringan 5G dan Transformasi Digital di Taiwan'
-description: 'Perjalanan strategis negara dalam transformasi digital, dari kepemimpinan 4G menuju tata letak 5G dan pengembangan aplikasi cerdas'
+title: 'Pembangunan Jaringan 5G dan Transformasi Digital Taiwan'
+description: 'Dengan nilai investasi pembangunan 5G melebihi NT$100 miliar, Taiwan memulai operasionalnya melalui Chunghwa Telecom pada 30 Juni 2020, diikuti oleh kelima operator lainnya yang seluruhnya mulai beroperasi pada bulan Oktober; total biaya lelang untuk spektrum 3.5GHz dan 28GHz mencapai NT$142,191 miliar. Pada kuartal pertama tahun 2022, jumlah menara pemancar telah mencapai 29.087 unit dengan cakupan populasi sinyal sebesar 94,36%. Pemerintah merancang strategi menyeluruh transformasi digital melalui skema DIGI+, yang dikoordinasikan oleh Kementerian Digital yang didirikan pada Agustus 2022. Namun, meskipun pembangunan menara berjalan cepat, adopsi pengguna cenderung lambat, di mana tingkat penetrasi baru melampaui 25% pada akhir tahun 2022, dan lima operator telekomunikasi telah melakukan konsolidasi menjadi tiga perusahaan pada akhir tahun 2023; kesenjangan antara kecepatan pembangunan infrastruktur dan adopsi aplikasi merupakan isu inti dalam kebijakan 5G Taiwan saat ini.'
 date: 2026-03-18
 category: 'Technology'
 tags:
   [
     '5G',
-    'transformasi digital',
-    'Kementerian Pengembangan Digital',
-    'kota pintar',
-    'industri telekomunikasi',
+    'Transformasi Digital',
+    'Kementerian Digital',
+    'Kota Cerdas',
+    'Industri Telekomunikasi',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣5G網路建設與數位轉型.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:8ae63a433505bef3'
 sourceBodyHash: 'sha256:07f01705cabacd50'
-translatedAt: '2026-10-02T07:53:56+08:00'
+translatedAt: '2026-12-18T19:08:19.386601+00:00'
 ---
 
 # Pembangunan Jaringan 5G dan Transformasi Digital di Taiwan

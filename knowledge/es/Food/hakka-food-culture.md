@@ -1,15 +1,15 @@
 ---
-title: 'Cultura gastronómica Hakka (客家)'
-description: 'La rica y diversa cultura culinaria de los Hakka, desde el aroma profundo del *Lei Cha* hasta la atmósfera boscosa de los *Zong* de flor de jengibre silvestre, muestra la sabiduría de vida de estos grupos que son diligentes y autosuficientes.'
+title: 'Cultura gastronómica hakka'
+description: 'La gastronomía hakka responde al trabajo agrícola con «salado, graso y aromático», desde el té machacado, los zongzi de flor de jengibre silvestre, el salteado hakka, hasta el fu cai y el mei gan cai, mostrando la sabiduría de conservación basada en el aprovechamiento local y el uso integral de los ingredientes. El origen del té machacado podría haber llegado con las inmigrantes «hepo» de Guangdong tras la guerra; la primera tienda especializada en té machacado de toda Taiwán no abrió hasta marzo de 1999 en la calle antigua de Beipu; los zongzi de flor de jengibre silvestre de Neiwan sustituyen el glutamato monosódico por polvo de rizomas secos y molidos, y recibieron cobertura mediática en 2009. Una misma mostaza, según el grado de secado y la cantidad de sal, puede convertirse en verdura salada, fu cai o mei gan cai.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
     'Comida',
     'Hakka',
-    'Lei Cha',
-    'Zong de flor de jengibre silvestre',
-    'Delicias tradicionales',
+    'Té machacado',
+    'Zongzi de flor de jengibre silvestre',
+    'Comida tradicional',
     'Cultura étnica',
   ]
 subcategory: '族群飲食'
@@ -18,7 +18,7 @@ featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: 'Experiencia del *Lei Cha* Hakka en el Pueblo Folclórico de Minong'
+imageAlt: 'Experiencia de té machacado hakka en el pueblo folklórico de Meinong'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -27,10 +27,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:01+08:00'
+translatedAt: '2026-12-18T13:07:30.602825+00:00'
 ---
 
 # Cultura gastronómica Hakka (客家)

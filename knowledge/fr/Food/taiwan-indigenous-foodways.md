@@ -1,19 +1,19 @@
 ---
-title: 'La culture alimentaire des peuples autochtones de Taïwan'
-description: "Des flammes d'Akame au cosmos végétal des Amis : comment la cuisine autochtone de Taïwan rallume le regard mondial après trois millénaires"
+title: 'Culture culinaire des peuples autochtones de Taiwan'
+description: "Trois mille ans de langage culinaire insulaire, les 16 peuples autochtones officiellement reconnus de Taiwan possèdent chacun leur univers alimentaire. En 2023, l'AKAME de Sandimen à Pingtung — « flamme » en paiwan — s'est classé 39e au classement des « 50 Best Restaurants in Asia ». Le chef paiwan Peng Tien-en traduit les mémoires tribales en assiettes, tandis que Yang Po-wei de Sinasera 24 intègre des légumes sauvages amis. Les Amis comptent plus de 200 espèces de plantes sauvages comestibles, le chant de prière pour une récolte abondante de millet des Bunun a été enregistré par l'UNESCO, la culture du millet a presque cessé dans les années 1970, le Conseil des peuples autochtones a investi plus de NT$400 millions à partir de 2014 pour soutenir les industries tribales. Le véritable compte à rebours, c'est la connaissance alimentaire que les aînés emportent avec eux."
 date: 2026-03-29
 category: 'Food'
 tags:
   [
-    'peuples autochtones',
-    'culture alimentaire',
-    'millet',
-    'légumes sauvages',
+    'Peuples autochtones',
+    'Culture culinaire',
+    'Millet',
+    'Légumes sauvages',
     'Paiwan',
-    'Ami',
-    'Atayal',
-    'cuisine tribale',
-    'renaissance culinaire',
+    'Amis',
+    'Tao',
+    'Cuisine tribale',
+    'Renaissance culinaire',
   ]
 subcategory: '族群飲食'
 author: 'Taiwan.md'
@@ -23,17 +23,17 @@ featured: false
 lastVerified: 2026-03-29
 lastHumanReview: false
 image: '/article-images/food/amis-music-festival-dancers-2016.webp'
-imageAlt: 'Danseurs autochtones lors du festival musical des Amis en 2016'
+imageAlt: 'Danseurs autochtones au festival de musique des Amis en 2016'
 imageCredit: 'HaeB / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Indigenous_group_dancers_at_Amis_Music_Festival_2016_IMF0936.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/台灣原住民飲食文化.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:14687c1f1c43e8dc'
 sourceBodyHash: 'sha256:8d0be243161b86bd'
-translatedAt: '2026-11-19T06:01:14.894419+00:00'
+translatedAt: '2026-12-18T17:47:39.385064+00:00'
 ---
 
 # La culture alimentaire des peuples autochtones de Taïwan

@@ -1,16 +1,16 @@
 ---
-title: "La plaga de ratas en Taipéi: Desde el decreto antirrábico del Gobierno General de 1896 hasta el virus Hanta en el distrito de Da'an en 2026"
-description: "En enero de 2026, un hombre septuagenario falleció en el distrito de Da'an por el virus Hanta, el primer caso mortal en 25 años en Taiwán. Sin embargo, el verdadero punto de inflexión fue la prohibición de alimentar cerdos con residuos de cocina doméstica entrante ese mismo mes: cuando los cerdos dejaron de comer residuos de cocina, las ratas comenzaron a comerse Taipéi."
+title: "Plaga de ratas en Taipéi: desde el decreto de peste bubónica del Gobierno General en 1896 hasta el virus Hanta en el distrito de Da'an en 2026"
+description: "El 31 de enero de 2026, el CDC anunció que un hombre de más de 70 años falleció en el distrito de Da'an debido al virus Hanta, siendo el primer caso en Taiwán desde 2001; dos ratas de alcantarilla capturadas cerca de la residencia de su familia dieron positivo en anticuerpos. A partir del 1 de ese mismo mes, debido al primer brote de peste porcina africana en Taichung en octubre de 2025, se prohibió por completo la cría de cerdos con residuos de cocina domésticos; los aproximadamente 126 toneladas métricas de residuos de cocina que el equipo de limpieza de Taipéi recoge diariamente se destinan ahora íntegramente al compostaje o la incineración. Por otro lado, debido a la intoxicación de milanos negros, el Ministerio de Agricultura comenzó a cancelar gradualmente desde 2015 la Semana Nacional de Control de Roedores en tierras agrícolas, una medida que se había implementado durante 40 años."
 date: 2026-05-05
 category: 'Society'
 tags:
   [
-    'Asuntos urbanos',
-    'Salud pública',
-    'Gobernanza ambiental',
+    'temas urbanos',
+    'salud pública',
+    'gestión ambiental',
     'Taipéi',
-    'Animales',
-    'Residuos de cocina',
+    'animales',
+    'residuos de cocina',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T09:01:10.585524+00:00'
+translatedAt: '2026-12-18T15:40:09.977083+00:00'
 ---
 
 # La plaga de ratas en Taipéi: Desde el decreto antirrábico del Gobierno General de 1896 hasta el virus Hanta en el distrito de Da'an en 2026

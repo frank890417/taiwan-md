@@ -1,6 +1,6 @@
 ---
-title: "Plateforme de participation citoyenne aux politiques publiques : une salle de sport pour la démocratie numérique commençant par « l'idée »"
-description: "Lancée en 2015, la plateforme JOIN s'inspire du site de pétitions de la Maison Blanche américaine. En instaurant un seuil de « 5 000 soutiens », elle permet aux patients atteints de cancer comme aux lycéens d'influencer directement les décisions gouvernementales, devenant ainsi le laboratoire phare de la démocratial numérique à Taïwan."
+title: 'Plateforme de participation citoyenne aux politiques publiques : une salle de sport pour la démocratie numérique commençant par « proposer des idées »'
+description: "En 2015, le Conseil du développement national a lancé la plateforme de participation citoyenne aux politiques publiques (plateforme JOIN), en s'inspirant du site américain « We the People » de la Maison Blanche, afin de redonner aux citoyens une partie du pouvoir de définir les enjeux. Pour qu'une proposition soit adoptée, elle doit recueillir 5 000 soutiens sous 60 jours ; la plateforme a déjà accumulé plus de 200 propositions adoptées. En 2017, la proposition de Wang Xuan-ru, une lycéenne, concernant l'interdiction progressive des ustensiles jetables a conduit l'Agence de protection de l'environnement à étendre les restrictions sur le plastique en 2018 ; depuis le 1er mars 2017, le Département d'audit du Contrôle a également rejoint le processus. En 2023, des propositions telles que l'essai de la semaine de trois jours de repos ont mis à l'épreuve la réactivité des politiques publiques."
 date: 2026-06-19
 category: 'Society'
 tags:
@@ -8,9 +8,9 @@ tags:
     'démocratie numérique',
     'gouvernement ouvert',
     'Audrey Tang',
-    'soumettre une idée',
+    'proposer des idées',
     'participation citoyenne',
-    'réunion collaborative',
+    'réunion de collaboration',
     'OGP',
   ]
 subcategory: '民主與政治'
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Society/公共政策網路參與平臺.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e50c6305fdf357b3'
 sourceBodyHash: 'sha256:4fcd819359e5e6f4'
-translatedAt: '2026-08-04T13:18:21+08:00'
+translatedAt: '2026-12-18T17:04:09.786180+00:00'
 ---
 
 > **Aperçu en 30 secondes :**

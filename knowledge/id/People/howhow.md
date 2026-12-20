@@ -1,16 +1,16 @@
 ---
-title: 'Howhow: Orang yang Menaruh Sponsorship di Terang Matahari, dan Kejujuran yang Semakin Mahal yang Ditegakkan Sendirian'
-description: 'Pada 2015, seorang YouTuber dengan penggemar kurang dari seratus ribu dibawa Samsung ke New York; dia mengira akan bertugas sebagai fotografer, menyimpan kontak itu sebagai "Orang yang Berjasa Luar Biasa". Chen Zi-hao kemudian dengan satu kalimat "Langsung Masuk ke Topik Sponsorship!" mengubah iklan yang paling ingin disembunyikan kreator menjadi ciri khasnya, menopang 1,54 juta langganan sendirian dengan menulis naskah, menyutradarai, berakting, dan menyunting. Namun dia benci kesepian, selalu menginginkan tim; dan film panjang yang dia pertahankan justru berada di jalur yang paling dihancurkan oleh video pendek.'
+title: 'Howhow: Orang yang Membuka Sponsor Secara Terbuka, dan Kejujuran yang Semakin Mahal yang Ditegakkannya Sendirian'
+description: "Pada tahun 2015, seorang YouTuber dengan penggemar kurang dari 100 ribu dibawa oleh Samsung ke New York. Dia mengira akan pergi sebagai fotografer, dan menyimpan kontak tersebut sebagai 'Orang yang Berjasa Besar'. Kemudian Chen Zihao menggunakan satu kalimat 'Langsung masuk ke topik sponsor!' mengubah iklan yang paling ingin disembunyikan kreator menjadi ciri khasnya, dan sendirian mengarang, menyutradarai, berperan, serta menyunting hingga mencapai 1,54 juta langganan; pada 2018 salurannya menembus satu juta. Namun dia benci kesepian, selalu menginginkan tim; dan film panjang hiburan yang dia tekuni, justru berada di jalur yang paling tertekan oleh video pendek."
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'YouTuber',
-    'Pembuatan Video',
+    'Kreasi Video',
     'Budaya Internet',
-    'Raja Sponsorship',
-    'Deng Fu-ru',
-    'July Half',
+    'Raja Sponsor',
+    'Deng Furu',
+    'Festival Zhongyuan',
     'Savannah College of Art and Design',
   ]
 subcategory: '數位與媒體'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-13T15:49:24+08:00'
+translatedAt: '2026-12-19T08:44:27.331434+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Chen Zi-hao (Howhow) melakukan hal paling kontrintuitif dalam sejarah YouTube Taiwan. Orang lain berusaha keras menyembunyikan sponsorship, dia justru memasang teks besar "Langsung Masuk ke Topik Sponsorship!", mengubah hal paling memalukan bagi kreator menjadi ciri khas. Dia menopang saluran HowFun dengan 1,54 juta langganan dan 7,6 miliar tayangan sendirian sebagai penulis naskah, sutradara, aktor, dan editor. Tapi di sini ada tiga lapisan kontradiksi yang mungkin tak terduga: "sponsorship jujur" yang dipuji itu, menurut akademisi, justru adalah mekanisme penipuan "iklan tak seperti iklan"; "tim satu orang" itu label orang lain, dia sendiri benci kesepian dan selalu menginginkan tim; dan film panjang berbiaya tinggi yang dia pertahankan, justru jatuh di jalur yang paling ditekan oleh video pendek. Tulisan ini bercerita bagaimana seorang kreator menjaga ritmenya sendiri, sementara komitmen itu semakin mahal.

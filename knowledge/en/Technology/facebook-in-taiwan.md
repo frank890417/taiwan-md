@@ -1,22 +1,30 @@
 ---
-title: "Facebook: From the 'Vegetable-Stealing' Craze to the Double-Edged Sword of Digital Democracy — The Blue Coordinate That Defined Two Decades of Social Life in Taiwan"
-description: "In 2009, Happy Farm ignited a vegetable-stealing frenzy across Taiwan; in 2014, it became the mobilization nerve of the Sunflower Student Movement. Facebook in Taiwan has lived two identities — 'infrastructure' and 'cognitive battlefield' — and the 2025 censorship controversy gave it yet another title: the departure point of the FB refugees."
+title: "Facebook: From the 'FarmVille' Craze to a Double-Edged Sword of Digital Democracy, Defining Taiwan's Social Landscape for Two Decades"
+description: "Founded in a Harvard dorm in 2004, Facebook entered Taiwan across all age groups in 2009 through the popularity of FarmVille. In 2014, it became a mobilization platform for real-time broadcasting and resource collection during the Sunflower Student Movement. Following the establishment of Meta's Taiwan office in 2015 and its relocation to Taipei Nanshan Plaza in 2019, incidents involving coordinated online campaigns, concerns over page manipulation, and algorithmic controversies have positioned it as both a public discussion square and a frontline for cognitive warfare. In 2025, content moderation disputes triggered an exodus of approximately 20,000 'Facebook refugees'; despite its reach remaining above 75% by year-end, its market share has steadily declined from 61% in 2022."
 date: 2026-05-01
-author: 'Taiwan.md Contributors'
-category: Technology
+category: 'Technology'
+tags:
+  [
+    'Facebook',
+    'Social Media',
+    'Digital Democracy',
+    'Sunflower Student Movement',
+    'Cognitive Warfare',
+    'Misinformation',
+  ]
 subcategory: '社群與數位文化'
-tags: ['Facebook', '社群媒體', '數位民主', '太陽花學運', '認知作戰', '假訊息']
-readingTime: 28
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-06-16T17:13:49Z'
-featured: false
+translatedAt: '2026-12-18T14:49:33.185059+00:00'
 ---
 
 > **30-Second Overview:**

@@ -1,6 +1,6 @@
 ---
-title: 'Meio século, como escrever Taiwan para o mundo: de *Sinfonia de Luz* à *Taiwan Panorama* online'
-description: 'Desde a fundação em 1976, mudança de nome e publicação multilíngue, até base de dados digital e site multilíngue, como a *Taiwan Panorama* usa imagens, reportagens e tradução para explicar Taiwan ao mundo e preservar o material para o próprio Taiwan olhar para trás.'
+title: "Meio século escrevendo sobre Taiwan para o mundo: de 'Guanghua Pictorial' à revista digital Taiwan Panorama"
+description: "Em 1976, o Ministério dos Negócios Estrangeiros fundou a 'Guanghua Pictorial', que em 1978 mudou o nome para 'Guanghua' e, em 2006, tornou-se oficialmente a revista 'Taiwan Panorama'. Com foco no formato impresso bilíngue (chinês e inglês), lançou em 1984 sua primeira série de livros, 'Contemporary Figures', e em dezembro de 2015 adicionou edições digitais bimestrais em indonésio, tailandês e vietnamita. A revista é distribuída para mais de cem países, tendo organizado suas trezentas edições e dezenas de milhões de palavras no banco de dados digital 'Treasures of Taiwan'. Em 2026, no seu 50º aniversário, o canal oficial celebra meio século de reportagens internacionais através de uma retrospectiva com fotos antigas e perspectivas de transformação digital."
 date: 2026-08-27
 category: 'Culture'
 tags:
@@ -11,7 +11,7 @@ tags:
     'revista',
     'publicação',
     'transformação digital',
-    'difusão cultural',
+    'comunicação cultural',
     'histórias de Taiwan',
   ]
 subcategory: '出版與媒體'
@@ -28,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-08T15:54:48+08:00'
+translatedAt: '2026-12-18T16:37:59.775514+00:00'
 ---
 
 # Meio século, como escrever Taiwan para o mundo: de _Sinfonia de Luz_ à _Taiwan Panorama_ online

@@ -1,9 +1,9 @@
 ---
-title: "Temples de la Cité de Hsinchu : Le centre urbain de Zhuqian, d'abord sous la protection des divinités, puis sous celle des autorités"
-description: "Le Temple de la Cité de Hsinchu, achevé en 1748, précède la construction du Bureau du Département de Danshui ; il préserve non seulement un monument historique, mais superpose également la mémoire urbaine des habitants de Hsinchu, liée aux autorités, aux rituels et à l'artisanat, au sein de la place du temple."
+title: "Temple de la Cité de Hsinchu : le centre urbain de Zhucan où les divinités ont précédé l'administration"
+description: "En 1747, Zeng Yueying, le préfet de Tamsui, a décidé de transférer le siège administratif à Zhucan et a proposé la construction d'un temple. Le Temple de la Cité fut achevé en 1748, soit avant le bureau du district de Tamsui terminé en 1756. Le rang du Dieu de la Cité de Hsinchu a évolué avec les changements administratifs, devenant vers 1889 l'unique temple de type « Ville » (Du) de Taïwan. Entre 1924 et 1926, Zheng Zhaoji a dirigé une rénovation majeure, laissant derrière lui les œuvres en bois de Wang Yishun et les sculptures sur pierre de Xin Ajiu. Classé monument historique en 1985, le rituel du festival Zhongyuan du temple de Zhucan a été inscrit au patrimoine folklorique en 2009. Le parcours de la procession impériale du 15e jour du 7e mois lunaire mesure environ 7 à 8 kilomètres."
 date: 2026-08-24
 category: 'Culture'
-tags: ['Hsinchu', 'Cité Dieu', 'temple', 'Zhuqian', 'patrimoine culturel']
+tags: ['Hsinchu', 'Dieu de la Cité', 'Temple', 'Zhucan', 'Patrimoine culturel']
 subcategory: '廟宇建築與地方民俗'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -16,10 +16,10 @@ imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2018_Hsinchu_City_God_Temple_i_6.jpg'
 curation: 'incubating'
 translatedFrom: 'Culture/新竹都城隍廟.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:810c670a0d955eec'
 sourceBodyHash: 'sha256:772e1869525f702d'
-translatedAt: '2026-09-09T16:46:11+08:00'
+translatedAt: '2026-12-18T12:02:12.092238+00:00'
 ---
 
 ## 30 secondes pour comprendre

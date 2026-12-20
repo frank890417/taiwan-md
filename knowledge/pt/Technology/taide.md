@@ -1,16 +1,16 @@
 ---
-title: 'TAIDE: 70 bilhões de parâmetros contra 175 bilhões, por que Taiwan ainda faz seu próprio modelo de linguagem'
-description: 'Em 14 de junho de 2023, o Conselho Nacional de Ciência e Tecnologia apresentou o primeiro modelo de linguagem de grande escala em chinês tradicional de Taiwan, o TAIDE, com apenas 70 bilhões de parâmetros, contra 175 bilhões do ChatGPT. Três anos depois, o TAIDE cresceu de um modelo 7B para se tornar o Shennong, robô de taiwanês, avaliador de redações e assistente de documentos oficiais. Treinado com dados locais legalmente licenciados em Taiwan, ele escreve o chinês que os taiwaneses usam, mas esbarrou em duas barreiras: poder computacional e dados. A aposta é se Taiwan poderá ter sua própria escolha.'
+title: 'TAIDE: 7 bilhões de parâmetros contra 175 bilhões, por que Taiwan ainda precisa criar seus próprios modelos de linguagem?'
+description: 'Em 14 de junho de 2023, o NSTC apresentou o TAIDE, o primeiro grande modelo de linguagem em chinês tradicional de Taiwan, baseado em um modelo de código aberto da Meta com apenas 7 bilhões de parâmetros; em abril de 2024, foram lançadas as versões comercial LX-7B e a acadêmica/de pesquisa LX-13B (sob licença). Treinado com textos locais devidamente licenciados, o modelo evoluiu para funções como busca agrícola, ensino de taiwanês, correção de redações e assistente de documentos oficiais, acumulando mais de 180 mil downloads, mas enfrentando as barreiras do poder computacional e da escassez de dados em chinês tradicional. A partir de 2025, o projeto passará para a gestão do National Center for High-performance Computing (NCHC), com uma estratégia que não busca mais o tamanho máximo, mas sim a construção de um corpus de IA soberana e implantação em dispositivos locais.'
 date: 2026-12-12
 category: 'Technology'
 tags:
   [
     'TAIDE',
-    'modelo de linguagem de grande escala',
-    'chinês tradicional',
-    'Conselho Nacional de Ciência e Tecnologia',
-    'IA soberana',
-    'IA generativa',
+    'Grande Modelo de Linguagem',
+    'Chinês Tradicional',
+    'NSTC',
+    'IA Soberana',
+    'IA Generativa',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ rationale:
   where_it_hedges: '經費有 2 億多元與 2 至 3 億元兩種說法，文中用 2 億多元。新模型預計 2026 年底前公布，截稿時尚未見公開釋出紀錄。人工智慧基本法三讀日期多數來源為 2025 年 12 月 23 日，個別來源作 12 月 24 日，文中用 12 月 23 日。'
   whos_pushing_back: '受訪的資深 AI 專家認為 2、3 億元太少，30 億元還差不多。iThome 指出 TAIDE 至今尚未看到實際應用案例。'
 translatedFrom: 'Technology/TAIDE.md'
-sourceCommitSha: '335e1f28d6'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:68ab6c709395c55e'
 sourceBodyHash: 'sha256:04e1789e671b6987'
-translatedAt: '2026-12-16T02:46:08+08:00'
+translatedAt: '2026-12-18T17:39:03.103549+00:00'
 ---
 
 # TAIDE: 70 bilhões de parâmetros contra 175 bilhões, por que Taiwan ainda faz seu próprio modelo de linguagem

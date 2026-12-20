@@ -1,11 +1,11 @@
 ---
-title: 'Âm thanh không có địa chỉ: Làm thế nào đài phát thanh Đài Loan trở thành không gian công cộng địa phương'
-description: 'Từ kỳ thử phát năm 1925, Đài phát thanh thời Nhật trị, tờ Tiếng nói Đài Loan sau chiến tranh, đến các đài phát thanh dân doanh và quảng phát ngầm thời thiết quân luật, theo dõi cách máy radio đồng thời truyền tải chỉ thị chính sách, bài hát, ngôn ngữ và những kinh nghiệm địa phương không dễ dàng bị im lặng.'
+title: 'Âm thanh không địa chỉ: Phát thanh Đài Loan đã chuyển mình từ loa phóng thanh quốc gia thành không gian công cộng địa phương như thế nào'
+description: 'Vào tháng 6 năm 1925, Phủ Tổng đốc Đài Loan đã thực hiện chương trình phát thanh thử nghiệm kéo dài mười ngày nhân kỷ niệm 30 năm bắt đầu cai trị; vào năm 1927, số hộ gia đình đăng ký giấy phép nghe đài chỉ có 128 hộ; năm 1928, Cục Phát thanh Đài Bắc được thành lập và Hiệp hội Phát thanh Đài Loan bắt đầu đi vào hoạt động vào năm 1931. Sau chiến tranh, vào tháng 6 năm 1946, Đài phát thanh Đài Loan đã xuất bản "Tiếng nói Đài Loan", đến cuối năm 1947, Đài phát thanh thứ hai hoàn toàn sử dụng tiếng Phúc Kiến. Đến năm 1952, số máy thu thanh đăng ký đạt khoảng 50.000 chiếc, và đến năm 1962 đã vượt quá 1 triệu chiếc; trong thời kỳ thiết quân luật vẫn có hơn 20 đài phát thanh tư nhân, và vào năm 1993, đài phát thanh ngầm "Tiếng nói Đài Loan" đã khởi xướng hình thức khán giả gọi điện trực tiếp (Call-in).'
 date: 2026-08-20
 category: 'History'
 tags:
   [
-    'Lịch sử đài phát thanh',
+    'Lịch sử phát thanh',
     'Lịch sử truyền thông',
     'Thiết quân luật',
     'Tiếng Đài Loan',
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-06T12:06:12.208103+00:00'
+translatedAt: '2026-12-19T02:33:35.736090+00:00'
 ---
 
 # Âm thanh không có địa chỉ: Làm thế nào đài phát thanh Đài Loan trở thành không gian công cộng địa phương

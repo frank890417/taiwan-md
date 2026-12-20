@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '829e58e3a6'
-sourceContentHash: 'sha256:e1d91488820e4397'
-sourceBodyHash: 'sha256:886de6746d5357e2'
-translatedAt: '2026-12-16T23:20:08.012472+00:00'
+sourceCommitSha: 'db11a31a5b'
+sourceContentHash: 'sha256:ff83bac329b1d058'
+sourceBodyHash: 'sha256:def6d4350630584a'
+translatedAt: '2026-12-18T12:48:00.525674+00:00'
 ---
 
 # Cultura da Motocicleta em Taiwan
@@ -96,15 +96,15 @@ Mas a história virou de cabeça para baixo em 2024. Em setembro, Horace Luke re
 
 Este é o capítulo mais inesperado da revolução elétrica de duas rodas em Taiwan: uma empresa eleita "Empresa Mais Inovadora da Ásia-Pacífico" pela _Fast Company_ e listada no radar de tecnologia climática da _MIT Technology Review_, viu seu fundador sair justamente quando mais precisavam dele.
 
-## Um campo de batalha além das estações de troca de bateria
+## O campo de batalha além das estações de troca de bateria
 
-A Gogoro não é a única opção de motocicletas elétricas em Taiwan. Ela abriu sua plataforma de troca de baterias para outros fabricantes: a Yamaha lançou a EC-05, a Kymco introduziu a série Ai, e a eMOVING (da PGO e CMC) também se juntou ao grupo, mas a Kymco escolheu um caminho diferente.
+A Gogoro não é a única opção de motocicletas elétricas em Taiwan. Ela abriu sua plataforma de troca de baterias para outros fabricantes: a Yamaha lançou o modelo EC-05, a Kymco introduziu a série Ai, e a PGO junto com a CMC também aderiram ao sistema; no entanto, a Kymco escolheu um caminho diferente.
 
-A Kymco lançou seu próprio sistema de troca de baterias, o Ionex, optando por não se juntar ao grupo da Gogoro. A SYM também está em uma postura de observação. A atitude dos dois gigantes locais é clara: a eletrificação é inevitável, mas não precisa necessariamente utilizar a plataforma de terceiros.
+A Kymco lançou seu próprio sistema de troca de baterias, o Ionex, optando por não se juntar ao grupo da Gogoro. A SYM também está observando a situação. A postura dos dois gigantes locais é clara: a eletrificação é inevitável, mas não precisa necessariamente utilizar a plataforma de terceiros.
 
-O incentivo do governo é grande. Os subsídios para a compra de veículos, somando os níveis central e local, podem chegar a até NT$30.000; além disso, motocicletas elétricas são isentas de taxa de licenciamento e possuem benefícios em estacionamentos. No entanto, o objetivo de proibir totalmente a venda de motocicletas a combustão até 2035 passou de "certo" para uma "direção" sob a pressão da indústria.
+O incentivo do governo é significativo. Os subsídios para a compra de veículos, somando os níveis central e local, podem chegar a até NT$30.000; além disso, motocicletas elétricas são isentas de taxa de licenciamento e possuem benefícios em estacionamentos. Contudo, o objetivo de proibir totalmente a venda de motocicletas a combustão até 2035 passou de "certo" para uma "direção" sob a pressão da indústria.
 
-A realidade é que, entre as 700.000 motocicletas novas registradas em todo Taiwan em 2025, a proporção de veículos elétricos ainda está crescendo, mas ainda não possui uma vantagem esmagadora. A infraestrutura de carregamento (ou troca de baterias) continua insuficiente fora das áreas urbanas. Os donos de oficinas de motocicletas em cidades e vilarejos estão acostumados a consertar carburadores, não a lidar com cabos de diagnóstico. A transição da indústria não é apenas uma questão tecnológica, mas uma questão de subsistência para cerca de 20.000 oficinas de motocicletas.
+A realidade é que, entre as 700.000 motocicletas registradas em todo Taiwan em 2025, a proporção de veículos elétricos ainda está crescendo, mas ainda não possui uma vantagem esmagadora. A infraestrutura de carregamento (ou troca de baterias) continua insuficiente fora das áreas urbanas. Os donos de oficinas de motocicletas em cidades e vilarejos estão acostumados a consertar carburadores, não a lidar com cabos de diagnóstico. A transição da indústria não é apenas uma questão tecnológica, mas uma questão de subsistência para cerca de 20.000 oficinas de motocicletas (dados da Agência de Indústria de 2021).
 
 ## O tio da oficina de esquina
 
@@ -146,5 +146,5 @@ Em 1961, a primeira moto daquela fábrica de Hukou, Hsinchu, subiu nas estradas 
 - [Wikipedia: Horace Luke — Xbox, HTC, fundação da Gogoro](https://en.wikipedia.org/wiki/Horace_Luke)
 - [Gogoro oficial: Página Sobre — missão, prêmios (Fast Company #1 Ásia-Pacífico, MIT Tech Review)](https://www.gogoro.com/about/)
 - [Sistema de Consulta Estatística do Ministério dos Transportes — Número de motocicletas registradas](https://stat.motc.gov.tw/)
-- [Associação de Indústria de Veículos de Taiwan](http://www.ttvma.org.tw/)
-- [Centro de Consultoria Legislativa do Legislativo: A proporção de motocicletas elétricas aumenta anualmente, o trabalho de orientação para a transformação e atualização de lojas de motocicletas tradicionais deve ser acelerado (citando dados da Agência Industrial de aproximadamente 20.100 estabelecimentos)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+- [Associação de Indústria Automotiva de Taiwan](http://www.ttvma.org.tw/)
+- [Centro de Orçamento do Legislativo (novembro de 2021): A proporção de motocicletas elétricas aumenta anualmente; o trabalho de orientação para a transformação e atualização de lojas de motocicletas tradicionais deve ser acelerado (citando dados da Agência Industrial de aproximadamente 20.100 estabelecimentos)](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)

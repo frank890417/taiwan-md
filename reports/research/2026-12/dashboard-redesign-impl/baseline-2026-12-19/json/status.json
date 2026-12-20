@@ -1,0 +1,1401 @@
+{
+  "generated_at": "2026-12-18T16:31:45.378Z",
+  "routines": {
+    "fetched_at": "2026-12-18T06:08:27+08:00",
+    "stale_hours": 18.4,
+    "items": [
+      {
+        "id": "twmd-feedback-triage",
+        "cron": "0 7 * * *",
+        "cadence_human": "每天 07:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-18T07:04:01+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "fired"
+          }
+        ]
+      },
+      {
+        "id": "twmd-babel-nightly",
+        "cron": "30 0 * * *",
+        "cadence_human": "每天 00:30",
+        "enabled": true,
+        "status": "degraded",
+        "last_fire": "2026-12-17T00:33:30+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "missed"
+          }
+        ]
+      },
+      {
+        "id": "twmd-data-refresh-am",
+        "cron": "0 6 * * *",
+        "cadence_human": "每天 06:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-18T06:09:01+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "fired"
+          }
+        ]
+      },
+      {
+        "id": "twmd-distill-weekly",
+        "cron": "0 3 * * 0",
+        "cadence_human": "每週日 03:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-13T03:02:06+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-embeddings-nightly",
+        "cron": "0 5 * * *",
+        "cadence_human": "每天 05:00",
+        "enabled": true,
+        "status": "down",
+        "last_fire": "2026-12-16T06:24:44+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "missed"
+          }
+        ]
+      },
+      {
+        "id": "twmd-founder-lens-weekly",
+        "cron": "0 22 * * 6",
+        "cadence_human": "每週六 22:00",
+        "enabled": false,
+        "status": "disabled",
+        "last_fire": null,
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-maintainer-daily",
+        "cron": "30 8 * * *",
+        "cadence_human": "每天 08:30",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-18T08:30:05+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "fired"
+          }
+        ]
+      },
+      {
+        "id": "twmd-news-lens-weekly",
+        "cron": "0 1 * * 0",
+        "cadence_human": "每週日 01:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-13T01:04:16+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-rewrite-daily",
+        "cron": "0 19 * * *",
+        "cadence_human": "每天 19:00",
+        "enabled": false,
+        "status": "disabled",
+        "last_fire": "2026-07-18T19:09:26+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-routine-audit-weekly",
+        "cron": "0 21 * * 0",
+        "cadence_human": "每週日 21:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-13T21:10:35+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-routine-sync",
+        "cron": "30 5 * * *",
+        "cadence_human": "每天 05:30",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-18T05:38:23+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "fired"
+          }
+        ]
+      },
+      {
+        "id": "twmd-self-evolve-weekly",
+        "cron": "0 4 * * 0",
+        "cadence_human": "每週日 04:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-13T04:01:19+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-spore-harvest-am",
+        "cron": "30 6 * * *",
+        "cadence_human": "每天 06:30",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-18T06:42:27+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "fired"
+          }
+        ]
+      },
+      {
+        "id": "twmd-spore-pick-daily",
+        "cron": "0 8 * * *",
+        "cadence_human": "每天 08:00",
+        "enabled": false,
+        "status": "disabled",
+        "last_fire": "2026-06-14T08:03:52+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "missed"
+          }
+        ]
+      },
+      {
+        "id": "twmd-spore-publish-daily",
+        "cron": "30 17 * * *",
+        "cadence_human": "每天 17:30",
+        "enabled": false,
+        "status": "disabled",
+        "last_fire": "2026-06-14T17:40:39+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "missed"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-supporters-weekly",
+        "cron": "0 1 * * 1",
+        "cadence_human": "每週一 01:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-14T01:17:08+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-terminology-trends-monthly",
+        "cron": "30 10 5 * *",
+        "cadence_human": "每月 5 日 10:30",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-05T10:53:13+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      },
+      {
+        "id": "twmd-weekly-report-sun",
+        "cron": "0 2 * * 0",
+        "cadence_human": "每週日 02:00",
+        "enabled": true,
+        "status": "operational",
+        "last_fire": "2026-12-13T02:06:34+08:00",
+        "grid14": [
+          {
+            "date": "2026-12-05",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-06",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-07",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-08",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-09",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-10",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-11",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-12",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-13",
+            "state": "fired"
+          },
+          {
+            "date": "2026-12-14",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-15",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-16",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-17",
+            "state": "idle"
+          },
+          {
+            "date": "2026-12-18",
+            "state": "idle"
+          }
+        ]
+      }
+    ]
+  },
+  "babel": {
+    "snapshot_ts": "2026-11-22T01:10:46+08:00",
+    "total_zh": 1193,
+    "langs": [
+      {
+        "lang": "en",
+        "fresh": 1189,
+        "stale": 4,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "ja",
+        "fresh": 1187,
+        "stale": 6,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "ko",
+        "fresh": 1185,
+        "stale": 8,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "es",
+        "fresh": 1185,
+        "stale": 8,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "fr",
+        "fresh": 1184,
+        "stale": 9,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "vi",
+        "fresh": 1179,
+        "stale": 13,
+        "missing": 1,
+        "coverage_pct": 99.9
+      },
+      {
+        "lang": "id",
+        "fresh": 1185,
+        "stale": 8,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "pt",
+        "fresh": 1188,
+        "stale": 5,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "hi",
+        "fresh": 1177,
+        "stale": 14,
+        "missing": 2,
+        "coverage_pct": 99.8
+      },
+      {
+        "lang": "ar",
+        "fresh": 1186,
+        "stale": 6,
+        "missing": 1,
+        "coverage_pct": 99.9
+      },
+      {
+        "lang": "ru",
+        "fresh": 1190,
+        "stale": 3,
+        "missing": 0,
+        "coverage_pct": 100
+      },
+      {
+        "lang": "de",
+        "fresh": 1162,
+        "stale": 31,
+        "missing": 0,
+        "coverage_pct": 100
+      }
+    ],
+    "gap_total": 119,
+    "gap_delta_vs_prev": 0,
+    "fresh_delta_24h": 0,
+    "nodes": [
+      {
+        "name": "worker:haiku3",
+        "ok": 0,
+        "fail": 6,
+        "avg_s": null
+      },
+      {
+        "name": "worker:haiku2",
+        "ok": 0,
+        "fail": 5,
+        "avg_s": null
+      },
+      {
+        "name": "worker:haiku1",
+        "ok": 0,
+        "fail": 6,
+        "avg_s": null
+      },
+      {
+        "name": "worker:macm4max",
+        "ok": 1514,
+        "fail": 230,
+        "avg_s": 108.3
+      },
+      {
+        "name": "worker:nemo",
+        "ok": 831,
+        "fail": 245,
+        "avg_s": 147.5
+      },
+      {
+        "name": "worker:?",
+        "ok": 0,
+        "fail": 20,
+        "avg_s": null
+      },
+      {
+        "name": "local",
+        "alive": true
+      },
+      {
+        "name": "laptop-4090",
+        "alive": false
+      },
+      {
+        "name": "laptop-5090",
+        "alive": false
+      },
+      {
+        "name": "desktop-3090",
+        "alive": false
+      },
+      {
+        "name": "mac-m4max",
+        "alive": true
+      }
+    ]
+  },
+  "incidents": [
+    {
+      "ts": "2026-12-17",
+      "level": "yellow",
+      "text": "routine twmd-babel-nightly 沉默死亡：2026-12-17T16:30 fire 後 24h 零 git 痕跡（fire≠完成，收屍看 working tree）；下次排程 12-19 00:30（台北），還有 -0 小時",
+      "source": "routine-live-state.json × git log"
+    },
+    {
+      "ts": "2026-12-16",
+      "level": "yellow",
+      "text": "MEMORY.md 索引 inline 99 rows > 80 — 跑 memory-index-rollup.py --apply（2026-07-05 起已實作，owner=distill-weekly）",
+      "source": "MEMORY.md"
+    },
+    {
+      "ts": "2026-10-23",
+      "level": "yellow",
+      "text": "資料台灣 8/66 個指標的數字過期：nhi-coverage（年資料，期間到 2024-12-31，已 717 天）、rd-gdp（年資料，期間到 2024-12-31，已 717 天）、ghg-emissions（年資料，期間到 2024-12-31，已 717 天）、museums（年資料，期間到 2024-12-31，已 717 天）、isbn-titles（年資料，期間到 2024-12-31，已 717 天） 等 8 個 — 照出處網址找新一期，改 src/data/data-hub/indicators.json；清單 python3 scripts/tools/data-hub-check.py --stale",
+      "source": "data-hub-check.py × src/data/data-hub/indicators.json"
+    },
+    {
+      "ts": "2026-07-05",
+      "level": "yellow",
+      "text": "免疫 v3=58：漂移 — 多維度退化中，最大缺口 review_coverage=13.6（少 21.6 分）",
+      "source": "dashboard-immune.json"
+    }
+  ],
+  "deploys": [
+    {
+      "ts": "2026-12-18T16:27:35Z",
+      "conclusion": "in_progress",
+      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: ja 批次 12 篇（unified dispatcher, worker=macm4max+nemo）"
+    },
+    {
+      "ts": "2026-12-18T15:58:10Z",
+      "conclusion": "success",
+      "title": "Deploy to Cloudflare: 🧬 [semiont] babel: ko 批次 12 篇（unified dispatcher, worker=macm4max+nemo）"
+    },
+    {
+      "ts": "2026-12-18T15:50:31Z",
+      "conclusion": "success",
+      "title": "PR Frontmatter Gate: 📝 [content] 新增三篇：矽盾論述／健保數位國家／選舉造勢規則與參與（作者：林思翰）"
+    },
+    {
+      "ts": "2026-12-18T15:50:31Z",
+      "conclusion": "success",
+      "title": "PR Content Review: 📝 [content] 新增三篇：矽盾論述／健保數位國家／選舉造勢規則與參與（作者：林思翰）"
+    },
+    {
+      "ts": "2026-12-18T15:44:28Z",
+      "conclusion": "failure",
+      "title": "PR Frontmatter Gate: 📝 [content] 新增三篇：矽盾論述／健保數位國家／選舉造勢規則與參與（作者：林思翰）"
+    }
+  ]
+}

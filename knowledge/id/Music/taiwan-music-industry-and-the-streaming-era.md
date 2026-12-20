@@ -1,6 +1,6 @@
 ---
-title: 'Industri Musik Taiwan dan Era Streaming: Jalan Transisi dari Toko Rekaman ke Platform Digital'
-description: 'Mengeksplorasi bagaimana industri musik Taiwan melewati masa kejayaan toko rekaman, krisis pembajakan, peluncuran platform streaming berbayar KKBOX pada tahun 2005, hingga ekosistem musik digital yang berdampingan dengan Spotify dan Apple Music saat ini.'
+title: 'Industri Musik Taiwan dan Era Streaming: Perjalanan Transformasi dari Toko Kaset ke Platform Digital'
+description: 'Pada tahun 1997, nilai produksi tahunan musik Taiwan mencapai NT$12,3 miliar, namun menyusut menjadi NT$4,5 miliar pada tahun 2003 akibat pembajakan; pada awal tahun 2000-an, internet dan pembajakan P2P memberikan dampak buruk bagi toko kaset fisik. KKBOX meluncur di Taiwan pada Oktober 2005 dengan menyediakan layanan streaming legal berbasis biaya bulanan; Spotify memasuki Taiwan pada tahun 2013, diikuti oleh peluncuran Apple Music pada Februari 2016. Di era streaming, musisi independen dapat merilis karya mereka secara langsung, seperti MV lagu 〈Da Feng Chui〉 dari No Party For Cao Dong yang telah mengumpulkan sekitar 16 juta penayangan; konser daring Mayday pada 31 Mei 2020 mencatat akumulasi sekitar 42,44 juta penonton dalam satu hari.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -9,7 +9,7 @@ tags:
     'musik streaming',
     'KKBOX',
     'musik digital',
-    'toko rekaman',
+    'toko kaset',
     'musik independen',
   ]
 subcategory: '獨立與搖滾'
@@ -21,10 +21,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂產業與串流時代.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:f83026c30713b729'
 sourceBodyHash: 'sha256:15454291ed0f5b85'
-translatedAt: '2026-10-03T04:11:36+08:00'
+translatedAt: '2026-12-18T12:47:07.323575+00:00'
 ---
 
 # Industri Musik Taiwan dan Era Streaming: Jalan Transisi dari Toko Rekaman ke Platform Digital

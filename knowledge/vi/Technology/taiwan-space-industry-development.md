@@ -1,16 +1,16 @@
 ---
-title: 'Phát triển ngành công nghiệp không gian Đài Loan: Quốc gia sản xuất vệ tinh, nhưng không có tên lửa riêng'
-description: 'Đài Loan lắp ráp hàng trăm tỉ ngàn đô la các linh kiện điện tử cho toàn thế giới hàng năm, nhưng cho tới năm 2025 mới phóng vệ tinh phân giải dưới mét-inch đầu tiên — một câu chuyện về tự chủ công nghệ, thực tiễn quốc tế và giấc mơ không gian thương mại'
+title: 'Phát triển ngành công nghiệp vũ trụ Đài Loan: Cường quốc sản xuất vệ tinh nhưng chưa có tên lửa riêng'
+description: 'Năm 1991, Chính phủ thành lập Văn phòng Kế hoạch Vũ trụ Quốc gia trực thuộc Ủy ban Khoa học và Công nghệ Quốc gia; năm 1999 phóng vệ tinh FORMOSAT-1, đến năm 2017 tỷ lệ tự sản xuất các linh kiện then chốt của FORMOSAT-5 đã vượt quá 50%. Vào ngày 21 tháng 11 năm 2025, vệ tinh đầu tiên trong loạt FORMOSAT-8 là FS-8A sẽ được phóng cùng tên lửa Falcon 9 của SpaceX, đạt độ phân giải cấp độ dưới một mét và tỷ lệ tự sản xuất linh kiện then chốt đạt 84%. Kế hoạch vũ trụ giai đoạn 3 được phê duyệt năm 2019 ban đầu có ngân sách NT$25,1 tỷ, nhưng đến tháng 10 năm 2025, Hành chính Viện đã mở rộng lên mức NT$71 tỷ và kéo dài thời hạn đến năm 2031; toàn bộ hệ thống vệ tinh FORMOSAT-8 gồm 8 vệ tinh, dự kiến sẽ hoàn tất triển khai vào năm 2031.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'ngành không gian',
+    'ngành công nghiệp vũ trụ',
     'vệ tinh',
     'TASA',
-    'FormoSat',
-    'công nghệ không gian',
-    'không gian thương mại',
+    'FORMOSAT',
+    'công nghệ vũ trụ',
+    'vũ trụ thương mại',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-11-17T18:16:35.447301+00:00'
+translatedAt: '2026-12-18T15:40:39.511032+00:00'
 ---
 
 # Phát triển ngành công nghiệp không gian Đài Loan: Quốc gia sản xuất vệ tinh, nhưng không có tên lửa riêng

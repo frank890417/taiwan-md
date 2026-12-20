@@ -135,6 +135,29 @@ def classify_commit(subject: str) -> dict:
     return {"category": "other", "routine": "unclassified"}
 
 
+# 2026-12-20 self-evolve：從 commit 動到的 memory 檔名認 routine（LESSONS
+# plain-language-commit-rule-strips-the-key-the-audit-tool-reads，同一把尺失準家族第 3 次）。
+# 前兩次修法都是補標題 pattern，06-28 commit 寫人話後標題裡不再有 routine 名，再補 pattern
+# 會被下一條書寫規則再抵消一次；檔名 schema（YYYY-MM-DD-HHMMSS-{handle}.md）由 session-id.sh
+# 產生，不受書寫紀律影響。只收看起來是排程班的 handle，手動 session 的 codename 不認。
+MEMORY_PATH_RE = re.compile(r"^docs/semiont/memory/\d{4}-\d{2}-\d{2}-\d{6}-([A-Za-z0-9_-]+)\.md$")
+ROUTINE_HANDLE_RE = re.compile(r"^(twmd-[a-z0-9-]+|semiont-heartbeat|babel-nightly|feedback-triage)$")
+
+
+def normalize_handle(handle: str) -> str:
+    """handle 會漂（REFLEXES #86）：少 twmd- 前綴的補回來，維護班改名前後併成一條。"""
+    h = handle if handle.startswith("twmd-") or handle == "semiont-heartbeat" else f"twmd-{handle}"
+    return {"twmd-maintainer-am": "twmd-maintainer-daily"}.get(h, h)
+
+
+def memory_handle_from_paths(paths: list[str]) -> str | None:
+    for p in paths:
+        m = MEMORY_PATH_RE.match(p)
+        if m and ROUTINE_HANDLE_RE.match(m.group(1)):
+            return normalize_handle(m.group(1))
+    return None
+
+
 def collect_commits(since: str, until: str) -> list[dict]:
     """Get commits in date range with full metadata."""
     log = run_git(
@@ -155,19 +178,24 @@ def collect_commits(since: str, until: str) -> list[dict]:
             continue
         full_hash, short_hash, iso_date, subject = parts
 
-        # Get diff stat (files + insertions + deletions)
-        stat = run_git(["show", "--stat", "--pretty=format:", full_hash]).strip()
-        last_line = stat.split("\n")[-1] if stat else ""
+        # numstat：一次拿到檔數、增刪行數與路徑（路徑用來從 memory 檔名認 routine）
+        numstat = run_git(["show", "--numstat", "--format=", full_hash]).strip()
         files = ins = dels = 0
-        if "file" in last_line:
-            m = re.search(r"(\d+) files? changed", last_line)
-            files = int(m.group(1)) if m else 0
-            m = re.search(r"(\d+) insertion", last_line)
-            ins = int(m.group(1)) if m else 0
-            m = re.search(r"(\d+) deletion", last_line)
-            dels = int(m.group(1)) if m else 0
+        paths: list[str] = []
+        for row in numstat.split("\n"):
+            cols = row.split("\t")
+            if len(cols) != 3:
+                continue
+            files += 1
+            ins += int(cols[0]) if cols[0].isdigit() else 0
+            dels += int(cols[1]) if cols[1].isdigit() else 0
+            paths.append(cols[2])
 
         classification = classify_commit(subject)
+        handle = memory_handle_from_paths(paths)
+        if handle and classification["category"] != "routine":
+            # 標題寫人話之後沒有 routine 名（§11.4），檔名永遠帶 handle
+            classification = {"category": "routine", "routine": handle, "via": "memory-path"}
         commits.append(
             {
                 "hash": short_hash,
@@ -318,6 +346,29 @@ def scan_diary_files(since_dt: datetime, until_dt: datetime) -> list[dict]:
     return entries
 
 
+def commit_vs_memory(commits: list[dict], memory_files: list[dict]) -> list[dict]:
+    """routine × 日：commit 數對 memory 檔數。commit>0 而 memory=0 的那幾格是「做了事沒交接」。
+
+    神經迴路 routine-commit-without-memory-lights-no-lamp（vc=4）：存活檢查看 git 痕跡、索引檢查
+    看已存在的 memory 檔，兩邊都過的那一班只有下一班同席位自己去數才會發現。只列 twmd-* 與
+    semiont-heartbeat；babel-dispatcher 是常駐服務，本來就不寫 memory。
+    """
+    grid: dict = defaultdict(lambda: {"commits": 0, "memory": 0})
+    for c in commits:
+        r = c["routine"]
+        if c["category"] == "routine" and (r.startswith("twmd-") or r == "semiont-heartbeat"):
+            # 標題 pattern 表把 maintainer-daily 也歸 twmd-maintainer-am，兩側用同一個正名才對得上
+            grid[(normalize_handle(r), c["date"][:10])]["commits"] += 1
+    for f in memory_files:
+        m = re.match(r"^(\d{4}-\d{2}-\d{2})-\d{6}-([A-Za-z0-9_-]+)\.md$", f["name"])
+        if m and ROUTINE_HANDLE_RE.match(m.group(2)):
+            grid[(normalize_handle(m.group(2)), m.group(1))]["memory"] += 1
+    rows = [{"routine": r, "day": d, **v} for (r, d), v in sorted(grid.items(), key=lambda x: (x[0][1], x[0][0]))]
+    for row in rows:
+        row["flag"] = "no-memory" if row["commits"] and not row["memory"] else ""
+    return rows
+
+
 def summarize(commits: list[dict]) -> dict:
     """Per-routine + per-category counts + total file delta."""
     by_routine: dict = defaultdict(lambda: {"count": 0, "files": 0, "ins": 0, "dels": 0})
@@ -380,6 +431,7 @@ def main() -> int:
     memory_files = scan_memory_files(since_dt, until_dt)
     diary_files = scan_diary_files(since_dt, until_dt)
     summary = summarize(commits)
+    cvm = commit_vs_memory(commits, memory_files)
 
     result = {
         "window": {"since": since_str, "until": until_str},
@@ -389,6 +441,7 @@ def main() -> int:
         "heals": heals,
         "memory_files": memory_files,
         "diary_files": diary_files,
+        "commit_vs_memory": cvm,
     }
 
     output = json.dumps(result, ensure_ascii=False, indent=2)
@@ -416,6 +469,12 @@ def main() -> int:
             print(f"    {h['hash']} {h['date'][:16]}: {h['subject'][:80]}")
         print(f"\n  Memory files: {len(memory_files)}")
         print(f"  Diary files: {len(diary_files)}")
+        gaps = [r for r in cvm if r["flag"]]
+        via = sum(1 for c in commits if c.get("via") == "memory-path")
+        print(f"\n  從 memory 檔名認回的 routine commit：{via}")
+        print(f"  routine×日 有 commit 沒 memory：{len(gaps)} 格")
+        for r in gaps:
+            print(f"    🔴 {r['day']} {r['routine']}: {r['commits']} commit / 0 memory")
 
     return 0
 

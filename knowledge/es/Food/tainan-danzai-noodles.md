@@ -1,17 +1,17 @@
 ---
-title: 'La fideos Danzai: cómo una sopa creada para sobrevivir la temporada baja se convirtió en el cotidiano de Tainan'
-description: 'En 1895, Hong Yutou cargó en su bastón de transporte la necesidad de subsistir durante la temporada baja de pesca; más de un siglo después, la fideos Danzai sigue preservando el ritmo de vida del puerto, la migración y los puestos callejeros de Tainan mediante un pequeño tazón de fideos alcalinos, caldo de camarón y carne picada estofada.'
+title: 'Dan-zai Noodles: Cómo un plato creado para sobrevivir a la temporada baja se convirtió en el día a día de Tainan'
+description: 'En 1895, Hong Yu-tu comenzó a vender fideos con una vara al hombro frente al Templo Shuixian durante la temporada baja de pesca; el nombre "Du Xiao Yue" proviene precisamente de la idea de superar los días difíciles de la temporada baja. En 1969, Lian Jing-chu registró este origen en su artículo "Crónicas de los fideos Dan-zai" para la revista Tainan Culture. Este pequeño plato, que combina fideos de huevo, carne picada, caldo de gambas y cilantro, nació como un medio de subsistencia cerca de los puertos y templos. Según un comunicado de prensa del gobierno de la ciudad de Tainan de 2026, un creador de contenido de Singapur desafió a comer 30 tazones de Dan-zai noodles en un pequeño parque; este establecimiento tiene ya más de 70 años de historia.'
 date: 2026-08-18
 category: 'Food'
 tags:
   [
     'Comida',
-    'Fideos Danzai',
+    'Dan-zai Noodles',
     'Tainan',
-    'Comida callejera',
-    'Gastronomía migrante',
-    'Carne estofada',
-    'Caldo de camarón',
+    'Snacks locales',
+    'Gastronomía de inmigración',
+    'Carne picada',
+    'Caldo de gambas',
   ]
 subcategory: '地方小吃'
 author: 'Taiwan.md Contributors'
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'Un tazón de fideos danzai en Du Hsiao Yueh (度小月), Tainan'
+imageAlt: 'Un tazón de fideos Dan-zai de Du Xiao Yue en Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-09T21:26:51+08:00'
+translatedAt: '2026-12-18T13:22:12.898538+00:00'
 ---
 
 # Fideos Danzai: cómo una sopa creada para sobrevivir la temporada baja se convirtió en el cotidiano de Tainan

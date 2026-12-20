@@ -1,9 +1,9 @@
 ---
-title: 'Tzu Chi: Dari Lima Puluh Sen Hualien ke Lokasi Bencana Global'
-description: 'Seorang kelompok ibu rumah tangga menabung lima puluh sen setiap hari, bagaimana hal itu tumbuh menjadi jaringan medis, pendidikan, dan bantuan bencana internasional di Hualien? Kisah Tzu Chi juga adalah kisah Taiwan mengubah keyakinan agama menjadi tindakan publik.'
+title: 'Tzu Chi: Dari NT$0.50 di Hualien ke Lokasi Bencana Global'
+description: 'Pada tahun 1966, Bhikkhuni Cheng Yen bersama 30 ibu rumah tangga di Hualien mendirikan Yayasan Buddha Tzu Chi dengan donasi bambu sebesar NT$0.50 per hari, dimulai dari upaya membantu orang miskin. Pada 1983, Rumah Sakit Tzu Chi Hualien memulai pembangunan, dan pada 1987 mulai beroperasi dengan sistem tanpa deposit rawat inap, yang kemudian mendorong otoritas kesehatan menginstruksikan rumah sakit besar lain untuk menghapus sistem tersebut. Setelah siklon Bangladesh pada 1991, Tzu Chi meluncurkan bantuan darurat luar negeri; pada gempa Hualien 2024, dapat dinilai bagaimana jaringan relawan biasa mereka bertransformasi menjadi kemampuan tanggap bencana.'
 date: 2026-08-17
 category: 'Society'
-tags: ['Tzu Chi', 'Bhikkhuni Cheng Yen', 'sukarelawan', 'bantuan bencana']
+tags: ['Tzu Chi', 'Master Cheng Yen', 'relawan', 'bantuan bencana']
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Society/慈濟.md'
-sourceCommitSha: '6c39d5c4a'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:c31283732f5c82a4'
 sourceBodyHash: 'sha256:95652e4e6a2b2202'
-translatedAt: '2026-09-15T02:46:22+08:00'
+translatedAt: '2026-12-18T12:30:41.960950+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Tahun 1966, Bhikkhuni Cheng Yen mendirikan Yayasan Buddha Tzu Chi di Hualien, dengan dana awal berasal dari ibu rumah tangga yang menabung lima puluh sen setiap hari.[^1] Organisasi yang bermula dari penanggulangan kemiskinan ini kemudian memperluas layanannya ke rumah sakit, sekolah, bantuan bencana internasional, dan perlindungan lingkungan; penelitian gempa Hualien 2024 kemudian menunjukkan bagaimana ia mengubah jaringan sukarelawan sehari-hari menjadi kemampuan tanggap bencana.[^2] [^8]

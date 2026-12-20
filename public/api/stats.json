@@ -1,16 +1,16 @@
 {
-  "totalArticles": 17089,
+  "totalArticles": 17190,
   "totalCategories": 15,
   "estimatedContributors": 87,
-  "totalTags": 9417,
+  "totalTags": 9366,
   "categories": [
     {
       "name": "people",
-      "count": 4143
+      "count": 4210
     },
     {
       "name": "society",
-      "count": 1801
+      "count": 1809
     },
     {
       "name": "culture",
@@ -18,11 +18,11 @@
     },
     {
       "name": "history",
-      "count": 1679
+      "count": 1738
     },
     {
       "name": "economy",
-      "count": 1266
+      "count": 1251
     },
     {
       "name": "food",
@@ -30,19 +30,19 @@
     },
     {
       "name": "geography",
-      "count": 1194
+      "count": 1195
     },
     {
       "name": "technology",
-      "count": 988
+      "count": 976
     },
     {
       "name": "lifestyle",
-      "count": 805
+      "count": 794
     },
     {
       "name": "art",
-      "count": 693
+      "count": 689
     },
     {
       "name": "nature",
@@ -50,11 +50,11 @@
     },
     {
       "name": "music",
-      "count": 500
+      "count": 496
     },
     {
       "name": "politics",
-      "count": 382
+      "count": 394
     },
     {
       "name": "about",
@@ -72,7 +72,7 @@
     },
     {
       "name": "企業",
-      "count": 50
+      "count": 49
     },
     {
       "name": "YouTuber",
@@ -80,7 +80,7 @@
     },
     {
       "name": "Economy",
-      "count": 46
+      "count": 43
     },
     {
       "name": "ODM",
@@ -96,14 +96,18 @@
     },
     {
       "name": "原住民族",
-      "count": 29
-    },
-    {
-      "name": "AI",
       "count": 28
     },
     {
+      "name": "AI",
+      "count": 27
+    },
+    {
       "name": "文化",
+      "count": 26
+    },
+    {
+      "name": "원주민",
       "count": 26
     },
     {
@@ -115,16 +119,16 @@
       "count": 25
     },
     {
-      "name": "원주민",
-      "count": 25
+      "name": "飲食文化",
+      "count": 24
     },
     {
       "name": "台南",
-      "count": 24
+      "count": 23
     },
     {
-      "name": "飲食文化",
-      "count": 24
+      "name": "경제",
+      "count": 23
     },
     {
       "name": "台灣文化",
@@ -135,52 +139,48 @@
       "count": 22
     },
     {
+      "name": "経済",
+      "count": 21
+    },
+    {
       "name": "高雄",
       "count": 21
-    },
-    {
-      "name": "경제",
-      "count": 21
-    },
-    {
-      "name": "経済",
-      "count": 20
     }
   ],
   "languageDistribution": {
-    "es": 1304,
-    "hi": 1302,
-    "ko": 1306,
-    "en": 1304,
-    "pt": 1303,
-    "ja": 1302,
-    "vi": 1301,
-    "de": 1303,
-    "fr": 1304,
-    "ru": 1300,
-    "zh-TW": 1455,
-    "id": 1301,
-    "ar": 1304
+    "es": 1309,
+    "hi": 1311,
+    "ko": 1311,
+    "en": 1311,
+    "pt": 1312,
+    "ja": 1311,
+    "vi": 1311,
+    "de": 1311,
+    "fr": 1312,
+    "ru": 1309,
+    "zh-TW": 1459,
+    "id": 1311,
+    "ar": 1312
   },
-  "lastUpdated": "2026-12-17T22:05:39.898Z",
-  "stars": 1305,
-  "forks": 200,
-  "zhPages": 1453,
+  "lastUpdated": "2026-12-19T22:04:39.059Z",
+  "stars": 1306,
+  "forks": 201,
+  "zhPages": 1457,
   "languagePages": {
-    "zh-TW": 1453,
-    "en": 1304,
-    "ja": 1302,
-    "ko": 1306,
-    "es": 1304,
-    "fr": 1304,
-    "vi": 1301,
-    "id": 1301,
-    "pt": 1303,
-    "hi": 1302,
-    "ar": 1304,
-    "ru": 1300,
-    "de": 1303
+    "zh-TW": 1457,
+    "en": 1311,
+    "ja": 1311,
+    "ko": 1311,
+    "es": 1309,
+    "fr": 1312,
+    "vi": 1311,
+    "id": 1311,
+    "pt": 1312,
+    "hi": 1311,
+    "ar": 1312,
+    "ru": 1309,
+    "de": 1311
   },
-  "enPages": 1304,
-  "totalPages": 1453
+  "enPages": 1311,
+  "totalPages": 1457
 }

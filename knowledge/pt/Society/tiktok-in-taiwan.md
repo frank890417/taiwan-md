@@ -1,6 +1,6 @@
 ---
-title: 'TikTok'
-description: 'Em 2017, a ByteDance adquiriu o Musical.ly por US$ 1 bilhão e o integrou ao TikTok, que utiliza a página "Para Você" para recomendações baseadas no comportamento do usuário. O Conselho Executivo já proibiu o uso em dispositivos do setor público; durante as eleições presidenciais de 2024, a plataforma ainda foi inundada por vídeos alegando fraude na Comissão Eleitoral Central. Entre 2022 e 2023, o "desafio do desmaio" global causou a morte de pelo menos 15 crianças; uma pesquisa do Taiwan Lab em 2025 mostrou que usuários ativos do TikTok têm uma percepção significativamente mais positiva da China do que os não usuários. Como equilibrar a segurança nacional e a liberdade de expressão é um dos principais desafios de Taiwan.'
+title: 'TikTok: De Musical.ly aos desafios de segurança nacional e liberdade de expressão em Taiwan'
+description: 'Em 2017, a ByteDance adquiriu o Musical.ly por US$ 1 bilhão, integrando-o ao TikTok, que utiliza a página "Para Você" para recomendações baseadas no comportamento do usuário. O Executivo já proibiu o uso em dispositivos do setor público, e durante as eleições presidenciais de 2024, a plataforma ainda foi inundada por vídeos alegando fraude na Comissão Eleitoral. Entre 2022 e 2023, o "desafio do coma" causou a morte de pelo menos 15 crianças em todo o mundo; uma pesquisa do Taiwan Lab de 2025 mostra que usuários ativos do TikTok têm uma percepção significativamente mais positiva da China do que não usuários. Encontrar o equilíbrio entre segurança nacional e liberdade de expressão é um dos principais desafios de Taiwan.'
 date: 2026-04-12
 category: 'Society'
 tags:
@@ -11,7 +11,7 @@ tags:
     'Guerra Cognitiva',
     'Algoritmo',
     'Taiwan',
-    'Risco de Segurança Nacional',
+    'Riscos de Segurança Nacional',
     'Saúde Infantil e Juvenil',
     'Ceticismo em relação aos EUA',
     'Erosão da Confiança em Taiwan',
@@ -25,10 +25,10 @@ readingTime: '10min'
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Society/TikTok.md'
-sourceCommitSha: '66d82982de'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:dfdfbf0a5674de0a'
 sourceBodyHash: 'sha256:6054d2cc1d83cb36'
-translatedAt: '2026-12-17T02:24:57.940563+00:00'
+translatedAt: '2026-12-19T09:35:27.562156+00:00'
 ---
 
 > **Visão geral em 30 segundos:** O TikTok não é apenas uma plataforma de vídeos curtos que torna pessoas famosas; em Taiwan, é também um experimento cognitivo "descentralizado". Através de uma personalização extrema, ele faz com que usuários internalizem, sem perceber, a agenda política alheia como sua própria visão de mundo. Uma pesquisa de 2025 mostra que, entre adolescentes taiwaneses de 15 a 18 anos, mais de 70% passam mais de 2 horas por dia no TikTok, e sua percepção favorável sobre a China aumenta silenciosamente com o deslizar dos dedos, ao mesmo tempo em que se aprofunda a visão negativa sobre a sociedade taiwanesa.

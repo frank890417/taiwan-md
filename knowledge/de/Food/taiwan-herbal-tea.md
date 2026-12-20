@@ -1,9 +1,9 @@
 ---
-title: 'Krauttee: Eine taiwanesische Apotheke ohne Schild'
-description: 'Krauttee ist kein festes Rezept, sondern ein System taiwanesischen Wissens, das Wildkräuter, lokale Märkte, soziale Beziehungen und Gesundheitsüberzeugungen in den Alltag verpackt.'
+title: 'Qingcao-Tee: Eine taiwanesische Volksapotheke ohne Ladenschild'
+description: "Eine taiwanesische Volksapotheke ohne festes Schild: Der Qingcao-Tee (Kräutertee) hat keine feste Rezeptur, doch über Generationen hinweg schmeckt er für alle gleich. Über 200 verschiedene Heilpflanzen können für den Tee verwendet werden, wovon etwa hundert gängig sind. In der Qingcao-Gasse in der Xichang Street in Wanhua vereinen sich Rohstoffe, Wissen und Vertrauen in einem einzigen Viertel; die traditionsreiche Ji'an-Kräuterhandlung hat sich sogar zu einer entspannenden Kräutertee-Bar gewandelt. Begriffe wie „Entzündungen hemmen“ oder „Hitze lindern“ sind Ausdruck der Alltagssprache und keine medizinischen Garantien – im Jahr 2023 untersuchte die TFDA im Rahmen eines Projekts 371 Betriebe, die vor Ort Getränke zubereiten. Die wahren Zutaten dieses Tees sind nicht nur die Kräuter, sondern die kollektive Erinnerung an einen Ort, „an dem jemand weiß, wie man sie zusammenbringt“."
 date: 2026-08-25
 category: 'Food'
-tags: ['Krauttee', 'lokales Wissen', 'Wanhua']
+tags: ['Qingcao-Tee', 'Volkswissen', 'Wanhua']
 subcategory: '工藝與美學'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Food/青草茶.md'
-sourceCommitSha: 'bfdca09d9'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:f0c13327384ebe2e'
 sourceBodyHash: 'sha256:ff4f41549ee43a1c'
-translatedAt: '2026-09-23T11:48:02+08:00'
+translatedAt: '2026-12-18T18:58:17.727877+00:00'
 ---
 
 Im Sommer in Wanhua, Taipeh, hängen an den Geschäftsvitrinen noch immer Bündel von Blättern an den Türen. Diese Blätter sind keine Markt-Dekoration, sondern die Regale der Krauttee-Läden. Die Gläser, Schere, Waage und große Kessel verwandeln das „Tee trinken“ in eine Art ärztliche Untersuchung. Die seltsamste Sache am taiwanesischen Krauttee ist, dass er kein festes Rezept hat, aber von mehreren Generationen als derselbe Geschmack erkannt wird.[^1] [^2]

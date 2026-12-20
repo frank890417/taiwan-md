@@ -1,18 +1,18 @@
 ---
-title: 'EBS YOYO TV: Taiwans erster Kindersender, eine Schnecke begleitet Kinder seit 28 Jahren'
-description: 'Am Neujahr 1998 startete EBS Cartoon Channel, EBS bezeichnet sich als Taiwans ersten Kindersender, zwei Jahre später Umbenennung in EBS YOYO TV. Die YOYO-Familie mit ihren „Brüdern und Schwestern“ lässt Kinder singen und tanzen, Bananen-Bruder moderiert seit 2000 bis heute und gewann zweimal den Golden Bell Award für Kinder- und Jugendprogramm-Moderation; „Super Total Mobilisierung“ lässt Grundschulen landesweit als Teams im Fernsehen antreten, „Magi-Schule“ produziert Magic-Idol-Dramas für Vorschulkinder.'
+title: 'Essen Kids: Taiwans erster Kinderkanal, eine Schnecke begleitet Kinder seit achtundzwanzig Jahren beim Aufwachsen'
+description: 'Der Essen Cartoon Channel ging am Neujahrstag 1998 auf Sendung. Essen bezeichnete sich selbst als den ersten Kinderkanal Taiwans; im Jahr 2000 wurde er in Essen Kids umbenannt und erhielt 2005 den festen Kanalplatz 25. Der Sender ist bekannt für sein Schnecken-Logo und die „Fruit Family“-Moderationsgruppe. Bananen-Bruder Lin Lun-yuan moderiert seit dem Jahr 2000 und gewann 2010 sowie 2026 zweimal den Goldenen Bell Award als Moderator für Kindersendungen. Die Sendung „YOYO Punktation“ veröffentlichte 13 Alben, über 500 Grundschulen meldeten sich für „Super Mobilization“ an, und „Moj Academy“ wurde über sechs Staffeln ausgestrahlt. Im Jahr 2025 wurde ein Video mit einem TikTok-Tanzsong nach Protesten von Eltern offline genommen.'
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
-    'EBS YOYO TV',
+    'Essen Kids',
     'YOYO TV',
-    'EBS Television',
-    'YOYO-Familie',
+    'Essen TV',
+    'YOYO Family',
     'Bananen-Bruder',
-    'Magi-Schule',
-    'Kindersender',
-    'Super Total Mobilisierung',
+    'Moj Academy',
+    'Kinderkanal',
+    'Super Mobilization',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T05:00:31+08:00'
+translatedAt: '2026-12-19T02:11:47.721270+00:00'
 ---
 
 # EBS YOYO TV: Taiwans erster Kindersender, eine Schnecke begleitet Kinder seit 28 Jahren

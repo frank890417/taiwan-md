@@ -1,6 +1,6 @@
 ---
-title: "Taipei's Rat Problem: From the 1896 Governor-General's Plague Order to the 2026 Dax'an Hantavirus Case"
-description: "In January 2026, a septuagenarian man in Dax'an District died of hantavirus, marking Taiwan's first fatality in 25 years. But the story's true turning point was the 'ban on household kitchen waste for pig feeding' implemented that same month—when pigs stopped eating kitchen waste, rats began eating Taipei."
+title: "Rat Infestations in Taipei: From the Governor-General's Plague Order of 1896 to the Hantavirus in Da'an District in 2026"
+description: "On January 31, 2026, the CDC announced that a man in his 70s in Da'an District died from Hantavirus, the first case in Taiwan since 2001; two Norway rats captured near his residence tested positive for antibodies. Starting on the 1st of the same month, due to the first outbreak of African Swine Fever in Taichung in October 2025, pig farming using household food waste has been completely prohibited; Taipei's sanitation teams collect approximately 126 metric tons of household food waste daily, all of which is now diverted to composting or incineration. Meanwhile, the Ministry of Agriculture has gradually phased out the nationwide National Farmland Rat Control Week—a practice held for 40 years—since 2015 due to Black Kite poisoning."
 date: 2026-05-05
 category: 'Society'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Environmental Governance',
     'Taipei',
     'Animals',
-    'Kitchen Waste',
+    'Food Waste',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T08:59:41.121664+00:00'
+translatedAt: '2026-12-18T15:42:20.072544+00:00'
 ---
 
 # Taipei's Rat Problem: From the 1896 Governor-General's Plague Order to the 2026 Dax'an Hantavirus Case

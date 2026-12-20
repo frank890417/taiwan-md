@@ -1,17 +1,17 @@
 ---
-title: 'Industri Tekstil Taiwan: Dari Industri Senja Menjadi Juara Tersembunyi Pakaian Olahraga Olimpiade'
-description: "Bagaimana sebuah industri tradisional yang pernah dianggap sebagai 'industri senja', kini mampu mengandalkan daur ulang botol plastik, jaring ikan bekas, bahkan menangkap emisi gas pabrik untuk menciptakan pakaian tempur teknologi tinggi bagi tim-tim global di Olimpiade Paris 2024, mengubah narasi ketangguhan industri tradisional Taiwan."
+title: 'Industri Tekstil Taiwan: Dari Industri yang Terpuruk Menjadi Juara Tersembunyi Pakaian Fungsional Olimpiade'
+description: 'Industri tekstil Taiwan pernah menjadi penggerak utama devisa pada tahun 1960-an, namun sempat dicap sebagai "industri yang terpuruk" akibat tekanan biaya pada tahun 1990-an. Melalui transformasi teknologi selama 30 tahun, kini Taiwan memasok lebih dari 70% kain fungsional olahraga di seluruh dunia. Eclat Textile mengembangkan lebih dari 3.000 jenis kain baru setiap tahun; seragam tim atlet Taiwan untuk Olimpiade Paris 2024 adalah seragam Olimpiade pertama di dunia yang menggabungkan teknologi penangkapan karbon; dan 23 dari 48 tim dalam Piala Dunia 2026 menggunakan benang asal Taiwan. Tingkat daur ulang botol PET di Taiwan mencapai 95%, sementara "Strategi Tekstil Berkelanjutan dan Sirkular" Uni Eropa kemungkinan akan mengakhiri teknologi "dari botol menjadi pakaian" pada tahun 2030.'
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
-    'Industri Tekstil',
-    'Juara Tersembunyi',
+    'industri tekstil',
+    'juara tersembunyi',
     'Olimpiade',
-    'Ekonomi Sirkular',
-    'Far East New',
-    'Eclat',
-    'Juyang',
+    'ekonomi sirkular',
+    'Far Eastern New Century',
+    'Eclat Textile',
+    'Jiuan',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-04T16:18:11.555088+00:00'
+translatedAt: '2026-12-18T15:16:12.691604+00:00'
 ---
 
 > Ringkasan 30 Detik: Industri tekstil Taiwan pernah menjadi penggerak utama devisa pada tahun 1960-an, namun dilabeli sebagai "industri senja" pada tahun 1990-an karena tekanan biaya. Namun, melalui transformasi teknologi selama 30 tahun, Taiwan kini memasok lebih dari 70% kain teknis olahraga ke seluruh dunia[^1]. Dari pakaian berbahan "gas buang" untuk tim Taiwan di Olimpiade Paris 2024[^2] hingga 23 dari 48 tim yang menggunakan benang dari Taiwan pada Piala Dunia 2026[^3], pulau ini sedang mendefinisikan ulang standar mode berkelanjutan global dengan limbah dan teknologi tinggi.

@@ -1,13 +1,11 @@
 ---
-title: 'Magazines taïwanais : de « Free China » à « Qiaolianzhi », une histoire de lectures feuilletées puis balayées du doigt'
-description: "En 1960, Lei Chen fut emprisonné dix ans à cause de « Free China » ; en 2024, « Qiaolianzhi », qui avait accompagné 1,83 million de familles pendant 35 ans, mit fin aux abonnements papier ; en 2025, l'édition chinoise de « Reader's Digest » s'éteignit après 60 ans de publication. Ce que les lecteurs taïwanais feuilletaient est désormais balayé page après page."
+title: 'Magazines de Taïwan : de « Free China » à « IQ Pedia », une histoire de la lecture entre pages tournées et défilement numérique'
+description: "Le 4 septembre 1960, Lei Zhen fut condamné à dix ans de prison en raison de « Free China » ; en août 1979, le magazine « Formosa » fut lancé et son tirage atteignit rapidement les 80 000 exemplaires. En juin 1981, le magazine « CommonWealth » fut fondé par Yin Yun-peng, qui était alors correspondant du Wall Street Journal à Taïwan ; le 31 mai 2001, la version taïwanaise de « Next Magazine » fut lancée avant d'arrêter sa version papier le 4 avril 2018. En janvier 2024, le mensuel « IQ Pedia » a annoncé l'arrêt des abonnements papier, mettant fin à 35 ans d'existence depuis sa création en 1989 et ayant accompagné 1,83 million de familles ; en juillet 2025, la version chinoise de « Reader's Digest » cessera sa publication après 60 ans d'existence."
 date: 2026-05-11
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '出版與媒體'
 tags:
   [
-    'magazines taïwanais',
+    'magazines de Taïwan',
     'histoire des médias',
     'transformation numérique',
     'Free China',
@@ -15,20 +13,22 @@ tags:
     'CommonWealth Magazine',
     'Next Magazine',
     "Reader's Digest",
-    'Qiaolianzhi',
-    'mouvement tangwai',
+    'IQ Pedia',
+    'mouvement Tangwai',
   ]
-readingTime: 14
+subcategory: '出版與媒體'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-11
 lastHumanReview: false
-featured: false
+readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/雜誌.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:ee59ed48db607f3f'
 sourceBodyHash: 'sha256:26d93e9626e6b86e'
-translatedAt: '2026-05-12T21:49:55+08:00'
+translatedAt: '2026-12-18T15:34:12.526784+00:00'
 ---
 
 # Magazines taïwanais : de « Free China » à « Qiaolianzhi », une histoire de lectures feuilletées puis balayées du doigt

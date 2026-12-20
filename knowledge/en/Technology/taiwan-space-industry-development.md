@@ -1,16 +1,16 @@
 ---
-title: "Taiwan's Space Industry: A Satellite Powerhouse Without a Rocket"
-description: 'Taiwan assembles hundreds of billions in electronics for the world, yet only launched its first sub-meter resolution satellite in 2025 — a story of technological sovereignty, geopolitical reality, and a commercial space dream still in progress.'
+title: "Taiwan's Space Industry Development: A Satellite Manufacturing Powerhouse Without Its Own Rockets"
+description: 'In 1991, the government established the National Space Program Office under the National Science and Technology Council. Following the launch of FORMOSAT-1 in 1999, the self-sufficiency rate of key components for FORMOSAT-5 exceeded 50% by 2017. On November 21, 2025, the first FORMOSAT-8A satellite launched aboard a SpaceX Falcon 9, achieving sub-meter resolution and reaching an 84% self-sufficiency rate for key components. The third phase of the space program, approved in 2019, was originally budgeted at NT$25.1 billion; however, in October 2025, the Executive Yuan expanded this to NT$71 billion and extended the timeline to 2031. The complete FORMOSAT-8 constellation consists of 8 satellites, with deployment expected to be completed by 2031.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'space industry',
-    'satellite',
+    'Space Industry',
+    'Satellite',
     'TASA',
-    'Formosat',
-    'space technology',
-    'commercial space',
+    'FORMOSAT',
+    'Space Technology',
+    'Commercial Space',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-11-17T18:23:45.964946+00:00'
+translatedAt: '2026-12-18T15:54:42.148553+00:00'
 ---
 
 # Taiwan's Space Industry: A Satellite Powerhouse Without a Rocket

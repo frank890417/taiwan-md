@@ -1,17 +1,18 @@
 ---
-title: 'YOYO TV (Đài Đông Sâm): Kênh thiếu nhi đầu tiên của Đài Loan, 28 năm đồng hành cùng sự trưởng thành của trẻ thơ qua hình ảnh chú ốc sên'
-description: 'Vào ngày 1/1/1998, kênh hoạt hình Đông Sâm chính thức lên sóng và tự nhận là kênh thiếu nhi đầu tiên tại Đài Loan, sau đó đổi tên thành YOYO TV vào hai năm sau đó. Các anh chị trong gia đình YOYO đã cùng trẻ em ca hát nhảy múa; anh Chuối (Xiangjiao Gege) dẫn chương trình từ năm 2000 đến nay và hai lần giành giải Người dẫn chương trình xuất sắc cho chương trình thiếu nhi tại Giải Kim Chung. "Siêu cấp tổng động viên" giúp học sinh tiểu sinh toàn Đài Loan lập đội tham gia truyền hình, trong khi "Mộng Học Viên" mang những bộ phim thần tượng phép thuật đến với trẻ em lứa tuổi mầm non.'
+title: 'Đài Thiếu nhi EBC: Kênh truyền hình dành cho trẻ em đầu tiên tại Đài Loan, hành trình 28 năm cùng ốc sên đồng hành cùng tuổi thơ'
+description: 'Kênh hoạt hình EBC bắt đầu phát sóng vào ngày 1 tháng 1 năm 1998, và EBC tự nhận là kênh truyền hình dành cho trẻ em đầu tiên tại Đài Loan. Năm 2000, kênh đổi tên thành Đài Thiếu nhi EBC, đến năm 2005 được ấn định ở kênh số 25. Kênh nổi tiếng với biểu tượng hình con ốc sên và gia đình trái cây; trong đó anh Chuối Lâm Luân Nguyên đã dẫn chương trình từ năm 2000 đến nay, hai lần giành giải Người dẫn chương trình xuất sắc nhất cho chương trình thiếu nhi tại Giải Kim Chung vào năm 2010 và 2026. Chương trình "YOYO Điểm Điểm Danh" đã phát hành 13 album, "Siêu cấp Tổng động viên" có hơn 500 trường tiểu học đăng ký tham gia, còn "Mộng Học Viện" đã được phát sóng qua sáu mùa. Vào năm 2025, một video ca nhạc nhảy trên TikTok đã bị gỡ bỏ sau khi vấp phải sự phản đối từ các bậc phụ huynh.'
 date: 2026-12-11
 category: 'Culture'
 tags:
   [
+    'Đài Thiếu nhi EBC',
     'YOYO TV',
-    'Đông Sâm Television',
+    'EBC TV',
     'Gia đình YOYO',
     'Anh Chuối',
-    'Mộng Học Viên',
-    'Kênh thiếu nhi',
-    'Siêu cấp tổng động viên',
+    'Mộng Học Viện',
+    'Kênh trẻ em',
+    'Siêu cấp Tổng động viên',
   ]
 subcategory: '出版與媒體'
 author: 'Taiwan.md Contributors'
@@ -22,10 +23,10 @@ difficulty: 'intermediate'
 readingTime: 14
 curation: 'incubating'
 translatedFrom: 'Culture/Yoyotv.md'
-sourceCommitSha: '685ff2c2b0'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:db839f92e529ff89'
 sourceBodyHash: 'sha256:c4bebd764d922630'
-translatedAt: '2026-12-12T05:00:24+08:00'
+translatedAt: '2026-12-18T14:44:57.902921+00:00'
 ---
 
 # YOYO TV (Đài Đông Sâm): Kênh thiếu nhi đầu tiên của Đài Loan, 28 năm đồng hành cùng sự trưởng thành của trẻ thơ qua hình ảnh chú ốc sên

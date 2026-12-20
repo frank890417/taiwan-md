@@ -1,18 +1,18 @@
 ---
-title: 'Indigenous Names in Taiwan: From Personal Names to "Dou" and "Feng" — How Names Write Relationships'
-description: 'Indigenous names consist not only of personal names but may also link to parental names, clan names, house names, and life stages. The rare Saisiyat surnames "Dou" and "Feng" preserve clues from the intersection of clan names, historical registration, and family memory.'
+title: 'Indigenous Names: From Given Names to "Bean" and "Wind," How Names Record Relationships'
+description: 'The "Guidelines for the Use of Traditional Names of Taiwan''s Indigenous Peoples" released in 2025 categorizes the traditional naming systems of the 16 tribes into five structures. Rare Han-style surnames among the Saisiyat people, such as "Bean," "Wind," "Sun," and "Silk," preserve the history of clan names entering the Han-style household registration system; a 2019 study based on 2013 household registration data showed that "baba:i" corresponded to 905 people with the surname Wind, 87 with Maple, and 23 with East. Following the name-changing movement during the Japanese colonial period in 1940, the Saisiyat people adopted 97 different surnames; in May 2024, an amendment to the "Naming Act" was passed, allowing Indigenous peoples to use Indigenous scripts as standalone names.'
 date: 2026-08-15
 category: 'Culture'
 tags:
   [
-    'Indigenous peoples',
-    'traditional names',
+    'Indigenous Peoples',
+    'Traditional Names',
     'Saisiyat',
-    'clan',
-    'house name',
-    'naming culture',
-    'Indigenous language',
-    'identity',
+    'Clan',
+    'House Name',
+    'Naming Culture',
+    'Indigenous Languages',
+    'Identity',
   ]
 subcategory: '族群文化'
 author: 'Taiwan.md Contributors'
@@ -22,10 +22,10 @@ lastHumanReview: false
 readingTime: 16
 curation: 'incubating'
 translatedFrom: 'Culture/台灣原住民族姓名.md'
-sourceCommitSha: 'f024e87e7'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:44620e3fc460461f'
 sourceBodyHash: 'sha256:ac8f4909556fb877'
-translatedAt: '2026-11-19T18:14:52+08:00'
+translatedAt: '2026-12-18T15:36:34.197102+00:00'
 ---
 
 > **30-second overview:** The 2025 _Guidelines for the Adoption of Traditional Names by Taiwan's Indigenous Peoples_ summarizes the traditional naming systems of the 16 recognized groups into five structures. The portion following a personal name may be a father's name, mother's name, clan name, house name, or a form of address that changes with the birth of children. The rare Saisiyat Chinese surnames "Dou" (豆), "Feng" (風), "Ri" (日), and "Si" (絲) retain the history of clan names entering Chinese-style household registration. When reading these names, do not rush to split them into "surname + given name"; more important is recognizing which segment of kinship, house, and community relations the name points to.[^1]

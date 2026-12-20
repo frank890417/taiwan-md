@@ -1,16 +1,16 @@
 ---
-title: 'Facebook: de la fiebre del "robo de cosechas" a la doble cara de la democracia digital, la coordenada azul que define veinte años de redes sociales en Taiwán'
-description: 'En 2009, "Granja Feliz" desató la fiebre del "robo de cosechas" en Taiwán; en 2014 se convirtió en el nervio de movilización del Movimiento del Girasol. Facebook en Taiwán ha recorrido dos identidades: "infraestructura" y "campo de batalla cognitivo"; la controversia de censura de 2025 le añadió otro título: punto de partida de los "refugiados de FB".'
+title: 'Facebook: De la fiebre de los juegos de granja a la espada de doble filo de la democracia digital, el eje azul que definió dos décadas de redes sociales en Taiwán'
+description: 'Fundada en 2004 en un dormitorio de Harvard, Facebook llegó a todos los sectores demográficos de Taiwán en 2009 gracias al fenómeno de los juegos de granja. En 2014, el Movimiento del Girasol la convirtió en una plataforma de movilización para transmisiones en vivo y recaudación de suministros. Tras la apertura de la oficina de Meta en Taiwán en 2015 y su traslado a Nanshan Plaza en Taipei en 2019, las campañas de desinformación, las sospechas de manipulación de páginas de fans y las controversias sobre algoritmos la han convertido simultáneamente en una plaza de debate público y un frente de guerra cognitiva. Las disputas sobre la moderación de contenidos en 2025 provocaron una ola de aproximadamente 20,000 usuarios migrando fuera de FB; aunque su tasa de alcance a finales de año superó el 75%, su cuota de mercado ha seguido cayendo desde el 61% registrado en 2022.'
 date: 2026-05-01
 category: 'Technology'
 tags:
   [
     'Facebook',
-    'redes sociales',
-    'democracia digital',
+    'Redes sociales',
+    'Democracia digital',
     'Movimiento del Girasol',
-    'guerra cognitiva',
-    'desinformación',
+    'Guerra cognitiva',
+    'Desinformación',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-10-11T01:05:43+08:00'
+translatedAt: '2026-12-18T14:52:19.138127+00:00'
 ---
 
 > **Resumen en 30 segundos:**

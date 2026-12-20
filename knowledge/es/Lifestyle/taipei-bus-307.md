@@ -1,9 +1,9 @@
 ---
-title: '307 bus: sin tomar la autopista, lleva la infancia de mucha gente'
-description: 'La ruta 12 de Dahua Bus de 1969 se convirtió en la 307 que conecta Songshan, la estación de Taipéi, Ximending, Zhonghe y Banqiao. Sin usar autopistas, une oficinas, escuelas, mercados y el camino a casa tras la escuela. De tres secciones a dos, de Dahua Bus a la flota conjunta actual, en 2024 transportó 16,39 millones de pasajeros, dejando memorias urbanas de distintas generaciones en las calles. El artículo rastrea la evolución de la ruta, datos operativos y renovación de vehículos.'
+title: 'Autobús 307: La infancia de muchos sin necesidad de usar la autopista'
+description: 'La ruta Dayou 12 de 1969 se convirtió posteriormente en la línea conjunta 307, que conecta Songshan, la Estación de Taipéi, Ximending, Zhonghe y Banqiao. Aunque no utiliza la autopista, une zonas comerciales, oficinas, escuelas, mercados y los caminos de regreso a casa tras las clases; desde el sistema de billetes de tres tramos al de dos tramos, desde Dayou Bus hasta su gestión por Taipei Bus y Capital Bus en 2013. En 2023, durante las horas punta, pasaba cada 3 a 5 minutos, y más de la mitad de sus 59 vehículos ya eran eléctricos; en 2024, transportó aproximadamente 16.39 millones de pasajeros con unos ingresos superiores a NT$380 millones, preservando los recuerdos urbanos de diferentes generaciones en las calles.'
 date: 2026-08-21
 category: 'Lifestyle'
-tags: ['autobús', 'Taipéi', 'Nuevo Taipéi', 'infancia', 'transporte urbano']
+tags: ['autobús', 'Taipéi', 'Nueva Taipéi', 'infancia', 'transporte urbano']
 subcategory: '交通與移動'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-29T05:19:40+08:00'
+translatedAt: '2026-12-18T16:37:17.065977+00:00'
 ---
 
 ![2013 年行駛 307 路線的首都客運 027-U5](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

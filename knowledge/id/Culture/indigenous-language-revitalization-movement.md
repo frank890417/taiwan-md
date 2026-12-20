@@ -1,11 +1,11 @@
 ---
-title: 'Gerakan Revitalisasi Bahasa Suku Asli Taiwan'
-description: 'Suku Thao Taiwan hanya tersisa 4 penutur asli, namun melahirkan salah satu eksperimen revitalisasi bahasa paling intensif di dunia. Mulai dari Undang-Undang Pengembangan Bahasa Suku Asli 2017 hingga platform bahasa suku digital, sebuah penyelamatan diam-diam sedang dipercepat.'
+title: 'Gerakan Revitalisasi Bahasa Penduduk Asli Taiwan'
+description: 'Dari sekitar 26 bahasa penduduk asli yang berasal dari 16 suku di Taiwan, setidaknya 10 bahasa telah punah. Ketika tetua suku Shao, Yuan Ming-chih, wafat pada Desember 2014, dari total lebih dari 800 anggota suku, kurang dari 5 orang yang mampu berbicara bahasa Shao secara fasih, dan semuanya berusia di atas 60 tahun. Sertifikasi kemampuan bahasa suku yang dimulai sejak tahun 2005 telah diikuti oleh lebih dari 30.000 peserta; pada tahun 2017, Undang-Undang Pengembangan Bahasa Penduduk Asli menaikkan status bahasa penduduk asli menjadi bahasa nasional, dengan lebih dari 1.500 guru bahasa suku bersertifikat yang dilatih di seluruh negeri. Taman Bermain Bahasa Suku mencakup bahasa dari 16 suku, dan stasiun TV Taiwan Indigenous (TITV) yang mulai mengudara pada tahun 2005 menyiarkan konten bahasa suku selama lebih dari 20 jam setiap minggunya.'
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'Suku Asli',
+    'Penduduk Asli',
     'Revitalisasi Bahasa',
     'Pendidikan Bahasa Suku',
     'Kebijakan Bahasa',
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-05T04:46:23.659714+00:00'
+translatedAt: '2026-12-18T17:15:22.623994+00:00'
 ---
 
 # Gerakan Revitalisasi Bahasa Suku Asli Taiwan

@@ -1,16 +1,16 @@
 ---
-title: 'Ray (YouTuber)'
-description: 'Lahir 2005, siswa SMA Taiwan Hsu Chen-jui (許宸睿) meledak viral saat perjalanan belajar ke Jepang dengan kalimat "My name is Ray, I''m from Taiwan". Saat ini Twitch 2,7+ juta pengikut, YouTube 1,43 juta langganan; ia membawa paspor Taiwan, mie daging sapi, dan bubble tea ke video viral GQ AS, menandatangani Adidas meluncurkan merek pribadi RUEI, lalu mengumumkan pensiun beralih berinvestasi di klinik gigi Atlanta, menunjukkan potensi anak muda Taiwan ke dunia.'
+title: 'Ray: Remaja Taiwan yang Mengatakan "Saya dari Taiwan" di Lingkaran Live Streaming Amerika Serikat'
+description: 'Streamer amatir asal Taiwan, nama asli Xu Chenrui, lahir pada tahun 2005. Pada Juli 2023 saat melakukan perjalanan studi ke Jepang, kalimat "My name is Ray, I''m from Taiwan" membuat siswa SMA Tamkang ini mendadak populer, bergabung dengan grup streaming Amerika AMP, memiliki lebih dari 2,7 juta pengikut di Twitch dan 1,43 juta pelanggan di YouTube. Pada tahun 2025, ia menunjukkan paspor Republik Tiongkok, mi Weili Zhajiang, dan teh mutiara dalam video GQ, menandatangani kontrak dengan Adidas untuk meluncurkan merek pribadi RUEI, serta menjadi kreator Taiwan pertama yang memenangkan penghargaan "Best IRL Streamer" di The Streamer Awards, sehingga dijuluki oleh netizen sebagai "Diplomat Terkuat". Pada Oktober 2025, ia mengumumkan pengunduran dirinya dari dunia streaming untuk beralih berinvestasi di klinik gigi Atlanta, membuktikan bahwa anak muda Taiwan dapat melangkah ke luar dan dilihat oleh dunia.'
 date: 2026-03-23
 category: 'People'
 tags:
   [
     'YouTuber',
-    'streamer',
+    'Streamer',
     'Twitch',
     'Kai Cenat',
-    'kreator digital',
-    'citra internasional Taiwan',
+    'Kreator Digital',
+    'Citra Internasional Taiwan',
     'AMP',
   ]
 subcategory: '數位與媒體'
@@ -21,16 +21,16 @@ lastHumanReview: false
 readingTime: 9
 curation: 'incubating'
 translatedFrom: 'People/Ray.md'
-sourceCommitSha: '03b3aaae8'
-sourceContentHash: 'sha256:7bb33d5e90715777'
-sourceBodyHash: 'sha256:bfea2eb77a7d1c05'
-translatedAt: '2026-08-04T17:42:35+08:00'
+sourceCommitSha: 'eefa7d218d'
+sourceContentHash: 'sha256:43af240dcd6499a6'
+sourceBodyHash: 'sha256:8534564c871aadef'
+translatedAt: '2026-12-19T10:05:08.013257+00:00'
 ---
 
-# Ray (YouTuber)
+# Ray: Remaja Taiwan yang Berani Mengatakan "I'm from Taiwan" di Lingkaran Live Streaming Amerika Serikat
 
-> **Ringkasan 30 detik:**  
-> Lahir 31 Oktober 2005 di Taiwan, Hsu Chen-jui (Rayasianboy), siswa SMA Tamkang (淡江高中) di New Taipei. Juli 2023 saat perjalanan belajar ke Jepang, di depan 7-Eleven ia berani menyapa streamer AS Kai Cenat dengan "My name is Ray, I'm from Taiwan", klip itu langsung meledak viral. Ia bergabung dengan kelompok AMP, saat ini pengikut Twitch 2,7+ juta, YouTube (RAY LIVE) 1,43 juta langganan. 2025 tampil di video GQ menunjukkan paspor Taiwan dan kuliner, menandatangani Adidas meluncurkan merek pakaian pribadi RUEI, meraih penghargaan "Best IRL Streamer" di The Streamer Awards, kemudian mengumumkan pensiun beralih berinvestasi di klinik gigi Atlanta.
+> **Ringkasan 30 Detik:**  
+> Hsu Chen-jui (Rayasianboy), lahir di Taiwan pada 31 Oktober 2005, adalah seorang siswa SMA Tamkang di New Taipei. Pada Juli 2023, saat melakukan perjalanan studi ke Jepang, ia secara berani menyapa streamer Amerika Serikat, Kai Cenat, di depan sebuah 7-Eleven dengan mengatakan "My name is Ray, I'm from Taiwan", yang membuat klip tersebut viral seketika. Ia bergabung dengan grup AMP, dan saat ini memiliki lebih dari 2,7 juta pengikut di Twitch serta 1,43 juta pelanggan di YouTube (RAY LIVE). Pada tahun 2025, ia tampil dalam video GQ untuk memamerkan paspor Taiwan dan kuliner lokal, menandatangani kontrak dengan Adidas untuk meluncurkan merek pakaian pribadinya RUEI, serta memenangkan penghargaan "Best IRL Streamer" di The Streamer Awards. Ia kemudian mengumumkan pensiun untuk beralih ke investasi klinik dokter gigi di Atlanta.
 
 ## Mengapa Penting
 

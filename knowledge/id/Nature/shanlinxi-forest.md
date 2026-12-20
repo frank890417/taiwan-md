@@ -1,16 +1,16 @@
 ---
-title: 'Suluh Sawah: Bagaimana Sebuah Air Terjun Membawa Kebun Kayu Kembali ke Hutan'
-description: 'Dari dasar kedalaman di Zhushan, Nantou, pengangkutan kayu dan gempa bumi 921, hingga air terjun Songlao, burung madu Taiwan, dan pendidikan alam, bagaimana lembah Sulinxi belajar kembali untuk hidup bersama air.'
+title: 'Shanlinxi: Sebuah Air Terjun, Bagaimana Mengembalikan Hutan Penebangan ke Hutan'
+description: 'Shanlinxi terletak di Kecamatan Zhushan, Kabupaten Nantou, pada ketinggian sekitar 1.600 hingga 1.800 meter, terbentang di kedua tepi Sungai Jiazuoliao. Dahulu kawasan ini adalah hutan penebangan, pada tahun 1963 penebangan dihentikan, dan pada tahun 1980 jalan sepanjang sekitar 17 kilometer dari Xitou ke Shanlinxi selesai dibangun. Gempa bumi 21 September 1999 memutus satu-satunya jalan akses, menyebabkan kawasan tutup hingga dibuka kembali pada 2003. Pusat pendidikan alam didirikan pada 2011 dan memperoleh sertifikasi fasilitas pendidikan lingkungan pada 2012. Air Terjun Qinglong memiliki ketinggian 116 meter, dan jalur setapak menembus hutan sepanjang sekitar 1.800 meter.'
 date: 2026-08-15
 category: 'Nature'
 tags:
   [
-    'Sulinxi',
+    'Shanlinxi',
     'Nantou',
     'Zhushan',
-    'hutan',
-    'air terjun',
-    'pendidikan lingkungan',
+    'Hutan',
+    'Air Terjun',
+    'Pendidikan Lingkungan',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-05T09:38:22.152855+00:00'
+translatedAt: '2026-12-18T11:34:07.982970+00:00'
 ---
 
 ![Pemandangan hutan dan lembah Sulinxi](/article-images/nature/sun-link-sea-forest-valley.webp)

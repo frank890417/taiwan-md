@@ -1,16 +1,16 @@
 ---
-title: 'Banco Nacional de Memoria Cultural: Curaduría de la Memoria y Co-creación Cultural en la Era Digital'
-description: 'El Banco Nacional de Memoria Cultural no es solo una plataforma de archivo digital, sino una ingeniería social que lucha contra el tiempo; a través de licencias abiertas y co-creación, permite que la memoria del pueblo taiwanés se revitalice y regenere en la era digital.'
+title: 'Archivo de Memoria Cultural Nacional: Curaduría de la memoria y cocreación cultural en la era digital'
+description: 'El Ministerio de Cultura puso en marcha el Archivo de Memoria Cultural Nacional en 2017, uniendo los esfuerzos de gobiernos locales, organizaciones civiles, departamentos gubernamentales centrales y 12 museos dependientes del Ministerio de Educación para preservar la memoria popular mediante el mecanismo de «clasificar, recopilar, almacenar, recuperar y utilizar». El proyecto impulsa su transformación 2.0 con el objetivo de lograr una «plataforma amigable, contenidos temáticos y lectores internacionalizados», además de implementar el procesamiento de lenguaje natural (NLP) para mejorar las búsquedas. Plataformas de curaduría en línea como «Agencia de Viajes en el Tiempo» y «Mesa de la Isla Hiperespacial» transforman la memoria en materiales experienciales, mientras que el equilibrio entre los derechos de autor y las licencias abiertas Creative Commons sigue siendo un desafío constante.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'Banco Nacional de Memoria Cultural',
-    'Archivo Digital',
-    'Co-creación Cultural',
+    'Archivo de Memoria Cultural Nacional',
+    'Preservación digital',
+    'Cocreación cultural',
     'Memoria de Taiwán',
-    'Derechos de Autor',
-    'Cultura Popular',
+    'Derechos de autor',
+    'Cultura popular',
   ]
 subcategory: '數位與網路'
 author: 'idlccp1984'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/國家文化記憶庫.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:6f90dbf2e1df699d'
 sourceBodyHash: 'sha256:f903cddb5dedf5bd'
-translatedAt: '2026-11-04T17:47:44.896102+00:00'
+translatedAt: '2026-12-18T17:19:29.276817+00:00'
 ---
 
 > ⚡ Resumen en treinta segundos

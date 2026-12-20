@@ -621,8 +621,8 @@ def main():
         if fi.get("duplicates"):
             n = len(fi["duplicates"])
             print(f"   ⚠️ 腳註重號  {n} 篇母稿有腳註編號定義了兩次，分段引擎每次都會敗在腳註數對不上："
-                  + "、".join(f"{z}（{len(ids)} 個）" for z, ids in list(fi["duplicates"].items())[:3])
-                  + ("…" if n > 3 else ""))
+                  + "、".join(f"{z}（{len(ids)} 個）" for z, ids in list(fi["duplicates"].items())[:12])
+                  + ("…" if n > 12 else ""))
             print("      → 改母稿的編號（連同內文引用），不要重試；改完 dispatcher 下一輪自己會接")
         elif fi.get("available"):
             print("   ✅ 腳註編號  母稿沒有重複定義的腳註")

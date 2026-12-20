@@ -1,16 +1,17 @@
 ---
-title: 'Medio siglo contando Taiwán al mundo: de la revista ilustrada a la versión digital de Taiwan Panorama'
-description: 'Desde su fundación en 1976, su rebranding y expansión editorial, hasta las bases de datos digitales y los sitios multilingües, Taiwan Panorama ha utilizado imágenes, reportajes y traducción para explicar Taiwán al mundo, preservando también el material para mirar su propia historia.'
+title: 'Medio siglo contando la historia de Taiwán al mundo: desde la revista Guang Hua Pictorial hasta la revista digital Taiwan Panorama'
+description: 'En 1976, el Ministerio de Relaciones Exteriores fundó la revista Guang Hua Pictorial, que en 1978 cambió su nombre a Guang Hua y en 2006 pasó a llamarse oficialmente Taiwan Panorama. Con un núcleo editorial bilingüe (chino e inglés) en formato impreso, lanzó su primera serie de libros «Personajes Contemporáneos» en 1984, y en diciembre de 2015 añadió ediciones digitales bimestrales en indonesio, tailandés y vietnamita. La revista se distribuye en más de cien países, y sus trescientas ediciones, que suman decenas de millones de palabras, han sido recopiladas en la base de datos digital «Treasures of Taiwan». El año 2026 marca el 50.º aniversario de su fundación, y la organización conmemora medio siglo de reportajes internacionales mediante un recorrido por fotografías antiguas y una visión hacia la transformación digital.'
 date: 2026-08-27
 category: 'Culture'
 tags:
   [
-    'about',
+    'acerca de',
+    'Taiwan Panorama',
     'Taiwan Panorama',
     'revista',
     'publicación',
     'transformación digital',
-    'difusión cultural',
+    'comunicación cultural',
     'historias de Taiwán',
   ]
 subcategory: '出版與媒體'
@@ -27,10 +28,10 @@ curation: 'incubating'
 imageLicense: 'CC BY-SA 3.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:ROC_National_Central_Library_headquarters_20090801.jpg'
 translatedFrom: 'Culture/光華雜誌.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:76f9feb9b62dd8a1'
 sourceBodyHash: 'sha256:b0016f60e7fc31e0'
-translatedAt: '2026-09-08T15:54:39+08:00'
+translatedAt: '2026-12-18T16:26:45.684236+00:00'
 ---
 
 # Medio siglo contando Taiwán al mundo: de la revista ilustrada a la versión digital de Taiwan Panorama

@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-14T09:24:38+08:00'
+translatedAt: '2026-12-18T10:43:00.015189+00:00'
 ---
 
 > **30-Sekunden-Überblick:** „Seediq Bale“ ist ein historisches Epos von Wei Te-sheng aus dem Jahr 2011, das den Wushe-Zwischenfall von 1930 verarbeitet. Der Titel bedeutet auf Seediq „wahre Menschen“. Die beiden Teile „Die Sonnenflagge“ und „Die Regenbogenbrücke“ haben eine Gesamtlänge von 276 Minuten, kosteten etwa 700 Millionen NT$ und sind die teuerste Produktion der taiwanesischen Filmgeschichte. Der Atayal-Pastor Lin Ching-tai spielt den mittleren Mona Rudao; viele Hauptdarsteller sind Laien aus den indigenen Völkern. Der Film wurde im Hauptwettbewerb des 68. Venedig Filmfestivals nominiert, gewann den Golden Horse Award für den besten Spielfilm und erzielte in Taiwan einen Umsatz von etwa 810 Millionen NT$. Zudem erreichte er die engere Auswahl für den Oscar als bester fremdsprachiger Film. Er verwandelte den Wushe-Zwischenfall von zwei Zeilen im Lehrbuch in viereinhalb Stunden kollektiven Zuschauens, hinterließ aber eine unbeantwortete Frage: Wer besitzt das Recht auf die Interpretation dieser Geschichte? [^1][^3][^6][^15]
@@ -162,10 +162,11 @@ Die Kehrseite ist: Wenn der Film die einzige Quelle für das Wissen über den Wu
 
 ## Weiterführende Literatur
 
-- [Wei Te-sheng](/de/people/wei-te-sheng-taiwanese-epic-filmmaker) — Der Weg des Regisseurs von „Cape No. 7“ bis zum Venedig Filmfestival
-- [Mona Rudao](/de/people/mona-rudao) — Das Vorbild der Hauptfigur, der Wushe-Zwischenfall und das spätere Gedenken
-- [Geschichte und Anerkennungsbewegung der indigenen Völker Taiwans](/de/history/indigenous-peoples-history-and-naming-movement) — Der Kontext der offiziellen Anerkennung der Seediq im Jahr 2008
-- [Anerkennung indigener Völker](/de/politics/indigenous-name-rectification) — Die Bewegung zur offiziellen Identifizierung und institutionelle Rahmenbedingungen
+- [Wei Te-sheng](/de/people/wei-te-sheng-taiwanese-epic-filmmaker) — Der Weg des Regisseurs von „Cape No. 7“ bis zum Hauptwettbewerb in Venedig
+- [Mona Rudao](/de/people/mona-rudao) — Das Vorbild des Filmprotagonisten, der Wushe-Zwischenfall und das spätere Gedenken
+- [Geschichte und die Bewegung zur Namensgebung der indigenen Völker Taiwans](/de/history/indigenous-peoples-history-and-naming-movement) — Der Kontext der offiziellen Namensgebung der Seediq im Jahr 2008
+- [Namensgebung indigener Völker](/de/politics/indigenous-name-rectification) — Die Bewegung zur Namensgebung und ihre Institutionen
+- [Seediq](/culture/賽德克) — Die Seediq jenseits des Films: Die drei Sprachgruppen, die Migration nach dem Wushe-Zwischenfall und die offizielle Namensgebung im Jahr 2008
 
 ## Bildquellen
 

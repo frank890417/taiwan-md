@@ -1,9 +1,9 @@
 ---
-title: 'Budaya Furry Taiwan: Dari Komunitas Online ke Ruang Publik'
-description: 'Bagaimana para furry Taiwan dari komunitas online pada 2000-an bergerak ke perpustakaan kota Kaohsiung dan konvensi nasional, membangun kehidupan publik melalui penciptaan karakter, kostum, organisasi, dan kegiatan sosial.'
+title: 'Budaya Furry Taiwan: Dari Komunitas Online Menuju Ruang Publik'
+description: "Komunitas furry Taiwan mulai terbentuk secara online pada awal tahun 2000-an, dengan anggota saling terhubung melalui penciptaan karakter hewan antropomorfik. Pada 2025, Beast Unlimited menarik 3.251 peserta dan 689 peserta fursuit untuk berfoto bersama, serta mengumpulkan NT$961,500 untuk amal; edisi ketujuh pada 2024, 'Furry Tea Party', diadakan di Perpustakaan Utama Kota Kaohsiung dengan kehadiran lebih dari 300 peserta fursuit dari 13 negara. Mulai dari desain karakter daring, konferensi tahunan di hotel, kegiatan perpustakaan, hingga organisasi masyarakat, komunitas furry membawa subkultur mereka ke ruang publik."
 date: 2026-04-01
 category: 'Culture'
-tags: ['furry', 'subkultur', 'kostum', 'budaya Taiwan']
+tags: ['Furry', 'subkultur', 'fursuit', 'budaya Taiwan']
 subcategory: '次文化與青年文化'
 author: 'Taiwan.md Contributors'
 readingTime: 12
@@ -12,10 +12,10 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣獸迷文化.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7f4fc66b36800cb9'
 sourceBodyHash: 'sha256:3e6fa91c9ef25405'
-translatedAt: '2026-09-26T19:13:16+08:00'
+translatedAt: '2026-12-18T17:42:09.598232+00:00'
 ---
 
 > **30 秒 gambaran:** Furry adalah komunitas penggemar karakter hewan yang digambar seperti manusia. Studi akademis menunjukkan bahwa komunitas furry Taiwan terbentuk melalui internet pada awal 2000-an; sekitar dua puluh tahun kemudian, aktivitas telah berkembang dari penciptaan karakter online ke konvensi hotel, kolaborasi perpustakaan, dan organisasi sipil resmi. Pada tahun 2025, Infurnity mengundang 3.251 peserta, 689 orang mengenakan kostum berpartisipasi dalam foto grup, dan berhasil mengumpulkan 961.500 dolar Taiwan untuk amal. [^1]

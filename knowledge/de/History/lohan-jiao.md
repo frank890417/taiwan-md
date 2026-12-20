@@ -32,10 +32,10 @@ rationale:
   where_it_hedges: '渡台禁令的確切條文與執行年份學界仍有爭議，本文並列伊能嘉矩整理與晚近質疑，性別比只有1905年普查的可靠數字，清初比例以方志與轉述為限並標明，犯罪者單身比例來自單一研究對口供檔案的分析，不推論全體羅漢腳。'
   whos_pushing_back: '清代官員把羅漢腳寫成動亂源頭，後世俗諺又把他們寫成悲情開拓者，兩種敘事都剪掉日常勞動的一面，晚近下層社會研究以腳夫與臨時工的紀錄反駁兩者，本文採這個修正。'
 translatedFrom: 'History/羅漢腳.md'
-sourceCommitSha: 'abb6be3713'
-sourceContentHash: 'sha256:1d845e1ea7b3dab8'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:b3ac0d657eed902d'
 sourceBodyHash: 'sha256:ebf68b03d110c8f2'
-translatedAt: '2026-12-14T09:24:38+08:00'
+translatedAt: '2026-12-18T02:54:50.467365+00:00'
 ---
 
 > **30-Sekunden-Überblick:** „Luohan-jiao“ (羅漢腳) war ein umgangssprachlicher Begriff in der Qing-Zeit für männliche Vagabunden in Taiwan, die kein Land, keine Familie und keinen festen Beruf besaßen. Die Migrationsbeschränkungen erschwerten das Mitbringen von Angehörigen, was zu einem Ungleichgewicht zwischen den Geschlechtern führte. Zusammen mit dem Landmangel drängte dies eine Gruppe an den Rand der Gesellschaft: Tagsüber arbeiteten sie als Träger oder bei der Landerschließung, nachts schliefen sie an Tempelrändern oder Straßen. 1762 tauchte der Begriff erstmals in der Poesie auf; nach dem Huang-Jiao-Vorfall 1768 verband die Regierung sie mit Unruhen. Jüngere Forschungen zeigen, dass Singles in Kriminalakten nur etwa 20 % ausmachten – sie waren weder natürliche Unruhestifter noch romantische Pioniere, sondern Menschen, die von der Migrationsgesellschaft geschaffen und nicht integriert wurden. [^1][^4][^5]
@@ -156,12 +156,13 @@ Die Beweislage ist differenziert zu betrachten: Die Geschlechterverhältnisse de
 
 ## Weiterführende Literatur
 
-- [Migrationsbeschränkungen für Taiwan](/de/history/taiwan-migration-ban) — Das System der Genehmigungen und die illegale Überfahrt
-- [Lin Shuang-wen-Aufstand](/de/history/lin-shuang-wen-rebellion) — Ein Ereignis, das Luohan-jiao mit sozialen Unruhen verknüpfte
-- [Lin Shuang-wen](/de/people/lin-shuang-wen) — Anführer der Tiandihui, genannt „Kaiser der Luohan-jiao“
-- [Qing-Herrschaft](/de/history/qing-dynasty-rule) — Der historische Kontext der zweihundertjährigen Herrschaft
-- [Pingpu-Indigene](/de/history/pingpu-peoples) — Die andere Seite des Sprichworts über die Ehe zwischen Han und Indigenen
-- [Geisterfest (Zhongyuan)](/de/culture/ghost-festival-zhongyuan) — Der Kontext von religiösen Festen und Ahnenverehrung
+- [Einreiseverbot nach Taiwan](/de/history/taiwan-migration-ban) — Das System aus Passagierlisten, Verbot der Familienmitnahme und illegalen Überfahrten, das alleinreisende Männer hervorbrachte
+- [Lin-Shuangwen-Aufstand](/de/history/lin-shuang-wen-rebellion) — Das repräsentative Ereignis, bei dem Beamtenberichte die Luohan-jiao mit dem Volksaufstand in Verbindung brachten
+- [Lin Shuangwen](/de/people/lin-shuang-wen) — Der Anführer der Tiandihui, der als „Kaiser der Luohan-jiao“ bezeichnet wurde
+- [Qing-Herrschaftszeit](/de/history/qing-dynasty-rule) — Der Gesamtzusammenhang der über 200-jährigen Herrschaft der Qing über Taiwan
+- [Pingpu-Völker](/de/history/pingpu-peoples) — Die andere Hälfte in dem Sprichwort „Tangshan-Väter, aber keine Tangshan-Mütter“
+- [Geisterfest](/de/culture/ghost-festival-zhongyuan) — Das Qianggu-Ritual und die Opfer für einsame Geister, der früheste Kontext, in dem der Begriff Luohan-jiao auftauchte
+- [Blut und Tränen der Luohan-jiao-Überfahrt](/history/羅漢腳渡海血淚) — Schlepper, versiegelte Kajüten und „Wasser eingießen, freilassen, Taro pflanzen, Fische füttern“ bei der illegalen Überfahrt durch den Heishuigou
 
 ## Bildquellen
 

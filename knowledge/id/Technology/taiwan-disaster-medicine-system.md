@@ -1,15 +1,15 @@
 ---
-title: 'Ketika Gempa Datang, Siapa yang Bertugas? Kode Sistem Medis Bencana Taiwan'
-description: 'Dari Gempa 921 hingga Gempa Kuat Hualien, bagaimana Taiwan membangun jaringan medis bencana dengan Unit Gawat Darurat (UGD) sebagai inti? Keunggulan desain sistem tidak terletak pada peralatan, melainkan pada kecerdasan penentuan "siapa yang bertugas".'
+title: 'Saat Gempa Bumi Menyerang, Siapa yang Bertugas? Kunci Sistem Manajemen Bencana Medis Taiwan'
+description: 'Sistem manajemen bencana medis Taiwan, yang dibangun kembali dari reruntuhan setelah gempa bumi 921 pada tahun 1999, berpusat pada dokter gawat darurat yang bertugas 24 jam sebagai pusat komando: Undang-Undang Pencegahan dan Penanggulangan Bencana disahkan pada tahun 2000, menggabungkan tim respons cepat Jepang dan tim penyiapan besar Amerika Serikat. Dari SARS, bencana Typhoon Morakot (8/8), ledakan gas Kaohsiung, hingga COVID-19, serangkaian uji tekanan membuat sistem berevolusi; pada gempa kuat Hualien 2024, tim avan DMAT tiba di lokasi dalam 90 menit, Rumah Sakit Tzu Chi memanggil kembali 168 tenaga medis, dan untuk pertama kali menggunakan satelit orbit rendah untuk menghubungkan komunikasi di area bencana. Inti sistem tidak terletak pada peralatan, melainkan pada "siapa yang bertugas" — namun di 153 kecamatan di seluruh Taiwan, kurang dari 10 dokter praktik tersedia, yang tetap menjadi celah paling ditakuti dalam jaringan ini.'
 date: 2026-03-24
 category: 'Technology'
 tags:
   [
-    'Medis Bencana',
-    'Ilmu Kedokteran Gawat Darurat',
+    'Kedokteran Bencana',
+    'Kedokteran Gawat Darurat',
     'DMAT',
     'Kesehatan Taiwan',
-    'Telemedicine',
+    'Kedokteran Jarak Jauh',
   ]
 subcategory: '醫療體系'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣災難醫療體系.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: '02a02dd2a7'
 sourceContentHash: 'sha256:496f4a9f790f5602'
 sourceBodyHash: 'sha256:c70ae774b0edc421'
-translatedAt: '2026-11-06T21:33:57.849735+00:00'
+translatedAt: '2026-12-18T21:32:22.257520+00:00'
 ---
 
 ## Pembukaan: Keputusan Menyelamatkan Nyawa dalam 8 Menit

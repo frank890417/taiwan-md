@@ -1,17 +1,17 @@
 ---
-title: 'O Motor Perpétuo da Doação: O Experimento Social de FAB DAO e do Projeto Baiyue'
-description: 'Como um médico aposentado abriu uma nova imaginação para o bem público em Taiwan com uma bandeira "de linha de pressão". FAB DAO e o Projeto Baiyue redefiniram a essência da doação: colecionar é doar, arte é ação social.'
+title: 'O motor eterno das doações: O experimento social da FAB DAO e do Projeto Baiyue'
+description: 'Em 2022, o médico que deixou a profissão, Huang Dou Ni, e o artista de novas mídias radicado em Nova York, Wu Zhe Yu, fundaram a FAB DAO (Banco de Arte Formosa). No auge da bolha de NFT, eles tentaram transformar a arte em ação social através do conceito de "colecionar é doar". Seu "Projeto Baiyue" lançou 10.101 NFTs de arte generativa, divididos em 10.000 unidades da série %-Wanluan, 100 unidades da série %-Baiyue e a edição não comercial %-Yixian, destinando de 20% a 45% dos fundos para o financiamento público. Em 2022, o projeto foi apresentado no Ars Electronica Festival, exibindo internacionalmente os experimentos de inovação social de Taiwan na Web3.'
 date: 2026-03-24
 category: 'Art'
 tags:
   [
     'NFT',
-    'Arte Blockchain',
-    'Inovação Social',
-    'Bem Público',
-    'Arte Generativa',
-    'Picos de Taiwan',
-    'Arte Digital',
+    'Arte em blockchain',
+    'Inovação social',
+    'Filantropia',
+    'Arte generativa',
+    'Taiwan Baiyue',
+    'Arte digital',
   ]
 subcategory: 'digital-art'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-09-08T15:54:48+08:00'
+translatedAt: '2026-12-18T14:06:33.500573+00:00'
 ---
 
 # O Motor Perpétuo da Doação: O Experimento Social de FAB DAO e do Projeto Baiyue

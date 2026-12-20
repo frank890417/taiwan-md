@@ -1,19 +1,19 @@
 ---
-title: 'E-Commerce dan Pembayaran Digital Taiwan: Tiga Perang Dagang di Satu Pulau'
-description: 'Dari taruhan pengiriman 24 jam Jan Hung-tze hingga perang subsidi 30 miliar Shopee, hingga serangan roket Coupang — dua puluh tahun e-commerce Taiwan adalah sejarah siklus "inovasi lokal digoyangkan asing, lalu digoyangkan asing berikutnya".'
+title: 'E-commerce dan Pembayaran Digital Taiwan: Tiga Perang Bisnis di Sebuah Pulau'
+description: 'Pada tahun 2007, PChome milik James Hsu bertaruh pada "pengiriman 24 jam ke seluruh Taiwan", yang membuat harga sahamnya mencapai titik tertinggi sejarah sebesar NT$537 pada tahun 2015. Pada bulan Oktober tahun yang sama, Shopee memasuki pasar Taiwan dengan perkiraan subsidi yang terbakar lebih dari NT$3 miliar; pada tahun 2022, Coupang dari Korea Selatan juga masuk dengan layanan pengiriman kilat roket, dan akan mengoperasikan pusat logistik keempat di Taoyuan pada Maret 2026. momo, yang bermula dari belanja televisi, merambah ke e-commerce daring pada tahun 2005, telah mengakumulasi investasi lebih dari NT$14 miliar untuk membangun logistik, dengan pendapatan sebesar NT$112,56 miliar pada tahun 2024; pada Oktober 2024, Uni Group memperoleh 30% saham PChome. Jumlah pengguna pembayaran digital di Taiwan meningkat dari 10 juta pada tahun 2020 menjadi 34 juta pada tahun 2025.'
 date: 2026-04-06
 category: 'Technology'
 tags:
   [
-    'e-commerce',
-    'pembayaran digital',
+    'E-commerce',
+    'Pembayaran Digital',
     'Shopee',
     'momo',
     'PChome',
     'Coupang',
     'LINE Pay',
     'JKOPAY',
-    'transformasi digital',
+    'Transformasi Digital',
   ]
 subcategory: '數位與網路'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/電子商務與數位支付生態系.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:b8c4015a34b3a79e'
 sourceBodyHash: 'sha256:9120e92d38401c8e'
-translatedAt: '2026-11-17T19:24:54.627072+00:00'
+translatedAt: '2026-12-18T15:59:25.506123+00:00'
 ---
 
 # E-Commerce dan Pembayaran Digital Taiwan: Tiga Perang Dagang di Satu Pulau

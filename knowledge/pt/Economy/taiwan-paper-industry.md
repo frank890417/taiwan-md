@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan e o papel: da disputa pelo bagaço ao ciclo do papel reciclado, como o papel escreveu uma história industrial'
-description: 'Em 1917, iniciou-se a pesquisa sobre fabricação de papel a partir de bagaço de cana; em 1935, a fábrica de papel Zhongxing em Yilan entrou em operação. Como uma ilha sem autossuficiência em madeira para celulose reescreveu continuamente seu caminho na indústria do papel, do bagaço e celulose importada ao papel de pedra com carbonato de cálcio?'
+title: 'Fabricação de papel em Taiwan: da disputa pelo bagaço de cana à reciclagem, como o papel escreveu a história de uma indústria'
+description: 'Em 1917, pesquisadores começaram a buscar métodos para fabricar papel a partir do bagaço de cana; em 1935, foi fundada a Taiwan Xingye Co., Ltd. em Wujie, Yilan, que utilizava bagaço de cana e capim-elefante para polpa, sendo outrora a maior fábrica de papel de Taiwan. Após a guerra, cinco fábricas do período colonial japonês fundiram-se para formar a Taiwan Paper Industry Company; em 1979, uma nova máquina de papel concluiu os testes, com uma produção anual de 50 mil toneladas métricas. Puli chegou a ter mais de cinquenta fábricas de papel artesanal na década de 1970, exportando principalmente para o Japão e a Coreia do Sul; em 2014, o governo do condado de Yilan revitalizou a antiga área fabril como o Parque Criativo Cultural Zhongxing. Em 2024, a produção total de papel em Taiwan foi de aproximadamente 3,896 milhões de toneladas métricas.'
 date: 2026-08-17
 category: 'Economy'
 tags:
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-12-18T14:41:03.913649+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A indústria do papel em Taiwan não começou com uma floresta, mas com o bagaço deixado pelas usinas de açúcar após espremer a cana. Em 1917, pesquisadores começaram a buscar métodos para fabricar papel a partir de bagaço. Em 1935, a antecessora da fábrica de papel Zhongxing em Yilan começou a produzir celulose a partir de bagaço e _Miscanthus floridulus_, tornando-se uma grande fábrica. No pós-guerra, a indústria foi incorporada pelo Estado, recebeu ajuda americana, forneceu papel-jornal e, depois, mudou sob a pressão da celulose importada, papel reciclado e digitalização. O recente papel de pedra mistura pó mineral de carbonato de cálcio com resina, criando um novo material entre papel e plástico. Ele não precisa ser vendido como um milagre ecológico que substitui tudo, mas permite ver como a indústria do papel de Taiwan continua lidando com as restrições de matéria-prima, água, reciclagem e poluição. Hoje, ler uma folha de papel é ler como uma ilha gerencia suas próprias limitações de recursos.

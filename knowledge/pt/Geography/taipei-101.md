@@ -1,36 +1,36 @@
 ---
-title: "Taipei 101: de 'cão de guarda' a 'cobra dourada', a aposta político-económica e de feng shui de um marco"
-description: "O Taipei 101 não é apenas um edifício; é a disputa político-económica entre Chen Shui-bian e Peng Huainan, a experiência de feng shui de Li Zu-yuan, e o 'grande chefe' sob os pés de Alex Honnold. Da evolução de 59 para 101 andares, revela-se o poder e o mistério por trás desta 'bacia de tesouros'."
+title: 'Taipei 101: De "Cão de Guarda" a "Serpente Dourada", uma Aposta Política, Econômica e de Feng Shui de um Ícone'
+description: 'Durante o forte terremoto de 31 de março de 2002, o guindaste do canteiro de obras, que já estava no 56º andar, rompeu-se, vitimando cinco trabalhadores. O Taipei 101 foi o primeiro grande projeto BOT (Build-Operate-Transfer) de Taiwan; com 508 metros de altura, manteve-se como o edifício mais alto do mundo por seis anos após sua conclusão em 2004. Entre os andares 87 e 92, encontra-se um amortecedor de massa sintonizada de 660 toneladas e 5,5 metros de diâmetro, capaz de reduzir a oscilação em 30% a 40%. Em 2014, a tentativa da Ting Hsin de vender ações ao grupo malaio IOI fracassou devido à oposição do governo. O custo total de construção foi de aproximadamente NT$ 58 bilhões, com um direito de operação de 70 anos; em 2025, obteve as certificações Platinum LEED v5 e WELL v2. Em janeiro de 2026, Alex Honnold escalou o topo sem cordas em 92 minutos.'
 date: 2026-05-04
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '地標'
 tags:
   [
     'Taipei 101',
-    'Li Zu-yuan',
+    'C.Y. Lee',
     'Chen Shui-bian',
-    'arquitetura de feng shui',
+    'Arquitetura Feng Shui',
     'BOT',
-    'disputa acionária',
+    'Disputa de ações',
     'Alex Honnold',
-    'amortecedor',
-    'edifício verde',
-    'recorde mundial',
-    'fogos de ano novo',
-    'custo social',
+    'Amortecedor de massa',
+    'Arquitetura verde',
+    'Recorde mundial',
+    'Fogos de artifício de Ano Novo',
+    'Custo social',
   ]
-readingTime: 25
+subcategory: '地標'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台北101.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: '2026-07-25T03:42:45+08:00'
+translatedAt: '2026-12-18T15:47:04.947654+00:00'
 ---
 
 # Taipei 101: de "cão de guarda" a "cobra dourada", a aposta político-económica e de feng shui de um marco

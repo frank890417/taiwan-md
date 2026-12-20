@@ -1,16 +1,16 @@
 ---
-title: "O problema dos ratos em Taipé: do decreto de peste bubônica de 1896 do Governo-Geral ao hantavírus no distrito de Da'an em 2026"
-description: "Em janeiro de 2026, um homem de 70 anos no distrito de Da'an morreu de hantavírus, a primeira morte em Taiwan em 25 anos. Mas a verdadeira reviravolta ocorreu no mesmo mês com a proibição total de alimentar porcos com restos de cozinha — quando os porcos pararam de comer os restos, os ratos começaram a comer Taipé."
+title: "Infestação de ratos em Taipei: do decreto de peste bubônica do Governo-Geral em 1896 ao vírus Hantavirus no distrito de Da'an em 2026"
+description: "Em 31 de janeiro de 2026, o CDC anunciou que um homem de mais de 70 anos morreu no distrito de Da'an devido ao vírus Hantavirus, sendo o primeiro caso em Taiwan desde 2001; dois ratos de esgoto capturados próximos à residência da família testaram positivo para anticorpos. A partir de 1º do mesmo mês, devido ao primeiro surto de Peste Suína Africana ocorrido em Taichung em outubro de 2025, a criação de porcos utilizando restos de comida doméstica foi totalmente proibida; os cerca de 126 toneladas diárias de resíduos alimentares domésticos recolhidos pela equipe de limpeza de Taipei passaram a ser destinados inteiramente para compostagem ou incineração. Além disso, o Ministério da Agricultura, devido ao envenenamento de milhafres pretos, começou a cancelar gradualmente a Semana Nacional de Controle de Roedores em terras agrícolas, uma prática que durava 40 anos desde 2015."
 date: 2026-05-05
 category: 'Society'
 tags:
   [
-    'Questões urbanas',
-    'Saúde pública',
-    'Governança ambiental',
-    'Taipé',
+    'Questões Urbanas',
+    'Saúde Pública',
+    'Governança Ambiental',
+    'Taipei',
     'Animais',
-    'Restos de cozinha',
+    'Resíduos Alimentares',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T09:03:25.479670+00:00'
+translatedAt: '2026-12-18T15:21:30.459358+00:00'
 ---
 
 # O problema dos ratos em Taipé: do decreto de peste bubônica de 1896 do Governo-Geral ao hantavírus no distrito de Da'an em 2026

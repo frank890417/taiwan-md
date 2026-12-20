@@ -16,6 +16,7 @@ import {
   CONTENT_CATEGORY_FOLDERS,
 } from '../../config/categories.mjs';
 import { TAIWAN_BBOX, projectToOutline, outlineYToLat } from './taiwan-outline';
+import { recordGroup, untracked } from '../../utils/build-deps';
 
 function readJson<T = any>(relPath: string): T | null {
   try {
@@ -27,7 +28,11 @@ function readJson<T = any>(relPath: string): T | null {
 
 const memo = new Map<string, unknown>();
 function once<T>(key: string, fn: () => T): T {
-  if (!memo.has(key)) memo.set(key, fn());
+  // 頁面輸入帳：快取建立時讀到的檔記在群組裡，每個用到的頁都記這個群組。
+  // 不這樣做的話，只有第一個觸發的頁有帳，後面拿快取的頁（其他語言的首頁、
+  // /explore/、/timeline/、展廳頁）會漏記。
+  recordGroup(`home-data:${key}`);
+  if (!memo.has(key)) memo.set(key, untracked(`home-data:${key}`, fn));
   return memo.get(key) as T;
 }
 

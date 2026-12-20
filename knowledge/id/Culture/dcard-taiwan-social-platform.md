@@ -1,17 +1,17 @@
 ---
-title: 'Dcard'
-description: 'Sebuah situs web yang ditulis oleh seorang anak Tainan di asrama NTU agar ia lebih mudah berkenalan dengan teman baru, berkembang menjadi platform media sosial paling berpengaruh bagi anak muda Taiwan, lalu terus berkembang sambil menghadapi pertanyaan "apakah Dcard akan runtuh?".'
+title: 'Dcard: Dari forum gacha di asrama NTU, menjadi komunitas anonim dengan 10 juta anggota'
+description: 'Pada 2011, mahasiswa tahun kedua jurusan Manajemen Informasi NTU, Lin Yu-chin, menulis Dcard di asrama, menarik mahasiswa dengan verifikasi email kampus dan mekanisme gacha tengah malam. Perusahaan didirikan pada 2015, terpilih dalam Forbes Asia 30 Under 30 pada 2020, membuka pendaftaran untuk non-mahasiswa pada 2021, dan pada 2024 anggota melebihi 10 juta dengan pengunjung unik bulanan melebihi 22 juta, menjadi komunitas asli lokal dengan lalu lintas terbesar di Taiwan. Pada 2025, layanan di Jepang dan Malaysia dihentikan, dan pada tahun yang sama mulai bertransformasi menjadi perusahaan agen AI sebagaimana disebut Lin Yu-chin, sambil menghadapi pertanyaan tentang penurunan lalu lintas.'
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
-    'Media sosial',
-    'Startup Taiwan',
-    'Generasi muda',
-    'Forum',
-    'Anonim',
-    'Universitas',
-    'Teknologi',
+    'media sosial',
+    'startup Taiwan',
+    'generasi muda',
+    'forum',
+    'anonim',
+    'universitas',
+    'teknologi',
   ]
 subcategory: '網路與數位文化'
 author: 'Taiwan.md'
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-11-05T04:11:49.930096+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-19T09:54:04.862314+00:00'
 ---
 
-# Dcard
+# Dcard: Dari Forum Tarik Kartu Asrama NTU Menjadi Komunitas Anonim 10 Juta Anggota
 
 ## Ringkasan 30 Detik
 

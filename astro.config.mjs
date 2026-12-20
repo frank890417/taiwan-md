@@ -415,6 +415,61 @@ const shardPagesRecorder = {
   },
 };
 
+/**
+ * 只產指定的頁（增量建置的原型，scripts/core/build-incremental.mjs 用）。
+ * TWMD_ONLY_PAGES 指向 plan.json（verify-build-deps.mjs plan 產的）：
+ *   pages＝上一次的帳算出來「輸入有變」的頁；ledgerPages＝上一次有產的全部頁。
+ * 這次要產的＝pages，加上「上一次沒有的路徑」（新頁一律產）。沒設時這個整合不存在。
+ * 只縮「要產哪些路徑」，路由與打包照舊，所以 _astro 資產跟全站建置是同一批。
+ * 另外把這一份的全部路徑寫到 <TWMD_SHARD_PAGES_OUT>.all，給合併後算刪除的頁用。
+ */
+/** @type {import('astro').AstroIntegration} */
+const onlyPagesFilter = {
+  name: 'twmd-only-pages',
+  hooks: {
+    'astro:build:start': ({ setPrerenderer }) => {
+      // Astro 給的頁面路徑沒有結尾斜線（/about），帳裡有（/about/）：比對前統一去掉
+      const norm = (/** @type {string} */ p) => {
+        let q = p;
+        try {
+          q = decodeURI(p);
+        } catch {}
+        q = q.normalize('NFC');
+        return q.length > 1 && q.endsWith('/') ? q.slice(0, -1) : q;
+      };
+      /** @type {{ pages: string[], ledgerPages: string[] }} */
+      const plan = JSON.parse(
+        readFileSync(String(process.env.TWMD_ONLY_PAGES), 'utf8'),
+      );
+      const want = new Set(plan.pages.map(norm));
+      const known = new Set(plan.ledgerPages.map(norm));
+      setPrerenderer((def) => ({
+        ...def,
+        async getStaticPaths() {
+          // Astro 7.4 起可能回 { paths, metadata }（帶圖片資訊），之前是陣列
+          /** @type {any} */
+          const res = await def.getStaticPaths();
+          /** @type {{ pathname: string, route: { type: string } }[]} */
+          const all = Array.isArray(res) ? res : res.paths;
+          const kept = all.filter((x) => {
+            const p = norm(x.pathname);
+            return want.has(p) || !known.has(p);
+          });
+          if (process.env.TWMD_SHARD_PAGES_OUT)
+            writeFileSync(
+              `${process.env.TWMD_SHARD_PAGES_OUT}.all`,
+              JSON.stringify(all.map((x) => [x.pathname, x.route.type])),
+            );
+          console.log(
+            `[only-pages] 全部 ${all.length} 條路徑，這次只產 ${kept.length} 條`,
+          );
+          return Array.isArray(res) ? kept : { ...res, paths: kept };
+        },
+      }));
+    },
+  },
+};
+
 export default defineConfig({
   site: 'https://taiwan.md',
   ...(IS_SHARD
@@ -429,6 +484,7 @@ export default defineConfig({
     // 要排在 sitemap 前面：sitemap 會就地改寫 pages 裡的 pathname
     ...(IS_SHARD ? [shardPagesRecorder] : []),
     ...(process.env.TWMD_DEPS_OUT ? [depsLedgerWriter] : []),
+    ...(process.env.TWMD_ONLY_PAGES ? [onlyPagesFilter] : []),
     sitemap({
       changefreq: 'weekly',
       priority: 0.7,

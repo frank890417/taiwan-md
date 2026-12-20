@@ -1,6 +1,6 @@
 ---
-title: 'Sound Has No Address: How Taiwan’s Radio Evolved from a State Megaphone to a Local Public Space'
-description: 'Tracing the receiver’s journey from the 1925 experimental broadcasts and colonial broadcasting bureaus to the post-war "Voice of Taiwan," martial-law private stations, and underground radio, this article follows how the radio transmitted not only government decrees and songs, but also the local experiences that were difficult to silence.'
+title: 'Voices Without Addresses: How Broadcasting in Taiwan Transformed from a State Megaphone into a Local Public Space'
+description: 'In June 1925, the Governor-General''s Office of Taiwan conducted a ten-day experimental broadcast to commemorate its 30th anniversary; by 1927, there were only 128 registered radio listening licenses. The Taipei Broadcasting Station was established in 1928, and the Taiwan Broadcasting Association began operations in 1931. After World War II, in June 1946, the Taiwan Broadcasting Station launched "Voice of Taiwan," and by late 1947, the second radio station operated entirely in Hokkien. Registered radios grew to approximately 50,000 units in 1952 and exceeded 1 million by 1962. Despite the martial law period, more than twenty private radio stations existed, and in 1993, the underground station "Voice of Taiwan" pioneered listener call-in programs.'
 date: 2026-08-20
 category: 'History'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Broadcasting History',
     'Media History',
     'Martial Law',
-    'Taiwanese Language',
+    'Taiwanese Hokkien',
     'Popular Culture',
   ]
 subcategory: '媒體與社會'
@@ -25,10 +25,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/台灣廣播史.md'
-sourceCommitSha: 'ef8369eef'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:83934ab33e775cb3'
 sourceBodyHash: 'sha256:9b5ab13cba09c99e'
-translatedAt: '2026-11-06T12:53:17.806201+00:00'
+translatedAt: '2026-12-18T17:37:55.427125+00:00'
 ---
 
 # Sound Has No Address: How Taiwan’s Radio Evolved from a State Megaphone to a Local Public Space

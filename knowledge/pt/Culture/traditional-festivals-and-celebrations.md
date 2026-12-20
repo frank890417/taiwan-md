@@ -1,212 +1,216 @@
 ---
-title: 'Quando a peste se dissipou, os fogos tornaram-se tradição: A evolução inesperada da cultura festiva de Taiwan'
-description: 'A história da evolução inesperada das festividades de Taiwan: o Yanshui Beehive Fireworks originou-se dos fogos de artifício usados para combater epidemias em 1885 e, 140 anos depois, foi listado pela Discovery como um dos dez festivais mais perigosos do mundo; a peregrinação da Mazu de Dajia teve as suas rotas de Meizhou cortadas pela Guerra Sino-Japonesa, mudando para Xingang e criando uma jornada de nove dias e oito noites que atrai 2 milhões de pessoas anualmente, enquanto a peregrinação de Baishatun deixa até mesmo o trajeto nas mãos da própria Mazu; o churrasco do Festival do Meio Outono é uma nova tradição impulsionada por publicidade na década de 1980, sendo que hoje 87% das famílias o praticam. As festividades de Taiwan sobrevivem através de constantes reescritas.'
+title: 'Quando a peste se dissipa, os fogos tornam-se tradição: a evolução inesperada da cultura festiva de Taiwan'
+description: 'A história da evolução inesperada das festividades em Taiwan: o Yanshui Beehive Fireworks originou-se de fogos contra a peste em 1885 e, 140 anos depois, foi classificado pela ABC australiana como um dos dez festivais mais perigosos do mundo; a peregrinação de Mazu de Dajia, interrompida pela Guerra Sino-Japonesa, criou uma rota de 300 km em Taiwan; o churrasco de Meio do Outono é uma nova tradição impulsionada por publicidade nos anos 1980. As festividades de Taiwan sobrevivem através da constante reescrita.'
 date: 2026-03-24
 category: 'Culture'
 tags:
   [
     'Festivais Tradicionais',
     'Folclore',
-    'Procissão de Mazu',
+    'Peregrinação de Mazu',
     'Yanshui Beehive Fireworks',
-    'Festival da Primavera',
-    'Churrasco do Meio Outono',
+    'Ano Novo Lunar',
+    'Churrasco de Meio do Outono',
   ]
 subcategory: '宗教與民俗'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
 readingTime: 12
 featured: true
-lastVerified: 2026-03-24
+lastVerified: 2026-12-18
 lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/傳統節慶與慶典.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:55e2604caefc9359'
-sourceBodyHash: 'sha256:07a60df05ee1ce0d'
-translatedAt: '2026-12-17T02:38:38.394239+00:00'
+sourceCommitSha: '4cf8dde9ce'
+sourceContentHash: 'sha256:d6e386f1d76f2803'
+sourceBodyHash: 'sha256:247e2c886da4dda2'
+translatedAt: '2026-12-19T11:53:25+08:00'
 ---
 
-# Quando a Peste se Dissipa, os Fogos de Artifício Viram Tradição: A Evolução Inesperada da Cultura Festiva de Taiwan
+# Quando a peste se dissipa, os fogos tornam-se tradição: a evolução inesperada da cultura festiva de Taiwan
 
-> **Resumo de 30 segundos:** Em 1885, a cidade de Yanshui, em Tainan, soltou foguetes para combater uma epidemia de cólera; 140 anos depois, esse ritual de cidadezinha evoluiu para um dos "dez festivais mais perigosos do mundo"; a peregrinação original de Mazu de Dajia a Meizhou, a pé, teve sua rota marítima cortada pela Guerra Sino-Japonesa de 1894-1895, criando acidentalmente uma rota de peregrinação de 300 km em Taiwan. O mais fascinante na cultura festiva tradicional de Taiwan não está em "manter a tradição", mas na sua capacidade de evoluir inesperadamente.
+> **Resumo em 30 segundos:** Em 1885, a cidade de Yanshui, em Tainan, utilizou fogos de artifício para afastar o mal e combater o surto de cólera; 140 anos depois, este ritual local evoluiu para um dos "dez festivais mais perigosos do mundo". A peregrinação de Mazu de Dajia, que originalmente era feita a pé rumo a Meizhou, acabou por criar uma rota de peregrinação de 300 km em Taiwan após a Guerra Sino-Japonesa interromper as rotas marítimas. O ponto mais fascinante das festividades tradicionais de Taiwan não é o "manter a tradição", mas sim a sua capacidade de evoluir inesperadamente.
 
-A cultura festiva de Taiwan é uma história de evolução viva. De uma celebração pirotécnica nascida da peste, a uma rota de peregrinação desviada pela guerra, até uma cultura de churrasco popularizada pela publicidade — estas "tradições" quase todas se originam de algum acidente ou crise, para depois desenvolver vida própria no tempo.
+A cultura festiva de Taiwan é uma história viva de evolução. De celebrações com fogos de artifício nascidas de epidemias, a rotas de peregrinação alteradas por guerras, até à cultura do churrasco popularizada pela publicidade — estas "tradições" quase sempre derivam de algum imprevisto ou crise e, com o tempo, desenvolvem a sua própria vitalidade.
 
 > **📝 Nota do Curador**
-> Tendemos a pensar que tradição é sabedoria antiga imutável. Mas os festivais de Taiwan nos dizem:
-> A verdadeira tradição não é peça de museu, é organismo vivo — adapta-se, sofre mutação, encontra novas formas de sobreviver na crise.
+> Costumamos pensar que a tradição é uma sabedoria antiga e imutável. Mas as festividades de Taiwan ensinam-nos que:
+> A verdadeira tradição não é uma peça de museu, mas um organismo vivo — ela adapta-se, sofre mutações e encontra novas formas de sobrevivência em tempos de crise.
 
-## Quando Foguetes Viram "Chuva de Explosivos": Os 140 Anos de Evolução dos Fogos de Artifício de Yanshui
+## Quando os fogos se tornam uma "chuva de explosivos": os 140 anos de evolução do Yanshui Beehive Fireworks
 
-### O Desespero e o Enxofre de 1885
+### O desespero e o enxofre de 1885
 
-Em 1885 (11º ano de Guangxu), a cólera grassava em Yanshui, Tainan, com mortes aumentando diariamente. Na época não havia antibióticos, nem vacinas, só desespero. Os moradores suplicaram ao Imperador Guan (Guan Sheng Di Jun) no Templo Wu, e a instrução da divindade foi simples: que sua liteira saísse em procissão do 13º ao 15º dia do primeiro mês lunar, soltando foguetes ao longo do caminho, usando fumaça de enxofre e salitre para expulsar a peste.
+Em 1885 (o 11º ano do reinado de Guangxu), a cólera assolava a cidade de Yanshui, em Tainan, com um número crescente de mortos. Naquela época não havia antibióticos nem vacinas, apenas o desespero. Os residentes rezaram ao Deus Guan Sheng Di Jun no Templo Wu, e a instrução divina foi simples: que o palanquim sagrado percorresse as ruas entre os dias 13 e 15 do primeiro mês lunar, disparando fogos de artifício ao longo do caminho, usando fumo de enxofre e salitre para expulsar a peste.
 
-Naquele ano, a peste realmente recuou.
+Naquele ano, a epidemia realmente recuou.
 
-> **⚠️ Ponto de Controvérsia**
-> Do ponto de vista da medicina moderna, o recuo da peste pode ter relação com mudança sazonal, imunidade natural e outros fatores.
-> Mas para os moradores de Yanshui em 1885, os foguetes salvaram suas vidas — aí reside o poder do ritual.
+> **⚠️ Ponto de debate**
+> Do ponto de vista da medicina moderna, o fim da epidemia pode ter estado relacionado com mudanças sazonais ou imunidade natural.
+> Mas para os habitantes de Yanshui em 1885, os fogos salvaram as suas vidas — é aí que reside o poder do ritual.
 
-### Dos Fogos de Fileira aos "Fogos-Abelha": Upgrade Tecnológico do Pós-Guerra
+### Dos fogos em série ao "Beehive" (Colmeia): a atualização tecnológica da Segunda Guerra Mundial
 
-Após o fim da Segunda Guerra Mundial em 1945, um novo tipo de foguete chamado "fogo-abelha" (foguete de subida) apareceu em Taiwan. Comparado aos fogos de fileira tradicionais, o fogo-abelha voa mais longe, explode mais alto e é mais perigoso.
+Após o fim da Segunda Guerra Mundial, em 1945, um novo tipo de fogo de artifício chamado "Beehive" (Chongtianpao/foguetes ascendentes) apareceu em Taiwan. Comparado aos fogos tradicionais em série, o Beehive voa distâncias maiores, tem um som mais estrondoso e é muito mais perigoso.
 
-Nos anos 1980, alguém começou a montar milhares de fogos-abelha em "castelos de fogo" — torres de lançamento pirotécnico semelhantes a armas de campo de batalha. Em 1984, os castelos ganharam formas estilizadas, ogivas plásticas substituíram as de papel, e os efeitos sonoros e luminosos tornaram-se mais impactantes.
+Nos anos 1980, começaram a ser montadas milhares de unidades de Beehive em "Cidades de Fogos" — plataformas de lançamento que parecem armas de campo de batalha. Em 1984, estas estruturas tornaram-se mais estilizadas, com pontas de plástico a substituir as de papel, tornando o efeito visual e sonoro ainda mais impactante.
 
-**Os Fogos de Artifício de Yanshui hoje**: um castelo pode comportar dezenas de milhares de fogos-abelha; participantes devem usar equipamento de proteção completo, recebendo o "batismo" da divindade sob o "bombardeio" de milhares de foguetes simultâneos. O Discovery Channel o listou entre os "dez festivais mais perigosos do mundo".
+**O Yanshui Beehive Fireworks de hoje**: Uma "Cidade de Fogos" pode conter dezenas de milhares de foguetes, e os participantes devem usar equipamento de proteção completo para receber a "bênção" divina sob uma chuva de explosões. A emissora australiana ABC classificou-o como um dos dez festivais mais perigosos do mundo, ocupando o 3º lugar[^10].
 
-| Década | Tipo de Fogos                          | Perigo  | Status Internacional                    |
-| ------ | -------------------------------------- | ------- | --------------------------------------- |
-| 1885   | Fogos tradicionais                     | Baixo   | Ritual local de expulsão de peste       |
-| 1945   | Fogo-abelha (ogiva de papel)           | Médio   | Atividade característica de cidadezinha |
-| 1984   | Fogo-abelha (ogiva plástica) + castelo | Alto    | Festival famoso em toda Taiwan          |
-| 2000s  | Arranjos de castelos com 100 mil fogos | Extremo | Festival perigoso de nível mundial      |
+| Época | Tipo de Fogo de Artifício                     | Nível de Perigo | Estatuto Internacional      |
+| ----- | --------------------------------------------- | --------------- | --------------------------- |
+| 1885  | Fogos tradicionais                            | Baixo           | Ritual local contra a peste |
+| 1945  | Beehive (ponta de papel)                      | Médio           | Atividade regional típica   |
+| 1984  | Beehive (ponta de plástico) + Cidade de Fogos | Alto            | Celebração famosa em Taiwan |
+| 2000s | Matrizes de 100.000 foguetes                  | Altíssimo       | Festival de perigo mundial  |
 
-> **✦** "Os foguetes soltados há 140 anos para sobreviver, hoje são soltos por adrenalina. O medo da morte virou celebração da sobrevivência."
+> **✦** "Os fogos disparados há 140 anos para sobreviver tornaram-se hoje uma aventura procurada pelo estímulo. O medo da morte transformou-se numa celebração da vida."
 
-## Uma peregrinação desviada pela guerra: a rota de 300 km de Mazu em Taiwan
+## Uma peregrinação alterada pela guerra: a rota de 300 km de Mazu em Taiwan
 
 ### De Meizhou a Beigang: a reviravolta inesperada da Guerra Sino-Japonesa
 
-Em 1730, Lin Yong-xing, um nativo de Meizhou, Fujian, levou o culto a Mazu para Dajia e, a cada 12 anos, organizava grupos para retornar ao Pavilhão Chaotian em Meizhou para realizar as oferendas. Essa tradição de peregrinação transoceânica durou mais de 150 anos.
+Em 1730, Lin Yong-xing, de Meizhou (Fujian), trouxe o culto de Mazu para Dajia. A cada 12 anos, organizava-se um grupo para regressar ao Templo Chaotian em Meizhou para a peregrinação. Esta tradição transmarina durou mais de 150 anos.
 
-Até a Guerra Sino-Japonesa de 1895.
+Até à Guerra Sino-Japonesa de 1895.
 
-Após a cessão de Taiwan ao Japão, o bloqueio político entre os dois lados do estreito fez com que o porto de Da'an fosse desativado, interrompendo o transporte marítimo. A peregrinação de Mazu em Dajia foi forçada a mudar de rota: a peregrinação transoceânica tornou-se terrestre, e o destino mudou de Meizhou, em Fujian, para o Templo Chaotian em Beigang, Yunlin.
+Após a cessão de Taiwan ao Japão, as barreiras políticas entre os dois lados do estreito e o encerramento do porto de Da'an cortaram as rotas marítimas. A peregrinação de Mazu de Dajia foi forçada a mudar: de uma jornada transmarina para uma rota terrestre, com o destino alterado de Meizhou (Fujian) para o Templo Chaotian em Beigang (Yunlin).
 
-### Uma nova reviravolta em 1988: de Beigang para Xingang
+### A nova reviravolta de 1988: de Beigang a Xinggang
 
-Em 1988, devido a uma "disputa de legitimidade" com o Templo Chaotian de Beigang, o Templo Zhenlan de Dajia alterou novamente sua rota de peregrinação — de Beigang para o Templo Fengtian em Xingang, Chiayi. Essa mudança criou inesperadamente a exclusiva "rota de peregrinação de 300 km" de Taiwan:
+Em 1988, devido a uma "disputa de legitimidade" com o Templo Chaotian de Beigang, o Templo Zhenlan de Dajia alterou novamente a sua rota — passando de Beigang para o Templo Fengtian em Xinggang (Chiayi). Esta mudança criou inesperadamente a única "rota de peregrinação de 300 km" de Taiwan:
 
-**Rota da Peregrinação de Mazu em Dajia**: Dajia (Taichung) → Changhua → Yunlin → Xingang (Chiayi). São nove dias e oito noites que atravessam 21 municípios em quatro condados, passando por quase cem templos.
+**Rota da Peregrinação de Mazu de Dajia**: Dajia (Taichung) → Changhua → Yunlin → Xinggang (Chiayi). São nove dias e oito noites, atravessando 21 municípios em 4 condados e passando por quase cem templos.
 
-### De 3 mil para 2 milhões de pessoas: a explosão moderna da peregrinação
+### De 3 mil a 2 milhões de pessoas: a explosão moderna da peregrinação
 
-- **1730–1895**: Peregrinação transoceânica, escala de centenas de pessoas.
-- **1900–1988**: Peregrinação terrestre para Beigang, participação de dezenas de milhares de pessoas.
-- **Após 1988**: Rota de Xingang, atraindo 2 milhões de pessoas anualmente.
+- **1730-1895**: Peregrinação transmarina, escala de centenas de pessoas.
+- **1900-1988**: Peregrinação terrestre para Beigang, participação de dezenas de milhares.
+- **Pós-1988**: Rota de Xinggang, com uma estimativa de cerca de 2 milhões de participações anuais ao longo do percurso (estimativa da Direção de Cultura de Taichung, incluindo atividades periféricas; cerca de 300 mil participantes no percurso completo)[^11].
 
-Em 2008, a peregrinação de Mazu em Dajia foi designada como um Patrimônio Cultural Imaterial Nacional importante. O _Discovery Channel_ a descreveu como um dos "três maiores eventos religiosos do mundo" (ao lado da Missa de Natal no Vaticano e da peregrinação islâmica a Meca).
+Em 2008, a peregrinação de Mazu de Dajia foi designada como uma atividade folclórica importante pelo Conselho de Conservação do Património Cultural e, em 2011, foi elevada a Património Cultural Nacional (Património Imaterial). O Discovery Channel descreve-a como um dos "três grandes eventos religiosos do mundo" (ao lado da Missa de Natal no Vaticano e da peregrinação islâmica a Meca).
 
-> **💡 Você sabia?**
-> A peregrinação de Mazu em Baishatun é ainda mais misteriosa: não possui uma rota fixa, pois o trajeto é decidido inteiramente pela "vontade de Mazu". Essa "navegação divina" atrai um grande número de jovens, crescendo de 3 mil para 100 mil participantes em 20 anos.
+> **💡 Sabia que?**
+> A peregrinação de Mazu de Baishatun é ainda mais misteriosa: não tem uma rota fixa, sendo o caminho decidido inteiramente pela "vontade de Mazu". Esta "navegação divina" atrai uma enorme quantidade de jovens; em 2026, o número de inscritos para carregar as lanternas atingiu os 464 mil, um crescimento de mais de 150 vezes nos últimos 25 anos[^12].
 
-## As Mutações Taiwanesas dos Três Grandes Festivais do Calendário Lunar
+## As variações taiwanesas dos três grandes festivais lunares
 
-### Ano Novo Lunar: Evolução do Feriado de 3 para 9 Dias
+### Ano Novo Lunar: a evolução das férias de três para nove dias
 
-A extensão do feriado de Ano Novo Lunar em Taiwan reflete a transformação social:
+A extensão das férias do Ano Novo Lunar em Taiwan reflete as mudanças sociais:
 
-- **Anos 1950**: Do 1º ao 3º dia do 1º mês lunar, total 3 dias
-- **Anos 1970**: Ajuste com fins de semana, cerca de 5-6 dias
-- **Pós-2000**: Sistema de "feriadão de 9 dias" institucionalizado
+- **Anos 1950**: Do 1º ao 3º dia do primeiro mês lunar, totalizando 3 dias.
+- **Anos 1970**: Ajustes para coincidir com o fim de semana, cerca de 5 a 6 dias.
+- **Pós-2000**: Com os ajustes de fins de semana e dias de compensação, as férias do Ano Novo chegam frequentemente a 7 ou 9 dias, dependendo do calendário de cada ano.
 
-**Cultura de Ano Novo exclusiva de Taiwan**:
+**Cultura única do Ano Novo em Taiwan**:
 
-- **Retorno retrô do Yuanxiao vs. Tangyuan**: A partir de 2025, lojas de departamento relançaram o "Yuanxiao laminado" tradicional (recheio umedecido rolado em farinha de arroz glutinoso, casca em camadas), distinguindo-o do moderno "Tangyuan recheado"
-- **Numerologia dos envelopes vermelhos**: Preferência por números auspiciosos como 600, 800, 1200; evita-se 4, 7 e outros azarados
-- **Prato obrigatório "vegetal da longevidade" (mostarda)**: Simboliza vida longa; não pode ser cortado durante o Ano Novo
+- **O regresso retro do Festival das Lanternas vs. Tangyuan**: A partir de 2025, os grandes armazéns voltaram a lançar o tradicional "Yuanxiao rolado" (onde o recheio é mergulhado em água e depois rolado em farinha de arroz glutinoso, criando uma camada exterior texturizada), distinguindo-se do moderno "Tangyuan cozido".
+- **Numerologia dos envelopes vermelhos**: Preferência por números auspiciosos como 600, 800 ou 1200, evitando números considerados azarados como o 4 ou o 7.
+- **O prato obrigatório de Ano Novo, "Changniancai"** (mostarda chinesa): Simboliza longevidade e não deve ser cortado durante as celebrações.
 
-### Festival do Meio do Outono: 1982, Ano Um do Churrasco
+### Festival de Meio do Outono: o ano inaugural do churrasco (1982)
 
-A cultura de churrasco no Festival do Meio do Outono em Taiwan não é tradição antiga, mas "acidente publicitário" dos anos 1980:
+A cultura do churrasco no Meio do Outono em Taiwan não é uma tradição antiga, mas um "acidente publicitário" dos anos 1980:
 
-1. **1982**: Exportação de grelhas de Xinzhu em baixa, fabricantes voltam-se para o mercado interno
-2. **1986**: Wan Jia Xiang lança comercial de TV "Uma casa churrasca, dez mil casas perfumadas"
-3. **1987**: Molho de soja Kimlan segue com série "Molho de Churrasco Kimlan"
-4. **Anos 1990**: Churrasco do Meio do Outono torna-se fenômeno nacional
+1. **1982**: Com a baixa procura de exportação de fornos de Hsinchu, os fabricantes voltaram-se para o mercado interno.
+2. **1986**: A marca Wanjiaxiang lançou o anúncio televisivo "Uma família faz churrasco, dez mil famílias sentem o aroma".
+3. **1987**: A marca de molho Jinlan seguiu o exemplo com a série de anúncios "Molho para Churrasco Jinlan".
+4. **Anos 1990**: O churrasco de Meio do Outono tornou-se um fenómeno generalizado em Taiwan.
 
-**Resultado de 40 anos de evolução**: Hoje 87% das famílias taiwanesas fazem churrasco no Festival do Meio do Outono; essa "nova tradição" já é mais difundida que muitos costumes antigos.
+**Resultado de 40 anos de evolução**: Numa pesquisa de uma agência de empregos em 2014, cerca de 74% dos trabalhadores entrevistados com planos para o festival faziam churrasco. Recentemente, não existem estatísticas oficiais, mas acredita-se que a tendência esteja a diminuir gradualmente[^13]. Esta "nova tradição" chegou a ser mais popular do que muitos costumes antigos.
 
-### Festival do Barco-Dragão: De Homenagem a Poeta a Esporte Internacional de Barco-Dragão
+### Festival do Barco Dragão: de memorial de um poeta ao desporto internacional
 
-As regatas de barco-dragão em Taiwan evoluíram de ritual em memória de Qu Yuan para esporte competitivo com projeção internacional:
+As competições de barcos dragão em Taiwan evoluíram de um ritual para homenagear Qu Yuan para um desporto com competitividade internacional:
 
-- **Período tradicional**: Remada nos rios Keelung e Tamsui em memória de Qu Yuan
-- **Período competitivo**: Anos 1970, vários condados/cidades passam a organizar competições formais
-- **Período internacional**: Equipes taiwanesas destacam-se em campeonatos mundiais; o barco-dragão torna-se veículo de diplomacia cultural
+- **Período Tradicional**: Corridas nos rios Keelung e Tamsui para homenagear Qu Yuan.
+- **Período Competitivo**: A partir dos anos 1970, as cidades começaram a organizar competições formais.
+- **Período Internacional**: As equipas de barcos dragão de Taiwan têm um excelente desempenho nos campeonatos mundiais, tornando o desporto um veículo de diplomacia cultural para Taiwan.
 
-> **📊 Fonte de Dados**
-> Segundo estatísticas da Administração de Turismo do Ministério dos Transportes, anualmente o período do Festival do Barco-Dragão atrai mais de 500 mil visitantes às regatas em toda Taiwan.
-> Destacam-se a Regata do Rio Ai e a Regata do Rio Dongshan, já eventos turísticos de nível internacional.
+## Festividades Indígenas: o diálogo entre o antigo e o moderno
 
-## Festivais Indígenas: Diálogo entre Antigo e Moderno
+### Festival da Colheita dos Amis (Fengnian): a transmissão moderna das hierarquias etárias
 
-### Festival da Colheita Amis: Transmissão Moderna do Sistema de Classes Etárias
+O Festival da Colheita dos Amis (entre julho e setembro, época da colheita do milhete) não é apenas uma celebração da abundância, mas também uma demonstração do sistema de hierarquia por idade:
 
-O Festival da Colheita Amis (julho-setembro, época da colheita de milho) não é só celebração de fartura, mas exibição do sistema de classes etárias:
+**Sistema tradicional de hierarquia**:
 
-**Sistema tradicional de classes**:
+- **Grupo dos Rapazes** (antes dos 18 anos): Usam saias curtas e cintos, aprendendo a cultura básica.
+- **Grupo dos Jovens** (18-35 anos): Usam trajes completos e assumem a responsabilidade de guardiões da tribo.
+- **Grupo dos Adultos** (35-50 anos): Participantes nas decisões da tribo.
+- **Grupo dos Anciãos** (acima de 50 anos): Guias na transmissão cultural.
 
-- **Grupo dos adolescentes** (antes dos 18): Usam saia curta, faixa abdominal, aprendem cultura básica
-- **Grupo dos jovens** (18-35 anos): Usam traje completo, assumem responsabilidade de guarda da aldeia
-- **Grupo da meia-idade** (35-50 anos): Participam nas decisões da aldeia
-- **Grupo dos anciãos** (50+): Orientam a transmissão cultural
+**Desafios e adaptação moderna**: Muitos jovens Amis trabalham nas cidades e só conseguem "subir de nível" na hierarquia quando regressam à aldeia durante o festival. Esta "participação migratória" acaba por reforçar a função de identidade do festival.
 
-**Desafios e adaptações modernos**: Muitos jovens Amis trabalham nas cidades, só podendo "voltar para subir de classe" durante o Festival. Essa "participação sazonal" paradoxalmente fortalece a função identitária do festival.
+### Festival do Peixe Voador dos Tao (Yami): a sabedoria do ecossistema marinho
 
-### Festival do Peixe-Voador Tao: Sabedoria Ecológica Oceânica
-
-O Festival do Peixe-Voador Tao em Lanyu (fevereiro-junho) demonstra a sabedoria ecológica de um povo insular: através de complexo sistema de tabus controla-se a captura, mantendo o equilíbrio marinho. Esse sistema tradicional de gestão ecológica tem seu valor redescoberto na conservação marinha moderna.
+O Festival do Peixe Voador dos Tao na Ilha de Lanyu (entre fevereiro e junho) demonstra a sabedoria ecológica dos povos insulares: através de um complexo sistema de tabus, controlam o volume de pesca para manter o equilíbrio do ecossistema marinho. Este sistema tradicional de gestão ecológica tem sido redescoberto pelo seu valor pela conservação marinha moderna.
 
 > **📝 Nota do Curador**
-> Festivais indígenas nos lembram: festivais não são só "entretenimento" ou "turismo",
-> carregam funções complexas de organização social, conhecimento ecológico, identidade.
-> Essas funções encontram novas formas de expressão na sociedade moderna, em vez de desaparecer.
+> As festividades indígenas lembram-nos que os festivais não são apenas "entretenimento" ou "turismo";
+> Eles carregam funções complexas como organização social, conhecimento ecológico e identidade.
+> Estas funções encontram novas formas de expressão na sociedade moderna, em vez de desaparecerem.
 
-## A Lógica Taiwanesa por Trás dos Festivais
+## A lógica de Taiwan por trás das festividades
 
-### Capacidade de Transformar Crise em Celebração
+### A capacidade de transformar crises em celebrações
 
-O mais especial na cultura festiva de Taiwan é a capacidade de "transformar crise":
+O que torna a cultura festiva de Taiwan especial é a sua capacidade de "transformação de crise":
 
-- Peste → Festival dos Fogos de Artifício
-- Bloqueio político → Nova rota de peregrinação
-- Dificuldade econômica → Cultura de churrasco
-- Choque da modernização → Revitalização cultural indígena
+- Epidemia $\rightarrow$ Celebração com fogos (Beehive)
+- Barreiras políticas $\rightarrow$ Novas rotas de peregrinação
+- Dificuldades económicas $\rightarrow$ Cultura do churrasco
+- Impacto da modernização $\rightarrow$ Revitalização da cultura indígena
 
-### Traço Cultural "Mestiço" em vez de "Puro"
+### Uma característica cultural "híbrida" em vez de "pura"
 
-Festivais taiwaneses raramente são "puros" na transmissão, são "mestiços" de múltiplas influências:
+Os festivais de Taiwan raramente são uma transmissão "pura", mas sim um "híbrido" de múltiplas influências:
 
-- Festivais lunares han + rituais sazonais indígenas
-- Fé tradicional em divindades + promoção midiática moderna
+- Festividades do calendário lunar Han + rituais sazonais indígenas
+- Crenças religiosas tradicionais + promoção pelos media modernos
 - Costumes folclóricos locais + embalagem turística internacional
 - Necessidade de reunião familiar + cultura de consumo comercial
 
-### De "Preservar Tradição" a "Criar Tradição"
+### De "manter a tradição" para "criar tradição"
 
-A vitalidade da cultura festiva de Taiwan vem da contínua "inovação" não da "preservação": cada geração reinterpretar e remodela as formas festivas existentes conforme as necessidades do momento.
+A vitalidade da cultura festiva de Taiwan provém da constante "inovação" e não apenas da "preservação": cada geração reinterpreta e adapta as formas festivas existentes de acordo com as necessidades da época.
 
-**Esse é o paradoxo central dos festivais de Taiwan**: eles persistem _porque_ mudam continuamente, mantêm a tradição _porque_ se adaptam ao moderno.
+**Este é o paradoxo central das festividades de Taiwan**: elas sobrevivem porque mudam constantemente, e mantêm a tradição porque se adaptam à modernidade.
 
-## Novos Desafios dos Festivais na Era da Globalização
+## Novos desafios das festividades na era da globalização
 
-### Faca de Dois Gumes da Turistificação
+### A faca de dois gumes do turismo
 
-Peregrinação de Mazu, Fogos de Artifício de Yanshui e outros tornaram-se eventos turísticos de fama internacional, trazendo benefícios econômicos mas também risco de comercialização excessiva. Como equilibrar promoção internacional e significado local é desafio crucial dos festivais taiwaneses contemporâneos.
+Festivais como a peregrinação de Mazu ou o Yanshui Beehive Fireworks tornaram-se atividades turísticas de renome internacional, trazendo benefícios económicos, mas enfrentando também o risco da comercialização excessiva. Encontrar o equilíbrio entre a promoção internacional e o significado local é um desafio crucial para as festividades contemporâneas de Taiwan.
 
-### Novos Modelos de Transmissão Intergeracional
+### Novos modelos de transmissão geracional
 
-Jovens redescobrem o encanto dos festivais tradicionais via redes sociais, mas participam de forma radicalmente diferente da geração anterior: fotos para check-in, stories temporários, lives de influenciadores — essas novas formas de participação alterarão a essência dos festivais?
+As gerações mais jovens redescobrem o encanto das tradições através das redes sociais, mas a forma como participam é radicalmente diferente da geração anterior: fotografias para redes sociais, _stories_, transmissões em direto por influenciadores — será que estas novas formas de participação mudarão a essência dos festivais?
 
-### Laços Comunitários na Sociedade Urbanizada
+### Ligações comunitárias numa sociedade urbanizada
 
-Na Taiwan altamente urbanizada, festivais tradicionais oferecem raras oportunidades de "socialização forçada". Seja voltando para casa no Ano Novo, participando de procissões, ou churrascos comunitários, festivais estão re-tecendo os laços sociais dos modernos.
+Numa Taiwan altamente urbanizada, os festivais tradicionais oferecem raras oportunidades de "socialização forçada". Seja regressar à aldeia para o Ano Novo, participar numa peregrinação ou num churrasco comunitário, as festividades estão a tecer novamente os laços sociais dos habitantes modernos.
 
-> **✦** "Talvez o mais precioso nos festivais de Taiwan não seja a sabedoria antiga que preservam, mas a demonstração de como uma sociedade mantém vitalidade na mudança, como encontra razões para celebrar na crise."
+> **✦** "Talvez o mais precioso nos festivais de Taiwan não seja o que eles preservam da sabedoria antiga, mas sim o modo como demonstram que uma sociedade pode manter a vitalidade em meio à mudança e encontrar razões para celebrar mesmo em tempos de crise."
 
 ## Referências
 
-- [Mapa Cultural Religioso de Taiwan: Fogos de Artifício de Yanshui](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=82)
-- [Mapa Cultural Religioso de Taiwan: Peregrinação de Mazu de Dajia](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39)
-- [Governo Municipal de Taichung: Rota de Peregrinação de Nível Mundial Atrai Comitiva de Mídia Internacional](https://www.taichung.gov.tw/2954441/post)
-- [Ministério das Relações Exteriores: A Rota de Peregrinação de Taiwan — Recebendo Mazu](https://nspp.mofa.gov.tw/nspp/news.php?post=250887&unit=406)
-- [The Reporter: Mazu e Sua Família — Pegadas Históricas e Renascimento Cultural da Peregrinação de Um Milhão](https://www.twreporter.org/topics/mazu-pilgrimage)
-- [Liberty Times: Não Consegue Distinguir Yuanxiao de Tangyuan? Processo de Fabricação, Recheios Salgados/Doces, 4 Grandes Diferenças num Gráfico](https://food.ltn.com.tw/article/12748)
-- [United Daily News: Como Distinguir Tangyuan de Yuanxiao? Um Gráfico Explica Diferenças de Fabricação, Recheio, Aparência e Textura](https://health.udn.com/health/story/11189/7655505)
-- [Direção-Geral de Administração de Pessoal: Tabela de Calendário de Dias Úteis de 2025 para Órgãos Administrativos Governamentais](https://www.dgpa.gov.tw/information?uid=82&pid=11972)
-- [China Contemporânea: Cultura Geral Chinesa | "Yuanxiao" e "Tangyuan" Têm Origens Totalmente Diferentes?](https://www.ourchinastory.com/zh/13944/)
+[^10]: [Resumo dos títulos do Yanshui Beehive Fireworks](https://www.yanshui.com.tw/custom_77186.html) — O título de um dos dez festivais mais perigosos do mundo foi atribuído pela ABC australiana, com Yanshui em 3º lugar; o mapa de cultura religiosa do Ministério do Interior não menciona a Discovery.
+
+[^11]: [Relatórios sobre o número de participantes na peregrinação de Mazu de Dajia](https://fnc.ebc.net.tw/fncnews/headline/75980) — Os 2 milhões referem-se à estimativa da Direção de Cultura de Taichung ao longo do percurso; cerca de 300 mil participam no percurso completo.
+
+[^12]: [Inscrições recorde para a peregrinação de Baishatun em 2026](https://money.udn.com/money/story/5648/9433301) — Em 2026, o número de inscritos para carregar as lanternas foi de 463.588 pessoas.
+
+[^13]: [Inquérito sobre a proporção de churrasco no Meio do Outono e observações recentes](http://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=f758ae13-616e-4fc0-a84e-38e7f7b829ae&c=LIFENEWS) — Inquérito da agência de empregos 1111 em 2014; cerca de 74,4% dos trabalhadores com planos para o festival faziam churrasco, enquanto 87% refletiam, na verdade, a perceção do aumento dos preços.
+
+- [Mapa de Cultura Religiosa de Taiwan: Yanshui Beehive Fireworks](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=82)
+- [Mapa de Cultura Religiosa de Taiwan: Peregrinação de Mazu de Dajia](https://taiwangods.moi.gov.tw/html/landscape/1_0011.aspx?i=39)
+- [Governo Municipal de Taichung: Rota de peregrinação de classe mundial atrai media internacionais](https://www.taichung.gov.tw/2954441/post)
+- [Ministério dos Negócios Estrangeiros: A rota de peregrinação de Taiwan — Receber Mazu](https://nspp.mofa.gov.tw/nspp/news.php?post=250887&unit=406)
+- [The Reporter: Mazu e a sua família — Pegadas históricas e o renascimento cultural de uma peregrinação de milhões](https://www.twreporter.org/topics/mazu-pilgrimage)
+- [Liberty Times: Não distingue Yuanxiao de Tangyuan? Veja as 4 grandes diferenças no processo de fabrico, recheios doces e salgados numa imagem](https://food.ltn.com.tw/article/12748)
+- [United Daily News: Como distinguir Tangyuan de Yuanxiao? Entenda as diferenças de método, recheio, aparência e textura num gráfico](https://health.udn.com/health/story/11189/7655505)
+- [Direção de Administração de Pessoal: Calendário de dias úteis dos órgãos governamentais para 2025](https://www.dgpa.gov.tw/information?uid=82&pid=11972)
+- [Contemporary China: Conhecimentos Gerais da Cultura Chinesa | As origens de "Yuanxiao" e "Tangyuan" são muito diferentes?](https://www.ourchinastory.com/zh/13944/)

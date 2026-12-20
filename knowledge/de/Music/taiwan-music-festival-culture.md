@@ -1,13 +1,13 @@
 ---
-title: 'Taiwans Musikfestival-Kultur: Warum eine Insel so viele Open-Air-Partys braucht'
-description: 'Von der 1995 von zwei Amerikanern am Kenting-Strand errichteten Bühne bis zu über 50 Festivals jährlich, die die ganze Insel überziehen: Taiwans Festivaldichte ist vermutlich die höchste der Welt – und ihre Pioniere waren keine Taiwaner.'
+title: 'Die Kultur der Musikfestivals in Taiwan: Warum eine Insel so viele Outdoor-Partys braucht'
+description: 'Mit über 50 kollektiven Ritualen pro Jahr ist die Dichte der Musikfestivals in Taiwan außergewöhnlich. Die Geschichte begann 1995 mit dem Spring Scream Festival, das von zwei Amerikanern in Kenting ins Leben gerufen wurde, gefolgt vom Ocean Music Festival, das im Jahr 2000 von der Regierung in Fulong übernommen wurde, und dem Megaport Festival, das 2006 von Changco Lin (Mayday) in Kaohsiung gegründet wurde. Auf einer Insel von nur 36.000 Quadratkilometern ist diese Dichte weltweit einzigartig und basiert auf der kulturellen Energie nach der Aufhebung der Kriegsgesetzgebung, städtischer Identität und einer unabhängigen Musikszene. Während das Spring Scream 2019 endete, das von Schülern organisierte Awakening Music Festival Insolvenz anmeldete und das Megaport Festival pausierte, entstanden nach der Pandemie sogar neue Festivals: Der Drang, diese Feste zu veranstalten, ist keine rein kommerzielle Kalkulation, sondern der Versuch junger Menschen, sich im Freien ihrer eigenen Lebendigkeit zu versichern.'
 date: 2026-03-29
 category: 'Music'
 tags:
   [
-    'Musikfestival',
+    'Musikfestivals',
     'Spring Scream',
-    'Hohaiyan Rock Festival',
+    'Ocean Music Festival',
     'Megaport Festival',
     'Independent Music',
     'Jugendkultur',
@@ -21,10 +21,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Music/台灣音樂祭文化.md'
-sourceCommitSha: 'a14b69e3c2'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:fcba920b4b1dd60a'
 sourceBodyHash: 'sha256:196678b77f10940a'
-translatedAt: '2026-12-03T20:05:24+08:00'
+translatedAt: '2026-12-18T19:12:26.573434+00:00'
 ---
 
 **Taiwans Musikfestival-Kultur begann 1995 mit zwei Amerikanern, die in Kenting eine improvisierte Bühne aufbauten. Über drei Jahrzehnte entwickelte sich daraus ein Ökosystem mit so unterschiedlichen Arten wie Spring Scream, Hohaiyan Rock Festival und Megaport Festival. In den 2020er-Jahren veranstaltet diese Insel – kleiner als die Niederlande – jährlich mehr als 50 Musikfestivals. Das ist keine Größenordnung, die sich allein durch Marktnachfrage erklären ließe; sie ähnelt eher einem kollektiven Ritual: einer ganzen Generation, die im Freien ihre eigene Stimme fand.**

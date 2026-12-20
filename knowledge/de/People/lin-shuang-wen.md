@@ -1,17 +1,17 @@
 ---
-title: 'Lin Shuang-wen: Der Kaiser der „Luohan-Jiao“, der jedoch nie zum König von Taiwan wurde'
-description: 'Nach Zhu Yi-gui führte dieser Anführer der Tiandihui-Geheimbund aus Dali eine der größten Volksaufstände der Qing-Dynastie an, bevor er nach einem Jahr an den ethnischen Konflikten zwischen Zhangzhou-, Quanzhou- und Hakka-Gruppen scheiterte.'
+title: 'Lin Shuangwen: Ein Kaiser der Gesetzlosen, doch kein König Taiwans'
+description: "Ein ehemaliger Polizist und Anführer der Tiandihui, der 1773 aus Zhangzhou illegal nach Taiwan schmuggelte und sich in Dali Kui niederließ. Unter dem Druck der staatlichen Niederschlagungsversuche erhob er sich 1787 zu den Waffen, eroberte Changhua und ernannte sich selbst zum Großmarschall unter dem Staatsnamen „Shuntian“. Seine Truppen zogen von Zhuthan bis nach Zhuluo, was einen der größten Volksaufstände der Qing-Dynastie darstellte. Da er jedoch aus Zhangzhou stammte, wurden er und seine Anhänger von einer Allianz aus Quanzhou-Einwohnern, Hakka-Milizen und dem Qing-Regime in die Zange genommen. Nach der Ankunft von Fu Kang'an auf Taiwan lösten sich die Milizen auf; Lin wurde in Laoquqi, Miaoli, gefasst und nach Peking gebracht, wo er durch den Tod durch Tausend Schnitte hingerichtet wurde, wobei auch seine Verwandten bestraft wurden. Das Qing-Regime erkannte den Vorteil der ethnischen Spaltung und wandte fortan eine Politik des „Teile und Herrsche“ an; in Dali trägt die Shuangwen-Straße bis heute seinen Namen."
 date: 2026-12-05
 updated: null
 category: 'People'
 tags:
   [
-    'Lin Shuang-wen',
+    'Lin Shuangwen',
     'Geschichte Taiwans',
     'Qing-Dynastie',
     'Volksaufstand',
     'Dali',
-    'Lin Shuang-wen-Ereignis',
+    'Lin-Shuangwen-Aufstand',
     'Verwaltung Taiwans',
   ]
 subcategory: '歷史人物'
@@ -35,10 +35,10 @@ relatedDiary: null
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/林爽文.md'
-sourceCommitSha: '6d4e5104a0'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:d5944d4b7a8d5162'
 sourceBodyHash: 'sha256:ec0089e022e1cf75'
-translatedAt: '2026-12-13T09:10:28+08:00'
+translatedAt: '2026-12-18T19:05:04.484226+00:00'
 ---
 
 # Lin Shuang-wen: Der Kaiser der „Luohan-Jiao“, der jedoch nie zum König von Taiwan wurde

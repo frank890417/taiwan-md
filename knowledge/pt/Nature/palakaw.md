@@ -1,9 +1,16 @@
 ---
-title: 'Palakaw: o apartamento de três andares para peixes e o contrato ecológico das zonas húmidas de Mataian'
-description: 'Nas zonas húmidas de Mataian, em Hualien, o povo Amis utiliza os "resíduos" da natureza para construir habitats de três camadas para peixes e camarões. Este método de pesca tradicional chamado "Palakaw" não depende de perseguição e caça, mas sim de "dar" para receber os dons da natureza, incorporando uma sabedoria ecológica transmitida há milénios.'
+title: "Palakaw: O Apartamento de Três Andares para Peixes e o Contrato Ecológico do Humedal de Mata'an"
+description: "O Palakaw é um método tradicional de pesca em áreas úmidas transmitido pelo povo Amis da tribo Mata'an, na vila de Guangfu, Hualien. O termo original na língua indígena significa transformar resíduos do cotidiano em lares para peixes e camarões. Os membros da tribo utilizam grandes bambus, ramos de árvores Cinnamomum cassia e plantas aquáticas para construir habitats de três níveis, permitindo que enguias, pequenos peixes/camarões e tilápias vivam em camadas distintas, sendo coletados posteriormente com cestos ou redes de pesca. As frestas entre os galhos permitem que os filhotes escapem, criando um sistema de pesca sustentável e moderada. Em 2021, recebeu o Direito de Propriedade Intelectual para Criações de Sabedoria Tradicional dos Povos Indígenas, sendo considerado um precursor do conhecimento ecológico tradicional e de recifes artificiais."
 date: 2026-05-08
 category: 'Nature'
-tags: ['Amis', 'Mataian', 'Palakaw', 'sabedoria ecológica', 'pesca tradicional']
+tags:
+  [
+    'Povo Amis',
+    "Mata'an",
+    'Palakaw',
+    'Sabedoria Ecológica',
+    'Método de Pesca Tradicional',
+  ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -13,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-05T02:44:36+08:00'
+translatedAt: '2026-12-18T15:08:45.519869+00:00'
 ---
 
 > **Visão geral em 30 segundos:** O "Palakaw" (巴拉告) é a sabedoria ecológica de pesca transmitida há milénios pelo povo Amis da tribo de Mataian, em Hualien. Os membros da tribo utilizam tubos de bambu, ramos e plantas aquáticas para construir um "apartamento de três andares" nas zonas húmidas, simulando habitats naturais para atrair organismos. Este método de "pesca sem captura" é o pioneiro da tecnologia de recifes artificiais de Taiwan e é considerado pela academia moderna um paradigma global de Conhecimento Ecológico Tradicional (TEK) — um contrato sustentável de coexistência entre humanos e natureza.

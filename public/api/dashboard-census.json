@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "generator": "scripts/tools/article-census.py",
-  "head": "9c4dfecac",
+  "head": "6e543b69d",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1453,
+  "n": 1457,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-20",
-      "end": "2026-12-18",
+      "start": "2026-11-22",
+      "end": "2026-12-20",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,24 +38,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 11, "C": 887, "D": 219 },
-  "curation_counts": { "none": 141, "incubating": 1309, "verified": 3 },
-  "curation_reason_counts": { "none": 601, "unverified": 596, "thin": 112 },
-  "cover_counts": { "local": 566, "none": 887 },
-  "c_subtypes": { "C3": 771, "C2": 101, "C1": 15 },
+  "tier_counts": { "A": 5, "B": 17, "C": 890, "D": 219 },
+  "curation_counts": { "none": 141, "incubating": 1313, "verified": 3 },
+  "curation_reason_counts": { "none": 604, "unverified": 597, "thin": 112 },
+  "cover_counts": { "local": 567, "none": 890 },
+  "c_subtypes": { "C3": 774, "C2": 101, "C1": 15 },
   "distribution": {
     "all": {
-      "n": 1444,
+      "n": 1448,
       "cjk": {
         "p5": 1298,
-        "p10": 1566,
+        "p10": 1572,
         "p25": 2248,
-        "p33": 2649,
-        "p50": 3588,
-        "p75": 4744,
+        "p33": 2657,
+        "p50": 3596,
+        "p75": 4749,
         "p90": 5792,
-        "n": 1444,
-        "mean": 3716.4
+        "n": 1448,
+        "mean": 3721.4
       },
       "fn_defs": {
         "p5": 0,
@@ -65,47 +65,47 @@
         "p50": 13,
         "p75": 19,
         "p90": 33,
-        "n": 1444,
+        "n": 1448,
         "mean": 16.0
       }
     },
     "walked_rewrite": {
-      "n": 427,
+      "n": 442,
       "cjk": {
-        "p5": 1644,
-        "p10": 2019,
-        "p25": 3097,
-        "p33": 3657,
+        "p5": 1668,
+        "p10": 2020,
+        "p25": 3160,
+        "p33": 3719,
         "p50": 4634,
-        "p75": 6006,
-        "p90": 7335,
-        "n": 427,
-        "mean": 4738.9
+        "p75": 5972,
+        "p90": 7328,
+        "n": 442,
+        "mean": 4734.6
       },
       "fn_defs": {
         "p5": 5,
         "p10": 8,
         "p25": 11,
         "p33": 14,
-        "p50": 22,
-        "p75": 36,
-        "p90": 53,
-        "n": 427,
-        "mean": 26.2
+        "p50": 20,
+        "p75": 35,
+        "p90": 51,
+        "n": 442,
+        "mean": 25.9
       }
     },
     "no_evidence": {
-      "n": 843,
+      "n": 827,
       "cjk": {
-        "p5": 1272,
-        "p10": 1480,
-        "p25": 2030,
-        "p33": 2445,
-        "p50": 3338,
-        "p75": 4538,
-        "p90": 4986,
-        "n": 843,
-        "mean": 3359.5
+        "p5": 1262,
+        "p10": 1470,
+        "p25": 2008,
+        "p33": 2426,
+        "p50": 3308,
+        "p75": 4523,
+        "p90": 4969,
+        "n": 827,
+        "mean": 3337.0
       },
       "fn_defs": {
         "p5": 0,
@@ -113,24 +113,24 @@
         "p25": 8,
         "p33": 9,
         "p50": 12,
-        "p75": 15,
+        "p75": 16,
         "p90": 20,
-        "n": 843,
+        "n": 827,
         "mean": 12.3
       }
     },
     "incubating": {
-      "n": 1309,
+      "n": 1313,
       "cjk": {
-        "p5": 1280,
+        "p5": 1288,
         "p10": 1539,
-        "p25": 2205,
-        "p33": 2651,
-        "p50": 3648,
-        "p75": 4758,
-        "p90": 5779,
-        "n": 1309,
-        "mean": 3725.1
+        "p25": 2206,
+        "p33": 2657,
+        "p50": 3663,
+        "p75": 4760,
+        "p90": 5780,
+        "n": 1313,
+        "mean": 3730.5
       },
       "fn_defs": {
         "p5": 0,
@@ -140,7 +140,7 @@
         "p50": 13,
         "p75": 19,
         "p90": 33,
-        "n": 1309,
+        "n": 1313,
         "mean": 16.1
       }
     },
@@ -148,25 +148,25 @@
       "n": 296,
       "cjk": {
         "p5": 1288,
-        "p10": 2128,
-        "p25": 3806,
-        "p33": 4234,
-        "p50": 4507,
-        "p75": 4830,
-        "p90": 5168,
+        "p10": 2157,
+        "p25": 3855,
+        "p33": 4242,
+        "p50": 4508,
+        "p75": 4840,
+        "p90": 5301,
         "n": 296,
-        "mean": 4154.2
+        "mean": 4186.0
       },
       "fn_defs": {
         "p5": 2,
-        "p10": 5,
+        "p10": 7,
         "p25": 12,
         "p33": 13,
         "p50": 14,
         "p75": 17,
         "p90": 21,
         "n": 296,
-        "mean": 14.6
+        "mean": 14.9
       }
     }
   },
@@ -246,10 +246,10 @@
         "category": "Art",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 48、字數 7798",
+        "reason": "標記於 2026-08-05 之後走過 REWRITE 2026-08-06；腳註 49、字數 7833",
         "cover": "local",
-        "cjk": 7798,
-        "fn": 48
+        "cjk": 7833,
+        "fn": 49
       },
       {
         "path": "knowledge/Culture/卑南.md",
@@ -296,6 +296,17 @@
         "fn": 23
       },
       {
+        "path": "knowledge/History/雲林大屠殺.md",
+        "title": "雲林大屠殺：支廳長說轄下無良民，四天燒掉五十多庄，死者至今沒有定數",
+        "category": "History",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 REWRITE 2026-12-19；腳註 11、字數 5187",
+        "cover": "local",
+        "cjk": 5187,
+        "fn": 11
+      },
+      {
         "path": "knowledge/Nature/台灣黑熊.md",
         "title": "台灣黑熊",
         "category": "Nature",
@@ -304,6 +315,50 @@
         "reason": "標記於 2026-08-23 之後走過 FACTCHECK 2026-09-21；腳註 11、字數 5413",
         "cover": "local",
         "cjk": 5413,
+        "fn": 11
+      },
+      {
+        "path": "knowledge/People/吳濁流.md",
+        "title": "吳濁流：他用日文寫台灣人的孤兒，退休金辦了文學獎",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 14、字數 4267",
+        "cover": "local",
+        "cjk": 4267,
+        "fn": 14
+      },
+      {
+        "path": "knowledge/People/張俊宏.md",
+        "title": "張俊宏：從國民黨黨工到美麗島總編輯，地方包圍中央的設計者",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 15、字數 3995",
+        "cover": "local",
+        "cjk": 3995,
+        "fn": 15
+      },
+      {
+        "path": "knowledge/People/末永仁.md",
+        "title": "末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-19；腳註 16、字數 4886",
+        "cover": "local",
+        "cjk": 4886,
+        "fn": 16
+      },
+      {
+        "path": "knowledge/People/林洋港.md",
+        "title": "林洋港：水牛伯從基層稅吏做到司法院長，最後被自己人開除黨籍",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 11、字數 4281",
+        "cover": "local",
+        "cjk": 4281,
         "fn": 11
       },
       {
@@ -338,6 +393,17 @@
         "cover": "local",
         "cjk": 4826,
         "fn": 22
+      },
+      {
+        "path": "knowledge/People/許信良.md",
+        "title": "許信良：被開除黨籍的縣長候選人，燒出黨外運動的第一把火",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "標記於 2026-12-17 之後走過 FACTCHECK 2026-12-18；腳註 13、字數 5583",
+        "cover": "local",
+        "cjk": 5583,
+        "fn": 13
       },
       {
         "path": "knowledge/People/謝長廷.md",
@@ -490,10 +556,10 @@
         "category": "Culture",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 0、零媒體、段落 28 段／中位 45 字",
+        "reason": "3 軸弱：腳註 4、零媒體、段落 28 段／中位 48 字",
         "cover": "none",
-        "cjk": 2674,
-        "fn": 0
+        "cjk": 2714,
+        "fn": 4
       },
       {
         "path": "knowledge/Culture/原住民神話.md",
@@ -1031,7 +1097,7 @@
         "curationReason": "unverified",
         "reason": "3 軸弱：腳註 0、零媒體、段落 38 段／中位 44 字",
         "cover": "none",
-        "cjk": 2732,
+        "cjk": 2904,
         "fn": 0
       },
       {
@@ -1465,13 +1531,13 @@
       },
       {
         "path": "knowledge/People/Ray.md",
-        "title": "Ray(YouTuber)",
+        "title": "Ray：在美國直播圈說出「我來自台灣」的台灣少年",
         "category": "People",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "5 軸弱：字數 939、腳註 0、正文章節 2、零媒體、段落 7 段／中位 106 字",
+        "reason": "5 軸弱：字數 957、腳註 0、正文章節 2、零媒體、段落 7 段／中位 106 字",
         "cover": "none",
-        "cjk": 939,
+        "cjk": 957,
         "fn": 0
       },
       {
@@ -2646,10 +2712,10 @@
         "category": "Technology",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "4 軸弱：字數 2340、腳註 1、零媒體、段落 44 段／中位 46 字",
+        "reason": "4 軸弱：字數 2398、腳註 7、零媒體、段落 44 段／中位 46 字",
         "cover": "none",
-        "cjk": 2340,
-        "fn": 1
+        "cjk": 2398,
+        "fn": 7
       },
       {
         "path": "knowledge/Technology/台灣Game-Jam社群.md",
@@ -2880,14 +2946,14 @@
     "knowledge/Technology/台灣顯示器產業.md",
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
-    "knowledge/People/田馥甄.md",
     "knowledge/People/魏哲家.md",
-    "knowledge/People/許美華.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
+    "knowledge/People/田馥甄.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/Geography/台灣五大地形與地理結構.md",
-    "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
+    "knowledge/Politics/2027立委補選.md",
+    "knowledge/People/許美華.md",
+    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Politics/議員制度.md",
+    "knowledge/Music/張懸與安溥.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/Food/台灣醬料與調味.md",
     "knowledge/About/台灣官方網站資源.md",
@@ -3081,6 +3147,7 @@
     "knowledge/Economy/投保薪資的天花板.md",
     "knowledge/Economy/新創生態系.md",
     "knowledge/Economy/旺旺.md",
+    "knowledge/Economy/普發現金.md",
     "knowledge/Economy/照護連續性.md",
     "knowledge/Economy/生活市集.md",
     "knowledge/Economy/稅收結構.md",
@@ -3138,6 +3205,7 @@
     "knowledge/Geography/北大特區.md",
     "knowledge/Geography/北捷環狀線.md",
     "knowledge/Geography/台北101.md",
+    "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/Geography/台灣國家風景區系統.md",
     "knowledge/Geography/台灣地圖怎麼讀.md",
     "knowledge/Geography/台灣島嶼地理特色與形成.md",
@@ -3173,6 +3241,7 @@
     "knowledge/History/三個外國人看乙未.md",
     "knowledge/History/三峽老街.md",
     "knowledge/History/中正紀念堂.md",
+    "knowledge/History/中正紀念堂轉型.md",
     "knowledge/History/九二一集集地震.md",
     "knowledge/History/兩蔣國喪.md",
     "knowledge/History/八仙塵爆.md",
@@ -3264,7 +3333,6 @@
     "knowledge/Music/台灣音樂祭文化.md",
     "knowledge/Music/合唱團.md",
     "knowledge/Music/告五人.md",
-    "knowledge/Music/張懸與安溥.md",
     "knowledge/Music/拍謝少年.md",
     "knowledge/Music/濁水溪公社.md",
     "knowledge/Music/當代原住民創作歌手.md",
@@ -3274,6 +3342,7 @@
     "knowledge/Music/陳嫺靜.md",
     "knowledge/Music/電子花車.md",
     "knowledge/Nature/Palakaw.md",
+    "knowledge/Nature/台灣原住民生態智慧與環境保育.md",
     "knowledge/Nature/台灣國家公園.md",
     "knowledge/Nature/台灣山岳與登山文化.md",
     "knowledge/Nature/台灣山椒魚.md",
@@ -3499,7 +3568,6 @@
     "knowledge/People/龍應台.md",
     "knowledge/Politics/2026 九合一選舉.md",
     "knowledge/Politics/2026 台北市長選舉.md",
-    "knowledge/Politics/2027立委補選.md",
     "knowledge/Politics/309本里長帳簿.md",
     "knowledge/Politics/中央政府總預算.md",
     "knowledge/Politics/中選會制度.md",
@@ -3560,13 +3628,13 @@
     "knowledge/Society/台灣的事實查核生態.md",
     "knowledge/Society/台灣的企鵝.md",
     "knowledge/Society/台灣的詐騙與打詐.md",
-    "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/Society/台灣省籍矛盾.md",
     "knowledge/Society/台灣社區與里文化.md",
     "knowledge/Society/台灣統獨光譜.md",
     "knowledge/Society/台灣與亞運.md",
     "knowledge/Society/台灣與立陶宛.md",
     "knowledge/Society/台灣補習班文化.md",
+    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/Society/台灣長期照顧制度發展.md",
     "knowledge/Society/台灣電視分級制度.md",
     "knowledge/Society/台灣青年的生涯迷航.md",
@@ -3582,6 +3650,7 @@
     "knowledge/Society/換中國身分證.md",
     "knowledge/Society/教育制度與升學文化.md",
     "knowledge/Society/早餐店阿姨與社區情報網.md",
+    "knowledge/Society/校事會議.md",
     "knowledge/Society/檳榔.md",
     "knowledge/Society/沃草.md",
     "knowledge/Society/法輪功在台灣.md",
@@ -6563,6 +6632,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Economy/普發現金.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 1,
+      "d": 1,
+      "f": 0
+    },
     "knowledge/Economy/照護連續性.md": {
       "c": "none",
       "cr": false,
@@ -8641,6 +8720,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/History/中正紀念堂轉型.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 1,
+      "d": 1,
       "f": 0
     },
     "knowledge/History/乙未之役.md": {
@@ -16533,6 +16622,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Society/台灣為什麼能說8964與小熊維尼.md": {
+      "c": "local",
+      "cr": true,
+      "i": 7,
+      "il": 7,
+      "ir": 0,
+      "m": 0,
+      "d": 0,
+      "f": 0
+    },
     "knowledge/Society/台灣環境正義與鄰避爭議.md": {
       "c": "none",
       "cr": false,
@@ -17021,6 +17120,16 @@
       "ir": 0,
       "m": 0,
       "d": 0,
+      "f": 0
+    },
+    "knowledge/Society/校事會議.md": {
+      "c": "none",
+      "cr": false,
+      "i": 0,
+      "il": 0,
+      "ir": 0,
+      "m": 1,
+      "d": 1,
       "f": 0
     },
     "knowledge/Society/檳榔.md": {

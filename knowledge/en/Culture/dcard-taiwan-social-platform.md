@@ -1,17 +1,17 @@
 ---
-title: 'Dcard'
-description: "A website built by a kid from Tainan in a National Taiwan University dormitory to make it easier to make friends — it became Taiwan's most influential social platform for young people, and has been growing up while simultaneously facing the question of whether Dcard is dying."
+title: 'Dcard: From NTU Dormitory Gacha Forum to an Anonymous Community with Ten Million Members'
+description: "In 2011, Lin Yu-chin, a sophomore in the Department of Information Management at NTU, created Dcard in his dormitory, attracting university students with school email verification and a midnight gacha mechanism. In 2015, the company was founded; in 2020, it was selected for Forbes Asia's 30 Under 30; in 2021, registration was opened to non-university students; in 2024, membership surpassed ten million, with monthly unique visitors exceeding 22 million, making it Taiwan's largest homegrown community by traffic. In 2025, it ended services in Japan and Malaysia, and the same year began transforming into what Lin Yu-chin calls an AI agent company, while facing skepticism over declining traffic."
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
-    'social media',
-    'Taiwan startup',
-    'younger generation',
-    'forum',
-    'anonymity',
-    'university',
-    'technology',
+    'Social Media',
+    'Taiwan Startup',
+    'Young Generation',
+    'Forum',
+    'Anonymous',
+    'University',
+    'Technology',
   ]
 subcategory: '網路與數位文化'
 author: 'Taiwan.md'
@@ -22,13 +22,13 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-11-05T08:17:49.803283+00:00'
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-19T09:50:36.783361+00:00'
 ---
 
-# Dcard
+# Dcard: From an NTU Dorm Card-Draw Forum to an Anonymous Community of Ten Million Members
 
 ## 30-Second Overview
 

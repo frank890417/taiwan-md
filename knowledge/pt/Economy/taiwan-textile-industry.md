@@ -1,17 +1,17 @@
 ---
-title: 'Indústria Têxtil de Taiwan: De Indústria do Pôr do Sol a Campeã Invisível de Roupas Funcionais Olímpicas'
-description: "Como uma indústria tradicional que já foi considerada 'do pôr do sol' conseguiu, por meio da reciclagem de garrafas PET, redes de pesca descartadas e até da captura de gases residuais de fábricas, fornecer as tecnologias avançadas das roupas de competição das equipes globais nos Jogos Olímpicos de Paris de 2024, redefinindo a narrativa de resiliência da indústria tradicional de Taiwan."
+title: 'Indústria Têxtil de Taiwan: De Indústria em Declínio a Campeã Oculta de Roupas Funcionais para as Olimpíadas'
+description: 'A indústria têxtil de Taiwan foi o principal motor de divisas na década de 1960, mas nos anos 1990 foi rotulada como uma "indústria em declínio" devido à pressão de custos. Após 30 anos de transformação tecnológica, hoje fornece mais de 70% dos tecidos funcionais esportivos do mundo. A Eclat Textil desenvolve mais de 3.000 novos tipos de tecidos anualmente; o uniforme da equipe de Taiwan para a abertura das Olimpíadas de Paris 2024 foi o primeiro uniforme olímpico do mundo a integrar tecnologia de captura de carbono; e, na Copa do Mundo de 2026, 23 das 48 seleções utilizarão fios taiwaneses. A taxa de reciclagem de garrafas PET em Taiwan chega a 95%, embora a "Estratégia da UE para Têxteis Sustentáveis e Circulares" possa encerrar a tecnologia de transformar "garrafas em roupas" até 2030.'
 date: 2026-07-20
 category: 'Economy'
 tags:
   [
-    'Indústria Têxtil',
-    'Campeã Invisível',
-    'Jogos Olímpicos',
-    'Economia Circular',
+    'Indústria têxtil',
+    'Campeão oculto',
+    'Olimpíadas',
+    'Economia circular',
     'Far Eastern New Century',
-    'Eclat',
-    'Polymer',
+    'Eclat Textil',
+    'Juryup',
   ]
 subcategory: '經濟發展'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ relatedDiary: ['2026-07-23-214453-idlccp-clownfish-instrument']
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Economy/紡織業.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:35a33cde93fda77c'
 sourceBodyHash: 'sha256:3e72d2709a13a90b'
-translatedAt: '2026-11-04T16:57:09.654336+00:00'
+translatedAt: '2026-12-18T16:24:16.395293+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A indústria têxtil de Taiwan foi a principal força geradora de divisas na década de 1960, mas foi rotulada como "indústria do pôr do sol" na década de 1990 devido às pressões de custos. No entanto, através de 30 anos de transformação tecnológica, Taiwan hoje fornece mais de 70% dos tecidos funcionais esportivos do mundo[^1]. Desde a "roupa feita de gases residuais" da equipe chinesa de Taiwan nos Jogos Olímpicos de Paris de 2024[^2] até o fato de que 23 das 48 equipes na Copa do Mundo de 2026 utilizam fios taiwaneses[^3], esta ilha está redefinindo os padrões da moda sustentável global utilizando resíduos e tecnologia avançada.

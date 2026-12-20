@@ -1,16 +1,16 @@
 ---
-title: 'Banh danzaï : comment une soupe de nouilles conçue pour survivre à la basse saison est devenue le quotidien de Taïnan'
-description: 'En 1895, Hong Yutou portait sur une perche le fardeau de subvenir aux besoins de sa famille durant la saison morte de la pêche ; plus d’un siècle plus tard, le banh danzaï perpétue le rythme de vie portuaire, migratoire et populaire de Taïnan à travers un petit bol de nouilles alcalines, de bouillon de crevettes et de porc haché sauté.'
+title: 'Danzai Noodles : comment un bol de nouilles conçu pour traverser la basse saison est devenu le quotidien de Tainan'
+description: "En 1895, Hong Yutou portait un panier de nouilles devant le temple Shuixian pour s'installer pendant la basse saison de la pêche ; le nom « Du Xiao Yue » signifie justement traverser les jours difficiles de la période creuse. En 1969, Lian Jingchu a consigné cette origine dans l'article « Histoire des Danzai Noodles » de la revue Tainan Culture en utilisant le terme « selon la légende ». Ce petit bol de nouilles, composé de nouilles à l'œuf, de porc haché, de bouillon de crevettes et de coriandre, était à l'origine un moyen de subsistance près des ports et des temples. Selon un communiqué de presse de la municipalité de Tainan de 2026, un créateur singapourien a relevé le défi de manger 30 bols de Danzai noodles dans un petit parc ; cette échoppe a plus de 70 ans d'histoire."
 date: 2026-08-18
 category: 'Food'
 tags:
   [
-    'Cuisine',
-    'Banh danzaï',
-    'Taïnan',
-    'Street food',
-    'Cuisine migrante',
-    'Porc haché sauté',
+    'Gastronomie',
+    'Danzai Noodles',
+    'Tainan',
+    'Snack local',
+    'Cuisine migratoire',
+    'Porc haché',
     'Bouillon de crevettes',
   ]
 subcategory: '地方小吃'
@@ -19,17 +19,17 @@ featured: false
 lastVerified: 2026-08-18
 lastHumanReview: false
 image: '/article-images/food/danzi-noodle-tainan.webp'
-imageAlt: 'Un bol de nouilles danzai chez Du Hsiao Yueh (度小月) à Tainan'
+imageAlt: 'Un bol de Danzai noodles du restaurant Du Xiao Yue à Tainan'
 imageCredit: 'Shoestring（Wikivoyage） / Wikimedia Commons'
 readingTime: 8
 curation: 'incubating'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Danzi_noodle,_Tainan,_Taiwan.jpg'
 translatedFrom: 'Food/擔仔麵.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e28fcd62480866c3'
 sourceBodyHash: 'sha256:f1683855e79f11cc'
-translatedAt: '2026-09-09T22:08:55+08:00'
+translatedAt: '2026-12-18T13:36:17.149700+00:00'
 ---
 
 # Banh danzaï : comment une soupe de nouilles conçue pour survivre à la basse saison est devenue le quotidien de Taïnan

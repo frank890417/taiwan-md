@@ -1,6 +1,6 @@
 ---
-title: 'Howhow: Der Mann, der Sponsoring ins Sonnenlicht stellt, und sein immer teurer werdender Alleingang für Ehrlichkeit'
-description: '2015 wurde ein YouTuber mit unter 100.000 Abonnenten von Samsung nach New York geflogen – er glaubte, man wolle ihn als Kameramann; er speicherte den Kontakt als „Wohltäter“. Später machte Chen Tzu-hao mit dem Satz „Direkt zum Sponsoring-Thema!“ das, was Creator am liebsten verstecken, zu seinem Markenzeichen. Er stemmt 1,54 Mio. Abonnenten allein als Autor, Regisseur, Darsteller und Cutter. Doch er hasst die Einsamkeit, sehnt sich nach einem Team; und seine langformigen Videos geraten genau in die Bahn, die von Shorts am härtesten überrollt wird.'
+title: 'Howhow: Der Mann, der Sponsoring offenlegt, und die stetig teurer werdende Ehrlichkeit eines Einzelgängers'
+description: 'Im Jahr 2015 wurde ein YouTuber mit weniger als 100.000 Abonnenten von Samsung nach New York geflogen; er dachte, er würde als Fotograf arbeiten, und speicherte den Kontakt unter dem Namen „großer Wohltäter“. Chen Tzu-hao machte später die Werbung, die Schöpfer am liebsten verstecken würden, zu seinem Markenzeichen, indem er einfach sagte: „Kommen wir direkt zum Werbeblock!“. Alleine übernahm er Regie und Schnitt und baute seinen Kanal auf 1,54 Millionen Abonnenten aus; im Jahr 2018 überschritt der Kanal die Millionengrenze. Doch er hasst die Einsamkeit und wünscht sich schon lange ein Team; während seine beharrlich produzierten Unterhaltungs-Langformvideos genau in dem Bereich liegen, der am stärksten von Kurzvideos verdrängt wird.'
 date: 2026-05-13
 category: 'People'
 tags:
@@ -8,9 +8,9 @@ tags:
     'YouTuber',
     'Videoproduktion',
     'Internetkultur',
-    'Sponsoring-König',
-    'Deng Fu-ru',
-    'Qiyueban',
+    'König des Sponsorings',
+    'Deng Fu-ju',
+    'Qi Yue Ban',
     'Savannah College of Art and Design',
   ]
 subcategory: '數位與媒體'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-13T00:44:08+08:00'
+translatedAt: '2026-12-19T09:25:38.179153+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Chen Tzu-hao (Howhow) hat etwas getan, das in Taiwans YouTube-Geschichte am konträrsten wirkt. Während andere versuchen, Sponsoring zu verstecken, schreibt er in riesigen Lettern „Direkt zum Sponsoring-Thema!“ und macht die peinlichste Zutat zum Aushängeschild. Als Ein-Mann-Team – Drehbuch, Regie, Schauspiel, Schnitt – trägt er den HowFun-Kanal auf 1,54 Mio. Abos und 760 Mio. Aufrufe. Doch dahinter verbergen sich drei Widersprüche, die man nicht auf den ersten Blick sieht: Sein gepriesenes „ehrliches Sponsoring“ ist genau der Täuschungsmechanismus, den die Forschung als „Werbung, die nicht wie Werbung aussieht“ beschreibt; sein „Ein-Mann-Team“ ist ein Etikett, das andere ihm aufkleben – er selbst hasst die Einsamkeit und wollte immer ein Team; und seine teuren Langfilme liegen genau auf der Strecke, die von Kurzformaten am brutalsten plattgewalzt wird. Dieser Text handelt davon, wie ein Creator seinen Rhythmus verteidigt – und warum diese Beharrlichkeit immer teurer wird.

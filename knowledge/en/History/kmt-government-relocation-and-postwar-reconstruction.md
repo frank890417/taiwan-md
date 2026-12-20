@@ -1,34 +1,34 @@
 ---
-title: "The KMT Government's Relocation to Taiwan and Postwar Reconstruction"
-description: "Yen Chia-kan came from Fujian and witnessed the history of the KMT government's 1949 relocation to Taiwan. 1.2 million soldiers and civilians, 38 years of martial law, land reform: how did this history reshape Taiwan?"
+title: 'Relocation of the Nationalist Government to Taiwan and Post-War Reconstruction'
+description: "Following the defeat in the Chinese Civil War in 1949, the Republic of China government relocated to Taipei on December 7, with approximately 1.2 million military personnel and civilians following. The martial law decree promulgated in May of that year lasted for 38 years and 2 months until it was lifted by Chiang Ching-kuo in 1987, during which period about 140,000 people were implicated in political cases. Simultaneously, the government promoted policies such as the 375 Rent Reduction Act, public land reclamation, and land-to-the-tiller programs. In June 1949, monetary reforms were implemented with the issuance of the New Taiwan Dollar. From 1951 to 1965, the country received US$1.482 billion in American aid, and military dependents' villages (juancun) were established to settle military families, reshaping the population, rural areas, and economic structure."
 date: 2026-03-18
-author: 'Taiwan.md'
 category: 'History'
-subcategory: '戰後與威權'
 tags:
   [
-    'KMT Government',
+    'Nationalist Government',
     'Government Relocation to Taiwan',
-    'Postwar Reconstruction',
+    'Post-War Reconstruction',
     '1949',
     'Chinese Civil War',
-    'Mainlander Immigration',
+    'Mainlander Migration',
     'Yen Chia-kan',
-    'Martial Law Era',
+    'Martial Law Period',
   ]
-readingTime: 18
+subcategory: '戰後與威權'
+author: 'Taiwan.md'
+featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
-featured: true
 image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-06-07T00:37:30+08:00'
+translatedAt: '2026-12-18T13:19:25.867462+00:00'
 ---
 
 # The KMT Government's Relocation to Taiwan and Postwar Reconstruction

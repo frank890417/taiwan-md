@@ -1,15 +1,15 @@
 ---
-title: 'Huang Wu-hsiung e as universidades comunitárias de Taiwan: levando a democracia para além do voto para a sala de aula'
-description: 'Em 1994, Huang Wu-hsiung propôs a ideia de universidades comunitárias; a primeira escola em Wenshan abriu em 1998 — como este movimento educativo passou da aprendizagem de adultos para a participação pública local e a institucionalização.'
+title: 'Huang Wu-hsiung e as Universidades Comunitárias de Taiwan: levar a democracia além do voto para a sala de aula'
+description: 'Em 1994, o professor do Departamento de Matemática da Universidade Nacional de Taiwan (NTU), Huang Wu-hsiung, propôs a ideia de universidades comunitárias popularizadas, argumentando que a democratização não pode depender apenas do voto, mas também requer a capacidade de discussão pública. Em 1998, foi estabelecida a primeira universidade comunitária no distrito de Wenshan, em Taipei. Em 1999, a Universidade Comunitária de Yonghe foi fundada na Escola Secundária Fuhe, com Huang Wu-hsiung servindo como diretor fundador. As universidades comunitárias trazem a aprendizagem para as localidades por meio de três categorias de cursos: acadêmicos, associativos e de artes de vida. Em 2018, a "Lei de Desenvolvimento das Universidades Comunitárias" foi aprovada em terceira leitura, estabelecendo uma base legal e fazendo o movimento entrar em uma nova fase institucionalizada.'
 date: 2026-08-20
 category: 'Society'
 tags:
   [
     'Huang Wu-hsiung',
-    'universidade comunitária',
-    'sociedade civil',
-    'educação de adultos',
-    'estudos locais',
+    'Universidades Comunitárias',
+    'Sociedade Civil',
+    'Educação de Adultos',
+    'Estudos Locais',
   ]
 subcategory: '教育'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/社區大學黃武雄.md'
-sourceCommitSha: '520de49a5'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:cb4d53517588093c'
 sourceBodyHash: 'sha256:054bab1a9a4fb1c2'
-translatedAt: '2026-11-19T11:43:03.743070+00:00'
+translatedAt: '2026-12-18T12:33:08.122166+00:00'
 ---
 
 # Huang Wu-hsiung e as universidades comunitárias de Taiwan: trazendo a democracia para além do voto, dentro da sala de aula

@@ -1,20 +1,21 @@
 ---
-title: 'Sejarah Pengembangan MRT Taiwan: Sebuah Teori Evolusi Kota yang Ditulis dengan Darah dan Uang'
-description: '209 ton balok baja jatuh merenggut 4 nyawa, denda NT$1,64 miliar; bahkan Taipei MRT dengan penumpang terbanyak pun tidak mampu menutupi biaya operasional dari pendapatan tiket—biaya nyata di balik semua sistem MRT Taiwan.'
+title: 'Sejarah Perkembangan MRT Taiwan: Teori Evolusi Kota yang Ditulis dengan Darah dan Uang'
+description: 'MRT di kawasan metropolitan Taiwan adalah teori evolusi yang ditulis dengan darah dan uang: sebelum pembukaan Jalur Wuzhou pada tahun 1996, terjadi dua kali insiden kebakaran kereta; sengketa hukum dengan perusahaan Prancis Matra berlangsung selama lebih dari dua belas tahun, hingga Pemerintah Kota Taipei kalah dalam gugatan dan harus membayar ganti rugi sebesar NT$1,64 miliar pada tahun 2005; pada tahun 2015, balok baja seberat 209 ton di Jalur Hijau Taichung jatuh pada jam sibuk dan merenggut 4 nyawa. Bahkan Taipei MRT yang memiliki volume penumpang tertinggi pun tidak mampu menutupi biaya operasional sebesar NT$18 miliar dari pendapatan kotak tiket sebesar NT$16,74 miliar pada tahun 2019, sehingga harus mengandalkan keuntungan dari iklan dan sewa ruang. Seluruh jalur yang telah beroperasi di Taiwan telah menghabiskan lebih dari NT$1 triliun, sementara ada lebih dari 20 rute lainnya yang sedang dalam tahap konstruksi dan evaluasi dengan investasi tambahan sebesar NT$1,1 triliun—Taiwan sedang mempertaruhkan pendapatan pajak 30 tahun ke depan demi sebuah visi kota yang belum pasti.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
   [
     'MRT',
-    'transportasi',
+    'MRT',
+    'Transportasi',
     'Taipei',
     'Kaohsiung',
     'Taoyuan',
     'Taichung',
-    'pembangunan kota',
-    'kehidupan',
-    'keselamatan kerja',
-    'keuangan',
+    'Pembangunan Kota',
+    'Kehidupan',
+    'Keselamatan Kerja',
+    'Keuangan',
   ]
 subcategory: '交通與移動'
 author: 'Taiwan.md'
@@ -25,10 +26,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣捷運發展史.md'
-sourceCommitSha: 'a4f368cf73'
+sourceCommitSha: '480f878ed5'
 sourceContentHash: 'sha256:d899977bf03dba22'
 sourceBodyHash: 'sha256:f811f7974ab8aa39'
-translatedAt: '2026-12-02T17:29:05.840258+00:00'
+translatedAt: '2026-12-18T18:44:11.701739+00:00'
 ---
 
 # Sejarah Pengembangan MRT Taiwan: Sebuah Teori Evolusi Kota yang Ditulis dengan Darah dan Uang

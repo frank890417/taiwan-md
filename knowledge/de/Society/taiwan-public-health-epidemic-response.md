@@ -1,6 +1,6 @@
 ---
-title: 'Taiwans öffentliches Gesundheitssystem und Seuchenschutzsystem'
-description: '2003 starben 30 Menschen bei der Abriegelung des Heping-Krankenhauses. Siebzehn Jahre später, als COVID-19 weltweit ausbrach, hielt Taiwan dank der Lehren aus jener Katastrophe 18 Monate lang ohne lokale Infektionen stand. Wie ein Trauma zum immunologischen Gedächtnis einer Insel wurde.'
+title: 'Taiwans öffentliches Gesundheitswesen und Präventionssystem'
+description: 'Am 24. April 2003 wurde das Heping-Hospital für 14 Tage abgeriegelt, was zu 30 Todesfällen führte; die Gesamtzahl der SARS-Todesopfer in Taiwan belief sich auf 73. In der Folgezeit integrierte die Regierung im Jahr 2004 die Präventionseinheiten zum Center for Disease Control (CDC), das später zum Center for Disease Control (CDC) mit landesweiter Koordinationsfunktion für die Bekämpfung von Infektionskrankheiten aufgewertet wurde. Am 31. Dezember 2019 begann das CDC bereits mit der Quarantäne von Passagieren auf Direktflügen aus Wuhan, und am 20. Januar 2020 wurde das CECC aktiviert, wodurch in der Anfangsphase nahezu keine Infektionen in der Gemeinschaft auftraten; im Mai 2021 durchbrach die Alpha-Variante jedoch die Verteidigungslinien. Die 1995 eingeführte nationale Krankenversicherung deckt 23,4 Millionen Menschen ab und bildet die Grundlage für das System der registrierten Maskenverteilung sowie die Nachverfolgung von Reisehistorien.'
 date: 2026-04-08
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Öffentliche Gesundheit',
     'SARS',
     'COVID-19',
-    'Seuchenschutz',
+    'Epidemieprävention',
     'Nationale Krankenversicherung',
     'CDC',
   ]
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣公共衛生與防疫體系.md'
-sourceCommitSha: 'be13f0452'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e51f10ebc811063a'
 sourceBodyHash: 'sha256:c05673b5d97e7a66'
-translatedAt: '2026-11-18T21:00:27.641748+00:00'
+translatedAt: '2026-12-18T17:12:56.264702+00:00'
 ---
 
 > **30-Sekunden-Überblick:** 2003 forderte SARS in Taiwan 73 Todesopfer, die Abriegelung des Heping-Krankenhauses wurde zum kollektiven Trauma der öffentlichen Gesundheitsgeschichte. Danach baute Taiwan das gesamte Seuchenschutzsystem fast vollständig neu auf: Aufwertung des Centers for Disease Control (CDC), Gesetzliche Verankerung des Central Epidemic Command Center (CECC), umfassende Überarbeitung der Infektionskontrollverfahren. 2020, als sich COVID-19 weltweit ausbreitete, wahrte Taiwan in den ersten 18 Monaten nahezu null lokale Infektionen, was von der internationalen Gemeinschaft als „Taiwan-Modell“ bezeichnet wurde. Im April 2026 trat Taiwans erster einheimischer H7N7-Vogelgrippe-Fall „Vogel-zu-Mensch-Übertragung“ auf – das Seuchenschutzsystem wurde erneut auf die Probe gestellt.

@@ -1,17 +1,17 @@
 ---
-title: 'Howhow：Người đặt quảng cáo lên nắng, và sự chân thành ngày càng đắt tiền mà anh ta tự mình nâng đỡ'
-description: 'Năm 2015, một YouTuber với lượt fan dưới 100.000 được Samsung đưa về New York, anh ta nghĩ mình sẽ làm về chụp ảnh, lưu danh bạ thành "Đại nhân". Trần Tự Hào sau đó dùng câu "Trực tiếp vào chủ đề quảng cáo!" biến quảng cáo mà nhà sáng tạo muốn giấu giọm thành biểu tượng, tự mình sáng tác đưa ra 1,54 triệu người theo dõi. Nhưng anh ấy không thích cô đơn, luôn muốn có đội ngũ; còn phim dài mà anh ấy kiên trì, chính là con đường bị video ngắn đè nghiệt nhất.'
+title: 'Howhow: Người đưa quảng cáo ra ánh sáng và sự trung thực ngày càng đắt đỏ khi chỉ có một mình'
+description: 'Năm 2015, một YouTuber với chưa đầy 100.000 người theo dõi đã được Samsung tài trợ chuyến đi đến New York; anh cứ ngỡ mình sẽ đi làm nhiếp ảnh gia nên đã lưu tên người liên hệ là "Ân nhân lớn". Trần Tư Hạo sau đó đã biến những quảng cáo mà các nhà sáng tạo thường muốn che giấu thành thương hiệu đặc trưng bằng câu nói "Đi thẳng vào chủ đề quảng cáo luôn nhé!", tự mình đảm nhận mọi vai trò từ biên kịch đến đạo diễn và dựng phim để đạt được 1,54 triệu lượt đăng ký; năm 2018 kênh đã vượt mốc một triệu người theo dõi. Tuy nhiên, anh ghét sự cô độc và luôn mong muốn có một đội ngũ; trong khi đó, những thước phim giải trí dài mà anh kiên trì theo đuổi lại đang nằm trên đường đua bị các video ngắn chèn ép mạnh mẽ nhất.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'YouTuber',
-    'sáng tạo hình ảnh',
-    'văn hóa mạng xã hội',
-    'Vua quảng cáo tự nhiên',
-    'Đê Fu Nhu',
-    'Thất Nhị Trung',
-    'Viện Thiết kế Nghệ thuật Savannah',
+    'Sáng tạo hình ảnh',
+    'Văn hóa mạng',
+    'Ông hoàng quảng cáo',
+    'Đặng Phúc Như',
+    'Thất Nguyệt Bán',
+    'Học viện Thiết kế Nghệ thuật Savannah',
   ]
 subcategory: '數位與媒體'
 author: 'Taiwan.md Contributors'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-22T07:55:48.733350+00:00'
+translatedAt: '2026-12-19T11:41:09.152785+00:00'
 ---
 
 > **30 giây tóm tắt:** Trần Tự Hào (Howhow) đã làm một việc ngược lại hoàn toàn so với tiềm lực xã hội tại tiểu sử YouTube của Đài Loan. Người khác cố gắng giấu giọm quảng cáo, anh ta dùng phụ đề to bằng chữ viết "Trực tiếp vào chủ đề quảng cáo!", biến thứ mà khán giả thấy khó chịu thành biểu tượng. Tự mình sáng tác, đạo diễn, kịch bản, biên tập, anh ta nâng đỡ kênh HowFun với 1,54 triệu người theo dõi, 760 triệu lượt xem. Nhưng đây có ba lớp khác biệt mà bạn có thể chưa từng ngờ đến: "quảng cáo tự nhiên chân thành" mà anh ta được khen ngợi, chính là cơ chế lừa dối mà các nhà nghiên cứu gọi là "quảng cáo không giống quảng cáo"; "đội ngũ một người" là nhãn mác do khán giả và truyền thông gắn vào, anh ta thực sự không thích cô đơn, luôn muốn có đội ngũ; còn phim dài chi phí cao mà anh ta kiên trì, chính là con đường bị video ngắn đè nghiệt nhất. Bài viết này nói về cách một nhà sáng tạo giữ được nhịp số của mình, và sự kiên trì ấy đang ngày càng trở nên giá trị.

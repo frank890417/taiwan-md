@@ -1,6 +1,6 @@
 ---
-title: 'Mesin Penggerak Donasi Abadi: Eksperimen Sosial FAB DAO dan Proyek 100 Puncak (Project %)'
-description: 'Bagaimana seorang mantan dokter menggunakan bendera nasional untuk memulai imajinasi baru filantropi Web3 di Taiwan. FAB DAO dan Proyek 100 Puncak mendefinisikan ulang donasi: koleksi adalah donasi, seni adalah aksi sosial.'
+title: 'Motivasi Donasi Tanpa Henti: Eksperimen Sosial FAB DAO dan Proyek Baiyue'
+description: 'Pada tahun 2022, mantan dokter Huang Dou Ni dan seniman media baru yang menetap di New York, Wu Zhe Yu, bersama-sama mendirikan FAB DAO (Formosa Art Bank). Saat gelembung NFT pecah, mereka mencoba mengubah seni menjadi aksi sosial melalui konsep "koleksi berarti donasi". Proyek "Baiyue" mereka menerbitkan 10.101 NFT seni generatif, yang terbagi menjadi 10.000 keping %-Wanluan, 100 keping %-Baiyue, dan item non-jual %-Yixian, dengan mengalokasikan 20 hingga 45% dana sebagai dana langganan publik. Pada tahun 2022, proyek ini tampil di Ars Electronica Festival Linz, menunjukkan eksperimen inovasi sosial Web3 Taiwan kepada dunia internasional.'
 date: 2026-03-24
 category: 'Art'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Seni Blockchain',
     'Inovasi Sosial',
     'Filantropi',
-    'Generative Art',
-    '100 Puncak Taiwan',
+    'Seni Generatif',
+    'Taiwan Baiyue',
     'Seni Digital',
   ]
 subcategory: 'digital-art'
@@ -21,10 +21,10 @@ lastVerified: 2026-03-24
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Art/FAB DAO與百岳計畫.md'
-sourceCommitSha: '9094012f4'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:a569386269241d61'
 sourceBodyHash: 'sha256:7b9ca7167bf3d12a'
-translatedAt: '2026-10-11T01:05:47+08:00'
+translatedAt: '2026-12-18T13:50:17.050617+00:00'
 ---
 
 # Mesin Penggerak Donasi Abadi: Eksperimen Sosial FAB DAO dan Proyek 100 Puncak

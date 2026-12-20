@@ -35,10 +35,10 @@ relatedDiary: ['2026-06-11-083358-莫那魯道']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/莫那·魯道.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:e9fda10d17c79506'
-sourceBodyHash: 'sha256:cd0efff98eed1fd7'
-translatedAt: '2026-10-15T17:38:51.334630+00:00'
+sourceCommitSha: 'e0ccd4878c'
+sourceContentHash: 'sha256:cfdb67e4f6d79e4c'
+sourceBodyHash: 'sha256:f6cbd03eced491a2'
+translatedAt: '2026-12-18T20:46:53.124421+00:00'
 ---
 
 # Mona Rudao: Anh hùng kháng Nhật trên đồng xu 20 Đài tệ, và một thế giới không có Trung Quốc cũng chẳng có Nhật Bản
@@ -253,18 +253,18 @@ Câu nói này gần như có thể coi là chìa khóa cho toàn bộ bài vi�
 
 ## Con người thực thụ
 
-Trở lại bộ lạc Thanh Lưu (Qingliu).
+Trở lại bộ tộc Gluban.
 
-Hậu duệ của những người sống sót sau thảm kịch bị cưỡng chế di dời đến Kawanishima năm xưa, ngày nay vẫn đang sinh sống tại đây. Nơi này có tên địa danh là Gluban, về mặt hành chính thuộc xã Nhân Ái, huyện Nam Đầu. Tại đây trồng một loại lúa gọi là "Gạo Kawanishima" (giống Đài Canh số 9), vốn từng được dùng để tiến cống cho Thiên hoàng trong thời kỳ Nhật thuộc; truyền thông thường nói rằng đây là "bộ lạc người bản địa có trình độ học vấn cao nhất và mật độ công chức dày đặc nhất", mặc dù cách nói này không tìm thấy sự hỗ trợ từ các thống kê chính thức, mà chỉ được coi là một quan niệm phổ biến[^73]. Trong làng có dựng đài tưởng niệm và nhà lưu niệm những người sống sót. Những cánh đồng lúa vàng óng chín rồi lại được thu hoạch qua từng năm. Ở phần cuối cuốn 《Dư sinh》 của Thang Tương Trúc (Tang Xiangzhu), các hậu duệ vẫn đang miệt mài tìm kiếm vùng đất nguồn cội của tổ tiên mang tên Pusu Qhuni[^74].
+Hậu duệ của những người sống sót sau cuộc cưỡng chế di dời đến Kawachinajima năm xưa hiện vẫn đang sinh sống tại đây, nơi có tên địa danh là Gluban, thuộc quản lý hành chính của xã Nhân Ái (Ren'ai), huyện Nam Đầu. Nơi này trồng một loại lúa gọi là "Gạo Kawachinajima" (giống Đài Cương số 9), từng được dùng để tiến cống cho Thiên hoàng trong thời kỳ Nhật thuộc; truyền thông thường nói rằng đây là "bộ tộc bản địa có trình độ học vấn cao nhất và mật độ công chức dày đặc nhất", mặc dù cách nói này không tìm thấy số liệu thống kê chính thức nào hỗ trợ, mà chỉ được coi là một quan niệm phổ biến[^73]. Trong làng có dựng đài tưởng niệm và nhà lưu niệm những người sống sót. Những cánh đồng lúa vàng óng cứ thế chín rồi lại thu hoạch qua từng năm. Ở phần cuối cuốn 《Dư sinh》 của Thang Tương Trúc (Tang Xiang-chu), các hậu duệ vẫn đang miệt mài tìm kiếm vùng đất nguồn cội của tổ tiên có tên là Pusu Qhuni trong núi sâu[^74].
 
-![Tượng đồng tưởng niệm Mona Rudao tại Wushe, xã Nhân Ái, huyện Nam Đầu, phía sau là Đài kỷ niệm Khởi nghĩa Wushe. Đây là hình tượng mà quốc gia xây dựng cho ông, nhưng giữa nó và một "con người thực thụ" mà chính ông muốn trở thành là cả một hệ thống chính trị ký ức bị viết lại liên tục](/article-images/people/mona-rudao-statue-monument-2012.webp)
-_Tượng đồng Mona Rudao tại Wushe và Đài kỷ niệm Khởi nghĩa Wushe. Photo: Từ Phương Lan (fanglan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
+![Tượng đồng tưởng niệm Mona Rudao tại Wushe, xã Nhân Ái, huyện Nam Đầu, phía sau là Đài kỷ niệm Khởi nghĩa Wushe. Đây là hình tượng mà nhà nước đã xây dựng cho ông, nằm giữa nó và "con người thực thụ" mà chính ông muốn trở thành là cả một hệ thống chính trị ký ức bị viết lại liên tục](/article-images/people/mona-rudao-statue-monument-2012.webp)
+_Tượng đồng Mona Rudao và Đài kỷ niệm Khởi nghĩa Wushe tại Wushe. Photo: Từ Phương Lan (Xu Fang-lan), 2012. [CC BY 2.0 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mona_Rudao_Statue_and_Wushe_Incident_Monument,taken_by_fanglan.jpg)._
 
-Chúng ta cần những anh hùng. Cần một câu chuyện sạch sẽ để đưa vào sách giáo khoa, cần một đồng xu có thể cầm trong lòng bàn tay, cần một gương mặt có thể treo trên tường. Vì vậy, chúng ta khắc hình Mona Rudao lên tờ tiền 20 Đài tệ, đưa ông vào dòng chảy "Dân tộc Trung Hoa kháng Nhật", và biến cuộc đời ông thành một bản anh hùng ca bi tráng.
+Chúng ta cần những anh hùng. Cần một câu chuyện sạch sẽ để đưa vào sách giáo khoa, cần một đồng xu có thể cầm trong lòng bàn tay, cần một khuôn mặt có thể treo trên tường. Vì vậy, chúng ta khắc hình Mona Rudao lên đồng 20 Đài tệ, viết tên ông vào dòng lịch sử "Trung Hoa Dân tộc kháng Nhật", và quay phim về ông thành một bản anh hùng ca bi tráng.
 
-Nhưng điều Mona Rudao muốn trở thành chưa bao giờ là một anh hùng. Điều ông khao khát là trở thành một Seediq Bale — một con người thực thụ. Một người có hình xăm trên mặt, giữ vững được Gaya (quy tắc truyền thống), và sau khi chết có thể bước qua cầu vồng. Trong thế giới đó, không có Trung Quốc, cũng chẳng có Nhật Bản, chỉ có tổ tiên, bãi săn, cây cầu ấy, và linh hồn cua đứng ở đầu cầu để kiểm tra đôi bàn tay của bạn.
+Nhưng điều Mona Rudao muốn trở thành chưa bao giờ là một anh hùng. Điều ông muốn trở thành là Seediq Bale — một con người thực thụ. Một người có hình xăm trên mặt, giữ vững được Gaya, và sau khi chết có thể bước qua cầu vồng. Trong thế giới đó, không có Trung Quốc, cũng chẳng có Nhật Bản, chỉ có tổ tiên, bãi săn, cây cầu ấy, và linh hồn cua đứng ở đầu cầu để kiểm tra đôi bàn tay của bạn.
 
-Gương mặt trên đồng xu kia được lấy từ một tạp chí của người Nhật. Bộ hài cốt kia đã trở thành mẫu vật trong khoảng 40 năm, cuối cùng lại được chôn cất theo nghi thức của người Hán, ngay cả khi trở về nhà cũng không phải là đi qua cây cầu vồng của chính mình. Chúng ta đã trao cho ông mọi thứ, trừ một điều — coi ông như một con người, chứ không phải một đài tưởng niệm.
+Khuôn mặt trên đồng xu ấy được lấy từ một tạp chí của người Nhật. Bộ hài cốt ấy đã trở thành mẫu vật trong khoảng 40 năm, cuối cùng lại được an táng theo nghi thức của người Hán, ngay cả khi về nhà cũng không phải là đi qua cây cầu vồng của chính mình. Chúng ta đã trao cho ông mọi thứ, ngoại trừ một điều — coi ông như một con người, chứ không phải một đài tưởng niệm.
 
 Có lẽ bước đầu tiên để thực sự hiểu về Mona Rudao không phải là ghi nhớ ông đã giết bao nhiêu người Nhật, mà là thấu hiểu rằng thế giới mà ông đã dùng mạng sống để bảo vệ vốn dĩ không cần chúng ta phải chọn phe thay cho nó.
 
@@ -272,10 +272,11 @@ Có lẽ bước đầu tiên để thực sự hiểu về Mona Rudao không ph
 
 **Đọc thêm**:
 
-- [Ngụy Đức Thánh (Wei De-sheng)](/vi/people/wei-te-sheng-taiwanese-epic-filmmaker) — Đạo diễn của bộ phim 《Seediq Bale》 đưa Mona Rudao lên màn ảnh, cũng là một khía cạnh khác về việc "điện ảnh tái cấu trúc ký ức" trong bài viết này.
-- [Lịch sử và phong trào xác lập danh tính dân tộc bản địa Đài Loan](/vi/history/indigenous-peoples-history-and-naming-movement) — Cách người Seediq tách khỏi người Atayal vào năm 2008 để trở thành dân tộc thứ 14 của Đài Loan.
-- [Thời kỳ Nhật thuộc](/vi/history/japanese-colonial-era) — Chính sách Lý phiên (quản lý người bản địa) và 50 năm Đài Loan bị thực dân hóa, bối cảnh thời đại của Sự kiện Wushe.
-- [Công lý đất đai và lãnh thổ truyền thống của người bản địa Đài Loan](/vi/society/indigenous-land-justice-and-traditional-territories) — Bãi săn mà Mona Rudao đã bảo vệ, liên hệ với những tranh chấp về việc phân định lãnh thổ truyền thống ngày nay.
+- [Seediq Bale](/vi/culture/seediq-bale) — Bản thân bộ phim năm 2011: Quá trình sản xuất, doanh thu phòng vé, cũng như những cách diễn giải khác nhau từ người dân tộc và các học giả
+- [Ngụy Đức Thánh (Wei Te-sheng)](/vi/people/wei-te-sheng-taiwanese-epic-filmmaker) — Đạo diễn của 《Seediq Bale》, người đã đưa Mona Rudao lên màn ảnh, cũng là một khía cạnh khác của việc "điện ảnh tái định hình ký ức" trong bài viết này
+- [Lịch sử và phong trào đòi danh xưng chính thức cho các dân tộc bản địa Đài Loan](/vi/history/indigenous-peoples-history-and-naming-movement) — Cách người Seediq tách khỏi người Thái (Atayal) vào năm 2008 để trở thành dân tộc thứ 14 của Đài Loan
+- [Thời kỳ Nhật thuộc](/vi/history/japanese-colonial-era) — Chính sách Lý phiên và 50 năm Đài Loan bị thực dân hóa, bối cảnh thời đại của Sự kiện Wushe
+- [Công lý đất đai và lãnh thổ truyền thống của các dân tộc bản địa Đài Loan](/vi/society/indigenous-land-justice-and-traditional-territories) — Bãi săn mà Mona đã bảo vệ, liên hệ với những tranh chấp về việc phân định lãnh thổ truyền thống ngày nay
 
 ## Nguồn hình ảnh và video
 

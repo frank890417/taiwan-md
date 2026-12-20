@@ -1,6 +1,6 @@
 ---
-title: 'Pasar Saham dan Pasar Modal Taiwan: Dari Keterbukaan 10.000 Poin 1990 ke Peringkat 6 Global 2026, 44% Nilai Terpusat pada Satu Saham'
-description: 'Pada 28 April 2026, terminal Bloomberg menampilkan "Taiwan Overtakes Canada". Sebuah pulau yang pernah mengalami keterbukaan 10.000 poin pada 1990 yang menghancurkan dana pensiun 160.000 orang, tiga puluh enam tahun kemudian menduduki peringkat 6 pasar saham global terbesar — namun di dalam nilai pasar 4,47 triliun dolar AS, hampir setengahnya terpusat pada satu perusahaan semikonduktor.'
+title: 'Pasar Saham dan Modal Taiwan: Dari Kollapse 10.000 Poin Tahun 1990 ke Pasar Ke-6 Terbesar Global Tahun 2026, Pulau di Mana 44% Kekayaan Terpusat pada Satu Saham'
+description: 'Pada 12 Februari 1990, Indeks Harga Saham Terbobot (TAIEX) melonjak ke 12.682 poin, delapan bulan kemudian turun ke 2.485 poin; pada 9 Januari tahun yang sama, Hongyuan Institution menghentikan penarikan dana, menyebabkan lebih dari 160.000 kreditur kehilangan seluruh aset mereka. Juni 2003, Yuanta Securities Investment Trust meluncurkan ETF pertama Taiwan, 0050. Pada 5 Januari 2026, saham Taiwan penutupan di atas 30.105,04 poin; 24 April, Otoritas Jasa Keuangan (FSC) melepas batas pemilikan saham tunggal dana dari 10% ke 25%, 27 April intraday menyentuh 40.194,92 poin, 28 April total kapitalisasi pasar 4,47 triliun dolar AS, melampaui Kanada menjadi pasar saham ke-6 terbesar dunia, dengan bobot TSMC dalam indeks terbobot mencapai 45,0041%.'
 date: 2026-05-03
 category: 'Economy'
 tags:
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-19T05:01:05+08:00'
+translatedAt: '2026-12-18T16:30:22.178852+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Pada 28 April 2026, total nilai pasar saham Taiwan melonjak ke 4,47 triliun dolar AS, melampaui Kanada menjadi pasar saham terbesar keenam di dunia; pertengahan bulan yang sama sudah melampaui Inggris. Tenaga penggerak di baliknya adalah TSMC — nilai pasar 1,8 triliun dolar AS, bobotnya di Indeks Terbobot mendekati 45%. Keterbukaan 10.000 poin tiga puluh enam tahun lalu yang menghapuskan dana 4,6 juta rekening, serta institusi Hongyuan dengan bunga bulanan 4% yang menelan dana 160.000 orang, kenangan keuangan pulau ini belum kering. Dari sedikit lebih dari sepuluh perusahaan tercatat saat didirikan Bursa Efek, hingga hari ini 13,93 juta rekening berbagi satu pasar modal terbesar keenam global, Taiwan membutuhkan enam puluh empat tahun. Namun peringkat keenam ini menyimpan ironi struktural: buang TSMC, 1.000 lebih saham sisanya dijumlahkan kira-kira baru bisa masuk peringkat 15 global.

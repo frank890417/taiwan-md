@@ -29,6 +29,7 @@ launchd 這邊就安靜讓位（status=yielded，exit 0）；讀不到那份檔�
     install [--dry-run]   寫 ~/Library/LaunchAgents/<label>.plist 並 launchctl bootstrap（已載入的先 bootout）
     uninstall <taskId>    bootout ＋ 刪 plist（回滾單條用）
     status [--json]       每條：plist 載入沒、Desktop 狀態、最近一輪結果
+    audit [--days N]      回放 runs.tsv：宿主記 ok 的每一輪有沒有留下進了 git 的 memory 檔（預設 14 天）
     ready <taskId>        exit 0＝launchd 這邊備妥（plist 已載入、權杖在、近 14 天冒煙測試過）
     live-entries          給 routine-live-normalize.py 合併的 live 條目（JSON）
     smoke                 經 launchd 跑一次 Haiku 冒煙測試（不碰 repo、不 commit）
@@ -431,12 +432,93 @@ def run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args=()):
             "models_used": sorted((out.get("modelUsage") or {}).keys()),
             "total_cost_usd": out.get("total_cost_usd"),
             "note": "" if status == "ok" else str(out.get("result", ""))[:300],
+            # 結語的最後一段：當班照實寫下的「哪裡沒做完」住在這裡，宿主帳要留一份給讀得到的人
+            "result_tail": str(out.get("result", ""))[-600:],
         }
         if status in ("limit", "auth") and (out.get("num_turns") or 0) <= 1 and i + 1 < len(tokens):
             continue
         break
     result["token_trail"] = " ".join(trail)
     return result
+
+
+MEMORY_DIR_REL = "docs/semiont/memory"
+MEMORY_NAME = re.compile(r"^(\d{4}-\d{2}-\d{2})-(\d{6})-(.+)\.md$")
+MEMORY_SLACK_S = 600
+
+
+def _git_lines(*args):
+    try:
+        r = subprocess.run(["git", *args], cwd=str(REPO), capture_output=True, text=True, timeout=60)
+        return r.stdout.splitlines() if r.returncode == 0 else []
+    except (OSError, subprocess.SubprocessError):
+        return []
+
+
+def _parse_iso(s):
+    try:
+        return dt.datetime.fromisoformat(str(s))
+    except ValueError:
+        return None
+
+
+def _core(handle):
+    return handle[len("twmd-"):] if handle.startswith("twmd-") else handle
+
+
+def memory_check(task_id, started_at, ended_at, committed_names=None, disk_names=None, aliases=()):
+    """這一輪有沒有留下自己的 memory 檔，而且進了 git。
+
+    宿主的 `ok` 只代表 `claude -p` 正常結束（LESSONS host-ok-is-the-exit-code-not-the-outcome，
+    vc=3）；做完事、推了 commit、沒寫 memory 的那一班兩邊都不亮燈（神經迴路
+    routine-commit-without-memory-lights-no-lamp，vc=4）。判準零判斷：檔名 handle == 這條
+    routine、檔名時間落在這一輪開始到結束（前後各放寬十分鐘）之間。
+    回傳 state：ok（在 HEAD 或 origin/main）／uncommitted（只在磁碟上）／missing。
+    """
+    handle = ssot_id(task_id)
+    t0, t1 = _parse_iso(started_at), _parse_iso(ended_at)
+    if not (t0 and t1):
+        return {"state": "unknown", "handle": handle, "files": []}
+    lo, hi = t0 - dt.timedelta(seconds=MEMORY_SLACK_S), t1 + dt.timedelta(seconds=MEMORY_SLACK_S)
+    if committed_names is None:
+        committed_names = set()
+        for ref in ("HEAD", "origin/main"):
+            committed_names.update(os.path.basename(x) for x in
+                                   _git_lines("ls-tree", "--name-only", ref, MEMORY_DIR_REL + "/"))
+    if disk_names is None:
+        disk_names = set()
+        for d in [REPO / MEMORY_DIR_REL] + [Path(x) for x in glob.glob(str(REPO / ".worktrees" / "*" / MEMORY_DIR_REL))]:
+            if d.is_dir():
+                disk_names.update(f.name for f in d.glob("*.md"))
+
+    # handle 會漂（REFLEXES #86）：12-14 起有班寫 feedback-triage／babel-nightly 少了 twmd- 前綴，
+    # maintainer 改名前寫 twmd-maintainer-am。去前綴比對＋routine-hosts.json 的 memory_aliases 都算數，
+    # 但只有逐字相同才算乾淨，其餘記 handle_drift 讓漂移本身被看見。
+    accepted = {_core(handle)} | {_core(a) for a in aliases}
+
+    def in_window(name):
+        m = MEMORY_NAME.match(name)
+        if not m or _core(m.group(3)) not in accepted:
+            return False
+        ts = dt.datetime.strptime(m.group(1) + m.group(2), "%Y-%m-%d%H%M%S").replace(tzinfo=TZ)
+        return lo <= ts <= hi
+
+    committed = sorted(n for n in committed_names if in_window(n))
+    if committed:
+        drift = [n for n in committed if MEMORY_NAME.match(n).group(3) != handle]
+        return {"state": "ok", "handle": handle, "files": committed, "handle_drift": drift}
+    on_disk = sorted(n for n in disk_names if in_window(n))
+    if on_disk:
+        return {"state": "uncommitted", "handle": handle, "files": on_disk}
+    return {"state": "missing", "handle": handle, "files": []}
+
+
+def expects_memory(task_id, hosts):
+    return (hosts["routines"].get(task_id) or {}).get("expects_memory", True)
+
+
+def memory_aliases(task_id, hosts):
+    return tuple((hosts["routines"].get(task_id) or {}).get("memory_aliases", ()))
 
 
 def cmd_run(task_id):
@@ -479,6 +561,13 @@ def cmd_run(task_id):
         rec = dict(base, **res)
         rec.update({"ended_at": now_iso(), "duration_s": int(time.time() - t0),
                     "log_json": str(log_dir / f"{stamp}.json"), "log_err": str(log_dir / f"{stamp}.err")})
+        if rec["status"] == "ok" and expects_memory(task_id, hosts):
+            mc = memory_check(task_id, rec["started_at"], rec["ended_at"], aliases=memory_aliases(task_id, hosts))
+            rec["memory_check"] = mc
+            if mc["state"] in ("missing", "uncommitted"):
+                # 結束碼是 0，但交接沒有落進 git：記 partial，讓 status／live-entries／runs.tsv 讀得到
+                rec["status"] = "partial"
+                rec["note"] = f"memory {mc['state']}（handle {mc['handle']}）"
         write_json(record_path, rec)
         prune_logs(log_dir)
         with open(LOG_ROOT / "runs.tsv", "a", encoding="utf-8") as f:
@@ -487,7 +576,7 @@ def cmd_run(task_id):
                                                  rec.get("token_trail", ""))) + "\n")
         print(f"{rec['ended_at']} [{task_id}] {rec['status']} exit={rec.get('exit_code')} "
               f"model={','.join(rec.get('models_used') or []) or '?'} {rec['duration_s']}s")
-        return 0 if rec["status"] == "ok" else (rec.get("exit_code") or 1)
+        return 0 if rec["status"] in ("ok", "partial") else (rec.get("exit_code") or 1)
     finally:
         shutil.rmtree(lock, ignore_errors=True)
 
@@ -635,6 +724,47 @@ def cmd_status(as_json=False):
     return 0
 
 
+def cmd_audit(days=14):
+    """回放 runs.tsv，對每一輪跑 memory_check。2026-12-20 self-evolve 加：上線前先用歷史驗這把尺。"""
+    tsv = LOG_ROOT / "runs.tsv"
+    if not tsv.exists():
+        print(f"沒有 {tsv}（這台機器沒跑過 launchd routine）")
+        return 0
+    hosts = load_hosts()
+    committed = set()
+    for ref in ("HEAD", "origin/main"):
+        committed.update(os.path.basename(x) for x in _git_lines("ls-tree", "--name-only", ref, MEMORY_DIR_REL + "/"))
+    disk = set()
+    for d in [REPO / MEMORY_DIR_REL] + [Path(x) for x in glob.glob(str(REPO / ".worktrees" / "*" / MEMORY_DIR_REL))]:
+        if d.is_dir():
+            disk.update(f.name for f in d.glob("*.md"))
+    cutoff = dt.datetime.now(TZ) - dt.timedelta(days=days)
+    counts = {}
+    for line in tsv.read_text(encoding="utf-8").splitlines():
+        cols = line.split("\t")
+        if len(cols) < 6:
+            continue
+        ended, tid, status, dur = cols[0], cols[1], cols[2], cols[5]
+        t1 = _parse_iso(ended)
+        if not t1 or t1 < cutoff or not expects_memory(tid, hosts):
+            continue
+        try:
+            t0 = t1 - dt.timedelta(seconds=int(float(dur)))
+        except ValueError:
+            continue
+        if status != "ok":
+            # 線上檢查只在宿主記 ok 時跑；額度／權杖失敗那幾輪本來就沒做事，不算交接缺口
+            print(f"·  {ended[:16]} {tid:42} host={status:8} （非 ok，不判）")
+            continue
+        mc = memory_check(tid, t0.isoformat(), ended, committed, disk, memory_aliases(tid, hosts))
+        counts[mc["state"]] = counts.get(mc["state"], 0) + 1
+        mark = {"ok": "✅", "uncommitted": "🟡", "missing": "🔴"}.get(mc["state"], "❔")
+        drift = f"  ⚠️ handle 漂移：{' '.join(mc['handle_drift'])}" if mc.get("handle_drift") else ""
+        print(f"{mark} {ended[:16]} {tid:42} host={status:8} memory={mc['state']:11} {' '.join(mc['files'])}{drift}")
+    print("合計：" + "、".join(f"{k} {v}" for k, v in sorted(counts.items())) if counts else "窗口內沒有紀錄")
+    return 0
+
+
 def live_entries():
     """給 routine-live-normalize.py：launchd 接手的條目以 launchd 狀態取代 Desktop 那筆。
 
@@ -754,6 +884,9 @@ def main(argv):
         return cmd_status(as_json="--json" in rest)
     if cmd == "ready" and len(rest) == 1:
         return cmd_ready(rest[0])
+    if cmd == "audit":
+        days = int(rest[rest.index("--days") + 1]) if "--days" in rest else 14
+        return cmd_audit(days)
     if cmd == "live-entries":
         print(json.dumps(live_entries(), ensure_ascii=False, indent=2))
         return 0

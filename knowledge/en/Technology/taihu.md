@@ -1,6 +1,6 @@
 ---
-title: 'TAIHU: Finding Historical Records First, Then Answering Humanities Questions About Taiwan'
-description: "In December 2026, a cross-university team from NTU released TAIHU, allowing users to query Taiwan's history and culture using everyday language. It connects 16 licensed humanities databases, retrieving original documents first and then generating answers with paragraph-by-paragraph citations, ensuring every answer traces back to historical evidence."
+title: "Tai-Gu: Finding Historical Materials First, Then Answering Taiwan's Humanities Questions"
+description: 'On December 9, 2026, a cross-university team from National Taiwan University unveiled the Tai-Gu system. Led by Su-Ling Yeh and bringing together researchers from NTU, Central University, and National Taiwan Normal University, the project was developed over approximately three years. It connects sixteen licensed humanities databases to use Retrieval-Augmented Generation (RAG) to first locate original documents, then organize them into answers complete with sources and sentence-by-sentence verification, ensuring every answer traces back to historical records. The team also plans to collaborate with the National Taiwan Museum of History to integrate knowledge generation technology into the National Digital Memory Bank, with plans to hand over operations to the NTU Centennial Hall in 2028.'
 date: 2026-12-10
 category: 'Technology'
 tags:
@@ -25,10 +25,10 @@ rationale:
   where_it_hedges: '涉及未來功能、資料庫擴充與 2028 年營運時使用「規劃」「預計」；涉及回答正確性時區分來源標示、查核功能與人文判讀。'
   whos_pushing_back: '研究者可能質疑對話介面會掩蓋史料脈絡，AI 使用者可能把引用誤認成正確保證。文章以原始資料回看、逐句查核、授權邊界與語意歧義回應這兩種疑慮。'
 translatedFrom: 'Technology/TAIHU.md'
-sourceCommitSha: '287b9b28ff'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:75c84e95bb4ba2b1'
 sourceBodyHash: 'sha256:080d3b2b10ae6772'
-translatedAt: '2026-12-11T10:11:21+08:00'
+translatedAt: '2026-12-18T14:38:38.225432+00:00'
 ---
 
 > **30-Second Overview:** TAIHU is a Taiwan humanities knowledge discovery system developed by a cross-university team from National Taiwan University (NTU). It connects historical records scattered across various archival institutions to a conversational interface, allowing users to ask questions in natural language and receiving answers organized via Retrieval-Augmented Generation (RAG) technology. Every paragraph of the response is labeled with its source, enabling users to verify whether specific sentences are supported by documentation. [^1] [^2]

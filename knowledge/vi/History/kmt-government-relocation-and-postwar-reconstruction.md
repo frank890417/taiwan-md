@@ -1,34 +1,34 @@
 ---
-title: 'Chính phủ Trung Hoa Dân Quốc di cư tới Đài Loan và tái thiết sau chiến tranh'
-description: 'Nghiêm Gia Cầm từ Phúc Kiến bước tới, chứng kiến lịch sử di cư Chính phủ năm 1949 tới Đài Loan. 1,2 triệu binh dân, 38 năm thiết quân luật, cải cách đất đai — lịch sử này đã tái thiết Đài Loan như thế nào?'
+title: 'Chính phủ Quốc dân di cư sang Đài Loan và tái thiết sau chiến tranh'
+description: 'Sau thất bại trong cuộc nội chiến giữa Quốc dân đảng và Cộng sản năm 1949, Chính phủ Trung Hoa Dân Quốc đã chuyển đến đặt trụ sở tại Đài Bắc vào ngày 7 tháng 12, cùng với khoảng 1,2 triệu quân dân di cư sang Đài Loan. Lệnh thiết quân luật ban bố vào tháng 5 cùng năm đã kéo dài suốt 38 năm 2 tháng cho đến khi được Tưởng Kinh Quốc bãi bỏ vào năm 1987, trong thời gian đó có khoảng 140.000 người liên quan đến các vụ án chính trị. Chính phủ đồng thời thúc đẩy các chính sách như giảm tô 3/7/5, cấp quyền sử dụng đất công và thực hiện chế độ canh tác có ruộng đất, cải cách tiền tệ để phát hành Tân Đài tệ vào tháng 6 năm 1949, tiếp nhận 1,482 tỷ USD viện trợ từ Hoa Kỳ trong giai đoạn 1951 đến 1965, đồng thời xây dựng các khu quân nhân (quyển thôn) để định cư cho gia đình quân đội, tái cấu trúc dân số, nông thôn và nền kinh tế.'
 date: 2026-03-18
 category: 'History'
 tags:
   [
-    'Trung Hoa Dân Quốc',
-    'chính phủ di cư',
-    'tái thiết sau chiến tranh',
+    'Chính phủ Quốc dân',
+    'Chính phủ di cư sang Đài Loan',
+    'Tái thiết sau chiến tranh',
     '1949',
-    'chiến tranh nội bộ Trung Quốc–CCP',
-    'di cư ngoài tỉnh',
-    'Nghiêm Gia Cầm',
-    'thời kỳ thiết quân luật',
+    'Nội chiến Quốc - Cộng',
+    'Di dân ngoại tỉnh',
+    'Nghiêm Gia Sán',
+    'Thời kỳ thiết quân luật',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-05-16
 lastHumanReview: true
-readingTime: 18
 image: '/article-images/history/land-reform-acts-display-2021.webp'
 imageCredit: 'Solomon203 / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Land_for_tilling_20210313.jpg'
+readingTime: 18
 translatedFrom: 'History/國民政府遷台與戰後重建.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:a28bcadbb01460c5'
 sourceBodyHash: 'sha256:fdd1a6127fff34df'
-translatedAt: '2026-08-09T09:26:48+08:00'
+translatedAt: '2026-12-18T13:36:33.834681+00:00'
 ---
 
 # Chính phủ Trung Hoa Dân Quốc di cư tới Đài Loan và tái thiết sau chiến tranh

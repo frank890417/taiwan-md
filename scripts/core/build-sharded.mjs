@@ -249,7 +249,15 @@ if (process.env.TWMD_DEPS_OUT) {
 const allPages = [];
 const seen = new Set();
 for (const s of shards) {
-  for (const p of JSON.parse(readFileSync(s.pagesOut, 'utf8'))) {
+  // 增量建置（TWMD_ONLY_PAGES）時這一份只產了部分頁；sitemap 要用全部路徑，
+  // 由 astro.config.mjs 的 twmd-only-pages 寫在 <pagesOut>.all（[路徑, 路由種類]）。
+  const allFile = `${s.pagesOut}.all`;
+  const list = existsSync(allFile)
+    ? JSON.parse(readFileSync(allFile, 'utf8'))
+        .filter(([, type]) => type === 'page')
+        .map(([p]) => (p === '/' ? '' : `${p.replace(/^\//, '')}/`))
+    : JSON.parse(readFileSync(s.pagesOut, 'utf8'));
+  for (const p of list) {
     const pathname = p.startsWith('/') ? p.slice(1) : p;
     if (seen.has(pathname)) continue;
     seen.add(pathname);

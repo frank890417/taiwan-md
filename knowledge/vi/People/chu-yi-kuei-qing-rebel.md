@@ -1,31 +1,32 @@
 ---
-title: 'Vua Cổ Mẹ Đào Triệu Nhất Quy: Lãnh đạo khởi nghĩa đầu tiên trên Đài Loan tự mình làm vua'
-description: 'Khám phá sự kiện khởi nghĩa năm 1721 với Triệu Nhất Quy, từ một gia đình nuôi trồng đào đến hành trình hào hùng tự mình lên ngôi vua, cùng tác động sâu sắc đến chính sách hành chính Đài Loan thời Minh.'
+title: 'Áp Mẫu Vương Chu Nhất Quý: Thủ lĩnh khởi nghĩa đầu tiên xưng vương tại Đài Loan'
+description: 'Vị thủ lĩnh khởi nghĩa xuất thân từ nghề nuôi vịt, người Phúc Kiến Chương Châu, từng sống bằng nghề nuôi vịt tại Nội Môn, Cao Hùng; tương truyền ông có khả năng điều khiển đàn vịt nên được tôn xưng là "Áp Mẫu Vương". Năm 1721, do sự tham nhũng và thu thuế nặng nề của Tri phủ Vương Trân, ông đã cùng Đỗ Quân Anh phất cờ "Đại Minh trọng hưng" khởi nghĩa, chỉ trong 13 ngày đã đánh chiếm được phủ thành Đài Loan, được suy tôn là "Trung Hưng Vương", niên hiệu "Vĩnh Hòa". Do nội chiến giữa các nhóm người Phúc Kiến và Quảng Đông làm suy yếu lực lượng, chính quyền chỉ duy trì được 2 tháng. Triều đình nhà Thanh đã cử Lam Đình Trân và Thi Thế Biểu vượt biển đàn áp, khiến ông thất bại và bị bắt, sau đó bị giải về kinh chịu hình phạt lăng trì, hưởng thọ 32 tuổi. Cuộc khởi nghĩa này là cuộc khủng hoảng quản trị lớn nhất kể từ khi nhà Thanh cai trị Đài Loan, dẫn đến việc thiết lập hệ thống phòng thủ đô thị và cũng là mầm mống cho các cuộc xung đột phe phái giữa người Phúc Kiến và Quảng Đông sau này.'
 date: 2026-03-24
 category: 'People'
-subcategory: '歷史人物'
 tags:
   [
     'Lịch sử Đài Loan',
-    'Thời kỳ chính quyền Minh',
-    'Nổi dậy dân sự',
-    'Triệu Nhất Quy',
-    'Vua Cổ Mẹ Đào',
+    'Thời kỳ Thanh trị',
+    'Biến loạn dân sự',
+    'Chu Nhất Quý',
+    'Áp Mẫu Vương',
   ]
+subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
 readingTime: 6
+featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
-featured: false
 image: '/article-images/people/yamuliao-xingan-temple-neimen-2022.webp'
 imageCredit: 'Pbdragonwang / Wikimedia Commons'
 imageLicense: 'CC BY-SA 4.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E9%B4%A8%E6%AF%8D%E5%AF%AE%E8%88%88%E5%AE%89%E5%AE%AE_(cropped).jpg'
+curation: 'incubating'
 translatedFrom: 'People/朱一貴.md'
-sourceCommitSha: '5b88d3fb'
+sourceCommitSha: 'b490ef2cf9'
 sourceContentHash: 'sha256:59a6177c37cf5305'
 sourceBodyHash: 'sha256:731cd7121531d2ac'
-translatedAt: '2026-07-24T23:02:11+08:00'
+translatedAt: '2026-12-18T19:31:47.571730+00:00'
 ---
 
 # Vua Cổ Mẹ Đào Triệu Nhất Quy: Lãnh đạo khởi nghĩa đầu tiên trên Đài Loan tự mình làm vua

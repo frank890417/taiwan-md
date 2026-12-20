@@ -1,15 +1,15 @@
 ---
-title: 'Chi Mei Corporation: O Império de Acrílico de Hsu Wen-lung e o Sonho do Museu'
-description: 'A partir de uma pequena fábrica em Rende, Tainan, em 1960, Hsu Wen-lung construiu ao longo da vida o maior império de materiais ABS da Ásia e criou o Museu Chi Mei para retribuir à sociedade. Prova que empresas de Taiwan podem conciliar sucesso comercial e preocupação humanista.'
+title: 'Chimei: O Reino de Acrílico e o Sonho de Museu de Hsu Wen-lung'
+description: 'Em 1960, Hsu Wen-lung, que trabalhava com moldes de plástico, fundou a Chimei Industrial em Rende, Tainan, aos 34 anos, começando com resina acrílica. Na década de 1970, entrou no mercado de resina ABS e hoje está entre os cinco maiores fornecedores globais de ABS, com uma participação de mercado de cerca de 8% a 10%. Em 2024, sua capacidade anual de produção atingiu 1 milhão de toneladas métricas, com mais de 2.000 tipos de produtos e um total acumulado de mais de 1.500 patentes solicitadas. O grupo fundou a Chimei Electronics em 2002 e fundiu-se com a Innolux Corporation em 2010. Hsu Wen-lung investiu NT$ 2 bilhões para criar o Museu Chimei, que abriu gratuitamente em 2015; ele faleceu em 27 de fevereiro de 2023, aos 94 anos.'
 date: 2026-03-20
 category: 'Economy'
 tags:
   [
-    'Economy',
+    'Economia',
     'Empresa',
     'Indústria Química',
     'Materiais Poliméricos',
-    'Empresa de Tainan',
+    'Empresas de Tainan',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：奇美實業.md'
-sourceCommitSha: '18157ab5d'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:ae9b504389b6e4fd'
 sourceBodyHash: 'sha256:318b91e549ea3a09'
-translatedAt: '2026-07-26T02:07:21+08:00'
+translatedAt: '2026-12-18T16:12:12.453167+00:00'
 ---
 
 > **Visão geral em 30 segundos:** A Chi Mei Corporation foi fundada por Hsu Wen-lung em 1960, partindo de uma pequena fábrica em Rende, Tainan, e cresceu até tornar-se um dos cinco maiores fornecedores mundiais de resina ABS (até 2024), com produtos amplamente aplicados nas indústrias automotiva, eletrônica e de eletrodomésticos. Hsu Wen-lung também doou a construção do Museu Chi Mei, aberto gratuitamente ao público em 2015, sendo um dos maiores museus abrangentes de doação privada de Taiwan.

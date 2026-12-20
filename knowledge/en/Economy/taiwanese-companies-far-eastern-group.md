@@ -1,30 +1,30 @@
 ---
-curation: 'incubating'
-curationReason: 'unverified'
-translatedFrom: 'Economy/台灣企業：遠東集團.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d6da6fce353b5bfa'
-sourceBodyHash: 'sha256:4d55bf95947dc191'
-translatedAt: '2026-05-01T15:38:13+08:00'
 title: "Far Eastern Group: From a Shanghai Textile Mill to Taiwan's Most Diversified Business Empire"
-description: 'How did a small textile factory in Shanghai 87 years ago evolve into a Taiwanese business empire spanning ten industries with assets exceeding NT$3 trillion? The history of Far Eastern Group traces the complete arc of Taiwanese business — from glory to political risk.'
+description: 'In 1937, 24-year-old Hsu Yu-hsiang founded Tong Mao Flower and Grain in Shanghai. In 1945, he established the Far Eastern Weaving Mill, and in 1949, he dismantled and transported machinery to Taiwan to rebuild. Far Eastern Textile was founded in 1953. The group continued to expand, establishing Asia Cement in 1957, opening Far Eastern Department Store in 1967, founding Yuan Ze University in 1989, and establishing Far EasTone Telecommunications in 1996; Hsu Hsi-tung took over the leadership in 1993. In November 2021, the group was fined 474 million RMB (approximately NT$2.06 billion) by mainland China. By the end of 2024, total assets reached NT$3.4104 trillion, with ten listed companies under its umbrella.'
 date: 2026-03-24
-category: Economy
+category: 'Economy'
 tags:
   [
-    'enterprises',
-    'conglomerates',
-    'diversified operations',
-    'textile industry',
-    'Taiwanese business',
-    'political risk',
+    'Enterprise',
+    'Conglomerate',
+    'Diversified Operations',
+    'Textile Industry',
+    'Taiwanese Business',
+    'Political Risk',
   ]
 subcategory: '企業列傳'
-author: Taiwan.md
+author: 'Taiwan.md'
 readingTime: 8
 featured: false
 lastVerified: 2026-03-24
 lastHumanReview: false
+curation: 'incubating'
+curationReason: 'unverified'
+translatedFrom: 'Economy/台灣企業：遠東集團.md'
+sourceCommitSha: 'c6a935a7c4'
+sourceContentHash: 'sha256:d6da6fce353b5bfa'
+sourceBodyHash: 'sha256:4d55bf95947dc191'
+translatedAt: '2026-12-18T16:43:15.413480+00:00'
 ---
 
 In November 2021, a piece of news shook Taiwan's business community: Far Eastern Group was fined NT$2.06 billion (RMB 474 million) by the Chinese mainland government for "violations in environmental protection, land use, and employee occupational health." But everyone knew this was not a simple regulatory matter.

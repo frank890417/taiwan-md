@@ -1,6 +1,6 @@
 ---
 title: "TCC: The Green Transformation of Taiwan's First Listed Company"
-description: "The Taiwan Stock Exchange was born because of it in 1962, with stock code 1101 symbolizing the origins of the Taiwan stock market. Managed by three generations of the Ku family for 76 years, TCC has witnessed Taiwan's construction miracle through its cement kilns; today, it is transforming into a green enterprise to meet the era of carbon neutrality."
+description: 'TCC was founded in 1946 and transitioned from state-owned to private ownership in November 1954, with the Ku family of Lukang gaining management rights. On February 9, 1962, when the Taiwan Stock Exchange opened, TCC became one of the first listed companies under stock code 1101. Koo Chen-fu officially took over as Chairman in 1973, followed by Koo Cheng-yun in 2003. After Koo Cheng-yun''s passing in 2017, Chang An-ping succeeded him and proposed a transformation from a "cement manufacturer" to a "green environmental engineering company." In 2024, the company reported revenue of NT$154.6 billion and a net profit of NT$15.6 billion, establishing its "four-legged" strategy: cement in Taiwan and Mainland China, low-carbon cement in Europe and Africa, new energy, and resource circulation.'
 date: 2026-03-20
 category: 'Economy'
 tags:
@@ -18,10 +18,10 @@ featured: false
 lastVerified: 2026-03-20
 lastHumanReview: true
 translatedFrom: 'Economy/台灣企業：台泥.md'
-sourceCommitSha: '2c18749ee'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:b019710168a5543e'
 sourceBodyHash: 'sha256:144f62335cbc632a'
-translatedAt: '2026-11-02T01:23:41.596421+00:00'
+translatedAt: '2026-12-18T16:16:39.802893+00:00'
 ---
 
 > **30-Second Overview**

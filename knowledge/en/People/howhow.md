@@ -1,6 +1,6 @@
 ---
-title: 'Howhow: The Person Who Laid Sponsored Content Out in the Sun, and the Increasingly Expensive Honesty He Sustains Alone'
-description: 'In 2015, a YouTuber with fewer than 100,000 followers was flown to New York by Samsung. He thought he was being hired as a photographer and saved the contact as "great benefactor." Chen Tzu-hao later turned the advertising that creators most want to hide into his signature with the line "straight into the sponsored-content topic!" Sustaining 1.54 million subscribers by writing, directing, acting, and editing alone, he nevertheless dislikes loneliness and has always wanted a team; the long-form videos he insists on making now sit precisely in the lane most heavily crushed by short-form video.'
+title: 'Howhow: The Person Who Puts Sponsored Content in the Spotlight, and the Increasingly Costly Honesty He Upholds Alone'
+description: 'In 2015, a YouTuber with fewer than 100,000 subscribers was flown to New York by Samsung. He thought he was going to work as a photographer and saved the contact as "Great Benefactor." Later, Chen Tzu-hao turned the ads that creators most want to hide into a trademark with the line "Let''s get straight to the sponsored segment!" — single-handedly writing, directing, acting, and editing his way to 1.54 million subscribers; the channel surpassed one million in 2018. But he hates loneliness and has always wanted a team; the long-form entertainment videos he insists on making lie in the arena most heavily crushed by short-form videos.'
 date: 2026-05-13
 category: 'People'
 tags:
@@ -9,8 +9,8 @@ tags:
     'Video Creation',
     'Internet Culture',
     'King of Sponsored Content',
-    'Teng Fu-ju',
-    'SevenFat',
+    'Deng Fu-ru',
+    'Ghost Festival',
     'Savannah College of Art and Design',
   ]
 subcategory: '數位與媒體'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-21T10:55:00.487137+00:00'
+translatedAt: '2026-12-19T11:25:04.825440+00:00'
 ---
 
 > **30-second Overview:** Chen Tzu-hao (Howhow) did one of the most counterintuitive things in Taiwan YouTube history. While everyone else tried every way possible to hide sponsored content, he put up a giant subtitle reading “straight into the sponsored-content topic!” and turned the thing creators found most awkward into his signature. By writing scripts, directing, acting, and editing alone, he sustained the HowFun channel, with 1.54 million subscribers and 760 million views. But there are three layers of contradiction here that you may not have expected: the “honest sponsored content” for which he is praised is precisely the deceptive mechanism academics describe as “advertising that does not look like advertising”; his “one-person team” is a label imposed by others, while he himself dislikes loneliness and has always wanted a team; and the high-cost long-form videos he insists on making sit exactly in the lane most fiercely pressured by short-form video. This article is about how a creator preserves his own rhythm, and how that insistence is becoming expensive.

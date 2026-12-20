@@ -1,15 +1,15 @@
 ---
-title: 'National Taichung Theater: Toyo Ito''s "Sound Cave" and the Structural Revolution of Column-Free Curved Walls'
-description: 'Designed by Pritzker Prize winner Toyo Ito and hailed as "the world''s most difficult building to construct," the National Taichung Theater redefines Taiwan''s modern architectural history and aesthetic imagination through its column-free curved walls and cave-like spatial aesthetics.'
+title: 'Taichung National Opera: Toyo Ito''s "Cantiere" and the Architectural Revolution of Columnless, Beamless Curved Walls'
+description: 'In 2005, the team led by Japanese Pritzker Prize winner Toyo Ito won an international competition, proposing a "Cantiere" composed of 58 two-way curved walls with no traditional columns or beams. Construction began in 2009, the building was completed in November 2014, and fully opened in 2016; the Grand Theater has 2,007 seats, while the Digest Theater has 794 seats. Interwoven by 58 two-way curved walls, it is hailed as one of the most difficult buildings in the world to construct. As of 2026, Taichung residents can apply for an NT$200 NTT Citizen Card to receive a 20% discount, while the general public can apply for a NT$350 Theater Card to receive a 10% discount.'
 date: 2026-08-17
 category: 'Art'
 tags:
   [
-    'National Taichung Theater',
+    'Taichung National Opera',
     'Toyo Ito',
-    'architecture',
-    'Taiwan landmark',
-    'arts',
+    'Architecture',
+    'Taiwan Landmark',
+    'Arts',
   ]
 subcategory: '建築'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T00:42:45+08:00'
+translatedAt: '2026-12-18T15:33:28.708122+00:00'
 ---
 
 > **30-second overview:** The National Taichung Theater is located in Taichung's Seventh District redevelopment zone, designed by Japanese Pritzker Prize winner Toyo Ito, completed in 2014, and fully opened in 2016. It is the world's first building whose primary structural support consists entirely of curved walls with no columns or beams, hailed by international media as "a miracle in architectural history" and "the most difficult building in the world to construct." The core of this building is not merely its avant-garde appearance, but its challenge to the modernist doctrine of the rigid rectangular box through the concepts of the "Sound Cave" and "Breathing Holes," redefining the dialogue between humanity, nature, and public artistic space.

@@ -1,9 +1,9 @@
 ---
-title: 'PIXNET: Cómo una plataforma preserva lo cotidiano de los taiwaneses como memoria pública'
-description: 'Desde el álbum de fotos del campus de la Universidad Nacional Chiao Tung hasta la plataforma de contenido de la vida en Taiwán, ¿cómo negocia continuamente PIXNET entre la libertad de los creadores, la comercialización, la gobernanza de la comunidad y la preservación de la memoria digital?'
+title: 'Pixnet: Cómo una plataforma convirtió la vida cotidiana de los taiwaneses en memoria pública'
+description: 'PIXNET comenzó en 2003 para satisfacer la necesidad de compartir fotos en el campus de la Universidad de Ciencia y Tecnología; en 2004 se incorporó el servicio de blogs y en 2006 se independizó. En 2013, Taipei Times informó que era el quinto sitio web con mayor tráfico en Taiwán, con aproximadamente 190 millones de artículos y 230 millones de fotos acumulados en ese momento. En 2012 lanzó un programa de reparto de ingresos publicitarios y en 2018 se orientó hacia las comunidades de intereses; en 2024 finalizó su servicio de artículos de nuevo formato, y la reestructuración del sistema y la migración a la nube a finales de 2025 causaron anomalías funcionales, convirtiendo la preservación de artículos, imágenes y enlaces en el problema más difícil para la plataforma.'
 date: 2026-08-13
 category: 'Culture'
-tags: ['PIXNET', 'PIXNET', 'blog', 'cultura de internet', 'memoria digital']
+tags: ['Pixnet', 'PIXNET', 'Blog', 'Cultura de internet', 'Memoria digital']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-11T17:42:38+08:00'
+translatedAt: '2026-12-18T12:17:39.649639+00:00'
 ---
 
 # PIXNET: Cómo una plataforma preserva lo cotidiano de los taiwaneses como memoria pública

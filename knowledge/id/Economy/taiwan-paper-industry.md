@@ -1,15 +1,15 @@
 ---
-title: 'Kertas Taiwan: Dari Perebutan Ampas Tebu ke Siklus Kertas Daur Ulang, Bagaimana Kertas Menulis Sejarah Industri'
-description: 'Pada 1917 seseorang mulai meneliti pembuatan kertas dari ampas tebu, pada 1935 Pabrik Kertas Zhongxing di Yilan mulai beroperasi. Dari ampas tebu, pulp kayu impor, hingga kertas batu kalsium karbonat, sebuah pulau yang kekurangan kayu pulp mandiri, bagaimana terus menulis ulang jalur industri kertasnya sendiri?'
+title: 'Industri Kertas Taiwan: Dari Perebutan Ampas Tebu ke Siklus Kertas Daur Ulang, Bagaimana Kertas Menulis Sejarah Industri'
+description: 'Pada tahun 1917, peneliti mulai mencari metode pembuatan kertas dari ampas tebu; pada tahun 1935, Taiwan Kogyo Kabushiki Kaisha didirikan di Wujie, Yilan, memproduksi pulp dari ampas tebu dan alang-alang, dan pernah menjadi pabrik kertas terbesar di Taiwan. Pasca perang, lima pabrik kertas era kolonial Jepang bergabung membentuk Perusahaan Kertas Taiwan; pada tahun 1979, mesin kertas baru selesai uji coba, dengan kapasitas produksi tahunan mencapai 50.000 ton metrik. Pada 1970-an, Puli pernah memiliki lebih dari 50 pabrik kertas tangan, yang sebagian besar diekspor ke Jepang dan Korea Selatan; pada tahun 2014, Pemerintah Kabupaten Yilan merevitalisasi area pabrik lama menjadi Taman Kreatif Budaya Zhongxing. Pada tahun 2024, total produksi kertas Taiwan mencapai sekitar 3,896 juta ton metrik.'
 date: 2026-08-17
 category: 'Economy'
 tags:
   [
-    'pembuatan kertas',
-    'kertas batu',
-    'sejarah industri',
-    'ekonomi sirkular',
-    'budaya lokal',
+    'Pembuatan Kertas',
+    'Kertas Batu',
+    'Sejarah Industri',
+    'Ekonomi Sirkular',
+    'Budaya Lokal',
   ]
 subcategory: '能源與永續'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ researchReport: 'reports/research/2026-08/台灣造紙.md'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Economy/造紙.md'
-sourceCommitSha: '73c4abdde'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:3a34e0a0c6a0aba4'
 sourceBodyHash: 'sha256:118ca7651c90b0fe'
-translatedAt: '2026-09-11T05:40:13+08:00'
+translatedAt: '2026-12-18T16:27:12.212566+00:00'
 ---
 
 > **Ringkasan 30 detik:** Industri kertas Taiwan tidak bermula dari sebuah hutan, melainkan dari ampas tebu yang tersisa setelah pabrik gula memeras tebu. Pada 1917, peneliti mulai mencari cara membuat kertas dari ampas tebu. Pada 1935, pendahulu Pabrik Kertas Zhongxing di Yilan memproduksi pulp dari ampas tebu dan rumput _Imperata cylindrica_ (鬼芒), menjadi pabrik besar. Pasca-perang industri kertas dikuasai negara, menerima bantuan AS, menyuplai kertas koran, kemudian berubah di bawah tekanan pulp kayu impor, kertas daur ulang, dan digitalisasi. Kertas batu yang muncul belakangan mencampur bubuk mineral kalsium karbonat dengan resin menjadi material baru di antara kertas dan plastik. Ia tidak perlu dijadikan keajaiban ramah lingkungan yang menggantikan segalanya, namun memungkinkan kita melihat bagaimana industri kertas Taiwan terus menangani batasan bahan baku, air, daur ulang, dan polusi. Hari ini membaca selembar kertas, berarti membaca bagaimana sebuah pulau mengelola batasan sumber dayanya sendiri.

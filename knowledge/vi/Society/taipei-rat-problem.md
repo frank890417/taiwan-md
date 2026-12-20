@@ -1,16 +1,16 @@
 ---
-title: 'Dịch bệnh chuột ở Đài Bắc: Từ sắc lệnh chống dịch chuột năm 1896 của Tổng đốc, đến virus Hantavirus ở quận An Tư năm 2026'
-description: 'Tháng 1 năm 2026, một ông lão 70 tuổi ở quận An Tư tử vong vì virus Hantavirus, là ca tử vong đầu tiên trong 25 năm qua. Nhưng điểm ngoặt của câu chuyện lại là sắc lệnh "gia hộ cấm chế độ nuôi lợn từ rác thải nhà bếp" cùng tháng — khi lợn không còn ăn rác thải, những con chuột bắt đầu ăn Đài Bắc.'
+title: 'Taipei nạn chuột: Từ lệnh dịch chuột năm 1896 của Phủ Toàn quyền, đến virus Hanta tại quận Đại An năm 2026'
+description: 'Ngày 31 tháng 1 năm 2026, Cục Kiểm soát Bệnh tật công bố: một nam giới 70 tuổi tại quận Đại An tử vong do virus Hanta, là ca đầu tiên tại Đài Loan kể từ năm 2001; 2 con chuột hố bắt được quanh nhà nạn nhân dương tính kháng thể. Từ ngày 1 tháng sau, do Taichung bùng phát ca tả heo châu Phi đầu tiên vào tháng 10 năm 2025, rác thải bếp từ hộ gia đình bị cấm nuôi heo hoàn toàn; Đội vệ sinh Taipei mỗi ngày thu gom khoảng 126 tấn rác bếp, toàn bộ chuyển sang ủ phân hoặc thiêu đốt. Bộ Nông nghiệp thì do diều hâu đen bị ngộ độc, từ năm 2015 dần bãi bỏ Tuần diệt chuột đất nông nghiệp toàn quốc kéo dài 40 năm.'
 date: 2026-05-05
 category: 'Society'
 tags:
   [
-    'vấn đề đô thị',
-    'y tế công cộng',
-    'quản lý môi trường',
-    'Đài Bắc',
-    'động vật',
-    'rác thải nhà bếp',
+    'Vấn đề đô thị',
+    'Y tế công cộng',
+    'Quản trị môi trường',
+    'Taipei',
+    'Động vật',
+    'Rác thải bếp',
   ]
 subcategory: '社區與日常'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 11
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台北鼠患.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:314ea9aeacf65f74'
 sourceBodyHash: 'sha256:388eb831d18aa5ba'
-translatedAt: '2026-10-20T09:02:42.327601+00:00'
+translatedAt: '2026-12-18T17:35:31.282368+00:00'
 ---
 
 # Dịch bệnh chuột ở Đài Bắc: Từ sắc lệnh chống dịch chuột năm 1896 của Tổng đốc, đến virus Hantavirus ở quận An Tư năm 2026

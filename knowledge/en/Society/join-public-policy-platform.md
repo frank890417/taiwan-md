@@ -1,6 +1,6 @@
 ---
-title: 'The Public Policy Online Participation Platform: A Digital Democracy Gym Starting from "Submit Ideas"'
-description: 'Launched in 2015, the JOIN platform, modeled after the White House petition site, established a "5,000 signatures" threshold, allowing cancer patients and high school students alike to directly influence government decision-making, becoming Taiwan’s flagship experiment in digital democracy.'
+title: 'Public Policy Participation Platform: A Digital Democracy Gym Starting with "Proposing Ideas"'
+description: 'In 2015, the National Development Council launched the Public Policy Participation Platform (JOIN platform), modeled after the White House''s "We the People" website, to return part of the agenda-setting power to citizens. For a proposal to be officially adopted, it must receive 5,000 endorsements within 60 days; the platform has already accumulated over 200 successful proposals. In 2017, high school student Wang Hsuan-ju''s proposal for the progressive ban on disposable tableware led to the Environmental Protection Administration expanding plastic restrictions in 2018. Since March 1, 2017, the Audit Department of the Control Yuan has also joined in participatory auditing. Proposals such as the 2023 pilot program for a three-day weekend test the scale and responsiveness of policy implementation.'
 date: 2026-06-19
 category: 'Society'
 tags:
@@ -8,7 +8,7 @@ tags:
     'Digital Democracy',
     'Open Government',
     'Audrey Tang',
-    'Submit Ideas',
+    'Proposing Ideas',
     'Civic Participation',
     'Collaborative Meetings',
     'OGP',
@@ -21,10 +21,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Society/公共政策網路參與平臺.md'
-sourceCommitSha: '69b3afd91'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:e50c6305fdf357b3'
 sourceBodyHash: 'sha256:4fcd819359e5e6f4'
-translatedAt: '2026-08-10T01:58:13+08:00'
+translatedAt: '2026-12-18T17:43:13.641769+00:00'
 ---
 
 > **30-Second Overview:**

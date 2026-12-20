@@ -1,16 +1,16 @@
 ---
-title: 'Howhow: el hombre que puso el contenido patrocinado a plena luz, y la honestidad cada vez más cara que sostuvo él solo'
-description: 'En 2015, un YouTuber con menos de cien mil seguidores fue llevado por Samsung a Nueva York. Creyó que lo llamaban para trabajar como camarógrafo y guardó el contacto como «Gran benefactor». Chen Tzu-hao convertiría después, con la frase «¡Entramos directo al tema patrocinado!», la publicidad que los creadores más querían esconder en su propia marca, y sostuvo 1,54 millones de suscriptores escribiendo, dirigiendo, actuando y editando solo. Pero detesta la soledad y siempre quiso tener un equipo; y los videos largos en los que insiste están justo en la pista más aplastada por los videos cortos.'
+title: 'Howhow: el hombre que expone los patrocinios a la luz pública, y la honestidad cada vez más costosa que sostiene en solitario'
+description: 'En 2015, un YouTuber con menos de cien mil seguidores fue llevado a Nueva York por Samsung; creía que iba a trabajar como fotógrafo y guardó el contacto como «gran benefactor». Más tarde, Chen Zihao convirtió con una frase —«¡Entramos directo al tema del patrocinio!»— los anuncios que los creadores más quieren ocultar en su seña de identidad, y él solo, escribiendo, dirigiendo, actuando y editando, logró sostener 1,54 millones de suscriptores; en 2018 el canal superó el millón. Pero odia la soledad y siempre ha querido un equipo; y los videos de entretenimiento de larga duración en los que insiste caen precisamente en la pista más aplastada por los videos cortos.'
 date: 2026-05-13
 category: 'People'
 tags:
   [
     'YouTuber',
-    'creación audiovisual',
+    'creación de video',
     'cultura de internet',
-    'rey del contenido patrocinado',
-    'Teng Fu-ju',
-    'SevenFat',
+    'rey de los patrocinios',
+    'Deng Fu-ru',
+    'Festival de los Fantasmas',
     'Savannah College of Art and Design',
   ]
 subcategory: '數位與媒體'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-18T12:27:53.033499+00:00'
+translatedAt: '2026-12-19T08:40:40.179676+00:00'
 ---
 
 > **Panorama en 30 segundos:** Chen Tzu-hao (Howhow) hizo una de las cosas más contraintuitivas en la historia de YouTube en Taiwán. Mientras otros buscaban todas las formas posibles de ocultar el contenido patrocinado, él escribió en letras enormes «¡Entramos directo al tema patrocinado!» y convirtió lo más incómodo para un creador en su propia marca. Solo, escribiendo guiones, dirigiendo, actuando y editando, sostuvo el canal HowFun, con 1,54 millones de suscriptores y 760 millones de visualizaciones. Pero aquí hay tres capas de contradicción que quizá no esperabas: su elogiado «contenido patrocinado honesto» es precisamente el mecanismo engañoso que la academia describe como «publicidad que no parece publicidad»; su «equipo de una sola persona» es una etiqueta que otros le pusieron, mientras él detesta la soledad y siempre quiso tener equipo; y los videos largos de alto costo en los que insiste caen justo en la pista más castigada por los videos cortos. Este texto trata sobre cómo un creador conserva su propio ritmo, y sobre cómo esa insistencia se está volviendo más cara.

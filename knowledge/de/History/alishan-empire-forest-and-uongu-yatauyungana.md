@@ -1,18 +1,18 @@
 ---
-title: 'Ali Mountain: Das Reichwaldkontor und der Hochschulstudent'
-description: 'Am 17. April 1954 wurde der tsou-sprachige Intellektuelle Gao Yinshun, der als „Nietzsche von Ali Mountain“ bekannt war, am Xinkeng-Hinrichtungsplatz in Neiding erschossen. Ali Mountain, das als Touristenattraktion beworben wird, ist in Wahrheit ein Berg, dessen Erinnerung von zwei Reichen nacheinander geprägt wurde.'
+title: 'Alishan: Die Holzfällerwälder des Imperiums und der Berg von Gao Yi-sheng'
+description: '1919 kehrte der japanische Forstwissenschaftler Kawai Tetsutaro nach Alishan zurück, sah die jahrtausendealten Hinoki-Zypressen vollständig abgeholzt und schrieb ein Reuegedicht, in dem er das Gebiet „Minyue“ nannte. Während der japanischen Kolonialzeit wurden in den drei staatlichen Forstbetrieben Alishan, Taipingshan und Baxianshan zwischen 1912 und 1945 insgesamt 18.432 Hektar abgeholzt; nach dem Krieg lag die Abholzungsfläche zwischen 1946 und 1990 bei über 340.000 Hektar, was das 6,7-fache des Zeitraums der japanischen Herrschaft entspricht. Am 17. April 1954 wurde Gao Yi-sheng, ein Anführer der Tsou und der erste Bürgermeister der Gemeinde Alishan, am Hinrichtungsort Ankeng erschossen. Am 17. April 2021 wurde in Alishan das Denkmal für die Opfer des Weißen Terrors unter den indigenen Völkern eingeweiht.'
 date: 2026-04-05
 category: 'History'
 tags:
   [
-    'Ali Mountain',
-    'Gao Yinshun',
+    'Alishan',
+    'Gao Yi-sheng',
     'Tsou',
-    'indigener Völker',
-    'weiße Ängste',
-    'japanische Kolonialherrschaft',
-    'Forstbahn',
-    'Hayato Kawai',
+    'Indigene Völker',
+    'Weißer Terror',
+    'Japanische Kolonialzeit',
+    'Waldbahn',
+    'Kawai Tetsutaro',
   ]
 subcategory: '戰後與威權'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: false
 lastVerified: 2026-04-05
 lastHumanReview: true
 translatedFrom: 'History/阿里山：帝國的林場與高一生的山.md'
-sourceCommitSha: '4b6d28c54'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:e62d0eea59514d87'
 sourceBodyHash: 'sha256:a7df3087b3ccbab6'
-translatedAt: '2026-09-15T19:45:39+08:00'
+translatedAt: '2026-12-18T13:54:04.361681+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Die meisten Menschen wissen, dass Ali Mountain ein Ort zum Sonnenaufgang ist. Wenige wissen, dass am 17. April 1954 um 14:30 Uhr Gao Yinshun, ein tsouischer Intellektueller, der als „Nietzsche von Ali Mountain“ bekannt war und der erste Bürgermeister von Ali Mountain, am Xinkeng-Hinrichtungsplatz in Neiding erschossen wurde; und dass derselbe Berg 35 Jahre zuvor, als der japanische Forstwissenschaftler Hayato Kawai zurückkehrte, tausendjährige Zedern sah, die vollständig abgeholzt waren, und einen Reuegedicht schrieb: „Die Axt ging tief in die grünen Täler ein, alle tausendjährigen Bäume wurden gefällt.“ Die Seele von Ali Mountain liegt nicht im heiligen Baum, im Sonnenaufgang oder in den Kirschblüten, sondern in diesen zwei Reichen, die seine Erinnerung nacheinander neu geschrieben haben.

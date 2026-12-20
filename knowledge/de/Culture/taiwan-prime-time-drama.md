@@ -1,15 +1,15 @@
 ---
-title: 'Primetime-Soapoperas: Ein Feuerwerk aus Kult und Nostalgie in den Wohnzimmern Taiwans'
-description: 'Von den Melodramen der 1990er Jahre bis zu den Meme-Phänomenen der 2000er – die Primetime-Soapoperas sind nicht nur Hintergrundrauschen, sondern ein industrielles Wunderwerk der Echtzeit-Produktion.'
+title: 'Prime-Time-Soap: Ein Streichholz, das Kult und Nostalgie in den Wohnzimmern Taiwans entfachte'
+description: 'Im Jahr 2003 entzündete Qin Yangs Satz „Ich schenke dir einen Eimer Benzin und ein Streichholz“ in der Serie „Taiwan Thunderbolt“ ganz Taiwan und machte die simultan produzierten und ausgestrahlten Prime-Time-Serien zu einem Phänomen. Die Produktionskosten pro Folge lagen bei etwa 1,3 bis 1,5 Millionen NT$, was weit unter den Kosten koreanischer Dramen liegt, aber dennoch Einschaltquoten von über 15 % erreichte. Das Team arbeitete mit vier bis fünf Kameras und produzierte täglich zwei bis drei Stunden fertiges Material; wenn die Quoten nicht den Erwartungen entsprachen, konnte die Handlung innerhalb von 48 Stunden geändert werden. Szenen wie Lei Hongs „Explosive Orange Punch“ oder der fliegende Michael entwickelten sich im Zeitalter der sozialen Medien zu generationenübergreifenden Memes. In den letzten Jahren liegen die Einschaltquoten meist zwischen 2 % und 4 %.'
 date: 2026-07-25
 category: 'Culture'
 tags:
   [
     'Film & Fernsehen',
     'Popkultur',
-    'Taiwanesisch',
+    'Taiwanese (Hokkien)',
     'Memes',
-    'Gesellschaftsbeobachtung',
+    'Gesellschaftliche Beobachtung',
   ]
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
@@ -19,10 +19,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Culture/八點檔.md'
-sourceCommitSha: 'e2e11f405'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:22e3e267ff9a4757'
 sourceBodyHash: 'sha256:9b9e8a536b91f801'
-translatedAt: '2026-11-19T21:54:22+08:00'
+translatedAt: '2026-12-18T20:46:02.453646+00:00'
 ---
 
 > **30-Sekunden-Überblick**: Die Primetime-Soapoperas (Badian) sind die beständigsten Begleiter der Fernsehgeschichte Taiwans. Ihr Kern ist eine extreme Industrialisierung nach dem Prinzip „Drehen und Ausstrahlen zugleich“, wodurch fiktive Handlungen synchron mit dem realen Zeitgeschehen atmen können. Diese als „Produktionsfabriken“ mit geringem Budget geführte Industrie – deren Budgets nur ein Achtel von denen koreanischer Dramen betragen – hat sich im Zeitalter der sozialen Medien durch enorme erzählerische Flexibilität und scharfzüngige Inhalte zu einer einzigartigen „Cult-Meme“-Kultur entwickelt. Von der „Orangen-Box-Faust“ bis hin zum „fliegenden Michael“ sind diese Serien nicht nur Hintergrundrauschen für die ältere Generation, sondern dienen der jüngeren Generation als wichtiges Reservoir zum Dekonstruieren und Neuinterpretieren der taiwanesischen kulturellen Identität.

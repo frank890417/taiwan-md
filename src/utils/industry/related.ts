@@ -7,12 +7,16 @@
  *  - 非中文語言：有譯文才連，沒有譯文回 null。把英文讀者送到中文頁跟送到 404 一樣是壞體驗
  *    （§神經迴路「多語言 nav 的隱性路由 scope」instance 2）。這點跟 /budget 不同，
  *    /budget 會退回中文頁。
- *  - 快取放 module scope（.astro frontmatter 是 per-render scope）。
+ *  - 「檔案在不在」的快取放 module scope（.astro frontmatter 是 per-render scope）。
+ *  - 卡片本身不快取：快取命中的那一頁不會經過 getArticlesIndex／getLangSwitchPath，
+ *    頁面輸入帳就少記它們（/industry/ 與 /industry/timeline/ 誰先產誰才有帳，
+ *    2026-12-19 增量建置對帳時發現）。查表很便宜，每頁各查一次。
  */
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { getArticlesIndex } from '../articles-index';
 import { getLangSwitchPath } from '../getLangSwitchPath';
+import { recordDep } from '../build-deps';
 
 export interface RelCard {
   href: string;
@@ -25,7 +29,6 @@ export interface RelCard {
 }
 
 const _exists = new Map<string, boolean>();
-const _cards = new Map<string, RelCard | null>();
 
 function fileExists(catDir: string, zhSlug: string): boolean {
   const k = `${catDir}/${zhSlug}`;
@@ -43,8 +46,8 @@ export async function related(
   catDir: string,
   zhSlug: string,
 ): Promise<RelCard | null> {
-  const key = `${lang}|${catDir}|${zhSlug}`;
-  if (_cards.has(key)) return _cards.get(key)!;
+  // 頁面輸入帳：_exists 快取命中時不會真的碰檔案系統，這裡每次都記
+  recordDep(`knowledge/${catDir}/${zhSlug}.md`);
   let out: RelCard | null = null;
   if (fileExists(catDir, zhSlug)) {
     const cat = catDir.toLowerCase();
@@ -71,7 +74,6 @@ export async function related(
       }
     }
   }
-  _cards.set(key, out);
   return out;
 }
 

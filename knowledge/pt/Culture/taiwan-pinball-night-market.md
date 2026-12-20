@@ -1,9 +1,9 @@
 ---
-title: 'Mesa de pinball: da banca de salsicha à memória mecânica'
-description: 'A partir das mesas de madeira "zhūzǎi tái" junto às bancas de salsicha dos anos 1960, traça-se como os mercados noturnos de Taiwan puseram comida, probabilidade e tato numa mesma prancha inclinada, contrastando com o percurso do pinball ocidental — de suspeita de jogo de azar, inovação mecânica à preservação museológica.'
+title: 'Pinball: Dos carrinhos de salsicha à memória mecânica'
+description: "Nos mercados noturnos de Taiwan na década de 1960, uma ficha de pinball podia trocar por uma salsicha ou apenas por um 'quase'; o Museu de História de Taiwan classifica as máquinas de pinball de alavanca como conjuntos de jogos posteriores a 1965. Na Europa e nos EUA, a cidade de Nova York proibiu o pinball em 1942, levantando a proibição apenas em 1976 após uma batalha jurídica que provou ser um jogo de habilidade; em 1947, o Humpty Dumpty da Gottlieb introduziu os deflectores, transformando-o de uma máquina de azar em um jogo de habilidade. Entre 2019 e 2020, o Museu Nacional de Ciência e Tecnologia realizou a exposição especial 'SAY Night Market', discutindo probabilidades ao colocar o pinball ao lado da loteria e do lançamento de blocos de adivinhação (jiaobei)."
 date: 2026-08-21
 category: 'Culture'
-tags: ['mesa de pinball', 'mercado noturno', 'brinquedo', 'jogo']
+tags: ['pinball', 'mercado noturno', 'brinquedo', 'jogo']
 subcategory: '區域特色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留彈珠臺兼具技巧、機率與獎品交換的矛盾，不把它粉飾成單純無害的懷舊遊戲。'
 curation: 'incubating'
 translatedFrom: 'Culture/彈珠檯.md'
-sourceCommitSha: '9830f442a'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:4aad559049b3c7a7'
 sourceBodyHash: 'sha256:293b5ab02d696e13'
-translatedAt: '2026-09-11T05:40:15+08:00'
+translatedAt: '2026-12-18T15:34:40.355506+00:00'
 ---
 
 > **Visão geral em 30 segundos**: a mesa de pinball dos mercados noturnos de Taiwan, nascida nos anos 1960 como jogo de madeira ao lado das bancas de salsicha, fazia as bolas cair em buracos que davam comida ou prêmios. Compartilha plano inclinado e ricochete com o pinball ocidental, mas trilhou caminho próprio. Entendê-la revela ao mesmo tempo a economia de bancas de Taiwan, a intuição probabilística e um tipo de memória mecânica que só se mantém pelo tato.

@@ -1,20 +1,20 @@
 ---
-title: 'Taiwan Rainbow Road: Von Straßenprotest bis „Wai-Meng Planet“ – Liebe und Gleichberechtigung'
-description: 'Das Urteil des Obersten Gerichtshofs von Taiwan im Jahr 2017 leitete den Weg zur Legalisierung gleichgeschlechtlicher Ehen in Taiwan ein. Wie hat die LGBTQ+-Community in Taiwan mit Liebe und Widerstand einen neuen Abschnitt der Gleichberechtigung in Asien geschrieben?'
+title: 'Taiwans Regenbogenweg: Von Straßenschlachten bis hin zu Liebe und Gleichberechtigung im „Wei-Meng-Universum“'
+description: '1986 petitionierte Chi Chia-wei beim Legislativ-Yuan für die Legalisierung der gleichgeschlechtlichen Ehe; der Fall Yeh Yung-chih im Jahr 2000 führte zur Verabschiedung des Gesetzes zur geschlechtergerechten Bildung im Jahr 2004; 2017 erklärte die Interpretation Nr. 748 des Justiz-Yuans das Fehlen des Schutzes der gleichgeschlechtlichen Ehe im Zivilgesetzbuch für verfassungswidrig, woraufhin das Legislativ-Yuan 2019 ein Sondergesetz verabschiedete, womit Taiwan zum ersten Land in Asien wurde, das die gleichgeschlechtliche Ehe legalisierte. Bis Ende 2024 haben sich landesweit insgesamt 32.126 Personen in gleichgeschlechtlichen Partnerschaften registriert, davon etwa 22.330 Frauen; im Jahr 2025 verabschiedete der Exekutiv-Yuan einen Änderungsentwurf zum Gesetz über die assistierte Reproduktion und leitete ihn zur Prüfung an das Legislativ-Yuan weiter.'
 date: 2026-04-30
 category: 'Society'
 tags:
   [
     'LGBTQ+',
-    'gleichgeschlechtliche Ehe',
+    'Gleichgeschlechtliche Ehe',
     'Taiwan',
-    'Qi Jiawei',
-    'Ye Yongzhi',
-    'Wai-Meng Meng',
+    'Chi Chia-wei',
+    'Yeh Yung-chih',
+    'Wei-Meng',
     'Gleichberechtigung',
-    'Reproduktionsrecht',
-    'internationale Ehen',
-    'gemeinsames Adoptionsrecht',
+    'Gesetz über die assistierte Reproduktion',
+    'Grenzüberschreitende gleichgeschlechtliche Ehe',
+    'Gemeinsame Adoption',
   ]
 subcategory: '人權與平等'
 author: 'Taiwan.md Contributors'
@@ -25,10 +25,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/LGBTQ.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:2dceb8d4eac7775f'
 sourceBodyHash: 'sha256:693cd449aa89ed1d'
-translatedAt: '2026-09-11T12:47:23+08:00'
+translatedAt: '2026-12-18T15:06:29.268526+00:00'
 ---
 
 > **30-Sekunden-Überblick:** Im Jahr 2017 erklärte der Oberste Gerichtshof von Taiwan die Zivilgesetzgebung für verfassungswidrig, da sie gleichgeschlechtliche Ehen nicht schützte, und schrieb damit eine entscheidende Seite in der Geschichte der Legalisierung gleichgeschlechtlicher Ehen in Asien. Dieser Regenbogenweg durchlief den jahrzehntelangen einsamen Kampf von Qi Jiawei, die Aufklärung über Geschlechtergerechtigkeit durch den Ye Yongzhi-Fall sowie den bedauerlichen Tod von Professor Bi An-sheng und mündete schließlich 2019 in einem Sondergesetz. Bis Ende 2024 hatten landesweit über 30.000 gleichgeschlechtliche Paare eine Eheschließung registriert. Heute vertiefen sich das Verständnis und die Akzeptanz der LGBTQ+-Community in Taiwan, da Paare wie „Wai-Meng Meng“ ihre alltägliche Liebe in den sozialen Medien zeigen; jedoch müssen Themen wie Reproduktionsrecht, internationale Elternrechte und Antidiskriminierungsgesetze noch weiter ausgebaut werden.

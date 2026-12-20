@@ -1,16 +1,10 @@
 ---
-title: 'Tart Telur Portugis: Dari Biara Lisbon ke Kenangan Kolektif Taiwan yang "Bersama-sama"'
-description: '"Kegilaan Tart Telur" pada tahun 1998 yang bergejolak bukan hanya mendefinisikan perilaku konsumen yang "bersama-sama" dalam masyarakat Taiwan, tetapi juga memaksa KFC di Taiwan bertransformasi menjadi "toko tart telur yang terganggu oleh ayam goreng".'
+title: 'Egg Tart: Dari Biara di Makau ke Kenangan Kolektif Taiwan yang Berduyun-Duyun'
+description: 'Pada 1989, orang Inggris bernama Andrew mendirikan Andrew''s Bakery di Coloane, Makau, memperbaiki resep bergaya Portugal, yang menjadi sumber gelombang egg tart bergaya Portugal di Taiwan pada 1998. Pada 1998, Jalan Dalan di Taipei menarik kerumunan orang yang berantre dua jam di bawah terik matahari; toko egg tart bermunculan di seluruh Taiwan seperti jamur di musim hujan, namun dalam kurang dari setahun ratusan di antaranya bangkrut berturut-turut, meninggalkan istilah "efek egg tart". Sebelum 1998, menu KFC Taiwan tidak memiliki egg tart; kemudian secara tidak sengaja merek tersebut mengambil alih dan mempertahankan pasar. Pada 2024, Taiwan kembali mengalami gelombang egg tart berlapis "bunga kecil" berpolanya sinar.'
 date: 2026-06-01
 category: 'Food'
 tags:
-  [
-    'tart telur',
-    'efek tart telur',
-    'KFC',
-    'makanan Taiwan',
-    'psikologi konsumen',
-  ]
+  ['egg tart', 'efek egg tart', 'KFC', 'kuliner Taiwan', 'psikologi konsumen']
 subcategory: '烘焙與甜點'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -24,10 +18,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Egg_tart.jpg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/蛋撻.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:e6a3985c0d14509b'
 sourceBodyHash: 'sha256:2199caf3c188c46a'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-18T13:02:09.802013+00:00'
 ---
 
 > **Tinjauan 30 detik:**

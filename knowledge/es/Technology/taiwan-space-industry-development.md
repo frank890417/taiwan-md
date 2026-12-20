@@ -1,16 +1,16 @@
 ---
 title: 'Desarrollo de la industria espacial en Taiwán: una potencia en fabricación de satélites, pero sin cohetes propios'
-description: 'Taiwán ensambla componentes electrónicos por valor de miles de millones de NT$ cada año, pero no es hasta 2025 cuando lanza su primer satélite de resolución submetrica: una historia de autonomía tecnológica, realidad internacional y sueños espaciales comerciales.'
+description: 'En 1991, el gobierno estableció la Oficina del Programa Espacial Nacional bajo la Academia de Ciencias de Investigación Nacional; tras el lanzamiento del FORMOSAT-1 en 1999, para 2017 la tasa de componentes clave fabricados localmente en el FORMOSAT-5 superó el 50%. El 21 de noviembre de 2025, el primer satélite FS-8A de la serie FORMOSAT-8 se lanzó a bordo del Falcon 9 de SpaceX, alcanzando una resolución de nivel submétrico y una tasa de componentes clave fabricados localmente del 84%. La tercera fase del programa espacial aprobada en 2019 era originalmente de NT$25.1 mil millones, pero en octubre de 2025 el Consejo Ejecutivo amplió el presupuesto a NT$71 mil millones y extendió el plazo hasta 2031; la constelación completa de FORMOSAT-8 consta de 8 satélites y se espera que su despliegue finalice en 2031.'
 date: 2026-03-29
 category: 'Technology'
 tags:
   [
-    'Industria espacial',
-    'Satélites',
+    'industria espacial',
+    'satélite',
     'TASA',
     'FORMOSAT',
-    'Tecnología espacial',
-    'Espacio comercial',
+    'tecnología espacial',
+    'espacio comercial',
   ]
 subcategory: '太空與前沿'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/台灣太空產業發展.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:e66143fe99e401f4'
 sourceBodyHash: 'sha256:f2a71a6d6f47c4eb'
-translatedAt: '2026-11-18T00:49:38+08:00'
+translatedAt: '2026-12-18T15:43:04.354333+00:00'
 ---
 
 # Desarrollo de la industria espacial en Taiwán: una potencia en fabricación de satélites, pero sin cohetes propios

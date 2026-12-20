@@ -1,11 +1,11 @@
 ---
-title: 'Tastaturzivilisationskonflikt: Hundert Jahre Entwicklung ostasiatischer Eingabemethoden'
-description: 'Da alle Tastaturen weltweit gleich aussehen: Wie pressen verschiedene Zivilisationen ihre Schriften in 26 lateinische Buchstaben? Von Taiwans Zhuyin bis Koreas Dubeolsik – Eingabemethoden sind ein stiller Kulturverteidigungskampf.'
+title: 'Kulturkonflikt auf der Tastatur: Die hundertjährige Evolution ostasiatischer Eingabemethoden'
+description: 'Während die weltweiten Tastaturen das in den 1870er Jahren für englische Schreibmaschinen entwickelte QWERTY-Layout verwenden, gibt es über 50.000 chinesische Schriftzeichen. Taiwan nutzt Zhuyin: Die 1913 auf der Konferenz zur Vereinheitlichung der Aussprache festgelegten und 1918 offiziell veröffentlichten Zhuyin-Buchstaben sind völlig unabhängig vom lateinischen Alphabet. 1976 erfand Chu Pong-fu die Cangjie-Eingabemethode basierend auf der Zerlegung von Schriftzeichen und gab das Patent 1982 öffentlich auf. China führte 1958 das Hanyu Pinyin-System ein, setzte ab 1956 vereinfachte Schriftzeichen durch und entwickelte 1983 zusätzlich Wang Yongmins Wubi-Methode. Südkorea verwendet die 1443 von König Sejong dem Großen geschaffene Hangul-Schrift, wobei die 24 Buchstaben in einem Zweitakt-System auf die linke und rechte Hand verteilt werden.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Eingabemethoden',
+    'Eingabemethode',
     'Technologie',
     'Kultur',
     'Zhuyin',
@@ -13,7 +13,7 @@ tags:
     'Tastatur',
     'Digitalisierung',
     'Ostasien',
-    'Schrift',
+    'Schriftzeichen',
   ]
 subcategory: '文字與工具'
 author: 'Taiwan.md'
@@ -24,10 +24,10 @@ readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/東亞文字輸入法.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:90551a3865db4ef0'
 sourceBodyHash: 'sha256:2cf976c21e3add32'
-translatedAt: '2026-11-17T17:53:31.113514+00:00'
+translatedAt: '2026-12-18T15:42:06.875371+00:00'
 ---
 
 # Tastaturzivilisationskonflikt: Hundert Jahre Entwicklung ostasiatischer Eingabemethoden

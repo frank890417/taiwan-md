@@ -1,22 +1,22 @@
 ---
-title: 'IG: 사진작가의 필터에서 대만인의 「쓰레드(脆)」 불안까지'
-description: '2010년 멕시코 해변에서 탄생한 하나의 필터가 15년 후 대만 1,130만 명의 일상적 의식이 되었다. IG는 대만에서 시각적 피난처에서 알고리즘 전장으로 변모했으며, Threads(脆)의 부상으로 정교한 미학과 진실 사이의 긴장이 처음으로 표면으로 드러났다.'
-category: Technology
-subcategory: '社群與數位文化'
-tags: ['Instagram', 'Threads', '소셜 미디어', '디지털 문화', '대만 현황']
-author: 'Taiwan.md Contributors'
+title: "IG: 사진작가의 필터에서 대만인의 'Threads' 불안까지"
+description: "2010년 케빈 시스트롬(Kevin Systrom)이 여자친구와 멕시코 해변을 산책한 후 첫 번째 필터인 X-Pro II를 개발한 Instagram은 이후 1:1 정사각형 구도와 레트로 필터를 통해 대만 감성 커뮤니티에 뿌리를 내렸으며, 2025년 기준 대만 내 사용자 수는 약 1,130만 명에 달합니다. DataReportal 통계에 따르면 2025년 대만의 광고 도달률은 총인구의 48.8%에 이르며, 18세 이상 성인의 56.2%가 활발한 사용자입니다. 반면 TWNIC 조사에서는 자가 보고 사용률이 21.07%로 나타나 전년 대비 하락했습니다. Meta는 핵심 지표를 체류 시간으로 전환하며 Reels에 집중하고 있으며, Threads는 4.57%의 성장률을 보이며 대만 내 3대 소셜 미디어로 급부상하여 'IG는 미학을, Threads는 소통(수다)을 담당하는' 이중 생태계를 형성하고 있습니다."
 date: 2026-05-01
-readingTime: 8
+category: 'Technology'
+tags: ['Instagram', 'Threads', '소셜 미디어', '디지털 문화', '대만 현황']
+subcategory: '社群與數位文化'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-02
 lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
-translatedFrom: Technology/IG.md
-sourceCommitSha: 'be13f045'
+translatedFrom: 'Technology/IG.md'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a7ab7951cc810aea'
 sourceBodyHash: 'sha256:584e7ee9d0c2d903'
-translatedAt: 2026-05-02T13:31:21+08:00
-featured: false
+translatedAt: '2026-12-18T15:15:14.517936+00:00'
 ---
 
 > **30초 개요:**

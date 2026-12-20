@@ -1,15 +1,15 @@
 ---
-title: 'Teatro Nacional de Taichung: a "Caverna Sonora" e a revolução da arquitetura sem pilares de Toyo Ito'
-description: 'Projetado pelo arquiteto japonês Toyo Ito, ganhador do Prêmio Pritzker, e considerado "o edifício mais difícil de construir do mundo", o Teatro Nacional de Taichung mostra como as cortinas onduladas sem pilares e a estética de caverna redefinem a história e a imaginação da arquitetura moderna em Taiwan.'
+title: 'National Taichung Theater: O "Cavernoso Bel Canto" de Toyo Ito e a Revolução Arquitetônica de Paredes Curvas sem Colunas ou Vigas'
+description: 'Em 2005, a equipe do vencedor do Prêmio Pritzker japonês Toyo Ito venceu o concurso internacional, propondo um "Cavernoso Bel Canto" composto por 58 paredes curvas bidirecionais, sem qualquer coluna ou viga tradicional. A construção começou em 2009, foi concluída em novembro de 2014 e abriu totalmente em 2016; o Grande Teatro possui 2.007 assentos e o Teatro Médio possui 794 assentos. Com a interconexão de 58 paredes curvas bidirecionais, é considerada uma das construções mais difíceis do mundo; em 2026, residentes de Taichung podem obter o cartão de cidadão NTT por NT$200 para 20% de desconto, enquanto o público geral pode adquirir o cartão do teatro por NT$350 para 10% de desconto.'
 date: 2026-08-17
 category: 'Art'
 tags:
   [
-    'Teatro Nacional de Taichung',
+    'National Taichung Theater',
     'Toyo Ito',
-    'arquitetura',
-    'marco de Taiwan',
-    'arte',
+    'Arquitetura',
+    'Marco de Taiwan',
+    'Arte',
   ]
 subcategory: '建築'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T15:54:48+08:00'
+translatedAt: '2026-12-18T16:48:46.198760+00:00'
 ---
 
 > **30 segundos de resumo:** O Teatro Nacional de Taichung está localizado na zona de reurbanização do sétimo distrito de Taichung, foi projetado pelo arquiteto japonês Toyo Ito, ganhador do Prêmio Pritzker, inaugurado em 2014 e totalmente aberto em 2016. É o primeiro edifício do mundo a usar cortinas onduladas como estrutura principal, completamente sem pilares. A mídia internacional o elogiou como "um milagre na história da arquitetura mundial" e "o edifício mais difícil de construir do mundo". O núcleo deste projeto não é apenas a aparência vanguardista, mas também o conceito de "caverna sonora" e os orifícios respiratórios, que desafiam os dogmas do modernismo em caixas retangulares, redefinindo a forma como as pessoas, a natureza e o espaço artístico público interagem.

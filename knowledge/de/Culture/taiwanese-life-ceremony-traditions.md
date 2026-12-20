@@ -1,16 +1,16 @@
 ---
-title: 'Taiwanische Lebensbräuche: Hochzeiten, Beerdigungen und die Kultur der Geselligkeit'
-description: 'Von den Verlobungsritualen bis zur Tischkultur: Eine Erkundung, wie die Lebensbräuche Taiwans zwischen Tradition und Moderne ein Gleichgewicht finden.'
+title: 'Hochzeits-, Trauer- und Festtagsbräuche sowie Lebensrituale in Taiwan'
+description: "Das soziale Gefüge Taiwans spiegelt sich in den roten und weißen Umschlägen wider, wobei Rituale verschiedene Lebensphasen markieren: das 'Zhuazhou'-Ritual zum ersten Geburtstag, die Feierlichkeiten zum 16. Lebensjahr am siebten Tag des siebten Mondmonats in Tainan, die zwölf Riten der Verlobung, Bankette (Ban-tō) sowie Bestattungsrituale. Die Bräuche basieren primprimär auf der Hokkien-Kultur und integrieren zudem Hakka-, indigene und Traditionen der Mainlander. Während die Feuerbestattung mittlerweile über 90 % ausmacht, haben sich Patientenverfügungen seit den 1990er Jahren etabliert, während die großen Bankette mit dem Wirtschaftsaufschwung in den 1970er Jahren populär wurden. Hinter den Beträgen der roten Umschläge verbirgt sich eine soziale Kalkulation, die jeder versteht. Diese Rituale sind ein Schlüssel zum Verständnis der zwischenmenschlichen Dynamik in Taiwan: Die Formen mögen sich vereinfachen, doch die soziale Verpflichtung und Moral bleiben zeitlos."
 date: 2026-03-18
 category: 'Culture'
 tags:
   [
     'Hochzeit',
     'Beerdigung',
-    'Lebensbräuche',
-    'Tischkultur',
-    'Tradition',
-    'Modernisierung',
+    'Lebensrituale',
+    'Ban-tō-Kultur',
+    'Traditionelle Bräuche',
+    'Moderner Wandel',
   ]
 subcategory: '節慶與禮俗'
 author: 'Taiwan.md'
@@ -20,10 +20,10 @@ featured: true
 lastVerified: 2026-03-19
 lastHumanReview: true
 translatedFrom: 'Culture/台灣婚喪喜慶與人生禮俗.md'
-sourceCommitSha: 'f712b7242'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:23a33f282c63dd9f'
 sourceBodyHash: 'sha256:b2520a23c500cf3f'
-translatedAt: '2026-09-23T19:25:45+08:00'
+translatedAt: '2026-12-18T18:45:58.332263+00:00'
 ---
 
 # Taiwanische Hochzeiten, Beerdigungen und Lebensbräuche

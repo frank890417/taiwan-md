@@ -1,34 +1,36 @@
 ---
-title: 'Taipei 101: Dari "Anjing Penjaga" Menjadi "Ular Emas", Taruhan Politik-Ekonomi dan Feng Shui Sebuah Landmark'
-description: 'Taipei 101 bukan sekadar sebuah gedung, ia adalah pertarungan politik-ekonomi antara Chen Shui-bian dan Peng Huai-nan, eksperimen feng shui Li Tsu-yuan, serta "Big Boss" di bawah kaki Alex Honnold. Dari 59 lantai hingga 101 lantai, evolusinya mengungkap kekuatan dan misteri di balik "Mangkuk Kaya" ini.'
+title: "Taipei 101: Dari 'Anjing Penjaga' hingga 'Ular Emas', Pertaruhan Politik, Ekonomi, dan Feng Shui Sebuah Ikon"
+description: 'Dalam gempa kuat pada 31 Maret 2002, derek konstruksi di lantai 56 patah dan merenggut nyawa lima pekerja. Taipei 101 adalah proyek BOT skala besar pertama di Taiwan dengan ketinggian 508 meter, yang memegang rekor sebagai bangunan tertinggi di dunia selama enam tahun setelah selesai dibangun pada 2004; Tuned Mass Damper seberat 660 ton tergantung di lantai 87 hingga 92 dengan diameter 5,5 meter, yang dapat mengurangi guncangan sebesar 30 hingga 40%. Pada tahun 2014, rencana Ting Hsin untuk menjual saham kepada grup IOI Malaysia gagal karena ditentang oleh pemerintah. Total biaya konstruksi sekitar NT$58 miliar dengan hak operasional selama 70 tahun; pada tahun 2025, gedung ini meraih sertifikasi ganda Platinum LEED v5 dan WELL v2. Pada Januari 2026, Alex Honnold menaklukkan puncaknya tanpa tali dalam waktu 92 menit.'
 date: 2026-05-04
-author: 'Taiwan.md Contributors'
 category: 'Geography'
-subcategory: '地標'
 tags:
-  - Taipei 101
-  - Li Tsu-yuan
-  - Chen Shui-bian
-  - Arsitektur Feng Shui
-  - BOT
-  - Sengketa Kepemilikan Saham
-  - Alex Honnold
-  - Redaman
-  - Bangunan Hijau
-  - Rekor Dunia
-  - Kembang Api Tahun Baru
-  - Biaya Sosial
-readingTime: 25
+  [
+    'Taipei 101',
+    'C.Y. Lee',
+    'Chen Shui-bian',
+    'Arsitektur Feng Shui',
+    'BOT',
+    'Sengketa Saham',
+    'Alex Honnold',
+    'Damper',
+    'Bangunan Hijau',
+    'Rekor Dunia',
+    'Kembang Api Tahun Baru',
+    'Biaya Sosial',
+  ]
+subcategory: '地標'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-04
 lastHumanReview: false
-featured: false
+readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台北101.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: '2026-07-25T06:34:15+08:00'
+translatedAt: '2026-12-18T15:46:47.575141+00:00'
 ---
 
 # Taipei 101: Dari "Anjing Penjaga" Menjadi "Ular Emas", Taruhan Politik-Ekonomi dan Feng Shui Sebuah Landmark

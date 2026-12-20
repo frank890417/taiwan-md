@@ -1,9 +1,9 @@
 ---
 title: 'Lanskap Pertanian dan Distribusi Industri Taiwan'
-description: 'Perubahan lanskap pertanian dari utara ke selatan, menunjukkan perjalanan transformasi Taiwan dari "Lumbung Padi Taiwan" menjadi "Pertanian Presisi"'
+description: 'Pulau pertanian yang bergunung-gunung, dengan luas 36.000 kilometer persegi yang tersebar antara perkebunan teh di utara, lumbung padi di tengah, kebun buah tropis di selatan, serta pertanian organik di Hualien dan Taitung. Changhua, Yunlin, dan Chiayi memasok sekitar tiga puluh persen kebutuhan beras seluruh Taiwan; setelah selesainya sistem irigasi Jiā-Nán Dàzhèn pada tahun 1930, sistem ini mengairi sekitar 150.000 hektar melalui rotasi tanaman tiga tahunan. Luas budidaya jambu duku (luanwu) di Pingtung mencakup lebih dari tujuh puluh persen seluruh Taiwan, sementara produksi buah cherimoya di Taitung menyumbang sekitar sembilan puluh persen nasional. Menghadapi penuaan pengelola, hilangnya lahan pertanian, dan cuaca ekstrem, Taiwan sedang bertransformasi dari sekadar mengejar kuantitas hasil panen menuju fokus pada merek, teknologi, dan kualitas, guna mencari keseimbangan baru bagi ketahanan pangan di atas lahan yang terbatas.'
 date: 2026-03-18
 category: 'Geography'
-tags: ['pertanian', 'lanskap', 'industri', 'ketahanan pangan', 'geografi']
+tags: ['Pertanian', 'Lanskap', 'Industri', 'Ketahanan Pangan', 'Geografi']
 subcategory: '城市與人文地理'
 author: 'Taiwan.md'
 difficulty: 'intermediate'
@@ -14,10 +14,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台灣農業地景與產業分布.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '4a44b19885'
 sourceContentHash: 'sha256:88ba75169cfa45ae'
 sourceBodyHash: 'sha256:9f28d4872bf9c477'
-translatedAt: '2026-09-21T00:58:31+08:00'
+translatedAt: '2026-12-18T19:32:02.455731+00:00'
 ---
 
 # Lanskap Pertanian dan Distribusi Industri Taiwan

@@ -1,15 +1,15 @@
 ---
-title: 'Balagau: Căn hộ ba tầng cho cá tại đất ngập nước Mataian và hợp đồng sinh thái'
-description: 'Tại đất ngập nước Mataian ở Hualien, người Amis sử dụng "phế liệu" trong tự nhiên để xây dựng chỗ trú ba tầng cho cá và tôm. Phương pháp đánh cá truyền thống tên là "Balagau" này không dựa vào việc truy đuổi săn bắn, mà thông qua "cho đi" để đổi lấy sự ban tặng của thiên nhiên, thể hiện trí tuệ sinh thái được truyền thừa hàng nghìn năm.'
+title: 'Palakaw: Chung cư cá ba tầng và khế ước sinh thái tại vùng đất ngập nước Mataan'
+description: 'Palakaw là phương pháp đánh bắt cá tại vùng đất ngập nước được người Amis tại bộ lạc Mataan, xã Quang Phục, Hualien truyền thừa; ý nghĩa gốc trong ngôn ngữ dân tộc là biến những phế phẩm trong đời sống thành nhà cho tôm cá. Người dân tộc xây dựng nơi trú ẩn ba tầng bằng các ống tre lớn, cành cây Cửu Khâm và thực vật thủy sinh, tạo điều kiện cho lươn, cá nhỏ, tôm và cá rô phi cư trú theo từng tầng, sau đó thu hoạch bằng giỏ cá hoặc lưới đánh cá; những khe hở giữa cành lá giúp các cá thể non có thể thoát ra, hình thành nên phương thức đánh bắt tiết chế và đúng đạo lý. Năm 2021, phương pháp này đã được cấp quyền sở hữu trí tuệ đối với sáng tạo tri thức truyền thống của người dân tộc thiểu số, được xem là tiền thân của kiến thức sinh thái truyền thống và rạn san hô nhân tạo.'
 date: 2026-05-08
 category: 'Nature'
 tags:
   [
-    'người Amis',
-    'Mataian',
-    'Balagau',
-    'trí tuệ sinh thái',
-    'phương pháp đánh cá truyền thống',
+    'Người Amis',
+    'Mataan',
+    'Palakaw',
+    'Trí tuệ sinh thái',
+    'Phương pháp đánh bắt truyền thống',
   ]
 subcategory: '原住民生態智慧'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Nature/Palakaw.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a594b984b56b02cc'
 sourceBodyHash: 'sha256:20ac49b2919b564b'
-translatedAt: '2026-11-04T20:32:02.342838+00:00'
+translatedAt: '2026-12-18T15:08:18.560441+00:00'
 ---
 
 **Tóm tắt 30 giây:** 「Ba La Cáo」（Palakaw） là sự khôn ngoan đánh cá sinh thái được truyền承 hàng nghìn năm của người Amis tại bản Mã Thái An, Hoa Liên. Người bản địa sử dụng ống tre, cành cây và thực vật thủy sinh để xây dựng một 「căn hộ ba tầng」 cho cá tôm trong vùng đất ngập nước, mô phỏng môi trường sống tự nhiên để thu hút sinh vật đến định cư. Kỹ thuật 「không bắt mà bắt」 này là tiền phong của công nghệ nhân tạo cá nhân tạo tại Đài Loan, đồng thời là điển hình toàn cầu về Kiến thức Sinh thái Truyền thống (TEK) trong mắt học giới hiện đại — một bản hợp đồng bền vững về sự cộng sinh giữa con người và thiên nhiên.

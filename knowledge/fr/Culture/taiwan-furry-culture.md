@@ -1,6 +1,6 @@
 ---
 title: 'La culture furry à Taïwan : des communautés en ligne aux espaces publics'
-description: "Comment les furries de Taïwan sont passés des communautés internet des années 2000 aux conventions d'hôtel, aux collaborations avec la bibliothèque de Kaohsiung et aux associations formelles, construisant leur propre publicité entre création de personnages, fursuits, organisation et philanthropie."
+description: "Les furries taïwanais ont formé des communautés en ligne au début des années 2000, se connectant par la création de personnages animaux anthropomorphes. En 2025, Fur∞ a rassemblé 3 251 participants et 689 fursuiters pour une photo de groupe, levant NT$961 500 pour la charité ; la 7e édition de 2024, sur le thème « Tea Party Fur », s'est tenue à la bibliothèque principale de Kaohsiung, avec plus de 300 fursuiters provenant de 13 pays. De la conception de personnages en ligne aux conventions hôtelières, aux événements en bibliothèque et aux associations, les furries ont fait entrer leur sous-culture dans l'espace public."
 date: 2026-04-01
 category: 'Culture'
 tags: ['furry', 'sous-culture', 'fursuit', 'culture taïwanaise']
@@ -12,10 +12,10 @@ lastVerified: 2026-08-14
 lastHumanReview: false
 curation: 'incubating'
 translatedFrom: 'Culture/台灣獸迷文化.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7f4fc66b36800cb9'
 sourceBodyHash: 'sha256:3e6fa91c9ef25405'
-translatedAt: '2026-09-19T01:37:21+08:00'
+translatedAt: '2026-12-18T12:29:38.247358+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Les furries sont des communautés de fans qui apprécient les personnages animaux anthropomorphes. La recherche universitaire indique que les furries taïwanais ont formé des communautés via internet au début des années 2000 ; plus de vingt ans plus tard, les activités se sont étendues de la création de personnages en ligne aux conventions d'hôtel, aux collaborations avec les bibliothèques et aux associations populaires formelles. L'édition 2025 d'Infurnity a rassemblé 3 251 participants, 689 fursuiters pour la photo de groupe, et collecté 961 500 NT$ pour des œuvres caritatives.[^1]

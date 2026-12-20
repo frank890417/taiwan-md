@@ -1,17 +1,17 @@
 ---
 title: 'Dcard'
-description: 'Một cậu bé Đài Nam tại ký túc xá Đài Đại vì muốn dễ dàng kết bạn hơn mà viết ra một trang web, biến thành nền tảng cộng đồng có ảnh hưởng nhất đối với giới trẻ Đài Loan, rồi tiếp tục lớn lên đồng thời đối mặt với câu hỏi «Dcard có đang suy tàn không?».'
+description: 'Năm 2011, Lâm Dụ Khâm (Lin Yu-chin), sinh viên năm hai khoa Quản lý Thông tin tại Đại học Quốc gia Đài Loan, đã viết nên Dcard trong ký túc xá. Nền tảng này thu hút sinh viên đại học thông qua cơ chế xác thực bằng email trường học và rút thẻ vào nửa đêm. Công ty được thành lập vào năm 2015, năm 2020 lọt vào danh sách Forbes Asia 30 Under 30. Năm 2021, Dcard mở rộng cho phép người không phải sinh viên đăng ký. Đến năm 2024, số lượng thành viên đã vượt mốc 10 triệu, lượng khách truy cập hàng tháng không trùng lặp vượt quá 22 triệu, trở thành mạng xã hội bản địa có lưu lượng truy cập lớn nhất Đài Loan. Năm 2025, nền tảng này kết thúc dịch vụ tại Nhật Bản và Malaysia, đồng thời bắt đầu chuyển đổi sang mô hình công ty đại lý AI như cách gọi của Lâm Dụ Khâm, trong khi phải đối mặt với những nghi vấn về sự sụt giảm lưu lượng truy cập.'
 date: 2026-04-05
 category: 'Culture'
 tags:
   [
-    'truyền thông xã hội',
-    'khởi nghiệp Đài Loan',
-    'thế hệ trẻ',
-    'diễn đàn',
-    'ẩn danh',
-    'đại học',
-    'công nghệ',
+    'Mạng xã hội',
+    'Khởi nghiệp Đài Loan',
+    'Thế hệ trẻ',
+    'Diễn đàn',
+    'Ẩn danh',
+    'Đại học',
+    'Công nghệ',
   ]
 subcategory: '網路與數位文化'
 author: 'Taiwan.md'
@@ -22,10 +22,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:a0a6e4b6f985e523'
 sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-11-05T13:13:59+08:00'
+translatedAt: '2026-12-18T15:05:01.740492+00:00'
 ---
 
 # Dcard

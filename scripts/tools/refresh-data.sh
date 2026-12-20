@@ -3,7 +3,7 @@
 #
 # 14 個步驟（v2026-05-28 加 Step 6 generate-dashboard-immune.py，per dashboard-immune-wiring-2026-05-28，
 # 修補 5/17 → 5/28 11 天 silent stale）：
-#    1. Git sync                            (auto-stash + pull, hard abort on failure)
+#    1. Git sync                            (預設不 stash：ff-only；--sync 才 stash＋pull；--no-sync 不動工作樹)
 #    2. fetch-sense-data.sh                 (CF + GA4 + SC + dashboard-analytics merge)
 #       + monitor-404.py (Step 2.5)         (全流量 404 常駐監測 — resolution-based 分類，
 #                                            2026-07-17 加，per 14.99% hreflang 死連結根因追查)
@@ -29,8 +29,8 @@
 #
 # 失敗策略：
 #   - cwd 不在 git toplevel  → auto cd
-#   - working tree dirty    → auto stash + pop（不再 skip pull）
-#   - git pull 真失敗       → hard abort（需人類介入）
+#   - working tree dirty    → 預設不 stash（merge --ff-only，蓋到本地改動就 exit 2）；--sync 才 stash＋pop
+#   - git 同步真失敗        → hard abort（需人類介入）
 #   - 任何資料源失敗         → soft skip，心跳繼續用昨天的 cache
 #
 # 呼叫者：
@@ -75,80 +75,22 @@ echo -e "${DIM}═════════════════════�
 echo ""
 
 # ────────────────── Step 1 — Git sync ──────────────────
-# Phase 0 重寫: 不再 silent skip pull on dirty
-# - working tree dirty → auto-stash + pop
-# - git pull 真失敗     → hard abort
+# 2026-12-19 immune（甦醒審核 D8 第 1 條）：預設不再 stash。三條路徑、行為與理由
+# 都在 scripts/tools/lib/refresh-git-sync.sh。
+#   （無旗標）  不 stash：已同步就不動；落後且乾淨 → pull --ff-only；落後且有改動 → merge --ff-only，不行就 exit 2
+#   --no-sync   不落後才放行，落後 exit 2（工作樹留給平行寫手）
+#   --sync      明講才走舊的 stash＋pull --rebase＋pop（會暫存整個工作樹）
 echo -e "${GRN}[1/14]${RST} Git sync..."
-
-# --no-sync（2026-10-10 data-refresh-am）：babel 等平行寫手正在改工作樹時，
-# auto-stash 會把它寫到一半的檔案收走。10-03／10-08／10-09／10-10 四班都靠手拼
-# runner（本檔 1–76 行接 117 行之後）跳過這一步；改成旗標。只在本機不落後
-# origin/main 時才准跳，落後就停，免得在舊底座上產儀表板。
-#
-# 自動偵測（2026-11-22 data-refresh-am）：這個分支原本只靠當班記得加旗標，
-# 11-21 那班照排程 prompt 字面跑預設模式就漏了。現在沒給旗標時自己看有沒有
-# babel／lang-sync 寫手（跟 check-parallel-actor.sh 同一組 pattern）：有寫手且
-# 本機不落後 origin → 自動走 --no-sync；有寫手但落後 → 照舊 stash＋pull
-# （舊底座上刷新比暫存還原的風險大），並印一行說明。
-NO_SYNC=0
-[ "${1:-}" = "--no-sync" ] && NO_SYNC=1
-if [ "$NO_SYNC" = "0" ]; then
-  WRITER_PIDS="$(pgrep -f "lang-sync|babel-handoff|i18n-translate|fleet-endpoint|remote-ollama" 2>/dev/null | tr '\n' ' ' || true)"
-  if [ -n "${WRITER_PIDS// /}" ]; then
-    git fetch -q origin main 2>/dev/null
-    if [ "$(git rev-list --count HEAD..origin/main 2>/dev/null || echo '?')" = "0" ]; then
-      NO_SYNC=1
-      echo -e "${DIM}   偵測到平行寫手（pid ${WRITER_PIDS}），自動改走 --no-sync${RST}"
-    else
-      echo -e "${YEL}⚠️ 有平行寫手但本機落後 origin/main — 仍走 stash＋pull（還原若衝突看 git stash list）${RST}"
-    fi
-  fi
-fi
-if [ "$NO_SYNC" = "1" ]; then
-  git fetch -q origin main 2>/dev/null
-  BEHIND=$(git rev-list --count HEAD..origin/main 2>/dev/null || echo "?")
-  if [ "$BEHIND" != "0" ]; then
-    echo -e "${RED}❌ --no-sync 但本機落後 origin/main ${BEHIND} 個 commit — 拒絕在舊底座上刷新${RST}"
-    exit 2
-  fi
-  echo -e "${DIM}   --no-sync：跳過 stash＋pull（本機與 origin/main 同步，工作樹留給平行寫手）${RST}"
-  echo ""
-else
-
-DIRTY=0
-if [ -n "$(git status --porcelain)" ]; then
-  DIRTY=1
-  STASH_LABEL="refresh-data-auto-$(date +%s)"
-  if git stash push -m "$STASH_LABEL" --include-untracked >/dev/null 2>&1; then
-    echo -e "${DIM}   stashed local changes ($STASH_LABEL)${RST}"
-  else
-    echo -e "${RED}❌ stash failed — aborting pipeline${RST}"
-    exit 2
-  fi
-fi
-
-PULL_OK=1
-if ! git pull --rebase origin main 2>&1 | tail -5; then
-  PULL_OK=0
-fi
-
-if [ "$DIRTY" = "1" ]; then
-  if git stash pop >/dev/null 2>&1; then
-    echo -e "${DIM}   restored stashed changes${RST}"
-  else
-    echo -e "${YEL}⚠️ stash pop conflict — local changes still in 'git stash list' (label: $STASH_LABEL)${RST}"
-    echo -e "${YEL}   manual fix: git stash pop / git stash drop${RST}"
-  fi
-fi
-
-if [ "$PULL_OK" = "0" ]; then
-  echo -e "${RED}❌ git pull failed — aborting pipeline${RST}"
-  echo -e "${YEL}   人類介入：檢查 merge conflict / detached HEAD / network${RST}"
-  exit 2
-fi
-echo -e "${DIM}   ✓ HEAD now $(git rev-parse --short HEAD)${RST}"
-echo ""
-fi
+SYNC_MODE=default
+case "${1:-}" in
+  --no-sync) SYNC_MODE=no-sync ;;
+  --sync)    SYNC_MODE=sync ;;
+  "")        ;;
+  *) echo -e "${YEL}⚠️ 不認得的參數：$1（可用：--no-sync | --sync），忽略，走預設路徑${RST}" ;;
+esac
+# shellcheck source=lib/refresh-git-sync.sh
+source "$TOPLEVEL/scripts/tools/lib/refresh-git-sync.sh"
+refresh_git_sync "$SYNC_MODE" || exit 2
 
 # ────────────────── Step 2 — three-source sense fetch ──────────────────
 # Soft fail: 任何 source 失敗用昨天 cache

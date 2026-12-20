@@ -1,16 +1,16 @@
 ---
-title: 'O mercado acionário e o mercado de capitais de Taiwan: do colapso dos 10.000 pontos em 1990 ao 6.º maior do mundo em 2026, a ilha com 44% da riqueza concentrada numa única ação'
-description: 'Em 28 de abril de 2026, a Bloomberg publicou "Taiwan Overtakes Canada". Uma ilha que, em 1990, viu o colapso dos 10.000 pontos levar as poupanças de 160.000 pessoas, trinta e seis anos depois ascendeu ao 6.º maior mercado acionário do mundo — mas, dos 4,47 trilhões de dólares de capitalização, quase metade está concentrada numa única empresa de semicondutores.'
+title: 'Mercado de Ações e Mercado de Capitais de Taiwan: do colapso dos 19.000 pontos em 1990 ao 6º maior mercado global em 2026, uma ilha com 44% da riqueza concentrada em uma única empresa'
+description: 'Em 12 de fevereiro de 1990, o índice de ações ponderado atingiu 12.682 pontos, caindo para 2.485 pontos oito meses depois; em 9 de janeiro do mesmo ano, a instituição Hong Yuan interrompeu os pagamentos, resultando na perda total de capital para mais de 160.000 credores. Em junho de 2003, a Yuanta Securities lançou o primeiro ETF de Taiwan, o 0050. Em 5 de janeiro de 2026, o fechamento das ações taiwanesas ultrapassou 30.105,04 pontos; em 24 de abril, a Comissão de Supervisão Financeira flexibilizou o limite de detenção de uma única ação por fundos de 10% para 25%; em 27 de abril, durante o pregão, atingiu 40.194,92 pontos; em 28 de abril, com um valor de mercado total de US$ 4,47 trilhões, superou o Canadá para se tornar o 6º maior mercado de ações do mundo, com a TSMC representando 45,0041% do peso no índice ponderado.'
 date: 2026-05-03
 category: 'Economy'
 tags:
   [
-    'mercado acionário de Taiwan',
-    'bolsa de valores',
-    'mercado de capitais',
+    'Ações de Taiwan',
+    'Bolsa de Valores',
+    'Mercado de Capitais',
     'ETF',
     'TSMC',
-    'investidores individuais',
+    'Investidores de Varejo',
     'IA',
   ]
 subcategory: 'Economy'
@@ -23,10 +23,10 @@ readingTime: 16
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/台灣股市與資本市場.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:05af3274e03b254d'
 sourceBodyHash: 'sha256:c641c2a8bf14fd32'
-translatedAt: '2026-11-19T02:43:56.343919+00:00'
+translatedAt: '2026-12-18T16:27:16.183517+00:00'
 ---
 
 > **Resumo em 30 segundos:** Em 28 de abril de 2026, a capitalização total do mercado acionário de Taiwan atingiu 4,47 trilhões de dólares, superando o Canadá e tornando-se o 6.º maior mercado acionário do mundo; já em meados do mês havia ultrapassado o Reino Unido. O motor por trás disso é a TSMC — capitalização de 1,8 trilhão de dólares, com peso próximo de 45% no índice ponderado. Trinta e seis anos atrás, aquele colapso dos 10.000 pontos que evaporou as poupanças de 4,6 milhões de contas, e aquela instituição Hongyuan que, com juros de 4% ao mês, arruinou 160.000 pessoas, ainda não secaram na memória financeira desta ilha. Desde a fundação da bolsa, com pouco mais de uma dezena de empresas listadas, até aos 13,93 milhões de contas atuais que compartilham o 6.º maior mercado de capitais do mundo, Taiwan levou sessenta e quatro anos. Mas este 6.º lugar tem uma ironia estrutural: retire a TSMC, e as demais mais de 1.000 ações somadas mal entram no top 15 global.

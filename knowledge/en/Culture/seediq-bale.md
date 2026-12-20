@@ -33,10 +33,10 @@ rationale:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/賽德克巴萊.md'
-sourceCommitSha: 'a82e50e308'
-sourceContentHash: 'sha256:8a4626e3ff4143a0'
+sourceCommitSha: '730b698a82'
+sourceContentHash: 'sha256:2e52cd1688fe8cbc'
 sourceBodyHash: 'sha256:1d31799ba79b988a'
-translatedAt: '2026-12-15T08:55:12+08:00'
+translatedAt: '2026-12-18T08:43:49.608151+00:00'
 ---
 
 > **30-Second Overview:** _Seediq Bale_ is a 2011 historical epic directed by Wei Te-sheng, adapting the 1930 Wushe Incident. The title means "the true people" in Seediq. Spanning two parts, _The Sun Flag_ and _The Rainbow Bridge_, the film has a total runtime of 276 minutes and cost approximately NT$700 million, making it the most expensive production in Taiwan's cinematic history. Atayal pastor Lin Ching-tai plays the middle-aged Mona Rudao, with many lead actors being non-professional indigenous performers; the film is primarily performed in the Seediq language. It was selected for the 68th Venice Film Festival's main competition, won Best Feature Film at the 48th Golden Horse Awards, earned approximately NT$810 million at the Taiwan box office, and represented Taiwan in the race for the Academy Award for Best Foreign Language Film, making it into the top nine. It transformed the Wushe Incident from two lines in a textbook into four and a half hours of shared viewing for all of Taiwan, while leaving behind an unresolved question: who ultimately holds the right to interpret this history? [^1][^3][^6][^15]
@@ -162,10 +162,11 @@ On the other side, when a film becomes the primary source for most people to und
 
 ## Further Reading
 
-- [Wei Te-sheng](/en/people/wei-te-sheng-taiwanese-epic-filmmaker) — The director's journey from _Cape No. 7_ to the Venice main competition
-- [Mona Rudao](/en/people/mona-rudao) — The prototype of the film's protagonist, the Wushe Incident, and subsequent memory
-- [Taiwan Indigenous History and the Naming Movement](/en/history/indigenous-peoples-history-and-naming-movement) — The context of the Seediq people's official recognition in 2008
-- [Indigenous Naming Movement](/en/politics/indigenous-name-rectification) — The naming movement and institutional systems
+- [Wei Te-sheng](/en/people/wei-te-sheng-taiwanese-epic-filmmaker) — The director's journey from _Cape No. 7_ to the Venice Competition
+- [Mona Rudao](/en/people/mona-rudao) — The film's protagonist archetype, the Wushe Incident, and subsequent memories
+- [History of Taiwan's Indigenous Peoples and the Movement for Official Recognition](/en/history/indigenous-peoples-history-and-naming-movement) — The context of the Seediq people's official recognition in 2008
+- [Indigenous People's Official Recognition](/en/politics/indigenous-name-rectification) — The movement for official recognition and its institutional framework
+- [Seediq](/culture/賽德克) — The Seediq people beyond the film: the three linguistic groups, migration after the Wushe Incident, and the 2008 official recognition
 
 ## Image Sources
 

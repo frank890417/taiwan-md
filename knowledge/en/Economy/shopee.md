@@ -1,16 +1,16 @@
 ---
-title: 'Shopee: The Expansion Trajectory of the Orange Empire and the Dynamics of Digital Society'
-description: 'Entering Taiwan in 2015, Shopee used free shipping subsidies to conquer PChome''s territory and expanded its "Shopee Xpress" to over 2,500 stores to control the last mile of logistics. Now, South Korea''s Coupang is catching up. While the orange brand is now on every street corner, concerns regarding Chinese capital, persistent fraud vulnerabilities, and massive packaging waste remain part of Taiwan''s digital landscape.'
+title: 'Shopee: The Expansion Trajectory of the Orange Empire and the Game in Digital Society'
+description: "Entering Taiwan in 2015, Shopee ignited an e-commerce war with its mobile-native interface and free shipping subsidies. After shifting toward live streaming and social commerce in 2020, Shopee Live attracted an average of 350 million views per month in 2024. The store-to-store service launched in 2021 expanded to over 2,500 locations by 2025, with self-pickup lockers handling more than 70% of delivery volume. Behind this convenience lie unresolved issues: concerns regarding Chinese capital through Tencent's holdings, persistent fraud loopholes that keep it at the top of high-risk marketplace rankings, and over 50,000 tons of annual packaging waste from online shopping. Since 2024, it has also faced intense competition from South Korea's Coupang."
 date: 2026-08-05
 category: 'Economy'
 tags:
   [
     'E-commerce',
     'Shopee',
-    'Live Commerce',
-    'Logistics Revolution',
-    'Chinese Capital Controversy',
-    'Coupang Competition',
+    'Live commerce',
+    'Logistics revolution',
+    'Chinese capital controversy',
+    'Coupang competition',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-06T14:56:37+08:00'
+translatedAt: '2026-12-18T15:11:49.432256+00:00'
 ---
 
 # Shopee: The Expansion Trajectory of the Orange Empire and the Dynamics of Digital Society

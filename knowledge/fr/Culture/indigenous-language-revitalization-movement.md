@@ -1,15 +1,15 @@
 ---
-title: 'Le mouvement de revitalisation des langues autochtones à Taïwan'
-description: "Le peuple Thao ne compte plus que 4 locuteurs natifs, et pourtant Taïwan abrite l'une des expériences de revitalisation linguistique les plus intenses au monde. De la loi de 2017 sur les langues autochtones aux plateformes numériques, une course contre la montre est engagée."
+title: 'Mouvement de revitalisation des langues autochtones de Taïwan'
+description: "Sur les environ 26 langues parlées par les 16 groupes autochtones de Taïwan, au moins 10 sont déjà éteintes. Lors du décès de l'aîné de la communauté Saori, Yuan Ming-chih, en décembre 2014, sur plus de 800 membres de la tribu, moins de 5 personnes pouvaient parler couramment la langue Saori, et toutes avaient plus de 60 ans. Depuis le lancement en 2005 des certifications de compétences linguistiques autochtones, plus de 30 000 personnes ont passé les examens. En 2017, la Loi sur le développement des langues autochtones a élevé ces langues au rang de langues nationales, permettant la formation de plus de 1 500 enseignants certifiés à travers le pays. Le Paradis des langues autochtones répertorie les langues des 16 groupes, et la chaîne Taiwan Indigenous Broadcasting, lancée en 2005, diffuse plus de 20 heures de contenu en langues autochtones chaque semaine."
 date: 2026-03-29
 category: 'Culture'
 tags:
   [
-    'peuples autochtones',
-    'revitalisation linguistique',
-    'éducation en langue ancestrale',
-    'politique linguistique',
-    'transmission culturelle',
+    'Peuples autochtones',
+    'Revitalisation linguistique',
+    'Éducation aux langues autochtones',
+    'Politique linguistique',
+    'Transmission culturelle',
   ]
 subcategory: '語言與文字'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣原住民語言復振運動.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:9c408bfc603af1d1'
 sourceBodyHash: 'sha256:f60b7a2b3f864e75'
-translatedAt: '2026-11-05T08:09:22.786588+00:00'
+translatedAt: '2026-12-18T17:08:05.630400+00:00'
 ---
 
 # Le mouvement de revitalisation des langues autochtones à Taïwan

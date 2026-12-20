@@ -1,22 +1,22 @@
 ---
-title: 'Taipei 101: Vom „Wächterhund“ zur „goldenen Schlange“, ein politisch-feng shui-getriebenes Wahrzeichen'
-description: 'Taipei 101 ist nicht nur ein Gebäude, sondern das Ergebnis des politischen und wirtschaftlichen Spiels zwischen Chen Shui-bian und Peng Huai-nan, eines Feng-Shui-Experiments von Li Zu-yuan und der „großen Bosse“ für Alex Honnold. Die Entwicklung von 59 auf 101 Stockwerke enthüllt die Macht und das Geheimnis dieses „Schatzbeckens“.'
+title: 'Taipei 101: Vom „Wachhund“ zur „goldenen Schlange“ – Das politisch-ökonomische und fengshui-bezogene Wagnis eines Wahrzeichens'
+description: 'Beim schweren Erdbeben am 31. März 2002 brach ein Kran auf der bereits 56. Etage der Baustelle, was das Leben von fünf Arbeitern forderte. Taipei 101 war Taiwans erstes großes BOT-Projekt (Build-Operate-Transfer). Mit einer Höhe von 508 Metern hielt es nach seiner Fertigstellung im Jahr 2004 sechs Jahre lang den Rekord als höchstes Gebäude der Welt. Zwischen den Stockwerken 87 und 92 ist ein 660 Tonnen schwerer Schwingungstilger (Tuned Mass Damper) mit einem Durchmesser von 5,5 Metern angebracht, der die Schwankungen um 30 bis 40 % reduzieren kann. Im Jahr 2014 scheiterte der geplante Verkauf von Anteilen durch Ting Hsin an die malaysische IOI-Gruppe am Widerstand der Regierung. Die Gesamtkosten beliefen sich auf etwa NT$58 Milliarden bei einer Betriebszeit von 70 Jahren; im Jahr 2025 erhielt das Gebäude die doppelte Platin-Zertifizierung nach LEED v5 und WELL v2. Im Januar 2026 bestieg Alex Honnold den Turm in 92 Minuten im Free Solo.'
 date: 2026-05-04
 category: 'Geography'
 tags:
   [
     'Taipei 101',
-    'Li Zu-yuan',
+    'C.Y. Lee',
     'Chen Shui-bian',
-    'Feng-Shui-Architektur',
+    'Fengshui-Architektur',
     'BOT',
-    'Aktienstreit',
+    'Aktionärsstreit',
     'Alex Honnold',
-    'Dämpfer',
-    'Grüne Architektur',
+    'Schwingungstilger',
+    'Green Building',
     'Weltrekord',
     'Silvesterfeuerwerk',
-    'Gesellschaftskosten',
+    'Gesellschaftliche Kosten',
   ]
 subcategory: '地標'
 author: 'Taiwan.md Contributors'
@@ -27,10 +27,10 @@ readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台北101.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
 sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: '2026-09-10T18:19:25+08:00'
+translatedAt: '2026-12-18T15:53:46.097222+00:00'
 ---
 
 # Taipei 101: Vom „Wächterhund“ zur „goldenen Schlange“, ein politisch-feng shui-getriebenes Wahrzeichen

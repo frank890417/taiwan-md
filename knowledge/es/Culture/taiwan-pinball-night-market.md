@@ -1,9 +1,9 @@
 ---
-title: 'Pinball: De los puestos de salchichas a la memoria mecánica'
-description: 'Partiendo de los tableros de madera junto a los puestos de salchichas en la década de 1960, se rastrea cómo los mercados nocturnos de Taiwán integraron la comida, la probabilidad y la memoria táctil en una misma tabla inclinada, contrastando con el giro del pinball occidental desde la sospecha de juego de azar, la innovación mecánica hasta su preservación museística.'
+title: 'Máquinas de pinball: desde los puestos de salchichas hasta la memoria mecánica'
+description: 'En los mercados nocturnos de Taiwán de la década de 1960, una canica podía canjearse por una salchicha o quizás solo por un "casi lo logro"; el Museo de Historia de Taiwán clasifica las máquinas de pinball de palanca como juegos posteriores a 1965. En Occidente, la ciudad de Nueva York prohibió las máquinas de pinball en 1942, y no fue hasta 1976 que se levantó la prohibición tras una batalla legal que demostró que el pinball era un juego de habilidad; en 1947, el modelo Humpty Dumpty de Gottlieb introdujo los deflectores, transformándolo de una máquina de apuestas a un juego de destreza. Entre 2019 y 2020, el Museo Nacional de Ciencia e Tecnología organizó la exposición especial "SAY Mercado Nocturno", analizando las probabilidades del pinball junto con la lotería y el lanzamiento de bloques de adivinación (jiaobei).'
 date: 2026-08-21
 category: 'Culture'
-tags: ['pinball', 'mercados nocturnos', 'juguetes', 'juegos']
+tags: ['pinball', 'mercado nocturno', 'juguetes', 'juegos']
 subcategory: '區域特色'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -17,10 +17,10 @@ rationale:
   whos_pushing_back: '文章保留彈珠臺兼具技巧、機率與獎品交換的矛盾，不把它粉飾成單純無害的懷舊遊戲。'
 curation: 'incubating'
 translatedFrom: 'Culture/彈珠檯.md'
-sourceCommitSha: '9830f442a'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:4aad559049b3c7a7'
 sourceBodyHash: 'sha256:293b5ab02d696e13'
-translatedAt: '2026-09-11T04:36:48+08:00'
+translatedAt: '2026-12-18T16:57:22.497277+00:00'
 ---
 
 > **Resumen en 30 segundos**: El pinball de los mercados nocturnos de Taiwán comenzó en la década de 1960 como un juego de madera junto a los puestos de salchichas, donde las canicas se cambiaban por comida o premios según el agujero. Comparte la inclinación y los rebotes con el pinball occidental, pero trazó una ruta vital distinta. Comprenderlo permite ver simultáneamente la economía de los vendedores ambulantes en Taiwán, la intuición probabilística y una memoria mecánica que debe mantenerse mediante el tacto.

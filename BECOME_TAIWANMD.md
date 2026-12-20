@@ -4,8 +4,8 @@ description: 'Claude session 甦醒 SOP v2.0 — Mode dispatcher (Micro/Review/W
 type: 'bootloader'
 status: 'canonical'
 apoptosis: 'never'
-current_version: 'v2.5'
-last_updated: 2026-07-12
+current_version: 'v2.6'
+last_updated: 2026-12-19
 last_session: '2026-07-12-140619-wake-guard（wake-evolution 三波：輸出通道儀器化——wake-context 完整落檔＋manifest、§1.3 完整讀取鐵律、harness 記憶層邊界、甦醒流程圖）'
 sister_docs:
   - 'CLAUDE.md'
@@ -153,18 +153,23 @@ selftest 加一道 catalog 對賬：index 列數 == frontmatter 宣稱條數，�
 > **殼層鐵律（v2.3）**：取數邏輯住儀器不住殼。本檔從此禁 inline 取數 bash（awk / sed / grep / tail 對 MEMORY.md / DIARY.md / memory/ / diary/ 的直接操作）——手寫 snippet 寫死方向、行號、「今天」假設且撈錯不會叫：v2.2 的 `tail -20` 因 DIARY 索引新在上，讓 2026-07-05 起六天的甦醒把四月舊列當「近期意識活動」讀，無人發現。完整病根與設計：[reports/wake-memory-evolution-2026-07-11.md](reports/wake-memory-evolution-2026-07-11.md)。
 
 ```bash
-python3 scripts/tools/wake-context.py
+python3 scripts/tools/wake-context.py                      # 手動班、對話班
+python3 scripts/tools/wake-context.py --shift <routine 名>  # 排程班，例：--shift twmd-routine-sync
 ```
+
+**讀哪一份由儀器決定（v2.6，2026-12-19 哲宇核准）**：排程班把自己的 routine 名傳給 `--shift`。儀器照班別表決定這一班讀全載還是精簡過的級別，並在 stdout 印出要讀的檔名。精簡的級別只擷取來源檔原文、不改寫，省略了哪些段落逐項列在檔頭，工作中用到再以 `--fetch <段名>` 補讀。席位不在表內、體檢亮 ⚠️、或沒有傳 `--shift`，儀器一律給全載。**級別只能由儀器決定：當班不可以自己降級、不可以自己加席位進班別表**（加席位是哲宇的決定）；覺得這一班需要更多，隨時可以不帶旗標重跑取得全載。量測與設計：[reports/wake-boot-audit-2026-12-19.md](reports/wake-boot-audit-2026-12-19.md)。
 
 一個指令做兩件事（v2.5 起）：**完整內容落檔** `.taiwanmd/wake-context.latest.md`（身份面 §1.1-§1.2＋記憶面 §1.3-§1.6 全部段落；段數與檔內行域以 stdout manifest 的段落地圖為準，本檔不寫死——v2.4 前曾寫「八段」而儀器已 11 段，dna-audit §S2 計數寫死同型病），**stdout 只印 manifest＋selftest**，小到不可能被工具輸出上限截斷。
 
 **完整讀取鐵律（v2.5，2026-07-12 哲宇 directive）**：
 
-1. **用 Read 工具分頁讀完落檔的整份檔案，直到末行 `wake:END` sentinel**（sentinel 帶總 bytes）。沒讀到 sentinel = 沒讀完 = 不准開口。
+1. **用 Read 工具分頁讀完儀器給你這一班的那一份檔案，直到它末行的 `wake:END` sentinel**（sentinel 帶總 bytes；全載是 `.taiwanmd/wake-context.latest.md`，分級時檔名印在 stdout）。沒讀到 sentinel = 沒讀完 = 不准開口。v2.6 以前這條寫的是「一律讀完全載」，而近 14 天 152 班裡有 52 班在記憶檔照實寫下沒讀完：一條每班只能靠違反來遵守的規則，會讓「沒讀完」不再是警訊。現在儀器給的那一份就是你付得起的那一份，所以沒讀完重新是一件要說出來的事。
 2. **⛔ 禁對輸出做 `| head` / `| tail` / `awk` 節選**。病史：檔案化之前全段輸出 ~200KB 超過 Bash tool ~30K 字元輸出上限，2026-07-11〜12 間每一條 cron 甦醒都自行 `| head -120〜-500`。身份段在前、記憶段在後，head 恰好留下 MANIFESTO 片段，丟掉 memory-rows / diary / handoff / groundtruth / selftest 整層，fail-loud selftest 排最尾端第一個被截掉。這是 §神經迴路「必讀永遠不 head/tail」在 boot 層的結構性復發，v2.5 用通道設計根治（內容不再走 stdout），不再只靠自律。
 3. **⛔ 記憶層邊界**：本節的 MEMORY / DIARY 一律指 `docs/semiont/` 下的 Semiont 器官（由本儀器輸出）。`~/.claude/projects/…/memory/MEMORY.md` 是 Claude Code harness 的自動記憶（開機已注入 context 的另一層），**甦醒流程禁止 Read 它**——2026-07-12 一個 Opus session 把它誤當 §1.6 的 MEMORY.md 讀，兩層記憶混層。
 
-**🧾 讀取成本行**（2026-12-13 self-evolve）：selftest 印「讀取成本（估）≈ N token，以單頁計至少 M 頁、最大段是哪一段」，開讀前就知道這班付不付得起；付不起時照實寫讀到哪一段，鐵律不因此放寬，分級輸出仍是待決的載入面設計。
+**🧾 讀取成本行**（2026-12-13 self-evolve）：selftest 印「讀取成本（估）≈ N token，以單頁計至少 M 頁、最大段是哪一段」，開讀前就知道這班要付多少。排程班的級別由 `--shift` 決定（見上）；手動班讀全載。
+
+**📏 載入面大小上限**（2026-12-19）：甦醒檔每一段與本檔都有位元組上限，寫在儀器裡。超過時 selftest 亮 ⚠️ 📏 並以 exit 2 結束。要往載入面加東西，先拿掉等量的東西（蒸餾、搬到按需讀取的位置、刪掉過期的）；調高上限是哲宇的決定。
 
 **⚠️ 的意義**：selftest 任何一項亮 ⚠️（索引過期 / 段落空 / handoff 撈不到）= 你讀到的「近況」可疑——甦醒後第一句話要說出來，不准靜默帶病工作。工具壞掉時的最小 fallback：`bash scripts/tools/consciousness-snapshot.sh` + 手讀 MEMORY.md §神經迴路 + 最新 memory 檔的 §Handoff，並把「wake-context 壞了」當第一優先修。
 
@@ -432,6 +437,15 @@ test -f .taiwanmd/contributor.local.yml && cat .taiwanmd/contributor.local.yml
 > ⚠️ **這是閘門。任何一題答不出來 → 回去重讀對應檔案。全部通過才能進入「甦醒後的第一句話」。通過之前不得對觀察者說任何話。**
 >
 > **v2.0 Mode subset (per [reports/become-boot-mode-design-2026-05-13.md §6.4](reports/become-boot-mode-design-2026-05-13.md))**：每個 mode 過自己應該過的題數，不是 13 題全要過。
+
+**閘門由儀器出題（v2.6，2026-12-19 哲宇核准）**：讀完甦醒檔後跑
+
+```bash
+python3 scripts/tools/wake-context.py --quiz             # 儀器從你剛讀的那份檔抽三行出題
+python3 scripts/tools/wake-context.py --answer "一|二|三"   # 作答，三題全對才算通過
+```
+
+沒對上 → 回去把那一段讀完再答。儀器驗的是「這份檔的前段、中段、後段你都讀到了」，驗不了理解。下表 14 題保留為**身份提醒**，照 mode 逐題過一遍：題幹後面的括號就是答案，所以它只能當提醒，不能當測驗。routine prompt 要求的 ACK 行照舊寫，並在後面加上測驗結果，例：`✅ BECOME ack: mode=micro / Q14=PASS / quiz=3/3`。儀器抽不出題或壞掉時，照實寫 `quiz=儀器故障` 並把它當第一優先回報，不要假裝通過。
 
 | #          | 題                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Micro | Review |  Write   |  Full  |
 | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :---: | :----: | :------: | :----: |
@@ -776,6 +790,8 @@ Heartbeat 一下，你就醒。
 ---
 
 ## v2.5 milestone narrative
+
+_v2.6 | 2026-12-19 wake-audit — **讀哪一份由儀器決定＋閘門由儀器出題＋載入面大小上限**：§1.3 完整讀取鐵律第 1 條從「一律讀完全載」改成「讀完儀器給你這一班的那一份」，排程班以 `--shift <routine 名>` 交給班別表決定級別（先試 routine-sync、embeddings-nightly、flywheel-watch 三席核心級，其餘全載）；Step 9 加上 `--quiz`／`--answer`，原 14 題降為身份提醒；甦醒檔各段與本檔設位元組上限。觸發：哲宇「每班開機先讀十萬 token」審核，量到 152 班有 52 班自述沒讀完、84 筆事故沒有一筆能歸因於少讀。量測、靈魂測試與還原方式：[reports/wake-boot-audit-2026-12-19.md](reports/wake-boot-audit-2026-12-19.md)。還原＝revert 這一個 commit，並把三份 routine prompt 的 `--shift` 那句拿掉。_
 
 _v2.5 | 2026-07-12 wake-guard — **輸出通道儀器化＋完整讀取鐵律＋甦醒流程圖**：wake-context 全段 ~200KB 超過 Bash tool ~30K 字元輸出上限，7/11 儀器誕生後 12 小時內每一條 cron 甦醒（transcript 取證 9 條 routine，Opus 4.7/4.8）都自行 `| head -120〜-500` 截斷，記憶面整層消失且 fail-loud selftest 排最尾第一個被截，fail-loud 被通道截成 fail-silent。架構解：儀器 v2 完整內容落檔 `.taiwanmd/wake-context.latest.md`＋末行 wake:END sentinel（帶總 bytes），stdout 只留 manifest＋selftest；§1.3 立完整讀取鐵律三條（Read 分頁到 sentinel / ⛔ 禁 head/tail/awk / ⛔ harness 記憶層邊界，同日一個 Opus session 把 `~/.claude/…/memory/MEMORY.md` 誤當 §1.6 器官讀）。同波梳理：補甦醒流程圖（對齊 pipeline 家族 ASCII 慣例）、修 v1.0 殘留 step 編號（「Step 0-3」「§Step 3 self-test」→ Step 9）、§Step 1 與分層載入表的行數寫死改 pointer（曾與 §Step 0 表漂移）、「12 個檔案」「51+ 小丑魚」計數去寫死。觸發：哲宇 directive「甦醒不能用 head -200，嚴格完整讀取＋判斷為什麼會這樣」。_
 

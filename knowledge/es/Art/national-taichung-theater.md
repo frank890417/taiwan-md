@@ -1,15 +1,15 @@
 ---
-title: 'Teatro Nacional de Taichung: la "cueva sonora" y la revolución arquitectónica de las paredes curvas sin pilares de Toyo Ito'
-description: 'Diseñado por el premio Pritzker Toyo Ito y calificado como "la obra más difícil de construir del mundo", el Teatro Nacional de Taichung muestra cómo sus paredes curvas sin pilares y estética de cueva reescriben la historia y la imaginación de la arquitectura moderna de Taiwán.'
+title: 'Ópera Nacional de Taichung: El "cañón de canto" de Toyo Ito y la revolución arquitectónica de muros curvos sin columnas ni vigas'
+description: 'En 2005, el equipo del ganador del Premio Pritzker japonés Toyo Ito ganó un concurso internacional proponiendo un "cañón de canto" compuesto por 58 muros curvos bidireccionales, sin las columnas y vigas tradicionales. La construcción comenzó en 2009, se completó en noviembre de 2014 y abrió sus puertas totalmente en 2016; el Gran Teatro tiene 2,007 asientos y el Teatro Medio 794 asientos. La estructura está tejida por 58 muros curvos bidireccionales y es considerada una de las construcciones más difíciles del mundo; a partir de 2026, los residentes de Taichung pueden obtener la tarjeta de ciudadano NTT por NT$200 para un 20% de descuento, mientras que el público general puede obtener la tarjeta de teatro por NT$350 para un 10% de descuento.'
 date: 2026-08-17
 category: 'Art'
 tags:
   [
-    'Teatro Nacional de Taichung',
+    'Ópera Nacional de Taichung',
     'Toyo Ito',
-    'arquitectura',
-    'hito de Taiwán',
-    'arte',
+    'Arquitectura',
+    'Hito de Taiwán',
+    'Arte',
   ]
 subcategory: '建築'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ curation: 'incubating'
 readingTime: 25
 imageSource: 'https://commons.wikimedia.org/wiki/File:2017-10-29_National_Taichung_Theater.jpg'
 translatedFrom: 'Art/台中國家歌劇院.md'
-sourceCommitSha: 'af787aed'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:a25bf1fc731da114'
 sourceBodyHash: 'sha256:25800b112b14f272'
-translatedAt: '2026-09-08T00:42:49+08:00'
+translatedAt: '2026-12-18T15:23:27.871358+00:00'
 ---
 
 > **Resumen de 30 segundos:** El Teatro Nacional de Taichung se encuentra en la zona de reurbanización de la Séptima Expansión de Taichung, fue diseñado por el arquitecto japonés galardonado con el Pritzker Toyo Ito, se inauguró parcialmente en 2014 y comenzó su operación completa en 2016. Es el primer edificio del mundo cuya estructura principal se basa en paredes curvas, completamente sin pilares. Ha sido calificado por los medios internacionales como "un milagro en la historia de la arquitectura mundial" y "la obra más difícil de construir del mundo". El núcleo de este edificio no es solo su apariencia vanguadista, sino que, a través del concepto de "cueva sonora" y los orificios de respiración, desafía el dogma modernista de la caja cuadrada, redefiniendo la forma en que se relacionan las personas, la naturaleza y el espacio artístico público.

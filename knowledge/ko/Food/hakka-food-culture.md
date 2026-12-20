@@ -1,16 +1,16 @@
 ---
-title: '하카(客家) 음식 문화'
-description: '하카 사람들의 풍부하고 다채로운 식문화는 뢰차(擂茶)의 깊고 진한 향부터 야강화쫑(野薑花粽)의 산림 정취에 이르기까지, 하카 가족의 근면함과 현지 재료 활용이라는 생활 지혜를 보여준다.'
+title: '객가 음식 문화'
+description: "객가 음식은 농경 노동에 대응하기 위해 '짭짤함, 기름짐, 고소함'을 특징으로 하며, 뢰차(擂茶), 야강화(wild lily) 쫑즈, 객가 소炒부터 복채(福菜)와 매건채(梅乾菜)에 이르기까지 현지 재료를 활용하고 물자를 아껴 쓰는 보존의 지혜를 보여준다. 뢰차는 전후 광둥 허포 이민자들과 함께 유입되었을 가능성이 있으며, 대만 최초의 뢰차 전문점은 1999년 3월에야 북포 노가(北埔老街)에 문을 열었다. 내완(內灣)의 야강화 쫑즈는 뿌리줄기를 말려 가루로 만들어 조미료 대신 사용하며, 2009년 언론 보도를 통해 알려졌다. 동일한 겨자채라도 말리는 정도와 소금의 양에 따라 함채(鹹菜), 복채 또는 매건채로 만들 수 있다."
 date: 2026-03-19
 category: 'Food'
-tags: ['음식', '하카', '뢰차', '야강화쫑', '전통미식', '민족문화']
+tags: ['음식', '객가', '뢰차', '야강화 쫑즈', '전통 미식', '민족 문화']
 subcategory: '族群飲食'
 author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-19
 lastHumanReview: false
 image: '/article-images/food/meinong-hakka-leicha-tea-2023.webp'
-imageAlt: '메이농 민속촌 하카 뢰차 체험'
+imageAlt: '메이농 민속촌의 객가 뢰차 체험'
 imageCredit: 'WEI, WAN-CHEN / Wikimedia Commons'
 created: 2026-03-19
 readingTime: 12
@@ -19,10 +19,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E6%BF%83%E6%B0%9
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/客家飲食文化.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: '66d82982de'
 sourceContentHash: 'sha256:7e5ddfdb9a112f57'
 sourceBodyHash: 'sha256:b9108371c1de0fa0'
-translatedAt: '2026-10-10T12:07:01+08:00'
+translatedAt: '2026-12-18T18:46:29.606862+00:00'
 ---
 
 # 하카 음식 문화

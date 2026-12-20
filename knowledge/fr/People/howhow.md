@@ -1,16 +1,16 @@
 ---
-title: 'Howhow : l’homme qui a exposé les placements de produit au grand jour, et l’honnêteté de plus en plus coûteuse qu’il porte seul'
-description: 'En 2015, un YouTubeur comptant moins de 100 000 abonnés a été envoyé à New York par Samsung. Il pensait qu’on l’y invitait comme photographe et avait enregistré son contact sous le nom de « grand bienfaiteur ». Chen Tzu-hao allait ensuite transformer, avec une phrase — « Passons directement au placement de produit ! » — la publicité que les créateurs cherchent le plus à dissimuler en sa marque de fabrique, portant seul, comme scénariste, réalisateur, acteur et monteur, une chaîne de 1,54 million d’abonnés. Mais il déteste la solitude et a toujours voulu une équipe ; quant aux vidéos longues auxquelles il tient, elles se situent précisément sur le terrain le plus violemment écrasé par les formats courts.'
+title: "Howhow : Celui qui expose les placements de produits au grand jour, et l'honnêteté de plus en plus coûteuse qu'il porte seul"
+description: "En 2015, un YouTuber comptant moins de 100 000 abonnés est envoyé à New York par Samsung. Pensant qu'il part pour être photographe, il enregistre son contact sous le nom de « Grand Bienfaiteur ». Chen Tzu-hao a ensuite transformé la publicité, ce que les créateurs cherchent le plus à cacher, en sa marque de fabrique avec une phrase : « Passons directement au placement de produit ! ». En endossant seul les rôles de scénariste, réalisateur et monteur, il a atteint 1,54 million d'abonnés ; sa chaîne a franchi le cap du million en 2018. Pourtant, il déteste la solitude et aspire à une équipe, tandis que ses longs formats de divertissement qu'il s'obstine à produire se retrouvent sur la piste la plus durement frappée par l'écrasement des vidéos courtes."
 date: 2026-05-13
 category: 'People'
 tags:
   [
-    'YouTubeur',
+    'YouTuber',
     'Création vidéo',
-    'Culture numérique',
+    'Culture Internet',
     'Roi du placement de produit',
-    'A-Fu (Teng Fu-ju)',
-    'SevenFat',
+    'Deng Fu-ju',
+    'July Half',
     'Savannah College of Art and Design',
   ]
 subcategory: '數位與媒體'
@@ -26,10 +26,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:七月半.jpeg'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/Howhow.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'eefa7d218d'
 sourceContentHash: 'sha256:25c8ad9313478f48'
 sourceBodyHash: 'sha256:d75a906a8210150b'
-translatedAt: '2026-09-18T13:17:12.106657+00:00'
+translatedAt: '2026-12-19T11:40:53.821679+00:00'
 ---
 
 > **Aperçu en 30 secondes :** Chen Tzu-hao (Howhow) a fait l’une des choses les plus contre-intuitives de l’histoire de YouTube à Taïwan. Tandis que les autres s’ingéniaient à dissimuler les placements de produit, lui a affiché en grands caractères : « Passons directement au placement de produit ! », transformant ce que les créateurs trouvent le plus embarrassant en marque de fabrique. Seul, comme scénariste, réalisateur, acteur et monteur, il a porté la chaîne HowFun jusqu’à 1,54 million d’abonnés et 760 millions de vues. Mais cette histoire recèle trois contradictions auxquelles vous n’avez peut-être pas pensé : son « placement de produit honnête », salué par le public, correspond précisément au mécanisme trompeur que la recherche décrit comme une publicité qui ne ressemble pas à une publicité ; son « équipe d’une seule personne » est une étiquette collée par les autres, alors que lui-même déteste la solitude et a toujours voulu une équipe ; et les vidéos longues à coût élevé auxquelles il tient se situent justement sur la voie la plus durement compressée par les vidéos courtes. Cet article raconte comment un créateur tient son propre rythme, au moment même où cette persévérance devient de plus en plus chère.

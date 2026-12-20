@@ -1,16 +1,16 @@
 ---
-title: 'Facebook: Từ cuộc trộm cây hoang dại đến lưỡi kiếm hai mặt của dân chủ kỹ thuật số, xác định tọa độ xanh lam của xã hội hai mươi năm Đài Loan'
-description: 'Năm 2009 《Happy Farm》 gây bốn loạn trộm cây tại Đài Loan; năm 2014 nó trở thành thần kinh huy động Phong trào Hoa Hướng Dương. Facebook trải qua hai vai trò tại Đài Loan là "cơ sở hạ tầng" và "chiến trường nhận thức", năm 2025 các tranh cãi kiểm duyệt lại thêm một cái tên: điểm khởi hành của dân tị nạn FB.'
+title: 'Facebook: Từ cơn sốt "trộm rau" đến con dao hai lưỡi của dân chủ kỹ thuật số, định nghĩa tọa độ xanh cho hai thập kỷ mạng xã hội Đài Loan'
+description: 'Được thành lập tại ký túc xá Harvard vào năm 2004, Facebook đã tiếp cận mọi lứa tuổi tại Đài Loan thông qua trò chơi "Happy Farm" vào năm 2009, và trở thành nền tảng huy động cho việc truyền phát trực tiếp cũng như quyên góp nhu yếu phẩm trong phong trào Hoa hướng dương năm 2014. Sau khi văn phòng Meta Đài Loan được thành lập vào năm 2015 và chuyển đến Nam Sơn Plaza tại Đài Bắc vào năm 2019, các sự kiện như chiến dịch của Đế Ba, nghi vấn mua chuộc các trang fanpage và tranh cãi về thuật toán đã khiến nền tảng này vừa là quảng trường thảo luận công cộng, vừa là tiền tuyến của chiến tranh nhận thức. Những tranh cãi về kiểm duyệt vào năm 2025 đã gây ra làn sóng di cư của khoảng 20.000 người dùng rời bỏ Facebook; mặc dù tỷ lệ tiếp cận vào cuối năm vẫn vượt quá 75%, nhưng thị phần đã liên tục sụt giảm so với mức 61% của năm 2022.'
 date: 2026-05-01
 category: 'Technology'
 tags:
   [
     'Facebook',
-    'Phương tiện truyền thông xã hội',
+    'Mạng xã hội',
     'Dân chủ kỹ thuật số',
-    'Phong trào Hoa Hướng Dương',
+    'Phong trào Hoa hướng dương',
     'Chiến tranh nhận thức',
-    'Thông tin sai lệch',
+    'Tin giả',
   ]
 subcategory: '社群與數位文化'
 author: 'Taiwan.md Contributors'
@@ -21,10 +21,10 @@ readingTime: 28
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/Facebook.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:79e35442d2cf14fd'
 sourceBodyHash: 'sha256:5ed7f28c852729fe'
-translatedAt: '2026-08-09T10:41:15+08:00'
+translatedAt: '2026-12-18T14:52:50.548520+00:00'
 ---
 
 > **Tổng quan 30 giây:**

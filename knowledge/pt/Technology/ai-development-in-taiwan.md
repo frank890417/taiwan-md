@@ -1,338 +1,338 @@
 ---
-title: 'A ascensão da nação-ilha de IA: a estrutura de políticas de inteligência artificial de Taiwan'
-description: 'Uma nação-ilha que responde com a "Estratégia de Grande Estratégia para Pequeno País de IA", após o AlphaGo derrotar Lee Sedol por 4 a 1 em 2016, apresentou em 2017 um plano de nível nacional com investimento previsto de cerca de NT$16 bilhões; em 2018, a Escola de Inteligência Artificial de Taiwan iniciou atividades e as universidades National Taiwan University, National Tsing Hua University, National Chiao Tung University e National Cheng Kung University estabeleceram quatro centros de pesquisa em inovação de IA; a TSMC fabrica chips para gigantes de IA como a NVIDIA, transformando a vantagem em semicondutores em indispensabilidade na cadeia de suprimentos. O Plano de Ação de IA 2.0 visa, até 2026, aumentar benefícios e valor de produção em mais de NT$250 bilhões; a "Lei Básica de Inteligência Artificial" foi aprovada em terceira leitura em dezembro de 2025. Em menos de dez anos, construiu-se um ecossistema do chip à aplicação, mas a escassez de talentos de alto nível e tensões regulatórias de dados permanecem sem solução, tornando este caminho incompleto.'
+title: 'A Ascensão da Nação de IA: A Estrutura de Políticas da Inteligência Artificial em Taiwan'
+description: 'Um país que responde com uma "Grande Estratégia para uma Pequena Nação de IA": após a derrota de Lee Sedol pelo AlphaGo em 2016, Taiwan lançou planos nacionais em 2017 com investimento de NT$16 bilhões, fundou a Escola de IA e centros de pesquisa, e tornou-se indispensável na cadeia de suprimentos global via TSMC.'
 date: 2026-03-19
 category: 'Technology'
 tags:
   [
-    'Inteligência artificial',
+    'Inteligência Artificial',
     'Políticas de IA',
     'Semicondutores',
-    'Políticas tecnológicas',
-    'Transformação digital',
+    'Política Tecnológica',
+    'Transformação Digital',
     'Inovação',
   ]
 subcategory: '人工智慧'
 author: 'Taiwan.md'
 featured: true
-lastVerified: 2026-03-19
+lastVerified: 2026-12-18
 lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/AI發展.md'
-sourceCommitSha: '02a02dd2a7'
-sourceContentHash: 'sha256:a7c10594c7b6fcd2'
-sourceBodyHash: 'sha256:9bf66f1bef15c614'
-translatedAt: '2026-12-16T07:42:00.577525+00:00'
+sourceCommitSha: 'd5f49a444c'
+sourceContentHash: 'sha256:1c20959a1fe94ad1'
+sourceBodyHash: 'sha256:de03570f15136828'
+translatedAt: '2026-12-19T15:38:43+08:00'
 ---
 
-# A Ascensão da Ilha da IA: O Arcabouço de Políticas de Inteligência Artificial de Taiwan
+# A Ascensão da Nação de IA: A Estrutura de Políticas da Inteligência Artificial em Taiwan
 
-## Visão geral em 30 segundos
+> **Resumo em 30 segundos:** Taiwan adota uma "Grande Estratégia para uma Pequena Nação de IA", aproveitando sua vantagem na fabricação de semicondutores e sua cadeia industrial de TIC completa. Após o impacto do AlphaGo em 2016, o país acelerou planos nacionais de IA, estabeleceu a Escola de Inteligência Artificial de Taiwan e centros de pesquisa de inovação, e lançou o "Plano de Ação de IA 2.0", visando tornar-se um polo de aplicações de IA e formação de talentos na Ásia-Pacífico. Diante da competição global, Taiwan utiliza sua tecnologia de semicondutores — a "Montanha Sagrada da Proteção Nacional" — como base para desenvolver chips de IA e vantagens em computação de borda (edge computing).
 
-Taiwan adota no campo da inteligência artificial a "estratégia de grande nação para pequeno país em IA", aproveitando a vantagem na fabricação de semicondutores e a cadeia completa da indústria TIC, e a partir de 2016, após o choque do AlphaGo, lançou rapidamente planos nacionais de promoção de IA. Estabeleceu a Escola de Inteligência Artificial de Taiwan, criou centros de pesquisa em inovação de IA, impulsionou o "Plano de Ação de IA 2.0", com o objetivo de tornar-se polo de aplicações de IA e formação de talentos na região Ásia-Pacífico. Face à competição global em IA, Taiwan baseia-se na tecnologia de semicondutores da "montanha sagrada de proteção do país" para desenvolver chips de IA e vantagem em computação de borda.
+**Palavras-chave**: Estratégia de Pequena Nação de IA, Vantagem em Semicondutores, Formação de Talentos, Industrialização da IA, Computação de Borda
 
-**Palavras-chave**: estratégia de pequeno país em IA, vantagem em semicondutores, formação de talentos, IA na indústria, computação de borda
+## A Lição do AlphaGo: O Momento Crucial do Despertar da IA em Taiwan
 
-## A lição do AlphaGo: momento-chave do despertar de Taiwan para a IA
+### O Ponto de Inflexão Histórico de 2016
 
-### O ponto de viragem histórico de 2016
+Em março de 2016, o AlphaGo, do Google DeepMind, derrotou o mestre profissional Lee Sedol por quatro a um. Este "combate entre homem e máquina" não apenas chocou o mundo, mas serviu como o despertar fundamental para o desenvolvimento da IA em Taiwan. Quando o mundo testemunhou a IA vencer um dos maiores especialistas humanos em um jogo de estratégia complexo, o setor tecnológico de Taiwan percebeu: isso não era apenas evolução técnica, mas a "Quarta Revolução Industrial", capaz de alterar o cenário da competição industrial global.
 
-Em março de 2016, o AlphaGo do Google DeepMind derrotou o principal jogador profissional Lee Sedol por quatro a um. Essa "batalha homem-máquina" não apenas chocou o mundo, como se tornou o momento-chave de iluminação para o desenvolvimento de IA em Taiwan. Quando o mundo testemunhou a IA vencer pela primeira vez um mestre humano num jogo complexo de estratégia, o setor tecnológico de Taiwan começou a perceber: não se tratava apenas de evolução tecnológica, mas de uma "quarta revolução industrial" capaz de alterar o panorama competitivo global da indústria.
+O significado do AlphaGo reside no fato de que ele provou que o potencial do aprendizado profundo (_deep learning_) e do _big data_ superava as expectativas, mostrando que a IA já poderia lidar com decisões complexas. Isso sinalizou que a tecnologia de laboratório caminharia para aplicações industriais e soou um alerta para Taiwan: "ou se transforma, ou ficará para trás".
 
-O significado múltiplo do AlphaGo reside em: ter provado que o potencial da aprendizagem profunda e dos grandes dados superava as expectativas; ter demonstrado que a IA já consegue lidar com decisões complexas; ter prenunciado que a tecnologia de laboratório caminharia para aplicações industriais; e ter soado para Taiwan o alarme de "quem não se transformar ficará para trás".
+### O Momento de Despertar da IA em Taiwan
 
-### O momento de despertar de Taiwan para a IA
+Após o evento AlphaGo, o governo e a indústria de Taiwan rapidamente chegaram a um consenso: **Taiwan não poderia perder esta onda de IA**. Em agosto de 2017, o Ministro da Ciência e Tecnologia, Chen Liang-chi (陳良基), propôs a "Grande Estratégia para uma Pequena Nação de IA", com previsão de investimento de cerca de NT$16 bilhões em quatro ou cinco anos. Em janeiro de 2018, o Executivo lançou o "Plano de Ação de IA de Taiwan".[^2][^3] Esta decisão baseou-se em uma percepção clara: embora Taiwan seja um país pequeno, possui vantagens tecnológicas e uma posição estratégica únicas.
 
-Após o evento AlphaGo, governo e indústria de Taiwan formaram rapidamente consenso: **Taiwan não pode perder esta onda de IA**. Em agosto de 2017, o ministro da Ciência e Tecnologia Chen Liang-gee (陳良基) apresentou a "estratégia de grande nação para pequeno país em IA", prevendo investimento de cerca de NT$16 bilhões em quatro a cinco anos. Em janeiro de 2018, o Yuan Executivo lançou o "Plano de Ação de IA de Taiwan".[^2][^3] Essa decisão baseou-se num reconhecimento claro: embora Taiwan seja um pequeno país, possui vantagens tecnológicas únicas e posição estratégica.
+## A Vantagem Única da IA de Taiwan: A Base Estratégica do Ecossistema de Semicondutores
 
-## Vantagens únicas da IA de Taiwan: base estratégica do ecossistema de semicondutores
+### A Vantagem Natural do Ecossistema de Semicondutores
 
-### Vantagem natural do ecossistema de semicondutores
+A maior vantagem competitiva no desenvolvimento da IA em Taiwan provém de sua capacidade de fabricação de semicondutores, líder mundial. A **TSMC (台積電)** não é apenas a maior fundição de semicondutores do mundo, mas também uma parceira crucial na fabricação de chips de IA:
 
-A maior vantagem competitiva do desenvolvimento de IA em Taiwan provém da capacidade de fabricação de semicondutores líder mundial. **A TSMC (台積電)** não é apenas a maior fábrica de fundição de wafers do mundo, mas também parceira-chave na fabricação de chips de IA:
+A TSMC fabrica chips de alta tecnologia para gigantes da IA como NVIDIA, Google e Apple; assim, a vantagem em semicondutores traduz-se diretamente em indispensabilidade na cadeia de suprimentos de IA. Com base nisso, as empresas taiwanesas expandiram-se em três direções: chips de IA de borda de baixo consumo, aplicações inteligentes de IoT (AIoT) e infraestrutura de computação em tempo real 5G+IA, criando um "efeito multiplicador de Semicondutores × IA".
 
-A TSMC assume a fundição de chips de alta gama para gigantes de IA como NVIDIA, Google, Apple; a vantagem em semicondutores converte-se diretamente em indispensabilidade na cadeia de suprimentos de IA. Sobre essa base, fabricantes taiwaneses estendem-se em três direções: chips de IA de baixo consumo para borda, aplicações inteligentes AIoT e infraestrutura de computação em tempo real 5G+IA, formando "efeito multiplicador de semicondutores × IA".
+### A Cadeia Ecológica Completa da Indústria de TIC
 
-### Cadeia completa do ecossistema industrial TIC
+Taiwan possui uma cadeia industrial de TIC (Tecnologia da Informação e Comunicação) completa, desde o design de chips até a integração de sistemas, o que oferece condições privilegiadas para a industrialização da IA:
 
-Taiwan possui cadeia completa da indústria TIC (tecnologia da informação e comunicação), do design de chips à integração de sistemas, proporcionando condições ímpares para a industrialização da IA:
+| Segmento Industrial        | Empresas Representativas  | Aplicações de IA                              |
+| :------------------------- | :------------------------ | :-------------------------------------------- |
+| **Design de Chips**        | MediaTek, Realtek         | Chips dedicados à IA, NPU                     |
+| **Fabricação de Wafers**   | TSMC, UMC                 | Chips de IA em processos avançados            |
+| **Encapsulamento e Teste** | ASE, Powertech            | Encapsulamento e teste de chips de IA         |
+| **Montagem de Sistemas**   | Foxconn, Quanta, Inventec | Servidores de IA, dispositivos de borda       |
+| **Aplicações de Software** | Trend Micro, ITRI         | Cibersegurança de IA, aplicações inteligentes |
 
-| Elo industrial             | Empresas representativas                         | Aplicação em IA                                |
-| -------------------------- | ------------------------------------------------ | ---------------------------------------------- |
-| **Design de chips**        | MediaTek (聯發科), Realtek (瑞昱)                | Chips dedicados a IA, NPU                      |
-| **Fabricação de wafers**   | TSMC (台積電), UMC (聯電)                        | Chips de IA em processos avançados             |
-| **Encapsulamento e teste** | ASE (日月光), Powertech (力成)                   | Encapsulamento e teste de chips de IA          |
-| **Montagem de sistemas**   | Foxconn (鴻海), Quanta (廣達), Inventec (英業達) | Servidores de IA, equipamentos de borda        |
-| **Aplicações de software** | Trend Micro (趨勢科技), III (資策會)             | Cibersegurança com IA, aplicações inteligentes |
+## Estratégia Nacional: A Estrutura de Políticas da "Grande Estratégia para uma Pequena Nação de IA"
 
-## Estratégia nacional: arquitetura política da "estratégia de grande nação para pequeno país em IA"
-
-### Primeira fase: período de fundação (2017-2020)
+### Primeira Fase: Período de Fundação (2017-2020)
 
 **Plano de Ação de IA de Taiwan (2018-2021)**[^1]
 
-- **Orçamento**: planejado investimento anual de NT$9 a 10 bilhões[^3]
-- **Cinco grandes estratégias**: talentos de IA, tecnologia, cenários de aplicação, indústria,制度
+- **Orçamento**: Planejado com investimento anual de NT$9 a 10 bilhões[^3]
+- **Cinco Grandes Estratégias**: Talentos, Tecnologia, Ambientes, Indústria e Instituições de IA.
 
-**Principais realizações de construção:**
+**Principais Resultados da Construção:**
 
 1. **Escola de Inteligência Artificial de Taiwan** (fundada em 2018)
-   - Impulsionada pelo presidente da Academia Sinica Liao Jun-zhi (廖俊智), acadêmico da Academia Sinica e professor da cátedra Bill Gates de Harvard Kung Hsiang-chung (孔祥重), pesquisador da Academia Sinica Chen Sheng-wei (陳昇瑋) e outros; iniciou aulas em janeiro de 2018[^4]
-   - Estabeleceu modelo de formação de talentos em IA com cooperação indústria-academia
+   - Impulsionada por figuras como o presidente do Academia Sinica, Liao Chun-chih (廖俊智), o acadêmico da Academia Sinica e professor na Universidade de Harvard, Kung Hsiang-jung (孔祥重), e o pesquisador Chen Sheng-wei (陳昇瑋); as aulas começaram em janeiro de 2018[^4].
+   - Estabeleceu um modelo de formação de talentos de IA por meio da cooperação entre academia e indústria.
 
-2. **Centros de Pesquisa em Inovação de IA**
-   - Ministério da Ciência e Tecnologia criou a partir de 2018 quatro centros de pesquisa em inovação de IA na NTU (台大), NTHU (清大), NCTU (交大) e NCKU (成大)[^5]
-   - Projetos de pesquisa em cooperação indústria-academia
+2. **Centros de Pesquisa de Inovação em IA**
+   - Desde 2018, o Ministério da Ciência e Tecnologia estabeleceu quatro centros de pesquisa de inovação em IA nas universidades de NTU, NTHU, NYCU e NCKU[^5].
+   - Projetos de pesquisa colaborativos entre universidade e indústria.
 
-3. **Plano de Hospitais de Ensino com IA**
-   - Participação do Hospital da NTU (台大醫院), Hospital Chang Gung (長庚醫院) e outros
-   - Desenvolvimento de aplicações médicas de IA e governança de dados
+3. **Projeto de Hospitais de Ensino em IA**
+   - Participação do Hospital Universitário de NTU, Hospital Chang Gung, entre outros.
+   - Desenvolvimento de aplicações de IA médica e governança de dados.
 
-### Segunda fase: Plano de Ação de IA 2.0 (2023-2026)
+### Segunda Fase: Plano de Ação de IA 2.0 (2023-2026)
 
 **Plano de Ação de IA 2.0**[^1]
 
-- **Objetivo geral**: benefícios da introdução de IA na indústria e aumento do valor de produção de software e hardware de IA superior a NT$250 bilhões[^1]
-- **Áreas prioritárias**: saúde de precisão, manufatura inteligente, cidades inteligentes, governança digital
+- **Objetivo Geral**: Aumentar os benefícios da introdução da IA na indústria e o valor de produção de hardware e software de IA em mais de NT$250 bilhões[^1] (período do plano de 2023 a 2026; os números oficiais de encerramento até dezembro de 2026 ainda aguardam publicação).
+- **Áreas de Foco**: Saúde de precisão, manufatura inteligente, cidades inteligentes e governança digital.
 
-**Desenvolvimentos inovadores:**
+**Desenvolvimentos Disruptivos:**
 
-1. **Cooperação internacional em IA**
-   - Estabelecimento de parcerias de cooperação em IA com EUA, Japão, UE
-   - Participação na formulação de padrões internacionais de IA
+1. **Cooperação Internacional em IA**
+   - Estabelecimento de parcerias de IA com os EUA, Japão e a União Europeia.
+   - Participação na definição de padrões internacionais de IA.
 
-2. **Aceleração da IA na indústria**
-   - Indústria manufatureira tradicional adota transformação com IA
-   - Aplicações de IA em serviços financeiros, varejo, logística
+2. **Aceleração da Industrialização da IA**
+   - Transformação digital da manufatura tradicional através da IA.
+   - Aplicações de IA nos setores de serviços, como finanças, varejo e logística.
 
-3. **Aperfeiçoamento do ambiente regulatório**
-   - Revisão da Lei de Proteção de Dados Pessoais
-   - Publicação de diretrizes éticas de IA
-   - Estabelecimento de mecanismo sandbox
+3. **Melhoria do Ambiente Regulatório**
+   - Revisão da Lei de Proteção de Dados Pessoais.
+   - Publicação de diretrizes éticas para IA.
+   - Criação de mecanismos de _sandbox_ regulatório.
 
-## Cinco grandes áreas estratégicas da IA de Taiwan
+## Os Cinco Domínios Estratégicos da IA em Taiwan
 
-### 1. Saúde de precisão: pioneira global em IA médica
+### 1. Saúde de Precisão: Pioneirismo Global em IA Médica
 
-Taiwan combina grandes dados do seguro saúde nacional e sistema médico de qualidade, possuindo vantagens únicas no campo de IA médica:
+Taiwan combina o grande banco de dados do Seguro Nacional de Saúde com um sistema médico de alta qualidade, possuindo uma vantagem única na área de IA médica:
 
-**Resultados representativos:**
+**Resultados Representativos:**
 
-- **Hospital da NTU**: em cooperação com fabricantes tecnológicos e farmacêuticos desenvolveu software de diagnóstico assistido por IA para retinopatia diabética, com precisão superior a 95%[^6]
-- **AetherAI (雲象科技)**: patologia digital e IA em imagem médica; sistema de gestão de imagens de patologia digital obteve certificação FDA dos EUA[^7]
+- **Hospital Universitário de NTU**: Colaboração com empresas tecnológicas e farmacêuticas para desenvolver software de diagnóstico assistido por IA para retinopatia diabética, com precisão superior a 95%[^6].
+- **CloudMile (雲象科技)**: IA para patologia digital e imagens médicas; seu sistema de gestão de imagens de patologia digital já obteve certificação da FDA dos EUA[^7].
 
-**Vantagens competitivas:**
+**Vantagens Competitivas:**
 
-- Base de dados do seguro saúde que cobre toda a população
-- Sistema médico de alta qualidade
-- Ambiente regulatório relativamente aberto
+- Banco de dados do seguro nacional que cobre toda a população.
+- Sistema médico de alta qualidade.
+- Ambiente regulatório relativamente aberto.
 
-### 2. Manufatura inteligente: prática taiwanesa da Indústria 4.0
+### 2. Manufatura Inteligente: A Prática de Taiwan na Indústria 4.0
 
-A indústria manufatureira de Taiwan possui vantagens em usinagem de precisão e controle de qualidade; a introdução de IA já trouxe aumento quantificável de competitividade:
+A indústria manufatureira de Taiwan possui vantagens em processamento de precisão e controle de qualidade; a introdução da IA trouxe um aumento mensurável na competitividade:
 
-**Casos de aplicação:**
+**Casos de Aplicação:**
 
-- **TSMC**: IA otimiza processo de wafers, eleva rendimento
-- **Foxconn**: inspeção de qualidade com IA em fábricas inteligentes
-- **Delta Electronics (台達電)**: soluções de controle industrial com IA
+- **TSMC**: Otimização de processos de fabricação de wafers via IA para aumentar o rendimento (_yield_).
+- **Foxconn**: Inspeção de qualidade por IA em fábricas inteligentes.
+- **Delta Electronics**: Soluções de controle industrial baseadas em IA.
 
-**Características técnicas:**
+**Características Técnicas:**
 
-- Computação de borda combinada a controle de processo
-- Inspeção de qualidade por visão computacional
-- Sistemas de manutenção preditiva
+- Computação de borda combinada com controle de processo.
+- Inspeção de qualidade por visão computacional.
+- Sistemas de manutenção preditiva.
 
-### 3. Cidades inteligentes: laboratório inovador de governança digital
+### 3. Cidades Inteligentes: Experimentos de Inovação em Governança Digital
 
-Taiwan tem alta densidade urbana e infraestrutura digital completa, tornando-se melhor campo de testes para aplicações de IA em cidades inteligentes:
+A alta densidade urbana e a infraestrutura digital avançada de Taiwan tornam o país um campo de testes ideal para aplicações de IA em cidades inteligentes:
 
-Por exemplo, em 2015 a Prefeitura de Tainan e a Far EasTone (遠傳電信) lançaram o "Plano Insígnia de Cidade Inteligente 4G de Tainan", com meta de vinte aplicações em três anos.[^8]
+Por exemplo, em 2015, o governo da cidade de Tainan e a Chunghwa Telecom lançaram o "Projeto Flagship de Cidade Inteligente 4G de Tainan", com o objetivo de implementar vinte aplicações em três anos.[^8]
 
-### 4. Tecnologia financeira: inovação revolucionária do sandbox regulatório
+### 4. Fintech: Avanços em Sandboxes Regulatórios
 
-A Comissão de Supervisão Financeira de Taiwan estabeleceu o regime de "sandbox regulatório", fornecendo ambiente de teste para inovação em FinTech e IA financeira:
+A Autoridade de Supervisão Financeira (FSC) de Taiwan estabeleceu o sistema de "Sandbox Regulatório" para fornecer um ambiente de teste para inovações financeiras e de IA (_FinTech_):
 
-**Aplicações inovadoras:**
+**Aplicações Inovadoras:**
 
-- **Controle de risco com IA**: pontuação de crédito, detecção de lavagem de dinheiro
-- **Consultoria de investimento inteligente**: recomendações personalizadas de investimento
-- **Tecnologia de seguros**: automação de sinistros, recomendação de apólices
+- **Controle de Risco por IA**: Pontuação de crédito e detecção de lavagem de dinheiro.
+- **Consultoria de Investimento Inteligente**: Recomendações de investimento personalizadas.
+- **Insurtech**: Automação de sinistros e recomendação de apólices.
 
-### 5. Tecnologia agrícola: modelo taiwanês de agricultura de precisão
+### 5. Tecnologia Agrícola: O Modelo de Agricultura de Precisão de Taiwan
 
-Combinando sensores IoT e análise de IA, Taiwan desenvolveu soluções inteligentes adequadas à agricultura de precisão em pequena escala:
+Combinando sensores IoT e análise de IA, Taiwan desenvolveu soluções inteligentes adequadas para a agricultura de precisão em pequena escala:
 
-**Destaques técnicos:**
+**Destaques Tecnológicos:**
 
-- **Diagnóstico de pragas e doenças por IA**: reconhecimento de imagens de culturas
-- **Estufas inteligentes**: controle automático de parâmetros ambientais
-- **Previsão de venda de produtos agrícolas**: previsão de demanda e análise de preços
+- **Diagnóstico de Pragas por IA**: Reconhecimento de imagens de culturas.
+- **Estufas Inteligentes**: Controle automático de parâmetros ambientais.
+- **Previsão de Vendas Agrícolas**: Previsão de demanda e análise de preços.
 
-## Formação de talentos: engenharia fundamental do desenvolvimento de IA em Taiwan
+## Formação de Talentos: O Trabalho Fundamental para o Desenvolvimento da IA em Taiwan
 
-### Escola de Inteligência Artificial de Taiwan: formação de talentos orientada para a indústria
+### Escola de Inteligência Artificial de Taiwan: Formação Orientada para a Indústria
 
-O plano de formação de talentos liderado pela Escola de Inteligência Artificial de Taiwan criou modelo único de treinamento "engenheiro + IA":
+Liderado pela Escola de Inteligência Artificial de Taiwan, este programa de formação criou um modelo único de treinamento "Engenheiro + IA":
 
-**Características do treinamento:**
+**Características do Treinamento:**
 
-- **Orientado para a indústria**: currículo diretamente conectado às necessidades das empresas
-- **Foco em prática**: projetos de conclusão vinculados a temas reais das empresas
-- **Canais diversos**: turma de líderes técnicos, turma de gestores
+- **Orientação Industrial**: Os cursos atendem diretamente às necessidades das empresas.
+- **Foco na Prática**: Os projetos finais são vinculados a problemas reais enfrentados pelas empresas.
+- **Canais Diversificados**: Turmas para líderes técnicos e turmas para gestores.
 
-### Centros de Pesquisa em Inovação de IA nas universidades
+### Centros de Pesquisa de Inovação em IA nas Universidades
 
-O Ministério da Ciência e Tecnologia criou a partir de 2018 centros de pesquisa em inovação de IA em quatro universidades, com divisão de trabalho:[^5]
+Desde 2018, o Ministério da Ciência e Tecnologia estabeleceu centros de pesquisa de inovação em IA em quatro universidades, com divisões específicas:[^5]
 
-| Universidade                         | Centro de Pesquisa                   | Área responsável                               |
-| ------------------------------------ | ------------------------------------ | ---------------------------------------------- |
-| **Universidade Nacional de Taiwan**  | Centro de Pesquisa em Inovação de IA | Tecnologia central de IA, biotecnologia médica |
-| **Universidade Nacional Tsing Hua**  | Centro de Pesquisa em Inovação de IA | Manufatura inteligente                         |
-| **Universidade Nacional Chiao Tung** | Centro de Pesquisa em Inovação de IA | Serviços inteligentes                          |
-| **Universidade Nacional Cheng Kung** | Centro de Pesquisa em Inovação de IA | Biotecnologia médica                           |
+| Universidade                              | Centro de Pesquisa                   | Área de Responsabilidade                             |
+| :---------------------------------------- | :----------------------------------- | :--------------------------------------------------- |
+| **Universidade Nacional de Taiwan (NTU)** | Centro de Pesquisa de Inovação em IA | Tecnologias centrais de IA, biotecnologia e medicina |
+| **Universidade de Tsing Hua (NTHU)**      | Centro de Pesquisa de Inovação em IA | Manufatura inteligente                               |
+| **Universidade de Jiaotong (NYCU)**       | Centro de Pesquisa de Inovação em IA | Serviços inteligentes                                |
+| **Universidade de Sucesso (NCKU)**        | Centro de Pesquisa de Inovação em IA | Biotecnologia e medicina                             |
 
-### Atração de talentos internacionais
+### Atração de Talentos Internacionais
 
-Taiwan atrai talentos internacionais em IA através de múltiplos mecanismos:
+Taiwan utiliza diversos mecanismos para atrair talentos internacionais de IA:
 
-- **Plano de Acadêmicos Yushan (玉山學者計畫)**: atrai acadêmicos de topo em IA para Taiwan
-- **Lei de Atração e Emprego de Profissionais Estrangeiros (外國專業人才延攬及僱用法)**: flexibiliza permissões de trabalho para talentos em IA
-- **Visto para startups (新創簽證)**: incentiva equipes internacionais de IA a empreender em Taiwan
+- **Programa de Acadêmicos Yu Shan**: Atrai acadêmicos de elite de IA para Taiwan.
+- **Lei de Recrutamento e Emprego de Profissionais Estrangeiros**: Flexibilização de permissões de trabalho para talentos de IA.
+- **Visto de Startup**: Incentivo para equipes internacionais de IA virem empreender em Taiwan.
 
-## Aplicações industriais: implementação da IA em Taiwan
+## Aplicações Industriais: A Implementação Prática da IA em Taiwan
 
-### Ecossistema de startups de IA
+### Ecossistema de Startups de IA
 
 O número de startups de IA em Taiwan cresceu significativamente desde 2016:
 
-**Startups representativas de IA:**
+**Startups de IA Representativas:**
 
 1. **Appier (沛星互動科技)**
-   - Frequentemente rotulada como "primeiro unicórnio de Taiwan"[^9]
-   - Listada na Bolsa de Tóquio em março de 2021[^10]
-   - Negócios abrangem inteligência artificial e análise de dados
+   - Frequentemente chamada de "o primeiro unicórnio de Taiwan".[^9]
+   - Listada na Bolsa de Valores de Tóquio em março de 2021.[^10]
+   - Atua em inteligência artificial e análise de dados.
 
-2. **AetherAI (雲象科技)**
-   - Patologia digital e IA em imagem médica
-   - Sistema de gestão de imagens de patologia digital obteve certificação FDA dos EUA e IVDR da UE[^7]
+2. **CloudMile (雲象科技)**
+   - IA para patologia digital e imagens médicas.
+   - Seu sistema de gestão de imagens de patologia digital obteve certificações da FDA dos EUA e do IVDR da União Europeia.[^7]
 
-### Transformação em IA das grandes empresas
+### Transformação Digital de Grandes Empresas
 
-Grandes empresas tradicionais de Taiwan já adotam IA em larga escala:
+Grandes empresas tradicionais de Taiwan já implementaram tecnologias de IA em larga escala:
 
-**Modelos na manufatura:**
+**Exemplos na Manufatura:**
 
-- **TSMC**: IA otimiza processos
-- **Delta Electronics**: soluções de economia de energia com IA
-- **AUO (友達光電)**: inspeção de qualidade com IA
+- **TSMC**: Otimização de processos via IA.
+- **Delta Electronics**: Soluções de eficiência energética com IA.
+- **AUO (友達光電)**: Inspeção de qualidade por IA.
 
-**Inovação em serviços:**
+**Inovação nos Serviços:**
 
-- **Chunghwa Telecom (中華電信)**: atendimento ao cliente com IA, otimização de rede
-- **Cathay Financial (國泰金控)**: gestão financeira com IA, controle de risco
-- **7-Eleven (統一超商)**: reposição com IA, análise de comportamento do consumidor
+- **Chunghwa Telecom**: Atendimento ao cliente por IA e otimização de rede.
+- **Cathay Financial Holding**: Gestão de patrimônio e controle de risco via IA.
+- **7-Eleven (統一超商)**: Reposição de estoque e análise de comportamento do consumidor via IA.
 
-## Cooperação internacional: conexões globais da IA de Taiwan
+## Cooperação Internacional: A Conexão Global da IA de Taiwan
 
-### Cooperação Taiwan-EUA em IA
+### Cooperação de IA entre Taiwan e EUA
 
-**Principais projetos de cooperação:**
+**Principais Itens de Cooperação:**
 
-- **Chips de IA para semicondutores**: cooperação profunda com gigantes tecnológicos dos EUA
-- **Cibersegurança com IA**: combate conjunto a ameaças cibernéticas
-- **IA médica**: certificação FDA e intercâmbio técnico
+- **Chips de IA para Semicondutores**: Colaboração profunda com gigantes tecnológicos dos EUA.
+- **Cibersegurança de IA**: Combate conjunto a ameaças cibernéticas.
+- **IA Médica**: Intercâmbio tecnológico e certificações da FDA.
 
-### Parceria Taiwan-Japão em IA
+### Parceria de IA entre Taiwan e Japão
 
-**Áreas de cooperação:**
+**Áreas de Cooperação:**
 
-- **Manufatura inteligente**: Toyota, Panasonic conduzem P&D de IA em Taiwan
-- **Tecnologia de cuidados de longa duração**: enfrentando desafios de sociedade envelhecida
-- **IA para prevenção de desastres**: sistemas de alerta precoce de terremotos, tufões
+- **Manufatura Inteligente**: Pesquisa e desenvolvimento de IA no Taiwan por empresas como Toyota e Panasonic.
+- **Tecnologia para Cuidados de Longa Duração**: Resposta aos desafios do envelhecimento populacional.
+- **IA para Prevenção de Desastres**: Sistemas de alerta para terremotos e tufões.
 
-### Cooperação em ética de IA com a UE
+### Cooperação em Ética de IA com a União Europeia
 
-Taiwan já enviou representantes para participar de discussões relacionadas a padrões éticos de IA da UE, e publicou diretrizes éticas de IA internamente, incorporando direitos humanos e transparência nas normas de desenvolvimento de IA.
+Taiwan tem enviado representantes para discussões sobre padrões éticos de IA da UE e publicou diretrizes nacionais de ética, incorporando direitos humanos e transparência nas normas de desenvolvimento de IA.
 
-## Desafios e oportunidades: perspectivas estratégicas 2024-2030
+## Desafios e Oportunidades: Perspectivas Estratégicas 2024-2030
 
-### Principais desafios enfrentados
+### Principais Desafios Enfrentados
 
-O desenvolvimento de IA em Taiwan enfrenta quatro desafios centrais: escassez de talentos de pesquisa de alto nível em IA, com concorrência de Cingapura e China continental; tensão entre lei de proteção de dados pessoais e demanda por abertura de dados, dificultando integração de dados intersetorial; guerra tecnológica EUA-China complexifica escolhas de cadeia de suprimentos de Taiwan; velocidade desigual de adoção de IA na indústria tradicional e PMEs, criando fosso digital.
+O desenvolvimento da IA em Taiwan enfrenta quatro desafios centrais: a escassez de talentos para pesquisa avançada de IA, que compete com Singapura e a China continental; a tensão entre as regulamentações de proteção de dados pessoais e a necessidade de abertura de dados, dificultando a integração de dados intersetoriais; a guerra tecnológica entre EUA e China, que torna as escolhas da cadeia de suprimentos mais complexas; e o ritmo desigual de adoção de IA em indústrias tradicionais e pequenas e médias empresas, criando um fosso digital.
 
-### Oportunidades futuras de desenvolvimento
+### Oportunidades de Desenvolvimento Futuro
 
-A onda de IA generativa abre novo espaço para aplicações verticais; Taiwan tem melhores condições para entrar em indústrias que já possuem dados e cenários, como médica, manufatura, agricultura. Em computação de borda, a popularização do 5G e a inteligência de dispositivos IoT liberam grande demanda por chips, correspondendo exatamente às vantagens tecnológicas da TSMC e MediaTek. A tendência de reorganização da cadeia de suprimentos internacional (friend-shoring) valoriza o posicionamento de Taiwan como "parceiro confiável"; a meta de zero líquido de carbono catalisa novo mercado de otimização de eficiência energética com IA.
+A onda de IA generativa abre novos espaços para aplicações verticais; Taiwan tem as melhores condições para entrar nesses setores devido aos dados e ambientes já existentes na medicina, manufatura e agricultura. Em termos de computação de borda, a popularização do 5G e a inteligência de dispositivos IoT liberam uma enorme demanda por chips, o que corresponde perfeitamente às vantagens tecnológicas da TSMC e MediaTek. A tendência de reorganização das cadeias de suprimentos internacionais (_friend-shoring_) valoriza a posição de Taiwan como um "parceiro confiável"; além disso, as metas de emissão líquida zero impulsionam um novo mercado para a otimização da eficiência energética via IA.
 
-## Visão 2030: plano futuro da IA Taiwan
+## Visão 2030: O Plano Futuro para uma Taiwan de IA
 
-### Metas estratégicas da "IA Taiwan"
+### Objetivos Estratégicos de "Taiwan de IA"
 
-As metas quantitativas oficiais têm duas camadas: o Plano de Ação de IA 2.0 visa até 2026 que benefícios da introdução de IA na indústria e aumento do valor de produção de software e hardware de IA superem NT$250 bilhões[^1]; em 2025 o Yuan Executivo propôs "Novas Dez Grandes Construções de IA", com meta de criar NT$15 trilhões de valor de produção até 2040[^11]. A direção qualitativa foca em tornar-se centro de aplicações de IA na Ásia-Pacífico, estabelecer padrões globais de qualidade para IA + manufatura, e fortalecer capacidade de desenvolvimento sustentável através da meta de sociedade resiliente com IA.
+Existem dois níveis de objetivos quantitativos oficiais: o objetivo do Plano de Ação de IA 2.0 é aumentar os benefícios da introdução da IA na indústria e o valor de produção de hardware e software de IA em mais de NT$250 bilhões até 2026[^1] (este objetivo expirou em 2026; os números oficiais de encerramento até dezembro de 2026 ainda aguardam publicação); em 2025, o Executivo propôs as "Novas Dez Grandes Construções de IA", com o objetivo de criar um valor de produção de NT$15 trilhões até 2040[^11]. Em termos qualitativos, o foco está em tornar-se um centro de aplicações de IA na Ásia-Pacífico, estabelecer padrões globais de qualidade para "IA + Manufatura" e fortalecer a capacidade de desenvolvimento sustentável através do objetivo de uma sociedade resiliente por meio da IA.
 
-### Ações estratégicas-chave
+### Ações Estratégicas Chave
 
-1. **Construção de nuvem soberana de IA**
-   - Estabelecer recursos nacionais de computação de IA
-   - Garantir autonomia de serviços críticos de IA
+1. **Construção de Nuvem Soberana de IA**
+   - Estabelecer recursos de computação de IA em nível nacional.
+   - Garantir a autonomia de serviços essenciais de IA.
 
-2. **Aperfeiçoamento da legislação de IA**
-   - _Lei Básica de Inteligência Artificial_ aprovada em terceira leitura em 23 de dezembro de 2025, Conselho Nacional de Ciência e Tecnologia como autoridade competente[^12]
-   - Mecanismo de governança de IA interministerial
+2. **Aperfeiçoamento da Legislação de IA**
+   - A "Lei Básica de Inteligência Artificial" passou pela terceira leitura em 23 de dezembro de 2025, com o Conselho Nacional de Ciência e Tecnologia (NSTC) como autoridade competente[^12], entrando em vigor em 16 de janeiro de 2026[^13].
+   - Mecanismos de governança de IA interministeriais.
 
-3. **Aliança internacional de IA**
-   - Aprofundar parcerias de IA democráticas
-   - Promover cooperação internacional em padrões de IA
+3. **Aliança Internacional de IA**
+   - Aprofundar parcerias de IA democráticas.
+   - Promover a cooperação internacional em padrões de IA.
 
-4. **Alfabetização em IA para toda a população**
-   - Popularização da educação geral em IA
-   - Redução do fosso digital
+4. **Alfabetização de IA para Todos**
+   - Popularização da educação geral sobre IA.
+   - Mitigação do fosso digital.
 
-## Significado mundial do modelo de IA de Taiwan
+## O Significado Mundial do Modelo de IA de Taiwan
 
-O percurso de IA de Taiwan oferece um caso de referência de "estratégia de grande nação para pequeno país": através do foco na vantagem em semicondutores, fortalecimento da cooperação internacional, estabelecimento de formação de talentos orientada para a indústria, economias de médio e pequeno porte também podem firmar posicionamento indispensável no campo da IA.
+O caminho de Taiwan oferece um caso de referência para uma "Grande Estratégia para uma Pequena Nação": ao focar em vantagens de semicondutores, fortalecer a cooperação internacional e estabelecer formação de talentos orientada pela indústria, economias de médio e pequeno porte também podem estabelecer uma posição insubstituível no campo da IA.
 
-A trajetória de desenvolvimento de Taiwan revela simultaneamente outra dimensão: em diretrizes éticas de IA, marco de proteção de dados pessoais e regime de sandbox regulatório, Taiwan busca estabelecer normas para o desenvolvimento de IA com princípios democráticos e transparentes, contrastando com modelos de desenvolvimento de IA de certos países autoritários. Essa posição possui certa significância de referência nas discussões globais de governança de IA, mas a construção institucional ainda não está completa, e a eficácia aguarda observação de longo prazo.
+A trajetória de Taiwan demonstra simultaneamente outra dimensão: ao adotar diretrizes éticas de IA, estruturas de proteção de dados pessoais e sistemas de _sandbox_ regulatório, Taiwan tenta estabelecer normas para o desenvolvimento de IA baseadas em princípios democráticos e transparentes, contrastando com certos modelos de desenvolvimento de IA de países autoritários. Esta posição possui relevância nas discussões globais sobre governança de IA, embora a construção institucional ainda não esteja concluída e os resultados dependam de observação a longo prazo.
 
 ## Conclusão
 
-Do impacto causado pelo AlphaGo em 2016 à popularização da IA generativa em 2024, Taiwan levou menos de uma década para construir um ecossistema de IA que abrange desde a fabricação de chips até o cultivo de talentos e aplicações industriais. A TSMC é a principal fabricante por contrato para chips de IA como os da NVIDIA; a AI School de Taiwan tem treinado milhares de engenheiros e gestores desde 2018, e existem casos concretos de implementação em setores verticais como IA médica, manufatura inteligente e fintech.
+Do choque do AlphaGo em 2016 à popularização da IA generativa em 2024, Taiwan construiu um ecossistema de IA que abrange fabricação de chips, formação de talentos e aplicações industriais em menos de uma década. A TSMC é a principal fundição para chips de IA como os da NVIDIA; a Escola de Inteligência Artificial de Taiwan treinou milhares de engenheiros e gestores desde 2018; e há casos concretos de implementação em setores verticais como IA médica, manufatura inteligente e fintech.
 
-Este caminho ainda não está completo: há uma escassez contínua de talentos para pesquisa de IA de alto nível, a tensão entre a proteção de dados pessoais e a abertura de dados ainda não foi resolvida, e o ritmo de digitalização por IA das pequenas e médias empresas é desigual. No entanto, Taiwan já estabeleceu sua indispensabilidade na cadeia de suprimentos de IA sobre a base dos semicondutores e encontrou seu lugar nas frestas da competição tecnológica entre os EUA e a China, posicionando-se como um "parceiro democrático".
+Este caminho não está completo: ainda faltam talentos para pesquisa avançada de IA, a tensão entre proteção de dados e abertura de informações permanece, e o ritmo de digitalização das PMEs é desigual. No entanto, Taiwan já estabeleceu sua indispensabilidade na cadeia de suprimentos de IA sobre a base dos semicondutores e encontrou seu lugar no espaço entre a competição tecnológica entre EUA e China, posicionando-se como um "parceiro democrático".
 
-**Leituras complementares**:
+**Leituras Adicionadas**:
 
-- [Desenvolvimento da Inteligência Artificial em Taiwan e Estratégias Futuras: O ingresso no hardware foi garantido, onde será a próxima batalha?](/pt/technology/artificial-intelligence-development-strategy) — Um artigo sobre políticas e outro sobre histórias: os dois prêmios Nobel de IA em 2024, uma refeição no Mercado Noturno de Ningxia e as lacunas de Taiwan na camada de software.
-- [Indústria de Inteligência Artificial](/pt/technology/artificial-intelligence-industry) — O lado corporativo: como setores como medicina, manufatura e finanças estão aplicando a IA no campo de trabalho.
-- [TAIDE: 7 bilhões de parâmetros contra 175 bilhões, por que Taiwan ainda precisa criar seu próprio modelo de linguagem?](/technology/TAIDE) — O modelo de linguagem em chinês tradicional no qual o NSTC apostou, desde o início do projeto em 2023 até aplicações como Shennong e robôs de dialeto taiwanês.
-- [Wu Che-yu](/pt/people/che-yu-wu) — Como um artista de novas mídias insiste em ser um "relojoeiro" na "era da inundação de IA generativa"; uma perspectiva de criador além da indústria de IA.
-- [AI School de Taiwan](/pt/technology/taiwan-ai-academy) — Analisando a linha de produção de talentos fora da estratégia de IA do governo, através do projeto "Descida ao Mundo" de Chen Sheng-wei e da arrecadação de NT$180 milhões via financiamento coletivo.
+- [O desenvolvimento da IA em Taiwan e estratégias futuras: o ingresso no hardware foi garantido, onde será a próxima batalha?](/pt/technology/artificial-intelligence-development-strategy) — Um artigo sobre políticas versus histórias: os dois prêmios Nobel de IA de 2024, o jantar no Mercado Noturno de Ningxia e as lacunas de software em Taiwan.
+- [Indústria de Inteligência Artificial](/pt/technology/artificial-intelligence-industry) — O lado corporativo: como setores como medicina, manufatura e finanças aplicam a IA na prática.
+- [TAIDE: 7 bilhões de parâmetros contra 175 bilhões, por que Taiwan ainda faz seus próprios modelos de linguagem?](/pt/technology/taide) — O modelo de linguagem em chinês tradicional no qual o NSTC está apostando, desde o início do projeto em 2023 até aplicações como Shennong e robôs de língua taiwanesa.
+- [Wu Che-yu (吳哲宇)](/pt/people/che-yu-wu) — Como um artista de mídia nova mantém a essência de um relojoeiro na "era da inundação de IA gerativa"; uma perspectiva criativa fora da indústria de IA.
+- [Escola de Inteligência Artificial de Taiwan](/pt/technology/taiwan-ai-academy) — Analisando como a linha de produção de talentos externa ao governo compensa as lacunas, através do caso de Chen Sheng-wei e o financiamento privado de NT$180 milhões.
 
 ## Referências
 
-[^1]: [Página oficial "AI Taiwan Action Plan" do Yuan Executivo](https://english.ey.gov.tw/News3/9E5540D592A5FECD/1dec0902-e02a-49c6-870d-e77208481667) — Explicação oficial do Plano de Ação de IA de Taiwan (2018-2021); ver também [Versão aprovada do Plano de Ação de IA de Taiwan 2.0 (2023-2026)](https://digi.nstc.gov.tw/File/7C71629D702E2D89) (Conselho Nacional de Ciência e Tecnologia, fevereiro de 2023), objetivo geral "benefícios da introdução de IA na indústria e aumento do valor de produção de software/hardware de IA superior a 250 bilhões de dólares taiwaneses"
+[^1]: [Página oficial do "AI Taiwan Action Plan" do Executivo](https://english.ey.gov.tw/News3/9E5540D592A5FECD/1dec0902-e02a-49c6-870d-e77208481667) — Explicação oficial do Plano de Ação de IA de Taiwan (2018-2021); veja também [Versão aprovada do Plano de Ação de IA 2.0 (2023-2026)](https://digi.nstc.gov.tw/File/7C71629D702E2D89) (NSTC, fevereiro de 2023), objetivo geral: "aumentar os benefícios da introdução da IA na indústria e o valor de produção de hardware e software de IA em mais de NT$250 bilhões".
 
-[^2]: [Semiconductor moonshot, arena tecnológica: Chen Liang-gee: NT$16 bilhões para IA de Taiwan — Revista Visionário, 2017](https://www.gvm.com.tw/article/39819) — Ministro da Ciência e Tecnologia Chen Liang-gee apresentou em meados de agosto de 2017 "estratégia de grande nação para pequeno país em IA", prevendo investimento de cerca de NT$16 bilhões em quatro a cinco anos
+[^2]: [Semicondutores e Grande Arena Tecnológica — Chen Liang-chi: NT$16 bilhões para a IA de Taiwan — Revista View, 2017](https://www.gvm.com.tw/article/39819) — O Ministro da Ciência e Tecnologia, Chen Liang-chi, propôs em meados de agosto de 2017 a "Grande Estratégia para uma Pequena Nação de IA", com previsão de investimento de cerca de NT$16 bilhões em quatro ou cinco anos.
 
-[^3]: [Yuan Executivo lança Plano de Ação de IA, investimento anual de quase cem bilhões — TechNews, 2018-01-18](https://technews.tw/2018/01/18/taiwan-ai-operation-project-2018-2021/) — Plano de Ação de IA de Taiwan planeja investimento anual de NT$9 a 10 bilhões
+[^3]: [Executivo lança Plano de Ação de IA, investindo quase NT$10 bilhões anualmente — TechNews, 18-01-2018](https://technews.tw/2018/01/18/taiwan-ai-operation-project-2018-2021/) — O Plano de Ação de IA de Taiwan planeja um investimento anual de NT$9 a 10 bilhões.
 
-[^4]: [Visão e missão da Escola de Inteligência Artificial de Taiwan](https://aiacademy.tw/vision/) — Equipe fundadora e início das aulas em janeiro de 2018
+[^4]: [Visão e Missão da Escola de Inteligência Artificial de Taiwan](https://aiacademy.tw/vision/) — Equipe fundadora e início das aulas em janeiro de 2018.
 
-[^5]: [NTU, Tsing Hua, Chiao Tung, Cheng Kung criam centros de pesquisa em IA, Ministério da Ciência e Tecnologia investe NT$16 bilhões em 5 anos — TechNews, 2017-12-22](https://technews.tw/2017/12/22/taiwan-ai-research-center/) — Divisão dos quatro centros de pesquisa em inovação de IA: NTU tecnologia central de IA e biotecnologia médica, Cheng Kung biotecnologia médica, Tsing Hua manufatura inteligente, Chiao Tung serviços inteligentes
+[^5]: [Universidades de NTU, NTHU, NYCU e NCKU estabelecem centros de pesquisa de IA; Ministério investirá NT$16 bilhões em 5 anos — TechNews, 22-12-2017](https://technews.tw/2017/12/22/taiwan-ai-research-center/) — Divisão dos quatro centros: NTU (tecnologia central e biotecnologia/medicina), NCKU (biotecnologia/medicina), NTHU (manufatura inteligente) e NYCU (serviços inteligentes).
 
-[^6]: [Taxa de cegueira por diabetes 25 vezes maior! NTU desenvolve software de diagnóstico assistido por IA — TVBS Saúde 2.0, 2020](https://health.tvbs.com.tw/medical/325359) — Hospital da NTU desenvolve software de diagnóstico assistido por IA para retinopatia diabética, precisão superior a 95%
+[^6]: [Taxa de cegueira por diabetes é 25 vezes maior! NTU desenvolve software de diagnóstico assistido por IA — TVBS Health 2.0, 2020](https://health.tvbs.com.tw/medical/325359) — O Hospital Universitário de NTU desenvolveu software para retinopatia diabética com precisão superior a 95%.
 
-[^7]: [Disputa mercado global de patologia digital com IA de bilhões! AetherAI listada no board de inovação — TechNews, 2026-04-22](https://technews.tw/2026/04/22/aetherslide/) — Sistema de gestão de imagens de patologia digital da AetherAI obteve certificação IVDR da UE e FDA dos EUA
+[^7]: [Ataque ao mercado global de patologia digital de IA de NT$10 bilhões! CloudMile entra na bolsa — TechNews, 22-04-2026](https://technews.tw/2026/04/22/aetherslide/) — O sistema de gestão de imagens de patologia digital da CloudMile obteve certificações IVDR da UE e FDA dos EUA.
 
-[^8]: [Governo de Tainan e Far EasTone lançam plano de cidade inteligente, 20 aplicações em 3 anos — Era Digital, 2015-08-12](https://www.bnext.com.tw/article/37018/BN-2015-08-12-132525-117) — Plano Insígnia de Cidade Inteligente 4G de Tainan
+[^8]: [Governo de Tainan e Chunghwa Telecom lançam projeto de cidade inteligente; 20 aplicações em 3 anos — Digital Age, 12-08-2015](https://www.bnext.com.tw/article/37018/BN-2015-08-12-132525-117) — Projeto Flagship de Cidade Inteligente 4G de Tainan.
 
-[^9]: [Taiwan tem unicórnio? CEO da Appier responde com arrogância: não ligo se tem chifre ou não — Era Digital, 2019-11](https://www.bnext.com.tw/article/55645/about-appier-d-round) — Appier rotulada como "primeiro unicórnio de Taiwan"
+[^9]: [Surgiu um unicórnio em Taiwan? CEO da Appier responde com confiança: não importa se tem chifres ou não — Digital Age, 11-2019](https://www.bnext.com.tw/article/55645/about-appier-d-round) — Appier recebeu o título de "primeiro unicórnio de Taiwan".
 
-[^10]: [Appier — Wikipédia](https://zh.wikipedia.org/wiki/Appier) — Listada em 30 de março de 2021 no board Mothers da Bolsa de Tóquio
+[^10]: [Appier (沛星互動科技) — Wikipédia](https://zh.wikipedia.org/wiki/Appier) — Listada na seção Mothers da Bolsa de Valores de Tóquio em 30 de março de 2021.
 
-[^11]: [Cho Jung-tai: impulsiona Novas Dez Grandes Construções de IA, meta de NT$15 trilhões de valor de produção até 2040 — Agência Central de Notícias, 2025-06-20](https://www.cna.com.tw/news/aipl/202506200074.aspx) — Meta de valor de produção das Novas Dez Grandes Construções de IA
+[^11]: [Cho Jung-tai: Impulsionando as Novas Dez Grandes Construções de IA, com meta de NT$15 trilhões até 2040 — CNA, 20-06-2025](https://www.cna.com.tw/news/aipl/202506200074.aspx) — Meta de valor de produção das novas dez grandes construções de IA.
 
-[^12]: [Legislativo aprova em terceira leitura Lei Básica de Inteligência Artificial, Conselho Nacional de Ciência e Tecnologia como autoridade competente — TechNews, 2025-12-23](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — _Lei Básica de Inteligência Artificial_ aprovada em terceira leitura
+[^12]: [Legislativo aprova Lei Básica de IA em terceira leitura; NSTC será a autoridade competente — TechNews, 23-12-2025](https://technews.tw/2025/12/23/artificial-intelligence-basic-law/) — Terceira leitura da "Lei Básica de Inteligência Artificial".
+
+[^13]: [Legislativo aprova Lei Básica de IA em terceira leitura; NSTC será a autoridade competente — CNA, 23-12-2025](https://www.cna.com.tw/news/aipl/202512230036.aspx?topic=3396) — A Lei Básica de IA passou pela terceira leitura em 23 de dezembro de 2025 e entrará em vigor em 16 de janeiro de 2026.

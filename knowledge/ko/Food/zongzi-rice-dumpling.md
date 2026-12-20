@@ -1,9 +1,9 @@
 ---
-title: '종즈'
-description: '타이완 종즈는 하나의 음식이 아니라, 네 가지 다른 섬의 기억이 겹쳐진 것이다: 민난, 하카, 외성, 원주민. 한 입 베어 물 때마다 그곳은 고향으로 오는 길이다.'
+title: '종자'
+description: "대만의 단오 상징인 종자 한 알에는 네 종족의 기억이 겹쳐 있다: 남북 종자는 '남쪽은 삶고 북쪽은 찌는' 방식으로 갈리며, 선호 차이는 민족이 아닌 지역 정체성과 관련된다; 1949년 이후 후저우 종자와 광둥 종자가 외성 군민과 함께 군인 마을에 들어왔으며; 타이난 차이종은 찹쌀과 땅콩, 월도잎만으로 물에 삶는다; 파이완족의 치나부(cinavu) 등 잎으로 싼 음식은 단오와 전혀 무관하다. 2025년 북농 단오 종자 판매량이 19만 개를 돌파해 사상 최고치를 기록했다. 해마다 벌어지는 남북 종자 대결에서 다투는 것은 어느 쪽이 더 맛있는가가 아니라, 기억 속 어머니의 레시피다 — 맛의 다툼은 실은 정체성 인정의 축소판이다."
 date: 2026-04-05
 category: 'Food'
-tags: ['단오절', '식문화', '민난', '하카', '외성', '원주민', '명절음식']
+tags: ['단오절', '식문화', '민난', '객가', '외성', '원주민', '명절 음식']
 subcategory: '節慶飲食'
 author: 'Taiwan.md'
 featured: true
@@ -13,10 +13,10 @@ readingTime: 7
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Food/粽子.md'
-sourceCommitSha: 'b1a5fea00'
+sourceCommitSha: '994ab45f81'
 sourceContentHash: 'sha256:417f55638e009ac3'
 sourceBodyHash: 'sha256:0a9c845f48a278d1'
-translatedAt: '2026-11-19T01:12:11+08:00'
+translatedAt: '2026-12-19T14:04:06.756844+00:00'
 ---
 
 # 종즈

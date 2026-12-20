@@ -1,16 +1,16 @@
 ---
 title: 'Shopee: La trayectoria de expansión del imperio naranja y el juego en la sociedad digital'
-description: 'Llegada a Taiwán en 2015, Shopee desplazó a PChome con subsidios de envío gratuito y expandió su logística con 2.500 tiendas propias; ahora enfrenta la competencia de Coupang. Sin embargo, persisten dudas sobre el capital chino (Tencent), vulnerabilidades ante fraudes y un alto impacto ambiental por residuos de embalaje.'
+description: 'Shopee, que entró en el mercado taiwanés en 2015, desató una guerra del comercio electrónico con su interfaz nativa para móviles y subsidios de envío gratuito. Tras girar hacia el streaming social después de 2020, Shopee Live atrae un promedio de 350 millones de visualizaciones mensuales en 2024. El servicio de entrega en tiendas locales lanzado en 2021 superará las 2,500 sucursales en 2025, con los casilleros de recogida gestionando más del 70% del volumen de entregas. Tras esta conveniencia, persisten interrogantes sobre el capital chino mediante la participación de Tencent, vulnerabilidades de fraude que mantienen a la plataforma como líder en tiendas de alto riesgo y un problema sin resolver de más de 50,000 toneladas métricas de residuos de embalaje anuales por compras en línea; además, desde 2024, enfrenta el fuerte desafío de Coupang de Corea.'
 date: 2026-08-05
 category: 'Economy'
 tags:
   [
-    'Comercio electrónico',
+    'comercio electrónico',
     'Shopee',
-    'Live commerce',
-    'Revolución logística',
-    'Controversia capital chino',
-    'Competencia de Coupang',
+    'ventas en vivo',
+    'revolución logística',
+    'controversia de capital chino',
+    'competencia con Coupang',
   ]
 subcategory: '企業列傳'
 author: 'Taiwan.md Contributors'
@@ -20,10 +20,10 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Economy/Shopee.md'
-sourceCommitSha: 'a5f19502c'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:cf4597f30d7e7bcc'
 sourceBodyHash: 'sha256:a8d57592acf3e770'
-translatedAt: '2026-08-06T14:56:38+08:00'
+translatedAt: '2026-12-18T15:12:32.773318+00:00'
 ---
 
 # Shopee: La trayectoria de expansión del imperio naranja y el juego en la sociedad digital

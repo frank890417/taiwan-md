@@ -1,9 +1,9 @@
 ---
-title: 'PIXNET: como uma plataforma transformou o quotidiano dos taiwaneses em memória pública'
-description: 'Do álbum de campus da Universidade Chiao Tung à plataforma de conteúdo de vida em Taiwan, como o PIXNET negocia continuamente entre a liberdade dos criadores, a comercialização, a governança comunitária e a preservação da memória digital?'
+title: 'Pixnet: Como uma plataforma transformou o cotidiano dos taiwaneses em memória pública'
+description: 'A PIXNET começou em 2003 com a necessidade de compartilhar fotos no campus da Universidade de Ciência e Tecnologia, adicionou blogs em 2004 e tornou-se independente em 2006. Em 2013, o Taipei Times relatou que era o quinto site mais visitado de Taiwan, com cerca de 190 milhões de artigos e 230 milhões de fotos acumulados na época. Em 2012, lançou um programa de divisão de receitas publicitárias; em 2018, voltou-se para comunidades de interesses; em 2024, encerrou o serviço de novos formatos de artigos; e no final de 2025, a reestruturação do sistema e a migração para a nuvem causaram anomalias nas funções, tornando a preservação de artigos, imagens e links o problema mais difícil da plataforma.'
 date: 2026-08-13
 category: 'Culture'
-tags: ['PIXNET', 'PIXNET', 'blogue', 'cultura da internet', 'memória digital']
+tags: ['Pixnet', 'PIXNET', 'Blog', 'Cultura Digital', 'Memória Digital']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-13T05:56:50+08:00'
+translatedAt: '2026-12-18T17:44:27.852126+00:00'
 ---
 
 # PIXNET: como uma plataforma transformou o quotidiano dos taiwaneses em memória pública

@@ -1,16 +1,16 @@
 ---
-title: "Archives de la mémoire culturelle nationale : curation numérique et co-création culturelle à l'ère du digital"
-description: "Bien plus qu'une plateforme d'archivage, les Archives de la mémoire culturelle nationale sont une ingénierie sociale visant à revitaliser la mémoire populaire de Taïwan par l'ouverture et la co-création."
+title: "Archives de la mémoire culturelle nationale : curation de la mémoire et co-création culturelle à l'ère numérique"
+description: "Lancées par le ministère de la Culture en 2017, les Archives de la mémoire culturelle nationale mobilisent les forces des gouvernements locaux, des organisations civiles, des ministères centraux et de 12 musées sous l'égide du ministère de l'Éducation. Grâce au mécanisme « inventorier, collecter, conserver, accéder et utiliser », ce projet préserve la mémoire du quotidien. La transition vers la version 2.0 vise à rendre la plateforme plus conviviale, les contenus thématiques et le lectorat international, tout en intégrant le traitement automatique du langage naturel (NLP) pour améliorer la recherche. Des plateformes de curation en ligne telles que « Agence de voyage spatio-temporelle » ou « Table des îles hyperspatio-temporelles » transforment la mémoire en matériaux expérientiels, tandis que l'équilibre entre le droit d'auteur et les licences ouvertes Creative Commons demeure un défi constant."
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
     'Archives de la mémoire culturelle nationale',
-    'archivage numérique',
-    'co-création culturelle',
-    'mémoire de Taïwan',
-    "droit d'auteur",
-    'culture populaire',
+    'Archivage numérique',
+    'Co-création culturelle',
+    'Mémoire de Taïwan',
+    "Droit d'auteur",
+    'Culture populaire',
   ]
 subcategory: '數位與網路'
 author: 'idlccp1984'
@@ -21,10 +21,10 @@ readingTime: 12
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Technology/國家文化記憶庫.md'
-sourceCommitSha: '22286539e'
+sourceCommitSha: 'c6a935a7c4'
 sourceContentHash: 'sha256:6f90dbf2e1df699d'
 sourceBodyHash: 'sha256:f903cddb5dedf5bd'
-translatedAt: '2026-11-05T01:17:08+08:00'
+translatedAt: '2026-12-18T17:19:42.431338+00:00'
 ---
 
 > ⚡ Aperçu en trente secondes

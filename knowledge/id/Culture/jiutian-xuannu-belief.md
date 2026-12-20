@@ -1,30 +1,30 @@
 ---
-title: 'Jiutian Xuannu: Dari Militer Huangdi Menjadi Dewi Penjaga Remaja Zhen Tou di Taiwan'
-description: 'Seorang ketua tim pesta kuil lulusan SMA, dihina oleh juri Dewan Kebudayaan selama lebih dari sepuluh tahun, menghabiskan 11 tahun meraih gelar doktor, hanya untuk membuktikan bahwa membimbing siswa putus sekolah bermain drum juga merupakan seni. Di belakangnya berdiri seorang dewi yang mengajar Huangdi berperang empat ribu tahun lalu.'
-date: '2026-03-27'
-author: 'Taiwan.md'
+title: 'Jiutian Xuannü: Dari Penasihat Militer Kaisar Kuning Menjadi Pelindung Pemuda Penari Ritual Taiwan'
+description: 'Pada tahun 1995, Xu Zhenrong mendirikan Grup Keterampilan Folklor Jiutian di Kuil Jiutian Xuannü di Gunung Dadu, Taichung, yang sebagian besar anggotanya adalah siswa putus sekolah yang ditolak oleh sekolah. Ia menghabiskan 11 tahun untuk meraih gelar doktor; selama hampir tiga puluh tahun terakhir, tim ini telah tampil lebih dari 1.100 kali di lebih dari 100 kota di lima benua, dan pada tahun 2012 berhasil tampil di Lincoln Center, New York. Film tahun 2012 berjudul "Zhentou" dibuat berdasarkan kisah tim ini, dengan biaya produksi kurang dari NT$40 juta dan pendapatan box office menembus NT$100 juta dalam 12 hari penayangan, hingga akhirnya mencapai sekitar NT$320 juta. Kuil Chaofeng di Longjing, Taichung, mulai dibangun pada tahun pertama era Daoguang Dinasti Qing (1821), dengan sembilan patung "Lianli Ma" yang didedikasikan untuk Jiutian Xuannü.'
+date: 2026-03-27
 category: 'Culture'
-subcategory: '宗教與民俗'
 tags:
   [
-    'Jiutian Xuannu',
-    'Zhen Tou',
-    'Tim Seni Rakyat Jiutian',
+    'Jiutian Xuannü',
+    'Zhentou',
+    'Grup Keterampilan Folklor Jiutian',
     'Kepercayaan Rakyat',
     'Budaya Kuil',
-    'Hsu Chen-jung',
+    'Xu Zhenrong',
   ]
-readingTime: '12'
-lastVerified: '2026-03-27'
-lastHumanReview: 'false'
+subcategory: '宗教與民俗'
+author: 'Taiwan.md'
 featured: false
+lastVerified: 2026-03-27
+lastHumanReview: false
+readingTime: 12
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/九天玄女信仰.md'
-sourceCommitSha: 'be13f045'
+sourceCommitSha: 'bbd36e9211'
 sourceContentHash: 'sha256:1910ee0829efda65'
 sourceBodyHash: 'sha256:def52197e717a6f7'
-translatedAt: '2026-07-24T23:02:15+08:00'
+translatedAt: '2026-12-18T16:11:56.537813+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Jiutian Xuannu adalah dewi militer dalam mitologi Tiongkok yang mengajar Huangdi mengalahkan Chiyou, setelah melintasi laut ke Taiwan ia bertransformasi menjadi dewi penjaga industri pembuatan dupa, pengganti Yue Lao, dan dewi serbaguna yang "jamin lulus ujian". Namun babak paling menyentuh Jiutian Xuannu di Taiwan adalah kisah seorang pria bernama Hsu Chen-jung di Gunung Dadu, Taichung, yang menggunakan nama dewi itu untuk menampung sekelompok anak yang dibuang sekolah, melatih barisan pesta kuil (zhen tou) hingga menjadi seni panggung yang tampil di Lincoln Center New York, dan melahirkan sebuah film yang meraup pendapatan 3,2 miliar Dolar Taiwan Baru.

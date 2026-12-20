@@ -1,6 +1,6 @@
 ---
-title: 'Shanlinxi: como uma cachoeira trouxe a antiga área de extração de madeira de volta à floresta'
-description: 'Do "Xidi" em Zhushan, Nantou, da extração e transporte de madeira e do terremoto de 921, até a Cachoeira Songlongyan, a azaleia de Taiwan e a educação ambiental: como o vale de Shanlinxi reaprendeu a viver com a água.'
+title: 'Shanlinxi: Como uma cachoeira trouxe de volta uma floresta de extração de madeira'
+description: 'Localizado na cidade de Zhushan, condado de Nantou, a uma altitude de aproximadamente 1.600 a 1.800 metros, Shanlinxi estende-se ao longo das margens do riacho Jiazouliao. No passado, era uma área de extração de madeira; o corte foi interrompido em 1963 e a estrada de cerca de 17 km entre Xitou e Shanlinxi foi concluída em 1980. Durante o terremoto de 921 em 1999, a única estrada de acesso foi interrompida, fazendo com que o parque permanecesse fechado até sua reabertura em 2003; em 2011, foi estabelecido o Centro de Educação Natural e, em 2012, obteve a certificação como local de instalações de educação ambiental. A Cachoeira Qinglong possui uma queda de 116 metros, com uma trilha suspensa na floresta de aproximadamente 1.800 metros.'
 date: 2026-08-15
 category: 'Nature'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Shanlinxi',
     'Nantou',
     'Zhushan',
-    'floresta',
-    'cachoeira',
-    'educação ambiental',
+    'Floresta',
+    'Cachoeira',
+    'Educação Ambiental',
   ]
 subcategory: '生態系統'
 author: 'Taiwan.md Contributors'
@@ -23,10 +23,10 @@ imageLicense: 'CC BY 3.0'
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Nature/杉林溪.md'
-sourceCommitSha: '67c4c72fc'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:bc1981684ea96389'
 sourceBodyHash: 'sha256:8fca360e2bf80295'
-translatedAt: '2026-11-06T04:24:13.858704+00:00'
+translatedAt: '2026-12-18T11:48:57.032896+00:00'
 ---
 
 ![Paisagem de floresta e vale de Shanlinxi](/article-images/nature/sun-link-sea-forest-valley.webp)

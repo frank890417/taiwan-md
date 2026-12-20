@@ -1,6 +1,6 @@
 ---
-title: 'Bus Route 307: Carrying Many People’s Childhood Without Taking the Highway'
-description: 'The Da-You Bus Route 12, established in 1969, later became the Route 307 shuttling between Songshan, Taipei Main Station, Ximending, Zhonghe, and Banqiao. It never takes the highway, yet it connects office buildings, schools, wet markets, and the way home after school. From three-zone to two-zone fares, from Da-You Bus to today’s joint-operation fleet, in 2024 it still carried 16.39 million passengers, leaving the city memories of different generations on the ground streets. This article traces the route’s evolution, operational data, and vehicle updates.'
+title: "Bus 307: Carrying Many People's Childhoods Without Taking the Freeway"
+description: 'Dayou Route 12 in 1969 later became the jointly operated Route 307 running between Songshan, Taipei Main Station, Ximending, Zhonghe, and Banqiao. It does not use the freeway, yet connects office buildings, schools, wet markets, and the routes home after school; from a three-section fare to a two-section fare, from Dayou Bus to being taken over by Taipei Bus and Capital Bus in 2013. In 2023, peak headways were about 3 to 5 minutes, and more than half of the 59 buses have been electrified; in 2024, the entire line carried about 16.39 million passenger trips, with revenue exceeding NT$380 million, also preserving the urban memories of different generations on the ground-level streets.'
 date: 2026-08-21
 category: 'Lifestyle'
 tags: ['Bus', 'Taipei', 'New Taipei', 'Childhood', 'Urban Transportation']
@@ -21,10 +21,10 @@ rationale:
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Lifestyle/307taipeibus.md'
-sourceCommitSha: '28abca0209'
+sourceCommitSha: 'a0c20e5cef'
 sourceContentHash: 'sha256:c1027a26b2054b2e'
 sourceBodyHash: 'sha256:48c6ab2b08ee901b'
-translatedAt: '2026-11-29T00:05:11.872536+00:00'
+translatedAt: '2026-12-18T17:33:39.285266+00:00'
 ---
 
 ![2013 Capital Bus 027-U5 operating on Route 307](https://commons.wikimedia.org/wiki/Special:FilePath/%E9%A6%96%E9%83%BD%E5%AE%A2%E9%81%8B_027-U5_307.jpg?width=1280)

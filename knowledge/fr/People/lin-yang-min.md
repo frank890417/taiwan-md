@@ -1,6 +1,6 @@
 ---
-title: "Lin Yang-min : auteur de « M̄-thang liām Tâi-uân » et d'une épopée taïwanaise de 9000 vers"
-description: "En 1987, Lin Yang-min, âgé de 32 ans, écrit « M̄-thang liām Tâi-uân » ; ce poème est mis en musique et continue d'être chanté lors de la fête nationale de 2016. En 1991, Hsu Ching-chun remporte le Golden Melody Award de la meilleure chanteuse taïwanaise avec cette chanson, et Lin reçoit simultanément le prix du meilleur parolier en langue régionale, mais ne se rend pas à la cérémonie. Son épopée taïwanaise « Yanzhilei » compte 9000 vers et 110 000 caractères, le plus long poème de l'histoire littéraire de Taïwan ; en 1991, il fonde avec Lin Tsung-yuan, Huang Chin-lien et d'autres la Société de poésie Fan-shu, la première association taïwanaise prônant l'écriture en langue maternelle."
+title: "Lin Yang-min : l'auteur de 〈Mbu-thang hiâm Taïwan〉 et une épopée en taïwanais de 9 000 vers"
+description: "En 1987, Lin Yang-min écrit 〈Mbu-thang hiâm Taïwan〉, un poème devenu chanson. En 1991, il reçoit un prix aux Golden Melody Awards mais refuse de l'accepter. Son épopée 《Yānzhī lèi》 est le plus long poème de l'histoire littéraire de Taïwan."
 date: 2026-10-15
 category: 'People'
 tags:
@@ -8,9 +8,9 @@ tags:
     'Personnalités',
     'Lin Yang-min',
     'littérature taïwanaise',
-    'Yanzhilei',
-    'M̄-thang liām Tâi-uân',
-    'mouvement pour la langue maternelle',
+    'Yānzhī lèi',
+    'Mbu-thang hiâm Taïwan',
+    'mouvement des langues maternelles',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-18T08:29:16+08:00'
+translatedAt: '2026-12-19T08:10:18+08:00'
 ---
 
-# Lin Yang-min : auteur de « M̄-thang liām Tâi-uân » et d'une épopée taïwanaise de 9000 vers
+# Lin Yang-min : l'auteur de 〈Mbu-thang hiâm Taïwan〉 et une épopée en taïwanais de 9 000 vers
 
-> **Aperçu en 30 secondes :** En 1987, Lin Yang-min, âgé de 32 ans, écrit « M̄-thang liām Tâi-uân », ce poème est ensuite mis en musique et diffusé. En 1991, Hsu Ching-chun remporte le Golden Melody Award de la meilleure chanteuse taïwanaise avec cette chanson, Lin Yang-min reçoit simultanément le prix du meilleur parolier en langue régionale, mais il ne se rend pas à la cérémonie. Son épopée taïwanaise « Yanzhilei » compte 9000 vers et 110 000 caractères, c'est le plus long poème de l'histoire littéraire de Taïwan.
+> **Résumé en 30 secondes :** En 1987, à l'âge de 32 ans, Lin Yang-min écrit 〈Mbu-thang hiâm Taïwan〉 (Ne vous plaignez pas de Taïwan), un poème qui sera mis en musique et chanté par le public. En 1991, grâce à cette chanson, Hsu Ching-chun remporte le prix de la meilleure interprète de chanson taïwanaise aux Golden Melody Awards, tandis que l'auteur Lin Yang-min reçoit le prix des meilleurs paroliers de chansons dialectales ; il choisit toutefois de ne pas se rendre à la cérémonie. Son épopée en langue taïwanaise, 《Yānzhī lèi》 (Larmes de fard), compte 9 000 vers et 110 000 caractères, ce qui en fait le poème le plus long de l'histoire littéraire de Taïwan.
 
-**Mots-clés** : Lin Yang-min、M̄-thang liām Tâi-uân、Yanzhilei、littérature taïwanaise、Société de poésie Fan-shu
+**Mots-clés** : Lin Yang-min, Mbu-thang hiâm Taïwan, Yānzhī lèi, littérature taïwanaise, Fan-shù Shī-shè (Cercle de poésie des patates douces)
 
 ---
 
-## 1987, à 32 ans, il écrit ce poème
+## En 1987, il écrit ce poème à l'âge de 32 ans
 
-En 1987, Lin Yang-min a 32 ans, il écrit « M̄-thang liām Tâi-uân ». Un reportage de PTS en 2019 consigne le phénomène qu'il observait alors, le voici dans ses propres mots : « À cette époque, les Taïwanais présentaient un phénomène généralisé : ils manquaient de confiance en eux-mêmes, ils n'avaient pas de douleur profonde pour Taïwan, ce phénomène n'aurait pas dû exister. »[^1]
+En 1987, Lin Yang-min, âgé de 32 ans, écrit 〈Mbu-thang hiâm Taïwan〉. Un reportage de la PTS (Public Television Service) de 2019 a immortalisé le phénomène qu'il observait à l'époque, qu'il décrit ainsi : « Le phénomène général chez les Taïwanais à ce moment-là était un manque de confiance en soi et une absence de compassion profonde pour Taïwan ; ce phénomène ne devrait pas exister. »[^1]
 
-Après sa publication, ce poème est mis en musique. Le reportage de PTS le décrit comme étant « souvent interprété par des orchestres, chanté, émouvant pour beaucoup », et il continue d'être entonné lors de la fête nationale de l'année 105 de la République (2016).[^1] Le même interlocuteur, face à la caméra, présente cela comme une responsabilité : « Les Taïwanais devraient, quelle que soit la situation de Taïwan, si Taïwan va vraiment mal, nous devrions aller l'améliorer, le rendre meilleur ; s'il va bien, nous devrions continuer à le promouvoir, à le maintenir encore meilleur, c'est la responsabilité que tout Taïwanais devrait ressentir profondément envers cette terre. »[^1]
+Après sa publication, le poème a été mis en musique. Le reportage de la PTS précise qu'il est « souvent interprété par des orchestres et des chanteurs, touchant ainsi de nombreuses personnes », et qu'il continue d'être chanté lors des cérémonies de la fête nationale, notamment en l'an 105 de la République (2016).[^1] Un intervenant exprime ce fait comme une responsabilité devant la caméra : « Les Taïwanais devraient, peu importe l'état de Taïwan, si Taïwan va vraiment mal, nous devrions chercher à l'améliorer pour qu'elle aille mieux ; et si elle va bien, nous devons continuer à la promouvoir et à la maintenir dans un meilleur état. C'est la responsabilité profonde que chaque Taïwanais doit avoir envers cette terre. »[^1]
 
-Une œuvre écrite à 32 ans, qui par la suite a été jouée, chantée pendant une durée bien plus longue que l'époque de sa naissance. L'autre bout de ce fil conducteur, c'est sa décision de passer du chinois écrit au taïwanais.
+Une œuvre écrite à 32 ans dont la durée de vie musicale dépasse largement l'époque de sa création. L'autre vers de cette trajectoire est sa décision de passer du chinois au taïwanais.
 
-## 1991, ces deux Golden Melody Awards, il n'en récupère qu'un
+## En 1991, sur deux prix Golden Melody, il n'en a accepté qu'un
 
-Les Golden Melody Awards 1991 propulsent ce poème sur une plus grande scène. Cette année-là, Hsu Ching-chun remporte le titre de meilleure chanteuse taïwanaise avec « M̄-thang liām Tâi-uân », Lin Yang-min, parolier, reçoit simultanément le prix du meilleur parolier en langue régionale.[^1][^2] Il ne se rend pas à la cérémonie.
+Les Golden Melody Awards de 1991 ont propulsé ce poème sur une scène plus vaste. Cette année-là, Hsu Ching-chun remporta le prix de la meilleure interprète de chanson taïwanaise avec 〈Mbu-thang hiâm Taïwan〉, et Lin Yang-min, l'auteur des paroles, reçut simultanément le prix des meilleurs paroliers de chansons dialectales.[^1][^2] Il ne s'est pas rendu pour recevoir son prix.
 
-En 2019, il se remémore cette soirée, son ton ne ressemble pas à celui de quelqu'un qui évoque un grief : « Elle a obtenu le titre de meilleure chanteuse, cette année-là, moi j'ai eu le prix du meilleur parolier aux Golden Melody Awards, mais je n'y suis pas allé, la signification du prix est personnelle, je trouve que le pays est plus important, cette terre est plus importante. »[^2]
+Lorsqu'il se remémore cette soirée en 2019, son ton ne laisse transparaître aucun sentiment d'injustice : « Elle a remporté le titre de meilleure interprète de l'année, et moi j'ai eu le prix du meilleur parolier aux Golden Melody Awards, mais je n'y suis pas allé. La signification d'un prix est personnelle, mais je pense que le pays est plus important, et cette terre est encore plus importante. »[^2]
 
-L'article Wikipédia situe son tournant créatif dans la même période : il écrivait à l'origine en chinois, il commence la création littéraire en taïwanais en 1983. En 1987, il cofonde avec Sung Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen et d'autres la revue « Nouvelle culture de Taïwan », pour promouvoir la culture locale de Taïwan.[^3] Cette année-là coïncide exactement avec la parution de « M̄-thang liām Tâi-uân ».
+L'article Wikipédia regroupe son tournant créatif dans la même période : il écrivait initialement en chinois, avant de commencer sa création littéraire en taïwanais en 1983. En 1987, il a cofondé 《Taïwan Xīn Wénhuà》 (Nouvelle culture de Taïwan) avec Song Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-tíng, Wang Shih-hsun et Chung Yi-jen, afin de promouvoir la culture locale de Taïwan.[^3] Cette année correspond précisément à l'apparition de 〈Mbu-thang hiâm Taïwan〉.
 
-## 9000 vers de « Yanzhilei »
+## 《Yānzhī lèi》 : 9 000 vers
 
-L'œuvre dans laquelle il a investi le plus de temps n'est pas ce court poème. Le reportage de PTS l'écrit très directement : le poème taïwanais « Yanzhilei » de Lin Yang-min compte 9000 vers, 110 000 caractères, c'est le plus long poème de l'histoire littéraire de Taïwan.[^2] Le reportage mentionne aussi qu'avec un groupe de personnes partageant les mêmes idéaux, il fonde la revue « Front littéraire taïwanais », pour promouvoir la littérature taïwanaise, dans l'espoir que le taïwanais puisse se transmettre de génération en génération.[^2]
+L'œuvre dans laquelle il a investi le plus de temps n'est pas ce court poème ; le reportage de la PTS est très direct : le poème taïwanais de Lin Yang-min, 《Yānzhī lèi》 (Larmes de fard), compte 9 000 vers et 110 000 caractères, ce qui en fait le plus long poème de l'histoire littéraire de Taïwan.[^2] Le reportage mentionne également qu'il a fondé, avec un groupe de personnes déterminées, la revue _Taí-wén Zhànxiàn_ (Front littéraire taïwanais) pour prôner la littérature en langue taïwanaise et espérer que cette langue soit transmise de génération en génération.[^2]
 
-L'article Wikipédia va plus loin dans le positionnement de cette œuvre : il la qualifie de « première épopée de la littérature taïwanaise, et à ce jour le plus long poème de l'histoire littéraire de Taïwan », et note qu'elle a été publiée en 2002 par les Éditions Zhenping de Tainan. Le même article mentionne que son roman « Putixiangjing » a été sélectionné dans le Top 101 des romans taïwanais d'après-guerre, et que « Yanzhilei » comme « Putixiangjing » sont tous deux répertoriés comme des œuvres classiques de la littérature taïwanaise.[^3]
+L'article Wikipédia va plus loin dans la définition de cette œuvre, la décrivant comme « la première épopée de la littérature taïwanaise et le poème le plus long de l'histoire littéraire de Taïwan à ce jour ». Il note qu'elle a été publiée par les éditions Zhenping à Tainan en 2002. Le même article mentionne que son roman 《Pútí Xiāngsī Jīng》 (Soutra de la nostalgie du Bodhi) a été sélectionné parmi le TOP 101 des romans taïwanais d'après-guerre, et que 《Yānzhī lèi》 ainsi que 《Pútí Xiāngsī Jīng》 sont tous deux répertoriés comme des classiques de la littérature taïwanaise.[^3]
 
-En croisant les deux sources, l'ampleur de cette œuvre devient claire : en nombre de vers et de caractères, elle n'a pas d'équivalent dans l'histoire littéraire de Taïwan. Elle ne paraît sous forme de livre qu'en 2002, soit près de vingt ans après ses débuts en écriture taïwanaise en 1983.[^2][^3]
+En recoupant les deux sources, l'ampleur de l'œuvre est claire : en termes de nombre de vers et de caractères, elle n'a pas d'équivalent dans l'histoire littéraire de Taïwan. Elle n'est parue sous forme de livre qu'en 2002, soit près de vingt ans après le début de sa création en taïwanais en 1983.[^2][^3]
 
-## La Société de poésie Fan-shu : la première association taïwanaise prônant l'écriture en langue maternelle
+## Fan-shù Shī-shè : le premier groupe prônant l'écriture en langue maternelle à Taïwan
 
-Au-delà de l'écriture, sa place dans le mouvement est souvent soulignée. Wikipédia rapporte qu'en 1991, il fonde avec Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen et d'autres la « Société de poésie Fan-shu », qui est la première association taïwanaise à revendiquer l'écriture en langue maternelle. En 1995, il assure la présidence fondatrice de l'Association pour la promotion de la littérature taïwanaise, et lance la « Revue mensuelle taïwanaise Jia-dong », pour promouvoir l'éducation en langue maternelle et revendiquer le relèvement du statut du taïwanais.[^3]
+Au-delà de l'écriture, sa place au sein des mouvements est plus souvent évoquée. Wikipédia indique qu'en 1991, il a fondé avec Lin Tsung-yúan, Huang Chin-lien, Li Chin-àn, Chen Ming-rén et d'autres le « Fan-shù Shī-shè » (Cercle de poésie des patates douces), qui fut le premier groupe à Taïwan à préconiser l'écriture en langue maternelle. En 1995, il est devenu le président fondateur de l'Association pour la promotion de la langue taïwanaise et a publié la revue mensuelle 《Qié-dōng Taí-wén Yuèkān》, promouvant l'éducation en langue maternelle et plaidant pour l'élévation du statut du taïwanais.[^3]
 
-Le même article consigne son rôle dans les polémiques : pendant les débats sur la littérature taïwanaise de 1989 et 1991, il participe aux joutes d'écrits et est l'un de ceux qui les ont déclenchées. L'article le définit comme « constructeur de la théorie de la littérature taïwanaise », et comme le premier poète d'après-guerre à avoir fait entrer la prose taïwanaise dans le domaine de la littérature pure. Ce sont les mentions de l'article, reprises ici telles quelles ; les lecteurs pourront les recouper avec d'autres travaux de recherche.
+Le même article note également son rôle dans les débats intellectuels : durant les controverses sur la littérature taïwanaise de 1989 et 1991, il a non seulement participé aux joutes verbales, mais a aussi été l'un des déclencheurs de ces débats. L'article le définit comme un « bâtisseur de la théorie de la littérature taïwanaise » et le cite comme le premier poète d'après-guerre à avoir introduit la prose taïwanaise dans le domaine de la littérature pure.[^3] Ces éléments sont les mentions de l'article, rapportées ici fidèlement ; les lecteurs peuvent les vérifier via d'autres documents de recherche.
 
-Il naît le 19 décembre 1955 à Taibao, dans le comté de Chiayi. Il étudie à l'École normale provinciale de Chiayi puis au département de chinois de l'Université Fu Jen. Après son diplôme, il est instituteur, puis chargé de cours au département de chinois de l'Université Providence. Outre la poésie, il écrit des essais, des romans, des scénarios et des critiques, il compile le « Dictionnaire taïwanais concis » et dirige l'« Anthologie de soixante ans de poésie taïwanaise » entre autres recueils.[^3]
+Né le 19 décembre 1955 à Taibaou, comté de Chiayi, il a étudié au collège normal provincial de Chiayi puis au département de chinois de l'université Fu Jen. Après ses études, il a été instituteur en école primaire et a également été chargé de cours au département de chinois de l'université Jingyi. Outre la poésie, il écrit des essais, des romans, des scénarios et des critiques ; il a compilé le 《Jiǎnmíng Taíyǔ Zìdiǎn》 (Dictionnaire simplifié du taïwanais) et dirigé des anthologies telles que 《Taíyǔ Shī Yī Jiǎzǐ》 (Soixante ans de poésie taïwanaise).[^3]
 
 ## Pourquoi cette page mérite d'être ici
 
-La littérature taïwanaise est la branche qui a obtenu sa place le plus tard dans l'histoire littéraire de Taïwan. Auparavant, les noms entrés dans l'histoire littéraire avaient presque tous franchi d'abord les barrières linguistiques du chinois ou du japonais ; l'écriture en langue maternelle a dû attendre l'assouplissement de la politique linguistique pour gagner lentement sa propre place et sa théorie. Sur cette ligne, Hsiang-yang (向陽) place en 1976 la poésie taïwanaise dans la revue « Li » ; Lin Yang-min complète ensuite, dans les années 1980, l'organisation et la théorie du mouvement. Ces deux pôles sont déjà reliés sur le site par les entrées « Société de poésie Li » et « Chiang Wei-wen ». [^3]
+La littérature taïwanaise est la branche qui a obtenu sa place le plus tardivement dans l'histoire littéraire de Taïwan. Avant cela, les noms inscrits dans l'histoire littéraire étaient pour la plupart passés par le filtre des langues chinoise ou japonaise ; l'écriture en langue maternelle n'a pu trouver sa place et ses théories qu'après l'assouplissement des politiques linguistiques. Sur cette trajectoire, Hsiang-yáng a introduit la poésie taïwanaise dans la revue 《Lì》 en 1976, tandis que Lin Yang-min a complété l'organisation et la théorie du mouvement après les années 1980. Pour poursuivre cette lecture, on peut se tourner vers le 〈Lì Shī-shè〉 ou 〈Chiang Wéi-wén〉.[^3]
 
 **Lectures complémentaires** :
 
-- [Histoire littéraire de Taïwan](/fr/art/history-of-taiwanese-literature) — La place de la littérature en langue maternelle dans l'ensemble de l'histoire littéraire de Taïwan
-- [Société de poésie Li](/fr/art/li-poetry-society) — La nuit de 1976 où Hsiang-yang publie un poème taïwanais dans « Li », l'autre camp qui inscrit le local dans la poésie
-- [Chiang Wei-wen](/fr/people/chiung-wi-vun) — Le système d'écriture taïwanais et la ligne de front contemporaine des droits linguistiques
+- [Histoire de la littérature taïwanaise](/fr/art/history-of-taiwanese-literature) — La place de la littérature en langue maternelle dans l'ensemble de l'histoire littéraire de Taïwan
+- [Lì Shī-shè](/fr/art/li-poetry-society) — Un autre camp ayant intégré le local dans la poésie, marqué par la publication de poèmes taïwanais par Hsiang-yáng dans la revue 《Lì》 en 1976
+- [Chiang Wéi-wén](/fr/people/chiung-wi-vun) — Le front contemporain des systèmes d'écriture et du pouvoir linguistique en taïwanais
 
 ## Références
 
-[^1]: [Création de « M̄-thang liām Tâi-uân » : Lin Yang-min promeut la littérature taïwanaise (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — Reportage « Figures authentiques » de PTS : « M̄-thang liām Tâi-uân » écrit en 1987, il avait alors 32 ans, le poème est mis en musique et chanté lors de la fête nationale de l'année 105 de la République, avec deux extraits de son propos sur l'identité des Taïwanais.
+[^1]: [Création de « Mbu-thang hiâm Taïwan », Lin Yang-min promeut vigoureusement la littérature taïwanaise (PTS News, 20-04-2019)](https://news.pts.org.tw/article/429457) — Reportage de l'émission 《Dǐng-zhēn Rén-wù》 de la PTS : 〈Mbu-thang hiâm Taïwan〉 écrit en 1987 alors qu'il avait 32 ans, le poème a été mis en musique et chanté lors de la fête nationale de l'an 105 ; inclut deux passages sur son discours concernant l'identité des Taïwanais.
 
-[^2]: [Création de « M̄-thang liām Tâi-uân » : Lin Yang-min promeut la littérature taïwanaise (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Suite du même programme : en 1991, Hsu Ching-chun remporte le Golden Melody Award de la meilleure chanteuse taïwanaise avec cette chanson, Lin Yang-min obtient le prix du meilleur parolier en langue régionale, avec son explication sur son absence à la cérémonie, ainsi que les 9000 vers et 110 000 caractères de « Yanzhilei » et la fondation de la revue « Front littéraire taïwanais ».
+[^2]: [Création de « Mbu-thang hiâm Taïwan », Lin Yang-min promeut vigoureusement la littérature taïwanaise (PTS News, 26-04-2019)](https://news.pts.org.tw/article/430003) — Suite du reportage de la même émission : en 1991, Hsu Ching-chun remporte le prix de la meilleure interprète de chanson taïwanaise avec ce titre, Lin Yang-min reçoit le prix des meilleurs paroliers de chansons dialectales ; inclut ses propos sur son absence à la cérémonie, ainsi que sur les 9 000 vers et 110 000 caractères de 《Yānzhī lèi》 et la fondation de la revue _Taí-wén Zhànxiàn_.
 
-[^3]: [Lin Yang-min — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Sources chronologiques et bibliographiques : lieu et date de naissance, formation et postes d'enseignement, liste des cofondateurs de « Nouvelle culture de Taïwan », Société de poésie Fan-shu et Association pour la promotion de la littérature taïwanaise, informations de publication de « Yanzhilei » et sélection de « Putixiangjing ». Cet article porte les balises de maintenance « promotion suspecte » et « sources manquantes » ; le présent texte ne retient que les faits chronologiques et bibliographiques.
+[^3]: [Lin Yang-min — Wikipédia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Sources chronologiques et bibliographiques : lieu et date de naissance, études et carrière académique, liste des cofondateurs de 《Taïwan Xīn Wénhuà》, le Fan-shù Shī-shè et l'Association pour la promotion de la langue taïwanaise, informations de publication de 《Yānzhī lèi》 et mention de 《Pútí Xiāngsī Jīng》. Cet article comporte des modèles de maintenance « suspicion de promotion » et « manque de sources » ; ce texte ne retient que les faits chronologiques et bibliographiques.

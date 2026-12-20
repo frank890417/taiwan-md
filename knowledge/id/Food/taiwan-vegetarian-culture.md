@@ -1,15 +1,15 @@
 ---
 title: 'Budaya Vegetarian Taiwan'
-description: 'Populasi vegetarian Taiwan mencapai peringkat ketiga terbesar di dunia, dari tradisi vegetarian Buddhis hingga evolusi budaya inovasi makanan nabati modern'
+description: 'Populasi vegetarian terbesar ketiga di dunia, Taiwan menjadikan aturan agama Buddha sebagai bagian dari kehidupan sehari-hari. Sekitar 13-14% populasi atau lebih dari 3 juta orang adalah vegetarian. Kedatangan para biksu ke Taiwan setelah tahun 1949 serta promosi oleh Tzu Chi meletakkan dasar religiusnya. Terdapat sekitar 6.000 restoran vegetarian di seluruh Taiwan, dan CNN telah memilih Taipei sebagai salah satu dari sepuluh kota paling ramah vegetarian di dunia. Kekuatan utama Taiwan terletak pada bahan pengganti daging berbasis protein kedelai, kacang polong, dan jamur; merek seperti Uni-President, I-Mei, dan Song Zhen mengekspor produk mereka ke Tiongkok dan Asia Tenggara. Michelin Guide edisi Taipei juga merekomendasikan banyak restoran vegetarian. Setelah motivasi agama mulai beralih ke kesehatan dan lingkungan hidup—dengan komersialisasi daging nabati—pertanyaannya adalah apakah Taiwan akan menjadi eksportir teknologi atau sekadar penerima pasar.'
 date: 2026-03-19
 category: 'Food'
 tags:
   [
-    'Vegetarian',
+    'vegetarian',
     'Buddhisme',
-    'Makanan nabati',
+    'bahan makanan vegetarian',
     'Tzu Chi',
-    'Restoran vegetarian',
+    'restoran vegetarian',
   ]
 subcategory: '飲食哲學'
 author: 'Taiwan.md'
@@ -17,17 +17,17 @@ featured: false
 lastVerified: 2026-05-16
 lastHumanReview: true
 image: '/article-images/food/taiwanese-vegetarian-sign.webp'
-imageAlt: 'Papan tanda vegetarian Taiwan'
+imageAlt: 'Papan nama restoran vegetarian khas Taiwan'
 imageCredit: 'user:takoradee / Wikimedia Commons'
 readingTime: 8
-curation: incubating
+curation: 'incubating'
 imageLicense: 'CC BY 2.5'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Taiwanese_vegetarian_sign.jpg'
 translatedFrom: 'Food/台灣素食文化.md'
-sourceCommitSha: 'e974b4c9e'
+sourceCommitSha: 'bae7bf77dc'
 sourceContentHash: 'sha256:e050ee2343bbf606'
 sourceBodyHash: 'sha256:ec5fbcb2b471d5c3'
-translatedAt: '2026-09-09T15:32:33+08:00'
+translatedAt: '2026-12-18T22:32:23.519941+00:00'
 ---
 
 # Budaya Vegetarian Taiwan

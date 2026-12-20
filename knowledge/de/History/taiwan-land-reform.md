@@ -1,11 +1,16 @@
 ---
-title: 'Taiwanische Landreform: Bauern erhalten Land, der Grundbesitz der Grundbesitzer wird zu einem anderen Kapital'
-description: 'Die dreistufige taiwanische Landreform der 1950er Jahre verwandelte Mieterbauern in selbstständige Bauern, brachte Entschädigung für Grundbesitzer, gemeinschaftliche Landesstreitigkeiten und den Widerspruch zwischen Agrar- und Industriekapital in den Startlauf des taiwanischen Wirtschaftswunders.'
+title: 'Taiwans Landreform: Bauern erhalten Land, doch das Land der Großgrundbesitzer wird zu einer anderen Kapitalform'
+description: 'Die Landreform der 1950er Jahre bestand aus drei aufeinanderfolgenden Schritten: 1949 setzte die „37,5-%-Mietreduzierung“ die Mietobergrenze auf 37,5 % der Ernte fest, ab 1951 begann die Vergabe von Staatsland, 1953 folgte das „Land an den, der es bestellt“-Programm. Der Anteil der Pächterhaushalte sank von etwa 38,7 % im Jahr 1948 auf 12,61 % im Jahr 1965; die Reisproduktion stieg von 1948 bis 1952 um etwa 47 %. Bis 1964 ermöglichten die Staatslandvergaben etwa 233.531 Pächterhaushalten den Erwerb von 108.881,3 Hektar Ackerland; das „Land an den, der es bestellt“-Programm enteignete rund 139.249,5 Hektar Pachtland und verkaufte es an 194.823 Pächterhaushalte weiter, wobei die Grundbesitzer Landanleihen und Aktien staatlicher Unternehmen als Entschädigung erhielten.'
 date: 2026-08-14
 category: 'History'
 subcategory: '經濟發展史'
 tags:
-  ['Landreform', 'Bauernbesitzrecht', 'ländliche Gebiete', 'Wirtschaftswunder']
+  [
+    'Landreform',
+    'Land an den, der es bestellt',
+    'Ländlicher Raum',
+    'Wirtschaftswunder',
+  ]
 author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-08-14
@@ -13,10 +18,10 @@ lastHumanReview: false
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'History/台灣土地改革.md'
-sourceCommitSha: '4a95859b1'
+sourceCommitSha: 'f976b8001c'
 sourceContentHash: 'sha256:6c11a4c56a329d52'
 sourceBodyHash: 'sha256:eca7e0ea95cf835a'
-translatedAt: '2026-09-19T01:37:32+08:00'
+translatedAt: '2026-12-18T13:05:17.412447+00:00'
 ---
 
 # Taiwanische Landreform: Bauern erhalten Land, der Grundbesitz der Grundbesitzer wird zu einem anderen Kapital
