@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T09:03:37+08:00",
-    "zhCommitHead": "3585b38927",
+    "lastUpdated": "2026-12-21T09:12:24+08:00",
+    "zhCommitHead": "23745a3124",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -126111,11 +126111,11 @@
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
           "translatedAt": "2026-12-21T01:34:01+08:00",
-          "translationLastCommit": "b689c0d4",
-          "translationLastModified": "2026-12-19T12:04:19+08:00",
+          "translationLastCommit": "23745a31",
+          "translationLastModified": "2026-12-21T09:03:37+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 37882,
+          "bytes": 37883,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
