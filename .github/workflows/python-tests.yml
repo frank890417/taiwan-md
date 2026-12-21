@@ -1,6 +1,7 @@
 name: Python tests
 
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - ".github/ISSUE_TEMPLATE/translation.yml"
@@ -26,6 +27,12 @@ on:
       - "src/config/languages.ts"
       - "src/pages/**/*.astro"
       - "tests/**/*.py"
+      # 甦醒載入面：test_wake_context_tiers 量這五檔的段落大小，改它們要重跑測試
+      - "BECOME_TAIWANMD.md"
+      - "docs/semiont/MANIFESTO.md"
+      - "docs/semiont/REFLEXES.md"
+      - "docs/semiont/MEMORY.md"
+      - "docs/semiont/DIARY.md"
   push:
     branches: [main]
     paths:
@@ -52,6 +59,12 @@ on:
       - "src/config/languages.ts"
       - "src/pages/**/*.astro"
       - "tests/**/*.py"
+      # 甦醒載入面：test_wake_context_tiers 量這五檔的段落大小，改它們要重跑測試
+      - "BECOME_TAIWANMD.md"
+      - "docs/semiont/MANIFESTO.md"
+      - "docs/semiont/REFLEXES.md"
+      - "docs/semiont/MEMORY.md"
+      - "docs/semiont/DIARY.md"
 
 permissions:
   contents: read
