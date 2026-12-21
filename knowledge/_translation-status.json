@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T10:12:22+08:00",
-    "zhCommitHead": "12e1b9cfce",
+    "lastUpdated": "2026-12-21T10:26:20+08:00",
+    "zhCommitHead": "158ed7e6b9",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1297,
-        "stale": 8,
+        "fresh": 1298,
+        "stale": 7,
         "metadata_stale": 9,
         "missing": 145,
         "orphan": 0
@@ -51707,8 +51707,8 @@
           "sourceContentHash": "sha256:1663582aa3f08b10",
           "sourceBodyHash": "sha256:cac77260880e0444",
           "translatedAt": "2026-12-21T00:22:07.793013+00:00",
-          "translationLastCommit": "6004d0b3",
-          "translationLastModified": "2026-12-10T11:51:37+08:00",
+          "translationLastCommit": "158ed7e6",
+          "translationLastModified": "2026-12-21T10:12:22+08:00",
           "inferred": false,
           "footnoteDefs": 49,
           "bytes": 74091,
@@ -51815,18 +51815,18 @@
         "ar": {
           "path": "ar/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:799ca5362c21601f",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-08-06T13:05:14.027171+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-21T02:12:47.782053+00:00",
           "translationLastCommit": "a1e2b6fc",
           "translationLastModified": "2026-10-10T23:41:04+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 98792,
+          "footnoteDefs": 49,
+          "bytes": 107297,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Art/matsu-biennial.md",
