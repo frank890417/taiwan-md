@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T07:40:02+08:00",
-    "zhCommitHead": "2e77bb3b58",
+    "lastUpdated": "2026-12-21T08:14:17+08:00",
+    "zhCommitHead": "c32be85b3e",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1295,
-        "stale": 6,
+        "fresh": 1296,
+        "stale": 5,
         "metadata_stale": 12,
         "missing": 146,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1296,
-        "stale": 10,
+        "fresh": 1297,
+        "stale": 9,
         "metadata_stale": 8,
         "missing": 145,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1227,
-        "stale": 27,
+        "fresh": 1228,
+        "stale": 26,
         "metadata_stale": 57,
         "missing": 148,
         "orphan": 0
@@ -42288,11 +42288,11 @@
           "sourceContentHash": "sha256:85008af3e7264802",
           "sourceBodyHash": "sha256:11e8f9bacb021dde",
           "translatedAt": "2026-12-20T22:44:11.819549+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "c32be85b",
+          "translationLastModified": "2026-12-21T07:40:02+08:00",
           "inferred": false,
           "footnoteDefs": 54,
-          "bytes": 80479,
+          "bytes": 80481,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -51673,18 +51673,18 @@
         "en": {
           "path": "en/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:799ca5362c21601f",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-09-25T12:48:54.692727+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-21T00:04:26.549956+00:00",
           "translationLastCommit": "a5f8c5d0",
           "translationLastModified": "2026-10-10T22:57:56+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 70296,
+          "footnoteDefs": 49,
+          "bytes": 75429,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/matsu-biennial.md",
@@ -51849,18 +51849,18 @@
         "de": {
           "path": "de/Art/matsu-biennial.md",
           "translatedFrom": "Art/馬祖國際藝術島.md",
-          "sourceCommitSha": "cb75c0402",
-          "sourceContentHash": "sha256:799ca5362c21601f",
-          "sourceBodyHash": "sha256:55c20a0d0cb340b3",
-          "translatedAt": "2026-09-25T21:03:19.543622+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:1663582aa3f08b10",
+          "sourceBodyHash": "sha256:cac77260880e0444",
+          "translatedAt": "2026-12-20T23:51:07.858282+00:00",
           "translationLastCommit": "290a0259",
           "translationLastModified": "2026-10-10T22:57:31+08:00",
           "inferred": false,
-          "footnoteDefs": 48,
-          "bytes": 75912,
+          "footnoteDefs": 49,
+          "bytes": 82200,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (49→48)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -145843,8 +145843,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-21T01:33:59+08:00",
-          "translationLastCommit": "07204144",
-          "translationLastModified": "2026-12-19T11:28:05+08:00",
+          "translationLastCommit": "c32be85b",
+          "translationLastModified": "2026-12-21T07:40:02+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 19189,
@@ -243201,18 +243201,18 @@
         "vi": {
           "path": "vi/Geography/shilin.md",
           "translatedFrom": "Geography/士林.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:fa3c9da0d146b3a4",
-          "sourceBodyHash": "sha256:18f3978bd2f84e6f",
-          "translatedAt": "2026-08-09T08:07:25+08:00",
+          "sourceCommitSha": "43ce7023e3",
+          "sourceContentHash": "sha256:033b74f55e59325b",
+          "sourceBodyHash": "sha256:eac7d00bff2d59a7",
+          "translatedAt": "2026-12-21T01:33:50+08:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
-          "footnoteDefs": 24,
-          "bytes": 70180,
+          "footnoteDefs": 25,
+          "bytes": 72007,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→24)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Geography/shilin.md",
