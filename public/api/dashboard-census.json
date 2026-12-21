@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "generator": "scripts/tools/article-census.py",
-  "head": "75bc253cd",
+  "head": "e65fc4417",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
   "n": 1457,
   "thresholds": {
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-23",
-      "end": "2026-12-21",
+      "start": "2026-11-24",
+      "end": "2026-12-22",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -145,28 +145,28 @@
       }
     },
     "recent_45d": {
-      "n": 296,
+      "n": 295,
       "cjk": {
         "p5": 1288,
-        "p10": 2157,
-        "p25": 3855,
-        "p33": 4242,
+        "p10": 2145,
+        "p25": 3885,
+        "p33": 4243,
         "p50": 4508,
         "p75": 4840,
         "p90": 5301,
-        "n": 296,
-        "mean": 4186.2
+        "n": 295,
+        "mean": 4189.7
       },
       "fn_defs": {
         "p5": 2,
-        "p10": 7,
+        "p10": 6,
         "p25": 12,
         "p33": 13,
         "p50": 14,
         "p75": 17,
         "p90": 21,
-        "n": 296,
-        "mean": 14.9
+        "n": 295,
+        "mean": 14.8
       }
     }
   },
@@ -472,17 +472,6 @@
         "cover": "none",
         "cjk": 1504,
         "fn": 13
-      },
-      {
-        "path": "knowledge/Food/台灣醬料與調味.md",
-        "title": "台灣醬料與調味",
-        "category": "Food",
-        "curation": "incubating",
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1630、腳註 0、零媒體",
-        "cover": "none",
-        "cjk": 1630,
-        "fn": 0
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -1066,6 +1055,17 @@
         "cover": "none",
         "cjk": 1141,
         "fn": 2
+      },
+      {
+        "path": "knowledge/Food/台灣醬料與調味.md",
+        "title": "台灣醬料與調味",
+        "category": "Food",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1630、腳註 0、零媒體",
+        "cover": "none",
+        "cjk": 1630,
+        "fn": 0
       },
       {
         "path": "knowledge/Food/油飯.md",
@@ -2981,16 +2981,13 @@
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/田馥甄.md",
     "knowledge/People/魏哲家.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/Politics/2027立委補選.md",
-    "knowledge/Politics/議員制度.md",
-    "knowledge/Music/張懸與安溥.md",
+    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/Culture/人間雜誌.md",
+    "knowledge/Nature/台灣藍鵲.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
-    "knowledge/Food/台灣醬料與調味.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
     "knowledge/About/文章如何誕生.md",
@@ -3201,6 +3198,7 @@
     "knowledge/Food/台灣眷村菜.md",
     "knowledge/Food/台灣米其林與精緻餐飲.md",
     "knowledge/Food/台灣糕餅文化.md",
+    "knowledge/Food/台灣醬料與調味.md",
     "knowledge/Food/台灣鹽酥雞.md",
     "knowledge/Food/名間埔中茶.md",
     "knowledge/Food/嘉義火雞肉飯.md",
@@ -3366,6 +3364,7 @@
     "knowledge/Music/台灣音樂祭文化.md",
     "knowledge/Music/合唱團.md",
     "knowledge/Music/告五人.md",
+    "knowledge/Music/張懸與安溥.md",
     "knowledge/Music/拍謝少年.md",
     "knowledge/Music/濁水溪公社.md",
     "knowledge/Music/當代原住民創作歌手.md",
@@ -3391,7 +3390,6 @@
     "knowledge/Nature/台灣皇蛾.md",
     "knowledge/Nature/台灣石虎保育.md",
     "knowledge/Nature/台灣穿山甲.md",
-    "knowledge/Nature/台灣藍鵲.md",
     "knowledge/Nature/台灣高山生態系與冰河孑遺.md",
     "knowledge/Nature/台灣鳥類窗殺議題.md",
     "knowledge/Nature/國家公園.md",
@@ -3602,6 +3600,7 @@
     "knowledge/People/龍應台.md",
     "knowledge/Politics/2026 九合一選舉.md",
     "knowledge/Politics/2026 台北市長選舉.md",
+    "knowledge/Politics/2027立委補選.md",
     "knowledge/Politics/309本里長帳簿.md",
     "knowledge/Politics/中央政府總預算.md",
     "knowledge/Politics/中選會制度.md",
@@ -3617,6 +3616,7 @@
     "knowledge/Politics/直轄市山地原住民區長.md",
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/罷免制度.md",
+    "knowledge/Politics/議員制度.md",
     "knowledge/Politics/選舉公報.md",
     "knowledge/Politics/選舉補助款.md",
     "knowledge/Politics/選舉過程.md",

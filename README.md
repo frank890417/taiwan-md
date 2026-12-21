@@ -98,25 +98,25 @@ a human — that boundary is the design, not a limitation. The full contract is
 | ------------------------------ | ----- |
 | 📄 Total articles (zh-TW SSOT) | 1457  |
 | 🇹🇼 Chinese (zh-TW)             | 1457  |
-| 🇺🇸 English (en)                | 1312  |
+| 🇺🇸 English (en)                | 1313  |
 | 🇯🇵 日本語 (ja)                 | 1313  |
-| 🇰🇷 한국어 (ko)                 | 1311  |
-| 🇪🇸 Español (es)                | 1311  |
-| 🇫🇷 Français (fr)               | 1313  |
+| 🇰🇷 한국어 (ko)                 | 1312  |
+| 🇪🇸 Español (es)                | 1312  |
+| 🇫🇷 Français (fr)               | 1314  |
 | 🇻🇳 Tiếng Việt (vi)             | 1314  |
 | 🇮🇩 Bahasa Indonesia (id)       | 1312  |
-| 🇵🇹 Português (pt)              | 1313  |
-| 🇮🇳 हिन्दी (hi)                 | 1311  |
+| 🇵🇹 Português (pt)              | 1314  |
+| 🇮🇳 हिन्दी (hi)                 | 1312  |
 | 🇸🇦 العربية (ar)                | 1314  |
 | 🇷🇺 Русский (ru)                | 1311  |
-| 🌐 Deutsch (de)                | 1311  |
+| 🌐 Deutsch (de)                | 1312  |
 | 📂 Categories                  | 14    |
 | 🕸️ Knowledge graph nodes       | 220+  |
 | 🔗 Resource websites           | 146+  |
 | 👥 Contributors                | 87    |
 | ⭐ GitHub Stars                | 1308  |
 | 🍴 Forks                       | 201   |
-| 📅 Articles last 7 days        | 195   |
+| 📅 Articles last 7 days        | 121   |
 | 📅 Articles last 30 days       | 474   |
 
 <!-- STATS:END -->

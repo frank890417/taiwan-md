@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-20T22:05:43.506Z",
+  "_generated": "2026-12-21T22:04:51.344Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
@@ -276,6 +276,15 @@
     ],
     "en": [
       {
+        "title": "Taiwan's Transitional Justice",
+        "desc": "Taiwan has revoked nearly six thousand convictions from the authoritarian era, yet almost no perpetrator has been held accountable—a gap that is harder to explain than the White Terror itself.",
+        "category": "history",
+        "href": "/en/history/taiwan-transitional-justice",
+        "date": "2026-12-20T12:56:05+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/tsai-kun-lin-press-conference-2014.webp"
+      },
+      {
         "title": "Farmland Green Treefrog: An Endangered Frog in Taiwan’s Bamboo Groves",
         "desc": "A stalled housing development in Tainan harbors the endangered farmland green treefrog. Found only in lowland Yunlin, Chiayi and Tainan, it breeds in bamboo groves and orchards. Growers and conservationists have tried farm contracts and a habitat label to keep those breeding sites intact.",
         "category": "nature",
@@ -535,18 +544,36 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/people/chen-cheng-po-sunset-in-tamsui.webp"
-      },
-      {
-        "title": "Rather Burn Out Than Rust Out: Mackay and the Formosa He Deeply Loved",
-        "desc": "Canadian Presbyterian missionary George Leslie Mackay landed in Tamsui in 1872 at age 28, learned Taiwanese from cowherd boys, and with a Bible in one hand and dental forceps in the other walked into temple forecourts and fields across northern Taiwan. Over his lifetime he extracted more than 20,000 teeth, founded the Mackay Clinic, collected snake and fern specimens, recorded indigenous customs, and established Oxford College and Taiwan's first girls' school. After devoting 30 years he died of throat cancer, was buried on the campus of Tamsui Middle School, and left the motto \"Rather burn out than rust out.\"",
-        "category": "people",
-        "href": "/en/people/george-leslie-mackay",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/george-leslie-mackay-portrait.webp"
       }
     ],
     "ja": [
+      {
+        "title": "台湾合唱団：栄星からアジア五強への六十年",
+        "desc": "1957年、呂泉生と辜偉甫が栄星児童合唱団を創立し、素朴な郷土の民謡を精緻な合唱に編曲しました。六十余年を経て、台北愛楽がハンガリーの舞台で国旗を自ら掲げ、宝来國中合唱団が世界選手権三連覇を達成、欧開合唱団が55の国際賞を受賞しました。校園の普及から国際的なプロフェッショナリズムに至るまで、この美声の裏には一貫したエコシステムがあり、政治的抑圧の中で尊厳を守り抜いた歴史でもあります。",
+        "category": "music",
+        "href": "/ja/music/choir",
+        "date": "2026-12-20T14:35:59+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "フードデリバリープラットフォーム：ボタン一つで自宅まで、誰が都市の「急ぎ」を支えているのか",
+        "desc": "2019年以降、フードデリバリーは新しいサービスから台湾都市の日常的な基盤インフラへと変貌した。飲食店は新規顧客との接点として、消費者は待ち時間の短縮として、配達員はスマートフォン・バイク・道路の狭間で見えざる時間とリスクを背負う存在として。2026年10月21日、公正取引委員会はUberがGrab株式13.1%を保有することを核心とする4つの理由により、約193億ニュー台湾ドル（約6億米ドル）の買収案を採決で禁止。foodpandaは原ブランドのまま存続し、市場は二強構造を維持。公正取引委員会は今後も再申請の可能性を示唆した。",
+        "category": "lifestyle",
+        "href": "/ja/lifestyle/food-delivery-platforms-taiwan",
+        "date": "2026-12-20T14:35:59+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "スウィンホー：外交官から博物学者へ",
+        "desc": "イギリスの外交官であり博物学者。19歳で通訳として初めてフォルモサ（台湾）に足を踏み入れ、1860年にイギリス初の福爾摩沙副領事に着任、1865年には領事に昇進しました。台湾に滞在した約4年間で52本の学術論文を発表し、227種の鳥類、約40種の哺乳類、246種の植物を記録し、世界に初めてこの島の生物相を知らしめました。同時代の鳥類学者からは「史上最も成功した博物探検家の一人」と称えられています。コバルトキンバネやスミペッタン（斑鱉）を含む、4種の哺乳類と15種の鳥類が彼の名にちなんで命名されました。1877年、わずか41歳でロンドンにて病没しました。",
+        "category": "people",
+        "href": "/ja/people/robert-swinhoe-naturalist",
+        "date": "2026-12-20T12:56:05+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/swinhoes-pheasant-male-daxueshan-2014.webp"
+      },
       {
         "title": "那卡西（ナカシ）：客が歌い、伴奏者は個室で次の曲を待つ",
         "desc": "台北の賓王大飯店では、客が拍より早く歌い出しても、鍵盤奏者の李勝泉が応じる。日本語の「流し」に由来する那卡西は、1960年代から1980年代にかけて北投の温泉旅館で栄えた。1979年に北投で公娼制度が廃止され、カラオケが広まると、マイクは歌手から客の手へ。客に合わせて調や拍を変える技は今も残るが、実地で学べる場所は少ない。",
@@ -789,36 +816,27 @@
         "date": "2026-12-12T11:40:31+08:00",
         "readingTime": 15,
         "image": ""
-      },
-      {
-        "title": "魏徳聖：永康1969、『海角七號』が興行収入1億を突破し、ヴェネツィア国際映画祭コンペティション部門へ進出した台湾の叙事詩的監督",
-        "desc": "台湾の映画監督。1969年台南市永康区生まれ。遠東工専門学校の電気科を卒業後、映画界に入り助監督を務める。2008年に自ら監督・製作した『海角七號』が約NT$5.3億の興行収入を記録し、台湾の物語に対する観客の自信を呼び起こした。2011年には霧社事件を題材とした『セデック・バレ』で第68回ヴェネツィア国際映画祭のコンペティション部門にノミネートされ、第48回ゴールデンホース映画賞で最優秀物語映画賞を受賞。現在は総予算がNT$45億を超えると推定される叙事詩的プロジェクト『台湾三部作』を準備中。",
-        "category": "people",
-        "href": "/ja/people/wei-te-sheng-taiwanese-epic-filmmaker",
-        "date": "2026-12-12T11:40:31+08:00",
-        "readingTime": 7,
-        "image": ""
-      },
-      {
-        "title": "台湾と北朝鮮：第四の輸出先からシャドーフリートまでのグレーな対峙",
-        "desc": "台湾はかつて北朝鮮の第四の輸出先であり、平壌のオフィスにはAcerのコンピュータや和成衛浴（HCG）が溢れていた。この活発な貿易から全面禁輸への歴史は、秘密農業援助、海上密輸、そして国家安全情報における深層の力関係を織り交ぜている。",
-        "category": "history",
-        "href": "/ja/history/taiwan-north-korea-relations",
-        "date": "2026-12-12T11:34:01+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "王連晟（蝦爸）：23台の機械が同時に『論語』を翻す台湾のサウンド・インスタレーション・アーティスト",
-        "desc": "1985年台北生まれ。東華大学情報工学科、台北芸術大学テクノロジー芸術研究所出身。2017年、作品『Reading Plan』（23台の自動ページめくり機械が『論語』を同時に朗読する）でロンドン・ルメン賞（Lumen Prize）彫刻部門大賞を受賞。翌2018年には台北美術賞大賞も受賞。台湾のサウンドアート集団i/O Labのメンバー、2009-2010年「失声祭」主宰、FAB DAO「百岳計画」の6人のアーティストの一人。現在、台北芸術大学新媒體芸術系助理教授。2022年北美館（台北市立美術館）『混沌の境界』での自動動作する5組のインスタレーションから、2025年関渡美術館『機械のその後』における仏像・キリスト像・道教神祇の自動化プラットフォームによるAI倫理の審問まで、王連晟はアルゴリズム・機械・音響の3つの糸を同じ現代サウンドアート史に書き込んだ台湾のクリエイターである。",
-        "category": "art",
-        "href": "/ja/art/wang-lien-cheng-artist",
-        "date": "2026-12-12T11:34:01+08:00",
-        "readingTime": 15,
-        "image": ""
       }
     ],
     "ko": [
+      {
+        "title": "아구이 애니메이션: 한 플래시 캐릭터가 어떻게 대만 사람들의 컴퓨터 수업, 음반, 방역 캠페인에 들어왔나",
+        "desc": "1999년, 장룽구이가 춘수당 과학기술 엔터테인먼트를 설립하고 플래시로 둥근 얼굴과 독특한 목소리를 가진 아구이를 만들었다. 몇 분 만에 볼 수 있는 짧은 애니메이션은 친구들에게 쉽게 전해졌다. 2001년 음반 《아구이의 낙원》이 '한 사람 한 표로 \"고기 티켓\" 구하기'라는 구호로 캐릭터의 존폐를 네티즌 투표에 맡겼고, 서버가 여러 번 과부하됐다. 아구이는 영화 《아구이가 너를 때려》에도 출연하고 일본과 중국 웹사이트를 선보였으며, 2003년에는 '아구이 항 SARS 비결'로 아이들에게 마스크 착용, 손 씻기, 귀 체온 측정을 가르쳤다. 현재 공식 웹사이트는 업데이트가 중단됐고, 많은 사람들이 목소리와 몇 개 클립만으로 알아본다.",
+        "category": "culture",
+        "href": "/ko/culture/a-kuei-flash-animation",
+        "date": "2026-12-20T14:35:59+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "타이완 경비: 모두의 기회를 위해 심판 없는 바람 속으로 어린 비둘기를 날려 보내다",
+        "desc": "타이완 경비는 어린 비둘기의 해상 날리기, 비둘기 우리 기술, 사설 비둘기회, 산업 체인과 베팅을 동일한 규칙 체계로 통합한다. 이 제도는 고위험을 통해 모두에게 기회가 있다는 평등한 상상을 만들어내지만, 미처 적응하지 못한 어린 비둘리가 방향 상실, 실종, 경기 후 유기 등의 대가를 치르도록 함으로써 동물 복지, 공공 거버넌스, 지역 사회 및 책임 추적의 난제를 남긴다.",
+        "category": "society",
+        "href": "/ko/society/taiwan-pigeon-racing",
+        "date": "2026-12-20T14:35:59+08:00",
+        "readingTime": 10,
+        "image": "/article-images/society/homing-pigeon-portrait.webp"
+      },
       {
         "title": "랴오충즈: '어린 배우 시절'에서 가자희의 기억을 남기는 방법까지",
         "desc": "기륭 출신의 가자희(歌仔戲) 예술가로, 15세에 금산악사로 보내져 배우를 배웠습니다. '어린 배우' 시절부터 내대, 외대, 라디오, TV를 거치며 대만의 제1 고단(苦旦)이라 불리게 되었습니다. 인생의 후반기에는 몸으로 익힌 극종을 창법, 몸짓, 대본, 교재로 세분화하여 신전 가자희 극단과 문교 재단을 설립했습니다. 약 200여 곡의 중요한 곡조를 기록함으로써 학생들이 배울 수 있고, 대본을 읽을 수 있으며, 영상을 보존할 수 있도록 하여 가자희의 기억이 노인들의 기억에만 머물지 않도록 하는 방법을 남겼습니다.",
@@ -1070,27 +1088,18 @@
         "date": "2026-12-12T14:52:08+08:00",
         "readingTime": 14,
         "image": ""
-      },
-      {
-        "title": "전력망韌性: 정전 이후, 누가 도시를 먼저 회복시키는가",
-        "desc": "2017년 815 정전과 2022년 303 대정전은 타이완의 전력망이 취약한 진짜 이유가 발전량뿐 아니라 집중화된 노드, 운영 절차, 송배전 설비, 지역 복원력에 있음을 드러냈다. 전력이 의료·교통·통신·산업의 공통 기반이 된 지금, 韌性은 단순히 타이완전력의 공학 문제가 아니라 도시 전체가 전력을 잃은 후 어떻게 다시 시작할 것인가의 문제다.",
-        "category": "society",
-        "href": "/ko/society/taiwan-grid-resilience",
-        "date": "2026-12-12T14:49:27+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "모단사 사건: 석문 협곡 아래의 문명 충돌과 주권 각성",
-        "desc": "1874년, 해난 사고로 촉발된 군사 행동은 타이완 남단의 석문 협곡을 근대 동아시아 정세의 진앙지로 만들었다. 이는 일본 제국의 확장을 가늠하는 시험대였을 뿐만 아니라, 청나라가 변방 방어에서 적극적 통치로 전환하게 된 운명적 전환점이기도 했다.",
-        "category": "history",
-        "href": "/ko/history/mudan-incident",
-        "date": "2026-12-12T14:44:21+08:00",
-        "readingTime": 12,
-        "image": ""
       }
     ],
     "es": [
+      {
+        "title": "Arquitectura de Taiwán",
+        "desc": "Las casas de piedra seca de los pueblos Paiwan y Rukai pueden balancearse con los terremotos sin colapsar; los holandeses reconstruyeron el Fuerte San Domingo utilizando un sistema de baluartes; Matsunosuke Moriyama dejó más de veinte edificios de ladrillo rojo; Wang Da-hong sentó las bases de la arquitectura moderna con su formación en Harvard; Taipei 101 se mantiene estable en una zona sísmica gracias a una bola de amortiguamiento de 660 toneladas; y Huang Sheng-yuan construyó edificios públicos sin muros entre los arrozales de Yilan. Durante cuatrocientos años, la sabiduría constructiva de los pueblos indígenas, los holandeses, los japoneses y los han ha colisionado en esta isla, una cualidad híbrida que la Bienal de Arquitectura de Venecia describió como \"mantener la localidad en la globalización\".",
+        "category": "art",
+        "href": "/es/art/taiwanese-architecture",
+        "date": "2026-12-20T12:56:05+08:00",
+        "readingTime": null,
+        "image": ""
+      },
       {
         "title": "Premios Caballo de Oro: del mandarín a un concurso sin distinción de nacionalidad, aunque Taiwán suela perder en casa",
         "desc": "En 1963, Ivy Ling Po interpretó a Liang Shanbo y recibió un premio especial: el jurado dudó entre actor y actriz. En 1962 solo se admitía cine en mandarín, conforme a la política estatal. En 1996 entró el cine de China continental y en 2007, filmes sin mayoría de diálogos en chino. Taiwán pierde a menudo y el certamen sigue abierto. En 2026 ganó la hongkonesa «We Are Born Good».",
@@ -1351,15 +1360,6 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 11,
         "image": "/article-images/history/white-terror-judgment-document-1953.webp"
-      },
-      {
-        "title": "Reino de Dongning: veintiún años de una dinastía que incluyó a Taiwán en su nombre oficial",
-        "desc": "En febrero de 1662, el gobernador holandés Maetsuycker entregó las llaves de Fort Zeelandia, y Zheng Chenggong convirtió la isla en «Dongning». Durante los siguientes veintiún años, el clan Zheng estableció una administración de un prefectura, dos prefecturas y tres departamentos, dispersó al ejército para cultivar tierras, nombró a Chen Yonghua para dirigir el Estado y comerció con Japón y la Compañía Británica de las Indias Orientales. Tras la batalla naval de Penghu en julio de 1683, Shi Lang derrotó a la flota de Liu Guoxuan; en octubre, Zheng Kechang se rindió a la dinastía Qing, poniendo fin al periodo de Dongning.",
-        "category": "history",
-        "href": "/es/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
       }
     ],
     "fr": [
@@ -1445,8 +1445,8 @@
         "image": "/article-images/society/budaixi-puppets-2023.webp"
       },
       {
-        "title": "Industrie des semi-conducteurs : du transfert de technologie RCA au nitrure de gallium et à l'encapsulation quantique, 50 ans de révolution des matériaux",
-        "desc": "En 1973, l'ITRI a dépensé 4,5 millions de dollars américains pour acquérir la technologie des circuits intégrés auprès de l'américain RCA, envoyant 19 ingénieurs se former aux États-Unis ; ce coût de formation est devenu la première pierre du royaume taïwanais des semi-conducteurs. En 1987, Morris Chang a fondé TSMC, inaugurant un modèle de fonderie pure inédit ; quarante ans plus tard, le nœud 2 nm entre en production de masse à Kaohsiung, en tête mondialement, le nitrure de gallium réduit la taille de vos chargeurs rapides, l'encapsulation CoWoS soutient les puces IA de NVIDIA, le prochain champ de bataille s'étend déjà aux puces quantiques et à la science des matériaux, mais Taïwan n'a pas encore assuré sa place de fonderie dans l'ère quantique.",
+        "title": "L'industrie des semi-conducteurs : 50 ans de révolution des matériaux, du transfert de technologie RCA au nitrure de gallium et à l'encapsulation quantique",
+        "desc": "En 1973, l'ITRI a dépensé 4,5 millions de dollars US pour acquérir la technologie des circuits intégrés auprès de la société américaine RCA, envoyant 19 ingénieurs se former aux États-Unis ; ces frais de scolarité sont devenus la première pierre angulaire du royaume des semi-conducteurs à Taïwan. En 1987, Morris Chang a fondé TSMC, créant un modèle de fonderie pure sans précédent. Quarante ans plus tard, la production de masse du 2 nm à Kaohsiung domine le monde, le nitrure de gallium réduit la taille de vos chargeurs rapides, et l'encapsulation CoWoS soutient les puces d'IA de NVIDIA. Le prochain champ de bataille s'étend désormais aux puces quantiques et à la science des matériaux, mais Taïwan n'a pas encore consolidé sa position de fonderie pour l'ère quantique.",
         "category": "technology",
         "href": "/fr/technology/taiwan-semiconductor-industry",
         "date": "2026-12-12T11:18:21+08:00",
@@ -3349,8 +3349,8 @@
         "image": ""
       },
       {
-        "title": "Der Krieg um das Kauri-Holz: 19. Jahrhundert — Der Duft, den die Welt wollte, verbarg sich in den Bergen der indigenen Völker",
-        "desc": "1864 schrieb der britische Konsul Spencer Lindo Davidson in Tamsui drei Zahlen: 6, 16, 28. Ein Kauri-Block, der von seinem Ursprung in den Bergen bis nach Hongkong seinerzeit fast das Fünffache seines Werts erreichte. Der Unterschied — der Gewinn der Kolonialverwaltung und der indigenen Völker.",
+        "title": "Der Kampferkrieg des 19. Jahrhunderts: Der Duft, den die Welt begehrte, verborgen in den Bergen der Ureinwohner",
+        "desc": "1864 dokumentierte der britische Konsul Swinhoe in Tamsui: Eine Ladung Kampfer kostete am Ursprungsort 6 USD, wurde vom Dao-tai für 16 USD aufgekauft und in Hongkong für 28 USD verkauft – die Differenz floss in die Taschen des Dao-tai. 1868 beschoss das britische Schiff HMS Algerine Anping, was die Qing-Regierung zum Abschluss des „Kampfervertrags“ zwang und das staatliche Monopol beendete; 1886 errichtete Liu Ming-chuan ein Monopolamt, gefolgt vom Monopolgesetz 1899 und der Gründung des Kampfermonopolamtes 1901. Zwischen 1891 und 1895 machten Taiwans Kampferexporte 30 % bis 66 % des Weltmarktes aus; nach dem Widerstand des Dapao-Stammes gegen die japanische Herrschaft zwischen 1900 und 1906 sank deren Bevölkerung drastisch – der Preis dafür waren die Wälder und Verteidigungslinien der Ureinwohner.",
         "category": "history",
         "href": "/de/history/19th-century-camphor-wars",
         "date": "2026-12-08T22:06:35+08:00",

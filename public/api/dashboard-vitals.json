@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-20T22:05:49.688Z",
+  "lastUpdated": "2026-12-21T22:04:59.129Z",
   "totalArticles": 1457,
   "contributors": 87,
   "stars": 1308,
   "forks": 201,
-  "articlesLast7Days": 195,
+  "articlesLast7Days": 121,
   "articlesLast30Days": 474,
   "humanReviewedPercent": 13.5,
   "curation": {
@@ -16,18 +16,18 @@
   "avgRevision": 7.3,
   "languageCoverage": {
     "zh-TW": 1457,
-    "en": 1310,
+    "en": 1311,
     "ja": 1311,
-    "ko": 1309,
-    "es": 1309,
-    "fr": 1311,
+    "ko": 1310,
+    "es": 1310,
+    "fr": 1312,
     "vi": 1312,
     "id": 1310,
-    "pt": 1311,
-    "hi": 1309,
+    "pt": 1312,
+    "hi": 1310,
     "ar": 1312,
     "ru": 1309,
-    "de": 1309
+    "de": 1310
   },
   "bodyInternalLinks": {
     "zero_count": 1197,

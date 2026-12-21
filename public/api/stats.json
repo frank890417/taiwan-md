@@ -1,8 +1,8 @@
 {
-  "totalArticles": 17205,
+  "totalArticles": 17212,
   "totalCategories": 15,
   "estimatedContributors": 87,
-  "totalTags": 9377,
+  "totalTags": 9391,
   "categories": [
     {
       "name": "people",
@@ -50,7 +50,7 @@
     },
     {
       "name": "music",
-      "count": 499
+      "count": 506
     },
     {
       "name": "politics",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1311,
-    "hi": 1311,
-    "ko": 1311,
-    "en": 1312,
-    "pt": 1313,
+    "es": 1312,
+    "hi": 1312,
+    "ko": 1312,
+    "en": 1313,
+    "pt": 1314,
     "ja": 1313,
     "vi": 1314,
-    "de": 1311,
-    "fr": 1313,
+    "de": 1312,
+    "fr": 1314,
     "ru": 1311,
     "zh-TW": 1459,
     "id": 1312,
     "ar": 1314
   },
-  "lastUpdated": "2026-12-20T22:05:30.741Z",
+  "lastUpdated": "2026-12-21T22:04:40.384Z",
   "stars": 1308,
   "forks": 201,
   "zhPages": 1457,
   "languagePages": {
     "zh-TW": 1457,
-    "en": 1312,
+    "en": 1313,
     "ja": 1313,
-    "ko": 1311,
-    "es": 1311,
-    "fr": 1313,
+    "ko": 1312,
+    "es": 1312,
+    "fr": 1314,
     "vi": 1314,
     "id": 1312,
-    "pt": 1313,
-    "hi": 1311,
+    "pt": 1314,
+    "hi": 1312,
     "ar": 1314,
     "ru": 1311,
-    "de": 1311
+    "de": 1312
   },
-  "enPages": 1312,
+  "enPages": 1313,
   "totalPages": 1457
 }

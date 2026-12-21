@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T22:05:30.844Z",
+  "lastUpdated": "2026-12-21T22:04:40.391Z",
   "totals": {
     "contributors": 87,
     "activeWindow": "last 30d"
@@ -7,15 +7,15 @@
   "leaderboard": [
     {
       "login": "frank890417",
-      "commits": 12139,
+      "commits": 12147,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-21 02:38:17 +0800",
+      "lastCommitAt": "2026-12-22 02:37:04 +0800",
       "primaryArea": "system",
       "breakdown": {
         "content": 2104,
-        "system": 6015,
+        "system": 6020,
         "translation": 2608
       }
     },
@@ -35,16 +35,16 @@
     },
     {
       "login": "tboydar",
-      "commits": 344,
+      "commits": 345,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-12-18 12:16:17 +0800",
+      "lastCommitAt": "2026-12-20 14:35:59 +0800",
       "primaryArea": "content",
       "breakdown": {
         "content": 206,
         "system": 23,
-        "translation": 128
+        "translation": 129
       }
     },
     {
@@ -91,16 +91,16 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 48,
+      "commits": 49,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-18 12:13:24 +0800",
+      "lastCommitAt": "2026-12-20 12:56:05 +0800",
       "primaryArea": "translation",
       "breakdown": {
         "content": 0,
         "system": 0,
-        "translation": 46
+        "translation": 47
       }
     },
     {
@@ -914,16 +914,16 @@
     },
     {
       "login": "tboydar",
-      "commits": 344,
+      "commits": 345,
       "avatarUrl": "https://avatars.githubusercontent.com/u/169805?v=4",
       "profileUrl": "https://github.com/tboydar",
       "firstCommitAt": "2026-03-23 22:51:19 +0800",
-      "lastCommitAt": "2026-12-18 12:16:17 +0800",
+      "lastCommitAt": "2026-12-20 14:35:59 +0800",
       "primaryArea": "content",
       "breakdown": {
         "content": 206,
         "system": 23,
-        "translation": 128
+        "translation": 129
       }
     },
     {
@@ -972,15 +972,15 @@
   "topSystem": [
     {
       "login": "frank890417",
-      "commits": 12139,
+      "commits": 12147,
       "avatarUrl": "https://avatars.githubusercontent.com/u/4727572?v=4",
       "profileUrl": "https://github.com/frank890417",
       "firstCommitAt": "2026-03-17 16:05:41 +0800",
-      "lastCommitAt": "2026-12-21 02:38:17 +0800",
+      "lastCommitAt": "2026-12-22 02:37:04 +0800",
       "primaryArea": "system",
       "breakdown": {
         "content": 2104,
-        "system": 6015,
+        "system": 6020,
         "translation": 2608
       }
     },
@@ -1072,16 +1072,16 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 48,
+      "commits": 49,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-18 12:13:24 +0800",
+      "lastCommitAt": "2026-12-20 12:56:05 +0800",
       "primaryArea": "translation",
       "breakdown": {
         "content": 0,
         "system": 0,
-        "translation": 46
+        "translation": 47
       }
     },
     {
@@ -1146,16 +1146,16 @@
     },
     {
       "login": "aiwlulu",
-      "commits": 48,
+      "commits": 49,
       "avatarUrl": "https://avatars.githubusercontent.com/u/68764556?v=4",
       "profileUrl": "https://github.com/aiwlulu",
       "firstCommitAt": "2026-12-12 14:40:38 +0800",
-      "lastCommitAt": "2026-12-18 12:13:24 +0800",
+      "lastCommitAt": "2026-12-20 12:56:05 +0800",
       "primaryArea": "translation",
       "breakdown": {
         "content": 0,
         "system": 0,
-        "translation": 46
+        "translation": 47
       }
     },
     {

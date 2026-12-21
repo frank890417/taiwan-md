@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T22:05:49.688Z",
+  "lastUpdated": "2026-12-21T22:04:59.129Z",
   "languages": [
     "zh-TW",
     "en",
@@ -28,18 +28,18 @@
       "zhTotal": 1457
     },
     "en": {
-      "total": 1310,
-      "percentage": 89.9,
-      "fresh": 1292,
+      "total": 1311,
+      "percentage": 90,
+      "fresh": 1296,
       "metadataStale": 12,
-      "stale": 6,
-      "missing": 147,
+      "stale": 3,
+      "missing": 146,
       "orphan": 0,
-      "deficit": 147,
-      "freshPct": 88.7,
-      "bodyFreshPct": 89.5,
+      "deficit": 146,
+      "freshPct": 88.9,
+      "bodyFreshPct": 89.8,
       "onHold": 145,
-      "missingActionable": 2,
+      "missingActionable": 1,
       "zhTotal": 1457
     },
     "ja": {
@@ -58,60 +58,60 @@
       "zhTotal": 1457
     },
     "ko": {
-      "total": 1309,
-      "percentage": 89.8,
-      "fresh": 1287,
+      "total": 1310,
+      "percentage": 89.9,
+      "fresh": 1290,
       "metadataStale": 14,
-      "stale": 8,
-      "missing": 148,
+      "stale": 6,
+      "missing": 147,
       "orphan": 0,
-      "deficit": 148,
-      "freshPct": 88.3,
-      "bodyFreshPct": 89.3,
+      "deficit": 147,
+      "freshPct": 88.5,
+      "bodyFreshPct": 89.5,
       "onHold": 145,
-      "missingActionable": 3,
+      "missingActionable": 2,
       "zhTotal": 1457
     },
     "es": {
-      "total": 1309,
-      "percentage": 89.8,
-      "fresh": 1291,
+      "total": 1310,
+      "percentage": 89.9,
+      "fresh": 1294,
       "metadataStale": 10,
-      "stale": 8,
-      "missing": 148,
+      "stale": 6,
+      "missing": 147,
       "orphan": 0,
-      "deficit": 148,
-      "freshPct": 88.6,
-      "bodyFreshPct": 89.3,
+      "deficit": 147,
+      "freshPct": 88.8,
+      "bodyFreshPct": 89.5,
       "onHold": 145,
-      "missingActionable": 3,
+      "missingActionable": 2,
       "zhTotal": 1457
     },
     "fr": {
-      "total": 1311,
+      "total": 1312,
       "percentage": 90,
-      "fresh": 1295,
+      "fresh": 1297,
       "metadataStale": 11,
-      "stale": 5,
-      "missing": 146,
+      "stale": 4,
+      "missing": 145,
       "orphan": 0,
-      "deficit": 146,
-      "freshPct": 88.9,
-      "bodyFreshPct": 89.6,
+      "deficit": 145,
+      "freshPct": 89,
+      "bodyFreshPct": 89.8,
       "onHold": 145,
-      "missingActionable": 1,
+      "missingActionable": 0,
       "zhTotal": 1457
     },
     "vi": {
       "total": 1312,
       "percentage": 90,
-      "fresh": 1294,
+      "fresh": 1295,
       "metadataStale": 8,
-      "stale": 10,
+      "stale": 9,
       "missing": 145,
       "orphan": 0,
       "deficit": 145,
-      "freshPct": 88.8,
+      "freshPct": 88.9,
       "bodyFreshPct": 89.4,
       "onHold": 145,
       "missingActionable": 0,
@@ -120,59 +120,59 @@
     "id": {
       "total": 1310,
       "percentage": 89.9,
-      "fresh": 1280,
+      "fresh": 1281,
       "metadataStale": 21,
-      "stale": 9,
+      "stale": 8,
       "missing": 147,
       "orphan": 0,
       "deficit": 147,
       "freshPct": 87.9,
-      "bodyFreshPct": 89.3,
+      "bodyFreshPct": 89.4,
       "onHold": 145,
       "missingActionable": 2,
       "zhTotal": 1457
     },
     "pt": {
-      "total": 1311,
+      "total": 1312,
       "percentage": 90,
-      "fresh": 1297,
+      "fresh": 1299,
       "metadataStale": 10,
-      "stale": 4,
-      "missing": 146,
+      "stale": 3,
+      "missing": 145,
       "orphan": 0,
-      "deficit": 146,
-      "freshPct": 89,
-      "bodyFreshPct": 89.7,
+      "deficit": 145,
+      "freshPct": 89.2,
+      "bodyFreshPct": 89.8,
       "onHold": 145,
-      "missingActionable": 1,
+      "missingActionable": 0,
       "zhTotal": 1457
     },
     "hi": {
-      "total": 1309,
-      "percentage": 89.8,
-      "fresh": 1271,
+      "total": 1310,
+      "percentage": 89.9,
+      "fresh": 1273,
       "metadataStale": 17,
-      "stale": 21,
-      "missing": 148,
+      "stale": 20,
+      "missing": 147,
       "orphan": 0,
-      "deficit": 148,
-      "freshPct": 87.2,
-      "bodyFreshPct": 88.4,
+      "deficit": 147,
+      "freshPct": 87.4,
+      "bodyFreshPct": 88.5,
       "onHold": 145,
-      "missingActionable": 3,
+      "missingActionable": 2,
       "zhTotal": 1457
     },
     "ar": {
       "total": 1312,
       "percentage": 90,
-      "fresh": 1294,
-      "metadataStale": 10,
-      "stale": 8,
+      "fresh": 1297,
+      "metadataStale": 9,
+      "stale": 6,
       "missing": 145,
       "orphan": 0,
       "deficit": 145,
-      "freshPct": 88.8,
-      "bodyFreshPct": 89.5,
+      "freshPct": 89,
+      "bodyFreshPct": 89.6,
       "onHold": 145,
       "missingActionable": 0,
       "zhTotal": 1457
@@ -180,31 +180,31 @@
     "ru": {
       "total": 1309,
       "percentage": 89.8,
-      "fresh": 1295,
+      "fresh": 1297,
       "metadataStale": 8,
-      "stale": 6,
+      "stale": 4,
       "missing": 148,
       "orphan": 0,
       "deficit": 148,
-      "freshPct": 88.9,
-      "bodyFreshPct": 89.4,
+      "freshPct": 89,
+      "bodyFreshPct": 89.6,
       "onHold": 145,
       "missingActionable": 3,
       "zhTotal": 1457
     },
     "de": {
-      "total": 1309,
-      "percentage": 89.8,
-      "fresh": 1224,
-      "metadataStale": 58,
-      "stale": 27,
-      "missing": 148,
+      "total": 1310,
+      "percentage": 89.9,
+      "fresh": 1227,
+      "metadataStale": 57,
+      "stale": 26,
+      "missing": 147,
       "orphan": 0,
-      "deficit": 148,
-      "freshPct": 84,
-      "bodyFreshPct": 88,
+      "deficit": 147,
+      "freshPct": 84.2,
+      "bodyFreshPct": 88.1,
       "onHold": 145,
-      "missingActionable": 3,
+      "missingActionable": 2,
       "zhTotal": 1457
     }
   },
@@ -300,8 +300,8 @@
       "zh-TW": 54,
       "en": {
         "count": 52,
-        "fresh": 51,
-        "stale": 1,
+        "fresh": 52,
+        "stale": 0,
         "missing": 1,
         "deficit": 2
       },
@@ -314,15 +314,15 @@
       },
       "ko": {
         "count": 53,
-        "fresh": 52,
-        "stale": 1,
+        "fresh": 53,
+        "stale": 0,
         "missing": 1,
         "deficit": 1
       },
       "es": {
         "count": 53,
-        "fresh": 52,
-        "stale": 1,
+        "fresh": 53,
+        "stale": 0,
         "missing": 1,
         "deficit": 1
       },
@@ -349,8 +349,8 @@
       },
       "pt": {
         "count": 53,
-        "fresh": 52,
-        "stale": 1,
+        "fresh": 53,
+        "stale": 0,
         "missing": 1,
         "deficit": 1
       },
@@ -363,8 +363,8 @@
       },
       "ar": {
         "count": 53,
-        "fresh": 51,
-        "stale": 2,
+        "fresh": 52,
+        "stale": 1,
         "missing": 1,
         "deficit": 1
       },
@@ -377,8 +377,8 @@
       },
       "de": {
         "count": 53,
-        "fresh": 51,
-        "stale": 2,
+        "fresh": 52,
+        "stale": 1,
         "missing": 1,
         "deficit": 1
       }
@@ -648,8 +648,8 @@
       "zh-TW": 92,
       "en": {
         "count": 92,
-        "fresh": 90,
-        "stale": 2,
+        "fresh": 92,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -683,8 +683,8 @@
       },
       "vi": {
         "count": 92,
-        "fresh": 91,
-        "stale": 1,
+        "fresh": 92,
+        "stale": 0,
         "missing": 0,
         "deficit": 0
       },
@@ -704,8 +704,8 @@
       },
       "hi": {
         "count": 92,
-        "fresh": 89,
-        "stale": 3,
+        "fresh": 90,
+        "stale": 2,
         "missing": 0,
         "deficit": 0
       },
@@ -811,11 +811,11 @@
         "deficit": 52
       },
       "de": {
-        "count": 129,
-        "fresh": 128,
+        "count": 130,
+        "fresh": 129,
         "stale": 1,
         "missing": 52,
-        "deficit": 53
+        "deficit": 52
       }
     },
     "lifestyle": {
@@ -908,11 +908,11 @@
     "music": {
       "zh-TW": 40,
       "en": {
-        "count": 38,
-        "fresh": 38,
+        "count": 39,
+        "fresh": 39,
         "stale": 0,
-        "missing": 2,
-        "deficit": 2
+        "missing": 1,
+        "deficit": 1
       },
       "ja": {
         "count": 36,
@@ -922,25 +922,25 @@
         "deficit": 4
       },
       "ko": {
-        "count": 38,
-        "fresh": 38,
+        "count": 39,
+        "fresh": 39,
         "stale": 0,
-        "missing": 2,
-        "deficit": 2
+        "missing": 1,
+        "deficit": 1
       },
       "es": {
-        "count": 38,
-        "fresh": 38,
+        "count": 39,
+        "fresh": 39,
         "stale": 0,
-        "missing": 2,
-        "deficit": 2
+        "missing": 1,
+        "deficit": 1
       },
       "fr": {
-        "count": 38,
-        "fresh": 38,
+        "count": 39,
+        "fresh": 39,
         "stale": 0,
-        "missing": 2,
-        "deficit": 2
+        "missing": 1,
+        "deficit": 1
       },
       "vi": {
         "count": 38,
@@ -957,18 +957,18 @@
         "deficit": 2
       },
       "pt": {
+        "count": 39,
+        "fresh": 39,
+        "stale": 0,
+        "missing": 1,
+        "deficit": 1
+      },
+      "hi": {
         "count": 38,
         "fresh": 38,
         "stale": 0,
-        "missing": 2,
+        "missing": 1,
         "deficit": 2
-      },
-      "hi": {
-        "count": 37,
-        "fresh": 37,
-        "stale": 0,
-        "missing": 2,
-        "deficit": 3
       },
       "ar": {
         "count": 39,
@@ -985,11 +985,11 @@
         "deficit": 2
       },
       "de": {
-        "count": 38,
-        "fresh": 38,
+        "count": 39,
+        "fresh": 39,
         "stale": 0,
-        "missing": 2,
-        "deficit": 2
+        "missing": 1,
+        "deficit": 1
       }
     },
     "nature": {
@@ -1358,22 +1358,22 @@
       },
       "ko": {
         "count": 72,
-        "fresh": 69,
-        "stale": 3,
+        "fresh": 70,
+        "stale": 2,
         "missing": 1,
         "deficit": 4
       },
       "es": {
         "count": 73,
-        "fresh": 71,
-        "stale": 2,
+        "fresh": 72,
+        "stale": 1,
         "missing": 1,
         "deficit": 3
       },
       "fr": {
         "count": 72,
-        "fresh": 70,
-        "stale": 2,
+        "fresh": 71,
+        "stale": 1,
         "missing": 1,
         "deficit": 4
       },
@@ -1386,8 +1386,8 @@
       },
       "id": {
         "count": 72,
-        "fresh": 70,
-        "stale": 2,
+        "fresh": 71,
+        "stale": 1,
         "missing": 1,
         "deficit": 4
       },
@@ -1406,16 +1406,16 @@
         "deficit": 1
       },
       "ar": {
-        "count": 74,
-        "fresh": 73,
-        "stale": 1,
+        "count": 75,
+        "fresh": 75,
+        "stale": 0,
         "missing": 1,
-        "deficit": 2
+        "deficit": 1
       },
       "ru": {
         "count": 75,
-        "fresh": 72,
-        "stale": 3,
+        "fresh": 74,
+        "stale": 1,
         "missing": 1,
         "deficit": 1
       },
@@ -1430,7 +1430,6 @@
   },
   "missing": {
     "en": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
@@ -1727,7 +1726,6 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "ko": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
@@ -1877,7 +1875,6 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "es": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
@@ -2027,7 +2024,6 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "fr": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
@@ -2471,7 +2467,6 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "pt": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
@@ -2619,7 +2614,6 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "hi": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
@@ -3066,7 +3060,6 @@
       "Politics/黨國：一個黨同時是政府、軍隊與學校，台灣花了四十年拆開它.md"
     ],
     "de": [
-      "Music/那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首.md",
       "Nature/臺灣夜鷹：河床沒了，牠在你家屋頂下蛋.md",
       "Culture/臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔.md",
       "History/八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉.md",
