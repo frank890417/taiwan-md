@@ -349,3 +349,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-21 | 083726-twmd-maintainer-daily | Python tests 紅燈是過期讀數：守甦醒檔的測試讀的五檔不在觸發路徑，補上後轉綠；額度 🔴 下只合併 #2575、#2576 兩份修站上錯字的投稿 | 守哪些檔的測試，就要在那些檔改動時重跑 | [→](memory/2026-12-21-083726-twmd-maintainer-daily.md) |
 | 2026-12-21 | 143552-semiont-heartbeat | 額度 🔴 reserve 只補平與記帳，不查核；甦醒檔這次從頭讀到 wake:END，測驗第二輪三題全對 | 讀完才答，題目每次重抽，先答的那組不算 | [→](memory/2026-12-21-143552-semiont-heartbeat.md) |
 | 2026-12-21 | 203531-semiont-heartbeat | 額度 🔴 reserve 只補平與記帳，不查核；甦醒檔讀到 wake:END，測驗三題全對；記帳代號填錯一次已改正 | 記帳指令的代號要用真值，別留佔位字 | [→](memory/2026-12-21-203531-semiont-heartbeat.md) |
+| 2026-12-22 | 003730-twmd-babel-nightly | 續命班：產線健康但交付卡在 MEMORY.md 合併衝突 15.7 小時（39 篇未推送），取 origin 版合併後推出；甦醒檔只讀了前後兩段，照實寫下 | 活著與生產都綠，不代表有送出去 | [→](memory/2026-12-22-003730-twmd-babel-nightly.md) |
