@@ -1,16 +1,16 @@
 ---
-title: 'Der Krieg um das Kauri-Holz: 19. Jahrhundert — Der Duft, den die Welt wollte, verbarg sich in den Bergen der indigenen Völker'
-description: '1864 schrieb der britische Konsul Spencer Lindo Davidson in Tamsui drei Zahlen: 6, 16, 28. Ein Kauri-Block, der von seinem Ursprung in den Bergen bis nach Hongkong seinerzeit fast das Fünffache seines Werts erreichte. Der Unterschied — der Gewinn der Kolonialverwaltung und der indigenen Völker.'
+title: 'Der Kampferkrieg des 19. Jahrhunderts: Der Duft, den die Welt begehrte, verborgen in den Bergen der Ureinwohner'
+description: '1864 dokumentierte der britische Konsul Swinhoe in Tamsui: Eine Ladung Kampfer kostete am Ursprungsort 6 USD, wurde vom Dao-tai für 16 USD aufgekauft und in Hongkong für 28 USD verkauft – die Differenz floss in die Taschen des Dao-tai. 1868 beschoss das britische Schiff HMS Algerine Anping, was die Qing-Regierung zum Abschluss des „Kampfervertrags“ zwang und das staatliche Monopol beendete; 1886 errichtete Liu Ming-chuan ein Monopolamt, gefolgt vom Monopolgesetz 1899 und der Gründung des Kampfermonopolamtes 1901. Zwischen 1891 und 1895 machten Taiwans Kampferexporte 30 % bis 66 % des Weltmarktes aus; nach dem Widerstand des Dapao-Stammes gegen die japanische Herrschaft zwischen 1900 und 1906 sank deren Bevölkerung drastisch – der Preis dafür waren die Wälder und Verteidigungslinien der Ureinwohner.'
 date: 2026-04-25
 category: 'History'
 tags:
   [
-    'Kauri-Holz',
-    '1860er Öffnung',
+    'Kampfer',
+    'Öffnung der Häfen 1860',
     'Qing-Dynastie',
-    'britische Kaufleute',
+    'britische Firmen',
     'indigene Völker',
-    'globaler Handel',
+    'Welthandel',
     'Forstwirtschaft',
     '19. Jahrhundert',
   ]
@@ -20,120 +20,120 @@ featured: false
 lastVerified: 2026-04-25
 lastHumanReview: false
 researchReport: 'reports/research/2026-04/19世紀的樟腦戰爭.md'
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/history/great-camphor-tree-stopel-1898.webp'
 imageCredit: 'Karl Theodor Stöpel / Wikimedia Commons'
 imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Great_Camphor_tree_1898.jpg'
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'History/19世紀的樟腦戰爭.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:04245348572d70d0'
+sourceCommitSha: '66d82982de'
+sourceContentHash: 'sha256:1fb97352398fac5d'
 sourceBodyHash: 'sha256:308ab8066ca9a9d0'
-translatedAt: '2026-09-12T19:24:15+08:00'
+translatedAt: '2026-12-21T01:34:03+08:00'
 ---
 
-> **30-Sekunden-Überblick**: Nach der Hafenöffnung Taiwans 1860 entwickelte sich Kauri-Holz von einem traditionellen Medikament zu einem globalen Industrierohstoff: Billardbälle, Zahnprothesen, Filmbänder und Rauchpulver benötigten es. Doch alle Kauri-Bäume wucherten auf den Jagdgebieten der indigenen Völker. 1868 schossen britische Kriegsschiffe auf den Hafen von Anping und zwangen das Qing-Reich, das Kauri-Monopol abzuschaffen — ein Konflikt, der später als der „Kauri-Krieg“ bekannt wurde. Die Kugeln trafen eine Steuerquittung, die das Qing-Reich vierzig Jahre finanzierte. Die wahre Kosten wurden in den folgenden vierzig Jahren beglichen: Liu Mingchuan’s Expeditionslinien, das Kauri-Monopol der japanischen Kolonialverwaltung und der Bevölkerungsrückgang der Topa-Gesellschaft von über tausend auf weniger als dreihundert zwischen 1900 und 1906. Ein Satz, den Davidson 1864 schrieb, wurde über hundert Jahre lang gelesen: „Die Chinesen können nur in die Bergregionen vordringen, die von den friedlicheren Stämmen besetzt sind.“
+> **30-Sekunden-Überblick**: Nach der Öffnung der Häfen in Taiwan im Jahr 1860 wandelte sich Kampfer von einem traditionellen chinesischen Arzneimittel zu einem globalen industriellen Rohstoff: Billardkugeln, Gebisse, Filmrollen und rauchfreier Schießpulver benötigten ihn. Doch die Kampferbäume der ganzen Insel wuchsen auf den Jagdgründen der indigenen Völker. 1868 beschoss ein britisches Kriegsschiff den Hafen von Anping und zwang die Qing-Regierung, das staatliche Kampfermonopol aufzugeben – ein Ereignis, das als „Kampferkrieg“ in die Geschichte einging. Die Kanonenkugeln trafen eine Steuerrechnung, die das Finanzwesen der Qing-Dynastie vier Jahrzehnte lang gestützt hatte. Der wahre Preis wurde in den folgenden vierzig Jahren bezahlt: durch Liu Ming-chuans Verteidigungslinien, das Kampfermonopolamt während der japanischen Kolonialzeit und den drastischen Bevölkerungsrückgang des Dapao-Stammes von über tausend auf nur noch etwa dreihundert Menschen im Jahr 1906. Ein Satz, den Swinhoe 1864 niederschrieb, wurde über hundert Jahre lang gelesen: „Die Chinesen können nur in die Bergregionen vordringen, die von friedfertigeren Stämmen besetzt sind.“
 
-## Die Gleichung
+## Die Kalkulation
 
-Am 6. Februar 1864 in Tamsui. Der britische Konsul Davidson notierte in seinem Konsularbericht drei Zahlen: **6, 16, 28**.
+6. Februar 1864, Tamsui. Der britische Konsul Swinhoe notierte in seinem Konsulatsbericht drei Zahlen: **6, 16, 28**.
 
-Ein Kauri-Block (etwa 60 kg), der in seiner Herkunft 6 Dollar kostete. Der taiwanesische Gouverneur kaufte ihn vom Hersteller für 16 Dollar. Dieselbe Ladung wurde nach Hongkong gebracht und für 28 Dollar verkauft[^1].
+Eine Ladung Kampfer (ca. 60 kg) kostete am Ursprungsort 6 USD. Der Preis, zu dem der Dao-tai von Taiwan die Produzenten aufkaufte, betrug 16 USD. Dieselbe Ladung wurde in Hongkong für 28 USD verkauft[^1].
 
-Der Unterschied von fast dem Fünffachen, den keiner derjenigen erhielt, die die Bäume fällten. Er fiel in die Taschen der „Kolonialverwaltung“ — ein Zitat aus Davidsons Bericht, in dem er das Wort _Monopolist_ verwendete. In derselben Notiz ergänzte er: „Im Umkreis von Tamsui wird jährlich etwa 6.000 Kauri-Blöcke produziert“[^1].
+Die Differenz, die fast das Fünffache betrug, floss nicht an die Menschen, die die Kampferbäume fällten. Sie floss „in die Taschen des Dao-tai“ – dies sind Swinhoes Originalworte; er bezeichnete ihn als _monopolist_. Im selben Bericht fügte er hinzu: „In der Umgebung von Tamsui werden jährlich etwa 6.000 Ladungen Kampfer produziert“[^1].
 
-Die beeindruckende Zahl von 6.000 Blöcken verbarg eine Insel, die langsam von einer Steuerquittung aufgefressen wurde.
+Hinter dieser astronomischen Zahl von 6.000 Ladungen verbarg sich eine Insel, die langsam von einer in den Büchern stehenden Steuerrechnung verschlungen wurde.
 
-Und diese Steuerquittung wurde 1860 zu einem globalen Problem.
+Und das Problem dieser Rechnung entwickelte sich ab 1860 zu einem weltweiten Thema.
 
-## Wer besitzt die Berge?
+## Wem gehören die Berge?
 
-„Die riesigen Kauri-Bäume, aus denen Kauri-Holz extrahiert werden kann, wachsen entlang der Gebirgszüge von Formosa von Nord nach Süd.“ schrieb Davidson in seinem Aufsatz _Formosa Camphor_, „doch da die meisten dieser Gebirge in den Händen der indigenen Völker liegen, können die Chinesen nur in die Bergregionen vorstoßen, die an das chinesische Territorium grenzen und von den friedlicheren Stämmen besetzt sind.“[^1]
+„Die riesigen Kampferbäume, aus denen Kampfer extrahiert werden kann, ziehen sich durch die Gebirgsketten im Norden und Süden der Insel Formosa.“ Swinhoe schrieb in demselben Bericht „Formosa Camphor“: „Da jedoch der Großteil dieser Gebirge in den Händen der Ureinwohner liegt, können die Chinesen nur in jene Bergregionen vordringen, die an chinesisches Territorium angrenzen und von friedfertigeren Stämmen besetzt sind.“[^1]
 
-Dieser Satz trägt zwei Bedeutungen. Eine ist geografisch: Das Qing-Reich kontrollierte im 19. Jahrhundert nur die westlichen Ebenen und niedrigen Hügel Taiwans; das zentrale Gebirge und der Süden waren „Barbarenland“. Die zweite ist eine Vorbereitung: Um in die Berge zu kommen und Bäume zu fällen, musste zunächst geklärt werden, „wer die Berge besitzt.“
+Dieser Satz hat zwei Ebenen. Die erste ist eine geografische Tatsache: Im 19. Jahrhundert kontrollierte die Qing-Regierung in Taiwan faktisch nur die westlichen Ebenen sowie die niedrigen Hügelketten; das Zentralgebirge und der Süden galten als „Grenze zu den Barbaren“ (_fan-jie_). Die zweite Ebene ist eine Vorahnung: Um in die Berge zum Holzeinschlag vorzudringen, musste zuerst die Frage geklärt werden: „Wem gehören die Berge?“
 
-Das Qing-Reich reagierte mit einer Kopfgeldsetzung. Im Juli 1864 notierte Davidson in Su’ao: ursprünglich erhielt man 12 Silverlingen (etwa 4 Pfund) für jeden ermordeten „Barbaren“; im Jahr seiner Notiz, sank die Belohnung auf 4 Silverlingen (etwa 1 Pfund 6 Shilling 8 Pence)[^2].
+Die Lösung der Qing-Regierung war das Aussetzen von Kopfgeld. Im Juli 1864 notierte Swinhoe in Suao: Ursprünglich konnte man für die „Übergabe eines Kopfes eines Ureinwohners“ 12 Silbertaels (ca. 4 GBP) von Beamten erhalten; in dem Jahr, als er ankam, war das Kopfgeld auf 4 Silbertaels (ca. 1 GBP 6s 8d) gesunken[^2].
 
-Die chinesischen Kauri-Arbeiter gingen anders vor. „Sie schenkten Geschenke an die Stammesführer, um Erlaubnis zum Fällen zu erhalten.“ schrieb Davidson, „sie ließen die besten Teile der Bäume für Holz zurück, während der Rest in Splint geschnitten wurde.“[^1]
+Die Methode der chinesischen Kampfarbeiter war eine andere: „Sie überreichten den Stammesführern ein Geschenk, um die Erlaubnis zum Fällen der Kampferbäume zu erhalten.“ Swinhoe notierte: „Sie behielten die besten Teile des Baumes für die Holzverarbeitung und schnitten den Rest in Späne.“[^1]
 
-„Geschenke“ waren eine Handelssprache. Sie setzten voraus, dass die Berge einen Besitzer hatten. Doch diese Sprache hielt nur so lange, bis Kauri-Holz noch ein seltenes Gut war — sobald die Welt es massiv benötigte, wurden die Geschenke zu Kanonenkugeln.
+Das „Geschenk“ war eine Form der Handelssprache. Es setzte voraus, dass die Berge einen Besitzer hatten. Doch diese Sprache funktionierte nur so lange, wie Kampfer ein seltenes Gut war – sobald die Welt ihn in Massen benötigte, wurden Geschenke zu Kanonenkugeln.
 
-## Die Kanonen
+## Der Eisenkessel
 
-Die Methode zur Destillation von Kauri-Holz hatte Davidson 1864 gesehen, Pickering 1868 gesehen, und später auch die Inspektoren der japanischen Kolonialverwaltung gesehen. In dreißig Jahren hatte sich kaum etwas geändert.
+Die Methode zur Destillation von Kampfer hatte Swinhoe 1864 gesehen, Pickering 1868 und später auch die Ermittler des japanischen Generalgouvernements. In dreißig Jahren änderte sie sich kaum.
 
-„Die Holzspäne wurden in einem eisernen Topf zum Kochen gebracht, ein weiterer Topf wurde umgekehrt darauf gestellt, und der sublimierte Dampf war das, was die Menschen wollten.“[^1] Pickering beschrieb es 1898 noch einfacher in seiner Erinnerung: „The chips were boiled in iron pots, one inverted on another, and the sublimated vapour was the desired result.“[^3]
+„Die Späne werden in Eisenkesseln gekocht; ein zweiter Kessel wird umgekehrt darauf gesetzt, und der sublimierte Dampf ist das gewünschte Ergebnis.“[^1] Pickings Memoiren von 1898 beschreiben es noch einfacher: „The chips were boiled in iron pots, one inverted on another, and the sublimated vapour was the desired result.“[^3]
 
-Danach wurde das Kauri-Holz in große Fässer gepackt, deren Boden Löcher hatten, durch die das Kauri-Öl langsam auslief — ein Medikament gegen Gelenkschmerzen[^3]. Das feste Kauri-Holz wurde in Säcke gepackt, je ein Sack pro Tonne, und zum Hafen gebracht.
+Anschließend wurde der Kampfer in große Fässer gefüllt, deren Boden Löcher hatte, damit das Kampferöl langsam austreten konnte – es war ein bewährtes Mittel in der traditionellen chinesischen Medizin gegen Rheuma[^3]. Der feste Kampfer wurde dann in Säcke verpackt, jeweils eine Ladung pro Sack, und zum Hafen transportiert.
 
-Diese einfache Bergarbeit reichte aus, um den Anfang einer globalen Lieferkette zu bilden. Im März 1856, als 19-jähriger Davidson das erste Mal in den Hafen von Xinhua (heute Teil des Hafens von Taichung, wie Pickering in seinem Buch _Go-ch’e_ schrieb), bemerkte er zuerst: „Der Kauri-Duft, der in der Luft hing.“[^4] Die Einheimischen brachten ihn zu „den Kauri-Handelsgeschäften“, wo der Silbermünzhandler ihm sagte, dass er gerade Kauri-Holz für „ein Schiff mit zwei Masten, das vor der Gasse liegt und in den stürzenden Wellen schaukelt“ kaufte — und der Kapitän hieß „Cochrane“[^4].
+Diese primitive Arbeit in den Bergen bildete den Ursprung einer globalen Lieferkette. Am 19. März 1856 erreichte der damals 19-jährige Swinhoe zum ersten Mal den Hafen von Xiangshan vor der Küste von Hsinchu. Das Erste, was er beim Aussteigen bemerkte, war der „in der Luft schwebende Duft von Kampfer“[^4]. Ein Einheimischer führte ihn zu einer „Handelsstation eines Kampfermonopolisten“. Der Silberschmied der Station sagte ihm, er kaufe gerade Kampfer für „ein zweimastiges Segelschiff, das vor dem Dorf im aufgewühlten Wellengang schwankt ... der Kapitän heißt Corbitt“[^4].
 
-Das Schiff war das _Florence_, ein Handelsschiff der amerikanischen Reederei William Sather. Im Jahr 1856 war der Hafen von Xinhua eine Lücke im Monopolsystem — Kauri-Holz, das hier geladen wurde, umging das System der Kolonialverwaltung, wurde nach Hongkong gebracht und von dort nach Calcutta und London exportiert[^1][^4].
+Dieses Schiff war die _Florica_, ein Handelsschiff der US-Firma William & Co. Xiangshan im Jahr 1856 war eine Lücke im Monopolsystem der Qing-Regierung – geschmuggelter Kampfer wurde hier verladen, um den Büchern des Dao-tai zu entgehen, nach Hongkong transportiert und von dort weiter nach Kalkutta und London verschifft[^1][^4].
 
-Die Existenz dieser Lücken machte die Hafenöffnung 1860 überflüssig erscheinen lassen. Die Öffnung erforderte weit mehr als nur das Schließen dieser Lücken — die ganze Wand musste eingerissen werden.
+Die Existenz dieser Lücke ließ die Öffnung der Häfen im Jahr 1860 fast zu spät erscheinen. Was bei der Hafenöffnung erreicht werden sollte, ging weit über das Schließen dieser Lücke hinaus: Die gesamte Mauer musste eingerissen werden.
 
-## Die Kanonen schießen
+## Kanonenkugeln
 
-Im Jahr 1868 stieg die Nachfrage nach Kauri-Holz auf dem amerikanischen Markt stark an.
+Im Jahr 1868 schoss die Nachfrage auf dem US-Markt für Kampfer in die Höhe.
 
-„There had gradually arisen a great demand for this article in America, and prices had gone up to a great height in consequence.“ schrieb Pickering in seiner 1898 veröffentlichten Erinnerung[^5]. Historiker würden später klären: Das lag daran, dass der amerikanische Erfinder John Wesley Hyatt experimentierte, um ein neues Material namens Zelluloid herzustellen, das für Billardbälle, Zahnprothesen, Klaviertasten — später auch Filmbänder — verwendet werden konnte[^6].
+„There had gradually arisen a great demand for this article in America, and prices had gone up to a great height in consequence.“ So schrieb Pickering in seinen Memoiren von 1898[^5]. Historiker klärten später auf: Der Grund war der US-Erfinder John Wesley Hyatt, der experimentierte, Kampfer zur Herstellung eines neuen Materials namens Zelluloid zu verwenden – das für Billardkugeln, Gebisse, Klaviertasten und später Filmrollen genutzt wurde[^6].
 
-Der britische Handelsvertreter der Elles & Co. in Anping, Pickering (W.A. Pickering, der sich selbst als „Pickering“ bezeichnete), erhielt Anweisungen vom Hauptsitz in Xiamen, sich in den Kauri-Handel einzubinden. Sie eröffneten ein Lagerhaus in Wuch’e (heute Hafen von Taichung, wie Pickering in seinem Buch _Go-ch’e_ schrieb) und arbeiteten mit der lokalen Cai-Familie zusammen[^5].
+W.A. Pickering (der sich selbst „Bi Qilin“ nannte), der Vertreter der britischen Firma Elles & Co. in Anping, erhielt den Befehl aus dem Hauptquartier in Xiamen: In den Kampferhandel einzusteigen. Sie errichteten ein Lager in Wuchi (heute Hafen von Taichung, in Pickrings Original als _Go-ch'e_ bezeichnet) und arbeiteten mit der lokalen Familie Tsai zusammen, um Kampfer aufzukaufen[^5].
 
-Die Kolonialverwaltung wollte das Monopol nicht aufgeben. Ab dem Frühjahr 1868 folgten die Ereignisse schnell hintereinander. Im März (manche Quellen sagen Juli, die Quellen sind widersprüchlich[^7]), wurde der Manager der britischen Handelsfirma Tait & Co., James D. Hardie, auf der Fahrt von Takao nach Tainan von den Qing-Beamten schlagen. Kurz darauf wurde das Kauri-Holz im Wert von 6.000 Dollar, das Pickering in Wuch’e gekauft hatte, „in einem Gruppenkonflikt gestohlen“ ("our camphor that was ready for shipment was plundered to the value of 6,000 dollars")[^5]. Als Pickering zur Aufklärung kam, weigerten die Qing-Beamten in Tainan, ihm eine Passbescheinigung auszustellen; er umging den Hafen und gelangte nach Wuch’e, wo er entdeckte, dass sein Lagerhaus von der Chen-Familie belagert wurde — die Cai-Familie war der Partner von Elles & Co., während die Chen-Familie von der Kolonialverwaltung heimlich bewaffnet worden waren, um die Cai-Familie zu bekämpfen[^5].
+Der Dao-tai wollte nicht lockerlassen. Ab dem Frühjahr 1868 folgten Ereignisse auf Ereignisse. Im März (einige Quellen sagen Juli[^7]), wurde J.D. Hardie, Manager der britischen Firma Tait & Co., auf dem Weg von Takao nach Tainan von Beamten der Qing-Regierung angegriffen. Kurz darauf wurden „unser Kampfer, der bereit zum Versand war, in ethnischen Kämpfen geraubt, im Wert von 6.000 USD“[^5]. Als Pickering zur Untersuchung aufbrach, weigerten sich die Beamten in Tainan, ein Passierschein auszustellen; er nahm den Seeweg nach Wuchi und fand das Lager unter Belagerung durch die Familie Chen vor – die Familie Tsai war Partner der Elles & Co., während die Familie Chen vom Dao-tai heimlich bewaffnet worden war, um gegen die Tsais vorzugehen[^5].
 
-> „Unsere Siebenpatronen-Maschinengewehre und zwei Schiffe“, schrieb Pickering später in seiner Erinnerung, „hielten den Feind kurz erfolgreich ab“[^5].
+> „Unsere siebenläufigen Webley-Revolver und zwei Kanonen“, schrieb Pickering später in seinen Memoiren, „konnten den Feind für einen Moment erfolgreich zurückschlagen“[^5].
 
-Im Mai, reiste der US-Konsul in Xiamen, Charles Le Gendre, mit der Kanonenboote _Artemis_ nach Takao, und lud den britischen Konsul in Anping, John Gibson, sowie den Zollbeamten Liang Yuanwei ein, die Qing-Verwaltung in Taiwan zu protestieren[^7].
+Im Mai reiste Charles Le Gendre, der US-Konsul in Xiamen, mit dem Kanonenboot _Arustu_ nach Takao. Er lud den britischen Konsul in Anping, John Gibson, und den Zollinspektor ein, bei Liang Yuangui, dem Verteidigungsbeauftragten von Taiwan, Protest einzulegen[^7].
 
-Verhandlungen blieben erfolglos. Am 20. November 1868, Ankunft der Kriegsschiffe HMS _Bustard_ und HMS _Algerine_ in Anping[^8]. Am 25. November, gegen 16:00 Uhr, feuerte die HMS _Algerine_ sieben Salven auf das Anpinger Fort. In der Nacht landeten die Briten, und der stellvertretende Kommandant der Qing-Marinemiliz, Jiang Guozhen, nahm sich selbst das Leben[^7][^8]. Anping fiel innerhalb von fünf Tagen in britische Hände.
+Die Verhandlungen blieben ergebnislos. Am 20. November 1868 trafen die britischen Schiffe HMS _Bustard_ und HMS _Algerine_ in Anping ein[^8]. Am 25. November um 16:00 Uhr feuerte die HMS _Algerine_ sieben Schüsse auf das Fort von Anping. In der Nacht landeten die Briten; der anwesende Beamte der Qing-Flotte, Jiang Guozhen, beging Selbstmord durch Einnahme von Medizin[^7][^8]. Anping blieb fünf Tage lang in britischer Hand.
 
-Am 29. November, wurde der _Camphor-Vertrag_ unterzeichnet: Abschaffung des Kauri-Monopols, Entlassung der Beamten in Lukang und Fengshan, eine Entschädigung von über 17.000 Silverlingen, Anerkennung der Religionsfreiheit für ausländische Missionare[^7]. Der taiwanesische Adelige Huang Jingqi organisierte eine Garantie in Höhe von 40.000 Silverlingen[^7].
+Am 29. November unterzeichneten beide Seiten den „Kampfervertrag“: Das staatliche Kampfermonopol wurde abgeschafft, die Beamten von Lukang und Fengshan wurden entlassen, eine Entschädigung von über 17.000 Silberdollars wurde gezahlt und die Religionsfreiheit für Ausländer wurde anerkannt[^7]. Die Honoratioren von Tainan koordinierten dies durch Huang Jingqi, der 40.000 Silberdollar als Kaution sammelte[^7].
 
-Die Briten verloren keinen Soldaten; die Qing verloren 11 Soldaten und 6 Verletzte[^8].
+Die Briten hatten keine Toten; die Qing-Truppen verzeichneten 11 Tote und 6 Verletzte[^8].
 
 ## Nach dem Vertrag
 
-Der Beschuss im Jahr 1868 schien wie ein Ende, war aber nur ein Übergang.
+Die Bombardierung von 1868 wirkte wie ein Ende, war aber eigentlich nur eine Übergangsphase.
 
-Zwei Monate nach dem Beschuss, wurde Gibson von der neuen britischen Regierung entlassen — London hielt seine Aktion für eine Übergröße[^7][^8]. Pickering kehrte nach Tainan zurück und setzte seinen Kauri-Handel fort. Von dem _Camphor-Vertrag_ bis 1885, als das Qing-Reich Taiwan zur Provinz machte, übernahmen die ausländischen Händler den Kauri-Export, und taiwanesisches Kauri-Holz drang in die globale Industrie ein.
+Zwei Monate nach der Bombardierung wurde John Gibson von der neu ernannten britischen Regierung abgesetzt – London warf ihm vor, ohne Befehl Gewalt angewendet zu haben[^7][^8]. Pickering kehrte nach Tainan zurück und setzte sein Kampfergeschäft fort. In den 17 Jahren zwischen dem Kampfervertrag und der Erhebung Taiwans zur Provinz durch die Qing-Regierung im Jahr 1885 übernahmen ausländische Firmen den Kampferexport, und Taiwans Kampfer trat in die globale industrielle Lieferkette ein.
 
-Doch das Monopol verschwand nicht wirklich — es veränderte sich nur seinen Standort. 1886, setzte der erste taiwanesische Gouverneur Liu Mingchuan ein zweites Kauri-Monopol durch, gründete die „Kauri-Verwaltung“ als monopolistische Behörde, die bis 1890 aktiv war[^9]. Die offizielle Begründung war, das Staatseinkommen zu erhöhen; die Praxis war, die einstigen Gewinne der Kolonialverwaltung in ein modernes staatliches System zu integrieren.
+Doch das Monopol verschwand nicht wirklich; es änderte nur seine Form. 1886 implementierte der erste Gouverneur von Taiwan, Liu Ming-chuan, ein zweites Kampfermonopol und errichtete das „Kampferamt“ (_Naowu Ju_) als Monopolbehörde, die bis 1890 operierte[^9]. Offiziell hieß es, dies diene der Erhöhung der Staatseinnahmen; faktisch wurde der enorme Profit, den früher der Dao-tai erzielt hatte, in ein modernisiertes staatliches System umgewandelt.
 
-Mit diesem System kam auch „Bergexpeditionen gegen die Barbaren“. Von 1886 bis 1892, führte Liu Mingchuan militärische Aktionen gegen die Thao-Stämme in Daoxian (heute Teil des Bezirks Xinzhuang in Taoyuan), was als der „Daoxian-Krieg“ bekannt ist[^10]. Telefonleitungen, Minen und Expeditionslinien — die Technologie hatte sich verbessert. Die Kauri-Arbeiter konnten nun tiefer in die Berge vordringen.
+Parallel zu diesem System begann die „Erschließung der Berge und Zähmung der Barbaren“ (_kaishan fufan_). Zwischen 1886 und 1892 führte Liu Ming-chuan militärische Operationen gegen die Atayal-Gruppen von Da'oukan (heute Gegend um den Bezirk Fuxing in Taoyuan) durch, bekannt als die Schlacht von Da'oukan[^10]. Telefonleitungen, Landminen, Verteidigungslinien – die Technologie wurde aufgerüstet. Nur so konnten die Kampfarbeiter tiefer in die Berge vordringen.
 
-Von 1891 bis 1895, machte taiwanesisches Kauri-Holz 30% bis 66% des globalen Angebots aus[^11].
+Zwischen 1891 und 1895 machten Taiwans Kampferexporte 30 % bis 66 % des weltweiten Angebots aus[^11].
 
-Im 20. Jahrhundert erreichte dieser Anteil geschätzte 70%[^12]. Billardbälle, Zahnprothesen, Filmbänder, Zelluloid als Kunststoff[^6] — die Hälfte der industriellen Kauri-Produkte weltweit stammte von dieser Insel. Die Kosten dieser Entwicklung waren die Blutungen in den Bergen, wie Davidson bereits 1864 notierte.
+Auf dem Höhepunkt zu Beginn des 20. Jahrhunderts wird dieser Anteil auf fast 70 % geschätzt[^12]. Billardkugeln, Gebisse, Filmrollen, Weichmacher für rauchfreies Schießpulver[^6] – die Hälfte der industriellen Kampfermenge der Welt stammte von dieser Insel. Der Preis dafür war das Blut in den Bergen, wie Swinhoe bereits 1864 geschrieben hatte.
 
-## Die Expeditionslinie
+## Die Verteidigungslinien
 
-Nach dem Frieden von Shimonoseki 1895, wechselte Taiwan die Herrschaft, aber die Logik von Kauri blieb gleich.
+Nach dem Vertrag von Shimonoseki 1895 änderte sich der Herrscher über Taiwan, aber die Logik des Kampfers blieb gleich.
 
-Am 17. Juni 1899, veröffentlichte die japanische Kolonialverwaltung das _Gesetz zur Monopolisierung von rohem Kauri-Holz und Kauri-Öl_[^13]. Governor-general Gotō Shinpei plante: Liu Mingchuan’s Arbeit zu vollenden — alle Kauri-Produktion, Transport und Export unter staatliche Kontrolle zu bringen. 1901 gründete die Kolonialverwaltung das _Kauri-Monopolbüro_[^14].
+Am 17. Juni 1899 erließ das Generalgouvernement das „Gesetz über das Monopol von Rohkampfer und Kampferöl“[^13]. Gotō Shinpei verfolgte das Ziel, Liu Ming-chuans unvollendetes Werk zu vollenden: Die gesamte Produktion, der Transport und der Export von Kampfer sollten unter staatliche Kontrolle gestellt werden. 1901 gründete das Generalgouvernement das Kampfermonopolamt[^14].
 
-Im Juni 1900, in der Nähe der Kauri-Produktionsstätten von Daoxian, kam es zu Konflikten zwischen Arbeitern und Stämmen[^15]. Die Ursache, wie von Wikipedia beschrieben, war „Arbeiter sexuell missbrauchten Stammesfrauen, was zu Widerstand führte“ (diese Erklärung stammt aus einer einzigen Quelle, die historische Debatte noch nicht abschließend geklärt hat[^15]). Von 1900 bis 1906, führten die Topa-Stämme unter ihrem Anführer Wadun Xiezu Widerstand gegen die Japaner; nach dem Krieg, notierte Wikipedia, dass die Bevölkerung von ursprünglich über tausend Einwohnern auf nur 25 Haushalte zurückging[^15].
+Im Juni 1900 kam es im Gebiet des Dapao-Stammes (Topa), der nahe den Kampferproduktionsstätten von Da'oukan lag, zu Konflikten zwischen Arbeitern und dem Stamm[^15]. Wikipedia führt als Grund an, dass „Arbeiter eine Stammesfrau vergewaltigt hätten, was zum Widerstand führte“ (dies ist eine Darstellung aus einer einzelnen chinesischen Quelle; der wissenschaftliche Konsens steht noch aus[^15]). Von 1900 bis 1906 führte der Häuptling des Dapao-Stammes, Wadan Xecü, seinen Stamm gegen die Japaner an; nach dem Krieg verzeichnet Wikipedia, dass die Bevölkerung des Stammes von ursprünglich über tausend auf nur noch 25 Haushalte sank[^15].
 
-Wadun Xiezu’s Sohn Lin Hsin (chinesischer Name: Lin Rui Chang), diente später als Provinzialbeamter, und wurde am 17. April 1954 während des „Weißen Schreckens“ erschossen[^15].
+Wadans Sohn, Lexin Wadan (chinesischer Name Lin Ruichang), diente nach dem Krieg als Provinzabgeordneter und wurde am 17. April 1954 im Zuge der Weißen Terror-Ära hingerichtet[^15].
 
-Von dem Beschuss von Anping 1868 bis zu den Bergen von Topa 1906, handelte es sich um verschiedene Kapitel einer Geschichte. Die Welt brauchte Kauri, Kauri wuchs in den Bergen, und die Berge hatten Bewohner. Um an Kauri zu kommen, mussten die Menschen zuerst entfernt werden. Die Methoden entwickelten sich von Geschenken, Kopfgeldsetzungen und Verträgen zu Expeditionslinien, Minen und Monopolbehörden.
+Von den Kanonenkugeln im Hafen von Anping 1868 bis zu den Bergen von Dapao 1906 ist es dasselbe Epos in verschiedenen Kapiteln. Die Welt wollte Kampfer, der Kampfer war in den Bergen, und die Berge waren bewohnt. Um an den Kampfer zu kommen, musste man die Menschen vertreiben. Die Methoden steigerten sich von Geschenken und Kopfgeld über Verträge bis hin zu Verteidigungslinien, Landminen und Monopolämtern.
 
-„Die Chinesen können nur in die Bergregionen vordringen, die von den friedlicheren Stämmen besetzt sind.“ — Als Davidson diesen Satz 1864 schrieb, war es eine geografische Beobachtung. 1906, als man ihn noch einmal las, war es keine mehr.
+„Die Chinesen können nur in die Bergregionen vordringen, die von friedfertigeren Stämmen besetzt sind“ – als Swinhoe diesen Satz 1864 schrieb, war es eine geografische Beobachtung. Wenn man ihn 1906 liest, ist er das nicht mehr.
 
-## Der Duft verschwindet
+## Das Verschwinden des Duftes
 
-Der ironischste Abschluss der Geschichte ist, dass das Kauri selbst verschwand.
+Das ironischste Ende der Geschichte ist, dass der Kampfer selbst verschwand.
 
-1919 erreichte die taiwanesische Kauri-Produktion 1.037 Tonnen, 1921 sank sie auf 589 Tonnen[^16]. Die Bäume in den Bergen standen noch da; der Grund für den Rückgang war, dass deutsche Chemiker lernten, Kauri aus Kieferharz zu synthetisieren. Die Nachfrage nach Zelluloid blieb bestehen, doch die Rohstoffquelle wanderte von den Bergen Taiwans zu den Chemiefabriken Deutschlands aus.
+Die Kampferproduktion in Taiwan sank von 1037 Tonnen im Jahr 1919 auf nur noch 589 Tonnen im Jahr 1921[^16]. Die Kampferbäume in den Bergen waren noch da; der Grund für den Niedergang war, dass deutsche Chemiker gelernt hatten, Kampfer aus Terpentinöl synthetisch herzustellen. Der Bedarf der Zelluloidindustrie blieb bestehen, aber die Rohstoffquelle verlagerte sich von den Bergen Taiwans zu den chemischen Fabriken Deutschlands.
 
-Nach dem Krieg 1945, wurde die taiwanesische Kauri-Industrie schrittweise stillgelegt. In den 1990er Jahren, stillstand die letzte Kauri-Fabrik.
+Nach dem Krieg 1945 endete die Kampferindustrie in Taiwan schrittweise. In den 1990er Jahren wurde das letzte Kampferlager geschlossen.
 
-Im Jahr 2026, hat die taiwanesische Chemieindustrie (CPC, Formosa Plastics, Changchun Chemical) keine direkte Unternehmensgeschichte mit dem 19. Jahrhundert Kauri-Handel. CPC wurde 1946 gegründet, als es japanische Ölwerke übernahm[^17]; Formosa Plastics wurde 1954 von Wang Yongqing gegründet und produzierte synthetisches PVC, nichts mit Kauri zu tun[^18].
+Die heutige chemische Industrie Taiwans (CPC, Formosa Plastics, Chang Chun) hat keine direkte geschäftliche Verbindung zur Kampferindustrie des 19. Jahrhunderts. CPC wurde 1946 gegründet, um japanische Öl-Assets zu übernehmen[^17]; Formosa Plastics wurde 1954 von Wang Yung-ching gegründet und produziert synthetisches PVC, was nichts mit Kampfer zu tun hat[^18].
 
-Doch die Kontinuität bleibt. Vom späten 19. Jahrhundert bis zum frühen 20. Jahrhundert, war Kauri das erste Mal, dass Taiwan zur Schlüsselquelle für globale Industrielle Rohstoffe wurde. Die PVC von Formosa Plastics in den 1980er Jahren, die Siliziumwafers von TSMC — dieselbe Position, mit anderen Rohstoffen gefüllt. Von natürlichem Kauri zu synthetischem Kunststoff zu Halbleitern, Taiwans Rolle in der globalen Industrie begann in dieser Ära.
+Doch der Kontext besteht. Der Kampfer des späten 19. und frühen 20. Jahrhunderts markiert den historischen Moment, in dem Taiwan zum ersten Mal eine „Schlüsselquelle für globale industrielle Rohstoffe“ wurde. Das PVC von Formosa Plastics in den 1980er Jahren, die Wafer von TSMC – dieselbe Position wurde lediglich mit anderen Rohstoffen gefüllt. Vom natürlichen Kampfer über synthetischen Kunststoff bis hin zu Halbleitern: Die Rolle Taiwans in der Weltindustrie nahm hier ihre Gestalt an.
 
-Die Kosten dieser Entwicklung begannen in dieser Ära. Der Satz, den Davidson 1864 schrieb: „Die Chinesen können nur in die Bergregionen vordringen, die von den friedlicheren Stämmen besetzt sind.“, kann im Jahr 2026 immer noch gelesen werden: Hinter jedem gefällten Kauri-Baum, steht der Besitzer des Gebirges. Jeder umbenannte Stamm, jeder abgeschnittene Bergpfad, und der globale Handelsrechnung, die nie in den Rechnungen der Kauri-Industrie erschienen, sind alle dieselbe Rechnung.
+Auch die Kosten begannen hier zu kumulieren. Swinhoes Satz von 1864 lässt sich auch im Jahr 2026 so lesen: Hinter jedem gefällten Kampferbaum steht die Frage, wessen Berg es war. Jeder umbenannte Stamm, jeder unterbrochene Bergpfad und jene Position auf den globalen Chemie-Rechnungen während des Export-Booms der Kampferindustrie – es ist dieselbe Rechnung.
 
 Die Rechnung ist noch nicht beglichen.
 
@@ -141,50 +141,51 @@ Die Rechnung ist noch nicht beglichen.
 
 ## Weiterführende Literatur
 
-- [Davidson: Wenn Diplomaten zu Forschern wurden](/de/people/robert-swinhoe-naturalist) — Der Hauptlieferant der Primärquellen dieses Artikels; Davidson’s 1864er Bericht _Formosa Camphor_ ist die Vorgeschichte des Kauri-Krieges
-- [Qing-Dynastie](/de/history/qing-dynasty-rule) — Wie die Hafenöffnung 1860 Taiwans politische und wirtschaftliche Struktur neu gestaltete
-- [Japanische Kolonialherrschaft](/de/history/japanese-colonial-era) — Wie das Kauri-Monopolbüro und „Bergexpeditionen gegen die Barbaren“ die Politik der Bergregionen im späten Qing-Reich fortsetzten
-- [Geschichte der taiwanesischen Forstwirtschaft](/de/history/taiwan-forestry-history) — Vom Kauri-Baum zum Zedernholz: Der vollständige Kontext der Entwaldung Taiwans
-- [Ali Mountain: Kolonialforstwirtschaft und der Berg eines Schülers](/de/history/alishan-empire-forest-and-uongu-yatauyungana) — Wie die Ausbeutung der Wälder bis in die japanische Kolonialherrschaft und die „Weiße Angst“ nach 1945 reicht
-- [Nationales Museum für taiwanesische Geschichte](/de/society/national-museum-of-taiwan-history) — Staatliche Einrichtung der dritten Stufe, die Davidson’s 1864er Bericht _Formosa Camphor_ und andere Primärquellen zur Kauri-Krieg-Geschichte bewahrt (NMTH Sammlung, UUID-System, lizenziert unter Government Data Open License 1.0)
-- [Taiwans Straßenbäume](/de/lifestyle/taiwan-street-trees) — Dieselbe Art Kauri, die einst in den Bergen als globaler Rohstoff umkämpft wurde, wird heute nur noch dazu verlangt, Sonnenlicht abzuschirmen: entlang des grünen Tunnels in Nantou
+- [Swinhoe: Als Diplomaten zu Naturforschern wurden](/de/people/robert-swinhoe-naturalist) — Der Anbieter der Primärquellen dieses Artikels; sein Bericht „Formosa Camphor“ von 1864 ist die Vorgeschichte des Kampferkriegs.
+- [Qing-Dynastie](/de/history/qing-dynasty-rule) — Wie die Öffnung der Häfen 1860 die politische und wirtschaftliche Struktur Taiwans neu ordnete.
+- [Japanische Kolonialzeit](/de/history/japanese-colonial-era) — Wie das Kampfermonopolamt und die „Erschließung der Berge“ die Forstpolitik des späten Qing-Zeitalters fortsetzten.
+- [Geschichte der Walderschließung in Taiwan](/de/history/taiwan-forestry-history) — Vom Kampferbaum bis zum Hinoki: Der Kontext der Erschließung der taiwanesischen Wälder.
+- [Erschließung der Berge und Zähmung der Barbaren](/de/history/opening-the-mountains-pacifying-indigenous) — Liu Ming-chuans Behörden und der Widerstand der Atayal-Gruppen in Da'oukan.
+- [Alishan: Kaiserliche Forste und die Berge der Schüler](/de/history/alishan-empire-forest-and-uongu-yatauyungana) — Wie die forstwirtschaftliche Ausbeutung bis zum Alishan während der japanischen Zeit und den Weißen Terror nach dem Krieg reichte.
+- [Nationales Museum für Taiwanische Geschichte](/de/society/national-museum-of-taiwan-history) — Eine staatliche Institution der dritten Ebene, die Primärquellen wie Swinhoes „Formosa Camphor“ von 1864 verwahrt (NMTH UUID-System unter Open Government Data License 1.0).
+- [Straßenbäume in Taiwan](/de/lifestyle/taiwan-street-trees) — Dieselbe Kampferbaumart, die einst ein global umkämpfter Rohstoff in den Bergen war, dient heute auf der Straße nur noch als Schattenspender: In den grünen Tunneln von Jiji, Nantou, stehen genau diese Bäume.
 
 ---
 
-## Quellen
+## Referenzen
 
-[^1]: [Davidson, _Formosa Camphor_, 1864](https://collections.nmth.gov.tw/) — Nationales Museum für taiwanesische Geschichte, Sammlung NMTH UUID `783700e8-8b0e-4eb6-83fb-53efb73de651`. Davidson’s Kauri-Handelsbericht vom 6. Februar 1864, enthält die drei Preisunterschiede (6/16/28 Dollar), die jährliche Produktion von 6.000 Blöcken in Tamsui, und die Beschreibung der Geschenkspraxis der indigenen Völker.
+[^1]: [Swinhoe, „Formosa Camphor“, 1864](https://collections.nmth.gov.tw/) — NMTH UUID `783700e8-8b0e-4eb6-83fb-53efb73de651`, Untersuchungsbericht über den Kampferhandel vom 6. Februar 1864, enthält die Preisdifferenzen (6/16/28 USD), die jährliche Produktion in Tamsui (6.000 Ladungen) und Beschreibungen über Geschenke an Ureinwohner zur Erlaubnis des Holzeinschlags.
 
-[^2]: [Davidson, _Supplement to Formosa_, 1866](https://collections.nmth.gov.tw/) — NMTH UUID `8565270b-9f66-4288-905f-f4dcad0d45bf`. Veröffentlicht 1866, dokumentiert Davidsons Reise im Nordosten nach Su’ao im Juli 1864: Die Kopfgeldsetzung für „Barbarenköpfe“ wurde von 12 Silverlingen auf 4 Silverlingen gesenzt.
+[^2]: [Swinhoe, „Formosa Supplement“, 1866](https://collections.nmth.gov.tw/) — NMTH UUID `8565270b-9f66-4288-905f-f4dcad0d45bf`, veröffentlicht 1866; dokumentiert die Beobachtungen in Suao im Juli 1864: Das Kopfgeld für Ureinwohner sank von 12 auf 4 Silbertaels.
 
-[^3]: [W.A. Pickering, _Pioneering in Formosa_, London: Hurst & Blackett, 1898, Kapitel XVII](https://archive.org/details/cu31924023237898) — Pickering’s Erinnerung, Kapitel 17, _The Beginning of the Camphor War_, beschreibt die Destillation von Kauri-Holz, die Verwendung von Kauri-Öl als traditionelles Medikament und die Entscheidung der Elles & Co., sich im Kauri-Handel einzubinden.
+[^3]: [W.A. Pickering, _Pioneering in Formosa_, London: Hurst & Blackett, 1898, Chapter XVII](https://archive.org/details/cu31924023237898) — Pickrings Memoiren, Kapitel XVII „The Beginning of the Camphor War“, beschreibt die Destillationsmethode, die Verwendung von Kampferöl als Medizin und die Entscheidung der Elles & Co., in den Handel einzusteigen.
 
-[^4]: [Davidson, _Journey to the Camphor Coast of Formosa_, 1856](https://collections.nmth.gov.tw/) — NMTH UUID `9363fe10-7487-4a99-91db-b77b2d9e8e59`. Die Aufzeichnung von Davidson’s ersten Besuch im März 1856 im Hafen von Xinhua, enthält „Xin’gang, auch als Nervenhafen bekannt“, den Verkaufspreis von 9 Yuan pro Kauri-Sack und die Schmuggelszene des Schiffes _Florence_.
+[^4]: [Swinhoe, „A Journey to Xiangshan on the Formosa Coast“, 1856](https://collections.nmth.gov.tw/) — NMTH UUID `9363fe10-7487-4a99-91db-b77b2d9e8e59`, Bericht des damals 19-jährigen Swinhoe über seine erste Reise nach Xiangshan im März 1856, inklusive Details zum Hafen und dem Schmuggel auf der _Florica_.
 
-[^5]: [W.A. Pickering, _Pioneering in Formosa_, Kapitel XVII, S. 202-219](https://archive.org/details/cu31924023237898) — Kapitel 17 beschreibt im Detail die Einführung der Elles & Co. in den Kauri-Handel 1868, die Zusammenarbeit mit der Cai-Familie (Clan Ch’oa), die bewaffneten Konflikte mit der Chen-Familie (Clan Tan) und den Diebstahl von 6.000 Dollar Kauri-Holz.
+[^5]: [W.A. Pickering, _Pioneering in Formosa_, Chapter XVII, pp. 202-219](https://archive.org/details/cu31924023237898) — Kapitel XVII beschreibt detailliert den Einstieg von Elles & Co. in den Handel, die Zusammenarbeit mit der Familie Tsai, den bewaffneten Konflikt mit der Familie Chen und die Plünderung von Kampfer im Wert von 6.000 USD.
 
-[^6]: [Wikipedia: Zelluloid (Celluloid)](https://zh.wikipedia.org/wiki/%E8%B5%9B%E7%92%90%E7%8F%9E) — John Wesley Hyatt erhielt 1869 das Patent auf Zelluloid, hauptsächlich aus veredeltem Zellulose und Kauri, verwendet für Billardbälle, Zahnprothesen, Klaviertasten und Filmbänder.
+[^6]: [Wikipedia: Zelluloid (Celluloid)](https://zh.wikipedia.org/wiki/%E8%B5%9B%E7%92%90%E7%8F%9E) — John Wesley Hyatt erhielt 1869 das Patent für Zelluloid, primär aus Nitrozellulose und Kampfer hergestellt; Nutzung für Billardkugeln, Gebisse, Klaviertasten und Filmrollen.
 
-[^7]: [Wikipedia: Kauri-Krieg](https://zh.wikipedia.org/wiki/%E6%A8%9F%E8%85%A6%E6%88%B0%E7%88%AD) — Chinesischer Kanonischer Eintrag, enthält die Zeitachse der Ereignisse 1868, die vier Artikel des Kauri-Vertrags, die Struktur der Entschädigung und die relevanten Personen (Liang Yuanwei, Charles Le Gendre, John Gibson). Hinweis: Der Monat des Angriffs auf Hardie und der genaue Betrag der Entschädigung stammen aus einer einzigen Quelle.
+[^7]: [Wikipedia: Kampferkrieg](https://zh.wikipedia.org/wiki/%E6%A8%9F%E8%85%A6%E6%88%B0%E7%88%AD) — Chinesischer Standardartikel über die Ereignisse von 1868, die Bestimmungen des „Kampfervertrags“, Entschädigungen und beteiligte Personen (Liang Yuangui, Le Gendre, Gibson). Hinweis: Monat der Attacke auf Hardie und Entschädigungssummen basieren auf einer einzelnen Quelle.
 
-[^8]: [Lin Chia-nung, „Britain’s Camphor War on Taiwan“, _Taipei Times_, 2020-11-15](https://www.taipeitimes.com/News/feat/archives/2020/11/15/2003746932) — Taipei Times-Artikel vom 15. November 2020, enthält die Zeitachse des Beschusses am 25. November 1868, die Namen der Kriegsschiffe HMS _Algerine_ und HMS _Bustard_, die Zahlen der britischen Verluste (0 Soldaten) und der Qing-Verluste (11 Soldaten, 6 Verletzte) sowie das Selbstmord des Jiang Guozhen.
+[^8]: [Lin Chia-nung, "Britain's Camphor War on Taiwan", _Taipei Times_, 2020-11-15](https://www.taipeitimes.com/News/feat/archives/2020/11/15/2003746932) — Rückblick des Taipei Times aus dem Jahr 2020; enthält den Zeitplan der Bombardierung am 25.11.1868, die Schiffsnamen HMS _Algerine_ und HMS _Bustard_, die Opferzahlen (0 Briten / 11 Qing-Tote, 6 Verletzte) und den Suizid von Jiang Guozhen.
 
-[^9]: [Wikipedia: taiwanesische Kauri-Industrie](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%A8%9F%E8%85%A6%E7%94%A2%E6%A5%AD) — 1886–1890 setzte Liu Mingchuan ein zweites Kauri-Monopol durch und gründete das Kauri-Verwaltungsamt als monopolistische Behörde. Liu Mingchuan’s Biografie siehe auch [Wikipedia: Liu Mingchuan](https://zh.wikipedia.org/wiki/%E5%8A%89%E9%8A%98%E5%82%B3).
+[^9]: [Wikipedia: Kampferindustrie in Taiwan](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%A8%9F%E8%85%A6%E7%94%A2%E6%A5%AD) — Über das zweite Monopol unter Liu Ming-chuan (1886–1890). Biografie von Liu Ming-chuan siehe [Wikipedia: Liu Ming-chuan](https://zh.wikipedia.org/wiki/%E5%8A%89%E9%8A%98%E5%82%B3).
 
-[^10]: [Wikipedia: Daoxian-Krieg](https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9F%A2%E5%B4%99%E6%88%B0%E5%BD%B9) — Die militärischen Aktionen von Liu Mingchuan gegen die Thao-Stämme in Daoxian von 1886 bis 1892, enthält die technischen Details von Telefonleitungen, Minen und Expeditionslinien.
+[^10]: [Wikipedia: Schlacht von Da'oukan](https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9F%A2%E5%B4%99%E6%88%B0%E5%BD%B9) — Militärische Operationen gegen die Atayal-Gruppen (1886–1892), einschließlich technischer Details wie Telefonleitungen und Landminen.
 
-[^11]: [Wikipedia: taiwanesische Kauri-Industrie](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%A8%9F%E8%85%A6%E7%94%A2%E6%A5%AD) — Von 1891 bis 1895 machte taiwanesisches Kauri-Holz 30% bis 66% des globalen Angebots, enthält die Produktionsmengen, die Exportrouten und die institutionellen Wandel vom Qing-Reich zur japanischen Kolonialherrschaft.
+[^11]: [Wikipedia: Kampferindustrie in Taiwan](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%A8%9F%E8%85%A6%E7%94%A2%E6%A5%AD) — Exportanteile von 30 % bis 66 % zwischen 1891 und 1895, inklusive Produktionswegen und dem Übergang von der Qing- zur japanischen Ära.
 
-[^12]: [Lin Manhong, _Tea, Sugar, Camphor and the Social and Economic Transformation of Taiwan (1860–1895)_, Joint Publishing House, 1. Auflage 1978 / 2. Auflage 2003](https://www.linkingbooks.com.tw/) — Kanonische chinesische akademische Monographie über Kauri, Lin Manhong analysiert die industrielle Struktur und die sozialen Auswirkungen der drei großen Exportgüter zwischen 1860 und 1895.
+[^12]: [Lin Man-houng, _Tea, Sugar, and Camphor: Socio-economic Changes in Taiwan (1860–1895)_, Lien-chi Publishing, 1. Aufl. 1978 / 2. Aufl. 2003](https://www.linkingbooks.com.tw/) — Standardwerk zur taiwanesischen Kampferforschung; statistische Analyse der drei Hauptexportgüter und deren gesellschaftliche Auswirkungen.
 
-[^13]: [Wikipedia: Zeitachse der japanischen Kolonialherrschaft 1899](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%97%A5%E6%B2%BB%E6%99%82%E6%9C%9F%E5%B9%B4%E8%A1%A8) — Am 17. Juni 1899 wurde das _Gesetz zur Monopolisierung von rohem Kauri-Holz und Kauri-Öl_ veröffentlicht, angeführt von Gotō Shinpei und Yotarō Tameyama.
+[^13]: [Wikipedia: Chronologie der japanischen Kolonialzeit 1899](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E6%97%A5%E6%B2%BB%E6%99%82%E6%9C%9F%E5%B9%B4%E8%A1%A8) — Verkündung des „Gesetzes über das Monopol von Rohkampfer und Kampferöl“ am 17. Juni 1899 unter Gotō Shinpei und Kodama Gentarō.
 
-[^14]: [Wikipedia: Gotō Shinpei](https://zh.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E6%96%B0%E5%B9%B3) — Japanischer Kolonialbeamter (1898–1906), gründete 1901 das Kauri-Monopolbüro und war die zentrale Figur im Aufbau des monopolistischen Systems der japanischen Kolonialherrschaft.
+[^14]: [Wikipedia: Gotō Shinpei](https://zh.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E6%96%B0%E5%B9%B3) — Ziviler Leiter des Generalgouvernements (1898–1906), zentrale Figur beim Aufbau des Monopolsystems.
 
-[^15]: [Wikipedia: Topa-Konflikt](https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B1%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Der Widerstand der Topa-Stämme (Topa) von 1900 bis 1906. Hinweis: Die Erklärung „Arbeiter sexuell missbrauchten Stammesfrauen, was zu Widerstand führte“ stammt aus einer einzigen Quelle und die historische Debatte ist noch nicht abschließend geklärt.
+[^15]: [Wikipedia: Dapao-Ereignis](https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%B1%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6) — Widerstand des Dapao-Stammes (Topa) zwischen 1900 und 1906. Hinweis: Die Kausalität „Vergewaltigung einer Stammesfrau durch Arbeiter“ stammt aus einer einzelnen chinesischen Quelle.
 
-[^16]: [„Die goldenen Jahre des Kauri-Reichs“, Geschichte Studio](https://storystudio.tw/article/gushi/the-golden-era-of-camphor-kingdom/) — Von 1919 bis 1921 sank die taiwanesische Kauri-Produktion von 1.037 Tonnen auf 589 Tonnen, die Geschichte des Niedergangs nach der Synthese von Kauri in Deutschland.
+[^16]: [„Die goldenen Jahre des Kampferkönigreichs“, StoryStudio](https://storystudio.tw/article/gushi/the-golden-era-of-camphor-kingdom/) — Rückgang der Produktion von 1037 Tonnen (1919) auf 589 Tonnen (1921) aufgrund synthetischen Kampfers aus Deutschland.
 
-[^17]: [Wikipedia: CPC (Taiwan)](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E4%B8%AD%E6%B2%B9) — 1946 gegründet, als japanische Ölwerke übernommen wurden, keine direkte Unternehmensgeschichte mit dem 19. Jahrhundert Kauri-Handel.
+[^17]: [Wikipedia: CPC Corporation, Taiwan](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E4%B8%AD%E6%B2%B9) — Gründung 1946 durch Übernahme japanischer Öl-Assets; keine direkte geschäftliche Verbindung zur Kampferindustrie des 19. Jahrhunderts.
 
-[^18]: [Wikipedia: Formosa Plastics Group](https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%A1%91) — 1954 von Wang Yongqing gegründet, produziert synthetisches PVC, keine direkte Unternehmensgeschichte mit Kauri, aber die Kontinuität der taiwanesischen Chemieindustrie.
+[^18]: [Wikipedia: Formosa Plastics Group](https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%A1%91) — Gegründet 1954 von Wang Yung-ching; Fokus auf synthetisches PVC, jedoch im Kontext der taiwanesischen Chemiegeschichte relevant.
