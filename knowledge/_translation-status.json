@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T09:31:23+08:00",
-    "zhCommitHead": "6ab822ade4",
+    "lastUpdated": "2026-12-21T10:12:22+08:00",
+    "zhCommitHead": "12e1b9cfce",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1297,
-        "stale": 6,
+        "fresh": 1298,
+        "stale": 5,
         "metadata_stale": 8,
         "missing": 148,
         "orphan": 0
@@ -30098,20 +30098,18 @@
         "ru": {
           "path": "ru/Technology/science-park-development.md",
           "translatedFrom": "Technology/科技園區發展.md",
-          "sourceCommitSha": "03073ffee3",
-          "sourceContentHash": "sha256:c19298b3c56f6d92",
-          "sourceBodyHash": "sha256:e79d637210771601",
-          "translatedAt": "2026-12-19T05:00:47.063487+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:72e9d63a27ab6596",
+          "sourceBodyHash": "sha256:b99d87d067e9af08",
+          "translatedAt": "2026-12-21T01:33:35.165884+00:00",
           "translationLastCommit": "199115a7",
           "translationLastModified": "2026-12-19T14:32:23+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 66696,
+          "bytes": 67077,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Technology/science-park-development.md",
@@ -243205,11 +243203,11 @@
           "sourceContentHash": "sha256:033b74f55e59325b",
           "sourceBodyHash": "sha256:eac7d00bff2d59a7",
           "translatedAt": "2026-12-21T01:33:50+08:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "12e1b9cf",
+          "translationLastModified": "2026-12-21T09:31:23+08:00",
           "inferred": false,
           "footnoteDefs": 25,
-          "bytes": 72007,
+          "bytes": 72009,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
