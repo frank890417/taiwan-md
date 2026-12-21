@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-21T12:15:21+08:00",
-    "zhCommitHead": "123f591941",
+    "lastUpdated": "2026-12-21T20:53:11+08:00",
+    "zhCommitHead": "da98110a5c",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1298,
+        "fresh": 1299,
         "stale": 4,
         "metadata_stale": 11,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "vi": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1228,
+        "fresh": 1229,
         "stale": 26,
         "metadata_stale": 57,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       }
     },
@@ -1842,7 +1842,20 @@
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Music/nakashi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "0a389e0f20",
+          "sourceContentHash": "sha256:c06e81d3ea02845f",
+          "sourceBodyHash": "sha256:d9deff17af38c0b9",
+          "translatedAt": "2026-12-21T18:50:46+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 31329,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Music/nakashi.md",
@@ -1889,7 +1902,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Music/nakashi.md",
+          "translatedFrom": "Music/那卡西.md",
+          "sourceCommitSha": "0a389e0f20",
+          "sourceContentHash": "sha256:c06e81d3ea02845f",
+          "sourceBodyHash": "sha256:d9deff17af38c0b9",
+          "translatedAt": "2026-12-21T18:51:04+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 21,
+          "bytes": 29483,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -51819,8 +51845,8 @@
           "sourceContentHash": "sha256:1663582aa3f08b10",
           "sourceBodyHash": "sha256:cac77260880e0444",
           "translatedAt": "2026-12-21T02:12:47.782053+00:00",
-          "translationLastCommit": "a1e2b6fc",
-          "translationLastModified": "2026-10-10T23:41:04+08:00",
+          "translationLastCommit": "e980ffc5",
+          "translationLastModified": "2026-12-21T12:15:21+08:00",
           "inferred": false,
           "footnoteDefs": 49,
           "bytes": 107297,
