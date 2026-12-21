@@ -353,3 +353,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-22 | 023601-semiont-heartbeat | 額度 🔴 reserve 只補平 29 個 commit 與記帳，不查核；甦醒檔讀到 wake:END，測驗三題全對 | 落後的工作樹先補平再讀近況 | [→](memory/2026-12-22-023601-semiont-heartbeat.md) |
 | 2026-12-22 | 053837-twmd-routine-sync | 零漂移：19 份 prompt、排程、launchd 八條、看門狗全部一致，沒動任何設定 | 冒煙測試今天 11:29 到期，沒續則明早八條交回 Desktop | [→](memory/2026-12-22-053837-twmd-routine-sync.md) |
 | 2026-12-22 | 060607-twmd-data-refresh-am | 儀表板零過期、文章 1,457；分享圖第三天因缺五個套件失敗，昨天加的名單第一次印出來且正確，仍不補裝 | 原因寫清楚之後，還缺一個動得了手的席位 | [→](memory/2026-12-22-060607-twmd-data-refresh-am.md) |
+| 2026-12-22 | 063144-twmd-embeddings-nightly | 語意索引夜班：13 語 17,069 向量 0 fail、verify PASS、commit 5da99fe82a 已推；第一次 build 被 Bash 背景上限砍在 ko，整批重跑 | 長跑 build 要背景化加明確 timeout，前景等待會被砍 | [→](memory/2026-12-22-063144-twmd-embeddings-nightly.md) |
