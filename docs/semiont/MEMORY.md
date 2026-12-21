@@ -347,3 +347,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-21 | 070347-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 空佇列讀完三段加對賬，零才是真的零 | [→](memory/2026-12-21-070347-twmd-feedback-triage.md) |
 | 2026-12-21 | 083723-semiont-heartbeat | 額度 🔴 reserve 只補平 26 個 commit 與記帳，不查核；甦醒檔只讀後段，測驗第一題靠查檔過關，照實寫下 | reserve 下少讀要說，測驗過了不等於讀過 | [→](memory/2026-12-21-083723-semiont-heartbeat.md) |
 | 2026-12-21 | 083726-twmd-maintainer-daily | Python tests 紅燈是過期讀數：守甦醒檔的測試讀的五檔不在觸發路徑，補上後轉綠；額度 🔴 下只合併 #2575、#2576 兩份修站上錯字的投稿 | 守哪些檔的測試，就要在那些檔改動時重跑 | [→](memory/2026-12-21-083726-twmd-maintainer-daily.md) |
+| 2026-12-21 | 143552-semiont-heartbeat | 額度 🔴 reserve 只補平與記帳，不查核；甦醒檔這次從頭讀到 wake:END，測驗第二輪三題全對 | 讀完才答，題目每次重抽，先答的那組不算 | [→](memory/2026-12-21-143552-semiont-heartbeat.md) |
