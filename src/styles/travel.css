@@ -59,9 +59,12 @@
   font-style: italic;
 }
 
-/* 標題：h1／h2 襯線（跟文章標題一致），h3 蘭陽黑體。規則不放 @layer。 */
+/* 標題：h1／h2 襯線（跟文章標題一致），h3 蘭陽黑體。規則不放 @layer。
+ * 旅遊頁的內文容器只掛 .tv-prose，不要再掛 budget.css 的 .bp-prose：兩邊權重相同，勝負看載入順序，
+ * 開發版是旅遊頁贏、打包後是 budget.css 贏，內容欄會從 960 縮成 733（2026-12-07 到 12-22 線上就是這樣）。 */
 .travel-page .tv-prose {
   max-width: none;
+  font-size: 1rem;
   line-height: 1.6;
   counter-reset: tvsec;
 }

@@ -2,7 +2,7 @@
 /**
  * TravelProse — 旅遊手冊正文：HTML 字串段與文章卡交錯輸出（設計報告 §18.10）。
  *
- * 旅遊模板原本 `<div class="bp-prose tv-prose" set:html={rendered.html} />`，set:html 放不進
+ * 旅遊模板原本 `<div class="tv-prose" set:html={rendered.html} />`，set:html 放不進
  * Astro 元件，所以正文由這裡接手（照 ArticleProse.astro 的做法）：
  *   1. ```tw-articles 的佔位（widgets/tw-articles.ts 吐的）→ 主打大卡／四卡一排／清單列
  *   2. ```tw-article 的佔位（article-render.ts 吐的）→ 行內小卡，跟文章頁一樣交給 resolveArticleEmbeds
@@ -11,7 +11,7 @@
  * 在 src/styles/travel/articles.css（模板用 glob 載入整個 styles/travel/）。
  *
  * 用法（模板）：
- *   <div class="bp-prose tv-prose"><TravelProse html={rendered.html} lang={lang} /></div>
+ *   <div class="tv-prose"><TravelProse html={rendered.html} lang={lang} /></div>
  * 本元件不自己包外層 div，跟 ArticleProse 同一個約定。
  *
  * 語言：作者只寫中文路徑。zh-TW 頁用中文文章；en 頁用英文譯文，找不到退回中文；
