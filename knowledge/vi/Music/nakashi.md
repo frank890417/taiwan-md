@@ -18,10 +18,10 @@ rationale:
   where_it_hedges: '全盛期團數各說不一，文中呈現落差並標明回憶口徑；起源年份分層敘述，不寫成定論。'
   whos_pushing_back: '把那卡西看成酒家附屬娛樂或低俗殘餘的讀者，以及認為卡拉OK已經完全取代真人伴奏的人。'
 translatedFrom: 'Music/那卡西.md'
-sourceCommitSha: '8f9a40f726'
-sourceContentHash: 'sha256:3a4a403cacbe9226'
+sourceCommitSha: '0a389e0f20'
+sourceContentHash: 'sha256:c06e81d3ea02845f'
 sourceBodyHash: 'sha256:d9deff17af38c0b9'
-translatedAt: '2026-12-20T13:19:12+08:00'
+translatedAt: '2026-12-22T02:46:24.205272+00:00'
 ---
 
 > **Tóm tắt 30 giây**
@@ -127,11 +127,11 @@ Bà đang nói về bản chất của Nakashi. Kỹ nghệ này chưa bao giờ
 
 ## Đọc thêm
 
-- [Tiến trình nhạc Đài ngữ](https://taiwan.md/music/台灣台語歌曲演進): Cách diễn đạt hiện có về Nakashi như mảnh đất màu mỡ nuôi dưỡng nhạc Đài ngữ, từ văn hóa hát rong đến âm nhạc đương đại.
-- [Giang Huệ](https://taiwan.md/people/江蕙): Từ một đứa trẻ hát rong năm 10 tuổi và xuất thân từ Nakashi Bắc Đầu, làm thế nào để đạt tới vị thế Thiên hậu triệu bản.
-- [Văn hóa KTV Đài Loan](https://taiwan.md/music/台灣KTV文化): Cách Karaoke và KTV tiếp quản thị trường mà người đệm nhạc sống để lại.
-- [Nhạc Pop Đài Loan](https://taiwan.md/music/台灣流行音樂): Từ sự hưng thịnh và suy tàn của ngành công nghiệp đĩa nhạc đến thời kỳ thiết quân luật, nhìn lại cách âm nhạc Đài Loan phát triển ngoài các phòng bao.
-- [Nhạc phim Đài Loan](https://taiwan.md/music/台灣影視配樂): Ví dụ đương đại về việc Lâm Sinh Tường (Lin Sheng-xiang) đưa hơi thở Nakashi vào nhạc phim "Đại Phật Phổ Nhạc" (The Great Buddha+).
+- [Sự phát triển của bài hát tiếng Đài ngữ tại Đài Loan](/vi/music/taiwanese-hokkien-song-evolution): Câu chuyện có sẵn về Nakashi như cái nôi nuôi dưỡng bài hát tiếng Đài ngữ, từ văn hóa đi hát đường phố đến bài hát tiếng Đài ngữ đương đại.
+- [Giang Huệ](/vi/people/jody-chiang): Đi hát đường phố từ 10 tuổi, xuất thân từ Nakashi Bắc Đầu, làm sao mà lên được vị trí "nữ hoàng triệu bản".
+- [Văn hóa KTV tại Đài Loan](/vi/music/ktv-culture): Karaoke và KTV đã thế nào tiếp quản thị trường mà dàn nhạc trực tiếp để lại.
+- [Nhạc phổ biến Đài Loan](/vi/music/golden-melodies-legacy-taiwan-pop-music): Từ sự trỗi dậy và suy thoái của ngành công nghiệp đĩa đến lệnh cấm dưới thời luật quân sự, nhìn xem nhạc phổ biến Đài Loan bên ngoài các phòng hát đã đi đến đâu hôm nay.
+- [Nhạc phim Đài Loan](/vi/music/taiwan-screen-scoring-from-cinema-to-games): Lương Sinh Tường mang hơi thở Nakashi vào nhạc phim 《大佛普拉斯》 — ví dụ đương đại.
 
 ## Tài liệu tham khảo
 
