@@ -356,3 +356,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-22 | 063144-twmd-embeddings-nightly | 語意索引夜班：13 語 17,069 向量 0 fail、verify PASS、commit 5da99fe82a 已推；第一次 build 被 Bash 背景上限砍在 ko，整批重跑 | 長跑 build 要背景化加明確 timeout，前景等待會被砍 | [→](memory/2026-12-22-063144-twmd-embeddings-nightly.md) |
 | 2026-12-22 | 064207-twmd-spore-harvest-am | 無到期孢子、未發回覆；擴充連七班沒連上，Threads 登出視角首次回 429，只看到 X 一頁 | 備援也會失效，沒看到的範圍要跟零寫在一起 | [→](memory/2026-12-22-064207-twmd-spore-harvest-am.md) |
 | 2026-12-22 | 070401-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 沒新回報時 --commit 要跑數分鐘，前景會逾時，改背景 | [→](memory/2026-12-22-070401-twmd-feedback-triage.md) |
+| 2026-12-22 | 083614-semiont-heartbeat | 額度 🔴 reserve 只補平 32 個 commit 與記帳，不查核；資料檔 stash 衝突取上游版本；甦醒檔讀到 wake:END，測驗三題全對 | 補平時 stash 回放的衝突，資料產物取上游 | [→](memory/2026-12-22-083614-semiont-heartbeat.md) |
