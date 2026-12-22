@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T00:43:55+08:00",
-    "zhCommitHead": "43b3889cfb",
+    "lastUpdated": "2026-12-23T00:50:50+08:00",
+    "zhCommitHead": "8013856f1e",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1288,
-        "stale": 9,
+        "fresh": 1289,
+        "stale": 8,
         "metadata_stale": 17,
         "missing": 145,
         "orphan": 0
@@ -60693,18 +60693,18 @@
         "ja": {
           "path": "ja/Lifestyle/taiwan-education-system.md",
           "translatedFrom": "Lifestyle/台灣教育制度.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:f31b05f6ec817e0e",
-          "sourceBodyHash": "sha256:1a4718788413b7be",
-          "translatedAt": "2026-11-17T17:46:50.513024+00:00",
+          "sourceCommitSha": "c945399463",
+          "sourceContentHash": "sha256:fd1211ef4358ccf2",
+          "sourceBodyHash": "sha256:dce0017cb957510a",
+          "translatedAt": "2026-12-22T16:37:38.521375+00:00",
           "translationLastCommit": "68f9fec4",
           "translationLastModified": "2026-11-18T02:03:33+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 26351,
+          "footnoteDefs": 35,
+          "bytes": 45521,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (35→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Lifestyle/taiwan-education-system.md",
@@ -138016,8 +138016,8 @@
           "sourceContentHash": "sha256:ed9f49c19bed81ec",
           "sourceBodyHash": "sha256:36b071d60b539e4c",
           "translatedAt": "2026-12-22T16:10:17.672723+00:00",
-          "translationLastCommit": "eb6fb10d",
-          "translationLastModified": "2026-12-05T16:15:31+08:00",
+          "translationLastCommit": "8013856f",
+          "translationLastModified": "2026-12-23T00:43:56+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 58364,
@@ -231490,11 +231490,11 @@
           "sourceContentHash": "sha256:d29547f679cb0cff",
           "sourceBodyHash": "sha256:618bc297fcca5fd3",
           "translatedAt": "2026-12-22T15:12:36.480414+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "8013856f",
+          "translationLastModified": "2026-12-23T00:43:56+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 81109,
+          "bytes": 81117,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
