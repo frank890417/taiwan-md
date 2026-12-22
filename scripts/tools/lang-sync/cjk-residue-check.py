@@ -72,7 +72,22 @@ def main():
 
     files = []
     if args.files:
-        files = [Path(f) for f in args.files]
+        # 2026-12-22 maintainer：--files 原本繞過 TARGET_LANGS，ko 譯文會被當成
+        # 「86 行裸 CJK」（量到的是混寫合法的漢字，連既有 ko 文章也全紅）。
+        # 語言取 --lang，沒給就從 knowledge/<lang>/ 路徑推；不在檢查對象的檔跳過並說出來。
+        if args.lang and args.lang not in TARGET_LANGS:
+            sys.exit(f"❌ {args.lang} 不在檢查對象（ja/ko 混寫合法），ja/ko 請用 cjk-body-simplified-check.py")
+        for f in args.files:
+            p = Path(f)
+            parts = p.parts
+            lang = args.lang
+            if lang is None and "knowledge" in parts and parts.index("knowledge") + 1 < len(parts):
+                cand = parts[parts.index("knowledge") + 1]
+                lang = cand if (len(cand) == 2 and cand.islower()) else None  # zh 母稿路徑是分類名，不是語言碼
+            if lang is not None and lang not in TARGET_LANGS:
+                print(f"⏭  {f}：{lang} 不在檢查對象（ja/ko 混寫合法），ja/ko 請用 cjk-body-simplified-check.py")
+                continue
+            files.append(p)
     elif args.lang:
         if args.lang not in TARGET_LANGS:
             sys.exit(f"❌ {args.lang} 不在檢查對象（ja/ko 混寫合法）")
@@ -85,7 +100,7 @@ def main():
         hits = check_file(f)
         if hits:
             total += len(hits)
-            rel = f.relative_to(REPO) if f.is_absolute() else f
+            rel = f.relative_to(REPO) if f.is_absolute() and f.is_relative_to(REPO) else f
             print(f"⚠️  {rel}")
             for line_no, chars, ctx in hits[:5]:
                 print(f"    L{line_no} [{chars}] {ctx}")
