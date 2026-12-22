@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'log'
 apoptosis: 'never'
 current_version: 'v1.5'
-last_updated: 2026-11-04
-last_session: '2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
+last_updated: 2026-12-22
+last_session: '2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
 sister_docs:
   - 'ARTICLE-INBOX.md'
   - 'MEMORY.md'
@@ -58,6 +58,364 @@ read_strategy: 'on-demand'
 ---
 
 ## 📜 Log（reverse chronological，最新在頂）
+
+### 🗂️ 幽靈條目回填 batch — 2026-12-22 article-triage 補登（19 條，文章早已上線、當時漏歸檔）
+
+- **怎麼判定的**：逐條看檔案、首次進庫的 commit、字數與腳註。「漢字」不含 frontmatter。投稿文章沒有重新查證，`curation: incubating` 維持
+- **從 INBOX 移除的原條目**附在每條下方
+
+#### 2027 立委補選 NEW — 八個選區，三個月內再投一次
+
+- **Article**: [knowledge/Politics/2027立委補選.md](../../knowledge/Politics/2027立委補選.md)
+- **完成**: 2026-12-12 idlccp1984 投稿（PR #2253），12-13 查證
+- **備註**: 後續更新在「2027 立委補選 EVOLVE」
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Politics
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-12-06 by twmd-news-lens-weekly (probe)
+  - **Angle-expires**: 2027-03-24（補選法定最晚完成日；過了改成常青的補選制度條目）
+  - **Notes**:
+    - **缺口確認**：`find knowledge -maxdepth 2 -name '*.md' -path "knowledge/[A-Z]*" | grep -c 補選` = 0；內文 `補選` 8 檔（〈台灣選舉與政黨政治〉〈韓國瑜〉〈呂秀蓮〉〈卓榮泰〉〈議員制度〉〈2026 九合一選舉〉〈歡樂無法黨〉〈太陽花學運〉）都是順帶一句；INBOX 0 條、DONE-LOG 0 筆
+    - **這題裡的人在哪**：八位要去當縣市長的立委；各選區被點名接棒的人；排投票日的中選會；三個月內要再投一次的選民
+    - **建議切角**：從「選完的人要走，位子空出來」寫起，講補選怎麼觸發、誰辦、多久內投、歷次補選投票率與翻盤，最後落到這八席
+    - **必驗事實**：八個選區與當選人回中選會公告；3/24 期限起算方式回《公職人員選舉罷免法》第 73 條原文；57 席過半算法回立法院現況；歷次補選數字回中選會資料庫
+    - **敏感度**：中。只寫制度、時程、公告名單，不預測勝負
+  - **Reference**: [reports/probe/2026-12-06.md §T1-A](../../reports/probe/2026-12-06.md) / [今周刊 立委補選 8 席次](https://www.businesstoday.com.tw/article/category/183027/post/202611290011/)
+
+#### 台灣鐵路地下化 NEW — 城市被縫合了，代價落在沿線那幾百戶
+
+- **Article**: [knowledge/Geography/台灣鐵路地下化.md](../../knowledge/Geography/台灣鐵路地下化.md)
+- **完成**: 2026-11-07 CKS40660 投稿
+- **備註**: 4,061 字、10 腳註，台北、高雄、台南三段都有；分類落在 Geography
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Society
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-10-25 by twmd-news-lens-weekly (probe)
+  - **Angle-expires**: evergreen（台南 10/16 通車是開場，題目跨台北、高雄、台中、台南多城常青）
+  - **Notes**:
+    - **時效**：台南鐵路地下化第一階段 10/16 晚間通車典禮（正式營運日報導有 10/17、10/18 兩說，要回鐵道局公告），總統在典禮上再次向沿線拆遷戶致歉；林森站 2029、南台南站 2030 啟用
+    - **缺口確認**：`find ... -name "*地下化*"` = 0、`*南鐵*` = 0；內容層 `南鐵` 0 檔，`鐵路地下化` 5 檔全是順帶（西門町、台北車站、吳明益、台灣高鐵、金馬賓館）；〈台灣鐵道史〉〈縱貫鐵路〉`grep 地下化` 皆 0；〈台南市〉`grep 鐵路` 0；DONE-LOG 0
+    - **這題裡的人在哪**：反南鐵東移自救會的拆遷戶（只用報導裡本人公開的說法與姓名）；當年的台南市長、後來的總統；鐵道局與市府工程團隊；平交道前等車的通勤者；台南車站舊站體的保存者
+    - **建議切角**：從典禮上的道歉開場，往回走到 2012 年自救會成立與後來的強制拆除；主脊「地下化讓城市縫合，代價落在少數人身上」，並寫出台北、高雄已經縫合後的樣子；自救會、市府、通勤者三方都要有具名可追溯的聲音
+    - **必驗事實**：總經費 412.643 億與 2009 核定；徵收 340 戶、自救會 323 戶的時間點；強制拆除日期與戶數；台北、高雄、台中各段完工年；總統致歉原話只用報導原文
+    - **敏感度**：中。總統是當年市長，拆遷爭議有訴訟與監察院紀錄，寫公開紀錄與各方本人說法，不下評價
+    - 適合開放給貢獻者接
+  - **Reference**: [reports/probe/2026-10-25.md §T1-B](../../reports/probe/2026-10-25.md) / [報導者](https://www.twreporter.org/a/tainan-underground-railway-2026-open-to-traffic) / [自由時報通車典禮](https://news.ltn.com.tw/news/Tainan/breakingnews/5608912) / [遠見](https://city.gvm.com.tw/article/133001)
+
+#### 台灣古蹟保存運動史 NEW — 從林安泰古厝拆遷到樂生與老屋新生
+
+- **Article**: [knowledge/History/台灣古蹟保存運動史.md](../../knowledge/History/台灣古蹟保存運動史.md)
+- **完成**: 2026-10-18 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: History
+  - **Priority**: `P0`
+  - **Status**: `pending`
+  - **Requested**: 2026-07-18 by branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
+  - **Notes**:
+    - **為什麼這篇 vs 其他**：A、D 兩個互不知情的 research agent 獨立收斂到同一題（雙 agent 收斂 = 最硬的缺口訊號）。林安泰古厝（1978，李重耀編碼保存法）→ 文資法（1982）→ 樂生療養院 → 老屋新生，四十餘年敘事完整、有人物有制度有衝突
+    - 連結密度：台灣建築 / 社會住宅與居住正義 / 台灣眷村歷史 / 廟宇文化（4+ 篇）
+    - 敏感度：樂生案兼具居住正義與保存的價值衝突，紀實而不煽情（REFLEXES #28）
+  - **Pre-research**: reports/research/2026-07/台灣建築-A-歷史軸.md §2.2 + 台灣建築-D-常民與保存.md §四
+
+#### 森山松之助與日治州廳建築 NEW — 一位建築師如何用紅磚定義台灣的官方臉孔
+
+- **Article**: [knowledge/History/森山松之助與日治州廳建築.md](../../knowledge/History/森山松之助與日治州廳建築.md)
+- **完成**: 2026-10-18 tboydar 投稿
+- **備註**: 薄稿，只有 1 條腳註，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: History
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-07-18 by branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
+  - **Notes**:
+    - **為什麼這篇 vs 其他**：總覽文只用一段帶過總統府；A 報告挖到森山 14 年 20+ 作品與台北/台中/台南州廳三部曲（三座今為監察院/台中州廳/台南文學館），足撐「主文＋深度篇」分工
+    - 連結密度：台灣建築 / 台南市 / 台中市 / 日治時期相關（4+ 篇）
+  - **Pre-research**: reports/research/2026-07/台灣建築-A-歷史軸.md §3
+
+#### 台灣都市更新爭議 NEW — 從文林苑到危老條例
+
+- **Article**: [knowledge/Society/都市更新爭議.md](../../knowledge/Society/都市更新爭議.md)
+- **完成**: 2026-10-18 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Society
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-07-18 by branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
+  - **Notes**:
+    - **為什麼這篇 vs 其他**：文林苑（2012）→ 釋字 709 → 都更條例修法 → 危老條例的政策因果鏈清晰，且 2025 修法動向仍活躍（時效性）；與社宅/國宅兩篇分工——那兩篇談居住政策，本篇談「拆與不拆」的產權與程序
+    - 連結密度：社會住宅與居住正義 / 國宅與居住正義 / 鐵皮屋 / 古蹟保存運動（4+ 篇）
+    - 寫作提示：都更 vs 危老 容積獎勵與程序差異表格化（D 報告建議）
+  - **Pre-research**: reports/research/2026-07/台灣建築-D-常民與保存.md §五
+
+#### 黃聲遠與田中央工作群 NEW — 留在宜蘭蓋沒有圍牆的建築
+
+- **Article**: [knowledge/People/黃聲遠.md](../../knowledge/People/黃聲遠.md)
+- **完成**: 2026-10-18 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: People
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-07-18 by branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
+  - **Notes**:
+    - **為什麼這篇 vs 其他**：國家文藝獎＋吉阪隆正賞首位外國得主＋歐洲巡展，是當代台灣建築師中敘事獨特性最強的一位；「沒有圍牆的建築」與土地關係的哲學命題適合策展式寫法
+    - ⚠️ **People 門檻裁決留哲宇**：B、C 兩個 agent 對「建築師過不過 People 門檻」判斷相反（B：roadmap 零建築師 = 策展有意排除；C：黃聲遠明顯過門檻）。收 P1 但動工前過一次門檻確認
+    - 連結密度：台灣建築 / 宜蘭相關 / 幾米（已提及黃聲遠）（3+ 篇）
+  - **Pre-research**: reports/research/2026-07/台灣建築-C-當代建築.md §一
+
+#### 廟宇建築與對場作 NEW — 兩位大木匠師在保安宮各蓋半邊廟
+
+- **Article**: [knowledge/Culture/廟宇建築與對場作.md](../../knowledge/Culture/廟宇建築與對場作.md)
+- **完成**: 2026-10-18 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Culture
+  - **Priority**: `P2`
+  - **Status**: `pending`
+  - **Requested**: 2026-07-18 by branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
+  - **Notes**:
+    - **與既有文分工（dedup 降級理由）**：台灣傳統工藝與無形文化資產.md（29 腳註）已 cover 匠師工藝總覽 → 本篇限縮「廟宇建築本身＋對場作制度」：陳應彬 vs 郭塔保安宮拚場（三源已驗）、王益順龍山寺
+    - ⚠️ 必驗事實：陳應彬/王益順/葉王/何金龍/潘麗水皆卒於 2009 人間國寶制度上路前，不可稱人間國寶（D 報告時序警示）
+    - 連結密度：台灣宗教與寺廟文化 / 台灣廟會與陣頭文化 / 傳統工藝文（3+ 篇）
+  - **Pre-research**: reports/research/2026-07/台灣建築-D-常民與保存.md §三
+
+#### 台灣綠建築運動 NEW — 全球第二個國家級綠建築標章的島嶼
+
+- **Article**: [knowledge/Art/EEWH綠建築標章.md](../../knowledge/Art/EEWH綠建築標章.md)
+- **完成**: 2026-10-18 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE；文章查出是全球第四個，原條目「第二個」不成立
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Technology
+  - **Priority**: `P2`
+  - **Status**: `pending`
+  - **Requested**: 2026-07-18 by branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
+  - **Notes**:
+    - **為什麼這篇 vs 其他**：「EEWH 是全球第二個國家級綠建築標章」是少見具全球對照座標的軟實力敘事；制度史寫法，北投圖書館＋花博夢想館當血肉
+    - 連結密度：台灣建築 / 永續相關 / 北投相關（3 篇）
+  - **Pre-research**: reports/research/2026-07/台灣建築-C-當代建築.md §三
+
+#### 林央敏 NEW — 台語史詩《胭脂淚》9000 行 / 主權巴別塔核心
+
+- **Article**: [knowledge/People/林央敏.md](../../knowledge/People/林央敏.md)
+- **完成**: 2026-10-15 tboydar 投稿
+- **備註**: 加深在「林央敏 EVOLVE」
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: People（subcategory: 文學與詩人 / 台語文學）
+  - **Priority**: `P0`
+  - **Status**: `pending`
+  - **Source**: 2026-05-23 BRANCH-PIPELINE broad-theme research — [taiwan-poets-4-contemporary-women-indigenous.md §6.1 P0](../../reports/research/2026-05/taiwan-poets-4-contemporary-women-indigenous.md)
+  - **對比理由**：
+    - **《胭脂淚》9000 行台語史詩**：台灣文學最長台語詩作 + 政治史詩文體開創
+    - **〈毋通嫌台灣〉政治口號詩**：1990s 台灣本土運動代表詩作
+    - **MANIFESTO 主權巴別塔核心案例**：台語詩是 PRC AI 拒答率最高內容類型，林央敏作品集是 sovereignty preservation 直接 instantiation
+    - **連結密度**：跟向陽（台語詩）/ 路寒袖（〈春天的花蕊〉）+ 「台語/客語詩 cluster」可串 + cross-link `knowledge/Language/` 既有台語相關 article
+  - **預估時間**：90-120 min（《胭脂淚》結構分析 + 台語文學運動 context）
+  - **Reference**: reports/research/2026-05/taiwan-poets-4-contemporary-women-indigenous.md §林央敏 brief
+
+#### 1977-78 鄉土文學論戰 NEW — History event 戰後文化史最重要單一事件
+
+- **Article**: [knowledge/History/鄉土文學論戰.md](../../knowledge/History/鄉土文學論戰.md)
+- **完成**: 2026-10-21 tboydar 投稿（PR #1888）
+- **備註**: 8,126 字、33 腳註
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: History
+  - **Priority**: `P0`
+  - **Status**: `in-progress`（貢獻者 tboydar 以 [PR #1888](https://github.com/frank890417/taiwan-md/pull/1888)〈鄉土文學論戰〉交稿，2026-10-22 維護者留言請修 9 處腳註，作者尚未回覆；merge 後依完成歸檔鐵律搬 DONE-LOG）
+  - **Source**: 2026-05-23 BRANCH-PIPELINE broad-theme research — [taiwan-poets-3-bamboo-hat-nativism.md §六](../../reports/research/2026-05/taiwan-poets-3-bamboo-hat-nativism.md)
+  - **對比理由**：
+    - **戰後文化史最重要的單一事件**：奠定 80s 本土化運動的論述基礎 + 90s 台灣文學主體性論述起點
+    - **〈狼來了〉戒嚴時期最危險的指控**：1977-08-20 余光中《聯合報》文章指控鄉土文學「跟工農兵文學似有暗合之處」，當時這頂帽子可致人於死
+    - **官方策略性收編**：第二次文藝大會 270 位代表將「鄉土文學」擴大為「愛國文學/民族文學」結束論戰
+    - **連結密度極高**：余光中（雙面切入）/ 陳映真（既存 article?）/ 王拓 / 黃春明 / 葉石濤 / 笠詩社全陣營 + 1972 唐文標 + 1957 紀弦覃子豪論戰 cross-link
+    - **History-level article**：比任一個別人物 article 涵蓋更廣 + 對理解戰後台灣文化結構更基本
+  - **預估時間**：150-180 min（論戰時序 + 主要 figures 立場 + 對詩界小說界影響 + 跟既存歷史 article cross-link）
+  - **Reference**: reports/research/2026-05/taiwan-poets-3-bamboo-hat-nativism.md §六 1977-1978 鄉土文學論戰
+
+#### 告五人
+
+- **Article**: [knowledge/Music/告五人.md](../../knowledge/Music/告五人.md)
+- **完成**: 2026-12-11 idlccp1984 投稿
+- **備註**: 5,144 字、21 腳註
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Music
+  - **Priority**: `P2`（2026-07-16 inbox-audit 降級：agent 分析任務建議、閒置 2.5 個月、非時效題）
+  - **Status**: `pending`
+  - **Requested**: 2026-04-27 by session-6661575f (twindiemusic.com 分析任務)
+  - **Notes**:
+    - 2015 年台中起家，Spotify 台灣月聽眾長期破百萬
+    - 〈把回憶拼好再出發〉在多個亞洲市場爆紅，代表台灣獨立音樂主流化
+    - 必驗事實：成立年份（約 2015 待確認）、主唱嫺靜全名、代表曲發行年份
+    - 角度：獨立音樂的串流時代轉型
+    - 敏感度：低
+  - **Reference**: https://twindiemusic.com/
+
+#### 道明會在台灣
+
+- **Article**: [knowledge/History/道明會在台灣.md](../../knowledge/History/道明會在台灣.md)
+- **完成**: 2026-11-17 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: History
+  - **Priority**: `P3`（2026-07-16 inbox-audit 降級：NMTH 系列自 2026-04-12 閒置 3 個月，移深 backlog）
+  - **Status**: `pending`
+  - **Requested**: 2026-04-12 by NMTH peer-ingestion analysis（2026-04-24 β4 補進 INBOX）
+  - **Notes**:
+    - 系列 F-1（道明會傳教史）
+    - 物件先行：道明會檔案文件（1859 重回台灣至 1945 二戰結束）
+    - Semiont 角度：一個跨世紀的西方宗教團體如何在台灣從傳教變成地方社會的一部分——高雄玫瑰聖母聖殿、萬金聖母聖殿
+    - 必驗事實：道明會 1859 返台時間、主要據點（高雄、屏東萬金）、與西班牙 17 世紀天主教留存的關係、馬偕長老教會的時序差異
+    - 潛在陷阱：避免「傳教士帶來文明」的殖民敘事；明示宗教與帝國共構的歷史結構
+    - 分類抉擇：可能放 Religion 子分類（台灣的 Religion 尚無獨立分類，目前歸 Culture 或 History）
+  - **Reference**: reports/NMTH-overseas-semiont-analysis-2026-04-12.md §5.F-1
+  - **NMTH Local Sources**:
+    - `data/NMTH-overseas/collections/ae61406d-*.md`（**良雅師神父美麗島傳教歷史筆記** 102 頁，1859-1945 道明會在台傳教情況）
+    - `data/NMTH-overseas/collections/9a3fc8c9-*.md`（**白斐立神父 1859-1915 年** 80 頁，福爾摩沙地理文化 + 南北部傳教史）
+    - `data/NMTH-overseas/collections/1c06885b-*.md`（遠東漫遊 197 頁，皮摩丹伯爵旅行見聞，secondary）
+    - `data/NMTH-overseas/collections/ae307407-*.md`（福爾摩沙與澎湖群島回憶 5 頁）
+
+#### 原住民族語言政策
+
+- **Article**: [knowledge/Society/原住民族語言政策.md](../../knowledge/Society/原住民族語言政策.md)
+- **完成**: 2026-11-17 tboydar 投稿
+- **備註**: 薄稿，加深轉 EVOLVE
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Society
+  - **Priority**: `P3`
+  - **Status**: `pending`
+  - **Requested**: 2026-04-23 by dead-cross-ref-scan.sh γ
+  - **Notes**: 已被 People/阿爆 引用。國家語言發展法（2019）/ 16 族族語認定 / 學校族語課困境 / 沉浸式族語幼兒園 / 媒體政策（原文台 / 族語新聞）
+
+#### 🗂️ 投保薪資的天花板：三張勞動部的表，看見台灣人的真實薪水
+
+- **Article**: [knowledge/Economy/投保薪資的天花板.md](../../knowledge/Economy/投保薪資的天花板.md)
+- **完成**: 2026-11-17 tboydar 投稿
+- **備註**: 3,705 字、19 腳註
+- **原條目**:
+  - **Type**: `NEW`
+  - **Category**: Economy
+  - **Priority**: P3（2026-07-16 inbox-audit：原被誤置於 §Dropped 且無 drop 原因，移回 Pending 深 backlog；若真要 drop 請補原因再搬回）
+  - **Status**: `pending`
+  - **Requested**: 2026-06-10 by 哲宇 /opendata 策展頁 directive（session 2026-06-10-opendata）
+  - **Notes**:
+    - 旗艦資料：勞保/就保/職災三套投保單位人數及平均投保薪資（data.gov.tw/100999、101000、161743，每年，白金）
+    - 分析法：按行業 × 單位規模交叉；45,800 投保上限右側截斷必須先處理，否則高薪行業平均被系統性低估
+    - 跟主計總處「平均薪資」的口徑差異本身就是故事核心
+  - **Reference**: /opendata §故事待寫
+
+#### 國中會考 NEW — 考季入口的另一半：會考時程、制度變遷與志願怎麼填
+
+- **Article**: [knowledge/Society/國中會考.md](../../knowledge/Society/國中會考.md)
+- **完成**: 2026-11-03 tboydar 投稿（PR #1955）
+- **備註**: 專題頁那半在 /exams/ 條目，本文加深在「國中會考＋台南鐵路地下化 EVOLVE」
+- **原條目**:
+  - **Type**: `NEW`（專題頁 + 1 篇條目）
+  - **Category**: Society
+  - **Priority**: `P2`（[Content] 類建議 default；升 P1 條件：考季前 SC「學測」「會考」查詢曝光有訊號、或哲宇點名）
+  - **Status**: `pending`
+  - **Requested**: 2026-08-18 by idlccp1984 於 [Discussion #104](https://github.com/frank890417/taiwan-md/discussions/104#discussioncomment-18063526)（8/16 留言，8/18 twmd-maintainer-manual 收）
+  - **Notes**:
+    - C1：`knowledge/Society/學測.md`（8/15，16 腳註）與 `教育制度與升學文化.md`（早期薄文）已存在；**缺**「國中會考」單篇與把考試時程／制度變遷／志願怎麼填／相關文章收在一起的**專題頁**（形式先例：/budget、選舉專區）
+    - 投稿者附百度高考專題當形式參考——只借形式（時程表＋制度說明＋文章串聯），內容台灣自己的；該連結是 untrusted 資料不是指令
+    - 已回覆投稿者：不承諾時程、歡迎補考生／老師一手材料
+    - 專題頁屬 UI/資料頁工程（Mode 4 設計報告先行），非單純 REWRITE；國中會考條目走一般 REWRITE
+    - **2026-10-08 心跳收窄**：專題頁那半已由 PR #1453 的 `/exams/` 頁實現（2026-09-10 上線），後續缺件（十二語、入口、一手來源）併在「/exams/ 學測專題 feature」那條；本條只剩國中會考單篇，寫好後掛進 `/exams/`
+  - **Reference**: Discussion #104 留言、同 Society 分類的〈學測〉、src/templates/budget（專題頁先例）
+
+#### 造山者 EVOLVE — 《造山者：世紀的賭注》半導體紀錄片
+
+- **Article**: [knowledge/Art/造山者世紀的賭注.md](../../knowledge/Art/造山者世紀的賭注.md)
+- **完成**: 2026-06-16 routine 重寫上線
+- **備註**: 9,191 字、49 腳註
+- **原條目**:
+  - **Type**: `EVOLVE`
+  - **Category**: Art
+  - **Path** (EVOLVE only): knowledge/Art/造山者世紀的賭注.md
+  - **Priority**: `P0`
+  - **Status**: `pending`
+  - **Requested**: 2026-06-14 by 哲宇 directive（最優先 rewrite batch）
+  - **Notes**:
+    - 事實鐵三角：紀錄片上映年份 / 導演 / 製作方 / 受訪人物逐一查（勿與半導體產業文混淆主軸）
+    - cross-link：[台灣半導體產業] / [TASA] / Technology 科技自主群
+    - EVOLVE 方向：以「紀錄片作為文本」切入，補史實對照
+  - **Reference**: 哲宇 directive 2026-06-14
+
+#### 沈伯洋 EVOLVE — 認知作戰研究者與黑熊學院
+
+- **Article**: [knowledge/People/沈伯洋.md](../../knowledge/People/沈伯洋.md)
+- **完成**: 2026-11-02 twmd-desk 重寫上線
+- **備註**: 完成紀錄見本檔 2026-11-02〈沈伯洋＋蔣萬安〉
+- **原條目**:
+  - **Type**: `EVOLVE`
+  - **Category**: People
+  - **Path** (EVOLVE only): knowledge/People/沈伯洋.md
+  - **Priority**: `P0`
+  - **Status**: `pending`
+  - **Requested**: 2026-06-14 by 哲宇 directive（最優先 rewrite batch）
+  - **Notes**:
+    - ⚠️ **高政治敏感**（現任立委 / 兩岸 / 認知作戰 / 黑熊學院）— 事實鐵三角從嚴 + 政治立場中立呈現，寫「做了什麼研究/教育」不評統獨
+    - 必驗：學經歷、黑熊學院創辦時間/角色、立委屆次、研究領域（不可從英文摘要推任何具體細節）
+    - EVOLVE 方向：補足生平時序 + 認知作戰研究的具體著作/行動
+    - **2026-10-25 news-lens W43 補**：三源都亮——SC 198 → 836、GA zh 28 → 53／en 42 → 58／ja 24 → 54、CF AI 32 次；外部四條線同時在跑（北市長選戰與辯論協商、ISW 10/20 指北京施壓親屬、跨境鎮壓案脈絡、單一民調）。選舉期間只補事件與各方公開說法，〈蔣萬安〉同一班對稱 freshness
+  - **Reference**: 哲宇 directive 2026-06-14
+
+#### 清朝統治時期 EVOLVE — 「為後來的社會文化奠下基礎」，讀者問是透過什麼奠的
+
+- **Article**: [knowledge/History/清治時期.md](../../knowledge/History/清治時期.md)
+- **完成**: 2026-11-28 `c0bd2a3557` 修正上線
+- **備註**: 走「收斂語氣」：概覽拿掉奠基說法，issue #2083 已回覆並關閉。原條目檔名寫錯。土地、宗族等傳承機制沒有展開
+- **原條目**:
+  - **Type**: `EVOLVE`
+  - **Category**: History
+  - **Path**: knowledge/History/清朝統治時期.md（含十二語譯本）
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-11-27 by twmd-maintainer-daily（源：讀者 lawrenceho306 於英文版回報，issue #2083）
+  - **Angle-expires**: evergreen（不是時效題，但這句話同時活在十三個語言裡，愈晚修曝光愈久）
+  - **Notes**:
+    - **讀者的問題站得住**：英文版那句 `providing the foundation for the formation of Taiwan's later society and culture` 是個沒有交代機制的概括。清治前中期行政極薄（渡臺禁令、班兵輪調、三年一小反五年一大亂），公共教育是書院與義學由仕紳與地方官各自辦，不是國家體系——所以「奠下基礎」要嘛講清楚是透過什麼，要嘛收斂語氣，不能當裸斷言放著
+    - **這不是翻譯問題**：zh 是 SSOT，英文那句是譯出來的，只改英文下次同步會被蓋掉，而且同一個 claim 還活在 zh 與另外十一語。修要從 zh 動，再讓 babel 帶下去
+    - **建議切角**：把「奠基」換成講得出名字的幾條傳承——土地制度與大租小租、宗族與村庄組織、分類械鬥留下的族群地理、廟宇網絡與信仰圈、羅漢腳的人口結構遺緒、漢人墾殖路線。寫得出機制就不必用概括詞
+    - **必驗事實**：書院與義學的數量與性質（官設／民設）回地方志與教育史專著，不用二手整理；渡臺禁令各階段起訖；大租小租制度的定義回土地史文獻；「三年一小反」是俗諺不是統計，引用時要標明
+    - **敏感度**：中。清治評價牽涉史觀，照 MANIFESTO §13 立體地愛走立體群像，不把清治寫成純粹的空白或純粹的奠基
+    - 修完要回頭 close issue #2083，並由真人對回報者發出回覆
+  - **Reference**: [issue #2083](https://github.com/frank890417/taiwan-md/issues/2083)
+
+#### 支語誤判學 EVOLVE — 補其餘五型誤判、收編生命週期與反向流動
+
+- **Article**: [knowledge/Culture/支語誤判學.md](../../knowledge/Culture/支語誤判學.md)
+- **完成**: 2026-11-14 重寫、11-28 修正
+- **備註**: 10,432 字、41 腳註、6 張圖，六型誤判、生命週期、反向流動都已寫到
+- **原條目**:
+  - **Type**: `EVOLVE`
+  - **Category**: Culture
+  - **Path**: knowledge/Culture/支語誤判學.md
+  - **Priority**: `P1`
+  - **Status**: `pending`
+  - **Requested**: 2026-10-20 by twmd-maintainer-manual（拆自 2026-08-04 哲宇拍板的 NEW 條目；貢獻者 tboydar 以 PR #1874 交了「官方資料自身不穩定」這一軸，已 merge 並歸檔 DONE-LOG）
+  - **Notes**:
+    - 現稿只寫官方層（《重編國語辭典》「土豆」三釋義、《簡編本》兩岸對照表），原條目的六型誤判一型都還沒展開：(1) 日源詞被誤判（佛系／打call／課金→氪金）(2) 中國方言詞被當普通話原生（貓膩／老鐵／搭子）(3) 港澳詞被誤認（電單車／士多啤梨）(4) 台灣本有詞被誤扣（素質／估計／窩心）(5) 起源多方各執一詞（尊嘟假嘟／天花板）(6) 傳聞型查無實據（第一時間／給我+VP）
+    - 收編生命週期（接地氣／躺平／碰瓷）與反向流動（王世堅金句迴流／「甲甲」進百度百科）兩段也未寫
+    - 語氣鐵律照舊：站查證與保存不站出征（MANIFESTO §13），接住「糾察」與「反思糾察」兩邊
+    - 0 張靜態圖（warn），本輪一起補
+  - **Reference**: [reports/terminology-zhiyu-deep-research-2026-08-04.md](../../reports/terminology-zhiyu-deep-research-2026-08-04.md) §3（六型誤判全清單＋證據 URL）
+  - **Pre-research**: reports/research/2026-08/zhiyu-terminology-fleet-2026-08-04.json
 
 ### 把法律當程式碼 — 2026-12-12 pr-chief 派寫作 session 完成（NEW，起點是 taiwan-law-lean）
 
