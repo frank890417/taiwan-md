@@ -1,15 +1,15 @@
 ---
-title: 'Lin Yang-min: Autor von „Mô-thàng hiám Taiwan“ und ein 9000-Zeilen-Epos in Taiwanesisch'
-description: '1987 schrieb der damals 32-jährige Lin Yang-min das Gedicht „Mô-thàng hiám Taiwan“, das später vertont wurde und bei Nationalfeiern gesungen wurde. 1991 gewann Hsu Ching-chun den Golden Melody Award als beste taiwanesische Sängerin für dieses Lied; Lin erhielt als Texter den Preis für die besten Liedtexte in einer Dialektsprache, nahm ihn jedoch nicht entgegen. Sein 9000 Zeilen und 110.000 Wörter umfassendes Epos „Yanzhi Lei“ ist das längste Gedicht der Literaturgeschichte Taiwans.'
+title: 'Lin Yang-min: Der Autor von „M̄-thang hiâm Tâi-uân“ und ein 9000-Zeilen-langes taiwanesisches Epos'
+description: '1987 schrieb der 32-jährige Lin Yang-min „M̄-thang hiâm Tâi-uân“; das Gedicht wurde später vertont und 2016 (Jahr 105 der Republik) bei der Nationalfeier weiter gesungen. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, Lin erhielt gleichzeitig den Preis für den besten Dialekt-Songtexter, ging aber nicht zur Verleihung. Sein taiwanesisches Epos „Yān-zhī Lèi“ (胭脂淚) umfasst 9000 Zeilen und 110.000 Zeichen – das längste Gedicht der taiwanesischen Literaturgeschichte. 1991 gründete er mit Lin Tsung-yuan, Huang Chin-lien u. a. die „Fan-shu-Poesiegesellschaft“, Taiwans erste Vereinigung, die das Schreiben in der Muttersprache propagierte.'
 date: 2026-10-15
 category: 'People'
 tags:
   [
-    'Personen',
+    'Persönlichkeit',
     'Lin Yang-min',
     'taiwanesische Literatur',
-    'Yanzhi Lei',
-    'Mô-thàng hiám Taiwan',
+    'Yān-zhī Lèi',
+    'M̄-thang hiâm Tâi-uân',
     'Muttersprachenbewegung',
   ]
 subcategory: '文學'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-22T11:14:18+08:00'
+translatedAt: '2026-12-22T17:18:09+08:00'
 ---
 
-# Lin Yang-min: Autor von „Mô-thàng hiám Taiwan“ und ein 9000-Zeilen-Epos in Taiwanesisch
+# Lin Yang-min: Der Autor von „M̄-thang hiâm Tâi-uân“ und ein 9000-Zeilen-langes taiwanesisches Epos
 
-> **30-Sekunden-Überblick:** 1987 schrieb der damals 32-jährige Lin Yang-min das Gedicht „Mô-thàng hiám Taiwan“, das später vertont und weit verbreitet wurde. 1991 gewann Hsu Ching-chun mit diesem Lied den Golden Melody Award als beste taiwanesische Sängerin; der Texter Lin Yang-min erhielt gleichzeitig den Preis für die besten Liedtexte in einer Dialektsprache, nahm ihn jedoch nicht entgegen. Sein taiwanesisches Epos „Yanzhi Lei“ umfasst 9.000 Zeilen und 110.000 Wörter und ist das längste Gedicht der Literaturgeschichte Taiwans.
+> **30-Sekunden-Überblick:** 1987 schrieb der 32-jährige Lin Yang-min „M̄-thang hiâm Tâi-uân“, dieses Gedicht wurde später vertont und verbreitet gesungen. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, der Texter Lin Yang-min erhielt gleichzeitig den Preis für den besten Dialekt-Songtexter, ging aber nicht zur Preisverleihung. Sein taiwanesisches Epos „Yān-zhī Lèi“ (胭脂淚) hat 9000 Zeilen und 110.000 Zeichen und ist das längste Gedicht in der Geschichte der taiwanesischen Literatur.
 
-**Schlagworte**: Lin Yang-min, Mô-thàng hiám Taiwan, Yanzhi Lei, taiwanesische Literatur, Fan-su-詩社 (Fan-su Poetry Society)
+**Schlüsselwörter**: Lin Yang-min、M̄-thang hiâm Tâi-uân、Yān-zhī Lèi、taiwanesische Literatur、Fan-shu-Poesiegesellschaft
 
 ---
 
-## 1987 schrieb er mit 32 Jahren jenes Gedicht
+## 1987, mit 32 Jahren schrieb er jenes Gedicht
 
-Im Jahr 1987 schrieb der 32-jährige Lin Yang-min „Mô-thàng hiám Taiwan“ (Beschwer dich nicht über Taiwan). Ein Bericht des öffentlich-rechtlichen Senders PTS aus dem Jahr 2019 hielt das Phänomen fest, das er damals beobachtete: „Ein weit verbreitetes Phänomen unter den Taiwanern zu jener Zeit war der Mangel an Selbstvertrauen und ein fehlendes tiefes Mitgefühl für Taiwan; dieses Phänomen sollte nicht existieren“, so Lin selbst. [^1]
+1987 war Lin Yang-min 32 Jahre alt und schrieb „M̄-thang hiâm Tâi-uân“. Ein PTS-Bericht von 2019 hielt das fest, was er damals beobachtete; er selbst sagte dazu: „Die taiwanesischen Menschen hatten damals allgemein ein Phänomen: Sie hatten kein Vertrauen in sich selbst, kein tiefes Schmerzempfinden für Taiwan – dieses Phänomen dürfte nicht existieren.“[^1]
 
-Nach der Veröffentlichung des Gedichts wurde es vertont. Der PTS-Bericht beschreibt, dass es „oft von Orchestern gespielt und gesungen wird und viele Menschen berührt“, und dass es auch bei den Nationalfeierlichkeiten im Jahr 2016 (Jahr 105 der Republik China) weiterhin gesungen wurde. [^1] Ein Interviewpartner beschrieb dies vor der Kamera als eine Form der Verantwortung: „Taiwaner sollten – ungeachtet dessen, wie es um Taiwan steht – wenn es Taiwan wirklich schlecht geht, versuchen es zu verbessern und es besser zu machen; wenn es gut ist, sollten wir es weiter fördern und bewahren. Das ist die tiefe Verantwortung, die man als Taiwaner gegenüber diesem Land hat.“ [^1]
+Nach der Veröffentlichung wurde das Gedicht vertont; der PTS-Bericht beschreibt, dass es „oft von Bands gespielt und gesungen wurde und viele Menschen berührte“, und dass es 2016 (Jahr 105 der Republik) bei der Nationalfeier weiter gesungen wurde.[^1] Derselbe Interviewpartner formulierte es vor der Kamera als eine Art Verantwortung: „Taiwanesische Menschen sollten – egal wie Taiwan ist – wenn Taiwan wirklich schlecht ist, sollten wir es verbessern, damit es gut wird; wenn es gut ist, sollten wir es weiter entfalten, es noch besser erhalten – das ist die Verantwortung, die ein Taiwanese tief in sich gegenüber diesem Landstück tragen sollte.“[^1]
 
-Ein Werk, das mit 32 Jahren geschrieben wurde, blieb über einen Zeitraum hinweg in der Aufführung und im Gesang präsent, der weit über das Jahrzehnt seiner Entstehung hinausreichte. Am anderen Ende dieser Entwicklung steht seine Entscheidung, von Chinesisch zu Taiwanesisch zu wechseln.
+Ein Werk, das ein 32-Jähriger schrieb, wurde später über einen längeren Zeitraum aufgeführt und gesungen, als die Epoche seiner Entstehung lang war. Das andere Ende dieser Spur ist seine Entscheidung, vom Chinesischen zum Taiwanesischen zu wechseln.
 
-## Zwei Golden Melody Awards 1991 – er nahm nur einen entgegen
+## 1991 jene zwei Golden Melody Awards – er holte nur einen ab
 
-Die Golden Melody Awards von 1991 brachten dieses Gedicht auf eine größere Bühne. In jenem Jahr gewann Hsu Ching-chun mit „Mô-thàng hiám Taiwan“ den Preis als beste taiwanesische Sängerin, während der Texter Lin Yang-min gleichzeitig den Preis für die besten Liedtexte in einer Dialektsprache erhielt. [^1][^2] Er nahm die Auszeichnung jedoch nicht entgegen.
+1991 brachte der Golden Melody Award dieses Gedicht auf eine größere Bühne. In jenem Jahr gewann Hsu Ching-chun mit „M̄-thang hiâm Tâi-uân“ den Preis als beste taiwanesische Sängerin, der Texter Lin Yang-min erhielt gleichzeitig den Preis für den besten Dialekt-Songtexter.[^1][^2] Er ging nicht zur Verleihung.
 
-Als er sich 2019 an jene Nacht erinnerte, klang sein Tonfall nicht wie der eines Unrechts: „Sie gewann den Titel der Sängerin des Jahres, und ich erhielt den Preis für den besten Texter; aber ich ging nicht hin, um ihn abzuholen. Die Bedeutung eines Preises gilt dem Einzelnen, aber ich fand, dass das Land und dieses Land wichtiger sind.“ [^2]
+2019 erinnerte er sich an jenen Abend, der Tonfall klang nicht nach einer Klage: „Sie bekam die Auszeichnung zur besten Sängerin, die Sängerin jenes Jahres, ich war der beste Texter beim Golden Melody Award, aber ich ging nicht hin, die Bedeutung des Preises gilt dem Individuum, ich finde, das Land ist wichtiger, dieses Landstück ist wichtiger.“[^2]
 
-Der Wikipedia-Eintrag ordnet seinen kreativen Wendepunkt in denselben Zeitraum ein: Ursprünglich schrieb er auf Chinesisch, begann jedoch 1983 mit der literarischen Arbeit in taiwanesischer Sprache. 1987 gründete er gemeinsam mit Song Ze-lai, Lin Shuang-bu, Lin Wen-chin, Li Qiao, Hsieh Chang-ting, Wang Shi-xun und Zhong Yi-ren die Zeitschrift „Taiwan Xin Wenhua“ (Neue Taiwanische Kultur), um die lokale Kultur Taiwans zu fördern. [^3] Dies war genau das Jahr, in dem auch „Mô-thàng hiám Taiwan“ erschien.
+Der Wikipedia-Eintrag verortet seinen kreativen Wendepunkt in dieselbe Zeit: Er schrieb ursprünglich auf Chinesisch, begann 1983 mit taiwanesischer Literatur. 1987 gründete er gemeinsam mit Sung Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen u. a. die Zeitschrift „Taiwan New Culture“, um die taiwanesische einheimische Kultur zu propagieren.[^3] Genau jenes Jahr war auch das Erscheinungsjahr von „M̄-thang hiâm Tâi-uân“.
 
-## Das 9000-Zeilen-Epos „Yanzhi Lei“
+## 9000 Zeilen „Yān-zhī Lèi“
 
-Das Werk, dem er die meiste Zeit widmete, war nicht jenes kurze Gedicht. Der PTS-Bericht stellt es sehr direkt dar: Das von Lin Yang-min geschriebene taiwanesische Gedicht „Yanzhi Lei“ (Tränen aus Zinnober) umfasst 9.000 Zeilen und 110.000 Wörter und ist das längste Gedicht der Literaturgeschichte Taiwans. [^2] Der Bericht erwähnt zudem, dass er zusammen mit Gleichgesinnten die Zeitschrift „Tai-wen Zhanxian“ (Front der taiwanesischen Literatur) gründete, um die taiwanesische Literatur zu fördern und zu hoffen, dass die Sprache von Generation zu Generation weitergegeben wird. [^2]
+Das Werk, in das er die meiste Zeit investierte, war nicht jenes kurze Gedicht. Der PTS-Bericht formuliert es direkt: Lin Yang-mins taiwanesisches Gedicht „Yān-zhī Lèi“ (胭脂淚) hat 9000 Zeilen und 110.000 Zeichen und ist das längste Gedicht in der Geschichte der taiwanesischen Literatur.[^2] Der Bericht erwähnt auch, dass er mit einer Gruppe Gleichgesinnter die Zeitschrift „Tai-bûn Chiàn-siàn“ (台文戰線) gründete, um taiwanesische Literatur zu fördern, in der Hoffnung, dass das Taiwanesische von Generation zu Generation weitergegeben wird.[^2]
 
-Der Wikipedia-Eintrag geht in der Einordnung dieses Werks noch einen Schritt weiter: Er bezeichnet es als „das erste Epos der taiwanesischen Literatur und das längste Gedicht in der Literaturgeschichte Taiwans bis heute“. Es wird vermerkt, dass es 2002 vom Verlag Zhenping in Tainan veröffentlicht wurde. Derselbe Eintrag erwähnt auch, dass sein Roman „Puti Xiangsi Jing“ zu den Top 101 taiwanesischen Romanen der Nachkriegszeit gehört, wobei sowohl „Yanzhi Lei“ als auch „Puti Xiangsi Jing“ als Klassiker der taiwanesischen Literatur gelistet werden. [^3]
+Der Wikipedia-Eintrag geht bei der Einordnung dieses Werks weiter: Er verzeichnet es als „erstes Epos der taiwanesischen Literatur und zugleich das längste Gedicht der taiwanesischen Literaturgeschichte bis heute“ und notiert, dass es 2002 vom Tainaner Zhenping-Verlag (真平出版社) veröffentlicht wurde. Derselbe Eintrag vermerkt auch, dass sein Roman „Puti Xiangsi Jing“ (菩提相思經) unter die Top 100 der taiwanesischen Nachkriegsromane gewählt wurde, und dass sowohl „Yān-zhī Lèi“ als auch „Puti Xiangsi Jing“ im Eintrag als Klassiker der taiwanesischen Literatur geführt werden.[^3]
 
-Betrachtet man beide Quellen zusammen, wird das Ausmaß des Werks deutlich: Gemessen an Zeilen und Wortzahl hat es in der Literaturgeschichte Taiwans keinen Konkurrenten. Es erschien erst 2002 in Buchform, also fast zwanzig Jahre nachdem er 1983 begonnen hatte, auf Taiwanesisch zu schreiben. [^2][^3]
+Betrachtet man die beiden Quellen zusammen, wird die Dimension dieses Werks deutlich: Gemessen an Zeilen- und Zeichenanzahl hat es in der taiwanesischen Literaturgeschichte keinen Konkurrenten. Es erschien 2002 erst in Buchform, fast zwanzig Jahre nachdem er 1983 begonnen hatte, auf Taiwanesisch zu schreiben.[^2][^3]
 
-## Fan-su-詩社: Die erste Vereinigung für das Schreiben in der Muttersprache
+## Fan-shu-Poesiegesellschaft: Taiwans erste Vereinigung, die das Schreiben in der Muttersprache forderte
 
-Abgesehen vom Schreiben wird seine Rolle innerhalb der Bewegung häufiger erwähnt. Laut Wikipedia gründete er 1991 zusammen mit Lin Zong-yuan, Huang Jin-lian, Li Qin-an, Chen Ming-ren und anderen die „Fan-su-詩社“ (Fan-su Poetry Society), die erste Vereinigung in Taiwan, die das Schreiben in der Muttersprache einforderte. 1995 wurde er der Gründungspräsident der Vereinigung zur Förderung der taiwanesischen Sprache und veröffentlichte das „Qiedong Taiwen Yuekan“ (Monatsschrift für taiwanesische Literatur), um die Muttersprachenbildung voranzutreiben und die Stellung des Taiwanesischen zu stärken. [^3]
+Neben dem Schreiben wird seine Rolle in der Bewegung häufiger hervorgehoben. Wikipedia verzeichnet, dass er 1991 gemeinsam mit Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen u. a. die „Fan-shu-Poesiegesellschaft“ (蕃薯詩社) gründete – Taiwans erste Vereinigung, die das Schreiben in der Muttersprache propagierte. 1995 war er Gründungsvorsitzender des „Vereins zur Förderung der taiwanesischen Sprache“ (台語文推展協會) und gab die „Kha-tâng Tai-bûn Goe̍h-khan“ (茄苳台文月刊) heraus, um Muttersprachenbildung voranzutreiben und den Status des Taiwanesischen zu heben.[^3]
 
-Der Eintrag hält auch seine Rolle in den literarischen Debatten fest: Während der Debatten um die taiwanesische Literatur in den Jahren 1989 und 1991 war er nicht nur an den schriftlichen Auseinandersetzungen beteiligt, sondern auch einer der Auslöser. Er wird als „Konstrukteur der Theorie der taiwanesischen Literatur“ bezeichnet und gilt als der erste Dichter der Nachkriegszeit, der die taiwanesische Prosa in den Bereich der reinen Literatur führte. [^3] Dies sind die Angaben des Eintrags; der Text gibt sie unverändert wieder, Leser können diese durch weitere Forschungsunterlagen verifizieren.
+Derselbe Eintrag notiert auch seine Rolle in den Debatten: Während der taiwanesischen Literaturdebatten 1989 und 1991 beteiligte er sich nicht nur an den Federkriegen, sondern war auch einer ihrer Auslöser. Der Eintrag ordnet ihn als „Konstrukteur der taiwanesischen Literaturtheorie“ ein und nennt ihn den ersten Dichter der Nachkriegszeit, der taiwanesische Prosa in den Bereich der reinen Literatur führte.[^3] Dies sind die Angaben des Eintrags, hier wörtlich zitiert; Lesende können sie über weitere Forschungsliteratur nachprüfen.
 
-Er wurde am 19. Dezember 1955 in Taibao, Landkreis Chiayi, geboren, studierte an der Provinzlehramtsschule Chiayi und am Fachbereich für Chinesische Literatur der Fu Jen Universität. Nach seinem Abschluss arbeitete er als Grundschullehrer und war als Gastdozent am Fachbereich für Chinesische Literatur der Ming Chuan Universität tätig. Neben Gedichten schrieb er Essays, Romane, Drehbücher und Kritiken, editierte das „Einfache Wörterbuch des Taiwanesischen“ und war Hauptredakteur von Anthologien wie „60 Jahre taiwanesische Poesie“. [^3]
+Er wurde am 19. Dezember 1955 in der Stadt Taibao (太保市), Landkreis Chiayi (嘉義縣), geboren, absolvierte das Provinziale Chiayi-Lehrerseminar (省立嘉義師專) und die Chinesische Abteilung der Fu-Jen-Universität (輔仁大學中文系), arbeitete nach dem Abschluss als Grundschullehrer und war auch Dozent an der Chinesischen Abteilung der Providence-Universität (靜宜大學中文系). Neben Gedichten schrieb er Essays, Romane, Drehbücher und Kritiken, redigierte das „Kurze Taiwanesische Wörterbuch“ (簡明台語字典) und war Herausgeber der Anthologie „Taiwanesische Poesie – 60 Jahre“ (台語詩一甲子) u. a.[^3]
 
-## Warum diese Seite hier stehen sollte
+## Warum diese Seite hierher gehört
 
-Die taiwanesische Literatur ist der Zweig, der in der Literaturgeschichte Taiwans am spätesten ihren Platz fand. Die Namen, die zuvor in die Literaturgeschichte eingingen, mussten meist zuerst die sprachlichen Hürden des Chinesischen oder Japanischen nehmen; das Schreiben in der Muttersprache konnte erst nach der Lockerung der Sprachpolitik allmählich seinen eigenen Platz und seine eigene Theorie finden. Auf diesem Weg brachte Xiang Yang 1976 taiwanesische Poesie in die Zeitschrift „Li“ (笠) ein, während Lin Yang-min nach den 1980er Jahren die Organisation und Theorie der Bewegung ergänzte. Beide können durch die „Li Poetry Society“ und „Jiang Weiwen“ weiter gelesen werden. [^3]
+Taiwanesische Literatur ist der Zweig, der in der taiwanesischen Literaturgeschichte am spätesten seinen Platz erhielt. Zuvor in die Literaturgeschichte eingetragene Namen hatten meist zuerst die Sprachhürden Chinesisch oder Japanisch genommen; das Schreiben in der Muttersprache musste warten, bis die Sprachpolitik sich lockerte, bevor es langsam zu eigenem Raum und eigener Theorie kam. Auf dieser Linie brachte Hiông-iông (向陽) 1976 taiwanesische Poesie in die „Li“-Zeitschrift (《笠》), Lin Yang-min ergänzte ab den 1980er Jahren die Organisation und Theorie der Bewegung – beide Stränge sind auf der Plattform bereits über 〈Li-Poesiegesellschaft〉 und 〈Chiang Wei-wen〉 weiterlesbar.[^3]
 
-**Weiterführende Literatur**:
+**Weiterführende Links**:
 
-- [Literaturgeschichte Taiwans](/de/art/history-of-taiwanese-literature) — Die Position der Muttersprachenliteratur in der gesamten taiwanesischen Literaturgeschichte
-- [Li Poetry Society](/de/art/li-poetry-society) — Eine weitere Fraktion, die das Lokale in die Poesie einbrachte, beginnend mit Xiang Yangs taiwanesischen Gedichten in „Li“ im Jahr 1976
-- [Jiang Weiwen](/de/people/chiung-wi-vun) — Die zeitgenössische Front der taiwanesischen Schriftsysteme und Sprachrechte
+- [Taiwanesische Literaturgeschichte](/de/art/history-of-taiwanese-literature) — Die Position der Muttersprachenliteratur in der gesamten taiwanesischen Literaturgeschichte
+- [Li-Poesiegesellschaft](/de/art/li-poetry-society) — Jene Nacht 1976, als Hiông-iông in der „Li“ taiwanesische Poesie veröffentlichte, das andere Lager, das das Einheimische in die Poesie schrieb
+- [Chiang Wei-wen](/de/people/chiung-wi-vun) — Taiwanesisches Schriftsystem und die zeitgenössische Front der Sprachrechte
 
-## Referenzen
+## Quellen
 
-[^1]: [Schöpfung von „Mô-thàng hiám Taiwan“: Lin Yang-min fördert die taiwanesische Literatur (PTS News, 20 de 2019)](https://news.pts.org.tw/article/429457) — PTS „Ding Zhen Renwu“-Bericht: „Mô-thàng hiám Taiwan“ wurde 1987 geschrieben, als er 32 war; das Gedicht wurde vertont und bei der Nationalfeier 2016 gesungen; enthält zwei Passagen über seine Gespräche zur Identität der Taiwaner.
+[^1]: [Entstehung von „M̄-thang hiâm Tâi-uân“ – Lin Yang-min setzt sich für taiwanesische Literatur ein (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — PTS-Reportage „Top True Figures“: „M̄-thang hiâm Tâi-uân“ entstand 1987, er war damals 32, das Gedicht wurde vertont und 2016 (Jahr 105 der Republik) bei der Nationalfeier gesungen, enthält zwei Passagen, in denen er über das Selbstverständnis der Taiwaner spricht.
 
-[^2]: [Schöpfung von „Mô-thàng hiám Taiwan“: Lin Yang-min fördert die taiwanesische Literatur (PTS News, 26 de 2019)](https://news.pts.org.tw/article/430003) — Folgebericht derselben Sendung: 1991 gewann Hsu Ching-chun mit diesem Lied den Golden Melody Award als beste taiwanesische Sängerin; Lin Yang-min erhielt den Preis für die besten Liedtexte; enthält seine Aussagen darüber, warum er den Preis nicht entgegennahm, sowie Informationen zu „Yanzhi Lei“ (9.000 Zeilen, 110.000 Wörter) und der Gründung der Zeitschrift „Tai-wen Zhanxian“.
+[^2]: [Entstehung von „M̄-thang hiâm Tâi-uân“ – Lin Yang-min setzt sich für taiwanesische Literatur ein (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Fortsetzung desselben Formats: 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, Lin Yang-min erhielt den Preis für den besten Dialekt-Songtexter, enthält seine Äußerung zum Nicht-Erscheinen bei der Verleihung, sowie Angaben zu „Yān-zhī Lèi“ (9000 Zeilen, 110.000 Zeichen) und der Gründung der Zeitschrift „Tai-bûn Chiàn-siàn“.
 
-[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Jahreszahlen und bibliografische Quellen: Geburtsort und -datum, Ausbildung und Lehrtätigkeit, Mitgründer von „Taiwan Xin Wenhua“, Fan-su-詩社 und die Vereinigung zur Förderung der taiwanesischen Sprache, Veröffentlichungsinformationen zu „Yanzhi Lei“ und die Listung von „Puti Xiangsi Jing“. Der Eintrag enthält Wartungshinweise wie „potenziell propagandistisch“ oder „fehlende Quellen“; dieser Text übernimmt lediglich die chronologischen und bibliografischen Fakten.
+[^3]: [Lin Yang-min – Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Lebenslauf und Bibliografie: Geburtsort und -datum, Ausbildung und Lehrtätigkeit, Mitgründerliste von „Taiwan New Culture“, Fan-shu-Poesiegesellschaft und Verein zur Förderung der taiwanesischen Sprache, Publikationsdaten zu „Yān-zhī Lèi“ und Auswahlrekord von „Puti Xiangsi Jing“. Der Eintrag trägt die Wartungsmarken „mutmaßlich Werbung“ und „fehlende Quellen“; hier werden nur die biografischen und bibliografischen Fakten entnommen.
