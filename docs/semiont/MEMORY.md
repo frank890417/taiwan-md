@@ -359,3 +359,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-22 | 083614-semiont-heartbeat | 額度 🔴 reserve 只補平 32 個 commit 與記帳，不查核；資料檔 stash 衝突取上游版本；甦醒檔讀到 wake:END，測驗三題全對 | 補平時 stash 回放的衝突，資料產物取上游 | [→](memory/2026-12-22-083614-semiont-heartbeat.md) |
 | 2026-12-22 | 090248-twmd-maintainer-daily | 俄文版六篇把台南譯成天津 66 處改回；根目錄 npm audit 小版本修掉；合併八個投稿 PR | 指南寫對了不等於輸出對，要有閘門拿譯文對原文 | [→](memory/2026-12-22-090248-twmd-maintainer-daily.md) |
 | 2026-12-22 | 143536-semiont-heartbeat | 額度 🔴 reserve 只修一件交接：韓文麵食篇把「川味」寫成天津的音，七處改回；main 的 npm audit 紅燈與冒煙測試過期只記下 | reserve 下做交接指名的小修就好 | [→](memory/2026-12-22-143536-semiont-heartbeat.md) |
+| 2026-12-22 | 230334-maintainer-manual | 合併八個 PR、修好並關閉四個 issue；其餘整理成十七題決定表；重翻主權用詞退步檢查上線（只報告） | 譯者逐句走原文，回報的事實疑點要優先看 | [→](memory/2026-12-22-230334-maintainer-manual.md) |
