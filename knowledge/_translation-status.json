@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T05:13:32+08:00",
-    "zhCommitHead": "82ca7f5619",
-    "totalZh": 1459,
+    "lastUpdated": "2026-12-23T05:27:11+08:00",
+    "zhCommitHead": "fefb676700",
+    "totalZh": 1460,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1459,
-        "fresh": 1297,
-        "stale": 4,
+        "total_zh": 1460,
+        "fresh": 1291,
+        "stale": 10,
         "metadata_stale": 12,
-        "missing": 146,
+        "missing": 147,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1459,
-        "fresh": 1296,
-        "stale": 1,
+        "total_zh": 1460,
+        "fresh": 1290,
+        "stale": 7,
         "metadata_stale": 17,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1459,
-        "fresh": 1299,
-        "stale": 4,
+        "total_zh": 1460,
+        "fresh": 1293,
+        "stale": 10,
         "metadata_stale": 11,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1459,
-        "fresh": 1297,
-        "stale": 7,
+        "total_zh": 1460,
+        "fresh": 1291,
+        "stale": 13,
         "metadata_stale": 10,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1459,
-        "fresh": 1299,
-        "stale": 4,
+        "total_zh": 1460,
+        "fresh": 1293,
+        "stale": 10,
         "metadata_stale": 11,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "vi": {
-        "total_zh": 1459,
-        "fresh": 1297,
-        "stale": 10,
+        "total_zh": 1460,
+        "fresh": 1292,
+        "stale": 15,
         "metadata_stale": 7,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "id": {
-        "total_zh": 1459,
-        "fresh": 1283,
-        "stale": 9,
+        "total_zh": 1460,
+        "fresh": 1277,
+        "stale": 15,
         "metadata_stale": 21,
-        "missing": 146,
+        "missing": 147,
         "orphan": 0
       },
       "pt": {
-        "total_zh": 1459,
-        "fresh": 1302,
-        "stale": 3,
+        "total_zh": 1460,
+        "fresh": 1296,
+        "stale": 9,
         "metadata_stale": 9,
-        "missing": 145,
-        "orphan": 0
-      },
-      "hi": {
-        "total_zh": 1459,
-        "fresh": 1280,
-        "stale": 18,
-        "metadata_stale": 16,
-        "missing": 145,
-        "orphan": 0
-      },
-      "ar": {
-        "total_zh": 1459,
-        "fresh": 1298,
-        "stale": 7,
-        "metadata_stale": 9,
-        "missing": 145,
-        "orphan": 0
-      },
-      "ru": {
-        "total_zh": 1459,
-        "fresh": 1301,
-        "stale": 4,
-        "metadata_stale": 8,
         "missing": 146,
         "orphan": 0
       },
+      "hi": {
+        "total_zh": 1460,
+        "fresh": 1274,
+        "stale": 24,
+        "metadata_stale": 16,
+        "missing": 146,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1460,
+        "fresh": 1293,
+        "stale": 12,
+        "metadata_stale": 9,
+        "missing": 146,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1460,
+        "fresh": 1295,
+        "stale": 10,
+        "metadata_stale": 8,
+        "missing": 147,
+        "orphan": 0
+      },
       "de": {
-        "total_zh": 1459,
-        "fresh": 1231,
-        "stale": 27,
+        "total_zh": 1460,
+        "fresh": 1226,
+        "stale": 32,
         "metadata_stale": 57,
-        "missing": 144,
+        "missing": 145,
         "orphan": 0
       }
     },
@@ -24071,11 +24071,11 @@
           "sourceContentHash": "sha256:35a33cde93fda77c",
           "sourceBodyHash": "sha256:3e72d2709a13a90b",
           "translatedAt": "2026-12-18T16:22:11.243404+00:00",
-          "translationLastCommit": "02f91991",
-          "translationLastModified": "2026-12-19T00:26:00+08:00",
+          "translationLastCommit": "e47facfd",
+          "translationLastModified": "2026-12-22T23:03:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 10245,
+          "bytes": 10263,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -24119,11 +24119,11 @@
           "sourceContentHash": "sha256:35a33cde93fda77c",
           "sourceBodyHash": "sha256:3e72d2709a13a90b",
           "translatedAt": "2026-12-18T16:22:51.595596+00:00",
-          "translationLastCommit": "51417645",
-          "translationLastModified": "2026-12-19T01:14:28+08:00",
+          "translationLastCommit": "e47facfd",
+          "translationLastModified": "2026-12-22T23:03:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 11363,
+          "bytes": 11390,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -24135,11 +24135,11 @@
           "sourceContentHash": "sha256:35a33cde93fda77c",
           "sourceBodyHash": "sha256:3e72d2709a13a90b",
           "translatedAt": "2026-12-18T16:23:05.781075+00:00",
-          "translationLastCommit": "748d5616",
-          "translationLastModified": "2026-12-19T00:29:00+08:00",
+          "translationLastCommit": "e47facfd",
+          "translationLastModified": "2026-12-22T23:03:16+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 11817,
+          "bytes": 11851,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -51362,10 +51362,10 @@
     },
     "Art/台灣建築.md": {
       "zh": {
-        "lastCommit": "5359669c",
-        "lastModified": "2026-12-03T22:52:14+08:00",
-        "contentHash": "sha256:af80f0616e9c061e",
-        "bodyHash": "sha256:a2382584d5d27df7"
+        "lastCommit": "e0e53c90",
+        "lastModified": "2026-12-23T03:33:58+08:00",
+        "contentHash": "sha256:bfb2a15605b728f2",
+        "bodyHash": "sha256:4f3c12c4e7d7c153"
       },
       "translations": {
         "en": {
@@ -51381,8 +51381,10 @@
           "footnoteDefs": 0,
           "bytes": 27044,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/Art/taiwanese-architecture.md",
@@ -51397,8 +51399,10 @@
           "footnoteDefs": 0,
           "bytes": 31663,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/Art/taiwanese-architecture.md",
@@ -51413,8 +51417,10 @@
           "footnoteDefs": 0,
           "bytes": 27909,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Art/taiwanese-architecture.md",
@@ -51429,8 +51435,10 @@
           "footnoteDefs": 0,
           "bytes": 30875,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Art/taiwanese-architecture.md",
@@ -51445,8 +51453,10 @@
           "footnoteDefs": 0,
           "bytes": 29248,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/Art/taiwanese-architecture.md",
@@ -51461,8 +51471,10 @@
           "footnoteDefs": 0,
           "bytes": 36263,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/Art/taiwanese-architecture.md",
@@ -51477,8 +51489,10 @@
           "footnoteDefs": 0,
           "bytes": 28188,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/Art/taiwanese-architecture.md",
@@ -51493,8 +51507,10 @@
           "footnoteDefs": 0,
           "bytes": 30765,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Art/taiwanese-architecture.md",
@@ -51509,8 +51525,10 @@
           "footnoteDefs": 0,
           "bytes": 63054,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/Art/taiwanese-architecture.md",
@@ -51525,8 +51543,10 @@
           "footnoteDefs": 0,
           "bytes": 37034,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/Art/taiwanese-architecture.md",
@@ -51541,8 +51561,10 @@
           "footnoteDefs": 0,
           "bytes": 45610,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/Art/taiwanese-architecture.md",
@@ -51557,8 +51579,10 @@
           "footnoteDefs": 0,
           "bytes": 28634,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
@@ -76311,6 +76335,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Society/台灣首例本土茲卡.md": {
+      "zh": {
+        "lastCommit": "46e75e53",
+        "lastModified": "2026-12-23T03:52:53+08:00",
+        "contentHash": "sha256:2401218185502b74",
+        "bodyHash": "sha256:c371bd789758ed2b"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -106429,10 +106499,10 @@
     },
     "Politics/直轄市山地原住民區長.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:529adc4e4a8cd340",
-        "bodyHash": "sha256:4dad7b27d2c04ae8"
+        "lastCommit": "850ec0d4",
+        "lastModified": "2026-12-23T03:05:00+08:00",
+        "contentHash": "sha256:fa0240fa05a6fad2",
+        "bodyHash": "sha256:e0ca809b78af183b"
       },
       "translations": {
         "en": {
@@ -106448,8 +106518,8 @@
           "footnoteDefs": 34,
           "bytes": 41244,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "ja": {
           "path": "ja/Politics/indigenous-district-chief-system.md",
@@ -106464,8 +106534,8 @@
           "footnoteDefs": 34,
           "bytes": 36712,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "ko": {
           "path": "ko/Politics/indigenous-district-chief-system.md",
@@ -106480,8 +106550,8 @@
           "footnoteDefs": 34,
           "bytes": 35375,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "es": {
           "path": "es/Politics/indigenous-district-chief-system.md",
@@ -106496,8 +106566,8 @@
           "footnoteDefs": 34,
           "bytes": 45934,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "fr": {
           "path": "fr/Politics/indigenous-district-chief-system.md",
@@ -106512,8 +106582,8 @@
           "footnoteDefs": 34,
           "bytes": 47153,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "vi": {
           "path": "vi/Politics/indigenous-district-chief-system.md",
@@ -106528,8 +106598,8 @@
           "footnoteDefs": 34,
           "bytes": 50320,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "id": {
           "path": "id/Politics/indigenous-district-chief-system.md",
@@ -106544,8 +106614,8 @@
           "footnoteDefs": 34,
           "bytes": 38471,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "pt": {
           "path": "pt/Politics/indigenous-district-chief-system.md",
@@ -106560,8 +106630,8 @@
           "footnoteDefs": 34,
           "bytes": 40569,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "hi": {
           "path": "hi/Politics/indigenous-district-chief-system.md",
@@ -106576,8 +106646,8 @@
           "footnoteDefs": 34,
           "bytes": 86325,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "ar": {
           "path": "ar/Politics/indigenous-district-chief-system.md",
@@ -106592,8 +106662,8 @@
           "footnoteDefs": 34,
           "bytes": 54887,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "ru": {
           "path": "ru/Politics/indigenous-district-chief-system.md",
@@ -106608,8 +106678,8 @@
           "footnoteDefs": 34,
           "bytes": 62879,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         },
         "de": {
           "path": "de/Politics/indigenous-district-chief-system.md",
@@ -106624,8 +106694,8 @@
           "footnoteDefs": 34,
           "bytes": 45881,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (36→34)"
         }
       }
     },
@@ -110904,11 +110974,11 @@
           "sourceContentHash": "sha256:76fee55aa662a98f",
           "sourceBodyHash": "sha256:5065f15ff3fa4b2b",
           "translatedAt": "2026-12-17T14:21:55+08:00",
-          "translationLastCommit": "a2c13f4f",
-          "translationLastModified": "2026-12-17T16:13:04+08:00",
+          "translationLastCommit": "e47facfd",
+          "translationLastModified": "2026-12-22T23:03:16+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 87860,
+          "bytes": 87903,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -124059,10 +124129,10 @@
     },
     "People/蔣經國.md": {
       "zh": {
-        "lastCommit": "67c4c72f",
-        "lastModified": "2026-11-04T08:34:43+08:00",
-        "contentHash": "sha256:f9a8cbc00c40313a",
-        "bodyHash": "sha256:6f49b2d59aaa9fe7"
+        "lastCommit": "cfd6891f",
+        "lastModified": "2026-12-22T22:56:32+08:00",
+        "contentHash": "sha256:9b5b555d0629dfb9",
+        "bodyHash": "sha256:4123386441503086"
       },
       "translations": {
         "en": {
@@ -124078,8 +124148,8 @@
           "footnoteDefs": 9,
           "bytes": 21740,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "ja": {
           "path": "ja/People/chiang-ching-kuo.md",
@@ -124094,8 +124164,8 @@
           "footnoteDefs": 9,
           "bytes": 24234,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "ko": {
           "path": "ko/People/chiang-ching-kuo.md",
@@ -124110,8 +124180,8 @@
           "footnoteDefs": 9,
           "bytes": 21871,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "es": {
           "path": "es/People/chiang-ching-kuo.md",
@@ -124126,8 +124196,8 @@
           "footnoteDefs": 9,
           "bytes": 24275,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "fr": {
           "path": "fr/People/chiang-ching-kuo.md",
@@ -124142,8 +124212,8 @@
           "footnoteDefs": 9,
           "bytes": 24681,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "vi": {
           "path": "vi/People/chiang-ching-kuo.md",
@@ -124158,8 +124228,8 @@
           "footnoteDefs": 9,
           "bytes": 28148,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "id": {
           "path": "id/People/chiang-ching-kuo.md",
@@ -124174,8 +124244,8 @@
           "footnoteDefs": 9,
           "bytes": 22415,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "pt": {
           "path": "pt/People/chiang-ching-kuo.md",
@@ -124190,8 +124260,8 @@
           "footnoteDefs": 9,
           "bytes": 22488,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "hi": {
           "path": "hi/People/chiang-ching-kuo.md",
@@ -124206,8 +124276,8 @@
           "footnoteDefs": 9,
           "bytes": 47805,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "ar": {
           "path": "ar/People/chiang-ching-kuo.md",
@@ -124222,8 +124292,8 @@
           "footnoteDefs": 9,
           "bytes": 29855,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "ru": {
           "path": "ru/People/chiang-ching-kuo.md",
@@ -124238,8 +124308,8 @@
           "footnoteDefs": 9,
           "bytes": 37220,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         },
         "de": {
           "path": "de/People/chiang-ching-kuo.md",
@@ -124254,8 +124324,8 @@
           "footnoteDefs": 9,
           "bytes": 23117,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (10→9)"
         }
       }
     },
@@ -126284,8 +126354,8 @@
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
           "translatedAt": "2026-12-22T17:18:05+08:00",
-          "translationLastCommit": "7a0f4caf",
-          "translationLastModified": "2026-12-22T22:42:20+08:00",
+          "translationLastCommit": "b3afbf72",
+          "translationLastModified": "2026-12-22T23:11:11+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 30733,
@@ -132246,8 +132316,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-22T17:17:59+08:00",
-          "translationLastCommit": "4d499201",
-          "translationLastModified": "2026-12-22T14:24:24+08:00",
+          "translationLastCommit": "aa185898",
+          "translationLastModified": "2026-12-23T05:13:33+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 12412,
@@ -138155,10 +138225,10 @@
     },
     "People/李登輝.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:b7406ab07a0d09c2",
-        "bodyHash": "sha256:5c229e19645654a0"
+        "lastCommit": "cfd6891f",
+        "lastModified": "2026-12-22T22:56:32+08:00",
+        "contentHash": "sha256:8712abe927981978",
+        "bodyHash": "sha256:71dd34df478b7bbe"
       },
       "translations": {
         "en": {
@@ -138174,8 +138244,8 @@
           "footnoteDefs": 1,
           "bytes": 16178,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "ja": {
           "path": "ja/People/lee-teng-hui.md",
@@ -138190,8 +138260,8 @@
           "footnoteDefs": 1,
           "bytes": 18303,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "ko": {
           "path": "ko/People/lee-teng-hui.md",
@@ -138206,8 +138276,8 @@
           "footnoteDefs": 1,
           "bytes": 16849,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "es": {
           "path": "es/People/lee-teng-hui.md",
@@ -138222,8 +138292,8 @@
           "footnoteDefs": 1,
           "bytes": 17047,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "fr": {
           "path": "fr/People/lee-teng-hui.md",
@@ -138238,8 +138308,8 @@
           "footnoteDefs": 1,
           "bytes": 17871,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "vi": {
           "path": "vi/People/lee-teng-hui.md",
@@ -138254,8 +138324,8 @@
           "footnoteDefs": 1,
           "bytes": 20867,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "id": {
           "path": "id/People/lee-teng-hui.md",
@@ -138270,8 +138340,8 @@
           "footnoteDefs": 1,
           "bytes": 16991,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "pt": {
           "path": "pt/People/lee-teng-hui.md",
@@ -138286,8 +138356,8 @@
           "footnoteDefs": 1,
           "bytes": 17428,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "hi": {
           "path": "hi/People/lee-teng-hui.md",
@@ -138302,8 +138372,8 @@
           "footnoteDefs": 1,
           "bytes": 37077,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "ar": {
           "path": "ar/People/lee-teng-hui.md",
@@ -138318,8 +138388,8 @@
           "footnoteDefs": 1,
           "bytes": 22697,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "ru": {
           "path": "ru/People/lee-teng-hui.md",
@@ -138334,8 +138404,8 @@
           "footnoteDefs": 1,
           "bytes": 27382,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (2→1)"
         },
         "de": {
           "path": "de/People/lee-teng-hui.md",
@@ -138351,9 +138421,7 @@
           "bytes": 15967,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "zh-moved-forward",
-          "commitsBehind": 3,
-          "diffSummary": "+6 -0"
+          "reason": "footnote-loss (2→1)"
         }
       }
     },
@@ -146238,8 +146306,8 @@
           "sourceContentHash": "sha256:ffbd6f416fd38fee",
           "sourceBodyHash": "sha256:14fa9671d8e88223",
           "translatedAt": "2026-12-22T19:34:49.941534+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "aa185898",
+          "translationLastModified": "2026-12-23T05:13:33+08:00",
           "inferred": false,
           "footnoteDefs": 13,
           "bytes": 14907,
@@ -151988,8 +152056,8 @@
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
           "translatedAt": "2026-12-22T17:17:59+08:00",
-          "translationLastCommit": "4d499201",
-          "translationLastModified": "2026-12-22T14:24:24+08:00",
+          "translationLastCommit": "aa185898",
+          "translationLastModified": "2026-12-23T05:13:33+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 11405,
@@ -155890,11 +155958,11 @@
           "sourceContentHash": "sha256:fe4a27768208a776",
           "sourceBodyHash": "sha256:27acf02a18588fce",
           "translatedAt": "2026-12-16T02:45:55+08:00",
-          "translationLastCommit": "09187c9a",
-          "translationLastModified": "2026-12-16T04:21:32+08:00",
+          "translationLastCommit": "b3afbf72",
+          "translationLastModified": "2026-12-22T23:11:11+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 13920,
+          "bytes": 13917,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -170177,12 +170245,12 @@
           "sourceCommitSha": "5b88d3fbff",
           "sourceContentHash": "sha256:29ee16f25cde68b4",
           "sourceBodyHash": "sha256:fa9994749dd8a224",
-          "translatedAt": "2026-12-22T11:14:11+08:00",
+          "translatedAt": "2026-12-22T21:18:44.155283+00:00",
           "translationLastCommit": "b6936385",
           "translationLastModified": "2026-12-22T13:55:20+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 50855,
+          "bytes": 50472,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -250269,10 +250337,10 @@
     },
     "Culture/台灣花磚.md": {
       "zh": {
-        "lastCommit": "65417252",
-        "lastModified": "2026-12-18T12:16:17+08:00",
-        "contentHash": "sha256:3c646589c0c0d893",
-        "bodyHash": "sha256:a234aa796046ed57"
+        "lastCommit": "e0e53c90",
+        "lastModified": "2026-12-23T03:33:58+08:00",
+        "contentHash": "sha256:b3e05a536cb940c5",
+        "bodyHash": "sha256:c857e1d9c0a143e3"
       },
       "translations": {
         "en": {
@@ -250288,8 +250356,8 @@
           "footnoteDefs": 10,
           "bytes": 28480,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "ja": {
           "path": "ja/Culture/taiwan-flower-tiles.md",
@@ -250304,8 +250372,8 @@
           "footnoteDefs": 10,
           "bytes": 29972,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "ko": {
           "path": "ko/Culture/taiwan-flower-tiles.md",
@@ -250320,8 +250388,8 @@
           "footnoteDefs": 10,
           "bytes": 26382,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "es": {
           "path": "es/Culture/taiwan-flower-tiles.md",
@@ -250336,8 +250404,8 @@
           "footnoteDefs": 10,
           "bytes": 29222,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "fr": {
           "path": "fr/Culture/taiwan-flower-tiles.md",
@@ -250352,8 +250420,8 @@
           "footnoteDefs": 10,
           "bytes": 29192,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "vi": {
           "path": "vi/Culture/taiwan-flower-tiles.md",
@@ -250369,7 +250437,7 @@
           "bytes": 18681,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (10→6)"
+          "reason": "footnote-loss (40→6)"
         },
         "id": {
           "path": "id/Culture/taiwan-flower-tiles.md",
@@ -250384,8 +250452,8 @@
           "footnoteDefs": 10,
           "bytes": 29226,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "pt": {
           "path": "pt/Culture/taiwan-flower-tiles.md",
@@ -250400,8 +250468,8 @@
           "footnoteDefs": 10,
           "bytes": 28525,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "hi": {
           "path": "hi/Culture/taiwan-flower-tiles.md",
@@ -250416,8 +250484,8 @@
           "footnoteDefs": 10,
           "bytes": 62474,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "ar": {
           "path": "ar/Culture/taiwan-flower-tiles.md",
@@ -250433,7 +250501,7 @@
           "bytes": 23186,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (10→6)"
+          "reason": "footnote-loss (40→6)"
         },
         "ru": {
           "path": "ru/Culture/taiwan-flower-tiles.md",
@@ -250448,8 +250516,8 @@
           "footnoteDefs": 10,
           "bytes": 47000,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         },
         "de": {
           "path": "de/Culture/taiwan-flower-tiles.md",
@@ -250464,8 +250532,8 @@
           "footnoteDefs": 10,
           "bytes": 31085,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (40→10)"
         }
       }
     },
@@ -257440,8 +257508,8 @@
           "sourceContentHash": "sha256:9789914f3ad36b5c",
           "sourceBodyHash": "sha256:2a45d5487040f373",
           "translatedAt": "2026-12-22T22:45:35+08:00",
-          "translationLastCommit": "c3d0212d",
-          "translationLastModified": "2026-11-05T13:04:55+08:00",
+          "translationLastCommit": "aa185898",
+          "translationLastModified": "2026-12-23T05:13:33+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 9478,
@@ -257783,10 +257851,10 @@
     },
     "Culture/台灣傳統工藝與無形文化資產.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:d8ceca8d969bbb7a",
-        "bodyHash": "sha256:8d311f99ab1ace9b"
+        "lastCommit": "e0e53c90",
+        "lastModified": "2026-12-23T03:33:58+08:00",
+        "contentHash": "sha256:3cb7f9f5920a8fc0",
+        "bodyHash": "sha256:a3af1df1e992c4b3"
       },
       "translations": {
         "en": {
@@ -257802,8 +257870,10 @@
           "footnoteDefs": 29,
           "bytes": 42526,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ja": {
           "path": "ja/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257818,8 +257888,10 @@
           "footnoteDefs": 29,
           "bytes": 42100,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ko": {
           "path": "ko/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257834,8 +257906,10 @@
           "footnoteDefs": 29,
           "bytes": 40375,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "es": {
           "path": "es/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257850,8 +257924,10 @@
           "footnoteDefs": 29,
           "bytes": 47262,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "fr": {
           "path": "fr/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257866,8 +257942,10 @@
           "footnoteDefs": 29,
           "bytes": 50839,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "vi": {
           "path": "vi/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257882,8 +257960,10 @@
           "footnoteDefs": 29,
           "bytes": 51406,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "id": {
           "path": "id/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257898,8 +257978,10 @@
           "footnoteDefs": 29,
           "bytes": 42972,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "pt": {
           "path": "pt/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257914,8 +257996,10 @@
           "footnoteDefs": 29,
           "bytes": 43352,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "hi": {
           "path": "hi/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257930,8 +258014,10 @@
           "footnoteDefs": 29,
           "bytes": 90887,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ar": {
           "path": "ar/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257946,8 +258032,10 @@
           "footnoteDefs": 29,
           "bytes": 53768,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "ru": {
           "path": "ru/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257962,8 +258050,10 @@
           "footnoteDefs": 29,
           "bytes": 66497,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         },
         "de": {
           "path": "de/Culture/traditional-crafts-intangible-cultural-heritage.md",
@@ -257978,8 +258068,10 @@
           "footnoteDefs": 29,
           "bytes": 45655,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -0"
         }
       }
     },
