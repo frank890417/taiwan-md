@@ -1,18 +1,18 @@
 ---
-title: 'Nghệ thuật truyền thống và di sản văn hóa phi vật thể của Đài Loan: Sự công nhận về hệ thống đã đến, nhưng học trò thì không còn'
-description: 'Tháng 12 năm 2022, Bộ Văn hóa công bố danh sách "Bảo vật nhân loại" với nghệ nhân Thổ Thủy Tư Phụ Tô Thanh Lương (蘇清良) ở Cao Hùng. Sáu tháng sau ông qua đời. Đài Loan chỉ ghi nhận "Người gìn giữ nghề thủ công truyền thống quan trọng" vào Luật Di sản Văn hóa năm 2005, chậm hơn Nhật Bản 50 năm và Hàn Quốc 43 năm. Khi hệ thống được thiết lập, chế độ học nghề đã sụp đổ trong làn sóng công nghiệp hóa thập niên 1970-80—trong số hơn 600 nghệ nhân truyền thống, người dưới 50 tuổi "chỉ là thiểu số". Danh sách càng dài, số người có thể dạy lại càng ít.'
+title: 'Nghề thủ công truyền thống và di sản văn hóa phi vật thể tại Taiwan: Cơ chế công nhận đã hoàn thiện, nhưng dòng dõi học trò đã đứt gãy'
+description: 'Tháng 12 năm 2022, Bộ Văn hóa đã công nhận ông Tô Thanh Lương, 87 tuổi, nghệ nhân Thổ thủy tại Cao Hùng, là «Bảo tàng sống», nhưng nửa năm sau ông qua đời. Taiwan mới chỉ đưa «Người bảo tồn nghề thủ công truyền thống quan trọng» vào Luật Di sản Văn hóa năm 2005, muộn hơn Nhật Bản 50 năm, muộn hơn Hàn Quốc 43 năm. Khi chế độ cuối cùng cũng đã hoàn thiện, chế độ học trò đã sớm sụp đổ trong quá trình công nghiệp hóa những năm 1970-1980 — trong hơn 600 nghệ nhân truyền thống, những người dưới 50 tuổi «chỉ chiếm thiểu số». Danh sách càng dài, người có thể dạy càng ít.'
 date: 2026-05-15
 category: 'Culture'
 tags:
   [
-    'Nghệ thuật truyền thống',
+    'Nghề thủ công truyền thống',
     'Di sản văn hóa phi vật thể',
-    'Bảo vật nhân loại',
+    'Bảo tàng sống',
     'Bộ Văn hóa',
     'Nghệ nhân',
     'Tô Thanh Lương',
-    'Yuma Taru',
-    'Lâm Quang Nghị',
+    'Do Mã Đạt Lục',
+    'Lâm Quang Nghi',
     'Vương Thanh Sương',
     'Luật Di sản Văn hóa',
   ]
@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-09-23T22:11:54+08:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:08:26.275460+00:00'
 ---
 
 # Nghệ thuật truyền thống và di sản văn hóa phi vật thể của Đài Loan: Sự công nhận về hệ thống đã đến, nhưng học trò thì không còn
@@ -216,31 +216,30 @@ Mặt khác của câu này là: nếu không đổi mới hôm nay, thì ngày 
 
 ---
 
-## Bà và cháu cùng tô vôi trắng
+## Ông cháu cùng trát vữa trắng
 
-Vào năm 1987 (năm Tô Thanh Lương được công nhận ở tuổi 87), cháu trai ông là Tô Kiến Minh vừa đạt chứng chỉ nghệ nhân truyền thống của Bộ Văn hóa. Năm đó, bà và cháu cùng tiếp nhận dự án trùng tu nóc tháp tại Bảo tàng Lịch sử Thành phố Cao Hùng. Bà Tô Thanh Lương (蘇清良) 86 tuổi đến công trường giám sát, còn chàng trai trẻ Tô Kiến Minh tô vôi trắng và sửa ngói.[^1]
+Tháng 12 năm 2022, năm Tô Thanh Lương 87 tuổi được công nhận, cháu trai của ông là Tô Kiến Minh vừa đạt tiêu chuẩn Nghệ nhân truyền thống của Bộ Văn hóa. Năm đó ông cháu cùng nhận thầu công trình tu sửa đỉnh tháp Bảo tàng Lịch sử thành phố Cao Hùng. Tô Thanh Lương 86 tuổi đến công trường hướng dẫn, cháu trẻ Tô Kiến Minh trát vữa trắng, lắp瓦.[^1]
 
-Vương Thanh Sương (王清霜 - sinh năm 1922, vẫn còn sống vào năm 2025) sáng tác 5-6 giờ mỗi ngày. Con trai ông là Vương Hiền Dân (王賢民), Vương Hiền Chí (王賢志) tiếp nối, và cháu trai Vương Tuấn Vĩ (王峻偉) là thế hệ thứ ba. Gia đình này là một trong số ít các gia tộc nghề thủ công không để chế độ học nghề bị đứt gãy. Vương Hiền Dân kể lại lời cha mình:
+Bà Vương Thanh Sương trăm tuổi (sinh năm 1922, năm 2025 vẫn còn sống) mỗi ngày sáng tạo 5–6 giờ. Con trai bà là Vương Hiền Dân, Vương Hiền Chí tiếp nối nghề, cháu trai Vương Tuấn Vĩ là thế hệ thứ ba. Ba đời một gia đình là những gia đình nghề thủ công hiếm hoi không để chế độ học徒 bị đứt gãy. Vương Hiền Dân chuyển述 lời cha:
 
-> "Muốn làm tốt nghệ thuật sơn mài, thì phải sống lâu một chút."[^29]
+> 「要做好漆藝，就要活久一些。」[^29]
 
-Phiên bản Đài Loan của câu "Muốn làm tốt nghệ thuật sơn mài, thì phải sống lâu một chút" là "Hệ thống phải làm tốt, thì phải nhanh chóng thực hiện". Đài Loan chỉ đưa kỹ thuật bảo tồn vào Luật Di sản Văn hóa năm 2005, chậm hơn Nhật Bản 50 năm; đến năm 2016 mới chia di sản văn hóa phi vật thể thành 5 loại lớn, chậm hơn Công ước UNESCO 2003 là 13 năm. Luật pháp đã có, nhưng số người còn sống và vẫn làm được, vẫn dạy được thì có hạn. Tô Thanh Lương qua đời sáu tháng sau khi được công nhận, Hoàng Đồ Sơn qua đời 10 năm sau khi được công nhận; họ đều thuộc thế hệ sinh từ 1925-1935. Thế hệ sinh từ 1945-1965 thì sao? Khi chế độ học nghề sụp đổ vào những năm 1970, họ vừa mới bắt đầu học nghề, và đa số đã chuyển ngành.
+Câu nói 「要做好漆藝，就要活久一些」 phiên bản Đài Loan là 「制度要做好，就要趕快做」。 Đến năm 2005 Đài Loan mới đưa quy định bảo tồn kỹ thuật vào Luật Di sản Văn hóa, muộn hơn Nhật Bản 50 năm; đến năm 2016 mới tách Di sản văn hóa phi vật thể thành 5 loại lớn, muộn hơn Công ước UNESCO 2003 là 13 năm. Luật đã có, nhưng người còn sống, còn làm được, còn dạy được là hữu hạn. Tô Thanh Lương được công nhận nửa năm sau qua đời, Hoàng Đồ Sơn được công nhận 10 năm sau qua đời, họ đều là thế hệ sinh năm 1925–1935. Thế hệ 1945–1965 thì sao? Khi những năm 1970 chế độ học徒 sụp đổ, họ mới định học nghề, đa số đã chuyển nghề khác.
 
-Cụm nghề vẫn còn. Đất sét vẫn còn. Gỗ tràm vẫn mọc. Rừng tre vẫn thu hoạch được. Nhưng chế độ học nghề cần hai người đối mặt trực tiếp, người thầy sửa chữa sai lầm cho đồ đệ tận tay. Khi cháu trai của Tô Thanh Lương tô lớp vôi trắng trên nóc tháp, dưới lớp vôi trắng đó là một trong số ít những sợi dây chuyền nghề thủ công truyền thống Đài Loan chưa bị đứt đoạn.
+Làng xã vẫn còn. Đất vẫn còn. Gỗ tràm vẫn mọc. Rừng tre vẫn mọc. Nhưng chế độ học徒 cần hai người đối diện, sư phụ tay trong tay sửa lại sai lầm. Khi cháu trai Tô Thanh Lương trên đỉnh tháp trát xuống lớp vữa trắng kia, phía dưới lớp vữa trắng đó, là một trong những chuỗi ít ỏi của nghề thủ công truyền thống Đài Loan chưa bị đứt gãy.
 
-Danh sách càng dài, số người có thể dạy lại càng ít. Lần tới khi bước vào cửa hàng văn hóa sáng tạo, nhìn thấy tên của một Bảo vật nhân loại đứng sau mỗi sản phẩm, thì phía sau cái tên đó, có thể còn có người, hoặc cũng có thể không còn ai nữa.
-
----
-
-**Đọc thêm:**
-
-- [Nhuộm chàm](/vi/culture/taiwan-indigo-dyeing) — Lịch sử nghề nhuộm chàm hoàn chỉnh từ việc xuất khẩu số lượng lớn thời Thanh đến gần như tuyệt chủng vào năm 1940, và sự phục hồi tại Tam Hiệp, Miêu Lịch, Thái Bình, Tinh Liêu.
-- [Vải hoa Đài Loan](/vi/culture/taiwan-floral-fabric) — Hành trình nhận diện bản sắc của vải hoa Khách Gia từ sản phẩm nhà máy thời Nhật trị đến biểu tượng văn hóa địa phương.
-- [Ô giấy](/vi/culture/taiwan-paper-umbrella) — Con đường chuyển đổi của ô giấy Mỹ Nông từ vật dụng che mưa sang tác phẩm nghệ thuật.
-- [Nón lá](/vi/culture/bamboo-hat-craft) — Vật phẩm đại diện cho nghề dệt cói và nông nghiệp Đài Loan.
-- [Lễ hội và nghi lễ truyền thống](/vi/culture/traditional-festivals-and-celebrations) — Nghề thủ công là vật mang hữu hình của các lễ hội (giấy gói bánh muối, kiệu rước Bà Mẫu).
+Danh sách càng dài, người có thể dạy càng ít. Lần sau bước vào cửa hàng văn tạo, nhìn thấy sau mỗi món hàng là tên của một vị Bảo vật nhân loại sống, sau cái tên đó, có thể vẫn còn người, cũng có thể đã không còn ai.
 
 ---
+
+**Mở rộng đọc**：
+
+- [Nhuộm lam](/vi/culture/taiwan-indigo-dyeing) — Nhuộm lam từ thời nhà Thanh là mặt hàng xuất khẩu lớn đến năm 1940 gần như tuyệt tích, nay tại Tam Hiệp, Miao Lí, Thái Bình, Tinh Liêu từng nơi tự phục hồi, sử sách nghề hoàn chỉnh
+- [Vải hoa Đài Loan](/vi/culture/taiwan-floral-fabric) — Vải hoa đỏ Khách Gia từ sản phẩm nhà máy thời Nhật trị đến hành trình nhận diện bản sắc biểu tượng văn hóa bản địa
+- [Ô giấy](/vi/culture/taiwan-paper-umbrella) — Ô giấy Mỹ Nông từ vật dụng che mưa che nắng hàng ngày đến lộ trình chuyển型 thành tác phẩm nghệ thuật
+- [Nón quai thao](/vi/culture/bamboo-hat-craft) — Chế tác cỏ tranh và vật dụng đại diện nghề thủ công nông thôn Đài Loan
+- [Các lễ hội và điển lễ truyền thống](/vi/culture/traditional-festivals-and-celebrations) — Nghề thủ công là vật chất载体 của lễ hội (đồ giấy pháo hoa Diêm Thủy, kiệu thần Mẫu Tổ quanh cảnh)
+- [Gạch hoa Đài Loan](/vi/culture/taiwan-flower-tiles) — Thời kỳ Nhật trị gạch men màu thay thế một phần kiến niết và điêu khắc, cũng như tranh gạch vẽ tay của thầy kiến niết
 
 ## Nguồn ảnh
 

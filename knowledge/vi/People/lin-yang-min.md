@@ -1,16 +1,16 @@
 ---
-title: 'Lâm Ương Mẫn: Tác giả của "Mỗ thâu hiềm Đài Loan" và bản sử thi tiếng Đài 9.000 dòng'
-description: 'Năm 1987, Lâm Ương Mẫn viết nên bài thơ "Mỗ thâu hiêm Đài Loan", tác phẩm sau đó được phổ nhạc và vang vọng trong lễ Quốc khánh năm 105 (2016). Năm 1991, ông nhận giải Lời bài hát tiếng phương ngôn xuất sắc nhất tại Giải Kim Khúc nhưng đã từ chối nhận giải. Bản sử thi "Yên Chi Lệ" gồm 9.000 dòng và 110.000 chữ của ông là tác phẩm dài nhất trong lịch sử văn học Đài Loan.'
+title: 'Lâm Dương Mẫn: tác giả của «Đừng khinh thường Đài Loan», và một sử thi tiếng Đài Loan 9000 dòng'
+description: 'Năm 1987, Lâm Dương Mẫn 32 tuổi viết nên bài «Đừng khinh thường Đài Loan», bài thơ sau đó được phổ nhạc, cũng tiếp tục được ca hát trong lễ Quốc khánh năm 105 Dân quốc. Năm 1991, Hứa Cảnh Thuần nhờ bài này giành giải Nữ ca sĩ tiếng Đài Loan xuất sắc nhất tại Giải Kim khúc, ông ấy cũng đồng thời nhận giải Nhà viết lời bài hát phương ngôn xuất sắc nhất, nhưng không đến nhận giải. Sử thi tiếng Đài Loan «Nước mắt son phấn» do ông viết có 9.000 dòng, 110.000 chữ, là bài thơ dài nhất trong lịch sử văn học Đài Loan, năm 1991 ông cùng Lâm Tông Nguyên, Hoàng Kiện Liên và những người khác thành lập Hội thơ Khoai lang, đó là hội nhóm đầu tiên tại Đài Loan chủ trương viết bằng tiếng mẹ đẻ.'
 date: 2026-10-15
 category: 'People'
 tags:
   [
     'Nhân vật',
-    'Lâm Ương Mẫn',
-    'Văn học tiếng Đài',
-    'Yên Chi Lệ',
-    'Mỗ thâu hiềm Đài Loan',
-    'Phong trào ngôn ngữ mẹ đẻ',
+    'Lâm Dương Mẫn',
+    'Văn học tiếng Đài Loan',
+    'Nước mắt son phấn',
+    'Đừng khinh thường Đài Loan',
+    'Phong trào tiếng mẹ đẻ',
   ]
 subcategory: '文學'
 author: 'Taiwan.md Contributors'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-22T11:14:06+08:00'
+translatedAt: '2026-12-22T20:50:43.889586+00:00'
 ---
 
-# Lâm Ương Mẫn: Tác giả của 〈Mỗ thâu hiềm Đài Loan〉 và bản sử thi tiếng Đài 9.000 dòng
+# Lâm Dương Min: tác giả của «Đừng khinh thường Taiwan», và một sử thi tiếng Đài Loan 9000 câu
 
-> **Tóm tắt trong 30 giây:** Năm 1987, ở tuổi 32, Lâm Ương Mẫn (Lín Yāngmǐn) đã viết nên bài thơ 〈Mỗ thâu hiềm Đài Loan〉 (Đừng chê bai Đài Loan), tác phẩm sau đó được phổ nhạc và truyền tụng rộng rãi. Năm 1991, Hứa Cảnh Thuần (Xǔ Jǐngchún) đã giành giải Nữ ca sĩ tiếng Đài xuất sắc nhất tại Giải Kim Khúc nhờ ca khúc này, còn tác giả lời bài hát Lâm Ương Mẫn cũng nhận được giải Lời bài hát tiếng phương ngôn xuất sắc nhất, nhưng ông đã không đến nhận giải. Bản sử thi tiếng Đài 〈Yên Chi Lệ〉 (Yānzhī lèi) do ông viết dài 9.000 dòng với 110.000 chữ, là bài thơ dài nhất trong lịch sử văn học Đài Loan.
+> **30 giây tổng quan:** Năm 1987, Lâm Dương Min 32 tuổi viết bài thơ «Đừng khinh thường Taiwan», bài thơ này sau đó được làm thành bài hát và truyền唱 rộng rãi. Năm 1991, Hứa Cảnh Thuần nhờ bài hát này giành giải Nữ ca sĩ tiếng Đài Loan xuất sắc nhất tại Giải thưởng Âm nhạc Kim khúc, người viết lời Lâm Dương Min đồng thời nhận giải Người viết lời bài hát phương ngôn xuất sắc nhất, nhưng ông không đến nhận giải. Sử thi tiếng Đài Loan «Son phấn lệ» do ông viết có 9 nghìn câu, 11 vạn chữ, là bài thơ dài nhất trong lịch sử văn học Đài Loan.
 
-**Từ khóa**: Lâm Ương Mẫn, Mỗ thâu hiềm Đài Loan, Yên Chi Lệ, Văn học tiếng Đài, Câu lạc bộ Thơ Khoai Tây
+**Từ khóa**: Lâm Dương Min、Đừng khinh thường Taiwan、Son phấn lệ、Văn học tiếng Đài Loan、Phiên thư thi xã
 
 ---
 
-## Năm 1987, ở tuổi 32 ông đã viết nên bài thơ ấy
+## Năm 1987, 32 tuổi, ông viết nên bài thơ ấy
 
-Năm 1987, Lâm Ương Mẫn 32 tuổi, đã viết nên 〈Mỗ thâu hiềm Đài Loan〉. Bản tin năm 2019 của PTS (Đài Loan) đã ghi lại hiện tượng mà ông chứng kiến lúc bấy giờ: "Hiện tượng phổ biến của người Đài Loan khi đó là thiếu tự tin vào bản thân, không có sự thấu cảm sâu sắc đối với Đài Loan, và hiện tượng này lẽ ra không nên tồn tại." [^1]
+Năm 1987, Lâm Dương Min 32 tuổi, viết nên bài thơ «Đừng khinh thường Taiwan». Báo PTS năm 2019 ghi lại hiện tượng ông chứng kiến lúc bấy giờ, ông tự thuật: «Hiện tượng phổ biến của người Đài Loan lúc bấy giờ là không tự tin về bản thân, không có sự đau lòng sâu sắc đối với Đài Loan, hiện tượng này không nên tồn tại.»[^1]
 
-Sau khi bài thơ được công bố, nó đã được phổ nhạc. Bản tin của PTS mô tả rằng tác phẩm "thường xuyên được các ban nhạc biểu diễn và hát vang, làm lay động lòng người", và tiếp tục được truyền tụng trong lễ kỷ niệm Quốc khánh năm 105 (năm 2016). [^1] Cùng một người phỏng vấn đã chia sẻ trước ống kính về trách nhiệm của mình: "Người Đài Loan nên như vậy, bất kể Đài Loan ra sao, nếu Đài Loan thực sự không tốt, chúng ta phải tìm cách cải thiện để nó trở nên tốt đẹp hơn; nếu đã tốt, chúng ta phải tiếp tục phát huy và duy trì nó tốt hơn nữa. Đó là trách nhiệm sâu sắc mà một người Đài Loan cần có đối với mảnh đất này." [^1]
+Sau khi xuất bản, bài thơ được làm nhạc, báo PTS mô tả nó «thường xuyên có ban nhạc trình diễn, hát, chạm động nhiều người», và vẫn tiếp tục được truyền ca tại lễ kỷ niệm Quốc khánh năm 2016 (niên hiệu Dân Quốc 105).[^1] Cùng một vị người được phỏng vấn trước ống kính nói về điều này như một trách nhiệm: «Người Đài Loan nên, bất kể Đài Loan như thế nào, nếu Đài Loan thực sự không tốt, chúng ta nên đi cải thiện, làm cho nó tốt lên, nếu tốt chúng ta phải tiếp tục phát huy, tiếp tục để nó duy trì tốt hơn nữa, đó là làm một người Đài Loan, nên sâu sắc đối với mảnh đất này trách nhiệm.»[^1]
 
-Một tác phẩm được viết ở tuổi 32, nhưng thời gian được biểu diễn và truyền tụng lại dài hơn nhiều so với thời đại mà nó ra đời. Ở đầu kia của sợi dây liên kết này chính là quyết định chuyển từ tiếng Hoa sang viết bằng tiếng Đài của ông.
+Một tác phẩm viết ở 32 tuổi, sau đó được trình diễn, truyền ca trong thời gian dài hơn nhiều so với thập niên nó ra đời. Đầu mút khác của đường dây này, là quyết định ông từ Hán văn chuyển sang tiếng Đài Loan.
 
-## Hai giải Kim Khúc năm 1991, ông chỉ nhận một giải
+## Năm 1991 hai giải Kim Khúc, ông chỉ nhận một giải
 
-Giải Kim Khúc năm 1991 đã đưa bài thơ này lên một sân khấu lớn hơn. Năm đó, Hứa Cảnh Thuần đã giành giải Nữ ca sĩ tiếng Đài xuất sắc nhất với ca khúc 〈Mỗ thâu hiềm Đài Loan〉, và tác giả lời bài hát Lâm Ương Mẫn đồng thời nhận được giải Lời bài hát tiếng phương ngôn xuất sắc nhất. [^1][^2] Tuy nhiên, ông đã không đến nhận giải.
+Giải Kim Khúc năm 1991 đã đưa bài thơ này lên một sân khấu lớn hơn. Năm đó, Hứa Cảnh Thuần nhờ 〈毋通嫌台灣〉 giành giải Nữ ca sĩ tiếng Đài Loan xuất sắc nhất, còn nhà viết lời Lâm Dương Min đồng thời nhận giải Nhà viết lời bài hát phương ngữ xuất sắc nhất.[^1][^2] Ông không đi nhận giải.
 
-Khi hồi tưởng về đêm đó vào năm 2019, giọng điệu của ông không giống như đang nói về một sự bất công: "Cô ấy giành giải Nữ ca sĩ xuất sắc nhất năm đó, còn tôi là người viết lời xuất sắc nhất tại Giải Kim Khúc, nhưng tôi đã không đến nhận giải. Ý nghĩa của giải thưởng đối với cá nhân là một chuyện, nhưng tôi cảm thấy quốc gia quan trọng hơn, mảnh đất này quan trọng hơn." [^2]
+Năm 2019, khi nhớ lại đêm đó, giọng ông không hề như đang kể một chuyện oan khuất: «Cô ấy nhận giải Nữ ca sĩ, năm đó Nữ ca sĩ, tôi là giải Nhà viết lời xuất sắc nhất của Kim Khúc, nhưng tôi không đi nhận giải, ý nghĩa của giải thưởng là đối với cá nhân, tôi thấy quốc gia quan trọng hơn, mảnh đất này quan trọng hơn.»[^2]
 
-Mục từ trên Wikipedia đặt bước ngoặt sáng tác của ông vào cùng khoảng thời gian đó: Ban đầu ông viết bằng tiếng Hoa, đến năm 1983 mới bắt đầu sáng tác văn học bằng tiếng Đài. Năm 1987, ông cùng với Tống Trạch Lai (Sòng Zélái), Lâm Song Bất (Lín Shuāngbù), Lâm Văn Khâm (Lín Wénqīn), Lý Kiều (Lǐ Qiáo), Tạ Trường Đình (Xiè Chángtíng), Vương Thế Huân (Wáng Shìxūn), Chung Dật Nhân (Zhōng Yìrén) và những người khác cùng hợp bản 《Taiwan New Culture》 (Văn hóa mới Đài Loan), nhằm cổ xúy cho văn hóa bản địa Đài Loan. [^3] Năm này cũng chính là năm 〈Mỗ thâu hiềm Đài Loan〉 ra đời.
+Điều khoản Wikipedia đặt bước ngoặt sáng tác của ông trong cùng một giai đoạn: ban đầu ông viết bằng tiếng Hoa, năm 1983 bắt đầu sáng tác văn học tiếng Đài Loan. Năm 1987, ông cùng Tòng Trạch Lai, Lâm Song Bất, Lâm Văn Khâm, Lý Kiều, Tạ Trường Đình, Vương Thế Huân, Chung Dật Nhân và những người khác cùng sáng lập 《台灣新文化》, xúi giục văn hóa bản địa Đài Loan.[^3] Năm đó, chính là năm 〈毋通嫌台灣〉 ra đời.
 
-## Bản sử thi 〈Yên Chi Lệ〉 9.000 dòng
+## 9.000 dòng của «Yến Chi Lệ»
 
-Tác phẩm mà ông dành nhiều tâm huyết nhất không phải là bài thơ ngắn kia, bản tin của PTS đã viết rất trực diện: Bài thơ tiếng Đài 〈Yên Chi Lệ〉 do Lâm Ương Mẫn viết dài 9.000 dòng với 110.000 chữ, là bài thơ dài nhất trong lịch sử văn học Đài Loan. [^2] Bản tin cũng đề cập rằng ông cùng một nhóm những người chí hướng đã sáng lập tạp chí Chiến tuyến Văn học Đài Loan (Taiwan Literature Frontline), nhằm thúc đẩy văn học tiếng Đài với hy vọng ngôn ngữ này có thể được lưu truyền qua nhiều thế hệ. [^2]
+Tác phẩm mà ông dành nhiều thời gian nhất không phải là bài thơ ngắn kia, báo cáo của PTS viết rất trực tiếp: bài thơ tiếng Đài Loan «Yến Chi Lệ» của Lâm Dương Min, có 9 nghìn dòng, 11 vạn chữ, là bài thơ dài nhất trong lịch sử văn học Đài Loan.[^2] Báo cáo cũng nhắc đến, ông cùng một nhóm người có chí hướng sáng lập tạp chí Chiến tuyến Văn chương Đài Loan, xúc tiến văn học tiếng Đài Loan, hy vọng tiếng Đài Loan có thể truyền lại qua các thế hệ.[^2]
 
-Mục từ Wikipedia định vị tác phẩm này ở mức cao hơn, ghi nhận đây là "bản sử thi đầu tiên của văn học tiếng Đài, cũng là thiên thơ dài nhất trong lịch sử văn học Đài Loan cho đến nay", và ghi chú rằng nó được Nhà xuất bản Chân Bình (Zhēnpíng) tại Đài Nam xuất bản vào năm 2002. Cùng mục từ đó cũng đề cập rằng tiểu thuyết dài tập 《Bồ Đề Tương Tư Kinh》 của ông từng lọt vào danh sách TOP 101 tiểu thuyết dài tập Đài Loan sau chiến tranh, và cả 〈Yên Chi Lệ〉 lẫn 《Bồ Đề Tương Tư Kinh》 đều được liệt kê là những tác phẩm kinh điển của văn học tiếng Đài. [^3]
+Bài viết Wikipedia về tác phẩm này định vị sâu hơn, ghi chép đây là «tác phẩm sử thi đầu tiên của văn học tiếng Đài Loan, cũng là bài thơ dài nhất trong lịch sử văn học Đài Loan cho đến nay», và ghi lại nó được Nhà xuất bản Chân Bình tại Đài Nam xuất bản năm 2002, cùng bài viết cũng nhắc đến, tiểu thuyết trường篇 «Bồ-đề Tương Tư Kinh» của ông từng lọt vào TOP 101 tiểu thuyết trường篇 chiến sau Đài Loan, mà «Yến Chi Lệ» và «Bồ-đề Tương Tư Kinh» đều được bài viết liệt kê là những tác phẩm kinh điển của văn học tiếng Đài Loan.[^3]
 
-Khi kết hợp hai nguồn tin lại, quy mô của tác phẩm này hiện lên rất rõ ràng: Xét về số dòng và số chữ, nó không có đối thủ trong lịch sử văn học Đài Loan. Phải đến năm 2002, tác phẩm mới được xuất bản dưới dạng sách, tức là đã gần 20 năm kể từ khi ông bắt đầu sáng tác bằng tiếng Đài vào năm 1983. [^2][^3]
+Xét hai nguồn cùng nhau, quy mô của tác phẩm này rất rõ ràng: tính theo số dòng và số chữ, nó trong lịch sử văn học Đài Loan không có đối thủ. Nó năm 2002 mới ra mắt dưới dạng sách, tính từ năm 1983 ông bắt đầu sáng tác bằng tiếng Đài Loan, đã trải qua gần hai mươi năm.[^2][^3]
 
-## Câu lạc bộ Thơ Khoai Tây: Tổ chức đầu tiên tại Đài Loan chủ trương viết bằng ngôn ngữ mẹ đẻ
+## Hội thơ Khoai lang: Hội nhóm đầu tiên tại Đài Loan chủ trương viết bằng tiếng mẹ đẻ
 
-Ngoài việc viết lách, vị thế của ông trong các phong trào xã hội thường xuyên được nhắc đến hơn. Wikipedia ghi chép rằng vào năm 1991, ông cùng với Lâm Tông Nguyên (Lín Zōngyuán), Hoàng Cận Liên (Huáng Jìnlián), Lý Cần Ngạn (Lǐ Qín'àn), Trần Minh Nhân (Chén Míngrén) và những người khác đã thành lập "Câu lạc bộ Thơ Khoai Tây" (Sweet Potato Poetry Club), đây là tổ chức đầu tiên tại Đài Loan chủ trương viết bằng ngôn ngữ mẹ đẻ. Năm 1995, ông đảm nhiệm vai trò Chủ tịch sáng lập Hiệp hội Thúc đẩy Văn học tiếng Đài, đồng thời phát hành nguyệt san 《Già Đông Đài Văn Nguyệt San》 (茄苳台文月刊), nhằm thúc đẩy giáo dục ngôn ngữ mẹ đẻ và nâng cao địa vị của tiếng Đài. [^3]
+Ngoài viết lách, vị thế của ông trong các phong trào thường được nhắc đến nhiều hơn. Theo Wikipedia, năm 1991 ông cùng với Lâm Tông Nguyên, Hoàng Kiện Liên, Lý Cần Ngạn, Trần Minh Nhân và những người khác thành lập «Hội thơ Khoai lang», đó là hội nhóm đầu tiên tại Đài Loan chủ trương viết bằng tiếng mẹ đẻ. Năm 1995 ông đảm nhiệm hội trưởng sáng lập Hội Thúc đẩy Văn học Đài Loan, và phát hành 《茄苳台文月刊》, thúc đẩy giáo dục tiếng mẹ đẻ, chủ trương nâng cao vị thế của tiếng Đài Loan.[^3]
 
-Cùng mục từ cũng ghi lại vai trò của ông trong các cuộc tranh luận văn học: Trong các cuộc tranh luận về văn học tiếng Đài vào năm 1989 và 1991, ông vừa tham gia đấu trí bằng ngòi bút, vừa là một trong những người khơi mào cuộc tranh luận. Mục từ định vị ông là "người xây dựng lý luận văn học tiếng Đài", đồng thời gọi ông là nhà thơ đầu tiên sau chiến tranh đưa văn xuôi tiếng Đài vào lĩnh vực văn học thuần túy. [^3] Đây là những ghi chép từ mục từ, bài viết này trích dẫn nguyên văn để độc giả có thể đối chiếu thêm qua các tài liệu nghiên cứu khác.
+Cùng điều mục cũng ghi lại vai trò của ông trong các cuộc tranh luận: trong giai đoạn tranh luận văn học tiếng Đài Loan năm 1989 và 1991, ông vừa tham chiến bút, vừa là một trong những người đốt cháy cuộc tranh luận, điều mục xác định ông là «người xây dựng lý thuyết văn học tiếng Đài Loan», và gọi ông là nhà thơ đầu tiên sau chiến tranh đưa văn xuôi tiếng Đài Loan vào lĩnh vực văn học thuần túy.[^3] Đây là những ghi chép của điều mục, bài viết này trích dẫn y nguyên, độc giả có thể tham khảo thêm các tài liệu nghiên cứu khác để đối chiếu.
 
-Ông sinh ngày 19 tháng 12 năm 1955 tại thành phố Thái Bảo, huyện Gia Nghĩa (Jiayi). Ông theo học tại Trường Sư phạm tỉnh Gia Nghĩa và khoa Ngữ văn Trung Quốc tại Đại học Phụ Nhân (Fujen University). Sau khi tốt nghiệp, ông từng là giáo viên tiểu học và cũng là giảng viên thỉnh giảng tại khoa Ngữ văn Trung Quốc của Đại học Tĩnh Nghi (Ching Yi University). Ngoài thơ, ông còn viết văn xuôi, tiểu thuyết, kịch bản và phê bình; ông từng biên soạn 《Từ điển tiếng Đài giản lược》 và chủ biên các tuyển tập như 《Sáu thập kỷ thơ tiếng Đài》. [^3]
+Ông sinh ngày 19 tháng 12 năm 1955 tại thị xã Thái Bảo, huyện Chiayi, học tại Trường Cao đẳng Sư phạm tỉnh Chiayi và khoa Văn học Trung Hoa Đại học Phúc Nhơn, sau tốt nghiệp từng làm giáo viên tiểu học, cũng giảng viên hợp đồng tại khoa Văn học Trung Hoa Đại học Tĩnh Nghi. Ngoài thơ, ông viết văn xuôi, tiểu thuyết, kịch bản và bình luận, từng biên soạn 《簡明台語字典》, cũng chủ biên 《台語詩一甲子》 và các tuyển tập khác.[^3]
 
-## Tại sao trang này xứng đáng được viết ở đây
+## Tại sao trang này đáng có mặt ở đây
 
-Văn học tiếng Đài là nhánh nhận được vị thế muộn màng nhất trong lịch sử văn học Đài Loan. Trước đó, hầu hết những cái tên được ghi vào lịch sử văn học đều phải đi qua rào cản ngôn ngữ của tiếng Hoa hoặc tiếng Nhật; việc viết bằng ngôn ngữ mẹ đẻ chỉ dần có được vị thế và lý luận riêng sau khi các chính sách ngôn ngữ trở nên nới lỏng. Trên dòng chảy này, Hướng Dương (Xiàngyáng) đã đưa thơ tiếng Đài lên tạp chí 《Lạp》 vào năm 1976, còn Lâm Ương Mẫn thì bổ sung thêm về tổ chức và lý luận sau thập niên 1980. Hai dòng chảy này có thể được tiếp nối qua việc đọc 〈Câu lạc bộ thơ Lạp〉 và 〈Tưởng Vi Văn〉. [^3]
+Văn học tiếng Đài Loan là nhánh cuối cùng giành được vị trí trong lịch sử văn học Đài Loan. Trước đó, các tên tuổi được ghi vào lịch sử văn học đa phần phải vượt qua rào cản ngôn ngữ tiếng Trung hoặc tiếng Nhật; viết bằng tiếng mẹ đẻ chỉ dần có chỗ đứng và lý thuyết riêng sau khi chính sách ngôn ngữ nới lỏng. Trên đường ray này, Hương Dương năm 1976 đưa thơ tiếng Đài Loan lên tạp chí thơ 《笠》, Lâm Dương Min thì từ thập niên 1980 trở đi bổ sung tổ chức và lý thuyết cho phong trào; hai nhân vật này trên trang web đã có các mục 〈笠詩社〉與〈蔣為文〉 để tiếp tục tham khảo.[^3]
 
-**Đọc thêm**:
+**Đọc thêm**：
 
-- [Lịch sử văn học Đài Loan](/vi/art/history-of-taiwanese-literature) — Vị thế của văn học ngôn ngữ mẹ đẻ trong toàn bộ dòng chảy lịch sử văn học Đài Loan
-- [Câu lạc bộ thơ Lạp](/vi/art/li-poetry-society) — Một phe phái khác đưa yếu tố bản địa vào thơ ca, bắt đầu từ đêm Hướng Dương đăng bài thơ tiếng Đài trên tạp chí 《Lạp》 năm 1976
-- [Tưởng Vi Văn](/vi/people/chiung-wi-vun) — Chiến tuyến đương đại về hệ thống chữ viết và quyền ngôn ngữ tiếng Đài
+- [Lịch sử văn học Đài Loan](/vi/art/history-of-taiwanese-literature) — Vị trí của văn học tiếng mẹ đẻ trong toàn bộ lịch sử văn học Đài Loan
+- [Xã thơ Lạp](/vi/art/li-poetry-society) — Đêm năm 1976 Hương Dương đăng thơ tiếng Đài Loan trên 《笠》, một phe khác đưa bản土 vào thơ
+- [Tưởng Vị Văn](/vi/people/chiung-wi-vun) — Hệ thống chữ viết tiếng Đài Loan và đường tranh ngôn ngữ quyền đương đại
 
 ## Tài liệu tham khảo
 
-[^1]: [Sáng tác "Mỗ thâu hiềm Đài Loan", Lâm Ương Mẫn nỗ lực thúc đẩy văn học tiếng Đài (Tin tức PTS, 20-04-2019)](https://news.pts.org.tw/article/429457) — Phóng sự "Đỉnh Chân Nhân Vật" của PTS: 〈Mỗ thâu hiềm Đài Loan〉 được viết năm 1987 khi ông 32 tuổi, bài thơ được phổ nhạc và vang vọng trong lễ Quốc khánh năm 105; bao gồm hai đoạn hội thoại của ông về bản sắc tự thân của người Đài Loan.
+[^1]: [Tác phẩm «Đừng khinh thường Taiwan» - Lâm Dương Min mạnh mẽ đẩy mạnh văn học tiếng Đài Loan (Báo PTS, 20-04-2019)](https://news.pts.org.tw/article/429457) — Báo PTS chương trình «Đỉnh Chân Nhân Vật» báo cáo: «Đừng khinh thường Taiwan» viết năm 1987, khi ấy ông 32 tuổi, bài thơ được nhạc hóa và được trình diễn tại lễ Quốc khánh năm Dân quốc 105 (2016), bao gồm hai đoạn nói của ông về tự nhận diện của người Taiwan.
 
-[^2]: [Sáng tác "Mỗ thâu hiềm Đài Loan", Lâm Ương Mẫn nỗ lực thúc đẩy văn học tiếng Đài (Tin tức PTS, 26-04-2019)](https://news.pts.org.tw/article/430003) — Phóng sự tiếp nối của cùng chương trình: Năm 1991 Hứa Cảnh Thuần giành giải Nữ ca sĩ tiếng Đài xuất sắc nhất với ca khúc này, Lâm Ương Mẫn nhận giải Lời bài hát tiếng phương ngôn xuất sắc nhất; bao gồm đoạn ông nói về việc không đi nhận giải, cũng như thông tin về bản sử thi 〈Yên Chi Lệ〉 dài 9.000 dòng/110.000 chữ và việc sáng lập tạp chí Chiến tuyến Văn học Đài Loan.
+[^2]: [Tác phẩm «Đừng khinh thường Taiwan» - Lâm Dương Min mạnh mẽ đẩy mạnh văn học tiếng Đài Loan (Báo PTS, 26-04-2019)](https://news.pts.org.tw/article/430003) — Báo cáo tiếp theo của cùng chương trình: Năm 1991, Hứa Cảnh Thuần nhờ bài hát này giành giải Nữ ca sĩ tiếng Đài Loan xuất sắc nhất tại Giải Quả Cầu Vàng, Lâm Dương Min giành giải Nhà viết lời bài hát phương ngôn xuất sắc nhất, bao gồm đoạn nói của ông về việc không đi nhận giải, cũng như tác phẩm «Yến Chi Lệ» 9.000 hàng, 110.000 chữ, và sáng lập tạp chí «Đài Văn Chiến Tuyến».
 
-[^3]: [Lâm Ương Mẫn — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Nguồn về niên đại và thư mục: Nơi sinh và ngày sinh, học vấn và nghề nghiệp, danh sách đồng hợp bản 《Taiwan New Culture》, Câu lạc bộ Thơ Khoai Tây và Hiệp hội Thúc đẩy Văn học tiếng Đài, thông tin xuất bản 〈Yên Chi Lệ〉 và ghi chép về việc 《Bồ Đề Tương Tư Kinh》 lọt vào danh sách. Mục từ này có gắn thẻ bảo trì "nghi vấn quảng bá" và "thiếu nguồn", bài viết này chỉ lấy các sự thật về niên đại và thư mục.
+[^3]: [Lâm Dương Min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Nguồn niên biểu và thư mục: quê quán và ngày sinh, học lịch và chức vụ giảng dạy, danh sách hợp tác «Đài Loan Tân Văn Hóa», Thơ xã «Phiên Thư» và Hội Thúc đẩy Văn hóa Tiếng Đài Loan, thông tin xuất bản «Yến Chi Lệ» và ghi nhớ nhập chọn «Bồ Đề Tương Tư Kinh». Điều mục này có mẫu bảo trì «Nghi ngờ quảng cáo» và «Thiếu nguồn», bài viết này chỉ lấy niên biểu và sự thật thư mục trong đó.
