@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:24:43+08:00",
-    "zhCommitHead": "fa2eb18c11",
+    "lastUpdated": "2026-12-23T07:34:34+08:00",
+    "zhCommitHead": "5e98a2ec7b",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1460,
-        "fresh": 1228,
-        "stale": 30,
+        "fresh": 1229,
+        "stale": 29,
         "metadata_stale": 57,
         "missing": 145,
         "orphan": 0
@@ -106523,8 +106523,8 @@
           "sourceContentHash": "sha256:fa0240fa05a6fad2",
           "sourceBodyHash": "sha256:e0ca809b78af183b",
           "translatedAt": "2026-12-22T22:42:42.265571+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "5e98a2ec",
+          "translationLastModified": "2026-12-23T07:24:43+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 41624,
@@ -106695,18 +106695,18 @@
         "de": {
           "path": "de/Politics/indigenous-district-chief-system.md",
           "translatedFrom": "Politics/直轄市山地原住民區長.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:529adc4e4a8cd340",
-          "sourceBodyHash": "sha256:4dad7b27d2c04ae8",
-          "translatedAt": "2026-09-26T14:12:43.997121+00:00",
+          "sourceCommitSha": "850ec0d46c",
+          "sourceContentHash": "sha256:fa0240fa05a6fad2",
+          "sourceBodyHash": "sha256:e0ca809b78af183b",
+          "translatedAt": "2026-12-22T23:25:13.421669+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 34,
-          "bytes": 45881,
+          "footnoteDefs": 36,
+          "bytes": 48292,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (36→34)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -165469,8 +165469,8 @@
           "sourceContentHash": "sha256:f0deeb7ff8d12862",
           "sourceBodyHash": "sha256:5b123ee7951385ef",
           "translatedAt": "2026-12-22T21:46:52.819024+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "5e98a2ec",
+          "translationLastModified": "2026-12-23T07:24:43+08:00",
           "inferred": false,
           "footnoteDefs": 14,
           "bytes": 34554,
@@ -257888,11 +257888,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:23:26.471426+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "5e98a2ec",
+          "translationLastModified": "2026-12-23T07:24:43+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 42721,
+          "bytes": 42723,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
