@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # Taiwan's Scooter Culture
@@ -41,7 +41,7 @@ It is not because Taiwanese people have a special love for scooters. It is becau
 
 ## Not a Choice, But the Only Option
 
-Taipei has [the MRT](/en/lifestyle/history-of-taiwan-mrt-development/), with a network exceeding 131 kilometers by 2025. But what about outside Taipei? Taichung did not have its first MRT line until 2021. Tainan and Hsinchu still lack rail transit to this day. The two lines of the Kaohsiung MRT combined carry fewer than 200,000 passengers daily; for the "last mile" between stations, people still rely on scooters.
+Taipei has [the MRT](/en/lifestyle/history-of-taiwan-mrt-development/), with a network exceeding 131 kilometers by 2025. But what about outside Taipei? Taichung did not have its first MRT line until 2021. Tainan and Hsinchu do not yet have any MRT lines in service. The two lines of the Kaohsiung MRT combined carry fewer than 200,000 passengers daily; for the "last mile" between stations, people still rely on scooters.
 
 This is the true cause of Taiwan's scooter density: not cultural preference, but an infrastructure gap. In Taipei City, there are approximately 400 scooters per 1,000 people—the lowest figure in Taiwan. In Pingtung, Yunlin, and Chiayi, the ratio soars to over 800 per 1,000 people, because a bus there might take 40 minutes to arrive, whereas a scooter can reach the town center in five.
 

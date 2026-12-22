@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # Văn hóa xe máy ở Đài Loan
@@ -41,7 +41,7 @@ Không phải vì người Đài Loan đặc biệt thích xe máy. Bởi vì t�
 
 ## Không phải là lựa chọn, mà là duy nhất
 
-Đài Bắc có hệ thống tàu điện ngầm (MRT), và vào năm 2025, mạng lưới đường sẜn dài hơn 131 km. Nhưng ngoài thủ đô thì sao? Đài Trung mới chỉ có tuyến đầu tiên đến năm 2021. Đài Nước và Xinzhu cho tới nay vẫn chưa có giao thông công cộng theo tia lông. Hai tuyến đường sắt đô thị của Kinh Long chỉ có khối lượng vận chuyển trung bình dưới 200.000 lượt/ngày, phần khách cuối cùng vẫn phải dùng xe máy.
+Đài Bắc có hệ thống tàu điện ngầm (MRT), và vào năm 2025, mạng lưới đường sẜn dài hơn 131 km. Nhưng ngoài thủ đô thì sao? Đài Trung mới chỉ có tuyến đầu tiên đến năm 2021. Đài Nam và Tân Trúc hiện chưa có tuyến MRT nào hoạt động. Hai tuyến đường sắt đô thị của Kinh Long chỉ có khối lượng vận chuyển trung bình dưới 200.000 lượt/ngày, phần khách cuối cùng vẫn phải dùng xe máy.
 
 Đó là nguyên nhân thực sự khiến mật độ xe máy ở Đài Loan tăng cao: không phải do sở thích văn hóa, mà do thiếu hạ tầng. Mỗi nghìn dân số thị trấn Đài Bắc chỉ có khoảng 400 chiếc xe máy, con số thấp nhất toàn quốc. Đến các tỉnh như Phúc Long, Hồn Giang, Giai Nghĩa, tỷ lệ này vượt quá 800 chiếc/người, vì một tuyến xe buýt địa phương có thể phải chờ 40 phút, trong khi xe máy chỉ mất 5 phút là đến trung tâm.
 
