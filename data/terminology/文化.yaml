@@ -1,0 +1,36 @@
+id: 文化
+category: daily
+subcategory: 日常用語
+fork_type: F
+auto_convert: false # 同詞不同語感，盲目取代會改壞正確文字
+display:
+  taiwan: 文化（台灣本有詞）；講人的學識教養說沒讀書、沒水準
+  china: 文化（有文化、沒文化）
+etymology:
+  origin: 指人類創造的總成果，或某個領域的觀念與習慣，例如飲食文化、官場文化。這個意思台灣與中國都用。《兩岸常用詞典》另收「運用文字及知識的能力」一義，例句是「有文化的人」，沒有標地區。
+  taiwan_path: 台灣多半當中性名詞。說人缺乏學識或教養，常說沒讀書、沒水準、沒教養。「沒文化」台灣也有人說，PTT 就有「不讀書沒文化」這樣的留言。
+  china_path: 「有文化」「沒文化」是常見的評價，指一個人的教育程度與見識。「沒文化真可怕」在中國是網路流行語，也有歌曲拿來當歌名，唱的是輟學之後的懊悔。
+  fork_cause: 同一個詞，中國更常拿來說一個人的教育程度。
+usage:
+  example: 不同地方有不同的飲食文化。
+  note: 「文化」整個詞台灣本來就有，不需要換掉。
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  讀者 c99388060 在 2026-12-14 建議收錄（issue #2465）：台灣的「文化」是中性名詞，中國常用「沒有文化」說人粗魯或沒讀書。
+  查證結果：中國這樣用，有很多實例；台灣也找得到同樣用法，所以這條寫成「常用程度不同」，沒有寫成「台灣沒有」。
+  寫法比照〈素質〉，跟〈文明〉是同一組。
+pending_verification:
+  question: 用「沒文化」「有文化」評價人，台灣與中國的常用程度差多少？
+  needs: 兩地語料庫的頻率，或不同年代台灣報章用「沒文化」評價人的原文。
+  issue: 'https://github.com/frank890417/taiwan-md/issues/2465'
+  opened: '2026-12-22'
+sources:
+  - https://www.moedict.tw/uni/文化
+  - https://www.moedict.tw/c/文化.json（《兩岸常用詞典》文化）
+  - https://baike.baidu.com/item/没文化真可怕（百度百科：2019 年同名歌曲）
+  - https://www.ptt.cc/bbs/Gossiping/M.1772388753.A.CE6.html（PTT 台灣網友留言「不讀書沒文化」）
+  - https://github.com/frank890417/taiwan-md/issues/2465
+added: '2026-12-22'
+updated: '2026-12-22'

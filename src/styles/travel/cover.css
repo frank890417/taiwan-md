@@ -74,28 +74,25 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: clamp(0.15rem, 0.6cqi, 0.5rem);
+  gap: clamp(0.3rem, 1.1cqi, 0.8rem);
   padding: 0.5rem clamp(0.75rem, 2cqi, 2rem);
   background: var(--tv-paper);
   border: 1px solid var(--tv-line-strong);
   border-radius: 0;
   text-align: center;
 }
-.travel-page .tv-cover-kicker {
-  margin: 0;
-  font-family: var(--tv-font-head);
-  font-size: clamp(0.72rem, 1.15cqi, 0.9rem);
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--tv-ink-3);
-}
 .travel-page .tv-cover-title {
   margin: 0;
   font-family: var(--tv-font-title);
-  font-size: clamp(1.3rem, 3.4cqi, 2.6rem);
+  font-size: clamp(1.5rem, 6.2cqi, 4.65rem);
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.15;
   color: var(--tv-ink);
+}
+/* 英文書名 22 個字母：面板 600 px 寬，放到這個大小剛好一行 */
+.travel-page:lang(en) .tv-cover-title {
+  font-size: clamp(1.2rem, 3.95cqi, 2.95rem);
+  letter-spacing: -0.015em;
 }
 .travel-page .tv-cover-sub {
   margin: 0;
@@ -206,11 +203,9 @@
     border: 0;
     text-align: start;
   }
-  .travel-page .tv-cover-kicker {
-    font-size: 0.8rem;
-  }
-  .travel-page .tv-cover-title {
-    font-size: 1.75rem;
+  .travel-page .tv-cover-title,
+  .travel-page:lang(en) .tv-cover-title {
+    font-size: clamp(2rem, 9.4vw, 2.6rem);
   }
   .travel-page .tv-cover-sub {
     font-size: 0.95rem;

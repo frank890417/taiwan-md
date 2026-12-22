@@ -5,8 +5,25 @@ display:
   taiwan: 檢舉 / 告發
   china: 舉報
 etymology:
-  origin: 向某個機關或人告發事情。
-notes: 來源：caris-events/invade (CC0)
+  origin: 向主管機關報告違法或不當的事。《兩岸常用詞典》收「舉報」，釋義「向有關部門檢舉報告」，沒有標地區；《重編國語辭典修訂本》沒有這個詞目，收的是「檢舉」，例句「檢舉匪諜，人人有責」。
+  taiwan_path: 台灣的官方與日常說法是「檢舉」，例如檢舉賄選、檢舉逃漏稅。法律上另有「告發」。近年「舉報」也出現在台灣的新聞畫面、字幕與街頭對話裡，常有人跳出來糾正。
+  china_path: 中國法規與平台介面的標準用詞，例如廣西的條例寫「舉報、投訴不文明行為」，網易頁面上的檢舉按鈕寫「舉報」。
+  fork_cause: 同一個動作兩種說法，台灣的制度用詞是「檢舉」。
+usage:
+  example: 我向環保局檢舉了那家工廠。
+  taiwan_formal: false
+  taiwan_casual: true
+status: shifting
+notes: |
+  來源：caris-events/invade (CC0)
+  2026-12-22 依支語海巡第三期（issue #2579）補例證。Threads 有人寫「在台灣，我們說『檢舉』」，留言提到事實查核網站、電影字幕也用「舉報」，也有人說香港同樣說舉報；PTT 政黑板 2026-12-15 有人討論街景影片裡的路人說「我之前才舉報了像你這樣的人」。
+  跟〈體現〉〈具體〉兩條的關係：那兩條記的是一份把「體現、具體、關注、舉報」整組列為中國用語的清單，翻案的只有「體現」「具體」。「舉報」不在翻案之列，台灣與中國在這個詞上確實有分歧。
 sources:
   - https://github.com/caris-events/invade
+  - https://www.moedict.tw/c/舉報.json（《兩岸常用詞典》舉報）
+  - https://www.moedict.tw/uni/檢舉
+  - https://www.threads.com/@khuatbunhun/post/DhLUscFgPLp
+  - https://www.cake.idv.tw/ptt/HatePolitics/M.1797310622.A.C43.html（PTT 政黑板 2026-12-15，轉錄）
+  - https://www.fadada.com/article/detail-10890（《廣西壯族自治區文明行為促進條例》）
 added: 2026-03-30
+updated: '2026-12-22'

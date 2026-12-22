@@ -1,10 +1,10 @@
 /* climate.css — tw-climate-cities 熱圖表（序列五階，識別 v3.0） */
 .travel-page .tv-ccs {
-  --s1: #86c3b5;
-  --s2: #4fa392;
-  --s3: #1f8571;
-  --s4: #006652;
-  --s5: #00463a;
+  --s1: var(--tv-seq-1);
+  --s2: var(--tv-seq-2);
+  --s3: var(--tv-seq-3);
+  --s4: var(--tv-seq-4);
+  --s5: var(--tv-seq-5);
   --t1: var(--id-ink-1);
   --t2: var(--id-ink-1);
   --t3: #fff;
@@ -15,16 +15,11 @@
   margin: var(--space-4) 0;
 }
 :root[data-theme='dark'] .travel-page .tv-ccs {
-  --s1: #1f5c52;
-  --s2: #2a7f71;
-  --s3: #3ea592;
-  --s4: #6cc8b6;
-  --s5: #a6e6d9;
   --t1: #fff;
   --t2: #fff;
-  --t3: #0f1b1f;
-  --t4: #0f1b1f;
-  --t5: #0f1b1f;
+  --t3: var(--id-paper);
+  --t4: var(--id-paper);
+  --t5: var(--id-paper);
 }
 .travel-page .tv-ccs .tv-cc {
   width: 100%;

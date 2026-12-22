@@ -1,0 +1,34 @@
+id: 擺件
+category: daily
+subcategory: 居家
+fork_type: E
+auto_convert: false # 台灣賣場也用，不能取代
+display:
+  taiwan: 擺飾 / 裝飾品
+  china: 擺件（桌面擺件）
+etymology:
+  origin: 擺著當裝飾的物品。《兩岸常用詞典》收「擺件」，例句是「水晶擺件」，沒有標地區。教育部《國語辭典簡編本》收的是「擺飾」，釋義「陳設、布置用的裝飾品」。
+  taiwan_path: 台灣慣說「擺飾」「裝飾品」。網路賣場現在兩個詞都看得到，有台灣品牌的商品分類就寫「擺飾偶｜擺件｜磁鐵」。
+  china_path: 中國電商的固定品類名，例如京東的「桌面擺件」。
+  fork_cause: 同一類東西兩種叫法，台灣的賣場也開始用「擺件」。
+usage:
+  example: 買些鮮花或小擺飾，給小屋添點生機。
+  taiwan_formal: false
+  taiwan_casual: true
+status: shifting
+notes: |
+  2026-12 由支語海巡第二期（issue #2375）回報，起因是一則列出「擺件→擺設、擺飾、裝飾品」的 Threads 筆記。
+  誠信標註：還沒有查到「擺件」的來源與最早用例，不能說它是中國新造的詞。台灣品牌自己也在用，這條記的是兩個說法並存。
+pending_verification:
+  question: 「擺件」在台灣是近年從中國電商傳進來，還是水晶、玉石買賣本來就這樣說？
+  needs: 2010 年以前台灣報章或拍賣網站用「擺件」的原文，附日期。
+  issue: 'https://github.com/frank890417/taiwan-md/issues/2375'
+  opened: '2026-12-22'
+sources:
+  - https://dict.concised.moe.edu.tw/dictView.jsp?ID=409&q=1（《國語辭典簡編本》擺飾）
+  - https://www.moedict.tw/c/擺件.json（《兩岸常用詞典》擺件）
+  - https://www.littlematter.tw/categories/擺件｜蔬果系列（台灣品牌的商品分類）
+  - https://dir.jd.com/guide/jd-geo-guide-jing-dong-zi-ying-bai-jian-v1（京東選購指南）
+  - https://www.threads.com/@hi.miwo/post/Dg3tBk8jQ7d（台灣網友用語筆記）
+added: '2026-12-22'
+updated: '2026-12-22'

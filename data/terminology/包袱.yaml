@@ -1,0 +1,31 @@
+id: 包袱
+category: daily
+subcategory: 日常用語
+fork_type: F
+auto_convert: false # 台灣本有詞，不能取代
+display:
+  taiwan: 包袱（台灣本有詞）
+  china: 包袱（台灣也用）
+etymology:
+  origin: 用布包起來、方便攜帶的行李，《紅樓夢》《老殘遊記》都有用例。後來借指累贅或負擔，也指相聲裡的笑料。教育部《國語辭典簡編本》三個義項都收，例句是「收拾包袱起程吧」「傳統包袱、人情包袱」。
+  taiwan_path: 出門帶的東西，台灣平常說「行李」。「包袱」多半用在負擔這個意思，例如歷史包袱、人情包袱；「收拾包袱」也聽得懂。
+  china_path: 三個義項同樣都有。《兩岸常用詞典》只註明包東西的那塊布，中國也叫「包袱皮兒」。
+  fork_cause: 沒有分歧。差別只在日常講行李時，台灣比較少用這個詞。
+usage:
+  example: 二仁溪揮別歷史包袱。
+  note: 誤判翻案條目：「包袱」是台灣本有的詞，不需要換掉。
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  ⚠️ 誤判翻案案例：2026-12 有貼文說「『包袱』是支語，在台灣我們說『行李』」，截圖在臉書轉了兩千多個讚（支語海巡第三期，issue #2579）。
+  查證不成立。教育部辭典三個義項都收，環境部 2026-12-13 的新聞稿標題就是「告別歷史包袱」。
+  貼文說對的部分是日常偏好：要出門旅行，台灣人確實會說「行李」。日常少用，跟「不是台灣的詞」是兩件事。
+sources:
+  - https://dict.concised.moe.edu.tw/dictView.jsp?ID=622&la=0&powerMode=0（《國語辭典簡編本》包袱）
+  - https://www.moedict.tw/uni/包袱
+  - https://www.moedict.tw/c/包袱.json（《兩岸常用詞典》包袱）
+  - https://enews.moenv.gov.tw/moenv-news/zh-tw/News/14693（環境部新聞稿，2026-12-13）
+  - https://github.com/frank890417/taiwan-md/issues/2579
+added: '2026-12-22'
+updated: '2026-12-22'

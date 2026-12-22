@@ -21,7 +21,6 @@ interface CoverItem {
   label: string;
 }
 export interface Props {
-  kicker: string;
   title: string;
   sub: string;
   /** 牆下文字目錄（也用來給格位連結的 aria-label 找段名） */
@@ -35,7 +34,7 @@ export interface Props {
   dir?: 'ltr' | 'rtl';
   lang?: string;
 }
-const { kicker, title, sub, items, tocLabel, tocAria, cellLabel, dir, lang } =
+const { title, sub, items, tocLabel, tocAria, cellLabel, dir, lang } =
   Astro.props as Props;
 
 const RENDER = '/brand/tile/render/';
@@ -180,7 +179,6 @@ const mobLinks = linkCells(grid?.mobile?.cells);
         )
       }
       <div class="tv-cover-panel" dir={dir} lang={lang}>
-        <p class="tv-cover-kicker">{kicker}</p>
         <h1 class="tv-cover-title">{title}</h1>
         <p class="tv-cover-sub">{sub}</p>
       </div>

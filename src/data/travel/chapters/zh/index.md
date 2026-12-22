@@ -7,11 +7,13 @@
 
 台灣像什麼？問台灣人，很多人會說「番薯」。
 
-## 台灣的樣子 {#taiwan tile=travel-sweet-potato fallback=cat-geography}
+## 台灣的樣子 {#taiwan photo=yushan-main-peak-2017 tile=travel-sweet-potato fallback=cat-geography}
 
 <div class="tv-grid">
 
-<div class="tv-span-7 tv-opening">
+<div class="tv-span-7">
+
+<div class="tv-opening">
 
 中央山脈縱貫南北，把這座島切成兩半。
 
@@ -20,6 +22,14 @@
 平均每 1,659 人就有一家便利商店。
 
 早餐店更多：2023 年 7 月，全台有 18,919 家。
+
+</div>
+
+<details class="tv-more"><summary>這幾句出自哪幾篇</summary>
+
+番薯：〈[台灣地圖怎麼讀](/geography/台灣地圖怎麼讀)〉。中央山脈：〈[台灣交通系統](/lifestyle/台灣交通系統)〉。玉山：〈[台灣山岳與登山文化](/nature/台灣山岳與登山文化)〉。便利商店：〈[台灣便利商店文化](/lifestyle/台灣便利商店文化)〉。早餐店：〈[早餐店阿姨與社區情報網](/society/早餐店阿姨與社區情報網)〉。原始出處見各篇腳註。
+
+</details>
 
 </div>
 
@@ -34,21 +44,14 @@ Geography/台灣地圖怎麼讀
 
 </div>
 
-<details class="tv-more"><summary>這幾句出自哪幾篇</summary>
-
-番薯：〈[台灣地圖怎麼讀](/geography/台灣地圖怎麼讀)〉。中央山脈：〈[台灣交通系統](/lifestyle/台灣交通系統)〉。玉山：〈[台灣山岳與登山文化](/nature/台灣山岳與登山文化)〉。便利商店：〈[台灣便利商店文化](/lifestyle/台灣便利商店文化)〉。早餐店：〈[早餐店阿姨與社區情報網](/society/早餐店阿姨與社區情報網)〉。原始出處見各篇腳註。
-
-</details>
-
 ```tw-articles
 list
 Nature/台灣山岳與登山文化
-Culture/布農族小米歲時祭儀
 Culture/台灣廟會與陣頭文化
 Culture/語言多樣性與母語文化
 ```
 
-## 你會遇到的 {#scenes tile=travel-breakfast}
+## 你會遇到的 {#scenes photo=familymart-rainy-night-taipei-2013 tile=travel-breakfast}
 
 ```tw-scenes
 breakfast
@@ -64,17 +67,9 @@ lantern
 ```tw-articles
 rail
 Food/夜市文化
-Food/臭豆腐
 Food/牛肉麵
-Food/台灣手搖飲文化
-```
-
-```tw-articles
-list
-Lifestyle/台灣市場文化與傳統市場
-Society/早餐店阿姨與社區情報網
-Society/檳榔
 Music/台灣KTV文化
+Food/台灣手搖飲文化
 ```
 
 ## 他們這樣說 {#voices}
@@ -100,7 +95,7 @@ li-you-zong
 垃圾 | basics.local.taipei-trash
 ```
 
-## 入境 {#entry}
+## 入境 {#entry photo=taoyuan-customs}
 
 ### 你的護照，免簽嗎？
 
@@ -204,7 +199,7 @@ limit | entry.medicine.herbal
 
 </div>
 
-## 交通 {#getting-around tile=travel-transit fallback=cat-lifestyle}
+## 交通 {#getting-around photo=mrt-nangang-exhibition-platform-2011 tile=travel-transit fallback=cat-lifestyle}
 
 ### 從桃園機場怎麼進台北
 
@@ -294,12 +289,10 @@ Lifestyle/台灣交通系統 | 台灣人每天怎麼移動：鐵路、公路、�
 ```tw-articles
 list
 Lifestyle/台灣高鐵
-Lifestyle/台灣的公車系統
-Lifestyle/台灣YouBike文化與城市微交通革命
 Food/台灣鐵路便當
 ```
 
-## 錢與連線 {#money-and-phone tile=cat-economy}
+## 錢與連線 {#money-and-phone photo=raohe-night-market tile=cat-economy}
 
 ### 買東西怎麼退稅？
 
@@ -370,10 +363,9 @@ money-and-phone.wifi.itaiwan
 list
 Economy/夜市經濟學
 Technology/台灣行動支付
-Food/台灣小吃
 ```
 
-## 什麼時候來 {#when-to-go tile=travel-umbrella fallback=cat-nature}
+## 什麼時候來 {#when-to-go photo=typhoon-megi-fallen-tree-2016 tile=travel-umbrella fallback=cat-nature}
 
 先看月份。臺北的氣溫與雨量、全台的颱風次數，分開標示。
 
@@ -418,6 +410,7 @@ when-to-go.lunar-new-year.thsr
 
 ```tw-articles
 list
+Nature/颱風
 Culture/大甲媽祖遶境
 Culture/東港迎王船
 ```
@@ -425,13 +418,6 @@ Culture/東港迎王船
 </div>
 
 </div>
-
-```tw-articles
-list
-Nature/颱風
-Culture/端午節
-Culture/中秋
-```
 
 ## 出事了 {#help strip}
 
@@ -456,6 +442,13 @@ globe | basics.hotline.tourism | 0800-011-765 | 旅遊諮詢熱線
 basics.police.interpreter
 ```
 
+```tw-articles
+list
+Lifestyle/台灣醫療與全民健保
+Society/台灣的詐騙與打詐
+Technology/地震預警系統
+```
+
 </div>
 
 <div class="tv-span-5">
@@ -478,11 +471,3 @@ basics.police.interpreter
 </div>
 
 </div>
-
-```tw-articles
-list
-Lifestyle/台灣醫療與全民健保
-Society/台灣的詐騙與打詐
-Society/地震
-Technology/地震預警系統
-```

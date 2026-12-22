@@ -25,7 +25,7 @@ const S = {
     notes: '注意事項',
     asterisk: '有 * 的國家另有條件，註記在下方。',
     answerAria: '查詢結果',
-    unit: '天',
+    unit: '天免簽',
     seeN: (n: number) => `看 ${n} 國`,
     notesN: (n: number) => `註記（${n}）`,
   },
@@ -41,7 +41,7 @@ const S = {
     notes: 'Notes',
     asterisk: 'Countries marked * have extra conditions, listed below.',
     answerAria: 'Result',
-    unit: 'days',
+    unit: 'days visa-free',
     seeN: (n: number) => (n === 1 ? `See 1 country` : `See ${n} countries`),
     notesN: (n: number) => `Notes (${n})`,
   },
@@ -110,11 +110,15 @@ const widget: TravelWidget = {
     const all: Array<{ code: string; name: string }> = [];
     const baseCond = ctx.pick(v.groups[0].conditions);
 
-    // 天數相同的組合併成一張卡（卡內一列一組）
+    // 天數與條件都相同的組合併成一張卡（卡內一列一組）；條件不同的（試辦）自成一條橫列，
+    // 不然條件長文會把那一欄撐高，旁邊兩張卡空一大塊
+    const ownCond = (g: (typeof v.groups)[number]) =>
+      ctx.pick(g.conditions) !== baseCond;
     const cards: Array<typeof v.groups> = [];
     for (const g of v.groups) {
       const last = cards[cards.length - 1];
-      if (last && last[0].days === g.days) last.push(g);
+      if (last && last[0].days === g.days && !ownCond(g) && !ownCond(last[0]))
+        last.push(g);
       else cards.push([g]);
     }
     const groups = cards
@@ -153,7 +157,7 @@ const widget: TravelWidget = {
           .join('');
         const tone = TONES[gi % TONES.length];
         return (
-          `<section class="tv-vgroup ${tone}" data-tone="${tone}" data-days="${gs[0].days}">` +
+          `<section class="tv-vgroup ${tone}${ownCond(gs[0]) ? ' is-wide' : ''}" data-tone="${tone}" data-days="${gs[0].days}">` +
           `<div class="tv-vg-days" aria-hidden="true"><span class="tv-vg-n">${esc(String(gs[0].days))}</span><span class="tv-vg-u">${esc(s.unit)}</span></div>` +
           `<div class="tv-vg-main">${rowsHtml}</div></section>`
         );

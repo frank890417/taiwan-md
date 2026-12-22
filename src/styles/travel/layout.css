@@ -167,6 +167,11 @@
   color: var(--tv-ink);
 }
 
+/* 開場四句是書的正文，不是條列：句距放開 */
+.travel-page .tv-prose .tv-opening p {
+  margin: 0 0 0.9em;
+}
+
 /* 段內沒有大括號的 ## 是小標，不加段號與上框 */
 .travel-page .tv-sec-body h2::before {
   content: none;

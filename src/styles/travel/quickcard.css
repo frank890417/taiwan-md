@@ -102,9 +102,19 @@
   body {
     display: block !important;
   }
+  /* 外層的整頁最小高度與格線都拿掉，卡片用滿紙寬、只印一張 */
+  main:has(.travel-page) {
+    min-height: 0 !important;
+    padding: 0 !important;
+  }
+  .travel-page .tv-grid:has(.tv-quick) {
+    display: block !important;
+  }
+  .travel-page .tv-shell,
+  .travel-page .tv-sec,
   .travel-page .bp-section,
   .travel-page .bp-wrap,
-  .travel-page .bp-prose {
+  .travel-page .tv-prose {
     padding: 0 !important;
     margin: 0 !important;
     border: 0 !important;
@@ -122,8 +132,8 @@
     color: #000;
   }
   .travel-page .tv-quick-row {
-    grid-template-columns: 34mm 1fr;
-    padding: 3.2mm 0;
+    grid-template-columns: 44mm 1fr;
+    padding: 2.6mm 0;
     border-top: 0.3mm solid #000;
   }
   .travel-page .tv-quick-row dt,

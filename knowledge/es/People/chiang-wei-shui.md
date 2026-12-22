@@ -54,7 +54,7 @@ El Hospital Da'an (actualmente ubicado donde antes estaba la sede de alimentos Y
 El 30 de noviembre de 1921, Chiang Wei-shui publicó en la revista de la Asociación Cultural de Taiwán los «Apuntes Clínicos», un texto que conmocionó a toda la isla. Siguiendo el formato de un informe médico, personificó a Taiwán:
 
 - **Paciente:** La isla de Taiwán
-- **Origen:** Provincia de Taiwán, Prefectura de Hokkien, República de China
+- **Origen:** Circuito de Taiwán, provincia de Fujian, República de China
 - **Residencia actual:** Gobierno General de Taiwán, Imperio del Japón
 - **Nombre de la enfermedad:** Retrasado mental de la cultura mundial
 - **Causa:** Desnutrición intelectual

@@ -110,19 +110,15 @@
   align-items: center;
   min-height: 2.5rem;
 }
-/* 長號碼（0800-011-765）：依卡片寬度縮字級，右上留出圖示的位置，不壓到圖示 */
-.travel-page .tv-dial-long .tv-dial-num {
-  font-size: 1.1rem;
-  font-size: min(2rem, calc((100cqi - 3.8rem) / 7.1));
+/* 六個號碼同一個字級（2026-12-22）：上排四張短號碼，下排兩張放得下 0800-011-765。手機兩欄，長號碼佔整列 */
+.travel-page .tv-dial-num {
+  font-size: 1.75rem;
 }
-/* 窄卡（手機兩欄）：長號碼那張不放裝飾圖示，號碼用滿卡寬 */
-@container (max-width: 16rem) {
-  .travel-page .tv-dial-long .tv-dial-ic {
-    display: none;
-  }
-  .travel-page .tv-dial-long .tv-dial-num {
-    font-size: min(2rem, calc((100cqi - 1.9rem) / 7.1));
-  }
+.travel-page .tv-dials .tv-dial:nth-child(n + 5) {
+  grid-column: 1 / -1;
+}
+.travel-page .tv-dial-long .tv-dial-ic {
+  display: none;
 }
 .travel-page .tv-dial-label {
   font-family: var(--tv-font-head);
@@ -238,7 +234,13 @@
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
   .travel-page .tv-dials {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .travel-page .tv-dials .tv-dial {
+    grid-column: span 3;
+  }
+  .travel-page .tv-dials .tv-dial:nth-child(n + 5) {
+    grid-column: span 6;
   }
   .travel-page .tv-tips {
     grid-template-columns: repeat(2, minmax(0, 1fr));
