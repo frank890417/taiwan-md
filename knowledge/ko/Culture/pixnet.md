@@ -1,9 +1,9 @@
 ---
-title: '痞客邦: 하나의 플랫폼이 어떻게 대만인의 일상을 공공 기억으로 저장하는가'
-description: '제대교 캠퍼스 앨범에서 대만 생활 콘텐츠 플랫폼으로, PIXNET은 창작자의 자유, 상업화, 커뮤니티 거버넌스 및 디지털 기억 보존 사이에서 어떻게 지속적으로 협상해 왔는가?'
+title: '픽스넷: 한 플랫폼이 대만인의 일상을 어떻게 공공의 기억으로 보존했는가'
+description: '2003년 PIXNET이 국립교통대학 캠퍼스의 사진 공유 수요에서 시작하여, 2004년 블로그 기능을 추가하고, 2006년 독립했다. 2013년 《타이베이 타임스》는 대만에서 방문자 수 5위 웹사이트라고 보도했으며, 당시 플랫폼에는 약 1억 9천만 편의 글과 2억 3천만 장의 사진이 누적되어 있었다. 2012년 광고 수익 공유 프로그램을 출시하고, 2018년 관심사 커뮤니티로 전환했다. 2024년 새로운 형태의 글쓰기 서비스를 종료했으며, 2025년 말 시스템 재구축과 클라우드 이전으로 기능 장애가 발생해 글, 사진, 링크를 어떻게 보존할지가 플랫폼이 직면한 가장 어려운 문제가 되었다.'
 date: 2026-08-13
 category: 'Culture'
-tags: ['痞客邦', 'PIXNET', '블로그', '인터넷 문화', '디지털 기억']
+tags: ['픽스넷', 'PIXNET', '블로그', '인터넷 문화', '디지털 기억']
 subcategory: '網路文化'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -12,10 +12,10 @@ lastHumanReview: false
 curation: 'incubating'
 readingTime: 9
 translatedFrom: 'Culture/痞客邦.md'
-sourceCommitSha: '65e6d03a4'
+sourceCommitSha: 'd828e6e640'
 sourceContentHash: 'sha256:5d755db85cc865b7'
 sourceBodyHash: 'sha256:260176da7ff3515f'
-translatedAt: '2026-09-13T03:42:01+08:00'
+translatedAt: '2026-12-22T01:51:00.063008+00:00'
 ---
 
 # 痞客邦: 하나의 플랫폼이 어떻게 대만인의 일상을 공공 기억으로 저장하는가

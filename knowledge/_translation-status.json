@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-22T11:23:38+08:00",
-    "zhCommitHead": "a9349fd86e",
+    "lastUpdated": "2026-12-22T11:23:46+08:00",
+    "zhCommitHead": "50218eeb0c",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1295,
-        "stale": 5,
+        "fresh": 1296,
+        "stale": 4,
         "metadata_stale": 13,
         "missing": 146,
         "orphan": 0
@@ -40630,18 +40630,18 @@
         "ko": {
           "path": "ko/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "8be271e4eb",
-          "sourceContentHash": "sha256:53204fc8cdcc05a0",
-          "sourceBodyHash": "sha256:308aaeecf6d9f871",
-          "translatedAt": "2026-12-06T09:58:32.641265+00:00",
+          "sourceCommitSha": "0167b3f7ea",
+          "sourceContentHash": "sha256:488a87fd00753634",
+          "sourceBodyHash": "sha256:62653b3db6855e1b",
+          "translatedAt": "2026-12-22T03:14:34.536677+00:00",
           "translationLastCommit": "13f3a31e",
           "translationLastModified": "2026-12-06T19:41:05+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 57806,
+          "footnoteDefs": 33,
+          "bytes": 57381,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Technology/taiwan-semiconductor-industry.md",

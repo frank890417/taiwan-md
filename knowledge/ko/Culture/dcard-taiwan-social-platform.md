@@ -1,25 +1,26 @@
 ---
-title: 'Dcard'
-description: '대만 남부 출신의 한 대학생이 기숙사에서 친구를 사귀려고 만든 웹사이트가, 대만 청년층 최대의 소셜 플랫폼이 되었다. 그리고 성장을 거듭하는 한편, "Dcard는 사라지는 걸까?"라는 질문과 끊임없이 씨름하고 있다.'
+title: 'Dcard: 타이완 대학 기숙사의 뽑기 포럼에서 천만 회원의 익명 커뮤니티로'
+description: '2011년, 타이완 대학 정보관리학과 2학년 학생 임유친이 기숙사에서 Dcard를 만들었으며, 학교 이메일 인증과 심야 뽑기 메커니즘으로 대학생들을 끌어모았다. 2015년 회사 설립, 2020년 《포브스》 아시아 30 Under 30 선정, 2021년 비대학생 회원가입 개방, 2024년 회원 1,000만 돌파 및 월 순방문자 2,200만 명 초과로 대만에서 트래픽이 가장 큰 토종 커뮤니티가 되었다. 2025년 일본 및 말레이시아 서비스 종료, 같은 해 임유친이 말한 AI 에이전트 기업으로 전환을 시작했으며 동시에 트래픽 감소에 대한 의구심에 직면했다.'
 date: 2026-04-05
-tags: [소셜미디어, 대만스타트업, 젊은세대, 포럼, 익명, 대학, 테크]
-subcategory: '網路與數位文化'
 category: 'Culture'
+tags:
+  ['소셜 미디어', '대만 스타트업', '젊은 세대', '포럼', '익명', '대학', '기술']
+subcategory: '網路與數位文化'
 author: 'Taiwan.md'
-readingTime: 8
 featured: false
+lastVerified: 2026-04-05
+lastHumanReview: false
+readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/Dcard.md'
-lastVerified: 2026-04-05
-sourceCommitSha: '22286539'
-sourceContentHash: 'sha256:a0a6e4b6f985e523'
-sourceBodyHash: 'sha256:0cbd55ce25cb1102'
-translatedAt: '2026-06-16T17:10:38Z'
-lastHumanReview: false
+sourceCommitSha: '0acd81e5c3'
+sourceContentHash: 'sha256:8c7a9b7128506de9'
+sourceBodyHash: 'sha256:b153d8c65673ebfa'
+translatedAt: '2026-12-22T02:14:37.388898+00:00'
 ---
 
-# Dcard
+# Dcard: 타이완대학 기숙사의 카드 뽑기 포럼에서 천만 회원의 익명 커뮤니티로
 
 ## 30초 요약
 
