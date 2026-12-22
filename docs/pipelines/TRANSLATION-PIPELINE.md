@@ -1060,6 +1060,26 @@ for f in Path('knowledge/ko').rglob('*.md'):
 
 （**未實作的工具**：`detect-translation-drift.sh` — 待造）
 
+### 重翻後複查統計口徑
+
+[〈台灣機車文化〉俄文修訂 #2528](https://github.com/frank890417/taiwan-md/pull/2528) 把約 2 萬家的統計對象寫成機車經銷與維修店，包含經銷商和獨立店家。[後續批次重翻](https://github.com/frank890417/taiwan-md/commit/1dd595ea2d1a86e8357e42024d0941d057c9f4ad) 保留約 2 萬家和來源連結，正文卻只寫機車維修店，並把報告的發布年份寫成資料年份。該重翻提交未修改中文母稿。[立法院預算中心報告](https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=45358&pid=215643)
+
+在包含該段歷史的 checkout 根目錄執行：
+
+```bash
+git diff '1dd595ea2^' 1dd595ea2 -- 'knowledge/Lifestyle/台灣機車文化.md'
+git diff '1dd595ea2^' 1dd595ea2 -- knowledge/ru/Lifestyle/taiwan-scooter-culture.md
+git cat-file -e 'b1a5fea0:knowledge/Lifestyle/台灣機車文化.md'
+python3 scripts/tools/lang-sync/retranslation-drift-check.py \
+  --base '1dd595ea2^' --new-rev 1dd595ea2 \
+  knowledge/ru/Lifestyle/taiwan-scooter-culture.md
+```
+
+第一個 diff 沒有輸出，第二個 diff 顯示俄文對象和日期的變化。`git cat-file` 用來確認舊譯的 `sourceCommitSha` 所指的中文母稿是否可讀。
+
+- 在缺少該版母稿的淺層 checkout，[漂移檢查](../../scripts/tools/lang-sync/retranslation-drift-check.py) 顯示 `zh 舊版 b1a5fea0 讀不到`，跳過該篇並以狀態碼 0 結束。
+- 補齊該版母稿後，檢查以狀態碼 1 結束，警示落在其他章節。工具比較的是舊譯所指母稿與重翻當時母稿的相同章節，機車行統計段落在這兩版母稿之間已變動，因此未列入其中。當次重翻提交對中文沒有改動，兩個譯稿的 diff 仍可用來核對統計對象與日期。 [討論 #2160](https://github.com/frank890417/taiwan-md/issues/2160)
+
 ---
 
 ## 工具索引
