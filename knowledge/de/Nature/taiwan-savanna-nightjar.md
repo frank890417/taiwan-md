@@ -3,7 +3,14 @@ title: 'Taiwans Savannennachtschwalbe: Das Flussbett ist weg, jetzt brütet sie 
 description: 'Zwei Uhr nachts, draußen ruft es ohne Pause. Anwohner beschweren sich bei der Stadt, dabei sitzt der Vogel auf ihrem Dach. Taiwans endemische Unterart der Savannennachtschwalbe war vor 2000 noch selten. Als die Flussbetten verschwanden, zog sie auf Flachdächer und legt dort ohne Nest zwei Eier auf den Beton. Ein Männchen kann über 13.000 Mal pro Nacht rufen. Anpassen muss sich der Mensch.'
 date: 2026-12-17
 category: 'Nature'
-tags: ['Taiwan-Nachtschwalbe', 'Savannennachtschwalbe', 'Stadtökologie', 'Vögel', 'Dachbrüter']
+tags:
+  [
+    'Taiwan-Nachtschwalbe',
+    'Savannennachtschwalbe',
+    'Stadtökologie',
+    'Vögel',
+    'Dachbrüter',
+  ]
 subcategory: '野生動物'
 author: 'Taiwan.md Contributors'
 featured: false
@@ -19,7 +26,8 @@ rationale:
   whos_pushing_back: 'Anwohner, die der Ruf um den Schlaf bringt und die sich eine Entfernung der Vögel durch die Behörden wünschen, sowie Menschen, die in der Nachtschwalbe eine Lärmquelle sehen und keinen Teil der Stadtökologie.'
 translatedFrom: 'Nature/臺灣夜鷹.md'
 sourceCommitSha: '4a6d734285'
-sourceContentHash: 'sha256:f2b1e4317183080b'
+sourceContentHash: 'sha256:f68fa60366d555fe'
+sourceBodyHash: 'sha256:92a939597c74bc1d'
 translatedAt: '2026-12-22T21:37:19+08:00'
 ---
 
@@ -38,11 +46,11 @@ Groß ist der Vogel nicht: etwa 25 Zentimeter lang und rund 80 Gramm schwer, am 
 
 Es sind die Männchen, die rufen: ein heller, leicht schriller einzelner Laut, etwa „zhui-i“, vielfach wiederholt und die ganze Nacht hindurch. Zwischen zwei Rufen liegen 0,8 bis 3 Sekunden, ein einzelner Vogel kann 45 Minuten am Stück rufen, und am intensivsten ist es in der Stunde nach Sonnenuntergang und vor Sonnenaufgang.[^6][^7] Im Volksmund wurde daraus „zhui, zhui, zhui“, was auf Chinesisch wie „hinterher, hinterher, hinterher!“ klingt. Auf Taiwanisch hat der Vogel einen eigenen Namen (石磯仔), ein anderer volkstümlicher Name bedeutet wörtlich „Bergmückenmutter“.[^7]
 
-Wie laut er ruft, darüber gehen die Angaben auseinander. Die Stadtverwaltung von Taichung nennt für den Balzruf bis zu 90 Dezibel. Eine wissenschaftliche Untersuchung maß am Rufplatz: bis zu 13.550 Rufe eines Männchens pro Nacht, im Mittel 97,7 Dezibel, bei Frequenzen über 2 kHz. Die Information darüber, welches Individuum ruft, kommt selbst im Stadtlärm noch sehr zuverlässig an.[^3][^8] Diese Werte wurden aus der Nähe gemessen und entsprechen nicht der Lautstärke am heimischen Fenster. Sie erklären aber, warum der Vogel trotz Verkehr zu hören ist: Seine Stimme ist wie dafür gemacht, Lärm zu durchdringen.
+Wie laut er ruft, darüber gehen die Angaben auseinander. Die Stadtverwaltung von Taichung nennt für den Balzruf bis zu 90 Dezibel. Eine Studie von 2020 zählte bis zu 13.550 Rufe eines Männchens pro Nacht und verweist auf eine ältere Untersuchung, die am Rufplatz im Mittel bis zu 97,7 Dezibel maß, bei Frequenzen über 2 kHz. Die Information darüber, welches Individuum ruft, kommt selbst im Stadtlärm noch sehr zuverlässig an.[^3][^8] Diese Dezibelwerte wurden aus der Nähe gemessen und entsprechen nicht der Lautstärke am heimischen Fenster. Sie erklären aber, warum der Vogel trotz Verkehr zu hören ist: Seine Stimme ist wie dafür gemacht, Lärm zu durchdringen.
 
 ```tw-stat
 13.550 Mal | Höchstzahl der Rufe eines Männchens pro Nacht | Wissenschaftliche Tonaufnahmen
-97,7 dB | Mittlere Lautstärke am Rufplatz | Nicht die Lautstärke am Wohnungsfenster
+97,7 dB | Höchster Mittelwert am Rufplatz | Ältere Messung, nicht die Lautstärke am Wohnungsfenster
 25 cm | Körperlänge, rund 80 Gramm | Graubraunes, gemustertes Gefieder
 Quelle: Scientific Reports 2020, Sammlung des Nationalen Taiwan-Museums
 ```
@@ -134,7 +142,7 @@ Wenn es das nächste Mal mitten in der Nacht „zhui, zhui, zhui“ ruft, suchen
 
 [^7]: [Savannennachtschwalbe](https://wwwfs.vghks.gov.tw/001/VghksUploadFiles/273/relfile/13805/78967/3%E6%9C%88%E9%86%AB%E8%A8%8A_p21.pdf) — Magazin des Kaohsiung Veterans General Hospital, 2021, ökologischer Überblick nach der „Avifauna Taiwans“.
 
-[^8]: [Acoustic preadaptation to transmit vocal individuality of savanna nightjars in noisy urban environments](https://www.nature.com/articles/s41598-020-75371-4) — Fachartikel in Scientific Reports, 2020, mit Messungen zu Rufzahl und Lautstärke.
+[^8]: [Acoustic preadaptation to transmit vocal individuality of savanna nightjars in noisy urban environments](https://www.nature.com/articles/s41598-020-75371-4) — Fachartikel in Scientific Reports, 2020; die 13.550 Rufe sind eine eigene Beobachtung, die 97,7 Dezibel stammen aus einer dort zitierten älteren Studie.
 
 [^9]: [Vogelfreunde in der Stadt: die Taiwan-Nachtschwalbe](https://www.e-info.org.tw/node/231261) — Bericht des Taiwan Environmental Information Center, 2021, zu Mageninhalten und Agrarschädlingen.
 

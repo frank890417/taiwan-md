@@ -59,6 +59,15 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 2026-12-22 台灣教育制度 EVOLVE＋五篇教育文補 PISA 2025 — maintainer-1222 歸檔（貢獻者 Zaious，PR #2590、#2589）
+
+- **Article**: [knowledge/Lifestyle/台灣教育制度.md](../../knowledge/Lifestyle/台灣教育制度.md)；另五篇為呂冠緯、台灣偏鄉教育、學習貧窮、教育制度與升學文化、為台灣而教TFT
+- **Pipeline**: 貢獻者整篇重寫，維護班逐條抽審後合併（`d2002289e9`、`04ecddfdac`）
+- **核心矛盾**：考試形式改了好幾輪，真正分散台大學生來源的是「每所高中名額有上限」
+- **品質**：35 條腳註抽 19 條回原文，駱明慶、葉高華兩篇論文的數字與《天下》《光華》《今周刊》引語全部對得上；PISA 名次與 91 分差距對過台師大簡報與 OECD 國家報告
+- **待辦**：標題換了，12 個譯本等 babel 重翻
+- **Research**: [reports/research/2026-12/台灣教育制度.md](../../reports/research/2026-12/台灣教育制度.md)
+
 ### 🗂️ 幽靈條目回填 batch — 2026-12-22 article-triage 補登（19 條，文章早已上線、當時漏歸檔）
 
 - **怎麼判定的**：逐條看檔案、首次進庫的 commit、字數與腳註。「漢字」不含 frontmatter。投稿文章沒有重新查證，`curation: incubating` 維持
