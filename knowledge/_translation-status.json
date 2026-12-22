@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:53:52+08:00",
-    "zhCommitHead": "3caab2699b",
+    "lastUpdated": "2026-12-23T07:59:26+08:00",
+    "zhCommitHead": "8326754367",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1460,
-        "fresh": 1229,
+        "fresh": 1230,
         "stale": 29,
         "metadata_stale": 57,
-        "missing": 145,
+        "missing": 144,
         "orphan": 0
       }
     },
@@ -76443,8 +76443,8 @@
           "sourceContentHash": "sha256:2401218185502b74",
           "sourceBodyHash": "sha256:c371bd789758ed2b",
           "translatedAt": "2026-12-23T05:15:05+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "83267543",
+          "translationLastModified": "2026-12-23T07:53:52+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 38637,
@@ -76491,7 +76491,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:15:18+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 36143,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -106719,8 +106732,8 @@
           "sourceContentHash": "sha256:fa0240fa05a6fad2",
           "sourceBodyHash": "sha256:e0ca809b78af183b",
           "translatedAt": "2026-12-22T23:06:58.339196+00:00",
-          "translationLastCommit": "33d4ebb0",
-          "translationLastModified": "2026-11-19T11:30:38+08:00",
+          "translationLastCommit": "83267543",
+          "translationLastModified": "2026-12-23T07:53:52+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 41280,
@@ -250570,8 +250583,8 @@
           "sourceContentHash": "sha256:b3e05a536cb940c5",
           "sourceBodyHash": "sha256:c857e1d9c0a143e3",
           "translatedAt": "2026-12-22T22:09:00.395006+00:00",
-          "translationLastCommit": "1046f21c",
-          "translationLastModified": "2026-12-19T15:00:22+08:00",
+          "translationLastCommit": "83267543",
+          "translationLastModified": "2026-12-23T07:53:52+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 45039,
@@ -258084,11 +258097,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:30:32.641346+00:00",
-          "translationLastCommit": "d72e19d8",
-          "translationLastModified": "2026-11-19T01:19:26+08:00",
+          "translationLastCommit": "83267543",
+          "translationLastModified": "2026-12-23T07:53:52+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 43210,
+          "bytes": 43212,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
