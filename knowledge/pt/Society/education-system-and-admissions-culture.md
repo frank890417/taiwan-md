@@ -1,14 +1,14 @@
 ---
-title: 'Sistema Educacional e Cultura de Promoção Acadêmica'
-description: 'A educação em Taiwan é conhecida pela sua alta competitividade, estendendo-se da educação obrigatória de nove anos para doze anos; o sistema divide-se entre o acadêmico e o técnico, mas a valorização social do sucesso acadêmico gera intensa competição.'
+title: 'Sistema Educacional e Cultura de Acesso ao Ensino Superior'
+description: 'A educação de Taiwan é conhecida pela sua cultura de acesso ao ensino superior altamente competitiva, estendendo-se dos nove anos de educação obrigatória para doze anos de educação básica nacional; o sistema divide-se em trilhas acadêmica e técnico-profissional, mas a sociedade ainda privilegia o desempenho acadêmico, gerando intensa competição, enquanto reformas recentes enfatizam o desenvolvimento diversificado e a adequação de talentos — como equilibrar competição e diversidade, elite e acesso universal permanece o desafio central desta sociedade.'
 date: 2026-03-18
 category: 'Society'
 tags:
   [
     'Educação',
-    'Promoção Acadêmica',
+    'Acesso ao Ensino Superior',
     'Doze Anos de Educação Básica',
-    'Educação Técnica e Profissional',
+    'Educação Técnico-Profissional',
     'Reforma Educacional',
     'Cultura de Competição',
   ]
@@ -22,198 +22,200 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/教育制度與升學文化.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:ede91c7ee7539592'
-sourceBodyHash: 'sha256:24778da06af3ffc5'
-translatedAt: '2026-11-17T19:24:57.984492+00:00'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:f111946a60419658'
+sourceBodyHash: 'sha256:65704f7bce7d8d31'
+translatedAt: '2026-12-22T22:45:38+08:00'
 ---
 
-# Sistema Educacional e Cultura de Promoção Acadêmica
+# Sistema Educacional e Cultura de Acesso ao Ensino Superior
 
 ## Visão Geral em 30 Segundos
 
-O sistema educacional de Taiwan é conhecido por sua cultura de promoção acadêmica altamente competitiva. A estrutura escolar segue o modelo 6-3-3-4, estendendo-se da educação obrigatória de nove anos para a Educação Básica Nacional de doze anos (sendo os últimos três anos sem mensalidade e de adesão voluntária). O sistema divide-se em dois trilhos: educação geral e educação técnica/profissional. No entanto, os valores sociais ainda priorizam o sucesso acadêmico, resultando em uma competição intensa por vagas em instituições de ensino superior. Reformas recentes enfatizam o desenvolvimento diversificado e o talento individual, mas encontrar o equilíbrio entre competição e diversidade, e entre elite e universalização, continua sendo o desafio central da educação em Taiwan.
+O sistema educacional de Taiwan é conhecido pela sua cultura de acesso ao ensino superior altamente competitiva, estendendo-se dos nove anos de educação obrigatória para doze anos de educação básica nacional (os últimos três anos gratuitos e de admissão voluntária), formando uma estrutura 6-3-3-4. O sistema educacional divide-se em educação geral e educação técnico-profissional, mas os valores sociais ainda privilegiam o desempenho acadêmico, gerando intensa competição no acesso ao ensino superior. Nos últimos anos, a reforma educacional enfatiza o desenvolvimento diversificado e a adequação de talentos, mas como equilibrar competição e diversidade, elite e acesso universal permanece o desafio central enfrentado pela educação de Taiwan.
 
-**Características Principais:** Universalização da educação obrigatória, competição acadêmica intensa, valorização do sucesso acadêmico, sistema de dois trilhos (acadêmico e técnico), reformas educacionais contínuas.
+**Características Principais:** Universalização da educação obrigatória, intensa competição no acesso ao ensino superior, valorização do desempenho acadêmico, sistema dual técnico-profissional, ajustes contínuos na reforma educacional
 
-## Por Que Isso é Importante
+## Por Que É Importante
 
-O sistema educacional de Taiwan é uma janela fundamental para compreender a cultura e os valores da sociedade taiwanesa. A educação não apenas influencia a mobilidade social individual, mas também molda a qualidade do capital humano e as características culturais de toda a sociedade. A experiência de Taiwan demonstra como uma sociedade do Leste Asiático busca o equilíbrio entre a tradicional cultura de exames e os modernos valores de diversidade.
+O sistema educacional de Taiwan é uma janela importante para compreender a cultura e os valores sociais taiwaneses. A educação não apenas afeta a mobilidade social individual, mas também molda a qualidade dos recursos humanos e as características culturais de toda a sociedade. A experiência educacional de Taiwan demonstra como uma sociedade do Leste Asiático busca equilíbrio entre a cultura tradicional de exames e os valores modernos de diversidade.
 
-Para estrangeiros, entender o sistema educacional ajuda a compreender a atitude de trabalho, o espírito de aprendizagem dos taiwaneses e os mecanismos de mobilidade social. Além disso, as experiências de reforma educacional em Taiwan servem como referência importante para outros países em desenvolvimento.
+Para estrangeiros, compreender o sistema educacional de Taiwan ajuda a entender a ética de trabalho dos taiwaneses, o espírito de aprendizagem e os mecanismos de mobilidade social. A experiência de reforma educacional de Taiwan também fornece referência importante para outros países em desenvolvimento.
 
-## Estrutura do Sistema Educacional
+## Arquitetura do Sistema Educacional
 
-### Estrutura Escolar
+### Estrutura do Sistema Escolar
 
-Taiwan adota o sistema 6-3-3-4: 6 anos de ensino primário (6–12 anos), 3 anos de ensino secundário inferior (12–15 anos), 3 anos de ensino secundário superior ou profissional (15–18 anos) e 4 anos de universidade (18–22 anos). Desde 1968, implementou-se a educação nacional de nove anos, cobrindo o primário e o secundário inferior; em 2014, esta foi estendida para doze anos de Educação Básica Nacional, incluindo o ensino secundário superior no escopo da educação básica.
+Taiwan adota o sistema 6-3-3-4: ensino fundamental de 6 anos (6–12 anos), ensino médio inferior de 3 anos (12–15 anos), ensino médio superior de 3 anos (15–18 anos), universidade de 4 anos (18–22 anos). A partir de 1968, implementou-se a educação nacional de nove anos, abrangendo ensino fundamental e médio inferior; em 2014, estendeu-se para doze anos de educação básica nacional, incorporando a etapa do ensino médio superior ao âmbito da educação básica.
 
-### Design de Dois Trilhos
+### Desenho do Sistema Dual
 
-O sistema educacional de Taiwan começa a se dividir na fase do ensino secundário superior. O trilho da educação geral divide-se em escolas secundárias gerais (focadas em exames de admissão) e escolas secundárias integradas (que combinam orientação acadêmica e profissional). O trilho da educação técnica e profissional inclui escolas profissionais, cursos técnicos de cinco anos (_wuzhuan_) e institutos de tecnologia ou universidades tecnológicas para graduados dessas escolas. Embora os dois trilhos coexistam institucionalmente, a avaliação social tem inclinado historicamente para o lado acadêmico.
+O sistema educacional de Taiwan começa a se ramificar na etapa do ensino médio superior. A trilha de educação geral divide-se em escolas secundárias regulares voltadas para o acesso ao ensino superior e escolas secundárias abrangentes que combinam orientação acadêmica e profissional. A trilha de educação técnico-profissional inclui escolas vocacionais, faculdades técnicas de cinco anos (cinco-anos), bem como faculdades técnicas e universidades de ciência e tecnologia para graduados de escolas vocacionais prosseguirem estudos. As duas trilhas funcionam em paralelo no sistema, mas a avaliação social inclina-se há muito para o lado acadêmico.
 
 ## Doze Anos de Educação Básica Nacional
 
 ### Contexto da Política
 
-Os doze anos de educação básica representam uma política histórica na educação de Taiwan, implementada a partir de 2014, com o objetivo de estender a educação básica até o ensino secundário superior. [^2]
+Os doze anos de educação básica nacional são uma política importante na história da educação de Taiwan, implementada a partir de 2014, com o objetivo de estender a educação básica à etapa do ensino médio superior. [^2]
 
-**Cinco Princípios Fundamentais:**
+**Cinco Grandes Princípios:**
 
-1. **Educação para todos:** Oferecer oportunidades educacionais a cada estudante.
-2. **Ensino personalizado:** Desenvolvimento adequado às capacidades e inteligências múltiplas.
-3. **Promoção de talentos:** Desenvolver o potencial e as especialidades dos alunos.
-4. **Caminhos diversificados:** Oferecer diferentes canais para ingresso no ensino superior e emprego.
-5. **Transição de qualidade:** Conexão fluida entre todas as etapas educacionais.
+1. **Educação para todos:** Oferecer oportunidades educacionais a cada estudante
+2. **Ensinar conforme a aptidão:** Desenvolvimento adequado e inteligências múltiplas
+3. **Desenvolver talentos conforme a aptidão:** Desenvolver o potencial e as especialidades dos estudantes
+4. **Caminhos diversificados:** Oferecer diferentes canais de acesso ao ensino superior e emprego
+5. **Articulação de qualidade:** Conexão fluida entre as várias etapas educacionais
 
 ### Reforma do Sistema de Admissão
 
-O sistema de admissão nos doze anos de educação básica baseia-se principalmente na isenção de exames: mais de 75% dos graduados do ensino secundário inferior não precisam participar de exames de admissão, podendo solicitar vagas dentro de sua zona de escolaridade isenta de exames (existem 15 zonas em todo o país) por ordem de preferência. Caso o número de inscritos exceda as vagas, a seleção é feita com base na ordem de preferência, desempenho de aprendizagem diversificada e nos resultados do exame nacional de educação secundária inferior. [^2][^6] Uma pequena parcela de vagas é reservada para admissões especiais via testes de disciplinas ou seleção por habilidades técnicas. [^2]
+O sistema de admissão dos doze anos de educação básica baseia-se principalmente na admissão sem exame: mais de setenta e cinco por cento dos graduados do ensino médio inferior não precisam participar de exames de admissão, podendo inscrever-se voluntariamente nas escolas dentro da sua zona de admissão sem exame (15 zonas em todo o país). Quando o número de inscritos excede as vagas, faz-se a ordenação por excesso com base na ordem de preferência, desempenho diversificado de aprendizagem e resultados do Exame de Avaliação da Educação do Ensino Médio Inferior. [^2][^6] Reserva-se ainda uma pequena parte das vagas para admissão por características especiais, com distribuição por exames de aptidão acadêmica ou seleção por exames de aptidão técnica. [^2]
 
 ### Reforma Curricular
 
-O currículo "108", implementado em 2019, foi a reestruturação curricular mais profunda dos últimos anos. [^3] O novo currículo enfatiza competências centrais, integrando conhecimento, habilidades e atitudes; ao mesmo tempo, mantém a flexibilidade para que as escolas desenvolvam cursos com características próprias; o aprendizado interdisciplinar rompe as fronteiras tradicionais das disciplinas, guiando os alunos para um pensamento integrativo.
+O Currículo 108 implementado em 2019 é a maior reestruturação curricular dos últimos anos. [^3] O novo currículo enfatiza competências nucleares, integrando conhecimentos, habilidades e atitudes como um todo; mantém simultaneamente currículos flexíveis baseados na escola, permitindo que as escolas desenhem currículos característicos; a aprendizagem interdisciplinar rompe as fronteiras tradicionais das disciplinas, guiando os estudantes para o pensamento integrativo.
 
-## Cultura de Competição Acadêmica
+## Cultura de Competição no Acesso ao Ensino Superior
 
 ### Raízes Históricas
 
-As raízes da competição acadêmica em Taiwan podem ser rastreadas até a crença herdada da cultura dos exames imperiais de que "estudar muda o destino", somada à necessidade de mobilidade social no pós-guerra e ao desejo por mão de obra qualificada durante o boom econômico. Essas forças entrelaçaram-se para formar uma cultura de exames profundamente enraizada. Com a criação do sistema de exames unificados em 1954, o mecanismo de "um exame decide o rumo da vida" fez com que as escolas de reforço (_buxiban_) e a corrida por notas se espalhassem por todos os cantos da ilha.
+As raízes da competição no acesso ao ensino superior em Taiwan remontam à crença "estudar para mudar o destino" herdada da cultura dos exames imperiais, somada às necessidades de mobilidade social do pós-guerra e à sede de mão de obra de alta qualidade durante a decolagem econômica, três forças que se entrelaçaram formando uma cultura de exames profundamente enraizada. Após o estabelecimento do sistema de Exame Unificado em 1954, o mecanismo de "um exame determina o rumo da vida" fez com que escolas de reforço (cram schools) e competições por notas enraizassem-se em todos os cantos da ilha.
 
 ### Formas de Manifestação da Competição
 
-A competição ocorre simultaneamente nos níveis familiar, escolar e social. No nível familiar, muitos pais tratam a educação dos filhos como um investimento central de longo prazo, sendo o estilo rigoroso das "mães tigre" um fenômeno comum. No nível social, o prestígio de escolas secundárias de elite e universidades de topo reforça o culto ao diploma, tornando as notas o principal critério de valor individual. Mesmo após a reforma do sistema de exames unificados em 2002 para uma admissão mais diversificada, esse ambiente persiste através da alta densidade de escolas de reforço e dos rankings de escolas privadas.
+A competição no acesso ao ensino superior opera simultaneamente em três níveis: familiar, escolar e social. No nível familiar, os pais tratam a educação dos filhos como investimento central de longo prazo, e a disciplina rigorosa estilo "mãe tigre" não é fenômeno raro. No nível social, o halo das escolas secundárias de elite e universidades de topo reforça o culto ao diploma, tornando o desempenho o principal parâmetro para medir o valor pessoal. Essa atmosfera, mesmo após a reforma do Exame Unificado em 2002 para admissão diversificada, mantém-se até hoje através da densidade de escolas de reforço e rankings de escolas privadas.
 
-## Desenvolvimento da Educação Técnica e Profissional
+## Desenvolvimento da Educação Técnico-Profissional
 
-### O Status da Educação Técnica
+### Status da Educação Técnico-Profissional
 
-A educação técnica em Taiwan sofreu por muito tempo com o preconceito social de "valorizar o acadêmico e negligenciar o técnico". Muitos estudantes técnicos também tinham como objetivo principal o ingresso na universidade, criando um descompasso entre a formação técnica e as necessidades da indústria. Esse dilema tornou-se mais evidente após a política de "expansão universitária" nos anos 1990: muitos institutos tecnológicos foram promovidos a universidades tecnológicas, o que acabou por borrar a identidade da educação profissional.
+A educação técnico-profissional de Taiwan sofre há muito com o preconceito social de "valorizar o acadêmico, desprezar o técnico", e muitos estudantes técnico-profissionais também têm o acesso ao ensino superior como objetivo principal, criando um fosso entre a educação técnico-profissional e as necessidades de mão de obra da indústria. Esse dilema tornou-se mais evidente após a política de "ampla criação de universidades" nos anos 1990: faculdades técnicas sucessivamente promoveram-se a universidades de ciência e tecnologia, obscurecendo, ao contrário, o posicionamento da educação técnico-profissional.
 
-### Reformas na Educação Técnica
+### Reforma da Educação Técnico-Profissional
 
-Recentemente, o governo tem impulsionado reformas em quatro direções: cooperação entre indústria e academia, certificação de competências, fortalecimento de estágios e introdução de professores vindos do setor industrial. Instituições como a Universidade de Ciência e Tecnologia de Taiwan (Taiwan Tech) e a Universidade de Ciência e Tecnologia de Taipei estabeleceram padrões de excelência técnica; além disso, estudantes taiwaneses têm obtido sucessos constantes em competições mundiais de habilidades, provando que o caminho técnico também pode formar elites. Esses casos estão lentamente revertendo os estereótipos sociais sobre a área.
+Nos últimos anos, o governo tem promovido a reforma em quatro direções: cooperação indústria-academia, certificação de habilidades, fortalecimento de estágios e introdução de docentes da indústria. A Universidade de Ciência e Tecnologia de Taiwan e a Universidade de Tecnologia de Taipé estabeleceram marcos de referência para a educação técnico-profissional de nível superior, e estudantes taiwaneses têm obtido excelentes resultados na WorldSkills Competition, demonstrando que a via técnico-profissional também consegue formar talentos de elite. Esses casos estão lentamente revertendo o estereótipo social sobre a educação técnico-profissional.
 
-## Processo de Reforma Educacional
+## Histórico da Reforma Educacional
 
-### Fases Importantes da Reforma
+### Principais Fases de Reforma
 
-A reforma educacional em Taiwan pode ser dividida em três ondas. Nos anos 1990, o foco foi a expansão de escolas secundárias e universidades, admissões diversificadas e currículos integrados, visando quebrar o monopólio dos exames unificados e ampliar as oportunidades. Nos anos 2000, introduziu-se o teste nacional para o ensino secundário inferior em substituição ao exame unificado do secundário superior, além do "Plano de Estrelas" (_Fanxing_) para apoiar alunos de áreas rurais; a admissão universitária também seguiu caminhos diversificados entre recomendação e exames. Na década de 2010, estendeu-se a educação básica para doze anos (a obrigatoriedade permanece nos primeiros nove anos, sendo os três últimos voluntários e sem mensalidade) e, em 2019, o currículo foi reestruturado com a filosofia "108". [^2]
+A reforma educacional de Taiwan pode ser dividida em três ondas. Nos anos 1990, o eixo foi a ampla criação de escolas secundárias e universidades, admissão diversificada e currículo integrado de nove anos, visando quebrar o monopólio do Exame Unificado e expandir oportunidades educacionais. Nos anos 2000, introduziu-se o Exame Básico do Ensino Médio Inferior substituindo o Exame Unificado do Ensino Médio Superior, lançou-se simultaneamente o Projeto Estrela Cadente para atender estudantes de áreas remotas, e o acesso à universidade caminhou para múltiplas vias paralelas de recomendação/seleção e distribuição por exame. Nos anos 2010, estendeu-se a educação básica nacional para doze anos (a educação obrigatória permanece nos primeiros nove anos, os últimos três são admissão voluntária, gratuita), e em 2019 reestruturou-se a filosofia curricular com o Currículo 108. [^2]
 
-### Resultados e Desafios das Reformas
+### Eficácia e Desafios da Reforma
 
-Trinta anos de reformas elevaram a taxa de escolarização no ensino superior para os níveis mais altos da Ásia, e as avaliações diversificadas reduziram o risco estrutural de um único exame decidir o futuro. O Plano de Estrelas permitiu que alunos de áreas remotas entrassem em universidades de elite. Contudo, problemas como a disparidade de recursos entre cidades e zonas rurais, o impacto do status socioeconômico familiar no desempenho escolar e a dependência de escolas de reforço não foram resolvidos; a pressão acadêmica apenas mudou de forma.
+Trinta anos de reforma de fato elevaram a taxa de acesso ao ensino superior ao topo da Ásia, a avaliação diversificada também reduziu o risco estrutural de "um exame define a vida toda", e o Projeto Estrela Cadente deu a estudantes de áreas remotas a chance de entrar em universidades de elite. Mas a disparidade de recursos entre cidade e campo, a influência do status socioeconômico familiar no desempenho de aprendizagem, a dependência de escolas de reforço e outros problemas não se dissolveram; a pressão do acesso ao ensino superior mudou de forma, mas continua a existir.
 
-## Situação Atual e Problemas
+## Situação Atual e Problemas da Educação
 
 ### Conquistas Quantitativas
 
-A taxa de alfabetização em Taiwan é próxima de 100%, e a taxa de ingresso no ensino superior está entre as mais altas da Ásia. [^1] Em avaliações internacionais como PISA e TIMSS, os estudantes taiwaneses apresentam desempenho consistentemente excelente em matemática e ciências. [^4]
+A taxa de alfabetização de Taiwan aproxima-se de 100%, a taxa de acesso ao ensino superior situa-se no topo da Ásia. [^1] Em avaliações internacionais como PISA e TIMSS, estudantes taiwaneses têm desempenho excelente de longa data em matemática e ciências. [^4] No PISA 2025, divulgado em setembro de 2026, Taiwan ficou em 4º lugar em ciências, 3º em leitura e 4º em matemática. [^8]
 
 ### Problemas Estruturais
 
-O declínio na taxa de natalidade é o impacto mais crítico atualmente. A queda nas taxas de natalidade força a fusão de pequenas escolas rurais, dificulta o recrutamento universitário (levando ao fechamento de algumas instituições) e gera excesso de professores. A disparidade de recursos entre áreas urbanas e rurais, o impacto do contexto socioeconômico familiar nas oportunidades de aprendizado e o fosso digital no acesso a equipamentos tecnológicos tornam a desigualdade educacional difícil de erradicar. Embora as formas de competição acadêmica tenham se diversificado, a dependência de reforço escolar e os problemas de saúde mental dos estudantes continuam sendo preocupações latentes.
+O envelhecimento populacional com poucos nascimentos é o impacto mais espinhoso atualmente. A queda da taxa de natalidade faz com que escolas pequenas em áreas remotas enfrentem fusões, a dificuldade de matrícula nas universidades força algumas instituições a fechar, e o fornecimento de docentes também apresenta excesso. A disparidade de recursos educacionais entre áreas urbanas e remotas, a influência do background socioeconômico familiar nas oportunidades de aprendizagem, e a disparidade digital no acesso a equipamentos tecnológicos tornam difícil resolver o problema da desigualdade educacional. Embora a competição no acesso ao ensino superior tenha se diversificado em forma, a dependência de escolas de reforço e os problemas de saúde mental dos estudantes permanecem como preocupações latentes.
 
-## Educação Especial e Necessidades Diversas
+## Educação Especial e Necessidades Diversificadas
 
 ### Desenvolvimento da Educação Especial
 
-Taiwan estabeleceu um sistema completo de educação especial que abrange desde deficiências físicas e mentais até classes para alunos superdotados em matemática, ciências e línguas, promovendo o modelo de educação inclusiva, onde alunos com necessidades especiais estudam em salas regulares.
+Taiwan estabeleceu um sistema completo de educação especial abrangendo educação para deficiências físicas e mentais, classes de talentos em matemática e linguagem, e promove o modelo de educação inclusiva integrando classes regulares e classes de educação especial.
 
 ### Educação Multicultural
 
-Com o aumento do número de filhos de imigrantes do Sudeste Asiático, sistemas de apoio educacional foram estabelecidos nos anos 2000. As políticas para povos indígenas enfatizam a preservação cultural e linguística. De acordo com o currículo atual, alunos do 1º ao 6º ano do primário e do 1º ao 2º ano do secundário inferior devem escolher uma das línguas (Hokkien/Taiwanês, Hakka ou línguas indígenas) para estudar (implementação gradual no secundário desde o ano letivo de 2022); alunos do 3º ano do secundário inferior também devem ter aulas de línguas indígenas disponíveis. [^7] Além disso, Taiwan possui escolas internacionais para filhos de estrangeiros e departamentos internacionais em escolas locais.
+Com o aumento de filhos de novos residentes do Sudeste Asiático, os sistemas de apoio educacional correspondentes foram estabelecidos sucessivamente nos anos 2000. A política de educação indígena enfatiza a preservação cultural e linguística. Conforme o currículo vigente, estudantes do 1º ao 6º ano do ensino fundamental e do 1º e 2º ano do ensino médio inferior devem escolher uma língua para estudar entre Hokkien, Hakka ou línguas indígenas (o ensino médio inferior a partir do ano letivo 111 implementa gradualmente), e o 3º ano do ensino médio inferior deve oferecer aulas de língua indígena para estudantes de etnia indígena. [^7] Além disso, Taiwan possui escolas internacionais para filhos de expatriados, bem como departamentos internacionais em escolas locais.
 
 ## Internacionalização e Educação Bilíngue
 
-### Promoção do Ensino de Inglês
+### Promoção da Educação em Inglês
 
-Em 2018, o governo anunciou a meta de tornar Taiwan um país bilíngue até 2030, promovendo o ensino de certas disciplinas em inglês e expandindo as oportunidades de intercâmbio internacional para os alunos. Taiwan também introduziu o currículo do Bacharelado Internacional (IB), permitindo que estudantes locais tenham contato com padrões de aprendizagem globais.
+O governo declarou em 2018 a meta de nação bilíngue para 2030, promovendo o ensino parcial de disciplinas em inglês e expandindo oportunidades de intercâmbio internacional para estudantes. Taiwan também introduziu o currículo do Bacharelado Internacional (IB), permitindo que estudantes locais acessem padrões globais de aprendizagem.
 
-## Tecnologia e Educação de Inovação
+## Tecnologia e Educação Inovadora
 
 ### Educação Digital e Inovadora
 
-Desde o currículo "108", a "Tecnologia da Informação" tornou-se disciplina obrigatória no ensino secundário inferior, incluindo programação, e os cursos relacionados à IA continuam em expansão. A educação _Maker_ e os currículos integrados STEAM (Ciência, Tecnologia, Engenharia, Artes e Matemática) incentivam o aprendizado prático, enquanto a educação empreendedora tenta abrir um novo caminho de valor dentro de um sistema dominado pelo academicismo.
+A partir do Currículo 108, o ensino médio inferior incluiu "Tecnologia da Informação" como disciplina obrigatória, com programação entre seus conteúdos de aprendizagem, e cursos relacionados a IA também se expandem continuamente. Educação maker e currículos integrados STEAM (Ciência, Tecnologia, Engenharia, Artes, Matemática) incentivam a prática hands-on, enquanto a educação empreendedora tenta abrir outra via de valor em um sistema dominado pelo academicismo.
 
 ## Impacto Social da Cultura Educacional
 
 ### Impactos Positivos
 
-O sistema educacional de Taiwan formou uma força de trabalho altamente qualificada, fornecendo a base de talentos para as indústrias de semicondutores e tecnologia; a educação também serviu como o principal canal para romper barreiras de classe, permitindo a mobilidade social de muitos jovens de famílias rurais.
+O sistema educacional de Taiwan formou mão de obra de alta qualidade, fornecendo base de talentos para as indústrias de semicondutores e tecnologia; a educação também foi o principal canal para romper barreiras de classe, permitindo que muitos filhos de famílias rurais alcançassem mobilidade ascendente.
 
 ### Efeitos Negativos
 
-A cultura da "resposta correta" pode comprimir o espaço para o desenvolvimento da criatividade, e a relação entre pressão acadêmica e saúde mental merece atenção séria. A expansão excessiva do ensino superior também causou inflação de diplomas, com muitos graduados universitários ocupando empregos não relacionados às suas áreas de estudo, gerando um descompasso de recursos humanos.
+A cultura da resposta padrão pode comprimir o espaço de desenvolvimento da criatividade, e a associação entre pressão acadêmica e problemas de saúde mental merece atenção. A expansão excessiva do ensino superior também causou inflação de diplomas, com muitos graduados universitários trabalhando em áreas não relacionadas à sua formação, criando descompasso de recursos humanos.
 
-## Perspectivas de Pais e Alunos
+## Perspetivas de Pais e Estudantes
 
-### Expectativas dos Pais e Pressão sobre os Alunos
+### Expectativas dos Pais e Pressão dos Estudantes
 
-Muitos pais veem o desempenho acadêmico dos filhos como o retorno de um investimento familiar e como um símbolo do status social da família. Sob essas expectativas, os alunos suportam uma carga pesada de tarefas e exames, com quase nenhum espaço para lazer entre o estudo e a vida social; a ansiedade em relação ao futuro começa a se acumular desde o ensino secundário inferior.
+Muitos pais veem o desempenho acadêmico dos filhos como retorno do investimento familiar e símbolo do status social da família. Sob essa expectativa, os estudantes suportam pesada carga de estudos e pressão de exames, quase sem espaço para respirar entre o acesso ao ensino superior e o lazer, e a ansiedade pelo futuro começa a acumular-se desde o ensino médio inferior.
 
 ### Diferenças Geracionais
 
-A definição de sucesso está mudando para as gerações mais jovens. Cada vez mais jovens priorizam interesses pessoais, especialidades, equilíbrio entre vida profissional e pessoal, não vendo mais as universidades de elite como o único objetivo. A expansão da visão internacional também levou parte dos jovens a escolher trabalhar ou estudar no exterior, reduzindo a dependência do sistema local de Taiwan.
+A definição de sucesso pela geração mais jovem está mudando. Cada vez mais jovens colocam interesses e especialidades, equilíbrio entre trabalho e vida como prioridade, não vendo mais universidades de elite como única meta. A expansão de horizontes internacionais também leva alguns jovens a optar por trabalhar ou estudar no exterior, reduzindo relativamente a dependência do sistema local de acesso ao ensino superior.
 
-## Tendências de Desenvolvimento Futuro
+## Tendências Futuras de Desenvolvimento
 
-### Tecnologia Educacional e Mudanças Curriculares
+### Tecnologia Educacional e Mudança Curricular
 
-O aprendizado personalizado por IA, o ensino via VR (Realidade Virtual) e os cursos online estão transformando as salas de aula. O ensino à distância foi acelerado pela pandemia de COVID-19 em 2020, mas também expôs o problema do fosso digital. O "Portfólio de Processo de Aprendizagem" enfatizado pelo currículo "108" faz com que a admissão universitária valorize mais o processo do que uma nota única, mas isso também impõe uma carga adicional para alunos com menos recursos.
+Aprendizagem personalizada por IA, ensino com VR e cursos online estão transformando o cenário pedagógico. O ensino remoto foi forçado a acelerar durante a pandemia de COVID-19 em 2020, expondo também o problema da disparidade digital. O "Portfólio de Percurso de Aprendizagem" enfatizado pelo Currículo 108 faz com que o acesso à universidade valorize mais o processo do que a nota única, mas também impõe carga adicional a estudantes com menos recursos.
 
-### Direções de Ajuste Institucional
+### Direção de Ajuste do Sistema
 
-Sistemas flexíveis e o desenvolvimento adequado às capacidades individuais são objetivos de longo prazo da reforma educacional em Taiwan, mas ainda há um hiato visível entre as declarações políticas e a implementação prática em sala de aula. Como permitir que estudantes com diferentes perfis encontrem caminhos de aprendizagem adequados é o desafio central para os formuladores de políticas.
+Sistema escolar flexível e desenvolvimento conforme a aptidão são metas de longo prazo da reforma educacional de Taiwan, mas entre a declaração política e a implementação em sala de aula permanece uma clara lacuna. Como fazer com que estudantes de diferentes inclinações encontrem verdadeiramente percursos de aprendizagem adequados é o enigma central enfrentado pelos desenhadores do sistema.
 
-## Comparação Internacional e Lições
+## Comparação Internacional e Referências
 
-### Comparação com o Leste Asiático e o Ocidente
+### Comparação no Leste Asiático e Referências Ocidentais
 
-A cultura de competição acadêmica de Taiwan compartilha raízes com o Japão, Coreia do Sul e Singapura, mas o caminho da reforma em Taiwan tende a buscar inspiração no Ocidente: desde os conceitos de igualdade educacional dos países nórdicos e modelos de desenvolvimento diversificado dos EUA, até o sistema de divisão técnica da Alemanha. A filosofia educacional finlandesa de "reduzir a competição e aumentar a criatividade" gerou amplos debates em Taiwan, mas se o solo social taiwanês é fértil o suficiente para essa transplantação ainda é objeto de controvérsia.
+A cultura de competição no acesso ao ensino superior de Taiwan tem a mesma origem que Japão, Coreia do Sul e Singapura, mas a trajetória de reforma de Taiwan inclina-se mais para referências ocidentais: dos ideais de igualdade educacional nórdicos, ao modelo de desenvolvimento diversificado dos EUA, ao sistema de ramificação técnico-profissional da Alemanha, todos deixaram marcas em diferentes etapas. A filosofia educacional finlandesa de "reduzir competição, aumentar criatividade" gerou ampla discussão nos meios educacionais de Taiwan, mas se o solo social de Taiwan permite o transplante, continua controverso até hoje.
 
-## Sugestões para Observadores Estrangeiros
+## Sugestões de Observação para Estrangeiros
 
-### Compreendendo a Cultura Educacional de Taiwan
+### Compreender a Cultura Educacional de Taiwan
 
-Observadores estrangeiros costumam se surpreender com as horas de estudo e a densidade das escolas de reforço em Taiwan. Por trás desse nível de dedicação, há uma profunda crença familiar na educação e uma lógica cultural que vincula o diploma ao valor individual. Compreender esse contexto ajuda a entender a atitude de trabalho dos taiwaneses e sua autodisciplina.
+Observadores estrangeiros frequentemente surpreendem-se com as horas de estudo e a densidade de escolas de reforço dos estudantes taiwaneses. Por trás desse grau de investimento está a fé profunda da família na educação, e a lógica cultural que vincula estreitamente diploma e valor pessoal. Compreender esse contexto ajuda a entender a ética de trabalho dos taiwaneses e sua forma de autoexigência.
 
-### Participando da Educação em Taiwan
+### Participar da Educação em Taiwan
 
-Filhos de estrangeiros podem optar por escolas internacionais, como a American School in Taipei, ou ingressar nos departamentos internacionais de escolas locais. As oportunidades para aprender chinês em Taiwan são abundantes, com o governo oferecendo diversas bolsas e cursos de mandarim; o intercâmbio cultural educacional é também um pilar importante do _soft power_ diplomático de Taiwan.
+Filhos de estrangeiros podem optar por escolas de expatriados como a Taipei American School, ou ingressar em departamentos internacionais de escolas locais. Oportunidades de aprender chinês em Taiwan são relativamente abundantes, o governo oferece várias bolsas e cursos de aprendizagem de chinês, e o intercâmbio cultural educacional é também um pilar importante do soft power diplomático de Taiwan.
 
-## Reflexão Adicional
+## Reflexões Finais
 
-O sistema educacional de Taiwan reflete os valores e métodos de uma sociedade sobre como cultivar talentos. Da cultura de competição intensa às reformas que enfatizam o desenvolvimento individual, essa transição não tem sido linear.
+O sistema educacional de Taiwan reflete os valores e métodos de uma sociedade para a formação de talentos. Da cultura de acesso ao ensino superior altamente competitiva à reforma educacional que enfatiza o desenvolvimento conforme a aptidão, essa transformação não é plana.
 
-Como manter a qualidade e a competitividade educacional ao mesmo tempo em que se cria um ambiente de aprendizagem mais humanizado é o grande teste para Taiwan. Como o país encontrará seu próprio caminho educacional na competição global, enquanto cultiva uma próxima geração com visão internacional e identidade local, é algo que merece observação contínua.
+Como manter qualidade e competitividade educacional enquanto se cria um ambiente de aprendizagem mais humanizado é a prova central enfrentada pela educação de Taiwan. Como Taiwan encontrará sua própria trajetória educacional na competição global, formando ao mesmo tempo a próxima geração com visão internacional e identidade local, merece observação de longo prazo.
 
-**Leituras Adicionais**:
+**Leitura Complementar**:
 
-- [Educação em áreas rurais de Taiwan](/pt/society/taiwan-rural-education) — Se você deseja entender a desigualdade educacional como um panorama completo (crianças, escolas, comunidades e sociedade), este artigo oferece uma visão ampla.
-- [Taiwan Education Forward (TFT)](/pt/society/teach-for-taiwan) — Este texto foca em uma organização que responde na prática à disparidade educacional em áreas remotas, complementando o contexto de ação e debate.
-- [A Crise do Declínio de Natalidade em Taiwan](/pt/society/taiwan-low-birth-rate-crisis) — Além do sistema acadêmico e da cultura de competição, a baixa natalidade está reescrevendo a sobrevivência das escolas e a distribuição de recursos educacionais.
-- [Zazhué (Escolas Alternativas)](/pt/society/za-share) — Um festival de educação alternativa que cresceu após o Movimento de 318, representando uma imaginação fora do sistema acadêmico tradicional.
-- [Expansão e Retração do Ensino Superior em Taiwan](/pt/society/taiwan-higher-education-expansion-and-decline) — A política de expansão universitária visava abrir as portas do ensino superior; trinta anos depois, os resultados incluem a onda de promoções de nível institucional, a desvalorização dos diplomas e o custo da retração de instituições.
+- [Educação em Áreas Remotas de Taiwan](/pt/society/taiwan-rural-education) — Se quiser ver a desigualdade educacional de forma integral, da criança, escola, família e comunidade até a imaginação do sucesso social, este artigo oferece o panorama maior.
+- [Ensinar por Taiwan TFT](/pt/society/teach-for-taiwan) — Este artigo foca uma organização que responde concretamente à disparidade da educação remota, complementando o contexto de atores e controvérsias.
+- [Crise do Envelhecimento Populacional com Poucos Nascimentos em Taiwan](/pt/society/taiwan-low-birth-rate-crisis) — Além do sistema de acesso ao ensino superior e cultura de competição, o envelhecimento com poucos nascimentos também está reescrevendo a sobrevivência das escolas e a alocação de recursos educacionais.
+- [Escolas Informais](/pt/society/za-share) — Carnaval de educação alternativa crescido após o Movimento dos Girassóis, é o cenário concreto da imaginação fora do sistema além do academicismo.
+- [Expansão e Retração do Ensino Superior de Taiwan](/pt/society/taiwan-higher-education-expansion-and-decline) — A ampla criação de universidades quis afrouxar a porta estreita do acesso ao ensino superior, trinta anos depois as consequências: onda de promoções, desvalorização de diplomas e a conta da retração.
 
-[^1]: Departamento de Estatística do Ministério da Educação, 〈Estatísticas de Admissão no Ensino Superior〉, https://stats.moe.gov.tw/
+[^1]: Departamento de Estatística do Ministério da Educação, 〈Estatísticas de Acesso ao Ensino Superior〉, https://stats.moe.gov.tw/
 
-[^2]: [Assuntos Relacionados à Educação Básica Nacional de Doze Anos](https://www.edu.tw/News_Content.aspx?n=D33B55D537402BAA&s=37E2FF8B7ACFC28B) — Ministério da Educação: os primeiros nove anos são obrigatórios; os três últimos são voluntários, com foco em isenção de mensalidade e exames, onde mais de 75% dos graduados do secundário inferior entram sem testes, reservando-se uma pequena parte para admissões especiais.
+[^2]: [Assuntos Relacionados aos Doze Anos de Educação Básica Nacional](https://www.edu.tw/News_Content.aspx?n=D33B55D537402BAA&s=37E2FF8B7ACFC28B) — Ministério da Educação: primeiros nove anos são obrigatórios, admissão compulsória; últimos três anos são admissão voluntária não compulsória, gratuitos, admissão sem exame como principal, mais de setenta e cinco por cento de graduados do ensino médio inferior isentos de exame de admissão para prosseguir estudos, pequena parte das vagas reservada para admissão por características especiais.
 
 [^3]: Ministério da Educação, 〈Diretrizes Gerais do Currículo 108〉, https://www.naer.edu.tw/
 
-[^4]: OECD, 〈PISA 2022 Results〉, https://www.oecd.org/pisa/
+[^4]: OECD, 〈Resultados PISA 2022〉, https://www.oecd.org/pisa/
 
 [^5]: Departamento de Estatística do Ministério da Educação, 〈Rede de Consulta de Estatísticas Educacionais〉, https://stats.moe.gov.tw/
 
-[^6]: [Admissão Isenta de Exames | Site de Informações da Educação Básica de Doze Anos de Taipé](https://12basic.tp.edu.tw/category/faq/faq_01/) — Site de Informações de Taipé: a admissão isenta de exames refere-se a graduados do secundário inferior que solicitam vagas em escolas de sua zona sem necessidade de teste; existem 15 zonas no país, e o excesso é decidido por preferência, desempenho diversificado e resultados do exame nacional.
+[^6]: [Admissão Sem Exame｜Rede de Informação dos Doze Anos de Educação Básica Nacional de Taipé](https://12basic.tp.edu.tw/category/faq/faq_01/) — Rede de Informação dos Doze Anos de Educação Básica Nacional de Taipé: Admissão sem exame refere-se a graduados do ensino médio inferior que não precisam participar de exame de admissão, candidatando-se a escolas dentro da sua zona de admissão sem exame; 15 zonas em todo o país, em caso de excesso, ordenação por ordem de preferência, desempenho diversificado de aprendizagem, Exame de Avaliação da Educação do Ensino Médio Inferior.
 
-[^7]: [Precauções para a Implementação de Cursos de Línguas Locais em Escolas Primárias e Secundárias](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL039252) — Ministério da Educação, Ponto 3 das regulamentações: alunos do 1º ao 6º ano do primário e do 1º ao 2º ano do secundário inferior devem escolher uma entre as línguas (Hokkien, Hakka ou indígena); o 3º ano do secundário deve oferecer cursos de línguas indígenas para alunos de ascendência indígena.
+[^7]: [Assuntos a Observar na Oferta de Cursos de Línguas Locais em Escolas Nacionais de Ensino Fundamental e Médio](https://edu.law.moe.gov.tw/LawContent.aspx?id=FL039252) — Regulamento do Ministério da Educação, ponto três: estudantes do 1º ao 6º ano do ensino fundamental e 1º e 2º ano do ensino médio inferior devem escolher uma entre Hokkien, Hakka ou línguas indígenas para estudar; 3º ano do ensino médio inferior deve oferecer curso de língua indígena para estudantes de etnia indígena selecionarem.
+
+[^8]: [Avaliação Internacional de Competências de Estudantes PISA: Desempenho de Leitura de Taiwan Alcança 3º Lugar, Melhor Ranking Histórico](https://news.pts.org.tw/article/826113) — Rede Pública de Televisão, 2026-09-08; PISA 2025 Taiwan ciências 540 pontos 4º lugar, leitura 508 pontos 3º lugar, matemática 546 pontos 4º lugar, 91 países e economias participantes.
 
 ## Referências
 
-- Huang Cheng-chieh, 《[Reflexões sobre a Reforma Educacional de Taiwan](https://www.books.com.tw/products/0010471343)》
-- Yang Ssu-wei, 《Análise da Política de Doze Anos de Educação Básica Nacional》 (Pesquisas relacionadas podem ser encontradas no [Journal of Educational Research](https://www.edubook.com.tw/OAtw/File/PDf/49202.pdf))
-- [Site Oficial do Ministério da Educação](https://www.moe.gov.tw/) e documentos de políticas relacionadas.
-- Informações administrativas e dados estatísticos de escolas de todos os níveis.
-- Relatórios de pesquisa e avaliações sobre reforma educacional.
+- Huang Zheng-jie, 《Reflexões sobre a Reforma Educacional de Taiwan》 (https://www.books.com.tw/products/0010471343)
+- Yang Si-wei, 《Análise da Política dos Doze Anos de Educação Básica Nacional》 (pesquisas relacionadas ver [Coletânea de Pesquisa Educacional](https://www.edubook.com.tw/OAtw/File/PDf/49202.pdf))
+- [Site Oficial do Ministério da Educação](https://www.moe.gov.tw/) documentos de política relevantes
+- Informações administrativas e dados estatísticos de escolas de todos os níveis
+- Relatórios de pesquisa e avaliações relacionadas à reforma educacional
