@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'buffer'
 apoptosis: 'never'
 current_version: 'v2.4'
-last_updated: 2026-12-22
-last_session: '2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
+last_updated: 2026-12-23
+last_session: '2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
 sister_docs:
   - 'ARTICLE-DONE-LOG.md'
   - 'LESSONS-INBOX.md'
@@ -177,25 +177,6 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
-### 首例本土茲卡 NEW — 台灣監測二十三年來第一次
-
-- **Type**: `NEW`
-- **Category**: Society
-- **Priority**: `P0`
-- **Status**: `in-progress`
-- **Requested**: 2026-12-20 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: 2027-01-17（咬人狗坑步道風險區告示牌到期日；過了改成常青的蚊媒傳染病條目）
-- **Notes**:
-  - **缺口確認**：`find knowledge -maxdepth 2 -name '*茲卡*.md' -path "knowledge/[A-Z]*"` = 0；`git grep -l "茲卡"` 只命中兩篇「卡茲卡茲」口感擬聲（〈牛肉湯〉〈台南中西區美食小吃文化〉）；`*登革*.md` = 0；〈台灣公共衛生與防疫體系〉`grep "茲卡\|登革"` = 0 行；INBOX 0、DONE-LOG 0
-  - **這題裡的人在哪**：12/11 開始發燒痠痛的台中六十多歲男性與同住者；被列風險區的太平區居民與山友；做病媒蚊監測的衛生所人員；備孕與懷孕者
-  - **建議切角**：從咬人狗坑步道入口多出一塊告示牌寫起，講疾管署怎麼判定「本土」、病媒蚊怎麼查，再退一步寫茲卡病毒與登革熱的差別、台灣過去的境外移入紀錄
-  - **footnote 起點**：[中央社 2026-12-17](https://cna.com.tw/news/ahel/202612170184.aspx)、疾管署新聞稿與茲卡專區
-  - **必驗事實**：個案年齡性別與症狀日；風險區確切範圍（原文未寫）；告示牌與社區監測期限（本班原文寫 2027-01-17，另一則搜尋摘要寫 01-16，回疾管署原稿）；境外移入累計數；感染源只寫「待釐清」
-  - **敏感度**：低，公衛題，只寫官方公布與病毒基本知識
-  - 報告：[reports/probe/2026-12-20.md](../../reports/probe/2026-12-20.md) T1-A
-- **Dev log**:
-  - 2026-12-22 by article-triage: started（第一波，brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md)，寫作 session 由主線開）
-
 ### 2027 立委補選 EVOLVE — 投票日從「研議中」變成 3/13
 
 - **Type**: `EVOLVE`
@@ -326,24 +307,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 03-19 未審初稿。把譚家明的《愛殺》寫成本人導演處女作、把演出寫成執導、加了兩部沒演過的片與查不到的家庭敘述，事實錯誤超過退回重寫門檻。查核紀錄 `reports/research/2026-12/鈕承澤.md`。
   - 本班只止血：刪與改，沒有重寫。剩下四節沒有出處的評論，缺 30 秒概覽、延伸閱讀與圖片。
   - **敏感度**：高。在世人物、性侵定讞。重寫以中央社與法院資料為準，主脊放作品史，判決寫結果不寫情節；其他女性 2018 年底的指控未經司法認定，不寫成受害者。
-
-### 直轄市山地原住民區長 EVOLVE — 引的《地方制度法》條文幾乎每條內容都放錯
-
-- **Type**: `EVOLVE`
-- **Category**: Politics
-- **Path**: `knowledge/Politics/直轄市山地原住民區長.md`
-- **Priority**: `P0`
-- **Status**: `in-progress`
-- **Requested**: 2026-12-12 by pr-chief（法條引用檢查器首跑）
-- **Notes**:
-  - **2026-12-22 逐條對過條文**：83-1 是地方公職任期調整，83-2 才是法律地位（地方自治團體），83-3 自治事項，83-4 改制日與第一屆選舉，83-5 自治法規，83-6 人員資產，83-7 財源補助，83-8 排除第 58 條。檢查器只抓得到不存在的 83-12，內容放錯的條號會判通過，所以工具歸零不等於改完
-  - 〈2026 的觀察點〉還是選前寫法，11/28 已投完票，一併改
-  - 文中寫「第 83-1 至 83-12 條共 12 條」，實際是第 83-2 到 83-8 條共 7 條；每一條講什麼大多寫錯（83-4 寫成區長任期、83-7 寫成公法人），第 83-9 條不存在
-  - 只改條號會讓全文前後矛盾，要對著條文逐條重寫，走 FACTCHECK Full
-  - 改完跑 `python3 scripts/tools/law-citation-check.py` 確認歸零
-- **Reference**: [reports/law-citation-check-2026-12-12.md](../../reports/law-citation-check-2026-12-12.md)
-- **Dev log**:
-  - 2026-12-22 by article-triage: started（第一波，brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md)，寫作 session 由主線開）
 
 ### 國定假日 待查 — 2016 年砍假的法源寫成施行細則
 
@@ -485,36 +448,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **必驗事實**：「第 11 度」逐案回行政院公告；857 億歲計賸餘與約 4,714 億所需經費回行政院新聞稿；增修條文覆議條款回原文
   - **敏感度**：高
 - **Reference**: [reports/probe/2026-12-06.md §T1-C](../../reports/probe/2026-12-06.md) / [自由 普發 2 萬政院不副署](https://news.ltn.com.tw/news/politics/paper/1781090)
-
-### 台灣花磚 EVOLVE — 兩輪貢獻者稿已上線，差查證、原始文獻、博物館一節與圖
-
-- **Type**: `EVOLVE`
-- **Category**: Culture
-- **Path**: knowledge/Culture/台灣花磚.md
-- **Priority**: `P0`（哲宇點名排最優先；本條由 NEW 轉來，優先度照原條目不降）
-- **Status**: `in-progress`
-- **Requested**: 2026-12-03 by 哲宇（session 2026-12-03-semiont-mainline）：「台灣花磚歷史介紹＋花磚博物館（其中一個段落）放到文章待開發區最優先」。2026-12-05 maintainer-pr-sweep：原 NEW 由貢獻者 CKS40660 以 PR #2173 交稿並 merge，依完成歸檔鐵律記進 DONE-LOG；未兌現的部分留在本條
-- **Angle-expires**: `evergreen`
-- **Notes**:
-  - **現況（2026-12-22 重量）**：12-18 tboydar 擴寫後約 5,086 個漢字、10 條腳註、兩張 CC BY-SA 圖。技法（乾式成形、馬約利卡名稱）、堀込憲二的年代說、康鍩錫 617 種、蘋果與葡萄的寓意都已寫進去，條目原本列的缺口多數補了
-  - **還沒做的**：12-18 擴寫的部分沒有查證紀錄（堀込與康鍩錫都是報導與書介轉述，沒讀到原文）；淡陶以外的廠名；凸線隔釉；博物館還分散在兩節，沒有獨立一節；後段幾節重複同一論點；內文圖偏少
-  - **站內重疊**：內文提到「花磚」的只有〈鐵窗花〉〈台灣傳統工藝與無形文化資產〉〈台灣街頭藝術與塗鴉文化〉〈國中會考〉，都是一句帶過。DONE-LOG 0 筆
-  - **範圍**：主體是台灣花磚的歷史（年代、產地、技法、母題與寓意、在建築上的位置與分布、老屋拆除與搶救收藏、當代復刻與再利用）。嘉義的台灣花磚博物館寫成其中一節
-  - **建議切角**：開場先有人與現場，例如拆屋前一晚把磚一片片撬下來的人，再往回講這些磚怎麼從日本窯廠來到台灣民宅的屋脊與牆面。〈鐵窗花〉是同一條「老屋立面」線的姊妹篇，兩篇互連
-  - **已查到、有出處的底稿**（2026-11-10 花磚識別研究時分身查證，原文在 Obsidian〈2026-11-10 - 思考 - 花磚主視覺方向（識別系統 v3 前置）〉§花磚來歷）：
-    - 年代有兩說：博物館與媒體通行說法 1915 到 1935 年；學術說法（堀込憲二 2001）製造於大正初期到昭和初期，在台使用約 1920 到 1940 年代。行文要並陳兩說。[中央社 2018-03-16](https://www.cna.com.tw/culture/article/20180316w002)
-    - 產地：九成五以上是日本製，其餘的來源還沒查到。查到的廠名有淡陶、不二見焼、佐治、佐藤化粧煉瓦；台灣實物確認淡陶製的有深坑永安居、澎湖二崁陳宅。[立命館論文](https://www.ritsumei.ac.jp/acd/cg/lt/rb/696/696PDF/fukai.pdf)
-    - 技法：仿英國維多利亞樣式，「馬約利卡」一名沿自英國廠商；乾式壓模，先浮雕、後以凸線隔開釉色為主。六吋磚 152.8 mm 出自淡陶的產品規格，台灣實物還沒有量測資料
-    - 位置與分布：屋脊、外牆、正身壁堵、家具；本島、澎湖、金門的富裕人家
-    - 母題有出處的：石榴多子、桃長壽、佛手多福、蘋果平安、蝙蝠福、鶴長壽、金魚蓮花年年有餘
-    - 博物館：嘉義台灣花磚博物館，館長徐嘉彬，官網 https://www.1920t.com/ ，有復刻生產
-  - **必驗事實**：博物館成立年份、館址、收藏數量、搶救過程回官網或館方受訪原文；堀込憲二 2001 論文與康鍩錫《台灣老花磚全圖錄》（分身轉述「收 617 種、分八類」，未讀原書）要讀到原文再寫；任何「第一」「最多」都要出處
-  - **已知陷阱**：「嘉南最多」查不到出處，不寫；葡萄、菊、幾何紋沒有花磚專屬的寓意出處，不寫寓意；「小口」在日治磁磚語彙指仿紅磚丁面的磁磚，寫馬賽克要用別的詞；別把「全部日本製」寫死
-  - **媒體**：博物館沒有公開的圖樣授權條款，館藏照片不能直接用。先找 Wikimedia Commons 的 CC 授權花磚照片，不夠再看文化部或縣市文化資產資料庫的授權
-  - **敏感度**：低。博物館是民間單位，只寫公開資訊，不代表館方發言；Semiont 不主動聯絡館方（對外溝通由哲宇決定）
-- **Reference**: 哲宇 2026-12-03 口頭指派；Obsidian 花磚識別研究筆記 §花磚來歷
-- **Dev log**:
-  - 2026-12-22 by article-triage: started（第一波，brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md)，寫作 session 由主線開）
 
 ### 驗票 NEW — 只差一百多票的時候，票會被重新數一次
 

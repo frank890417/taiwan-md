@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'log'
 apoptosis: 'never'
 current_version: 'v1.5'
-last_updated: 2026-12-22
-last_session: '2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
+last_updated: 2026-12-23
+last_session: '2026-12-23-semiont-mainline（第一波三篇歸檔）  # 前：2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
 sister_docs:
   - 'ARTICLE-INBOX.md'
   - 'MEMORY.md'
@@ -58,6 +58,34 @@ read_strategy: 'on-demand'
 ---
 
 ## 📜 Log（reverse chronological，最新在頂）
+
+### 台灣首例本土茲卡 — 2026-12-23 write-zika 完成（NEW，通報登革熱的檢體，多驗一項才看見的病毒）
+
+- **Article**: [knowledge/Society/台灣首例本土茲卡.md](../../knowledge/Society/台灣首例本土茲卡.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE，NEW 模式（`f6b029f21c`、`eee738ce07`、`46e75e53cb`）
+- **核心矛盾**：公告有期限，感染源沒有答案；人、病毒序列、蚊子三條線索到 12-22 都沒有指到來源
+- **品質**：約 4,615 字、24 條腳註，逐條開過原文；審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/台灣首例本土茲卡.md](../../reports/research/2026-12/台灣首例本土茲卡.md)
+- **要更新本文的時機**：感染源公布、出現第二例、9 人二次採檢有結果、2027-01-17 後步道是否開放
+- **Cross-link 待補**：〈台灣公共衛生與防疫體系〉〈瘧疾根除〉〈連日清〉的延伸閱讀加本文
+
+### 台灣花磚 — 2026-12-23 write-tile 完成（EVOLVE）
+
+- **Article**: [knowledge/Culture/台灣花磚.md](../../knowledge/Culture/台灣花磚.md)
+- **Requested**: 2026-12-03 by 哲宇（花磚歷史＋花磚博物館其中一個段落，最優先）
+- **Pipeline**: REWRITE-PIPELINE-SINGLE（`e0e53c906b`），約 4,700 字、40 條腳註；四席分席審稿兩輪
+- **核心矛盾**：花磚是剛富起來的人家自己花錢貼給別人看的體面，今天留不留也得一家一家談
+- **Research**: [研究報告](../../reports/research/2026-12/台灣花磚.md)、[舊文 17 項問題](../../reports/research/2026-12/台灣花磚-errata.md)
+- **待追**：林園許家八幅磁磚畫的修復進度；各語譯本重翻
+
+### 直轄市山地原住民區長 — 2026-12-23 district-chiefs 完成（EVOLVE，查核後重寫）
+
+- **Article**: [knowledge/Politics/直轄市山地原住民區長.md](../../knowledge/Politics/直轄市山地原住民區長.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE，投影室一輪、正文室四輪（`c5b01ddb9c`、`509552b837`、`850ec0d46c`）
+- **核心矛盾**：區長由區民選出，自治財源由直轄市設算補助
+- **品質**：法條逐條對過法規資料庫，六區票數對過中選會；36 條腳註、4 張圖
+- **Research**: [研究報告](../../reports/research/2026-12/直轄市山地原住民區長.md)、[舊文錯誤對照](../../reports/research/2026-12/直轄市山地原住民區長-errata.md)
+- **待追**：12 個譯本仍是舊法條，等重翻；各市新算式的設算結果；手機版選舉表格太擠；〈九合一選舉是什麼〉有同類條號與時序錯誤待修
 
 ### 2026-12-22 台灣教育制度 EVOLVE＋五篇教育文補 PISA 2025 — maintainer-1222 歸檔（貢獻者 Zaious，PR #2590、#2589）
 
