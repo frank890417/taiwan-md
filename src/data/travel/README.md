@@ -26,3 +26,12 @@
 | `conflicts`    | 官方頁彼此不一致時，另一方的 `{claim, sourceUrl, sourceName, sourceAnchor}`                              |
 | `expires`      | 試辦截止日這類有明確期限的，`YYYY-MM-DD` 或 `null`                                                       |
 | `note`         | 給維護者的話，不渲染                                                                                     |
+
+## 版面（2026-12-22 起）
+
+- **章首跨頁**：`chapters/*/index.md` 的段落標題可以帶 `photo=<鍵>`，例 `## 交通 {#getting-around photo=mrt-nangang-exhibition-platform-2011 tile=travel-transit}`。有 `photo` 就用 `TravelOpener.astro`（母題磚＋段名＋照片），沒有就是一般段名。鍵要先登記在 `scene-photos.json`，查不到會讓打包失敗。
+- **`scene-photos.json` 的 `focus`**：可選，寫法同 CSS 的 `object-position`（例 `"50% 8%"`），照片被裁切時留住主體。
+- **場景卡排法看位置**：寬版第一張佔兩欄、最後一張整列橫放。改 md 順序前先想好哪一張適合放大、哪一張字最多。
+- **圖表顏色**：用 `src/styles/travel.css` 的 `--tv-cat-*`（分類）與 `--tv-seq-*`（由淺到深），深淺模式各有一套，不要寫死色碼。
+- **不要掛 `.bp-prose`**：那是總預算頁的 class，`budget.css` 會把它限成 70 字寬。兩邊權重相同，誰贏看樣式表載入順序，本機開發看起來正常、打包後內容欄卻從 960 縮成 733。旅遊頁的散文容器用 `.tv-prose`。
+- **驗收看打包後的 `dist/`**：上面那個問題在開發伺服器上看不出來，截圖與量測都要對 `dist/` 做。

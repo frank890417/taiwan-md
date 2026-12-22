@@ -128,8 +128,11 @@
     grid-column: 1;
     grid-row: 1 / -1;
     position: relative;
-    aspect-ratio: 2 / 1;
-    min-height: 100%;
+  }
+  .travel-page .tv-scenes .tv-scene:last-child .tv-scene-fig::before {
+    content: '';
+    display: block;
+    padding-top: 50%;
   }
   .travel-page .tv-scenes .tv-scene:last-child .tv-scene-img {
     position: absolute;
