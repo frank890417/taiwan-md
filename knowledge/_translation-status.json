@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:37:43+08:00",
-    "zhCommitHead": "e18a5d5bd3",
+    "lastUpdated": "2026-12-23T07:51:46+08:00",
+    "zhCommitHead": "156628e1e7",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1460,
-        "fresh": 1294,
+        "fresh": 1295,
         "stale": 8,
         "metadata_stale": 12,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "ja": {
@@ -36,50 +36,50 @@
       },
       "ko": {
         "total_zh": 1460,
-        "fresh": 1295,
+        "fresh": 1296,
         "stale": 8,
         "metadata_stale": 11,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "es": {
         "total_zh": 1460,
-        "fresh": 1294,
+        "fresh": 1295,
         "stale": 10,
         "metadata_stale": 10,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1460,
-        "fresh": 1295,
+        "fresh": 1296,
         "stale": 8,
         "metadata_stale": 11,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1460,
-        "fresh": 1295,
-        "stale": 13,
+        "fresh": 1296,
+        "stale": 12,
         "metadata_stale": 7,
         "missing": 145,
         "orphan": 0
       },
       "id": {
         "total_zh": 1460,
-        "fresh": 1280,
+        "fresh": 1281,
         "stale": 12,
         "metadata_stale": 21,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1460,
-        "fresh": 1298,
+        "fresh": 1299,
         "stale": 7,
         "metadata_stale": 9,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "hi": {
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1460,
-        "fresh": 1294,
-        "stale": 11,
+        "fresh": 1295,
+        "stale": 10,
         "metadata_stale": 9,
         "missing": 146,
         "orphan": 0
@@ -51461,20 +51461,18 @@
         "vi": {
           "path": "vi/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "5359669ce8",
-          "sourceContentHash": "sha256:af80f0616e9c061e",
-          "sourceBodyHash": "sha256:a2382584d5d27df7",
-          "translatedAt": "2026-12-04T19:33:05.360317+00:00",
+          "sourceCommitSha": "e0e53c906b",
+          "sourceContentHash": "sha256:bfb2a15605b728f2",
+          "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
+          "translatedAt": "2026-12-22T23:43:58.912614+00:00",
           "translationLastCommit": "fa2e462e",
           "translationLastModified": "2026-12-05T03:38:41+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 36263,
+          "bytes": 36806,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Art/taiwanese-architecture.md",
@@ -51533,20 +51531,18 @@
         "ar": {
           "path": "ar/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "5359669ce8",
-          "sourceContentHash": "sha256:af80f0616e9c061e",
-          "sourceBodyHash": "sha256:a2382584d5d27df7",
-          "translatedAt": "2026-12-04T19:24:09.685869+00:00",
+          "sourceCommitSha": "e0e53c906b",
+          "sourceContentHash": "sha256:bfb2a15605b728f2",
+          "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
+          "translatedAt": "2026-12-22T23:51:27.138678+00:00",
           "translationLastCommit": "257c561c",
           "translationLastModified": "2026-12-05T04:44:54+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 37034,
+          "bytes": 37638,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Art/taiwanese-architecture.md",
@@ -76345,7 +76341,20 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:14:48+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 34894,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwan-first-local-zika-case.md",
@@ -76364,13 +76373,52 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:14:53+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 35587,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:14:57+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 34417,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:15:00+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 35735,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-first-local-zika-case.md",
@@ -76389,10 +76437,36 @@
           "reason": "same-commit"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:15:05+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 38637,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:15:08+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 33363,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -106584,8 +106658,8 @@
           "sourceContentHash": "sha256:fa0240fa05a6fad2",
           "sourceBodyHash": "sha256:e0ca809b78af183b",
           "translatedAt": "2026-12-22T22:57:25.475204+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "156628e1",
+          "translationLastModified": "2026-12-23T07:37:43+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 48557,
@@ -250435,8 +250509,8 @@
           "sourceContentHash": "sha256:b3e05a536cb940c5",
           "sourceBodyHash": "sha256:c857e1d9c0a143e3",
           "translatedAt": "2026-12-22T21:54:12.946461+00:00",
-          "translationLastCommit": "3de24775",
-          "translationLastModified": "2026-12-19T18:14:10+08:00",
+          "translationLastCommit": "156628e1",
+          "translationLastModified": "2026-12-23T07:37:43+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 50124,
@@ -257949,11 +258023,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:28:48.752507+00:00",
-          "translationLastCommit": "c535adc1",
-          "translationLastModified": "2026-11-19T01:16:32+08:00",
+          "translationLastCommit": "156628e1",
+          "translationLastModified": "2026-12-23T07:37:43+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 47414,
+          "bytes": 47416,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
