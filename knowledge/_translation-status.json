@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T00:51:33+08:00",
-    "zhCommitHead": "0e928eaebd",
+    "lastUpdated": "2026-12-23T01:03:32+08:00",
+    "zhCommitHead": "77a5bcde7c",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1290,
-        "stale": 12,
+        "fresh": 1291,
+        "stale": 11,
         "metadata_stale": 12,
         "missing": 145,
         "orphan": 0
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1291,
-        "stale": 12,
+        "fresh": 1292,
+        "stale": 11,
         "metadata_stale": 11,
         "missing": 145,
         "orphan": 0
@@ -60709,18 +60709,18 @@
         "ko": {
           "path": "ko/Lifestyle/taiwan-education-system.md",
           "translatedFrom": "Lifestyle/台灣教育制度.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:f31b05f6ec817e0e",
-          "sourceBodyHash": "sha256:1a4718788413b7be",
-          "translatedAt": "2026-11-18T12:53:12.547935+00:00",
+          "sourceCommitSha": "c945399463",
+          "sourceContentHash": "sha256:fd1211ef4358ccf2",
+          "sourceBodyHash": "sha256:dce0017cb957510a",
+          "translatedAt": "2026-12-22T16:44:23.498283+00:00",
           "translationLastCommit": "e69af44d",
           "translationLastModified": "2026-11-18T21:16:55+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 24384,
+          "footnoteDefs": 35,
+          "bytes": 46656,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (35→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Lifestyle/taiwan-education-system.md",
@@ -60741,18 +60741,18 @@
         "fr": {
           "path": "fr/Lifestyle/taiwan-education-system.md",
           "translatedFrom": "Lifestyle/台灣教育制度.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:f31b05f6ec817e0e",
-          "sourceBodyHash": "sha256:1a4718788413b7be",
-          "translatedAt": "2026-10-09T03:21:05+08:00",
+          "sourceCommitSha": "c945399463",
+          "sourceContentHash": "sha256:fd1211ef4358ccf2",
+          "sourceBodyHash": "sha256:dce0017cb957510a",
+          "translatedAt": "2026-12-22T16:54:28.235615+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
-          "footnoteDefs": 11,
-          "bytes": 28094,
+          "footnoteDefs": 35,
+          "bytes": 53728,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (35→11)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Lifestyle/taiwan-education-system.md",
@@ -138048,8 +138048,8 @@
           "sourceContentHash": "sha256:ed9f49c19bed81ec",
           "sourceBodyHash": "sha256:36b071d60b539e4c",
           "translatedAt": "2026-12-22T16:16:47.571510+00:00",
-          "translationLastCommit": "5df31de8",
-          "translationLastModified": "2026-12-05T17:43:39+08:00",
+          "translationLastCommit": "77a5bcde",
+          "translationLastModified": "2026-12-23T00:51:33+08:00",
           "inferred": false,
           "footnoteDefs": 52,
           "bytes": 67325,
@@ -231522,11 +231522,11 @@
           "sourceContentHash": "sha256:d29547f679cb0cff",
           "sourceBodyHash": "sha256:618bc297fcca5fd3",
           "translatedAt": "2026-12-22T15:20:07.700966+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "77a5bcde",
+          "translationLastModified": "2026-12-23T00:51:33+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 90863,
+          "bytes": 90871,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
