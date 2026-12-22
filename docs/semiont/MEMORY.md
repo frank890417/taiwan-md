@@ -5,8 +5,8 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
-last_updated: 2026-12-22
-last_session: '2026-12-22-060607-twmd-data-refresh-am（索引 +1）'
+last_updated: 2026-12-23
+last_session: '2026-12-23-054017-twmd-routine-sync（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -366,3 +366,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-23 | 022155-district-chiefs | 直轄市山地原住民區長重寫上線：法條逐條重核，補上 2026 選舉結果與新補助算式 | 條號存在不等於內容對；引語對，導言也要回原文核 | [→](memory/2026-12-23-022155-district-chiefs.md) |
 | 2026-12-23 | 033643-write-tile | 〈台灣花磚〉重寫：舊文 17 項問題改正，博物館收成一節，換五張授權圖，分席審稿兩輪 | 事實席要拿原始檔，只給研究報告會把錯一路傳下去 | [→](memory/2026-12-23-033643-write-tile.md) |
 | 2026-12-23 | 034324-write-zika | 新文章〈台灣首例本土茲卡〉，進度截至 12-22；逐條開疾管署原稿，多輪乾淨 context 審稿 | 最順的句子常是作者補的因果 | [→](memory/2026-12-23-034324-write-zika.md) |
+| 2026-12-23 | 054017-twmd-routine-sync | 對賬零漂移；冒煙測試過期，八條 launchd 該交回 Desktop，但開關要真人核准被擋，沒改成，八條仍由 launchd 跑 | 回滾路徑要在無人值守時試過才算有 | [→](memory/2026-12-23-054017-twmd-routine-sync.md) |
