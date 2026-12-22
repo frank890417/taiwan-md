@@ -81,7 +81,7 @@ Su incorporación de temáticas LGTBQ al panorama del entretenimiento mainstream
 
 Desde los restaurantes nocturnos de Taitung hasta los cinco conciertos en el Gran Estadio, con globos flotando sobre la audiencia—la trayectoria de A-mei no sigue el guion estándar de la industria del entretenimiento taiwanés, sino que es la historia de una chica indígena que abrió un espacio mayor con su voz y dejó que todos entraran.
 
-**Lecturas complementarias**: [A-mei — Wikipedia](https://zh.wikipedia.org/wiki/張惠妹) ｜ 張雨生 (zh only) — productor espiritual de «Sisters»
+**Lecturas complementarias**: [A-mei — Wikipedia](https://zh.wikipedia.org/wiki/張惠妹) ｜ [Chang Yu-sheng](/es/people/chang-yu-sheng-singer/) — productor espiritual de «Sisters»
 
 ## Referencias
 
