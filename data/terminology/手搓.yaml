@@ -1,0 +1,32 @@
+id: 手搓
+category: internet
+subcategory: 網路與社群
+fork_type: C
+auto_convert: false # 「手搓湯圓」「手搓愛玉」是台灣也有的本義，不能整詞取代
+display:
+  taiwan: 手作 / 手工做的 / 自己做的
+  china: 手搓（手搓海報、手搓PPT）
+etymology:
+  origin: 本義是用手反覆搓揉，例如手搓湯圓。中國網路上的流行義是「不套現成模板、不靠 AI 一鍵生成，從頭自己做完」，例如手搓海報、手搓文案。《咬文嚼字》2026 年 12 月 1 日公布的年度十大流行語把「手搓」列在第二，小紅書也選它當 2026 年度關鍵詞。
+  taiwan_path: 本義台灣一直都有。流行義 2026 年底開始在 Threads 被注意到，有人問「在這個AI時代還能看到有人純『手搓』做的招牌」算不算中國用語，自己先想到的是手搓的愛玉。台灣講同一件事多半說手作、手工做、自己做。
+  china_path: 食品加工的手工動作 → 短影音的手工製作影片 → 與 AI 生成相對的「自己動手做」。
+  fork_point: '~2026'
+  fork_cause: 本義共有，流行義是中國網路新長出來的。
+usage:
+  example: 這塊招牌是老闆自己手工做的，沒有用 AI。
+  note: 「手搓湯圓」「手搓愛玉」照用。這一條只收「不靠 AI、自己做」的流行義。
+  taiwan_formal: false
+  taiwan_casual: false
+status: emerging
+notes: |
+  觀察詞：2026-12 由支語海巡第三期（issue #2579）回報。
+  誠信標註：台灣這邊目前看到的多半是有人指認或抱怨這個詞，還沒有找到台灣人把流行義當日常用詞的原文，所以寫成「剛開始被注意到」。
+  辭典：《重編國語辭典修訂本》沒有「手搓」這個詞目；「手作」有收，但釋義是工匠與技藝，不是今天「手作市集」的意思。
+sources:
+  - https://www.163.com/dy/article/LDJB8TJK0514R9KQ.html（北京青年報 2026-12-08：《咬文嚼字》十大流行語與釋義）
+  - https://www.d-arts.cn/article/article_info/key/MTIxNjU2ODY2MjOEuX1lr5ywcw.html（數藝網：小紅書 2026 年度關鍵詞）
+  - https://www.threads.com/@4kid0408/post/Dg-oGziHbEf（台灣網友提問）
+  - https://supertaste.tvbs.com.tw/travel/362970（台灣用例：華山市集「手作禮物」）
+  - https://github.com/frank890417/taiwan-md/issues/2579
+added: '2026-12-22'
+updated: '2026-12-22'

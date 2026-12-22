@@ -1,0 +1,30 @@
+id: 文明
+category: daily
+subcategory: 日常用語
+fork_type: F
+auto_convert: false # 同詞不同語感，盲目取代會改壞正確文字
+display:
+  taiwan: 文明（台灣本有詞）；講人的言行說有禮貌、有水準
+  china: 文明（文明行為、不文明行為、文明城市）
+etymology:
+  origin: 指人類社會發展出來的成果與狀態，例如科技文明、文明古國。這個意思台灣與中國都用。《兩岸常用詞典》另收「言行舉止有教養」一義，例句是「舉止文明」，沒有標地區。
+  taiwan_path: 台灣多半當名詞用，談的是時代、地區或社會。說一個人的言行，比較常說有禮貌、有公德心、有水準；沒做到就說沒水準、沒公德心。
+  china_path: 「文明」在中國是官方推行的行為規範。廣西 2019 年通過的《文明行為促進條例》有一整章叫「不文明行為治理」，公民規範裡列了排隊、不隨地吐痰、不大聲喧嘩，也寫「文明如廁」。
+  fork_cause: 同一個詞，中國多了一層由政府倡導、可以用來評價個人的用法。
+usage:
+  example: 他很有公德心，搭車都會排隊。
+  note: 「文明」整個詞台灣本來就有，不需要換掉。差別在拿它來評價一個人的行為。
+  taiwan_formal: true
+  taiwan_casual: true
+status: stable
+notes: |
+  讀者 c99388060 在 2026-12-14 建議收錄（issue #2465）：台灣的「文明」是中性名詞，中國常拿來誇人守規矩、有禮貌。
+  查證支持讀者對中國用法的觀察。台灣這邊要留一點餘地：「文明人」「舉止文明」台灣人也聽得懂、也有人用，差別在常不常用，以及有沒有官方規範在後面。
+  寫法比照〈素質〉。
+sources:
+  - https://www.moedict.tw/c/文明.json（《兩岸常用詞典》文明）
+  - https://www.fadada.com/article/detail-10890（《廣西壯族自治區文明行為促進條例》全文）
+  - https://crossing.cw.com.tw/article/7757（換日線 2017：台灣作者用「沒水準」評價言行）
+  - https://github.com/frank890417/taiwan-md/issues/2465
+added: '2026-12-22'
+updated: '2026-12-22'

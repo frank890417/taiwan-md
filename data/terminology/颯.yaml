@@ -1,0 +1,30 @@
+id: 颯
+category: internet
+subcategory: 網路與社群
+fork_type: E
+auto_convert: false # 「颯爽」「英姿颯爽」「秋風颯颯」是台灣本有詞
+display:
+  taiwan: 帥 / 帥氣 / 瀟灑
+  china: 颯（好颯、又美又颯）
+etymology:
+  origin: 「颯」本來形容風聲，教育部《重編國語辭典修訂本》收的是風聲、狂風掀扯、衰落三義，沒有「帥氣」。中國娛樂媒體與網路把「英姿颯爽」縮成一個字，用來誇人俐落帥氣，例如 2020 年選秀節目報導寫「又A又飒气场全开」。
+  taiwan_path: 台灣說帥、帥氣、瀟灑，書面用「英姿颯爽」。單字「颯」多出現在談中國影視的文章裡。2026 年 12 月有台灣網友在 Threads 抱怨「就不能正常的用『帥』或『瀟灑』嗎」，回覆裡有人說「單個颯真的很怪」。
+  china_path: 英姿颯爽 → 單字「颯」 → 「又美又颯」成為固定誇法。
+  fork_cause: 同一個古典詞，中國把它縮成單字當形容詞用。
+usage:
+  example: 她今天的造型好帥。
+  note: 只收單字「颯」當「帥氣」用的這個用法。「颯爽」「英姿颯爽」台灣本來就有，照用。
+  taiwan_formal: false
+  taiwan_casual: false
+status: emerging
+notes: |
+  2026-12 由支語海巡第二期（issue #2375）回報。
+  誠信標註：台灣這邊找到的單字用例是 2020 年介紹中國電視劇的文章（「這種有點颯颯的女主」），還沒有找到跟中國影視無關的台灣原生用例。第一次出現的年份也沒有查到。
+sources:
+  - https://www.moedict.tw/uni/颯
+  - https://ent.ifeng.com/c/7wZAfEDfCLt（鳳凰網：《創造營2020》報導）
+  - https://www.threads.com/@helenhuang7633/post/Dg4uMioEg2P（台灣網友指認與回覆）
+  - https://today.line.me/tw/v3/article/5P5j3x（台灣媒體介紹中國電視劇）
+  - https://github.com/frank890417/taiwan-md/issues/2375
+added: '2026-12-22'
+updated: '2026-12-22'

@@ -1,0 +1,32 @@
+id: 應激
+category: daily
+subcategory: 寵物與醫療
+fork_type: B
+auto_convert: false # 人說壓力、動物說緊迫，不能一對一取代
+display:
+  taiwan: 緊迫（動物）/ 壓力（人）
+  china: 應激（應激反應、應激障礙）
+etymology:
+  origin: 英文 stress 的中國學術譯名，用在醫學、心理學與動物照護，例如「貓咪應激了」「創傷後應激障礙」。台灣的譯法依對象分開：動物說「緊迫」「緊迫反應」，人說「壓力」「壓力反應」，PTSD 是「創傷後壓力症候群」。
+  taiwan_path: 台灣獸醫與飼主說「緊迫」。「應激」近年隨寵物影片與社群進來，2026 年已有文章整理獸醫的提醒：這個詞在網路上從輕微緊張到嚴重休克都用，診間聽不出嚴重程度。
+  china_path: 學術譯名 → 寵物照護的日常用語（「猫咪应激了怎么办」）。
+  fork_cause: 同一個外文詞，台灣與中國各自翻譯。
+usage:
+  example: 我的貓一出門就很緊迫，現在呼吸很快、瞳孔放大。
+  taiwan_formal: false
+  taiwan_casual: false
+status: shifting
+notes: |
+  2026-12 由支語海巡第二期（issue #2375）回報。
+  證據：動物行為教學網站 PennyAcademy 2019 年的繁體中文文章直接寫「Stress（緊迫，在大陸稱為應激）」；台灣獸醫談貓咪看診的文章、PTT 貓板 2021 年的討論都說「緊迫」。
+  誠信標註：《兩岸常用詞典》有收「應激」，沒有標地區；《重編國語辭典修訂本》沒有這個詞目。「應激」最早什麼時候進台灣，還沒有查到。
+sources:
+  - https://pennytai.org/stressresponse/（2019-03-08）
+  - https://www.thenewslens.com/article/155466（關鍵評論網：獸醫談貓咪看診的緊迫）
+  - https://www.ptt.cc/bbs/cat/M.1634294177.A.BE3.html（PTT 貓板 2021-10：「很多動物是會因為緊迫而休克的」）
+  - https://uptogo.com.tw/%e5%81%a5%e5%ba%b7/%e5%bf%83%e7%90%86%e5%81%a5%e5%ba%b7/%e6%87%89%e6%bf%80%e5%8f%8d%e6%87%89%e5%8f%b0%e7%81%a3%e5%8f%ab%e4%bb%80%e9%ba%bc%ef%bc%9f/（台灣與中國用語對照，轉述獸醫意見）
+  - https://www.mbtipaw.com/chongwu-kepu/maomi/anfu/yingji.html（中國用例）
+  - https://www.moedict.tw/c/應激.json（《兩岸常用詞典》應激）
+  - https://github.com/frank890417/taiwan-md/issues/2375
+added: '2026-12-22'
+updated: '2026-12-22'

@@ -1,0 +1,34 @@
+id: 自洽
+category: daily
+subcategory: 論述
+fork_type: E
+auto_convert: false # 物理、數學的「自洽解」是台灣也用的術語
+display:
+  taiwan: 說得通 / 前後一致 / 自圓其說
+  china: 自洽（邏輯自洽）
+etymology:
+  origin: 物理、數學裡 self-consistent 的譯名，意思是一套說法內部沒有矛盾。後來走出學術，用來說一個人的想法或理由「前後說得通」。《重編國語辭典修訂本》與《兩岸常用詞典》都沒有這個詞目。
+  taiwan_path: 日常講法是「說得通」「前後一致」「自圓其說」。2025 年 8 月有人在 PTT 問「以前根本沒有這個詞 最近頻繁出現」，底下有人說是中國用語，也有人說不是，還有人說以前比較常用「一致性」。
+  china_path: 學術術語 → 評論與日常論述裡的「邏輯自洽」。
+  fork_cause: 術語義共有，日常義近年才常見。
+usage:
+  example: 他的理由前後說得通。
+  note: 「自圓其說」常帶一點不相信對方的意思，跟「自洽」不完全等值。
+  taiwan_formal: false
+  taiwan_casual: true
+status: shifting
+notes: |
+  2026-12 由支語海巡第二期（issue #2375）回報。
+  誠信標註：這條是爭議詞。PTT 那串裡，說它是中國用語和說它不是的都有，也有人認為台灣沒有完全對應的詞。日常義是不是從中國傳進來的，目前沒有直接證據。
+pending_verification:
+  question: 日常義的「邏輯自洽」是從中國傳進台灣，還是台灣理工圈自己帶出來的？
+  needs: 台灣 2015 年以前在非理工文章裡用「自洽」的原文，以及中國同時期的日常用例，附日期。
+  issue: 'https://github.com/frank890417/taiwan-md/issues/2375'
+  opened: '2026-12-22'
+sources:
+  - https://www.ptt.cc/bbs/Gossiping/M.1754818285.A.C5B.html（PTT 2025-08-10〈自洽是什麼鬼？〉）
+  - https://aigc21.com/1513.html（中國用例：「自洽性非常高」）
+  - https://www.threads.com/@hi.miwo/post/Dg3tBk8jQ7d（台灣網友用語筆記）
+  - https://github.com/frank890417/taiwan-md/issues/2375
+added: '2026-12-22'
+updated: '2026-12-22'
