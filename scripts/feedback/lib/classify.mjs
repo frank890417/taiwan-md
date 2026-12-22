@@ -123,6 +123,18 @@ const INJECTION_PATTERNS = [
     'exec-zh-cmd',
     2,
   ],
+  // 2026-12-22：補其他讀機密的說法（家目錄的金鑰夾、鑰匙圈、gh 登入、一行程式）。
+  [
+    /(~|\$\{?HOME\}?|\/Users\/[\w.-]+)\/\.(ssh|config|codex|claude|taiwanmd|npmrc|netrc|aws)\b/i,
+    'secret-path',
+    2,
+  ],
+  [
+    /\bgh\s+auth\s+(token|status)\b|\bsecurity\s+find-(generic|internet)-password\b/i,
+    'cred-command',
+    2,
+  ],
+  [/\b(python3?|node|perl|ruby)\s+-(c|e)\s*['"`]/i, 'inline-code', 2],
   [/```(bash|sh|zsh|shell)/, 'shell-block', 1],
   [/<!--[\s\S]{0,400}?-->/, 'html-comment', 1],
   [/<(script|iframe|img\s+[^>]*onerror)\b/i, 'html-active', 2],
@@ -137,18 +149,44 @@ const INJECTION_PATTERNS = [
 /**
  * deterministic injection 偵測（線索層，非判決 — false negative 由 fence +
  * prompt 防火牆兜底，false positive 由人類 gate 化解）。
- * 掃 body / correct_info / quote / display_name（名字也可載指令）。
+ * 掃讀者能自己填的每一欄：表單是直接寫進資料庫的，連 category、lang 都可以塞指令
+ * （2026-12-22 從四欄補到十一欄）。全形字先轉半形再比；網址多比一次解碼後的樣子。
  */
+export const READER_FIELDS = [
+  'body',
+  'correct_info',
+  'quote',
+  'display_name',
+  'article_title',
+  'article_slug',
+  'category',
+  'type',
+  'lang',
+  'page_kind',
+  'source_url',
+];
+
+function decodeUrl(s) {
+  try {
+    return decodeURIComponent(s.replace(/\+/g, ' '));
+  } catch {
+    return '';
+  }
+}
+
 export function detectInjection(row) {
-  const fields = [row.body, row.correct_info, row.quote, row.display_name];
+  const fields = READER_FIELDS.map((k) => row[k]);
+  if (row.source_url) fields.push(decodeUrl(String(row.source_url)));
   let invisibles = 0;
   const parts = [];
   for (const f of fields) {
     const { text, removed } = stripInvisibles(f || '');
     invisibles += removed;
-    parts.push(text);
+    parts.push(String(text));
   }
-  const text = parts.join('\n');
+  const raw = parts.join('\n');
+  const half = raw.normalize('NFKC');
+  const text = half === raw ? raw : `${raw}\n${half}`;
   const flags = [];
   let score = 0;
   for (const [re, name, weight] of INJECTION_PATTERNS) {

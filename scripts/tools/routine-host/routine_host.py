@@ -22,9 +22,15 @@ launchd 這邊就安靜讓位（status=yielded，exit 0）；讀不到那份檔�
 所以 plist 可以先載入，Desktop 那條一停用就自動接手；回滾＝Desktop 改回 enabled，launchd 自動讓位。
 停用／重開 Desktop 條目由 twmd-routine-sync 依本工具的 `ready` 判斷執行（它是 Desktop session，叫得到排程器）。
 
+## 行程防護（guard.py）
+
+routine-hosts.json 每條的 guard.profile（沒寫＝watch）決定這一輪帶什麼 `--settings`：sealed＝沙盒＋hooks、
+watch＝只掛 hooks、off＝不掛。sealed 的自檢或沙盒不可用時整輪不跑（status=blocked），不退回無防護。
+跑完由 guard.py scan-run 掃對話紀錄與新 commit，有 critical 事件這輪記 `tripped`。
+
 ## 子命令
 
-    run <taskId>          launchd 呼叫的入口：守門 → 鎖 → 權杖 → claude -p → 每輪紀錄
+    run <taskId>          launchd 呼叫的入口：守門 → 鎖 → 防護 → 權杖 → claude -p → 掃描 → 每輪紀錄
     plan                  印每條 launchd routine 的 cron → StartCalendarInterval 與 model、逾時
     install [--dry-run]   寫 ~/Library/LaunchAgents/<label>.plist 並 launchctl bootstrap（已載入的先 bootout）
     uninstall <taskId>    bootout ＋ 刪 plist（回滾單條用）
@@ -33,6 +39,7 @@ launchd 這邊就安靜讓位（status=yielded，exit 0）；讀不到那份檔�
     ready <taskId>        exit 0＝launchd 這邊備妥（plist 已載入、權杖在、近 14 天冒煙測試過）
     live-entries          給 routine-live-normalize.py 合併的 live 條目（JSON）
     smoke                 經 launchd 跑一次 Haiku 冒煙測試（不碰 repo、不 commit）
+    guard-status          行程防護狀態（＝guard.py status --json，不含任何金鑰值）
     store-token           隱藏輸入存權杖到 token_files[0]（600 權限，不印任何字元）
 
 stdlib-only、Python 3.9 相容（launchd 用 /usr/bin/python3）。權杖絕不寫進 log、stdout 或紀錄。
@@ -49,6 +56,7 @@ import shutil
 import signal
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -70,6 +78,8 @@ LIMIT_RE = re.compile(r"usage limit|rate limit|limit reached|out of (extra )?usa
 AUTH_RE = re.compile(r"401|invalid (api key|bearer|token)|oauth|authenticat|expired|please run /login|not logged in", re.I)
 SMOKE_ID = "smoke"
 SMOKE_MAX_AGE_DAYS = 14
+GUARD = SCRIPT.parent / "guard.py"
+GUARD_PROFILES = ("sealed", "watch", "off")
 
 
 # ── 設定與 SSOT ──────────────────────────────────────────────────────────
@@ -354,6 +364,90 @@ def parse_claude_json(stdout_text):
     return {}
 
 
+# ── 行程防護 ─────────────────────────────────────────────────────────────
+
+def guard_conf(task_id, hosts):
+    g = (hosts["routines"].get(task_id) or {}).get("guard") or {}
+    return {"profile": g.get("profile", "watch"), "commands": list(g.get("commands", [])), "note": g.get("note", ""),
+            "task_id": task_id}
+
+
+def _load_guard():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("routine_guard", GUARD)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def sandbox_available():
+    """真的起一個最小沙盒。起不來（非 macOS、或已經在別的沙盒裡）就是不可用。"""
+    try:
+        r = subprocess.run(["/usr/bin/sandbox-exec", "-p", "(version 1)(allow default)", "/usr/bin/true"],
+                           capture_output=True, timeout=20)
+        return r.returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def guard_selftest_ok():
+    try:
+        r = subprocess.run(["/usr/bin/python3", str(GUARD), "selftest"], capture_output=True, timeout=120)
+        return r.returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def guard_blocker(guard):
+    """這一輪不能跑的理由；None＝可以跑。"""
+    if guard["profile"] not in GUARD_PROFILES:
+        return "guard: unknown profile"  # 打錯字不可以安靜變成沒防護
+    if guard["profile"] != "sealed":
+        return None
+    if not guard_selftest_ok():
+        return "guard: selftest failed"
+    if not sandbox_available():
+        return "guard: sandbox unavailable"
+    return None
+
+
+def write_guard_settings(guard):
+    """寫一份 600 的暫存 settings，回傳路徑。sealed 寫不出來就往上丟，watch 由呼叫端決定。"""
+    data = _load_guard().settings(guard["profile"], guard["commands"], REPO)
+    d = HOME / ".taiwanmd" / "guard"
+    d.mkdir(parents=True, exist_ok=True)
+    os.chmod(d, 0o700)
+    fd, path = tempfile.mkstemp(prefix="settings-", suffix=".json", dir=str(d))  # mkstemp 本來就是 600
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    return path
+
+
+def guard_scan(task_id, session_id, since):
+    """跑完之後掃一次。任何失敗都只記在結果裡，不可以讓這一輪的紀錄寫不出來。"""
+    cmd = ["/usr/bin/python3", str(GUARD), "scan-run", task_id, "--since", since]
+    if session_id:
+        cmd += ["--session", str(session_id)]
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+        out = json.loads(r.stdout)
+        return {"critical": int(out["critical"]), "events": int(out["events"]), "errors": int(out["errors"])}
+    except (OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError):
+        return {"critical": 0, "events": 0, "errors": 1, "failed": True}
+
+
+def append_run(rec):
+    """每輪一行，給 guard-status 算花費。寫不進去只出聲，不影響這一輪。"""
+    row = {k: rec.get(k) for k in ("id", "started_at", "ended_at", "duration_s", "status", "models_used", "total_cost_usd",
+                                   "num_turns", "guard_profile")}
+    try:
+        STATE_DIR.mkdir(parents=True, exist_ok=True)
+        with open(STATE_DIR / "runs.jsonl", "a", encoding="utf-8") as f:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    except OSError as e:
+        print(f"⚠️ runs.jsonl 寫不進去：{type(e).__name__}", file=sys.stderr)
+
+
 # ── run ─────────────────────────────────────────────────────────────────
 
 def _spawn(cmd, env, timeout_s, out_path, err_path):
@@ -386,8 +480,35 @@ def _spawn(cmd, env, timeout_s, out_path, err_path):
                 signal.signal(s, h)
 
 
-def run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args=()):
-    """依 token_files 順序試；額度或權杖問題且還沒動手（num_turns<=1）才換下一把。"""
+def run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args=(), guard=None):
+    """依 token_files 順序試；額度或權杖問題且還沒動手（num_turns<=1）才換下一把。
+
+    guard 是 guard_conf() 的結果；None 或 off＝不帶 --settings（冒煙測試走這條）。
+    """
+    settings_path, guard_env = None, {}
+    if guard and guard["profile"] != "off":
+        guard_env = {"TAIWANMD_GUARD_PROFILE": guard["profile"], "TAIWANMD_ROUTINE_ID": guard["task_id"],
+                     "TAIWANMD_GUARD_COMMANDS": json.dumps(guard["commands"], ensure_ascii=False)}
+        try:
+            settings_path = write_guard_settings(guard)
+        except Exception as e:  # noqa: BLE001 — 只記類型
+            if guard["profile"] == "sealed":
+                return {"status": "blocked", "note": f"guard settings failed: {type(e).__name__}", "exit_code": 78}
+            print(f"⚠️ 防護設定寫不出來（{type(e).__name__}），watch 照跑", file=sys.stderr)
+            guard["profile_effective"] = "none"
+        else:
+            extra_args = ("--settings", settings_path, *extra_args)
+    try:
+        return _run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args, guard_env)
+    finally:
+        if settings_path:
+            try:
+                os.unlink(settings_path)
+            except OSError:
+                pass
+
+
+def _run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args, guard_env):
     claude = find_claude()
     if not claude:
         return {"status": "blocked", "note": "claude CLI not found", "exit_code": 69}
@@ -402,8 +523,10 @@ def run_claude(prompt, model, timeout_s, hosts, log_dir, stamp, extra_args=()):
     for i, (tpath, tok) in enumerate(tokens):
         env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "CLAUDE_CODE_OAUTH_TOKEN")}
         env.update({"PATH": PATH_ENV, "LANG": "en_US.UTF-8", "GIT_TERMINAL_PROMPT": "0",
-                    "CLAUDE_CODE_OAUTH_TOKEN": tok, "TAIWANMD_ROUTINE_HOST": "launchd"})
-        cmd = [claude, "-p", prompt, "--model", model, "--permission-mode", "bypassPermissions",
+                    "CLAUDE_CODE_OAUTH_TOKEN": tok, "TAIWANMD_ROUTINE_HOST": "launchd"}, **guard_env)
+        # sealed 不能用 bypassPermissions：那個模式會讓沙盒的網路白名單失效（guard.py SEALED_MODE）
+        mode = "dontAsk" if guard_env.get("TAIWANMD_GUARD_PROFILE") == "sealed" else "bypassPermissions"
+        cmd = [claude, "-p", prompt, "--model", model, "--permission-mode", mode,
                "--output-format", "json", *extra_args]
         left = max(60, int(deadline - time.time()))
         rc, timed_out = _spawn(cmd, env, left, out_path, err_path)
@@ -532,6 +655,8 @@ def cmd_run(task_id):
     record_path = STATE_DIR / f"{task_id}.json"
     base = {"id": task_id, "host": "launchd", "machine": os.uname().nodename, "model_requested": spec["model"],
             "timeout_s": spec["timeout_s"], "started_at": now_iso()}
+    guard = guard_conf(task_id, hosts)
+    base["guard_profile"] = guard["profile"]
 
     ok, reason = should_run(task_id, hosts)
     if not ok:
@@ -553,11 +678,21 @@ def cmd_run(task_id):
         if not spec["prompt"].exists():
             rec = dict(base, status="blocked", exit_code=66, note=f"prompt missing: {spec['prompt'].name}", ended_at=now_iso())
             write_json(record_path, rec)
+            append_run(rec)
             return 66
+        why = guard_blocker(guard)
+        if why:
+            rec = dict(base, status="blocked", exit_code=78, note=why, ended_at=now_iso())
+            write_json(record_path, rec)
+            append_run(rec)
+            print(f"{rec['ended_at']} [{task_id}] ⛔ blocked：{why}")
+            return 78
         prompt = strip_frontmatter(spec["prompt"].read_text(encoding="utf-8")).strip()
+        if guard["note"]:
+            prompt += "\n\n---\n\n## 宿主說明\n\n（由 routine-hosts.json 附上；跟上文衝突時以這段為準）\n\n" + guard["note"]
         write_json(record_path, dict(base, status="running", pid=os.getpid()))
         t0 = time.time()
-        res = run_claude(prompt, spec["model"], spec["timeout_s"], hosts, log_dir, stamp)
+        res = run_claude(prompt, spec["model"], spec["timeout_s"], hosts, log_dir, stamp, guard=guard)
         rec = dict(base, **res)
         rec.update({"ended_at": now_iso(), "duration_s": int(time.time() - t0),
                     "log_json": str(log_dir / f"{stamp}.json"), "log_err": str(log_dir / f"{stamp}.err")})
@@ -568,7 +703,16 @@ def cmd_run(task_id):
                 # 結束碼是 0，但交接沒有落進 git：記 partial，讓 status／live-entries／runs.tsv 讀得到
                 rec["status"] = "partial"
                 rec["note"] = f"memory {mc['state']}（handle {mc['handle']}）"
+        if guard.get("profile_effective"):
+            rec["guard_profile"] = guard["profile_effective"]
+        if guard["profile"] != "off" and rec["status"] != "blocked":
+            rec["guard_scan"] = guard_scan(task_id, rec.get("session_id"), base["started_at"])
+            if rec["guard_scan"]["critical"]:
+                rec["status_before_trip"] = rec["status"]
+                rec["status"] = "tripped"
+                rec["note"] = f"guard: {rec['guard_scan']['critical']} critical（看 guard-status）"
         write_json(record_path, rec)
+        append_run(rec)
         prune_logs(log_dir)
         with open(LOG_ROOT / "runs.tsv", "a", encoding="utf-8") as f:
             f.write("\t".join(str(x) for x in (rec["ended_at"], task_id, rec["status"], rec.get("exit_code"),
@@ -894,6 +1038,8 @@ def main(argv):
         return cmd_smoke()
     if cmd == "smoke-run":
         return cmd_smoke_run()
+    if cmd == "guard-status":
+        return subprocess.run(["/usr/bin/python3", str(GUARD), "status", "--json"]).returncode
     if cmd == "store-token":
         return cmd_store_token()
     print(__doc__)
