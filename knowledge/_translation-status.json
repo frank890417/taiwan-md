@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:34:34+08:00",
-    "zhCommitHead": "5e98a2ec7b",
+    "lastUpdated": "2026-12-23T07:37:43+08:00",
+    "zhCommitHead": "e18a5d5bd3",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -28,10 +28,10 @@
       },
       "ja": {
         "total_zh": 1460,
-        "fresh": 1293,
+        "fresh": 1294,
         "stale": 4,
         "metadata_stale": 17,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "ko": {
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1460,
-        "fresh": 1295,
-        "stale": 10,
+        "fresh": 1296,
+        "stale": 9,
         "metadata_stale": 8,
         "missing": 147,
         "orphan": 0
@@ -76348,7 +76348,20 @@
           "status": "missing"
         },
         "ja": {
-          "status": "missing"
+          "path": "ja/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:14:51+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 36451,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "status": "missing"
@@ -106539,8 +106552,8 @@
           "sourceContentHash": "sha256:fa0240fa05a6fad2",
           "sourceBodyHash": "sha256:e0ca809b78af183b",
           "translatedAt": "2026-12-22T22:50:04.591383+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "e18a5d5b",
+          "translationLastModified": "2026-12-23T07:34:34+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 42995,
@@ -106679,18 +106692,18 @@
         "ru": {
           "path": "ru/Politics/indigenous-district-chief-system.md",
           "translatedFrom": "Politics/直轄市山地原住民區長.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:529adc4e4a8cd340",
-          "sourceBodyHash": "sha256:4dad7b27d2c04ae8",
-          "translatedAt": "2026-07-30T22:54:37+08:00",
+          "sourceCommitSha": "850ec0d46c",
+          "sourceContentHash": "sha256:fa0240fa05a6fad2",
+          "sourceBodyHash": "sha256:e0ca809b78af183b",
+          "translatedAt": "2026-12-22T23:25:13.622881+00:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 34,
-          "bytes": 62879,
+          "footnoteDefs": 36,
+          "bytes": 70469,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (36→34)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Politics/indigenous-district-chief-system.md",
@@ -250390,8 +250403,8 @@
           "sourceContentHash": "sha256:b3e05a536cb940c5",
           "sourceBodyHash": "sha256:c857e1d9c0a143e3",
           "translatedAt": "2026-12-22T21:46:12.935576+00:00",
-          "translationLastCommit": "2c23ddcf",
-          "translationLastModified": "2026-12-22T13:16:29+08:00",
+          "translationLastCommit": "e18a5d5b",
+          "translationLastModified": "2026-12-23T07:34:34+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 52156,
@@ -257904,11 +257917,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:25:54.169141+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "e18a5d5b",
+          "translationLastModified": "2026-12-23T07:34:34+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 42076,
+          "bytes": 42078,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
