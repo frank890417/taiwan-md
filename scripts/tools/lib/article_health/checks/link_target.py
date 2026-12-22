@@ -383,6 +383,18 @@ def check(target: FileTarget, config: dict[str, Any]) -> Iterator[Violation]:
         if m.start() in casing_positions:
             continue
         path = m.group(1).rstrip("/")
+        if path.startswith("/knowledge/") and path.count("/") >= 3:
+            line, col = _line_col(body, m.start())
+            yield Violation(
+                check=CHECK_NAME,
+                severity=Severity.INFO,
+                message=f"連結使用 /knowledge/ 來源檔路徑：{path}。請核對正式文章網址及語版。",
+                line=line,
+                col=col,
+                snippet=_snippet(body, m.start(), m.end()),
+                editorial_ref=EDITORIAL_REF,
+            )
+            continue
         if not _looks_like_article_path(path):
             continue
         resolved, suggestions, status = _resolve_path(path, valid)
