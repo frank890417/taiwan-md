@@ -1,16 +1,16 @@
 {
-  "totalArticles": 17212,
+  "totalArticles": 17227,
   "totalCategories": 15,
-  "estimatedContributors": 87,
-  "totalTags": 9391,
+  "estimatedContributors": 88,
+  "totalTags": 9418,
   "categories": [
     {
       "name": "people",
-      "count": 4210
+      "count": 4216
     },
     {
       "name": "society",
-      "count": 1809
+      "count": 1810
     },
     {
       "name": "culture",
@@ -30,7 +30,7 @@
     },
     {
       "name": "geography",
-      "count": 1195
+      "count": 1196
     },
     {
       "name": "technology",
@@ -42,15 +42,15 @@
     },
     {
       "name": "art",
-      "count": 689
+      "count": 690
     },
     {
       "name": "nature",
-      "count": 556
+      "count": 561
     },
     {
       "name": "music",
-      "count": 506
+      "count": 507
     },
     {
       "name": "politics",
@@ -148,39 +148,39 @@
     }
   ],
   "languageDistribution": {
-    "es": 1312,
-    "hi": 1312,
-    "ko": 1312,
-    "en": 1313,
+    "es": 1314,
+    "hi": 1314,
+    "ko": 1314,
+    "en": 1314,
     "pt": 1314,
-    "ja": 1313,
+    "ja": 1314,
     "vi": 1314,
-    "de": 1312,
+    "de": 1315,
     "fr": 1314,
-    "ru": 1311,
-    "zh-TW": 1459,
-    "id": 1312,
+    "ru": 1313,
+    "zh-TW": 1460,
+    "id": 1313,
     "ar": 1314
   },
-  "lastUpdated": "2026-12-21T22:04:40.384Z",
-  "stars": 1308,
-  "forks": 201,
-  "zhPages": 1457,
+  "lastUpdated": "2026-12-22T22:04:53.300Z",
+  "stars": 1309,
+  "forks": 202,
+  "zhPages": 1458,
   "languagePages": {
-    "zh-TW": 1457,
-    "en": 1313,
-    "ja": 1313,
-    "ko": 1312,
-    "es": 1312,
+    "zh-TW": 1458,
+    "en": 1314,
+    "ja": 1314,
+    "ko": 1314,
+    "es": 1314,
     "fr": 1314,
     "vi": 1314,
-    "id": 1312,
+    "id": 1313,
     "pt": 1314,
-    "hi": 1312,
+    "hi": 1314,
     "ar": 1314,
-    "ru": 1311,
-    "de": 1312
+    "ru": 1313,
+    "de": 1315
   },
-  "enPages": 1313,
-  "totalPages": 1457
+  "enPages": 1314,
+  "totalPages": 1458
 }

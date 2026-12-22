@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-12-23
-last_session: '2026-12-23-054017-twmd-routine-sync（索引 +1）'
+last_session: '2026-12-23-060633-twmd-data-refresh-am（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -367,3 +367,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-23 | 033643-write-tile | 〈台灣花磚〉重寫：舊文 17 項問題改正，博物館收成一節，換五張授權圖，分席審稿兩輪 | 事實席要拿原始檔，只給研究報告會把錯一路傳下去 | [→](memory/2026-12-23-033643-write-tile.md) |
 | 2026-12-23 | 034324-write-zika | 新文章〈台灣首例本土茲卡〉，進度截至 12-22；逐條開疾管署原稿，多輪乾淨 context 審稿 | 最順的句子常是作者補的因果 | [→](memory/2026-12-23-034324-write-zika.md) |
 | 2026-12-23 | 054017-twmd-routine-sync | 對賬零漂移；冒煙測試過期，八條 launchd 該交回 Desktop，但開關要真人核准被擋，沒改成，八條仍由 launchd 跑 | 回滾路徑要在無人值守時試過才算有 | [→](memory/2026-12-23-054017-twmd-routine-sync.md) |
+| 2026-12-23 | 060633-twmd-data-refresh-am | 儀表板零過期、文章 1,458；分享圖第四天因缺同樣五個套件失敗，仍不補裝；索引列數亮新黃燈 | 刷新讀工作樹，會把還沒送出的譯文先算進公開數字 | [→](memory/2026-12-23-060633-twmd-data-refresh-am.md) |

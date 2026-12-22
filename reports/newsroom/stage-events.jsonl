@@ -1101,3 +1101,27 @@
 {"ts": "2026-12-19T22:05:04Z", "slug": "inbox:首例本土茲卡 NEW — 台灣監測二十三年來第一次", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-19T22:05:04Z", "slug": "2027立委補選", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-19T22:05:04Z", "slug": "inbox:民眾黨與黃國昌 NEW — 連任主席、藍白談 2028（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "write", "status": "staged", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣花磚", "stage": "ship", "status": "done", "source": "observed", "sha": "57308e8cbe60"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "直轄市山地原住民區長", "stage": "ship", "status": "done", "source": "observed", "sha": "0949c7c396fd"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣首例本土茲卡", "stage": "ship", "status": "done", "source": "observed", "sha": "ddc7f0ae5ea7"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣教育制度", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣教育制度", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "台灣教育制度", "stage": "ship", "status": "done", "source": "observed", "sha": "acb5bee06b90"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "inbox:台北上海雙城論壇 NEW — 一個城市對城市的論壇怎麼走到今天（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "inbox:驗票 NEW — 只差一百多票的時候，票會被重新數一次", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-22T22:05:21Z", "slug": "inbox:貢獻者薄稿加深 batch EVOLVE — 八篇 INBOX 題目已由投稿補上", "stage": "inbox", "status": "pending", "source": "observed"}

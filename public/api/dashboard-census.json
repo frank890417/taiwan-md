@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "generator": "scripts/tools/article-census.py",
-  "head": "e65fc4417",
+  "head": "d33ec87f0",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1457,
+  "n": 1458,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-24",
-      "end": "2026-12-22",
+      "start": "2026-11-25",
+      "end": "2026-12-23",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,24 +38,24 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 20, "C": 890, "D": 219 },
-  "curation_counts": { "none": 141, "incubating": 1313, "verified": 3 },
-  "curation_reason_counts": { "none": 604, "unverified": 597, "thin": 112 },
-  "cover_counts": { "local": 567, "none": 890 },
-  "c_subtypes": { "C3": 774, "C2": 101, "C1": 15 },
+  "tier_counts": { "A": 5, "B": 21, "C": 888, "D": 219 },
+  "curation_counts": { "none": 141, "incubating": 1314, "verified": 3 },
+  "curation_reason_counts": { "none": 604, "unverified": 598, "thin": 112 },
+  "cover_counts": { "local": 570, "none": 888 },
+  "c_subtypes": { "C3": 772, "C2": 101, "C1": 15 },
   "distribution": {
     "all": {
-      "n": 1448,
+      "n": 1449,
       "cjk": {
-        "p5": 1298,
+        "p5": 1297,
         "p10": 1572,
         "p25": 2248,
         "p33": 2657,
         "p50": 3596,
-        "p75": 4749,
+        "p75": 4746,
         "p90": 5792,
-        "n": 1448,
-        "mean": 3721.5
+        "n": 1449,
+        "mean": 3722.4
       },
       "fn_defs": {
         "p5": 0,
@@ -65,72 +65,72 @@
         "p50": 13,
         "p75": 19,
         "p90": 33,
-        "n": 1448,
-        "mean": 16.0
+        "n": 1449,
+        "mean": 16.1
       }
     },
     "walked_rewrite": {
-      "n": 442,
+      "n": 445,
       "cjk": {
         "p5": 1668,
         "p10": 2020,
-        "p25": 3160,
-        "p33": 3719,
+        "p25": 3164,
+        "p33": 3765,
         "p50": 4634,
-        "p75": 5972,
+        "p75": 5933,
         "p90": 7328,
-        "n": 442,
-        "mean": 4734.6
+        "n": 445,
+        "mean": 4736.2
       },
       "fn_defs": {
         "p5": 5,
         "p10": 8,
         "p25": 11,
         "p33": 14,
-        "p50": 20,
+        "p50": 21,
         "p75": 35,
-        "p90": 51,
-        "n": 442,
-        "mean": 25.9
+        "p90": 52,
+        "n": 445,
+        "mean": 26.0
       }
     },
     "no_evidence": {
-      "n": 824,
+      "n": 810,
       "cjk": {
         "p5": 1262,
         "p10": 1470,
-        "p25": 2008,
-        "p33": 2414,
-        "p50": 3306,
-        "p75": 4516,
+        "p25": 2020,
+        "p33": 2433,
+        "p50": 3311,
+        "p75": 4523,
         "p90": 4969,
-        "n": 824,
-        "mean": 3331.4
+        "n": 810,
+        "mean": 3342.3
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 3,
+        "p10": 4,
         "p25": 8,
         "p33": 9,
         "p50": 12,
         "p75": 15,
         "p90": 20,
-        "n": 824,
-        "mean": 12.3
+        "n": 810,
+        "mean": 12.4
       }
     },
     "incubating": {
-      "n": 1313,
+      "n": 1314,
       "cjk": {
-        "p5": 1288,
+        "p5": 1280,
         "p10": 1539,
         "p25": 2206,
         "p33": 2657,
-        "p50": 3663,
-        "p75": 4760,
+        "p50": 3669,
+        "p75": 4759,
         "p90": 5780,
-        "n": 1313,
-        "mean": 3730.6
+        "n": 1314,
+        "mean": 3731.5
       },
       "fn_defs": {
         "p5": 0,
@@ -140,33 +140,33 @@
         "p50": 13,
         "p75": 19,
         "p90": 33,
-        "n": 1313,
-        "mean": 16.1
+        "n": 1314,
+        "mean": 16.2
       }
     },
     "recent_45d": {
-      "n": 295,
+      "n": 293,
       "cjk": {
         "p5": 1288,
-        "p10": 2145,
-        "p25": 3885,
-        "p33": 4243,
-        "p50": 4508,
-        "p75": 4840,
+        "p10": 2256,
+        "p25": 3916,
+        "p33": 4249,
+        "p50": 4523,
+        "p75": 4843,
         "p90": 5301,
-        "n": 295,
-        "mean": 4189.7
+        "n": 293,
+        "mean": 4210.8
       },
       "fn_defs": {
         "p5": 2,
-        "p10": 6,
+        "p10": 7,
         "p25": 12,
         "p33": 13,
         "p50": 14,
         "p75": 17,
         "p90": 21,
-        "n": 295,
-        "mean": 14.8
+        "n": 293,
+        "mean": 15.1
       }
     }
   },
@@ -448,9 +448,42 @@
         "cover": "local",
         "cjk": 4716,
         "fn": 14
+      },
+      {
+        "path": "knowledge/Politics/直轄市山地原住民區長.md",
+        "title": "直轄市山地原住民區長：區民選出來的首長，市政府撥下來的錢",
+        "category": "Politics",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 36、字數 4561",
+        "cover": "local",
+        "cjk": 4561,
+        "fn": 36
       }
     ],
     "D": [
+      {
+        "path": "knowledge/People/陳樹菊.md",
+        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
+        "cover": "none",
+        "cjk": 1504,
+        "fn": 13
+      },
+      {
+        "path": "knowledge/People/蕭上農.md",
+        "title": "蕭上農：從遊戲 PM 到 INSIDE 創辦人，台灣網路圈的里長伯",
+        "category": "People",
+        "curation": null,
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1788、零媒體、段落 28 段／中位 33 字",
+        "cover": "none",
+        "cjk": 1788,
+        "fn": 9
+      },
       {
         "path": "knowledge/People/魏哲家.md",
         "title": "魏哲家：1953年，交大電子到耶魯博士到台積電董事長暨總裁",
@@ -463,15 +496,15 @@
         "fn": 5
       },
       {
-        "path": "knowledge/People/陳樹菊.md",
-        "title": "陳樹菊：一個台東菜販，用五十年菜錢捐出數千萬的慈善人生",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1504、零媒體、段落 26 段／中位 45 字",
+        "path": "knowledge/Economy/台灣企業：和碩聯合.md",
+        "title": "和碩聯合科技：替蘋果組 iPhone、替任天堂組 Switch 的代工廠",
+        "category": "Economy",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "3 軸弱：腳註 5、零媒體、段落 50 段／中位 42 字",
         "cover": "none",
-        "cjk": 1504,
-        "fn": 13
+        "cjk": 2999,
+        "fn": 5
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -846,17 +879,6 @@
         "cover": "none",
         "cjk": 2211,
         "fn": 7
-      },
-      {
-        "path": "knowledge/Economy/台灣企業：和碩聯合.md",
-        "title": "和碩聯合科技：替蘋果組 iPhone、替任天堂組 Switch 的代工廠",
-        "category": "Economy",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 5、零媒體、段落 50 段／中位 42 字",
-        "cover": "none",
-        "cjk": 2999,
-        "fn": 5
       },
       {
         "path": "knowledge/Economy/台灣企業：廣達電腦.md",
@@ -2135,17 +2157,6 @@
         "fn": 0
       },
       {
-        "path": "knowledge/People/蕭上農.md",
-        "title": "蕭上農：從遊戲 PM 到 INSIDE 創辦人，台灣網路圈的里長伯",
-        "category": "People",
-        "curation": null,
-        "curationReason": null,
-        "reason": "3 軸弱：字數 1788、零媒體、段落 28 段／中位 33 字",
-        "cover": "none",
-        "cjk": 1788,
-        "fn": 9
-      },
-      {
         "path": "knowledge/People/蕭敬騰.md",
         "title": "蕭敬騰",
         "category": "People",
@@ -2980,13 +2991,14 @@
     "knowledge/Technology/地震預警系統.md",
     "knowledge/Technology/報禁解除.md",
     "knowledge/People/田馥甄.md",
-    "knowledge/People/魏哲家.md",
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/People/陳樹菊.md",
-    "knowledge/Society/台灣邦交國與國際外交.md",
+    "knowledge/People/蕭上農.md",
+    "knowledge/People/魏哲家.md",
     "knowledge/Geography/台灣五大地形與地理結構.md",
-    "knowledge/Culture/人間雜誌.md",
+    "knowledge/Society/台灣邦交國與國際外交.md",
     "knowledge/Nature/台灣藍鵲.md",
+    "knowledge/Economy/台灣企業：和碩聯合.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
@@ -3038,6 +3050,7 @@
     "knowledge/Culture/中秋.md",
     "knowledge/Culture/中華職棒.md",
     "knowledge/Culture/九天玄女信仰.md",
+    "knowledge/Culture/人間雜誌.md",
     "knowledge/Culture/伊斯蘭教在台灣.md",
     "knowledge/Culture/傳統節慶與慶典.md",
     "knowledge/Culture/兩廳院.md",
@@ -3132,7 +3145,6 @@
     "knowledge/Economy/台灣企業：台塑集團.md",
     "knowledge/Economy/台灣企業：台泥.md",
     "knowledge/Economy/台灣企業：台達電子.md",
-    "knowledge/Economy/台灣企業：和碩聯合.md",
     "knowledge/Economy/台灣企業：國泰金控.md",
     "knowledge/Economy/台灣企業：大立光電.md",
     "knowledge/Economy/台灣企業：奇美實業.md",
@@ -3321,7 +3333,6 @@
     "knowledge/Lifestyle/台灣回收與資源循環文化.md",
     "knowledge/Lifestyle/台灣垃圾車音樂.md",
     "knowledge/Lifestyle/台灣捷運發展史.md",
-    "knowledge/Lifestyle/台灣教育制度.md",
     "knowledge/Lifestyle/台灣機車文化.md",
     "knowledge/Lifestyle/台灣騎樓文化與街景.md",
     "knowledge/Lifestyle/台灣髮型介紹.md",
@@ -3529,7 +3540,6 @@
     "knowledge/People/蔡阿信.md",
     "knowledge/People/蔡阿嘎.md",
     "knowledge/People/蔣為文.md",
-    "knowledge/People/蕭上農.md",
     "knowledge/People/蕭敬騰.md",
     "knowledge/People/蕭煌奇.md",
     "knowledge/People/蕭美琴.md",
@@ -3613,7 +3623,6 @@
     "knowledge/Politics/政治獻金透明度.md",
     "knowledge/Politics/村里長制度.md",
     "knowledge/Politics/洋流.md",
-    "knowledge/Politics/直轄市山地原住民區長.md",
     "knowledge/Politics/總統的寵物.md",
     "knowledge/Politics/罷免制度.md",
     "knowledge/Politics/議員制度.md",
@@ -4918,11 +4927,11 @@
     "knowledge/Culture/台灣花磚.md": {
       "c": "local",
       "cr": true,
-      "i": 2,
-      "il": 2,
+      "i": 5,
+      "il": 5,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/Culture/台灣茶文化.md": {
@@ -10656,13 +10665,13 @@
       "f": 0
     },
     "knowledge/Lifestyle/台灣教育制度.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 5,
+      "d": 5,
       "f": 0
     },
     "knowledge/Lifestyle/台灣機車文化.md": {
@@ -16006,13 +16015,13 @@
       "f": 0
     },
     "knowledge/Politics/直轄市山地原住民區長.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 2,
+      "d": 2,
       "f": 0
     },
     "knowledge/Politics/立法院不分區立委.md": {
@@ -16864,6 +16873,16 @@
       "m": 0,
       "d": 0,
       "f": 0
+    },
+    "knowledge/Society/台灣首例本土茲卡.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 1
     },
     "knowledge/Society/台灣體育發展與奧運.md": {
       "c": "local",
