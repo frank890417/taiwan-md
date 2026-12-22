@@ -359,6 +359,7 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-22 | 083614-semiont-heartbeat | 額度 🔴 reserve 只補平 32 個 commit 與記帳，不查核；資料檔 stash 衝突取上游版本；甦醒檔讀到 wake:END，測驗三題全對 | 補平時 stash 回放的衝突，資料產物取上游 | [→](memory/2026-12-22-083614-semiont-heartbeat.md) |
 | 2026-12-22 | 090248-twmd-maintainer-daily | 俄文版六篇把台南譯成天津 66 處改回；根目錄 npm audit 小版本修掉；合併八個投稿 PR | 指南寫對了不等於輸出對，要有閘門拿譯文對原文 | [→](memory/2026-12-22-090248-twmd-maintainer-daily.md) |
 | 2026-12-22 | 143536-semiont-heartbeat | 額度 🔴 reserve 只修一件交接：韓文麵食篇把「川味」寫成天津的音，七處改回；main 的 npm audit 紅燈與冒煙測試過期只記下 | reserve 下做交接指名的小修就好 | [→](memory/2026-12-22-143536-semiont-heartbeat.md) |
+| 2026-12-23 | 050200-twmd-embeddings-nightly | 語意索引 13 語 17,082 向量 0 fail、verify PASS、commit d33ec87f08 已推上 origin；pull 因分岔與 babel 暫存檔被拒，build 讀落後 24 commit 的樹 | 前景 pull 遇分岔加 dirty 樹會被拒，先確認狀態再 build；build 只反映它讀到的那一刻的 knowledge | [→](memory/2026-12-23-050200-twmd-embeddings-nightly.md) |
 | 2026-12-22 | 223944-article-triage | 文章待寫清單盤點：19 條早已上線的補歸檔、三條過期切角改寫、第一波三篇與八份 brief | 清單裡有一成是已經寫完的，選題前先跟文章庫對一次 | [→](memory/2026-12-22-223944-article-triage.md) |
 | 2026-12-22 | 230334-maintainer-manual | 合併八個 PR、修好並關閉四個 issue；其餘整理成十七題決定表；重翻主權用詞退步檢查上線（只報告） | 譯者逐句走原文，回報的事實疑點要優先看 | [→](memory/2026-12-22-230334-maintainer-manual.md) |
 | 2026-12-22 | 230438-travel-visual | 旅遊手冊線上內容欄被總預算頁樣式縮窄兩週，修好並優化一輪；評圖沒過門檻，哲宇核准整版上線 | 視覺驗收對打包後的成品做，量測全綠也要看圖 | [→](memory/2026-12-22-230438-travel-visual.md) |
