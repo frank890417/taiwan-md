@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-09-09T15:32:33+08:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:30:32.641346+00:00'
 ---
 
 # Kerajinan Tradisional Taiwan dan Warisan Budaya Takberwujud: Pengakuan Institusional Tiba, Sistem Magang Hilang
@@ -216,31 +216,30 @@ Sisi lain dari kalimat ini adalah: yang tidak berinovasi hari ini, tidak ada eso
 
 ---
 
-## Kakek Cucu Bersama Melapisi Kapur
+## Kakek dan Cucu Bersama-sama Menyapu Tembok Putih
 
-Desember 2022 ketika Su Ching-liang berusia 87 tahun diakui, cucunya Su Chien-ming baru saja mendapatkan sertifikat pengrajin tradisional Kementerian Budaya. Tahun itu kakek cucu bersama-sama mengerjakan proyek renovasi puncak menara Museum Sejarah Kota Kaohsiung. Su Ching-liang berusia 86 tahun pergi ke lokasi untuk mengarahkan, Su Chien-ming yang muda melapisi kapur, memperbaiki genteng. [^1]
+Pada Desember 2022, tahun di mana Su Ching-liang berusia 87 tahun diakui, cucunya Su Chien-ming baru saja memperoleh kualifikasi pengrajin tradisional dari Kementerian Kebudayaan. Tahun itu kakek dan cucu bersama-sama mengerjakan proyek perbaikan atap menara Museum Sejarah Kota Kaohsiung. Su Ching-liang yang berusia 86 tahun datang ke lokasi proyek untuk memberikan bimbingan, sedangkan Su Chien-ming yang masih muda menyapu tembok putih dan memperbaiki genting. [^1]
 
-Wang Ching-shuang berusia seratus (lahir 1922, masih hidup 2025) menciptakan 5-6 jam setiap hari. Anaknya Wang Hsien-min (王賢民), Wang Hsien-chih (王賢志) mengambil alih, cucunya Wang Chun-wei (王峻偉) adalah generasi ketiga. Keluarga tiga generasi adalah minoritas yang tidak membiarkan sistem magang putus di antara keluarga pengrajin. Wang Hsien-min menyampaikan kata-kata ayahnya:
+Wang Ching-shuang yang berusia seratus tahun (lahir 1922, masih hidup pada 2025) menciptakan karya 5-6 jam setiap hari. Anak-anaknya Wang Hsien-min dan Wang Hsien-chih mengambil alih, cucunya Wang Chun-wei adalah generasi ketiga. Keluarga pengrajin tiga generasi ini adalah salah satu sedikitnya yang tidak membiarkan sistem magang terputus. Wang Hsien-min mengutip kata-kata ayahnya:
 
-> "Untuk melakukan seni lakuer dengan baik, Anda harus hidup cukup lama." [^29]
+> "Untuk menguasai seni cat kayu, harus hidup lebih lama." [^29]
 
-"Untuk melakukan seni lakuer dengan baik, Anda harus hidup cukup lama" versi Taiwan-nya adalah "untuk membuat sistem dengan baik, Anda harus membuatnya dengan cepat." Taiwan baru memasukkan teknik pelestarian ke UU Warisan Budaya pada 2005, 50 tahun lebih lambat dari Jepang; baru melepaskan warisan budaya takberwujud menjadi 5 kategori besar pada 2016, 13 tahun lebih lambat dari Konvensi UNESCO 2003. Hukum ada, namun orang-orang yang masih hidup dan bisa melakukannya, masih bisa mengajar, terbatas jumlahnya. Su Ching-liang meninggal enam bulan setelah diakui, Huang Tu-shan meninggal 10 tahun setelah diakui, mereka berdua generasi 1925-35. Generasi 1945-65 bagaimana? Ketika sistem magang runtuh pada 1970an mereka baru akan belajar, sebagian besar mengubah profesi.
+Versi Taiwan dari kalimat "Untuk menguasai seni cat kayu, harus hidup lebih lama" adalah "Untuk membuat sistem yang baik, harus segera bertindak." Taiwan baru memasukkan teknologi pelestarian ke dalam Undang-Undang Aset Budaya pada 2005, terlambat 50 tahun dibanding Jepang; baru memecah aset budaya tak berwujud menjadi 5 kategori besar pada 2016, terlambat 13 tahun dibanding Konvensi UNESCO 2003. Undang-undang sudah ada, namun orang yang masih hidup, masih bisa membuat, dan masih bisa mengajar terbatas jumlahnya. Su Ching-liang meninggal dunia setengah tahun setelah diakui, Huang Tu-shan meninggal 10 tahun setelah diakui, mereka keduanya dari generasi 1925-1935. Bagaimana dengan generasi 1945-1965? Saat sistem magang runtuh pada 1970-an, mereka baru hendak belajar magang, mayoritas beralih profesi.
 
-Kluster masih ada. Tanah masih ada. Pohon kamper akan terus tumbuh. Hutan bambu akan terus berkembang. Namun sistem magang membutuhkan dua orang berhadapan muka, guru membimbing tangan dalam tangan memperbaiki kesalahan kembali. Ketika cucu Su Ching-liang melapisi lapisan kapur itu di puncak menara, di bawah lapisan kapur itu adalah salah satu rantai yang sangat sedikit dari kerajinan tradisional Taiwan yang belum putus.
+Permukiman masih ada. Tanah masih ada. Kayu kamper masih tumbuh. Bambu masih berkecambah. Namun sistem magang memerlukan dua orang berhadapan, guru mengoreksi kesalahan secara langsung tangan dalam tangan. Saat cucu Su Ching-liang menyapu tembok putih di atas menara, di bawah lapisan tembok putih itu, terdapat salah satu rantai yang masih utuh dari kerajinan tradisional Taiwan.
 
-Daftar semakin panjang, orang yang bisa mengajar semakin sedikit. Lain kali masuk ke toko kreativ, melihat setiap produk di belakangnya ada nama seseorang Harta Karun Manusia, di belakang nama itu mungkin masih ada orang, mungkin juga tidak ada lagi.
-
----
-
-**Bacaan Tambahan:**
-
-- [Celupan Indigo](/id/culture/taiwan-indigo-dyeing) — Dari komoditas ekspor dinasti Qing hingga hampir punah pada 1940, sejarah lengkap kerajinan indigo yang hari ini mengalami revitalisasi sendiri di Sanxia, Miaoli, Taiping, dan Qingliао
-- [Kain Bunga Taiwan](/id/culture/taiwan-floral-fabric) — Perjalanan identitas kain merah Hakka dari produk pabrik era Jepang menjadi simbol budaya domestik
-- [Payung Kertas](/id/culture/taiwan-paper-umbrella) — Rute transformasi payung kertas Meinong dari produk kegunaan sehari-hari untuk mencegah hujan menjadi karya seni
-- [Topi Jerami](/id/culture/bamboo-hat-craft) — Kerajinan tekstil jerami dan peralatan perwakilan pertanian tradisional Taiwan
-- [Perayaan dan Peringatan Tradisional](/id/culture/traditional-festivals-and-celebrations) — Kerajinan adalah pembawa materi acara (perahu kertas spiral garam untuk pembakaran api Yanshui, kuil kursi dewa untuk perjalanan Mazu)
+Daftar semakin panjang, orang yang mampu mengajar semakin sedikit. Kapan pun Anda masuk ke toko kreatif, melihat di balik setiap produk ada nama manusia harta karun budaya, di balik nama itu, mungkin masih ada orang, mungkin sudah tidak ada lagi.
 
 ---
+
+**Bacaan Lanjutan**:
+
+- [Pewarnaan Indigo](/id/culture/taiwan-indigo-dyeing) — Pewarnaan indigo dari komoditas ekspor besar masa Dinasti Qing hingga hampir punah pada 1940, kini bangkit kembali di Sanxia, Miaoli, Taiping, dan Chingliao dengan sejarah kerajinan yang lengkap
+- [Kain Bunga Taiwan](/id/culture/taiwan-floral-fabric) — Perjalanan identitas kain bunga merah Hakka dari produk pabrik masa penjajahan Jepang hingga simbol budaya lokal
+- [Payung Kertas](/id/culture/taiwan-paper-umbrella) — Jalur transformasi payung kertas Meinong dari barang keperluan sehari-hari menahan hujan hingga menjadi karya seni
+- [Topi Kerucut](/id/culture/bamboo-hat-craft) — Anyaman rumput lampit dan perwakilan kerajinan pedesaan Taiwan
+- [Perayaan dan Upacara Tradisional](/id/culture/traditional-festivals-and-celebrations) — Kerajinan sebagai wujud material perayaan (kertas rakitan Pesta Leburan Semut Garam, kereta dewa ziarah Mazu)
+- [Ubin Bunga Taiwan](/id/culture/taiwan-flower-tiles) — Ubin berkilap warna-warni masa penjajahan Jepang yang menggantikan sebagian jiannian dan ukiran, serta lukisan ubin tangan para mestre jiannian
 
 ## Sumber Gambar
 

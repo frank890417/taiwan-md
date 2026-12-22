@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:51:46+08:00",
-    "zhCommitHead": "156628e1e7",
+    "lastUpdated": "2026-12-23T07:53:52+08:00",
+    "zhCommitHead": "3caab2699b",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1460,
-        "fresh": 1276,
+        "fresh": 1277,
         "stale": 23,
         "metadata_stale": 15,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "ar": {
@@ -51535,8 +51535,8 @@
           "sourceContentHash": "sha256:bfb2a15605b728f2",
           "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
           "translatedAt": "2026-12-22T23:51:27.138678+00:00",
-          "translationLastCommit": "257c561c",
-          "translationLastModified": "2026-12-05T04:44:54+08:00",
+          "translationLastCommit": "3caab269",
+          "translationLastModified": "2026-12-23T07:51:47+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 37638,
@@ -76469,7 +76469,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-23T05:15:11+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 73894,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
@@ -258119,11 +258132,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:20:32.694322+00:00",
-          "translationLastCommit": "59bf6b68",
-          "translationLastModified": "2026-11-19T01:13:18+08:00",
+          "translationLastCommit": "3caab269",
+          "translationLastModified": "2026-12-23T07:51:47+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 55644,
+          "bytes": 55646,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
