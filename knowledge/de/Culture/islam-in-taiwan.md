@@ -1,16 +1,16 @@
 ---
-title: 'Islam in Taiwan: A Mosaic of Faith from Quanzhou Ancestors to Three Hundred Thousand Migrant Workers'
-description: 'With over 300,000 Muslims in Taiwan in 2025, the Islamic imprint on this island spans four centuries. From ancestral taboos in Lukang (Taiwan) to Eid celebrations at Taipei Station, Taiwan is undergoing a religious reconstruction from "hidden origins" to "foreign homeland."'
+title: 'Islam in Taiwan: Vom Quanzhou-Vorfahren bis zum Glaubensmosaik von 300.000 Arbeitsmigranten'
+description: 'Im Jahr 2025 überschreitet die muslimische Bevölkerung Taiwans die Marke von 300.000 Menschen – ein islamisches Erbe, das sich über vier Jahrhunderte erstreckt.'
 date: 2026-04-28
 category: 'Culture'
 tags:
   [
     'Islam',
-    'Muslim',
-    'Migrant Workers',
-    'Quanzhou Surname Guo',
-    'Taixi Ding Surname',
-    'Taiwanese History',
+    'Muslime',
+    'Arbeitsmigranten',
+    'Guo-Clan in Lukang',
+    'Ding-Clan in Taixi',
+    'Geschichte Taiwans',
   ]
 subcategory: '宗教與民俗'
 author: 'idlccp1984'
@@ -21,85 +21,83 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'thin'
 translatedFrom: 'Culture/伊斯蘭教在台灣.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:95c297a5e630bb43'
-sourceBodyHash: 'sha256:dbceb7d9f3f49bcd'
-translatedAt: '2026-11-05T14:52:31.563035+00:00'
+sourceCommitSha: '016ffd73c2'
+sourceContentHash: 'sha256:9789914f3ad36b5c'
+sourceBodyHash: 'sha256:2a45d5487040f373'
+translatedAt: '2026-12-22T22:45:48+08:00'
 ---
 
-> **30-Sekunden-Überblick:** Der Islam in Taiwan ist keine fremde Kultur, sondern ein alter Gedanke, der tief im Blut dieser Insel verwurzelt ist. Von den Nachfahren aus Quanzhou, die mit Zheng Chenggong am Ende der Ming-Dynastie nach Taiwan kamen, bis zu den 260.000 indonesischen muslimischen Arbeitskräften, die heute das langfristige Pflegedienst und die Fischerei in Taiwan stützen – dieser Glaube hat eine fantastische Reise vom Verschwinden durch Assimilation zur vielfältigen Entfaltung hinter sich.
+> **30-Sekunden-Überblick:** Der Islam in Taiwan ist keine fremde Kultur, sondern eine alte Erinnerung, die tief im Blut der Insel verwurzelt ist. Von den Nachfahren der „Hui-Ding“ aus Quanzhou, die mit Zheng Chenggong im späten Ming- und frühen Qing-Zeitalter nach Taiwan kamen, bis hin zu den heute 260.000 indonesischen muslimischen Arbeitsmigranten, die die Langzeitpflege und Fischerei in Taiwan stützen – dieser Glaube hat in Taiwan eine faszinierende Reise von der Assimilation bis zur vielfältigen Entfaltung hinter sich gebracht.
 
-Im Jahr 1994 betrat ein Gelehrter aus Quanzhou, Fujian, das Land von Taixi, Yunlin. Er war überrascht festzustellen, dass dieses ländliche Fischerdorf mit dem Großnamen „Ding“ eine zweihundertjährige Abstammungslinie zu den muslimischen Familien aus Chenzhou in Quanzhou aufwies.[^1] Dies ist kein Einzelfall; in Guo Cuo, Lukang, Changhua, verehren die Bewohner Gu Ziyi, haben aber bei den Ahnenritualen das seltsame Tabu, Schweinefleisch nicht zu opfern.[^2] Diese Nachfahren der „Huimin“ (muslimische Chinesen), die von der Geschichte vergraben wurden, und die indonesischen Arbeitskräfte, die heute in der Halle des Taipei Bahnhofs beten, erschaffen gemeinsam das authentischste Bild des Islam in Taiwan.
+Im Jahr 1994 betrat der Gelehrte Zhuang Jinghui aus Quanzhou, Fujian, das Land in Taixi, Yunlin. Er stellte überrascht fest, dass dieses abgelegene Fischerdorf, in dem der Nachname „Ding“ weit verbreitet ist, eine über zweihundert Jahre unterbrochene Blutsverwandtschaft mit muslimischen Familien aus Chenhai, Quanzhou, aufwies. [^1] Dies ist kein Einzelfall: In der Beitou-Guo-Siedlung in Lukang, Changhua, verehren die Bewohner Guo Ziyi, pflegen jedoch bei Ahnenopfern das ungewöhnliche Tabu, kein Schweinefleisch darzubieten. [^2] Diese durch die Geschichte in Vergessenheit geratenen Nachfahren der „Hui-Min“ (muslimische Bevölkerungsgruppe) und die heute im Bahnhofsbereich von Taipeh betenden indonesischen Migranten fügen zusammen das wahrhaftige Bild des Islam in Taiwan zusammen.
 
-### Das verschwundene „Huiding“: Der islamische Code, verborgen im Ahnenkult
+### Die verschwundenen „Hui-Ding“: Islamische Codes in der Ahnenverehrung
 
-Die erste Welle des Islams in Taiwan erreichte die Insel bereits im 17. Jahrhundert. Unter den Soldaten und Zivilisten, die mit Zheng Chenggong nach Taiwan kamen, gab es zahlreiche Nachfahren aus Quanzhou, wobei die „Guo“ (weiße) und die „Chenzhou Ding“-Familien am bekanntesten sind.[^3]
+Die erste Welle des Islam erreichte Taiwan bereits im 17. Jahrhundert. Unter den Soldaten und Zivilisten, die mit Zheng Chenggong nach Taiwan kamen, befanden sich zahlreiche Nachfahren der muslimischen Bevölkerung aus Quanzhou, wobei die Familien „Baiqi Guo“ und „Chenhai Ding“ am bekanntesten waren. [^3]
 
-Die Vorfahren dieser Familien waren oft arabische oder persische Kaufleute, die während der Yuan-Dynastie nach Quanzhou kamen. Aufgrund von Kriegen wie den „Yisi Basi“ am Ende der Yuan-Dynastie und der ausländischen Feindseligkeit zu Beginn der Ming-Dynastie wurden sie gezwungen, ihre Namen zu verbergen und in ländlichen Gebieten zu siedeln.[^4] Nach ihrer Ankunft in Taiwan verschwand ihr Glaube allmählich unter dem Einfluss der mächtigen閩南 (Minnan)-Han-Kultur.
+Die Vorfahren dieser Familien waren meist arabische oder persische Händler, die während der Yuan-Dynastie nach Quanzhou gekommen waren. Aufgrund der Unruhen am Ende der Yuan-Dynastie (Yisabaixi-Kriege) und der Ausgrenzungspolitik zu Beginn der Ming-Dynastie waren sie gezwungen, ihre Identität zu verbergen und in ländliche Gebiete umzusiedeln. [^4] Nach ihrer Ankunft in Taiwan „trocknete“ ihr Glaube unter dem starken Einfluss der Minnan-Han-Kultur allmählich aus.
 
-📝 Notiz des Kurators: Ein Glauben kann verschwinden, aber ein Tabu wird zu einem genetischen Gedächtnis, das auf dem Esstisch und am Altar verbleibt.
+📝 _Anmerkung des Kurators: Glauben mag verschwinden, aber Tabus werden zu genetischen Erinnerungen, die auf dem Esstisch und dem Ahnenaltar fortbestehen._
 
-Die heutigen Familien mit dem Namen Guo in Lukang und Ding in Taixi praktizieren größtenteils keinen Islam mehr und verehren Ahnen wie die Han-Chinesen. Dennoch sind Spuren der Geschichte hartnäckig:
+Die heutigen Guo-Familien in Lukang und Ding-Familien in Taixi praktizieren meist keinen Islam mehr und betreiben wie die Han-Chinesen Ahnenverehrung mit Räucherstäbchen. Dennoch sind die Spuren der Geschichte hartnäckig:
 
-- **Guo Cuo, Lukang**: Einige Clans opfern bei den Ahnenritualen kein Schweinefleisch und haben sogar Hausregeln, die „kein Schweinefleisch essen“ vorschreiben, obwohl sie die religiöse Bedeutung nicht mehr kennen.[^5]
-- **Ding-Clan in Taixi**: Sie werden als „Aladdin von Taixi“ bezeichnet. Ihr Vorfahre Ding Su zog im Qianlong-Jahrhundert aus Chenzhou nach Taiwan, und das Stammbuch erwähnt ausdrücklich ihre westliche Abstammung.[^6]
+- **Guo-Siedlung in Lukang**: Einige Familienmitglieder bieten bei Ahnenopfern kein Schweinefleisch an und haben sogar Familienregeln, „kein Schweinefleisch zu essen“, obwohl sie die religiöse Bedeutung dahinter nicht mehr kennen. [^5]
+- **Ding-Clan in Taixi**: Sie werden als „Taixi Aladdin“ bezeichnet; ihr Vorfahre Ding Su wanderte während der Qianlong-Ära von Chenhai, Quanzhou, nach Taiwan aus. Die Genealogie dokumentiert explizit ihre Herkunft aus dem Westen (Xiyu). [^6]
 
-„15 Schüler des Sportkurses, ich gehöre zur hinteren Gruppe, Qilin gehört zur vorderen Gruppe.“[^7] Diese Suche nach Identität und Zugehörigkeit existiert auch in einer anderen Form unter den Nachfahren der Huimin in Taiwan – sie entdecken durch ihre Wurzelreise die Verbindung zu fernen westlichen Gebieten neu.
+Einige Nachfahren der Hui-Min haben im Zuge ihrer Suche nach den Wurzeln die Verbindung zu ihrem fernen westlichen Erbe wiederentdeckt.
 
-### Die zweite und dritte Welle: Von Generälen zur Pflegekräfte
+### Die zweite und dritte Welle: Von Generälen zu Pflegekräften
 
-Im Jahr 1949 brachte die Regierung der Republik China (Taiwan) eine zweite Welle muslimischer Einwanderer mit sich. Diese Gruppe von etwa zwanzig „Mandarin-Muslimen“ bestand hauptsächlich aus Militär-, Regierungs- und Angestelltenpersonal, wobei Bai Chongxi als der bekannteste ist.[^3] Sie gründeten die erste Moschee in Taiwan auf der Lisui Street in Taipei und verwandelten den Islam von einer „verborgenen Hausregel“ in eine „institutionalisierte Religion“.
+Im Jahr 1949 brachte die Flucht der Nationalregierung nach Taiwan die zweite Welle muslimischer Einwanderer. Diese etwa 20.000 „sprachkundigen Muslime“ waren überwiegend Angehörige des Militärs, der Verwaltung oder des Bildungswesens; der bekannteste unter ihnen war Verteidigungsminister Bai Chongxi. [^3] Sie errichteten in der Lishui-Straße in Taipeh die erste Moschee Taiwans und transformierten den Islam von einer „verborgenen Familienregel“ zu einer „institutionalisierten Religion“.
 
-Doch was den Islam in den Straßen Taiwans wirklich „sichtbar“ machte, waren die dritte Welle Einwanderer ab den 1990er Jahren: die Arbeitskräfte aus Südostasien.
+Was den Islam jedoch tatsächlich „sichtbar“ in den Straßen Taiwans machte, war die dritte Welle der Einwanderung ab den 1990er Jahren: Arbeitsmigranten aus Südostasien.
 
-| Gruppenkategorie                    | Statistik (2025) | Hauptursprung                    | Soziale Rolle                               |
-| :---------------------------------- | :--------------- | :------------------------------- | :------------------------------------------ |
-| **Ausländische Muslime**            | ca. 260.000      | Indonesien, Malaysia             | Hausangestellte, Fischer, Fabrikarbeiter    |
-| **Lokale Muslime**                  | ca. 50.000       | Nachfahren von 1949; Konvertiten | Fachleute, Beamte, Geschäftsleute           |
-| **Halal-zertifizierte Restaurants** | 264              | Über ganz Taiwan verteilt        | Gastronomie und Infrastruktur für das Leben |
+| Bevölkerungsgruppe                  | Statistik (2025) | Hauptursprung                    | Soziale Rolle                       |
+| :---------------------------------- | :--------------- | :------------------------------- | :---------------------------------- |
+| **Ausländische Muslime**            | ca. 260.000      | Indonesien, Malaysia             | Hauspflege, Fischerei, Fabrikarbeit |
+| **Lokale Muslime**                  | ca. 50.000       | Nachfahren von 1949, Konvertiten | Fachkräfte, Beamte, Wirtschaft      |
+| **Halal-zertifizierte Restaurants** | 264              | Taiwanweit verteilt              | Tourismus & Infrastruktur           |
 
-Datenquelle: Ministerien für auswärtige Angelegenheiten und Innere Angelegenheiten (2025) [^8][^9]
+Datenquelle: Statistiken des Außenministeriums und des Innenministeriums (2025) [^7][^8]
 
-### Die Schwarz-Weiß-Muster des Taipei Bahnhofs: Eine Oase der Fremden
+### Das Schachbrettmuster des Bahnhofs Taipeh: Eine spirituelle Oase für Fremde
 
-Zu jedem Ramadan füllt sich der schwarz-weiße Boden des Taipei Bahnhofs mit indonesischen Muslimen in farbenfroher Kleidung. Dies löste früher Kontroversen aus, aber für Arbeitskräfte wie Desin ist dies ihr einziger „Heimatort“ in Taiwan.[^10]
+An jedem Eid al-Fitr ist der schwarz-weiß karierte Boden in der Bahnhofshalle von Taipeh mit indonesischen Muslimen in farbenfroher Kleidung besetzt. Dies löste einst die Kontroverse über eine „Besetzung des Bahnhofs“ aus, doch für Migranten wie Desin ist dies ihr einziges „Zuhause“ in Taiwan. [^9]
 
-„Der Nordbahnhof hat im Interesse der Arbeitskräfte eine Moschee und Wegweiser im Erdgeschoss hinzugefügt, damit Muslime bei ihren Gebeten nicht mehr versteckt in einer Ecke beten müssen.“[^10] Dieser Kampf um Raum und Ermächtigung spiegelt den Wandel der Einstellung der taiwanesischen Gesellschaft zum Islam wider.
+„Um den Bahnhof für Migranten freundlicher zu gestalten, wurden im Untergeschoss Gebetsräume und Hinweisschilder hinzugefügt, damit Muslime beim Gebet nicht mehr in Ecken versteckt bleiben müssen.“ [^9] Dieser Kampf um Raum und Teilhabe spiegelt den Wandel der gesellschaftlichen Einstellung Taiwans gegenüber dem Islam wider.
 
-📝 Notiz des Kurators: Der Fortschritt einer Stadt wird nicht daran gemessen, wie viele Wolkenkratzer sie hat, sondern ob sie eine Gebetmatte unterbringen kann.
+📝 _Anmerkung des Kurators: Der Fortschritt einer Stadt bemisst sich nicht an der Anzahl ihrer Wolkenkratzer, sondern daran, ob sie Platz für eine Gebetsmatte bietet._
 
-Doch Herausforderungen bestehen weiterhin. Im Jahr 2010 gab es einen Skandal, bei dem Arbeitgeber indonesische Muslime zwangen, Schweinefleisch zu essen, was internationale Aufmerksamkeit erregte.[^11] Selbst im Jahr 2025 sind Moscheen in ganz Taiwan noch selten; viele Hausangestellte können aufgrund ihrer Arbeitsbedingungen nicht am Freitag zum Gebet gehen.[^12]
+Dennoch bleiben Herausforderungen bestehen. Im Jahr 2010 gab es einen Skandal, bei dem Arbeitgeber indonesische Muslime zwangen, Schweinefleisch zu essen, was internationale Aufmerksamkeit erregte. [^10] Selbst im Jahr 2025 ist die Anzahl der Moscheen in ganz Taiwan gering, und viele Pflegekräfte können aufgrund ihrer Arbeitszeiten es schwer haben, am Freitag (Jumu'ah) eine Moschee aufzusuchen. [^11]
 
 ### Fazit: Der Neumond auf der Insel
 
-Von Quanzhou nach Taixi, von Jakarta nach Taipei – die Geschichte des Islams in Taiwan ist eine Epopée über „Anpassung“ und „Beharrlichkeit“. Einige wenige taiwanesische Vorfahren versteckten ihren Glauben aus Überlebensgründen, während die heutigen Arbeitskräfte ihre Frömmigkeit im Fremden erblühen lassen.
+Von Quanzhou nach Taixi, von Jakarta nach Taipeh – die Geschichte des Islam in Taiwan ist ein Epos über „Anpassung“ und „Beharrlichkeit“. Während die Vorfahren einiger weniger Taiwaner ihren Glauben zum Überleben verbergen mussten, versuchen heutige Migranten, das Licht ihres Glaubens in der Fremde leuchten zu lassen.
 
-Wenn wir auf der Straße Pfleger sehen, die ältere Menschen spazieren gehen lassen und einen Hijab tragen, ist das nicht nur ein Beitrag zur Arbeitskraft, sondern auch das neueste Puzzleteil des vierhundertjährigen islamischen Mosaiks dieser Insel. Die Muslime in Taiwan sind nicht mehr nur „Nachfahren der Huimin“ oder „ausländische Arbeitskräfte“; sie sind ein sanfter und zugleich widerstandsfähiger Neumond inmitten der multikulturellen Vielfalt dieses Landes.
+Wenn wir auf der Straße eine Pflegekraft mit Hijab sehen, die einen älteren Menschen spazieren führt, ist das nicht nur ein Zuzug von Arbeitskräften, sondern das neueste Teil eines vierhundertjährigen islamischen Mosaiks auf dieser Insel. Die Muslime in Taiwan sind nicht mehr nur „Nachfahren der Hui-Min“ oder „ausländische Arbeitskräfte“ – sie sind der sanfteste und zugleich widerstandsfähigste Neumond im multikulturellen Gefüge dieses Landes.
 
 ---
 
 **Referenzen:**
 
-[^1]: [Huiding-Geschichte - Taixi Kulturstiftung](http://www.taisi.org.tw/page/about/index.aspx?kind=57) — Details siehe Originalquelle
+[^1]: [Geschichte der Hui-Ding - Taixi Cultural and Educational Foundation](http://www.taisi.org.tw/page/about/index.aspx?kind=57) — Details siehe ergänzende Informationen im Originallink.
 
-[^2]: [Guo-Familie in Lukang ist auch viele Weiqi Guo, Nachkommen der Semeh (Sogdianer) - Threads](https://www.threads.com/@yaobinkuo/post/C9uSTWgp8J0) — Details siehe Originalquelle
+[^2]: [Viele Guo-Familien in Lukang sind auch Baiqi-Guo, Nachfahren der Semu-Leute - Threads](https://www.threads.com/@yaobinkuo/post/C9uSTWgp8J0) — Details siehe ergänzende Informationen im Originallink.
 
-[^3]: [Sehen wir die Muslime in Taiwan: Chung Fu von National Taiwan University verfolgt den Weg des Islams in die chinesische Gesellschaft - Human/Island](https://humanityisland.nccu.edu.tw/chungfuchang/) — Details siehe Originalquelle
+[^3]: [Muslimen in Taiwan sehen: Chang Chung-fu (NCCU) verfolgt die Spuren des Islam in der chinesischen Gesellschaft - Humaniora • Insel](https://humanityisland.nccu.edu.tw/chungfuchang/) — Details siehe ergänzende Informationen im Originallink.
 
-[^4]: [Chenzhou Ding Clan Mausoleum – Huai-Han-Integration, Glück und Harmonie - Provinz Fujian Kulturamt](http://wwj.wlt.fujian.gov.cn/wwzy/wwgy/zsgzlm/202512/t20251218_7047835.htm) — Details siehe Originalquelle
+[^4]: [Chenhai Ding-Clan Ahnenhalle – Verschmelzung von Hui und Han, Glück und Harmonie - Fujian Provincial Cultural Relics Bureau](http://wwj.wlt.fujian.gov.cn/wwzy/wwgy/zsgzlm/202512/t20251218_7047835.htm) — Details siehe ergänzende Informationen im Originallink.
 
-[^5]: [Studie über die Grenzen der islamischen Entwicklung in Taiwan - Projektbericht des Ministeriums für Bildung](https://ws-proj.moe.edu.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTgwL3JlbGZpbGUvMTMzOTEvMzQyOS82ZThkMmUyZS04NDc2LTQzMjctYWM1Yi0xNzc0ZjZjMGJiOTQucGRm&n=MDcwMS1Eci0wMjAtMDAxLWkucGRm) — Details siehe Originalquelle
+[^5]: [Studie über die Grenzen der Entwicklung des Islam in Taiwan - Projektbericht des Bildungsministeriums](https://ws-proj.moe.edu.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTgwL3JlbGZpbGUvMTMzOTEvMzQyOS82ZThkMmUyZS04NDc2LTQzMjctYWM1Yi0xNzc0ZjZjMGJiOTQucGRm&n=MDcwMS1Eci0wMjAtMDAxLWkucGRm) — Details siehe ergänzende Informationen im Originallink.
 
-[^6]: [Ding-Clan ist muslimische Nachkommen aus Arabien, siedelten im Ende der Yuan-Dynastie in Chenzhou - Threads](https://www.threads.com/@hanklin1018/post/DCKOtg8vKm7) — Details siehe Originalquelle
+[^6]: [Der Ding-Clan ist Nachfahre arabischer Muslime, die Ende der Yuan-Dynastie nach Chenhai zogen - Threads](https://www.threads.com/@hanklin1018/post/DCKOtg8vKm7) — Details siehe ergänzende Informationen im Originallink.
 
-[^7]: [Originalzitat von Li Yang in "Youth Reporter"](https://tw.news.yahoo.com/%E5%9C%A8%E5%8F%B0%E7%81%A3%E5%8F%83%E5%8A%A0%E9%96%8B%E9%BD%8B%E7%AF%80-%E5%8D%B0%E5%B0%BC%E7%A7%BB%E5%B7%A5-%E6%84%9F%E8%A6%BA%E5%9B%9E%E5%88%B0%E5%AE%B6-022924942.html) — (Hinweis: Dieses Zitat folgt den EDITORIAL.md Standards)
+[^7]: [Umweltfreundlichkeit für 300.000 Muslime in Taiwan muss verstärkt werden - Shih Hsin University News](https://shuj.shu.edu.tw/blog/2025/04/15/%E5%8F%B0%E7%81%A3%E7%A9%86%E6%96%AF%E6%9E%9730%E8%90%AC%E4%BA%BA-%E7%92%B0%E5%A2%83%E5%8F%8B%E5%96%84%E5%BE%85%E5%8A%A0%E5%BC%B7/) — Details siehe ergänzende Informationen im Originallink.
 
-[^8]: [Förderung einer umweltfreundlichen Behandlung der 300.000 Muslime in Taiwan - Newsportal des Shih Hsin University](https://shuj.shu.edu.tw/blog/2025/04/15/%E5%8F%B0%E7%81%A3%E7%A9%86%E6%96%AF%E6%9E%9730%E8%90%AC%E4%BA%BA-%E7%92%B0%E5%A2%83%E5%8F%8B%E5%96%84%E5%BE%85%E5%8A%A0%E5%BC%B7/) — Details siehe Originalquelle
+[^8]: [Maßnahmen zur Förderung des „muslimfreundlichen“ Tourismus in Taiwan - Statistiken 2025](https://www.legco.gov.hk/research-publications/chinese/essentials-2025ise02-promoting-muslim-friendly-travel-in-taiwan.htm) — Details siehe ergänzende Informationen im Originallink.
 
-[^9]: [Maßnahmen Taiwans zur Förderung eines „muslimfreundlichen“ Tourismus - Statistikdaten 2025](https://www.legco.gov.hk/research-publications/chinese/essentials-2025ise02-promoting-muslim-friendly-travel-in-taiwan.htm) — Details siehe Originalquelle
+[^9]: [Schönster Wochenend-Mix von Migranten am Bahnhof Taipeh - Ministry of Economic Affairs Startup Dream Network](https://startup.sme.gov.tw/sitaiwan/Home/CitizensSay/View/2566) — Details siehe ergänzende Informationen im Originallink.
 
-[^10]: [Das schönste Wochenende der Arbeitskräfte in Taipei Station - Wirtschaftsmotor-Online](https://startup.sme.gov.tw/sitaiwan/Home/CitizensSay/View/2566) — Details siehe Originalquelle
+[^10]: [Ausländische Arbeiterin von Arbeitgeber zum Schweinefleßessen gezwungen, Arbeitsministerium ruft zur Achtung der Religionsfreiheit auf - Bekanntmachung des Arbeitsministeriums](https://www.mol.gov.tw/1607/1632/1640/15218/?cprint=pt) — Details siehe ergänzende Informationen im Originallink.
 
-[^11]: [Arbeitnehmerin von Arbeitgeber gezwungen, Schweinefleisch zu essen; Arbeitsministerium fordert Respekt für die Religionsfreiheit ausländischer Arbeiter - Mitteilung des Arbeitsministeriums](https://www.mol.gov.tw/1607/1632/1640/15218/?cprint=pt) — Details siehe Originalquelle
-
-[^12]: [Wie ist man in Indonesien als muslimische Frau in Taipei? Basis-Infrastrukturmaßnahmen zur Wahrung der Grenzen - Dissertation der National Taiwan University](https://tdr.lib.ntu.edu.tw/retrieve/8baf7482-4e94-457c-9395-c1de75a67a43/ntu-111-1.pdf) — 國立臺灣大學論文
+[^11]: [Wie lebt man als indonesischer Muslim in Taipeh? Infrastrukturmaßnahmen zur Wahrung von Grenzen - Dissertation der National Taiwan University](https://tdr.lib.ntu.edu.tw/retrieve/8baf7482-4e94-457c-9395-c1de75a67a43/ntu-111-1.pdf) — Dissertation der National Taiwan University.
