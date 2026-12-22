@@ -236,6 +236,18 @@ python3 scripts/tools/lang-sync/retranslation-drift-check.py --base <重譯前�
 章數對不上）先讀；🔎（單章專有名詞換寫法）多半是合法改寫。只報告不修。修法優先
 「舊譯文＋只補中文改過的句子」，不要再交給同一批模型整篇重翻。
 
+主權用詞另有一支（2026-12-22，[issue #2160](https://github.com/frank890417/taiwan-md/issues/2160)）：
+
+```bash
+python3 scripts/tools/lang-sync/sovereignty-drift-check.py --since '7 days ago'
+```
+
+它比新舊譯文裡「中華台北／再統一／台灣屬中國」三組寫法的次數，中文沒跟著變多就列出來；整篇
+計數，所以章數對不上的譯文也量得到。只報告、不擋。首跑一週 3,677 份列出 20 份，逐份讀完
+要改的有兩件：英、西、法文〈紡織業〉摘要把中華隊只寫成 Chinese Taipei（照 9-05 拍板補成「台灣，以
+中華台北名義參賽」）；印地文〈黨外〉把「全面改選」譯成「重新團聚」。其餘是闔家團聚、歷史機關名這類
+正常用法。
+
 ## 重啟有成本——修完不要立刻重啟（2026-07-27 自我觀察）
 
 同一場渦流連改八個修復、每改完就 `restart-vortex.sh` 讓它生效，結果重啟
