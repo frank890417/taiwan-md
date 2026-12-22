@@ -22,10 +22,10 @@ readingTime: 13
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Society/台灣偏鄉教育.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:1277fc2755a587fc'
-sourceBodyHash: 'sha256:64665163579f4d98'
-translatedAt: '2026-08-09T08:07:25+08:00'
+sourceCommitSha: '60650584a3'
+sourceContentHash: 'sha256:9efc7e52f088f86e'
+sourceBodyHash: 'sha256:f38b408a45c59f2b'
+translatedAt: '2026-12-22T18:36:42.642091+00:00'
 ---
 
 > **Tổng quan 30 giây:** Đài Loan có kết quả mạnh mẽ trong các bài kiểm tra kiến thức quốc tế, nhưng TFT chỉ ra rằng những đứa trẻ thuộc tầng lớp xã hội kinh tế dưới có thể tụt hậu về thành tích học tập tới sáu năm so với bạn cùng tuổi có lợi thế[^1]. Thống kê của Bộ Giáo dục năm học 2018-2019 cho thấy, các trường học ở khu vực xa xôi dưới cấp trung học phổ thông có 1.177 trường, với 11 vạn 7.488 học sinh, trung bình mỗi lớp chỉ 13,8 học sinh, khoảng một nửa so với mức trung bình toàn quốc[^2]. Vấn đề của giáo dục vùng ngoại thành không bao giờ chỉ là "trường học ở trên núi": nó đồng thời là vấn đề về đội ngũ giáo viên, giao thông vận tải, ký túc xá, sự hỗ trợ gia đình, kết nối cộng đồng, và cách toàn xã hội định nghĩa thành công.
@@ -36,17 +36,17 @@ Những câu chuyện như thế rất dễ được kể thành một phiên b�
 
 Nếu nhất định phải nén chất lượng mà TFT cung cấp thành một câu, nó sẽ như thế này: giáo dục vùng ngoại thành không phải là xử lý "những học sinh có vấn đề", mà là đối mặt với những học sinh bị vấn đề bao vây. Nếu camera chỉ hướng vào trẻ em, bạn sẽ không bao giờ thấy được toàn cảnh vấn đề.
 
-## Không ở núi, mà ở trong hệ thống
+## Không nằm ở vùng núi, mà nằm ở hệ thống
 
-Khi xã hội Đài Loan nói về giáo dục, thường nghĩ đầu tiên là điểm số, tỷ lệ tuyển sinh, trường cấp hai chuyên biệt, lớp học thêm, hay cả chuỗi cạnh tranh quen thuộc trong hệ thống giáo dục đó. Chuỗi cạnh tranh này không phải không hiệu quả. Báo cáo quốc gia PISA 2022 của OECD cho thấy học sinh Đài Loan có thành tích toán học, khoa học và đọc hiểu cao hơn trung bình OECD, các em cũng cảm nhận được rộng rãi rằng giáo viên sẵn sàng cung cấp sự hỗ trợ bổ sung[^4]. Vấn đề là, giá trị trung bình rất giỏi che giấu những vết nứt.
+Khi xã hội Đài Loan thảo luận về giáo dục, người ta thường nghĩ ngay đến điểm số, tỷ lệ lên lớp, các trường trung học danh tiếng, các lò luyện thi, hoặc trật tự cạnh tranh quen thuộc trong [hệ thống giáo dục và văn hóa thăng tiến](/vi/society/education-system-and-admissions-culture/). Trật tự này không phải là không có thành tích tốt. Ghi chú quốc gia từ kết quả PISA 2022 của OECD cho thấy biểu hiện môn Toán, Khoa học và Đọc hiểu của học sinh Đài Loan đều cao hơn mức trung bình của OECD, đồng thời học sinh cũng phổ biến cảm nhận được rằng giáo viên sẵn lòng hỗ trợ thêm[^4]. Trong đợt đánh giá năm 2025 (số liệu tương đương), các kết quả nhìn chung ở mức cao: Khoa học đứng thứ 4, Đọc hiểu đứng thứ 3 và Toán học đứng thứ 4[^12]. Vấn đề là, các giá trị trung bình thường che lấp đi những vết nứt: Cũng trong năm 2025 đó, nhóm 1/4 học sinh có điều kiện kinh tế - xã hội tốt nhất và nhóm 1/4 kém nhất có sự chênh lệch trung bình tới 91 điểm ở môn Khoa học[^13].
 
-TFT thẳng thắn nói rằng vết nứt đó trong những phát biểu công khai của họ: những đứa trẻ thuộc tầng lớp xã hội kinh tế dưới, so với những đứa trẻ cùng tuổi ở môi trường thuận lợi hơn, có thể tụt hậu về thành tích học tập tới sáu năm[^1]. Đó không phải chỉ là "một huyện nào đó gặp khó khăn" mà là kết quả giáo dục vẫn còn gắn chặt với điều kiện xuất phát.
+Các luận điểm công khai của TFT đã chỉ ra vết nứt đó một cách trực diện: Những trẻ em có điều kiện kinh tế - xã hội yếu thế hơn, so với những trẻ cùng trang lứa có môi trường ưu thế hơn, có thể bị tụt hậu về biểu hiện học tập tới tận sáu năm[^1]. Đây không đơn thuần là chuyện "một thị trấn nào đó vất vả hơn", mà là kết quả giáo dục và điều kiện xuất thân vẫn đang bị ràng buộc chặt chẽ với nhau.
 
-Bộ luật "Đạo luật Phát triển Giáo dục các Trường ở Khu vực Xa xôi" công bố vào năm 2017 thực ra đã thừa nhận rồi, vấn đề của trường học ở khu vực xa xôi không bao giờ chỉ là khoảng cách địa lý. Định nghĩa pháp luật về "trường học ở khu vực xa xôi" đã ghi vào đó giao thông vận tải, văn hóa, các dịch vụ sinh hoạt, môi trường số hóa, điều kiện xã hội kinh tế tất cả một lúc[^5]. Nói cách khác, chính nhà nước cũng biết, giáo dục vùng ngoại thành không chỉ là "núi cao hơn, đường xa hơn" mà là một bộ điều kiện sống hoàn chỉnh.
+《Đạo luật Phát triển Giáo dục các Trường ở Khu vực Xa xôi》 được công bố vào năm 2017 thực chất đã thừa nhận rằng, vấn đề của các trường vùng xa chưa bao giờ chỉ nằm ở khoảng cách địa lý. Định nghĩa về "trường học tại khu vực xa xôi" trong luật pháp đã đưa cả giao thông, văn hóa, chức năng sinh hoạt, môi trường kỹ thuật số và điều kiện kinh tế - xã hội vào cùng một phạm vi[^5]. Nói cách khác, chính quốc gia cũng hiểu rằng giáo dục vùng sâu vùng xa không đơn giản là "núi cao hơn, đường xa hơn", mà là một tổ hợp hoàn chỉnh của các điều kiện sống.
 
-Bộ Thống kê Giáo dục cũng cung cấp một bức tranh rất rõ ràng trong bản thông cáo năm học 107: có 1.177 trường học ở khu vực xa xôi dưới cấp trung học phổ thông, tổng cộng 11 vạn 7.488 học sinh. Trong đó, học sinh dân tộc bản địa chiếm 17,5%, cao hơn nhiều so với mức trung bình toàn quốc. Trường học ở khu vực ngoại thành có trung bình 13,8 học sinh trên một lớp, trung bình toàn quốc là 26,4 học sinh; trường tiểu học ở ngoại thành thấp hơn nữa xuống 10,6 học sinh[^2]. Lớp học nhỏ không nhất thiết bằng được chăm sóc tốt hơn. Rất nhiều lúc, nó chỉ là có nghĩa là dân số giảm, áp lực điều hành trường nhỏ, các môn học khó tập hợp đủ, và giáo viên phải một mình gánh vác nhiều vai trò hơn.
+Trong bản tin tóm tắt học niên 107 (năm 2018), Cục Thống kê thuộc Bộ Giáo dục cũng đưa ra một bức tranh rất rõ ràng: Có 1.177 trường học ở khu vực xa xôi dưới cấp trung học phổ thông, với tổng cộng 117.488 học sinh. Trong đó, học sinh dân tộc thiểu số chiếm 17,5%, cao hơn nhiều so với mức trung bình toàn quốc. Quy mô lớp học trung bình tại các trường vùng xa là 13,8 học sinh/lớp, trong khi mức trung bình toàn quốc là 26,4 học sinh; đối với các trường tiểu học vùng xa, con số này còn thấp hơn, chỉ ở mức 10,6 học sinh[^2]. Tuy nhiên, lớp học nhỏ không nhất thiết đồng nghĩa với việc được chăm sóc tốt hơn. Trong nhiều trường hợp, nó chỉ phản ánh tình trạng chảy máu dân số, áp lực vận hành các trường quy mô nhỏ, khó khăn trong việc bổ sung đầy đủ các môn học, và việc giáo viên phải một mình gánh vác quá nhiều vai trò.
 
-> Khó khăn nhất của giáo dục vùng ngoại thành không nằm ở chỗ trường học được xây dựng ở xa hơn; khó khăn nằm ở chỗ bộ máy hỗ trợ một đứa trẻ lớn lên, sau khi rời khỏi lớp học thường từng bước lỏng ra.
+> Điều khó khăn nhất của giáo dục vùng xa không nằm ở chỗ trường học được xây dựng ở nơi xa xôi; mà khó ở chỗ hệ thống hỗ trợ một đứa trẻ trưởng thành thường nới lỏng dần từng lớp một ngay sau khi chúng rời khỏi lớp học.
 
 ## Ba vòng áp lực ngoài lớp học
 
@@ -106,24 +106,28 @@ Nếu Đài Loan vẫn nói giáo dục vùng ngoại thành thành "gửi nhi�
 
 ## Tài liệu tham khảo
 
-[^1]: [TFT Quan điểm | Dạy cho Đài Loan TFT](https://www.teach4taiwan.org/challenge/thinkings/) — TFT sắp xếp công khai khuôn khổ phân tích bất bình đẳng giáo dục, đưa ra sự tụt hậu học tập sáu năm, định nghĩa 3A và bối cảnh của các vòng tròn đồng tâm trẻ em / trường học / cộng đồng / xã hội.
+[^1]: [Quan điểm TFT | TFT dạy vì Đài Loan](https://www.teach4taiwan.org/challenge/thinkings/) — TFT công khai tổng hợp khung phân tích về bất bình đẳng giáo dục, đưa ra khái niệm về khoảng cách học tập sáu năm, định nghĩa 3A cùng bối cảnh đồng tâm giữa trẻ em/nhà trường/cộng đồng/xã hội.
 
-[^2]: [Tin vắn Thống kê Giáo dục "Số 115": Tổng quan các Trường ở Khu vực Xa xôi dưới Cấp Trung học Phổ thông và Trên, Năm học 107](https://stats.moe.gov.tw/files/brief/107%E5%AD%B8%E5%B9%B4%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E4%BB%A5%E4%B8%8B%E5%81%8F%E9%81%A0%E5%9C%B0%E5%8D%80%E5%AD%B8%E6%A0%A1%E6%A6%82%E6%B3%81.pdf) — Tin vắn thống kê do Bộ Thống kê Giáo dục phát hành, ghi lại số trường, số học sinh, tỷ lệ học sinh dân tộc bản địa, quy mô lớp học và tỷ lệ sinh viên trên giáo viên và các dữ liệu cơ bản khác.
+[^2]: [Bản tin Thống kê Giáo dục số 115: Khái quát về các trường vùng sâu vùng xa từ bậc trung học phổ thông trở xuống trong năm học 107](https://stats.moe.gov.tw/files/brief/107%E5%AD%B8%E5%B9%B4%E9%AB%98%E7%B4%9A%E4%B8%AD%E7%AD%89%E4%BB%A5%E4%B8%8B%E5%81%8F%E9%81%A0%E5%9C%B0%E5%8D%80%E5%AD%B8%E6%A0%A1%E6%A6%82%E6%B3%81.pdf) — Bản tin thống kê về các trường ở vùng sâu vùng xa do Cục Thống kê thuộc Bộ Giáo dục công bố, bao gồm các dữ liệu cơ bản như số lượng trường, số lượng học sinh, tỷ lệ học sinh dân tộc thiểu số, quy mô lớp học và tỷ lệ học sinh trên giáo viên.
 
-[^3]: [Nữ tính Minh Ngã: Lại An Đình bài phát biểu tại Lễ tốt nghiệp Đại học Thành Công "Bạn làm gì với may mắn?"](https://womany.net/read/article/10943) — Công bố toàn văn bài phát biểu tốt nghiệp năm 2016 tại Đại học Thành Công, cũng ghi lại câu chuyện của Áu Vị và cách Lại An Đình hiểu điểm khởi đầu của bất bình đẳng giáo dục.
+[^3]: [Woman迷: Lưu An Đình phát biểu tại lễ tốt nghiệp Đại học Thành Công "Bạn dùng sự may mắn để làm gì?"](https://womany.net/read/article/10943) — Đăng tải toàn văn bài diễn văn tốt nghiệp tại Đại học Thành Công năm 2016, đồng thời ghi lại câu chuyện của A Vi và cách Lưu An Đình thấu hiểu điểm khởi đầu của bất bình đẳng giáo dục.
 
-[^4]: [Kết quả PISA 2022 (Tập I và II) - Ghi chú Quốc gia: Đài Bắc Trung Hoa | OECD](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chinese-taipei_ebda1f30-en.html) — Ghi chú quốc gia do OECD công bố, cung cấp thành tích học sinh Đài Loan, cảm giác thuộc về và các dữ liệu so sánh quốc tế về hỗ trợ giáo viên.
+[^4]: [PISA 2022 Results (Volume I and II) - Country Notes: Chinese Taipei | OECD](https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/chinese-taipei_ebda1f30-en.html) — Ghi chú quốc gia về Đài Bắc Trung Hoa do OECD công bố, cung cấp dữ liệu so sánh quốc tế về kết quả học tập, cảm giác thuộc về và sự hỗ trợ của giáo viên đối với học sinh Đài Loan.
 
-[^5]: [Đạo luật Phát triển Giáo dục các Trường ở Khu vực Xa xôi](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Toàn bộ văn bản đạo luật do Cơ sở dữ liệu Luật pháp Toàn quốc ghi lại, quy định rõ ràng định nghĩa pháp luật của trường học ở khu vực xa xôi và thiết kế chế độ liên quan.
+[^5]: [Điều lệ Phát triển Giáo dục Trường học tại Vùng sâu vùng xa](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Toàn văn điều lệ được lưu trữ trong Cơ sở dữ liệu Pháp luật Toàn quốc, quy định các định nghĩa pháp lý và thiết kế chế độ liên quan đến các trường ở vùng sâu vùng xa và những nơi thiếu hụt nguồn lực giáo dục.
 
-[^6]: [TFT Quan điểm | Dạy cho Đài Loan TFT](https://www.teach4taiwan.org/challenge/thinkings/) — TFT giải thích trên trang web công khai ba khía cạnh Access, Achievement, Aspiration, và nguyên tắc hiểu bất bình đẳng giáo dục ở nhiều tầng độ.
+[^6]: [Quan điểm TFT | TFT dạy vì Đài Loan](https://www.teach4taiwan.org/challenge/thinkings/) — TFT giải thích ba khía cạnh Access (Tiếp cận), Achievement (Thành tựu), Aspiration (Khát vọng) thông qua trang web công khai, cùng các nguyên tắc hiểu về bất bình đẳng giáo dục đa tầng nấc.
 
-[^7]: [Đạo luật Phát triển Giáo dục các Trường ở Khu vực Xa xôi](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Các Điều 5, 7, 11, 12, 18 của đạo luật xử lý lưu giữ nhân sự giáo viên ở các trường ở khu vực xa xôi, bổ dụng thường xuyên và giáo viên được bổ nhiệm riêng, lập lớp hỗn hợp, giao thông vận tải và ký túc xá và các điều kiện kết cấu khác.
+[^7]: [Điều lệ Phát triển Giáo dục Trường học tại Vùng sâu vùng xa](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Các Điều 5, 7, 11, 12 và 18 của Điều lệ xử lý các điều kiện cấu trúc như việc duy trì đội ngũ giáo viên, tuyển dụng chuyên trách và thay thế, xếp lớp theo độ tuổi hỗn hợp, giao thông và lưu trú tại các trường vùng sâu vùng xa.
 
-[^8]: [Đạo luật Phát triển Giáo dục các Trường ở Khu vực Xa xôi](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Các Điều 13, 16, 17 của đạo luật yêu cầu các trường ở khu vực xa xôi kết hợp với phụ huynh, cộng đồng, các tổ chức phi lợi nhuận và các trường đại học, cung cấp hướng dẫn cảnh báo sớm, dạy học bổ sung và các hỗ trợ học tập đa dạng.
+[^8]: [Điều lệ Phát triển Giáo dục Trường học tại Vùng sâu vùng xa](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070073) — Các Điều 13, 16 và 17 của Điều lệ yêu cầu các trường vùng sâu vùng xa kết hợp với phụ huynh, cộng đồng, các tổ chức phi lợi nhuận và các trường đại học để cung cấp hỗ trợ tư vấn, dạy bù và hỗ trợ học tập đa dạng.
 
-[^9]: [Kế hoạch TFT, sử dụng công việc này, giúp bạn và trẻ em cùng trở thành một người lớn tốt hơn | Dạy cho Đài Loan TFT](https://www.teach4taiwan.org/recruitment/) — Trang tuyển dụng chính thức của TFT, giải thích nội dung lõi kế hoạch gồm giảng dạy toàn thời gian hai năm, hợp tác tại chỗ và thiết kế đào tạo.
+[^9]: [Dự án TFT: Thông qua công việc này, bạn và trẻ em sẽ cùng nhau trở thành những người lớn tốt hơn | TFT dạy vì Đài Loan](https://www.teach4taiwan.org/recruitment/) — Trang tuyển dụng chính thức của TFT, giải thích nội dung cốt lõi của dự án như giảng dạy toàn thời gian trong hai năm, hợp tác tại địa phương và thiết kế đào tạo.
 
-[^10]: [Trở thành đối tác của công ty/quỹ | Dạy cho Đài Loan TFT](https://www.teach4taiwan.org/about/sponsor_partner/) — Trang web nơi TFT giải thích cho bên ngoài tác động tổ chức và mô hình hợp tác của nó, sắp xếp những dữ liệu công khai mới nhất về quy mô trẻ em được chăm sóc và thành viên kế hoạch.
+[^10]: [Trở thành doanh nghiệp hợp tác / Đối tác quỹ | TFT dạy vì Đài Loan](https://www.teach4taiwan.org/about/sponsor_partner/) — Trang web giải thích về tầm ảnh hưởng của tổ chức và mô hình hợp tác của TFT, tổng hợp các dữ liệu công khai mới nhất về quy mô số lượng trẻ em và thành viên dự án đã được đồng hành.
 
-[^11]: [NPOst Trạm Trao đổi Công ích: Gợi ý cho TFT](https://npost.tw/archives/6898) — Những lời chỉ trích có hệ thống và nhắc nhở TFT năm 2014, bao gồm thời gian đào tạo, sự khác biệt văn hóa, động lực và những khía cạnh tranh cãi về trách nhiệm giải trình.
+[^11]: [NPOst Trạm giao lưu Công ích: Góp ý cho TFT](https://npost.tw/archives/6898) — Những phê bình và nhắc nhở mang tính hệ thống đưa ra cho TFT vào năm 2014, bao gồm các khía cạnh gây tranh cãi như thời gian đào tạo, sự khác biệt văn hóa, động lực và trách nhiệm giải trình.
+
+[^12]: [Đánh giá Năng lực Học sinh Quốc tế PISA: Kết quả đọc hiểu của Đài Loan đứng thứ 3, lập kỷ lục xếp hạng tốt nhất](https://news.pts.org.tw/article/826113) — Mạng tin tức PTS, ngày 08-09-2026; PISA 2025 Đài Loan đạt 540 điểm môn Khoa học (hạng 4), 508 điểm môn Đọc hiểu (hạng 3), 546 điểm môn Toán (hạng 4), với sự tham gia của tổng cộng 91 quốc gia và vùng lãnh thổ.
+
+[^13]: [PISA 2025 Results (Volume I) — Country Notes: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — Báo cáo quốc gia về Đài Bắc Trung Hoa do OECD công bố vào tháng 9 năm 2026: Điểm trung bình của ba môn học gần tương đương với năm 2022; sự chênh lệch điểm khoa học giữa nhóm 25% học sinh có điều kiện kinh tế xã hội cao nhất và thấp nhất là 91 điểm, trong khi mức trung bình của OECD là 85 điểm.
