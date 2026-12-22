@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-22T22:42:20+08:00",
-    "zhCommitHead": "e8be97fcc7",
+    "lastUpdated": "2026-12-22T23:06:32+08:00",
+    "zhCommitHead": "17562a4082",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -20,98 +20,98 @@
     "summary": {
       "en": {
         "total_zh": 1459,
-        "fresh": 1298,
-        "stale": 3,
+        "fresh": 1289,
+        "stale": 12,
         "metadata_stale": 12,
         "missing": 146,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1459,
-        "fresh": 1296,
-        "stale": 1,
+        "fresh": 1286,
+        "stale": 11,
         "metadata_stale": 17,
         "missing": 145,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1459,
-        "fresh": 1298,
-        "stale": 4,
+        "fresh": 1289,
+        "stale": 13,
         "metadata_stale": 12,
         "missing": 145,
         "orphan": 0
       },
       "es": {
         "total_zh": 1459,
-        "fresh": 1298,
-        "stale": 6,
+        "fresh": 1288,
+        "stale": 16,
         "metadata_stale": 10,
         "missing": 145,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1459,
-        "fresh": 1299,
-        "stale": 4,
+        "fresh": 1289,
+        "stale": 14,
         "metadata_stale": 11,
         "missing": 145,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1459,
-        "fresh": 1298,
-        "stale": 9,
+        "fresh": 1288,
+        "stale": 19,
         "metadata_stale": 7,
         "missing": 145,
         "orphan": 0
       },
       "id": {
         "total_zh": 1459,
-        "fresh": 1284,
-        "stale": 8,
+        "fresh": 1274,
+        "stale": 18,
         "metadata_stale": 21,
         "missing": 146,
         "orphan": 0
       },
       "pt": {
         "total_zh": 1459,
-        "fresh": 1302,
-        "stale": 3,
+        "fresh": 1292,
+        "stale": 13,
         "metadata_stale": 9,
         "missing": 145,
         "orphan": 0
       },
       "hi": {
         "total_zh": 1459,
-        "fresh": 1279,
-        "stale": 18,
+        "fresh": 1270,
+        "stale": 27,
         "metadata_stale": 17,
         "missing": 145,
         "orphan": 0
       },
       "ar": {
         "total_zh": 1459,
-        "fresh": 1299,
-        "stale": 6,
+        "fresh": 1289,
+        "stale": 16,
         "metadata_stale": 9,
         "missing": 145,
         "orphan": 0
       },
       "ru": {
         "total_zh": 1459,
-        "fresh": 1301,
-        "stale": 4,
+        "fresh": 1291,
+        "stale": 14,
         "metadata_stale": 8,
         "missing": 146,
         "orphan": 0
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1231,
-        "stale": 26,
+        "fresh": 1222,
+        "stale": 36,
         "metadata_stale": 57,
-        "missing": 145,
+        "missing": 144,
         "orphan": 0
       }
     },
@@ -11329,11 +11329,11 @@
           "sourceContentHash": "sha256:38a4067994051318",
           "sourceBodyHash": "sha256:14e97ff0df91ded4",
           "translatedAt": "2026-11-28T21:12:33.973737+00:00",
-          "translationLastCommit": "e2db7ef9",
-          "translationLastModified": "2026-11-29T06:18:31+08:00",
+          "translationLastCommit": "6f3221d4",
+          "translationLastModified": "2026-12-22T18:15:56+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 20146,
+          "bytes": 20149,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -35963,11 +35963,11 @@
           "sourceContentHash": "sha256:64ff4ccb4d0d5833",
           "sourceBodyHash": "sha256:f9f3916697024dc1",
           "translatedAt": "2026-12-09T08:55:14+08:00",
-          "translationLastCommit": "80f4b5c7",
-          "translationLastModified": "2026-12-09T11:47:51+08:00",
+          "translationLastCommit": "1461ef09",
+          "translationLastModified": "2026-12-22T20:08:44+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 16748,
+          "bytes": 16751,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56616,24 +56616,24 @@
     },
     "Lifestyle/台灣機車文化.md": {
       "zh": {
-        "lastCommit": "db11a31a",
-        "lastModified": "2026-12-16T13:54:45+08:00",
-        "contentHash": "sha256:ff83bac329b1d058",
-        "bodyHash": "sha256:def6d4350630584a"
+        "lastCommit": "337a92a4",
+        "lastModified": "2026-12-20T12:42:32+08:00",
+        "contentHash": "sha256:7bf785fb0bab1d33",
+        "bodyHash": "sha256:0dd1aaaaf54ac3c0"
       },
       "translations": {
         "en": {
           "path": "en/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T09:47:47+08:00",
-          "translationLastCommit": "38c73132",
-          "translationLastModified": "2026-12-17T11:00:15+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 16443,
+          "bytes": 16635,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56641,15 +56641,15 @@
         "ja": {
           "path": "ja/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T01:09:25.832249+00:00",
-          "translationLastCommit": "fd2d5376",
-          "translationLastModified": "2026-12-17T09:44:12+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 20127,
+          "bytes": 20326,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56657,15 +56657,15 @@
         "ko": {
           "path": "ko/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T02:28:34.266235+00:00",
-          "translationLastCommit": "dd79f9f4",
-          "translationLastModified": "2026-12-17T10:46:43+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 19201,
+          "bytes": 19431,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56673,15 +56673,15 @@
         "es": {
           "path": "es/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T02:23:04.005432+00:00",
-          "translationLastCommit": "a0c1086b",
-          "translationLastModified": "2026-12-17T10:46:38+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 19135,
+          "bytes": 19370,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56689,15 +56689,15 @@
         "fr": {
           "path": "fr/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T02:15:07.081274+00:00",
-          "translationLastCommit": "447c8490",
-          "translationLastModified": "2026-12-17T10:53:03+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 19382,
+          "bytes": 19610,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56705,15 +56705,15 @@
         "vi": {
           "path": "vi/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T02:24:20.116102+00:00",
-          "translationLastCommit": "647e386f",
-          "translationLastModified": "2026-12-17T11:01:44+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 20847,
+          "bytes": 21174,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56721,15 +56721,15 @@
         "id": {
           "path": "id/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T01:14:10.200896+00:00",
-          "translationLastCommit": "d1536685",
-          "translationLastModified": "2026-12-17T09:46:04+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 18501,
+          "bytes": 18623,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56737,15 +56737,15 @@
         "pt": {
           "path": "pt/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-18T12:48:00.525674+00:00",
-          "translationLastCommit": "960eb22e",
-          "translationLastModified": "2026-12-18T21:10:36+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 16766,
+          "bytes": 17006,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56753,31 +56753,31 @@
         "hi": {
           "path": "hi/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "829e58e3a6",
-          "sourceContentHash": "sha256:e1d91488820e4397",
-          "sourceBodyHash": "sha256:886de6746d5357e2",
-          "translatedAt": "2026-12-17T04:58:16+08:00",
-          "translationLastCommit": "a0aa1e73",
-          "translationLastModified": "2026-12-17T08:56:07+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 35518,
+          "bytes": 36412,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "sha-lost-hash-mismatch"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T02:29:57.251723+00:00",
-          "translationLastCommit": "4bb42858",
-          "translationLastModified": "2026-12-17T10:42:52+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 24738,
+          "bytes": 25058,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56785,15 +56785,15 @@
         "ru": {
           "path": "ru/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-19T18:11:04+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
           "translationLastCommit": "0c7d222c",
           "translationLastModified": "2026-12-22T08:56:36+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 26517,
+          "bytes": 27047,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -56801,15 +56801,15 @@
         "de": {
           "path": "de/Lifestyle/taiwan-scooter-culture.md",
           "translatedFrom": "Lifestyle/台灣機車文化.md",
-          "sourceCommitSha": "db11a31a5b",
-          "sourceContentHash": "sha256:ff83bac329b1d058",
-          "sourceBodyHash": "sha256:def6d4350630584a",
-          "translatedAt": "2026-12-17T02:30:53.092636+00:00",
-          "translationLastCommit": "d738d7f7",
-          "translationLastModified": "2026-12-17T11:00:21+08:00",
+          "sourceCommitSha": "337a92a4e4",
+          "sourceContentHash": "sha256:7bf785fb0bab1d33",
+          "sourceBodyHash": "sha256:0dd1aaaaf54ac3c0",
+          "translatedAt": "2026-12-20T04:43:29+00:00",
+          "translationLastCommit": "d64a9bef",
+          "translationLastModified": "2026-12-20T12:44:17+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 17404,
+          "bytes": 17600,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -60668,10 +60668,10 @@
     },
     "Lifestyle/台灣教育制度.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:f31b05f6ec817e0e",
-        "bodyHash": "sha256:1a4718788413b7be"
+        "lastCommit": "c9453994",
+        "lastModified": "2026-12-22T16:40:12+08:00",
+        "contentHash": "sha256:fd1211ef4358ccf2",
+        "bodyHash": "sha256:dce0017cb957510a"
       },
       "translations": {
         "en": {
@@ -60687,8 +60687,8 @@
           "footnoteDefs": 11,
           "bytes": 24052,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "ja": {
           "path": "ja/Lifestyle/taiwan-education-system.md",
@@ -60703,8 +60703,8 @@
           "footnoteDefs": 11,
           "bytes": 26351,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "ko": {
           "path": "ko/Lifestyle/taiwan-education-system.md",
@@ -60719,8 +60719,8 @@
           "footnoteDefs": 11,
           "bytes": 24384,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "es": {
           "path": "es/Lifestyle/taiwan-education-system.md",
@@ -60735,8 +60735,8 @@
           "footnoteDefs": 11,
           "bytes": 25303,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "fr": {
           "path": "fr/Lifestyle/taiwan-education-system.md",
@@ -60751,8 +60751,8 @@
           "footnoteDefs": 11,
           "bytes": 28094,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "vi": {
           "path": "vi/Lifestyle/taiwan-education-system.md",
@@ -60767,8 +60767,8 @@
           "footnoteDefs": 11,
           "bytes": 29873,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "id": {
           "path": "id/Lifestyle/taiwan-education-system.md",
@@ -60783,8 +60783,8 @@
           "footnoteDefs": 11,
           "bytes": 24852,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "pt": {
           "path": "pt/Lifestyle/taiwan-education-system.md",
@@ -60799,8 +60799,8 @@
           "footnoteDefs": 11,
           "bytes": 25722,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "hi": {
           "path": "hi/Lifestyle/taiwan-education-system.md",
@@ -60815,8 +60815,8 @@
           "footnoteDefs": 11,
           "bytes": 53687,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "ar": {
           "path": "ar/Lifestyle/taiwan-education-system.md",
@@ -60831,8 +60831,8 @@
           "footnoteDefs": 11,
           "bytes": 37087,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "ru": {
           "path": "ru/Lifestyle/taiwan-education-system.md",
@@ -60847,8 +60847,8 @@
           "footnoteDefs": 11,
           "bytes": 43824,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         },
         "de": {
           "path": "de/Lifestyle/taiwan-education-system.md",
@@ -60863,8 +60863,8 @@
           "footnoteDefs": 11,
           "bytes": 25988,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→11)"
         }
       }
     },
@@ -66572,10 +66572,10 @@
     },
     "Society/學習貧窮.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:849f86ce2f7e41c5",
-        "bodyHash": "sha256:605da09515483b90"
+        "lastCommit": "60650584",
+        "lastModified": "2026-12-22T16:16:11+08:00",
+        "contentHash": "sha256:65406dc4950e1de4",
+        "bodyHash": "sha256:601bbee0f185230f"
       },
       "translations": {
         "en": {
@@ -66591,8 +66591,8 @@
           "footnoteDefs": 17,
           "bytes": 33618,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "ja": {
           "path": "ja/Society/learning-poverty-in-taiwan.md",
@@ -66607,8 +66607,8 @@
           "footnoteDefs": 17,
           "bytes": 33676,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "ko": {
           "path": "ko/Society/learning-poverty-in-taiwan.md",
@@ -66623,8 +66623,8 @@
           "footnoteDefs": 17,
           "bytes": 34703,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "es": {
           "path": "es/Society/learning-poverty-in-taiwan.md",
@@ -66639,8 +66639,8 @@
           "footnoteDefs": 17,
           "bytes": 36861,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "fr": {
           "path": "fr/Society/learning-poverty-in-taiwan.md",
@@ -66655,8 +66655,8 @@
           "footnoteDefs": 17,
           "bytes": 39103,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "vi": {
           "path": "vi/Society/learning-poverty-in-taiwan.md",
@@ -66671,8 +66671,8 @@
           "footnoteDefs": 17,
           "bytes": 42324,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "id": {
           "path": "id/Society/learning-poverty-in-taiwan.md",
@@ -66687,8 +66687,8 @@
           "footnoteDefs": 17,
           "bytes": 37147,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "pt": {
           "path": "pt/Society/learning-poverty-in-taiwan.md",
@@ -66703,8 +66703,8 @@
           "footnoteDefs": 17,
           "bytes": 35168,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "hi": {
           "path": "hi/Society/learning-poverty-in-taiwan.md",
@@ -66719,8 +66719,8 @@
           "footnoteDefs": 17,
           "bytes": 77676,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "ar": {
           "path": "ar/Society/learning-poverty-in-taiwan.md",
@@ -66735,8 +66735,8 @@
           "footnoteDefs": 17,
           "bytes": 48588,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "ru": {
           "path": "ru/Society/learning-poverty-in-taiwan.md",
@@ -66751,8 +66751,8 @@
           "footnoteDefs": 17,
           "bytes": 55658,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         },
         "de": {
           "path": "de/Society/learning-poverty-in-taiwan.md",
@@ -66767,17 +66767,17 @@
           "footnoteDefs": 17,
           "bytes": 35900,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (20→17)"
         }
       }
     },
     "Society/為台灣而教TFT.md": {
       "zh": {
-        "lastCommit": "4b6d28c5",
-        "lastModified": "2026-05-08T16:59:31+08:00",
-        "contentHash": "sha256:d24206673c791f9a",
-        "bodyHash": "sha256:2ed9c66e6cdd44d6"
+        "lastCommit": "60650584",
+        "lastModified": "2026-12-22T16:16:11+08:00",
+        "contentHash": "sha256:d6b1f1e0cfa232da",
+        "bodyHash": "sha256:1a41300d52188e05"
       },
       "translations": {
         "en": {
@@ -66793,8 +66793,8 @@
           "footnoteDefs": 20,
           "bytes": 21427,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "ja": {
           "path": "ja/Society/teach-for-taiwan.md",
@@ -66809,8 +66809,8 @@
           "footnoteDefs": 20,
           "bytes": 23213,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "ko": {
           "path": "ko/Society/teach-for-taiwan.md",
@@ -66825,8 +66825,8 @@
           "footnoteDefs": 20,
           "bytes": 21107,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "es": {
           "path": "es/Society/teach-for-taiwan.md",
@@ -66841,8 +66841,8 @@
           "footnoteDefs": 20,
           "bytes": 24347,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "fr": {
           "path": "fr/Society/teach-for-taiwan.md",
@@ -66857,8 +66857,8 @@
           "footnoteDefs": 20,
           "bytes": 24733,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "vi": {
           "path": "vi/Society/teach-for-taiwan.md",
@@ -66873,8 +66873,8 @@
           "footnoteDefs": 20,
           "bytes": 27224,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "id": {
           "path": "id/Society/teach-for-taiwan.md",
@@ -66889,8 +66889,8 @@
           "footnoteDefs": 20,
           "bytes": 19620,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "pt": {
           "path": "pt/Society/teach-for-taiwan.md",
@@ -66905,8 +66905,8 @@
           "footnoteDefs": 20,
           "bytes": 22775,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "hi": {
           "path": "hi/Society/teach-for-taiwan.md",
@@ -66921,8 +66921,8 @@
           "footnoteDefs": 20,
           "bytes": 45238,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "ar": {
           "path": "ar/Society/teach-for-taiwan.md",
@@ -66937,8 +66937,8 @@
           "footnoteDefs": 20,
           "bytes": 29877,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "ru": {
           "path": "ru/Society/teach-for-taiwan.md",
@@ -66953,8 +66953,8 @@
           "footnoteDefs": 20,
           "bytes": 37449,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         },
         "de": {
           "path": "de/Society/teach-for-taiwan.md",
@@ -66969,8 +66969,8 @@
           "footnoteDefs": 20,
           "bytes": 23983,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (21→20)"
         }
       }
     },
@@ -77328,10 +77328,10 @@
     },
     "Society/教育制度與升學文化.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:ede91c7ee7539592",
-        "bodyHash": "sha256:24778da06af3ffc5"
+        "lastCommit": "60650584",
+        "lastModified": "2026-12-22T16:16:11+08:00",
+        "contentHash": "sha256:f111946a60419658",
+        "bodyHash": "sha256:65704f7bce7d8d31"
       },
       "translations": {
         "en": {
@@ -77347,8 +77347,8 @@
           "footnoteDefs": 7,
           "bytes": 21509,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ja": {
           "path": "ja/Society/education-system-and-admissions-culture.md",
@@ -77363,8 +77363,8 @@
           "footnoteDefs": 7,
           "bytes": 22242,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ko": {
           "path": "ko/Society/education-system-and-admissions-culture.md",
@@ -77379,8 +77379,8 @@
           "footnoteDefs": 7,
           "bytes": 18519,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "es": {
           "path": "es/Society/education-system-and-admissions-culture.md",
@@ -77395,8 +77395,8 @@
           "footnoteDefs": 7,
           "bytes": 23095,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "fr": {
           "path": "fr/Society/education-system-and-admissions-culture.md",
@@ -77411,8 +77411,8 @@
           "footnoteDefs": 7,
           "bytes": 24103,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "vi": {
           "path": "vi/Society/education-system-and-admissions-culture.md",
@@ -77427,8 +77427,8 @@
           "footnoteDefs": 7,
           "bytes": 27167,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "id": {
           "path": "id/Society/education-system-and-admissions-culture.md",
@@ -77443,8 +77443,8 @@
           "footnoteDefs": 7,
           "bytes": 20411,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "pt": {
           "path": "pt/Society/education-system-and-admissions-culture.md",
@@ -77459,8 +77459,8 @@
           "footnoteDefs": 7,
           "bytes": 22487,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "hi": {
           "path": "hi/Society/education-system-and-admissions-culture.md",
@@ -77475,8 +77475,8 @@
           "footnoteDefs": 7,
           "bytes": 47071,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ar": {
           "path": "ar/Society/education-system-and-admissions-culture.md",
@@ -77491,8 +77491,8 @@
           "footnoteDefs": 7,
           "bytes": 31668,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "ru": {
           "path": "ru/Society/education-system-and-admissions-culture.md",
@@ -77507,8 +77507,8 @@
           "footnoteDefs": 7,
           "bytes": 37082,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         },
         "de": {
           "path": "de/Society/education-system-and-admissions-culture.md",
@@ -77523,8 +77523,8 @@
           "footnoteDefs": 7,
           "bytes": 21753,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (8→7)"
         }
       }
     },
@@ -77963,11 +77963,11 @@
           "sourceContentHash": "sha256:34e0b77c27413dd4",
           "sourceBodyHash": "sha256:57d3b8ceecf4a7d0",
           "translatedAt": "2026-12-12T13:37:20.265811+00:00",
-          "translationLastCommit": "3dfd1a52",
-          "translationLastModified": "2026-12-12T21:39:55+08:00",
+          "translationLastCommit": "6f3221d4",
+          "translationLastModified": "2026-12-22T18:15:56+08:00",
           "inferred": false,
           "footnoteDefs": 24,
-          "bytes": 41392,
+          "bytes": 41398,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -87478,10 +87478,10 @@
     },
     "Society/台灣偏鄉教育.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:1277fc2755a587fc",
-        "bodyHash": "sha256:64665163579f4d98"
+        "lastCommit": "60650584",
+        "lastModified": "2026-12-22T16:16:11+08:00",
+        "contentHash": "sha256:9efc7e52f088f86e",
+        "bodyHash": "sha256:f38b408a45c59f2b"
       },
       "translations": {
         "en": {
@@ -87497,8 +87497,8 @@
           "footnoteDefs": 11,
           "bytes": 19539,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ja": {
           "path": "ja/Society/taiwan-rural-education.md",
@@ -87513,8 +87513,8 @@
           "footnoteDefs": 11,
           "bytes": 21120,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ko": {
           "path": "ko/Society/taiwan-rural-education.md",
@@ -87529,8 +87529,8 @@
           "footnoteDefs": 11,
           "bytes": 19336,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "es": {
           "path": "es/Society/taiwan-rural-education.md",
@@ -87545,8 +87545,8 @@
           "footnoteDefs": 11,
           "bytes": 22049,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "fr": {
           "path": "fr/Society/taiwan-rural-education.md",
@@ -87561,8 +87561,8 @@
           "footnoteDefs": 11,
           "bytes": 21718,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "vi": {
           "path": "vi/Society/taiwan-rural-education.md",
@@ -87577,8 +87577,8 @@
           "footnoteDefs": 11,
           "bytes": 25635,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "id": {
           "path": "id/Society/taiwan-rural-education.md",
@@ -87593,8 +87593,8 @@
           "footnoteDefs": 11,
           "bytes": 20955,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "pt": {
           "path": "pt/Society/taiwan-rural-education.md",
@@ -87609,8 +87609,8 @@
           "footnoteDefs": 11,
           "bytes": 21919,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "hi": {
           "path": "hi/Society/taiwan-rural-education.md",
@@ -87625,8 +87625,8 @@
           "footnoteDefs": 11,
           "bytes": 41921,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ar": {
           "path": "ar/Society/taiwan-rural-education.md",
@@ -87641,8 +87641,8 @@
           "footnoteDefs": 11,
           "bytes": 27474,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ru": {
           "path": "ru/Society/taiwan-rural-education.md",
@@ -87657,8 +87657,8 @@
           "footnoteDefs": 11,
           "bytes": 31932,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "de": {
           "path": "de/Society/taiwan-rural-education.md",
@@ -87673,8 +87673,8 @@
           "footnoteDefs": 11,
           "bytes": 20815,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         }
       }
     },
@@ -94597,11 +94597,11 @@
           "sourceContentHash": "sha256:1f8dee6529992135",
           "sourceBodyHash": "sha256:97a705b00e6deea8",
           "translatedAt": "2026-09-20T00:52:36+08:00",
-          "translationLastCommit": "442ea38b",
-          "translationLastModified": "2026-09-20T09:05:18+08:00",
+          "translationLastCommit": "1461ef09",
+          "translationLastModified": "2026-12-22T20:08:44+08:00",
           "inferred": false,
           "footnoteDefs": 2,
-          "bytes": 7082,
+          "bytes": 7096,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -103446,10 +103446,10 @@
     },
     "Nature/臺灣夜鷹.md": {
       "zh": {
-        "lastCommit": "4a6d7342",
-        "lastModified": "2026-12-21T02:38:14+08:00",
-        "contentHash": "sha256:f2b1e4317183080b",
-        "bodyHash": "sha256:46bbcc4a606dea92"
+        "lastCommit": "bceedfc7",
+        "lastModified": "2026-12-22T22:39:48+08:00",
+        "contentHash": "sha256:f68fa60366d555fe",
+        "bodyHash": "sha256:92a939597c74bc1d"
       },
       "translations": {
         "en": {
@@ -103486,7 +103486,20 @@
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Nature/taiwan-savanna-nightjar.md",
+          "translatedFrom": "Nature/臺灣夜鷹.md",
+          "sourceCommitSha": "bceedfc739",
+          "sourceContentHash": "sha256:f68fa60366d555fe",
+          "sourceBodyHash": "sha256:92a939597c74bc1d",
+          "translatedAt": "2026-12-22T21:37:19+08:00",
+          "translationLastCommit": "01d96ef5",
+          "translationLastModified": "2026-12-22T22:42:56+08:00",
+          "inferred": false,
+          "footnoteDefs": 17,
+          "bytes": 24531,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -113749,11 +113762,11 @@
           "sourceContentHash": "sha256:19eba63c27c61c88",
           "sourceBodyHash": "sha256:18e7518b3acc71b4",
           "translatedAt": "2026-11-25T13:35:01.379405+00:00",
-          "translationLastCommit": "478c09ee",
-          "translationLastModified": "2026-11-25T23:30:24+08:00",
+          "translationLastCommit": "6f3221d4",
+          "translationLastModified": "2026-12-22T18:15:56+08:00",
           "inferred": false,
           "footnoteDefs": 17,
-          "bytes": 31443,
+          "bytes": 31444,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -118485,8 +118498,8 @@
           "sourceContentHash": "sha256:81d60bf0143f4da3",
           "sourceBodyHash": "sha256:a8a07476ede69bdb",
           "translatedAt": "2026-11-27T04:12:13.273519+00:00",
-          "translationLastCommit": "d683473e",
-          "translationLastModified": "2026-11-27T12:12:31+08:00",
+          "translationLastCommit": "6f3221d4",
+          "translationLastModified": "2026-12-22T18:15:56+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 12803,
@@ -126271,11 +126284,11 @@
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
           "translatedAt": "2026-12-22T17:18:05+08:00",
-          "translationLastCommit": "6e2ef8c4",
-          "translationLastModified": "2026-12-22T16:29:35+08:00",
+          "translationLastCommit": "7a0f4caf",
+          "translationLastModified": "2026-12-22T22:42:20+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 30732,
+          "bytes": 30733,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -137942,10 +137955,10 @@
     },
     "People/呂冠緯.md": {
       "zh": {
-        "lastCommit": "d6420fe0",
-        "lastModified": "2026-12-04T22:51:49+08:00",
-        "contentHash": "sha256:31321e2281658622",
-        "bodyHash": "sha256:5b5dbb7b472ae1b0"
+        "lastCommit": "bceedfc7",
+        "lastModified": "2026-12-22T22:39:48+08:00",
+        "contentHash": "sha256:ed9f49c19bed81ec",
+        "bodyHash": "sha256:36b071d60b539e4c"
       },
       "translations": {
         "en": {
@@ -137961,8 +137974,8 @@
           "footnoteDefs": 51,
           "bytes": 51432,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ja": {
           "path": "ja/People/lu-guan-wei-junyiacademy-founder.md",
@@ -137977,8 +137990,8 @@
           "footnoteDefs": 51,
           "bytes": 56273,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ko": {
           "path": "ko/People/lu-guan-wei-junyiacademy-founder.md",
@@ -137993,8 +138006,8 @@
           "footnoteDefs": 51,
           "bytes": 55821,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "es": {
           "path": "es/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138009,8 +138022,8 @@
           "footnoteDefs": 51,
           "bytes": 56769,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "fr": {
           "path": "fr/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138025,8 +138038,8 @@
           "footnoteDefs": 51,
           "bytes": 59122,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "vi": {
           "path": "vi/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138041,8 +138054,8 @@
           "footnoteDefs": 51,
           "bytes": 64830,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "id": {
           "path": "id/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138057,8 +138070,8 @@
           "footnoteDefs": 51,
           "bytes": 45985,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "pt": {
           "path": "pt/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138073,8 +138086,8 @@
           "footnoteDefs": 51,
           "bytes": 50178,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "hi": {
           "path": "hi/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138089,8 +138102,8 @@
           "footnoteDefs": 51,
           "bytes": 114701,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ar": {
           "path": "ar/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138105,8 +138118,8 @@
           "footnoteDefs": 51,
           "bytes": 67717,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "ru": {
           "path": "ru/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138121,8 +138134,8 @@
           "footnoteDefs": 51,
           "bytes": 83343,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         },
         "de": {
           "path": "de/People/lu-guan-wei-junyiacademy-founder.md",
@@ -138137,8 +138150,8 @@
           "footnoteDefs": 51,
           "bytes": 55561,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (52→51)"
         }
       }
     },
@@ -146118,10 +146131,10 @@
     },
     "People/施明德.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:c7a690e21bd72631",
-        "bodyHash": "sha256:f379180b5e8bcecc"
+        "lastCommit": "016ffd73",
+        "lastModified": "2026-12-22T22:35:02+08:00",
+        "contentHash": "sha256:ffbd6f416fd38fee",
+        "bodyHash": "sha256:14fa9671d8e88223"
       },
       "translations": {
         "en": {
@@ -146137,8 +146150,8 @@
           "footnoteDefs": 11,
           "bytes": 13430,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ja": {
           "path": "ja/People/shih-ming-te.md",
@@ -146153,8 +146166,8 @@
           "footnoteDefs": 11,
           "bytes": 14249,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ko": {
           "path": "ko/People/shih-ming-te.md",
@@ -146169,8 +146182,8 @@
           "footnoteDefs": 11,
           "bytes": 14900,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "es": {
           "path": "es/People/shih-ming-te.md",
@@ -146185,8 +146198,8 @@
           "footnoteDefs": 11,
           "bytes": 15630,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "fr": {
           "path": "fr/People/shih-ming-te.md",
@@ -146201,8 +146214,8 @@
           "footnoteDefs": 11,
           "bytes": 15729,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "vi": {
           "path": "vi/People/shih-ming-te.md",
@@ -146217,8 +146230,8 @@
           "footnoteDefs": 11,
           "bytes": 17864,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "id": {
           "path": "id/People/shih-ming-te.md",
@@ -146233,8 +146246,8 @@
           "footnoteDefs": 11,
           "bytes": 13181,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "pt": {
           "path": "pt/People/shih-ming-te.md",
@@ -146249,8 +146262,8 @@
           "footnoteDefs": 11,
           "bytes": 14738,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "hi": {
           "path": "hi/People/shih-ming-te.md",
@@ -146265,8 +146278,8 @@
           "footnoteDefs": 11,
           "bytes": 28071,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ar": {
           "path": "ar/People/shih-ming-te.md",
@@ -146281,8 +146294,8 @@
           "footnoteDefs": 11,
           "bytes": 20657,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "ru": {
           "path": "ru/People/shih-ming-te.md",
@@ -146297,8 +146310,8 @@
           "footnoteDefs": 11,
           "bytes": 22646,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         },
         "de": {
           "path": "de/People/shih-ming-te.md",
@@ -146313,8 +146326,8 @@
           "footnoteDefs": 11,
           "bytes": 12843,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (13→11)"
         }
       }
     },
@@ -151994,12 +152007,12 @@
           "sourceCommitSha": "5b88d3fbff",
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
-          "translatedAt": "2026-12-22T11:14:09+08:00",
+          "translatedAt": "2026-12-22T17:18:01+08:00",
           "translationLastCommit": "68a9cdef",
           "translationLastModified": "2026-12-22T13:05:21+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 12699,
+          "bytes": 13019,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -152048,12 +152061,12 @@
           "sourceCommitSha": "5b88d3fbff",
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
-          "translatedAt": "2026-12-22T11:14:16+08:00",
+          "translatedAt": "2026-12-22T17:18:07+08:00",
           "translationLastCommit": "09fc9aaf",
           "translationLastModified": "2026-12-22T13:22:47+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 20454,
+          "bytes": 18142,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -170185,8 +170198,8 @@
           "sourceContentHash": "sha256:29ee16f25cde68b4",
           "sourceBodyHash": "sha256:fa9994749dd8a224",
           "translatedAt": "2026-12-22T17:18:05+08:00",
-          "translationLastCommit": "6e2ef8c4",
-          "translationLastModified": "2026-12-22T16:29:35+08:00",
+          "translationLastCommit": "7a0f4caf",
+          "translationLastModified": "2026-12-22T22:42:20+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 28105,
@@ -193915,11 +193928,11 @@
           "sourceContentHash": "sha256:a5acd8724ecb9309",
           "sourceBodyHash": "sha256:05bf91e749daff0d",
           "translatedAt": "2026-09-12T22:36:54+08:00",
-          "translationLastCommit": "c79b5268",
-          "translationLastModified": "2026-09-13T00:26:30+08:00",
+          "translationLastCommit": "1461ef09",
+          "translationLastModified": "2026-12-22T20:08:44+08:00",
           "inferred": false,
           "footnoteDefs": 8,
-          "bytes": 20180,
+          "bytes": 20184,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -204879,8 +204892,8 @@
           "sourceContentHash": "sha256:51ee9e5cce591488",
           "sourceBodyHash": "sha256:eba4f32a0cfd42a7",
           "translatedAt": "2026-09-13T04:04:14+08:00",
-          "translationLastCommit": "f4cefa9b",
-          "translationLastModified": "2026-09-13T04:14:37+08:00",
+          "translationLastCommit": "6f3221d4",
+          "translationLastModified": "2026-12-22T18:15:56+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 12013,
@@ -205532,10 +205545,10 @@
     },
     "History/戒嚴時期.md": {
       "zh": {
-        "lastCommit": "5b88d3fb",
-        "lastModified": "2026-12-08T20:49:24+08:00",
-        "contentHash": "sha256:e8a5eefcc576a838",
-        "bodyHash": "sha256:028c0bee94ad5d00"
+        "lastCommit": "016ffd73",
+        "lastModified": "2026-12-22T22:35:02+08:00",
+        "contentHash": "sha256:5fbd1dae43d49954",
+        "bodyHash": "sha256:6043c6d5cd42cf5d"
       },
       "translations": {
         "en": {
@@ -205551,8 +205564,8 @@
           "footnoteDefs": 9,
           "bytes": 16425,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "ja": {
           "path": "ja/History/martial-law-era.md",
@@ -205567,8 +205580,8 @@
           "footnoteDefs": 9,
           "bytes": 14491,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "ko": {
           "path": "ko/History/martial-law-era.md",
@@ -205583,8 +205596,8 @@
           "footnoteDefs": 9,
           "bytes": 15966,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "es": {
           "path": "es/History/martial-law-era.md",
@@ -205599,8 +205612,8 @@
           "footnoteDefs": 9,
           "bytes": 18313,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "fr": {
           "path": "fr/History/martial-law-era.md",
@@ -205615,8 +205628,8 @@
           "footnoteDefs": 9,
           "bytes": 17953,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "vi": {
           "path": "vi/History/martial-law-era.md",
@@ -205631,8 +205644,8 @@
           "footnoteDefs": 9,
           "bytes": 19874,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "id": {
           "path": "id/History/martial-law-era.md",
@@ -205647,8 +205660,8 @@
           "footnoteDefs": 9,
           "bytes": 15000,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "pt": {
           "path": "pt/History/martial-law-era.md",
@@ -205663,8 +205676,8 @@
           "footnoteDefs": 9,
           "bytes": 17035,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "hi": {
           "path": "hi/History/martial-law-era.md",
@@ -205679,8 +205692,8 @@
           "footnoteDefs": 9,
           "bytes": 32805,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "ar": {
           "path": "ar/History/martial-law-era.md",
@@ -205695,8 +205708,8 @@
           "footnoteDefs": 9,
           "bytes": 22460,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "ru": {
           "path": "ru/History/martial-law-era.md",
@@ -205711,8 +205724,8 @@
           "footnoteDefs": 9,
           "bytes": 27695,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         },
         "de": {
           "path": "de/History/martial-law-era.md",
@@ -205727,8 +205740,8 @@
           "footnoteDefs": 9,
           "bytes": 17013,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (12→9)"
         }
       }
     },
@@ -211989,11 +212002,11 @@
           "sourceContentHash": "sha256:92c000d095995392",
           "sourceBodyHash": "sha256:493dcb5683d6e166",
           "translatedAt": "2026-09-12T20:40:24+08:00",
-          "translationLastCommit": "3c20aad3",
-          "translationLastModified": "2026-09-22T00:49:37+08:00",
+          "translationLastCommit": "1461ef09",
+          "translationLastModified": "2026-12-22T20:08:44+08:00",
           "inferred": false,
           "footnoteDefs": 11,
-          "bytes": 28420,
+          "bytes": 28425,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -231416,24 +231429,24 @@
     },
     "Geography/公館.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:02c38601d122ae9f",
-        "bodyHash": "sha256:2e7aefb4f30ec2e9"
+        "lastCommit": "016ffd73",
+        "lastModified": "2026-12-22T22:35:02+08:00",
+        "contentHash": "sha256:d29547f679cb0cff",
+        "bodyHash": "sha256:618bc297fcca5fd3"
       },
       "translations": {
         "en": {
           "path": "en/Geography/gongguan.md",
           "translatedFrom": "Geography/公館.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:02c38601d122ae9f",
-          "sourceBodyHash": "sha256:2e7aefb4f30ec2e9",
-          "translatedAt": "2026-09-20T00:01:05.993062+00:00",
+          "sourceCommitSha": "016ffd73c2",
+          "sourceContentHash": "sha256:d29547f679cb0cff",
+          "sourceBodyHash": "sha256:618bc297fcca5fd3",
+          "translatedAt": "2026-12-22T14:48:43.333270+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 73684,
+          "bytes": 74353,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -231451,21 +231464,23 @@
           "footnoteDefs": 19,
           "bytes": 73416,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "ko": {
           "path": "ko/Geography/gongguan.md",
           "translatedFrom": "Geography/公館.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:02c38601d122ae9f",
-          "sourceBodyHash": "sha256:2e7aefb4f30ec2e9",
-          "translatedAt": "2026-09-18T03:40:13.375732+00:00",
+          "sourceCommitSha": "016ffd73c2",
+          "sourceContentHash": "sha256:d29547f679cb0cff",
+          "sourceBodyHash": "sha256:618bc297fcca5fd3",
+          "translatedAt": "2026-12-22T22:45:25+08:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 19,
-          "bytes": 72204,
+          "bytes": 63022,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -231483,8 +231498,10 @@
           "footnoteDefs": 19,
           "bytes": 80417,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "fr": {
           "path": "fr/Geography/gongguan.md",
@@ -231499,8 +231516,10 @@
           "footnoteDefs": 19,
           "bytes": 81714,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "vi": {
           "path": "vi/Geography/gongguan.md",
@@ -231515,8 +231534,10 @@
           "footnoteDefs": 19,
           "bytes": 88014,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "id": {
           "path": "id/Geography/gongguan.md",
@@ -231531,8 +231552,10 @@
           "footnoteDefs": 19,
           "bytes": 72833,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "pt": {
           "path": "pt/Geography/gongguan.md",
@@ -231547,8 +231570,10 @@
           "footnoteDefs": 19,
           "bytes": 69198,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "hi": {
           "path": "hi/Geography/gongguan.md",
@@ -231563,8 +231588,10 @@
           "footnoteDefs": 19,
           "bytes": 163241,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "ar": {
           "path": "ar/Geography/gongguan.md",
@@ -231579,8 +231606,10 @@
           "footnoteDefs": 19,
           "bytes": 86699,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "ru": {
           "path": "ru/Geography/gongguan.md",
@@ -231595,8 +231624,10 @@
           "footnoteDefs": 19,
           "bytes": 122241,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         },
         "de": {
           "path": "de/Geography/gongguan.md",
@@ -231611,8 +231642,10 @@
           "footnoteDefs": 19,
           "bytes": 74518,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+3 -3"
         }
       }
     },
@@ -247827,11 +247860,11 @@
           "sourceContentHash": "sha256:2b7f1bca46070aff",
           "sourceBodyHash": "sha256:136fcbce54ee6de7",
           "translatedAt": "2026-12-09T03:44:59.928414+00:00",
-          "translationLastCommit": "a68fda68",
-          "translationLastModified": "2026-12-09T12:24:09+08:00",
+          "translationLastCommit": "1461ef09",
+          "translationLastModified": "2026-12-22T20:08:44+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 16800,
+          "bytes": 16791,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -257318,10 +257351,10 @@
     },
     "Culture/伊斯蘭教在台灣.md": {
       "zh": {
-        "lastCommit": "22286539",
-        "lastModified": "2026-11-04T08:33:28+08:00",
-        "contentHash": "sha256:95c297a5e630bb43",
-        "bodyHash": "sha256:dbceb7d9f3f49bcd"
+        "lastCommit": "016ffd73",
+        "lastModified": "2026-12-22T22:35:02+08:00",
+        "contentHash": "sha256:9789914f3ad36b5c",
+        "bodyHash": "sha256:2a45d5487040f373"
       },
       "translations": {
         "en": {
@@ -257337,8 +257370,10 @@
           "footnoteDefs": 12,
           "bytes": 10228,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "ja": {
           "path": "ja/Culture/islam-in-taiwan.md",
@@ -257353,8 +257388,10 @@
           "footnoteDefs": 12,
           "bytes": 11489,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "ko": {
           "path": "ko/Culture/islam-in-taiwan.md",
@@ -257369,8 +257406,10 @@
           "footnoteDefs": 12,
           "bytes": 10249,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "es": {
           "path": "es/Culture/islam-in-taiwan.md",
@@ -257385,8 +257424,10 @@
           "footnoteDefs": 12,
           "bytes": 11617,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "fr": {
           "path": "fr/Culture/islam-in-taiwan.md",
@@ -257401,8 +257442,10 @@
           "footnoteDefs": 12,
           "bytes": 12455,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "vi": {
           "path": "vi/Culture/islam-in-taiwan.md",
@@ -257417,8 +257460,10 @@
           "footnoteDefs": 12,
           "bytes": 14102,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "id": {
           "path": "id/Culture/islam-in-taiwan.md",
@@ -257433,8 +257478,10 @@
           "footnoteDefs": 12,
           "bytes": 11558,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "pt": {
           "path": "pt/Culture/islam-in-taiwan.md",
@@ -257449,8 +257496,10 @@
           "footnoteDefs": 12,
           "bytes": 12761,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "hi": {
           "path": "hi/Culture/islam-in-taiwan.md",
@@ -257465,8 +257514,10 @@
           "footnoteDefs": 12,
           "bytes": 23743,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "ar": {
           "path": "ar/Culture/islam-in-taiwan.md",
@@ -257481,8 +257532,10 @@
           "footnoteDefs": 12,
           "bytes": 14709,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "ru": {
           "path": "ru/Culture/islam-in-taiwan.md",
@@ -257497,8 +257550,10 @@
           "footnoteDefs": 12,
           "bytes": 17325,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         },
         "de": {
           "path": "de/Culture/islam-in-taiwan.md",
@@ -257513,8 +257568,10 @@
           "footnoteDefs": 12,
           "bytes": 10781,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+10 -12"
         }
       }
     },
