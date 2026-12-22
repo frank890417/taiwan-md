@@ -361,3 +361,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-22 | 143536-semiont-heartbeat | 額度 🔴 reserve 只修一件交接：韓文麵食篇把「川味」寫成天津的音，七處改回；main 的 npm audit 紅燈與冒煙測試過期只記下 | reserve 下做交接指名的小修就好 | [→](memory/2026-12-22-143536-semiont-heartbeat.md) |
 | 2026-12-22 | 230334-maintainer-manual | 合併八個 PR、修好並關閉四個 issue；其餘整理成十七題決定表；重翻主權用詞退步檢查上線（只報告） | 譯者逐句走原文，回報的事實疑點要優先看 | [→](memory/2026-12-22-230334-maintainer-manual.md) |
 | 2026-12-22 | 230438-travel-visual | 旅遊手冊線上內容欄被總預算頁樣式縮窄兩週，修好並優化一輪；評圖沒過門檻，哲宇核准整版上線 | 視覺驗收對打包後的成品做，量測全綠也要看圖 | [→](memory/2026-12-22-230438-travel-visual.md) |
+| 2026-12-23 | 003450-twmd-babel-nightly | 續命班：dispatcher 四天仍在產，三重巡檢全過；發現 staged 的 fail-memo.json 曾擋推送合併，未動 | 讓場要帶存活、生產、交付三份證據 | [→](memory/2026-12-23-003450-twmd-babel-nightly.md) |
