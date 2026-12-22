@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-07-31T02:01:51+08:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:23:26.471426+00:00'
 ---
 
 # Traditional Craftsmanship and Intangible Cultural Heritage in Taiwan: The System Is Recognizing It, But the Apprentices Are Gone
@@ -216,31 +216,30 @@ The flip side of this sentence is: those who do not innovate today will be gone 
 
 ---
 
-## Grandfather and Grandson Plastering White Plaster Together
+## Grandfather and Grandson Applying White Plaster Together
 
-In 2022, when Su Qingliang was recognized at age 87, his grandson Su Jianming had just obtained the Ministry of Culture's Traditional Artisan qualification. That year, the grandfather and grandson jointly undertook the restoration of the tower top at the Kaohsiung Museum. 86-year-old Su Qingliang went to the construction site to guide, while the young Su Jianming plastered white plaster and repaired tiles. [^1]
+In 2022, the year Su Qingliang was designated at age 87, his grandson Su Chien-ming had just obtained the Ministry of Culture's Traditional Artisan qualification. That year, grandfather and grandson together undertook the restoration of the tower top at the Kaohsiung Museum of History. The 86-year-old Su Qingliang went to the construction site to supervise, while the younger Su Chien-ming applied white plaster and repaired tiles. [^1]
 
-Wang Ching-shuang, aged 100 (born 1922, still alive in 2025), creates for 5–6 hours every day. His sons Wang Xianmin and Wang Xianzhi took over, and his grandson Wang Junwei is the third generation. This family of three generations is one of the few craft families that did not break the apprenticeship chain. Wang Xianmin relayed his father's words:
+Centenarian Wang Qing-shuang (born 1922, still alive in 2025) creates for 5–6 hours every day. His sons Wang Hsien-min and Wang Hsien-chih have taken over the mantle, and his grandson Wang Chun-wei is the third generation. Three generations of one family are among the rare artisan lineages that have not let the apprenticeship system break. Wang Hsien-min relays his father's words:
 
-> "To do lacquerware well, you have to live long." [^29]
+> "To do lacquer art well, you must live a little longer." [^29]
 
-The Taiwan version of "To do lacquerware well, you have to live long" is "For the system to work well, we must hurry up." Taiwan only codified preservation techniques into the _Cultural Assets Preservation Act_ in 2005, 50 years after Japan; it did not split intangible cultural heritage into 5 major categories until 2016, 13 years after the UNESCO 2003 Convention. The law exists, but the number of people alive who can still do and teach is limited. Su Qingliang passed away six months after recognition; Huang Tusanshan passed away 10 years after recognition. They were all from the 1925–35 generation. What about the 1945–65 generation? When the apprenticeship system collapsed in the 1970s, they were just about to become apprentices; most changed careers.
+The Taiwan version of "To do lacquer art well, you must live a little longer" is "To make the system work, you must act fast." Taiwan only wrote preservation techniques into the Cultural Assets Preservation Act in 2005, 50 years later than Japan; it only split intangible cultural heritage into five categories in 2016, 13 years after the UNESCO 2003 Convention. The laws exist, but the people who are still alive, still practicing, and still able to teach are limited. Su Qingliang passed away half a year after his designation; Huang Tu-shan passed away 10 years after his; they were all from the 1925–35 generation. What about the 1945–65 generation? When the apprenticeship system collapsed in the 1970s, they were just at the age to become apprentices; most switched careers.
 
-The clusters remain. The clay remains. The camphor trees will still grow. The bamboo forests will still shoot up. But the apprenticeship system requires two people face-to-face, with the master correcting errors hand-in-hand. When Su Qingliang's grandson applies that coat of white plaster on the tower top, beneath that white plaster lies one of the few remaining unbroken chains of Taiwan's traditional craftsmanship.
+The settlements remain. The earth remains. Camphor trees still grow. Bamboo groves still shoot. But apprenticeship requires two people face to face, the master correcting errors hand in hand. When Su Qingliang's grandson spread that stroke of white plaster on the tower top, beneath that plaster lay one of the few unbroken chains of Taiwan's traditional crafts.
 
-The list gets longer, the number of people who can teach gets smaller. Next time you walk into a cultural creative shop and see a Living Treasure's name behind every product, behind that name, there may be a person, or there may not be.
+The longer the list, the fewer who can teach. Next time you walk into a cultural creative shop and see a Living National Treasure's name behind every product, behind that name there may still be someone — or there may be no one left.
 
 ---
 
 **Further Reading**:
 
-- [Blue Dyeing](/en/culture/taiwan-indigo-dyeing) — A complete craft history of blue dyeing, from a major Qing Dynasty export to near extinction by 1940, and its independent revival in Sanxia, Miaoli, Taiping, and Jingliao.
-- [Taiwan Floral Cloth](/en/culture/taiwan-floral-fabric) — The identity journey of Hakka red floral cloth, from Japanese colonial factory products to a symbol of local culture.
-- [Paper Umbrellas](/en/culture/taiwan-paper-umbrella) — The transformation path of Meinong paper umbrellas from rain-proof daily necessities to art pieces.
-- [Bamboo Hats](/en/culture/bamboo-hat-craft) — Rush grass weaving and representative artifacts of Taiwan's rural craftsmanship.
-- [Traditional Festivals and Ceremonies](/en/culture/traditional-festivals-and-celebrations) — Craftsmanship as the material carrier of festivals (paper offerings for Yanshui Fireworks, palanquins for Mazu processions).
-
----
+- [Indigo Dyeing](/en/culture/taiwan-indigo-dyeing) — The complete craft history of indigo dyeing, from a major Qing export to near extinction in 1940, now reviving separately in Sanxia, Miaoli, Taiping, and Jingliao
+- [Taiwan Floral Fabric](/en/culture/taiwan-floral-fabric) — The identity journey of Hakka floral fabric from Japanese-era factory product to local cultural symbol
+- [Paper Umbrellas](/en/culture/taiwan-paper-umbrella) — The transformation path of Meinong paper umbrellas from rain gear to art objects
+- [Conical Hats](/en/culture/bamboo-hat-craft) — Rush weaving and the representative implement of Taiwan's rural crafts
+- [Traditional Festivals and Celebrations](/en/culture/traditional-festivals-and-celebrations) — Crafts are the material carriers of festivals (Salt Water Beehive Fireworks' paper effigies, Mazu pilgrimages' palanquins)
+- [Taiwan Floral Tiles](/en/culture/taiwan-flower-tiles) — Color-glazed ceramic tiles that replaced some cut-and-paste and carving during the Japanese era, and the tile paintings hand-painted by cut-and-paste masters
 
 ## Image Sources
 
