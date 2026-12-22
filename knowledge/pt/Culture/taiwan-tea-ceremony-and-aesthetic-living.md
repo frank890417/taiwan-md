@@ -1,15 +1,15 @@
 ---
-title: 'A Cerimônia do Chá e a Estética da Vida em Taiwan'
-description: 'O aroma de mel provocado por uma picada de inseto, um movimento democrático dentro de uma antiga casa de estilo japonês, um mercado global conquistado pelo chá de bolhas — como a cultura do chá em Taiwan evoluiu de uma herança colonial para uma estética de vida única.'
+title: 'A Cerimônia do Chá de Taiwan e a Estética de Vida'
+description: 'Em 1867, o comerciante escocês Dodd abriu uma casa de chá em Bangka, exportando "Formosa Oolong" para Nova York; o chá rapidamente se tornou o principal produto de exportação de Taiwan durante a dinastia Qing. O chá Oriental Beauty desenvolve seu aroma de mel devido às picadas do percevejo verde; em 1855, Lin Fengchi trouxe mudas de Qingxin Oolong das Montanhas Wuyi e as plantou em Dongding, Lugu, dando origem ao Dongding Oolong. Na década de 1950, a sala de estar da residência de estilo japonês de Zhou Dewei tornou-se um salão liberal; em 1981, Zhou Yu a transformou na casa de chá Zitenglu. Em 2023, o chá oolong de Taiwan ainda representava cerca de 20% da produção global.'
 date: 2026-03-25
 category: 'Culture'
 tags:
   [
     'Cultura do Chá',
     'Cerimônia do Chá',
-    'Estética da Vida',
+    'Estética de Vida',
     'Chá Oriental Beauty',
-    'Wistaria Tea House',
+    'Zitenglu',
   ]
 subcategory: '工藝與美學'
 author: 'Taiwan.md'
@@ -21,10 +21,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣茶道與生活美學.md'
-sourceCommitSha: 'b1a5fea0'
+sourceCommitSha: '203258babd'
 sourceContentHash: 'sha256:f1b4f4bb8aa56e88'
 sourceBodyHash: 'sha256:b5154ba7226ad9d9'
-translatedAt: '2026-07-24T21:09:07+08:00'
+translatedAt: '2026-12-22T09:56:48.327070+00:00'
 ---
 
 # A Cerimônia do Chá e a Estética da Vida em Taiwan
