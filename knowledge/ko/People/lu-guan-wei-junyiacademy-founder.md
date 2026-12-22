@@ -30,10 +30,10 @@ relatedDiary: ['2026-06-14-013210-呂冠緯-evolve']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/呂冠緯.md'
-sourceCommitSha: 'd6420fe005'
-sourceContentHash: 'sha256:31321e2281658622'
-sourceBodyHash: 'sha256:5b5dbb7b472ae1b0'
-translatedAt: '2026-12-05T07:27:24.632102+00:00'
+sourceCommitSha: 'bceedfc739'
+sourceContentHash: 'sha256:ed9f49c19bed81ec'
+sourceBodyHash: 'sha256:36b071d60b539e4c'
+translatedAt: '2026-12-22T16:07:23.774122+00:00'
 ---
 
 # 뤼관웨이: 의사 면허를 땄지만 흰 가운을 입지 않은 그는 사람을 살리는 일보다 증명하기 더 어려운 일에 걸었다
@@ -144,28 +144,30 @@ _쥔이 교육 플랫폼 공식 채널: Jutor의 영어 말하기 연습 시연.
 
 다시 말해 AI는 쥔이 안에서 유용한 도구다. 그러나 “적응형 학습”이라는 간판에서는 기술이 실제로 할 수 있는 것보다 마케팅이 더 크게 외친다. 이 정직한 구분은 중요하다. 그것이 이 글에서 가장 단단한 모순으로 바로 이어지기 때문이다.
 
-## 기술이 가장 잘 돕는 사람은 마침 가장 부족하지 않은 사람이다
+## 기술이 가장 잘 도울 수 있는 대상은, 역설적으로 가장 부족한 사람들이다
 
-뤼관웨이가 건 명제는 이렇다. 온라인 자기주도학습 플랫폼으로 교육 격차를 메울 수 있다.
+뤼관웨이가 건 도박의 명제는 다음과 같다. 온라인 자기주도 학습 플랫폼을 통해 교육 격차를 해소할 수 있다는 것이다.
 
-그러나 전 세계의 학술 증거는 거의 한쪽으로, 정반대 방향을 가리킨다. 교육기술 연구자 Justin Reich는 《Failure to Disrupt》(기술만으로는 교육을 뒤집을 수 없다)에서 무료 온라인 학습 자원은 대개 원래 자원을 가진 사람들이 더 잘 사용한다고 반복적으로 논증한다[^23]. 교육 연구자 Mark Burns는 2023년에 더 직설적으로 말했다. 온라인 교육의 실제 효과는 흔히 “the educationally rich getting richer while the educationally poor get poorer”(교육적으로 부유한 사람은 더 부유해지고, 교육적으로 가난한 사람은 더 가난해지는 것)라는 것이다[^24]. 이것이 교육계가 말하는 “마태 효과”다. 온라인 자기주도학습 도구를 잘 쓰려면 기기, 안정적인 인터넷, 자율성, 옆에서 지켜보는 부모가 필요하다. 그리고 이것들은 바로 취약한 아이들에게 가장 부족한 것이다. 팬데믹 기간 네덜란드 연구는 저학력 가정 아이들의 학습 손실이 다른 아이들보다 약 60% 더 컸다고 밝혔다[^25]. 대규모 온라인 강좌(MOOC)의 이수율은 장기적으로 13% 미만이며, 이수자는 사회경제적·지리적 선을 따라 갈라진다[^26].
+그러나 전 세계의 학술적 증거는 거의 일방적으로 그 반대 방향을 가리키고 있다. 교육 기술 연구자인 저스틴 라이크(Justin Reich)는 《Failure to Disrupt》(기술 단독으로는 교육을 뒤바꿀 수 없다)에서 "무료 온라인 학습 자원은 원래 자원을 가진 사람들이 더 잘 활용하는 경향이 있다"라고 반복해서 논증한다[^23]. 교육 연구자 마크 번즈(Mark Burns)는 2023년에 이를 더욱 직설적으로 표현했다. 온라인 교육의 실제 효과는 종종 "the educationally rich getting richer while the educationally poor get poorer"(교육적 부유층은 더 부유해지고, 빈곤층은 더 가난해진다)라는 것이다[^24]. 이것이 바로 교육계에서 말하는 '마태 효과'다. 온라인 자기주도 학습 도구를 잘 활용하려면 기기, 안정적인 네트워크, 자제력, 그리고 곁에서 지켜봐 줄 보호자가 필요한데, 이것들이야말로 취약 계층 아이들에게 가장 부족한 것들이다. 팬데믹 기간 네덜란드의 연구에 따르면, 교육 수준이 낮은 가정의 아이들은 다른 아이들보다 학습 손실이 약 60% 더 높았다[^25]. 대규모 공개 온라인 강의(MOOC)의 수료율은 장기간 13% 미만이며, 수료하는 사람들은 사회경제적 및 지리적 요인에 따라 양극화되는 양상을 보인다[^26].
 
-> ⚠️ **논쟁적 관점**: 교육기술 비평가 Audrey Watters의 비판은 더 날카롭다. 그는 “무료”라는 판매 포인트 자체가 함정이라고 본다. 어떤 자원이 모든 사람에게 무료로 열려 있다고 주장할 때, 실제로는 그것을 사용할 능력을 이미 갖춘 사람과 다른 사람들 사이의 격차가 확대되는 경우가 많다는 것이다[^27]. 유네스코(UNESCO)는 2023년에 팬데믹 기간 성급한 디지털화의 결과를 “Ed-Tech Tragedy”(교육기술의 비극)라고까지 표현했다[^28]. 이런 목소리는 쥔이 개인을 겨냥한 것은 아니다. 그러나 쥔이 같은 플랫폼이 태생적으로 짊어져야 하는 구조적 역풍이다.
+> ⚠️ **논쟁적 관점**: 교육 기술 비평가 오드리 워터스(Audrey Watters)의 비판은 더욱 날카롭다. 그녀는 '무료'라는 셀링 포인트 자체가 함정이라고 주장한다. 어떤 자원이 모든 사람에게 무료로 개방된다고 선언할 때, 실제로는 이미 그것을 사용할 능력이 있는 사람과 그렇지 못한 사람 사이의 격차를 확대하는 경우가 많기 때문이다[^27]. 유네스코(UNESCO)는 2023년에 팬데믹 기간 동안 급하게 진행된 디지털화의 결과에 대해 'Ed-Tech Tragedy'(교육 기술의 비극)라는 용어까지 사용했다[^28]. 이러한 목소리들이 모든 플랫폼을 겨냥하는 것은 아니지만, 이는 균일과 같은 플랫폼이 태생적으로 짊어져야 할 구조적 역풍이다.
 
-타이완의 숫자도 이 역풍이 실제임을 뒷받침한다. 2022년 PISA 국제학생평가에 따르면, 타이완 도시 학생과 농촌 학생의 수학 성적 차이는 54점이었다. 환산하면 약 2.7학년의 격차다. 읽기는 49점, 과학은 44점 차이가 났다[^29].
+타이완의 수치 또한 이 역풍이 실재함을 뒷받침한다. 2022년 PISA(국제 학생 성취도 평가) 결과에 따르면, 타이완 도시 지역과 농촌 지역 학생들의 수학 점수 차이는 54점으로, 이는 약 2.7 학년 정도의 격차에 해당한다. 읽기에서는 49점, 과학에서는 44점의 차이가 나타났다[^29].
 
 ```tw-bars
-*수학 | 54 | ≈2.7학년
+*수학 | 54 | ≈2.7 학년
 읽기 | 49 |
 과학 | 44 |
 출처: PISA 2022(OECD), 타이완 도시·농촌 학생 3개 과목 성적 격차(점)
 ```
 
-다만 여기에는 자주 간과되는 전환점이 있다. Academia Sinica의 황민슝 등 학자들은 타이완의 학습 격차가 “도시 대 농촌”, “학교 대 학교” 사이에서만 발생하는 것이 아니라, 더 깊은 격차가 사실 같은 학교, 심지어 같은 학급 내부에 숨어 있다고 지적한다. 또한 성취가 낮은 학생의 다수는 가장 외딴 농산어촌이 아니라 도시와 읍진 지역에 집중되어 있다[^30]. 이 발견은 “도농 격차”라는 편리한 표지를 복잡하게 만든다. 격차는 실제로 존재하지만 그 형태는 “도시 vs 농산어촌”보다 더 잘게 부서져 있고, 하나의 플랫폼으로 동일하게 메우기 더 어렵다.
+2026년 9월에 발표된 PISA 2025 결과에서도 가정 배경의 영향력을 확인할 수 있다. 타이완에서 사회경제적 조건이 가장 좋은 상위 4분의 1 그룹과 가장 낮은 하위 4분의 1 그룹 학생들의 과학 평균 점수 차이는 91점으로, OECD 평균 격차인 85점과 유사했다. 또한 2015년부터 2025년까지 이 격차는 줄어들지 않았다[^52].
 
-가장 구체적인 역풍은 The Reporter가 기록한 농산어촌 현장에서 보인다. 팬데믹 휴교 기간 화롄 위리의 싼민중학교에서는 학생 112명 가운데 29명이 학교에서 컴퓨터를 빌려야 했다. 거의 4분의 1의 아이들이 집에 쓸 수 있는 기기가 없었던 것이다[^31]. 완안초등학교 전싱분교는 2M ADSL뿐이라 온라인 영상을 제대로 돌릴 수 없었고, 학생들은 커뮤니티 활동센터까지 걸어가야 인터넷에 접속할 수 있었다[^32]. 아리산 초중학교 교사 왕이첸은 사람을 조용하게 만드는 말을 한 적이 있다. “나머지 3분의 1은 늘 닿지 않는 오랜 친구들이다. 우리는 그 3분의 1을 계속 쫓고 있다”[^33]. Teach For Taiwan(TFT) 창립자 류안팅도 이런 지역에서 전면 휴교가 만든 도전 가운데 비교적 단순한 답으로 대응할 수 있는 것은 대략 10%뿐이고, “나머지 90%의 문제는 아직 답이 없다”고 말했다[^34].
+하지만 여기에는 흔히 간과되는 반전이 있다. 중앙연구원(Academia Sinica)의 황민슝 등 학자들은 타이완의 학습 격차가 단순히 '도시 대 농촌' 또는 '학교 대 학교' 사이에서만 발생하는 것이 아니라고 지적한다. 더 깊은 격차는 사실 동일한 학교, 심지어 동일한 학급 내부에도 숨어 있다. 또한 성적이 낮은 학생 대부분은 가장 외딴 오지보다는 도시와 마을에 집중되어 있다[^30]. 이 발견은 '도농 격차'라는 편리한 라벨을 복잡하게 만든다. 격차는 실재하지만, 그 형태는 '도시 vs 오지'보다 훨씬 파편화되어 있어 하나의 플랫폼으로 일괄적으로 메우기가 더 어렵기 때문이다.
 
-아무리 좋은 플랫폼이라도 먼저 컴퓨터가 있어야 하고, 충분히 빠른 인터넷이 있어야 하며, 누군가 함께 쓰도록 이끌어야 한다. 마태 효과는 여기에서 매우 구체적이다. 위리의 빌린 컴퓨터 29대이고, 완안의 제대로 돌아가지 않는 네트워크이며, 왕이첸이 말한 “늘 닿지 않는” 3분의 1이다. 뤼관웨이가 건 일은 바로 이 바람을 거슬러 가는 것이다.
+가장 구체적인 역풍은 기자들이 기록한 오지의 현장에서 드러난다. 팬데믹으로 인한 휴교 기간 동안 위리(玉里)의 삼민국중학교에서는 112명의 학생 중 29명이 학교에서 컴퓨터를 빌려야 했다. 아이들 4분의 1 가까이가 집에 사용할 수 있는 기기가 없었던 것이다[^31]. 완안국립초등학교 진흥분교는 ADSL 속도가 2M에 불과해 온라인 영상을 재생할 수 없었으며, 학생들은 인터넷을 쓰기 위해 지역 커뮤니티 센터까지 걸어가야 했다[^32]. 알리산 국중소의 왕이첸(王乙茜) 교사는 모두를 숙연하게 만드는 말을 남겼다. "나머지 3분의 1은 정기적으로 만날 수 없는 오래된 친구들입니다. 우리는 그 3분의 1을 쫓고 있습니다."[^33] '타이완을 위해 가르치다(TFT)'의 창립자 리우안팅(劉安婷) 역시 이러한 지역에서 전면 휴교로 인한 도전 과제 중 상대적으로 간단한 답변으로 대응할 수 있는 것은 약 10%뿐이며, "나머지 90%의 문제는 아직 답이 없다"라고 말했다[^34].
+
+아무리 좋은 플랫폼이라도 우선 컴퓨터가 있어야 하고, 충분히 빠른 인터넷이 있어야 하며, 함께 사용할 사람이 있어야 한다. 마태 효과는 여기서 매우 구체적이다. 그것은 위리의 빌려온 컴퓨터 29대이며, 완안의 느린 인터넷망이고, 왕이첸 교사가 말한 '정기적으로 만날 수 없는' 3분의 1이다. 뤼관웨이가 건 도박은 바로 이 바람을 거스르는 일이었다.
 
 <div
   class="video-embed"
@@ -173,7 +175,7 @@ _쥔이 교육 플랫폼 공식 채널: Jutor의 영어 말하기 연습 시연.
 >
   <iframe
     src="https://www.youtube.com/embed/neveYWSctgE"
-    title="뤼관웨이: REMOTE TAIWAN｜쥔이 교육 플랫폼 2030 교육 AI 연례회의"
+    title="呂冠緯：REMOTE TAIWAN｜均一教育平台 2030 教育 AI 年會"
     style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
     loading="lazy"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -181,7 +183,7 @@ _쥔이 교육 플랫폼 공식 채널: Jutor의 영어 말하기 연습 시연.
   ></iframe>
 </div>
 
-_쥔이 교육 플랫폼 공식 채널: 뤼관웨이가 2030 교육 AI 연례회의에서 한 “Remote Taiwan” 강연. 그가 말한 것은 바로 이 농산어촌의 역풍이며, 그가 주장한 것은 농산어촌에 필요한 것이 동정이 아니라 보이는 일이었다는 점이다._
+_균일 교육 플랫폼 공식 채널: 뤼관웨이가 2030 교육 AI 연회에서 진행한 「Remote Taiwan」 강연이다. 그는 오지의 역풍에 대해 이야기하며, 오지에 필요한 것은 동정이 아니라 '보여지는 것(be seen)'이라고 주장한다._
 
 ## 그는 어떻게 그 바람에 맞섰는가, 그리고 그가 정직하게 인정한 벽
 
@@ -255,106 +257,108 @@ _쥔이 교육 플랫폼 공식 채널: 뤼관웨이가 저출생 곱하기 AI�
 - [류안팅](/ko/people/liu-an-ting-teach-for-taiwan): Teach For Taiwan(TFT), 젊은이들을 농산어촌 교실로 보내는 2년
 - [옌창서우](/ko/people/stanley-yen): 관광의 대부에서 농산어촌 교육으로 돌아서다. 쥔이의 이름은 그에게서 빌렸다
 
-## 참고 자료
+## 참고 문헌
 
-[^1]: [뤼관웨이: 국립타이완대 의학과 신입생에게](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — 뤼관웨이의 2015년 블로그. “7년의 의학 훈련을 거치고 일반의 면허를 땄지만 전공의 수련에 들어가지 않았다”고 스스로 서술한, “흰 가운을 입지 않았다”는 점의 가장 직접적인 1차 출처다.
+[^1]: [뤼관웨이(呂冠緯): 타이완 국립 타이베이 의과대학 신입생에게](https://kuanweilu.blogspot.com/2015/09/NewNTUMEDers.html) — 뤼관웨이의 2015년 블로그 글로, "7년간의 의학 훈련을 거치고 일반과 의사 면허를 취득했음에도 레지던트 수련 과정에는 들어가지 못했다"라고 기술되어 있어, '백의를 입지 못한' 상황을 보여주는 가장 직접적인 1차 출처이다.
 
-[^2]: [팡신저우 프로필: 젊은이에게 기회를 주다](https://official.junyiacademy.org/blog/chance-to-youth/) — 쥔이 공식 웹사이트에 뤼관웨이가 쓴 글. 그가 7학년 때 국립타이완대 윈린분원에서 실습했고, 칸 아카데미에서 영감을 받았으며, 전역 뒤 청즈에 합류한 시간선을 기록한다.
+[^2]: [팡신저우(方新舟) 인물 탐구: 젊은이에게 기회를](https://official.junyiacademy.org/blog/chance-to-youth/) — 쥔이(Junyi) 공식 홈페이지에 뤼관웨이가 작성한 글로, 그가 타이완대 윈린 분원에서 실습하고 칸 아카데미(Khan Academy)로부터 영감을 얻어 전역 후 청즈(Cheng-Chih) 교육재단에 합류하기까지의 타임라인을 기록하고 있다.
 
-[^3]: [Future Family: 중책을 이어받은 뤼관웨이](https://futureparenting.cwgv.com.tw/family/content/index/28863) — 위안젠톈샤 Future Family 인터뷰. 기자가 뤼관웨이가 윈린분원에서 조손가정의 여자 환자를 만나, 자신이 그 처지였다면 오늘의 자신이 될 수 있었을지 자문한 일을 전한다.
+[^3]: [미래 Family: 중책을 이어받은 뤼관웨이](https://futureparenting.cwgv.com.tw/family/content/index/28863) — 위엔젠 천하(遠見天下) 미래 Family 인터뷰로, 기자가 뤼관웨이가 윈린 분원에서 조손 가정의 여환자를 만났던 경험과, 만약 자신이 그 상황이었다면 오늘의 자신처럼 될 수 있었을지 자문했던 내용을 전하고 있다.
 
-[^4]: [뤼관웨이: 내가 왜 의학을 버리고 교육으로 갔는가](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 뤼관웨이의 Medium 자술. 호스피스 병동에서 “사람이 임종 전 가장 신경 쓰는 것은 관계와 미완의 소망”이라는 깨달음을 얻었다는 원문을 기록한다.
+[^4]: [뤼관웨이: 내가 의사를 그만두고 교육자가 된 이유](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 뤼관웨이의 Medium 글로, 호스피스 병동에서 '사람이 떠나기 전 가장 신경 쓰는 것은 관계와 미처 이루지 못한 소망'이라는 점을 깨달은 내용을 담은 원문이다.
 
-[^5]: [뤼관웨이: 내가 왜 의학을 버리고 교육으로 갔는가](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 같은 자술. 학원이 “고액의 학원비를 낼 수 있는 사람에게만 서비스를 제공할 수 있다”는 관찰을 기록한다.
+[^5]: [뤼관웨이: 내가 의사를 그만두고 교육자가 된 이유](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 동일한 글에서, 학원(보습학원)은 '높은 수강료를 지불할 능력이 있는 사람만을 서비스할 뿐'이라는 관찰 내용을 기록하고 있다.
 
-[^6]: [쥔이 2022 졸업식 축사](https://official.junyiacademy.org/blog/3mforgraduation/) — 뤼관웨이가 졸업생에게 한 축사. “의사는 한 사람, 한 사람을 구해야 한다…… 더 이른 시기, 더 대량”이라는 원문으로, 출처가 확인되지 않는 기존 인용을 대체한다.
+[^6]: [쥔이 2022 졸업식 축사](https://official.junyiacademy.org/blog/3mforgraduation/) — 뤼관웨이가 졸업생들에게 전한 축사로, '의사는 한 사람, 한 사람을 구해야 하며... 더 이른 시기에, 더 많은 사람을 구해야 한다'는 내용의 원문이다. 출처가 불분명했던 기존 인용구를 대체한다.
 
-[^7]: [뤼관웨이: 내가 왜 의학을 버리고 교육으로 갔는가](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 같은 자술. 그가 스스로 “교육에 3년을 바쳤는데 성과가 없으면 병원으로 돌아간다”는 손절 기한을 세운 일을 기록한다.
+[^7]: [뤼관웨이: 내가 의사를 그만두고 교육자가 된 이유](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 동일한 글에서, 그가 스스로에게 '교육에 투신하여 3년 내에 성과가 없으면 병원으로 돌아가겠다'라고 정한 손절 기한을 기록하고 있다.
 
-[^8]: [뤼관웨이: 내가 왜 의학을 버리고 교육으로 갔는가](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 같은 자술. 부모와 대화하고 “스스로 생계를 유지할 것이며 폐를 끼치지 않겠다”고 약속한 원문을 기록한다.
+[^8]: [뤼관웨이: 내가 의사를 그만두고 교육자가 된 이유](https://raylu.medium.com/我為何棄醫從教-86711e0d3300) — 동일한 글에서, 그가 부모님과 대화하며 '스스로를 부양할 것이며, 부모님께 폐를 끼치지 않겠다'라고 약속한 내용을 담은 원문이다.
 
-[^9]: [팡신저우 프로필: 젊은이에게 기회를 주다](https://official.junyiacademy.org/blog/chance-to-youth/) — 쥔이 공식 웹사이트가 뤼관웨이가 2013년 7월 전역 뒤 프로젝트 교사 자격으로 청즈교육기금회에 합류했다고 기록한다.
+[^9]: [팡신저우(方新舟) 인물 탐구: 젊은이에게 기회를](https://official.junyiacademy.org/blog/chance-to-youth/) — 쥔이 공식 홈페이지에 기록된 내용으로, 뤼관웨이가 2013년 7월 전역 후 프로젝트 교사 신분으로 청즈 교육재단에 합류한 사실을 담고 있다.
 
-[^10]: [팡신저우 프로필: 젊은이에게 기회를 주다](https://official.junyiacademy.org/blog/chance-to-youth/) — 쥔이 공식 웹사이트에 뤼관웨이가 쓴 글. 팡신저우가 2013년 폐선암 수술 전 건 전화에서 “계속해 주십시오…… 적어도 10년은요. 괜찮겠습니까? 나는 당신을 믿습니다”라고 말한 원문을 기록한다.
+[^10]: [팡신저우(方新舟) 인물 탐구: 젊은이에게 기회를](https://official.junyiacademy.org/blog/chance-to-youth/) — 쥔이 공식 홈페이지에 뤼관웨이가 작성한 글로, 팡신저우가 2013년 폐선암 수술을 받기 전 했던 전화 내용인 "계속해 주세요... 적어도 10년은요, 아시겠어요? 당신을 믿습니다"라는 원문을 기록하고 있다.
 
-[^11]: [팡신저우 추모문](https://official.junyiacademy.org/blog/xin-zhou-fang/) — 쥔이 공식 웹사이트의 팡신저우 추모문. 그가 “쥔이에서 10년을 제대로 하라. 10년은 되어야 교육에 변화가 일어날 기회가 있기 때문이다”라고 부탁한 일을 기록한다.
+[^11]: [팡신저우 추모글](https://official.junyiacademy.org/blog/xin-zhou-fang/) — 쥔이 공식 홈페이지의 팡신저우 추모 글로, 그가 "쥔이에서 10년 동안 제대로 일하라, 10년은 지나야 교육의 변화를 가져올 기회가 생기기 때문이다"라고 당부했던 내용을 기록하고 있다.
 
-[^12]: [팡신저우 프로필: 젊은이에게 기회를 주다](https://official.junyiacademy.org/blog/chance-to-youth/) — 같은 글. 팡신저우의 신뢰에 대해 뤼관웨이가 “알고 보니…… 발전 잠재력이 있는 젊은이였다”고 반응한 원문을 기록한다.
+[^12]: [팡신저우(方新舟) 인물 탐구: 젊은이에게 기회를](https://official.junyiacademy.org/blog/chance-to-youth/) — 동일한 글에서, 뤼관웨이가 팡신저우의 신뢰에 응답하며 말했던 "알고 보니... 발전 가능성이 있는 젊은이였다"라는 원문을 기록하고 있다.
 
-[^13]: [쥔이 FAQ 자주 묻는 질문](https://official.junyiacademy.org/about/faqs/) — 쥔이 공식 설명. 2018년 1월 1일 청즈기금회에서 독립해 “쥔이 플랫폼 교육기금회”를 설립했고, 뤼관웨이가 이사장 겸 CEO를 맡은 조직 연혁을 설명한다.
+[^13]: [쥔이 FAQ 자주 묻는 질문](https://official.junyiacademy.org/about/faqs/) — 2018년 1월 1일 청즈 재단으로부터 독립하여 '쥔이 플랫폼 교육재단'을 설립하고, 뤼관웨이가 이사장 겸 CEO를 맡게 된 조직의 연혁에 대한 쥔이 공식 설명이다.
 
-[^14]: [쥔이 2018 CEO에서 이사장으로 인터뷰](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — 쥔이 공식 웹사이트 인터뷰. 뤼관웨이가 이사장 취임 뒤 “법적으로 책임져야 한다. 마음이 완전히 다르다”고 말한 심경 원문을 기록한다.
+[^14]: [쥔이 2018 CEO에서 이사장으로의 인터뷰](https://official.junyiacademy.org/blog/kuan_wei_interview_2018/) — 쥔이 공식 홈페이지 인터뷰로, 뤼관웨이가 이사장직을 승계한 후 "법적으로 책임을 져야 하기에 마음가짐이 완전히 다르다"라고 말한 심경을 담은 원문이다.
 
-[^15]: [위키백과: 쥔이 교육 플랫폼](https://zh.wikipedia.org/zh-tw/均一教育平台) — “쥔이”가 “균등, 일류”에서 왔고, 이름을 옌창서우의 타이둥 쥔이 초중학교에서 빌렸다는 명명 유래를 수록한다(1차 자료와 교차 확인 필요).
+[^15]: [위키백과: 쥔이 교육 플랫폼](https://zh.wikipedia.org/zh-tw/均一教育平台) — '균등(均等)'과 '일류(一流)'에서 따온 '쥔이(均一)'라는 이름의 유래(옌창서우 타이둥 쥔이 중고등학교에서 빌려온 명칭)를 수록하고 있다 (1차 자료와 교차 검증 필요).
 
-[^16]: [위키백과: 쥔이 교육 플랫폼](https://zh.wikipedia.org/zh-tw/均一教育平台) — 쥔이가 2012년 10월 공개되었고, 칸 아카데미 영상 1,000여 편을 번역하는 데서 시작했다는 초기 역사를 수록한다.
+[^16]: [위키백과: 쥔이 교육 플랫폼](https://zh.wikipedia.org/zh-tw/均一教育平台) — 2012년 10월 온라인 서비스를 시작하여 칸 아카데미의 1,000여 개 영상을 번역하는 것으로부터 출발한 쥔이의 초기 역사를 수록하고 있다.
 
-[^17]: [junyiacademy/perseus(GitHub)](https://github.com/junyiacademy/perseus) — 쥔이가 GitHub에서 칸 아카데미 문제 시스템 Perseus를 fork한 원시 코드 저장소. CC BY-NC-SA 공개 라이선스에 따른 기술 접합이지 배타적 협약이 아니었음을 뒷받침한다.
+[^17]: [junyiacademy/perseus (GitHub)](https://github.com/junyiacademy/perseus) — 쥔이가 GitHub에서 칸 아카데미의 문제 시스템인 Perseus의 소스 코드를 포크(fork)한 저장소로, 이는 배타적 계약이 아닌 CC BY-NC-SA 공개 라이선스에 따른 기술적 결합임을 증명한다.
 
-[^18]: [위키백과: 쥔이 교육 플랫폼](https://zh.wikipedia.org/zh-tw/均一教育平台) — 쥔이가 2014년부터 타이완 교육과정에 맞춘 콘텐츠를 자체 제작했고, 뤼관웨이가 칸 아카데미 창립자 Sal Khan을 방문한 기록을 수록한다.
+[^18]: [위키백과: 쥔이 교육 플랫폼](https://zh.wikipedia.org/zh-tw/均一教育平台) — 2014년부터 타이완 교육과정 내용에 맞춘 자체 콘텐츠를 제작하기 시작한 기록과, 뤼관웨이가 칸 아카데미 창립자 살 칸(Sal Khan)을 예방한 기록을 수록하고 있다.
 
-[^19]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — KPMG 안후젠예가 검증한 연례보고서. 숫자 SSOT: 누적 등록 5,289,000, 월간 활성 271,000, 영상 29,162, 연습문제 121,539.
+[^19]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — KPMG 안후젠예(安侯建業)의 감사를 받은 연례 보고서로, 수치는 SSOT(단일 진실 공급원)를 따름: 누적 등록자 5,289,000명, 월간 활성 사용자 271,000명, 영상 29,162개, 연습 문제 121,539개.
 
-[^20]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 쥔이가 자신을 “타이완 최대 무료 K12 디지털 학습 플랫폼”으로 자리매김하지만, 제3자 기관의 인정은 없으므로 “자칭”으로 표시해야 한다.
+[^20]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 쥔이가 스스로를 "타이완 최대 무료 K12 디지털 학습 플랫폼"으로 정의하고 있으나, 제3자 기관의 인증은 없으므로 '자칭'임을 표기해야 한다.
 
-[^21]: [iKala: 쥔이 교육 플랫폼 기술 사례](https://ikala.cloud/cases/junyi) — 쥔이 지능형 진단이 Google Cloud 위에 구축되어 자연어처리로 추천을 수행한다고 기록한다. 기술적 실체는 LLM 문제 생성 + 규칙 기반 지식 트리이며, 학계의 지식 추적 모델은 아니다.
+[^21]: [iKala: 쥔이 교육 플랫폼 기술 사례](https://ikala.cloud/cases/junyi) — 쥔이의 지능형 진단 시스템이 Google 클라우드 기반으로 구축되었으며, 자연어 처리를 통해 추천을 제공한다는 점을 기록하고 있다. 기술 실체는 LLM 생성 문제와 규칙 기반 지식 트리의 결합이며, 학계의 지식 추적(Knowledge Tracing) 모델은 아니다.
 
-[^22]: [쥔이 Jutor 학생 사용 이야기](https://official.junyiacademy.org/blog/jutor-story/) — 쥔이 공식 웹사이트가 명문 고등학교 학생 즈칭이 Jutor로 말하기를 연습한 소감 원문을 수록한다.
+[^22]: [쥔이 Jutor 학생 사용 사례](https://official.junyiacademy.org/blog/jutor-story/) — 쥔이 공식 홈페이지에 수록된, 1지망 고등학교에 합격한 즈칭(芝晴) 학생이 Jutor를 사용하여 말하기 연습을 한 후기 원문이다.
 
-[^23]: [Justin Reich 《Failure to Disrupt》(Stanford Digital Education)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — 교육기술 학자가 기술만으로는 교육을 뒤집을 수 없고, 무료 자원은 자원이 있는 사람들이 더 잘 사용한다고 논증한 대표 저작.
+[^23]: [Justin Reich 《Failure to Disrupt》 (스탠퍼드 디지털 교육)](https://digitaleducation.stanford.edu/book-series/2023/justin-reich-failure-disrupt-why-technology-alone-cant-transform-education) — 기술만으로는 교육을 혁신할 수 없으며, 무료 자원이 오히려 자원을 가진 사람들에게 더 유리하게 사용된다는 점을 논증한 에듀테크 학자의 대표 저서이다.
 
-[^24]: [How the Other Half Learns Online(UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns가 온라인 교육의 형평성 문제를 논하며 “교육적으로 부유한 사람은 더 부유해지고, 교육적으로 가난한 사람은 더 가난해진다”는 마태 효과를 제시한다.
+[^24]: [How the Other Half Learns Online (UKFIET, Burns 2023)](https://www.ukfiet.org/2023/how-the-other-half-learns-online-educations-equity-issues/) — Mark Burns가 온라인 교육의 형평성 문제를 논하며, '교육에서의 부익부 빈익빈' 현상인 마태 효과(Matthew Effect)를 제시한 글이다.
 
-[^25]: [네덜란드 학습 손실 격차 연구(arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — 팬데믹 기간 저학력 가정 아이들의 학습 손실이 약 60% 더 컸다고 지적한 학술 연구.
+[^25]: [네덜란드 학습 손실 격차 연구 (arXiv 2509.22136)](https://arxiv.org/pdf/2509.22136) — 학술 연구에 따르면 팬데믹 기간 동안 교육 수준이 낮은 가정의 자녀들의 학습 손실이 약 60% 더 높게 나타났다.
 
-[^26]: [온라인 교육은 불평등을 확대하는가(ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — 온라인 교육의 불평등 확대 효과를 검토한 학술 논문. MOOC 이수율이 13% 미만이고 사회경제적·지리적 선을 따라 분화된다는 증거를 포함한다.
+[^26]: [온라인 교육이 불평등을 심화시키는가 (ScienceDirect)](https://www.sciencedirect.com/science/article/abs/pii/S1043951X24001937) — 온라인 교육의 불평등 심화 효과를 검토한 학술 논문으로, MOOC 수료율이 13% 미만이며 사회경제적 및 지리적 격차에 따라 차이가 난다는 증거를 포함한다.
 
-[^27]: [Audrey Watters: The Inequalities of Online Education](http://hackeducation.com/2015/04/08/inequalities) — 교육기술 비평가가 “무료” 자원은 대개 이미 사용할 능력을 가진 사람과 다른 사람 사이의 격차를 확대한다고 논한 글.
+[^27]: [Audrey Watters: The Inequalities of Online Education](http://hackeducation.com/2015/04/08/inequalities) — 에듀테크 비평가가 '무료' 자원이 종종 기존의 역량을 갖춘 사용자들과 다른 사람들 사이의 격차를 확대시킨다는 점을 논한다.
 
-[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — 유네스코가 “교육기술의 비극”이라는 표현으로 팬데믹 기간 성급한 디지털화의 결과를 검토한 자료.
+[^28]: [UNESCO: Ed-Tech Tragedy](https://www.unesco.org/en/digital-education/ed-tech-tragedy) — 유네스코(UNESCO)가 팬데믹 기간 동안 급격하게 진행된 디지털화의 결과를 '에듀테크의 비극'이라는 관점에서 검토한다.
 
-[^29]: [CMMedia: PISA 2022 타이완 도농 격차](https://www.cmmedia.com.tw/home/articles/43949) — OECD PISA 2022 데이터를 인용해 타이완 도농 학생의 수학 격차 54점(약 2.7학년), 읽기 49점, 과학 44점을 제시한다.
+[^29]: [신촨메이(信傳媒): PISA 2022 타이완 도농 격차](https://www.cmmedia.com.tw/home/articles/43949) — OECD PISA 2022 데이터를 인용하여, 타이완의 도시와 농촌 학생 간 수학 점수 차이는 54점(약 2.7학년분), 읽기 49점, 과학 44점임을 보여준다.
 
-[^30]: [PanSci: 황민슝이 말하는 학습 격차](https://pansci.asia/archives/123763) — Academia Sinica 황민슝의 연구. 타이완의 학습 격차가 학교 안, 심지어 학급 안에 더 깊이 숨어 있고, 성취가 낮은 학생 다수가 농산어촌이 아니라 도시와 읍진 지역에 집중되어 있다는 뉘앙스를 제시한다.
+[^30]: [판커쉐(泛科學): 황민슝(黃敏雄)이 말하는 학습 격차](https://pansci.asia/archives/123763) — 중앙연구원의 황민슝 연구원이 타이완의 학습 격차가 학교 내부, 심지어 학급 내부에 더 깊게 숨겨져 있으며, 저성취 학생 대다수가 벽지보다는 도시 지역에 집중되어 있다는 미묘한 차이(nuance)를 지적한다.
 
-[^31]: [The Reporter: 팬데믹 아래 교육 기회의 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — The Reporter의 농산어촌 현장 보도. 위리 싼민중학교 학생 112명 중 29명이 컴퓨터를 빌려야 했던 디지털 기기 격차를 기록한다.
+[^31]: [바오다오저(報導者): 팬데믹 하의 교육 기회 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 바오다오저의 벽지 현장 취재로, 위리 산민 중학교 학생 112명 중 29명이 컴퓨터를 빌려야 하는 디지털 장비 격차를 기록하고 있다.
 
-[^32]: [The Reporter: 팬데믹 아래 교육 기회의 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 같은 글. 완안초등학교 전싱분교가 2M ADSL뿐이어서 학생들이 커뮤니티 활동센터로 가야 인터넷에 접속할 수 있었다고 기록한다.
+[^32]: [바오다오저(報導者): 팬데믹 하의 교육 기회 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 동일한 글에서, 완안 국립 초등학교 진흥 분교가 2M ADSL만을 갖추고 있어 학생들이 커뮤니티 활동 센터에 가야만 인터넷을 사용할 수 있는 상황을 기록하고 있다.
 
-[^33]: [The Reporter: 팬데믹 아래 교육 기회의 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 같은 글. 아리산 초중학교 교사 왕이첸의 “나머지 3분의 1은 늘 닿지 않는 오랜 친구들이다. 우리는 그 3분의 1을 계속 쫓고 있다”는 원문을 수록한다.
+[^33]: [바오다오저(報導者): 팬데믹 하의 교육 기회 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 동일한 글에서, 알리산 초중학교 교사 왕이치안(王乙茜)의 "나머지 3분의 1은 정기적으로 만날 수 없는 오래된 친구들입니다. 우리는 모두 그 3분의 1을 쫓고 있습니다"라는 원문을 수록하고 있다.
 
-[^34]: [The Reporter: 팬데믹 아래 교육 기회의 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 같은 글. Teach For Taiwan 창립자 류안팅의 “나머지 90%의 문제는 아직 답이 없다”는 원문을 수록한다.
+[^34]: [바오다오저(報導者): 팬데믹 하의 교육 기회 불평등](https://www.twreporter.org/a/covid-19-education-opportunity-inequality) — 동일한 글에서, '위로 타이완을 위해 가르치다(為台灣而教)' 창립자 류안팅(劉安婷)의 "나머지 90%의 문제에는 아직 답이 없습니다"라는 원문을 수록하고 있다.
 
-[^35]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 쥔이의 “학습 지원은 교사가 이끌며 사용하는 것”이고 “산도 도시도 아닌” 교실 속 농산어촌이라는 위치 설정 등 마태 효과 대응 장치를 기록한다.
+[^35]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 학습 지원은 '교사가 이끌어주는 방식'이라는 점과, 마태 효과에 저항하기 위한 '비산비시(非山非市, 산간 지역도 도시도 아닌 지역)' 교실의 벽지 정체성 등 쥔이의 메커니즘을 기록하고 있다.
 
-[^36]: [공익 플랫폼: 농산어촌 씨앗 양성 계획](https://www.thealliance.org.tw/service/275) — 농산어촌 씨앗교사 양성(265명, 80% 원주민)과 취약계층 방과후 학습 교사 훈련(87%가 과거 디지털 플랫폼 사용 경험 없음)을 기록한다.
+[^36]: [공익 플랫폼: 벽지 씨앗 육성 계획](https://www.thealliance.org.tw/service/275) — 벽지 씨앗 교사 육성(265명, 80%가 원주민) 및 취약 계층 학습 보조 교사 양성(87%가 과거 디지털 플랫폼 미사용자)에 관한 기록이다.
 
-[^37]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 쥔이의 자체 학습 지원 효과 평가: 사용 집단 통과율 27% vs 미사용 23%, 산도 도시도 아닌 학교 32% vs 25%(학생 6,000명 이상 추적).
+[^37]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 쥔이의 학습 지원 효과 자가 평가: 사용 그룹 통과율 27% vs 미사용 그룹 23%, 비산비시 지역 32% vs 25% (6,000명 이상의 학생 추적 조사 결과).
 
-[^38]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 연례보고서는 독립 제3자 RCT나 동료심사 성과 연구를 제공하지 않으며, 농산어촌 잔존율·이탈률도 공개하지 않는다(negative finding, 공개 독립 연구 없음은 34회 검색으로 확인).
+[^38]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 연례 보고서에는 독립적인 제3자 RCT(무작위 대조 시험)나 동료 검토를 거친 효과 연구가 제공되지 않았으며, 벽지 잔류율/이탈률 또한 공개되지 않았다 (부정적 결과: 34차례 검색을 통해 공개된 독립 연구가 없음을 확인).
 
-[^39]: [Khan Academy Efficacy Results(2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — 칸 아카데미가 토론토 1.1만 명, 인도 5,500명 규모 RCT 성과를 공개했다. 쥔이의 “RCT 없음”과 대비되는 사례다.
+[^39]: [Khan Academy Efficacy Results (2024)](https://blog.khanacademy.org/khan-academy-efficacy-results-november-2024/) — 칸 아카데미가 발표한 토론토 1.1만 명, 인도 5,500명 규모의 RCT 효과로, 쥔이가 'RCT 없음' 상태임을 비교하는 대조군으로 활용된다.
 
-[^40]: [Advocacy: 디지털 도구는 디지털 전환과 같지 않다](https://ubrand.udn.com/ubrand/story/11817/5996382) — 연합보 Advocacy 보도. 뤼관웨이가 2021년에 말한 “디지털 도구의 사용이 곧 디지털 전환의 도래를 뜻하지는 않는다”는 원문을 수록한다.
+[^40]: [창의가(倡議家): 디지털 도구는 디지털 전환과 같지 않다](https://ubrand.udn.com/ubrand/story/11817/5996382) — 유엔포(聯合報) 창의가 보도로, 뤼관웨이가 2021년에 말한 "디지털 도구의 사용이 곧 디지털 전환의 도래를 의미하는 것은 아니다"라는 원문을 수록하고 있다.
 
-[^41]: [CMMedia: 학생마다 태블릿 정책의 공정성 문제](https://www.cmmedia.com.tw/home/articles/43949) — 사회경제적 지위가 높은 가정과 낮은 가정의 태블릿 사용 지도 차이, “학생마다 태블릿은 학생마다 교사와 결합해야 한다”는 뤼관웨이의 관점을 인용한다.
+[^41]: [신촨메이(信傳媒): 태블릿을 사용하는 학생들의 형평성 문제](https://www.cmmedia.com.tw/home/articles/43949) — 사회경제적 수준에 따른 태블릿 사용 유도 방식의 차이와, "학생이 태블릿을 쓰는 것은 반드시 교사가 함께 있어야 한다"라는 뤼관웨이의 관점을 인용하고 있다.
 
-[^42]: [뤼관웨이: 풍부하고 다양한 융합의 길에서 비틀거리는 쥔이(Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — 뤼관웨이가 쥔이 2.0 비전을 말하며 “나는 아직 모든 답을 갖고 있지 않다”고 인정한 글.
+[^42]: [뤼관웨이: 다양성을 융합하는 길에서 비틀거리는 쥔이 (Medium)](https://raylu.medium.com/在融合多元的路上跌跌撞撞的均一-21abbed48cc9) — 뤼관웨이가 쥔이 2.0의 비전을 이야기하며, "나는 아직 모든 답을 가지고 있지 않다"라고 솔직하게 밝힌 글이다.
 
-[^43]: [쥔이 FAQ 자주 묻는 질문](https://official.junyiacademy.org/about/faqs/) — 쥔이가 “세 가지 하지 않음” 원칙 중 정부 입찰에서 경쟁하지 않는 이유를 공식 설명한다. “감독의 역할을 잘 수행할 수 있다”는 문구를 원문 그대로 수록한다.
+[^43]: [쥔이 FAQ 자주 묻는 질문](https://official.junyiacademy.org/about/faqs/) — 정부 입찰에 참여하지 않는다는 쥔이의 '3불 원칙(三不原則)' 중 하나에 대한 공식 설명으로, "그래야만 감독자로서의 역할을 제대로 수행할 수 있기 때문"이라는 내용을 원문 그대로 수록하고 있다.
 
-[^44]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 재정 데이터 SSOT: 2024년 총수입 약 9,692만, 기부금 98.87%, 정부 보조금 0, KPMG 검증.
+[^44]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 재무 데이터 SSOT: 2024년 총 수입 약 NT$96.92 million, 기부금 비중 98.87%, 정부 보조금 0, KPMG 감사 완료.
 
-[^45]: [쥔이 2024년 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 주요 기부자 Google, TSMC, ASML, DBS 및 Google.org의 2019년 약 100만 달러 타이완 최초 사례 기부를 기록한다.
+[^45]: [쥔이 2024 연도 영향력 보고서](https://official.junyiacademy.org/2024-annual-report/) — 주요 기부자인 Google, TSMC, ASML, DBS를 기록하고 있으며, 2019년 Google.org가 타이완에서 처음으로 진행한 약 100만 달러 규모의 기부 사례를 포함한다.
 
-[^46]: [팡신저우 추모문](https://official.junyiacademy.org/blog/xin-zhou-fang/) — 팡신저우가 쥔이 독립 전 매년 자금을 냈고, 독립 후 첫해 운영 자금도 냈으며, 현재 “창립 파트너”임을 기록한다.
+[^46]: [팡신저우 추모글](https://official.junyiacademy.org/blog/xin-zhou-fang/) — 쥔이가 독립하기 전 매년 출자했던 금액과 독립 후 첫해 운영 자금을 기록하고 있으며, 그는 현재 '창립 파트너'로 명시되어 있다.
 
-[^47]: [쥔이: 국립정치대 교육 포럼에서 AI를 말하다](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — 뤼관웨이가 “지난해 타이완 전체 신생아는 10만 7천 명뿐이었고, 올해 2월에는 6천여 명뿐이었다”고 말한 저출생 관련 원문 수치를 수록한다.
+[^47]: [쥔이: 정다(政大) 교육 포럼 AI 논의](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — 뤼관웨이가 언급한 저출산 관련 수치인 "작년 타이완 전체 신생아는 10만 7천 명이었으나, 올해 2월에는 6천여 명에 불과했다"라는 원문을 수록하고 있다.
 
-[^48]: [쥔이: 국립정치대 교육 포럼에서 AI를 말하다](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — 같은 글. 뤼관웨이의 “지육의 문제는 정말 90%를 AI에 넘길 수 있다”는 주장 원문을 수록한다.
+[^48]: [쥔이: 정다(政大) 교육 포럼 AI 논의](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — 동일한 글에서, 뤼관웨이가 주장한 "지적 능력에 관한 문제는 정말로 90%를 AI에게 넘길 수 있다"라는 내용을 원문으로 수록하고 있다.
 
-[^49]: [쥔이: 국립정치대 교육 포럼에서 AI를 말하다](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — 같은 글. “타이완은 더 이상 기다릴 시간이 없다…… 복리 효과가 가장 긴 것은 교육이기 때문이다”라는 원문을 수록한다.
+[^49]: [쥔이: 정다(政大) 교육 포럼 AI 논의](https://official.junyiacademy.org/blog/junyi_nccu_ai/) — 동일한 글에서, "타이완은 더 이상 기다릴 시간이 없다... 왜냐하면 복리 효과가 가장 길게 나타나는 것은 교육이기 때문이다"라는 원문을 수록하고 있다.
 
-[^50]: [Human Rights Watch: Students Not Products(2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — Human Rights Watch가 각국 교육기술의 아동 데이터 수집을 검토하며, 쥔이 웹사이트에 Google Analytics와 DoubleClick 추적기가 있다고 지적한 보고서.
+[^50]: [Human Rights Watch: Students Not Products (2022)](https://www.hrw.org/report/2022/05/25/how-dare-they-peep-my-private-life/childrens-rights-violations-governments) — 휴먼 라이츠 워치(Human Rights Watch)가 각국의 에듀테크 아동 데이터 수집을 검토하며, 쥔이 웹사이트에 Google Analytics와 DoubleClick 트래커가 포함되어 있음을 지적한다.
 
-[^51]: [공익 플랫폼: 농산어촌 씨앗 양성 계획](https://www.thealliance.org.tw/service/275) — 가오슝 나마샤 바난화 부족의 부눈족 아이들이 Jutor로 영어를 연습하고, 국제 방문단에게 영어로 부족 전통 이야기를 들려줄 수 있게 된 일을 기록한다.
+[^51]: [공익 플랫폼: 벽지 씨앗 육성 계획](https://www.thealliance.org.tw/service/275) — 가오슝 나마샤 바난 화(花) 부족 부농족 아이들이 Jutor를 사용하여 영어를 연습하고, 국제 방문단에게 영어로 부족의 전통 이야기를 들려줄 수 있게 된 사례를 기록하고 있다.
+
+[^52]: [PISA 2025 Results (Volume I) — Country Notes: Chinese Taipei](https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/chinese-taipei_84f6c873-en.html) — OECD가 2026년 9월 발표할 타이완 국가 보고서: 사회경제적 상위/하위 25% 학생 간 과학 점수 차이는 91점(OECD 평균은 85점)이며, 2015년부터 2025년까지 이 격차는 안정적으로 유지된 반면 같은 기간 OECD 평균 격차는 축소되었다.
