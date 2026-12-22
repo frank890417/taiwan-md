@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:ff83bac329b1d058'
-sourceBodyHash: 'sha256:def6d4350630584a'
-translatedAt: '2026-12-17T02:24:20.116102+00:00'
+sourceCommitSha: '337a92a4e4'
+sourceContentHash: 'sha256:7bf785fb0bab1d33'
+sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
+translatedAt: '2026-12-20T04:43:29+00:00'
 ---
 
 # Văn hóa xe máy ở Đài Loan
@@ -104,7 +104,7 @@ Kymco đã triển khai hệ thống đổi pin Ionex của riêng mình thay v�
 
 Chính phủ cũng đang tạo ra lực đẩy rất lớn. Các khoản trợ giá mua xe từ trung ương đến địa phương có thể lên tới NT$30,000; xe máy điện còn được miễn thuế biển số và hưởng các ưu đãi về đỗ xe. Tuy nhiên, mục tiêu cấm bán hoàn toàn xe máy chạy xăng vào năm 2035, dưới áp lực của ngành công nghiệp, đã chuyển từ trạng thái "chắc chắn" sang mức "định hướng".
 
-Thực tế cho thấy: trong số 700.000 chiếc xe máy đăng ký mới trên toàn Đài Loan vào năm 2025, tỷ lệ xe điện vẫn đang tăng trưởng nhưng chưa chiếm ưu thế áp đảo. Cơ sở hạ tầng sạc (hoặc đổi pin) tại các khu vực ngoài đô thị vẫn còn thiếu hụt. Các chủ tiệm sửa xe ở nông thôn vốn đã quen với việc sửa bộ chế hòa khí, chứ không quen với việc kết nối dây chẩn đoán lỗi điện tử. Chuyển đổi ngành công nghiệp không chỉ là vấn đề kỹ thuật, mà còn là vấn đề sinh kế của khoảng 20.000 tiệm sửa xe máy (theo dữ liệu từ Cục Công nghiệp năm 2021).
+Thực tế cho thấy: trong số 700.000 chiếc xe máy đăng ký mới trên toàn Đài Loan vào năm 2025, tỷ lệ xe điện vẫn đang tăng trưởng nhưng chưa chiếm ưu thế áp đảo. Cơ sở hạ tầng sạc (hoặc đổi pin) tại các khu vực ngoài đô thị vẫn còn thiếu hụt. Các chủ tiệm sửa xe ở nông thôn vốn đã quen với việc sửa bộ chế hòa khí, chứ không quen với việc kết nối dây chẩn đoán lỗi điện tử. Chuyển đổi ngành công nghiệp không chỉ là vấn đề kỹ thuật mà còn liên quan đến sinh kế của khoảng 20.000 cơ sở kinh doanh xe máy. Báo cáo tháng 11 năm 2021 của Trung tâm Ngân sách Lập pháp viện dẫn ước tính của Cục Phát triển Công nghiệp, bao gồm các cửa hàng chuyên một thương hiệu được nhà sản xuất ủy quyền, các cửa hàng độc lập không có ủy quyền của nhà sản xuất và các đại lý lớn chỉ kinh doanh một thương hiệu.
 
 ## Người bạn hàng xóm trong tiệm sửa xe máy
 

@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:ff83bac329b1d058'
-sourceBodyHash: 'sha256:def6d4350630584a'
-translatedAt: '2026-12-18T12:48:00.525674+00:00'
+sourceCommitSha: '337a92a4e4'
+sourceContentHash: 'sha256:7bf785fb0bab1d33'
+sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
+translatedAt: '2026-12-20T04:43:29+00:00'
 ---
 
 # Cultura da Motocicleta em Taiwan
@@ -104,7 +104,7 @@ A Kymco lançou seu próprio sistema de troca de baterias, o Ionex, optando por 
 
 O incentivo do governo é significativo. Os subsídios para a compra de veículos, somando os níveis central e local, podem chegar a até NT$30.000; além disso, motocicletas elétricas são isentas de taxa de licenciamento e possuem benefícios em estacionamentos. Contudo, o objetivo de proibir totalmente a venda de motocicletas a combustão até 2035 passou de "certo" para uma "direção" sob a pressão da indústria.
 
-A realidade é que, entre as 700.000 motocicletas registradas em todo Taiwan em 2025, a proporção de veículos elétricos ainda está crescendo, mas ainda não possui uma vantagem esmagadora. A infraestrutura de carregamento (ou troca de baterias) continua insuficiente fora das áreas urbanas. Os donos de oficinas de motocicletas em cidades e vilarejos estão acostumados a consertar carburadores, não a lidar com cabos de diagnóstico. A transição da indústria não é apenas uma questão tecnológica, mas uma questão de subsistência para cerca de 20.000 oficinas de motocicletas (dados da Agência de Indústria de 2021).
+A realidade é que, entre as 700.000 motocicletas registradas em todo Taiwan em 2025, a proporção de veículos elétricos ainda está crescendo, mas ainda não possui uma vantagem esmagadora. A infraestrutura de carregamento (ou troca de baterias) continua insuficiente fora das áreas urbanas. Os donos de oficinas de motocicletas em cidades e vilarejos estão acostumados a consertar carburadores, não a lidar com cabos de diagnóstico. A transição da indústria não é apenas uma questão técnica: dela depende o sustento de cerca de 20 mil estabelecimentos do setor de motocicletas. A estimativa do Departamento de Desenvolvimento Industrial, citada no relatório de novembro de 2021 do Centro de Orçamento do Yuan Legislativo, inclui lojas monomarca autorizadas pelos fabricantes, lojas independentes sem autorização do fabricante e grandes distribuidoras monomarca.
 
 ## O tio da oficina de esquina
 

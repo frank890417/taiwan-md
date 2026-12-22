@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:ff83bac329b1d058'
-sourceBodyHash: 'sha256:def6d4350630584a'
-translatedAt: '2026-12-17T09:47:47+08:00'
+sourceCommitSha: '337a92a4e4'
+sourceContentHash: 'sha256:7bf785fb0bab1d33'
+sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
+translatedAt: '2026-12-20T04:43:29+00:00'
 ---
 
 # Taiwan's Scooter Culture
@@ -104,7 +104,7 @@ KYMCO launched its own Ionex swapping system instead of joining the Gogoro camp.
 
 Government push is significant. Subsidies for purchasing vehicles can reach up to NT$30,000 from central and local governments, and electric scooters are exempt from license tax and enjoy parking incentives. However, the goal of a total ban on internal combustion engine (ICE) scooters by 2035 has shifted from "certain" to "a direction" under industry pressure.
 
-The reality is: among the 700,000 new scooters registered in Taiwan in 2025, the proportion of electric vehicles is still growing but has not yet achieved overwhelming dominance. Charging (or swapping) infrastructure remains insufficient outside of urban areas. Owners of scooter shops in townships are accustomed to repairing carburetors, not connecting diagnostic cables. Industry transformation is not just a technical issue; it is a livelihood issue for approximately 20,000 scooter repair shops (based on 2021 Industrial Development Bureau data).
+The reality is: among the 700,000 new scooters registered in Taiwan in 2025, the proportion of electric vehicles is still growing but has not yet achieved overwhelming dominance. Charging (or swapping) infrastructure remains insufficient outside of urban areas. Owners of scooter shops in townships are accustomed to repairing carburetors, not connecting diagnostic cables. The industry transition is not just a technical issue: the livelihoods of about 20,000 motorcycle businesses are at stake. The Legislative Yuan Budget Center’s November 2021 report cites an Industrial Development Bureau estimate covering manufacturer-authorized single-brand shops, independent shops without manufacturer authorization, and large single-brand dealers.
 
 ## The Uncles in the Scooter Shops
 

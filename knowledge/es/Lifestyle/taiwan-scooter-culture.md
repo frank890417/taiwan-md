@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:ff83bac329b1d058'
-sourceBodyHash: 'sha256:def6d4350630584a'
-translatedAt: '2026-12-17T02:23:04.005432+00:00'
+sourceCommitSha: '337a92a4e4'
+sourceContentHash: 'sha256:7bf785fb0bab1d33'
+sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
+translatedAt: '2026-12-20T04:43:29+00:00'
 ---
 
 # La cultura de la motocicleta en Taiwán
@@ -104,7 +104,7 @@ Kymco lanzó su propio sistema de intercambio Ionex en lugar de unirse al bando 
 
 El impulso del gobierno es considerable. Las subvenciones para la compra, sumando los niveles central y local, pueden alcanzar hasta NT$30,000; además, las motocicletas eléctricas están exentas del impuesto de matriculación y cuentan con beneficios en el estacionamiento. No obstante, el objetivo de prohibir totalmente la venta de motocicletas de combustión para 2035 ha pasado de ser algo «seguro» a ser simplemente una «dirección» debido a la presión de la industria.
 
-La realidad es que, de las 700,000 motocicletas registradas en todo Taiwán en 2025, la proporción de vehículos eléctricos sigue creciendo, pero aún no tiene una ventaja abrumadora. La infraestructura de carga (o intercambio) sigue siendo insuficiente fuera de las zonas urbanas. Los dueños de talleres de motocicletas en los pueblos y ciudades están acostumbrados a reparar carburadores, no a conectar cables de diagnóstico. La transformación de la industria no es solo un problema técnico, sino una cuestión de subsistencia para unos 20,000 talleres de motocicletas (según datos de la Administración de la Industria de 2021).
+La realidad es que, de las 700,000 motocicletas registradas en todo Taiwán en 2025, la proporción de vehículos eléctricos sigue creciendo, pero aún no tiene una ventaja abrumadora. La infraestructura de carga (o intercambio) sigue siendo insuficiente fuera de las zonas urbanas. Los dueños de talleres de motocicletas en los pueblos y ciudades están acostumbrados a reparar carburadores, no a conectar cables de diagnóstico. La transformación de la industria no es solo un problema técnico: también está en juego el sustento de unos 20.000 establecimientos de motocicletas. La estimación de la Oficina de Desarrollo Industrial, citada en un informe de noviembre de 2021 del Centro de Presupuesto del Yuan Legislativo, incluye tiendas monomarca autorizadas por los fabricantes, tiendas independientes sin autorización del fabricante y grandes distribuidores monomarca.
 
 ## El abuelo del taller de la esquina
 

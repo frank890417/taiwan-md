@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: 'db11a31a5b'
-sourceContentHash: 'sha256:ff83bac329b1d058'
-sourceBodyHash: 'sha256:def6d4350630584a'
-translatedAt: '2026-12-17T02:30:53.092636+00:00'
+sourceCommitSha: '337a92a4e4'
+sourceContentHash: 'sha256:7bf785fb0bab1d33'
+sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
+translatedAt: '2026-12-20T04:43:29+00:00'
 ---
 
 # Die Motorkultur Taiwans
@@ -60,7 +60,7 @@ Als SYM 1954 gegründet wurde, stellte es Fahrradteile her. 1961 schloss man ein
 
 Die nächsten vier Jahrzehnte sind ein Lehrbuchbeispiel für taiwanesische Fertigung.
 
-Die Beziehungen zwischen SYM und Honda dauerten über vierzig Jahre an, bis 2002 beide Wege gingen – weil SYM mit eigenen Modellen auf dem internationalen Markt direkt mit Honda konkurrierte. Nach der Trennung kooperierte SYM mit Hyundai und montierte dort in Taiwan Hyundai-Modelle. KYMCO ging noch radikaler: In den 2000er Jahren wurde [Taiwans größter Motorradhersteller]((zh only — convert to plain text + Chinese parenthesis)) mit einer jährlichen Produktion von über 570.000 Einheiten – exportiert nach Europa, Südostasien und China, Platz fünf in der Welt. Selbst BMW beauftragte KYMCO mit der Lieferung von Motoren für das G450X und den Range Extender für den BMW i3.
+Die Beziehungen zwischen SYM und Honda dauerten über vierzig Jahre an, bis 2002 beide Wege gingen – weil SYM mit eigenen Modellen auf dem internationalen Markt direkt mit Honda konkurrierte. Nach der Trennung kooperierte SYM mit Hyundai und montierte dort in Taiwan Hyundai-Modelle. KYMCO ging noch radikaler: In den 2000er Jahren wurde [Taiwans größter Motorradhersteller](/de/economy/taiwan-smes-and-hidden-champions/) mit einer jährlichen Produktion von über 570.000 Einheiten – exportiert nach Europa, Südostasien und China, Platz fünf in der Welt. Selbst BMW beauftragte KYMCO mit der Lieferung von Motoren für das G450X und den Range Extender für den BMW i3.
 
 Vom Zulieferer zur eigenen Marke, vom lokalen Pendlerfahrzeug zum Export – der Aufstieg der taiwanesischen Motorradindustrie war keine Frage des Enthusiasmus, sondern eine Antwort auf den riesigen Binnenmarkt.
 
@@ -104,7 +104,7 @@ Kymco führte sein eigenes Ionex-Batteriewechsel-System ein und schloss sich nic
 
 Der staatliche Antrieb ist groß. Durch Kaufprämien von der Zentralregierung und den Kommunen können Subventionen bis zu NT$30.000 betragen; zudem sind Elektro-Motorroller von der Kfz-Steuer befreit und erhalten Parkvorteile. Doch das Ziel, den Verkauf von Benzin-Motorrollern bis 2035 vollständig zu verbieten, hat sich unter dem Druck der Industrie von einem „feststehenden Plan“ zu einer bloßen „Zielrichtung“ gewandelt.
 
-Die Realität sieht so aus: Von den 700.000 neu registrierten Motorrollern in ganz Taiwan im Jahr 2025 wächst zwar der Anteil der Elektrofahrzeuge, hat aber noch keine überwältigende Dominanz erreicht. Die Lade- (oder Batteriewechsel-) Infrastruktur ist außerhalb der Städte nach wie vor unzureichend. In ländlichen Gebieten sind die Besitzer von Motorradwerkstätten darauf spezialisiert, Vergaser zu reparieren, und nicht darauf, Diagnosekabel anzuschließen. Der industrielle Wandel ist nicht nur eine technologische Frage, sondern eine Existenzfrage für etwa 20.000 Motorradwerkstätten (Daten des Bureau of Industrial Affairs aus dem Jahr 2021).
+Die Realität sieht so aus: Von den 700.000 neu registrierten Motorrollern in ganz Taiwan im Jahr 2025 wächst zwar der Anteil der Elektrofahrzeuge, hat aber noch keine überwältigende Dominanz erreicht. Die Lade- (oder Batteriewechsel-) Infrastruktur ist außerhalb der Städte nach wie vor unzureichend. In ländlichen Gebieten sind die Besitzer von Motorradwerkstätten darauf spezialisiert, Vergaser zu reparieren, und nicht darauf, Diagnosekabel anzuschließen. Der industrielle Wandel ist nicht nur eine technische Frage, sondern betrifft auch die Existenz von rund 20.000 Motorradbetrieben. Die Schätzung des Amts für Industrieentwicklung, die das Budgetzentrum des Legislativ-Yuans in seinem Bericht vom November 2021 zitiert, umfasst von Herstellern autorisierte Einmarkengeschäfte, unabhängige Betriebe ohne Herstellerzulassung und große Einmarkenhändler.
 
 ## Der Onkel in der Motorradwerkstatt
 
