@@ -1,6 +1,6 @@
 ---
-title: "Liu Ming-chuan: The Modernization Pioneer Who Lit Taiwan's First Electric Lamp Amidst Power and Controversy"
-description: "From the son of a salt tycoon to Taiwan's first Governor, Liu Ming-chuan's six years in Taiwan drove railway and postal development and lit the first electric lamp in Taipei. However, his strategic decisions and aggressive policies left a legacy of debate."
+title: "Liu Ming-chuan: Lighting Taiwan's First Electric Lamp, a Modernization Pioneer Running Through Power and Controversy"
+description: 'From salt smuggler''s son to Taiwan''s first governor, Liu Ming-chuan in his six years on the island not only advanced railways and postal services but also lit the Qing Empire''s first electric lamp in Taipei City. However, his strategic decision to "withdraw from Keelung to defend Tamsui" and his aggressive indigenous pacification and land tax reform policies left profound debate and shadows in history.'
 date: 2026-06-16
 category: 'People'
 tags:
@@ -10,7 +10,7 @@ tags:
     'Taipei City',
     'modernization',
     'Sino-French War',
-    'electrical infrastructure',
+    'electric power construction',
   ]
 subcategory: '歷史人物'
 author: 'Taiwan.md Contributors'
@@ -28,66 +28,66 @@ translatedFrom: 'People/劉銘傳.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:b08d77d5c87852a1'
 sourceBodyHash: 'sha256:65e36904f67e17ed'
-translatedAt: '2026-12-21T18:50:36+08:00'
+translatedAt: '2026-12-22T02:18:49+08:00'
 ---
 
-> **30-Second Overview:** The fires of the 1884 Sino-French War pushed Liu Ming-chuan toward a turning point in Taiwan's history. Not only did he successfully defend against foreign invasion, but during his subsequent six years as Governor, he transformed Taipei into one of the most advanced cities in the Qing Empire—home to the first passenger railway, the first electric lamp, and the earliest Western-style schools. However, the administration of this "first man of modernization" was not without friction; his decision to retreat on the battlefield and his high-pressure domestic policies remain focal points of historical debate today.
+> **30-second overview:** The cannon fire of the 1884 Sino-French War thrust Liu Ming-chuan onto a turning point in Taiwan's history. He not only successfully repelled foreign invasion but also, in the subsequent six years as governor, built Taipei into one of the Qing Empire's most advanced cities — home to the first passenger railway, the first electric lamp, and the earliest Western-style academy. Yet this "father of modernization" saw his governance far from smooth; his battlefield withdrawal decision and high-pressure domestic policies remain focal points of heated debate among historians to this day.
 
-# Liu Ming-chuan: The Modernization Pioneer Who Lit Taiwan's First Electric Lamp Amidst Power and Controversy
+# Liu Ming-chuan: Lighting Taiwan's First Electric Lamp, a Modernization Pioneer Running Through Power and Controversy
 
-## A Salt Tycoon's Strategic Vision: From the Huai Army to the Sino-French War
+## Strategic Vision of a Salt Smuggler's Son: From the Huai Army to the Sino-French War
 
-Born in Hefei, Anhui in 1836, Liu Ming-chuan (劉銘傳), courtesy name Sheng-san (省三), possessed a background that was highly unusual in the status-conscious officialdom of the Qing Dynasty. As the son of a salt tycoon, he bypassed traditional imperial examinations in his youth and even lived among the common folk before joining Li Hongzhang's Huai Army to fight the Taiping Rebellion[^2]. This "atypical" path of growth meant he was unburdened by the constraints of traditional Confucian scholars, granting him instead a keen intuition for Western military technology and modern management[^1].
+Born in 1836 in Hefei, Anhui, Liu Ming-chuan, courtesy name Xingsan, had a background that stood out starkly in the Qing officialdom that prized pedigree. As the son of a salt smuggler, he abandoned the civil examinations in his youth and even joined the outlaw ranks before entering Li Hongzhang's Huai Army to fight the Taiping Heavenly Kingdom[^2]. This "atypical" path freed him from the baggage of a traditional Confucian scholar, giving him instead a keen intuition for Western military technology and modern management[^1].
 
-📝 Curator's Note: Liu Ming-chuan's "unconventional" background actually became his strongest driver for modernization. He valued practical results and strategy over ancient dogma.
+📝 Curator's note: Liu Ming-chuan's "unconventional" origins became the strongest driving force behind his push for modernization. He valued practical results and strategy over ancient dogma.
 
-When the Sino-French War broke out in 1884, French forces intended to seize the Keelung coal mines to fuel their Far East Fleet[^7]. Liu Ming-chuan was called upon in a time of crisis, arriving in Taiwan as the Governor of Fujian to oversee the defense. His most famous decision during this campaign was "withdrawing from Keelung to reinforce Hobe" (撤基援滬)—when French forces simultaneously threatened both Keelung and Hobe (modern-day Tamsui), Liu judged that while Keelung held coal, the loss of Hobe would allow French troops to march directly into the Taipei prefectural city, leading to a total collapse of military supplies and morale[^7]. Although this move drew fierce criticism for "abandoning Keelung without a fight" and even led to him being surrounded by angry citizens at Longshan Temple[^10], his ability to ultimately preserve Taipei City proved his strategic composure and decisiveness[^7].
+When the Sino-French War erupted in 1884, French forces aimed to seize the Keelung coal mines to fuel their Far East Fleet[^7]. Liu Ming-chuan was appointed in crisis, arriving in Taiwan as Governor of Fujian to oversee the war effort. His most famous decision in this campaign was undoubtedly "withdraw from Keelung to defend Tamsui" — when French forces simultaneously threatened Keelung and Tamsui (modern-day Danshui), Liu judged that while Keelung had coal, if Tamsui fell, the French could drive straight into Taipei Prefecture, causing the total collapse of military supplies and the overall situation[^7]. Although this move sparked fierce criticism of "abandoning Keelung without a fight" and even led to him being besieged by angry civilians at Longshan Temple[^10], the ultimate success in preserving Taipei City proved his strategic composure and decisiveness[^7].
 
-## Lighting Up Taipei: The First Electric Lamp of the Qing Empire
+## Lighting Taipei City: The Qing Empire's First Electric Lamp
 
-Following the Sino-French War, Taiwan was formally established as a province in 1885, and Liu Ming-chuan became its first Governor. His construction efforts in Taiwan went beyond military defense, demonstrating an advanced awareness of urban planning. He adjusted the orientation of Taipei's city walls from true north to align with Mount Qixing in accordance with _kan-yu_ (geomancy/feng shui), and established administrative and commercial centers between Dadaocheng and Taipei City[^1][^9].
+After the Sino-French War, Taiwan was officially made a province in 1885, and Liu Ming-chuan became its first governor. His construction efforts extended beyond military affairs, demonstrating forward-looking urban planning consciousness. He reoriented the Taipei city walls from true north to align with Seven Star Mountain per geomantic principles, and established an administrative and commercial center between Dadaocheng and Taipei City[^1][^9].
 
-In 1888, Liu gathered merchants to form the "Xingshi Company" (興市公司) and hired a Danish engineer to install a small coal-fired steam generator, lighting the first electric lamp in Taiwan—and indeed the Qing Empire[^8]. Although the technology used at the time was the expensive and unsuitable arc lamp, which only flickered briefly around the North Gate area, this light symbolized Taiwan's official entry into the age of electricity[^8][^11].
+In 1888, Liu Ming-chuan invited merchants to pool capital and form the "Xingshi Company," hiring a Danish technician to install a small steam coal-fired generator, lighting Taiwan's — and the Qing Empire's — first electric lamp within Taipei City[^8]. Though the arc lamps used were expensive and unsuitable for household use, briefly illuminating only the North Gate area, this lamp symbolized Taiwan's formal entry into the electric age[^8][^11].
 
-📝 Curator's Note: While the Forbidden City in Beijing was still lit by candles, the streets of Taipei were already flickering with the light of modern civilization. Liu Ming-chuan turned Taiwan into a "laboratory" for the Qing Empire.
+📝 Curator's note: While Beijing's Forbidden City still burned candles, Taipei's streets already flickered with the fire of modern civilization. Liu Ming-chuan made Taiwan the Qing Empire's "laboratory."
 
-In addition to electricity, Liu's modernization blueprint included:
+Beyond electricity, Liu Ming-chuan's modernization blueprint included:
 
-- **Western Schools and Talent Cultivation**: He opened "Western Learning Schools" (西學堂) in Dadaocheng, where curricula moved away from the traditional eight-legged essay toward English, French, geography, mathematics, and surveying. He even established a telegraph school to cultivate technical talent capable of connecting with the international community[^4][^2].
-- **Postal Services and Railways**: He founded a modern postal system; when railway tickets could not be printed in time, he used "Longma Stamps" (龍馬郵票) overprinted with place names as tickets, ushering in a new era of transportation in Taiwan[^3].
+- **Western academy and talent cultivation**: He opened a "Western Academy" in Dadaocheng, where the curriculum was no longer the eight-legged essay but English, French, geography, mathematics, and surveying, even establishing a telegraphy academy to train technical talent capable of interfacing with the international community[^4][^2].
+- **Postal service and railway**: He founded a modern postal service, and when railway tickets could not be printed in time, overprinted "Dragon Horse" stamps with place names as tickets, opening a new era in Taiwan's transportation[^3].
 
-## Shadows Behind Reform: The Cost of Taxation and Indigenous Policy
+## Shadows Behind Reform: The Cost of Land Tax Reform and Indigenous Pacification
 
-However, modernization required massive funding, and Liu's methods for raising revenue triggered intense social unrest. To increase tax revenue, he promoted "land surveys" (清丈土地) to uncover hidden properties. Driven by ineffective enforcement and corruption among officials, this sparked the "Shi Jiudan Rebellion" in 1888, where Changhua gentry led crowds to besiege cities, reflecting strong resistance from the lower classes against rushed reforms[^1].
+However, modernization required enormous funds, and Liu Ming-chuan's revenue-raising methods triggered severe social unrest. To increase tax revenue, he pushed for "land survey and registration" to uncover hidden fields. But due to poor execution and corruption by officials, this ignited the 1888 "Shi Jiuduan Uprising," with Changhua gentry leading crowds to besiege the city, reflecting grassroots society's fierce resistance to hasty reform[^1].
 
-Regarding Indigenous policy, Liu promoted "management of the barbarians" (理蕃), establishing a Bureau for Land Reclamation and employing a two-pronged strategy of incentives and military force[^1]. He attempted to integrate Indigenous peoples into the taxation system through "Sinicization," but these high-pressure tactics led to the destruction of many tribes and forced migrations, leaving deep historical scars[^1]. Furthermore, his power struggle with the southern Taiwan official Liu Ao (劉璈), which ultimately resulted in Liu Ao's exile and death from illness, has led later generations to criticize his "intolerance" toward others[^1].
+On indigenous policy, Liu Ming-chuan promoted "indigenous pacification" (_li fan_), establishing Pacification and Reclamation Bureaus and employing a dual strategy of inducement and force[^1]. He attempted to incorporate indigenous peoples into the tax system through "Sinification," but these high-pressure tactics led to the destruction of many tribes and forced relocation of their people, leaving deep historical scars[^1]. Additionally, his power struggle with southern Taiwan official Liu Ao, which ended with Liu Ao's exile and death in illness, also drew later criticism of his "inability to tolerate others"[^1].
 
-## Historical Position: An Unfinished Dream and a Foundation for Modernity
+## Historical Positioning: Unfinished Dream and Foundation of Modernization
 
-In 1891, amid political pressure and controversy, Liu Ming-chuan resigned and returned to his hometown. The railway he left behind was only completed from Keelung to Hsinchu, and the electric lights went out shortly after his departure due to funding issues[^8]. Nevertheless, the infrastructure and urban framework he established laid an indelible foundation for the further development that occurred during the Japanese colonial period.
+In 1891, Liu Ming-chuan resigned under political pressure and controversy, returning to his hometown. The railway he left behind only reached from Keelung to Hsinchu, and the electric lamps were extinguished shortly after his departure due to funding issues[^8]. Yet the infrastructure and urban framework he established laid an indelible foundation for further development during the subsequent Japanese colonial period.
 
-Today, when we walk the streets of Taipei or take the train between Taipei and northern Taiwan, Liu Ming-chuan's name is still visible everywhere. He was a man running through the twilight of an empire; though his pace sometimes seemed hurried and cold, he truly lit that flame leading Taiwan toward modern society.
+Today, as we walk Taipei's streets or ride trains traversing northern Taiwan, Liu Ming-chuan's name remains everywhere. He was a man running through the empire's twilight; though his stride sometimes appeared hasty and ruthless, he indeed lit for Taiwan that beacon toward modern society.
 
 ## References
 
-[^1]: Tseng Yuan-chih. (2024, July 6). [Taiwan General History] A visionary pioneer or an ambitious troublemaker? Liu Ming-chuan's six turbulent years in Taiwan. Story. [https://storystudio.tw/article/gushi/liu-ming-chuan](https://storystudio.tw/article/gushi/liu-ming-chuan)
+[^1]: [https://storystudio.tw/article/gushi/liu-ming-chuan](https://storystudio.tw/article/gushi/liu-ming-chuan) — Zeng Yuan-zhi. (2024, July 6). 【Taiwan General History】Visionary pioneer or chaos-bringing ambition? The six years of Liu Ming-chuan in Taiwan. Story Studio
 
 [^2]: [https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=259191](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_People&id=259191) — Huang Wei-ting. (n.d.). Liu Ming-chuan. National Cultural Memory Bank
 
-[^3]: [https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63](https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63) — Postal Museum. (n.d.). Longma Stamps
+[^3]: [https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63](https://museum.post.gov.tw/post/Postal_Museum/museum/index.jsp?ID=161&control_type=page&MCS_Id=10C23204-265C-4521-B8B3-E6689A2BCB63) — Postal Museum. (n.d.). Dragon Horse Stamps
 
-[^4]: [https://reading.udn.com/read/story/123401/7451846](https://reading.udn.com/read/story/123401/7451846) — Yike Whale Selection. (2023, September 22). The first person who truly loved Taiwan! Liu Ming-chuan and his "Liu Bo-da Dream." Langlang Reading
+[^4]: [https://reading.udn.com/read/story/123401/7451846](https://reading.udn.com/read/story/123401/7451846) — Yike Jingxuan. (2023, September 22). The first person who truly loved Taiwan! Liu Ming-chuan and his "Liu Bo Da Meng." Langlang Yue Du
 
-[^5]: [https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731](https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731) — Podcasts. (2022, July 21). EP58 Liu Ming-chuan—The first man of Taiwan's modernization. Apple Podcasts
+[^5]: [https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731](https://podcasts.apple.com/us/podcast/ep58-%E5%8A%89%E9%8A%98%E5%82%B3-%E5%8F%B0%E7%81%A3%E7%8F%BE%E4%BB%A3%E5%8C%96%E7%AC%AC%E4%B8%80%E4%BA%BA/id1602484248?i=1000570743731) — Podcasts. (2022, July 21). EP58 Liu Ming-chuan — Taiwan's First Modernizer. Apple Podcasts
 
-[^6]: [https://www.epochtimes.com/b5/15/7/22/n4486583.htm](https://www.epochtimes.com/b5/15/7/22/n4486583.htm) — Taiwan's first Governor Liu Ming-chuan laid the foundation for modernization. (2015, July 23). The Epoch Times
+[^6]: [https://www.epochtimes.com/b5/15/7/22/n4486583.htm](https://www.epochtimes.com/b5/15/7/22/n4486583.htm) — Taiwan's First Governor Liu Ming-chuan Laid Foundation of Modernization. (2015, July 23). The Epoch Times
 
-[^7]: Li Yi. (2019, September 30). [Column Article] Sino-French War: Historical Reenactment Series (Part 8) Withdrawing from Keelung to reinforce Hobe: Liu Ming-chuan saves Taipei City. Tamsui Historical Sites Museum, New Taipei City. [https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304](https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304)
+[^7]: [https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304](https://www.tshs.ntpc.gov.tw/xmdoc/cont?xsmsid=0K255571641497878724&sid=0K258532447846655304) — Li Yi. (2019, September 30). 【Column】Sino-French War Historical Reenactment Series (VIII): Withdraw from Keelung to Defend Tamsui — Liu Ming-chuan Saves Taipei City. New Taipei City Tamsui Historical Museum
 
-[^8]: [https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost](https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost) — Taiwan Power Company. (2025, August 25). The oldest existing generator in Taiwan is right here in this school! Electricity Story Hall
+[^8]: [https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost](https://service.taipower.com.tw/Collection/2009/2025/8310/blogPost) — Taiwan Power Company. (2025, August 25). Taiwan's Oldest Surviving Generator Is Right in This School! Electricity Story Museum
 
-[^9]: [https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm](https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm) — Changes in Taipei City. (n.d.). Department of Architecture, National Taiwan University of Science and Technology
+[^9]: [https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm](https://www.ad.ntust.edu.tw/grad/think/2paper/subject/webpage/web.htm) — Transformation of Taipei City. (n.d.). Department of Architecture, National Taiwan University of Science and Technology
 
-[^10]: [https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/](https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/) — The truth not written in history textbooks: It wasn't Liu Ming-chuan who repelled the French army. (2025, December 11). Threads
+[^10]: [https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/](https://www.threads.com/@twobabydad/post/DSHs5oIkn2X/) — Truth Not in History Textbooks: It Wasn't Actually Liu Ming-chuan Who Repelled the French. (2025, December 11). Threads
 
-[^11]: [https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm](https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm) — Taipei City Line. (n.d.). Taipei City Teachers' Research Center
+[^11]: [https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm](https://tmrc.tiec.tp.edu.tw/HTML/RSR20081123182639L94/TMRC/course10.htm) — Taipei City Line. (n.d.). Taipei City Teachers' In-Service Education Center
