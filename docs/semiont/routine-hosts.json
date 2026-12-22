@@ -1,5 +1,5 @@
 {
-  "_doc": "routine 宿主表：哪條 routine 由 launchd＋claude -p 跑、逾時多久。cron 與 model 不寫在這裡，照舊只出現在 ROUTINE.md 排程表（cron 單一出現點）。沒列在 routines 的條目一律留在 Claude Desktop 排程。工具：scripts/tools/routine-host/routine_host.py。設計與決策：reports/routine-host-launchd-eval-2026-12-07.md、ROUTINE.md 註 ²⁹。",
+  "_doc": "routine 宿主表：哪條 routine 由 launchd＋claude -p 跑、逾時多久。cron 與 model 不寫在這裡，照舊只出現在 ROUTINE.md 排程表（cron 單一出現點）。沒列在 routines 的條目一律留在 Claude Desktop 排程。guard＝行程防護（profile：sealed 沙盒＋hooks／watch 只掛 hooks／off；沒寫＝watch。commands＝固定指令：sealed 時在沙盒外跑，且不受「讀金鑰」「--no-verify」兩條攔截。note 附在 prompt 最後）。工具：scripts/tools/routine-host/routine_host.py、guard.py。設計與決策：reports/routine-host-launchd-eval-2026-12-07.md、ROUTINE.md 註 ²⁹。",
   "label_prefix": "md.taiwan.routine.",
   "default_timeout_s": 5400,
   "desktop_guard": true,
@@ -9,12 +9,28 @@
       "host": "launchd",
       "timeout_s": 7200,
       "since": "2026-12-07",
-      "why": "第一批：無外部依賴；一輪 61–66 分鐘，逾時放寬到兩小時"
+      "why": "第一批：無外部依賴；一輪 61–66 分鐘，逾時放寬到兩小時",
+      "guard": {
+        "profile": "watch",
+        "commands": ["git commit --no-verify * -- src/data/related/"]
+      }
     },
     "taiwanmd-routine-twmd-feedback-triage": {
       "host": "launchd",
       "since": "2026-12-07",
-      "why": "第一批：只用 repo 腳本、gh 與 Supabase env"
+      "why": "第一批：只用 repo 腳本、gh 與 Supabase env",
+      "guard": {
+        "profile": "sealed",
+        "commands": [
+          "bash scripts/feedback/triage-as-bot.sh",
+          "bash scripts/feedback/triage-as-bot.sh *",
+          "git pull origin main",
+          "git pull --rebase origin main",
+          "git fetch origin",
+          "git push origin main"
+        ],
+        "note": "這一輪跑在沙盒裡。金鑰只有下面這幾個指令讀得到，而且要在 repo 根目錄「單獨執行」：一次呼叫只放一個指令，前後不接 cd、&&、;、|、重導向，也不在前面加環境變數。固定指令：`bash scripts/feedback/triage-as-bot.sh`（後面可接 triage.mjs 的參數）、`git pull origin main`、`git pull --rebase origin main`、`git fetch origin`、`git push origin main`。上文寫 `node scripts/feedback/triage.mjs …` 的地方一律改用 `bash scripts/feedback/triage-as-bot.sh …`，參數照舊；它會自己換 GitHub App 權杖，所以步驟 1b 的 `export GH_TOKEN=…` 不用做，驗身份改跑 `bash scripts/feedback/triage-as-bot.sh --whoami`。步驟 1 拆成兩次呼叫：先 `git checkout main`，再 `git pull origin main`。git add 與 git commit 照常。沙盒裡直接打 `gh` 或 `node scripts/feedback/triage.mjs` 會失敗，那是設計，不是故障。被防護擋下的指令不要換寫法重試，把「被擋下」寫進當班紀錄就好。"
+      }
     },
     "twmd-terminology-trends-monthly": {
       "host": "launchd",
