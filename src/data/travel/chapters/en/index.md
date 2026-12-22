@@ -7,11 +7,13 @@
 
 What does Taiwan look like? Ask people here and many will say a sweet potato.
 
-## What Taiwan is like {#taiwan tile=travel-sweet-potato fallback=cat-geography}
+## What Taiwan is like {#taiwan photo=yushan-main-peak-2017 tile=travel-sweet-potato fallback=cat-geography}
 
 <div class="tv-grid">
 
-<div class="tv-span-7 tv-opening">
+<div class="tv-span-7">
+
+<div class="tv-opening">
 
 The Central Mountain Range runs the length of Taiwan and cuts it in two.
 
@@ -20,6 +22,14 @@ Yushan stands 3,952 m. The Bunun call it Tongku Saveq, “the shelter”.
 There is one convenience store for every 1,659 people.
 
 Breakfast shops outnumber them: 18,919 as of July 2023.
+
+</div>
+
+<details class="tv-more"><summary>Where these lines come from</summary>
+
+Sweet potato: [How to Read the Taiwan Map](/en/geography/how-to-read-the-taiwan-map). Central Mountain Range: [Taiwan's Transportation System](/en/lifestyle/transportation-system). Yushan: [Taiwan's Mountains and Hiking Culture](/en/nature/taiwan-mountains-and-hiking-culture). Convenience stores: [Taiwan's Convenience Store Culture](/en/lifestyle/convenience-store-culture). Breakfast shops: [The Breakfast Shop Auntie and the Community Intelligence Network](/en/society/breakfast-shops-and-community-intelligence-network). The original sources are in each article's footnotes.
+
+</details>
 
 </div>
 
@@ -34,21 +44,14 @@ Geography/台灣地圖怎麼讀
 
 </div>
 
-<details class="tv-more"><summary>Where these lines come from</summary>
-
-Sweet potato: [How to Read the Taiwan Map](/en/geography/how-to-read-the-taiwan-map). Central Mountain Range: [Taiwan's Transportation System](/en/lifestyle/transportation-system). Yushan: [Taiwan's Mountains and Hiking Culture](/en/nature/taiwan-mountains-and-hiking-culture). Convenience stores: [Taiwan's Convenience Store Culture](/en/lifestyle/convenience-store-culture). Breakfast shops: [The Breakfast Shop Auntie and the Community Intelligence Network](/en/society/breakfast-shops-and-community-intelligence-network). The original sources are in each article's footnotes.
-
-</details>
-
 ```tw-articles
 list
 Nature/台灣山岳與登山文化
-Culture/布農族小米歲時祭儀
 Culture/台灣廟會與陣頭文化
 Culture/語言多樣性與母語文化
 ```
 
-## What you'll run into {#scenes tile=travel-breakfast}
+## What you'll run into {#scenes photo=familymart-rainy-night-taipei-2013 tile=travel-breakfast}
 
 ```tw-scenes
 breakfast
@@ -64,17 +67,9 @@ lantern
 ```tw-articles
 rail
 Food/夜市文化
-Food/臭豆腐
 Food/牛肉麵
-Food/台灣手搖飲文化
-```
-
-```tw-articles
-list
-Lifestyle/台灣市場文化與傳統市場
-Society/早餐店阿姨與社區情報網
-Society/檳榔
 Music/台灣KTV文化
+Food/台灣手搖飲文化
 ```
 
 ## In their words {#voices}
@@ -100,7 +95,7 @@ Typhoon days off | when-to-go.typhoon.day-off | when-to-go
 Trash | basics.local.taipei-trash
 ```
 
-## Arriving {#entry}
+## Arriving {#entry photo=taoyuan-customs}
 
 ### Does your passport get you in visa-free?
 
@@ -204,7 +199,7 @@ limit | entry.medicine.herbal
 
 </div>
 
-## Getting around {#getting-around tile=travel-transit fallback=cat-lifestyle}
+## Getting around {#getting-around photo=mrt-nangang-exhibition-platform-2011 tile=travel-transit fallback=cat-lifestyle}
 
 ### How do I get from Taoyuan Airport to Taipei?
 
@@ -294,12 +289,10 @@ Lifestyle/台灣交通系統 | How Taiwan gets around: the story behind its rail
 ```tw-articles
 list
 Lifestyle/台灣高鐵
-Lifestyle/台灣的公車系統
-Lifestyle/台灣YouBike文化與城市微交通革命
 Food/台灣鐵路便當
 ```
 
-## Money and phone {#money-and-phone tile=cat-economy}
+## Money and phone {#money-and-phone photo=raohe-night-market tile=cat-economy}
 
 ### How do I get a tax refund?
 
@@ -370,10 +363,9 @@ money-and-phone.wifi.itaiwan
 list
 Economy/夜市經濟學
 Technology/台灣行動支付
-Food/台灣小吃
 ```
 
-## When to go {#when-to-go tile=travel-umbrella fallback=cat-nature}
+## When to go {#when-to-go photo=typhoon-megi-fallen-tree-2016 tile=travel-umbrella fallback=cat-nature}
 
 Start with the months. Taipei's temperature and rain, and all-Taiwan typhoon counts, are labeled separately.
 
@@ -418,6 +410,7 @@ Taiwan Railway booking dates: [official site](https://www.railway.gov.tw/).
 
 ```tw-articles
 list
+Nature/颱風
 Culture/大甲媽祖遶境
 Culture/東港迎王船
 ```
@@ -425,13 +418,6 @@ Culture/東港迎王船
 </div>
 
 </div>
-
-```tw-articles
-list
-Nature/颱風
-Culture/端午節
-Culture/中秋
-```
 
 ## If something goes wrong {#help strip}
 
@@ -456,6 +442,13 @@ globe | basics.hotline.tourism | 0800-011-765 | Travel information hotline
 basics.police.interpreter
 ```
 
+```tw-articles
+list
+Lifestyle/台灣醫療與全民健保
+Society/台灣的詐騙與打詐
+Technology/地震預警系統
+```
+
 </div>
 
 <div class="tv-span-5">
@@ -478,11 +471,3 @@ Typhoons | when-to-go.typhoon.season
 </div>
 
 </div>
-
-```tw-articles
-list
-Lifestyle/台灣醫療與全民健保
-Society/台灣的詐騙與打詐
-Society/地震
-Technology/地震預警系統
-```

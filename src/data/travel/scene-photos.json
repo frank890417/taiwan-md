@@ -123,7 +123,8 @@
     "alt": {
       "zh": "一盤切塊的蛋餅和一杯封膜豆漿",
       "en": "Sliced danbing (egg crepe) on a plate with a film-sealed cup of soy milk"
-    }
+    },
+    "focus": "50% 62%"
   },
   "familymart-rainy-night-taipei-2013": {
     "src": "/travel/scenes/familymart-rainy-night-taipei-2013.webp",
@@ -321,6 +322,61 @@
     "alt": {
       "zh": "一碗白飯，上面是肉燥、一大塊爌肉和醃瓜",
       "en": "A bowl of rice topped with minced braised pork, a large piece of braised pork belly and pickled cucumber"
+    }
+  },
+  "yushan-main-peak-2017": {
+    "src": "/article-images/covers/category-nature-yushan-main-peak-2017.webp",
+    "w": 1920,
+    "h": 1280,
+    "author": "Chi-Hung Lin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yushan_Main_Peak_and_Yushan_Northern_Peak_seen_from_Dongpu_Mountain_in_the_afternoon_on_28_January_2017.jpg",
+    "place": {
+      "zh": "從東埔山看玉山主峰與北峰",
+      "en": "Yushan's main and northern peaks from Dongpu Mountain"
+    },
+    "year": "2017",
+    "alt": {
+      "zh": "午後陽光下的玉山主峰與北峰，前面是長滿森林的山坡",
+      "en": "The main and northern peaks of Yushan in afternoon light above forested slopes"
+    }
+  },
+  "taoyuan-customs": {
+    "src": "/travel/cards/taoyuan-customs.webp",
+    "w": 800,
+    "h": 600,
+    "author": "Meutnake Ah ManHO",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TW_台灣_Taiwan_台北_Taipei_臺灣桃園機場_Taoyuan_Airport_Terminal_One_入境區_Customs_counter_March_2024_R12S.jpg",
+    "place": {
+      "zh": "桃園國際機場第一航廈",
+      "en": "Taoyuan Airport Terminal 1"
+    },
+    "year": "2024",
+    "alt": {
+      "zh": "桃園國際機場第一航廈入境區的海關櫃台",
+      "en": "Customs counters in the arrivals area of Taoyuan Airport Terminal 1"
+    },
+    "focus": "50% 8%"
+  },
+  "raohe-night-market": {
+    "src": "/travel/cards/raohe-night-market.webp",
+    "w": 800,
+    "h": 600,
+    "author": "Ken Marshall",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20170530_night.jpg",
+    "place": {
+      "zh": "台北市饒河街夜市",
+      "en": "Raohe Street Night Market, Taipei"
+    },
+    "year": "2017",
+    "alt": {
+      "zh": "饒河街夜市東側入口的夜景",
+      "en": "Night view of the eastern entrance to Raohe Street Night Market"
     }
   }
 }

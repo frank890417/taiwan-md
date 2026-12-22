@@ -32,6 +32,28 @@
   --tv-frame: 1200px;
   --tv-toc-w: 200px;
   --tv-toc-gap: 40px;
+  /* 資料色（docs/brand/tokens.json 的類別六色與序列五階）：圖表只用這一份，各 widget 不要再寫死色碼。
+   * 九重葛不放進來：依識別手冊它一頁只出現一處，這一頁給了引語的引號。 */
+  --tv-cat-teal: #00806b;
+  --tv-cat-blue: #3b5bab;
+  --tv-cat-green: #5d7a1c;
+  --tv-cat-brick: #b5651d;
+  --tv-seq-1: #86c3b5;
+  --tv-seq-2: #4fa392;
+  --tv-seq-3: #1f8571;
+  --tv-seq-4: #006652;
+  --tv-seq-5: #00463a;
+}
+:root[data-theme='dark'] .travel-page {
+  --tv-cat-teal: #2fa38e;
+  --tv-cat-blue: #6b86d0;
+  --tv-cat-green: #7f9a35;
+  --tv-cat-brick: #c27a30;
+  --tv-seq-1: #1f5c52;
+  --tv-seq-2: #2a7f71;
+  --tv-seq-3: #3ea592;
+  --tv-seq-4: #6cc8b6;
+  --tv-seq-5: #a6e6d9;
 }
 .travel-page:lang(en) {
   --tv-font-title: 'Newsreader', Georgia, 'Times New Roman', serif;

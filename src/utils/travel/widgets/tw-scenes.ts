@@ -177,6 +177,8 @@ interface ScenePhoto {
   place?: Txt;
   year?: string;
   alt?: Txt;
+  /** 裁切時要留住的位置（object-position），沒寫就置中 */
+  focus?: string;
 }
 
 /** scene-photos.json 由 T7 維護，可能還不存在：每次 render 讀一次，讀不到就當空表（不 import，免得缺檔時 build 失敗）。 */
@@ -202,7 +204,7 @@ const SIZES = '(min-width: 1100px) 220px, (min-width: 700px) 45vw, 50vw';
 interface Figure {
   /** 圖本身（卡片第一格） */
   fig: string;
-  /** 照片署名（卡片最後一格）；花磚沒有 */
+  /** 照片署名（集中印在全部卡片下面）；花磚沒有 */
   credit: string;
 }
 
@@ -263,10 +265,10 @@ function photoFigure(
   return {
     fig:
       `<figure class="tv-scene-fig tv-scene-fig--photo">` +
-      `<img class="tv-scene-img" src="${esc(p.src)}"${wh} sizes="${SIZES}" alt="${esc(pick(p.alt))}" loading="lazy" decoding="async">` +
+      `<img class="tv-scene-img" src="${esc(p.src)}"${wh} sizes="${SIZES}" alt="${esc(pick(p.alt))}"${p.focus ? ` style="object-position:${esc(p.focus)}"` : ''} loading="lazy" decoding="async">` +
       `</figure>`,
     credit: parts.length
-      ? `<p class="tv-scene-credit">${zh ? '照片：' : 'Photo: '}${parts.join('<span class="tv-scene-sep" aria-hidden="true"> · </span>')}</p>`
+      ? parts.join('<span class="tv-scene-sep" aria-hidden="true"> · </span>')
       : '',
   };
 }
@@ -304,6 +306,7 @@ const widget: TravelWidget = {
     const byId = new Map((SCENES_DATA.scenes ?? []).map((s) => [s.id, s]));
     const photos = loadPhotos();
     const cards: string[] = [];
+    const credits: string[] = [];
     for (const raw of body.split('\n')) {
       const id = raw.trim();
       if (!id || id.startsWith('#')) continue;
@@ -314,19 +317,23 @@ const widget: TravelWidget = {
       if (!title || !text) continue;
       const ref = articleRef(s.article, ctx.zh);
       const f = sceneFigure(s, photos, ctx.pick, ctx.zh);
-      // 卡片固定五格（圖、標題、句子、文章連結、照片署名），樣式用 subgrid 讓同一列的卡逐格對齊
+      if (f.credit) credits.push(`<b>${esc(title)}</b> ${f.credit}`);
+      // 卡片固定四格（圖、標題、句子、文章連結），樣式用 subgrid 讓同一列的卡逐格對齊；照片出處集中到卡片下面
       cards.push(
         `<li class="tv-scene" data-scene="${esc(s.id)}">` +
           f.fig +
           `<h3 class="tv-scene-title">${esc(title)}</h3>` +
           `<p class="tv-scene-text">${esc(text)}</p>` +
           `<p class="tv-scene-read">${ref ? readLink(ref, ctx.zh, 'tv-scene-link') : ''}</p>` +
-          f.credit +
           `</li>`,
       );
     }
     return cards.length
-      ? `<div class="tv-scenes-wrap"><ul class="tv-scenes" role="list">${cards.join('')}</ul></div>`
+      ? `<div class="tv-scenes-wrap"><ul class="tv-scenes" role="list">${cards.join('')}</ul>` +
+          (credits.length
+            ? `<p class="tv-scenes-credits">${ctx.zh ? '照片：' : 'Photos: '}${credits.join(ctx.zh ? '；' : '; ')}</p>`
+            : '') +
+          `</div>`
       : '';
   },
 };

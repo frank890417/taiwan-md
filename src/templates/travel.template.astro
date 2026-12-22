@@ -19,6 +19,8 @@
  *   - tile、fallback 都可省略（省略 tile 就不畫磚）。值是 public/brand/tile/render/ 下的檔名去掉 -256.webp，
  *     例 travel-sweet-potato、cat-economy。travel-<slug>-256.webp 不存在時改用 fallback，fallback 沒給或也不存在
  *     就用 cat-lifestyle（契約第 2 節；建置時用 fs.existsSync 判斷，不會 404）。
+ *   - photo=<鍵>：章首跨頁（TravelOpener：母題磚＋紙＋照片），鍵是 src/data/travel/scene-photos.json 的鍵；
+ *     有 photo 的段落第二、四、六個會左右對調。導言用 i18n 的 hero.<錨點>.sub，沒有就不印。
  *   - strip：在這一段「之前」畫一排花磚收邊（T4 的 .tv-strip，樣式在 styles/travel/strip.css）。
  *     放在段落外面，所以會落在上一段的「來源（n）」之後。§18.7：全頁只用三處。
  *   - 段內小標用 `###`。沒有大括號的 `##` 不開新段，留在段內當小標。
@@ -59,6 +61,7 @@ import '../styles/topics-foundation.css';
 import.meta.glob('../styles/travel/*.css', { eager: true });
 import Layout from '../layouts/Layout.astro';
 import TravelCover from '../components/travel/TravelCover.astro';
+import TravelOpener from '../components/travel/TravelOpener.astro';
 import TravelToc from '../components/travel/TravelToc.astro';
 import TravelProse from '../components/travel/TravelProse.astro';
 import TravelStamp from '../components/travel/TravelStamp.astro';
@@ -90,6 +93,7 @@ interface SecMeta {
   id: string;
   title: string;
   tile: string | null;
+  photo: string | null;
   strip: boolean;
 }
 const SEC_RE = /^##\s+(.+?)\s*\{#([a-z0-9-]+)([^}]*)\}\s*$/;
@@ -125,6 +129,7 @@ function prepare(md: string): { md: string; secs: SecMeta[] } {
           id: m[2],
           title: m[1],
           tile: tileSrc(m[3]),
+          photo: /(?:^|\s)photo=([a-z0-9-]+)/.exec(m[3])?.[1] ?? null,
           strip: /(^|\s)strip(\s|$)/.test(m[3]),
         });
         // render-core 依 <h2 切段並在每段結尾附來源，所以段落標記必須是 h2
@@ -158,6 +163,14 @@ const sections = parts.flatMap((p) => {
   if (!m || !meta) return [];
   return [{ ...meta, html: p.slice(m[0].length).trim() }];
 });
+
+// 章首跨頁左右交錯：依出現順序，單數照片在後、雙數照片在前
+const openers = sections.filter((s) => s.photo).map((s) => s.id);
+const openerSub = (id: string) => {
+  const k = `hero.${id}.sub`;
+  const v = t(k);
+  return v === k ? undefined : v;
+};
 
 const secLabel = (id: string, fallback: string) => {
   const k = `sec.${id}`;
@@ -213,7 +226,6 @@ const jsonld = {
     lang={fbLang}
   >
     <TravelCover
-      kicker={pickText(topic.title, lang)}
       title={t('hero.index.title')}
       sub={t('hero.index.sub')}
       items={allItems}
@@ -267,22 +279,34 @@ const jsonld = {
                   class="tv-sec"
                   aria-labelledby={`tv-sec-${s.id}-h`}
                 >
-                  <header class="tv-sec-head">
-                    {s.tile && (
-                      <img
-                        class="tv-sec-tile"
-                        src={s.tile}
-                        width="64"
-                        height="64"
-                        alt=""
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    )}
-                    <h2 class="tv-sec-title" id={`tv-sec-${s.id}-h`}>
-                      {s.title}
-                    </h2>
-                  </header>
+                  {s.photo ? (
+                    <TravelOpener
+                      id={s.id}
+                      title={s.title}
+                      sub={openerSub(s.id)}
+                      tile={s.tile}
+                      photo={s.photo}
+                      flip={openers.indexOf(s.id) % 2 === 1}
+                      zh={zhPage}
+                    />
+                  ) : (
+                    <header class="tv-sec-head">
+                      {s.tile && (
+                        <img
+                          class="tv-sec-tile"
+                          src={s.tile}
+                          width="64"
+                          height="64"
+                          alt=""
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      )}
+                      <h2 class="tv-sec-title" id={`tv-sec-${s.id}-h`}>
+                        {s.title}
+                      </h2>
+                    </header>
+                  )}
                   {s.html ? (
                     <div class="tv-sec-body tv-prose">
                       <TravelProse html={s.html} lang={lang} />

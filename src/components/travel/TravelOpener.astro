@@ -1,0 +1,79 @@
+---
+/**
+ * TravelOpener — 章首跨頁：母題磚＋紙（段名、一句導言）＋一張實景照片，拼成一列，
+ * 把封面「花磚牆圍著一塊紙」的樣子帶進內頁（2026-12-22 視覺優化）。
+ * 沒有 photo 的段落照舊用 .tv-sec-head（模板處理），不進這個元件。
+ * 照片一律取自 src/data/travel/scene-photos.json（作者、授權、來源齊全才登記），署名印在照片下緣。
+ */
+import photosJson from '../../data/travel/scene-photos.json';
+import { esc, type Txt } from '../../utils/travel/render-core';
+
+interface Props {
+  id: string;
+  title: string;
+  sub?: string;
+  /** 節首磚 256 px 圖的路徑；沒有就只放紙與照片 */
+  tile: string | null;
+  photo: string;
+  /** 照片放前面（磚放後面）；前後章交錯用 */
+  flip?: boolean;
+  zh: boolean;
+}
+interface Photo {
+  src: string;
+  w: number;
+  h: number;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+  place: Txt;
+  year: string;
+  alt: Txt;
+  /** 裁切時要留住的位置（object-position），沒寫就置中 */
+  focus?: string;
+}
+const { id, title, sub, tile, photo, flip = false, zh } = Astro.props;
+const p = (photosJson as unknown as Record<string, Photo>)[photo];
+if (!p) throw new Error(`TravelOpener：scene-photos.json 沒有 ${photo}`);
+const pick = (t: Txt) => (typeof t === 'string' ? t : zh ? t.zh : t.en);
+const where = [pick(p.place), p.year].filter(Boolean).join(zh ? '，' : ', ');
+const link = (href: string, text: string) =>
+  `<a class="no-external-icon" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const credit = `${zh ? '照片：' : 'Photo: '}${esc(where)} · ${link(p.sourceUrl, p.author)} · ${link(p.licenseUrl, p.license)}`;
+---
+
+<header class:list={['tv-open', flip && 'is-flip', !tile && 'no-tile']}>
+  {
+    tile && (
+      <img
+        class="tv-open-tile"
+        src={tile}
+        srcset={`${tile} 256w, ${tile.replace('-256.webp', '.webp')} 512w`}
+        sizes="(min-width: 720px) 240px, 38vw"
+        width="256"
+        height="256"
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    )
+  }
+  <div class="tv-open-panel">
+    <h2 class="tv-sec-title" id={`tv-sec-${id}-h`}>{title}</h2>
+    {sub && <p class="tv-open-sub">{sub}</p>}
+  </div>
+  <figure class="tv-open-fig">
+    <img
+      class="tv-open-img"
+      src={p.src}
+      width={p.w}
+      height={p.h}
+      alt={pick(p.alt)}
+      style={p.focus && `object-position:${p.focus}`}
+      loading="lazy"
+      decoding="async"
+    />
+    <figcaption class="tv-open-credit" set:html={credit} />
+  </figure>
+</header>

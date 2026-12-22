@@ -1,0 +1,126 @@
+/* opener.css — 章首跨頁（TravelOpener.astro）：母題磚＋紙＋照片拼成一列，磚與照片同高、貼著紙，直角、1px 線、無陰影。
+ * 字只放在紙上。桌機 240 px 高；手機磚與照片並排在上、段名在下。 */
+.travel-page .tv-open {
+  --tv-open-h: 240px;
+  display: grid;
+  grid-template-columns: var(--tv-open-h) minmax(0, 1fr) minmax(0, 420px);
+  grid-template-areas: 'tile panel photo';
+  align-items: start;
+  margin: 0 0 1.1rem;
+}
+.travel-page .tv-open.is-flip {
+  grid-template-columns: minmax(0, 420px) minmax(0, 1fr) var(--tv-open-h);
+  grid-template-areas: 'photo panel tile';
+}
+.travel-page .tv-open.no-tile {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 600px);
+  grid-template-areas: 'panel photo';
+}
+.travel-page .tv-open.no-tile.is-flip {
+  grid-template-columns: minmax(0, 600px) minmax(0, 1fr);
+  grid-template-areas: 'photo panel';
+}
+.travel-page .tv-open .tv-open-tile {
+  grid-area: tile;
+  display: block;
+  width: 100%;
+  height: var(--tv-open-h);
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+}
+.travel-page .tv-open-panel {
+  grid-area: panel;
+  box-sizing: border-box;
+  min-width: 0;
+  height: var(--tv-open-h);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 1rem 1.6rem;
+  border-block: 1px solid var(--tv-line-strong);
+}
+.travel-page .tv-open.no-tile:not(.is-flip) .tv-open-panel {
+  padding-inline-start: 0;
+}
+.travel-page .tv-open .tv-sec-title {
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  text-wrap: balance;
+}
+.travel-page .tv-open-sub {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--tv-ink-2);
+  text-wrap: pretty;
+}
+.travel-page .tv-open-fig {
+  grid-area: photo;
+  min-width: 0;
+  margin: 0;
+}
+.travel-page .tv-open .tv-open-img {
+  display: block;
+  width: 100%;
+  height: var(--tv-open-h);
+  max-height: none;
+  object-fit: cover;
+  border-radius: 0;
+  background: var(--tv-paper-2);
+}
+.travel-page .tv-open-credit,
+.travel-page .tv-scenes-credits {
+  margin: 0.35rem 0 0;
+  max-width: none;
+  font-size: 0.68rem;
+  line-height: 1.5;
+  text-align: start;
+  color: var(--tv-ink-3);
+  overflow-wrap: anywhere;
+}
+.travel-page :is(.tv-open-credit, .tv-scenes-credits) a {
+  color: inherit;
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--tv-line-strong);
+  text-underline-offset: 2px;
+}
+/* 有章首的段落，畫面自己就是分界，不再畫上框線 */
+.travel-page .tv-sec:has(> .tv-open) {
+  border-top: 0;
+}
+@media (max-width: 719px) {
+  .travel-page .tv-open,
+  .travel-page .tv-open.is-flip {
+    --tv-open-h: 38vw;
+    grid-template-columns: var(--tv-open-h) minmax(0, 1fr);
+    grid-template-areas:
+      'tile photo'
+      'panel panel';
+  }
+  .travel-page .tv-open.is-flip {
+    grid-template-columns: minmax(0, 1fr) var(--tv-open-h);
+    grid-template-areas:
+      'photo tile'
+      'panel panel';
+  }
+  .travel-page .tv-open.no-tile,
+  .travel-page .tv-open.no-tile.is-flip {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'photo'
+      'panel';
+  }
+  .travel-page .tv-open-panel,
+  .travel-page .tv-open.no-tile:not(.is-flip) .tv-open-panel {
+    height: auto;
+    gap: 0.3rem;
+    padding: 0.7rem 0 0;
+    border: 0;
+  }
+  .travel-page .tv-open .tv-sec-title {
+    font-size: 1.75rem;
+  }
+}

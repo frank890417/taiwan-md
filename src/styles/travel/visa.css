@@ -105,25 +105,16 @@
   background: var(--tv-paper);
 }
 .travel-page .tv-vg-a {
-  --vg: #1f8571;
+  --vg: var(--tv-seq-3);
 }
 .travel-page .tv-vg-b {
-  --vg: #4fa392;
+  --vg: var(--tv-seq-2);
 }
 .travel-page .tv-vg-c {
-  --vg: #86c3b5;
+  --vg: var(--tv-seq-1);
 }
 .travel-page .tv-vg-d {
   --vg: var(--tv-line-strong);
-}
-:root[data-theme='dark'] .travel-page .tv-vg-a {
-  --vg: #3ea592;
-}
-:root[data-theme='dark'] .travel-page .tv-vg-b {
-  --vg: #2a7f71;
-}
-:root[data-theme='dark'] .travel-page .tv-vg-c {
-  --vg: #1f5c52;
 }
 .travel-page .tv-vg-days {
   display: flex;
@@ -179,6 +170,19 @@
   font-size: 1.05rem !important;
   font-weight: 700;
   color: var(--tv-ink);
+}
+/* 天數卡已經寫「90 天免簽」，組名只留給讀屏與查詢器；試辦那一列的組名有期限，要看得見 */
+.travel-page .tv-vgroup:not(.is-wide) .tv-vg-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0 !important;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.travel-page .tv-vgroup {
+  position: relative;
 }
 .travel-page .tv-vg-cond {
   margin: 0 0 0.5rem;
@@ -269,7 +273,7 @@
 }
 
 /* 滿版（容器 ≥720px，2026-12 T5b）：三張天數卡並排一列，天數大字（Mono）在卡頂、條件文字吃整張卡寬；
- * 列高由最長的那張（14 天，兩組）決定，其他卡靠上。窄欄或手機照舊一張一列、天數在 inline-start。 */
+ * 條件不同的組合（試辦）是下面一條橫列。窄欄或手機照舊一張一列、天數在 inline-start。 */
 .travel-page .tv-visa {
   container-type: inline-size;
 }
@@ -298,6 +302,12 @@
   .travel-page .tv-vg-cond {
     font-size: 0.8rem;
     line-height: 1.55;
+  }
+  .travel-page .tv-vgroup.is-wide {
+    grid-column: 1 / -1;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 1.6rem;
+    align-items: start;
   }
   /* 選擇器（標籤在上）與答案卡左右並排；沒有 JS 時選擇器是 hidden，答案卡自己吃滿 */
   .travel-page .tv-visa-top {
