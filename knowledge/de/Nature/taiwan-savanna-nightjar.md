@@ -25,7 +25,7 @@ rationale:
   where_it_hedges: 'Die Dezibelwerte weichen je nach Quelle ab; verwendet wird die wissenschaftliche Messung samt Messbedingungen. Angaben zur Brutzeit stehen nebeneinander. Die Gründe für die Zunahme sind Vermutungen der Forschung und bleiben im Text als solche erkennbar.'
   whos_pushing_back: 'Anwohner, die der Ruf um den Schlaf bringt und die sich eine Entfernung der Vögel durch die Behörden wünschen, sowie Menschen, die in der Nachtschwalbe eine Lärmquelle sehen und keinen Teil der Stadtökologie.'
 translatedFrom: 'Nature/臺灣夜鷹.md'
-sourceCommitSha: '4a6d734285'
+sourceCommitSha: 'bceedfc739'
 sourceContentHash: 'sha256:f68fa60366d555fe'
 sourceBodyHash: 'sha256:92a939597c74bc1d'
 translatedAt: '2026-12-22T21:37:19+08:00'
