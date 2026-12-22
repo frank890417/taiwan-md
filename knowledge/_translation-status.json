@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-22T19:41:28+08:00",
-    "zhCommitHead": "e8c5babe70",
+    "lastUpdated": "2026-12-22T19:55:21+08:00",
+    "zhCommitHead": "8f17b9414f",
     "totalZh": 1459,
     "activeLanguages": [
       "en",
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1459,
-        "fresh": 1230,
+        "fresh": 1231,
         "stale": 26,
         "metadata_stale": 57,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       }
     },
@@ -125789,8 +125789,8 @@
           "sourceContentHash": "sha256:b08d77d5c87852a1",
           "sourceBodyHash": "sha256:65e36904f67e17ed",
           "translatedAt": "2026-12-22T17:17:59+08:00",
-          "translationLastCommit": "4d499201",
-          "translationLastModified": "2026-12-22T14:24:24+08:00",
+          "translationLastCommit": "8f17b941",
+          "translationLastModified": "2026-12-22T19:41:29+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 10938,
@@ -126126,12 +126126,12 @@
           "sourceCommitSha": "6bca1263da",
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
-          "translatedAt": "2026-12-22T11:13:58+08:00",
+          "translatedAt": "2026-12-22T17:17:47+08:00",
           "translationLastCommit": "3df2d702",
           "translationLastModified": "2026-12-22T15:51:41+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 25635,
+          "bytes": 20626,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
@@ -145967,8 +145967,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-22T17:17:59+08:00",
-          "translationLastCommit": "6a6a6cf9",
-          "translationLastModified": "2026-12-22T05:54:03+08:00",
+          "translationLastCommit": "8f17b941",
+          "translationLastModified": "2026-12-22T19:41:29+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 14763,
@@ -165523,7 +165523,20 @@
           "reason": "same-commit"
         },
         "de": {
-          "status": "missing"
+          "path": "de/People/james-soong.md",
+          "translatedFrom": "People/宋楚瑜.md",
+          "sourceCommitSha": "a56886de09",
+          "sourceContentHash": "sha256:f0deeb7ff8d12862",
+          "sourceBodyHash": "sha256:5b123ee7951385ef",
+          "translatedAt": "2026-12-22T17:18:09+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 14,
+          "bytes": 34626,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -170045,12 +170058,12 @@
           "sourceCommitSha": "5b88d3fbff",
           "sourceContentHash": "sha256:29ee16f25cde68b4",
           "sourceBodyHash": "sha256:fa9994749dd8a224",
-          "translatedAt": "2026-12-22T11:14:00+08:00",
+          "translatedAt": "2026-12-22T17:17:50+08:00",
           "translationLastCommit": "e5ceb6fd",
           "translationLastModified": "2026-12-22T16:43:44+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 23054,
+          "bytes": 21217,
           "armorResidue": 0,
           "status": "metadata-stale",
           "reason": "trailer-only-drift",
