@@ -6,6 +6,7 @@
 #   bash scripts/tools/make-spore.sh /lifestyle/台灣高鐵/ --size vertical
 #   bash scripts/tools/make-spore.sh /people/李洋/ --all            # 三張全產
 #   bash scripts/tools/make-spore.sh /people/李洋/ --prod           # 不用 dev server
+#   bash scripts/tools/make-spore.sh /people/李洋/ --prod --version all   # 方圖每個版本各一張
 #   bash scripts/tools/make-spore.sh /people/李洋/ --title "..." --desc "..."
 #
 # 預設行為（2026-04-19 升級）：
@@ -27,6 +28,7 @@ PRODUCE_ALL=0        # if set, produce landscape + square + vertical
 USE_PROD=0
 TITLE_OVERRIDE=""
 DESC_OVERRIDE=""
+VERSION=""           # 方圖版本：v2、2,4、all（空白＝預設版）
 
 # Parse args: first positional is target; --flag args pass through
 while [[ $# -gt 0 ]]; do
@@ -34,6 +36,7 @@ while [[ $# -gt 0 ]]; do
     --size) EXPLICIT_SIZE="$2"; shift 2 ;;
     --all) PRODUCE_ALL=1; shift ;;
     --prod) USE_PROD=1; shift ;;
+    --version) VERSION="$2"; shift 2 ;;
     --title) TITLE_OVERRIDE="$2"; shift 2 ;;
     --desc) DESC_OVERRIDE="$2"; shift 2 ;;
     landscape|square|vertical) EXPLICIT_SIZE="$1"; shift ;;  # backward compat: 2nd positional
@@ -117,14 +120,15 @@ fi
 # ── Run generator for each requested size ───────────────────────────────────
 PRODUCED=()
 for size in "${SIZES[@]}"; do
-  OUT="public/spore-images/${SLUG}-${size}.png"
   echo "🎬 [$size] 產圖中..."
-  node scripts/tools/generate-spore-image.mjs "${BASE_GEN_ARGS[@]}" --size "$size"
-  if [[ -f "$OUT" ]]; then
-    PRODUCED+=("$OUT")
-  else
-    echo "❌ $size 沒產出，預期位置: $OUT" >&2
-  fi
+  GEN_ARGS=("${BASE_GEN_ARGS[@]}" --size "$size")
+  [[ -n "$VERSION" && "$size" == square ]] && GEN_ARGS+=(--version "$VERSION")
+  # 存到哪裡由產圖器說了算，一次可能不只一張
+  LOG="$(node scripts/tools/generate-spore-image.mjs "${GEN_ARGS[@]}")"
+  echo "$LOG"
+  while IFS= read -r OUT; do
+    [[ -f "$OUT" ]] && PRODUCED+=("$OUT")
+  done < <(sed -n 's/^\[spore-image\] ✅ saved: //p' <<<"$LOG")
   echo ""
 done
 

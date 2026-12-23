@@ -6,7 +6,7 @@ status: 'buffer'
 apoptosis: 'never'
 current_version: 'v2.4'
 last_updated: 2026-12-23
-last_session: '2026-12-23-semiont-mainline（第二波四篇歸檔、他篇疑點立案）  # 前：2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
+last_session: '2026-12-23-semiont-mainline（第三波六條 in-progress）  # 前：2026-12-23-semiont-mainline（第二波四篇歸檔、他篇疑點立案）  # 前：2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
 sister_docs:
   - 'ARTICLE-DONE-LOG.md'
   - 'LESSONS-INBOX.md'
@@ -197,7 +197,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Type**: `EVOLVE`
 - **Category**: 跨類（事實小修，不重寫）
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-12-23 by semiont-mainline（第二波寫作 session 回報，都還沒回原文逐條核）
 - **Notes**:
   - `knowledge/People/黃信介.md`：L100「台灣選舉史上唯一一次驗票翻盤」跟 2018 新埔鎮代判決、2026 溪州鄉代公告不合；「736 張」另有 738 張的記載。佐證見 reports/research/2026-12/重新計票.md
@@ -385,7 +385,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: Society
 - **Path**: knowledge/Society/當兵.md
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-12-13 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: 2027-01-31（新制上路前的搜尋高點；過了改成常青更新）
 - **Notes**:
@@ -403,7 +403,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: Society
 - **Path**: knowledge/Society/台灣與核能的討論.md
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-12-13 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: 2027-01-31（本會期結束前；立法院排審時間待驗，排定後依實際日期改）
 - **Notes**:
@@ -436,7 +436,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Type**: `NEW`
 - **Category**: Nature
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-12-06 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: 2027-02-28（這個冬季結束；之後開場換成歷次強聖嬰年，改常青）
 - **Notes**:
@@ -1064,7 +1064,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: Society
 - **Path**: knowledge/Society/台灣同婚與性別平權.md
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-10-07 by semiont-heartbeat（FACTCHECK 月度巡邏母體，featured 優先抽）
 - **Notes**:
   - **查核已跑完**（`reports/research/2026-10/台灣同婚與性別平權.md`）：114 原子 ✅ 45／⚠️ 19／❌ 15／🔴 13／💬 21／👻 1（❌＋👻 17.2%）。已止血（`872f4aef5`）：1986 年改回向立法院請願、8 月羈押、次年 1 月交保，公證 1998、戶政登記 2013；首日場景換成全國 526 對與台南安南區 08:00:46；祁家威 60 歲、穿紅西裝在北市府婚禮現場；公投 640 萬／338 萬、66:27 標成第 4 條；青島東路不是凱道；2022 年底 9,659 對；高雄 2010；泰國東南亞第一；釋字 748 與楊索引文改回逐字；結尾無主引語框與「國際人權組織譽為典範」刪除
@@ -1618,7 +1618,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: People
 - **Path**: knowledge/People/金城武.md
 - **Priority**: `P0`（2026-09-18 news-radar 升級：SC 7d 6,570 imp pos 11.3 CTR 1.0%，仍是全站第一大流量洩漏點，entry 已閒置兩個月）
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-07-16 by twmd-evolve (session recall-workflow)
 - **Notes**:
   - **為什麼這篇 vs 其他**：SC 7d「金城武」1,904 曝光、排名 1.33、CTR 僅 2.84%——排名已是第一，每一分品質增益直接兌換成點擊與停留；現況 96 行 thin 對位置一的落地是聲譽風險。對照組：無名小站 2,025 曝光 CTR 0.74% 但文章 262 行尚可，病灶在 title/description（5 分鐘 SEO 快修，見下）；張懸與安溥 611 行已深，只需 freshness 重驗（lastVerified 2026-04-13）
