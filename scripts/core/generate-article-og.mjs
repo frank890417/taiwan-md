@@ -30,6 +30,8 @@
 //   node scripts/core/generate-article-og.mjs --only=people/李洋,en/people/ang-lee
 //   --lang=ko、--slug=李洋、--diary、--no-diary             只看這一部分
 //   node scripts/core/generate-article-og.mjs --out=/tmp/x     畫到別處（比對用）
+//   --versions                       列出版本（登記在 lib/og-versions.mjs）
+//   --version=all --slug=國安基金     各版本的樣張，畫到 .cache/og-preview/v1、v2…
 //   誰跑它：npm run prebuild:og → scripts/core/generate-og.mjs（切換新舊引擎的開關在那裡）
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
@@ -44,6 +46,8 @@ import {
 } from 'node:worker_threads';
 import matter from 'gray-matter';
 import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
+import { DEFAULT_OG_VERSION, OG_VERSIONS } from './lib/og-versions.mjs';
+import { parseVersionArg, versionList } from './lib/versions.mjs';
 
 const ROOT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
@@ -56,13 +60,12 @@ const BRAND = path.join(ROOT, 'public', 'brand');
 const FONT_DIR = path.join(ROOT, '.cache', 'article-og-fonts');
 export const OUT_DIR = path.join(ROOT, 'public', 'og-images');
 
-// 版面一改就把這個字串換掉，全部重畫（它進每一張的指紋）
-export const TEMPLATE_VERSION = 'article-og-r1-2026-12-19';
+// 版面的尺寸與字級在 lib/og-versions.mjs，上線用哪一版也在那裡改
+const CURRENT = OG_VERSIONS[DEFAULT_OG_VERSION];
+const PREVIEW_DIR = path.join(ROOT, '.cache', 'og-preview');
 
 const W = 1200;
 const H = 630;
-const PHOTO_X = 690;
-const PHOTO_W = W - PHOTO_X;
 // JPEG 設定是掃出來的（報告有表）：mozjpeg 的量化表三加品質 70，失真跟 mozjpeg q80 相當，
 // 照片版小約一成，每張 4–6 ms；完整的 mozjpeg 最佳化要 20–40 ms，是原本最慢的一段。
 const JPEG = {
@@ -230,9 +233,17 @@ function words(s, lang) {
 /**
  * 斷成最少的行數，只斷在詞界；同行數裡挑行寬最平均、斷點在標點後的。
  * width(s) 回傳文字寬度，max 是一行的上限，放不進 limit 行就回 null。
- * split 可換成別的斷詞法（孢子圖用，見 scripts/tools/lib/card-text.mjs）。
+ * stop 是停在標點後的加分。split 可換成別的斷詞法（孢子圖用，見 scripts/tools/lib/card-text.mjs）。
  */
-export function breakLines(s, lang, width, max, limit, split = words) {
+export function breakLines(
+  s,
+  lang,
+  width,
+  max,
+  limit,
+  split = words,
+  stop = 0.12,
+) {
   const t = [];
   for (const w of split(s, lang)) {
     if (t.length && (NO_START.test(w) || NO_END.test(t[t.length - 1])))
@@ -256,7 +267,7 @@ export function breakLines(s, lang, width, max, limit, split = words) {
           const last = j + 1 === t.length;
           if (last !== (k === n)) continue;
           let cost = from.cost + (sum / ideal - 1) ** 2;
-          if (!last && /[，、。；：！？]$|[,;:] $/.test(t[j])) cost -= 0.12;
+          if (!last && /[，、。；：！？]$|[,;:] $/.test(t[j])) cost -= stop;
           if (last && n > 1 && sum < ideal * 0.45) cost += 1;
           if (!cur.has(j + 1) || cost < cur.get(j + 1).cost)
             cur.set(j + 1, { cost, prev: i });
@@ -368,15 +379,15 @@ export function diaryOgStrings({ title, description }) {
 }
 
 const fontHash = FONTS.map((f) => f.sha256.slice(0, 12)).join('.');
-export const fingerprint = (strings, photoHash = '') =>
+export const fingerprint = (strings, photoHash = '', version = CURRENT) =>
   createHash('sha1')
     .update(
-      `${TEMPLATE_VERSION}|${fontHash}|${photoHash}|${JSON.stringify(strings)}`,
+      `${version.template}|${fontHash}|${photoHash}|${JSON.stringify(strings)}`,
     )
     .digest('hex')
     .slice(0, 16);
 
-async function loadEntries() {
+async function loadEntries(version) {
   const { createJiti } = await import('jiti');
   const { ui } = await createJiti(import.meta.url).import(
     path.join(ROOT, 'src/i18n/ui.ts'),
@@ -447,7 +458,7 @@ async function loadEntries() {
       id: `${prefix}${e.cat}/${e.slug}`,
       strings,
       photo: photo?.path || '',
-      hash: fingerprint(strings, photo?.hash),
+      hash: fingerprint(strings, photo?.hash, version),
     };
   });
   for (const f of mdFiles(DIARY_DIR)) {
@@ -462,7 +473,7 @@ async function loadEntries() {
       id: `semiont/diary/${slug}`,
       strings,
       photo: '',
-      hash: fingerprint(strings),
+      hash: fingerprint(strings, '', version),
     });
   }
   return out;
@@ -561,8 +572,9 @@ const BODY_H = H - 120 - 38 - 44 - 60;
 export const LEAD = { title: 1.16, body: 1.42, gap: 22 };
 
 /** 決定字級與斷行。回傳 {title:{size,lines}, body:{kind,size,lines}|null}。 */
-export function fitText(s, photo, widthOf) {
-  const box = photo ? 576 : 1048;
+export function fitText(s, photo, widthOf, version = CURRENT) {
+  const spec = photo ? version.photo : version.plain;
+  const { box } = spec;
   const tryFit = (t, kind, size, limit) => {
     const lines = breakLines(
       t,
@@ -570,6 +582,8 @@ export function fitText(s, photo, widthOf) {
       (x) => widthOf(kind, s.lang, x),
       (box / size) * 0.985,
       limit,
+      undefined,
+      version.stop,
     );
     return lines && { size, lines };
   };
@@ -585,32 +599,16 @@ export function fitText(s, photo, widthOf) {
     }
     return { size, lines: [t] };
   };
-  const range = (from, to) =>
+  const range = ([from, to]) =>
     Array.from(
       { length: Math.floor((from - to) / 4) + 1 },
       (_, i) => from - i * 4,
     );
   // 先試一行（主題與人名不拆開），再試兩行、三行
-  const plans = photo
-    ? [
-        [1, range(140, 80)],
-        [2, range(100, 64)],
-        [3, range(72, 52)],
-      ]
-    : [
-        [1, range(172, 96)],
-        [2, range(116, 72)],
-        [3, range(80, 60)],
-      ];
+  const plans = spec.title.map((x, i) => [i + 1, range(x)]);
   const bodyText = s.sub || s.desc;
   const kind = s.sub ? 'serif' : 'sans';
-  const sizes = s.sub
-    ? photo
-      ? [40, 36, 32]
-      : [52, 46, 40]
-    : photo
-      ? [32, 30]
-      : [38, 34, 32];
+  const sizes = s.sub ? spec.sub : spec.desc;
   const heightOf = (x, lead) => x.size * lead * x.lines.length;
   const room = (title) => BODY_H - heightOf(title, LEAD.title) - LEAD.gap;
 
@@ -645,7 +643,9 @@ export function fitText(s, photo, widthOf) {
   return { title, body: { kind, ...cut(bodyText, kind, z, n) } };
 }
 
-export function layout(s, photo, A, widthOf) {
+export function layout(s, photo, A, widthOf, version = CURRENT) {
+  const spec = photo ? version.photo : version.plain;
+  const { chip } = version;
   const d = (style, children) => ({
     type: 'div',
     props: {
@@ -675,49 +675,50 @@ export function layout(s, photo, A, widthOf) {
         ),
       ),
     );
-  const { title, body } = fitText(s, photo, widthOf);
-  return d(
-    {
-      width: photo ? PHOTO_X : W,
-      height: H,
-      background: C.bg,
-      padding: photo ? '60px 0 60px 64px' : '60px 76px',
-      flexDirection: 'column',
-      justifyContent: 'space-between',
-    },
-    [
-      rows('sans', { size: 32, lines: [s.label] }, C.brand, 1.2, {
-        letterSpacing: s.lang === 'en' ? '0.06em' : '0.14em',
-      }),
-      d(
-        { flexDirection: 'column' },
-        [
-          // 大字的左側留白比小字寬，往左收一點，邊線才會對齊
-          rows('serif', title, C.ink1, LEAD.title, {
-            marginLeft: -Math.round(title.size * 0.03),
-          }),
-          body &&
-            d({ marginTop: LEAD.gap }, [
-              rows(
-                body.kind,
-                body,
-                body.kind === 'serif' ? C.ink2 : C.ink3,
-                LEAD.body,
-              ),
-            ]),
-        ].filter(Boolean),
-      ),
-      d({ alignItems: 'center', gap: 14 }, [
-        img(A.tile, 44, 44, { borderRadius: 5 }),
-        img(A.wordmark, Math.round(38 * A.ratio), 38),
-      ]),
-    ],
-  );
+  const [width, height] = spec.panel;
+  const frame = {
+    width,
+    height,
+    background: C.bg,
+    padding: spec.pad,
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+  };
+  const brand = d({ alignItems: 'center', gap: 14 }, [
+    img(A.tile, chip.tile, chip.tile, { borderRadius: 5 }),
+    img(A.wordmark, Math.round(chip.wordmark * A.ratio), chip.wordmark),
+  ]);
+  if (spec.textless) return d(frame, [brand]);
+  const { title, body } = fitText(s, photo, widthOf, version);
+  return d(frame, [
+    rows('sans', { size: chip.label, lines: [s.label] }, C.brand, 1.2, {
+      letterSpacing: s.lang === 'en' ? '0.06em' : '0.14em',
+    }),
+    d(
+      { flexDirection: 'column' },
+      [
+        // 大字的左側留白比小字寬，往左收一點，邊線才會對齊
+        rows('serif', title, C.ink1, LEAD.title, {
+          marginLeft: -Math.round(title.size * 0.03),
+        }),
+        body &&
+          d({ marginTop: LEAD.gap }, [
+            rows(
+              body.kind,
+              body,
+              body.kind === 'serif' ? C.ink2 : C.ink3,
+              LEAD.body,
+            ),
+          ]),
+      ].filter(Boolean),
+    ),
+    brand,
+  ]);
 }
 
 /* ── 渲染 ───────────────────────────────────────────────────────────── */
 
-async function makeRenderer(fonts, advance) {
+async function makeRenderer(fonts, advance, version) {
   const { default: satori } = await import('satori');
   const { Resvg } = await import('@resvg/resvg-js');
   const { default: sharp } = await import('sharp');
@@ -729,48 +730,58 @@ async function makeRenderer(fonts, advance) {
     return n;
   };
   const photos = new Map();
-  const photoRaw = async (p) => {
-    // 同一張封面照最多四個語言共用，縮圖只算一次
-    if (!photos.has(p)) {
+  const photoRaw = async (p, ratio, { image: [, w], portraitY }) => {
+    const key = `${w}:${p}`;
+    if (!photos.has(key)) {
       if (photos.size > 40) photos.delete(photos.keys().next().value);
+      let img = sharp(p).rotate().flatten({ background: '#ffffff' });
+      if (portraitY && ratio < 0.9) {
+        // 直式多半是人像，自動找重點會選到領口：固定取偏上的位置
+        const full = Math.round(w / ratio);
+        const top = Math.round(full * portraitY - H / 2);
+        img = img.resize(w, full, { fit: 'fill' }).extract({
+          left: 0,
+          top: Math.min(full - H, Math.max(0, top)),
+          width: w,
+          height: H,
+        });
+      } else img = img.resize(w, H, { fit: 'cover', position: 'attention' });
       photos.set(
-        p,
-        await sharp(p)
-          .rotate()
-          .flatten({ background: '#ffffff' })
-          .resize(PHOTO_W, H, { fit: 'cover', position: 'attention' })
-          .toColourspace('srgb')
-          .ensureAlpha()
-          .raw()
-          .toBuffer(),
+        key,
+        await img.toColourspace('srgb').ensureAlpha().raw().toBuffer(),
       );
     }
-    return photos.get(p);
+    return photos.get(key);
+  };
+  /** 照片轉正後的寬高比。 */
+  const ratioOf = async (p) => {
+    const { width, height, orientation = 1 } = await sharp(p).metadata();
+    return orientation > 4 ? height / width : width / height;
   };
   return async (strings, photo) => {
-    const width = photo ? PHOTO_X : W;
-    const svg = await satori(layout(strings, photo, A, widthOf), {
+    const ratio = photo ? await ratioOf(photo) : 0;
+    const v = photo && ratio < 1.25 ? version.upright || version : version;
+    const [width, height] = (photo ? v.photo : v.plain).panel;
+    const svg = await satori(layout(strings, photo, A, widthOf, v), {
       width,
-      height: H,
+      height,
       fonts,
     });
     // .pixels 每讀一次就複製整張圖，只讀一次
-    const left = new Resvg(svg, {
+    const panel = new Resvg(svg, {
       font: { loadSystemFonts: false },
     }).render().pixels;
-    let px = left;
+    let px = panel;
     if (photo) {
-      const right = await photoRaw(photo);
+      // 先鋪照片，再把文字區貼在左下角
       px = Buffer.alloc(W * H * 4);
-      for (let y = 0; y < H; y++) {
-        left.copy(px, y * W * 4, y * width * 4, (y + 1) * width * 4);
-        right.copy(
-          px,
-          (y * W + width) * 4,
-          y * PHOTO_W * 4,
-          (y + 1) * PHOTO_W * 4,
-        );
-      }
+      const paste = (src, x, y, w, h) => {
+        for (let i = 0; i < h; i++)
+          src.copy(px, ((y + i) * W + x) * 4, i * w * 4, (i + 1) * w * 4);
+      };
+      const [x, w] = v.photo.image;
+      paste(await photoRaw(photo, ratio, v.photo), x, 0, w, H);
+      paste(panel, 0, H - height, width, height);
     }
     return sharp(px, { raw: { width: W, height: H, channels: 4 } })
       .removeAlpha()
@@ -799,31 +810,62 @@ async function drawAll(render, jobs, out, report) {
 }
 
 if (!isMainThread && workerData?.articleOg) {
-  const { fonts, advance, jobs, out } = workerData;
+  const { fonts, advance, jobs, out, versionId } = workerData;
   const render = await makeRenderer(
     fonts.map((f) => ({ ...f, data: Buffer.from(f.data) })),
     advance,
+    OG_VERSIONS[versionId],
   );
   await drawAll(render, jobs, out, (id, ok, error) =>
     parentPort.postMessage({ id, ok, error }),
   );
 }
 
+const optOf = (args) => (n) =>
+  (args.find((a) => a.startsWith(`--${n}=`)) || '').slice(n.length + 3);
+
 export async function main(args = process.argv.slice(2)) {
-  const opt = (n) =>
-    (args.find((a) => a.startsWith(`--${n}=`)) || '').slice(n.length + 3);
-  const force = args.includes('--force');
+  const opt = optOf(args);
   const unknown = args.filter(
-    (a) => !/^--(force|diary|no-diary|(only|out|lang|slug)=.+)$/.test(a),
+    (a) =>
+      !/^--(force|diary|no-diary|versions|(only|out|lang|slug|version)=.+)$/.test(
+        a,
+      ),
   );
   if (unknown.length)
     throw new Error(`不認得的參數：${unknown.join(' ')}（用法見檔頭）`);
+  if (args.includes('--versions')) {
+    console.log(versionList(OG_VERSIONS, DEFAULT_OG_VERSION));
+    return;
+  }
+  // 指定版本＝看樣張：畫到別處、各版一個資料夾，不碰上線用的圖
+  if (opt('version')) {
+    const base = opt('out') || PREVIEW_DIR;
+    const rest = args.filter((a) => !/^--(version|out)=/.test(a));
+    const ids = parseVersionArg(
+      OG_VERSIONS,
+      DEFAULT_OG_VERSION,
+      opt('version'),
+    );
+    for (const id of ids) {
+      console.log(`── ${id} ${OG_VERSIONS[id].label} → ${path.join(base, id)}`);
+      await draw([...rest, `--out=${path.join(base, id)}`], id);
+    }
+    return;
+  }
+  await draw(args, DEFAULT_OG_VERSION);
+}
+
+async function draw(args, versionId) {
+  const opt = optOf(args);
+  const version = OG_VERSIONS[versionId];
+  const force = args.includes('--force');
   const only = opt('only').split(',').filter(Boolean);
   const out = opt('out') ? path.resolve(opt('out')) : OUT_DIR;
   const manifestPath = path.join(out, 'manifest.json');
   const t0 = performance.now();
 
-  const entries = await loadEntries();
+  const entries = await loadEntries(version);
   const isDiary = (e) => e.id.startsWith('semiont/');
   const wanted = (e) =>
     (!opt('lang') || (!isDiary(e) && e.strings.lang === opt('lang'))) &&
@@ -898,7 +940,12 @@ export async function main(args = process.argv.slice(2)) {
         ? Number(process.env.OG_WORKERS) || Math.min(4, os.cpus().length)
         : 0;
     if (!n) {
-      await drawAll(await makeRenderer(fonts, advance), ready, out, report);
+      await drawAll(
+        await makeRenderer(fonts, advance, version),
+        ready,
+        out,
+        report,
+      );
     } else {
       // 同一張照片的各語言版本排在一起，分給同一個 worker
       ready.sort((a, b) => a.photo.localeCompare(b.photo));
@@ -919,6 +966,7 @@ export async function main(args = process.argv.slice(2)) {
                   fonts: plainFonts,
                   advance,
                   jobs: c,
+                  versionId,
                   out,
                 },
               });
@@ -937,7 +985,7 @@ export async function main(args = process.argv.slice(2)) {
   fs.writeFileSync(
     manifestPath,
     JSON.stringify(
-      { version: TEMPLATE_VERSION, missing, entries: sorted },
+      { version: version.template, missing, entries: sorted },
       null,
       1,
     ) + '\n',

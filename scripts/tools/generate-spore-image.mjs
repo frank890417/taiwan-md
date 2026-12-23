@@ -2,15 +2,18 @@
 /**
  * generate-spore-image.mjs — 產出社群孢子用附圖
  *
- * 方圖（--size square，Threads／X 用的那張，2026-12-23 改版）：
- *   開正式站的文章頁拿日星宋體與線上文字，疊上 lib/spore-card.mjs 算好的版面再截圖。
- *   照片在上、故事在下；直式或小圖改放右上角；沒有授權允許的照片就用純文字。
- *   標題與說明讀 knowledge/ 的 frontmatter，逐字上圖，放不下就報錯，不截字。
- *   頁面回 404、或線上標題說明跟本機檔案不同，直接失敗。
+ * 方圖（--size square，Threads／X 用的那張）有幾種版本，用編號選：
+ *   --version v2        只出這一版；「2,4」出兩版；「all」全部出，方便對照
+ *   --versions          列出所有版本
+ *   不給就是預設版，檔名 <slug>-square.png；有指定編號的檔名是 <slug>-square-v2.png
+ *   版本登記在 lib/spore-versions.mjs，版面在 lib/spore-card.mjs，
+ *   照片授權與裁切在 lib/card-photo.mjs，文字來源在 lib/spore-article.mjs。
+ *   做法：開正式站的文章頁拿日星宋體，疊上排好的版面再截圖。
+ *   標題（與有放的說明）逐字等於 frontmatter，放不下就報錯，不截字。
+ *   頁面回 404、或線上文字跟本機檔案不同，直接失敗。
  *   設計理由：reports/spore-image-design-2026-12-23.md
- *   --focus 50,30   照片裁切中心（百分比），自動裁切切到臉時用
- *   --no-photo      不放照片
- *   --legacy        用舊版（截文章頁首）產方圖
+ *   --focus 50,30       照片裁切中心（百分比），自動裁切切到臉時用
+ *   --no-photo          不放照片
  *
  * 其他尺寸（landscape／vertical）維持截文章頁首：
  *   1. 開文章頁 `?shot=1` 模式（hero only、無 nav/footer/body）
@@ -44,16 +47,25 @@
  */
 
 import { chromium } from 'playwright';
-import { globSync, readFileSync } from 'node:fs';
 import { mkdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import matter from 'gray-matter';
-import sharp from 'sharp';
-import { photoAllowed } from '../core/generate-article-og.mjs';
-import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
-import { brandAssets, dataUri } from './lib/card-brand.mjs';
+import { brandAssets } from './lib/card-brand.mjs';
+import {
+  creditLine,
+  photoSize,
+  photoUri,
+  usablePhoto,
+  wallUri,
+} from './lib/card-photo.mjs';
+import { assertLive, measure, readArticle } from './lib/spore-article.mjs';
 import { layoutCard } from './lib/spore-card.mjs';
+import {
+  DEFAULT_VERSION,
+  VERSIONS,
+  listVersions,
+  parseVersions,
+} from './lib/spore-versions.mjs';
 
 // ── CLI parsing ──────────────────────────────────────────────────────────────
 const args = process.argv.slice(2);
@@ -62,6 +74,11 @@ const getArg = (name) => {
   return i !== -1 ? args[i + 1] : undefined;
 };
 const hasFlag = (name) => args.includes(name);
+
+if (hasFlag('--versions')) {
+  console.log(listVersions());
+  process.exit(0);
+}
 
 const articlePath = getArg('--path');
 const fullUrl = getArg('--url');
@@ -73,14 +90,31 @@ const titleOverride = getArg('--title');
 const descOverride = getArg('--desc');
 const timeout = parseInt(getArg('--timeout') || '15000', 10);
 const skipFontWait = hasFlag('--no-font-wait');
-let outPath = getArg('--out');
-const card = size === 'square' && !hasFlag('--legacy');
+const outArg = getArg('--out');
 const focus = getArg('--focus');
 if (focus && !/^\d{1,3},\d{1,3}$/.test(focus)) {
   console.error('Error: --focus 要寫成 50,30（左右,上下 百分比）');
   process.exit(2);
 }
-const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
+
+const versionArg = getArg('--version');
+if (versionArg && size !== 'square') {
+  console.error('Error: --version 只適用於 --size square');
+  process.exit(2);
+}
+// 橫式與直式只有截文章頁首這一種做法，等於 v1
+let versions = ['v1'];
+if (size === 'square')
+  try {
+    versions = parseVersions(versionArg);
+  } catch (e) {
+    console.error(`Error: ${e.message}`);
+    process.exit(2);
+  }
+if (outArg && versions.length > 1) {
+  console.error('Error: 一次出多個版本時不能指定 --out');
+  process.exit(2);
+}
 
 if (!fullUrl && !articlePath) {
   console.error('Error: need --path <articlePath> or --url <fullUrl>');
@@ -129,168 +163,60 @@ if (fullUrl) {
   target = `${base_}${path_}?${params.toString()}`;
 }
 
-// Default output path
-if (!outPath) {
-  const __dirname = dirname(fileURLToPath(import.meta.url));
-  const repoRoot = resolve(__dirname, '..', '..');
-  const slugFromUrl = (() => {
-    try {
-      const u = new URL(target);
-      const segs = u.pathname.split('/').filter(Boolean);
-      return decodeURIComponent(segs[segs.length - 1] || 'spore');
-    } catch {
-      return 'spore';
-    }
-  })();
-  outPath = resolve(
-    repoRoot,
-    'public',
-    'spore-images',
-    `${slugFromUrl}-${size}.png`,
+const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const slug =
+  decodeURIComponent(new URL(target).pathname)
+    .split('/')
+    .filter(Boolean)
+    .pop() || 'spore';
+/** 指定了編號就把編號寫進檔名，沒指定的維持原檔名（make-spore.sh 靠它找圖）。 */
+const outPathOf = (id) =>
+  resolve(
+    outArg ||
+      `${REPO}/public/spore-images/${slug}-${size}${versionArg ? `-${id}` : ''}.png`,
   );
-}
 
 // ── 方圖版面 ──────────────────────────────────────────────────────────────────
 
-/** 網址 /category/slug/ → knowledge/ 的檔案。別名與譯文不收，發文圖一律從中文原文出。 */
-function articleSource() {
-  const [cat, slug] = decodeURIComponent(new URL(target).pathname)
-    .split('/')
-    .filter(Boolean);
-  const folder = Object.keys(FOLDER_TO_CATEGORY).find(
-    (f) => FOLDER_TO_CATEGORY[f] === cat,
-  );
-  const file = globSync(`${REPO}/knowledge/${folder}/*.md`).find((f) =>
-    f.normalize('NFC').endsWith(`/${slug?.normalize('NFC')}.md`),
-  );
-  if (!folder || !file)
-    throw new Error(`knowledge/ 找不到 ${cat}/${slug}（要給中文網址路徑）`);
-  return matter(readFileSync(file, 'utf8')).data;
-}
-
-/** 授權欄空著時，看署名欄有沒有寫明（例：「…，荷蘭國家檔案館，CC0」）。 */
-function usablePhoto(d) {
-  if (hasFlag('--no-photo') || !d.image?.startsWith?.('/')) return null;
-  const license = d.imageLicense || d.imageCredit || '';
-  if (!photoAllowed(license)) {
-    console.warn(
-      `[spore-image] ⚠️ 照片授權不允許改作或沒寫清楚（${license || '空白'}），改用純文字版`,
-    );
-    return null;
-  }
-  const free = /CC0|public domain|公有領域|公眾領域/i.test(license);
-  if (!d.imageCredit && !free) {
-    console.warn('[spore-image] ⚠️ 照片要標示作者但署名欄空著，改用純文字版');
-    return null;
-  }
-  return `${REPO}/public${d.image}`;
-}
-const creditLine = (d) => {
-  const c = String(d.imageCredit || '').trim();
-  const l = String(d.imageLicense || '')
-    .replace(/[（(][^）)]*[）)]/g, '')
-    .trim();
-  // CC BY 要求註明有沒有改過；方圖一定會裁
-  return `圖：${c}${l && !c.includes(l) ? `${c ? '，' : ''}${l}` : ''}${/BY/.test(c + l) ? '，經裁切' : ''}`;
-};
-
-async function cropPhoto(src, [w, h]) {
-  const img = sharp(src).rotate().flatten({ background: '#ffffff' });
-  if (!focus)
-    return img
-      .resize(w * 2, h * 2, { fit: 'cover', position: 'attention' })
-      .jpeg({ quality: 90 })
-      .toBuffer();
-  const { info } = await sharp(src)
-    .rotate()
-    .toBuffer({ resolveWithObject: true });
-  const k = Math.max(w / info.width, h / info.height);
-  const cw = Math.min(info.width, Math.round(w / k));
-  const ch = Math.min(info.height, Math.round(h / k));
-  const at = (total, part, pct) =>
-    Math.round(
-      Math.min(total - part, Math.max(0, (total * pct) / 100 - part / 2)),
-    );
-  const [fx, fy] = focus.split(',').map(Number);
-  return img
-    .extract({
-      left: at(info.width, cw, fx),
-      top: at(info.height, ch, fy),
-      width: cw,
-      height: ch,
-    })
-    .resize(w * 2, h * 2)
-    .jpeg({ quality: 90 })
-    .toBuffer();
-}
-
-async function renderCard(page) {
-  const d = articleSource();
+/** 各版本共用的材料：文字、真字寬、照片。只準備一次。 */
+async function prepareCard(page) {
+  const d = readArticle(new URL(target).pathname);
   const title = titleOverride || String(d.title).trim();
   const desc = descOverride || String(d.description || '').trim();
   if (!desc) throw new Error('文章沒有 description，方圖需要說明');
+  await assertLive(page, {
+    title: !titleOverride && title,
+    desc: !descOverride && desc,
+  });
+  const { src, why } = hasFlag('--no-photo')
+    ? { why: '指定不放照片' }
+    : usablePhoto(d);
+  if (why) console.warn(`[spore-image] ⚠️ ${why}，改用沒有照片的版面`);
+  return {
+    title,
+    desc,
+    widthOf: await measure(page, title, desc),
+    credit: src && creditLine(d),
+    src,
+    dim: src ? await photoSize(src) : null,
+  };
+}
 
-  // 發布圖要跟線上那一版同字：線上還是舊文字就代表部署還沒到
-  const live = await page.evaluate(() => ({
-    title: document.querySelector('.hero-title')?.textContent ?? '',
-    desc: document.querySelector('meta[name="description"]')?.content ?? '',
-  }));
-  const flat = (x) => x.replace(/\s+/g, '');
-  if (!titleOverride && flat(live.title) !== flat(title))
-    throw new Error(
-      `線上標題跟 knowledge/ 不同，先等部署：「${live.title.trim()}」`,
-    );
-  if (!descOverride && live.desc && flat(live.desc) !== flat(desc))
-    throw new Error('線上說明跟 knowledge/ 不同，先等部署');
-
-  const em = await page.evaluate(
-    async ([t, s]) => {
-      await document.fonts.load('400 30px "Noto Sans TC"', s);
-      const c = document.createElement('canvas').getContext('2d');
-      const widths = (font, text) => {
-        c.font = font;
-        return Object.fromEntries(
-          [...new Set(text)].map((x) => [x, c.measureText(x).width / 100]),
-        );
-      };
-      return {
-        serif: widths(
-          `600 100px 'rixingsong-semibold','Noto Serif TC',serif`,
-          t,
-        ),
-        sans: widths(`400 100px 'Noto Sans TC',sans-serif`, s),
-      };
-    },
-    [title, desc],
-  );
-  const widthOf = Object.fromEntries(
-    Object.entries(em).map(([k, m]) => [
-      k,
-      (s) => [...s].reduce((n, c) => n + (m[c] ?? 1), 0),
-    ]),
-  );
-
-  const src = usablePhoto(d);
-  let dim = null;
-  if (src) {
-    const { info } = await sharp(src)
-      .rotate()
-      .toBuffer({ resolveWithObject: true });
-    dim = { w: info.width, h: info.height };
-  }
+/** 把一個版本疊到頁面上，等截圖。 */
+async function renderCard(page, id, { src, dim, ...text }) {
+  const version = VERSIONS[id];
   const r = layoutCard(
-    {
-      title,
-      desc,
-      widthOf,
-      assets: brandAssets(),
-      credit: src && creditLine(d),
-    },
+    { ...text, assets: brandAssets(version.theme) },
     dim,
+    version,
   );
-  const img = r.box ? dataUri(await cropPhoto(src, r.box), 'image/jpeg') : '';
+  let img = '';
+  if (r.name === '花磚牆') img = await wallUri(r.photo);
+  else if (r.box) img = await photoUri(src, ...r.box, focus);
   await page.evaluate(async (html) => {
+    document.getElementById('spore-card')?.remove();
     const host = document.createElement('div');
+    host.id = 'spore-card';
     host.style.cssText = 'position:fixed;inset:0;z-index:2147483647';
     document.documentElement.append(host);
     const root = host.attachShadow({ mode: 'open' });
@@ -298,18 +224,23 @@ async function renderCard(page) {
     await Promise.all([...root.querySelectorAll('img')].map((i) => i.decode()));
     await document.fonts.ready;
   }, r.html(img));
+  const n = r.desc.lines.length;
   console.log(
-    `[spore-image] 版面 ${r.name}｜標題 ${r.big.size}px ${r.big.lines.join('／')}｜說明 ${r.desc.size}px ${r.desc.lines.length} 行｜照片 ${r.box ? r.box.join('×') : '無'}`,
+    `[spore-image] 版面 ${id} ${r.name}｜標題 ${r.big.size}px ${r.big.lines.join('／')}｜說明 ${n ? `${r.desc.size}px ${n} 行` : '不放'}｜照片 ${r.box ? r.box.join('×') : '無'}`,
   );
 }
 
 // ── Main ─────────────────────────────────────────────────────────────────────
 (async () => {
-  await mkdir(dirname(outPath), { recursive: true });
+  await mkdir(dirname(outPathOf(DEFAULT_VERSION)), { recursive: true });
+  // 截頁首的先做，疊上版面之後就看不到頁首了
+  const queue = [...versions].sort(
+    (a, b) => (VERSIONS[b].engine === 'page') - (VERSIONS[a].engine === 'page'),
+  );
+  const cardOnly = queue.every((id) => VERSIONS[id].engine === 'card');
 
   console.log(`[spore-image] target: ${target}`);
   console.log(`[spore-image] viewport: ${viewport.w}×${viewport.h}`);
-  console.log(`[spore-image] output:  ${outPath}`);
 
   const browser = await chromium.launch({ headless: true });
   const context = await browser.newContext({
@@ -325,7 +256,7 @@ async function renderCard(page) {
 
   // 方圖只需要字型與文字，不等整頁的分析與留言腳本安靜下來
   const res = await page.goto(target, {
-    waitUntil: card ? 'load' : 'networkidle',
+    waitUntil: cardOnly ? 'load' : 'networkidle',
     timeout: 30_000,
   });
   // 〈台灣體育發展與奧運〉曾經把 404 頁存成方圖，檔案大小看起來完全正常
@@ -367,15 +298,22 @@ async function renderCard(page) {
     }
   }
 
-  // Extra settle time so font-paint & layout fully stabilise before snap
-  if (card) await renderCard(page);
-  await page.waitForTimeout(card ? 200 : 500);
-
-  await page.screenshot({
-    path: outPath,
-    fullPage: false,
-    omitBackground: false,
-  });
+  let material;
+  for (const id of queue) {
+    const card = VERSIONS[id].engine === 'card';
+    if (card) {
+      material ??= await prepareCard(page);
+      await renderCard(page, id, material);
+    }
+    // Extra settle time so font-paint & layout fully stabilise before snap
+    await page.waitForTimeout(card ? 200 : 500);
+    await page.screenshot({
+      path: outPathOf(id),
+      fullPage: false,
+      omitBackground: false,
+    });
+    console.log(`[spore-image] ✅ saved: ${outPathOf(id)}`);
+  }
 
   // Report dimensions and font check
   const meta = await page.evaluate(() => {
@@ -391,7 +329,6 @@ async function renderCard(page) {
   console.log(`[spore-image] data-shot: ${meta.dataShot}`);
 
   await browser.close();
-  console.log(`[spore-image] ✅ saved: ${outPath}`);
 })().catch((err) => {
   console.error('[spore-image] fatal:', err);
   process.exit(1);

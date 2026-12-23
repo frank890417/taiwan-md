@@ -39,6 +39,7 @@ on:
       - 'scripts/core/generate-og-images.mjs'
       - 'scripts/core/generate-og.mjs'
       - 'scripts/core/generate-article-og.mjs'
+      - 'scripts/core/lib/og-versions.mjs'
 
 jobs:
   i18n-smoke-test:
@@ -62,7 +63,7 @@ jobs:
           if ! git rev-parse --verify -q HEAD^1 >/dev/null || \
              ! LIST=$(git diff --name-only HEAD^1 HEAD -- 'knowledge/**/*.md' \
                'docs/semiont/diary/*.md' 'scripts/core/generate-og-images.mjs' \
-               'scripts/core/generate-og.mjs' 'scripts/core/generate-article-og.mjs' \
+               'scripts/core/generate-og.mjs' 'scripts/core/generate-article-og.mjs' 'scripts/core/lib/og-versions.mjs' \
                'public/favicon.png'); then
             echo "skip=0" >> "$GITHUB_OUTPUT"; echo "判斷不出 PR 改了什麼：照舊產 OG"; exit 0
           fi
