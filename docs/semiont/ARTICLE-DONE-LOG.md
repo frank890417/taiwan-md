@@ -59,6 +59,16 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 2026-12-23 張忠謀 EVOLVE — write-morris 完成（把編出來的早年因果拿掉）
+
+- **Article**: [knowledge/People/張忠謀.md](../../knowledge/People/張忠謀.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE v6.8.3 — 重寫（`5815643aca`、`3d507ad7a3`、`872ccdba48`）
+- **核心矛盾**：台灣在 1980 年代給了他把專業代工做成公司的機會，這個機會要政府出面、別人出錢才成立，構想來源也有不同說法
+- **品質**：article-health hard=0；38 條腳註；審稿三輪，最後一輪仍是 revise，列的 4 處已改、未再送審
+- **Research**: [reports/research/2026-12/張忠謀.md](../../reports/research/2026-12/張忠謀.md)，舊稿錯誤對照在同目錄 張忠謀-errata.md
+- **後續更新觸發點**：張忠謀近況、英文版自傳、曹興誠所述信件出現原件
+- **譯本**：十二語仍是舊稿，建議 babel 優先
+
 ### 2026-12-23 台灣同婚與性別平權 EVOLVE — write-marriage 完成（祁家威被拒絕三十年，最後在證人欄簽了名）
 
 - **Article**: [knowledge/Society/台灣同婚與性別平權.md](../../knowledge/Society/台灣同婚與性別平權.md)
