@@ -1,17 +1,17 @@
 ---
-title: 'Bầu cử chín hợp nhất là gì? Chín loại chức vụ, bốn lần thăng cấp, ba mươi năm lịch sử diễn biến của tự trị địa phương'
-description: 'Bầu cử chín hợp nhất là việc bầu cử chín chức vụ công địa phương cùng một ngày: Thống đốc thành phố trực thuộc trung ương, Nghị sĩ thành phố trực thuộc trung ương, Thống đốc tỉnh/thành phố, Nghị sĩ tỉnh/thành phố, Trưởng xã/thị trấn/thành phố cấp huyện, Đại biểu dân xã/thị trấn/thành phố cấp huyện, Quận trưởng vùng núi bản địa, Đại biểu dân quận và Trưởng thôn/Trưởng xã, nhiệm kỳ đều là bốn năm. Ngày bầu cử năm 2026 là thứ Bảy, ngày 28 tháng 11, mở cửa từ 8 giờ sáng, thời gian bầu cử cụ thể theo công bố của Ủy ban Trung ương Bầu cử. Cái khuôn khổ này chỉ hình thành năm 2014, là kết quả tích lũy ba mươi năm từ việc thăng cấp Bắc-Khảo (Taipei - Kaohsiung), năm thành phố trực thuộc trung ương, Taoyên và việc bầu cử dân chọn Thống đốc thành phố trực thuộc trung ương.'
+title: 'Bầu cử "Chín trong Một" là gì? Chín chức danh, bốn lần nâng cấp và lịch sử 30 năm tiến hóa tự trị địa phương'
+description: 'Bầu cử "Chín trong Một" là việc bỏ phiếu cho chín chức vụ địa phương cùng một ngày: Thị trưởng đô thị trực thuộc trung ương, Nghị sĩ đô thị trực thuộc trung ương, Thị trưởng/Huyện trưởng, Nghị sĩ huyện/thành phố, Thị trưởng/Trưởng thị trấn, Đại biểu dân cư thị trấn/thành phố, Trưởng khu vực bản địa miền núi, Đại biểu dân cư khu vực bản địa và Trưởng thôn/lý. Nhiệm kỳ là 4 năm. Ngày bỏ phiếu năm 2026 là thứ Bảy, ngày 28 tháng 11, mở cửa lúc 8 giờ sáng, thời gian bỏ phiếu cụ thể theo thông báo của Ủy ban Bầu cử Trung ương. Cấu trúc này chỉ mới hình thành từ năm 2014, là kết quả của quá trình nâng cấp Bắc Cao (Đài Bắc - Cao Hùng), Ngũ đô, Đào Viên và sự tích lũy 30 năm bầu cử dân cử Thị trưởng đô thị trực thuộc trung ương.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'Bầu cử chín hợp nhất',
-    'Chức vụ công địa phương',
-    'Thống đốc thành phố trực thuộc trung ương',
-    'Thống đốc tỉnh/thành phố',
+    'Bầu cử Chín trong Một',
+    'Công chức địa phương',
+    'Thị trưởng đô thị trực thuộc trung ương',
+    'Thị trưởng/Huyện trưởng',
     'Nghị sĩ',
-    'Trưởng thôn/Trưởng xã',
-    'Luật chế độ địa phương',
+    'Trưởng thôn/lý',
+    'Luật Hệ thống Địa phương',
     'Bầu cử 2026',
   ]
 subcategory: '選舉制度'
@@ -27,187 +27,187 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/九合一選舉是什麼.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d01e4dc65a504478'
-sourceBodyHash: 'sha256:42ff4d82e10867fc'
-translatedAt: '2026-11-05T22:17:01.017205+00:00'
+sourceCommitSha: 'be3647e106'
+sourceContentHash: 'sha256:c3a08a383b3ec966'
+sourceBodyHash: 'sha256:e86440d53b72e17d'
+translatedAt: '2026-12-23T14:11:46+08:00'
 ---
 
-# Cuộc bầu cử "chín hợp nhất" là gì？
+# Bầu cử "Chín trong Một" là gì?
 
-> **Tóm tắt 30 giây:** Từ "chín hợp nhất" được sử dụng rộng rãi từ năm 2014 — đó là lần đầu tiên Đài Loan tổ chức "cuộc bầu cử chín loại công chức địa phương" cùng ngày. Nhưng định dạng này không phải xuất hiện đột ngột vào năm 2014, mà là kết quả tích lũy từ sáu điểm nút: nâng cấp thành phố Đài Bắc năm 1967, nâng cấp Cao Hùng năm 1979, cuộc bầu cử trực tiếp thị trưởng thành phố trực thuộc lần đầu tiên năm 1994, nâng cấp năm thành phố năm 2010, nâng cấp Đào Viên năm 2014, và thành lập chức vụ trưởng khu bản địa miền núi năm 2014. Đằng sau một lá phiếu chín vị trí là toàn bộ lịch sử tiến hóa tự trị địa phương ba mươi năm của Đài Loan. Chuyên mục này không nói về cách "bầu cử 2026" mà nói về "tại sao định dạng chín hợp nhất này xứng đáng được quý trọng".
-
----
-
-## "Chín hợp nhất" — Từ ngữ từ đâu mà ra
-
-Vào ngày 29 tháng 11 năm 2014, Đài Loan tổ chức lần đầu tiên cuộc bầu cử chín loại công chức địa phương cùng ngày. Phương tiện truyền thông bắt đầu sử dụng phổ biến thuật ngữ "chín hợp nhất" — trước những cuộc bầu cử này, mặc dù cũng có nhiều loại chức vụ được bầu cùng ngày, nhưng sự kết hợp lại khác nhau [^1]。
-
-Cách gọi "chín hợp nhất" rất đơn giản: chín loại vị trí kết hợp lại bầu cữ cùng một ngày. Nhưng đằng sau định dạng đơn giản này là lịch sử tiến hóa tự trị địa phương hoàn chỉnh nhất của Đài Loan kể từ năm 1947 lập hiến. Trước năm 2014, những cuộc bầu cử địa phương phức tạp nhất là "bảy hợp nhất" hoặc "năm hợp nhất", số lượng vị trí tăng dần theo từng lần thành phố được nâng cấp [^2]。
-
-| Năm  | Tên cuộc bầu cử địa phương                   | Số vị trí cùng ngày            | Điểm nút chế độ quan trọng                                                                                |
-| ---- | -------------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------- |
-| 1994 | Thị trưởng thành phố trực thuộc lần đầu tiên | Đài Bắc và Cao Hùng riêng biệt | Bầu cử trực tiếp thị trưởng thành phố trực thuộc lần đầu tiên                                             |
-| 2002 | Năm hợp nhất                                 | 5 loại                         | Trưởng tỉnh/thị + cộng sự tỉnh/thị + trưởng xã/thị trấn + đại diện nhân dân xã/thị trấn + trưởng xóm/làng |
-| 2009 | Năm hợp nhất                                 | 5 loại                         | Định dạng trước nâng cấp năm thành phố vẫn tiếp tục                                                       |
-| 2010 | Bầu cử năm thành phố trực thuộc              | 4 loại                         | Cuộc bầu cử thị trưởng thành phố trực thuộc lần đầu tiên sau nâng cấp năm thành phố                       |
-| 2014 | **Chín hợp nhất**                            | 9 loại                         | Nâng cấp Đào Viên + Thành lập chức vụ trưởng khu bản địa miền núi                                         |
-| 2018 | Chín hợp nhất                                | 9 loại                         | Lần đầu tiên kết hợp công cuộc bầu cử với trưng cầu ý dân (sau đó sửa đổi luật tách riêng)                |
-| 2022 | Chín hợp nhất                                | 9 loại                         | Trưng cầu ý dân không còn kết hợp với cuộc bầu cử lớn                                                     |
-| 2026 | Chín hợp nhất                                | 9 loại                         | Ủy ban Bầu cử Trung ương (CEC) 28/11 ngày bầu cử [^3]                                                     |
+> **Tổng quan trong 30 giây:** Thuật ngữ "Chín trong Một" chỉ mới bắt đầu được sử dụng rộng rãi từ năm 2014 — đó là lần đầu tiên Đài Loan tổ chức bỏ phiếu cho "chín loại công chức địa phương" cùng một ngày. Tuy nhiên, cấu trúc này không đột ngột xuất hiện vào năm 2014, mà là kết quả tích lũy từ sáu cột mốc: Đài Bắc nâng cấp lên đô thị trực thuộc trung ương năm 1967, Cao Hùng nâng cấp năm 1979, lần đầu tiên bầu cử dân cử Thị trưởng đô thị trực thuộc trung ương năm 1994, Ngũ đô nâng cấp năm 2010, Đào Viên nâng cấp năm 2014 và việc thiết lập mới chức Trưởng khu vực bản địa miền núi năm 2014. Đằng sau một lá phiếu cho chín chức danh là sự tiến hóa hoàn chỉnh của hệ thống tự trị địa phương tại Đài Loan trong suốt ba thập kỷ. Mục đích của bài viết này không phải để hướng dẫn "bầu cử năm 2026 như thế nào", mà là để giải thích "tại sao cấu trúc Chín trong Một lại đáng được trân trọng".
 
 ---
 
-## Chín loại vị trí là những gì
+## Nguồn gốc của thuật ngữ "Chín trong Một"
 
-Theo quy định của Luật Bầu cử Rã Miễn Công chức (公職人員選舉罷免法) và Luật Chế độ Địa phương (地方制度法), chín loại công chức được bầu cùng ngày vào năm 2026 là [^4]：
+Ngày 29 tháng 11 năm 2014 là ngày đầu tiên Đài Loan tổ chức bỏ phiếu cho chín loại công chức địa phương cùng một ngày. Truyền thông bắt đầu sử dụng phổ biến thuật ngữ "Bầu cử Chín trong Một" — mặc dù các kỳ bầu cử trước đó cũng có nhiều chức danh bỏ phiếu cùng ngày, nhưng sự kết hợp không giống như vậy [^1].
 
-### 1. Trưởng thành phố trực thuộc (6 chức vụ)
+Cấu trúc của cụm từ "Chín trong Một" rất trực diện: chín loại chức danh được gộp lại để bỏ phiếu trong một ngày. Nhưng đằng sau cấu trúc đơn giản này là lịch sử tiến hóa tự trị địa phương hoàn chỉnh nhất kể từ khi Đài Loan lập Hiến pháp năm 1947. Trước năm 2014, các kỳ bầu cử địa phương phức tạp nhất là "Bảy trong Một" hoặc "Năm trong Một", với số lượng chức danh tăng dần theo quá trình nâng cấp các đô thị [^2].
 
-Các trưởng thành phố của sáu thành phố trực thuộc: Đài Bắc, Tân Bắc, Đào Viên, Đài Trung, Đài Nam, Cao Hùng. Nhiệm kỳ 4 năm, được tái tranh cử một lần. Chịu trách nhiệm quản lý hành chính, giáo dục, phúc lợi xã hội, an ninh công cộng và các sự vụ khác của thành phố trực thuộc.
-
-Lịch sử của chức vụ trưởng thành phố trực thuộc có thể truy ngược đến năm 1967 (Đài Bắc nâng cấp) và năm 1979 (Cao Hùng nâng cấp), nhưng trong giai đoạn 1967-1994 chúng là công chức bổ nhiệm, không được bầu cử trực tiếp cho đến năm 1994. Xem chi tiết về lịch sử và tiến hóa chế độ tại Bầu cử địa phương chín hợp nhất 2026 (中文原名：2026 九合一選舉).
-
-### 2. Cộng sự thành phố trực thuộc (khoảng 380 chức vụ, tùy theo số ghế hội đồng)
-
-Đại diện hội đồng thành phố của sáu thành phố trực thuộc. Nhiệm kỳ 4 năm, không giới hạn tái tranh cử. Chịu trách nhiệm xem xét ngân sách, giám sát chính sách thành phố, lập pháp.
-
-Cuộc bầu cử cộng sự áp dụng "Chế độ bầu cử đa phương khu vực — bỏ phiếu không chuyển nhượng được" (複數選區單記非讓渡 SNTV) được thiết kế từ thập niên 1980 — hoàn toàn khác với hướng bầu cử "đơn khu vực hai phiếu" của các cộng sự lập pháp từ năm 2008. Xem chi tiết tại Chế độ cộng sự (中文原名：議員制度).
-
-### 3. Trưởng tỉnh (thị) (16 chức vụ)
-
-Các trưởng của 16 tỉnh không phải thành phố trực thuộc — ba thành phố trực thuộc: Cơ Long, Tân Trúc, Chiayi, cùng với mười ba tỉnh: Nghi Lan, Tân Trúc, Miêu Lật, Chương Hóa, Nam Đầu, Vân Lâm, Chiayi, Bình Đông, Hoa Liên, Đài Đông, Bành Hồ, Kim Môn, Liên Giang [^5]。Nhiệm kỳ 4 năm, được tái tranh cử một lần.
-
-### 4. Cộng sự tỉnh (thị) (khoảng 532 chức vụ)
-
-Đại diện hội đồng tỉnh (thị) của các tỉnh không phải thành phố trực thuộc. Nhiệm kỳ 4 năm, không giới hạn tái tranh cử. Cũng sử dụng chế độ SNTV.
-
-### 5. Trưởng xã (thị trấn) (khoảng 198 chức vụ)
-
-Các trưởng xã, thị trấn không phải thành phố trực thuộc. Nhiệm kỳ 4 năm, được tái tranh cử một lần. Trưởng xã/thị trấn là các trưởng chính quyền cơ sở được bầu cử trực tiếp ở Đài Loan — gần cộng đồng hơn trưởng tỉnh/thị nhưng có quyền hành chính thực chất hơn trưởng xóm/làng.
-
-### 6. Đại diện nhân dân xã (thị trấn) (khoảng 2.148 chức vụ)
-
-Đại diện hội đồng nhân dân xã/thị trấn. Nhiệm kỳ 4 năm, không giới hạn tái tranh cử.
-
-### 7. Trưởng khu bản địa miền núi thành phố trực thuộc (6 chức vụ)
-
-Các khu bản địa miền núi ở Tân Bắc, Đào Viên, Đài Trung, Cao Hùng (ba khu: Na Ma Xia, Đào Nguyên, Mậu Lâm). Nhiệm kỳ 4 năm.
-
-Chức vụ này được thành lập lần đầu tiên năm 2014 khi Đào Viên nâng cấp — để tránh việc nâng cấp này lại lấy đi quyền tự trị của cộng đồng bản địa miền núi. Xem chi tiết tại Trưởng khu bản địa miền núi thành phố trực thuộc (中文原名：直轄市山地原住民區長).
-
-### 8. Đại diện nhân dân khu bản địa miền núi thành phố trực thuộc (khoảng 50 chức vụ)
-
-Đại diện hội đồng nhân dân của sáu khu bản địa miền núi.
-
-### 9. Trưởng xóm (làng) (7.748 chức vụ)
-
-Các trưởng chính quyền cơ sở được bầu cử trực tiếp ở Đài Loan. Một "xóm" trong thành phố trực thuộc hay "xóm" hoặc "làng" trong xã/thị trấn không phải thành phố trực thuộc — toàn Đài Loan có tổng cộng 7.748 cấp độ này. Nhiệm kỳ 4 năm, không giới hạn tái tranh cử.
-
-Trưởng xóm/làng là chức vụ bầu cử duy nhất ở Đài Loan mà "ứng cử viên độc lập chiếm ưu thế" — quy mô quá nhỏ (xóm/làng trung bình 2.000-5.000 cử tri), hiểu biết từng hộ gia đình quan trọng hơn lập trường chính đảng. Xem thảo luận chi tiết tại Chế độ trưởng xóm/làng (中文原名：村里長制度).
+| Năm  | Tên gọi bầu cử địa phương                      | Số chức danh cùng ngày | Cột mốc chế độ quan trọng                                                                                                            |
+| ---- | ---------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| 1994 | Khóa I Thị trưởng đô thị trực thuộc trung ương | Chia tách Bắc Cao      | Lần đầu tiên bầu dân cử Thị trưởng đô thị trực thuộc trung ương                                                                      |
+| 2002 | Năm trong Một                                  | 5 loại                 | Thị trưởng/Huyện trưởng + Nghị sĩ huyện/thành phố + Thị trưởng/Trưởng thị trấn + Đại biểu dân cư thị trấn/thành phố + Trưởng thôn/lý |
+| 2009 | Năm trong Một                                  | 5 loại                 | Duy trì cấu trúc trước khi Ngũ đô nâng cấp                                                                                           |
+| 2010 | Bầu cử Ngũ đô                                  | 4 loại                 | Lần đầu tiên bầu Thị trưởng đô thị trực thuộc trung ương sau khi Ngũ đô nâng cấp                                                     |
+| 2014 | **Chín trong Một**                             | 9 loại                 | Đào Viên nâng cấp + Thiết lập mới Trưởng khu vực bản địa miền núi                                                                    |
+| 2018 | Chín trong Một                                 | 9 loại                 | Lần đầu tiên trưng cầu dân ý gắn liền bầu cử (sau đó sửa luật để tách rời)                                                           |
+| 2022 | Chín trong Một                                 | 9 loại                 | Trưng cầu dân ý không còn gắn liền với bầu cử lớn                                                                                    |
+| 2026 | Chín trong Một                                 | 9 loại                 | Ngày bỏ phiếu 28/11 của Ủy ban Bầu cử Trung ương [^3]                                                                                |
 
 ---
 
-## Tại sao lại là "chín", không phải "tám" hay "mười"
+## Chín chức danh đó là gì?
 
-Mỗi loại vị trí đều có câu chuyện lịch sử riêng của nó. Nhưng con số "chín" không phải được quyết định vào năm 1947 lập hiến, mà là kết quả tích lũy trong sáu mươi lăm năm từ 1949 đến 2014:
+Theo quy định của 《Luật Bầu cử và Bãi miễn Công chức》 và 《Luật Hệ thống Địa phương》, chín loại công chức sẽ bỏ phiếu cùng ngày vào năm 2026 là [^4]:
 
-**Năm 1967** — Thành phố Đài Bắc nâng cấp thành thành phố trực thuộc. Đây là lần đầu tiên Đài Loan có chức vụ "trưởng thành phố trực thuộc" (mặc dù tại thời điểm đó là bổ nhiệm chứ không bầu cử). Nhưng các chức vụ địa phương được bầu cử trực tiếp như trưởng xã/thị trấn và trưởng xóm/làng đã bắt đầu từ những năm 1950.
+### 1. Thị trưởng đô thị trực thuộc trung ương (6 ghế)
 
-**Năm 1979** — Thành phố Cao Hùng nâng cấp thành thành phố trực thuộc. Đài Bắc và Cao Hùng được liệt kê cùng là thành phố trực thuộc, nhưng cả hai thị trưởng vẫn là bổ nhiệm [^6]।
+Người đứng đầu sáu đô thị trực thuộc trung ương: Đài Bắc, Tân Bắc, Đào Viên, Đài Trung, Đài Nam và Cao Hùng. Nhiệm kỳ 4 năm, được phép tái cử một nhiệm kỳ. Chịu trách nhiệm về các công việc hành chính, giáo dục, phúc lợi xã hội, cảnh sát, v.v., của đô thị trực thuộc trung ương.
 
-**Ngày 26 tháng 11 năm 1994** — Sau khi Luật Tự trị Tỉnh (Thị) (省縣自治法) và Luật Tự trị Thành phố Trực thuộc (直轄市自治法) được thông qua, Trần Thủy Biển được bầu làm thị trưởng Đài Bắc và Ngô Đốn Nghĩa được bầu làm thị trưởng Cao Hùng — đây là lần đầu tiên trong lịch sử tự trị địa phương của Đài Loan [^7]।
+Lịch sử chức danh Thị trưởng đô thị trực thuộc trung ương có thể truy nguyên từ năm 1967 (Đài Bắc nâng cấp) và năm 1979 (Cao Hùng nâng cấp), nhưng trong giai đoạn 1967-1994, các vị trí này do chính quyền bổ nhiệm, mãi đến năm 1994 mới lần đầu tiên được bầu dân cử. Xem lịch sử chi tiết và sự tiến hóa chế độ tại [Bầu cử Chín trong Một năm 2026](/vi/politics/2026-local-elections-taiwan/).
 
-**Năm 1999** — Luật Chế độ Địa phương (地方制度法) thay thế Luật Tự trị Tỉnh (Thị) và Luật Tự trị Thành phố Trực thuộc riêng lẻ, hợp nhất nguồn luật tự trị địa phương toàn quốc. Nền tảng pháp lý của cấu trúc chín hợp nhất được thiết lập tại đây.
+### 2. Nghị sĩ đô thị trực thuộc trung ương (khoảng 380 ghế, tùy theo số ghế của hội đồng)
 
-**Ngày 25 tháng 12 năm 2010** — Năm thành phố trực thuộc nâng cấp: Tân Bắc, Đài Trung, Đài Nam, Cao Hùng (được hợp nhất với tỉnh), Đài Bắc cùng hoạt động như thành phố trực thuộc. Địa lý thành phố của Đài Loan được tái tổ chức thành cấu trúc "năm thành phố trực thuộc" [^8]। Đồng thời, các "xã bản địa miền núi" dưới sự quản lý của năm tỉnh cũ bị mất vị thế được bầu cử trực tiếp (sau nâng cấp được thay bằng bổ nhiệm trưởng khu), gây ra tranh chấp về quyền tự trị của các dân tộc bản địa.
+Đại diện hội đồng của sáu đô thị trực thuộc trung ương. Nhiệm kỳ 4 năm, không giới hạn tái cử. Chịu trách nhiệm thẩm định ngân sách, giám sát chính quyền đô thị và lập pháp.
 
-**Năm 2014** — Đào Viên nâng cấp thành thành phố trực thuộc, Đài Loan bước vào thời đại "sáu thành phố trực thuộc". Đồng thời, Quốc hội Lập pháp thông qua sửa đổi Luật Chế độ Địa phương, thành lập chức vụ "Trưởng khu bản địa miền núi thành phố trực thuộc / Đại diện nhân dân khu bản địa miền núi thành phố trực thuộc" — đưa lại một phần quyền tự trị được bầu cử trực tiếp của các dân tộc bản địa đã bị mất vào năm 2010 [^9]।
+Bầu cử nghị sĩ vẫn áp dụng "Chế độ bầu cử đa số phiếu theo khu vực bầu cử đơn nhất (SNTV)" được thiết kế từ những năm 1980 — một hướng đi hoàn toàn khác biệt so với việc chuyển sang chế độ hai phiếu cho một khu vực bầu cử duy nhất của các Ủy viên Lập pháp vào năm 2008. Xem chi tiết tại [Chế độ Nghị sĩ](/vi/politics/city-councilor-system-taiwan/).
 
-**Ngày 29 tháng 11 năm 2014** — "Cuộc bầu cử chín hợp nhất" lần đầu tiên được tổ chức cùng ngày. Từ đó, định dạng chín loại vị trí được cố định.
+### 3. Thị trưởng/Huyện trưởng (16 ghế)
 
----
+Người đứng đầu 16 huyện và thành phố không phải là đô thị trực thuộc trung ương — bao gồm ba thành phố cấp huyện là Cơ Long, Tân Trúc và Gia Nghĩa (Chiayi), cùng với 13 huyện gồm Nghi Lan, Tân Trúc, Miêu Lịch, Chương Hóa, Nam Đầu, Vân Lâm, Gia Nghĩa, Bình Đông, Hoa Liên, Đài Đông, Bành Hồ, Kim Môn và Liên Giang [^5]. Nhiệm kỳ 4 năm, được phép tái cử một nhiệm kỳ.
 
-## Sự căng thẳng trong thiết kế thể chế
+### 4. Nghị sĩ huyện (thành phố) (khoảng 532 ghế)
 
-Cấu trúc "chín hợp nhất" này nhìn qua có vẻ tự nhiên, nhưng thực chất ẩn chứa nhiều sự căng thẳng về mặt cấu trúc, và mỗi yếu tố đều đang tiếp tục tiến hóa:
+Đại diện hội đồng của các huyện và thành phố không thuộc đô thị trực thuộc trung ương. Nhiệm kỳ 4 năm, không giới hạn tái cử. Cũng sử dụng chế độ SNTV.
 
-### Nâng cấp hành chính vs. Tự trị địa phương
+### 5. Thị trưởng/Trưởng thị trấn/thành phố (khoảng 198 ghế)
 
-"Nâng cấp" (升格 - shengge) là khái niệm cốt lõi trong quản trị đô thị tại Đài Loan — khi một thành phố tỉnh trực thuộc chuyển thành thành phố trực thuộc trung ương, quy mô ngân sách, biên chế nhân sự và cấp bậc hành chính đều sẽ thay đổi. Tuy nhiên, việc nâng cấp cũng mang lại tác dụng phụ là "mất đi người đứng đầu do dân bầu": địa vị "Thị trưởng" vốn được dân bầu ở các thành phố cấp huyện sẽ biến mất sau khi nâng cấp (trở thành Quận trưởng do bổ nhiệm).
+Người đứng đầu các hương (township), trấn (town) hoặc thành phố cấp huyện nằm trong các khu vực không phải đô thị trực thuộc trung ương. Nhiệm kỳ 4 năm, được phép tái cử một nhiệm kỳ. Thị trưởng/Trưởng thị trấn là những người đứng đầu dân cử ở cơ sở của Đài Loan — họ gần gũi với cộng đồng hơn Thị trưởng/Huyện trưởng và có quyền hành chính thực chất hơn Trưởng thôn/lý.
 
-Tác dụng phụ này đã xảy ra trên quy mô lớn lần đầu tiên khi năm đô thị trực thuộc trung ương được nâng cấp vào năm 2010, đặc biệt là việc tước bỏ địa vị dân cử của các hương trưởng tại ba hương miền núi thuộc huyện Cao Hùng (Namasia / Taoyuan / Maolin). Khi Đào Viên nâng cấp vào năm 2014, tranh cãi tương tự lại tiếp diễn (tại hương Phục Hưng). Để khắc phục, vào năm 2014, Lập pháp viện đã thông qua sửa đổi 《Luật Chế độ Địa phương》, thiết lập mới chức danh "Quận trưởng khu vực người bản địa miền núi thuộc thành phố trực thuộc trung ương".
+### 6. Đại biểu dân cư thị trấn/thành phố (khoảng 2,148 ghế)
 
-Tuy nhiên, địa vị dân cử của các thị trưởng và hương trưởng ở vùng đồng bằng vẫn tiếp tục biến mất do việc nâng cấp hành chính — vấn đề cấu trúc này vẫn chưa được khắc phục một cách phổ quát [^10].
+Đại diện hội đồng dân biểu của các hương, trấn, thành phố. Nhiệm kỳ 4 năm, không giới hạn tái cử.
 
-### Sự khác biệt thể chế giữa Nghị sĩ thành phố trực thuộc trung ương vs. Ủy viên Lập pháp
+### 7. Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương (6 ghế)
 
-Năm 2008, các Ủy viên Lập pháp đã chuyển sang "hệ thống bầu cử hai phiếu tại đơn vị bầu cử duy nhất" (khu vực + danh sách không phân chia khu vực), trong khi các Nghị sĩ hội đồng thành phố/huyện cho đến nay vẫn áp dụng hệ thống "phiếu đơn không chuyển đổi tại đa số khu vực bầu cử (SNTV)" được thiết kế từ những năm 1980 — dù cùng là đại diện do dân bầu, nhưng thiết kế thể chế lại hoàn toàn khác biệt.
+Các khu vực tại Ô Lai (Tân Bắc), Phục Hưng (Đào Viên), Hòa Bình (Đài Trung), Na Mã Hạ (Cao Hùng), Đào Nguyên và Mậu Lâm. Nhiệm kỳ 4 năm.
 
-Sự phân tách này đã tồn tại suốt 18 năm. Đằng sau đó là sự gắn kết giữa các phe phái địa phương và lợi ích đảng phái — nhưng ảnh hưởng của SNTV đối với các đảng nhỏ / thế lực thứ ba / tính đại diện đa dạng ở cấp độ nghị sĩ sâu sắc hơn nhiều so với cấp độ Ủy viên Lập pháp. Xem chi tiết tại [Chế độ Nghị sĩ](/vi/politics/city-councilor-system-taiwan/).
+Cơ sở pháp lý của chức danh này là bản sửa đổi 《Luật Hệ thống Địa phương》 được thông qua lần ba vào tháng 1 năm 2014. Sau khi năm khu vực gồm Ô Lai, Hòa Bình, Na Mã Hạ, Đào Nguyên và Mậu Lâm được cải chế từ hương miền núi thành khu vực vào năm 2010, chức Trưởng khu vực đã chuyển sang do Thị trưởng bổ nhiệm; bản sửa đổi luật này đã khôi phục quyền bầu dân cử. Khu Phục Hưng đã được cải chế cùng với việc Đào Viên nâng cấp lên đô thị trực thuộc trung ương vào ngày 25 tháng 12 năm 2014, và ngay trong ngày đó đã có Trưởng khu vực do dân bầu [^9]. Xem chi tiết tại [Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương](/vi/politics/indigenous-district-chief-system/).
 
-### Nghịch lý về quy mô của Trưởng thôn/Trưởng ấp
+### 8. Đại biểu dân cư khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương (50 ghế)
 
-Toàn Đài Loan có 7.748 trưởng thôn/ấp — còn nhiều hơn cả số lượng hơn 6.600 cửa hàng 7-Eleven. Cứ mỗi bốn năm lại có 7.748 cuộc bầu cử quy mô nhỏ diễn ra đồng thời. Tuy nhiên, trung bình mỗi thôn/ấp chỉ có từ 2.000 đến 5.000 cử tri; kinh tế chính trị của vị trí này hoàn toàn khác biệt so với tám vị trí còn lại — những người không đảng phái chiếm ưu thế (dominant), tỷ lệ tái đắc cử trên 80%, khoản trợ cấp hàng tháng 54.000 Đài tệ không được tính là lương, và các mối quan hệ phe phái hay cá nhân quan trọng hơn cả đảng phái [^11].
+Hội đồng dân biểu của sáu khu vực bản địa miền núi.
 
-Thảo luận chi tiết xem tại [Chế độ Trưởng thôn/ấp](/vi/politics/village-chief-system/).
+### 9. Trưởng thôn/lý (7,748 ghế)
 
-### Thân phận kép của các khu vực người bản địa
+Người đứng đầu dân cử ở cấp cơ sở nhất của Đài Loan. Một "Lý" trong đô thị trực thuộc trung ương, hoặc một "Thôn" hay "Lý" trong các hương, trấn, thành phố không phải đô thị trực thuộc trung ương — tổng cộng có 7,748 đơn vị trên toàn Đài Loan. Nhiệm kỳ 4 năm, không giới hạn tái cử.
 
-Các khu vực người bản địa miền núi thuộc thành phố trực thuộc trung ương mang thân phận kép: vừa là "đơn vị hành chính thuộc thành phố trực thuộc trung ương" về mặt pháp lý, vừa là "đơn vị tự trị của người bản địa" — thân phận kép này tạo ra sự căng thẳng đa chiều trong phân bổ nguồn lực, chính sách văn hóa và quản lý đất đai. Quận trưởng phải điều phối giữa ba tầng nấc: Chính quyền thành phố trực thuộc trung ương, Hội đồng Ủy viên Bản địa Trung ương (Council of Indigenous Peoples) và Hội đồng bộ lạc; công việc này hoàn toàn khác biệt so với "Quận trưởng" thông thường.
-
-Xem chi tiết tại [Quận trưởng khu vực người bản địa miền núi thuộc thành phố trực thuộc trung ương](/vi/politics/indigenous-district-chief-system/).
+Trưởng thôn/lý là chức danh dân cử duy nhất tại Đài Loan mà "không đảng phái chiếm ưu thế" (non-partisan dominant) — do quy mô quá nhỏ (trung bình mỗi lý có từ 2,000 đến 5,000 người), việc quen biết từng hộ gia đình quan trọng hơn lập trường đảng phái. Xem chi tiết tại [Chế độ Trưởng thôn/lý](/vi/politics/village-chief-system/).
 
 ---
 
-## Một lá phiếu chín vị trí — cảnh tượng cụ thể
+## Tại sao lại là "Chín" mà không phải "Tám" hay "Mười"?
 
-Vào ngày thứ Bảy, 28 tháng 11 năm 2026, sáng 8 giờ, các điểm bầu cử ở toàn bộ 22 tỉnh thành Đài Loan mở cùng lúc [^12]। Một cử tri bước vào điểm bầu cử sẽ trải qua quy trình sau:
+Mỗi chức danh đều có câu chuyện lịch sử riêng. Tuy nhiên, con số "Chín" không được quyết định từ khi lập Hiến pháp năm 1947, mà là kết quả tích lũy liên tục trong 65 năm từ 1949 đến 2014:
 
-1. **Đăng ký** — Xuất trình chứng minh nhân dân, con dấu. Nhân viên kiểm tra danh sách cử tri.
-2. **Nhận phiếu bầu** — Nhận những lá phiếu tương ứng với nơi cư trú. Cử tri ở thành phố trực thuộc nhận được: phiếu trưởng thành phố trực thuộc / phiếu cộng sự thành phố trực thuộc / phiếu trưởng xóm/làng ba lá (dân số sáu thành phố = khoảng 15 triệu cử tri). Cử tri không ở thành phố trực thuộc nhận được: phiếu trưởng tỉnh (thị) / phiếu cộng sự tỉnh (thị) / phiếu trưởng xã (thị trấn) / phiếu đại diện nhân dân xã (thị trấn) / phiếu trưởng xóm hoặc làng năm lá (các tỉnh khác = khoảng 8 triệu cử tri).
-3. **Vào buồng phiếu bầu** — Khoanh tròn một ứng cử viên trên mỗi lá phiếu. Ứng cử viên trưởng xóm/làng có thể từ 3-10 người, ứng cử viên cộng sự có thể từ 30-50 người (bầu cử đa khu vực), thời gian đọc phiếu trung bình 5-15 phút.
-4. **Bỏ phiếu** — Lần lượt bỏ những lá phiếu vào hộp phiếu tương ứng với từng vị trí.
+**Năm 1967** — Đài Bắc nâng cấp lên đô thị trực thuộc trung ương. Đây là lần đầu tiên Đài Loan có chức danh "Thị trưởng đô thị trực thuộc trung ương" (mặc dù lúc đó là do chính quyền bổ nhiệm). Tuy nhiên, các chức danh dân cử địa phương như Thị trưởng/Trưởng thị trấn hay Trưởng thôn/lý đã bắt đầu từ những năm 1950.
 
-Trong chín loại vị trí, mỗi cử tri thực tế nhận được 3-5 lá phiếu (tùy theo nơi cư trú có phải ở thành phố trực thuộc hay không, có phải ở khu bản địa miền núi hay không, có phải ở đảo xa hay không, v.v.). Cử tri là dân tộc bản địa còn nhận thêm lá phiếu cho cộng sự dân tộc bản địa / trưởng khu / đại diện nhân dân khu.
+**Năm 1979** — Cao Hùng nâng cấp lên đô thị trực thuộc trung ương. Đài Bắc và Cao Hùng cùng đứng ngang hàng là các đô thị trực thuộc trung ương, nhưng cả hai Thị trưởng đều vẫn do chính quyền bổ nhiệm [^6].
 
-Màu sắc của phiếu bầu thực tế: trưởng thành phố trực thuộc (đỏ) / trưởng tỉnh (thị) (đỏ) / cộng sự thành phố trực thuộc (vàng) / cộng sự tỉnh (thị) (vàng) / trưởng xã (thị trấn) (trắng) / đại diện nhân dân xã (thị trấn) (trắng) / trưởng xóm/làng (xanh) / trưởng khu bản địa miền núi (xanh dương) / đại diện nhân dân khu bản địa miền núi (xanh dương) — phân biệt màu để tránh bỏ sai hộp phiếu [^13]।
+**Ngày 26 tháng 11 năm 1994** — Sau khi 《Luật Tự trị Tỉnh/Huyện》 và 《Luật Tự trị Đô thị Trực thuộc Trung ương》 được thông qua, Thị trưởng Đài Bắc và Thị trưởng Cao Hùng lần đầu tiên được bầu dân cử. Trần Thủy Biển (Chen Shui-bian) đắc cử Thị trưởng Đài Bắc, Ngô Đôn Nghĩa (Wu Dun-yi) đắc cử Thị trưởng Cao Hùng. Đây là cột mốc then chốt trong lịch sử tự trị địa phương của Đài Loan [^7].
 
----
+**Năm 1999** — 《Luật Hệ thống Địa phương》 thay thế cho các luật riêng biệt là 《Luật Tự trị Tỉnh/Huyện》 và 《Luật Tự trị Đô thị Trực thuộc Trung ương》, hợp nhất các cơ sở pháp lý về tự trị địa phương trên toàn quốc. Nền tảng pháp lý cho cấu trúc Chín trong Một được thiết lập tại đây.
 
-## So sánh quốc tế: "Chín hợp nhất" có phải là sản phẩm đặc thù của Đài Loan không
+**Ngày 25 tháng 12 năm 2010** — Ngũ đô nâng cấp: Tân Bắc, Đài Trung, Đài Nam, Cao Hùng (sáp nhập huyện) và Đài Bắc đồng thời hoạt động như các đô thị trực thuộc trung ương. Địa lý đô thị của Đài Loan được tái cấu trúc thành mô hình "Ngũ đô" [^8]. Đồng thời, năm hương miền núi dưới quyền các huyện Tân Bắc, Đài Trung và Cao Hùng (Ô Lai, Hòa Bình, Na Mã Hạ, Đào Nguyên, Mậu Lâm) đã được cải chế thành khu vực, khiến địa vị bầu dân cử của Trưởng hương biến mất (Trưởng khu vực chuyển sang do Thị trưởng bổ nhiệm), gây ra tranh cãi về quyền tự trị của người bản địa.
 
-Các nước dân chủ trên thế giới có thiết kế "bầu cử cùng ngày" khác nhau. "Chín hợp nhất" của Đài Loan là một thiết kế tương đối phức tạp nhưng không độc nhất:
+**Năm 2014** — Tháng 1, Quốc hội thông qua lần ba bản sửa đổi 《Luật Hệ thống Địa phương》, thiết lập mới các chức danh "Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương / Đại biểu dân cư khu vực" — nhằm bù đắp một phần quyền tự trị dân cử của người bản địa đã mất khi nâng cấp năm 2010 [^9]. Ngày 25 tháng 12, Đào Viên nâng cấp lên đô thị trực thuộc trung ương, Đài Loan bước vào kỷ nguyên "Lục đô", và hương Phục Hưng cũng được cải chế thành khu vực bản địa miền núi trong cùng ngày.
 
-**Hoa Kỳ**: Các cuộc bầu cử liên bang / tiểu bang / địa phương thường được phân tán vào các năm khác nhau. Nhưng một số ngày bầu cử (thứ Ba đầu tiên của tháng 11) có thể bầu cực cử tổng thống + Quốc hội + Thống đốc tiểu bang + Trưng cầu ý dân địa phương + Cộng sự địa phương + Thị trưởng + Thẩm phán (một số tiểu bang bầu cử thẩm phán trực tiếp) — ở Texas có thể bầu cử quá 20 vấn đề trong một ngày [^14]४
-
-**Nhật Bản**: Cuộc bầu cử địa phương thống nhất mỗi 4 năm một lần, bầu cực đồng thời về Thống đốc / Cộng sự Đô / Thị trưởng / Thị dân đại biểu. Nhưng bốn loại vị trí này không được bầu cử cùng ngày trên toàn quốc — mỗi đô / hạt có thể chọn ngày bầu cử khác nhau. Mức độ "thống nhất" thấp hơn Đài Loan [^15]४
-
-**Hàn Quốc**: "전국동시지방선거" (Cuộc bầu cử địa phương toàn quốc cùng thời gian) mỗi 4 năm một lần, bầu cực đồng thời về Thống đốc khu vực / Giám sát giáo dục / Cộng sự khu vực / Trưởng hạt thành phố / Cộng sự hạt thành phố / Cảnh sát giáo dục / Cộng sự tỷ lệ / Ủy viên giáo dục v.v. — logic tương tự chín hợp nhất của Đài Loan, nhưng có cuộc bầu cử độc lập về giám sát giáo dục (hiệu trưởng giáo dục độc lập với trưởng chính quyền) [^16]४
-
-**Anh**: Cuộc bầu cử địa phương được phân tán, cuộc bầu cử cộng sự thành phố / cộng sự quận / cảnh sát giáo dục thường vào các ngày khác nhau. Số vị trí được bầu cử cùng ngày thường ít hơn 3 loại.
-
-**Đức**: Dưới chế độ liên bang, các cuộc bầu cử địa phương ở mỗi bang do bang tự quyết định ngày. Số vị trí được bầu cử cùng ngày tùy theo từng bang (thường 1-3 loại).
-
-Từ so sánh quốc tế, định dạng chín hợp nhất của Đài Loan gần tương tự mô hình Hàn Quốc — bầu cực nhiều loại vị trí cùng ngày nhưng cùng ngày trên toàn quốc. Khác biệt là Đài Loan có chức vụ "Trưởng khu bản địa miền núi thành phố trực thuộc" độc lập — đây là phản hồi cụ thể của Đài Loan đối với quyền tự trị của các dân tộc bản địa, hầu hết các quốc gia không có thiết kế tương ứng.
+**Ngày 29 tháng 11 năm 2014** — Lần đầu tiên tổ chức bỏ phiếu cho "Bầu cử Chín trong Một" cùng một ngày. Cấu trúc chín chức danh kể từ đó đã được cố định.
 
 ---
 
-## Tại sao định dạng này xứng đáng được quý trọng
+## Sự giằng co trong thiết kế chế độ
 
-Chín hợp nhất không phải là một thiết kế cuối cùng được lập hoạch vào năm 1947 lập hiến, mà là kết quả tích lũy từ 1950 đến 2014 trong sáu mươi lăm năm. Mỗi loại vị trí đều có câu chuyện lịch sử của riêng nó, mỗi điểm nút chế độ đều tương ứng với một lựa chọn của một thời đại.
+Cấu trúc Chín trong Một nhìn có vẻ tự nhiên, nhưng thực tế ẩn chứa nhiều sự giằng co về mặt cấu trúc, và mỗi yếu tố vẫn đang tiếp tục tiến hóa:
 
-**Đối với cử tri**, định dạng này có nghĩa là một lá phiếu đằng sau là một hệ thống tự trị địa phương hoàn chỉnh — từ trưởng xóm/làng đến trưởng thành phố trực thuộc, từ đại diện nhân dân xã đến cộng sự tỉnh, mỗi bốn năm nhân dân có thể đồng thời tái lập tất cả các trưởng địa phương được bầu cử và đại diện. Điều này khá hiếm trên phạm vi toàn thế giới.
+### Nâng cấp vs Tự trị địa phương
 
-**Đối với ứng cử viên**, định dạng này có nghĩa là logic tranh cử đa dạng — trưởng thành phố trực thuộc dựa vào các cuộc tranh luận chính sách, cộng sự dựa vào phân bổ phiếu SNTV, trưởng xóm/làng dựa vào quản lý địa phương, trưởng khu bản địa miền núi dựa vào mạng lưới bộ tộc. Kinh tế chính trị của từng loại vị trí hoàn toàn khác, nhưng bầu cử cùng ngày cho phép tất cả ứng cử viên chia sẻ cùng một chu kỳ bầu cử.
+"Nâng cấp" là khái niệm cốt lõi trong quản trị đô thị tại Đài Loan — khi một thành phố cấp tỉnh chuyển lên đô thị trực thuộc trung ương, quy mô ngân sách, biên chế nhân sự và cấp bậc hành chính đều thay đổi. Tuy nhiên, việc nâng cấp cũng mang lại tác dụng phụ là "mất đi người đứng đầu dân cử": địa vị "Thị trưởng" vốn được bầu dân cử của một thành phố cấp huyện sẽ biến mất sau khi nâng cấp (trở thành Trưởng khu vực do bổ nhiệm).
 
-**Đối với cơ sở hạ tầng dân chủ**, định dạng này có nghĩa là Ủy ban Bầu cử Trung ương, các ủy ban bầu cử địa phương, Cục Hộ tịch, Cục An ninh, Cục Điều tra, Viện Giám sát, Truyền thông, Các tổ chức công dân, Kỹ sư g0v, Trung tâm Kiểm chứng sự thật — toàn bộ một hệ thống các cơ quan đang kiểm tra khả năng của chính mình trong một bài kiểm tra áp lực bầu cử cùng ngày mỗi bốn năm.
+Tác dụng phụ này đã xảy ra trên quy mô lớn lần đầu tiên khi Ngũ đô nâng cấp năm 2010, khiến địa vị bầu dân cử của các Trưởng hương tại năm hương miền núi (Ô Lai, Hòa Bình, Na Mã Hạ, Đào Nguyên, Mậu Lâm) bị mất đi. Vào tháng 1 năm 2014, Quốc hội đã thông qua bản sửa đổi 《Luật Hệ thống Địa phương》 để thiết lập chức "Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương" nhằm khắc phục. Cùng năm đó, khi Đào Viên nâng cấp vào tháng 12, hương Phục Hưng đã áp dụng ngay chế độ mới mà không trải qua giai đoạn Trưởng khu vực do bổ nhiệm.
 
-Cuộc bầu cử ngày 28 tháng 11 năm 2026 là cuộc bầu cử chín hợp nhất thứ sáu của Đài Loan. Mỗi lần là một bài kiểm tra áp lực của cơ sở hạ tầng này. Xem phân tích bối cảnh bầu cử 2026 và áp lực bên ngoài chi tiết tại Bầu cử địa phương chín hợp nhất 2026 (中文原名：2026 九合一選舉).
+Tuy nhiên, địa vị dân cử của các Thị trưởng/Trưởng thị trấn tại vùng đồng bằng cho đến nay vẫn bị mất đi do quá trình nâng cấp — vấn đề cấu trúc này vẫn chưa được khắc phục một cách phổ biến [^10].
 
-Các bài viết liên quan về tầng chế độ hoàn chỉnh: Lịch sử ngưỡng cửa bầu cử (中文原名：投票權門檻歷史) · Tính minh bạch của tài chính chính trị (中文原名：政治獻金透明度) · Chế độ Ủy ban Bầu cử Trung ương (中文原名：中選會制度) · Chế độ cộng sự (中文原名：議員制度) · Chế độ trưởng xóm/làng (中文原名：村里長制度) · Trưởng khu bản địa miền núi thành phố trực thuộc (中文原名：直轄市山地原住民區長) · Bảng thông tin bầu cử (中文原名：選舉公報)
+### Sự khác biệt chế độ giữa Nghị sĩ đô thị trực thuộc trung ương và Ủy viên Lập pháp
 
-Cửa hàng curation giải pháp của cơ sở hạ tầng dân chủ: [Chính trị Hub](/politics)
+Trong khi các Ủy viên Lập pháp đã chuyển sang "Chế độ hai phiếu cho một khu vực bầu cử duy nhất" (khu vực + danh sách không phân chia) vào năm 2008, thì các Nghị sĩ huyện/thành phố cho đến nay vẫn áp dụng chế độ "Bầu cử đa số phiếu theo khu vực bầu cử đơn nhất (SNTV)" được thiết kế từ những năm 1980 — dù cùng là đại diện dân cử nhưng thiết kế chế độ hoàn toàn khác nhau.
+
+Sự khác biệt này đã tồn tại suốt 18 năm. Đằng sau đó là sự gắn kết giữa các phe phái địa phương và lợi ích đảng phái — nhưng ảnh hưởng của SNTV đối với các đảng nhỏ / thế lực thứ ba / tính đại diện đa dạng ở cấp độ nghị sĩ sâu sắc hơn nhiều so với cấp độ Ủy viên Lập pháp. Xem chi tiết tại [Chế độ Nghị sĩ](/vi/politics/city-councilor-system-taiwan/).
+
+### Nghịch lý quy mô của Trưởng thôn/lý
+
+Với 7,748 Trưởng thôn/lý trên toàn Đài Loan — con số này còn nhiều hơn cả hơn 6,600 cửa hàng 7-Eleven. Cứ mỗi bốn năm lại có 7,748 cuộc bầu cử quy mô nhỏ diễn ra đồng thời. Tuy nhiên, mỗi thôn/lý chỉ có trung bình từ 2,000 đến 5,000 cử tri, nền kinh tế chính trị của chức danh này hoàn toàn khác với tám chức danh còn lại — không đảng phái chiếm ưu thế, tỷ lệ tái cử trên 80%, khoản trợ cấp hàng tháng 54,000 Đài tệ không được coi là lương, và quan hệ phe phái hay cá nhân quan trọng hơn đảng phái [^11].
+
+Thảo luận chi tiết tại [Chế độ Trưởng thôn/lý](/vi/politics/village-chief-system/).
+
+### Thân phận kép của các khu vực bản địa
+
+Các khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương được cải chế từ các hương miền núi, vừa là một "khu vực" của đô thị trực thuộc trung ương, vừa là một "tổ chức tự trị địa phương" theo Điều 83-2 của 《Luật Hệ thống Địa phương》, có hội đồng đại biểu dân cư và văn phòng khu vực riêng[^9]. Thân phận kép này tạo ra sự giằng co đa chiều về phân bổ nguồn lực, chính sách văn hóa và quản lý đất đai. Trưởng khu vực phải điều phối giữa ba tầng nấc: Chính quyền đô thị trực thuộc trung ương, Hội đồng Ủy viên Bản địa Trung ương (Council of Indigenous Peoples) và Hội đồng bộ lạc, hoàn toàn khác với công việc của một "Trưởng khu vực" thông thường.
+
+Xem chi tiết tại [Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương](/vi/politics/indigenous-district-chief-system/).
+
+---
+
+## Kịch bản cụ thể của một lá phiếu cho chín chức danh
+
+Vào lúc 8 giờ sáng thứ Bảy, ngày 28 tháng 11 năm 2026, các điểm bỏ phiếu tại 22 huyện và thành phố trên toàn Đài Loan sẽ đồng loạt mở cửa [^12]. Một cử tri khi bước vào điểm bỏ phiếu sẽ trải qua quy trình sau:
+
+1. **Trình diện** — Xuất trình chứng minh thư và con dấu. Nhân viên kiểm tra danh sách cử tri.
+2. **Nhận phiếu** — Nhận các lá phiếu tương ứng dựa trên nơi đăng ký hộ khẩu. Cử tri tại đô thị trực thuộc trung ương sẽ nhận được: 3 lá phiếu gồm Thị trưởng đô thị trực thuộc trung ương / Nghị sĩ đô thị trực thuộc trung ương / Trưởng lý. Cử tri tại các khu vực khác sẽ nhận được: 5 lá phiếu gồm Thị trưởng/Huyện trưởng / Nghị sĩ huyện/thành phố / Thị trưởng/Trưởng thị trấn / Đại biểu dân cư thị trấn/thành phố / Trưởng thôn hoặc lý. Theo thống kê của Ủy ban Bầu cử Trung ương, tổng số cử tri bầu Thị trưởng đô thị trực thuộc trung ương và Thị trưởng/Huyện trưởng năm 2026 là 19,576,028 người[^17].
+3. **Vào khu vực đánh dấu phiếu** — Đánh dấu chọn một ứng cử viên trên mỗi lá phiếu. Một ứng cử viên Trưởng thôn/lý có thể có từ 3-10 người, ứng cử viên nghị sĩ có thể có từ 30-50 người (trong khu vực bầu cử đa số), thời gian đọc phiếu trung bình mất 5-15 phút.
+4. **Bỏ phiếu** — Bỏ các lá phiếu vào đúng hòm phiếu tương ứng với chín chức danh.
+
+Trong chín chức danh, mỗi cử tri thực tế sẽ nhận được từ 3 đến 5 lá phiếu (tùy thuộc vào việc hộ khẩu ở đô thị trực thuộc trung ương hay không, có ở khu vực bản địa miền núi hay không, hoặc ở các đảo xa hay không). Cử tri là người bản địa còn nhận thêm các lá phiếu cho Nghị sĩ bản địa / Trưởng khu vực / Đại biểu dân cư khu vực.
+
+Màu sắc phiếu bầu năm 2026: Thị trưởng đô thị trực thuộc trung ương, Thị trưởng/Huyện trưởng (vàng nhạt) / Nghị sĩ khu vực (trắng) / Nghị sĩ bản địa miền núi (xanh lá nhạt) / Nghị sĩ bản địa đồng bằng (xanh dương nhạt) / Thị trưởng/Trưởng thị trấn, Trưởng khu vực bản địa miền núi (vàng kim) / Đại biểu dân cư thị trấn/thành phố khu vực (hồng nhạt) / Đại biểu dân cư thị trấn/thành phố bản địa đồng bằng, Đại biểu dân cư khu vực bản địa miền núi (cam nhạt) / Trưởng lý tại đô thị trực thuộc trung ương và thành phố (hồng) / Trưởng thôn/lý tại huyện (trắng) — việc phân biệt màu sắc giúp tránh bỏ nhầm hòm phiếu [^13].
+
+---
+
+## So sánh quốc tế: "Chín trong Một" có phải là sản phẩm đặc thù của Đài Loan?
+
+Thiết kế "bỏ phiếu cùng ngày" ở các quốc gia dân chủ trên thế giới rất khác nhau. Mô hình "Chín trong Một" của Đài Loan là một thiết kế tương đối phức tạp nhưng không phải là duy nhất:
+
+**Hoa Kỳ**: Các cuộc bầu cử liên bang / tiểu bang / địa phương thường được phân tán vào các năm khác nhau. Tuy nhiên, một số ngày bầu cử (Election Day - thứ Ba tuần đầu tiên của tháng 11) có thể bỏ phiếu cùng lúc cho Tổng thống + Quốc hội + Thống đốc + Trưng cầu dân ý địa phương + Nghị sĩ địa phương + Thị trưởng + Thẩm phán (ở một số bang thẩm phán được dân bầu) — tại Texas, số lượng hạng mục bỏ phiếu trong một ngày có thể lên tới hơn 20 [^14].
+
+**Nhật Bản**: Các cuộc bầu cử thống nhất địa phương diễn ra 4 năm một lần, bỏ phiếu cùng ngày cho Thống đốc / Nghị sĩ hội đồng tỉnh/đô đạo phủ / Thị trưởng/Trưởng thị trấn / Nghị sĩ hội đồng thị trấn/thành phố. Tuy nhiên, các cuộc bầu cử này không có ngày thống nhất trên toàn quốc — mỗi tỉnh/đô đạo phủ có thể chọn ngày bỏ phiếu khác nhau. Mức độ "thống nhất" thấp hơn Đài Loan [^15].
+
+**Hàn Quốc**: "Bầu cử địa phương đồng thời toàn quốc" diễn ra 4 năm một lần, bỏ phiếu cùng ngày cho Thống đốc tỉnh/thành phố / Giám sát viên giáo dục / Nghị sĩ tỉnh/thành phố / Trưởng quận/thị/huyện / Nghị sĩ quận/thị/huyện / Ủy viên giám sát trường học / Nghị sĩ đại diện tỷ lệ / Ủy viên giáo dục và nhiều chức danh khác — logic tương tự như "Chín trong Một" của Đài Loan, nhưng có cuộc bầu cử Giám sát viên giáo dục độc lập (Giám sát viên giáo dục tách biệt với người đứng đầu hành chính) [^16].
+
+**Vương quốc Anh**: Các cuộc bầu cử địa phương bị phân tán, bầu cử hội đồng thành phố / hội đồng quận / ủy viên cảnh sát thường diễn ra vào các ngày khác nhau. Số lượng chức danh bỏ phiếu cùng ngày thường ít hơn 3.
+
+**Đức**: Trong hệ thống liên bang, ngày bầu cử địa phương của mỗi bang do chính bang đó tự quyết định. Số lượng chức danh bỏ phiếu cùng ngày tùy thuộc vào từng bang (thường là 1-3 loại).
+
+Từ góc độ so sánh quốc tế, cấu trúc Chín trong Một của Đài Loan gần giống với mô hình của Hàn Quốc — bỏ phiếu nhiều chức danh nhưng có ngày thống nhất toàn quốc. Điểm khác biệt là Đài Loan có chức danh độc lập "Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương" — đây là phản ứng về mặt chế độ cụ thể của Đài Loan đối với quyền tự trị của người bản địa, điều mà hầu hết các quốc gia khác không có thiết kế tương ứng.
+
+---
+
+## Tại sao cấu trúc này đáng được trân trọng?
+
+Chín trong Một không phải là thiết kế cuối cùng được hoạch định từ khi lập Hiến pháp năm 1947, mà là kết quả của quá trình tích lũy từng bước trong suốt 65 năm từ 1950 đến 2014. Mỗi chức danh đều có câu chuyện lịch sử riêng, mỗi cột mốc chế độ đều tương ứng với một lựa chọn của thời đại.
+
+**Đối với cử tri**, cấu trúc này có nghĩa là đằng sau một lá phiếu là một hệ thống tự trị địa phương hoàn chỉnh — từ Trưởng thôn/lý đến Thị trưởng đô thị trực thuộc trung ương, từ Đại biểu dân cư thị trấn/thành phố đến Nghị sĩ huyện/thành phố, cứ mỗi bốn năm người dân có thể đồng thời tái cấu trúc lại toàn bộ những người đứng đầu và đại diện dân cử địa phương. Điều này là hiếm thấy trên phạm vi thế giới.
+
+**Đối với ứng cử viên**, cấu trúc này có nghĩa là logic tranh cử rất đa dạng — Thị trưởng đô thị trực thuộc trung ương dựa vào tranh luận chính sách, Nghị sĩ dựa vào việc phân bổ phiếu SNTV, Trưởng thôn/lý dựa vào xây dựng quan hệ tại địa phương, và Trưởng khu vực bản địa miền núi dựa vào mạng lưới bộ lạc. Kinh tế chính trị của mỗi chức danh hoàn toàn khác nhau, nhưng việc bỏ phiếu cùng ngày cho phép tất cả các ứng cử viên chia sẻ chung một chu kỳ bầu cử.
+
+**Đối với hạ tầng dân chủ**, cấu trúc này có nghĩa là Ủy ban Bầu cử Trung ương, Ủy ban Bầu cử các huyện/thành phố, Cục Hộ tịch, Sở Cảnh sát, Cục Điều tra, Viện Giám sát, truyền thông, các tổ chức dân sự, các kỹ sư g0v, trung tâm kiểm chứng — cả một hệ thống cơ quan sẽ được kiểm chứng năng lực của mình thông qua bài kiểm tra áp lực diễn ra định kỳ bốn năm một lần.
+
+Cuộc bầu cử ngày 28 tháng 11 năm 2026 là lần thứ sáu Đài Loan tổ chức bỏ phiếu Chín trong Một cùng ngày. Mỗi lần đều là một bài kiểm tra áp lực cho hệ thống hạ tầng này. Xem phân tích chi tiết về bối cảnh và áp lực bên ngoài của cuộc bầu cử năm 2026 tại [Bầu cử Chín trong Một năm 2026](/vi/politics/2026-local-elections-taiwan/).
+
+Các bài viết liên quan ở cấp độ chế độ đầy đủ: [Lịch sử ngưỡng quyền bầu cử](/vi/politics/voting-rights-threshold-history/) · [Tính minh bạch của đóng góp chính trị](/vi/politics/political-donation-transparency/) · [Chế độ Ủy ban Bầu cử Trung ương](/vi/politics/central-election-commission/) · [Chế độ Nghị sĩ](/vi/politics/city-councilor-system-taiwan/) · [Chế độ Trưởng thôn/lý](/vi/politics/village-chief-system/) · [Trưởng khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương](/vi/politics/indigenous-district-chief-system/) · [Cẩm nang bầu cử](/vi/politics/election-bulletin-system/)
+
+Cổng thông tin tổng hợp về hạ tầng dân chủ: [Chính trị Hub](/politics)
 
 🧬
 
@@ -215,38 +215,40 @@ Cửa hàng curation giải pháp của cơ sở hạ tầng dân chủ: [Chính
 
 ## Tài liệu tham khảo
 
+[^1]: [Cuộc bầu cử công chức địa phương khóa 14 Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/2014年中華民國地方公職人員選舉) — Mục bầu cử Chín trong Một năm 2014, lần đầu tiên đầy đủ chín chức danh cùng ngày.
+
+[^2]: [Tổng quan về các cuộc bầu cử công chức địa phương tại Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/中華民國地方公職人員選舉) — Nguồn dữ liệu chính thức về các cuộc bầu cử công chức địa phương tại Trung Hoa Dân Quốc — Wikipedia.
+
+[^3]: [Cuộc bầu cử công chức địa phương tại Trung Hoa Dân Quốc năm 2026 — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Lịch trình bầu cử năm 2026 của Ủy ban Bầu cử Trung ương.
+
+[^4]: [Luật Bầu cử và Bãi miễn Công chức — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Nguồn dữ liệu chính thức về Luật Bầu cử và Bãi miễn Công chức — Cơ sở dữ liệu pháp luật toàn quốc.
+
+[^5]: [Các huyện và thành phố của Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/中華民國縣市) — Nguồn dữ liệu chính thức về các huyện và thành phố của Trung Hoa Dân Quốc — Wikipedia.
+
+[^6]: [Lịch sử hành chính của Đài Bắc — Cục Dân chính Chính quyền Thành phố Đài Bắc](https://ca.gov.taipei/) — Nguồn dữ liệu chính thức về lịch sử hành chính của Đài Bắc — Cục Dân chính Chính quyền Thành phố Đài Bắc.
+
+[^7]: [Cuộc bầu cử Thị trưởng đô thị trực thuộc trung ương tại Trung Hoa Dân Quốc năm 1994 — Wikipedia](https://zh.wikipedia.org/wiki/1994年中華民國直轄市長選舉) — Nguồn dữ liệu chính thức về cuộc bầu cử Thị trưởng đô thị trực thuộc trung ương tại Trung Hoa Dân Quốc năm 1994 — Wikipedia.
+
+[^8]: [Cải chế đô thị trực thuộc trung ương tại Trung Hoa Dân Quốc năm 2010 — Wikipedia](https://zh.wikipedia.org/wiki/2010年中華民國直轄市改制) — Nguồn dữ liệu chính thức về việc cải chế đô thị trực thuộc trung ương tại Trung Hoa Dân Quốc năm 2010 — Wikipedia.
+
+[^9]: [Điều 83-2 Luật Hệ thống Địa phương — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Quy định về khu vực bản địa miền núi thuộc đô thị trực thuộc trung ương nằm từ Điều 83-2 đến 83-8; quá trình cải chế năm hương miền núi năm 2010 và việc thông qua lần ba vào ngày 14 tháng 1 năm 2014, xem [Thông cáo báo chí của Bộ Nội vụ](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585).
+
+[^10]: [The Reporter — Sự mất mát dân cử sau khi nâng cấp](https://www.twreporter.org/) — Phân tích tác dụng phụ của việc nâng cấp (Liên kết báo cáo cụ thể đang được bổ sung).
+
+[^11]: [Điều chỉnh lương cho quân đội, công chức và giáo viên! Bộ Nội vụ tăng trợ cấp cho trợ lý nghị sĩ và Trưởng thôn/lý có hiệu lực từ 1/7, sẽ tăng thêm 4% vào ngày đầu năm tới — Bộ Nội vụ](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Thông cáo báo chí của Cục Dân chính, Bộ Nội vụ ngày 16 tháng 7 năm 2026. Trợ cấp công việc cho Trưởng thôn/lý từ ngày 1 tháng 7 năm 2026 sẽ tăng từ 50,000 Đài tệ lên 54,000 Đài tệ; tại các khu vực bản địa, mức 60,000 Đài tệ sẽ tăng lên 64,800 Đài tệ.
+
+[^12]: [Ủy ban Bầu cử Trung ương — Lịch trình bầu cử năm 2026](https://web.cec.gov.tw/) — Nguồn dữ liệu chính thức về lịch trình bầu cử năm 2026 của Ủy ban Bầu cử Trung ương.
+
+[^13]: [Liberty Times — Phải làm gì nếu bỏ nhầm hòm phiếu trưng cầu dân ý hoặc nghị sĩ?](https://news.ltn.com.tw/news/politics/breakingnews/5656406) — Báo cáo ngày 28 tháng 11 năm 2026, trích dẫn các màu sắc phiếu bầu khác nhau theo thông báo của Ủy ban Bầu cử Trung ương.
+
+[^14]: [Federal Election Commission — Election Day](https://www.fec.gov/) — Nguồn dữ liệu chính thức từ Ủy ban Bầu cử Liên bang Hoa Kỳ về Ngày Bầu cử.
+
+[^15]: [Bầu cử địa phương thống nhất — Wikipedia tiếng Nhật](https://ja.wikipedia.org/wiki/統一地方選挙) — Nguồn dữ liệu chính thức về bầu cử địa phương thống nhất — Wikipedia tiếng Nhật.
+
+[^15]: [전국동시지방선거 (Bầu cử địa phương đồng thời toàn quốc) — Wikipedia tiếng Hàn](https://ko.wikipedia.org/wiki/전국동시지방선거) — Nguồn dữ liệu chính thức về bầu cử địa phương đồng thời toàn quốc — Wikipedia tiếng Hàn.
+
+[^17]: [Bầu cử Chín trong Một năm 2026 sẽ diễn ra vào 28/11! Danh sách ứng cử viên Thị trưởng/Huyện trưởng 22 huyện thành phố, tư cách bỏ phiếu và lịch trình bầu cử xem tại đây](https://www.businessweekly.com.tw/focus/blog/3023436) — Tạp chí Business Weekly trích dẫn thống kê của Ủy ban Bầu cử Trung ương: Tổng số cử tri bầu Thị trưởng đô thị trực thuộc trung ương và Thị trưởng/Huyện trưởng là 19,576,028 người, không liệt kê riêng biệt.
+
 ---
 
-_v1.0 | 27-05-2026 | Bài viết neo (anchor article) Tier 1.1 #1 được hình thành sau khi thực hiện chỉ thị của Triết Vũ 「Hãy đưa tất cả các loại bài viết vào article-inbox từng cái một」 + quyết định cuối cùng từ Option D._
-
-[^1]: [Bầu cử công chức địa phương khóa thứ 14 của Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/2014年中華民國地方公職人員選舉) — Mục bầu cử 'Cửu hợp nhất' năm 2014, lần đầu tiên có đầy đủ chín chức vụ cùng một ngày
-
-[^2]: [Tổng quan về Bầu cử công chức địa phương tại Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/中華民國地方公職人員選舉) — Tổng quan về Bầu cử công chức địa phương tại Trung Hoa Dân Quốc — Wikipedia, nguồn dữ liệu chính thức
-
-[^3]: [Bầu cử công chức địa phương năm 2026 tại Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Lịch trình công tác bầu cử năm 2026 của Ủy ban Bầu cử Trung ương
-
-[^4]: [Luật Bầu cử và Bãi miễn Công chức — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Luật Bầu cử và Bãi miễn Công chức — Cơ sở dữ liệu pháp luật toàn quốc, nguồn dữ liệu chính thức
-
-[^5]: [Các huyện và thành phố của Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/中華民國縣市) — Các huyện và thành phố của Trung Hoa Dân Quốc — Wikipedia, nguồn dữ liệu chính thức
-
-[^6]: [Lịch sử hành chính Thành phố Đài Bắc — Cục Dân chính Chính quyền Thành phố Đài Bắc](https://ca.gov.taipei/) — Lịch sử hành chính Thành phố Đài Bắc — Cục Dân chính Chính quyền Thành phố Đài Bắc, nguồn dữ liệu chính thức
-
-[^7]: [Bầu cử Thị trưởng trực thuộc trung ương năm 1994 tại Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/1994年中華民國直轄市長選舉) — Bầu cử Thị trưởng trực thuộc trung ương năm 1994 tại Trung Hoa Dân Quốc — Wikipedia, nguồn dữ liệu chính thức
-
-[^8]: [Cải cách hệ thống thành phố trực thuộc trung ương năm 2010 tại Trung Hoa Dân Quốc — Wikipedia](https://zh.wikipedia.org/wiki/2010年中華民國直轄市改制) — Cải cách hệ thống thành phố trực thuộc trung ương năm 2010 tại Trung Hoa Dân Quốc — Wikipedia, nguồn dữ liệu chính thức
-
-[^9]: [Luật Chế độ Địa phương — Cơ sở dữ liệu pháp luật toàn quốc](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Điều 83-1 đến 83-12 (Khu vực dân tộc thiểu số miền núi tại các thành phố trực thuộc trung ương)
-
-[^10]: [The Reporter — Sự mất mát của bầu cử dân cử sau khi nâng cấp cấp hành chính](https://www.twreporter.org/) — Phân tích về tác dụng phụ của việc nâng cấp cấp hành chính (liên kết báo cáo cụ thể đang chờ bổ sung)
-
-[^11]: [Điều chỉnh lương theo quân đội, công chức và giáo viên! Bộ Nội vụ tăng trợ cấp cho trợ lý nghị sĩ và trưởng thôn/làng có hiệu lực từ 01/07, tiếp tục tăng thêm 4% vào ngày đầu năm tới — Bộ Nội vụ](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Thông cáo báo chí của Cục Dân chính thuộc Bộ Nội vụ ngày 16 tháng 7 năm 2026. Trợ cấp sự vụ cho trưởng thôn/làng được điều chỉnh từ NT$50,000 mỗi tháng lên NT$54,000 kể từ ngày 1 tháng 7 năm 2026; tại các khu vực dân tộc thiểu số, mức trợ cấp được điều chỉnh từ NT$60,000 lên NT$64,800.
-
-[^12]: [Ủy ban Bầu cử Trung ương — Lịch trình công tác bầu cử năm 2026](https://web.cec.gov.tw/) — Ủy ban Bầu cử Trung ương — Lịch trình công tác bầu cử năm 2026, nguồn dữ liệu chính thức
-
-[^13]: Công báo bầu cử của Ủy ban Bầu cử Trung ương — Thiết kế màu sắc phiếu bầu
-
-[^14]: [Ủy ban Bầu cử Liên bang — Ngày bầu cử](https://www.fec.gov/) — Federal Election Commission — Election Day, nguồn dữ liệu chính thức
-
-[^15]: [Bầu cử địa phương thống nhất — Wikipedia tiếng Nhật](https://ja.wikipedia.org/wiki/統一地方選挙) — Bầu cử địa phương thống nhất — Wikipedia tiếng Nhật, nguồn dữ liệu chính thức
-
-[^16]: [Bầu cử địa phương đồng thời toàn quốc — Wikipedia tiếng Hàn](https://ko.wikipedia.org/wiki/전국동시지방선거) — 전국동시지방선거 — Wikipedia tiếng Hàn, nguồn dữ liệu chính thức
+_v1.0 | 2026-05-27 | Được tạo ra sau chỉ thị của triết học gia Zheyu "hãy đưa tất cả các loại bài viết vào article-inbox từng cái một" + Quyết định Tier 1.1 #1 anchor article._
