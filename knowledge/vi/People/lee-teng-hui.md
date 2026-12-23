@@ -17,26 +17,26 @@ readingTime: 8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fbff'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T19:00:43.298309+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:14:45.774658+00:00'
 ---
 
 > **Tóm tắt 30 giây:** Một tiến sĩ Kinh tế nông nghiệp sinh ra trong thời kỳ Nhật trị, lớn lên nói tiếng Nhật, cuối cùng trở thành lãnh tụ dân chủ đầu tiên của thế giới người Hoa. Người đã dùng 12 năm thời gian để hòa bình chuyển đổi Đài Loan từ chế độ độc tài sang chế độ dân chủ, nhưng cái giá phải trả là gây ra khủng hoảng tên lửa Biển Đài và bị mệnh danh là 「cha đẻ tiền đen」.
 
-## Từ Iwasato Masao đến Lý Đăng Huy
+## Từ Lý Đăng Huy đến Iwasato Masao, rồi trở lại là Lý Đăng Huy
 
-Chiều ngày 9 tháng 6 năm 1995, bài giảng Cáthedra Olin tại Đại học Cornell, Mỹ. Một người đàn ông 72 tuổi phát biểu bằng tiếng Anh với chủ đề 「民之所欲，常在我心」. Khán đài ngồi đầy ắp các chính khách và học giả Mỹ, CNN phát sóng trực tiếp, cả thế giới đều theo dõi.
+Chiều ngày 9 tháng 6 năm 1995, tại buổi diễn thuyết Olin tại Đại học Cornell (Mỹ). Một người đàn ông 72 tuổi đã trình bày bài phát biểu bằng tiếng Anh với chủ đề "Dân chi sở dục, thường tại ngã tâm" (Điều dân muốn luôn ở trong lòng ta). Phía dưới khán đài chật kín các nhân vật chính trị và học thuật Hoa Kỳ, CNN truyền hình trực tiếp, cả thế giới đang dõi theo.
 
-Nhưng ít người biết, ngôn ngữ mẹ đẻ của người đàn ông này thực ra là tiếng Nhật. Tên khai sinh của ông là **Iwasato Masao** (岩里政男), một con trai của gia đình nông dân tại Đài Loan thời kỳ Nhật trị năm 1923. Từ nhỏ đến lớn nói tiếng Nhật, nhận giáo dục Nhật Bản, thậm chí còn nhận được học bổng của Đại học Đế quốc Kyoto — vào những năm tháng đó, điều này gần như không thể đối với người Đài Loan.
+Nhưng ít ai biết rằng, người đàn ông này nói tiếng Nhật và trưởng thành từ nền giáo dục Nhật Bản. Ông sinh năm 1923 tại Tam Chi (Sanzhi), Châu Đài Bắc trong thời kỳ Nhật thuộc, tên là Lý Đăng Huy (Lee Teng-hui), cha làm cảnh sát. Một năm trước khi thi đỗ vào Trường Cao đẳng Cao Đài Bắc (Taihoku Higher School), chính quyền thực dân đẩy mạnh phong trào đổi họ tên, ông đã đổi tên thành **Iwasato Masao** (岩里政男). [^iwasato] Sau đó, ông còn giành được học bổng của Đại học Đế quốc Kyoto — vào thời đại đó, đây gần như là một điều không tưởng đối với một người Đài Loan.
 
-> **💡 Bạn có biết không**
-> Lý Đăng Huy là một trong rất ít học sinh bản tỉnh tại Đài Loan nhận được học bổng của Đại học Đế quốc Nhật Bản. Ông chọn kinh tế nông nghiệp vì thấy sự bất công xã hội nơi lao động của nông dân không tương xứng với thu hoạch.
+> **💡 Bạn có biết**
+> Lý Đăng Huy là một trong số rất ít sinh viên gốc bản địa (người bản tỉnh) tại Đài Loan giành được học bổng của các Đại học Đế quốc Nhật Bản. Ông chọn ngành Kinh tế Nông nghiệp vì nhận thấy sự bất công xã hội khi sức lao động của nông dân không tương xứng với thành quả thu hoạch.
 
-Tuy nhiên chiến tranh thay đổi mọi thứ. Năm 1945 Nhật Bản thất bại, Đài Loan 「quang phục」, Iwasato Masao bị buộc phải rời Đại học Đế quốc Kyoto, trở về một Đài Loan nói tiếng Trung. Từ đó, ông trở thành Lý Đăng Huy.
+Tuy nhiên, chiến tranh đã thay đổi tất cả. Việc học tập tại Đại học Đế quốc Kyoto của ông bị gián đoạn do lệnh trưng binh; ông lần lượt được điều về đơn vị pháo cao xạ tại Cao Hùng, sau đó đến Chiba (Nhật Bản) để huấn luyện sĩ quan dự bị. Năm 1945 Nhật Bản thất bại, năm kế tiếp ông trở về một Đài Loan đã chuyển sang nói tiếng Hoa và nhập học hệ Kinh tế Nông nghiệp tại Đại học Quốc gia Đài Loan. [^iwasato] Ông lại trở thành Lý Đăng Huy.
 
-Cảm giác xé rách về danh tính này sẽ theo ông trọn đời.
+Cảm giác xé lẻ về bản sắc này sẽ theo ông suốt cả cuộc đời.
 
 ## Khát vọng chính trị của một học giả
 
@@ -167,11 +167,13 @@ Có lẽ đó chính là di sản chính trị quan trọng nhất của ông: k
 
 ## Tài liệu tham khảo
 
-- [Lý Đăng Huy từ trần: Người lãnh đạo «Cách mạng bình lặng» là «Ông dân chủ» và phe thân Nhật «mất quyền nhục quốc»](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [Hành trình của Tổng thống Lý Đăng Huy đến Đại học Cornell năm 1995 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Lý Đăng Huy qua đời: "Ngài Dân chủ" dẫn dắt "Cách mạng thầm lặng" và phe thân Nhật "làm mất quyền lực, nhục quốc gia"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Chuyến thăm Đại học Cornell của Tổng thống Lý Đăng Huy năm 1995 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
 - [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
-- [Cách mạng bình lặng - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Chính trị tiền đen Đài Loan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Tuổi thơ tại Nhật Bản và Kinh tế Nông nghiệp - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [Cách mạng thầm lặng - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
+- [Chính trị Hắc kim Đài Loan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
 
-[^term]: [Ủy ban Trung ương Bầu cử - Tóm tắt các cuộc bầu cử Tổng thống và Phó Tổng thống qua các lần](https://web.cec.gov.tw/central/article/19170) — Năm 1997, lần sửa đổi hiến pháp thứ tư đã rút ngắn nhiệm kỳ Tổng thống từ sáu năm xuống bốn năm, áp dụng kể từ Tổng thống nhiệm kỳ thứ chín. Cảm ơn @kidmoon0087 đã chỉ chính (Issue #331).
+[^iwasato]: [Trung ương Xã: Quá trình trưởng thành của Lý Đăng Huy gắn liền với những biến động của thời đại trăm năm](https://www.cna.com.tw/news/aipl/202007300332.aspx) — Nơi sinh và gia đình, việc đổi tên trong phong trào đổi họ sang Ivasato Masao, quá trình nhập ngũ trong thời chiến, và việc quay trở lại Đài Loan để học chuyển tiếp tại Đại học Đài Loan vào năm 1946.
+
+[^term]: [Ủy ban Bầu cử Trung ương - Tóm tắt các kỳ bầu cử Tổng thống và Phó Tổng thống](https://web.cec.gov.tw/central/article/19170) — Cuộc sửa đổi hiến pháp lần thứ tư vào năm 1997 đã rút ngắn nhiệm kỳ Tổng thống từ sáu năm xuống còn bốn năm, áp dụng kể từ đời Tổng thống thứ chín. Xin cảm ơn @kidmoon0087 đã đính chính (Issue #331).
