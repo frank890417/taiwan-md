@@ -230,10 +230,11 @@ function words(s, lang) {
 /**
  * 斷成最少的行數，只斷在詞界；同行數裡挑行寬最平均、斷點在標點後的。
  * width(s) 回傳文字寬度，max 是一行的上限，放不進 limit 行就回 null。
+ * split 可換成別的斷詞法（孢子圖用，見 scripts/tools/lib/card-text.mjs）。
  */
-export function breakLines(s, lang, width, max, limit) {
+export function breakLines(s, lang, width, max, limit, split = words) {
   const t = [];
-  for (const w of words(s, lang)) {
+  for (const w of split(s, lang)) {
     if (t.length && (NO_START.test(w) || NO_END.test(t[t.length - 1])))
       t[t.length - 1] += w;
     else t.push(w);

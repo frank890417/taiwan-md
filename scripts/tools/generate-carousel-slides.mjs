@@ -11,6 +11,10 @@
  * Taiwan.md 主色 #1a3c34 + 單一 accent #00d4aa（識別色）。
  * 不再用分類色當次要 accent — 統一識別色，profile feed 一致度更高。
  *
+ * v0.9（2026-12-23，reports/spore-image-design-2026-12-23.md）：花磚標誌、英文網址、
+ * 標題依寬度撐大、內文依高度撐大（__fit）、換行只在詞界、照片滿版、末頁先講網址再列來源。
+ * 有任何一張溢出畫布就結束碼 1。
+ *
  * Usage:
  *   node scripts/tools/generate-carousel-slides.mjs --script docs/factory/CAROUSEL-BLUEPRINTS/颱風.json
  *   node scripts/tools/generate-carousel-slides.mjs --script <path> --out public/carousel-images
@@ -46,6 +50,9 @@ import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawn } from 'node:child_process';
 import { platform } from 'node:os';
+import sharp from 'sharp';
+import { brandAssets, BRAND_DIR, dataUri } from './lib/card-brand.mjs';
+import { soft } from './lib/card-text.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -72,7 +79,7 @@ const BRAND = {
   accent: '#00d4aa', // 識別 accent
   accentSoft: '#4fd1b0',
   text: '#f4f0ea', // 主文字
-  textDim: 'rgba(244,240,234,0.62)',
+  textDim: 'rgba(244,240,234,0.74)',
 };
 const VIEWPORT = { width: 1080, height: 1350 };
 
@@ -80,22 +87,72 @@ const VIEWPORT = { width: 1080, height: 1350 };
 const script = JSON.parse(readFileSync(resolve(repoRoot, scriptPath), 'utf-8'));
 // v0.4: 拿掉 accent2，全 deck 統一用 BRAND.accent 識別色（哲宇 directive）
 
-function toDataUri(absPath) {
-  const buf = readFileSync(absPath);
-  const ext = absPath.split('.').pop().toLowerCase();
-  const mime =
-    ext === 'png'
-      ? 'image/png'
-      : ext === 'svg'
-        ? 'image/svg+xml'
-        : 'image/jpeg';
-  return `data:${mime};base64,${buf.toString('base64')}`;
+/**
+ * 依版位裁好再內嵌。橫圖交給 attention 找細節最多的地方；直圖多半是人像，
+ * attention 會選到領口，所以固定取偏上的位置。JSON 可以用 focus: "50,30" 指定（百分比）。
+ */
+async function photoUri(path, w, h, focus) {
+  const src = await sharp(resolve(repoRoot, path))
+    .rotate()
+    .flatten({ background: '#ffffff' })
+    .toBuffer({ resolveWithObject: true });
+  const { width: sw, height: sh } = src.info;
+  const spot = focus
+    ? String(focus).split(',').map(Number)
+    : sw < sh
+      ? [50, 14]
+      : null;
+  let img = sharp(src.data);
+  if (spot) {
+    const k = Math.min(sw / w, sh / h);
+    const [cw, ch] = [Math.floor(w * k), Math.floor(h * k)];
+    img = img.extract({
+      left: Math.round(((sw - cw) * spot[0]) / 100),
+      top: Math.round(((sh - ch) * spot[1]) / 100),
+      width: cw,
+      height: ch,
+    });
+  }
+  const buf = await img
+    .resize(w * 2, h * 2, { fit: 'cover', position: 'attention' })
+    .jpeg({ quality: 88 })
+    .toBuffer();
+  return dataUri(buf, 'image/jpeg');
+}
+/** figure 的版位：橫圖滿版；直圖（多半是人像）整張放在左邊、圖說放旁邊，不把臉裁掉。 */
+async function figureBox(path) {
+  const {
+    width,
+    height,
+    orientation = 1,
+  } = await sharp(resolve(repoRoot, path)).metadata();
+  const r = orientation > 4 ? height / width : width / height;
+  if (r < 0.95)
+    return { w: Math.round(620 * Math.max(r, 0.6)), h: 620, side: true };
+  return { w: 1080, h: r >= 1.3 ? 640 : 700, side: false };
 }
 
-const faviconUri = toDataUri(join(repoRoot, 'public', 'favicon.png'));
-const heroUri = script.heroImage
-  ? toDataUri(resolve(repoRoot, script.heroImage))
-  : '';
+/** 印在圖上的網址一律英文：從 config/article-aliases.json 找，JSON 裡寫中文也會換掉。 */
+function shareUrl(url) {
+  if (!url || !/[^\x00-\x7f]/.test(decodeURI(url))) return url || '';
+  const slug = decodeURI(url).replace(/\/$/, '').split('/').pop();
+  const aliases = JSON.parse(
+    readFileSync(join(repoRoot, 'config/article-aliases.json'), 'utf-8'),
+  );
+  const hit = Object.keys(aliases).find(
+    (k) => aliases[k].split('/').pop() === slug,
+  );
+  if (!hit)
+    console.warn(
+      `⚠ 「${slug}」還沒有英文網址，圖上會印中文：先跑 spore-url.py`,
+    );
+  return hit ? `taiwan.md/${hit}` : url;
+}
+
+let heroUri = '';
+let wallUri = '';
+const brand = brandAssets();
+const HERO_H = 1040;
 
 // ── inline HTML template ─────────────────────────────────────────────────────
 function buildTemplateHtml() {
@@ -115,52 +172,51 @@ function buildTemplateHtml() {
   --text:${BRAND.text}; --text-dim:${BRAND.textDim};
 }
 *{margin:0;padding:0;box-sizing:border-box;}
-html,body{width:1080px;height:1350px;overflow:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+html{font-size:16px;}
+html,body{width:1080px;height:1350px;overflow:hidden;word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
 body{
   background:linear-gradient(160deg,var(--ground) 0%,var(--ground-deep) 100%);
   color:var(--text);
   font-family:'Noto Sans TC',system-ui,sans-serif;
 }
-.frame{position:relative;width:1080px;height:1350px;padding:96px 88px 110px;display:flex;flex-direction:column;justify-content:center;}
+.frame{position:relative;width:1080px;height:1350px;}
+/* 內容區固定從同一條線開始：左右滑的時候標題不會上下跳 */
+#content{position:absolute;left:88px;right:88px;top:212px;height:1050px;}
+/* 標題：JSON 裡的每一行各自不換行，字級由 __fit 依寬度撐到上限 */
+.fit{font-family:'Noto Serif TC',serif;font-weight:900;line-height:1.24;color:var(--text);margin-bottom:44px;}
+.fit>span{display:block;white-space:nowrap;}
+.fit>span.long{white-space:normal;text-wrap:balance;}
+.fit em{color:var(--accent);font-style:normal;}
 
 /* top progress bar */
 .progress{position:absolute;top:0;left:0;height:8px;background:var(--accent);}
 
 /* brand row (absolute top — out of content flow so frame justify-content controls content) */
-.brandrow{position:absolute;top:90px;left:88px;right:88px;display:flex;justify-content:space-between;align-items:center;}
-.wordmark{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:2.04rem;letter-spacing:.01em;}
-.wordmark img{width:2.28rem;height:2.28rem;}
-.wordmark .dot{color:var(--accent);}
-.pageno{font-size:1.8rem;color:var(--text-dim);font-variant-numeric:tabular-nums;font-weight:500;}
+.brandrow{position:absolute;z-index:2;top:72px;left:88px;right:88px;display:flex;justify-content:space-between;align-items:center;}
+.wordmark{display:inline-flex;align-items:center;gap:20px;}
+.wordmark .t{width:64px;height:64px;border-radius:4px;}
+.wordmark .w{height:56px;}
+.pageno{font-size:30px;color:var(--text-dim);font-variant-numeric:tabular-nums;font-weight:500;}
 
 /* kicker */
-.kicker{display:inline-block;align-self:flex-start;background:var(--accent);color:#fff;font-weight:700;
-  font-size:1.8rem;padding:.35em 1em;border-radius:999px;margin-bottom:2rem;letter-spacing:.04em;}
+.kicker{display:inline-block;align-self:flex-start;background:var(--accent);color:var(--ground-deep);font-weight:700;
+  font-size:34px;padding:.35em 1em;border-radius:999px;margin-bottom:2rem;letter-spacing:.04em;}
 
-/* big serif title */
-.title{font-family:'Noto Serif TC',serif;font-weight:900;line-height:1.18;letter-spacing:.01em;white-space:pre-line;}
-.subtitle{font-family:'Noto Serif TC',serif;font-weight:400;color:var(--text-dim);margin-top:1.4rem;line-height:1.5;}
-.subtitle em{color:var(--accent);font-style:normal;font-weight:700;}  /* v0.8: 副標 reversal 關鍵詞高亮 */
-
-/* cover hero */
-.frame[data-type="cover"]{justify-content:flex-end;padding-bottom:128px;}
-.frame.hero::before{content:"";position:absolute;inset:0;background-image:var(--hero);background-size:cover;background-position:center;z-index:-2;}
-.frame.hero::after{content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(15,42,36,.45) 0%,rgba(15,42,36,.72) 55%,rgba(8,22,18,.95) 100%);z-index:-1;}
-.frame[data-type="cover"] .title{font-size:6.48rem;text-shadow:0 4px 24px rgba(0,0,0,.55);}
-.frame[data-type="cover"] .subtitle{font-size:2.52rem;text-shadow:0 2px 12px rgba(0,0,0,.5);}
-.frame[data-type="cover"] .wordmark{text-shadow:0 2px 10px rgba(0,0,0,.55);}
-.frame[data-type="cover"] .kicker{box-shadow:0 4px 18px rgba(0,0,0,.4);}
+/* cover：照片佔上面四分之三、往下淡進底色，主體不會被標題蓋住 */
+.frame[data-type="cover"] #content{top:auto;bottom:84px;height:auto;}
+.heroimg{position:absolute;left:0;top:0;width:1080px;height:${HERO_H}px;object-fit:cover;}
+.heroimg.dim{height:1350px;opacity:.1;filter:grayscale(1);}
+.heroshade{position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(15,42,36,.9) 0,rgba(15,42,36,.82) 130px,rgba(15,42,36,0) 330px),
+  linear-gradient(180deg,rgba(15,42,36,0) 30%,rgba(15,42,36,.62) 50%,rgba(15,42,36,.94) 64%,#0f2a24 ${HERO_H}px);}
+.frame[data-type="cover"] .fit{line-height:1.18;margin-bottom:26px;text-shadow:0 2px 20px rgba(8,22,18,.5);}
+.subtitle{font-weight:500;font-size:42px;color:rgba(244,240,234,.9);line-height:1.5;}
+.subtitle em{color:var(--accent);font-style:normal;font-weight:700;}
 .coverdate{font-family:'Noto Sans TC';font-weight:700;font-size:1.92rem;color:var(--accent);letter-spacing:.08em;margin-top:1.4rem;}
 .frame[data-type="cover"] .coverdate{text-shadow:0 2px 10px rgba(0,0,0,.5);}
-.swipe{margin-top:2.2rem;display:inline-flex;align-items:center;gap:.6rem;color:var(--accent);font-weight:700;font-size:2.04rem;}
-.swipe .arrow{font-size:2.4rem;}
+.swipe{margin-top:40px;display:inline-flex;align-items:center;gap:14px;color:var(--accent);font-weight:700;font-size:36px;}
 
 /* section — v0.3: 字級 1.2x、寬度用滿 */
-.frame[data-type="section"]{justify-content:center;}
-.idx{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.12rem;color:var(--accent);opacity:.9;margin-bottom:1rem;letter-spacing:.05em;}
-.kw{font-family:'Noto Serif TC',serif;font-weight:900;font-size:4.56rem;line-height:1.25;color:var(--text);margin-bottom:1.5rem;white-space:pre-line;}
-.kw em{color:var(--accent);font-style:normal;}
 .body{font-size:2.14rem;line-height:1.78;color:rgba(244,240,234,.92);white-space:pre-line;}
 /* code excerpt chip — v0.7: section 可選節錄一小段（系統名 / 指標 / 短輸出），code-block 風 */
 .codeblock{font-family:'SFMono-Regular','Menlo','Consolas',monospace;font-size:1.72rem;line-height:1.7;color:rgba(244,240,234,.8);background:rgba(3,8,10,.5);border-left:5px solid var(--accent);border-radius:8px;padding:1.2rem 1.5rem;margin-top:1.9rem;white-space:pre-wrap;}
@@ -171,19 +227,20 @@ body{
 .codeblock .t-cjk{color:rgba(244,240,234,.82);}  /* CJK 標籤 — base */
 /* section 可選支援圖（截圖 / 紀實照）— v0.7：text 主角、圖輔助，跟 figure（圖主角）區隔 */
 .secimg{width:100%;aspect-ratio:16/9;background-size:cover;background-position:top center;border-radius:10px;box-shadow:0 8px 26px rgba(0,0,0,.42);margin:1.3rem 0 .8rem;}
-.seccap{font-size:1.68rem;line-height:1.5;color:rgba(244,240,234,.7);font-style:italic;margin-bottom:1rem;}
-.frame[data-type="section"].secmedia{justify-content:flex-start;padding-top:158px;}
+.seccap{font-size:1.68rem;line-height:1.5;color:rgba(244,240,234,.7);margin-bottom:1rem;}
 
-/* figure — v0.3: 字級 1.2x */
-.frame[data-type="figure"]{justify-content:flex-start;padding-top:160px;padding-bottom:130px;}
-.figpull{display:inline-block;align-self:flex-start;background:var(--accent);color:#fff;font-weight:700;font-size:1.8rem;padding:.35em 1em;border-radius:999px;margin-bottom:1.2rem;letter-spacing:.04em;}
-.figimg{width:100%;aspect-ratio:5/3;background-size:cover;background-position:center;border-radius:12px;box-shadow:0 12px 36px rgba(0,0,0,.45);margin-bottom:1.2rem;}
-.figcap{font-size:1.8rem;line-height:1.55;color:rgba(244,240,234,.78);font-style:italic;margin-bottom:.7rem;}
-.figbody{font-family:'Noto Serif TC',serif;font-weight:700;font-size:2.14rem;line-height:1.7;color:var(--text);white-space:pre-line;}
+/* figure — v0.9: 照片滿版到左右邊，圖說貼著照片，標題放大、內文跟 section 同一種字 */
+.frame[data-type="figure"] #content{top:176px;height:1096px;}
+.figimg{width:1080px;object-position:50% 20%;margin:0 -88px;object-fit:cover;display:block;}
+.figcap{font-size:28px;line-height:1.5;color:var(--text-dim);margin:16px 0 30px;}
+.figside{display:flex;align-items:flex-end;gap:40px;margin:0 0 34px -88px;}
+.figside .figimg{width:auto;margin:0;flex:none;}
+.figside .figcap{margin:0;font-size:30px;}
+.figside .side{flex:1;}
+.frame[data-type="figure"] .fit{margin-bottom:20px;}
+.frame[data-type="figure"] .body{line-height:1.62;}
 
 /* bullets — v0.3: 字級 1.2x */
-.frame[data-type="bullets"]{justify-content:center;}
-.btitle{font-family:'Noto Serif TC',serif;font-weight:900;font-size:4.2rem;line-height:1.25;color:var(--text);margin-bottom:2.2rem;white-space:pre-line;}
 .blist{list-style:none;display:flex;flex-direction:column;gap:1.2rem;}
 .blist li{font-family:'Noto Serif TC',serif;font-size:2.88rem;line-height:1.5;color:var(--text);display:flex;gap:1rem;align-items:baseline;}
 .blist[data-style="dot"] li::before{content:"●";color:var(--accent);font-size:1.68rem;}
@@ -193,58 +250,46 @@ body{
 .blist[data-style="arrow"] li::before{content:"→";color:var(--accent);font-weight:700;}
 .bcaveat{margin-top:2.2rem;padding-top:1.5rem;border-top:2px solid rgba(0,212,170,.28);font-size:2.04rem;line-height:1.5;color:var(--accent-soft);font-weight:500;}  /* v0.8: caveat 常是 punchline，從 dim italic 升為 accent + 分隔線 */
 
-/* stat — v0.3: 字級 1.2x、寬度用滿 */
-.frame[data-type="stat"]{justify-content:center;}
-.statval{font-family:'Noto Serif TC',serif;font-weight:900;font-size:9.12rem;line-height:1;color:var(--accent);letter-spacing:.01em;}
-.statunit{font-family:'Noto Sans TC';font-weight:700;font-size:2.64rem;color:var(--text);margin-left:.3em;}
-.statlabel{font-size:2.14rem;line-height:1.78;color:rgba(244,240,234,.9);margin-top:2rem;white-space:pre-line;}
+/* stat：數字自己撐滿一行，單位換到下一行 */
+.fit.statval{color:var(--accent);line-height:1.1;margin-bottom:10px;}
+.statunit{font-weight:700;font-size:2.64rem;color:var(--text);margin-bottom:2.2rem;}
+.statpair{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+.statpair>div+div{padding-left:56px;border-left:3px solid rgba(0,212,170,.4);}
+.statlabel{font-size:2.14rem;line-height:1.72;color:rgba(244,240,234,.92);white-space:pre-line;}
 
 /* chart-bars — v0.5: graph.md tw-bars port（水平比例條：排序大→小、長條從0、單一accent、直接標籤＞圖例） */
-.frame[data-type="chart-bars"]{justify-content:center;}
-.cb-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.72rem;line-height:1.3;color:var(--text);margin-bottom:2.8rem;white-space:pre-line;}
-.cb-title em{color:var(--accent);font-style:normal;}
-.cb-row{margin-bottom:2.4rem;}
+.cb-row{margin-bottom:1.7rem;}
 .cb-row:last-of-type{margin-bottom:0;}
-.cb-head{display:flex;justify-content:space-between;align-items:baseline;gap:1.2rem;margin-bottom:.8rem;}
+.cb-head{display:flex;justify-content:space-between;align-items:baseline;gap:1.2rem;margin-bottom:.45rem;}
 .cb-label{font-family:'Noto Sans TC';font-weight:500;font-size:2.04rem;line-height:1.35;color:rgba(244,240,234,.92);}
-.cb-val{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.0rem;color:var(--accent);white-space:nowrap;}
-.cb-track{width:100%;height:2.7rem;background:rgba(244,240,234,.08);border-radius:7px;overflow:hidden;}
+.cb-val{font-family:'Noto Serif TC',serif;font-weight:900;font-size:2.7rem;line-height:1.15;color:var(--accent);white-space:nowrap;}
+.cb-track{width:100%;height:1.9rem;background:rgba(244,240,234,.08);border-radius:7px;overflow:hidden;}
 .cb-fill{height:100%;background:linear-gradient(90deg,var(--accent) 0%,var(--accent-soft) 100%);border-radius:7px;}
-.cb-note{font-size:1.72rem;color:var(--text-dim);font-style:italic;margin-top:.7rem;}
-.cb-source{margin-top:2.6rem;font-size:1.68rem;color:var(--text-dim);}
-/* 6 條時收緊條高與間距（字級不動），否則標題與來源會壓到 brandrow/footer（國安基金 2026-12-23） */
-.cb-dense .cb-title{margin-bottom:2rem;}
-.cb-dense .cb-row{margin-bottom:1.5rem;}
-.cb-dense .cb-head{margin-bottom:.4rem;}
-.cb-dense .cb-track{height:1.7rem;}
-.cb-dense .cb-source{margin-top:1.8rem;}
+.cb-row.off .cb-fill{background:rgba(79,209,176,.42);}
+.cb-row.off .cb-val{color:rgba(244,240,234,.78);}
+.cb-note{font-size:1.72rem;color:var(--text-dim);margin-top:.7rem;}
+.cb-source{margin-top:1.8rem;font-size:1.68rem;color:var(--text-dim);}
 
 /* chart-stat — v0.5: graph.md tw-stat port（2-4 並排關鍵數字 + 標籤 + 註記） */
-.frame[data-type="chart-stat"]{justify-content:center;}
-.cs-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.72rem;line-height:1.3;color:var(--text);margin-bottom:3rem;white-space:pre-line;}
-.cs-grid{display:flex;justify-content:space-between;gap:2.4rem;}
+.cs-grid{display:flex;justify-content:space-between;gap:1.4rem;}
 .cs-item{flex:1;display:flex;flex-direction:column;}
-.cs-item + .cs-item{padding-left:2.4rem;border-left:2px solid rgba(0,212,170,.28);}
-.cs-val{font-family:'Noto Serif TC',serif;font-weight:900;font-size:5.4rem;line-height:1;color:var(--accent);letter-spacing:.01em;}
+.cs-item + .cs-item{padding-left:1.4rem;border-left:2px solid rgba(0,212,170,.28);}
+.cs-val{font-family:'Noto Serif TC',serif;font-weight:900;font-size:4.8rem;line-height:1;white-space:nowrap;color:var(--accent);letter-spacing:.01em;}
 .cs-label{font-family:'Noto Sans TC';font-weight:700;font-size:2.04rem;line-height:1.4;color:var(--text);margin-top:1.3rem;}
 .cs-note{font-size:1.68rem;line-height:1.5;color:var(--text-dim);margin-top:.7rem;}
 .cs-source{margin-top:3rem;font-size:1.68rem;color:var(--text-dim);}
 
 /* versus — v0.6: graph.md tw-versus port（兩制度/兩路線並排對比） */
-.frame[data-type="versus"]{justify-content:center;}
-.vs-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.6rem;line-height:1.3;color:var(--text);margin-bottom:2.4rem;white-space:pre-line;}
 .vs-head{display:flex;gap:0;margin-bottom:1.6rem;}
-.vs-head>div{flex:1;font-family:'Noto Serif TC',serif;font-weight:900;font-size:2.7rem;color:var(--accent);text-align:center;padding-bottom:1rem;border-bottom:3px solid var(--accent);}
+.vs-head>div{flex:1;font-family:'Noto Serif TC',serif;font-weight:900;font-size:2.7rem;color:var(--accent);padding-bottom:1rem;border-bottom:3px solid var(--accent);}
 .vs-head>div:first-child{margin-right:1.6rem;}
 .vs-head>div:last-child{margin-left:1.6rem;}
 .vs-row{display:flex;gap:0;margin-bottom:1.6rem;align-items:stretch;}
 .vs-row>div{flex:1;font-family:'Noto Sans TC';font-size:2.0rem;line-height:1.5;color:rgba(244,240,234,.92);}
-.vs-row>div:first-child{text-align:right;padding-right:1.6rem;border-right:2px solid rgba(0,212,170,.3);}
-.vs-row>div:last-child{text-align:left;padding-left:1.6rem;}
+.vs-row>div:first-child{padding-right:1.6rem;border-right:2px solid rgba(0,212,170,.3);}
+.vs-row>div:last-child{padding-left:1.6rem;}
 
 /* chart-timeline — v0.6: graph.md tw-timeline port（節點時間軸） */
-.frame[data-type="chart-timeline"]{justify-content:center;}
-.tl-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.6rem;line-height:1.3;color:var(--text);margin-bottom:2.6rem;white-space:pre-line;}
 .tl-list{position:relative;padding-left:3.4rem;}
 .tl-list::before{content:"";position:absolute;left:.95rem;top:.7rem;bottom:.7rem;width:3px;background:rgba(0,212,170,.4);}
 .tl-node{position:relative;margin-bottom:2.4rem;}
@@ -255,8 +300,6 @@ body{
 .tl-desc{font-size:1.86rem;line-height:1.5;color:var(--text-dim);}
 
 /* chart-waffle — v0.6: graph.md tw-waffle port（100 格部分對全體；accent 明度階，色盲友善） */
-.frame[data-type="chart-waffle"]{justify-content:center;align-items:center;}
-.wf-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.24rem;line-height:1.3;color:var(--text);margin-bottom:1.8rem;white-space:pre-line;align-self:flex-start;}
 .wf-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;width:560px;margin-bottom:2rem;}
 .wf-cell{aspect-ratio:1;border-radius:5px;background:rgba(244,240,234,.08);}
 .wf-legend{display:flex;flex-direction:column;gap:1rem;align-self:flex-start;width:100%;}
@@ -266,8 +309,6 @@ body{
 .wf-source{margin-top:1.8rem;font-size:1.66rem;color:var(--text-dim);align-self:flex-start;}
 
 /* chart-heatmap — v0.6: graph.md tw-heatmap port（矩陣，每欄各自正規化色深） */
-.frame[data-type="chart-heatmap"]{justify-content:center;}
-.hm-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.24rem;line-height:1.3;color:var(--text);margin-bottom:2rem;white-space:pre-line;}
 .hm-table{width:100%;border-collapse:separate;border-spacing:7px;}
 .hm-table th{font-family:'Noto Sans TC';font-weight:700;font-size:1.92rem;color:var(--text-dim);padding:.5rem;text-align:center;line-height:1.3;}
 .hm-table th.hm-corner{text-align:left;}
@@ -276,52 +317,41 @@ body{
 .hm-source{margin-top:1.8rem;font-size:1.66rem;color:var(--text-dim);}
 
 /* chart-line — v0.6: graph.md tw-line port（趨勢折線，inline SVG + 終點直接標籤） */
-.frame[data-type="chart-line"]{justify-content:center;}
-.ln-title{font-family:'Noto Serif TC',serif;font-weight:900;font-size:3.24rem;line-height:1.3;color:var(--text);margin-bottom:2rem;white-space:pre-line;}
 .ln-svg{width:100%;display:block;}
 .ln-svg text{font-family:'Noto Sans TC';fill:var(--text-dim);}
 .ln-svg .ln-end{font-family:'Noto Sans TC';font-weight:700;}
 .ln-source{margin-top:1.6rem;font-size:1.66rem;color:var(--text-dim);}
 
 /* quote — v0.3: 字級 1.2x */
-.frame[data-type="quote"]{justify-content:center;}
-.qmark{font-family:'Noto Serif TC',serif;font-weight:900;font-size:8.4rem;line-height:.6;color:var(--accent);opacity:.85;margin-bottom:.6rem;}
-.qtext{font-family:'Noto Serif TC',serif;font-weight:700;font-size:4.8rem;line-height:1.5;color:var(--text);white-space:pre-line;}
+.qmark{font-family:'Noto Serif TC',serif;font-weight:900;font-size:8.4rem;line-height:.6;color:var(--accent);opacity:.85;margin:0 0 .6rem -.46em;}
+.frame[data-type="quote"] #content{display:flex;flex-direction:column;justify-content:center;}
 .qby{font-size:2.28rem;color:var(--text-dim);margin-top:2rem;}
 
-/* source — v0.3: 字級 1.2x */
-.frame[data-type="source"]{background:linear-gradient(170deg,var(--dark) 0%,var(--dark-grad) 100%);justify-content:center;}
-.srctitle{font-family:'Noto Sans TC';font-weight:700;font-size:2.04rem;letter-spacing:.18em;color:var(--accent);margin-bottom:1.6rem;}
-.srclist{list-style:none;}
-.srclist li{font-family:'Noto Serif TC',serif;font-size:2.88rem;line-height:1.8;color:var(--text);display:flex;gap:.7rem;align-items:baseline;}
-.srclist li::before{content:"·";color:var(--accent);font-weight:900;}
-.srcurl{margin-top:2.4rem;font-size:2.52rem;color:var(--accent-soft);font-weight:500;word-break:break-all;}
-.cta{margin-top:2rem;font-size:2.4rem;line-height:1.7;color:rgba(244,240,234,.92);font-weight:500;white-space:pre-line;}
-
-/* watermark bottom — v0.3: 字級 1.2x */
-.foot{position:absolute;left:88px;right:88px;bottom:56px;display:flex;justify-content:space-between;align-items:center;}
-.foot .fmark{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.8rem;color:rgba(244,240,234,.85);}
-.foot .fmark img{width:1.92rem;height:1.92rem;}
-.foot .fmark .dot{color:var(--accent);}
-.foot #footurl{font-size:1.68rem!important;}
-.frame[data-type="cover"] .foot,.frame[data-type="source"] .foot{display:none;}
+/* source — v0.9: 花磚牆 → 要讀者做的事 → 網址 → 來源（小字） */
+.frame[data-type="source"]{background:linear-gradient(170deg,var(--dark) 0%,var(--dark-grad) 100%);}
+.srcwall{width:1080px;height:360px;margin:0 -88px 46px;object-fit:cover;display:block;}
+.frame[data-type="source"] #content{top:176px;height:1096px;}
+.cta{font-family:'Noto Serif TC',serif;font-size:46px;line-height:1.52;color:var(--text);font-weight:700;white-space:pre-line;}
+.srcurl{margin-top:30px;font-size:42px;line-height:1.35;color:var(--accent);font-weight:700;overflow-wrap:anywhere;}
+.about{margin-top:16px;font-size:30px;color:var(--text-dim);}
+.srctitle{margin-top:34px;padding-top:26px;border-top:2px solid rgba(244,240,234,.16);font-weight:700;font-size:28px;color:rgba(244,240,234,.8);}
+.srclist{margin-top:10px;font-size:28px;line-height:1.6;color:var(--text-dim);}
+.srclist span{display:inline-block;margin-right:1.5em;}
 </style>
 </head>
 <body>
 <div class="frame" id="frame">
   <div class="progress" id="progress"></div>
+  <div id="bg"></div>
   <div class="brandrow">
-    <span class="wordmark"><img id="wm1" alt="">Taiwan<span class="dot">.md</span></span>
+    <span class="wordmark"><img class="t" src="${brand.tile}" alt=""><img class="w" src="${brand.wordmark}" alt="Taiwan.md"></span>
     <span class="pageno" id="pageno"></span>
   </div>
   <div id="content"></div>
-  <div class="foot"><span class="fmark"><img id="wm2" alt="">Taiwan<span class="dot">.md</span></span><span id="footurl" style="font-size:1.4rem;color:rgba(244,240,234,.6)"></span></div>
 </div>
 <script>
-const FAVICON='${faviconUri}';
 const HERO='${heroUri}';
-document.getElementById('wm1').src=FAVICON;
-document.getElementById('wm2').src=FAVICON;
+const WALL='${wallUri}';
 
 // v0.8: 輕量語法高亮 — identifier / number / operator / CJK 分色（code-block 母片用）
 window.__hl = (code) => {
@@ -339,55 +369,64 @@ window.__renderSlide = (s) => {
   const frame=document.getElementById('frame');
   const content=document.getElementById('content');
   frame.setAttribute('data-type', s.type);
-  frame.classList.toggle('hero', !!(s.type==='cover' && s.hero && HERO));
-  frame.classList.toggle('secmedia', s.type==='section' && !!s.imageUri);
-  if (s.type==='cover' && s.hero && HERO) frame.style.setProperty('--hero','url('+HERO+')');
+  const bg = document.getElementById('bg');
+  bg.innerHTML = !HERO ? ''
+    : s.type==='cover' && s.hero ? '<img class="heroimg" src="'+HERO+'"><div class="heroshade"></div>'
+    : s.type==='quote' ? '<img class="heroimg dim" src="'+HERO+'">' : '';
   // progress bar width
   document.getElementById('progress').style.width = Math.round((s.index/s.total)*100)+'%';
   // page no (hide on cover)
   document.getElementById('pageno').textContent = s.type==='cover' ? '' : (s.index+' / '+s.total);
-  document.getElementById('footurl').textContent = s.url || '';
+  // 標題：Node 端已經拆好行（titleHtml），這裡只給字級上限
+  const T = (cap, cls) => s.titleHtml ? '<div class="fit '+(cls||'')+'" data-cap="'+cap+'">'+s.titleHtml+'</div>' : '';
 
   let html='';
   if (s.type==='cover'){
     html += s.kicker ? '<span class="kicker">'+s.kicker+'</span>' : '';
-    html += '<h1 class="title">'+(s.title||'')+'</h1>';
+    html += T(118);
     html += s.subtitle ? '<p class="subtitle">'+s.subtitle+'</p>' : '';
     html += s.date ? '<div class="coverdate">'+s.date+'</div>' : '';
-    html += '<span class="swipe">滑看完整故事 <span class="arrow">→</span></span>';
+    html += '<span class="swipe">滑看完整故事 →</span>';
   } else if (s.type==='section' || s.type==='point'){
     // 'point' kept as alias for backward-compat; canonical is 'section'
     if (s.type==='point') document.getElementById('frame').setAttribute('data-type','section');
-    html += s.idx ? '<div class="idx">'+s.idx+'</div>' : '';
-    html += '<div class="kw">'+(s.kw||'')+'</div>';
+    html += T(104);
     if (s.imageUri) html += '<div class="secimg" style="background-image:url('+s.imageUri+')"></div>';
     html += s.caption ? '<div class="seccap">'+s.caption+'</div>' : '';
     html += s.body ? '<div class="body">'+s.body+'</div>' : '';
     html += s.code ? '<div class="codeblock">'+window.__hl(s.code)+'</div>' : '';
   } else if (s.type==='figure'){
-    html += s.pull ? '<span class="figpull">'+s.pull+'</span>' : '';
-    if (s.imageUri) html += '<div class="figimg" style="background-image:url('+s.imageUri+')"></div>';
-    html += s.caption ? '<div class="figcap">'+s.caption+'</div>' : '';
-    html += s.body ? '<div class="figbody">'+s.body+'</div>' : '';
+    const pic = s.imageUri ? '<img class="figimg" src="'+s.imageUri+'" style="height:'+s.imageH+'px">' : '';
+    const cap = s.caption ? '<div class="figcap">'+s.caption+'</div>' : '';
+    html += s.imageSide ? '<div class="figside">'+pic+'<div class="side">'+T(80)+cap+'</div></div>' : pic+cap+T(80);
+    html += s.body ? '<div class="body">'+s.body+'</div>' : '';
   } else if (s.type==='bullets'){
-    html += '<div class="btitle">'+(s.title||'')+'</div>';
+    html += T(92);
     const items = s.items||[];
     const style = s.item_style||'dot';
     html += '<ul class="blist" data-style="'+style+'">'+items.map(t=>'<li><span>'+t+'</span></li>').join('')+'</ul>';
     html += s.caveat ? '<div class="bcaveat">'+s.caveat+'</div>' : '';
   } else if (s.type==='stat'){
-    html += '<div><span class="statval">'+(s.value||'')+'</span><span class="statunit">'+(s.unit||'')+'</span></div>';
+    // 「45｜55」配「同意｜反對」：兩邊各自對齊，不用讀者自己配對
+    const bar = /\\s*[｜|]\\s*/;
+    const vs = String(s.value||'').split(bar), us = String(s.unit||'').split(bar);
+    if (vs.length === 2 && us.length === 2)
+      html += '<div class="statpair">'+vs.map((v,i)=>'<div><div class="fit statval" data-cap="250"><span>'+v+'</span></div><div class="statunit">'+us[i]+'</div></div>').join('')+'</div>';
+    else {
+      html += T(250,'statval');
+      html += s.unit ? '<div class="statunit">'+s.unit+'</div>' : '';
+    }
     html += s.label ? '<div class="statlabel">'+s.label+'</div>' : '';
   } else if (s.type==='chart-bars'){
     // graph.md tw-bars: 排序大→小（除非 sort:false 固定類別）/ 長條從 0 / 寬度比例縮放
-    html += s.title ? '<div class="cb-title">'+s.title+'</div>' : '';
+    html += T(84);
     let bars = s.bars || [];
     if (s.sort !== false) bars = bars.slice().sort((a,b)=>(Math.abs(b.value)||0)-(Math.abs(a.value)||0));
     const max = Math.max(1, ...bars.map(b=>Math.abs(b.value)||0));
     html += bars.map(b=>{
       const w = Math.max(2, Math.round((Math.abs(b.value)||0)/max*100));
       const val = b.display != null ? b.display : (b.value != null ? b.value : '');
-      return '<div class="cb-row">'
+      return '<div class="cb-row'+(b.off?' off':'')+'">'
         + '<div class="cb-head"><span class="cb-label">'+(b.label||'')+'</span><span class="cb-val">'+val+'</span></div>'
         + '<div class="cb-track"><div class="cb-fill" style="width:'+w+'%"></div></div>'
         + (b.note ? '<div class="cb-note">'+b.note+'</div>' : '')
@@ -396,7 +435,7 @@ window.__renderSlide = (s) => {
     html += s.source_note ? '<div class="cb-source">'+s.source_note+'</div>' : '';
   } else if (s.type==='chart-stat'){
     // graph.md tw-stat: 2-4 並排數字
-    html += s.title ? '<div class="cs-title">'+s.title+'</div>' : '';
+    html += T(84);
     const items = s.stats || [];
     html += '<div class="cs-grid">'+items.map(it=>
       '<div class="cs-item">'
@@ -407,7 +446,7 @@ window.__renderSlide = (s) => {
     html += s.source_note ? '<div class="cs-source">'+s.source_note+'</div>' : '';
   } else if (s.type==='versus'){
     // graph.md tw-versus: 兩制度逐點對照
-    html += s.title ? '<div class="vs-title">'+s.title+'</div>' : '';
+    html += T(84);
     html += '<div class="vs-head"><div>'+(s.left||'')+'</div><div>'+(s.right||'')+'</div></div>';
     html += (s.rows||[]).map(r=>{
       const l = r.l != null ? r.l : (Array.isArray(r) ? r[0] : '');
@@ -416,7 +455,7 @@ window.__renderSlide = (s) => {
     }).join('');
   } else if (s.type==='chart-timeline'){
     // graph.md tw-timeline: 節點時間軸
-    html += s.title ? '<div class="tl-title">'+s.title+'</div>' : '';
+    html += T(84);
     html += '<div class="tl-list">'+(s.nodes||[]).map(n=>
       '<div class="tl-node">'
       + (n.year ? '<div class="tl-year">'+n.year+'</div>' : '')
@@ -428,7 +467,7 @@ window.__renderSlide = (s) => {
     // v0.8: 三 tint 明度+彩度雙軸分離，且全部明顯亮於主底 #1a3c34（critic：原 dark 類沉進背景數不出來）
     const PAL = ['#5fd9c0','#3f9e8c','#9fc4b9','#7aa99d','#c6d8d1','#8a9aa2'];
     const cells = s.cells||[];
-    html += s.title ? '<div class="wf-title">'+s.title+'</div>' : '';
+    html += T(84);
     const seq=[];
     cells.forEach((c,i)=>{ const cnt=Math.round(Math.abs(c.pct)||0); for(let k=0;k<cnt;k++) seq.push(i); });
     const grid = Array.from({length:100},(_,i)=>{
@@ -444,7 +483,7 @@ window.__renderSlide = (s) => {
     // graph.md tw-heatmap: 矩陣，每欄各自正規化成 accent 不透明度
     const cols = s.cols||[];
     const rows = s.rows||[];
-    html += s.title ? '<div class="hm-title">'+s.title+'</div>' : '';
+    html += T(84);
     const colMax = cols.map((_,ci)=>Math.max(1,...rows.map(r=>Math.abs((r.values||[])[ci])||0)));
     const thead='<tr><th class="hm-corner">'+(s.corner||'')+'</th>'+cols.map(c=>'<th>'+c+'</th>').join('')+'</tr>';
     const tbody=rows.map(r=>'<tr><td class="hm-rowhead">'+(r.label||'')+'</td>'
@@ -458,7 +497,7 @@ window.__renderSlide = (s) => {
     html += s.source_note ? '<div class="hm-source">'+s.source_note+'</div>' : '';
   } else if (s.type==='chart-line'){
     // graph.md tw-line: 趨勢折線，自動 y 範圍 + 終點直接標籤（不用圖例）
-    html += s.title ? '<div class="ln-title">'+s.title+'</div>' : '';
+    html += T(84);
     const xs = s.x||[];
     const series = s.series||[];
     const W=900,H=520,PL=78,PR=210,PT=34,PB=72;
@@ -496,16 +535,56 @@ window.__renderSlide = (s) => {
     html += s.source_note ? '<div class="ln-source">'+s.source_note+'</div>' : '';
   } else if (s.type==='quote'){
     html += '<div class="qmark">“</div>';
-    html += '<div class="qtext">'+(s.text||'')+'</div>';
+    html += T(112);
     html += s.by ? '<div class="qby">'+s.by+'</div>' : '';
   } else if (s.type==='source'){
-    html += '<div class="srctitle">資料來源　SOURCES</div>';
-    html += '<ul class="srclist">'+(s.sources||[]).map(x=>'<li>'+x+'</li>').join('')+'</ul>';
-    html += s.url ? '<div class="srcurl">'+s.url+'</div>' : '';
+    html += '<img class="srcwall" src="'+WALL+'">';
     html += s.cta ? '<div class="cta">'+s.cta+'</div>' : '';
+    html += s.url ? '<div class="srcurl">'+s.url+'</div>' : '';
+    html += s.about ? '<div class="about">'+s.about+'</div>' : '';
+    html += '<div class="srctitle">資料來源</div><div class="srclist">'+(s.sources||[]).map((x)=>'<span>'+x+'</span>').join('')+'</div>';
   }
-  content.classList.toggle('cb-dense', s.type==='chart-bars' && (s.bars||[]).length>=6);
   content.innerHTML = html;
+};
+
+/** 標題依寬度撐到上限；內文（rem）依剩下的高度撐大。回傳還有沒有溢出。 */
+const GROW = { section: 1.6, point: 1.6, cover: 1, source: 1, figure: 1.3, 'chart-waffle': 1.1 };
+window.__fit = async (type) => {
+  const root = document.documentElement;
+  const content = document.getElementById('content');
+  await Promise.all([...document.images].map((i) => i.decode().catch(() => {})));
+  for (const t of content.querySelectorAll('.fit')) {
+    const box = t.parentElement.clientWidth;
+    t.style.fontSize = '100px';
+    const w = Math.max(0, ...[...t.querySelectorAll('span:not(.long)')].map((e) => {
+      const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect().width;
+    }));
+    const long = t.querySelector('.long');
+    t.style.fontSize = Math.floor(Math.min(+t.dataset.cap, long ? 72 : 999, w ? (box / w) * 100 : 999)) + 'px';
+  }
+  const cover = type === 'cover';
+  const over = () => {
+    const last = content.lastElementChild;
+    if (!last) return false;
+    const bottom = last.getBoundingClientRect().bottom - content.getBoundingClientRect().top;
+    const wide = [...content.querySelectorAll('*')].some((e) => !e.matches('.figimg,.srcwall') && e.scrollWidth > e.clientWidth + 2 && e.clientWidth > 0 && getComputedStyle(e).display !== 'inline');
+    return (cover ? bottom > 900 : bottom > content.clientHeight) || wide;
+  };
+  const grow = (min) => {
+    for (let k = GROW[type] ?? 1.45; k >= min; k -= 0.02) {
+      root.style.fontSize = 16 * k + 'px';
+      if (!over()) return { k: +k.toFixed(2), over: false };
+    }
+    return null;
+  };
+  // 字會小到難讀時，先讓照片矮一點
+  const img = content.querySelector('.figimg');
+  for (let h = img ? img.offsetHeight : 0; h > 480; h -= 40) {
+    img.style.height = h + 'px';
+    const fit = grow(1.1);
+    if (fit) return fit;
+  }
+  return grow(0.8) ?? { k: 0.8, over: true };
 };
 
 window.__waitFontReady = async () => {
@@ -524,8 +603,72 @@ window.__doubleRaf = () => new Promise(r=>requestAnimationFrame(()=>requestAnima
 </html>`;
 }
 
+// ── 文字前處理（斷詞在 Node 做，頁面只管排）────────────────────────────────
+const plainLen = (x) => [...x.replace(/<[^>]+>/g, '')].length;
+/** 標題的每一行各自成塊；JSON 沒斷行又太長的，才讓它在詞界自己換行。 */
+const titleHtml = (t) =>
+  String(t || '')
+    .split('\n')
+    .map((l) =>
+      plainLen(l) > 14
+        ? `<span class="long">${soft(l)}</span>`
+        : `<span>${l}</span>`,
+    )
+    .join('');
+
+const SOFT = new Set(
+  'body caption subtitle label note desc caveat cta l r source_note by'.split(
+    ' ',
+  ),
+);
+/** 走訪整張 slide，把內文欄位插上可斷點。 */
+function softenDeep(v, key) {
+  if (Array.isArray(v)) return v.map((x) => softenDeep(x, key));
+  if (v && typeof v === 'object')
+    return Object.fromEntries(
+      Object.entries(v).map(([k, x]) => [k, softenDeep(x, k)]),
+    );
+  return typeof v === 'string' && (SOFT.has(key) || key === 'items')
+    ? soft(v)
+    : v;
+}
+
+function prepare(slide) {
+  const main = {
+    section: 'kw',
+    point: 'kw',
+    figure: 'pull',
+    stat: 'value',
+    quote: 'text',
+  };
+  const title = slide[main[slide.type] || 'title'];
+  const out = { ...softenDeep(slide), titleHtml: titleHtml(title) };
+  // 標題講到其中一條的數字，就只亮那一條，其餘退一階
+  if (slide.type === 'chart-bars') {
+    const t = String(title || '').replace(/<[^>]+>|\s/g, '');
+    const hit = slide.bars.map((b) => {
+      const d = String(b.display ?? b.value ?? '').replace(/\s/g, '');
+      return d.length > 1 && t.includes(d);
+    });
+    if (hit.some(Boolean))
+      out.bars = out.bars.map((b, i) => ({ ...b, off: !hit[i] }));
+  }
+  return out;
+}
+
 // ── main ─────────────────────────────────────────────────────────────────────
 async function main() {
+  heroUri = script.heroImage
+    ? await photoUri(script.heroImage, 1080, HERO_H, script.heroFocus)
+    : '';
+  wallUri = dataUri(
+    // 牆的原圖 4800×1920，一片磚 240 px；取整數片高，不切斷磚
+    await sharp(join(BRAND_DIR, 'tile/render/wall-4800.webp'))
+      .extract({ left: 960, top: 480, width: 1440, height: 480 })
+      .jpeg({ quality: 88 })
+      .toBuffer(),
+    'image/jpeg',
+  );
   const slides = script.slides || [];
   if (!slides.length) {
     console.error('❌ slides 為空');
@@ -554,25 +697,46 @@ async function main() {
 
   const total = slides.length;
   let n = 0;
+  let failed = 0;
   for (const slide of slides) {
     n++;
     // pre-load per-slide image (figure / section with image) as base64 to avoid network in headless
     let imageUri = '';
+    let imageH = 0;
+    let imageSide = false;
     if (slide.image) {
       try {
-        imageUri = toDataUri(resolve(repoRoot, slide.image));
+        const box =
+          slide.type === 'figure'
+            ? await figureBox(slide.image)
+            : { w: 904, h: 509, side: false };
+        imageH = box.h;
+        imageSide = box.side;
+        imageUri = await photoUri(slide.image, box.w, box.h, slide.focus);
       } catch (e) {
         console.warn(`  ⚠ slide ${n} image not found: ${slide.image}`);
+        failed++;
       }
     }
     const payload = {
-      ...slide,
+      ...prepare(slide),
       imageUri,
+      imageH,
+      imageSide,
       index: n,
       total,
-      url: script.url || '',
+      url: shareUrl(slide.url || script.url),
     };
     await page.evaluate((d) => window.__renderSlide(d), payload);
+    const fit = await page.evaluate((t) => window.__fit(t), slide.type);
+    if (fit.over) {
+      failed++;
+      console.error(`  ❌ slide ${n} 字太多，縮到下限還是溢出：砍字或拆頁`);
+    }
+    if (!fit.over && fit.k < 1)
+      console.warn(
+        `  ⚠ slide ${n} 字偏多，內文縮到 ${fit.k} 倍：建議砍字或拆頁`,
+      );
     await page.evaluate(() => window.__doubleRaf());
     const file = join(outDir, `slide-${String(n).padStart(2, '0')}.png`);
     await page.screenshot({
@@ -581,9 +745,10 @@ async function main() {
       animations: 'disabled',
     });
     console.log(
-      `  ✓ ${slide.type.padEnd(7)} → ${file.replace(repoRoot + '/', '')}`,
+      `  ✓ ${slide.type.padEnd(7)} ×${fit.k} → ${file.replace(repoRoot + '/', '')}`,
     );
   }
+  if (failed) process.exitCode = 1;
   await ctx.close();
   await browser.close();
   console.log(`\n✨ ${total} slides → ${outDir.replace(repoRoot + '/', '')}/`);

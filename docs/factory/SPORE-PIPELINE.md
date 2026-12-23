@@ -3,9 +3,9 @@ title: 'SPORE-PIPELINE'
 description: '孢子產線主流程（process layer）— 5 stage PICK/VERIFY/WRITE/SHIP/HARVEST + Step N.M (v3.8)'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v3.14'
-last_updated: 2026-07-14
-last_session: '2026-07-14-193334-manual-finale（production 圖、Chrome ship 與 canonical 回讀閉環）'
+current_version: 'v3.17'
+last_updated: 2026-12-23
+last_session: '2026-12-23 spore-image-design'
 sister_docs:
   - 'SPORE-WRITING.md'
   - 'SPORE-VERIFY.md'
@@ -381,6 +381,30 @@ python3 scripts/tools/spore-url.py 國安基金 --platform x --n 184 --check
 >
 > **字型實載 HARD gate**：若文章標題指定日星鑄字行 `rixingsong-semibold`，不能只以 `getComputedStyle().fontFamily` 含有該名稱判定成功；產圖器必須用 `document.fonts.load()` + `document.fonts.check()` 驗證完整標題字元確實由該 webfont 提供。timeout／缺字／CDN 失敗即拒絕產圖，不得截 fallback 字體。
 
+#### 方圖版面（v3.17，2026-12-23）
+
+方圖由 `generate-spore-image.mjs` 自己排版：開正式站文章頁拿字型，再把標題、說明和主圖放進下面三種版面之一。版面自動選，不用指定。
+
+| 版面     | 什麼時候用                                 | 長相                                     |
+| -------- | ------------------------------------------ | ---------------------------------------- |
+| 照片在上 | 主圖寬 ≥ 1000 且不是直式                   | 照片滿版在上，標題、說明在下面的深綠底上 |
+| 照片在旁 | 直式或小圖（短邊 ≥ 380）                   | 照片在右上，標題在左，說明在下           |
+| 純文字   | 沒有主圖、圖太小，或授權不能改作／沒寫清楚 | 標題放大，整塊往畫面中間放               |
+
+- **標題拆兩層**：冒號前後較長的那半用大字，較短的那半用識別色小字；冒號保留，字一個不少。
+- **換行只在詞界**，優先在逗號、頓號處換行；說明的第一句最亮。
+- **照片授權由工具判斷**：讀 `imageLicense` 與 `imageCredit`，可以改作的才用，作者與授權印在右下角，CC BY 類的會加「經裁切」。合理使用（fair use）的照片不上圖。想讓文章有照片，就去補一張授權清楚的主圖。
+- **裁切位置不對**時加 `--focus 50,30`（左右、上下的百分比）；整張不用照片加 `--no-photo`。
+- **放不下會直接失敗**，不截字；頁面不是 200、線上標題或說明和 `knowledge/` 不同，也會失敗。
+- **本機伺服器產不出方圖**：標題字型只授權給 taiwan.md，本機等不到字型就會明確失敗（新舊版都一樣，2026-12-23 實測）。直接用 `--prod`。
+- `--legacy` 可以產舊版方圖做對照。橫式與直式仍是舊版面。
+
+```bash
+node scripts/tools/generate-spore-image.mjs --prod --size square --path /society/中華台北/ --focus 50,30
+```
+
+設計理由與前後對照：[reports/spore-image-design-2026-12-23.md](../../reports/spore-image-design-2026-12-23.md)。
+
 #### 圖卡缺陷分級（v3.14）
 
 「版面不完美」不等於「內容不忠實」。SHIP 前把圖卡問題分兩級，避免為了視覺潔癖改寫 SSOT，也避免把真正的資訊遺失誤判成小瑕疵：
@@ -436,7 +460,7 @@ ls -lh public/spore-images/{slug}-square.png
 # 2. 用 Read tool / open / preview_eval 視覺看圖
 # 期待：
 #   ✓ title 與 description 逐字等於文章 frontmatter（不能只含關鍵字）
-#   ✓ Hero 圖對應文章主視覺（不是 default placeholder / 404 page）
+#   ✓ 照片主體沒被裁掉（裁掉就加 --focus）；純文字版要確認工具印的理由合理
 #   ✓ 沒 loading skeleton 殘留（Astro lazy load 跑完）
 #   ✓ 字體 render 完整（justfont 已 load）
 #   ✓ 不是「Page not found」/「Site under maintenance」/ blank
@@ -871,3 +895,5 @@ _v3.13 | 2026-07-14 台北吸菸室孢子（哲宇 directive）— production-or
 _v3.14 | 2026-07-14 台北吸菸室 #155/#156 finale — 完整吸收本次 ship friction：(1) 圖卡缺陷分 HARD 資訊受損／SOFT 排版瑕疵，末字孤行可由觀察者明確拍板發布但須留痕；(2) binary clipboard 成為 Chrome 圖片上傳首選；(3) post 成功訊號建立優先序，禁止 profile lag 觸發重發；(4) Threads 以 author-scoped search exact hook 回收 canonical URL，X 由 sent alert 回收 status URL並跟隨實際 t.co 驗 UTM；(5) X rich editor 多 newline 僅於驗證層正規化。實戰結果：Threads `DaxYe4Sk52Q`、X `2076992601543327976`，雙平台 direct post + image + UTM 全通過。_
 
 _v3.16 | 2026-08-18 /budget 總預算十年孢子（哲宇 directive「把這次使用來截圖的儀器留起來納入自己的系統」）— §配圖 新增非文章頁配圖工具 `scripts/tools/page-shots.mjs`（square 孢子圖／sections 驗收圖），spec 範例 `data/budget/spore-shots.json`。觸發：預算頁十張配圖前後寫了三支臨時 .mjs 用完刪；bbox 量測與 fullPage 截圖幾何不一致切掉一行的教訓寫進工具註解。_
+
+_v3.17 | 2026-12-23 孢子圖進化（哲宇 directive「用視覺看過，用設計師的眼光深度優化」）— §配圖 新增「方圖版面」：照片在上／照片在旁／純文字三種自動選，標題拆主題與鉤子兩層，斷詞換行，照片授權由工具判斷，404 與過期頁面由工具擋下。_

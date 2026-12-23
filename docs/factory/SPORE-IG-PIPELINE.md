@@ -3,9 +3,9 @@ title: 'SPORE-IG-PIPELINE'
 description: 'IG 圖文孢子產線 — 4 階段 PICK → CURATE → DRAFT → RENDER→ SHIP（HARVEST 未建）。物種紀律 + 母片系統 + 字數 floor/ceiling + 單一識別色。v0.8：Stage 4 加「人眼層」自檢 gate（機械全綠≠過人眼）+ code 語法高亮 + 圖表 honesty（waffle 三 tint 分離 / line ref 虛線基準 / heatmap 二次對比）+ cover 副標 em。v0.7：cover date + section code/截圖。v0.6：graph.md 7 圖表母片全落地。v0.9：頁數回 10 標準（IG 電腦版擋 >10）。'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v1.0'
+current_version: 'v1.1'
 last_updated: 2026-12-23
-last_session: '2026-12-23-105216-write-nsf'
+last_session: '2026-12-23 spore-image-design'
 sister_docs:
   - 'SPORE-PIPELINE.md'
   - 'SPORE-WRITING.md'
@@ -304,8 +304,9 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
    - [ ] cover hero 圖正確顯示，暗化遮罩到位
    - [ ] 標題 / 副標 / body 沒被裁切、沒撞 brandrow/footer
    - [ ] 每張 keyword / accent 高亮對地方 / page number / progress bar 對齊
-   - [ ] watermark / 來源頁齊全 / 字體渲染完整（Noto Serif TC 900 真載入）
-   - [ ] 換行在語意斷點（無「車，」這種孤字；cover 主標 ≤ 8 CJK/行免 auto-wrap）
+   - [ ] 工具印的倍率（`×1.12`）沒有低於 1：低於 1 代表這頁字太多，砍字或拆頁；結束碼 1 代表有頁面溢出或圖檔找不到，不能發
+   - [ ] 來源頁齊全 / 字體渲染完整（Noto Serif TC 900 真載入）
+   - [ ] 換行在語意斷點（無「車，」這種孤字；cover 主標用 `\n` 自己斷行，每行 ≤ 9 字最大；字級會照最長那行自動撐滿）
    - [ ] 整 deck 視覺一致（主色 / 字體系統）
 
    **B. 🧠 人眼層（v0.8 新增 — 機械層全綠「也要」過這層）**：
@@ -337,7 +338,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 4. `完整故事 👉 ` 加英文網址，用 `python3 scripts/tools/spore-url.py <中文檔名> --check` 產生。IG 圖說的網址不能點，讀者只能複製，所以不放 UTM、一定用英文網址。
 5. 用到 CC 授權照片要列作者、授權和「經裁切」。
 6. 最後放 5–6 個主題標籤。
-7. **末頁圖上印的網址也用英文網址**（JSON 的來源頁欄位）。#185 的末頁還是中文網址，圖說才是英文的。
+7. **末頁圖上印的網址也是英文網址**：生成器會從 `config/article-aliases.json` 自動換（v1.1）。它印出「還沒有英文網址」時，先跑 `spore-url.py` 再重產。
 
 文章型輪播不加共同作者，也不標註個人帳號；品牌公告才加（12/4 識別手冊那則是與哲宇個人帳號共同發佈）。
 
@@ -364,7 +365,9 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 > **核心觀念**：母片不是版型清單，是**內容模具**。每種 type 規定「裝什麼欄位、字數多少、配圖怎麼擺」。寫的時候像填表格，不像自由排版。
 >
-> 共通規範：尺寸 **1080×1350（4:5）** / 主底色 `#1a3c34` 漸層 / **單一 accent `#00d4aa`**（v0.4：拿掉分類色 accent2，所有 kicker/idx/em/qmark/source bullet 都用同一個識別色） / 字體 Noto Serif TC（標題 900）+ Noto Sans TC（內文）/ 每張右下 wordmark + 進度條 + page indicator。
+> 共通規範：尺寸 **1080×1350（4:5）** / 主底色 `#1a3c34` 漸層 / **單一 accent `#00d4aa`**（v0.4：拿掉分類色 accent2，所有 kicker/idx/em/qmark/source bullet 都用同一個識別色） / 字體 Noto Serif TC（標題 900）+ Noto Sans TC（內文）/ 每張左上花磚標誌與標準字一次、右上頁碼、頂端進度條，沒有頁尾（v1.1）。
+>
+> **字級由工具算（v1.1）**：標題照最長那行撐滿寬度（到上限為止），所以**每行越短、字越大**；內文照剩下的高度放大。換行只在詞界，JSON 的 `\n` 一定照做。圖片可加 `focus: "50,30"`（封面用最外層的 `heroFocus`）指定裁切位置。
 
 ### 3.1 cover（封面）
 
@@ -374,10 +377,10 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 | 欄位      | 型                    | 限制                             | 說明                                                                           |
 | --------- | --------------------- | -------------------------------- | ------------------------------------------------------------------------------ |
-| kicker    | string                | ≤ 6 字                           | 分類 tag，用 categoryConfig 分類色實底圓角標籤                                 |
+| kicker    | string                | ≤ 6 字                           | 分類 tag，識別色實底、深綠字的圓角標籤                                         |
 | title     | string (\n 允許)      | 主標 hard ≤ 18 字（允許 1 換行） | 巨大粗體 Noto Serif TC 900；hook 一定要在這                                    |
 | subtitle  | string                | ≤ 22 字                          | 副標 Noto Serif TC 400，dim 色                                                 |
-| hero      | bool + heroImage path | 1 張，建議 ≥ 1600px 寬           | 滿版暗化遮罩（0.45→0.95 漸層）；無 hero → 純主色實底                           |
+| hero      | bool + heroImage path | 1 張，建議 ≥ 1600px 寬           | 照片滿版在上，往下淡進主底色，標題壓在底色上；無 hero → 純主色實底             |
 | date      | string (optional)     | ≤ 24 字                          | 副標下方日期 / 期間錨點（**週報必填**「2026.05.31 – 06.07」）accent 色（v0.7） |
 | swipe_cue | bool                  | default true                     | 右下「滑看完整故事 →」accent 色                                                |
 
@@ -385,7 +388,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 - 用文章 frontmatter `image:`（已 cache）
 - aspect 不限，CSS background-size:cover 處理；但**人臉/主體要在中軸**（aspect 護欄）
-- 暗化遮罩**必須**（純亮圖文字看不清）
+- 照片主體要在上半部：下半會淡進底色，主體在下面就用 `heroFocus` 調
 
 **禁止**：
 
@@ -430,7 +433,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 | label       | string            | hard ≤ 40 字（解釋這個數字代表什麼）                                 |
 | source_note | string (optional) | ≤ 16 字小字角落，引自 footnote                                       |
 
-**配圖規則**：純文字主導；數字本身 = 視覺。極大號（8.5rem+）襯線特粗 + accent 色。
+**配圖規則**：純文字主導；數字本身 = 視覺。自動撐滿一行的襯線特粗 + accent 色，單位在下一行。
 
 **禁止**：
 
@@ -448,7 +451,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 | 欄位    | 型                        | 限制                                                                                             |
 | ------- | ------------------------- | ------------------------------------------------------------------------------------------------ |
-| idx     | string (optional)         | 「01」「02」… 序號 accent 色襯線數字                                                             |
+| idx     | string (optional)         | v1.1 起不印：跟右上頁碼是兩套數字，讀者會混淆                                                    |
 | kw      | string (\n + `<em>` 允許) | hard ≤ 24 字；keyword 高亮用 `<em>` 包，渲染為 accent 色                                         |
 | body    | string                    | floor 80 / ceiling 130 字（見 §五）；連貫 prose（非條列）                                        |
 | caption | string (optional)         | 圖說 ≤ 30 字（如有配圖 / 截圖）                                                                  |
@@ -475,24 +478,23 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 
 **欄位**：
 
-| 欄位        | 型                | 限制                                          |
-| ----------- | ----------------- | --------------------------------------------- |
-| image       | path              | **必填**，圖佔 slide 上 60-65%                |
-| caption     | string            | hard ≤ 50 字，圖說 + 來源                     |
-| pull        | string (optional) | ≤ 20 字小標題，置於圖上方（accent 色 kicker） |
-| body        | string (optional) | ≤ 60 字，圖下方補充                           |
-| source_note | string            | ≤ 16 字（攝影者 / 機構）                      |
+| 欄位        | 型                | 限制                                                   |
+| ----------- | ----------------- | ------------------------------------------------------ |
+| image       | path              | **必填**；橫圖滿版在上，直圖（人像）整張在左、圖說在右 |
+| caption     | string            | hard ≤ 50 字，圖說 + 來源                              |
+| pull        | string (optional) | ≤ 20 字，圖下方的大標題；一行 ≤ 11 字最好              |
+| body        | string (optional) | ≤ 60 字，圖下方補充                                    |
+| source_note | string            | ≤ 16 字（攝影者 / 機構）                               |
 
 **配圖規則**：
 
 - aspect 4:3 / 16:9 / 1:1 都可（CSS object-fit:cover 處理）
-- **暗角或邊框**保證圖跟主底色有清楚邊界
+- 照片滿版到左右邊，不加暗角、邊框（v1.1）
 - caption 必含 attribution（沿用 article-images 已 cache 的圖 + 已有 caption）
 
 **禁止**：
 
 - 圖無 caption（違反 traceability）
-- 圖佔比 < 50%（變成圖塞角落的 section slide）
 - 熱連結外站圖（沿用 SPORE 配圖規則：必 cache 本地）
 
 ---
@@ -533,7 +535,7 @@ slide-NN | <type> | <一句話重點> | <配圖預定> | <字數預算>
 | cta     | string (\n 允許)  | hard ≤ 60 字；推薦三行：收藏 / 分享 / 追蹤                |
 | about   | string (optional) | ≤ 28 字「Taiwan.md 是什麼」一句話（首次接觸讀者用）       |
 
-**配圖規則**：無配圖；**換深色底**（`#03080a`）區隔結尾感。
+**配圖規則**：花磚牆固定在上（v1.1）；**換深色底**（`#03080a`）區隔結尾感。順序是：請讀者做的事 → 網址 → 一句話介紹 → 來源（小字）。
 
 **禁止**：
 
@@ -911,6 +913,7 @@ inline: /article-images/nature/morakot-minxiong-flood-2009.jpg
 | **v0.8**   | 哲宇「code 要 syntax highlight + 每頁深度分析 + 記回 pipeline」+ 2 critic agent 逐張 review | **Stage 4 加「人眼層」自檢 gate**（機械全綠≠過人眼，連 REFLEXES #31；建議 spawn critic agent 外部冷檢查）；code-block 語法高亮（terminal 配色 tokenizer）；圖表 honesty 修：`chart-waffle` 三 tint 明度+彩度雙軸分離且全部亮於主底（critic 抓到 dark 類沉進背景）/ `chart-line` 加 `ref:true` 虛線基準（不畫成實測兩點）/ `chart-heatmap` 二次曲線拉大值差 / `chart-bars` 不混維度（基準移 ref 線）；cover 副標 `<em>` accent 強調 reversal 詞；`bcaveat` punchline 升 accent |
 | **v0.9**   | 哲宇「先限制 10 張為標準，電腦版會擋」                                                      | **頁數政策 10-20 回退 → 10 張標準**（IG 電腦版上傳擋 >10，10 是安全上限；手機 app 雖到 20 但不可靠）。ship-deck 一律 10；要展全母片的 dev showcase（型錄 15 張）當內部基準不上 IG。週報 carousel 從 19 砍回最強 10 張 + 配 ~1000 字 caption（報告精華版）                                                                                                                                                                                                                     |
 | **v1.0**   | 哲宇「ig參考之前的我其他篇的做法發完，然後把經驗跟流程都補齊」                              | §Stage 5 SHIP 落地（圖說寫法、4:5、上傳與驗證步驟）；陷阱表加三條（長條過多爆版、照片不搭、縮短後事實歪掉）；兩條目標準則連到 SPORE-WRITING                                                                                                                                                                                                                                                                                                                                   |
+| **v1.1**   | 哲宇「用視覺看過，用設計師的眼光深度優化」                                                  | 母片重整：花磚標誌、去頁尾、標題依寬度撐滿、內文依高度放大、斷詞換行、figure 照片滿版與直式人像版、引言頁用封面照當淡底、長條圖只亮標題講到的那條、末頁先講行動再列來源、中文網址自動換英文；溢出或缺圖時結束碼 1。報告：reports/spore-image-design-2026-12-23.md                                                                                                                                                                                                             |
 
 ### 已驗證
 

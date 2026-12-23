@@ -2,7 +2,17 @@
 /**
  * generate-spore-image.mjs — 產出社群孢子用附圖
  *
- * 原理：
+ * 方圖（--size square，Threads／X 用的那張，2026-12-23 改版）：
+ *   開正式站的文章頁拿日星宋體與線上文字，疊上 lib/spore-card.mjs 算好的版面再截圖。
+ *   照片在上、故事在下；直式或小圖改放右上角；沒有授權允許的照片就用純文字。
+ *   標題與說明讀 knowledge/ 的 frontmatter，逐字上圖，放不下就報錯，不截字。
+ *   頁面回 404、或線上標題說明跟本機檔案不同，直接失敗。
+ *   設計理由：reports/spore-image-design-2026-12-23.md
+ *   --focus 50,30   照片裁切中心（百分比），自動裁切切到臉時用
+ *   --no-photo      不放照片
+ *   --legacy        用舊版（截文章頁首）產方圖
+ *
+ * 其他尺寸（landscape／vertical）維持截文章頁首：
  *   1. 開文章頁 `?shot=1` 模式（hero only、無 nav/footer/body）
  *   2. 等 justfont SDK 真的把日星宋體 `rixingsong-semibold` 載入
  *      `.hero-title`；只看 computed font-family 不夠，必須再以
@@ -34,9 +44,16 @@
  */
 
 import { chromium } from 'playwright';
+import { globSync, readFileSync } from 'node:fs';
 import { mkdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import matter from 'gray-matter';
+import sharp from 'sharp';
+import { photoAllowed } from '../core/generate-article-og.mjs';
+import { FOLDER_TO_CATEGORY } from '../../src/config/categories.mjs';
+import { brandAssets, dataUri } from './lib/card-brand.mjs';
+import { layoutCard } from './lib/spore-card.mjs';
 
 // ── CLI parsing ──────────────────────────────────────────────────────────────
 const args = process.argv.slice(2);
@@ -57,6 +74,13 @@ const descOverride = getArg('--desc');
 const timeout = parseInt(getArg('--timeout') || '15000', 10);
 const skipFontWait = hasFlag('--no-font-wait');
 let outPath = getArg('--out');
+const card = size === 'square' && !hasFlag('--legacy');
+const focus = getArg('--focus');
+if (focus && !/^\d{1,3},\d{1,3}$/.test(focus)) {
+  console.error('Error: --focus 要寫成 50,30（左右,上下 百分比）');
+  process.exit(2);
+}
+const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 if (!fullUrl && !articlePath) {
   console.error('Error: need --path <articlePath> or --url <fullUrl>');
@@ -126,6 +150,159 @@ if (!outPath) {
   );
 }
 
+// ── 方圖版面 ──────────────────────────────────────────────────────────────────
+
+/** 網址 /category/slug/ → knowledge/ 的檔案。別名與譯文不收，發文圖一律從中文原文出。 */
+function articleSource() {
+  const [cat, slug] = decodeURIComponent(new URL(target).pathname)
+    .split('/')
+    .filter(Boolean);
+  const folder = Object.keys(FOLDER_TO_CATEGORY).find(
+    (f) => FOLDER_TO_CATEGORY[f] === cat,
+  );
+  const file = globSync(`${REPO}/knowledge/${folder}/*.md`).find((f) =>
+    f.normalize('NFC').endsWith(`/${slug?.normalize('NFC')}.md`),
+  );
+  if (!folder || !file)
+    throw new Error(`knowledge/ 找不到 ${cat}/${slug}（要給中文網址路徑）`);
+  return matter(readFileSync(file, 'utf8')).data;
+}
+
+/** 授權欄空著時，看署名欄有沒有寫明（例：「…，荷蘭國家檔案館，CC0」）。 */
+function usablePhoto(d) {
+  if (hasFlag('--no-photo') || !d.image?.startsWith?.('/')) return null;
+  const license = d.imageLicense || d.imageCredit || '';
+  if (!photoAllowed(license)) {
+    console.warn(
+      `[spore-image] ⚠️ 照片授權不允許改作或沒寫清楚（${license || '空白'}），改用純文字版`,
+    );
+    return null;
+  }
+  const free = /CC0|public domain|公有領域|公眾領域/i.test(license);
+  if (!d.imageCredit && !free) {
+    console.warn('[spore-image] ⚠️ 照片要標示作者但署名欄空著，改用純文字版');
+    return null;
+  }
+  return `${REPO}/public${d.image}`;
+}
+const creditLine = (d) => {
+  const c = String(d.imageCredit || '').trim();
+  const l = String(d.imageLicense || '')
+    .replace(/[（(][^）)]*[）)]/g, '')
+    .trim();
+  // CC BY 要求註明有沒有改過；方圖一定會裁
+  return `圖：${c}${l && !c.includes(l) ? `${c ? '，' : ''}${l}` : ''}${/BY/.test(c + l) ? '，經裁切' : ''}`;
+};
+
+async function cropPhoto(src, [w, h]) {
+  const img = sharp(src).rotate().flatten({ background: '#ffffff' });
+  if (!focus)
+    return img
+      .resize(w * 2, h * 2, { fit: 'cover', position: 'attention' })
+      .jpeg({ quality: 90 })
+      .toBuffer();
+  const { info } = await sharp(src)
+    .rotate()
+    .toBuffer({ resolveWithObject: true });
+  const k = Math.max(w / info.width, h / info.height);
+  const cw = Math.min(info.width, Math.round(w / k));
+  const ch = Math.min(info.height, Math.round(h / k));
+  const at = (total, part, pct) =>
+    Math.round(
+      Math.min(total - part, Math.max(0, (total * pct) / 100 - part / 2)),
+    );
+  const [fx, fy] = focus.split(',').map(Number);
+  return img
+    .extract({
+      left: at(info.width, cw, fx),
+      top: at(info.height, ch, fy),
+      width: cw,
+      height: ch,
+    })
+    .resize(w * 2, h * 2)
+    .jpeg({ quality: 90 })
+    .toBuffer();
+}
+
+async function renderCard(page) {
+  const d = articleSource();
+  const title = titleOverride || String(d.title).trim();
+  const desc = descOverride || String(d.description || '').trim();
+  if (!desc) throw new Error('文章沒有 description，方圖需要說明');
+
+  // 發布圖要跟線上那一版同字：線上還是舊文字就代表部署還沒到
+  const live = await page.evaluate(() => ({
+    title: document.querySelector('.hero-title')?.textContent ?? '',
+    desc: document.querySelector('meta[name="description"]')?.content ?? '',
+  }));
+  const flat = (x) => x.replace(/\s+/g, '');
+  if (!titleOverride && flat(live.title) !== flat(title))
+    throw new Error(
+      `線上標題跟 knowledge/ 不同，先等部署：「${live.title.trim()}」`,
+    );
+  if (!descOverride && live.desc && flat(live.desc) !== flat(desc))
+    throw new Error('線上說明跟 knowledge/ 不同，先等部署');
+
+  const em = await page.evaluate(
+    async ([t, s]) => {
+      await document.fonts.load('400 30px "Noto Sans TC"', s);
+      const c = document.createElement('canvas').getContext('2d');
+      const widths = (font, text) => {
+        c.font = font;
+        return Object.fromEntries(
+          [...new Set(text)].map((x) => [x, c.measureText(x).width / 100]),
+        );
+      };
+      return {
+        serif: widths(
+          `600 100px 'rixingsong-semibold','Noto Serif TC',serif`,
+          t,
+        ),
+        sans: widths(`400 100px 'Noto Sans TC',sans-serif`, s),
+      };
+    },
+    [title, desc],
+  );
+  const widthOf = Object.fromEntries(
+    Object.entries(em).map(([k, m]) => [
+      k,
+      (s) => [...s].reduce((n, c) => n + (m[c] ?? 1), 0),
+    ]),
+  );
+
+  const src = usablePhoto(d);
+  let dim = null;
+  if (src) {
+    const { info } = await sharp(src)
+      .rotate()
+      .toBuffer({ resolveWithObject: true });
+    dim = { w: info.width, h: info.height };
+  }
+  const r = layoutCard(
+    {
+      title,
+      desc,
+      widthOf,
+      assets: brandAssets(),
+      credit: src && creditLine(d),
+    },
+    dim,
+  );
+  const img = r.box ? dataUri(await cropPhoto(src, r.box), 'image/jpeg') : '';
+  await page.evaluate(async (html) => {
+    const host = document.createElement('div');
+    host.style.cssText = 'position:fixed;inset:0;z-index:2147483647';
+    document.documentElement.append(host);
+    const root = host.attachShadow({ mode: 'open' });
+    root.innerHTML = html;
+    await Promise.all([...root.querySelectorAll('img')].map((i) => i.decode()));
+    await document.fonts.ready;
+  }, r.html(img));
+  console.log(
+    `[spore-image] 版面 ${r.name}｜標題 ${r.big.size}px ${r.big.lines.join('／')}｜說明 ${r.desc.size}px ${r.desc.lines.length} 行｜照片 ${r.box ? r.box.join('×') : '無'}`,
+  );
+}
+
 // ── Main ─────────────────────────────────────────────────────────────────────
 (async () => {
   await mkdir(dirname(outPath), { recursive: true });
@@ -146,7 +323,13 @@ if (!outPath) {
     console.warn(`[spore-image] pageerror: ${err.message}`),
   );
 
-  await page.goto(target, { waitUntil: 'networkidle', timeout: 30_000 });
+  // 方圖只需要字型與文字，不等整頁的分析與留言腳本安靜下來
+  const res = await page.goto(target, {
+    waitUntil: card ? 'load' : 'networkidle',
+    timeout: 30_000,
+  });
+  // 〈台灣體育發展與奧運〉曾經把 404 頁存成方圖，檔案大小看起來完全正常
+  if (!res?.ok()) throw new Error(`頁面回 ${res?.status()}，不產圖：${target}`);
 
   if (!skipFontWait) {
     // Wait for the branded Rixing typeface and verify that the exact title
@@ -185,7 +368,8 @@ if (!outPath) {
   }
 
   // Extra settle time so font-paint & layout fully stabilise before snap
-  await page.waitForTimeout(500);
+  if (card) await renderCard(page);
+  await page.waitForTimeout(card ? 200 : 500);
 
   await page.screenshot({
     path: outPath,
