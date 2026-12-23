@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T19:22:53.845254+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:06:17.507212+00:00'
 ---
 
 # L'architecture de Taïwan : un poème en volumes au carrefour des civilisations
@@ -125,17 +125,18 @@ Achevé en 2011, le Green Magic School de l'Université nationale Cheng Kung est
 
 L'architecture traditionnelle des peuples autochtones de Taïwan est également redécouverte dans ce contexte. Les maisons en ardoise n'ont jamais été une « vieille façon de vivre peu écologique » — elles constituent un système d'adaptation climatique locale d'une précision extrême. Des chercheurs et des concepteurs ont commencé ces dernières années à recenser systématiquement les savoirs architecturaux des Paiwan, Rukai, Puyuma et autres groupes ethniques, pour tenter de traduire ces intuitions thermiques millénaires en vocabulaire de l'architecture contemporaine. Des architectes tels que Kris Yao et Lin Yu-han explorent chacun à leur façon le point de jonction entre la localité taïwanaise et le vocabulaire global : sans imiter les grands maîtres étrangers, sans décalquer des symboles traditionnels, mais en partant de leur propre terre, de leur propre climat, de leur propre mode de vie, pour trouver un langage architectural qui ne peut naître qu'à Taïwan.
 
-## Une rémanence architecturale d'une île
+## Les résonances architecturales d'une île
 
-Depuis n'importe quel point culminant de Taipei, vous pouvez voir simultanément trois siècles d'histoire architecturale : les bâtiments en briques rouges de l'époque coloniale japonaise, les châteaux d'eau des appartements des années 1970, les tours de bureaux à rideaux de verre des années 90, et au loin la silhouette en bambou de 508 mètres. Cette superposition temporelle existe dans de nombreuses villes du monde, mais la version de Taïwan est particulièrement dense, particulièrement dépourvue d'ordre, particulièrement semblable aux traces laissées par une île qui aurait tout essayé en l'espace de quelques centaines d'années.
+Depuis n'importe quel point culminant de la ville de Taipei, vous pouvez contempler simultanément trois siècles d'histoire architecturale : les bâtiments en briques rouges de l'époque coloniale japonaise, les châteaux d'eau des appartements des années 1970, les immeubles de bureaux aux façades de verre des années 1990, et au loin, la silhouette segmentée de Taipei 101 s'élevant à 508 mètres. Ce chevauchement temporel existe dans de nombreuses villes du monde, mais la version taïwanaise est particulièrement dense, particulièrement désordonnée ; elle ressemble singulièrement aux traces laissées par une île qui, en quelques siècles seulement, aurait tenté de tout essayer.
 
-Moriyama Matsunosuke a laissé la grammaire de l'empire, Wang Da-hong a ramené l'esprit de l'architecture moderne, Ito Toyo a fait émerger le potentiel des artisans taïwanais avec 58 murs courbes, Huang Sheng-yuan dans les rizières de Yilan nous rappelle que l'architecture n'est pas seulement un abri, mais une façon de changer notre regard sur le monde. Et dans les montagnes profondes de Wutai à Pingtung, une vieille _hosa_ inoccupée, les dalles de pierre sont encore là, le foyer est froid, les membres du clan disent que les esprits ancestraux n'ont pas encore quitté les lieux.
+Moriyama Matsunosuke a laissé la grammaire de l'Empire, Wang Da-hong a rapporté l'esprit de l'architecture moderne, Toyo Ito a poussé le potentiel des artisans taïwanais à travers 58 murs incurvés, et Huang Sheng-yuan nous rappelle, au milieu des rizières d'Yilan, que l'architecture n'est pas seulement un abri, mais une manière de changer la façon dont l'homme perçoit le monde. Et dans les montagnes profondes de Wutai à Pingtung, au sein d'une ancienne demeure de thé abandonnée, les dalles de pierre sont toujours là et le foyer est froid, mais les membres de la communauté disent que les esprits des ancêtres ne sont pas encore partis.
 
-L'histoire de l'architecture de Taïwan n'est pas une ligne droite, elle ressemble plutôt à plusieurs fleuves qui convergent sur une même terre, se mêlant parfois, s'affrontant parfois, mais sans qu'aucun ne disparaisse complètement. Chaque époque a apporté un nouveau langage architectural, et chaque langage a laissé dans les joints de briques, les toits, les murs courbes des détails que seul celui qui s'approche peut voir. Face à l'architecture de Taïwan, ce parfum que vous ressentez — ce sont les traces d'une vie véritablement vécue, l'accumulation de plusieurs centaines d'années de vies humaines, et non un paysage construit pour l'exposition.
+L'histoire de l'architecture à Taïwan n'est pas une ligne droite, elle ressemble plutôt à plusieurs rivières convergeant sur une même terre ; parfois elles se mêlent, parfois elles entrent en conflit, mais aucune ne disparaît totalement. Chaque époque a apporté un nouveau langage architectural, et chaque langage laisse des détails que l'on ne peut percevoir qu'en s'approchant, nichés dans les interstices des briques, les toitures ou les murs courbes. Face à l'architecture de Taïwan, ce que vous ressentez est une odeur — celle des traces d'une vie réelle, l'accumulation de vies humaines sur plusieurs siècles, et non un paysage construit pour la simple exhibition.
 
 **Lectures complémentaires** :
 
-- [Sensibilité taïwanaise : faut-il que les Coréens likent d'abord pour que nous osions dire que nos vieilles maisons sont belles ?](/fr/culture/taiwanese-sensibility) — Les grilles en fer, les arcades, le contexte architectural derrière les façades des vieux appartements, les Taïwanais ont eux-mêmes redécouvert ces vieilles maisons, en fait onze ans avant le « 대만감성 » coréen
+- [Sensibilité taïwanaise : devons-nous attendre que les Coréens « likent » avant d'oser dire que nos vieilles maisons sont belles ?](/fr/culture/taiwanese-sensibility) — Le contexte architectural derrière les fleurs de fer (_tiechuanghua_), les arcades (_qilou_) et les façades des vieux immeubles ; le fait que les Taïwanais redécouvrent ces vieilles maisons est en réalité arrivé onze ans avant le concept coréen de « 대만감성 ».
+- [Carreaux de faïence taïwanais](/fr/culture/taiwan-flower-tiles) — Des carreaux que les Japonais utilisaient dans leurs salles de bain, qui ont fini par orner les faîtages, les cadres de portes et les murs extérieurs à Taïwan.
 
 ## Références
 
