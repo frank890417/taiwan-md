@@ -22,10 +22,10 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-05-02T08:50:00+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:04+08:00'
 ---
 
 # Red Candle Games: una historia taiwanesa que ningún talismán pudo frenar
@@ -63,7 +63,7 @@ Un videojuego → una película → una serie. _Detention_ completó la ruta de 
 
 El 19 de febrero de 2019, Red Candle lanzó su segunda obra, _Devotion_ (還願), un juego de terror y puzzles en primera persona ambientado en un piso taiwanés de los años ochenta que cuenta la tragedia de un padre obsesionado con la fe popular.
 
-El primer día, los espectadores simultáneos en Twitch superaron los 100.000. Las ventas rebasaron el millón de copias en pocos días.[^6]
+El primer día, los espectadores simultáneos en Twitch superaron los 100.000.[^twitch-launch] SteamSpy estimó unas ventas superiores al millón de copias, pero el 25 de febrero de 2019 Red Candle Games señaló que la estimación exageraba considerablemente las ventas.[^6]
 
 Entonces alguien encontró un talismán dentro del juego.
 
@@ -100,7 +100,7 @@ Con _Nine Sols_, Red Candle ha hecho una cosa: demostrar que, una vez perdido el
 
 La curva de diez años de Red Candle Games concentra todas las posibilidades y todos los riesgos a los que se enfrenta el videojuego indie taiwanés.
 
-_Detention_ demostró que la historia de Taiwán puede ser materia de un videojuego y que el mundo está dispuesto a comprarlo. _Devotion_ demostró que un único talismán puede hacer desaparecer del planeta un juego con un millón de copias vendidas. _Nine Sols_ demostró que un equipo censurado puede regresar con la siguiente obra.
+_Detention_ demostró que la historia de Taiwán puede ser materia de un videojuego y que el mundo está dispuesto a comprarlo. _Devotion_ fue retirado de Steam tras la polémica por el talismán de papel. _Nine Sols_ demostró que un equipo censurado puede regresar con la siguiente obra.
 
 En 2026 Red Candle sigue siendo un equipo reducido, sin salida a bolsa, sin haber sido adquirido, sin haberse pasado al móvil. Siguen siendo aquel estudio que arrancaron seis personas; lo que ha cambiado es que sus obras han sido reconocidas en los Golden Horse y premiadas por Sony.
 
@@ -128,7 +128,9 @@ _Devotion_ sigue sin estar en Steam. Pero Red Candle sigue ahí.
 
 [^5]: [La Vie: de _Detention_ a _Devotion_, Red Candle cuenta historias con sabor taiwanés](https://www.wowlavie.com/article/ae1702163) — adquirido por la Harvard-Yenching Library.
 
-[^6]: [Cool3c: las ventas de _Devotion_ superan el millón en Steam](https://www.cool3c.com/article/141256) — 100.000 espectadores simultáneos en Twitch, ventas superiores al millón.
+[^6]: [4Gamers: Red Candle Games cuestiona la estimación de ventas de Devotion](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — SteamSpy estimó unas ventas superiores al millón de copias, pero el 25 de febrero de 2019 Red Candle Games señaló que la estimación exageraba considerablemente las ventas.
+
+[^twitch-launch]: [4Gamers: Devotion supera los 100.000 espectadores en Twitch la noche de su lanzamiento](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Recoge el pico de la noche de lanzamiento según Twitch Tracker.
 
 [^7]: [Cool3c: Red Candle retira _Devotion_ de Steam por iniciativa propia, recuento de los hechos](https://www.cool3c.com/article/141357) — contenido del talismán, cronología de la retirada.
 

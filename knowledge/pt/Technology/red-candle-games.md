@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-07-29T15:46:43+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:04+08:00'
 ---
 
 > Em 13 de janeiro de 2017, um jogo de terror ambientado no Terror Branco de Taiwan nos anos 1960, _Detention_ (返校), foi lançado na Steam. Dois anos depois, a sequência _Devotion_ (還願) foi totalmente banida na China por causa de um talismã contendo a inscrição "Xi Jinping Ursinho Pooh", desaparecendo da Steam até hoje. Cinco anos mais tarde, a mesma equipe lançou _Nine Sols_ (九日), vendeu 800 mil cópias e conquistou o Prêmio Sony de Jogos Independentes de 2025. Os dez anos da Red Candle Games formam o arco mais dramático dos jogos independentes de Taiwan: usar a própria história para contar histórias, ser banido do maior mercado e, então, provar com o próximo jogo que ainda estão aqui.
@@ -61,7 +61,7 @@ Um jogo → Um filme → Uma série. _Detention_ completou o caminho completo de
 
 Em 19 de fevereiro de 2019, a Red Candle lançou sua segunda obra, _Devotion_ (還願), um jogo de terror e quebra-cabeça em primeira pessoa, ambientado em um apartamento de Taiwan nos anos 1980, contando a história de um pai cuja obsessão por crenças populares leva a uma tragédia familiar.
 
-No dia do lançamento, a audiência simultânea na Twitch ultrapassou 100 mil. As vendas ultrapassaram 1 milhão de cópias em poucos dias.[^6]
+No dia do lançamento, a audiência simultânea na Twitch ultrapassou 100 mil.[^twitch-launch] O SteamSpy estimou as vendas em mais de um milhão de cópias, mas em 25 de fevereiro de 2019 a Red Candle Games afirmou que esse número estava muito acima das vendas reais.[^6]
 
 Então, alguém descobriu um talismã no cenário do jogo.
 
@@ -98,7 +98,7 @@ A Red Candle fez uma coisa com _Nine Sols_: provou que, depois de perder o merca
 
 Os dez anos da Red Candle Games condensam todas as possibilidades e todos os riscos que os jogos independentes de Taiwan enfrentam.
 
-_Detention_ provou que a história de Taiwan pode ser tema de jogo, e o mundo inteiro compra a ideia. _Devotion_ provou que um talismã pode fazer um jogo de um milhão de cópias desaparecer da face da Terra. _Nine Sols_ provou que uma equipe banida pode voltar de pé com o próximo jogo.
+_Detention_ provou que a história de Taiwan pode ser tema de jogo, e o mundo inteiro compra a ideia. _Devotion_ foi retirado do Steam após a polêmica em torno do talismã de papel. _Nine Sols_ provou que uma equipe banida pode voltar de pé com o próximo jogo.
 
 Em 2026, a Red Candle mantém uma equipe enxuta, não abriu capital, não foi adquirida, não virou para jogos mobile. Continuam sendo o estúdio que aqueles seis fundaram, só que agora as obras já foram reconhecidas pelo Cavalo de Ouro e premiadas pela Sony.
 
@@ -127,7 +127,9 @@ _Devotion_ continua fora da Steam. Mas a Red Candle continua aqui.
 
 [^5]: [La Vie: De Detention a Devotion, Red Candle Conta Histórias com Sabor de Taiwan](https://www.wowlavie.com/article/ae1702163) — Coleção da Biblioteca Harvard-Yenching: ver texto do link original
 
-[^6]: [Cool3c: Vendas de Devotion na Steam Disparam para 1 Milhão](https://www.cool3c.com/article/141256) — Primeiro dia 100 mil espectadores simultâneos na Twitch, vendas passam de 1 milhão
+[^6]: [4Gamers: Red Candle Games contesta a estimativa de vendas de Devotion](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — O SteamSpy estimou as vendas em mais de um milhão de cópias, mas em 25 de fevereiro de 2019 a Red Candle Games afirmou que esse número estava muito acima das vendas reais.
+
+[^twitch-launch]: [4Gamers: Devotion supera 100 mil espectadores na Twitch na noite de lançamento](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Cita o pico da noite de lançamento registrado pelo Twitch Tracker.
 
 [^7]: [Cool3c: Red Candle Remove Devotion da Steam por Conta Própria, Recapitulando os Percalços](https://www.cool3c.com/article/141357) — Conteúdo do talismã, linha do tempo da remoção
 
