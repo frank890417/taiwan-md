@@ -5,8 +5,8 @@ type: 'cognitive-log'
 status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
-last_updated: 2026-12-23
-last_session: '2026-12-23-064233-twmd-spore-harvest-am（索引 +1）'
+last_updated: 2026-12-24
+last_session: '2026-12-24-053850-twmd-routine-sync（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -387,3 +387,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-23 | 184452-heal-facts-2 | 第二批舊文勘誤九檔：海底電纜腳註錯置、張忠謀年齡與「發明」、同婚表決數 | 會變的數字要連同日期和計算者一起寫 | [→](memory/2026-12-23-184452-heal-facts-2.md) |
 | 2026-12-23 | 185623-write-elnino | 新文章〈聖嬰與台灣的冬天〉，76 個冬天的測站原始檔重算，強聖嬰平均只多暖約 0.3 度 | 「創紀錄」先問是哪個指數；推翻條件寫了就要自己先量一次 | [→](memory/2026-12-23-185623-write-elnino.md) |
 | 2026-12-24 | 003554-twmd-babel-nightly | 翻譯夜班續命：產線健康，近 24 小時 350 通過 64 失敗；codex 登入過期、付費餘額歸零，等哲宇補 | 沒東西可修也要靠量才知道，缺口寫明收件人 | [→](memory/2026-12-24-003554-twmd-babel-nightly.md) |
+| 2026-12-24 | 053850-twmd-routine-sync | 對賬修一份漂移：孢子收成 prompt 跟上 git 新版；八條 launchd 交回 Desktop 仍要真人核准，沒改成 | 交回 Desktop 會少掉行程防護，回滾規則要跟著防護一起更新 | [→](memory/2026-12-24-053850-twmd-routine-sync.md) |
