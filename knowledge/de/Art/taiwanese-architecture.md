@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T20:35:08.585947+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:10:28.865763+00:00'
 ---
 
 # Architektur in Taiwan: Die dreidimensionale Poesie des kulturellen Zusammenflusses
@@ -125,17 +125,18 @@ Die Green Magic School der National University of Science and Technology wurde 2
 
 Die traditionelle Architektur der indigenen Völker Taiwans wird in diesem Kontext neu bewertet. Die Schieferhäuser waren nie „veraltete umweltschädliche Wohnformen“, sondern ein extrem präzises lokales Klimaanpassungssystem. In jüngster Zeit haben Forscher und Designer begonnen, das Wissen der Paiwan, Lukai und Bunun-Völker systematisch zu erfassen und versuchen, diese jahrtausendealten thermodynamischen Intuitionen in eine moderne architektonische Sprache zu übersetzen. Architekten wie Yao Renxi und Lin Youhan erkunden in ihrer Praxis die Schnittstelle zwischen lokaler Taiwanesischer Identität und globaler Sprache: Sie ahmen keine ausländischen Meister nach und kopieren keine traditionellen Symbole, sondern entwickeln eine Bauweise, die nur auf der Grundlage ihres eigenen Landes, ihres eigenen Klimas und ihrer eigenen Lebensweise entstehen kann.
 
-## Der architektonische Nachklang einer Insel
+## Architektonischer Nachhall einer Insel
 
-Wenn man von einem Aussichtspunkt in Taipei blickt, sieht man gleichzeitig drei Jahrhunderte Architektur: die roten Ziegelgebäude der japanischen Kolonialzeit, die Wassertürme der 1970er Jahre, die Glasfassadenbauten der 1990er Jahre und die Silhouette des Bambusknotens in 508 Metern Entfernung. Diese Überlagerung von Zeiten existiert in vielen Städten der Welt, aber die taiwanesische Version ist besonders dicht, besonders unstrukturiert und wirkt wie ein Eindruck einer Insel, die in wenigen Jahrhunderten alles ausprobiert hat.
+Von jedem beliebigen Aussichtspunkt in Taipeh aus kann man gleichzeitig drei Jahrhunderte Architekturgeschichte sehen: die roten Backsteinämter der japanischen Kolonialzeit, die Wassertürme der Apartmenthäuser aus den 1970er-Jahren, die Glasfassaden-Bürotürme der 1990er-Jahre und fernab die 508 Meter hohe bambusartige Silhouette. Eine solche Zeitüberlagerung existiert in vielen Städten der Welt, doch Taiwans Version ist besonders dicht, besonders planlos, besonders wie die Spuren, die eine Insel hinterlässt, nachdem sie in wenigen hundert Jahren einfach alles einmal ausprobiert hat.
 
-Moriyama Tsunesuke hinterließ die Sprache des Imperiums, Wang Dahong brachte den Geist der modernen Architektur zurück, Toyo Ito zwang mit seinen 58 gewundenen Wänden das Potenzial der taiwanesischen Handwerker heraus, und Huang Shenyuan erinnert uns in den Reisfeldern von Yilan daran, dass Architektur nicht nur ein Schutz ist, sondern die Art und Weise verändert, wie man die Welt sieht. Und tief im Berggebiet von Wutai gibt es Kucapungane, das niemand mehr bewohnt; der Schiefer steht noch da, der Herd ist kalt, und die Stämme sagen, ihre Ahnengeister seien noch nicht gegangen.
+Moriyama Matsunosuke hinterließ die Grammatik des Kaiserreichs, Wang Da-hong brachte den Geist der modernen Architektur zurück, Toyo Ito entlockte mit 58 gekrümmten Wänden das Potenzial taiwanischer Handwerker, und Huang Sheng-yuan erinnerte uns mitten in den Reisfeldern Yilans daran, dass Architektur nicht nur Schutz bietet, sondern die Art verändert, wie Menschen die Welt sehen. Und tief in den Bergen von Wutai in Pingtung steht ein verlassenes altes Haocha-Haus: die Steinplatten sind noch da, die Feuerstelle ist längst erloschen, doch die Stammesangehörigen sagen, die Ahnengeister seien noch nicht fortgegangen.
 
-Die Baugeschichte Taiwans ist keine gerade Linie, sondern eher wie mehrere Flüsse, die auf demselben Land zusammenfließen – manchmal vermischt, manchmal kollidierend, aber nie vollständig verschwindend. Jede Epoche brachte eine neue architektonische Sprache mit sich; jede Sprache hinterließ Details in den Ziegelfugen, Dächern und gewundenen Wänden, die man nur beim Näherangehen erkennen kann. Was man vor der Architektur Taiwans spürt – ist der Eindruck eines gelebten Lebens, die Akkumulation von Jahrhunderten menschlicher Existenz, nicht eine Landschaft, die zur Schau gestellt wurde.
+Taiwans Architekturgeschichte ist keine Gerade, sondern eher wie mehrere Flüsse, die sich im selben Land vereinen – manchmal verschmelzen sie, manchmal prallen sie aufeinander, doch keine von ihnen verschwindet je ganz. Jede Epoche brachte ihre eigene architektonische Sprache mit, und jede dieser Sprachen hinterließ Details in den Backsteinfugen, auf den Dächern, in den gekrümmten Wänden, die man nur aus der Nähe wahrnimmt. Steht man vor Taiwans Architektur, riecht man jenen Duft – er ist die Spur echten Lebens, die Anhäufung von hunderten Menschenjahren, nicht eine Kulisse, die zur Schau gestellt wurde.
 
-**Weiterführende Lektüre**:
+**Weiterführende Literatur**:
 
-- [Taiwanesische Sensibilität: Müssen wir warten, bis Koreaner „Gefällt mir“ drücken, um unser altes Haus schön zu nennen?](/de/culture/taiwanese-sensibility) — Die architektonischen Hintergründe hinter den Eisengittern, Arkaden und Außenwänden von Altbauten; die Menschen Taiwans haben diese alten Häuser selbst zehn Jahre früher als Korea „대만감성“ neu gesehen.
+- [Taiwan-Ästhetik: Müssen wir erst warten, bis Koreaner „Gefällt mir“ sagen, bevor wir wagen zu sagen, dass unsere alten Häuser schön sind?](/de/culture/taiwanese-sensibility) — Hinter Eisengitterblumen, Arkadengängen und den Fassaden alter Apartmenthäuser verbirgt sich ein architektonischer Zusammenhang, den Taiwaner selbst wiederentdeckt haben – elf Jahre, bevor Korea den Begriff „대만감성“ (Taiwan-Ästhetik) prägte.
+- [Taiwanesische Zementfliesen](/de/culture/taiwan-flower-tiles) — Was in Japan Badezimmerfliesen waren, zierte in Taiwan Dachfirste, Türrahmen und Außenwände.
 
 ## Referenzen
 
