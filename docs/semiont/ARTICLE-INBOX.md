@@ -192,21 +192,16 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **一起補的缺口**：字數 3,366，目標 4,500；缺封面圖與內文圖；英文譯本要重翻
 - **Pre-research**: [reports/research/2026-12/2027立委補選.md](../../reports/research/2026-12/2027立委補選.md)
 
-### 第三波查證連帶發現的他篇疑點 EVOLVE batch — 逐條開原文再改
+### 舊文勘誤第二批留下的兩句 EVOLVE — 找到出處，找不到就刪
 
 - **Type**: `EVOLVE`
-- **Category**: 跨類（事實小修，不重寫）
-- **Priority**: `P1`
+- **Category**: Technology（事實小修，不重寫）
+- **Priority**: `P2`
 - **Status**: `pending`
-- **Requested**: 2026-12-23 by semiont-mainline（第三波寫作 session 回報，都還沒回原文逐條核）
+- **Requested**: 2026-12-23 by semiont-mainline（heal-facts-2 交件列為沒驗到）
 - **Notes**:
-  - 〈跨黨派的好政策〉L231：圖說把 66 比 27 寫成同婚專法三讀票數，那是第四條「結婚登記」的表決。佐證見 reports/research/2026-12/台灣同婚與性別平權.md
-  - 〈LGBTQ+〉L53：繼親收養列為尚待解決，2019 年專法第 20 條已准許；同段跨國登記要補 2023-01 放寬與 2024-09 兩岸伴侶
-  - 〈海底電纜〉：說 14 條國際海纜全在四個登陸站，名單卻含在大武登陸的 TPU，前後矛盾；其餘腳註沒有逐條查
-  - 〈台灣企業：台積電〉：張忠謀的年齡（54 歲離開德儀、56 歲創立、78 歲回任）與「發明」專業代工
-  - 〈新竹市〉：張忠謀「應孫運璿之邀回台」；孫運璿 1982 年前後邀過，他沒答應
-  - \_Technology Hub、\_People Hub、〈台灣人工智慧發展與未來策略〉：「發明」純代工，或把孫運璿寫成 1985 年的行政院長
-  - 張忠謀相關三項的佐證在 reports/research/2026-12/張忠謀.md；〈半導體產業〉的台積電成立日 1987-02-21 只有維基有，一起查
+  - 〈半導體產業〉：李國鼎開門見山那句引語，原腳註的天下 5095492 回 403，商周自傳書摘沒有對應
+  - 〈海底電纜〉：「選 OneWeb 不選 Starlink 是政治選擇」連同後面馬斯克與烏克蘭那句都沒有腳註
 
 ### 當兵 EVOLVE — 全篇重寫，教召一節已在 12-23 補好
 
@@ -407,22 +402,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **事實線索（搜尋摘要，未逐篇開原文）**：12/16 台北舉行；上海副市長盧山率團，預計簽時尚產業與交通兩份備忘錄；陸委會 12/8 聯審後約 100 人獲准、上海市台辦主任金梅與副主任李驍東被禁止來台，報導稱是首例，理由是中方發布「懲獨 22 條」
   - **必驗事實**：論壇創辦年份與歷屆舉辦地回雙方市府公開紀錄；「首例」回陸委會新聞稿；懲獨 22 條的發布單位與日期回原文；12/16 實際簽署內容當天之後才寫
 - **Reference**: [reports/probe/2026-12-13.md §T1-C](../../reports/probe/2026-12-13.md) / [Focus Taiwan 約 100 名上海代表獲准](https://focustaiwan.tw/politics/202612100019) / [公視 聯審會審上海團名單](https://news.pts.org.tw/article/839190)
-
-### 聖嬰與台灣的冬天 NEW — 12 月的台北 32 度
-
-- **Type**: `NEW`
-- **Category**: Nature
-- **Priority**: `P1`
-- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
-- **Requested**: 2026-12-06 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: 2027-02-28（這個冬季結束；之後開場換成歷次強聖嬰年，改常青）
-- **Notes**:
-  - **缺口確認**：`聖嬰` 檔名 0、內文 1 檔；`暖冬` 檔名 0、內文 1 檔；INBOX 0 條、DONE-LOG 0 筆
-  - **這題裡的人在哪**：氣象署長期預報員；等寒流的烏魚與虱目魚漁民、果農；12 月穿短袖的台北人；研究聖嬰與颱風路徑的學者
-  - **建議切角**：從 12 月台北的溫度紀錄寫起，往回講太平洋那頭的變化怎麼傳到台灣，再講歷次強聖嬰年的冬天與隔年的雨
-  - **必驗事實**：12 月最高溫舊紀錄與新值回氣象署測站資料（實測後再寫）；「聖嬰強度創紀錄」回氣象署或 NOAA 指數原文；歷次強聖嬰年份與影響回氣象署報告
-  - **敏感度**：低
-- **Reference**: [reports/probe/2026-12-06.md §T1-B](../../reports/probe/2026-12-06.md) / [公視 氣象署估聖嬰影響今年暖冬](https://news.pts.org.tw/article/837463) / [Focus Taiwan 台北 12 月高溫](https://focustaiwan.tw/society/202612050015)
 
 ### 副署與覆議 NEW — 行政院第 11 度不副署（需哲宇裁定）
 
@@ -1559,22 +1538,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **Dev log 2026-12-02**：~~Computex~~ ✅ 完成（session computex-rewrite 因查證觸發整篇重寫時一併做）：tw-timeline 四個轉折、tw-bars 歷年參展廠商數、tw-stat 2026 規模、tw-note 買主口徑說明，共 4 模組。剩 6 篇：台灣醫療與全民健保、公視、台灣氣候危機與淨零轉型、營養午餐、颱風、台灣鐵道史
   - 判準提醒：數值矩陣／趨勢／現況-目標才轉模組；質性對照表留表格（graph.md §九）
 - **Reference**: reports/viz-module-evolution-2026-07-16.md §3.3（8 篇逐段標記）＋ §3.2（Politics 12 篇零模組，選舉內容進場時一併吃）
-
-### 金城武 EVOLVE — SC 位置 1.33 卻只有 96 行薄殼（evolve 三源訊號）
-
-- **Type**: `EVOLVE`
-- **Category**: People
-- **Path**: knowledge/People/金城武.md
-- **Priority**: `P0`（2026-09-18 news-radar 升級：SC 7d 6,570 imp pos 11.3 CTR 1.0%，仍是全站第一大流量洩漏點，entry 已閒置兩個月）
-- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
-- **Requested**: 2026-07-16 by twmd-evolve (session recall-workflow)
-- **Notes**:
-  - **為什麼這篇 vs 其他**：SC 7d「金城武」1,904 曝光、排名 1.33、CTR 僅 2.84%——排名已是第一，每一分品質增益直接兌換成點擊與停留；現況 96 行 thin 對位置一的落地是聲譽風險。對照組：無名小站 2,025 曝光 CTR 0.74% 但文章 262 行尚可，病灶在 title/description（5 分鐘 SEO 快修，見下）；張懸與安溥 611 行已深，只需 freshness 重驗（lastVerified 2026-04-13）
-  - 雙源 pointer：SC 7d topQueries（dashboard-analytics.json 2026-07-16T17:22）＋ 品質缺陷（96 行、lastVerified 2026-06-19）
-  - 必驗事實：廣告代言時間線（長榮航空 I SEE YOU 2013）、《重慶森林》《墮落天使》年份、日台混血家世敘述口徑
-  - 潛在陷阱：私生活低調是人設一部分，不八卦化；日籍身分議題不炒作
-- **Reference**: public/api/dashboard-analytics.json §searchConsole7d
-- **附帶快修（同訊號批）**：無名小站 title/description SEO 優化（2,025 imp / 0.74% CTR / pos 8.37，2026-07-18 複查仍在 1,974 imp / 0.71% CTR / pos 8.33，訊號穩定未修，非一次性波動）＋ 2026-07-18 `article-health.py --profile=rewrite-stage-4` 新揭露 3 處 viz-health HARD gate（L75 `tw-stat`／L116 `tw-versus`／L127 `tw-timeline` 皆缺來源標註，各補一行「來源：機構，年份」即可，來源應已在 `reports/research/2026-06/無名小站.md` 內，非新研究）。張懸與安溥已於 2026-07-30 以新鮮 GA + SC + health 三源證據升格為獨立 P1，本條不再重複掛載。
 
 <!-- ═══ 2026-06-19 inbox distill（哲宇 directive：深度研究 + 查看現況 + 整理）═══ -->
 <!-- 移除 16 幽靈/重複條目（詳見 session memory 2026-06-19-123909-inbox-distill）；NML batch 14 條全降 P3（哲宇 nod）-->

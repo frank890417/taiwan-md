@@ -59,6 +59,34 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 2026-12-23 聖嬰與台灣的冬天 NEW — write-elnino 完成（魚怕那四天冷，荔枝等那一週冷）
+
+- **Article**: [knowledge/Nature/聖嬰與台灣的冬天.md](../../knowledge/Nature/聖嬰與台灣的冬天.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式（`5cf796e071`）
+- **核心矛盾**：九個強聖嬰冬天扣掉長期暖化，平均只暖約 0.3 度，六個偏暖、三個偏冷；漁民怕的是突然冷的幾天，果農等的是連續冷的一週，光看聖嬰多強都答不出來
+- **品質**：約 4,570 字、28 個腳註、4 張圖、2 張資料圖；article-health stage-4 hard=0 warn=1（沒有影片）、stage-3-5 hard=0 warn=0；投影與正文各審一輪，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/聖嬰與台灣的冬天.md](../../reports/research/2026-12/聖嬰與台灣的冬天.md)
+- **後續更新觸發點**：2026-12-28 後補 12 月 25 日起冷空氣的測站實測與農漁損失；2027 年 3 月 ONI 冬季值與全季均溫出來；2027 年 2 到 4 月南部雨量；荔枝花期（2027 年 3 月）
+- **Cross-link 待補**：〈氣候〉〈梅雨〉〈烏魚子〉〈台灣水果王國〉〈台灣氣候危機與淨零轉型〉的延伸閱讀加本文
+
+### 2026-12-23 舊文勘誤第二批 EVOLVE — heal-facts-2 完成（九檔事實小修）
+
+- **Article**: 海底電纜、跨黨派的好政策、LGBTQ+、台灣企業：台積電、新竹市、台灣人工智慧發展與未來策略、半導體產業、\_Technology Hub、\_People Hub
+- **Pipeline**: 事實小修，不重寫（`ad004df091`、`d37ecb07e6`）
+- **主要更正**：海纜條數改照數位發展部清單 16 條，船長姓名改為王玉亮，錯置腳註換掉；張忠謀離開德儀、創立台積電、回任改為 52、55、77 歲；66 比 27 改寫成第四條的表決
+- **沒驗到**：兩句留在 ARTICLE-INBOX「舊文勘誤第二批留下的兩句」
+- **後續**：譯本待重翻，〈海底電纜〉優先（ja、ko 船長姓名仍是舊的）
+
+### 2026-12-23 金城武 EVOLVE — write-kaneshiro 完成（只留他公開說過的話與查得到的工作）
+
+- **Article**: [knowledge/People/金城武.md](../../knowledge/People/金城武.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 模式（`ff1a44279f`、`527bea14b3`）
+- **核心矛盾**：「金城武」是大家做出來的形象；在角色裡他有機會改寫別人的期待，名字到了金馬獎和池上，就有了制度與地方各自的用途
+- **品質**：約 4,560 字、47 個腳註、5 張自由授權圖、3 支影片；article-health stage-3-5 與 stage-4 hard=0、warn=0；外審三輪都給 revise，意見已改完，改完後沒有再送審，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/金城武.md](../../reports/research/2026-12/金城武.md)，勘誤 [金城武-errata.md](../../reports/research/2026-12/金城武-errata.md)
+- **後續更新觸發點**：新片或新代言；《風林火山》日本上映後的反應；池上的樹再受災或再改名；找到 2008 年金馬執委會原始聲明；找到〈路口〉的唱片署名
+- **Cross-link 待補**：〈陳昇〉〈幾米〉〈金馬獎〉〈台灣電影〉〈台東縣〉的延伸閱讀加本文
+
 ### 2026-12-23 張忠謀 EVOLVE — write-morris 完成（把編出來的早年因果拿掉）
 
 - **Article**: [knowledge/People/張忠謀.md](../../knowledge/People/張忠謀.md)
