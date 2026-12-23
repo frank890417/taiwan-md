@@ -88,14 +88,14 @@
     "city": "台北"
   },
   {
-    "title": "台灣建築",
+    "title": "台灣建築：長官改屋頂，師傅錯開面磚，住戶再加一層",
     "lat": 25.033005,
     "lng": 121.568308,
     "category": "art",
     "region": "north",
     "link": "/art/%E5%8F%B0%E7%81%A3%E5%BB%BA%E7%AF%89",
     "lang": "zh-TW",
-    "desc": "排灣與魯凱族的乾砌石板屋能隨地震搖擺而不崩塌，荷蘭人用稜堡制重建紅毛城，森山松之助留下二十多棟紅磚廳舍，王大閎以哈佛訓練為現代建築奠基，台北101用六百六十噸阻尼球站穩地震帶，黃聲遠則在宜蘭稻田間蓋起沒有圍牆的公共建築。四百年來原住民、荷蘭人、日本人與漢人的營造智慧在這座島上碰撞，威尼斯建築雙年展曾以「在全球化中堅持地方性」形容這種混血特質。",
+    "desc": "五位老人花五天，把舊好茶的石板屋修回來。平地上的房子，做決定的人就多了。總督府的塔從六層加到十一層，國父紀念館照指示修改，陳其寬回憶路思義教堂的面磚有色差就錯開貼，公寓頂樓長出鐵皮屋。樂生的院民等到一座用不了的天橋，宜蘭光大巷的居民則在動工前先談積水。",
     "city": "台北"
   },
   {
@@ -1767,7 +1767,7 @@
     "region": "north",
     "link": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB",
     "lang": "zh-TW",
-    "desc": "54 歲離開德州儀器、56 歲創立台積電的張忠謀，前十八年逃過三次難、住過六個城市。三十八年後 2025 年 3 月 3 日，美國總統川普在白宮指著張忠謀的接班人魏哲家說：「他是這個房間裡最重要的男人。」2026 年第一季台積電單季營收 359 億美元。一座颱風頻繁、缺水缺電的島，蓋出全人類數位文明的心臟——但這顆心臟越大，這座島能否承擔它的代價，反而越說不清楚。",
+    "desc": "52 歲離開德州儀器、55 歲創立台積電的張忠謀，前十八年逃過三次難、住過六個城市。三十八年後 2025 年 3 月 3 日，美國總統川普在白宮指著張忠謀的接班人魏哲家說：「他是這個房間裡最重要的男人。」2026 年第一季台積電單季營收 359 億美元。一座颱風頻繁、缺水缺電的島，蓋出全人類數位文明的心臟——但這顆心臟越大，這座島能否承擔它的代價，反而越說不清楚。",
     "city": "新竹"
   },
   {
@@ -2101,6 +2101,17 @@
     "city": "新北"
   },
   {
+    "title": "國安基金：停止護盤那天，股票往往還抱在手上",
+    "lat": 25.040877,
+    "lng": 121.567884,
+    "category": "economy",
+    "region": "north",
+    "link": "/economy/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91",
+    "lang": "zh-TW",
+    "desc": "2025 年 4 月股市大跌，凌晨四點多，PTT 上還有人醒著，互相問撐不撐得住。他們押股票借了錢，再跌就得補錢，不然股票可能被賣掉。那一次國安基金也進場了，用的也是借來的錢，它卻可以慢慢等。2008 年金融海嘯，它停手那年年底帳面還虧 44 億元，後來抱到第 618 天才賣完。一樣是借錢，為什麼它等得起？",
+    "city": "台北"
+  },
+  {
     "title": "夜市經濟學：一場沒有品牌的商業奇蹟",
     "lat": 24.179,
     "lng": 120.647,
@@ -2405,7 +2416,7 @@
     "region": "north",
     "link": "/food/%E5%8F%B0%E7%81%A3%E6%BB%B7%E8%82%89%E9%A3%AF",
     "lang": "zh-TW",
-    "desc": "從眷村廚房走向國民美食的滷肉飯，是台灣庶民飲食記憶的核心載體：北部叫滷肉飯、南部叫肉燥飯，做法刀工調味各有不同，一場關於名字的南北戰爭背後是料理工藝的分流。2011年米其林指南英文版誤譯其為山東起源，引發全民正名行動，道地庶民美食的地位自此定論。",
+    "desc": "從街頭小吃走向國民美食的滷肉飯，是台灣庶民飲食記憶的核心載體：北部叫滷肉飯、南部叫肉燥飯，做法刀工調味各有不同，一場關於名字的南北戰爭背後是料理工藝的分流。2011年米其林指南英文版誤寫為源自中國山東，台北市政府隨後推動正名。",
     "city": "台北"
   },
   {
@@ -3197,7 +3208,7 @@
     "region": "north",
     "link": "/geography/%E5%8F%B0%E5%8C%97101",
     "lang": "zh-TW",
-    "desc": "2002 年 3 月 31 日強震中，已建到 56 樓的工地起重機斷裂，奪走五名工人生命。台北 101 是台灣首件大型 BOT 案，高 508 公尺，2004 年落成後蟬聯世界最高建築六年；87 至 92 樓懸掛 660 噸調諧質量阻尼器，直徑 5.5 公尺，可減少晃動 30 至 40%。2014 年頂新擬售股給馬來西亞 IOI 集團遭政府反對而告吹。總造價約新台幣 580 億元、營運權 70 年；2025 年獲 LEED v5 與 WELL v2 雙白金認證。2026 年 1 月 Alex Honnold 以 92 分鐘徒手攻頂。",
+    "desc": "2002 年 3 月 31 日強震中，已建到 56 樓的工地起重機斷裂，奪走五名工人生命。台北 101 是台灣首件大型 BOT 案，高 508 公尺，2004 年落成後蟬聯世界最高建築六年；87 至 92 樓懸掛 660 噸調諧質量阻尼器，直徑 5.5 公尺，可減少晃動 30 至 40%。2014 年頂新擬售股給馬來西亞 IOI 集團遭政府反對而告吹。地上權經營使用期 70 年；2025 年獲 LEED v5 與 WELL v2 雙白金認證。2026 年 1 月 Alex Honnold 以 92 分鐘徒手攻頂。",
     "city": "台北"
   },
   {
@@ -5837,7 +5848,7 @@
     "region": "north",
     "link": "/lifestyle/%E5%8F%B0%E7%81%A3%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%B5%B1",
     "lang": "zh-TW",
-    "desc": "1946 年台灣一夜之間從左駕變右駕。中央山脈縱貫南北 273 公里，把 36,000 平方公里的島切成東西兩半。六十年後高鐵把 394 公里壓成 90 分鐘，雪山隧道把宜蘭從 2 小時車程縮成 40 分鐘。再十年後，一千四百萬輛機車塞滿了每一個路口。這座島嶼的交通故事，就是它的身份故事。",
+    "desc": "1946 年台灣一夜之間從左駕變右駕。中央山脈縱貫南北，把 36,000 平方公里的島切成東西兩半。六十年後高鐵把 394 公里壓成 90 分鐘，雪山隧道把宜蘭從 2 小時車程縮成 40 分鐘。再十年後，一千四百萬輛機車塞滿了每一個路口。這座島嶼的交通故事，就是它的身份故事。",
     "city": "台北"
   },
   {
@@ -5991,7 +6002,7 @@
     "region": "north",
     "link": "/lifestyle/%E5%8F%B0%E7%81%A3%E9%A8%8E%E6%A8%93%E6%96%87%E5%8C%96%E8%88%87%E8%A1%97%E6%99%AF",
     "lang": "zh-TW",
-    "desc": "台灣騎樓是1900年日治時期推廣的建築形式，融合南洋殖民建築與在地需求：二樓突出、一樓開放的設計創造了半公共空間，容納攤販、機車停車與鄰里社交多重功能。下雨天躲雨、放學買雞排、夏夜在騎樓聊天——這條遮風避雨的廊道，承載台灣人共同的生活記憶。",
+    "desc": "台灣騎樓又叫亭仔腳，清代街屋就有，1900年日治時期寫進建築法規後普及全島：二樓突出、一樓開放的設計創造了半公共空間，容納攤販、機車停車與鄰里社交多重功能。下雨天躲雨、放學買雞排、夏夜在騎樓聊天——這條遮風避雨的廊道，承載台灣人共同的生活記憶。",
     "city": "台北"
   },
   {
@@ -6853,6 +6864,17 @@
     "city": "新北"
   },
   {
+    "title": "聖嬰與台灣的冬天：魚怕那四天冷，荔枝等那一週冷",
+    "lat": 22.991967,
+    "lng": 120.227635,
+    "category": "nature",
+    "region": "south",
+    "link": "/nature/%E8%81%96%E5%AC%B0%E8%88%87%E5%8F%B0%E7%81%A3%E7%9A%84%E5%86%AC%E5%A4%A9",
+    "lang": "zh-TW",
+    "desc": "2026 年 12 月大雪節氣，台北量到 31.1 度，有網友問冬天是不是自動跳過了。攤開 1951 年以來九個強聖嬰冬天，扣掉長期暖化後平均只暖約 0.3 度，六個偏暖、三個偏冷。強聖嬰的冬天只比平常多暖一點點。養殖戶怕魚塭突然冷的那四天，果農等荔枝開花前連續冷的那一週，光看聖嬰有多強，這兩件事都答不出來。",
+    "city": "台南"
+  },
+  {
     "title": "臺灣夜鷹：河床沒了，牠在你家屋頂下蛋",
     "lat": 24.151771,
     "lng": 120.666486,
@@ -7621,6 +7643,17 @@
     "lang": "zh-TW",
     "desc": "1976年12月23日，高雄前鎮的接生房裡，助產士先看見一個嬰兒的頭、三隻腳，最後才看見另一個孩子的身體與頭。三年後，臺大醫院以36人多科團隊接力12小時，完成亞洲第一對成功分割的三肢坐骨連體男嬰手術。但手術不是句點：之後的病痛、義肢、復健、工作、家庭與媒體注視，讓兩兄弟在40年裡慢慢長出各自的人生，也讓台灣重新思考醫療突破與個人自主的距離。",
     "city": "高雄"
+  },
+  {
+    "title": "張忠謀：想當作家的學生，54 歲接下工研院",
+    "lat": 24.7918,
+    "lng": 120.999402,
+    "category": "people",
+    "region": "north",
+    "link": "/people/%E5%BC%B5%E5%BF%A0%E8%AC%80",
+    "lang": "zh-TW",
+    "desc": "張忠謀少年時想當作家，後來在德州儀器管過全球半導體，54 歲才接下工研院院長。這篇從他打給福特的一通講價電話寫起，走過兩次落榜、離開德儀、工研院的改革、台積電由誰出錢與誰先想到代工的不同說法，以及 2009 年員工抗爭後他重新兼任執行長，最後寫到 93 歲完成的自傳下冊。",
+    "city": "新竹"
   },
   {
     "title": "張惠妹：卑南族歌手，1996《姊妹》到2024大巨蛋五場",
@@ -9427,14 +9460,14 @@
     "city": "台北"
   },
   {
-    "title": "金城武：從不被認出的「民眾」，到只想被世界遺忘的亞洲洲草",
-    "lat": 22.752949,
-    "lng": 121.139199,
+    "title": "金城武：警察 223、諸葛亮，和池上那棵跟了他名字的樹",
+    "lat": 23.119949,
+    "lng": 121.213199,
     "category": "people",
     "region": "east",
     "link": "/people/%E9%87%91%E5%9F%8E%E6%AD%A6",
     "lang": "zh-TW",
-    "desc": "橫跨台、日、港影壇的亞洲男神，17歲為了買機車接拍汽水廣告入行，從錄音室裡掃廁所的助理，到王家衛鏡頭裡吃著過期鳳梨罐頭的警察223，再到《鬼武者》首位走進虛擬世界的亞洲巨星。一支長榮航空廣告，讓台東池上的茄苳樹成為國際景點。他卻始終練習「消失」，以隱居與沉默，換取被世界遺忘的自由。",
+    "desc": "金城武 1973 年在台灣出生長大，從汽水廣告和唱片起步，後來成了《重慶森林》的警察 223 和《赤壁》的諸葛亮。他說公司有人問能不能別叫他寫歌，王家衛一天只給他一張紙，做電玩《鬼武者》時他動手重做自己的部分，連池上農家種來拴牛的一棵茄苳，也被大家叫成他的名字。談起「金城武」這三個字，他說那是大家做出來的一個形象。",
     "city": "台東"
   },
   {
@@ -10116,7 +10149,7 @@
     "region": "islands",
     "link": "/politics/2027%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8",
     "lang": "zh-TW",
-    "desc": "2026年九合一選舉讓七名民進黨立委與一名國民黨立委當選縣市長，八個區域選區須在2027年3月下旬前重新投票。補選還沒開始，立法院已先從113席降為105席，國民黨團短暫握有過半。投票之後，民進黨能守住幾席、國民黨能否再攻下三席，將決定民眾黨8席是否仍是關鍵少數，也決定八名新人只做不到一年，隨即要面對2028年的下一場選戰。",
+    "desc": "2026年九合一選舉讓七名民進黨立委與一名國民黨立委當選縣市長，八個區域選區將在2027年3月13日同一天補選。12月25日八席出缺後，立法院從113席降為105席，國民黨團短暫握有過半。投票之後，民進黨能守住幾席、國民黨能否再攻下三席，將決定民眾黨8席是否仍是關鍵少數，也決定八名新人只做不到一年，隨即要面對2028年的下一場選戰。",
     "city": "金門"
   },
   {
@@ -10272,6 +10305,17 @@
     "lang": "zh-TW",
     "desc": "立委進立法院，全國 113 席，2008 年起一區只選一人、另投一張政黨票；縣市議員進 22 個縣市議會，至今仍是一區選出好幾席、選民只能圈一人、沒有政黨票，這套舊制叫 SNTV。2005 年修憲改了立委，議員選制卻十八年沒跟上，背後綁著地方派系、政黨利益與選區重劃的成本，也決定了小黨在地方議會比在國會更容易拿到席次。",
     "city": "台北"
+  },
+  {
+    "title": "重新計票與驗票：差一票的落選人，怎麼請法官把票再數一遍",
+    "lat": 23.9903,
+    "lng": 121.599623,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/%E9%87%8D%E6%96%B0%E8%A8%88%E7%A5%A8",
+    "lang": "zh-TW",
+    "desc": "落選人說「我要驗票」，法律上有三條路：投票後七日內聲請重新計票，公告後十五日內提選舉無效之訴，或六十日內提當選無效之訴，各問不同的問題。2026 年底，雲林、花蓮縣長重新計票都沒有換人，彰化溪州鄉一席鄉民代表換了人。鄉民代表能走這條路，靠的是憲法法庭 2023 年的判決，選罷法第 69 條到現在還沒寫進去。",
+    "city": "花蓮"
   },
   {
     "title": "韓流：一碗滷肉飯翻轉高雄，93萬9090票又把市長請下台",
@@ -10494,14 +10538,14 @@
     "city": "屏東"
   },
   {
-    "title": "台灣同婚與性別平權",
+    "title": "台灣同婚與性別平權：祁家威被拒絕三十年，最後在證人欄簽了名",
     "lat": 25.029648,
     "lng": 121.567031,
     "category": "society",
     "region": "north",
     "link": "/society/%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E8%88%87%E6%80%A7%E5%88%A5%E5%B9%B3%E6%AC%8A",
     "lang": "zh-TW",
-    "desc": "2019 年 5 月 24 日上午 8 點 00 分 46 秒，台南市安南區戶政事務所辦好全台第一對同性伴侶的結婚登記，當天全台共 526 對完成登記。祁家威為這一天花了 33 年：1986 年他在戒嚴下公開出櫃、向立法院請願，同年被以「傷害罪」羈押約 5 個月，此後公證與登記先後被拒，他聲請的釋憲案在 2017 年換來釋字第 748 號解釋，2019 年 5 月 17 日立法院三讀施行法。曾被社會與媒體當成「麻煩製造者」的人，等到台灣成為亞洲第一個同婚合法的國家。",
+    "desc": "1986 年，祁家威點了二十杯果汁，在台北一家麥當勞說出自己是同性戀，也說要爭取同性婚姻。立法院、法務部、法院公證處、戶政事務所陸續拒絕他。2017 年，大法官在釋字第 748 號理由書裡回顧這些請求，宣告民法沒有保障同性二人結婚的部分違憲。隔年公投，七成二的有效票支持民法婚姻限定一男一女，立法院最後另立專法。登記開放那天，他替別人簽名作證。",
     "city": "台北"
   },
   {
@@ -10754,7 +10798,7 @@
     "region": "south",
     "link": "/society/%E5%8F%B0%E7%81%A3%E8%88%87%E6%A0%B8%E8%83%BD%E7%9A%84%E8%A8%8E%E8%AB%96",
     "lang": "zh-TW",
-    "desc": "2026 年 9 月核安會提出 589 項審查意見，核定台電的核三再運轉計畫。重啟三條件裡，社會有共識怎樣才算，法規沒有寫。11 月 28 日投票的第 22 案公投，12 月 4 日經中選會公告通過，同意約 743 萬票、不同意約 456 萬票；投票前國民黨要把民調的近八成化成政策，民進黨團幹事長說通過就重啟「跳得太快」，34 個團體說不應拿它當重啟授權。",
+    "desc": "2026 年 11 月 28 日，廢除非核家園的第 22 案公投以約 743 萬票同意、約 456 萬票不同意通過。十二天後，行政院會通過環境基本法修正草案，刪去「非核家園」，要求重啟核電須獲得民眾的理解與共識，怎樣才算，草案沒有寫。核安會 9 月提出 589 項審查意見、核定核三再運轉計畫，後面還有三道審查；草案仍在立法院。",
     "city": "屏東"
   },
   {
@@ -11612,7 +11656,7 @@
     "region": "islands",
     "link": "/technology/%E6%B5%B7%E5%BA%95%E9%9B%BB%E7%BA%9C",
     "lang": "zh-TW",
-    "desc": "2023 年 2 月馬祖兩條海底電纜在六天內接連斷掉，連江縣陷入約 50 天的網路黑暗期，民進黨連江縣黨部主委李問形容「Line 上一則文字訊息，要 15 到 20 分鐘才傳得出去」。台灣 99% 對外網路流量靠 14 條深埋海床的線，所有國際海纜集中在本島四個登陸站。台積電的潔淨室是矽盾頂上的英雄鏡頭，海纜是底下沒人拍照的工程師敘事——它們可以在不開一槍的情況下，把 2,300 萬人從世界拔除。",
+    "desc": "2023 年 2 月馬祖兩條海底電纜在六天內接連斷掉，連江縣陷入約 50 天的網路黑暗期，民進黨連江縣黨部主委李問形容「Line 上一則文字訊息，要 15 到 20 分鐘才傳得出去」。台灣 99% 對外網路流量靠海底電纜，國際海纜過去集中在淡水、八里、頭城、枋山登陸，近年多了台東大武。台積電的潔淨室是矽盾頂上的英雄鏡頭，海纜是底下沒人拍照的工程師敘事——它們可以在不開一槍的情況下，把 2,300 萬人從世界拔除。",
     "city": "馬祖"
   },
   {
@@ -12331,6 +12375,17 @@
     "city": "台東"
   },
   {
+    "title": "Taiwanische Ornamentfliesen: Von Japan in Badezimmern genutzt, von Taiwan auf Dachfirsten platziert",
+    "lat": 24.756132,
+    "lng": 121.757757,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "Im Jahr 2025 soll ein altes Haus im Bezirk Linyuan in Kaohsiung abgerissen werden. Handwerker nahmen dabei acht Fliesenbilder aus einer dreißig Zentimeter dicken Betonwand. Die Ornamentfliesen aus der japanischen Kolonialzeit wurden zumeist in japanischen Fabriken gebrannt; während sie in Japan hauptsächlich in Badezimmern und öffentlichen Bädern verwendet wurden, fanden sie in Taiwan Verwendung an Dachfirsten, Türrahmen und Außenwänden. Der Gelehrte Kenji Horikome beobachtete in den Siedlungen, dass vor allem Familien, die gerade zu Wohlstand gekommen waren, diese Fliesen kauften. Nach der Einstellung der Fabrikproduktion blieben die Fliesen zusammen mit den alten Häusern erhalten. Ob sie heute bewahrt werden sollen, muss nun in Gesprächen mit jeder einzelnen Familie entschieden werden.",
+    "city": "宜蘭"
+  },
+  {
     "title": "Rechnungen: Das Papier aus dem Jahr 1951, das die gesamte Bevölkerung zu Steuerprüfern machte",
     "lat": 25.040517,
     "lng": 121.572562,
@@ -12769,6 +12824,17 @@
     "lang": "zh-TW",
     "desc": "„Ozean-Strömung“ ist 2026 bei der Bürgermeisterwahl in Taipeh die Selbstbezeichnung und Wahlkampfmarke der Unterstützer von Shen Po-yang. Der Begriff war anfangs ironisch gemeint und ging im August nach einem Streifzug über den Ningxia-Nachtmarkt in Threads viral. Die Unterstützer nannten sich „kleine Wassertröpfchen“ und trugen die Online-Dynamik mit Bändern, Kleinigkeiten und Autobesen auf die Straße. Am 28. November erhielt Shen Po-yang 664.586 Stimmen bzw. 45,69 Prozent, das zweithöchste Ergebnis einer DPP-Kandidatur in der Geschichte der Taipeher Bürgermeisterwahlen, unterlag jedoch dem amtierenden Bürgermeister Chiang Wan-an mit 117.079 Stimmen Abstand. Der Artikel beschreibt, wie die Ozean-Strömung entstand, wie das blaue und das grüne Lager sie deuteten, und die Debatte über eine Reform der Parteispendenregeln, die durch Spendenaufrufe in Live-Streams nach der Wahl ausgelöst wurde.",
     "city": "台北"
+  },
+  {
+    "title": "Neuauszählung und Stimmenprüfung: Wie ein unterlegener Kandidat, der nur eine Stimme fehlte, einen Richter um eine erneute Zählung bitten kann",
+    "lat": 23.990538,
+    "lng": 121.605781,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "Wenn ein unterlegener Kandidat sagt „Ich möchte die Stimmen prüfen“, gibt es rechtlich drei Wege: Einen Antrag auf Neuauszählung innerhalb von sieben Tagen nach der Wahl, eine Klage auf Ungültigkeit der Wahl innerhalb von fünfzehn Tagen nach Bekanntgabe oder eine Klage auf Ungültigkeit der Wahl eines Amtsträgers innerhalb von sechzig Tagen. Jeder Weg stellt andere Fragen. Ende 2026 änderte sich bei den Neuauszählungen für die Landräte von Yunlin und Hualien niemand, aber in Xizhou, Changhua, wurde ein Sitz im Gemeinderat neu besetzt. Dass Gemeinderäte diesen Weg beschreiten können, liegt an einem Urteil des Verfassungsgerichts aus dem Jahr 2023; Artikel 69 des Gesetzes über Wahlen und Absetzungen wurde bis heute noch nicht in das Gesetz aufgenommen.",
+    "city": "花蓮"
   },
   {
     "title": "Sozialwohnungen und soziale Wohngerechtigkeit: Wessen Vermögensleiter wird durch den günstigen staatlichen Wohnungsbau letztlich finanziert?",
@@ -13255,6 +13321,17 @@
     "city": "台北"
   },
   {
+    "title": "Recount and Vote Verification: How a Candidate Who Lost by One Vote Asks a Judge to Count the Ballots Again",
+    "lat": 23.990799,
+    "lng": 121.603198,
+    "category": "politics",
+    "region": "east",
+    "link": "/en/politics/taiwan-election-recount",
+    "lang": "en",
+    "desc": "When a losing candidate says \"I want a vote verification,\" there are three legal paths: petition for a recount within seven days after voting, file an election invalidity lawsuit within fifteen days after the announcement, or file a winning-candidate invalidity lawsuit within sixty days — each addresses a different question. At the end of 2026, recounts for the Yunlin and Hualien county magistrate races did not change the outcome, but one township representative seat in Xizhou Township, Changhua, did change hands. Township representatives can take this route thanks to a 2023 Constitutional Court ruling; Article 69 of the Civil Servants Election and Recall Act still hasn''t been amended to reflect this.",
+    "city": "花蓮"
+  },
+  {
     "title": "Chinese Taipei: The Ticket That Lets Taiwan Compete but Can’t Print Its Own Name",
     "lat": 25.031898,
     "lng": 121.562131,
@@ -13385,6 +13462,17 @@
     "lang": "zh-TW",
     "desc": "En la década de 1820, la familia Hu lanzó el primer farol de cielo en Shifenliao como señal de paz y seguridad. Doscientos años después, en el Festival de los Faroles de 2019, voluntarios estadounidenses recogieron 326 kilogramos de restos de faroles en las vías del tren de Pingxi en apenas dos horas. Unos ganan, otros pierden, otros limpian: el presidente de la Asociación de Faroles de Cielo se apellida Hu, y la víctima cuya casa se quemó también se apellida Hu. La vendedora de 88 años del casco antiguo, mamá Tsai, y Chen Chien-chih de la Alianza para la Protección del Río Keelung beben del mismo río. En 2025 se aprobó en tercera lectura la ordenanza autónoma. La gente de Pingxi está probando el cuarto camino: la transformación del festival.",
     "city": "新北"
+  },
+  {
+    "title": "Azulejos decorativos de Taiwán: los japoneses los colocan en baños, los taiwaneses en las crestas de los tejados",
+    "lat": 24.75255,
+    "lng": 121.759937,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "En 2025, una casa antigua en Linyuan, Kaohsiung, iba a ser demolida; un maestro retiró ocho paneles de azulejos de una pared de hormigón de treinta centímetros de espesor. Durante la época colonial japonesa, la mayoría de los azulejos decorativos eran fabricados en fábricas japonesas; en Japón se colocaban principalmente en baños y casas de baños públicos, pero en Taiwán se pusieron en crestas de tejados, marcos de puertas y paredes exteriores. El académico Kenji Horikomi observó en los asentamientos que quienes compraban los azulejos eran principalmente familias que acababan de enriquecerse. Tras el cierre de las fábricas, los azulejos permanecieron con las casas antiguas; hoy, la decisión de conservarlos o no debe negociarse casa por casa.",
+    "city": "宜蘭"
   },
   {
     "title": "Teatro de sombras taiwanés: del 'nido del teatro de sombras' de Mituo al 'Sarukani Gassen' del kominka",
@@ -13893,6 +13981,17 @@
     "city": "台北"
   },
   {
+    "title": "Recuento y verificación de votos: cómo el candidato derrotado por un voto pide al juez que vuelva a contar las papeletas",
+    "lat": 23.986243,
+    "lng": 121.602082,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "El candidato perdedor dice «quiero verificar los votos»; legalmente hay tres vías: solicitar un recuento dentro de los siete días tras la votación, presentar una demanda de nulidad electoral dentro de los quince días tras el anuncio, o una demanda de nulidad de la elección dentro de sesenta días; cada una plantea cuestiones distintas. A finales de 2026, los recuentos para los magistrados de los condados de Yunlin y Hualien no cambiaron el resultado, pero un escaño de representante popular en el municipio de Xizhou, Changhua, sí cambió de titular. Que los representantes populares puedan seguir esta vía se debe a la sentencia del Tribunal Constitucional de 2023; el artículo 69 de la Ley de Elecciones y Revocación aún no se ha modificado para incluirlo.",
+    "city": "花蓮"
+  },
+  {
     "title": "Vivienda pública y justicia habitacional: ¿De quién es la escalera de riqueza creada por las casas baratas del gobierno?",
     "lat": 25.025204,
     "lng": 121.561638,
@@ -14001,6 +14100,17 @@
     "lang": "zh-TW",
     "desc": "Dans les années 1820, la famille Hu lança la première lanterne céleste depuis Shifenliao pour signaler que tout allait bien. Deux cents ans plus tard, lors de la fête des Lanternes 2019, des bénévoles américains ramassèrent 326 kilogrammes de débris de lanternes le long du chemin de fer de Pingxi en deux heures. Gagner d'un côté, perdre de l'autre, nettoyer en parallèle — le président de l'association des lanternes célestes s'appelle M. Hu, la victime dont la maison a brûlé s'appelle aussi M. Hu, la marchande de 88 ans du vieux quartier, maman Tsai, et Chen Chien-che de l'Alliance pour la protection de la rivière Keelung boivent l'eau du même cours d'eau. En 2025, le règlement d'autonomie a été adopté en troisième lecture. Les habitants de Pingxi explorent la quatrième voie de la transformation festive.",
     "city": "新北"
+  },
+  {
+    "title": "Carreaux décoratifs de Taïwan : les Japonais les posaient dans les salles de bain, les Taïwanais sur les faîtières",
+    "lat": 24.757635,
+    "lng": 121.749601,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "En 2025, une vieille maison de Linyuan à Kaohsiung doit être démolie ; un maître artisan retire huit panneaux de carreaux de céramique d'un mur en béton de trente centimètres d'épaisseur. À l'époque coloniale japonaise, la plupart des carreaux décoratifs étaient fabriqués dans des usines japonaises ; au Japon, ils étaient principalement posés dans les salles de bain et les bains publics, mais à Taïwan, on les posait sur les faîtières, les encadrements de porte et les murs extérieurs. Le chercheur Horikomi Kenji a constaté dans les hameaux que les acheteurs de carreaux étaient pour la plupart des familles récemment enrichies. Après l'arrêt de la production, les carreaux sont restés avec les vieilles maisons ; aujourd'hui, la décision de les conserver se négocie maison par maison.",
+    "city": "宜蘭"
   },
   {
     "title": "AAMA Taipei Cradle Program : des personnes qui auraient pu prendre leur retraite transmettent leur savoir-faire de la manière la plus lente",
@@ -14498,6 +14608,17 @@
     "city": "台北"
   },
   {
+    "title": "Recensement et vérification des votes : comment un candidat battu d'une seule voix peut demander à un juge de recompter les bulletins",
+    "lat": 23.993554,
+    "lng": 121.607633,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "Lorsqu'un candidat perdant déclare « je veux vérifier les votes », la loi propose trois voies : demander un recomptage dans les sept jours suivant le vote, déposer un recours en nullité de l'élection dans les quinze jours suivant l'annonce des résultats, ou porter une action en nullité de l'élection de l'élu dans les soixante jours ; chacune répondant à des problématiques différentes. Fin 2026, malgré les recomptages pour les postes de maires de Yunlin et Hualien, aucun changement n'a eu lieu, tandis qu'un siège de représentant local à Xizhou, Changhua, a été réattribué. Si les représentants locaux peuvent emprunter cette voie, c'est grâce à l'arrêt de la Cour constitutionnelle de 2023, car l'article 69 de la loi électorale n'a toujours pas été intégré depuis.",
+    "city": "花蓮"
+  },
+  {
     "title": "Logements sociaux et justice résidentielle : à qui profite l'ascenseur patrimonial des logements abordables construits par l'État ?",
     "lat": 25.034975,
     "lng": 121.566646,
@@ -14520,14 +14641,14 @@
     "city": "苗栗"
   },
   {
-    "title": "Débat sur le nucléaire à Taïwan : après les 589 avis d'examen de la centrale de Maanshan, la société manque toujours de critères pour définir un consensus",
+    "title": "Débat sur le nucléaire à Taïwan : après les 589 avis d'examen de la centrale de Maanshan, la société manque toujours de critères pour un consensus",
     "lat": 22.009213,
     "lng": 120.739944,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "En septembre 2026, la Commission de la sécurité nucléaire a présenté 589 avis d'examen pour approuver le plan de redémarrage de la centrale de Maanshan de Taipower. Parmi les trois conditions de redémarrage, la réglementation ne définit pas ce qui constitue un consensus social. Lors du référendum n°22 voté le 28 novembre et annoncé par la Commission électorale centrale le 4 décembre, il y a eu environ 7,43 millions de voix pour et 4,56 millions de voix contre. Avant le vote, le Kuomintang voulait transformer près de 80 % des sondages en politique, tandis que le secrétaire général du groupe parlementaire du DPP a déclaré que vouloir redémarrer dès l'approbation serait « aller trop vite ». Trente-quatre organisations ont affirmé que ce résultat ne devrait pas servir d'autorisation pour le redémarrage.",
+    "desc": "Le 28 novembre 2026, le 22ème référendum concernant l'abandon du concept de « pays sans nucléaire » a été adopté avec environ 7,43 millions de voix pour et environ 4,56 millions de voix contre. Douze jours plus tard, l'Exécutif a adopté un projet d'amendement à la Loi fondamentale sur l'environnement, supprimant la mention « pays sans nucléaire » et exigeant que toute reprise du nucléaire obtienne la compréhension et le consensus de la population ; toutefois, le projet ne précise pas ce qui constitue un tel consensus. En septembre, la Commission de la sécurité nucléaire a proposé 589 avis d'examen et approuvé le plan de redémarrage de la centrale de Maanshan, mais trois étapes d'examen restent à franchir ; le projet est toujours en cours d'examen au Yuan législatif.",
     "city": "屏東"
   },
   {
@@ -14595,6 +14716,17 @@
     "lang": "zh-TW",
     "desc": "2025 के अंत तक बेइनान (Pinuyumayan) जनजाति के 16,472 लोग पंजीकृत थे, जो मुख्य रूप से ताइदोंग शहर और बेइनान टाउनशिप के आठ समुदायों और दस जनजातियों में रहते हैं। लगभग 13 वर्ष की आयु में किशोर 'सोसाइटी हाउस' (少年會所) में प्रवेश करते हैं और आयु वर्ग के अनुसार प्रशिक्षण प्राप्त करते हैं, जिसके बाद दिसंबर के अंत में 'ग्रेट हंटिंग फेस्टिवल' (大獵祭) में उनका पदोन्नति होती है। किंग राजवंश के दौरान बेइनान समुदाय के प्रमुख पिनालाई (Pinadray) को लगभग 1788 में शाही सम्मान प्राप्त हुआ था। पूर्वजों के घर, ओझाओं से लेकर झिबेन फोटोवोल्टिक मामले तक, यह मातृसत्तात्मक समाज बाहरी सत्ताओं के बीच अपने निर्णय लेने के तरीके की रक्षा करता रहा है।",
     "city": "台東"
+  },
+  {
+    "title": "ताइवानी फूलदार टाइल्स: जापानी लोग बाथरूम में लगाते हैं, ताइवानी लोग छत की चोटी पर लगाते हैं",
+    "lat": 24.753185,
+    "lng": 121.745192,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "2025 में, काऊशुंग के लिनयुआन में एक पुराना घर गिराया जाना था, कारीगरों ने तीस सेंटीमीटर मोटी सीमेंट की दीवार से आठ टाइल चित्र निकाले। जापानी शासन काल के फूलदार टाइल्स ज्यादातर जापानी कारखानों में बने थे, जापान में ये मुख्य रूप से बाथरूम और स्नानागार में लगाए जाते थे, लेकिन ताइवान में ये छत की चोटी, दरवाजे के फ्रेम और बाहरी दीवारों पर लगाए गए। विद्वान होरिकोमी केनजी ने बस्ती में देखा, टाइल्स खरीदने वाले ज्यादातर नए-नए अमीर बने परिवार थे। कारखाने बंद होने के बाद, टाइल्स पुराने घरों के साथ रह गईं, आज इन्हें रखना है या नहीं, ये हर परिवार से बात करके तय करना पड़ता है।",
+    "city": "宜蘭"
   },
   {
     "title": "ताइवान लाकरवेयर: परत दर परत, दैनिक को चमक में बदलना",
@@ -15015,17 +15147,6 @@
     "city": "桃園"
   },
   {
-    "title": "ताइपे ब्रिज मोटरसाइकिल झरना: स्टील की बाढ़ में आम जनजीवन की गतिशीलता और शहरी सौंदर्यशास्त्र",
-    "lat": 25.036386,
-    "lng": 121.561223,
-    "category": "lifestyle",
-    "region": "north",
-    "link": "/lifestyle/taipei-bridge-scooter-waterfall",
-    "lang": "zh-TW",
-    "desc": "न्यू ताइपे और ताइपे के बीच नदी पार करने वाले आवागमन का एक दृश्य, जहाँ सुबह के पीक ऑवर्स के दौरान, हजारों मोटरसाइकिलें सोंगझोंग से ताइपे ब्रिज फ्लाईओवर रैंप के माध्यम से ताइपे शहर के दातोंंग जिले की ओर उमड़ती हैं, जिससे एक 'मोटरसाइकिल झरना' बनता है। 1990 के दशक में लेन और फ्लाईओवर रैंप के विस्तार के बाद, वाहनों के प्रवाह और ढलान के दृष्टिकोण ने इस अद्भुत दृश्य को जन्म दिया; इसके पीछे ताइपे में पंजीकृत 1.4 करोड़ से अधिक मोटरसाइकिलें, न्यू ताइपे और ताइपे के बीच रियल एस्टेट की कीमतों का अंतर, और ताइपे शहर के केंद्र में केंद्रित नौकरियों के कारण होने वाला दैनिक नदी पार आवागमन है। स्टील की यह बाढ़ न केवल जमीनी स्तर के आवागमन की व्यवस्था और लचीलेपन को प्रदर्शित करती है, बल्कि एक चुनौती भी छोड़ती है: हरित परिवर्तन और मानव-केंद्रित परिवहन को बढ़ावा देते समय, श्रमिकों के कम लागत वाले आवागमन के अधिकार को कैसे सुरक्षित रखा जाए।",
-    "city": "台北"
-  },
-  {
     "title": "ताइपेई चिल्ड्रन्स अम्यूज़मेंट पार्क: युआनशान से शिलिन तक, बचपन ने बदला अपना पता",
     "lat": 25.036156,
     "lng": 121.565429,
@@ -15213,6 +15334,17 @@
     "city": "台北"
   },
   {
+    "title": "पुनर्गणना और मतों का सत्यापन: एक वोट से हारने वाला उम्मीदवार न्यायाधीश से दोबारा गिनती कैसे करवा सकता है",
+    "lat": 23.993893,
+    "lng": 121.601518,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "हारने वाले उम्मीदवार ने कहा, \"मुझे मतों का सत्यापन चाहिए\", कानून में इसके तीन रास्ते हैं: मतदान के सात दिनों के भीतर पुनर्गणना के लिए आवेदन करना, घोषणा के पंद्रह दिनों के भीतर चुनाव को अमान्य घोषित करने का मुकदमा दायर करना, या साठ दिनों के भीतर निर्वाचित होने की अमान्यता का मुकदमा दायर करना, जिनमें से प्रत्येक अलग-अलग प्रश्न पूछता है। 2026 के अंत तक, युनलिन और हुआलियन काउंटी के काउंटियों के पुनर्गणना में कोई बदलाव नहीं हुआ, लेकिन चांगहुआ के शीझोउ टाउनशिप में एक प्रतिनिधि बदल गया। प्रतिनिधि इस रास्ते पर संवैधानिक न्यायालय के 2023 के फैसले के आधार पर चल सके, क्योंकि चुनाव कानून की धारा 69 को अभी तक शामिल नहीं किया गया है।",
+    "city": "花蓮"
+  },
+  {
     "title": "बेंज़ो[a]पायरीन खाद्य सुरक्षा घटना: जानकारी मिलने के 19 दिन बाद रिपोर्ट की गई, अंततः 1,322 दुकानों को गणना में शामिल किया गया",
     "lat": 24.14683,
     "lng": 120.677937,
@@ -15332,6 +15464,17 @@
     "lang": "zh-TW",
     "desc": "Hingga akhir 2025, terdapat 16.472 orang terdaftar sebagai etnis Pinuyumayan, mayoritas tinggal di Kota Taitung dan Kota Pinuyumayan dalam delapan komunitas dan sepuluh suku. Remaja sekitar usia 13 tahun memasuki balai pertemuan pemuda untuk menjalani pelatihan berdasarkan hierarki usia, dan naik tingkat dalam Festival Perburuan Besar pada akhir Desember. Sejak Dinasti Qing, pemimpin Pinuyumayan, Pinadray, pergi ke ibu kota untuk menerima gelar sekitar tahun 1788, dengan pengaruh hingga wilayah pegunungan; pada 1896, Chen Da-da memimpin pasukan pertahanan. Dari rumah leluhur dan dukun hingga pembatalan proyek panel surya Zhiben, masyarakat matrilineal ini terus mempertahankan cara mereka mengambil keputusan di tengah kekuasaan luar.",
     "city": "台東"
+  },
+  {
+    "title": "Ubin Hias Taiwan: Orang Jepang Memasang di Kamar Mandi, Orang Taiwan Memasang di Puncak Atap",
+    "lat": 24.748381,
+    "lng": 121.750618,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "Tahun 2025, sebuah rumah tua di Linyuan, Kaohsiung akan dibongkar. Seorang tukang mengeluarkan delapan panel lukisan ubin keramik dari dinding beton tebal tiga puluh sentimeter. Pada masa pendudukan Jepang, ubin hias sebagian besar dibakar di pabrik Jepang; di Jepang ubin itu utas dipasang di kamar mandi dan rumah mandi umum, tetapi di Taiwan justru dipasang di puncak atap, bingkai pintu, dan dinding luar. Sarjana Horikomi Kenji mengamati di perkampungan bahwa pembeli ubin kebanyakan adalah keluarga yang baru menjadi kaya. Setelah pabrik berhenti produksi, ubin itu tetap tinggal bersama rumah tua; hari ini apakah akan disimpan harus dibicarakan dengan setiap keluarga.",
+    "city": "宜蘭"
   },
   {
     "title": "Wayang Kulit: Dari 'Gua Wayang Kulit' Mituo ke Perang Kera-Keong di Era Kōminka",
@@ -15708,17 +15851,6 @@
     "city": "桃園"
   },
   {
-    "title": "Air Terjun Sepeda Motor di Jembatan Taipei: Dinamika Rakyat dan Estetika Kota dalam Arus Baja",
-    "lat": 25.03144,
-    "lng": 121.557241,
-    "category": "lifestyle",
-    "region": "north",
-    "link": "/lifestyle/taipei-bridge-scooter-waterfall",
-    "lang": "zh-TW",
-    "desc": "Lanskap komuter lintas sungai antara New Taipei dan Taipei; pada jam sibuk pagi hari, puluhan ribu sepeda motor mengalir dari Sanchong menyusuri jalan layang Jembatan Taipei menuju Distrik Datong di Kota Taipei, membentuk fenomena \"air terjun sepeda motor\". Setelah perluasan jalur dan jalan layang pada tahun 1990-an, pertemuan arus lalu lintas dan sudut pandang tanjakan menciptakan pemandangan yang unik; di baliknya terdapat realitas lebih dari 14 juta sepeda motor terdaftar di seluruh Taiwan, kesenjangan harga properti antara New Taipei dan Taipei, serta rutinitas lintas sungai menuju pusat pekerjaan di pusat Kota Taipei. Arus baja ini tidak hanya menunjukkan keteraturan dan ketangguhan komuter kelas bawah, tetapi juga menyisakan tantangan: saat transisi hijau dan transportasi berbasis manusia didorong, bagaimana cara menjaga hak mobilitas berbiaya rendah bagi para pekerja.",
-    "city": "台北"
-  },
-  {
     "title": "Pohon Peneduh Jalan di Taiwan: Sebuah Jalan yang Dinamai dengan Pohon, dan Keputusan Beratus Tahun yang Tak Kunjung Usai",
     "lat": 25.035373,
     "lng": 121.5573,
@@ -15840,6 +15972,17 @@
     "city": "台北"
   },
   {
+    "title": "Kepala Distrik Pegunungan Suku Asli Kota Tingkat Provinsi: Kepala Terpilih Warga Distrik, Dana Alokasi Pemerintah Kota",
+    "lat": 24.988094,
+    "lng": 121.298494,
+    "category": "politics",
+    "region": "north",
+    "link": "/politics/indigenous-district-chief-system",
+    "lang": "zh-TW",
+    "desc": "Taiwan memiliki enam distrik yang kepalanya dipilih melalui pemungutan suara warga: Wulai, Fuxing, Heping, Maolin, Taoyuan, Namasia. Lima distrik setelah restrukturisasi kota dan kabupaten pada 2010, kepala distrik ditunjuk oleh walikota, hingga perbaikan undang-undang pada 2014 memulihkan pemilihan, sedangkan Fuxing sejak hari restrukturisasi sudah memiliki kepala terpilih. Urusan otonomi distrik tidak mencakup pajak dan utang publik, undang-undang menetapkan bahwa kota tingkat provinsi menghitung dan memberikan subsidi sumber dana otonomi. Dewan Perwakilan Rakyat (Legislative Yuan) pada 2025 mengubah rumus subsidi, pada akhir 2026, enam kepala distrik baru akan menjabat dengan rumus baru.",
+    "city": "桃園"
+  },
+  {
     "title": "Arus (Yangliu): Dari Istilah Ejekan Menjadi Brand Kampanye, dan 664.586 Suaranya",
     "lat": 25.029845,
     "lng": 121.559014,
@@ -15849,6 +15992,17 @@
     "lang": "zh-TW",
     "desc": "\"Yangliu\" (Arus) adalah sebutan diri dan brand kampanye para pendukung Shen Po-yang dalam pemilihan Walikota Taipei tahun 2026. Istilah ini awalnya bermuatan ejekan, namun menjadi viral di Threads setelah aksi menyapa warga di Pasar Malam Ningxia pada bulan Agustus; para pendukung menyebut diri mereka sebagai \"tetesan air kecil\" (Xiao Shuidi) dan membawa popularitas internet ke jalanan menggunakan pita, aksesori, serta sapu mobil. Pada 28 November, Shen Po-yang memperoleh 664.586 suara atau 45,69%, yang merupakan perolehan suara tertinggi kedua dalam sejarah pemilihan Walikota Taipei dari Partai Progresif Demokratik (DPP), meskipun tetap kalah dengan selisih 117.079 suara dari Chiang Wan-an yang terpilih kembali. Artikel ini merangkum bagaimana fenomena Yangliu terbentuk, bagaimana pihak Pan-Biru dan Pan-Hijau menafsirkannya, serta diskusi mengenai revisi undang-undang sumbangan politik yang dipicu oleh donasi melalui siaran langsung pasca-pemilu.",
     "city": "台北"
+  },
+  {
+    "title": "Penghitungan Ulang dan Verifikasi Suara: Bagaimana Kandidat yang Kalah Selisih Satu Suara Meminta Hakim Menghitung Kembali Suara",
+    "lat": 23.994835,
+    "lng": 121.598585,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "Kandidat yang kalah berkata \"Saya ingin verifikasi suara\", secara hukum ada tiga jalan: mengajukan penghitungan ulang dalam tujuh hari setelah pemungutan suara, mengajukan gugatan pembatalan pemilihan dalam lima belas hari setelah pengumuman, atau mengajukan gugatan pembatalan terpilih dalam enam puluh hari, masing-masing dengan pertanyaan yang berbeda. Pada akhir tahun 2026, penghitungan ulang untuk Bupati Yunlin dan Hualien tidak mengubah pemenang, namun satu kursi perwakilan warga di Xiangzhou, Changhua berganti orang. Perwakilan warga dapat menempuh jalan ini berkat putusan Mahkamah Konstitusi tahun 2023, karena Pasal 69 Undang-Undang Pemilihan dan Pemungutan Suara belum dimasukkan hingga saat ini.",
+    "city": "花蓮"
   },
   {
     "title": "Orang Korea di Taiwan: Dari Sekolah Korea di Kaohsiung hingga Jaringan Kehidupan Layar Ponsel",
@@ -15873,14 +16027,14 @@
     "city": "台北"
   },
   {
-    "title": "Diskusi Taiwan dan Energi Nuklir: Setelah 589 Opini Peninjauan PLTN Ketiga, Belum Ada Tolok Ukur untuk Konsensus Sosial",
+    "title": "Diskusi Taiwan dan Energi Nuklir: Setelah 589 Pendapat Peninjauan untuk Nuklir Ketiga, Belum Ada Tolok Ukur untuk Konsensus Sosial",
     "lat": 22.008612,
     "lng": 120.746435,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "Pada September 2026, Komisi Keamanan Nuklir mengajukan 589 opini peninjauan untuk menyetujui rencana pengoperasian kembali PLTN Ketiga oleh Taipower. Di dalam tiga syarat pengaktifan kembali, regulasi tidak menetapkan apa yang dimaksud dengan konsensus sosial. Referendum Kasus ke-22 yang dilakukan pada pemungutan suara 28 November dan diumumkan oleh Komisi Pemilihan Umum pada 4 Desember, memperoleh sekitar 7,43 juta suara setuju dan sekitar 4,56 juta suara tidak setuju; sebelum pemungutan suara, KMT ingin mengubah hampir 80% hasil jajak pendapat menjadi kebijakan, sementara Sekretaris Jenderal Fraksi DPP mengatakan bahwa mengaktifkan kembali segera setelah disetujui adalah tindakan yang \"terlalu terburu-buru\", dan 34 kelompok menyatakan hal tersebut tidak boleh dijadikan mandat untuk pengaktifan kembali.",
+    "desc": "Pada 28 November 2026, referendum ke-22 mengenai penghapusan konsep 'Tanah Air Bebas Nuklir' lolos dengan sekitar 7,43 juta suara setuju dan sekitar 4,56 juta suara tidak setuju. Dua belas hari kemudian, Eksekutif menyetujui draf amandemen Undang-Undang Dasar Lingkungan Hidup yang menghapus istilah 'Tanah Air Bebas Nuklir', serta mensyaratkan bahwa pengaktifan kembali tenaga nuklir harus mendapatkan pemahaman dan konsensus masyarakat; namun draf tersebut tidak merinci apa kriteria untuk mencapai hal itu. Komisi Keamanan Nuklir mengajukan 589 pendapat peninjauan pada bulan September dan menyetujui rencana pengoperasian kembali Nuklir Ketiga, yang masih akan melewati tiga tahap peninjauan berikutnya; sementara draf amandemen masih berada di Legislatif.",
     "city": "屏東"
   },
   {
@@ -16232,7 +16386,7 @@
     "region": "north",
     "link": "/ja/art/taiwanese-architecture",
     "lang": "ja",
-    "desc": "パイワン族やルカイ族の乾式石板屋は地震の揺れを受け流し、オランダ人は稜堡制で紅毛城を再建した。森山松之助は20棟以上の赤レンガ庁舎を残し、王大閎はハーバードでの訓練を現代建築の礎とした。台北101は660トンのダンパーで地震帯に立ち、黄声遠は宜蘭の田園に壁のない公共建築を建てた。400年にわたり原住民、オランダ人、日本人、漢人の営造の知恵がこの島で衝突し、ヴェネツィア・ビエンナーレはこれを「グローバル化の中で地方性を堅持する」と評した。",
+    "desc": "パイワン族やルカイ族の乾式石板屋は地震の揺れを逃れ、オランダ人は稜堡（りょうほ）を用いて紅毛城を再建した。森山松之助は20棟以上の赤レンガ庁舎を残し、王大閎はハーバードでの訓練を現代建築の礎とし、台北101は660トンのダンパーで地震帯に立ち向かう。そして黄声遠（ホァン・ションユエン）は宜蘭の田園に壁のない公共建築を建てた。400年にわたり、原住民、オランダ人、日本人、漢人の営造の知恵がこの島で衝突し、ヴェネツィア・ビエンナーレはこれを「グローバル化の中で地方性を堅持する」と評した。",
     "city": "台北"
   },
   {
@@ -16918,14 +17072,14 @@
     "city": "台北"
   },
   {
-    "title": "天燈：1820年の安否を知らせる信号、2019年の326キロの山林ゴミ、同じ平溪の人々が二つの身分を背負う",
+    "title": "天燈：1820年には安否を知らせる信号、2019年には326キロの山林ゴミ、同じ平渓の人々が背負う二つの顔",
     "lat": 25.033351,
     "lng": 121.735535,
     "category": "culture",
     "region": "north",
     "link": "/ja/culture/sky-lanterns-pingxi",
     "lang": "ja",
-    "desc": "1820年代、胡氏一族が十分寮で最初の安否を知らせる天燈を放った。200年後の2019年の元宵節、アメリカ人のボランティアが2時間で平溪鉄道周辺で326キロの天燈残骸を回収した。一方で稼ぎ、一方で被害を受け、一方で清掃する — 天燈協会の理事長は胡氏、家を焼かれた被害者も胡氏、老街の屋台を営む88歳の蔡ママと基隆河守護連盟の陳建志は同じ川の水を飲んでいる。2025年に自治条例が三読可決され、平溪の人々は祭りの転換への第四つの道を模索している。",
+    "desc": "1820年代、胡氏一族が十分寮で初めて安否を知らせる天燈を放ちました。その200年後の2019年元宵節、アメリカ人ボランティアが平渓鉄道の周辺で2時間のうちに326キロもの天燈の残骸を回収しました。利益を得ながらも損失を出し、そして清掃する――天燈協会の理事長の姓は胡であり、家を焼失した被害者の姓もまた胡です。老街の露店商である88歳の蔡ママと、基隆河守護連盟の陳建志は同じ川の水を飲んでいます。2025年に自治条例が三読通過し、平渓の人々は祭典転換に向けた第四の道を模索しています。",
     "city": "新北"
   },
   {
@@ -17600,6 +17754,17 @@
     "city": "南投"
   },
   {
+    "title": "国家基金：買い支えを停止した日、株はまだ手元に残っていることが多い",
+    "lat": 25.039316,
+    "lng": 121.561344,
+    "category": "economy",
+    "region": "north",
+    "link": "/ja/economy/national-financial-stabilization-fund",
+    "lang": "ja",
+    "desc": "2025年4月の株式市場の大暴落時、午前4時過ぎ、PTT（台湾の掲示板）ではまだ起きている人々が、相場が持ちこたえられるかどうかを互いに問い合わしていました。彼らは信用取引で株を購入しており、さらに下落すれば追証が発生し、さもなければ株を強制的に売却されることになります。あの時、国家基金も市場に介入しましたが、それも借りた資金によるものでした。しかし、彼らにはじっくりと待つ余裕があります。2008年の金融危機では、買い支えを停止した年の年末時点でNT$44億の含み損を抱えていましたが、その後618日目にようやくすべて売り切りました。同じように借金をして運用しているのに、なぜ彼らは待ち続けることができるのでしょうか？",
+    "city": "台北"
+  },
+  {
     "title": "NET：輸出在庫から国民のワードローブへ、最も謎に包まれた台湾ローカルアパレルブランド",
     "lat": 25.130278,
     "lng": 121.738961,
@@ -18102,7 +18267,7 @@
     "region": "north",
     "link": "/ja/food/braised-pork-rice",
     "lang": "ja",
-    "desc": "眷村（クンチュン）の台所から国民食へと発展したルーローハンは、台湾庶民の食の記憶を象徴する存在です。北部では「ルーローハン」、南部では「ロウツァオファン」と呼ばれ、調理法や切り方、味付けも異なります。2011年にミシュランガイド英語版が山東料理起源と誤訳したことで正名運動が巻き起こり、その地位は不動のものとなりました。",
+    "desc": "ストリートフードから国民食へと進化したルーローハンは、台湾庶民の食の記憶を象徴する存在です。北部では「ルーローハン」、南部では「肉燥飯（ロウツァオファン）」と呼ばれ、調理法や包丁さばき、味付けも異なります。その名称を巡る南北論争の背景には、料理技法の分化があります。2011年にミシュランガイド英語版で中国・山東省起源と誤記された際、台北市政府は名称の正当性を訴えました。",
     "city": "台北"
   },
   {
@@ -19085,14 +19250,14 @@
     "city": "新北"
   },
   {
-    "title": "台湾地図の読み方：サツマイモから衛星までの四百年",
+    "title": "台湾の地図を読み解く：サツマイモから衛星まで、400年の軌跡",
     "lat": 24.45454,
     "lng": 118.373811,
     "category": "geography",
     "region": "islands",
     "link": "/ja/geography/how-to-read-the-taiwan-map",
     "lang": "ja",
-    "desc": "1554年、一人のポルトガル製図師が八枚の羊皮紙に「I. Fremosa」と呼ばれる曖昧な島を描いた。彼は一度もその島に足を踏み入れていない。470年後、Google Mapsに表示される台湾の形は、あなたがどの国にいるかによって変わる。これは技術の問題ではなく、政治の問題である。",
+    "desc": "1554年、あるポルトガル人の製図師が8枚の羊皮紙に「I. Fremosa」という曖昧な島を描いた。彼は一度もその島を踏んだことはなかった。470年後、Googleマップに表示される台湾の姿は、あなたがどの国にいるかによって異なる。これは技術の問題ではなく、政治の問題である。",
     "city": "金門"
   },
   {
@@ -22869,14 +23034,14 @@
     "city": "高雄"
   },
   {
-    "title": "呱吉：「里長選戰」企劃から「上班不要看」終了まで、政治実験が残したもの",
+    "title": "グアジ： 「里長選挙」企画から「上班不要看」の活動休止まで、政治実験が残したもの",
     "lat": 25.027856,
     "lng": 121.559962,
     "category": "people",
     "region": "north",
     "link": "/ja/people/froggy-chiu",
     "lang": "ja",
-    "desc": "呱吉は、本来リアリティ番組として撮る予定だった里長選企劃を、ネットから議会へと踏み込む「民主主義の開箱（アンボクシング）」へと推し進めた。彼の物語はネット有名人の参政だけでなく、個人の魅力がいかに公共的コミュニケーションへと変容し、一つのコンテンツチームが流量・政治的表明・組織コストの狭間で消耗していったかをも描く。",
+    "desc": "リアリティショーを目指した「里長選挙」企画を、ネットから議会へと踏み出す民主主義の「開封（アンボクシング）」へと進化させたグアジ。彼の物語は、インフルエンサーの政界進出だけでなく、個人の魅力がいかに公共コミュニケーションへと変容し、コンテンツチームがトラフィック、政治的表明、組織コストの間でいかに消耗していくかを描いている。",
     "city": "台北"
   },
   {
@@ -23309,14 +23474,14 @@
     "city": "彰化"
   },
   {
-    "title": "鄭成功（ていせいこう／チェン・チョンゴン）",
+    "title": "鄭成功（てい・せいこう）",
     "lat": 23.004392,
     "lng": 120.227117,
     "category": "people",
     "region": "south",
     "link": "/ja/people/koxinga",
     "lang": "ja",
-    "desc": "中日混血の海賊の息子として生まれ、16年間清に抗い、9か月で台湾を攻略し、5か月で建国した後、37歳で暴死した——その名は今も4つの政権に取り合われている",
+    "desc": "日中混血の海賊の子として生まれ、16年間の抗清、9ヶ月間の台湾征服、5ヶ月間の建国を経て37歳で急逝――彼の名は今なお4つの政権によって異なる解釈がなされている。",
     "city": "台南"
   },
   {
@@ -23394,6 +23559,17 @@
     "link": "/ja/people/lala-hsu-singer",
     "lang": "ja",
     "desc": "看護師から転身したシンガーソングライター。2008年に病院の仕事を辞め、家族に内緒で『超級星光大道』第3シーズンに応募し、オーディション時に台中への帰りの切符を買うところだったが、最終的に優勝を果たした。『身騎白馬』で歌仔戯の唱法をオーディションの舞台に取り入れ、2018年に『心裡學』で金曲賞最優秀国語女性歌手賞と最優秀国語アルバム賞を受賞。2022年、2023年には最優秀シングルプロデューサー賞と最優秀作曲家賞を相次いで獲得し、評価される人生を少しずつ自分のテーマへと書き換えてきた。",
+    "city": "台北"
+  },
+  {
+    "title": "李登輝",
+    "lat": 25.030031,
+    "lng": 121.557759,
+    "category": "people",
+    "region": "north",
+    "link": "/ja/people/lee-teng-hui",
+    "lang": "ja",
+    "desc": "農業経済学者から中華圏初の民主的指導者へ、対照的な人生",
     "city": "台北"
   },
   {
@@ -23639,14 +23815,14 @@
     "city": "台中"
   },
   {
-    "title": "劉銘傳：台湾で最初の電灯を灯し、権力と論争の中で駆け抜けた近代化の先駆者",
+    "title": "劉銘傳（りゅう・めいでん）：台湾に最初の灯をともした、権力と論争の中で駆け抜けた近代化の先駆者",
     "lat": 25.027009,
     "lng": 121.558138,
     "category": "people",
     "region": "north",
     "link": "/ja/people/liu-mingchuan",
     "lang": "ja",
-    "desc": "塩の密売人の息子から台湾初代巡撫へ。劉銘傳は在任6年間で鉄道と郵政を推進し、台北城内で大清帝国初の電灯を灯した。しかし、「撤基援滬」の戦略的決断と強引な理蕃・清賦政策は、歴史に深い議論と影を残した。",
+    "desc": "塩商の息子から台湾初の巡撫へ。劉銘傳が台湾に滞在した6年間は、鉄道や郵便を推進しただけでなく、台北の街に大清帝国で最初の電灯を灯しました。しかし、「基隆を放棄し滬尾を援護する」という戦略的決断や、急進的な理蕃・徴税政策は、歴史の中に深い議論と影を残しています。",
     "city": "台北"
   },
   {
@@ -23936,14 +24112,14 @@
     "city": "台北"
   },
   {
-    "title": "邵友濂：劉銘伝の光環の後の守成者、そして台北省会の真の定錨",
+    "title": "邵友濂（しょう・ゆうれん）：劉銘傳の光芒に隠れた守成者、そして台北省会の真の定着",
     "lat": 25.040493,
     "lng": 121.559472,
     "category": "people",
     "region": "north",
     "link": "/ja/people/shao-you-lian",
     "lang": "ja",
-    "desc": "彼は歴史によって「新政を終結させた」罪人と烙印を押されたのか、それとも清代台湾で最も実務的な財政の守門人だったのか？ 劉銘伝の大規模土木事業の後に就任した邵友濂は、極めて逼迫した財政の中で台北から新竹までの鉄道を完成させ、台湾省会を正式に台北に定錨させ、後世に難解な議論を残した：守成とは果たして退歩なのか、それとも現実により沿ったもう一つの統治なのか。",
+    "desc": "彼は「新政を終わらせた」罪人なのか、それとも清代台湾における最も現実的な財政の番人だったのか。劉銘傳による大規模な建設事業の後、極度の財政難の中で邵友濂は台北から新竹に至る鉄道を完成させ、台湾の省会を正式に台北へと定着させた。彼は後世に「守成とは退歩なのか、それとも現実的な統治の別形態なのか」という難解な議論を残している。",
     "city": "台北"
   },
   {
@@ -23969,14 +24145,14 @@
     "city": "台中"
   },
   {
-    "title": "施琅：鄭氏部将から清軍主将へ――台湾の去就を独断で決めることはできなかった",
+    "title": "施琅（しこう）：鄭氏の部将から清軍の主将へ、台湾の留保を独断では決められなかった男",
     "lat": 23.564724,
     "lng": 119.58552,
     "category": "people",
     "region": "islands",
     "link": "/ja/people/shi-lang-admiral",
     "lang": "ja",
-    "desc": "1683年澎湖海戦で施琅が率いる清軍が鄭氏水師を破ったが、鄭成功の麾下から清廷へと転じたこの将軍が残した真の論争は戦場だけでなく、台湾を残す価値があるのか、誰がこの歴史を書く権利を持つのかという点にもある。",
+    "desc": "1683年の澎湖海戦において、施琅は清軍を率いて鄭氏水師を撃破しました。しかし、鄭成功の配下から清朝へと転じたこの将軍が残した真の論争は、戦場だけでなく「台湾を留める価値があるか」、そして「誰がその歴史を記す権利を持つのか」という点にあります。",
     "city": "澎湖"
   },
   {
@@ -24068,14 +24244,14 @@
     "city": "新竹"
   },
   {
-    "title": "孫運璿：暗闇から台湾を照らしたエンジニア首相",
+    "title": "孫運璿（そん・うんせん）：暗闇の中に台湾の光を灯したエンジニア院長",
     "lat": 25.037121,
     "lng": 121.565746,
     "category": "people",
     "region": "north",
     "link": "/ja/people/sun-yun-suan",
     "lang": "ja",
-    "desc": "戦後の廃墟の中で5か月で復電を成し遂げた奇跡から、半導体産業への投資という先見の明まで、孫運璿は技術者としての実直さと清廉さで、台湾の近代化の基盤を築きました。",
+    "desc": "戦後の廃墟における5ヶ月間の復電奇跡から、半導体産業への先見的な投資まで。孫運璿はエンジニアとしての実務能力と清廉さをもって、台湾近代化の礎を築いた。",
     "city": "台北"
   },
   {
@@ -24088,6 +24264,17 @@
     "lang": "ja",
     "desc": "台湾初のバドミントン世界ランキング1位。1994年、高雄市前鎮区に生まれる。7歳でラケットを握り、12歳で台湾史上最年少のバドミントンA級選手となった。2016年に初めて世界ランク1位に登り詰め、2022年には世界ランク1位の保持期間が累計214週に達し、女子シングルス史上最長記録を樹立した。キャリアを通じて世界ツアーで32回の優勝、全英オープンで3度の優勝を果たしている。2021年の東京オリンピックでは銀メダルを獲得。多彩なプレーと73%を超える勝率により、国際的なバドミントン界における台湾の地位を再定義した選手です。",
     "city": "高雄"
+  },
+  {
+    "title": "金城武：警察223、諸葛亮、そして池上の名を冠したあの木",
+    "lat": 23.120176,
+    "lng": 121.222531,
+    "category": "people",
+    "region": "east",
+    "link": "/ja/people/takeshi-kaneshiro",
+    "lang": "ja",
+    "desc": "1973年に台湾で生まれ育った金城武は、炭酸飲料の広告やレコードからキャリアをスタートさせ、後に『恋する惑星』の警察223や『赤壁』の諸葛亮となりました。彼は、会社の人から「曲を書くのをやめてくれないか」と聞かれたことや、王家衛監督が一日一枚しか紙をくれなかったこと、ゲーム『鬼武者』の開発時に自らのパートを自ら作り直したことなどを語っています。また、池上の農家で牛を繋ぐために使われていた茄苳（カシア）の木までもが、彼の名にちなんで呼ばれるほどです。「金城武」という三文字について、彼はそれが人々によって作り上げられたイメージであると述べています。",
+    "city": "台東"
   },
   {
     "title": "唐新民（とう・しんみん）：316票の後、彼は再び台北市長選戦へ",
@@ -24651,14 +24838,14 @@
     "city": "高雄"
   },
   {
-    "title": "直轄市山地原住民区長：2014年昇格改正法で維持された民選自治職",
+    "title": "直轄市の山地原住民区長：住民が選出する首長、市から配分される予算",
     "lat": 22.627295,
     "lng": 120.301969,
     "category": "politics",
     "region": "south",
     "link": "/ja/politics/indigenous-district-chief-system",
     "lang": "ja",
-    "desc": "2014年12月25日、桃園が直轄市に昇格したその日、復興日、復興郷の郷長は民選の地位を失おうとしていた。昇格の副作用は原住民族の自治を剥奪することだった。立法院は緊急で「地方制度法」を改正し、「直轄市山地原住民区」という新たな地位を新設。六都（六大直轄市）管内のすべての旧山地郷において、区長と区民代表の民選を継続させた。全国に6つ、タイヤル族、ブヌン族、ツォウ族、ルカイ族、客家、閩南が混住する山林部落を対象とする。これは憲法増修条文の「積極的に原住民族文化を維持・発展させる」という規定が地方制度面において具体化されたものである。",
+    "desc": "台湾では6つの区の区長が住民投票によって選出されています：烏来、復興、和平、茂林、桃源、那瑪夏。2010年の県市改制後、5つの区では区長が市長による任命制となりましたが、2014年の法改正により選挙制が復活しました。なお、復興については改制当日から民選の区長が存在しています。区の自治事項には税金や公的債務は含まれず、法律により直轄市が自治財源として補助を行うことになっています。立法院が2025年に補助の算出式を変更したため、2026年末には新しく就任する6名の区長が新しい算出式のもとで始動することになります。",
     "city": "高雄"
   },
   {
@@ -24673,14 +24860,14 @@
     "city": "台北"
   },
   {
-    "title": "九合一選挙とは？9つの職位、4度の昇格、30年の地方自治進化史",
+    "title": "九合一選挙とは？ 9つの職位、4度の昇格、30年の地方自治進化史",
     "lat": 25.035219,
     "lng": 121.571996,
     "category": "politics",
     "region": "north",
     "link": "/ja/politics/nine-in-one-elections-explained",
     "lang": "ja",
-    "desc": "九合一選挙は、9種類の地方公職が同日に投票されるものです：直轄市長、直轄市議員、県市長、県市議員、郷鎮市長、郷鎮市民代表、山地原住民区長、区民代表、村里長。任期はいずれも4年です。2026年の投票日は11月28日（土）、午前8時から開始され、投票時間は中央選挙委員会の公告に準じます。この体制が形作られたのは2014年で、台北・高雄の直轄市昇格、五都（五つの直轄市）、桃園の昇格、そして直轄市長の民選が30年かけて積み重ねられた結果です。",
+    "desc": "九合一選挙は9種類の地方公職が同日に投票されるものです：直轄市長、直轄市議員、県市長、県市議員、郷鎮市長、郷鎮市民代表、山地原住民区長、区民代表、村里長。任期はいずれも4年。2026年の投票日は11月28日（土）、午前8時開始、投票時間は中央選挙委員会の告示によります。この枠組みが形作られたのは2014年で、台北・高雄の昇格、五都昇格、桃園昇格、直轄市長民選が30年かけて積み重ねられた結果です。",
     "city": "台北"
   },
   {
@@ -24704,6 +24891,17 @@
     "lang": "ja",
     "desc": "2015年の蔡正元（ツァイ・ジョンユエン）氏の罷免案は97.22%の賛成を得ながら、投票率が24.98%だったため留任となりました。2016年の法改正で「2分の1かつ2分の1」という高い壁が撤廃され、韓国瑜（ハン・グオユー）氏、王浩宇（ワン・ハオユー）氏、陳柏惟（チェン・ボウェイ）氏が相次いで罷免されました。台湾の罷免権は1947年の憲法に記されており、その実効性は「提議1%、連署10%、そして4分の1」という閾値の配分とコストによって決まります。",
     "city": "台中"
+  },
+  {
+    "title": "再集計と開票検査：1票差の落選者、どうすれば裁判官に再度票を数えてもらえるか",
+    "lat": 23.996335,
+    "lng": 121.596513,
+    "category": "politics",
+    "region": "east",
+    "link": "/ja/politics/taiwan-election-recount",
+    "lang": "ja",
+    "desc": "落選者が「開票検査を求める」と言ったとき、法律上には3つの道がある：投票後7日以内に再集計を申し立てる、公告後15日以内に選挙無効の訴えを提起する、または60日以内に当選無効の訴えを提起する。それぞれ異なる問題を問うものだ。2026年末、雲林県知事と花蓮県知事の再集計ではいずれも当選者が変わらなかったが、彰化県渓州郷の鄉民代表1議席で当選者が入れ替わった。鄉民代表がこの道を進めるのは、憲法裁判所の2023年判決によるものだ。公職選挙法第69条にはいまだに盛り込まれていない。",
+    "city": "花蓮"
   },
   {
     "title": "台湾総統のペット：官邸の権威的な狼犬から「ファーストキャット」による社会共鳴まで",
@@ -25333,6 +25531,17 @@
     "city": "新北"
   },
   {
+    "title": "台湾初の本土ジカ：デング熱通報検体、追加検査で見つかったウイルス",
+    "lat": 24.142336,
+    "lng": 120.674618,
+    "category": "society",
+    "region": "central",
+    "link": "/ja/society/taiwan-first-local-zika-case",
+    "lang": "ja",
+    "desc": "2026年12月17日、疾病管制署が台湾初の本土ジカ確定症例を発表。病院が通報したのはデング熱などの感染症だったが、検査機関が恒例の追加検査を行ったことでジカが検出された。疾病管制署によればこの手順は2003年から実施されている。防疫担当者は接触者の検体採取、ウイルス配列の比対、溜まり水容器の調査を行い、台中のある歩道には期限付きの公告が掲示された。12月22日までに、人・ウイルス配列・蚊の3つの手がかりはいずれも感染源を特定しておらず、疾病管制署も答えを公表していない。",
+    "city": "台中"
+  },
+  {
     "title": "台湾の5年生から9年生：30年使い古された「ストロベリー族」というレッテルと、傾斜し続けるエスカレーター",
     "lat": 25.039609,
     "lng": 121.566729,
@@ -25388,14 +25597,14 @@
     "city": "高雄"
   },
   {
-    "title": "台湾の同性婚とジェンダー平等",
+    "title": "台湾の同性婚とジェンダー平等：祁家威が30年間の拒絶を経て、最後に証人欄に署名した日",
     "lat": 25.030348,
     "lng": 121.56767,
     "category": "society",
     "region": "north",
     "link": "/ja/society/taiwan-marriage-equality-lgbtq-rights",
     "lang": "ja",
-    "desc": "戒厳期に拘束された当事者からアジア初の同婚法まで、祁家威（き・かいび）氏による33年間の請願、公証、訴訟が、いかにして台湾に「婚姻」の再定義をもたらしたのかを記します。",
+    "desc": "1986年、祁家威は20杯のジュースを注文し、台北のマクドナルドで自分が同性愛者であること、そして同性婚を勝ち取ることを宣言しました。その後、立法院、法務部、公証役場、戸籍事務所から次々と拒絶されました。2017年、憲法法庭は解釈番号第748号の理由書の中でこれらの訴えを振り返り、民法が同性間の結婚を保障していない部分は違憲であると宣告しました。翌年の国民投票では、有効票の72%が民法の婚姻を男女間に限定することに賛成しましたが、立法院は最終的に特別法を制定しました。登録が開始された日、彼は他人のために証人として署名を行いました。",
     "city": "台北"
   },
   {
@@ -25410,14 +25619,14 @@
     "city": "台北"
   },
   {
-    "title": "台湾と核エネルギーに関する議論：核三廠の589項の審査意見を経て、社会的な合意形成にはまだ明確な基準がない",
+    "title": "台湾と核エネルギーを巡る議論：核三廠の589項の審査意見を経て、社会的な合意形成にはまだ明確な基準がない",
     "lat": 22.005022,
     "lng": 120.747938,
     "category": "society",
     "region": "south",
     "link": "/ja/society/taiwan-nuclear-debate",
     "lang": "ja",
-    "desc": "2026年9月、核安会は589項の審査意見を提示し、台電による核三廠の再稼働計画を承認しました。再稼働の3条件において、どのような状態が社会的な合意形成と言えるのかについては、法規制に明記されていません。11月28日に投票が行われた第22号公報は、12月4日に中央選挙委員会によって通過が公告され、賛成約743万票、反対約456万票となりました。投票前、国民党は世論調査の約8割の結果を政策に反映させようとしましたが、民進党団の幹事長は「通過したからといってすぐに再稼働するのは早すぎる」と述べ、34の団体はこれを再稼働の授権として扱うべきではないと主張しています。",
+    "desc": "2026年11月28日、「脱原発国家」を廃止する第22号公投は、賛成約743万票、反対約456万票で可決されました。その12日後、行政院は環境基本法の改正案を通過させ、「脱原発国家」の文言を削除しました。しかし、原発の再稼働には国民の理解と合意が必要であると定めているものの、どのような状態が「合意」にあたるのかについては草案に明記されていません。核安会は9月に589項の審査意見を提示し、核三廠の再稼働計画を承認しましたが、その後にも3段階の審査が控えています。現在、改正案は立法院に提出されています。",
     "city": "屏東"
   },
   {
@@ -26244,6 +26453,17 @@
     "lang": "ko",
     "desc": "1820년대, 호(胡) 씨 가문이 십분료(十分寮)에서 평안을 알리는 첫 번째 천등을 띄웠다. 200년 후인 2019년 원절(元宵節), 미국 자원봉사자들이 2시간 동안 평계 철도 주변에서 326킬로그램의 천등 잔해를 수거했다. 벌기도 하고, 손해도 보고, 치우기도 한다 — 천등 협회 이사장은 호 씨이고, 집이 불탄 피해자도 호 씨이며, 오래된 거리 노점상 88세 채(蔡) 할머니와 기륜하(基隆河) 수호 연맹 천젠즈(陳建志)는 같은 시냇물을 마신다. 2025년 자치 조례가 삼독을 통과하고, 평계 사람들은 축제 전환의 네 번째 길을 시도하고 있다.",
     "city": "新北"
+  },
+  {
+    "title": "대만 화전(花磚): 일본인은 욕실에 붙였고, 대만인은 지붕 위에 올렸다",
+    "lat": 24.750435,
+    "lng": 121.757678,
+    "category": "culture",
+    "region": "north",
+    "link": "/ko/culture/taiwan-flower-tiles",
+    "lang": "ko",
+    "desc": "2025년, 가오슝 린위안의 한 노후 주택이 철거될 예정인 가운데, 기술자가 30cm 두께의 시멘트 벽에서 여덟 점의 타일 그림을 떼어냈다. 일제강점기 시절의 화전은 대부분 일본 공장에서 구워졌으며, 일본에서는 주로 욕실과 목욕탕에 사용되었으나 대만에서는 지붕 마루, 문틀, 외벽 등에 붙여졌다. 학자 호리코메 켄지는 마을 공동체에서 타일을 구매한 이들이 주로 새로 부를 쌓은 가문들이라는 점을 발견했다. 공장이 가동을 중단한 후, 타일은 노후 주택과 함께 남겨졌다. 이를 보존할지 여부는 집집마다 협의를 거쳐 결정해야 한다.",
+    "city": "宜蘭"
   },
   {
     "title": "황금시대의 여운: 맹신호부터 플라스틱 컵까지, 대만의 차가 바꾼 100년의 용기",
@@ -27192,6 +27412,17 @@
     "city": "台北"
   },
   {
+    "title": "재검표와 개표 검증: 단 한 표 차이로 낙선한 사람이 판사에게 다시 표를 세어달라고 요청하는 방법",
+    "lat": 23.989515,
+    "lng": 121.596997,
+    "category": "politics",
+    "region": "east",
+    "link": "/ko/politics/taiwan-election-recount",
+    "lang": "ko",
+    "desc": "낙선자가 \"개표를 검증하겠다\"고 말할 때 법적으로는 세 가지 길이 있습니다. 투표 후 7일 이내에 재검표를 신청하거나, 공고 후 15일 이내에 선거 무효 소송을 제기하거나, 혹은 60일 이내에 당선 무효 소송을 제기하는 것으로 각각 질문의 성격이 다릅니다. 2026년 말, 운림(윈린)과 화롄(화롄) 현장의 재검표 결과는 모두 기존 인물이 유지되었으나, 창화(장화) 시저우향의 향민 대표 한 자리는 주인이 바뀌었습니다. 향민 대표가 이 길을 걸을 수 있었던 것은 2023년 헌법재판소의 판결 덕분이며, 선거법 제69조는 아직 법전에 반영되지 않은 상태입니다.",
+    "city": "花蓮"
+  },
+  {
     "title": "국가 주택과 주거 정의: 정부가 지은 저렴한 주택은 결국 누구의 자산 사다리가 되었나",
     "lat": 25.03989,
     "lng": 121.56943,
@@ -27322,6 +27553,17 @@
     "lang": "zh-TW",
     "desc": "Na década de 1820, a família Hu soltou a primeira lanterna do céu em Shifenliao para avisar que estava tudo bem. 200 anos depois, no Festival de Yuanxiao de 2019, voluntários americanos recolheram 326 kg de destroços em duas horas. Entre ganhar, pagar e limpar — o presidente da Associação de Lanternas do Céu e a vítima cujas casas foram queimadas têm o mesmo sobrenome; a vendedora idosa Cai e o ativista Chen Beihai bebem da mesma água. Em 2025, a aprovação da lei autônoma marca a quarta via de transformação do festival.",
     "city": "新北"
+  },
+  {
+    "title": "Azulejos decorativos de Taiwan: no Japão, vão para o banheiro; em Taiwan, vão para o cume do telhado",
+    "lat": 24.75521,
+    "lng": 121.757853,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "Em 2025, uma casa antiga em Linyuan, Kaohsiung, seria demolida; um mestre removeu oito painéis de azulejos de uma parede de cimento de trinta centímetros de espessura. Na era do domínio japonês, a maioria dos azulejos decorativos era fabricada em fábricas japonesas; no Japão, eram usados principalmente em banheiros e casas de banho públicas, mas em Taiwan eram aplicados no cume do telhado, nas molduras das portas e nas paredes externas. O acadêmico Kenji Horikomi observou nas comunidades que os compradores dos azulejos eram principalmente famílias que haviam enriquecido recentemente. Após o encerramento das fábricas, os azulejos permaneceram com as casas antigas; hoje, a decisão de preservá-los ou não deve ser negociada casa a casa.",
+    "city": "宜蘭"
   },
   {
     "title": "Ecos da Era de Ouro: De potes Mengchen a copos de plástico, o chá taiwanês trocou de recipiente em cem anos",
@@ -27852,6 +28094,17 @@
     "city": "台北"
   },
   {
+    "title": "Recrutamento e Verificação de Votos: Como um candidato derrotado por apenas um voto pode pedir ao juiz para contar os votos novamente",
+    "lat": 23.996135,
+    "lng": 121.609917,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "Quando um candidato derrotado diz \"Quero a verificação dos votos\", existem três caminhos legais: solicitar uma recontagem de votos dentro de sete dias após a votação; apresentar uma ação de nulidade eleitoral dentro de quinze dias após o anúncio; ou apresentar uma ação de nulidade de eleição dentro de sessenta dias, cada uma abordando questões diferentes. No final de 2026, as recontagens para os cargos de magistrado em Yunlin e Hualien não alteraram os vencedores, mas um assento de representante comunitário em Xizhou, Changhua, mudou de mãos. O fato de um representante comunitário poder seguir este caminho deve-se à decisão do Tribunal Constitucional de 2023, uma vez que o Artigo 69 da Lei Eleitoral e de Campanhas ainda não foi incorporado.",
+    "city": "花蓮"
+  },
+  {
     "title": "Habitação Social e Justiça Habitacional: Quem realmente se beneficia da valorização dos imóveis subsidiados pelo governo?",
     "lat": 25.030837,
     "lng": 121.557668,
@@ -27929,6 +28182,17 @@
     "city": "台東"
   },
   {
+    "title": "Тайваньские декоративные плитки: японцы клеили их в ванных комнатах, тайваньцы — на коньках крыш",
+    "lat": 24.755251,
+    "lng": 121.746853,
+    "category": "culture",
+    "region": "north",
+    "link": "/culture/taiwan-flower-tiles",
+    "lang": "zh-TW",
+    "desc": "В 2025 году в Линьюаньском районе Каосюня собирались сносить старый дом, и мастер снял восемь плиточных картин со стены из бетона толщиной тридцать сантиметров. В период японского правления декоративные плитки в основном производились на японских заводах: в Японии их клеили преимущественно в ванных комнатах и общественных банях, а на Тайване их стали наносить на коньки крыш, дверные косяки и внешние стены. Ученый Хори Коми Кэндзи заметил в поселении, что плитку покупали в основном недавно разбогатевшие семьи. После остановки производства плитка осталась вместе со старыми домами, а сегодня вопрос о том, оставлять ли её, решается по отдельности с каждой семьёй.",
+    "city": "宜蘭"
+  },
+  {
     "title": "Культура тайваньских исторических улиц и торговые кварталы",
     "lat": 24.049916,
     "lng": 120.432971,
@@ -27949,6 +28213,17 @@
     "lang": "zh-TW",
     "desc": "История 150 лет трансформации сосудов тайваньского чая: от чайника Мэнциня в эпоху Цин до пластикового стакана в современных кафе. Эта земля всегда превращает иностранное в свой собственный вкус.",
     "city": "南投"
+  },
+  {
+    "title": "Традиционные ремесла Тайваня и нематериальное культурное наследие: системное признание пришло, а учеников уже нет",
+    "lat": 24.406863,
+    "lng": 120.750814,
+    "category": "culture",
+    "region": "central",
+    "link": "/culture/traditional-crafts-intangible-cultural-heritage",
+    "lang": "zh-TW",
+    "desc": "В декабре 2022 года Министерство культуры включила 87-летнего Туйшуйсыфу Су Цинляна из Каосюн в список «Живых национальных сокровищ», через полгода он скончался. Тайвань лишь в 2005 году внесла «важных хранителей традиционных ремесел» в Закон о культурных ценностях, на 50 лет позже Японии и на 43 года позже Южной Кореи. К тому времени, когда система наконец заработала, институт ученичества уже рухнул в процессе индустриализации 1970‑1980‑х годов — среди более чем 600 традиционных мастеров лицам моложе 50 лет «всего лишь единицы». Чем длиннее список, тем меньше тех, кто может учить.",
+    "city": "苗栗"
   },
   {
     "title": "Тароку: в 2004 году вернули название народа, но триста старых поселений всё ещё нужно пройти вновь",
@@ -28391,6 +28666,17 @@
     "city": "台北"
   },
   {
+    "title": "Пересчет и проверка голосов: как проигравшему из-за одного голоса добиться от судьи повторного подсчета",
+    "lat": 23.996296,
+    "lng": 121.599118,
+    "category": "politics",
+    "region": "east",
+    "link": "/politics/taiwan-election-recount",
+    "lang": "zh-TW",
+    "desc": "Когда проигравший заявляет «я требую проверки голосов», у него есть три пути с точки зрения закона: подать ходатайство о пересчете голосов в течение семи дней после голосования, подать иск о признании выборов недействительными в течение пятнадцати дней после объявления результатов или подать иск о признании избрания недействительным в течение шестидесяти дней; каждый путь подразумевает решение разных вопросов. В конце 2026 года пересчет голосов на выборах глав округов Юньлинь и Хуалянь не привел к смене власти, однако один представитель сельского совета в поселке Сичжоу уезда Чжанхуа сменился. Возможность для представителей сельских советов использовать этот путь стала возможной благодаря решению Конституционного суда 2023 года, поскольку поправки к статье 69 Закона о выборах и отстранении от должностей до сих пор не внесены в закон.",
+    "city": "花蓮"
+  },
+  {
     "title": "Китайский Тайбэй: тот самый входной билет, который пускает Тайвань на арену, но не позволяет напечатать на нём своё имя",
     "lat": 25.039471,
     "lng": 121.567377,
@@ -28435,14 +28721,14 @@
     "city": "台北"
   },
   {
-    "title": "Дискуссии о ядерной энергии на Тайване: после 589 замечаний по проверке станции Лоушу, в обществе всё еще нет единого критерия социального консенсуса",
+    "title": "Дискуссии о ядерной энергии на Тайване: после 589 замечаний по проекту АЭС «Фусин» у общества всё еще нет единого критерия общественного консенсуса",
     "lat": 22.012252,
     "lng": 120.738972,
     "category": "society",
     "region": "south",
     "link": "/society/taiwan-nuclear-debate",
     "lang": "zh-TW",
-    "desc": "В сентябре 2026 года Комиссия по ядерной безопасности выдвинула 589 замечаний в рамках проверки плана Taipower по перезапуску атомной электростанции Лоушу. В трех условиях возобновления работы не прописано в законодательстве, что именно общество считает консенсусом. По результатам референдума №22, голосование по которому состоялось 28 ноября и был официально утвержден Центральной избирательной комиссией 4 декабря, за «за» проголосовали около 7,43 млн человек, против — около 4,56 млн. До голосования партия Гоминьдан стремилась превратить почти 80% рейтинга в политическую стратегию, в то время как секретарь фракции Демократической прогрессивной партии заявил, что объявление о перезапуске сразу после утверждения — это «слишком поспешный шаг», а 34 группы заявили, что результаты не должны служить мандатом на возобновление работы станции.",
+    "desc": "28 ноября 2026 года 22-й референдум против концепции «Тайвань — территория без ядерной энергии» был принят: около 7,43 млн голосов «за» и около 4,56 млн голосов «против». Двенадцать дней спустя Исполнительный Юань одобрил проект поправок к Основному закону об охране окружающей среды, исключив формулировку «территория без ядерной энергии» и указав, что возобновление использования ядерной энергетики должно получить понимание и консенсус общественности, однако в проекте не прописано, что именно считать таким консенсусом. В сентябре Комиссия по ядерной безопасности представила 589 замечаний и утвердила план перезапуска АЭС «Фусин», после чего последуют еще три этапа проверки; законопроект всё еще находится на рассмотрении в Законодательном Юане.",
     "city": "屏東"
   },
   {

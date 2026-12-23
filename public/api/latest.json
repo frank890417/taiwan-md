@@ -1,280 +1,334 @@
 {
-  "_generated": "2026-12-22T22:05:08.426Z",
+  "_generated": "2026-12-23T22:04:53.197Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
       {
-        "title": "台灣首例本土茲卡：通報登革熱的檢體，多驗一項才看見的病毒",
-        "desc": "2026 年 12 月 17 日，疾管署公布台灣首例本土茲卡確定病例。醫院通報的是登革熱等傳染病，實驗室照例多驗一項，才驗出茲卡，疾管署說這道手續從 2003 年就開始做。防疫人員接著採檢接觸者、比對病毒序列、翻找積水容器，台中一條步道也貼出有期限的公告。截至 12 月 22 日，三條線索都還沒有指到感染源，疾管署也沒有公布答案。",
-        "category": "society",
-        "href": "/society/%E5%8F%B0%E7%81%A3%E9%A6%96%E4%BE%8B%E6%9C%AC%E5%9C%9F%E8%8C%B2%E5%8D%A1",
-        "date": "2026-12-23T03:52:53+08:00",
-        "readingTime": 12,
-        "image": "/article-images/society/zika-taiping-trail-view-taichung-2023.webp"
-      },
-      {
-        "title": "台灣傳統工藝與無形文化資產：制度承認來了，學徒卻沒了",
-        "desc": "2022 年 12 月，文化部把高雄 87 歲的土水司阜蘇清良列為「人間國寶」，半年後他過世。台灣 2005 年才把「重要傳統工藝保存者」寫進文資法，比日本晚 50 年，比韓國晚 43 年。制度終於就位時，學徒制早在 1970-80 年代工業化裡崩塌——600 多位傳統匠師裡，50 歲以下「只是少數」。名單越長，能教的人越少。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%82%B3%E7%B5%B1%E5%B7%A5%E8%97%9D%E8%88%87%E7%84%A1%E5%BD%A2%E6%96%87%E5%8C%96%E8%B3%87%E7%94%A2",
-        "date": "2026-12-23T03:33:58+08:00",
-        "readingTime": 14,
-        "image": "/article-images/culture/meinong-paper-umbrella-2013.webp"
-      },
-      {
-        "title": "台灣花磚：日本人貼在浴室，台灣人貼上屋脊",
-        "desc": "2025 年，高雄林園一棟老屋要拆，師傅從三十公分厚的水泥牆上取下八幅磁磚畫。日治時期的花磚多半由日本工廠燒製，在日本主要貼在浴廁和澡堂，到了台灣卻貼上屋脊、門框和外牆。學者堀込憲二在聚落裡看到，買磚的多是剛富起來的人家。工廠停產後，磚跟著老屋留下來，今天要不要留，得一家一家談。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E8%8A%B1%E7%A3%9A",
-        "date": "2026-12-23T03:33:58+08:00",
-        "readingTime": 14,
-        "image": "/article-images/culture/chiayi-old-house-roof-ridge-flower-tiles-2017.webp"
-      },
-      {
-        "title": "台灣建築",
-        "desc": "排灣與魯凱族的乾砌石板屋能隨地震搖擺而不崩塌，荷蘭人用稜堡制重建紅毛城，森山松之助留下二十多棟紅磚廳舍，王大閎以哈佛訓練為現代建築奠基，台北101用六百六十噸阻尼球站穩地震帶，黃聲遠則在宜蘭稻田間蓋起沒有圍牆的公共建築。四百年來原住民、荷蘭人、日本人與漢人的營造智慧在這座島上碰撞，威尼斯建築雙年展曾以「在全球化中堅持地方性」形容這種混血特質。",
-        "category": "art",
-        "href": "/art/%E5%8F%B0%E7%81%A3%E5%BB%BA%E7%AF%89",
-        "date": "2026-12-23T03:33:58+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "直轄市山地原住民區長：區民選出來的首長，市政府撥下來的錢",
-        "desc": "台灣有六個區的區長由居民投票選出：烏來、復興、和平、茂林、桃源、那瑪夏。五個區在2010年縣市改制後，區長改由市長任用，2014年修法才恢復選舉，復興則在改制當天就有民選區長。區的自治事項不含稅捐和公共債務，法律改由直轄市設算補助自治財源。立法院在2025年改了補助的算式，2026年底，新一屆六位區長將帶著新算式上任。",
-        "category": "politics",
-        "href": "/politics/%E7%9B%B4%E8%BD%84%E5%B8%82%E5%B1%B1%E5%9C%B0%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%8D%80%E9%95%B7",
-        "date": "2026-12-23T03:05:00+08:00",
-        "readingTime": 14,
-        "image": "/article-images/politics/fuxing-township-office-2008.webp"
-      },
-      {
-        "title": "李登輝",
-        "desc": "從農業經濟學者到華人世界第一位民主領袖的反差人生",
+        "title": "金城武：警察 223、諸葛亮，和池上那棵跟了他名字的樹",
+        "desc": "金城武 1973 年在台灣出生長大，從汽水廣告和唱片起步，後來成了《重慶森林》的警察 223 和《赤壁》的諸葛亮。他說公司有人問能不能別叫他寫歌，王家衛一天只給他一張紙，做電玩《鬼武者》時他動手重做自己的部分，連池上農家種來拴牛的一棵茄苳，也被大家叫成他的名字。談起「金城武」這三個字，他說那是大家做出來的一個形象。",
         "category": "people",
-        "href": "/people/%E6%9D%8E%E7%99%BB%E8%BC%9D",
-        "date": "2026-12-22T22:56:32+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/lee-teng-hui-taipei-mayor-shuiyuan-road-inspection-1979.webp"
+        "href": "/people/%E9%87%91%E5%9F%8E%E6%AD%A6",
+        "date": "2026-12-23T19:02:08+08:00",
+        "readingTime": 14,
+        "image": "/article-images/people/takeshi-kaneshiro-busan-2011.webp"
       },
       {
-        "title": "蔣經國：把威權的門推開一條縫的人",
-        "desc": "蔣經國既是戒嚴體制的掌舵者，也是晚年啟動解嚴與政治開放的人；理解這個矛盾，才能看見台灣民主不是誰恩賜的終點。",
-        "category": "people",
-        "href": "/people/%E8%94%A3%E7%B6%93%E5%9C%8B",
-        "date": "2026-12-22T22:56:32+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/chiang-ching-kuo-portrait.webp"
-      },
-      {
-        "title": "臺灣夜鷹：河床沒了，牠在你家屋頂下蛋",
-        "desc": "半夜兩點，窗外傳來一聲接一聲的追追追，居民打電話向市政府申訴，鳥卻在自家屋頂上。臺灣夜鷹是南亞夜鷹的特有亞種，2000年前在台灣還算稀有，河床棲地消失後牠把平屋頂當成礫石灘，不築巢，直接在混凝土上下兩顆蛋。雄鳥一晚鳴叫可達一萬三千多次，城市的牆壁還幫牠擴音，路燈幫牠聚餐，衝突的解法全在人的行為調整。",
+        "title": "聖嬰與台灣的冬天：魚怕那四天冷，荔枝等那一週冷",
+        "desc": "2026 年 12 月大雪節氣，台北量到 31.1 度，有網友問冬天是不是自動跳過了。攤開 1951 年以來九個強聖嬰冬天，扣掉長期暖化後平均只暖約 0.3 度，六個偏暖、三個偏冷。強聖嬰的冬天只比平常多暖一點點。養殖戶怕魚塭突然冷的那四天，果農等荔枝開花前連續冷的那一週，光看聖嬰有多強，這兩件事都答不出來。",
         "category": "nature",
-        "href": "/nature/%E8%87%BA%E7%81%A3%E5%A4%9C%E9%B7%B9",
-        "date": "2026-12-22T22:39:48+08:00",
-        "readingTime": "8 分鐘",
-        "image": ""
-      },
-      {
-        "title": "呂冠緯：考過醫師執照卻沒披上白袍，他賭一件比救人更難證明的事",
-        "desc": "2012 年，台大醫學系大七的呂冠緯在雲林分院實習，遇見一個照顧者生病、換她陪診的隔代教養小女孩，自問如果是她，能不能考上台大醫學系。2013 年他考過醫師執照，卻沒進住院醫師訓練，接下方新舟開刀前託付「至少十年」的均一教育平台。十二年後平台累積 528 萬個註冊帳號，但全球研究幾乎一面倒：線上自學最幫得到本來就不缺設備與陪伴的孩子，也沒有獨立對照研究能證明他逆轉了這件事。",
-        "category": "people",
-        "href": "/people/%E5%91%82%E5%86%A0%E7%B7%AF",
-        "date": "2026-12-22T22:39:48+08:00",
-        "readingTime": 18,
-        "image": "/article-images/people/lu-guan-wei-portrait-2020.webp"
-      },
-      {
-        "title": "戒嚴時期",
-        "desc": "1949 年 5 月 19 日，陳誠頒布台灣省戒嚴令。38 年後，1987 年 7 月 15 日，蔣經國宣布解嚴。金馬地區直到 1992 年才解嚴。這五年，他們經歷了什麼？",
-        "category": "history",
-        "href": "/history/%E6%88%92%E5%9A%B4%E6%99%82%E6%9C%9F",
-        "date": "2026-12-22T22:35:02+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/martial-law-proclamation-1949.webp"
-      },
-      {
-        "title": "公館：日本帝國的研究室、戒嚴期的地下沙龍、台大學生的炸雞排，500 公尺三個世紀",
-        "desc": "1928 年日本人在台北南郊蓋了帝國第六所大學「台北帝國大學」，校門外的溫州街、青田街、永康街一帶是教授宿舍區。戰後 1949 年宿舍接收給外省學者，溫州街 18 巷 16 弄 1-1 號的小屋成了被軟禁的殷海光客廳，新生南路 3 段 16 巷的紫藤廬從關務署官舍變成黨外文青沙龍，溫州街 25 號是台靜農寫到 1990 年的書房，1972-75 年校園裡的台大哲學系事件牽連 13 位教授。1999 年捷運新店線通車，公館圓環變成台大學生的吃飯 ATM。日本帝國的研究室、戒嚴期的地下沙龍、當代學生的炸雞排，三個世紀疊在 500 公尺裡。",
-        "category": "geography",
-        "href": "/geography/%E5%85%AC%E9%A4%A8",
-        "date": "2026-12-22T22:35:02+08:00",
-        "readingTime": 22,
-        "image": "/article-images/geography/gongguan-ntu-main-gate-2017.webp"
-      },
-      {
-        "title": "伊斯蘭教在台灣：從泉州郭姓祖先到三十萬移工的信仰拼圖",
-        "desc": "2025年台灣穆斯林人口突破30萬，這座島嶼的伊斯蘭印記橫跨四百年。從鹿港郭厝的祭祖禁忌，到台北車站黑白格大廳的開齋盛會，台灣正經歷一場從「隱藏祖源」到「異鄉故鄉」的信仰重構。",
-        "category": "culture",
-        "href": "/culture/%E4%BC%8A%E6%96%AF%E8%98%AD%E6%95%99%E5%9C%A8%E5%8F%B0%E7%81%A3",
-        "date": "2026-12-22T22:35:02+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "施明德：二十五年鐵窗，最終對自己的黨舉起了旗",
-        "desc": "1979年美麗島事件後，施明德以主謀之名在軍法庭上慷慨陳詞，不認罪，不求饒，最終被判無期徒刑。他前後坐牢二十五年，是台灣民主運動最重要的受難者之一。但2006年，這個幫民進黨打下江山的人，轉身發起倒扁紅衫軍。2024年1月15日，他的83歲生日那天，帶著這個無解的矛盾離世。",
-        "category": "people",
-        "href": "/people/%E6%96%BD%E6%98%8E%E5%BE%B7",
-        "date": "2026-12-22T22:35:02+08:00",
-        "readingTime": 9,
-        "image": "/article-images/people/shih-ming-teh-election-review-forum-2014.webp"
-      },
-      {
-        "title": "台灣教育制度：考卷換了又換，改變台大校門的是一條名額規則",
-        "desc": "三峽一位計程車司機，把女兒的高中志願改成離家最近的學校。三年後，她靠一套「每所高中名額一樣少」的新辦法進了清大。從 1954 年的四校聯招、免試入學的會考，到繁星、申請、分發三條路，台灣考試改過好幾輪。這篇走一遍現在的制度，看哪一次改動真的換了走進校門的人，補習班又為什麼還在。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%95%99%E8%82%B2%E5%88%B6%E5%BA%A6",
-        "date": "2026-12-22T16:40:12+08:00",
-        "readingTime": null,
-        "image": "/article-images/lifestyle/edu-geography-class-taiwan-1950.webp"
-      },
-      {
-        "title": "台灣偏鄉教育：孩子缺的不是勵志故事，是一整套沒有鬆開的支持",
-        "desc": "偏鄉教育不是「山裡的學校比較遠」那麼簡單。從老師流動、混齡教學、交通與住宿，到家庭支持、社區連結與社會對成功的單一想像，真正困難的是一個孩子離開教室後，整套支持系統常常一層一層鬆開。",
-        "category": "society",
-        "href": "/society/%E5%8F%B0%E7%81%A3%E5%81%8F%E9%84%89%E6%95%99%E8%82%B2",
-        "date": "2026-12-22T16:16:11+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "學習貧窮：坐在教室裡卻什麼都沒學到",
-        "desc": "世界銀行 2019 年提出「Learning Poverty」這個新詞，用來描述一件比失學更難看見的事：一個 10 歲的孩子每天準時上學、乖乖坐著、作業都交，但讀不懂一段跟年齡相符的簡單故事。2023 年 2 月世界銀行更新全球學習貧窮率仍維持在 70%。台灣 PISA 2022 拿下全球前五，弱勢 20% 學生的數學分數追上 OECD 平均，表面看是大翻身。但同一份 PISA 報告顯示都會區 571 分對偏鄉 517 分仍差 54 分；博幼基金會 108 年調查 13 所偏鄉國中，6 所 70% 學生英文拿 C、5 所 70% 學生數學拿 C。台灣版本的學習貧窮就躲在這個落差裡，還沒有被正式量測。",
-        "category": "society",
-        "href": "/society/%E5%AD%B8%E7%BF%92%E8%B2%A7%E7%AA%AE",
-        "date": "2026-12-22T16:16:11+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "教育制度與升學文化",
-        "desc": "台灣教育以高度競爭的升學文化著稱，從九年國民義務教育延伸為十二年國教；體系分普通與技職雙軌，但社會仍偏重學術成就造成激烈競爭，近年改革強調多元發展與適性揚才，如何在競爭與多元、菁英與普及之間取得平衡，仍是這個社會面臨的核心挑戰。",
-        "category": "society",
-        "href": "/society/%E6%95%99%E8%82%B2%E5%88%B6%E5%BA%A6%E8%88%87%E5%8D%87%E5%AD%B8%E6%96%87%E5%8C%96",
-        "date": "2026-12-22T16:16:11+08:00",
-        "readingTime": 14,
-        "image": ""
-      },
-      {
-        "title": "為台灣而教：一個普林斯頓女生回家後，說服四百個年輕人走進偏鄉教室",
-        "desc": "2014 年，劉安婷帶著兩千元和九個人開始。十一年後，四百多位 TFT 教師走進台灣最偏遠的小學，陪伴七千多個被體制遺忘的孩子。這不是教育慈善的勵志故事——這是一場關於「誰該為不公平負責」的持續爭論。",
-        "category": "society",
-        "href": "/society/%E7%82%BA%E5%8F%B0%E7%81%A3%E8%80%8C%E6%95%99TFT",
-        "date": "2026-12-22T16:16:11+08:00",
+        "href": "/nature/%E8%81%96%E5%AC%B0%E8%88%87%E5%8F%B0%E7%81%A3%E7%9A%84%E5%86%AC%E5%A4%A9",
+        "date": "2026-12-23T18:57:48+08:00",
         "readingTime": 12,
-        "image": ""
+        "image": "/article-images/nature/el-nino-sea-level-20261012-nasa.webp"
       },
       {
-        "title": "那卡西：主唱換成了客人，伴奏的人還在包廂裡等下一首",
-        "desc": "南京西路的賓王大飯店包廂裡，客人握著麥克風搶拍，做了三十幾年的鍵盤老師李勝泉跟得住。這個從日文流し音譯來的行業，1960到1980年代在北投溫泉旅館站上高峰，樂手背著上千首國台日語歌在包廂之間流動。1979年廢娼與卡拉OK先後改寫它的命運，主唱從歌手換成客人，伴奏的人還在包廂裡等下一首，技藝還在，制度還沒跟上。",
-        "category": "music",
-        "href": "/music/%E9%82%A3%E5%8D%A1%E8%A5%BF",
-        "date": "2026-12-21T00:37:00+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "八堡圳：施世榜花十年引濁水入彰化平原，一條圳把旱地變成台灣米倉",
-        "desc": "1709年施世榜在彰化平原動工開鑿施厝圳，1719年完工引濁水溪水灌田，1721年黃仕卿再築十五庄圳。兩圳後來合稱八堡圳，灌區約2.1萬公頃，幹線與支分線合計637公里。從清代家族收水租、日治公共化，到戰後農田水利會與今日二水跑水節，這條圳三百年來決定了彰化平原的田、水與聚落，也留下土地、水租與分水爭議的未完課題。",
-        "category": "history",
-        "href": "/history/%E5%85%AB%E5%A0%A1%E5%9C%B3",
-        "date": "2026-12-20T20:38:37+08:00",
-        "readingTime": 16,
-        "image": "/article-images/history/babao-canal-lin-temple-2017.webp"
-      },
-      {
-        "title": "臺南孔廟：全臺首學的牌匾下，凌晨五點還有人依清制祭孔",
-        "desc": "1665年陳永華建議鄭經在承天府南建立先師聖廟，旁設明倫堂，1666年正月舉行初次祭孔。1685年清廷改為臺灣府學，左學右廟成為全臺童生入學之所。日治時期孔廟曾作駐軍、宿舍與公學校，1917年解體重建形成今日格局，1977年重建大成殿。至今春秋兩祭仍在清晨舉行，以成書院禮樂生與忠義國小三十六名佾生，依清制行六佾舞。",
-        "category": "culture",
-        "href": "/culture/%E8%87%BA%E5%8D%97%E5%AD%94%E5%BB%9F",
-        "date": "2026-12-20T14:38:12+08:00",
-        "readingTime": 16,
-        "image": "/article-images/culture/tainan-confucius-temple-dacheng-hall-2013.webp"
-      },
-      {
-        "title": "台灣機車文化",
-        "desc": "機車密度世界第一的島，2,300 萬人騎著超過 1,400 萬輛機車，不是因為愛騎車，而是大眾運輸長年缺席下沒得選。三陽 1961 年從本田技術授權拼出第一輛本土機車，光陽後來年產 57 萬輛擠進全球第五；設計過 Xbox 的陸學森創辦 Gogoro，想用 6 秒換電把整座島變成電動二輪實驗場。但台北橋瀑布般的車陣底下，壓著每年約 3,000 人的交通死亡，和傳統機車行的轉型生計。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E6%A9%9F%E8%BB%8A%E6%96%87%E5%8C%96",
-        "date": "2026-12-20T12:42:32+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "陳金獅：淡水球場邊的桿弟少年，教出一代又一代台灣高爾夫球員",
-        "desc": "1911年生於淡水大莊的陳金獅，從台灣高爾夫俱樂部桿弟做起，戰後成為老淡水球場的教練與設計者，指導謝永郁、陳清波、呂良煥、謝敏男、郭吉雄與涂阿玉，1992年逝世後被稱為台灣高爾夫之父。他設計林口、新淡水與南投松柏嶺等球場，松柏嶺前九洞1980年完成。他的故事是殖民菁英運動邊緣的台灣少年，如何把背球袋學來的本事變成傳承。",
-        "category": "people",
-        "href": "/people/%E9%99%B3%E9%87%91%E7%8D%85",
-        "date": "2026-12-20T08:38:49+08:00",
-        "readingTime": 15,
-        "image": "/article-images/people/chen-chin-shih-taiwan-golf-course-2024.webp"
-      },
-      {
-        "title": "馬祖國際藝術島：一座沒有展館的美術館，把整座列島借來當展場",
-        "desc": "作品放在養雞場、雜貨店、一家得先訂位才進得去的餐廳，還有一件在開往南竿的船上。連江縣政府與中華文化總會合辦的馬祖國際藝術島，十年五屆散在四鄉五島，沒有為自己蓋一座展館，打過仗的坑道、軍中電影院、店家與船班全部借來當展場，開放時間跟著店家走。這是縣長說的「島嶼博物館」最具體的樣子，而那些借來的空間裡，早就有人在說話。",
-        "category": "art",
-        "href": "/art/%E9%A6%AC%E7%A5%96%E5%9C%8B%E9%9A%9B%E8%97%9D%E8%A1%93%E5%B3%B6",
-        "date": "2026-12-20T00:38:28+08:00",
-        "readingTime": 17,
-        "image": "/article-images/art/matsu-biennial-qinbi-village-2025.webp"
-      },
-      {
-        "title": "NVIDIA 在台灣：全世界最貴的公司，沒有一顆晶片是自己做的",
-        "desc": "2025 年 5 月 Computex，黃仁勳穿著皮衣，背板一次亮起 55 家台廠的 logo——一間美國公司當眾把整座島的產業點名成自己的肉身。從 1996 年那封寫給張忠謀的信，到市值衝破五兆美元、北市府掏 44.34 億替它清出一塊地，NVIDIA 把整副身體寄存在台灣。台灣因此握著全世界關不掉的開關，毛利卻只有 5%、水電被抽乾、戰爭風險押在島上：離不開它，不等於台灣說了算。",
+        "title": "海底電纜：矽盾頂上看得到，命脈底下看不見",
+        "desc": "2023 年 2 月馬祖兩條海底電纜在六天內接連斷掉，連江縣陷入約 50 天的網路黑暗期，民進黨連江縣黨部主委李問形容「Line 上一則文字訊息，要 15 到 20 分鐘才傳得出去」。台灣 99% 對外網路流量靠海底電纜，國際海纜過去集中在淡水、八里、頭城、枋山登陸，近年多了台東大武。台積電的潔淨室是矽盾頂上的英雄鏡頭，海纜是底下沒人拍照的工程師敘事——它們可以在不開一槍的情況下，把 2,300 萬人從世界拔除。",
         "category": "technology",
-        "href": "/technology/NVIDIA%E5%9C%A8%E5%8F%B0%E7%81%A3",
-        "date": "2026-12-20T00:38:28+08:00",
+        "href": "/technology/%E6%B5%B7%E5%BA%95%E9%9B%BB%E7%BA%9C",
+        "date": "2026-12-23T18:53:40+08:00",
         "readingTime": null,
-        "image": "/article-images/technology/computex-jensen-huang-2016.webp"
+        "image": ""
+      },
+      {
+        "title": "藍綠之外的四把尺：從一塊田到一張健保卡，台灣那些活過自己政治的政策",
+        "desc": "一個讀者厭倦了藍綠飯桌上的互罵，想記得真正對台灣好的事。於是我們找了七十年裡的十一個政策，從威權強徵農地的土地改革、解嚴、全民健保，到還在吵的同婚與前瞻，刻意不用藍綠的尺量，改用民生、民主、民權、主權四把尺。結論有點反直覺：活過自己黨派出身的政策，出生那天往往是吵得最兇的那一個。",
+        "category": "history",
+        "href": "/history/%E8%B7%A8%E9%BB%A8%E6%B4%BE%E7%9A%84%E5%A5%BD%E6%94%BF%E7%AD%96",
+        "date": "2026-12-23T18:45:11+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/cross-party-freeway-no1-2015.webp"
+      },
+      {
+        "title": "新竹市：1733 年種竹為城的竹塹，1980 年長出台積電的搖籃",
+        "desc": "1733 年雍正十一年，淡水同知徐治民在四週遍植莿竹，圍出 1408 公尺的圓形土城。1829 年磚石城落成，東門迎曦門至今還站在護城河旁。247 年後，1980 年 12 月 15 日，蔣經國在距離迎曦門 5 公里的地方剪下台灣第一座科學園區的紅綵。1953 到 1974 年之間，黑蝙蝠中隊 148 人從這座風城起飛去偵察中國大陸，再也沒回來。45 萬人住的省轄市，撐起冷戰前線、北部最早建城、兩所頂尖大學、跟全球半導體 90% 高階晶片的起點。風城這個綽號很文學，但這座城裡所有產業都跟風有關。",
+        "category": "geography",
+        "href": "/geography/%E6%96%B0%E7%AB%B9%E5%B8%82",
+        "date": "2026-12-23T18:45:11+08:00",
+        "readingTime": 17,
+        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
       },
       {
         "title": "半導體產業：從 RCA 技轉到氮化鎵與量子封裝的 50 年材料革命",
         "desc": "1973 年工研院花 450 萬美元向美國 RCA 買下積體電路技術，派 19 位工程師赴美受訓，這筆學費成了台灣半導體王國的第一塊基石。1987 年張忠謀創立台積電，開創前所未見的純代工模式，四十年後 2 奈米在高雄量產領先全球，氮化鎵縮小你的快充頭，CoWoS 封裝撐起 NVIDIA 的 AI 晶片，下一個戰場已延伸到量子晶片與材料科學，但量子時代的代工站位，台灣還沒拿下。",
         "category": "technology",
         "href": "/technology/%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E6%A5%AD",
-        "date": "2026-12-20T00:38:28+08:00",
+        "date": "2026-12-23T18:45:11+08:00",
         "readingTime": 22,
         "image": "/article-images/technology/silicon-vs-gan-charger-2025.webp"
       },
       {
-        "title": "台灣科學園區：一片稻田的賭注，賭出全世界的命脈，也賭成命門",
-        "desc": "1979 年新竹金山面，一個從 IBM 走回台灣的工程師何宜慈，在一片稻田上蓋起亞洲第一座科學園區。四十五年後，竹科、南科、中科年營收衝破 5.8 兆，全世界最先進的晶片在這三座園區量產。但這座島最強的護身符，同時是它最脆弱的命門——一場乾旱、一次斷電、一張地緣政治的牌，都能讓全球供應鏈跟著屏息。",
+        "title": "台灣人工智慧發展與未來策略：硬體入場券拿到了，下一場仗在哪",
+        "desc": "2024 年 10 月 8 日諾貝爾物理頒給 Hopfield 與 Hinton，隔天化學頒給 AlphaFold 三人。同年 5 月 29 日，黃仁勳在台北寧夏夜市跟張忠謀吃蚵仔煎。台灣製造了全球 90% 的 AI 伺服器、72% 的先進晶圓，卻在 42 年神經網路與 50 年蛋白質摺疊難題的解答裡缺席。從 PTT 創辦人杜奕瑾的 Taiwan AI Labs 到國科會押注的繁中 LLM 模型 TAIDE，這座島只當代工廠還夠嗎？",
         "category": "technology",
-        "href": "/technology/%E7%A7%91%E6%8A%80%E5%9C%92%E5%8D%80%E7%99%BC%E5%B1%95",
-        "date": "2026-12-20T00:38:28+08:00",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E7%99%BC%E5%B1%95%E8%88%87%E6%9C%AA%E4%BE%86%E7%AD%96%E7%95%A5",
+        "date": "2026-12-23T18:45:11+08:00",
         "readingTime": 18,
-        "image": "/article-images/technology/hsinchu-science-park-tsmc-fab5-2010.webp"
+        "image": "/article-images/technology/alphafold-cbln1-structure-2025.webp"
       },
       {
-        "title": "末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作",
-        "desc": "1929年，台中州農事試驗場選出水稻新品種台中65號，對日照鈍感，第一、二期作都能栽培，後來成為台灣栽培面積最廣的品種與育種母本。育成主持人末永仁1886年生於日本福岡，1910年來台，1914年調任台中試驗場主任，提出幼苗插植法突破日本型粳稻在亞熱帶提早抽穗的難題。1939年他病逝台中，享年53歲，被稱為蓬萊米之母。",
-        "category": "people",
-        "href": "/people/%E6%9C%AB%E6%B0%B8%E4%BB%81",
-        "date": "2026-12-19T20:36:52+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/suenaga-zhuzihu-seed-field.webp"
-      },
-      {
-        "title": "護國神山：中央山脈擋颱風的名字，搬到台積電頭上以後",
-        "desc": "護國神山原是台灣人給中央山脈的暱稱，2020年前後搬到台積電身上。2025年第三季台積電晶圓代工市占達71%，數字撐起這四個字，也引來矽盾是否真能護國、海外設廠是否稀釋保護的爭論。本文追這個詞從颱風、股價、矽盾論述、亞利桑那設廠、水電帳單到下一座護國神山的擴散，看一座山如何被供奉又被質疑。",
-        "category": "technology",
-        "href": "/technology/%E8%AD%B7%E5%9C%8B%E7%A5%9E%E5%B1%B1",
-        "date": "2026-12-19T11:10:46+08:00",
-        "readingTime": 16,
-        "image": "/article-images/technology/tsmc-fab18-tainan-2025.webp"
-      },
-      {
-        "title": "中正紀念堂轉型：銅像還在，教室已經先開課了",
-        "desc": "2026 年 12 月 17 日，行政院原則同意中正紀念堂轉型為民主教育園區，要把 1980 年落成的藍白堂體變成反思威權的教室。89 階石梯頂端，6.3 公尺高的蔣中正銅像還坐著，樓下的常設展卻已講了好幾年言論自由。這座空間的轉型從廣場、牌匾、展廳一路推進，銅像與名稱至今仍是未寫完的那一課。從野百合學運的廣場到儀隊搬出大廳，每一步都先改用途，再談名稱。",
-        "category": "history",
-        "href": "/history/%E4%B8%AD%E6%AD%A3%E7%B4%80%E5%BF%B5%E5%A0%82%E8%BD%89%E5%9E%8B",
-        "date": "2026-12-19T08:52:32+08:00",
-        "readingTime": 9,
+        "title": "台灣彩虹路：從街頭抗爭到「崴孟星球」的愛與平權",
+        "desc": "1986 年祁家威向立法院請願要求同性婚姻合法化；2000 年葉永鋕事件促成 2004 年《性別平等教育法》通過；2017 年司法院釋字第 748 號解釋宣告民法未保障同婚違憲，2019 年立法院三讀通過專法，台灣成為亞洲第一個同婚合法化國家。截至 2024 年底，全國同性伴侶結婚登記共計 3 萬 2,126 人，其中女性約 2 萬 2,330 人；2025 年行政院再通過《人工生殖法》修正草案送立法院審議。",
+        "category": "society",
+        "href": "/society/LGBTQ",
+        "date": "2026-12-23T18:45:11+08:00",
+        "readingTime": 12,
         "image": ""
+      },
+      {
+        "title": "台灣企業：台積電",
+        "desc": "52 歲離開德州儀器、55 歲創立台積電的張忠謀，前十八年逃過三次難、住過六個城市。三十八年後 2025 年 3 月 3 日，美國總統川普在白宮指著張忠謀的接班人魏哲家說：「他是這個房間裡最重要的男人。」2026 年第一季台積電單季營收 359 億美元。一座颱風頻繁、缺水缺電的島，蓋出全人類數位文明的心臟——但這顆心臟越大，這座島能否承擔它的代價，反而越說不清楚。",
+        "category": "economy",
+        "href": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB",
+        "date": "2026-12-23T18:45:11+08:00",
+        "readingTime": 14,
+        "image": "/article-images/economy/tsmc-fabs-hsinchu-2020.webp"
+      },
+      {
+        "title": "張忠謀：想當作家的學生，54 歲接下工研院",
+        "desc": "張忠謀少年時想當作家，後來在德州儀器管過全球半導體，54 歲才接下工研院院長。這篇從他打給福特的一通講價電話寫起，走過兩次落榜、離開德儀、工研院的改革、台積電由誰出錢與誰先想到代工的不同說法，以及 2009 年員工抗爭後他重新兼任執行長，最後寫到 93 歲完成的自傳下冊。",
+        "category": "people",
+        "href": "/people/%E5%BC%B5%E5%BF%A0%E8%AC%80",
+        "date": "2026-12-23T14:46:43+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/morris-chang-2018-apec-portrait.webp"
+      },
+      {
+        "title": "台灣同婚與性別平權：祁家威被拒絕三十年，最後在證人欄簽了名",
+        "desc": "1986 年，祁家威點了二十杯果汁，在台北一家麥當勞說出自己是同性戀，也說要爭取同性婚姻。立法院、法務部、法院公證處、戶政事務所陸續拒絕他。2017 年，大法官在釋字第 748 號理由書裡回顧這些請求，宣告民法沒有保障同性二人結婚的部分違憲。隔年公投，七成二的有效票支持民法婚姻限定一男一女，立法院最後另立專法。登記開放那天，他替別人簽名作證。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E8%88%87%E6%80%A7%E5%88%A5%E5%B9%B3%E6%AC%8A",
+        "date": "2026-12-23T14:00:54+08:00",
+        "readingTime": 17,
+        "image": "/article-images/society/same-sex-marriage-bill-rainbow-flag-2019.webp"
+      },
+      {
+        "title": "從金馬獎到漢光演習：台灣男人的集體成年禮與生存演練",
+        "desc": "1945年至今，台灣兵役從三年縮短至四個月，又在2024年回歸一年制。這場涉及數百萬人的集體記憶，不僅是「么兩三四五六拐八勾洞」的口令，更是這座島嶼在灰色地帶下的生存張力。2027 年起，選上教召的後備軍人也從原則上每兩年受訓一次，改為連續四年、每年 14 天。",
+        "category": "society",
+        "href": "/society/%E7%95%B6%E5%85%B5",
+        "date": "2026-12-23T13:59:29+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "北投溫泉街：1697 採硫到 2026 浴博，同一片山泉換了四代住民",
+        "desc": "1697 年郁永河來這片山採硫、跟凱達格蘭族交換硫土；1896 年大阪人平田源吾在現在的光明路 234 號蓋下台灣第一家溫泉旅館「天狗庵」；1913 年森山松之助設計的紅磚公共浴場開幕；1923 年裕仁皇太子來泡了一次；1967 年《時代》雜誌一張照片讓蔣中正氣炸；1979 年李登輝市長廢娼後酒家熄燈；1998 年荒廢的紅磚浴場變博物館。同一片冒煙的山泉，被外人發現過三次，被四代住民適應過。",
+        "category": "geography",
+        "href": "/geography/%E5%8C%97%E6%8A%95%E6%BA%AB%E6%B3%89%E8%A1%97",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 25,
+        "image": "/article-images/geography/beitou-hot-spring-museum-2020.webp"
+      },
+      {
+        "title": "台北 101：從「看門狗」到「金色的蛇」，一座地標的政經與風水豪賭",
+        "desc": "2002 年 3 月 31 日強震中，已建到 56 樓的工地起重機斷裂，奪走五名工人生命。台北 101 是台灣首件大型 BOT 案，高 508 公尺，2004 年落成後蟬聯世界最高建築六年；87 至 92 樓懸掛 660 噸調諧質量阻尼器，直徑 5.5 公尺，可減少晃動 30 至 40%。2014 年頂新擬售股給馬來西亞 IOI 集團遭政府反對而告吹。地上權經營使用期 70 年；2025 年獲 LEED v5 與 WELL v2 雙白金認證。2026 年 1 月 Alex Honnold 以 92 分鐘徒手攻頂。",
+        "category": "geography",
+        "href": "/geography/%E5%8F%B0%E5%8C%97101",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 25,
+        "image": ""
+      },
+      {
+        "title": "台灣地圖怎麼讀：從番薯到衛星的四百年",
+        "desc": "1554 年，一個葡萄牙製圖師在八張羊皮上畫出了一座叫「I. Fremosa」的模糊島嶼。他從沒踏上過這座島。四百七十年後，Google Maps 顯示的台灣長什麼樣，取決於你人在哪個國家——這不是技術問題，是政治。",
+        "category": "geography",
+        "href": "/geography/%E5%8F%B0%E7%81%A3%E5%9C%B0%E5%9C%96%E6%80%8E%E9%BA%BC%E8%AE%80",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "台灣宗教信仰：在恐懼裡長出的信仰帝國",
+        "desc": "全世界廟宇密度最高、宗教自由排名亞洲第二的島嶼，民間並稱的兩大信仰——王爺與媽祖——歷史起源都跟瘟疫和死亡有關。從 17 世紀軍事移民帶神像渡黑水溝，到 2025 年自由度報告的 94 分；從 1953 一貫道被查禁、1987 解嚴第一個合法化，到四大佛教山頭跟長老教會在政教關係上各走各的路——台灣的信仰不在經文裡，在轉角的香火中。",
+        "category": "culture",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99%E8%88%87%E5%AF%BA%E5%BB%9F%E6%96%87%E5%8C%96",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 22,
+        "image": "/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp"
+      },
+      {
+        "title": "天燈：1820 報平安的信號，2019 三百二十六公斤的山林垃圾，同一群平溪人扛兩個身分",
+        "desc": "1820 年代，胡氏家族在十分寮放出第一盞報平安的天燈。200 年後 2019 年元宵節，美國志工兩小時在平溪鐵道周邊撿了 326 公斤的天燈殘骸。一邊賺、一邊賠、一邊清 — 天燈協會理事長姓胡，房子被燒毀的受害者也姓胡，老街攤商 88 歲的蔡媽媽跟基隆河守護聯盟陳建志喝同一條溪的水。2025 年自治條例三讀通過，平溪人正在試節慶轉型的第四條路。",
+        "category": "culture",
+        "href": "/culture/%E5%A4%A9%E7%87%88",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 18,
+        "image": "/article-images/culture/pingxi-lantern-festival-2014.webp"
+      },
+      {
+        "title": "無名小站是什麼？從交大宿舍 BBS 到台灣最大部落格，為什麼 2013 年關站",
+        "desc": "無名小站（Wretch）是 1999 年六名交大資工系所學生架起的 BBS，2003 年開放網誌後長成台灣最大的部落格與相簿平台，彎彎等創作者從這裡被看見。2006 年底 Yahoo 奇摩宣布收購，2008 年登上台灣第一大網站，2013 年 12 月 26 日關站。這篇整理它的創立、收購、關站原因，以及相簿照片現在還找不找得回來。",
+        "category": "culture",
+        "href": "/culture/%E7%84%A1%E5%90%8D%E5%B0%8F%E7%AB%99",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": null,
+        "image": "/article-images/culture/wretch-downtime-notice-2005.webp"
+      },
+      {
+        "title": "台灣滷肉飯",
+        "desc": "從街頭小吃走向國民美食的滷肉飯，是台灣庶民飲食記憶的核心載體：北部叫滷肉飯、南部叫肉燥飯，做法刀工調味各有不同，一場關於名字的南北戰爭背後是料理工藝的分流。2011年米其林指南英文版誤寫為源自中國山東，台北市政府隨後推動正名。",
+        "category": "food",
+        "href": "/food/%E5%8F%B0%E7%81%A3%E6%BB%B7%E8%82%89%E9%A3%AF",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 8,
+        "image": "/images/food/braised-pork-rice.jpg"
+      },
+      {
+        "title": "台灣鹽酥雞",
+        "desc": "1975 年，一個餐廳經營失敗的台南人陳廷智在西門町擺起推車，用祖傳醃料炸雞塊。五十年後，鹽酥雞成了台灣少數不需要夜市、不需要店面、只靠一台推車和一鍋油就能存活的小吃——CNN 兩度將它列入台灣必吃清單，但它最正宗的吃法，永遠是半夜在路邊等那個紙袋。",
+        "category": "food",
+        "href": "/food/%E5%8F%B0%E7%81%A3%E9%B9%BD%E9%85%A5%E9%9B%9E",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "台灣山岳與登山文化",
+        "desc": "高山密度全球之冠，台灣面積不到瑞士的九成，卻塞進 268 座超過三千公尺的高山，玉山 3,952 公尺是東北亞最高峰。測量技師林文安選出台灣百岳，1972 年百岳俱樂部成立，「完百」成為登山者的終極成就；1950 年代起的入山管制鎖了近七十年，2019 年「向山致敬」政策才開放山林，翌年山難卻暴增到 454 件。從森丑之助的踏查、張博崴案後的搜救改革，到嘉明湖的承載上限，這座島還在慢慢學著跟山共存。",
+        "category": "nature",
+        "href": "/nature/%E5%8F%B0%E7%81%A3%E5%B1%B1%E5%B2%B3%E8%88%87%E7%99%BB%E5%B1%B1%E6%96%87%E5%8C%96",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "曹興誠：從晶圓梟雄到抗共護台的「八不居士」",
+        "desc": "1984 年向張忠謀提議晶圓代工卻被冷落，1995 年以「合資模式」挑戰台積電。這位曾推動「統一公投」的聯電創辦人，在經歷西進挫敗與香港變局後，於 2022 年豪擲 30 億台幣協助國防，完成從科技霸主到反共大將的驚人轉身。",
+        "category": "people",
+        "href": "/people/%E6%9B%B9%E8%88%88%E8%AA%A0",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "黃信介：唯一黨外立委到民進黨主席，信介仙出錢出力的一生",
+        "desc": "1928年黃信介生於台北大龍峒富裕家庭，本名黃金龍，1958年因景仰岸信介改名。1961年當選台北市議員，1969年當選立法委員，郭國基逝世後成為唯一黨外中央民代。1979年創辦美麗島雜誌任發行人，事件後被判刑14年，1987年假釋，1988年當選民進黨主席連任兩屆。1992年花蓮立委驗票翻盤，1999年病逝。四十年出錢出力，他是黨外運動的資源與人情中心。",
+        "category": "people",
+        "href": "/people/%E9%BB%83%E4%BF%A1%E4%BB%8B",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 16,
+        "image": "/article-images/people/huang-hsin-chieh-grand-hotel-2013.webp"
+      },
+      {
+        "title": "台北橋機車瀑布：鋼鐵洪流中的庶民動能與城市美學",
+        "desc": "雙北跨河通勤地景，清晨尖峰時，數萬輛機車從三重沿台北橋高架引道湧向台北市大同區，形成「機車瀑布」。1990 年代車道與高架引道擴建後，匯集車流與坡道視角造就奇景；背後則是全台登記機車超過 1,400 萬輛、雙北房價落差，以及工作集中台北市中心的跨河日常。這道鋼鐵洪流既展現基層通勤的秩序與韌性，也留下難題：綠色轉型與人本交通推進時，如何守住勞動者低成本移動的權利。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E5%8C%97%E6%A9%8B%E6%A9%9F%E8%BB%8A%E7%80%91%E5%B8%83",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "台灣交通系統：一座島嶼怎麼把自己壓縮成 90 分鐘",
+        "desc": "1946 年台灣一夜之間從左駕變右駕。中央山脈縱貫南北，把 36,000 平方公里的島切成東西兩半。六十年後高鐵把 394 公里壓成 90 分鐘，雪山隧道把宜蘭從 2 小時車程縮成 40 分鐘。再十年後，一千四百萬輛機車塞滿了每一個路口。這座島嶼的交通故事，就是它的身份故事。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%B5%B1",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 16,
+        "image": "/article-images/lifestyle/thsr-700t-baguashan-2013.webp"
+      },
+      {
+        "title": "台灣垃圾車文化：當世界名曲變成公民社會的集體召喚",
+        "desc": "從貝多芬的《給愛麗絲》到巴達澤夫斯卡的《少女的祈禱》，台灣街頭響起的垃圾車旋律不只是清運信號，更是一場歷時半世紀、塑造全球罕見高回收率與獨特鄰里凝結力的社會行為實驗。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E5%9E%83%E5%9C%BE%E8%BB%8A%E9%9F%B3%E6%A8%82",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "台灣騎樓文化與街景",
+        "desc": "台灣騎樓又叫亭仔腳，清代街屋就有，1900年日治時期寫進建築法規後普及全島：二樓突出、一樓開放的設計創造了半公共空間，容納攤販、機車停車與鄰里社交多重功能。下雨天躲雨、放學買雞排、夏夜在騎樓聊天——這條遮風避雨的廊道，承載台灣人共同的生活記憶。",
+        "category": "lifestyle",
+        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E9%A8%8E%E6%A8%93%E6%96%87%E5%8C%96%E8%88%87%E8%A1%97%E6%99%AF",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "2026 九合一選舉：在 AI 認知作戰時代的民主基礎建設壓力測試",
+        "desc": "2026 年 11 月 28 日，全台 22 縣市選出九種職位。民進黨拿下 10 縣市，較 2022 年多 5 席，翻轉宜蘭、新竹縣、台中、雲林、彰化與嘉義市；國民黨守住北北基桃，多拿下澎湖、金門，共 11 縣市；無黨籍高虹安連任新竹市。直轄市長投票率 65.04%，台北市 72.14% 全國最高，六都藍綠各 3 席。這篇記錄選前的制度壓力測試，並補上開票結果、政黨得票與選後版圖與議員席次。",
+        "category": "politics",
+        "href": "/politics/2026%20%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 18,
+        "image": ""
+      },
+      {
+        "title": "九合一選舉是什麼？九種職位、四次升格、三十年的地方自治演化史",
+        "desc": "九合一選舉是九種地方公職同一天投票：直轄市長、直轄市議員、縣市長、縣市議員、鄉鎮市長、鄉鎮市民代表、山地原住民區長、區民代表與村里長，任期都是四年。2026 年投票日是 11 月 28 日週六，上午八點開放，投票時間以中選會公告為準。這個格局 2014 年才成形，是北高、五都、桃園升格與直轄市長民選累積三十年的結果。",
+        "category": "politics",
+        "href": "/politics/%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89%E6%98%AF%E4%BB%80%E9%BA%BC",
+        "date": "2026-12-23T13:50:16+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
+      {
+        "title": "台灣氣候危機與淨零轉型：核三公投沒過那天，物理上限的選擇才剛開始",
+        "desc": "2025 年 8 月 23 日核三延役公投：434 萬同意票、74% 贊成，投票率 29.53% 沒過門檻；隔天賴清德開出「核安無虞、核廢有解、社會共識」三原則，七個月後台電把延役申請送進核安會，最快 2028 年重啟。這座 98% 能源仰賴進口的島嶼許諾投入 9 兆台幣達成 2050 淨零，但地熱距 2030 目標差 27 倍，蘭嶼 97,672 桶核廢料遷場承諾跳票四次，台灣百年升溫 1.6°C。民主投票否決一件事、行政部門同時推進它，能源題是物理上限題。",
+        "category": "nature",
+        "href": "/nature/%E5%8F%B0%E7%81%A3%E6%B0%A3%E5%80%99%E5%8D%B1%E6%A9%9F%E8%88%87%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B",
+        "date": "2026-12-23T13:49:13+08:00",
+        "readingTime": 26,
+        "image": "/article-images/nature/maanshan-nuclear-plant-nan-wan-2014.webp"
       }
     ],
     "en": [
+      {
+        "title": "Red Candle Games: A Taiwan Story That No Charm Could Stop",
+        "desc": "In 2017, six Taiwanese people made a White Terror horror game that hit Steam's global bestseller list in its first week. In 2019, the follow-up Devotion was completely banned from China over a paper charm, vanishing from Steam to this day. In 2024, they released the Taoist-punk action game Nine Sols, sold 800,000 copies, and won Sony's indie game award. Red Candle's story: the banned come back through their work.",
+        "category": "technology",
+        "href": "/en/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Taiwan's Scooter Culture",
+        "desc": "The island with the world's highest scooter density: 23 million people riding over 14 million scooters, not by choice, but due to a long-standing absence of public transit. From SYM's 1961 Honda-licensed beginnings to KYMCO's global top-five production, and Horace Luke's Gogoro attempting to turn the island into an electric two-wheeler testing ground—all beneath the shadow of 3,000 annual traffic fatalities and a traditional repair industry in transition.",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Social Movements in Taiwan during the Japanese Colonial Period",
+        "desc": "On January 30, 1921, Lin Hsien-tang led 178 people in petitioning the Japanese Imperial Diet to establish a Taiwanese parliament. On October 17 of the same year, the Taiwan Cultural Association was founded, with Chiang Wei-shui serving as executive director. On July 10, 1927, the Taiwanese People's Party was established, becoming the first political party formed by Taiwanese people under Japanese rule. In 1925, the Erlin Sugarcane Farmers Incident resulted in 93 arrests. In 1926, the Taiwan Farmers' Union was founded, reaching a peak membership of 24,100. In 1928, the Taiwan Communist Party was founded in Shanghai. All 15 parliamentary petitions failed. Three distinct paths emerged simultaneously, yet they also competed with each other. Chiang Wei-shui passed away in 1931.",
+        "category": "history",
+        "href": "/en/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
+      {
+        "title": "From Deserts Chang to Anpu — Two Names, the Same Question",
+        "desc": "Jiao Anpu wrote \"Baby\" at age 13, and under the stage name \"Deserts Chang\" became a representative voice of Taiwan's independent music scene. In 2013, she raised the Republic of China flag at a concert in the UK, leading to a ban from the Chinese market; in 2015 she voluntarily retired her stage name, disappeared for three years, then returned under her real name \"Anpu\", releasing \"9522\" in 2022. From the days when The Witch Shop had only two tables of customers to today, her two life chapters answer the same difficult question about name and stance.",
+        "category": "music",
+        "href": "/en/music/deserts-chang-and-anpu",
+        "date": "2026-12-23T00:33:12+08:00",
+        "readingTime": "15min",
+        "image": ""
+      },
+      {
+        "title": "Constant and Change: Ten Years of 'A Band Doesn't Run on Persistence — If It's Not Fun, It Falls Apart'",
+        "desc": "A four-piece independent band formed in Taipei in 2013, whose name fuses the ancient Greek philosopher Heraclitus's 'panta rhei' with the changeup pitch in baseball. Lead vocalist ARNY was born in the Philippines, once played bass in Fire EX, and has 20 years in music; drummer Xiaomi has rheumatoid arthritis that left her thumb unable to bend, and still plays; bassist Jinmao says 'a band doesn't run on persistence — if it's not fun, it falls apart.' They went from playing Legacy to two audience members to 5,000 people at Taipei Music Center in 2023, with no viral moment and no breakout single — only ten years of steady evolution.",
+        "category": "people",
+        "href": "/en/people/constant-and-change-band",
+        "date": "2026-12-23T00:17:39+08:00",
+        "readingTime": 15,
+        "image": ""
+      },
+      {
+        "title": "Taiwan's Machine Tool Industry",
+        "desc": "The \"Golden Valley,\" located approximately 60 kilometers from Mt. Dadu in Taichung, clusters 1,500 precision machinery manufacturers and tens of thousands of suppliers, making it the world's highest-value-added precision machinery cluster per unit area. Starting with rice husk hullers in 1954, Taichung Machinery (TMTS) underwent restructuring due to NT$6.7 billion in debt in 1998 and successfully emerged from it by 2013; meanwhile, the Yu Chuan Group became the world's third-largest machine tool manufacturer through acquisitions. A 2024 Ministry of Economic Affairs report shows Taiwan's machine tool exports dropped from 5th to 7th globally. As TMTS prepares for 2026 with the theme \"AI-Empowered Sustainable Manufacturing,\" the industry continues to face challenges such as the depreciation of the Japanese yen and low-price competition from China.",
+        "category": "economy",
+        "href": "/en/economy/taiwan-machine-tool-industry",
+        "date": "2026-12-23T00:17:39+08:00",
+        "readingTime": 13,
+        "image": ""
+      },
       {
         "title": "Taiwan's Textile Industry: From a Sunset Industry to the Invisible Champion of Olympic Performance Apparel",
         "desc": "Taiwan's textile industry was once a primary driver of foreign exchange in the 1960s, but was labeled a \"sunset industry\" in the 1990s due to cost pressures. Through 30 years of technological transformation, it now supplies over 70% of the world's functional sportswear fabrics. Eclat Textile develops over 3,000 new fabric types annually; Taiwan's team attire (competing as Chinese Taipei) for the 2024 Paris Olympics was the world's first Olympic uniform to incorporate carbon capture technology; and among the 48 teams in the 2026 World Cup, 23 will use Taiwanese yarn. Taiwan's PET bottle recycling rate is as high as 95%, though the EU's \"EU Strategy for Sustainable and Circular Textiles\" may impact the \"bottle-to-clothing\" technology by 2030.",
@@ -292,15 +346,6 @@
         "date": "2026-12-20T12:56:05+08:00",
         "readingTime": null,
         "image": "/article-images/history/tsai-kun-lin-press-conference-2014.webp"
-      },
-      {
-        "title": "Taiwan's Scooter Culture",
-        "desc": "The island with the world's highest scooter density: 23 million people riding over 14 million scooters, not by choice, but due to a long-standing absence of public transit. From SYM's 1961 Honda-licensed beginnings to KYMCO's global top-five production, and Horace Luke's Gogoro attempting to turn the island into an electric two-wheeler testing ground—all beneath the shadow of 3,000 annual traffic fatalities and a traditional repair industry in transition.",
-        "category": "lifestyle",
-        "href": "/en/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
-        "readingTime": 10,
-        "image": ""
       },
       {
         "title": "Farmland Green Treefrog: An Endangered Frog in Taiwan’s Bamboo Groves",
@@ -499,54 +544,45 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
-      },
-      {
-        "title": "The Kingdom of Tungning: Twenty-One Years of a Dynasty That Wrote Taiwan into Its Name",
-        "desc": "In February 1662, Dutch Governor VOC official Pieter de Carpentier handed over the keys to Fort Zeelandia, and Koxinga transformed the island into \"Tungning.\" For the next twenty-one years, the Zheng clan established a complex administration, settled troops as farmers, appointed Chen Yonghua to manage state affairs, and traded with Japan and the British East India Company. Following the Battle of Penghu in July 1683, Shi Lang crushed Liu Guoxuan's navy; by October, Zheng Keqiang surrendered to the Qing, bringing Tungning to an end.",
-        "category": "history",
-        "href": "/en/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
-      },
-      {
-        "title": "Taiwan's Withdrawal from the UN: Those 17 Minutes in 1971, How a Founding Member Became an Outsider",
-        "desc": "On October 25, 1971, Chou Shu-kai walked down from the General Assembly podium, and the Republic of China went from a founding member of the United Nations to an outsider locked out. On the surface it was a tragic exit under the principle of \"the Han and the bandits cannot coexist,\" but Chiang Kai-shek had actually accepted a \"two Chinas\" compromise as early as early 1971; the real key was Kissinger's secret visit to Beijing that July. Half a century later, the U.S. House of Representatives passed a bill in 2025 reaffirming that Resolution 2758 never addressed Taiwan's representation.",
-        "category": "history",
-        "href": "/en/history/withdrawal-from-united-nations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/un-general-assembly-hall-2011.webp"
-      },
-      {
-        "title": "Tainan City: A Layering of 261 Years as Capital, 400 Years of Antiquity, and 21st Century Chips on One Land",
-        "desc": "From the Dutch establishment of Fort Zeelandia in 1624 to the rise of modern semiconductor industry; a history spanning colonialism, resistance, and technological leaps is layered across the Tainan plain.",
-        "category": "geography",
-        "href": "/en/geography/tainan-city",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 18,
-        "image": "/article-images/geography/chihkan-tower-tainan-dusk-2018.webp"
-      },
-      {
-        "title": "Not Brought by Koxinga: The Four-Hundred-Year Farming History of Milkfish",
-        "desc": "Tainan locals call milkfish \"home fish,\" but its origins lie in aquaculture techniques introduced from Indonesia by the Dutch East India Company, thirty-seven years before Koxinga arrived in Taiwan. Qigu's 4,500 hectares of fishponds and the seven or more ways to prepare a single fish are living fossils of this four-century history.",
-        "category": "food",
-        "href": "/en/food/milkfish-congee",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 7,
-        "image": "/article-images/food/taiwan-breakfast-tainan-milkfish-congee.webp"
-      },
-      {
-        "title": "Natural History of Taiwan: A Dialogue of Life between Islands and the World",
-        "desc": "From Pleistocene land bridge migrations to the paper mulberry genes of Austronesian peoples, Taiwan is not only a biological refuge but also an evolutionary crossroads. Through the eyes of a naturalist, rediscover how this island engages in a dialogue of life with the world.",
-        "category": "nature",
-        "href": "/en/nature/taiwan-island-natural-history",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
       }
     ],
     "ja": [
+      {
+        "title": "赤燭ゲームス——一枚の符が止められなかった台湾の物語",
+        "desc": "2017年、6人の台湾人が白色テロをテーマにしたホラーゲームを作り、初週でSteamのグローバル売上ランキングに上りました。2019年、続編『還願』は一枚の符のせいで中国に全面封殺され、Steamから今も消えたままです。2024年、彼らは道教パンクのアクションゲーム『九日』で80万本を売り、Sonyインディーゲーム大賞を獲得しました。赤燭の物語はこうです——封殺された者が、作品で戻ってくる。",
+        "category": "technology",
+        "href": "/ja/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "台湾のスクーター文化",
+        "desc": "スクーター密度が世界一の島。2,300万人が1,400万台を超えるスクーターに乗っていますが、それはバイクが好きだからではなく、公共交通機関が長年不足しているために選択肢がないからです。三陽（SYM）は1961年にホンダの技術ライセンスを受けて最初の国産スクーターを製造し、その後、光陽（KYMCO）は年間57万台を生産して世界第5位にまで成長しました。Xboxの設計に携わった陸学森氏はGogoroを設立し、6秒のバッテリー交換によって島全体を電動二輪車の実験場に変えようとしています。しかし、台北橋で滝のように流れる車列の影には、毎年約3,000人の交通事故死者と、伝統的なバイクショップの転換という生計の問題が横たわっています。",
+        "category": "lifestyle",
+        "href": "/ja/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "日本統治時代の台湾社会運動",
+        "desc": "1921年1月30日、林献堂が率いる178名が日本帝国議会に対し台湾議会の設立を請願しました。同年10月17日には台湾文化協会が設立され、蔣渭水が専務理事に就任しました。1927年7月10日には台湾民衆党が成立し、日本統治下の台湾人による最初の政党となりました。1925年には二林蔗農事件により93人が逮捕され、1926年には台湾農民組合が設立され、全盛期には24,100人の規模に達しました。1928年には台湾共産党が上海で結成されました。議会請願は15回すべて失敗に終わりましたが、3つの路線が同時に燃え上がり、互いに競い合いながらも共存しました。1931年、蔣渭水は病により逝去しました。",
+        "category": "history",
+        "href": "/ja/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
+      {
+        "title": "レイニー・ヤン（楊丞琳）：アイドルグループのRainieから、自らプロデュースする『曖昧 2025』へ",
+        "desc": "BMGのバーチャルガールズグループ「4 in Love」のRainieとしてデビューし、現在は自作アルバムのプロデューサーを務めるまでになった、1984年台北生まれの女性歌手。16歳でデビュー後、2005年にはドラマ『悪魔在身邊』と楽曲『曖昧』で華語圏に旋風を巻き起こし、アルバムはアジアで100万枚を超える大ヒットを記録しました。2010年には『海派甜心』で第45回金鐘奨テレビドラマ部門主演女優賞を受賞。2012年には香港紅磡（コロシアム）のステージで3メートルの吊り下げ演出を行いながら『帶我走』を歌い上げました。2019年のアルバム『刪·拾 以後』では初めてプロデューサーとして制作に全面的に関わり、2025年9月9日には『曖昧』リリース20周年の記念すべき日に、自ら制作した『曖昧 2025 Version』をリリース。25年という歳月をかけ、「誰かに定義される自分」から、一歩ずつ自分自身を取り戻してきました。",
+        "category": "people",
+        "href": "/ja/people/rainie-yang",
+        "date": "2026-12-23T00:17:39+08:00",
+        "readingTime": 22,
+        "image": ""
+      },
       {
         "title": "世界を回すハイエンドの心臓：台湾自転車産業、代工王国からイノベーションの枢軸への転換史",
         "desc": "1970年代初期の石油危機が欧米の自転車ブームを引き起こし、台中の中小企業が大量のOEM受注を獲得、1972年にジャイアント（Giant）とメリダ（Merida）が相次いで創業。1990年代末に中国の低コスト製造が台頭し、産業は一時空洞化の危機に直面したが、2003年に完成車メーカーと十数社の核心部品サプライヤーが「同業他社は敵国」のタブーを破って「A-Team」を結成、トヨタ式リーン生産を導入し、価格競争から価値競争へとシフト。現在ではスペシャライズド、トレック、ピナレロといったトップブランドのハイエンドモデルの裏側を支えているのも、依然として台中・彰化一帯のサプライチェーン集積地である。",
@@ -618,15 +654,6 @@
         "date": "2026-12-20T12:56:05+08:00",
         "readingTime": null,
         "image": "/article-images/people/swinhoes-pheasant-male-daxueshan-2014.webp"
-      },
-      {
-        "title": "台湾のスクーター文化",
-        "desc": "スクーター密度が世界一の島。2,300万人が1,400万台を超えるスクーターに乗っていますが、それはバイクが好きだからではなく、公共交通機関が長年不足しているために選択肢がないからです。三陽（SYM）は1961年にホンダの技術ライセンスを受けて最初の国産スクーターを製造し、その後、光陽（KYMCO）は年間57万台を生産して世界第5位にまで成長しました。Xboxの設計に携わった陸学森氏はGogoroを設立し、6秒のバッテリー交換によって島全体を電動二輪車の実験場に変えようとしています。しかし、台北橋で滝のように流れる車列の影には、毎年約3,000人の交通事故死者と、伝統的なバイクショップの転換という生計の問題が横たわっています。",
-        "category": "lifestyle",
-        "href": "/ja/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
-        "readingTime": 10,
-        "image": ""
       },
       {
         "title": "那卡西（ナカシ）：客が歌い、伴奏者は個室で次の曲を待つ",
@@ -789,36 +816,99 @@
         "date": "2026-12-12T20:43:24+08:00",
         "readingTime": 15,
         "image": ""
-      },
-      {
-        "title": "冷氣は奢侈品ではない：台湾のエネルギー貧困と居住熱安全の公共治理",
-        "desc": "台湾のエネルギー貧困は電気代を払えないことだけを意味しない。隔熱性能の低い古い住宅に住み、高消費電力の家電を使用し、エアコンをつけることに怖さを感じ、高温の中で健康を犠牲にして請求書を負担する家庭もある。本稿はエネルギー支出、住宅条件、熱傷害が交差する場所から台湾のエネルギー貧困を再構築し、居住熱安全、訪問診断、地域改造、データ治理を核心とする政策方向を提案する。エネルギー転換が弱者家庭の生活尊厳と健康安全の両立をどのように実現するかを説明する。",
-        "category": "society",
-        "href": "/ja/society/energy-poverty-and-cooling",
-        "date": "2026-12-12T20:43:24+08:00",
-        "readingTime": 16,
-        "image": "/article-images/society/taipei-old-apartment-cc0.webp"
-      },
-      {
-        "title": "台湾国際貿易政策：グローバル化の波の中で位置を模索する",
-        "desc": "2024年、中国本土と香港への輸出比重が31.7%に低下し、米国が第2の市場となった。正式FTAはパナマとグアテマラのみ、CPTPP申請は入り口で躓いており、突破の中心は台米「21世紀貿易推進協定」、台英「ETP」、そして2026年の「対等貿易協定」に集まっている。この記事では、外交的制約の中で、台湾がどのように一枚枚の双邊協定で輸出経済に道を開くかを整理する。",
-        "category": "economy",
-        "href": "/ja/economy/taiwan-international-trade-policy",
-        "date": "2026-12-12T20:43:24+08:00",
-        "readingTime": 16,
-        "image": ""
-      },
-      {
-        "title": "台湾の産業転換とアップグレード：製造大国からイノベーション強国へ",
-        "desc": "戦後の台湾は農業から知識経済へと歩んできました。1950年から1965年にかけて約15億米ドルの対米援助を受け、1966年には世界初の加工輸出区である高雄加工輸出区を設立しました。1974年から1979年にかけては十大建設を推進し、1980年には新竹科学園区が設立、1987年にはTSMC（台湾積体電路製造）が創立されました。2016年には政府が「5+2産業イノベーション計画」を推進し、2020年には「6大中核戦略産業」を提唱しました。2024年現在、TSMCの全世界におけるファウンドリ市場シェアは60%を超え、MediaTekのスマートフォン向けチップのシェアは30%を超えています。また、政府は2030年までに研究開発費の対GDP比を4%にする目標を掲げています。",
-        "category": "economy",
-        "href": "/ja/economy/industrial-transformation-from-manufacturing-to-innovation",
-        "date": "2026-12-12T19:59:34+08:00",
-        "readingTime": 15,
-        "image": ""
       }
     ],
     "ko": [
+      {
+        "title": "대만의 KTV 문화: 홀리데이(Holiday)와 캐시박스(錢櫃)를 통해 본 룸 소셜라이징 시대의 변천사",
+        "desc": "대만 특유의 룸 소셜라이징 문화인 카라오케는 1980년대 일본에서 도입되었습니다. 캐시박스(錢櫃)는 1989년 린선베이루에서 시작되었고, 홀리데이는 1993년 체인형 룸과 시간제 요금 모델을 확립했습니다. 1990년대 말 대만 전역의 KTV 룸은 20만 개를 넘어섰으며 연간 매출액은 NT$500억을 상회했습니다. 당시 노래방 차트의 공신력은 음반 판매 순위를 넘어설 정도여서 레코드사의 제작 전략에도 영향을 미쳤습니다. 2019년 양대 강자가 합병을 발표했으나, 2020년 COVID-19 팬데믹으로 산업이 큰 타격을 입으면서 업체들은 복합 문화 공간 및 디지털화로 방향을 전환했습니다. 대만에서 KTV는 일종의 '사회적 완충제' 역할을 하며, 노래를 빌려 소통하고자 하는 욕구는 스트리밍 플랫폼에 의해 대체되지 않을 것입니다.",
+        "category": "music",
+        "href": "/ko/music/ktv-culture",
+        "date": "2026-12-23T08:54:17+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "레드 캔들 게임: 한 장의 부적이 막을 수 없는 타이완 이야기",
+        "desc": "2017년, 여섯 명의 타이완인이 백색 공포를 소재로 한 게임을 만들었으며, 첫 주에 Steam 전 세계 판매 차트에 올랐다. 2019년, 후속작 《환원》이 한 장의 부적으로 인해 중국에서 전면 금지돼 Steam에서 사라졌다. 2024년, 그들은 도교 펑크 액션 게임 《구일》로 80만 부를 판매하고 Sony 인디 게임 대상을 수상했다. 레드 캔들 게임의 이야기는: 금지된 사람들이 작품으로 돌아온다.",
+        "category": "technology",
+        "href": "/ko/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "대만의 스쿠터 문화",
+        "desc": "스쿠터 밀도가 세계 1위인 섬, 2,300만 명의 사람들이 1,400만 대가 넘는 스쿠터를 타는 이유는 라이딩을 좋아해서가 아니라 대중교통이 오랫동안 부재한 상황에서 선택지가 없기 때문입니다. 삼양(SYM)은 1961년 혼다 기술 제휴를 통해 첫 국산 스쿠터를 만들어냈고, 광양(KYMCO)은 이후 연간 57만 대를 생산하며 세계 5위권에 진입했습니다. Xbox를 설계했던 육학삼(Lu Hsueh-sen)이 설립한 고로(Gogoro)는 6초 배터리 교체 기술을 통해 섬 전체를 전기 이륜차 실험장으로 만들고자 합니다. 하지만 타이베이교의 폭포처럼 밀려드는 차량 행렬 아래에는 매년 약 3,000명의 교통사고 사망자와 전통 스쿠터 수리점들의 생계 전환이라는 과제가 놓여 있습니다.",
+        "category": "lifestyle",
+        "href": "/ko/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "일제강점기 대만 사회운동",
+        "desc": "1921년 1월 30일 임헌당(林獻堂)을 비롯한 178명이 일본 제국 의회에 대만 의회 설립을 청원하였고, 같은 해 10월 17일에는 장위수(蔣渭水)가 전무이사로 취임한 대만문화협회가 설립되었다. 1927년 7월 10일에는 대만민중당이 창립되어 일본 통치하 대만인들의 첫 정당이 되었다. 1925년 이림 사탕수수 농민 사건으로 93명이 체포되었으며, 1926년 설립된 대만농민조합은 전성기에 24,100명에 달했다. 1928년에는 상하이에서 대만공산당이 결성되었다. 총 15차례의 의회 청원은 모두 실패로 돌아갔으나 세 가지 노선이 동시에 타올랐으며, 이들은 서로 경쟁하고 협력하였다. 장위수는 1931년 병으로 세상을 떠났다.",
+        "category": "history",
+        "href": "/ko/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
+      {
+        "title": "주루오 나무개구리: 전 세계에서 오직 운자난에만 서식, 집은 건설업자의 지도 위에 있다",
+        "desc": "2007년 타이난 융캉 싼칸뎬 옛 설탕공장 부지에 공동주택 건설이 예정되었으나, 타이난 커뮤니티대학 연구원 우런방이 공장 구역에서 낯선 개구리 울음소리를 들었다. 주루오 나무개구리는 1992년 자이 민슝에서 발견되어 1995년 신종으로 발표되었으며, 전 세계적으로 운린, 자이, 타이난 평원의 대나무숲과 과수원에서만 서식한다. 학명의 '농지'라는 뜻은 이 개구리의 의존성을 명시한다. 이 개구리의 집은 바로 건설업자가 가장 집을 짓고 싶어하는 평지이자, 죽순 농가가 오각녹죽순을 재배하는 밭이다. 보육의 성패는 보호구역 지정에 있지 않고, 죽순 농가가 대나무숲을 남길 의향이 있는지에 달려 있다.",
+        "category": "nature",
+        "href": "/ko/nature/farmland-green-treefrog",
+        "date": "2026-12-23T00:04:14+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "가난 대저수지: 물이 부족해 모든 논에 물을 대지 못해 3년 윤작이 탄생했다",
+        "desc": "1920년 착공, 1930년 완공된 가난 대저수지는 우산두 저수지와 1만 km가 넘는 수로를 가난 평원에 연결해 약 15만 헥타르의 농지를 지탱했다. 이 시스템이 가장 중요하게 이해되어야 할 점은 바타 요이치의 개인전기라기보다, 물이 부족할 때 농민들이 어떻게 공동으로 분배를 감당했는지에 있다.",
+        "category": "history",
+        "href": "/ko/history/chianan-irrigation-canal",
+        "date": "2026-12-22T23:36:01+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "천쓰훙: 융징에서 베를린으로 도망쳤으나, 여전히 고향에 쫓기는 작가",
+        "desc": "1976년 장화 융징의 농가에서 태어나, 집안에서 아홉째로 위에 일곱 누나와 한 오빠가 있다. 푸런대학교 영문과와 타이완대학교 드라마학 연구소를 졸업하고, 2004년 텔레비전 특파원 신분으로 베를린으로 가서 글쓰기, 번역, 연극을 유럽 세월에 가져왔다. 2019년 출간된 《귀장소》는 융징을 핵심 풍경으로 하여 타이완 문학 금전상과 금정상을 수상했으며, 영문판이 《뉴욕타임스》 가을 추천 도서에 선정되고 12개 언어 판권이 팔렸다. 그는 고향을 떠나면서도 융징, 가족, 성별, 몸을 소설에 써넣었다.",
+        "category": "people",
+        "href": "/ko/people/chen-ssu-hung-writer",
+        "date": "2026-12-22T23:36:01+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "타이완 헌혈 기적: 세계 최고 헌혈률과 시민 상호부조 네트워크",
+        "desc": "1970년대 '혈우(職業賣血者)' 매매 혼란에서 국민 헌혈률 8%로 세계 1위 자립형 상호부조 사회로의 전환을 탐구한다. 혈액 재단 운영과 '헌혈 한 팩, 생명 한 줄' 문화 실천을 통해 타이완 의료용 혈액 자급자족 성공 모델과 향후 과제를 분석한다.",
+        "category": "society",
+        "href": "/ko/society/taiwan-blood-donation",
+        "date": "2026-12-22T23:36:01+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "SLP 타이베이 창업 리더십 프로그램：6 천 위안으로 시작한 수업, 5 만 8 천 위원이 되어도 여전히 구하기 힘들다",
+        "desc": "2012 년, 타이베이에서 스스로 창업을 진행하던 사람들이 자비로 한 수업을 열었다. 첫 회 일회성 비용은 단 6 천 위안으로 시간당 100 위안이 채 되지 않았다. 14 년 후 같은 프로그램은 30 개 정원을 놓고 100 명 이상이 경쟁하는 제도화된 커뮤니티가 되었으며, 비용은 거의 6 만 위원에 달한다. 하지만 공식 웹사이트는 여전히 \"전액 수강생 지원\"이라는 용어를 고수하고 있다. 이는 타이완 스타트업 생태계가 인맥과 실용주의로 지탱해온 상부상조사의 한 단면이다.",
+        "category": "economy",
+        "href": "/ko/economy/slp-taipei-startup-leadership-program",
+        "date": "2026-12-22T23:36:01+08:00",
+        "readingTime": null,
+        "image": "/article-images/economy/slp-taipei-annual-party-2023.webp"
+      },
+      {
+        "title": "타이완 설탕 산업: 오분차(五分車)가 실어 간 것은 사탕수수만이 아니라 농촌 생활 전반이었다",
+        "desc": "차오저우(橋仔頭) 제1 현대식 제당 공장과 오분차, 계약 재배 제도를 출발점으로 삼아 타이완 설탕 산업이 사탕수수, 철도, 항구, 농촌, 전후 외화를 어떻게 하나의 산업 세계로 연결했는지 추적한다. 또한 설탕 제련소, 사탕수수 농민, 노동자, 지역 교통으로 돌아가 설탕 공장 생산 중단 이후 철도, 건축물, 노동, 지역 기억을 통해 타이완 농촌 경관에 어떻게 남아있는지 설명한다.",
+        "category": "economy",
+        "href": "/ko/economy/taiwan-sugar-industry",
+        "date": "2026-12-22T23:36:01+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
       {
         "title": "타이중항: 한 돌멩이가 우치(梧棲)를 바다로 밀어내고 해안을 다시 쓰다",
         "desc": "1973년 10월 31일, 천수이시가 우치 북제방에 첫 차분(車分)의 돌을 던졌다. 3년 후 타이중항은 상선, 군함, 30만 명의 관람객과 함께 개항하여 중부 지역이 세계로 나아가는 인공 국제항이 되었다. 그러나 항구 완성이 곧 시항(港市)의 꿈 완성을 의미하지는 않는다. 유사(漂沙), 노점 상가의 외곽 이동, 그리고 흰돌고래 서식지 논란은 이 '10대 건설'이 여전히 동일한 질문에 답하고 있음을 보여준다: 인간은 어떻게 바다를 문으로 삼되, 바다 자체를 잃지 않을 수 있는가.",
@@ -937,15 +1027,6 @@
         "image": "/article-images/society/homing-pigeon-portrait.webp"
       },
       {
-        "title": "대만의 스쿠터 문화",
-        "desc": "스쿠터 밀도가 세계 1위인 섬, 2,300만 명의 사람들이 1,400만 대가 넘는 스쿠터를 타는 이유는 라이딩을 좋아해서가 아니라 대중교통이 오랫동안 부재한 상황에서 선택지가 없기 때문입니다. 삼양(SYM)은 1961년 혼다 기술 제휴를 통해 첫 국산 스쿠터를 만들어냈고, 광양(KYMCO)은 이후 연간 57만 대를 생산하며 세계 5위권에 진입했습니다. Xbox를 설계했던 육학삼(Lu Hsueh-sen)이 설립한 고로(Gogoro)는 6초 배터리 교체 기술을 통해 섬 전체를 전기 이륜차 실험장으로 만들고자 합니다. 하지만 타이베이교의 폭포처럼 밀려드는 차량 행렬 아래에는 매년 약 3,000명의 교통사고 사망자와 전통 스쿠터 수리점들의 생계 전환이라는 과제가 놓여 있습니다.",
-        "category": "lifestyle",
-        "href": "/ko/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
         "title": "랴오충즈: '어린 배우 시절'에서 가자희의 기억을 남기는 방법까지",
         "desc": "기륭 출신의 가자희(歌仔戲) 예술가로, 15세에 금산악사로 보내져 배우를 배웠습니다. '어린 배우' 시절부터 내대, 외대, 라디오, TV를 거치며 대만의 제1 고단(苦旦)이라 불리게 되었습니다. 인생의 후반기에는 몸으로 익힌 극종을 창법, 몸짓, 대본, 교재로 세분화하여 신전 가자희 극단과 문교 재단을 설립했습니다. 약 200여 곡의 중요한 곡조를 기록함으로써 학생들이 배울 수 있고, 대본을 읽을 수 있으며, 영상을 보존할 수 있도록 하여 가자희의 기억이 노인들의 기억에만 머물지 않도록 하는 방법을 남겼습니다.",
         "category": "people",
@@ -1007,90 +1088,45 @@
         "date": "2026-12-14T18:38:24+08:00",
         "readingTime": 10,
         "image": ""
-      },
-      {
-        "title": "哈哈台: 길거리 인터뷰로 탄생한 대만의 유튜브 왕국",
-        "desc": "2015년 개국, 2019년 '길거리에서 만나는 평범한 사람들' 시리즈로 폭발적인 인기를 얻은 유튜브 채널 '하하타이(HahaTai)'는 백만 조회수를 돌파한 '闲人(여유인)' 영상과 날카로운 내레이션으로 대만 전역은 물론 싱가포르, 호주까지 촬영 범위를 넓혔다. '차이징 어워드(走鐘獎)' 올해의 영상상을 수상하는 등 성공을 거두었으나, '가짜 길거리 시민' 조작 파문으로 인한 신뢰 위기도 겪었다. 이 글은 낯선 사람들의 진심을 어떻게 대만 전역의 공명으로 만들었는지, 그리고 10년간의 궤적을 재조명한다.",
-        "category": "society",
-        "href": "/ko/society/hahatai",
-        "date": "2026-12-14T18:38:24+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "지룽시: 타이베이에서 가장 가까운 항구이자, 타이베이가 가장 보지 못하는 곳",
-        "desc": "새벽 4시의 칸자이딩 어시장에는 여전히 경매 소리가 울려 퍼진다. 중개인이 민남어를 사용해 가격을 부르면, 단 몇 초 만에 생선 한 바구니가 화롄, 이란, 파두즈의 어선에서 타이베이 동구의 일식집으로 옮겨간다. 1626년 스페인 사람들이 허핑다오에 깃발을 꽂았고, 1875년 선바오전이 '지룽(雞籠)'을 '기지창롱(基地昌隆)'으로 고쳤으며, 1984년 이곳은 세계 제7대 컨테이너 항구가 되었다. 그 후 세 가지 사건이 동시에 일어났다. 가오슝항의 추월, 타오위안 공항 개항, 그리고 광업권의 붕괴다. 오늘날 36만 명이 이곳에 거주하며, 39%가 타이베이로 출퇴근한다. 타이베이가 보는 것은 쇠퇴이지만, 바다가 보는 것은 한 번도 자리를 떠난 적 없는 항구이다.",
-        "category": "geography",
-        "href": "/ko/geography/keelung-city",
-        "date": "2026-12-14T15:04:13+08:00",
-        "readingTime": 14,
-        "image": "/article-images/geography/keelung-hero.webp"
-      },
-      {
-        "title": "AI 하드웨어 공급망: 대만이 클라우드를 기계로 바꾸는 곳",
-        "desc": "생성형 AI는 클라우드 서비스처럼 보이지만, 실제로는 하나의 물리적인 도로를 통째로 필요로 한다. 칩을 설계하는 사람, 웨이퍼를 제조하는 사람, 패키징을 하는 사람, 메모리와 전력과 방열과 메인보드와 랙을 다루는 사람이 있다. 대만의 중요성은 TSMC에만 있는 것이 아니라, 이 도로 위의 여러 중요한 관문이 여기에 집중되어 있다는 데 있다. 이 공동의 이익은 실재하지만, 동시에 전력과 물, 탄소 배출, 소득 분배, 해외 공장 건설, 지정학적 위험을 동반하며, 추상적인 구호를 검증 가능한 공급망의 증거로 바꾸어 간다.",
-        "category": "technology",
-        "href": "/ko/technology/ai-hardware-supply-chain",
-        "date": "2026-12-14T14:04:12+08:00",
-        "readingTime": null,
-        "image": "/article-images/technology/ai-hardware-supply-chain-flow.svg"
-      },
-      {
-        "title": "제비: 1,000원 지폐 뒷면의 왕, 더 쉽게 만날수록 한 발 물러서야 하는 이유",
-        "desc": "1906년, 고필로는 쯔우족의 머리 장식에서 검은색과 흰색의 두 깃털을 발견해 제비를 확인했다. 이후 1,000원 지폐에 등재되어 대만 고산에서 가장 잘 알려진 고유종 조류가 되었다. 그러나 2024년 조류 적색목록의 '위기 없음' 평가는 법률상의 귀중 희귀 보호동물 지위와 모순되지 않는다. 대설산과 타타카가에서 진정으로 연습해야 할 것은, 그와 마주쳤을 때 한 발 물러서는 것이다.",
-        "category": "nature",
-        "href": "/ko/nature/mikado-pheasant",
-        "date": "2026-12-14T01:21:40+08:00",
-        "readingTime": 9,
-        "image": "/article-images/nature/mikado-pheasant-male-taiwan.webp"
-      },
-      {
-        "title": "타이완 섬의 자연사: 섬과 세계의 생명 대화",
-        "desc": "빙하 시대의 육교 이주부터 남방어족의 쿼시(구수) 유전자까지, 타이완은 생물의 피난처일 뿐만 아니라 진화의 교차로입니다. 자연학자의 시선을 통해 이 섬이 세계와 어떻게 생명 대화를 나누는지 재발견합니다.",
-        "category": "nature",
-        "href": "/ko/nature/taiwan-island-natural-history",
-        "date": "2026-12-14T01:21:40+08:00",
-        "readingTime": 8,
-        "image": "/article-images/nature/formosan-landlocked-salmon-cijiawan-2018.webp"
-      },
-      {
-        "title": "천원위: 씨앗 하나가 어떻게 대만 농업의 외교관이 되었나",
-        "desc": "대만 채소 잡종 육종의 선구자. 1925년 타이난 융캉의 농가에서 태어나 펑산 열대 원예 시험소에서 활동을 시작했다. 1962년 대만 최초의 씨 없는 수박인 '펑산 1호'를 육성했으며, 직접 윈린 얼룬으로 내려가 황폐한 모래밭에서 수박을 재배하는 법을 농민들에게 가르쳤다. 1968년 농우종묘를 설립하여 '먼저 농민이 돈을 벌게 한다'는 신념 아래 종묘와 기술을 해외로 전파했으며, 미얀마에는 농민 병원을 세웠다. 2012년 88세의 나이로 별세한 후 그의 생애는 국사에 기록되었으며, '씨앗 하나, 책임 하나'라는 약속을 남겼다.",
-        "category": "people",
-        "href": "/ko/people/chen-wen-yu-plant-breeder",
-        "date": "2026-12-14T01:21:40+08:00",
-        "readingTime": 8,
-        "image": "/article-images/people/chen-wen-yu-1.webp"
-      },
-      {
-        "title": "백치공주: 모자이크에서 프로듀서까지, 웃음이 그녀의 전부는 아니다",
-        "desc": "대만 예술대학교 방송텔레비전학과 출신의 성우 크리에이터로, 대학 시절의 성우 과제와 패러디 더빙 및 모자이크 영상으로 시작하여 저작권 제한으로 인해 오리지널 프로그램으로 방향을 전환하며 차근차근 카메라 앞으로 나아갔다. 기획부터 촬영, 편집까지 혼자서 도맡아 하던 그녀는 이후 팀을 구성해 지식 예능 프로그램 《다리다지(多理多知)》를 제작하고, 사즈다오에 카페를 오픈하며 영화 출연까지 영역을 넓혔다. 그녀는 '바보 같은 모습'과 전문성 사이에서 자신이 오랫동안 지속할 수 있는 위치를 끊임없이 찾고 있다.",
-        "category": "people",
-        "href": "/ko/people/idiot-princess-youtuber",
-        "date": "2026-12-14T01:21:40+08:00",
-        "readingTime": 15,
-        "image": ""
-      },
-      {
-        "title": "전신주와 변전함: 대만은 현대 생활을 길모퉁이에 걸고, 지역 기억도 그려 넣다",
-        "desc": "대만 거리 풍경의 배경 사물은 각 블록에서 여전히 작동하는 시스템 노드이다: 1905년 첫 수력발전소 가동 이후, 전신주가 전력, 전화, 가로등을 거리에 걸었고, 변전함이 고압 전기를 가정용 110V 또는 220V로 변환했다. 전국의 변전함 약 139만 개, 2019년 대만전력이 처음으로 전시회를 열었다. 지중화로 하늘이 깨끗해졌지만, 공사비와 유지비는 가공선로의 약 8~12배에 달한다. 지하 선로는 17만 킬로미터를 넘는다. 타이난에는 책장과 전축을 그렸고, 남부과학단지에는 젖소를 그렸으며, 우치에는 해양 생물을 그렸다. 보이지 않게 하고 아름답게 꾸민다고 해서 공급 시스템이 사라지는 것은 아니다.",
-        "category": "lifestyle",
-        "href": "/ko/lifestyle/utility-poles-and-transformer-boxes",
-        "date": "2026-12-14T01:21:40+08:00",
-        "readingTime": 13,
-        "image": ""
-      },
-      {
-        "title": "대만 커피 문화: 편의점에서 연간 6억 잔을 파는 섬",
-        "desc": "일제 강점기 운린 구컹에서 심은 첫 커피 나무가 100년 후 50미터마다 한 곳씩 카페가 있는 도시 풍경으로 자랐다. 루이사의 매장 수가 한때 스타벅스를 넘어섰다. 아리산 커피가 국제 무대에 올랐다. 대만인의 커피는 결코 단순한 커피가 아니었다.",
-        "category": "food",
-        "href": "/ko/food/taiwan-coffee-culture",
-        "date": "2026-12-13T14:56:51+08:00",
-        "readingTime": 12,
-        "image": ""
       }
     ],
     "es": [
+      {
+        "title": "Cultura KTV en Taiwán: La evolución desde Holiday y Cashbox hasta la era de la socialización en salas privadas",
+        "desc": "La socialización en salas privadas es algo único de Taiwán. El karaoke fue introducido desde Japón en la década de 1980; Cashbox comenzó su trayectoria en 1989 en Linsen North Road, mientras que Holiday estableció el modelo de salas en cadena y cobro por tiempo en 1993. A finales de la década de 1990, había más de 200.000 salas privadas en todo el país con una facturación anual superior a los NT$50 mil millones; incluso la credibilidad de las listas de canciones populares superaba a las de ventas de discos, influyendo en las estrategias de producción de las discográficas. En 2019, los dos gigantes anunciaron su fusión y en 2020 la pandemia de COVID-19 golpeó duramente al sector, obligando a los operadores a girar hacia modelos híbridos y digitales. El KTV en Taiwán actúa más como un \"amortiguador social\", y la necesidad de romper el hielo a través de las canciones no será reemplazada por las plataformas de streaming.",
+        "category": "music",
+        "href": "/es/music/ktv-culture",
+        "date": "2026-12-23T08:54:17+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "Red Candle Games: una historia taiwanesa que ningún talismán pudo frenar",
+        "desc": "En 2017, seis taiwaneses crearon un juego de terror sobre el Terror Blanco que llegó al top de ventas global de Steam en su primera semana. En 2019, su secuela Devotion fue vetada por completo en China por culpa de un talismán y desapareció de Steam para siempre. En 2024 vendieron 800.000 copias del action-game daoísta-punk Nine Sols y ganaron el premio Sony al mejor indie. La historia de Red Candle es la de los censurados que vuelven con su obra.",
+        "category": "technology",
+        "href": "/es/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Cultura de las motocicletas en Taiwán",
+        "desc": "La isla con la mayor densidad de motocicletas del mundo, donde 23 millones de personas conducen más de 14 millones de vehículos. No es por amor a la conducción, sino porque no hay otra opción ante la ausencia prolongada del transporte público. En 1961, SYM fabricó la primera motocicleta local bajo licencia de Honda; más tarde, Kymco alcanzó el quinto puesto mundial con una producción anual de 570,000 unidades. Lu Hsueh-sen, diseñador de Xbox, fundó Gogoro con la intención de convertir toda la isla en un campo de pruebas de vehículos eléctricos de dos ruedas mediante el intercambio de baterías en 6 segundos. Sin embargo, bajo el flujo constante de tráfico que parece una cascada en el puente de Taipei, se encuentran las aproximadamente 3,000 muertes por accidentes de tráfico anuales y el desafío de la transformación económica de los talleres mecánicos tradicionales.",
+        "category": "lifestyle",
+        "href": "/es/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Movimientos sociales en Taiwán durante el periodo de ocupación japonesa",
+        "desc": "El 30 de enero de 1921, Lin Hsien-tang lideró a 178 personas en una petición al Parlamento Imperial japonés para establecer un parlamento en Taiwán; el 17 de octubre del mismo año se fundó la Asociación Cultural de Taiwán con Chiang Wei-shui como director ejecutivo. En 1927, el Partido del Pueblo de Taiwán se convirtió en el primer partido político de los taiwaneses bajo el dominio japonés. Entre 1925 y 1928 ocurrieron eventos clave como la detención de 93 cañicultores de Erlin, la fundación de la Unión de Agricultores de Taiwán (con 24,100 miembros en su apogeo) y la creación del Partido Comunista de Taiwán en Shanghái. Tras 15 intentos fallidos de petición parlamentaria, surgieron tres líneas ideológicas que competían entre sí; Chiang Wei-shui falleció en 1931.",
+        "category": "history",
+        "href": "/es/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
       {
         "title": "Chiang Wei-shui: El médico que diagnosticó las patologías coloniales con sus «Apuntes Clínicos»",
         "desc": "En 1921, el médico Chiang Wei-shui publicó sus «Apuntes Clínicos», personificando a Taiwán como un «retrasado mental de la cultura mundial» debido a su desnutrición intelectual. Fundó la Asociación Cultural de Taiwán y el primer partido legal, el Partido del Pueblo de Taiwán.",
@@ -1119,22 +1155,13 @@
         "image": ""
       },
       {
-        "title": "Arquitectura de Taiwán",
-        "desc": "Las casas de piedra seca de los pueblos Paiwan y Rukai pueden balancearse con los terremotos sin colapsar; los holandeses reconstruyeron el Fuerte San Domingo utilizando un sistema de baluartes; Matsunosuke Moriyama dejó más de veinte edificios de ladrillo rojo; Wang Da-hong sentó las bases de la arquitectura moderna con su formación en Harvard; Taipei 101 se mantiene estable en una zona sísmica gracias a una bola de amortiguamiento de 660 toneladas; y Huang Sheng-yuan construyó edificios públicos sin muros entre los arrozales de Yilan. Durante cuatrocientos años, la sabiduría constructiva de los pueblos indígenas, los holandeses, los japoneses y los han ha colisionado en esta isla, una cualidad híbrida que la Bienal de Arquitectura de Venecia describió como \"mantener la localidad en la globalización\".",
+        "title": "Arquitectura de Taiwán: las autoridades cambian el tejado, los artesanos escalonan los ladrillos de la fachada, los residentes añaden otra planta",
+        "desc": "Cinco ancianos tardan cinco días en restaurar la antigua casa de pizarra de Haocha. En las casas de terreno llano, hay más personas que deciden. La torre de la Oficina del Gobernador General se amplió de seis a once plantas, el Memorial del Padre de la Nación fue modificado siguiendo instrucciones, Chen Qi-kuan recuerda que los ladrillos de la fachada de la Iglesia de Lucey tenían variaciones de color, por lo que se colocaron escalonadamente, y en las azoteas de los apartamentos brotaron casetas de chapa. Los residentes de Losheng esperaron una pasarela que no se podía usar, mientras que los habitantes de la calle Guangda en Yilan discutieron primero el problema de las inundaciones antes de comenzar la construcción.",
         "category": "art",
         "href": "/es/art/taiwanese-architecture",
         "date": "2026-12-20T12:56:05+08:00",
         "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "Cultura de las motocicletas en Taiwán",
-        "desc": "La isla con la mayor densidad de motocicletas del mundo, donde 23 millones de personas conducen más de 14 millones de vehículos. No es por amor a la conducción, sino porque no hay otra opción ante la ausencia prolongada del transporte público. En 1961, SYM fabricó la primera motocicleta local bajo licencia de Honda; más tarde, Kymco alcanzó el quinto puesto mundial con una producción anual de 570,000 unidades. Lu Hsueh-sen, diseñador de Xbox, fundó Gogoro con la intención de convertir toda la isla en un campo de pruebas de vehículos eléctricos de dos ruedas mediante el intercambio de baterías en 6 segundos. Sin embargo, bajo el flujo constante de tráfico que parece una cascada en el puente de Taipei, se encuentran las aproximadamente 3,000 muertes por accidentes de tráfico anuales y el desafío de la transformación económica de los talleres mecánicos tradicionales.",
-        "category": "lifestyle",
-        "href": "/es/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
-        "readingTime": 10,
-        "image": ""
+        "image": "/article-images/art/taiwan-architecture-sun-yat-sen-hall-night-2023.webp"
       },
       {
         "title": "Premios Caballo de Oro: del mandarín a un concurso sin distinción de nacionalidad, aunque Taiwán suela perder en casa",
@@ -1333,42 +1360,15 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
-      },
-      {
-        "title": "Movimientos sociales en Taiwán durante el periodo de ocupación japonesa",
-        "desc": "El 30 de enero de 1921, Lin Hsien-tang lideró a 178 personas en una petición al Parlamento Imperial japonés para establecer un parlamento en Taiwán; el 17 de octubre del mismo año se fundó la Asociación Cultural de Taiwán con Chiang Wei-shui como director ejecutivo. En 1927, el Partido del Pueblo de Taiwán se convirtió en el primer partido político de los taiwaneses bajo el dominio japonés. Entre 1925 y 1928 ocurrieron eventos clave como la detención de 93 cañicultores de Erlin, la fundación de la Unión de Agricultores de Taiwán (con 24,100 miembros en su apogeo) y la creación del Partido Comunista de Taiwán en Shanghái. Tras 15 intentos fallidos de petición parlamentaria, surgieron tres líneas ideológicas que competían entre sí; Chiang Wei-shui falleció en 1931.",
-        "category": "history",
-        "href": "/es/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
-      },
-      {
-        "title": "Dieciséis años de España en el norte de Taiwán: de la Isla de la Paz a Tamsui, un intento colonial",
-        "desc": "En mayo de 1626, la flota española zarpó desde Manila hacia el norte, desembarcó en el puerto de Keelung y construyó la ciudad de San Salvador en la Isla de la Paz. Durante dieciséis años, edificaron la ciudad de Santo Domingo en Tamsui, enviaron expediciones a la cuenca de Taipéi y chocaron con el pueblo Kavalan, pero siempre dependieron de los subsidios de Manila para mantener su guarnición. En agosto de 1642, los holandeses tomaron Keelung y España se retiró de Taiwán, dejando solo algunos topónimos y tramos de muralla.",
-        "category": "history",
-        "href": "/es/history/spanish-northern-taiwan-1626-1642",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 9,
-        "image": "/article-images/history/fort-santo-domingo-tamsui-2017.webp"
-      },
-      {
-        "title": "Transformación democrática de Taiwán — La tumba que la autoridad excavó para sí misma",
-        "desc": "Cada represión genera más opositores. Desde el 28‑2 hasta el movimiento Sunflower, ¿cómo una isla hizo que el régimen dictatorial cultivara la fuerza que enterraría a sí mismo?",
-        "category": "history",
-        "href": "/es/history/taiwan-democratization",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/freedom-era-weekly-editor-office-2026.webp"
       }
     ],
     "fr": [
       {
-        "title": "L'industrie textile taïwanaise : des industries déclinantes aux champions cachés des vêtements de performance olympiques",
-        "desc": "L'industrie textile taïwanaise était le principal moteur de devises dans les années 1960, avant d'être étiquetée comme une « industrie déclinante » dans les années 1990 en raison de la pression sur les coûts. Grâce à une transformation technologique de 30 ans, elle fournit aujourd'hui plus de 70 % des tissus techniques sportifs mondiaux. Eclat (Eclat Textile) développe plus de 3 000 nouveaux types de tissus chaque année ; les tenues de l'équipe de Taïwan (engagée sous le nom de Taipei chinois) pour les Jeux Olympiques de Paris 2024 constituent la première tenue olympique au monde intégrant une technologie de capture du carbone ; et parmi les 48 équipes de la Coupe du Monde 2026, 23 utiliseront des fils taïwanais. Le taux de recyclage des bouteilles en PET à Taïwan atteint 95 %, bien que la stratégie de l'UE pour des textiles durables et circulaires pourrait mettre fin à la technologie « de la bouteille au vêtement » d'ici 2030.",
-        "category": "economy",
-        "href": "/fr/economy/taiwan-textile-industry",
-        "date": "2026-12-22T23:03:16+08:00",
+        "title": "Red Candle Games : une histoire taïwanaise qu'un sortilège n'a pu arrêter",
+        "desc": "En 2017, six Taïwanais ont créé un jeu d'horreur sur la Terreur blanche, classé dès la première semaine dans les meilleures ventes mondiales de Steam. En 2019, la suite, *Devotion*, a été totalement interdite en Chine à cause d'un sortilège et a disparu de Steam depuis. En 2024, ils ont vendu 800 000 exemplaires d'un jeu d'action taoïste-punk, *Nine Sols*, et remporté le prix du jeu indépendant Sony. L'histoire de Red Candle : ceux qui ont été censurés reviennent par leurs œuvres.",
+        "category": "technology",
+        "href": "/fr/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
         "readingTime": 10,
         "image": ""
       },
@@ -1377,7 +1377,25 @@
         "desc": "Cette île possède la plus forte densité de scooters au monde : 23 millions de personnes utilisent plus de 14 millions de deux-roues, non par passion, mais faute d'alternatives en raison de l'absence prolongée de transports en commun efficaces. En 1961, Sanyang a fabriqué le premier scooter local grâce à une licence technologique de Honda, tandis que Kymco a atteint une production annuelle de 570 000 unités, se classant ainsi au cinquième rang mondial. Lu Xue-sen, qui a travaillé sur la conception de l'Xbox, a fondé Gogoro avec l'ambition de transformer l'île en un laboratoire géant du deux-roues électrique grâce à son système d'échange de batterie en 6 secondes. Pourtant, sous le flux incessant de véhicules sur le pont de Taipei, se cachent les tragédies de près de 3 000 décès routiers par an et les défis de survie des ateliers de réparation traditionnels en pleine mutation.",
         "category": "lifestyle",
         "href": "/fr/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Mouvements sociaux à Taïwan sous la colonisation japonaise",
+        "desc": "Le 30 janvier 1921, Lin Hsien-tang, à la tête de 178 personnes, adresse une pétition au Parlement impérial japonais pour la création d'un parlement taïwanais. Le 17 octobre de la même année, l'Association culturelle de Taïwan est fondée, avec Chiang Wei-shui comme secrétaire général. Le 10 juillet 1927, le Parti populaire de Taïwan est fondé, devenant le premier parti politique des Taïwanais sous la domination japonaise. En 1925, lors de l'incident des cultivateurs de canne d'Erlin, 93 personnes sont arrêtées. En 1926, l'Union des paysans de Taïwan est fondée, atteignant 24 100 membres à son apogée. En 1928, le Parti communiste de Taïwan est fondé à Shanghai. Les 15 pétitions au parlement échouent toutes ; trois courants s'embrasent simultanément, mais se font aussi concurrence mutuellement. En 1931, Chiang Wei-shui décède.",
+        "category": "history",
+        "href": "/fr/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
+      {
+        "title": "L'industrie textile taïwanaise : des industries déclinantes aux champions cachés des vêtements de performance olympiques",
+        "desc": "L'industrie textile taïwanaise était le principal moteur de devises dans les années 1960, avant d'être étiquetée comme une « industrie déclinante » dans les années 1990 en raison de la pression sur les coûts. Grâce à une transformation technologique de 30 ans, elle fournit aujourd'hui plus de 70 % des tissus techniques sportifs mondiaux. Eclat (Eclat Textile) développe plus de 3 000 nouveaux types de tissus chaque année ; les tenues de l'équipe de Taïwan (engagée sous le nom de Taipei chinois) pour les Jeux Olympiques de Paris 2024 constituent la première tenue olympique au monde intégrant une technologie de capture du carbone ; et parmi les 48 équipes de la Coupe du Monde 2026, 23 utiliseront des fils taïwanais. Le taux de recyclage des bouteilles en PET à Taïwan atteint 95 %, bien que la stratégie de l'UE pour des textiles durables et circulaires pourrait mettre fin à la technologie « de la bouteille au vêtement » d'ici 2030.",
+        "category": "economy",
+        "href": "/fr/economy/taiwan-textile-industry",
+        "date": "2026-12-22T23:03:16+08:00",
         "readingTime": 10,
         "image": ""
       },
@@ -1544,15 +1562,6 @@
         "image": "/article-images/history/land-reform-acts-display-2021.webp"
       },
       {
-        "title": "Mouvements sociaux à Taïwan sous la colonisation japonaise",
-        "desc": "Le 30 janvier 1921, Lin Hsien-tang, à la tête de 178 personnes, adresse une pétition au Parlement impérial japonais pour la création d'un parlement taïwanais. Le 17 octobre de la même année, l'Association culturelle de Taïwan est fondée, avec Chiang Wei-shui comme secrétaire général. Le 10 juillet 1927, le Parti populaire de Taïwan est fondé, devenant le premier parti politique des Taïwanais sous la domination japonaise. En 1925, lors de l'incident des cultivateurs de canne d'Erlin, 93 personnes sont arrêtées. En 1926, l'Union des paysans de Taïwan est fondée, atteignant 24 100 membres à son apogée. En 1928, le Parti communiste de Taïwan est fondé à Shanghai. Les 15 pétitions au parlement échouent toutes ; trois courants s'embrasent simultanément, mais se font aussi concurrence mutuellement. En 1931, Chiang Wei-shui décède.",
-        "category": "history",
-        "href": "/fr/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
-      },
-      {
         "title": "Seize ans de l'Espagne dans le nord de Taïwan : des tentatives coloniales de l'île Heping à Tamsui",
         "desc": "En mai 1626, une flotte espagnole remonte de Manille pour débarquer à Keelung et fonder San Salvador sur l'île Heping. Durant seize ans, ils bâtissent San Domingo à Tamsui et entrent en conflit avec les Kavalan, tout en dépendant des subsides de Manille. En août 1642, les Hollandais s'emparent de Keelung, marquant le retrait espagnol de Taïwan.",
         "category": "history",
@@ -1623,24 +1632,24 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 11,
         "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
-      },
-      {
-        "title": "Le retrait de Taïwan de l'ONU : ces 17 minutes de 1971, comment un membre fondateur est devenu un outsider",
-        "desc": "Le 25 octobre 1971, Chou Shu-kai descend de la tribune de l'Assemblée générale, et la République de Chine passe de membre fondateur de l'ONU à un outsider exclu. En apparence, c'est un retrait tragique sous le principe « les Han et les rebelles ne peuvent coexister », mais Chiang Kai-shek avait en réalité accepté dès le début de 1971 le compromis des « deux Chines ». La clé réelle fut la visite secrète de Kissinger à Pékin en juillet de la même année. Un demi-siècle plus tard, la Chambre des représentants des États-Unis adopte en 2025 une loi réaffirmant que la résolution 2758 n'a jamais réglé la question de la représentation de Taïwan.",
-        "category": "history",
-        "href": "/fr/history/withdrawal-from-united-nations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/un-general-assembly-hall-2011.webp"
       }
     ],
     "vi": [
+      {
+        "title": "Red Candle Games: câu chuyện Đài Loan mà một lá bùa không thể ngăn lại",
+        "desc": "Sáu người Đài Loan đưa Detention lên bảng bán chạy Steam, rồi Devotion biến mất sau tranh cãi về một lá bùa tại Trung Quốc. Năm 2024, Red Candle Games trở lại với Nine Sols, bán 800.000 bản và giành giải game độc lập của Sony.",
+        "category": "technology",
+        "href": "/vi/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
       {
         "title": "Văn hóa xe máy tại Đài Loan",
         "desc": "Đảo có mật độ xe máy cao nhất thế giới, 23 triệu người cưỡi hơn 14 triệu chiếc xe máy, không phải vì thích cưỡi xe mà vì vắng mặt của hệ thống vận tải công cộng lâu năm khiến họ không có lựa chọn khác. Năm 1961, Tam Dương (SYM) nhờ chuyển nhượng công nghệ từ Honda lắp ráp ra chiếc xe máy quốc sản đầu tiên; sau đó Quang Dương (Kymco) sản xuất 570.000 chiếc/năm, lọt vào top 5 toàn cầu. Lục Học Lâm, từng thiết kế Xbox, sáng lập Gogoro với ý định biến cả đảo thành trường thử nghiệm xe hai bánh điện nhờ công nghệ đổi pin trong 6 giây. Nhưng dưới những dãy xe dày đặc như thác nước trên Cầu Taipei, gánh nặng khoảng 3.000 cái chết do tai nạn giao thông mỗi năm và sinh kế chuyển đổi của các cửa hàng xe máy truyền thống vẫn đè nặng.",
         "category": "lifestyle",
         "href": "/vi/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
+        "date": "2026-12-23T00:49:51+08:00",
         "readingTime": 10,
         "image": ""
       },
@@ -1895,26 +1904,35 @@
         "date": "2026-12-11T08:42:04+08:00",
         "readingTime": 8,
         "image": "/article-images/lifestyle/nanmen-market-2023.webp"
-      },
-      {
-        "title": "Cuộc chiến long não thế kỷ 19: Hương thơm thế giới ẩn giấu nơi núi rừng của người bản địa",
-        "desc": "Năm 1864, Lãnh sự Anh Swinhoe đã ghi chép tại Tamsui rằng: chi phí sản xuất một gánh long não là 6 USD, quan Đạo Đài thu mua với giá 16 USD và bán tại Hồng Kông với giá 28 USD, phần chênh lệch rơi vào túi quan lại. Năm 1868, tàu Anh HMS Algerine đã pháo kích An Bình, buộc triều đình nhà Thanh phải ký \"Hiệp ước Long não\" nhằm bãi bỏ việc kinh doanh của nhà nước; năm 1886, Lưu Minh Truyền thành lập Não vụ cục để độc quyền kinh doanh, đến năm 1899 ban hành Luật Độc quyền và năm 1901 thiết lập Cục Độc quyền Long não. Từ năm 1891 đến 1895, xuất khẩu long não của Đài Loan chiếm từ 30% đến 66% toàn cầu; giai đoạn 1900 đến 1906, sau cuộc kháng Nhật của bộ tộc Đại Báo, dân số đã sụt giảm mạnh, cái giá phải trả chính là núi rừng và các tuyến phòng thủ của người bản địa.",
-        "category": "history",
-        "href": "/vi/history/19th-century-camphor-wars",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/great-camphor-tree-stopel-1898.webp"
       }
     ],
     "id": [
+      {
+        "title": "Red Candle Games: Satu Mantra yang Tidak Bisa Menghentikan Cerita Taiwan",
+        "desc": "Pada 2017, enam orang Taiwan membuat permainan horor Teror Putih yang mendaki daftar penjualan global Steam di minggu pertama. Pada 2019, sekuel Devotion (還願) dihapuskan sepenuhnya dari Tiongkok karena sebuah mantra, menghilang dari Steam hingga hari ini. Pada 2024, mereka menjual 800.000 salinan permainan aksi punk daoisme Nine Sols (九日), memenangkan Penghargaan Game Indie Sony. Cerita Red Candle adalah: mereka yang dilarang, kembali dengan karya.",
+        "category": "technology",
+        "href": "/id/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
       {
         "title": "Budaya Sepeda Motor di Taiwan",
         "desc": "Pulau dengan kepadatan sepeda motor tertinggi di dunia, di mana 23 juta orang mengendarai lebih dari 14 juta sepeda motor. Hal ini bukan karena kecintaan pada berkendara, melainkan karena tidak ada pilihan lain akibat absennya transportasi umum dalam waktu lama. Pada tahun 1961, Sanyang merakit sepeda motor lokal pertama melalui lisensi teknologi Honda, dan kemudian Kymco berhasil masuk ke peringkat kelima dunia dengan produksi tahunan sebanyak 570.000 unit. Lu Xue-sen, desainer Xbox, mendirikan Gogoro dengan ambisi mengubah seluruh pulau menjadi laboratorium roda dua listrik melalui sistem tukar baterai dalam 6 detik. Namun, di balik arus kendaraan yang menyerupai air terjun di Jembatan Taipei, terdapat sekitar 3.000 kematian akibat kecelakaan lalu lintas setiap tahunnya, serta tantangan mata pencaharian bagi bengkel sepeda motor tradisional dalam melakukan transformasi.",
         "category": "lifestyle",
         "href": "/id/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
+        "date": "2026-12-23T00:49:47+08:00",
         "readingTime": 10,
         "image": ""
+      },
+      {
+        "title": "Gerakan Sosial Taiwan di Masa Pendudukan Jepang",
+        "desc": "Pada 30 Januari 1921, Lin Hsien-tang memimpin 178 orang mengajukan petisi ke Dewan Kekaisaran Jepang untuk mendirikan Dewan Taiwan; pada 17 Oktober tahun yang sama, Persatuan Kebudayaan Taiwan didirikan, dengan Chiang Wei-shui sebagai sekretaris eksekutif; pada 10 Juli 1927, Partai Rakyat Taiwan didirikan, menjadi partai politik pertama orang Taiwan di bawah pemerintahan Jepang. Pada 1925, peristiwa petani tebu Erlin melibatkan 93 orang ditangkap; pada 1926, Serikat Petani Taiwan didirikan, dengan keanggotaan puncak 24.100 orang; pada 1928, Partai Komunis Taiwan didirikan di Shanghai. Petisi dewan 15 kali semuanya gagal, tiga aliran bergerak bersamaan, namun saling bersaing, dan pada 1931 Chiang Wei-shui meninggal dunia.",
+        "category": "history",
+        "href": "/id/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
       },
       {
         "title": "Kepercayaan Agama di Taiwan: Kekaisaran Iman yang Tumbuh dari Ketakutan",
@@ -2158,35 +2176,35 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/rover-case-south-formosa-map-legendre-1869.webp"
-      },
-      {
-        "title": "Perang Sino-Prancis: Delapan Bulan di Keelung dan Tamsui",
-        "desc": "Musim gugur 1884, armada Prancis membombardir Pelabuhan Keelung, 2.000 marinir mendarat dan menduduki pelabuhan. Namun mereka menghabiskan tujuh bulan tanpa pernah keluar dari pegunungan Keelung. Minggu yang sama, 600 prajurit laut Prancis mendarat di Tamsui, dalam dua jam dikembalikan ke laut. Perang berakhir, Prancis mendapatkan Vietnam, melepaskan Taiwan. Pengadilan Qing hampir kalah, justru membuat Taiwan dari wilayah kependudukan menjadi sebuah provinsi.",
-        "category": "history",
-        "href": "/id/history/sino-french-war-in-taiwan",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
-      },
-      {
-        "title": "Gerakan Sosial Taiwan di Masa Pendudukan Jepang",
-        "desc": "Pada 30 Januari 1921, Lin Hsien-tang memimpin 178 orang mengajukan petisi ke Dewan Kekaisaran Jepang untuk mendirikan Dewan Taiwan; pada 17 Oktober tahun yang sama, Persatuan Kebudayaan Taiwan didirikan, dengan Chiang Wei-shui sebagai sekretaris eksekutif; pada 10 Juli 1927, Partai Rakyat Taiwan didirikan, menjadi partai politik pertama orang Taiwan di bawah pemerintahan Jepang. Pada 1925, peristiwa petani tebu Erlin melibatkan 93 orang ditangkap; pada 1926, Serikat Petani Taiwan didirikan, dengan keanggotaan puncak 24.100 orang; pada 1928, Partai Komunis Taiwan didirikan di Shanghai. Petisi dewan 15 kali semuanya gagal, tiga aliran bergerak bersamaan, namun saling bersaing, dan pada 1931 Chiang Wei-shui meninggal dunia.",
-        "category": "history",
-        "href": "/id/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
       }
     ],
     "pt": [
+      {
+        "title": "Red Candle Games: Uma História de Taiwan que Nem um Talismã Consegue Deter",
+        "desc": "Em 2017, seis taiwaneses fizeram um jogo de terror ambientado no Terror Branco, que na primeira semana alcançou o topo dos mais vendidos globais da Steam. Em 2019, a sequência \"Devotion\" foi totalmente banida na China por causa de um talismã, desaparecendo da Steam até hoje. Em 2024, eles lançaram \"Nine Sols\", um jogo de ação taoísta punk, venderam 800 mil cópias e ganharam o Prêmio Sony de Jogos Independentes. A história da Red Candle é: os banidos voltam com suas obras.",
+        "category": "technology",
+        "href": "/pt/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
       {
         "title": "Cultura de Scooter em Taiwan",
         "desc": "A ilha com a maior densidade de scooters do mundo, onde 23 milhões de pessoas conduzem mais de 14 milhões de veículos. Isso não acontece por amor à condução, mas por falta de alternativa devido à ausência prolongada de transporte público eficiente. Em 1961, a SYM produziu a primeira scooter local sob licença da Honda; posteriormente, a Kymco alcançou o quinto lugar no ranking global com uma produção anual de 570 mil unidades. Lu Hsueh-sen, que trabalhou no design do Xbox, fundou a Gogoro com o objetivo de transformar toda a ilha em um campo de testes de veículos elétricos de duas rodas através da troca de bateria em 6 segundos. No entanto, sob o fluxo constante de veículos na Ponte Taipei, como uma cachoeira, escondem-se cerca de 3.000 mortes no trânsito anualmente e o desafio de sobrevivência das oficinas tradicionais em meio à transição tecnológica.",
         "category": "lifestyle",
         "href": "/pt/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
+        "date": "2026-12-23T00:49:47+08:00",
         "readingTime": 10,
         "image": ""
+      },
+      {
+        "title": "Movimentos Sociais de Taiwan durante o Período do Domínio Japonês",
+        "desc": "Em 30 de janeiro de 1921, Lin Xian-tang liderou um grupo de 178 pessoas em uma petição ao Parlamento Imperial Japonês para a criação de uma assembleia legislativa em Taiwan. Em 17 de outubro do mesmo ano, foi fundada a Associação Cultural de Taiwan, com Chiang Wei-shui atuando como diretor executivo. Em 10 de julho de 1927, o Partido do Povo de Taiwan foi estabelecido, tornando-se o primeiro partido político formado por taiwaneses sob o domínio japonês. Em 1925, ocorreu o Incidente dos Agricultores de Cana de Erlin, resultando na prisão de 93 pessoas; em 1926, foi fundada a União dos Agricultores de Taiwan, que atingiu o auge com 24.100 membros. Em 1928, o Partido Comunista de Taiwan foi fundado em Xangai. As 15 petições parlamentares fracassaram, permitindo que três linhas de atuação distintas surgissem simultaneamente, coexistindo e competindo entre si, até o falecimento de Chiang Wei-shui em 1931.",
+        "category": "history",
+        "href": "/pt/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
       },
       {
         "title": "Cidade de Keelung: O porto mais próximo de Taipei, mas o mais invisível para ela",
@@ -2414,15 +2432,6 @@
         "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
       },
       {
-        "title": "Movimentos Sociais de Taiwan durante o Período do Domínio Japonês",
-        "desc": "Em 30 de janeiro de 1921, Lin Xian-tang liderou um grupo de 178 pessoas em uma petição ao Parlamento Imperial Japonês para a criação de uma assembleia legislativa em Taiwan. Em 17 de outubro do mesmo ano, foi fundada a Associação Cultural de Taiwan, com Chiang Wei-shui atuando como diretor executivo. Em 10 de julho de 1927, o Partido do Povo de Taiwan foi estabelecido, tornando-se o primeiro partido político formado por taiwaneses sob o domínio japonês. Em 1925, ocorreu o Incidente dos Agricultores de Cana de Erlin, resultando na prisão de 93 pessoas; em 1926, foi fundada a União dos Agricultores de Taiwan, que atingiu o auge com 24.100 membros. Em 1928, o Partido Comunista de Taiwan foi fundado em Xangai. As 15 petições parlamentares fracassaram, permitindo que três linhas de atuação distintas surgissem simultaneamente, coexistindo e competindo entre si, até o falecimento de Chiang Wei-shui em 1931.",
-        "category": "history",
-        "href": "/pt/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
-      },
-      {
         "title": "Dezesseis anos de Espanha no norte de Taiwan: das tentativas coloniais na Ilha Heping até Tamsui",
         "desc": "Em maio de 1626, uma frota espanhola partiu de Manila e desembarcou no porto de Keelung, erguendo a cidade de San Salvador na Ilha Heping. Durante dezesseis anos, construíram a cidade de Santo Domingo em Tamsui, exploraram a bacia de Taipé e entraram em conflito com o povo Kavalan, dependendo sempre do apoio de Manila para manter as tropas. Em agosto de 1642, os holandeses tomaram Keelung e a Espanha retirou-se de Taiwan, deixando apenas nomes de lugares e alguns trechos de muralhas.",
         "category": "history",
@@ -2439,18 +2448,36 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": null,
         "image": "/article-images/history/jingmei-first-court-exterior-2021.webp"
-      },
-      {
-        "title": "A democratização de Taiwan — A tumba cavada pelo próprio autoritarismo",
-        "desc": "Cada repressão gera mais rebeldes. De 28 de Fevereiro a Flores do Sol, como uma ilha fez com que um regime ditatorial cultivasse, com as próprias mãos, as forças que o enterrariam.",
-        "category": "history",
-        "href": "/pt/history/taiwan-democratization",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 22,
-        "image": "/article-images/history/freedom-era-weekly-editor-office-2026.webp"
       }
     ],
     "hi": [
+      {
+        "title": "रेड कैंडल गेम्स: एक ताबीज जिसे रोक न सका ताइवान की कहानी",
+        "desc": "2017 में, छह ताइवानी लोगों ने एक व्हाइट टेरर हॉरर गेम बनाया, जो पहले हफ्ते में Steam की वैश्विक बेस्टसेलर सूची में शीर्ष पर पहुंचा। 2019 में, सीक्वल \"डिवोशन\" एक ताबीज के कारण चीन में पूरी तरह प्रतिबंधित हो गया और आज तक Steam से गायब है। 2024 में, उन्होंने एक टाओइस्ट पंक एक्शन गेम \"नाइन सोल्स\" के साथ 8 लाख कॉपी बेचीं और सोनी इंडी गेम अवॉर्ड जीता। रेड कैंडल की कहानी है: जिन्हें प्रतिबंधित किया गया, वे अपने काम से वापस आए।",
+        "category": "technology",
+        "href": "/hi/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "ताइवान की मोटरसाइकिल संस्कृति",
+        "desc": "दुनिया में सबसे अधिक मोटरसाइकिल घनत्व वाला द्वीप, जहां 2.3 करोड़ लोग 1.4 करोड़ से अधिक मोटरसाइकिलों की सवारी करते हैं — इसलिए नहीं कि उन्हें सवारी पसंद है, बल्कि इसलिए कि दशकों से सार्वजनिक परिवहन की अनुपस्थिति ने उन्हें कोई विकल्प नहीं दिया। स्यांग (SYM) ने 1961 में होंडा की तकनीक लाइसेंस लेकर पहली स्वदेशी मोटरसाइकिल बनाई; क्वांग यांग (KYMCO) बाद में सालाना 5.7 लाख इकाइयों के उत्पादन के साथ विश्व में पांचवें स्थान पर पहुंच गया; Xbox डिज़ाइन करने वाले होरेस ल्यूक ने गोगोरो (Gogoro) की स्थापना की, जो 6 सेकंड की बैटरी अदला-बदली से पूरे द्वीप को इलेक्ट्रिक दोपहिया वाहनों का प्रयोगशाला बनाना चाहता है। लेकिन ताइपे ब्रिज के झरने जैसे ट्रैफिक के नीचे, हर साल लगभग 3,000 यातायात मौतें और पारंपरिक मोटरसाइकिल मरम्मत दुकानों के रूपांतरण की आजीविका दबी हुई है।",
+        "category": "lifestyle",
+        "href": "/hi/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "जापानी शासन काल के दौरान ताइवान में सामाजिक आंदोलन",
+        "desc": "30 जनवरी, 1921 को लिन शिएन-तांग के नेतृत्व में 178 लोगों ने जापानी शाही संसद से ताइवान असेंबली की स्थापना की याचिका दायर की। उसी वर्ष 17 अक्टूबर को ताइवान सांस्कृतिक संघ की स्थापना हुई, जिसमें जियांग वेई-शुई को कार्यकारी निदेशक नियुक्त किया गया था; 10 जुलाई, 1927 को ताइवान पीपुल्स पार्टी का गठन हुआ, जो जापानी शासन के तहत ताइवानी लोगों की पहली राजनीतिक पार्टी बनी। 1925 में एर-लिन गन्ना किसान घटना में 93 लोग गिरफ्तार किए गए, और 1926 में ताइवान किसान संघ की स्थापना हुई, जिसके चरम पर इसके 24,100 सदस्य थे; 1928 में शंघाई में ताइवान कम्युनिस्ट पार्टी की स्थापना हुई। संसद के लिए 15 याचिकाएं पूरी तरह विफल रहीं, जिससे तीन अलग-अलग विचारधाराओं का उदय हुआ जो एक साथ प्रतिस्पर्धा और सहयोग कर रही थीं। 1931 में जियांग वेई-शुई का निधन हो गया।",
+        "category": "history",
+        "href": "/hi/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
       {
         "title": "तांगवाई (Tangwai): वह युग जब राजनीतिक दल बनाना असंभव था, और दो शब्दों ने लोगों को एक खेमे में एकजुट किया",
         "desc": "'तांगवाई' का मूल अर्थ केवल 'कुओमिन्तांग (KMT) से बाहर' था। 1950 के दशक में प्रांतीय विधानसभा में गैर-KMT सदस्यों को 'तांगवाई पांच टाइगर' कहा जाने लगा, और 1969 में हुआंग शिन-जे (Huang Hsin-chieh) और कांग निंग-शियांग (Kang Ning-hsiang) के निर्वाचित होने के बाद, यह सामान्य संज्ञा 1970 के दशक में एक राजनीतिक समूह की विशिष्ट संज्ञा बन गई। 1975 में 'ताइवान पॉलिटिक्स', 1978 में तांगवाई चुनाव सहायता दल और 1979 में 'फॉर्मोसा' (Formosa) पत्रिका ने इस लेबल को चुनावी प्रचार और प्रकाशनों के कवर पर छाप दिया। 28 सितंबर, 1986 को डेमोक्रेटिक प्रोग्रेसिव पार्टी (DPP) की स्थापना के साथ यह लेबल अपना कार्य पूरा कर पीछे हट गया। 2025 में 'तांगवाई विपक्षी गठबंधन' ने इस नाम का पुनः उपयोग किया, और 2026 में इसने इस विवाद को जन्म दिया कि कौन स्वयं को 'तांगवाई' कह सकता है।",
@@ -2459,15 +2486,6 @@
         "date": "2026-12-22T23:03:16+08:00",
         "readingTime": 16,
         "image": "/article-images/politics/dangwai-grand-hotel-2013.webp"
-      },
-      {
-        "title": "ताइवान की मोटरसाइकिल संस्कृति",
-        "desc": "दुनिया में सबसे अधिक मोटरसाइकिल घनत्व वाला द्वीप, जहां 2.3 करोड़ लोग 1.4 करोड़ से अधिक मोटरसाइकिलों की सवारी करते हैं — इसलिए नहीं कि उन्हें सवारी पसंद है, बल्कि इसलिए कि दशकों से सार्वजनिक परिवहन की अनुपस्थिति ने उन्हें कोई विकल्प नहीं दिया। स्यांग (SYM) ने 1961 में होंडा की तकनीक लाइसेंस लेकर पहली स्वदेशी मोटरसाइकिल बनाई; क्वांग यांग (KYMCO) बाद में सालाना 5.7 लाख इकाइयों के उत्पादन के साथ विश्व में पांचवें स्थान पर पहुंच गया; Xbox डिज़ाइन करने वाले होरेस ल्यूक ने गोगोरो (Gogoro) की स्थापना की, जो 6 सेकंड की बैटरी अदला-बदली से पूरे द्वीप को इलेक्ट्रिक दोपहिया वाहनों का प्रयोगशाला बनाना चाहता है। लेकिन ताइपे ब्रिज के झरने जैसे ट्रैफिक के नीचे, हर साल लगभग 3,000 यातायात मौतें और पारंपरिक मोटरसाइकिल मरम्मत दुकानों के रूपांतरण की आजीविका दबी हुई है।",
-        "category": "lifestyle",
-        "href": "/hi/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
-        "readingTime": 10,
-        "image": ""
       },
       {
         "title": "TAIDE: 70 अरब पैरामीटर बनाम 1750 अरब, ताइवान को अपना भाषा मॉडल क्यों चाहिए",
@@ -2659,15 +2677,6 @@
         "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
       },
       {
-        "title": "जापानी शासन काल के दौरान ताइवान में सामाजिक आंदोलन",
-        "desc": "30 जनवरी, 1921 को लिन शिएन-तांग के नेतृत्व में 178 लोगों ने जापानी शाही संसद से ताइवान असेंबली की स्थापना की याचिका दायर की। उसी वर्ष 17 अक्टूबर को ताइवान सांस्कृतिक संघ की स्थापना हुई, जिसमें जियांग वेई-शुई को कार्यकारी निदेशक नियुक्त किया गया था; 10 जुलाई, 1927 को ताइवान पीपुल्स पार्टी का गठन हुआ, जो जापानी शासन के तहत ताइवानी लोगों की पहली राजनीतिक पार्टी बनी। 1925 में एर-लिन गन्ना किसान घटना में 93 लोग गिरफ्तार किए गए, और 1926 में ताइवान किसान संघ की स्थापना हुई, जिसके चरम पर इसके 24,100 सदस्य थे; 1928 में शंघाई में ताइवान कम्युनिस्ट पार्टी की स्थापना हुई। संसद के लिए 15 याचिकाएं पूरी तरह विफल रहीं, जिससे तीन अलग-अलग विचारधाराओं का उदय हुआ जो एक साथ प्रतिस्पर्धा और सहयोग कर रही थीं। 1931 में जियांग वेई-शुई का निधन हो गया।",
-        "category": "history",
-        "href": "/hi/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
-      },
-      {
         "title": "उत्तरी ताइवान में स्पेनिश शासन के सोलह वर्ष: हेपिंग द्वीप से दानशुई तक औपनिवेशिक प्रयास",
         "desc": "मई 1626 में, स्पेनिश बेड़ा मनीला से उत्तर की ओर बढ़ा और जीलोंग बंदरगाह पर उतरा, जहाँ उन्होंने हेपिंग द्वीप पर सैन साल्वाडोर शहर बसाया। सोलह वर्षों तक, उन्होंने दानशुई में सैन डोमिंगो शहर बनाया, ताइपे बेसिन का पता लगाने के लिए दल भेजे और गाओलांग (噶瑪蘭) लोगों के साथ संघर्ष किया, लेकिन वे हमेशा मनीला से मिलने वाली सहायता पर निर्भर रहे। अगस्त 1642 में, डच सेना ने जीलोंग पर कब्जा कर लिया और स्पेन ताइवान से पीछे हट गया, पीछे छोड़ गया तो केवल कुछ स्थान नाम और दीवारों के अवशेष।",
         "category": "history",
@@ -2711,24 +2720,15 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
-      },
-      {
-        "title": "डोंगनिंग साम्राज्य: इक्कीस वर्ष, एक राजवंश जिसने ताइवान को अपने राष्ट्र के नाम में शामिल किया",
-        "desc": "फरवरी 1662 में, डच गवर्नर कॉइ (揆一) ने ज़ीलैंडिया (Zeelandia) शहर की चाबियाँ सौंप दीं, और ज़ेंग चेंगगोंग (鄭成功) ने इस द्वीप को \"डोंगनिंग\" बना दिया। इसके बाद के इक्कीस वर्षों तक, ज़ेंग परिवार ने एक प्रान्त, दो ज़ू (州) और तीन विभागों की स्थापना की, सेना को कृषि भूमि पर तैनात किया, चेन योंगहुआ (陳永華) को शासन की कमान सौंपी, और जापान तथा ब्रिटिश ईस्ट इंडिया कंपनी के साथ व्यापार किया। जुलाई 1683 में पेंगहु समुद्री युद्ध में, शि लांग (施琅) ने लियू गुओक्सुआन (劉國軒) की नौसेना को पराजित कर दिया, और अक्टूबर में ज़ेंग कशिआंग (鄭克塽) ने किंग राजवंश के सामने आत्मसमर्पण कर दिया, जिससे डोंगनिंग का इतिहास समाप्त हो गया।",
-        "category": "history",
-        "href": "/hi/history/tungning-kingdom",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 11,
-        "image": "/article-images/history/tainan-confucius-temple-dacheng-hall-2017.webp"
       }
     ],
     "ar": [
       {
-        "title": "شِي لَنْغ: من قائد تحت إمرة تشنغ إلى قائد رئيسي في جيش تشينغ، لم يستطع وحدهُ تقرير مصير تايوان",
-        "desc": "في معركة بيسكادورس عام 1683، قاد شِي لَنْغ جيش تشينغ لهزيمة أسطول تشنغ؛ لكن هذا القائد الذي انتقل من تحت إمرة تشنغ تشنغ-كونغ إلى بلاط تشينغ، ترك جدلاً لا يقتصر على ساحة المعركة، بل يمتد إلى مسألة ما إذا كانت تايوان تستحق البقاء، ومن يملك حق كتابة هذا التاريخ.",
-        "category": "people",
-        "href": "/ar/people/shi-lang-admiral",
-        "date": "2026-12-22T23:11:11+08:00",
+        "title": "رد كاندل غيمز: قصة تايوانية لا تستطيع تعويذة واحدة إيقافها",
+        "desc": "في عام 2017، صنع ستة تايوانيين لعبة رعب عن \"الرعب الأبيض\" احتلت صدارة قائمة \"ستيم\" العالمية للمبيعات في أسبوعها الأول. وفي 2019، سُحبت اللعبة الثانية \"الوفاء\" بالكامل من السوق الصينية واختفَت من \"ستيم\" حتى اليوم بسبب تعويذة واحدة. وفي 2024، باع الفريق 800 ألف نسخة من لعبة الأكشن \"الأيام التسعة\" ذات طابع \"التاويست بانك\"، ونالوا جائزة سوني للألعاب المستقلة. قصة رد كاندل هي: فريق مُحظَر، يعود بأعماله.",
+        "category": "technology",
+        "href": "/ar/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
         "readingTime": 10,
         "image": ""
       },
@@ -2737,7 +2737,25 @@
         "desc": "الجزيرة ذات أعلى كثافة للدراجات النارية في العالم، حيث يقود 23 مليون شخص أكثر من 14 مليون دراجة نارية؛ ليس حباً في القيادة، بل لعدم وجود خيار آخر بسبب غياب وسائل النقل العام المستمر. بدأت شركة San Yang في عام 1961 بتصنيع أول دراجة نارية محلية عبر ترخيص تقنية Honda، ثم تبعتها Kymco التي دخلت المرتبة الخامسة عالمياً بإنتاج سنوي يصل إلى 570 ألف دراجة. كما أسس Lu Hsueh-sen، الذي صمم Xbox سابقاً، شركة Gogoro بهدف تحويل الجزيرة بأكملها إلى مختبر للدراجات الكهربائية عبر تقنية تبديل البطارية في 6 ثوانٍ. ولكن تحت طوابير السيارات التي تشبه الشلال فوق جسر تايبيه، تكمن مأساة وفاة حوالي 3,000 شخص سنوياً بسبب حوادث المرور، وتحديات سبل عيش محلات الدراجات التقليدية في التحول الرقمي.",
         "category": "lifestyle",
         "href": "/ar/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "الحركات الاجتماعية في تايوان خلال فترة الحكم الياباني",
+        "desc": "في 30 يناير 1921، قاد لين شيان تانغ 178 شخصاً لتقديم التماس إلى البرلمان الإمبراطوري الياباني لإنشاء برلمان تايواني. وفي 17 أكتوبر من العام نفسه، تأسست جمعية الثقافة التايوانية وتولى جيانغ وي شوي منصب المدير التنفيذي. وفي 10 يوليو 1927، تأسس حزب الشعب التايواني ليصبح أول حزب سياسي للتايوانيين تحت الحكم الياباني. شهد عام 1925 اعتقال 93 شخصاً في حادثة مزارعي قصب السكر في إرلين، وفي عام 1926 تأسست اتحاد الفلاحين التايوانيين الذي وصل عدد أعضائه إلى 24,100 شخص في ذروته؛ كما تأسس الحزب الشيوعي التايواني في شنغهاي عام 1928. فشلت جميع الالتماسات البرلمانية الخمس عشرة، مما أدى إلى ظهور ثلاثة مسارات مختلفة اشتعلت في آن واحد وتنافست وتكاملت فيما بينها، حتى توفي جيانغ وي شوي في عام 1931.",
+        "category": "history",
+        "href": "/ar/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
+      {
+        "title": "شي لانغ: من قائد في قوات تشنغ إلى جنرال لجيش تشينغ، لم يكن بمفرده من قرر مصير تايوان",
+        "desc": "في معركة بنغهو البحرية عام 1683، قاد شي لانغ جيش تشينغ لهزيمة أسطول عائلة تشنغ؛ لكن هذا القائد الذي انتقل من خدمة تشنغ تشنغ غونغ إلى البلاط الإمبراطوري لأسرة تشينغ، لم يترك جدلاً في ساحة المعركة فحسب، بل في مدى استحقاق تايوان للبقاء ومن يملك الحق في كتابة هذا التاريخ.",
+        "category": "people",
+        "href": "/ar/people/shi-lang-admiral",
+        "date": "2026-12-22T23:11:11+08:00",
         "readingTime": 10,
         "image": ""
       },
@@ -2931,15 +2949,6 @@
         "image": "/article-images/history/rover-case-south-formosa-map-legendre-1869.webp"
       },
       {
-        "title": "الحركات الاجتماعية في تايوان خلال فترة الحكم الياباني",
-        "desc": "في 30 يناير 1921، قاد لين شيان تانغ 178 شخصاً لتقديم التماس إلى البرلمان الإمبراطوري الياباني لإنشاء برلمان تايواني. وفي 17 أكتوبر من العام نفسه، تأسست جمعية الثقافة التايوانية وتولى جيانغ وي شوي منصب المدير التنفيذي. وفي 10 يوليو 1927، تأسس حزب الشعب التايواني ليصبح أول حزب سياسي للتايوانيين تحت الحكم الياباني. شهد عام 1925 اعتقال 93 شخصاً في حادثة مزارعي قصب السكر في إرلين، وفي عام 1926 تأسست اتحاد الفلاحين التايوانيين الذي وصل عدد أعضائه إلى 24,100 شخص في ذروته؛ كما تأسس الحزب الشيوعي التايواني في شنغهاي عام 1928. فشلت جميع الالتماسات البرلمانية الخمس عشرة، مما أدى إلى ظهور ثلاثة مسارات مختلفة اشتعلت في آن واحد وتنافست وتكاملت فيما بينها، حتى توفي جيانغ وي شوي في عام 1931.",
-        "category": "history",
-        "href": "/ar/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
-      },
-      {
         "title": "ست عشرة سنة من الوجود الإسباني في شمال تايوان: محاولات استعمارية من جزيرة هيبينغ إلى دان شوي",
         "desc": "في مايو 1626، أبحر الأسطول الإسباني شمالًا من مانيلا وهبط في ميناء جيلونج، حيث أسس مدينة سان سالفادور في جزيرة شياولياو (جزيرة هيبينغ حاليًا). على مدار ست عشرة سنة، بنوا مدينة سانتو دومينغو في دان شوي، وأرسلوا مستكشفين إلى حوض تايبيه، ودخلوا في صراعات مع شعب غاملان؛ لكنهم ظلوا يعتمدون كليًا على إمدادات مانيلا لإعالة حاميتهم. وفي أغسطس 1642، استولى الهولنديون على جيلونج، وانسحبت إسبانيا من تايوان، ولم يتبقَّ سوى أسماء المواقع وبقايا بعض الجدران.",
         "category": "history",
@@ -2983,18 +2992,36 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/history/xianguang-second-village-guishan-2008.webp"
-      },
-      {
-        "title": "أزمة مضيق تايوان وتطور العلاقات عبر المضيق",
-        "desc": "من ذاكرة قذائف جينمان إلى الحياة اليومية البوذية لشاب نابض في تايبي، كيف شكّلت أزمة مضيق تايوان على مدى سبعين عاماً الروح الجماعية للتايوانيين",
-        "category": "history",
-        "href": "/ar/history/taiwan-strait-crises-and-cross-strait-relations",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 15,
-        "image": "/article-images/history/uss-independence-taiwan-strait-crisis-1996.webp"
       }
     ],
     "ru": [
+      {
+        "title": "Red Candle Games: история Тайваня, которую не остановить ни одной фуцзю",
+        "desc": "В 2017 году шестеро тайваньцев создали хоррор на тему Белого террора, который в первую неделю возглавил глобальный список хитов Steam. В 2019 году продолжение «Devotion» из-за одной фуцзю с надписью «Си Цзиньпин — Винни-Пух» было полностью запрещено в Китае и исчезло из Steam до сих пор. В 2024 году та же команда выпустила даосистский панк-экшн «Nine Sols», продала 800 тысяч копий и получила премию Sony за лучшую инди-игру. История Red Candle Games — это история о том, как запрещённые вернулись через свои произведения.",
+        "category": "technology",
+        "href": "/ru/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Культура мотоциклов Тайваня",
+        "desc": "Остров с самой высокой в мире плотностью мотоциклов: 23 миллиона человек ездят на более чем 14 миллионах мотоциклов не по выбору, а из-за десятилетийного отсутствия общественного транспорта. Компания Sanyang в 1961 году выпустила первый местный мотоцикл по лицензии Honda, а Kymco позже достигла годового выпуска в 570 тысяч единиц, войдя в мировую пятерку. Горэс Лук, проектировавший Xbox, основал Gogoro, желая превратить весь остров в полигон для электрических двухколёсных транспортных средств за 6 секунд замены батареи. Но под каскадом мотоциклов на мосту Тайбэй скрываются ежегодные ~3000 жертв ДТП и борьба за выживание традиционных мотоциклетных мастерских.",
+        "category": "lifestyle",
+        "href": "/ru/lifestyle/taiwan-scooter-culture",
+        "date": "2026-12-23T00:49:47+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Общественные движения Тайваня в период японского правления",
+        "desc": "30 января 1921 года Линь Сяньтан и еще 178 человек подали петицию в Имперский парламент Японии о создании Тайваньского парламента; 17 октября того же года была основана Тайваньская культурная ассоциация под руководством исполнительного директора Цзян Вэйшуя; 10 июля 1927 года была создана Народная партия Тайваня — первая политическая партия тайваньцев под японским правлением. В 1925 году в ходе инцидента с сахарными фермерами Эрлинь было арестовано 93 человека; в 1926 году создано Объединение крестьян Тайваня, численность которого в период расцвета достигла 24 100 человек; в 1928 году в Шанхае была основана Коммунистическая партия Тайваня. Все 15 петиций о создании парламента потерпели неудачу, одновременно вспыхнули три различных политических пути, которые сосуществовали и конкурировали друг с другом; в 1931 году Цзян Вэйшуй скончался от болезни.",
+        "category": "history",
+        "href": "/ru/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
       {
         "title": "Острова и морская культура: от каменных ловушек Пэнъуй до сезона летучих рыб на острове Ляньцзы",
         "desc": "Около 95% всех каменных рыболовных ловушек в мире сосредоточено на Пэнъуй — по данным обследования 2008–2009 годов, их там 592. В сезоне летучих рыб на Ляньцзы у племени дэу есть целый набор табу, одни из которых оказывают эффект ресурсного менеджмента: во время сезона летучих рыб не ловят рифовых рыб, что совпадает с их нерестом, давая им передышку. Эти острова — не просто окраины Тайваня, они — музей морской мудрости человечества, созданный за три столетия",
@@ -3047,15 +3074,6 @@
         "href": "/ru/people/tsai-jui-yueh",
         "date": "2026-12-22T08:56:36+08:00",
         "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "Культура мотоциклов Тайваня",
-        "desc": "Остров с самой высокой в мире плотностью мотоциклов: 23 миллиона человек ездят на более чем 14 миллионах мотоциклов не по выбору, а из-за десятилетийного отсутствия общественного транспорта. Компания Sanyang в 1961 году выпустила первый местный мотоцикл по лицензии Honda, а Kymco позже достигла годового выпуска в 570 тысяч единиц, войдя в мировую пятерку. Горэс Лук, проектировавший Xbox, основал Gogoro, желая превратить весь остров в полигон для электрических двухколёсных транспортных средств за 6 секунд замены батареи. Но под каскадом мотоциклов на мосту Тайбэй скрываются ежегодные ~3000 жертв ДТП и борьба за выживание традиционных мотоциклетных мастерских.",
-        "category": "lifestyle",
-        "href": "/ru/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-22T08:56:36+08:00",
-        "readingTime": 10,
         "image": ""
       },
       {
@@ -3246,34 +3264,16 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 7,
         "image": "/article-images/history/baxian-caves-changbin-2011.webp"
-      },
-      {
-        "title": "Психологическая война: от стены вещания на Цзиньмэне к парадигмальному сдвигу в ИИ-позновательных операциях",
-        "desc": "От призывов Дэн Лицзюнь на стене вещания Цзиньмэня 1960-х годов и воздушных сбросах «продуктов для перехода на нашу сторону» до цифровой эпохи 2026 года с информационной проникновенностью и ИИ-позновательной манипуляцией — перебережная психологическая война эволюционировала от физического материального соблазнения к цифровому семантическому противостоянию. Статья подробно систематизирует исторический контекст тайваньской психологической войны против Китая, конкретные списки материалов и сопоставляет вызовы текущего этапа индустриализации ИИ.",
-        "category": "history",
-        "href": "/ru/history/psychological-warfare",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 8,
-        "image": "/article-images/history/kinmen-beishan-broadcasting-wall-2013.webp"
-      },
-      {
-        "title": "Циньский период",
-        "desc": "История правления Цин на Тайване: в 1683 году Шы Лань захватил Пэньху, и Тайвань вошла в состав империи. В последующие 212 лет — от политики трёх запретов и линии «тунью-нь хуньсянь» пассивного контроля — курс переориентировался на открытие портов для торговли и модернизацию при учреждении провинции. Ханьские иммигранты формировали общественный порядок в процессе освоения земель и клановых конфликтов, в то время как пинпу (равнинные аборигены) сталкивались с потерей земель и исчезновением культуры. Муданьский инцидент 1874 года побудил Шэнь Баочжэнь продвигать политику «кайшань фуфань» (разработка гор и умиротворение аборигенов). В 1885 году Лью Мыньчжуань стал первым наместником провинции, начал строительство железных дорог, прокладку телеграфа и организацию почты. Магуаньский договор 1895 года отдал Тайвань Японии, Тайваньская демократическая республика распалась менее чем за два месяца, что ещё больше раскрыло неспособность тогдашнего общества к единой мобилизации.",
-        "category": "history",
-        "href": "/ru/history/qing-dynasty-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/taiwan-dili-tu-kangxi-map-section.webp"
       }
     ],
     "de": [
       {
-        "title": "Taiwans Savannennachtschwalbe: Das Flussbett ist weg, jetzt brütet sie auf dem Dach",
-        "desc": "Zwei Uhr nachts, draußen ruft es ohne Pause. Anwohner beschweren sich bei der Stadt, dabei sitzt der Vogel auf ihrem Dach. Taiwans endemische Unterart der Savannennachtschwalbe war vor 2000 noch selten. Als die Flussbetten verschwanden, zog sie auf Flachdächer und legt dort ohne Nest zwei Eier auf den Beton. Ein Männchen kann über 13.000 Mal pro Nacht rufen. Anpassen muss sich der Mensch.",
-        "category": "nature",
-        "href": "/de/nature/taiwan-savanna-nightjar",
-        "date": "2026-12-22T22:42:56+08:00",
-        "readingTime": "8 分鐘",
+        "title": "Red Candle Games: Eine taiwanesische Geschichte, die kein Talisman aufhalten kann",
+        "desc": "2017 entwickelten sechs Taiwaner ein Horrorspiel über den Weißen Terror, das in der ersten Woche die globalen Steam-Verkaufscharts anführte. 2019 wurde der Nachfolger „Devotion“ wegen eines Talismans in China komplett gesperrt und ist bis heute auf Steam verschwunden. 2024 verkauften sie mit dem taoistischen Punk-Actionspiel „Nine Sols“ 800.000 Exemplare und gewannen den Sony Independent Game Award. Die Geschichte von Red Candle: Wer verbannt wurde, kehrt mit seinem Werk zurück.",
+        "category": "technology",
+        "href": "/de/technology/red-candle-games",
+        "date": "2026-12-23T01:01:05+08:00",
+        "readingTime": 10,
         "image": ""
       },
       {
@@ -3281,8 +3281,26 @@
         "desc": "Diese Insel hat die weltweit höchste Motorraddichte: 23 Millionen Menschen nutzen über 14 Millionen Motorräder – nicht aus Leidenschaft, sondern weil der öffentliche Nahverkehr seit Jahren unzureichend ist. 1961 fertigte SYM mit einer Lizenz von Honda das erste lokal produzierte Motorrad an, während Kymco später mit einer Jahresproduktion von 570.000 Fahrzeugen weltweit auf Platz fünf aufstieg. Lu Xue-sen, der einst für die Xbox mitentwickelte, gründete Gogoro mit dem Ziel, die gesamte Insel durch einen Batteriewechsel in nur 6 Sekunden zu einem Testgelände für elektrische Zweiräder zu machen. Doch unter den kaskadenartigen Fahrzeugströmen der Taipei-Brücke verbirgt sich eine Tragik: jährlich sterben etwa 3.000 Menschen im Straßenverkehr, während traditionelle Motorradwerkstätten um ihre wirtschaftliche Existenz kämpfen.",
         "category": "lifestyle",
         "href": "/de/lifestyle/taiwan-scooter-culture",
-        "date": "2026-12-20T12:44:17+08:00",
+        "date": "2026-12-23T00:49:47+08:00",
         "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "Sozialbewegungen in Taiwan während der japanischen Kolonialzeit",
+        "desc": "Am 30. Januar 1921 reichte Lin Hsien-tang gemeinsam mit 178 Personen eine Petition an den japanischen Kaiserlichen Reichstag ein, in der die Einrichtung eines taiwanesischen Parlaments gefordert wurde. Am 17. Oktober desselben Jahres wurde die Taiwanesische Kulturvereinigung gegründet, mit Chiang Wei-shui als Geschäftsführer. Am 10. Juli 1927 wurde die Taiwanesische Volkspartei gegründet, die erste Partei der Taiwaner unter japanischer Herrschaft. 1925 wurden beim Erlin-Zuckerrohrbauern-Vorfall 93 Personen verhaftet. 1926 wurde der Taiwanesische Bauernverband gegründet, der in seiner Blütezeit 24.100 Mitglieder zählte. 1928 wurde die Taiwanesische Kommunistische Partei in Shanghai gegründet. Alle 15 Parlamentspetitionen scheiterten; drei politische Strömungen entstanden gleichzeitig, konkurrierten jedoch miteinander. 1931 starb Chiang Wei-shui an einer Krankheit.",
+        "category": "history",
+        "href": "/de/history/social-movements-during-japanese-rule",
+        "date": "2026-12-23T00:33:15+08:00",
+        "readingTime": null,
+        "image": "/article-images/history/police-law-incident-badges-2019.webp"
+      },
+      {
+        "title": "Taiwans Savannennachtschwalbe: Das Flussbett ist weg, jetzt brütet sie auf dem Dach",
+        "desc": "Zwei Uhr nachts, draußen ruft es ohne Pause. Anwohner beschweren sich bei der Stadt, dabei sitzt der Vogel auf ihrem Dach. Taiwans endemische Unterart der Savannennachtschwalbe war vor 2000 noch selten. Als die Flussbetten verschwanden, zog sie auf Flachdächer und legt dort ohne Nest zwei Eier auf den Beton. Ein Männchen kann über 13.000 Mal pro Nacht rufen. Anpassen muss sich der Mensch.",
+        "category": "nature",
+        "href": "/de/nature/taiwan-savanna-nightjar",
+        "date": "2026-12-22T22:42:56+08:00",
+        "readingTime": "8 分鐘",
         "image": ""
       },
       {
@@ -3484,15 +3502,6 @@
         "image": "/article-images/history/la-galissonniere-bombards-keelung-1887.webp"
       },
       {
-        "title": "Sozialbewegungen in Taiwan während der japanischen Kolonialzeit",
-        "desc": "Am 30. Januar 1921 reichte Lin Hsien-tang gemeinsam mit 178 Personen eine Petition an den japanischen Kaiserlichen Reichstag ein, in der die Einrichtung eines taiwanesischen Parlaments gefordert wurde. Am 17. Oktober desselben Jahres wurde die Taiwanesische Kulturvereinigung gegründet, mit Chiang Wei-shui als Geschäftsführer. Am 10. Juli 1927 wurde die Taiwanesische Volkspartei gegründet, die erste Partei der Taiwaner unter japanischer Herrschaft. 1925 wurden beim Erlin-Zuckerrohrbauern-Vorfall 93 Personen verhaftet. 1926 wurde der Taiwanesische Bauernverband gegründet, der in seiner Blütezeit 24.100 Mitglieder zählte. 1928 wurde die Taiwanesische Kommunistische Partei in Shanghai gegründet. Alle 15 Parlamentspetitionen scheiterten; drei politische Strömungen entstanden gleichzeitig, konkurrierten jedoch miteinander. 1931 starb Chiang Wei-shui an einer Krankheit.",
-        "category": "history",
-        "href": "/de/history/social-movements-during-japanese-rule",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/police-law-incident-badges-2019.webp"
-      },
-      {
         "title": "Seizeize Jahre spanisches Nordtaiwan: Koloniale Versuche von Hepingdao bis Tamsui",
         "desc": "Im Mai 1626 segelte eine spanische Flotte von Manila nach Norden, landete im Hafen von Keelung und errichtete auf Hepingdao die Stadt San Salvador. In den folgenden sechzehn Jahren bauten sie in Tamsui die Stadt Santo Domingo, erkundeten das Becken von Taipeh und gerieten in Konflikte mit den Kavalan, blieben jedoch stets von Hilfslieferungen aus Manila abhängig. Im August 1642 eroberten die Niederländer Keelung, woraufhin sich die Spanier aus Taiwan zurückzogen.",
         "category": "history",
@@ -3527,15 +3536,6 @@
         "date": "2026-12-08T22:06:35+08:00",
         "readingTime": 12,
         "image": "/article-images/history/xianguang-second-village-guishan-2008.webp"
-      },
-      {
-        "title": "Taiwans Transitional Justice",
-        "desc": "Taiwan hat fast sechstausend Verurteilungen aus der autoritären Ära aufgehoben, doch kaum ein Täter wurde zur Rechenschaft gezogen – diese Diskrepanz ist schwerer zu erklären als der Weiße Terror selbst.",
-        "category": "history",
-        "href": "/de/history/taiwan-transitional-justice",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/tsai-kun-lin-press-conference-2014.webp"
       }
     ]
   }

@@ -1125,3 +1125,46 @@
 {"ts": "2026-12-22T22:05:21Z", "slug": "inbox:台北上海雙城論壇 NEW — 一個城市對城市的論壇怎麼走到今天（需哲宇裁定）", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-22T22:05:21Z", "slug": "inbox:驗票 NEW — 只差一百多票的時候，票會被重新數一次", "stage": "inbox", "status": "pending", "source": "observed"}
 {"ts": "2026-12-22T22:05:21Z", "slug": "inbox:貢獻者薄稿加深 batch EVOLVE — 八篇 INBOX 題目已由投稿補上", "stage": "inbox", "status": "pending", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "金城武", "stage": "ship", "status": "done", "source": "observed", "sha": "728dbba20c2b"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "張忠謀", "stage": "ship", "status": "done", "source": "observed", "sha": "4d0fcbeeaa7d"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "重新計票", "stage": "ship", "status": "done", "source": "observed", "sha": "6c491cb989ac"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "room_projection", "status": "unknown", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣同婚與性別平權", "stage": "ship", "status": "done", "source": "observed", "sha": "2fddab0b7450"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "聖嬰與台灣的冬天", "stage": "ship", "status": "done", "source": "observed", "sha": "0c006215bd75"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "room_projection", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "room_prose", "status": "revise", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "國安基金", "stage": "ship", "status": "done", "source": "observed", "sha": "3f78c4e54494"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "viewpoint", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "research", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "room_projection", "status": "pass", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "room_prose", "status": "pass", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣建築", "stage": "ship", "status": "done", "source": "observed", "sha": "e0a27c7f9b9f"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "台灣與核能的討論", "stage": "projection", "status": "done", "source": "observed"}
+{"ts": "2026-12-23T22:05:10Z", "slug": "inbox:舊文勘誤第二批留下的兩句 EVOLVE — 找到出處，找不到就刪", "stage": "inbox", "status": "pending", "source": "observed"}

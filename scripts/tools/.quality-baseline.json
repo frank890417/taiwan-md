@@ -1,8 +1,8 @@
 {
   "version": "ssot-1.0",
-  "timestamp": "2026-12-22T22:04:58Z",
-  "total": 1460,
-  "flagged": 901,
+  "timestamp": "2026-12-23T22:04:46Z",
+  "total": 1463,
+  "flagged": 898,
   "files": [
     {
       "file": "music/台灣KTV文化.md",
@@ -395,11 +395,6 @@
       "reasons": "未人工審核; 塑膠句4個; 英式短句開場3處; 稀薄段落×1"
     },
     {
-      "file": "economy/台灣企業：台積電.md",
-      "score": 4,
-      "reasons": "未人工審核; 破折號5個; 分號4個; 英式短句開場3處"
-    },
-    {
       "file": "economy/羊奶.md",
       "score": 4,
       "reasons": "未人工審核; 英式短句開場3處; 稀薄段落×3"
@@ -765,11 +760,6 @@
       "reasons": "未人工審核; 分號11個; 英式短句開場5處"
     },
     {
-      "file": "art/台灣建築.md",
-      "score": 4,
-      "reasons": "塑膠句4個; 分號6個; 無腳註"
-    },
-    {
       "file": "art/當代台灣文學.md",
       "score": 4,
       "reasons": "未人工審核; 破折號10個; 英式短句開場3處"
@@ -907,7 +897,7 @@
     {
       "file": "lifestyle/台北橋機車瀑布.md",
       "score": 7,
-      "reasons": "年份4個; 空洞詞5個; 未人工審核; 套路結尾; 稀薄段落×2"
+      "reasons": "年份3個; 空洞詞5個; 未人工審核; 套路結尾; 稀薄段落×2"
     },
     {
       "file": "lifestyle/台灣垃圾車音樂.md",
@@ -1025,11 +1015,6 @@
       "reasons": "空洞詞6個; 未人工審核; 塑膠句2個; 稀薄段落×4"
     },
     {
-      "file": "lifestyle/台灣騎樓文化與街景.md",
-      "score": 6,
-      "reasons": "年份僅0個; 塑膠句4個; 破折號7個"
-    },
-    {
       "file": "lifestyle/郵局.md",
       "score": 4,
       "reasons": "未人工審核; 塑膠句4個; 英式短句開場3處"
@@ -1121,8 +1106,8 @@
     },
     {
       "file": "society/台灣與核能的討論.md",
-      "score": 4,
-      "reasons": "空洞詞9個; 未人工審核; 稀薄段落×1"
+      "score": 5,
+      "reasons": "空洞詞17個; 未人工審核; 稀薄段落×1"
     },
     {
       "file": "society/慈濟.md",
@@ -1172,7 +1157,7 @@
     {
       "file": "society/LGBTQ.md",
       "score": 6,
-      "reasons": "空洞詞17個; 未人工審核; 塑膠句2個; 稀薄段落×1"
+      "reasons": "空洞詞16個; 未人工審核; 塑膠句2個; 稀薄段落×1"
     },
     {
       "file": "society/台灣志工文化與公益參與.md",
@@ -1358,11 +1343,6 @@
       "file": "society/台灣動物用藥爭議.md",
       "score": 5,
       "reasons": "未人工審核; 塑膠句1個; 破折號6個; 分號6個; 英式短句開場3處"
-    },
-    {
-      "file": "society/台灣同婚與性別平權.md",
-      "score": 10,
-      "reasons": "年份2個; 空洞詞5個; 未人工審核; 連續bullet4行; 塑膠句2個; 破折號6個; 分號5個; 稀薄段落×4; 無腳註"
     },
     {
       "file": "society/台灣與史瓦帝尼.md",
@@ -1748,6 +1728,11 @@
       "file": "politics/政黨輪替.md",
       "score": 4,
       "reasons": "未人工審核; 塑膠句1個; 英式短句開場4處; 稀薄段落×1"
+    },
+    {
+      "file": "politics/重新計票.md",
+      "score": 4,
+      "reasons": "空洞詞17個; 未人工審核"
     },
     {
       "file": "politics/罷免制度.md",
@@ -4002,7 +3987,7 @@
     {
       "file": "geography/台灣地圖怎麼讀.md",
       "score": 4,
-      "reasons": "破折號13個; 英式短句開場3處; 稀薄段落×1"
+      "reasons": "破折號12個; 英式短句開場3處; 稀薄段落×1"
     },
     {
       "file": "geography/水往上流.md",

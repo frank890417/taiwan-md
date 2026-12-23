@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "generator": "scripts/tools/article-census.py",
-  "head": "d33ec87f0",
+  "head": "2b23332a4",
   "scope": "knowledge/{Category}/*.md（中文 SSOT；不含 knowledge/{lang}/ 譯文與 _ hub）",
-  "n": 1458,
+  "n": 1461,
   "thresholds": {
     "a_fn_floor": 5,
     "a_cjk_floor": 2000,
@@ -24,8 +24,8 @@
   "traffic_sources": {
     "ga": {
       "file": "public/api/dashboard-analytics.json:ga.topArticles7d",
-      "start": "2026-11-25",
-      "end": "2026-12-23",
+      "start": "2026-11-26",
+      "end": "2026-12-24",
       "days": 28,
       "rows": 20,
       "metric": "views",
@@ -38,74 +38,74 @@
     "C": "沒有可用封面圖",
     "D": "內文簡陋（該進 REWRITE），依流量排序"
   },
-  "tier_counts": { "A": 5, "B": 21, "C": 888, "D": 219 },
-  "curation_counts": { "none": 141, "incubating": 1314, "verified": 3 },
-  "curation_reason_counts": { "none": 604, "unverified": 598, "thin": 112 },
-  "cover_counts": { "local": 570, "none": 888 },
-  "c_subtypes": { "C3": 772, "C2": 101, "C1": 15 },
+  "tier_counts": { "A": 5, "B": 24, "C": 885, "D": 220 },
+  "curation_counts": { "none": 143, "incubating": 1315, "verified": 3 },
+  "curation_reason_counts": { "none": 604, "unverified": 599, "thin": 112 },
+  "cover_counts": { "local": 576, "none": 885 },
+  "c_subtypes": { "C3": 769, "C2": 101, "C1": 15 },
   "distribution": {
     "all": {
-      "n": 1449,
+      "n": 1452,
       "cjk": {
-        "p5": 1297,
+        "p5": 1298,
         "p10": 1572,
-        "p25": 2248,
-        "p33": 2657,
-        "p50": 3596,
-        "p75": 4746,
+        "p25": 2256,
+        "p33": 2668,
+        "p50": 3606,
+        "p75": 4749,
         "p90": 5792,
-        "n": 1449,
-        "mean": 3722.4
+        "n": 1452,
+        "mean": 3729.3
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 1,
+        "p10": 2,
         "p25": 8,
         "p33": 10,
         "p50": 13,
-        "p75": 19,
-        "p90": 33,
-        "n": 1449,
-        "mean": 16.1
+        "p75": 20,
+        "p90": 34,
+        "n": 1452,
+        "mean": 16.2
       }
     },
     "walked_rewrite": {
-      "n": 445,
+      "n": 452,
       "cjk": {
-        "p5": 1668,
-        "p10": 2020,
-        "p25": 3164,
-        "p33": 3765,
-        "p50": 4634,
-        "p75": 5933,
-        "p90": 7328,
-        "n": 445,
-        "mean": 4736.2
+        "p5": 1672,
+        "p10": 2047,
+        "p25": 3175,
+        "p33": 3808,
+        "p50": 4643,
+        "p75": 5917,
+        "p90": 7335,
+        "n": 452,
+        "mean": 4749.4
       },
       "fn_defs": {
         "p5": 5,
         "p10": 8,
         "p25": 11,
         "p33": 14,
-        "p50": 21,
-        "p75": 35,
+        "p50": 22,
+        "p75": 36,
         "p90": 52,
-        "n": 445,
-        "mean": 26.0
+        "n": 452,
+        "mean": 26.4
       }
     },
     "no_evidence": {
-      "n": 810,
+      "n": 808,
       "cjk": {
         "p5": 1262,
         "p10": 1470,
-        "p25": 2020,
-        "p33": 2433,
-        "p50": 3311,
+        "p25": 2030,
+        "p33": 2435,
+        "p50": 3317,
         "p75": 4523,
         "p90": 4969,
-        "n": 810,
-        "mean": 3342.3
+        "n": 808,
+        "mean": 3346.1
       },
       "fn_defs": {
         "p5": 0,
@@ -115,58 +115,58 @@
         "p50": 12,
         "p75": 15,
         "p90": 20,
-        "n": 810,
+        "n": 808,
         "mean": 12.4
       }
     },
     "incubating": {
-      "n": 1314,
+      "n": 1315,
       "cjk": {
         "p5": 1280,
         "p10": 1539,
-        "p25": 2206,
-        "p33": 2657,
-        "p50": 3669,
-        "p75": 4759,
+        "p25": 2213,
+        "p33": 2672,
+        "p50": 3677,
+        "p75": 4763,
         "p90": 5780,
-        "n": 1314,
-        "mean": 3731.5
+        "n": 1315,
+        "mean": 3738.1
       },
       "fn_defs": {
         "p5": 0,
-        "p10": 1,
+        "p10": 2,
         "p25": 8,
         "p33": 10,
         "p50": 13,
         "p75": 19,
-        "p90": 33,
-        "n": 1314,
-        "mean": 16.2
+        "p90": 34,
+        "n": 1315,
+        "mean": 16.3
       }
     },
     "recent_45d": {
-      "n": 293,
+      "n": 296,
       "cjk": {
         "p5": 1288,
-        "p10": 2256,
-        "p25": 3916,
-        "p33": 4249,
-        "p50": 4523,
+        "p10": 2357,
+        "p25": 3926,
+        "p33": 4264,
+        "p50": 4538,
         "p75": 4843,
-        "p90": 5301,
-        "n": 293,
-        "mean": 4210.8
+        "p90": 5333,
+        "n": 296,
+        "mean": 4233.0
       },
       "fn_defs": {
         "p5": 2,
         "p10": 7,
         "p25": 12,
         "p33": 13,
-        "p50": 14,
+        "p50": 15,
         "p75": 17,
-        "p90": 21,
-        "n": 293,
-        "mean": 15.1
+        "p90": 22,
+        "n": 296,
+        "mean": 15.5
       }
     }
   },
@@ -189,10 +189,10 @@
         "category": "Food",
         "curation": null,
         "curationReason": null,
-        "reason": "A1 零查證證據：字數 1832 < 2000",
+        "reason": "A1 零查證證據：字數 1728 < 2000",
         "cover": "local",
-        "cjk": 1832,
-        "fn": 5
+        "cjk": 1728,
+        "fn": 6
       },
       {
         "path": "knowledge/Food/台灣麵食文化.md",
@@ -362,6 +362,17 @@
         "fn": 15
       },
       {
+        "path": "knowledge/People/張忠謀.md",
+        "title": "張忠謀：想當作家的學生，54 歲接下工研院",
+        "category": "People",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 38、字數 5586",
+        "cover": "local",
+        "cjk": 5586,
+        "fn": 38
+      },
+      {
         "path": "knowledge/People/末永仁.md",
         "title": "末永仁：清晨五點下田的技師，把日本稻種進台灣的兩期作",
         "category": "People",
@@ -459,6 +470,28 @@
         "cover": "local",
         "cjk": 4561,
         "fn": 36
+      },
+      {
+        "path": "knowledge/Society/台灣同婚與性別平權.md",
+        "title": "台灣同婚與性別平權：祁家威被拒絕三十年，最後在證人欄簽了名",
+        "category": "Society",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 33、字數 4903",
+        "cover": "local",
+        "cjk": 4903,
+        "fn": 33
+      },
+      {
+        "path": "knowledge/Technology/海底電纜.md",
+        "title": "海底電纜：矽盾頂上看得到，命脈底下看不見",
+        "category": "Technology",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "標記於 2026-11-17 之後走過 REWRITE 2026-12-23；腳註 51、字數 4487",
+        "cover": "none",
+        "cjk": 4487,
+        "fn": 51
       }
     ],
     "D": [
@@ -496,15 +529,26 @@
         "fn": 5
       },
       {
-        "path": "knowledge/Economy/台灣企業：和碩聯合.md",
-        "title": "和碩聯合科技：替蘋果組 iPhone、替任天堂組 Switch 的代工廠",
-        "category": "Economy",
+        "path": "knowledge/Nature/特有種.md",
+        "title": "特有種",
+        "category": "Nature",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：腳註 5、零媒體、段落 50 段／中位 42 字",
+        "reason": "3 軸弱：字數 2240、腳註 5、零媒體",
         "cover": "none",
-        "cjk": 2999,
+        "cjk": 2240,
         "fn": 5
+      },
+      {
+        "path": "knowledge/Culture/菜市場名.md",
+        "title": "菜市場名",
+        "category": "Culture",
+        "curation": "incubating",
+        "curationReason": "thin",
+        "reason": "3 軸弱：字數 1261、零媒體、段落 17 段／中位 52 字",
+        "cover": "none",
+        "cjk": 1261,
+        "fn": 8
       },
       {
         "path": "knowledge/Art/EEWH綠建築標章.md",
@@ -771,17 +815,6 @@
         "fn": 0
       },
       {
-        "path": "knowledge/Culture/菜市場名.md",
-        "title": "菜市場名",
-        "category": "Culture",
-        "curation": "incubating",
-        "curationReason": "thin",
-        "reason": "3 軸弱：字數 1261、零媒體、段落 17 段／中位 52 字",
-        "cover": "none",
-        "cjk": 1261,
-        "fn": 8
-      },
-      {
         "path": "knowledge/Culture/語言多樣性與母語文化.md",
         "title": "語言多樣性與母語文化",
         "category": "Culture",
@@ -879,6 +912,17 @@
         "cover": "none",
         "cjk": 2211,
         "fn": 7
+      },
+      {
+        "path": "knowledge/Economy/台灣企業：和碩聯合.md",
+        "title": "和碩聯合科技：替蘋果組 iPhone、替任天堂組 Switch 的代工廠",
+        "category": "Economy",
+        "curation": "incubating",
+        "curationReason": "unverified",
+        "reason": "3 軸弱：腳註 5、零媒體、段落 50 段／中位 42 字",
+        "cover": "none",
+        "cjk": 2999,
+        "fn": 5
       },
       {
         "path": "knowledge/Economy/台灣企業：廣達電腦.md",
@@ -1354,6 +1398,17 @@
         "fn": 1
       },
       {
+        "path": "knowledge/Lifestyle/台北橋機車瀑布.md",
+        "title": "台北橋機車瀑布：鋼鐵洪流中的庶民動能與城市美學",
+        "category": "Lifestyle",
+        "curation": "incubating",
+        "curationReason": null,
+        "reason": "3 軸弱：字數 1828、腳註 7、零媒體",
+        "cover": "none",
+        "cjk": 1828,
+        "fn": 7
+      },
+      {
         "path": "knowledge/Lifestyle/台灣YouBike文化與城市微交通革命.md",
         "title": "台灣 YouBike 文化與城市微交通革命",
         "category": "Lifestyle",
@@ -1381,10 +1436,10 @@
         "category": "Lifestyle",
         "curation": "incubating",
         "curationReason": null,
-        "reason": "3 軸弱：字數 2165、腳註 0、零媒體",
+        "reason": "3 軸弱：字數 2150、腳註 2、零媒體",
         "cover": "none",
-        "cjk": 2165,
-        "fn": 0
+        "cjk": 2150,
+        "fn": 2
       },
       {
         "path": "knowledge/Lifestyle/平均住院天數.md",
@@ -1528,17 +1583,6 @@
         "cover": "none",
         "cjk": 1288,
         "fn": 0
-      },
-      {
-        "path": "knowledge/Nature/特有種.md",
-        "title": "特有種",
-        "category": "Nature",
-        "curation": "incubating",
-        "curationReason": "unverified",
-        "reason": "3 軸弱：字數 2240、腳註 5、零媒體",
-        "cover": "none",
-        "cjk": 2240,
-        "fn": 5
       },
       {
         "path": "knowledge/Nature/生態多樣性.md",
@@ -2866,10 +2910,10 @@
         "category": "Technology",
         "curation": "incubating",
         "curationReason": "unverified",
-        "reason": "3 軸弱：字數 1609、零媒體、段落 23 段／中位 42 字",
+        "reason": "3 軸弱：字數 1612、零媒體、段落 23 段／中位 43 字",
         "cover": "none",
-        "cjk": 1609,
-        "fn": 12
+        "cjk": 1612,
+        "fn": 13
       }
     ]
   },
@@ -2994,12 +3038,13 @@
     "knowledge/Society/台灣的道德課去哪了.md",
     "knowledge/People/陳樹菊.md",
     "knowledge/People/蕭上農.md",
-    "knowledge/People/魏哲家.md",
-    "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/Society/台灣邦交國與國際外交.md",
+    "knowledge/People/許美華.md",
+    "knowledge/People/魏哲家.md",
     "knowledge/Nature/台灣藍鵲.md",
-    "knowledge/Economy/台灣企業：和碩聯合.md",
+    "knowledge/Nature/特有種.md",
     "knowledge/Lifestyle/夜生活與KTV文化.md",
+    "knowledge/Culture/菜市場名.md",
     "knowledge/About/台灣官方網站資源.md",
     "knowledge/About/台灣官方網站資源重寫.md",
     "knowledge/About/文章如何誕生.md",
@@ -3012,7 +3057,6 @@
     "knowledge/Art/台灣傳統藝術.md",
     "knowledge/Art/台灣劇場與表演藝術.md",
     "knowledge/Art/台灣原住民當代藝術.md",
-    "knowledge/Art/台灣建築.md",
     "knowledge/Art/台灣攝影.md",
     "knowledge/Art/台灣散文.md",
     "knowledge/Art/台灣文學史.md",
@@ -3109,7 +3153,6 @@
     "knowledge/Culture/神豬.md",
     "knowledge/Culture/紙傘.md",
     "knowledge/Culture/茄芷袋.md",
-    "knowledge/Culture/菜市場名.md",
     "knowledge/Culture/語言多樣性與母語文化.md",
     "knowledge/Culture/誠品書店.md",
     "knowledge/Culture/農曆七月.md",
@@ -3145,6 +3188,7 @@
     "knowledge/Economy/台灣企業：台塑集團.md",
     "knowledge/Economy/台灣企業：台泥.md",
     "knowledge/Economy/台灣企業：台達電子.md",
+    "knowledge/Economy/台灣企業：和碩聯合.md",
     "knowledge/Economy/台灣企業：國泰金控.md",
     "knowledge/Economy/台灣企業：大立光電.md",
     "knowledge/Economy/台灣企業：奇美實業.md",
@@ -3249,6 +3293,7 @@
     "knowledge/Geography/北大特區.md",
     "knowledge/Geography/北捷環狀線.md",
     "knowledge/Geography/台北101.md",
+    "knowledge/Geography/台灣五大地形與地理結構.md",
     "knowledge/Geography/台灣國家風景區系統.md",
     "knowledge/Geography/台灣地圖怎麼讀.md",
     "knowledge/Geography/台灣島嶼地理特色與形成.md",
@@ -3407,7 +3452,6 @@
     "knowledge/Nature/梅雨.md",
     "knowledge/Nature/櫻花鉤吻鮭.md",
     "knowledge/Nature/水獺.md",
-    "knowledge/Nature/特有種.md",
     "knowledge/Nature/生態多樣性.md",
     "knowledge/Nature/福爾摩沙鳥類學.md",
     "knowledge/Nature/臺灣夜鷹.md",
@@ -3453,7 +3497,6 @@
     "knowledge/People/廖瓊枝.md",
     "knowledge/People/廖鴻基.md",
     "knowledge/People/張志祺.md",
-    "knowledge/People/張忠謀.md",
     "knowledge/People/張惠妹.md",
     "knowledge/People/張明正.md",
     "knowledge/People/張艾嘉.md",
@@ -3548,7 +3591,6 @@
     "knowledge/People/蘇貞昌.md",
     "knowledge/People/許文龍.md",
     "knowledge/People/許淑淨.md",
-    "knowledge/People/許美華.md",
     "knowledge/People/許芳宜.md",
     "knowledge/People/謝淑薇.md",
     "knowledge/People/豬哥亮.md",
@@ -3571,7 +3613,6 @@
     "knowledge/People/鄭文琦.md",
     "knowledge/People/鄭麗文.md",
     "knowledge/People/酷的夢.md",
-    "knowledge/People/金城武.md",
     "knowledge/People/金針菇.md",
     "knowledge/People/鈕承澤.md",
     "knowledge/People/鍾理和.md",
@@ -3935,10 +3976,10 @@
       "f": 0
     },
     "knowledge/Art/台灣建築.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 13,
+      "il": 13,
       "ir": 0,
       "m": 0,
       "d": 0,
@@ -6582,6 +6623,16 @@
       "ir": 0,
       "m": 2,
       "d": 2,
+      "f": 0
+    },
+    "knowledge/Economy/國安基金.md": {
+      "c": "local",
+      "cr": true,
+      "i": 9,
+      "il": 9,
+      "ir": 0,
+      "m": 9,
+      "d": 9,
       "f": 0
     },
     "knowledge/Economy/夜市經濟學.md": {
@@ -11844,6 +11895,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Nature/聖嬰與台灣的冬天.md": {
+      "c": "local",
+      "cr": true,
+      "i": 3,
+      "il": 3,
+      "ir": 0,
+      "m": 3,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Nature/臺灣夜鷹.md": {
       "c": "none",
       "cr": false,
@@ -12815,14 +12876,14 @@
       "f": 0
     },
     "knowledge/People/張忠謀.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
-      "f": 0
+      "f": 1
     },
     "knowledge/People/張惠妹.md": {
       "c": "none",
@@ -15065,14 +15126,14 @@
       "f": 0
     },
     "knowledge/People/金城武.md": {
-      "c": "none",
-      "cr": false,
-      "i": 0,
-      "il": 0,
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
       "ir": 0,
       "m": 0,
       "d": 0,
-      "f": 0
+      "f": 3
     },
     "knowledge/People/金子昌太郎.md": {
       "c": "local",
@@ -16124,6 +16185,16 @@
       "d": 0,
       "f": 0
     },
+    "knowledge/Politics/重新計票.md": {
+      "c": "local",
+      "cr": true,
+      "i": 4,
+      "il": 4,
+      "ir": 0,
+      "m": 2,
+      "d": 2,
+      "f": 0
+    },
     "knowledge/Politics/韓流.md": {
       "c": "none",
       "cr": false,
@@ -16457,11 +16528,11 @@
     "knowledge/Society/台灣同婚與性別平權.md": {
       "c": "local",
       "cr": true,
-      "i": 0,
-      "il": 0,
+      "i": 3,
+      "il": 3,
       "ir": 0,
-      "m": 0,
-      "d": 0,
+      "m": 4,
+      "d": 3,
       "f": 0
     },
     "knowledge/Society/台灣國防與軍事現代化.md": {
