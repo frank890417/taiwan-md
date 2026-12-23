@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T06:23:15+08:00",
-    "zhCommitHead": "c98341b9e2",
+    "lastUpdated": "2026-12-24T07:00:08+08:00",
+    "zhCommitHead": "6bfb9a8ebc",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1463,
-        "fresh": 1261,
-        "stale": 41,
+        "fresh": 1262,
+        "stale": 40,
         "metadata_stale": 15,
         "missing": 146,
         "orphan": 0
@@ -69922,8 +69922,8 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-23T20:29:10.846762+00:00",
-          "translationLastCommit": "ce021cb4",
-          "translationLastModified": "2026-12-07T00:08:33+08:00",
+          "translationLastCommit": "79d0e8fa",
+          "translationLastModified": "2026-12-24T06:23:15+08:00",
           "inferred": false,
           "footnoteDefs": 85,
           "bytes": 110815,
@@ -141549,18 +141549,18 @@
         "hi": {
           "path": "hi/People/tsmc-morris-chang.md",
           "translatedFrom": "People/張忠謀.md",
-          "sourceCommitSha": "f2b48b60c5",
-          "sourceContentHash": "sha256:a6a3cf2441fdbe3c",
-          "sourceBodyHash": "sha256:0b0d1fd6c8d63d0e",
-          "translatedAt": "2026-11-24T05:16:19.672385+00:00",
+          "sourceCommitSha": "872ccdba48",
+          "sourceContentHash": "sha256:8704ecabc85e7b4a",
+          "sourceBodyHash": "sha256:8395245f1c340b2c",
+          "translatedAt": "2026-12-23T22:23:41.038854+00:00",
           "translationLastCommit": "7d9c7e85",
           "translationLastModified": "2026-11-24T13:16:35+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 99594,
+          "footnoteDefs": 38,
+          "bytes": 110639,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (38→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/People/tsmc-morris-chang.md",
