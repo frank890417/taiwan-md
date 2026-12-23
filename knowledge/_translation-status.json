@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T08:00:39+08:00",
-    "zhCommitHead": "f49e3e952d",
+    "lastUpdated": "2026-12-23T08:05:10+08:00",
+    "zhCommitHead": "fdbc65f249",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1460,
-        "fresh": 1294,
-        "stale": 4,
+        "fresh": 1295,
+        "stale": 3,
         "metadata_stale": 17,
         "missing": 145,
         "orphan": 0
@@ -100,10 +100,10 @@
       },
       "ru": {
         "total_zh": 1460,
-        "fresh": 1296,
+        "fresh": 1297,
         "stale": 9,
         "metadata_stale": 8,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "de": {
@@ -51387,20 +51387,18 @@
         "ja": {
           "path": "ja/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "5359669ce8",
-          "sourceContentHash": "sha256:af80f0616e9c061e",
-          "sourceBodyHash": "sha256:a2382584d5d27df7",
-          "translatedAt": "2026-12-05T01:50:03+08:00",
+          "sourceCommitSha": "e0e53c906b",
+          "sourceContentHash": "sha256:bfb2a15605b728f2",
+          "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
+          "translatedAt": "2026-12-23T05:14:51+08:00",
           "translationLastCommit": "da5ac1fa",
           "translationLastModified": "2026-12-05T04:36:05+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 31663,
+          "bytes": 31836,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Art/taiwanese-architecture.md",
@@ -76409,8 +76407,8 @@
           "sourceContentHash": "sha256:2401218185502b74",
           "sourceBodyHash": "sha256:c371bd789758ed2b",
           "translatedAt": "2026-12-23T05:15:00+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "fdbc65f2",
+          "translationLastModified": "2026-12-23T08:00:39+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 35735,
@@ -76486,7 +76484,20 @@
           "status": "missing"
         },
         "ru": {
-          "status": "missing"
+          "path": "ru/Society/taiwan-first-local-zika-case.md",
+          "translatedFrom": "Society/台灣首例本土茲卡.md",
+          "sourceCommitSha": "46e75e53cb",
+          "sourceContentHash": "sha256:2401218185502b74",
+          "sourceBodyHash": "sha256:c371bd789758ed2b",
+          "translatedAt": "2026-12-22T23:56:35.487081+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 24,
+          "bytes": 64860,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Society/taiwan-first-local-zika-case.md",
@@ -106698,8 +106709,8 @@
           "sourceContentHash": "sha256:fa0240fa05a6fad2",
           "sourceBodyHash": "sha256:e0ca809b78af183b",
           "translatedAt": "2026-12-22T22:58:23.613097+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "fdbc65f2",
+          "translationLastModified": "2026-12-23T08:00:39+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 47218,
@@ -258063,11 +258074,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:29:53.606967+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "fdbc65f2",
+          "translationLastModified": "2026-12-23T08:00:39+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 51137,
+          "bytes": 51139,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
