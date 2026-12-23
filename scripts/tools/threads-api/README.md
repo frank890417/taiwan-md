@@ -146,13 +146,15 @@ THREADS_READ_FIXTURE=/path/to/fixture.json python3 scripts/tools/threads-api/thr
 
 fixture 是 `{"/me/threads": {...}, "/<media_id>/insights": {...}, "/<media_id>/conversation": {...}}`，翻頁用 `"<path>?after=<cursor>"` 當 key，值是 API 原樣回應。
 
-## 發文試做：`threads-post.py`（暫停中，還沒對 Threads 發過任何東西）
+## 發文試做：`threads-post.py`（可以用了，還沒對 Threads 發過任何東西）
 
 三段，越往後越公開：
 
 - `plan`：只在本機檢查。字數照 Meta 算法（表情符號按 UTF-8 位元組計，上限 500），連結最多 5 個，圖片網址抓得到、PNG／JPEG、8 MB 以內，最後印出內容雜湊。
 - `containers`：建媒體容器並等處理完，不發佈，外人看不到。可加 `--reply-to <媒體 id>` 測自回覆權限。
-- `publish`：真的發。必須帶 `plan` 印出的 `--confirm <雜湊>`，內容改一個字雜湊就會變。發之前會查本機紀錄 `~/.taiwanmd/threads-published.jsonl` 和帳號最近 25 則，同內容就拒發。主貼發出去之後，自回覆如果失敗，不會重發主貼。
+- `publish`：真的發。必須帶 `plan` 印出的 `--confirm <雜湊>`，內容改一個字雜湊就會變。發之前會查本機紀錄 `~/.taiwanmd/threads-published.jsonl` 和帳號最近 25 則，同內容就拒發。主貼發出去之後，自回覆如果失敗，不會重發主貼。送出後逾時，會用同一個容器重送（Meta 對同一個容器只會發一則）；整支中斷後重跑，23 小時內會接續原本的容器。
+
+圖要先有公開網址：`python3 scripts/tools/spore-media-upload.py --slug <代號> 圖.png`，會印出 `media.taiwan.md` 的網址。
 
 發文權杖另外存在 service `taiwanmd-threads-publish`，唯讀權杖不動，收成班只拿得到唯讀那支。主題預設「台灣」（`topic_tag`），AI 標示預設關（`--ai-label` 開）。
 
