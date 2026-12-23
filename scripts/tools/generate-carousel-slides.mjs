@@ -212,6 +212,12 @@ body{
 .cb-fill{height:100%;background:linear-gradient(90deg,var(--accent) 0%,var(--accent-soft) 100%);border-radius:7px;}
 .cb-note{font-size:1.72rem;color:var(--text-dim);font-style:italic;margin-top:.7rem;}
 .cb-source{margin-top:2.6rem;font-size:1.68rem;color:var(--text-dim);}
+/* 6 條時收緊條高與間距（字級不動），否則標題與來源會壓到 brandrow/footer（國安基金 2026-12-23） */
+.cb-dense .cb-title{margin-bottom:2rem;}
+.cb-dense .cb-row{margin-bottom:1.5rem;}
+.cb-dense .cb-head{margin-bottom:.4rem;}
+.cb-dense .cb-track{height:1.7rem;}
+.cb-dense .cb-source{margin-top:1.8rem;}
 
 /* chart-stat — v0.5: graph.md tw-stat port（2-4 並排關鍵數字 + 標籤 + 註記） */
 .frame[data-type="chart-stat"]{justify-content:center;}
@@ -498,6 +504,7 @@ window.__renderSlide = (s) => {
     html += s.url ? '<div class="srcurl">'+s.url+'</div>' : '';
     html += s.cta ? '<div class="cta">'+s.cta+'</div>' : '';
   }
+  content.classList.toggle('cb-dense', s.type==='chart-bars' && (s.bars||[]).length>=6);
   content.innerHTML = html;
 };
 
