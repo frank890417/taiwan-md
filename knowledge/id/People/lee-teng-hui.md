@@ -9,34 +9,34 @@ author: 'Taiwan.md'
 featured: false
 lastVerified: 2026-03-22
 lastHumanReview: false
-readingTime: 8
-curation: 'incubating'
-curationReason: 'unverified'
 image: '/article-images/people/lee-teng-hui-taipei-mayor-shuiyuan-road-inspection-1979.webp'
 imageCredit: '台灣新生報 / Wikimedia Commons'
 imageLicense: 'OGDL-Taiwan-1.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8C%97%E5%B8%82%E9%95%B7%E6%9D%8E%E7%99%BB%E8%BC%9D%E5%B7%A1%E8%A6%96%E6%B0%B4%E6%BA%90%E5%BF%AB%E9%80%9F%E9%81%93%E8%B7%AF%E5%B7%A5%E7%A8%8B_01.jpg'
+readingTime: 8
+curation: 'incubating'
+curationReason: 'unverified'
 translatedFrom: 'People/李登輝.md'
-sourceCommitSha: '5b88d3fb'
-sourceContentHash: 'sha256:b7406ab07a0d09c2'
-sourceBodyHash: 'sha256:5c229e19645654a0'
-translatedAt: '2026-12-08T16:50:31+08:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:8712abe927981978'
+sourceBodyHash: 'sha256:71dd34df478b7bbe'
+translatedAt: '2026-12-23T00:22:23.758080+00:00'
 ---
 
 > **Ringkasan 30 Detik:** Seorang doktor ekonomi pertanian yang lahir pada masa penjajahan Jepang dan tumbuh besar berbicara bahasa Jepang, yang akhirnya menjadi pemimpin demokrasi pertama di dunia Tionghoa. Selama 12 tahun, ia mengubah Taiwan dari sistem otoriter menuju politik demokrasi secara damai, namun dengan konsekuensi memicu Krisis Rudal Selat Taiwan dan dijuluki sebagai "Godfather Politik Hitam-Emas".
 
-## Dari Iwasato Masao menjadi Lee Teng-hui
+## Dari Lee Teng-hui ke Iwasato Masao, lalu kembali ke Lee Teng-hui
 
-Pada sore hari tanggal 9 Juni 1995, di kuliah Olin Universitas Cornell, Amerika Serikat. Seorang pria berusia 72 tahun menyampaikan pidato dalam bahasa Inggris dengan judul "Apa yang diinginkan rakyat, selalu ada di hati saya". Kursi penonton dipenuhi oleh tokoh-tokoh dari dunia politik dan akademisi Amerika; CNN menyiarkannya secara langsung, dan seluruh dunia sedang menonton.
+Pada sore hari tanggal 9 Juni 1995, di Olin Lecture, Universitas Cornell, Amerika Serikat. Seorang pria berusia 72 tahun menyampaikan pidato dalam bahasa Inggris dengan judul "Apa yang Diinginkan Rakyat, Selalu Ada di Hatiku". Ruangan itu dipenuhi oleh tokoh-tokoh dari kalangan politik dan akademisi Amerika Serikat; CNN menyiarkannya secara langsung, dan seluruh dunia sedang menonton.
 
-Namun sedikit yang tahu bahwa bahasa pertama pria ini sebenarnya adalah bahasa Jepang. Nama saat ia lahir adalah **Iwasato Masao** (岩里政男), seorang anak dari keluarga petani di Taiwan pada masa penjajahan Jepang tahun 1923. Sejak kecil ia berbicara bahasa Jepang, menerima pendidikan Jepang, bahkan mendapatkan beasiswa dari Universitas Kekaisaran Kyoto—sesuatu yang hampir mustahil bagi orang Taiwan pada era tersebut.
+Namun sedikit orang yang tahu bahwa pria ini berbicara bahasa Jepang dan tumbuh besar dengan pendidikan Jepang. Ia lahir pada tahun 1923 di Sanzhi, Prefektur Taipei, selama masa penjajahan Jepang, dengan nama Lee Teng-hui; ayahnya adalah seorang polisi. Setahun sebelum ia diterima di Sekolah Tinggi Taipei, pemerintah kolonial menjalankan gerakan perubahan nama, sehingga ia mengubah namanya menjadi **Iwasato Masao**. [^iwasato] Belakangan, ia bahkan berhasil mendapatkan beasiswa dari Universitas Kekaisaran Kyoto—pada era tersebut, hal ini hampir mustahil dilakukan oleh orang Taiwan.
 
 > **💡 Tahukah Anda?**
-> Lee Teng-hui adalah salah satu dari sedikit siswa asli Taiwan (benxingji) yang berhasil mendapatkan beasiswa dari universitas kekaisaran Jepang. Ia memilih ekonomi pertanian karena melihat ketidakadilan sosial di mana kerja keras petani tidak sebanding dengan hasil panen yang mereka terima.
+> Lee Teng-hui adalah salah satu dari sedikit siswa asli lokal di Taiwan yang berhasil mendapatkan beasiswa dari universitas kekaisaran Jepang. Ia memilih ekonomi pertanian karena melihat ketidakadilan sosial di mana kerja keras petani tidak sebanding dengan hasil panen yang mereka terima.
 
-Namun, perang mengubah segalanya. Setelah Jepang kalah pada tahun 1945, Taiwan mengalami "Pemulihan Nasional", dan Iwasato Masao terpaksa meninggalkan Universitas Kekaisaran Kyoto untuk kembali ke Taiwan yang kini berbahasa Mandarin. Sejak saat itu, ia menjadi Lee Teng-hui.
+Namun, perang mengubah segalanya. Studi di Universitas Kekaisaran Kyoto terhenti karena ia dipanggil untuk wajib militer; ia pertama-tama ditempatkan di unit artileri antipesawat di Kaohsiung, lalu menjalani pelatihan perwira cadangan di Chiba, Jepang. Setelah Jepang kalah pada tahun 1945, setahun kemudian ia kembali ke Taiwan yang kini mulai menggunakan bahasa Mandarin, dan masuk sebagai mahasiswa pindahan di Departemen Ekonomi Pertanian, Universitas Nasional Taiwan. [^iwasato] Ia pun kembali menjadi Lee Teng-hui.
 
-Perasaan keterbelahan identitas ini akan menyertainya seumur hidup.
+Perasaan keterbelahan identitas seperti ini akan terus menyertainya seumur hidup.
 
 ## Ambisi Politik Sang Akademisi
 
@@ -167,11 +167,13 @@ Mungkin inilah warisan politik terpentingnya: tidak sempurna, namun nyata; kontr
 
 ## Referensi
 
-[^term]: [Komisi Pemilihan Umum Pusat - Ringkasan Pemilihan Presiden dan Wakil Presiden Sebelumnya](https://web.cec.gov.tw/central/article/19170) — Amandemen keempat konstitusi pada tahun 1997 mempersingkat masa jabatan presiden dari enam tahun menjadi empat tahun, berlaku sejak presiden kesembilan. Terima kasih kepada @kidmoon0087 atas koreksinya (Issue #331).
-
-- [Lee Teng-hui wafat: "Tuan Demokrasi" yang memimpin "Revolusi Damai" dan kelompok pro-Jepang yang "menghina negara"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
-- [Kunjungan Presiden Lee Teng-hui ke Universitas Cornell tahun 1995 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
+- [Wafatnya Lee Teng-hui: Pemimpin "Revolusi Damai", sang "Bapak Demokrasi" dan faksi pro-Jepang yang dituduh "menyerahkan kedaulatan negara"](https://www.bbc.com/zhongwen/trad/chinese-news-53607253)
+- [Kunjungan Presiden Lee Teng-hui ke Universitas Cornell pada tahun 1995 - Wikipedia](https://zh.wikipedia.org/zh-tw/1995%E5%B9%B4%E6%9D%8E%E7%99%BB%E8%BC%9D%E7%B8%BD%E7%B5%B1%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B8%E4%B9%8B%E8%A1%8C)
 - [Lee Teng-hui, Taiwan's 'father of democracy', dies aged 97 - The Guardian](https://www.theguardian.com/world/2020/jul/30/lee-teng-hui-taiwan-father-of-democracy-first-president-dies-aged-97)
-- [Japanese Childhood and Agricultural Economics - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
+- [Masa Kecil di Jepang dan Ekonomi Pertanian - OFTaiwan](https://oftaiwan.org/taiwan-profiles/lee-teng-hui/japanese-childhood-and-agricultural-economics/)
 - [Revolusi Damai - Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%AF%A7%E9%9D%9C%E9%9D%A9%E5%91%BD)
-- [Politik Hitam-Emas Taiwan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+- [Politik Black Gold Taiwan - Wikipedia](https://zh.wikipedia.org/zh-hant/%E8%87%BA%E7%81%A3%E9%BB%91%E9%87%91%E6%94%BF%E6%B2%BB)
+
+[^iwasato]: [CNA: Perjalanan pertumbuhan Lee Teng-hui yang melibatkan konflik sejarah selama seabad](https://www.cna.com.tw/news/aipl/202007300332.aspx) — Tempat lahir dan keluarga, perubahan nama menjadi Ivasato Masao saat gerakan perubahan nama, pengalaman wajib militer selama perang, dan kembali ke Taiwan untuk masuk ke Universitas Taiwan pada tahun 1946.
+
+[^term]: [Komisi Pemilihan Umum Pusat - Ringkasan Pemilihan Presiden dan Wakil Presiden Sebelumnya](https://web.cec.gov.tw/central/article/19170) — Amandemen konstitusi keempat pada tahun 1997 mempersingkat masa jabatan presiden dari enam tahun menjadi empat tahun, yang mulai berlaku sejak presiden kesembilan. Terima kasih kepada @kidmoon0087 atas koreksinya (Issue #331).

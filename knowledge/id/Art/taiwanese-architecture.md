@@ -12,10 +12,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T19:13:19.841711+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:06:50.675410+00:00'
 ---
 
 # Arsitektur Taiwan: Puisi Tiga Dimensi Pertemuan Budaya
@@ -119,17 +119,18 @@ Sekolah Sihir Hijau Universitas Cheng Kung diselesaikan pada tahun 2011, merupak
 
 Arsitektur tradisional masyarakat asli Taiwan juga mulai dikenali kembali dalam konteks ini. Rumah batu pualam bukanlah "cara menempati kuno yang tidak ramah lingkungan", melainkan sistem adaptasi iklim lokal yang sangat presisi. Belakangan ini para peneliti dan desainer mulai mengumpulkan secara sistematis pengetahuan arsitektur kelompok etnis Paiwan, Rukai, Puyuma, dan lain-lain, berusaha menerjemahkan intuisi termodinamika yang terakumulasi selama ribuan tahun ke dalam kosakata arsitektur modern. Arsitek seperti Yao Ren-xi dan Lin You-han juga mengeksplorasi titik temu antara ke-Taiwan-an dan kosakata global dalam praktik mereka: tidak meniru maestro asing, tidak menyalin simbol tradisional, melainkan bermula dari tanah sendiri, iklim sendiri, gaya hidup sendiri, untuk menemukan satu bahasa arsitektur yang hanya bisa tumbuh di Taiwan.
 
-## Remah Arsitektur Sebuah Pulau
+## Resonansi Arsitektur Sebuah Pulau
 
-Berdiri di mana pun titik tertinggi di Kota Taipei, Anda dapat sekaligus melihat arsitektur dari tiga abad: gedung bata merah masa penjajahan Jepang, menara air apartemen era 1970-an, gedung bertirai kaca era 1990-an, serta siluet bambu setinggi 508 meter di kejauhan. Tumpang tindih waktu seperti ini ada di banyak kota di dunia, tetapi versi Taiwan terasa sangat padat, sangat acak, sangat seperti jejak yang ditinggalkan oleh sebuah pulau yang dalam beberapa ratus tahun saja telah mencoba segalanya.
+Dari titik mana pun yang tinggi di Kota Taipei, Anda dapat melihat tiga abad waktu arsitektur secara bersamaan: gedung bata merah dari era penjajahan Jepang, menara air apartemen tahun 1970-an, gedung perkantoran tirai kaca tahun 1990-an, serta siluet bambu setinggi 508 meter di kejauhan. Tumpang tindih waktu seperti ini ada di banyak kota di dunia, tetapi versi Taiwan terasa sangat padat, sangat tidak beraturan, dan sangat menyerupai jejak yang ditinggalkan sebuah pulau setelah mencoba segala hal dalam beberapa ratus tahun yang singkat.
 
-Matsunosuke Moriyama meninggalkan tata bahasa kekaisaran, Wang Da-hong membawa kembali semangat arsitektur modern, Toyo Ito menggunakan 58 dinding melengkung untuk mengeluarkan potensi pengrajin Taiwan, dan Huang Sheng-yuan di tengah sawah Yilan mengingatkan kita bahwa arsitektur bukan hanya pelindung, melainkan cara mengubah pandangan manusia terhadap dunia. Dan di pegunungan dalam Wutai, Pingtung, sebuah rumah tradisional Haocha yang tak dihuni masih berdiri, batu-batunya tetap ada, tungku api sudah dingin, orang-orang suku berkata roh leluhur di sana belum pergi.
+Moriyama Matsunosuke meninggalkan tata bahasa kekaisaran, Wang Da-hong membawa kembali semangat arsitektur modern, Ito Toyo memeras potensi pengrajin Taiwan melalui 58 dinding lengkung, dan Huang Sheng-yuan di tengah sawah Yilan mengingatkan kita bahwa arsitektur bukan sekadar tempat bernaung, melainkan cara untuk mengubah cara manusia melihat dunia. Sementara itu, di pegunungan dalam Wutai, Pingtung, terdapat sebuah bekas rumah _Hao Cha_ yang tidak berpenghuni; lempengan batu masih ada, tungku api telah mendingin, namun anggota suku mengatakan bahwa roh leluhur di sana belum pergi.
 
-Sejarah arsitektur Taiwan bukan garis lurus, melainkan seperti banyak sungai yang berkumpul di tanah yang sama, kadang bermuara, kadang bertabrakan, tetapi tidak ada satupun yang benar-benar hilang. Setiap era membawa bahasa arsitektur baru, dan setiap bahasa meninggalkan detail-detail yang hanya terlihat saat mendekat di sela bata, atap, dan dinding melengkung. Berdiri di hadapan arsitektur Taiwan, bau yang Anda rasakan — adalah jejak kehidupan nyata, akumulasi ratusan tahun nyawa manusia, bukan lanskap yang dibangun untuk dipajang.
+Sejarah arsitektur Taiwan bukanlah sebuah garis lurus, melainkan lebih menyerupai beberapa aliran sungai yang bertemu di tanah yang sama—terkadang menyatu, terkadang berbenturan, tetapi tidak ada satu pun yang benar-benar menghilang. Setiap era membawa bahasa arsitektur baru, dan setiap bahasa meninggalkan detail yang hanya bisa terlihat jika Anda mendekat, baik itu pada celah bata, atap, maupun dinding lengkung. Saat berdiri di hadapan arsitektur Taiwan, aroma yang Anda rasakan adalah jejak dari kehidupan nyata yang pernah dijalani, merupakan akumulasi nyawa manusia selama berabad-abad, dan bukan sekadar lanskap yang dibangun untuk tujuan pameran.
 
 **Bacaan Lanjutan**:
 
-- [Taiwan Sensitivity: Apakah Kita Harus Menunggu Orang Korea Menyukai Dulu Baru Berani Bilang Rumah Tua Kita Indah?](/id/culture/taiwanese-sensibility) — Di balik hiasan jendela besi, kolong gedung, dan dinding apartemen tua tersimpan konteks arsitektur; orang Taiwan sendiri menemukan kembali keindahan rumah-rumah tua ini, sebenarnya sebelas tahun lebih awal dari "대만감성" (Taiwan Sensitivity) Korea.
+- [Sensibilitas Taiwan: Apakah kita harus menunggu orang Korea memberikan "like" terlebih dahulu sebelum berani mengatakan rumah tua kita indah?](/id/culture/taiwanese-sensibility) — Konteks arsitektur di balik pola besi jendela, _arcade_ (kailou), dan dinding luar apartemen tua; kenyataannya, orang Taiwan melihat kembali rumah-rumah tua ini sebelas tahun lebih awal daripada konsep "대만감성" di Korea.
+- [Ubin Bunga Taiwan](/id/culture/taiwan-flower-tiles) — Dari ubin yang dipasang orang Jepang di kamar mandi, hingga diaplikasikan pada bubungan atap, bingkai pintu, dan dinding luar di Taiwan.
 
 ## Referensi
 
