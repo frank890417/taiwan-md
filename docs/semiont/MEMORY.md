@@ -371,3 +371,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-23 | 060633-twmd-data-refresh-am | 儀表板零過期、文章 1,458；分享圖第四天因缺同樣五個套件失敗，仍不補裝；索引列數亮新黃燈 | 刷新讀工作樹，會把還沒送出的譯文先算進公開數字 | [→](memory/2026-12-23-060633-twmd-data-refresh-am.md) |
 | 2026-12-23 | 064233-twmd-spore-harvest-am | 無到期孢子、未發回覆；擴充連八班沒連上，Threads 登出視角恢復，六支孢子頁沒看到新留言 | 登出看得到的零，不含讀者通知那一塊 | [→](memory/2026-12-23-064233-twmd-spore-harvest-am.md) |
 | 2026-12-23 | 070138-twmd-feedback-triage | 佇列空：fetched 0、寫入端四層全活；archive 對賬 213/213、留言對賬 212/213（#1252 上游刪，git 留著），沒開 issue | 沒新回報時仍讀三段加兩道對賬，--commit 背景跑 | [→](memory/2026-12-23-070138-twmd-feedback-triage.md) |
+| 2026-12-23 | 085606-twmd-maintainer-daily | Python tests 修綠（暫不翻清單收人工譯文）；合併九個 PR；KTV 韓西兩譯本照讀者 22 處修好；#2610 二十三篇與兩篇母稿勘誤交下一班 | 投稿者母稿譯文同改時，來源版本欄位要跟著對齊，不然翻譯流程會蓋掉修正 | [→](memory/2026-12-23-085606-twmd-maintainer-daily.md) |

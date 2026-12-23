@@ -85,6 +85,7 @@ upstream_canonical:
 | 174 | 2026-12-22 | **要不要做圖庫頁**（[issue #2164](https://github.com/frank890417/taiwan-md/issues/2164)）：站上約 300 張封面圖授權可集中展示 | **推薦 A**。A：做小版，依 13 主題排一頁，點圖回文章。B：不做並關閉 | 提案者在等；不做也沒有東西會壞 | 無 |
 | 175 | 2026-12-22 | **AI 製作影片要不要做**（[issue #2200](https://github.com/frank890417/taiwan-md/issues/2200)） | **推薦 A**。A：先不做，關閉並留「日後考慮」。B：試一支一分鐘導讀，要用付費服務 | 開著會讓提案者以為在排程中 | 🔒 等真人（花費） |
 | 176 | 2026-12-22 | **用語庫要不要有外語詞條頁**（[issue #2172](https://github.com/frank890417/taiwan-md/issues/2172) 第三期）：約 750 詞 × 12 語 | **推薦 A**。A：先不開詞條頁，只補列表頁的說明。B：開，部署檔數多約九千 | 外語讀者點詞條會到中文頁 | 無 |
+| 177 | 2026-12-23 | **npm audit 的 high 紅燈沒有上游修法，要怎麼收**（Engineering contracts 自 12-22 起紅）：`domutils ≤4.0.2`（[GHSA-42h4-gpjh-8xhf](https://github.com/advisories/GHSA-42h4-gpjh-8xhf)、[GHSA-qx47-vpjg-465w](https://github.com/advisories/GHSA-qx47-vpjg-465w)，極深或極寬的文件讓 CPU 吃滿）經 `astro → svgo ^4.1 → css-select ^6 → domutils ^3` 進來，倉庫根與 `harvest/ui` 兩道都中。astro 每一版都鎖 svgo ^4.1，`npm audit fix` 什麼都不改；`npm-audit-sweep.sh` 印 `fix=minor` 是誤讀（它照抄 npm 的 fixAvailable） | **推薦 A**。A：在 `package.json` 用 overrides 把 svgo 底下的 css-select 拉到 7，建置前後比對 SVG 輸出一致才收；不一致就退 B。B：照 #105 先例接受並寫進 SECURITY.md（只在建置時處理本倉庫自己的 SVG），但要讓 CI 的 audit 放行這兩則，屬於改閘門。C：等上游 svgo 發版 | 紅燈留在 main 上，每個投稿 PR 都繼承它，CI 失去辨別力 | 無（A 是可回退的依賴調整；B 改閘門要點頭） |
 
 ---
 
