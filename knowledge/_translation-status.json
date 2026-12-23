@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T07:59:26+08:00",
-    "zhCommitHead": "8326754367",
+    "lastUpdated": "2026-12-23T08:00:21+08:00",
+    "zhCommitHead": "cc844099ea",
     "totalZh": 1460,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1460,
-        "fresh": 1295,
-        "stale": 8,
+        "fresh": 1296,
+        "stale": 7,
         "metadata_stale": 12,
         "missing": 145,
         "orphan": 0
@@ -51371,20 +51371,18 @@
         "en": {
           "path": "en/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "5359669ce8",
-          "sourceContentHash": "sha256:af80f0616e9c061e",
-          "sourceBodyHash": "sha256:a2382584d5d27df7",
-          "translatedAt": "2026-12-04T19:24:51.938936+00:00",
+          "sourceCommitSha": "e0e53c906b",
+          "sourceContentHash": "sha256:bfb2a15605b728f2",
+          "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
+          "translatedAt": "2026-12-23T00:00:02.097668+00:00",
           "translationLastCommit": "a98f7700",
           "translationLastModified": "2026-12-05T03:37:12+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 27044,
+          "bytes": 27436,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -0"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Art/taiwanese-architecture.md",
@@ -76379,8 +76377,8 @@
           "sourceContentHash": "sha256:2401218185502b74",
           "sourceBodyHash": "sha256:c371bd789758ed2b",
           "translatedAt": "2026-12-23T05:14:53+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "cc844099",
+          "translationLastModified": "2026-12-23T07:59:26+08:00",
           "inferred": false,
           "footnoteDefs": 24,
           "bytes": 35587,
@@ -106668,8 +106666,8 @@
           "sourceContentHash": "sha256:fa0240fa05a6fad2",
           "sourceBodyHash": "sha256:e0ca809b78af183b",
           "translatedAt": "2026-12-22T22:50:13.422503+00:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "cc844099",
+          "translationLastModified": "2026-12-23T07:59:26+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 37194,
@@ -258033,11 +258031,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-22T22:26:44.234400+00:00",
-          "translationLastCommit": "0971d1a7",
-          "translationLastModified": "2026-12-12T11:25:33+08:00",
+          "translationLastCommit": "cc844099",
+          "translationLastModified": "2026-12-23T07:59:26+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 40454,
+          "bytes": 40456,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
