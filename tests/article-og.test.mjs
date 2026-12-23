@@ -31,6 +31,11 @@ import {
   visualLen,
 } from '../scripts/core/generate-article-og.mjs';
 import { plan } from '../scripts/core/generate-og.mjs';
+import {
+  DEFAULT_OG_VERSION,
+  OG_VERSIONS,
+} from '../scripts/core/lib/og-versions.mjs';
+import { parseVersionArg } from '../scripts/core/lib/versions.mjs';
 
 const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
 
@@ -114,7 +119,12 @@ test('放不進指定行數就回 null，不硬塞', () => {
 test('字再長也不會擠到標誌：標題加副標不超過可用高度', () => {
   const width = (_k, _l, t) => em(t);
   const long = '這是一個非常長的標題用來測試版面會不會被撐破';
-  for (const photo of ['', '/x.jpg'])
+  const combos = Object.values(OG_VERSIONS).flatMap((v) =>
+    ['', '/x.jpg']
+      .filter((photo) => !(photo && v.photo.textless))
+      .map((photo) => [v, photo]),
+  );
+  for (const [version, photo] of combos)
     for (const lang of OG_LANGS)
       for (const main of ['李洋', 'Ma Ying-jeou', long, long + long])
         for (const sub of ['', '短副標', long + long + long]) {
@@ -122,6 +132,7 @@ test('字再長也不會擠到標誌：標題加副標不超過可用高度', ()
             { lang, label: '', main, sub, desc: sub ? '' : long },
             photo,
             width,
+            version,
           );
           const h =
             f.title.size * LEAD.title * f.title.lines.length +
@@ -184,6 +195,22 @@ test('日文用日文字形、韓文用韓文字形，都有後備', () => {
   assert.equal(stackFor('serif', 'ko')[0], 'SerifKR');
   assert.equal(stackFor('sans', 'en')[0], 'SansTC');
   assert.ok(stackFor('serif', 'ko').includes('SansTC'));
+});
+
+test('版本：每版指紋不同，標題比 v1 小；切版本就全部重畫', () => {
+  const s = { main: '國安基金', sub: '乙', desc: '', lang: 'zh-TW' };
+  const all = Object.values(OG_VERSIONS);
+  assert.equal(new Set(all.map((v) => fingerprint(s, '', v))).size, all.length);
+  assert.equal(
+    fingerprint(s),
+    fingerprint(s, '', OG_VERSIONS[DEFAULT_OG_VERSION]),
+  );
+  const size = (id, photo) =>
+    fitText(s, photo, (_k, _l, t) => em(t), OG_VERSIONS[id]).title.size;
+  assert.ok(size('v2', '/x.jpg') <= size('v1', '/x.jpg') * 0.7);
+  assert.ok(size('v2', '') <= size('v1', '') * 0.7);
+  assert.deepEqual(parseVersionArg(OG_VERSIONS, 'v2', '1,v3'), ['v1', 'v3']);
+  assert.throws(() => parseVersionArg(OG_VERSIONS, 'v2', '9'));
 });
 
 test('指紋：同一輸入同一指紋；字或封面照一改就變', () => {

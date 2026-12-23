@@ -135,9 +135,9 @@ jobs:
           path: |
             public/og-images
             .cache/article-og-fonts
-          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
+          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/lib/og-versions.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
           restore-keys: |
-            og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-
+            og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/lib/og-versions.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-
             og-images-${{ env.OG_ENGINE }}-
 
       # ── Tier 1-1: Playwright chromium binary cache ─────────────────────
@@ -239,7 +239,7 @@ jobs:
           path: |
             public/og-images
             .cache/article-og-fonts
-          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
+          key: og-images-${{ env.OG_ENGINE }}-${{ hashFiles('scripts/core/generate-article-og.mjs', 'scripts/core/lib/og-versions.mjs', 'scripts/core/generate-og-images.mjs', 'public/favicon.png') }}-${{ github.run_id }}
 
       # ── 用語頁分享預覽圖（2026-12-14，reports/research/2026-12/term-og-image.md）──
       # 約 2,300 個 /terminology/{id}/ 各一張 1200×630 的 8-bit PNG（約 18KB）。
