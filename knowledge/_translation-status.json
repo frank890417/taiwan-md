@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T15:32:26+08:00",
-    "zhCommitHead": "9846321e54",
+    "lastUpdated": "2026-12-23T15:52:46+08:00",
+    "zhCommitHead": "82a409fa57",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -36,26 +36,26 @@
       },
       "ko": {
         "total_zh": 1462,
-        "fresh": 1276,
+        "fresh": 1277,
         "stale": 27,
         "metadata_stale": 12,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "es": {
         "total_zh": 1462,
-        "fresh": 1274,
+        "fresh": 1275,
         "stale": 30,
         "metadata_stale": 11,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1462,
-        "fresh": 1275,
+        "fresh": 1276,
         "stale": 28,
         "metadata_stale": 12,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "vi": {
@@ -68,10 +68,10 @@
       },
       "id": {
         "total_zh": 1462,
-        "fresh": 1261,
+        "fresh": 1262,
         "stale": 32,
         "metadata_stale": 21,
-        "missing": 148,
+        "missing": 147,
         "orphan": 0
       },
       "pt": {
@@ -51466,8 +51466,8 @@
           "sourceContentHash": "sha256:5327679de7a05b21",
           "sourceBodyHash": "sha256:c2b5945ee247ca89",
           "translatedAt": "2026-12-23T06:43:47.558798+00:00",
-          "translationLastCommit": "23cfde77",
-          "translationLastModified": "2026-12-23T10:15:19+08:00",
+          "translationLastCommit": "82a409fa",
+          "translationLastModified": "2026-12-23T15:32:27+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 55529,
@@ -108021,8 +108021,8 @@
           "sourceContentHash": "sha256:aa63b329cf32d85f",
           "sourceBodyHash": "sha256:9bb511a66297ccec",
           "translatedAt": "2026-12-23T06:22:50.576381+00:00",
-          "translationLastCommit": "fb58f4a4",
-          "translationLastModified": "2026-12-03T14:44:35+08:00",
+          "translationLastCommit": "82a409fa",
+          "translationLastModified": "2026-12-23T15:32:27+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 58531,
@@ -108641,19 +108641,71 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Politics/taiwan-election-recount.md",
+          "translatedFrom": "Politics/重新計票.md",
+          "sourceCommitSha": "dc3a53d2bb",
+          "sourceContentHash": "sha256:ec048f3fb202fba6",
+          "sourceBodyHash": "sha256:12d77ca8b318b09e",
+          "translatedAt": "2026-12-23T07:22:38.833007+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 43653,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
-          "status": "missing"
+          "path": "es/Politics/taiwan-election-recount.md",
+          "translatedFrom": "Politics/重新計票.md",
+          "sourceCommitSha": "dc3a53d2bb",
+          "sourceContentHash": "sha256:ec048f3fb202fba6",
+          "sourceBodyHash": "sha256:12d77ca8b318b09e",
+          "translatedAt": "2026-12-23T07:32:54.134366+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 48890,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Politics/taiwan-election-recount.md",
+          "translatedFrom": "Politics/重新計票.md",
+          "sourceCommitSha": "dc3a53d2bb",
+          "sourceContentHash": "sha256:ec048f3fb202fba6",
+          "sourceBodyHash": "sha256:12d77ca8b318b09e",
+          "translatedAt": "2026-12-23T07:37:05.387168+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 53347,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
         },
         "id": {
-          "status": "missing"
+          "path": "id/Politics/taiwan-election-recount.md",
+          "translatedFrom": "Politics/重新計票.md",
+          "sourceCommitSha": "dc3a53d2bb",
+          "sourceContentHash": "sha256:ec048f3fb202fba6",
+          "sourceBodyHash": "sha256:12d77ca8b318b09e",
+          "translatedAt": "2026-12-23T07:45:03.308717+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 50116,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "status": "missing"
@@ -170532,8 +170584,8 @@
           "sourceContentHash": "sha256:29ee16f25cde68b4",
           "sourceBodyHash": "sha256:fa9994749dd8a224",
           "translatedAt": "2026-12-23T10:34:52+08:00",
-          "translationLastCommit": "025b752e",
-          "translationLastModified": "2026-12-22T21:27:36+08:00",
+          "translationLastCommit": "82a409fa",
+          "translationLastModified": "2026-12-23T15:32:27+08:00",
           "inferred": false,
           "footnoteDefs": 0,
           "bytes": 23226,
