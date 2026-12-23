@@ -183,7 +183,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: Politics
 - **Path**: `knowledge/Politics/2027立委補選.md`
 - **Priority**: `P0`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
 - **Requested**: 2026-12-20 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: 2027-03-13（投票日；過了改寫成補選結果）
 - **Notes**:
@@ -454,7 +454,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Type**: `NEW`
 - **Category**: Politics
 - **Priority**: `P0`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
 - **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: evergreen（2026-12-22 改成制度條目；花蓮訴訟只寫公開進度）
 - **Notes**:
@@ -561,7 +561,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Type**: `NEW`
 - **Category**: Economy
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
 - **Requested**: 2026-11-22 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: evergreen（本週進場是開場，歷次進場的對照常青）
 - **Notes**:
@@ -776,7 +776,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: People
 - **Path**: knowledge/People/張忠謀.md
 - **Priority**: `P0`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
 - **Requested**: 2026-09-18 by semiont-heartbeat（FACTCHECK 月度巡邏 v2.2 母體第二篇）
 - **Notes**:
   - **查核已跑完**（audit 在 `reports/research/2026-09/張忠謀.md`，這篇 03-17 初稿的第一份 research 檔）：140 原子 ✅ 76／⚠️ 42／❌ 22（去重 13／125＝10.4%）／🔴 0；20 條腳註 18 條指向兩個維基頁，[^9][^12][^13][^17] 的描述數字本身不在來源頁。依 FACTCHECK Phase 4 硬門檻 >10% 應退回 Stage 2 重寫，不只修補
@@ -1562,7 +1562,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: Art
 - **Path**: knowledge/Art/台灣建築.md
 - **Priority**: `P0`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
 - **Requested**: 2026-07-18 by 哲宇 /goal + branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
 - **Notes**:
   - **為什麼這篇 vs 其他**：它是整個建築 theme 的 hub（本批全部候選都會回連它），現況 136 行 / 0 腳註 / 2026-03-28 後未再驗證，是早期單薄文的典型；且四份 branch 研究報告（A-D）已就位，Stage 1 素材現成，ROI 全批最高
