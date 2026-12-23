@@ -40,7 +40,7 @@ sourceBodyHash: 'sha256:c857e1d9c0a143e3'
 translatedAt: '2026-12-23T11:18:57+08:00'
 ---
 
-> **30-Second Overview:** Glazed pattern tiles were popular during the Japanese colonial period, and most of those used on Taiwanese houses came from Japan. Architectural scholar Kenji Horigome dates their popularity to roughly 1920–1940. In the settlements he surveyed, the most influential families still decorated their houses with carving and painting. It was roughly two or three newly prosperous households that used tiles in their place. Taiwanese painters also made hand-painted tile panels, some bearing their signatures. Most old houses are privately owned. As they come down one by one, anyone hoping to save the tiles has to ask the owner first.
+> **30-Second Overview:** Glazed pattern tiles were popular during the Japanese colonial period, and most of those used on Taiwanese houses came from Japan. Architectural scholar Kenji Horigome dates their popularity to roughly 1920–1940. In the settlements he surveyed, the most influential families still decorated their houses with carving and painting. It was roughly two or three newly prosperous households in a settlement that used tiles in their place. Taiwanese painters also made hand-painted tile panels, some bearing their signatures. Most old houses are privately owned. As they come down one by one, anyone hoping to save the tiles has to ask the owner first.
 
 ![An old house in Chiayi County with loose roof tiles and a row of colorful glazed tiles set into its gray ridge](/article-images/culture/chiayi-old-house-roof-ridge-flower-tiles-2017.webp)
 
@@ -83,7 +83,7 @@ Kenji Horigome, an architectural scholar from Japan who lived in Taiwan for many
 
 Those places already had their own forms of decoration. Wealthy families hired artisans for [cut-and-paste ceramic mosaics and Koji pottery](/en/culture/traditional-crafts-intangible-cultural-heritage/), brick and stone carving, and painted ornament. Tiles took over some of those surfaces because they were colorful, easy to install, and much cheaper than carving. Horigome describes majolica tiles as a substitute for other forms of decoration.[^7][^8]
 
-Who bought them? In the settlements Horigome surveyed, the most influential established families still used carving and painting. The families that decorated their houses with majolica instead were generally the two or three that had recently become well-off.[^9]
+Who bought them? In a settlement, Horigome observed, the most influential established families still used carving and painting. The families that decorated their houses with majolica instead were the roughly two or three that had recently become well-off.[^9]
 
 > **📝 Curator’s Note**
 >
@@ -177,7 +177,7 @@ It all started with a courtship. While still in school, Hsu was pursuing someone
 
 _A wall inside the Museum of Old Taiwan Tiles. Sections of roof ridge sit above a pair of peacock tiles at right and painted panels at lower left. The red brick and cement behind the tiles are still attached. 阿道, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interior_of_the_Museum_of_Old_Taiwan_Tiles-01.2024-10-14.jpg)._
 
-Hsu dates the museum’s opening to September 2016. Some reports give 2017 as its formal opening. Early on, it was called the Taiwan Tile House.[^32][^34][^35] A 2017 report describes ascending the wooden stairs to the second floor, where tiles appeared in everyday settings: inlaid in a red wooden bed, in a peacock motif on a dressing table, and near a bathtub by a window.[^34]
+Hsu dates the museum’s opening to September 2016. Some reports give 2017 as its formal opening. Early on, it was called the Taiwan Tile House.[^32][^34][^35] A 2017 report describes ascending the wooden stairs to the second floor, where tiles appeared in everyday settings: inlaid in a traditional red wooden bed (紅眠床), in a peacock motif on a dressing table, and near a bathtub by a window.[^34]
 
 The museum collects old tiles and makes new ones. People restoring old houses often need replacements. Fellow collectors once gave away tiles from their own collections because they believed old tiles belonged on old houses. That could only go so far, so Hsu and his friends decided to make their own. They spent more than a year carving designs, making molds, testing colors, and firing tiles before taking the project to crowdfunding in 2017. The target was NT$150,000. They raised more than NT$5 million.[^26] Research and development that year alone cost upwards of NT$4 million. With the museum’s ongoing expenses, they still lost money.[^37]
 
