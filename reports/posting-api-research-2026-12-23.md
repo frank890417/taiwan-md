@@ -16,11 +16,11 @@
 
 **要花多少錢**
 
-| 項目               | 費用                                                                                                              |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------- |
-| Threads、Instagram | 查不到任何發文收費                                                                                                |
-| X                  | 含網址一則 0.200 美元，替代文字 0.005 美元。每天一則約 6.15 美元／月；12 月到今天登記了 3 則，照這個量不到 1 美元 |
-| Cloudflare         | 先用免費額度。若一次請求的 CPU 時間超過免費版的 10 毫秒，才需要升級付費版                                         |
+| 項目               | 費用                                                                                                                                                              |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Threads、Instagram | 查不到任何發文收費                                                                                                                                                |
+| X                  | 含網址一則 0.200 美元，替代文字 0.005 美元。每天一則約 6.15 美元／月；12 月到今天登記了 3 則，照這個量不到 1 美元                                                 |
+| Cloudflare         | 先用免費額度。若一次請求的 CPU 時間超過免費版的 10 毫秒，才需要升級付費版，每月最低 5 美元（[定價](https://developers.cloudflare.com/workers/platform/pricing/)） |
 
 **哲宇要做的事**（細節在 §七）
 
@@ -54,10 +54,10 @@
 - TryPost：Threads 不能自己回自己。
 - Mixpost：免費版沒有 IG 和 Threads。
 - Typefully：沒有 IG。
-- Ayrshare：149 美元起。
-- bundle.social：免費版沒有成效數據，下一檔 100 美元。
+- Ayrshare：[149 美元起](https://www.ayrshare.com/pricing)。
+- bundle.social：免費版沒有成效數據，[下一檔 100 美元](https://bundle.social/pricing)。
 - Publora、Blotato、Post for Me：缺主題標記或自回覆。
-- Outstand：19 美元，X 還要自備金鑰；沒有做反向查證。
+- Outstand：[19 美元](https://www.outstand.so/llms.txt)，X 還要自備金鑰。這家沒有做反向查證。
 - n8n、Activepieces、IFTTT、Pipedream、Hypefury、SocialBee：沒有逐一查。
 
 ### Meta 官方 MCP 值得盯
@@ -158,7 +158,7 @@ Threads／Instagram／X
 
 repo 裡已經有兩個 Worker（`workers/mcp`、`workers/weekly-mail`），taiwan.md 的網域也在 Cloudflare，沿用同一套就好。
 
-**什麼情況改選 GitHub Actions**：只接 Threads 和 IG、不接 X，或哲宇很想要 GitHub 的核准按鈕。它的核准功能在公開 repo 免費，等待期限 30 天。能不能在 GitHub 手機 App 裡直接按核准，我沒查到官方說明。
+**什麼情況改選 GitHub Actions**：只接 Threads 和 IG、不接 X，或哲宇很想要 GitHub 的核准按鈕。它的核准功能在公開 repo 免費，等待期限 [30 天](https://docs.github.com/en/actions/reference/limits)。能不能在 GitHub 手機 App 裡直接按核准，我沒查到官方說明。
 
 ### 人工確認擋得住什麼
 
@@ -180,6 +180,12 @@ repo 裡已經有兩個 Worker（`workers/mcp`、`workers/weekly-mail`），taiw
 - 檔名用英數字加一段亂碼，發文前不會被猜到。
 - 官方只要求發佈當下抓得到，要保留多久沒寫。我建議留 30 天再自動刪。
 - 有[社群案例](https://github.com/gitroomhq/postiz-app/issues/1004)是防火牆或 robots.txt 擋住 Meta 的抓圖程式，所以網域開好後要先試抓。
+
+### 做圖也要能離開這台 Mac
+
+孢子方圖和 IG 輪播圖現在是在這台 Mac 上產生，不進 git。兩支產圖腳本用的是 Playwright 自己開的無畫面瀏覽器，不是哲宇登入中的 Chrome，照理能在 Linux 跑，但這輪沒有測。要留意的是字型：方圖要從網路載入日星宋體，載不到就會停止出圖。輪播的思源字型也從網路載入，載不到會換成系統字型，所以要親眼看過圖才算數。
+
+所以「不靠這台 Mac」要兩段都過：圖在 Linux 做得出來，文也從 Linux 發得出去。
 
 ### 交給 Muse 可行嗎
 
@@ -242,28 +248,31 @@ X 的開發者指南原文是 "Non-API automation (scraping, browser automation)
 
 每一步過了才做下一步。
 
-| 步  | 做什麼                                     | 會公開嗎 | 怎樣算過                            |
-| --- | ------------------------------------------ | -------- | ----------------------------------- |
-| 0   | Threads 收成改用 API，可以馬上做           | 不會     | 連續 7 天有數字寫進 `spore-db`      |
-| 1   | 跑現有腳本的 `containers`，只建不發        | 不會     | Meta 抓得到圖；回覆權限有效         |
-| 2   | 哲宇點頭的一則真孢子，用現有腳本發 Threads | 會       | 登出狀態看得到主貼、圖、第二則      |
-| 3   | 做發佈器，先接 Threads                     | 會       | Mac 沒開機時，從一台 Linux 發得出去 |
-| 4   | 接 IG，先建不發，再發一組                  | 會       | 10 張順序、比例、圖說、替代文字都對 |
-| 5   | 接 X                                       | 會       | 長文沒被截，圖和網址都在，帳單吻合  |
-| 6   | 給 Muse Code 一把獨立鑰匙試一次            | 會       | 發得出去，而且拿不到平台權杖        |
+| 步  | 做什麼                                     | 會公開嗎 | 怎樣算過                                        |
+| --- | ------------------------------------------ | -------- | ----------------------------------------------- |
+| 0   | Threads 收成改用 API，可以馬上做           | 不會     | 連續 7 天有數字寫進 `spore-db`                  |
+| 1   | 跑現有腳本的 `containers`，只建不發        | 不會     | Meta 抓得到圖；回覆權限有效                     |
+| 2   | 哲宇點頭的一則真孢子，用現有腳本發 Threads | 會       | 登出狀態看得到主貼、圖、第二則                  |
+| 3   | 做發佈器，先接 Threads                     | 會       | Mac 沒開機時，從一台 Linux 做得出圖、也發得出去 |
+| 4   | 接 IG，先建不發，再發一組                  | 會       | 10 張順序、比例、圖說、替代文字都對             |
+| 5   | 接 X                                       | 會       | 長文沒被截，圖和網址都在，帳單吻合              |
+| 6   | 給 Muse Code 一把獨立鑰匙試一次            | 會       | 發得出去，而且拿不到平台權杖                    |
 
-**最小可驗證的一步是第 1 步**，它把權限和圖床兩個未知一次驗掉，貼文不會公開。圖要先有公開網址，所以 R2 排在這一步之前。
+**最小可驗證的一步是第 1 步**，它把權限和圖床兩個未知一次驗掉，貼文不會公開。測試圖用站上已經公開的 `taiwan.md/images/taiwan-social.jpg` 就好，不用等 R2。真孢子的圖要有自己的公開網址，所以 R2 排在第 2 步之前。
 
 **第 2 步如果登出看不到貼文**：官方文件說 App 切到正式模式後，開發模式產生的內容會對外可見（[App 模式](https://developers.facebook.com/documentation/development/build-and-test/app-modes)）。那就查切換需要什麼、會不會牽動送審。若需要完整送審，改走 Zernio，不卡在這裡。
 
 ### 哲宇的步驟清單
 
-**第 1、2 步之前（Threads 與圖床）**
+**第 1 步之前（Threads 權限）**
 
-1. 同意在 Cloudflare 開 R2 和 `media.taiwan.md`。
-2. 在 Meta App 後台加 `threads_manage_replies` 權限。12/4 的紀錄只確認有發文權限，沒確認有沒有這個。
-3. 重產發文權杖，在自己的終端機跑 `threads-post.py setup` 貼進去。
-4. 確認 @taiwandotmd 是公開帳號，而且生日設定滿 18 歲。
+1. 在 Meta App 後台加 `threads_manage_replies` 權限。12/4 的紀錄只確認有發文權限，沒確認有沒有這個。
+2. 重產發文權杖，在自己的終端機跑 `threads-post.py setup` 貼進去。
+3. 確認 @taiwandotmd 是公開帳號，而且生日設定滿 18 歲。
+
+**第 2 步之前（圖床）**
+
+4. 同意在 Cloudflare 開 R2 和 `media.taiwan.md`。
 
 **第 3 步之前（發佈器）**
 
@@ -339,6 +348,7 @@ X 的開發者指南原文是 "Non-API automation (scraping, browser automation)
 - Meta 從 R2 自訂網域抓圖順不順。
 - X「長文、圖、網址」三個一起發。
 - Worker 免費版跑 10 張輪播夠不夠。
+- 兩支產圖腳本在 Linux 上跑出來的圖對不對。
 - API 的實際速度和模型用量。
 
 **查了沒找到**
@@ -364,7 +374,7 @@ X 的開發者指南原文是 "Non-API automation (scraping, browser automation)
 - X：[權杖換新](https://docs.x.com/fundamentals/authentication/oauth-2-0/oauth-1-0a-token-exchange)、[成效](https://docs.x.com/x-api/fundamentals/metrics)、[自動化規則](https://help.x.com/en/rules-and-policies/x-automation)（讀存檔）、[xurl](https://github.com/xdevplatform/xurl)
 - Cloudflare：[Workers 限制](https://developers.cloudflare.com/workers/platform/limits/)、[R2 定價](https://developers.cloudflare.com/r2/pricing/)
 - GitHub：[環境與核准](https://docs.github.com/en/actions/reference/workflows-and-actions/deployments-and-environments)、[權杖權限](https://docs.github.com/en/rest/authentication/permissions-required-for-fine-grained-personal-access-tokens)、[執行紀錄](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs)
-- 第三方：[Zernio 定價](https://zernio.com/pricing)與 [Threads 文件](https://docs.zernio.com/platforms/threads/posts)、[Buffer 定價](https://buffer.com/pricing)與 [API 文件](https://developers.buffer.com/llms-full.txt)、[Upload-Post 定價](https://www.upload-post.com/pricing)、[Postiz 主題標記議題](https://github.com/gitroomhq/postiz-app/issues/2213)
+- 第三方：[Zernio 定價](https://zernio.com/pricing)與 [Threads 文件](https://docs.zernio.com/platforms/threads/posts)、[Buffer 定價](https://buffer.com/pricing)與 [API 文件](https://developers.buffer.com/llms-full.txt)、[Upload-Post 定價](https://www.upload-post.com/pricing)、[Postiz 定價](https://postiz.com/pricing)與[主題標記議題](https://github.com/gitroomhq/postiz-app/issues/2213)
 - repo 內：`scripts/tools/threads-api/`、`scripts/tools/instagram-api/`、`docs/factory/spore-log.json`、`docs/factory/spore-metrics.json`、`docs/semiont/memory/2026-12-23-064233-twmd-spore-harvest-am.md`
 
 Zernio 的 12 美元是這樣算的：前 2 個帳號免費，第 3 個每月 6 美元；X 照牌價轉收，每月 30 則含網址約 6 美元。
