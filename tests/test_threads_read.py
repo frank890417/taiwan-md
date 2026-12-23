@@ -48,3 +48,35 @@ def test_replies_failure_is_not_reported_as_zero(tmp_path):
 def test_write_refused_without_batch_or_in_fixture_mode(tmp_path):
     r = _run(tmp_path, FIXTURE, "harvest", "--within-days", "30", "--write", "--batch", "x")
     assert r.returncode != 0 and "fixture" in r.stderr
+
+
+def _load(monkeypatch, tmp_path):
+    import importlib.util
+    monkeypatch.setenv("TWMD_CREDS_DIR", str(tmp_path))
+    spec = importlib.util.spec_from_file_location("threads_read_under_test", SCRIPT)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_token_file_wins_and_survives_refresh_write(monkeypatch, tmp_path):
+    mod = _load(monkeypatch, tmp_path)
+    f = tmp_path / "taiwanmd-threads-readonly.token"
+    f.write_text("OLDTOKEN\n")
+    f.chmod(0o600)
+    assert mod.get_token() == "OLDTOKEN"
+    assert mod.keychain_comment() == ""
+    mod.keychain_write("NEWTOKEN", "stored=2026-12-23 13:30; expires=2027-02-21")
+    assert mod.get_token() == "NEWTOKEN"
+    assert "expires=2027-02-21" in mod.keychain_comment()
+    assert f.stat().st_mode & 0o077 == 0
+
+
+def test_token_file_readable_by_others_is_refused(monkeypatch, tmp_path):
+    import pytest
+    mod = _load(monkeypatch, tmp_path)
+    f = tmp_path / "taiwanmd-threads-readonly.token"
+    f.write_text("T\n")
+    f.chmod(0o644)
+    with pytest.raises(SystemExit):
+        mod.get_token()

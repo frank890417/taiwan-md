@@ -4,7 +4,7 @@
 
 - **只讀**：`threads-read.py` 只發 GET，沒有發文、回覆、隱藏、刪除。App 也只申請讀取權限。
 - **寫入要明說**：`harvest` 預設只印出 `spore-db.py add-metrics` 指令；加 `--write --batch <敘事檔名>` 才寫進 `spore-metrics.json`。
-- **權杖只住 macOS 鑰匙圈**：不進 git、不貼進對話、不放在指令參數裡。
+- **權杖住 macOS 鑰匙圈**（營運機與 Linux 放 `~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token`，權限 600，有檔案就先用檔案）：不進 git、不貼進對話、不放在指令參數裡。
 
 背景與路線比較：[reports/spore-distribution-research-2026-12-04.md](../../../reports/spore-distribution-research-2026-12-04.md) §七 步驟 1。
 
@@ -62,6 +62,12 @@
 
 ```bash
 security add-generic-password -U -s taiwanmd-threads-readonly -a taiwandotmd -w
+```
+
+**給營運機（Mac mini）**：這台 MacBook 的鑰匙圈已經有權杖時，在 MacBook 的終端機跑這一行就會放過去，畫面不會顯示權杖。SSH 帳號記在 `.taiwanmd/MACHINE.local.md`。
+
+```bash
+security find-generic-password -s taiwanmd-threads-readonly -a taiwandotmd -w | ssh musebase@mouhouse-macmini 'umask 077; cat > ~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token'
 ```
 
 ### 6. 確認

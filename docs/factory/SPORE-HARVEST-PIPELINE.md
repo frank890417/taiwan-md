@@ -611,7 +611,7 @@ python3 scripts/tools/threads-api/threads-read.py harvest --within-days 30 --sho
 
 - **每天都跑**，不看 `backfillWarnings` 有沒有東西：D+30 內的 Threads 孢子每天記一筆。有孢子就寫：`harvest --within-days 30 --write --batch batch-{date}-{N}-spores`，N＝這班收的孢子數，敘事檔照舊寫。`--within-days` 回「沒有 Threads 孢子」才算這段 no-op。
 - 留言直接餵 5-Bucket，分桶與回覆規則不變。`replies` 回 0 則時，用一個已知有留言的較早日期再跑一次，對照有東西，這個零才算數。
-- **這台沒有權杖**（`whoami` 說鑰匙圈裡沒有）或 API 失敗：退回下面的瀏覽器做法，memory 寫一句「API 沒走成，原因是…」。不要因此中止整班。
+- **這台沒有權杖**（`whoami` 說找不到權杖）或 API 失敗：退回下面的瀏覽器做法，memory 寫一句「API 沒走成，原因是…」。不要因此中止整班。
 - **API 看不到的**：別人在自己貼文提到我們（動態頁「提及了你」）、X、Facebook、Instagram。這些照舊走瀏覽器或登出視角，看不到就在 memory 寫明。擴充沒連上時，不影響 Threads 這段。
 - insights 的回覆數會比讀得到的留言多幾則（12-23 #179 是 20 對 19），差額不當成漏讀。
 - 回覆讀者仍走瀏覽器，這支腳本只讀。

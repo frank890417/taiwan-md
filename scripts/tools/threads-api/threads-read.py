@@ -3,7 +3,8 @@
 
 只讀：整支腳本只發 GET，沒有任何發文、回覆、隱藏、刪除的呼叫。
 harvest 預設只「印出」spore-db add-metrics 指令；加 --write --batch <敘事檔名> 才寫進 spore-metrics.json。
-權杖只住 macOS 鑰匙圈（service=taiwanmd-threads-readonly, account=taiwandotmd），
+權杖住 macOS 鑰匙圈（service=taiwanmd-threads-readonly, account=taiwandotmd）；營運機與 Linux 放檔案
+~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token（權限 600），有檔案就先用檔案。
 不進 git、不印在畫面上、不放在指令參數裡。
 
 用法：
@@ -49,6 +50,7 @@ API_VERSION = "v1.0"
 KEYCHAIN_SERVICE = os.environ.get("THREADS_KEYCHAIN_SERVICE", "taiwanmd-threads-readonly")  # 環境變數只給測試用
 KEYCHAIN_LABEL = "Taiwan.md Threads 唯讀權杖"  # threads-post.py 會換成發文權杖的 service 與 label
 KEYCHAIN_ACCOUNT = "taiwandotmd"
+CREDS_DIR = Path(os.environ.get("TWMD_CREDS_DIR", Path.home() / ".config/taiwan-md/credentials"))
 OUR_USERNAME = "taiwandotmd"
 INSIGHT_METRICS = ("views", "likes", "replies", "reposts", "quotes", "shares")
 FIXTURE = os.environ.get("THREADS_READ_FIXTURE")
@@ -63,9 +65,28 @@ class ApiError(Exception):
         self.subcode = subcode
 
 
-# ────────────────── 鑰匙圈 ──────────────────
+# ────────────────── 權杖檔（營運機、Linux）與鑰匙圈 ──────────────────
+
+def token_file():
+    """第一行是權杖，第二行（可有可無）是「# stored=…; expires=…」。threads-post.py 會換 service 名稱。"""
+    return CREDS_DIR / f"{KEYCHAIN_SERVICE}.token"
+
+
+def token_file_lines():
+    f = token_file()
+    if not f.is_file():
+        return []
+    if f.stat().st_mode & 0o077:
+        raise SystemExit(f"❌ {f} 別的帳號也讀得到，先跑 chmod 600 再試。")
+    return f.read_text(encoding="utf-8").split("\n")
+
 
 def keychain_read():
+    lines = token_file_lines()
+    if lines:
+        return lines[0].strip() or None
+    if sys.platform != "darwin":
+        return None
     r = subprocess.run(
         ["security", "find-generic-password", "-s", KEYCHAIN_SERVICE,
          "-a", KEYCHAIN_ACCOUNT, "-w"],
@@ -76,6 +97,11 @@ def keychain_read():
 
 
 def keychain_comment():
+    lines = token_file_lines()
+    if lines:
+        return lines[1].lstrip("# ").strip() if len(lines) > 1 else ""
+    if sys.platform != "darwin":
+        return ""
     r = subprocess.run(
         ["security", "find-generic-password", "-s", KEYCHAIN_SERVICE,
          "-a", KEYCHAIN_ACCOUNT],
@@ -89,6 +115,15 @@ def keychain_write(token, comment):
     if not re.fullmatch(r"[A-Za-z0-9_\-.|]+", token):
         raise SystemExit("❌ 權杖含非預期字元，不存。請重新複製一次（不要帶空白或引號）。")
     safe_comment = re.sub(r'[^0-9A-Za-z=;:\- ]', "", comment)
+    f = token_file()
+    if f.is_file() or sys.platform != "darwin":  # 先寫暫存檔再換上去，中途斷掉不會弄丟舊權杖
+        f.parent.mkdir(parents=True, exist_ok=True)
+        tmp = f.with_suffix(".tmp")
+        fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "w", encoding="utf-8") as h:
+            h.write(f"{token}\n# {safe_comment}\n")
+        os.replace(tmp, f)
+        return
     line = (f'add-generic-password -U -s "{KEYCHAIN_SERVICE}" -a "{KEYCHAIN_ACCOUNT}" '
             f'-l "{KEYCHAIN_LABEL}" -j "{safe_comment}" -w "{token}"\n')
     r = subprocess.run(["security", "-i"], input=line, capture_output=True, text=True)
@@ -102,7 +137,7 @@ def get_token():
     tok = keychain_read()
     if not tok:
         raise SystemExit(
-            f"❌ 鑰匙圈裡沒有「{KEYCHAIN_LABEL}」（service={KEYCHAIN_SERVICE}）。\n"
+            f"❌ 找不到「{KEYCHAIN_LABEL}」：{token_file()} 和鑰匙圈（service={KEYCHAIN_SERVICE}）都沒有。\n"
             f"   先跑 setup，或照 README 用 security 指令存。{README_HINT}")
     return tok
 
@@ -215,7 +250,7 @@ def cmd_setup(args):
             raise SystemExit(f"❌ 換到的長期權杖讀不到 /me：{e} {token_hint(e)}")
         keychain_write(long_tok, _expiry_comment(resp.get("expires_in")))
         del secret, short_tok
-    print(f"✓ 已存進鑰匙圈：@{me.get('username')}（{keychain_comment()}）")
+    print(f"✓ 權杖已存好：@{me.get('username')}（{keychain_comment()}）")
     if me.get("username") != OUR_USERNAME:
         print(f"⚠️ 這個權杖是 @{me.get('username')}，不是 @{OUR_USERNAME}。確認一下是不是用對帳號授權。")
     return 0
@@ -231,7 +266,7 @@ def cmd_whoami(args):
     print(f"@{me.get('username')} id={me.get('id')} name={me.get('name')}")
     c = keychain_comment() if not FIXTURE else ""
     if c:
-        print(f"鑰匙圈紀錄：{c}")
+        print(f"權杖紀錄：{c}")
         m = re.search(r"expires=(\d{4}-\d{2}-\d{2})", c)
         if m:
             left = (datetime.strptime(m.group(1), "%Y-%m-%d").date() - datetime.now(TPE).date()).days
@@ -257,7 +292,7 @@ def cmd_refresh(args):
         print("❌ 換新回應裡沒有權杖", file=sys.stderr)
         return 1
     keychain_write(new_tok, _expiry_comment(resp.get("expires_in")))
-    print(f"✓ 權杖已換新並存回鑰匙圈（{keychain_comment()}）")
+    print(f"✓ 權杖已換新並存回（{keychain_comment()}）")
     return 0
 
 
