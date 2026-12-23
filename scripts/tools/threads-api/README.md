@@ -70,6 +70,26 @@ security add-generic-password -U -s taiwanmd-threads-readonly -a taiwandotmd -w
 security find-generic-password -s taiwanmd-threads-readonly -a taiwandotmd -w | ssh musebase@mouhouse-macmini 'umask 077; cat > ~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token'
 ```
 
+### Linux 與營運機
+
+macOS 用鑰匙圈，Linux 用檔案。兩支權杖各一個檔，在 `~/.config/taiwan-md/credentials/`：
+
+- `taiwanmd-threads-readonly.token`：收成用，只能讀。
+- `taiwanmd-threads-publish.token`：發文用。只給真的要發文的機器。
+
+1. 在你自己的終端機 `ssh` 進那台，在 taiwan-md 資料夾跑 `threads-read.py setup`（讀取）或 `threads-post.py setup`（發文）。輸入時畫面不會顯示字元，檔案會自動建好，只有自己的帳號讀得到。
+2. 跑 `whoami` 確認是 @taiwandotmd。
+3. 每 60 天內要跑一次 `refresh`，過期就得重來。
+
+不會外流的地方：
+
+- 檔案在 repo 外面，不會進 git。別的帳號也讀得到時，腳本會拒絕使用。
+- 腳本不把權杖放進指令參數，也不印在畫面或錯誤訊息裡。
+- 不要寫進 `.env`、systemd 設定或排程指令，也不要在指令前面用 `TOKEN=…` 帶入，這些會留在紀錄裡。
+- 放容器裡跑：把那個資料夾掛成磁碟區，用 `TWMD_CREDS_DIR` 指過去。要可以寫入，不然不能換新。
+
+檢查這台缺什麼：`python3 scripts/tools/spore-doctor.py`（只看有沒有，不讀內容）。
+
 ### 6. 確認
 
 ```bash

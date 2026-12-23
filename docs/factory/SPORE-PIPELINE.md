@@ -3,7 +3,7 @@ title: 'SPORE-PIPELINE'
 description: '孢子產線主流程（process layer）— 5 stage PICK/VERIFY/WRITE/SHIP/HARVEST + Step N.M (v3.8)'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v3.18'
+current_version: 'v3.19'
 last_updated: 2026-12-23
 last_session: '2026-12-23 spore-image-design'
 sister_docs:
@@ -738,6 +738,26 @@ fi
 
 8. **Threads 和 X 同時發中文版**。英文版只在 X 發，且僅限國際話題
 
+### 在 Linux 上發（正式條件，v3.19）
+
+**哲宇 2026-12-23：「發文未來也要能在 Linux 跑」。** 改這條產線的任何工具，都要在沒有螢幕的 Linux 上也能跑；只能在 macOS 用的功能（開預覽、剪貼簿、鑰匙圈）要有 Linux 的走法。
+
+上面的 Chrome 步驟要有瀏覽器和登入狀態，Linux 走官方 API：
+
+| 步驟       | Linux 用什麼                                                                                    |
+| ---------- | ----------------------------------------------------------------------------------------------- |
+| 檢查環境   | `python3 scripts/tools/spore-doctor.py`                                                         |
+| 產圖       | `make-spore.sh … --prod`；輪播 `generate-carousel-slides.mjs … --no-open`                       |
+| 上傳圖     | `spore-media-upload.py --slug <代號> 圖.png`，印出 `media.taiwan.md` 網址                       |
+| 發 Threads | `threads-api/threads-post.py plan` 看全文 → 哲宇點頭 → `publish --confirm <雜湊>`，第二則一起發 |
+| 發 X、IG   | 雲端發佈器 `workers/publisher/`（還沒部署）；部署前只能用 Chrome                                |
+| 核對       | `threads-post.py` 發完自己讀回比對，並用登出狀態開一次                                          |
+| 登記、收成 | `spore-db.py add-spore`、`sync-spore-links.py`、`threads-read.py harvest`                       |
+
+Linux 要裝：Node 22、Python 3.10 以上、`npm ci`、`npx playwright install --with-deps chromium`、`npm install -g cf`、中文字型 `fonts-noto-cjk` 和 `fonts-noto-cjk-extra`（沒裝罕用字會變方框）。用 Ubuntu 24.04，26.04 還不支援。權杖放法見 [threads-api README〈Linux 與營運機〉](../../scripts/tools/threads-api/README.md)。
+
+哪一步實測過、哪一步還沒，見[報告 §十三](../../reports/posting-api-research-2026-12-23.md)。
+
 ### 發文節奏
 
 - **頻率**：每天 1-2 篇，不貪多
@@ -915,3 +935,5 @@ _v3.16 | 2026-08-18 /budget 總預算十年孢子（哲宇 directive「把這次
 _v3.17 | 2026-12-23 孢子圖進化（哲宇 directive「用視覺看過，用設計師的眼光深度優化」）— §配圖 新增「方圖版面」：照片在上／照片在旁／純文字三種自動選，標題拆主題與鉤子兩層，斷詞換行，照片授權由工具判斷，404 與過期頁面由工具擋下。_
 
 _v3.18 | 2026-12-23 方圖加版本編號（哲宇：「不要說明好了」「新增不同輸出版本模式～可以做版本編號」）— v1–v5 登記在 `lib/spore-versions.mjs`，預設 v3 有照片就不放說明；逐字規則改成「標題必放且逐字，說明有放就逐字」；`--legacy` 改為 `--version v1`。_
+
+_v3.19 | 2026-12-23 發文要能在 Linux 跑（哲宇：「發文未來也要能在Linux 跑」）— 階段 4 新增〈在 Linux 上發〉：每一步的 Linux 走法與要裝的東西；`make-spore.sh` 在 Linux 不再因為開不了預覽而失敗；新增 `spore-doctor.py` 檢查這台機器缺什麼。_
