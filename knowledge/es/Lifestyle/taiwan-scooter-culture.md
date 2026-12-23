@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # La cultura de la motocicleta en Taiwán
@@ -41,7 +41,7 @@ No es porque los taiwaneses amen especialmente las motocicletas. Es porque el de
 
 ## No es una elección, es la única opción
 
-Taipéi tiene [metro](/es/lifestyle/history-of-taiwan-mrt-development/), con una red que superaba los 131 km en 2025. ¿Pero fuera de Taipéi? Taichung no tuvo su primera línea de metro hasta 2021. Tainan y Hsinchu siguen sin transporte ferroviario. Las dos líneas del metro de Kaohsiung juntas mueven menos de 200 000 pasajeros diarios, y el último tramo entre las estaciones sigue dependiendo de la motocicleta.
+Taipéi tiene [metro](/es/lifestyle/history-of-taiwan-mrt-development/), con una red que superaba los 131 km en 2025. ¿Pero fuera de Taipéi? Taichung no tuvo su primera línea de metro hasta 2021. Tainan y Hsinchu aún no tienen líneas de metro en servicio. Las dos líneas del metro de Kaohsiung juntas mueven menos de 200 000 pasajeros diarios, y el último tramo entre las estaciones sigue dependiendo de la motocicleta.
 
 Esa es la verdadera causa de la densidad de motocicletas en Taiwán: no es una preferencia cultural, es una brecha de infraestructura. Taipéi tiene unas 400 motocicletas por cada mil habitantes, la cifra más baja de toda la isla. En Pingtung, Yunlin y Chiayi, la proporción se dispara a más de 800 por mil: allí, un autobús puede tardar 40 minutos, mientras que en moto llegas al pueblo en cinco.
 

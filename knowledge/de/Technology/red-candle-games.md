@@ -22,10 +22,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/赤燭遊戲.md'
-sourceCommitSha: 'be13f0452'
-sourceContentHash: 'sha256:33c90e10581f31c9'
-sourceBodyHash: 'sha256:1fba81d514ac33a3'
-translatedAt: '2026-11-19T01:12:22+08:00'
+sourceCommitSha: 'd6ac3daba'
+sourceContentHash: 'sha256:f8786de89233cadd'
+sourceBodyHash: 'sha256:4557f69d326bb5f5'
+translatedAt: '2026-12-23T01:01:04+08:00'
 ---
 
 > Am 13. Januar 2017 erschien mit „Detention“ (返校) ein Horrorspiel, das in den 1960er Jahren während des Weißen Terrors in Taiwan spielt, auf Steam. Zwei Jahre später wurde der Nachfolger „Devotion“ (還願) wegen eines Talismans mit der Aufschrift „Xi Jinping Winnie Puuh“ in China flächendeckend gesperrt und ist bis heute auf Steam nicht käuflich. Weitere fünf Jahre später verkaufte dasselbe Team mit „Nine Sols“ (九日) 800.000 Exemplare und gewann den Sony Independent Game Award 2025. Die zehn Jahre von Red Candle Games bilden den dramatischsten Bogen der taiwanesischen Indie-Spielszene: Sie erzählten ihre eigene Geschichte, wurden vom größten Markt verbannt und bewiesen mit dem nächsten Werk, dass sie noch da sind.
@@ -61,7 +61,7 @@ Ein Spiel → ein Film → eine Serie. „Detention“ vollendete den vollständ
 
 Am 19. Februar 2019 veröffentlichte Red Candle ihr zweites Werk „Devotion“, ein First-Person-Horror-Puzzlespiel, angesiedelt in einer taiwanesischen Wohnung der 1980er Jahre, das von einem Vater handelt, dessen Besessenheit vom Volksglauben die Familie in den Abgrund reißt.
 
-Am Veröffentlichungstag schossen die gleichzeitigen Twitch-Zuschauerzahlen auf über 100.000. Der Absatz brach in wenigen Tagen die Million-Marke.[^6]
+Am Veröffentlichungstag schossen die gleichzeitigen Twitch-Zuschauerzahlen auf über 100.000.[^twitch-launch] SteamSpy schätzte den Absatz auf über eine Million Exemplare, doch Red Candle Games erklärte am 25. Februar 2019, die Verkäufe seien in dieser Schätzung deutlich zu hoch angesetzt.[^6]
 
 Dann entdeckte jemand in der Spielwelt einen Talisman.
 
@@ -98,7 +98,7 @@ Mit „Nine Sols“ bewies Red Candle eines: Auch ohne den chinesischen Markt ka
 
 Der zehnjährige Bogen von Red Candle Games verdichtet alle Möglichkeiten und alle Risiken, vor denen taiwanesische Indie-Spiele stehen.
 
-„Detention“ bewies: Taiwans Geschichte kann Spielstoff sein – und die Welt kauft sie. „Devotion“ bewies: Ein Talisman kann ein Millionen-Spiel von der Erdoberfläche tilgen. „Nine Sols“ bewies: Ein verbanntes Team kann mit dem nächsten Werk zurückkehren.
+„Detention“ bewies: Taiwans Geschichte kann Spielstoff sein – und die Welt kauft sie. „Devotion“ wurde nach der Kontroverse um den Papiertalisman aus dem Steam-Shop entfernt. „Nine Sols“ bewies: Ein verbanntes Team kann mit dem nächsten Werk zurückkehren.
 
 2026 ist Red Candle immer noch ein schlankes Team, nicht börsennotiert, nicht aufgekauft, nicht zum Handyspiel-Pivot gezwungen. Sie sind immer noch jenes Studio, das von jenen sechs Menschen gegründet wurde – nur dass ihre Werke nun von den Goldenen Pferden gewürdigt und von Sony ausgezeichnet wurden.
 
@@ -127,7 +127,9 @@ Der zehnjährige Bogen von Red Candle Games verdichtet alle Möglichkeiten und a
 
 [^5]: [La Vie: Von Detention zu Devotion – Red Candle erzählt taiwanesische Geschichten mit Spielen](https://www.wowlavie.com/article/ae1702163) — Sammlung der Harvard-Yenching Library: Details im Originaltext
 
-[^6]: [Cool3c: Devotion Steam-Verkäufe schießen auf eine Million](https://www.cool3c.com/article/141256) — Release-Tag 100.000 gleichzeitige Twitch-Zuschauer, Verkäufe über eine Million
+[^6]: [4Gamers: Red Candle Games widerspricht der Verkaufsschätzung für Devotion](https://www.4gamers.com.tw/news/detail/38102/devotion-sales-suppress-1-million-units-on-steam-by-steamspy) — SteamSpy schätzte den Absatz auf über eine Million Exemplare, doch Red Candle Games erklärte am 25. Februar 2019, die Verkäufe seien in dieser Schätzung deutlich zu hoch angesetzt.
+
+[^twitch-launch]: [4Gamers: Devotion erreicht am Abend der Veröffentlichung über 100.000 Twitch-Zuschauer](https://www.4gamers.com.tw/news/detail/38059/taiwan-indie-game-devotion-reach-twitch-viewer-top-5-after-launch) — Nennt den Höchstwert am ersten Abend laut Twitch Tracker.
 
 [^7]: [Cool3c: Red Candle nimmt Devotion freiwillig von Steam, Rückblick auf die Turbulenzen](https://www.cool3c.com/article/141357) — Talisman-Inhalt, Zeitlinie der Entfernung
 

@@ -23,10 +23,10 @@ readingTime: 10
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/台灣機車文化.md'
-sourceCommitSha: '337a92a4e4'
-sourceContentHash: 'sha256:7bf785fb0bab1d33'
-sourceBodyHash: 'sha256:0dd1aaaaf54ac3c0'
-translatedAt: '2026-12-20T04:43:29+00:00'
+sourceCommitSha: '9ac97ef90a'
+sourceContentHash: 'sha256:77c3962c594b1749'
+sourceBodyHash: 'sha256:7e9d422a9369d827'
+translatedAt: '2026-12-23T00:04:39+08:00'
 ---
 
 # 台湾のバイク文化
@@ -41,7 +41,7 @@ translatedAt: '2026-12-20T04:43:29+00:00'
 
 ## 選択ではなく、唯一の手段
 
-台北には[MRT](/ja/lifestyle/history-of-taiwan-mrt-development/)があり、2025年時点で路線網は131キロメートルを超えている。しかし、台北以外はどうだろうか。台中では2021年になってようやく最初のMRTが開通した。台南と新竹には現在も軌道交通がない。高雄のMRTは2路線合わせて1日の輸送量が20万人に満たず、駅から目的地までの「ラストワンマイル」を移動するには、依然としてバイクに頼らざるを得ない。
+台北には[MRT](/ja/lifestyle/history-of-taiwan-mrt-development/)があり、2025年時点で路線網は131キロメートルを超えている。しかし、台北以外はどうだろうか。台中では2021年になってようやく最初のMRTが開通した。台南と新竹では、まだ営業運転を行うMRT路線はない。高雄のMRTは2路線合わせて1日の輸送量が20万人に満たず、駅から目的地までの「ラストワンマイル」を移動するには、依然としてバイクに頼らざるを得ない。
 
 これが台湾におけるバイク密度の真の要因である。文化的な嗜好ではなく、インフラ整備の欠落なのだ。台北市の人口1,000人あたりのバイク数は約400台で、台湾全土で最も低い水準にある。一方、屏東、雲林、嘉義ではその割合は急増し、1,000人あたり800台を超える。そこではバスを40分待つよりも、バイクなら5分で街の中心まで行けるからである。
 

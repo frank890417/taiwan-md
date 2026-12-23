@@ -25,9 +25,9 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:fbdfa92c6cd4f978'
-sourceBodyHash: 'sha256:404b899a07fee60d'
+sourceCommitSha: '0d8c8014'
+sourceContentHash: 'sha256:b140de51b434d760'
+sourceBodyHash: 'sha256:1fa9211285551974'
 translatedAt: '2026-12-17T03:13:30.386622+00:00'
 ---
 
@@ -164,7 +164,7 @@ Those 677 Japanese police surveillance documents are today housed in the Nationa
 
 They document how people of an era attempted to carve out space for their own affairs within the colonial margins — with petitions, with clinical diagnoses, with founding congresses, with rural speeches, with declarations in secret rooms. They also document how these efforts exhausted themselves through mutual suspicion, already depleted before the empire had a chance to act.
 
-Among the 5,000 people at Chiang Wei-shui's public funeral, nobody knew of the 1945 sudden reversal in Taiwan's fate; nobody knew that the slogan "Compatriots must unite" he had shouted would appear half a century later in a completely different context at a political rally. The organizational training and political consciousness left behind by this movement continued to lie dormant after the [228 Incident](/knowledge/History/二二八事件) and re-emerged in another form during [Taiwan's democratic transition](/knowledge/History/台灣民主轉型).
+Among the 5,000 people at Chiang Wei-shui's public funeral, nobody knew of the 1945 sudden reversal in Taiwan's fate; nobody knew that the slogan "Compatriots must unite" he had shouted would appear half a century later in a completely different context at a political rally. The organizational training and political consciousness left behind by this movement continued to lie dormant after the [228 Incident](/en/history/228-incident/) and re-emerged in another form during [Taiwan's democratic transition](/en/history/taiwan-democratization/).
 
 History rarely advances in the way people imagine. The people of that era exhausted every method they knew, leaving behind these documents, these ruptures, and the fact that 5,000 people appeared spontaneously that afternoon. That — perhaps — is the last unforged thing that era left behind.
 
