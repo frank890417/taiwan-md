@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T14:16:55+08:00",
-    "zhCommitHead": "be0d99cd13",
+    "lastUpdated": "2026-12-23T14:20:06+08:00",
+    "zhCommitHead": "c10f67f3b1",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1462,
-        "fresh": 1294,
-        "stale": 5,
+        "fresh": 1295,
+        "stale": 4,
         "metadata_stale": 16,
         "missing": 147,
         "orphan": 0
@@ -107927,20 +107927,18 @@
         "ja": {
           "path": "ja/Politics/2026-local-elections-taiwan.md",
           "translatedFrom": "Politics/2026 九合一選舉.md",
-          "sourceCommitSha": "979985e91d",
-          "sourceContentHash": "sha256:57b8751916b8f704",
-          "sourceBodyHash": "sha256:c8c39491cfe61765",
-          "translatedAt": "2026-12-02T06:54:17.703198+00:00",
+          "sourceCommitSha": "be3647e106",
+          "sourceContentHash": "sha256:aa63b329cf32d85f",
+          "sourceBodyHash": "sha256:9bb511a66297ccec",
+          "translatedAt": "2026-12-23T06:19:34.707696+00:00",
           "translationLastCommit": "b22f114e",
           "translationLastModified": "2026-12-02T19:20:02+08:00",
           "inferred": false,
           "footnoteDefs": 43,
-          "bytes": 67616,
+          "bytes": 67538,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Politics/2026-local-elections-taiwan.md",
@@ -132671,8 +132669,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-23T10:35:08+08:00",
-          "translationLastCommit": "445c8bb3",
-          "translationLastModified": "2026-12-22T21:00:59+08:00",
+          "translationLastCommit": "c10f67f3",
+          "translationLastModified": "2026-12-23T14:16:56+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 17962,
@@ -258312,11 +258310,11 @@
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
           "translatedAt": "2026-12-23T05:54:16.284336+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "c10f67f3",
+          "translationLastModified": "2026-12-23T14:16:56+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 71728,
+          "bytes": 71730,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
