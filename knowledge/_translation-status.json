@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T22:30:03+08:00",
-    "zhCommitHead": "4d47cbfe5c",
-    "totalZh": 1462,
+    "lastUpdated": "2026-12-23T22:49:13+08:00",
+    "zhCommitHead": "382d785965",
+    "totalZh": 1463,
     "activeLanguages": [
       "en",
       "ja",
@@ -19,99 +19,99 @@
     ],
     "summary": {
       "en": {
-        "total_zh": 1462,
-        "fresh": 1276,
-        "stale": 27,
+        "total_zh": 1463,
+        "fresh": 1269,
+        "stale": 34,
         "metadata_stale": 13,
-        "missing": 146,
+        "missing": 147,
         "orphan": 0
       },
       "ja": {
-        "total_zh": 1462,
-        "fresh": 1276,
-        "stale": 24,
+        "total_zh": 1463,
+        "fresh": 1270,
+        "stale": 30,
         "metadata_stale": 17,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "ko": {
-        "total_zh": 1462,
-        "fresh": 1279,
-        "stale": 26,
+        "total_zh": 1463,
+        "fresh": 1272,
+        "stale": 33,
         "metadata_stale": 12,
-        "missing": 145,
+        "missing": 146,
         "orphan": 0
       },
       "es": {
-        "total_zh": 1462,
-        "fresh": 1277,
-        "stale": 28,
+        "total_zh": 1463,
+        "fresh": 1270,
+        "stale": 35,
         "metadata_stale": 11,
-        "missing": 146,
+        "missing": 147,
         "orphan": 0
       },
       "fr": {
-        "total_zh": 1462,
-        "fresh": 1278,
-        "stale": 27,
+        "total_zh": 1463,
+        "fresh": 1271,
+        "stale": 34,
         "metadata_stale": 12,
-        "missing": 145,
-        "orphan": 0
-      },
-      "vi": {
-        "total_zh": 1462,
-        "fresh": 1275,
-        "stale": 32,
-        "metadata_stale": 8,
-        "missing": 147,
-        "orphan": 0
-      },
-      "id": {
-        "total_zh": 1462,
-        "fresh": 1263,
-        "stale": 31,
-        "metadata_stale": 21,
-        "missing": 147,
-        "orphan": 0
-      },
-      "pt": {
-        "total_zh": 1462,
-        "fresh": 1282,
-        "stale": 26,
-        "metadata_stale": 9,
-        "missing": 145,
-        "orphan": 0
-      },
-      "hi": {
-        "total_zh": 1462,
-        "fresh": 1261,
-        "stale": 41,
-        "metadata_stale": 15,
-        "missing": 145,
-        "orphan": 0
-      },
-      "ar": {
-        "total_zh": 1462,
-        "fresh": 1277,
-        "stale": 29,
-        "metadata_stale": 10,
         "missing": 146,
         "orphan": 0
       },
-      "ru": {
-        "total_zh": 1462,
-        "fresh": 1281,
-        "stale": 27,
+      "vi": {
+        "total_zh": 1463,
+        "fresh": 1270,
+        "stale": 37,
+        "metadata_stale": 8,
+        "missing": 148,
+        "orphan": 0
+      },
+      "id": {
+        "total_zh": 1463,
+        "fresh": 1256,
+        "stale": 38,
+        "metadata_stale": 21,
+        "missing": 148,
+        "orphan": 0
+      },
+      "pt": {
+        "total_zh": 1463,
+        "fresh": 1275,
+        "stale": 33,
         "metadata_stale": 9,
-        "missing": 145,
+        "missing": 146,
+        "orphan": 0
+      },
+      "hi": {
+        "total_zh": 1463,
+        "fresh": 1255,
+        "stale": 47,
+        "metadata_stale": 15,
+        "missing": 146,
+        "orphan": 0
+      },
+      "ar": {
+        "total_zh": 1463,
+        "fresh": 1270,
+        "stale": 36,
+        "metadata_stale": 10,
+        "missing": 147,
+        "orphan": 0
+      },
+      "ru": {
+        "total_zh": 1463,
+        "fresh": 1274,
+        "stale": 34,
+        "metadata_stale": 9,
+        "missing": 146,
         "orphan": 0
       },
       "de": {
-        "total_zh": 1462,
-        "fresh": 1211,
-        "stale": 49,
-        "metadata_stale": 58,
-        "missing": 144,
+        "total_zh": 1463,
+        "fresh": 1206,
+        "stale": 55,
+        "metadata_stale": 57,
+        "missing": 145,
         "orphan": 0
       }
     },
@@ -25929,10 +25929,10 @@
     },
     "Economy/台灣企業：台積電.md": {
       "zh": {
-        "lastCommit": "b1a5fea0",
-        "lastModified": "2026-11-17T08:06:27+08:00",
-        "contentHash": "sha256:0052f66a7d8738c5",
-        "bodyHash": "sha256:6bdb1c40d1477a30"
+        "lastCommit": "ad004df0",
+        "lastModified": "2026-12-23T18:45:11+08:00",
+        "contentHash": "sha256:724b8cc229be578b",
+        "bodyHash": "sha256:6abe49a5ad48328e"
       },
       "translations": {
         "en": {
@@ -25948,8 +25948,8 @@
           "footnoteDefs": 33,
           "bytes": 40608,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "ja": {
           "path": "ja/Economy/tsmc.md",
@@ -25964,8 +25964,8 @@
           "footnoteDefs": 33,
           "bytes": 42412,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "ko": {
           "path": "ko/Economy/tsmc.md",
@@ -25980,8 +25980,8 @@
           "footnoteDefs": 33,
           "bytes": 45902,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "es": {
           "path": "es/Economy/tsmc.md",
@@ -25996,8 +25996,8 @@
           "footnoteDefs": 33,
           "bytes": 48922,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "fr": {
           "path": "fr/Economy/tsmc.md",
@@ -26012,8 +26012,8 @@
           "footnoteDefs": 33,
           "bytes": 43068,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "vi": {
           "path": "vi/Economy/tsmc.md",
@@ -26028,8 +26028,8 @@
           "footnoteDefs": 33,
           "bytes": 56291,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "id": {
           "path": "id/Economy/tsmc.md",
@@ -26044,8 +26044,8 @@
           "footnoteDefs": 33,
           "bytes": 37565,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "pt": {
           "path": "pt/Economy/tsmc.md",
@@ -26060,8 +26060,8 @@
           "footnoteDefs": 33,
           "bytes": 46826,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "hi": {
           "path": "hi/Economy/tsmc.md",
@@ -26076,8 +26076,8 @@
           "footnoteDefs": 33,
           "bytes": 92112,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "ar": {
           "path": "ar/Economy/tsmc.md",
@@ -26092,8 +26092,8 @@
           "footnoteDefs": 33,
           "bytes": 61736,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "ru": {
           "path": "ru/Economy/tsmc.md",
@@ -26108,8 +26108,8 @@
           "footnoteDefs": 33,
           "bytes": 75628,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         },
         "de": {
           "path": "de/Economy/tsmc.md",
@@ -26124,8 +26124,8 @@
           "footnoteDefs": 33,
           "bytes": 46089,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (35→33)"
         }
       }
     },
@@ -31397,10 +31397,10 @@
     },
     "Technology/台灣人工智慧發展與未來策略.md": {
       "zh": {
-        "lastCommit": "b22767fc",
-        "lastModified": "2026-12-12T11:10:02+08:00",
-        "contentHash": "sha256:712349c439e19c5e",
-        "bodyHash": "sha256:c9bd2279625f6cd9"
+        "lastCommit": "ad004df0",
+        "lastModified": "2026-12-23T18:45:11+08:00",
+        "contentHash": "sha256:7fd5cd0f429011a8",
+        "bodyHash": "sha256:281cd71fd1a0becd"
       },
       "translations": {
         "en": {
@@ -31416,8 +31416,10 @@
           "footnoteDefs": 42,
           "bytes": 48392,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ja": {
           "path": "ja/Technology/artificial-intelligence-development-strategy.md",
@@ -31432,8 +31434,10 @@
           "footnoteDefs": 42,
           "bytes": 59839,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ko": {
           "path": "ko/Technology/artificial-intelligence-development-strategy.md",
@@ -31448,8 +31452,10 @@
           "footnoteDefs": 42,
           "bytes": 54722,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "es": {
           "path": "es/Technology/artificial-intelligence-development-strategy.md",
@@ -31464,8 +31470,10 @@
           "footnoteDefs": 42,
           "bytes": 58253,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "fr": {
           "path": "fr/Technology/artificial-intelligence-development-strategy.md",
@@ -31480,8 +31488,10 @@
           "footnoteDefs": 42,
           "bytes": 57365,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "vi": {
           "path": "vi/Technology/artificial-intelligence-development-strategy.md",
@@ -31496,8 +31506,10 @@
           "footnoteDefs": 42,
           "bytes": 66581,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "id": {
           "path": "id/Technology/artificial-intelligence-development-strategy.md",
@@ -31512,8 +31524,10 @@
           "footnoteDefs": 42,
           "bytes": 48879,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "pt": {
           "path": "pt/Technology/artificial-intelligence-development-strategy.md",
@@ -31528,8 +31542,10 @@
           "footnoteDefs": 42,
           "bytes": 55529,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "hi": {
           "path": "hi/Technology/artificial-intelligence-development-strategy.md",
@@ -31544,8 +31560,10 @@
           "footnoteDefs": 42,
           "bytes": 107807,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ar": {
           "path": "ar/Technology/artificial-intelligence-development-strategy.md",
@@ -31560,8 +31578,10 @@
           "footnoteDefs": 42,
           "bytes": 80265,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "ru": {
           "path": "ru/Technology/artificial-intelligence-development-strategy.md",
@@ -31576,8 +31596,10 @@
           "footnoteDefs": 42,
           "bytes": 90075,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         },
         "de": {
           "path": "de/Technology/artificial-intelligence-development-strategy.md",
@@ -31592,8 +31614,10 @@
           "footnoteDefs": 42,
           "bytes": 57576,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+1 -1"
         }
       }
     },
@@ -40765,10 +40789,10 @@
     },
     "Technology/半導體產業.md": {
       "zh": {
-        "lastCommit": "0167b3f7",
-        "lastModified": "2026-12-20T00:38:28+08:00",
-        "contentHash": "sha256:488a87fd00753634",
-        "bodyHash": "sha256:62653b3db6855e1b"
+        "lastCommit": "ad004df0",
+        "lastModified": "2026-12-23T18:45:11+08:00",
+        "contentHash": "sha256:927a146c79efb9ca",
+        "bodyHash": "sha256:c43cd393e53bbd53"
       },
       "translations": {
         "en": {
@@ -40784,8 +40808,8 @@
           "footnoteDefs": 33,
           "bytes": 58451,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "ja": {
           "path": "ja/Technology/taiwan-semiconductor-industry.md",
@@ -40800,8 +40824,8 @@
           "footnoteDefs": 33,
           "bytes": 70216,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "ko": {
           "path": "ko/Technology/taiwan-semiconductor-industry.md",
@@ -40816,8 +40840,8 @@
           "footnoteDefs": 33,
           "bytes": 57381,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "es": {
           "path": "es/Technology/taiwan-semiconductor-industry.md",
@@ -40832,8 +40856,8 @@
           "footnoteDefs": 33,
           "bytes": 67128,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "fr": {
           "path": "fr/Technology/taiwan-semiconductor-industry.md",
@@ -40848,8 +40872,8 @@
           "footnoteDefs": 33,
           "bytes": 69806,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "vi": {
           "path": "vi/Technology/taiwan-semiconductor-industry.md",
@@ -40865,7 +40889,7 @@
           "bytes": 65189,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "reason": "footnote-loss (34→28)"
         },
         "id": {
           "path": "id/Technology/taiwan-semiconductor-industry.md",
@@ -40880,8 +40904,8 @@
           "footnoteDefs": 33,
           "bytes": 62838,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "pt": {
           "path": "pt/Technology/taiwan-semiconductor-industry.md",
@@ -40896,8 +40920,8 @@
           "footnoteDefs": 33,
           "bytes": 65111,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "hi": {
           "path": "hi/Technology/taiwan-semiconductor-industry.md",
@@ -40913,7 +40937,7 @@
           "bytes": 112660,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "reason": "footnote-loss (34→28)"
         },
         "ar": {
           "path": "ar/Technology/taiwan-semiconductor-industry.md",
@@ -40928,8 +40952,8 @@
           "footnoteDefs": 33,
           "bytes": 92272,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "ru": {
           "path": "ru/Technology/taiwan-semiconductor-industry.md",
@@ -40944,8 +40968,8 @@
           "footnoteDefs": 33,
           "bytes": 107144,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (34→33)"
         },
         "de": {
           "path": "de/Technology/taiwan-semiconductor-industry.md",
@@ -40961,7 +40985,7 @@
           "bytes": 51892,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (33→28)"
+          "reason": "footnote-loss (34→28)"
         }
       }
     },
@@ -41979,10 +42003,10 @@
     },
     "Technology/海底電纜.md": {
       "zh": {
-        "lastCommit": "866bd062",
-        "lastModified": "2026-12-23T13:58:56+08:00",
-        "contentHash": "sha256:6d976d9f65428677",
-        "bodyHash": "sha256:315918a5bbcfbf79"
+        "lastCommit": "d37ecb07",
+        "lastModified": "2026-12-23T18:53:40+08:00",
+        "contentHash": "sha256:121953198bcb8a9e",
+        "bodyHash": "sha256:3d42c74e703bf4e0"
       },
       "translations": {
         "en": {
@@ -41999,7 +42023,7 @@
           "bytes": 37932,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "ja": {
           "path": "ja/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42015,7 +42039,7 @@
           "bytes": 43358,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "ko": {
           "path": "ko/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42031,7 +42055,7 @@
           "bytes": 39684,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "es": {
           "path": "es/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42047,7 +42071,7 @@
           "bytes": 44834,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "fr": {
           "path": "fr/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42063,7 +42087,7 @@
           "bytes": 45806,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "vi": {
           "path": "vi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42079,7 +42103,7 @@
           "bytes": 47222,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "id": {
           "path": "id/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42095,7 +42119,7 @@
           "bytes": 37023,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "pt": {
           "path": "pt/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42111,7 +42135,7 @@
           "bytes": 36972,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "hi": {
           "path": "hi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42127,7 +42151,7 @@
           "bytes": 77582,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "ar": {
           "path": "ar/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42143,7 +42167,7 @@
           "bytes": 55108,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "ru": {
           "path": "ru/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42159,7 +42183,7 @@
           "bytes": 55236,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         },
         "de": {
           "path": "de/Technology/submarine-cables-taiwan-lifeline.md",
@@ -42175,7 +42199,7 @@
           "bytes": 44599,
           "armorResidue": 0,
           "status": "stale",
-          "reason": "footnote-loss (50→49)"
+          "reason": "footnote-loss (51→49)"
         }
       }
     },
@@ -72439,10 +72463,10 @@
     },
     "Society/LGBTQ.md": {
       "zh": {
-        "lastCommit": "a0c20e5c",
-        "lastModified": "2026-12-17T22:19:36+08:00",
-        "contentHash": "sha256:2dceb8d4eac7775f",
-        "bodyHash": "sha256:693cd449aa89ed1d"
+        "lastCommit": "ad004df0",
+        "lastModified": "2026-12-23T18:45:11+08:00",
+        "contentHash": "sha256:4bbebe1569b5e3bf",
+        "bodyHash": "sha256:36eb98a8d092da44"
       },
       "translations": {
         "en": {
@@ -72458,8 +72482,8 @@
           "footnoteDefs": 13,
           "bytes": 15352,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "ja": {
           "path": "ja/Society/lgbtq-in-taiwan.md",
@@ -72474,8 +72498,8 @@
           "footnoteDefs": 13,
           "bytes": 15967,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "ko": {
           "path": "ko/Society/lgbtq-in-taiwan.md",
@@ -72490,8 +72514,8 @@
           "footnoteDefs": 13,
           "bytes": 15159,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "es": {
           "path": "es/Society/lgbtq-in-taiwan.md",
@@ -72506,8 +72530,8 @@
           "footnoteDefs": 13,
           "bytes": 18386,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "fr": {
           "path": "fr/Society/lgbtq-in-taiwan.md",
@@ -72522,8 +72546,8 @@
           "footnoteDefs": 13,
           "bytes": 18823,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "vi": {
           "path": "vi/Society/lgbtq-in-taiwan.md",
@@ -72538,8 +72562,8 @@
           "footnoteDefs": 13,
           "bytes": 20891,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "id": {
           "path": "id/Society/lgbtq-in-taiwan.md",
@@ -72554,8 +72578,8 @@
           "footnoteDefs": 13,
           "bytes": 14670,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "pt": {
           "path": "pt/Society/lgbtq-in-taiwan.md",
@@ -72570,8 +72594,8 @@
           "footnoteDefs": 13,
           "bytes": 16700,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "hi": {
           "path": "hi/Society/lgbtq-in-taiwan.md",
@@ -72586,8 +72610,8 @@
           "footnoteDefs": 13,
           "bytes": 34535,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "ar": {
           "path": "ar/Society/lgbtq-in-taiwan.md",
@@ -72602,8 +72626,8 @@
           "footnoteDefs": 13,
           "bytes": 20638,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "ru": {
           "path": "ru/Society/lgbtq-in-taiwan.md",
@@ -72618,8 +72642,8 @@
           "footnoteDefs": 13,
           "bytes": 27068,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         },
         "de": {
           "path": "de/Society/lgbtq-in-taiwan.md",
@@ -72634,8 +72658,8 @@
           "footnoteDefs": 13,
           "bytes": 17675,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (15→13)"
         }
       }
     },
@@ -102066,20 +102090,18 @@
         "ja": {
           "path": "ja/Nature/taiwan-climate-change-net-zero-transition.md",
           "translatedFrom": "Nature/台灣氣候危機與淨零轉型.md",
-          "sourceCommitSha": "f968b88fb5",
-          "sourceContentHash": "sha256:e17f8ccac18bf65b",
-          "sourceBodyHash": "sha256:65e86904ae441416",
-          "translatedAt": "2026-12-05T01:14:07.534035+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:6420d145728f29e7",
+          "sourceBodyHash": "sha256:9f39c28907342284",
+          "translatedAt": "2026-12-23T14:34:00.392824+00:00",
           "translationLastCommit": "c193ba86",
           "translationLastModified": "2026-12-05T09:49:38+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 76223,
+          "bytes": 77490,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Nature/taiwan-climate-change-net-zero-transition.md",
@@ -102462,6 +102484,52 @@
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
+        }
+      }
+    },
+    "Nature/聖嬰與台灣的冬天.md": {
+      "zh": {
+        "lastCommit": "5cf796e0",
+        "lastModified": "2026-12-23T18:57:48+08:00",
+        "contentHash": "sha256:fe0611b0dd3d0f67",
+        "bodyHash": "sha256:1462f1a1287afa37"
+      },
+      "translations": {
+        "en": {
+          "status": "missing"
+        },
+        "ja": {
+          "status": "missing"
+        },
+        "ko": {
+          "status": "missing"
+        },
+        "es": {
+          "status": "missing"
+        },
+        "fr": {
+          "status": "missing"
+        },
+        "vi": {
+          "status": "missing"
+        },
+        "id": {
+          "status": "missing"
+        },
+        "pt": {
+          "status": "missing"
+        },
+        "hi": {
+          "status": "missing"
+        },
+        "ar": {
+          "status": "missing"
+        },
+        "ru": {
+          "status": "missing"
+        },
+        "de": {
+          "status": "missing"
         }
       }
     },
@@ -125724,10 +125792,10 @@
     },
     "People/金城武.md": {
       "zh": {
-        "lastCommit": "a9322956",
-        "lastModified": "2026-11-25T16:57:04+08:00",
-        "contentHash": "sha256:55178af9281f4694",
-        "bodyHash": "sha256:17690ed615ebe1ca"
+        "lastCommit": "527bea14",
+        "lastModified": "2026-12-23T19:02:08+08:00",
+        "contentHash": "sha256:2eeeb0933210fbb4",
+        "bodyHash": "sha256:65ef52147b5ae3a9"
       },
       "translations": {
         "en": {
@@ -125743,8 +125811,8 @@
           "footnoteDefs": 14,
           "bytes": 12571,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "ja": {
           "path": "ja/People/takeshi-kaneshiro.md",
@@ -125759,8 +125827,8 @@
           "footnoteDefs": 14,
           "bytes": 15603,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "ko": {
           "path": "ko/People/takeshi-kaneshiro.md",
@@ -125775,8 +125843,8 @@
           "footnoteDefs": 14,
           "bytes": 13073,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "es": {
           "path": "es/People/takeshi-kaneshiro.md",
@@ -125791,8 +125859,8 @@
           "footnoteDefs": 14,
           "bytes": 12384,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "fr": {
           "path": "fr/People/takeshi-kaneshiro.md",
@@ -125807,8 +125875,8 @@
           "footnoteDefs": 14,
           "bytes": 13658,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "vi": {
           "path": "vi/People/takeshi-kaneshiro.md",
@@ -125823,8 +125891,8 @@
           "footnoteDefs": 14,
           "bytes": 16717,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "id": {
           "path": "id/People/takeshi-kaneshiro.md",
@@ -125839,8 +125907,8 @@
           "footnoteDefs": 14,
           "bytes": 13484,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "pt": {
           "path": "pt/People/takeshi-kaneshiro.md",
@@ -125855,8 +125923,8 @@
           "footnoteDefs": 14,
           "bytes": 13142,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "hi": {
           "path": "hi/People/takeshi-kaneshiro.md",
@@ -125871,8 +125939,8 @@
           "footnoteDefs": 14,
           "bytes": 29180,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "ar": {
           "path": "ar/People/takeshi-kaneshiro.md",
@@ -125887,8 +125955,8 @@
           "footnoteDefs": 14,
           "bytes": 16157,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "ru": {
           "path": "ru/People/takeshi-kaneshiro.md",
@@ -125903,8 +125971,8 @@
           "footnoteDefs": 14,
           "bytes": 20332,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         },
         "de": {
           "path": "de/People/takeshi-kaneshiro.md",
@@ -125919,10 +125987,8 @@
           "footnoteDefs": 14,
           "bytes": 13475,
           "armorResidue": 0,
-          "status": "metadata-stale",
-          "reason": "trailer-only-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -1"
+          "status": "stale",
+          "reason": "footnote-loss (47→14)"
         }
       }
     },
@@ -126491,8 +126557,8 @@
           "sourceContentHash": "sha256:b08d77d5c87852a1",
           "sourceBodyHash": "sha256:65e36904f67e17ed",
           "translatedAt": "2026-12-23T10:35:03+08:00",
-          "translationLastCommit": "fa2eb18c",
-          "translationLastModified": "2026-12-23T07:09:48+08:00",
+          "translationLastCommit": "ad14769f",
+          "translationLastModified": "2026-12-23T22:30:04+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 23715,
@@ -132935,8 +133001,8 @@
           "sourceContentHash": "sha256:6e02e019111d5cd1",
           "sourceBodyHash": "sha256:d21feda364f89b05",
           "translatedAt": "2026-12-23T10:35:03+08:00",
-          "translationLastCommit": "3dd7ecd0",
-          "translationLastModified": "2026-12-23T11:58:55+08:00",
+          "translationLastCommit": "ad14769f",
+          "translationLastModified": "2026-12-23T22:30:04+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 24856,
@@ -205149,10 +205215,10 @@
     },
     "History/跨黨派的好政策.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:c1f6e832dde8509d",
-        "bodyHash": "sha256:c712e33567a48da4"
+        "lastCommit": "ad004df0",
+        "lastModified": "2026-12-23T18:45:11+08:00",
+        "contentHash": "sha256:24f3543fcc9b84fb",
+        "bodyHash": "sha256:daa7cf6913b9e684"
       },
       "translations": {
         "en": {
@@ -205168,8 +205234,10 @@
           "footnoteDefs": 57,
           "bytes": 76761,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ja": {
           "path": "ja/History/bipartisan-good-policy.md",
@@ -205184,8 +205252,10 @@
           "footnoteDefs": 57,
           "bytes": 87872,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ko": {
           "path": "ko/History/bipartisan-good-policy.md",
@@ -205200,8 +205270,10 @@
           "footnoteDefs": 57,
           "bytes": 71550,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "es": {
           "path": "es/History/bipartisan-good-policy.md",
@@ -205216,8 +205288,10 @@
           "footnoteDefs": 57,
           "bytes": 85261,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "fr": {
           "path": "fr/History/bipartisan-good-policy.md",
@@ -205232,8 +205306,10 @@
           "footnoteDefs": 57,
           "bytes": 87903,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "vi": {
           "path": "vi/History/bipartisan-good-policy.md",
@@ -205248,8 +205324,10 @@
           "footnoteDefs": 57,
           "bytes": 100334,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "id": {
           "path": "id/History/bipartisan-good-policy.md",
@@ -205264,8 +205342,10 @@
           "footnoteDefs": 57,
           "bytes": 83575,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "pt": {
           "path": "pt/History/bipartisan-good-policy.md",
@@ -205280,8 +205360,10 @@
           "footnoteDefs": 57,
           "bytes": 82303,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "hi": {
           "path": "hi/History/bipartisan-good-policy.md",
@@ -205296,8 +205378,10 @@
           "footnoteDefs": 57,
           "bytes": 147771,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ar": {
           "path": "ar/History/bipartisan-good-policy.md",
@@ -205312,8 +205396,10 @@
           "footnoteDefs": 57,
           "bytes": 111478,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "ru": {
           "path": "ru/History/bipartisan-good-policy.md",
@@ -205328,8 +205414,10 @@
           "footnoteDefs": 57,
           "bytes": 133357,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         },
         "de": {
           "path": "de/History/bipartisan-good-policy.md",
@@ -205344,8 +205432,10 @@
           "footnoteDefs": 57,
           "bytes": 86399,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "body-drift",
+          "commitsBehind": 1,
+          "diffSummary": "+2 -2"
         }
       }
     },
@@ -234559,10 +234649,10 @@
     },
     "Geography/新竹市.md": {
       "zh": {
-        "lastCommit": "be13f045",
-        "lastModified": "2026-11-17T07:30:44+08:00",
-        "contentHash": "sha256:a080d46f3075a396",
-        "bodyHash": "sha256:c9f1ea2022062b04"
+        "lastCommit": "ad004df0",
+        "lastModified": "2026-12-23T18:45:11+08:00",
+        "contentHash": "sha256:364604d6f06a611b",
+        "bodyHash": "sha256:9ec573e685ec042a"
       },
       "translations": {
         "en": {
@@ -234578,8 +234668,8 @@
           "footnoteDefs": 23,
           "bytes": 53959,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "ja": {
           "path": "ja/Geography/hsinchu-city.md",
@@ -234594,8 +234684,8 @@
           "footnoteDefs": 23,
           "bytes": 52887,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "ko": {
           "path": "ko/Geography/hsinchu-city.md",
@@ -234610,8 +234700,8 @@
           "footnoteDefs": 23,
           "bytes": 50346,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "es": {
           "path": "es/Geography/hsinchu-city.md",
@@ -234626,8 +234716,8 @@
           "footnoteDefs": 23,
           "bytes": 45879,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "fr": {
           "path": "fr/Geography/hsinchu-city.md",
@@ -234642,8 +234732,8 @@
           "footnoteDefs": 23,
           "bytes": 62268,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "vi": {
           "path": "vi/Geography/hsinchu-city.md",
@@ -234658,8 +234748,8 @@
           "footnoteDefs": 23,
           "bytes": 61957,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "id": {
           "path": "id/Geography/hsinchu-city.md",
@@ -234674,8 +234764,8 @@
           "footnoteDefs": 23,
           "bytes": 50032,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "pt": {
           "path": "pt/Geography/hsinchu-city.md",
@@ -234690,8 +234780,8 @@
           "footnoteDefs": 23,
           "bytes": 52645,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "hi": {
           "path": "hi/Geography/hsinchu-city.md",
@@ -234706,8 +234796,8 @@
           "footnoteDefs": 23,
           "bytes": 117007,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "ar": {
           "path": "ar/Geography/hsinchu-city.md",
@@ -234722,8 +234812,8 @@
           "footnoteDefs": 23,
           "bytes": 67918,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "ru": {
           "path": "ru/Geography/hsinchu-city.md",
@@ -234738,8 +234828,8 @@
           "footnoteDefs": 23,
           "bytes": 85265,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         },
         "de": {
           "path": "de/Geography/hsinchu-city.md",
@@ -234754,8 +234844,8 @@
           "footnoteDefs": 23,
           "bytes": 54583,
           "armorResidue": 0,
-          "status": "fresh",
-          "reason": "same-commit"
+          "status": "stale",
+          "reason": "footnote-loss (24→23)"
         }
       }
     },
@@ -248850,20 +248940,18 @@
         "vi": {
           "path": "vi/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:f8bd2efe9c0ce5ef",
-          "sourceBodyHash": "sha256:1f654961432cc687",
-          "translatedAt": "2026-08-09T10:41:15+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:8470312b4c27dab8",
+          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
+          "translatedAt": "2026-12-23T14:34:25.641255+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 36,
-          "bytes": 47497,
+          "bytes": 53301,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/sky-lanterns-pingxi.md",
