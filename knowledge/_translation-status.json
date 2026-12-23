@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T04:26:07+08:00",
-    "zhCommitHead": "9f605c3e80",
+    "lastUpdated": "2026-12-24T05:03:32+08:00",
+    "zhCommitHead": "25148da00a",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -60,16 +60,16 @@
       },
       "vi": {
         "total_zh": 1463,
-        "fresh": 1275,
-        "stale": 32,
+        "fresh": 1276,
+        "stale": 31,
         "metadata_stale": 8,
         "missing": 148,
         "orphan": 0
       },
       "id": {
         "total_zh": 1463,
-        "fresh": 1263,
-        "stale": 31,
+        "fresh": 1264,
+        "stale": 30,
         "metadata_stale": 21,
         "missing": 148,
         "orphan": 0
@@ -42176,8 +42176,8 @@
           "sourceContentHash": "sha256:121953198bcb8a9e",
           "sourceBodyHash": "sha256:3d42c74e703bf4e0",
           "translatedAt": "2026-12-23T18:54:58.116253+00:00",
-          "translationLastCommit": "17ff5436",
-          "translationLastModified": "2026-11-18T14:50:35+08:00",
+          "translationLastCommit": "25148da0",
+          "translationLastModified": "2026-12-24T04:26:07+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 77108,
@@ -63724,8 +63724,8 @@
           "sourceContentHash": "sha256:87178721e1828a57",
           "sourceBodyHash": "sha256:abe822223634c276",
           "translatedAt": "2026-12-23T20:51:14+08:00",
-          "translationLastCommit": "26baf855",
-          "translationLastModified": "2026-10-16T04:17:13+08:00",
+          "translationLastCommit": "25148da0",
+          "translationLastModified": "2026-12-24T04:26:07+08:00",
           "inferred": false,
           "footnoteDefs": 2,
           "bytes": 21449,
@@ -69918,18 +69918,18 @@
         "id": {
           "path": "id/Society/taiwan-nuclear-debate.md",
           "translatedFrom": "Society/台灣與核能的討論.md",
-          "sourceCommitSha": "47bf890f8c",
-          "sourceContentHash": "sha256:d55f1999b7d617ed",
-          "sourceBodyHash": "sha256:583eba1885d17bb8",
-          "translatedAt": "2026-12-06T14:19:55.697250+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:147407ceb406fcdd",
+          "sourceBodyHash": "sha256:7222edec6e1ea830",
+          "translatedAt": "2026-12-23T20:29:10.846762+00:00",
           "translationLastCommit": "ce021cb4",
           "translationLastModified": "2026-12-07T00:08:33+08:00",
           "inferred": false,
-          "footnoteDefs": 72,
-          "bytes": 99944,
+          "footnoteDefs": 85,
+          "bytes": 110815,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (85→72)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Society/taiwan-nuclear-debate.md",
@@ -205262,20 +205262,18 @@
         "vi": {
           "path": "vi/History/bipartisan-good-policy.md",
           "translatedFrom": "History/跨黨派的好政策.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:c1f6e832dde8509d",
-          "sourceBodyHash": "sha256:c712e33567a48da4",
-          "translatedAt": "2026-10-14T19:26:12.389852+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:24f3543fcc9b84fb",
+          "sourceBodyHash": "sha256:daa7cf6913b9e684",
+          "translatedAt": "2026-12-23T20:28:46.219885+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 100334,
+          "bytes": 100426,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/History/bipartisan-good-policy.md",
