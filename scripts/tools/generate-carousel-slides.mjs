@@ -510,13 +510,14 @@ window.__renderSlide = (s) => {
 
 window.__waitFontReady = async () => {
   await document.fonts.ready;
-  await Promise.all([
+  const loaded = await Promise.all([
     document.fonts.load('900 80px "Noto Serif TC"'),
     document.fonts.load('700 40px "Noto Serif TC"'),
     document.fonts.load('700 30px "Noto Sans TC"'),
     document.fonts.load('400 30px "Noto Sans TC"'),
   ]);
-  return document.fonts.check('900 80px "Noto Serif TC"');
+  // 字型樣式表沒載到時 load() 回空陣列（check() 反而回 true），所以看有沒有真的載到字型檔
+  return loaded.every((faces) => faces.length > 0);
 };
 window.__doubleRaf = () => new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
 </script>
@@ -542,14 +543,16 @@ async function main() {
   });
   const page = await ctx.newPage();
   await page.setContent(buildTemplateHtml(), { waitUntil: 'domcontentloaded' });
-  try {
-    await page.waitForFunction(
-      () => typeof window.__waitFontReady === 'function',
-      { timeout: 5000 },
+  // 字型沒載到就停，不用替代字型出圖（跟 generate-spore-image.mjs 一致）
+  const fontsOk = await page
+    .evaluate(() => window.__waitFontReady())
+    .catch(() => false);
+  if (!fontsOk) {
+    await browser.close();
+    console.error(
+      '❌ Noto Serif TC／Noto Sans TC 沒載到，不出圖。檢查網路後重跑',
     );
-    await page.evaluate(() => window.__waitFontReady());
-  } catch (_) {
-    /* continue */
+    process.exit(1);
   }
 
   const total = slides.length;
