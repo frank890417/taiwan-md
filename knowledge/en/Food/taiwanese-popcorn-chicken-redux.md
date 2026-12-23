@@ -19,10 +19,10 @@ featured: true
 lastVerified: 2026-06-26
 lastHumanReview: true
 translatedFrom: 'Food/台灣鹽酥雞.md'
-sourceCommitSha: '2ef99f287'
-sourceContentHash: 'sha256:274d81ffebc02b90'
-sourceBodyHash: 'sha256:e39ae3ebbe8cb44c'
-translatedAt: '2026-11-04T16:19:37+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:40e60cfb383b6495'
+sourceBodyHash: 'sha256:7163b90735590aea'
+translatedAt: '2026-12-23T17:53:20.305352+00:00'
 ---
 
 > **30-Second Overview:** _Yán sū jī_ (popcorn chicken) is one of Taiwan's most iconic street snacks. In 1975, Chen Ting-chih set up his first stall in Ximending, Taipei, using a special marinade for fried chicken pieces sprinkled with pepper salt and _jiǔcéngtǎ_ (Thai basil), becoming an instant success[^1]. Fifty years later, popcorn chicken stalls are found on every corner, in night markets, and throughout residential areas across Taiwan. CNN has twice included it in its lists of "must-eat foods in Taiwan"[^2], but its most unique quality is not just the flavor—it is its existence as a form of "late-night infrastructure": no storefront or signage required; just a cart, a pot of oil, and a handful of basil.
@@ -43,15 +43,15 @@ In the north, most use "_yán_," while in many parts of the south and central re
 
 However, the debate persists because both terms make sense: "_yán_" refers to the seasoning method (pepper salt), while "_xián_" refers to the taste. The seriousness with which Taiwanese people approach this matter is comparable to Italians debating which city has the most authentic pizza.
 
-## A Buffet in a Pot of Oil
+## A Buffet in a Single Wok
 
-What makes popcorn chicken truly unique is not just the chicken.
+What makes _yán sū jī_ truly unique is not just the chicken.
 
-When you walk up to a stall, you see a whole array of ingredients: chicken pieces, chicken skin, _tián bù là_ (fish cakes), cauliflower, green beans, king oyster mushrooms, rice cakes, silver rolls, hundred-layer tofu, triangular bone cartilage, squid... You use tongs to select your items and place them in a basket for the vendor. Everything goes into the pot together. Just before taking it out, a handful of Thai basil is tossed in to release its aroma; then it is drained, sprinkled with pepper salt, mixed with minced garlic, and packed into a paper bag[^6].
+When you approach a _yán sū jī_ stall, you are met with rows of ingredients: chicken chunks, chicken skin, _tián bù là_ (fish cake), cauliflower, green beans, king oyster mushrooms, rice cakes, shredded egg rolls, hundred-layer tofu, triangular fish cake, squid... You pick what you want to eat and hand it to the vendor, and everything is tossed into the wok to be fried together. Just before taking it out, a handful of _jiǔ céng tǎ_ (Thai basil) is thrown in to release its aroma; then, the food is drained of oil, sprinkled with pepper salt, mixed with minced garlic, and packed into a paper bag[^6].
 
-> **📝 Curator's Note:** This "you select, I fry" model is almost unparalleled among street foods worldwide. It is not a fried chicken shop (where you can only order from a menu), nor is it a buffet (where you scoop your own food to eat). It is an instant-customization deep-fry boutique—every bag someone receives has a different combination.
+> **📝 Curator's Note:** This "you pick, I fry" method sits somewhere between a fried chicken shop and a buffet: at a fried chicken shop, you order from a menu; at a buffet, you scoop it and eat; but at a _yán sū jī_ stall, you select your ingredients before they hit the oil. Consequently, every bag someone receives features a unique combination.
 
-Thai basil is the soul. The aroma of Taiwanese Thai basil is more intense than Italian basil; the moment it hits the hot oil, the herbal scent explodes with a hint of spiciness. This is the key that distinguishes popcorn chicken from all other fried chicken in the world. Timing is also crucial: if added too early, the aroma is lost; if too late, it won't integrate. Experts add it immediately after removing the food from the oil, using the residual heat to draw out the fragrance. Popcorn chicken without Thai basil is like a hamburger without onions—technically possible, but spiritually incomplete.
+The _jiǔ céng tǎ_ is the soul. The aroma of Taiwanese basil is more intense than Italian basil; the moment it hits the hot oil, the herbal scent explodes alongside a subtle spiciness. This is the key factor that distinguishes _yán sū jī_ from all other fried chicken in the world. Even the timing of its addition is precise: add it too early and the aroma dissipates; add it too late and it won't meld into the food. Experts always sprinkle it on immediately after taking the food out of the oil, using the residual heat to draw out the fragrance. _Yán sū jī_ without basil is like a hamburger without onions—technically possible, but spiritually incomplete.
 
 ## Popcorn Chicken vs. Japanese Karaage: Two Philosophies of Fried Chicken
 
