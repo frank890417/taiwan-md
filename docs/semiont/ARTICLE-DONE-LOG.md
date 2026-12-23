@@ -62,9 +62,9 @@ read_strategy: 'on-demand'
 ### 2026-12-23 國安基金 NEW — write-nsf 完成（停止護盤那天，股票往往還抱在手上）
 
 - **Article**: [knowledge/Economy/國安基金.md](../../knowledge/Economy/國安基金.md)
-- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式（`beaddeaebd`）
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式（`beaddeaebd`、`213e710fde` 補 PTT 股民一節、`8b859d0ce7` 補 1996 年前身與圖表照片）
 - **核心矛盾**：停止護盤和股票賣完是兩個日子；法律沒有規定賣完期限，虧損由國庫編預算彌補，同一場下跌裡的融資戶沒有這個時間
-- **品質**：約 5,000 字、49 個腳註；article-health stage-4 與 stage-3-5 hard=0、warn=0；投影三席、正文四席，審稿檔在 reports/editorial-room/
+- **品質**：約 7,400 字、65 個腳註、9 張圖片；article-health stage-4 與 stage-3-5 hard=0、warn=0；投影三席、正文四席，審稿檔在 reports/editorial-room/
 - **Research**: [reports/research/2026-12/國安基金.md](../../reports/research/2026-12/國安基金.md)
 - **後續更新觸發點**：財政部發出首次護盤損益說明稿；條例修正三讀；第十次公告停止、賣完、公布損益；2027 年 2 月初前送立法院的報告
 - **Cross-link 待補**：〈台灣股市與資本市場〉〈稅收結構〉〈國債鐘〉的延伸閱讀加本文
