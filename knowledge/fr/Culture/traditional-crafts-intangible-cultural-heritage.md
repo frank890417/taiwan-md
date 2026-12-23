@@ -29,10 +29,10 @@ readingTime: 14
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/台灣傳統工藝與無形文化資產.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:d8ceca8d969bbb7a'
-sourceBodyHash: 'sha256:8d311f99ab1ace9b'
-translatedAt: '2026-07-31T02:01:51+08:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:3cb7f9f5920a8fc0'
+sourceBodyHash: 'sha256:a3af1df1e992c4b3'
+translatedAt: '2026-12-22T22:29:53.606967+00:00'
 ---
 
 # Artisanat traditionnel taïwanais et patrimoine culturel immatériel : le système est enfin reconnu, mais les apprentis ont disparu
@@ -216,31 +216,30 @@ L'autre face de cette phrase est : ceux qui n'innovent pas aujourd'hui n'exister
 
 ---
 
-## Grand-père et petit-fils étendent la chaux blanche ensemble
+## Grand-père et petit-fils appliquent ensemble l'enduit blanc
 
-En 2022, lorsque Su Qingliang fut reconnu à l'âge de 87 ans, son petit-fils Su Jianming venait d'obtenir le titre de maître artisan traditionnel du ministère de la Culture. Cette année-là, le grand-père et le petit-fils ont conjointement pris en charge les travaux de restauration du sommet de la tour du Musée d'histoire de Kaohsiung. Su Qingliang, 86 ans, se rendait sur le chantier pour diriger les travaux, tandis que le jeune Su Jianming étendait la chaux blanche et réparait les tuiles. [^1]
+En décembre 2022, l'année où Su Ching-liang fut reconnu à 87 ans, son petit-fils Su Chien-ming venait d'obtenir la qualification d'artisan traditionnel du ministère de la Culture. Cette même année, grand-père et petit-fils entreprirent ensemble la restauration du sommet de la tour du musée d'histoire de Kaohsiung. À 86 ans, Su Ching-liang se rendit sur le chantier pour superviser, tandis que le jeune Su Chien-ming appliquait l'enduit blanc et remplaçait les tuiles.[^1]
 
-Wang Qingshuang, centenaire (né en 1922, encore vivant en 2025), crée 5 à 6 heures par jour. Son fils Wang Xianmin et Wang Xianzhi lui succèdent ; son petit-fils Wang Junwei est la troisième génération. Cette famille à trois générations fait partie des rares familles artisanales à ne pas avoir vu le système d'apprentissage se briser. Wang Xianmin rapporte les paroles de son père :
+Le centenaire Wang Ching-shuang (né en 1922, encore en vie en 2025) crée encore 5 à 6 heures par jour. Ses fils Wang Hsien-min et Wang Hsien-chih ont pris la relève, et son petit-fils Wang Chun-wei représente la troisième génération. Cette famille sur trois générations est l'une des rares à n'avoir pas laissé se briser la transmission par apprentissage. Wang Hsien-min rapporte les paroles de son père :
 
-> « Pour bien faire l'art de la laque, il faut vivre longtemps. » [^29]
+> « Pour bien faire l'art de la laque, il faut vivre longtemps. »[^29]
 
-La version taïwanaise de la phrase « Pour bien faire l'art de la laque, il faut vivre longtemps » est « Pour que le système fonctionne bien, il faut agir vite ». Taïwan n'a inscrit la technique de conservation dans la loi sur le patrimoine culturel qu'en 2005, soit 50 ans après le Japon ; elle n'a divisé le patrimoine culturel immatériel en 5 grandes catégories qu'en 2016, soit 13 ans après la convention de l'UNESCO de 2003. La loi existe, mais le nombre de personnes vivantes qui savent encore faire et enseigner est limité. Su Qingliang est décédé six mois après sa reconnaissance, Huang Tusong dix ans après la sienne ; ils appartenaient tous à la génération née entre 1925 et 1935. Et la génération née entre 1945 et 1965 ? Au moment de l'effondrement du système d'apprentissage dans les années 1970, ils étaient sur le point de devenir apprentis ; la plupart ont changé de métier.
+La version taïwanaise de cette phrase « Pour bien faire l'art de la laque, il faut vivre longtemps » serait : « Pour bien faire le système, il faut faire vite. » Taïwan n'a inscrit la préservation des techniques dans la loi sur les biens culturels qu'en 2005, soit 50 ans après le Japon ; ce n'est qu'en 2016 que les biens culturels immatériels ont été divisés en cinq grandes catégories, 13 ans après la convention de l'UNESCO de 2003. La loi existe, mais les personnes encore en vie, capables de pratiquer et d'enseigner, sont en nombre limité. Su Ching-liang est décédé six mois après sa reconnaissance, Huang Tu-shan dix ans après la leur ; ils appartenaient tous deux à la génération née entre 1925 et 1935. Et la génération 1945-1965 ? Au moment où le système d'apprentissage s'effondrait dans les années 1970, ils étaient en âge d'apprendre, et la plupart ont changé de voie.
 
-Les clusters existent encore. L'argile est toujours là. Le cyprès continuera de pousser. Le bambou continuera de faire des pousses. Mais le système d'apprentissage nécessite deux personnes face à face ; le maître corrige les erreurs de l'apprenti main dans la main. Lorsque le petit-fils de Su Qingliang étend cette couche de chaux blanche au sommet de la tour, sous cette chaux blanche se trouve l'une des rares chaînes de l'artisanat traditionnel taïwanais qui n'ont pas encore été rompues.
+Les villages sont toujours là. La terre est toujours là. Le camphrier continue de pousser. Les bambous continuent de lever. Mais l'apprentissage requiert deux personnes face à face, le maître corrigeant les erreurs main dans la main. Lorsque le petit-fils de Su Ching-liang appliqua cet enduit blanc au sommet de la tour, sous cet enduit se trouvait l'une des rares chaînes de transmission de l'artisanat traditionnel taïwanais qui n'ait pas encore été brisée.
 
-La liste s'allonge, mais le nombre de personnes capables d'enseigner diminue. La prochaine fois que vous entrerez dans un magasin de produits culturels et créatifs, en voyant le nom d'un Trésor humain national derrière chaque produit, derrière ce nom, il peut y avoir une personne, ou il peut ne plus y avoir personne.
-
----
-
-**Pour aller plus loin** :
-
-- [Teinture indigo](/fr/culture/taiwan-indigo-dyeing) — Histoire complète de l'artisanat de la teinture indigo, du principal article d'exportation de l'époque Qing à la quasi-extinction en 1940, jusqu'à sa renaissance actuelle à Sanxia, Miaoli, Taiping et Jingliao.
-- [Tissu fleuri taïwanais](/fr/culture/taiwan-floral-fabric) — Le voyage d'identité du tissu rouge hakka de l'époque coloniale japonaise en tant que produit d'usine jusqu'à symbole de la culture locale.
-- [Parapluie en papier](/fr/culture/taiwan-paper-umbrella) — Le chemin de transformation du parapluie en papier de Meinong d'objet quotidien contre la pluie en œuvre d'art.
-- [Casquette de paille](/fr/culture/bamboo-hat-craft) — Objet représentatif du tissage en jonc et de l'artisanat agricole taïwanais.
-- [Fêtes traditionnelles et cérémonies](/fr/culture/traditional-festivals-and-celebrations) — L'artisanat est le support matériel des fêtes (papeterie des canons de papier de Yanshui, brancards de la déesse Mazu lors des processions).
+Plus la liste s'allonge, moins il y a de personnes capables d'enseigner. La prochaine fois que vous entrerez dans une boutique de création culturelle, en voyant derrière chaque produit le nom d'un trésor humain vivant, souvenez-vous qu'après ce nom, il y a peut-être encore quelqu'un, ou peut-être plus personne.
 
 ---
+
+**Lectures complémentaires** :
+
+- [Teinture à l'indigo](/fr/culture/taiwan-indigo-dyeing) — La teinture à l'indigo, depuis son statut de produit d'exportation majeur sous les Qing jusqu'à son quasi-disparition en 1940, puis sa renaissance complète à Sanxia, Miaoli, Taiping et Jingliao, chacune à sa manière
+- [Tissu fleuri de Taïwan](/fr/culture/taiwan-floral-fabric) — Le tissu fleuri hakka, depuis son origine comme produit d'usine sous la colonisation japonaise jusqu'à son rôle de symbole culturel local, un parcours d'identité
+- [Parapluie en papier](/fr/culture/taiwan-paper-umbrella) — Le parapluie en papier de Meinong, de l'objet utilitaire contre la pluie à l'œuvre d'art, sa trajectoire de transformation
+- [Chapeau conique](/fr/culture/bamboo-hat-craft) — Le tissage de carex et l'objet représentatif de l'artisanat rural taïwanais
+- [Fêtes et cérémonies traditionnelles](/fr/culture/traditional-festivals-and-celebrations) — L'artisanat est le support matériel des fêtes (les structures en papier des abeilles-canon de Yanshui, les palanquins divins de la procession de Mazu)
+- [Carreaux de ciment de Taïwan](/fr/culture/taiwan-flower-tiles) — Les carreaux de ciment émaillés qui remplacèrent partiellement le _chien-nien_ et la sculpture à l'époque japonaise, ainsi que les peintures sur carreaux exécutées à la main par les maîtres du _chien-nien_
 
 ## Sources des images
 
