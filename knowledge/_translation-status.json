@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T21:30:58+08:00",
-    "zhCommitHead": "9cd67a3b79",
+    "lastUpdated": "2026-12-23T22:08:45+08:00",
+    "zhCommitHead": "cba4c6c924",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1462,
-        "fresh": 1274,
-        "stale": 33,
+        "fresh": 1275,
+        "stale": 32,
         "metadata_stale": 8,
         "missing": 147,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1462,
-        "fresh": 1281,
-        "stale": 27,
+        "fresh": 1282,
+        "stale": 26,
         "metadata_stale": 9,
         "missing": 145,
         "orphan": 0
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1462,
-        "fresh": 1276,
-        "stale": 30,
+        "fresh": 1277,
+        "stale": 29,
         "metadata_stale": 10,
         "missing": 146,
         "orphan": 0
@@ -146611,8 +146611,8 @@
           "sourceContentHash": "sha256:4246082bf9759556",
           "sourceBodyHash": "sha256:92194eb97c902d4f",
           "translatedAt": "2026-12-23T10:34:58+08:00",
-          "translationLastCommit": "ddca44cb",
-          "translationLastModified": "2026-12-22T17:56:23+08:00",
+          "translationLastCommit": "cba4c6c9",
+          "translationLastModified": "2026-12-23T21:30:58+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 17811,
@@ -206344,8 +206344,8 @@
           "sourceContentHash": "sha256:5fbd1dae43d49954",
           "sourceBodyHash": "sha256:6043c6d5cd42cf5d",
           "translatedAt": "2026-12-23T10:34:58+08:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "cba4c6c9",
+          "translationLastModified": "2026-12-23T21:30:58+08:00",
           "inferred": false,
           "footnoteDefs": 12,
           "bytes": 22670,
@@ -234446,18 +234446,18 @@
         "vi": {
           "path": "vi/Geography/beitou-hot-spring-street.md",
           "translatedFrom": "Geography/北投溫泉街.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2c4fe0156269ff13",
-          "sourceBodyHash": "sha256:123f0a9f012e26b6",
-          "translatedAt": "2026-09-18T03:12:20.509224+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:507de07a7bc92cee",
+          "sourceBodyHash": "sha256:43a0dd32e419af69",
+          "translatedAt": "2026-12-23T13:31:24.926822+00:00",
           "translationLastCommit": "ba7c8ab4",
           "translationLastModified": "2026-11-19T01:24:48+08:00",
           "inferred": false,
-          "footnoteDefs": 29,
-          "bytes": 81824,
+          "footnoteDefs": 31,
+          "bytes": 93591,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (31→29)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Geography/beitou-hot-spring-street.md",
@@ -234478,18 +234478,18 @@
         "pt": {
           "path": "pt/Geography/beitou-hot-spring-street.md",
           "translatedFrom": "Geography/北投溫泉街.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2c4fe0156269ff13",
-          "sourceBodyHash": "sha256:123f0a9f012e26b6",
-          "translatedAt": "2026-09-21T05:39:56.881783+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:507de07a7bc92cee",
+          "sourceBodyHash": "sha256:43a0dd32e419af69",
+          "translatedAt": "2026-12-23T13:52:13.673669+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
-          "footnoteDefs": 29,
-          "bytes": 62197,
+          "footnoteDefs": 31,
+          "bytes": 68120,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (31→29)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Geography/beitou-hot-spring-street.md",
@@ -234510,18 +234510,18 @@
         "ar": {
           "path": "ar/Geography/beitou-hot-spring-street.md",
           "translatedFrom": "Geography/北投溫泉街.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2c4fe0156269ff13",
-          "sourceBodyHash": "sha256:123f0a9f012e26b6",
-          "translatedAt": "2026-09-22T20:49:02.961543+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:507de07a7bc92cee",
+          "sourceBodyHash": "sha256:43a0dd32e419af69",
+          "translatedAt": "2026-12-23T13:52:41.651746+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
-          "footnoteDefs": 29,
-          "bytes": 87435,
+          "footnoteDefs": 31,
+          "bytes": 107914,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (31→29)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Geography/beitou-hot-spring-street.md",
