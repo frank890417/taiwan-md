@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T18:33:32+08:00",
-    "zhCommitHead": "da6ddb16fa",
+    "lastUpdated": "2026-12-23T18:53:22+08:00",
+    "zhCommitHead": "f33b134fb1",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -92,10 +92,10 @@
       },
       "ar": {
         "total_zh": 1462,
-        "fresh": 1275,
+        "fresh": 1276,
         "stale": 30,
         "metadata_stale": 10,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "ru": {
@@ -108,10 +108,10 @@
       },
       "de": {
         "total_zh": 1462,
-        "fresh": 1208,
-        "stale": 51,
+        "fresh": 1210,
+        "stale": 50,
         "metadata_stale": 58,
-        "missing": 145,
+        "missing": 144,
         "orphan": 0
       }
     },
@@ -24372,13 +24372,39 @@
           "reason": "same-commit"
         },
         "ar": {
-          "status": "missing"
+          "path": "ar/Economy/national-financial-stabilization-fund.md",
+          "translatedFrom": "Economy/國安基金.md",
+          "sourceCommitSha": "3028820ac6",
+          "sourceContentHash": "sha256:01a0843a539ea564",
+          "sourceBodyHash": "sha256:b3fbde522444fab2",
+          "translatedAt": "2026-12-23T10:20:09.516525+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 67,
+          "bytes": 112823,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "status": "missing"
         },
         "de": {
-          "status": "missing"
+          "path": "de/Economy/national-financial-stabilization-fund.md",
+          "translatedFrom": "Economy/國安基金.md",
+          "sourceCommitSha": "3028820ac6",
+          "sourceContentHash": "sha256:01a0843a539ea564",
+          "sourceBodyHash": "sha256:b3fbde522444fab2",
+          "translatedAt": "2026-12-23T10:34:12.513241+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 67,
+          "bytes": 86655,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -108244,20 +108270,18 @@
         "de": {
           "path": "de/Politics/2026-local-elections-taiwan.md",
           "translatedFrom": "Politics/2026 九合一選舉.md",
-          "sourceCommitSha": "979985e91d",
-          "sourceContentHash": "sha256:57b8751916b8f704",
-          "sourceBodyHash": "sha256:c8c39491cfe61765",
-          "translatedAt": "2026-12-02T14:06:39.871730+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:b6af87db7e917b42",
+          "sourceBodyHash": "sha256:b6fa7a238fd7a48b",
+          "translatedAt": "2026-12-23T10:52:50.164009+00:00",
           "translationLastCommit": "fb58f4a4",
           "translationLastModified": "2026-12-03T14:44:35+08:00",
           "inferred": false,
           "footnoteDefs": 43,
-          "bytes": 73270,
+          "bytes": 73225,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+4 -4"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -109640,8 +109664,8 @@
           "sourceContentHash": "sha256:c3a08a383b3ec966",
           "sourceBodyHash": "sha256:e86440d53b72e17d",
           "translatedAt": "2026-12-23T14:11:54+08:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "f33b134f",
+          "translationLastModified": "2026-12-23T18:33:32+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 42369,
