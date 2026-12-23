@@ -1,15 +1,15 @@
 ---
-title: 'Lin Yang-min: Der Autor von „M̄-thang hiâm Tâi-uân“ und ein 9000-Zeilen-langes taiwanesisches Epos'
-description: '1987 schrieb der 32-jährige Lin Yang-min „M̄-thang hiâm Tâi-uân“; das Gedicht wurde später vertont und 2016 (Jahr 105 der Republik) bei der Nationalfeier weiter gesungen. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, Lin erhielt gleichzeitig den Preis für den besten Dialekt-Songtexter, ging aber nicht zur Verleihung. Sein taiwanesisches Epos „Yān-zhī Lèi“ (胭脂淚) umfasst 9000 Zeilen und 110.000 Zeichen – das längste Gedicht der taiwanesischen Literaturgeschichte. 1991 gründete er mit Lin Tsung-yuan, Huang Chin-lien u. a. die „Fan-shu-Poesiegesellschaft“, Taiwans erste Vereinigung, die das Schreiben in der Muttersprache propagierte.'
+title: 'Lin Yang-min: Autor von „Muss Taiwan nicht bemängeln“ und ein 9000-zeiliges taiwanesisches Epos'
+description: '1987 schrieb der damals 32-jährige Lin Yang-min das Gedicht „Muss Taiwan nicht bemängeln“, das später vertont wurde und bei Nationalfeiern gesungen wurde. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, während Lin als Texter ausgezeichnet wurde, die Preisverleihung jedoch fernblieb. Sein Epos „Tränen aus Zinnober“ umfasst 9.000 Zeilen und ist eines der längsten Werke der taiwanesischen Literaturgeschichte.'
 date: 2026-10-15
 category: 'People'
 tags:
   [
-    'Persönlichkeit',
+    'Personen',
     'Lin Yang-min',
     'taiwanesische Literatur',
-    'Yān-zhī Lèi',
-    'M̄-thang hiâm Tâi-uân',
+    'Tränen aus Zinnober',
+    'Muss Taiwan nicht bemängeln',
     'Muttersprachenbewegung',
   ]
 subcategory: '文學'
@@ -28,63 +28,63 @@ translatedFrom: 'People/林央敏.md'
 sourceCommitSha: 'ecc3316785'
 sourceContentHash: 'sha256:6e02e019111d5cd1'
 sourceBodyHash: 'sha256:d21feda364f89b05'
-translatedAt: '2026-12-22T17:18:09+08:00'
+translatedAt: '2026-12-23T10:35:10+08:00'
 ---
 
-# Lin Yang-min: Der Autor von „M̄-thang hiâm Tâi-uân“ und ein 9000-Zeilen-langes taiwanesisches Epos
+# Lin Yang-min: Autor von „Muss Taiwan nicht bemängeln“ und ein 9000-zeiliges taiwanesisches Epos
 
-> **30-Sekunden-Überblick:** 1987 schrieb der 32-jährige Lin Yang-min „M̄-thang hiâm Tâi-uân“, dieses Gedicht wurde später vertont und verbreitet gesungen. 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, der Texter Lin Yang-min erhielt gleichzeitig den Preis für den besten Dialekt-Songtexter, ging aber nicht zur Preisverleihung. Sein taiwanesisches Epos „Yān-zhī Lèi“ (胭脂淚) hat 9000 Zeilen und 110.000 Zeichen und ist das längste Gedicht in der Geschichte der taiwanesischen Literatur.
+> **30-Sekunden-Überblick:** 1987 schrieb der damals 32-jährige Lin Yang-min das Gedicht „Muss Taiwan nicht bemängeln“ (毋通嫌台灣), das später vertont und populär wurde. 1991 gewann Hsu Ching-chun mit diesem Lied den Golden Melody Award als beste taiwanesische Sängerin; Lin Yang-min, der Autor des Textes, erhielt gleichzeitig den Preis für den besten Texter eines Dialektliedes, erschien jedoch nicht zur Preisverleihung. Sein taiwanesisches Epos „Tränen aus Zinnober“ (胭脂淚) umfasst 9.000 Zeilen und 110.000 Wörter und ist das längste Gedicht in der Literaturgeschichte Taiwans.
 
-**Schlüsselwörter**: Lin Yang-min、M̄-thang hiâm Tâi-uân、Yān-zhī Lèi、taiwanesische Literatur、Fan-shu-Poesiegesellschaft
+**Schlagworte**: Lin Yang-min, Muss Taiwan nicht bemängeln, Tränen aus Zinnober, taiwanesische Literatur, Fan-su-Gedichtverein (蕃薯詩社)
 
 ---
 
-## 1987, mit 32 Jahren schrieb er jenes Gedicht
+## 1987 schrieb er mit 32 Jahren jenes Gedicht
 
-1987 war Lin Yang-min 32 Jahre alt und schrieb „M̄-thang hiâm Tâi-uân“. Ein PTS-Bericht von 2019 hielt das fest, was er damals beobachtete; er selbst sagte dazu: „Die taiwanesischen Menschen hatten damals allgemein ein Phänomen: Sie hatten kein Vertrauen in sich selbst, kein tiefes Schmerzempfinden für Taiwan – dieses Phänomen dürfte nicht existieren.“[^1]
+Im Jahr 1987, im Alter von 32 Jahren, verfasste Lin Yang-min das Gedicht „Muss Taiwan nicht bemängeln“. Ein Bericht des öffentlich-rechtlichen Senders PTS aus dem Jahr 2019 hielt die damalige Situation fest, wie er sie selbst beschrieb: „Ein weit verbreitetes Phänomen der Taiwaner zu jener Zeit war ein Mangel an Selbstvertrauen und ein fehlendes tiefes Mitgefühl für Taiwan; dieses Phänomen sollte nicht existieren.“[^1]
 
-Nach der Veröffentlichung wurde das Gedicht vertont; der PTS-Bericht beschreibt, dass es „oft von Bands gespielt und gesungen wurde und viele Menschen berührte“, und dass es 2016 (Jahr 105 der Republik) bei der Nationalfeier weiter gesungen wurde.[^1] Derselbe Interviewpartner formulierte es vor der Kamera als eine Art Verantwortung: „Taiwanesische Menschen sollten – egal wie Taiwan ist – wenn Taiwan wirklich schlecht ist, sollten wir es verbessern, damit es gut wird; wenn es gut ist, sollten wir es weiter entfalten, es noch besser erhalten – das ist die Verantwortung, die ein Taiwanese tief in sich gegenüber diesem Landstück tragen sollte.“[^1]
+Nach der Veröffentlichung wurde das Gedicht vertont. Der PTS-Bericht beschreibt, dass es „oft von Orchestern gespielt und gesungen wird und viele Menschen berührt“, und dass es auch bei den Nationalfeierlichkeiten im Jahr 2016 (Republik China Jahr 105) weiter gesungen wurde.[^1] Ein Interviewpartner betonte vor der Kamera die damit verbundene Verantwortung: „Taiwaner sollten – ungeachtet dessen, wie es um Taiwan steht – wenn es Taiwan wirklich schlecht geht, versuchen es zu verbessern und es aufzubauen. Wenn es gut läuft, müssen wir es weiter fördern und erhalten. Das ist die tiefe Verantwortung, die man als Taiwaner gegenüber diesem Land hat.“[^1]
 
-Ein Werk, das ein 32-Jähriger schrieb, wurde später über einen längeren Zeitraum aufgeführt und gesungen, als die Epoche seiner Entstehung lang war. Das andere Ende dieser Spur ist seine Entscheidung, vom Chinesischen zum Taiwanesischen zu wechseln.
+Ein Werk, das mit 32 Jahren geschrieben wurde, wird heute über einen Zeitraum hinweg gespielt und gesungen, der weit über das Jahrzehnt seiner Entstehung hinausreicht. Der andere Pol dieser Entwicklung ist seine Entscheidung, von Chinesisch auf Taiwanesisch umzustellen.
 
-## 1991 jene zwei Golden Melody Awards – er holte nur einen ab
+## Zwei Golden Melody Awards 1991 – er nahm nur einen entgegen
 
-1991 brachte der Golden Melody Award dieses Gedicht auf eine größere Bühne. In jenem Jahr gewann Hsu Ching-chun mit „M̄-thang hiâm Tâi-uân“ den Preis als beste taiwanesische Sängerin, der Texter Lin Yang-min erhielt gleichzeitig den Preis für den besten Dialekt-Songtexter.[^1][^2] Er ging nicht zur Verleihung.
+Die Golden Melody Awards im Jahr 1991 brachten dieses Gedicht auf eine größere Bühne. In jenem Jahr gewann Hsu Ching-chun mit „Muss Taiwan nicht bemängeln“ den Preis als beste taiwanesische Sängerin, während der Texter Lin Yang-min gleichzeitig als bester Texter eines Dialektliedes ausgezeichnet wurde.[^1][^2] Er nahm den Preis jedoch nicht entgegen.
 
-2019 erinnerte er sich an jenen Abend, der Tonfall klang nicht nach einer Klage: „Sie bekam die Auszeichnung zur besten Sängerin, die Sängerin jenes Jahres, ich war der beste Texter beim Golden Melody Award, aber ich ging nicht hin, die Bedeutung des Preises gilt dem Individuum, ich finde, das Land ist wichtiger, dieses Landstück ist wichtiger.“[^2]
+Als er sich 2019 an jene Nacht erinnerte, klang sein Tonfall nicht wie der einer ungerechten Behandlung: „Sie gewann die Auszeichnung als beste Sängerin des Jahres, ich erhielt den Preis für den besten Texter, aber ich ging nicht zur Verleihung. Die Bedeutung eines Preises gilt dem Einzelnen, aber ich fand, dass das Land und dieses Stück Land wichtiger sind.“[^2]
 
-Der Wikipedia-Eintrag verortet seinen kreativen Wendepunkt in dieselbe Zeit: Er schrieb ursprünglich auf Chinesisch, begann 1983 mit taiwanesischer Literatur. 1987 gründete er gemeinsam mit Sung Tse-lai, Lin Shuang-pu, Lin Wen-chin, Li Chiao, Hsieh Chang-ting, Wang Shih-hsun, Chung Yi-jen u. a. die Zeitschrift „Taiwan New Culture“, um die taiwanesische einheimische Kultur zu propagieren.[^3] Genau jenes Jahr war auch das Erscheinungsjahr von „M̄-thang hiâm Tâi-uân“.
+Der Wikipedia-Eintrag ordnet seinen kreativen Wendepunkt in denselben Zeitraum ein: Ursprünglich schrieb er auf Chinesisch, begann jedoch 1983 mit der literarischen Arbeit auf Taiwanesisch. 1987 gründete er gemeinsam mit Song Ze-lai, Lin Shuang-bu, Lin Wen-chin, Li Qiao, Hsieh Chang-ting, Wang Shi-xun und Zhong Yi-ren die Zeitschrift „Taiwanese New Culture“ (台灣新文化), um die lokale Kultur Taiwans zu fördern.[^3] Dies war genau das Jahr, in dem „Muss Taiwan nicht bemängeln“ erschien.
 
-## 9000 Zeilen „Yān-zhī Lèi“
+## 9000 Zeilen „Tränen aus Zinnober“
 
-Das Werk, in das er die meiste Zeit investierte, war nicht jenes kurze Gedicht. Der PTS-Bericht formuliert es direkt: Lin Yang-mins taiwanesisches Gedicht „Yān-zhī Lèi“ (胭脂淚) hat 9000 Zeilen und 110.000 Zeichen und ist das längste Gedicht in der Geschichte der taiwanesischen Literatur.[^2] Der Bericht erwähnt auch, dass er mit einer Gruppe Gleichgesinnter die Zeitschrift „Tai-bûn Chiàn-siàn“ (台文戰線) gründete, um taiwanesische Literatur zu fördern, in der Hoffnung, dass das Taiwanesische von Generation zu Generation weitergegeben wird.[^2]
+Das Werk, dem er die meiste Zeit widmete, war nicht jenes kurze Gedicht. Der PTS-Bericht stellt es direkt dar: Das von Lin Yang-min verfasste taiwanesische Gedicht „Tränen aus Zinnober“ umfasst 9.000 Zeilen und 110.000 Wörter und ist das längste Gedicht in der Literaturgeschichte Taiwans.[^2] Der Bericht erwähnt zudem, dass er mit Gleichgesinnten die Zeitschrift „Taiwanese Literature Front“ (台文戰線) gründete, um die taiwanesische Literatur zu fördern und sicherzustellen, dass die Sprache von Generation zu Generation weitergegeben wird.[^2]
 
-Der Wikipedia-Eintrag geht bei der Einordnung dieses Werks weiter: Er verzeichnet es als „erstes Epos der taiwanesischen Literatur und zugleich das längste Gedicht der taiwanesischen Literaturgeschichte bis heute“ und notiert, dass es 2002 vom Tainaner Zhenping-Verlag (真平出版社) veröffentlicht wurde. Derselbe Eintrag vermerkt auch, dass sein Roman „Puti Xiangsi Jing“ (菩提相思經) unter die Top 100 der taiwanesischen Nachkriegsromane gewählt wurde, und dass sowohl „Yān-zhī Lèi“ als auch „Puti Xiangsi Jing“ im Eintrag als Klassiker der taiwanesischen Literatur geführt werden.[^3]
+Der Wikipedia-Eintrag geht in der Einordnung dieses Werkes noch weiter: Er bezeichnet es als „das erste Epos der taiwanesischen Literatur und das längste Gedicht in der bisherigen Literaturgeschichte Taiwans“. Es wurde 2002 vom Verlag Zhenping (真平出版社) in Tainan veröffentlicht. Der Eintrag erwähnt auch, dass sein Roman „Bodhi Lovesick Sutra“ (菩提相思經) zu den Top 101 taiwanesischen Romane der Nachkriegszeit gehört und sowohl „Tränen aus Zinnober“ als auch „Bodhi Lovesick Sutra“ als Klassiker der taiwanesischen Literatur gelistet werden.[^3]
 
-Betrachtet man die beiden Quellen zusammen, wird die Dimension dieses Werks deutlich: Gemessen an Zeilen- und Zeichenanzahl hat es in der taiwanesischen Literaturgeschichte keinen Konkurrenten. Es erschien 2002 erst in Buchform, fast zwanzig Jahre nachdem er 1983 begonnen hatte, auf Taiwanesisch zu schreiben.[^2][^3]
+Betrachtet man beide Quellen, wird das Ausmaß des Werkes deutlich: Gemessen an Zeilen und Wortanzahl hat es in der Literaturgeschichte Taiwans keinen Konkurrenten. Es erschien erst 2002 in Buchform, also fast zwanzig Jahre nachdem er 1983 begonnen hatte, auf Taiwanesisch zu schreiben.[^2][^3]
 
-## Fan-shu-Poesiegesellschaft: Taiwans erste Vereinigung, die das Schreiben in der Muttersprache forderte
+## Fan-su-Gedichtverein: Die erste Organisation für das Schreiben in der Muttersprache
 
-Neben dem Schreiben wird seine Rolle in der Bewegung häufiger hervorgehoben. Wikipedia verzeichnet, dass er 1991 gemeinsam mit Lin Tsung-yuan, Huang Chin-lien, Li Chin-an, Chen Ming-jen u. a. die „Fan-shu-Poesiegesellschaft“ (蕃薯詩社) gründete – Taiwans erste Vereinigung, die das Schreiben in der Muttersprache propagierte. 1995 war er Gründungsvorsitzender des „Vereins zur Förderung der taiwanesischen Sprache“ (台語文推展協會) und gab die „Kha-tâng Tai-bûn Goe̍h-khan“ (茄苳台文月刊) heraus, um Muttersprachenbildung voranzutreiben und den Status des Taiwanesischen zu heben.[^3]
+Abgesehen vom Schreiben wird seine Rolle innerhalb der Bewegung häufiger erwähnt. Laut Wikipedia gründete er 1991 zusammen mit Lin Zong-yuan, Huang Jin-lian, Li Qin-an, Chen Ming-ren und anderen den „Fan-su-Gedichtverein“ (蕃薯詩社), die erste Organisation in Taiwan, die das Schreiben in der Muttersprache forderte. 1995 wurde er Gründungspräsident der Vereinigung zur Förderung der taiwanesischen Sprache und veröffentlichte das Magazin „Qiedong Taiwanese Literature Monthly“ (茄苳台文月刊), um die Muttersprachenbildung voranzutreiben und den Status des Taiwanesischen zu erhöhen.[^3]
 
-Derselbe Eintrag notiert auch seine Rolle in den Debatten: Während der taiwanesischen Literaturdebatten 1989 und 1991 beteiligte er sich nicht nur an den Federkriegen, sondern war auch einer ihrer Auslöser. Der Eintrag ordnet ihn als „Konstrukteur der taiwanesischen Literaturtheorie“ ein und nennt ihn den ersten Dichter der Nachkriegszeit, der taiwanesische Prosa in den Bereich der reinen Literatur führte.[^3] Dies sind die Angaben des Eintrags, hier wörtlich zitiert; Lesende können sie über weitere Forschungsliteratur nachprüfen.
+Der Eintrag beschreibt auch seine Rolle in den literarischen Debatten: Während der taiwanesischen Literaturdebatten von 1989 und 1991 nahm er nicht nur an den schriftlichen Auseinandersetzungen teil, sondern war auch einer der Auslöser. Er wird als „Konstrukteur der Theorie der taiwanesischen Literatur“ bezeichnet und gilt als der erste Dichter der Nachkriegszeit, der die taiwanesische Prosa in den Bereich der reinen Literatur führte.[^3] Dies sind Angaben aus dem Wikipedia-Eintrag und werden hier entsprechend zitiert; Leser können diese durch weitere Forschungsunterlagen verifizieren.
 
-Er wurde am 19. Dezember 1955 in der Stadt Taibao (太保市), Landkreis Chiayi (嘉義縣), geboren, absolvierte das Provinziale Chiayi-Lehrerseminar (省立嘉義師專) und die Chinesische Abteilung der Fu-Jen-Universität (輔仁大學中文系), arbeitete nach dem Abschluss als Grundschullehrer und war auch Dozent an der Chinesischen Abteilung der Providence-Universität (靜宜大學中文系). Neben Gedichten schrieb er Essays, Romane, Drehbücher und Kritiken, redigierte das „Kurze Taiwanesische Wörterbuch“ (簡明台語字典) und war Herausgeber der Anthologie „Taiwanesische Poesie – 60 Jahre“ (台語詩一甲子) u. a.[^3]
+Er wurde am 19. Dezember 1955 in Taobao, Landkreis Chiayi, geboren. Er studierte an der Provinzlichen Lehranstalt Chiayi und am Fachbereich für Chinesische Literatur der Fu Jen Universität. Nach seinem Abschluss arbeitete er als Grundschullehrer und war Dozent am Fachbereich für Chinesische Literatur der Ming Chuan Universität. Neben Gedichten schrieb er Essays, Romane, Drehbücher und Kritiken, editierte das „Kurze Wörterbuch des Taiwanesischen“ (簡明台語字典) und war Hauptredakteur von Anthologien wie „Sechzig Jahre taiwanesischer Poesie“ (台語詩一甲子).[^3]
 
-## Warum diese Seite hierher gehört
+## Warum diese Seite hier stehen sollte
 
-Taiwanesische Literatur ist der Zweig, der in der taiwanesischen Literaturgeschichte am spätesten seinen Platz erhielt. Zuvor in die Literaturgeschichte eingetragene Namen hatten meist zuerst die Sprachhürden Chinesisch oder Japanisch genommen; das Schreiben in der Muttersprache musste warten, bis die Sprachpolitik sich lockerte, bevor es langsam zu eigenem Raum und eigener Theorie kam. Auf dieser Linie brachte Hiông-iông (向陽) 1976 taiwanesische Poesie in die „Li“-Zeitschrift (《笠》), Lin Yang-min ergänzte ab den 1980er Jahren die Organisation und Theorie der Bewegung – beide Stränge sind auf der Plattform bereits über 〈Li-Poesiegesellschaft〉 und 〈Chiang Wei-wen〉 weiterlesbar.[^3]
+Die taiwanesische Literatur ist der Zweig, der in der Literaturgeschichte Taiwans am spätesten eine feste Position erlangt hat. Namen, die zuvor in die Literaturgeschichte eingingen, mussten meist zuerst die sprachlichen Hürden des Chinesischen oder Japanischen nehmen. Das Schreiben in der Muttersprache konnte erst nach der Lockerung der Sprachpolitik allmählich seinen eigenen Platz und seine eigene Theorie finden. In dieser Entwicklung brachte Xiang Yang 1976 taiwanesische Poesie in die Zeitschrift „Li“ (笠), während Lin Yang-min nach den 1980er Jahren die organisatorische und theoretische Struktur ergänzte. Beide können durch die Nachfolge der „Li Poetry Society“ (笠詩社) und „Jiang Weiyen“ (蔣為文) weiter gelesen werden.[^3]
 
-**Weiterführende Links**:
+**Weiterführende Literatur**:
 
-- [Taiwanesische Literaturgeschichte](/de/art/history-of-taiwanese-literature) — Die Position der Muttersprachenliteratur in der gesamten taiwanesischen Literaturgeschichte
-- [Li-Poesiegesellschaft](/de/art/li-poetry-society) — Jene Nacht 1976, als Hiông-iông in der „Li“ taiwanesische Poesie veröffentlichte, das andere Lager, das das Einheimische in die Poesie schrieb
-- [Chiang Wei-wen](/de/people/chiung-wi-vun) — Taiwanesisches Schriftsystem und die zeitgenössische Front der Sprachrechte
+- [Literaturgeschichte Taiwans](/de/art/history-of-taiwanese-literature) — Die Stellung der Muttersprachenliteratur in der gesamten taiwanesischen Literaturgeschichte
+- [Li Poetry Society](/de/art/li-poetry-society) — Eine weitere Fraktion, die das Lokale in die Poesie einbrachte, beginnend mit Xiang Yangs taiwanesischen Gedichten in „Li“ im Jahr 1976
+- [Jiang Weiyen](/de/people/chiung-wi-vun) — Die zeitgenössische Front für das taiwanesische Schriftsystem und Sprachrechte
 
-## Quellen
+## Referenzen
 
-[^1]: [Entstehung von „M̄-thang hiâm Tâi-uân“ – Lin Yang-min setzt sich für taiwanesische Literatur ein (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — PTS-Reportage „Top True Figures“: „M̄-thang hiâm Tâi-uân“ entstand 1987, er war damals 32, das Gedicht wurde vertont und 2016 (Jahr 105 der Republik) bei der Nationalfeier gesungen, enthält zwei Passagen, in denen er über das Selbstverständnis der Taiwaner spricht.
+[^1]: [Schöpfung von „Muss Taiwan nicht bemängeln“: Lin Yang-min fördert die taiwanesische Literatur (PTS News, 2019-04-20)](https://news.pts.org.tw/article/429457) — PTS „Ding Zhen Renwu“-Bericht: Das Gedicht wurde 1987 geschrieben, als er 32 war; es wurde vertont und bei der Nationalfeier 2016 gesungen; enthält zwei Passagen über seine Aussagen zur Identität der Taiwaner.
 
-[^2]: [Entstehung von „M̄-thang hiâm Tâi-uân“ – Lin Yang-min setzt sich für taiwanesische Literatur ein (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Fortsetzung desselben Formats: 1991 gewann Hsu Ching-chun damit den Golden Melody Award als beste taiwanesische Sängerin, Lin Yang-min erhielt den Preis für den besten Dialekt-Songtexter, enthält seine Äußerung zum Nicht-Erscheinen bei der Verleihung, sowie Angaben zu „Yān-zhī Lèi“ (9000 Zeilen, 110.000 Zeichen) und der Gründung der Zeitschrift „Tai-bûn Chiàn-siàn“.
+[^2]: [Schöpfung von „Muss Taiwan nicht bemängeln“: Lin Yang-min fördert die taiwanesische Literatur (PTS News, 2019-04-26)](https://news.pts.org.tw/article/430003) — Folgebericht derselben Sendung: 1991 gewann Hsu Ching-chun mit diesem Lied den Golden Melody Award als beste taiwanesische Sängerin; Lin Yang-min erhielt den Preis für den besten Texter eines Dialektliedes; enthält seine Aussagen zur Nicht-Teilnahme an der Verleihung sowie Informationen zu „Tränen aus Zinnober“ (9.000 Zeilen, 110.000 Wörter) und der Gründung der Zeitschrift „Taiwanese Literature Front“.
 
-[^3]: [Lin Yang-min – Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Lebenslauf und Bibliografie: Geburtsort und -datum, Ausbildung und Lehrtätigkeit, Mitgründerliste von „Taiwan New Culture“, Fan-shu-Poesiegesellschaft und Verein zur Förderung der taiwanesischen Sprache, Publikationsdaten zu „Yān-zhī Lèi“ und Auswahlrekord von „Puti Xiangsi Jing“. Der Eintrag trägt die Wartungsmarken „mutmaßlich Werbung“ und „fehlende Quellen“; hier werden nur die biografischen und bibliografischen Fakten entnommen.
+[^3]: [Lin Yang-min — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%9E%97%E5%A4%AE%E6%95%8F) — Jahreszahlen und bibliografische Quellen: Geburtsort und Datum, Ausbildung und Lehrtätigkeit, Mitgründer von „Taiwanese New Culture“, Fan-su-Gedichtverein und Vereinigung zur Förderung der taiwanesischen Sprache, Publikationsinfos zu „Tränen aus Zinnober“ und die Aufnahme von „Bodhi Lovesick Sutra“. Der Artikel enthält Wartungshinweise wie „potenziell werbend“ oder „fehlende Quellen“; dieser Text übernimmt lediglich die chronologischen und bibliografischen Fakten.
