@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T03:37:28+08:00",
-    "zhCommitHead": "24cb4d7a8b",
+    "lastUpdated": "2026-12-24T03:52:10+08:00",
+    "zhCommitHead": "f3f7b9525d",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1463,
-        "fresh": 1277,
-        "stale": 26,
+        "fresh": 1278,
+        "stale": 25,
         "metadata_stale": 13,
         "missing": 147,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1463,
-        "fresh": 1276,
-        "stale": 24,
+        "fresh": 1277,
+        "stale": 23,
         "metadata_stale": 17,
         "missing": 146,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1463,
-        "fresh": 1281,
-        "stale": 27,
+        "fresh": 1282,
+        "stale": 26,
         "metadata_stale": 9,
         "missing": 146,
         "orphan": 0
@@ -42124,18 +42124,18 @@
         "pt": {
           "path": "pt/Technology/submarine-cables-taiwan-lifeline.md",
           "translatedFrom": "Technology/海底電纜.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:a528d560e37c40b9",
-          "sourceBodyHash": "sha256:1790c4ef1b7a9b20",
-          "translatedAt": "2026-11-18T10:55:29.854574+00:00",
+          "sourceCommitSha": "d37ecb07e6",
+          "sourceContentHash": "sha256:121953198bcb8a9e",
+          "sourceBodyHash": "sha256:3d42c74e703bf4e0",
+          "translatedAt": "2026-12-23T19:35:52.728512+00:00",
           "translationLastCommit": "ab229510",
           "translationLastModified": "2026-11-18T19:33:23+08:00",
           "inferred": false,
-          "footnoteDefs": 49,
-          "bytes": 36972,
+          "footnoteDefs": 51,
+          "bytes": 48014,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (51→49)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/submarine-cables-taiwan-lifeline.md",
@@ -58378,8 +58378,8 @@
           "sourceContentHash": "sha256:fd35a3f42b6ffa80",
           "sourceBodyHash": "sha256:f880ab88a9f23f7e",
           "translatedAt": "2026-12-23T20:51:08+08:00",
-          "translationLastCommit": "7825ed02",
-          "translationLastModified": "2026-12-16T13:53:02+08:00",
+          "translationLastCommit": "f3f7b952",
+          "translationLastModified": "2026-12-24T03:37:29+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 27430,
@@ -63692,8 +63692,8 @@
           "sourceContentHash": "sha256:87178721e1828a57",
           "sourceBodyHash": "sha256:abe822223634c276",
           "translatedAt": "2026-12-23T20:51:08+08:00",
-          "translationLastCommit": "fe53ebf8",
-          "translationLastModified": "2026-10-15T23:18:40+08:00",
+          "translationLastCommit": "f3f7b952",
+          "translationLastModified": "2026-12-24T03:37:29+08:00",
           "inferred": false,
           "footnoteDefs": 2,
           "bytes": 29057,
@@ -185038,8 +185038,8 @@
           "sourceContentHash": "sha256:40e60cfb383b6495",
           "sourceBodyHash": "sha256:7163b90735590aea",
           "translatedAt": "2026-12-23T18:20:37.518821+00:00",
-          "translationLastCommit": "0d62b43f",
-          "translationLastModified": "2026-11-04T23:20:08+08:00",
+          "translationLastCommit": "f3f7b952",
+          "translationLastModified": "2026-12-24T03:37:29+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 27493,
@@ -205192,20 +205192,18 @@
         "ja": {
           "path": "ja/History/bipartisan-good-policy.md",
           "translatedFrom": "History/跨黨派的好政策.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:c1f6e832dde8509d",
-          "sourceBodyHash": "sha256:c712e33567a48da4",
-          "translatedAt": "2026-10-14T18:48:18.429316+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:24f3543fcc9b84fb",
+          "sourceBodyHash": "sha256:daa7cf6913b9e684",
+          "translatedAt": "2026-12-23T19:51:37.764809+00:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 87872,
+          "bytes": 87168,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/History/bipartisan-good-policy.md",
@@ -234406,18 +234404,18 @@
         "en": {
           "path": "en/Geography/beitou-hot-spring-street.md",
           "translatedFrom": "Geography/北投溫泉街.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2c4fe0156269ff13",
-          "sourceBodyHash": "sha256:123f0a9f012e26b6",
-          "translatedAt": "2026-09-18T04:58:46.041712+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:507de07a7bc92cee",
+          "sourceBodyHash": "sha256:43a0dd32e419af69",
+          "translatedAt": "2026-12-23T19:49:12.083158+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
-          "footnoteDefs": 29,
-          "bytes": 69622,
+          "footnoteDefs": 31,
+          "bytes": 70637,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (31→29)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Geography/beitou-hot-spring-street.md",
