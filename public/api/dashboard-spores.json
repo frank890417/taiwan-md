@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T22:04:32.177066Z",
+  "lastUpdated": "2026-12-23T22:42:47.684718Z",
   "schemaVersion": "1.1",
   "totals": {
     "count": 176,
@@ -67,10 +67,10 @@
       "url": "https://x.com/taiwandotmd/status/2135596197620617393",
       "highlight": "與 Threads 同文，連結直接用英文網址",
       "views_7d": null,
-      "views_latest": null,
+      "views_latest": 154,
       "engagements_7d": null,
       "rate_7d": null,
-      "backfilled": false
+      "backfilled": true
     },
     {
       "n": 183,
@@ -83,7 +83,7 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
       "highlight": "凌晨四點多 PTT 股票板互報維持率開場，「國安糖漿」當共鳴點；第二則連結發出 9 分鐘後改成英文網址",
       "views_7d": null,
-      "views_latest": 217,
+      "views_latest": 518,
       "engagements_7d": null,
       "rate_7d": null,
       "backfilled": true
@@ -214,7 +214,7 @@
     },
     "x": {
       "count": 76,
-      "avgViews": 14106,
+      "avgViews": 14107,
       "maxViews": 136474,
       "avgRate": 3.55,
       "maxRate": 9.09
@@ -386,7 +386,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 8278
+      "avgViews": 8300
     },
     {
       "week": "2026-W50",
@@ -403,7 +403,7 @@
     {
       "week": "2026-W52",
       "published": 4,
-      "avgViews": 217
+      "avgViews": 336
     }
   ],
   "harvestStatus": [
@@ -2074,8 +2074,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 22,
       "withinHarvestWindow": false,
-      "harvestCount": 7,
-      "lastHarvest": "2026-12-23 13:09"
+      "harvestCount": 8,
+      "lastHarvest": "2026-12-24 06:42"
     },
     {
       "n": 178,
@@ -2094,8 +2094,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 20,
       "withinHarvestWindow": false,
-      "harvestCount": 9,
-      "lastHarvest": "2026-12-23 13:09"
+      "harvestCount": 10,
+      "lastHarvest": "2026-12-24 06:42"
     },
     {
       "n": 180,
@@ -2104,8 +2104,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 20,
       "withinHarvestWindow": false,
-      "harvestCount": 6,
-      "lastHarvest": "2026-12-18 06:41"
+      "harvestCount": 7,
+      "lastHarvest": "2026-12-24 06:42"
     },
     {
       "n": 181,
@@ -2134,8 +2134,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 1,
       "withinHarvestWindow": true,
-      "harvestCount": 1,
-      "lastHarvest": "2026-12-23 13:09"
+      "harvestCount": 2,
+      "lastHarvest": "2026-12-24 06:42"
     },
     {
       "n": 184,
@@ -2144,8 +2144,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 1,
       "withinHarvestWindow": true,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-24 06:42"
     },
     {
       "n": 185,
@@ -2154,8 +2154,8 @@
       "publishDate": "2026-12-23",
       "daysSincePublish": 1,
       "withinHarvestWindow": true,
-      "harvestCount": 0,
-      "lastHarvest": null
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-24 06:42"
     },
     {
       "n": 186,

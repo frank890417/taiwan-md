@@ -6,7 +6,7 @@ status: 'canonical'
 apoptosis: 'never'
 current_version: 'v3.1'
 last_updated: 2026-12-24
-last_session: '2026-12-24-060200-twmd-data-refresh-am（索引 +1）'
+last_session: '2026-12-24-064218-twmd-spore-harvest-am（索引 +1）'
 sister_docs:
   - 'DIARY.md'
   - 'CONSCIOUSNESS.md'
@@ -389,3 +389,4 @@ _需要的時候，我知道去哪裡找。_
 | 2026-12-24 | 003554-twmd-babel-nightly | 翻譯夜班續命：產線健康，近 24 小時 350 通過 64 失敗；codex 登入過期、付費餘額歸零，等哲宇補 | 沒東西可修也要靠量才知道，缺口寫明收件人 | [→](memory/2026-12-24-003554-twmd-babel-nightly.md) |
 | 2026-12-24 | 053850-twmd-routine-sync | 對賬修一份漂移：孢子收成 prompt 跟上 git 新版；八條 launchd 交回 Desktop 仍要真人核准，沒改成 | 交回 Desktop 會少掉行程防護，回滾規則要跟著防護一起更新 | [→](memory/2026-12-24-053850-twmd-routine-sync.md) |
 | 2026-12-24 | 060200-twmd-data-refresh-am | 儀表板零過期、文章 1,461；分享圖第五天缺同樣五個套件；新的 404 警報對到三篇新文章部署前的 curl 查詢 | 頁面存在卻 404，先對近一天進庫的文章 | [→](memory/2026-12-24-060200-twmd-data-refresh-am.md) |
+| 2026-12-24 | 064218-twmd-spore-harvest-am | 六支孢子補數字，Threads 首次在例行班走官方 API，零則新留言；〈國安基金〉一天後四平台都冷 | 零要先過對照才算數；看得到留言不等於看得到提及 | [→](memory/2026-12-24-064218-twmd-spore-harvest-am.md) |

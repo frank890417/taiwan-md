@@ -1,10 +1,10 @@
 {
-  "_generated": "2026-12-23T13:11:06+08:00",
+  "_generated": "2026-12-24T06:42:47+08:00",
   "schemaVersion": 1,
   "counts": {
     "spores": 176,
     "articles": 78,
-    "withMetrics": 163
+    "withMetrics": 165
   },
   "spores": [
     {
@@ -10354,16 +10354,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dgb5ji0I3_v",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "metrics": {
-        "views": 1790,
+        "views": 1791,
         "likes": 74,
         "reposts": 16,
         "comments": 4,
         "shares": 9
       },
       "metricsAsOf": {
-        "dPlus": 21,
-        "harvestDate": "2026-12-23 13:09",
-        "batch": "batch-2026-12-23-3-spores",
+        "dPlus": 22,
+        "harvestDate": "2026-12-24 06:42",
+        "batch": "batch-2026-12-24-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10432,6 +10432,16 @@
           "harvestDate": "2026-12-23 13:09",
           "batch": "batch-2026-12-23-3-spores",
           "views": 1790,
+          "likes": 74,
+          "reposts": 16,
+          "comments": 4,
+          "shares": 9
+        },
+        {
+          "dPlus": 22,
+          "harvestDate": "2026-12-24 06:42",
+          "batch": "batch-2026-12-24-6-spores",
+          "views": 1791,
           "likes": 74,
           "reposts": 16,
           "comments": 4,
@@ -10526,16 +10536,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 6439,
+        "views": 6441,
         "likes": 434,
         "reposts": 58,
         "comments": 20,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 19,
-        "harvestDate": "2026-12-23 13:09",
-        "batch": "batch-2026-12-23-3-spores",
+        "dPlus": 20,
+        "harvestDate": "2026-12-24 06:42",
+        "batch": "batch-2026-12-24-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10628,6 +10638,16 @@
           "reposts": 58,
           "comments": 20,
           "shares": 43
+        },
+        {
+          "dPlus": 20,
+          "harvestDate": "2026-12-24 06:42",
+          "batch": "batch-2026-12-24-6-spores",
+          "views": 6441,
+          "likes": 434,
+          "reposts": 58,
+          "comments": 20,
+          "shares": 43
         }
       ]
     },
@@ -10642,16 +10662,16 @@
       "url": "https://x.com/taiwandotmd/status/2128837766951878784",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 18163,
-        "likes": 947,
+        "views": 18248,
+        "likes": 948,
         "reposts": 142,
         "comments": 3,
         "shares": 148
       },
       "metricsAsOf": {
-        "dPlus": 14,
-        "harvestDate": "2026-12-18 06:41",
-        "batch": "batch-2026-12-18-4-spores",
+        "dPlus": 20,
+        "harvestDate": "2026-12-24 06:42",
+        "batch": "batch-2026-12-24-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10711,6 +10731,16 @@
           "batch": "batch-2026-12-18-4-spores",
           "views": 18163,
           "likes": 947,
+          "reposts": 142,
+          "comments": 3,
+          "shares": 148
+        },
+        {
+          "dPlus": 20,
+          "harvestDate": "2026-12-24 06:42",
+          "batch": "batch-2026-12-24-6-spores",
+          "views": 18248,
+          "likes": 948,
           "reposts": 142,
           "comments": 3,
           "shares": 148
@@ -10800,16 +10830,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": 217,
+        "views": 518,
         "likes": 1,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 0,
-        "harvestDate": "2026-12-23 13:09",
-        "batch": "batch-2026-12-23-3-spores",
+        "dPlus": 1,
+        "harvestDate": "2026-12-24 06:42",
+        "batch": "batch-2026-12-24-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10818,6 +10848,16 @@
           "harvestDate": "2026-12-23 13:09",
           "batch": "batch-2026-12-23-3-spores",
           "views": 217,
+          "likes": 1,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
+        },
+        {
+          "dPlus": 1,
+          "harvestDate": "2026-12-24 06:42",
+          "batch": "batch-2026-12-24-6-spores",
+          "views": 518,
           "likes": 1,
           "reposts": 0,
           "comments": 1,
@@ -10836,14 +10876,30 @@
       "url": "https://x.com/taiwandotmd/status/2135596197620617393",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": null,
-        "likes": null,
-        "reposts": null,
-        "comments": null,
-        "shares": null
+        "views": 154,
+        "likes": 1,
+        "reposts": 1,
+        "comments": 0,
+        "shares": 1
       },
-      "metricsAsOf": null,
-      "history": []
+      "metricsAsOf": {
+        "dPlus": 1,
+        "harvestDate": "2026-12-24 06:42",
+        "batch": "batch-2026-12-24-6-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 1,
+          "harvestDate": "2026-12-24 06:42",
+          "batch": "batch-2026-12-24-6-spores",
+          "views": 154,
+          "likes": 1,
+          "reposts": 1,
+          "comments": 0,
+          "shares": 1
+        }
+      ]
     },
     {
       "id": 185,
@@ -10857,13 +10913,29 @@
       "template": "IG 10 張 4:5 輪播（一樣是借錢，為什麼它等得起？）",
       "metrics": {
         "views": null,
-        "likes": null,
+        "likes": 0,
         "reposts": null,
-        "comments": null,
+        "comments": 0,
         "shares": null
       },
-      "metricsAsOf": null,
-      "history": []
+      "metricsAsOf": {
+        "dPlus": 1,
+        "harvestDate": "2026-12-24 06:42",
+        "batch": "batch-2026-12-24-6-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 1,
+          "harvestDate": "2026-12-24 06:42",
+          "batch": "batch-2026-12-24-6-spores",
+          "views": null,
+          "likes": 0,
+          "reposts": null,
+          "comments": 0,
+          "shares": null
+        }
+      ]
     },
     {
       "id": 186,
