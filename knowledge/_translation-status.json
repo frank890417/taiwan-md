@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T05:21:42+08:00",
-    "zhCommitHead": "e797e0d4bf",
+    "lastUpdated": "2026-12-24T05:24:57+08:00",
+    "zhCommitHead": "22d37d401e",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1463,
-        "fresh": 1282,
-        "stale": 26,
+        "fresh": 1283,
+        "stale": 25,
         "metadata_stale": 9,
         "missing": 146,
         "orphan": 0
       },
       "de": {
         "total_zh": 1463,
-        "fresh": 1214,
-        "stale": 47,
+        "fresh": 1215,
+        "stale": 46,
         "metadata_stale": 57,
         "missing": 145,
         "orphan": 0
@@ -69982,18 +69982,18 @@
         "ru": {
           "path": "ru/Society/taiwan-nuclear-debate.md",
           "translatedFrom": "Society/台灣與核能的討論.md",
-          "sourceCommitSha": "47bf890f8c",
-          "sourceContentHash": "sha256:d55f1999b7d617ed",
-          "sourceBodyHash": "sha256:583eba1885d17bb8",
-          "translatedAt": "2026-12-04T22:26:33.752409+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:147407ceb406fcdd",
+          "sourceBodyHash": "sha256:7222edec6e1ea830",
+          "translatedAt": "2026-12-23T21:03:54.934837+00:00",
           "translationLastCommit": "ea66f0f1",
           "translationLastModified": "2026-12-05T06:58:38+08:00",
           "inferred": false,
-          "footnoteDefs": 72,
-          "bytes": 161757,
+          "footnoteDefs": 85,
+          "bytes": 184191,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (85→72)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Society/taiwan-nuclear-debate.md",
@@ -205368,20 +205368,18 @@
         "de": {
           "path": "de/History/bipartisan-good-policy.md",
           "translatedFrom": "History/跨黨派的好政策.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:c1f6e832dde8509d",
-          "sourceBodyHash": "sha256:c712e33567a48da4",
-          "translatedAt": "2026-10-14T18:30:35.288284+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:24f3543fcc9b84fb",
+          "sourceBodyHash": "sha256:daa7cf6913b9e684",
+          "translatedAt": "2026-12-23T21:24:39.397729+00:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 86399,
+          "bytes": 86419,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -234406,8 +234404,8 @@
           "sourceContentHash": "sha256:507de07a7bc92cee",
           "sourceBodyHash": "sha256:43a0dd32e419af69",
           "translatedAt": "2026-12-23T19:49:12.083158+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "22d37d40",
+          "translationLastModified": "2026-12-24T05:21:42+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 70637,
