@@ -3,7 +3,7 @@
 
 用法：
   python3 scripts/tools/spore-url.py 國安基金                         # 裸網址（IG、留言回覆）
-  python3 scripts/tools/spore-url.py 國安基金 --platform x --n 184    # 加 UTM
+  python3 scripts/tools/spore-url.py 國安基金 --platform x --n 184    # 加 UTM（threads／x／facebook）
   python3 scripts/tools/spore-url.py 國安基金 --check                 # 另外確認線上真的打得開
 
 SSOT 是 config/article-aliases.json。英文別名頁會轉址到中文正文，query（UTM）原樣保留。
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("slug", help="中文檔名，不含 .md")
-    ap.add_argument("--platform", choices=["threads", "x"])
+    ap.add_argument("--platform", choices=["threads", "x", "facebook"])
     ap.add_argument("--n", type=int, help="孢子編號")
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()

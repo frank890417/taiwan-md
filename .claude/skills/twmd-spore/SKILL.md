@@ -33,6 +33,7 @@ allowed-tools:
    - **找到人們的共鳴點。** 原話：「貼文裡可以提到糖漿 大家會很有共鳴🤣」。哏的由來要有明文出處，查不到就不寫由來。
 
    做法與改寫對照在 `SPORE-WRITING.md` §以終為始。要出 IG 圖文時加讀 `docs/factory/SPORE-IG-PIPELINE.md` 全檔。
+   要發 Facebook 粉專時加讀 `docs/factory/SPORE-FB-PIPELINE.md` 全檔。
 
 4. 嚴格按 5 stage 跑：**PICK → VERIFY → WRITE → SHIP → HARVEST**
    - 每階段每 step 從 canonical 拿不從本 skill 拿
