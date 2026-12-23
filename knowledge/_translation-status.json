@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T02:44:00+08:00",
-    "zhCommitHead": "a0b385d45e",
+    "lastUpdated": "2026-12-24T03:01:18+08:00",
+    "zhCommitHead": "2561b4f5e2",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1463,
-        "fresh": 1262,
-        "stale": 32,
+        "fresh": 1263,
+        "stale": 31,
         "metadata_stale": 21,
         "missing": 148,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1463,
-        "fresh": 1213,
-        "stale": 48,
+        "fresh": 1214,
+        "stale": 47,
         "metadata_stale": 57,
         "missing": 145,
         "orphan": 0
@@ -42108,18 +42108,18 @@
         "id": {
           "path": "id/Technology/submarine-cables-taiwan-lifeline.md",
           "translatedFrom": "Technology/海底電纜.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:a528d560e37c40b9",
-          "sourceBodyHash": "sha256:1790c4ef1b7a9b20",
-          "translatedAt": "2026-11-18T10:17:36.221004+00:00",
+          "sourceCommitSha": "d37ecb07e6",
+          "sourceContentHash": "sha256:121953198bcb8a9e",
+          "sourceBodyHash": "sha256:3d42c74e703bf4e0",
+          "translatedAt": "2026-12-23T18:46:28.150698+00:00",
           "translationLastCommit": "5ce16d3b",
           "translationLastModified": "2026-11-18T18:55:25+08:00",
           "inferred": false,
-          "footnoteDefs": 49,
-          "bytes": 37023,
+          "footnoteDefs": 51,
+          "bytes": 46816,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (51→49)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Technology/submarine-cables-taiwan-lifeline.md",
@@ -58292,8 +58292,8 @@
           "sourceContentHash": "sha256:fd35a3f42b6ffa80",
           "sourceBodyHash": "sha256:f880ab88a9f23f7e",
           "translatedAt": "2026-12-23T20:50:52+08:00",
-          "translationLastCommit": "66a7430b",
-          "translationLastModified": "2026-12-16T14:58:26+08:00",
+          "translationLastCommit": "2561b4f5",
+          "translationLastModified": "2026-12-24T02:44:00+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 13206,
@@ -63612,8 +63612,8 @@
           "sourceContentHash": "sha256:87178721e1828a57",
           "sourceBodyHash": "sha256:abe822223634c276",
           "translatedAt": "2026-12-23T20:50:52+08:00",
-          "translationLastCommit": "d089153b",
-          "translationLastModified": "2026-10-16T00:37:06+08:00",
+          "translationLastCommit": "2561b4f5",
+          "translationLastModified": "2026-12-24T02:44:00+08:00",
           "inferred": false,
           "footnoteDefs": 2,
           "bytes": 13814,
@@ -63736,18 +63736,18 @@
         "de": {
           "path": "de/Lifestyle/taiwan-arcade-culture-and-streetscapes.md",
           "translatedFrom": "Lifestyle/台灣騎樓文化與街景.md",
-          "sourceCommitSha": "dba1a13f6",
-          "sourceContentHash": "sha256:2b233a45daf622e6",
-          "sourceBodyHash": "sha256:8f231aa6641c39c8",
-          "translatedAt": "2026-10-15T15:59:57+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:87178721e1828a57",
+          "sourceBodyHash": "sha256:abe822223634c276",
+          "translatedAt": "2026-12-23T20:51:17+08:00",
           "translationLastCommit": "cddfdc69",
           "translationLastModified": "2026-10-15T21:48:26+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 12477,
+          "footnoteDefs": 2,
+          "bytes": 13707,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (2→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -97852,11 +97852,11 @@
           "sourceContentHash": "sha256:43f1e0754047a458",
           "sourceBodyHash": "sha256:b97b2fa4628151f6",
           "translatedAt": "2026-12-23T17:13:03.657242+00:00",
-          "translationLastCommit": "f847de22",
-          "translationLastModified": "2026-12-16T19:44:06+08:00",
+          "translationLastCommit": "2561b4f5",
+          "translationLastModified": "2026-12-24T02:44:00+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 23785,
+          "bytes": 23787,
           "armorResidue": 0,
           "status": "fresh",
           "reason": "same-commit"
@@ -184958,8 +184958,8 @@
           "sourceContentHash": "sha256:40e60cfb383b6495",
           "sourceBodyHash": "sha256:7163b90735590aea",
           "translatedAt": "2026-12-23T17:57:55.207338+00:00",
-          "translationLastCommit": "cfa17d56",
-          "translationLastModified": "2026-11-04T23:35:50+08:00",
+          "translationLastCommit": "2561b4f5",
+          "translationLastModified": "2026-12-24T02:44:00+08:00",
           "inferred": false,
           "footnoteDefs": 10,
           "bytes": 13357,
