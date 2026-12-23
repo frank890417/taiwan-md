@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T16:07:51+08:00",
-    "zhCommitHead": "d048035481",
+    "lastUpdated": "2026-12-23T16:10:58+08:00",
+    "zhCommitHead": "eff13b0667",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -84,10 +84,10 @@
       },
       "hi": {
         "total_zh": 1462,
-        "fresh": 1259,
+        "fresh": 1260,
         "stale": 41,
         "metadata_stale": 15,
-        "missing": 147,
+        "missing": 146,
         "orphan": 0
       },
       "ar": {
@@ -108111,8 +108111,8 @@
           "sourceContentHash": "sha256:aa63b329cf32d85f",
           "sourceBodyHash": "sha256:9bb511a66297ccec",
           "translatedAt": "2026-12-23T06:34:16.003075+00:00",
-          "translationLastCommit": "fb58f4a4",
-          "translationLastModified": "2026-12-03T14:44:35+08:00",
+          "translationLastCommit": "eff13b06",
+          "translationLastModified": "2026-12-23T16:07:51+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 72396,
@@ -108714,8 +108714,8 @@
           "sourceContentHash": "sha256:ec048f3fb202fba6",
           "sourceBodyHash": "sha256:12d77ca8b318b09e",
           "translatedAt": "2026-12-23T07:53:08.440426+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "eff13b06",
+          "translationLastModified": "2026-12-23T16:07:51+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 50298,
@@ -108724,7 +108724,20 @@
           "reason": "same-commit"
         },
         "hi": {
-          "status": "missing"
+          "path": "hi/Politics/taiwan-election-recount.md",
+          "translatedFrom": "Politics/重新計票.md",
+          "sourceCommitSha": "dc3a53d2bb",
+          "sourceContentHash": "sha256:ec048f3fb202fba6",
+          "sourceBodyHash": "sha256:12d77ca8b318b09e",
+          "translatedAt": "2026-12-23T08:02:40.520885+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 37,
+          "bytes": 100196,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "status": "missing"
