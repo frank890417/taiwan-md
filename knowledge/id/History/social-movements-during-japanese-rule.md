@@ -164,7 +164,7 @@ Empat belas tahun, lima belas kali permohonan, nol respons.
 
 Ia mencatat bagaimana orang suatu era di celah kolonial berusaha merebut ruang untuk urusan mereka sendiri—pakai surat permohonan, pakai rekam medis, pakai rapat pendirian, pakai ceramah pedesaan, pakai deklarasi ruang rahasia. Ia juga mencatat bagaimana usaha itu habis tenaga karena saling curiga, sebelum sempat penjajah bergerak, sudah lesu.
 
-Di pemakaman massal 5.000 orang Chiang Wei-shui, tak ada yang tahu 1945 nasib Taiwan akan belok tajam lagi; tak ada yang tahu slogan "Saudara harus bersatu" ia teriakkan, akan muncul lagi setengah abad kemudian di konteks politik lain yang sama sekali beda. Latihan organisasi dan kesadaran politik gerakan ini tinggalkan, setelah [Peristiwa 228](/knowledge/History/二二八事件) terus tersembunyi, di [Transisi Demokrasi Taiwan](/knowledge/History/台灣民主轉型) bentuk lain kembali muncul.
+Di pemakaman massal 5.000 orang Chiang Wei-shui, tak ada yang tahu 1945 nasib Taiwan akan belok tajam lagi; tak ada yang tahu slogan "Saudara harus bersatu" ia teriakkan, akan muncul lagi setengah abad kemudian di konteks politik lain yang sama sekali beda. Latihan organisasi dan kesadaran politik gerakan ini tinggalkan, setelah [Peristiwa 228](/id/history/228-incident/) terus tersembunyi, di [Transisi Demokrasi Taiwan](/id/history/taiwan-democratization/) bentuk lain kembali muncul.
 
 Sejarah jarak berjalan seperti yang orang bayangkan. Orang era itu habiskan semua cara yang mereka tahu, tinggalkan dokumen-dokumen ini, patah-patah ini, dan fakta 5.000 orang hadir sendiri sore itu. Itu, mungkin hal terakhir era itu tinggalkan, yang tak bisa dipalsukan.
 
