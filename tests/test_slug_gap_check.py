@@ -70,8 +70,14 @@ def test_held_article_is_not_reported_as_gap(tmp_path, monkeypatch):
 def test_held_articles_have_no_slug_and_no_translation():
     """暫不翻譯清單裡的文章一旦被登記 slug 或出現譯文，這裡要紅。"""
     kn = ROOT / "knowledge"
-    held = json.loads((kn / "_slug-hold.json").read_text(encoding="utf-8"))["articles"]
+    hold = json.loads((kn / "_slug-hold.json").read_text(encoding="utf-8"))
+    held = hold["articles"]
+    # 投稿者人工翻譯、維護班審過合併的譯文逐語言列在 humanTranslations，只豁免列出的那一語。
+    human = {zh: set(langs) - {"_note"} for zh, langs in hold.get("humanTranslations", {}).items()
+             if zh != "_note"}
     slug_map = json.loads((kn / "_slug-map.json").read_text(encoding="utf-8"))
-    translated = set(json.loads((kn / "_translations.json").read_text(encoding="utf-8")).values())
+    trans = json.loads((kn / "_translations.json").read_text(encoding="utf-8"))
+    leaked = sorted({f"{zh} ({t.split('/', 1)[0]})" for t, zh in trans.items()
+                     if zh in held and t.split("/", 1)[0] not in human.get(zh, set())})
     assert sorted(set(held) & set(slug_map)) == []
-    assert sorted(set(held) & translated) == []
+    assert leaked == []
