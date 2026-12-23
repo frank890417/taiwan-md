@@ -23,10 +23,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Portrait_of_Chiang_Ching-k
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'People/蔣經國.md'
-sourceCommitSha: '67c4c72fc4'
-sourceContentHash: 'sha256:f9a8cbc00c40313a'
-sourceBodyHash: 'sha256:6f49b2d59aaa9fe7'
-translatedAt: '2026-11-20T00:32:54.161261+00:00'
+sourceCommitSha: 'cfd6891f1d'
+sourceContentHash: 'sha256:9b5b555d0629dfb9'
+sourceBodyHash: 'sha256:4123386441503086'
+translatedAt: '2026-12-23T00:15:49.308769+00:00'
 ---
 
 > **Resumo de 30 segundos:** Chiang Ching-kuo tornou-se presidente em 1978 e, em 15 de julho de 1987, anunciou o fim de 38 anos de lei marcial em Taiwan. Esses dois eventos fizeram dele, simultaneamente, o timoneiro do regime autoritário e o tomador de decisão da abertura política. Este artigo não apresenta a democratização como um presente concedido por um único homem, mas coloca suas reformas, a violência estatal e os movimentos sociais que persistiram após o Incidente Formosa dentro de uma mesma cadeia de causalidade.
@@ -41,15 +41,15 @@ _Imagem: Ado / Wikimedia Commons, CC BY-SA 4.0._
 > **📝 Nota do Curador**
 > O fim da lei marcial merece ser lembrado não porque um homem forte subitamente se tornou bondoso, mas porque até mesmo um líder autoritário foi forçado a encarar uma sociedade que já havia crescido.
 
-## Alguém que assumiu o comando no meio de uma crise
+## Alguém que assumiu o poder em meio a uma crise
 
-Chiang Ching-kuo assumiu a presidência do Kuomintang (KMT) e o cargo de presidente do Yuan Executivo em 1975, tornando-se presidente da República em 1978. A investigação de Wu Nai-teh da Academia Sinica recoloca a democratização dos anos 1980 no contexto do incidente de Formosa e dos participantes nos movimentos de massa e de oposição, alertando o leitor para não atribuir excessivamente a democratização a Chiang Ching-kuo sozinho.[^6]
+Chiang Ching-kuo assumiu o cargo de presidente do Executivo em 1972, tornou-se presidente do Kuomintang em 1975 e tornou-se presidente da República da China (Taiwan) em 1978. [^10] Por outro lado, a pesquisa de Wu Nai-te, da Academia Sinica, situa a democratização da década de 1980 no contexto do Incidente de Formosa e da participação das massas e dos movimentos de oposição, lembrando ao leitor para não atribuir a democratização excessivamente apenas a Chiang Ching-kuo. [^6]
 
-Este pano de fundo é importante porque altera o peso das duas palavras «reforma». Para um governante que ainda pretende manter o regime, a localização (本土化), as eleições, a construção social e a abertura política não equivalem necessariamente a renunciar ao poder; podem também ser métodos para manter o regime vivo. A análise do _Retrospect Journal_ sobre este ponto de viragem aponta que, no final dos anos 1970, Taiwan perdeu o reconhecimento formal dos Estados Unidos e a sua situação diplomática se deteriorou; Chiang Ching-kuo já não enfrentava apenas a governação interna da ilha, mas a questão da sobrevivência do regime na reconfiguração da Guerra Fria.[^8]
+Este contexto é fundamental, pois altera o peso da palavra "reforma". Para um governante que ainda deseja manter o regime, a localização, as eleições, o desenvolvimento social e a abertura política não significam necessariamente a renúncia ao poder; podem também ser métodos para permitir que o regime sobreviva. Uma análise do _Retrospect Journal_ sobre essa transição aponta que, no final da década de 1970, Taiwan perdeu o reconhecimento formal dos Estados Unidos e sua situação diplomática deteriorou-se; Chiang Ching-kuo não enfrentava mais apenas a governança interna da ilha, mas sim a questão de se o regime poderia continuar existindo em meio às mudanças da Guerra Fria. [^8]
 
-A página biográfica oficial da Presidência usa uma linguagem mais positiva para resumir o seu mandato: impulsionou a construção local, formou quadros taiwaneses, reduziu as disparidades entre cidade e campo e, politicamente, promoveu a reorganização do parlamento e a democratização; em 1987 revogou a lei marcial, permitiu de seguida a criação de novos jornais e novos partidos, e em novembro de 1987 abriu a possibilidade de residentes de Taiwan visitarem parentes na China continental.[^1] Esta narrativa oficial fornece o esqueleto das reformas, mas o esqueleto não é o corpo inteiro.
+A página oficial de figuras do Palácio Presidencial organiza seu mandato com uma linguagem mais positiva: ele promoveu o desenvolvimento local, cultivou a elite de Taiwan, reduziu a disparidade entre áreas urbanas e rurais e impulsionou politicamente a reestruturação do Congresso e a democratização; em 1987, revogou a lei marcial, permitindo em seguida a fundação de novos jornais e novos partidos políticos, e, em novembro de 1987, também permitiu que residentes de Taiwan visitassem parentes na China continental. [^1] Esta narrativa oficial fornece o esqueleto da reforma, mas o esqueleto não é o corpo inteiro.
 
-Porque, antes disso, o espaço político de Taiwan era constituído em conjunto pela lei marcial, a proibição de partidos, a proibição de jornais, as restrições de reunião e o sistema de segurança política (情治系統). Estas instituições não caíram do céu num certo dia, nem desapareceram todas por causa de um único decreto de revogação.
+Isso porque, antes disso, o espaço político de Taiwan ainda era composto pela lei marcial, pela proibição de partidos, pela censura à imprensa, pelas restrições a reuniões e pelo sistema de inteligência política. Esses sistemas não caíram do céu subitamente em um determinado dia, nem desapareceriam por completo apenas com um decreto de revogação da lei marcial.
 
 ## Antes da revogação, a sociedade já falava
 
@@ -140,20 +140,22 @@ Este é o legado mais difícil — e mais útil — que Chiang Ching-kuo deixou 
 
 ## Referências
 
-[^1]: [Chiang Ching-kuo (6th - 7th terms) — Presidents since 1947](https://english.president.gov.tw/Page/85) — Página biográfica oficial da Presidência, regista o mandato de Chiang Ching-kuo, a revogação da lei marcial, a abertura de jornais e partidos e as visitas à China continental.
+[^1]: [Chiang Ching-kuo (6º - 7º mandatos) — Presidentes desde 1947](https://english.president.gov.tw/Page/85) — Página oficial de figuras da Presidência, registrando os mandatos de Chiang Ching-kuo, o levantamento da lei marcial, a abertura da imprensa e do sistema partidário, e sua visita à China continental para visitar familiares.
 
-[^2]: [蔣經國與臺灣政治發展的歷史再評價](https://www.npf.org.tw/2/3855) — Hsu Hua-yuan analisa as diferenças entre revogação, liberalização e democratização, bem como a responsabilidade de Chiang Ching-kuo no governo autoritário e nas violações de direitos humanos.
+[^2]: [Reavaliação histórica de Chiang Ching-kuo e o desenvolvimento político de Taiwan](https://www.npf.org.tw/2/3855) — Xue Huayuan analisa as diferenças entre o levantamento da lei marcial, a liberalização e a democratização, bem como a responsabilidade de Chiang Ching-kuo pelo governo autoritário e violações de direitos humanos.
 
-[^3]: [經國先生與臺灣民主化](http://www.cck.org.tw/life/life_taiwan.html) — Site do centenário de nascimento de Chiang Ching-kuo preserva a transcrição chinesa de «a época está a mudar, o ambiente está a mudar, a maré também está a mudar» e a narrativa da revogação.
+[^3]: [O Sr. Jing-guo e a democratização de Taiwan](http://www.cck.org.tw/life/life_taiwan.html) — O site comemorativo do centenário de Chiang Ching-kuo preserva a transcrição em chinês de "os tempos estão mudando, o ambiente está mudando e as tendências também estão mudando" e a narrativa sobre o levantamento da lei marcial.
 
-[^4]: [江南案 — 國家人權記憶庫：事件](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — Arquivo Nacional de Memória dos Direitos Humanos compila a cronologia do caso Jiangnan de 1984, o envolvimento do Gabinete de Informações, o tratamento por Chiang Ching-kuo e a pressão de investigação dos EUA.
+[^4]: [Caso Jiangnan — Arquivo Nacional de Memória dos Direitos Humanos: Evento](https://memory.nhrm.gov.tw/TopicExploration/Event/Detail/39) — O Arquivo Nacional de Memória dos Direitos Humanos organizou a linha do tempo do Caso Jiangnan em 1984, o envolvimento da Agência de Inteligência, o tratamento de Chiang Ching-kuo e a pressão das investigações dos Estados Unidos.
 
-[^5]: [總統接受美國「華盛頓郵報」專訪並以「台灣領導人推動公投以『台灣』名義加入聯合國」為題刊出](https://www.president.gov.tw/NEWS/11435) — Materiais de memória de 2007 preservados pela Presidência, organizam a relação entre o incidente de Formosa, a fundação do PDP e a revelação por Chiang Ching-kuo a Graham do plano de revogação em 1986.
+[^5]: [Presidente concedeu entrevista exclusiva ao "Washington Post" dos EUA, publicada sob o título "Líder de Taiwan promove referendo para ingressar na ONU em nome de 'Taiwan'"](https://www.president.gov.tw/NEWS/11435) — Dados de memória de 2007 preservados pela Presidência, organizando a relação entre o Incidente Formosa (Kaohsiung Incident), a fundação do Partido Progressista Democrático e a revelação do plano de levantamento da lei marcial por Chiang Ching-kuo a Graham em 1986.
 
-[^6]: [人的精神理念在歷史變革中的作用——美麗島事件和台灣民主化](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Investigação de Wu Nai-teh da Academia Sinica sobre o papel do incidente de Formosa, das massas e dos movimentos de oposição na democratização de Taiwan, e crítica à atribuição excessiva a Chiang Ching-kuo.
+[^6]: [O papel das ideias espirituais humanas nas transformações históricas — O Incidente Formosa e a democratização de Taiwan](https://www.ios.sinica.edu.tw/people/personal/wnd/%E4%BA%BA%E7%9A%84%E7%B2%BE%E7%A5%9E%E7%90%86%E5%BF%B5%E5%9C%A8%E6%AD%B7%E5%8F%B2%E8%AE%8A%E9%9D%A9%E4%B8%AD%E7%9A%84%E4%BD%9C%E7%94%A8%EF%BC%9A%E7%BE%8E%E9%BA%97%E5%B3%B6%E4%BA%8B%E4%BB%B6%E5%92%8C%E5%8F%B0%E7%81%A3%E6%B0%91%E4%B8%BB%E5%8C%96.pdf) — Wu Naide, da Academia Sinica, pesquisa o papel do Incidente Formosa, das massas e dos movimentos de oposição na democratização de Taiwan, além de examinar a interpretação que atribui excessivamente a democratização a Chiang Ching-kuo.
 
-[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — _Lowy Institute_ retrospectiva sobre a Lei de Segurança Nacional pós-revogação, reforma constitucional, memória pública e continuidade dos movimentos democráticos.
+[^7]: [The end of martial law: An important anniversary for Taiwan](https://www.lowyinstitute.org/the-interpreter/end-martial-law-important-anniversary-taiwan) — O Lowy Institute revisita a Lei de Segurança Nacional após o levantamento da lei marcial, as reformas constitucionais, a memória pública e a continuidade dos movimentos democráticos.
 
-[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan’s authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Artigo de revista histórica da Universidade de Edimburgo, analisa a partir da crise diplomática da Guerra Fria e da onda internacional de democratização as possíveis motivações da reforma de Chiang Ching-kuo.
+[^8]: [The Autocratic Democrat: why did Chiang Ching-kuo dismantle Taiwan’s authoritarian regime?](https://retrospectjournal.com/2024/03/17/the-autocratic-democrat-why-did-chiang-ching-kuo-dismantle-taiwans-authoritarian-regime/) — Comentário de um periódico de história da Universidade de Edimburgo, analisando as possíveis motivações das reformas de Chiang Ching-kuo a partir das crises diplomáticas da Guerra Fria e da onda internacional de democratização.
 
-[^9]: [開箱老照片》蔣經國總統宣布解嚴](https://www.cna.com.tw/news/ahel/202307135003.aspx) — CNA compila a resolução do Yuan Legislativo de 7 de julho de 1987, a ordem presidencial de 14 de julho e a entrada em vigor da revogação a 15 de julho, com as datas e reformas subsequentes.
+[^9]: [Abrindo fotos antigas: O Presidente Chiang Ching-kuo anuncia o levantamento da lei marcial](https://www.cna.com.tw/news/ahel/202307135003.aspx) — A Central News Agency organizou as datas da resolução do Legislativo em 7 de julho de 1987, do decreto presidencial em 14 de julho e da entrada em vigor do levantamento da lei marcial em 15 de julho, bem como as reformas subsequentes.
+
+[^10]: [Presidentes do Executivo: Chiang Ching-kuo](https://www.ey.gov.tw/Page/A18BAA74355CBD8/0b6e9091-a390-4b35-b3f3-b06e96a983ad) — Tabela oficial de trajetória do Yuan Executivo: Presidente do Yuan Executivo de 1972 a 1978, Presidente do Kuomintang de 1975 a 1988 e Presidente de 1978 a 1988.

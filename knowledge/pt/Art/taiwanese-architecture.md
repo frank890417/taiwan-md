@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T19:23:42.420704+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:07:27.395224+00:00'
 ---
 
 # Arquitetura de Taiwan: um poema tridimensional do encontro entre culturas
@@ -125,17 +125,18 @@ Concluída em 2011, a Escola de Magia Verde da Universidade Nacional Cheng Kung 
 
 A arquitetura tradicional dos povos indígenas de Taiwan também passou a ser reconsiderada nesse contexto. As casas de ardósia jamais foram uma “forma antiga e ambientalmente nociva de morar”, mas um sistema extremamente sofisticado de adaptação ao clima local. Nos últimos anos, pesquisadores e projetistas começaram a organizar sistematicamente os conhecimentos arquitetônicos dos povos Paiwan, Rukai, Puyuma e de outros grupos, procurando traduzir para o vocabulário da arquitetura moderna as intuições termodinâmicas acumuladas durante milênios. Arquitetos como Kris Yao e Lin Yu-han também exploram, em suas respectivas práticas, os pontos de encontro entre a identidade local taiwanesa e a linguagem global. Eles não imitam mestres estrangeiros nem copiam símbolos tradicionais, mas partem de sua própria terra, de seu clima e de seus modos de vida para encontrar uma linguagem arquitetônica que só poderia crescer em Taiwan.
 
-## As ressonâncias arquitetônicas de uma ilha
+## O eco arquitetônico de uma ilha
 
-De qualquer ponto elevado de Taipé, é possível enxergar simultaneamente três séculos de tempo arquitetônico: edifícios administrativos de tijolos vermelhos do período colonial japonês, caixas-d’água sobre prédios residenciais da década de 1970, escritórios com fachadas-cortina de vidro dos anos 1990 e, ao longe, o contorno segmentado de bambu, com 508 metros de altura. Essa sobreposição temporal existe em muitas cidades do mundo, mas sua versão taiwanesa é especialmente densa, particularmente desordenada e muito semelhante aos vestígios deixados por uma ilha que experimentou tudo em apenas alguns séculos.
+Ao parar em qualquer ponto elevado de Taipé, você pode ver simultaneamente três séculos de cronologia arquitetônica: os edifícios de tijolos vermelhos do período de domínio japonês, as caixas d'água dos apartamentos da década de 1970, os escritórios com fachadas de vidro dos anos 90 e, ao longe, o contorno em forma de bambu de 508 metros. Essa sobreposição temporal existe em muitas cidades do mundo, mas a versão de Taiwan é particularmente densa, especialmente desordenada — como se fosse o rastro deixado por uma ilha que, em apenas alguns séculos, tentou experimentar absolutamente tudo.
 
-Moriyama Matsunosuke deixou a gramática do império; Wang Da-hong trouxe de volta o espírito da arquitetura moderna; Toyo Ito revelou o potencial dos artesãos taiwaneses por meio de 58 paredes curvas; e Huang Sheng-yuan nos recordou, entre os arrozais de Yilan, que a arquitetura não é apenas abrigo, mas uma forma de mudar a maneira como as pessoas enxergam o mundo. Enquanto isso, nas profundezas das montanhas de Wutai, em Pingtung, a aldeia desabitada de Kucapungane permanece: as placas de ardósia ainda estão lá, a lareira esfriou, mas seus habitantes dizem que os espíritos ancestrais ainda não partiram.
+Moriyama Matsunosuke deixou a gramática do império; Wang Da-hong trouxe o espírito da arquitetura moderna; Ito Toyo extraiu o potencial dos artesãos taiwaneses com suas 58 paredes curvas; e Huang Sheng-yuan, entre os arrozais de Yilan, nos lembra que a arquitetura não é apenas abrigo, mas uma forma de mudar o modo como as pessoas veem o mundo. Enquanto isso, nas montanhas profundas de Wutai, em Pingtung, em uma antiga casa de chá desabitada, as lajes de pedra ainda permanecem e o fogão de chão já esfriou, mas os membros da tribo dizem que os espíritos ancestrais ainda não partiram dali.
 
-A história da arquitetura de Taiwan não é uma linha reta. Assemelha-se mais a vários rios que convergem sobre a mesma terra: às vezes se misturam, às vezes entram em conflito, mas nenhum deles desaparece por completo. Cada época trouxe uma nova linguagem arquitetônica, e cada linguagem deixou, entre as juntas dos tijolos, os telhados e as paredes curvas, detalhes que só podem ser vistos de perto. A atmosfera que se percebe diante da arquitetura de Taiwan é o vestígio de vidas realmente vividas, o acúmulo de centenas de anos de experiência humana — e não uma paisagem construída apenas para ser exibida.
+A história da arquitetura em Taiwan não é uma linha reta, mas sim como vários rios convergindo no mesmo território: às vezes se fundem, às vezes entram em conflito, mas nenhum deles desaparece por completo. Cada era trouxe uma nova linguagem arquitetônica, e cada linguagem deixou detalhes que só podem ser percebidos ao se aproximar — nas frestas dos tijolos, nos telhados ou nas paredes curvas. Diante da arquitetura de Taiwan, o que você sente é um aroma de vida real; são os vestígios de séculos de existência humana, e não uma paisagem construída apenas para exibição.
 
 **Leitura complementar**:
 
-- [Sensibilidade taiwanesa: precisamos esperar que os coreanos curtam para ousarmos dizer que nossas casas antigas são bonitas?](/pt/culture/taiwanese-sensibility) — O contexto arquitetônico por trás das grades decorativas de ferro, das arcadas térreas e das fachadas de antigos edifícios residenciais. Na realidade, os próprios taiwaneses voltaram a enxergar essas construções onze anos antes do fenômeno coreano “대만감성”
+- [Sensibilidade de Taiwan: será que precisamos que os coreanos curtam primeiro para termos coragem de dizer que nossas casas antigas são bonitas?](/pt/culture/taiwanese-sensibility) — O contexto arquitetônico por trás das grades de ferro decorativas, dos pórticos (_qilou_) e das fachadas de prédios antigos; o fato de os taiwaneses redescobrirem essas casas velhas aconteceu, na verdade, onze anos antes do "대만감성" coreano.
+- [Azulejos florais de Taiwan](/pt/culture/taiwan-flower-tiles) — Dos azulejos que os japoneses usavam em banheiros aos que foram aplicados em cumeeiras, batentes de portas e fachadas em Taiwan.
 
 ## Referências
 
