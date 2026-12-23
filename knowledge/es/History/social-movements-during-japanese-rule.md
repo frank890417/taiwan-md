@@ -25,9 +25,9 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:%E6%B2%BB%E8%AD%A6%E4%BA%8
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'History/日治時期臺灣社會運動.md'
-sourceCommitSha: '66d82982de'
-sourceContentHash: 'sha256:fbdfa92c6cd4f978'
-sourceBodyHash: 'sha256:404b899a07fee60d'
+sourceCommitSha: '0d8c8014'
+sourceContentHash: 'sha256:b140de51b434d760'
+sourceBodyHash: 'sha256:1fa9211285551974'
 translatedAt: '2026-12-17T10:49:04+08:00'
 ---
 
