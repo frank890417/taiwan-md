@@ -1,9 +1,9 @@
 ---
-title: 'Budaya dan Pemandangan Jalanan Ki-lâu Taiwan'
-description: 'Ki-lâu Taiwan adalah bentuk arsitektur yang dipromosikan pada era kolonial Jepang 1900, memadukan arsitektur kolonial Nanyang dengan kebutuhan lokal: desain lantai dua yang menjorok dan lantai satu yang terbuka menciptakan ruang semi-publik, menampung budaya pedagang kaki lima, parkir motor, dan sosial tetangga. Menghindar hujan di hari hujan, membeli ayam goreng tepung setelah sekolah, bersosialisasi di ki-lâu malam musim panas — lorong teduh ini menyimpan kenangan hidup bersama orang Taiwan.'
+title: 'Budaya Kaki Lima (Qilou) dan Pemandangan Jalan di Taiwan'
+description: 'Kaki lima di Taiwan, yang juga disebut Ting-á-kha, sudah ada sejak rumah toko era Dinasti Qing dan menjadi populer di seluruh pulau setelah dimasukkan ke dalam peraturan bangunan pada masa pendudukan Jepang tahun 1900: desain lantai dua yang menonjol dan lantai satu yang terbuka menciptakan ruang semi-publik untuk pedagang kaki lima, parkir sepeda motor, dan interaksi sosial tetangga. Menjadi tempat berteduh saat hujan, membeli ayam goreng sepulang sekolah, atau mengobrol di bawah naungan pada malam musim panas—koridor pelindung ini membawa memori kehidupan bersama masyarakat Taiwan.'
 date: 2026-03-20
 category: 'Lifestyle'
-tags: ['Gaya Hidup', 'Ki-lâu', 'Pemandangan Jalanan', 'Budaya Perkotaan']
+tags: ['Gaya Hidup', 'Qilou', 'Pemandangan Jalan', 'Budaya Perkotaan']
 subcategory: '交通與移動'
 author: 'Taiwan.md'
 featured: false
@@ -11,114 +11,116 @@ lastVerified: 2026-03-20
 lastHumanReview: true
 curation: 'incubating'
 translatedFrom: 'Lifestyle/台灣騎樓文化與街景.md'
-sourceCommitSha: 'dba1a13f6'
-sourceContentHash: 'sha256:2b233a45daf622e6'
-sourceBodyHash: 'sha256:8f231aa6641c39c8'
-translatedAt: '2026-10-15T20:18:00+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:87178721e1828a57'
+sourceBodyHash: 'sha256:abe822223634c276'
+translatedAt: '2026-12-23T20:51:01+08:00'
 ---
 
-> **Ringkasan 30 detik:** Ki-lâu Taiwan adalah bentuk arsitektur yang dipromosikan sejak era kolonial Jepang 1900, memadukan arsitektur kolonial Nanyang dengan kebutuhan lokal. Desain lantai dua yang menjorok dan lantai satu yang terbuka menciptakan ruang semi-publik, menampung budaya pedagang kaki lima, parkir motor, sosial tetangga, dan fungsi ganda lainnya, menjadi pemandangan perkotaan paling berkelas di Taiwan.
+> **Ringkasan 30 Detik:** Kaki lima di Taiwan, yang juga disebut Ting-á-kha (亭仔腳), sudah ada pada rumah toko era Dinasti Qing dan menjadi populer di seluruh pulau setelah dimasukkan ke dalam peraturan bangunan pada masa pendudukan Jepang tahun 1900[^1][^2]. Desain lantai dua yang menonjol dan lantai satu yang terbuka menciptakan ruang semi-publik yang mengakomodasi berbagai fungsi seperti budaya pedagang kaki lima, parkir sepeda motor, hingga interaksi sosial tetangga, menjadikannya lanskap perkotaan Taiwan yang paling hangat.
 
-Jika Anda besar di Taiwan, pasti memiliki kenangan seperti ini: menghindar hujan di bawah ki-lâu saat hujan, membeli ayam goreng tepung di ki-lâu setelah sekolah, duduk di ki-lâu malam musim panas sambil menyalakan kipas angin dan mengobrol. Lorong teduh ini menyimpan kenangan hidup bersama orang Taiwan.
+Jika Anda tumbuh besar di Taiwan, Anda pasti memiliki ingatan seperti ini: berteduh di bawah kaki lima saat hujan, membeli ayam goreng di kaki lima sepulang sekolah, atau duduk di bawah kaki lima sambil menyalakan kipas angin dan mengobrol pada malam musim panas. Koridor pelindung dari angin dan hujan ini membawa memori kehidupan bersama masyarakat Taiwan.
 
-## Transplantasi Nanyang di Era Kolonial Jepang
+## Ting-á-kha Sudah Ada Sejak Era Dinasti Qing, Dimasukkan ke Peraturan pada Masa Pendudukan Jepang
 
-Ki-lâu bukan asli Taiwan, melainkan kebijaksanaan arsitektur yang dipelajari orang Jepang dari Nanyang.
+Nama bahasa Hokkien untuk kaki lima adalah Ting-á-kha (亭仔腳). Rumah toko pada era Dinasti Qing sudah memiliki koridor semacam ini; ketika Liu Ming-chuan merencanakan kawasan Dadaocheng, pihak resmi juga mempromosikannya[^1].
 
-1900, pemerintah kolonial Jepang mempromosikan "Rencana Perbaikan Wilayah Kota Taipei", pertama kali memperkenalkan arsitektur ki-lâu secara massal. Saat itu Kantor Gubernur Jenderal menemukan bahwa arsitektur _shop house_ (rumah toko) di Singapura, Penang, dan tempat lain sangat cocok dengan iklim dan kebutuhan komersial Taiwan.
+Pada tahun 1900, Kantor Gubernur Jenderal Taiwan mengumumkan "Peraturan Arsitektur Rumah Tangga Taiwan", yang mewajibkan pemilik rumah untuk menyisakan jalur publik di dalam batas tanah mereka[^1]. Sejak saat itu, rumah toko dengan Ting-á-kha menjadi populer di berbagai daerah[^2].
 
-Arsitektur ini memiliki kecerdasan: bagian lantai satu mundur, lantai dua menjorok, membentuk koridor beratap. Bisa menahan panas dan hujan, sekaligus menambah luas bangunan, untung dua kali.
+Arsitektur ini memiliki kecerdikan tersendiri: sebagian lantai satu ditarik ke belakang, sementara lantai dua menonjol, membentuk koridor beratap. Hal ini tidak hanya melindungi dari matahari dan hujan, tetapi juga menambah luas bangunan—sebuah solusi yang menguntungkan dua arah.
 
-Perencanaan orang Jepang sangat memperhatikan standarisasi: jarak tiang seragam, tinggi seragam, kedalaman tetap. Yang mereka inginkan adalah kota modern yang rapi serasi, melambangkan ketertiban dan efisiensi kekuasaan kolonial.
+"Standar Implementasi Penertiban Rumah Toko" tahun 1903 mengatur lebih mendetail, mencakup persyaratan untuk fasad, struktur, material, dimensi, papan nama, hingga kebersihan dan pemeliharaan[^1]. Mulai tahun 1910, perbaikan area perkotaan dijalankan di seluruh pulau; jalan-jalan diperlebar, rumah toko di sepanjang jalan ikut dibangun kembali, dan Ting-á-kha pun merambah ke kota-kota kecil di berbagai daerah[^2].
 
-1905 Kaohsiung, 1920-an Taichung Tainan, seluruh pulau mempromosikan arsitektur ki-lâu. Ki-lâu saat itu memang terlihat sangat "Jepang" — tertib, bersih, teratur.
+## Pertumbuhan Organik Pasca-Perang
 
-## Pertumbuhan Liar Pelokalan Pasca Perang
+Setelah Jepang pergi pada tahun 1945, masyarakat Taiwan mengambil alih kaki lima ini. Hal menarik pun mulai terjadi.
 
-1945 orang Jepang pergi, orang Taiwan mengambil alih ki-lâu ini. Hal menarik mulai terjadi.
+Tanpa adanya batasan standarisasi, orang Taiwan mulai memodifikasi kaki lima sesuai kebutuhan mereka sendiri. Ada yang meninggikan, ada yang memperlebar, ada yang memasang teralis besi, dan ada yang memasang ubin keramik. Kaki lima yang awalnya seragam berubah menjadi gaya "campur aduk" (mix-and-match) dengan karakteristik unik masing-masing.
 
-Tanpa batasan standarisasi, orang Taiwan mulai memodifikasi ki-lâu sesuai kebutuhan sendiri. Ada yang menambah tinggi, ada yang melebar, ada yang memasang jendela besi, ada yang menempelkan ubin keramik. Ki-lâu yang tadinya rapi serasi berubah jadi "gaya campuran" masing-masing punya ciri.
-
-Lebih penting lagi, fungsi ki-lâu jadi lebih beragam. Bukan hanya toko, tapi jadi pabrik, gudang, ruang tamu, restoran. Lantai satu berdagang, lantai dua tinggal keluarga, lantai tiga disewakan — mode "campur tinggal dagang" ini jadi ciri khas perkembangan perkotaan Taiwan.
+Yang lebih penting, fungsi kaki lima juga menjadi beragam. Tidak hanya sebagai toko, tetapi juga berubah menjadi pabrik, gudang, ruang tamu, hingga restoran. Lantai satu digunakan untuk berbisnis, lantai dua untuk tempat tinggal keluarga, dan lantai tiga disewakan kepada orang lain—model "campuran hunian dan komersial" ini menjadi ciri khas perkembangan perkotaan di Taiwan.
 
 ## Panggung Ekonomi Pedagang Kaki Lima
 
-Kalau ki-lâu adalah teater, pedagang kaki lima adalah pemain paling aktif.
+Jika kaki lima adalah sebuah teater, maka pedagang kaki lima adalah aktor yang paling aktif.
 
-Budaya pedagang kaki lima Taiwan sangat berkembang, alasan besarnya adalah ki-lâu menyediakan ruang usaha "setengah legal". Secara teori ki-lâu adalah tanah milik pribadi, tapi pejalan kaki boleh lewat, pedagang kaki lima justru di zona abu-abu ini menemukan ruang bertahan.
+Budaya pedagang kaki lima di Taiwan sangat berkembang pesat, sebagian besar karena kaki lima menyediakan ruang usaha yang "semi-legal". Secara teori, kaki lima adalah tanah pribadi, namun pejalan kaki diperbolehkan melintas, sehingga para pedagang menemukan ruang bertahan hidup di zona abu-abu ini.
 
-Gerobak sarapan pagi menduduki sudut ki-lâu, habis jual lalu pergi. Gerobak buah sore muncul, malam tutup. Pedagang malam hari mengubah ki-lâu jadi jalan makanan.
+Gerobak sarapan akan menempati sudut tertentu di kaki lima pada pagi hari dan pergi setelah selesai berjualan. Penjual buah akan muncul di sore hari dan menutup lapak di malam hari. Sementara itu, pedagang pasar malam mengubah kaki lima menjadi jalan kuliner pada malam hari.
 
-Model usaha "perang gerilya" ini memberi peluang usaha ambang rendah bagi banyak orang. Satu gerobak kecil, satu kompor gas, beberapa bangku kecil, sudah bisa mulai berdagang di bawah ki-lâu.
+Model bisnis "gerilya" seperti ini memberikan kesempatan bagi banyak orang untuk memulai usaha dengan ambang batas yang rendah. Sebuah gerobak kecil, satu kompor gas, dan beberapa bangku kecil sudah cukup untuk mulai berbisnis di bawah kaki lima.
 
-Tentu ini juga bikin pusing manajemen. Ki-lâu punya siapa? Pedagang kaki lima boleh nggak dagang di sini? Standar penegakan hukum pemerintah selalu ambigu, membentuk keadaan aneh "secara hukum tidak boleh, secara praktik diam-diam diperbolehkan".
+Tentu saja, hal ini juga menimbulkan masalah manajemen. Sebenarnya siapa pemilik kaki lima? Bolehkah pedagang berjualan di sini? Standar penegakan hukum pemerintah selalu ambigu, menciptakan kondisi unik di mana "secara hukum tidak boleh, namun secara praktis dibiarkan".
 
-## Tempat Berlindung Kerajaan Motor
+## Tempat Perlindungan Kerajaan Sepeda Motor
 
-1980-an mulai, Taiwan memasuki era "Kerajaan Motor". Setiap rumah punya motor, parkir jadi masalah besar.
+Mulai tahun 1980-an, Taiwan memasuki era "Kerajaan Sepeda Motor". Setiap keluarga memiliki sepeda motor, dan parkir menjadi masalah besar.
 
-Ki-lâu sekali lagi menunjukkan daya adaptasinya. Ruang setengah terbuka, cocok banget parkir motor — bisa teduh hujan panas, lagi nggak makan tempat jalan.
+Kaki lima sekali lagi menunjukkan kemampuan adaptasinya. Ruang semi-terbuka ini sangat cocok untuk memarkir sepeda motor—dapat melindungi dari hujan dan panas tanpa memakan badan jalan.
 
-Pelan-pelan, parkir motor di ki-lâu jadi standar kota Taiwan. Beli rumah lihat ada ki-lâu nggak, sewa rumah pastiin motor bisa parkir nggak. Nilai ki-lâu, bagian besar dari "fungsi parkir".
+Lambat laun, memarkir sepeda motor di kaki lima menjadi standar fasilitas perkotaan di Taiwan. Saat membeli rumah, orang akan melihat apakah ada kaki lima; saat menyewa rumah, mereka memastikan apakah sepeda motor bisa diparkir. Nilai dari sebuah kaki lima sebagian besar berasal dari "fungsi parkirnya".
 
-Tapi ini bikin masalah baru: ki-lâu asalnya buat orang jalan, sekarang jadi tempat parkir, pejalan kaki mau lewat mana? Banyak ki-lâu dipenuhi motor, pejalan kaki terpaksa jalan ke jalan raya, membentuk kekacauan kota "manusia motor berebut jalan".
+Namun, ini membawa masalah baru: kaki lima yang seharusnya untuk pejalan kaki kini berubah menjadi tempat parkir. Ke mana pejalan kaki harus berjalan? Banyak kaki lima penuh sesak dengan sepeda motor, sehingga pejalan kaki terpaksa berjalan di badan jalan, menciptakan kekacauan perkotaan berupa "perebutan ruang antara manusia dan kendaraan".
 
-## Kejut Visual Hutan Papan Reklame
+## Guncangan Visual Hutan Papan Nama
 
-Jalan di jalanan Taiwan, paling mengejutkan adalah papan reklame rapat-rapit.
+Berjalan di jalanan Taiwan, hal yang paling mencolok adalah papan nama yang berjejer rapat.
 
-Tiap toko pengen lebih kelihatan, papan reklame dibuat semakin besar, semakin terang. Dari neon ke LED, dari bahasa Tionghoa ke Inggris, dari horizontal ke vertikal, fasad ki-lâu jadi medan perang papan reklame.
+Setiap toko ingin tampil lebih menonjol; papan nama dibuat semakin besar dan semakin terang. Dari lampu neon hingga LED, dari bahasa Mandarin hingga bahasa Inggris, dari bentuk horizontal hingga vertikal, fasad kaki lima menjadi medan perang bagi papan nama.
 
-Orang asing datang pertama kali ke Taiwan, sering terkejut "kepadatan papan reklame" ini. Sutradara Hong Kong Wong Kar-wai pernah bilang, pemandangan jalan Taipei kayak film sci-fi, papan reklame dan neon rapat menciptakan suasana kota masa depan.
+Orang asing yang baru pertama kali datang ke Taiwan sering kali terpukau oleh "kepadatan papan nama" ini. Sutradara Hong Kong, Wong Kar-wai, pernah mengatakan bahwa pemandangan jalan di Taipei tampak seperti film fiksi ilmiah, di mana kepadatan papan nama dan lampu neon menciptakan suasana kota masa depan.
 
-Tapi buat orang Taiwan, papan reklame ini bagian kehidupan sehari-hari. Papan reklame merah "Bakmi Sapi Pak Zhang", kotak lampu pink "Salon Kecantikan Kecil Mei", papan reklame tulisan tangan "Toko Nenek" — tiap papan reklame punya cerita, tiap cerita penuh rasa kemanusiaan.
+Namun bagi orang Taiwan, papan nama ini adalah bagian dari kehidupan sehari-hari. Papan nama merah "Mie Sapi Lao Zhang", kotak lampu merah muda "Salon Kecil Mei", atau papan nama tulisan tangan "Toko Nenek"—setiap papan nama memiliki cerita, dan setiap cerita memiliki kehangatan manusiawi.
 
-## Titik Pertemuan Rasa Kemanusiaan
+## Titik Temu Kehangatan Manusia
 
-Yang paling berharga dari ki-lâu, bukan bangunannya sendiri, tapi "ruang kemanusiaan" yang diciptakannya.
+Hal yang paling berharga dari kaki lima bukanlah bangunannya itu sendiri, melainkan "ruang kemanusiaan" yang diciptakannya.
 
-Sore hari musim panas, orang tua duduk di bangku kecil di bawah ki-lâu obrol. Anak-anak main di ki-lâu, ibu toko cuci sayur di ki-lâu. Adegan kehidupan sehari-hari ini bikin kota dingin jadi berkelas.
+Pada senja di musim panas, orang tua akan duduk di bangku kecil di bawah kaki lima untuk mengobrol. Anak-anak bermain di sana, dan pemilik toko mencuci sayuran di kaki lima. Adegan kehidupan sehari-hari ini memberikan kehangatan pada kota yang dingin.
 
-Terutama ki-lâu sekitar pasar tradisional, lebih penuh aroma kehidupan. Nenek jual sayur di ki-lâu ngopi sayur, sambil ngobrol santai sama tetangga. Ibu rumah tangga beli sayur di ki-lâu banding harga, diskusin mana sayurnya lebih segar.
+Terutama di sekitar pasar tradisional, kaki lima penuh dengan aroma kehidupan. Nenek penjual sayur akan merapikan dagangannya di kaki lima sambil mengobrol dengan tetangga. Ibu rumah tangga akan membandingkan harga di kaki lima sambil berdiskusi tentang sayuran mana yang lebih segar.
 
-"Ruang semi-publik" ini menciptakan mode sosial khusus: bukan sepenuhnya pribadi, juga bukan sepenuhnya publik, tapi "ruang tetangga" di antara keduanya. Di sini, orang asing bisa mulai ngobrol karena menghindar hujan, tetangga bisa kenal karena posisi parkir motor.
+"Ruang semi-publik" ini menciptakan pola sosial yang unik: tidak sepenuhnya pribadi, namun tidak juga sepenuhnya publik, melainkan sebuah "ruang lingkungan" yang berada di antara keduanya. Di sini, orang asing mungkin mulai mengobrol karena berteduh bersama, dan tetangga mungkin saling mengenal karena posisi parkir sepeda motor.
 
-## Tantangan Bertahan di Era Perbaharusan Perkotaan
+## Tantangan Eksistensi di Era Pembaruan Kota
 
-Tahun-tahun terakhir, gelombang perbaharusan perkotaan menghempas ki-lâu tradisional.
+Dalam beberapa tahun terakhir, gelombang pembaruan kota (urban renewal) telah memukul kaki lima tradisional.
 
-Gedung baru mengutamakan desain modern, biasanya nggak bikin ki-lâu. Parkir bawah tanah ganti parkir ki-lâu, mal ber-AC ganti toko ki-lâu, lobi lift ganti ruang sosial ki-lâu.
+Gedung-gedung baru mengutamakan desain modern yang biasanya tidak menyediakan kaki lima. Tempat parkir bawah tanah menggantikan parkir di kaki lima, mal berpendingin udara menggantikan toko-toko di kaki lima, dan lobi lift menggantikan ruang sosial di kaki lima.
 
-Beberapa kawasan jalan ki-lâu klasik menghadapi tekanan roboh bangun ulang. Pengembang rasa ki-lâu "kurang modern", pemerintah juga rasa ki-lâu "sulit diurus". Di hadapan keuntungan ekonomi, budaya sejarah terlihat rapuh.
+Beberapa kawasan kaki lima klasik menghadapi tekanan untuk dibongkar dan dibangun kembali. Pengembang menganggap kaki lima "kurang modern", dan pemerintah juga merasa kaki lima "sulit dikelola". Di hadapan efisiensi ekonomi, warisan budaya tampak rentan.
 
-Tapi juga ada contoh sukses dijaga. Jalan Dihua Taipei lewat perencanaan utuh, mempertahankan arsitektur ki-lâu gaya Baroque, dan gabung pariwisata dan kreatif, nemuin vitalitas baru. Jalan Tua Lukang, Jalan Tua Daxi juga dengan ciri khas arsitektur ki-lâu, mengembangkan brand pariwisata sendiri.
+Namun, ada pula contoh keberhasilan dalam pelestarian. Melalui perencanaan yang menyeluruh, Jalan Dihua di Taipei berhasil mempertahankan arsitektur kaki lima bergaya Barok, serta memadukannya dengan pariwisata dan industri kreatif untuk menemukan kembali vitalitasnya. Jalan Tua Lukang dan Jalan Tua Daxi juga menjadikan arsitektur kaki lima sebagai ciri khas mereka dalam mengembangkan merek pariwisata sendiri.
 
-## Kenangan Ruas Identitas Pelokalan
+## Memori Ruang Identitas Lokal
 
-Bagi orang Taiwan, ki-lâu bukan cuma bangunan, tapi pembawa kenangan kolektif.
+Bagi orang Taiwan, kaki lima bukan sekadar bangunan, melainkan pembawa memori kolektif.
 
-Setiap orang punya cerita ki-lâu sendiri: kecil di ki-lâu nunggu bus, remaja di ki-lâu kencan, dewasa di ki-lâu beli cemilan malam. Pengalaman yang kelihatannya biasa ini, susun jadi kenangan hidup bersama orang Taiwan.
+Setiap orang memiliki cerita kaki limanya sendiri: menunggu bus di kaki lima saat kecil, berkencan di kaki lima saat remaja, atau membeli camilan malam di kaki lima setelah dewasa. Pengalaman yang tampak biasa ini membentuk memori kehidupan bersama masyarakat Taiwan.
 
-Terutama di bawah guncangan globalisasi, budaya ki-lâu lebih terasa berharga. Saat rantai transnasional mulai ganti toko tradisional, saat bangunan modern mulai ganti rumah toko sejarah, ki-lâu jadi simbol penting mempertahankan identitas lokal.
+Terutama di bawah dampak globalisasi, budaya kaki lima menjadi semakin berharga. Ketika gerai waralaba internasional mulai menggantikan toko-toko tradisional, dan arsitektur modern mulai menggantikan rumah toko bersejarah, kaki lima menjadi simbol penting untuk mempertahankan identitas lokal.
 
-Ciri khas suatu tempat, bukan di seberapa mirip luar negeri, tapi di seberapa beda. Budaya ki-lâu Taiwan, justru manifestasi "kebedaan" ini — memadukan sejarah kolonial, adaptasi lokal, kebijaksanaan rakyat kecil jadi ruang unik.
+Karakteristik suatu tempat tidak terletak pada seberapa mirip ia dengan luar negeri, melainkan pada seberapa uniknya ia. Budaya kaki lima di Taiwan adalah perwujudan dari "keunikan" tersebut—sebuah ruang unik yang memadukan sejarah kolonial, adaptasi lokal, dan kearifan rakyat.
 
-## Kemungkinan Masa Depan
+## Kemungkinan di Masa Depan
 
-Budaya ki-lâu mau ke mana?
+Ke mana arah budaya kaki lima?
 
-Sisi satu, ki-lâu tradisional memang hadapi tantangan. Masalah keamanan bangunan tua, kebutuhan baru kehidupan modern, pertimbangan efisiensi manajemen kota, semuanya bikin tekanan buat kelangsungan ki-lâu.
+Di satu sisi, kaki lima tradisional memang menghadapi tantangan. Masalah keamanan bangunan tua, kebutuhan baru kehidupan modern, serta pertimbangan efisiensi manajemen kota semuanya memberikan tekanan pada kelangsungan hidup kaki lima.
 
-Tapi sisi lain, ki-lâu juga nyari kemungkinan baru. Beberapa anak muda mulai buka kafe, toko buku, studio di ki-lâu tua, pake cara baru interpretasi ruang tradisional. Pemerintah juga mulai memperhatikan nilai budaya ki-lâu, dorong rencana pelestarian dan revitalisasi.
+Namun di sisi lain, kaki lima juga sedang mencari kemungkinan baru. Beberapa anak muda mulai membuka kafe, toko buku, atau studio kerja di kaki lima lama, menafsirkan ruang tradisional dengan cara baru. Pemerintah juga mulai menghargai nilai budaya kaki lima dengan mendorong program pelestarian dan revitalisasi.
 
-Lebih penting, nilai-nilai yang dibawa ki-lâu — koneksi antar manusia, kehangatan komunitas, kelonggaran kehidupan — di kota modern tetap berharga. Mungkin ki-lâu masa depan nggak persis kayak dulu, tapi konsep "ruang berkelas" yang diwakilinya, tetap layak kita hargai dan kembangkan.
+Yang lebih penting, nilai-nilai yang dibawa oleh kaki lima—koneksi antarmanusia, kehangatan komunitas, dan fleksibilitas kehidupan—tetap berharga di kota modern. Mungkin kaki lima di masa depan tidak akan sepenuhnya sama seperti dulu, tetapi konsep "ruang yang manusiawi" yang diwakilinya tetap layak untuk kita hargai dan kembangkan.
 
-Lagipula, keindahan sebuah kota, bukan cuma di seberapa modern, tapi di seberapa hangat. Dan ki-lâu, justru saksi kehangatan ini.
+Bagaimanapun juga, keindahan sebuah kota tidak hanya terletak pada seberapa modern ia, tetapi juga pada seberapa hangat ia. Dan kaki lima adalah saksi dari kehangatan tersebut.
 
 ## Referensi
 
-- [Kementerian Kebudayaan: Survei Aset Budaya Arsitektur Ki-lâu Taiwan](https://www.moc.gov.tw/)
-- [Dinas Perbaharusan Perkotaan Kota Taipei: Rencana Pelestarian Kawasan Sejarah](https://uro.gov.taipei/)
-- [Badan Konstruksi: Standar Tinjauan Desain Perkotaan](https://www.cpami.gov.tw/)
-- [Institut Sejarah Taiwan Akademia Sinica: Sejarah Perkembangan Perkotaan Taiwan](https://www.ith.sinica.edu.tw/)
+- [Kementerian Kebudayaan: Survei Aset Budaya Arsitektur Kaki Lima Taiwan](https://www.moc.gov.tw/)
+- [Departemen Pembaruan Kota Taipei: Rencana Pelestarian Kawasan Bersejarah](https://uro.gov.taipei/)
+- [Administrasi Konstruksi: Norma Peninjauan Desain Perkotaan](https://www.cpami.gov.tw/)
+- [Institut Sinica, Institut Sejarah Taiwan: Sejarah Perkembangan Perkotaan Taiwan](https://www.ith.sinica.edu.tw/)
 - [Museum Nasional Taiwan: Pameran Khusus Budaya Arsitektur Taiwan](https://www.ntm.gov.tw/)
+
+[^1]: [Meiji Village di Atas Kertas: Asal-usul Campuran Rumah Toko di Kota Taipei](https://www.thenewslens.com/article/58053) — Komentar Kunci (udn.com), ditulis oleh Ling Zong-kui, menjelaskan promosi Ting-á-kha oleh otoritas Dinasti Qing di Dadaocheng, serta isi dari "Peraturan Arsitektur Rumah Tangga Taiwan" tahun 1900 dan "Standar Implementasi Penertiban Rumah Toko" tahun 1903.
+
+[^2]: [Penyebaran Lanskap Ting-á-kha di Kota Kecil Daerah Taiwan pada Masa Penjajahan Jepang](https://www.jstage.jst.go.jp/article/aija/79/700/79_1459/_article/-char/ja) — Jurnal Ikatan Arsitek Jepang Vol. 79 No. 700 (2014), abstrak bahasa Inggris menyatakan bahwa peraturan tahun 1900 membuat rumah toko dengan Ting-á-kha menjadi populer, dan perbaikan area perkotaan dijalankan di seluruh pulau mulai tahun 1910.
