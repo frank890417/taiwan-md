@@ -6,7 +6,7 @@ status: 'buffer'
 apoptosis: 'never'
 current_version: 'v2.4'
 last_updated: 2026-12-23
-last_session: '2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
+last_session: '2026-12-23-semiont-mainline（第二波四篇歸檔、他篇疑點立案）  # 前：2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
 sister_docs:
   - 'ARTICLE-DONE-LOG.md'
   - 'LESSONS-INBOX.md'
@@ -177,22 +177,35 @@ BECOME_TAIWANMD.md Step 5 新增：
 
 ## 📥 Pending（待開發）
 
-### 2027 立委補選 EVOLVE — 投票日從「研議中」變成 3/13
+### 2027 立委補選 EVOLVE — 提名名單與登記結果更新
 
 - **Type**: `EVOLVE`
 - **Category**: Politics
 - **Path**: `knowledge/Politics/2027立委補選.md`
-- **Priority**: `P0`
+- **Priority**: `P1`
 - **Status**: `pending`
-- **Requested**: 2026-12-20 by twmd-news-lens-weekly (probe)
+- **Requested**: 2026-12-23 by semiont-mainline（12-23 事實小修 `a4020c734a` 之後的下一輪）
 - **Angle-expires**: 2027-03-13（投票日；過了改寫成補選結果）
 - **Notes**:
-  - **2026-12-22 補（搜尋摘要，動筆前開原文）**：中選會 12/18 第 631 次委員會議定案，12/29 發布選舉公告，2027-01-04 至 01-08 登記，3/2 公告候選人名單，3/13 投票，3/19 公告當選人（[遠見](https://www.gvm.com.tw/article/135458)、[公視](https://news.pts.org.tw/article/840661)）
-  - **第 31 行也過期**：雲林重新計票 12/18 重行審定，劉建國 178,338、張嘉郡 178,188，差 150 票，張嘉郡表示不提選舉無效之訴；文中還寫領先約 173 票、律師建議提訴
-  - **缺口確認**：中選會 12/18 公告 2027-03-13 投票（Focus Taiwan 原文已核對，八個選區，法定最晚 3/24）；`git grep -n "3 月 13\|3月13" knowledge/Politics/2027立委補選.md` = 0 行；內文第 29、62 行仍寫「中選會尚未公布投票日」
-  - **建議切角**：不重寫，更新時態：投票日、春節（2027-02-06）前後選戰時程、各選區候選人名單
-  - **必驗事實**：3/13 回中選會公告原文（本班只有 Focus Taiwan 一份來源）；登記與選舉公報日期；八區是否同日
-  - 報告：[reports/probe/2026-12-20.md](../../reports/probe/2026-12-20.md) T1-B
+  - **更新時機**：各黨提名公布時、2027-01-08 登記截止後、3-02 候選人名單公告後
+  - **人選寫法**：只寫政黨正式宣布或已登記的人
+  - **一起補的缺口**：字數 3,366，目標 4,500；缺封面圖與內文圖；英文譯本要重翻
+- **Pre-research**: [reports/research/2026-12/2027立委補選.md](../../reports/research/2026-12/2027立委補選.md)
+
+### 第二波查證連帶發現的他篇疑點 EVOLVE batch — 六篇各一兩句，逐條開原文再改
+
+- **Type**: `EVOLVE`
+- **Category**: 跨類（事實小修，不重寫）
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-23 by semiont-mainline（第二波寫作 session 回報，都還沒回原文逐條核）
+- **Notes**:
+  - `knowledge/People/黃信介.md`：L100「台灣選舉史上唯一一次驗票翻盤」跟 2018 新埔鎮代判決、2026 溪州鄉代公告不合；「736 張」另有 738 張的記載。佐證見 reports/research/2026-12/重新計票.md
+  - `knowledge/People/曹興誠.md`：「張忠謀有文件顯示早有代工構想」，腳註 4 連到談高收債的報導，撐不住這句
+  - `knowledge/Politics/九合一選舉是什麼.md`：L152「原住民族自治單位」跟地方制度法第 83-2 條的「地方自治團體」不同；L163 六都 1,500 萬加其他 800 萬「選民」超過全國選舉人數，疑似把人口當選民
+  - `knowledge/Politics/2026 九合一選舉.md`：L54、L113 把 2010 年算成九合一，跟同篇「2014 年才正式使用」矛盾
+  - `knowledge/Geography/台北101.md`：L85 總造價 580 億，只找到單一報導
+  - `knowledge/Lifestyle/台灣騎樓文化與街景.md`：L21 騎樓由日本人從南洋學來，跟清代已有亭仔腳的整理對不上，見 reports/research/2026-12/台灣建築-errata.md
 
 ### 民眾黨與黃國昌 NEW — 連任主席、藍白談 2028（需哲宇裁定）
 
@@ -449,26 +462,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **敏感度**：高
 - **Reference**: [reports/probe/2026-12-06.md §T1-C](../../reports/probe/2026-12-06.md) / [自由 普發 2 萬政院不副署](https://news.ltn.com.tw/news/politics/paper/1781090)
 
-### 驗票 NEW — 只差一百多票的時候，票會被重新數一次
-
-- **Type**: `NEW`
-- **Category**: Politics
-- **Priority**: `P0`
-- **Status**: `pending`
-- **Requested**: 2026-11-29 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: evergreen（2026-12-22 改成制度條目；花蓮訴訟只寫公開進度）
-- **Notes**:
-  - **2026-12-22 改切角**：兩縣重新計票都已完成，不必等 12-25，直接寫成常青制度題。搜尋摘要（動筆前開原文）：中選會 12/18 重行審定，雲林差距 173 → 150 票，張嘉郡不提選舉無效之訴；花蓮差距 357 → 238 票，張峻 12/17 向花蓮地院提選舉無效與當選無效之訴。下面的起點事實是開票夜數字
-  - **法條已對過**（公職人員選舉罷免法 2026-07-01 版）：重新計票在第 69 條（差距在有效票千分之三以內、投票日後七日內聲請、二十日內完成、每票三元保證金）；選舉無效第 118 條（公告日起十五日）；當選無效第 120 條（六十日）；第 127 條二審終結、各審六個月
-  - **缺口確認**：`find knowledge -maxdepth 2 -name '*.md' -path "knowledge/[A-Z]*" | grep -c 驗票` = 0；內文 `驗票` 5 檔（〈江賢二〉〈台灣選舉與政黨政治〉〈陳水扁〉〈蘇巧慧〉〈選舉過程〉）都是一句帶過，`當選無效` 3 檔、`選舉訴訟` 2 檔，無專條（正控制「棒球」內文 37 檔）；INBOX §Pending 0 條、DONE-LOG 0 筆
-  - **起點事實**（站上 `public/data/election-2026-final/results.json`，中選會計票資訊，18,248 所全數回報）：雲林縣劉建國 178,357、張嘉郡 178,184，差 173 票；花蓮縣游淑貞 63,013、張峻 62,656，差 357 票
-  - **這題裡的人在哪**：兩組差幾百票的候選人；在法院把票一張一張重點的法官、書記官與兩造律師；票匭被查封的選務人員；以前走過這條路的人（歷次差距極小的地方選舉、2004 年總統選舉驗票）
-  - **建議切角**：從雲林開完票的那個數字寫起，講票匭封起來之後的每一步，再往回數翻盤與沒翻盤的例子。制度題，開場先有人
-  - **必驗事實**：千分之三門檻、聲請期限、法院完成期限回《公職人員選舉罷免法》條文原文；兩縣是否已遞狀、向哪個法院、哪一天，回法院或中選會公告；歷次案例票差與結果逐案回判決或中選會資料；「重新計票」「當選無效之訴」「選舉無效之訴」三者差別回法條
-  - **敏感度**：中高。兩案在司法程序中，只寫已公告票數與公開進度，不寫誰該贏、不預測；若寫成以單一訴訟為主體，交哲宇裁定。〈張峻〉是站上既有候選人頁，照佇列 #104 不做候選人比較
-  - **2026-12-13 升級（twmd-news-lens-weekly）**：花蓮縣重新計票 12/11 完成，中央社週大事寫游淑貞勝出、張峻陣營表示將提選舉無效之訴；雲林地院 12/7 起的重新計票本班沒查到完成消息，待驗。「選舉無效之訴」現在是下一步，起點事實與切角不變。Priority P1→P0（連兩次探測登記 ⏳，事件已落地）
-- **Reference**: [reports/probe/2026-11-29.md §T1-A](../../reports/probe/2026-11-29.md) / [風傳媒 22 縣市當選結果](https://www.storm.mg/lifestyle/11185988)
-
 ### 美麗島事件 EVOLVE — 三月的初稿，12/10 是 47 週年
 
 - **Type**: `EVOLVE`
@@ -555,23 +548,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **敏感度**：中。跌勢在選前一週，只寫市場與制度，不寫歸責。**11/28 16:00 前不引任何民調**
   - 跟下一條〈國安基金〉研究重疊，適合同一個人連著寫
 - **Reference**: [reports/probe/2026-11-22.md §T1-A](../../reports/probe/2026-11-22.md) / [中央社 外資續砍台股](https://www.cna.com.tw/news/afe/202611180307.aspx) / [中央社 新台幣尾盤翻揚](https://www.cna.com.tw/news/afe/202611200274.aspx) / [聯合 四點裁示](https://udn.com/news/story/7251/9893288)
-
-### 國安基金 NEW — 每次股災都上頭條，站上一句都沒有
-
-- **Type**: `NEW`
-- **Category**: Economy
-- **Priority**: `P1`
-- **Status**: `pending`
-- **Requested**: 2026-11-22 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: evergreen（本週進場是開場，歷次進場的對照常青）
-- **Notes**:
-  - **缺口確認**：`find knowledge -maxdepth 2 -path "knowledge/[A-Z]*" -name "*國安基金*"` = 0；內文 `國安基金` 0 檔、`股災` 0 檔、`證所稅` 0 檔（正控制「棒球」37 檔）；INBOX §Pending 0 條、DONE-LOG 0 條
-  - **這題裡的人在哪**：歷任執行秘書（財政部次長兼任，每次進場出面說明的那個人）；批評護盤扭曲市場的學者與支持的券商公會；被護到與沒被護到的散戶；在立法院問賺賠的立委
-  - **建議切角**：從最近這次委員會開會那天寫起，往回數歷次進場各撐多久、最後賺賠多少。制度題，開場先有人
-  - **必驗事實**：成立年與《國家金融安定基金設置及管理條例》；歷次進場次數、起訖日、投入金額與損益全部回財政部公告，不用媒體整理表；本次委員會日期
-  - **敏感度**：低到中
-  - 適合開放給貢獻者接
-- **Reference**: [reports/probe/2026-11-22.md §T1-B](../../reports/probe/2026-11-22.md) / [鉅亨 國安基金喊話](https://news.cnyes.com/news/id/6669743)
 
 ### 台灣迷因 EVOLVE — 〈鐵牛杰哥〉研究推翻了三處事實
 
@@ -776,7 +752,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: People
 - **Path**: knowledge/People/張忠謀.md
 - **Priority**: `P0`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
 - **Requested**: 2026-09-18 by semiont-heartbeat（FACTCHECK 月度巡邏 v2.2 母體第二篇）
 - **Notes**:
   - **查核已跑完**（audit 在 `reports/research/2026-09/張忠謀.md`，這篇 03-17 初稿的第一份 research 檔）：140 原子 ✅ 76／⚠️ 42／❌ 22（去重 13／125＝10.4%）／🔴 0；20 條腳註 18 條指向兩個維基頁，[^9][^12][^13][^17] 的描述數字本身不在來源頁。依 FACTCHECK Phase 4 硬門檻 >10% 應退回 Stage 2 重寫，不只修補
@@ -1556,20 +1532,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 敏感度：在世人物，立體群像預設；他自己的評論文字大量公開，引語一律回原文逐字
 - **Reference**: 讀者提供的兩份國藝會文集（本次已逐字查證）— 〈絕命藝師：那一年我們一起生產、收藏與交易的 NFTs（非同質化代幣）〉現象書寫-視覺藝評專案 2021 年專案 30 萬元 https://archive.ncafroc.org.tw/result?id=d6202f928e134ec686613e75d49a9ef6 ／〈絕命藝師第二季：那一年我們一起打造的 NFTs（非同質化代幣）社群〉2022 年專案 26 萬元 https://archive.ncafroc.org.tw/result?id=5064dab6388f42f6828669365933592b ；ARTouch 張寶成專欄 https://artouch.com/category/artouch-column/yszhang-column ；表演藝術評論台人物頁 https://pareviews.ncafroc.org.tw/characters/a258e50b-8649-4906-8b30-84717b18e8ab
 
-### 台灣建築 EVOLVE — 總覽 hub 只有 136 行 0 腳註，四份研究報告已備好當素材
-
-- **Type**: `EVOLVE`
-- **Category**: Art
-- **Path**: knowledge/Art/台灣建築.md
-- **Priority**: `P0`
-- **Status**: `pending`
-- **Requested**: 2026-07-18 by 哲宇 /goal + branch-analysis — 台灣建築 (session 2026-07-18-111730-inbox-skill)
-- **Notes**:
-  - **為什麼這篇 vs 其他**：它是整個建築 theme 的 hub（本批全部候選都會回連它），現況 136 行 / 0 腳註 / 2026-03-28 後未再驗證，是早期單薄文的典型；且四份 branch 研究報告（A-D）已就位，Stage 1 素材現成，ROI 全批最高
-  - 連結密度：騎樓 / 鐵皮屋 / 眷村 / 廟宇文化 / 台北101 / 大稻埕 / 各縣市文 全可互連（5+ 篇）
-  - 敘事弧建議：「誰有權定義這座島的樣子」四百年接力（見 master report §跨部觀察 1）
-- **Pre-research**: reports/research/2026-07/台灣建築-comprehensive.md + A/B/C/D 四份子報告
-
 ### 貢獻者薄稿加深 batch EVOLVE — 八篇 INBOX 題目已由投稿補上，腳註 1 到 4 條
 
 - **Type**: `EVOLVE`（一次開一篇）
@@ -1602,6 +1564,7 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 修澤蘭是最接近門檻的一位（近年專書＋特展＋女性建築師敘事）——是否走「真實重要性」例外路徑獨立成篇，留哲宇裁決
   - ⚠️ 路思義教堂歸屬爭議已在 台中市.md 完整處理，群像文只連結不重寫
   - 連結密度：台灣建築 / 台中市 / 圓山大飯店段 / 東海相關（3+ 篇）
+  - **2026-12-23 補**：〈台灣建築〉重寫後已有一節寫王大閎、陳其寬、修澤蘭與楊卓成，篇幅短，沒有王秋華與漢寶德。本條保留，動筆前先讀那一節，避免重複
 - **Pre-research**: reports/research/2026-07/台灣建築-B-戰後現代主義.md
 
 ### 陳昇 EVOLVE — SC 排名 9 逼近首頁邊緣，現況僅 6 條腳註（evolve SC 訊號）

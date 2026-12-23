@@ -6,7 +6,7 @@ status: 'log'
 apoptosis: 'never'
 current_version: 'v1.5'
 last_updated: 2026-12-23
-last_session: '2026-12-23-semiont-mainline（第一波三篇歸檔）  # 前：2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
+last_session: '2026-12-23-semiont-mainline（第二波四篇歸檔）  # 前：2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
 sister_docs:
   - 'ARTICLE-INBOX.md'
   - 'MEMORY.md'
@@ -58,6 +58,45 @@ read_strategy: 'on-demand'
 ---
 
 ## 📜 Log（reverse chronological，最新在頂）
+
+### 2026-12-23 國安基金 NEW — write-nsf 完成（停止護盤那天，股票往往還抱在手上）
+
+- **Article**: [knowledge/Economy/國安基金.md](../../knowledge/Economy/國安基金.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — NEW 模式（`beaddeaebd`、`213e710fde` 補 PTT 股民一節、`8b859d0ce7` 補 1996 年前身與圖表照片）
+- **核心矛盾**：停止護盤和股票賣完是兩個日子；法律沒有規定賣完期限，虧損由國庫編預算彌補，同一場下跌裡的融資戶沒有這個時間
+- **品質**：約 7,400 字、65 個腳註、9 張圖片；article-health stage-4 與 stage-3-5 hard=0、warn=0；投影三席、正文四席，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/國安基金.md](../../reports/research/2026-12/國安基金.md)
+- **後續更新觸發點**：財政部發出首次護盤損益說明稿；條例修正三讀；第十次公告停止、賣完、公布損益；2027 年 2 月初前送立法院的報告
+- **Cross-link 待補**：〈台灣股市與資本市場〉〈稅收結構〉〈國債鐘〉的延伸閱讀加本文
+
+### 2026-12-23 重新計票與驗票 NEW — write-recount 完成（差一票的落選人，怎麼請法官把票再數一遍）
+
+- **Article**: [knowledge/Politics/重新計票.md](../../knowledge/Politics/重新計票.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE v6.8.3 — NEW 模式（`4ba734859c`、`dc3a53d2bb`）
+- **核心矛盾**：鄉鎮村里候選人差一兩票也能請法官重新計票，靠的是憲法法庭 112 年憲判字第 18 號，選罷法第 69 條到 2026-12-23 還沒寫進去
+- **品質**：約 4,600 字；article-health stage-3-5／stage-4 hard=0；投影一輪、正文三輪乾淨 context 審稿（都判 revise，必改處理後定稿），審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/重新計票.md](../../reports/research/2026-12/重新計票.md)
+- **後續更新觸發點**：花蓮縣長兩件選舉訴訟判決、選罷法第 69 條修正三讀、全國重新計票件數的官方統計
+- **Cross-link 待補**：〈選舉過程〉〈中選會制度〉〈三一九槍擊案〉〈2026 九合一選舉〉〈2027立委補選〉的延伸閱讀加本文
+
+### 台灣建築 — 2026-12-23 write-architecture 完成（EVOLVE，整篇重寫）
+
+- **Article**: [knowledge/Art/台灣建築.md](../../knowledge/Art/台灣建築.md)
+- **Requested**: 2026-07-18 by 哲宇 /goal + branch-analysis；2026-12-23 哲宇開第二波
+- **Pipeline**: REWRITE-PIPELINE-SINGLE（`8044975735`、`7ecb2bb622`），投影室三輪、正文室四輪
+- **核心矛盾**：騎樓、宮殿式屋頂、頂樓加蓋，是官員、師傅、住戶一個接一個決定出來的
+- **品質**：5,619 字、51 條腳註、13 張內文圖；article-health hard=0、warn=1
+- **Research**: [研究報告](../../reports/research/2026-12/台灣建築.md)、[舊文 21 處問題](../../reports/research/2026-12/台灣建築-errata.md)
+- **待追**：請好茶族人看開場與結尾；補授權清楚的樂生照片；各語譯本重翻
+- **Cross-link 待補**：〈森山松之助與日治州廳建築〉〈王大閎〉〈黃聲遠〉〈廟宇建築與對場作〉〈台中國家歌劇院〉〈EEWH綠建築標章〉〈樂生療養院〉〈都市更新爭議〉〈台灣騎樓文化與街景〉〈總統府〉〈鐵窗花〉〈林安泰古厝〉的延伸閱讀加本文（我沒逐篇檢查是否已有）
+
+### 2027 立委補選 — 2026-12-23 write-byelection 完成（EVOLVE，事實小修）
+
+- **Article**: [knowledge/Politics/2027立委補選.md](../../knowledge/Politics/2027立委補選.md)
+- **Commit**: `a4020c734a`
+- **改了什麼**：投票日 2027-03-13、雲林重新計票後差 150 票、提名進度；沒有補字數與圖片，下一輪已回 INBOX
+- **Research**: [reports/research/2026-12/2027立委補選.md](../../reports/research/2026-12/2027立委補選.md)
+- **待追**：各黨提名、2027-01-08 登記截止、英文譯本
 
 ### 台灣首例本土茲卡 — 2026-12-23 write-zika 完成（NEW，通報登革熱的檢體，多驗一項才看見的病毒）
 
