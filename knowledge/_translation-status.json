@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T05:24:57+08:00",
-    "zhCommitHead": "22d37d401e",
+    "lastUpdated": "2026-12-24T06:00:35+08:00",
+    "zhCommitHead": "2fb537d44c",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -28,24 +28,24 @@
       },
       "ja": {
         "total_zh": 1463,
-        "fresh": 1277,
-        "stale": 23,
+        "fresh": 1278,
+        "stale": 22,
         "metadata_stale": 17,
         "missing": 146,
         "orphan": 0
       },
       "ko": {
         "total_zh": 1463,
-        "fresh": 1279,
-        "stale": 26,
+        "fresh": 1280,
+        "stale": 25,
         "metadata_stale": 12,
         "missing": 146,
         "orphan": 0
       },
       "es": {
         "total_zh": 1463,
-        "fresh": 1278,
-        "stale": 27,
+        "fresh": 1279,
+        "stale": 26,
         "metadata_stale": 11,
         "missing": 147,
         "orphan": 0
@@ -102100,20 +102100,18 @@
         "es": {
           "path": "es/Nature/taiwan-climate-change-net-zero-transition.md",
           "translatedFrom": "Nature/台灣氣候危機與淨零轉型.md",
-          "sourceCommitSha": "f968b88fb5",
-          "sourceContentHash": "sha256:e17f8ccac18bf65b",
-          "sourceBodyHash": "sha256:65e86904ae441416",
-          "translatedAt": "2026-12-05T01:48:34.140140+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:6420d145728f29e7",
+          "sourceBodyHash": "sha256:9f39c28907342284",
+          "translatedAt": "2026-12-23T21:46:48.066892+00:00",
           "translationLastCommit": "0ad3d940",
           "translationLastModified": "2026-12-05T11:22:31+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 64245,
+          "bytes": 88183,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Nature/taiwan-climate-change-net-zero-transition.md",
@@ -125793,18 +125791,18 @@
         "ja": {
           "path": "ja/People/takeshi-kaneshiro.md",
           "translatedFrom": "People/金城武.md",
-          "sourceCommitSha": "a9322956ed",
-          "sourceContentHash": "sha256:55178af9281f4694",
-          "sourceBodyHash": "sha256:17690ed615ebe1ca",
-          "translatedAt": "2026-11-27T07:30:17+08:00",
+          "sourceCommitSha": "527bea14b3",
+          "sourceContentHash": "sha256:2eeeb0933210fbb4",
+          "sourceBodyHash": "sha256:65ef52147b5ae3a9",
+          "translatedAt": "2026-12-23T21:25:17.111918+00:00",
           "translationLastCommit": "681bb086",
           "translationLastModified": "2026-11-27T10:04:12+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 15603,
+          "footnoteDefs": 47,
+          "bytes": 51558,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (47→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/People/takeshi-kaneshiro.md",
@@ -205196,8 +205194,8 @@
           "sourceContentHash": "sha256:24f3543fcc9b84fb",
           "sourceBodyHash": "sha256:daa7cf6913b9e684",
           "translatedAt": "2026-12-23T19:51:37.764809+00:00",
-          "translationLastCommit": "2101a31b",
-          "translationLastModified": "2026-11-19T01:20:34+08:00",
+          "translationLastCommit": "f6c63f76",
+          "translationLastModified": "2026-12-24T05:24:57+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 87168,
@@ -205208,20 +205206,18 @@
         "ko": {
           "path": "ko/History/bipartisan-good-policy.md",
           "translatedFrom": "History/跨黨派的好政策.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:c1f6e832dde8509d",
-          "sourceBodyHash": "sha256:c712e33567a48da4",
-          "translatedAt": "2026-10-14T03:46:35.605154+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:24f3543fcc9b84fb",
+          "sourceBodyHash": "sha256:daa7cf6913b9e684",
+          "translatedAt": "2026-12-23T21:39:13.238334+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 71550,
+          "bytes": 73300,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/bipartisan-good-policy.md",
