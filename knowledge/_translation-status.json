@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T17:10:15+08:00",
-    "zhCommitHead": "aff1990b7b",
+    "lastUpdated": "2026-12-23T18:02:52+08:00",
+    "zhCommitHead": "c37b4373b9",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -36,10 +36,10 @@
       },
       "ko": {
         "total_zh": 1462,
-        "fresh": 1277,
+        "fresh": 1278,
         "stale": 27,
         "metadata_stale": 12,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "es": {
@@ -52,10 +52,10 @@
       },
       "fr": {
         "total_zh": 1462,
-        "fresh": 1276,
+        "fresh": 1277,
         "stale": 28,
         "metadata_stale": 12,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "vi": {
@@ -76,10 +76,10 @@
       },
       "pt": {
         "total_zh": 1462,
-        "fresh": 1280,
+        "fresh": 1281,
         "stale": 27,
         "metadata_stale": 9,
-        "missing": 146,
+        "missing": 145,
         "orphan": 0
       },
       "hi": {
@@ -24299,13 +24299,39 @@
           "reason": "same-commit"
         },
         "ko": {
-          "status": "missing"
+          "path": "ko/Economy/national-financial-stabilization-fund.md",
+          "translatedFrom": "Economy/國安基金.md",
+          "sourceCommitSha": "3028820ac6",
+          "sourceContentHash": "sha256:01a0843a539ea564",
+          "sourceBodyHash": "sha256:b3fbde522444fab2",
+          "translatedAt": "2026-12-23T09:07:04.327411+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 67,
+          "bytes": 76860,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "status": "missing"
         },
         "fr": {
-          "status": "missing"
+          "path": "fr/Economy/national-financial-stabilization-fund.md",
+          "translatedFrom": "Economy/國安基金.md",
+          "sourceCommitSha": "3028820ac6",
+          "sourceContentHash": "sha256:01a0843a539ea564",
+          "sourceBodyHash": "sha256:b3fbde522444fab2",
+          "translatedAt": "2026-12-23T09:20:11.740349+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 67,
+          "bytes": 88857,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "status": "missing"
@@ -24314,7 +24340,20 @@
           "status": "missing"
         },
         "pt": {
-          "status": "missing"
+          "path": "pt/Economy/national-financial-stabilization-fund.md",
+          "translatedFrom": "Economy/國安基金.md",
+          "sourceCommitSha": "3028820ac6",
+          "sourceContentHash": "sha256:01a0843a539ea564",
+          "sourceBodyHash": "sha256:b3fbde522444fab2",
+          "translatedAt": "2026-12-23T09:49:53.979416+00:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 67,
+          "bytes": 84330,
+          "armorResidue": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "status": "missing"
@@ -108660,8 +108699,8 @@
           "sourceContentHash": "sha256:ec048f3fb202fba6",
           "sourceBodyHash": "sha256:12d77ca8b318b09e",
           "translatedAt": "2026-12-23T07:22:38.833007+00:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "c37b4373",
+          "translationLastModified": "2026-12-23T17:10:16+08:00",
           "inferred": false,
           "footnoteDefs": 37,
           "bytes": 43653,
@@ -109446,8 +109485,8 @@
           "sourceContentHash": "sha256:c3a08a383b3ec966",
           "sourceBodyHash": "sha256:e86440d53b72e17d",
           "translatedAt": "2026-12-23T14:11:42+08:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "c37b4373",
+          "translationLastModified": "2026-12-23T17:10:16+08:00",
           "inferred": false,
           "footnoteDefs": 17,
           "bytes": 20866,
