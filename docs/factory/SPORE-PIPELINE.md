@@ -536,6 +536,8 @@ bash scripts/tools/make-spore.sh /art/臺灣漫遊錄/
 
 **規則**：發佈前先問「這則孢子的受眾 primary 在哪？」zh 一般人物 default Threads only。
 
+**Facebook 粉專**：格式不同（開頭與連結要放在第一個空行之前），照 [SPORE-FB-PIPELINE](SPORE-FB-PIPELINE.md) 走。
+
 ### 🤖 Routine context 自動決策 defaults（v3.7 新增）
 
 > ⚠️ **2026-05-24 哲宇 directive**：`twmd-rewrite-daily` routine 每日自動跑 article → spore → post 全 cycle，**不可中間問 observer 卡住**。所有需要判斷的點都要有 deterministic default。
