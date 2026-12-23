@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T19:24:51.938936+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:00:02.097668+00:00'
 ---
 
 # Taiwanese Architecture: A Layered Poem of Cultural Convergence
@@ -125,17 +125,18 @@ The National Cheng Kung University Green Magic School, completed in 2011, is one
 
 Taiwan's indigenous traditional architecture is also being re-examined in this context. Slate houses were never "an environmentally unfriendly ancient way of living" — they are an extremely sophisticated system of local climate adaptation. In recent years, researchers and designers have begun systematically documenting the architectural knowledge of the Paiwan, Rukai, Puyuma, and other ethnic groups, attempting to translate the thermodynamic intuition accumulated over millennia into the vocabulary of modern architecture. Architects such as Kris Yao and Lin You-han are also, in their respective practices, exploring the juncture between Taiwan's locality and global vocabulary: not imitating foreign masters, not copying traditional motifs, but setting out from their own land, their own climate, their own way of life — finding an architectural language that could only have grown in Taiwan.
 
-## An Island's Architectural Reverberations
+## Architectural Afterglow of an Island
 
-Standing at any vantage point in Taipei, you can see three centuries of architectural time at once: Japanese-era red brick halls, 1970s apartment water towers, 1990s glass curtain wall office towers, and in the distance the 508-meter bamboo-joint silhouette. This temporal layering exists in many cities worldwide, but Taiwan's version is especially dense, especially haphazard, especially like the traces left by an island that tried everything within a few hundred years.
+Standing at any high point in Taipei, you can simultaneously witness three centuries of architectural time: the red-brick government buildings from the Japanese colonial period, the apartment water towers of the 1970s, the glass-curtain office buildings of the 1990s, and the bamboo-like silhouette of Taipei 101 standing 508 meters away. This overlapping of time exists in many cities around the world, but Taiwan's version is particularly dense, particularly disorganized—as if it were the traces left behind after an island tried everything possible within a few short centuries.
 
-Moriyama Matsunosuke left the grammar of empire; Wang Da-hong brought back the spirit of modern architecture; Toyo Ito used 58 curved walls to draw out the potential of Taiwan's craftsmen; Huang Sheng-yuan, amid Yilan's rice paddies, reminds us that architecture is not just shelter, but a way to change how people see the world. And deep in the mountains of Wutai, Pingtung, an old _hocha_ (traditional Rukai stone house) stands uninhabited — its stone slabs remain, its hearth cold, the clanspeople say the ancestral spirits there have not yet left.
+Moriyama Matsunosuke left behind the grammar of empire; Wang Da-hong brought back the spirit of modern architecture; Toyo Ito pushed the potential of Taiwanese craftsmen through 58 curved walls; and Huang Sheng-yuan, amidst the rice fields of Yilan, reminds us that architecture is not just about shelter, but about changing the way people see the world. And in the deep mountains of Wutai, Pingtung, in an uninhabited old house, the stone slabs remain and the hearth has grown cold, yet the indigenous people say the ancestral spirits have not yet left.
 
-Taiwan's architectural history is not a straight line; it is more like multiple rivers converging on the same land, sometimes blending, sometimes clashing, but never has any one completely disappeared. Each era brought a new architectural language, each language leaving details visible only to those who draw near — in brick joints, rooftops, curved walls. Standing before Taiwan's architecture, the scent you sense — is the trace of real lives lived, the accumulation of hundreds of years of human lives, not landscapes built for display.
+Taiwan's architectural history is not a straight line; it is more like multiple rivers converging on the same land—sometimes blending, sometimes clashing, but never having one stream completely disappear. Every era brought a new architectural language, and every language left behind details in brick crevices, rooftops, and curved walls that can only be seen upon closer inspection. Standing before the architecture of Taiwan, the scent you perceive is the trace of real life lived—the accumulation of hundreds of years of human existence—rather than a landscape built merely for display.
 
 **Further Reading**:
 
-- [Taiwanese Sensibility: Do We Need Koreans to Like It First Before We Dare Say Our Old Houses Are Beautiful?](/en/culture/taiwanese-sensibility) — The architectural context behind iron window grilles, _qilou_ (arcades), and old apartment façades; Taiwanese people themselves rediscovering these old houses actually came eleven years before Korea's "daeman gamseong"
+- [Taiwanese Sensibility: Do we have to wait for Koreans to "like" it first before we dare say our old houses are beautiful?](/en/culture/taiwanese-sensibility) — The architectural context behind iron window flowers, _qilou_ (arcades), and the exterior walls of old apartments; Taiwanese people rediscovering these old houses actually happened eleven years earlier than the Korean "대만감성" (Taiwanese vibe).
+- [Taiwanese Patterned Tiles](/en/culture/taiwan-flower-tiles) — From tiles Japanese people used in bathrooms to those applied to roof ridges, door frames, and exterior walls in Taiwan.
 
 ## References
 
