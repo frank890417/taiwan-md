@@ -1,15 +1,15 @@
 ---
 title: 'Koxinga'
-description: 'Ein Sohn japanisch-chinesischer Abstammung eines Piraten, der sechzehn Jahre gegen die Qing kämpfte, neun Monate Taiwan angriff, fünf Monate einen Staat gründete und dann mit siebenunddreißig Jahren starb – sein Name wird bis heute von vier Regimen beansprucht.'
+description: 'Der Sohn eines Piraten, halb Japaner, halb Chinese: 16 Jahre Widerstand gegen die Qing, 9 Monate Eroberung Taiwans und 5 Monate Staatsgründung – ein Leben, das mit 37 Jahren endete.'
 date: 2026-03-27
 category: 'People'
 tags:
   [
     'Koxinga',
-    'Ming-Zheng',
+    'Ming-Cheng-Dynastie',
     'Niederländische Ostindien-Kompanie',
-    'Taiwan-Geschichte',
-    'Seeimperium',
+    'Geschichte Taiwans',
+    'Seemacht',
     'Fort Zeelandia',
   ]
 subcategory: '歷史人物'
@@ -28,140 +28,140 @@ translatedFrom: 'People/鄭成功.md'
 sourceCommitSha: '5b88d3fbff'
 sourceContentHash: 'sha256:29ee16f25cde68b4'
 sourceBodyHash: 'sha256:fa9994749dd8a224'
-translatedAt: '2026-12-22T17:18:09+08:00'
+translatedAt: '2026-12-23T10:35:10+08:00'
 ---
 
-# Koxinga: In Japan geboren, in China aufgewachsen, in Taiwan gestorben – siebenunddreißig Jahre
+# Koxinga: 37 Jahre – in Japan geboren, in China aufgewachsen, in Taiwan gestorben
 
-> **30-Sekunden-Überblick:** Koxinga (1624–1662) war der Sohn eines Piraten, japanisch-chinesischer Abstammung, General der Südlichen Ming, Eroberer Taiwans – und wurde nur siebenunddreißig Jahre alt. Bis zu seinem siebten Lebensjahr hieß er in Japan „Fukumatsu“, mit einundzwanzig erhielt er vom Kaiser den kaiserlichen Familiennamen „Zhu“, mit siebenunddreißig eroberte er das niederländische Taiwan und starb fünf Monate später. Vierhundert Jahre lang nannte ihn die Qing-Dynastie einen Rebellen und Piraten, Japan feiert ihn als gemischtrassigen Helden, die Nationalregierung verehrte ihn als „heiligen König der Erschließung Taiwans“, während auf dem Land, das er betrat, einst Ureinwohner lebten, die nie erwähnt werden.
+> **30-Sekunden-Überblick:** Koxinga (1624–1662) war der Sohn eines Piraten, von chinesisch-japanischer Abstammung, ein General der Südlichen Ming-Dynastie und Eroberer Taiwans – und er lebte nur 37 Jahre. Vor seinem siebten Lebensjahr hieß er in Japan „Fukumatsu“, mit 21 Jahren verlieh ihm der Kaiser den Nachnamen „Zhu“, und mit 37 Jahren eroberte er das von den Niederländern kontrollierte Taiwan, um nur fünf Monate später plötzlich zu sterben. In den letzten 400 Jahren bezeichnete ihn die Qing-Dynastie als Rebellen, Japan als gemischtrassigen Helden, die Nationalregierung als „Heiligen König der Erschließung Taiwans“, während auf dem Land, das er beherrschte, die indigenen Völker lebten, die in dieser Erzählung kaum Erwähnung fanden.
 
-Am 2. April 1661 tauchten vor dem Luermen bei Tainan vierhundert Segelschiffe auf.
+Am 2. April 1661 erschienen vierhundert Segelschiffe vor der Küste von Luyuan, nahe Tainan.
 
-Der niederländische Gouverneur von Taiwan, Frederick Coyett, stand auf den Mauern von Fort Zeelandia und sah, wie die Insel, die er fünf Jahre lang bewacht hatte, den Besitzer wechseln sollte. In der Festung befanden sich nur 905 Soldaten, gegenüber standen 25.000 Mann der Ming-Zheng-Armee, die von Kinmen herübergekommen war. Coyett schrieb später in seinen Memoiren _Neglected Formosa_, diese Soldaten hätten eiserne Schuppenpanzer getragen, „den Kopf gesenkt hinter ihren Schilden verborgen, mit unvergleichlicher Wildheit und furchtlosem Mut in die feindlichen Reihen gestürmt … unaufhörlich vorwärts drängend, wie tollwütige Hunde, ohne auch nur einmal zurückzublicken, ob ihre Kameraden nachkamen.“ (Zitat aus Coyetts Memoiren _Neglected Formosa_)
+Frederick Coyett, der Gouverneur der Niederländischen Ostindien-Kompanie (VOC) in Taiwan, stand auf den Mauern von Fort Zeelandia und sah zu, wie die Insel, die er fünf Jahre lang verteidigt hatte, den Besitzer wechselte. In der Festung befanden sich nur 905 Soldaten, ihnen gegenüber standen 25.000 Soldaten der Ming-Cheng-Armee, die von Kinmen aus über das Meer gekommen waren. Coyett schrieb später in seinen Memoiren _Neglected Formosa_: Diese Soldaten trugen Schuppenpanzer, „senkten die Köpfe hinter ihren Schilden und stürmten mit unbändiger und furchtloser Tapferkeit in die feindlichen Linien ... sie drängten unaufhörlich vorwärts wie tollwütige Hunde, ohne sich auch nur umzusehen, ob ihre Kameraden folgen konnten.“ (aus Coyetts Memoiren _Neglected Formosa_)
 
-Der Mann, der diese Armee anführte, hatte sieben Jahre zuvor noch am japanischen Meer Muscheln gesammelt und hieß Fukumatsu.
+Der Mann, der diese Armee führte, hatte vor seinem siebten Lebensjahr noch Muscheln am japanischen Meer gesammelt und hieß Fukumatsu.
 
-## Der Piratensohn am Senrigahama
+## Der Sohn eines Piraten am Qianlibi-Strand
 
-Am 27. August 1624 gebar eine japanische Frau namens Tagawa auf den Felsen am Senrigahama in der Kawachi-Bucht auf der Insel Hirado in Kyushu ein Kind. Der Legende nach verspürte sie plötzlich Wehen, während sie Muschelsuchte, und gebar genau dort: Jener Felsen wurde später „Geburtsstein“ genannt und ist bis heute eine Touristenattraktion in Hirado.
+Am 27. August 1624 wurde auf dem Qianlibi-Strand in Kawauchi, Hirado (Kyushu, Japan), ein Kind von einer japanischen Frau namens Tagawa auf den Felsen am Meer geboren. Der Legende nach verspürte sie beim Muschelsammeln plötzlich Bauchschmerzen und entbindet direkt vor Ort: Der Felsen wurde später als „Geburtsstein“ bekannt und ist bis heute eine Touristenattraktion in Hirado.
 
-Der Vater, Zheng Zhilong, war nicht anwesend. Dieser Chinese aus Nan'an in Fujian baute zu dieser Zeit sein Seeimperium auf: offiziell Kaufmann, in Wirklichkeit Anführer einer der größten Piratenorganisationen Ostasiens. Er kontrollierte die Schifffahrtsrouten von der chinesischen Küste bis nach Nagasaki in Japan, und sogar die Niederländische Ostindien-Kompanie erlitt 1633 in der [Schlacht in der Liaoluo-Bucht](/de/history/taiwan-maritime-trade-history/) eine vernichtende Niederlage gegen ihn.
+Der Vater des Kindes, Zheng Zhilong, war nicht anwesend. Dieser Chinese aus Nan'an (Fujian) war zu dieser Zeit damit beschäftigt, sein Seemacht-Imperium aufzubauen: Er war zwar Händler, aber faktisch einer der Anführer der größten Piratengruppen Ostasiens. Er kontrollierte die Schifffahrtsrouten von der chinesischen Küste bis nach Nagasaki (Japan); selbst die Niederländische Ostindien-Kompanie erlitt 1633 in der [Schlacht in der Bucht von Liaoluo](/de/history/taiwan-maritime-trade-history/) eine vernichtende Niederlage gegen ihn.
 
-Fukumatsu verbrachte sieben sorgenfreie Kindheitsjahre in Hirado. 1631 holte ihn sein Vater nach Anping in Fujian zurück und benannte ihn in Zheng Sen um. Ein in Japan aufgewachsenes Kind wurde plötzlich in das chinesische Kaiserliche Prüfungssystem geworfen – und passte sich erstaunlich gut an. 1638 bestand er die Xiucai-Prüfung, 1644 trat er in die kaiserliche Akademie in Nanjing ein und wurde Schüler des großen konfuzianischen Gelehrten Qian Qianyi aus Jiangnan. Qian gab ihm zur Ermutigung den Höflichkeitsnamen „Da Mu“.
+Fukumatsu verbrachte sieben unbeschwerte Jahre seiner Kindheit in Hirado. Im Jahr 1631 holte ihn sein Vater nach Anping (Fujian) zurück, wo er den Namen Zheng Sen erhielt. Ein in Japan aufgewachsenes Kind wurde plötzlich in das chinesische Prüfungssystem (Keju) geworfen: Er passte sich überraschend gut an. 1638 bestand er die Prüfung zum Xiucai, trat 1644 in das Guozijian in Nanjing ein und wurde Schüler des großen Gelehrten Qian Qianyi aus der Region Jiangzhe. Um diesen Schüler zu ermutigen, gab Qian Qianyi ihm das Pseudonym „Damu“.
 
-Hätte das Ming-Reich nicht sein Ende gefunden, wäre Zheng Sen vielleicht ein unbedeutender Beamter geworden, ohne Spuren in der Geschichte zu hinterlassen.
+Hätte die Ming-Dynastie nicht das Ende gefunden, wäre Zheng Sen vielleicht ein einfacher Beamter geworden, der in der Geschichte keine Spuren hinterlassen hätte.
 
-## Vom Gelehrten zum Krieger: Ein zerbrochenes Reich, eine zerstörte Familie
+## Vom Gelehrten zum Krieger: Der Untergang einer Ära
 
-1664 brach alles zusammen. Li Zicheng eroberte Peking, Kaiser Chongzhen erhängte sich. Die Südlichen Ming errichteten in Fuzhou eine Exilregierung, Kaiser Longwu bestieg den Thron – gestützt auf die militärische Macht und das Vermögen von Zheng Zhilong.
+1644 brach alles zusammen. Li Zicheng eroberte Peking, und der Kaiser Chongzhen nahm sich das Leben. In Fuzhou wurde eine Exilregierung der Südlichen Ming gegründet, und der Kaiser Longwu bestieg den Thron – gestützt auf die militärische Macht und den Reichtum von Zheng Zhilong.
 
-Kaiser Longwu schätzte den jungen Zheng Sen außerordentlich, verlieh ihm den kaiserlichen Familiennamen „Zhu“ und benannte ihn in „Chenggong“ (Erfolg) um. Fortan nannte er sich „Guoxing Chenggong“ (Der mit dem kaiserlichen Namen Erfolg), ein Titel, den er sein Leben lang behielt: Daher stammt die Bezeichnung „Guoxingye“ (Herr des kaiserlichen Namens), die im Westen als **Koxinga** (nach der Hokkien-Aussprache) bekannt wurde und unter der er in der internationalen Geschichtsschreibung am weitesten verbreitet ist.
+Kaiser Longwu schätzte den jungen Zheng Sen sehr, verlieh ihm das kaiserliche Familiennamen „Zhu“ und gab ihm den Namen „Cheng-gong“ (Erfolg). Von da an nannte er sich selbst „Guoxing Cheng-gong“ (der Erfolgreiche mit dem kaiserlichen Nachnamen), ein Name, den er zeitlebens beibehielt: Dies ist der Ursprung des Titels „Koxinga“. Die westliche Welt übernahm die Min-nanische Aussprache und schrieb ihn als _Koxinga_, was zu seinem bekanntesten Namen in der internationalen Geschichtsschreibung wurde.
 
-Doch Zheng Zhilong hatte andere Pläne. 1646 rückten Qing-Truppen nach Fujian vor. Der aus der Piraterie stammende Vater nahm das leere Versprechen der Qing an, zum „Generalgouverneur von Fujian und Guangdong“ ernannt zu werden, und kapitulierte mit seinen Truppen. Koxingas Bitten blieben erfolglos. Er ging in den Konfuzius-Tempel von Nan'an, verbrannte seine Gelehrtenroben, weinte vor dem Konfuzius-Bildnis und schwor: „Früher war ich ein Schüler, jetzt bin ich ein einsamer Minister. Gehen und Bleiben, jeder geht seinen Weg. Ich lege feierlich die Gelehrtenroben ab und bitte den Ersten Lehrer um Zeugnis.“ (Zitat aus _Taiwan Waiji_)
+Doch Zheng Zhilong hatte andere Pläne. 1646 marschierten Qing-Truppen nach Fujian ein. Der Piratenvater akzeptierte das leere Versprechen des kaiserlichen Hofes auf eine Gouverneursposition und kapitulierte mit seinen Truppen. Zheng Cheng-gong konnte ihn nicht umstimmen. Er betrat den Konfuzius-Tempel in Nan'an, verbrannte seine Gelehrtenrobe und schwor unter den Ahnen des Konfuzius: „Einst war ich ein Kind, nun bin ich ein einsamer Untertan; ob ich folge oder gehe, jeder folgt seinem eigenen Weg. Ich verabschiede mich von der Gelehrtenkleidung und bitte den Meister um Zeugenschaft.“ (aus _Taiwan Waiji_)
 
-Er warf den Pinsel hin und griff zur Waffe – mit zweiundzwanzig Jahren.
+Mit 22 Jahren tauschte er die Feder gegen das Schwert.
 
-Ein noch grausamerer Schlag folgte. Im Frühjahr 1647 eroberten Qing-Truppen die Heimat der Zhengs, Anping. Koxingas Mutter Tagawa – jene japanische Frau, die ihn auf dem Felsen am Senrigahama geboren hatte – weigerte sich, ihrem Mann in die Kapitulation zu folgen. Als die Stadt fiel, nahm sie sich das Leben.
+Ein noch grausameres Schicksal folgte. Im Frühjahr 1647 drangen Qing-Truppen in die Heimatstadt der Familie Zheng, Anping, ein. Zheng Cheng-gongs Mutter, Tagawa – die japanische Frau, die ihn auf den Felsen von Qianlibi geboren hatte –, weigerte sich, ihrem Mann zu folgen und sich der Qing zu unterwerfen. Als die Qing die Stadt einnahmen, nahm sie sich das Leben.
 
-Dieses Trauma wurde der Kernbrennstoff für Koxingas sechzehnjährigen Kampf gegen die Qing.
+Dieses Trauma wurde zum zentralen Antrieb für Zheng Cheng-gongs 16-jährigen Widerstand gegen die Qing.
 
-## Seeimperium: Die Kriegsmaschinerie mit Xiamen als Hauptstadt
+## Das Seemacht-Imperium: Eine Kriegsmaschine mit Hauptstadt Xiamen
 
-Koxinga erbte die Seemacht seines Vaters, doch der Anfang war schwierig. Sein erster Feind war nicht die Qing-Armee, sondern die eigene Sippe. Am Mittsommerfest 1650 lockte er seinen Onkel Zheng Lian nach Xiamen, ermordete ihn unvorbereitet und riss Xiamen und Kinmen an sich. Zheng Lians älterer Bruder Zheng Cai wagte bei der Nachricht nicht, Widerstand zu leisten, und übergab kampflos die Befehlsgewalt.
+Zheng Cheng-gong erbte die maritime Macht seines Vaters, doch der Anfang war schwierig. Sein erster Feind war nicht die Qing-Armee, sondern seine eigene Verwandtschaft. Während des Mittherbstfestes 1650 plante er einen Besuch bei seinem Onkel Zheng Lian in Xiamen, tötete ihn jedoch überraschend, um Xiamen und Kinmen als Stützpunkte zu sichern. Zheng Lians Bruder, Zheng Cai, wagte keinen Widerstand und übergab friedlich das militärische Kommando.
 
-Das Zheng-Seeimperium war nicht nur militärische Macht: Es war eines der größten Schmuggelhandelsnetzwerke Ostasiens. Die Zhengs kontrollierten die Schifffahrtsrouten von der Küste Fujians über Nagasaki in Japan bis nach Südostasien, erhoben „Seesteuern“ von vorbeifahrenden Handelsschiffen und erzielten jährliche Einnahmen in Millionenhöhe. Die Taiwan-Niederlassung der VOC berichtete mehrfach, die Flotte der Zheng-Armee übersteige bei weitem die gesamte Marinekraft der VOC in Asien. Dieses Modell, Handel zur Finanzierung des Krieges und Krieg zum Schutz des Handels zu nutzen, ermöglichte es Koxinga, über zehn Jahre lang ohne festes Territorium eine riesige Armee zu unterhalten.
+Das maritime Imperium der Zheng-Familie war nicht nur eine militärische Macht: Es war eines der größten Schmuggelnetzwerke Ostasiens. Die Familie kontrollierte die Handelsrouten von der Küste Fujians bis nach Nagasaki und Südostasien, erhob „Seeweg-Steuern“ von vorbeifahrenden Handelsschiffen und erzielte jährliche Einnahmen in Millionenhöhe. Die taiwanesische Abteilung der VOC berichtete mehrfach, dass die Flotte von Zheng die gesamte asiatische Marinekapazität der VOC weit übertraf. Dieses Modell – Krieg durch Handel finanzieren und Handel durch Krieg schützen – ermöglichte es Zheng Cheng-gong, zehn Jahre lang eine gewaltige Armee ohne festes Territorium zu unterhalten.
 
-In den folgenden zehn Jahren lieferte er sich mit der Qing-Armee an der Küste Fujians mithilfe seiner Seeüberlegenheit ein ständiges Hin und Her. 1651–1652 siegte die Zheng-Armee nacheinander bei Cizao, Qianshan, Xiaoyingling und Jiangdongqiao. In der Schlacht von Jiangdongqiao nutzte Koxinga seine Kenntnis des Geländes in Süd-Fujian, legte einen Hinterhalt an der Brücke und fügte dem Qing-Hauptkommandanten Chen Jin eine schwere Niederlage zu, woraufhin er Zhangzhou fast ein halbes Jahr lang belagerte. Das Elend in der Stadt wurde vom Qing-Fujian-Gouverneur Wang Yingyuan aufgezeichnet: „Jeder Scheffel Reis kostete bis zu 550 Tael, Graswurzeln, Baumblätter, Ratten, Spatzen, Ochsen und Pferde wurden restlos aufgegessen, darauf folgte Menschenfleisch. Vater und Sohn aßen sich gegenseitig, monatelang stieg in keinem Haus Rauch auf.“ (Aus Wang Yingyuans Bericht)
+In den folgenden zehn Jahren lieferte er sich mit der Qing-Armee an der Küste Fujians wiederholte Kämpfe, wobei er seine maritime Überlegenheit nutzte. Zwischen 1651 und 1652 errang die Zheng-Armee Siege in Cizao, Qianshan, Xiaoyingling und Jiangdongqiao. In der Schlacht von Jiangdongqiao nutzte Zheng Cheng-gong seine Ortskenntnis der Min-nan-Region, legte einen Hinterhalt an einer Brücke und besiegte den Qing-General Chen Jin, woraufhin er Zhangzhou für ein halbes Jahr belagerte. Die entsetzlichen Zustände in der Stadt wurden vom Qing-Inspektor Wang Yingyuan dokumentiert: „Der Preis für Reis stieg auf 550 Liang pro Stein; Wurzeln, Blätter, Ratten, Vögel, Rinder und Pferde wurden bis auf den letzten Rest verzehrt, gefolgt von Menschenfleisch. Vater und Sohn aßen einander; über einen Monat lang brannte kein Feuer in den Küchen.“ (aus dem Bericht von Wang Yingyuan)
 
-Doch der Sieg war keine Gerade. Ende 1652 griff der berühmte Qing-General Jin Li mit einer Zehntausend-Mann-Armee an, durchschaute Koxingas immergleiche Hinterhaltstaktik in Jiangdong. Im Chaos starben fünf Admiräle und Garnisonskommandanten der Zheng-Armee. 1653 in der Schlacht von Haicheng begab sich Koxinga persönlich an die Front, um seine Truppen anzufeuern, und geriet beinahe unter Artilleriefeuer: Erst als er erkannte, dass die Qing das Pulver verschossen hatten, nutzte er deren Flussüberquerung zu einem Feuergegenangriff und rettete so seine Basis.
+Doch der Sieg verlief nicht geradlinig. Ende 1652 startete der berühmte Qing-General Jin Li eine Gegenoffensive mit zehntausend Mann und durchschaute Zheng Cheng-gongs Hinterhaltstaktik in Jiangdong. In den Kämpfen fielen fünf Admirale und Generäle der Zheng-Armee. In der Schlacht von Haicheng 1653 befand sich Zheng Cheng-gong persönlich an der Frontlinie, um seine Truppen zu motivieren, wobei er fast unter Beschuss geriet. Er konnte seinen Stützpunkt nur retten, indem er erkannte, dass die Munition der Qing erschöpft war, und während deren Flussüberquerung mit einem Brandangriff zurückschlug.
 
-Kaiser Shunzhi sandte zweimal Gesandte, um ihn als „Gong von Haicheng“ zu ennobeln – Koxinga lehnte ab. Verhandlungen scheiterten wiederholt.
+Der Kaiser Shunzhi sandte zweimal Gesandte, um ihn zum „Herzog von Haicheng“ zu ernennen, was Zheng Cheng-gong jedoch ablehnte. Friedensverhandlungen scheiterten erneut.
 
-### Die Schlacht um Nanjing: Der Moment, dem die Wende am nächsten war
+### Die Schlacht um Nanjing: Der Moment der größten Chance
 
-Die Nanjing-Schlacht 1659 war der Moment, in dem Koxinga der Neuordnung der Geschichte am nächsten kam. Er sammelte seine Marineelite, stieß vom Meer her in den Jangtse vor, eroberte nacheinander Küstenstädte wie Zhenjiang und rückte direkt auf die ehemalige Hauptstadt der Südlichen Ming, Nanjing, vor.
+Die Schlacht um Nanjing im Jahr 1659 war der Moment, in dem Zheng Cheng-gong die Geschichte am ehesten hätte umschreiben können. Er versammelte seine maritime Elite, griff den Jangtsekiang über den Seeweg an und eroberte Küstenstädte wie Zhenjiang, bis er die ehemalige Hauptstadt der Südlichen Ming, Nanjing, erreichte.
 
-Panik breitete sich bis in die Qing-Hauptstadt aus. Ein französischer Missionar notierte 1671, mandschurische Adlige hätten zeitweise erwogen, Peking aufzugeben und in den Nordosten zurückzukehren. Ein Qing-Beamter in Peking schrieb an seine Familie in Nanjing: „Alle Nachrichten und Kommunikation aus Nanjing sind abgebrochen“, Koxingas „Eiserne Armee sei dem Gerücht nach unbesiegbar“, die Familie solle sich darauf vorbereiten, zu Koxingas Truppen überzulaufen – er selbst bereite seinen Überlauf vor. Koxingas Truppen fingen diese Briefe ab.
+In der Qing-Hauptstadt breitete sich Panik aus. Ein französischer Missionar notierte 1671, dass die Mandschu-Aristokratie kurzzeitig erwog, Peking aufzugeben und die Hauptstadt zurück in den Nordosten zu verlegen. Ein Beamter in Peking schrieb seiner Familie in Nanjing, dass „alle Nachrichten und Kommunikationen aus Nanjing unterbrochen seien“ und das Gerücht über Zheng Cheng-gongs „unbesiegbare Eisenarmee“ verbreitet sei; er forderte seine Familie auf, sich der Zheng-Armee anzuschließen – er selbst bereitete bereits seine Flucht vor. Die Truppen von Zheng Cheng-gong beschlagnahmten diese Briefe.
 
-Doch Koxinga beging einen fatalen strategischen Fehler. Er wollte den Ruhm seines Vaters in der Schlacht von Liaoluo wiederholen, in der eine einzige Entscheidungsschlacht das Schicksal besiegelt hatte, und bestand auf einer großen Feldschlacht, statt die Verwirrung für einen schnellen Sturm auf die Stadt zu nutzen. Die Belagerung von Nanjing dauerte fast drei Wochen – begonnen am 24. August –, doch die Zheng-Armee vermochte den Einschluss nicht zu vollenden, sodass die Qing Nachschub und Verstärkung erhielten. Als die Qing-Kavallerie aus der Stadt ausbrach, brach die Zheng-Armee zusammen und floh auf die Schiffe.
+Doch Zheng Cheng-gong beging einen fatalen strategischen Fehler. Er wollte den Ruhm seines Vaters in der Schlacht von Liaoluo wiederholen und bestand darauf, auf eine entscheidende große Entscheidungsschlacht zu warten, anstatt die Verwirrung für einen schnellen Sturm auf die Stadt zu nutzen. Nanjing wurde fast drei Wochen lang belagert (ab dem 24. August), doch es gelang der Zheng-Armee nicht, den Ring vollständig zu schließen, sodass die Qing-Truppen Nachschub und Verstärkung erhielten. Als die Kavallerie der Qing aus der Stadt ausbrach, floh die Zheng-Armee zurück auf ihre Schiffe.
 
-Als Koxinga jene abgefangenen Briefe las, mag er begonnen haben, seine Zögerlichkeit zu bereuen. Doch es war zu spät.
+Nachdem er die abgefangenen Briefe gelesen hatte, bereute Zheng Cheng-gong vermutlich seine Verzögerung. Doch es war zu spät.
 
-Nach dem Rückzug nach Xiamen erließ die Qing die „Küstenverlegungsanordnung“, zwang alle Bewohner innerhalb von dreißig Meilen an der Küste ins Landesinnere, brannte Häuser und Schiffe nieder und schnitt damit die Versorgung der Zheng-Armee vollständig ab. Der südostchinesische Küstenstreifen wurde zur verbrannten Erde. Koxinga brauchte eine neue Basis, sonst würde sein Seeimperium in der Blockade ersticken.
+Nach seinem Rückzug nach Xiamen ordnete die Qing-Dynastie das „Verbot der Küstenlinie“ an: Die Bewohner innerhalb eines Radius von dreißig Li wurden gezwungen, ins Landesinnere umzusiedeln; Häuser und Schiffe wurden verbrannt, um jegliche Versorgung der Zheng-Armee zu unterbinden. Die südöstliche Küste wurde zur Einöde. Zheng Cheng-gong benötigte einen neuen Stützpunkt, sonst würde sein Seemacht-Imperium durch die Blockade ersticken.
 
 ## Neun Monate: Von der Landung zur Staatsgründung
 
-1659 entkam ein Mann namens He Bin von den Niederländern nach Xiamen, brachte eine Karte Taiwans und einen Vorschlag mit: Taiwan erobern.
+1659 floh ein Mann namens He Bin von den Niederländern nach Xiamen und brachte eine Karte von Taiwan sowie einen Vorschlag mit: Taiwan zu erobern.
 
-Koxingas Motiv war pragmatisch: das Nahrungsmittelproblem. Doch sein letztes Ultimatum an die Niederländer strotzte nur so vor imperialer Sprache: „Taiwan gehört seit alters her zu China, die Niederländer wurden nur geduldet, vorübergehend zu bleiben. Nun braucht China diesen Ort, die fremden Eindringlinge haben gefälligst Platz zu machen.“ (Nach niederländischen Quellen)
+Zheng Cheng-gongs Motivation war pragmatisch: die Nahrungsmittelversorgung. Doch sein Ultimatum an die Niederländer war in imperialer Sprache verfasst: „Taiwan gehört seit altersheren zu China; die Niederländer sind lediglich geduldet. Nun benötigt China dieses Land, und fremde Eindringlinge sollten Platz machen.“ (aus niederländischen Dokumenten)
 
-Am 23. März 1661 stach die Zheng-Armee von der Liaoluo-Bucht in Kinmen in See. Vierhundert Segelschiffe transportierten etwa 25.000 Soldaten über die Taiwanstraße, passierten den flachen Fahrkanal von Luermen, den die Niederländer nicht kannten, und erreichten Tainan direkt.
+Am 23. März 1661 stach die Zheng-Flotte von der Bucht von Liaoluo auf Kinmen in See. Vierhundert Schiffe mit etwa 25.000 Soldaten überquerten die Taiwanstraße, nutzten eine den Niederländern unbekannte seichte Wasserstraße bei Luyuan und erreichten direkt Tainan.
 
-Der [Widerstand der Niederländer](/de/history/dutch-spanish-and-koxinga-era/) war weit hartnäckiger als erwartet. Am Landungstag, nachdem die Zheng-Armee den unbekannten flachen Kanal passiert hatte, griffen drei niederländische Kriegsschiffe an: Sie versenkten mehrere Segelschiffe, doch das Flaggschiff _Hector_ explodierte im Gefecht, als Kanonenfeuer das Pulvermagazin entzündete, und die Niederländer verloren die Seehoheit.
+[Der niederländische Widerstand](/de/history/dutch-spanish-and-koxinga-era/) war weita viel zäher als erwartet. Am Tag der Landung, nachdem die Zheng-Truppen durch die geheime Passage gekommen waren, griffen drei niederländische Kriegsschiffe ein: Sie versenkten mehrere Segelschiffe, doch das Flaggschiff _Hector_ explodierte während des Kampfes aufgrund eines Munitionsbrandes und sank, wodurch die Niederländer die Seeherrschaft verloren.
 
-Die Garnison von Fort Provintia (Chikanlou) bestand nur aus 140 Mann und kapitulierte nach vier Tagen. Fort Zeelandia war eine andere Sache: Diese mehrmauerige europäische Festung wurde von 905 niederländischen Soldaten mit zahlreichen Geschützen verteidigt. Koxingas eiserne Schuppenpanzer und Blankwaffen forderten vor der Artillerie einen furchtbaren Blutzoll. Die Belagerung dauerte volle neun Monate.
+Die Verteidigung von Fort Provintia (Chihkan Tower) bestand nur aus 140 Mann und kapitulierte innerhalb von vier Tagen. Doch Fort Zeelandia war eine andere Angelegenheit: Diese europäische Festung mit mehrstöckigen Mauern wurde von 905 niederländischen Soldaten verteidigt und war schwer mit Kanonen bestückt. Die Schuppenpanzer und Nahkampfwaffen der Zheng-Armee zahlten einen hohen Preis gegenüber der Artillerie. Die Belagerung dauerte volle neun Monate.
 
-In diesen neun Monaten war der größte Feind der Zheng-Armee nicht der Niederländer, sondern die Krankheit. Von 25.000 Soldaten fielen rund 12.500 während der Belagerung durch Krankheit oder Desertion aus – ein Verlust von 50 %. Eine niederländische Entsatzflotte von 12 Schiffen mit 700 Seeleuten aus Batavia wurde ebenfalls in der Seeschlacht vernichtet: 1 Kriegsschiff sank, 2 wurden aufgegeben, 3 gekapert.
+In diesen neun Monaten war der größte Feind der Zheng-Armee nicht die niederländische Armee, sondern Krankheiten. Von den 25.000 Soldaten gingen etwa 12.500 während der Belagerung durch Krankheit oder Flucht verloren – eine Verlustrate von bis zu 50 %. Eine niederländische Verstärkungsflotte mit 12 Schiffen und 700 Matrosen aus Batavia wurde ebenfalls in einer Seeschlacht zerschlagen: Ein Kriegsschiff sank, zwei wurden aufgegeben, drei wurden gefangen genommen.
 
-Am 1. Februar 1662 unterzeichnete Coyett endlich die Kapitulationsurkunde. Die Niederländer beendeten ihre 38-jährige Kolonialherrschaft über Taiwan.
+Am 1. Februar 1662 unterzeichnete Coyett schließlich den Kapitulationsvertrag. Die niederländische Kolonialherrschaft in Taiwan endete nach 38 Jahren.
 
-Koxinga verkündete die „Gründung des Staates und Errichtung der Familie“, errichtete die Präfektur Chengtian, machte Dayuan (das heutige Tainan) zur Hauptstadt, setzte eine Präfektur und zwei Kreise (Tianxing, Wannian) ein und führte das Tuntian-System ein – die Armee baute vor Ort an, um sich selbst zu versorgen. Er übernahm chinesische Verwaltungsstrukturen, Steuersysteme und das Kaiserliche Prüfungssystem und unterhielt gleichzeitig das Seehandelsnetz.
+Zheng Cheng-gong verkündete die „Gründung des Staates“ und errichtete die Präfektur Chengtian mit Daoyuan (heute Tainan) als Hauptstadt. Er schuf zwei Kreise (Tianxing, Wannian) und führte das System der Militärkolonisation (_tuntian_) ein – die Armee kultivierte das Land vor Ort, um sich selbst zu versorgen. Er führte chinesische Verwaltungssysteme, Steuersysteme und die Beamtenprüfungen ein und unterhielt gleichzeitig sein maritimes Handelsnetzwerk.
 
-Doch das „Königreich Tungning“ umfasste nicht nur Taiwan. Laut Forschung des Nationalmuseums für Taiwan-Geschichte (NMTH) gehörten zum Herrschaftsgebiet der Zhengs bei der Gründung noch die Inseln Kinmen, Xiamen, Tongshan und Nanao an der Küste von Fujian und Guangdong; Taiwan war die Erweiterung des Königreichs, nicht sein Gesamtes. Nominell wurde weiterhin die Ära des Yongli-Kaisers der Südlichen Ming verwendet, man druckte eigenständig den „Großen Ming Zhongxing Yongli Datong-Kalender“ – mit dem Zusatz „Zhongxing“ (Wiederaufblühen), um die Fortsetzung der Ming-Orthodoxie und den Willen zur Wiederherstellung des Ming-Reiches zu betonen. Ein Exemplar des Yongli-Datong-Kalenders von 1677 wird bis heute in der Bodleian Library der Universität Oxford aufbewahrt und zeugt von den Handelsbeziehungen, als die britische Ostindien-Kompanie in der Ära von Koxingas Sohn Zheng Jing eingeladen wurde, eine Faktorei in Taiwan zu errichten.
+Doch das Territorium des „Dongning-Königreichs“ beschränkte sich nicht nur auf Taiwan. Laut Untersuchungen des Taiwan History Museum umfasste das Reich zu Beginn auch Inseln wie Kinmen, Xiamen, Tongshan und Nan'ao an der Küste von Fujian und Guangdong; Taiwan war eine Erweiterung des Reiches, nicht dessen gesamter Umfang. Formal respektierte er weiterhin die Ära des Yongli-Kaisers der Südlichen Ming, druckte jedoch seine eigene Kalenderform „Große Ming Wiederherstellung Yongli Großer Kalender“ – das Hinzufügen von „Wiederherstellung“ betonte den Willen, die rechtmäßige Ming-Tradition fortzuführen und das Haus Ming wiederherzustellen. Ein Exemplar des Kalenders aus dem Jahr 1677 befindet sich heute in der Bodleian Library der Universität Oxford und zeugt von den Handelsbeziehungen zur britischen Ostindien-Kompanie, die eingeladen worden war, ein Handelshaus auf Taiwan zu errichten.
 
-Dieser auf Taiwan zentrierte Seestaat eröffnete die [21-jährige Herrschaft der drei Ming-Zheng-Generationen](/de/history/dutch-spanish-and-koxinga-era/) (das NMTH definiert sie als 21 Jahre), bis er 1683 von der Qing-Armee vernichtet wurde.
+Diese auf Taiwan zentrierte maritime Macht leitete die 21-jährige Herrschaft der [dritten Generation der Ming-Cheng-Dynastie](/de/history/dutch-spanish-and-koxinga-era/) ein (vom Taiwan History Museum auf 21 Jahre festgelegt), bis sie 1683 von den Qing-Truppen erobert wurde.
 
-## Die ausgelassene Seite: Die Menschen unter ihren Füßen
+## Die ausgelassene Seite: Die Menschen unter seinen Füßen
 
-In der Erzählung vom „heiligen König der Erschließung Taiwans“ verschwindet eine Gruppe von Menschen fast vollständig.
+In der Erzählung vom „Heiligen König der Erschließung Taiwans“ verschwindet eine Gruppe fast vollständig.
 
-Als die Zheng-Armee in Taiwan landete, bewohnten mehrere Hunderttausend [Ureinwohner](/de/history/indigenous-peoples-history-and-naming-movement/) die Insel. Die Ming-Zheng-Regierung führte das Tuntian-System ein, große Mengen chinesischer Einwanderer strömten herein, das Land der Ureinwohner wurde systematisch requiriert. Nach niederländischen und Qing-Aufzeichnungen lassen sich die Todesopfer durch die Unterwerfung der Ureinwohnerstämme in der Ming-Zheng-Zeit nicht genau beziffern, doch allein während der Belagerungskämpfe starben über 2.200 Ureinwohner in den Auseinandersetzungen.
+Als die Zheng-Armee in Taiwan landete, lebten dort bereits Hunderttausende von [indigenen Völkern](/de/history/indigenous-peoples-history-and-naming-movement/). Die Ming-Cheng-Regierung setzte das System der Militärkolonisation durch, woraufhin massenhaft chinesische Migranten einströmten und das Land der Indigenen systematisch enteignet wurde. Nach niederländischen und Qing-Aufzeichnungen ist die genaue Zahl der Opfer durch Kämpfe mit indigenen Stämmen schwer zu beziffern, doch allein während der Belagerung starben über 2.200 Indigene in den Konflikten.
 
-Koxinga wird als „Erschließer Taiwans“ gefeiert, doch für die Ureinwohner eröffnete er das erste Kapitel einer jahrhundertelangen Geschichte der Enteignung. Dieser Widerspruch wird bis heute nicht ausreichend diskutiert – der Yanping-Junwang-Schrein in Tainan floriert, landesweit finden in 63 Heiligtümern des heiligen Erschließungskönigs alljährlich Zeremonien statt, doch die Diskussion über die koloniale Gewalt der Ming-Zheng-Zeit bleibt am Rand.
+Zheng Cheng-gong wird als „Erschließer Taiwans“ bezeichnet, doch für die indigenen Völker markierte er den Beginn einer langen Geschichte des Landverlusts. Dieser Widerspruch wird bis heute nicht ausreichend diskutiert – während der Schrein des Prinzen von Yanping in Tainan hoch verehrt wird und 63 Tempel des „Heiligen Königs“ in ganz Taiwan jährliche Zeremonien abhalten, bleibt die Erzählung über die koloniale Gewalt der Ming-Cheng-Zeit am Rande der Geschichtsschreibung.
 
-## Siebenunddreißig Jahre: Ein Tod ohne Antwort
+## 37 Jahre: Ein Tod ohne Antworten
 
-Fünf Monate nach der Staatsgründung, am 23. Juni 1662, starb Koxinga in Anping einen plötzlichen Tod. Er war siebenunddreißig.
+Fünf Monate nach der Staatsgründung, am 23. Juni 1662, starb Zheng Cheng-gong in Anping. Er war 37 Jahre alt.
 
-Die Todesursache ist bis heute ungeklärt. Offiziell heißt es, er sei an einer akuten Krankheit gestorben. Volkserzählungen sind dramatischer – er habe erfahren, dass sein Sohn Zheng Jing in Xiamen eine Affäre mit der Amme gehabt und ein uneheliches Kind gezeugt habe, woraufhin er vor Wut „mit den Füßen stampfte, sich die Hände rieb, bis er sich die Finger abbiss, heulte und starb“. Wissenschaftler vermuten Malaria oder einen psychischen Zusammenbruch.
+Die Todesursache bleibt ein Rätsel. Offizielle Aufzeichnungen sprechen von einer plötzlichen Krankheit. Volkslegenden sind dramatischer: Es heißt, er habe erfahren, dass sein Sohn Zheng Jing in Xiamen eine Affäre mit einer Amme hatte und einen unehelichen Sohn geboren habe; vor Zorn habe er „auf den Boden gestampft, sich die Hände gerieben, auf seine Finger gebissen und unter lautem Klagen sein Leben gelassen“. Einige Gelehrte vermuten Malaria oder einen psychischen Zusammenbruch.
 
-Kurz vor seinem Tod plante er eine noch größere Unternehmung: die Invasion der spanisch kolonialisierten philippinischen Insel Luzon, um das Massaker an Chinesen dort zu rächen (das vierte chinesische Massaker, 1662). Hätte er zehn Jahre länger gelebt, wäre die Geschichte Südostasiens vielleicht völlig anders verlaufen.
+Vor seinem Tod plante er etwas noch Größeres: die Invasion der spanisch kolonialisierten Insel Luzon (Philippinen), um Rache für die dortigen Massaker an Chinesen zu nehmen (das vierte chinesische Massaker von 1662). Hätte er zehn Jahre länger gelebt, hätte sich die Geschichte Südostasiens vielleicht völlig verändert.
 
-Doch er lebte nicht länger. Zheng Jing trat die Nachfolge an, die Ming-Zheng-Dynastie hielt noch einundzwanzig Jahre, bis 1683 Shi Lang – jener General, der einst Koxingas Vater und Bruder ermorden ließ – die Qing-Armee zur Vernichtung führte.
+Doch das tat er nicht. Nach der Thronfolge von Zheng Jing hielt das Ming-Cheng-Reich noch 21 Jahre stand, bis es 1683 von Shi Lang – dem ehemaligen Verräter, der einst den Vater und Bruder von Zheng Cheng-gong getötet hatte – mit Qing-Truppen erobert wurde.
 
-## Vier Regime, vier Koxingas
+## Vier Regime, vier Versionen von Zheng Cheng-gong
 
-Am nachdenklichsten ist, wie Koxinga nach seinem Tod immer wieder umgeschrieben wurde.
+Am faszinierendsten ist das Schicksal von Zheng Cheng-gong, das nach seinem Tod immer wieder umgeschrieben wurde.
 
-Die **Qing-Dynastie** nannte ihn „Zheng Chenggong“ – der Name selbst war bereits eine politische Operation. Er nannte sich zeitlebens „Zhu Chenggong“ (der vom Kaiser verliehene kaiserliche Name), die Qing erkannten die Legitimität der Südlichen Ming nicht an und setzten seinen Geburtsnamen gewaltsam wieder ein. Er war ein Rebell, ein Seeräuber.
+Die **Qing-Dynastie** nannte ihn „Zheng Cheng-gong“ – dieser Name selbst war ein politisches Instrument. Er selbst nannte sich zeitlebens „Zhu Cheng-gong“ (wegen des kaiserlichen Nachnamens), doch die Qing erkannten die Legitimität der Südlichen Ming nicht an und zwangen ihm seinen Geburtsnamen auf. Für sie war er ein Rebell und ein Pirat.
 
-**Japan** entdeckte nach der Meiji-Restauration diesen „gemischtrassigen Helden“ neu. Chikamatsu Monzaemons Kabuki-Stück _Kokusenya Kassen_ (Die Schlachten des Coxinga, 1715) wird bis heute aufgeführt. Der Geburtsstein in Hirado wurde zur Touristenattraktion. Für Japan bewies Koxinga die Überlegenheit japanischen Blutes.
+**Japan** entdeckte diesen „gemischtrassigen Helden“ nach der Meiji-Restauration neu. Das Kabuki-Stück _Koxinga no Kassen_ (1715) von Chikamatsu Monzaemon wird bis heute aufgeführt. Der Geburtsstein in Hirado wurde zu einer Touristenattraktion. Für Japan war Zheng Cheng-gong ein Beweis für die Bedeutung japanischer Abstammung.
 
-Die **Nationalregierung** formte nach ihrem Umzug nach Taiwan Koxinga zum geistigen Vorläufer der „Rückeroberung des Festlands“ – ein historisches Vorbild für den Rückzug vom Festland nach Taiwan, um von der Insel aus die Rückeroberung zu planen. Der Yanping-Junwang-Schrein wurde 1963 im chinesischen Palaststil umgebaut (ursprünglich südlicher Fujian-Stil), sogar die Architektur selbst wurde politisch umgeschrieben.
+Die **Nationalregierung** gestaltete Zheng Cheng-gong nach ihrer Ankunft in Taiwan zum geistigen Vorreiter der „Rückeroberung des Festlands“ um – ein historisches Vorbild für jemanden, der vom Festland nach Taiwan zurückwich, um von der Insel aus eine Gegenoffensive zu planen. Der Schrein des Prinzen von Yanping wurde 1963 in einen chinesischen Palaststil umgebaut (ursprünglich im Min-nan-Stil), womit selbst die Architektur politisch umgeschrieben wurde.
 
-Das **zeitgenössische Taiwan** steht vor einer komplexeren Lage: Koxinga ist der Ausgangspunkt der chinesischen Einwanderungsgeschichte, aber auch der Ausgangspunkt der Enteignungsgeschichte der Ureinwohner. Ist er „Erschließer“ oder „Kolonisator“? Der Räucherrauch in den 63 Heiligtümern des heiligen Erschließungskönigs und die Forderungen der Ureinwohner nach transitionaler Gerechtigkeit koexistieren auf derselben Insel. Seit 2016 hält die „pluralistische Geschichtssicht“ zunehmend Einzug in die Schulbücher, Koxingas Kapitel besteht nicht mehr nur aus Heldenerzählung, sondern thematisiert auch die Landaneignung der Pingpu-Völker durch die Ming-Zheng-Regierung.
+Das **heutige Taiwan** sieht sich einer komplexeren Situation gegenüber: Zheng Cheng-gong ist sowohl der Ausgangspunkt der chinesischen Migrationsgeschichte als auch der Beginn der Landverlustgeschichte der indigenen Völker. War er ein „Erschließer“ oder ein „Kolonisator“? Der Glanz der 63 Tempel des „Heiligen Königs“ und die Forderungen der indigenen Bevölkerung nach Übergangsgerechtigkeit existieren auf derselben Insel nebeneinander. Seit 2016 halten „pluralistische Geschichtsbilder“ zunehmend Einzug in die Lehrbücher; Kapitel über Zheng Cheng-gong enthalten nicht mehr nur Heldenepos, sondern thematisieren auch die Enteignung des Landes der Plains-Indigenen durch das Ming-Cheng-Regime.
 
-Taiwanesische Historiker schlugen vor, „Zheng Chenggong“ in „Zhu Chenggong“ umzubenennen – schließlich verwendete er diesen Namen zeitlebens und nannte sich nie „Zheng“ – doch da „Zheng Chenggong“ bereits etabliert ist, lehnte das Tainaner Dokumentenkomitee ab.
+Taiwanische Historiker schlugen vor, seinen Namen offiziell als „Zhu Cheng-gong“ zu führen – schließlich nutzte er diesen Namen zeitlebens selbst und bezeichnete sich nie als „Zheng“ –, doch da sich der Name „Zheng Cheng-gong“ bereits fest etabliert hatte, wurde dies vom Literaturkomitee der Stadt Tainan nicht übernommen.
 
-Ein Mensch, dessen Name sogar vom Feind bestimmt wird, ist vielleicht das präziseste Abbild seines Schicksals. Er wurde in Japan geboren, galt aber nicht als Japaner; er wuchs in China auf, wählte aber einen Weg, der dem seines Vaters entgegengesetzt war; er gründete einen Staat in Taiwan, starb aber nach fünf Monaten. Siebenunddreißig Jahre, drei Heimatländer, keines gehörte ihm ganz.
+Dass einem Menschen sogar sein Name von seinen Feinden bestimmt wird, ist vielleicht das präziseste Sinnbild seines Schicksals. Er wurde in Japan geboren, galt aber nicht als Japaner; er wuchs in China auf, wählte aber einen Weg, der dem seines Vaters entgegenstand; er gründete einen Staat in Taiwan, starb aber bereits nach fünf Monaten. 37 Jahre, drei Heimatländer – keines davon gehörte ihm wirklich.
 
-Vierhundert Jahre später blickt die Bronzestatue Koxingas vor dem Yanping-Junwang-Schrein in Anping nach Westen – hin zu dem chinesischen Festland, das er ein Leben lang zurückerobern wollte, aber nie betrat. Und die Insel unter seinen Füßen brachte später Dinge hervor, die er sich nicht hatte vorstellen können.
+Im heutigen Anping (Tainan) blickt die Statue von Zheng Cheng-gong vor dem Schrein des Prinzen von Yanping nach Westen – in Richtung des chinesischen Festlands, das er sein Leben lang zurückerobern wollte, aber nie betrat. Und das Land unter seinen Füßen entwickelte sich später zu etwas, das er sich niemals hätte vorstellen können.
 
 ---
 
 ## Referenzen
 
-1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Umfassende englischsprachige akademische Quellen
-2. [Wikipedia: Belagerung von Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Militärische Details der Belagerung
-3. [Chinesische Wikipedia: Koxinga](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Chinesische Historiquellen
-4. [Nationales Kulturgedächtnis: Koxinga und Taiwan](https://memory.culture.tw/) — Offizielles digitales Archiv des Kulturministeriums
-5. [Institut für Taiwan-Geschichte der Academia Sinica](https://www.ith.sinica.edu.tw/) — Akademische Taiwan-Geschichtsforschung
-6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Princeton University Press, detailliertestes englischsprachiges Werk zur Belagerung von Fort Zeelandia
+1. [Wikipedia: Koxinga](https://en.wikipedia.org/wiki/Koxinga) — Zusammenfassende akademische Quellen auf Englisch
+2. [Wikipedia: Siege of Fort Zeelandia](https://en.wikipedia.org/wiki/Siege_of_Fort_Zeelandia) — Militärische Details zur Belagerung
+3. [Chinesisches Wikipedia: Zheng Cheng-gong](https://zh.wikipedia.org/wiki/%E9%84%AD%E6%88%90%E5%8A%9F) — Zitate aus chinesischen historischen Quellen
+4. [National Digital Memory: Zheng Cheng-gong und Taiwan](https://memory.culture.tw/) — Offizielles digitales Archiv des Kulturministeriums
+5. [Institut für Taiwan-Studien der Academia Sinica](https://www.ith.sinica.edu.tw/) — Akademische Forschung zur Geschichte Taiwans
+6. [Tonio Andrade, _Lost Colony: The Untold Story of China's First Great Victory over the West_](https://press.princeton.edu/books/paperback/9780691159577/lost-colony) — Erschienen bei Princeton University Press, das detaillierteste englische akademische Werk über die Belagerung von Fort Zeelandia
 7. [Frederick Coyett, _Neglected Formosa_](https://en.wikipedia.org/wiki/Neglected_Formosa) — Memoiren des letzten niederländischen Gouverneurs, Primärquelle
-8. [Chikamatsu Monzaemon, _Kokusenya Kassen_](https://www.kabuki21.com/kokusenyakassen.php) — Kabuki-Stück von 1715, japanische Perspektive auf Koxinga
-9. [Hirado Tourismusverband: Geburtsort Koxingas](https://www.hirado-net.com/) — Geburtsstein und historische Stätten in Hirado
-10. [Yanping-Junwang-Schrein – Kulturamt der Stadt Tainan](https://culture.tainan.gov.tw/) — Repräsentativster Koxinga-Kultort Taiwans
-11. [Wills, John E. Jr., "Maritime Asia, 1500-1800: The Interactive Emergence of European Domination"](https://www.jstor.org/) — Die Zheng-Familie im ostasiatischen Seehandelssystem
-12. [_Taiwan Waiji_](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Von Jiang Risheng, Primärquelle zum Schwur Koxingas beim Verbrennen der Gelehrtenroben
-13. [NMTH „Taiwan-Geschichte für Einsteiger“: 2-4 Königreich Tungning – die 21 Jahre der Zheng-Dynastie](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Offizielle Bildungsressource des Nationalmuseums für Taiwan-Geschichte
-14. [Großer Ming Yongli 31. Jahr Datong-Kalender (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Exponat der Bodleian Library Oxford, belegt Handelsbeziehungen der britischen Ostindien-Kompanie mit dem Königreich Tungning
+8. [Chikamatsu Monzaemon, „Koxinga no Kassen“](https://www.kabuki21.com/kokusenyakassen.php) — Kabuki-Stück von 1715, Zheng Cheng-gong aus japanischer Sicht
+9. [Tourismusverband Hirado: Geburtsort von Zheng Cheng-gong](https://www.hirado-net.com/) — Informationen zum Geburtsstein und historischen Stätten in Hirado
+10. [Schrein des Prinzen von Yanping – Kulturamt der Stadt Tainan](https://culture.tainan.gov.tw/) — Der repräsentativste Ort der Verehrung von Zheng Cheng-gong in Taiwan
+11. [Wills, John E. Jr., „Maritime Asia, 1500-1800: The Interactive Emergence of European Domination“](https://www.jstor.org/) — Die Familie Zheng im maritimen Handelssystem Ostasiens
+12. [„Taiwan Waiji“](https://zh.wikisource.org/wiki/%E8%87%BA%E7%81%A3%E5%A4%96%E7%B4%80) — Verfasst von Jiang Rishang, Primärquelle über das Verbrennen der Gelehrtenrobe
+13. [Taiwan History Museum „Einsteigerzentrum zur Taiwan-Geschichte“: 2-4 Das Dongning-Königreich – Die 21 Jahre der Zheng-Dynastie](https://ilhaformosa.nmth.gov.tw/home/zh-tw/02-4) — Offizielle Bildungsressource des Nationalen Museums für Taiwanische Geschichte
+14. [Großer Kalender des 31. Jahres der Yongli-Ära (1677)](https://digital.bodleian.ox.ac.uk/objects/2d355165-8334-44e2-b51e-3c37245bea93) — Sammlung der Bodleian Library der Universität Oxford, Zeugnis der Handelsbeziehungen zwischen der britischen Ostindien-Kompanie und dem Dongning-Königreich
