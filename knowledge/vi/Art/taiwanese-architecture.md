@@ -11,10 +11,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-04T19:33:05.360317+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-22T23:43:58.912614+00:00'
 ---
 
 # Kiến trúc Đài Loan: bản trường thi ba chiều nơi các nền văn hóa giao thoa
@@ -118,17 +118,18 @@ Trường Phép thuật Xanh thuộc Đại học Thành Công, hoàn thành nă
 
 Kiến trúc truyền thống của các dân tộc nguyên trú Đài Loan cũng được nhìn nhận lại trong bối cảnh này. Nhà đá phiến chưa bao giờ là một “lối sống cổ xưa không thân thiện với môi trường”, mà là một hệ thống thích ứng khí hậu bản địa cực kỳ tinh vi. Những năm gần đây, các nhà nghiên cứu và thiết kế bắt đầu hệ thống hóa tri thức kiến trúc của người Paiwan, Rukai, Puyuma cùng nhiều tộc người khác, tìm cách chuyển dịch trực giác nhiệt động lực học được tích lũy qua hàng nghìn năm này thành ngôn ngữ kiến trúc hiện đại. Các kiến trúc sư như Diêu Nhân Hỷ và Lâm Hữu Hàn cũng đang khám phá điểm nối giữa tính địa phương Đài Loan với ngôn ngữ toàn cầu trong thực hành riêng: không mô phỏng các bậc thầy ngoại quốc, cũng không sao chép máy móc biểu tượng truyền thống, mà xuất phát từ đất đai, khí hậu và lối sống của chính mình để tìm ra một ngôn ngữ kiến trúc chỉ có thể sinh trưởng tại Đài Loan.
 
-## Dư âm kiến trúc của một đảo quốc
+## Dư âm kiến trúc của một hòn đảo
 
-Đứng trên bất kỳ điểm cao nào tại thành phố Đài Bắc, người ta có thể đồng thời nhìn thấy thời gian kiến trúc của ba thế kỷ: những công sở gạch đỏ thời kỳ Nhật trị, bồn nước trên các chung cư thập niên 1970, tòa nhà văn phòng vách kính của thập niên 1990 và đường nét đốt tre cao 508 mét ở phía xa. Sự chồng lớp thời gian này hiện diện tại nhiều thành phố trên thế giới, nhưng phiên bản Đài Loan đặc biệt dày đặc, đặc biệt thiếu quy luật, đặc biệt giống những dấu vết còn lại sau khi một đảo quốc thử qua mọi thứ chỉ trong vài trăm năm ngắn ngủi.
+Đứng tại bất kỳ điểm cao nào ở thành phố Đài Bắc, bạn có thể cùng lúc nhìn thấy dòng chảy kiến trúc của ba thế kỷ: những tòa nhà gạch đỏ từ thời kỳ Nhật thuộc, những tháp nước trên sân thượng của các khu chung cư thập niên 1970, những tòa nhà văn phòng vách kính của thập niên 90, và xa xa là đường nét hình ống tre cao 508 mét. Sự chồng lấn của thời gian này tồn tại ở nhiều thành phố trên thế giới, nhưng phiên bản của Đài Loan đặc biệt dày đặc, đặc biệt không theo quy luật, và đặc biệt giống như những dấu vết để lại sau khi một hòn đảo đã thử nghiệm mọi thứ chỉ trong vài trăm năm ngắn ngủi.
 
-Matsunosuke Moriyama để lại ngữ pháp của đế quốc; Vương Đại Hoành mang về tinh thần kiến trúc hiện đại; Toyo Ito dùng 58 bức tường cong để khơi dậy tiềm năng của thợ thủ công Đài Loan; còn Hoàng Thanh Viễn nhắc nhở giữa những đồng lúa Nghi Lan rằng kiến trúc không chỉ là nơi che chắn, mà còn là phương thức thay đổi cách con người nhìn thế giới. Trong khi đó, giữa vùng núi sâu Vụ Đài, Bình Đông, Cựu Hảo Trà không còn người ở vẫn còn nguyên những phiến đá; bếp lửa đã nguội, nhưng người trong tộc nói rằng linh hồn tổ tiên nơi ấy chưa từng rời đi.
+Moriyama Matsunosuke (森山松之助) đã để lại ngữ pháp của đế quốc, Wang Da-hung (王大閎) mang về tinh thần kiến trúc hiện đại, Toyo Ito (伊東豊雄) đã dùng 58 bức tường cong để khai phá tiềm năng của những người thợ thủ công Đài Loan, còn Huang Sheng-yuan (黃聲遠) giữa những cánh đồng lúa ở Nghi Lan đã nhắc nhở chúng ta rằng kiến trúc không chỉ là sự che chắn, mà là cách thay đổi phương thức con người nhìn nhận thế giới. Và tại vùng núi sâu Wutai ở Bình Đông, trong một khu Hảo Trà cũ không còn người ở, những phiến đá vẫn còn đó, bếp lửa đã nguội lạnh, nhưng người dân tộc nói rằng tổ linh nơi ấy vẫn chưa rời đi.
 
-Lịch sử kiến trúc Đài Loan không phải một đường thẳng, mà giống nhiều dòng sông cùng hội tụ trên một vùng đất: đôi khi hòa quyện, đôi khi xung đột, nhưng chưa dòng nào hoàn toàn biến mất. Mỗi thời đại mang đến một ngôn ngữ kiến trúc mới; mỗi ngôn ngữ đều để lại trong khe gạch, mái nhà và tường cong những chi tiết chỉ có thể thấy khi đến gần. Đứng trước kiến trúc Đài Loan, phong vị mà người ta cảm nhận được chính là dấu vết của những cuộc đời từng thực sự tồn tại, là sự tích tụ của hàng trăm năm kiếp người, chứ không phải một cảnh quan được kiến tạo chỉ để trưng bày.
+Lịch sử kiến trúc của Đài Loan không phải là một đường thẳng, mà giống như nhiều dòng sông hội tụ trên cùng một mảnh đất, có lúc hòa quyện, có lúc xung đột, nhưng chưa bao giờ có dòng nào hoàn toàn biến mất. Mỗi thời đại đều mang đến một ngôn ngữ kiến trúc mới, và mỗi ngôn ngữ đó đều để lại những chi tiết chỉ khi tiến lại gần mới có thể nhìn thấy trong từng kẽ gạch, mái nhà hay những bức tường cong. Đứng trước kiến trúc Đài Loan, thứ mà bạn cảm nhận được chính là mùi vị của sự sống thực thụ — là dấu vết của những cuộc đời đã từng tồn tại, là sự tích tụ sinh mệnh của con người qua hàng trăm năm, chứ không phải là một cảnh quan được xây dựng chỉ để trưng bày.
 
 **Đọc thêm**:
 
-- [Cảm quan Đài Loan: Có phải chúng ta phải chờ người Hàn Quốc nhấn thích mới dám nói những ngôi nhà cũ của mình rất đẹp?](/vi/culture/taiwanese-sensibility) — Bối cảnh kiến trúc đằng sau hoa sắt cửa sổ, hành lang có mái che và tường ngoài của những khu chung cư cũ; trên thực tế, người Đài Loan đã tự mình nhìn lại vẻ đẹp của những ngôi nhà này sớm hơn trào lưu “대만감성” tại Hàn Quốc 11 năm
+- [Cảm thức Đài Loan: Có phải chúng ta phải đợi người Hàn Quốc nhấn thích trước thì mới dám nói nhà cũ của mình rất đẹp?](/vi/culture/taiwanese-sensibility) — Bối cảnh kiến trúc đằng sau những hoa văn sắt cửa sổ, hàng hiên (arcade), và mặt ngoài của các khu chung cư cũ; việc người Đài Loan tự nhìn nhận lại những ngôi nhà cổ này thực chất đã đi trước "대만감성" (cảm thức Đài Loan) của Hàn Quốc mười một năm.
+- [Gạch hoa Đài Loan](/vi/culture/taiwan-flower-tiles) — Từ những viên gạch men người Nhật dùng trong phòng tắm, đến khi được ốp lên mái nhà, khung cửa và mặt ngoài tường nhà tại Đài Loan.
 
 ## Tài liệu tham khảo
 
