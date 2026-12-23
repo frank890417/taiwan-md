@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-23T21:25:12+08:00",
-    "zhCommitHead": "6adf615383",
+    "lastUpdated": "2026-12-23T21:30:35+08:00",
+    "zhCommitHead": "a7ffe8d97e",
     "totalZh": 1462,
     "activeLanguages": [
       "en",
@@ -52,8 +52,8 @@
       },
       "fr": {
         "total_zh": 1462,
-        "fresh": 1277,
-        "stale": 28,
+        "fresh": 1278,
+        "stale": 27,
         "metadata_stale": 12,
         "missing": 145,
         "orphan": 0
@@ -152567,8 +152567,8 @@
           "sourceContentHash": "sha256:9327b2569000f076",
           "sourceBodyHash": "sha256:b9a6db1720ddc955",
           "translatedAt": "2026-12-23T10:34:52+08:00",
-          "translationLastCommit": "025b752e",
-          "translationLastModified": "2026-12-22T21:27:36+08:00",
+          "translationLastCommit": "a7ffe8d9",
+          "translationLastModified": "2026-12-23T21:25:12+08:00",
           "inferred": false,
           "footnoteDefs": 11,
           "bytes": 12495,
@@ -234402,8 +234402,8 @@
           "sourceContentHash": "sha256:507de07a7bc92cee",
           "sourceBodyHash": "sha256:43a0dd32e419af69",
           "translatedAt": "2026-12-23T13:19:17.362415+00:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "a7ffe8d9",
+          "translationLastModified": "2026-12-23T21:25:12+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 71057,
@@ -234430,18 +234430,18 @@
         "fr": {
           "path": "fr/Geography/beitou-hot-spring-street.md",
           "translatedFrom": "Geography/北投溫泉街.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2c4fe0156269ff13",
-          "sourceBodyHash": "sha256:123f0a9f012e26b6",
-          "translatedAt": "2026-09-18T05:19:28.678279+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:507de07a7bc92cee",
+          "sourceBodyHash": "sha256:43a0dd32e419af69",
+          "translatedAt": "2026-12-23T13:30:05.374811+00:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
-          "footnoteDefs": 29,
-          "bytes": 75791,
+          "footnoteDefs": 31,
+          "bytes": 77925,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (31→29)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Geography/beitou-hot-spring-street.md",
