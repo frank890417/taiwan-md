@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T01:08:12+08:00",
-    "zhCommitHead": "e07e380e89",
+    "lastUpdated": "2026-12-24T01:16:03+08:00",
+    "zhCommitHead": "881e1f604d",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1463,
-        "fresh": 1272,
-        "stale": 28,
+        "fresh": 1273,
+        "stale": 27,
         "metadata_stale": 17,
         "missing": 146,
         "orphan": 0
@@ -44,16 +44,16 @@
       },
       "es": {
         "total_zh": 1463,
-        "fresh": 1273,
-        "stale": 32,
+        "fresh": 1274,
+        "stale": 31,
         "metadata_stale": 11,
         "missing": 147,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1463,
-        "fresh": 1273,
-        "stale": 32,
+        "fresh": 1274,
+        "stale": 31,
         "metadata_stale": 12,
         "missing": 146,
         "orphan": 0
@@ -58532,20 +58532,18 @@
         "fr": {
           "path": "fr/Lifestyle/taiwan-garbage-truck-music.md",
           "translatedFrom": "Lifestyle/台灣垃圾車音樂.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:02bd3943b09e813f",
-          "sourceBodyHash": "sha256:45fcf1e43c9080d6",
-          "translatedAt": "2026-09-17T06:43:39+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:e82950e8af0a5626",
+          "sourceBodyHash": "sha256:d4dad6fc21502d98",
+          "translatedAt": "2026-12-23T20:50:55+08:00",
           "translationLastCommit": "134883b4",
           "translationLastModified": "2026-09-17T09:42:46+08:00",
           "inferred": false,
-          "footnoteDefs": 19,
-          "bytes": 23393,
+          "footnoteDefs": 18,
+          "bytes": 21348,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+43 -17"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Lifestyle/taiwan-garbage-truck-music.md",
@@ -77178,18 +77176,18 @@
         "ja": {
           "path": "ja/Society/military-service-in-taiwan.md",
           "translatedFrom": "Society/當兵.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:065b9ed7dbe59fd9",
-          "sourceBodyHash": "sha256:a4a1f732b1aecff8",
-          "translatedAt": "2026-11-04T17:35:17.959828+00:00",
+          "sourceCommitSha": "4a91053f35",
+          "sourceContentHash": "sha256:d289a26c3629252d",
+          "sourceBodyHash": "sha256:e8fedf3960482356",
+          "translatedAt": "2026-12-23T20:50:46+08:00",
           "translationLastCommit": "abbfc5ae",
           "translationLastModified": "2026-11-05T01:42:56+08:00",
           "inferred": false,
-          "footnoteDefs": 13,
-          "bytes": 12006,
+          "footnoteDefs": 27,
+          "bytes": 24132,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (27→13)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Society/military-service-in-taiwan.md",
@@ -77246,8 +77244,8 @@
           "sourceContentHash": "sha256:d289a26c3629252d",
           "sourceBodyHash": "sha256:e8fedf3960482356",
           "translatedAt": "2026-12-23T20:50:58+08:00",
-          "translationLastCommit": "32bc49a5",
-          "translationLastModified": "2026-11-05T03:52:54+08:00",
+          "translationLastCommit": "881e1f60",
+          "translationLastModified": "2026-12-24T01:08:13+08:00",
           "inferred": false,
           "footnoteDefs": 27,
           "bytes": 30348,
@@ -83312,8 +83310,8 @@
           "sourceContentHash": "sha256:c3b040a2779136e2",
           "sourceBodyHash": "sha256:665e2608f1502f8e",
           "translatedAt": "2026-12-23T15:28:14.790669+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "881e1f60",
+          "translationLastModified": "2026-12-24T01:08:13+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 55273,
@@ -97870,18 +97868,18 @@
         "es": {
           "path": "es/Nature/taiwan-mountains-and-hiking-culture.md",
           "translatedFrom": "Nature/台灣山岳與登山文化.md",
-          "sourceCommitSha": "994ab45f81",
-          "sourceContentHash": "sha256:578491ed43f8d7d0",
-          "sourceBodyHash": "sha256:be3b3f9150c7c64e",
-          "translatedAt": "2026-12-16T11:38:42.716606+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:43f1e0754047a458",
+          "sourceBodyHash": "sha256:b97b2fa4628151f6",
+          "translatedAt": "2026-12-23T17:13:03.657242+00:00",
           "translationLastCommit": "f847de22",
           "translationLastModified": "2026-12-16T19:44:06+08:00",
           "inferred": false,
-          "footnoteDefs": 12,
-          "bytes": 23321,
+          "footnoteDefs": 13,
+          "bytes": 23785,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (13→12)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Nature/taiwan-mountains-and-hiking-culture.md",
