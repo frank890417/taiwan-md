@@ -18,10 +18,10 @@ lastVerified: 2026-03-28
 lastHumanReview: true
 revision: 2
 translatedFrom: 'Art/台灣建築.md'
-sourceCommitSha: '5359669ce8'
-sourceContentHash: 'sha256:af80f0616e9c061e'
-sourceBodyHash: 'sha256:a2382584d5d27df7'
-translatedAt: '2026-12-05T14:10:12.314962+00:00'
+sourceCommitSha: 'e0e53c906b'
+sourceContentHash: 'sha256:bfb2a15605b728f2'
+sourceBodyHash: 'sha256:4f3c12c4e7d7c153'
+translatedAt: '2026-12-23T00:05:51.173115+00:00'
 ---
 
 # Arquitectura taiwanesa: un poema tridimensional de convergencia cultural
@@ -125,17 +125,18 @@ La Escuela de Magia Verde de la Universidad Nacional de Cheng Kung, completada e
 
 La arquitectura tradicional de los pueblos indígenas de Taiwán también está siendo reevaluada en este contexto. Las casas de pizarra nunca fueron un «método de vivienda antiguo no ecológico», sino un sistema de adaptación al clima local extremadamente sofisticado. En los últimos años, investigadores y diseñadores han comenzado a sistematizar el conocimiento arquitectónico de pueblos como los Paiwan, Rukai y Puyuma, intentando traducir estas intuiciones termodinámicas acumuladas durante milenios al vocabulario de la arquitectura moderna. Arquitectos como Kris Yao y You-Han Lin también exploran, en sus respectivas prácticas, los puntos de encuentro entre lo local taiwanés y el vocabulario global: sin imitar a maestros extranjeros ni copiar símbolos tradicionales, sino partiendo de su propio territorio, su propio clima y su propia forma de vida, para encontrar un lenguaje arquitectónico que solo puede crecer en Taiwán.
 
-## La resonancia arquitectónica de una isla
+## El eco arquitectónico de una isla
 
-Desde cualquier punto elevado en la ciudad de Taipéi, puedes observar tres siglos de tiempo arquitectónico a la vez: los edificios de ladrillo rojo del período colonial japonés, las torres de agua de los apartamentos de la década de 1970, los rascacielos de muro cortina de la década de 1990 y el perfil de bambú a 508 metros en la distancia. Esta superposición temporal existe en muchas ciudades del mundo, pero la versión de Taiwán es particularmente densa, especialmente desordenada, como si fuera la huella que deja una isla tras haber probado absolutamente todo en pocos siglos.
+Desde cualquier punto elevado de la ciudad de Taipéi, puedes contemplar simultáneamente tres siglos de historia arquitectónica: los edificios de ladrillo rojo del periodo de ocupación japonesa, las torres de agua de los apartamentos de la década de 1970 y los edificios de oficinas con fachadas de muro cortina de cristal de los años 90, junto al perfil bambú de 508 metros que se divisa a lo lejos. Esta superposición temporal existe en muchas ciudades del mundo, pero la versión de Taiwán es especialmente densa, especialmente desordenada; parece el rastro dejado por una isla que, en apenas unos pocos siglos, ha intentado probarlo todo.
 
-Shinzō Moriyama dejó la gramática del imperio, Wang Da-hong trajo el espíritu de la arquitectura moderna, Toyo Ito forzó el potencial del artesano taiwanés con un muro curvo de 58 caras, y Huang Cheng-yuan nos recordó en los campos de arroz de Yilan que la arquitectura no es solo refugio, sino una forma de cambiar la manera en que las personas ven el mundo. En la profunda montaña de Wutai, Pingtung, hay una antigua casa de té abandonada; aún quedan las losas y la hoguera está fría, y los miembros del clan dicen que los espíritus ancestrales todavía no se han ido de allí.
+Moriyama Matsunosuke dejó la gramática del imperio; Wang Da-hong trajo consigo el espíritu de la arquitectura moderna; Toyo Ito exprimió el potencial de los artesanos taiwaneses con sus 58 muros curvos; y Huang Sheng-yuan, entre los arrozales de Yilan, nos recuerda que la arquitectura no es solo refugio, sino una forma de cambiar la manera en que las personas ven el mundo. Mientras tanto, en las profundidades de las montañas de Wutai, en Pingtung, en una antigua casa de té deshabitada, las losas de piedra permanecen y el hogar está frío, pero los miembros de la comunidad dicen que los espíritus de sus ancestros aún no se han marchado.
 
-La historia arquitectónica de Taiwán no es una línea recta, sino más bien varias corrientes de ríos convergiendo en la misma tierra: a veces mezclándose, otras chocando, pero sin que ninguna desaparezca por completo. Cada época ha traído un nuevo lenguaje arquitectónico, y cada lenguaje deja detalles en las juntas de ladrillo, los tejados y los muros curvos que solo se pueden ver al acercarse. Al enfrentarse a la arquitectura de Taiwán, lo que sientes es el olor del uso real, la acumulación de vidas durante cientos de años, no un paisaje construido para ser exhibido.
+La historia arquitectónica de Taiwán no es una línea recta, sino más bien como varios ríos convergiendo en un mismo territorio: a veces se funden, a veces chocan, pero ninguna desaparece por completo. Cada época ha traído un nuevo lenguaje arquitectónico, y cada lenguaje deja detalles que solo se perciben al acercarse, ocultos entre las juntas de los ladrillos, en los tejados o en los muros curvos. Al pararte frente a la arquitectura de Taiwán, lo que sientes es un aroma particular: es el rastro de una vida real, es la acumulación de vidas humanas durante siglos, y no un paisaje construido meramente para la exhibición.
 
-**Lectura adicional**:
+**Lecturas adicionales**:
 
-- [Sensibilidad taiwanesa: ¿tenemos que esperar a que los coreanos le den "me gusta" para decir que nuestra casa antigua es bonita?](/es/culture/taiwanese-sensibility) — El contexto arquitectónico detrás de las rejas de hierro, los pórticos y las fachadas de apartamentos; los taiwaneses han vuelto a ver estas casas antiguas antes que la "감성" coreana en doce años.
+- [Sensibilidad taiwanesa: ¿tenemos que esperar a que los coreanos den un «me gusta» para atrevernos a decir que nuestras casas antiguas son hermosas?](/es/culture/taiwanese-sensibility) — El contexto arquitectónico detrás de las rejas decorativas, los pórticos (_qilou_) y las fachadas de los edificios antiguos; el hecho de que los taiwaneses redescubrieran estas casas viejas ocurrió, en realidad, once años antes que la tendencia coreana «대만감성».
+- [Azulejos florales de Taiwán](/es/culture/taiwan-flower-tiles) — Desde los azulejos que los japoneses colocaban en los baños, hasta los que en Taiwán terminaron decorando cumbreras, marcos de puertas y fachadas exteriores.
 
 ## Referencias
 
