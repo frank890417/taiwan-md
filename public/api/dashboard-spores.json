@@ -1,29 +1,93 @@
 {
-  "lastUpdated": "2026-12-22T22:04:45.535868Z",
+  "lastUpdated": "2026-12-23T05:11:06.135851Z",
   "schemaVersion": "1.1",
   "totals": {
-    "count": 172,
+    "count": 176,
     "platforms": {
-      "threads": 87,
-      "x": 77,
+      "threads": 88,
+      "x": 78,
       "other": 4,
-      "facebook": 3,
-      "instagram": 1
+      "facebook": 4,
+      "instagram": 2
     },
     "languages": {
-      "zh": 165,
+      "zh": 169,
       "en": 7
     },
     "templates": {
-      "B": 62,
+      "B": 65,
       "A": 32,
       "D": 5,
       "A2": 59,
-      "other": 11,
+      "other": 12,
       "C": 3
     }
   },
   "recent": [
+    {
+      "n": 186,
+      "date": "2026-12-23",
+      "platform": "facebook",
+      "article": "國安基金",
+      "articleSlug": "國安基金",
+      "category": "economy",
+      "template": "B-FB 粉專版（故事、問題與連結都放在摺疊線之前）",
+      "url": "https://www.facebook.com/61576525376323/posts/pfbid02zMEKvLSpegjoben2oYXKW138EQEbGfxeKZZzb3QLvNqGEMCb2vZRLWBovTK4fx8Pl",
+      "highlight": "照粉專研究改寫：「你知道嗎？」不獨立成行，連結緊接第一段，單圖用 IG 封面裁方；發文前粉專 6 位追蹤者、近 28 天 12 次瀏覽",
+      "views_7d": null,
+      "views_latest": null,
+      "engagements_7d": null,
+      "rate_7d": null,
+      "backfilled": false
+    },
+    {
+      "n": 185,
+      "date": "2026-12-23",
+      "platform": "instagram",
+      "article": "國安基金",
+      "articleSlug": "國安基金",
+      "category": "economy",
+      "template": "IG 10 張 4:5 輪播（一樣是借錢，為什麼它等得起？）",
+      "url": "https://www.instagram.com/p/DhRypHlo7hT/",
+      "highlight": "圖說照颱風與中華台北兩篇的寫法，收在「你第一次聽到『國安糖漿』是什麼時候？」",
+      "views_7d": null,
+      "views_latest": null,
+      "engagements_7d": null,
+      "rate_7d": null,
+      "backfilled": false
+    },
+    {
+      "n": 184,
+      "date": "2026-12-23",
+      "platform": "x",
+      "article": "國安基金",
+      "articleSlug": "國安基金",
+      "category": "economy",
+      "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
+      "url": "https://x.com/taiwandotmd/status/2135596197620617393",
+      "highlight": "與 Threads 同文，連結直接用英文網址",
+      "views_7d": null,
+      "views_latest": null,
+      "engagements_7d": null,
+      "rate_7d": null,
+      "backfilled": false
+    },
+    {
+      "n": 183,
+      "date": "2026-12-23",
+      "platform": "threads",
+      "article": "國安基金",
+      "articleSlug": "國安基金",
+      "category": "economy",
+      "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
+      "highlight": "凌晨四點多 PTT 股票板互報維持率開場，「國安糖漿」當共鳴點；第二則連結發出 9 分鐘後改成英文網址",
+      "views_7d": null,
+      "views_latest": 217,
+      "engagements_7d": null,
+      "rate_7d": null,
+      "backfilled": true
+    },
     {
       "n": 182,
       "date": "2026-12-04",
@@ -38,70 +102,6 @@
       "views_latest": null,
       "engagements_7d": 238,
       "rate_7d": null,
-      "backfilled": true
-    },
-    {
-      "n": 181,
-      "date": "2026-12-04",
-      "platform": "facebook",
-      "article": "brand-識別手冊花磚改版",
-      "articleSlug": "brand-識別手冊花磚改版",
-      "category": "meta",
-      "template": "D 語域第一人稱分享（吳哲宇個人 Facebook，以他 12-04 15:44–15:52 口述為主體，771 字）",
-      "url": "https://www.facebook.com/cheyuwu345/posts/pfbid02yTtcgy68VAsgJkn3NT3i4yRrketb9NtAA99wxh2T5QDuQP3CqqWy8r8N5fdAVZkgl",
-      "highlight": "發在吳哲宇個人帳號（不是粉專）：共生、外阿嬤家與嘉義花磚博物館、不同立場拼成牆、瑕疵與參差、基因與變異；/brand UTM s181＋作品頁連結",
-      "views_7d": null,
-      "views_latest": null,
-      "engagements_7d": 247,
-      "rate_7d": null,
-      "backfilled": true
-    },
-    {
-      "n": 180,
-      "date": "2026-12-04",
-      "platform": "x",
-      "article": "brand-識別手冊花磚改版",
-      "articleSlug": "brand-識別手冊花磚改版",
-      "category": "meta",
-      "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
-      "url": "https://x.com/taiwandotmd/status/2128837766951878784",
-      "highlight": "同 #179 Threads 版內文，X 四張圖（1、2、3、5，JPEG），/brand UTM s180",
-      "views_7d": 18163,
-      "views_latest": 18163,
-      "engagements_7d": 1240,
-      "rate_7d": 6.83,
-      "backfilled": true
-    },
-    {
-      "n": 179,
-      "date": "2026-12-04",
-      "platform": "threads",
-      "article": "brand-識別手冊花磚改版",
-      "articleSlug": "brand-識別手冊花磚改版",
-      "category": "meta",
-      "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
-      "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
-      "highlight": "識別手冊整本改版公告：新標誌是一片花磚，演算法《萬花磚》「燒」出第一面牆《島嶼釉記》160 片；引吳哲宇 12-04 口述（阿嬤家的花磚、不同立場拼成牆、第一個概念型的版本）；配圖八張 2160×2880，最後一行 /brand UTM s179。草稿與圖在 reports/announcements/brand-v3-2026-12-04/",
-      "views_7d": null,
-      "views_latest": null,
-      "engagements_7d": 583,
-      "rate_7d": null,
-      "backfilled": true
-    },
-    {
-      "n": 178,
-      "date": "2026-12-02",
-      "platform": "x",
-      "article": "embed-嵌入式小卡上線",
-      "articleSlug": "embed-嵌入式小卡上線",
-      "category": "meta",
-      "template": "站方公告（新功能上線，你知道嗎開場短版）",
-      "url": "https://x.com/taiwandotmd/status/2128011875770343745",
-      "highlight": "同 Threads 版：嵌入式小卡上線公告，連 /embed/",
-      "views_7d": 6719,
-      "views_latest": 6719,
-      "engagements_7d": 321,
-      "rate_7d": 4.78,
       "backfilled": true
     }
   ],
@@ -206,10 +206,10 @@
   "amplification": [],
   "platformComparison": {
     "threads": {
-      "count": 64,
-      "avgViews": 29523,
+      "count": 66,
+      "avgViews": 28753,
       "maxViews": 430000,
-      "avgRate": 5.25,
+      "avgRate": 5.34,
       "maxRate": 15.11
     },
     "x": {
@@ -220,7 +220,24 @@
       "maxRate": 9.09
     }
   },
-  "backfillWarnings": [],
+  "backfillWarnings": [
+    {
+      "n": 183,
+      "article": "國安基金",
+      "platform": "threads",
+      "publishedDays": 0,
+      "status": "waiting",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K"
+    },
+    {
+      "n": 184,
+      "article": "國安基金",
+      "platform": "x",
+      "publishedDays": 0,
+      "status": "waiting",
+      "url": "https://x.com/taiwandotmd/status/2135596197620617393"
+    }
+  ],
   "noUrlHistorical": [
     {
       "n": 1,
@@ -252,11 +269,6 @@
     }
   ],
   "weeklyPulse": [
-    {
-      "week": "2026-W28",
-      "published": 1,
-      "avgViews": 3580
-    },
     {
       "week": "2026-W29",
       "published": 4,
@@ -374,7 +386,7 @@
     {
       "week": "2026-W49",
       "published": 6,
-      "avgViews": 12441
+      "avgViews": 8278
     },
     {
       "week": "2026-W50",
@@ -390,9 +402,8 @@
     },
     {
       "week": "2026-W52",
-      "published": 0,
-      "avgViews": 0,
-      "noData": true
+      "published": 4,
+      "avgViews": 217
     }
   ],
   "harvestStatus": [
@@ -2063,8 +2074,8 @@
       "publishDate": "2026-12-02",
       "daysSincePublish": 21,
       "withinHarvestWindow": false,
-      "harvestCount": 6,
-      "lastHarvest": "2026-12-16 06:42"
+      "harvestCount": 7,
+      "lastHarvest": "2026-12-23 13:09"
     },
     {
       "n": 178,
@@ -2083,8 +2094,8 @@
       "publishDate": "2026-12-04",
       "daysSincePublish": 19,
       "withinHarvestWindow": false,
-      "harvestCount": 8,
-      "lastHarvest": "2026-12-18 06:41"
+      "harvestCount": 9,
+      "lastHarvest": "2026-12-23 13:09"
     },
     {
       "n": 180,
@@ -2115,6 +2126,46 @@
       "withinHarvestWindow": false,
       "harvestCount": 1,
       "lastHarvest": "2026-12-18 06:41"
+    },
+    {
+      "n": 183,
+      "article": "國安基金",
+      "platform": "threads",
+      "publishDate": "2026-12-23",
+      "daysSincePublish": 0,
+      "withinHarvestWindow": true,
+      "harvestCount": 1,
+      "lastHarvest": "2026-12-23 13:09"
+    },
+    {
+      "n": 184,
+      "article": "國安基金",
+      "platform": "x",
+      "publishDate": "2026-12-23",
+      "daysSincePublish": 0,
+      "withinHarvestWindow": true,
+      "harvestCount": 0,
+      "lastHarvest": null
+    },
+    {
+      "n": 185,
+      "article": "國安基金",
+      "platform": "instagram",
+      "publishDate": "2026-12-23",
+      "daysSincePublish": 0,
+      "withinHarvestWindow": true,
+      "harvestCount": 0,
+      "lastHarvest": null
+    },
+    {
+      "n": 186,
+      "article": "國安基金",
+      "platform": "facebook",
+      "publishDate": "2026-12-23",
+      "daysSincePublish": 0,
+      "withinHarvestWindow": true,
+      "harvestCount": 0,
+      "lastHarvest": null
     }
   ]
 }

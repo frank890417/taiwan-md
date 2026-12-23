@@ -25,7 +25,7 @@
 **哲宇要做的事**（細節在 §七）
 
 1. 決定要不要走這條，以及發文前要哪一種確認。
-2. 同意開 R2 圖床，並在 Meta 後台補一個「回覆」權限，重產一次 Threads 權杖。
+2. 同意開 R2 圖床。（原本這裡還有補「回覆」權限和重產權杖，13:09 實測現有權杖就有，不用做，見 §十二。）
 3. 點頭第一則用 API 發的真孢子。
 4. 之後要接 X 時：用 @taiwandotmd 開開發者帳號、儲值、設花費上限。
 
@@ -266,8 +266,8 @@ X 的開發者指南原文是 "Non-API automation (scraping, browser automation)
 
 **第 1 步之前（Threads 權限）**
 
-1. 在 Meta App 後台加 `threads_manage_replies` 權限。12/4 的紀錄只確認有發文權限，沒確認有沒有這個。
-2. 重產發文權杖，在自己的終端機跑 `threads-post.py setup` 貼進去。
+1. ~~在 Meta App 後台加 `threads_manage_replies` 權限。~~ 不用做，12/23 13:09 實測已經有。
+2. ~~重產發文權杖。~~ 不用做。
 3. 確認 @taiwandotmd 是公開帳號，而且生日設定滿 18 歲。
 
 **第 2 步之前（圖床）**
@@ -378,3 +378,21 @@ X 的開發者指南原文是 "Non-API automation (scraping, browser automation)
 - repo 內：`scripts/tools/threads-api/`、`scripts/tools/instagram-api/`、`docs/factory/spore-log.json`、`docs/factory/spore-metrics.json`、`docs/semiont/memory/2026-12-23-064233-twmd-spore-harvest-am.md`
 
 Zernio 的 12 美元是這樣算的：前 2 個帳號免費，第 3 個每月 6 美元；X 照牌價轉收，每月 30 則含網址約 6 美元。
+
+## 十二、後續實測（2026-12-23 13:07–13:15）
+
+哲宇選了「先做收成和驗權限」，第 0、1 步當天做完。沒有發佈任何貼文。
+
+**第 1 步，權限與抓圖：通過**
+
+- 用現有發文權杖建了一個單圖容器（含替代文字、主題標記）和一個回覆 #170 的容器，各約 5 秒處理完。兩個都沒有發佈，約 24 小時後自動失效。
+- 所以發文權限、自回覆權限都有，Meta 也抓得到 taiwan.md 上的圖。
+- 還沒驗的是真正按下發佈，以及登出後看不看得到。那是第 2 步。
+
+**第 0 步，收成改用 API：這台 Mac 上做完，收成班那台還缺權杖**
+
+- #177、#179、#183 的數字已經寫進 `spore-metrics.json`，來源標 `threads_api`。
+- 新增全帳號留言掃描，248 則貼文約 20 秒掃完。12-15 06:30 到 12-23 13:09 沒有新的讀者留言。同一支改查 12-01 之後，列出 21 則，跟收成班以前的紀錄對得上，所以這個 0 可信。
+- 收成流程與排程提示已改成 Threads 先走 API。
+- 收成班跑在 Mac mini（`mouhouse-macmini`），權杖只存在這台 MacBook 的鑰匙圈。那台存好之前，排程會照舊走瀏覽器。
+- 別人在自己貼文提到我們，這支腳本看不到，仍要登入動態頁。

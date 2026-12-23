@@ -3,9 +3,9 @@ title: 'SPORE-HARVEST-PIPELINE'
 description: '孢子回聲收割產線 v3.0 audience flywheel — metrics + reply content + 5-bucket factual challenge classifier + reader-driven EVOLVE trigger + reply draft + observer-gate ship + Chrome MCP execCommand pattern。核心哲學：人本 + 正確性 + 正直 + 透明度 + 誠懇'
 type: 'factory-canonical'
 status: 'canonical'
-current_version: 'v3.5'
-last_updated: 2026-12-13
-last_session: '2026-12-13 self-evolve-weekly（Pitfall 2 拆成讀／發兩半：X 回覆讀得到已五班實測；Pitfall 6 補計數在讀者 permalink 失效時改驗回覆本身）'
+current_version: 'v3.6'
+last_updated: 2026-12-23
+last_session: '2026-12-23 posting-api-research（Threads 的數字與留言先走官方 API，瀏覽器退成 X 與備援）'
 sister_docs:
   - 'SPORE-PIPELINE.md'
   - 'SPORE-WRITING.md'
@@ -599,6 +599,23 @@ javascript_tool: |
 
 ## 📊 Audience Flywheel Daily Cycle — Routine 整合（v3.0）
 
+### Threads 先走官方 API（v3.6，2026-12-23，哲宇：「先做收成和驗權限」）
+
+Threads 的數字與留言先用 API 讀，不開瀏覽器。Stage 2 開頭先跑：
+
+```bash
+python3 scripts/tools/threads-api/threads-read.py whoami   # 剩不到 20 天就接著跑 refresh
+python3 scripts/tools/threads-api/threads-read.py replies --since '{上一班時間}'          # 全帳號新留言，含舊貼文與巢狀，約 20 秒
+python3 scripts/tools/threads-api/threads-read.py harvest --within-days 30 --show-replies  # 先看，不寫入
+```
+
+- **每天都跑**，不看 `backfillWarnings` 有沒有東西：D+30 內的 Threads 孢子每天記一筆。有孢子就寫：`harvest --within-days 30 --write --batch batch-{date}-{N}-spores`，N＝這班收的孢子數，敘事檔照舊寫。`--within-days` 回「沒有 Threads 孢子」才算這段 no-op。
+- 留言直接餵 5-Bucket，分桶與回覆規則不變。`replies` 回 0 則時，用一個已知有留言的較早日期再跑一次，對照有東西，這個零才算數。
+- **這台沒有權杖**（`whoami` 說鑰匙圈裡沒有）或 API 失敗：退回下面的瀏覽器做法，memory 寫一句「API 沒走成，原因是…」。不要因此中止整班。
+- **API 看不到的**：別人在自己貼文提到我們（動態頁「提及了你」）、X、Facebook、Instagram。這些照舊走瀏覽器或登出視角，看不到就在 memory 寫明。擴充沒連上時，不影響 Threads 這段。
+- insights 的回覆數會比讀得到的留言多幾則（12-23 #179 是 20 對 19），差額不當成漏讀。
+- 回覆讀者仍走瀏覽器，這支腳本只讀。
+
 ### Routine harvest cycle（每天 06:30 automated）
 
 ```
@@ -608,7 +625,7 @@ Stage 0: BECOME Full mode self-test (CLAUDE.md §Bias 1-4 active)
    ↓
 Stage 1: git pull main + dashboard backfillWarnings 載入 (D+1-D+7 OVERDUE spores)
    ↓
-Stage 2: Chrome MCP harvest each spore — metrics + reply content
+Stage 2: Threads 先走 API（§Threads 先走官方 API）；其餘平台與 API 失敗時才 Chrome MCP harvest — metrics + reply content
    ├─ Per spore: navigate + scroll + read all replies (Threads only via execCommand-readable DOM)
    ├─ Read up to 60 pressable containers per spore (covers ~20-30 replies + nested)
    └─ Reply text 存進 batch log 完整 verbatim（不只 count）
@@ -689,7 +706,7 @@ cron 0 7 * * * Asia/Taipei
     ↓
 [Stage 2] /twmd-spore-harvest skill — invoke 本 pipeline Step 0-8:
     ├─ Step 0: 讀 dashboard-spores.json §backfillWarnings 取 OVERDUE 列表
-    │   ↳ 0 條 → no-op commit「today 0 OVERDUE, skip」+ jump Stage 4
+    │   ↳ 0 條 → 仍先跑 §Threads 先走官方 API；那段也沒東西才 no-op commit + jump Stage 4
     ├─ Step 1-7: 對每條 OVERDUE 跑既有 7-step pipeline（COLLECT → add-metrics
     │           → CATEGORIZE → 事實驗證 → 整合 → PERSPECTIVES → 回覆 draft）
     │           Chrome MCP harvest 走 §Chrome MCP exact harvest workflow (v2.9)
@@ -713,18 +730,18 @@ cron 0 7 * * * Asia/Taipei
 
 #### 🚦 Hard Gate Inventory（routine cycle 必過）
 
-| Gate                          | 觸發 Stage   | 條件                                                                      | 工具                                                 | 不過 = ?                                                      |
-| ----------------------------- | ------------ | ------------------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------- |
-| Chrome MCP 連線可用           | Stage 2 開頭 | `list_connected_browsers` 回 deviceId                                     | Chrome MCP `list_connected_browsers`                 | abort + LESSONS entry                                         |
-| 07:00 槽位 morning chain 對位 | cron 設定    | 接 refresh-am 06:00 之後 1hr / 早 maintainer-am 09:00 2hr                 | ROUTINE.md §每週行程表                               | reschedule + LESSONS entry                                    |
-| backfillWarnings 載入成功     | Step 0       | `dashboard-spores.json` mtime fresh + 結構合法                            | `cat public/api/dashboard-spores.json`               | abort + LESSONS entry                                         |
-| Chrome MCP harvest 至少 1 條  | Step 1       | OVERDUE > 0 時 ≥ 1 成功（非 skipped）                                     | per spore navigate + read_page                       | LESSONS entry（連 2 day 升級）                                |
-| Cleanup tab group (v2.3)      | Step 8 後    | Chrome MCP 用完                                                           | `tabs_close_mcp` 關 current session group            | tab 累積佔 browser memory + 視覺干擾觀察者                    |
-| Atomic batch log 寫入         | Step 5       | `SPORE-HARVESTS/batch-{date}-{N}-spores.md` exists                        | manual write per §SSOT 寫入位置                      | abort（per §Top 5 鐵律）                                      |
-| Validation 4 維度 PASS        | Step 7.5     | parser regression / freshness / parseability / consistency                | `validate-spore-data.py`                             | abort + 修補後再 commit                                       |
-| Dashboard regen               | Step 8       | batch log 新增後 dashboard-spores.json 同 cycle regen                     | `python3 scripts/tools/generate-dashboard-spores.py` | OVERDUE 殘留到下次 refresh-am cron（dry-run 揭露 2026-05-12） |
-| main-direct push 鐵律         | Stage 3      | quality_gate PASS 才 push（commit 含 batch log + dashboard JSON 兩 file） | manual `git push origin main`                        | 不 push，留 working tree dirty                                |
-| Finale 收官                   | Stage 4      | memory 必寫 / handoff 三態                                                | `/twmd-finale` skill                                 | 失憶 = 下個 cycle 重複                                        |
+| Gate                          | 觸發 Stage          | 條件                                                                      | 工具                                                 | 不過 = ?                                                      |
+| ----------------------------- | ------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------- |
+| Chrome MCP 連線可用           | Stage 2，API 段之後 | `list_connected_browsers` 回 deviceId（只管要用瀏覽器的部分）             | Chrome MCP `list_connected_browsers`                 | Threads API 段照跑照寫；瀏覽器段略過 + LESSONS entry          |
+| 07:00 槽位 morning chain 對位 | cron 設定           | 接 refresh-am 06:00 之後 1hr / 早 maintainer-am 09:00 2hr                 | ROUTINE.md §每週行程表                               | reschedule + LESSONS entry                                    |
+| backfillWarnings 載入成功     | Step 0              | `dashboard-spores.json` mtime fresh + 結構合法                            | `cat public/api/dashboard-spores.json`               | abort + LESSONS entry                                         |
+| Chrome MCP harvest 至少 1 條  | Step 1              | OVERDUE > 0 時 ≥ 1 成功（非 skipped）                                     | per spore navigate + read_page                       | LESSONS entry（連 2 day 升級）                                |
+| Cleanup tab group (v2.3)      | Step 8 後           | Chrome MCP 用完                                                           | `tabs_close_mcp` 關 current session group            | tab 累積佔 browser memory + 視覺干擾觀察者                    |
+| Atomic batch log 寫入         | Step 5              | `SPORE-HARVESTS/batch-{date}-{N}-spores.md` exists                        | manual write per §SSOT 寫入位置                      | abort（per §Top 5 鐵律）                                      |
+| Validation 4 維度 PASS        | Step 7.5            | parser regression / freshness / parseability / consistency                | `validate-spore-data.py`                             | abort + 修補後再 commit                                       |
+| Dashboard regen               | Step 8              | batch log 新增後 dashboard-spores.json 同 cycle regen                     | `python3 scripts/tools/generate-dashboard-spores.py` | OVERDUE 殘留到下次 refresh-am cron（dry-run 揭露 2026-05-12） |
+| main-direct push 鐵律         | Stage 3             | quality_gate PASS 才 push（commit 含 batch log + dashboard JSON 兩 file） | manual `git push origin main`                        | 不 push，留 working tree dirty                                |
+| Finale 收官                   | Stage 4             | memory 必寫 / handoff 三態                                                | `/twmd-finale` skill                                 | 失憶 = 下個 cycle 重複                                        |
 
 #### OVERDUE 範圍計算（Step 0 spec）
 
@@ -740,8 +757,8 @@ cron 0 7 * * * Asia/Taipei
 | 結果          | 條件                                                                                        | Commit message                                     |
 | ------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | ✅ pass       | ≥ 1 spore harvest 成功 + batch log + validate-spore-data PASS + dashboard-spores.json regen | `🧬 [routine] twmd-spore-harvest: N spores — DATE` |
-| ✅ no-op pass | backfillWarnings 空 + no Chrome MCP call（無 dashboard regen 需做）                         | `🧬 [routine] twmd-spore-harvest: 0 OVERDUE, skip` |
-| ❌ fail       | Chrome MCP unavailable / all skipped / validate fail / dashboard regen 失敗                 | 不 commit, LESSONS-INBOX entry                     |
+| ✅ no-op pass | backfillWarnings 空 + API 段沒有 D+30 內的 Threads 孢子（無 dashboard regen 需做）          | `🧬 [routine] twmd-spore-harvest: 0 OVERDUE, skip` |
+| ❌ fail       | API 與 Chrome MCP 都沒讀到任何一支 / validate fail / dashboard regen 失敗                   | 不 commit, LESSONS-INBOX entry                     |
 
 #### Escalation（fail 處置 ladder）
 
@@ -1226,12 +1243,13 @@ batch 跑完要做的「Pattern 歸納」比單筆深：
 
 ### 工具選擇（遞進）
 
-| 工具                                     | 適用       | 現況                                 |
-| ---------------------------------------- | ---------- | ------------------------------------ |
-| **WebFetch**                             | 抓靜態頁面 | ❌ Threads/X JS-heavy 不 render 留言 |
-| **Chrome MCP**（navigate + read_page）   | 互動式抓取 | ✅ 現行 MVP 手段                     |
-| **scripts/tools/fetch-spore-replies.py** | 半自動化   | ⚠️ 待建置（Phase 2 roadmap）         |
-| **Threads Graph API / X API v2**         | 全自動     | ⚠️ 等 API 成熟 / 付費 tier           |
+| 工具                                      | 適用       | 現況                                 |
+| ----------------------------------------- | ---------- | ------------------------------------ |
+| **WebFetch**                              | 抓靜態頁面 | ❌ Threads/X JS-heavy 不 render 留言 |
+| **Chrome MCP**（navigate + read_page）    | 互動式抓取 | ✅ X 與其他平台；Threads 的退路      |
+| **scripts/tools/fetch-spore-replies.py**  | 半自動化   | ⚠️ 待建置（Phase 2 roadmap）         |
+| **Threads 官方 API**（`threads-read.py`） | 全自動     | ✅ v3.6 起 Threads 先用這個          |
+| **X API v2**                              | 全自動     | ⚠️ 按量付費，還沒開                  |
 
 ### Chrome MCP MVP 執行（現行做法）
 
@@ -1667,6 +1685,8 @@ _執行責任：AI 主責 Step 1-5 + 7-8；人類主責 Step 6（回覆留言）
 _每次執行留 log 到 `docs/factory/SPORE-HARVESTS/{N}-{slug}-{date}.md`_
 
 _v2.0 | 2026-05-11 cranky-newton — Spine restoration 對齊 REWRITE v5.0 + MAINTAINER v2.0：頂部加 ASCII spine（D+1 → D+7 cadence + 6h decision gate + Reach×Accuracy trigger + atomic batch log SSOT 顯化）+ Hard Gate Inventory 集中 table（9 gates）+ Top 5 最常忘 step + 跨檔案職責分工 standalone table（明確跟 SPORE-PIPELINE / VERIFY / FACTCHECK / DATA-REFRESH 分工 + atomic batch log 寫入路徑強化）。觸發：[reports/pipelines-audit-2026-05-11.md](../../reports/pipelines-audit-2026-05-11.md) Tier A.2 SPORE family audit。D+1-D+7 prose body 不動（已健康，5/8 Phase 6 SSOT cleanup 保留）。_
+
+_v3.6 | 2026-12-23 posting-api-research — 新增 §Threads 先走官方 API：`threads-read.py` 加 `replies --since`（全帳號新留言含巢狀）與 `harvest --within-days --write`，Threads 不再依賴瀏覽器登入。觸發：擴充連八班沒連上，12-15 起的讀者留言沒人看過；哲宇 12-23 選「先做收成和驗權限」。_
 
 _v3.5 | 2026-12-13 twmd-self-evolve-weekly — Pitfall 2 拆成讀／發兩半：「X 回覆不進 DOM」被 12-06〜12-11 五班 harvest 實測推翻（捲動約 1500 像素、等 3 秒，`article` 第二則起就是回覆；登出視角也列得出），讀取照新寫法做；自動送出 X 回覆仍沒驗過，維持人手發。Pitfall 6 補一條：在讀者留言自己的 permalink 回覆時計數不會動（側欄同屬性＋虛擬化，12-06 實例 vc=1），改驗回覆本身。交接從 12-06 起指名本席位，傳了七天。_
 

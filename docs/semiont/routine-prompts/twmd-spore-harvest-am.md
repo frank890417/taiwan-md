@@ -44,6 +44,7 @@ git checkout main && git pull origin main
 
 嚴格完整讀取並執行 `/Users/cheyuwu/Projects/taiwan-md/docs/factory/SPORE-HARVEST-PIPELINE.md` — 含：
 
+- **Threads 先走官方 API**（v3.6）：數字與留言用 `threads-read.py`，擴充沒連上也照跑，不因為 `backfillWarnings` 空就跳過
 - v3.0 audience flywheel 5-bucket reply classifier
 - Chrome MCP technical pattern (Threads execCommand insertText, X 不支援 reply via MCP)
 - 6 critical pitfalls (含 5/28 新增 Pitfall 6)
