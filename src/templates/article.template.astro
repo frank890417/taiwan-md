@@ -1582,6 +1582,43 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     background: rgba(26, 60, 52, 0.02);
   }
 
+  /* 表格外包的捲動層：放得下就跟以前一樣，放不下在表格內橫向捲，不切字也不蓋側欄。
+     兩側陰影只在那一側還有內容時出現：前兩層底色跟著內容捲，捲到底才蓋住陰影。 */
+  .prose :global(.tw-table-scroll) {
+    margin: 2rem 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    background:
+      linear-gradient(var(--table-paper), var(--table-paper)) left / 1.5rem 100%
+        no-repeat local,
+      linear-gradient(var(--table-paper), var(--table-paper)) right / 1.5rem
+        100% no-repeat local,
+      linear-gradient(to right, var(--table-edge), transparent) left / 0.9rem
+        100% no-repeat scroll,
+      linear-gradient(to left, var(--table-edge), transparent) right / 0.9rem
+        100% no-repeat scroll;
+    /* 跟文章底色一致（<main class="article-page bg-[#f8f1e9]">），不是 --color-bg 的白 */
+    --table-paper: #f8f1e9;
+    --table-edge: rgba(26, 60, 52, 0.28);
+  }
+  :global(:root[data-theme='dark']) .prose :global(.tw-table-scroll) {
+    --table-paper: var(--color-bg);
+    --table-edge: rgba(0, 0, 0, 0.75);
+  }
+  .prose :global(.tw-table-scroll > table) {
+    margin: 0;
+  }
+  @media (max-width: 768px) {
+    .prose :global(.tw-table-multi > table:not(.tw-heatmap-table) th),
+    .prose :global(.tw-table-multi > table:not(.tw-heatmap-table) td) {
+      padding-inline: 0.5rem;
+    }
+    .prose :global(.tw-table-multi > table:not(.tw-heatmap-table) th) {
+      box-sizing: content-box;
+      min-width: var(--col-min);
+    }
+  }
+
   .prose :global(hr) {
     border: none;
     border-top: 1px solid rgba(26, 60, 52, 0.1);
@@ -1632,6 +1669,13 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     line-height: 0; /* don't affect line-height */
     font-size: 0.75em;
     vertical-align: super;
+  }
+
+  /* 緊鄰的腳註編號之間留空隙（標記見 article-render.ts）。isolate 讓阿拉伯文裡的
+     兩個編號各自成段，空隙才會落在它們中間。 */
+  .prose :global(sup.fn-adj) {
+    margin-inline-start: 0.4em;
+    unicode-bidi: isolate;
   }
 
   .prose :global(.footnote-ref) {
@@ -1720,6 +1764,11 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
     .prose :global(.footnote-ref) {
       padding: 0.5rem 0.3rem;
       margin: -0.5rem -0.3rem;
+    }
+    /* 後一個編號的點擊區不往前伸，不然會蓋住前一個 */
+    .prose :global(.fn-adj .footnote-ref) {
+      padding-inline-start: 0.1rem;
+      margin-inline-start: -0.1rem;
     }
     .prose :global(.footnote-backref) {
       padding: 0.5rem 0.4rem;

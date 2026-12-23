@@ -59,6 +59,58 @@ read_strategy: 'on-demand'
 
 ## 📜 Log（reverse chronological，最新在頂）
 
+### 2026-12-23 張忠謀 EVOLVE — write-morris 完成（把編出來的早年因果拿掉）
+
+- **Article**: [knowledge/People/張忠謀.md](../../knowledge/People/張忠謀.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE v6.8.3 — 重寫（`5815643aca`、`3d507ad7a3`、`872ccdba48`）
+- **核心矛盾**：台灣在 1980 年代給了他把專業代工做成公司的機會，這個機會要政府出面、別人出錢才成立，構想來源也有不同說法
+- **品質**：article-health hard=0；38 條腳註；審稿三輪，最後一輪仍是 revise，列的 4 處已改、未再送審
+- **Research**: [reports/research/2026-12/張忠謀.md](../../reports/research/2026-12/張忠謀.md)，舊稿錯誤對照在同目錄 張忠謀-errata.md
+- **後續更新觸發點**：張忠謀近況、英文版自傳、曹興誠所述信件出現原件
+- **譯本**：十二語仍是舊稿，建議 babel 優先
+
+### 2026-12-23 台灣同婚與性別平權 EVOLVE — write-marriage 完成（祁家威被拒絕三十年，最後在證人欄簽了名）
+
+- **Article**: [knowledge/Society/台灣同婚與性別平權.md](../../knowledge/Society/台灣同婚與性別平權.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 模式（`ff395e79c0`、`68289f1950`、`2f5df04f90`）
+- **核心矛盾**：同一個結婚請求，立法院、法務部、公證處、戶政事務所引用彼此的說法回絕；大法官把這些回絕寫進理由書並宣告違憲，隔年公投七成二有效票投給一男一女，立法院另立專法
+- **品質**：約 4,900 字、33 個腳註；article-health stage-4 與 stage-3-5 hard=0、warn=0；Codex 投影、正文、差異三輪審稿，審稿檔在 reports/editorial-room/
+- **Research**: [reports/research/2026-12/台灣同婚與性別平權.md](../../reports/research/2026-12/台灣同婚與性別平權.md)
+- **後續更新觸發點**：人工生殖法修正草案完成初審或三讀；內政部每月戶口統計（每年 1 月補全年數）；祁家威近況
+- **Cross-link 待補**：〈LGBTQ+〉〈人權與性別平等〉〈台灣公投制度〉的延伸閱讀加本文
+
+### 2026-12-23 教召新制 EVOLVE — write-reserve 完成（每兩年一次，法律裡找不到）
+
+- **Article**: [knowledge/Society/當兵.md](../../knowledge/Society/當兵.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 補節（`87dd202e87`、`4a91053f35`）
+- **核心矛盾**：教召的天數、次數、年限都沒變，四次訓練集中到連續四年。法律保障受僱者的公假與薪資，沒有雇主的人要等修法後的補助標準
+- **品質**：新節約 1,100 字、14 個新腳註。pre-commit、stage-3-5、ci-deploy hard=0
+- **只跑了部分流程**：做了查證、事實審稿與一次複審（Codex 對原始檔，兩輪）。沒做投影藍圖、結構席、文字席；research-report-health 的 depth 級沒過；stage-4 改前改後都是 hard=3（篇幅、缺封面圖、缺媒體，原本就有）
+- **lastVerified 沒動**：只查證了教召這一段，其餘段落沒有重查，日期留在 2026-07-17
+- **同場修正**：〈當兵〉的 10 公里行軍（2025 年已刪除非作戰實務的行軍訓練）；〈台灣國防與軍事現代化〉的 14 天教召改成 2022 年試行、2026 年全面實施
+- **Research**: [reports/research/2026-12/教召新制.md](../../reports/research/2026-12/教召新制.md)
+- **後續更新觸發點**：12/24 立法院外交及國防委員會專案報告；《後備軍人召集優待條例》修正；戰鬥部隊加給核定
+- **建議另排**：〈當兵〉全篇重寫（約 2,700 字、沒有圖，新訓射擊一句引用 Quizlet 單詞卡）
+
+### 2026-12-23 台灣與核能的討論 EVOLVE — write-nuclear 完成（公投之後，「共識」寫進了草案）
+
+- **Article**: [knowledge/Society/台灣與核能的討論.md](../../knowledge/Society/台灣與核能的討論.md)
+- **Pipeline**: REWRITE-PIPELINE-SINGLE — EVOLVE 補節（`eb64cdb81f`）
+- **核心矛盾**：草案把民眾的「理解與共識」寫成重啟的法定條件，怎樣才算達到，草案一樣沒有寫
+- **品質**：約 8,300 字；article-health stage-4 與 stage-3-5 hard=0、warn=0；prose-health 5 分（門檻 3，改前 4 分，多出來的多是「有效票」、條文與引語原字）；投影一席、正文三席由另一個模型審
+- **Research**: [reports/research/2026-12/台灣與核能的討論.md](../../reports/research/2026-12/台灣與核能的討論.md)
+- **後續更新觸發點**：立法院把行政院版交付委員會、逐條審查或三讀；核三再運轉的下一個核定；新的年度供需報告
+- **附帶更正**：〈台灣氣候危機與淨零轉型〉第 21 案同意票 4,341,432、門檻差 659,091 票、核三 1 號機 2024-07-27 停機、同意票將近反對的三倍
+- **Cross-link 待補**：張忠謀人物頁上線後，可跟本文互相連結
+
+### 2026-12-23 他篇疑點 EVOLVE batch — heal-facts 完成（17 篇舊文與生活總覽頁）
+
+- **Pipeline**: 事實小修，不重寫（`7112a42174`）
+- **核心發現**：可疑的句子背後常是錯置或失效的腳註，台北橋一篇就刪了 5 條
+- **品質**：17 篇 hard=0；生活總覽頁原有 hard=7 沒動
+- **後續更新觸發點**：千禧湯公告重新開放；經濟部公布新的便利商店家數
+- **另一批**：〈海底電纜〉（`866bd062dc`），譯反的引文改正、「隱匿」論點重寫；12 語譯本都要重翻，英德印地印尼葡俄 6 語的引文譯反
+
 ### 2026-12-23 國安基金 NEW — write-nsf 完成（停止護盤那天，股票往往還抱在手上）
 
 - **Article**: [knowledge/Economy/國安基金.md](../../knowledge/Economy/國安基金.md)

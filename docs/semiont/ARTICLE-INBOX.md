@@ -6,7 +6,7 @@ status: 'buffer'
 apoptosis: 'never'
 current_version: 'v2.4'
 last_updated: 2026-12-23
-last_session: '2026-12-23-semiont-mainline（第二波四篇歸檔、他篇疑點立案）  # 前：2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
+last_session: '2026-12-23-semiont-mainline（第三波六條 in-progress）  # 前：2026-12-23-semiont-mainline（第二波四篇歸檔、他篇疑點立案）  # 前：2026-12-23-semiont-mainline（第一波三篇完成歸檔）  # 前：2026-12-22-article-triage（盤點：19 條幽靈歸檔、第一波三篇 in-progress、過期切角改寫）  # 前：2026-12-03-semiont-mainline（哲宇點名：台灣花磚 NEW 以 P0 放 §Pending 最上面，博物館寫成其中一節）  # 前：2026-11-04-twmd-desk（全面進化：五篇 EVOLVE 與 SEO 條目補記、台灣迷因 P2 入列）  # 前：2026-11-04-health-census（全站普查：census D 級 umbrella 入列 P2，7/16 的 69 篇單薄 batch 整條併入）  # 前：2026-11-02-twmd-desk（中華職棒 NEW 由 tboydar PR #1948 交稿 merge，轉 EVOLVE P2；民調禁止期 P0（哲宇拍板不撤、標時間、凍結）＋沈伯洋蔣萬安開票後補段 P0 入列；陳致中台中民調八項不齊先撤數字）  # 前：2026-10-25-twmd-news-lens-weekly（探測器 W43：中華職棒／台灣鐵路地下化 P1 NEW、跨境鎮壓 P2 需哲宇裁定入列；九合一總章與沈伯洋加註）  # 前：2026-10-20-twmd-maintainer-manual（貢獻者 tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔，連同今早 #1874〈支語誤判學〉漏歸的那條；全社會防衛韌性移除，其餘三條未兌現部分改立 EVOLVE 條目）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0「名古屋亞運與中華台北」由貢獻者 tboydar 以 PR #1826 交稿並 merge，依完成歸檔鐵律移除 pending；entry 未兌現的兩項已轉記 DONE-LOG）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿並 merge，依完成歸檔鐵律移除 pending：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-10-11-news-lens-weekly（探測器 W41：傅兆玄 P1 NEW 入列；七條沒寫期限的探測器題補 Angle-expires；張懸、九合一總章、亞運三條加註）  # 前：2026-09-27-twmd-self-evolve-weekly（Entry Schema 加 Angle-expires 欄＋四條時效題回填，`inbox-audit.py --angles` 讀它）  # 前：2026-09-27-010904-twmd-news-lens-weekly（探測器 W39：王冠閎 P1／勇鷹高教機 P1 兩條 NEW 入列；九合一總章加註建議升 P0；BIM 英文門面 entry 標 done 待歸檔）  # 前：2026-09-20-203758-semiont-heartbeat（巡邏第十八到二十篇：河川併進地理工單、農業地景併進農業工單、城市總覽新開 P2）  # 前：2026-09-20-011518-twmd-news-lens-weekly（探測器 routine 首跑：電價機制 P0／拔河 P1／李灝宇 P1 三條 NEW 入列）  # 前：2026-09-18-semiont-heartbeat 晚間（張忠謀查核後退回重寫 P0 入列）  # 前：2026-09-18-132812-news-radar（新聞雷達 9 條進 Pending：低薪／油價機制／金鐘獎三條派 Opus 走互動式 REWRITE，亞運 P0 待派；金城武／張懸／Blue UAS 升 P0；衛武營已 ship 移除）'
 sister_docs:
   - 'ARTICLE-DONE-LOG.md'
   - 'LESSONS-INBOX.md'
@@ -192,20 +192,34 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **一起補的缺口**：字數 3,366，目標 4,500；缺封面圖與內文圖；英文譯本要重翻
 - **Pre-research**: [reports/research/2026-12/2027立委補選.md](../../reports/research/2026-12/2027立委補選.md)
 
-### 第二波查證連帶發現的他篇疑點 EVOLVE batch — 六篇各一兩句，逐條開原文再改
+### 第三波查證連帶發現的他篇疑點 EVOLVE batch — 逐條開原文再改
 
 - **Type**: `EVOLVE`
 - **Category**: 跨類（事實小修，不重寫）
 - **Priority**: `P1`
 - **Status**: `pending`
-- **Requested**: 2026-12-23 by semiont-mainline（第二波寫作 session 回報，都還沒回原文逐條核）
+- **Requested**: 2026-12-23 by semiont-mainline（第三波寫作 session 回報，都還沒回原文逐條核）
 - **Notes**:
-  - `knowledge/People/黃信介.md`：L100「台灣選舉史上唯一一次驗票翻盤」跟 2018 新埔鎮代判決、2026 溪州鄉代公告不合；「736 張」另有 738 張的記載。佐證見 reports/research/2026-12/重新計票.md
-  - `knowledge/People/曹興誠.md`：「張忠謀有文件顯示早有代工構想」，腳註 4 連到談高收債的報導，撐不住這句
-  - `knowledge/Politics/九合一選舉是什麼.md`：L152「原住民族自治單位」跟地方制度法第 83-2 條的「地方自治團體」不同；L163 六都 1,500 萬加其他 800 萬「選民」超過全國選舉人數，疑似把人口當選民
-  - `knowledge/Politics/2026 九合一選舉.md`：L54、L113 把 2010 年算成九合一，跟同篇「2014 年才正式使用」矛盾
-  - `knowledge/Geography/台北101.md`：L85 總造價 580 億，只找到單一報導
-  - `knowledge/Lifestyle/台灣騎樓文化與街景.md`：L21 騎樓由日本人從南洋學來，跟清代已有亭仔腳的整理對不上，見 reports/research/2026-12/台灣建築-errata.md
+  - 〈跨黨派的好政策〉L231：圖說把 66 比 27 寫成同婚專法三讀票數，那是第四條「結婚登記」的表決。佐證見 reports/research/2026-12/台灣同婚與性別平權.md
+  - 〈LGBTQ+〉L53：繼親收養列為尚待解決，2019 年專法第 20 條已准許；同段跨國登記要補 2023-01 放寬與 2024-09 兩岸伴侶
+  - 〈海底電纜〉：說 14 條國際海纜全在四個登陸站，名單卻含在大武登陸的 TPU，前後矛盾；其餘腳註沒有逐條查
+  - 〈台灣企業：台積電〉：張忠謀的年齡（54 歲離開德儀、56 歲創立、78 歲回任）與「發明」專業代工
+  - 〈新竹市〉：張忠謀「應孫運璿之邀回台」；孫運璿 1982 年前後邀過，他沒答應
+  - \_Technology Hub、\_People Hub、〈台灣人工智慧發展與未來策略〉：「發明」純代工，或把孫運璿寫成 1985 年的行政院長
+  - 張忠謀相關三項的佐證在 reports/research/2026-12/張忠謀.md；〈半導體產業〉的台積電成立日 1987-02-21 只有維基有，一起查
+
+### 當兵 EVOLVE — 全篇重寫，教召一節已在 12-23 補好
+
+- **Type**: `EVOLVE`
+- **Category**: Society
+- **Path**: `knowledge/Society/當兵.md`
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2026-12-23 by semiont-mainline（write-reserve 建議）
+- **Notes**:
+  - **為什麼**：教召以外的段落沒有重查；全篇約 2,700 字、沒有圖，新訓射擊一句引用 Quizlet 單詞卡
+  - **先做的小更新**：2026-12-24 立法院外交及國防委員會專案報告後，核對教召補償與優待那一段
+- **Pre-research**: [reports/research/2026-12/教召新制.md](../../reports/research/2026-12/教召新制.md)
 
 ### 民眾黨與黃國昌 NEW — 連任主席、藍白談 2028（需哲宇裁定）
 
@@ -379,43 +393,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 前半的引文與腳註已在 `287b9b28ff` 對齊原文，重寫時以那一版為準
 - **Reference**: [PR #2212](https://github.com/frank890417/taiwan-md/pull/2212) / [reports/research/2026-12/pr2212-taihu-review-2026-12-10.md](../../reports/research/2026-12/pr2212-taihu-review-2026-12-10.md)
 
-### 教召新制 EVOLVE — 每兩年一次，變成連訓四年
-
-- **Type**: `EVOLVE`
-- **Category**: Society
-- **Path**: knowledge/Society/當兵.md
-- **Priority**: `P1`
-- **Status**: `pending`
-- **Requested**: 2026-12-13 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: 2027-01-31（新制上路前的搜尋高點；過了改成常青更新）
-- **Notes**:
-  - **缺口確認**：`git grep -l "教育召集" -- 'knowledge/[A-Z]*'` = 0 檔；`教召` 內文 2 檔（〈當兵〉4 處、〈台灣國防與軍事現代化〉1 處）；`find knowledge -maxdepth 2 -name '*.md' -path "knowledge/[A-Z]*" | grep -E "兵役|義務役|後備"` = 0；〈當兵〉`lastVerified: 2026-07-17`；INBOX 0 條、DONE-LOG `兵役|義務役` 0 筆
-  - **時效**：國防部 12/11 公布，2027 年起「固定編組、連訓 4 年、每次 14 天」取代每 2 年施訓 1 次。媒體先寫「1 年 1 召」引發反彈，國防部澄清不增加法定總次數、單次天數與召集年限
-  - **這題裡的人在哪**：被編進固定編組、連續四年請 14 天假的後備軍人；得放人的雇主與小店老闆；基層後備部隊幹部；看到「1 年 1 召」標題先炸開的網友
-  - **建議切角**：從「收到教召令那天要跟老闆說什麼」寫起，先釐清這次改了什麼、沒改什麼，再接舊制為什麼被認為間隔太長、免召與緩召條件。補一節即可，不重寫全篇
-  - **必驗事實**：舊制「每 2 年 1 次」的法源與實際執行；2027 年適用對象與編組方式；《兵役法》第 43 條免召條件原文；111 年試行 14 天、115 年全面 14 天的時間點；「1 年 1 召」是媒體語言還是官方語言；受影響人數本班沒查
-  - **敏感度**：中。只寫制度與官方說法，不評價政策
-- **Reference**: [reports/probe/2026-12-13.md §T1-A](../../reports/probe/2026-12-13.md) / [中時 教召新制明年上路](https://www.chinatimes.com/realtimenews/20261212000152-260417) / [ctwant 國防部澄清](https://www.ctwant.com/article/510869/)
-
-### 非核家園入法 EVOLVE — 12 月 10 日那天，字眼被改掉
-
-- **Type**: `EVOLVE`
-- **Category**: Society
-- **Path**: knowledge/Society/台灣與核能的討論.md
-- **Priority**: `P1`
-- **Status**: `pending`
-- **Requested**: 2026-12-13 by twmd-news-lens-weekly (probe)
-- **Angle-expires**: 2027-01-31（本會期結束前；立法院排審時間待驗，排定後依實際日期改）
-- **Notes**:
-  - **缺口確認**：條目 `lastVerified: 2026-12-04`，第 209 行寫「環境基本法第 23 條『政府應訂定計畫，逐步達成非核家園目標』還在法典上」，12/10-11 行政院會通過的修正草案就是要改這一條；`git grep -l "環境基本法"` 只有這一檔，內文無院會通過一段；`缺電` 內文 4 檔無專條回應「張忠謀說缺電、經濟部回 26GW」。INBOX 0 條
-  - **時效**：草案刪除「非核家園」，改為逐步達成溫室氣體淨零排放目標，「核安無虞、核廢有解、社會共識」三原則入法；12/11 卓榮泰表示核廢處理仍須尋求社會共識
-  - **這題裡的人在哪**：寫進條文的行政院與環保署官員；恆春那些二十年來被問核三要不要重啟的居民；需要穩定電力的晶圓廠工程師；被拿掉字眼的環團
-  - **建議切角**：補一節「公投之後」，只寫三件已發生的事：公投公告、院會通過的草案字眼、張忠謀談話與經濟部回應。缺電與否寫成兩邊各自的數字與口徑並標歸屬，不下判斷
-  - **必驗事實**：草案條文字眼回行政院院會議事錄與立法院議案系統；張忠謀談話的日期與原話（目前只有轉述）；「2026-2035 新增供電 26GW」是誰在什麼場合說的、是否含再生能源；經濟日報 12/12 週線原文沒有把台股下跌歸因於張忠謀談話，不要寫成因果
-  - **敏感度**：中高。能源政策公投後仍是兩黨攻防題；只寫條文、公告票數、各方公開說法並標歸屬，不判核電該不該重啟
-  - **併入（2026-12-22，原「台灣與核能的討論 EVOLVE」P2 條，同一篇文章）**：各方開票夜與公告後的說法還沒補（只收逐字可查的，對稱護欄照研究報告 §5），行政院回應回原始出處；第二節〈非核第一年，近五成的電靠燃氣〉壓到三段以內、燈號對照搬到節首（研究報告 §11）；〈台灣氣候危機與淨零轉型〉案 21 同意票數與核三 1 號機日期有誤，另修。研究報告 [reports/research/2026-11/台灣與核能的討論.md](../../reports/research/2026-11/台灣與核能的討論.md)
-- **Reference**: [reports/probe/2026-12-13.md §T1-B](../../reports/probe/2026-12-13.md) / [聯合 公投後刪非核家園、張忠謀指缺電](https://udn.com/news/story/7238/9933850) / [風傳媒 卓榮泰回應](https://www.storm.mg/article/11189885)
-
 ### 台北上海雙城論壇 NEW — 一個城市對城市的論壇怎麼走到今天（需哲宇裁定）
 
 - **Type**: `NEW`
@@ -436,7 +413,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Type**: `NEW`
 - **Category**: Nature
 - **Priority**: `P1`
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-12-06 by twmd-news-lens-weekly (probe)
 - **Angle-expires**: 2027-02-28（這個冬季結束；之後開場換成歷次強聖嬰年，改常青）
 - **Notes**:
@@ -746,21 +723,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 站內已有〈台灣新媒體藝術〉〈謝德慶〉〈王新仁〉〈鄭文琦〉可當骨架與交叉
 - **Reference**: [reports/research/2026-09/當代藝術.md](../../reports/research/2026-09/當代藝術.md)
 
-### 張忠謀 EVOLVE — 巡邏查核 ❌ 10.4% 超門檻，早年生活整章是生成的因果故事，退回 REWRITE Stage 2 重寫
-
-- **Type**: `EVOLVE`
-- **Category**: People
-- **Path**: knowledge/People/張忠謀.md
-- **Priority**: `P0`
-- **Status**: `in-progress`（2026-12-23 第二波，寫作 session 由主線開；brief 在 [reports/article-inbox-triage-2026-12-22.md](../../reports/article-inbox-triage-2026-12-22.md) §七）
-- **Requested**: 2026-09-18 by semiont-heartbeat（FACTCHECK 月度巡邏 v2.2 母體第二篇）
-- **Notes**:
-  - **查核已跑完**（audit 在 `reports/research/2026-09/張忠謀.md`，這篇 03-17 初稿的第一份 research 檔）：140 原子 ✅ 76／⚠️ 42／❌ 22（去重 13／125＝10.4%）／🔴 0；20 條腳註 18 條指向兩個維基頁，[^9][^12][^13][^17] 的描述數字本身不在來源頁。依 FACTCHECK Phase 4 硬門檻 >10% 應退回 Stage 2 重寫，不只修補
-  - **已止血七處**（`89b721a3df`，主 session 親核 zh wiki／今周刊後改）：母親「徐韻徵」→「徐君偉」（12 語譯本同步）、1945 年 14 歲遷港 → 1945 遷上海／1948 年 17 歲遷港、資本額「220 億」→ 總投資 1.45 億美元三方比例、「領導突破 7/5/3 奈米」→ 5nm／3nm 是退休後、「仍在學習文學哲學」→ 每月兩本英文書「都不是文學」、史丹佛／MIT 名譽博士 → 清大／交大／台大、「2024 年破十兆」→ 2020 年 7 月破十兆／2024 年 3 月破二十兆
-  - **重寫要處理的**：早年生活整章（哈佛文學夢、因缺乏熱情轉 MIT、韓戰外籍生進不了軍方——自傳原文是父親安排的哈佛緩衝期、兩次博士資格考落榜才進職場，福特比希凡尼亞少一美元月薪）；42 條 ⚠️（年齡虛實歲、1983 離開 TI／通用儀器一年的職涯缺口沒寫、稱謂混用、七句無源填充句）；腳註結構每個具體數字各掛一手源，維基只留生平總覽一條
-  - **真人 People 條目**：脊椎判斷（一個把「跨界選擇」當主題的 lifeTree 要不要留）帶哲宇 review；文章 featured: true 且 12 語在線，放大係數最高
-- **Reference**: [reports/research/2026-09/張忠謀.md](../../reports/research/2026-09/張忠謀.md) §Critical issues（13 條 ❌ 各附刪改建議與替換來源）
-
 ### 社會運動與公民參與 EVOLVE — 巡邏 34 原子 9 錯止血後仍是條列大綱，featured 文章撐不起「從野百合到太陽花」的題目
 
 - **Type**: `EVOLVE`
@@ -1057,20 +1019,6 @@ BECOME_TAIWANMD.md Step 5 新增：
   - **重寫要處理的**：全文骨架抄自一篇懷舊專欄（關鍵評論網 2015），論點「第一座眷村為最後到達的人而建」已不成立，需要新的主脊。🔴 16 條是沒有出處的生活細節與認同敘事（汽油桶水井、第三代搶救、強力推動國語、第二代統獨分布）。可以跟〈四四南村〉〈台灣眷村菜〉分工：那兩篇寫一座村與一桌菜，這篇寫 888 處眷村從竹籬笆到改建條例的整條線
   - featured、譯本 12 語
 - **Reference**: [reports/research/2026-10/台灣眷村歷史.md](../../reports/research/2026-10/台灣眷村歷史.md)
-
-### 台灣同婚與性別平權 EVOLVE — 巡邏 114 原子 15 錯加 1 句查無此話，祁家威的年表整條錯位，連「他沒有在現場」都是反的
-
-- **Type**: `EVOLVE`
-- **Category**: Society
-- **Path**: knowledge/Society/台灣同婚與性別平權.md
-- **Priority**: `P1`
-- **Status**: `pending`
-- **Requested**: 2026-10-07 by semiont-heartbeat（FACTCHECK 月度巡邏母體，featured 優先抽）
-- **Notes**:
-  - **查核已跑完**（`reports/research/2026-10/台灣同婚與性別平權.md`）：114 原子 ✅ 45／⚠️ 19／❌ 15／🔴 13／💬 21／👻 1（❌＋👻 17.2%）。已止血（`872f4aef5`）：1986 年改回向立法院請願、8 月羈押、次年 1 月交保，公證 1998、戶政登記 2013；首日場景換成全國 526 對與台南安南區 08:00:46；祁家威 60 歲、穿紅西裝在北市府婚禮現場；公投 640 萬／338 萬、66:27 標成第 4 條；青島東路不是凱道；2022 年底 9,659 對；高雄 2010；泰國東南亞第一；釋字 748 與楊索引文改回逐字；結尾無主引語框與「國際人權組織譽為典範」刪除
-  - **重寫要處理的**：骨架是「一個人 33 年」加一長串清單（法律內容、遊行數字、四個「為什麼重要」），後半全是評價句。素材已在查核檔與 BBC 訪談：1975 年夏天英文課上的「homosexual」；記者會選在暗戀的同學在美國結婚那天；警總地下室半個月、新店軍監、看守所孝一舍；他靠在高處揮旗讓路人仰著拍他。跟〈LGBTQ〉〈人權與性別平等〉〈跨黨派的好政策〉分工，這篇寫一個人怎麼把同一個請求送進每一個窗口。2018 公投與立法段落政治人物多，事實照查、評價句判 💬，立場依 EDITORIAL 立體群像
-  - featured、譯本 12 語
-- **Reference**: [reports/research/2026-10/台灣同婚與性別平權.md](../../reports/research/2026-10/台灣同婚與性別平權.md)
 
 ### 台灣國家風景區系統 EVOLVE — 巡邏 59 原子 16 錯，四個設立年份與總面積寫錯，2023 年報數字有四處掛錯風景區
 
@@ -1618,7 +1566,7 @@ BECOME_TAIWANMD.md Step 5 新增：
 - **Category**: People
 - **Path**: knowledge/People/金城武.md
 - **Priority**: `P0`（2026-09-18 news-radar 升級：SC 7d 6,570 imp pos 11.3 CTR 1.0%，仍是全站第一大流量洩漏點，entry 已閒置兩個月）
-- **Status**: `pending`
+- **Status**: `in-progress`（2026-12-23 第三波，session 由主線開）
 - **Requested**: 2026-07-16 by twmd-evolve (session recall-workflow)
 - **Notes**:
   - **為什麼這篇 vs 其他**：SC 7d「金城武」1,904 曝光、排名 1.33、CTR 僅 2.84%——排名已是第一，每一分品質增益直接兌換成點擊與停留；現況 96 行 thin 對位置一的落地是聲譽風險。對照組：無名小站 2,025 曝光 CTR 0.74% 但文章 262 行尚可，病灶在 title/description（5 分鐘 SEO 快修，見下）；張懸與安溥 611 行已深，只需 freshness 重驗（lastVerified 2026-04-13）

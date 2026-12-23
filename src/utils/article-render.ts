@@ -471,6 +471,52 @@ renderer.heading = function ({ text, tokens, depth }) {
   return `<h${depth} id="${id}">${this.parser.parseInline(tokens)}</h${depth}>`;
 };
 
+// ── 表格：外包捲動層＋多欄表的欄寬下限（2026-12-23）──────────────────────────
+// 中文每個字都能斷行，瀏覽器會把多欄表擠到一字一行也不溢出；拉丁語系相反，長單字
+// 撐開表格，超出正文的部分在手機被切掉、在桌機蓋住側欄。外包 .tw-table-scroll 讓
+// 溢出留在表格裡，四欄以上的表另給每欄一個下限（樣式在 article.template.astro，
+// 只在手機生效）。
+//   三欄以下：只有外包層，欄寬不管。
+//   四欄：下限 4.2em，360px 寬的手機仍放得下，不必捲。
+//   五欄以上：下限 6em，放不下就橫向捲。
+// 內容本來就短的欄（次序、數字）用自己的長度當下限，不佔多餘的寬度。
+function _cellEm(cell: { text: string }): number {
+  const plain = cell.text
+    .replace(/<sup id="fnref-[\s\S]*?<\/sup>/g, '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/[*_`~]/g, '');
+  return Math.max(
+    ...plain
+      .split('\n')
+      .map((line) =>
+        [...line.trim()].reduce(
+          (sum, ch) => sum + ((ch.codePointAt(0) ?? 0) >= 0x2e80 ? 1 : 0.6),
+          0,
+        ),
+      ),
+  );
+}
+const _defaultTable = marked.Renderer.prototype.table;
+renderer.table = function (token) {
+  const html = _defaultTable.call(this, token) as string;
+  const cols = token.header.length;
+  if (cols < 4) return `<div class="tw-table-scroll">${html}</div>\n`;
+  const cap = cols === 4 ? 4.2 : 6;
+  let i = 0;
+  const sized = html.replace(/<th(?=[ >])/g, () => {
+    const col = i++;
+    const widest = Math.max(
+      _cellEm(token.header[col]),
+      ...token.rows.map((row) => _cellEm(row[col])),
+    );
+    const min = Math.round(Math.min(cap, Math.max(1, widest)) * 10) / 10;
+    return `<th style="--col-min:${min}em"`;
+  });
+  return `<div class="tw-table-scroll tw-table-multi">${sized}</div>\n`;
+};
+
 renderer.link = ({ href, title, text }) => {
   const isExternal =
     href?.startsWith('http://') || href?.startsWith('https://');
@@ -2177,8 +2223,16 @@ export function renderArticleHtml(
     },
   ) as string;
 
+  // 緊鄰的兩個腳註（`[^3][^11]`）會讀成「311」，在後一個 <sup> 標記起來讓 CSS 留空隙。
+  // 只能在這裡標：CSS 的 `sup + sup` 看不到中間的文字，會誤中隔著一句話的兩個腳註；
+  // 而 processFootnotes 印出的字樣被 _FN_REF_ESCAPED 逐字比對，不能改。
+  const markedHtml = parsedHtml.replace(
+    /<\/sup><sup (id="fnref-[^"]*")>/g,
+    '</sup><sup $1 class="fn-adj">',
+  );
+
   const { html: fullHtml, heroImageInBody } = dedupeHeroImage(
-    parsedHtml,
+    markedHtml,
     heroImage,
   );
 

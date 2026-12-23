@@ -1,0 +1,22 @@
+{
+  "name": "taiwanmd-publisher-worker",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Taiwan.md 孢子發佈器 — Cloudflare Worker（Threads／Instagram／X 官方 API）",
+  "scripts": {
+    "dev": "npx wrangler dev --port 8788",
+    "deploy": "npx wrangler deploy",
+    "test": "node --no-warnings --test test/*.test.js"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "wrangler": "^4.144.0"
+  },
+  "overrides": {
+    "sharp": "^0.35.4",
+    "ws": "8.23.1"
+  }
+}

@@ -22,6 +22,7 @@
 
 import argparse
 import hashlib
+import http.client
 import importlib.util
 import json
 import os
@@ -33,7 +34,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -202,9 +203,36 @@ def api_post(path, data, token):
             msg = err.get("error_user_msg") or err.get("message") or raw[:200]
             raise tr.ApiError(tr._scrub(msg, token), err.get("code"), err.get("error_subcode")) from None
         except ValueError:
-            raise tr.ApiError(tr._scrub(f"HTTP {e.code}: {raw[:200]}", token)) from None
-    except urllib.error.URLError as e:
-        raise tr.ApiError(tr._scrub(f"連線失敗：{e.reason}", token)) from None
+            kind = Unconfirmed if e.code >= 500 else tr.ApiError
+            raise kind(tr._scrub(f"HTTP {e.code}: {raw[:200]}", token)) from None
+    except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException) as e:
+        # 請求可能已經送到、只是回應沒回來，所以跟平台明確拒絕分開
+        raise Unconfirmed(tr._scrub(f"連線失敗：{getattr(e, 'reason', e)}", token)) from None
+
+
+class Unconfirmed(tr.ApiError):
+    """不知道平台有沒有收到。"""
+
+
+def publish_container(cid, token, tries=3, pause=5):
+    """發佈容器。逾時或 5xx 就用同一個 creation_id 再送：已經發出去時，Meta 會回既有貼文的 id，不會多發一則
+    （developers.facebook.com/documentation/threads/troubleshooting，2026-12-23 讀）。"""
+    for i in range(1, tries + 1):
+        try:
+            pid = api_post("/me/threads_publish", {"creation_id": cid}, token).get("id")
+            if pid:
+                return pid
+            last = Unconfirmed("平台有回應，但沒有給貼文 id")
+        except Unconfirmed as e:
+            last = e
+        except tr.ApiError as e:
+            if e.code not in (1, 2):  # 1、2 是 Meta 的暫時性錯誤，其他是明確拒絕
+                raise
+            last = Unconfirmed(str(e), e.code, e.subcode)
+        if i < tries:
+            print(f"  … 沒有確認到結果，用同一個容器再送（{i}/{tries - 1}）：{last}", file=sys.stderr)
+            time.sleep(pause)
+    raise last
 
 
 def wait_container(cid, token, label, timeout=300):
@@ -267,20 +295,44 @@ def _norm(t):
     return re.sub(r"\s+", "", t or "")
 
 
+def local_records(content_hash_):
+    if not PUBLISH_LOG.exists():
+        return []
+    out = []
+    for line in PUBLISH_LOG.read_text(encoding="utf-8").splitlines():
+        try:
+            rec = json.loads(line)
+        except ValueError:
+            continue
+        if rec.get("hash") == content_hash_:
+            out.append(rec)
+    return out
+
+
+def pending_container(content_hash_):
+    """上次送出發佈、但沒確認到結果的容器。容器 24 小時失效，超過 23 小時就不再接續。"""
+    pending = None
+    for rec in local_records(content_hash_):
+        pending = rec if rec.get("kind") == "attempt" else None
+    if not pending:
+        return None
+    at = datetime.strptime(pending["at"], "%Y-%m-%d %H:%M").replace(tzinfo=tr.TPE)
+    return pending["creation_id"] if datetime.now(tr.TPE) - at < timedelta(hours=23) else None
+
+
 def already_published(plan, token):
-    if PUBLISH_LOG.exists():
-        for line in PUBLISH_LOG.read_text(encoding="utf-8").splitlines():
-            try:
-                rec = json.loads(line)
-            except ValueError:
-                continue
-            if rec.get("hash") == plan["hash"]:
-                return f"本機紀錄 {PUBLISH_LOG} 已有同雜湊：{rec.get('permalink')}"
+    for rec in reversed(local_records(plan["hash"])):
+        if rec.get("post_id"):
+            return f"本機紀錄 {PUBLISH_LOG} 已有同雜湊：{rec.get('permalink') or rec['post_id']}"
     resp = tr.api_get("/me/threads", {"fields": "id,text,permalink,timestamp", "limit": 25}, token)
     for p in resp.get("data", []):
         if _norm(p.get("text")) == _norm(plan["text"]):
             return f"帳號最近 25 則已有同內容：{p.get('permalink')}"
     return None
+
+
+def _now():
+    return datetime.now(tr.TPE).strftime("%Y-%m-%d %H:%M")
 
 
 def log_published(rec):
@@ -365,35 +417,64 @@ def cmd_publish(args):
         return 1
 
     print(f"# 發佈 雜湊 {plan['hash']}")
+    base = {"hash": plan["hash"], "spore_id": args.spore_id, "slug": args.slug,
+            "media_type": plan["media_type"], "images": len(plan["images"])}
+    cid = pending_container(plan["hash"])
+    sent = bool(cid)
     try:
-        cid = create_main_container(plan, token)
-        time.sleep(5)
-        post_id = api_post("/me/threads_publish", {"creation_id": cid}, token)["id"]
-    except tr.ApiError as e:
-        print(f"❌ 主貼沒有發出去：{e} {tr.token_hint(e)}", file=sys.stderr)
-        print("   重試前先跑 harvest 或看帳號，確認真的沒發出去，避免重複。", file=sys.stderr)
+        if cid:
+            print(f"  接續上次沒確認到結果的容器 {cid}")
+        else:
+            cid = create_main_container(plan, token)
+            time.sleep(5)
+            log_published({**base, "at": _now(), "kind": "attempt", "creation_id": cid})
+            sent = True
+        post_id = publish_container(cid, token)
+    except Unconfirmed as e:
+        if not sent:
+            print(f"❌ 主貼沒有發出去，還在準備圖文就斷線了：{e}", file=sys.stderr)
+            return 1
+        print(f"❌ 不確定主貼有沒有發出去：{e}", file=sys.stderr)
+        print(f"   容器 {cid} 已記在 {PUBLISH_LOG}。先看帳號；沒看到就重跑同一個指令，會接著用同一個容器，不會多發。",
+              file=sys.stderr)
         return 1
-    main = verify_post(post_id, plan["text"], token)
-    rec = {"hash": plan["hash"], "at": datetime.now(tr.TPE).strftime("%Y-%m-%d %H:%M"),
-           "post_id": post_id, "permalink": main.get("permalink"), "spore_id": args.spore_id,
-           "slug": args.slug, "media_type": plan["media_type"], "images": len(plan["images"])}
-    log_published(rec)
-    print(f"✓ 主貼已發佈 {main.get('permalink')}（id {post_id}）")
-    print(f"  內文一致：{'是' if main['text_matches'] else '否 ⚠️'}，段落 {main['paragraphs']}／{plan['paragraphs']}")
+    except tr.ApiError as e:
+        if sent:
+            log_published({**base, "at": _now(), "kind": "rejected", "creation_id": cid})
+        print(f"❌ 主貼沒有發出去：{e} {tr.token_hint(e)}", file=sys.stderr)
+        return 1
+    rec = {**base, "at": _now(), "post_id": post_id}
+    log_published(rec)  # 先記再讀回：讀回失敗也不會忘記這則已經發了
+    print(f"✓ 主貼已發佈（id {post_id}）")
+    main = {}
+    try:
+        main = verify_post(post_id, plan["text"], token)
+        log_published({**rec, "kind": "verified", "permalink": main.get("permalink")})
+        print(f"  {main.get('permalink')}")
+        print(f"  內文一致：{'是' if main['text_matches'] else '否 ⚠️'}，段落 {main['paragraphs']}／{plan['paragraphs']}")
+    except (tr.ApiError, OSError) as e:
+        print(f"  ⚠️ 已經發出去了，但讀不回來核對：{e}。不要重發，到帳號上看。", file=sys.stderr)
 
+    failed_reply = False
     if plan["reply"] is not None:
         try:
             rcid = create_reply_container(plan["reply"], post_id, token)
             time.sleep(3)
-            reply_id = api_post("/me/threads_publish", {"creation_id": rcid}, token)["id"]
-            reply = verify_post(reply_id, plan["reply"], token)
-            rec["reply_id"], rec["reply_permalink"] = reply_id, reply.get("permalink")
-            log_published({**rec, "kind": "reply"})
-            print(f"✓ 自回覆已發佈 {reply.get('permalink')}（內文一致：{'是' if reply['text_matches'] else '否 ⚠️'}）")
+            reply_id = publish_container(rcid, token)
+            log_published({**rec, "kind": "reply", "reply_id": reply_id})
+            print(f"✓ 自回覆已發佈（id {reply_id}）")
+            try:
+                reply = verify_post(reply_id, plan["reply"], token)
+                print(f"  {reply.get('permalink')}（內文一致：{'是' if reply['text_matches'] else '否 ⚠️'}）")
+            except (tr.ApiError, OSError) as e:
+                print(f"  ⚠️ 自回覆發出去了，但讀不回來核對：{e}", file=sys.stderr)
         except tr.ApiError as e:
-            print(f"❌ 主貼已發佈，但自回覆失敗：{e} {tr.token_hint(e)}", file=sys.stderr)
-            print("   不要重發主貼，只補自回覆。", file=sys.stderr)
+            failed_reply = True
+            print(f"❌ 主貼已發佈，但自回覆沒有確認成功：{e} {tr.token_hint(e)}", file=sys.stderr)
+            print("   不要重發主貼。先看主貼底下有沒有回覆，沒有才手動補。", file=sys.stderr)
 
+    if not main.get("permalink"):
+        return 1
     lo = logged_out_check(main.get("permalink"))
     seen = lo["og_description"] and _norm(plan["text"].split("\n")[0])[:8] in _norm(lo["og_description"])
     print(f"  登出狀態開貼文：HTTP {lo['status']}，og:description {'有內文 ✓' if seen else '沒看到內文 ⚠️（用瀏覽器登出再確認）'}")
@@ -402,7 +483,7 @@ def cmd_publish(args):
         print(f"python3 scripts/tools/spore-db.py add-spore --id {args.spore_id} "
               f"--date {datetime.now(tr.TPE):%Y-%m-%d} --platform threads --slug {args.slug} "
               f"--url {main.get('permalink')}")
-    return 0
+    return 1 if failed_reply else 0
 
 
 def add_post_args(p):

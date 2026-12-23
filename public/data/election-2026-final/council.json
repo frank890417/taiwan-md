@@ -3402,7 +3402,7 @@
               "number": 7,
               "name": "謝志忠",
               "party": "民主進步黨",
-              "votes": 24643,
+              "votes": 24644,
               "pct": 21.09,
               "elected": false,
               "inTop": true
@@ -3411,8 +3411,8 @@
               "number": 3,
               "name": "蔡怡萱",
               "party": "民主進步黨",
-              "votes": 22826,
-              "pct": 19.54,
+              "votes": 22816,
+              "pct": 19.53,
               "elected": false,
               "inTop": true
             },
@@ -3420,7 +3420,7 @@
               "number": 4,
               "name": "邱愛珊",
               "party": "中國國民黨",
-              "votes": 18427,
+              "votes": 18428,
               "pct": 15.77,
               "elected": false,
               "inTop": true
@@ -3429,8 +3429,8 @@
               "number": 6,
               "name": "連小華",
               "party": "台灣民眾黨",
-              "votes": 13352,
-              "pct": 11.43,
+              "votes": 13348,
+              "pct": 11.42,
               "elected": false,
               "inTop": true
             },
@@ -3438,8 +3438,8 @@
               "number": 9,
               "name": "陳本添",
               "party": "中國國民黨",
-              "votes": 11368,
-              "pct": 9.73,
+              "votes": 11383,
+              "pct": 9.74,
               "elected": false,
               "inTop": true
             },
@@ -3447,7 +3447,7 @@
               "number": 8,
               "name": "王朝坤",
               "party": "無黨籍",
-              "votes": 11070,
+              "votes": 11068,
               "pct": 9.47,
               "elected": false,
               "inTop": false
@@ -3456,7 +3456,7 @@
               "number": 2,
               "name": "連佳振",
               "party": "中國國民黨",
-              "votes": 9789,
+              "votes": 9791,
               "pct": 8.38,
               "elected": false,
               "inTop": false
@@ -3465,7 +3465,7 @@
               "number": 1,
               "name": "黃朝淵",
               "party": "親民黨",
-              "votes": 5144,
+              "votes": 5139,
               "pct": 4.4,
               "elected": false,
               "inTop": false
@@ -3474,7 +3474,7 @@
               "number": 5,
               "name": "劉和豐",
               "party": "無黨籍",
-              "votes": 215,
+              "votes": 216,
               "pct": 0.18,
               "elected": false,
               "inTop": false

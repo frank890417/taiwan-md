@@ -65,8 +65,8 @@ jobs:
       # harvest/ui 的 build 會往上讀根目錄 tsconfig.json（extends astro/tsconfigs/strict），
       # 要根目錄的 node_modules；拆 job 前是 contracts 那條第一步裝的
       - run: npm ci --ignore-scripts --no-audit
-      # 以下四個子專案互相獨立，所以用 `if: !cancelled()` 讓其中一個紅掉時
-      # 另外三個照樣跑完。沒有這一行的話，步驟是循序的、第一個紅的就讓後面
+      # 以下五個子專案互相獨立，所以用 `if: !cancelled()` 讓其中一個紅掉時
+      # 另外四個照樣跑完。沒有這一行的話，步驟是循序的、第一個紅的就讓後面
       # 全部 skipped——2026-10-24 那次 main 的 run 就是這樣：repo 根的 audit
       # 紅了，後面十一個步驟（含 check:types、pytest、四個子專案）全是
       # skipped，一條 job 只報了一件事。閘門強度不變：任一步紅，整條 job 仍然紅。
@@ -78,6 +78,9 @@ jobs:
         if: ${{ !cancelled() }}
       - run: npm ci --ignore-scripts && npm audit --audit-level=high && npm test
         working-directory: workers/mcp
+        if: ${{ !cancelled() }}
+      - run: npm ci --ignore-scripts && npm audit --audit-level=high && npm test
+        working-directory: workers/publisher
         if: ${{ !cancelled() }}
       # cli 的 vitest 在 2026-10-08 前只跑在 npm-publish-cli.yml 裡，而那條靠
       # `cli-v*` tag 觸發——意思是 CLI 的紅燈要等到「發佈那一刻」才會被看到。

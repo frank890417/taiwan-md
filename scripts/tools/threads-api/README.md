@@ -1,10 +1,10 @@
-# threads-api：Threads 官方 API 唯讀試做
+# threads-api：Threads 官方 API
 
-孢子收成班現在用瀏覽器點進每則貼文抄數字。這個資料夾試另一條路：用 Threads 官方 API 讀 @taiwandotmd 自己貼文的成效和回覆串。
+用 Threads 官方 API 讀 @taiwandotmd 自己貼文的成效和回覆串。2026-12-23 起，收成班的 Threads 部分先走這裡，讀不到才退回瀏覽器（SPORE-HARVEST-PIPELINE §Threads 先走官方 API）。
 
 - **只讀**：`threads-read.py` 只發 GET，沒有發文、回覆、隱藏、刪除。App 也只申請讀取權限。
-- **不寫 spore-db**：`harvest` 只把 `spore-db.py add-metrics` 指令印出來，要不要寫入由人決定。
-- **權杖只住 macOS 鑰匙圈**：不進 git、不貼進對話、不放在指令參數裡。
+- **寫入要明說**：`harvest` 預設只印出 `spore-db.py add-metrics` 指令；加 `--write --batch <敘事檔名>` 才寫進 `spore-metrics.json`。
+- **權杖住 macOS 鑰匙圈**（營運機與 Linux 放 `~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token`，權限 600，有檔案就先用檔案）：不進 git、不貼進對話、不放在指令參數裡。
 
 背景與路線比較：[reports/spore-distribution-research-2026-12-04.md](../../../reports/spore-distribution-research-2026-12-04.md) §七 步驟 1。
 
@@ -64,6 +64,32 @@
 security add-generic-password -U -s taiwanmd-threads-readonly -a taiwandotmd -w
 ```
 
+**給營運機（Mac mini）**：這台 MacBook 的鑰匙圈已經有權杖時，在 MacBook 的終端機跑這一行就會放過去，畫面不會顯示權杖。SSH 帳號記在 `.taiwanmd/MACHINE.local.md`。
+
+```bash
+security find-generic-password -s taiwanmd-threads-readonly -a taiwandotmd -w | ssh musebase@mouhouse-macmini 'umask 077; cat > ~/.config/taiwan-md/credentials/taiwanmd-threads-readonly.token'
+```
+
+### Linux 與營運機
+
+macOS 用鑰匙圈，Linux 用檔案。兩支權杖各一個檔，在 `~/.config/taiwan-md/credentials/`：
+
+- `taiwanmd-threads-readonly.token`：收成用，只能讀。
+- `taiwanmd-threads-publish.token`：發文用。只給真的要發文的機器。
+
+1. 在你自己的終端機 `ssh` 進那台，在 taiwan-md 資料夾跑 `threads-read.py setup`（讀取）或 `threads-post.py setup`（發文）。輸入時畫面不會顯示字元，檔案會自動建好，只有自己的帳號讀得到。
+2. 跑 `whoami` 確認是 @taiwandotmd。
+3. 每 60 天內要跑一次 `refresh`，過期就得重來。
+
+不會外流的地方：
+
+- 檔案在 repo 外面，不會進 git。別的帳號也讀得到時，腳本會拒絕使用。
+- 腳本不把權杖放進指令參數，也不印在畫面或錯誤訊息裡。
+- 不要寫進 `.env`、systemd 設定或排程指令，也不要在指令前面用 `TOKEN=…` 帶入，這些會留在紀錄裡。
+- 放容器裡跑：把那個資料夾掛成磁碟區，用 `TWMD_CREDS_DIR` 指過去。要可以寫入，不然不能換新。
+
+檢查這台缺什麼：`python3 scripts/tools/spore-doctor.py`（只看有沒有，不讀內容）。
+
 ### 6. 確認
 
 ```bash
@@ -85,6 +111,12 @@ python3 scripts/tools/threads-api/threads-read.py harvest --spore 177
 
 # 最近 6 則 Threads 孢子，連回覆內容一起列（巢狀回覆會縮排）
 python3 scripts/tools/threads-api/threads-read.py harvest --recent 6 --show-replies
+
+# 收成班用：30 天內的 Threads 孢子全收，寫進 spore-metrics.json
+python3 scripts/tools/threads-api/threads-read.py harvest --within-days 30 --write --batch batch-2026-12-23-3-spores
+
+# 全帳號新留言：掃每一則貼文的回覆串，列出某個時間之後讀者留的話（約 20 秒）
+python3 scripts/tools/threads-api/threads-read.py replies --since '2026-12-15 06:30'
 
 # 整包 JSON（另存檔請放 repo 外面）
 python3 scripts/tools/threads-api/threads-read.py harvest --spore 177 --json
@@ -134,27 +166,30 @@ THREADS_READ_FIXTURE=/path/to/fixture.json python3 scripts/tools/threads-api/thr
 
 fixture 是 `{"/me/threads": {...}, "/<media_id>/insights": {...}, "/<media_id>/conversation": {...}}`，翻頁用 `"<path>?after=<cursor>"` 當 key，值是 API 原樣回應。
 
-## 發文試做：`threads-post.py`（暫停中，還沒對 Threads 發過任何東西）
+## 發文試做：`threads-post.py`（可以用了，還沒對 Threads 發過任何東西）
 
 三段，越往後越公開：
 
 - `plan`：只在本機檢查。字數照 Meta 算法（表情符號按 UTF-8 位元組計，上限 500），連結最多 5 個，圖片網址抓得到、PNG／JPEG、8 MB 以內，最後印出內容雜湊。
 - `containers`：建媒體容器並等處理完，不發佈，外人看不到。可加 `--reply-to <媒體 id>` 測自回覆權限。
-- `publish`：真的發。必須帶 `plan` 印出的 `--confirm <雜湊>`，內容改一個字雜湊就會變。發之前會查本機紀錄 `~/.taiwanmd/threads-published.jsonl` 和帳號最近 25 則，同內容就拒發。主貼發出去之後，自回覆如果失敗，不會重發主貼。
+- `publish`：真的發。必須帶 `plan` 印出的 `--confirm <雜湊>`，內容改一個字雜湊就會變。發之前會查本機紀錄 `~/.taiwanmd/threads-published.jsonl` 和帳號最近 25 則，同內容就拒發。主貼發出去之後，自回覆如果失敗，不會重發主貼。送出後逾時，會用同一個容器重送（Meta 對同一個容器只會發一則）；整支中斷後重跑，23 小時內會接續原本的容器。
+
+圖要先有公開網址：`python3 scripts/tools/spore-media-upload.py --slug <代號> 圖.png`，會印出 `media.taiwan.md` 的網址。
 
 發文權杖另外存在 service `taiwanmd-threads-publish`，唯讀權杖不動，收成班只拿得到唯讀那支。主題預設「台灣」（`topic_tag`），AI 標示預設關（`--ai-label` 開）。
 
 ### 發文試做進度
 
-| 時間（12/4） | 做了什麼                                                                                                               | 結果                                                                                  |
-| ------------ | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| 21:2x        | 哲宇：「開始發文試做」。讀 Meta 發文文件                                                                               | 要加 `threads_content_publish`。自回覆是否另需 `threads_manage_replies`，文件沒寫清楚 |
-| 21:30        | 寫 `threads-post.py`，用花磚公告草稿跑 `plan`                                                                          | 輪播 8 張、主貼 495／500 字、7 段、1 個連結，8 張 GitHub raw 圖都抓得到               |
-| 21:3x        | 哲宇加了發文權限、重產權杖、跑 `threads-post.py setup`                                                                 | 發文權杖 21:36 存進鑰匙圈                                                             |
-| 21:34        | 主線轉哲宇：「先不要發布測試貼文，但要完整記錄測試進度」                                                               | 暫停：不建容器、不發佈                                                                |
-| 21:37        | 用發文權杖唯讀查 `GET /me/threads_publishing_limit`                                                                    | 讀得到，今天已用 0／250 則、回覆 0／1000 則，確認發文權限有拿到                       |
-| 21:41        | 主線補充：容器（POST /threads）也不建，`threads-post.py` 留著不跑；第一則要不要用 API 發、頁首與分頁圖示落差記成待決定 | 照辦。待決定清單在報告 §十                                                            |
-| 下一步       | 哲宇決定可以測時：`containers`（不公開）驗圖片網址與自回覆權限 → 哲宇點頭內容 → `publish` → 登出狀態確認外人看得到     | 等哲宇                                                                                |
+| 時間（12/4）        | 做了什麼                                                                                                               | 結果                                                                                  |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 21:2x               | 哲宇：「開始發文試做」。讀 Meta 發文文件                                                                               | 要加 `threads_content_publish`。自回覆是否另需 `threads_manage_replies`，文件沒寫清楚 |
+| 21:30               | 寫 `threads-post.py`，用花磚公告草稿跑 `plan`                                                                          | 輪播 8 張、主貼 495／500 字、7 段、1 個連結，8 張 GitHub raw 圖都抓得到               |
+| 21:3x               | 哲宇加了發文權限、重產權杖、跑 `threads-post.py setup`                                                                 | 發文權杖 21:36 存進鑰匙圈                                                             |
+| 21:34               | 主線轉哲宇：「先不要發布測試貼文，但要完整記錄測試進度」                                                               | 暫停：不建容器、不發佈                                                                |
+| 21:37               | 用發文權杖唯讀查 `GET /me/threads_publishing_limit`                                                                    | 讀得到，今天已用 0／250 則、回覆 0／1000 則，確認發文權限有拿到                       |
+| 21:41               | 主線補充：容器（POST /threads）也不建，`threads-post.py` 留著不跑；第一則要不要用 API 發、頁首與分頁圖示落差記成待決定 | 照辦。待決定清單在報告 §十                                                            |
+| 12/23 13:09         | 哲宇選「先做收成和驗權限」。跑 `containers`：單圖＋替代文字、對 #170 的自回覆，各約 5 秒處理完，沒有發佈               | 兩個容器都 FINISHED。發文與自回覆權限都在，圖從 taiwan.md 抓得到，不用重產權杖        |
+| 下一步（12/4 寫的） | 哲宇決定可以測時：`containers`（不公開）驗圖片網址與自回覆權限 → 哲宇點頭內容 → `publish` → 登出狀態確認外人看得到     | 等哲宇                                                                                |
 
 ## 之後（不在這次範圍）
 
