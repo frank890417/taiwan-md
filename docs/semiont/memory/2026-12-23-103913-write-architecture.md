@@ -1,4 +1,4 @@
-# 2026-12-23-104000-write-architecture — 〈台灣建築〉重寫：0 條腳註的總覽，改成 51 條，舊稿查出 21 處問題
+# 2026-12-23-103913-write-architecture — 〈台灣建築〉重寫：0 條腳註的總覽，改成 51 條，舊稿查出 21 處問題
 
 > session write-architecture — 主線 session 派工（第二波第 4 篇；哲宇 12-23：開第二波）
 > Session span: 2026-12-23 09:58 → 2026-12-23 10:42 +0800
@@ -38,7 +38,7 @@
 
 本 session 新 handoff：
 
-- [ ] 主線：補 ARTICLE-INBOX、ARTICLE-DONE-LOG 與 MEMORY 索引列 `2026-12-23-104000-write-architecture`
+- [ ] 主線：補 ARTICLE-INBOX、ARTICLE-DONE-LOG 與 MEMORY 索引列 `2026-12-23-103913-write-architecture`
 - [ ] twmd-babel-nightly：〈台灣建築〉標題與正文全換，各語譯本要重翻（動得了譯本）
 - [ ] 下一次修訂這篇的 session：請好茶族人看過開場與結尾，補一張授權清楚的樂生照片（`knowledge/Art/台灣建築.md`）
 
