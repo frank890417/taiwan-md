@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T07:15:37+08:00",
-    "zhCommitHead": "6b62866d92",
+    "lastUpdated": "2026-12-24T07:31:13+08:00",
+    "zhCommitHead": "9be035e3c5",
     "totalZh": 1463,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1463,
-        "fresh": 1280,
-        "stale": 25,
+        "fresh": 1281,
+        "stale": 24,
         "metadata_stale": 12,
         "missing": 146,
         "orphan": 0
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1463,
-        "fresh": 1264,
-        "stale": 30,
+        "fresh": 1265,
+        "stale": 29,
         "metadata_stale": 21,
         "missing": 148,
         "orphan": 0
@@ -102082,20 +102082,18 @@
         "ko": {
           "path": "ko/Nature/taiwan-climate-change-net-zero-transition.md",
           "translatedFrom": "Nature/台灣氣候危機與淨零轉型.md",
-          "sourceCommitSha": "f968b88fb5",
-          "sourceContentHash": "sha256:e17f8ccac18bf65b",
-          "sourceBodyHash": "sha256:65e86904ae441416",
-          "translatedAt": "2026-12-05T01:15:14.206675+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:6420d145728f29e7",
+          "sourceBodyHash": "sha256:9f39c28907342284",
+          "translatedAt": "2026-12-23T23:07:52.069443+00:00",
           "translationLastCommit": "7d98ec64",
           "translationLastModified": "2026-12-05T10:44:15+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 69776,
+          "bytes": 76910,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Nature/taiwan-climate-change-net-zero-transition.md",
@@ -141517,18 +141515,18 @@
         "id": {
           "path": "id/People/tsmc-morris-chang.md",
           "translatedFrom": "People/張忠謀.md",
-          "sourceCommitSha": "f2b48b60c5",
-          "sourceContentHash": "sha256:a6a3cf2441fdbe3c",
-          "sourceBodyHash": "sha256:0b0d1fd6c8d63d0e",
-          "translatedAt": "2026-11-24T03:38:59.166771+00:00",
+          "sourceCommitSha": "872ccdba48",
+          "sourceContentHash": "sha256:8704ecabc85e7b4a",
+          "sourceBodyHash": "sha256:8395245f1c340b2c",
+          "translatedAt": "2026-12-23T23:22:34.018559+00:00",
           "translationLastCommit": "6a7bc307",
           "translationLastModified": "2026-11-24T12:28:00+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 50590,
+          "footnoteDefs": 38,
+          "bytes": 63107,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (38→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/tsmc-morris-chang.md",
@@ -205208,8 +205206,8 @@
           "sourceContentHash": "sha256:24f3543fcc9b84fb",
           "sourceBodyHash": "sha256:daa7cf6913b9e684",
           "translatedAt": "2026-12-23T21:39:13.238334+00:00",
-          "translationLastCommit": "46eb28b9",
-          "translationLastModified": "2026-11-19T01:21:25+08:00",
+          "translationLastCommit": "9be035e3",
+          "translationLastModified": "2026-12-24T07:15:38+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 73300,
