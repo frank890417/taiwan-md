@@ -60,7 +60,7 @@ upstream_canonical:
 │                                                                          │
 │   Stage 4: SHIP ──→ 送出去（本檔 + SPORE-VERIFY canonical）             │
 │            ├── Step 4.1 配圖（make-spore.sh）                            │
-│            ├── Step 4.2 URL encode                                       │
+│            ├── Step 4.2 英文網址 + UTM（spore-url.py）                   │
 │            ├── Step 4.3 Platform 分流（Threads / X / both）              │
 │            └── Step 4.4 Hook tier 自檢                                   │
 │              ↳ Hard gate: 12 SHIP checklist items                        │
@@ -88,7 +88,7 @@ upstream_canonical:
 2. **配圖忠實性 v3.11 + CI/CD wait v3.7**（2026-07-14 哲宇 directive）— (a) 發布圖必須逐字繼承文章 frontmatter `title`／`description`，SHIP 禁用 `--title`／`--desc` 覆寫；(b) make-spore.sh default local server 不抓 prod；(c) 抓完圖 AI 視覺自檢文字、版面與文章內容；(d) Post 前 polling CI/CD **60 min cap + 30 min soft alert + defer-to-next-routine fallback** 確認 prod live 才發
 3. **Routine context auto-decisions (v3.8)** — `SPORE_ROUTINE_MODE=1` 偵測，Platform default **both (Threads + X)** / Hook tier 1b default / Skip 多版本提案 + 混合策略 / Skip multi-language fan-out / Image check 走 plugin（per §Routine context 自動決策 defaults table）
 4. **Step 3 朋友 tone prime** — 第一秒像新聞 lead = AI 水印，必須有「你知道嗎？」「欸，」curiosity prefix（spore_writing plugin Wave 2 gate）
-5. **Step 4.2 URL encode + UTM** — 中文 URL 必跑 `python3 -c "urllib.parse.quote..."`，UTM 三段全填（utm_source / medium=spore / campaign=s{N}）
+5. **Step 4.2 英文網址 + UTM** — 用 `python3 scripts/tools/spore-url.py <中文檔名> --platform … --n … --check` 產生，不手打；UTM 三段全填（utm_source / medium=spore / campaign=s{N}）
 
 ---
 
@@ -280,6 +280,8 @@ VERIFY 全過 → 進 WRITE。
 
 ### 寫 prose
 
+**先答完 [SPORE-WRITING §以終為始](SPORE-WRITING.md) 的兩題再動筆**：像不像在說故事、會不會讓人好奇？人們的共鳴點是什麼？答案寫進 blueprint，定稿後用同樣兩題驗收。
+
 按選定模板的結構寫，遵循 **[SPORE-WRITING.md](SPORE-WRITING.md)** 通用寫作規則 + 進階寫作技術：
 
 ### 🚨 v6.3 STRICT READ + HARD GATE 升級（2026-05-28）
@@ -334,38 +336,42 @@ python3 scripts/tools/article-health.py docs/factory/spore-blueprints/{N}-{slug}
 
 > 🔁 **Routine 自動 ship 例外**（2026-05-25 新增）：`twmd-spore-publish-daily` 10:00 + `twmd-rewrite-daily` 18h v6.1 full-cycle 兩條 routine 在 `SPORE_ROUTINE_MODE=1` context 下走自動 ship Threads + X 雙平台，由 SOCIAL-POSTING v0.5 AI pre+post-ship verify 取代 human confirm gate。MANIFESTO §自主權邊界「對外輸出層 human-must」鎖人類仍是 manual session default — routine 例外條款待 [LESSONS-INBOX 2026-05-25 spore-publish-design entry](../semiont/LESSONS-INBOX.md) distill 後明文進 MANIFESTO canonical。本檔 §Routine context 自動決策 defaults (v3.7 table) 是 routine 場景的 in-pipeline canonical。
 
-### URL encode + UTM 雙 URL 輸出（2026-05-17 哲宇 directive 升級）
+### 英文網址 + UTM 雙 URL 輸出（2026-12-23 改用英文網址）
 
-> ⚠️ 鐵律：所有孢子中的 URL，中文部分必須 URL encode。沒有例外。
+> ⚠️ 鐵律（2026-12-23 哲宇 directive）：**發文網址用英文網址**。原話：「以後發文網址感覺可以用英文slug, 才不會轉貼或是複製壞掉」。中文網址 encode 後很長，轉貼時容易斷掉。
 >
 > ⚠️ 鐵律：**output spore 給觀察者時，default 同時生成 Threads + X 兩個 UTM-tagged URL**。
 > 不管 Platform allocation 預設哪個平台 — 觀察者要看到雙 URL 才能決定要不要 fan out（per #74/#75 陳建年 ship pattern）。
 
 ```bash
-# 生成 encoded URL
-python3 -c "import urllib.parse; print('https://taiwan.md/<category>/' + urllib.parse.quote('<slug>') + '/')"
-
-# 範例：
-python3 -c "import urllib.parse; print('https://taiwan.md/food/' + urllib.parse.quote('珍珠奶茶') + '/')"
-# → https://taiwan.md/food/%E7%8F%8D%E7%8F%A0%E5%A5%B6%E8%8C%B6/
+# 不要手打，用工具產生（--check 會確認線上真的打得開）
+python3 scripts/tools/spore-url.py 國安基金 --platform threads --n 183 --check
+python3 scripts/tools/spore-url.py 國安基金 --platform x --n 184 --check
+# → https://taiwan.md/economy/national-financial-stabilization-fund/?utm_source=x&utm_medium=spore&utm_campaign=s184
 ```
+
+- 英文網址會轉到中文正文，UTM 原樣保留。登記檔是 `config/article-aliases.json`。
+- 新文章還沒英譯也能有英文網址：先在 `knowledge/_slug-map.json` 登記英文 slug，跑 `node scripts/core/generate-article-aliases.mjs`，commit、推 main，等部署完。**這一步要在發文前做完**，臨到發文才補要多等一次部署。
+- 英文網址只用在對外貼文和留言。sitemap、站內連結照舊用中文正文網址，`check-url-contract` 會擋。
+- 已經用中文網址發出去的，還在編輯時限內就改：Threads 發出後 15 分鐘內（選單會倒數），X 付費帳號 1 小時內。Threads 改的是文字連結，下面的預覽卡片仍指向原網址，兩個都能用。
+- 工具印出「還沒有英文網址」又等不了部署時，才退回它給的 percent-encode 中文網址。
 
 **必輸出 2 個 URL（不准只給一個）**：
 
 - **Threads self-reply URL**（給主貼下方留言用）：
   ```
-  完整故事 👉 https://taiwan.md/<cat>/<encoded-slug>/?utm_source=threads&utm_medium=spore&utm_campaign=s{N}
+  完整故事 👉 https://taiwan.md/<cat>/<english-slug>/?utm_source=threads&utm_medium=spore&utm_campaign=s{N}
   ```
 - **X inline URL**（給 X 單則貼文底部用，若 fan out 到 X 則 utm_campaign 用下一個編號 s{N+1}）：
   ```
-  完整故事 👉 https://taiwan.md/<cat>/<encoded-slug>/?utm_source=x&utm_medium=spore&utm_campaign=s{N+1}
+  完整故事 👉 https://taiwan.md/<cat>/<english-slug>/?utm_source=x&utm_medium=spore&utm_campaign=s{N+1}
   ```
 
 雙 platform 雙 spore number 對應 SPORE-LOG 雙 row（per 既有 pattern #68/#69 + #70/#71 + #72/#73 + #74/#75）。
 
 **AI 自檢**：
 
-1. 掃描所有 URL 中文字元 → 停下來 encode
+1. 網址是英文 slug、沒有中文字元；看到一長串 `%E5` 就回頭用 `spore-url.py` 重產
 2. 確認兩個 URL 都有 `utm_source` + `utm_medium=spore` + `utm_campaign=s{N}`（三段缺一不可）
 3. 確認 utm_source 對應平台（threads / x），不是 typo（如 utm_medium=x 是錯誤）
 
@@ -543,7 +549,7 @@ bash scripts/tools/make-spore.sh /art/臺灣漫遊錄/
 - [ ] **獨立存活**：不點連結，這篇本身有價值嗎？
 - [ ] **情感收尾**：最後一句是讓人「停一下」還是「嗯知道了」？
 - [ ] **長度**：150-300 字（Threads 最佳閱讀長度）
-- [ ] **URL 可點**：連結完整、中文已 URL encode（不含任何中文字元）、末尾有 `/`
+- [ ] **URL 可點**：連結完整、用英文網址（不含任何中文字元）、query 前有 `/`、`spore-url.py --check` 過
 - [ ] **朋友 tone prime**：第一行符合「你知道嗎？」或等效 prefix？
 - [ ] **全形標點**：中文 prose 無半形 `,` `.` `:` `(` `)` `?` `!`（URL 與整句英文除外）
 - [ ] **多語 SSOT freshness**（國際題目必做）：英文 knowledge 對齊 zh SSOT 嗎？
@@ -792,7 +798,7 @@ grep "{中文slug}" knowledge/_translations.json
 │   └─ 寫完跑事實查核 + §11 gate
 │
 ├─ SHIP
-│   ├─ URL encode + UTM
+│   ├─ 英文網址 + UTM（spore-url.py）
 │   ├─ 配圖（make-spore.sh）
 │   ├─ Platform allocation + Hook tier 自檢
 │   ├─ 品檢清單 12 項
@@ -814,7 +820,7 @@ grep "{中文slug}" knowledge/_translations.json
 | 陷阱                  | 症狀                                                   | 解法                                                                                   |
 | --------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------------- |
 | 原文品質差            | 孢子寫出來也空洞                                       | 先過 VERIFY 品質三層，不合格回爐                                                       |
-| URL 被截斷            | `taiwan.md/peopl…`                                     | 中文 slug 必須 URL encode（用 python3 指令，不要手打）                                 |
+| URL 被截斷            | `taiwan.md/peopl…`                                     | 改用英文網址（`scripts/tools/spore-url.py`，不要手打）                                 |
 | URL 含中文            | `taiwan.md/food/珍珠奶茶/`                             | Threads/X 會斷開，必須 encode 成 `%E7%8F%8D...`                                        |
 | Briefing 病           | 政治/外交/制度題目只排數字，沒讀者可抓住的物件         | 回 VERIFY §Hook Blueprint 找日常物件 + 矛盾問題                                        |
 | 英文 SSOT 過時        | 中文孢子拿最新數字，英文 knowledge 還停在舊標題/舊日期 | SHIP §多語 SSOT freshness 先同步英文 knowledge                                         |

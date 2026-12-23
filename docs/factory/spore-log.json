@@ -1923,6 +1923,39 @@
       "template": "IG 輪播圖說（599 字，Threads 版加回冰裂紋、釉積厚、字體與延伸應用細節）",
       "url": "https://www.instagram.com/p/DghxxHHI8M0/",
       "highlight": "@taiwandotmd IG 八張 3:4 輪播，圖說收在「完整的識別手冊在 taiwan.md/brand」＋五個主題標籤，IG 連結不可點所以不放 UTM"
+    },
+    {
+      "id": 183,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "threads",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
+      "highlight": "凌晨四點多 PTT 股票板互報維持率開場，「國安糖漿」當共鳴點；第二則連結發出 9 分鐘後改成英文網址"
+    },
+    {
+      "id": 184,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "x",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
+      "url": "https://x.com/taiwandotmd/status/2135596197620617393",
+      "highlight": "與 Threads 同文，連結直接用英文網址"
+    },
+    {
+      "id": 185,
+      "date": "2026-12-23",
+      "lang": "zh",
+      "platform": "instagram",
+      "slug": "國安基金",
+      "category": "economy",
+      "template": "IG 10 張 4:5 輪播（一樣是借錢，為什麼它等得起？）",
+      "url": "https://www.instagram.com/p/DhRypHlo7hT/",
+      "highlight": "圖說照颱風與中華台北兩篇的寫法，收在「你第一次聽到『國安糖漿』是什麼時候？」"
     }
   ]
 }

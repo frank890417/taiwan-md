@@ -359,7 +359,13 @@ Taiwan.md 的進化動力過去主要在 author 層（REWRITE-PIPELINE 內部審
 - ❌ `台灣美食總覽` 留在 plain text 不是 link 的一部分
 - ❌ 讀者點連結只能到 `/food/` 目錄頁，不是目標文章
 
-**Fix**: reply 內含中文 URL path 一律 percent-encode：
+**Fix（2026-12-23 起）**：回覆一律貼英文網址，不會斷也比較短：
+
+```bash
+python3 scripts/tools/spore-url.py 台灣美食總覽 --check
+```
+
+沒有英文網址的文章才用下面的 percent-encode：
 
 ```
 taiwan.md/food/%E5%8F%B0%E7%81%A3%E7%BE%8E%E9%A3%9F%E7%B8%BD%E8%A6%BD/
