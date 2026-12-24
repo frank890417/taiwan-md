@@ -13,8 +13,7 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
     branches: [main]
-    paths:
-      - 'knowledge/**'
+    # 不加 paths 篩選：這是必過檢查，每個 PR 都要回報；沒有文章的 PR 由檢查器直接放行。
 
 permissions:
   contents: read
@@ -31,7 +30,8 @@ jobs:
       - name: Checkout trusted base
         uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.pull_request.base.sha }}
+          # 工具一律拿主線最新版；舊 PR 的 base.sha 可能還沒有這支檢查器
+          ref: ${{ github.event.pull_request.base.ref }}
           fetch-depth: 0
           persist-credentials: false
           filter: blob:none

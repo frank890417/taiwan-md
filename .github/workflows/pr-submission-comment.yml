@@ -43,7 +43,7 @@ jobs:
         if: steps.pr.outputs.number
         uses: actions/checkout@v5
         with:
-          ref: ${{ steps.pr.outputs.base }}
+          ref: main
           fetch-depth: 0
           persist-credentials: false
           filter: blob:none
