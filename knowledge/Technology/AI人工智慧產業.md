@@ -2,6 +2,11 @@
 title: 'AI人工智慧產業：老手教機器認圖，最後還是老手點頭'
 description: '台中大甲一家線束廠，資深工程師讀一張設計圖要 8 到 12 小時，教會 AI 之後說是半小時，結果仍由工程師再看一次。水龍頭廠用 AI 檢查產品，醫院和銀行用它寫報告，醫療出錯時負責的還是醫院和醫師。金融業已有 43% 的機構用 AI，AI 帶來的效益怎麼分，工會參與的研究建議企業跟工會協商。'
 date: 2026-03-20
+image: '/article-images/technology/coaxial-cable-harness-closeup.webp'
+imageAlt: '一束同軸電纜線束，一端分出數條接頭不同的電纜（示意圖，並非文中公司的產品）'
+imageCredit: 'Adamantios / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Cable-harness-coaxials-0a.jpg'
 category: 'Technology'
 tags: ['Technology', 'AI', '人工智慧', '科技產業']
 subcategory: '人工智慧'
@@ -53,6 +58,9 @@ rationale:
 
 亞東預拌做的是預拌混凝土，總經理金崇仁說 AI 人才「不會理這個產業，都去科技公司」。公司資訊處加上總經理室的專職人員只有 5 到 7 人，他認為不能只靠這幾個人推，便讓全公司員工提案，講自己手上的工作哪裡卡住。2022 年以來累積超過 1,600 件，採用率上升到八成[^3]。
 
+![亞東預拌的混凝土攪拌車行駛在台北市忠孝東路上](/article-images/technology/ya-tung-concrete-truck-zhongxiao-east-road-2022.webp)
+_亞東預拌的混凝土車行經台北市忠孝東路，攝於 2022 年 4 月 23 日。Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ya%5FTung%5FReady%5FMixed%5FConcrete%5FKEG-1207%5Fleft%5Fside%5Fon%5FZhongxiao%5FEast%5FRoad%5F20220423.jpg), CC BY-SA 4.0_
+
 他們也用自動化軟體盯著外面的世界，追蹤三十多個項目，從建築執照的開工面積、下雨天數，到油價、煤價和水庫儲水量[^3]。這些變數會影響營建進度、運輸和原料成本。
 
 做筆電轉軸的新日興走另一條路，三個月內替各部門規劃數十支 AI 助理。其中一支負責分析圖面，每週約 20 位同仁使用，每次作業從 4 小時縮短到 20 分鐘。總經理阮朝宗說，製造業用 AI 的關鍵「在於你的資料有多扎實、你的流程梳理有多到位」[^10]。
@@ -67,6 +75,9 @@ rationale:
 ## 護理師說，打字還比講話快
 
 台南奇美醫院的護理部專員董育珍，講過護理師寫摘要時的難處。一個人要照顧好幾個病人，下筆常常只能憑印象。「假設我在巡房期間，有團隊進來幫病人做高壓氧，卻沒有紀錄，我就有可能會漏掉。」實證醫學暨醫療政策中心主任廖家德說，醫師和護理師有近三成的時間花在寫病歷、寫交班報告這類行政工作上[^15]。
+
+![奇美醫院醫療大樓外觀](/article-images/technology/chi-mei-hospital-exterior-2017.webp)
+_奇美醫院第一與第二醫療大樓外觀，攝於 2017 年 11 月 28 日。Photo: [Cmhac54220 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%A5%87%E7%BE%8E%E9%86%AB%E9%99%A2%E5%A4%96%E8%A7%80%E5%9C%961.jpg), CC BY-SA 4.0_
 
 廖家德一開始想得很直接，想用語音轉文字減輕醫護的負擔：讓醫護把病人狀況錄下來，自動轉成文字，就不用打字了。結果醫療現場國語、台語、英文夾雜，語音辨識不夠準。護理人員照顧病人已經忙不過來，還要記得錄音，有些人覺得「我打字還比講話快」。工具剛推出時，「就被罵到臭頭」[^16]。
 
@@ -95,6 +106,9 @@ rationale:
 2026 年 4 月，金融科技產業聯盟宣布集結 16 家金融機構，合作訓練一套金融大語言模型，建置費用約 4,000 萬到 7,000 萬元。金管會主委彭金隆說，金融業牽涉大量在地法規和監理實務，很難直接套用國際通用的模型，發展在地模型「已成為產業升級的必要工程」。專案預計 2026 年底完成最終版本[^29]。
 
 中國信託銀行 2025 年和軟體公司 SAS 合作驗證 AI 治理，挑的試點是民眾到分行常會碰到的 AI 服務「分行審票」，重點放在辨識、監測和管理 AI 的風險[^30]。
+
+![中國信託金融園區的大樓](/article-images/technology/ctbc-financial-park-nangang-2023.webp)
+_從南港軟體園區第三期大樓看中國信託金融園區，攝於 2023 年 9 月 16 日。Photo: [Yu tptw / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CTBC%5FFinancial%5FPark%5F20230916.jpg), CC BY-SA 4.0_
 
 | 現場 | AI 幫忙做什麼 | 最後由誰把關 |
 | --- | --- | --- |
