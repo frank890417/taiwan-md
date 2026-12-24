@@ -1,21 +1,21 @@
 ---
 title: "Taipei 101 : du « chien de garde » au « serpent doré », le pari politique, économique et feng shui d'un monument"
-description: "Lors du séisme du 31 mars 2002, une grue sur un chantier déjà élevé à 56 étages s'est brisée, coûtant la vie à cinq ouvriers. Taipei 101 est le premier grand projet BOT de Taïwan ; culminant à 508 mètres, il a été la plus haute structure du monde pendant six ans après son achèvement en 2004. Un amortisseur harmonique de masse de 660 tonnes, d'un diamètre de 5,5 mètres, est suspendu entre les 87e et 92e étages, permettant de réduire les oscillations de 30 à 40 %. En 2014, le projet de vente d'actions par Ting Hsin au groupe malaisien IOI a échoué suite à l'opposition du gouvernement. Le coût total s'élève à environ NT$ 58 milliards pour une concession d'exploitation de 70 ans ; en 2025, il a obtenu la double certification Platine LEED v5 et WELL v2. En janvier 2026, Alex Honnold a gravi le sommet à mains nues en 92 minutes."
+description: "Lors du séisme du 31 mars 2002, une grue s'est effondrée sur le chantier de Taipei 101, tuant cinq ouvriers. Premier grand projet BOT de Taïwan, la tour de 508 m fut le plus haut bâtiment du monde de 2004 à 2010. Elle abrite un amortisseur de masse accordé de 660 tonnes entre les 87e et 92e étages, réduisant les oscillations de 30 à 40 %. En 2014, une tentative de vente d'actions par le groupe Ting Hsin au groupe malaisien IOI fut bloquée par le gouvernement. Certifiée double Platine LEED v5 et WELL v2 en 2025, elle a vu Alex Honnold gravir ses parois à mains nues en 92 minutes en janvier 2026."
 date: 2026-05-04
 category: 'Geography'
 tags:
   [
     'Taipei 101',
-    'C.Y. Lee',
+    'Li Zu-yuan',
     'Chen Shui-bian',
     'architecture feng shui',
     'BOT',
-    "litige sur l'actionnariat",
+    'litige actionnariat',
     'Alex Honnold',
-    'amortisseur',
+    'amortisseur de masse',
     'bâtiment écologique',
     'record du monde',
-    "feux d'artifice du Nouvel An",
+    "feu d'artifice du Nouvel An",
     'coût social',
   ]
 subcategory: '地標'
@@ -27,140 +27,144 @@ readingTime: 25
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/台北101.md'
-sourceCommitSha: 'bbd36e9211'
-sourceContentHash: 'sha256:2b98bb25fe4e7d4a'
-sourceBodyHash: 'sha256:d565775868e89ffc'
-translatedAt: '2026-12-18T15:51:55.241857+00:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:a8119284312d2bfb'
+sourceBodyHash: 'sha256:76f3a4cbb2c1da88'
+translatedAt: '2026-12-24T22:18:10+08:00'
 ---
 
-# Taipei 101 : Du « chien de garde » au « serpent doré », le pari politico-économique et feng shui d'un monument emblématique
+# Taipei 101 : du « chien de garde » au « serpent doré », le pari politique, économique et feng shui d'un monument
 
-Le 31 mars 2002 à 14 h 52, un séisme de magnitude 6,8 a frappé Taipei. Sur le chantier de Taipei 101, alors monté au 56ᵉ étage, deux grues à tour de plus de 200 mètres de haut se sont brisées et sont tombées au sol, tuant cinq ouvriers[^1]. Cette tragédie a failli mettre fin au projet de « plus haut immeuble du monde dans une zone sismique ». Pourtant, la tour s'est finalement stabilisée et a accueilli en janvier 2026 la légende américaine de l'escalade Alex Honnold, qui en a atteint le sommet en seulement 92 minutes en escalade libre, révélant aux téléspectateurs du monde entier chaque détail de ce « bassin à trésors »[^2].
+Le 31 mars 2002 à 14 h 52, un puissant séisme de magnitude 6,8 frappa Taipei. Sur le chantier de Taipei 101, alors construit jusqu'au 56e étage, deux grues de plus de 200 mètres de haut se brisèrent et s'écrasèrent au sol, tuant cinq ouvriers[^1]. Cette tragédie faillit faire échouer ce projet de « construction du plus haut bâtiment du monde en zone sismique ». Pourtant, cette tour ne s'est pas contentée de tenir debout ; elle a accueilli en janvier 2026 la légende américaine de l'escalade Alex Honnold, qui a gravi le sommet à mains nues en seulement 92 minutes, offrant aux spectateurs du monde entier une vue détaillée de chaque centimètre de ce « bassin de richesse »[^2].
 
-> **En 30 secondes :** Taipei 101 culmine à 508 mètres et a détenu le titre de plus haut bâtiment du monde de 2004 à 2010. Ce n'est pas seulement un chef-d'œuvre d'ingénierie : c'est aussi le premier grand projet BOT (Build-Operate-Transfer) de Taïwan. Sa configuration initiale de 59 étages, disposés en « un haut, deux bas », a évolué, au gré de rapports de force politico-économiques, vers une tour unique de 101 étages. Profondément ancrée dans la logique feng shui orientale, la tour a vu sa structure actionnariale changer de mains à plusieurs reprises, reflétant la sensibilité politique qui entoure ce symbole national. En 2026, l'ascension extrême d'Honnold a replacé cette « tour feng shui », mêlant espaces mystérieux en hauteur et technologies écologiques modernes, sous les projecteurs internationaux.
+> **Aperçu en 30 secondes :** Taipei 101 mesure 508 mètres de haut et fut le plus haut bâtiment du monde de 2004 à 2010. Plus qu'un chef-d'œuvre d'ingénierie, c'est le premier grand projet BOT (_Build-Operate-Transfer_) de Taïwan. Sa conception est passée d'une configuration initiale de 59 étages (« un haut et deux bas ») à une tour unique de 101 étages suite à des jeux de pouvoir politiques et économiques. Profondément ancrée dans la logique du _feng shui_ oriental, l'architecture reflète également la sensibilité politique derrière les multiples transferts d'actions. L'ascension extrême d'Honnold en 2026 a une nouvelle fois projeté cette « tour du feng shui », mêlant espaces mystiques et technologies de bâtiment vert moderne, sur la scène internationale.
 
-## Du « chien de garde » à 101 : les deux bâtiments disparus et le jeu de l'altitude aérienne
+## Du « chien de garde » au 101 : les deux bâtiments disparus et le jeu sur l'altitude de vol
 
-L'apparence initiale de Taipei 101 n'avait rien de la tige de bambou solitaire que nous connaissons aujourd'hui. Dans les plans du début des années 1990, le projet s'appelait « Centre financier international de Taipei » et ne comptait que 59 étages, selon une configuration « un haut, deux moyens » — une tour centrale entourée de deux bâtiments d'environ 20 étages chacun[^3].
+L'apparence originelle de Taipei 101 n'était pas celle de la tige de bambou solitaire que nous connaissons aujourd'hui. Dans les plans du début des années 1990, elle était appelée « Centre financier international de Taipei » et ne comptait que 59 étages selon un modèle « un haut, deux moyens » : une tour centrale entourée de deux bâtiments d'environ 20 étages[^3].
 
-Cette conception a été critiquée à l'époque par Jeffrey Koo Jr., président du groupe CTBC Financial, et d'autres, qui estimaient que l'alignement des trois bâtiments ressemblait à un « chien de garde » surveillant le district de Xinyi[^4]. Un défi plus concret se posait également : la restriction d'altitude imposée par l'aéroport de Songshan. Le maire de Taipei de l'époque, Chen Shui-bian, a suivi le conseil du vice-gouverneur de la banque centrale, Peng Huan-nan, selon lequel il serait dommage d'utiliser un terrain aussi précieux pour des logements sociaux, et qu'il fallait plutôt construire un symbole financier international[^5].
+Ce design fut critiqué à l'époque par des figures telles que Ku Chung-liang, président de CTBC Financial Holding, qui estimait que la disposition des trois bâtiments ressemblait à un « chien de garde » surveillant le quartier de Xinyi[^4]. Un défi plus concret provenait des restrictions de hauteur de vol de l'aéroport de Songshan. Le maire de Taipei de l'époque, Chen Shui-bian, suivant les conseils de Peng Huai-nan, alors vice-gouverneur de la Banque centrale, jugea dommage de construire des logements sociaux dans ce quartier stratégique et préconisa un monument financier international[^5].
 
-Pour contourner la limite de hauteur, Chen Shui-bian a coordonné avec le gouvernement central une stratégie consistant à « maintenir la piste mais modifier la trajectoire de vol », ce qui a permis d'assouplir les restrictions d'altitude dans le district de Xinyi[^6]. Le projet est alors passé de 59 étages à 66 (symbolisant « six-six, grande chance »), puis à 77 étages proposés par Lin Hongming (le chiffre 7 étant porte-bonheur), avant de se fixer finalement à 101 étages pour évoquer le dépassement de la centaine et la renaissance d'un nouveau siècle. La surface constructible des deux bâtiments latéraux a été entièrement transférée à la tour principale, donnant naissance à la colonne unique qui domine aujourd'hui la skyline de Taipei[^7].
+Pour lever les restrictions de hauteur, Chen Shui-bian coordonna avec le gouvernement central une stratégie consistant à « maintenir la piste intacte mais modifier les couloirs aériens », réussissant ainsi à assouplir les limites de vol au-dessus du district de Xinyi[^6]. Le projet passa alors de 59 étages à 66 (symbole de chance en chinois), puis à 77 étages (le « Lucky 7 ») proposé par Lin Hung-ming. Finalement, pour incarner l'idée de « dépasser le centième et renaître au nouveau siècle », le projet fut fixé à 101 étages, concentrant tout le volume des anciens bâtiments latéraux dans la tour principale, créant ainsi l'unique pilier géant de la silhouette urbaine de Taipei[^7].
 
-> 📝 **Note du curateur :** La hauteur de Taipei 101 n'a pas été calculée : elle est le résultat d'une surenchère continue entre volonté politique et symbolisme culturel.
+> 📝 **Note du conservateur :** La hauteur de Taipei 101 n'est pas le fruit d'un calcul, mais le résultat d'une accumulation constante de volonté politique et de symbolisme culturel.
 
-## La sensibilité politique derrière l'actionnariat : qui peut posséder le symbole de Taïwan ?
+## Sensibilité politique derrière l'actionnariat : qui peut posséder le monument de Taïwan ?
 
-En tant que projet BOT, Taipei 101 repose sur un droit d'exploitation de 70 ans, derrière lequel se cachent de complexes jeux politico-commerciaux. L'évolution de la structure de propriété du bâtiment est souvent plus dramatique que l'architecture elle-même.
+En tant que projet BOT, les 70 ans de droit d'exploitation de Taipei 101 cachent des jeux de pouvoir complexes entre politique et affaires. L'évolution de la structure de propriété est souvent plus dramatique que l'édifice lui-même.
 
-En 2014, le groupe Ting Hsin, alors actionnaire majeur, a tenté de vendre ses parts au groupe malaisien IOI sous la pression de l'opinion publique suite à un scandale de sécurité alimentaire. Cependant, cette transaction a fait l'objet d'une forte opposition du gouvernement taïwanais : les responsables financiers ont unanimement souligné qu'« un symbole national ne peut pas être vendu à des investisseurs étrangers », craignant la perte de contrôle sur une icône nationale. L'affaire a finalement été abandonnée[^8].
+En 2014, le groupe Ting Hsin, qui détenait une part importante, tenta de vendre ses actions au groupe malaisien IOI suite à la pression médiatique causée par un scandale de sécurité alimentaire. Cependant, cette transaction fut violemment rejetée par le gouvernement taïwanais. Les dirigeants financiers s'accordèrent pour affirmer que « ce monument ne peut être vendu à des capitaux étrangers », craignant une perte de contrôle sur un symbole national ; la transaction échoua finalement[^8].
 
-Par la suite, le groupe japonais ITOCHU est entré en scène et a détenu près de 37 % des parts. En 2025, ITOCHU a réduit sa participation pour des raisons comptables, cédant des actions aux banques publiques taïwanaises, ce qui a ramené la part du secteur public à plus de 70 %[^9]. Début 2026, une entité affiliée au groupe Hung Tai a acquis environ 15,1 % des parts pour 8,6 milliards de dollars taïwanais lors d'une vente aux enchères, devenant le plus grand actionnaire privé local et continuant d'influencer la gouvernance de ce monument emblématique[^10].
+Par la suite, la société japonaise ITOCHU intervint et détint brièvement près de 37 % des parts. En 2025, pour des raisons liées à ses rapports financiers, ITOCHU réduisit sa participation au profit de banques publiques taïwanaises, faisant remonter la part du secteur public à plus de 70 %[^9]. Début 2026, une entreprise liée au groupe Hung Tai acquit environ 15,1 % des parts lors d'une vente aux enchères pour NT$8,6 milliards, devenant le principal actionnaire privé local et continuant d'influencer la direction opérationnelle du monument[^10].
 
-## Le cœur du miracle d'ingénierie : l'amortisseur à masse accordée de 660 tonnes et les records du monde
+## Le cœur de l'exploit technique : l'amortisseur de masse de 660 tonnes et les records mondiaux
 
-Taipei 101 n'est pas seulement un vecteur culturel et politique : c'est aussi un sommet de technologie d'ingénierie. Le plus célèbre de ses éléments est la grande sphère dorée suspendue entre les 87ᵉ et 92ᵉ étages — l'**amortisseur à masse accordée (Tuned Mass Damper, TMD) de 660 tonnes**[^11].
+Taipei 101 est non seulement un vecteur culturel et politique, mais aussi un sommet de l'ingénierie. Son élément le plus célèbre est la grande sphère dorée suspendue entre les 87e et 92e étages : l'**amortisseur de masse accordé (Tuned Mass Damper, TMD)**[^11].
 
-- **L'amortisseur géant :** Cette sphère d'acier de 5,5 mètres de diamètre et de 660 tonnes, composée de 41 plaques d'acier soudées, était à l'époque le plus grand amortisseur du monde. Il peut réduire efficacement les oscillations du bâtiment de 30 % à 40 % lors de vents violents ou de séismes[^11]. Lors du typhon Soudelor en 2015, l'amortisseur a atteint une amplitude de balancement d'un mètre de gauche à droite, un record[^12].
-- **Tourisme et culture :** Taipei 101 est l'un des rares bâtiments au monde à ouvrir son amortisseur à la visite du public. Un personnage mascotte adorable, le « Damper Baby », a même été créé, transformant une technologie d'ingénierie sérieuse en un symbole culturel accessible[^11].
+- **L'amortisseur géant** : Cette sphère d'acier de 5,5 mètres de diamètre et pesant 660 tonnes est composée de 41 plaques d'acier soudées. C'était à l'époque le plus grand amortisseur au monde. Il permet de réduire efficacement les oscillations du bâtiment de 30 % à 40 % lors de vents violents ou de séismes[^11]. Lors du passage du typhon Soudelor en 2015, l'amortisseur a enregistré un balancement latéral record d'un mètre[^12].
+- **Tourisme et culture** : Taipei 101 est l'un des rares bâtiments au monde à ouvrir son amortisseur aux visiteurs. Cela a même donné naissance à une série de mascottes mignonnes, les « Damper Baby », transformant une technologie sérieuse en un symbole culturel accessible[^11].
 
-Outre l'amortisseur, Taipei 101 a établi plusieurs records du monde et réalisations techniques :
+Outre l'amortisseur, Taipei 101 détient plusieurs records et prouesses techniques :
 
-- **Plus haut bâtiment du monde :** Après son achèvement en 2004, avec ses 508 mètres de haut, il a détenu le titre de plus haut bâtiment du monde pendant six ans (2004-2010)[^1].
-- **Ascenseurs les plus rapides du monde :** Il a possédé les ascenseurs panoramiques les plus rapides du monde, atteignant une vitesse de 1 010 mètres par minute (environ 60,6 km/h), ne mettant que 37 secondes pour relier le 5ᵉ étage à la plateforme d'observation du 89ᵉ étage[^13].
-- **Référence en construction écologique :** En 2025, Taipei 101 a obtenu la double certification Platine LEED v5 et WELL v2, devenant le seul gratte-ciel au monde à détenir simultanément ces deux plus hautes distinctions, avec pour objectif d'atteindre la neutralité carbone totale d'ici 2045[^14].
-- **Conception antisismique :** La structure est conçue pour résister à un séisme d'une période de retour de 2 500 ans et à des vents de 60 mètres par seconde[^11].
+- **Plus haut bâtiment du monde** : Après son achèvement en 2004, avec ses 508 mètres, il fut le plus haut bâtiment du monde pendant six ans (2004-2010)[^1].
+- **Ascenseur le plus rapide au monde** : Il a possédé l'un des ascenseurs touristiques les plus rapides au monde, atteignant une vitesse de 1 010 mètres par minute (environ 60,6 km/h), reliant le 5e étage à l'observatoire du 89e étage en seulement 37 secondes[^13].
+- **Référence en bâtiment écologique** : En 2025, Taipei 101 a reçu la double certification Platine LEED v5 et WELL v2, devenant l'unique gratte-ciel au monde à détenir ces deux honneurs suprêmes, avec pour objectif d'atteindre le zéro émission nette d'ici 2045[^14].
+- **Conception parasismique** : La structure globale est conçue pour résister à des séismes majeurs survenant une fois tous les 2 500 ans et à des vents de 60 mètres par seconde[^11].
 
-## Le laboratoire feng shui de Lee Chung-yuan : le bassin à trésors et les angles arrondis pour dissiper les sha
+## Le laboratoire de _feng shui_ de Li Zu-yuan : le bassin de richesse et l'arrondi protecteur
 
-Lors de la conception de Taipei 101, l'architecte Lee Chung-yuan a explicitement fait appel à des maîtres feng shui pour intervenir dans les détails. Il ne s'agit pas seulement de superstition, mais d'une tentative de fusion profonde entre l'esthétique traditionnelle chinoise et l'ingénierie moderne[^2].
+L'architecte Li Zu-yuan a explicitement fait appel à des maîtres de _feng shui_ pour les détails de la conception de 101. Il ne s'agit pas de superstition, mais d'une tentative de fusionner l'esthétique traditionnelle chinoise avec l'ingénierie moderne[^2].
 
-- **L'image du bassin à trésors :** La tour est composée de segments de 8 étages chacun, formant une structure en « trapèze inversé ». En feng shui, cela symbolise le « bassin à trésors », mais sur le plan de l'escalade, cela augmente la difficulté, obligeant Honnold à se trouver constamment en position de « bascule arrière » lors de son ascension[^2].
-- **Pièces de monnaie et ruyi :** Des motifs géants de pièces de monnaie anciennes et de ruyi (objets symbolisant la prospérité) ornent la façade extérieure au 26ᵉ étage, destinés à protéger l'artère financière de Taipei et à adoucir visuellement la rigueur des murs-rideaux de verre[^2].
-- **Angles arrondis pour dissiper les sha :** Tous les angles de Taipei 101 sont de conception arrondie. Physiquement, cela réduit les oscillations causées par la pression du vent ; en feng shui, cela dissipe le « sha du couteau » généré par les constructions ultra-hautes, manifestant une volonté de coexistence harmonieuse avec la ville[^2].
+- **L'image du bassin de richesse** : La tour est divisée en sections de 8 étages, présentant une structure en « trapèze inversé ». En _feng shui_, cela symbolise un « bassin de richesse » (_jùbǎopén_), mais sur le plan technique, cela augmente la difficulté de l'escalade, obligeant Honnold à être constamment en position de « bascule vers l'arrière » lors de sa montée[^2].
+- **Pièces anciennes et _ruyi_** : Les murs extérieurs du 26e étage sont décorés de motifs de pièces anciennes et de _ruyi_ (sceptres symbolisant la chance), visant à protéger l'artère financière de Taipei et à adoucir visuellement la dureté des parois de verre[^2].
+- **Arrondir pour dissiper le mal** : Les angles de 101 sont tous arrondis. Physiquement, cela réduit les oscillations dues à la pression du vent ; en _feng shui_, cela permet de dissiper le « _dāoshà_ » (énergie tranchante) généré par un bâtiment ultra-haut, affichant une posture de symbiose avec l'urbanisme[^2].
 
-## La zone mystérieuse au-dessus du 92ᵉ étage : Summit 101 et la descente en rappel d'Honnold
+## La zone mystérieuse au-dessus du 92e étage : Summit 101 et la descente d'Honnold
 
-Pour la plupart des visiteurs, le point final est la plateforme d'observation du 89ᵉ étage, mais les étages 92 à 101 ont longtemps été appelés la « zone mystérieuse ». Ils abritent des étages de télécommunications et l'intérieur de la flèche (spire), accessibles uniquement à du personnel autorisé. Selon les rumeurs, le 101ᵉ étage abriterait un club VIP extrêmement discret, le « Summit 101 », réservé aux dirigeants et invités d'élite du monde entier, dont les détails ne sont jamais divulgués au public[^15].
+Si la plupart des touristes s'arrêtent à l'observatoire du 89e étage, les étages 92 à 101 ont longtemps été appelés la « zone mystérieuse ». Elle comprend les étages de communication et l'intérieur de la flèche (_spire_), accessibles uniquement au personnel autorisé. La rumeur veut que le 101e étage abrite un club VIP extrêmement confidentiel, le « Summit 101 », réservé aux plus hauts dignitaires mondiaux, dont les détails ne sont jamais divulgués[^15].
 
-En janvier 2026, après avoir atteint le sommet, Alex Honnold n'est pas redescendu en grimpant, mais a enfilé un équipement de sécurité pour effectuer une **descente en rappel** depuis 508 mètres de hauteur[^2]. Il a révélé par la suite que, bien que cette diffusion en direct ait fasciné le monde entier, la rémunération versée par Netflix était un « montant embarrassant » (embarrassing amount), ajoutant même : « J'aurais grimpé gratuitement, pourvu qu'on me laisse monter »[^16].
+En janvier 2026, après avoir atteint le sommet, Alex Honnold n'est pas redescendu à mains nues, mais a utilisé un équipement de sécurité pour effectuer une **descente en rappel** depuis les 508 mètres de hauteur[^2]. Il a révélé par la suite que malgré l'impact mondial du direct, la rémunération versée par Netflix était un « montant embarrassant » (_embarrassing amount_), déclarant même : « Je serais prêt à grimper gratuitement, tant qu'on me laisse monter »[^16].
 
-## Situation financière et opérationnelle du projet BOT
+## État financier et opérationnel du projet BOT
 
-En tant que premier grand projet BOT de Taïwan, Taipei 101 a coûté environ 58 milliards de dollars taïwanais (environ 1,9 milliard de dollars américains), pour un droit d'exploitation de 70 ans, après lequel il sera transféré gratuitement à la municipalité de Taipei[^1][^17]. Ce projet n'a pas seulement été un défi technique : c'est aussi un modèle de succès financier et opérationnel.
+En tant que premier grand projet BOT de Taïwan, l'équipe lauréate a remporté le contrat pour NT$20,68889 milliards. La municipalité de Taipei a fourni le terrain et établi un droit de superficie, accordant un droit d'exploitation des bâtiments de 70 ans[^1][^24]. Le coût total de construction n'ayant pas de chiffre officiel définitif, Wikipédia l'estime à environ NT$60 milliards, soit environ 1,9 milliard de dollars US à l'époque[^25]. Ce projet est non seulement un défi d'ingénierie, mais aussi un modèle de réussite financière et opérationnelle.
 
-- **Roi du foncier :** Taipei 101 et ses terrains environnants ont été couronnés « roi du foncier » (地王) pendant plusieurs années consécutives, constituant la zone la plus chère de Taïwan, ce qui reflète sa valeur commerciale et son rôle moteur dans le développement du district de Xinyi[^18].
-- **Performance des revenus :** Le centre commercial affiche régulièrement les meilleurs résultats de tous les grands magasins de Taïwan, avec un chiffre d'affaires annuel dépassant 20 milliards de dollars taïwanais. Les locataires sont principalement des entreprises financières et technologiques, dont des entreprises internationales comme Google[^19].
-- **Valeur exemplaire :** Le succès de Taipei 101 a fourni une expérience précieuse et un modèle pour les grands projets d'infrastructure publique ultérieurs à Taïwan utilisant le modèle BOT.
+- **Statut de terrain premium** : Taipei 101 et ses terrains environnants ont été les plus chers de Taïwan pendant de nombreuses années consécutives, reflétant sa valeur commerciale et son rôle de moteur pour le développement du district de Xinyi[^18].
+- **Performance des revenus** : Le centre commercial affiche des revenus dépassant systématiquement ceux du secteur de la vente au détail à Taïwan, avec un chiffre d'affaires annuel supérieur à NT$20 milliards. Les locataires sont principalement des entreprises financières et technologiques, incluant des multinationales comme Google[^19].
+- **Valeur exemplaire** : Le succès de Taipei 101 a fourni une expérience précieuse pour les futurs grands projets d'infrastructure publique utilisant le modèle BOT à Taïwan.
 
-## Controverses et coûts sociaux autour de l'ascension d'Honnold
+## Controverses de l'ascension d'Honnold et coût social
 
-Bien que l'exploit d'Alex Honnold — l'escalade libre de Taipei 101 — ait suscité l'attention mondiale, il s'est également accompagné de controverses :
+Bien que l'exploit d'Alex Honnold ait captivé le monde, il a suscité des controverses :
 
-- **Controverse éthique :** Certains membres de la communauté des grimpeurs et des spectateurs ont qualifié son comportement d'« imprudent » et d'« égoïste », soulignant qu'il est père de deux enfants et questionnant les limites éthiques de la diffusion en direct de sports extrêmes[^20].
-- **Difficulté de l'ascension :** Bien que la difficulté de cette voie ait été relativement « maîtrisable » pour Honnold (environ niveau 5.11), les segments de bambou, les éléments de dragon en acier et autres aménagements sur mesure, combinés aux imprévus de la diffusion en direct et aux changements météorologiques, ont rendu le défi riche en rebondissements[^2].
+- **Débat éthique** : Une partie de la communauté de l'escalade et du public a critiqué son comportement comme étant « imprudent » et « égoïste », surtout en considérant qu'il est père de deux enfants, remettant en question les limites éthiques de la diffusion d'exploits extrêmes en direct[^20].
+- **Difficulté de l'ascension** : Bien que pour Honnold, cette voie soit relativement « contrôlable » (environ niveau 5.11), la conception personnalisée de la route (sections en bambou, rails d'acier), combinée aux délais du direct et aux changements météorologiques, a rendu le défi imprévisible[^2].
 
-Par ailleurs, le développement initial de Taipei 101 a également soulevé des questions de coûts sociaux :
+Par ailleurs, le développement précoce de Taipei 101 a également dû faire face à des questions de coût social :
 
-- **Expropriations et conflits fonciers :** Lors du développement initial du district de Xinyi, des problèmes d'expropriation de villages de militaires et de logements de l'armée se sont posés. Bien que le site de Taipei 101 ne soit pas directement implanté sur un village de militaires, l'ensemble du développement de la zone a impliqué des coûts sociaux liés à l'acquisition de terres et à la relocalisation des résidents[^21].
+- **Déplacement et litiges fonciers** : Lors des premières phases du projet Xinyi, des problèmes de déplacement de villages militaires (_juàncūn_) et de logements de l'armée ont surgi. Bien que le site de Taipei 101 ne soit pas directement situé sur ces villages, le développement de toute la zone a impliqué des coûts sociaux liés à l'expropriation des terres et au relogement des résidents[^21].
 
-## Autres aspects dignes d'intérêt
+## Autres aspects notables
 
-- **Feux d'artifice et événements culturels :** Le spectacle de feux d'artifice du Nouvel An de Taipei 101 est devenu un événement annuel de renommée mondiale, attirant des centaines de milliers de personnes. Il s'agit de l'un des premiers spectacles pyrotechniques sur gratte-ciel, transformant le bâtiment lui-même en une immense plateforme de performance artistique[^22].
-- **Sous-sol et soubassement :** Outre la tour qui s'élève vers le ciel, le soubassement de Taipei 101 abrite un grand centre commercial et une galerie de restaurants, rassemblant des marques de luxe internationales et une gastronomie variée, constituant un pôle commercial et touristique majeur de Taipei[^23].
-- **Défis environnementaux :** Malgré l'excellence de sa technologie d'ingénierie, Taipei 101 est situé dans une zone sismique, à seulement 200 mètres environ de la faille du pied de montagne, ce qui rend sa conception antisismique et sa maintenance d'autant plus cruciales et complexes[^1].
-- **Développements récents :** La plateforme d'observation continue d'être modernisée, et des informations ont indiqué que le club VIP du 101ᵉ étage, « Summit 101 », pourrait être ouvert de manière limitée à l'avenir, permettant à davantage de personnes de découvrir cet espace mystérieux[^15].
+- **Feux d'artifice et culture** : Le spectacle de feux d'artifice du Nouvel An de Taipei 101 est devenu un événement mondial majeur, attirant des centaines de milliers de personnes. Il fut l'un des premiers exemples de feux d'artifice intégrés à la structure d'un gratte-ciel, transformant le bâtiment en une immense plateforme artistique[^22].
+- **Sous-sol et podium** : Outre la tour, le podium de Taipei 101 abrite un grand centre commercial et des zones de restauration regroupant marques internationales et gastronomie locale, faisant du site un pilier commercial et touristique majeur[^23].
+- **Défis environnementaux** : Malgré une ingénierie d'excellence, Taipei 101 est situé dans une zone sismique à seulement 200 mètres du pied d'une faille, ceant rendant sa conception parasismique et son entretien d'autant plus cruciaux[^1].
+- **Développements récents** : L'observatoire continue de se moderniser. Des rumeurs indiquent que le club VIP du 101e étage, « Summit 101 », pourrait un jour ouvrir ses portes de manière limitée, offrant une chance rare d'apercevoir cet espace mystérieux[^15].
 
-## Épilogue : le serpent doré au coucher du soleil
+## Épilogue : Le serpent doré sous le soleil couchant
 
-De la plateforme d'observation du 89ᵉ étage, lorsque le soleil se couche, on peut voir la rivière Tamsui serpenter dans le bassin de Taipei, ses reflets scintillants se transformant en un « serpent doré ». Cette image résume l'essence de Taipei 101 : c'est un point d'appui stable fondé sur une géologie instable et des rapports politico-économiques complexes, tout en étant la conjonction d'un miracle d'ingénierie et d'un symbole culturel.
+Depuis l'observatoire du 89e étage, au coucher du soleil, on peut voir la rivière Tamsui serpenter dans le bassin de Taipei, scintillant comme un « serpent doré ». Cette image résume l'essence de Taipei 101 : un point d'appui stable érigé sur une géologie mouvante et des enjeux politiques complexes, fusionnant merveilleusement miracle technique et symbole culturel.
 
-Le nombre 101 représente le début en binaire et le dépassement dans la culture. Ce n'est pas simplement une tour qui peut « voler » : c'est une histoire vivante, en perpétuelle évolution, de politique, d'économie et de culture, symbolisant le soft power de Taïwan — cette capacité à se dépasser sans cesse face aux défis et à viser l'excellence.
+Le nombre 101 représente le commencement en binaire et le dépassement dans la culture. Ce n'est pas seulement une tour capable de s'élever, c'est une histoire vivante, politique et culturelle en constante évolution, symbolisant la force douce (_soft power_) de Taïwan qui cherche sans cesse l'excellence malgré les défis.
 
 ## Références
 
-[^1]: [Communiqué de presse de la Présidence : Le président participe à la cérémonie d'inauguration de Taipei 101](https://www.president.gov.tw/NEWS/9106) — Document officiel de la Présidence de la République de Chine (Taïwan), détaillant le contexte de la cérémonie d'inauguration de 2004 et l'impact du séisme du 31 mars sur le chantier.
+[^1]: [Communiqué de la Présidence : Le Président assiste à la cérémonie d'inauguration de la tour Taipei 101](https://www.president.gov.tw/NEWS/9106) — Archives officielles de la Présidence de la République de Chine, détaillant le contexte de l'inauguration en 2004 et l'impact du séisme du 3/31 sur l'ingénierie.
 
-[^2]: [City Magazine : L'ascension de Taipei 101 par Honnold révèle les subtilités feng shui au monde entier !](https://city.gvm.com.tw/article/127661) — Analyse approfondie des détails de l'ascension d'Alex Honnold en 2026, de la logique feng shui de Lee Chung-yuan et de la technique architecturale.
+[^2]: [Urban Studies : Honnold grimpe Taipei 101 avec des subtilités de feng shui diffusées mondialement !](https://city.gvm.com.tw/article/127661) — Analyse approfondie des détails de l'ascension d'Alex Honnold en 2026, de la logique de conception feng shui de Li Zu-yuan et de l'artisanat architectural.
 
-[^3]: [Medium : « De 0 à 101 » — Les épreuves de la plus haute tour](https://medium.com/%E5%AD%90%E8%BF%82%E7%9A%84%E8%A0%B9%E9%85%B8%E9%BD%8B/%E5%BE%9E0%E5%88%B0101-%E7%AC%AC%E4%B8%80%E9%AB%98%E6%A8%93%E7%9A%84%E7%A8%AE%E7%A8%AE%E8%80%83%E9%A9%97-16e06a2d51d6) — Retrace l'évolution de Taipei 101, du plan initial « un haut, deux bas » à la tour unique finale.
+[^3]: [Medium : « De 0 à 101 », les multiples défis du premier gratte-ciel](https://medium.com/%E5%AD%90%E8%BF%82%E7%9A%84%E8%A0%B9%E9%85%B8%E9%BD%8B/%E5%BE%9E0%E5%88%B0101-%E7%AC%AC%E4%B8%80%E9%AB%98%E6%A8%93%E7%9A%84%E7%A8%AE%E7%A8%AE%E8%80%83%E9%A9%97-16e06a2d51d6) — Documente l'évolution de Taipei 101, de la planification initiale « un haut, deux bas » à la tour unique finale.
 
-[^4]: [Threads : Je parie que personne à Taïwan n'a vu l'ancêtre de 101](https://www.threads.com/@ben_lin0621/post/DUSvHFRknLZ/) — Révèle l'anecdote historique selon laquelle les premiers plans, ressemblant à un « chien de garde », avaient été rejetés par le monde des affaires.
+[^4]: [Threads : Je parie que personne à Taïwan n'a jamais vu l'ancêtre de 101](https://www.threads.com/@ben_lin0621/post/DUSvHFRknLZ/) — Révèle les anecdotes historiques sur le design initial rejeté par le monde des affaires car il ressemblait trop à un « chien de garde ».
 
-[^5]: [Mirror Media : La vie antérieure et présente de Taipei 101](https://www.mirrormedia.mg/story/20250103cul001) — Détaille comment le maire Chen Shui-bian a suivi le conseil de Peng Huan-nan pour transformer un projet de logements sociaux en centre financier international.
+[^5]: [Mirror Media : La vie passée et présente de Taipei 101](https://www.mirrormedia.mg/story/20250103cul001) — Détaille comment le maire Chen Shui-bian a adopté les conseils de Peng Huai-nan pour transformer des terrains destinés aux logements sociaux en centre financier international.
 
-[^6]: [Threads : Le premier coup de pioche de 101 date de janvier 1998, sous la mairie de Chen Shui-bian](https://www.threads.com/@yeye9999/post/DUAERMljwZJ/) — Documente la coordination entre Chen Shui-bian et le gouvernement central pour assouplir les restrictions d'altitude aérienne et faire passer le projet de 66 à 101 étages.
+[^6]: [Threads : Le début du chantier de 101 était en janvier 1998, le maire était Chen Shui-bian](https://www.threads.com/@yeye9999/post/DUAERMljwZJ/) — Enregistre la décision clé de Chen Shui-bian et du gouvernement central d'assouplir les restrictions de vol, faisant passer le projet de 66 à 101 étages.
 
-[^7]: [Liberty Times Finance : Pourquoi Taipei 101 compte-t-il 101 étages ? Lin Hongming révèle le secret](https://ec.ltn.com.tw/article/breakingnews/3834325) — Entretien avec Lin Hongming, le père de Taipei 101, révélant la signification culturelle du passage de 77 à 101 étages.
+[^7]: [Liberty Finance : Pourquoi Taipei 101 fait-il 101 étages ? Lin Hung-ming révèle des secrets](https://ec.ltn.com.tw/article/breakingnews/3834325) — Entretien avec l'initiateur de Taipei 101, Lin Hung-ming, sur la signification culturelle du passage de 77 à 101 étages.
 
-[^8]: [The News Lens : La vente de 101 par Ting Hsin compromise ? Trois responsables financiers s'opposent à la vente des parts à des investisseurs étrangers](https://www.thenewslens.com/article/10113) — Rapport sur le contexte politico-économique de l'opposition gouvernementale en 2014 à la vente de parts de Ting Hsin au groupe malaisien IOI.
+[^8]: [The News Lens : La vente de 101 par Ting Hsin pourrait échouer ? Les trois géants financiers s'opposent à la vente d'actions à des capitaux étrangers](https://www.thenewslens.com/article/10113) — Rapport sur le contexte politique et économique de 2014, lorsque le groupe Ting Hsin fut bloqué par le gouvernement lors de sa tentative de vente au groupe malaisien IOI.
 
-[^9]: [Threads : Valorisation et structure actionnariale de 101, mars 2025](https://www.threads.com/@marktosay/post/DT-N_M7FIlQ/) — Analyse des changements actionnariaux en 2025, lorsque le groupe japonais ITOCHU a cédé des parts à des entités parapubliques.
+[^9]: [Threads : Évaluation et structure de l'actionnariat de 101 en mars 2025](https://www.threads.com/@marktosay/post/DT-N_M7FIlQ/) — Analyse des changements d'actionnariat et des considérations financières suite à la réduction de participation de la société japonaise ITOCHU au profit du groupe public taïwanais en 2025.
 
-[^10]: [Economic Daily News : Le groupe Hung Tai remporte la vente aux enchères des parts de Taipei 101](https://money.udn.com/money/story/5613/9322341) — Rapport sur l'acquisition de 15,1 % des parts par le groupe Hung Tai en février 2026, devenant le plus grand actionnaire privé local.
+[^10]: [Economic Daily News : Les parts de Taipei 101 acquises par Hung Tai](https://money.udn.com/money/story/5613/9322341) — Rapport sur l'acquisition de 15,1 % des parts par le groupe Hung Tai en février 2026, devenant le principal actionnaire privé local.
 
-[^11]: [Site officiel de Taipei 101 : L'amortisseur à masse accordée](https://www.taipei-101.com.tw/tw/story/damper.aspx) — Présentation officielle de l'amortisseur sur le site de Taipei 101, incluant ses fonctionnalités, dimensions et signification culturelle.
+[^11]: [Site officiel de Taipei 101 : Amortisseur de masse accordé](https://www.taipei-101.com.tw/tw/story/damper.aspx) — Présentation officielle de l'amortisseur sur le site de Taipei 101, incluant ses fonctions, dimensions et significations culturelles.
 
-[^12]: [NTDTV Asia-Pacifique : L'amortisseur de 101 résiste à Soudelor avec une amplitude de 100 cm, un record](https://www.ntdtv.com.tw/b5/20150808/video/153910.html) — Rapport sur le record d'oscillation de l'amortisseur de Taipei 101 lors du typhon Soudelor en 2015.
+[^12]: [NTDTV : L'amortisseur de 101 bat un record avec un balancement de 1 mètre pendant le typhon Soudelor](https://www.ntdtv.com.tw/b5/20150808/video/153910.html) — Rapport sur l'enregistrement historique du balancement de l'amortisseur de Taipei 101 pendant le typhon Soudelor en 2015.
 
-[^13]: [Site officiel de Taipei 101 : Les ascenseurs les plus rapides du monde](https://www.taipei-101.com.tw/tw/story/elevator.aspx) — Présentation officielle de la vitesse des ascenseurs et des records du monde sur le site de Taipei 101.
+[^13]: [Site officiel de Taipei 101 : L'ascenseur le plus rapide au monde](https://www.taipei-101.com.tw/tw/story/elevator.aspx) — Présentation officielle de la vitesse des ascenseurs et des records mondiaux sur le site de Taipei 101.
 
-[^14]: [Business Weekly : Taipei 101 obtient la certification Platine LEED v5 avec le score le plus élevé au monde](https://www.businessweekly.com.tw/business/indep/1005824) — Rapport sur le processus et la signification de l'obtention par Taipei 101 de la double certification Platine LEED v5 et WELL v2.
+[^14]: [Business Weekly : Taipei 101 obtient la certification Platine LEED v5 avec le score le plus élevé au monde](https://www.businessweekly.com.tw/business/indep/1005824) — Rapport sur le processus et la signification de l'obtention des doubles certifications Platine LEED v5 et WELL v2 par Taipei 101.
 
-[^15]: [Tatler Asia : Sans le tirage au sort de la grand-mère, pas de Taipei 101 ?](https://www.tatlerasia.com/power-purpose/business/taipei-101-building-new-book) — Exploration des secrets derrière Taipei 101, y compris l'espace mystérieux du 101ᵉ étage et les coûts sociaux du développement initial.
+[^15]: [Tatler Asia : Sans les prédictions des anciens, n'y aurait-il pas de Taipei 101 ?](https://www.tatlerasia.com/power-purpose/business/taipei-101-building-new-book) — Explore les secrets de Taipei 101, y compris l'espace mystérieux du 101e étage et le coût social du développement initial.
 
-[^16]: [Yahoo News : Alex Honnold déclare que Netflix a payé un « montant embarrassant »](https://sports.yahoo.com/articles/alex-honnold-says-netflix-paid-165959336.html) — Citant une interview postérieure d'Alex Honnold, révélant la controverse sur sa rémunération pour l'ascension de Taipei 101 et ses motivations personnelles.
+[^16]: [Yahoo News: Alex Honnold Says Netflix Paid “Embarrassing Amount”](https://sports.yahoo.com/articles/alex-honnold-says-netflix-paid-165959336.html) — Cite l'entretien d'Alex Honnold après coup, révélant la controverse sur sa rémunération pour l'ascension de Taipei 101 et ses motivations personnelles.
 
-[^17]: [Ministère de l'Intérieur — Agence de la construction : Rapport de supervision de la construction structurelle de Taipei 101](https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/646/14479298321.pdf) — Document officiel du ministère de l'Intérieur mentionnant que Taipei 101 est un projet BOT et les plans associés.
+[^17]: [Ministère de l'Intérieur, Administration de la construction : Registre de surveillance des travaux de génie civil de la tour Taipei 101](https://ws.moi.gov.tw/001/Upload/OldFile_Abri_Gov/research/646/14479298321.pdf) — Document officiel du ministère mentionnant Taipei 101 comme projet BOT et les plans associés.
 
-[^18]: [Liberty Times : Taipei 101 couronné « roi du foncier » pour la 11ᵉ année consécutive](https://ec.ltn.com.tw/article/breakingnews/3805898) — Rapport sur Taipei 101 et ses terrains environnants conservant le titre de « roi du foncier » pendant plusieurs années consécutives.
+[^18]: [Liberty Times : Taipei 101 reste le terrain le plus cher pendant 11 années consécutives](https://ec.ltn.com.tw/article/breakingnews/3805898) — Rapport sur la domination de Taipei 101 et de ses environs en tant que zones foncières les plus chères.
 
-[^19]: [Economic Daily News : Le chiffre d'affaires du centre commercial de Taipei 101 atteint un nouveau record](https://money.udn.com/money/story/5612/7689000) — Rapport sur la performance du chiffre d'affaires du centre commercial de Taipei 101 et le profil de ses locataires.
+[^19]: [Economic Daily News : Les revenus du centre commercial de Taipei 101 atteignent un nouveau record](https://money.udn.com/money/story/5612/7689000) — Rapport sur les performances commerciales et le profil des locataires du centre commercial de Taipei 101.
 
-[^20]: [Daily Mail : Alex Honnold qualifié d'« imprudent » et d'« égoïste » fait face aux critiques](https://www.dailymail.co.uk/sport/football/article-15500969/Alex-Honnold-skycraper-Netflix-free-solo-climb-Sanni-family.html) — Rapport sur les critiques d'une partie de l'opinion publique à l'encontre du comportement d'Alex Honnold après son ascension de Taipei 101.
+[^20]: [Daily Mail: 'Reckless' and 'selfish' Alex Honnold faces backlash](https://www.dailymail.co.uk/sport/football/article-15500969/Alex-Honnold-skycraper-Netflix-free-solo-climb-Sanni-family.html) — Rapport sur les critiques de l'opinion publique suite à l'ascension de Taipei 101 par Alex Honnold.
 
-[^21]: [Watchinese Magazine : Les échos de l'histoire encadrent 101 — le premier village de militaires de Taipei, « Si Si Nan Cun »](https://www.watchinese.com/article/2026/28357) — Mentionne le lien historique entre le développement du district de Xinyi et Si Si Nan Cun, reflétant indirectement les questions d'utilisation des terres et de relocalisation des résidents.
+[^21]: [Look Magazine : L'écho de l'histoire avec le premier village militaire de Taipei, « Si Si Nan Cun »](https://www.watchinese.com/article/2026/28357) — Mentionne le lien historique entre le développement du district de Xinyi et le village Si Si Nan Cun, reflétant indirectement les enjeux d'utilisation des terres et de relogement.
 
-[^22]: [Site officiel de Taipei 101 : Feux d'artifice du Nouvel An](https://www.taipei-101.com.tw/tw/story/fireworks.aspx) — Présentation officielle des événements de feux d'artifice du Nouvel An sur le site de Taipei 101.
+[^22]: [Site officiel de Taipei 101 : Feux d'artifice du Nouvel An](https://www.taipei-101.com.tw/tw/story/fireworks.aspx) — Présentation officielle de l'événement des feux d'artifice sur le site de Taipei 101.
 
-[^23]: [Site officiel de Taipei 101 : Centre commercial](https://www.taipei-101.com.tw/tw/shopping-mall/index.aspx) — Présentation officielle du centre commercial, de la galerie de restaurants et des marques présentes sur le site de Taipei 101.
+[^23]: [Site officiel de Taipei 101 : Centre commercial](https://www.taipei-101.com.tw/tw/shopping-mall/index.aspx) — Présentation du centre commercial, de la zone de restauration et des marques présentes sur le site de Taipei 101.
+
+[^24]: [L'histoire de 12 ans du plus haut bâtiment du monde](https://www.ctee.com.tw/news/20090707700171-439901) — Commercial Times, 7 juillet 2009, revue de l'enchère à NT$20,68889 milliards et des règles de droit de superficie et d'exploitation de 70 ans.
+
+[^25]: [Taipei 101 — Wikipédia](https://zh.wikipedia.org/zh-tw/%E5%8F%B0%E5%8C%97101) — L'infobox indique un coût de construction de NT$60 milliards (environ 1,9 milliard USD à l'époque).
