@@ -2,9 +2,7 @@
 title: 'Faroles de cielo: señal de paz en 1820, 326 kilogramos de basura forestal en 2019, el mismo pueblo de Pingxi cargando dos identidades'
 description: 'En la década de 1820, la familia Hu lanzó el primer farol de cielo en Shifenliao como señal de paz y seguridad. Doscientos años después, en el Festival de los Faroles de 2019, voluntarios estadounidenses recogieron 326 kilogramos de restos de faroles en las vías del tren de Pingxi en apenas dos horas. Unos ganan, otros pierden, otros limpian: el presidente de la Asociación de Faroles de Cielo se apellida Hu, y la víctima cuya casa se quemó también se apellida Hu. La vendedora de 88 años del casco antiguo, mamá Tsai, y Chen Chien-chih de la Alianza para la Protección del Río Keelung beben del mismo río. En 2025 se aprobó en tercera lectura la ordenanza autónoma. La gente de Pingxi está probando el cuarto camino: la transformación del festival.'
 date: 2026-05-27
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
     'faroles de cielo',
@@ -15,10 +13,16 @@ tags:
     'patrimonio cultural inmaterial',
     'transformación festiva',
   ]
-readingTime: 18
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 18
+image: '/article-images/culture/pingxi-lantern-festival-2014.webp'
+imageCredit: 'Jirka Matousek / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
 sporeLinks:
   - id: 113
     platform: 'threads'
@@ -28,17 +32,18 @@ sporeLinks:
     platform: 'x'
     date: '2026-06-03'
     url: 'https://x.com/taiwandotmd/status/2061992719715795224'
+rationale:
+  why_this_hook: '從 2019 年美國志工 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例 → 2026 罰則生效。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
+  whats_excluded: '東部 / 中部其他放天燈地點（清境、菁桐溪南、九份）細節 — 平溪是 anchor，他處留給專文；天燈製作 step-by-step 完整工序（職人專業細節對讀者價值低，只在 林國和 anchor 點提及）；天燈圖樣 / 顏色文化符碼（單色五色十色含義不同，留給文化資產專文）；國際媒體 listicle 完整清單（CNN / Discovery / NHK / National Geographic 已 anchor 代表性 2-3 個）。'
+  where_it_hedges: 'Discovery Channel 「世界第二大節慶嘉年華」原始出處不易追溯（多家媒體援引但無 Discovery 原檔），文中用「Discovery 等國際媒體推薦」概括而非引述特定排名。「胡典熾家族 1795 拓墾」一段在 wiki vs havefunday 兩來源年份不一致（1778 vs 1795），文中用「清道光年間」+「胡氏家族」雙錨，不細究具體年份。'
+  whos_pushing_back: '在地產業派天燈協會理事長胡民樹（「外來者以環保之名傷害地方」）；受害者派 72 歲胡維銘（「錢是他們賺，苦是我們受」）；環團派基隆河守護聯盟陳建志（「必須總量管制」）；下一代派十分國小學生（「永續天燈也是天燈」）— 四方都有 footnote 引用。'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/天燈.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f8bd2efe9c0ce5ef'
-sourceBodyHash: 'sha256:1f654961432cc687'
-translatedAt: '2026-06-16T17:19:04Z'
-image: '/article-images/culture/pingxi-lantern-festival-2014.webp'
-imageCredit: 'Jirka Matousek / Wikimedia Commons'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:8470312b4c27dab8'
+sourceBodyHash: 'sha256:b3b8636ace4f1fd0'
+translatedAt: '2026-12-24T13:37:05.496354+00:00'
 ---
 
 > **Resumen en 30 segundos:**
@@ -54,19 +59,19 @@ Esa etiqueta no se clavó de pronto la mañana posterior al Festival de los Faro
 
 Y los 326 kilogramos no son el principio de esta historia, ni tampoco el final.
 
-## Década de 1820: un farol de cielo como señal de paz
+## Década de 1820: un farol de cielo para anunciar que se estaba a salvo
 
-Los faroles de cielo de Pingxi no son la continuación de un ritual del Festival de los Faroles; son la evolución de una señal de refugio de hace 200 años.
+Los faroles de cielo de Pingxi no son una continuación de los rituales del Festival de las Linternas, sino la evolución de una señal de refugio de hace 200 años.
 
-Durante el período Daoguang de la dinastía Qing, la familia Hu de Dianchi, procedente del condado de Anxi en la prefectura de Quanzhou, llegó a la zona de Shifenliao (actual distrito de Pingxi, Nuevo Taipéi) para roturar tierras. Un documento local registra que la familia Hu de Dianchi cruzó el estrecho en 1778, trajo de vuelta la estatua de la diosa Mazu en 1788 y construyó un pequeño templo de piedra en 1790[^6]. Otro registro local indica que en 1795 los cuatro hermanos Hu Dianchi, Hu Dianxie, Hu Dian'ao y Hu Wenxun cruzaron desde Quanzhou hasta Taiwán para roturar tierras en Shifenliao y cultivar índigo (planta tintórea), que en 1798 invitaron a Mazu desde Fujian y que en 1800 transportaron piedra desde China continental para construir un pequeño templo de piedra (antecesor del templo Cheng'an)[^7] [^8]. Ambas versiones difieren en las fechas, pero apuntan al mismo hecho: la familia Hu fue la primera generación en roturar este valle y convertirlo en un asentamiento humano.
+Durante el reinado del emperador Daoguang de la dinastía Qing, la familia de Hu Dian-chi, procedente del condado de Anxi en la prefectura de Quanzhou, llegó a los alrededores de Shifenliao (actualmente Shifen, distrito de Pingxi, ciudad de Nueva Taipei) para colonizar la zona. Un documento local registra que la familia de Hu Dian-chi cruzó el mar hacia Taiwán en 1778, trajo de vuelta la estatua de la diosa Mazu en 1788 y construyó un pequeño templo de piedra en 1790[^6]. Otro registro local indica que en 1795 los cuatro hermanos Hu Dian-chi, Hu Dian-xie, Hu Dian-ao y Hu Wen-xun cruzaron desde Quanzhou hacia Shifenliao para cultivar _daqing_ (una planta utilizada para el tinte índigo); en 1798 trajeron a Mazu desde Fujian y en 1800 transportaron piedra desde China continental para construir el pequeño templo de piedra (predecesor del Templo Cheng'an)^[^7] [^8]. Aunque las dos versiones difieren en las fechas, ambas apuntan a lo mismo: la familia Hu fue la primera generación que transformó este valle en un asentamiento humano.
 
-En aquella época, las montañas del norte de Taiwán sufrían incursiones de bandidos. Cada vez que los bandidos atacaban, los residentes se llevaban a sus familias y se refugiaban en las montañas. **Los hombres fuertes que quedaban en la aldea lanzaban faroles de cielo como señal de paz y seguridad para sus familiares en la montaña**[^9]. "Los bandidos se fueron, ya pueden volver a casa" — el primer farol de cielo que se elevó en Shifenliao no era una plegaria de los aldeanos, era la señal de que podían volver a casa.
+Existen varias teorías sobre el origen de los faroles de cielo en este lugar, y una de ellas está relacionada con los bandidos: en los primeros años, los bandidos merodeaban por la zona de Shifen, obligando a los residentes a esconderse en las montañas. **Una vez que los bandidos se marchaban, los residentes lanzaban un farol de cielo para anunciar que estaban a salvo y avisar a quienes se refugiaban de que podían bajar de la montaña y volver a casa**[^9]. Según esta versión, el significado de elevar un farol era "ya podemos volver a casa"; la práctica de pedir deseos fue algo que se añadió posteriormente.
 
-Esta función como señal de refugio se vincula con la costumbre preexistente de lanzar faroles de cielo en la región de origen, Hui'an/Anxi en Fujian (presumiblemente utilizada como herramienta de transmisión de mensajes)[^9].
+Esta función de señal de refugio también tiene relación con su lugar de origen: según la recopilación del Ministerio del Interior, lanzar faroles de cielo era una antigua costumbre de los antepasados de la zona de Huian, en Fujian[^9].
 
-📝 **Nota del curador:** El primer significado de los faroles de cielo de Pingxi hace 200 años no era romántico, era de supervivencia. La acción de "dar la señal de paz" se simplificó después en "pedir un deseo", pero el vínculo emocional de fondo es el mismo: la preocupación por la seguridad de los seres queridos. Cuando se escribe una bendición, la gente moderna escribe sobre exámenes de ingreso, salud, relaciones sentimentales, trabajo; lo que los hombres fuertes de la familia Hu escribían en la década de 1820 era probablemente algo tan simple como "seguimos aquí".
+📝 **Nota del curador:** El primer significado de los faroles de Pingxi hace 200 años no era el romance, sino la supervivencia. La acción de «anunciar que se estaba a salvo» se simplificó más tarde en «pedir bendiciones», pero el vínculo emocional subyacente es el mismo: la preocupación por la seguridad de la familia. En el momento de escribir un deseo, la gente moderna escribe sobre estudios, salud, amor o trabajo; lo que los residentes de Shifenliao querían decir en aquel entonces era, probablemente, un simple «seguimos aquí».
 
-En 1988 (año 77 de la República), Pingxi celebró por primera vez un evento de faroles de cielo abierto al público externo — antes de eso, era una costumbre puramente local[^9]. En 1998 se propuso oficialmente el nombre "Festival de Faroles de Cielo de Pingxi". En 2008 fue registrado como patrimonio cultural inmaterial de Nuevo Taipéi[^9].
+En 1988 (año 77 de la República de China), Pingxi organizó por primera vez un evento de faroles hacia el exterior; antes de eso, era puramente una costumbre local[^9]. En 1998 se propuso oficialmente el nombre «Festival de los Faroles de Cielo de Pingxi». En 2008, fue registrado como Patrimonio Cultural Inmaterial de la ciudad de Nueva Taipei[^9].
 
 ## De la marca "Sur: cañones de abejas; Norte: faroles de cielo" al pico de internacionalización
 
