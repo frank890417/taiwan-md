@@ -2,6 +2,10 @@
 title: 'Threads 在台灣：連創立逾百年的中央社，帳號都被判定未滿 13 歲'
 description: '2026 年 6 月 15 日下午，中央社的 Threads 帳號突然搜尋不到，同一波停權的系統理由是使用者未滿 13 歲，而這家通訊社成立於 1924 年。2023 年上線後，這個被台灣人叫做「脆」的平台一度退燒，靠 2024 年總統大選翻身，接著成了青鳥行動的動員現場、花蓮洪災的求救牆，也幫一張掉在埃及的學生證找到主人。台灣人把越來越多公共生活搬進這道動態牆，上面也有假帳號、詐騙與誤封，而決定誰能留下的規則由 Meta 掌握。'
 date: 2026-03-24
+image: '/article-images/technology/legislative-yuan-gate-protest-20240528.webp'
+imageCredit: 'Fujifilmuser Taiwan / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:20240528-8_A_look_in_front_of_the_legislative_yuan.jpg'
 category: 'Technology'
 tags: ['社群媒體', '數位文化', 'Threads', '迷因', '網路互助', '青年文化']
 subcategory: '社群與數位文化'
@@ -75,6 +79,9 @@ QSearch 分析 2025 年全年 3,600 萬則台灣 Threads 貼文，互動最高�
 
 2024 年 5 月 17 日起，學生和年輕人聚到立法院外，抗議國會改革法案。[^21] 群眾懷疑，在社群上打出「青島東路」四個字會降低貼文觸及，許多人就改口叫「青鳥行動」。[^22] 兩個詞字形像，念起來也像。[^21]
 
+![夜晚的中山南路上坐滿抗議民眾，人群一路延伸到遠處的路口](/article-images/technology/zhongshan-south-road-protesters-20240528.webp)
+_2024 年 5 月 28 日晚間，從台北市忠孝西路與中山南路口向南望的抗議現場。Photo: [Fujifilmuser Taiwan / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20240528-6%5FA%5Flookout%5Fof%5Fprotesters%5Fon%5Fthe%5Fstreets.jpg), CC BY-SA 4.0_
+
 5 月 24 日晚上十點，主辦的經濟民主連合宣布現場人數超過十萬。《風傳媒》描述當晚的動員以 Threads 為主體，再接上 LINE 社群和 Discord 通話。其中一個不公開的 LINE 社群叫「青鳥行動失控課金阿公阿嬤組」，資助比較沒有資源參與的學生，甚至有人贊助機票、車票和住宿。[^22]
 
 同一段時間，一群研究生和學者自組調查小組，針對 5 月 21 日和 24 日兩天的行動，抽樣調查了 208 位參與者。他們發現，15 到 24 歲的人大約七成靠 Instagram 和 Threads 得知消息，35 到 44 歲的人則以臉書為主。[^23]
@@ -84,6 +91,9 @@ QSearch 分析 2025 年全年 3,600 萬則台灣 Threads 貼文，互動最高�
 ## 「買張車票來玩泥巴」
 
 2025 年 9 月 23 日下午，花蓮馬太鞍溪堰塞湖溢流。當天晚上，有人在 Threads 上求救，說光復鄉大同村的老家二樓淹水，全身癱瘓、做過氣切的父親和家人困在屋頂，一家五口等人來救。九點半左右，救援隊徒步走到現場，手邊沒有醫療設備，決定先帶周圍的居民離開。隔天早上的報導刊出時，貼文留下的最後消息還是等待。[^24]
+
+![志工拿著鏟子在光復鄉積滿淤泥的街道上清理](/article-images/technology/guangfu-2025-mud-cleanup-volunteers.webp)
+_2025 年 9 月 29 日，志工在花蓮縣光復鄉大同村的街道清理淤泥。Photo: [Y. Sean / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%9C%A8%E5%85%89%E5%BE%A9%E9%84%89%E8%A1%97%E9%81%93%E6%B8%85%E7%90%86%E6%B7%A4%E6%B3%A5%E7%9A%84%E5%BF%97%E5%B7%A5.jpg), CC BY-SA 4.0_
 
 幾天後往光復去的人愈來愈多。網友在 Threads 上追問第一批「鏟子超人」從哪裡來，馬上有人翻出一段 25 日發布的影片，拍攝的是經營滷味攤的一對父子。他們教大家買一張直達光復的火車票，找一戶泥巴多的人家「玩泥巴」，晚上七、八點再買票回家洗澡睡覺。到 10 月 2 日，影片已經有 114 萬次瀏覽。[^25] 後來統計，到災區幫忙的志工超過 50 萬人次。[^26]
 
