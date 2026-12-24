@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T10:06:59+08:00",
-    "zhCommitHead": "16243ae5ca",
+    "lastUpdated": "2026-12-24T10:19:45+08:00",
+    "zhCommitHead": "38eac33d15",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1486,
-        "fresh": 1280,
-        "stale": 26,
+        "fresh": 1281,
+        "stale": 25,
         "metadata_stale": 10,
         "missing": 170,
         "orphan": 0
@@ -27547,8 +27547,8 @@
           "sourceContentHash": "sha256:724b8cc229be578b",
           "sourceBodyHash": "sha256:6abe49a5ad48328e",
           "translatedAt": "2026-12-24T00:16:22.209183+00:00",
-          "translationLastCommit": "35c2cc7e",
-          "translationLastModified": "2026-11-18T19:50:38+08:00",
+          "translationLastCommit": "38eac33d",
+          "translationLastModified": "2026-12-24T10:06:59+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 57682,
@@ -44565,8 +44565,8 @@
           "sourceContentHash": "sha256:121953198bcb8a9e",
           "sourceBodyHash": "sha256:3d42c74e703bf4e0",
           "translatedAt": "2026-12-24T00:50:13.632598+00:00",
-          "translationLastCommit": "ba7c8ab4",
-          "translationLastModified": "2026-11-19T01:24:48+08:00",
+          "translationLastCommit": "38eac33d",
+          "translationLastModified": "2026-12-24T10:06:59+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 56094,
@@ -44629,19 +44629,19 @@
         "ar": {
           "path": "ar/Technology/submarine-cables-taiwan-lifeline.md",
           "translatedFrom": "Technology/海底電纜.md",
-          "sourceCommitSha": "b1a5fea0",
-          "sourceContentHash": "sha256:a528d560e37c40b9",
-          "sourceBodyHash": "sha256:1790c4ef1b7a9b20",
-          "translatedAt": "2026-09-09T15:32:52+08:00",
+          "sourceCommitSha": "d37ecb07e6",
+          "sourceContentHash": "sha256:121953198bcb8a9e",
+          "sourceBodyHash": "sha256:3d42c74e703bf4e0",
+          "translatedAt": "2026-12-24T02:07:29.332048+00:00",
           "translationLastCommit": "59bf6b68",
           "translationLastModified": "2026-11-19T01:13:18+08:00",
           "inferred": false,
-          "footnoteDefs": 49,
-          "bytes": 55108,
+          "footnoteDefs": 51,
+          "bytes": 66142,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (51→49)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/submarine-cables-taiwan-lifeline.md",
