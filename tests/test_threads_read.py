@@ -80,3 +80,16 @@ def test_token_file_readable_by_others_is_refused(monkeypatch, tmp_path):
     f.chmod(0o644)
     with pytest.raises(SystemExit):
         mod.get_token()
+
+
+def test_read_timeout_becomes_api_error(monkeypatch, tmp_path):
+    """讀到一半逾時丟的是 TimeoutError（不是 URLError）；要算成一則失敗，不能讓整個掃描中斷。"""
+    import pytest
+    mod = _load(monkeypatch, tmp_path)
+
+    def slow(*_a, **_k):
+        raise TimeoutError("The read operation timed out")
+
+    monkeypatch.setattr(mod.urllib.request, "urlopen", slow)
+    with pytest.raises(mod.ApiError, match="TimeoutError"):
+        mod.api_get("/me/threads", token="secret-token")
