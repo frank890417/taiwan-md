@@ -11,6 +11,7 @@
  *
  * 書寫紀律：MANIFESTO §11（zh 無破折號、無對位句型、不中英夾雜）。
  */
+import { txTree } from './overlay.ts';
 
 export interface ToolFaq {
   q: string;
@@ -358,5 +359,5 @@ const en: HousingToolPages = dicts.byLang.en;
 
 /** 取某語言的工具單獨頁文案。zh-TW 與 en 完整，其他語言回 en。 */
 export function housingToolPages(lang: string): HousingToolPages {
-  return lang === 'zh-TW' ? zh : en;
+  return lang === 'zh-TW' ? zh : txTree(en, lang, zh);
 }

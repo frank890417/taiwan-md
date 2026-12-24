@@ -3,6 +3,7 @@
  * 文案（src/i18n/health/page.ts）只放 {佔位}。zh 的變數是純數字（單位寫在句子裡），
  * en 的變數自帶單位（NT$… billion、逗號分隔的人數），兩邊句子寫法因此不同。
  */
+import { fmtDateFor, tx } from '../../i18n/overlay.ts';
 import topic from '../../data/health/topic.json';
 import aging from '../../data/shared/population-aging.json';
 import ltc from '../../data/health/ltc-rules.json';
@@ -24,8 +25,8 @@ export function healthCtx(lang: string) {
     zh
       ? nf(v)
       : v >= 10000
-        ? `NT$${(v / 10000).toFixed(2)} trillion`
-        : `NT$${(v / 10).toFixed(1)} billion`;
+        ? tx('NT${n} trillion', lang).replace('{n}', (v / 10000).toFixed(2))
+        : tx('NT${n} billion', lang).replace('{n}', (v / 10).toFixed(1));
   /** 人數：zh 以「萬」為單位的數字，en 完整人數 */
   const wan = (n: number, d = 1) => (zh ? (n / 1e4).toFixed(d) : nf(n));
 
@@ -56,12 +57,14 @@ export function healthCtx(lang: string) {
     const [y, m] = s.split('-');
     return zh
       ? `${y} 年 ${+m} 月底`
-      : `${new Date(Date.UTC(+y, +m - 1, 1)).toLocaleString('en-US', { month: 'long', timeZone: 'UTC' })} ${y}`;
+      : fmtDateFor(`${y}-${m}`, lang, { year: 'numeric', month: 'long' });
   };
 
   const V: Record<string, string | number> = {
     asOf: topic.asOf,
-    reach20: zh ? '2025 年 12 月底' : 'At the end of December 2025',
+    reach20: zh
+      ? '2025 年 12 月底'
+      : tx('At the end of December 2025', lang, '2025 年 12 月底'),
     enroll: topic.coverage.enrollPct,
     satisfaction: topic.coverage.satisfaction,
     satYear: topic.coverage.satisfactionYear,
@@ -136,7 +139,7 @@ export function healthCtx(lang: string) {
   const used = new Set<string>();
   /** 文案 → 安全 HTML（數字代入、腳註上標） */
   const r = (key: string, extra?: Record<string, string | number>) =>
-    rich(t(key), { ...V, ...extra }, used);
+    rich(t(key), { ...V, ...extra }, used, lang);
   /** 文案 → 純文字（去掉腳註記號），給 title、圖表標題、屬性用 */
   const p = (key: string, extra?: Record<string, string | number>) => {
     let s = t(key)

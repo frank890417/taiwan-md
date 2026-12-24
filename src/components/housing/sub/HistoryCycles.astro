@@ -4,6 +4,7 @@
  * 漲幅 value 為 null 的格子寫 note（例：沒有資料）。資料檔的漲幅口徑只有中文，英文版用 EN_DATA 的對照翻譯。
  * 手機上表格每列改成堆疊，不橫向溢出。
  */
+import { tx } from '../../../i18n/overlay';
 import TrendLine from '../charts/TrendLine.astro';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { fill } from '../../../utils/housing/format';
@@ -35,7 +36,11 @@ const labels = { primary: T.ui.primary, reported: T.ui.reported };
 function parts(id: string, c: any): string[] {
   const text: string = zh
     ? (c.rise.value ?? c.rise.note ?? '')
-    : (EN_DATA.cycleRise[id] ?? c.rise.value ?? c.rise.note ?? '');
+    : tx(
+        EN_DATA.cycleRise[id] ?? c.rise.value ?? c.rise.note ?? '',
+        lang,
+        c.rise.value ?? c.rise.note,
+      );
   if (zh && text.includes('①')) return text.split(/；(?=[②-⑩])/);
   if (!zh && text.includes('\n')) return text.split('\n');
   return [text];
@@ -45,7 +50,7 @@ const noteOf = (id: string, c: any): string =>
     ? ''
     : zh
       ? (c.rise.note ?? '')
-      : (EN_DATA.cycleNote[id] ?? '');
+      : tx(EN_DATA.cycleNote[id] ?? '', lang, c.rise.note);
 
 const rows = f.cycles.map((c: any) => ({
   id: c.id,
@@ -99,7 +104,7 @@ const vars = {
                   {r.rise.length > 1 ? (
                     <ul class="hs-rt-list">
                       {r.rise.map((x) => (
-                        <li lang={zh ? undefined : 'en'}>{x}</li>
+                        <li lang={zh ? undefined : lang}>{x}</li>
                       ))}
                     </ul>
                   ) : (

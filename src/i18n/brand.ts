@@ -11,6 +11,7 @@
  * 缺字時照全站同一條 fallback 鏈（getFallbackChain：vi/id/hi/ar/ru/de → en、
  * pt → es → en、ja/ko → zh-TW），跟 soundscape-data.ts 的 localize() 同一套。
  */
+import { tx } from './overlay.ts';
 import type { Lang } from '../types';
 import { getFallbackChain } from './utils';
 import { brandZhTW } from './brand-zh-TW';
@@ -61,6 +62,8 @@ const fill = (s: string, vars?: Vars) =>
 export function brandT(lang: Lang) {
   const chain = getFallbackChain(lang);
   const lookup = (key: BrandKey): string => {
+    if (lang !== 'zh-TW' && !tables[lang]?.[key] && tables.en?.[key])
+      return tx(tables.en[key]!, lang, zh[key]);
     for (const code of chain) {
       const v = tables[code]?.[key];
       if (v !== undefined && v !== '') return v;

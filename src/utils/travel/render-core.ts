@@ -11,6 +11,7 @@
  * （區塊裡直接省略，行內換成「請看官方頁」）。
  * 逾期判斷在瀏覽器（TravelStale.astro），這裡只把 data-verified／cadence／expires 帶出去。
  */
+import { tx, txTree } from '../../i18n/overlay.ts';
 
 export type Txt = string | { zh?: string; en?: string };
 
@@ -171,13 +172,20 @@ const STR = {
 };
 
 export function travelStrings(lang: string) {
-  return lang === 'zh-TW' ? STR['zh-TW'] : STR.en;
+  return lang === 'zh-TW'
+    ? STR['zh-TW']
+    : {
+        ...txTree(STR.en, lang, STR['zh-TW']),
+        sources: (n: number) =>
+          tx('Sources ({n})', lang, '來源（{n}）').replace('{n}', String(n)),
+      };
 }
 
 export function pick(t: Txt | undefined | null, lang: string): string {
   if (t == null) return '';
   if (typeof t === 'string') return t;
-  return (lang === 'zh-TW' ? t.zh || t.en : t.en || t.zh) || '';
+  if (lang === 'zh-TW') return t.zh || t.en || '';
+  return t.en ? tx(t.en, lang, t.zh) : t.zh || '';
 }
 
 export function esc(s: string): string {

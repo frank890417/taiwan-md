@@ -5,6 +5,7 @@ import ArticleCard from '../components/ArticleCard.astro';
 import markersData from '../data/map-markers.json';
 import counties22Zh from '../data/counties-22.json';
 import counties22Ko from '../data/counties-22.ko.json';
+import { tz } from '../i18n/localize-html';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 import { getMapRoutes } from '../utils/mapConfig';
 
@@ -381,9 +382,9 @@ import { iconizeText } from '../icons/taiwan-icons.mjs';
                 <button
                   class="clear-selection-btn"
                   id="clearRouteBtn"
-                  type="button">✕ 結束路線</button
+                  type="button">✕ {tz('結束路線', lang)}</button
                 >
-                <h3 id="selectedRouteName">策展路線</h3>
+                <h3 id="selectedRouteName">{tz('策展路線', lang)}</h3>
                 <p class="route-desc" id="routeDesc"></p>
               </div>
               <div class="route-stops" id="routeStops">
@@ -401,7 +402,7 @@ import { iconizeText } from '../icons/taiwan-icons.mjs';
                 <button class="clear-selection-btn" id="clearSelectionBtn"
                   >{t('map.sidebar.county.clear')}</button
                 >
-                <h3 id="selectedCountyName">縣市名稱</h3>
+                <h3 id="selectedCountyName">{tz('縣市名稱', lang)}</h3>
                 <p class="county-article-count" id="countyArticleCount">
                   0 {t('map.sidebar.county.articles-count')}
                 </p>

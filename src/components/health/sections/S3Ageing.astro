@@ -1,5 +1,6 @@
 ---
 /** §3 老：65 歲以上占比（實績＋推估）、長照基金收支、照顧人力。 */
+import { tx } from '../../../i18n/overlay';
 import TrendChart from '../charts/TrendChart.astro';
 import LineChart from '../../budget/LineChart.astro';
 import { healthCtx } from '../../../utils/health/pageContext';
@@ -43,7 +44,7 @@ const wYears = Array.from({ length: 10 }, (_, i) => 2016 + i);
       connectGaps
       projFrom={lastHist}
       projLabel={t('s3.proj')}
-      yearLabel={zh ? '年底' : 'Year-end'}
+      yearLabel={zh ? '年底' : tx('Year-end', lang, '年底')}
       series={[
         {
           id: 'elder',
@@ -59,7 +60,11 @@ const wYears = Array.from({ length: 10 }, (_, i) => 2016 + i);
       ]}
       source={zh
         ? '內政部戶籍人口（年底）；國發會《中華民國人口推估（2024 年至 2070 年）》中推估。1994 到 2009、2011 到 2014 年本頁沒有收錄逐年值'
-        : 'Ministry of the Interior (year-end registered population); NDC Population Projections 2024–2070, medium variant. Annual values for 1994–2009 and 2011–2014 are not included here'}
+        : tx(
+            'Ministry of the Interior (year-end registered population); NDC Population Projections 2024–2070, medium variant. Annual values for 1994–2009 and 2011–2014 are not included here',
+            lang,
+            '內政部戶籍人口（年底）；國發會《中華民國人口推估（2024 年至 2070 年）》中推估。1994 到 2009、2011 到 2014 年本頁沒有收錄逐年值',
+          )}
     />
     <div class="bp-prose">
       <p set:html={r('s3.p1')} />
@@ -89,7 +94,11 @@ const wYears = Array.from({ length: 10 }, (_, i) => 2016 + i);
         ]}
         source={zh
           ? '衛福部長照服務發展基金各年度決算審定本'
-          : 'MOHW, audited accounts of the Long-Term Care Services Development Fund'}
+          : tx(
+              'MOHW, audited accounts of the Long-Term Care Services Development Fund',
+              lang,
+              '衛福部長照服務發展基金各年度決算審定本',
+            )}
       />
       <TrendChart
         id="c-carers"
@@ -117,7 +126,11 @@ const wYears = Array.from({ length: 10 }, (_, i) => 2016 + i);
         ]}
         source={zh
           ? '勞動部《勞動統計月報》表 12-2（看護工，含家庭與機構）；衛福部長照司《長照人力》（2021 年起的登錄口徑，更早年份口徑不同，不畫）'
-          : 'Ministry of Labor monthly statistics, Table 12-2 (care workers, household and institutional); MOHW long-term care workforce table (registration basis from 2021; earlier years differ and are not drawn)'}
+          : tx(
+              'Ministry of Labor monthly statistics, Table 12-2 (care workers, household and institutional); MOHW long-term care workforce table (registration basis from 2021; earlier years differ and are not drawn)',
+              lang,
+              '勞動部《勞動統計月報》表 12-2（看護工，含家庭與機構）；衛福部長照司《長照人力》（2021 年起的登錄口徑，更早年份口徑不同，不畫）',
+            )}
       />
     </div>
     <div class="bp-prose">

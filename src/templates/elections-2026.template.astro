@@ -1,4 +1,5 @@
 ---
+import { txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import '../styles/elections.css';
 import LiveBoard from '../components/elections/LiveBoard.astro';
@@ -4163,7 +4164,9 @@ const lang = getLangFromUrl(Astro.url);
 // roadmap 四項依序對應四個子頁（各語言 roadmap.items 順序相同），查證工具區用它連子頁
 const langPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
 const roadmapSlugs = ['timeline', 'candidates', 'donations', 'perspectives'];
-const copy = electionCopy[lang as keyof typeof electionCopy] ?? electionCopy.en;
+const copy =
+  electionCopy[lang as keyof typeof electionCopy] ??
+  txTree(electionCopy.en, lang, electionCopy['zh-TW']);
 // 延伸閱讀改用站上共用的文章卡：依連結找到那一語的文章，帶出封面、分類與摘要。
 // 找不到的（例如分類總入口）仍出一張卡，用分類色的底與本頁寫的標題、說明。
 const tCard = useTranslations(lang);
@@ -4211,9 +4214,10 @@ const pageTitle = copy.meta.title;
 const pageDescription = copy.meta.description;
 
 // ── 2026-10 升級：衍生值 ──────────────────────────────────────────────
-const upLang: UpLang = lang in upgradeCopy ? (lang as UpLang) : 'en';
-const up = upgradeCopy[upLang];
-const ia = iaCopy[upLang];
+const upLang: UpLang = lang;
+const up =
+  upgradeCopy[lang] ?? txTree(upgradeCopy.en, lang, upgradeCopy['zh-TW']);
+const ia = iaCopy[lang] ?? txTree(iaCopy.en, lang, iaCopy['zh-TW']);
 const isZh = upLang === 'zh-TW';
 const fill = (tpl: string, vars: Record<string, string | number>) =>
   tpl.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
@@ -4310,7 +4314,7 @@ const cofactsName =
 const faqItems = electionsData.votingInfo.map((v) => ({
   id: v.id,
   links: v.links,
-  ...(v[upLang] ?? v.en),
+  ...((v as any)[lang] ?? txTree(v.en, lang, v['zh-TW'])),
 }));
 const referendum = electionsData.referendum;
 

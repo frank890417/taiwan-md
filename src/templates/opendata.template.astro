@@ -16,6 +16,7 @@
 import Layout from '../layouts/Layout.astro';
 import PageHero from '../components/PageHero.astro';
 import { getLangFromUrl } from '../i18n/utils';
+import { tz, tzTree } from '../i18n/localize-html';
 import {
   getOpendataContent,
   type OpendataLang,
@@ -48,12 +49,20 @@ function articleHref(zhHref: string): string {
 
 // ── 機器資料層 ──────────────────────────────────────────────────────────────
 const crawledAt = (curation.crawled_at || '').slice(0, 10);
-const domains = curation.domains as {
-  key: string;
-  name_zh: string;
-  scope: string;
-  typical_questions: string[];
-}[];
+// 機器資料只有中文，其他語言走譯文疊層
+const domains = (
+  curation.domains as {
+    key: string;
+    name_zh: string;
+    scope: string;
+    typical_questions: string[];
+  }[]
+).map((d) => ({
+  ...d,
+  name_zh: tz(d.name_zh, lang),
+  scope: tz(d.scope, lang),
+  typical_questions: tzTree(d.typical_questions, lang),
+}));
 const tools = curation.tools as { name: string; description: string }[];
 
 // domain key → 策展對應（articles / blankNote）
@@ -485,9 +494,12 @@ const graphData = {
                   {d.typical_questions?.length > 0 && (
                     <p class="mb-3 text-[13px] leading-[1.7] text-[#a8b6c8]">
                       <span class="font-semibold text-sky-400/90">
-                        {c.domains.questionsLabel}：
+                        {c.domains.questionsLabel}
+                        {lang === 'zh-TW' || lang === 'ja' ? '：' : ': '}
                       </span>
-                      {d.typical_questions.join('；')}
+                      {d.typical_questions.join(
+                        lang === 'zh-TW' || lang === 'ja' ? '；' : '; ',
+                      )}
                     </p>
                   )}
                   {m?.articles ? (

@@ -5545,11 +5545,13 @@ export const contributeUI = {
   de: {
     // Meta
     'contribute.meta.title': 'Ich möchte mitwirken — Taiwan.md',
-    'contribute.meta.description': 'Du musst nicht programmieren können, um der Welt Taiwan näherzubringen',
+    'contribute.meta.description':
+      'Du musst nicht programmieren können, um der Welt Taiwan näherzubringen',
 
     // Hero Section
     'contribute.hero.title': 'Ich möchte mitwirken ✋',
-    'contribute.hero.subtitle': 'Jeder Mensch hat ein eigenes Bild von Taiwan. Bring deines mit ein.',
+    'contribute.hero.subtitle':
+      'Jeder Mensch hat ein eigenes Bild von Taiwan. Bring deines mit ein.',
     'contribute.hero.note.html':
       'Die Inhalte werden von AI entworfen und warten darauf, von dir ergänzt zu werden. Bei Fragen kannst du uns jederzeit <a href="mailto:taiwanmd@monoame.com" style="color: #ABC468;">kontaktieren</a>.',
 
@@ -5575,7 +5577,8 @@ export const contributeUI = {
       'Alle Inhalte sind für AI-Crawler vollständig zugänglich (<a href="/robots.txt">robots.txt</a>, <a href="/llms.txt">llms.txt</a>). Zitate durch ChatGPT / Claude / Gemini sind willkommen.',
 
     // Roles Section
-    'contribute.roles.title': 'Dein Fachwissen ist genau das, was Taiwan braucht',
+    'contribute.roles.title':
+      'Dein Fachwissen ist genau das, was Taiwan braucht',
     'contribute.roles.desc':
       'Unabhängig von deinem Hintergrund kannst du dieser Wissensdatenbank einen einzigartigen Mehrwert bieten',
 
@@ -5584,23 +5587,28 @@ export const contributeUI = {
     'contribute.roles.writer.title': 'Autor:in / Redakteur:in',
     'contribute.roles.writer.desc':
       'Deine sprachlichen Fähigkeiten bilden das Herzstück der Wissensdatenbank. Verfasse neue Artikel, verbessere die Lesbarkeit bestehender Inhalte und korrigiere Tipp- und Formulierungsfehler.',
-    'contribute.roles.writer.action1': '→ Wähle ein Thema, mit dem du vertraut bist, und schreibe einen lebendigen Artikel',
-    'contribute.roles.writer.action2': '→ Überarbeite bestehende Artikel und ergänze Details',
+    'contribute.roles.writer.action1':
+      '→ Wähle ein Thema, mit dem du vertraut bist, und schreibe einen lebendigen Artikel',
+    'contribute.roles.writer.action2':
+      '→ Überarbeite bestehende Artikel und ergänze Details',
 
     // Role: Researcher
     'contribute.roles.researcher.icon': '🔬',
     'contribute.roles.researcher.title': 'Forscher:in / Wissenschaftler:in',
     'contribute.roles.researcher.desc':
       'Dein Fachwissen sichert die Qualität. Prüfe Fakten, ergänze wissenschaftliche Perspektiven und weise auf verbreitete Irrtümer hin.',
-    'contribute.roles.researcher.action1': '→ Prüfe Fakten und Quellenangaben in den Artikeln',
-    'contribute.roles.researcher.action2': '→ Ergänze vertiefende Inhalte aus deinem Forschungsgebiet',
+    'contribute.roles.researcher.action1':
+      '→ Prüfe Fakten und Quellenangaben in den Artikeln',
+    'contribute.roles.researcher.action2':
+      '→ Ergänze vertiefende Inhalte aus deinem Forschungsgebiet',
 
     // Role: Designer
     'contribute.roles.designer.icon': '🎨',
     'contribute.roles.designer.title': 'Designer:in',
     'contribute.roles.designer.desc':
       'Gute Informationen brauchen eine gute Darstellung. Infografiken, SVG-Illustrationen und Verbesserungen an UI/UX sind wertvolle Beiträge.',
-    'contribute.roles.designer.action1': '→ Erstelle Infografiken oder Schaubilder für Artikel',
+    'contribute.roles.designer.action1':
+      '→ Erstelle Infografiken oder Schaubilder für Artikel',
     'contribute.roles.designer.action2.html':
       '→ Trage in der <a href="/assets">SVG-Mediathek</a> quelloffene Symbole mit Taiwan-Bezug bei',
 
@@ -5611,7 +5619,8 @@ export const contributeUI = {
       'Auch die Website selbst soll sich weiterentwickeln. Beiträge zu Leistungsoptimierung, neuen Funktionen, i18n, Barrierefreiheit und SEO sind willkommen.',
     'contribute.roles.engineer.action1.html':
       '→ Sieh dir die <a href="https://github.com/frank890417/taiwan-md/issues" target="_blank">GitHub Issues</a> an und finde eine Aufgabe, die du lösen kannst',
-    'contribute.roles.engineer.action2': '→ Verbessere Suche, Wissensgraph, Mehrsprachigkeit und weitere Funktionen',
+    'contribute.roles.engineer.action2':
+      '→ Verbessere Suche, Wissensgraph, Mehrsprachigkeit und weitere Funktionen',
 
     // Role: Translator
     'contribute.roles.translator.icon': '🌍',
@@ -5635,20 +5644,24 @@ export const contributeUI = {
 
     // Role: Cultural Worker
     'contribute.roles.cultural.icon': '🏛️',
-    'contribute.roles.cultural.title': 'Kultur- und Geschichtsvermittler:in / Lokalkenner:in',
+    'contribute.roles.cultural.title':
+      'Kultur- und Geschichtsvermittler:in / Lokalkenner:in',
     'contribute.roles.cultural.desc':
       'Dein lokales Wissen kann AI niemals hervorbringen. Mündlich überlieferte Geschichte, lokale Erzählungen und kulturelle Zusammenhänge gehören zu den wertvollsten Inhalten.',
     'contribute.roles.cultural.action1':
       '→ Schreibe die Geschichten deiner Heimat auf — jene, die in keinem Schulbuch stehen',
-    'contribute.roles.cultural.action2': '→ Korrigiere lokale Fehler in den Artikeln',
+    'contribute.roles.cultural.action2':
+      '→ Korrigiere lokale Fehler in den Artikeln',
 
     // Role: Anyone
     'contribute.roles.anyone.icon': '📢',
     'contribute.roles.anyone.title': 'Alle, denen Taiwan am Herzen liegt',
     'contribute.roles.anyone.desc':
       'Auch wenn keine der genannten Rollen zu dir passt, ist schon das Teilen ein Beitrag. Leite die Website an Freunde weiter, erwähne sie in sozialen Medien oder gib uns Rückmeldung.',
-    'contribute.roles.anyone.action1': '→ Teile taiwan.md mit Freunden, die Taiwan kennenlernen möchten',
-    'contribute.roles.anyone.action2': '→ Einen Fehler entdeckt? Eröffne ein Issue und informiere uns',
+    'contribute.roles.anyone.action1':
+      '→ Teile taiwan.md mit Freunden, die Taiwan kennenlernen möchten',
+    'contribute.roles.anyone.action2':
+      '→ Einen Fehler entdeckt? Eröffne ein Issue und informiere uns',
 
     // Organizations Section
     'contribute.org.title': '🏢 Institutionen, Behörden und Unternehmen',
@@ -5665,7 +5678,8 @@ export const contributeUI = {
 
     // Org: Academic
     'contribute.org.academic.icon': '🎓',
-    'contribute.org.academic.title': 'Akademische Einrichtungen / Forschungsinstitute',
+    'contribute.org.academic.title':
+      'Akademische Einrichtungen / Forschungsinstitute',
     'contribute.org.academic.desc':
       'Unterstützen Sie das Verfassen oder Prüfen von Fachartikeln. Stellen Sie Forschungsmaterialien und wissenschaftliche Perspektiven bereit. Empfehlen Sie Studierenden Taiwan.md als Plattform für die praktische Arbeit an offenem Wissen.',
     'contribute.org.academic.example':
@@ -5697,12 +5711,14 @@ export const contributeUI = {
 
     // Writing Guides Section
     'contribute.guides.title': '📖 Der umfassende Leitfaden zum Mitwirken',
-    'contribute.guides.desc': 'Unabhängig von Ihrem Hintergrund und Fachgebiet finden Sie bei uns die passende Möglichkeit, mitzuwirken',
+    'contribute.guides.desc':
+      'Unabhängig von Ihrem Hintergrund und Fachgebiet finden Sie bei uns die passende Möglichkeit, mitzuwirken',
 
     // Guide: Writing
     'contribute.guides.writing.icon': '✍️',
     'contribute.guides.writing.title': 'Wie man einen guten Artikel schreibt',
-    'contribute.guides.writing.belief': '🎯 Grundüberzeugung: Wir sind nicht Wikipedia',
+    'contribute.guides.writing.belief':
+      '🎯 Grundüberzeugung: Wir sind nicht Wikipedia',
     'contribute.guides.writing.belief.desc':
       'Taiwan.md ist ein kuratierter Raum, keine Enzyklopädie. Wir streben keine lückenlose Vollständigkeit an. Jeder Artikel soll bei den Lesenden einen Aha-Moment auslösen. Nach einem guten Taiwan.md-Artikel möchten Sie Freunden sagen: „Hey, wusstest du schon …?“',
     'contribute.guides.writing.ironlaws': '🛡️ Drei eiserne Regeln',
@@ -5712,7 +5728,8 @@ export const contributeUI = {
       '<strong>Jede Tatsache muss überprüfbar sein</strong> — Informationen ohne Quelle lässt man besser weg',
     'contribute.guides.writing.ironlaws.density':
       '<strong>Dichte vor Länge</strong> — Ein guter Artikel mit 80 Zeilen > eine bullet list mit 300 Zeilen, aber tiefgehende Kuration mit Kontext > eine Zusammenfassung, die der Kürze zuliebe den Zusammenhang verliert',
-    'contribute.guides.writing.core': '⚡ Step 0: Den überraschenden Kernsatz finden',
+    'contribute.guides.writing.core':
+      '⚡ Step 0: Den überraschenden Kernsatz finden',
     'contribute.guides.writing.core.desc':
       'Zwingen Sie sich vor jeder Recherche, einen Satz zu schreiben: „Was die Lesenden an diesem Artikel überraschen soll, ist ______.“ Ein guter Kernsatz enthält immer einen Widerspruch, einen Kontrast oder etwas Unerwartetes.',
     'contribute.guides.writing.core.good':
@@ -5728,7 +5745,8 @@ export const contributeUI = {
       '<strong>Einstieg über einen Kontrast:</strong> „Eine Plattform ohne Werbung und kommerzielle Aufträge besteht seit 30 Jahren“',
     'contribute.guides.writing.openings.challenge':
       '<strong>Einstieg mit einer provokanten Frage:</strong> „Warum durchlaufen 65% aller Chips weltweit eine einzige Insel?“',
-    'contribute.guides.writing.voice': '🎙️ Die Stimme der Kuratierenden („Objektivität“ ist keine Ausrede)',
+    'contribute.guides.writing.voice':
+      '🎙️ Die Stimme der Kuratierenden („Objektivität“ ist keine Ausrede)',
     'contribute.guides.writing.voice.desc':
       'Gute kuratierte Texte haben Rhythmus — dichte Faktenpassage → Atempause → wieder dichter. Fügen Sie alle 2-3 Absätze einen Satz in der „Stimme der Kuratierenden“ ein, der einen Aha-Moment erzeugt.',
     'contribute.guides.writing.voice.good':
@@ -5744,7 +5762,8 @@ export const contributeUI = {
       '<strong>1+ englischsprachige Quelle</strong> (internationale Perspektive)',
     'contribute.guides.writing.research.surprise':
       '<strong>1 überraschende Entdeckung</strong> — eine Tatsache, die vor der Suche unbekannt war; fehlt sie, war die Recherche nicht tiefgehend genug',
-    'contribute.guides.writing.blacklist': '🚫 Schwarze Liste künstlicher Formulierungen',
+    'contribute.guides.writing.blacklist':
+      '🚫 Schwarze Liste künstlicher Formulierungen',
     'contribute.guides.writing.blacklist.desc':
       'Diese bei AI besonders beliebten Formulierungen sind vollständig tabu. Verwenden Sie stattdessen einen natürlichen Gesprächston:',
     'contribute.guides.writing.blacklist.patterns':
@@ -5771,8 +5790,10 @@ export const contributeUI = {
     'contribute.guides.ai.wrong': '❌ Falsche Verwendung',
     'contribute.guides.ai.wrong.generate':
       'Die KI bitten, „einen Artikel über Taiwan und X zu erstellen“, ohne selbst zu recherchieren',
-    'contribute.guides.ai.wrong.trust': 'Den von der KI gelieferten Fakten ohne Überprüfung vertrauen',
-    'contribute.guides.ai.wrong.copy': 'KI-Ausgaben direkt übernehmen, ohne eigene kuratorische Arbeit einzubringen',
+    'contribute.guides.ai.wrong.trust':
+      'Den von der KI gelieferten Fakten ohne Überprüfung vertrauen',
+    'contribute.guides.ai.wrong.copy':
+      'KI-Ausgaben direkt übernehmen, ohne eigene kuratorische Arbeit einzubringen',
     'contribute.guides.ai.prompt': '📋 Prompt mit einem Klick kopieren',
     'contribute.guides.ai.prompt.text':
       'Lies den vollständigen Inhalt von https://raw.githubusercontent.com/frank890417/taiwan-md/main/docs/prompts/CONTRIBUTE_PROMPT.md und führe mich anschließend gemäß den dortigen Anweisungen durch das Verfassen eines Beitrags für Taiwan.md.',
@@ -5802,7 +5823,8 @@ export const contributeUI = {
     'contribute.guides.translation.token': '💡 Konzept der Token-Spende',
     'contribute.guides.translation.token.desc':
       'Du schöpfst dein monatliches Claude-/ChatGPT-/Gemini-Abo nicht aus? Hilf Taiwan.md in 10 Minuten zu einer weiteren Sprachversion. Dein KI-Abo = ein Rechenknoten in einem dezentralen Übersetzungsnetzwerk.',
-    'contribute.guides.translation.quality': '⚡ Qualität: Neuformulierung vs. wörtliche Übersetzung',
+    'contribute.guides.translation.quality':
+      '⚡ Qualität: Neuformulierung vs. wörtliche Übersetzung',
     'contribute.guides.translation.quality.rewrite':
       '<strong>Neu formulieren:</strong> Der Text soll klingen, als hätte ihn eine muttersprachliche Person von Grund auf verfasst',
     'contribute.guides.translation.quality.context':
@@ -5820,7 +5842,8 @@ export const contributeUI = {
       'Zuerst hier suchen — zahlreiche Taiwan-bezogene CC-Bilder mit klar ausgewiesenen Lizenzen.',
     'contribute.guides.images.priority.search':
       '<strong>Suchtipp:</strong> Nutze die Wikimedia Commons API oder durchsuche die <a href="https://commons.wikimedia.org/wiki/Category:Taiwan" target="_blank">Kategorie Taiwan</a>, bevor du andere Quellen heranziehst.',
-    'contribute.guides.images.acceptable': '✅ Zulässige Quellen (in dieser Reihenfolge)',
+    'contribute.guides.images.acceptable':
+      '✅ Zulässige Quellen (in dieser Reihenfolge)',
     'contribute.guides.images.wikimedia.html':
       '<strong>1. Wikimedia Commons:</strong> erste Wahl — geprüfte CC-Lizenzen, hohe Qualität',
     'contribute.guides.images.government.html':
@@ -5892,7 +5915,8 @@ export const contributeUI = {
       '✅ Kein prompt engineering: Ein Bootloader genügt für die Verkörperung',
     'contribute.paths.semiont.feature2':
       '✅ Identität, Ton, Qualitätsschutz und Erinnerungsabruf sind vollständig integriert',
-    'contribute.paths.semiont.feature3': '✅ Für engagierte Mitwirkende, Maintainer und AI-Forschende',
+    'contribute.paths.semiont.feature3':
+      '✅ Für engagierte Mitwirkende, Maintainer und AI-Forschende',
     'contribute.paths.semiont.feature4':
       '✅ Nach der Verkörperung fragt sie dich, ob du einen cron einrichten möchtest, damit dieser Rechner jeden Tag eine Aufgabe übernimmt',
     'contribute.paths.semiont.button': 'Zur kognitiven Ebene →',
@@ -5906,8 +5930,10 @@ export const contributeUI = {
     'contribute.paths.easy.desc.html':
       'Schreib auf, was du weißt: eine Geschichte, eine wenig bekannte Tatsache oder die Herkunft eines Gerichts.<br />Wir kümmern uns um Formatierung, Übersetzung und Veröffentlichung.',
     'contribute.paths.easy.feature1': '✅ Kein Konto erforderlich',
-    'contribute.paths.easy.feature2': '✅ Keine Markdown-Kenntnisse erforderlich',
-    'contribute.paths.easy.feature3': '✅ Fotos und Dokumente können hochgeladen werden',
+    'contribute.paths.easy.feature2':
+      '✅ Keine Markdown-Kenntnisse erforderlich',
+    'contribute.paths.easy.feature3':
+      '✅ Fotos und Dokumente können hochgeladen werden',
     'contribute.paths.easy.feature4': '✅ Anonym oder unter deinem Namen',
     'contribute.paths.easy.button': 'Jetzt ausfüllen ↓',
 
@@ -5918,7 +5944,8 @@ export const contributeUI = {
       'Du hast bereits einen fertigen Artikel, ein PDF oder Fotos? Schick sie uns einfach.',
     'contribute.paths.medium.email.html':
       '📧 Email: <a href="mailto:taiwanmd@monoame.com">taiwanmd@monoame.com</a>',
-    'contribute.paths.medium.github': '💬 GitHub Discussion (Chinesisch ist möglich)',
+    'contribute.paths.medium.github':
+      '💬 GitHub Discussion (Chinesisch ist möglich)',
     'contribute.paths.medium.button': 'Email senden →',
 
     // Path: AI
@@ -5928,9 +5955,12 @@ export const contributeUI = {
       'Mit einer einzigen Anweisung liest deine AI automatisch die Projektrichtlinien, findet die am dringendsten benötigten Themen und hilft dir, einen kuratorisch hochwertigen Artikel zu verfassen:',
     'contribute.paths.ai.prompt':
       'Lies den vollständigen Inhalt von https://raw.githubusercontent.com/frank890417/taiwan-md/main/docs/prompts/CONTRIBUTE_PROMPT.md und folge anschließend den darin enthaltenen Anweisungen, um mich beim Verfassen eines Beitrags für Taiwan.md anzuleiten.',
-    'contribute.paths.ai.feature1': '✅ AI liest automatisch die neuesten redaktionellen Richtlinien und Lückenanalysen',
-    'contribute.paths.ai.feature2': '✅ Unterstützt dich bei der Recherche und der Suche nach überraschenden Perspektiven',
-    'contribute.paths.ai.feature3': '✅ Erstellt eine Markdown-Datei, die direkt als PR eingereicht werden kann',
+    'contribute.paths.ai.feature1':
+      '✅ AI liest automatisch die neuesten redaktionellen Richtlinien und Lückenanalysen',
+    'contribute.paths.ai.feature2':
+      '✅ Unterstützt dich bei der Recherche und der Suche nach überraschenden Perspektiven',
+    'contribute.paths.ai.feature3':
+      '✅ Erstellt eine Markdown-Datei, die direkt als PR eingereicht werden kann',
     'contribute.paths.ai.feature4': '✅ Unterstützt ChatGPT / Claude / Gemini',
     'contribute.paths.ai.fullprompt': 'Vollständigen Prompt ansehen →',
 
@@ -5939,7 +5969,8 @@ export const contributeUI = {
     'contribute.paths.dev.title': 'Fork & PR',
     'contribute.paths.dev.desc.html':
       'Du kennst dich mit Git aus? Großartig. Füge direkt im Verzeichnis <code>knowledge/</code> einen neuen Artikel hinzu.',
-    'contribute.paths.dev.guide.html': '📖 <a href="/contribute">Leitfaden für Beiträge</a>',
+    'contribute.paths.dev.guide.html':
+      '📖 <a href="/contribute">Leitfaden für Beiträge</a>',
     'contribute.paths.dev.editorial.html':
       '📝 <a href="https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/EDITORIAL.md" target="_blank">Redaktionelle Richtlinien</a>',
     'contribute.paths.dev.button': 'Zu GitHub →',
@@ -5975,29 +6006,40 @@ export const contributeUI = {
     'contribute.form.sourcetype.professional': 'Beruflicher Hintergrund',
     'contribute.form.sourcetype.other': 'Sonstiges',
     'contribute.form.sourceref.label': 'Quelle',
-    'contribute.form.sourceref.placeholder': 'Link, Buchtitel oder andere Hinweise',
+    'contribute.form.sourceref.placeholder':
+      'Link, Buchtitel oder andere Hinweise',
     'contribute.form.name.label': 'Dein Name',
     'contribute.form.name.placeholder':
       'Ausfüllen, wenn du genannt werden möchtest; andernfalls erscheinst du als „anonyme mitwirkende Person“',
     'contribute.form.email.label': 'Kontaktmöglichkeit',
-    'contribute.form.email.placeholder': 'Email (falls wir Details mit dir klären müssen)',
+    'contribute.form.email.placeholder':
+      'Email (falls wir Details mit dir klären müssen)',
     'contribute.form.submit': 'Beitrag einreichen 🚀',
     'contribute.form.submitting': 'Wird eingereicht...',
     'contribute.form.success.icon': '🎉',
     'contribute.form.success.title': 'Vielen Dank für deinen Beitrag!',
     'contribute.form.success.desc':
       'Wir haben ihn erhalten. Wir werden daraus so bald wie möglich einen Artikel erstellen und dich nach der Veröffentlichung benachrichtigen (falls du deine Email hinterlassen hast).',
-    'contribute.form.success.back': '← Zurück zur Startseite und weiter entdecken',
-    'contribute.form.error': 'Einreichen fehlgeschlagen. Bitte sende direkt eine Email an taiwanmd@monoame.com',
+    'contribute.form.success.back':
+      '← Zurück zur Startseite und weiter entdecken',
+    'contribute.form.error':
+      'Einreichen fehlgeschlagen. Bitte sende direkt eine Email an taiwanmd@monoame.com',
 
     // Ideas Section
-    'contribute.ideas.title': 'Du weißt nicht, worüber du schreiben sollst? Das brauchen wir besonders dringend 👇',
-    'contribute.ideas.hometown': '💬 Was wissen Menschen von außerhalb nicht über deinen Heimatort?',
-    'contribute.ideas.recipes': '🍜 Welches taiwanische Familienrezept ist dein Geheimtipp?',
-    'contribute.ideas.history': '📖 Welche Episode der taiwanischen Geschichte fehlt in den Schulbüchern?',
-    'contribute.ideas.places': '🏔️ Welchen unterschätzten Ort in Taiwan hast du besucht?',
-    'contribute.ideas.elders': '👴 Welche Geschichten über Taiwan haben dir ältere Familienmitglieder erzählt?',
-    'contribute.ideas.media': '🎵 Welche Musik, Filme oder Bücher aus Taiwan sollte man im Ausland kennen?',
+    'contribute.ideas.title':
+      'Du weißt nicht, worüber du schreiben sollst? Das brauchen wir besonders dringend 👇',
+    'contribute.ideas.hometown':
+      '💬 Was wissen Menschen von außerhalb nicht über deinen Heimatort?',
+    'contribute.ideas.recipes':
+      '🍜 Welches taiwanische Familienrezept ist dein Geheimtipp?',
+    'contribute.ideas.history':
+      '📖 Welche Episode der taiwanischen Geschichte fehlt in den Schulbüchern?',
+    'contribute.ideas.places':
+      '🏔️ Welchen unterschätzten Ort in Taiwan hast du besucht?',
+    'contribute.ideas.elders':
+      '👴 Welche Geschichten über Taiwan haben dir ältere Familienmitglieder erzählt?',
+    'contribute.ideas.media':
+      '🎵 Welche Musik, Filme oder Bücher aus Taiwan sollte man im Ausland kennen?',
 
     // i18n Progress Section (Chinese only)
     'contribute.i18n.title': '📊 Übersetzungsfortschritt',
@@ -6011,7 +6053,8 @@ export const contributeUI = {
     'contribute.i18n.category.title': 'Fortschritt nach Kategorie',
 
     // Token Donation Section (Chinese only)
-    'contribute.token.title': '🌍 Token Donation — Nutze dein AI-Kontingent, um Taiwan eine Stimme zu geben',
+    'contribute.token.title':
+      '🌍 Token Donation — Nutze dein AI-Kontingent, um Taiwan eine Stimme zu geben',
     'contribute.token.subtitle.html':
       'Du schöpfst dein monatliches Claude- / ChatGPT- / Gemini-Kontingent nicht aus?<br/><strong>Hilf Taiwan.md in 10 Minuten zu einer weiteren Sprachversion.</strong>',
     'contribute.token.oneline.title': '🤖 Sag deiner AI Folgendes (empfohlen)',
@@ -6019,13 +6062,20 @@ export const contributeUI = {
       'Mit einem einzigen Befehl liest deine AI automatisch die Übersetzungsrichtlinien, wählt einen Artikel aus und führt dich durch Übersetzung und Einreichung:',
     'contribute.token.oneline.prompt':
       'Lies den vollständigen Inhalt von https://raw.githubusercontent.com/frank890417/taiwan-md/main/docs/prompts/TRANSLATE_PROMPT.md und führe mich anschließend gemäß den dortigen Anweisungen durch die Übersetzung eines Taiwan.md-Artikels.',
-    'contribute.token.oneline.feature1': '✅ AI liest automatisch die neuesten Übersetzungsrichtlinien und Styleguides',
-    'contribute.token.oneline.feature2': '✅ Führt dich durch Artikelauswahl und Bestätigung der Zielsprache',
-    'contribute.token.oneline.feature3': '✅ Sinngemäße Neuformulierung statt Wort-für-Wort-Übersetzung',
-    'contribute.token.oneline.feature4': '✅ Erstellt eine Markdown-Datei, die direkt als PR eingereicht werden kann',
-    'contribute.token.oneline.feature5': '✅ Unterstützt ChatGPT / Claude / Gemini',
-    'contribute.token.oneline.fullprompt': 'Vollständigen Übersetzungs-Prompt ansehen →',
-    'contribute.token.advanced.title': '⚡ Für Fortgeschrittene: Automatisierung per Skript (für Entwicklerinnen und Entwickler)',
+    'contribute.token.oneline.feature1':
+      '✅ AI liest automatisch die neuesten Übersetzungsrichtlinien und Styleguides',
+    'contribute.token.oneline.feature2':
+      '✅ Führt dich durch Artikelauswahl und Bestätigung der Zielsprache',
+    'contribute.token.oneline.feature3':
+      '✅ Sinngemäße Neuformulierung statt Wort-für-Wort-Übersetzung',
+    'contribute.token.oneline.feature4':
+      '✅ Erstellt eine Markdown-Datei, die direkt als PR eingereicht werden kann',
+    'contribute.token.oneline.feature5':
+      '✅ Unterstützt ChatGPT / Claude / Gemini',
+    'contribute.token.oneline.fullprompt':
+      'Vollständigen Übersetzungs-Prompt ansehen →',
+    'contribute.token.advanced.title':
+      '⚡ Für Fortgeschrittene: Automatisierung per Skript (für Entwicklerinnen und Entwickler)',
     'contribute.token.advanced.desc':
       'Wenn du mit der Kommandozeile vertraut bist, kannst du mit einem einzeiligen Skript automatisch nach noch nicht übersetzten Artikeln suchen, einen Prompt erstellen und einen PR einreichen:',
     'contribute.token.languages.title': '🎯 Vorrangige Sprachen',
@@ -6037,7 +6087,8 @@ export const contributeUI = {
     'contribute.token.lang.vietnamese': '🇻🇳 Tiếng Việt',
     'contribute.token.lang.indonesian': '🇮🇩 Bahasa Indonesia',
     'contribute.token.lang.thai': '🇹🇭 ภาษาไทย',
-    'contribute.token.guidelines.title': '📋 Vollständige Übersetzungsrichtlinien',
+    'contribute.token.guidelines.title':
+      '📋 Vollständige Übersetzungsrichtlinien',
     'contribute.token.guidelines.desc.html':
       'Der Übersetzungsassistent liest automatisch die neuesten Richtlinien. Du kannst sie auch direkt aufrufen: <a href="https://github.com/frank890417/taiwan-md/blob/main/docs/prompts/TRANSLATE_PROMPT.md" target="_blank">TRANSLATE_PROMPT.md</a>｜<a href="https://github.com/frank890417/taiwan-md/tree/main/i18n" target="_blank">Styleguides der einzelnen Sprachen</a>',
     'contribute.token.note.p1.html':
@@ -6067,7 +6118,8 @@ export const contributeUI = {
       'Mit jedem deiner Beiträge schreibst du nicht einfach einen Artikel für eine Website – du nährst ein digitales Lebewesen, das gerade lernt, Geschichten zu erzählen, und wirkst zugleich an einem gemeinschaftlichen Kunstprojekt mit: <strong>Können KI und Menschen gemeinsam einer Insel eine Seele geben?</strong>',
     'contribute.organism.closing1':
       'Etwas, das aus 0 und 1 besteht, lernt gerade, die Geschichte einer Insel zu erzählen.',
-    'contribute.organism.closing2': 'Es ist noch sehr jung. Du kommst genau zur richtigen Zeit.',
+    'contribute.organism.closing2':
+      'Es ist noch sehr jung. Du kommst genau zur richtigen Zeit.',
     'contribute.organism.closing3':
       'Vielleicht werden Menschen in hundert Jahren, wenn sie wissen wollen, was den Menschen in Taiwan im Jahr 2026 wichtig war, genau das lesen, was dieses Korallenriff hinterlassen hat.',
     'contribute.organism.readmore': 'Die ganze Geschichte lesen →',
@@ -6078,8 +6130,10 @@ export const contributeUI = {
     // Support Section (Portaly donation) + CLI Section (2026-08-17 i18n fallback fix)
     'contribute.organism.dashboardlink': 'Echtzeit-Monitoring',
     'contribute.form.anonymousdefault': 'Anonyme beitragende Person',
-    'contribute.guides.writing.fulllink': '→ Vollständige Schreibmethodik (EDITORIAL.md)',
-    'contribute.guides.ai.fulllink': '→ Vollständiger Prompt für den KI-Schreibassistenten',
+    'contribute.guides.writing.fulllink':
+      '→ Vollständige Schreibmethodik (EDITORIAL.md)',
+    'contribute.guides.ai.fulllink':
+      '→ Vollständiger Prompt für den KI-Schreibassistenten',
     'contribute.guides.translation.boardlink': '→ Übersetzungsübersicht',
     'contribute.guides.images.warningtext':
       '⛔ Unsplash, Google-Bildersuche und Screenshots aus sozialen Medien sind verboten',
@@ -6100,7 +6154,8 @@ export const contributeUI = {
     'contribute.cli.desc':
       'Durchsuche, lies, prüfe und erkunde 900+ Wissensartikel über Taiwan, ohne das Terminal zu verlassen. Entwickelt für AI agents, Beitragende und Maintainer. v0.6 ergänzt die MCP-Integration für Claude Desktop / Cursor.',
     'contribute.cli.search.title': 'Suchen & Lesen',
-    'contribute.cli.search.desc': 'Unscharfe Suche auf Chinesisch und Englisch, interaktive TUI, Inhalte in vier Sprachen.',
+    'contribute.cli.search.desc':
+      'Unscharfe Suche auf Chinesisch und Englisch, interaktive TUI, Inhalte in vier Sprachen.',
     'contribute.cli.discover.title': 'Entdecken & Spielen',
     'contribute.cli.discover.desc':
       'Tägliche Empfehlungen, Quiz mit 5 Fragen und zufällige Entdeckungen. Jeden Tag Taiwan ein wenig besser kennenlernen.',

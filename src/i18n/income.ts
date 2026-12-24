@@ -8,6 +8,7 @@
  *
  * 刻意不併進 ui.ts（專題共用契約 v1 第 2 節：導覽用 i18n 由協調者整合）。
  */
+import { tx, txTree } from './overlay.ts';
 import type { Lang } from '../types';
 import { main } from './income/main';
 import { sectionsA } from './income/sections-a';
@@ -45,6 +46,7 @@ export function useIncomeT(lang: Lang) {
     params?: Record<string, string | number>,
   ): string {
     let out = dict[key] ?? en[key] ?? zh[key] ?? key;
+    if (lang !== 'zh-TW') out = tx(out, lang, zh[key]);
     if (params) {
       for (const [k, v] of Object.entries(params)) {
         out = out.split(`{${k}}`).join(String(v));
@@ -61,7 +63,8 @@ export function pickIncome<T = string>(
 ): T | undefined {
   if (o && typeof o === 'object' && ('zh' in o || 'en' in o)) {
     const b = o as { zh?: T; en?: T };
-    return incomeLocale(lang) === 'zh-TW' ? (b.zh ?? b.en) : (b.en ?? b.zh);
+    if (incomeLocale(lang) === 'zh-TW') return b.zh ?? b.en;
+    return b.en !== undefined ? txTree(b.en, lang, b.zh) : b.zh;
   }
   return (o ?? undefined) as T | undefined;
 }

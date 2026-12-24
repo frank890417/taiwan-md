@@ -81,7 +81,13 @@ test('housingSub：zh-TW 與 en 鍵集合相同，佔位符一致', () => {
     );
     assert.ok(a[k].trim() && b[k].trim(), `empty string at ${k}`);
   }
-  assert.equal(housingSub('ja'), en, '其他語言回 en');
+  // 其他語言走譯文疊層：鍵與佔位符跟 en 一樣，沒有譯文的句子回 en
+  const ja = flat(housingSub('ja'));
+  assert.deepEqual(Object.keys(ja).sort(), Object.keys(b).sort());
+  for (const k of Object.keys(b)) {
+    assert.ok(ja[k].trim(), `empty ja at ${k}`);
+    assert.deepEqual(placeholders(ja[k]), placeholders(b[k]), `ja ${k}`);
+  }
 });
 
 test('housingSub：zh 無破折號與對位句，en 無長破折號', () => {

@@ -2,6 +2,7 @@
  * opendata-ui.ts — /opendata 模板裡原本寫死中文的小字串（資料星系節點名稱與
  * tooltip、更新頻率光譜的刻度、「全文語意檢索」標記）。每語一份；缺的語言退英文。
  */
+import { txTree } from '../i18n/overlay.ts';
 
 export interface OpendataUi {
   fullText: string;
@@ -332,5 +333,7 @@ export const OPENDATA_UI: Record<string, OpendataUi> = {
 };
 
 export function getOpendataUi(lang: string): OpendataUi {
-  return OPENDATA_UI[lang] ?? OPENDATA_UI.en;
+  return (
+    OPENDATA_UI[lang] ?? txTree(OPENDATA_UI.en, lang, OPENDATA_UI['zh-TW'])
+  );
 }
