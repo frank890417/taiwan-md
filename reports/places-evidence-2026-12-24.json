@@ -1,0 +1,3098 @@
+[
+ {
+  "id": "heping-island",
+  "wikidata": {
+   "id": "Q10921460",
+   "lat": 25.16083333,
+   "lon": 121.76388889
+  },
+  "official": {
+   "name": "和平島地質公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011000H_000155",
+   "lat": 25.16079,
+   "lon": 121.7638
+  },
+  "distanceMeters": 10,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "和平島",
+  "articleCounts": {
+   "History/西班牙北台灣十六年": 6,
+   "History/道明會在台灣": 6,
+   "Geography/基隆市": 5
+  }
+ },
+ {
+  "id": "zhengbin-fishing-port",
+  "wikidata": {
+   "id": "Q100450621",
+   "lat": 25.151944444,
+   "lon": 121.766388888
+  },
+  "official": {
+   "name": "正濱漁港色彩屋",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376570000A_000008",
+   "lat": 25.152636609256653,
+   "lon": 121.76910510000002
+  },
+  "distanceMeters": 284,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "正濱",
+  "articleCounts": {
+   "Food/吉古拉": 12,
+   "Geography/基隆市": 10
+  }
+ },
+ {
+  "id": "bangka-longshan-temple",
+  "wikidata": {
+   "id": "Q706761",
+   "lat": 25.03722252,
+   "lon": 121.499897849
+  },
+  "official": {
+   "name": "艋舺龍山寺",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000068",
+   "lat": 25.037316,
+   "lon": 121.499863
+  },
+  "distanceMeters": 11,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "龍山寺",
+  "articleCounts": {
+   "Culture/艋舺龍山寺": 34,
+   "Geography/艋舺": 32,
+   "People/施乾": 8,
+   "Society/台灣月老地圖": 5,
+   "History/臺北大空襲": 7
+  }
+ },
+ {
+  "id": "beitou-hot-spring-museum",
+  "wikidata": {
+   "id": "Q10902996",
+   "lat": 25.13666667,
+   "lon": 121.50722222
+  },
+  "official": {
+   "name": "北投溫泉博物館(暫不開放)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000033",
+   "lat": 25.13658,
+   "lon": 121.50715
+  },
+  "distanceMeters": 12,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "溫泉博物館",
+  "articleCounts": {
+   "Geography/北投溫泉街": 7
+  }
+ },
+ {
+  "id": "bopiliao",
+  "wikidata": {
+   "id": "Q10899202",
+   "lat": 25.03638889,
+   "lon": 121.50138889
+  },
+  "official": {
+   "name": "臺北市鄉土教育中心_剝皮寮歷史街區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000087",
+   "lat": 25.03666,
+   "lon": 121.50327
+  },
+  "distanceMeters": 192,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "剝皮寮",
+  "articleCounts": {
+   "Geography/艋舺": 13
+  }
+ },
+ {
+  "id": "chiang-kai-shek-memorial-hall",
+  "wikidata": {
+   "id": "Q540794",
+   "lat": 25.034444444,
+   "lon": 121.521666666
+  },
+  "official": {
+   "name": "國立中正紀念堂",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000023",
+   "lat": 25.03619,
+   "lon": 121.51868
+  },
+  "distanceMeters": 358,
+  "used": "wikidata",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/1052759757",
+   "lat": 25.0345759,
+   "lon": 121.5217812
+  },
+  "thirdDistanceMeters": 19,
+  "note": "官方點在園區西北側，Wikidata 與 OSM 都在主堂，用 Wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "中正紀念堂",
+  "articleCounts": {
+   "History/中正紀念堂": 9,
+   "History/中正紀念堂轉型": 17,
+   "Society/台灣為什麼能說8964與小熊維尼": 9,
+   "Culture/兩廳院": 3
+  }
+ },
+ {
+  "id": "dadaocheng",
+  "wikidata": {
+   "id": "Q392488",
+   "lat": 25.057222222,
+   "lon": 121.511666666
+  },
+  "official": {
+   "name": "大稻埕街區_迪化街店屋",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000105",
+   "lat": 25.06086,
+   "lon": 121.50926
+  },
+  "distanceMeters": 472,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "大稻埕",
+  "articleCounts": {
+   "Geography/大稻埕": 74,
+   "People/郭雪湖": 16,
+   "People/陶德": 20,
+   "People/李春生": 21,
+   "History/天馬茶房": 12,
+   "Geography/大龍峒": 15
+  }
+ },
+ {
+  "id": "dalongdong-baoan-temple",
+  "wikidata": {
+   "id": "Q699348",
+   "lat": 25.073182186,
+   "lon": 121.515558561
+  },
+  "official": {
+   "name": "大龍峒保安宮",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001090&id=2178",
+   "lat": 25.0731,
+   "lon": 121.5154
+  },
+  "distanceMeters": 18,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "保安宮",
+  "articleCounts": {
+   "Geography/大龍峒": 49,
+   "Culture/廟宇建築與對場作": 8
+  }
+ },
+ {
+  "id": "grand-hotel-taipei",
+  "wikidata": {
+   "id": "Q712865",
+   "lat": 25.07866667,
+   "lon": 121.52636111
+  },
+  "official": {
+   "name": "圓山大飯店",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000101",
+   "lat": 25.07861,
+   "lon": 121.52629
+  },
+  "distanceMeters": 10,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "圓山大飯店",
+  "articleCounts": {
+   "History/圓山大飯店": 10,
+   "Geography/大龍峒": 13,
+   "Society/民主進步黨成立": 4,
+   "History/黨外運動": 5
+  }
+ },
+ {
+  "id": "huashan-1914",
+  "wikidata": {
+   "id": "Q14594864",
+   "lat": 25.0446089,
+   "lon": 121.5291829
+  },
+  "official": {
+   "name": "華山1914文化創意產業園區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_001592",
+   "lat": 25.04413,
+   "lon": 121.5294
+  },
+  "distanceMeters": 58,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "華山",
+  "articleCounts": {
+   "Culture/台灣文化創意園區發展": 9,
+   "Society/雜學校": 13
+  }
+ },
+ {
+  "id": "lin-antai-house",
+  "wikidata": {
+   "id": "Q6776837",
+   "lat": 25.072000597,
+   "lon": 121.530370947
+  },
+  "official": {
+   "name": "林安泰古厝民俗文物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000090",
+   "lat": 25.072378,
+   "lon": 121.530354
+  },
+  "distanceMeters": 42,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "林安泰",
+  "articleCounts": {
+   "Geography/林安泰古厝": 22,
+   "History/台灣古蹟保存運動史": 10,
+   "Art/台灣建築": 4
+  }
+ },
+ {
+  "id": "national-palace-museum",
+  "wikidata": {
+   "id": "Q540668",
+   "lat": 25.102222222,
+   "lon": 121.548611111
+  },
+  "official": {
+   "name": "國立故宮博物院",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000019",
+   "lat": 25.10236,
+   "lon": 121.54849
+  },
+  "distanceMeters": 20,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "故宮",
+  "articleCounts": {
+   "Culture/國立故宮博物院": 23,
+   "Culture/故宮南院": 25
+  }
+ },
+ {
+  "id": "national-taiwan-museum",
+  "wikidata": {
+   "id": "Q706692",
+   "lat": 25.042752777,
+   "lon": 121.515038888
+  },
+  "official": {
+   "name": "國立臺灣博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000022",
+   "lat": 25.04276,
+   "lon": 121.51503
+  },
+  "distanceMeters": 1,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "臺灣博物館|省立博物館|博物館",
+  "articleCounts": {
+   "Culture/國立臺灣博物館": 34,
+   "People/兒玉源太郎": 18,
+   "History/第一輛蒸汽火車": 18
+  }
+ },
+ {
+  "id": "national-theater-concert-hall",
+  "wikidata": {
+   "id": "Q555332",
+   "lat": 25.035,
+   "lon": 121.51805556
+  },
+  "official": {
+   "name": "國家兩廳院",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000203",
+   "lat": 25.03704,
+   "lon": 121.51925
+  },
+  "distanceMeters": 257,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "兩廳院|戲劇院|音樂廳",
+  "articleCounts": {
+   "Culture/兩廳院": 24,
+   "History/中正紀念堂轉型": 4,
+   "Art/台灣劇場與表演藝術": 9
+  }
+ },
+ {
+  "id": "presidential-office-building",
+  "wikidata": {
+   "id": "Q55601",
+   "lat": 25.040009314,
+   "lon": 121.511950029
+  },
+  "official": {
+   "name": "中華民國總統府",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000089",
+   "lat": 25.04009,
+   "lon": 121.51195
+  },
+  "distanceMeters": 9,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "總統府|總督府",
+  "articleCounts": {
+   "Art/總統府": 60,
+   "History/臺灣總督府": 65
+  }
+ },
+ {
+  "id": "qingtiangang",
+  "wikidata": {
+   "id": "Q11078643",
+   "lat": 25.166443,
+   "lon": 121.574262
+  },
+  "official": {
+   "name": "擎天崗",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000246",
+   "lat": 25.16727,
+   "lon": 121.57419
+  },
+  "distanceMeters": 92,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "擎天崗",
+  "articleCounts": {
+   "Geography/擎天崗": 19,
+   "History/源興牛與牛肉湯的歷史": 5
+  }
+ },
+ {
+  "id": "red-house",
+  "wikidata": {
+   "id": "Q7304386",
+   "lat": 25.0421376,
+   "lon": 121.5062818
+  },
+  "official": {
+   "name": "西門紅樓",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000084",
+   "lat": 25.04207,
+   "lon": 121.50693
+  },
+  "distanceMeters": 66,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "紅樓",
+  "articleCounts": {
+   "Art/西門紅樓": 25,
+   "Geography/西門町": 32
+  }
+ },
+ {
+  "id": "shilin-night-market",
+  "wikidata": {
+   "id": "Q697118",
+   "lat": 25.0866,
+   "lon": 121.5254
+  },
+  "official": {
+   "name": "士林觀光夜市",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_001536",
+   "lat": 25.08787,
+   "lon": 121.52408
+  },
+  "distanceMeters": 194,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "士林夜市",
+  "articleCounts": {
+   "Geography/士林": 24,
+   "Food/夜市文化": 9
+  }
+ },
+ {
+  "id": "sisinan-village",
+  "wikidata": {
+   "id": "Q10924612",
+   "lat": 25.031549706,
+   "lon": 121.561877468
+  },
+  "official": {
+   "name": "信義公民會館暨眷村文化公園_四四南村",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000045",
+   "lat": 25.03131,
+   "lon": 121.56197
+  },
+  "distanceMeters": 28,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "四四南村",
+  "articleCounts": {
+   "Geography/四四南村": 51
+  }
+ },
+ {
+  "id": "taipei-101",
+  "wikidata": {
+   "id": "Q83101",
+   "lat": 25.033611111,
+   "lon": 121.564722222
+  },
+  "official": {
+   "name": "台北101",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000217",
+   "lat": 25.03361,
+   "lon": 121.56476
+  },
+  "distanceMeters": 4,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "101",
+  "articleCounts": {
+   "Geography/台北101": 33,
+   "Geography/四四南村": 23
+  }
+ },
+ {
+  "id": "taipei-childrens-amusement-park",
+  "wikidata": {
+   "id": "Q21139624",
+   "lat": 25.0972,
+   "lon": 121.515
+  },
+  "official": {
+   "name": "臺北市立兒童新樂園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000351",
+   "lat": 25.097239,
+   "lon": 121.514947
+  },
+  "distanceMeters": 7,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "兒童新樂園",
+  "articleCounts": {
+   "Lifestyle/臺北市立兒童新樂園": 9
+  }
+ },
+ {
+  "id": "taipei-main-station",
+  "wikidata": {
+   "id": "Q700588",
+   "lat": 25.047777777,
+   "lon": 121.517222222
+  },
+  "official": {
+   "name": "臺鐵臺北車站",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_001726",
+   "lat": 25.04775,
+   "lon": 121.51704
+  },
+  "distanceMeters": 19,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "[台臺]北車站",
+  "articleCounts": {
+   "History/台北車站": 28,
+   "Food/麥當樂": 19,
+   "Society/移工": 3,
+   "Geography/台灣鐵路地下化": 9
+  }
+ },
+ {
+  "id": "treasure-hill",
+  "wikidata": {
+   "id": "Q55603",
+   "lat": 25.0105,
+   "lon": 121.533
+  },
+  "official": {
+   "name": "寶藏巖國際藝術村",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000256",
+   "lat": 25.01073,
+   "lon": 121.53225
+  },
+  "distanceMeters": 80,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "寶藏巖",
+  "articleCounts": {
+   "Geography/寶藏巖": 88,
+   "Geography/公館": 22,
+   "History/台灣眷村歷史": 2
+  }
+ },
+ {
+  "id": "xia-hai-city-god-temple",
+  "wikidata": {
+   "id": "Q10937179",
+   "lat": 25.05559167,
+   "lon": 121.5100722
+  },
+  "official": {
+   "name": "台北霞海城隍廟",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000069",
+   "lat": 25.0556,
+   "lon": 121.51017
+  },
+  "distanceMeters": 10,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "霞海",
+  "articleCounts": {
+   "Geography/大稻埕": 13,
+   "People/郭雪湖": 9,
+   "Society/台灣月老地圖": 13
+  }
+ },
+ {
+  "id": "xingtian-temple",
+  "wikidata": {
+   "id": "Q712387",
+   "lat": 25.063073,
+   "lon": 121.533846
+  },
+  "official": {
+   "name": "行天宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000065",
+   "lat": 25.06308,
+   "lon": 121.5339
+  },
+  "distanceMeters": 5,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "行天宮",
+  "articleCounts": {
+   "Culture/關聖帝君信仰": 13,
+   "Culture/台灣宗教與寺廟文化": 6
+  }
+ },
+ {
+  "id": "zhongshan-hall-taipei",
+  "wikidata": {
+   "id": "Q6145247",
+   "lat": 25.0431,
+   "lon": 121.51
+  },
+  "official": {
+   "name": "臺北市中山堂",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000193",
+   "lat": 25.04319,
+   "lon": 121.50967
+  },
+  "distanceMeters": 35,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "中山堂|公會堂",
+  "articleCounts": {
+   "History/臺北公會堂": 77,
+   "Culture/金鐘獎": 6,
+   "History/受降與接收": 5,
+   "People/陳儀": 6,
+   "Music/台灣民歌運動": 3
+  }
+ },
+ {
+  "id": "danjiang-bridge",
+  "wikidata": {
+   "id": "Q11152348",
+   "lat": 25.175277777,
+   "lon": 121.417777777
+  },
+  "official": {
+   "name": "淡江大橋",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_403794",
+   "lat": 25.17542,
+   "lon": 121.41778
+  },
+  "distanceMeters": 16,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "淡江大橋",
+  "articleCounts": {
+   "Technology/淡江大橋": 10
+  }
+ },
+ {
+  "id": "fort-san-domingo",
+  "wikidata": {
+   "id": "Q713077",
+   "lat": 25.175,
+   "lon": 121.433
+  },
+  "official": {
+   "name": "紅毛城園區(新北市立淡水古蹟博物館)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109672",
+   "lat": 25.17543,
+   "lon": 121.43294
+  },
+  "distanceMeters": 48,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "紅毛城",
+  "articleCounts": {
+   "Geography/新北市": 14,
+   "History/西班牙北台灣十六年": 3
+  }
+ },
+ {
+  "id": "gold-museum-jinguashi",
+  "wikidata": {
+   "id": "Q11081514",
+   "lat": 25.108349,
+   "lon": 121.85625
+  },
+  "official": {
+   "name": "新北市立黃金博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109620",
+   "lat": 25.10796,
+   "lon": 121.85766
+  },
+  "distanceMeters": 148,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "黃金博物館",
+  "articleCounts": {
+   "Geography/金瓜石": 6
+  }
+ },
+ {
+  "id": "houtong",
+  "wikidata": {
+   "id": "Q5916925",
+   "lat": 25.08722222,
+   "lon": 121.82769444
+  },
+  "official": {
+   "name": "猴硐車站",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_112146",
+   "lat": 25.0868,
+   "lon": 121.82753
+  },
+  "distanceMeters": 50,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "猴硐",
+  "articleCounts": {
+   "Geography/猴硐": 43
+  }
+ },
+ {
+  "id": "jingmei-human-rights-park",
+  "wikidata": {
+   "id": "Q11090153",
+   "lat": 24.9883,
+   "lon": 121.532
+  },
+  "official": {
+   "name": "國家人權博物館白色恐怖景美紀念園區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_403762",
+   "lat": 24.9881,
+   "lon": 121.53227
+  },
+  "distanceMeters": 35,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "景美",
+  "articleCounts": {
+   "History/國家人權博物館": 17,
+   "People/陳啟禮": 5
+  }
+ },
+ {
+  "id": "jinguashi-shrine",
+  "wikidata": {
+   "id": "Q708670",
+   "lat": 25.104969444,
+   "lon": 121.858658333
+  },
+  "official": {
+   "name": "金瓜石神社(黃金神社)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_110309",
+   "lat": 25.1048,
+   "lon": 121.85883
+  },
+  "distanceMeters": 26,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "神社",
+  "articleCounts": {
+   "Geography/金瓜石": 8
+  }
+ },
+ {
+  "id": "jiufen",
+  "wikidata": {
+   "id": "Q31093",
+   "lat": 25.107,
+   "lon": 121.843
+  },
+  "official": {
+   "name": "九份老街",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109990",
+   "lat": 25.10987,
+   "lon": 121.84518
+  },
+  "distanceMeters": 387,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "九份",
+  "articleCounts": {
+   "Geography/九份": 48,
+   "Culture/台灣老街文化與商業街區": 15,
+   "Geography/新北市": 15
+  }
+ },
+ {
+  "id": "new-taipei-city-art-museum",
+  "wikidata": {
+   "id": "Q24831830",
+   "lat": 24.95262,
+   "lon": 121.35756
+  },
+  "official": {
+   "name": "新北市美術館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_403560",
+   "lat": 24.95349,
+   "lon": 121.35823
+  },
+  "distanceMeters": 118,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "新北市美術館|新北美",
+  "articleCounts": {
+   "Art/新北市美術館": 5,
+   "History/鶯歌陶瓷老街": 4
+  }
+ },
+ {
+  "id": "sanxia-old-street",
+  "wikidata": {
+   "id": "Q10865951",
+   "lat": 24.93302778,
+   "lon": 121.36941667
+  },
+  "official": {
+   "name": "三峽老街",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109664",
+   "lat": 24.93377,
+   "lon": 121.36981
+  },
+  "distanceMeters": 92,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "三峽",
+  "articleCounts": {
+   "History/三峽老街": 12,
+   "Culture/台灣老街文化與商業街區": 14,
+   "Culture/藍染": 31,
+   "Food/金牛角": 19
+  }
+ },
+ {
+  "id": "sanxia-zushi-temple",
+  "wikidata": {
+   "id": "Q698701",
+   "lat": 24.9338,
+   "lon": 121.37
+  },
+  "official": {
+   "name": "三峽清水祖師廟",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109622",
+   "lat": 24.934,
+   "lon": 121.37023
+  },
+  "distanceMeters": 32,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "祖師廟",
+  "articleCounts": {
+   "People/李梅樹": 12,
+   "Culture/神豬": 3
+  }
+ },
+ {
+  "id": "shifen-old-street",
+  "wikidata": {
+   "id": "Q10904536",
+   "lat": 25.0411,
+   "lon": 121.775
+  },
+  "official": {
+   "name": "十分老街",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_110037",
+   "lat": 25.04269,
+   "lon": 121.77667
+  },
+  "distanceMeters": 244,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "十分",
+  "articleCounts": {
+   "Culture/天燈": 21
+  }
+ },
+ {
+  "id": "yehliu-geopark",
+  "wikidata": {
+   "id": "Q716932",
+   "lat": 25.20425,
+   "lon": 121.691111111
+  },
+  "official": {
+   "name": "野柳地質公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011000H_000040",
+   "lat": 25.20529,
+   "lon": 121.6899
+  },
+  "distanceMeters": 168,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "野柳",
+  "articleCounts": {
+   "Geography/野柳": 15,
+   "Geography/台灣海岸地形與海洋地景": 3
+  }
+ },
+ {
+  "id": "yingge-ceramics-museum",
+  "wikidata": {
+   "id": "Q7012025",
+   "lat": 24.94959,
+   "lon": 121.35241
+  },
+  "official": {
+   "name": "新北市立鶯歌陶瓷博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109616",
+   "lat": 24.94925,
+   "lon": 121.35203
+  },
+  "distanceMeters": 54,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "陶瓷博物館|陶博館",
+  "articleCounts": {
+   "Art/鶯歌陶瓷博物館": 11,
+   "History/鶯歌陶瓷老街": 5
+  }
+ },
+ {
+  "id": "cihu-mausoleum",
+  "wikidata": {
+   "id": "Q5119906",
+   "lat": 24.8422,
+   "lon": 121.2993
+  },
+  "official": {
+   "name": "慈湖陵寢（前慈湖）",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000383",
+   "lat": 24.84037,
+   "lon": 121.29427
+  },
+  "distanceMeters": 547,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "慈湖",
+  "articleCounts": {
+   "History/兩蔣國喪": 8,
+   "Geography/桃園市": 10
+  }
+ },
+ {
+  "id": "daxi-old-street",
+  "wikidata": {
+   "id": "Q10936578",
+   "lat": 24.8851,
+   "lon": 121.288
+  },
+  "official": {
+   "name": "大溪老街",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000414",
+   "lat": 24.8847,
+   "lon": 121.28867
+  },
+  "distanceMeters": 81,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "大溪",
+  "articleCounts": {
+   "Food/大溪豆乾": 60,
+   "Culture/台灣老街文化與商業街區": 12
+  }
+ },
+ {
+  "id": "shimen-reservoir",
+  "wikidata": {
+   "id": "Q101230894",
+   "lat": 24.814138888,
+   "lon": 121.284472222
+  },
+  "official": {
+   "name": "石門水庫",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000351",
+   "lat": 24.81323,
+   "lon": 121.24589
+  },
+  "distanceMeters": 3895,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "石門水庫",
+  "articleCounts": {
+   "History/石門水庫": 34,
+   "Geography/桃園市": 8,
+   "Geography/桃園埤塘": 5
+  }
+ },
+ {
+  "id": "taoyuan-airport",
+  "wikidata": {
+   "id": "Q44856",
+   "lat": 25.076388888,
+   "lon": 121.223888888
+  },
+  "official": {
+   "name": "桃園國際機場",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_001379",
+   "lat": 25.07701,
+   "lon": 121.23198
+  },
+  "distanceMeters": 818,
+  "used": "official",
+  "third": {
+   "url": "https://www.openstreetmap.org/relation/19784610",
+   "lat": 25.0793174,
+   "lon": 121.2345977
+  },
+  "thirdDistanceMeters": 368,
+  "note": "機場範圍大，三點都在場內，官方點較靠航廈，用官方",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "桃園(國際)?機場",
+  "articleCounts": {
+   "Lifestyle/桃園機場": 5,
+   "Art/公共藝術": 5,
+   "Geography/桃園市": 9
+  }
+ },
+ {
+  "id": "taoyuan-shrine",
+  "wikidata": {
+   "id": "Q7684357",
+   "lat": 25.006293,
+   "lon": 121.325277
+  },
+  "official": {
+   "name": "桃園忠烈祠暨神社文化園區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000012",
+   "lat": 25.00629,
+   "lon": 121.32528
+  },
+  "distanceMeters": 0,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "桃園神社",
+  "articleCounts": {
+   "Culture/神社與國家神道": 13
+  }
+ },
+ {
+  "id": "hsinchu-city-god-temple",
+  "wikidata": {
+   "id": "Q11084079",
+   "lat": 24.804005625,
+   "lon": 120.965871757
+  },
+  "official": {
+   "name": "新竹都城隍廟",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376580000A_000030",
+   "lat": 24.80450434749329,
+   "lon": 120.96294047592836
+  },
+  "distanceMeters": 301,
+  "used": "wikidata",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/340643018",
+   "lat": 24.8043564,
+   "lon": 120.9660651
+  },
+  "thirdDistanceMeters": 44,
+  "note": "官方點往西偏約 300 公尺，用 Wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "城隍廟",
+  "articleCounts": {
+   "Culture/新竹都城隍廟": 26,
+   "Geography/新竹市": 16,
+   "Food/水潤餅": 17
+  }
+ },
+ {
+  "id": "hsinchu-glass-museum",
+  "wikidata": {
+   "id": "Q11084014",
+   "lat": 24.80138889,
+   "lon": 120.97805556
+  },
+  "official": {
+   "name": "玻璃工藝博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376580000A_000011",
+   "lat": 24.80138897796795,
+   "lon": 120.97548107604825
+  },
+  "distanceMeters": 260,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "玻璃工藝",
+  "articleCounts": {
+   "Geography/新竹市": 4
+  }
+ },
+ {
+  "id": "yingxi-gate",
+  "wikidata": {
+   "id": "Q15903426",
+   "lat": 24.80421214,
+   "lon": 120.97019896
+  },
+  "official": {
+   "name": "迎曦門(東門城)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376580000A_000029",
+   "lat": 24.804205247505237,
+   "lon": 120.96823237592821
+  },
+  "distanceMeters": 199,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "迎曦門",
+  "articleCounts": {
+   "History/竹塹城的誕生": 19,
+   "Geography/新竹市": 9,
+   "People/鄭用錫": 10
+  }
+ },
+ {
+  "id": "jinguangfu",
+  "wikidata": {
+   "id": "Q15909051",
+   "lat": 24.70075425,
+   "lon": 121.05782183
+  },
+  "official": {
+   "name": "金廣福公館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000474",
+   "lat": 24.7007070317605,
+   "lon": 121.057825202764
+  },
+  "distanceMeters": 5,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "金廣福",
+  "articleCounts": {
+   "History/墾首與番契": 10,
+   "Geography/新竹縣": 7
+  }
+ },
+ {
+  "id": "leofoo-village",
+  "wikidata": {
+   "id": "Q3229621",
+   "lat": 24.82111111,
+   "lon": 121.18166667
+  },
+  "official": {
+   "name": "六福村主題遊樂園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000038",
+   "lat": 24.8253091698669,
+   "lon": 121.180648497943
+  },
+  "distanceMeters": 478,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "六福村",
+  "articleCounts": {
+   "Lifestyle/六福村": 32,
+   "Society/台灣有哪些動物園": 10
+  }
+ },
+ {
+  "id": "neiwan-old-street",
+  "wikidata": {
+   "id": "Q10891352",
+   "lat": 24.7052,
+   "lon": 121.183
+  },
+  "official": {
+   "name": "內灣老街",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000323",
+   "lat": 24.705262155412,
+   "lon": 121.182268567956
+  },
+  "distanceMeters": 74,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "內灣",
+  "articleCounts": {
+   "Food/客家飲食文化": 8,
+   "Geography/新竹縣": 6
+  }
+ },
+ {
+  "id": "smangus",
+  "wikidata": {
+   "id": "Q7252224",
+   "lat": 24.5776,
+   "lon": 121.3326
+  },
+  "official": {
+   "name": "司馬庫斯",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000189",
+   "lat": 24.57890565,
+   "lon": 121.3344552
+  },
+  "distanceMeters": 237,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "司馬庫斯",
+  "articleCounts": {
+   "Geography/新竹縣": 12,
+   "Culture/祖靈": 5
+  }
+ },
+ {
+  "id": "yimin-temple-xinpu",
+  "wikidata": {
+   "id": "Q15924047",
+   "lat": 24.844274,
+   "lon": 121.036435
+  },
+  "official": {
+   "name": "新埔褒忠亭義民廟",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000116",
+   "lat": 24.8441781200252,
+   "lon": 121.03628999176
+  },
+  "distanceMeters": 18,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "義民廟",
+  "articleCounts": {
+   "Geography/新竹縣": 14
+  }
+ },
+ {
+  "id": "longteng-bridge",
+  "wikidata": {
+   "id": "Q11172498",
+   "lat": 24.3584,
+   "lon": 120.774
+  },
+  "official": {
+   "name": "龍騰斷橋、南斷橋",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000035",
+   "lat": 24.35843,
+   "lon": 120.7738
+  },
+  "distanceMeters": 21,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "龍騰",
+  "articleCounts": {
+   "Geography/苗栗縣": 2
+  }
+ },
+ {
+  "id": "nanzhuang-old-street",
+  "wikidata": {
+   "id": "Q10907815",
+   "lat": 24.599361111,
+   "lon": 120.999305555
+  },
+  "official": {
+   "name": "南庄老街(桂花巷)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000637",
+   "lat": 24.59889,
+   "lon": 120.9988
+  },
+  "distanceMeters": 73,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "南庄",
+  "articleCounts": {
+   "Geography/苗栗縣": 17,
+   "Culture/賽夏": 17
+  }
+ },
+ {
+  "id": "sanyi-wood-museum",
+  "wikidata": {
+   "id": "Q10866604",
+   "lat": 24.40583333,
+   "lon": 120.75555556
+  },
+  "official": {
+   "name": "三義木雕博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000032",
+   "lat": 24.40592,
+   "lon": 120.7612
+  },
+  "distanceMeters": 572,
+  "used": "official",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/200032243",
+   "lat": 24.4059313,
+   "lon": 120.7610243
+  },
+  "thirdDistanceMeters": 18,
+  "note": "官方與 OSM 一致，用官方",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "木雕",
+  "articleCounts": {
+   "Geography/苗栗縣": 20,
+   "Culture/台灣傳統工藝與無形文化資產": 14
+  }
+ },
+ {
+  "id": "shengxing-station",
+  "wikidata": {
+   "id": "Q6131986",
+   "lat": 24.38822222,
+   "lon": 120.78203889
+  },
+  "official": {
+   "name": "勝興車站",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000030",
+   "lat": 24.38823,
+   "lon": 120.7821
+  },
+  "distanceMeters": 6,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "勝興",
+  "articleCounts": {
+   "Geography/苗栗縣": 5,
+   "Geography/縱貫鐵路": 3
+  }
+ },
+ {
+  "id": "xiangtian-lake",
+  "wikidata": {
+   "id": "Q101218883",
+   "lat": 24.583083,
+   "lon": 121.034225
+  },
+  "official": {
+   "name": "向天湖",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010700H_000005",
+   "lat": 24.58325,
+   "lon": 121.03395
+  },
+  "distanceMeters": 33,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "向天湖",
+  "articleCounts": {
+   "Culture/賽夏": 5,
+   "Geography/苗栗縣": 3
+  }
+ },
+ {
+  "id": "dajia-zhenlan-temple",
+  "wikidata": {
+   "id": "Q10936936",
+   "lat": 24.34522222,
+   "lon": 120.62358333
+  },
+  "official": {
+   "name": "大甲鎮瀾宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000609",
+   "lat": 24.34523,
+   "lon": 120.62357
+  },
+  "distanceMeters": 2,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "鎮瀾宮",
+  "articleCounts": {
+   "Culture/大甲媽祖遶境": 5,
+   "Geography/台中市": 13
+  }
+ },
+ {
+  "id": "earthquake-museum-921",
+  "wikidata": {
+   "id": "Q698241",
+   "lat": 24.04256,
+   "lon": 120.69942
+  },
+  "official": {
+   "name": "921地震教育園區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010700H_000848",
+   "lat": 24.04265,
+   "lon": 120.69953
+  },
+  "distanceMeters": 15,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "地震教育園區",
+  "articleCounts": {
+   "History/九二一集集地震": 5
+  }
+ },
+ {
+  "id": "fengjia-night-market",
+  "wikidata": {
+   "id": "Q848911",
+   "lat": 24.17729,
+   "lon": 120.646593
+  },
+  "official": {
+   "name": "逢甲觀光夜市",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000039",
+   "lat": 24.17951,
+   "lon": 120.64632
+  },
+  "distanceMeters": 248,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "逢甲",
+  "articleCounts": {
+   "Economy/夜市經濟學": 6,
+   "Food/夜市文化": 7
+  }
+ },
+ {
+  "id": "gaomei-wetlands",
+  "wikidata": {
+   "id": "Q15622440",
+   "lat": 24.3121,
+   "lon": 120.55
+  },
+  "official": {
+   "name": "高美濕地_高美野生動物保護區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000054",
+   "lat": 24.31195,
+   "lon": 120.54981
+  },
+  "distanceMeters": 25,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "高美",
+  "articleCounts": {
+   "Geography/台中市": 4
+  }
+ },
+ {
+  "id": "national-taichung-theater",
+  "wikidata": {
+   "id": "Q555338",
+   "lat": 24.1628,
+   "lon": 120.641
+  },
+  "official": {
+   "name": "臺中國家歌劇院",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000942",
+   "lat": 24.16265,
+   "lon": 120.6403
+  },
+  "distanceMeters": 73,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "歌劇院",
+  "articleCounts": {
+   "Art/台中國家歌劇院": 35,
+   "Art/葉廷皓": 9,
+   "Art/台灣建築": 3
+  }
+ },
+ {
+  "id": "national-taiwan-museum-of-fine-arts",
+  "wikidata": {
+   "id": "Q10927014",
+   "lat": 24.14138889,
+   "lon": 120.66361111
+  },
+  "official": {
+   "name": "國立台灣美術館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000143",
+   "lat": 24.14119,
+   "lon": 120.66263
+  },
+  "distanceMeters": 102,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "臺灣美術館|台灣美術館|國美館",
+  "articleCounts": {
+   "Art/葉廷皓": 5,
+   "Geography/台中市": 6,
+   "People/黃土水": 7
+  }
+ },
+ {
+  "id": "rainbow-village",
+  "wikidata": {
+   "id": "Q22814370",
+   "lat": 24.133333,
+   "lon": 120.609444
+  },
+  "official": {
+   "name": "彩虹村",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000574",
+   "lat": 24.13368,
+   "lon": 120.60983
+  },
+  "distanceMeters": 55,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "彩虹眷村",
+  "articleCounts": {
+   "Culture/台灣街頭藝術與塗鴉文化": 2,
+   "History/台灣眷村歷史": 1
+  }
+ },
+ {
+  "id": "taichung-prefectural-hall",
+  "wikidata": {
+   "id": "Q15912536",
+   "lat": 24.138556,
+   "lon": 120.678472
+  },
+  "official": {
+   "name": "臺中州廳",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000056",
+   "lat": 24.13856,
+   "lon": 120.67848
+  },
+  "distanceMeters": 1,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "[台臺]中州廳",
+  "articleCounts": {
+   "History/台中州廳": 20,
+   "History/森山松之助與日治州廳建築": 9
+  }
+ },
+ {
+  "id": "baguashan-buddha",
+  "wikidata": {
+   "id": "Q101107175",
+   "lat": 24.078514,
+   "lon": 120.549233
+  },
+  "official": {
+   "name": "八卦山大佛風景區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010700H_000091",
+   "lat": 24.07849,
+   "lon": 120.54882
+  },
+  "distanceMeters": 42,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "八卦山",
+  "articleCounts": {
+   "Geography/彰化縣": 12,
+   "History/乙未之役": 3
+  }
+ },
+ {
+  "id": "changhua-roundhouse",
+  "wikidata": {
+   "id": "Q11070029",
+   "lat": 24.08555556,
+   "lon": 120.54
+  },
+  "official": {
+   "name": "扇形車庫",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000017",
+   "lat": 24.08442,
+   "lon": 120.5359
+  },
+  "distanceMeters": 435,
+  "used": "wikidata",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/220285047",
+   "lat": 24.0858518,
+   "lon": 120.5401209
+  },
+  "thirdDistanceMeters": 35,
+  "note": "Wikidata 與 OSM 一致，用 Wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "扇形車庫",
+  "articleCounts": {
+   "Geography/彰化縣": 12
+  }
+ },
+ {
+  "id": "lin-xiansheng-temple",
+  "wikidata": {
+   "id": "Q18165248",
+   "lat": 23.79919444,
+   "lon": 120.64494444
+  },
+  "official": {
+   "name": "林先生廟",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000286",
+   "lat": 23.7992,
+   "lon": 120.6449
+  },
+  "distanceMeters": 5,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "林先生廟|林先生",
+  "articleCounts": {
+   "History/八堡圳": 15
+  }
+ },
+ {
+  "id": "lukang-longshan-temple",
+  "wikidata": {
+   "id": "Q3846720",
+   "lat": 24.0504,
+   "lon": 120.435
+  },
+  "official": {
+   "name": "鹿港龍山寺",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000079",
+   "lat": 24.05038,
+   "lon": 120.4349
+  },
+  "distanceMeters": 10,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "龍山寺",
+  "articleCounts": {
+   "Geography/彰化縣": 6
+  }
+ },
+ {
+  "id": "lukang-mazu-temple",
+  "wikidata": {
+   "id": "Q11175035",
+   "lat": 24.059338,
+   "lon": 120.43138
+  },
+  "official": {
+   "name": "鹿港天后宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000091",
+   "lat": 24.05937,
+   "lon": 120.4315
+  },
+  "distanceMeters": 13,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "天后宮",
+  "articleCounts": {
+   "Geography/彰化縣": 6
+  }
+ },
+ {
+  "id": "guangxing-paper",
+  "wikidata": {
+   "id": "Q15920328",
+   "lat": 23.9755914,
+   "lon": 120.9386423
+  },
+  "official": {
+   "name": "廣興紙寮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010600H_000016",
+   "lat": 23.97618,
+   "lon": 120.93871
+  },
+  "distanceMeters": 66,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "廣興紙寮",
+  "articleCounts": {
+   "Economy/造紙": 2
+  }
+ },
+ {
+  "id": "puli-brewery",
+  "wikidata": {
+   "id": "Q10870126",
+   "lat": 23.968754,
+   "lon": 120.960683
+  },
+  "official": {
+   "name": "埔里酒廠",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010600H_000055",
+   "lat": 23.96868,
+   "lon": 120.96035
+  },
+  "distanceMeters": 35,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "埔里酒廠",
+  "articleCounts": {
+   "Food/埔里紹興酒": 11
+  }
+ },
+ {
+  "id": "shanlinxi",
+  "wikidata": {
+   "id": "Q43387591",
+   "lat": 22.69247222,
+   "lon": 120.98972222
+  },
+  "official": {
+   "name": "杉林溪森林生態渡假園區",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001114&id=C100_247",
+   "lat": 23.636845,
+   "lon": 120.79465
+  },
+  "distanceMeters": 106886,
+  "used": "official",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/744071919",
+   "lat": 23.6302038,
+   "lon": 120.8041472
+  },
+  "thirdDistanceMeters": 1217,
+  "note": "Wikidata 落在台東縣，偏 107 公里，不可用；官方與 OSM 同在園區，用官方",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "杉林溪",
+  "articleCounts": {
+   "Nature/杉林溪": 40
+  }
+ },
+ {
+  "id": "sun-moon-lake",
+  "wikidata": {
+   "id": "Q716206",
+   "lat": 23.866666666,
+   "lon": 120.916666666
+  },
+  "official": {
+   "name": "日月潭拉魯島",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001114&id=R45",
+   "lat": 23.85568,
+   "lon": 120.91133
+  },
+  "distanceMeters": 1337,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "日月潭",
+  "articleCounts": {
+   "Geography/日月潭": 19,
+   "People/松木幹一郎": 46,
+   "Culture/邵族": 20,
+   "People/新井耕吉郎": 11,
+   "Geography/南投縣": 22
+  }
+ },
+ {
+  "id": "wushe",
+  "wikidata": {
+   "id": "Q17062660",
+   "lat": 24.02124722,
+   "lon": 121.13232222
+  },
+  "official": {
+   "name": "霧社",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001114&id=10856",
+   "lat": 24.022184,
+   "lon": 121.13204
+  },
+  "distanceMeters": 108,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "霧社",
+  "articleCounts": {
+   "People/莫那·魯道": 37,
+   "Culture/賽德克": 20,
+   "Culture/賽德克巴萊": 18,
+   "Geography/南投縣": 20
+  }
+ },
+ {
+  "id": "xitou",
+  "wikidata": {
+   "id": "Q16926656",
+   "lat": 23.674778,
+   "lon": 120.796833
+  },
+  "official": {
+   "name": "溪頭自然教育園區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376480000A_000301",
+   "lat": 23.67451,
+   "lon": 120.79725
+  },
+  "distanceMeters": 52,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "溪頭",
+  "articleCounts": {
+   "Nature/杉林溪": 8
+  }
+ },
+ {
+  "id": "zhongxing-new-village",
+  "wikidata": {
+   "id": "Q197930",
+   "lat": 23.958888888,
+   "lon": 120.686944444
+  },
+  "official": {
+   "name": "中興新村",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376480000A_000444",
+   "lat": 23.95651,
+   "lon": 120.68556
+  },
+  "distanceMeters": 300,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "中興新村",
+  "articleCounts": {
+   "Geography/南投縣": 17
+  }
+ },
+ {
+  "id": "beigang-chaotian-temple",
+  "wikidata": {
+   "id": "Q707970",
+   "lat": 23.568191,
+   "lon": 120.304737
+  },
+  "official": {
+   "name": "北港朝天宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376490000A_000002",
+   "lat": 23.56809,
+   "lon": 120.30476
+  },
+  "distanceMeters": 11,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "朝天宮",
+  "articleCounts": {
+   "Geography/雲林縣": 26,
+   "Food/北港麵線糊": 25
+  }
+ },
+ {
+  "id": "xiluo-bridge",
+  "wikidata": {
+   "id": "Q11629486",
+   "lat": 23.8129,
+   "lon": 120.461
+  },
+  "official": {
+   "name": "西螺大橋",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376490000A_000009",
+   "lat": 23.81518,
+   "lon": 120.46148
+  },
+  "distanceMeters": 258,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "西螺大橋",
+  "articleCounts": {
+   "History/西螺大橋": 18,
+   "Geography/雲林縣": 8,
+   "Geography/西螺鎮": 6
+  }
+ },
+ {
+  "id": "chiayi-station",
+  "wikidata": {
+   "id": "Q5095290",
+   "lat": 23.479436287,
+   "lon": 120.441054767
+  },
+  "official": {
+   "name": "嘉義火車站",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376600000A_000063",
+   "lat": 23.47906,
+   "lon": 120.44119
+  },
+  "distanceMeters": 44,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "嘉義(火)?車站|車站",
+  "articleCounts": {
+   "Geography/嘉義市": 15,
+   "People/陳澄波": 3,
+   "History/原住民菁英的集體悲歌": 2
+  }
+ },
+ {
+  "id": "alishan",
+  "wikidata": {
+   "id": "Q17032783",
+   "lat": 23.51666667,
+   "lon": 120.8
+  },
+  "official": {
+   "name": "阿里山國家森林遊樂區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_345040000G_000012",
+   "lat": 23.50881989610119,
+   "lon": 120.80199592702066
+  },
+  "distanceMeters": 896,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "阿里山",
+  "articleCounts": {
+   "Geography/阿里山林業鐵路": 35,
+   "Geography/嘉義縣": 37,
+   "History/阿里山：帝國的林場與高一生的山": 26
+  }
+ },
+ {
+  "id": "fenqihu",
+  "wikidata": {
+   "id": "Q10942677",
+   "lat": 23.505,
+   "lon": 120.695
+  },
+  "official": {
+   "name": "奮起湖",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010800H_000514",
+   "lat": 23.50478,
+   "lon": 120.69593
+  },
+  "distanceMeters": 98,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "奮起湖",
+  "articleCounts": {
+   "Geography/阿里山林業鐵路": 3,
+   "Geography/嘉義縣": 3
+  }
+ },
+ {
+  "id": "npm-southern-branch",
+  "wikidata": {
+   "id": "Q10927084",
+   "lat": 23.47277778,
+   "lon": 120.29277778
+  },
+  "official": {
+   "name": "國立故宮博物院南部院區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376500000A_000025",
+   "lat": 23.47278,
+   "lon": 120.2927
+  },
+  "distanceMeters": 8,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "南院|南部院區",
+  "articleCounts": {
+   "Culture/故宮南院": 62,
+   "Geography/嘉義縣": 23
+  }
+ },
+ {
+  "id": "tropic-of-cancer-shuishang",
+  "wikidata": {
+   "id": "Q19852167",
+   "lat": 23.453688,
+   "lon": 120.416622
+  },
+  "official": {
+   "name": "北回歸線標誌公園及北回二館太空教育館(太空教育館戶外溜滑梯遊憩區整修中)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376500000A_000065",
+   "lat": 23.45356,
+   "lon": 120.4163
+  },
+  "distanceMeters": 36,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "北回歸線",
+  "articleCounts": {
+   "Geography/嘉義市": 13
+  }
+ },
+ {
+  "id": "xingang-fengtian-temple",
+  "wikidata": {
+   "id": "Q11083241",
+   "lat": 23.5567,
+   "lon": 120.3479
+  },
+  "official": {
+   "name": "縣定古蹟奉天宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376500000A_000072",
+   "lat": 23.55652,
+   "lon": 120.3479
+  },
+  "distanceMeters": 20,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "奉天宮",
+  "articleCounts": {
+   "Food/新港飴": 6
+  }
+ },
+ {
+  "id": "anping-fort",
+  "wikidata": {
+   "id": "Q20706255",
+   "lat": 23.001747,
+   "lon": 120.160919
+  },
+  "official": {
+   "name": "安平古堡",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000671",
+   "lat": 23.00092,
+   "lon": 120.16062
+  },
+  "distanceMeters": 97,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "熱蘭遮|安平古堡",
+  "articleCounts": {
+   "History/熱蘭遮城": 14,
+   "People/揆一": 35,
+   "People/濱田彌兵衛": 9,
+   "Geography/台南市": 23
+  }
+ },
+ {
+  "id": "chihkan-tower",
+  "wikidata": {
+   "id": "Q714431",
+   "lat": 22.9975,
+   "lon": 120.20281111
+  },
+  "official": {
+   "name": "赤崁樓",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000674",
+   "lat": 22.99722,
+   "lon": 120.20242
+  },
+  "distanceMeters": 51,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "赤[崁嵌]樓|普羅民遮",
+  "articleCounts": {
+   "Geography/台南市": 9,
+   "History/郭懷一": 9
+  }
+ },
+ {
+  "id": "chimei-museum",
+  "wikidata": {
+   "id": "Q5095087",
+   "lat": 22.92666667,
+   "lon": 120.24361111
+  },
+  "official": {
+   "name": "奇美博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000572",
+   "lat": 22.93482,
+   "lon": 120.22619
+  },
+  "distanceMeters": 2001,
+  "used": "official",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/273394749",
+   "lat": 22.9344589,
+   "lon": 120.226462
+  },
+  "thirdDistanceMeters": 49,
+  "note": "Wikidata 偏 2 公里，官方與 OSM 一致，用官方",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "奇美博物館",
+  "articleCounts": {
+   "People/許文龍": 9,
+   "Economy/台灣企業：奇美實業": 6
+  }
+ },
+ {
+  "id": "eternal-golden-castle",
+  "wikidata": {
+   "id": "Q697518",
+   "lat": 22.98861111,
+   "lon": 120.16027778
+  },
+  "official": {
+   "name": "億載金城 (二鯤鯓砲台)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000673",
+   "lat": 22.98836,
+   "lon": 120.16001
+  },
+  "distanceMeters": 39,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "億載金城",
+  "articleCounts": {
+   "People/沈葆楨": 10,
+   "Geography/台南市": 9
+  }
+ },
+ {
+  "id": "grand-matsu-temple-tainan",
+  "wikidata": {
+   "id": "Q10934707",
+   "lat": 22.996911,
+   "lon": 120.201051
+  },
+  "official": {
+   "name": "祀典大天后宮(明寧靖王府邸)",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000675",
+   "lat": 22.9966,
+   "lon": 120.20149
+  },
+  "distanceMeters": 57,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "大天后宮",
+  "articleCounts": {
+   "People/劉永福": 6,
+   "Society/台灣月老地圖": 4,
+   "History/鄭克塽": 3
+  }
+ },
+ {
+  "id": "jingzaijiao-salt-fields",
+  "wikidata": {
+   "id": "Q10904046",
+   "lat": 23.258888888,
+   "lon": 120.107638888
+  },
+  "official": {
+   "name": "井仔腳瓦盤鹽田",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011100H_000369",
+   "lat": 23.25883,
+   "lon": 120.10757
+  },
+  "distanceMeters": 10,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "井仔腳|瀨口",
+  "articleCounts": {
+   "History/台灣鹽業": 11,
+   "History/東寧宰相的治台藍圖": 7
+  }
+ },
+ {
+  "id": "national-museum-of-taiwan-history",
+  "wikidata": {
+   "id": "Q3330712",
+   "lat": 23.05828,
+   "lon": 120.2351
+  },
+  "official": {
+   "name": "國立臺灣歷史博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000852",
+   "lat": 23.05787,
+   "lon": 120.23496
+  },
+  "distanceMeters": 48,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "歷史博物館|臺史博",
+  "articleCounts": {
+   "Society/國立臺灣歷史博物館": 12,
+   "History/台灣島史觀": 5
+  }
+ },
+ {
+  "id": "national-museum-of-taiwan-literature",
+  "wikidata": {
+   "id": "Q2422289",
+   "lat": 22.992,
+   "lon": 120.2046
+  },
+  "official": {
+   "name": "原臺南州廳-臺灣文學館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_001142",
+   "lat": 22.99204,
+   "lon": 120.20462
+  },
+  "distanceMeters": 5,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "文學館|臺南州廳",
+  "articleCounts": {
+   "History/森山松之助與日治州廳建築": 4
+  }
+ },
+ {
+  "id": "state-temple-of-martial-god",
+  "wikidata": {
+   "id": "Q15079274",
+   "lat": 22.9964,
+   "lon": 120.202
+  },
+  "official": {
+   "name": "臺灣祀典武廟",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000678",
+   "lat": 22.99635,
+   "lon": 120.20213
+  },
+  "distanceMeters": 14,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "武廟",
+  "articleCounts": {
+   "Society/台灣月老地圖": 6,
+   "Culture/關聖帝君信仰": 4
+  }
+ },
+ {
+  "id": "tainan-confucius-temple",
+  "wikidata": {
+   "id": "Q697776",
+   "lat": 22.9903,
+   "lon": 120.204
+  },
+  "official": {
+   "name": "孔廟文化園區「臺南孔子廟」",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000800",
+   "lat": 22.99055,
+   "lon": 120.20409
+  },
+  "distanceMeters": 29,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "孔廟",
+  "articleCounts": {
+   "Culture/臺南孔廟": 51,
+   "History/東寧宰相的治台藍圖": 22,
+   "People/陳永華": 16,
+   "History/鄭經的改革": 17
+  }
+ },
+ {
+  "id": "wushantou-reservoir",
+  "wikidata": {
+   "id": "Q10914122",
+   "lat": 23.2022,
+   "lon": 120.368
+  },
+  "official": {
+   "name": "烏山頭水庫風景區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000529",
+   "lat": 23.20789,
+   "lon": 120.36339
+  },
+  "distanceMeters": 789,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "烏山頭",
+  "articleCounts": {
+   "History/嘉南大圳": 17,
+   "People/八田與一": 8
+  }
+ },
+ {
+  "id": "e-da-world",
+  "wikidata": {
+   "id": "Q14657732",
+   "lat": 22.72861111,
+   "lon": 120.40666667
+  },
+  "official": {
+   "name": "義大世界",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00088",
+   "lat": 22.730787,
+   "lon": 120.40898
+  },
+  "distanceMeters": 339,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "義大",
+  "articleCounts": {
+   "Lifestyle/義大世界": 50
+  }
+ },
+ {
+  "id": "fo-guang-shan",
+  "wikidata": {
+   "id": "Q548694",
+   "lat": 22.747422222,
+   "lon": 120.446186111
+  },
+  "official": {
+   "name": "佛光山",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000026",
+   "lat": 22.7474,
+   "lon": 120.44612
+  },
+  "distanceMeters": 7,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "佛光山",
+  "articleCounts": {
+   "Culture/台灣宗教與寺廟文化": 3
+  }
+ },
+ {
+  "id": "formosa-boulevard-station",
+  "wikidata": {
+   "id": "Q5470226",
+   "lat": 22.63144444,
+   "lon": 120.30197222
+  },
+  "official": {
+   "name": "光之穹頂-O5R10美麗島捷運站",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000226",
+   "lat": 22.63151,
+   "lon": 120.30132
+  },
+  "distanceMeters": 67,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "美麗島站",
+  "articleCounts": {
+   "Geography/高雄市": 13,
+   "Art/公共藝術": 2
+  }
+ },
+ {
+  "id": "leidishan",
+  "wikidata": {
+   "id": "Q16929088",
+   "lat": 22.77,
+   "lon": 120.2525
+  },
+  "official": {
+   "name": "漯底山自然公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000201",
+   "lat": 22.77096,
+   "lon": 120.25311
+  },
+  "distanceMeters": 124,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "漯底山",
+  "articleCounts": {
+   "Geography/漯底山": 29
+  }
+ },
+ {
+  "id": "pier-2-art-center",
+  "wikidata": {
+   "id": "Q10566573",
+   "lat": 22.6199,
+   "lon": 120.282
+  },
+  "official": {
+   "name": "駁二藝術特區",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00229",
+   "lat": 22.620005,
+   "lon": 120.2816
+  },
+  "distanceMeters": 43,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "駁二",
+  "articleCounts": {
+   "Culture/台灣文化創意園區發展": 10,
+   "Art/新生態藝術環境": 5,
+   "Art/公共藝術": 7
+  }
+ },
+ {
+  "id": "qijin-women-laborers-park",
+  "wikidata": {
+   "id": "Q10901421",
+   "lat": 22.5945,
+   "lon": 120.2811
+  },
+  "official": {
+   "name": "勞動女性紀念公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000178",
+   "lat": 22.59447,
+   "lon": 120.28084
+  },
+  "distanceMeters": 27,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "勞動女性紀念公園",
+  "articleCounts": {
+   "History/高中六號": 11
+  }
+ },
+ {
+  "id": "weiwuying",
+  "wikidata": {
+   "id": "Q14779193",
+   "lat": 22.62111111,
+   "lon": 120.3394444
+  },
+  "official": {
+   "name": "衛武營國家藝術文化中心",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000247",
+   "lat": 22.623,
+   "lon": 120.34244
+  },
+  "distanceMeters": 372,
+  "used": "official",
+  "third": {
+   "url": "https://www.openstreetmap.org/way/203360692",
+   "lat": 22.6229194,
+   "lon": 120.3423978
+  },
+  "thirdDistanceMeters": 10,
+  "note": "官方與 OSM 一致，用官方",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "衛武營",
+  "articleCounts": {
+   "Art/衛武營": 30,
+   "Geography/高雄市": 13,
+   "Art/台灣劇場與表演藝術": 4
+  }
+ },
+ {
+  "id": "xiaolin-memorial-park",
+  "wikidata": {
+   "id": "Q15915406",
+   "lat": 23.15536118,
+   "lon": 120.63996124
+  },
+  "official": {
+   "name": "小林村紀念公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000051",
+   "lat": 23.15425,
+   "lon": 120.64019
+  },
+  "distanceMeters": 126,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "小林",
+  "articleCounts": {
+   "History/莫拉克風災": 10
+  }
+ },
+ {
+  "id": "donglong-temple",
+  "wikidata": {
+   "id": "Q11103754",
+   "lat": 22.46302778,
+   "lon": 120.44880556
+  },
+  "official": {
+   "name": "東隆宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010400H_000427",
+   "lat": 22.46314,
+   "lon": 120.4485
+  },
+  "distanceMeters": 34,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "東隆宮",
+  "articleCounts": {
+   "Culture/東港迎王船": 2
+  }
+ },
+ {
+  "id": "eluanbi",
+  "wikidata": {
+   "id": "Q5367908",
+   "lat": 21.902222,
+   "lon": 120.852778
+  },
+  "official": {
+   "name": "鵝鑾鼻燈塔",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=A12-00181",
+   "lat": 21.902214,
+   "lon": 120.85264
+  },
+  "distanceMeters": 14,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "鵝鑾鼻",
+  "articleCounts": {
+   "Geography/屏東縣": 7
+  }
+ },
+ {
+  "id": "nmmba",
+  "wikidata": {
+   "id": "Q697507",
+   "lat": 22.046485,
+   "lon": 120.697678
+  },
+  "official": {
+   "name": "國立海洋生物博物館",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=2242",
+   "lat": 22.047071,
+   "lon": 120.69877
+  },
+  "distanceMeters": 130,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "海生館|海洋生物博物館",
+  "articleCounts": {
+   "Society/台灣的企鵝": 23,
+   "Society/台灣有哪些動物園": 15
+  }
+ },
+ {
+  "id": "shimen-battlefield",
+  "wikidata": {
+   "id": "Q15933085",
+   "lat": 22.1112969,
+   "lon": 120.7606181
+  },
+  "official": {
+   "name": "石門古戰場",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=2524",
+   "lat": 22.112495,
+   "lon": 120.76146
+  },
+  "distanceMeters": 159,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "石門(古戰場|峽谷)",
+  "articleCounts": {
+   "History/牡丹社事件": 4,
+   "Geography/屏東縣": 3
+  }
+ },
+ {
+  "id": "wanjin-basilica",
+  "wikidata": {
+   "id": "Q3846849",
+   "lat": 22.595,
+   "lon": 120.611111
+  },
+  "official": {
+   "name": "萬金聖母聖殿",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=466",
+   "lat": 22.595081,
+   "lon": 120.61123
+  },
+  "distanceMeters": 15,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "萬金",
+  "articleCounts": {
+   "Geography/屏東縣": 14,
+   "History/道明會在台灣": 5
+  }
+ },
+ {
+  "id": "xiaoliuqiu",
+  "wikidata": {
+   "id": "Q6480986",
+   "lat": 22.338644444,
+   "lon": 120.369816666
+  },
+  "official": {
+   "name": "小琉球",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=2344",
+   "lat": 22.340415,
+   "lon": 120.37151
+  },
+  "distanceMeters": 263,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "小琉球|拉美島",
+  "articleCounts": {
+   "History/拉美島事件": 42,
+   "Nature/台灣海洋保育與挑戰": 12,
+   "Geography/離島與海洋文化": 7
+  }
+ },
+ {
+  "id": "guishan-island",
+  "wikidata": {
+   "id": "Q717742",
+   "lat": 24.841944444,
+   "lon": 121.951666666
+  },
+  "official": {
+   "name": "龜山島",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011300H_010073",
+   "lat": 24.86948,
+   "lon": 121.8401
+  },
+  "distanceMeters": 11666,
+  "used": "wikidata",
+  "third": {
+   "url": "https://www.openstreetmap.org/relation/11600072",
+   "lat": 24.8431265,
+   "lon": 121.9516057
+  },
+  "thirdDistanceMeters": 132,
+  "note": "官方點落在本島烏石港一帶，Wikidata 與 OSM 都在島上，用 Wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "龜山島",
+  "articleCounts": {
+   "Geography/龜山島": 52,
+   "Geography/宜蘭縣": 11
+  }
+ },
+ {
+  "id": "luodong-night-market",
+  "wikidata": {
+   "id": "Q9031618",
+   "lat": 24.6761,
+   "lon": 121.769
+  },
+  "official": {
+   "name": "羅東觀光夜市",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376420000A_000246",
+   "lat": 24.67704,
+   "lon": 121.76931
+  },
+  "distanceMeters": 109,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "羅東夜市",
+  "articleCounts": {
+   "Food/宜蘭一串心": 8
+  }
+ },
+ {
+  "id": "suao-cold-spring",
+  "wikidata": {
+   "id": "Q6144364",
+   "lat": 24.596731,
+   "lon": 121.850984
+  },
+  "official": {
+   "name": "蘇澳冷泉公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376420000A_000001",
+   "lat": 24.59731,
+   "lon": 121.8507
+  },
+  "distanceMeters": 70,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "冷泉",
+  "articleCounts": {
+   "Geography/蘇澳冷泉": 58,
+   "Food/彈珠汽水": 4
+  }
+ },
+ {
+  "id": "taipingshan",
+  "wikidata": {
+   "id": "Q10941333",
+   "lat": 24.497724,
+   "lon": 121.5350318
+  },
+  "official": {
+   "name": "太平山國家森林遊樂區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_345040000G_000001",
+   "lat": 24.5574676798311,
+   "lon": 121.49949962026885
+  },
+  "distanceMeters": 7553,
+  "used": "wikidata",
+  "third": {
+   "url": "https://www.openstreetmap.org/node/11664898389",
+   "lat": 24.4975103,
+   "lon": 121.5352839
+  },
+  "thirdDistanceMeters": 35,
+  "note": "官方點在往園區的路上，Wikidata 與 OSM 的園區點一致，用 Wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "太平山",
+  "articleCounts": {
+   "Geography/宜蘭縣": 12,
+   "Culture/台灣聲景": 1
+  }
+ },
+ {
+  "id": "qingshui-cliff",
+  "wikidata": {
+   "id": "Q5101041",
+   "lat": 24.2188,
+   "lon": 121.6932
+  },
+  "official": {
+   "name": "清水斷崖",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376550000A_001176",
+   "lat": 24.21889,
+   "lon": 121.69306
+  },
+  "distanceMeters": 17,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "清水斷崖",
+  "articleCounts": {
+   "Geography/清水斷崖": 15,
+   "People/齊柏林": 2
+  }
+ },
+ {
+  "id": "qixingtan",
+  "wikidata": {
+   "id": "Q16890300",
+   "lat": 24.0329,
+   "lon": 121.628
+  },
+  "official": {
+   "name": "七星潭海岸風景特定區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376550000A_001190",
+   "lat": 24.03143,
+   "lon": 121.62718
+  },
+  "distanceMeters": 183,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "七星潭",
+  "articleCounts": {
+   "Geography/花蓮縣": 12
+  }
+ },
+ {
+  "id": "taroko-national-park",
+  "wikidata": {
+   "id": "Q707427",
+   "lat": 24.317222222,
+   "lon": 121.416666666
+  },
+  "official": {
+   "name": "太魯閣臺地",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376550000A_009396",
+   "lat": 24.15831,
+   "lon": 121.62121
+  },
+  "distanceMeters": 27246,
+  "used": "official",
+  "third": {
+   "url": "https://www.openstreetmap.org/relation/19464894",
+   "lat": 24.1577097,
+   "lon": 121.6222261
+  },
+  "thirdDistanceMeters": 123,
+  "note": "國家公園中心點沒有意義，改用遊客中心所在的太魯閣臺地",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "太魯閣",
+  "articleCounts": {
+   "Geography/花蓮縣": 57,
+   "Culture/太魯閣族": 44,
+   "Nature/台灣國家公園": 8
+  }
+ },
+ {
+  "id": "baxian-caves",
+  "wikidata": {
+   "id": "Q4866817",
+   "lat": 23.396388888,
+   "lon": 121.476944444
+  },
+  "official": {
+   "name": "八仙洞",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010100H_000037",
+   "lat": 23.39673,
+   "lon": 121.47727
+  },
+  "distanceMeters": 50,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "八仙洞",
+  "articleCounts": {
+   "History/史前時代與原住民": 3
+  }
+ },
+ {
+  "id": "beinan-site-park",
+  "wikidata": {
+   "id": "Q10906040",
+   "lat": 22.7942,
+   "lon": 121.116
+  },
+  "official": {
+   "name": "卑南遺址公園",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376540000A_000304",
+   "lat": 22.79211,
+   "lon": 121.1158
+  },
+  "distanceMeters": 233,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "卑南遺址",
+  "articleCounts": {
+   "Geography/台東縣": 9,
+   "Culture/群島思維": 6
+  }
+ },
+ {
+  "id": "green-island-human-rights-park",
+  "wikidata": {
+   "id": "Q16878421",
+   "lat": 22.6754,
+   "lon": 121.494
+  },
+  "official": {
+   "name": "國家人權博物館-白色恐怖綠島紀念園區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010100H_000101",
+   "lat": 22.67518,
+   "lon": 121.49626
+  },
+  "distanceMeters": 233,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "綠島",
+  "articleCounts": {
+   "History/新生訓導處": 33,
+   "History/綠島監獄": 36,
+   "History/國家人權博物館": 28,
+   "People/柏楊": 13,
+   "People/郭廷亮": 14
+  }
+ },
+ {
+  "id": "nmp-taitung",
+  "wikidata": {
+   "id": "Q1540258",
+   "lat": 22.760277777,
+   "lon": 121.091666666
+  },
+  "official": {
+   "name": "國立臺灣史前文化博物館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376540000A_000309",
+   "lat": 22.76069,
+   "lon": 121.09136
+  },
+  "distanceMeters": 56,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "史前(文化博物)?館",
+  "articleCounts": {
+   "Geography/台東縣": 3
+  }
+ },
+ {
+  "id": "orchid-island",
+  "wikidata": {
+   "id": "Q701647",
+   "lat": 22.05,
+   "lon": 121.533333333
+  },
+  "official": {
+   "name": "蘭嶼",
+   "url": "https://www.taiwan.net.tw/m1.aspx?sNo=0001123&id=650",
+   "lat": 22.024498,
+   "lon": 121.55606
+  },
+  "distanceMeters": 3678,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "蘭嶼",
+  "articleCounts": {
+   "Nature/蘭嶼生態系": 28,
+   "Culture/拼板舟": 29,
+   "Food/飛魚": 16,
+   "History/蘭嶼核廢料": 22,
+   "People/陳建年": 26
+  }
+ },
+ {
+  "id": "zhiben-hot-spring",
+  "wikidata": {
+   "id": "Q698236",
+   "lat": 22.692857,
+   "lon": 121.020042
+  },
+  "official": {
+   "name": "知本溫泉",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376540000A_000284",
+   "lat": 22.69304,
+   "lon": 121.01812
+  },
+  "distanceMeters": 198,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "知本",
+  "articleCounts": {
+   "Geography/台灣溫泉地景": 12
+  }
+ },
+ {
+  "id": "erkan-village",
+  "wikidata": {
+   "id": "Q73352850",
+   "lat": 23.60473,
+   "lon": 119.51872
+  },
+  "official": {
+   "name": "二崁傳統聚落保存區",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000116",
+   "lat": 23.604503,
+   "lon": 119.518853
+  },
+  "distanceMeters": 29,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "二崁",
+  "articleCounts": {
+   "Geography/澎湖縣": 6
+  }
+ },
+ {
+  "id": "fengguiwei-fort",
+  "wikidata": {
+   "id": "Q30947483",
+   "lat": 23.553405,
+   "lon": 119.548187
+  },
+  "official": {
+   "name": "蛇頭山",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000097",
+   "lat": 23.551003,
+   "lon": 119.547309
+  },
+  "distanceMeters": 282,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "風櫃尾",
+  "articleCounts": {
+   "Geography/澎湖縣": 9
+  }
+ },
+ {
+  "id": "four-eyed-well",
+  "wikidata": {
+   "id": "Q10925217",
+   "lat": 23.56513889,
+   "lon": 119.565
+  },
+  "official": {
+   "name": "四眼井&乾益堂",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000085",
+   "lat": 23.56487,
+   "lon": 119.56487
+  },
+  "distanceMeters": 33,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "四眼井",
+  "articleCounts": {
+   "Geography/澎湖縣": 2
+  }
+ },
+ {
+  "id": "penghu-great-bridge",
+  "wikidata": {
+   "id": "Q717624",
+   "lat": 23.65,
+   "lon": 119.547
+  },
+  "official": {
+   "name": "澎湖跨海大橋",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000112",
+   "lat": 23.64831,
+   "lon": 119.54639
+  },
+  "distanceMeters": 198,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "跨海大橋",
+  "articleCounts": {
+   "Geography/澎湖縣": 9
+  }
+ },
+ {
+  "id": "penghu-mazu-temple",
+  "wikidata": {
+   "id": "Q15904328",
+   "lat": 23.564832,
+   "lon": 119.563924
+  },
+  "official": {
+   "name": "澎湖天后宮",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000082",
+   "lat": 23.5646814,
+   "lon": 119.5640262
+  },
+  "distanceMeters": 20,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "天后宮",
+  "articleCounts": {
+   "Geography/澎湖縣": 8,
+   "Culture/澎湖民俗文化": 7
+  }
+ },
+ {
+  "id": "twin-heart-stone-weir",
+  "wikidata": {
+   "id": "Q5299574",
+   "lat": 23.220223,
+   "lon": 119.44698
+  },
+  "official": {
+   "name": "雙心石滬",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000129",
+   "lat": 23.22022,
+   "lon": 119.44697
+  },
+  "distanceMeters": 1,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "雙心石滬",
+  "articleCounts": {
+   "Geography/澎湖縣": 6,
+   "Culture/澎湖民俗文化": 2
+  }
+ },
+ {
+  "id": "guningtou-museum",
+  "wikidata": {
+   "id": "Q5618827",
+   "lat": 24.483,
+   "lon": 118.321
+  },
+  "official": {
+   "name": "古寧頭戰史館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_000533",
+   "lat": 24.483,
+   "lon": 118.321
+  },
+  "distanceMeters": 0,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "古寧頭",
+  "articleCounts": {
+   "Geography/金門縣": 14
+  }
+ },
+ {
+  "id": "juguang-tower",
+  "wikidata": {
+   "id": "Q8291305",
+   "lat": 24.425,
+   "lon": 118.319
+  },
+  "official": {
+   "name": "莒光樓",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_000389",
+   "lat": 24.42497,
+   "lon": 118.319
+  },
+  "distanceMeters": 3,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "莒光樓",
+  "articleCounts": {
+   "Culture/台灣郵票": 3
+  }
+ },
+ {
+  "id": "kinmen-distillery",
+  "wikidata": {
+   "id": "Q15934634",
+   "lat": 24.432,
+   "lon": 118.343
+  },
+  "official": {
+   "name": "金門酒廠",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_001342",
+   "lat": 24.43094,
+   "lon": 118.34296
+  },
+  "distanceMeters": 118,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "金門酒廠|金酒",
+  "articleCounts": {
+   "Food/金門高粱": 13,
+   "Geography/金門縣": 10
+  }
+ },
+ {
+  "id": "museum-823",
+  "wikidata": {
+   "id": "Q15193982",
+   "lat": 24.44305556,
+   "lon": 118.4325
+  },
+  "official": {
+   "name": "八二三戰史館",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_000538",
+   "lat": 24.44318,
+   "lon": 118.4324
+  },
+  "distanceMeters": 17,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "戰史館",
+  "articleCounts": {
+   "History/823砲戰": 4,
+   "Geography/金門縣": 2
+  }
+ },
+ {
+  "id": "zhaishan-tunnel",
+  "wikidata": {
+   "id": "Q17006334",
+   "lat": 24.39030556,
+   "lon": 118.3207778
+  },
+  "official": {
+   "name": "翟山坑道",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_001337",
+   "lat": 24.3903,
+   "lon": 118.32054
+  },
+  "distanceMeters": 24,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "翟山",
+  "articleCounts": {
+   "Geography/金門縣": 5
+  }
+ },
+ {
+  "id": "dapu-inscription",
+  "wikidata": {
+   "id": "Q106946694",
+   "lat": 25.950262,
+   "lon": 119.9629122
+  },
+  "official": {
+   "name": "大埔石刻",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010500H_002756",
+   "lat": 25.9502407,
+   "lon": 119.9629841
+  },
+  "distanceMeters": 8,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "大埔石刻",
+  "articleCounts": {
+   "Geography/連江縣": 2
+  }
+ },
+ {
+  "id": "qinbi-village",
+  "wikidata": {
+   "id": "Q18658268",
+   "lat": 26.22283,
+   "lon": 119.98142
+  },
+  "official": {
+   "name": "芹壁聚落",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010500H_002711",
+   "lat": 26.2247825,
+   "lon": 119.9836682
+  },
+  "distanceMeters": 312,
+  "used": "wikidata",
+  "jaNameSource": "編者依日文字體寫",
+  "articleTerm": "芹壁",
+  "articleCounts": {
+   "Geography/連江縣": 14
+  }
+ },
+ {
+  "id": "tunnel-88",
+  "wikidata": {
+   "id": "Q30624183",
+   "lat": 26.16030556,
+   "lon": 119.95325
+  },
+  "official": {
+   "name": "八八坑道",
+   "url": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010500H_002721",
+   "lat": 26.160305,
+   "lon": 119.9532471
+  },
+  "distanceMeters": 0,
+  "used": "wikidata",
+  "jaNameSource": "Wikidata 標籤",
+  "articleTerm": "八八坑道",
+  "articleCounts": {
+   "Art/馬祖國際藝術島": 7
+  }
+ }
+]

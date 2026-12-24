@@ -1,0 +1,3584 @@
+[
+  {
+    "id": "heping-island",
+    "name": {
+      "zh-TW": "和平島",
+      "en": "Heping Island",
+      "ja": "和平島"
+    },
+    "lat": 25.160833,
+    "lon": 121.763889,
+    "precision": "region",
+    "county": "基隆市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10921460",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011000H_000155",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/西班牙北台灣十六年",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/道明會在台灣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/基隆市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "zhengbin-fishing-port",
+    "name": {
+      "zh-TW": "正濱漁港",
+      "en": "Zhengbin Fishing Port",
+      "ja": "正浜漁港"
+    },
+    "lat": 25.151944,
+    "lon": 121.766389,
+    "precision": "area",
+    "county": "基隆市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q100450621",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376570000A_000008",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/吉古拉",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/基隆市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "bangka-longshan-temple",
+    "name": {
+      "zh-TW": "艋舺龍山寺",
+      "en": "Bangka Lungshan Temple",
+      "ja": "艋舺龍山寺"
+    },
+    "lat": 25.037223,
+    "lon": 121.499898,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q706761",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000068",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/艋舺龍山寺",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/艋舺",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/施乾",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/台灣月老地圖",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/臺北大空襲",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "beitou-hot-spring-museum",
+    "name": {
+      "zh-TW": "北投溫泉博物館",
+      "en": "Beitou Hot Spring Museum",
+      "ja": "北投温泉博物館"
+    },
+    "lat": 25.136667,
+    "lon": 121.507222,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10902996",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000033",
+    "verifiedAt": "2026-12-24",
+    "status": "closed",
+    "articles": [
+      {
+        "key": "Geography/北投溫泉街",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "bopiliao",
+    "name": {
+      "zh-TW": "剝皮寮歷史街區",
+      "en": "Bopiliao Historic Block",
+      "ja": "剝皮寮歴史街区"
+    },
+    "lat": 25.036389,
+    "lon": 121.501389,
+    "precision": "area",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10899202",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000087",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/艋舺",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "chiang-kai-shek-memorial-hall",
+    "name": {
+      "zh-TW": "中正紀念堂",
+      "en": "Chiang Kai-shek Memorial Hall",
+      "ja": "中正紀念堂"
+    },
+    "lat": 25.034444,
+    "lon": 121.521667,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q540794",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/1052759757",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/中正紀念堂",
+        "role": "subject"
+      },
+      {
+        "key": "History/中正紀念堂轉型",
+        "role": "subject"
+      },
+      {
+        "key": "Society/台灣為什麼能說8964與小熊維尼",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/兩廳院",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "dadaocheng",
+    "name": {
+      "zh-TW": "大稻埕",
+      "en": "Dadaocheng",
+      "ja": "大稲埕"
+    },
+    "lat": 25.057222,
+    "lon": 121.511667,
+    "precision": "area",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q392488",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000105",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/大稻埕",
+        "role": "subject"
+      },
+      {
+        "key": "People/郭雪湖",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/陶德",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/李春生",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/天馬茶房",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/大龍峒",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "dalongdong-baoan-temple",
+    "name": {
+      "zh-TW": "大龍峒保安宮",
+      "en": "Dalongdong Baoan Temple",
+      "ja": "大龍峒保安宮"
+    },
+    "lat": 25.073182,
+    "lon": 121.515559,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q699348",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001090&id=2178",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/大龍峒",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/廟宇建築與對場作",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "grand-hotel-taipei",
+    "name": {
+      "zh-TW": "圓山大飯店",
+      "en": "Grand Hotel Taipei",
+      "ja": "円山大飯店"
+    },
+    "lat": 25.078667,
+    "lon": 121.526361,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q712865",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000101",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/圓山大飯店",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/大龍峒",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/民主進步黨成立",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/黨外運動",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "huashan-1914",
+    "name": {
+      "zh-TW": "華山1914文化創意產業園區",
+      "en": "Huashan 1914 Creative Park",
+      "ja": "華山1914文化創意産業園区"
+    },
+    "lat": 25.044609,
+    "lon": 121.529183,
+    "precision": "area",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q14594864",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_001592",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/台灣文化創意園區發展",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/雜學校",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "lin-antai-house",
+    "name": {
+      "zh-TW": "林安泰古厝",
+      "en": "Lin An Tai Historical House and Museum",
+      "ja": "林安泰古厝"
+    },
+    "lat": 25.072001,
+    "lon": 121.530371,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q6776837",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000090",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/林安泰古厝",
+        "role": "subject"
+      },
+      {
+        "key": "History/台灣古蹟保存運動史",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/台灣建築",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-palace-museum",
+    "name": {
+      "zh-TW": "國立故宮博物院",
+      "en": "National Palace Museum",
+      "ja": "国立故宮博物院"
+    },
+    "lat": 25.102222,
+    "lon": 121.548611,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q540668",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000019",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/國立故宮博物院",
+        "role": "subject"
+      },
+      {
+        "key": "Culture/故宮南院",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-taiwan-museum",
+    "name": {
+      "zh-TW": "國立臺灣博物館",
+      "en": "National Taiwan Museum",
+      "ja": "国立台湾博物館"
+    },
+    "lat": 25.042753,
+    "lon": 121.515039,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q706692",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000022",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/國立臺灣博物館",
+        "role": "subject"
+      },
+      {
+        "key": "People/兒玉源太郎",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/第一輛蒸汽火車",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-theater-concert-hall",
+    "name": {
+      "zh-TW": "國家兩廳院",
+      "en": "National Theater and Concert Hall",
+      "ja": "国家両庁院"
+    },
+    "lat": 25.035,
+    "lon": 121.518056,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q555332",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000203",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/兩廳院",
+        "role": "subject"
+      },
+      {
+        "key": "History/中正紀念堂轉型",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/台灣劇場與表演藝術",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "presidential-office-building",
+    "name": {
+      "zh-TW": "總統府",
+      "en": "Presidential Office Building",
+      "ja": "総統府"
+    },
+    "lat": 25.040009,
+    "lon": 121.51195,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q55601",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000089",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/總統府",
+        "role": "subject"
+      },
+      {
+        "key": "History/臺灣總督府",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "qingtiangang",
+    "name": {
+      "zh-TW": "擎天崗",
+      "en": "Qingtiangang",
+      "ja": "擎天崗"
+    },
+    "lat": 25.166443,
+    "lon": 121.574262,
+    "precision": "area",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11078643",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000246",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/擎天崗",
+        "role": "subject"
+      },
+      {
+        "key": "History/源興牛與牛肉湯的歷史",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "red-house",
+    "name": {
+      "zh-TW": "西門紅樓",
+      "en": "The Red House",
+      "ja": "西門紅楼"
+    },
+    "lat": 25.042138,
+    "lon": 121.506282,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q7304386",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000084",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/西門紅樓",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/西門町",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "shilin-night-market",
+    "name": {
+      "zh-TW": "士林夜市",
+      "en": "Shilin Night Market",
+      "ja": "士林夜市"
+    },
+    "lat": 25.0866,
+    "lon": 121.5254,
+    "precision": "area",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q697118",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_001536",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/士林",
+        "role": "mentioned"
+      },
+      {
+        "key": "Food/夜市文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "sisinan-village",
+    "name": {
+      "zh-TW": "四四南村",
+      "en": "Forty-four South Village",
+      "ja": "四四南村"
+    },
+    "lat": 25.03155,
+    "lon": 121.561877,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10924612",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000045",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/四四南村",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "taipei-101",
+    "name": {
+      "zh-TW": "台北101",
+      "en": "Taipei 101",
+      "ja": "台北101"
+    },
+    "lat": 25.033611,
+    "lon": 121.564722,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q83101",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000217",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/台北101",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/四四南村",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "taipei-childrens-amusement-park",
+    "name": {
+      "zh-TW": "臺北市立兒童新樂園",
+      "en": "Taipei Children's Amusement Park",
+      "ja": "台北市立児童新楽園"
+    },
+    "lat": 25.0972,
+    "lon": 121.515,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q21139624",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000351",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Lifestyle/臺北市立兒童新樂園",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "taipei-main-station",
+    "name": {
+      "zh-TW": "臺北車站",
+      "en": "Taipei Main Station",
+      "ja": "台北駅"
+    },
+    "lat": 25.047778,
+    "lon": 121.517222,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q700588",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_001726",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/台北車站",
+        "role": "subject"
+      },
+      {
+        "key": "Food/麥當樂",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/移工",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/台灣鐵路地下化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "treasure-hill",
+    "name": {
+      "zh-TW": "寶藏巖",
+      "en": "Treasure Hill",
+      "ja": "宝蔵巌"
+    },
+    "lat": 25.0105,
+    "lon": 121.533,
+    "precision": "area",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q55603",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000256",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/寶藏巖",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/公館",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/台灣眷村歷史",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xia-hai-city-god-temple",
+    "name": {
+      "zh-TW": "台北霞海城隍廟",
+      "en": "Taipei Xia-Hai City God Temple",
+      "ja": "台北霞海城隍廟"
+    },
+    "lat": 25.055592,
+    "lon": 121.510072,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10937179",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000069",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/大稻埕",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/郭雪湖",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/台灣月老地圖",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xingtian-temple",
+    "name": {
+      "zh-TW": "行天宮",
+      "en": "Xingtian Temple",
+      "ja": "行天宮"
+    },
+    "lat": 25.063073,
+    "lon": 121.533846,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q712387",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000065",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/關聖帝君信仰",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/台灣宗教與寺廟文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "zhongshan-hall-taipei",
+    "name": {
+      "zh-TW": "臺北中山堂",
+      "en": "Zhongshan Hall",
+      "ja": "中山堂"
+    },
+    "lat": 25.0431,
+    "lon": 121.51,
+    "precision": "point",
+    "county": "台北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q6145247",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_379000000A_000193",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/臺北公會堂",
+        "role": "subject"
+      },
+      {
+        "key": "Culture/金鐘獎",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/受降與接收",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/陳儀",
+        "role": "mentioned"
+      },
+      {
+        "key": "Music/台灣民歌運動",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "danjiang-bridge",
+    "name": {
+      "zh-TW": "淡江大橋",
+      "en": "Danjiang Bridge",
+      "ja": "淡江大橋"
+    },
+    "lat": 25.175278,
+    "lon": 121.417778,
+    "precision": "area",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11152348",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_403794",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Technology/淡江大橋",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "fort-san-domingo",
+    "name": {
+      "zh-TW": "淡水紅毛城",
+      "en": "Fort San Domingo",
+      "ja": "紅毛城"
+    },
+    "lat": 25.175,
+    "lon": 121.433,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q713077",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109672",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/新北市",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/西班牙北台灣十六年",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "gold-museum-jinguashi",
+    "name": {
+      "zh-TW": "新北市立黃金博物館",
+      "en": "New Taipei City Gold Museum",
+      "ja": "新北市立黄金博物館"
+    },
+    "lat": 25.108349,
+    "lon": 121.85625,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11081514",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109620",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/金瓜石",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "houtong",
+    "name": {
+      "zh-TW": "猴硐",
+      "en": "Houtong",
+      "ja": "猴硐"
+    },
+    "lat": 25.087222,
+    "lon": 121.827694,
+    "precision": "area",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5916925",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_112146",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/猴硐",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "jingmei-human-rights-park",
+    "name": {
+      "zh-TW": "白色恐怖景美紀念園區",
+      "en": "Jing-Mei White Terror Memorial Park",
+      "ja": "白色テロ景美紀念園区"
+    },
+    "lat": 24.9883,
+    "lon": 121.532,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11090153",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_403762",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/國家人權博物館",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/陳啟禮",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "jinguashi-shrine",
+    "name": {
+      "zh-TW": "金瓜石神社",
+      "en": "Ogon Shrine",
+      "ja": "黄金神社"
+    },
+    "lat": 25.104969,
+    "lon": 121.858658,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q708670",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_110309",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/金瓜石",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "jiufen",
+    "name": {
+      "zh-TW": "九份",
+      "en": "Jiufen",
+      "ja": "九份"
+    },
+    "lat": 25.107,
+    "lon": 121.843,
+    "precision": "area",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q31093",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109990",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/九份",
+        "role": "subject"
+      },
+      {
+        "key": "Culture/台灣老街文化與商業街區",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/新北市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "new-taipei-city-art-museum",
+    "name": {
+      "zh-TW": "新北市美術館",
+      "en": "New Taipei City Art Museum",
+      "ja": "新北市美術館"
+    },
+    "lat": 24.95262,
+    "lon": 121.35756,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q24831830",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_403560",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/新北市美術館",
+        "role": "subject"
+      },
+      {
+        "key": "History/鶯歌陶瓷老街",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "sanxia-old-street",
+    "name": {
+      "zh-TW": "三峽老街",
+      "en": "Sanxia Old Street",
+      "ja": "三峡老街"
+    },
+    "lat": 24.933028,
+    "lon": 121.369417,
+    "precision": "area",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10865951",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109664",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/三峽老街",
+        "role": "subject"
+      },
+      {
+        "key": "Culture/台灣老街文化與商業街區",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/藍染",
+        "role": "mentioned"
+      },
+      {
+        "key": "Food/金牛角",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "sanxia-zushi-temple",
+    "name": {
+      "zh-TW": "三峽清水祖師廟",
+      "en": "Sanxia Zushi Temple",
+      "ja": "三峡清水祖師廟"
+    },
+    "lat": 24.9338,
+    "lon": 121.37,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q698701",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109622",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "People/李梅樹",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/神豬",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "shifen-old-street",
+    "name": {
+      "zh-TW": "十分老街",
+      "en": "Shifen Old Street",
+      "ja": "十分老街"
+    },
+    "lat": 25.0411,
+    "lon": 121.775,
+    "precision": "area",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10904536",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_110037",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/天燈",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "yehliu-geopark",
+    "name": {
+      "zh-TW": "野柳地質公園",
+      "en": "Yehliu Geopark",
+      "ja": "野柳地質公園"
+    },
+    "lat": 25.20425,
+    "lon": 121.691111,
+    "precision": "area",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q716932",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011000H_000040",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/野柳",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/台灣海岸地形與海洋地景",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "yingge-ceramics-museum",
+    "name": {
+      "zh-TW": "新北市立鶯歌陶瓷博物館",
+      "en": "New Taipei City Yingge Ceramics Museum",
+      "ja": "新北市立鶯歌陶磁博物館"
+    },
+    "lat": 24.94959,
+    "lon": 121.35241,
+    "precision": "point",
+    "county": "新北市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q7012025",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_382000000A_109616",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/鶯歌陶瓷博物館",
+        "role": "subject"
+      },
+      {
+        "key": "History/鶯歌陶瓷老街",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "cihu-mausoleum",
+    "name": {
+      "zh-TW": "慈湖陵寢",
+      "en": "Cihu Mausoleum",
+      "ja": "慈湖陵寝"
+    },
+    "lat": 24.8422,
+    "lon": 121.2993,
+    "precision": "area",
+    "county": "桃園市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5119906",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000383",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/兩蔣國喪",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/桃園市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "daxi-old-street",
+    "name": {
+      "zh-TW": "大溪老街",
+      "en": "Daxi Old Street",
+      "ja": "大渓老街"
+    },
+    "lat": 24.8851,
+    "lon": 121.288,
+    "precision": "area",
+    "county": "桃園市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10936578",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000414",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/大溪豆乾",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/台灣老街文化與商業街區",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "shimen-reservoir",
+    "name": {
+      "zh-TW": "石門水庫",
+      "en": "Shimen Reservoir",
+      "ja": "石門ダム"
+    },
+    "lat": 24.814139,
+    "lon": 121.284472,
+    "precision": "region",
+    "county": "桃園市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q101230894",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000351",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/石門水庫",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/桃園市",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/桃園埤塘",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "taoyuan-airport",
+    "name": {
+      "zh-TW": "桃園國際機場",
+      "en": "Taoyuan International Airport",
+      "ja": "台湾桃園国際空港"
+    },
+    "lat": 25.07701,
+    "lon": 121.23198,
+    "precision": "area",
+    "county": "桃園市",
+    "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_001379",
+    "secondSourceUrl": "https://www.openstreetmap.org/relation/19784610",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Lifestyle/桃園機場",
+        "role": "subject"
+      },
+      {
+        "key": "Art/公共藝術",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/桃園市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "taoyuan-shrine",
+    "name": {
+      "zh-TW": "桃園神社",
+      "en": "Taoyuan Shrine",
+      "ja": "桃園神社"
+    },
+    "lat": 25.006293,
+    "lon": 121.325277,
+    "precision": "point",
+    "county": "桃園市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q7684357",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376430000A_000012",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/神社與國家神道",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-city-god-temple",
+    "name": {
+      "zh-TW": "新竹都城隍廟",
+      "en": "Hsinchu City God Temple",
+      "ja": "新竹都城隍廟"
+    },
+    "lat": 24.804006,
+    "lon": 120.965872,
+    "precision": "point",
+    "county": "新竹市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11084079",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/340643018",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/新竹都城隍廟",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/新竹市",
+        "role": "mentioned"
+      },
+      {
+        "key": "Food/水潤餅",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "hsinchu-glass-museum",
+    "name": {
+      "zh-TW": "新竹市玻璃工藝博物館",
+      "en": "Glass Museum of Hsinchu City",
+      "ja": "新竹市立ガラス工芸博物館"
+    },
+    "lat": 24.801389,
+    "lon": 120.978056,
+    "precision": "point",
+    "county": "新竹市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11084014",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376580000A_000011",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/新竹市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "yingxi-gate",
+    "name": {
+      "zh-TW": "竹塹城迎曦門",
+      "en": "Hsinchu East Gate (Yingxi Gate)",
+      "ja": "迎曦門"
+    },
+    "lat": 24.804212,
+    "lon": 120.970199,
+    "precision": "point",
+    "county": "新竹市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15903426",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376580000A_000029",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/竹塹城的誕生",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/新竹市",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/鄭用錫",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "jinguangfu",
+    "name": {
+      "zh-TW": "金廣福公館",
+      "en": "Jingguangfu House",
+      "ja": "金広福公館"
+    },
+    "lat": 24.700754,
+    "lon": 121.057822,
+    "precision": "point",
+    "county": "新竹縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15909051",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000474",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/墾首與番契",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/新竹縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "leofoo-village",
+    "name": {
+      "zh-TW": "六福村主題遊樂園",
+      "en": "Leofoo Village Theme Park",
+      "ja": "六福村テーマパーク"
+    },
+    "lat": 24.821111,
+    "lon": 121.181667,
+    "precision": "area",
+    "county": "新竹縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3229621",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000038",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Lifestyle/六福村",
+        "role": "subject"
+      },
+      {
+        "key": "Society/台灣有哪些動物園",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "neiwan-old-street",
+    "name": {
+      "zh-TW": "內灣老街",
+      "en": "Neiwan Old Street",
+      "ja": "内湾老街"
+    },
+    "lat": 24.7052,
+    "lon": 121.183,
+    "precision": "area",
+    "county": "新竹縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10891352",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000323",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/客家飲食文化",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/新竹縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "smangus",
+    "name": {
+      "zh-TW": "司馬庫斯",
+      "en": "Smangus",
+      "ja": "スマングス"
+    },
+    "lat": 24.5776,
+    "lon": 121.3326,
+    "precision": "area",
+    "county": "新竹縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q7252224",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000189",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/新竹縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/祖靈",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "yimin-temple-xinpu",
+    "name": {
+      "zh-TW": "新埔褒忠亭義民廟",
+      "en": "Baozhong Yimin Temple",
+      "ja": "褒忠亭義民廟"
+    },
+    "lat": 24.844274,
+    "lon": 121.036435,
+    "precision": "point",
+    "county": "新竹縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15924047",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376440000A_000116",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/新竹縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "longteng-bridge",
+    "name": {
+      "zh-TW": "龍騰斷橋",
+      "en": "Longteng Bridge",
+      "ja": "龍騰断橋"
+    },
+    "lat": 24.3584,
+    "lon": 120.774,
+    "precision": "point",
+    "county": "苗栗縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11172498",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000035",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/苗栗縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "nanzhuang-old-street",
+    "name": {
+      "zh-TW": "南庄老街",
+      "en": "Nanzhuang Old Street",
+      "ja": "南庄老街"
+    },
+    "lat": 24.599361,
+    "lon": 120.999306,
+    "precision": "area",
+    "county": "苗栗縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10907815",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000637",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/苗栗縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/賽夏",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "sanyi-wood-museum",
+    "name": {
+      "zh-TW": "三義木雕博物館",
+      "en": "Sanyi Wood Sculpture Museum",
+      "ja": "三義木彫博物館"
+    },
+    "lat": 24.40592,
+    "lon": 120.7612,
+    "precision": "point",
+    "county": "苗栗縣",
+    "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000032",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/200032243",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/苗栗縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/台灣傳統工藝與無形文化資產",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "shengxing-station",
+    "name": {
+      "zh-TW": "勝興車站",
+      "en": "Shengxing Station",
+      "ja": "勝興駅"
+    },
+    "lat": 24.388222,
+    "lon": 120.782039,
+    "precision": "point",
+    "county": "苗栗縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q6131986",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376450000A_000030",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/苗栗縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/縱貫鐵路",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xiangtian-lake",
+    "name": {
+      "zh-TW": "向天湖",
+      "en": "Xiangtian Lake",
+      "ja": "向天湖"
+    },
+    "lat": 24.583083,
+    "lon": 121.034225,
+    "precision": "area",
+    "county": "苗栗縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q101218883",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010700H_000005",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/賽夏",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/苗栗縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "dajia-zhenlan-temple",
+    "name": {
+      "zh-TW": "大甲鎮瀾宮",
+      "en": "Dajia Jenn Lann Temple",
+      "ja": "大甲鎮瀾宮"
+    },
+    "lat": 24.345222,
+    "lon": 120.623583,
+    "precision": "point",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10936936",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000609",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/大甲媽祖遶境",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/台中市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "earthquake-museum-921",
+    "name": {
+      "zh-TW": "921地震教育園區",
+      "en": "921 Earthquake Museum of Taiwan",
+      "ja": "九二一地震教育園区"
+    },
+    "lat": 24.04256,
+    "lon": 120.69942,
+    "precision": "point",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q698241",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010700H_000848",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/九二一集集地震",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "fengjia-night-market",
+    "name": {
+      "zh-TW": "逢甲夜市",
+      "en": "Fengjia Night Market",
+      "ja": "逢甲夜市"
+    },
+    "lat": 24.17729,
+    "lon": 120.646593,
+    "precision": "area",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q848911",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000039",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Economy/夜市經濟學",
+        "role": "mentioned"
+      },
+      {
+        "key": "Food/夜市文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "gaomei-wetlands",
+    "name": {
+      "zh-TW": "高美濕地",
+      "en": "Gaomei Wetlands",
+      "ja": "高美湿地"
+    },
+    "lat": 24.3121,
+    "lon": 120.55,
+    "precision": "area",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15622440",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000054",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/台中市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-taichung-theater",
+    "name": {
+      "zh-TW": "臺中國家歌劇院",
+      "en": "National Taichung Theater",
+      "ja": "台中国家歌劇院"
+    },
+    "lat": 24.1628,
+    "lon": 120.641,
+    "precision": "point",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q555338",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000942",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/台中國家歌劇院",
+        "role": "subject"
+      },
+      {
+        "key": "Art/葉廷皓",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/台灣建築",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-taiwan-museum-of-fine-arts",
+    "name": {
+      "zh-TW": "國立臺灣美術館",
+      "en": "National Taiwan Museum of Fine Arts",
+      "ja": "国立台湾美術館"
+    },
+    "lat": 24.141389,
+    "lon": 120.663611,
+    "precision": "point",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10927014",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000143",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/葉廷皓",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/台中市",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/黃土水",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "rainbow-village",
+    "name": {
+      "zh-TW": "彩虹眷村",
+      "en": "Rainbow Village",
+      "ja": "彩虹眷村"
+    },
+    "lat": 24.133333,
+    "lon": 120.609444,
+    "precision": "point",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q22814370",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000574",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/台灣街頭藝術與塗鴉文化",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/台灣眷村歷史",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "taichung-prefectural-hall",
+    "name": {
+      "zh-TW": "臺中州廳",
+      "en": "Taichung Prefectural Hall",
+      "ja": "台中州庁"
+    },
+    "lat": 24.138556,
+    "lon": 120.678472,
+    "precision": "point",
+    "county": "台中市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15912536",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_387000000A_000056",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/台中州廳",
+        "role": "subject"
+      },
+      {
+        "key": "History/森山松之助與日治州廳建築",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "baguashan-buddha",
+    "name": {
+      "zh-TW": "八卦山大佛",
+      "en": "Baguashan Great Buddha Scenic Area",
+      "ja": "八卦山大仏風景区"
+    },
+    "lat": 24.078514,
+    "lon": 120.549233,
+    "precision": "area",
+    "county": "彰化縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q101107175",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010700H_000091",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/彰化縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/乙未之役",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "changhua-roundhouse",
+    "name": {
+      "zh-TW": "彰化扇形車庫",
+      "en": "Changhua Roundhouse",
+      "ja": "彰化扇形庫"
+    },
+    "lat": 24.085556,
+    "lon": 120.54,
+    "precision": "point",
+    "county": "彰化縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11070029",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/220285047",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/彰化縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "lin-xiansheng-temple",
+    "name": {
+      "zh-TW": "林先生廟",
+      "en": "Mr. Lin Temple",
+      "ja": "林先生廟"
+    },
+    "lat": 23.799194,
+    "lon": 120.644944,
+    "precision": "point",
+    "county": "彰化縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q18165248",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000286",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/八堡圳",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "lukang-longshan-temple",
+    "name": {
+      "zh-TW": "鹿港龍山寺",
+      "en": "Lukang Longshan Temple",
+      "ja": "鹿港龍山寺"
+    },
+    "lat": 24.0504,
+    "lon": 120.435,
+    "precision": "point",
+    "county": "彰化縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3846720",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000079",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/彰化縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "lukang-mazu-temple",
+    "name": {
+      "zh-TW": "鹿港天后宮",
+      "en": "Lukang Mazu Temple",
+      "ja": "鹿港天后宮"
+    },
+    "lat": 24.059338,
+    "lon": 120.43138,
+    "precision": "point",
+    "county": "彰化縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11175035",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376470000A_000091",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/彰化縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "guangxing-paper",
+    "name": {
+      "zh-TW": "廣興紙寮",
+      "en": "Guangxing Paper Mill",
+      "ja": "広興紙寮"
+    },
+    "lat": 23.975591,
+    "lon": 120.938642,
+    "precision": "point",
+    "county": "南投縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15920328",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010600H_000016",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Economy/造紙",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "puli-brewery",
+    "name": {
+      "zh-TW": "埔里酒廠",
+      "en": "Puli Brewery",
+      "ja": "埔里酒廠"
+    },
+    "lat": 23.968754,
+    "lon": 120.960683,
+    "precision": "point",
+    "county": "南投縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10870126",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010600H_000055",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/埔里紹興酒",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "shanlinxi",
+    "name": {
+      "zh-TW": "杉林溪森林生態渡假園區",
+      "en": "Shanlinxi Forest Recreation Area",
+      "ja": "杉林渓森林生態渡假園区"
+    },
+    "lat": 23.636845,
+    "lon": 120.79465,
+    "precision": "region",
+    "county": "南投縣",
+    "sourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001114&id=C100_247",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/744071919",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Nature/杉林溪",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "sun-moon-lake",
+    "name": {
+      "zh-TW": "日月潭",
+      "en": "Sun Moon Lake",
+      "ja": "日月潭"
+    },
+    "lat": 23.866667,
+    "lon": 120.916667,
+    "precision": "region",
+    "county": "南投縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q716206",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001114&id=R45",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/日月潭",
+        "role": "subject"
+      },
+      {
+        "key": "People/松木幹一郎",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/邵族",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/新井耕吉郎",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/南投縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "wushe",
+    "name": {
+      "zh-TW": "霧社",
+      "en": "Wushe",
+      "ja": "霧社"
+    },
+    "lat": 24.021247,
+    "lon": 121.132322,
+    "precision": "area",
+    "county": "南投縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q17062660",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001114&id=10856",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "People/莫那·魯道",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/賽德克",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/賽德克巴萊",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/南投縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xitou",
+    "name": {
+      "zh-TW": "溪頭自然教育園區",
+      "en": "Xitou Nature Education Area",
+      "ja": "渓頭自然教育園区"
+    },
+    "lat": 23.674778,
+    "lon": 120.796833,
+    "precision": "area",
+    "county": "南投縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q16926656",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376480000A_000301",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Nature/杉林溪",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "zhongxing-new-village",
+    "name": {
+      "zh-TW": "中興新村",
+      "en": "Zhongxing New Village",
+      "ja": "中興新村"
+    },
+    "lat": 23.958889,
+    "lon": 120.686944,
+    "precision": "area",
+    "county": "南投縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q197930",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376480000A_000444",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/南投縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "beigang-chaotian-temple",
+    "name": {
+      "zh-TW": "北港朝天宮",
+      "en": "Beigang Chaotian Temple",
+      "ja": "北港朝天宮"
+    },
+    "lat": 23.568191,
+    "lon": 120.304737,
+    "precision": "point",
+    "county": "雲林縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q707970",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376490000A_000002",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/雲林縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Food/北港麵線糊",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xiluo-bridge",
+    "name": {
+      "zh-TW": "西螺大橋",
+      "en": "Xiluo Bridge",
+      "ja": "西螺大橋"
+    },
+    "lat": 23.8129,
+    "lon": 120.461,
+    "precision": "area",
+    "county": "雲林縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11629486",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376490000A_000009",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/西螺大橋",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/雲林縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/西螺鎮",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "chiayi-station",
+    "name": {
+      "zh-TW": "嘉義車站",
+      "en": "Chiayi Station",
+      "ja": "嘉義駅"
+    },
+    "lat": 23.479436,
+    "lon": 120.441055,
+    "precision": "point",
+    "county": "嘉義市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5095290",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376600000A_000063",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/嘉義市",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/陳澄波",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/原住民菁英的集體悲歌",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "alishan",
+    "name": {
+      "zh-TW": "阿里山國家森林遊樂區",
+      "en": "Alishan National Forest Recreation Area",
+      "ja": "阿里山国家森林遊楽区"
+    },
+    "lat": 23.516667,
+    "lon": 120.8,
+    "precision": "region",
+    "county": "嘉義縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q17032783",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_345040000G_000012",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/阿里山林業鐵路",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/嘉義縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/阿里山：帝國的林場與高一生的山",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "fenqihu",
+    "name": {
+      "zh-TW": "奮起湖",
+      "en": "Fenqihu",
+      "ja": "奮起湖"
+    },
+    "lat": 23.505,
+    "lon": 120.695,
+    "precision": "area",
+    "county": "嘉義縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10942677",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010800H_000514",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/阿里山林業鐵路",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/嘉義縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "npm-southern-branch",
+    "name": {
+      "zh-TW": "故宮南院",
+      "en": "Southern Branch of the National Palace Museum",
+      "ja": "国立故宮博物院南部院区"
+    },
+    "lat": 23.472778,
+    "lon": 120.292778,
+    "precision": "point",
+    "county": "嘉義縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10927084",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376500000A_000025",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/故宮南院",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/嘉義縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "tropic-of-cancer-shuishang",
+    "name": {
+      "zh-TW": "北回歸線標誌（嘉義水上）",
+      "en": "Tropic of Cancer Monument, Chiayi",
+      "ja": "嘉義北回帰線標誌"
+    },
+    "lat": 23.453688,
+    "lon": 120.416622,
+    "precision": "point",
+    "county": "嘉義縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q19852167",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376500000A_000065",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/嘉義市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xingang-fengtian-temple",
+    "name": {
+      "zh-TW": "新港奉天宮",
+      "en": "Xingang Fengtian Temple",
+      "ja": "新港奉天宮"
+    },
+    "lat": 23.5567,
+    "lon": 120.3479,
+    "precision": "point",
+    "county": "嘉義縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11083241",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376500000A_000072",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/新港飴",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "anping-fort",
+    "name": {
+      "zh-TW": "安平古堡（熱蘭遮城）",
+      "en": "Anping Fort (Fort Zeelandia)",
+      "ja": "安平古堡（ゼーランディア城）"
+    },
+    "lat": 23.001747,
+    "lon": 120.160919,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q20706255",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000671",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/熱蘭遮城",
+        "role": "subject"
+      },
+      {
+        "key": "People/揆一",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/濱田彌兵衛",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/台南市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "chihkan-tower",
+    "name": {
+      "zh-TW": "赤崁樓",
+      "en": "Chihkan Tower",
+      "ja": "赤崁楼"
+    },
+    "lat": 22.9975,
+    "lon": 120.202811,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q714431",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000674",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/台南市",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/郭懷一",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "chimei-museum",
+    "name": {
+      "zh-TW": "奇美博物館",
+      "en": "Chimei Museum",
+      "ja": "奇美博物館"
+    },
+    "lat": 22.93482,
+    "lon": 120.22619,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000572",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/273394749",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "People/許文龍",
+        "role": "mentioned"
+      },
+      {
+        "key": "Economy/台灣企業：奇美實業",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "eternal-golden-castle",
+    "name": {
+      "zh-TW": "億載金城",
+      "en": "Eternal Golden Castle",
+      "ja": "億載金城"
+    },
+    "lat": 22.988611,
+    "lon": 120.160278,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q697518",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000673",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "People/沈葆楨",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/台南市",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "grand-matsu-temple-tainan",
+    "name": {
+      "zh-TW": "祀典大天后宮",
+      "en": "Grand Matsu Temple",
+      "ja": "祀典大天后宮"
+    },
+    "lat": 22.996911,
+    "lon": 120.201051,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10934707",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000675",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "People/劉永福",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/台灣月老地圖",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/鄭克塽",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "jingzaijiao-salt-fields",
+    "name": {
+      "zh-TW": "井仔腳瓦盤鹽田",
+      "en": "Jingzaijiao Tile-paved Salt Fields",
+      "ja": "井仔脚瓦盤塩田"
+    },
+    "lat": 23.258889,
+    "lon": 120.107639,
+    "precision": "area",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10904046",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15011100H_000369",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/台灣鹽業",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/東寧宰相的治台藍圖",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-museum-of-taiwan-history",
+    "name": {
+      "zh-TW": "國立臺灣歷史博物館",
+      "en": "National Museum of Taiwan History",
+      "ja": "国立台湾歴史博物館"
+    },
+    "lat": 23.05828,
+    "lon": 120.2351,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3330712",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000852",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Society/國立臺灣歷史博物館",
+        "role": "subject"
+      },
+      {
+        "key": "History/台灣島史觀",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "national-museum-of-taiwan-literature",
+    "name": {
+      "zh-TW": "國立臺灣文學館",
+      "en": "National Museum of Taiwan Literature",
+      "ja": "国立台湾文学館"
+    },
+    "lat": 22.992,
+    "lon": 120.2046,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q2422289",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_001142",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/森山松之助與日治州廳建築",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "state-temple-of-martial-god",
+    "name": {
+      "zh-TW": "臺灣祀典武廟",
+      "en": "State Temple of the Martial God",
+      "ja": "祀典武廟"
+    },
+    "lat": 22.9964,
+    "lon": 120.202,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15079274",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000678",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Society/台灣月老地圖",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/關聖帝君信仰",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "tainan-confucius-temple",
+    "name": {
+      "zh-TW": "臺南孔子廟",
+      "en": "Tainan Confucian Temple",
+      "ja": "台南孔子廟"
+    },
+    "lat": 22.9903,
+    "lon": 120.204,
+    "precision": "point",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q697776",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000800",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/臺南孔廟",
+        "role": "subject"
+      },
+      {
+        "key": "History/東寧宰相的治台藍圖",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/陳永華",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/鄭經的改革",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "wushantou-reservoir",
+    "name": {
+      "zh-TW": "烏山頭水庫",
+      "en": "Wushantou Reservoir",
+      "ja": "烏山頭ダム"
+    },
+    "lat": 23.2022,
+    "lon": 120.368,
+    "precision": "region",
+    "county": "台南市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10914122",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_395000000A_000529",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/嘉南大圳",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/八田與一",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "e-da-world",
+    "name": {
+      "zh-TW": "義大世界",
+      "en": "E-DA World",
+      "ja": "義大ワールド"
+    },
+    "lat": 22.728611,
+    "lon": 120.406667,
+    "precision": "area",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q14657732",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00088",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Lifestyle/義大世界",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "fo-guang-shan",
+    "name": {
+      "zh-TW": "佛光山",
+      "en": "Fo Guang Shan",
+      "ja": "仏光山"
+    },
+    "lat": 22.747422,
+    "lon": 120.446186,
+    "precision": "area",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q548694",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000026",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/台灣宗教與寺廟文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "formosa-boulevard-station",
+    "name": {
+      "zh-TW": "美麗島站",
+      "en": "Formosa Boulevard Station",
+      "ja": "美麗島駅"
+    },
+    "lat": 22.631444,
+    "lon": 120.301972,
+    "precision": "point",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5470226",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000226",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/高雄市",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/公共藝術",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "leidishan",
+    "name": {
+      "zh-TW": "漯底山",
+      "en": "Leidishan",
+      "ja": "漯底山"
+    },
+    "lat": 22.77,
+    "lon": 120.2525,
+    "precision": "area",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q16929088",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000201",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/漯底山",
+        "role": "subject"
+      }
+    ]
+  },
+  {
+    "id": "pier-2-art-center",
+    "name": {
+      "zh-TW": "駁二藝術特區",
+      "en": "Pier-2 Art Center",
+      "ja": "駁二芸術特区"
+    },
+    "lat": 22.6199,
+    "lon": 120.282,
+    "precision": "area",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10566573",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001121&id=A12-00229",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/台灣文化創意園區發展",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/新生態藝術環境",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/公共藝術",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "qijin-women-laborers-park",
+    "name": {
+      "zh-TW": "旗津勞動女性紀念公園",
+      "en": "Qijin Memorial Park for Women Laborers",
+      "ja": "労働女性紀念公園"
+    },
+    "lat": 22.5945,
+    "lon": 120.2811,
+    "precision": "area",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10901421",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000178",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/高中六號",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "weiwuying",
+    "name": {
+      "zh-TW": "衛武營國家藝術文化中心",
+      "en": "National Kaohsiung Center for the Arts (Weiwuying)",
+      "ja": "衛武営国家芸術文化中心"
+    },
+    "lat": 22.623,
+    "lon": 120.34244,
+    "precision": "point",
+    "county": "高雄市",
+    "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000247",
+    "secondSourceUrl": "https://www.openstreetmap.org/way/203360692",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/衛武營",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/高雄市",
+        "role": "mentioned"
+      },
+      {
+        "key": "Art/台灣劇場與表演藝術",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xiaolin-memorial-park",
+    "name": {
+      "zh-TW": "小林村紀念公園",
+      "en": "Xiaolin Village Memorial Park",
+      "ja": "小林村記念公園"
+    },
+    "lat": 23.155361,
+    "lon": 120.639961,
+    "precision": "area",
+    "county": "高雄市",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15915406",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_397000000A_000051",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/莫拉克風災",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "donglong-temple",
+    "name": {
+      "zh-TW": "東港東隆宮",
+      "en": "Donglong Temple",
+      "ja": "東港東隆宮"
+    },
+    "lat": 22.463028,
+    "lon": 120.448806,
+    "precision": "point",
+    "county": "屏東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q11103754",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010400H_000427",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/東港迎王船",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "eluanbi",
+    "name": {
+      "zh-TW": "鵝鑾鼻燈塔",
+      "en": "Eluanbi Lighthouse",
+      "ja": "鵝鑾鼻灯台"
+    },
+    "lat": 21.902222,
+    "lon": 120.852778,
+    "precision": "point",
+    "county": "屏東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5367908",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=A12-00181",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/屏東縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "nmmba",
+    "name": {
+      "zh-TW": "國立海洋生物博物館",
+      "en": "National Museum of Marine Biology and Aquarium",
+      "ja": "国立海洋生物博物館"
+    },
+    "lat": 22.046485,
+    "lon": 120.697678,
+    "precision": "point",
+    "county": "屏東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q697507",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=2242",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Society/台灣的企鵝",
+        "role": "mentioned"
+      },
+      {
+        "key": "Society/台灣有哪些動物園",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "shimen-battlefield",
+    "name": {
+      "zh-TW": "石門古戰場",
+      "en": "Shimen Ancient Battlefield (Macacukes)",
+      "ja": "石門古戦場"
+    },
+    "lat": 22.111297,
+    "lon": 120.760618,
+    "precision": "area",
+    "county": "屏東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15933085",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=2524",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/牡丹社事件",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/屏東縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "wanjin-basilica",
+    "name": {
+      "zh-TW": "萬金聖母聖殿",
+      "en": "Wanchin Basilica",
+      "ja": "万金聖母聖殿"
+    },
+    "lat": 22.595,
+    "lon": 120.611111,
+    "precision": "point",
+    "county": "屏東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3846849",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=466",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/屏東縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/道明會在台灣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "xiaoliuqiu",
+    "name": {
+      "zh-TW": "小琉球",
+      "en": "Xiaoliuqiu (Lamay Island)",
+      "ja": "小琉球"
+    },
+    "lat": 22.338644,
+    "lon": 120.369817,
+    "precision": "region",
+    "county": "屏東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q6480986",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001122&id=2344",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/拉美島事件",
+        "role": "mentioned"
+      },
+      {
+        "key": "Nature/台灣海洋保育與挑戰",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/離島與海洋文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "guishan-island",
+    "name": {
+      "zh-TW": "龜山島",
+      "en": "Guishan Island",
+      "ja": "亀山島"
+    },
+    "lat": 24.841944,
+    "lon": 121.951667,
+    "precision": "region",
+    "county": "宜蘭縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q717742",
+    "secondSourceUrl": "https://www.openstreetmap.org/relation/11600072",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/龜山島",
+        "role": "subject"
+      },
+      {
+        "key": "Geography/宜蘭縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "luodong-night-market",
+    "name": {
+      "zh-TW": "羅東夜市",
+      "en": "Luodong Night Market",
+      "ja": "羅東夜市"
+    },
+    "lat": 24.6761,
+    "lon": 121.769,
+    "precision": "area",
+    "county": "宜蘭縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q9031618",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376420000A_000246",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/宜蘭一串心",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "suao-cold-spring",
+    "name": {
+      "zh-TW": "蘇澳冷泉",
+      "en": "Su-ao Cold Spring",
+      "ja": "蘇澳冷泉"
+    },
+    "lat": 24.596731,
+    "lon": 121.850984,
+    "precision": "point",
+    "county": "宜蘭縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q6144364",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376420000A_000001",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/蘇澳冷泉",
+        "role": "subject"
+      },
+      {
+        "key": "Food/彈珠汽水",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "taipingshan",
+    "name": {
+      "zh-TW": "太平山國家森林遊樂區",
+      "en": "Taipingshan National Forest Recreation Area",
+      "ja": "太平山国家森林遊楽区"
+    },
+    "lat": 24.497724,
+    "lon": 121.535032,
+    "precision": "region",
+    "county": "宜蘭縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10941333",
+    "secondSourceUrl": "https://www.openstreetmap.org/node/11664898389",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/宜蘭縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/台灣聲景",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "qingshui-cliff",
+    "name": {
+      "zh-TW": "清水斷崖",
+      "en": "Qingshui Cliff",
+      "ja": "清水断崖"
+    },
+    "lat": 24.2188,
+    "lon": 121.6932,
+    "precision": "region",
+    "county": "花蓮縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5101041",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376550000A_001176",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/清水斷崖",
+        "role": "subject"
+      },
+      {
+        "key": "People/齊柏林",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "qixingtan",
+    "name": {
+      "zh-TW": "七星潭",
+      "en": "Qixingtan Beach",
+      "ja": "七星潭"
+    },
+    "lat": 24.0329,
+    "lon": 121.628,
+    "precision": "area",
+    "county": "花蓮縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q16890300",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376550000A_001190",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/花蓮縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "taroko-national-park",
+    "name": {
+      "zh-TW": "太魯閣國家公園（遊客中心）",
+      "en": "Taroko National Park (Visitor Center)",
+      "ja": "太魯閣国家公園（ビジターセンター）"
+    },
+    "lat": 24.15831,
+    "lon": 121.62121,
+    "precision": "region",
+    "county": "花蓮縣",
+    "sourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376550000A_009396",
+    "secondSourceUrl": "https://www.openstreetmap.org/relation/19464894",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/花蓮縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/太魯閣族",
+        "role": "mentioned"
+      },
+      {
+        "key": "Nature/台灣國家公園",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "baxian-caves",
+    "name": {
+      "zh-TW": "八仙洞",
+      "en": "Baxian Caves",
+      "ja": "八仙洞"
+    },
+    "lat": 23.396389,
+    "lon": 121.476944,
+    "precision": "area",
+    "county": "台東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q4866817",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010100H_000037",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/史前時代與原住民",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "beinan-site-park",
+    "name": {
+      "zh-TW": "卑南遺址公園",
+      "en": "Beinan Site Park",
+      "ja": "卑南遺跡公園"
+    },
+    "lat": 22.7942,
+    "lon": 121.116,
+    "precision": "area",
+    "county": "台東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10906040",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376540000A_000304",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/台東縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/群島思維",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "green-island-human-rights-park",
+    "name": {
+      "zh-TW": "白色恐怖綠島紀念園區",
+      "en": "Green Island White Terror Memorial Park",
+      "ja": "白色テロ緑島紀念園区"
+    },
+    "lat": 22.6754,
+    "lon": 121.494,
+    "precision": "area",
+    "county": "台東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q16878421",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010100H_000101",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/新生訓導處",
+        "role": "subject"
+      },
+      {
+        "key": "History/綠島監獄",
+        "role": "subject"
+      },
+      {
+        "key": "History/國家人權博物館",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/柏楊",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/郭廷亮",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "nmp-taitung",
+    "name": {
+      "zh-TW": "國立臺灣史前文化博物館",
+      "en": "National Museum of Prehistory",
+      "ja": "国立台湾史前文化博物館"
+    },
+    "lat": 22.760278,
+    "lon": 121.091667,
+    "precision": "point",
+    "county": "台東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q1540258",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376540000A_000309",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/台東縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "orchid-island",
+    "name": {
+      "zh-TW": "蘭嶼",
+      "en": "Orchid Island",
+      "ja": "蘭嶼"
+    },
+    "lat": 22.05,
+    "lon": 121.533333,
+    "precision": "region",
+    "county": "台東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q701647",
+    "secondSourceUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0001123&id=650",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Nature/蘭嶼生態系",
+        "role": "subject"
+      },
+      {
+        "key": "Culture/拼板舟",
+        "role": "mentioned"
+      },
+      {
+        "key": "Food/飛魚",
+        "role": "mentioned"
+      },
+      {
+        "key": "History/蘭嶼核廢料",
+        "role": "mentioned"
+      },
+      {
+        "key": "People/陳建年",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "zhiben-hot-spring",
+    "name": {
+      "zh-TW": "知本溫泉",
+      "en": "Zhiben Hot Spring",
+      "ja": "知本温泉"
+    },
+    "lat": 22.692857,
+    "lon": 121.020042,
+    "precision": "area",
+    "county": "台東縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q698236",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_376540000A_000284",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/台灣溫泉地景",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "erkan-village",
+    "name": {
+      "zh-TW": "二崁聚落",
+      "en": "Erkan Village",
+      "ja": "二崁集落"
+    },
+    "lat": 23.60473,
+    "lon": 119.51872,
+    "precision": "area",
+    "county": "澎湖縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q73352850",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000116",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/澎湖縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "fengguiwei-fort",
+    "name": {
+      "zh-TW": "風櫃尾荷蘭城堡遺址",
+      "en": "Fengguiwei Fort Site",
+      "ja": "風櫃尾オランダ城塞跡"
+    },
+    "lat": 23.553405,
+    "lon": 119.548187,
+    "precision": "area",
+    "county": "澎湖縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q30947483",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000097",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/澎湖縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "four-eyed-well",
+    "name": {
+      "zh-TW": "四眼井",
+      "en": "Four-eyed Well",
+      "ja": "四眼井"
+    },
+    "lat": 23.565139,
+    "lon": 119.565,
+    "precision": "point",
+    "county": "澎湖縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q10925217",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000085",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/澎湖縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "penghu-great-bridge",
+    "name": {
+      "zh-TW": "澎湖跨海大橋",
+      "en": "Penghu Great Bridge",
+      "ja": "澎湖跨海大橋"
+    },
+    "lat": 23.65,
+    "lon": 119.547,
+    "precision": "area",
+    "county": "澎湖縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q717624",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000112",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/澎湖縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "penghu-mazu-temple",
+    "name": {
+      "zh-TW": "澎湖天后宮",
+      "en": "Penghu Mazu Temple",
+      "ja": "澎湖天后宮"
+    },
+    "lat": 23.564832,
+    "lon": 119.563924,
+    "precision": "point",
+    "county": "澎湖縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15904328",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000082",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/澎湖縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/澎湖民俗文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "twin-heart-stone-weir",
+    "name": {
+      "zh-TW": "雙心石滬",
+      "en": "Twin-Heart Stone Weir",
+      "ja": "双心石滬"
+    },
+    "lat": 23.220223,
+    "lon": 119.44698,
+    "precision": "area",
+    "county": "澎湖縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5299574",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010200H_000129",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/澎湖縣",
+        "role": "mentioned"
+      },
+      {
+        "key": "Culture/澎湖民俗文化",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "guningtou-museum",
+    "name": {
+      "zh-TW": "古寧頭戰史館",
+      "en": "Guningtou Battle Museum",
+      "ja": "古寧頭戦史館"
+    },
+    "lat": 24.483,
+    "lon": 118.321,
+    "precision": "point",
+    "county": "金門縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q5618827",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_000533",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/金門縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "juguang-tower",
+    "name": {
+      "zh-TW": "莒光樓",
+      "en": "Juguang Tower",
+      "ja": "莒光楼"
+    },
+    "lat": 24.425,
+    "lon": 118.319,
+    "precision": "point",
+    "county": "金門縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q8291305",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_000389",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Culture/台灣郵票",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "kinmen-distillery",
+    "name": {
+      "zh-TW": "金門酒廠",
+      "en": "Kinmen Distillery",
+      "ja": "金門酒廠"
+    },
+    "lat": 24.432,
+    "lon": 118.343,
+    "precision": "point",
+    "county": "金門縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15934634",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_001342",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Food/金門高粱",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/金門縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "museum-823",
+    "name": {
+      "zh-TW": "八二三戰史館",
+      "en": "August 23 Artillery Battle Museum",
+      "ja": "八二三戦史館"
+    },
+    "lat": 24.443056,
+    "lon": 118.4325,
+    "precision": "point",
+    "county": "金門縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q15193982",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_000538",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "History/823砲戰",
+        "role": "mentioned"
+      },
+      {
+        "key": "Geography/金門縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "zhaishan-tunnel",
+    "name": {
+      "zh-TW": "翟山坑道",
+      "en": "Zhaishan Tunnel",
+      "ja": "翟山坑道"
+    },
+    "lat": 24.390306,
+    "lon": 118.320778,
+    "precision": "point",
+    "county": "金門縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q17006334",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_371020000A_001337",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/金門縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "dapu-inscription",
+    "name": {
+      "zh-TW": "大埔石刻",
+      "en": "Dapu Inscription",
+      "ja": "大埔石刻"
+    },
+    "lat": 25.950262,
+    "lon": 119.962912,
+    "precision": "point",
+    "county": "連江縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q106946694",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010500H_002756",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/連江縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "qinbi-village",
+    "name": {
+      "zh-TW": "芹壁聚落",
+      "en": "Qinbi Village",
+      "ja": "芹壁集落"
+    },
+    "lat": 26.22283,
+    "lon": 119.98142,
+    "precision": "area",
+    "county": "連江縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q18658268",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010500H_002711",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Geography/連江縣",
+        "role": "mentioned"
+      }
+    ]
+  },
+  {
+    "id": "tunnel-88",
+    "name": {
+      "zh-TW": "八八坑道",
+      "en": "Tunnel 88",
+      "ja": "八八坑道"
+    },
+    "lat": 26.160306,
+    "lon": 119.95325,
+    "precision": "point",
+    "county": "連江縣",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q30624183",
+    "secondSourceUrl": "https://media.taiwan.net.tw/XMLReleaseAll_public/v2.0/Zh_tw/Attraction-json.zip#Attraction_A15010500H_002721",
+    "verifiedAt": "2026-12-24",
+    "status": "open",
+    "articles": [
+      {
+        "key": "Art/馬祖國際藝術島",
+        "role": "mentioned"
+      }
+    ]
+  }
+]
