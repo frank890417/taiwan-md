@@ -1,9 +1,9 @@
 {
-  "_generated": "2026-12-24T06:42:47+08:00",
+  "_generated": "2026-12-25T06:05:00+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 176,
-    "articles": 78,
+    "spores": 177,
+    "articles": 79,
     "withMetrics": 165
   },
   "spores": [
@@ -10956,6 +10956,26 @@
       },
       "metricsAsOf": null,
       "history": []
+    },
+    {
+      "id": 187,
+      "slug": "聖嬰與台灣的冬天",
+      "articlePath": "knowledge/Nature/聖嬰與台灣的冬天.md",
+      "articleUrl": "/nature/聖嬰與台灣的冬天/",
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-24",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
+      "template": "B 冷知識型",
+      "metrics": {
+        "views": null,
+        "likes": null,
+        "reposts": null,
+        "comments": null,
+        "shares": null
+      },
+      "metricsAsOf": null,
+      "history": []
     }
   ],
   "byArticle": {
@@ -11010,6 +11030,7 @@
     "科技園區發展": [109, 110],
     "端午節": [146, 147],
     "紀懷新": [152, 153],
+    "聖嬰與台灣的冬天": [187],
     "聶永真": [66, 67],
     "臺灣前途決議文": [76, 77],
     "臺灣漫遊錄": [84, 85],
