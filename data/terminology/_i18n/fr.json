@@ -2569,6 +2569,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "fenêtre de contexte",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "Commencer le travail",
     "glossHash": "eb342ba8d9aa",
@@ -5378,6 +5383,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "grand modèle de langage (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "ordinateur de grande taille",
     "glossHash": "6a830dba2179",
@@ -7481,6 +7491,11 @@
     "origin": "Différenciation de la traduction de « push notification » : Taïwan utilise 「推播通知」（推播）, tandis que la Chine utilise 「推送」（消息推送）. La localisation des interfaces mobiles à Taïwan (versions chinoises traditionnelles d'Apple et Google) a fixé le terme sur 「推播」, alors que les applications chinoises et les interfaces en chinois simplifié utilisent 「推送」. Les utilisateurs taïwanais utilisant des applications chinoises (Xiaohongshu, Douyin) verront 「推送」 dans les pages de paramètres.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "inférence de modèle IA (traitement de nouvelles entrées)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "décharge publique",
     "glossHash": "ab3bcafdf999",
@@ -7636,6 +7651,11 @@
     "origin": "Avoir les capacités suffisantes pour utiliser une certaine fonction.",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "machine à vecteurs de support (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "Agir librement sans aucune contrainte.",
     "glossHash": "805d6a639025",
@@ -7680,6 +7700,11 @@
   "整合裝置電路": {
     "gloss": "circuit intégré",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "jumeau numérique",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11819,6 +11844,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "reconnaissance de la parole",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "idée fausse / concept erroné",
     "glossHash": "b228dc38bf57",
@@ -12142,6 +12172,11 @@
   "資料鏈結": {
     "gloss": "Lien de données",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "ensemble de données",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12539,6 +12574,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "apprentissage par transfert",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12816,6 +12856,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "réseau de neurones récurrents",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "à distance",
     "glossHash": "65c9022ead55",
@@ -12899,6 +12944,11 @@
     "notes": "Une extension de la formule de création de mots « N+感 » (mots de même type : 鬆弛感, 活人感). Ce terme figurait dans le classement des mots populaires du premier semestre 2026 sur Xiaohongshu et a été retenu pour observation.",
     "origin": "L'un des mots populaires de l'année 2026 sur Xiaohongshu en Chine. Il désigne une attitude sociale consistant à refuser que les autres (particulièrement les aînés de la famille) franchissent les limites et interfèrent dans la vie personnelle. Il est souvent discuté en lien avec les conflits intergénérationnels au sein de la famille (comme être forcé de répondre à des questions sur ses projets de vie lors du Nouvel An). Le concept à Taïwan est proche de 「界線」(limite) ou 「分寸」(mesure/modération), mais en tant que locution fixe, il n'est pas encore couramment utilisé sur le réseau Internet à Taïwan.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "calcul en périphérie",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "statistique marginale",

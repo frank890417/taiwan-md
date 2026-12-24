@@ -2648,6 +2648,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "janela de contexto",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "começar o turno de trabalho",
     "glossHash": "eb342ba8d9aa",
@@ -5461,6 +5466,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "modelo de linguagem de grande escala (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "computador de grande porte",
     "glossHash": "6a830dba2179",
@@ -7573,6 +7583,11 @@
     "origin": "Divergência na tradução de 'push notification': Taiwan traduz como 「推播通知」 (推播), enquanto a China traduz como 「推送」 (消息推送). A localização das interfaces de celulares em Taiwan (versões em chinês tradicional da Apple e Google) estabeleceu 「推播」 como padrão, enquanto aplicativos da China e interfaces em chinês simplificado utilizam 「推送」. Usuários em Taiwan que utilizam aplicativos da China (como Xiaohongshu ou Douyin) verão 「推送」 nas páginas de configuração.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "inferência de modelo de IA (processamento de entradas)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "aterro sanitário",
     "glossHash": "ab3bcafdf999",
@@ -7728,6 +7743,11 @@
     "origin": "Ter capacidade suficiente para usar uma determinada função.",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "máquina de vetores de suporte (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "agir livremente sem restrições",
     "glossHash": "805d6a639025",
@@ -7772,6 +7792,11 @@
   "整合裝置電路": {
     "gloss": "circuito integrado",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "gêmeo digital",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11941,6 +11966,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "Reconhecimento de fala.",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "conceito errado ou equívoco",
     "glossHash": "b228dc38bf57",
@@ -12264,6 +12294,11 @@
   "資料鏈結": {
     "gloss": "link de dados",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "Conjunto de dados.",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12661,6 +12696,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "Aprendizado por transferência.",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12938,6 +12978,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "Rede neural recorrente.",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "remoto",
     "glossHash": "65c9022ead55",
@@ -13021,6 +13066,11 @@
     "notes": "Uma extensão da fórmula de criação de palavras 「N＋感」 (modelos semelhantes: 鬆弛感, 活人感), listada no ranking de termos populares do Xiaohongshu no primeiro semestre de 2026, incluída para observação.",
     "origin": "Um dos termos populares de 2026 no Xiaohongshu na China, refere-se a uma atitude social de recusar a interferência de outros (especialmente membros mais velhos da família) na vida pessoal, frequentemente discutido em conjunto com temas de conflitos geracionais familiares (como ser pressionado sobre planos de vida durante o Ano Novo). O conceito em Taiwan é próximo a 「界線」(limite) e 「分寸」(medida/moderação), mas, como expressão fixa, ainda não é amplamente utilizada na internet em Taiwan.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "Computação de borda.",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "estatística marginal",

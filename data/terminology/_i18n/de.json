@@ -2572,6 +2572,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "Kontextfenster",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "Beginn der Schichtarbeit",
     "glossHash": "eb342ba8d9aa",
@@ -5376,6 +5381,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "Großes Sprachmodell (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "Mainframe-Computer",
     "glossHash": "6a830dba2179",
@@ -7482,6 +7492,11 @@
     "origin": "Übersetzungsunterscheidung für „push notification“: Taiwan übersetzt es als 「推播通知」（推播）, China übersetzt es als 「推送」（消息推送）. Die Lokalisierung der Benutzeroberflächen von Mobiltelefonen in Taiwan (traditionelle chinesische Versionen von Apple und Google) hat sich auf 「推播\" festgelegt, während Apps in China und Benutzeroberflächen in vereinfachtem Chinesisch 「推送\" verwenden. Nutzer in Taiwan, die chinesische Apps (wie Xiaohongshu oder Douyin) verwenden, sehen in den Einstellungsseiten 「推送\".",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "KI-Modell-Inferenz (Verarbeitung neuer Eingaben nach dem Training)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "Deponie",
     "glossHash": "ab3bcafdf999",
@@ -7637,6 +7652,11 @@
     "origin": "Die Fähigkeit, eine bestimmte Funktion zu nutzen.",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "Support Vector Machine (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "Sich frei ausleben oder ungehemmt sein",
     "glossHash": "805d6a639025",
@@ -7678,6 +7698,11 @@
   "整合裝置電路": {
     "gloss": "Integrierter Schaltkreis (IC).",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "Digitaler Zwilling",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11829,6 +11854,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "Spracherkennung.",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "Fehlschluss oder falsches Konzept",
     "glossHash": "b228dc38bf57",
@@ -12149,6 +12179,11 @@
   "資料鏈結": {
     "gloss": "Data Link",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "Datensatz.",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12546,6 +12581,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "Transfer Learning.",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Simbabwe",
     "glossHash": "e277ced0b907",
@@ -12823,6 +12863,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "Rekurrentes neuronales Netz.",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "Remote",
     "glossHash": "65c9022ead55",
@@ -12906,6 +12951,11 @@
     "notes": "Eine Erweiterung der Wortbildung „N+感“ (ähnliche Begriffe: 鬆弛感, 活人感). Es gehörte zu den Trendwörtern auf Xiaohongshu im ersten Halbjahr 2022 und wurde zur Beobachtung aufgenommen.",
     "origin": "Eines der Trendwörter von Xiaohongshu in China für das Jahr 2026. Es beschreibt eine soziale Einstellung, bei der man die Grenzüberschreitungen anderer (insbesondere von Familienälteren) in das Privatleben ablehnt. Es wird oft im Zusammenhang mit Generationenkonflikten in der Familie diskutiert (z. B. wenn man zum Beispiel während des Neujahrsfestes zu persönlichen Lebensentscheidungen befragt). Das Konzept in Taiwan kommt 「界線」(Grenze) oder 「分寸」(Maß/Taktgefühl) nahe, aber als fester Begriff ist es im taiwanischen Internet noch nicht weit verbreitet.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "Edge Computing.",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "Marginale Statistik",

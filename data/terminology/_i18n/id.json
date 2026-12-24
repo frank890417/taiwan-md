@@ -2618,6 +2618,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "jendela konteks",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "mulai bekerja di lokasi",
     "glossHash": "eb342ba8d9aa",
@@ -5428,6 +5433,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "model bahasa besar (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "komputer mainframe",
     "glossHash": "6a830dba2179",
@@ -7527,6 +7537,11 @@
     "origin": "Pembagian terjemahan untuk 'push notification': Taiwan menerjemahkannya sebagai 「推播通知」（推播）, Tiongkok menerjemahkannya sebagai 「推送」（消息推送）. Lokalisasi antarmuka ponsel di Taiwan (versi Bahasa Mandarin Tradisional Apple, Google) menetapkan 「推播」, sedangkan aplikasi Tiongkok dan antarmuka Bahasa Mandarin Sederhana menggunakan 「推送」. Pengguna di Taiwan yang menggunakan aplikasi Tiongkok (Xiaohongshu, Douyin) akan melihat 「推送」 di halaman pengaturan.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "inferensi model AI (memproses masukan baru)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "tempat pembuangan akhir",
     "glossHash": "ab3bcafdf999",
@@ -7682,6 +7697,11 @@
     "origin": "Memiliki kemampuan yang cukup untuk menggunakan fungsi tertentu.",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "support vector machine (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "melakukan apa yang diinginkan tanpa batasan",
     "glossHash": "805d6a639025",
@@ -7726,6 +7746,11 @@
   "整合裝置電路": {
     "gloss": "sirkuit terpadu",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "kembaran digital",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11872,6 +11897,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "pengenalan suara",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "kesalahpahaman atau konsep yang salah",
     "glossHash": "b228dc38bf57",
@@ -12191,6 +12221,11 @@
   "資料鏈結": {
     "gloss": "data link",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "kumpulan data",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12588,6 +12623,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "pembelajaran transfer",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12865,6 +12905,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "jaringan saraf berulang",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "jarak jauh",
     "glossHash": "65c9022ead55",
@@ -12948,6 +12993,11 @@
     "notes": "Perluasan dari rumus pembentukan kata 「N＋感」 (tipe yang sama: 鬆弛感, 活人感), termasuk dalam daftar kata populer Xiaohongshu paruh pertama 2026, dan dimasukkan ke dalam pengamatan.",
     "origin": "Salah satu kata populer tahun 2026 di Xiaohongshu Tiongkok, merujuk pada sikap sosial untuk menolak campur tangan orang lain (terutama orang tua di keluarga) yang melampaui batas dalam kehidupan pribadi, sering dibahas bersamaan dengan topik konflik antar generasi dalam keluarga (seperti dipaksa ditanya tentang rencana masa depan saat Tahun Baru). Konsep di Taiwan mendekati 「界線」(batas) dan 「分寸」(batasan/ukuran), namun sebagai frasa tetap, istilah tersebut belum umum digunakan di internet Taiwan.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "komputasi tepi",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "statistik marjinal",

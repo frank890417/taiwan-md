@@ -2606,6 +2606,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "ventana de contexto",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "Empezar el turno de trabajo",
     "glossHash": "eb342ba8d9aa",
@@ -5416,6 +5421,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "modelo de lenguaje de gran tamaño (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "computadora de gran tamaño",
     "glossHash": "6a830dba2179",
@@ -7528,6 +7538,11 @@
     "origin": "Divergencia en la traducción de 'push notification': Taiwán traduce como 「推播通知」（推播）, mientras que China traduce como 「推送」（消息推送）. La localización de las interfaces de teléfonos móviles en Taiwán (versiones en chino tradicional de Apple y Google) ha fijado el término 「推播」, mientras que las aplicaciones chinas y las interfaces en chino simplificado utilizan 「推送」. Los usuarios de Taiwán que utilizan aplicaciones chinas (como Xiaohongshu o Douyin) verán 「推送」 en las páginas de configuración.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "Inferencia de modelos de IA (procesar entradas).",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "Vertedero.",
     "glossHash": "ab3bcafdf999",
@@ -7683,6 +7698,11 @@
     "origin": "Tener la capacidad suficiente para utilizar una función determinada.",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "máquina de vectores de soporte (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "actuar libremente sin restricciones",
     "glossHash": "805d6a639025",
@@ -7727,6 +7747,11 @@
   "整合裝置電路": {
     "gloss": "circuito integrado",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "gemelo digital",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11890,6 +11915,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "reconocimiento de voz",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "concepto erróneo",
     "glossHash": "b228dc38bf57",
@@ -12213,6 +12243,11 @@
   "資料鏈結": {
     "gloss": "Enlace de datos",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "conjunto de datos",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12610,6 +12645,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "aprendizaje por transferencia",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabue.",
     "glossHash": "e277ced0b907",
@@ -12887,6 +12927,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "red neuronal recurrente",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "remoto",
     "glossHash": "65c9022ead55",
@@ -12970,6 +13015,11 @@
     "notes": "Extensión de la fórmula de creación de palabras 「N＋感」 (términos similares: 鬆弛感, 活人感). Es una de las palabras de moda en Xiaohongshu para la primera mitad de 2026 y ha sido incluida en la lista de observación.",
     "origin": "Una de las palabras de moda de 2026 en Xiaohongshu en China. Se refiere a la actitud social de rechazar que otros (especialmente los mayores de la familia) crucen los límites e interfieran en la vida personal, y suele discutirse junto con temas de conflictos generacionales en el hogar (como ser interrogado sobre planes de vida durante el Año Nuevo). El concepto en Taiwán es cercano a 「界線」 o 「分寸」, pero como frase fija aún no se utiliza de forma común en la red en Taiwán.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "computación en el borde",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "Estadística marginal",

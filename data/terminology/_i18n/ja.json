@@ -2639,6 +2639,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "コンテキストウィンドウ",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "Starting work / On duty",
     "glossHash": "eb342ba8d9aa",
@@ -5435,6 +5440,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "大規模言語モデル (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "メインフレーム（大型コンピュータ）",
     "glossHash": "6a830dba2179",
@@ -7550,6 +7560,11 @@
     "origin": "push notificationの翻訳の分岐：台湾では「推播通知」（推播）と訳し、中国では「推送」（消息推送）と訳します。台湾のスマートフォンインターフェース（Apple、Googleの繁体字中国語版）では「推播」と定着しており、中国のアプリや簡体字インターフェースでは「推送」が使われます。中国のアプリ（小紅書、抖音）を使用する台湾のユーザーは、設定ページで「推送」を目にすることがあります。",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "AIモデルの推論（学習後の入力処理）",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "掩埋場（埋め立て地）",
     "glossHash": "ab3bcafdf999",
@@ -7705,6 +7720,11 @@
     "origin": "ある機能を使用するのに十分な能力があること。",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "サポートベクターマシン (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "我を解放する、自由に振る舞う",
     "glossHash": "805d6a639025",
@@ -7749,6 +7769,11 @@
   "整合裝置電路": {
     "gloss": "集積回路（IC）",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "デジタルツイン",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11909,6 +11934,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "音声認識",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "誤解 / 誤った概念",
     "glossHash": "b228dc38bf57",
@@ -12228,6 +12258,11 @@
   "資料鏈結": {
     "gloss": "データのリンク",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "データセット",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12625,6 +12660,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "転移学習",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "ジンバブエ",
     "glossHash": "e277ced0b907",
@@ -12902,6 +12942,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "回帰型ニューラルネットワーク",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "遠隔、リモート",
     "glossHash": "65c9022ead55",
@@ -12985,6 +13030,11 @@
     "notes": "「N＋感」という造語の公式の拡張（同型：鬆弛感、活人感）。2026年上半期の小紅書（Xiaohongshu）トレンドワードにランクインしており、注視対象としてリストアップ。",
     "origin": "中国の小紅書における2026年度のトレンドワードの一つ。他者（特に家族の年長者）による個人の生活への過度な介入を拒む社交的な態度を指し、家族間の世代間葛藤の話題（例：旧正月に将来の予定について問い詰められる等）と共に議論されることが多い。台湾の概念としては「界線」や「分寸」に近いが、固定フレーズとして台湾のネット上で広く使われている例はまだ見られない。",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "エッジコンピューティング",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "周辺統計量",

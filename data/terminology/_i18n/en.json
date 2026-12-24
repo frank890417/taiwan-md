@@ -2543,6 +2543,11 @@
     "glossHash": "53def90e6ef3",
     "model": "gemma4:12b"
   },
+  "上下文視窗": {
+    "gloss": "context window",
+    "glossHash": "933dd67ab4fd",
+    "model": "gemma4:12b"
+  },
   "上崗": {
     "gloss": "starting work",
     "glossHash": "eb342ba8d9aa",
@@ -5339,6 +5344,11 @@
     "glossHash": "a9677c4f2e9f",
     "model": "gemma4:12b"
   },
+  "大型語言模型": {
+    "gloss": "large language model (LLM)",
+    "glossHash": "852d197d7a2d",
+    "model": "gemma4:12b"
+  },
   "大型電腦": {
     "gloss": "mainframe computer",
     "glossHash": "6a830dba2179",
@@ -7422,6 +7432,11 @@
     "origin": "Translation divergence for 'push notification': Taiwan translates it as 「推播通知」 (push notification), while China translates it as 「推送」 (push message). Taiwan mobile interfaces (Traditional Chinese versions of Apple and Google) have standardized on 「推播」, while Chinese apps and Simplified Chinese interfaces use 「推送」. Taiwanese users who use Chinese apps (such as Xiaohongshu or Douyin) will see 「推送」 in the settings pages.",
     "textHash": "06e39d9ebef2"
   },
+  "推論": {
+    "gloss": "AI model inference (processing new inputs)",
+    "glossHash": "141a34c8a937",
+    "model": "gemma4:12b"
+  },
   "掩埋場": {
     "gloss": "landfill",
     "glossHash": "ab3bcafdf999",
@@ -7577,6 +7592,11 @@
     "origin": "Having sufficient capability to use a certain function.",
     "textHash": "da29f99fe9d0"
   },
+  "支援向量機": {
+    "gloss": "support vector machine (SVM)",
+    "glossHash": "013f1fcfbe20",
+    "model": "gemma4:12b"
+  },
   "放飛自我": {
     "gloss": "acting freely / uninhibited / doing as one pleases",
     "glossHash": "805d6a639025",
@@ -7621,6 +7641,11 @@
   "整合裝置電路": {
     "gloss": "integrated circuit (IC)",
     "glossHash": "d9ec5c362d04",
+    "model": "gemma4:12b"
+  },
+  "數位分身": {
+    "gloss": "digital twin",
+    "glossHash": "098501975f15",
     "model": "gemma4:12b"
   },
   "數位化": {
@@ -11778,6 +11803,11 @@
     "glossHash": "1a6d3ac6d5c1",
     "model": "gemma4:12b"
   },
+  "語音辨識": {
+    "gloss": "speech recognition",
+    "glossHash": "3bb6095af9f4",
+    "model": "gemma4:12b"
+  },
   "誤區": {
     "gloss": "misconception",
     "glossHash": "b228dc38bf57",
@@ -12098,6 +12128,11 @@
   "資料鏈結": {
     "gloss": "data link",
     "glossHash": "013c3258106e",
+    "model": "gemma4:12b"
+  },
+  "資料集": {
+    "gloss": "dataset",
+    "glossHash": "ba7b13a170f5",
     "model": "gemma4:12b"
   },
   "資本額": {
@@ -12495,6 +12530,11 @@
     "glossHash": "b67d33a326f8",
     "model": "gemma4:12b"
   },
+  "轉移學習": {
+    "gloss": "transfer learning",
+    "glossHash": "5e846f24d1ac",
+    "model": "gemma4:12b"
+  },
   "辛巴威": {
     "gloss": "Zimbabwe",
     "glossHash": "e277ced0b907",
@@ -12772,6 +12812,11 @@
     "glossHash": "932a742bdb6b",
     "model": "gemma4:12b"
   },
+  "遞迴神經網路": {
+    "gloss": "recurrent neural network (RNN)",
+    "glossHash": "ce4aa68ba140",
+    "model": "gemma4:12b"
+  },
   "遠端": {
     "gloss": "remote",
     "glossHash": "65c9022ead55",
@@ -12855,6 +12900,11 @@
     "notes": "An extension of the \"N+感\" (N + sense) word-formation formula (similar terms: 「鬆弛感」(sense of relaxation), 「活人感」(sense of being a real person)). It was listed on the Xiaohongshu hot words list for the first half of 2026 and is included for observation.",
     "origin": "One of the 2026 annual hot words on Xiaohongshu in China. It refers to a social attitude of refusing others (especially family elders) from crossing boundaries to interfere in one's personal life, and is often discussed alongside topics of intergenerational family conflict (such as being pressured about life milestones during Lunar New Year). The concept is similar to 「界線」(boundaries) or 「分寸」(sense of propriety/moderation) in Taiwan, but as a fixed phrase, it is not yet commonly used on Taiwanese social media.",
     "textHash": "09d461a5f749"
+  },
+  "邊緣運算": {
+    "gloss": "edge computing",
+    "glossHash": "e621bf8f6965",
+    "model": "gemma4:12b"
   },
   "邊際統計量": {
     "gloss": "marginal statistics",
