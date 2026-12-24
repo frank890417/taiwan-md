@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T07:32:28+08:00",
-    "zhCommitHead": "d3e68bcc23",
+    "lastUpdated": "2026-12-25T07:51:54+08:00",
+    "zhCommitHead": "36777f403e",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1228,
-        "stale": 33,
+        "fresh": 1229,
+        "stale": 32,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -27513,8 +27513,8 @@
           "sourceContentHash": "sha256:724b8cc229be578b",
           "sourceBodyHash": "sha256:6abe49a5ad48328e",
           "translatedAt": "2026-12-24T21:47:53.304583+00:00",
-          "translationLastCommit": "4cf29657",
-          "translationLastModified": "2026-11-19T14:08:19+08:00",
+          "translationLastCommit": "36777f40",
+          "translationLastModified": "2026-12-25T07:32:29+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 49530,
@@ -74089,19 +74089,19 @@
         "de": {
           "path": "de/Society/taiwan-nuclear-debate.md",
           "translatedFrom": "Society/台灣與核能的討論.md",
-          "sourceCommitSha": "47bf890f8c",
-          "sourceContentHash": "sha256:d55f1999b7d617ed",
-          "sourceBodyHash": "sha256:583eba1885d17bb8",
-          "translatedAt": "2026-12-04T23:45:19.518679+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:147407ceb406fcdd",
+          "sourceBodyHash": "sha256:7222edec6e1ea830",
+          "translatedAt": "2026-12-24T23:32:53.251726+00:00",
           "translationLastCommit": "0399e241",
           "translationLastModified": "2026-12-05T09:36:07+08:00",
           "inferred": false,
-          "footnoteDefs": 72,
-          "bytes": 105378,
+          "footnoteDefs": 85,
+          "bytes": 117902,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (85→72)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -134287,11 +134287,11 @@
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
           "translatedAt": "2026-12-25T05:31:19+08:00",
-          "translationLastCommit": "2b9f6bc0",
-          "translationLastModified": "2026-12-23T20:40:30+08:00",
+          "translationLastCommit": "36777f40",
+          "translationLastModified": "2026-12-25T07:32:29+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 24427,
+          "bytes": 24428,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "metadata-stale",
