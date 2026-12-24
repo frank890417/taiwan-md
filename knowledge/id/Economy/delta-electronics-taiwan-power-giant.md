@@ -100,7 +100,7 @@ Pada Maret 2021, Delta mengumumkan keanggotaannya dalam RE100, berjanji untuk me
 
 > **📊 Sumber Data**
 > Menurut laporan CSR@Tianxia, biaya karbon yang dikumpulkan juga digunakan Delta untuk berinvestasi dalam energi terbarukan.
-> Sebuah anak perusahaan menerima tagihan biaya karbon pada tahun 2021 dan menemukan jumlahnya melebihi perkiraan, sehingga memutuskan untuk mengajukan investasi lebih dari NT$20 juta dalam proyek pengurangan emisi; emisi tahun berikutnya berkurang 38%, dan biaya karbon selanjutnya menurun drastis[^16].
+> Sebuah anak perusahaan menerima tagihan biaya karbon pada tahun 2021 dan menemukan jumlahnya melebihi perkiraan, sehingga memutuskan untuk mengajukan investasi lebih dari US$20 juta dalam proyek pengurangan emisi; emisi tahun berikutnya berkurang 38%, dan biaya karbon selanjutnya menurun drastis[^16].
 
 Menurut estimasi Energy Innovation, setiap peningkatan 1% efisiensi catu daya server dapat menghemat sekitar 1 megawatt per pusat data[^17]. Ini bukan nasihat moral, melainkan matematika—di era kenaikan biaya energi global, penghematan energi adalah daya saing.
 
