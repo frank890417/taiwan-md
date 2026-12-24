@@ -2,9 +2,7 @@
 title: 'Les lanternes célestes : signal de paix en 1820, 326 kilogrammes de déchets forestiers en 2019, les mêmes habitants de Pingxi portant deux identités'
 description: "Dans les années 1820, la famille Hu lança la première lanterne céleste depuis Shifenliao pour signaler que tout allait bien. Deux cents ans plus tard, lors de la fête des Lanternes 2019, des bénévoles américains ramassèrent 326 kilogrammes de débris de lanternes le long du chemin de fer de Pingxi en deux heures. Gagner d'un côté, perdre de l'autre, nettoyer en parallèle — le président de l'association des lanternes célestes s'appelle M. Hu, la victime dont la maison a brûlé s'appelle aussi M. Hu, la marchande de 88 ans du vieux quartier, maman Tsai, et Chen Chien-che de l'Alliance pour la protection de la rivière Keelung boivent l'eau du même cours d'eau. En 2025, le règlement d'autonomie a été adopté en troisième lecture. Les habitants de Pingxi explorent la quatrième voie de la transformation festive."
 date: 2026-05-27
-author: 'Taiwan.md Contributors'
 category: 'Culture'
-subcategory: '節慶與禮俗'
 tags:
   [
     'lanternes célestes',
@@ -15,10 +13,16 @@ tags:
     'patrimoine culturel immatériel',
     'transformation festive',
   ]
-readingTime: 18
+subcategory: '節慶與禮俗'
+author: 'Taiwan.md Contributors'
+featured: false
 lastVerified: 2026-05-27
 lastHumanReview: false
-featured: false
+readingTime: 18
+image: '/article-images/culture/pingxi-lantern-festival-2014.webp'
+imageCredit: 'Jirka Matousek / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
 sporeLinks:
   - id: 113
     platform: 'threads'
@@ -28,17 +32,18 @@ sporeLinks:
     platform: 'x'
     date: '2026-06-03'
     url: 'https://x.com/taiwandotmd/status/2061992719715795224'
+rationale:
+  why_this_hook: '從 2019 年美國志工 326 公斤垃圾事件切入，把 200 年弧線拉出來：1820 報平安 → 1988 觀光化 → 2019 環境災難標籤 → 2025 自治條例 → 2026 罰則生效。Hook 不是「天燈很美」也不是「天燈污染」二元，是「同一群平溪人扛兩個身分」D hypothesis。'
+  whats_excluded: '東部 / 中部其他放天燈地點（清境、菁桐溪南、九份）細節 — 平溪是 anchor，他處留給專文；天燈製作 step-by-step 完整工序（職人專業細節對讀者價值低，只在 林國和 anchor 點提及）；天燈圖樣 / 顏色文化符碼（單色五色十色含義不同，留給文化資產專文）；國際媒體 listicle 完整清單（CNN / Discovery / NHK / National Geographic 已 anchor 代表性 2-3 個）。'
+  where_it_hedges: 'Discovery Channel 「世界第二大節慶嘉年華」原始出處不易追溯（多家媒體援引但無 Discovery 原檔），文中用「Discovery 等國際媒體推薦」概括而非引述特定排名。「胡典熾家族 1795 拓墾」一段在 wiki vs havefunday 兩來源年份不一致（1778 vs 1795），文中用「清道光年間」+「胡氏家族」雙錨，不細究具體年份。'
+  whos_pushing_back: '在地產業派天燈協會理事長胡民樹（「外來者以環保之名傷害地方」）；受害者派 72 歲胡維銘（「錢是他們賺，苦是我們受」）；環團派基隆河守護聯盟陳建志（「必須總量管制」）；下一代派十分國小學生（「永續天燈也是天燈」）— 四方都有 footnote 引用。'
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Culture/天燈.md'
-sourceCommitSha: 'be13f045'
-sourceContentHash: 'sha256:f8bd2efe9c0ce5ef'
-sourceBodyHash: 'sha256:1f654961432cc687'
-translatedAt: '2026-06-16T17:20:39Z'
-image: '/article-images/culture/pingxi-lantern-festival-2014.webp'
-imageCredit: 'Jirka Matousek / Wikimedia Commons'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:Pingxi_Sky_Lantern_Festival_2014_in_Taiwan.jpg'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:8470312b4c27dab8'
+sourceBodyHash: 'sha256:b3b8636ace4f1fd0'
+translatedAt: '2026-12-24T00:49:49.345005+00:00'
 ---
 
 > **En 30 secondes :**
@@ -54,19 +59,19 @@ Cette étiquette n'avait pas été apposée au lendemain de la fête des Lantern
 
 Et 326 kilogrammes n'est ni le début ni la fin de cette histoire.
 
-## Les années 1820, une lanterne céleste pour signaler que tout va bien
+## Dans les années 1820, une lanterne pour annoncer que tout allait bien
 
-La lanterne céleste de Pingxi n'est pas la continuation d'un rituel de la fête des Lanternes : c'est l'évolution d'un signal de détente datant de 200 ans.
+Les lanternes de Pingxi ne sont pas le prolongement des rituels de la Fête des Lanternes, mais l'évolution d'un signal de refuge utilisé il y a 200 ans.
 
-Sous le règne de Daoguang de la dynastie Qing, la famille Hu Dian-che, originaire du comté d'Anxi dans la préfecture de Quanzhou, s'installa dans la région de Shifenliao (aujourd'hui le quartier de Shifen, district de Pingxi, Nouveau Taipei) pour défricher les terres. Un document local rapporte que la famille Hu Dian-che traversa le détroit en 1778, ramena une statue de la déesse Mazu en 1788 et construisit un petit temple en pierre en 1790[^6]. Un autre témoignage local indique que en 1795, les quatre frères Hu Dian-che, Hu Dian-xie, Hu Dian-ao et Hu Wen-xun traversèrent le détrait depuis Quanzhou pour s'installer à Shifenliao et cultiver l'indigo (plante tinctoriale), ramenèrent Mazu depuis le Fujian en 1798 et firent venir des pierres de Chine continentale en 1800 pour construire un petit temple en pierre (prédécesseur du temple Cheng-an)[^7] [^8]. Les deux versions divergent sur les dates, mais renvoient au même fait : la famille Hu fut la première à défricher cette vallée pour en faire un lieu d'habitation.
+Sous le règne de l'empereur Daoguang de la dynastie Qing, la famille de Hu Dian-chi, originaire du comté d'Anxi dans la préfecture de Quanzhou, est venue coloniser la région de Shifenliao (actuel village de Shifen, district de Pingxi, ville de New Taipei). Un document local rapporte que la famille de Hu Dian-chi a traversé la mer pour arriver à Taïwan en 1778, qu'elle a accueilli la statue de la déesse Mazu en 1788 et construit un petit temple de pierre en 1790[^6]. Un autre récit local indique qu'en 1795, les quatre frères Hu Dian-chi, Hu Dian-xie, Hu Dian-ao et Hu Wen-xun ont traversé la mer depuis Quanzhou pour coloniser Shifenliao afin d'y cultiver le _daqing_ (une plante produisant un colorant indigo) ; qu'en 1798, ils ont fait venir Mazu du Fujian, et qu'en 1800, ils ont transporté des pierres du continent pour construire le petit temple de pierre (l'ancêtre du temple Cheng'an)[^7] [^8]. Bien que les deux versions divergent sur les dates exactes, elles pointent vers la même réalité : la famille Hu fut la première génération à transformer cette vallée en un établissement humain.
 
-À cette époque, les montagnes du nord de Taiwan étaient infestées de bandits. Chaque fois que les bandits attaquaient, les habitants se réfugiaient dans les montagnes avec leurs familles. **Les hommes valides restés au village lançaient des lanternes célestes pour signaler aux proches dans les montagnes que tout allait bien**[^9]. « Les bandits sont partis, vous pouvez rentrer à la maison » — la première lanterne céleste qui s'éleva au-dessus de Shifenliao n'était pas une prière de bénédiction : les gens du village attendaient que leur famille rentre.
+Il existe plusieurs théories sur l'origine des lanternes dans cette région, l'une d'entre elles étant liée aux bandits : autrefois, des brigands circulaient dans les environs de Shifen, forçant les habitants à se réfugier dans les montagnes. **Une fois les bandits partis, les résidents lançaient des lanternes pour annoncer que tout allait bien, signalant ainsi aux personnes en refuge qu'elles pouvaient redescendre et rentrer chez elles**[^9]. Selon cette version, le fait de faire s'envoler une lanterne signifiait « on peut rentrer à la maison » ; la dimension de prière pour la chance n'est apparue que plus tard.
 
-Cette fonction de signal de détente était liée à la coutume existante de lancer des lanternes célestes dans la région d'origine de Hui'an / Anxi au Fujian (probablement utilisée comme outil de transmission d'informations)[^9].
+Cette fonction de signal de refuge est également liée aux origines géographiques : selon les archives du ministère de l'Intérieur, le lâcher de lanternes était initialement une ancienne coutume des ancêtres de la région de Huian, dans le Fujian[^9].
 
-📝 **Note du commissaire :** Il y a 200 ans, la première signification de la lanterne céleste de Pingxi n'était pas romantique, c'était la survie. L'action de « signaler que tout va bien » a ensuite été simplifiée en « prier pour des bénédictions », mais le lien émotionnel sous-jacent est le même — c'est l'inquiétude pour la sécurité de sa famille. Quand on écrit un vœu, les gens d'aujourd'hui écrivent sur les études, la santé, l'amour, le travail ; en 1820, les hommes valides de la famille Hu écrivaient peut-être simplement « nous sommes toujours là ».
+📝 **Note du commissaire d'exposition :** Il y a 200 ans, la première signification des lanternes de Pingxi n'était pas le romantisme, mais la survie. L'acte d'« annoncer que tout allait bien » a été simplifié par la suite en « prière pour la chance », mais le lien émotionnel profond reste le même : l'inquiétude pour la sécurité de ses proches. Au moment d'écrire des vœux, les gens d'aujourd'hui écrivent pour leurs études, leur santé, leurs relations ou leur travail ; à l'époque, les habitants de Shifenliao voulaient peut-être simplement dire un simple « nous sommes toujours là ».
 
-En 1988 (77e année de la République de Chine), Pingxi organisa pour la première fois une activité de lanternes célestes ouverte au public — avant cela, c'était une coutume purement locale[^9]. En 1998, le nom « fête des lanternes célestes de Pingxi » fut officiellement adopté. En 2008, elle fut inscrite au patrimoine culturel immatériel du Nouveau Taipei[^9].
+En 1988 (an 77 de la République), Pingxi a organisé pour la première fois un événement public autour des lanternes — avant cela, il s'agissait d'une pure coutume locale[^9]. Le nom officiel de « Festival des lanternes de Pingxi » a été proposé en 1998. En 2008, l'événement a été inscrit au patrimoine culturel immatériel de la ville de New Taipei[^9].
 
 ## De la marque « Au sud les feux de Bengale, au nord les lanternes célestes » au pic de l'internationalisation
 
