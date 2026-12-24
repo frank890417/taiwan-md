@@ -13,6 +13,8 @@
  * v1.1 | 2026-04-20
  */
 import fs from 'node:fs';
+import LocalizeSlot from './LocalizeSlot.astro';
+import { getLangFromUrl } from '../i18n/utils';
 import path from 'node:path';
 
 const SUPPORTERS_PATH = path.join(
@@ -74,86 +76,93 @@ function avatarUrl(s: Supporter): string {
   }
   return `https://api.dicebear.com/9.x/initials/svg?seed=${encodeURIComponent(s.display_name)}&backgroundColor=a7c957,8fb85e,6fa28a&fontFamily=sans-serif`;
 }
+
+// 介面字寫中文，其他語言頁由 LocalizeSlot 換；名字與留言是支持者寫的，照原文。
+const lang = getLangFromUrl(Astro.url);
 ---
 
-<div class="supporter-grid-wrapper">
-  {
-    data.supporters.length === 0 ? (
-      <p class="supporter-empty">
-        尚未收到公開顯示的個人支持 — 你可以成為第一位 ✨
-      </p>
-    ) : (
-      <>
-        <p class="supporter-tier-legend">
-          {data.tier_config.map((cfg, i) => (
-            <>
-              {i > 0 && <span class="supporter-legend-sep">·</span>}
-              <span class="supporter-legend-item">
-                <span class="supporter-legend-emoji">{cfg.emoji}</span>
-                {cfg.label}
-                <span class="supporter-legend-desc">（{cfg.desc}）</span>
-              </span>
-            </>
-          ))}
+<LocalizeSlot lang={lang}>
+  <div class="supporter-grid-wrapper">
+    {
+      data.supporters.length === 0 ? (
+        <p class="supporter-empty">
+          尚未收到公開顯示的個人支持 — 你可以成為第一位 ✨
         </p>
-        {grouped.map(({ cfg, members }) => (
-          <section class="supporter-tier-section" data-tier={cfg.id}>
-            <h4 class="supporter-tier-heading">
-              <span class="supporter-tier-emoji">{cfg.emoji}</span>
-              <span class="supporter-tier-name">{cfg.label}</span>
-              <span class="supporter-tier-count">{members.length} 位</span>
-            </h4>
-            <ul class="supporter-grid" role="list">
-              {members.map((s) => (
-                <li class="supporter-card" data-anonymous={s.anonymous}>
-                  <div class="supporter-avatar-wrap">
-                    <img
-                      class="supporter-avatar"
-                      src={avatarUrl(s)}
-                      alt={`${s.display_name} avatar`}
-                      loading="lazy"
-                      width="56"
-                      height="56"
-                    />
-                    {s.active_monthly && (
-                      <span
-                        class="supporter-monthly-badge"
-                        title="每月定額贊助者"
-                        aria-label="每月定額贊助者"
-                      >
-                        ♻︎
-                      </span>
-                    )}
-                  </div>
-                  <div class="supporter-body">
-                    <p class="supporter-name">
-                      {s.display_name}
-                      <span
-                        class="supporter-tier-pill"
-                        title={`${cfg.label} · ${cfg.desc}`}
-                      >
-                        {cfg.emoji}
-                      </span>
-                    </p>
-                    {s.messages.length > 0 && (
-                      <div class="supporter-messages">
-                        {s.messages.map((m) => (
-                          <blockquote class="supporter-bubble">
-                            {m.text}
-                          </blockquote>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
-      </>
-    )
-  }
-</div>
+      ) : (
+        <>
+          <p class="supporter-tier-legend">
+            {data.tier_config.map((cfg, i) => (
+              <>
+                {i > 0 && <span class="supporter-legend-sep">·</span>}
+                <span class="supporter-legend-item">
+                  <span class="supporter-legend-emoji">{cfg.emoji}</span>
+                  {cfg.label}
+                  <span class="supporter-legend-desc">（{cfg.desc}）</span>
+                </span>
+              </>
+            ))}
+          </p>
+          {grouped.map(({ cfg, members }) => (
+            <section class="supporter-tier-section" data-tier={cfg.id}>
+              <h4 class="supporter-tier-heading">
+                <span class="supporter-tier-emoji">{cfg.emoji}</span>
+                <span class="supporter-tier-name">{cfg.label}</span>
+                <span class="supporter-tier-count">{members.length} 位</span>
+              </h4>
+              <ul class="supporter-grid" role="list">
+                {members.map((s) => (
+                  <li class="supporter-card" data-anonymous={s.anonymous}>
+                    <div class="supporter-avatar-wrap">
+                      <img
+                        class="supporter-avatar"
+                        src={avatarUrl(s)}
+                        alt=""
+                        loading="lazy"
+                        width="56"
+                        height="56"
+                      />
+                      {s.active_monthly && (
+                        <span
+                          class="supporter-monthly-badge"
+                          title="每月定額贊助者"
+                          aria-label="每月定額贊助者"
+                        >
+                          ♻︎
+                        </span>
+                      )}
+                    </div>
+                    <div class="supporter-body">
+                      <p class="supporter-name">
+                        <span translate={s.anonymous ? undefined : 'no'}>
+                          {s.display_name}
+                        </span>
+                        <span
+                          class="supporter-tier-pill"
+                          title={`${cfg.label} · ${cfg.desc}`}
+                        >
+                          {cfg.emoji}
+                        </span>
+                      </p>
+                      {s.messages.length > 0 && (
+                        <div class="supporter-messages">
+                          {s.messages.map((m) => (
+                            <blockquote class="supporter-bubble" translate="no">
+                              {m.text}
+                            </blockquote>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </>
+      )
+    }
+  </div>
+</LocalizeSlot>
 
 <style>
   .supporter-grid-wrapper {

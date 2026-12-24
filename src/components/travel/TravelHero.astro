@@ -5,6 +5,7 @@
  * src/data/travel/media.json。三章以外新增章節只要補設定，這裡自動套用。
  * 樣式：src/styles/travel/hero.css。
  */
+import { pickLoc } from '../../i18n/overlay';
 import { iconSvg, icons } from '../../icons/taiwan-icons.mjs';
 import { getChapterMeta, getPhoto } from '../../utils/travel/chapters';
 
@@ -38,7 +39,7 @@ const icon = meta.icon in icons ? iconSvg(meta.icon) : '';
           sizes="100vw"
           width={photo.width}
           height={photo.height}
-          alt={zh ? photo.alt.zh : photo.alt.en}
+          alt={pickLoc(photo.alt, lang)}
           fetchpriority="high"
           decoding="async"
         />

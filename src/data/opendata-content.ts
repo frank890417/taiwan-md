@@ -10,6 +10,7 @@
  * 這個檔案只放 Taiwan.md 的策展判斷：怎麼評估、怎麼組合、對應哪些文章。
  */
 
+import { txTree } from '../i18n/overlay.ts';
 import { OPENDATA_OVERLAYS } from './opendata-overlays';
 
 export type OpendataLang =
@@ -4415,5 +4416,6 @@ export function getOpendataContent(lang: string): OpendataContent {
   if (full) return full;
   const en = OPENDATA_CONTENT.en ?? OPENDATA_CONTENT['zh-TW'];
   const overlay = OPENDATA_OVERLAYS[lang];
-  return overlay ? deepMerge(en, overlay) : en;
+  const base = txTree(en, lang, OPENDATA_CONTENT['zh-TW']);
+  return overlay ? deepMerge(base, overlay) : base;
 }

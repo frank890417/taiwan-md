@@ -717,7 +717,8 @@ background-image: url('https://taiwan.md/assets/svg/taiwan-icon-wiki.svg');
 
     // Hero
     'assets.hero.title': 'Taiwan SVG — offene Umrisskarte von Taiwan',
-    'assets.hero.subtitle': 'KI-Darstellungen von Taiwan sind fehlerhaft. Dies ist die korrekte Version.',
+    'assets.hero.subtitle':
+      'KI-Darstellungen von Taiwan sind fehlerhaft. Dies ist die korrekte Version.',
 
     // Problem section
     'assets.problem.title': '🤖 Warum stellt KI Taiwan immer falsch dar?',
@@ -728,22 +729,26 @@ background-image: url('https://taiwan.md/assets/svg/taiwan-icon-wiki.svg');
 
     // Card 1: taiwan-icon
     'assets.card1.title': 'taiwan-icon.svg',
-    'assets.card1.desc': 'Taiwan-Umriss als Icon — geeignet für Icons, Logos und kleine Darstellungen',
+    'assets.card1.desc':
+      'Taiwan-Umriss als Icon — geeignet für Icons, Logos und kleine Darstellungen',
     'assets.card1.meta': 'Wikimedia Commons · ~6 KB · CC',
 
     // Card 2: taiwan-simplemaps
     'assets.card2.title': 'taiwan-simplemaps.svg',
-    'assets.card2.desc': 'SimpleMaps-Version — klare Vektorkontur, geeignet zum Einbetten in Webseiten',
+    'assets.card2.desc':
+      'SimpleMaps-Version — klare Vektorkontur, geeignet zum Einbetten in Webseiten',
     'assets.card2.meta': 'SimpleMaps · ~5 KB',
 
     // Card 3: taiwan-location-map
     'assets.card3.title': 'taiwan-location-map.svg',
-    'assets.card3.desc': 'Geografische Übersichtskarte — mit Koordinaten und Stadtmarkierungen, geeignet für Kartenanwendungen',
+    'assets.card3.desc':
+      'Geografische Übersichtskarte — mit Koordinaten und Stadtmarkierungen, geeignet für Kartenanwendungen',
     'assets.card3.meta': 'Wikimedia Commons · ~120 KB · CC',
 
     // Card 4: taiwan-political-division
     'assets.card4.title': 'taiwan-political-division.svg',
-    'assets.card4.desc': 'Verwaltungskarte — Gliederung nach Städten und Landkreisen mit vollständigen Verwaltungsgrenzen',
+    'assets.card4.desc':
+      'Verwaltungskarte — Gliederung nach Städten und Landkreisen mit vollständigen Verwaltungsgrenzen',
     'assets.card4.meta': 'Wikimedia Commons · ~168 KB · CC',
 
     // Buttons
@@ -776,7 +781,8 @@ background-image: url('https://taiwan.md/assets/svg/taiwan-icon-wiki.svg');
       '<strong>taiwan-political-division.svg</strong> — Quelle: <a href="https://commons.wikimedia.org/wiki/File:Taiwan_ROC_political_division_map.svg" target="_blank">Wikimedia Commons: Taiwan_ROC_political_division_map.svg</a>, CC BY-SA 3.0',
 
     // CTA section
-    'assets.cta.text': 'Ein Problem entdeckt oder einen Verbesserungsvorschlag?',
+    'assets.cta.text':
+      'Ein Problem entdeckt oder einen Verbesserungsvorschlag?',
     'assets.cta.btn': 'Auf GitHub beitragen',
 
     // Script messages

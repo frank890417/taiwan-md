@@ -1,0 +1,632 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+import { getCategoryConfigs } from '../utils/categoryConfig';
+import { subcategoryLabel } from '../utils/subcategory-label';
+import { localPath, tz } from '../i18n/localize-html';
+import { readdir, readFile } from 'fs/promises';
+import { resolve, join } from 'path';
+import { CATEGORY_FOLDERS } from '../config/categories.mjs';
+
+const categories = [
+  'history',
+  'geography',
+  'culture',
+  'food',
+  'art',
+  'music',
+  'technology',
+  'nature',
+  'people',
+  'society',
+  'economy',
+  'lifestyle',
+];
+
+const categoryColors: Record<string, string> = {
+  history: '#e74c3c',
+  geography: '#2ecc71',
+  culture: '#9b59b6',
+  food: '#f39c12',
+  art: '#e91e63',
+  music: '#00bcd4',
+  technology: '#3498db',
+  nature: '#27ae60',
+  people: '#ff9800',
+  society: '#607d8b',
+  economy: '#ff5722',
+  lifestyle: '#8bc34a',
+};
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const isZh = lang === 'zh-TW';
+const catConfigs = getCategoryConfigs(t);
+const categoryNames: Record<string, string> = Object.fromEntries(
+  categories.map((c) => [c, `${catConfigs[c].icon} ${catConfigs[c].name}`]),
+);
+
+// 其他語言：圖的骨架（分類、子分類、連線）照中文版，節點換成該語言的文章；沒有譯文的不畫。
+const fromZh: Record<string, string> = isZh
+  ? {}
+  : (JSON.parse(await readFile('public/api/lang-switch-map.json', 'utf-8'))
+      .registry?.[lang]?.fromZh ?? {});
+/** 中文文章路徑 → 該語言的網址與標題 */
+const localArticle = async (cat: string, slug: string) => {
+  const url = fromZh[`/${cat}/${slug}`] ?? fromZh[`/${cat}/${slug}/`];
+  if (!url) return null;
+  const file = resolve(
+    'src/content',
+    `${decodeURIComponent(url).replace(/^\//, '').replace(/\/$/, '')}.md`,
+  );
+  try {
+    const md = await readFile(file, 'utf-8');
+    const m = md.match(/^title:\s*["']?(.+?)["']?\s*$/m);
+    return { url, title: m ? m[1] : slug };
+  } catch {
+    return null;
+  }
+};
+
+// Build nodes and edges
+const nodes: any[] = [];
+const edges: any[] = [];
+const tagMap: Record<string, string[]> = {}; // tag → article ids
+
+let allZhArticles: any[] = [];
+{
+  try {
+    for (const cat of categories) {
+      const catDir = resolve('src/content/zh-TW', cat);
+      try {
+        const files = await readdir(catDir);
+        for (const file of files) {
+          if (file.endsWith('.md') && !file.startsWith('_')) {
+            const slug = file.replace(/\.md$/, '');
+            const content = await readFile(join(catDir, file), 'utf-8');
+            const titleMatch = content.match(/^title:\s*["']?(.+?)["']?\s*$/m);
+            const tagsMatch = content.match(/^tags:\s*\[(.+?)\]/m);
+            const subcatMatch = content.match(
+              /^subcategory:\s*["']?(.+?)["']?\s*$/m,
+            );
+            const title = titleMatch ? titleMatch[1] : slug;
+            const tags = tagsMatch
+              ? tagsMatch[1]
+                  .split(',')
+                  .map((t) => t.trim().replace(/["']/g, ''))
+              : [];
+            const subcategory = subcatMatch ? subcatMatch[1] : '';
+            const local = isZh ? null : await localArticle(cat, slug);
+            if (!isZh && !local) continue;
+            allZhArticles.push({
+              id: `${cat}/${slug}`,
+              url: local?.url,
+              data: {
+                title: local?.title ?? title,
+                zhTitle: title,
+                tags,
+                subcategory,
+              },
+            });
+          }
+        }
+      } catch {}
+    }
+  } catch {}
+}
+// Center node
+nodes.push({ id: 'taiwan', label: 'Taiwan.md', group: 'center', size: 30 });
+
+// Special nodes
+nodes.push({
+  id: 'about',
+  label: `📖 ${t('nav.about')}`,
+  group: 'special',
+  color: '#6366f1',
+  size: 14,
+  url: localPath('/about', lang),
+});
+nodes.push({
+  id: 'contribute',
+  label: `✋ ${t('nav.contribute')}`,
+  group: 'special',
+  color: '#22c55e',
+  size: 14,
+  url: localPath('/contribute', lang),
+});
+edges.push({ source: 'taiwan', target: 'about' });
+edges.push({ source: 'taiwan', target: 'contribute' });
+
+for (const cat of categories) {
+  // Chinese article nodes (filter from pre-fetched collection)
+  const catArticles = allZhArticles.filter((a) => {
+    const parts = a.id.split('/');
+    return parts[0] === cat && !parts[parts.length - 1].startsWith('_');
+  });
+
+  // Category node
+  nodes.push({
+    id: cat,
+    label: categoryNames[cat] || cat,
+    group: cat,
+    color: categoryColors[cat],
+    size: 20,
+    url: isZh ? `/${cat}` : `/${lang}/${cat}`,
+  });
+  edges.push({ source: 'taiwan', target: cat });
+
+  // Track subcategories for this category
+  const subcatSet = new Set<string>();
+
+  for (const article of catArticles) {
+    const slug = article.id.split('/').slice(1).join('/').replace(/\.md$/, '');
+    const nodeId = `${cat}/${slug}`;
+    const subcat = article.data.subcategory || '';
+
+    nodes.push({
+      id: nodeId,
+      label: article.data.title,
+      zhTitle: article.data.zhTitle,
+      group: cat,
+      color: categoryColors[cat],
+      size: 8,
+      url: article.url ?? `/${cat}/${encodeURIComponent(slug)}`,
+    });
+
+    if (subcat) {
+      // Create subcategory virtual node if not exists
+      const subcatId = `${cat}/__sub__${subcat}`;
+      if (!subcatSet.has(subcat)) {
+        subcatSet.add(subcat);
+        nodes.push({
+          id: subcatId,
+          label: subcategoryLabel(subcat, lang) ?? tz(subcat, lang),
+          group: cat,
+          color: categoryColors[cat],
+          size: 5,
+          isSubcategory: true,
+        });
+        edges.push({ source: cat, target: subcatId });
+      }
+      // Article → subcategory
+      edges.push({ source: subcatId, target: nodeId });
+    } else {
+      // No subcategory → connect directly to category
+      edges.push({ source: cat, target: nodeId });
+    }
+
+    // Build tag connections
+    if (article.data.tags) {
+      for (const tag of article.data.tags) {
+        if (!tagMap[tag]) tagMap[tag] = [];
+        tagMap[tag].push(nodeId);
+      }
+    }
+  }
+}
+
+// Cross-category edges via shared tags (max 3 per tag to limit O(n²) explosion)
+for (const [tag, articleIds] of Object.entries(tagMap)) {
+  if (articleIds.length >= 2) {
+    let count = 0;
+    for (let i = 0; i < articleIds.length - 1 && count < 3; i++) {
+      for (let j = i + 1; j < articleIds.length && count < 3; j++) {
+        const catA = articleIds[i].split('/')[0];
+        const catB = articleIds[j].split('/')[0];
+        if (catA !== catB) {
+          edges.push({ source: articleIds[i], target: articleIds[j] });
+          count++;
+        }
+      }
+    }
+  }
+}
+
+// Parse Hub wikilinks to create Hub→article edges
+// Hub 連線只連圖上畫出來的分類節點（上方 categories），資料夾名從 src/config/categories.mjs 查
+const categoryMapping: Record<string, string> = Object.fromEntries(
+  categories.map((c) => [c, CATEGORY_FOLDERS[c]]),
+);
+const nodeIds = new Set(nodes.map((n) => n.id));
+
+for (const [cat, folder] of Object.entries(categoryMapping)) {
+  try {
+    const hubDir = resolve(process.cwd(), 'knowledge', folder);
+    const files = await readdir(hubDir);
+    const hubFile = files.find((f) => f.startsWith('_') && f.includes('Hub'));
+    if (hubFile) {
+      const content = await readFile(join(hubDir, hubFile), 'utf-8');
+      // Extract [[wikilink]] references
+      const wikilinks =
+        content.match(/\[\[([^\]|]+?)(?:\|[^\]]+?)?\]\]/g) || [];
+      for (const wl of wikilinks) {
+        const target = wl
+          .replace(/\[\[/, '')
+          .replace(/\]\]/, '')
+          .split('|')[0]
+          .trim();
+        // Check if target matches an article node
+        const matchNode = nodes.find(
+          (n) =>
+            (n.zhTitle ?? n.label) === target ||
+            n.label === `🌐 ${target}` ||
+            n.id === `${cat}/${target}` ||
+            n.id === `${cat}/${encodeURIComponent(target)}`,
+        );
+        if (matchNode && matchNode.id !== cat) {
+          // Avoid duplicate edges
+          const exists = edges.some(
+            (e) =>
+              (e.source === cat && e.target === matchNode.id) ||
+              (e.source === matchNode.id && e.target === cat),
+          );
+          if (!exists) {
+            edges.push({ source: cat, target: matchNode.id });
+          }
+        }
+        // Cross-category Hub links (e.g. History Hub mentions [[茶文化]])
+        if (!matchNode) {
+          for (const [otherCat] of Object.entries(categoryMapping)) {
+            if (otherCat === cat) continue;
+            const crossNode = nodes.find(
+              (n) => (n.zhTitle ?? n.label) === target && n.group === otherCat,
+            );
+            if (crossNode) {
+              edges.push({ source: cat, target: crossNode.id });
+              break;
+            }
+          }
+        }
+      }
+    }
+  } catch {}
+}
+
+const graphData = JSON.stringify({
+  nodes: nodes.map(({ zhTitle, ...n }) => n),
+  edges,
+});
+const L = {
+  hits: tz('{n} 個結果', lang),
+  none: tz('無結果', lang),
+};
+---
+
+<!--
+  Phase 6 page migration #6: graph.astro (zh-TW)
+  ──────────────────────────────────────────────
+  - Scoped <style> removed entirely (~100 lines CSS deleted)
+  - `.graph-page` class kept as a hook. It used to be exempted from the
+    old `body.page-default main { padding-top: 56px }` rule; since
+    2026-10-23 the header offset only applies to Layout's #main-content
+    (global.css, reads --header-h), so no exemption is needed
+  - `#graph-search`, `#graph-container`, `#tooltip` are all
+    referenced by the d3 script (JS toggles tooltip.style.display,
+    so the initial `hidden` is enough — JS wins with inline style)
+  - The ::placeholder pseudo becomes a Tailwind `placeholder:*` variant
+-->
+<Layout lang={lang} title={tz('🕸️ 知識圖譜 — Taiwan.md', lang)}>
+  <main class="graph-page flex h-screen flex-col">
+    <div
+      class="flex flex-wrap items-center gap-4 bg-[#1a1a2e] px-[var(--space-page-x)] py-4 text-white max-[768px]:items-start max-[768px]:px-4 max-[768px]:py-[0.9rem]"
+    >
+      <h1
+        class="m-0 font-[var(--font-editorial)] text-[clamp(1.25rem,2.4vw,1.8rem)] font-extrabold [letter-spacing:var(--title-letter-spacing)] [line-height:var(--title-line-height)] max-[768px]:text-[1.12rem] max-[768px]:leading-[1.3]"
+      >
+        {isZh ? '🕸️ 知識圖譜 Knowledge Graph' : tz('🕸️ 知識圖譜', lang)}
+      </h1>
+      <p
+        class="m-0 max-w-[34rem] text-[0.98rem] leading-[1.6] text-white/[0.82] opacity-[0.78] max-[768px]:order-3 max-[768px]:w-full max-[768px]:text-[0.9rem]"
+      >
+        {tz('Taiwan.md 的所有知識節點與連結', lang)}
+      </p>
+      <div
+        class="ml-auto flex items-center gap-2 max-[768px]:order-4 max-[768px]:ml-0 max-[768px]:w-full max-[768px]:flex-wrap"
+      >
+        <input
+          id="graph-search"
+          type="search"
+          placeholder={tz('搜尋節點或文章', lang)}
+          aria-label={tz('搜尋知識圖譜節點', lang)}
+          class="w-[200px] rounded-md border border-white/30 bg-white/10 px-[0.8rem] py-[0.4rem] text-[0.9rem] text-white outline-none transition-[border-color,background] duration-200 placeholder:text-white/50 focus:border-[#3b82f6] focus:bg-white/15 max-[768px]:w-full"
+        />
+        <span
+          id="search-count"
+          class="whitespace-nowrap text-[0.8rem] text-white/70"></span>
+      </div>
+    </div>
+    <div id="graph-container" class="flex-1 overflow-hidden bg-[#fafafa]"></div>
+    <div
+      id="tooltip"
+      class="pointer-events-none absolute z-[100] hidden rounded-md bg-[rgba(26,26,46,0.9)] px-[0.8rem] py-[0.4rem] text-[0.85rem] text-white"
+    >
+    </div>
+  </main>
+</Layout>
+
+<script define:vars={{ graphData, L }}>
+  const data = JSON.parse(graphData);
+
+  const script = document.createElement('script');
+  script.src = 'https://d3js.org/d3.v7.min.js';
+  script.onload = () => initGraph(data);
+  document.head.appendChild(script);
+
+  function initGraph(data) {
+    const container = document.getElementById('graph-container');
+    const width = container.clientWidth;
+    const height = container.clientHeight;
+    const isCompact = width < 768;
+
+    const svg = d3
+      .select('#graph-container')
+      .append('svg')
+      .attr('width', width)
+      .attr('height', height);
+
+    const g = svg.append('g');
+
+    // Zoom
+    const zoomBehavior = d3.zoom().on('zoom', (event) => {
+      g.attr('transform', event.transform);
+    });
+    svg.call(zoomBehavior);
+
+    function zoomToFit() {
+      const bounds = g.node().getBBox();
+      const midX = bounds.x + bounds.width / 2;
+      const midY = bounds.y + bounds.height / 2;
+      const scale =
+        0.85 / Math.max(bounds.width / width, bounds.height / height);
+      svg
+        .transition()
+        .duration(750)
+        .call(
+          zoomBehavior.transform,
+          d3.zoomIdentity
+            .translate(width / 2 - scale * midX, height / 2 - scale * midY)
+            .scale(scale),
+        );
+    }
+
+    // Fix taiwan node at center
+    const taiwanNode = data.nodes.find((n) => n.id === 'taiwan');
+    if (taiwanNode) {
+      taiwanNode.fx = width / 2;
+      taiwanNode.fy = height / 2;
+    }
+
+    // ── Hover neighbour map: built from raw edge ids BEFORE forceLink mutates
+    // source/target into node objects. id → Set of directly-connected ids. ──
+    const neighbours = new Map();
+    const addAdj = (a, b) => {
+      if (!neighbours.has(a)) neighbours.set(a, new Set());
+      neighbours.get(a).add(b);
+    };
+    for (const e of data.edges) {
+      const s = typeof e.source === 'object' ? e.source.id : e.source;
+      const t = typeof e.target === 'object' ? e.target.id : e.target;
+      if (s != null && t != null) {
+        addAdj(s, t);
+        addAdj(t, s);
+      }
+    }
+
+    const simulation = d3
+      .forceSimulation(data.nodes)
+      .alphaDecay(0.045)
+      .force(
+        'link',
+        d3
+          .forceLink(data.edges)
+          .id((d) => d.id)
+          .distance((d) => {
+            if (d.source.id === 'taiwan' || d.target.id === 'taiwan')
+              return 700;
+            // Subcategory ↔ article: tight
+            if (d.source.isSubcategory || d.target.isSubcategory) return 40;
+            // Same group: medium
+            if (
+              d.source.group &&
+              d.target.group &&
+              d.source.group === d.target.group
+            )
+              return 60;
+            return 250;
+          })
+          .strength(1),
+      )
+      .force('charge', d3.forceManyBody().strength(-340))
+      .force('center', d3.forceCenter(width / 2, height / 2))
+      .force(
+        'collision',
+        d3.forceCollide().radius((d) => d.size + 3),
+      );
+
+    // Links
+    const link = g
+      .append('g')
+      .selectAll('line')
+      .data(data.edges)
+      .join('line')
+      .attr('stroke', '#ddd')
+      .attr('stroke-width', 1)
+      .attr('stroke-opacity', 0.5);
+
+    // Nodes
+    const node = g
+      .append('g')
+      .selectAll('circle')
+      .data(data.nodes)
+      .join('circle')
+      .attr('r', (d) => d.size)
+      .attr('fill', (d) => {
+        if (d.group === 'center') return '#1a1a2e';
+        if (d.isSubcategory) return d.color + 'cc'; // slightly transparent
+        return d.color || '#ccc';
+      })
+      .attr('stroke', (d) => (d.isSubcategory ? d.color : '#fff'))
+      .attr('stroke-width', (d) => (d.isSubcategory ? 1.5 : 2))
+      .attr('cursor', 'pointer')
+      .call(
+        d3
+          .drag()
+          .on('start', (event, d) => {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            d.fx = d.x;
+            d.fy = d.y;
+          })
+          .on('drag', (event, d) => {
+            d.fx = event.x;
+            d.fy = event.y;
+          })
+          .on('end', (event, d) => {
+            if (!event.active) simulation.alphaTarget(0);
+            if (d.id !== 'taiwan') {
+              d.fx = null;
+              d.fy = null;
+            }
+          }),
+      );
+
+    // Labels
+    const label = g
+      .append('g')
+      .selectAll('text')
+      .data(data.nodes)
+      .join('text')
+      .text((d) =>
+        typeof d.label === 'string' ? d.label.split('：')[0] : d.label,
+      )
+      .attr('font-size', (d) => {
+        if (d.group === 'center') return isCompact ? '14px' : '16px';
+        if (d.size >= 20) return isCompact ? '12px' : '13px';
+        if (d.isSubcategory) return isCompact ? '7px' : '8px';
+        return isCompact ? '9px' : '9px';
+      })
+      .attr('font-weight', (d) => (d.size >= 14 ? 'bold' : 'normal'))
+      .attr('text-anchor', 'middle')
+      .attr('dy', (d) => d.size + 14)
+      .attr('fill', '#333')
+      .attr('stroke', 'rgba(255,255,255,0.92)')
+      .attr('stroke-width', 3)
+      .attr('paint-order', 'stroke')
+      .attr('stroke-linejoin', 'round')
+      .attr('pointer-events', 'none');
+
+    // Click
+    node.on('click', (event, d) => {
+      if (d.url) window.location.href = d.url;
+    });
+
+    // Hover
+    const tooltip = document.getElementById('tooltip');
+    // Edge endpoint id helper (source/target are node objects post-forceLink).
+    const endId = (v) => (typeof v === 'object' ? v.id : v);
+    function resetFocus() {
+      link.attr('stroke', '#ddd');
+      // Restore to the active search state if one is set, else full opacity.
+      if (searchInput && searchInput.value.trim()) {
+        applySearch(searchInput.value);
+        return;
+      }
+      node
+        .attr('opacity', 1)
+        .attr('stroke', (n) => (n.isSubcategory ? n.color : '#fff'))
+        .attr('stroke-width', (n) => (n.isSubcategory ? 1.5 : 2));
+      label.attr('opacity', 1);
+      link.attr('opacity', 0.5);
+    }
+    node
+      .on('mouseover', (event, d) => {
+        tooltip.textContent = d.label;
+        tooltip.style.display = 'block';
+        tooltip.style.left = event.pageX + 10 + 'px';
+        tooltip.style.top = event.pageY - 10 + 'px';
+        // Focus: hovered node + its direct neighbours stay opaque; fade the rest,
+        // and highlight the connecting links. Reuses the search dimming pattern.
+        const keep = new Set([d.id, ...(neighbours.get(d.id) || [])]);
+        node.attr('opacity', (n) => (keep.has(n.id) ? 1 : 0.1));
+        label.attr('opacity', (n) => (keep.has(n.id) ? 1 : 0.08));
+        link
+          .attr('opacity', (l) =>
+            endId(l.source) === d.id || endId(l.target) === d.id ? 0.85 : 0.02,
+          )
+          .attr('stroke', (l) =>
+            endId(l.source) === d.id || endId(l.target) === d.id
+              ? '#2563eb'
+              : '#ddd',
+          );
+        d3.select(event.target)
+          .attr('stroke', '#3b82f6')
+          .attr('stroke-width', 3);
+      })
+      .on('mouseout', () => {
+        tooltip.style.display = 'none';
+        resetFocus();
+      });
+
+    // Search
+    const searchInput = document.getElementById('graph-search');
+    const searchCount = document.getElementById('search-count');
+
+    function applySearch(query) {
+      const normalized = query.trim().toLowerCase();
+      if (!normalized) {
+        node
+          .attr('opacity', 1)
+          .attr('stroke', (d) => (d.isSubcategory ? d.color : '#fff'))
+          .attr('stroke-width', (d) => (d.isSubcategory ? 1.5 : 2));
+        link.attr('opacity', 0.5);
+        label.attr('opacity', 1);
+        if (searchCount) searchCount.textContent = '';
+        return;
+      }
+
+      const matchedIds = new Set(
+        data.nodes
+          .filter((n) =>
+            String(n.label || '')
+              .toLowerCase()
+              .includes(normalized),
+          )
+          .map((n) => n.id),
+      );
+
+      node
+        .attr('opacity', (d) => (matchedIds.has(d.id) ? 1 : 0.12))
+        .attr('stroke', (d) => (matchedIds.has(d.id) ? '#3b82f6' : '#fff'))
+        .attr('stroke-width', (d) => (matchedIds.has(d.id) ? 3 : 2));
+      label.attr('opacity', (d) => (matchedIds.has(d.id) ? 1 : 0.15));
+      link.attr('opacity', (d) => {
+        const s = typeof d.source === 'object' ? d.source.id : d.source;
+        const t = typeof d.target === 'object' ? d.target.id : d.target;
+        return matchedIds.has(s) || matchedIds.has(t) ? 0.75 : 0.06;
+      });
+
+      if (searchCount) {
+        searchCount.textContent =
+          matchedIds.size > 0 ? L.hits.replace('{n}', matchedIds.size) : L.none;
+      }
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (event) =>
+        applySearch(event.target.value),
+      );
+    }
+
+    let ticked = 0;
+    simulation.on('tick', () => {
+      link
+        .attr('x1', (d) => d.source.x)
+        .attr('y1', (d) => d.source.y)
+        .attr('x2', (d) => d.target.x)
+        .attr('y2', (d) => d.target.y);
+      node.attr('cx', (d) => d.x).attr('cy', (d) => d.y);
+      label.attr('x', (d) => d.x).attr('y', (d) => d.y);
+      ticked++;
+      if (ticked === 100) zoomToFit();
+    });
+  }
+</script>

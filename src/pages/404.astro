@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import fs from 'fs';
 import path from 'path';
 import { LANGUAGES, DEFAULT_LANGUAGE } from '../config/languages';
+import { notFoundStrings } from '../i18n/not-found';
 
 // 2026-04-25 β7 Phase 1：fix B1 cascade (i18n-evolution-roadmap audit)
 // 從 LANGUAGES_REGISTRY 動態 derive，取代之前 hardcoded ['en', 'ja', 'ko']
@@ -157,7 +158,11 @@ const i18n: Record<string, Record<string, string>> = {
     'cat.economy': '📈 경제',
     'cat.society': '⚖️ 사회',
   },
+  ...notFoundStrings,
 };
+// 語言按鈕：沒有寫死名稱的語言用它自己的名字
+for (const d of Object.values(i18n))
+  for (const l of LANGUAGES) d[`lang.${l.code}`] ??= l.displayName;
 
 const categories = [
   'history',
@@ -394,6 +399,10 @@ const categories = [
     const strings = i18n[lang] || i18n['zh-TW'];
     const langPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
     const homeHref = langPrefix || '/';
+    if (main) {
+      main.lang = lang;
+      main.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }
 
     // Localize all i18n elements
     document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -723,7 +732,10 @@ const categories = [
 
           for (const availLang of article.langs) {
             const chip = document.createElement('a');
-            chip.href = langUrls[availLang] || '#';
+            // 其他語言跟英文共用同一個 slug
+            chip.href =
+              langUrls[availLang] ||
+              '/' + availLang + '/' + category + '/' + slug;
             chip.textContent = strings[`lang.${availLang}`] || availLang;
             // Tailwind utility string — keeps the JS-created chip
             // consistent with the rest of the Tailwind-first markup

@@ -12,7 +12,7 @@
  *
  * 書寫紀律：MANIFESTO §11。kicker 是詩句層，H2 是斷言層。
  */
-import { getFallbackChain } from './utils';
+import { tx } from './overlay.ts';
 
 type Dict = Record<string, string>;
 
@@ -1216,13 +1216,17 @@ export const NAMES_LANGS = Object.keys(namesUI);
 
 /** 取文案；缺 key 時照全站 fallback 順序往下找，最後回 key 本身（方便在畫面上發現漏字） */
 export function useNames(lang: string) {
-  const chain = getFallbackChain(lang as any) as readonly string[];
-  const order = [...chain, 'en', 'zh-TW'];
+  // 該語言自己的表 → 英文（走譯文疊層）→ 中文。不走全站 FALLBACK_CHAIN：
+  // 那條讓 ko 先退中文，韓文讀者會看到整頁中文（2026-12-24 盤點）。
+  const order = lang === 'zh-TW' ? ['zh-TW', 'en'] : [lang, 'en', 'zh-TW'];
   return (key: string, vars?: Record<string, string | number>): string => {
     let s: string | undefined;
     for (const l of order) {
       s = namesUI[l]?.[key];
-      if (s !== undefined) break;
+      if (s !== undefined) {
+        if (l === 'en') s = tx(s, lang, zh[key]);
+        break;
+      }
     }
     if (s === undefined) return key;
     if (!vars) return s;

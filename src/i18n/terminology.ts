@@ -19,6 +19,7 @@
  *     中國稱 China（各語言的對應寫法），不用 Mainland、Chinese Taipei 這類說法。
  *     韓文照站上介面既有寫法用「대만」（指南寫 타이완 為 primary，但 ko 介面全站是 대만）。
  */
+import { tx } from './overlay.ts';
 import { getFallbackChain } from './utils';
 import type { Lang } from '../types';
 
@@ -1056,13 +1057,17 @@ export function useTerminologyT(lang: Lang | string) {
     vars?: Record<string, string | number>,
   ): string {
     let out: string | undefined;
-    for (const code of chain) {
-      const v = tables[code]?.[key as string];
-      if (v) {
-        out = v;
-        break;
+    const enText = tables.en?.[key as string];
+    if (lang !== 'zh-TW' && !tables[lang]?.[key as string] && enText)
+      out = tx(enText, lang, tables['zh-TW']?.[key as string]);
+    else
+      for (const code of chain) {
+        const v = tables[code]?.[key as string];
+        if (v) {
+          out = v;
+          break;
+        }
       }
-    }
     if (out === undefined)
       out = tables['zh-TW']?.[key as string] ?? String(key);
     if (vars) {

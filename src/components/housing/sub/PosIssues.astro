@@ -47,7 +47,7 @@ const groupTitle = (gid: string) =>
                     <strong>{a ? loc(a.name, lang) : c.actor}</strong>
                     {a && <span class="hs-tag">{groupTitle(a.group)}</span>}
                   </p>
-                  <p class="hs-cell-t" lang={zh ? 'zh-TW' : 'en'}>
+                  <p class="hs-cell-t" lang={lang}>
                     {loc(c.text, lang)}
                   </p>
                   <p class="hs-cell-s">

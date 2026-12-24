@@ -1,4 +1,5 @@
 ---
+import { txTree, pickLoc } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import perspectivesRaw from '../data/elections-2026-perspectives.json';
@@ -244,12 +245,11 @@ const ui: Record<string, UiCopy> = {
 
 // ── 衍生值 ─────────────────────────────────────────────────────────────
 const lang = getLangFromUrl(Astro.url);
-const uiLang = lang in ui ? lang : 'en';
-const c = ui[uiLang];
+const uiLang = lang;
+const c = ui[lang] ?? txTree(ui.en, lang, ui['zh-TW']);
 const langPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
 
-const tx = (v: L10n | undefined) =>
-  v ? (v[uiLang] ?? v.en ?? v['zh-TW'] ?? '') : '';
+const tx = (v: L10n | undefined) => pickLoc(v, lang);
 
 const sourceById = new Map(data.sources.map((s) => [s.id, s]));
 const sourcesOf = (ids: string[]) =>
@@ -260,11 +260,24 @@ const quoteLangAttr = (v: View) => (v.quoteLang === 'en' ? 'en' : 'zh-Hant-TW');
 const quoteTr = (v: View) => {
   const original = v.quoteLang === 'en' ? 'en' : 'zh-TW';
   if (uiLang === original) return null;
-  return v.quoteTranslation?.[uiLang] ?? null;
+  const own = v.quoteTranslation?.[lang];
+  if (own) return own;
+  if (lang === 'zh-TW' || lang === 'en') return null;
+  // 其他語言：英文原文就譯原文，中文原文從站上的英譯與原文一起轉譯
+  const en = v.quoteLang === 'en' ? v.quote : v.quoteTranslation?.en;
+  return en
+    ? pickLoc(
+        {
+          en,
+          zh: v.quoteLang === 'en' ? v.quoteTranslation?.['zh-TW'] : v.quote,
+        },
+        lang,
+      )
+    : null;
 };
 
 const srcLabel = (s: Source) =>
-  uiLang === 'en'
+  !['zh-TW', 'ja'].includes(lang)
     ? `${tx(s.publisher)}, “${s.title}”`
     : `${tx(s.publisher)}〈${s.title}〉`;
 

@@ -5,6 +5,7 @@
  * 沒有 photo 的段落照舊用 .tv-sec-head（模板處理），不進這個元件。
  * 照片一律取自 src/data/travel/scene-photos.json（作者、授權、來源齊全才登記），署名印在照片下緣。
  */
+import { tx, pickLoc } from '../../i18n/overlay';
 import photosJson from '../../data/travel/scene-photos.json';
 import { esc, type Txt } from '../../utils/travel/render-core';
 
@@ -18,6 +19,8 @@ interface Props {
   /** 照片放前面（磚放後面）；前後章交錯用 */
   flip?: boolean;
   zh: boolean;
+  /** 頁面語言 */
+  lang?: string;
 }
 interface Photo {
   src: string;
@@ -33,14 +36,23 @@ interface Photo {
   /** 裁切時要留住的位置（object-position），沒寫就置中 */
   focus?: string;
 }
-const { id, title, sub, tile, photo, flip = false, zh } = Astro.props;
+const {
+  id,
+  title,
+  sub,
+  tile,
+  photo,
+  flip = false,
+  zh,
+  lang = 'en',
+} = Astro.props;
 const p = (photosJson as unknown as Record<string, Photo>)[photo];
 if (!p) throw new Error(`TravelOpener：scene-photos.json 沒有 ${photo}`);
-const pick = (t: Txt) => (typeof t === 'string' ? t : zh ? t.zh : t.en);
+const pick = (t: Txt) => (typeof t === 'string' ? t : pickLoc(t, lang));
 const where = [pick(p.place), p.year].filter(Boolean).join(zh ? '，' : ', ');
 const link = (href: string, text: string) =>
   `<a class="no-external-icon" href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-const credit = `${zh ? '照片：' : 'Photo: '}${esc(where)} · ${link(p.sourceUrl, p.author)} · ${link(p.licenseUrl, p.license)}`;
+const credit = `${zh ? '照片：' : tx('Photo: ', lang, '照片：')}${esc(where)} · ${link(p.sourceUrl, p.author)} · ${link(p.licenseUrl, p.license)}`;
 ---
 
 <header class:list={['tv-open', flip && 'is-flip', !tile && 'no-tile']}>

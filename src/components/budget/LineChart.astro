@@ -7,6 +7,7 @@
  * v2（2026-08-18）：同一份資料算兩套幾何——寬版 viewBox 760（桌機）／窄版 400（≤720px），
  * CSS 只顯示其一（display:none 的那個不進無障礙樹）。手機不再把 760 縮到 324px（字 4.5px）。
  */
+import { tx } from '../../i18n/overlay';
 import {
   scaleLinear,
   niceTicks,
@@ -439,18 +440,22 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
   {
     source && (
       <figcaption class="bg-chart-src">
-        {zh ? '來源：' : 'Source: '}
+        {zh ? '來源：' : tx('Source: ', lang, '來源：')}
         {source}
       </figcaption>
     )
   }
   <details class="bg-table">
-    <summary>{tableTitle || (zh ? '資料表' : 'Data table')}</summary>
+    <summary
+      >{
+        tableTitle || (zh ? '資料表' : tx('Data table', lang, '資料表'))
+      }</summary
+    >
     <div class="bg-table-wrap">
       <table>
         <thead>
           <tr>
-            <th>{zh ? '年度' : 'Year'}</th>
+            <th>{zh ? '年度' : tx('Year', lang, '年度')}</th>
             {series.map((s) => <th class="num">{s.label}</th>)}
           </tr>
         </thead>

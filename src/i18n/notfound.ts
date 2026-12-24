@@ -240,26 +240,22 @@ export const notFoundUI = {
     'notfound.generic.title': 'Diese Seite existiert nicht',
     'notfound.generic.desc':
       'Möglicherweise ist der Link abgelaufen, der Artikel wurde verschoben oder die Adresse wurde falsch eingegeben.',
-    'notfound.untranslated.title':
-      'Dieser Artikel wurde noch nicht übersetzt',
+    'notfound.untranslated.title': 'Dieser Artikel wurde noch nicht übersetzt',
     'notfound.untranslated.desc.prefix': '„',
     'notfound.untranslated.desc.suffix':
       '“ ist noch nicht auf Deutsch verfügbar.',
-    'notfound.untranslated.view':
-      'Andere Sprachversionen ansehen:',
-    'notfound.untranslated.contribute': 'Möchten Sie bei der Übersetzung helfen?',
+    'notfound.untranslated.view': 'Andere Sprachversionen ansehen:',
+    'notfound.untranslated.contribute':
+      'Möchten Sie bei der Übersetzung helfen?',
     'notfound.back': '← Zur Startseite',
     'notfound.search.placeholder': 'Taiwan.md durchsuchen…',
     'notfound.search.label': 'Suchen',
-    'notfound.search.prompt':
-      'Suchen Sie nach dem gewünschten Inhalt:',
-    'notfound.explore':
-      'Oder erkunden Sie diese Themen:',
+    'notfound.search.prompt': 'Suchen Sie nach dem gewünschten Inhalt:',
+    'notfound.explore': 'Oder erkunden Sie diese Themen:',
     'notfound.bug.title': '🐛 Ist das ein Bug?',
     'notfound.bug.desc':
       'Wenn Sie meinen, dass diese Seite existieren sollte, melden Sie das Problem, damit wir es beheben können:',
-    'notfound.bug.btn':
-      '📋 Ungültigen Link melden (GitHub Issue)',
+    'notfound.bug.btn': '📋 Ungültigen Link melden (GitHub Issue)',
     'notfound.lang.zhTW': 'Chinesisch',
     'notfound.lang.en': 'English',
     'notfound.lang.ja': 'Japanisch',

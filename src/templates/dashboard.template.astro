@@ -4,6 +4,7 @@
 // 2026-07-24). Section ids/classes are a contract with
 // src/scripts/dashboard-client.js and src/styles/dashboard/.
 import Layout from '../layouts/Layout.astro';
+import LocalizeSlot from '../components/LocalizeSlot.astro';
 import '../styles/dashboard/index.css';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
 import { ui } from '../i18n/ui';
@@ -56,45 +57,47 @@ const clientStringsJson = JSON.stringify(clientStrings).replace(
   description={t('dashboard.meta.description')}
   readerSettings={true}
 >
-  <main class="dashboard">
-    <DashboardHero />
+  <LocalizeSlot lang={lang} from="en" mixed>
+    <main class="dashboard">
+      <DashboardHero />
 
-    <div class="dashboard-body">
-      <DashboardQuickNav />
+      <div class="dashboard-body">
+        <DashboardQuickNav />
 
-      <div class="dashboard-sections">
-        <SectionVitals />
-        <SectionActivity />
-        <SectionRegistry />
-        <SectionHealthDistribution />
-        <SectionOrganism />
-        <SectionTranslation />
-        <SectionI18nCoverage />
-        <SectionImmune />
-        <SectionSpores />
-        <SectionContributors />
-        <SectionGrowth />
-        <SectionContentAnalysis />
-        <SectionOpsStatus />
-        <SectionAnalytics />
-        <SectionSupporters />
-        <SectionNextSteps />
+        <div class="dashboard-sections">
+          <SectionVitals />
+          <SectionActivity />
+          <SectionRegistry />
+          <SectionHealthDistribution />
+          <SectionOrganism />
+          <SectionTranslation />
+          <SectionI18nCoverage />
+          <SectionImmune />
+          <SectionSpores />
+          <SectionContributors />
+          <SectionGrowth />
+          <SectionContentAnalysis />
+          <SectionOpsStatus />
+          <SectionAnalytics />
+          <SectionSupporters />
+          <SectionNextSteps />
+        </div>
+        <!-- /.dashboard-sections -->
       </div>
-      <!-- /.dashboard-sections -->
-    </div>
-    <!-- /.dashboard-body -->
+      <!-- /.dashboard-body -->
 
-    <!-- Footer timestamp -->
-    <footer class="dashboard-footer" id="dashboard-footer"></footer>
+      <!-- Footer timestamp -->
+      <footer class="dashboard-footer" id="dashboard-footer"></footer>
 
-    <!-- Client strings for this page's language (see frontmatter). -->
-    <script
-      is:inline
-      type="application/json"
-      id="dashboard-i18n"
-      set:html={clientStringsJson}
-    />
-  </main>
+      <!-- Client strings for this page's language (see frontmatter). -->
+      <script
+        is:inline
+        type="application/json"
+        id="dashboard-i18n"
+        set:html={clientStringsJson}
+      />
+    </main>
+  </LocalizeSlot>
 </Layout>
 
 <style>
