@@ -266,7 +266,7 @@ Overkill FPV 自 2025 年 9 月 19 日起列在官方清單上，中央社三天
 
 [^46]: [Taiwan Business TOPICS：Beyond Non-Red（2026 年 12 月）](https://topics.amcham.com.tw/2026/12/beyond-non-red-can-taiwan-turn-trusted-drones-into-lasting-business/) — 台灣美國商會刊物訪問工研院，記錄評鑑中的家數與受訪時尚無一家完成。
 
-[^47]: [壹蘋新聞網：台灣無人機拚美國認證（2026-12-08）](https://news.nextapple.com/finance/20261208/92A77CCF80D0B4EDD44FB0798D1915C3) — 德凱認證的邱郁清說明在台做 Blue UAS 的時程仍待確認，並談歐盟法規下的檢測量能。
+[^47]: [壹蘋新聞網：台灣無人機拚美國認證（2026-12-08）](https://news.nextapple.com/finance/20261208/92A77CCF80D0B4EDD44FB0798D1915C3) — 報導寫在台做 Blue UAS 的具體時程仍待工研院確認，德凱認證的邱郁清談國內檢測驗證量能不足。
 
 [^48]: [壹蘋新聞網（Yahoo 轉載）：漢翔推動 Blue UAS 審查在台落地（2026-09-24）](https://tw.news.yahoo.com/%E6%BC%A2%E7%BF%94%E6%90%B6%E7%84%A1%E4%BA%BA%E6%A9%9F%E5%95%86%E6%A9%9F-%E7%BE%8E%E5%9C%8Bblue-uas%E5%AF%A9%E6%9F%A5%E6%8B%9A%E5%9C%A8%E5%8F%B0%E8%90%BD%E5%9C%B0-%E6%B5%B7%E5%A4%96%E8%A8%82%E5%96%AE%E5%90%8C%E6%AD%A5%E6%B4%BD%E8%AB%87-085800697.html) — 莊秀美透露希望把 Blue List 審查機制引進台灣，未來可望在金屬中心進行。
 
