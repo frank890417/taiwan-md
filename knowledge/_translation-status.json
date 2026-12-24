@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T21:34:27+08:00",
-    "zhCommitHead": "23cd080c6b",
+    "lastUpdated": "2026-12-24T21:55:31+08:00",
+    "zhCommitHead": "5e41b7e7fd",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -44,24 +44,24 @@
       },
       "es": {
         "total_zh": 1486,
-        "fresh": 1274,
-        "stale": 31,
+        "fresh": 1275,
+        "stale": 30,
         "metadata_stale": 11,
         "missing": 170,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1486,
-        "fresh": 1268,
-        "stale": 37,
+        "fresh": 1269,
+        "stale": 36,
         "metadata_stale": 12,
         "missing": 169,
         "orphan": 0
       },
       "vi": {
         "total_zh": 1486,
-        "fresh": 1284,
-        "stale": 24,
+        "fresh": 1285,
+        "stale": 23,
         "metadata_stale": 8,
         "missing": 170,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1223,
-        "stale": 38,
+        "fresh": 1224,
+        "stale": 37,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -54669,19 +54669,19 @@
         "vi": {
           "path": "vi/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "e0e53c906b",
-          "sourceContentHash": "sha256:bfb2a15605b728f2",
-          "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
-          "translatedAt": "2026-12-22T23:43:58.912614+00:00",
+          "sourceCommitSha": "7ecb2bb622",
+          "sourceContentHash": "sha256:5327679de7a05b21",
+          "sourceBodyHash": "sha256:c2b5945ee247ca89",
+          "translatedAt": "2026-12-24T13:46:09.338416+00:00",
           "translationLastCommit": "45924f2b",
           "translationLastModified": "2026-12-23T08:07:47+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 36806,
+          "footnoteDefs": 51,
+          "bytes": 68129,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (51→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Art/taiwanese-architecture.md",
@@ -63999,19 +63999,19 @@
         "de": {
           "path": "de/Lifestyle/transportation-system.md",
           "translatedFrom": "Lifestyle/台灣交通系統.md",
-          "sourceCommitSha": "43e4f0bd21",
-          "sourceContentHash": "sha256:4d9178ed213c2c69",
-          "sourceBodyHash": "sha256:6af5218200c9be2b",
-          "translatedAt": "2026-12-03T20:05:24+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:9d80f7c305c5c614",
+          "sourceBodyHash": "sha256:747cb56177e76717",
+          "translatedAt": "2026-12-24T13:36:25.189951+00:00",
           "translationLastCommit": "c61665c7",
           "translationLastModified": "2026-12-04T06:20:01+08:00",
           "inferred": false,
-          "footnoteDefs": 28,
-          "bytes": 30524,
+          "footnoteDefs": 29,
+          "bytes": 32561,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (29→28)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -88160,19 +88160,19 @@
         "fr": {
           "path": "fr/Society/taiwan-marriage-equality-lgbtq-rights.md",
           "translatedFrom": "Society/台灣同婚與性別平權.md",
-          "sourceCommitSha": "5b88d3fb",
-          "sourceContentHash": "sha256:53dce2454f2bc650",
-          "sourceBodyHash": "sha256:a975eff83abc0a3e",
-          "translatedAt": "2026-11-18T13:25:39.015876+00:00",
+          "sourceCommitSha": "2f5df04f90",
+          "sourceContentHash": "sha256:c3b040a2779136e2",
+          "sourceBodyHash": "sha256:665e2608f1502f8e",
+          "translatedAt": "2026-12-24T13:37:27.655582+00:00",
           "translationLastCommit": "6cc7af76",
           "translationLastModified": "2026-12-08T22:06:35+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 21239,
+          "footnoteDefs": 33,
+          "bytes": 50303,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (33→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Society/taiwan-marriage-equality-lgbtq-rights.md",
@@ -114613,8 +114613,8 @@
           "sourceContentHash": "sha256:b6af87db7e917b42",
           "sourceBodyHash": "sha256:b6fa7a238fd7a48b",
           "translatedAt": "2026-12-24T13:10:21.003895+00:00",
-          "translationLastCommit": "b22f114e",
-          "translationLastModified": "2026-12-02T19:20:02+08:00",
+          "translationLastCommit": "5e41b7e7",
+          "translationLastModified": "2026-12-24T21:34:28+08:00",
           "inferred": false,
           "footnoteDefs": 43,
           "bytes": 81433,
@@ -198031,8 +198031,8 @@
           "sourceContentHash": "sha256:5a36fc731bb1c77f",
           "sourceBodyHash": "sha256:f37c98b31389a204",
           "translatedAt": "2026-12-24T16:29:06+08:00",
-          "translationLastCommit": "8750bf7c",
-          "translationLastModified": "2026-10-15T23:36:15+08:00",
+          "translationLastCommit": "5e41b7e7",
+          "translationLastModified": "2026-12-24T21:34:28+08:00",
           "inferred": false,
           "footnoteDefs": 6,
           "bytes": 14236,
@@ -264029,21 +264029,19 @@
         "es": {
           "path": "es/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:f8bd2efe9c0ce5ef",
-          "sourceBodyHash": "sha256:1f654961432cc687",
-          "translatedAt": "2026-06-16T17:19:04Z",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:8470312b4c27dab8",
+          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
+          "translatedAt": "2026-12-24T13:37:05.496354+00:00",
           "translationLastCommit": "c535adc1",
           "translationLastModified": "2026-11-19T01:16:32+08:00",
           "inferred": false,
           "footnoteDefs": 36,
-          "bytes": 42541,
+          "bytes": 44307,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/sky-lanterns-pingxi.md",
