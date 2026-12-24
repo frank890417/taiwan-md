@@ -20,6 +20,8 @@
  * 這個檔也匯出 tw-voices 共用的小工具（SCENES_DATA、articleRef、readLink、tileImg）；
  * 具名匯出不會被 facts.ts 當成 widget 註冊（它只收 default 與 widget）。
  */
+import { ENABLED_LANGUAGE_CODES } from '../../../config/languages';
+import { tx } from '../../../i18n/overlay.ts';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { esc, type TravelWidget, type Txt } from '../render-core';
@@ -91,10 +93,7 @@ async function resolveRef(
   };
 }
 
-const REFS = new Map<
-  string,
-  { zh: ArticleRef | null; en: ArticleRef | null }
->();
+const REFS = new Map<string, Record<string, ArticleRef | null>>();
 {
   const paths = [
     ...new Set(
@@ -107,28 +106,46 @@ const REFS = new Map<
     paths.map(async (p) => ({
       p,
       zh: await resolveRef('zh-TW', p),
-      en: await resolveRef('en', p),
+      ...Object.fromEntries(
+        await Promise.all(
+          ENABLED_LANGUAGE_CODES.filter((l) => l !== 'zh-TW').map(async (l) => {
+            const own = await resolveRef(l, p);
+            // 該語沒有這篇就連英文版，再沒有才連中文
+            const hit = own?.href.startsWith(`/${l}/`)
+              ? own
+              : await resolveRef('en', p);
+            return [l, hit] as const;
+          }),
+        ),
+      ),
     })),
   );
-  for (const r of resolved) REFS.set(r.p, { zh: r.zh, en: r.en });
+  for (const { p, ...r } of resolved)
+    REFS.set(p, r as Record<string, ArticleRef | null>);
 }
 
 /**
  * 文章連結：zh 頁連中文；其他語言連英文譯文（找不到退回中文）。找不到文章回 null。
  * 解析是在模組載入時做的，不屬於任何一頁，所以這裡替目前這一頁補記頁面輸入帳（沒開帳時是空操作）。
  */
-export function articleRef(path: string, zh: boolean): ArticleRef | null {
+export function articleRef(path: string, lang: string): ArticleRef | null {
   if (DEPS_ENABLED) {
     recordDep(`knowledge/${path}.md#summary`);
-    if (!zh) recordGroup('articles-index:en');
+    if (lang !== 'zh-TW') recordGroup(`articles-index:${lang}`);
   }
   const r = REFS.get(path);
-  return r ? (zh ? r.zh : r.en) : null;
+  return r ? (r[lang === 'zh-TW' ? 'zh' : lang] ?? null) : null;
 }
 
 /** 「讀〈文章名〉」／"Read: <title>" 那一個連結 */
-export function readLink(ref: ArticleRef, zh: boolean, cls: string): string {
-  const text = zh ? `讀〈${ref.title}〉` : `Read: ${ref.title}`;
+export function readLink(ref: ArticleRef, lang: string, cls: string): string {
+  const text =
+    lang === 'zh-TW'
+      ? `讀〈${ref.title}〉`
+      : tx('Read: {title}', lang, '讀〈{title}〉').replace(
+          '{title}',
+          ref.title,
+        );
   const tip = ref.full !== ref.title ? ` title="${esc(ref.full)}"` : '';
   return `<a class="${cls}" href="${esc(ref.href)}"${tip}>${esc(text)}</a>`;
 }
@@ -315,7 +332,7 @@ const widget: TravelWidget = {
       const title = ctx.pick(s.title);
       const text = ctx.pick(s.text);
       if (!title || !text) continue;
-      const ref = articleRef(s.article, ctx.zh);
+      const ref = articleRef(s.article, ctx.lang);
       const f = sceneFigure(s, photos, ctx.pick, ctx.zh);
       if (f.credit) credits.push(`<b>${esc(title)}</b> ${f.credit}`);
       // 卡片固定四格（圖、標題、句子、文章連結），樣式用 subgrid 讓同一列的卡逐格對齊；照片出處集中到卡片下面
@@ -324,14 +341,14 @@ const widget: TravelWidget = {
           f.fig +
           `<h3 class="tv-scene-title">${esc(title)}</h3>` +
           `<p class="tv-scene-text">${esc(text)}</p>` +
-          `<p class="tv-scene-read">${ref ? readLink(ref, ctx.zh, 'tv-scene-link') : ''}</p>` +
+          `<p class="tv-scene-read">${ref ? readLink(ref, ctx.lang, 'tv-scene-link') : ''}</p>` +
           `</li>`,
       );
     }
     return cards.length
       ? `<div class="tv-scenes-wrap"><ul class="tv-scenes" role="list">${cards.join('')}</ul>` +
           (credits.length
-            ? `<p class="tv-scenes-credits">${ctx.zh ? '照片：' : 'Photos: '}${credits.join(ctx.zh ? '；' : '; ')}</p>`
+            ? `<p class="tv-scenes-credits">${ctx.zh ? '照片：' : tx('Photos: ', ctx.lang, '照片：')}${credits.join(ctx.zh ? '；' : '; ')}</p>`
             : '') +
           `</div>`
       : '';

@@ -10,6 +10,7 @@
  *
  * 設計：reports/design-embed-modules-2026-12-02.md
  */
+import { tx } from './overlay.ts';
 
 const zh = {
   'card.readFull': '閱讀全文 →',
@@ -310,5 +311,6 @@ export const embedUI: Record<string, Partial<Record<EmbedKey, string>>> = {
 
 /** 取字：本語言 → en → zh-TW。 */
 export function useEmbedT(lang: string) {
-  return (key: EmbedKey): string => embedUI[lang]?.[key] ?? en[key] ?? zh[key];
+  return (key: EmbedKey): string =>
+    embedUI[lang]?.[key] ?? (en[key] ? tx(en[key], lang, zh[key]) : zh[key]);
 }

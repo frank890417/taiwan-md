@@ -5,6 +5,7 @@
  * paraphrase 是報導轉述，不加引號並標「轉述」。en 頁顯示英譯，原文在 zh-TW 頁。
  * 議題切換用 radio＋CSS（無 JS 也能用；無 CSS 時四個議題全部顯示）。
  */
+import { pickLoc, tx } from '../../../i18n/overlay';
 import { healthCtx } from '../../../utils/health/pageContext';
 import stances from '../../../data/health/stances.json';
 interface Props {
@@ -12,7 +13,6 @@ interface Props {
 }
 const { lang } = Astro.props;
 const { t, zh } = healthCtx(lang);
-const L = zh ? 'zh' : 'en';
 const colors = ['var(--bg-cat-0)', 'var(--bg-cat-1)', 'var(--bg-cat-2)'];
 ---
 
@@ -37,7 +37,7 @@ const colors = ['var(--bg-cat-0)', 'var(--bg-cat-1)', 'var(--bg-cat-2)'];
         {
           stances.issues.map((issue) => (
             <label for={`hea-issue-${issue.id}`}>
-              {(issue.title as any)[L]}
+              {pickLoc(issue.title as any, lang)}
             </label>
           ))
         }
@@ -45,9 +45,9 @@ const colors = ['var(--bg-cat-0)', 'var(--bg-cat-1)', 'var(--bg-cat-2)'];
       {
         stances.issues.map((issue) => (
           <div class="hea-issue" data-issue={issue.id}>
-            <h3 class="bp-h3">{(issue.title as any)[L]}</h3>
+            <h3 class="bp-h3">{pickLoc(issue.title as any, lang)}</h3>
             <p class="bp-lede">
-              {(issue.lede as any)[L]}
+              {pickLoc(issue.lede as any, lang)}
               {(issue as any).ledeSource && (
                 <a
                   class="bp-src no-external-icon"
@@ -64,13 +64,13 @@ const colors = ['var(--bg-cat-0)', 'var(--bg-cat-1)', 'var(--bg-cat-2)'];
             <div class="hea-stances">
               {issue.groups.map((g, gi) => (
                 <div class="hea-stance" style={`--stance-c:${colors[gi % 3]}`}>
-                  <h4>{(g.side as any)[L]}</h4>
+                  <h4>{pickLoc(g.side as any, lang)}</h4>
                   {g.items.map((it) => (
                     <blockquote class="hea-quote">
                       {it.kind === 'paraphrase' ? (
                         <span>
                           <span class="hea-asof">{t('s5.paraphrase')}</span>{' '}
-                          {zh ? it.text : it.en}
+                          {zh ? it.text : tx(it.en, lang, it.text)}
                         </span>
                       ) : zh ? (
                         <span>
@@ -80,7 +80,9 @@ const colors = ['var(--bg-cat-0)', 'var(--bg-cat-1)', 'var(--bg-cat-2)'];
                         </span>
                       ) : (
                         <span>
-                          {it.kind === 'phrase' ? it.en : `“${it.en}”`}
+                          {it.kind === 'phrase'
+                            ? tx(it.en, lang, it.text)
+                            : `“${tx(it.en, lang, it.text)}”`}
                         </span>
                       )}
                       <footer>
@@ -97,7 +99,7 @@ const colors = ['var(--bg-cat-0)', 'var(--bg-cat-1)', 'var(--bg-cat-2)'];
             </div>
             <p class="bp-note">
               <b>{t('s5.missing')}</b>
-              {(issue.missing as any)[L]}
+              {pickLoc(issue.missing as any, lang)}
             </p>
           </div>
         ))

@@ -6,6 +6,7 @@
  * 顯示 coverageNote。不連 /housing/positions/（該子頁選前不公開）。
  * 英文頁的引語附本站翻譯（原文為中文）。
  */
+import { pickLoc, tx } from '../../../i18n/overlay';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { housingHome } from '../../../i18n/housing-home';
 import { DATA, fmtPeriod } from '../../../utils/housing/data';
@@ -32,8 +33,10 @@ const PICKS: { actor: string; prefix: string }[] = [
   { actor: 'scholar-huang', prefix: '新青安透過低利率' },
 ];
 const enHome = housingHome('en').quotesEn as Record<string, string>;
-const tr = (key: string): string | undefined =>
+const enOf = (key: string): string | undefined =>
   EN_DATA.quotes[key] ?? enHome[key];
+const tr = (key: string): string | undefined =>
+  enOf(key) && tx(enOf(key)!, lang);
 const out: any[] = [];
 for (const p of PICKS) {
   const a = pos.actors.find((x: any) => x.id === p.actor);
@@ -110,7 +113,7 @@ const coverage: string = loc(pos.coverageNote, lang);
     </div>
     <details class="hs-limits" open>
       <summary>{S.coverage}</summary>
-      <p lang={zh ? 'zh-TW' : 'en'}>{coverage}</p>
+      <p lang={lang}>{coverage}</p>
     </details>
     <p class="hs-fine">{S.more}</p>
   </div>

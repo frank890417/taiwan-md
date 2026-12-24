@@ -3,6 +3,7 @@
  *
  * zh-TW 與 en 完整；其他語言一律退 en（跟 health.ts 同一個做法）。
  */
+import { tx } from './overlay.ts';
 type Dict = Record<string, string>;
 
 const zh: Dict = {
@@ -116,6 +117,7 @@ export function useTravelT(lang: string) {
   const d = travelUI[lang] || en;
   return (key: string, vars?: Record<string, string | number>) => {
     let s = d[key] ?? en[key] ?? zh[key] ?? key;
+    if (lang !== 'zh-TW') s = tx(s, lang, zh[key]);
     if (vars)
       for (const [k, v] of Object.entries(vars))
         s = s.split(`{${k}}`).join(String(v));

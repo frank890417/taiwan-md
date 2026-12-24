@@ -3,6 +3,7 @@
  * S3County — 第 3 節：各縣市房貸負擔率排序條，底帶是內政部四級分級（30／40／50%），虛線是全國值。
  * 圖：RankBands，資料表 affordability / affordability-by-county-2026Q1；分級門檻讀 affordability.json 的 bands。
  */
+import { pickLoc, tx } from '../../../i18n/overlay';
 import RankBands from '../charts/RankBands.astro';
 import RelatedChips from './RelatedChips.astro';
 import { housingHome } from '../../../i18n/housing-home';
@@ -25,9 +26,8 @@ const { lang } = Astro.props;
 const T = housingHome(lang);
 const S = T.s3;
 const zh = lang === 'zh-TW';
-const L = zh ? 'zh' : 'en';
 const tbl = getTable('affordability', 'affordability-by-county-2026Q1');
-const nameOf = (r: any) => r.name[L] ?? r.name.en ?? r.name.zh;
+const nameOf = (r: any) => pickLoc(r.name, lang);
 const nat = tbl.rows.find((r: any) => r.key === '全國');
 const counties = tbl.rows.filter((r: any) => r.key !== '全國');
 const sorted = [...counties].sort(
@@ -41,11 +41,13 @@ for (const r of getTable('vacancy', 'low-use-by-county-2025H2').rows)
   enOfZh[r.key] = r.name.en;
 const have = new Set(counties.map((r: any) => r.key));
 const missingKeys = QINGAN_COUNTIES.filter((c) => !have.has(c));
-const missing = missingKeys.map((k) => (zh ? k : (enOfZh[k] ?? k))).join(S.sep);
+const missing = missingKeys
+  .map((k) => (zh ? k : tx(enOfZh[k] ?? k, lang, k)))
+  .join(S.sep);
 
 // 分級：由低到高 affordable → slightlyLow → low → veryLow
 const lv = (id: string) => BAND_LEVELS.find((b) => b.id === id)!;
-const labelOf = (id: string) => (zh ? lv(id).label.zh : lv(id).label.en);
+const labelOf = (id: string) => pickLoc(lv(id).label, lang);
 const b1 = lv('affordable').max as number;
 const b2 = lv('slightly-low').max as number;
 const b3 = lv('low').max as number;
@@ -75,7 +77,7 @@ const rows = sorted.map((r: any) => ({
   note: r.smallSample
     ? zh
       ? '樣本少於 100 筆'
-      : 'fewer than 100 sales'
+      : tx('fewer than 100 sales', lang, '樣本少於 100 筆')
     : undefined,
 }));
 const fx: any = DATA.fixtures.officialAffordability;

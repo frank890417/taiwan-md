@@ -1,3 +1,4 @@
+import { hasTx, tx } from './overlay.ts';
 import { ui, defaultLang, showDefaultLang } from './ui';
 import type { Lang } from '../types';
 import { ALL_LANGUAGE_CODES } from '../config/languages';
@@ -59,6 +60,15 @@ export function getFallbackChain(lang: Lang): readonly Lang[] {
 export function useTranslations(lang: Lang) {
   const chain = FALLBACK_CHAIN[lang] || [lang, defaultLang];
   return function t(key: TranslationKey) {
+    // 該語言沒有這個鍵時先讀英文再走譯文疊層，補到之前才照舊的退回順序。
+    if (lang !== defaultLang && lang !== 'en') {
+      const own = dictionaries[lang]?.[key];
+      if (own !== undefined && own !== null && own !== '') return own;
+      const enText = dictionaries.en?.[key];
+      if (enText && hasTx(enText, lang))
+        return tx(enText, lang, dictionaries[defaultLang]?.[key]);
+      if (enText) tx(enText, lang, dictionaries[defaultLang]?.[key]); // 收集模式記一筆
+    }
     for (const code of chain) {
       const value = dictionaries[code]?.[key];
       if (value !== undefined && value !== null && value !== '') {

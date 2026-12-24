@@ -3,6 +3,7 @@
  * health-acp.template.astro — /health/advance-care-planning/ 安寧與預立醫療決定流程指南。
  * 條文與數字出處見 src/i18n/health/acp.ts 檔頭；結構化資料 FAQPage＋BreadcrumbList。
  */
+import { tx, txTree } from '../i18n/overlay';
 import '../styles/budget.css';
 import '../styles/health.css';
 import '../styles/topics-foundation.css';
@@ -20,7 +21,7 @@ import { rich, source } from '../utils/health/sources';
 
 const lang = getLangFromUrl(Astro.url);
 const { t, zh, topic, wan, nf } = healthCtx(lang);
-const c = copyAll[zh ? 'zh' : 'en'];
+const c = zh ? copyAll.zh : txTree(copyAll.en, lang, copyAll.zh);
 const A = topic.acp;
 const dateZh = (s: string) => {
   const [y, m, d] = s.split('-').map(Number);
@@ -35,9 +36,9 @@ const vars = {
   points: nf(A.acpPoints),
   acpSince: dateZh(A.acpSince),
   acpExpand: dateZh(A.acpExpand),
-  reach: zh ? '180 萬人' : '1.8 million people',
+  reach: zh ? '180 萬人' : tx('1.8 million people', lang, '180 萬人'),
 };
-const r = (s: string) => rich(s, vars);
+const r = (s: string) => rich(s, vars, undefined, lang);
 const plain = (s: string) =>
   Object.entries(vars).reduce(
     (a, [k, v]) => a.split(`{${k}}`).join(String(v)),

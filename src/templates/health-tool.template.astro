@@ -6,6 +6,7 @@
  * 這支只負責把文案（src/i18n/health/toolpages.ts）裡的 {佔位} 用規則檔的數字代入，
  * 以及把對的工具元件放進 ToolFrame。
  */
+import { pickLoc, txTree } from '../i18n/overlay';
 import '../styles/budget.css';
 import '../styles/health.css';
 import ToolPage from '../components/tools/ToolPage.astro';
@@ -31,7 +32,9 @@ const { slug } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const zh = lang === 'zh-TW';
 const t = useHealthT(lang);
-const copy = toolPages[slug][zh ? 'zh' : 'en'];
+const copy = zh
+  ? toolPages[slug].zh
+  : txTree(toolPages[slug].en, lang, toolPages[slug].zh);
 const vars = toolVars(slug);
 const f = (s: string) => fillVars(s, vars);
 
@@ -120,7 +123,7 @@ const related = [
       {
         figures.map((fg: any) => (
           <li>
-            {zh ? fg.zh : fg.en}：
+            {pickLoc(fg, lang)}：
             {fg.sources.map((k: string, i: number) => (
               <>
                 {i > 0 && '、'}

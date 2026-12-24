@@ -20,6 +20,8 @@
  */
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
+import { txTree } from '../i18n/overlay';
+import { localPath } from '../i18n/localize-html';
 
 type GsatCopy = {
   meta: { title: string; description: string };
@@ -156,7 +158,7 @@ const gsatCopy: Partial<Record<GsatLang, GsatCopy>> = {
         '2026/1/17–01/19，約 12.1 萬名考生同時走進考場；下一場學測 2027/1/22–24',
       countdownLabel: '距下一場學測',
       dayUnit: '天',
-      dateLabel: '116學年度 · 2027/1/22（四）– 1/24（六）',
+      dateLabel: '116學年度 · 2027/1/22（五）– 1/24（日）',
       recentTitle: '115學年度學測已落幕',
       recentSubtitle: '放榜日期 2026/2/25，六科全考人數占 46.09%',
       dateEmphasis: '2027/1/22–24',
@@ -617,7 +619,7 @@ const gsatCopy: Partial<Record<GsatLang, GsatCopy>> = {
         'Jan 17–19, 2026: ~121,000 examinees; next GSAT Jan 22–24, 2027',
       countdownLabel: 'Days until next GSAT',
       dayUnit: 'days',
-      dateLabel: 'Academic year 116 · 2027/1/22 (Thu) – 1/24 (Sat)',
+      dateLabel: 'Academic year 116 · 2027/1/22 (Fri) – 1/24 (Sun)',
       recentTitle: 'AY115 GSAT has concluded',
       recentSubtitle: 'Scores released 2026/2/25; 46.09% took all six subjects',
       dateEmphasis: '2027/1/22–24',
@@ -644,7 +646,7 @@ const gsatCopy: Partial<Record<GsatLang, GsatCopy>> = {
         'The fairness debate was never just about question difficulty. Chen Wan-chi\u2019s team linked 2014–2020 national admission data: at stage one, low-income students pass at lower rates — because GSAT scores themselves reflect family resources. The same study debunks a popular myth: at equal scores, disadvantaged students are admitted at higher rates in stage-two portfolio reviews, showing interviews do not skew toward the rich as assumed. The pandemic deepened another layer — rural students lacked a stable camera and an accompanying parent, not online classes; since GSAT covers grade-10 and 11 curricula, two full years of schooling resources are scored on one paper.',
       fairnessQuote: {
         text: '\u201cNo matter how education policy changes, so long as society rewards a single path of success through cutthroat competition, people will be induced into the wrong methods, distorting their true selves and extinguishing love of learning.\u201d',
-        who: '— Chen Wan-chi, Deputy Dean, Institute for Advanced Studies in Humanities and Social Sciences, Peking University',
+        who: '— Chen Wan-chi, Deputy Dean, Institute for Advanced Studies in Humanities and Social Sciences, National Taipei University',
       },
       articleLink: {
         href: '/society/%E5%AD%B8%E6%B8%AC/',
@@ -1057,7 +1059,8 @@ const gsatCopy: Partial<Record<GsatLang, GsatCopy>> = {
 };
 
 const lang = getLangFromUrl(Astro.url);
-const copy: GsatCopy = gsatCopy[lang] ?? (gsatCopy['zh-TW'] as GsatCopy);
+const copy: GsatCopy =
+  gsatCopy[lang] ?? txTree(gsatCopy.en as GsatCopy, lang, gsatCopy['zh-TW']);
 const pageTitle = copy.meta.title;
 const pageDescription = copy.meta.description;
 
@@ -1077,98 +1080,98 @@ const maxVal = Math.max(...bars.map((b) => b.value));
 const subjectCardIcons = ['國', '英', 'A', 'B', '社', '自'];
 
 // ===== 實用準備清單：明確區分「當年度簡章規定」與「行前建議」 =====
+const examDayZh = {
+  title: '考前一晚到入場前：學測應試準備清單',
+  intro:
+    '把本區當作行前檢查表，不當成簡章的替代品。考場規定、有效證件與可攜物品應以當年度大考中心簡章、試場分配表與考區公告為準。',
+  packingTitle: '出門前，逐項勾選',
+  packing: [
+    '當年度簡章規定的應試有效證件正本；學生證不是應試有效證件，請勿只帶學生證。',
+    '黑色 2B 軟心鉛筆、乾淨橡皮擦、黑色墨水筆與透明墊板；各考科細節仍須依當年度簡章確認。',
+    '如需攜帶文具，使用無文字符號的透明文具袋（盒），避免帶入無法辨識或不符規範的用品。',
+    '考區、試場與座位資訊；預留進場查驗與交通延誤時間，並準備至少一個備用交通方案。',
+    '保暖衣物、雨具與個人必要藥物；醫療用品若可能影響應試，請提早向大考中心確認是否需要申請服務。',
+  ],
+  avoidTitle: '不要帶進座位',
+  avoid: [
+    '行動電話、智慧手錶、智慧眼鏡、智慧手環、耳機等電子穿戴式裝置。',
+    '未獲允許的電子設備、筆記、書籍、計算機或不符合當年度簡章規範的文具。',
+    '任何拿不準的物品：不放在座位周邊，於考試前向考區人員確認。',
+  ],
+  flowTitle: '前一日 → 考試當日',
+  flow: [
+    {
+      time: '考前一日',
+      text: '查大考中心試場分配與座位資訊，核對自己報考的科目與節次；先走一次或在地圖上確認路線，至少備妥兩種交通方案。',
+    },
+    {
+      time: '出門前',
+      text: '再確認有效證件正本與合規文具；所有電子裝置關機、不帶進座位。',
+    },
+    {
+      time: '抵達考區',
+      text: '依考區開放時間與試務人員指示入場；冷靜確認試場與座位，不只依賴手機截圖。',
+    },
+    {
+      time: '考試進行中',
+      text: '先讀答案卡與試題本說明；身體不適或遇到試務問題時舉手請監試人員協助，不要自行處理。',
+    },
+  ],
+  supportTitle: '需要特殊應考服務？',
+  support:
+    '身心障礙或重大傷病考生，應在大考中心公告的報名期限內，依年度規定提出應考服務申請。服務可能包括便於應試的座位、低樓層或特殊試場、輔具、延長考試時間、放大或點字試題等，均依個案與審查結果辦理。',
+  supportLink: '大考中心：身心障礙及重大傷病考生應考服務',
+  brochureLink: '116 學年度考試簡章（大考中心 PDF）',
+  notice:
+    '考試日期、可攜物品、違規處理與服務申請均可能逐年更新；最後決定以當年度簡章及考區公告為準。',
+};
+const examDayEn = {
+  title: 'Before the bell: a practical GSAT checklist',
+  intro:
+    'Pack with the current CEEC brochure open. This is a preparation aid—not a substitute for the annual rules, venue notice, or your admission information.',
+  packingTitle: 'Pack before leaving home',
+  packing: [
+    'Original valid identity document required by the current brochure (a student ID is not a valid test-day identity document).',
+    'Black 2B pencils, a clean eraser, black-ink pen, and a transparent writing pad; check the current brochure for subject-specific rules.',
+    'A transparent stationery pouch with no printed text or symbols, if you need to carry stationery together.',
+    'A route plan, venue and seat information, plus enough time for entrance checks and unexpected transport delays.',
+    'Warm or rain gear and personally required medication; ask CEEC in advance if a medical item needs test-day accommodation.',
+  ],
+  avoidTitle: 'Do not bring these to your seat',
+  avoid: [
+    'Mobile phones, smart watches, smart glasses, wristbands, earphones, or other electronic wearable devices.',
+    'Unapproved electronic equipment, notes, books, calculators, or stationery that does not meet the current brochure rules.',
+    'Any item you are unsure about: leave it outside the test seat or confirm with the test center before the session begins.',
+  ],
+  flowTitle: 'The day before → the day of the exam',
+  flow: [
+    {
+      time: 'The day before',
+      text: 'Check the CEEC venue/seating notice, test subjects and timetable; walk or map the route and prepare two transport options.',
+    },
+    {
+      time: 'Before departure',
+      text: 'Recheck your original identity document and permitted stationery. Turn off devices and keep them out of the test seat.',
+    },
+    {
+      time: 'At the venue',
+      text: 'Follow the test center’s admission time and staff directions. Confirm your room and seat calmly; do not rely on a screenshot alone.',
+    },
+    {
+      time: 'During the session',
+      text: 'Read the answer-sheet and booklet instructions first. If you are unwell or have a test-site problem, raise your hand and ask a proctor rather than handling it alone.',
+    },
+  ],
+  supportTitle: 'Need an accommodation?',
+  support:
+    'Candidates with disabilities or major illnesses should apply through the CEEC’s annual accommodation process within the published registration window. Services may include accessible seating, assistive devices, a separate or lower-floor room, extra testing time, enlarged or braille papers, and other case-based arrangements.',
+  supportLink: 'CEEC accommodation application information',
+  brochureLink: 'AY116 CEEC exam brochure (official PDF)',
+  notice:
+    'Rules, permitted items and schedules can change each year. The current CEEC brochure and test-center notice always control.',
+};
 const examDay =
-  lang === 'en'
-    ? {
-        title: 'Before the bell: a practical GSAT checklist',
-        intro:
-          'Pack with the current CEEC brochure open. This is a preparation aid—not a substitute for the annual rules, venue notice, or your admission information.',
-        packingTitle: 'Pack before leaving home',
-        packing: [
-          'Original valid identity document required by the current brochure (a student ID is not a valid test-day identity document).',
-          'Black 2B pencils, a clean eraser, black-ink pen, and a transparent writing pad; check the current brochure for subject-specific rules.',
-          'A transparent stationery pouch with no printed text or symbols, if you need to carry stationery together.',
-          'A route plan, venue and seat information, plus enough time for entrance checks and unexpected transport delays.',
-          'Warm or rain gear and personally required medication; ask CEEC in advance if a medical item needs test-day accommodation.',
-        ],
-        avoidTitle: 'Do not bring these to your seat',
-        avoid: [
-          'Mobile phones, smart watches, smart glasses, wristbands, earphones, or other electronic wearable devices.',
-          'Unapproved electronic equipment, notes, books, calculators, or stationery that does not meet the current brochure rules.',
-          'Any item you are unsure about: leave it outside the test seat or confirm with the test center before the session begins.',
-        ],
-        flowTitle: 'The day before → the day of the exam',
-        flow: [
-          {
-            time: 'The day before',
-            text: 'Check the CEEC venue/seating notice, test subjects and timetable; walk or map the route and prepare two transport options.',
-          },
-          {
-            time: 'Before departure',
-            text: 'Recheck your original identity document and permitted stationery. Turn off devices and keep them out of the test seat.',
-          },
-          {
-            time: 'At the venue',
-            text: 'Follow the test center’s admission time and staff directions. Confirm your room and seat calmly; do not rely on a screenshot alone.',
-          },
-          {
-            time: 'During the session',
-            text: 'Read the answer-sheet and booklet instructions first. If you are unwell or have a test-site problem, raise your hand and ask a proctor rather than handling it alone.',
-          },
-        ],
-        supportTitle: 'Need an accommodation?',
-        support:
-          'Candidates with disabilities or major illnesses should apply through the CEEC’s annual accommodation process within the published registration window. Services may include accessible seating, assistive devices, a separate or lower-floor room, extra testing time, enlarged or braille papers, and other case-based arrangements.',
-        supportLink: 'CEEC accommodation application information',
-        brochureLink: 'AY116 CEEC exam brochure (official PDF)',
-        notice:
-          'Rules, permitted items and schedules can change each year. The current CEEC brochure and test-center notice always control.',
-      }
-    : {
-        title: '考前一晚到入場前：學測應試準備清單',
-        intro:
-          '把本區當作行前檢查表，不當成簡章的替代品。考場規定、有效證件與可攜物品應以當年度大考中心簡章、試場分配表與考區公告為準。',
-        packingTitle: '出門前，逐項勾選',
-        packing: [
-          '當年度簡章規定的應試有效證件正本；學生證不是應試有效證件，請勿只帶學生證。',
-          '黑色 2B 軟心鉛筆、乾淨橡皮擦、黑色墨水筆與透明墊板；各考科細節仍須依當年度簡章確認。',
-          '如需攜帶文具，使用無文字符號的透明文具袋（盒），避免帶入無法辨識或不符規範的用品。',
-          '考區、試場與座位資訊；預留進場查驗與交通延誤時間，並準備至少一個備用交通方案。',
-          '保暖衣物、雨具與個人必要藥物；醫療用品若可能影響應試，請提早向大考中心確認是否需要申請服務。',
-        ],
-        avoidTitle: '不要帶進座位',
-        avoid: [
-          '行動電話、智慧手錶、智慧眼鏡、智慧手環、耳機等電子穿戴式裝置。',
-          '未獲允許的電子設備、筆記、書籍、計算機或不符合當年度簡章規範的文具。',
-          '任何拿不準的物品：不放在座位周邊，於考試前向考區人員確認。',
-        ],
-        flowTitle: '前一日 → 考試當日',
-        flow: [
-          {
-            time: '考前一日',
-            text: '查大考中心試場分配與座位資訊，核對自己報考的科目與節次；先走一次或在地圖上確認路線，至少備妥兩種交通方案。',
-          },
-          {
-            time: '出門前',
-            text: '再確認有效證件正本與合規文具；所有電子裝置關機、不帶進座位。',
-          },
-          {
-            time: '抵達考區',
-            text: '依考區開放時間與試務人員指示入場；冷靜確認試場與座位，不只依賴手機截圖。',
-          },
-          {
-            time: '考試進行中',
-            text: '先讀答案卡與試題本說明；身體不適或遇到試務問題時舉手請監試人員協助，不要自行處理。',
-          },
-        ],
-        supportTitle: '需要特殊應考服務？',
-        support:
-          '身心障礙或重大傷病考生，應在大考中心公告的報名期限內，依年度規定提出應考服務申請。服務可能包括便於應試的座位、低樓層或特殊試場、輔具、延長考試時間、放大或點字試題等，均依個案與審查結果辦理。',
-        supportLink: '大考中心：身心障礙及重大傷病考生應考服務',
-        brochureLink: '116 學年度考試簡章（大考中心 PDF）',
-        notice:
-          '考試日期、可攜物品、違規處理與服務申請均可能逐年更新；最後決定以當年度簡章及考區公告為準。',
-      };
+  lang === 'zh-TW' ? examDayZh : txTree(examDayEn, lang, examDayZh);
 ---
 
 <Layout lang={lang} title={pageTitle} description={pageDescription}>
@@ -1212,7 +1215,7 @@ const examDay =
         </div>
         <a
           class="cta-primary"
-          href={copy.related.articles[0]?.href ?? '/exams/gsat/'}
+          href={localPath(copy.related.articles[0]?.href ?? '/exams/', lang)}
         >
           {copy.role.primaryCta}
         </a>
@@ -1240,7 +1243,7 @@ const examDay =
         </blockquote>
         <a
           class="cta-primary cta-article"
-          href={copy.curation.articleLink.href}
+          href={localPath(copy.curation.articleLink.href, lang)}
         >
           {copy.curation.articleLink.label}
         </a>
@@ -1325,7 +1328,7 @@ const examDay =
                 <h3 class="group-title">{g.group}</h3>
                 <div class="people-grid">
                   {g.items.map((p) => (
-                    <a class="card person-card" href={p.href}>
+                    <a class="card person-card" href={localPath(p.href, lang)}>
                       <div
                         class="person-badge"
                         style={`background:${accents[0]}`}
@@ -1466,7 +1469,7 @@ const examDay =
         <div class="article-grid">
           {
             copy.related.articles.map((a) => (
-              <a class="card article-card" href={a.href}>
+              <a class="card article-card" href={localPath(a.href, lang)}>
                 <span
                   class="article-badge"
                   style={`background:${a.badge === 'Featured' ? accents[0] : a.badge === 'Hub' ? accents[2] : accents[1]}`}

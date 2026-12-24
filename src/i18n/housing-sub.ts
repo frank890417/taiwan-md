@@ -11,6 +11,7 @@
  * - 書寫紀律（MANIFESTO §11）：無對位句型、無破折號、不中英夾雜（專有名詞除外）。
  * - 需能被 `node --experimental-strip-types` 直接載入：不 import 任何 .astro 或 JSON。
  */
+import { txTree } from './overlay.ts';
 
 // 語言鍵包在 byLang 底下：check-ui-language.mjs 靠「'zh-TW': {」「en: {」這種行認語言區塊
 const dicts = {
@@ -801,7 +802,7 @@ const en: Dict = dicts.byLang.en;
 
 /** 其他語言回 en（ja、ko 也回 en）。 */
 export function housingSub(lang: string): Dict {
-  return lang === 'zh-TW' ? zh : en;
+  return lang === 'zh-TW' ? zh : txTree(en, lang, zh);
 }
 export type HousingSubDict = Dict;
 
