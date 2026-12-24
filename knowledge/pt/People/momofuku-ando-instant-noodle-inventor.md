@@ -49,7 +49,7 @@ Tainan, então centro comercial e cultural de Taiwan, ofereceu ao jovem Wu Pai-f
 
 ## O Comerciante de Tecidos de Yongle-cho: A Aventura Comercial de Dadaocheng
 
-Em 1932, aos 22 anos, Wu Pai-fu usou a herança deixada pelo pai, administrada pelo avô, para abrir um negócio em Yongle-cho (永樂町, na atual Dadaocheng), em Taipé. Ali fundou a "Toyo Boshoku" (東洋莫大小 / 東洋織品), que comprava malhas do Japão continental e as vendia em Taiwan[^2] [^4] [^25].
+Em 1932, aos 22 anos, Wu Pai-fu usou a herança deixada pelo pai, administrada pelo avô, para abrir um negócio em Yongle-cho (永樂町, na atual Dadaocheng), em Taipé. Ali fundou a "Toyo Meriyasu" (東洋莫大小 / 東洋織品), que comprava malhas do Japão continental e as vendia em Taiwan[^2] [^4] [^25].
 
 Dadaocheng era então o entreposto de chá e tecidos de toda Taiwan, e o epicentro do capital étnico taiwanês. Wu Pai-fu negociava ali com comerciantes de toda a ilha, internalizando a importância de "canais de distribuição" e "marca". Estabeleceu linhas comerciais frequentes entre Taipé e Osaka, e em 1933 expandiu-se com a "Nitto Shokai" (日東商會) no norte de Osaka.
 
