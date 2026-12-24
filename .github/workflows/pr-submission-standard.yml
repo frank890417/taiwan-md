@@ -1,0 +1,56 @@
+name: PR Submission Standard
+
+# 投稿標準的紅綠燈（新文章與大改）。標準：docs/editorial/SUBMISSION-STANDARD.md
+#
+# 安全：PR 內容是不可信輸入。
+#   - 用 pull_request（不是 pull_request_target）：拿不到任何金鑰，token 唯讀。
+#   - checkout 的是主線（base.sha），PR 的 commit 只 fetch 成 git 物件當資料讀，
+#     從不 checkout、不執行。
+#   - 事件欄位一律走 env，不插進 shell。
+# 留言在另一支 pr-submission-comment.yml（本支對 fork PR 沒有寫入權限）。
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+    paths:
+      - 'knowledge/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: submission-standard-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  submission-standard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout trusted base
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            scripts/tools
+            src/config
+
+      - name: Fetch PR commit as data
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: git fetch --no-tags --filter=blob:none origin "refs/pull/${PR_NUMBER}/head"
+
+      - name: Check submission standard
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set +e
+          python3 -I scripts/tools/submission-gate.py --base "$BASE_SHA" --head "$HEAD_SHA" --out "$RUNNER_TEMP/report.md"
+          code=$?
+          [ -f "$RUNNER_TEMP/report.md" ] && cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          exit $code
