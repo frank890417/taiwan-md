@@ -23,10 +23,10 @@ author: 'Taiwan.md'
 featured: false
 readingTime: 10
 translatedFrom: 'Geography/台灣地圖怎麼讀.md'
-sourceCommitSha: '7112a42174'
-sourceContentHash: 'sha256:783331623e08145d'
-sourceBodyHash: 'sha256:c02d04b140031bb1'
-translatedAt: '2026-12-24T04:25:26Z'
+sourceCommitSha: '458097278c'
+sourceContentHash: 'sha256:dfff558c852eb971'
+sourceBodyHash: 'sha256:760bca4c393acd07'
+translatedAt: '2026-12-24T08:04:08+00:00'
 lastVerified: 2026-04-07
 lastHumanReview: true
 ---
@@ -93,7 +93,7 @@ Taiwan's geography education divides the main island into five major landforms:[
 
 **Basins** account for roughly 11%. The Taichung Basin at 380 square kilometers is the largest; the Taipei Basin at 200 square kilometers is the best known; and the Puli Basin cluster is surrounded on all sides by mountains.
 
-The eastern two-thirds is mostly mountainous, while about nine in ten people live on the western plains.[^4] That ratio alone explains many things about Taiwan: why population density in the east is so low, why traffic is so congested in the west, why indigenous peoples mostly live in the mountains.
+The eastern two-thirds is mostly mountainous, while about nine in ten people live on the western plains.[^4] That distribution helps explain why the east is sparsely populated and why traffic is heavier in the west. At the end of 2025, 165,869 of Taiwan's 629,456 registered Indigenous people, about 26.4%, had household registrations in one of the 30 designated mountainous Indigenous districts.[^20][^21]
 
 ## The Line That Does Not Exist
 
@@ -173,3 +173,7 @@ From Lopo Homem's sheepskin map of 1554 to Google Maps on your phone in 2026, ev
 [^18]: [Tsao Yung-ho — Wikipedia](https://zh.wikipedia.org/zh-hant/%E6%9B%B9%E6%B0%B8%E5%92%8C) — Self-taught Academia Sinica academician, proficient in eight languages, proposed the "Taiwan Island History" concept in 1990.
 
 [^19]: [Stepping onto the World Stage — Taiwan Panorama (EN)](https://www.taiwan-panorama.com/en/Articles/Details?Guid=72902122-4b8a-42d6-a8cd-ed66bdb3a601&CatId=7&postname=Stepping+onto+the+World+Stage-Taiwan+on+Old+Maps) — Wang Chia-hsiang's twenty-year tracking of Taiwan across world historical maps; "maps record how the world sees Taiwan."
+
+[^20]: [Council of Indigenous Peoples: Indigenous population statistics for December 2025](https://www.cip.gov.tw/zh-tw/news/data-list/6EBE68EA8288674E/8460768000536E29A4B571F18AE92066-info.html) — The district tables list population by place of household registration. The 30 designated mountainous Indigenous districts total 165,869 people.
+
+[^21]: [Ministry of the Interior: Indigenous population at the end of 2025](https://www.moi.gov.tw/News_Content.aspx?n=2&s=336847&sms=9009) — The nationwide registered Indigenous population was 629,456 at year-end.
