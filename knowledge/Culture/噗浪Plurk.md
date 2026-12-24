@@ -4,7 +4,7 @@ description: '2008 年上線的微網誌平台噗浪，用橫向捲動的「河�
 date: 2026-04-01
 image: '/article-images/culture/plurk-on-psp-coscup-2009.webp'
 imageAlt: '2009 年 8 月的 COSCUP，一台白色 PSP 掌上遊戲機的螢幕開著噗浪'
-imageCredit: 'othree / Wikimedia Commons'
+imageCredit: 'othree / Wikimedia Commons（裁切）'
 imageLicense: 'CC BY 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:COSCUP_2009_PSP_(3826710998).jpg'
 category: 'Culture'
