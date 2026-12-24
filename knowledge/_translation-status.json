@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T11:10:37+08:00",
-    "zhCommitHead": "04cd2422e1",
+    "lastUpdated": "2026-12-24T11:15:59+08:00",
+    "zhCommitHead": "92dbed12a8",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1486,
-        "fresh": 1254,
-        "stale": 52,
+        "fresh": 1255,
+        "stale": 51,
         "metadata_stale": 12,
         "missing": 168,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1217,
-        "stale": 44,
+        "fresh": 1218,
+        "stale": 43,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -62081,21 +62081,19 @@
         "de": {
           "path": "de/Lifestyle/taiwan-garbage-truck-music.md",
           "translatedFrom": "Lifestyle/台灣垃圾車音樂.md",
-          "sourceCommitSha": "4a95859b1",
-          "sourceContentHash": "sha256:02bd3943b09e813f",
-          "sourceBodyHash": "sha256:45fcf1e43c9080d6",
-          "translatedAt": "2026-09-23T14:55:56+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:e82950e8af0a5626",
+          "sourceBodyHash": "sha256:d4dad6fc21502d98",
+          "translatedAt": "2026-12-24T03:45:02+08:00",
           "translationLastCommit": "44b841d7",
           "translationLastModified": "2026-09-23T17:33:59+08:00",
           "inferred": false,
-          "footnoteDefs": 19,
-          "bytes": 21809,
+          "footnoteDefs": 18,
+          "bytes": 20981,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+43 -17"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -73748,19 +73746,19 @@
         "ko": {
           "path": "ko/Society/taiwan-defense-modernization.md",
           "translatedFrom": "Society/台灣國防與軍事現代化.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:88d0dbdb8874357c",
-          "sourceBodyHash": "sha256:22e1d83beded6641",
-          "translatedAt": "2026-06-22T00:30:00+08:00",
+          "sourceCommitSha": "87dd202e87",
+          "sourceContentHash": "sha256:b2088dd609299aa4",
+          "sourceBodyHash": "sha256:962d46f623178203",
+          "translatedAt": "2026-12-24T03:15:35.079752+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
-          "footnoteDefs": 22,
-          "bytes": 34250,
+          "footnoteDefs": 23,
+          "bytes": 34921,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (23→22)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Society/taiwan-defense-modernization.md",
@@ -108510,8 +108508,8 @@
           "sourceContentHash": "sha256:fe0611b0dd3d0f67",
           "sourceBodyHash": "sha256:1462f1a1287afa37",
           "translatedAt": "2026-12-24T03:44:30+08:00",
-          "translationLastCommit": "",
-          "translationLastModified": "",
+          "translationLastCommit": "92dbed12",
+          "translationLastModified": "2026-12-24T11:10:38+08:00",
           "inferred": false,
           "footnoteDefs": 28,
           "bytes": 36070,
