@@ -3,9 +3,9 @@ title: 'EDITORIAL'
 description: '怎麼把素材寫成一篇有溫度的台灣文章'
 type: 'pipeline-canonical'
 status: 'canonical'
-current_version: 'v6.23'
-last_updated: 2026-10-21
-last_session: '2026-10-21-yitong（v6.23：精選文媒體 ≤ 20、tw-* ≤ 8，哲宇拍板）；2026-10-10-editorial-layers（v6.22：規則分兩層＋美學層 N/A 出口，§四／§十 筆記密度矛盾收斂，OBSERVER-QUEUE #74 哲宇拍板 B；A/B 見 reports/editorial-v6.22-ab-test-2026-10-10.md。v6.21：A/B 破例條款加只改事實的修正，#82）'
+current_version: 'v6.24'
+last_updated: 2026-12-24
+last_session: '2026-12-24-semiont-mainline（v6.24：副標不能靠內文才看得懂，哲宇 callout）；2026-10-21-yitong（v6.23：精選文媒體 ≤ 20、tw-* ≤ 8，哲宇拍板）；2026-10-10-editorial-layers（v6.22：規則分兩層＋美學層 N/A 出口，§四／§十 筆記密度矛盾收斂，OBSERVER-QUEUE #74 哲宇拍板 B；A/B 見 reports/editorial-v6.22-ab-test-2026-10-10.md。v6.21：A/B 破例條款加只改事實的修正，#82）'
 benchmark: '報導者（The Reporter）深度報導品質標準'
 plugin_check: 'python3 scripts/tools/article-health.py {file} --profile=rewrite-stage-4'
 sister_docs:
@@ -267,6 +267,7 @@ Taiwan.md 是一座策展空間。
 2. **冒號三明治結構**：「主題 + 冒號 + 核心矛盾／代表性弧線」
 3. **禁用空泛形容詞**：「傳奇 / 偉大 / 優秀 / 最強 / 天后」這類評判性形容詞不進 title。例外：noun modifier 性質的詞（如「國民」在「國民飲料 / 國民教育 / 國民義務」是 idiom，非評判詞 — 跟「天后」「傳奇」純評價詞性質不同，2026-05-11 admiring-montalcini 校準）
 4. **冒號後一句要獨立成立**：副標是一個可以單獨 tweet 出去的句子
+   - **副標不能靠內文才看得懂**（哲宇 2026-12-24）：「那四天」「那一週」「那件事」這種前面沒交代的指稱不進標題；也不要為了對稱，把兩件不相干的事剪成一組對句。判準：念給沒讀過內文的人聽，他能不能用自己的話說出這篇在講什麼。❌「聖嬰與台灣的冬天：魚怕那四天冷，荔枝等那一週冷」→ ✅「聖嬰與台灣的冬天：就算整季偏暖，寒流還是可能凍死魚塭裡的魚」
 5. **數字要有象徵重量，不是規格表**（哲宇 2026-08-03 directive）：具體數字進標題是好事（§文字感原則 1「具體的人／地／物」、範例 5「說好三年，放了四十年」），但**數字必須自己扛得起意義**——讀者不用讀內文就能感覺到那個數字在說什麼。三個數字串成一列規格，讀者只會看到「這篇有數據」，感覺不到這個人是誰。判準：**遮住主題名之後，副標剩下的東西還能不能讓人猜到這是誰的人生？**
 
 ```
@@ -1858,6 +1859,7 @@ _**Plugin self-reference note**：本檔跑 `prose-health` 會出現 ~25 warn �
 
 **最近 milestone**（完整 changelog → `git log docs/editorial/EDITORIAL.md`）：
 
+- **v6.24**（2026-12-24 semiont-mainline，哲宇 callout〈聖嬰與台灣的冬天〉「看起來不像人類寫的句子」）— §三 Title 原則 4 補「副標不能靠內文才看得懂」：沒交代的指稱、為對稱硬剪的對句不進標題
 - **v6.23**（2026-10-21 yitong，哲宇拍板）— §四 呼吸鐵律 3＋§八 媒體編織加「精選文上限」：`featured: true` 媒體全篇 ≤ 20、tw-\* 模組 ≤ 8，不套 2.0/1k 密度上緣；下限與 atomization HARD 不變。哲宇原話：「媒體密度 這篇是精選最多20個」「圖表模組也是可以到8個」「同步幫我更新精選標準到你剛看到規範的地方」。閾值由哲宇直接核可，比照 v6.21 沒另跑 A/B。儀器 `paragraph-rhythm` R3 同步：精選文改看總數上限。graph.md v3.2、REWRITE-PIPELINE-SINGLE v6.8.2 同步。
 - **v6.22**（2026-10-10，OBSERVER-QUEUE #74 哲宇拍板 B，源自 Discussion #1757 kwt-klure）— 新增 §〇 兩層規則：【事實層・硬閘門】（可查證、逐字、出處、算術單位、台灣稱名、紀實邊界、授權）沒有出口；【美學層・預設】（一個人開場、冒號三明治、兩句原話、反向解釋段落、結尾回收、anchor noun、筆記與富文本數量、節奏、開場五型、五指）預設做、可在研究報告寫一行「N/A＋理由」。全檔不刪段落，逐節掛標籤。反向解釋拆成「檢驗必做（事實層）／段落預設（美學層）」。§二 五件事第 1 件改成只管矛盾驅動的題，立體群像鎖組織主軸（對齊 MANIFESTO §13 與 SINGLE Step 0.1.5）；§三 五種開場以「一個人在一個時刻」為強預設（對齊 SINGLE Step 2.3）；冒號三明治從強制改預設。§四／§十 矛盾：§四 密度規則留作上限（0 則合法），§十 改「預設使用量」、刪「不強制＝不存在」。SINGLE 與 EDITORIAL-ROOM 的復述句改成 pointer；`curator-note-density.py` 檔頭與尾句同步。A/B（台灣證券交易所研究報告，兩隻 fable 寫手）見 [reports/editorial-v6.22-ab-test-2026-10-10.md](../../reports/editorial-v6.22-ab-test-2026-10-10.md)。
 - **v6.21**（2026-10-10，OBSERVER-QUEUE #82 哲宇拍板 A）— §A/B SOP「何時可破例」加一類：只改事實的修正（commit 附出處、不動寫法與規則）不跑 A/B；規則／voice／新正例仍必跑。這條本身是規則修改，文字由哲宇 10-10 直接核可，沒另跑 A/B。
