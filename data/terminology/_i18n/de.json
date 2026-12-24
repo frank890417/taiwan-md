@@ -4219,7 +4219,7 @@
     "model": "gemma4:12b"
   },
   "包袱": {
-    "gloss": "Stoffbündel, metaphorische Last oder eine Comedy-Nummer",
+    "gloss": "Stoffbündel, eine übertragene Last oder eine komische Pointe",
     "glossHash": "86ea0a1f0f53",
     "model": "gemma4:12b"
   },
@@ -7085,7 +7085,7 @@
     "textHash": "8144eca27793"
   },
   "手搓": {
-    "gloss": "Handarbeit oder selbstgemacht",
+    "gloss": "von Grund auf selbst von Hand gemacht",
     "glossHash": "6b016f6f5d3b",
     "model": "gemma4:12b"
   },
@@ -7885,7 +7885,7 @@
     "model": "gemma4:12b"
   },
   "文化": {
-    "gloss": "Kultur; auch Bildung oder Verstand einer Person",
+    "gloss": "Kultur, auch Bildung oder Kultiviertheit einer Person",
     "glossHash": "09f83fda7159",
     "model": "gemma4:12b"
   },

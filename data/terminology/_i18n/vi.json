@@ -4229,7 +4229,7 @@
     "model": "gemma4:12b"
   },
   "包袱": {
-    "gloss": "bọc vải, gánh nặng hoặc trò đùa",
+    "gloss": "gói đồ bọc vải, gánh nặng theo nghĩa bóng hoặc miếng hài",
     "glossHash": "86ea0a1f0f53",
     "model": "gemma4:12b"
   },
@@ -7091,7 +7091,7 @@
     "textHash": "8144eca27793"
   },
   "手搓": {
-    "gloss": "làm thủ công",
+    "gloss": "tự tay làm từ đầu",
     "glossHash": "6b016f6f5d3b",
     "model": "gemma4:12b"
   },
@@ -7514,7 +7514,7 @@
     "textHash": "06e39d9ebef2"
   },
   "推論": {
-    "gloss": "suy luận của mô hình AI",
+    "gloss": "suy luận của mô hình AI trên dữ liệu đầu vào mới sau huấn luyện",
     "glossHash": "141a34c8a937",
     "model": "gemma4:12b"
   },
