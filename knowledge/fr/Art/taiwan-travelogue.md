@@ -36,10 +36,10 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Art/臺灣漫遊錄.md'
-sourceCommitSha: 'b1a5fea00'
-sourceContentHash: 'sha256:d4818d717761979b'
-sourceBodyHash: 'sha256:45ca26bedda5e227'
-translatedAt: '2026-11-18T10:14:43.841031+00:00'
+sourceCommitSha: '2ec89e45c'
+sourceContentHash: 'sha256:8798d19701fba816'
+sourceBodyHash: 'sha256:c99f99e7d8ef6b61'
+translatedAt: '2026-12-24T08:17:13+00:00'
 ---
 
 ![Yang Shuangzi le 20 novembre 2024, lors de la cérémonie de remise du National Book Award à New York, debout à côté du trophée, vêtue d'un manteau sombre, le visage serein](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
@@ -75,15 +75,15 @@ Le 8 juin 2015, les deux sœurs quittent la chambre de soins palliatifs pour reg
 
 Onze carnets au total, tenus de 1999, quand les sœurs avaient 15 ans, jusqu'au jour précédant la mort de la cadette.
 
-> 📝 **Note du commissaire** : Beaucoup de reportages sur les prix présentent Yang Shuangzi comme une histoire inspirante de « transformation du deuil en accomplissement littéraire ». Mais Yang Ruizi elle-même, dans une interview accordée à Openbook avant la publication de Taiwan Travelogue en 2020, a dit quelque chose de plus lourd : « Le reste de ma vie a été donné par ma sœur. »[^11] Chaque année qu'elle vit depuis ce jour, elle la vit comme un temps emprunté.
+> 📝 **Note du commissaire** : Beaucoup de reportages sur les prix présentent Yang Shuangzi comme une histoire inspirante de « transformation du deuil en accomplissement littéraire ». Dans un portrait publié en 2020, Openbook rapporte ces mots que Yang Ruizi disait souvent : « Tout ce qui me reste à vivre, c’est ma sœur cadette qui me l’a donné. »[^11] Depuis ce jour, chaque année lui semble être du temps emprunté.
 
 ## Une femme nommée « Chihako Aoyama » n'existe pas, mais elle a écrit un livre
 
-Taiwan Travelogue est publié en mars 2020 par Chanshan Publishing. La couverture porte la mention suivante :
+Taiwan Travelogue est publié en mars 2020 par Chanshan Publishing.[^12] La couverture porte la mention suivante :
 
 « **Chihako Aoyama, auteur / Yang Shuangzi, traductrice** »
 
-La bande publicitaire indique aussi « un roman "traduit" ». Avant la publication, un libraire l'a un temps classé dans la section « littérature traduite du japon ». Ce n'est que lorsque Yang Shuangzi a publiquement reconnu, dans une interview avant parution, que Chihako Aoyama était fictive et que tout le livre était de sa propre plume[^12].
+La bande publicitaire indique aussi « un roman "traduit" ». Avant la publication, un libraire l'a un temps classé dans la section « littérature traduite du japon ». Selon Openbook, Yang Shuangzi a expliqué sur Facebook le 30 mars 2020 que l’autrice indiquée sur la couverture était fictive et qu’elle avait écrit tout le livre. La maison d’édition Chanshan l’a confirmé dans un communiqué le 10 avril.[^11]
 
 Le livre possède une structure de fausse attribution à quatre couches. La couche extérieure est la mention auteur/traducteur sur la couverture. La deuxième couche est la préface, signée par « Niichi Saekako », un personnage fictif apparaissant dans d'autres romans de Yang Shuangzi. La troisième couche est le corps du texte en 12 chapitres, raconté à la première personne par la fictive écrivaine aristocrate japonaise de Nagasaki, Chihako Aoyama, qui se souvient de son voyage en 1938, lorsqu'elle est invitée à donner une conférence à Taïwan et parcourt la ligne ferroviaire nord-sud de Taipei à Kaohsiung, accompagnée de la traductrice taïwanaise Wang Chien-ho. La quatrième couche est la postface, attribuée à « Yang Ruohui », sous le titre « Mot de la traductrice », imitant le ton d'une traductrice recherchant les sources de l'auteure, avec des notes de bas de page fictives[^13].
 
@@ -124,9 +124,9 @@ La traductrice Lin King est née en décembre 1993 à New York, de double identi
 
 Ses principes de traduction sont en accord avec l'ensemble de l'esprit du livre. Elle dit : « Pour moi, traduire est une façon de rentrer à la maison. » Elle dit aussi : « Dans l'industrie de l'édition américaine, une traduction fidèle est impossible et non nécessaire. Ils recherchent une traduction "sans couture." » Elle poursuit le contraire, en faisant en sorte que le lecteur « sente » la présence de la traduction. Sur la scène du Booker Prize, elle exprime cette position par une métaphore culinaire : « J'aimerais que nous commencions à considérer la traduction non pas comme de la "purée de fruits", mais comme des "morceaux de fruits juteux", et que nous l'indiquions fièrement sur l'emballage. »[^25]
 
-La version américaine est publiée par Graywolf Press en mars 2024. Le 20 novembre 2024, lors de la cérémonie à New York, elle remporte le prix de littérature traduite du 75ᵉ National Book Award — c'est la première œuvre taïwanaise à recevoir ce prix, et le premier livre traduit du chinois à l'obtenir. Dans la semaine suivant le prix, Taïwan réimprime 15 000 exemplaires et les États-Unis 9 000[^26].
+Graywolf Press publie l’édition américaine le 12 novembre 2024.[^35] Le 20 novembre 2024, lors de la cérémonie à New York, elle remporte le prix de littérature traduite du 75ᵉ National Book Award — c'est la première œuvre taïwanaise à recevoir ce prix, et le premier livre traduit du chinois à l'obtenir. Dans la semaine suivant le prix, Taïwan réimprime 15 000 exemplaires et les États-Unis 9 000[^26].
 
-Le 19 décembre 2024, le président Lai Ching-te reçoit Yang Shuangzi et Lin King au Bureau présidentiel. À partir de la même année, Lin King remporte successivement le Baifang Schell Translation Literary Award et l'ALTA First Translation Prize en 2025. La traduction japonaise de Kumiya Miyako remporte le 10ᵉ Grand Prix japonais de la traduction. Yang Shuangzi remporte personnellement le prix littéraire Wu Sanlian (catégorie littérature) en 2025[^27].
+Le 19 décembre 2024, le président Lai Ching-te reçoit Yang Shuangzi et Lin King au Bureau présidentiel. À partir de la même année, Lin King remporte successivement le Baifang Schell Translation Literary Award et l'ALTA First Translation Prize en 2025. La traduction japonaise de Yuko Miura remporte le 10ᵉ Grand Prix japonais de la traduction.[^36] Yang Shuangzi remporte personnellement le prix littéraire Wu Sanlian (catégorie littérature) en 2025[^27].
 
 En mars 2026, la version britannique est publiée par And Other Stories au Royaume-Uni. En avril, le livre est présélectionné pour le Booker Prize. Le 19 mai 2026, il remporte le prix à la Tate Modern de Londres. Zhuang Ruilin, dans une interview après le Booker Prize, décrit l'impact : « L'effet de ce prix pour Taiwan Travelogue a été plus puissant que lorsque Han Kang a reçu le prix Nobel de littérature. » Dans les trois jours suivant la cérémonie, Chanshan a procédé à trois réimpressions totalisant 70 000 exemplaires, qui, ajoutés aux 40 000 accumulés au cours des 5 années précédentes, portent le tirage total à Taïwan à 110 000 exemplaires. Les droits de publication internationaux ont été vendus dans 24 pays, dont 6 (États-Unis, Royaume-Uni, Australie, Japon, Corée du Sud, Finlande) ont déjà publié des éditions physiques[^28].
 
@@ -202,9 +202,9 @@ Cet article utilise 3 images sous licence CC BY-SA 4.0 de Wikimedia Commons, tou
 
 [^10]: [Mirror Media : Série L'amour des jumeaux](https://www.mirrormedia.mg/story/20170331pol011) — Détails sur le jour du décès de la sœur cadette, quand la sœur aînée a repris la tenue des comptes et a mis 3 jours à déchiffrer le système de notation (coches, cercles, triangles) que seule sa sœur pouvait comprendre.
 
-[^11]: [Openbook : Un roman qui crée son auteur ? Entretien avec l'auteure de Taiwan Travelogue, Yang Shuangzi (2020)](https://www.openbook.org.tw/article/p-63419) — Yang Shuangzi, dans une interview accordée à Openbook avant la publication en 2020, prononce la phrase devenue emblématique : « Le reste de ma vie a été donné par ma sœur. »
+[^11]: [Openbook : entretien avec Yang Shuangzi](https://www.openbook.org.tw/article/p-63419) — Publié le 10 avril 2020, le portrait rend compte du message Facebook du 30 mars et du communiqué de l’éditeur du 10 avril. Yang y évoque aussi sa sœur.
 
-[^12]: [Wikipedia : Taiwan Travelogue](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Première édition par Chanshan Publishing en mars 2020, publiée sous la mention « Chihako Aoyama, auteur / Yang Shuangzi, traductrice », avec la révélation publique de la structure de fausse traduction avant la parution.
+[^12]: [Librairie San Min : Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Notice bibliographique de la première édition publiée par Chanshan.
 
 [^13]: [Wikipedia : Taiwan Travelogue — Structure de fausse attribution de la postface](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Description détaillée de la structure de fausse attribution à quatre couches du livre (mention auteur/traducteur sur la couverture / préface par le personnage fictif Niichi Saekako / 12 chapitres du corps du texte / postface sous le nom de « Yang Ruohui »).
 
@@ -249,3 +249,7 @@ Cet article utilise 3 images sous licence CC BY-SA 4.0 de Wikimedia Commons, tou
 [^33]: [The Reporter : Entretien avec Yang Shuangzi](https://www.twreporter.org/a/interview-taiwan-travelogue-a-novel-writer-yang-shuang-zi) — Yang Shuangzi expose personnellement sa motivation d'écriture après le mouvement Sunflower de 2014 : « La question clé est : qu'est-ce qui différencie Taïwan de la Chine ? »
 
 [^34]: [You Ren Wu : La vie et l'écriture des jumeaux incarnées en une seule personne](https://topic.udn.com/event/2025_0310) — Yang Shuangzi, dans un entretien approfondi avec You Ren Wu, évoque le regret que sa sœur n'ait pas pu voir le prix de Taiwan Travelogue : « Si ce résultat était arrivé un peu plus tôt, ma sœur l'aurait peut-être vu. »
+
+[^35]: [Graywolf Press : catalogue d’automne 2024](https://books-events.graywolfpress.org/fall-2024-catalog-0) — Indique le 12 novembre 2024 comme date de parution de l’édition américaine.
+
+[^36]: [Chuokoron-Shinsha : Taiwan Travelogue remporte l’International Booker Prize 2026](https://prtimes.jp/main/html/rd/p/000000093.000065430.html) — Le communiqué identifie Yuko Miura comme traductrice et rappelle le 10ᵉ Grand Prix japonais de la traduction.
