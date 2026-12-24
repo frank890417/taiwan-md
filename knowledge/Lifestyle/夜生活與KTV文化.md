@@ -2,6 +2,10 @@
 title: '夜生活與KTV文化'
 description: '推開包廂的門，麥克風之前，職業與年齡的差距暫時退場。包廂式 KTV 在 1990 年代興起，和深夜食堂、夜市並列台灣夜生活三大支柱，錢櫃與好樂迪競爭數十年，2019 年公平會第四度禁止兩家結合。包廂也付出過慘痛代價：1992 年神話世界 KTV 縱火案 16 人罹難，2020 年錢櫃林森店火災 6 人死亡，當時預警系統被關閉。「不夜島」的圖像背後，是龐大的夜間服務人力。'
 date: 2026-03-17
+image: '/article-images/lifestyle/ximending-cashbox-partyworld-rainy-night-2017.webp'
+imageCredit: 'eugene_o / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg'
 category: 'Lifestyle'
 tags: ['生活', '夜生活', 'KTV', '深夜食堂', '台灣']
 subcategory: '休閒與娛樂'
@@ -37,6 +41,9 @@ KTV（卡拉 OK TV）是台灣夜生活的核心。包廂式 KTV 在 1990 年代
 
 2020 年 4 月 26 日，台北林森北路的錢櫃林森店發生火災，造成 6 人死亡、數十人受傷；起火原因是儲藏室裡充電中的電池，而火災預警系統當時被關閉。事故隔天台北市政府聯合稽查錢櫃其他分店，四間因消防設備不合格被勒令停業整頓，錢櫃全台門市暫停營業一週。[^5]
 
+![夜間熄燈的錢櫃林森店門口拉起黃色封鎖線，一輛計程車從前方駛過](/article-images/lifestyle/cashbox-linsen-after-fire-2020.webp)
+_2020 年 4 月火災後暫停營業的錢櫃林森店，經裁切。Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83%E6%9E%97%E6%A3%AE%E5%BA%97%5F%E7%81%AB%E7%81%BD%E5%BE%8C%E7%9A%84%E7%8F%BE%E6%B3%81.jpg), CC BY-SA 4.0_
+
 **2021 年 COVID-19 三級警戒**期間（5-7 月），政府明令禁止 KTV、酒吧、夜店等場所營業，台灣 KTV 產業史上首度面臨長達數週的強制停業。許多業者資金鏈緊張，部分中小型 KTV 在疫情後未再開業。疫情加速了 KTV 市場集中化——大型連鎖品牌靠線上預訂系統和精緻包廂撐過低谷，存活率明顯高於獨立店家。
 
 ## 深夜食堂：台式居酒屋文化
@@ -66,6 +73,9 @@ KTV（卡拉 OK TV）是台灣夜生活的核心。包廂式 KTV 在 1990 年代
 ## 夜市：庶民夜生活的主舞台
 
 夜市是台灣最草根的夜生活形式。士林夜市、寧夏夜市、逢甲夜市、六合夜市，每個夜市都有獨特的性格與招牌美食。三代同堂的家庭、情侶、朋友群聚，在夜市裡各自找到樂趣，夜市因此成為台灣全齡共享的社交場所。
+
+![夜色中亮著紅色寧夏夜市霓虹燈招牌，下方是一排攤車](/article-images/lifestyle/ningxia-night-market-taipei-2025.webp)
+_台北寧夏夜市，攝於 2025 年 5 月。Photo: [迷惘的人生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ningxia%5FNight%5FMarket%5F20250520.jpg), CC BY-SA 2.0_
 
 夜市的營業時間通常從傍晚到深夜，與台灣人的生活節奏契合。各種小遊戲、商品攤位、街頭藝人表演讓夜市兼具美食、購物與娛樂功能。對外國旅客而言，夜市也是認識台灣庶民飲食文化最直接的入口，幾乎每份台灣旅遊指南都會列入。
 
