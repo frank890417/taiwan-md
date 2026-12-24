@@ -2,6 +2,10 @@
 title: '為台灣而教：一個普林斯頓女生回家後，說服四百個年輕人走進偏鄉教室'
 description: '2014 年，劉安婷帶著兩千元和九個人開始。十一年後，四百多位 TFT 教師走進台灣最偏遠的小學，陪伴七千多個被體制遺忘的孩子。這不是教育慈善的勵志故事——這是一場關於「誰該為不公平負責」的持續爭論。'
 date: 2026-04-08
+image: '/article-images/society/princeton-robertson-hall-woodrow-wilson-school-2010.webp'
+imageCredit: 'Zane R. / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Woodrow_Wilson_School_of_Public_and_International_Affairs_-_Robertson_Hall.jpg'
 category: 'Society'
 tags:
   [
@@ -55,6 +59,9 @@ readingTime: 12
 她繞了地球一圈，看了全世界弱勢孩子的處境，然後問自己一個問題：台灣呢？
 
 2013 年，她在公益平台基金會辦的社會企業營隊裡，遇到了嚴長壽、方新舟、和台大教授李吉仁。他們在討論偏鄉教育的「人才問題」——不是沒有教育資源，是沒有願意留下來的好老師[^9]。營隊結束後，劉安婷花了六個月做可行性研究，跑遍偏鄉、訪談校長和老師、研究國際案例。她參考的模型是 Teach For America——普林斯頓校友 Wendy Kopp 在 1989 年創辦的計畫，用頂尖大學畢業生填補美國貧困學區的教師缺口[^10]。
+
+![Wendy Kopp 坐在世界經濟論壇的藍色背板前，對著麥克風說話，雙手比劃](/article-images/society/wendy-kopp-davos-2012.webp)
+_Teach For America 創辦人 Wendy Kopp，2012 年 1 月 26 日攝於瑞士達沃斯的世界經濟論壇年會。Photo: [World Economic Forum / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wendy%5FKopp%5F-%5FWorld%5FEconomic%5FForum%5FAnnual%5FMeeting%5F2012.jpg), CC BY-SA 2.0_
 
 2014 年，TFT 正式成立。資本額：兩千元[^11]。
 
