@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T09:29:34+08:00",
-    "zhCommitHead": "19438c0405",
+    "lastUpdated": "2026-12-24T09:39:55+08:00",
+    "zhCommitHead": "190d24ac7b",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -20,10 +20,10 @@
     "summary": {
       "en": {
         "total_zh": 1486,
-        "fresh": 1271,
+        "fresh": 1272,
         "stale": 32,
         "metadata_stale": 13,
-        "missing": 170,
+        "missing": 169,
         "orphan": 0
       },
       "ja": {
@@ -27649,8 +27649,8 @@
           "sourceContentHash": "sha256:724b8cc229be578b",
           "sourceBodyHash": "sha256:6abe49a5ad48328e",
           "translatedAt": "2026-12-23T23:44:11.464354+00:00",
-          "translationLastCommit": "17c47550",
-          "translationLastModified": "2026-11-19T11:26:45+08:00",
+          "translationLastCommit": "190d24ac",
+          "translationLastModified": "2026-12-24T09:29:34+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 50105,
@@ -44667,8 +44667,8 @@
           "sourceContentHash": "sha256:121953198bcb8a9e",
           "sourceBodyHash": "sha256:3d42c74e703bf4e0",
           "translatedAt": "2026-12-24T00:37:59.529319+00:00",
-          "translationLastCommit": "07de0011",
-          "translationLastModified": "2026-11-19T01:14:38+08:00",
+          "translationLastCommit": "190d24ac",
+          "translationLastModified": "2026-12-24T09:29:34+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 49782,
@@ -108506,7 +108506,21 @@
       },
       "translations": {
         "en": {
-          "status": "missing"
+          "path": "en/Nature/el-nino-and-taiwan-winter.md",
+          "translatedFrom": "Nature/聖嬰與台灣的冬天.md",
+          "sourceCommitSha": "5cf796e071",
+          "sourceContentHash": "sha256:fe0611b0dd3d0f67",
+          "sourceBodyHash": "sha256:1462f1a1287afa37",
+          "translatedAt": "2026-12-24T03:44:30+08:00",
+          "translationLastCommit": "",
+          "translationLastModified": "",
+          "inferred": false,
+          "footnoteDefs": 28,
+          "bytes": 36070,
+          "armorResidue": 0,
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "status": "missing"
