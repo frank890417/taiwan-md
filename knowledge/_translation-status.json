@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T06:04:54+08:00",
-    "zhCommitHead": "27d15dee4d",
+    "lastUpdated": "2026-12-25T06:31:49+08:00",
+    "zhCommitHead": "3aaef31804",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1486,
-        "fresh": 1286,
-        "stale": 18,
+        "fresh": 1287,
+        "stale": 17,
         "metadata_stale": 13,
         "missing": 169,
         "orphan": 0
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1486,
-        "fresh": 1265,
-        "stale": 41,
+        "fresh": 1266,
+        "stale": 40,
         "metadata_stale": 12,
         "missing": 168,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1486,
-        "fresh": 1294,
-        "stale": 14,
+        "fresh": 1295,
+        "stale": 13,
         "metadata_stale": 8,
         "missing": 170,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1227,
-        "stale": 34,
+        "fresh": 1228,
+        "stale": 33,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -33449,21 +33449,19 @@
         "de": {
           "path": "de/Technology/artificial-intelligence-development-strategy.md",
           "translatedFrom": "Technology/台灣人工智慧發展與未來策略.md",
-          "sourceCommitSha": "b22767fc05",
-          "sourceContentHash": "sha256:712349c439e19c5e",
-          "sourceBodyHash": "sha256:c9bd2279625f6cd9",
-          "translatedAt": "2026-12-12T11:55:09.404684+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:7fd5cd0f429011a8",
+          "sourceBodyHash": "sha256:281cd71fd1a0becd",
+          "translatedAt": "2026-12-24T22:06:04.315843+00:00",
           "translationLastCommit": "97c9dd93",
           "translationLastModified": "2026-12-12T21:37:50+08:00",
           "inferred": false,
           "footnoteDefs": 42,
-          "bytes": 57576,
+          "bytes": 57556,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -134290,12 +134288,12 @@
           "sourceCommitSha": "6bca1263da",
           "sourceContentHash": "sha256:8b5c9e238eb4ea4f",
           "sourceBodyHash": "sha256:5116f6aabd263b48",
-          "translatedAt": "2026-12-23T10:34:54+08:00",
+          "translatedAt": "2026-12-25T05:31:19+08:00",
           "translationLastCommit": "2b9f6bc0",
           "translationLastModified": "2026-12-23T20:40:30+08:00",
           "inferred": false,
           "footnoteDefs": 9,
-          "bytes": 24460,
+          "bytes": 24427,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "metadata-stale",
@@ -175062,21 +175060,19 @@
         "en": {
           "path": "en/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md",
           "translatedFrom": "People/曹興誠.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:c4ee8c6545170422",
-          "sourceBodyHash": "sha256:9a80a8cbdaaaf3e7",
-          "translatedAt": "2026-08-04T00:57:49+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:a70ed841304b6b27",
+          "sourceBodyHash": "sha256:20978c0759c9acd6",
+          "translatedAt": "2026-12-25T05:31:12+08:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 26,
-          "bytes": 19475,
+          "bytes": 19298,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender.md",
@@ -217970,8 +217966,8 @@
           "sourceContentHash": "sha256:24f3543fcc9b84fb",
           "sourceBodyHash": "sha256:daa7cf6913b9e684",
           "translatedAt": "2026-12-24T20:33:40.854119+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "69940341",
+          "translationLastModified": "2026-12-25T06:04:54+08:00",
           "inferred": false,
           "footnoteDefs": 57,
           "bytes": 88364,
@@ -224699,16 +224695,16 @@
           "sourceCommitSha": "66d82982de",
           "sourceContentHash": "sha256:1fb97352398fac5d",
           "sourceBodyHash": "sha256:308ab8066ca9a9d0",
-          "translatedAt": "2026-12-17T03:07:03.663906+00:00",
+          "translatedAt": "2026-12-25T05:31:17+08:00",
           "translationLastCommit": "e7939618",
           "translationLastModified": "2026-12-17T11:30:10+08:00",
           "inferred": false,
           "footnoteDefs": 18,
-          "bytes": 24556,
+          "bytes": 24457,
           "armorResidue": 0,
-          "hexEscape": 42,
-          "status": "stale",
-          "reason": "hex-escape (42 個位元組轉義)"
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/History/19th-century-camphor-wars.md",
@@ -261025,21 +261021,19 @@
         "vi": {
           "path": "vi/Culture/taiwan-religion-and-temple-culture.md",
           "translatedFrom": "Culture/台灣宗教與寺廟文化.md",
-          "sourceCommitSha": "5fc39a4a33",
-          "sourceContentHash": "sha256:3e355227117bb9f8",
-          "sourceBodyHash": "sha256:18b0585085e6d5fb",
-          "translatedAt": "2026-12-16T21:00:53.282896+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:ac010b3e57a539fd",
+          "sourceBodyHash": "sha256:b5e608be9494525e",
+          "translatedAt": "2026-12-24T22:23:36.896437+00:00",
           "translationLastCommit": "e507b201",
           "translationLastModified": "2026-12-17T05:29:18+08:00",
           "inferred": false,
           "footnoteDefs": 46,
-          "bytes": 60009,
+          "bytes": 60348,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Culture/taiwan-religion-and-temple-culture.md",
