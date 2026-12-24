@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T03:55:38+08:00",
-    "zhCommitHead": "32cc0ba2e2",
+    "lastUpdated": "2026-12-25T04:12:03+08:00",
+    "zhCommitHead": "3b78b80cca",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1486,
-        "fresh": 1280,
-        "stale": 25,
+        "fresh": 1281,
+        "stale": 24,
         "metadata_stale": 11,
         "missing": 170,
         "orphan": 0
@@ -73957,19 +73957,19 @@
         "es": {
           "path": "es/Society/taiwan-nuclear-debate.md",
           "translatedFrom": "Society/台灣與核能的討論.md",
-          "sourceCommitSha": "47bf890f8c",
-          "sourceContentHash": "sha256:d55f1999b7d617ed",
-          "sourceBodyHash": "sha256:583eba1885d17bb8",
-          "translatedAt": "2026-12-04T23:06:47.812572+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:147407ceb406fcdd",
+          "sourceBodyHash": "sha256:7222edec6e1ea830",
+          "translatedAt": "2026-12-24T19:56:04.432839+00:00",
           "translationLastCommit": "a462ca04",
           "translationLastModified": "2026-12-05T09:11:08+08:00",
           "inferred": false,
-          "footnoteDefs": 72,
-          "bytes": 104417,
+          "footnoteDefs": 85,
+          "bytes": 119865,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (85→72)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Society/taiwan-nuclear-debate.md",
@@ -149765,8 +149765,8 @@
           "sourceContentHash": "sha256:8704ecabc85e7b4a",
           "sourceBodyHash": "sha256:8395245f1c340b2c",
           "translatedAt": "2026-12-24T18:13:32.691556+00:00",
-          "translationLastCommit": "2a415637",
-          "translationLastModified": "2026-11-24T12:42:10+08:00",
+          "translationLastCommit": "3b78b80c",
+          "translationLastModified": "2026-12-25T03:55:38+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 73358,
