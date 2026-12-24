@@ -55,6 +55,8 @@ TRUNCATION_RATIO = 0.5
 # 換成了另一個符號，於是那一版規則掃不到，兩支影片在站上壞了兩個月沒人知道。
 # zh 母稿全庫零個 `⟦`，所以譯文裡出現它必然來自裝甲，開括號本身就是完整訊號。
 ARMOR_RESIDUE_RE = re.compile(r"⟦|@@\s*LINK[^@\s]{0,8}@@")
+# 位元組轉義殘留 `<0xNN>`（2026-12-24 維護班，issue #2625）：見下方 classify 的同名閘。
+HEX_ESCAPE_RE = re.compile(r"<0x[0-9A-Fa-f]{2}>")
 
 
 # ---------- frontmatter parsing (no yaml dep, single-line scalar only) ----------
@@ -328,6 +330,7 @@ def scan_translations(lang: str) -> dict:
             "footnoteDefs": count_footnote_defs(content),
             "bytes": len(content.encode("utf-8")),
             "armorResidue": len(ARMOR_RESIDUE_RE.findall(content)),
+            "hexEscape": len(HEX_ESCAPE_RE.findall(content)),
         }
     return result
 
@@ -378,6 +381,16 @@ def classify(zh_data: dict, trans_data: dict) -> dict:
     if trans_data.get("armorResidue", 0):
         return {"status": "stale",
                 "reason": f"armor-residue ({trans_data['armorResidue']} 個未還原佔位符)"}
+
+    # 位元組轉義閘（2026-12-24 維護班，issue #2625）：同一個結構第四次。模型把一個字的
+    # UTF-8 位元組拆成字面 `<0xE9><0xB7><0x82>` 印在頁面上（含 title／description，
+    # 搜尋結果與分享預覽看得到），provenance 三個 hash 對得上 → 永遠 fresh。
+    # 不能機械解碼（位元組常被改過，`鴞` 會解成 `鴮`，見 article-health hex-escape 檔頭），
+    # 所以跟裝甲殘留一樣判 stale 讓產線重翻；新譯文得過 babel-dispatch verify_one 的
+    # 位元組轉義閘才換得上去，舊頁在那之前照常留給讀者。
+    if trans_data.get("hexEscape", 0):
+        return {"status": "stale",
+                "reason": f"hex-escape ({trans_data['hexEscape']} 個位元組轉義)"}
 
     zh_sha = zh_data["lastCommit"]
     zh_hash = zh_data["contentHash"]

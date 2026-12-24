@@ -510,7 +510,7 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
     """The hard gate, in execution order: target-language-check.py →
     verify-translation.py → cjk-leak-check.py → cjk-body-simplified-check.py（ja/ko）
     → article-health.py --profile=pre-commit → currency-identity-check.py →
-    numeral-magnitude-check.py → degenerate-repetition-check.py. Ported from dispatch-node-v3.sh
+    numeral-magnitude-check.py → degenerate-repetition-check.py → 位元組轉義 `<0xNN>`. Ported from dispatch-node-v3.sh
     verify_group() (per-article body), minus the unlink side effect — the caller
     decides disposition via restore_head_or_quarantine().
 
@@ -621,9 +621,20 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
         cwd=REPO, capture_output=True, text=True,
     )
     degenerate_fail = r6.returncode == 1
+    # 位元組轉義閘門（2026-12-24 維護班，issue #2625）：article-health 的 hex-escape
+    # 刻意是 WARN（存量不能機械解碼，見該檢查檔頭），而本函式只在 hard 時擋，於是
+    # #1924 關閉後產線仍在寫新的 `<0xNN>` 進譯文（ko〈池上便當〉12-09 那批）。
+    # 這裡量的是剛產出的整份譯文（含 title／description，hex-escape 只掃正文），
+    # 沒有存量可言：任何一個 token 都是這次寫進去的，直接拒收、重翻。
+    try:
+        _hex_n = len(re.findall(r"<0x[0-9A-Fa-f]{2}>",
+                                (REPO / trans_path).read_text(encoding="utf-8")))
+    except OSError:
+        _hex_n = 0
+    hex_fail = _hex_n > 0
     ok = (out1.get("fails", 1) == 0 and not leak_fail and not simplified_fail
           and not health_fail and not currency_fail and not magnitude_fail
-          and not degenerate_fail)
+          and not degenerate_fail and not hex_fail)
     if ok:
         return True, None
     # 失敗原因要帶「是哪幾項」不只「有幾項」——2026-07-27 診斷 verify 類失敗時
@@ -641,6 +652,8 @@ def verify_one(zh_path: str, trans_path: str, log: Logger) -> tuple[bool, Option
             r3.stdout,
         )
         reason = "health" + (f" [{', '.join(hnames[:4])}]" if hnames else "")
+    elif hex_fail:
+        reason = f"hex-escape[{_hex_n}]"
     elif leak_fail:
         reason = "leak"
     elif simplified_fail and out1.get("fails", 1) == 0:
