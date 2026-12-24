@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T18:18:29+08:00",
-    "zhCommitHead": "68f87a02a6",
+    "lastUpdated": "2026-12-24T18:25:37+08:00",
+    "zhCommitHead": "2c8fe55956",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1486,
-        "fresh": 1287,
-        "stale": 21,
+        "fresh": 1288,
+        "stale": 20,
         "metadata_stale": 9,
         "missing": 169,
         "orphan": 0
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1220,
-        "stale": 41,
+        "fresh": 1221,
+        "stale": 40,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -133224,8 +133224,8 @@
           "sourceContentHash": "sha256:2eeeb0933210fbb4",
           "sourceBodyHash": "sha256:65ef52147b5ae3a9",
           "translatedAt": "2026-12-24T08:42:32.453455+00:00",
-          "translationLastCommit": "fb9c455d",
-          "translationLastModified": "2026-11-27T10:12:14+08:00",
+          "translationLastCommit": "2c8fe559",
+          "translationLastModified": "2026-12-24T18:18:30+08:00",
           "inferred": false,
           "footnoteDefs": 47,
           "bytes": 46798,
@@ -256642,36 +256642,36 @@
         "ru": {
           "path": "ru/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "bbd36e9211",
-          "sourceContentHash": "sha256:2b98bb25fe4e7d4a",
-          "sourceBodyHash": "sha256:d565775868e89ffc",
-          "translatedAt": "2026-12-18T16:03:45.739384+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:a8119284312d2bfb",
+          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
+          "translatedAt": "2026-12-24T16:29:21+08:00",
           "translationLastCommit": "2339368c",
           "translationLastModified": "2026-12-19T00:04:28+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 29395,
+          "footnoteDefs": 25,
+          "bytes": 34415,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Geography/taipei-101.md",
           "translatedFrom": "Geography/台北101.md",
-          "sourceCommitSha": "bbd36e9211",
-          "sourceContentHash": "sha256:2b98bb25fe4e7d4a",
-          "sourceBodyHash": "sha256:d565775868e89ffc",
-          "translatedAt": "2026-12-18T15:53:46.097222+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:a8119284312d2bfb",
+          "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
+          "translatedAt": "2026-12-24T16:29:28+08:00",
           "translationLastCommit": "f6b6fd88",
           "translationLastModified": "2026-12-18T23:54:27+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 22238,
+          "footnoteDefs": 25,
+          "bytes": 23544,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (25→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
