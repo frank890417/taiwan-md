@@ -9,7 +9,7 @@ author: '林思翰'
 featured: false
 lastVerified: 2026-12-24
 lastHumanReview: false
-readingTime: 6
+readingTime: 5
 curation: incubating
 ---
 
@@ -92,7 +92,7 @@ NPU 讓電腦多了一種能力，2026 年真正決定價格的卻是記憶體�
 
 [^10]: [自由時報：雙鴻明年營運成長 5 成](https://ec.ltn.com.tw/article/paper/1732115) — 2025 年 11 月 15 日的法說會報導，伺服器營收比重為公司對 2026 年的預估
 
-[^11]: [優分析：華碩 2026 年第三季法說會報導](https://uanalyze.com.tw/articles/5750659217) — 含共同執行長許先越、胡書賓的說明；53% 在這篇記為營收占比，另有媒體記為出貨占比
+[^11]: [鉅亨網：華碩 2026 年第三季法說會報導](https://news.cnyes.com/news/id/6660467) — 含共同執行長許先越、胡書賓的說明；53% 在這篇記為營收占比，另有媒體記為出貨占比
 
 [^12]: [工商時報：宏碁新春團拜報導](https://www.ctee.com.tw/news/20260223700930-430502) — 2026 年 2 月 23 日，陳俊聖談 AI PC 滲透率與漲價前的拉貨
 
