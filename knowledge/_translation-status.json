@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T06:46:34+08:00",
-    "zhCommitHead": "cf35efc902",
+    "lastUpdated": "2026-12-25T07:32:28+08:00",
+    "zhCommitHead": "d3e68bcc23",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -28,8 +28,8 @@
       },
       "ja": {
         "total_zh": 1486,
-        "fresh": 1289,
-        "stale": 11,
+        "fresh": 1290,
+        "stale": 10,
         "metadata_stale": 17,
         "missing": 169,
         "orphan": 0
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1486,
-        "fresh": 1296,
-        "stale": 12,
+        "fresh": 1297,
+        "stale": 11,
         "metadata_stale": 9,
         "missing": 169,
         "orphan": 0
@@ -54701,8 +54701,8 @@
           "sourceContentHash": "sha256:5327679de7a05b21",
           "sourceBodyHash": "sha256:c2b5945ee247ca89",
           "translatedAt": "2026-12-24T21:01:26.267873+00:00",
-          "translationLastCommit": "991fb3b4",
-          "translationLastModified": "2026-12-23T10:16:10+08:00",
+          "translationLastCommit": "d3e68bcc",
+          "translationLastModified": "2026-12-25T06:46:35+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 59079,
@@ -108212,21 +108212,19 @@
         "ru": {
           "path": "ru/Nature/taiwan-climate-change-net-zero-transition.md",
           "translatedFrom": "Nature/台灣氣候危機與淨零轉型.md",
-          "sourceCommitSha": "f968b88fb5",
-          "sourceContentHash": "sha256:e17f8ccac18bf65b",
-          "sourceBodyHash": "sha256:65e86904ae441416",
-          "translatedAt": "2026-12-05T00:50:02.209487+00:00",
+          "sourceCommitSha": "eb64cdb81f",
+          "sourceContentHash": "sha256:6420d145728f29e7",
+          "sourceBodyHash": "sha256:9f39c28907342284",
+          "translatedAt": "2026-12-24T23:15:25.687918+00:00",
           "translationLastCommit": "f7cc0a12",
           "translationLastModified": "2026-12-05T09:15:59+08:00",
           "inferred": false,
           "footnoteDefs": 45,
-          "bytes": 111709,
+          "bytes": 142047,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Nature/taiwan-climate-change-net-zero-transition.md",
@@ -248745,19 +248743,19 @@
         "ja": {
           "path": "ja/Geography/beitou-hot-spring-street.md",
           "translatedFrom": "Geography/北投溫泉街.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:2c4fe0156269ff13",
-          "sourceBodyHash": "sha256:123f0a9f012e26b6",
-          "translatedAt": "2026-09-26T14:17:37.561906+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:507de07a7bc92cee",
+          "sourceBodyHash": "sha256:43a0dd32e419af69",
+          "translatedAt": "2026-12-24T22:51:12.366508+00:00",
           "translationLastCommit": "2101a31b",
           "translationLastModified": "2026-11-19T01:20:34+08:00",
           "inferred": false,
-          "footnoteDefs": 29,
-          "bytes": 68397,
+          "footnoteDefs": 31,
+          "bytes": 71737,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (31→29)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Geography/beitou-hot-spring-street.md",
