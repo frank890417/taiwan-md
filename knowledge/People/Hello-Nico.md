@@ -2,6 +2,11 @@
 title: 'Hello Nico：談不攏的歌，隔了十年才唱出來'
 description: '2013 年在台北成軍的 Hello Nico，靠一首寫給朋友的〈花〉拿下街聲 2014 年度冠軍，2016 年入圍金曲獎最佳新人。四個團員對音樂各有堅持，留下大量半成品，2018 年發完單曲後各自回家。主唱重新學著面對麥克風，吉他手開了錄音室，鼓手做起電子音樂。2024 年他們把十年前動筆的歌唱完，2026 年帶著第二張專輯《超人之子》再出發，其中四首在福岡三天半寫成。'
 date: 2026-04-20
+image: '/article-images/people/hello-nico-megaport-stage-2025.webp'
+imageAlt: '2025 年 3 月 29 日大港開唱的南霸天舞台，舞台上方有煙火，台前是觀眾的背影'
+imageCredit: 'Xi.you 1010.2008 / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2025%E5%A4%A7%E6%B8%AF%E9%96%8B%E5%94%B1-%E5%8D%97%E9%9C%B8%E5%A4%A9_MEGAPORT_FEST.jpg'
 category: 'People'
 tags:
   [
@@ -93,6 +98,9 @@ Hello Nico 寫歌有固定的順序，總是先編曲，再作曲、填詞。李
 
 2016 年，《熟悉的荒涼》入圍第 27 屆金曲獎最佳新人。街聲的報導說，七組入圍者裡，他們是唯一的搖滾樂團[^41]。宣布入圍當天，台灣媒體問他們的感受，得到的第一個回答是：「繼續編曲就好。」[^42] 6 月 25 日在台北小巨蛋頒獎，得獎的是謝震廷[^43]。同年 10 月刊出的一篇訪談問他們兩件事：知道入圍時有什麼反應，頒獎典禮上印象最深的又是什麼。李詠恩的回答是「媽我出運了」，又說現場冷氣不夠冷，他狂流汗，也可能是自己太緊張。關惠中說他有三個反應：開心、壓力大，還有希望藉這個機會讓更多人知道 Hello Nico[^98]。
 
+![2016 年 6 月 5 日的台北小巨蛋外觀](/article-images/people/hello-nico-taipei-arena-2016.webp)
+_2016 年 6 月 5 日的台北小巨蛋。Photo: [Chi-Hung Lin / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FArena%5F20160605.jpg), CC BY-SA 2.0_
+
 李詠恩在意的是另一件事，他說同屆的作品都找了不同的音樂人合作，「可是我們的歌從詞曲到編曲全都一手包辦」。他們沒有大公司刻意培育，他希望這件事能鼓勵到其他年輕人[^44]。同一年 6 月，新加坡的第 9 屆 Freshmusic Awards 把最佳新團體頒給《熟悉的荒涼》。評語提到，他們前一年已經憑 EP 拿過最佳 EP[^45]。
 
 金曲獎還帶來一個意外的收穫。他們去錄金曲獎的節目，在那裡看到弦樂組合 SEMIFUSA，李詠恩回家聽了她們的音樂，覺得可以合作[^46]。2016 年 7 月發行的 EP《閉上眼睛》[^47]，四首歌裡有三首是跟 SEMIFUSA 一起做的[^48]。以〈面向自己〉為例，弦樂由葉棣綺編曲，製作人那一欄填的是 Hello Nico，前作的製作人奧利佛這次掛監製[^49]。
@@ -137,6 +145,9 @@ Hello Nico 寫歌有固定的順序，總是先編曲，再作曲、填詞。李
 _〈返程 Way Back〉的官方 MV，由何帛儒執導。_
 
 巡演從 2024 年 11 月的南京開始，走過十個城市，2025 年 3 月回到新北的 Zepp New Taipei 和高雄的後台 Backstage Live。主辦單位說，這是他們睽違七年再帶著新作在台北、高雄辦專場[^81]。同一年的[大港開唱](/music/大港開唱)也排進了他們，吹音樂寫道，這是他們相隔八年重返港邊[^82]。陳信伯談起兩個時期的差別：「20 幾歲時，每個人自我意識都很強，常常覺得『這個東西代表我』。但隨著時間過去，我們更懂得怎麼溝通」[^83]。
+
+![2025 年 1 月 4 日夜晚的宏匯廣場外觀](/article-images/people/hello-nico-honhui-plaza-2025.webp)
+_2025 年 1 月 4 日夜晚的新莊宏匯廣場。Photo: [Heeheemalu / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Honhui%5FPlaza%5Fat%5Fnight%5F20250104.jpg), CC BY-SA 4.0_
 
 ## 「這好像不是我們的歌」
 
