@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T04:58:08+08:00",
-    "zhCommitHead": "aea17bf994",
+    "lastUpdated": "2026-12-25T05:10:19+08:00",
+    "zhCommitHead": "dbab525a32",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1486,
-        "fresh": 1263,
-        "stale": 43,
+        "fresh": 1264,
+        "stale": 42,
         "metadata_stale": 12,
         "missing": 168,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1486,
-        "fresh": 1295,
-        "stale": 13,
+        "fresh": 1296,
+        "stale": 12,
         "metadata_stale": 9,
         "missing": 169,
         "orphan": 0
@@ -33290,8 +33290,8 @@
           "sourceContentHash": "sha256:7fd5cd0f429011a8",
           "sourceBodyHash": "sha256:281cd71fd1a0becd",
           "translatedAt": "2026-12-24T20:14:27.108914+00:00",
-          "translationLastCommit": "e4eda961",
-          "translationLastModified": "2026-12-12T19:43:27+08:00",
+          "translationLastCommit": "dbab525a",
+          "translationLastModified": "2026-12-25T04:58:09+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 54802,
@@ -54699,19 +54699,19 @@
         "pt": {
           "path": "pt/Art/taiwanese-architecture.md",
           "translatedFrom": "Art/台灣建築.md",
-          "sourceCommitSha": "e0e53c906b",
-          "sourceContentHash": "sha256:bfb2a15605b728f2",
-          "sourceBodyHash": "sha256:4f3c12c4e7d7c153",
-          "translatedAt": "2026-12-23T00:07:27.395224+00:00",
+          "sourceCommitSha": "7ecb2bb622",
+          "sourceContentHash": "sha256:5327679de7a05b21",
+          "sourceBodyHash": "sha256:c2b5945ee247ca89",
+          "translatedAt": "2026-12-24T21:01:26.267873+00:00",
           "translationLastCommit": "991fb3b4",
           "translationLastModified": "2026-12-23T10:16:10+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 30879,
+          "footnoteDefs": 51,
+          "bytes": 59079,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (51→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Art/taiwanese-architecture.md",
@@ -88118,8 +88118,8 @@
           "sourceContentHash": "sha256:c3b040a2779136e2",
           "sourceBodyHash": "sha256:665e2608f1502f8e",
           "translatedAt": "2026-12-24T19:18:51.938818+00:00",
-          "translationLastCommit": "6cc7af76",
-          "translationLastModified": "2026-12-08T22:06:35+08:00",
+          "translationLastCommit": "dbab525a",
+          "translationLastModified": "2026-12-25T04:58:09+08:00",
           "inferred": false,
           "footnoteDefs": 33,
           "bytes": 42833,
@@ -248980,19 +248980,19 @@
         "ko": {
           "path": "ko/Geography/hsinchu-city.md",
           "translatedFrom": "Geography/新竹市.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:a080d46f3075a396",
-          "sourceBodyHash": "sha256:c9f1ea2022062b04",
-          "translatedAt": "2026-11-02T09:56:33.067671+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:364604d6f06a611b",
+          "sourceBodyHash": "sha256:9ec573e685ec042a",
+          "translatedAt": "2026-12-24T21:01:02.439890+00:00",
           "translationLastCommit": "46eb28b9",
           "translationLastModified": "2026-11-19T01:21:25+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 50346,
+          "footnoteDefs": 24,
+          "bytes": 51194,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (24→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Geography/hsinchu-city.md",
