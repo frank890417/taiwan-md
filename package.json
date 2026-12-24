@@ -128,5 +128,10 @@
   },
   "bin": {
     "twmd": "./scripts/twmd.mjs"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0"
+    }
   }
 }
