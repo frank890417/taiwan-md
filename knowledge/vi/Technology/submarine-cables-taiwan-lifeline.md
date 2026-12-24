@@ -1,25 +1,25 @@
 ---
-title: 'Cáp quang biển: Lá chắn silicon nhìn được ở trên cùng, mạch sống dưới đáy biển không ai thấy'
-description: 'Tháng 2 năm 2023, hai cáp quang biển kết nối Mã Tổ với đảo chính bị đứt liên tiếp trong vòng sáu ngày, để lại gần 50 ngày bóng tối mạng lưới cho huyện Liên Giang. Đài Loan dựa vào 14 cáp quang biển quốc tế (chiếm 99% lưu lượng đối ngoại) — tất cả tập trung tại bốn điểm đầu cáp trên đảo chính. Phòng sạch của TSMC là hình ảnh anh hùng trên đỉnh lá chắn silicon, cáp biển là câu chuyện kỹ sư dưới đáy không ai chụp ảnh — chúng có thể cắt đứt 23 triệu người khỏi thế giới mà không cần bóp một phát súng.'
+title: 'Cáp quang biển: Có thể nhìn thấy từ đỉnh cao của Lá chắn Silicon, nhưng mạch máu lại ẩn mình dưới đáy sâu'
+description: 'Vào tháng 2 năm 2023, hai tuyến cáp quang biển tại Mã Tổ lần lượt bị đứt trong vòng sáu ngày, khiến huyện Liên Giang rơi vào tình trạng mất kết nối internet kéo dài khoảng 50 ngày. Chủ tịch Đảng bộ Dân tiến huyện Liên Giang, ông Lý Vấn (Li Wen), mô tả rằng "một tin nhắn văn bản trên Line phải mất từ 15 đến 20 phút mới có thể gửi đi". 99% lưu lượng truy cập internet ra nước ngoài của Đài Loan phụ thuộc vào cáp quang biển. Trước đây, các tuyến cáp quốc tế tập trung đổ bộ tại Đạm Thủy, Bát Lý, Đầu Thành và Phảng Sơn, nhưng những năm gần đây đã có thêm điểm cập bờ tại Đại Vũ, Đài Đông. Nếu phòng sạch của TSMC là khung hình anh hùng rực rỡ trên đỉnh cao của Lá chắn Silicon, thì cáp quang biển lại là câu chuyện về những kỹ sư thầm lặng dưới đáy sâu — chúng có thể tách biệt 23 triệu dân khỏi thế giới mà không cần nổ một phát súng nào.'
 date: 2026-04-29
 category: 'Technology'
 tags:
   [
-    'cáp quang biển',
-    'lá chắn silicon',
-    'an ninh quốc gia',
-    'China Telecom Đài Loan',
+    'Cáp quang biển',
+    'Lá chắn Silicon',
+    'An ninh quốc gia',
+    'Chunghwa Telecom',
     'Mã Tổ',
-    'chiến lược vùng xám',
-    'cơ sở hạ tầng',
-    'chủ quyền số',
+    'Vùng xám',
+    'Cơ sở hạ tầng',
+    'Chủ quyền kỹ thuật số',
   ]
 subcategory: '通訊與基礎建設'
 author: 'Taiwan.md'
 featured: true
 lastVerified: 2026-04-29
 lastHumanReview: false
-researchReport: reports/research/2026-04/海底電纜.md
+researchReport: 'reports/research/2026-04/海底電纜.md'
 sporeLinks:
   - id: 55
     platform: 'threads'
@@ -32,276 +32,274 @@ sporeLinks:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Technology/海底電纜.md'
-sourceCommitSha: 'b1a5fea0'
-sourceContentHash: 'sha256:a528d560e37c40b9'
-sourceBodyHash: 'sha256:1790c4ef1b7a9b20'
-translatedAt: '2026-08-09T09:26:48+08:00'
+sourceCommitSha: 'd37ecb07e6'
+sourceContentHash: 'sha256:121953198bcb8a9e'
+sourceBodyHash: 'sha256:3d42c74e703bf4e0'
+translatedAt: '2026-12-24T00:50:13.632598+00:00'
 ---
 
-> **Nhìn trong 30 giây:** Ngày 2 và 8 tháng 2 năm 2023, hai cáp quang biển kết nối quần đảo Mã Tổ với Đài Loan bị đứt liên tiếp trong vòng sáu ngày[^1]. China Telecom Đài Loan mất khoảng **50 ngày** để sửa chữa một trong hai, còn cáp Taiwan-Matsu-2 tổng cộng mất **4 tháng 23 ngày** mới hoàn thành — Phó giám đốc Bộ Phát triển Số Khoẻo Hà Minh nói "**vượt quá thời gian bảo trì trung bình của các cáp quang biển quốc tế**", bởi vì "**bị tàu tuần duyên Trung Quốc cản trở**"[^2]. **99%** lưu lượng mạng đối ngoại của Đài Loan phụ thuộc vào cáp biển, với **14 cáp quang biển quốc tế** hiện tại[^3] tất cả tập trung tại **bốn điểm đầu cáp** trên đảo chính: Đạm Thủy, Bát Lý, Đầu Thành, Phương Sơn[^4]. Năm 2024, China Telecom Đài Loan im lặng khai trương điểm đầu cáp thứ năm tại Đại Vũ, Đài Đông, và dân địa phương chỉ có thể gọi nó bằng số nhà "**Tòa nhà 506**" — những người tham gia dự án tiết lộ đây là "**mạng lưới an toàn liên lạc đối ngoại trong trường hợp xảy ra chiến sự hai bờ**"[^5]. Phòng sạch của TSMC là hình ảnh anh hùng trên đỉnh lá chắn silicon, 14 cáp quang này chôn sâu 1.300 mét dưới đáy biển là mạch sống không nhìn thấy: chúng có thể cắt đứt 23 triệu người khỏi thế giới mà không cần bóp một phát súng.
+> **Tóm tắt trong 30 giây:** Vào các ngày 2 và 8 tháng 2 năm 2023, hai tuyến cáp quang biển kết nối huyện Liên Giang (Mã Tổ) với đảo chính Đài Loan đã lần lượt bị đứt chỉ trong vòng sáu ngày[^1]. Chunghwa Telecom đã phải mất **khoảng 50 ngày** mới sửa chữa xong một tuyến, trong khi tuyến cáp biển Đài-Mã số 2 phải mất tổng cộng **4 tháng 23 ngày** mới hoàn tất việc phục hồi — Thứ trưởng Bộ Phát triển Kỹ thuật số đương nhiệm khi đó là Khuyết Hà Minh (Herming Chiueh) cho biết thời gian này "**vượt quá thời gian sửa chữa trung bình của các tuyến cáp quốc tế**" do "**bị tàu hải cảnh Trung Quốc gây nhiễu loạn**" [^2]. **99%** lưu lượng truy cập Internet ra nước ngoài của Đài Loan phụ thuộc vào cáp quang biển, và danh sách của Bộ Phát triển Kỹ thuật số hiện liệt kê **16 tuyến cáp quốc tế**[^4]. Trước đây, các tuyến cáp này tập trung đổ bộ tại bốn địa điểm trên đảo chính là **Đạm Thủy, Bát Lý, Đầu Thành và Phảng Sơn**[^14]. Vào tháng 6 năm 2024, phòng máy của trạm cập bờ thứ năm thuộc Chunghwa Telecom đã âm thầm hoàn thành tại Đại Vũ, Đài Đông; người dân địa phương gọi nơi này là số "**506**" theo địa chỉ. Tờ United Daily News dẫn lời một nguồn tin thân cận cho biết, việc lựa chọn địa điểm này nhằm đảm bảo có một mạng lưới dự phòng để liên lạc với bên ngoài trong trường hợp xảy ra xung đột giữa hai bờ [^5][^50]. Nếu các phòng sạch của TSMC là hình ảnh anh hùng đại diện cho "Lá chắn Silicon", thì hơn mười sợi dây dưới đáy biển kia chính là huyết mạch vô hình: cắt đứt chúng, người ta có thể tách rời 23 triệu dân khỏi thế giới mà không cần nổ một phát súng nào.
 
-## Tòa nhà 506 không có bảng hiệu
+## Tòa nhà "506" tại Dawu, Đài Đông
 
-Đại Vũ, Đài Đông. Chạy qua Quốc lộ 9 hướng nam, vượt qua ga Đại Vũ rồi vượt qua một bến cá, ở bên cạnh đường có một tòa nhà bê tông bình thường. Không có bảng hiệu, không có logo công ty, không có biển chào mừng khách tham quan. Dân địa phương gọi nó "506" — đó là số nhà của nó[^5].
+Tại xã Dawu (Đại Vũ), huyện Đài Đông có một tòa nhà trạm máy với vẻ ngoài bình thường, gồm 1 tầng hầm và 5 tầng nổi, mỗi tầng chia thành 3 không gian tách biệt không thông nhau. Người dân trong làng không biết công dụng của nó nên gọi theo địa chỉ là tòa nhà "506"[^50].
 
-Đây là điểm đầu cáp biển đối ngoại **thứ 5 của Đài Loan**, được China Telecom Đài Loan hoàn thành một cách im lặng vào tháng 6 năm 2024. Nó kết nối cáp TPU (Đài Loan-Philipines-Mỹ), dài toàn bộ 13.470 km, công suất 260 Tbps, dự kiến khởi động vào tháng 10 năm 2025, kết nối Đài Loan với Philipines rồi tới bờ Tây nước Mỹ[^6].
+Đây là **trạm cập bờ cáp quang biển quốc tế thứ 5** của Đài Loan, được Chunghwa Telecom hoàn thành một cách kín đáo vào tháng 6 năm 2024. Trạm này kết nối với tuyến cáp TPU (Taiwan-Philippines-US), có tổng chiều dài 13.470 km, dung lượng thiết kế tối đa lên tới 260 Tbps, nối liền Đài Loan, Philippines và Hoa Kỳ[^6]. Bộ Phát triển Kỹ thuật số đã đưa trạm này vào danh sách các tuyến cáp quang biển quốc tế hiện có[^4].
 
-Nhưng lúc China Telecom Đài Loan khánh thành, **không có mời các quan chức địa phương, không có mời lãnh đạo trung ương**. Báo Liên hợp sau đó trích dẫn lời kể của những người tham gia: đây là "**mạng lưới an toàn liên lạc đối ngoại trong trường hợp xảy ra chiến sự hai bờ**" — 14 cáp quang biển quốc tế còn lại của Đài Loan tập trung tại ba điểm ở phía Tây, Bắc và Nam đối diện với Trung Quốc, **Đại Vũ là điểm đầu cáp đầu tiên hướng về Thái Bình Dương ở phía Đông**, tính năng ẩn giấu chiến thời tốt hơn bất kỳ vị trí nào hiện tại[^5].
+Lễ khánh thành diễn ra rất đơn giản, **không mời trưởng xã, huyện trưởng, cũng không mời lãnh đạo các bộ ngành trung ương**[^5]. Chunghwa Telecom cho biết đây là cơ sở hạ tầng trọng yếu mang tính bảo mật do các đơn vị an ninh quốc gia chủ trì, công ty chỉ chịu trách nhiệm thực hiện thi công. Tờ United Daily News dẫn lời một nguồn tin thân cận cho biết: Việc lựa chọn Dawu là dựa trên đề xuất từ phía Hoa Kỳ và đánh giá của các cơ quan an ninh quốc gia, với mục đích tạo ra một mạng lưới dự phòng để liên lạc với bên ngoài trong trường hợp xảy ra xung đột giữa hai bờ eo biển[^50]. Mục đích này hiện chỉ có các nguồn tin ẩn danh đưa ra, chưa được chính quyền xác nhận.
 
-> **📝 Ghi chép của người sắp xếp cách trình bày**
-> Phó giám đốc Bộ Phát triển Số Khoẻo Hà Minh nói với Rest of World: "**if you have a cable that isn't on the map, in general it will be cut more often**" (cáp không trên bản đồ thường bị cắt nhiều hơn)[^7]. Tòa nhà 506 ở Đại Vũ là cáp quang biển đối ngoại đầu tiên có địa lý "ẩn giấu" của Đài Loan, câu nói kỹ thuật này đã trở thành xây dựng cụ thể. Nó cho chúng ta biết một điều: trong tình hình eo biển Đài Loan năm 2025, **"không bị nhìn thấy" bản thân đã trở thành một tham số thiết kế của cơ sở hạ tầng**.
+> **📝 Ghi chú của người biên soạn**
+> Việc có nên công khai vị trí của cáp quang biển hay không là một vấn đề nan giải. Trong hơn một trăm năm qua, lộ trình của cáp biển luôn được vẽ trên bản đồ và công bố để tàu thuyền tránh né. Khi trả lời phỏng vấn Rest of World, Khue He-ming (Khuyết Hà Minh) cho rằng nếu sử dụng ngược lại cùng một tập dữ liệu đó thì nó sẽ trở thành điểm yếu. Tuy nhiên, "**if you have a cable that isn't on the map, in general it will be cut more often**" (nếu bạn có một tuyến cáp không nằm trên bản đồ, nhìn chung nó sẽ thường xuyên bị cắt đứt hơn), và những vụ đó sẽ thực sự là tai nạn ngoài ý muốn vì tàu thuyền không thể tránh được[^7]. Trạm tại Dawu này cũng khó lòng che giấu: Trong khi Chunghwa Telecom không muốn nói nhiều, thì chính quyền huyện Đài Đông đã tổ chức một cuộc triển lãm công khai và buổi điều trần kéo dài 30 ngày vào năm 2023, đồng thời bản đồ cáp quang biển toàn cầu được công bố cũng đánh dấu điểm cập bờ của tuyến TPU tại Dawu[^5].
 
-## Sợi thủy tinh dày như tóc, chống đỡ 23 triệu người liên lạc đối ngoại
+## Những sợi thủy tinh mảnh như sợi tóc, gánh vác kết nối đối ngoại của 23 triệu dân
 
-Tin nhắn từ Đài Bắc tới San Francisco đi theo con đường nào?
+Thông tin từ Đài Bắc đến San Francisco đi theo con đường nào?
 
-Không phải vệ tinh. **95% lưu lượng mạng quốc tế toàn cầu** dựa vào cáp quang biển truyền tải[^8]. **99% truyền tải dữ liệu đối ngoại của Đài Loan** hoàn toàn phụ thuộc vào cáp biển, đây là kết luận từ hai nguồn: báo cáo của Ủy ban Kiểm tra Kinh tế và An ninh Mỹ-Trung tháng 11 năm 2025 và báo cáo của Viện Đài Loan Toàn cầu tháng 6 năm 2025[^9].
+Không phải vệ tinh. **95% lưu lượng internet toàn cầu** dựa vào cáp quang biển để truyền tải[^8]. Tại **Đài Loan, 99%** dữ liệu truyền tải ra nước ngoài hoàn toàn phụ thuộc vào cáp biển, theo báo cáo tháng 11 năm 2025 của Ủy ban Kinh tế và An ninh Mỹ-Trung[^9].
 
-Từ "cáp quang biển" nghe có vẻ như là những ống lớn, nhưng thực tế **sợi quang chỉ dày bằng một sợi tóc**. Thân chính của cáp quang xuyên Thái Bình Dương là một số bó sợi thủy tinh được bao bọc trong lớp cách điện, ống đồng, lớp chống nước, và dây thép. Chúng được chôn sâu dưới đáy biển 1,5 đến 2 mét, chạy qua hơn mười ngàn km đáy Thái Bình Dương, sâu tới 8.000 mét ở điểm sâu nhất[^10].
+Cụm từ "cáp biển" nghe có vẻ giống như những đường ống lớn, nhưng thực tế **sợi quang chỉ mảnh bằng sợi tóc**. Thành phần chính của một tuyến cáp xuyên Thái Bình Dương là các bó sợi thủy tinh được bao bọc trong lớp cách điện, ống đồng, lớp chống thấm và dây cáp thép. Tại eo biển Đài Loan với độ sâu trung bình chỉ khoảng 60 mét, dù cáp đã được cày chôn dưới đáy biển từ 1,5 đến 2 mét, chúng vẫn rất dễ bị neo tàu hoặc lưới kéo chạm phải[^10].
 
-**14 cáp quang biển quốc tế** hiện tại của Đài Loan: APG, NCP, FASTER, TPE, EAC-C2C, APCN-2, SJC, SJC2, Apricot, PLCN, China-US, FNAL/RNAL, loạt Trans-Pacific, và TPU vừa lên tuyến, cộng với SeaMeWe-3 đã ngừng hoạt động vào ngày 2 tháng 12 năm 2024[^11].
+**16 tuyến cáp biển quốc tế** do Bộ Phát triển Kỹ thuật số liệt kê bao gồm: C2C, EAC1, EAC2, FNAL, RNAL, CSCN (cáp biển Kim Môn - Hạ Môn), APCN-2, APG, NCP, PLCN, TPE, SJC2, TSE-1, FASTER, APRICOT và TPU[^4].
 
-| Phương pháp truyền thông | Quy mô | Ví dụ ở Mã Tổ                                     |
-| ------------------------ | ------ | ------------------------------------------------- |
-| Cáp quang biển           | TBps   | Taiwan-Matsu-2 560 Gbps + Taiwan-Matsu-3 550 Gbps |
-| Dự phòng vi sóng         | GBps   | Mã Tổ ban đầu 2,2 Gbps → Mở rộng 12,6 Gbps        |
-| Vệ tinh quỹ đạo thấp     | MBps   | OneWeb tải xuống 90-100 Mbps                      |
+Số liệu trong các báo cáo khác nhau là do số lượng cáp biển liên tục tăng giảm và thuật toán thống kê cũng khác nhau. Báo cáo tháng 1 năm 2025 của Cục An ninh Quốc gia ghi nhận có 14 tuyến quốc tế và 10 tuyến nội địa[^21]. Tuyến SeaMeWe-3 đã ngừng hoạt động vào ngày 2 tháng 12 năm 2024[^11], còn tuyến TPU cập bờ tại Đại Vũ là tuyến được bổ sung vào danh sách sau này. Các điểm cập bờ do Trung ương Xã hội (CNA) liệt kê vào tháng 1 năm 2025, ngoài bốn địa điểm trên đảo chính, còn có Đại Vũ và Kim Môn[^12].
 
-**Quy mô chênh lệch ba bậc độ lớn**[^12]. Thông tấn xã Trung ương tóm tắt như sau: "**Băng thông cáp quang biển tính bằng TB/giây, truyền thông vi sóng tính bằng GB/giây, vệ tinh tính bằng MB/giây**".
+Dẫn lời lãnh đạo cấp cao của Chunghwa Telecom, CNA cho biết: Băng thông cáp biển được tính bằng TB (Terabit), vi sóng tính bằng GB (Gigabit), còn vệ tinh chỉ là con đường thay thế nhỏ hẹp nhằm đảm bảo thông tin liên lạc không bị gián đoạn hoàn toàn[^12].
 
-Giám đốc Cục Xây dựng Khả năng chống chịu của Bộ Phát triển Số Trịnh Minh Tông dùng ẩu dụ trực tiếp hơn: "**Cáp quang biển có dây giống như đường cao tốc, vệ tinh vô tuyến là con đường nông thôn, giả sử bây giờ đường cao tốc Bắc 1 và Bắc 2 bị phá hủy, chỉ dựa vào đường Tây Bên và con đường nông thôn cũng rất khó thay thế.**"[^13]
+Trịnh Minh Tông (Cheng Ming-tsung), Cục trưởng Cục Xây dựng Khả năng phục hồi thuộc Bộ Phát triển Kỹ thuật số, đã dùng một phép so sánh trực diện hơn: "**Cáp biển có dây giống như đường cao tốc, còn vệ tinh không dây chỉ là những con đường mòn ở nông thôn. Giả sử hiện tại các tuyến quốc lộ số 1 và số 2 đều bị phá hủy, thì việc dựa vào đường ven biển Tây hay các con đường mòn nông thôn rất khó để thay thế được.**"[^13]
 
-## LINE của người Mã Tổ đi mất 15 phút
+## Tin nhắn LINE của người dân Mã Tổ phải chờ 15 phút
 
-Ngày 2 tháng 2 năm 2023, cáp Taiwan-Matsu-2 nghi ngờ bị tàu cá Trung Quốc móc đứt[^14].
+Ngày 2 tháng 2 năm 2023, cáp quang biển Đài-Mã số 2 bị nghi ngờ đã bị một tàu cá quốc tịch Trung Quốc móc đứt[^14].
 
-Ngày 8 tháng 2 năm 2023, cáp Taiwan-Matsu-3 nghi ngờ bị tàu hàng Trung Quốc thả mỏ cắt đứt. **Trong vòng sáu ngày, hai cáp quang biển chính kết nối Mã Tổ đối ngoại đều đứt**.
+Ngày 8 tháng 2 năm 2023, cáp quang biển Đài-Mã số 3 lại bị nghi ngờ bị một tàu hàng quốc tịch Trung Quốc thả neo cắt đứt. **Chỉ trong vòng sáu ngày, cả hai tuyến cáp biển chính kết nối với Mã Tổ đều bị đứt**.
 
-Mã Tổ trong 5 năm qua tích lũy **ít nhất 27 lần đứt cáp**[^15]: điều này không còn là tin mới, mà là chuẩn mực liên lạc địa phương. Nhưng **hai cáp đứt cùng lúc** là tình huống mà Ủy ban Truyền thông Quốc gia Đài Loan và China Telecom Đài Loan chưa từng xử lý. Dự phòng vi sóng của Mã Tổ lúc đó chỉ có công suất **2,2 Gbps**, nhu cầu đỉnh điểm của Mã Tổ khoảng **8 Gbps**, xa vượt quá khả năng[^16].
+Trong năm năm trước đó, các tuyến cáp biển quanh khu vực Mã Tổ đã bị hư hại **ít nhất 20 lần**[^15], và vào tháng 5 năm 2022 cũng từng có một lần bị đứt toàn bộ[^1]. Khi đó, dung lượng dự phòng vi sóng của Mã Tổ chỉ đạt **2,2 Gbps**, trong khi nhu cầu cao điểm của đảo là khoảng **8 Gbps**, hoàn toàn không đủ đáp ứng[^14].
 
-Chủ tịch Đảng Dân chủ Tiến bộ huyện Liên Giang Lý Vấn trả lời phỏng vấn Công ty Truyền hình Công cộng nói: "**Chỉ một tin nhắn văn bản trên LINE, cũng phải mất 15 đến 20 phút mới gửi được.**"[^17] Câu nói đó là sự thật vật lý, không phải tu từ. Trong 50 ngày Mã Tổ giảm tốc độ mạng xuống mức liên lạc cơ bản, khách du lịch thời rơi lệ xanh gặp hệ thống thanh toán bị ngắt liên tục, hội chẩn y tế từ xa bị gián đoạn, học sinh không vào được lớp học trực tuyến, người cao tuổi không đọc được thẻ bảo hiểm y tế điện tử.
+Ông Lý Vấn (Li Wen), Chủ tịch Đảng bộ Liên Giang thuộc Đảng Dân tiến, khi trả lời phỏng vấn của PTS đã mô tả: "**Chỉ riêng một tin nhắn văn bản trên LINE thôi cũng phải mất từ 15 đến 20 phút mới gửi đi được.**"[^17] Câu nói đó là một sự thật vật lý chứ không phải là cách nói quá. Trong 50 ngày đó, các dịch vụ ngân hàng trực tuyến bị tạm dừng, thanh toán điện tử vô hiệu, người dân chỉ có thể giao dịch bằng tiền mặt, và các trang web đặt phòng cũng không thể kết nối được[^17]. Bệnh viện tại đảo Nam Căn đã không thể kết nối với mạng lưới y tế của Đài Loan trong suốt hai tháng[^7].
 
-China Telecom Đài Loan vội vàng điều chỉnh ăng-ten vi sóng dự phòng từ các trạm Sơn Đầu và Bình Đông, nâng công suất Mã Tổ lên 3,8 Gbps (tăng công suất 76%). Ngày 6 tháng 3 mở cấp dịch vụ truy cập Internet cố định. **Ngày 31 tháng 3, cáp Taiwan-Matsu-3 thứ nhất được sửa chữa xong**[^18], trên dưới **khoảng 50 ngày**[^19].
+Từ tháng 3, Chunghwa Telecom đã mở rộng thiết bị vi sóng, nâng băng thông của Mã Tổ lên 3,8 Gbps. **Vào ngày 31 tháng 3, tuyến cáp Đài-Mã số 3 đầu tiên đã được sửa chữa xong**[^18], sau khoảng **50 ngày** thực hiện[^19].
 
-Nhưng câu chuyện không kết thúc ở đây.
+Nhưng câu chuyện không dừng lại ở đó.
 
-Phó giám đốc Khoẻo Hà Minh sau này kể với Người Báo cáo: "**Cáp Taiwan-Matsu-2 thậm chí còn mất 4 tháng 23 ngày mới sửa xong, vượt quá thời gian bảo trì trung bình của các cáp quang biển quốc tế, một trong những lý do là 'bị tàu tuần duyên Trung Quốc cản trở'.**"[^2]
+Sau này, ông Khuyết Hà Minh (Que Heming) đã chia sẻ với tờ _The Reporter_: "**Tuyến cáp Đài-Mã số 2 còn mất tới 4 tháng 23 ngày mới sửa xong, vượt quá thời gian bảo trì trung bình của các tuyến cáp quốc tế, một trong những nguyên nhân là do 'bị tàu Hải cảnh Trung Quốc gây nhiễu'.**"[^2]
 
 > **⚠️ Từ 50 ngày đến 4 tháng 23 ngày**
-> Báo chí thông thường nhớ con số "**Mã Tổ mất mạng 50 ngày**". Đó là thời gian "sửa cáp thứ nhất", đủ để gây tác động nhưng không đủ hoàn chỉnh. **4 tháng 23 ngày** mới là thời gian thực sự "sửa xong cả hai cáp" — gần như cộng lại thời gian bảo trì hai cáp quang, từ ngày 8 tháng 2 năm 2023 đứt cho tới cuối tháng 6 mới trở lại tốc độ bình thường. Sửa chữa cáp quang không phải "cử tàu đi buộc nút", mà phải trước tiên dùng sonar định vị, thao tác trên đáy biển, kéo hai đầu cáp quang từ dưới đáy biển sâu hàng trăm mét, nối sợi quang mới, nấu chảy cách điện, rồi lắp lại dưới đáy biển — và khi tàu sửa cáp hoạt động trên vùng sự cố, **còn gặp tàu tuần duyên Trung Quốc "cản trở"**.
+> Các phương tiện truyền thông phổ thông thường chỉ nhớ con số "**Mã Tổ mất mạng Internet 50 ngày**". Đó là thời gian để "sửa xong tuyến đầu tiên", một con số đủ gây chấn động nhưng chưa đầy đủ. **4 tháng 23 ngày** mới là thời gian thực tế để "sửa xong cả hai tuyến" — cáp Đài-Mã số 2 đã đứt từ ngày 2 tháng 2 và mãi đến cuối tháng 6 mới được sửa xong. Việc phục hồi cáp biển không phải là "cho tàu đi thắt nút", mà phải bắt đầu từ định vị bằng sonar, thao tác dưới đáy biển, trục vớt hai đầu cáp từ đáy biển sâu hàng trăm mét lên, nối sợi quang mới, nung chảy cách điện, rồi mới đặt trở lại — hơn nữa, khi tàu cáp đang làm việc tại vùng biển xảy ra sự cố, **họ còn gặp phải sự "gây nhiễu" từ các tàu Hải cảnh Trung Quốc**.
 
-## Tô-gô quốc tịch, cổ phiếu Hồng Kông, thủy thủ Phúc Kiến, đáy biển Đài Loan
+## Chủ tàu gốc Togo, chủ tàu Hồng Kông, thuyền viên Trung Quốc và đáy biển Đài Loan
 
-Hai năm sau sự cố Mã Tổ, năm 2025 trở thành năm bùng nổ sự cố cáp quang biển Đài Loan. **Chỉ trong một tháng xảy ra 6 sự cố, Cục An ninh Quốc gia Đài Loan thống kê trung bình mỗi năm trong 3 năm qua là 7 đến 8 sự cố đứt cáp do con người**[^20]. Báo cáo tháng 11 năm 2025 của Ủy ban Mỹ-Trung thậm chí còn viết **từ năm 2019 đến 2023, Đài Loan bị phá hủy ít nhất 27 cáp quang biển**[^21].
+Hai năm sau sự cố đứt cáp tại Mã Tổ, vào tháng 1 năm 2025, các vụ việc liên tiếp xảy ra: cáp quang quốc tế TPE nghi bị tàu hàng kéo đứt, cáp Đài-Mã số 3 và Đài-Mã số 2 cũng lần lượt gặp sự cố; hai tuyến cáp sau được nhận định là do lõi dây bị lão hóa[^1]. **Theo thống kê của Cục An ninh Quốc gia, trung bình mỗi năm các tuyến cáp biển quanh Đài Loan đứt từ 7 đến 8 lần trong 3 năm gần đây**, và nguyên nhân không phải tất cả đều do con người gây ra[^20]. Báo cáo tháng 11 năm 2025 của Ủy ban Mỹ-Trung cho biết, **từ năm 2019 đến năm 2023, Đài Loan đã có ít nhất 27 vụ cáp biển bị phá hoại**[^9].
 
-Những "tàu bí ẩn" trong các sự cố này có một đặc điểm cấu trúc chung.
+Hai con tàu hàng liên quan vào đầu năm 2025 có bối cảnh rất giống nhau.
 
-**Thuận Hưng 39** (**Shunxing 39**), tàu hàng quốc tịch Kamerơn, **công ty Hồng Kông sở hữu**, **7 thủy thủ quốc tịch Trung Quốc**. Từ tháng 10 năm 2024 cho tới ba tháng sau, tàu ra vào vùng lãnh hải Đài Loan nhiều lần, hệ thống xác định vị trí tự động (AIS) tắt nhiều lần. Ngày 3 tháng 1 năm 2025 cắt đứt đoạn cáp quang biển quốc tế TPE ở phía Đông Bắc. Cơ quan tuần duyên biển Đài Loan ban đầu định lên tàu, nhưng thất bại do tình hình biển xấu. Tàu rời cảng, **không vào quá trình tư pháp**[^22].
+**Shunxing 39** (Thuận Hưng 39), một tàu hàng treo cờ Cameroon, chủ tàu là **một công ty đăng ký tại Hồng Kông**, và **7 thuyền viên đều là người Trung Quốc**. Vào ngày 3 tháng 1 năm 2025, cáp quang quốc tế TPE ngoài khơi phía đông bắc Dã Liễu bị hư hại, và con tàu này bị nghi ngờ là tác nhân gây ra vụ việc. Lực lượng Cảnh sát biển đã chặn tàu để thu thập chứng cứ tại vùng biển ngoài khơi Cơ Long, nhưng do điều kiện biển xấu không thể lên tàu kiểm tra, cộng với việc không phải là tội phạm quả tang, nên cuối cùng đã để tàu rời đi và nhờ phía Busan, Hàn Quốc hỗ trợ lấy chứng cứ[^22]. Vụ án đang được Viện Kiểm sát Địa phương Cơ Long thụ lý điều tra; khi tờ 《報導者》 (The Reporter) đưa tin vào tháng 2 năm 2025, vẫn chưa có đầy đủ bằng chứng để xác thực[^1].
 
-**Hùng Thái 58** (**Hong Tai 58**), tàu hàng quốc tịch Tô-gô, thủy thủ Trung Quốc, Đảng Quốc dân gọi "tàu đen của Trung Quốc". Từ ngày 22 đến 25 tháng 2 năm 2025 thả mỏ tại khu cấm thả mỏ và quanh co xoay vòng quanh cáp Taiwan-澎湖-3, **ngày 25 tháng 2 lúc 3 giờ sáng cắt đứt**. Cơ quan tuần duyên biển lên tàu cùng ngày và hộ tống tàu tới cảng An Bình. Từ ngày 11 tháng 4 năm 2025 khởi tố thuyền trưởng Trung Quốc Vương Ngọc Lương. **Ngày 12 tháng 6 năm 2025 tuyên án sơ cấp 3 năm, bồi thường cho China Telecom Đài Loan 18,22 triệu đô la Đài Loan**: đây là "**trường hợp đầu tiên về thẩm quyền tư pháp vùng nước trong mới**"[^23].
+**Hong Tai 58** (Hoành Thái 58), một tàu hàng treo cờ Togo, có bối cảnh vốn đầu tư Trung Quốc, thuyền trưởng và 7 thuyền viên đều là người Trung Quốc. Từ tối ngày 22 tháng 2 đến rạng sáng ngày 25 tháng 2 năm 2025, con tàu này đã neo đậu gần tuyến cáp Đài-Bành số 3, sau khi thả neo đã bị kéo lê, và **đã kéo đứt cáp biển vào rạng sáng ngày 25 tháng 2**. Lực lượng Cảnh sát biển đã áp giải con tàu về cảng An Bình. Ngày 11 tháng 4, Viện Kiểm sát Địa phương Đài Nam đã truy tố thuyền trưởng Vương Ngọc Lượng (Wang Yu-liang), phiên sơ thẩm vào tháng 6 tuyên phạt 3 năm tù, và phiên phúc thẩm vào tháng 8 đã bác đơn kháng cáo. Về phần dân sự, Tòa án Địa phương Đài Nam sau đó đã phán quyết ông phải bồi thường cho Chunghwa Telecom **hơn 18,22 triệu New Taiwan dollar**[^23]. Đây là **vụ án đầu tiên tại Đài Loan có người bị kết án tù do phá hoại cáp quang dưới đáy biển**[^1].
 
-**Tô-gô, Kamerơn, Hồng Kông, Trung Quốc, Phúc Kiến, Đài Loan** — sáu địa danh này theo một cách tưởng như ngẫu nhiên trùng lặp trên mỗi tàu đáng ngờ. Thuyền trưởng tàu ghi danh pháp lý ở Tô-gô hay Kamerơn (bởi vì đó là "**quốc gia cờ thuận lợi**", đăng ký rẻ, kiểm tra lỏng lẻo), tài trợ thực tế từ công ty Hồng Kông, thuyền trưởng quốc tịch Trung Quốc, thủy thủ đến từ Phúc Kiến, vùng hoạt động ở Đài Loan. **Về mặt pháp luật bạn không thể bắt được Cộng hòa Nhân dân Trung Hoa, vì đó là tàu quốc tịch Tô-gô**.
+Cả hai con tàu đều treo cờ của quốc gia thứ ba, phương thức này được gọi là "**cờ tiện nghi**" (flag of convenience): chủ tàu đăng ký quốc tịch tàu tại một quốc gia khác, khiến thế giới bên ngoài rất khó nhận ra ai mới là chủ sở hữu thực sự. Kiểm sát viên thụ lý vụ Hong Tai 58 cho biết, dữ liệu tại Đài Loan không thể tra cứu được danh tính các cổ đông đứng sau. Ông cũng đã tiến hành giám định điện thoại của thuyền trưởng và thuyền viên nhưng không tìm thấy bất kỳ cuộc hội thoại nào liên quan đến an ninh quốc gia hay chính trị[^1].
 
-Phó giám đốc Khoẻo Hà Minh sau này trong phỏng vấn Rest of World dùng một câu tiếng Anh rất đặc biệt: "**I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week.**"[^7] Không dịch được hàm lượng tu từ của câu gốc, nhưng sự mỉa mai của ba lần nói "accidentally" nói rõ hơn bất kỳ báo cáo an ninh nào về cách **các quan chức Đài Loan nhìn nhận những "tai nạn" này**.
+Khi nói về hai vụ đứt cáp tại Mã Tổ vào tháng 2 năm 2023, Khuyết Hà Minh (Que Heming) đã nói một câu tiếng Anh rất đặc biệt với _Rest of World_: "**I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week.**"[^7] Ông lặp lại từ "vô ý/tai nạn" ba lần, và phóng viên viết rằng những người có mặt đều có thể cảm nhận được hàm ý ẩn sau các dấu ngoặc kép đó.
 
-> **💡 Bạn có biết không**
-> Báo cáo của Cục An ninh Quốc gia phân loại phá hủy do con người thành bốn loại: (1) **đào cát lớn làm lộ cáp quang gây hỏng hóc**, (2) **tàu cá kéo lưới đánh bắt làm đứt cáp quang**, (3) **tàu hàng lớn thả mỏ kéo làm hỏng cáp quang**, (4) **hoạt động giả mạo tàu quốc tịch Trung Quốc sử dụng cờ thuận lợi**[^24]. Danh sách "đen" được công bố năm 2025 của Đài Loan gồm **52 tàu quốc tịch Trung Quốc sử dụng cờ thuận lợi**, trong đó 15 tàu mục đích đe dọa cao, 4 tàu mục đích đe dọa trung bình, 10 tàu mục đích đe dọa ở một mức độ nào đó[^25]. Nhưng "danh sách đen" thuộc **phân loại hành chính của Đài Loan**, không phải định tội pháp lý — đây chính là ý nghĩa vật lý của "vùng xám": bạn có thể nhìn thấy, nhưng chứng minh không được.
+> **💡 Bạn có biết**
+> Báo cáo của Cục An ninh Quốc gia phân loại phá hoại do con người thành bốn dạng: (1) **khai thác cát quy mô lớn dẫn đến cáp biển bị lộ ra ngoài và hư hại**, (2) **tàu đánh cá kéo lưới làm đứt cáp biển**, (3) **tàu hàng cỡ lớn thả neo kéo lê làm hỏng cáp biển**, (4) **các tàu tiện nghi Trung Quốc giả danh để thực hiện hoạt động ngụy trang**[^24]. Theo báo chí đưa tin vào tháng 1 năm 2025, "danh sách đen" do Đài Loan quản lý có **52 tàu tiện nghi Trung Quốc**, trong đó có 15 tàu gây đe dọa cao, 4 tàu đe dọa mức độ trung bình và 10 tàu đe dọa ở mức độ nhất định[^25]. Tuy nhiên, "danh sách đen" này thuộc về **phân loại hành chính của Đài Loan**, không phải là kết luận tội danh tư pháp — đây chính là ý nghĩa vật lý của khái niệm "vùng xám": bạn có thể nhìn thấy nó, nhưng không thể chứng minh được.
 
-## Trung Quốc muốn vòng qua Đài Loan, phát hiện vòng không được
+## Trung Quốc muốn né tránh Đài Loan, nhưng nhận ra không thể
 
-Ngày 21 tháng 4 năm 2017. Google, Facebook và một công ty tên **Liên lạc Dữ liệu Ánh sáng Thái Bình Dương (PLDC)** gửi đơn yêu cầu Ủy ban Truyền thông Liên bang Mỹ phép xây dựng một cáp quang biển tên **PLCN (Mạng Cáp quang Ánh sáng Thái Bình Dương)**. Tuyến đường thiết kế là: **Mỹ - Hồng Kông - Đài Loan - Phi-lip-pin**[^26].
+Ngày 21 tháng 4 năm 2017. Google, Facebook cùng một công ty có tên **Pacific Light Data Communication (PLDC)** đã nộp đơn lên FCC Hoa Kỳ để xin phép lắp đặt tuyến cáp quang biển xuyên Thái Bình Dương mang tên **PLCN (Pacific Light Cable Network)**. Tuyến đường được thiết kế là: **Hoa Kỳ - Hồng Kông - Đài Loan - Philippines**[^26].
 
-Công ty mẹ của PLDC là Công ty Viễn thông Bằng Phó của Trung Quốc.
+PLDC là một công ty đăng ký tại Hồng Kông, và đã bị Tập đoàn Dr. Peng Telecom của Trung Quốc mua lại vào cuối năm 2017[^26].
 
-Lúc đó Trump chưa lên nắm quyền. Cáp quang biển Trung-Hồng với Mỹ vẫn là công trình thông thường.
+Tháng 6 năm 2020, **Team Telecom Hoa Kỳ** (một cơ quan đánh giá liên bộ phận) đã kiến nghị FCC **bác bỏ một phần dự án PLCN**: từ chối kết nối trực tiếp Mỹ - Hồng Kông, từ chối sự tham gia của các cổ đông Trung Quốc — chỉ giữ lại đoạn Mỹ - Đài Loan / Mỹ - Philippines[^27]. Google và Facebook sau đó đã rút đơn đăng ký ban đầu để nộp đơn mới (không có đoạn qua Hồng Kông, không có cổ đông Trung Quốc). **Tháng 1 năm 2022, FCC đã phê duyệt vận hành thương mại cho các đoạn Mỹ - Đài Loan / Mỹ - Philippines của PLCN**.
 
-Tháng 6 năm 2020, **Nhóm Tư vấn Viễn thông Hợp chủng Quốc gia Mỹ** (một cơ quan đánh giá liên bộ) đề xuất với Ủy ban Truyền thông Liên bang **từ chối một phần PLCN**: từ chối kết nối trực tiếp Mỹ - Hồng Kông, từ chối cổ đông Trung Quốc tham gia — bảo lưu các đoạn Mỹ - Đài Loan / Mỹ - Phi-lip-pin[^27]. Google và Facebook rút yêu cầu ban đầu, nộp lại (không có đoạn Hồng Kông, không có cổ đông Trung Quốc). **Tháng 1 năm 2022, Ủy ban Truyền thông Liên bang phê duyệt PLCN đoạn Mỹ - Đài Loan / Mỹ - Phi-lip-pin hoạt động thương mại**.
+Kể từ thời điểm đó, việc "**né tránh Hồng Kông**" đã trở thành một nguyên tắc chính trị mới trong việc xây dựng cáp quang biển xuyên Thái Bình Dương. Một tuyến cáp khác là HKA vốn dĩ định kết nối với Hồng Kông, cũng đã rút đơn xin cập bờ tại Hoa Kỳ vào tháng 3 năm 2021[^28].
 
-Từ thời điểm đó, **"vòng qua Hồng Kông"** trở thành nguyên tắc chính trị mới trong xây dựng cáp quang biển Thái Bình Dương. Kế hoạch của Trung Quốc muốn đi vào cáp quang biển xuyên Thái Bình Dương thông qua Bằng Phó bị ngắt lại, các cáp quang biển Trung-Hồng tiếp theo như HKA, HK-G, Bay-to-Bay Express cũng liên tiếp bị từ chối hoặc đổi hướng[^28].
+Chủ tịch Hội đồng quản trị Chunghwa Telecom Giản Chí Thành (Chien Chih-cheng) đã đúc kết về sự chuyển dịch này với Trung ương Xã hội (CNA): "**Các tuyến cáp biển do phía Mỹ dẫn dắt đang cố gắng hết sức để không cập bờ tại Hồng Kông, và số lượng cáp biển cập bờ tại Đài Loan đang ngày càng tăng lên.**"[^29] Ông cũng cho biết thêm rằng, việc triển khai trong tương lai sẽ tránh các đoạn nhạy cảm về chính trị hoặc khó xin cấp phép, đồng thời thiết bị cũng hướng tới chuỗi cung ứng phi Trung Quốc hóa[^29].
 
-Chủ tịch China Telecom Đài Loan Kiên Chí Thành tóm tắt sự thay đổi này với thông tấn xã Trung ương: "**Các cáp quang biển do phía Mỹ chủ đạo có xu hướng không đặt chân ở Hồng Kông, cáp quang biển đặt chân ở Đài Loan tăng lên.**"[^29] "**Trong tương lai, xây dựng cáp quang biển quốc tế sẽ tránh những khu vực nhạy cảm chính trị, không dễ lấy giấy phép, yêu cầu thiết bị thoát khỏi chuỗi cung ứng đỏ.**"
+Đây là một lợi ích mang tính nghịch lý đối với Đài Loan. **Các kế hoạch cáp biển của những gã khổng lồ Hyperscaler (Google, Meta, Microsoft, Amazon) liên tiếp lựa chọn cập bờ tại Đài Loan**:
 
-Với Đài Loan, đây là một lợi nhuận nghịch lý. **Các công ty siêu quy mô (Google, Meta, Microsoft, Amazon) ban đầu có thể vòng qua Đài Loan, bây giờ lại chọn Đài Loan làm trung tâm Châu Á-Thái Bình Dương**:
+- Google: FASTER, PLCN, TPU[^51]
+- Meta: Apricot, và dự án **Candle** được công bố vào tháng 10 năm 2025 (dự kiến đi vào hoạt động năm 2028, Meta khẳng định đây là tuyến cáp có dung lượng lớn nhất khu vực Châu Á - Thái Bình Dương)[^30]
+- Microsoft + AWS: Cùng với Chunghwa Telecom và các nhà mạng khác phối hợp xây dựng **AUG East** (dự kiến hoàn thành vào năm 2029)[^31]
+- Chunghwa Telecom cũng đầu tư riêng vào dự án **E2A**, đã ký kết hợp đồng vào tháng 3 năm 2025[^31]
 
-- Google: FASTER (2016) + PLCN (2022) + TPU (2025) + Apricot chia sẻ + Topaz (2024)
-- Meta: Apricot + Bifrost + Echo + **Candle** công bố năm 2025 (2028 khởi động, công suất lớn nhất Châu Á-Thái Bình Dương)[^30]
-- Microsoft + AWS: cùng đầu tư với China Telecom Đài Loan **AUG East** (18 tỷ 9 trăm triệu đô la Đài Loan, 2029 hoàn thành)[^31]
-- China Telecom Đài Loan đầu tư thêm 46 tỷ đô la Đài Loan **E2A** (nửa cuối năm 2028 khởi động)
+Mật độ của các tuyến cáp này trong ngắn hạn đã biến Đài Loan trở thành một trung tâm (hub) cáp quang biển. Tuy nhiên, ở mặt khác của cùng một sự thật: **Khi bạn trở thành một điểm không thể né tránh, bạn cũng đồng thời trở thành một mục tiêu**.
 
-Mật độ các cáp quang biển này trong ngắn hạn làm cho trung tâm cáp quang biển Đài Loan phát triển. Nhưng mặt khác của cùng một sự thật: **khi bạn trở thành điểm không thể vòng qua, bạn trở thành mục tiêu**.
+## Cao tốc bị nổ, đường ven biển phía Tây và đường công nghiệp cũng không cứu vãn nổi
 
-## Đường cao tốc bị phá hủy, đường Tây Bên và con đường nông thôn cũng cứu không nổi
+Sau sự cố đứt cáp tại Mã Tổ, Bộ Phát triển Kỹ thuật số đã đẩy nhanh việc xây dựng các hệ thống dự phòng.
 
-Sau sự cố đứt cáp Mã Tổ, Bộ Phát triển Số tăng tốc độ xây dựng hệ thống dự phòng.
+**Dự phòng vi sóng** đã được mở rộng từ 2,2 Gbps lên 3,8 Gbps và dự kiến sẽ nâng lên 12,6 Gbps vào năm 2025[^16]. Đối với **dự phòng vệ tinh quỹ đạo thấp**, lựa chọn được đưa ra là **OneWeb** (Eutelsat) chứ không phải Starlink. Vào tháng 10 năm 2024, Chunghwa Telecom ước tính có thể đạt được độ phủ sóng 24 giờ trên toàn Đài Loan vào cuối tháng, và hơn 700 trạm đầu cuối của Bộ Phát triển Kỹ thuật số cũng dự kiến sẽ hoàn thành trước cuối năm[^32].
 
-**Dự phòng vi sóng** từ 2,2 Gbps mở rộng thành 3,8 Gbps, năm 2025 lại mở rộng thành 12,6 Gbps[^16]. **Dự phòng vệ tinh quỹ đạo thấp** chọn **OneWeb** (Eutelsat), không phải Starlink — cuối tháng 6 năm 2024 tín hiệu OneWeb bao phủ đảo chính Đài Loan cộng Kim-Mô-Bành, cuối năm 2024 hoàn thành 700 terminal người dùng + 70 đường truyền cơ sở sau[^32].
+Việc chọn OneWeb thay vì Starlink là một lựa chọn mang tính chính trị. Sự việc Elon Musk hạn chế dịch vụ Starlink tại Ukraine đã khiến Đài Loan cảnh giác: **"Độ tin cậy chính trị" của hệ thống vệ tinh dự phòng cũng quan trọng tương đương với dung lượng kỹ thuật**. Tuy nhiên, dung lượng của OneWeb kém xa so với Starlink — đây là cái giá phải trả cho việc "phân tán niềm tin".
 
-Chọn OneWeb thay vì Starlink là lựa chọn chính trị. Sự cố Musk giới hạn dịch vụ Starlink cho Ukraine làm Đài Loan cảnh báo: **"độ tin cậy chính trị" của dự phòng vệ tinh cũng quan trọng như công suất kỹ thuật**. Nhưng công suất OneWeb không bằng Starlink — đây là giá phải trả của "phân tán niềm tin".
+Chunghwa Telecom cũng đại lý cho vệ tinh quỹ đạo trung bình **SES**, và vào tháng 8 năm 2024 đã thông báo sẽ cung cấp trước cho các đơn vị chính phủ, các dịch vụ thương mại dự kiến ra mắt sớm nhất vào quý 1 năm 2025[^33].
 
-Vệ tinh quỹ đạo trung bình (**SES**) quý một năm 2025 được China Telecom Đài Loan đưa vào dịch vụ thương mại, làm lớp dự phòng thứ ba ngoài vi sóng + vệ tinh quỹ đạo thấp[^33].
+Tuy nhiên, khoảng cách về dung lượng giữa cáp quang biển và các hệ thống dự phòng vẫn không thay đổi. Nói cách khác theo phép ẩn dụ "đường cao tốc" của Trịnh Minh Tông (Cheng Ming-tsung): **Nếu toàn bộ cáp quang biển quốc tế bị đứt, Đài Loan sẽ không trở thành một "hòn đảo tĩnh lặng", nhưng sẽ bị hạ cấp xuống mức "liên lạc cơ bản"** — tin nhắn LINE vẫn có thể gửi đi, nhưng Netflix, làm việc trên đám mây, gọi mô hình AI hay quyết toán tài chính xuyên quốc gia đều sẽ đình trệ hoàn toàn.
 
-Nhưng sự thật vật lý về quy mô chênh lệch ba bậc độ lớn không thay đổi. Ẩu dụ đường cao tốc của Trịnh Minh Tông nói lại theo cách khác: **14 cáp quang biển quốc tế đều đứt hết, Đài Loan sẽ không trở thành "đảo vô thanh", nhưng sẽ giảm tốc độ xuống "liên lạc cơ bản"** — tin nhắn LINE có thể gửi được, nhưng Netflix, làm việc trên đám mây, gọi mô hình AI, giải quyết tài chính quốc tế đều bị dừng.
+Giáo sư Phùng Khai Minh (Feng Kai-ming) thuộc Khoa Kỹ thuật Điện của Đại học Thanh Hoa từng nói một câu lạnh lùng với PTS: "**Bởi vì nếu quân đội Trung Quốc muốn tấn công Đài Loan, họ chỉ cần tấn công các tuyến cáp quang biển của chúng ta là có thể dễ dàng khiến Đài Loan bị cô lập với thế giới.**" [^34] Giáo sư danh dự Đinh Thụ Phạm (丁樹範) thuộc Viện Đông Á, Đại học Chính trị, đã bổ sung vào năm 2023: "**Chỉ cần sử dụng vũ khí tấn công chính xác vào 4 trạm cập bờ cáp quang biển quốc tế, có thể phá hủy toàn bộ hệ thống mạng trong một lần duy nhất.**" [^35]
 
-Giáo sư Phạm Khai Minh, bộ môn Kỹ thuật Điện, Đại học Thanh Hoa nói với Công ty Truyền hình Công cộng một câu lạnh lùng: "**Bởi vì nếu Quân Giải phóng muốn tấn công Đài Loan, chỉ cần tấn công các cáp quang biển của chúng ta, rất dễ dàng là có thể để Đài Loan bị cô lập khỏi thế giới.**"[^34] Giáo sư Đinh Thụ Phạm, Viện Đông Á, Đại học Chính trị Đài Loan bổ sung: "**Chỉ cần dùng vũ khí đánh chính xác, tấn công 4 điểm đầu cáp quang biển quốc tế, có thể một lần phá hủy toàn bộ hệ thống mạng.**"[^35]
+> **📊 Dữ liệu** Báo cáo tháng 11 năm 2025 của Ủy ban Mỹ-Trung ước tính: **Nếu Trung Quốc cắt đứt toàn bộ cáp quang biển của Đài Loan, thiệt hại kinh tế hàng ngày của Đài Loan sẽ là 55,6 triệu USD (khoảng NT$1,73 tỷ)**[^36]. Con số này vẫn còn khiêm tốn, vì nó chỉ tính toán tổn thất trực tiếp từ việc gián đoạn dịch vụ mạng, chưa tính đến các hiệu ứng dây chuyền như đình trệ xuất khẩu bán dẫn, đóng băng giao dịch tài chính xuyên biên giới, hay việc mất kết nối giữa trụ sở các tập đoàn đa quốc gia với các chi nhánh tại Đài Loan.
 
-> **📊 Dữ liệu** Ủy ban Kiểm tra Kinh tế và An ninh Mỹ-Trung, báo cáo tháng 11 năm 2025 ước tính: **nếu Trung Quốc cắt toàn bộ cáp quang biển Đài Loan, Đài Loan mỗi ngày mất 55,6 triệu đô la Mỹ (khoảng 17,3 tỷ đô la Đài Loan)**[^36]. Con số này bảo thủ, vì nó chỉ tính tổn thất trực tiếp từ ngắt dịch vụ mạng, không tính tạm dừng xuất khẩu chất bán dẫn, đông băng giao dịch tài chính xuyên biên giới, các công ty đa quốc gia bộ phận Đài Loan mất liên lạc với trụ sở chính và những hiệu ứng dây chuyền khác.
+## Một lần sửa chữa tốn hàng chục triệu, mỗi ngày ra khơi mất 800.000 Đài tệ
 
-## Một tàu 22 ngày, một tàu cho thuê ngày 800 ngàn
+Mất bao lâu để sửa một tuyến cáp quang biển bị đứt?
 
-Sửa chữa cáp quang biển bị đứt mất bao lâu?
+**Sự cố cáp quang biển quốc tế tại TPE tháng 1 năm 2025**: Tàu Ocean Link của KDDI (Nhật Bản) đã cập cảng Đài Loan vào ngày 13 tháng 1 và hoàn tất việc sửa chữa vào ngày 20 tháng 1, mất tổng cộng **7 ngày**[^37].
 
-**Sự cố cáp quang biển quốc tế TPE tháng 1 năm 2025**: Tàu Ocean Link của KDDI Nhật Bản tới Đài Loan ngày 13 tháng 1, ngày 20 tháng 1 sửa xong, **7 ngày**[^37].
+**Cáp quang biển Đài-Mã số 2 năm 2023**: Mất **4 tháng 23 ngày**.
 
-**Cáp Taiwan-Matsu-2 năm 2023**: **4 tháng 23 ngày**.
+Sự khác biệt nằm ở đâu? Thứ tự ưu tiên của cáp quang biển quốc tế luôn cao hơn cáp trong nước (do cấu trúc cổ đông và đội tàu đồng nhất), cộng thêm việc quá trình sửa chữa cáp Đài-Mã số 2 vào năm 2023 còn gặp phải sự "can thiệp" từ tàu hải cảnh Trung Quốc.
 
-Sự khác biệt ở chỗ nào? Cáp quang biển quốc tế có độ ưu tiên cao hơn cáp quang biển trong nước (vì cấu trúc cổ đông và đội tàu giống nhau), cộng thêm sửa chữa Taiwan-Matsu-2 năm 2023 còn gặp phải tàu tuần duyên Trung Quốc "cản trở".
+Ngành công nghiệp tàu cáp quang biển toàn cầu chỉ có khoảng **60 con tàu**, trong đó **khoảng 50 tàu có khả năng bảo trì và 22 tàu chuyên trách sửa chữa**[^38]. **Bản thân Đài Loan không có tàu sửa chữa cáp quang biển riêng**, mà nằm trong hai khu vực sửa chữa là: **Yokohama (Nhật Bản)** và **Đông Nam Á - Ấn Độ Dương (SEAIOCMA)**, với tổng cộng **6 con tàu cáp quang biển có thể đến Đài Loan để sửa chữa**[^39]. Những con tàu này thuộc sở hữu của các quốc gia như Nhật Bản, Hàn Quốc và Singapore.
 
-Toàn ngành tàu sửa cáp quang biển thế giới chỉ có khoảng **60 tàu sửa cáp quang**, **khoảng 50 tàu có khả năng sửa chữa, 22 tàu chuyên trách sửa chữa**[^38]. **Đài Loan không có tàu sửa cáp quang biển của riêng mình**, tham gia hai khu vực tàu sửa chữa: **Yokohama (YOKOHAMA)** và **Châu Á-Đông Nam-Ấn Độ Dương (SEAIOCMA)**, tổng cộng **6 tàu sửa cáp quang biển có thể tới Đài Loan sửa cáp**[^39]. Chủ tàu quốc tịch Nhật Bản, Hàn Quốc, Singapore, Trung Quốc (Hua Hai Long), Đài Loan không có tàu của mình.
+**Chi phí cho một lần sửa chữa dao động từ 10 triệu đến 20 triệu Đài tệ, và mỗi ngày tàu cáp quang biển ra khơi sẽ tiêu tốn khoảng 800.000 Đài tệ**[^40]. Ngay cả khi gặp điều kiện thời tiết xấu, chi phí này vẫn phải tính như bình thường.
 
-**Chi phí sửa chữa lần trị 10 đến 20 triệu đô la Đài Loan, cho thuê tàu sửa cáp khoảng 80 vạn đô la Đài Loan một ngày**[^40].
+Tại sao Chunghwa Telecom không tự xây dựng đội tàu sửa chữa? Câu trả lời của Giản Chí Thành (Chien Chih-cheng) rất thẳng thắn: "**Việc tự xây dựng đội ngũ tàu sửa chữa e rằng không mang lại hiệu quả kinh tế.**"[^41] Khuyết Hà Minh (Chue He-ming) bổ sung thêm một nguyên nhân mang tính cấu trúc khác: "**Hiện nay, các hệ thống vi sóng dự phòng và vệ tinh dự phòng đều do Chính phủ chi trả 100%. Trong khi đó, cáp quang biển vốn là mảng kinh doanh sinh lời, nếu để Chính phủ đầu tư thêm vào đây thì có thể đi ngược lại với mục tiêu tư nhân hóa Chunghwa Telecom ban đầu.**"[^42]
 
-Tại sao China Telecom Đài Loan không tự xây dựng tàu sửa chữa? Câu trả lời của Kiên Chí Thành thẳng thắn: "**Tự xây dựng đội tàu sửa chữa, có lẽ không phù hợp hiệu quả kinh tế.**"[^41] Phó giám đốc Khoẻo Hà Minh bổ sung một lý do cấu trúc khác: "**Hiện tại dự phòng vi sóng và dự phòng vệ tinh đều do chính phủ 100% chi trả. Cáp quang biển ban đầu là kiếm tiền, lại do chính phủ chi trả, có thể sai với mục đích tư nhân hoá của China Telecom Đài Loan.**"[^42]
+Giáo sư Giản Liên Quý (Chien Lien-kuei) thuộc Khoa Kỹ thuật Biển và Đại dương, Đại học Hải dương Đài Loan, đưa ra một góc nhìn mang tính mở hơn: "**Có lẽ sau khi tích lũy được một số kinh nghiệm, bước tiếp theo chúng ta có thể bắt đầu từ các vùng gần bờ để tự đảm nhận việc sửa chữa.**" "**Số lượng doanh nghiệp có năng lực sửa chữa có thể sẽ không quá 3 đơn vị.**" [^43]
 
-Quan điểm của Giáo sư Kiên Liên Quý, bộ môn Kỹ thuật Sông Hạ, Đại học Hàng hải Đài Loan để lại một chút khoảng trống: "**Cũng có thể tích lũy kinh nghiệm, bước tiếp theo, có thể có cách từ gần bờ bắt đầu, tự chịu trách nhiệm sửa chữa.**" "**Có thể không quá 3 công ty.**" (chỉ những công ty có khả năng sửa chữa)[^43]
+## Một nửa còn lại của "Lá chắn Silicon", hay nói cách khác — Điểm yếu chí mạng
 
-## Nửa kia của lá chắn silicon, hay — chỗ yếu
+Khi bàn về chủ quyền kỹ thuật số của Đài Loan, các phương tiện truyền thông nước ngoài thường ưa chuộng phép ẩn dụ về **"silicon shield" (lá chắn silicon)**: Việc Trung Quốc tấn công Đài Loan sẽ khiến TSMC tê liệt và chuỗi cung ứng toàn cầu sụp đổ, do đó Mỹ sẽ can thiệp.
 
-Khi nói tới chủ quyền số của Đài Loan, phương tiện truyền thông nước ngoài rất yêu thích dùng ẩu dụ **lá chắn silicon**: tấn công Đài Loan sẽ làm TSMC tê liệt, chuỗi cung ứng toàn cầu sụp đổ, nên Mỹ sẽ can thiệp.
+Tuy nhiên, logic của cáp quang biển lại không tương xứng như vậy.
 
-Nhưng logic cáp quang biển không cân xứng.
+**Lá chắn silicon kích hoạt sự can thiệp của Mỹ, nhưng vùng xám của cáp biển thì không**. Một con tàu chở hàng treo cờ Togo thả neo tại khu vực cấm neo đậu ở Đài Loan và cắt đứt tuyến cáp biển Đài-Bành số 3; xét theo luật pháp quốc tế, hành động này không cấu thành một "cuộc tấn công vũ trang", sẽ không kích hoạt các điều khoản phòng thủ chung trong Đạo luật Quan hệ Đài Loan (Taiwan Relations Act), cũng không khiến Thất đoàn Hạm đội phải xuất quân. Những sự kiện kiểu này nếu tích tụ dần dần có thể làm suy yếu khả năng liên lạc đối ngoại của Đài Loan **mà không bị coi là hành vi chiến tranh**.
 
-**Lá chắn silicon kích hoạt can thiệp Mỹ, chiến lược vùng xám của cáp quang biển không kích hoạt**. Một tàu hàng quốc tịch Tô-gô thả mỏ trong vùng cấm thả mỏ của Đài Loan cắt đứt cáp Taiwan-澎湖-3, về mặt luật quốc tế không cấu thành "cuộc tấn công vũ trang", sẽ không kích hoạt các điều khoản phòng vệ của Luật Quan hệ Đài Loan, sẽ không khiến Hạm đội thứ bảy ra khơi. Tàu quốc tịch Trung Quốc sử dụng cờ thuận lợi hàng năm phá hủy 7 đến 8 cáp quang biển Đài Loan, tác động tích lũy có thể **chậm chóng siết cổ liên lạc đối ngoại của Đài Loan mà không được xem là hành động chiến tranh**.
+Elisabeth Braw, cây bút chuyên mục của tờ _Foreign Policy_, đã phân tích với PTS như sau: 「**Sự cố mất mạng tại Mã Tổ rất có thể là một cuộc diễn tập của Trung Quốc nhằm phong tỏa liên lạc đối ngoại của Đài Loan, nhằm thử nghiệm phản ứng của chính phủ Đài Loan; đây là một hình thức quấy rối và cũng là chiến lược vùng xám tiêu chuẩn**」 「**Trung Quốc dĩ nhiên có thể lập luận rằng đó chỉ là tàu cá hoặc tàu thương mại, không hề có bất kỳ tàu chiến hay cuộc tấn công vũ lực nào nhắm vào Đài Loan.**」[^44]
 
-Nhà báo Elisabeth Braw, tác giả chuyên luận của tờ tạp chí "Ngoại giao" Anh Quốc, phân tích với Công ty Truyền hình Công cộng như sau: "**Sự cố mất mạng Mã Tổ rất có thể là Trung Quốc diễn tập phong tỏa liên lạc đối ngoại Đài Loan, kiểm tra cách chính phủ Đài Loan phản ứng, đây là một hình thức quấy rối, cũng là chiến lược vùng xám tiêu chuẩn**" "**Trung Quốc tất nhiên có thể nói rằng đó chỉ là tàu cá và tàu hàng, không có bất kỳ tàu chiến hay tấn công vũ trang nào tới Đài Loan.**"[^44]
+Samanth Subramanian, phóng viên tác giả cuốn _The Web Beneath the Waves_, đã dùng một câu tiếng Anh lạnh lùng hơn để tổng kết: 「**Were a foreign power to snap those fifteen international cables, Taiwan—the West's buffer against China, and the semiconductor factory to the planet—would be unmoored from the world it needs and the world that needs it.**」[^45] (Nếu một thế lực nước ngoài cắt đứt 15 tuyến cáp quốc tế đó, Đài Loan — vùng đệm của phương Tây trước Trung Quốc và là nhà máy bán dẫn của hành tinh này — sẽ bị tách rời khỏi thế giới mà nó cần, cũng như thế giới đang cần nó.)
 
-Nhà báo Samanth Subramanian, tác giả "Mạng lưới Dưới Những Làn Sóng", dùng một câu tiếng Anh lạnh lùng hơn để tóm tắt: "**Were a foreign power to snap those fifteen international cables, Taiwan—the West's buffer against China, and the semiconductor factory to the planet—would be unmoored from the world it needs and the world that needs it.**" (Nếu một lực lượng nước ngoài cắt đứt 15 cáp quang biển quốc tế, Đài Loan, đệm chắn của phương Tây chống Trung Quốc, và nhà máy bán dẫn của hành tinh, sẽ mất cách từ thế giới nó cần và thế giới cần nó.)[^45]
+Phép ẩn dụ về lá chắn silicon chỉ đúng một nửa. **Cáp biển giống như một điểm yếu chí mạng hơn là một chiếc khiên.**
 
-Ẩu dụ lá chắn silicon có hiệu lực, nhưng chỉ là một nửa. **Cáp quang biển hơn giống như chỗ yếu, không phải khiên**[^46].
+## Bảy đạo luật cáp biển, án lệ tư pháp đầu tiên của tàu Hong Tai 58, và một tuyến cáp mất 4 tháng 23 ngày
 
-## Bảy pháp lệnh cáp quang, vụ Hùng Thái 58 tiền lệ tư pháp, và một cáp mất 4 tháng 23 ngày
+Nhưng trong 24 tháng qua, Đài Loan đã thực hiện được một số việc.
 
-Nhưng Đài Loan trong 24 tháng đã làm một số điều.
+**Ngày 28 tháng 4 năm 2025**, Viện Kiểm sát Địa phương Bình Đông đã thành lập "Nền tảng ứng phó khu vực liên phòng an ninh cáp biển" đầu tiên trên toàn quốc[^46]. **Ngày 18 tháng 9 năm 2025**, Hành chính viện đã đề xuất dự thảo sửa đổi "Bảy đạo luật cáp biển"[^52]. Lập pháp viện đã thông qua lần đọc thứ ba trong hai đợt: vào **ngày 9 tháng 12**, trước tiên thông qua Luật Điện lực, Luật Kinh doanh Khí thiên nhiên và Luật Cấp nước[^52]; đến **ngày 16 tháng 12**, tiếp tục thông qua Luật Quản lý Viễn thông, Luật Khí tượng, Luật Thương cảng và Luật Tàu thuyền[^47]:
 
-**Ngày 28 tháng 4 năm 2025**, Viện Kiểm sát Đặc khu thành phố Bình Đông thành lập "**Nền tảng ứng phó liên phòng an ninh cáp quang biển toàn quốc**" lần đầu tiên[^46]. **Ngày 8 tháng 9 năm 2025**, Viện Hành pháp phê duyệt dự thảo sửa đổi "**Bảy pháp lệnh cáp quang biển**". **Ngày 16 tháng 12 năm 2025, Viện Lập pháp ba lần phê duyệt**[^47]:
+- Hành vi cố ý phá hoại cáp điện, đường ống khí thiên nhiên và đường ống nước dưới đáy biển sẽ bị xử lý tương tự như phá hoại cáp quang biển: **phạt tù tối đa 7 năm và có thể bị phạt tiền lên đến NT$10 triệu**.
+- Trường hợp vô ý cũng bị xử phạt, mức nặng nhất là 6 tháng tù hoặc phạt tiền 2 triệu New Taiwan dollar.
+- Tàu thuyền được sử dụng để phạm tội, bất kể thuộc sở hữu của ai, đều sẽ bị **tịch thu**.
+- Nếu tàu không duy trì hoạt động bình thường của Hệ thống nhận dạng tự động (AIS) hoặc gửi thông tin nhận dạng sai lệch, chủ tàu có thể bị phạt nặng nhất lên đến NT$10 triệu.
 
-- Cố ý phá hủy cáp quang biển: **tối đa 7 năm tù + 10 triệu đô la Đài Loan phạt**
-- Phạm tội do sơ suất cũng bị phạt
-- Tàu vi phạm có thể trực tiếp **tịch thu**
-- Vi phạm nhận dạng tàu tối đa 10 triệu đô la phạt
+Thuyền trưởng Vương Ngọc Lượng (Wang Yu-liang) của tàu Hong Tai 58, trong phiên phúc thẩm đã giữ nguyên mức án 3 năm tù[^48].
 
-Vụ Hùng Thái 58 của thuyền trưởng quốc tịch Trung Quốc Vương Ngọc Lương bị phạt 3 năm vào tháng 6 năm 2025, sơ thẩm duy trì 3 năm, đây là "**tiền lệ tư pháp về thẩm quyền vùng nước trong mới**" — lần đầu Đài Loan chiến thắng một quyết định rõ ràng ở ranh giới "vùng xám vs luật pháp"[^48].
+Vào ngày 20 tháng 1 năm 2026, Giám sát viện đã thông qua báo cáo điều tra của Diệp Nghi Tân (Yeh Yi-chin) và Lại Đỉnh Minh (Lai Ting-ming), khẳng định tính đúng đắn của Bảy đạo luật cáp biển, đồng thời chỉ ra rằng các phương pháp hiện tại vẫn đang chú trọng vào việc xử lý sau khi cáp bị đứt, trong khi việc cảnh báo trước khi đứt cáp vẫn chưa được thể chế hóa[^49]. Tuyến cáp Đài-Mã số 4 đã được đưa vào danh sách cáp biển nội địa của Bộ Phát triển Kỹ thuật số[^4], và hệ thống vi sóng dự phòng tại Mã Tổ cũng đã được mở rộng lên mức 12,6 Gbps[^16].
 
-Viện Giám sát năm 2025 phê duyệt báo cáo điều tra (Diệp Nghi Tân, Lại Định Minh điều tra) khen ngợi Bảy pháp lệnh cáp quang biển nhưng yêu cầu hoàn thiện[^49]. China Telecom Đài Loan 2025 bổ sung cáp quang biển Taiwan-澎湖-Kim-Mô và Taiwan-Matsu-4 (200 Gbps, hoàn thành tháng 6 năm 2026). Dự phòng vi sóng mở rộng thành 12,6 Gbps, terminal OneWeb bố trí xong.
+Tuy nhiên, những xây dựng này không thể thay đổi một sự thật vật lý: **Trên toàn cầu chỉ có 60 tàu cáp biển, Đài Loan chỉ có thể điều động 6 tàu trong số đó; việc sửa chữa một tuyến cáp bị đứt nhanh nhất mất 7 ngày, nhưng chậm nhất phải kéo dài tới 4 tháng 23 ngày**. Mạch máu liên lạc đối ngoại của 23 triệu dân Đài Loan đang phụ thuộc vào hơn mười tuyến cáp biển chứa những sợi quang học mảnh như sợi tóc đó.
 
-Nhưng những xây dựng này không thay đổi một sự thật vật lý: **toàn cầu chỉ có 60 tàu sửa cáp quang biển, Đài Loan chỉ có thể điều động 6 tàu trong số đó, sửa một cáp đứt trung bình mất 7 đến 30 ngày, nếu biển xấu hoặc có người "cản trở" sẽ kéo dài tới 4 tháng 23 ngày**. Liên lạc đối ngoại của 23 triệu người Đài Loan, treo trên 14 sợi thủy tinh dày như tóc, chôn sâu dưới đáy biển 1,5 mét.
+> **✦** 「Nếu bạn có một tuyến cáp không nằm trên bản đồ, nhìn chung nó sẽ bị cắt thường xuyên hơn.」—— Khuyết Hà Minh (Que He-ming)[^7]
 
-> **✦** "if you have a cable that isn't on the map, in general it will be cut more often." — Phó giám đốc Khoẻo Hà Minh[^7]
-
-Đó chính là lý do tại sao tòa nhà 506 không treo bảng hiệu.
+Khi vẽ lên bản đồ, những kẻ muốn ra tay cũng sẽ nhìn thấy. Nhưng nếu không vẽ lên, tàu thuyền không thể tránh được, và ngược lại cáp sẽ càng dễ bị cắt đứt hơn. Khuyết Hà Minh nói rằng, đây chính là một tình thế tiến thoái lưỡng nan[^7].
 
 ## Đọc thêm
 
-- Tổ chức Báo cáo Điều tra: Cứu báo cáo điều tra từ mục thương mại thành tài sản công cộng trong một thập kỷ (報導者：把調查報導從營業項目救成公共財的十年) — báo cáo khác cùng chú ý tới chủ quyền xã hội công dân Đài Loan và cơ sở hạ tầng sau năm 2015
-- Nghệ thuật đa phương tiện mới Đài Loan (台灣新媒體藝術) — cơ sở hạ tầng văn hóa số được cáp quang biển dưới đáy biển hỗ trợ
-- Phong trào xã hội và tham gia công dân (社會運動與公民參與) — ngữ cảnh rộng hơn liên quan tới lập pháp Bảy pháp lệnh cáp quang biển, nền tảng ứng phó địa phương và áp lực từ xã hội công dân
-- justfont và phát triển chữ Việt Đài Loan (justfont 與台灣字體發展) — hiển thị tương tự về kích thước "cơ sở hạ tầng văn hóa" của một trục khác
+- [The Reporter: Mười năm cứu vãn báo chí điều tra từ một hạng mục kinh doanh thành tài sản công](/vi/society/the-reporter-investigative-journalism) — Một trường hợp khác cũng tập trung vào độ tin cậy của hạ tầng và xã hội dân sự Đài Loan sau năm 2015, tương tự như bài viết này.
+- [Nghệ thuật truyền thông mới tại Đài Loan](/vi/art/taiwan-new-media-art) — Một khía cạnh khác của hạ tầng văn hóa kỹ thuật số được nâng đỡ bởi mạng Internet dưới đáy biển cáp quang.
+- [Phong trào xã hội và sự tham gia của công dân](/vi/society/social-movements-and-civic-participation) — Bối cảnh rộng lớn hơn liên quan đến áp lực từ xã hội dân sự, chẳng hạn như việc lập pháp về "Bảy đạo luật cáp biển" hay các nền tảng ứng phó tại địa phương.
+- [justfont và sự phát triển phông chữ tại Đài Loan](/vi/technology/justfont-and-taiwan-typography) — Một trục khác thể hiện khía cạnh "hạ tầng văn hóa".
 
 ## Tài liệu tham khảo
 
-[^1]: [Tổ chức Báo cáo Điều tra — Khủng hoảng cáp quang biển bị hỏng dưới lãnh thổ Đài Loan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Tổ chức Báo cáo Điều tra theo dõi sự cố Mã Tổ năm 2023, lịch trình sửa chữa, báo cáo sâu sắc hoàn toàn về các sự cố năm 2025.
+[^1]: [The Reporter — Duy trì huyết mạch kỹ thuật số của Đài Loan trước cuộc khủng hoảng đứt cáp quang biển](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Báo cáo chuyên sâu và đầy đủ của The Reporter theo dõi sự kiện đứt đôi cáp biển tại Mã Tổ năm 2023, tiến độ sửa chữa và các sự cố bùng phát tiếp theo vào năm 2025.
 
-[^2]: [Tổ chức Báo cáo Điều tra — Phó giám đốc Khoẻo Hà Minh nói về lịch trình sửa Taiwan-Matsu-2](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Câu gốc được trích dẫn từ phó giám đốc Khoẻo Hà Minh "mất 4 tháng 23 ngày" "bị tàu tuần duyên Trung Quốc cản trở".
+[^2]: [The Reporter — Khuyết Hà Minh nói về tiến độ sửa chữa cáp biển Đài-Mã số 2](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Nguồn trích dẫn nguyên văn câu trả lời của Thứ trưởng Bộ Phát triển Kỹ thuật số Khuyết Hà Minh: "mất 4 tháng 23 ngày" và "bị tàu Hải cảnh Trung Quốc gây nhiễu".
 
-[^3]: [Viện Đài Loan Toàn cầu báo cáo tháng 6 năm 2025](https://globaltaiwan.org/2025/06/taiwans-digital-vulnerabilities/) — dữ liệu từ viện lạc quan của Đài Loan cho biết 99% truyền tải dữ liệu quốc tế của Đài Loan phụ thuộc cáp quang biển.
+[^4]: [Bộ Phát triển Kỹ thuật số — Tình trạng cáp biển mới nhất](https://moda.gov.tw/major-policies/subseacable/1747) — Danh sách chính thức liệt kê tên và khu vực kết nối của 16 tuyến cáp biển quốc tế và 11 tuyến cáp biển nội địa (truy cập ngày 23-12-2026).
 
-[^4]: [Bộ Phát triển Số — Trang cáp quang biển](https://moda.gov.tw/major-policies/subseacable/1747) — trang chính thức cáp quang biển của Bộ Phát triển Số, thống kê chính thức 14-15 cáp quang biển quốc tế + 10 cáp quang biển trong nước (SeaMeWe-3 ngừng hoạt động 2 tháng 12 năm 2024, hiện tại 14 cáp).
+[^5]: [United Daily News — "Hệ thống cáp TPU" kết nối kỹ thuật số giữa 3 quốc gia, công trình nhạy cảm cập bến Đại Vũ, Đài Đông](https://web.archive.org/web/20250408014031/https://udn.com/news/story/7328/8617243) — Báo cáo ngày 19-03-2025 (trang gốc đã gỡ bỏ, hiện lưu trữ tại Internet Archive), ghi chép về việc lễ khánh thành không mời các quan chức địa phương và trung ương, tổng cộng 30 ngày triển lãm công khai và điều trần vào năm 2023, bản đồ cáp biển công khai đã đánh dấu điểm cập bến tại Đại Vũ.
 
-[^5]: [Rest of World — Báo cáo sâu sắc tòa nhà 506](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Báo cáo chi tiết về biệt danh "506 tòa nhà" của điểm đầu cáp TPU ở Đại Vũ, sự kiện khánh thành im lặng, những người tham gia tiết lộ là "mạng lưới an toàn liên lạc đối ngoại chiến thời".
+[^6]: [Submarine Networks — Trang thông tin cáp TPU](https://www.submarinenetworks.com/en/systems/trans-pacific/tpu) — Cáp quang Đài Loan - Philippines - Hoa Kỳ có tổng chiều dài 13.470 km / 260 Tbps; trạm cập bến Đại Vũ do Chunghwa Telecom xây dựng và sở hữu; trang web dự kiến đưa vào hoạt động năm 2026.
 
-[^6]: [Mạng lưới Tàu ngầm — Trang TPU](https://www.submarinenetworks.com/en/systems/trans-pacific/tpu) — Thống kê cáp Đài Loan-Phi-lip-pin-Mỹ 13.470 km / 260 Tbps / hoàn thành 2025-05 / khởi động 2025-10.
+[^7]: [Rest of World — Web Beneath Waves Taiwan](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Nguồn trích dẫn nguyên văn tiếng Anh của Khuyết Hà Minh khi trả lời phỏng vấn: "I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week" (nói về sự cố đứt cáp tại Mã Tổ vào tháng 2 năm 2023) và "if you have a cable that isn't on the map, in general it will be cut more often"; câu sau tiếp tục nói rằng những trường hợp đó sẽ là tai nạn thực sự vì tàu thuyền không thể tránh được.
 
-[^7]: [Rest of World — Web Beneath Waves Đài Loan](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Câu gốc tiếng Anh "I say this is 'accidental,' and they also said it was 'accidental,' so 'accidentally' all this happened within a week" và "if you have a cable that isn't on the map, in general it will be cut more often" của phó giám đốc Khoẻo Hà Minh.
+[^8]: [Báo cáo tháng 06-2025 của Viện Đài Loan Toàn cầu (GTI)](https://globaltaiwan.org/2025/06/taiwans-digital-vulnerabilities/) — Phân tích từ viện nghiên cứu, nêu rõ cáp quang biển truyền tải hơn 95% lưu lượng mạng toàn cầu.
 
-[^8]: [Bản đồ Cáp quang biển TeleGeography](https://www.submarinecablemap.com/country/taiwan) — Trang Đài Loan trên bản đồ cáp quang biển toàn cầu TeleGeography, chứa dữ liệu sự đồng thuận ngành "95% lưu lượng mạng quốc tế toàn cầu dựa vào cáp quang biển".
+[^9]: [Liberty Times — Báo cáo thường niên năm 2025 của Ủy ban Mỹ-Trung](https://def.ltn.com.tw/article/breakingnews/5250686) — Báo cáo ngày 19-11-2025, bao gồm thống kê hơn 99% lưu lượng mạng của Đài Loan dựa vào cáp biển và ít nhất 27 vụ hư hại cáp biển từ năm 2019 đến năm 2023.
 
-[^9]: [Ủy ban Kiểm tra Kinh tế và An ninh Mỹ-Trung báo cáo tháng 11 năm 2025](https://def.ltn.com.tw/article/breakingnews/5250686) — báo cáo phần Đài Loan của USCC, chứa 99% truyền tải dữ liệu quốc tế và ước tính tổn thất hàng ngày.
+[^10]: [PTS — Cấu tạo chất liệu cáp quang biển](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Chuyên đề của PTS năm 2023, giải thích sợi quang chỉ dày khoảng một sợi tóc, độ sâu trung bình của eo biển Đài Loan khoảng 60 mét và độ sâu chôn cáp.
 
-[^10]: [Mạng lưới Tàu ngầm — Cấu trúc cáp quang biển](https://www.submarinenetworks.com/) — Trang kỹ thuật cáp quang biển, chứa đường kính sợi quang, độ sâu chôn dưới đáy biển, độ sâu sâu nhất xuyên Thái Bình Dương v.v.
+[^11]: [Submarine Networks — SMW3 ngừng hoạt động](https://www.submarinenetworks.com/en/systems/asia-australia/smw3/smw3-retire) — Thông báo ngừng hoạt động của cáp SeaMeWe-3 vào ngày 02-12-2024, sau 25 năm phục vụ.
 
-[^11]: [Mạng lưới Tàu ngầm — SeaMeWe-3 ngừng](https://www.submarinenetworks.com/en/systems/asia-australia/smw3/smw3-retire) — thông báo ngừng hoạt động cáp quang biển SeaMeWe-3 ngày 2 tháng 12 năm 2024, phục vụ 25 năm.
+[^12]: [CNA 10-01-2025 — Đài Loan trở thành trung tâm cáp biển](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Trích dẫn lãnh đạo cấp cao của Chunghwa Telecom so sánh băng thông giữa cáp biển, vi sóng và vệ tinh, đồng thời liệt kê các điểm cập bến cáp biển quốc tế.
 
-[^12]: [Thông tấn xã Trung ương 2025-01-10 — Kiên Chí Thành nói về quy mô cáp quang biển](https://www.cna.com.tw/news/aipl/202501100035.aspx) — thông tấn xã trích dẫn "cáp quang biển TB/giây, vi sóng GB/giây, vệ tinh MB/giây" sự khác biệt ba bậc độ lớn.
+[^13]: [Watchout — Phỏng vấn chuyên sâu Trịnh Minh Tông](https://watchout.tw/reports/bcTqVDtgtyC0q4IV4Wmd) — Ngữ cảnh nguyên văn câu nói "đường cao tốc / đường làng" của Trịnh Minh Tông, Cục trưởng Cục Xây dựng Khả năng Chống chịu thuộc Bộ Phát triển Kỹ thuật số.
 
-[^13]: [Cỏ canh — cuộc phỏng vấn sâu sắc với Trịnh Minh Tông](https://watchout.tw/reports/bcTqVDtgtyC0q4IV4Wmd) — Giám đốc Cục Xây dựng Khả năng chống chịu Bộ Phát triển Số Trịnh Minh Tông "đường cao tốc / con đường nông thôn" ngữ cảnh trích dẫn gốc.
+[^14]: [PTS News — Chuyên đề cáp quang biển](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Chuyên đề kỹ thuật số của PTS vào tháng 7 năm 2023, ghi lại 14 tuyến cáp biển quốc tế với bốn điểm cập bến, trình tự đứt đôi cáp tại Mã Tổ ngày 02-02-2023 và 08-02-2023 cùng các cuộc phỏng vấn Lý Vấn, Phùng Khai Minh và Elisabeth Braw.
 
-[^14]: [Mạng tin Công ty Truyền hình Công cộng — Chuyên đề cáp quang biển](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Chuyên đề số 2025 của Công ty Truyền hình Công cộng ghi chép đầy đủ thời gian Mã Tổ 2023-02-02 + 2023-02-08 đứt hai lần và phỏng vấn Lý Vấn, Phạm Khai Minh, Elisabeth Braw.
+[^15]: [Rest of World — Trích đoạn sách](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Phóng viên Samanth Subramanian viết rằng trong 5 năm trước năm 2023, cáp biển tại khu vực Mã Tổ đã bị hư hại ít nhất 20 lần.
 
-[^15]: [Cỏ canh — thống kê đứt cáp Mã Tổ](https://watchout.tw/reports/bcTqVDtgtyC0q4IV4Wmd) — Cỏ canh trích dẫn thống kê của cư dân Mã Tổ mới Trần Đình Hào, hồ sơ Mã Tổ 5 năm ít nhất 27 lần đứt cáp.
+[^16]: [The Reporter — Mở rộng dung lượng dự phòng vi sóng tại Mã Tổ](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Ghi chép về việc mở rộng dung lượng dự phòng vi sóng tại Mã Tổ từ 2,2 Gbps lên 12,6 Gbps.
 
-[^16]: [Tổ chức Báo cáo Điều tra — Mở rộng dự phòng vi sóng Mã Tổ](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Mã Tổ dự phòng vi sóng từ 2,2 Gbps → 3,8 Gbps (2023-03 mở rộng 76%) → 12,6 Gbps (2025) ghi chép mở rộng.
+[^17]: [PTS — Phỏng vấn Lý Vấn](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Nguồn gốc câu nói nguyên văn của Chủ tịch Đảng bộ huyện Liên Giang thuộc Đảng Dân tiến, Lý Vấn: "Chỉ riêng một tin nhắn văn bản trên Line thôi cũng phải mất từ 15 đến 20 phút mới gửi đi được".
 
-[^17]: [Công ty Truyền hình Công cộng — phỏng vấn Lý Vấn](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Chủ tịch Đảng Dân chủ Tiến bộ huyện Liên Giang Lý Vấn câu gốc "chỉ một tin nhắn văn bản trên LINE, cũng phải mất 15 đến 20 phút mới gửi được".
+[^18]: [PTS — Sửa chữa cáp quang Đài-Mã số 3](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Chuyên đề năm 2023 của PTS, ghi rõ việc sửa chữa cáp quang biển Đài-Mã số 3 vào ngày 31 tháng 3 đã giúp mạng internet tại Mã Tổ khôi phục bình thường.
 
-[^18]: [Thông báo sửa chữa China Telecom Đài Loan 2025-03-02](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0302-0930) — Thông báo chính thức sửa chữa cáp quang biển China Telecom Đài Loan, chứa ghi chép lịch trình sửa chữa sự cố Mã Tổ năm 2023.
+[^19]: [The Reporter — 50 ngày bóng tối Internet](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Nguồn gốc nguyên văn cách dùng từ của The Reporter: "Mã Tổ chìm trong khoảng 50 ngày bóng tối Internet".
 
-[^19]: [Tổ chức Báo cáo Điều tra — 50 ngày tối tần mạng](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Phát biểu "Mã Tổ chìm trong khoảng 50 ngày tối tần mạng" của Tổ chức Báo cáo Điều tra.
+[^20]: [CNA 14-01-2025 — Báo cáo của Cục An ninh Quốc gia](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Báo cáo văn bản của Cục An ninh Quốc gia chỉ ra rằng, trong 3 năm gần đây, trung bình mỗi năm các tuyến cáp quang biển xung quanh Đài Loan bị đứt khoảng 7 đến 8 lần.
 
-[^20]: [Thông tấn xã Trung ương 2025-01-14 — báo cáo đe dọa vùng xám Cục An ninh Quốc gia](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Thống kê chính thức Cục An ninh Quốc gia trung bình 3 năm Đài Loan quanh năm 7-8 sự cố đứt cáp do con người, năm 2025 một tháng 6 sự cố.
+[^21]: [Báo cáo chuyên đề của Cục An ninh Quốc gia (Lập pháp viện)](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025011024/50000211120227084002.pdf) — Báo cáo văn bản gửi lên Lập pháp viện vào tháng 1 năm 2025, nêu rõ Đài Loan có 14 tuyến cáp quang biển quốc tế và 10 tuyến cáp quang biển nội địa.
 
-[^21]: [Công báo Viện Lập pháp 2025-01-10 báo cáo Cục An ninh Quốc gia](https://ppg.ly.gov.tw/ppg/SittingAttachment/download/2025011024/50000211120227084002.pdf) — PDF báo cáo chất vấn Viện Lập pháp Cục An ninh Quốc gia, chứa ghi chép 2019-2023 Đài Loan ít nhất 27 lần cáp quang biển bị phá hủy.
+[^22]: [Mirror News — Quá trình thu thập chứng cứ tại Thuận Hưng 39](https://www.mnews.tw/story/20250106nm024) — Báo cáo ngày 06-01-2025, ghi lại việc điều kiện biển xấu không thể lên kiểm tra, chủ tàu là công ty đăng ký tại Hồng Kông, và việc yêu cầu Busan hỗ trợ thu thập chứng cứ.
 
-[^22]: [CNN — báo cáo Thuận Hưng 39](https://www.cnn.com/2025/02/25/asia/taiwan-detains-ship-undersea-cable-intl-hnk) — Báo cáo 2025 CNN hoàn chỉnh số Thuận Hưng 39, chứa Kamerơn / công ty Hồng Kông / thủy thủ Trung Quốc / ghi chép bất thường AIS.
+[^23]: [ETtoday — Thuyền trưởng nhận án tù xác định và bồi thường dân sự](https://news.nextapple.com/local/20260328/6B7EBF50F8ED2313F0591B31B869DB29) — Báo cáo ngày 28-03-2026, ghi lại thời gian lưu trú của tàu hàng Hoành Thái, bản án 3 năm được xác định qua hai phiên sơ thẩm và phúc thẩm, cùng phán quyết bồi thường dân sự hơn NT$18,22 triệu từ Tòa án Địa phương Đài Nam.
 
-[^23]: [Focus Đài Loan — phán quyết Hùng Thái 58](https://focustaiwan.tw/society/202506120025) — Focus Đài Loan báo cáo 2025-06-12 sơ thẩm phán quyết Thuyền trưởng Trung Quốc Vương Ngọc Lương 3 năm, bồi thường China Telecom Đài Loan 18,22 triệu đô la Đài Loan "tiền lệ tư pháp về thẩm quyền vùng nước trong mới".
+[^24]: [Cục An ninh Quốc gia — 4 dạng phá hoại do con người](https://www.cna.com.tw/news/aipl/202501140399.aspx) — Báo cáo của Cục An ninh Quốc gia tổng kết 4 dạng phá hoại do con người bao gồm: hút cát / lưới kéo tàu cá / thả neo tàu hàng / tàu tiện ích ngụy trang.
 
-[^24]: [Cục An ninh Quốc gia — 4 loại phá hủy do con người](https://www.cna.com.tw/news/aipl/202501140399.aspx) — báo cáo Cục An ninh Quốc gia tổng kết 4 loại phá hủy do con người: khai cát / tàu cá kéo lưới / tàu hàng thả mỏ / tàu quốc tịch Trung Quốc sử dụng cờ thuận lợi giả mạo.
+[^25]: [FTV — Danh sách đen 52 tàu tiện ích](https://tw.news.yahoo.com/52%E8%89%98%E4%B8%AD%E5%9C%8B%E6%AC%8A%E5%AE%9C%E8%BC%AA-%E5%82%B3%E9%81%AD%E5%8F%B0%E7%81%A3%E5%88%97%E5%85%A5-%E9%BB%91%E5%90%8D%E5%96%AE-%E9%98%B2%E7%AF%84%E5%BD%B1%E5%AD%90%E8%89%A6%E9%9A%8A-101603409.html) — Báo cáo ngày 28-01-2025, liệt kê 15 tàu có mức độ đe dọa cao, 4 tàu mức độ trung bình, 10 tàu có mức độ đe dọa nhất định, các tàu còn lại không được nêu rõ.
 
-[^25]: [Tự do thời báo — danh sách đen 52 tàu cờ thuận lợi](https://def.ltn.com.tw/article/breakingnews/5250686) — phơi bày bên ngoài Đài Loan 52 tàu quốc tịch Trung Quốc sử dụng cờ thuận lợi vào danh sách đen (15 cao / 4 trung bình / 10 chứa có một mức độ nào đó đe dọa).
+[^26]: [Submarine Networks — PLCN](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — Hồ sơ đầy đủ về Mạng cáp quang Thái Bình Dương (Pacific Light Cable Network), bao gồm trình tự thời gian: nộp đơn ngày 21-04-2017, Team Telecom Hoa Kỳ bác bỏ đoạn Trung Quốc - Hồng Kông vào tháng 06-2020, và FCC phê duyệt đoạn Mỹ - Đài - Philippines vào tháng 01-2022.
 
-[^26]: [Mạng lưới Tàu ngầm — PLCN](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — ghi chép hoàn chỉnh Mạng Cáp quang Ánh sáng Thái Bình Dương, chứa 2017-04-21 đơn yêu cầu, 2020-06 Nhóm Tư vấn Viễn thông Hợp chủng Quốc gia Mỹ từ chối phần Trung-Hồng, 2022-01 Ủy ban Truyền thông Liên bang phê duyệt thời gian Mỹ-Đài Loan-Phi-lip-pin.
+[^27]: [Submarine Networks — Sự chuyển hướng của PLCN Team Telecom](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — Mục chính về mạng PLCN của Submarine Networks, bao gồm trình tự thời gian việc Team Telecom Hoa Kỳ bác bỏ đoạn Trung Quốc - Hồng Kông vào tháng 06-2020, FCC phê duyệt đoạn Mỹ - Đài - Philippines vào tháng 01-2022 và các tác động chính sách sau đó.
 
-[^27]: [Mạng lưới Tàu ngầm — PLCN chuyển hướng Nhóm Tư vấn Viễn thông](https://www.submarinenetworks.com/en/systems/trans-pacific/plcn) — mục đích chính Mạng lưới Tàu ngầm PLCN, chứa Nhóm Tư vấn Viễn thông Mỹ 2020-06 từ chối phần Trung-Hồng, 2022-01 Ủy ban Truyền thông Liên bang phê duyệt thời gian và ảnh hưởng chính sách tiếp theo.
+[^28]: [Submarine Networks — HKA](https://www.submarinenetworks.com/en/systems/trans-pacific/hka) — Trang về cáp quang biển HKA, ghi lại việc liên minh đã rút đơn xin cấp phép cập bờ lên FCC Hoa Kỳ vào tháng 3 năm 2021.
 
-[^28]: [Mạng lưới Tàu ngầm — cáp quang biển Trung-Hồng bị từ chối](https://www.submarinenetworks.com/) — Mạng lưới Tàu ngầm ghi chép HKA, HK-G, Bay-to-Bay Express v.v. cáp quang biển Trung-Hồng bị từ chối hoặc đổi hướng ảnh hưởng tiếp theo.
+[^29]: [CNA 10-01-2025 — Phỏng vấn chuyên sâu Giản Chí Thành](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Nguồn gốc câu nói nguyên văn của Chủ tịch Chunghwa Telecom, Giản Chí Thành: "Các tuyến cáp quang do phía Mỹ dẫn dắt sẽ cố gắng không cập bờ tại Hồng Kông, các tuyến cáp quang cập bờ Đài Loan sẽ trở nên nhiều hơn".
 
-[^29]: [Thông tấn xã Trung ương 2025-01-10 — phỏng vấn chuyên biệt Kiên Chí Thành](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Chủ tịch China Telecom Đài Loan Kiên Chí Thành câu gốc "các cáp quang biển do phía Mỹ chủ đạo có xu hướng không đặt chân ở Hồng Kông, cáp quang biển đặt chân ở Đài Loan tăng lên".
+[^30]: [Meta Engineering — Thông báo về cáp quang Candle](https://engineering.fb.com/2025/10/05/connectivity/introducing-the-candle-subsea-cable-updates-to-our-asia-pacific-connectivity-projects/) — Thông báo của Meta ngày 05-10-2025 về tuyến cáp quang mới "Candle" kết nối với Đài Loan, dự kiến đưa vào hoạt động năm 2028, có dung lượng lớn nhất khu vực Châu Á - Thái Bình Dương.
 
-[^30]: [Meta Engineering — thông báo công cáp quang biển Candle](https://engineering.fb.com/2025/10/05/connectivity/introducing-the-candle-subsea-cable-updates-to-our-asia-pacific-connectivity-projects/) — Meta 2025-10-05 thông báo cáp quang biển mới "Candle" kết nối Đài Loan, 2028 khởi động, công suất lớn nhất Châu Á-Thái Bình Dương.
+[^31]: [Chunghwa Telecom — Thông báo đầu tư AUG East](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0717-1400) — Thông báo ngày 17-07-2025, AUG East do Chunghwa Telecom cùng với Singtel, AWS, Microsoft và các đơn vị khác hợp tác xây dựng, dự kiến hoàn thành vào năm 2029; văn bản cũng đề cập đến việc E2A đã ký kết hợp đồng vào tháng 3 năm 2025.
 
-[^31]: [China Telecom Đài Loan — thông báo đầu tư AUG East](https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0717-1400) — China Telecom Đài Loan + Microsoft + AWS cùng đầu tư cáp quang biển AUG East 18 tỷ 9 trăm triệu đô la Đài Loan 2029 hoàn thành thông báo.
+[^32]: [Tự do Thời báo — Vệ tinh quỹ đạo thấp của Chunghwa Telecom](https://news.ltn.com.tw/news/life/paper/1671751) — Báo cáo ngày 14-10-2024, Giản Chí Thành thảo luận về lộ trình phủ sóng toàn Đài Loan của OneWeb và hơn 700 trạm đầu cuối của Bộ Phát triển Kỹ thuật số.
 
-[^32]: [Bộ Phát triển Số — tiến độ OneWeb](https://moda.gov.tw/major-policies/subseacable/1747) — Bộ Phát triển Số ghi chép vệ tinh quỹ đạo thấp OneWeb 2024-06 tín hiệu bao phủ Đài Loan / 2024 cuối hoàn thành 700 terminal người dùng + 70 đường truyền cơ sở sau.
+[^33]: [iThome — Chunghwa Telecom đưa vào sử dụng vệ tinh quỹ đạo trung bình của SES](https://www.ithome.com.tw/news/164610) — Báo cáo ngày 22-08-2024, về hợp đồng đại lý độc quyền, ưu tiên cung cấp cho chính phủ và lộ trình thương mại hóa.
 
-[^33]: [China Telecom Đài Loan — SES vệ tinh quỹ đạo trung bình thương mại](https://www.cht.com.tw/) — China Telecom Đài Loan 2025-Q1 đưa vào dịch vụ thương mại vệ tinh quỹ đạo trung bình SES làm lớp dự phòng thứ ba.
+[^34]: [PTS — Phỏng vấn Phùng Khai Minh](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Nguồn trích dẫn câu nói của Giáo sư Phùng Khai Minh thuộc Khoa Kỹ thuật Điện tại Đại học Thanh Hoa trong buổi phỏng vấn: "Nếu quân đội Trung Quốc muốn tấn công Đài Loan, chỉ cần tấn công các cáp quang biển của chúng ta, họ có thể dễ dàng khiến Đài Loan bị cô lập với thế giới".
 
-[^34]: [Công ty Truyền hình Công cộng — phỏng vấn Phạm Khai Minh](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Giáo sư bộ môn Kỹ thuật Điện Đại học Thanh Hoa Phạm Khai Minh câu gốc "nếu Quân Giải phóng muốn tấn công Đài Loan, chỉ cần tấn công cáp quang biển, rất dễ dàng làm Đài Loan bị cô lập".
+[^35]: [PTS — Phỏng vấn Đinh Thụ Phạm](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Nguồn trích dẫn câu nói của Giáo sư danh dự Đinh Thụ Phạm thuộc Viện Đông Á, Đại học Chính trị trong buổi phỏng vấn: "Chỉ cần sử dụng vũ khí tấn công chính xác vào 4 trạm cập bờ cáp quang quốc tế, có thể phá hủy toàn bộ hệ thống mạng cùng một lúc".
 
-[^35]: [Công ty Truyền hình Công cộng — phỏng vấn Đinh Thụ Phạm](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Giáo sư Viện Đông Á Đại học Chính trị Đài Loan Đinh Thụ Phạm câu gốc "chỉ cần vũ khí đánh chính xác, tấn công 4 điểm đầu cáp quang biển quốc tế, có thể một lần phá hủy toàn bộ".
+[^36]: [Tự do Thời báo 2025-11 — Báo cáo của Ủy ban Mỹ-Trung](https://def.ltn.com.tw/article/breakingnews/5250686) — Báo cáo ngày 18-11-2025 của Ủy ban Kinh tế và An ninh Mỹ-Trung, ước tính nếu Đài Loan mất toàn bộ cáp quang biển sẽ thiệt hại 55,6 triệu USD (khoảng NT$1,73 tỷ) mỗi ngày.
 
-[^36]: [Tự do thời báo 2025-11 — báo cáo Ủy ban Mỹ-Trung](https://def.ltn.com.tw/article/breakingnews/5250686) — Ủy ban Kiểm tra Kinh tế và An ninh Mỹ-Trung 2025-11-18 báo cáo, Đài Loan cáp quang biển toàn đứt mỗi ngày mất 55,6 triệu đô la Mỹ (khoảng 17,3 tỷ đô la Đài Loan) ước tính.
+[^37]: [The Reporter — Lộ trình sửa chữa của tàu KDDI Ocean Link](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Ghi chép về sự kiện cáp quang quốc tế TPE tháng 01-2025: tàu KDDI Ocean Link đến Đài Loan vào ngày 13/1 → hoàn thành sửa chữa vào ngày 20/1 trong vòng 7 ngày.
 
-[^37]: [Tổ chức Báo cáo Điều tra — lịch trình sửa Ocean Link KDDI](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — sự cố cáp quang biển quốc tế TPE tháng 1 năm 2025 tàu Ocean Link KDDI 1/13 tới Đài Loan → 1/20 hoàn thành sửa chữa 7 ngày ghi chép.
+[^38]: [The Reporter — 60 tàu cáp quang trên toàn cầu](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — The Reporter trích dẫn dữ liệu tháng 09-2024 từ Ủy ban Bảo vệ Cáp quang Quốc tế (ICPC): có 60 tàu cáp quang trên thế giới / 50 tàu có khả năng sửa chữa / 22 tàu chuyên trách sửa chữa.
 
-[^38]: [Tổ chức Báo cáo Điều tra — 60 tàu sửa cáp quang biển toàn cầu](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Tổ chức Báo cáo Điều tra trích dẫn Ủy ban Bảo vệ Cáp quang Quốc tế ICPC dữ liệu 2024-09, 60 tàu toàn cầu / 50 tàu sửa chữa được / 22 tàu chuyên trách sửa chữa.
+[^39]: [The Reporter — Khu vực tàu sửa chữa tại Đài Loan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Đài Loan gia nhập hai khu vực tàu sửa chữa là Yokohama và Đông Nam Á - Ấn Độ Dương (SEAIOCMA), với ghi chép về việc 6 tàu cáp quang có thể đến Đài Loan để sửa chữa.
 
-[^39]: [Tổ chức Báo cáo Điều tra — khu vực tàu sửa chữa Đài Loan](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Đài Loan tham gia Yokohama (YOKOHAMA) + Châu Á-Đông Nam-Ấn Độ Dương (SEAIOCMA) hai khu vực tàu sửa chữa, 6 tàu sửa cáp quang biển có thể tới Đài Loan sửa ghi chép.
+[^40]: [Digital Age — Tại sao chi phí sửa chữa cáp quang lại đắt đỏ](https://www.bnext.com.tw/article/60585/taiwan-submarine-cable) — Trần Cẩm Châu của Chunghwa Telecom giải thích rằng việc tính phí bắt đầu ngay khi tàu cáp quang rời cảng, mỗi ngày ra khơi tốn khoảng NT$800.000; con số từ 10 triệu đến 20 triệu NT$ cho một lần sửa chữa được dẫn từ cùng một bài báo của 《The Reporter》 (tài liệu tham khảo số 1).
 
-[^40]: [Tổ chức Báo cáo Điều tra — chi phí sửa chữa](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Tổ chức Báo cáo Điều tra trích dẫn dữ liệu ngành, chi phí sửa chữa lần trị 10-20 triệu đô la Đài Loan / cho thuê tàu sửa cáp 80 vạn đô la Đài Loan một ngày.
+[^41]: [The Reporter — Giản Chí Thành nói về việc tự xây dựng tàu sửa chữa](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Nguồn trích dẫn câu nói gốc của Chủ tịch Chunghwa Telecom Giản Chí Thành: "Việc tự xây dựng đội ngũ tàu sửa chữa e rằng không phù hợp với hiệu quả kinh tế".
 
-[^41]: [Tổ chức Báo cáo Điều tra — Kiên Chí Thành nói tự xây dựng tàu sửa chữa](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Chủ tịch China Telecom Đài Loan Kiên Chí Thành câu gốc "tự xây dựng tàu sửa chữa, có thể không hiệu quả kinh tế".
+[^42]: [The Reporter — Khuyết Hà Minh nói về áp lực tư nhân hóa](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Khuyết Hà Minh thảo luận về việc cáp quang vốn dĩ mang lại lợi nhuận, và sự xung đột chính sách khi chính phủ rót vốn trong khi đi ngược lại xu hướng tư nhân hóa của Chunghwa Telecom.
 
-[^42]: [Tổ chức Báo cáo Điều tra — Phó giám đốc Khoẻo Hà Minh nói căng thẳng tư nhân hoá](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Phó giám đốc Khoẻo Hà Minh nói cáp quang biển ban đầu kiếm tiền, lại chính phủ chi trả sai với tư nhân hoá China Telecom Đài Loan căng thẳng chính sách.
+[^43]: [The Reporter — Phỏng vấn Giản Liên Quý](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Quan sát của Giáo sư Giản Liên Quý thuộc Khoa Kỹ thuật Sông ngòi và Biển, Đại học Hải dương Đài Loan về việc duy trì không gian cho năng lực tự sửa chữa.
 
-[^43]: [Tổ chức Báo cáo Điều tra — phỏng vấn Kiên Liên Quý](https://www.twreporter.org/a/damaged-undersea-cables-raises-alarm-in-taiwan) — Giáo sư bộ môn Kỹ thuật Sông Hạ Đại học Hàng hải Đài Loan Kiên Liên Quý quan sát để lại khoảng trống cho khả năng tự xây dựng.
+[^44]: [PTS — Phỏng vấn Elisabeth Braw](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — Nguồn trích dẫn phân tích của cây bút chuyên mục Elisabeth Braw thuộc tờ 《Foreign Policy》 về "chiến lược vùng xám" trong sự cố mất mạng tại Mã Tổ.
 
-[^44]: [Công ty Truyền hình Công cộng — phỏng vấn Elisabeth Braw](https://news.pts.org.tw/projects/taiwan-submarine-cable/) — tác giả chuyên luận tạp chí "Ngoại giao" Anh Quốc Elisabeth Braw phân tích câu gốc "sự cố mất mạng Mã Tổ rất có thể là diễn tập phong tỏa, kiểm tra phản ứng, chiến lược vùng xám tiêu chuẩn".
+[^45]: [Rest of World — Trích đoạn sách Web Beneath Waves](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Nguồn trích dẫn câu nói gốc từ cuốn sách 《The Web Beneath the Waves》 của Samanth Subramanian.
 
-[^45]: [Rest of World — trích sách Web Beneath Waves](https://restofworld.org/2025/web-beneath-waves-taiwan-underseas-cables/) — Tác giả Samanth Subramanian sách "Mạng lưới Dưới Những Làn Sóng" trích sách câu gốc.
+[^46]: [Ủy ban Hải dương — Thông báo nền tảng phòng thủ liên hợp Bình Đông](https://www.oac.gov.tw/ch/home.jsp?id=63&parentpath=0,6&mcustomize=news_view.jsp&dataserno=202504280001) — Thông báo ngày 28-04-2025 về việc thành lập "Nền tảng ứng phó khu vực phòng thủ an ninh cáp quang biển" đầu tiên trên toàn quốc của Viện Kiểm sát Địa phương Bình Đông.
 
-[^46]: [Viện Kiểm sát Thành phố Bình Đông — thông báo nền tảng ứng phó](https://www.oac.gov.tw/ch/home.jsp?id=63&parentpath=0,6&mcustomize=news_view.jsp&dataserno=202504280001) — Viện Kiểm sát Đặc khu thành phố Bình Đông 2025-04-28 thành lập lần đầu tiên toàn quốc "nền tảng ứng phó liên phòng an ninh cáp quang biển" thông báo.
+[^47]: [Tự Do Thời Báo — Toàn bộ 7 đạo luật về cáp quang biển đã qua ba lần đọc](https://news.ltn.com.tw/news/politics/paper/1736190) — Bản tin ngày 17/12/2025, nội dung về việc bốn dự án sửa đổi bao gồm Luật Quản lý Viễn thông, Luật Khí tượng, Luật Thương cảng và Luật Tàu thuyền đã được thông qua ở lần đọc thứ ba vào ngày hôm trước.
 
-[^47]: [Viện Lập pháp — Bảy pháp lệnh cáp quang biển ba lần](https://www.cna.com.tw/news/aipl/202501100035.aspx) — Viện Lập pháp 2025-12-16 ba lần phê duyệt dự thảo sửa đổi "Bảy pháp lệnh cáp quang biển", phá hủy cố ý tối đa 7 năm + 10 triệu đô la phạt.
+[^48]: [Trung Thời Tân Văn Mạng — Hung Thái 58 phiên tòa phúc thẩm](https://www.chinatimes.com/realtimenews/20250829003656-260402) — Bản tin ngày 29/08/2025, Tòa án Cao đẳng Đài Nam bác đơn kháng cáo của phía kiểm sát, thuyền trưởng Vương Ngọc Lượng vẫn bị tuyên phạt 3 năm tù.
 
-[^48]: [Focus Đài Loan — sơ thẩm + phúc thẩm Hùng Thái 58](https://focustaiwan.tw/society/202506120025) — Focus Đài Loan ghi chép sơ thẩm + phúc thẩm Thuyền trưởng Trung Quốc Vương Ngọc Lương phán quyết, "tiền lệ tư pháp về thẩm quyền vùng nước trong mới".
+[^49]: [Kinh Tế Nhật Báo (CNA) — Giám sát Ủy đã thảo luận về báo cáo điều tra cáp quang biển](https://money.udn.com/money/story/7307/9283970) — Bản tin ngày 23/01/2026, Ủy ban Nội chính và Dân tộc thuộc Viện Giám sát đã thông qua báo cáo điều tra của Diệp Nghi Tân và Lại Đỉnh Minh vào ngày 20.
 
-[^49]: [Viện Giám sát — báo cáo điều tra cáp quang biển](https://www.cy.gov.tw/EN/News_Content.aspx?n=252&s=31751) — Viện Giám sát phê duyệt điều tra Diệp Nghi Tân, Lại Định Minh khen ngợi Bảy pháp lệnh cáp quang biển nhưng yêu cầu hoàn thiện thông báo chính thức.
+[^50]: [Liên Hợp Báo — Phòng máy Đại Vũ âm thầm hoàn thành, Chunghwa Telecom: Công trình mang tính nhạy bén](https://web.archive.org/web/20240904204206/https://udn.com/news/story/7328/8019318) — Bản tin ngày 09/06/2024 (trang gốc đã gỡ bỏ, được lưu trữ tại Internet Archive), ghi chép về nguồn gốc của tên gọi "506", quan điểm của Chunghwa Telecom cũng như ý kiến từ những người am hiểu về mục đích lựa chọn địa điểm.
+
+[^51]: [Submarine Networks — Taiwan](https://www.submarinenetworks.com/en/stations/asia/taiwan) — Tổng quan về các trạm cập bờ cáp quang biển tại Đài Loan, liệt kê ba tuyến cáp do Google xây dựng kết nối Đài Loan và Hoa Kỳ.
+
+[^52]: [Trung Ưng Tạ Xã — Một số điều khoản trong 7 đạo luật về cáp quang biển đã qua ba lần đọc](https://www.cna.com.tw/news/aipl/202512090048.aspx) — Bản tin ngày 09/12/2025, về ba dự án sửa đổi do Hành chính Viện đề xuất vào ngày 18/09 và được thông qua ở lần đọc thứ ba ngay trong ngày, cùng các quy định về hình phạt và tịch thu tài sản.

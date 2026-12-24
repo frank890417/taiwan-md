@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T09:48:41+08:00",
-    "zhCommitHead": "634e1b5583",
+    "lastUpdated": "2026-12-24T10:06:59+08:00",
+    "zhCommitHead": "16243ae5ca",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1486,
-        "fresh": 1283,
-        "stale": 25,
+        "fresh": 1284,
+        "stale": 24,
         "metadata_stale": 9,
         "missing": 169,
         "orphan": 0
@@ -27530,8 +27530,8 @@
           "sourceContentHash": "sha256:724b8cc229be578b",
           "sourceBodyHash": "sha256:6abe49a5ad48328e",
           "translatedAt": "2026-12-24T00:02:51.828954+00:00",
-          "translationLastCommit": "3e7fd4c4",
-          "translationLastModified": "2026-11-18T16:59:41+08:00",
+          "translationLastCommit": "16243ae5",
+          "translationLastModified": "2026-12-24T09:48:42+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 51526,
@@ -264066,8 +264066,8 @@
           "sourceContentHash": "sha256:8470312b4c27dab8",
           "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
           "translatedAt": "2026-12-24T00:49:49.345005+00:00",
-          "translationLastCommit": "e7bbd175",
-          "translationLastModified": "2026-11-19T01:17:21+08:00",
+          "translationLastCommit": "16243ae5",
+          "translationLastModified": "2026-12-24T09:48:42+08:00",
           "inferred": false,
           "footnoteDefs": 36,
           "bytes": 45767,
@@ -264115,21 +264115,19 @@
         "pt": {
           "path": "pt/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:f8bd2efe9c0ce5ef",
-          "sourceBodyHash": "sha256:1f654961432cc687",
-          "translatedAt": "2026-07-26T23:43:20+08:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:8470312b4c27dab8",
+          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
+          "translatedAt": "2026-12-24T01:54:33.448500+00:00",
           "translationLastCommit": "2639f9bd",
           "translationLastModified": "2026-11-19T01:22:19+08:00",
           "inferred": false,
           "footnoteDefs": 36,
-          "bytes": 41702,
+          "bytes": 41969,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Culture/sky-lanterns-pingxi.md",
