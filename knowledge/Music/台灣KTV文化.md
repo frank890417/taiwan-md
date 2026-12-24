@@ -2,6 +2,11 @@
 title: '台灣KTV文化：從好樂迪錢櫃到包廂社交的時代變遷'
 description: '台灣獨有的包廂社交，卡拉OK在 1980 年代從日本引進，錢櫃 1989 年自林森北路起家，好樂迪 1993 年確立連鎖包廂與計時收費模式，1990 年代末全台包廂超過 20 萬間、年營業額逾 500 億台幣，點歌排行榜的公信力甚至超越唱片銷售榜，左右唱片公司的製作策略。2019 年兩強宣布合併，2020 年 COVID-19 疫情重創產業，業者轉向複合式與數位化。KTV 在台灣更像「社交緩衝器」，借歌開口的需求不會被串流平台取代。'
 date: 2026-03-19
+image: '/article-images/music/ktv-holiday-taipei-xining-2009.webp'
+imageAlt: '好樂迪台北西寧店的大樓外觀，橘色招牌寫著 Holiday KTV'
+imageCredit: '玄史生 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 3.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Holiday_Taipei_Xining_Store_20090801.jpg'
 category: 'Music'
 tags:
   ['KTV文化', '卡拉OK', '好樂迪', '錢櫃', '包廂文化', '流行音樂', '社交文化']
@@ -67,6 +72,9 @@ KTV文化深刻影響了台灣的社交模式和流行音樂生態。它改變�
 
 ### 台灣式社交模式
 
+![台北一家 KTV 的入口大廳](/article-images/music/ktv-taipei-entrance-hall-2004.webp)
+_2004 年 7 月，台北一家 KTV 的入口大廳。Photo: [vintagesound / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Taipei%5FKTV-Eingangshalle.jpg), CC BY-SA 3.0_
+
 KTV 包廂創造了台灣獨特的社交模式，不同於西方的酒吧文化或日本的居酒屋，台灣人發展出以「唱歌」為核心的聚會文化。
 
 朋友聚會層面，KTV 是生日慶祝、畢業聚餐的首選場所，提供安全、私密的聚會空間，適合不同年齡層的共同娛樂，也讓不善言詞者能透過歌聲融入群體。商業應酬則把 KTV 變成重要的商務社交場所，「同樂」氣氛有助於關係建立，餐後 KTV 成為商務聚餐的標準延伸行程，也是展現個人魅力與社交能力的平台。家庭聚會方面，KTV 是家族聚餐的延伸活動，能容納三代同堂的共同娛樂形式，並讓長輩與年輕世代找到共同的音樂語言。
@@ -118,6 +126,9 @@ KTV 業者不斷創新服務內容。餐飲升級從簡單茶點走到精緻料�
 ## 疫情衝擊與產業轉型（2020-至今）
 
 ### COVID-19 的毀滅性影響
+
+![錢櫃 Sogo 店的外觀](/article-images/music/ktv-cashbox-sogo-2020.webp)
+_2020 年 4 月 28 日，營業中的錢櫃 Sogo 店。Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83Sogo%E5%BA%97.jpg), CC BY-SA 4.0_
 
 2020 年 COVID-19 疫情對 KTV 產業造成重大打擊。[^5] 營運限制最直接：多次被迫停業或嚴格限制營業時間、包廂人數從過去 10-20 人縮減到 5 人以下、嚴格的消毒與人員管控大幅提高成本，加上部分縣市防疫規範不一也讓跨縣市店點管理困難。消費行為跟著改變：民眾減少群聚娛樂、企業應酬幾近停擺（商務型 KTV 首當其衝）、年輕族群轉向 Netflix 與遊戲直播等線上娛樂、家庭型聚會也因防疫意識提高而減少。財務壓力則來自固定成本的不可壓縮：租金、設備折舊、員工薪資難以削減，包廂數量削減後收益無法支撐原有支出，多家業者向政府申請紓困補貼，部分業者選擇提前結束租約縮編店點規模。
 
