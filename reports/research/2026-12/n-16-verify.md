@@ -15,7 +15,7 @@ last_updated: 2026-12-25
 | 2 | <https://www.moa.gov.tw/ws.php?id=19572> | 支持 | 看到原句 |
 | 3 | <https://www.moa.gov.tw/ws.php?id=2513116> | 支持 | PDF 抽字核對 |
 | 4 | <https://www.stat.gov.tw/News_Content.aspx?n=3703&s=226901> | 改過 | 數字支持；屬另一篇範圍，刪去 64.4 歲，只留 0.77 公頃並連到〈台灣農業現代化發展〉 |
-| 5 | <https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401059407.pdf> | 支持 | PDF 抽字核對，場景、日期、五位受訪者與引語都在 |
+| 5 | <https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401059407.pdf> | 支持 | PDF 抽字核對，場景、日期、四位受訪者（鍾明教、吳建智、賴榮茂、吳瑞珠）與引語都在 |
 | 6 | <https://www.tcdares.gov.tw/upload/tdais/files/web_structure/12313/TC02-134-10.pdf> | 改過 | 「再收一季」來源寫的是再次開花結果，照改；其餘裂果率、開花率、著果率、外銷量與占比都支持 |
 | 7 | <https://www.natgeomedia.com/environment/article/content-16648.html> | 支持 | 看到原句 |
 | 8 | <https://kmweb.moa.gov.tw/subject/subject.php?id=15172> | 支持 | PDF 抽字核對；引進年另有 1970 年之說，腳註已註明 |
