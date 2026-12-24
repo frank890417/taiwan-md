@@ -2,10 +2,6 @@
 title: 'Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家'
 description: '2026 年 12 月 23 日，美國國防部 Blue UAS 清單有 82 筆登錄；到這個月為止查得到的紀錄裡，總部在台灣的製造商只有台中的雷虎。工研院 6 月起能在台灣做 Green UAS 評鑑，12 月刊出的一篇報導寫，超過 10 家業者進了評鑑，受訪時還沒有一家走完。這篇整理誰在清單上、誰在路上、清單查什麼又不查什麼，以及為什麼上榜之後還得靠比賽成績拿訂單。'
 date: 2026-12-25
-image: '/article-images/technology/blue-uas-thunder-tiger-overkill-display-2026.webp'
-imageCredit: '總統府 / Lin Yen Ting / Wikimedia Commons'
-imageLicense: 'CC BY 4.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:06.09_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%8F%B0%E7%81%A3%E5%8D%93%E8%B6%8A%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%B5%B7%E5%A4%96%E5%95%86%E6%A9%9F%E8%81%AF%E7%9B%9F%E5%A4%A7%E6%9C%83%E5%B8%AB%E3%80%8D_-_55324161510.jpg'
 category: 'Technology'
 tags:
   [
@@ -24,12 +20,14 @@ featured: false
 lastVerified: 2026-12-25
 lastHumanReview: false
 researchReport: reports/research/2026-12/n-42.md
+image: '/article-images/technology/blue-uas-thunder-tiger-overkill-display-2026.webp'
+imageCredit: '總統府 / Lin Yen Ting / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:06.09_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%8F%B0%E7%81%A3%E5%8D%93%E8%B6%8A%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%B5%B7%E5%A4%96%E5%95%86%E6%A9%9F%E8%81%AF%E7%9B%9F%E5%A4%A7%E6%9C%83%E5%B8%AB%E3%80%8D_-_55324161510.jpg'
 readingTime: 12
 curation: incubating
 curationReason: unverified
 ---
-
-# Blue UAS 藍色清單上的台灣廠商：82 筆裡只有雷虎一家
 
 > **30 秒概覽：** Blue UAS 是美國國防部的無人機核可清單，俗稱「藍色清單」。到 2026 年 12 月，清單上總部設在台灣的製造商只有台中的雷虎科技，上榜產品是 Overkill FPV。漢翔走的是另一條路：先在台灣做 Green UAS 評鑑，再申請藍色認證。清單查飛控、通訊、相機與資安，馬達不在法條列舉的範圍內；上榜也不等於有訂單。
 
@@ -47,11 +45,11 @@ curationReason: unverified
 
 台灣國防部有自己的無人機標案。長榮航太、智飛科技、中光電智能機器人、神通資訊是第一輪軍用商規無人機的得標廠商，第二輪又由同樣四家拿下。[^6] 國防部的合約和美國的清單是兩套程序，得標不會自動變成上榜。
 
-| 廠商 | 2026 年底查得到的狀態 |
-| --- | --- |
-| 雷虎科技 | Overkill FPV 在 Blue UAS 清單上[^3] |
-| 漢翔 | 9 月底仍在跑 Green UAS 評鑑程序，之後查不到通過的公告[^36] |
-| 長榮航太、智飛、中光電智能機器人、神通資訊 | 國防部軍用商規標案得標廠商，不在 Blue UAS 清單上[^3][^6] |
+| 廠商                                       | 2026 年底查得到的狀態                                      |
+| ------------------------------------------ | ---------------------------------------------------------- |
+| 雷虎科技                                   | Overkill FPV 在 Blue UAS 清單上[^3]                        |
+| 漢翔                                       | 9 月底仍在跑 Green UAS 評鑑程序，之後查不到通過的公告[^36] |
+| 長榮航太、智飛、中光電智能機器人、神通資訊 | 國防部軍用商規標案得標廠商，不在 Blue UAS 清單上[^3][^6]   |
 
 程序裡沒有哪一條把台灣製造商擋在外面，按照 FlightBrief 的整理，審查看的是特定配置的供應鏈與資安。[^7] 瑞士、丹麥、挪威和以色列的廠商都在名單上。[^8]
 
