@@ -94,3 +94,24 @@ def test_private_addresses_blocked(monkeypatch):
     for host in ("127.0.0.1", "169.254.169.254", "10.0.0.1"):
         with pytest.raises(OSError):
             socket.getaddrinfo(host, 80)
+
+
+@pytest.mark.parametrize("again,blocked", [(404, True), (410, True), (403, False), (200, False), (0, False)])
+def test_404_needs_two_confirmations(monkeypatch, again, blocked):
+    aq = gate.load_audit_quotes()
+    monkeypatch.setattr(aq, "fetch_url", lambda u, **k: aq.Source(u, False, "HTTP 404"))
+    monkeypatch.setattr(gate, "load_audit_quotes", lambda: aq)
+    monkeypatch.setattr(gate, "recheck_status", lambda u: again)
+    fails, manual = {}, []
+    gate.check_sources("內文[^1]", [(1, "內文[^1]")], {"1": (3, "[a](https://a.example.tw/x) — 說明")}, fails, manual, [])
+    assert ("正確性" in fails) is blocked
+    assert any("請人工確認" in m for m in manual) is (not blocked)
+
+
+def test_comment_leads_with_three_things():
+    fails = {g: [f"第 {i} 行缺東西。細節" for i in range(30)] for g in gate.TOP_ORDER}
+    out = gate.render([("knowledge/Food/a.md", "新文章", fails, [], [], {})], [])
+    head = out.split("<details>")[0]
+    assert head.count("怎麼補：") == 3 and "4. " not in head
+    assert head.index("**腳註**") < head.index("**配圖**") < head.index("**正確性**")
+    assert out.count("<details>") == out.count("</details>") == 1

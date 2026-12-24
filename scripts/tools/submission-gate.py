@@ -239,6 +239,26 @@ def load_audit_quotes():
     return mod
 
 
+def recheck_status(url: str, timeout: float = 15.0) -> int:
+    """換一種請求方式再問一次（不冒充瀏覽器的 UA、只取開頭）。回 HTTP 狀態碼，問不到回 0。"""
+    import urllib.error
+    import urllib.request
+
+    from lib.article_health.checks.footnote_url import _encode, _ssl_context
+
+    req = urllib.request.Request(
+        _encode(url),
+        headers={"User-Agent": "curl/8.7.1", "Accept": "*/*", "Range": "bytes=0-2047"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout, context=_ssl_context()) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception:  # noqa: BLE001
+        return 0
+
+
 def check_sources(text, body, defs, fails, manual, notes):
     aq = load_audit_quotes()
     urls: dict[str, str] = {}
@@ -267,9 +287,15 @@ def check_sources(text, body, defs, fails, manual, notes):
             continue
         line = defs[k][0]
         if s.reason in ("HTTP 404", "HTTP 410"):
-            fails.setdefault("正確性", []).append(
-                f"第 {line} 行 腳註 {safe("^" + k, 20)} 的連結打不開（{s.reason}）：{safe(u, 100)}。請換成打得開的來源，或附網頁典藏版網址。"
-            )
+            again = recheck_status(u)
+            if again in (404, 410):
+                fails.setdefault("正確性", []).append(
+                    f"第 {line} 行 腳註 {safe('^' + k, 20)} 的連結打不開（兩種方式都回 404／410）：{safe(u, 100)}。請換成打得開的來源，或附網頁典藏版網址。"
+                )
+            else:
+                manual.append(
+                    f"第 {line} 行 腳註 {safe('^' + k, 20)} 請人工確認連結：一次回 {s.reason}，複查回 {again or '連不上'}，可能是網站擋爬蟲。"
+                )
         elif not s.comparable:
             why = s.reason if not s.ok else "抓到的中文內容太少（可能是外文、動態網頁或登入牆）"
             manual.append(f"第 {line} 行 腳註 {safe("^" + k, 20)} 機器讀不到來源內容（{safe(why, 50)}）。")
@@ -455,34 +481,67 @@ def capped(items: list[str], n: int) -> list[str]:
     return out
 
 
+# 最要緊的順序，跟每一類「怎麼補」的一句話
+TOP_ORDER = ["腳註", "配圖", "正確性", "篇幅與結構", "AI 腔與殘留"]
+HOW = {
+    "腳註": "在數字、日期、引語後面掛來源，寫法是 `[^n]: [來源名稱](網址) — 說明`。",
+    "配圖": "圖檔放進 `public/article-images/` 跟文章一起送，圖的下一行寫 `_圖說。Photo: 作者 / 出處, CC BY 4.0_`。",
+    "正確性": "換成打得開的來源，或附網頁典藏版網址。",
+    "篇幅與結構": "補上還沒講到的面向，分小節寫成敘述段落。",
+    "AI 腔與殘留": "套句改成直接講發生了什麼事，刪掉 AI 對話殘留。",
+}
+
+
+def top_three(results) -> list[str]:
+    out = []
+    for group in TOP_ORDER:
+        hit = [(path, fails[group]) for path, _, fails, *_ in results if group in fails]
+        if not hit:
+            continue
+        first = hit[0][1][0].split("。")[0]
+        first = re.sub(r"第 (\d+) 行", r"第 \1 行", first)
+        where = f"{len(hit)} 篇要補" if len(results) > 1 else "要補"
+        eg = f"例如 {safe(Path(hit[0][0]).stem, 30)}：" if len(results) > 1 else ""
+        out.append(f"{len(out) + 1}. **{group}**（{where}）：{eg}{first}。\n   怎麼補：{HOW[group]}")
+        if len(out) == 3:
+            break
+    return out
+
+
 def render(results, skipped):
     failed = [r for r in results if r[2]]
+    out = [MARKER]
     if not results:
-        head = "## 投稿標準：這次不適用\n\n沒有新文章或大改（小修錯字、翻譯同步、工程改動不檢查）。"
+        out.append("## 投稿標準：這次不適用\n\n沒有新文章或大改（小修錯字、翻譯同步、工程改動不檢查）。")
     elif failed:
-        head = (f"## 投稿標準：{len(failed)} 篇還差一點\n\n謝謝你投稿！下面列出要調整的地方，改完 push 到同一個分支，"
-                "這則留言會自動更新。")
+        out.append(f"## 投稿標準：{len(failed)} 篇還差一點\n\n謝謝你投稿！不用一次看完，先處理這幾件最要緊的：\n")
+        out += top_three(failed)
+        out.append("\n改完 push 到同一個分支，這則留言會自動更新。其他細項收在下面。")
     else:
-        head = f"## 投稿標準：{len(results)} 篇通過\n\n謝謝你投稿！機器能檢查的項目都過了，接下來由維護者人工審閱。"
-    out = [MARKER, head]
+        out.append(f"## 投稿標準：{len(results)} 篇通過\n\n謝謝你投稿！機器能檢查的項目都過了，接下來由維護者人工審閱。")
     for path, why, fails, manual, notes, stats in results:
-        out.append(f"\n### {'未通過' if fails else '通過'}：{safe(path, 120)}（{why}）")
+        n = sum(len(v) for v in fails.values())
+        label = f"未通過（{n} 項）" if fails else "通過"
+        out.append(f"\n<details><summary>{label}：{safe(path, 120)}（{why}）</summary>\n")
         if stats:
             out.append("｜".join(f"{k} {v}" for k, v in stats.items()))
         for group, items in fails.items():
             out.append(f"\n**{group}**（{len(items)}）")
             out += capped(items, 12)
         if manual:
-            out.append(f"\n<details><summary>請人工查證（{len(manual)}，不擋合併）</summary>\n")
+            out.append(f"\n**請人工查證**（{len(manual)}，不擋合併）")
             out += capped(manual, 40)
-            out.append("\n</details>")
         if notes:
             out += [""] + [f"> {x}" for x in notes]
+        out.append("\n</details>")
     if skipped:
         out.append(f"\n略過 {len(skipped)} 個檔案：" + "、".join(f"{safe(p, 80)}（{w}）" for p, w in skipped[:10]))
-    out.append("\n---\n完整標準：[投稿標準](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/SUBMISSION-STANDARD.md)。"
-               "機器不能判斷事實真假，通過不等於已查證。")
-    return "\n".join(out)[:60000]
+    tail = ("\n---\n完整標準：[投稿標準](https://github.com/frank890417/taiwan-md/blob/main/docs/editorial/SUBMISSION-STANDARD.md)。"
+            "機器不能判斷事實真假，通過不等於已查證。")
+    body = "\n".join(out)
+    if len(body) > 58000:
+        body = body[:58000] + "\n…（太長，完整內容見 Actions 紀錄）\n</details>"
+    return body + "\n" + tail
 
 
 def main(argv=None) -> int:
