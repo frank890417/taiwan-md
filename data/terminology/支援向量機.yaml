@@ -1,0 +1,33 @@
+id: '支援向量機'
+category: tech
+subcategory: 人工智慧
+fork_type: E
+auto_convert: false
+
+display:
+  taiwan: '支援向量機'
+  china: '支持向量機'
+
+english: 'support vector machine (SVM)'
+
+etymology:
+  origin: '機器學習的一種分類方法，support vector 指決定分界線位置的那些資料點。'
+  taiwan_path: '樂詞網裡各領域不一致：電子工程名詞收「支援向量機」，電子計算機名詞並列「支援向量機；支持向量機」，統計學與機械工程名詞收「支持向量機」，電機工程名詞收「支撐向量機」。'
+  china_path: 'scikit-learn 中文社群的簡體文件寫「支持向量機」。'
+  fork_cause: 'support 在台灣的資訊用語多譯「支援」，但這個詞在統計學界沿用「支持」。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣統計學與機械工程文本寫「支持向量機」是正式用法，所以不做自動轉換。'
+
+status: 'shifting'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：support vector machine，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=support+vector+machine'
+  - 'scikit-learn 中文社群文件（簡體原文），https://scikit-learn.org.cn/view/83.html'
+
+added: '2026-12-24'
+updated: '2026-12-24'

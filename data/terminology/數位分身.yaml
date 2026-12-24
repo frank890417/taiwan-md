@@ -1,0 +1,32 @@
+id: '數位分身'
+category: tech
+subcategory: 人工智慧
+fork_type: C
+
+display:
+  taiwan: '數位分身'
+  china: '數字孿生'
+
+english: 'digital twin'
+
+etymology:
+  origin: '把實體設備、建築或城市做成同步更新的數位模型。'
+  taiwan_path: '樂詞網的土木工程名詞並列「數位分身；數位孿生」，電子計算機名詞收「數位孿生」，視覺藝術名詞收「數位雙生」。'
+  china_path: '中國 2021 年的「十四五」規劃綱要寫「數字孿生城市」。'
+  fork_cause: 'digital 台灣譯「數位」、中國譯「數字」；twin 台灣有「分身」「孿生」「雙生」三種寫法。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣也常寫「數位孿生」，兩者都對。'
+
+status: 'stable'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：digital twin，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=digital+twin'
+  - '中國「十四五」規劃綱要（2021，簡體原文），https://www.gov.cn/xinwen/2021-03/13/content_5592681.htm'
+
+added: '2026-12-24'
+updated: '2026-12-24'
