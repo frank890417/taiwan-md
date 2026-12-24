@@ -253,9 +253,7 @@
   "awesome": {
     "gloss": "Tuyệt vời, giỏi, hay",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b",
-    "notes": "「贊」(Trung Quốc) = 「讚」(Đài Loan) (nghĩa là khen ngợi/rất tuyệt). Đài Loan dùng chữ 「讚」, Trung Quốc giản lược thành 「赞」, khi chuyển về phồn thể sẽ trở lại thành 「贊」",
-    "textHash": "156fc8ba9723"
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "câu cảm thán khi quá phấn khích",
@@ -11956,6 +11954,13 @@
     "gloss": "độ lệch chuẩn",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "model": "gemma4:12b",
+    "notes": "「贊」(Trung Quốc) = 「讚」(Đài Loan) (nghĩa là khen ngợi/rất tuyệt). Đài Loan dùng chữ 「讚」, Trung Quốc giản lược thành 「赞」, khi chuyển về phồn thể sẽ trở lại thành 「贊」",
+    "textHash": "156fc8ba9723",
+    "gloss": "tuyệt vời",
+    "glossHash": "e2dc6ff2b5a5"
   },
   "谷子": {
     "gloss": "đồ lưu niệm (merchandise)",

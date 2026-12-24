@@ -253,9 +253,7 @@
   "awesome": {
     "gloss": "Impressionnant ou génial.",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b",
-    "notes": "Le terme chinois 「贊」 est équivalent au terme taïwanais 「讚」 (signifiant « bravo » ou « super »). Taïwan utilise le caractère 「讚」, tandis que la Chine l'a simplifié en 「赞」, qui redevient 「贊」 en caractères traditionnels.",
-    "textHash": "156fc8ba9723"
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "expression of extreme excitement or distress",
@@ -11934,6 +11932,13 @@
     "gloss": "variance",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "model": "gemma4:12b",
+    "notes": "Le terme chinois 「贊」 est équivalent au terme taïwanais 「讚」 (signifiant « bravo » ou « super »). Taïwan utilise le caractère 「讚」, tandis que la Chine l'a simplifié en 「赞」, qui redevient 「贊」 en caractères traditionnels.",
+    "textHash": "156fc8ba9723",
+    "gloss": "super / génial",
+    "glossHash": "e2dc6ff2b5a5"
   },
   "谷子": {
     "gloss": "produits dérivés",
