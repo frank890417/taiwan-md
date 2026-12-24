@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T06:25:56.172103+00:00'
 
 # Seni Media Baru Taiwan
 
-> **Ringkasan 30 Detik:** Pada tahun 1984, Yuan Kwang-ming memegang kamera video pertama; pada tahun 2017, Huang Hsin-chien meraih penghargaan pengalaman VR terbaik pertama di dunia di Venesia; dan pada tahun 2024, Yuan Kwang-ming kembali mewakili Taiwan di Venice Biennale. Selama empat dekade, Taiwan telah mengukir namanya di berbagai medan seperti VR, seni generatif, instalasi mekanis, dan seni biologis melalui 16 seniman dan estetika unik "memberi jiwa pada mesin". Penggeraknya bukanlah modal, melainkan gen budaya.
+> **Ringkasan 30 Detik:** Pada tahun 1984, Yuan Kwang-ming mulai berkarya dengan video[^17]; pada tahun 2017, Huang Hsin-chien meraih penghargaan pengalaman VR terbaik pertama di dunia di Venesia; dan pada tahun 2024, Yuan Kwang-ming kembali mewakili Taiwan di Venice Biennale. Selama empat dekade, Taiwan telah mengukir namanya di berbagai medan seperti VR, seni generatif, instalasi mekanis, dan seni biologis melalui 16 seniman dan estetika unik "memberi jiwa pada mesin". Penggeraknya bukanlah modal, melainkan gen budaya.
 
 ## Dari Kamera Video ke Metaverse: Revolusi Seni Digital Selama Empat Dekade
 
@@ -193,3 +193,4 @@ Ketika nama Yang Yu-hsien muncul dalam daftar juri Ars Electronica 2025, tidak a
 [^15]: [Wawancara dengan Yuan Goang-Ming, majalah Modern Art, Taipei Fine Arts Museum](https://map.tfam.museum/content/MA0198_11) — Ia bercerita bahwa pada tahun kedua kuliah ia menghemat uang sewa, menambahnya dengan hasil berjualan, lalu membeli kamera video pertamanya
 
 [^16]: [National Taiwan Museum of Fine Arts: tantangan pelestarian seni berbasis waktu](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Artikel tahun 2020 yang mencatat karya Yuan Goang-Ming _Dislocation_ (離位) bertahun 1987
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

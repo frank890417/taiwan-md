@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T07:08:25.042514+00:00'
 
 # 台湾の新メディア・アート
 
-> **30秒概覧：** 1984年に袁廣鳴（エン・コウメイ／ユエン・グアンミン）が最初のビデオカメラを手に取り、2017年には黄心健（コウ・シンケン／ファン・シンジェン）がヴェネツィアで世界初のVR部門最優秀体験賞を受賞。そして2024年、袁廣鳴は再び台湾を代表してヴェネツィア・ビエンナーレの舞台に立った。40年間、台湾は16人のアーティストと「機械に魂を宿らせる」という独自の美学を用い、VR、ジェネレーティブ・アート、メカニカル・インスタレーション、バイオ・アートといった各戦場でその名を刻んできた。その原動力は資本ではなく、文化的な遺伝子である。
+> **30秒概覧：** 1984年に袁廣鳴（エン・コウメイ／ユエン・グアンミン）がビデオ作品の制作を始め、2017年には黄心健（コウ・シンケン／ファン・シンジェン）がヴェネツィアで世界初のVR部門最優秀体験賞を受賞[^17]。そして2024年、袁廣鳴は再び台湾を代表してヴェネツィア・ビエンナーレの舞台に立った。40年間、台湾は16人のアーティストと「機械に魂を宿らせる」という独自の美学を用い、VR、ジェネレーティブ・アート、メカニカル・インスタレーション、バイオ・アートといった各戦場でその名を刻んできた。その原動力は資本ではなく、文化的な遺伝子である。
 
 ## ビデオカメラからメタバースへ：40年のデジタル・アート革命
 
@@ -193,3 +193,4 @@ translatedAt: '2026-12-16T07:08:25.042514+00:00'
 [^15]: [台北市立美術館『現代美術』袁廣鳴インタビュー](https://map.tfam.museum/content/MA0198_11) — 大学2年のとき家賃を浮かせ、露店で稼いだお金を足して最初のビデオカメラを買ったと本人が語る
 
 [^16]: [国立台湾美術館 タイムベースト・アートの収蔵と保存の課題](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — 2020年の論考。袁廣鳴〈離位〉の制作年を1987年と記載
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

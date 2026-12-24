@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T08:11:48.272674+00:00'
 
 # Taiwan New Media Art
 
-> **30-second overview:** In 1984, Yuan Goang-Ming picked up his first video camera. In 2017, Hsin-Chien Huang won the world's inaugural VR Best Experience Award at the Venice Film Festival. In 2024, Yuan Goang-Ming returned to represent Taiwan at the Venice Biennale again. Forty years: sixteen artists, one distinctive aesthetic of "giving machines a soul" — across VR, generative art, mechanical installation, and bio-art battlegrounds — Taiwan carved its name. The driving force is not capital. It's cultural DNA.
+> **30-second overview:** In 1984, Yuan Goang-Ming began making video art[^17]. In 2017, Hsin-Chien Huang won the world's inaugural VR Best Experience Award at the Venice Film Festival. In 2024, Yuan Goang-Ming returned to represent Taiwan at the Venice Biennale again. Forty years: sixteen artists, one distinctive aesthetic of "giving machines a soul" — across VR, generative art, mechanical installation, and bio-art battlegrounds — Taiwan carved its name. The driving force is not capital. It's cultural DNA.
 
 ## From Video Camera to the Metaverse: Forty Years of Digital Art Revolution
 
@@ -193,3 +193,4 @@ When Yang Yu-hsien's name appeared on the jury list for the 2025 Ars Electronica
 [^15]: [Interview with Yuan Goang-Ming, Modern Art, Taipei Fine Arts Museum](https://map.tfam.museum/content/MA0198_11) — He recalls saving his rent money in his second year of university, adding earnings from a street stall, and buying his first video camera
 
 [^16]: [National Taiwan Museum of Fine Arts: Challenges in Conserving Time-Based Art](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — 2020 article that dates Yuan Goang-Ming's _Dis-placed_ (離位) to 1987
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

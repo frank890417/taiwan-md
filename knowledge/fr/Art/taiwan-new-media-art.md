@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T08:12:41.762031+00:00'
 
 # L'art des nouveaux médias à Taïwan
 
-> **En 30 secondes :** En 1984, Kuang-Yu Yuan saisit sa première caméra vidéo. En 2017, Hsin-Chien Huang remporte le tout premier prix de la meilleure expérience VR à la Mostra de Venise. En 2024, Kuang-Yu Yuan représente à nouveau Taïwan à la Biennale de Venise. En quarante ans, seize artistes taïwanais, portés par une esthétique singulière — « donner une âme aux machines » —, ont gravé leur nom dans les domaines de la VR, de l'art génératif, des installations mécaniques et du bioart. Le moteur n'est pas le capital, c'est l'ADN culturel.
+> **En 30 secondes :** En 1984, Kuang-Yu Yuan commence à travailler la vidéo[^17]. En 2017, Hsin-Chien Huang remporte le tout premier prix de la meilleure expérience VR à la Mostra de Venise. En 2024, Kuang-Yu Yuan représente à nouveau Taïwan à la Biennale de Venise. En quarante ans, seize artistes taïwanais, portés par une esthétique singulière — « donner une âme aux machines » —, ont gravé leur nom dans les domaines de la VR, de l'art génératif, des installations mécaniques et du bioart. Le moteur n'est pas le capital, c'est l'ADN culturel.
 
 ## De la caméra vidéo au métavers : quarante ans de révolution numérique
 
@@ -193,3 +193,4 @@ Lorsque le nom de Yang Yu-hsien est apparu sur la liste des jurés du Ars Electr
 [^15]: [Entretien avec Yuan Goang-Ming, revue Modern Art du Taipei Fine Arts Museum](https://map.tfam.museum/content/MA0198_11) — Il raconte avoir économisé l'argent de son loyer en deuxième année d'université, y avoir ajouté les gains d'un stand et acheté sa première caméra vidéo
 
 [^16]: [Musée national des beaux-arts de Taïwan : les défis de la conservation de l'art fondé sur le temps](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Article de 2020 qui date de 1987 l'œuvre _Déplacement_ (離位) de Yuan Goang-Ming
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).

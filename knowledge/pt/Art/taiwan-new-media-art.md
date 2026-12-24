@@ -31,7 +31,7 @@ translatedAt: '2026-12-16T17:11:17.343507+00:00'
 
 # Arte Nova-Mídia de Taiwan
 
-> **Resumo em 30 segundos:** Em 1984, Yuan Guangming pega a primeira câmera de vídeo; em 2017, Hsin-Chien Huang conquista o primeiro prêmio global de melhor experiência em VR em Veneza; em 2024, Yuan Guangming representa Taiwan novamente na Bienal de Veneza. Quatro décadas, 16 artistas, uma estética única de "dar alma às máquinas", marcando sua presença em VR, arte generativa, instalações mecânicas e bioarte. O motor não é o capital, é o gene cultural.
+> **Resumo em 30 segundos:** Em 1984, Yuan Guangming começa a criar com vídeo[^17]; em 2017, Hsin-Chien Huang conquista o primeiro prêmio global de melhor experiência em VR em Veneza; em 2024, Yuan Guangming representa Taiwan novamente na Bienal de Veneza. Quatro décadas, 16 artistas, uma estética única de "dar alma às máquinas", marcando sua presença em VR, arte generativa, instalações mecânicas e bioarte. O motor não é o capital, é o gene cultural.
 
 ## Do Vídeo ao Metaverso: Quatro Décadas de Revolução da Arte Digital
 
@@ -193,3 +193,4 @@ Quando o nome de Yang Yu-hsien apareceu na lista de jurados do Festival Ars Elec
 [^15]: [Entrevista com Yuan Goang-Ming, revista Modern Art do Museu de Belas Artes de Taipé](https://map.tfam.museum/content/MA0198_11) — Ele conta que, no segundo ano da universidade, economizou o dinheiro do aluguel, somou o que ganhou numa banca e comprou sua primeira câmera de vídeo
 
 [^16]: [Museu Nacional de Belas Artes de Taiwan: desafios da conservação da arte baseada no tempo](https://file.moc.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvT2xkRmlsZXMvQWRtaW5VcGxvYWRzL2ZpbGVzLzIwMjAwOC9kZjNiODIyZS1jN2M2LTRhOTAtOTEwYS0yYjdhNDFhZWU0MDUucGRm&n=6Ie654Gj576O6KGT5a245YiKMTE3LemmruWLneWuoy3lnIvnvo7ppKjjgIzmmYLln7rol53ooZPjgI3lhbjol4/ntq3orbfkuYvmjJHmiLDoiIflm6Dmh4kucGRm) — Artigo de 2020 que data de 1987 a obra _Displaced_ (離位) de Yuan Goang-Ming
+[^17]: [Video Artist, Ministry of Culture, Taiwan](https://www.moc.gov.tw/en/News_Content2.aspx?n=492&s=18083) — "In 1984, he started creating video installations" (Yuan Goang-Ming).
