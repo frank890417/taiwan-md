@@ -9,7 +9,7 @@ date: 2026-12-25
 
 範圍：`git show 21a1649861 -- knowledge/Society/國中會考.md`，只有「豐原闈場的門貼上封條」第一段講試務承辦的兩句。
 
-查法：兩個來源都用 WebFetch 重開。腳註 5 是 PDF，WebFetch 讀不出文字，對它存下的檔跑 pdftotext 抄原句（手冊第 2 頁）。
+查法：兩個來源都用 WebFetch 重開。腳註 5 是 PDF，WebFetch 讀不出文字，對它存下的檔跑 pdftotext 抄原句（PDF 第 4 頁，印的頁碼是 3）。
 
 | 腳註 | 說法 | 判定 | 原句 | 怎麼改 |
 | - | - | - | - | - |
