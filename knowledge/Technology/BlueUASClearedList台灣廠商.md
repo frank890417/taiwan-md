@@ -2,6 +2,10 @@
 title: 'Blue UAS 藍色清單上的台灣廠商：82 筆登錄裡，只有雷虎一家'
 description: '2026 年 12 月 23 日，美國國防部 Blue UAS 清單有 82 筆登錄；到這個月為止查得到的紀錄裡，總部在台灣的製造商只有台中的雷虎。工研院 6 月起能在台灣做 Green UAS 評鑑，12 月刊出的一篇報導寫，超過 10 家業者進了評鑑，受訪時還沒有一家走完。這篇整理誰在清單上、誰在路上、清單查什麼又不查什麼，以及為什麼上榜之後還得靠比賽成績拿訂單。'
 date: 2026-12-25
+image: '/article-images/technology/blue-uas-thunder-tiger-overkill-display-2026.webp'
+imageCredit: '總統府 / Lin Yen Ting / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:06.09_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%8F%B0%E7%81%A3%E5%8D%93%E8%B6%8A%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%B5%B7%E5%A4%96%E5%95%86%E6%A9%9F%E8%81%AF%E7%9B%9F%E5%A4%A7%E6%9C%83%E5%B8%AB%E3%80%8D_-_55324161510.jpg'
 category: 'Technology'
 tags:
   [
@@ -58,6 +62,9 @@ curationReason: unverified
 
 Overkill FPV 自 2025 年 9 月 19 日起列在官方清單上，中央社三天後報導。[^9] FPV 是第一人稱視角的縮寫，操作者看著機上鏡頭傳回的畫面飛行。《IEEE Spectrum》稱它是美國國防部納入這份清單的第一套亞洲系統。[^10]
 
+![雷虎 Raptor Titan 遙控模型直升機](/article-images/technology/thunder-tiger-raptor-titan-model-helicopter.webp)
+_雷虎的 Raptor Titan 引擎動力遙控模型直升機，2008 年 8 月 16 日拍攝。Photo: [Diether / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ThunderTiger%5F-%5FRaptor%5FTitan.jpg), CC BY-SA 3.0_
+
 談到雷虎的零件來源，《CIO Taiwan》的報導列出電池模組、控制器、馬達與速控模組、引擎動力模組、螺旋槳和機架，都由台灣本土廠商提供與製造。通訊與 GPS、飛控和鏡頭模組則是另一種做法：雷虎考量品質與可靠度，選擇和歐美日的國際大廠合作，同樣在台灣生產。[^11]
 
 美台商業協會副會長馬珞丹（Lotta Danielsson）當時對中央社說：「我希望更多台灣公司能夠從中學習」。同一篇報導裡，馬珞丹也說，榜上有名本身並不代表能獲得新商機，但抓住機遇，可能對台灣的無人機產業產生重大而正面的影響。[^12]
@@ -69,6 +76,9 @@ Overkill FPV 自 2025 年 9 月 19 日起列在官方清單上，中央社三天
 ## 清單查飛控和相機，馬達不在條文裡
 
 這張清單從 2020 年 8 月開始，當時美國國防部需要符合國防授權法的無人機，國防創新單位（DIU）因此正式啟動 Blue sUAS 計畫。[^14] 移交在 2025 年 12 月 3 日宣布，清單從此由國防合約管理局（DCMA）維護。[^15]
+
+![美國國防部副部長希克斯與 Skydio 執行長觀看無人機試飛](/article-images/technology/hicks-skydio-flight-test-2023.webp)
+_2023 年 12 月 12 日，美國國防部副部長希克斯（Kathleen Hicks）在加州聖馬刁看 Skydio 試飛，左邊拿著控制器的是 Skydio 執行長 Adam Bry。Photo: [DoD / Alexander Kubitza / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deputy%5FSecretary%5Fof%5FDefense%5FKathleen%5FHicks%5Fvisits%5Fthe%5FDefense%5FInnovation%5FUnit,%5FKodiak%5FRobotics,%5Fand%5FSkydio%5Fheadquarters%5Fduring%5Fa%5Ftrip%5Fto%5FMountain%5FView,%5FCalifornia%5Fon%5FDecember%5F12,%5F2023%5F-%5F15.jpg), Public domain_
 
 它認可的範圍很窄，只及於清單上列出的特定型號與配置。[^16] 所以「雷虎通過 Blue UAS」是一句省略的話，完整說法是雷虎的某一款產品、某一種配置通過了。
 
