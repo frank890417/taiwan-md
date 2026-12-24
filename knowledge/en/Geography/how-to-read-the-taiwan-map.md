@@ -23,10 +23,10 @@ author: 'Taiwan.md'
 featured: false
 readingTime: 10
 translatedFrom: 'Geography/台灣地圖怎麼讀.md'
-sourceCommitSha: '4b6d28c5'
-sourceContentHash: 'sha256:098044cbe17d84d6'
-sourceBodyHash: 'sha256:0dee5d4db7ae7893'
-translatedAt: '2026-05-13T01:07:52Z'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:783331623e08145d'
+sourceBodyHash: 'sha256:c02d04b140031bb1'
+translatedAt: '2026-12-24T04:25:26Z'
 lastVerified: 2026-04-07
 lastHumanReview: true
 ---
@@ -41,7 +41,7 @@ A map is a way of seeing. Who is drawing it, for whom, and what is deliberately 
 
 ## One Island, Two Names, Five Hundred Years of Shape
 
-What does Taiwan look like? Ask a Taiwanese person, and most will say: a sweet potato (番薯, bān-tsî in Taiwanese).[^2]
+What does Taiwan look like? Many people in Taiwan will say: a sweet potato (番薯, bān-tsî in Taiwanese).[^2]
 
 The sweet potato metaphor is not only about shape. Early immigrants crossed the treacherous Black Water Channel to make a living in Taiwan, and the sweet potato was the easiest crop to survive: it could grow in poor soil, needed little water, and lay underground, safe from typhoons. Taiwanese people called themselves "sweet potato folk" (番薯仔), with an implicit meaning: we are as tough as sweet potatoes.[^2]
 
@@ -51,7 +51,7 @@ The older image is the whale. Classical Chinese writers called Taiwan "Kun Islan
 
 The sweet potato is a metaphor for survival. The whale is a metaphor for sovereignty. The same outline, interpreted differently depending on who is looking.
 
-By the numbers, Taiwan's main island stretches 394 kilometers north to south and 144 kilometers at its widest east-to-west, covering 35,808 square kilometers[^4] — roughly the size of the Netherlands, but two-thirds of it is mountains.
+By the numbers, Taiwan's main island stretches 394 kilometers north to south and 144 kilometers at its widest east-to-west, covering 35,808 square kilometers. The eastern two-thirds of the island is mostly mountainous.[^4]
 
 ## The Kangxi Half-Map
 
@@ -93,7 +93,7 @@ Taiwan's geography education divides the main island into five major landforms:[
 
 **Basins** account for roughly 11%. The Taichung Basin at 380 square kilometers is the largest; the Taipei Basin at 200 square kilometers is the best known; and the Puli Basin cluster is surrounded on all sides by mountains.
 
-Two-thirds mountains, one-third land for nine-tenths of the population. That ratio alone explains many things about Taiwan: why population density in the east is so low, why traffic is so congested in the west, why indigenous peoples mostly live in the mountains.
+The eastern two-thirds is mostly mountainous, while about nine in ten people live on the western plains.[^4] That ratio alone explains many things about Taiwan: why population density in the east is so low, why traffic is so congested in the west, why indigenous peoples mostly live in the mountains.
 
 ## The Line That Does Not Exist
 
@@ -142,7 +142,7 @@ From Lopo Homem's sheepskin map of 1554 to Google Maps on your phone in 2026, ev
 
 [^3]: [Born in Taiwan, how many stories of Taiwan and the whale have we heard? — Story Studio](https://storystudio.tw/article/gushi/whale-story-and-tw) — From the ancient name "Kun Island" to the whale imagery of the independence flag; Chen Gang-yi's artwork.
 
-[^4]: [Geography of Taiwan — Wikipedia (EN)](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Taiwan's basic geographical data: area 35,808 km², north-to-south 394 km, east-to-west 144 km.
+[^4]: [Geography of Taiwan — Wikipedia (EN)](https://en.wikipedia.org/wiki/Geography_of_Taiwan) — Taiwan's main island covers 35,808 km², measures 394 km north to south and 144 km east to west, and is mostly mountainous in its eastern two-thirds. The western plains are home to about 90% of the population.
 
 [^5]: [Kangxi Imperial Atlas — Wikipedia](https://zh.wikipedia.org/zh-tw/%E5%BA%B7%E7%86%99%E7%9A%87%E8%BC%BF%E5%85%A8%E8%A6%BD%E5%9C%96) — The 1708–1718 Jesuit survey ordered by the Kangxi Emperor; the historical circumstances and political significance of drawing only Taiwan's western half.
 
