@@ -50,7 +50,7 @@ His daughter, Ma Yi-man, had scored 270 on the Basic Competence Test, enough for
 
 During ninth-grade evening self-study, a teacher told the class: "If your goal on the Basic Competence Test is just to get into Mingde, you don't need to stay for evening study at all[^1]."
 
-Three years of senior high passed with Ma consistently ranking in the top three of her school. Her scaled scores on the General Scholastic Ability Test totaled 66 and entered the Department of Computer Science at National Tsing Hua University[^1]. That year, Tsing Hua added a new admission channel: every high school could recommend its single best graduate, regardless of the school's reputation, with an equal quota for each.
+Three years of senior high passed with Ma consistently ranking in the top three of her school. She earned a total scaled score of 66 on the General Scholastic Ability Test and entered the Department of Computer Science at National Tsing Hua University[^1]. That year, Tsing Hua added a new admission channel: every high school could recommend its single best graduate, regardless of the school's reputation, with an equal quota for each.
 
 Taiwan has changed its exams many times — Joint College Entrance Examination, Basic Competence Test, Comprehensive Assessment Program, General Scholastic Ability Test — each generation remembers a different name. But what put a Sanxia student into a Tsing Hua classroom was a quota-allocation rule. To understand what this system looks like today, which reform actually changed who walks through the campus gates, and why cram schools persist, we must start from the checkpoints a single child passes through.
 
