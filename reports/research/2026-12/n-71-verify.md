@@ -1,7 +1,7 @@
 ---
-title: "台灣早餐文化 — 獨立查核（n-71）"
-type: "research"
-status: "done"
+title: '台灣早餐文化 — 獨立查核（n-71）'
+type: 'research'
+status: 'done'
 last_updated: 2026-12-25
 ---
 
