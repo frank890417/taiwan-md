@@ -32,7 +32,7 @@ session: chief-1224-747
 | 17 | https://ubrand.udn.com/ubrand/story/123659/9554789 | 改過 | 「幾乎100%」補上依據是野生動物急救站的救傷統計；其餘支持 |
 | 18 | https://udn.com/news/story/7470/9586696 | 改過 | 協會名稱改成頁面全名「馬頭山自然人文研究協會」；其餘支持 |
 | 19 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6719846 | 支持 | 頁面原句對得上 |
-| 20 | https://e-info.org.tw/node/211400 | 改過 | 原句支持；策展人筆記把「也是在減少路殺」改成「也可能減少」，並註明是預期 |
+| 20 | https://e-info.org.tw/node/211400 | 改過 | 原句支持；策展人筆記把「也是在減少路殺」改成「也可能減少」 |
 | 21 | https://www.twreporter.org/a/6-years-after-no-kill-policy-adopted-conflict-with-wildlife | 支持 | 頁面原句對得上 |
 | 22 | https://news.ltn.com.tw/news/life/breakingnews/4331977 | 支持 | 頁面原句對得上 |
 | 23 | https://www.twreporter.org/a/6-years-after-no-kill-policy-adopted-conflict-with-wildlife | 改過 | 補上漏掉的條件：每年有 50 隻狗移入就會失敗、移除方案同樣維持 85% 絕育率 |
