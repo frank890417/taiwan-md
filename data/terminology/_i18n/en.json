@@ -4184,6 +4184,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "cloth bundle, figurative burden, or comedy gag",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "free shipping",
     "glossHash": "1403db030037",
@@ -6950,6 +6955,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "stress or stress response in people/animals",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "application",
     "glossHash": "50697616c47f",
@@ -7020,6 +7030,11 @@
     "notes": "Source: caris-events/invade (CC0)",
     "origin": "Refers to vehicles with a manual transmission, as opposed to automatic transmissions.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "handmade or manually created",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "controller",
@@ -7560,6 +7575,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "decorative ornament",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "camera / video camera",
     "glossHash": "097da6c26279",
@@ -7813,6 +7833,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "culture; education or refinement of a person",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "text box",
     "glossHash": "7aae9a744832",
@@ -7836,6 +7861,11 @@
     "origin": "Madou 「文旦」 (Wendan) around the Mid-Autumn Festival. In September 2024, someone on Threads said, \"In Taiwan, please say 「柚子」 (Yuzi); we don't have anything called 「文旦」 (Wendan).\" Fengchuan Media reported this as \"'In Taiwan, please say 柚子!' 文旦 is pointed out as a Chinese-origined term,\" to which a pomelo farmer replied that \"Madou 文旦 is the formal name.\" In September 2026, NOWnews revisited the issue, citing the statement from the Agriculture and Food Research Agency: 文旦 is a type of pomelo, and the commonly used term 「柚子」 (Yuzi) mostly refers to 文旦, but 文旦 is only one of the types of 柚子 (Yuzi). The *Revised National Language Dictionary* includes 「文旦」 (Wendan), explaining it as a cultivated variety of pomelo widely grown in Taiwan; the Ministry of Education's *Dictionary of Commonly Used Taiwanese Terms* also includes 「文旦 bûn-tàn」.",
     "fork_cause": "No discrepancy. The identification points to a confusion between a specific variety name and a general collective term.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "civilization; civilized or courteous conduct",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "word processing",
@@ -10874,6 +10904,11 @@
   "自取": {
     "gloss": "self-pickup",
     "glossHash": "45c30cb48f7d",
+    "model": "gemma4:12b"
+  },
+  "自洽": {
+    "gloss": "logically consistent",
+    "glossHash": "0a3823f39a46",
     "model": "gemma4:12b"
   },
   "自然搜尋流量": {
@@ -13957,6 +13992,11 @@
   "風濕科": {
     "gloss": "rheumatology department",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "cool and stylish",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

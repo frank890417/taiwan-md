@@ -4218,6 +4218,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "Stoffbündel, metaphorische Last oder eine Comedy-Nummer",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "Inklusive Versandkosten.",
     "glossHash": "1403db030037",
@@ -7000,6 +7005,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "Stress oder Stressreaktion bei Menschen oder Tieren",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "Anwendung oder App",
     "glossHash": "50697616c47f",
@@ -7073,6 +7083,11 @@
     "notes": "Quelle: caris-events/invade (CC0)",
     "origin": "Bezieht sich auf Fahrzeuge mit manuellem Schaltgetriebe, im Gegensatz zu Automatikgetrieben.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "Handarbeit oder selbstgemacht",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "Gamepad oder Steuergriff",
@@ -7620,6 +7635,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "Dekorationsgegenstand",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "Kamera",
     "glossHash": "097da6c26279",
@@ -7864,6 +7884,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "Kultur; auch Bildung oder Verstand einer Person",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "Textfeld",
     "glossHash": "7aae9a744832",
@@ -7887,6 +7912,11 @@
     "origin": "Madao 文旦 (Wendan) in der Zeit um das Mondfest. Im September 2024 schrieb jemand auf Threads: „In Taiwan bitte sagen Sie 柚子 (Yuzu), wir haben nichts, das wir 文旦 nennen“. Das Medium Fengchuanmedien berichtete darüber mit dem Titel: „In Taiwan bitte sagen Sie 柚子! 文旦 wird als chinesische Ausdrucksweise bezeichnet“, woraufhin ein Zitrusbauer antwortete, dass „Madau 文旦 der wissenschaftliche Name ist“. Im September 2026 griff NOWnews das Thema erneut auf und zitierte die Behörde für Landwirtschaft und Nahrungsmittel: 文旦 ist eine Art von Zitrusfrüchten, und die allgemein gebräuchliche Bezeichnung 柚子 bezieht sich meist auf 文旦, aber 文旦 ist nur eine von vielen Arten von 柚子. Das „Überarbeitete Wörterbuch der Nationalsprache“ führt „文旦“ auf und erklärt, dass es eine kultivierte Sorte von 柚子 ist, die in Taiwan weit verbreitet wird; das „Wörterbuch der häufig verwendeten Begriffe des taiwanischen Dialekts“ des Bildungsministeriums führt ebenfalls „文旦 bûn-tàn“ auf.",
     "fork_cause": "Kein Unterschied. Die Verwechslung rührt daher, dass die spezifische Sortenbezeichnung mit dem allgemeinen Sammelbegriff verwechselt wurde.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "Zivilisation; auch höfliches und zivilisiertes Verhalten",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "Textverarbeitung",
@@ -10925,6 +10955,11 @@
   "自取": {
     "gloss": "Selbstabholung (Taiwan: 自取)",
     "glossHash": "45c30cb48f7d",
+    "model": "gemma4:12b"
+  },
+  "自洽": {
+    "gloss": "Logisch konsistent oder widerspruchsfrei.",
+    "glossHash": "0a3823f39a46",
     "model": "gemma4:12b"
   },
   "自然搜尋流量": {
@@ -14011,6 +14046,11 @@
   "風濕科": {
     "gloss": "Rheumatologie-Abteilung",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "cool, selbstbewusst und stilvoll",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

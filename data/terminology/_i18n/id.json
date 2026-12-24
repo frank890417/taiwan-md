@@ -4270,6 +4270,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "bungkusan kain, beban kiasan, atau lelucon komedi",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "termasuk biaya pengiriman",
     "glossHash": "1403db030037",
@@ -7055,6 +7060,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "stres atau respons stres pada manusia atau hewan",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "Aplikasi atau penggunaan",
     "glossHash": "50697616c47f",
@@ -7125,6 +7135,11 @@
     "notes": "Sumber: caris-events/invade (CC0)",
     "origin": "Merujuk pada kendaraan dengan transmisi manual, berlawanan dengan transmisi otomatis.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "dibuat secara manual atau buatan tangan",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "Gagang kendali atau kontroler",
@@ -7665,6 +7680,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "barang pajangan atau dekorasi",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "kamera video",
     "glossHash": "097da6c26279",
@@ -7918,6 +7938,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "budaya; juga pendidikan atau kehalusan budi pekerti",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "kotak teks",
     "glossHash": "7aae9a744832",
@@ -7941,6 +7966,11 @@
     "origin": "Mandarin di Madou sekitar Festival Pertengahan Musim Gugur. Pada September 2024 di Threads, seseorang mengatakan \"Di Taiwan tolong katakan 柚子, kami tidak memiliki benda yang disebut 文旦\". Media Fengchuan melaporkan dengan judul \"'Di Taiwan tolong katakan 柚子!' 文旦 dituduh sebagai 支語\", dan petani membalas bahwa \"Mandarin di Madou adalah nama ilmiah\". Pada September 2026, NOWnews mengangkat kembali masalah ini dan mengutip pernyataan dari Badan Pertanian dan Pangan: 文旦 adalah salah satu jenis dari jeruk sitrus, dan 柚子 yang umum disebut biasanya merujuk pada 文旦, namun 文旦 hanyalah salah satu jenis dari 柚子. 《重編國語辭典》 mencantumkan \"文旦\", menjelaskan bahwa itu adalah varietas budidaya dari 柚 yang banyak ditanam di Taiwan; Kamus Istilah Umum Bahasa Taiwan dari Kementerian Pendidikan juga mencantumkan \"文旦 bûn-tàn\".",
     "fork_cause": "Tidak ada perbedaan. Identifikasi menunjukkan adanya kekeliruan antara mencampuradukkan nama varietas dengan istilah umum.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "peradaban; juga perilaku sopan atau beradab",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "pemrosesan kata",
@@ -10965,6 +10995,11 @@
   "自取": {
     "gloss": "Ambil sendiri",
     "glossHash": "45c30cb48f7d",
+    "model": "gemma4:12b"
+  },
+  "自洽": {
+    "gloss": "konsisten dan masuk akal",
+    "glossHash": "0a3823f39a46",
     "model": "gemma4:12b"
   },
   "自然搜尋流量": {
@@ -14046,6 +14081,11 @@
   "風濕科": {
     "gloss": "departemen reumatologi",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "keren dan bergaya",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

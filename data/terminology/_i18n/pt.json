@@ -4300,6 +4300,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "pacote de pano, fardo ou piada cômica",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "frete incluso",
     "glossHash": "1403db030037",
@@ -7088,6 +7093,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "estresse ou resposta ao estresse em pessoas ou animais",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "aplicativo",
     "glossHash": "50697616c47f",
@@ -7161,6 +7171,11 @@
     "notes": "Fonte: caris-events/invade (CC0)",
     "origin": "Refere-se a veículos com transmissão manual, em oposição à transmissão automática.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "feito à mão ou manualmente",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "controle de videogame",
@@ -7711,6 +7726,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "item de decoração para mesa",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "câmera de vídeo",
     "glossHash": "097da6c26279",
@@ -7964,6 +7984,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "cultura; também educação ou refinamento de alguém",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "caixa de texto",
     "glossHash": "7aae9a744832",
@@ -7987,6 +8012,11 @@
     "origin": "O 文旦 (Wendan) de Madou por volta do Festival do Meio de Outono. Em setembro de 2024, alguém no Threads disse: \"Em Taiwan, por favor, diga 柚子 (Yuzu), não temos nada que chamamos de 文旦\". O veículo de mídia Fengchuan publicou a reportagem \"'Em Taiwan, por favor, diga 柚子!' 文旦 é apontado como 支語\", e os agricultores de pomelo responderam que \"文旦 de Madou é o nome científico\". Em setembro de 2026, o NOWnews relembrou o caso, citando a afirmação da Administração de Agricultura e Alimentos: 文旦 é um tipo de pomelo, e o termo comum 柚子 geralmente se refere a 文旦, mas 文旦 é apenas um dos tipos de 柚子. O dicionário 《重編國語辭典》 inclui \"文旦\", explicando que é uma variedade cultivada de pomelo, amplamente cultivada em Taiwan; o dicionário do Ministério da Educação 《臺灣台語常用詞辭典》 também inclui \"文旦 bûn-tàn\".",
     "fork_cause": "Não há divergência. A identificação refere-se à confusão entre o nome da variedade e o termo genérico.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "civilização; também comportamento educado ou civilizado",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "processamento de texto",
@@ -11037,6 +11067,11 @@
   "自取": {
     "gloss": "retirada por conta própria",
     "glossHash": "45c30cb48f7d",
+    "model": "gemma4:12b"
+  },
+  "自洽": {
+    "gloss": "Consistente ou logicamente coerente.",
+    "glossHash": "0a3823f39a46",
     "model": "gemma4:12b"
   },
   "自然搜尋流量": {
@@ -14126,6 +14161,11 @@
   "風濕科": {
     "gloss": "departamento de reumatologia",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "Estiloso, elegante ou despojado.",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

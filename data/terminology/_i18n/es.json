@@ -4258,6 +4258,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "Paquete de tela, carga figurada o chiste.",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "envío incluido",
     "glossHash": "1403db030037",
@@ -7043,6 +7048,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "Estrés o respuesta al estrés en personas o animales.",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "aplicación",
     "glossHash": "50697616c47f",
@@ -7116,6 +7126,11 @@
     "notes": "Fuente: caris-events/invade (CC0)",
     "origin": "Se refiere a vehículos con transmisión manual, en contraste con la transmisión automática.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "hecho a mano",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "mando de control o joystick",
@@ -7666,6 +7681,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "objeto decorativo",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "cámara de video",
     "glossHash": "097da6c26279",
@@ -7919,6 +7939,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "Cultura, educación o refinamiento de una persona.",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "cuadro de texto",
     "glossHash": "7aae9a744832",
@@ -7942,6 +7967,11 @@
     "origin": "Mádou 文旦 (Mádou Wēndàn) cerca del Festival de Medio Otoño. En septiembre de 2024, alguien en Threads dijo: \"En Taiwán, por favor digan 柚子 (Yòuzi), no tenemos nada que llamamos 文旦\". El medio Fūn-Chuān-Méi reportó: \"¡En Taiwán, por favor digan 柚子! Se señala que 文旦 es un término chino\", a lo que los agricultores respondieron que \"Mádou 文旦 es el nombre científico\". En septiembre de 2026, NOWnews retomó el tema y citó la explicación de la Administración de Agricultura y Alimentos: 文旦 es un tipo de cítrico, y el término común 柚子 se refiere mayormente a 文旦, pero 文旦 es solo uno de los tipos de 柚子. El 《重編國語辭典》 (Diccionario de la lengua nacional revisado) incluye 「文旦」, explicando que es una variedad cultivada de 柚 y ampliamente cultivada en Taiwán; el 《臺灣台語常用詞辭典》 (Diccionario de términos comunes del taiwanés) del Ministerio de Educación también incluye 「文旦 bûn-tàn\".",
     "fork_cause": "No hay discrepancia. La identificación se refiere a la confusión entre el nombre de la variedad y el término genérico.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "Civilización o comportamiento educado y cortés.",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "procesamiento de textos",
@@ -10986,6 +11016,11 @@
   "自取": {
     "gloss": "recogida personal",
     "glossHash": "45c30cb48f7d",
+    "model": "gemma4:12b"
+  },
+  "自洽": {
+    "gloss": "coherente y con lógica propia",
+    "glossHash": "0a3823f39a46",
     "model": "gemma4:12b"
   },
   "自然搜尋流量": {
@@ -14068,6 +14103,11 @@
   "風濕科": {
     "gloss": "Departamento de reumatología",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "estilo elegante, audaz y con actitud",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {

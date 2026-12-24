@@ -4228,6 +4228,11 @@
     "glossHash": "9e18c4b51090",
     "model": "gemma4:12b"
   },
+  "包袱": {
+    "gloss": "bọc vải, gánh nặng hoặc trò đùa",
+    "glossHash": "86ea0a1f0f53",
+    "model": "gemma4:12b"
+  },
   "包郵": {
     "gloss": "bao phí vận chuyển",
     "glossHash": "1403db030037",
@@ -7009,6 +7014,11 @@
     "glossHash": "63d28ed28533",
     "model": "gemma4:12b"
   },
+  "應激": {
+    "gloss": "phản ứng với căng thẳng ở người hoặc động vật",
+    "glossHash": "0036300f1fe1",
+    "model": "gemma4:12b"
+  },
   "應用": {
     "gloss": "Ứng dụng",
     "glossHash": "50697616c47f",
@@ -7079,6 +7089,11 @@
     "notes": "Nguồn: caris-events/invade (CC0)",
     "origin": "Chỉ những phương tiện có hộp số sàn, đối lập với hộp số tự động.",
     "textHash": "8144eca27793"
+  },
+  "手搓": {
+    "gloss": "làm thủ công",
+    "glossHash": "6b016f6f5d3b",
+    "model": "gemma4:12b"
   },
   "手柄": {
     "gloss": "Tay cầm điều khiển",
@@ -7626,6 +7641,11 @@
     "glossHash": "796fee38ce1f",
     "model": "gemma4:12b"
   },
+  "擺件": {
+    "gloss": "đồ trang trí để bàn",
+    "glossHash": "6b57dc031068",
+    "model": "gemma4:12b"
+  },
   "攝影機": {
     "gloss": "máy quay phim",
     "glossHash": "097da6c26279",
@@ -7873,6 +7893,11 @@
     "glossHash": "07f93ab4bb83",
     "model": "gemma4:12b"
   },
+  "文化": {
+    "gloss": "văn hóa; học thức hoặc sự giáo dục",
+    "glossHash": "09f83fda7159",
+    "model": "gemma4:12b"
+  },
   "文字方塊": {
     "gloss": "khung văn bản",
     "glossHash": "7aae9a744832",
@@ -7896,6 +7921,11 @@
     "origin": "Quả 文旦 (Văn Đán) ở Mạ Đấu vào khoảng thời gian trước và sau Tết Trung Thu. Vào tháng 9 năm 2024 trên Threads, có người nói rằng \"Ở Đài Loan xin hãy gọi là 柚子 (Dữu Tử), chúng tôi không có thứ gì gọi là 文旦\". Tòa soạn Phong Truyền Truyền thông đã đưa tin với tiêu đề \"『Ở Đài Loan xin hãy gọi là 柚子!』 文旦 bị chỉ trích là 支語 (từ ngữ của Trung Quốc)\", các nông dân trồng bưởi phản hồi rằng \"麻豆文旦 là tên học thuật\". Vào tháng 9 năm 2026, NOWnews đã nhắc lại sự việc cũ, trích dẫn ý kiến của Cục Nông nghiệp và Lương thực: 文旦 là một loại trong họ bưởi, 柚子 thường gọi là bưởi đa số đều chỉ 文旦, nhưng 文旦 chỉ là một trong những loại của 柚子. 《重編國語辭典》 (Từ điển Quốc ngữ biên soạn lại) có thu nhận \"文旦\", giải thích đây là giống bưởi được trồng, được trồng rộng rãi tại Đài Loan; Bộ Giáo dục trong 《臺灣台語常用詞辭典》 (Từ điển từ vựng thông dụng tiếng Đài Loan tại Đài Loan) cũng thu nhận \"文旦 bûn-tàn\".",
     "fork_cause": "Không có sự khác biệt. Việc chỉ trích bắt nguồn từ việc nhầm lẫn giữa tên giống cây và tên gọi chung.",
     "textHash": "8677adb6e70e"
+  },
+  "文明": {
+    "gloss": "văn minh; hành vi lịch sự, có văn hóa",
+    "glossHash": "ad47b50fe0c4",
+    "model": "gemma4:12b"
   },
   "文書處理": {
     "gloss": "xử lý văn bản",
@@ -10937,6 +10967,11 @@
   "自取": {
     "gloss": "tự đến lấy",
     "glossHash": "45c30cb48f7d",
+    "model": "gemma4:12b"
+  },
+  "自洽": {
+    "gloss": "Logic nhất quán, hợp lý",
+    "glossHash": "0a3823f39a46",
     "model": "gemma4:12b"
   },
   "自然搜尋流量": {
@@ -14022,6 +14057,11 @@
   "風濕科": {
     "gloss": "khoa thấp khớp",
     "glossHash": "535267c6789c",
+    "model": "gemma4:12b"
+  },
+  "颯": {
+    "gloss": "Phong cách, sành điệu và đẹp",
+    "glossHash": "030c8505eb5d",
     "model": "gemma4:12b"
   },
   "飛航模式": {
