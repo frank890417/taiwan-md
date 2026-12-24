@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T08:59:21+08:00",
-    "zhCommitHead": "964aad8b35",
+    "lastUpdated": "2026-12-24T09:07:41+08:00",
+    "zhCommitHead": "08d5de72cc",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1486,
-        "fresh": 1266,
-        "stale": 29,
+        "fresh": 1267,
+        "stale": 28,
         "metadata_stale": 21,
         "missing": 170,
         "orphan": 0
@@ -102082,8 +102082,8 @@
           "sourceContentHash": "sha256:6420d145728f29e7",
           "sourceBodyHash": "sha256:9f39c28907342284",
           "translatedAt": "2026-12-23T23:07:52.069443+00:00",
-          "translationLastCommit": "7d98ec64",
-          "translationLastModified": "2026-12-05T10:44:15+08:00",
+          "translationLastCommit": "20fa491f",
+          "translationLastModified": "2026-12-24T08:59:22+08:00",
           "inferred": false,
           "footnoteDefs": 45,
           "bytes": 76910,
@@ -125876,18 +125876,18 @@
         "id": {
           "path": "id/People/takeshi-kaneshiro.md",
           "translatedFrom": "People/金城武.md",
-          "sourceCommitSha": "a9322956ed",
-          "sourceContentHash": "sha256:55178af9281f4694",
-          "sourceBodyHash": "sha256:17690ed615ebe1ca",
-          "translatedAt": "2026-11-27T15:03:15+08:00",
+          "sourceCommitSha": "527bea14b3",
+          "sourceContentHash": "sha256:2eeeb0933210fbb4",
+          "sourceBodyHash": "sha256:65ef52147b5ae3a9",
+          "translatedAt": "2026-12-24T00:59:54.004644+00:00",
           "translationLastCommit": "5e347e6c",
           "translationLastModified": "2026-11-27T18:11:31+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 13484,
+          "footnoteDefs": 47,
+          "bytes": 47246,
           "armorResidue": 0,
-          "status": "stale",
-          "reason": "footnote-loss (47→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/People/takeshi-kaneshiro.md",
@@ -180871,10 +180871,10 @@
     },
     "Food/屏東飯湯.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:4ad43c352bf421a5",
-        "bodyHash": "sha256:0c121823c6b3b22e"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:78be3cdd1907bd3d",
+        "bodyHash": "sha256:e6c9fe2401825413"
       },
       "translations": {
         "en": {
@@ -181523,10 +181523,10 @@
     },
     "Food/地瓜葉.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:fe1929e10b4aac4e",
-        "bodyHash": "sha256:cb219618f2d9bd84"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:d56cdd3b1a466be6",
+        "bodyHash": "sha256:3d3ba0312a049fd7"
       },
       "translations": {
         "en": {
@@ -181973,10 +181973,10 @@
     },
     "Food/南北口味地圖.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:bbde7d830c4099f8",
-        "bodyHash": "sha256:04b14f33056ca056"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:2d8351e135b24735",
+        "bodyHash": "sha256:4ad2ed29412c6b3e"
       },
       "translations": {
         "en": {
@@ -183231,10 +183231,10 @@
     },
     "Food/高雄鍋燒意麵.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:ad170d0f4991ac2d",
-        "bodyHash": "sha256:62381e10f74748a7"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:ad876f73947a5901",
+        "bodyHash": "sha256:9ba27fcbc5862778"
       },
       "translations": {
         "en": {
@@ -183883,10 +183883,10 @@
     },
     "Food/水潤餅.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:a985a905d220f30a",
-        "bodyHash": "sha256:0f595d3307d61fab"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:9f4eeaa0fab4404d",
+        "bodyHash": "sha256:28afbdd13edf4194"
       },
       "translations": {
         "en": {
@@ -184335,10 +184335,10 @@
     },
     "Food/基隆乾麵早餐.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:88ee29b2e5220bf2",
-        "bodyHash": "sha256:ce56b866f4be950f"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:a91e5c413d7c04a5",
+        "bodyHash": "sha256:2f4384969b29a920"
       },
       "translations": {
         "en": {
@@ -185189,10 +185189,10 @@
     },
     "Food/彰化爌肉飯.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:fb3187419fbbcc63",
-        "bodyHash": "sha256:6d9f89ffa8b9c467"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:8cb42123d5ac4742",
+        "bodyHash": "sha256:492d8894ecb325e8"
       },
       "translations": {
         "en": {
@@ -186247,10 +186247,10 @@
     },
     "Food/吉古拉.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:d3118ee5e692a6e8",
-        "bodyHash": "sha256:4bf9110438f39c42"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:0fffb4ed2ca4c629",
+        "bodyHash": "sha256:75c8eb38b5c70b1e"
       },
       "translations": {
         "en": {
@@ -187709,10 +187709,10 @@
     },
     "Food/東泉辣椒醬.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:b8ec5062a6567792",
-        "bodyHash": "sha256:b265a25d4a6b7aeb"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:1540899133c7fad7",
+        "bodyHash": "sha256:cfd30628566809d9"
       },
       "translations": {
         "en": {
@@ -188361,10 +188361,10 @@
     },
     "Food/台東紅烏龍.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:571006fc7a54fe8d",
-        "bodyHash": "sha256:9670f00871d45826"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:74f947d9d172730b",
+        "bodyHash": "sha256:f407f258149cd2b8"
       },
       "translations": {
         "en": {
@@ -189013,10 +189013,10 @@
     },
     "Food/台灣番茄.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:32a4f0c3569e1a7c",
-        "bodyHash": "sha256:d31e180a4c379c63"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:f61d73e31d482d98",
+        "bodyHash": "sha256:fe381ea647cdee86"
       },
       "translations": {
         "en": {
@@ -189665,10 +189665,10 @@
     },
     "Food/龍岡米干.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:9d8791a6fd15d058",
-        "bodyHash": "sha256:545c852f546b2c3f"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:e9a08498631c1935",
+        "bodyHash": "sha256:35871afd01630462"
       },
       "translations": {
         "en": {
@@ -191129,10 +191129,10 @@
     },
     "Food/萬丹紅豆.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:29cce74a9a668570",
-        "bodyHash": "sha256:71ce7c77ccd363e0"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:6aee2ea7975fbb7b",
+        "bodyHash": "sha256:776e14632d6dc15e"
       },
       "translations": {
         "en": {
@@ -191377,10 +191377,10 @@
     },
     "Food/花蓮炸彈蔥油餅.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:84a38ca10febd762",
-        "bodyHash": "sha256:85dddd53645100d6"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:b2b3388f00ae3b86",
+        "bodyHash": "sha256:7f3edc957bda8595"
       },
       "translations": {
         "en": {
@@ -191625,10 +191625,10 @@
     },
     "Food/嘉義白醋涼麵.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:be79d9617cb47179",
-        "bodyHash": "sha256:f06b681fe810926e"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:53e1502c681800da",
+        "bodyHash": "sha256:4f14c72402ae9c98"
       },
       "translations": {
         "en": {
@@ -196523,10 +196523,10 @@
     },
     "Food/宜蘭一串心.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:e180d81f5fe771fe",
-        "bodyHash": "sha256:14c34af8180112c4"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:c84f7626216401c6",
+        "bodyHash": "sha256:9cae15d7a7bbfdc6"
       },
       "translations": {
         "en": {
@@ -196771,10 +196771,10 @@
     },
     "Food/北港麵線糊.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:59b5fdd579c9782f",
-        "bodyHash": "sha256:e23099688ed4f80c"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:52ecc4afa186f7d5",
+        "bodyHash": "sha256:8a4019f56acebf82"
       },
       "translations": {
         "en": {
@@ -197221,10 +197221,10 @@
     },
     "Food/大麵羹.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:65415bcc480146e1",
-        "bodyHash": "sha256:61e2fa742a98d356"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:b744d9b01b285a94",
+        "bodyHash": "sha256:157ad4b4a85064b2"
       },
       "translations": {
         "en": {
@@ -253153,10 +253153,10 @@
     },
     "Culture/屏東黑鮪魚季.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:1a7d5dba1f7a2964",
-        "bodyHash": "sha256:5bf1d590595c8b97"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:98b3cfbf5ff627d9",
+        "bodyHash": "sha256:3ee7b4215e144e92"
       },
       "translations": {
         "en": {
@@ -254685,10 +254685,10 @@
     },
     "Culture/飲食詞彙錯位.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:784fe5dbab9354a3",
-        "bodyHash": "sha256:f755b223baf59ac8"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:2507fc009db76b09",
+        "bodyHash": "sha256:a6b34f29924c48af"
       },
       "translations": {
         "en": {
@@ -256399,10 +256399,10 @@
     },
     "Culture/生活詞彙地圖.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:962ea9bfa38ed170",
-        "bodyHash": "sha256:01e18537b4a9a913"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:513d8c2f63c96df7",
+        "bodyHash": "sha256:bb5213893b68c365"
       },
       "translations": {
         "en": {
@@ -263811,10 +263811,10 @@
     },
     "Culture/全民習慣音.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:01f7ddc40bd5207e",
-        "bodyHash": "sha256:c27aa0d8b8e52bec"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:4df7c86b7ab636df",
+        "bodyHash": "sha256:c124e0e0be3f5a32"
       },
       "translations": {
         "en": {
@@ -266281,10 +266281,10 @@
     },
     "Culture/冬至.md": {
       "zh": {
-        "lastCommit": "40751da3",
-        "lastModified": "2026-12-23T18:23:22+08:00",
-        "contentHash": "sha256:65a45d629e5750c7",
-        "bodyHash": "sha256:96d812e21f624299"
+        "lastCommit": "4f1de952",
+        "lastModified": "2026-12-24T09:00:33+08:00",
+        "contentHash": "sha256:54eed79670a0d55f",
+        "bodyHash": "sha256:e049a705fba98c8e"
       },
       "translations": {
         "en": {
