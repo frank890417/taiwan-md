@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T22:06:41+08:00",
-    "zhCommitHead": "17125dc6b9",
+    "lastUpdated": "2026-12-24T22:20:34+08:00",
+    "zhCommitHead": "ac8f4deace",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1486,
-        "fresh": 1280,
-        "stale": 24,
+        "fresh": 1281,
+        "stale": 23,
         "metadata_stale": 13,
         "missing": 169,
         "orphan": 0
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1486,
-        "fresh": 1271,
-        "stale": 31,
+        "fresh": 1272,
+        "stale": 30,
         "metadata_stale": 15,
         "missing": 169,
         "orphan": 0
@@ -44495,8 +44495,8 @@
           "sourceContentHash": "sha256:121953198bcb8a9e",
           "sourceBodyHash": "sha256:3d42c74e703bf4e0",
           "translatedAt": "2026-12-24T12:25:14.745701+00:00",
-          "translationLastCommit": "b67a8875",
-          "translationLastModified": "2026-11-18T19:08:00+08:00",
+          "translationLastCommit": "ac8f4dea",
+          "translationLastModified": "2026-12-24T22:06:42+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 51538,
@@ -44610,19 +44610,19 @@
         "hi": {
           "path": "hi/Technology/submarine-cables-taiwan-lifeline.md",
           "translatedFrom": "Technology/海底電纜.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:a528d560e37c40b9",
-          "sourceBodyHash": "sha256:1790c4ef1b7a9b20",
-          "translatedAt": "2026-11-18T04:32:31.955027+00:00",
+          "sourceCommitSha": "d37ecb07e6",
+          "sourceContentHash": "sha256:121953198bcb8a9e",
+          "sourceBodyHash": "sha256:3d42c74e703bf4e0",
+          "translatedAt": "2026-12-24T14:02:59.472465+00:00",
           "translationLastCommit": "1cccb577",
           "translationLastModified": "2026-11-18T12:59:01+08:00",
           "inferred": false,
-          "footnoteDefs": 49,
-          "bytes": 77582,
+          "footnoteDefs": 51,
+          "bytes": 99097,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (51→49)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Technology/submarine-cables-taiwan-lifeline.md",
@@ -217916,21 +217916,19 @@
         "en": {
           "path": "en/History/bipartisan-good-policy.md",
           "translatedFrom": "History/跨黨派的好政策.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:c1f6e832dde8509d",
-          "sourceBodyHash": "sha256:c712e33567a48da4",
-          "translatedAt": "2026-10-15T16:54:02.950798+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:24f3543fcc9b84fb",
+          "sourceBodyHash": "sha256:daa7cf6913b9e684",
+          "translatedAt": "2026-12-24T14:20:18.235973+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 57,
-          "bytes": 76761,
+          "bytes": 77083,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/History/bipartisan-good-policy.md",
