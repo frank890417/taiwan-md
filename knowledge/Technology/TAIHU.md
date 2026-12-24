@@ -2,6 +2,10 @@
 title: '臺鵠：讓 AI 讀懂台灣史，先請歷史系學生出考題'
 description: '誰在 1632 年被派去探查漳州河到南澳島的海岸？歷史系學生從《熱蘭遮城日誌》裡出了這道題，拿來考 AI。2026 年 12 月 9 日發布的臺鵠，由葉素玲主持、三校合作三年，把十六項合作資料集接到對話框裡，先找資料再回答，逐句標出處。團隊自己的論文也寫下它會錯在哪裡：三筆都有史料支持的撥款，照樣能被加成一個錯的總數。'
 date: 2026-12-10
+image: '/article-images/technology/taihu-fort-zeelandia-1632-print.webp'
+imageCredit: 'Rijksmuseum / Wikimedia Commons'
+imageLicense: 'CC0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Gezicht_op_Fort_Zeelandia_op_Taiwan,_1632,_RP-P-OB-75.470.jpg'
 category: 'Technology'
 tags: ['人工智慧', '數位人文', '歷史研究', '檢索增強生成', '臺灣人文']
 subcategory: '人工智慧'
@@ -52,6 +56,9 @@ rationale:
 ## 衙門、報社和議會，擠進同一個對話框
 
 臺鵠官網的合作資料集頁列了十六項，有《熱蘭遮城日誌》、淡新檔案、《漢文臺灣日日新報》、臺灣省議會公報，也有地名辭書、民俗文物辭典和數位發展部的語料庫。[^15] 它們寫成的年代不同，寫的人也不同。
+
+![攤開在木桌上的淡新檔案排印本，兩頁都是直排文字](/article-images/technology/taihu-danxin-archives-ntu-library.webp)
+_排印成書的淡新檔案第三編（刑事），國立臺灣大學圖書館，2023 年 8 月 29 日攝。Photo: [氏子 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B7%A1%E6%96%B0%E6%AA%94%E6%A1%88%EF%BC%88%E4%B8%89%E5%8D%81%E5%85%AD%EF%BC%89.jpg), CC BY-SA 4.0_
 
 淡新檔案是清代衙門留下來的文件，從 1776 年到 1895 年，出自淡水廳、臺北府和新竹縣。臺北帝大承接這批檔案後沒有整理，戰後台大法律系教授戴炎輝從 1947 年底著手，花了五年三個月，到 1953 年 3 月完成，改成今天的名字。[^16] 裡面最多的是財政、撫墾、田房、錢債這類事。[^17]
 
@@ -129,6 +136,9 @@ rationale:
 ## 2028 年，交給台大百歲紀念館
 
 葉素玲在發布時說，語言與文化承載社會的集體記憶，她希望長期累積的數位典藏，能透過科技被更多人看見與應用。[^54] 台大規劃在 2028 年百歲校慶時，由台大百歲紀念館接手營運臺鵠。[^55] 校方也正與國立臺灣歷史博物館合作，規劃把這套技術導入[國家文化記憶庫](/technology/國家文化記憶庫)網站，朝 170 萬筆開放素材的整合與應用前進。[^53]
+
+![台大總圖書館正面與前方的草坪](/article-images/technology/taihu-ntu-main-library-2022.webp)
+_台大總圖書館正面與前方的振興草坪，2022 年 6 月 14 日攝。Photo: [Yu tptw / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:National%5FTaiwan%5FUniversity%5FLibrary%5F20220614.jpg), CC BY-SA 4.0_
 
 團隊自己留下了一個還沒有答案的問題。葉素玲與專案助理洪迪凡在得獎後的文章裡寫，AI 參與人文知識的生產，帶來倫理和方法上的新課題，其中一項是「如何避免過度依賴系統而弱化對原始資料的閱讀與詮釋」。[^56]
 
