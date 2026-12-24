@@ -1,0 +1,977 @@
+{
+  "version": 1,
+  "note": "給店家、司機看的中文名稱。只放名稱，不放句子；過敏、用藥、醫療不收。ja 與 zh 寫法尚未經台灣人／日文母語者逐筆看過。檢查：python3 scripts/tools/show-cards-check.py",
+  "cards": [
+    {
+      "key": "Food/珍珠奶茶",
+      "kind": "food",
+      "zh": "珍珠奶茶",
+      "en": "Bubble tea",
+      "ja": "タピオカミルクティー",
+      "pinyin": "zhēnzhū nǎichá"
+    },
+    {
+      "key": "Food/大溪豆乾",
+      "kind": "food",
+      "zh": "大溪豆乾",
+      "en": "Daxi dried tofu",
+      "ja": "大渓の豆干（干し豆腐）",
+      "pinyin": "Dàxī dòugān",
+      "romanTw": "Daxi dougan"
+    },
+    {
+      "key": "Food/青草茶",
+      "kind": "food",
+      "zh": "青草茶",
+      "en": "Herbal tea",
+      "ja": "青草茶（薬草茶）",
+      "pinyin": "qīngcǎo chá"
+    },
+    {
+      "key": "Food/擂茶",
+      "kind": "food",
+      "zh": "擂茶",
+      "en": "Lei cha (ground tea)",
+      "ja": "擂茶（レイチャ）",
+      "pinyin": "léichá"
+    },
+    {
+      "key": "Food/大麵羹",
+      "kind": "food",
+      "zh": "大麵羹",
+      "en": "Taichung thick noodle soup",
+      "ja": "台中の大麺羹（とろみ太麺）",
+      "pinyin": "dàmiàn gēng"
+    },
+    {
+      "key": "Food/台灣鐵路便當",
+      "kind": "food",
+      "zh": "台鐵便當",
+      "en": "Taiwan Railway bento",
+      "ja": "台湾鉄道の駅弁",
+      "pinyin": "Táitiě biàndāng"
+    },
+    {
+      "key": "Food/北港麵線糊",
+      "kind": "food",
+      "zh": "麵線糊",
+      "en": "Thick thin-noodle soup",
+      "ja": "麺線糊（とろみそうめん）",
+      "pinyin": "miànxiàn hú"
+    },
+    {
+      "key": "Food/地瓜球",
+      "kind": "food",
+      "zh": "地瓜球",
+      "en": "Sweet potato balls",
+      "ja": "さつまいもボール",
+      "pinyin": "dìguā qiú"
+    },
+    {
+      "key": "Food/宜蘭一串心",
+      "kind": "food",
+      "zh": "一串心",
+      "en": "Yilan braised tofu skewer",
+      "ja": "一串心（豆干の串）",
+      "pinyin": "yīchuàn xīn"
+    },
+    {
+      "key": "Food/車輪餅",
+      "kind": "food",
+      "zh": "車輪餅",
+      "en": "Wheel cake",
+      "ja": "車輪餅（台湾風今川焼き）",
+      "pinyin": "chēlún bǐng"
+    },
+    {
+      "key": "Food/粽子",
+      "kind": "food",
+      "zh": "粽子",
+      "en": "Zongzi (sticky rice dumpling)",
+      "ja": "ちまき",
+      "pinyin": "zòngzi"
+    },
+    {
+      "key": "Food/牛肉麵",
+      "kind": "food",
+      "zh": "牛肉麵",
+      "en": "Beef noodle soup",
+      "ja": "牛肉麺",
+      "pinyin": "niúròu miàn"
+    },
+    {
+      "key": "Food/蘿蔔糕",
+      "kind": "food",
+      "zh": "蘿蔔糕",
+      "en": "Turnip cake",
+      "ja": "大根餅",
+      "pinyin": "luóbo gāo"
+    },
+    {
+      "key": "Food/豬心冬粉",
+      "kind": "food",
+      "zh": "豬心冬粉",
+      "en": "Pork heart glass noodle soup",
+      "ja": "豚ハツ入り春雨スープ",
+      "pinyin": "zhūxīn dōngfěn"
+    },
+    {
+      "key": "Food/太陽餅",
+      "kind": "food",
+      "zh": "太陽餅",
+      "en": "Sun cake",
+      "ja": "太陽餅",
+      "pinyin": "tàiyáng bǐng"
+    },
+    {
+      "key": "Food/新港飴",
+      "kind": "food",
+      "zh": "新港飴",
+      "en": "Xingang malt candy",
+      "ja": "新港飴",
+      "pinyin": "Xīngǎng yí",
+      "romanTw": "Singang"
+    },
+    {
+      "key": "Food/茶葉蛋",
+      "kind": "food",
+      "zh": "茶葉蛋",
+      "en": "Tea egg",
+      "ja": "茶葉蛋（煮卵の茶葉煮）",
+      "pinyin": "cháyè dàn"
+    },
+    {
+      "key": "Food/油飯",
+      "kind": "food",
+      "zh": "油飯",
+      "en": "Sticky oil rice",
+      "ja": "台湾おこわ（油飯）",
+      "pinyin": "yóufàn"
+    },
+    {
+      "key": "Food/肉圓",
+      "kind": "food",
+      "zh": "肉圓",
+      "en": "Ba-wan (Taiwanese meatball)",
+      "ja": "肉圓（バーワン）",
+      "pinyin": "ròuyuán",
+      "romanTw": "ba-wan"
+    },
+    {
+      "key": "Food/嘉義白醋涼麵",
+      "kind": "food",
+      "zh": "嘉義涼麵",
+      "en": "Chiayi cold noodles",
+      "ja": "嘉義の冷やし麺",
+      "pinyin": "Jiāyì liángmiàn",
+      "romanTw": "Chiayi liangmian"
+    },
+    {
+      "key": "Food/豆花",
+      "kind": "food",
+      "zh": "豆花",
+      "en": "Douhua (tofu pudding)",
+      "ja": "豆花（トウファ）",
+      "pinyin": "dòuhuā"
+    },
+    {
+      "key": "Food/花蓮炸彈蔥油餅",
+      "kind": "food",
+      "zh": "炸彈蔥油餅",
+      "en": "Deep-fried scallion pancake with egg",
+      "ja": "揚げネギ餅（半熟卵入り）",
+      "pinyin": "zhàdàn cōngyóubǐng"
+    },
+    {
+      "key": "Food/燒臘便當",
+      "kind": "food",
+      "zh": "燒臘便當",
+      "en": "Cantonese roast meat bento",
+      "ja": "焼味弁当（焼き肉弁当）",
+      "pinyin": "shāolà biàndāng"
+    },
+    {
+      "key": "Food/擔仔麵",
+      "kind": "food",
+      "zh": "擔仔麵",
+      "en": "Danzai noodles",
+      "ja": "担仔麺（タンツーメン）",
+      "pinyin": "dànzǎi miàn",
+      "romanTw": "ta-a noodles"
+    },
+    {
+      "key": "Food/大腸包小腸",
+      "kind": "food",
+      "zh": "大腸包小腸",
+      "en": "Sausage in a sticky-rice sausage",
+      "ja": "もち米腸詰めのソーセージサンド",
+      "pinyin": "dàcháng bāo xiǎocháng"
+    },
+    {
+      "key": "Food/麻芛湯",
+      "kind": "food",
+      "zh": "麻芛湯",
+      "en": "Jute leaf soup",
+      "ja": "麻芛湯（黄麻の若葉スープ）",
+      "pinyin": "máwěi tāng"
+    },
+    {
+      "key": "Food/刈包",
+      "kind": "food",
+      "zh": "刈包",
+      "en": "Gua bao (pork belly bun)",
+      "ja": "台湾風角煮まん（刈包）",
+      "pinyin": "guàbāo",
+      "romanTw": "gua bao"
+    },
+    {
+      "key": "Food/龍岡米干",
+      "kind": "food",
+      "zh": "米干",
+      "en": "Migan rice noodles",
+      "ja": "米干（雲南風米麺）",
+      "pinyin": "mǐgān"
+    },
+    {
+      "key": "Food/牛肉湯",
+      "kind": "food",
+      "zh": "牛肉湯",
+      "en": "Beef soup",
+      "ja": "牛肉スープ",
+      "pinyin": "niúròu tāng"
+    },
+    {
+      "key": "Food/烏魚子",
+      "kind": "food",
+      "zh": "烏魚子",
+      "en": "Cured mullet roe",
+      "ja": "からすみ",
+      "pinyin": "wūyúzǐ"
+    },
+    {
+      "key": "Food/池上便當",
+      "kind": "food",
+      "zh": "池上便當",
+      "en": "Chishang bento",
+      "ja": "池上弁当",
+      "pinyin": "Chíshàng biàndāng",
+      "romanTw": "Chihshang"
+    },
+    {
+      "key": "Food/台東紅烏龍",
+      "kind": "food",
+      "zh": "紅烏龍茶",
+      "en": "Red oolong tea",
+      "ja": "紅烏龍茶",
+      "pinyin": "hóng wūlóng chá"
+    },
+    {
+      "key": "Food/飯糰",
+      "kind": "food",
+      "zh": "飯糰",
+      "en": "Taiwanese rice roll",
+      "ja": "台湾おにぎり",
+      "pinyin": "fàntuán"
+    },
+    {
+      "key": "Food/棺材板",
+      "kind": "food",
+      "zh": "棺材板",
+      "en": "Coffin bread",
+      "ja": "棺材板（揚げパンのシチュー詰め）",
+      "pinyin": "guāncái bǎn"
+    },
+    {
+      "key": "Food/台灣滷肉飯",
+      "kind": "food",
+      "zh": "滷肉飯",
+      "en": "Braised pork rice",
+      "ja": "ルーローハン",
+      "pinyin": "lǔròu fàn"
+    },
+    {
+      "key": "Food/蚵仔煎",
+      "kind": "food",
+      "zh": "蚵仔煎",
+      "en": "Oyster omelette",
+      "ja": "牡蠣オムレツ",
+      "pinyin": "é zǎi jiān",
+      "romanTw": "o-a-tsian"
+    },
+    {
+      "key": "Food/吉古拉",
+      "kind": "food",
+      "zh": "吉古拉",
+      "en": "Keelung grilled fish-paste tube",
+      "ja": "基隆のちくわ（吉古拉）",
+      "pinyin": "jígǔlā"
+    },
+    {
+      "key": "Food/愛玉",
+      "kind": "food",
+      "zh": "愛玉冰",
+      "en": "Aiyu jelly drink",
+      "ja": "愛玉ゼリー",
+      "pinyin": "àiyù bīng"
+    },
+    {
+      "key": "Food/臭豆腐",
+      "kind": "food",
+      "zh": "臭豆腐",
+      "en": "Stinky tofu",
+      "ja": "臭豆腐",
+      "pinyin": "chòu dòufu"
+    },
+    {
+      "key": "Food/鱔魚意麵",
+      "kind": "food",
+      "zh": "鱔魚意麵",
+      "en": "Eel noodles",
+      "ja": "タウナギの意麺",
+      "pinyin": "shànyú yìmiàn"
+    },
+    {
+      "key": "Food/台灣鹽酥雞",
+      "kind": "food",
+      "zh": "鹽酥雞",
+      "en": "Taiwanese popcorn chicken",
+      "ja": "台湾風から揚げ（塩酥雞）",
+      "pinyin": "yánsū jī"
+    },
+    {
+      "key": "Food/彰化爌肉飯",
+      "kind": "food",
+      "zh": "爌肉飯",
+      "en": "Braised pork belly rice",
+      "ja": "豚角煮ご飯（爌肉飯）",
+      "pinyin": "kòngròu fàn"
+    },
+    {
+      "key": "Food/虱目魚粥",
+      "kind": "food",
+      "zh": "虱目魚粥",
+      "en": "Milkfish congee",
+      "ja": "サバヒー粥",
+      "pinyin": "shīmùyú zhōu"
+    },
+    {
+      "key": "Food/基隆乾麵早餐",
+      "kind": "food",
+      "zh": "乾麵",
+      "en": "Dry noodles",
+      "ja": "汁なし麺",
+      "pinyin": "gānmiàn"
+    },
+    {
+      "key": "Food/高雄鍋燒意麵",
+      "kind": "food",
+      "zh": "鍋燒意麵",
+      "en": "Hot-pot yi noodles",
+      "ja": "鍋焼き意麺",
+      "pinyin": "guōshāo yìmiàn"
+    },
+    {
+      "key": "Food/新竹米粉",
+      "kind": "food",
+      "zh": "新竹米粉",
+      "en": "Hsinchu rice vermicelli",
+      "ja": "新竹ビーフン",
+      "pinyin": "Xīnzhú mǐfěn",
+      "romanTw": "Hsinchu"
+    },
+    {
+      "key": "Food/嘉義火雞肉飯",
+      "kind": "food",
+      "zh": "火雞肉飯",
+      "en": "Turkey rice",
+      "ja": "七面鳥肉飯（鶏肉飯）",
+      "pinyin": "huǒjīròu fàn"
+    },
+    {
+      "key": "Food/阿婆鐵蛋",
+      "kind": "food",
+      "zh": "鐵蛋",
+      "en": "Iron eggs",
+      "ja": "鉄蛋",
+      "pinyin": "tiědàn"
+    },
+    {
+      "key": "Food/地瓜葉",
+      "kind": "food",
+      "zh": "燙地瓜葉",
+      "en": "Blanched sweet potato leaves",
+      "ja": "ゆでさつまいもの葉",
+      "pinyin": "tàng dìguā yè"
+    },
+    {
+      "key": "Food/台灣滷味",
+      "kind": "food",
+      "zh": "滷味",
+      "en": "Lu wei (braised snacks)",
+      "ja": "滷味（煮込みのおつまみ）",
+      "pinyin": "lǔwèi"
+    },
+    {
+      "key": "Food/鼎泰豐",
+      "kind": "food",
+      "zh": "鼎泰豐",
+      "en": "Din Tai Fung",
+      "ja": "鼎泰豊",
+      "pinyin": "Dǐng Tài Fēng",
+      "romanTw": "Din Tai Fung"
+    },
+    {
+      "key": "Food/屏東飯湯",
+      "kind": "food",
+      "zh": "飯湯",
+      "en": "Pingtung rice in broth",
+      "ja": "屏東の飯湯（スープかけご飯）",
+      "pinyin": "fàntāng"
+    },
+    {
+      "key": "Food/鳳梨酥",
+      "kind": "food",
+      "zh": "鳳梨酥",
+      "en": "Pineapple cake",
+      "ja": "パイナップルケーキ",
+      "pinyin": "fènglí sū"
+    },
+    {
+      "key": "Food/奇拿富",
+      "kind": "food",
+      "zh": "奇拿富",
+      "en": "Cinavu (Paiwan leaf-wrapped dumpling)",
+      "ja": "チナブ（パイワン族の葉包み料理）",
+      "pinyin": "qínáfù",
+      "romanTw": "cinavu"
+    },
+    {
+      "key": "Food/竹筒飯",
+      "kind": "food",
+      "zh": "竹筒飯",
+      "en": "Bamboo tube rice",
+      "ja": "竹筒ご飯",
+      "pinyin": "zhútǒng fàn"
+    },
+    {
+      "key": "Food/金牛角",
+      "kind": "food",
+      "zh": "金牛角",
+      "en": "Taiwanese horn croissant",
+      "ja": "台湾風クロワッサン（金牛角）",
+      "pinyin": "jīn niújiǎo"
+    },
+    {
+      "key": "Food/三峽茶",
+      "kind": "food",
+      "zh": "三峽碧螺春",
+      "en": "Sanxia Biluochun green tea",
+      "ja": "三峡の碧螺春（緑茶）",
+      "pinyin": "Sānxiá bìluóchūn",
+      "romanTw": "Sanhsia"
+    },
+    {
+      "key": "Food/金門高粱",
+      "kind": "food",
+      "zh": "金門高粱酒",
+      "en": "Kinmen kaoliang liquor",
+      "ja": "金門高粱酒",
+      "pinyin": "Jīnmén gāoliáng jiǔ",
+      "romanTw": "Kinmen kaoliang"
+    },
+    {
+      "key": "Geography/九份",
+      "kind": "place",
+      "zh": "九份",
+      "en": "Jiufen",
+      "ja": "九份",
+      "pinyin": "Jiǔfèn"
+    },
+    {
+      "key": "Geography/金瓜石",
+      "kind": "place",
+      "zh": "金瓜石",
+      "en": "Jinguashi",
+      "ja": "金瓜石",
+      "pinyin": "Jīnguāshí"
+    },
+    {
+      "key": "Geography/大稻埕",
+      "kind": "place",
+      "zh": "大稻埕",
+      "en": "Dadaocheng",
+      "ja": "大稲埕",
+      "pinyin": "Dàdàochéng",
+      "romanTw": "Twatutia"
+    },
+    {
+      "key": "Geography/艋舺",
+      "kind": "place",
+      "zh": "萬華艋舺",
+      "en": "Bangka (Wanhua)",
+      "ja": "艋舺（万華）",
+      "pinyin": "Wànhuá Měngjiǎ",
+      "romanTw": "Bangka"
+    },
+    {
+      "key": "Geography/西門町",
+      "kind": "place",
+      "zh": "西門町",
+      "en": "Ximending",
+      "ja": "西門町",
+      "pinyin": "Xīméndīng"
+    },
+    {
+      "key": "Geography/永康街",
+      "kind": "place",
+      "zh": "永康街",
+      "en": "Yongkang Street",
+      "ja": "永康街",
+      "pinyin": "Yǒngkāng Jiē"
+    },
+    {
+      "key": "Geography/公館",
+      "kind": "place",
+      "zh": "公館商圈",
+      "en": "Gongguan area, Taipei",
+      "ja": "公館エリア（台北）",
+      "pinyin": "Gōngguǎn shāngquān"
+    },
+    {
+      "key": "Geography/牯嶺街",
+      "kind": "place",
+      "zh": "牯嶺街",
+      "en": "Guling Street",
+      "ja": "牯嶺街",
+      "pinyin": "Gǔlǐng Jiē"
+    },
+    {
+      "key": "Geography/四四南村",
+      "kind": "place",
+      "zh": "四四南村",
+      "en": "Sisi Nancun (Military Village)",
+      "ja": "四四南村",
+      "pinyin": "Sìsì Náncūn"
+    },
+    {
+      "key": "Geography/寶藏巖",
+      "kind": "place",
+      "zh": "寶藏巖國際藝術村",
+      "en": "Treasure Hill Artist Village",
+      "ja": "宝蔵巌国際芸術村",
+      "pinyin": "Bǎozàngyán Guójì Yìshù Cūn"
+    },
+    {
+      "key": "Geography/林安泰古厝",
+      "kind": "place",
+      "zh": "林安泰古厝",
+      "en": "Lin An Tai Historical House",
+      "ja": "林安泰古厝",
+      "pinyin": "Lín Āntài Gǔcuò"
+    },
+    {
+      "key": "Geography/北投溫泉街",
+      "kind": "place",
+      "zh": "北投溫泉",
+      "en": "Beitou Hot Springs",
+      "ja": "北投温泉",
+      "pinyin": "Běitóu wēnquán",
+      "romanTw": "Peitou"
+    },
+    {
+      "key": "Geography/擎天崗",
+      "kind": "place",
+      "zh": "擎天崗",
+      "en": "Qingtiangang Grassland",
+      "ja": "擎天崗",
+      "pinyin": "Qíngtiāngǎng"
+    },
+    {
+      "key": "Geography/野柳",
+      "kind": "place",
+      "zh": "野柳地質公園",
+      "en": "Yehliu Geopark",
+      "ja": "野柳地質公園",
+      "pinyin": "Yěliǔ Dìzhí Gōngyuán",
+      "romanTw": "Yehliu"
+    },
+    {
+      "key": "Geography/台北101",
+      "kind": "place",
+      "zh": "台北101",
+      "en": "Taipei 101",
+      "ja": "台北101",
+      "pinyin": "Táiběi yīlíngyī"
+    },
+    {
+      "key": "Geography/湖口老街",
+      "kind": "place",
+      "zh": "湖口老街",
+      "en": "Hukou Old Street",
+      "ja": "湖口老街",
+      "pinyin": "Húkǒu Lǎojiē"
+    },
+    {
+      "key": "Geography/大里杙老街",
+      "kind": "place",
+      "zh": "大里杙老街",
+      "en": "Daliyi Old Street",
+      "ja": "大里杙老街",
+      "pinyin": "Dàlǐyì Lǎojiē"
+    },
+    {
+      "key": "Geography/日月潭",
+      "kind": "place",
+      "zh": "日月潭",
+      "en": "Sun Moon Lake",
+      "ja": "日月潭",
+      "pinyin": "Rìyuètán"
+    },
+    {
+      "key": "Geography/玉山",
+      "kind": "place",
+      "zh": "玉山",
+      "en": "Yushan (Jade Mountain)",
+      "ja": "玉山",
+      "pinyin": "Yùshān"
+    },
+    {
+      "key": "Geography/阿里山林業鐵路",
+      "kind": "place",
+      "zh": "阿里山林業鐵路",
+      "en": "Alishan Forest Railway",
+      "ja": "阿里山森林鉄道",
+      "pinyin": "Ālǐshān Línyè Tiělù"
+    },
+    {
+      "key": "History/阿里山：帝國的林場與高一生的山",
+      "kind": "place",
+      "zh": "阿里山",
+      "en": "Alishan",
+      "ja": "阿里山",
+      "pinyin": "Ālǐshān",
+      "romanTw": "Alishan"
+    },
+    {
+      "key": "Geography/清水斷崖",
+      "kind": "place",
+      "zh": "清水斷崖",
+      "en": "Qingshui Cliff",
+      "ja": "清水断崖",
+      "pinyin": "Qīngshuǐ Duànyá",
+      "romanTw": "Chingshui"
+    },
+    {
+      "key": "Geography/水往上流",
+      "kind": "place",
+      "zh": "都蘭水往上流",
+      "en": "Dulan \"Water Flows Upward\"",
+      "ja": "都蘭の「水が上に流れる」名所",
+      "pinyin": "Dūlán shuǐ wǎng shàng liú"
+    },
+    {
+      "key": "Geography/蘇澳冷泉",
+      "kind": "place",
+      "zh": "蘇澳冷泉",
+      "en": "Su'ao Cold Spring",
+      "ja": "蘇澳冷泉",
+      "pinyin": "Sū'ào lěngquán",
+      "romanTw": "Suao"
+    },
+    {
+      "key": "Geography/猴硐",
+      "kind": "place",
+      "zh": "猴硐貓村",
+      "en": "Houtong Cat Village",
+      "ja": "猴硐猫村",
+      "pinyin": "Hóudòng Māocūn",
+      "romanTw": "Houtong"
+    },
+    {
+      "key": "Geography/龜山島",
+      "kind": "place",
+      "zh": "龜山島",
+      "en": "Guishan (Turtle) Island",
+      "ja": "亀山島",
+      "pinyin": "Guīshāndǎo",
+      "romanTw": "Kueishan"
+    },
+    {
+      "key": "History/中正紀念堂",
+      "kind": "place",
+      "zh": "中正紀念堂",
+      "en": "Chiang Kai-shek Memorial Hall",
+      "ja": "中正紀念堂",
+      "pinyin": "Zhōngzhèng Jìniàntáng"
+    },
+    {
+      "key": "History/台北車站",
+      "kind": "place",
+      "zh": "台北車站",
+      "en": "Taipei Main Station",
+      "ja": "台北駅",
+      "pinyin": "Táiběi Chēzhàn"
+    },
+    {
+      "key": "History/圓山大飯店",
+      "kind": "place",
+      "zh": "圓山大飯店",
+      "en": "The Grand Hotel Taipei",
+      "ja": "圓山大飯店",
+      "pinyin": "Yuánshān Dàfàndiàn"
+    },
+    {
+      "key": "History/臺北公會堂",
+      "kind": "place",
+      "zh": "台北中山堂",
+      "en": "Zhongshan Hall, Taipei",
+      "ja": "台北中山堂",
+      "pinyin": "Táiběi Zhōngshāntáng"
+    },
+    {
+      "key": "History/臺灣總督府",
+      "kind": "place",
+      "zh": "總統府",
+      "en": "Presidential Office Building",
+      "ja": "総統府",
+      "pinyin": "Zǒngtǒngfǔ"
+    },
+    {
+      "key": "History/熱蘭遮城",
+      "kind": "place",
+      "zh": "安平古堡",
+      "en": "Anping Old Fort (Fort Zeelandia)",
+      "ja": "安平古堡",
+      "pinyin": "Ānpíng Gǔbǎo",
+      "romanTw": "Anping"
+    },
+    {
+      "key": "History/國家鐵道博物館",
+      "kind": "place",
+      "zh": "國家鐵道博物館",
+      "en": "National Railway Museum",
+      "ja": "国家鉄道博物館",
+      "pinyin": "Guójiā Tiědào Bówùguǎn"
+    },
+    {
+      "key": "History/國家人權博物館",
+      "kind": "place",
+      "zh": "國家人權博物館",
+      "en": "National Human Rights Museum",
+      "ja": "国家人権博物館",
+      "pinyin": "Guójiā Rénquán Bówùguǎn"
+    },
+    {
+      "key": "History/鶯歌陶瓷老街",
+      "kind": "place",
+      "zh": "鶯歌陶瓷老街",
+      "en": "Yingge Ceramics Old Street",
+      "ja": "鶯歌陶磁器老街",
+      "pinyin": "Yīnggē Táocí Lǎojiē",
+      "romanTw": "Yingge"
+    },
+    {
+      "key": "History/三峽老街",
+      "kind": "place",
+      "zh": "三峽老街",
+      "en": "Sanxia Old Street",
+      "ja": "三峡老街",
+      "pinyin": "Sānxiá Lǎojiē",
+      "romanTw": "Sanhsia"
+    },
+    {
+      "key": "History/石門水庫",
+      "kind": "place",
+      "zh": "石門水庫",
+      "en": "Shimen Reservoir",
+      "ja": "石門ダム",
+      "pinyin": "Shímén Shuǐkù",
+      "romanTw": "Shihmen"
+    },
+    {
+      "key": "History/西螺大橋",
+      "kind": "place",
+      "zh": "西螺大橋",
+      "en": "Xiluo Bridge",
+      "ja": "西螺大橋",
+      "pinyin": "Xīluó Dàqiáo",
+      "romanTw": "Siluo"
+    },
+    {
+      "key": "History/台中州廳",
+      "kind": "place",
+      "zh": "台中州廳",
+      "en": "Taichung Prefectural Hall",
+      "ja": "台中州庁",
+      "pinyin": "Táizhōng Zhōutīng",
+      "romanTw": "Taichung"
+    },
+    {
+      "key": "History/綠島監獄",
+      "kind": "place",
+      "zh": "白色恐怖綠島紀念園區",
+      "en": "Green Island White Terror Memorial Park",
+      "ja": "緑島の白色テロ記念園区",
+      "pinyin": "Báisè Kǒngbù Lǜdǎo Jìniàn Yuánqū"
+    },
+    {
+      "key": "Culture/臺南孔廟",
+      "kind": "place",
+      "zh": "台南孔廟",
+      "en": "Tainan Confucius Temple",
+      "ja": "台南孔子廟",
+      "pinyin": "Táinán Kǒngmiào"
+    },
+    {
+      "key": "Culture/艋舺龍山寺",
+      "kind": "place",
+      "zh": "艋舺龍山寺",
+      "en": "Lungshan Temple (Bangka)",
+      "ja": "艋舺龍山寺",
+      "pinyin": "Měngjiǎ Lóngshānsì",
+      "romanTw": "Lungshan"
+    },
+    {
+      "key": "Culture/新竹都城隍廟",
+      "kind": "place",
+      "zh": "新竹城隍廟",
+      "en": "Hsinchu City God Temple",
+      "ja": "新竹城隍廟",
+      "pinyin": "Xīnzhú Chénghuáng Miào",
+      "romanTw": "Hsinchu"
+    },
+    {
+      "key": "Culture/國立故宮博物院",
+      "kind": "place",
+      "zh": "故宮博物院",
+      "en": "National Palace Museum",
+      "ja": "故宮博物院",
+      "pinyin": "Gùgōng Bówùyuàn"
+    },
+    {
+      "key": "Culture/故宮南院",
+      "kind": "place",
+      "zh": "故宮南院",
+      "en": "National Palace Museum Southern Branch",
+      "ja": "故宮南院",
+      "pinyin": "Gùgōng Nányuàn"
+    },
+    {
+      "key": "Culture/國立臺灣博物館",
+      "kind": "place",
+      "zh": "國立臺灣博物館",
+      "en": "National Taiwan Museum",
+      "ja": "国立台湾博物館",
+      "pinyin": "Guólì Táiwān Bówùguǎn"
+    },
+    {
+      "key": "Culture/國家圖書館",
+      "kind": "place",
+      "zh": "國家圖書館",
+      "en": "National Central Library",
+      "ja": "国家図書館",
+      "pinyin": "Guójiā Túshūguǎn"
+    },
+    {
+      "key": "Culture/兩廳院",
+      "kind": "place",
+      "zh": "國家兩廳院",
+      "en": "National Theater and Concert Hall",
+      "ja": "国家両庁院",
+      "pinyin": "Guójiā Liǎngtīngyuàn"
+    },
+    {
+      "key": "Art/鶯歌陶瓷博物館",
+      "kind": "place",
+      "zh": "鶯歌陶瓷博物館",
+      "en": "Yingge Ceramics Museum",
+      "ja": "鶯歌陶磁博物館",
+      "pinyin": "Yīnggē Táocí Bówùguǎn",
+      "romanTw": "Yingge"
+    },
+    {
+      "key": "Art/西門紅樓",
+      "kind": "place",
+      "zh": "西門紅樓",
+      "en": "The Red House",
+      "ja": "西門紅楼",
+      "pinyin": "Xīmén Hónglóu"
+    },
+    {
+      "key": "Art/金馬賓館當代美術館",
+      "kind": "place",
+      "zh": "金馬賓館當代美術館",
+      "en": "Kinma Guest House Contemporary Art Museum",
+      "ja": "金馬賓館現代美術館",
+      "pinyin": "Jīnmǎ Bīnguǎn Dāngdài Měishùguǎn"
+    },
+    {
+      "key": "Art/新北市美術館",
+      "kind": "place",
+      "zh": "新北市美術館",
+      "en": "New Taipei City Art Museum",
+      "ja": "新北市美術館",
+      "pinyin": "Xīnběi Shì Měishùguǎn"
+    },
+    {
+      "key": "Art/台中國家歌劇院",
+      "kind": "place",
+      "zh": "台中國家歌劇院",
+      "en": "National Taichung Theater",
+      "ja": "台中国家歌劇院",
+      "pinyin": "Táizhōng Guójiā Gējùyuàn",
+      "romanTw": "Taichung"
+    },
+    {
+      "key": "Nature/杉林溪",
+      "kind": "place",
+      "zh": "杉林溪",
+      "en": "Shanlinxi (Sun Link Sea) Forest Area",
+      "ja": "杉林渓",
+      "pinyin": "Shānlínxī",
+      "romanTw": "Sun Link Sea"
+    },
+    {
+      "key": "Lifestyle/桃園機場",
+      "kind": "place",
+      "zh": "桃園國際機場",
+      "en": "Taoyuan International Airport",
+      "ja": "桃園国際空港",
+      "pinyin": "Táoyuán Guójì Jīchǎng"
+    },
+    {
+      "key": "Lifestyle/六福村",
+      "kind": "place",
+      "zh": "六福村主題遊樂園",
+      "en": "Leofoo Village Theme Park",
+      "ja": "六福村テーマパーク",
+      "pinyin": "Liùfúcūn Zhǔtí Yóulèyuán",
+      "romanTw": "Leofoo"
+    },
+    {
+      "key": "Lifestyle/義大世界",
+      "kind": "place",
+      "zh": "義大遊樂世界",
+      "en": "E-DA Theme Park",
+      "ja": "義大テーマパーク",
+      "pinyin": "Yìdà Yóulè Shìjiè",
+      "romanTw": "E-DA"
+    },
+    {
+      "key": "Lifestyle/臺北市立兒童新樂園",
+      "kind": "place",
+      "zh": "台北兒童新樂園",
+      "en": "Taipei Children's Amusement Park",
+      "ja": "台北市立児童新楽園",
+      "pinyin": "Táiběi Értóng Xīn Lèyuán"
+    },
+    {
+      "key": "Society/國立臺灣歷史博物館",
+      "kind": "place",
+      "zh": "國立臺灣歷史博物館",
+      "en": "National Museum of Taiwan History",
+      "ja": "国立台湾歴史博物館",
+      "pinyin": "Guólì Táiwān Lìshǐ Bówùguǎn"
+    }
+  ]
+}
