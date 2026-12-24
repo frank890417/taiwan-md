@@ -6,6 +6,7 @@ image: '/article-images/technology/ptt-taichung-service-desk-sunflower-2014.webp
 imageCredit: '中岑 范姜 / Wikimedia Commons（裁切）'
 imageLicense: 'CC BY-SA 2.0'
 imageSource: 'https://commons.wikimedia.org/wiki/File:2014臺灣太陽花學運期間的批踢踢臺中鄉民服務台_Taichung_Service_Desk_of_BBS_Ptt.cc_during_the_Sunflower_Movement_of_TAIWAN.jpg'
+imageAlt: '2014 年太陽花學運期間，帳篷上掛著手寫「Ptt.cc 臺中鄉民服務台」黃色看板'
 category: 'Technology'
 tags: ['PTT', 'BBS', '網路文化', '鄉民', '數位民主', '社群媒體']
 subcategory: '社群與數位文化'
