@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Education System: Exams Changed Repeatedly, What Changed NTU's Gates Was a Quota Rule"
-description: 'A taxi driver in Sanxia changed his daughter''s high school preference to the school closest to home. Three years later, she got into National Tsing Hua University through a new system where "every high school gets the same small quota." From the 1954 Four-School Joint Recruitment and the exam-free Basic Competence Test, to the three pathways of Star Plan, Application, and Placement, Taiwan''s exams have been reformed several rounds. This article walks through the current system to see which reform actually changed who walks through the school gates, and why cram schools still exist.'
+description: 'A taxi driver in Sanxia changed his daughter''s high school preference to the school closest to home. Three years later, she got into National Tsing Hua University through a new system where "every high school gets the same small quota." Taiwan has repeatedly reformed school admissions, from the four universities that introduced a joint entrance exam in 1954 to high school admission and the three university pathways: Star Recommendation, Application, and Placement. In exam-free high school admissions, Comprehensive Assessment Program results can help rank applicants when applications exceed the available places. This article walks through the current system to see which reform actually changed who walks through the school gates, and why cram schools still exist.'
 date: 2026-03-23
 category: 'Lifestyle'
 tags:
@@ -50,7 +50,7 @@ His daughter, Ma Yi-man, had scored 270 on the Basic Competence Test, enough for
 
 During ninth-grade evening self-study, a teacher told the class: "If your goal on the Basic Competence Test is just to get into Mingde, you don't need to stay for evening study at all[^1]."
 
-Three years of senior high passed with Ma consistently ranking in the top three of her school. She scored 66 percentile levels on the General Scholastic Ability Test and entered the Department of Computer Science at National Tsing Hua University[^1]. That year, Tsing Hua added a new admission channel: every high school could recommend its single best graduate, regardless of the school's reputation, with an equal quota for each.
+Three years of senior high passed with Ma consistently ranking in the top three of her school. She earned a total scaled score of 66 on the General Scholastic Ability Test and entered the Department of Computer Science at National Tsing Hua University[^1]. That year, Tsing Hua added a new admission channel: every high school could recommend its single best graduate, regardless of the school's reputation, with an equal quota for each.
 
 Taiwan has changed its exams many times — Joint College Entrance Examination, Basic Competence Test, Comprehensive Assessment Program, General Scholastic Ability Test — each generation remembers a different name. But what put a Sanxia student into a Tsing Hua classroom was a quota-allocation rule. To understand what this system looks like today, which reform actually changed who walks through the campus gates, and why cram schools persist, we must start from the checkpoints a single child passes through.
 
