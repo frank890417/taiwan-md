@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T02:13:06+08:00",
-    "zhCommitHead": "151db307cf",
+    "lastUpdated": "2026-12-25T02:22:45+08:00",
+    "zhCommitHead": "e631cc111b",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1486,
-        "fresh": 1290,
-        "stale": 18,
+        "fresh": 1291,
+        "stale": 17,
         "metadata_stale": 8,
         "missing": 170,
         "orphan": 0
@@ -54605,8 +54605,8 @@
           "sourceContentHash": "sha256:5327679de7a05b21",
           "sourceBodyHash": "sha256:c2b5945ee247ca89",
           "translatedAt": "2026-12-24T17:16:48.968369+00:00",
-          "translationLastCommit": "f4d41416",
-          "translationLastModified": "2026-12-23T09:36:27+08:00",
+          "translationLastCommit": "e631cc11",
+          "translationLastModified": "2026-12-25T02:13:07+08:00",
           "inferred": false,
           "footnoteDefs": 51,
           "bytes": 61010,
@@ -149699,8 +149699,8 @@
           "sourceContentHash": "sha256:8704ecabc85e7b4a",
           "sourceBodyHash": "sha256:8395245f1c340b2c",
           "translatedAt": "2026-12-24T16:26:12.096360+00:00",
-          "translationLastCommit": "ad662120",
-          "translationLastModified": "2026-11-24T12:24:44+08:00",
+          "translationLastCommit": "e631cc11",
+          "translationLastModified": "2026-12-25T02:13:07+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 66893,
@@ -149763,19 +149763,19 @@
         "vi": {
           "path": "vi/People/tsmc-morris-chang.md",
           "translatedFrom": "People/張忠謀.md",
-          "sourceCommitSha": "f2b48b60c5",
-          "sourceContentHash": "sha256:a6a3cf2441fdbe3c",
-          "sourceBodyHash": "sha256:0b0d1fd6c8d63d0e",
-          "translatedAt": "2026-11-24T11:37:49+08:00",
+          "sourceCommitSha": "872ccdba48",
+          "sourceContentHash": "sha256:8704ecabc85e7b4a",
+          "sourceBodyHash": "sha256:8395245f1c340b2c",
+          "translatedAt": "2026-12-24T18:13:32.691556+00:00",
           "translationLastCommit": "2a415637",
           "translationLastModified": "2026-11-24T12:42:10+08:00",
           "inferred": false,
-          "footnoteDefs": 20,
-          "bytes": 60347,
+          "footnoteDefs": 38,
+          "bytes": 73358,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (38→20)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/tsmc-morris-chang.md",
