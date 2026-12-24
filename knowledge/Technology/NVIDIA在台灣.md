@@ -35,7 +35,7 @@ curationReason: unverified
 ![黃仁勳站在 Computex Taipei 舞台上演講，身穿招牌深色上衣，身後是大型投影螢幕，台下坐滿聽眾](/article-images/technology/computex-jensen-huang-2016.webp)
 _黃仁勳 2016 年在 Computex Taipei 演講。從 2023 年起，他幾乎每年回到這個展，宣布 NVIDIA 最新的 AI 晶片，台下坐著替他做出這些晶片的整條台灣供應鏈。Photo: NVIDIA Taiwan, 2016。_
 
-2025 年 5 月 19 日，台北南港展覽館。黃仁勳穿著他的招牌皮衣站上 Computex 主舞台，身後的巨大背板亮起一面 logo 牆：研揚、智邦、台達電、技嘉、廣達、緯創、緯穎、鴻海、聯發科、台積電、聯電……一個接一個，最後定格成 55 家台灣公司的標誌[^6]。連同會場感謝影片，被點名的台廠合計達 122 家[^6]。
+2025 年 5 月 19 日，台北流行音樂中心。黃仁勳穿著他的招牌皮衣站上 Computex 主題演講的舞台，身後的巨大背板亮起一面 logo 牆：研揚、智邦、台達電、技嘉、廣達、緯創、緯穎、鴻海、聯發科、台積電、聯電……一個接一個，最後定格成 55 家台灣公司的標誌[^6]。連同會場感謝影片，被點名的台廠合計達 122 家[^6]。
 
 那是台灣人第一次「看見」自己整座產業，被一間美國公司，一次點完名。
 
@@ -229,6 +229,8 @@ NVIDIA 自己呢？綠色和平給它的評級是 F 級。報告寫道，NVIDIA�
 
 ![台北南港展覽館 Computex 展場，寬闊走道兩側排滿資訊廠商攤位、人潮聚集](/article-images/technology/computex-nangang-floor-2015.webp)
 _台北南港展覽館的 Computex 展場。每年六月，全世界的買家湧進這座館，為的是台灣這條供應鏈做出來的東西——離不開它的，從來不只台灣一個。Photo: NVIDIA Taiwan, CC BY 2.0。_
+
+COMPUTEX 那一週的台北，看得見這種牽連。2025 年展期，NVIDIA 在台北辦了自家 AI 大會的台北場 GTC Taipei[^75]，2026 年 6 月又辦了一次，跟聖荷西、柏林、華盛頓特區並列當年的四站[^76]。6 月 1 日晚上，它在台北一家餐廳替韓國夥伴辦了一場晚宴，三星電子、SK 海力士、LG 和 Naver 都有高層到場，這是它頭一次在 COMPUTEX 期間專為韓國夥伴辦活動[^77]。Vera Rubin 要用的 HBM4 記憶體，由三星、SK 海力士和美光供應[^77]，一家美國公司和它的韓國供應商，約在台北吃飯。
 
 這就是「矽盾」的概念：台灣掌握了全世界都需要的晶片，於是這份不可取代性，成了一層保護。但矽盾從來是雙面的。它既是護身符，也是綁在島上的火藥庫。學界把這兩面叫「矽盾」（Silicon Shield）與「矽陷阱」（Silicon Trap）：同一份集中度，可以嚇阻侵略，也可以反過來成為侵略的誘因或單點故障[^55]。
 
@@ -439,3 +441,9 @@ _台北南港展覽館的 Computex 展場。每年六月，全世界的買家湧
 [^73]: [中央社 — 北士科都審](https://www.cna.com.tw/news/afe/202612030153.aspx) — 2026 年 12 月 3 日都審通過地下連續壁，預估 2027 年動工
 
 [^74]: [科技新報 — 台積電用電](https://technews.tw/2026/08/24/tsmc-global-power-consumption-climbs-2025-28-8-billion-kwh-10-percent-taiwan-annual-total/) — 2025 年全球用電 287.7 億度，台灣廠區約 258 億度約占全台 9.1%
+
+[^75]: [NVIDIA GTC Taipei at COMPUTEX 2025](https://www.nvidia.com/es-la/events/computex/) — NVIDIA 官方活動頁，列出 2025 年 5 月 19 日至 21 日的場次，並說明數千名與會者參加了 GTC Taipei；同頁載主題演講地點為 Taipei Music Center。
+
+[^76]: [NVIDIA GTC Events](https://www.nvidia.com/gtc/events/) — NVIDIA 官方大會列表，2026 年的場次為聖荷西、Taipei at COMPUTEX、柏林與華盛頓特區。
+
+[^77]: [The Korea Times：Korean tech leaders discuss cooperation with Nvidia at COMPUTEX 2026](https://www.koreatimes.co.kr/business/companies/20260601/korean-tech-leaders-discuss-cooperation-with-nvidia-at-computex-2026) — 2026 年 6 月 1 日報導 Korea Partner Night 晚宴的出席者、首次專為韓國夥伴舉辦，以及 HBM4 的三家供應商。

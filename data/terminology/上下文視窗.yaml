@@ -1,0 +1,34 @@
+id: '上下文視窗'
+category: tech
+subcategory: 人工智慧
+fork_type: C
+
+display:
+  taiwan: '上下文視窗'
+  china: '上下文窗口'
+
+english: 'context window'
+
+etymology:
+  origin: '語言模型一次能讀進去的內容長度，通常以 token 計算。'
+  taiwan_path: 'Claude 的繁體中文文件寫「上下文視窗」，Google Cloud 的繁體中文文件則寫「脈絡窗口」，同頁也出現「脈絡視窗」。樂詞網尚未收錄這個詞。'
+  china_path: 'Claude 的簡體中文文件與中國信息通信研究院的報告都寫「上下文窗口」。'
+  fork_cause: 'window 在台灣的資訊用語譯「視窗」，中國譯「窗口」。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣的譯名還沒定下來，Google Cloud 的繁體中文文件多寫「脈絡窗口」。'
+
+status: 'emerging'
+
+notes: ''
+
+sources:
+  - 'Claude 文件（繁體中文）：上下文視窗，https://docs.anthropic.com/zh-TW/docs/build-with-claude/context-windows'
+  - 'Claude 文件（簡體中文），https://docs.anthropic.com/zh-CN/docs/build-with-claude/context-windows'
+  - 'Google Cloud 文件（繁體中文）：長脈絡，https://docs.cloud.google.com/vertex-ai/generative-ai/docs/long-context?hl=zh-tw'
+  - '中國信息通信研究院《大模型推理優化關鍵技術及應用實踐研究報告（2026 年）》（簡體原文），https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260415615308750699.pdf'
+
+added: '2026-12-24'
+updated: '2026-12-24'

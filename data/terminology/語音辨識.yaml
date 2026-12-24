@@ -1,0 +1,32 @@
+id: '語音辨識'
+category: tech
+subcategory: 人工智慧
+fork_type: B
+
+display:
+  taiwan: '語音辨識'
+  china: '語音識別'
+
+english: 'speech recognition'
+
+etymology:
+  origin: '讓電腦把人聲轉成文字的技術，recognition 有「辨識」「識別」兩種譯法。'
+  taiwan_path: '樂詞網的聲學、電機工程、圖書館學與資訊科學名詞收「語音辨識」，電子計算機名詞收「話音辨識」，機械工程名詞則收「語音識別」。'
+  china_path: '中國國務院 2017 年的人工智慧規劃寫「語音識別」。'
+  fork_cause: '跟「辨識／識別」是同一組分歧，人臉、圖像、指紋等詞都有同樣的對應。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣機械工程名詞也收「語音識別」。'
+
+status: 'stable'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：speech recognition，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=speech+recognition'
+  - '中國國務院《新一代人工智能發展規劃》（2017，簡體原文），https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm'
+
+added: '2026-12-24'
+updated: '2026-12-24'
