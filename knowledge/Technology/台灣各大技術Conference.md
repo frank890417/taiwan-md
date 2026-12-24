@@ -2,6 +2,10 @@
 title: '台灣各大技術Conference：辦完這一屆，誰來接下一屆'
 description: '2026 年 6 月，第九屆 DevOpsDays Taipei 閉幕隔天清晨 4 點 15 分，共同組織者陳正瑋醒了過來，動筆寫感謝文。台灣的技術年會多半由下班後的志工撐著：COSCUP 從兩個月籌出來的兩百人聚會長到免報名入場，MOPCON 第一任總召在第二屆就說想從位子上下來，HITCON 的元老把「傳承」列為最大的課題，SITCON 把總召交給大一學生。這篇寫八個年會怎麼開始、錢從哪裡來，以及位子怎麼交出去。'
 date: 2026-12-25
+image: '/article-images/technology/coscup-2012-lanyards-setup.webp'
+imageCredit: 'Zero 日落 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:COSCUP_2012_%E5%A0%B4%E4%BD%88_(7871244796).jpg'
 category: 'Technology'
 tags:
   [
@@ -43,6 +47,9 @@ rationale:
 COSCUP（開源人年會）的開頭，留在 2009 年一篇官方部落格文章裡。寫的人是當年剛接手的總召集人。幾個朋友看了軟體自由協會主辦的 ICOS 2006 研討會之後，約在台大附近的魯米爺咖啡，談怎麼補上一場社群的研討會[^4]。
 
 接下來是「乃特大奔波、Pofeng 慷慨解囊、KC 和我跑腿」，兩個月內在台大體育館辦成了 COSCUP 2006，來了近兩百人[^4]。文章裡的人多半只留網路暱稱，誰出錢、誰跑腿倒是寫得清清楚楚。
+
+![講者站在教室前方，台下坐滿聽眾](/article-images/technology/coscup-2006-session.webp)
+_2006 年 10 月 28 日，COSCUP 2006 的議程現場。Photo: [Alan Sung / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:COSCUP%5F2006%5FIMG%5F7861%5F(281386739).jpg), CC BY 2.0_
 
 第二年他們和 ICOS 合辦，COSCUP 排社群的議程，ICOS 排產官學研的議程，場務與財務由 ICOS 的團隊打理。依這篇文章的說法，會後乃特大和軟體自由協會決裂。2008 年 COSCUP 改成廣邀各地社群一起辦，KaLug、Study Area、MozTW、TWJUG 等社群都加入，會場搬到 238 席的台大應用力學研究所國際會議廳，還是有社群的朋友報不到名[^4]。
 
@@ -132,6 +139,9 @@ PyCon Taiwan 的主席換得早。yyc 在 2012 年、2013 年連任兩屆，第�
 ## 疫情打斷的那幾年
 
 疫情來的時候，年會都得決定要不要見面，答案各不相同。
+
+![俯瞰階梯式會議廳，座位上坐著許多參加者，講者站在台上的大螢幕旁](/article-images/technology/sitcon-2020-main-hall.webp)
+_2020 年 8 月 8 日，SITCON 2020 在中央研究院人文社會科學館國際會議廳。Photo: [Vagabond / SITCON / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SITCON%5F2020%5F-%5FR0%5F%E6%9C%83%E8%AD%B0%E5%BB%B3%5F-%5F001.jpg), CC BY-SA 2.0_
 
 COSCUP 2020 開了實體場，入場要填健康聲明表、量體溫、全程戴口罩[^22]。2021 年 5 月疫情升溫，總召們討論之後決定全程線上。一位報名場務組的志工寫道，線上不需要場地，「場務組的人數也因此驟減」，自己因為對直播串流有興趣，轉到製播組，職稱是助理。這篇心得寫到最大的不同，是「我開始敢在會議中講話了」[^43]。HITCON 2021 則延到 11 月，實體與線上並行[^44]。PyCon Taiwan 2020 年第一次移到台南，隔年變成第一次全線上[^11]。
 
