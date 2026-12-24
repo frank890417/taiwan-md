@@ -2,6 +2,10 @@
 title: 'Ray：嫌過台灣像一群 NPC，鏡頭前還是說自己來自台灣'
 description: '2023 年 7 月，淡江中學的學生 Ray 在日本便利商店前認出美國實況主 Kai Cenat，從此走進美國直播圈。他在 GQ 影片裡亮出護照與維力炸醬麵，被網友封為「最強外交官」，三個月後又在美國節目上說台灣人像 NPC。這篇寫一個許多人想當成國家代表的年輕人，怎麼在直播裡一次次改寫自己對家鄉的說法。'
 date: 2026-03-23
+image: '/article-images/people/tamkang-senior-high-school.webp'
+imageCredit: 'Wei-Te Wong / Wikimedia Commons'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:Tamkang_Senior_High_School.jpg'
 category: 'People'
 tags:
   [
@@ -37,6 +41,9 @@ curation: incubating
 
 Ray 生於 2005 年 10 月 31 日[^4]。他從幼兒園一路讀到高中，都在淡水的淡江中學。中文姓名許宸睿，是 2026 年 7 月有網友翻出畢業照之後，才在新聞裡傳開的[^5]。
 
+![土黃色牆面、紅瓦屋頂的淡江中學體育館，門前有石階與紅磚花圃](/article-images/people/tamkang-high-school-gymnasium.webp)
+_淡水的淡江中學體育館，攝於 2024 年 8 月。Photo: [阿道 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E6%B7%A1%E6%B1%9F%E4%B8%AD%E5%AD%B8%E9%AB%94%E8%82%B2%E9%A4%A8%5F20240822.jpg), CC BY-SA 4.0_
+
 三立新聞網在他畢業那年問過學校老師。老師記得他人緣不錯，擅長運動，是籃球校隊的成員，用「陽光暖男」形容很合適。至於他在網路上的名氣，老師坦言「不知道他在網路世界這麼紅，滿意外的」[^6]。
 
 同一位老師說，Ray 的英文在班上大概中上，沒有特別突出，可能是為了看實況自己學的。Ray 自己給過另一個答案。他在 GQ 的影片裡說，學英文的方法是週一到週五上課，週末泡在遊戲《俠盜獵車手》裡，「我所有髒話都是在那學到的」[^7]。
@@ -49,6 +56,9 @@ Ray 生於 2005 年 10 月 31 日[^4]。他從幼兒園一路讀到高中，都�
 ## Kai 飛了十九個小時，來看一場高中畢業典禮
 
 換 Kai 來台灣，起因是一個跟粉絲的約定：影片超過 50 萬個讚，他就飛來找 Ray。門檻很快就過了，2024 年 2 月 28 日，他出現在西門町和信義區，也喝了青草茶[^10]。Ray 也帶他回自己家，兩個人在家裡直播[^4]。
+
+![戴黑白編織帽的 Kai Cenat 坐在木椅上，手扶著麥克風](/article-images/people/kai-cenat-2023.webp)
+_美國實況主 Kai Cenat 受訪的影片畫面，2023 年 12 月。Photo: [MILLION DOLLAZ WORTH OF GAME / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kai%5FCenat%5F2023.jpg), CC BY 3.0_
 
 那時英文媒體還得向讀者解釋 Ray 是誰，The SportsRush 寫，他起初看起來就是一個想跟 Kai 拍張照的粉絲，自己的 Twitch 頻道有 33 萬多人追蹤[^11]。到了 6 月，《自由時報》記下的數字已經是 70.4 萬[^3]。
 
@@ -109,6 +119,9 @@ Kai 也在直播裡回應，說要讓 Ray 真正恢復原廠設定，「他得�
 
 2026 年 7 月，Ray 和朋友在寧夏夜市直播，聊天室跳出一句「你們這些假中國人」。他回：「我們根本不是中國人，我們是台灣人，不要這樣說，兩者是不一樣的東西。」同行的台裔直播主 Joey Kao 也被問到國籍，Ray 替他回答，說 Joey 不想搞砸在中國的機會，「他有公關包袱」[^28]。
 
+![寫著「寧夏觀光夜」與英文名稱的紅色直立招牌，後方是傍晚濕漉漉的街道與店家](/article-images/people/ningxia-road-night-market.webp)
+_台北寧夏夜市的招牌，攝於 2026 年 6 月。Photo: [Jonashtand / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:202608%5FNingxia%5FRoad%5FNight%5FMarket%5F01.jpg), CC BY-SA 4.0_
+
 12 月，美國網紅 IShowSpeed 第二次到中國直播，Ray 在直播裡說，觀眾不可能在台灣看到這個人，因為他在中國拿了那麼多錢：「你如果看到 Speed 在台灣，他在中國的合作全沒了！」[^29]
 
 同一個月，他在直播中到女實況主 Kaise 的聊天室問她是不是台灣人，對方用中文說自己是「加拿大國籍的中國人」。Ray 關掉視窗，爆了粗口，說：「如果你是那裡來的，就待在那裡。」Kaise 接著開玩笑自稱是中國派來的間諜，還向他打招呼，但他已經關掉視窗，沒有聽到。有網友批評，Ray 的行為「不代表台灣人」[^30]。
@@ -159,6 +172,9 @@ Ray 的回應分成兩半。他說如果對方覺得不適，他願意道歉，�
 ## 回到同一家 7-Eleven
 
 在那之前，10 月 1 日，Ray 在 X 上宣布離開 Clover Boys，那是與 Kai 關係密切的實況主團體。他先寫 Bye Clover，約半小時後補上一句「Officially left clover」。他沒有說要停止實況[^52]。
+
+![東京一家 7-Eleven 的正面，停車場裡停著一輛銀色小車與幾台腳踏車](/article-images/people/tokyo-katsushika-7-eleven.webp)
+_東京葛飾區東立石的一家 7-Eleven，攝於 2016 年 8 月。這是示意照片，不是文中直播的畫面。Photo: [LERK / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:7-Eleven%5Fstore%5FKatsushika-Higashi-tateishi-1chome%5Fshop%5FTokyo%5FJapan%5F20160831%5F170858.jpg), CC BY-SA 4.0_
 
 美國時間 10 月 21 日晚上，他和 Kai 開始一場名為「Returning to Japan w/ Ray」的直播，回到東京那家 7-Eleven，把當年的相遇重演一遍。Kai 問他從哪裡來，Ray 的回答跟第一次一樣：Taiwan。兩個人在同一個位置，重拍了第一張合照[^53]。
 
