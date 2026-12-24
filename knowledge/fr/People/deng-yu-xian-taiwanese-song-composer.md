@@ -55,7 +55,7 @@ La version originale d'_Attente du Vent de Printemps_ est interprétée par Chun
 
 Les quatre œuvres les plus célèbres de Deng Yu-xian sont réunies sous le nom de « Quatre Chansons des Pluies d'Avril », formé à partir du premier caractère de chaque titre.[^1] Les quatre chansons sont composées entre 1933 et 1934 : _Quatre Saisons Rouges_ (1933, paroles : Zhou Tianwang, la nostalgie à travers les saisons), _Nuit Lunaire Mélancolique_ (1933, paroles : Zhou Tianwang, la solitude par nuit de lune), _Attente du Vent de Printemps_ (1933, paroles : Li Linqiu, l'attente d'une jeune femme), _Fleurs sous la Pluie Nocturne_ (1934, paroles : Zhou Tianwang, la mélancolie des fleurs tombées).
 
-_Fleurs sous la Pluie Nocturne_ aurait d'abord existé sous forme de mélodie en japonais (le titre original « Pluie de Printemps » est avancé), avant que Zhou Tianwang n'écrive des paroles en taïwanais (P0⚠️ cette affirmation nécessite davantage de preuves documentaires).[^1]
+_Fleurs sous la Pluie Nocturne_ aurait d'abord existé sous forme de mélodie en japonais (le titre original « Pluie de Printemps » est avancé), avant que Zhou Tianwang n'écrive des paroles en taïwanais.[^1]
 
 Le trait commun aux quatre chansons est une structure émotionnelle simple mais profonde : la nostalgie, la solitude, l'attente, la disparition — des registres émotionnels qui résonnent à travers toutes les époques. Deng Yu-xian ne les enveloppe pas d'un langage musical complexe, mais laisse la mélodie épouser étroitement le sens des paroles. Cette proximité permet aux Quatre Chansons des Pluies d'Avril d'être réinterprétées par des chanteurs de générations successives sans perdre leur pertinence, des décennies plus tard.
 

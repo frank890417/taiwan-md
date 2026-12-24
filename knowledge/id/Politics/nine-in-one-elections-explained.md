@@ -134,7 +134,7 @@ Pola sembilan-bertiga ini tampak alami, namun di baliknya terdapat banyak ketega
 
 Pada peningkatan status lima kota besar 2010, efek samping ini terjadi secara massal pertama kali, posisi kepala desa terpilih rakyat dari lima desa pegunungan (Wulai, Heping, Namaxia, Taoyuan, Maolin) dengan demikian hilang. Dewan Legislatif pada Januari 2014 melalui amandemen Undang-Undang Sistem Lokal, menciptakan jabatan baru "Kepala Distrik Pegunungan Orang Asli Kota Langsung di Bawah Pusat" sebagai penyelamatan. Pada Desember tahun yang sama saat Taoyuan naik status, Desa Fuxing langsung menerapkan sistem baru, tanpa melewati tahap camat pejabat.
 
-Namun posisi bupati/wali kota/kepala distrik di dataran rendah yang terpilih rakyat hingga kini tetap hilang akibat peningkatan status — masalah struktural ini belum mendapat penyelamatan umum [^10].
+
 
 ### Anggota DPRD Kota Langsung di Bawah Pusat vs Anggota Dewan Legislatif: Divergensi Sistem
 
@@ -233,7 +233,6 @@ _v1.0 | 2026-05-27 | Lahir dari directive Jhe Yu "bantu saya masukkan semua arti
 
 [^9]: [Pasal 83-2 Undang-Undang Sistem Lokal — Basis Data Peraturan Nasional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Ketentuan distrik suku asli pegunungan kota langsung ada di Pasal 83-2 hingga 83-8; proses reformasi lima desa pegunungan 2010 dan pembacaan ketiga 14 Januari 2014, lihat [surat kabar Kementerian Dalam Negeri](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585)
 
-[^10]: [The Reporter — Pemilihan Langsung yang Hilang Pasca-Peningkatan Status](https://www.twreporter.org/) — Analisis efek samping peningkatan status (tautan laporan spesifik akan ditambahkan)
 
 [^11]: [Menyesuaikan Kenaikan Gaji Militer/Pegawai Negeri/Guru! Kementerian Dalam Negeri Meningkatkan Biaya Bantuan Asisten Anggota DPRD dan Kepala Desa/Kelurahan Berlaku 1 Juli, Kenaikan 4% Lagi 1 Januari Tahun Depan — Kementerian Dalam Negeri](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Surat kabar Biro Administrasi Pemerintahan Kementerian Dalam Negeri 16 Juli 2026, biaya bantuan urusan kepala desa/kelurahan mulai 1 Juli 2026 dinaikkan dari NT$50.000 per bulan menjadi NT$54.000, daerah suku asli dari NT$60.000 menjadi NT$64.800.
 

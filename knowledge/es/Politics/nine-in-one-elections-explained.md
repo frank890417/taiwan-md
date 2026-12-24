@@ -138,7 +138,7 @@ El «ascenso» es el concepto central de la gobernanza urbana taiwanesa — de c
 
 En la creación de los cinco municipios especiales de 2010, este efecto secundario ocurrió por primera vez a gran escala: los cinco townships indígenas de montaña (Wulai, Heping, Namasia, Taoyuan, Maolin) perdieron la elección popular de sus jefes. El Yuan Legislativo en enero de 2014, mediante enmienda a la _Ley del Sistema Local_, creó el cargo de «jefe de distrito indígena de montaña de municipio especial» como remedio. En diciembre del mismo año, el ascenso de Taoyuan aplicó directamente el nuevo sistema al distrito de Fuxing, sin pasar por la etapa de jefe de distrito designado.
 
-Pero el estatus electo de los alcaldes de township/ciudad condal en zonas de llanura sigue perdiéndose por el ascenso — este problema estructural aún no tiene remedio generalizado [^10].
+
 
 ### Divergencia institucional: concejal de municipio especial vs. legislador
 
@@ -233,7 +233,6 @@ Entrada principal de curación de infraestructura democrática: [Hub Político (
 
 [^9]: [Artículo 83-2 de la Ley del Sistema Local — Base de Datos Nacional de Leyes](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Disposiciones sobre distritos indígenas de montaña de municipio especial en artículos 83-2 a 83-8; proceso de reorganización de cinco townships indígenas de montaña en 2010 y aprobación en tercera lectura el 14 de enero de 2014, ver [comunicado del Ministerio del Interior](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585)
 
-[^10]: [The Reporter — La pérdida de elección popular tras el ascenso](https://www.twreporter.org/) — Análisis de efectos secundarios del ascenso (enlace a reportaje concreto pendiente)
 
 [^11]: [¡Ajuste salarial coordinado con militares, funcionarios y docentes! Ministerio del Interior aumenta subsidios de asistentes de concejales y jefes de aldea/barrio desde el 1/7, nuevo aumento del 4% el 1 de enero del próximo año — Ministerio del Interior](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Comunicado de prensa del Departamento de Asuntos Civiles del Ministerio del Interior del 16 de julio de 2026: subsidio para asuntos de jefe de aldea/barrio pasa de NT$50.000 a NT$54.000 mensuales desde el 1 de julio de 2026; en zonas indígenas de NT$60.000 a NT$64.800.
 

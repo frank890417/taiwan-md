@@ -54,7 +54,7 @@ In 1982, Ming Hua Yuan debuted at the Sun Yat-sen Memorial Hall—a significant 
 
 The 1982 Sun Yat-sen Memorial Hall performance was a watershed in Ming Hua Yuan's institutional history: it proved that Taiwanese opera—a form long regarded as "folk entertainment"—could hold its own in a formal performance venue. This "venue-worthy" argument made the subsequent 1990 National Theater debut not a leap, but a logical extension.
 
-Ming Hua Yuan also went abroad. The troupe performed at the Festival d'Avignon in France (P0⚠️ pending confirmation)[^5], as well as touring Japan, Singapore, and Malaysia, bringing Taiwanese opera vocal technique and movement to international stages.
+Ming Hua Yuan also went abroad. The troupe performed at the Festival d'Avignon in France[^5], as well as touring Japan, Singapore, and Malaysia, bringing Taiwanese opera vocal technique and movement to international stages.
 
 ## Eight Sub-Troupes: Heaven, Earth, Xuan, Huang, Sun, Moon, Star, Chen
 

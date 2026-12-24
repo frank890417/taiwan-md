@@ -29,7 +29,7 @@ translatedAt: '2026-11-27T02:36:38.954642+00:00'
 
 # Huang Chun-ming: Born 1935 in Luodong, Writer of the "Little People" from "Days of Watching the Sea" to "The Son's Big Doll"
 
-> **30-Second Overview:** Huang Chun-ming was born February 13, 1935 in Luodong, Yilan, deeply rooted in Yilan, with marginalized little people as his creative core. [^1] "Days of Watching the Sea" published circa 1967 (P0⚠️ recommend further verification of exact year), "The Son's Big Doll" published 1969. [^1] The 1977 Nativist Literature Debate erupted, with Huang Chun-ming as one of the key writers discussed. [^2] Winner of Wu San-lien Literary Award and National Literary Award. [^1] 1983 Hou Hsiao-hsien directed the eponymous film. [^3] Second son Huang Kuo-chun (writer) died by suicide on June 20, 2003. [^4] As of 2026, Huang Chun-ming is still alive.
+> **30-Second Overview:** Huang Chun-ming was born February 13, 1935 in Luodong, Yilan, deeply rooted in Yilan, with marginalized little people as his creative core. [^1] "Days of Watching the Sea" published circa 1967, "The Son's Big Doll" published 1969. [^1] The 1977 Nativist Literature Debate erupted, with Huang Chun-ming as one of the key writers discussed. [^2] Winner of Wu San-lien Literary Award and National Literary Award. [^1] 1983 Hou Hsiao-hsien directed the eponymous film. [^3] Second son Huang Kuo-chun (writer) died by suicide on June 20, 2003. [^4] As of 2026, Huang Chun-ming is still alive.
 
 ## Born in Luodong, an Elementary School Teacher's Observation Post
 

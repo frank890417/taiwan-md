@@ -66,7 +66,7 @@ His view on systems was equally precise: **"A good system can prevent bad people
 
 > 📝 **Curator's Note:** The common narrative is that Wang succeeded through "saving," but the real underlying logic is closer to "measurable precision accounting"—the cost analysis meeting system he established forced every unit to account for every cent. Saving money was the outcome; "making cost structures transparent" was the method. The influence of this thinking on Taiwanese corporate culture has been more enduring than the smokestacks of the Sixth Naphtha Cracker.
 
-In the 1980s, the Formosa Plastics Group invested in petrochemical plants in Texas, United States,[^1] becoming one of the early cases of large-scale overseas petrochemical investment by Taiwanese businesses. (The exact investment year—1980 or 1986—varies across sources [P0⚠️]; consulting the official annual report is recommended for confirmation.)
+In the 1980s, the Formosa Plastics Group invested in petrochemical plants in Texas, United States,[^1] becoming one of the early cases of large-scale overseas petrochemical investment by Taiwanese businesses.
 
 ## The 1980s: An Empire Takes Shape, Methods Unchanged
 

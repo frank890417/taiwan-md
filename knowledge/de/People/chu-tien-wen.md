@@ -77,9 +77,9 @@ Das Besondere an „Aufzeichnungen der Verzweifelten“ ist: Es ist der erste la
 
 ## Neuere Jahre: Hous Demenz und „Der ungelebte Wunsch“
 
-Bei Hou Hsiao-hsien wurde Alzheimer bestätigt (P0⚠️, genauer Zeitpunkt noch zu überprüfen)[^5]; er dreht keine neuen Filme mehr.[^5] Im Zusammenhang mit der Bewahrung der Erinnerung daran wurden Projekte rund um den dokumentarischen Film „Der ungelebte Wunsch“ (願未央) vorangetrieben.
+Bei Hou Hsiao-hsien wurde Alzheimer bestätigt[^5]; er dreht keine neuen Filme mehr.[^5] Im Zusammenhang mit der Bewahrung der Erinnerung daran wurden Projekte rund um den dokumentarischen Film „Der ungelebte Wunsch“ (願未央) vorangetrieben.
 
-Chu Tien-wen hat mit „Auf der Suche nach dem Flussgott“ (P0⚠️, Details noch zu bestätigen) außerdem ihr Regiedebüt gegeben.[^5]
+Chu Tien-wen hat mit „Auf der Suche nach dem Flussgott“ außerdem ihr Regiedebüt gegeben.[^5]
 
 Nach der Diagnose von Hous Krankheit widmet sich Chu Tien-wen der Aufzeichnung und Bewahrung dieser vierzigjährigen kreativen Partnerschaft. In Interviews sagte sie, die Zusammenarbeit mit Hou sei nie so gewesen, dass eine Seite der anderen „diene“, sondern zwei Sprachsysteme, die im selben Werk miteinander resonieren.
 

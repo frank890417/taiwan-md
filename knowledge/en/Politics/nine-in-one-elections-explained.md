@@ -138,7 +138,7 @@ The Nine-in-One configuration appears natural, but behind it lie multiple struct
 
 This side effect occurred at scale for the first time in the 2010 five special municipalities upgrade, when five mountain indigenous townships (Wulai, Heping, Namasia, Taoyuan, Maolin) lost their directly elected township chiefs. The Legislative Yuan remedied this in January 2014 via the _Local Government Act_ amendment, creating the "Special Municipality Mountain Indigenous District Chief" position. When Taoyuan upgraded in December that year, Fuxing Township directly applied the new system, skipping the appointed district chief phase entirely.
 
-But the directly elected status of plains township/city chiefs is still lost upon upgrade — this structural problem has yet to gain a universal remedy [^10].
+
 
 ### Special Municipality Councilors vs. Legislators: Institutional Divergence
 
@@ -233,7 +233,6 @@ Democratic infrastructure curation hub: [Politics Hub](/politics)
 
 [^9]: [Local Government Act Article 83-2 — National Law Database](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Special Municipality Mountain Indigenous District provisions in Articles 83-2 to 83-8; 2010 five mountain township restructuring and January 14, 2014 third reading process, see [Ministry of the Interior Press Release](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585)
 
-[^10]: [The Reporter — Lost Direct Elections After Upgrade](https://www.twreporter.org/) — Upgrade side-effect analysis (specific report link pending)
 
 [^11]: [In Line with Military/Public/Teacher Pay Raise! Ministry of the Interior Raises Councilor Assistants and Village/Neighborhood Chief Subsidies Effective 7/1, Further 4% Increase Next New Year's Day — Ministry of the Interior](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Ministry of the Interior Department of Civil Affairs July 16, 2026 press release: village/neighborhood chief monthly subsidy raised from NT$50,000 to NT$54,000 effective July 1, 2026; indigenous areas from NT$60,000 to NT$64,800.
 

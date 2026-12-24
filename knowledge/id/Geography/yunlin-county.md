@@ -65,7 +65,7 @@ Topografinya terbagi menjadi tiga bagian:
 
 Dataran aluvial Sungai Zhuo membentang dari timur ke barat, melalui Douliu, Dounan, Hupo, Xiluo, Lunbei, dan Mailiao. Lapisan tanah liat tebal dan kaya mineral. Area ini adalah zona produksi optimal beras Penglai yang dikonfirmasi oleh percobaan pertanian era pendudukan Jepang; pada tahun 1932 (Tahun ke-7 Showa), hasil panen beras Penglai di sekitar Xiluo, Yunlin sudah termasuk lumbung padi utama di seluruh Taiwan[^9]. Dataran aluvial Sungai Beigang membentang dari Beigang menuju Shuilin, Yuanzhang, dan Kouhu. Tanah lempung berpasir cenderung lebih tipis, cocok untuk menanam kacang tanah dan sereal biasa[^7]. Lebih jauh ke timur, hingga GuKeng dan Linnei, terdapat daerah perbukitan dengan ketinggian 200 hingga 800 meter di atas permukaan laut; iklimnya sejuk, menjadikannya lokasi yang dipilih oleh pendudukan Jepang untuk pengembangan kopi pada tahun 1930-an[^10].
 
-Bagian keempat adalah buatan manusia. Teluk Mailiao mulai reklamasi sejak tahun 1991, dan tahap pertama selesai pada tahun 1998, menghasilkan lahan seluas sekitar 2.255 hektar; jika termasuk fasilitas pelabuhan, total luasnya mencapai 2.603 hektar[^5].⚠️ Klaim "3.400 hektar" yang tertulis di Tahap 0 tidak memiliki sumber yang dapat dipercaya. Pemerintah Kabupaten Yunlin dan data publik Formosa Plastics secara konsisten mencantumkan dua angka: 2.255 / 2.603, dan koreksi ini sangat penting karena lautan itu tidak ada tiga puluh tahun lalu.
+Bagian keempat adalah buatan manusia. Teluk Mailiao mulai reklamasi sejak tahun 1991, dan tahap pertama selesai pada tahun 1998, menghasilkan lahan seluas sekitar 2.255 hektar; Pemerintah Kabupaten Yunlin dan data publik Formosa Plastics secara konsisten mencantumkan dua angka: 2.255 / 2.603, dan koreksi ini sangat penting karena lautan itu tidak ada tiga puluh tahun lalu.
 
 Secara administratif terdapat 20 kota/distrik: 1 kota di bawah yurisdiksi kabupaten (Douliu) ditambah 4 distrik (Dounan, Hupo, Xiluo, Beigang) dan 15 desa. Ibu kota kabupaten berada di Douliu, sementara distrik dengan populasi terbanyak adalah Hupo, dengan total populasi 648.459 jiwa (statistik rumah tangga April 2026)[^7].
 
@@ -99,7 +99,7 @@ Perbedaan sama Mazu Dajia harus dibedain. Kuil Zhenlan Dajia awal bulan ke-3 kal
 
 ⚠️ Sini harus betulin kesalahan umum.
 
-1887 (Guangxu ke-13), Taiwan jadi provinsi tahun yang sama, Yunlin dari Kabupaten Changhua dipisah jadi kabupaten sendiri. Tapi ibu kotanya **bukan Douliu, tapi Linpipu** (sekarang Kecamatan Zhushan, Kabupaten Nantou)[^2]. Tahap 0 tulis "1887 Yunlin bangun ibu kota di Douliu" itu salah. 1893 (Guangxu ke-19) ibu kota baru pindah ke Bao Douliu (sekarang Kota Douliu), sejak itu tidak berubah lagi.
+1887 (Guangxu ke-13), Taiwan jadi provinsi tahun yang sama, Yunlin dari Kabupaten Changhua dipisah jadi kabupaten sendiri. Tapi ibu kotanya **bukan Douliu, tapi Linpipu** (sekarang Kecamatan Zhushan, Kabupaten Nantou)[^2]. 1893 (Guangxu ke-19) ibu kota baru pindah ke Bao Douliu (sekarang Kota Douliu), sejak itu tidak berubah lagi.
 
 Kenapa ibu kota Yunlin paling awal di wilayah yang sekarang milik Nantou? Karena Dinasti Qing bangun kabupaten nganggap "Linpipu" simpul transportasi: di hulu Sungai Qingshui, nyambung Dataran Changhua dan Pegunungan Tengah, kunci kontrol daerah pegunungan tengah. 1893 pindah ibu kota karena Linpipu terlalu terpencil, konsentrasi penduduk kecepatan nggak ngejar, Douliu jadi pilihan kedua saat itu. Enam tahun kantor kabupaten Yunlin di gunung, ini ciri logika administrasi Qing: dulu lihat strategis, baru lihat penduduk.
 
@@ -111,7 +111,7 @@ Sejarah bangun kabupaten ini artinya: Yunlin dari dulu bukan kabupaten "bersejar
 
 ## Tahun Cerobong Pertama Nyala: Kekaisaran Gula Era Pendudukan Jepang di Dataran Yunlin Bangun 400 Kilometer Rel
 
-1909. Tahun ini harus dijelasin. ⚠️ Tahap 0 tulis "1908 Pabrik Gula Huwei didirikan", tapi 1908 adalah tahun Perusahaan Gula Dai-Nippon mulai rencana bisnis, benar-benar cerobong pertama nyala, mulai giling tebu bikin gula adalah 1909[^3]. Nulis artikel pakai 1909 sebagai titik awal operasi Pabrik Gula Huwei, hindari kontroversi tiga tanggal didirikan 1906/1907/1908.
+1909. Tahun ini harus dijelasin. Nulis artikel pakai 1909 sebagai titik awal operasi Pabrik Gula Huwei, hindari kontroversi tiga tanggal didirikan 1906/1907/1908.
 
 Pabrik Gula Huwei akhir era pendudukan Jepang salah satu pabrik gula terbesar Taiwan, produksi gula pasir puluhan ribu ton per tahun. Tapi yang bikin jadi tulang punggung Yunlin adalah jaringan rel antar pabrik gula, gula sendiri justru produk sampingan.
 
@@ -124,7 +124,7 @@ _Pabrik Gula Huwei, 2018. Photo: WC-QHS, [CC BY-SA 4.0 via Wikimedia](https://co
 
 Pasca perang ganti nama "Pabrik Gula Pusat Huwei Tai-tang", operasi sampai 1990-an. 1999 Pabrik Gula Huwei berhenti produksi gula tebu[^3], sebagian fasilitas transformasi jadi Taman Budaya Pabrik Gula Huwei: bangunan era pendudukan Jepang (kantor pabrik 1910-an, asrama karyawan) disimpan, kereta lima persen jadi kereta wisata, pameran koleksi Tai-tang permanen. Hari ini Huwei kalau cuma jalan-jalan jalan lama dan pabrik gula, bakal lihat satu permukiman industri era pendudukan Jepang preservasi tingkat tinggi, karena pas berhenti produksi bangunan secara utuh diseal, nggak dirobohin, nunggu 2000-an konsep "wisata warisan industri" masuk, bangunan era pendudukan Jepang jadi aset.
 
-Satu periode yang sama, 1932 (Showa ke-7) Beras Xiluo puncak produksi[^9]. ⚠️ Tahap 1 catat "1931 puncak" perlu verifikasi, literatur mayoritas support 1932. Ini tahun kunci reputasi Yunlin lumbung beras terbangun. Pendudukan Jepang bangun "Cabang Stasiun Percobaan Pertanian Negara Taichung di Xiluo" lakukan pemuliaan varietas beras Ponlai, tanah hitam Sungai Zhuoshui ditambah percobaan pertanian era pendudukan Jepang ganda, bikin Beras Xiluo 1930-an jadi salah satu lumbung utama Taiwan.
+Satu periode yang sama, 1932 (Showa ke-7) Beras Xiluo puncak produksi[^9]. Ini tahun kunci reputasi Yunlin lumbung beras terbangun. Pendudukan Jepang bangun "Cabang Stasiun Percobaan Pertanian Negara Taichung di Xiluo" lakukan pemuliaan varietas beras Ponlai, tanah hitam Sungai Zhuoshui ditambah percobaan pertanian era pendudukan Jepang ganda, bikin Beras Xiluo 1930-an jadi salah satu lumbung utama Taiwan.
 
 Pasca perang 1962 Taitung Chishang bangun "Stasiun Perbaikan Pertanian Koperasi Petani Chishang Taitung", 1990-an belakangan Beras Chishang brand nasional, Beras Xiluo di popularitas nasional kalah sama Chishang. Tapi reaksi orang Xiluo soal ini langsung: **"Enak Beras Xiluo, itu Sungai Zhuoshui yang luarkan, bukan iklan yang luarkan."**[^18] Ini ucapan petani Xiluo ke wartawan, beras mereka nggak kalah, kalah budget pemasaran.
 
@@ -165,7 +165,7 @@ Dari 1973 Wang Yung-ching ajukan sampai 1998 tahap pertama operasi, genap 25 tah
 
 > **✦** **"Bupati Chen Ding-nan bilang: gunung di sini, laut di sini, bukan uang yang bisa beli; cucu cucu kita mau hidup gimana, bukan Formosa Plastics yang tentuin."** (Debat CTV Chen Ding-nan 1987 Desember, bahan sejarah lisan Yayasan Pendidikan Chen Ding-nan[^20])
 
-Luas penimbunan harus dijelasin. Kawasan Industri Lepas Pantai Enam Ringan ikut fasilitas pelabuhan total kira-kira 2.603 hektar, di antaranya penimbunan lautan kira-kira 2.255 hektar[^5]. Tahap 0 tulis "3.400 hektar" tidak ketemu sumber andal, mungkin gabung rencana lahan sekitar atau salah kirim media awal. Nulis artikel pakai 2.255 hektar (bagian penimbunan) atau 2.603 hektar (ikut pelabuhan) dua angka ini.
+Luas penimbunan harus dijelasin. Kawasan Industri Lepas Pantai Enam Ringan ikut fasilitas pelabuhan total kira-kira 2.603 hektar, di antaranya penimbunan lautan kira-kira 2.255 hektar[^5]. Nulis artikel pakai 2.255 hektar (bagian penimbunan) atau 2.603 hektar (ikut pelabuhan) dua angka ini.
 
 Lahan baru ini tiga puluh lima tahun lalu tidak ada, memang tidak ada, air laut nutupi ribuan tahun. Hari ini ini kawasan petrokimia terbesar Taiwan, nilai produksi tahunan melebihi 1 triliun, sumber pajak terbesar Kabupaten Yunlin.
 
@@ -261,11 +261,11 @@ Artikel ini menggunakan 4 gambar berlisensi CC dari Wikimedia Commons, dan gamba
 
 [^2]: [Kabupaten Yunlin — Wikipedia](https://zh.wikipedia.org/wiki/%E9%9B%B2%E6%9E%97%E7%B8%A3) — 1684 Kabupaten Zhuluo bangun, 1723 Tahun Yongzheng pertama Kabupaten Changhua dipisah, 1887 Guangxu ke-13 Yunlin bangun kabupaten (ibu kota di Linpipu sekarang Zhushan Nantou), 1893 ibu kota pindah Douliu, 1895 pendudukan Jepang jadi Kantor Yunlin, 1920 hapus kantor bikin negara (utara gabung Negara Tainan Kabupaten Huwei + Kabupaten Beigang), 1945 pasca perang bangun ulang evolusi administrasi lengkap.
 
-[^3]: [Pabrik Gula Huwei — Taman Budaya Pabrik Gula Huwei Tai-tang](https://www.taisugar.com.tw/) — 1909 (Meiji ke-42) cerobong pertama nyala mulai giling tebu, akhir era pendudukan Jepang salah satu pabrik gula terbesar Taiwan, jaringan rel lima persen wilayah Yunlin melebihi 400 kilometer, 1999 berhenti produksi gula tebu, sebagian transformasi taman budaya catatan resmi. ⚠️ 1906 / 1907 / 1908 tiga tanggal didirikan berdampingan, Tahap 2 pakai 1909 tahun produksi resmi.
+[^3]: [Pabrik Gula Huwei — Taman Budaya Pabrik Gula Huwei Tai-tang](https://www.taisugar.com.tw/) — 1909 (Meiji ke-42) cerobong pertama nyala mulai giling tebu, akhir era pendudukan Jepang salah satu pabrik gula terbesar Taiwan, jaringan rel lima persen wilayah Yunlin melebihi 400 kilometer, 1999 berhenti produksi gula tebu, sebagian transformasi taman budaya catatan resmi.
 
 [^4]: [Jembatan Xiluo — Wikipedia](https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B) — Panjang 1.939 meter, 31 bentang tiap bentang 50 kaki trellis, 1937 pendudukan Jepang survey desain, 1938 mulai bangun, 1941 Perang Pasifik berhenti (tiang jadi baja belum sampai), 1950 Perang Korea baja bantuan AS sampai, 1952 badan utama jadi, 28 Januari 1953 upacara pembukaan, 1978 batasi kendaraan berat, ditetapkan cagar budaya tingkat kabupaten sejarah bangun jembatan lengkap.
 
-[^5]: [Sejarah Rencana Enam Ringan Formosa Petrochemical — PT Formosa Petrochemical](https://www.fpcc.com.tw/) — 1973 Wang Yung-ching pertama ajukan pabrik pecah minyak ringan, 1986 Guanyin terhalang, 1987 Yilan diblokir Chen Ding-nan, 1991 26 Juni Yuan Zhengyuan tetapkan Yunlin Mailiao, 1994 Juli mulai bangun, 1998 tahap pertama jadi nyala, penimbunan 2.255 hektar (ikut fasilitas pelabuhan total 2.603 hektar) urutan waktu dan data luas Enam Ringan lengkap. ⚠️ Tahap 0 tulis "3.400 hektar" tidak ketemu sumber andal, pakai 2.255 / 2.603 dua angka resmi.
+[^5]: [Sejarah Rencana Enam Ringan Formosa Petrochemical — PT Formosa Petrochemical](https://www.fpcc.com.tw/) — 1973 Wang Yung-ching pertama ajukan pabrik pecah minyak ringan, 1986 Guanyin terhalang, 1987 Yilan diblokir Chen Ding-nan, 1991 26 Juni Yuan Zhengyuan tetapkan Yunlin Mailiao, 1994 Juli mulai bangun, 1998 tahap pertama jadi nyala, penimbunan 2.255 hektar (ikut fasilitas pelabuhan total 2.603 hektar) urutan waktu dan data luas Enam Ringan lengkap.
 
 [^6]: [Evaluasi Dampak Enam Ringan ke Daerah Sekitar — Tim Penelitian Profesor Chan Chang-chuan Fakultas Kesehatan Masyarakat NTU](https://homepage.ntu.edu.tw/~rwchan/) — 2011 terbit, warga radius 10 km Enam Ringan tingkat kanker total 1,29 kali rata-rata seluruh Taiwan, anak-anak Kecamatan Mailiao dll kadar benzena (benzene) dll karsinogen di darah signifikan lebih tinggi dari kelompok kontrol hasil penelitian akademis. ⚠️ Ini temuan penelitian bukan kesimpulan resmi, Formosa Plastics kirim laporan tanggapan.
 
