@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T20:10:43+08:00",
-    "zhCommitHead": "e7d5e7ae0e",
+    "lastUpdated": "2026-12-24T20:17:20+08:00",
+    "zhCommitHead": "50483a1f46",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1222,
-        "stale": 39,
+        "fresh": 1223,
+        "stale": 38,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -76821,8 +76821,8 @@
           "sourceContentHash": "sha256:4bbebe1569b5e3bf",
           "sourceBodyHash": "sha256:36eb98a8d092da44",
           "translatedAt": "2026-12-24T16:29:12+08:00",
-          "translationLastCommit": "f970a17b",
-          "translationLastModified": "2026-12-18T23:29:37+08:00",
+          "translationLastCommit": "50483a1f",
+          "translationLastModified": "2026-12-24T20:10:43+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 17575,
@@ -249163,19 +249163,19 @@
         "de": {
           "path": "de/Geography/hsinchu-city.md",
           "translatedFrom": "Geography/新竹市.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:a080d46f3075a396",
-          "sourceBodyHash": "sha256:c9f1ea2022062b04",
-          "translatedAt": "2026-11-03T17:51:29.345345+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:364604d6f06a611b",
+          "sourceBodyHash": "sha256:9ec573e685ec042a",
+          "translatedAt": "2026-12-24T16:29:28+08:00",
           "translationLastCommit": "07de0011",
           "translationLastModified": "2026-11-19T01:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 54583,
+          "footnoteDefs": 24,
+          "bytes": 36558,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (24→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -256589,8 +256589,8 @@
           "sourceContentHash": "sha256:a8119284312d2bfb",
           "sourceBodyHash": "sha256:76f3a4cbb2c1da88",
           "translatedAt": "2026-12-24T16:29:12+08:00",
-          "translationLastCommit": "11e68233",
-          "translationLastModified": "2026-12-19T00:31:22+08:00",
+          "translationLastCommit": "50483a1f",
+          "translationLastModified": "2026-12-24T20:10:43+08:00",
           "inferred": false,
           "footnoteDefs": 25,
           "bytes": 22611,
