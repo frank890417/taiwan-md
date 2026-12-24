@@ -47,9 +47,9 @@ Ngày 5 tháng 3 năm 1910, tại Phú Thọ, Chiayi, thời kỳ thuộc địa
 
 Tainan, với tư cách là trung tâm thương mại và văn hóa của Đài Loan thời bấy giờ, cung cấp cho Thân Bảo Phúc một môi trường đất liền tốt nhất để kinh doanh. Cửa hàng dược phẩm của ông nội không chỉ là nơi chơi của ông, mà còn là nơi ông được giáo dục về kinh doanh. Tại đây, ông học cách quan sát nhu cầu thị trường, tính toán lợi nhuận, và quan trọng hơn, học cách tìm kiếm cơ hội trong mạng lưới con người phức tạp. Đối với những người lớn tuổi ở Phú Thọ, "tai nghe chầm chậm" là biểu tượng của "sự giàu có", và khả năng nhạy bén trong thương vụ của ông sau này thực sự chứng minh cho lời dự báo này.
 
-## Người bán vải tại chợ Thịnh Vượng: Cuộc phiêu lưu kinh doanh tại Đại Thảo Thượng
+## Người bán vải tại khu Vĩnh Lạc: Cuộc phiêu lưu kinh doanh tại Đại Thảo Thượng
 
-Năm 1932, khi 22 tuổi, Thân Bảo Phúc mang theo khoản vốn khởi nghiệp từ ông nội, đến thăm chợ Thịnh Vượng — khu thương mại sầm uất nhất Đài Loan (nay là Đại Thảo Thượng). Tại đây, ông thành lập "Đông Dương Nhỏ" (Đông Dương Dệt), chuyên kinh doanh vải dệt xuất khẩu và nhập khẩu sản phẩm dệt mỏng[^2] [^4]。
+Năm 1932, khi 22 tuổi, Thân Bảo Phúc dùng khoản thừa kế cha để lại, do ông nội quản lý, để mở việc kinh doanh tại khu Vĩnh Lạc (永樂町, nay thuộc Đại Thảo Thượng, 大稻埕) ở Đài Bắc. Tại đây, ông thành lập "Toyo Meriyasu" (東洋莫大小, công ty hàng dệt kim), chuyên mua hàng dệt kim từ chính quốc Nhật Bản về bán tại Đài Loan[^2] [^4] [^25].
 
 Đại Thảo Thượng lúc bấy giờ là trung tâm tập trung trà và vải của cả nước, cũng là nơi vốn liếng dân tộc hoạt động sôi động nhất. Thân Bảo Phúc ở đây tranh giẫu với các thương gia từ khắp mọi miền, và trải nghiệm này giúp ông sâu sắc hiểu rõ tầm quan trọng của "kênh phân phối" và "thương hiệu". Ông thiết lập tuyến đường thương mại thường xuyên giữa Đài Bắc và Osaka, và năm 1933, ông còn mở rộng sang Osaka để thành lập "Hội Thương Nhật Đông".
 
@@ -143,3 +143,5 @@ Trong những năm cuối đời, Ando Bảo Phúc tập trung vào quốc tế 
 [^23]: [Thành lập Hiệp hội Công nghiệp Mì Nhật và chuyển giao bằng sáng chế](https://www.thenewslens.com/article/107298) — Xem thêm nội dung trong liên kết gốc
 
 [^24]: [Space Ram: Mì ăn liền cho không gian](https://lemelson.mit.edu/resources/momofuku-ando) — Xem thêm nội dung trong liên kết gốc
+
+[^25]: [Thư viện tỉnh Kanagawa: Mr. Noodle, Ando Momofuku (PDF)](https://www.klnet.pref.kanagawa.jp/uploads/2020/12/028andou.pdf) — Hồ sơ tiểu sử: năm 1932 thành lập Toyo Meriyasu tại khu Vĩnh Lạc, Đài Bắc, bằng tài sản thừa kế của cha, mua hàng từ chính quốc Nhật Bản và bán tại Đài Loan

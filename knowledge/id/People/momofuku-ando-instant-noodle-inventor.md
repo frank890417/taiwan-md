@@ -47,9 +47,9 @@ Pada 5 Maret 1910, di Pu-tzu-kak, Chia-i Ting (kini Kota Puzi, Kabupaten Chiayi)
 
 Tainan, sebagai pusat perdagangan dan budaya Taiwan saat itu, menyediakan tanah paling subur bagi Wu Pai-fu yang masih muda untuk belajar berbisnis. Toko kain kakeknya bukan hanya tempat bermain baginya, melainkan juga tempat ia mendapatkan pencerahan bisnis. Di sinilah, ia belajar mengamati permintaan pasar, menghitung untung rugi, dan yang terpenting, ia belajar bagaimana mencari peluang di tengah jaringan hubungan yang kompleks. "Telinga besar" ini di mata tetua-tetua Pu-tzu adalah simbol "mengundang kekayaan", dan kepekaan bisnisnya yang tajam di kemudian hari memang membuktikan ramalan ini.
 
-## Pedagang Kain di Pasar Yongle: Petualangan Bisnis Dadaocheng
+## Pedagang Kain di Yongle-cho: Petualangan Bisnis Dadaocheng
 
-Pada tahun 1932, Wu Bai-fu berusia 22 tahun membawa modal usaha dari kakeknya, datang ke distrik komersial paling ramai di Taipei — Pasar Yongle (kini Dadaocheng). Di sana, ia mendirikan "Toyo Modasho" (Toyo Tekstil), mengelola ekspor produk rajutan dan impor produk serat[^2] [^4].
+Pada tahun 1932, Wu Bai-fu yang berusia 22 tahun memakai warisan peninggalan ayahnya, yang dikelola kakeknya, untuk membuka usaha di Yongle-cho (永樂町, kini kawasan Dadaocheng), Taipei. Di sana, ia mendirikan "Toyo Meriyasu" (東洋莫大小, Toyo Tekstil), yang membeli produk rajutan dari daratan utama Jepang dan menjualnya di Taiwan[^2] [^4] [^25].
 
 Dadaocheng saat itu adalah pusat pengumpulan dan distribusi teh serta kain di seluruh Taiwan, serta tempat di mana modal etnis Taiwan paling aktif. Wu Bai-fu bersaing dengan saudagar dari seluruh Taiwan di sini, pengalaman ini membuatnya memahami secara mendalam pentingnya "saluran distribusi" dan "merek". Ia membangun jalur perdagangan yang sering antara Taipei dan Osaka, dan pada 1933 lebih lanjut mendirikan "Nitto Shokai" di Utara Osaka.
 
@@ -143,3 +143,5 @@ Di akhir hayatnya, Ando Momofuku berdedikasi untuk mempromoskan internasionalisa
 [^23]: [Pendirian Asosiasi Industri Ramen Jepang dan Transfer Paten](https://www.thenewslens.com/article/107298) — Lihat tautan asli untuk detail lengkap
 
 [^24]: [Space Ram: Mie Instan Antariksa](https://lemelson.mit.edu/resources/momofuku-ando) — Lihat tautan asli untuk detail lengkap
+
+[^25]: [Perpustakaan Prefektur Kanagawa: Mr. Noodle, Momofuku Ando (PDF)](https://www.klnet.pref.kanagawa.jp/uploads/2020/12/028andou.pdf) — Berkas biografi: mendirikan Toyo Meriyasu pada 1932 di Yongle-cho, Taipei, dengan warisan ayahnya, membeli dari daratan utama Jepang dan menjual di Taiwan
