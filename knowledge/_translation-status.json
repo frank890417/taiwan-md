@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T01:06:59+08:00",
-    "zhCommitHead": "f966cc9c4a",
+    "lastUpdated": "2026-12-25T01:13:28+08:00",
+    "zhCommitHead": "c66016e4a0",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1486,
-        "fresh": 1294,
-        "stale": 14,
+        "fresh": 1295,
+        "stale": 13,
         "metadata_stale": 9,
         "missing": 169,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1225,
-        "stale": 36,
+        "fresh": 1226,
+        "stale": 35,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -43307,19 +43307,19 @@
         "pt": {
           "path": "pt/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "0167b3f7ea",
-          "sourceContentHash": "sha256:488a87fd00753634",
-          "sourceBodyHash": "sha256:62653b3db6855e1b",
-          "translatedAt": "2026-12-20T18:56:54.151824+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:927a146c79efb9ca",
+          "sourceBodyHash": "sha256:c43cd393e53bbd53",
+          "translatedAt": "2026-12-24T17:09:33.013597+00:00",
           "translationLastCommit": "c5313ba9",
           "translationLastModified": "2026-12-21T03:36:17+08:00",
           "inferred": false,
-          "footnoteDefs": 33,
-          "bytes": 65111,
+          "footnoteDefs": 34,
+          "bytes": 65107,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (34→33)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/Technology/taiwan-semiconductor-industry.md",
@@ -74065,8 +74065,8 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-24T15:15:02.130030+00:00",
-          "translationLastCommit": "cb537f83",
-          "translationLastModified": "2026-12-07T01:43:32+08:00",
+          "translationLastCommit": "c66016e4",
+          "translationLastModified": "2026-12-25T01:07:00+08:00",
           "inferred": false,
           "footnoteDefs": 85,
           "bytes": 156660,
@@ -196145,21 +196145,19 @@
         "de": {
           "path": "de/Food/taiwanese-popcorn-chicken-redux.md",
           "translatedFrom": "Food/台灣鹽酥雞.md",
-          "sourceCommitSha": "2ef99f287",
-          "sourceContentHash": "sha256:274d81ffebc02b90",
-          "sourceBodyHash": "sha256:e39ae3ebbe8cb44c",
-          "translatedAt": "2026-11-05T18:09:09.235368+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:40e60cfb383b6495",
+          "sourceBodyHash": "sha256:7163b90735590aea",
+          "translatedAt": "2026-12-24T22:18:22+08:00",
           "translationLastCommit": "b8cdee55",
           "translationLastModified": "2026-11-06T02:32:29+08:00",
           "inferred": false,
           "footnoteDefs": 10,
-          "bytes": 12868,
+          "bytes": 13047,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+2 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },

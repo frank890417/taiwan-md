@@ -1,17 +1,17 @@
 ---
-title: '¿Qué son las elecciones «nueve en uno»? Nueve cargos, cuatro ascensos de categoría, treinta años de evolución de la autonomía local'
-description: 'Las elecciones «nueve en uno» son nueve cargos públicos locales votados el mismo día: alcalde de municipio especial, concejal de municipio especial, alcalde de condado/ciudad, concejal de condado/ciudad, alcalde de township/ciudad condal, representante del consejo de township/ciudad condal, jefe de distrito indígena de montaña de municipio especial, representante del consejo de distrito indígena de montaña y jefe de aldea/barrio; todos con mandato de cuatro años. El día de votación de 2026 es el sábado 28 de noviembre, a partir de las 8:00 a.m.; el horario exacto se rige por el anuncio de la Comisión Electoral Central. Este formato se consolidó recién en 2014, como resultado acumulado de treinta años de ascensos de Taipéi y Kaohsiung, la creación de los cinco municipios especiales y el de Taoyuan, y la elección popular de los alcaldes de municipio especial.'
+title: '¿Qué son las elecciones de "nueve en uno"? Nueve cargos, cuatro ascensos y treinta años de evolución del autogobierno local'
+description: 'Las elecciones de "nueve en uno" consisten en votar por nueve cargos locales el mismo día: alcaldes de municipios especiales, concejales de municipios especiales, alcaldes de condados/ciudades, concejales de condados/ciudades, alcaldes de municipios/distritos, representantes ciudadanos de municipios/distritos, jefes de distrito para indígenas de montaña, representantes de distrito y jefes de aldea/barrio. El día de votación en 2026 es el sábado 28 de noviembre; los horarios oficiales serán anunciados por la CEC. Este modelo se consolidó en 2014 tras décadas de evolución administrativa.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'elecciones nueve en uno',
-    'cargos públicos locales',
+    'elecciones de nueve en uno',
+    'funcionarios locales',
     'alcalde de municipio especial',
     'alcalde de condado/ciudad',
     'concejal',
     'jefe de aldea/barrio',
-    'Ley del Sistema Local',
+    'Ley de Sistema Local',
     'elecciones 2026',
   ]
 subcategory: '選舉制度'
@@ -27,187 +27,187 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/九合一選舉是什麼.md'
-sourceCommitSha: 'be3647e106'
-sourceContentHash: 'sha256:c3a08a383b3ec966'
-sourceBodyHash: 'sha256:e86440d53b72e17d'
-translatedAt: '2026-12-23T14:11:43+08:00'
+sourceCommitSha: '7112a42174'
+sourceContentHash: 'sha256:2e911b46052e2dff'
+sourceBodyHash: 'sha256:3a8a048ab165af3b'
+translatedAt: '2026-12-24T22:18:09+08:00'
 ---
 
-# ¿Qué son las elecciones «nueve en uno»?
+# ¿Qué son las elecciones de "nueve en uno"?
 
-> **Resumen en 30 segundos:** El término «nueve en uno» empezó a usarse ampliamente en 2014 — fue la primera vez que Taiwán celebró elecciones simultáneas para «nueve tipos de cargos públicos locales». Pero este formato no apareció de la nada en 2014; es el resultado acumulado de seis hitos: el ascenso de Taipéi en 1967, el de Kaohsiung en 1979, la primera elección popular de alcaldes de municipio especial en 1994, la creación de los cinco municipios especiales en 2010, el ascenso de Taoyuan en 2014 y la creación del cargo de jefe de distrito indígena de montaña en 2014. Detrás de una sola papeleta con nueve cargos está la historia completa de treinta años de evolución de la autonomía local en Taiwán. Este artículo no explica «cómo votar en 2026», sino «por qué vale la pena valorar este formato de nueve en uno».
-
----
-
-## Origen del término «nueve en uno»
-
-El 29 de noviembre de 2014 fue el primer día en que Taiwán votó simultáneamente por nueve tipos de cargos públicos locales. Los medios empezaron a usar masivamente el término «elecciones nueve en uno» — antes también había múltiples cargos votados el mismo día, pero la combinación era distinta [^1].
-
-La composición del término es coloquial: nueve cargos juntos, un día de votación. Pero detrás de este formato simple está la historia más completa de la evolución de la autonomía local en Taiwán desde la Constitución de 1947. Antes de 2014, la elección local más compleja era la de «siete en uno» o «cinco en uno»; el número de cargos fue aumentando con los ascensos de ciudades [^2].
-
-| Año  | Nombre de la elección local                       | Cargos simultáneos              | Hito institucional clave                                                                                                                                    |
-| ---- | ------------------------------------------------- | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1994 | Primera elección de alcalde de municipio especial | Taipéi y Kaohsiung por separado | Primera elección popular de alcalde de municipio especial                                                                                                   |
-| 2002 | Cinco en uno                                      | 5 tipos                         | Alcalde de condado/ciudad + concejal de condado/ciudad + alcalde de township/ciudad condal + representante de township/ciudad condal + jefe de aldea/barrio |
-| 2009 | Cinco en uno                                      | 5 tipos                         | Formato previo a los cinco municipios especiales                                                                                                            |
-| 2010 | Elecciones de los cinco municipios especiales     | 4 tipos                         | Primera elección de alcalde de municipio especial tras la creación de los cinco                                                                             |
-| 2014 | **Nueve en uno**                                  | 9 tipos                         | Ascenso de Taoyuan + creación de jefe de distrito indígena de montaña                                                                                       |
-| 2018 | Nueve en uno                                      | 9 tipos                         | Referéndum vinculado a elección general por primera vez (luego separado por enmienda)                                                                       |
-| 2022 | Nueve en uno                                      | 9 tipos                         | Referéndum ya no vinculado a elección general                                                                                                               |
-| 2026 | Nueve en uno                                      | 9 tipos                         | Comisión Electoral Central: votación 28/11 [^3]                                                                                                             |
+> **Resumen en 30 segundos:** El término "nueve en uno" comenzó a usarse ampliamente en 2014, cuando Taiwán celebró por primera vez la votación simultánea de «nueve tipos de cargos locales». Sin embargo, este esquema no surgió de repente en 2014; es el resultado de la acumulación de seis hitos clave: el ascenso de Taipéi en 1967, el de Kaohsiung en 1979, la primera elección directa de alcaldes de municipios especiales en 1994, el ascenso de las cinco grandes ciudades en 2010, el de Taoyuan en 2014 y la creación de los distritos para indígenas de montaña en 2014. Detrás de una sola papeleta con nueve cargos, se encuentra la evolución completa del sistema de autogobierno local de Taiwán durante treinta años. Este artículo no trata sobre «cómo votar en 2026», sino sobre «por qué este modelo de nueve en uno es algo que merece ser valorado».
 
 ---
 
-## ¿Cuáles son los nueve cargos?
+## El origen del término "nueve en uno"
 
-Según la _Ley de Elección y Revocación de Cargos Públicos_ y la _Ley del Sistema Local_, los nueve cargos públicos votados simultáneamente en 2026 son [^4]:
+El 29 de noviembre de 2014 fue el día en que Taiwán celebró por primera vez la votación simultánea de nueve tipos de cargos locales. Los medios empezaron a utilizar habitualmente el término «elecciones de nueve en uno», aunque en elecciones anteriores ya se habían votado varios cargos el mismo día, pero con combinaciones distintas [^1].
+
+La composición del término es muy sencilla: nueve cargos agrupados en un solo día de votación. Pero tras este esquema simple se esconde la historia de evolución más completa del autogobierno local en Taiwán desde la Constitución de 1947. Antes de 2014, las elecciones locales más complejas eran las de «siete en uno» o «cinco en uno», y el número de cargos aumentaba progresivamente conforme las ciudades ascendían de categoría administrativa [^2].
+
+| Año  | Nombre de la elección local                              | Cargos simultáneos              | Hitos institucionales importantes                                                                            |
+| ---- | -------------------------------------------------------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| 1994 | Primera legislatura de alcaldes de municipios especiales | Taipéi y Kaohsiung por separado | Primera elección directa de alcaldes de municipios especiales                                                |
+| 2002 | Cinco en uno                                             | 5 tipos                         | Alcalde condado/ciudad + concejal + alcalde municipio/distrito + representante ciudadano + jefe aldea/barrio |
+| 2009 | Cinco en uno                                             | 5 tipos                         | Continuación del esquema previo al ascenso de las cinco ciudades                                             |
+| 2010 | Elecciones de las cinco ciudades                         | 4 tipos                         | Primera elección de alcaldes tras el ascenso de las cinco grandes ciudades                                   |
+| 2014 | **Nueve en uno**                                         | 9 tipos                         | Ascenso de Taoyuan + creación de distritos para indígenas de montaña                                         |
+| 2018 | Nueve en uno                                             | 9 tipos                         | Primera vez con referéndum vinculado (luego se reformó para separarlos)                                      |
+| 2022 | Nueve en uno                                             | 9 tipos                         | Los referéndums ya no se vinculan a las elecciones generales                                                 |
+| 2026 | Nueve en uno                                             | 9 tipos                         | Día de votación de la CEC: 28/11 [^3]                                                                        |
+
+---
+
+## Cuáles son los nueve cargos
+
+Según lo dispuesto en la Ley de Elección y Destitución de Funcionarios Públicos y la Ley de Sistema Local, los nueve cargos que se votarán simultáneamente en 2026 son [^4]:
 
 ### 1. Alcalde de municipio especial (6 escaños)
 
-Taipéi, Nuevo Taipéi, Taoyuan, Taichung, Tainan, Kaohsiung — los seis alcaldes de los municipios especiales. Mandato de 4 años, reelección permitida una vez. Responsables de administración, educación, bienestar social, policía y otros asuntos del municipio especial.
+Los líderes de las seis grandes ciudades: Taipéi, Nuevo Taipéi, Taoyuan, Taichung, Tainan y Kaohsiung. Mandato de 4 años, con posibilidad de una reelección consecutiva. Responsables de la administración, educación, bienestar social y asuntos policiales de los municipios especiales.
 
-La historia de este cargo se remonta a 1967 (ascenso de Taipéi) y 1979 (ascenso de Kaohsiung), pero entre 1967 y 1994 fueron designados; la primera elección popular fue en 1994. Historia detallada y evolución institucional en [elecciones nueve en uno 2026 (2026 九合一選舉)](/es/politics/2026-local-elections-taiwan/).
+La historia de este cargo se remonta a 1967 (ascenso de Taipéi) y 1979 (ascenso de Kaohsiung), pero entre 1967 y 1994 los alcaldes eran designados por el gobierno; la elección directa comenzó en 1994. Para más detalles sobre su evolución, consulte [2026 九合一選舉](/es/politics/2026-local-elections-taiwan/).
 
-### 2. Concejal de municipio especial (aprox. 380 escaños, según distribución de escaños)
+### 2. Concejal de municipio especial (aprox. 380 escaños, según el consejo)
 
-Representantes de los consejos de los seis municipios especiales. Mandato de 4 años, sin límite de reelección. Responsables de revisión presupuestaria, supervisión municipal y legislación local.
+Representantes de los consejos de las seis grandes ciudades. Mandato de 4 años, sin límite de reelección. Responsables de la aprobación del presupuesto, supervisión municipal y legislación local.
 
-La elección de concejales mantiene el «sistema de voto único no transferible en circunscripciones plurinominales (SNTV)» diseñado en los años 80 — dirección completamente distinta a la de los legisladores, que en 2008 pasaron a «circunscripción uninominal con dos votos». Detalles en [sistema de concejales (議員制度)](/es/politics/city-councilor-system-taiwan/).
+Las elecciones para concejales mantienen el sistema de «voto único transferible por distrito plurinominal (SNTV)» diseñado en la década de 1980, lo cual es un enfoque totalmente distinto al sistema de dos papeletas por distrito uninominal adoptado por los legisladores en 2008. Ver detalles en [議員制度](/es/politics/city-councilor-system-taiwan/).
 
-### 3. Alcalde de condado/ciudad (16 escaños)
+### 3. Alcalde de condado o ciudad (16 escaños)
 
-Los 16 condados y ciudades que no son municipios especiales — tres ciudades condales (Keelung, Hsinchu, Chiayi) y trece condados (Yilan, Hsinchu, Miaoli, Changhua, Nantou, Yunlin, Chiayi, Pingtung, Hualien, Taitung, Penghu, Kinmen, Lienchiang) [^5]. Mandato de 4 años, reelección permitida una vez.
+Líderes de los 16 condados y ciudades que no son municipios especiales: las tres ciudades bajo jurisdicción de condado (Keelung, Hsinchu y Chiayi), y los trece condados (Yilan, Hsinchu, Miaoli, Changhua, Nantou, Yunlin, Chiayi, Pingtung, Hualien, Taitung, Penghu, Kinmen y Lienchiang) [^5]. Mandato de 4 años, con posibilidad de una reelección consecutiva.
 
-### 4. Concejal de condado/ciudad (aprox. 532 escaños)
+### 4. Concejal de condado o ciudad (aprox. 532 escaños)
 
-Representantes de los consejos de condados y ciudades no municipios especiales. Mandato de 4 años, sin límite de reelección. Igualmente usan el sistema SNTV.
+Representantes de los consejos de los condados y ciudades que no son municipios especiales. Mandato de 4 años, sin límite de reelección. Utilizan también el sistema SNTV.
 
-### 5. Alcalde de township/ciudad condal (aprox. 198 escaños)
+### 5. Alcalde de municipio, distrito o ciudad (aprox. 198 escaños)
 
-Jefes de los townships, ciudades condales y ciudades de condado dentro de condados no municipios especiales. Mandato de 4 años, reelección permitida una vez. El alcalde de township/ciudad condal es el cargo electo de base en Taiwán — más cercano a la comunidad que el alcalde de condado/ciudad, con más poder administrativo real que el jefe de aldea/barrio.
+Líderes de los municipios (_xiang_), distritos (_zhen_) o ciudades (_shi_) dentro de los condados y ciudades no especiales. Mandato de 4 años, con posibilidad de una reelección consecutiva. Los alcaldes de estos niveles son los líderes electos de base en Taiwán; están más cerca de la comunidad que los alcaldes de condado y poseen mayor poder administrativo que los jefes de aldea/barrio.
 
-### 6. Representante del consejo de township/ciudad condal (aprox. 2.148 escaños)
+### 6. Representante ciudadano de municipio, distrito o ciudad (aprox. 2,148 escaños)
 
-Representantes de los consejos de townships/ciudades condales. Mandato de 4 años, sin límite de reelección.
+Representantes de las asambleas de opinión pública de municipios, distritos y ciudades. Mandato de 4 años, sin límite de reelección.
 
-### 7. Jefe de distrito indígena de montaña de municipio especial (6 escaños)
+### 7. Jefe de distrito para indígenas de montaña en municipio especial (6 escaños)
 
-Wulai (Nuevo Taipéi), Fuxing (Taoyuan), Heping (Taichung), Namasia, Taoyuan, Maolin (Kaohsiung). Mandato de 4 años.
+Wulai (Nuevo Taipéi), Fuxing (Taoyuan), Heping (Taichung), Namasia, Taoyuan y Maolin (Kaohsiung). Mandato de 4 años.
 
-La base legal de este cargo es la enmienda a la _Ley del Sistema Local_ aprobada en tercera lectura en enero de 2014. Wulai, Heping, Namasia, Taoyuan y Maolin — cinco distritos que en 2010 pasaron de townships indígenas de montaña a distritos, perdiendo la elección popular de su jefe (pasó a ser designado por el alcalde) — recuperaron la elección popular mediante esta enmienda. El distrito de Fuxing ascendió a distrito indígena de montaña el 25 de diciembre de 2014 junto con el ascenso de Taoyuan, y tuvo elección popular de jefe desde el primer día [^9]. Detalles en [jefe de distrito indígena de montaña de municipio especial (直轄市山地原住民區長)](/es/politics/indigenous-district-chief-system/).
+La base legal de este cargo proviene de la enmienda a la Ley de Sistema Local aprobada en enero de 2014. Tras la reestructuración de cinco municipios de montaña en distritos en 2010, los jefes de distrito pasaron a ser designados por el alcalde; esta reforma restauró su elección directa. El distrito de Fuxing fue reestructurado tras el ascenso de Taoyuan el 25 de diciembre de 2014, contando con un jefe de distrito electo desde ese día [^9]. Ver detalles en [直轄市山地原住民區長](/es/politics/indigenous-district-chief-system/).
 
-### 8. Representante del consejo de distrito indígena de montaña de municipio especial (50 escaños)
+### 8. Representante ciudadano de distrito para indígenas de montaña (50 escaños)
 
-Consejos de los seis distritos indígenas de montaña.
+Representantes de las asambleas de opinión pública de los seis distritos para indígenas de montaña.
 
-### 9. Jefe de aldea/barrio (7.748 escaños)
+### 9. Jefe de aldea o barrio (7,748 escaños)
 
-El cargo electo más de base en Taiwán. Un «barrio» (里) en municipio especial, una «aldea» (村) o «barrio» (里) en township/ciudad condal de condado — total 7.748 en toda la isla. Mandato de 4 años, sin límite de reelección.
+El nivel más básico de liderazgo electo en Taiwán. Se trata de los «barrios» (_li_) en municipios especiales y las «aldeas» o «barrios» (_cun_ o _li_) en municipios y distritos; hay un total de 7,748 en todo el país. Mandato de 4 años, sin límite de reelección.
 
-El jefe de aldea/barrio es el único cargo en las elecciones taiwanesas donde los «independientes son dominantes» — la escala es demasiado pequeña (un barrio promedio tiene 2.000-5.000 personas), conocer a cada hogar importa más que la plataforma partidista. Detalles en [sistema de jefe de aldea/barrio (村里長制度)](/es/politics/village-chief-system/).
-
----
-
-## Por qué «nueve» cargos, no «ocho» o «diez»
-
-Cada cargo tiene su propia historia. Pero el número «nueve» no se decidió en la Constitución de 1947; es el resultado de sesenta y cinco años de acumulación continua (1949-2014):
-
-**1967** — Taipéi asciende a municipio especial. Taiwán tiene por primera vez el cargo de «alcalde de municipio especial» (aunque entonces era designado). Pero los alcaldes de township/ciudad condal, jefes de aldea/barrio y otros cargos electos locales ya existían desde los años 50.
-
-**1979** — Kaohsiung asciende a municipio especial. Taipéi y Kaohsiung como municipios especiales paralelos, pero ambos alcaldes seguían siendo designados [^6].
-
-**26 de noviembre de 1994** — Tras la aprobación de la _Ley de Autonomía de Provincias y Condados_ y la _Ley de Autonomía de Municipios Especiales_, primera elección popular de alcaldes de Taipéi y Kaohsiung. Chen Shui-bian electo alcalde de Taipéi, Wu Den-yih electo alcalde de Kaohsiung. Hito clave en la historia de la autonomía local taiwanesa [^7].
-
-**1999** — La _Ley del Sistema Local_ reemplaza a la _Ley de Autonomía de Provincias y Condados_ y la _Ley de Autonomía de Municipios Especiales_, unificando la base legal de la autonomía local nacional. Aquí se asienta el fundamento legal de la arquitectura nueve en uno.
-
-**25 de diciembre de 2010** — Creación de los cinco municipios especiales: Nuevo Taipéi, Taichung, Tainan, Kaohsiung (fusionado con condado), Taipéi operan simultáneamente como municipios especiales. La geografía urbana de Taiwán se reorganiza en el formato «cinco municipios especiales» [^8]. Al mismo tiempo, cinco townships indígenas de montaña bajo los condados de Taipéi, Taichung y Kaohsiung (Wulai, Heping, Namasia, Taoyuan, Maolin) pasan a ser distritos; la elección popular de sus jefes desaparece (los jefes de distrito pasan a ser designados por el alcalde), desatando controversia sobre los derechos de autonomía indígena.
-
-**2014** — Enero: el Yuan Legislativo aprueba en tercera lectura la enmienda a la _Ley del Sistema Local_, creando los cargos de «jefe de distrito indígena de montaña de municipio especial / representante de consejo de distrito indígena de montaña» — recuperando parcialmente los derechos de autonomía indígena electa perdidos en el ascenso de 2010 [^9]. 25 de diciembre: Taoyuan asciende a municipio especial, Taiwán entra en la era de los «seis municipios especiales»; el township de Fuxing pasa a ser distrito indígena de montaña el mismo día.
-
-**29 de noviembre de 2014** — Primera «elección nueve en uno» con votación simultánea. El formato de nueve cargos queda fijado desde entonces.
+El cargo de jefe de aldea/barrio es el único en las elecciones taiwanesas donde los independientes son dominantes. Debido a su escala reducida (un promedio de 2,000 a 5,000 personas por barrio), conocer cada hogar es más importante que la postura partidista. Ver detalles en [村里長制度](/es/politics/village-chief-system/).
 
 ---
 
-## Tensiones en el diseño institucional
+## ¿Por qué son «nueve» y no «ocho» o «diez»?
 
-El formato nueve en uno parece natural, pero detrás hay muchas tensiones estructurales, cada una aún en evolución:
+Cada cargo tiene su propia historia. Sin embargo, el número «nueve» no se decidió en la Constitución de 1947, sino que es el resultado de una acumulación durante sesenta y cinco años (1949-2014):
 
-### Ascenso vs. autonomía local
+**1967** — Taipéi asciende a municipio especial. Aparece por primera vez el cargo de «alcalde de municipio especial» (aunque era designado). No obstante, los cargos locales electos como alcaldes de municipios o jefes de aldea ya existían desde la década de 1950.
 
-El «ascenso» es el concepto central de la gobernanza urbana taiwanesa — de ciudad provincial a municipio especial, cambian escala presupuestaria, plantilla de personal, nivel administrativo. Pero el ascenso trae el efecto secundario de «perder al jefe electo»: el «alcalde» de ciudad condal, electo popularmente, pierde su estatus electo al ascender (pasa a ser jefe de distrito designado).
+**1979** — Kaohsiung asciende a municipio especial. Taipéi y Kaohsiung pasan a ser municipios especiales, pero ambos alcaldes seguían siendo designados [^6].
 
-En la creación de los cinco municipios especiales de 2010, este efecto secundario ocurrió por primera vez a gran escala: los cinco townships indígenas de montaña (Wulai, Heping, Namasia, Taoyuan, Maolin) perdieron la elección popular de sus jefes. El Yuan Legislativo en enero de 2014, mediante enmienda a la _Ley del Sistema Local_, creó el cargo de «jefe de distrito indígena de montaña de municipio especial» como remedio. En diciembre del mismo año, el ascenso de Taoyuan aplicó directamente el nuevo sistema al distrito de Fuxing, sin pasar por la etapa de jefe de distrito designado.
+**26 de noviembre de 1994** — Tras la aprobación de la Ley de Autonomía de Provincias y Condados y la Ley de Autonomía de Municipios Especiales, se celebran las primeras elecciones directas para los alcaldes de Taipéi y Kaohsiung. Chen Shui-bian fue elegido alcalde de Taipéi y Wu Dun-yi alcalde de Kaohsiung. Este fue un hito crucial en la historia del autogobierno local [^7].
 
-Pero el estatus electo de los alcaldes de township/ciudad condal en zonas de llanura sigue perdiéndose por el ascenso — este problema estructural aún no tiene remedio generalizado [^10].
+**1999** — La Ley de Sistema Local sustituye a las leyes separadas de autonomía, integrando el marco legal del autogobierno local en todo el país. Aquí se sentaron las bases legales para la estructura de «nueve en uno».
 
-### Divergencia institucional: concejal de municipio especial vs. legislador
+**25 de diciembre de 2010** — Ascenso de las cinco ciudades: Nuevo Taipéi, Taichung, Tainan, Kaohsiung (que integró su condado) y Taipéi operan simultáneamente como municipios especiales. La geografía urbana de Taiwán se reorganiza en el modelo de las «cinco grandes ciudades» [^8]. Al mismo tiempo, los cinco municipios de montaña bajo la jurisdicción de los condados de Taipéi, Taichung y Kaohsiung (Wulai, Heping, Namasia, Taoyuan y Maolin) se transformaron en distritos; esto eliminó el estatus electo de sus jefes de municipio (pasando a ser designados por el alcalde), lo que generó controversias sobre los derechos de autonomía indígena.
 
-Los legisladores en 2008 pasaron a «circunscripción uninominal con dos votos» (distrito + lista de partido), mientras que los concejales de condado/ciudad siguen usando el «sistema de voto único no transferible en circunscripciones plurinominales (SNTV)» diseñado en los años 80 — mismos representantes electos, diseño institucional completamente distinto.
+**2014** — En enero, el Legislativo aprobó la enmienda a la Ley de Sistema Local para crear los cargos de «jefe de distrito para indígenas de montaña / representante ciudadano de distrito», recuperando parcialmente el derecho de autonomía electiva perdido en 2010 [^9]. El 25 de diciembre, con el ascenso de Taoyuan a municipio especial, Taiwán entró en la era de las «seis grandes ciudades» y el municipio de Fuxing se transformó simultáneamente en un distrito para indígenas de montaña.
 
-Esta divergencia lleva 18 años. Detrás está la vinculación de facciones locales e intereses partidistas — pero el impacto del SNTV en partidos pequeños / terceras fuerzas / representación diversa es mucho más profundo a nivel de concejales que de legisladores. Detalles en [sistema de concejales (議員制度)](/es/politics/city-councilor-system-taiwan/).
+**29 de noviembre de 2014** — Se celebran las primeras elecciones de «nueve en uno». Desde entonces, el esquema de nueve cargos se ha mantenido fijo.
 
-### La paradoja de escala del jefe de aldea/barrio
+---
 
-7.748 jefes de aldea/barrio en toda Taiwán — más que las 6.600 tiendas 7-Eleven. Cada cuatro años se celebran simultáneamente 7.748 microelecciones. Pero cada aldea/barrio tiene solo 2.000-5.000 electores en promedio; la economía política de este cargo es totalmente distinta a las otras ocho — independientes dominantes, tasa de reelección superior al 80%, subsidio mensual de NT$54.000 (no cuenta como salario), redes faccionales y relaciones personales importan más que la afiliación partidista [^11].
+## Tensiones en el diseño del sistema
 
-Discusión detallada en [sistema de jefe de aldea/barrio (村里長制度)](/es/politics/village-chief-system/).
+Aunque el modelo de nueve en uno parece natural, existen tensiones estructurales subyacentes que siguen evolucionando:
+
+### Ascenso administrativo vs. Autogobierno local
+
+El «ascenso» es un concepto central en la gobernanza urbana de Taiwán: pasar de ciudad provincial a municipio especial cambia la escala presupuestaria, la estructura de personal y el nivel administrativo. Sin embargo, el ascenso conlleva el efecto secundario de «perder líderes electos»: los alcaldes de municipios que antes eran electos pierden ese estatus al convertirse en jefes de distrito designados.
+
+Este efecto se manifestó a gran escala en 2010 con el ascenso de las cinco ciudades, donde desapareció la elección directa de los jefes de los cinco municipios de montaña. El Legislativo intentó remediarlo en enero de 2014 creando el cargo de jefe de distrito para indígenas. En diciembre de ese mismo año, cuando Taoyuan ascendió, el municipio de Fuxing aplicó directamente el nuevo sistema sin pasar por la fase de jefes designados.
+
+No obstante, el estatus electo de los alcaldes de municipios en zonas llanas sigue desapareciendo debido a los ascensos administrativos; este problema estructural aún no ha recibido una solución generalizada [^10].
+
+### Divergencia entre concejales municipales y legisladores
+
+En 2008, los legisladores pasaron al sistema de «dos papeletas por distrito uninominal» (distrito + lista proporcional), mientras que los concejales locales siguen utilizando el sistema SNTV de la década de 1980. Aunque ambos son representantes electos, sus diseños institucionales son totalmente distintos.
+
+Esta divergencia ha persistido durante 18 años. Detrás de ella se encuentra el vínculo entre las facciones locales y los intereses partidistas; sin embargo, el impacto del SNTV en los partidos pequeños, las terceras fuerzas y la representatividad diversa es mucho más profundo a nivel de concejales que a nivel de legisladores. Ver detalles en [議員制度](/es/politics/city-councilor-system-taiwan/).
+
+### La paradoja de escala de los jefes de aldea/barrio
+
+Hay 7,748 jefes de aldea/barrio en Taiwán, más que las más de 6,600 tiendas 7-Eleven. Cada cuatro años se celebran 7,748 pequeñas elecciones simultáneas. Pero con un promedio de solo 2,000 a 5,000 votantes por barrio, la política económica de este cargo es distinta a la de los otros ocho: predominio de independientes, tasas de reelección superiores al 80%, subsidios mensuales de NT$54,000 (que no se consideran salario) y una importancia mayor de las relaciones personales y facciones que de la ideología partidista [^11].
+
+Para un análisis detallado, consulte [村里長制度](/es/politics/village-chief-system/).
 
 ### La doble identidad de los distritos indígenas
 
-Los distritos indígenas de montaña de municipio especial provienen de townships indígenas de montaña; son a la vez distritos de municipio especial y, según el artículo 83-2 de la _Ley del Sistema Local_, «entidades de autonomía local», con su propio consejo de distrito y oficina de distrito [^9]. La doble identidad genera tensiones múltiples en asignación de recursos, políticas culturales, gestión de tierras. El jefe de distrito debe coordinar entre el gobierno del municipio especial, el Consejo de Pueblos Indígenas central y las asambleas tribales — trabajo completamente distinto al de un «jefe de distrito» común.
+Los distritos para indígenas de montaña surgieron de la transformación de municipios de montaña. Son tanto distritos de un municipio especial como «entidades de autogobierno local» según el artículo 83-2 de la Ley de Sistema Local, contando con su propia asamblea de representantes y oficina de distrito [^9]. Esta doble identidad genera tensiones en la distribución de recursos, políticas culturales y gestión de tierras. El jefe de distrito debe coordinar entre tres niveles: el gobierno municipal especial, el Consejo de Asuntos Indígenas (central) y las asambleas tribales, una labor muy distinta a la de un «jefe de distrito» convencional.
 
-Detalles en [jefe de distrito indígena de montaña de municipio especial (直轄市山地原住民區長)](/es/politics/indigenous-district-chief-system/).
-
----
-
-## Escenario concreto: una papeleta, nueve cargos
-
-El sábado 28 de noviembre de 2026 a las 8:00 a.m., los colegios electorales de los 22 condados y ciudades abren simultáneamente [^12]. Un votante experimenta el siguiente flujo:
-
-1. **Registro** — Presentar cédula de identidad y sello. El personal verifica el padrón electoral.
-2. **Recoger papeletas** — Según domicilio electoral, recibir las papeletas correspondientes. Electores de municipio especial reciben: alcalde de municipio especial / concejal de municipio especial / jefe de barrio — tres papeletas. Electores de condado/ciudad no municipio especial reciben: alcalde de condado/ciudad / concejal de condado/ciudad / alcalde de township/ciudad condal / representante de township/ciudad condal / jefe de aldea o barrio — cinco papeletas. Según estadísticas de la Comisión Electoral Central, 2026: electores de alcalde de municipio especial y alcalde de condado/ciudad suman 19.576.028 personas [^17].
-3. **Entrar al recinto de votación** — Marcar un candidato en cada papeleta. Candidatos a jefe de aldea/barrio pueden ser 3-10, a concejal 30-50 (circunscripciones plurinominales); tiempo promedio de lectura y marcado: 5-15 minutos.
-4. **Votar** — Depositar cada papeleta en su urna correspondiente.
-
-De los nueve cargos, cada votante recibe en la práctica 3-5 papeletas (según si su domicilio está en municipio especial, distrito indígena de montaña, islas, etc.). Electores indígenas reciben adicionalmente papeletas de legislador indígena / jefe de distrito indígena / representante de consejo de distrito indígena.
-
-Colores de las papeletas 2026: alcalde de municipio especial, alcalde de condado/ciudad (amarillo claro) / concejal de distrito (blanco) / concejal indígena de montaña (verde claro) / concejal indígena de llanura (azul claro) / alcalde de township/ciudad condal, jefe de distrito indígena de montaña (amarillo dorado) / representante de township/ciudad condal de distrito (rosa claro) / representante indígena de llanura, representante de consejo de distrito indígena de montaña (naranja claro) / jefe de barrio de municipio especial y ciudad (rosa) / jefe de aldea/barrio de condado (blanco) — colores diferenciados para evitar depositar en urna equivocada [^13].
+Ver detalles en [直轄市山地原住民區長](/es/politics/indigenous-district-chief-system/).
 
 ---
 
-## Comparación internacional: ¿es el «nueve en uno» un producto especial de Taiwán?
+## El escenario concreto: nueve cargos en una papeleta
 
-El diseño de «votación simultánea» varía entre democracias. El «nueve en uno» de Taiwán es un diseño relativamente complejo pero no único:
+El sábado 28 de noviembre de 2026, a las ocho de la mañana, los centros de votación de los 22 condados y ciudades de Taiwán abrirán simultáneamente [^12]. Un votante experimentará el siguiente proceso:
 
-**Estados Unidos**: Elecciones federales / estatales / locales suelen dispersarse en años distintos. Pero en ciertos _election day_ (primer martes de noviembre) pueden votarse simultáneamente presidente + congreso + gobernador + referéndum local + concejal local + alcalde + juez (en algunos estados los jueces son electos) — en Texas posible votar más de 20 cargos en un día [^14].
+1. **Registro** — Presentar su documento de identidad y sello. El personal verifica el padrón electoral.
+2. **Recogida de papeletas** — Recibir las papeletas correspondientes según su domicilio registrado. Los votantes de municipios especiales recibirán tres: Alcalde de municipio especial / Concejal de municipio especial / Jefe de barrio. Los votantes de otras zonas recibirán cinco: Alcalde de condado/ciudad / Concejal de condado/ciudad / Alcalde de municipio/distrito / Representante ciudadano de municipio/distrito / Jefe de aldea o barrio. Según las estadísticas de la CEC, para 2026 se espera que un total de 19,576,028 personas voten para alcaldes de municipios especiales y condados/ciudades [^17].
+3. **Cabina de votación** — Marcar un candidato en cada papeleta. Un candidato a jefe de aldea puede haber entre 3 y 10, mientras que para concejal puede haber entre 30 y 50 (en distritos plurinominales); el proceso de lectura toma entre 5 y 15 minutos.
+4. **Votación** — Depositar cada papeleta en la urna correspondiente a su cargo.
 
-**Japón**: Elecciones locales unificadas cada 4 años, votación simultánea de gobernador / asamblea prefectural / alcalde municipal / asamblea municipal. Pero estas cuatro elecciones no tienen fecha unificada nacional — cada prefectura puede elegir fecha distinta. Grado de «unificación» menor que en Taiwán [^15].
+Dependiendo de si reside en un municipio especial, en un distrito indígena o en una isla, el votante recibirá entre 3 y 5 papeletas. Los votantes indígenas recibirán además papeletas para representantes indígenas, jefes de distrito y representantes ciudadanos de distrito.
 
-**Corea del Sur**: «전국동시지방선거» (elecciones locales simultáneas nacionales) cada 4 años, votación simultánea de gobernador provincial/metropolitano / superintendente de educación / concejal provincial/metropolitano / alcalde de distrito/ciudad/condado / concejal de distrito/ciudad/condado / comité de inspección escolar / representante proporcional / comité de educación, etc. — lógica similar al nueve en uno taiwanés, pero con elección independiente de superintendente de educación (director de educación separado del jefe administrativo) [^16].
-
-**Reino Unido**: Elecciones locales dispersas; concejo municipal / concejo condal / comisionado de policía suelen ser en fechas distintas. Cargos simultáneos usualmente menos de 3 tipos.
-
-**Alemania**: Bajo federalismo, cada _Land_ decide fechas de elecciones locales. Cargos simultáneos según _Land_ (usualmente 1-3 tipos).
-
-Visto en comparación, el formato nueve en uno de Taiwán se acerca al modelo coreano — votación simultánea de múltiples cargos con fecha unificada nacional. La diferencia es que Taiwán tiene el cargo independiente de «distrito indígena de montaña de municipio especial» — respuesta institucional concreta de Taiwán a los derechos de autonomía indígena, diseño que la mayoría de países no tiene.
+Colores de las papeletas en 2026: Alcalde de municipio especial y alcalde de condado/ciudad (amarillo claro) / Concejal de distrito (blanco) / Concejal indígena de montaña (verde claro) / Concejal indígena de tierras bajas (azul claro) / Alcalde de municipio/distrito y jefe de distrito indígena (dorado) / Representante ciudadano de municipio/distrito (rosa claro) / Representante ciudadano indígena de tierras bajas o de distrito indígena (naranja claro) / Jefe de barrio en municipios especiales o ciudades (rosa) / Jefe de aldea en condados (blanco). La distinción por colores evita errores al depositar las papeletas [^13].
 
 ---
 
-## Por qué vale la pena valorar este formato
+## Comparación internacional: ¿Es el "nueve en uno" un producto único de Taiwán?
 
-El nueve en uno no es el diseño final planificado en la Constitución de 1947; es el resultado de acumulación gradual durante sesenta y cinco años (1950-2014). Cada cargo tiene su historia; cada hito institucional corresponde a las elecciones de una época.
+El diseño de «votación simultánea» varía entre democracias. El modelo de Taiwán es complejo pero no único:
 
-**Para el votante**, este formato significa que detrás de una papeleta hay un sistema completo de autonomía local — del jefe de aldea/barrio al alcalde de municipio especial, del representante de township/ciudad condal al concejal de condado/ciudad, cada cuatro años el pueblo puede recomponer simultáneamente a todos los jefes y representantes electos locales. Algo raro a nivel mundial.
+**Estados Unidos**: Las elecciones federales, estatales y locales suelen estar dispersas en años distintos. Sin embargo, en ciertos días de elección (el primer martes de noviembre), se pueden votar simultáneamente el presidente, el Congreso, gobernadores, referéndums locales, concejales, alcaldes y jueces (en algunos estados los jueces son electos) — en Texas, esto puede superar los 20 cargos en un solo día [^14].
 
-**Para el candidato**, este formato significa lógicas de campaña diversas — alcalde de municipio especial compite en debates de política, concejal en configuración de votos SNTV, jefe de aldea/barrio en trabajo de base local, jefe de distrito indígena en redes tribales. La economía política de cada cargo es totalmente distinta, pero la votación simultánea hace que todos compartan el mismo ciclo electoral.
+**Japón**: Las elecciones locales unificadas se celebran cada 4 años, votando simultáneamente gobernadores, miembros de las asambleas prefecturales, alcaldes y concejales de municipios. No obstante, la fecha no es nacionalmente uniforme; cada prefectura puede elegir su propio día. El grado de «unificación» es menor que en Taiwán [^15].
 
-**Para la infraestructura democrática**, este formato significa que la Comisión Electoral Central, comisiones electorales de condados/ciudades, administración de registro civil, policía, buró de investigación, Control Yuan, medios, organizaciones cívicas, ingenieros de g0v, centros de verificación — todo un conjunto de instituciones se somete a prueba de estrés simultánea cada cuatro años.
+**Corea del Sur**: Las «Elecciones Locales Simultáneas Nacionales» se celebran cada 4 años, votando simultáneamente gobernadores provinciales, superintendentes de educación, miembros de asambleas provinciales, alcaldes de condados/ciudades, concejales, comisionados de educación y representantes proporcionales. La lógica es similar a la de Taiwán, pero con elecciones de superintendentes de educación independientes del ejecutivo [^16].
 
-La elección del 28 de noviembre de 2026 es la sexta votación simultánea nueve en uno de Taiwán. Cada una es una prueba de estrés para esta infraestructura. Contexto detallado de las elecciones 2026 y análisis de presiones externas en [elecciones nueve en uno 2026 (2026 九合一選舉)](/es/politics/2026-local-elections-taiwan/).
+**Reino Unido**: Las elecciones locales están dispersas; las elecciones de consejos municipales, condados o comisionados de policía suelen ocurrir en fechas distintas. El número de cargos votados simultáneamente suele ser inferior a tres.
 
-Artículos completos de capa institucional: [historial de umbrales de derecho a voto (投票權門檻歷史)](/es/politics/voting-rights-threshold-history/) · [transparencia de donaciones políticas (政治獻金透明度)](/es/politics/political-donation-transparency/) · [sistema de la Comisión Electoral Central (中選會制度)](/es/politics/central-election-commission/) · [sistema de concejales (議員制度)](/es/politics/city-councilor-system-taiwan/) · [sistema de jefe de aldea/barrio (村里長制度)](/es/politics/village-chief-system/) · [jefe de distrito indígena de montaña de municipio especial (直轄市山地原住民區長)](/es/politics/indigenous-district-chief-system/) · [boletín electoral (選舉公報)](/es/politics/election-bulletin-system/)
+**Alemania**: En el sistema federal, las fechas de las elecciones locales las decide cada estado (_Land_). El número de cargos varía según el estado (normalmente entre 1 y 3).
 
-Entrada principal de curación de infraestructura democrática: [Hub Político (政治 Hub)](/politics)
+En comparación internacional, el modelo de Taiwán se asemeja al de Corea del Sur por la votación de múltiples cargos en una fecha nacional unificada. La diferencia es que Taiwán cuenta con el cargo específico de «distrito para indígenas de montaña», una respuesta institucional concreta a los derechos de autonomía indígena que la mayoría de los países no poseen.
+
+---
+
+## Por qué este modelo merece ser valorado
+
+El sistema de "nueve en uno" no fue un diseño final planeado en 1947, sino el resultado de una acumulación gradual durante sesenta y cinco años (1950-2014). Cada cargo tiene su propia historia y cada hito institucional responde a una elección de su época.
+
+**Para el votante**, este esquema significa que detrás de una sola papeleta existe un sistema completo de autogobierno local: desde el jefe de aldea hasta el alcalde de municipio especial, permitiendo que cada cuatro años la ciudadanía reorganice simultáneamente a todos sus líderes y representantes locales. Esto es poco común en el mundo.
+
+**Para los candidatos**, significa una lógica de campaña diversa: los alcaldes dependen del debate de políticas, los concejales del sistema SNTV para la distribución de votos, los jefes de aldea del trabajo comunitario local y los jefes de distrito indígena de sus redes tribales. Aunque la política económica de cada cargo es distinta, la votación simultánea permite que todos compartan el mismo ciclo electoral.
+
+**Para la infraestructura democrática**, significa que la CEC, las comisiones electorales locales, el registro civil, la policía, la investigación criminal, el Control, los medios de comunicación, las organizaciones civiles, los ingenieros de g0v y los centros de verificación someten sus capacidades a una prueba de estrés masiva cada cuatro años.
+
+Las elecciones del 28 de noviembre de 2026 serán la sexta vez que Taiwán celebra estas elecciones simultáneas. Cada una es una prueba de resistencia para esta infraestructura. Para un análisis detallado sobre el contexto y las presiones externas de las elecciones de 2026, consulte [2026 九合一選舉](/es/politics/2026-local-elections-taiwan/).
+
+Artículos relacionados sobre la capa institucional: [投票權門檻歷史](/es/politics/voting-rights-threshold-history/) · [政治獻金透明度](/es/politics/political-donation-transparency/) · [中選會制度](/es/politics/central-election-commission/) · [議員制度](/es/politics/city-councilor-system-taiwan/) · [村里長制度](/es/politics/village-chief-system/) · [直轄市山地原住民區長](/es/politics/indigenous-district-chief-system/) · [選舉公報](/es/politics/election-bulletin-system/)
+
+Portal principal de infraestructura democrática: [政治 Hub](/politics)
 
 🧬
 
@@ -215,40 +215,40 @@ Entrada principal de curación de infraestructura democrática: [Hub Político (
 
 ## Referencias
 
-[^1]: [Decimocuarta elección de cargos públicos locales de la República de China — Wikipedia](https://zh.wikipedia.org/wiki/2014年中華民國地方公職人員選舉) — Artículo sobre las elecciones nueve en uno de 2014, primera vez con nueve cargos completos simultáneos
+[^1]: [Elecciones de funcionarios locales de la décima cuarta legislatura de la República de China — Wikipedia](https://zh.wikipedia.org/wiki/2014年中華民國地方公職人員選舉) — Entrada sobre las elecciones de nueve en uno de 2014, primera vez con nueve cargos completos.
 
-[^2]: [Elecciones de cargos públicos locales de la República de China — Artículo general de Wikipedia](https://zh.wikipedia.org/wiki/中華民國地方公職人員選舉) — Elecciones de cargos públicos locales de la República de China — Artículo general de Wikipedia fuente oficial
+[^2]: [Elecciones de funcionarios locales de la República de China — Wikipedia](https://zh.wikipedia.org/wiki/中華民國地方公職人員選舉) — Fuente oficial de información general.
 
-[^3]: [Elecciones de cargos públicos locales de la República de China 2026 — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Calendario electoral 2026 de la Comisión Electoral Central
+[^3]: [Elecciones de funcionarios locales de la República de China de 2026 — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Cronograma electoral de la CEC para 2026.
 
-[^4]: [Ley de Elección y Revocación de Cargos Públicos — Base de Datos Nacional de Leyes](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Ley de Elección y Revocación de Cargos Públicos — Base de Datos Nacional de Leyes fuente oficial
+[^4]: [Ley de Elección y Destitución de Funcionarios Públicos — Base de Datos Legislativa Nacional](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Fuente oficial de la ley.
 
-[^5]: [Condados y ciudades de la República de China — Wikipedia](https://zh.wikipedia.org/wiki/中華民國縣市) — Condados y ciudades de la República de China — Wikipedia fuente oficial
+[^5]: [Condados y ciudades de la República de China — Wikipedia](https://zh.wikipedia.org/wiki/中華民國縣市) — Fuente oficial sobre la división administrativa.
 
-[^6]: [Historia administrativa de Taipéi — Departamento de Asuntos Civiles del Gobierno de Taipéi](https://ca.gov.taipei/) — Historia administrativa de Taipéi — Departamento de Asuntos Civiles del Gobierno de Taipéi fuente oficial
+[^6]: [Evolución administrativa de Taipéi — Oficina de Asuntos Civiles del Gobierno Municipal de Taipéi](https://ca.gov.taipei/) — Fuente oficial sobre la historia de Taipéi.
 
-[^7]: [Elecciones de alcalde de municipio especial de la República de China 1994 — Wikipedia](https://zh.wikipedia.org/wiki/1994年中華民國直轄市長選舉) — Elecciones de alcalde de municipio especial de la República de China 1994 — Wikipedia fuente oficial
+[^7]: [Elecciones de alcaldes de municipios especiales de la República de China de 1994 — Wikipedia](https://zh.wikipedia.org/wiki/1994年中華民國直轄市長選舉) — Fuente oficial sobre las elecciones de 1994.
 
-[^8]: [Reorganización de municipios especiales de la República de China 2010 — Wikipedia](https://zh.wikipedia.org/wiki/2010年中華民國直轄市改制) — Reorganización de municipios especiales de la República de China 2010 — Wikipedia fuente oficial
+[^8]: [Reestructuración de municipios especiales de la República de China en 2010 — Wikipedia](https://zh.wikipedia.org/wiki/2010年中華民國直轄市改制) — Fuente oficial sobre el ascenso de las cinco ciudades.
 
-[^9]: [Artículo 83-2 de la Ley del Sistema Local — Base de Datos Nacional de Leyes](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Disposiciones sobre distritos indígenas de montaña de municipio especial en artículos 83-2 a 83-8; proceso de reorganización de cinco townships indígenas de montaña en 2010 y aprobación en tercera lectura el 14 de enero de 2014, ver [comunicado del Ministerio del Interior](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585)
+[^9]: [Artículo 83-2 de la Ley de Sistema Local — Base de Datos Legislativa Nacional](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Las disposiciones para distritos indígenas se encuentran en los artículos 83-2 al 83-8; para el proceso de transformación de 2010 y la aprobación de la reforma en enero de 2014, ver [Comunicado de prensa del Ministerio del Interior](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585).
 
-[^10]: [The Reporter — La pérdida de elección popular tras el ascenso](https://www.twreporter.org/) — Análisis de efectos secundarios del ascenso (enlace a reportaje concreto pendiente)
+[^10]: [Reporter — La democracia perdida tras el ascenso administrativo](https://www.twreporter.org/) — Análisis sobre los efectos secundarios del ascenso (enlace de reporte pendiente).
 
-[^11]: [¡Ajuste salarial coordinado con militares, funcionarios y docentes! Ministerio del Interior aumenta subsidios de asistentes de concejales y jefes de aldea/barrio desde el 1/7, nuevo aumento del 4% el 1 de enero del próximo año — Ministerio del Interior](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Comunicado de prensa del Departamento de Asuntos Civiles del Ministerio del Interior del 16 de julio de 2026: subsidio para asuntos de jefe de aldea/barrio pasa de NT$50.000 a NT$54.000 mensuales desde el 1 de julio de 2026; en zonas indígenas de NT$60.000 a NT$64.800.
+[^11]: [¡Ajuste salarial para militares y docentes! El Ministerio del Interior aumenta la ayuda para asistentes de concejales y jefes de aldea/barrio a partir del 1 de julio; aumento adicional del 4% el próximo año — Ministerio del Interior](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Comunicado del Departamento de Asuntos Civiles del Ministerio del Interior, 16 de julio de 2026. El subsidio para jefes de aldea/barrio subirá de NT$50,000 a NT$54,000 mensuales desde el 1 de julio de 2026; en zonas indígenas, de NT$60,000 a NT$64,800.
 
-[^12]: [Comisión Electoral Central — Calendario electoral 2026](https://web.cec.gov.tw/) — Comisión Electoral Central — Calendario electoral 2026 fuente oficial
+[^12]: [Comisión Central de Elecciones (CEC) — Cronograma electoral de 2026](https://web.cec.gov.tw/) — Fuente oficial del cronograma de la CEC.
 
-[^13]: [Liberty Times — ¿Qué hacer si se vota en la urna equivocada en referéndum o elección de concejal?](https://news.ltn.com.tw/news/politics/breakingnews/5656406) — Reportaje del 28 de noviembre de 2026, citando anuncio de la Comisión Electoral Central sobre colores de papeletas
+[^13]: [Liberty Times — ¿Qué hacer si se vota en la urna incorrecta en referéndums o elecciones de concejales?](https://news.ltn.com.tw/news/politics/breakingnews/5656406) — Reporte del 28 de noviembre de 2026, citando los colores de las papeletas anunciados por la CEC.
 
-[^14]: [Comisión Federal de Elecciones — Día de Elección](https://www.fec.gov/) — Comisión Federal de Elecciones — Día de Elección fuente oficial
+[^14]: [Federal Election Commission — Election Day](https://www.fec.gov/) — Fuente oficial de la FEC (EE. UU.).
 
-[^15]: [Elecciones locales unificadas — Wikipedia en japonés](https://ja.wikipedia.org/wiki/統一地方選挙) — Elecciones locales unificadas — Wikipedia en japonés fuente oficial
+[^15]: [統一地方選挙 — Wikipedia japonesa](https://ja.wikipedia.org/wiki/統一地方選挙) — Fuente oficial sobre elecciones locales unificadas en Japón.
 
-[^16]: [전국동시지방선거 — Wikipedia en coreano](https://ko.wikipedia.org/wiki/전국동시지방선거) — 전국동시지방선거 — Wikipedia en coreano fuente oficial
+[^16]: [전국동시지방선거 — Wikipedia coreana](https://ko.wikipedia.org/wiki/전국동시지방선거) — Fuente oficial sobre las elecciones locales simultáneas en Corea del Sur.
 
-[^17]: [¡Votación nueve en uno 2026 el 28/11! Lista de candidatos a 22 alcaldes, elegibilidad, calendario electoral de un vistazo](https://www.businessweekly.com.tw/focus/blog/3023436) — Business Weekly citando estadísticas de la Comisión Electoral Central: electores de alcalde de municipio especial y alcalde de condado/ciudad suman 19.576.028 personas, sin desglose separado.
+[^17]: [¡Votación de nueve en uno el 28/11! Lista de candidatos, requisitos y cronograma de 2026 a la vista](https://www.businessweekly.com.tw/focus/blog/3023436) — Business Weekly cita estadísticas de la CEC: un total de 19,576,028 votantes para alcaldes de municipios especiales y condados/ciudades.
 
 ---
 
-_v1.0 | 2026-05-27 | Nacido de la directiva de Zheyu «artículos, ayúdame a ponerlos todos uno a uno en article-inbox» + decisión Option D Tier 1.1 #1 artículo ancla._
+_v1.0 | 2026-05-27 | Artículo ancla Tier 1.1 generado tras la directiva de Zheyu y la decisión de la Opción D._
