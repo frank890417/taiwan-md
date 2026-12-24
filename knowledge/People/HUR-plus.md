@@ -2,6 +2,10 @@
 title: 'HUR+：DD52 亞軍到 Zepp New Taipei，五年不停的九人女團'
 description: '選秀節目亞軍出道的台灣女團，2020 年以風暴黑桃之姿在 DD52 冠軍賽輸了 2.5 分，製作人砸五千萬成立經紀公司，走「越不一樣越好」、刻意不像韓團的路線。擴編為九人後成員來自台灣、英國、蒙古、印尼與越南，粉絲十分鐘集資 150 萬送團赴韓打歌。六年後三張專輯在手，是同期出道團體中唯一還在發片的，並登上曼谷舞台。'
 date: 2026-04-23
+image: '/article-images/people/hur-girl-group-stage-2021.webp'
+imageCredit: '馬來糕 / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%A5%B3%E5%AD%90%E5%9C%98%E9%AB%94-HUR.jpg'
 category: 'People'
 tags:
   [
@@ -74,6 +78,9 @@ HUR，取自 Hurricane（風暴黑桃的英文隊名縮寫），同時諧音 Her
 隊長利善榛的故事值得單獨提一筆。她大學時期被挖掘參加網路節目和廣告，但家人反對她走演藝路。她考取了空服員執照，一邊當空姐一邊跑通告，直到 2023 年為了專心投入《未來少女》，正式從航空公司離職[^11]。從空姐到偶像團體隊長，這個選擇在台灣偶像產業的薪資結構下，基本上是一次經濟自殺。她做了。
 
 2021 年 11 月 5 日，HUR 發行首張專輯《REVELATION 啟示錄》[^2]。開頭曲〈Pain Killer〉引發高討論度，音樂風格走的是 R&B 底子加上獨立電子樂的攻擊性，跟當時華語女團的甜美主流路線徹底拉開距離[^4]。
+
+![HUR 六名成員並肩站在台上，背後布幕寫著「HUR首張專輯簽唱會」](/article-images/people/hur-revelation-signing-taichung-2022.webp)
+_HUR 六名成員在台中的首張專輯《REVELATION》簽唱會，攝於 2022 年 2 月 19 日。Photo: [WrdsDx8seW / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%A5%B3%E5%AD%90%E5%9C%98%E9%AB%94HUR.jpg), CC0_
 
 > **📝 策展人筆記**
 > 在 DD52 的四組隊伍裡，風暴黑桃以強烈舞台表現著稱，跟冠軍烈焰之心的「甜美、活力」形成對比[^1]。斐立普出道後把這個對比推到極端：目標是做一個**刻意不像韓團**的團體。
