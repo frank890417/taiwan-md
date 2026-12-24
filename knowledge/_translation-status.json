@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T03:36:41+08:00",
-    "zhCommitHead": "411029af15",
+    "lastUpdated": "2026-12-25T03:55:38+08:00",
+    "zhCommitHead": "32cc0ba2e2",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1486,
-        "fresh": 1294,
-        "stale": 14,
+        "fresh": 1295,
+        "stale": 13,
         "metadata_stale": 9,
         "missing": 169,
         "orphan": 0
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1226,
-        "stale": 35,
+        "fresh": 1227,
+        "stale": 34,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -73879,19 +73879,19 @@
         "de": {
           "path": "de/Society/taiwan-defense-modernization.md",
           "translatedFrom": "Society/台灣國防與軍事現代化.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:88d0dbdb8874357c",
-          "sourceBodyHash": "sha256:22e1d83beded6641",
-          "translatedAt": "2026-09-25T04:57:31+08:00",
+          "sourceCommitSha": "87dd202e87",
+          "sourceContentHash": "sha256:b2088dd609299aa4",
+          "sourceBodyHash": "sha256:962d46f623178203",
+          "translatedAt": "2026-12-24T19:47:36.030975+00:00",
           "translationLastCommit": "952e5719",
           "translationLastModified": "2026-12-05T02:43:56+08:00",
           "inferred": false,
-          "footnoteDefs": 22,
-          "bytes": 33123,
+          "footnoteDefs": 23,
+          "bytes": 36042,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (23→22)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -133310,19 +133310,19 @@
         "ru": {
           "path": "ru/People/takeshi-kaneshiro.md",
           "translatedFrom": "People/金城武.md",
-          "sourceCommitSha": "a9322956ed",
-          "sourceContentHash": "sha256:55178af9281f4694",
-          "sourceBodyHash": "sha256:17690ed615ebe1ca",
-          "translatedAt": "2026-11-27T07:30:49+08:00",
+          "sourceCommitSha": "527bea14b3",
+          "sourceContentHash": "sha256:2eeeb0933210fbb4",
+          "sourceBodyHash": "sha256:65ef52147b5ae3a9",
+          "translatedAt": "2026-12-24T19:37:12.813440+00:00",
           "translationLastCommit": "b1fbad33",
           "translationLastModified": "2026-11-27T10:14:38+08:00",
           "inferred": false,
-          "footnoteDefs": 14,
-          "bytes": 20332,
+          "footnoteDefs": 47,
+          "bytes": 70579,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (47→14)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/People/takeshi-kaneshiro.md",
@@ -149850,8 +149850,8 @@
           "sourceContentHash": "sha256:8704ecabc85e7b4a",
           "sourceBodyHash": "sha256:8395245f1c340b2c",
           "translatedAt": "2026-12-24T17:53:23.044025+00:00",
-          "translationLastCommit": "8c989a76",
-          "translationLastModified": "2026-11-24T12:34:03+08:00",
+          "translationLastCommit": "32cc0ba2",
+          "translationLastModified": "2026-12-25T03:36:42+08:00",
           "inferred": false,
           "footnoteDefs": 38,
           "bytes": 91448,
