@@ -8,7 +8,7 @@ date: 2026-12-25
 
 查核者不是作者。44 條腳註的網址這次全部重新打開；喀飛論文是 PDF，抽字後直接讀，其餘用 WebFetch 要原句。WebFetch 的回覆是工具摘出的短句，有些條目它只肯轉述，不是整頁截圖。
 
-結果：支持 32 條、改過 12 條、整條刪除 0 條。沒有打不開的來源。
+結果：支持 31 條、改過 13 條、整條刪除 0 條。沒有打不開的來源。
 
 | 編號 | 網址 | 結果 | 看到的原句或改了什麼 |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ date: 2026-12-25
 | 27 | <https://soundtraces.tw/en/electronic-nezha-appears-at-temple-festivals-in-tainan-and-k/> | 支持 | 朴子、2004 綜藝節目、2005 鹽水、遊客上傳、32 尊 LED 都有 |
 | 28 | <https://umfworldwide.com/ultra-worldwide-announces-taiwanese-expansion> | 改過 | 頁面沒有寫 2014 年，也沒說每年都叫 Road to Ultra，改成「連續第五年在台灣辦活動」；公告是活動前發的，改成「宣布」「訂在」 |
 | 29 | <https://mixmag.asia/read/looptopia-triumphantly-debuted-to-a-crowd-of-32-000-in-taiwan-features> | 支持 | first homegrown multi-day、three-stage、32,000、50,000、「finally ready」都有 |
-| 30 | <https://trippin.world/feature/organik-festival> | 支持 | Smoke Machine 的 podcast／events series／label、2012、black sand beach |
+| 30 | <https://trippin.world/feature/organik-festival> | 改過 | Smoke Machine 的 podcast／events series／label、2012、「black sand beach just beyond Hualien」；原稿「花蓮外海邊」會讀成外海，改成「花蓮市區外」 |
 | 31 | <https://lifeinarpeggio.com/blog/review-organik-festival-2019> | 支持 | 「just over a thousand people」、近乎全黑、至少一個舞台有音樂 |
 | 32 | <https://mixmag.asia/read/taiwan-organik-festival-2022-events> | 改過 | 這是活動前公告，原稿寫成已經復辦，改成「宣布復辦」；腳註說明同步改 |
 | 33 | <https://www.mirrormedia.mg/story/amp/20180609ent002> | 支持 | 2012 年末、走廊直角空間、團隊與駐場 DJ 出走、傳歇業 |
