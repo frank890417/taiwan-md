@@ -41,7 +41,7 @@ A map is a way of seeing. Who is drawing it, for whom, and what is deliberately 
 
 ## One Island, Two Names, Five Hundred Years of Shape
 
-What does Taiwan look like? Many people in Taiwan will say: a sweet potato (番薯, bān-tsî in Taiwanese).[^2]
+What does Taiwan look like? Many people in Taiwan will say: a sweet potato (番薯, han-tsî in Taiwanese).[^2]
 
 The sweet potato metaphor is not only about shape. Early immigrants crossed the treacherous Black Water Channel to make a living in Taiwan, and the sweet potato was the easiest crop to survive: it could grow in poor soil, needed little water, and lay underground, safe from typhoons. Taiwanese people called themselves "sweet potato folk" (番薯仔), with an implicit meaning: we are as tough as sweet potatoes.[^2]
 
