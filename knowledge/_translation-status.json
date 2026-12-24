@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T01:32:55+08:00",
-    "zhCommitHead": "fe87e771e9",
+    "lastUpdated": "2026-12-25T01:52:57+08:00",
+    "zhCommitHead": "e1e5160ee6",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1486,
-        "fresh": 1289,
-        "stale": 18,
+        "fresh": 1290,
+        "stale": 17,
         "metadata_stale": 10,
         "missing": 169,
         "orphan": 0
@@ -43341,19 +43341,19 @@
         "ar": {
           "path": "ar/Technology/taiwan-semiconductor-industry.md",
           "translatedFrom": "Technology/半導體產業.md",
-          "sourceCommitSha": "0167b3f7ea",
-          "sourceContentHash": "sha256:488a87fd00753634",
-          "sourceBodyHash": "sha256:62653b3db6855e1b",
-          "translatedAt": "2026-12-20T20:16:19.814822+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:927a146c79efb9ca",
+          "sourceBodyHash": "sha256:c43cd393e53bbd53",
+          "translatedAt": "2026-12-24T17:39:50.873953+00:00",
           "translationLastCommit": "91c71a85",
           "translationLastModified": "2026-12-21T05:45:40+08:00",
           "inferred": false,
-          "footnoteDefs": 33,
-          "bytes": 92272,
+          "footnoteDefs": 34,
+          "bytes": 93171,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (34→33)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/Technology/taiwan-semiconductor-industry.md",
@@ -61696,8 +61696,8 @@
           "sourceContentHash": "sha256:fd35a3f42b6ffa80",
           "sourceBodyHash": "sha256:f880ab88a9f23f7e",
           "translatedAt": "2026-12-24T22:18:07+08:00",
-          "translationLastCommit": "aa19bc03",
-          "translationLastModified": "2026-12-17T03:39:42+08:00",
+          "translationLastCommit": "e1e5160e",
+          "translationLastModified": "2026-12-25T01:32:56+08:00",
           "inferred": false,
           "footnoteDefs": 7,
           "bytes": 13238,
