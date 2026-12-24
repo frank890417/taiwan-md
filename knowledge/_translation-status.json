@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-24T11:57:27+08:00",
-    "zhCommitHead": "ac3affa3c8",
+    "lastUpdated": "2026-12-24T12:22:07+08:00",
+    "zhCommitHead": "0ca6ac65d7",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1486,
-        "fresh": 1218,
-        "stale": 43,
+        "fresh": 1219,
+        "stale": 42,
         "metadata_stale": 57,
         "missing": 168,
         "orphan": 0
@@ -27632,8 +27632,8 @@
           "sourceContentHash": "sha256:724b8cc229be578b",
           "sourceBodyHash": "sha256:6abe49a5ad48328e",
           "translatedAt": "2026-12-24T02:17:14.800674+00:00",
-          "translationLastCommit": "2c5de8c8",
-          "translationLastModified": "2026-11-19T11:13:10+08:00",
+          "translationLastCommit": "0ca6ac65",
+          "translationLastModified": "2026-12-24T11:57:28+08:00",
           "inferred": false,
           "footnoteDefs": 35,
           "bytes": 76218,
@@ -73880,8 +73880,8 @@
           "sourceContentHash": "sha256:b2088dd609299aa4",
           "sourceBodyHash": "sha256:962d46f623178203",
           "translatedAt": "2026-12-24T03:32:15.137454+00:00",
-          "translationLastCommit": "be84dc2a",
-          "translationLastModified": "2026-11-19T01:23:30+08:00",
+          "translationLastCommit": "0ca6ac65",
+          "translationLastModified": "2026-12-24T11:57:28+08:00",
           "inferred": false,
           "footnoteDefs": 23,
           "bytes": 58284,
@@ -198149,19 +198149,19 @@
         "de": {
           "path": "de/Food/braised-pork-rice.md",
           "translatedFrom": "Food/台灣滷肉飯.md",
-          "sourceCommitSha": "dba1a13f6",
-          "sourceContentHash": "sha256:6170c025ca20811f",
-          "sourceBodyHash": "sha256:41cfdb3eed2dcde1",
-          "translatedAt": "2026-10-15T23:07:45.009761+00:00",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:5a36fc731bb1c77f",
+          "sourceBodyHash": "sha256:f37c98b31389a204",
+          "translatedAt": "2026-12-24T03:45:02+08:00",
           "translationLastCommit": "fdc87f68",
           "translationLastModified": "2026-10-16T07:33:08+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 12537,
+          "footnoteDefs": 6,
+          "bytes": 12014,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (6→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
