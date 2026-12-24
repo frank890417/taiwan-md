@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T04:19:37+08:00",
-    "zhCommitHead": "5b0c47821e",
+    "lastUpdated": "2026-12-25T04:27:46+08:00",
+    "zhCommitHead": "cb4cd0db22",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1486,
-        "fresh": 1291,
-        "stale": 17,
+        "fresh": 1292,
+        "stale": 16,
         "metadata_stale": 8,
         "missing": 170,
         "orphan": 0
@@ -33307,8 +33307,8 @@
           "sourceContentHash": "sha256:7fd5cd0f429011a8",
           "sourceBodyHash": "sha256:281cd71fd1a0becd",
           "translatedAt": "2026-12-24T18:45:42.641329+00:00",
-          "translationLastCommit": "ebc2fb91",
-          "translationLastModified": "2026-12-12T20:09:25+08:00",
+          "translationLastCommit": "cb4cd0db",
+          "translationLastModified": "2026-12-25T04:19:37+08:00",
           "inferred": false,
           "footnoteDefs": 42,
           "bytes": 58303,
@@ -73959,8 +73959,8 @@
           "sourceContentHash": "sha256:147407ceb406fcdd",
           "sourceBodyHash": "sha256:7222edec6e1ea830",
           "translatedAt": "2026-12-24T19:56:04.432839+00:00",
-          "translationLastCommit": "a462ca04",
-          "translationLastModified": "2026-12-05T09:11:08+08:00",
+          "translationLastCommit": "cb4cd0db",
+          "translationLastModified": "2026-12-25T04:19:37+08:00",
           "inferred": false,
           "footnoteDefs": 85,
           "bytes": 119865,
@@ -76771,19 +76771,19 @@
         "vi": {
           "path": "vi/Society/lgbtq-in-taiwan.md",
           "translatedFrom": "Society/LGBTQ.md",
-          "sourceCommitSha": "a0c20e5cef",
-          "sourceContentHash": "sha256:2dceb8d4eac7775f",
-          "sourceBodyHash": "sha256:693cd449aa89ed1d",
-          "translatedAt": "2026-12-18T22:17:03+08:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:4bbebe1569b5e3bf",
+          "sourceBodyHash": "sha256:36eb98a8d092da44",
+          "translatedAt": "2026-12-24T22:18:12+08:00",
           "translationLastCommit": "70d97ad0",
           "translationLastModified": "2026-12-18T23:28:03+08:00",
           "inferred": false,
-          "footnoteDefs": 13,
-          "bytes": 20891,
+          "footnoteDefs": 15,
+          "bytes": 21636,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (15→13)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Society/lgbtq-in-taiwan.md",
