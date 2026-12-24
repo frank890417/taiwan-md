@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T02:22:45+08:00",
-    "zhCommitHead": "e631cc111b",
+    "lastUpdated": "2026-12-25T03:26:27+08:00",
+    "zhCommitHead": "6616f95250",
     "totalZh": 1486,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1486,
-        "fresh": 1284,
-        "stale": 20,
+        "fresh": 1286,
+        "stale": 18,
         "metadata_stale": 13,
         "missing": 169,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1486,
-        "fresh": 1286,
-        "stale": 14,
+        "fresh": 1287,
+        "stale": 13,
         "metadata_stale": 17,
         "missing": 169,
         "orphan": 0
@@ -44,16 +44,16 @@
       },
       "es": {
         "total_zh": 1486,
-        "fresh": 1279,
-        "stale": 26,
+        "fresh": 1280,
+        "stale": 25,
         "metadata_stale": 11,
         "missing": 170,
         "orphan": 0
       },
       "fr": {
         "total_zh": 1486,
-        "fresh": 1273,
-        "stale": 32,
+        "fresh": 1274,
+        "stale": 31,
         "metadata_stale": 12,
         "missing": 169,
         "orphan": 0
@@ -68,8 +68,8 @@
       },
       "id": {
         "total_zh": 1486,
-        "fresh": 1276,
-        "stale": 20,
+        "fresh": 1277,
+        "stale": 19,
         "metadata_stale": 21,
         "missing": 169,
         "orphan": 0
@@ -33305,21 +33305,19 @@
         "es": {
           "path": "es/Technology/artificial-intelligence-development-strategy.md",
           "translatedFrom": "Technology/台灣人工智慧發展與未來策略.md",
-          "sourceCommitSha": "b22767fc05",
-          "sourceContentHash": "sha256:712349c439e19c5e",
-          "sourceBodyHash": "sha256:c9bd2279625f6cd9",
-          "translatedAt": "2026-12-12T11:06:20.360576+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:7fd5cd0f429011a8",
+          "sourceBodyHash": "sha256:281cd71fd1a0becd",
+          "translatedAt": "2026-12-24T18:45:42.641329+00:00",
           "translationLastCommit": "ebc2fb91",
           "translationLastModified": "2026-12-12T20:09:25+08:00",
           "inferred": false,
           "footnoteDefs": 42,
-          "bytes": 58253,
+          "bytes": 58303,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Technology/artificial-intelligence-development-strategy.md",
@@ -73694,19 +73692,19 @@
         "en": {
           "path": "en/Society/taiwan-defense-modernization.md",
           "translatedFrom": "Society/台灣國防與軍事現代化.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:88d0dbdb8874357c",
-          "sourceBodyHash": "sha256:22e1d83beded6641",
-          "translatedAt": "2026-06-22T00:30:00+08:00",
+          "sourceCommitSha": "87dd202e87",
+          "sourceContentHash": "sha256:b2088dd609299aa4",
+          "sourceBodyHash": "sha256:962d46f623178203",
+          "translatedAt": "2026-12-24T19:13:59.296751+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
-          "footnoteDefs": 22,
-          "bytes": 34313,
+          "footnoteDefs": 23,
+          "bytes": 34759,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (23→22)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Society/taiwan-defense-modernization.md",
@@ -103682,11 +103680,11 @@
           "sourceContentHash": "sha256:43f1e0754047a458",
           "sourceBodyHash": "sha256:b97b2fa4628151f6",
           "translatedAt": "2026-12-24T16:48:01.437480+00:00",
-          "translationLastCommit": "af285e37",
-          "translationLastModified": "2026-12-19T06:25:12+08:00",
+          "translationLastCommit": "6616f952",
+          "translationLastModified": "2026-12-25T02:22:45+08:00",
           "inferred": false,
           "footnoteDefs": 13,
-          "bytes": 45584,
+          "bytes": 45586,
           "armorResidue": 0,
           "hexEscape": 0,
           "status": "fresh",
@@ -249026,19 +249024,19 @@
         "fr": {
           "path": "fr/Geography/hsinchu-city.md",
           "translatedFrom": "Geography/新竹市.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:a080d46f3075a396",
-          "sourceBodyHash": "sha256:c9f1ea2022062b04",
-          "translatedAt": "2026-11-02T10:57:48.847235+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:364604d6f06a611b",
+          "sourceBodyHash": "sha256:9ec573e685ec042a",
+          "translatedAt": "2026-12-24T22:18:10+08:00",
           "translationLastCommit": "e7bbd175",
           "translationLastModified": "2026-11-19T01:17:21+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 62268,
+          "footnoteDefs": 24,
+          "bytes": 32697,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (24→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "vi": {
           "path": "vi/Geography/hsinchu-city.md",
@@ -249060,19 +249058,19 @@
         "id": {
           "path": "id/Geography/hsinchu-city.md",
           "translatedFrom": "Geography/新竹市.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:a080d46f3075a396",
-          "sourceBodyHash": "sha256:c9f1ea2022062b04",
-          "translatedAt": "2026-11-02T12:07:49.926601+00:00",
+          "sourceCommitSha": "ad004df091",
+          "sourceContentHash": "sha256:364604d6f06a611b",
+          "sourceBodyHash": "sha256:9ec573e685ec042a",
+          "translatedAt": "2026-12-24T22:18:14+08:00",
           "translationLastCommit": "d72e19d8",
           "translationLastModified": "2026-11-19T01:19:26+08:00",
           "inferred": false,
-          "footnoteDefs": 23,
-          "bytes": 50032,
+          "footnoteDefs": 24,
+          "bytes": 53778,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (24→23)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "pt": {
           "path": "pt/Geography/hsinchu-city.md",
@@ -263962,21 +263960,19 @@
         "en": {
           "path": "en/Culture/sky-lanterns-pingxi.md",
           "translatedFrom": "Culture/天燈.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:f8bd2efe9c0ce5ef",
-          "sourceBodyHash": "sha256:1f654961432cc687",
-          "translatedAt": "2026-06-16T17:19:04Z",
+          "sourceCommitSha": "7112a42174",
+          "sourceContentHash": "sha256:8470312b4c27dab8",
+          "sourceBodyHash": "sha256:b3b8636ace4f1fd0",
+          "translatedAt": "2026-12-24T18:38:38.713533+00:00",
           "translationLastCommit": "b0337d93",
           "translationLastModified": "2026-11-19T01:15:49+08:00",
           "inferred": false,
           "footnoteDefs": 36,
-          "bytes": 37744,
+          "bytes": 39534,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+3 -3"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Culture/sky-lanterns-pingxi.md",
@@ -274492,16 +274488,16 @@
           "sourceCommitSha": "e0e53c906b",
           "sourceContentHash": "sha256:3cb7f9f5920a8fc0",
           "sourceBodyHash": "sha256:a3af1df1e992c4b3",
-          "translatedAt": "2026-12-22T22:25:54.169141+00:00",
+          "translatedAt": "2026-12-24T22:18:05+08:00",
           "translationLastCommit": "e18a5d5b",
           "translationLastModified": "2026-12-23T07:34:34+08:00",
           "inferred": false,
           "footnoteDefs": 29,
-          "bytes": 42078,
+          "bytes": 45313,
           "armorResidue": 0,
-          "hexEscape": 5,
-          "status": "stale",
-          "reason": "hex-escape (5 個位元組轉義)"
+          "hexEscape": 0,
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Culture/traditional-crafts-intangible-cultural-heritage.md",
