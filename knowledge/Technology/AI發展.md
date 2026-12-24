@@ -2,6 +2,11 @@
 title: '台灣的 AI 政策：樂器先到，法律八年後才來'
 description: '2017 年 8 月，面對 AI 計畫花 50 億買機器的質疑，科技部長陳良基說培養音樂家以前要先有樂器。那台機器排到世界第 20 名，不到六年掉到第 106 名。行動計畫換了兩期，人才目標從一年 5,000 人改成千萬人，《人工智慧基本法》2025 年底才三讀。2026 年 12 月，政府又在台南沙崙動土，喊出 2GW 算力。'
 date: 2026-03-19
+image: '/article-images/technology/nchc-cloud-compute-center-opening-2025.webp'
+imageAlt: '2025 年 12 月 12 日國網雲端算力中心啟用典禮，總統賴清德等人戴著耳罩看機櫃'
+imageCredit: '總統府 / Wikimedia Commons'
+imageLicense: 'CC BY 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:12.12_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%9C%8B%E7%B6%B2%E9%9B%B2%E7%AB%AF%E7%AE%97%E5%8A%9B%E4%B8%AD%E5%BF%83%E3%80%8D%E5%95%9F%E7%94%A8%E5%85%B8%E7%A6%AE_-_54979214215.jpg'
 category: 'Technology'
 tags: ['人工智慧', 'AI政策', '半導體', '科技政策', '數位轉型', '創新']
 subcategory: '人工智慧'
@@ -80,6 +85,9 @@ curationReason: unverified
 
 早在 2019 年 10 月 1 日，國民黨立委許毓仁就開記者會催過一部基本法。當時《人工智慧發展基本法》草案已經在立法院一讀，他說台灣缺一個上位的國家發展綱領，「政府有點多頭馬車」，希望那個會期就能三讀。前一週，科技部才剛發表「人工智慧科研發展指引」，盼從科研這一層帶動台灣的 AI 技術[^24]。
 
+![立法院議場正面外觀，灰白色建築前是廣場，兩側是紅磚色樓房](/article-images/technology/legislative-yuan-assembly-hall-2024.webp)
+_立法院議場外觀，攝於 2024 年 9 月 21 日，全國古蹟日。Photo: [阿道 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Legislative%5FYuan%5FAssembly%5FHall-02.2024-09-21.jpg), CC BY-SA 4.0_
+
 到了 2023 年 6 月，報導上的時程是 AI 基本法草案預計 9 月出爐[^17]。中央社整理的經過是，2024 年由國科會草擬，2025 年 2 月 26 日行政院指示改由數位發展部接手，引來國民黨立委質疑。立法院 8 月 4 日就完成初審[^25]，行政院會到 8 月 28 日才通過院版草案[^26]。
 
 三讀當天，誰當主管機關是用表決決定的。民進黨立院黨團一再表明，基本法從來沒有設主管機關的立法例。國民黨和民眾黨聯手表決，把中央主管機關寫成國科會[^25]。2025 年 12 月 23 日三讀那天，離陳良基那場院會報告將近八年四個月。
@@ -105,6 +113,9 @@ curationReason: unverified
 ## 南科 15MW，沙崙 120MW
 
 新機器把排名拉了回來，2025 年 11 月，國網中心的晶創 26 以 Nano4 系統排到全球第 29 名，實測效能 81.55 PFlops[^36]，吳誠文前一年說的「前 30 名」算是到了。12 月 12 日，安放它的國網雲端算力中心在南科啟用，電力規模 15MW[^37]。
+
+![國網雲端算力中心入口，藍灰色外牆上有中心招牌，前方是草地與樹木](/article-images/technology/nchc-cloud-compute-center-2026.webp)
+_國網雲端算力中心外觀，攝於 2026 年 5 月 9 日。Photo: [總統府 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2026.05.09%5FNCHC%5FCloud%5FCompute%5FCenter%5F01.jpg), CC BY 4.0_
 
 名次沒有守住。2026 年 6 月的榜單上它是第 33 名，機器也在那個月正式開放試用，7 月起正式收費[^38]。到了 11 月的榜單，它是第 36 名，實測效能仍是 81.55 PFlops[^46]。Nano4 這個名字指的是 4 奈米製程，裡面的輝達 H200 晶片就是台積電用這個製程做的[^39]。
 
