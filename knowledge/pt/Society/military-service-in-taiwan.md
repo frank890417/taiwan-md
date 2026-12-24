@@ -84,10 +84,10 @@ No entanto, com o retorno do período de um ano, o governo reduziu drasticamente
 
 Taiwan possui um rigoroso "padrão de distinção física" para determinar a isenção [^10]:
 
-1. **Índice de IMC**: Pessoas com IMC inferior a 15 ou superior a 35 são classificadas como isentas [^11].
-2. **Padrões de visão**: Visão corrigida em ambos os olhos inferior a 0,1, ou miopia alta combinada com patologias de fundo de olho, etc.
+1. **Índice de IMC**: Segundo os padrões revisados em 28 de outubro de 2026, pessoas com IMC inferior a 14 ou superior a 45 são classificadas como isentas [^11].
+2. **Padrões de visão**: Melhor visão corrigida de 0,1 ou menos em um olho, ou campo visual de até 20 graus em ambos os olhos, etc. [^11].
 3. **Doenças específicas**: Como doenças cardíacas, neuroses, Síndrome de Tourette, câncer ou doenças graves.
-4. **Limites de altura**: Pessoas com altura inferior a 155 cm também são isentas.
+4. **Limites de altura**: Pessoas com altura de 144 cm ou menos também são isentas [^11].
 
 ### Exercícios modernos e convocação: Quando o supermercado também se torna um campo de batalha
 
@@ -145,7 +145,7 @@ O sistema de serviço militar de Taiwan é um diálogo de longo prazo sobre "res
 
 [^10]: [Ministério da Defesa, 《Padrões de distinção física》, 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — Veja detalhes nos dados suplementares do link original.
 
-[^11]: [Departamento de Administração de Serviço Militar do Ministério do Interior, 《Calculadora de IMC e padrões de distinção física》, 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — Veja detalhes nos dados suplementares do link original.
+[^11]: [Banco de dados de leis da República da China (Taiwan), anexo dos "Padrões de distinção física", versão de 28 de outubro de 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Tabela de altura e peso (tabela anexa 1) e item 148 sobre a visão
 
 [^12]: [BBC Chinesa, 《Exercício Han Kuang em Taiwan: Supermercados incluídos no simulado pela primeira vez》, 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — Reportagem da BBC News em chinês.
 

@@ -84,10 +84,10 @@ However, with the restoration of the one-year service term, the government has s
 
 Taiwan uses a rigorous set of "Physical Classification Standards" to determine exemption [^10]:
 
-1. **BMI Index**: Those with a BMI less than 15 or greater than 35 are classified as exempt [^11].
-2. **Vision Standards**: Both eyes having corrected vision below 0.1, or high myopia combined with retinal disease, etc.
+1. **BMI Index**: Under the standards revised on 28 October 2026, those with a BMI below 14 or above 45 are classified as exempt [^11].
+2. **Vision Standards**: Best-corrected vision of 0.1 or below in one eye, or visual fields within 20 degrees in both eyes, etc. [^11].
 3. **Specific Diseases**: Such as heart disease, neuropsychiatric disorders, Tourette's syndrome, cancer, or major illnesses.
-4. **Height Limits**: Those with a height below 155 cm are also exempt.
+4. **Height Limits**: Those with a height of 144 cm or below are also exempt [^11].
 
 ### Modern Exercises and Reserve Training: When Supermarkets Become Battlefields
 
@@ -145,7 +145,7 @@ Taiwan's military service system is a long-term dialogue between "responsibility
 
 [^10]: [Ministry of National Defense, "Physical Classification Standards", 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — See supplementary data in the original link
 
-[^11]: [National Service Affairs Agency, Ministry of the Interior, "BMI Calculator and Physical Classification Standards", 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — See supplementary data in the original link
+[^11]: [Laws & Regulations Database of the ROC, Annex to the "Physical Classification Standards", as amended 28 October 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Height and weight table (Attached Table 1) and item 148 on vision
 
 [^12]: [BBC Chinese, "Taiwan Han Kuang Exercises: Supermarkets Included in Drills for the First Time", 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — BBC News Chinese report
 

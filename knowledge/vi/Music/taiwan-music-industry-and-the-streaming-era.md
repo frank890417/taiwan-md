@@ -1,6 +1,6 @@
 ---
 title: 'Ngành công nghiệp âm nhạc Đài Loan và kỷ nguyên phát trực tuyến: Hành trình chuyển đổi từ cửa hàng băng đĩa đến nền tảng kỹ thuật số'
-description: 'Năm 1997, giá trị sản lượng âm nhạc của Đài Loan đạt NT$ 12,3 tỷ, nhưng đến năm 2003 đã bị thu hẹp xuống còn NT$ 4,5 tỷ do vấn nạn vi phạm bản quyền; vào đầu những năm 2000, Internet và các hình thức chia sẻ ngang hàng (P2P) đã gây tổn thất nặng nề cho các cửa hàng băng đĩa vật lý. Tháng 10 năm 2005, KKBOX chính thức ra mắt tại Đài Loan, cung cấp dịch vụ phát trực tuyến hợp pháp theo mô hình thu phí hàng tháng; năm 2013 Spotify tiến vào thị trường Đài Loan, và Apple Music ra mắt vào tháng 2 năm 2016. Trong kỷ nguyên phát trực tuyến, các nghệ sĩ độc lập có thể trực tiếp phát hành tác phẩm, điển hình như MV 〈Đại phong xuy〉 trong album 《Sửu nô nhi》 của No Party For Cao Dong đã tích lũy khoảng 16 triệu lượt xem; vào ngày 31 tháng 5 năm 2020, buổi hòa nhạc trực tuyến của Mayday đã thu hút tổng cộng khoảng 42,44 triệu lượt xem chỉ trong một ngày.'
+description: 'Năm 1997, giá trị sản lượng âm nhạc của Đài Loan đạt NT$ 12,3 tỷ, nhưng đến năm 2003 đã bị thu hẹp xuống còn NT$ 4,5 tỷ do vấn nạn vi phạm bản quyền; vào đầu những năm 2000, Internet và các hình thức chia sẻ ngang hàng (P2P) đã gây tổn thất nặng nề cho các cửa hàng băng đĩa vật lý. Tháng 10 năm 2004, KKBOX chính thức ra mắt tại Đài Loan, cung cấp dịch vụ phát trực tuyến hợp pháp theo mô hình thu phí hàng tháng; năm 2013 Spotify tiến vào thị trường Đài Loan, và Apple Music ra mắt vào tháng 2 năm 2016. Trong kỷ nguyên phát trực tuyến, các nghệ sĩ độc lập có thể trực tiếp phát hành tác phẩm, điển hình như MV 〈Đại phong xuy〉 trong album 《Sửu nô nhi》 của No Party For Cao Dong đã tích lũy khoảng 16 triệu lượt xem; vào ngày 31 tháng 5 năm 2020, buổi hòa nhạc trực tuyến của Mayday đã thu hút tổng cộng khoảng 42,44 triệu lượt xem chỉ trong một ngày.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-18T21:19:41.714439+00:00'
 
 ## Tổng quan trong 30 giây
 
-Ngành công nghiệp âm nhạc Đài Loan đã trải qua thời hoàng kim của các cửa hàng đĩa (thập niên 1990), bị ảnh hưởng bởi khủng hoảng vi phạm bản quyền, cho đến khi KKBOX ra mắt dịch vụ truyền phát hợp pháp theo mô hình trả phí vào năm 2005, và sự hiện diện của các nền tảng quốc tế như Spotify, Apple Music ngày nay. Quá trình chuyển đổi này đã thay đổi thói quen tiêu dùng của khán giả và tái định hình hệ sinh thái sáng tạo của nhạc sĩ, từ việc phụ thuộc vào doanh số đĩa vật lý sang thu nhập từ dữ liệu phát trực tuyến và biểu diễn trực tiếp.
+Ngành công nghiệp âm nhạc Đài Loan đã trải qua thời hoàng kim của các cửa hàng đĩa (thập niên 1990), bị ảnh hưởng bởi khủng hoảng vi phạm bản quyền, cho đến khi KKBOX ra mắt dịch vụ truyền phát hợp pháp theo mô hình trả phí vào năm 2004, và sự hiện diện của các nền tảng quốc tế như Spotify, Apple Music ngày nay. Quá trình chuyển đổi này đã thay đổi thói quen tiêu dùng của khán giả và tái định hình hệ sinh thái sáng tạo của nhạc sĩ, từ việc phụ thuộc vào doanh số đĩa vật lý sang thu nhập từ dữ liệu phát trực tuyến và biểu diễn trực tiếp.
 
 Kinh nghiệm của Đài Loan trong giai đoạn này có ý nghĩa tham khảo đối với các câu chuyện chuyển đổi kỹ thuật số tương tự ở nhiều nơi tại châu Á. Toàn bài viết bắt đầu từ thời kỳ đỉnh cao của đĩa than những năm 1990, theo dõi đến hệ sinh thái truyền phát ngày nay.
 
@@ -80,11 +80,11 @@ Tổng giá trị sản xuất âm nhạc trong nước đã co lại hai phần
 
 Tuy nhiên, những biện pháp này không thể ngăn chặn được dòng lũ vi phạm bản quyền. Ngành đĩa truyền thống rất cần một mô hình kinh doanh mới.
 
-## Những sáng kiến âm nhạc truyền phát của Đài Loan (2005-2010)
+## Những sáng kiến âm nhạc truyền phát của Đài Loan (2004-2010)
 
 ### KKBOX: Dịch vụ truyền phát trả phí ra đời tại Đài Loan
 
-Vào tháng 10 năm 2005, **KKBOX**, được thành lập bởi Giản Dân Nhất (簡民一), Lâm Quan Quần (林冠羣) và Hứa An Đức (許安德), đã ra mắt tại Đài Loan, cung cấp dịch vụ truyền phát hợp pháp theo mô hình trả phí, sau đó mở rộng sang Hồng Kông, Ma Cao, Singapore, Malaysia và Nhật Bản.[^3] Dịch vụ truyền phát đăng ký theo yêu cầu đầu tiên trên toàn cầu là Rhapsody của Mỹ (tháng 12 năm 2001),[^4] KKBOX ra mắt bốn năm sau nó và ba năm trước Spotify.
+Vào tháng 10 năm 2004, **KKBOX**, được thành lập bởi Giản Dân Nhất (簡民一), Lâm Quan Quần (林冠羣) và Hứa An Đức (許安德), đã ra mắt tại Đài Loan, cung cấp dịch vụ truyền phát hợp pháp theo mô hình trả phí, sau đó mở rộng sang Hồng Kông, Ma Cao, Singapore, Malaysia và Nhật Bản.[^3][^8] Dịch vụ truyền phát đăng ký theo yêu cầu đầu tiên trên toàn cầu là Rhapsody của Mỹ (tháng 12 năm 2001),[^4] KKBOX ra mắt gần ba năm sau nó và bốn năm trước Spotify.
 
 Khái niệm cốt lõi của KKBOX là "nghe nhạc mọi lúc mọi nơi": trả một khoản phí cố định hàng tháng để nghe theo ý muốn.
 
@@ -228,7 +228,7 @@ Con đường chuyển đổi kỹ thuật số của ngành công nghiệp âm 
 
 [^2]: [Tạp chí Viễn Kiến — Vi phạm bản quyền gây tổn thương nặng nề ngành đĩa](https://www.gvm.com.tw/article/9602) — Tổng giá trị sản xuất âm nhạc trong nước đã suy giảm từ mức cao nhất là 12,3 tỷ Đài tệ vào năm 1997 xuống còn 4,5 tỷ Đài tệ vào năm 2003.
 
-[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Ra mắt tại Đài Loan vào tháng 10 năm 2005, được thành lập bởi Giản Dân Nhất, Lâm Quan Quần và Hứa An Đức; Bảng xếp hạng Âm nhạc bắt đầu từ năm 2006; Lần đầu tiên ra mắt chất lượng không mất dữ liệu tại Đài Loan vào tháng 7 năm 2020, nâng cấp lên Hi-Res vào năm 2021.
+[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Được thành lập bởi Giản Dân Nhất, Lâm Quan Quần và Hứa An Đức; Bảng xếp hạng Âm nhạc bắt đầu từ năm 2006; Lần đầu tiên ra mắt chất lượng không mất dữ liệu tại Đài Loan vào tháng 7 năm 2020, nâng cấp lên Hi-Res vào năm 2021.
 
 [^4]: [Rhapsody (dịch vụ âm nhạc trực tuyến) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Ra mắt ngày 3 tháng 12 năm 2001, là dịch vụ âm nhạc truyền phát đầu tiên cung cấp đăng ký theo yêu cầu vô hạn.
 
@@ -237,3 +237,5 @@ Con đường chuyển đổi kỹ thuật số của ngành công nghiệp âm 
 [^6]: [MV chính thức "Đại Phong Thôi" của 草東沒有派對 trên YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Tải lên vào tháng 2 năm 2018, đạt khoảng 15,97 triệu lượt xem vào tháng 10 năm 2026.
 
 [^7]: [Hòa nhạc trực tuyến của 五月天 — TechNews Khoa học Tân Báo, 2020-07-04](https://technews.tw/2020/07/04/online-concert-by-mayday/) — "Đột Nhiên Rất Muốn Gặp Bạn" vào ngày 31 tháng 5, đạt tổng cộng khoảng 42,44 triệu lượt xem trên hơn mười nền tảng trong một ngày.
+
+[^8]: [Business Next: bài viết về mô hình KKBOX (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — Bài tháng 11 năm 2005: thử nghiệm trình duyệt âm nhạc vào tháng 6 năm 2004, ra mắt chính thức vào tháng 10 cùng năm

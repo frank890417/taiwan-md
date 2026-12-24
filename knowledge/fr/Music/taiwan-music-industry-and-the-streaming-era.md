@@ -1,6 +1,6 @@
 ---
 title: "L'industrie musicale taïwanaise et l'ère du streaming : la transition des disquaires aux plateformes numériques"
-description: "En 1997, la valeur annuelle de la production musicale à Taïwan atteignait NT$ 12,3 milliards, mais elle a chuté à NT$ 4,5 milliards en 2003 en raison du piratage ; au début des années 2000, Internet et le piratage P2P ont durement frappé les magasins de disques physiques. En octobre 2005, KKBOX a été lancé à Taïwan, proposant un streaming légal via un abonnement mensuel ; Spotify est arrivé à Taïwan en 2013, suivi par le lancement d'Apple Music en février 2016. À l'ère du streaming, les musiciens indépendants peuvent distribuer leurs œuvres directement, comme le clip de « Da Feng Chui » du groupe No Party For Cao Dong qui a cumulé environ 16 millions de vues ; le 31 mai 2020, le concert en ligne de Mayday a réuni environ 42,44 millions de spectateurs en une seule journée."
+description: "En 1997, la valeur annuelle de la production musicale à Taïwan atteignait NT$ 12,3 milliards, mais elle a chuté à NT$ 4,5 milliards en 2003 en raison du piratage ; au début des années 2000, Internet et le piratage P2P ont durement frappé les magasins de disques physiques. En octobre 2004, KKBOX a été lancé à Taïwan, proposant un streaming légal via un abonnement mensuel ; Spotify est arrivé à Taïwan en 2013, suivi par le lancement d'Apple Music en février 2016. À l'ère du streaming, les musiciens indépendants peuvent distribuer leurs œuvres directement, comme le clip de « Da Feng Chui » du groupe No Party For Cao Dong qui a cumulé environ 16 millions de vues ; le 31 mai 2020, le concert en ligne de Mayday a réuni environ 42,44 millions de spectateurs en une seule journée."
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-17T02:23:26.090437+00:00'
 
 ## Aperçu en 30 secondes
 
-L'industrie musicale taïwanaise a traversé l'âge d'or des disquaires (années 1990), la crise de la contrefaçon, puis la mise en ligne de KKBOX en 2005 avec un modèle de streaming payant, pour finalement accueillir des plateformes internationales comme Spotify et Apple Music. Ce processus de transformation a modifié les habitudes de consommation des auditeurs et redéfini l'économie créative des musiciens, passant des ventes de disques aux données de streaming et aux revenus des concerts.
+L'industrie musicale taïwanaise a traversé l'âge d'or des disquaires (années 1990), la crise de la contrefaçon, puis la mise en ligne de KKBOX en 2004 avec un modèle de streaming payant, pour finalement accueillir des plateformes internationales comme Spotify et Apple Music. Ce processus de transformation a modifié les habitudes de consommation des auditeurs et redéfini l'économie créative des musiciens, passant des ventes de disques aux données de streaming et aux revenus des concerts.
 
 L'expérience taïwanaise est un cas d'étude pertinent dans le contexte des transformations numériques similaires se produisant dans d'autres parties de l'Asie. Cet article retrace l'histoire, de l'apogée des disquaires dans les années 1990 jusqu'à l'écosystème de streaming actuel.
 
@@ -80,11 +80,11 @@ Face à cette crise, l'industrie du disque a essayé diverses solutions :
 
 Cependant, aucune de ces mesures n'a pu arrêter l'avalanche de contrefaçon. L'industrie traditionnelle des disques avait besoin d'un nouveau modèle économique.
 
-## L'innovation taïwanaise dans le streaming (2005-2010)
+## L'innovation taïwanaise dans le streaming (2004-2010)
 
 ### KKBOX : le streaming payant taïwanais
 
-En octobre 2005, **KKBOX**, fondé par Jian Min-yi, Lin Guan-qun, et Xu Ande, a lancé sa plateforme de streaming musical payante à Taïwan, avant d'étendre ses services à Hong Kong, Macao, Singapour, Malaisie, et Japon.[^3] Bien que le premier service de streaming à la demande mondial ait été Rhapsody (décembre 2001),[^4] KKBOX l'a devancé de quatre ans, et Spotify de trois ans.
+En octobre 2004, **KKBOX**, fondé par Jian Min-yi, Lin Guan-qun, et Xu Ande, a lancé sa plateforme de streaming musical payante à Taïwan, avant d'étendre ses services à Hong Kong, Macao, Singapour, Malaisie, et Japon.[^3][^8] Bien que le premier service de streaming à la demande mondial ait été Rhapsody (décembre 2001),[^4] KKBOX est arrivé près de trois ans plus tard, quatre ans avant Spotify.
 
 Le concept central de KKBOX est « écouter de la musique n'importe où, n'importe quand » : en payant un abonnement mensuel fixe, les utilisateurs peuvent écouter à la demande.
 
@@ -228,7 +228,7 @@ Pour les auditeurs, le choix musical est plus vaste que jamais, mais cette abond
 
 [^2]: [Far Eastern Magazine — L'impact de la contrefaçon sur l'industrie du disque](https://www.gvm.com.tw/article/9602) — La valeur annuelle de l'industrie musicale nationale est passée de 1,23 milliard de NT$ en 1997 à 450 millions de NT$ en 2003.
 
-[^3]: [KKBOX — Wikipédia](https://zh.wikipedia.org/zh-tw/KKBOX) — Lancement en octobre 2005 à Taïwan, fondé par Jian Min-yi, Lin Guan-qun, et Xu Ande ; lancement du « KKBOX Chart » en 2006 ; lancement de la qualité audio sans perte en juillet 2020, puis passage à Hi-Res en 2021.
+[^3]: [KKBOX — Wikipédia](https://zh.wikipedia.org/zh-tw/KKBOX) — Fondé par Jian Min-yi, Lin Guan-qun, et Xu Ande ; lancement du « KKBOX Chart » en 2006 ; lancement de la qualité audio sans perte en juillet 2020, puis passage à Hi-Res en 2021.
 
 [^4]: [Rhapsody (online music service) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Lancement le 3 décembre 2001, le premier service de streaming musical offrant un abonnement illimité à la demande.
 
@@ -237,3 +237,5 @@ Pour les auditeurs, le choix musical est plus vaste que jamais, mais cette abond
 [^6]: [Caochang Meiyoudaidao - _Dàfēngchuī_ Official MV — YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Téléchargé en février 2018, avec environ 15,97 millions de vues en octobre 2026.
 
 [^7]: [Five Man Army Online Concert — TechNews, 2020-07-04](https://technews.tw/2020/07/04/online-concert-by-mayday/) — Le 31 mai, « Je veux vraiment te voir », diffusé sur plus de dix plateformes, a atteint environ 42,44 millions de vues en une journée.
+
+[^8]: [Business Next : reportage sur le modèle KKBOX (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — Reportage de novembre 2005 : navigateur musical testé en juin 2004, lancement officiel en octobre de la même année

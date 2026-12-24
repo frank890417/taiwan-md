@@ -1,6 +1,6 @@
 ---
 title: "Taiwan's Music Industry and the Streaming Era: The Transformation from Record Stores to Digital Platforms"
-description: 'In 1997, Taiwan''s music industry output reached NT$12.3 billion, but shrunk to NT$4.5 billion in 2003 due to piracy; in the early 2000s, the internet and P2P piracy dealt a heavy blow to physical record stores. KKBOX launched in Taiwan in October 2005, providing legal streaming via a monthly subscription model; Spotify entered Taiwan in 2013, followed by Apple Music in February 2016. In the streaming era, independent musicians can release works directly; for example, the music video for No Party For Cao Dong''s "Da Feng Chui" has accumulated approximately 16 million views, and Mayday''s online concert on May 31, 2020, reached an cumulative total of approximately 42.44 million views in a single day.'
+description: 'In 1997, Taiwan''s music industry output reached NT$12.3 billion, but shrunk to NT$4.5 billion in 2003 due to piracy; in the early 2000s, the internet and P2P piracy dealt a heavy blow to physical record stores. KKBOX launched in Taiwan in October 2004, providing legal streaming via a monthly subscription model; Spotify entered Taiwan in 2013, followed by Apple Music in February 2016. In the streaming era, independent musicians can release works directly; for example, the music video for No Party For Cao Dong''s "Da Feng Chui" has accumulated approximately 16 million views, and Mayday''s online concert on May 31, 2020, reached an cumulative total of approximately 42.44 million views in a single day.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-17T03:21:16.808446+00:00'
 
 ## 30-Second Overview
 
-The Taiwanese music industry experienced a golden age of record stores (the 1990s), was impacted by piracy crises, and then saw the launch of KKBOX—a legal subscription streaming service in Taiwan in 2005—leading up to today's presence of international platforms like Spotify and Apple Music. This transformation changed consumer listening habits and reshaped the creative ecosystem for musicians, shifting reliance from physical album sales to streaming data and live performance income.
+The Taiwanese music industry experienced a golden age of record stores (the 1990s), was impacted by piracy crises, and then saw the launch of KKBOX—a legal subscription streaming service in Taiwan in 2004—leading up to today's presence of international platforms like Spotify and Apple Music. This transformation changed consumer listening habits and reshaped the creative ecosystem for musicians, shifting reliance from physical album sales to streaming data and live performance income.
 
 Taiwan's experience holds reference value within similar digital transformation stories across Asia. The full article traces this journey from the peak of the record industry in the 1990s to today's streaming ecology.
 
@@ -80,11 +80,11 @@ Faced with the crisis, the record industry attempted various countermeasures:
 
 However, these measures could not stop the flood of piracy. The traditional record industry desperately needed a new business model.
 
-## Taiwanese Innovations in Streaming Music (2005-2010)
+## Taiwanese Innovations in Streaming Music (2004-2010)
 
 ### KKBOX: A Subscription Stream Born in Taiwan
 
-In October 2005, **KKBOX**, founded by Jian Minyi (簡民一), Lin Guanqin (林冠羣), and Hsu Ande (許安德), launched in Taiwan, offering legal streaming music via a monthly subscription. It subsequently expanded to Hong Kong, Macau, Singapore, Malaysia, and Japan.[^3] The first global on-demand subscription service was Rhapsody in the United States (December 2001),[^4] KKBOX arrived four years later, three years before Spotify.
+In October 2004, **KKBOX**, founded by Jian Minyi (簡民一), Lin Guanqin (林冠羣), and Hsu Ande (許安德), launched in Taiwan, offering legal streaming music via a monthly subscription. It subsequently expanded to Hong Kong, Macau, Singapore, Malaysia, and Japan.[^3][^8] The first global on-demand subscription service was Rhapsody in the United States (December 2001),[^4] KKBOX arrived nearly three years later, four years before Spotify.
 
 The core concept of KKBOX was "listen anytime, anywhere": pay a fixed monthly fee to listen as much as you want.
 
@@ -228,7 +228,7 @@ For listeners, there is more music to choose from than in any other era, but thi
 
 [^2]: [Yuanjian Magazine — Piracy Devastates Record Industry](https://www.gvm.com.tw/article/9602) — The annual domestic music industry output shrank from a peak of NT$12.3 billion in 1997 to NT$4.5 billion in 2003.
 
-[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Launched in Taiwan in October 2005, founded by Jian Minyi, Lin Guanqin, and Hsu Ande; the Windfall Chart started in 2006; lossless audio was first launched in Taiwan in July 2020, upgraded to Hi-Res in 2021.
+[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Founded by Jian Minyi, Lin Guanqin, and Hsu Ande; the Windfall Chart started in 2006; lossless audio was first launched in Taiwan in July 2020, upgraded to Hi-Res in 2021.
 
 [^4]: [Rhapsody (online music service) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Launched on December 3, 2001, as the first streaming music service offering unlimited subscription access.
 
@@ -237,3 +237,5 @@ For listeners, there is more music to choose from than in any other era, but thi
 [^6]: [Grassland No Party "Big Wind Blow" Official MV — YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Uploaded in February 2018, accumulating about 15.97 million views as of October 2026.
 
 [^7]: [Mayday Band Online Concert — TechNews](https://technews.tw/2020/07/04/online-concert-by-mayday/) — "Suddenly I Really Want to See You" on May 31 accumulated approximately 42.44 million views across over ten platforms in one day.
+
+[^8]: [Business Next: report on the KKBOX model (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — November 2005 report: music browser tested in June 2004, official launch in October of the same year

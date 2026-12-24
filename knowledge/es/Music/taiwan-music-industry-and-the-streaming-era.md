@@ -1,6 +1,6 @@
 ---
 title: 'La industria musical de Taiwán y la era del streaming: el camino de la transformación desde las tiendas de discos hasta las plataformas digitales'
-description: 'En 1997, el valor anual de la producción musical en Taiwán alcanzó los NT$ 12.3 mil millones, pero en 2003 se contrajo a NT$ 4.5 mil millones debido a la piratería; a principios de la década de 2000, Internet y la piratería P2P golpearon duramente a las tiendas de discos físicas. En octubre de 2005, KKBOX se lanzó en Taiwán, ofreciendo streaming legal mediante un sistema de suscripción mensual; Spotify entró en Taiwán en 2013 y Apple Music se lanzó en febrero de 2016. En la era del streaming, los músicos independientes pueden publicar sus obras directamente; el video musical de "Da Feng Chui" de No Party For Cao Dong alcanzó aproximadamente 16 millones de visualizaciones; el 31 de mayo de 2020, el concierto en línea de Mayday acumuló aproximadamente 42.44 millones de visualizaciones en un solo día.'
+description: 'En 1997, el valor anual de la producción musical en Taiwán alcanzó los NT$ 12.3 mil millones, pero en 2003 se contrajo a NT$ 4.5 mil millones debido a la piratería; a principios de la década de 2000, Internet y la piratería P2P golpearon duramente a las tiendas de discos físicas. En octubre de 2004, KKBOX se lanzó en Taiwán, ofreciendo streaming legal mediante un sistema de suscripción mensual; Spotify entró en Taiwán en 2013 y Apple Music se lanzó en febrero de 2016. En la era del streaming, los músicos independientes pueden publicar sus obras directamente; el video musical de "Da Feng Chui" de No Party For Cao Dong alcanzó aproximadamente 16 millones de visualizaciones; el 31 de mayo de 2020, el concierto en línea de Mayday acumuló aproximadamente 42.44 millones de visualizaciones en un solo día.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-17T02:28:08.190630+00:00'
 
 ## Resumen en 30 segundos
 
-La industria musical de Taiwán experimentó su época dorada en las tiendas de discos (década de 1990), fue golpeada por la crisis de piratería, y luego lanzó KKBOX, un servicio de streaming legal basado en suscripción, en 2005. Hoy, coexiste con plataformas internacionales como Spotify y Apple Music. Este proceso de transformación cambió los hábitos de consumo del público y reestructuró el ecosistema creativo de los músicos, pasando de depender de las ventas físicas a basarse en datos de reproducción por streaming e ingresos de conciertos.
+La industria musical de Taiwán experimentó su época dorada en las tiendas de discos (década de 1990), fue golpeada por la crisis de piratería, y luego lanzó KKBOX, un servicio de streaming legal basado en suscripción, en 2004. Hoy, coexiste con plataformas internacionales como Spotify y Apple Music. Este proceso de transformación cambió los hábitos de consumo del público y reestructuró el ecosistema creativo de los músicos, pasando de depender de las ventas físicas a basarse en datos de reproducción por streaming e ingresos de conciertos.
 
 La experiencia de Taiwán es relevante para las historias similares de transformación digital en Asia. El texto comienza con la época de auge de los discos en los años 90 y sigue hasta el ecosistema actual del streaming.
 
@@ -80,11 +80,11 @@ Ante la crisis, la industria discográfica intentó varias medidas:
 
 Sin embargo, ninguna de estas medidas pudo detener el torrente de la piratería. La industria discográfica tradicional necesitaba urgentemente un nuevo modelo comercial.
 
-## Los logros innovadores del streaming en Taiwán (2005-2010)
+## Los logros innovadores del streaming en Taiwán (2004-2010)
 
 ### KKBOX: El streaming por suscripción nacido en Taiwán
 
-En octubre de 2005, **KKBOX**, fundado por Jian Minyi (簡民一), Lin Guan-chun (林冠羣) y Hsu An-te (許安德), se lanzó en Taiwán ofreciendo música en streaming legal mediante un modelo de suscripción mensual. Posteriormente se expandió a Hong Kong, Macao, Singapur, Malasia y Japón.[^3] El primer servicio de streaming por suscripción bajo demanda del mundo fue Rhapsody en Estados Unidos (diciembre de 2001),[^4] pero KKBOX llegó cuatro años después, tres años antes que Spotify.
+En octubre de 2004, **KKBOX**, fundado por Jian Minyi (簡民一), Lin Guan-chun (林冠羣) y Hsu An-te (許安德), se lanzó en Taiwán ofreciendo música en streaming legal mediante un modelo de suscripción mensual. Posteriormente se expandió a Hong Kong, Macao, Singapur, Malasia y Japón.[^3][^8] El primer servicio de streaming por suscripción bajo demanda del mundo fue Rhapsody en Estados Unidos (diciembre de 2001),[^4] pero KKBOX llegó casi tres años después, cuatro años antes que Spotify.
 
 El concepto central de KKBOX es "escuchar música en cualquier momento y lugar": pagar una tarifa mensual fija para escuchar lo que se quiera, cuando se quiera.
 
@@ -228,7 +228,7 @@ Para los oyentes, hay más música para elegir que en cualquier otra época, per
 
 [^2]: [Revista Yuanjian — La piratería golpea gravemente a la industria discográfica](https://www.gvm.com.tw/article/9602) — El valor anual de la industria musical pasó de NT$12 mil millones en su punto máximo en 1997 a NT$4.5 mil millones en 2003.
 
-[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Lanzado en Taiwán en octubre de 2005, fundado por Jian Minyi (簡民一), Lin Guan-chun (林冠羣) y Hsu An-te (許安德); inició el Ranking Musical en 2006; lanzó sonido sin pérdida en Taiwán por primera vez en julio de 2020, y mejoró a Hi-Res en 2021.
+[^3]: [KKBOX — Wikipedia](https://zh.wikipedia.org/zh-tw/KKBOX) — Fundado por Jian Minyi (簡民一), Lin Guan-chun (林冠羣) y Hsu An-te (許安德); inició el Ranking Musical en 2006; lanzó sonido sin pérdida en Taiwán por primera vez en julio de 2020, y mejoró a Hi-Res en 2021.
 
 [^4]: [Rhapsody (servicio de música en línea) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Lanzado el 3 de diciembre de 2001, fue el primer servicio de streaming que ofrecía suscripción ilimitada bajo demanda.
 
@@ -237,3 +237,5 @@ Para los oyentes, hay más música para elegir que en cualquier otra época, per
 [^6]: [MV oficial de Csangtong No Party - Da Feng Chui — YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Subido en febrero de 2018, acumuló cerca de 15.97 millones de vistas en octubre de 2026.
 
 [^7]: [Concierto en línea de 五月天 — TechNews](https://technews.tw/2020/07/04/online-concert-by-mayday/) — El "Sudden Good to See You" del 31 de mayo se reprodujo en más de diez plataformas, acumulando cerca de 42.44 millones de visualizaciones en un día.
+
+[^8]: [Business Next: reportaje sobre el modelo de KKBOX (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — Reportaje de noviembre de 2005: prueba del navegador musical en junio de 2004 y lanzamiento oficial en octubre del mismo año

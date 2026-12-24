@@ -84,10 +84,10 @@ Mit der Rückkehr zum einjährigen Dienst hat die Regierung die Plätze für den
 
 Taiwan nutzt strenge „Körperliche Eignungsstandards“, um über eine Befreiung zu entscheiden [^10]:
 
-1. **BMI-Index**: Ein BMI unter 15 oder über 35 gilt als befreiungsfähig [^11].
-2. **Sehstandard**: Wenn die korrigierte Sehkraft beider Augen unter 0,1 liegt oder bei starker Myopie Netzhauterkrankungen vorliegen.
+1. **BMI-Index**: Nach den am 28. Oktober 2026 geänderten Standards gilt ein BMI unter 14 oder über 45 als befreiungsfähig [^11].
+2. **Sehstandard**: Wenn die bestkorrigierte Sehkraft eines Auges bei 0,1 oder darunter liegt oder das Gesichtsfeld beider Augen höchstens 20 Grad beträgt, usw. [^11].
 3. **Bestimmte Krankheiten**: Wie Herzkrankheiten, neurotische Störungen, Tourette-Syndrom, Krebs oder schwere chronische Leiden.
-4. **Größenbeschränkung**: Personen unter 155 cm Körpergröße sind ebenfalls befreit.
+4. **Größenbeschränkung**: Personen mit einer Körpergröße von 144 cm oder weniger sind ebenfalls befreit [^11].
 
 ### Moderne Übungen und Reservisten-Training: Wenn der Supermarkt zum Schlachtfeld wird
 
@@ -145,7 +145,7 @@ Das taiwanesische Wehrpflichtsystem ist ein langjähriger Dialog über „Verant
 
 [^10]: [Verteidigungsministerium, „Standards zur körperlichen Eignung“, 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — Details siehe ergänzende Informationen im Originallink
 
-[^11]: [Amt für Wehrpolitik des Innenministeriums, „BMI-Rechner und Kriterien zur körperlichen Eignung“, 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — Details siehe ergänzende Informationen im Originallink
+[^11]: [Rechtsdatenbank der Republik China (Taiwan), Anhang zu den „Standards zur körperlichen Eignung“, Fassung vom 28. Oktober 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Größen- und Gewichtstabelle (Anhangtabelle 1) und Punkt 148 zur Sehkraft
 
 [^12]: [BBC Chinesisch, „Taiwan Han Kuang Übung: Supermärkte erstmals in die Übungen einbezogen“, 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — BBC News Bericht auf Chinesisch
 
