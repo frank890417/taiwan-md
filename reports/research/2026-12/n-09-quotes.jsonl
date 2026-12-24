@@ -1,0 +1,120 @@
+{"n": 1, "url": "https://taihu.ntu.edu.tw/intro/news/2026launchevent", "quote": "艋舺這個地名是怎麼來的？"}
+{"n": 1, "url": "https://taihu.ntu.edu.tw/intro/news/2026launchevent", "quote": "臺鵠會先檢索地名辭書、地方志等相關文獻，再根據找到的記載整理回答，逐句標示出處"}
+{"n": 2, "url": "https://arxiv.org/pdf/2511.07445", "quote": "We collected 5,443 passages and collaborated with students from the Department of History, who created 173 queries and annotated the relevant passages for each query."}
+{"n": 3, "url": "https://arxiv.org/pdf/2511.07445", "quote": "People- and event-focused queries are"}
+{"n": 3, "url": "https://arxiv.org/pdf/2511.07445", "quote": "more stable, achieving gains in groundedness and relevance with lower hallucination"}
+{"n": 3, "url": "https://arxiv.org/pdf/2511.07445", "quote": "Time-focused queries are the most challenging"}
+{"n": 3, "url": "https://arxiv.org/pdf/2511.07445", "quote": "hallucinations persist even with oracle passages"}
+{"n": 4, "url": "https://arxiv.org/pdf/2511.07445", "quote": "Query: 誰在1632年被派去，再度調查中國漳州河至南澳島的海岸地形？"}
+{"n": 4, "url": "https://arxiv.org/pdf/2511.07445", "quote": "下席商務員Jacob van Sandt要率領兩艘裝備齊全的戎克船前往中國，去重新探查從漳州河到南澳島之間的中國沿岸"}
+{"n": 5, "url": "https://arxiv.org/pdf/2511.07445", "quote": "TAIHUCAIS: TAIwan HUmanities Conversational AI Knowledge Discovery System”. The support has been instrumental in enabling the study."}
+{"n": 6, "url": "https://archives.ith.sinica.edu.tw/news_con.php?no=239", "quote": "當時荷蘭聯合東印度公司為確實掌握殖民地狀況，要求各分據點逐日記載殖民地大小事件，經巴達維亞轉送回荷蘭，其手稿原件藏於荷蘭海牙的國立中央檔案館。"}
+{"n": 6, "url": "https://archives.ith.sinica.edu.tw/news_con.php?no=239", "quote": "收錄時間始於1629年，終於1662年"}
+{"n": 6, "url": "https://archives.ith.sinica.edu.tw/news_con.php?no=239", "quote": "並於2000年至2011年間出版中譯本4大冊"}
+{"n": 7, "url": "https://www.cna.com.tw/news/acul/202412260290.aspx", "quote": "「熱蘭遮城日誌」以古荷蘭文撰寫"}
+{"n": 7, "url": "https://www.cna.com.tw/news/acul/202412260290.aspx", "quote": "再由旅荷台灣史學者江樹生進行荷文日誌翻譯、註釋"}
+{"n": 7, "url": "https://www.cna.com.tw/news/acul/202412260290.aspx", "quote": "207萬字日記收錄在中研院台灣史研究所「台灣日記知識庫」；2017年起開放至2024年10月，瀏覽累計80萬5155次，且有439本博碩士論文曾引用"}
+{"n": 8, "url": "https://news.ltn.com.tw/news/local/paper/392613", "quote": "記載者以第一人稱論述，也帶有統治者立場寫日記"}
+{"n": 8, "url": "https://news.ltn.com.tw/news/local/paper/392613", "quote": "日誌把當時台灣人對荷蘭人的看法，荷蘭人對台灣的管理等記載詳細"}
+{"n": 9, "url": "https://www.cage.org.tw/USER/Userfile/FILE/ff260610123236100978.pdf", "quote": "台鵠計畫 Benchmark 建置負責人"}
+{"n": 9, "url": "https://www.cage.org.tw/USER/Userfile/FILE/ff260610123236100978.pdf", "quote": "首先要知道「歷史學者會問什麼問題」——這需要歷史所的同學來做"}
+{"n": 10, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "由歷史系學生閱讀史料，手寫題目與標準答案"}
+{"n": 10, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "輸入史料片段，要求 LLM 生成對應的 Q&A"}
+{"n": 10, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "缺點：速度慢、成本高，難以規模化"}
+{"n": 10, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "歷史系研究生介入審核，確認 Query 與 Answer 的邏輯關係與證據力"}
+{"n": 11, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "訓練學生利用自身的人文素養，製作高品質"}
+{"n": 11, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "文科生設計的題目，就是用戶會下的指令，比工程師問 AI 得到的題目真實太多了"}
+{"n": 11, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "Benchmark 的靈魂在領域專家，不在工程師"}
+{"n": 12, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "台灣歷史文獻具有高度非結構化與時間敏感性"}
+{"n": 12, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "容易產生歷史幻覺"}
+{"n": 12, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "明清檔案：考驗對古代行政公文、封建制度的理解"}
+{"n": 12, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "台灣省議會公報：考驗對近代民主辯論、政策脈絡的掌握"}
+{"n": 12, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "台灣海防檔：考驗軍事佈署與外交關係的空間概念"}
+{"n": 12, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "未來規劃：納入《漢文台灣日日新報》（媒體視角）與國家文化記憶庫（常民生活）"}
+{"n": 13, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "開放部分測試資料"}
+{"n": 13, "url": "https://www.ctci.org.tw/media/10687/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E8%83%BD%E5%8A%9B%E8%A9%95%E4%BC%B0%E6%A8%99%E6%BA%96-%E8%94%A1%E5%AE%97%E7%BF%B0%E7%90%86%E4%BA%8B%E9%95%B7.pdf", "quote": "保留完整測試集，不對外公開"}
+{"n": 14, "url": "https://udn.com/news/story/6928/9929462", "quote": "團隊也結合歷史與AI領域學者的專長，共同建立「台灣人文知識評測基準」（Benchmark），評估系統的檢索品質，相關研究成果並獲2026年人工智慧技術與應用國際研討會（TAAI）最佳學生論文獎"}
+{"n": 15, "url": "https://taihu.ntu.edu.tw/intro/data", "quote": "臺灣省議會史料總庫"}
+{"n": 15, "url": "https://taihu.ntu.edu.tw/intro/data", "quote": "臺灣主權 AI 訓練語料庫"}
+{"n": 16, "url": "https://scholars.lib.ntu.edu.tw/bitstream/123456789/117368/1/952422H002001.pdf", "quote": "該資料是清乾隆四十一（1776）年至光緒二十一（1895）年臺灣淡水廳、臺北府及新竹縣之行政與司法檔案"}
+{"n": 16, "url": "https://scholars.lib.ntu.edu.tw/bitstream/123456789/117368/1/952422H002001.pdf", "quote": "並未整理，迨至民國三十六年底，本校法律系戴炎輝教授始予進行整理工作"}
+{"n": 16, "url": "https://scholars.lib.ntu.edu.tw/bitstream/123456789/117368/1/952422H002001.pdf", "quote": "至民國四十二年三月完成，歷時五年三個月，並重新命名為「淡新檔案」"}
+{"n": 17, "url": "https://scholars.lib.ntu.edu.tw/bitstream/123456789/117368/1/952422H002001.pdf", "quote": "內容以財政、撫墾、田房、錢債、財產侵奪、人身自由、風化等類為最多"}
+{"n": 18, "url": "https://home.lib.fju.edu.tw/TC/node/341", "quote": "自西元1905年7月1日以後，報社將漢文版擴充，獨立發行《漢文臺灣日日新報》，每日六個版面，一時幾可與日文版等量齊觀"}
+{"n": 19, "url": "https://arxiv.org/pdf/2511.07445", "quote": "totaling 228,135 documents"}
+{"n": 19, "url": "https://arxiv.org/pdf/2511.07445", "quote": "history students manually crafted 56 question-passage pairs based on selected gazette excerpts"}
+{"n": 20, "url": "https://arxiv.org/pdf/2511.07445", "quote": "本省與北、高二市所受敎育的質差很多"}
+{"n": 21, "url": "https://news.pts.org.tw/article/839265", "quote": "整合台灣16個一手授權資料庫"}
+{"n": 22, "url": "https://taihu.ntu.edu.tw/intro/oursystem", "quote": "系統會先提出選項，請使用者確認，再開始回答"}
+{"n": 22, "url": "https://taihu.ntu.edu.tw/intro/oursystem", "quote": "不指定時，系統會從 17 套資料集中自動挑選相關的來源"}
+{"n": 22, "url": "https://taihu.ntu.edu.tw/intro/oursystem", "quote": "範圍限定在學術、政府、新聞、臺史等經過篩選的網站"}
+{"n": 23, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "各項資料皆在獲得授權後才會納入系統，且僅用於查詢與內容引用，不會被用來重新訓練模型"}
+{"n": 24, "url": "https://arxiv.org/pdf/2511.07445", "quote": "Includes document title, abstract, content type, category, subject, keywords, attachments, references, and remarks"}
+{"n": 24, "url": "https://arxiv.org/pdf/2511.07445", "quote": "recall increases from 0.21 to 0.48, indicating that integrating metadata directly into document embeddings during retrieval"}
+{"n": 25, "url": "https://www.cna.com.tw/news/ahel/202612090121.aspx", "quote": "生成式AI雖便利，但面對需要嚴謹考據的人文歷史，一旦編造錯誤資訊極易造成誤解"}
+{"n": 25, "url": "https://www.cna.com.tw/news/ahel/202612090121.aspx", "quote": "運作邏輯是「先找資料、再回答」"}
+{"n": 26, "url": "https://taihu.ntu.edu.tw/intro/oursystem", "quote": "可將回答整理成心智圖，方便掌握人物、事件與地點之間的關係"}
+{"n": 26, "url": "https://taihu.ntu.edu.tw/intro/oursystem", "quote": "逐句標示哪些內容有資料佐證、哪些找不到證據"}
+{"n": 26, "url": "https://taihu.ntu.edu.tw/intro/oursystem", "quote": "透過不同顏色標示是否有來源支持"}
+{"n": 27, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "針對語意判斷、詞彙歧義、與歷史語言變異等議題展開多次討論"}
+{"n": 27, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "同一名詞在不同時期、不同文本中可能有截然不同的指涉；歷史文本的用字習慣亦與當代中文有所差異，這些因素都會影響檢索與生成的結果"}
+{"n": 28, "url": "https://taihu.ntu.edu.tw/intro/faqs", "quote": "聚焦於語言模型的基礎建設與本土化訓練，兩者目標與應用領域不同"}
+{"n": 28, "url": "https://taihu.ntu.edu.tw/intro/faqs", "quote": "臺鵠目前不自行訓練大型語言模型的基礎模型"}
+{"n": 28, "url": "https://taihu.ntu.edu.tw/intro/faqs", "quote": "目前使用 OpenAI GPT 與 Anthropic Claude 等商用模型，並可由使用者選擇或交由系統自動判斷"}
+{"n": 29, "url": "https://arxiv.org/pdf/2609.23056", "quote": "contains 46,709 historical documents"}
+{"n": 29, "url": "https://arxiv.org/pdf/2609.23056", "quote": "120 open-ended questions derived from these archives"}
+{"n": 29, "url": "https://arxiv.org/pdf/2609.23056", "quote": "then evaluates each response using the reference answer and the evidence cited by the corresponding RAG pipeline"}
+{"n": 29, "url": "https://arxiv.org/pdf/2609.23056", "quote": "Each dimension is scored from 1 to 5"}
+{"n": 29, "url": "https://arxiv.org/pdf/2609.23056", "quote": "closed-book generation achieves a composite score of 2.3146"}
+{"n": 30, "url": "https://arxiv.org/pdf/2609.23056", "quote": "Agentic RAG achieves a slightly higher composite score than Static RAG (4.2104 vs. 4.1188), but this numerical advantage is not statistically significant"}
+{"n": 31, "url": "https://arxiv.org/pdf/2609.23056", "quote": "Agentic RAG achieves a higher score on 41 questions, Static RAG on 44, and the two obtain identical scores on 35"}
+{"n": 32, "url": "https://arxiv.org/pdf/2609.23056", "quote": "the question asks about an edict relayed"}
+{"n": 32, "url": "https://arxiv.org/pdf/2609.23056", "quote": "Agentic RAG initially reached the same uninformative chunk in its third retrieval call"}
+{"n": 32, "url": "https://arxiv.org/pdf/2609.23056", "quote": "therefore concluded that no such record existed"}
+{"n": 32, "url": "https://arxiv.org/pdf/2609.23056", "quote": "it reformulated the query with the target date restored and retrieved the relevant first chunk in its fourth call"}
+{"n": 33, "url": "https://arxiv.org/pdf/2609.23056", "quote": "The question asks for the net amount of customs revenue actually transferred to Fujian"}
+{"n": 33, "url": "https://arxiv.org/pdf/2609.23056", "quote": "leading it to retrieve a later and separate transfer"}
+{"n": 33, "url": "https://arxiv.org/pdf/2609.23056", "quote": "the correct amount, 340,000 taels after two deductions, appears only in the gold memorial"}
+{"n": 33, "url": "https://arxiv.org/pdf/2609.23056", "quote": "Because the individual figures were supported by the retrieved evidence, the agent stopped after two calls and incorrectly combined three transfers into 1,100,000 taels"}
+{"n": 34, "url": "https://arxiv.org/pdf/2609.23056", "quote": "compares the two responses and their cited evidence, significantly outperforming either individual pipeline"}
+{"n": 35, "url": "https://taihu.ntu.edu.tw/intro/news/three-year-meet-20261223", "quote": "回顧三年來的 71 次例會，團隊始終關心一個問題"}
+{"n": 35, "url": "https://taihu.ntu.edu.tw/intro/news/three-year-meet-20261223", "quote": "在不同時期的地方志與報紙中，可能有不同的寫法"}
+{"n": 35, "url": "https://taihu.ntu.edu.tw/intro/news/three-year-meet-20261223", "quote": "引用的段落能支持哪些說法，以及讀者能否順著回答找到原文"}
+{"n": 36, "url": "https://taihu.ntu.edu.tw/intro/ourteam", "quote": "確保學者和使用者能輕鬆、有效地進行知識探勘"}
+{"n": 37, "url": "https://taihu.ntu.edu.tw/intro/news/science-newsletter-59", "quote": "強調學生在使用AI時可能沒有意識到的信息缺失，這是因為某些數據未被收錄、從未記錄、未被優先考慮或未被數位化"}
+{"n": 37, "url": "https://taihu.ntu.edu.tw/intro/news/science-newsletter-59", "quote": "葉素玲老師帶領的 AI 研究團隊於 2024 年 11 月 29 日舉辦了一場研討會"}
+{"n": 37, "url": "https://taihu.ntu.edu.tw/intro/news/science-newsletter-59", "quote": "葉教授以「臺鵠開示計畫」（TAIHUICAS）開啟研討會"}
+{"n": 38, "url": "https://homepage.ntu.edu.tw/~history/lecture20250602.html", "quote": "生成式對話之臺灣人文知識探勘系統計畫（臺鵠）"}
+{"n": 38, "url": "https://homepage.ntu.edu.tw/~history/lecture20250602.html", "quote": "演講題目：洞見臺灣：臺鵠與主流生成式"}
+{"n": 38, "url": "https://homepage.ntu.edu.tw/~history/lecture20250602.html", "quote": "2025年 6 月 14 日"}
+{"n": 39, "url": "https://www.peopo.org/news/811786", "quote": "專業研究者需要的是特定的資料庫"}
+{"n": 39, "url": "https://www.peopo.org/news/811786", "quote": "首場是臺鵠人文知識探勘系統跟 ChatGPT"}
+{"n": 39, "url": "https://www.peopo.org/news/811786", "quote": "有時會發現系統給出來的是一堆垃圾或胡說"}
+{"n": 39, "url": "https://www.peopo.org/news/811786", "quote": "清代劉銘傳的清丈影響"}
+{"n": 40, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "臺鵠系統榮獲 2025 年未來科技獎並首次公開亮相"}
+{"n": 41, "url": "https://www.taih.ntnu.edu.tw/index.php/2025/10/22/post-10-28-02/", "quote": "目前只有臺灣大學系統的三個學校可使用，十一月份會正式對大眾開放"}
+{"n": 42, "url": "https://taihu.ntu.edu.tw/intro/news/year-end-meeting-2025", "quote": "專案經理迪凡邀請每一位團隊成員寫下三個與臺鵠系統相關的願望，並以文字雲的形式整理與呈現大家的回饋"}
+{"n": 43, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "他們可以先透過系統掌握主要脈絡，再進一步回到各原始資料庫進行細部閱讀"}
+{"n": 43, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "系統則可以幫忙釐清概念，或協助找到較為合適的切入點"}
+{"n": 43, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "多數使用者預期會在研究初期的資料蒐集與問題形成階段使用臺鵠"}
+{"n": 43, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "最直接影響滿意度的「關鍵功能」則是能在 AI 回應中清楚標示引用來源"}
+{"n": 44, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "受訪者普遍希望系統能提供具體的下一步建議，例如調整關鍵詞、補充背景資訊，或指出可能需至其他資料庫搜尋"}
+{"n": 45, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "包括以圖像呈現研究脈絡、顯示文獻引用關係、依據提問推薦相關文獻"}
+{"n": 46, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "觀眾在觀展時，若對某件展品背後的人物、事件或地名產生疑問，可直接向系統提問"}
+{"n": 46, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "當有需要為作品設定特定時期的背景資訊，或為創作尋找具有歷史或地方意涵的詞彙與故事時，臺鵠能快速提供相關文本片段並附上出處"}
+{"n": 47, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "安排學生以系統為起點查找本地地名的歷史變化，再回到原始資料庫閱讀更完整的文獻"}
+{"n": 48, "url": "https://udn.com/news/story/6928/9929462", "quote": "整套系統歷經3年開發"}
+{"n": 48, "url": "https://udn.com/news/story/6928/9929462", "quote": "未來也希望能應用於國民教育，學生可以透過系統了解地方地名由來及台灣各地歷史"}
+{"n": 49, "url": "https://www.rti.org.tw/news?uid=3&pid=1056449", "quote": "如果你用一般通用性AI系統來看，問出來會是一個比較一般性回答"}
+{"n": 50, "url": "https://news.pts.org.tw/article/839265", "quote": "雖然可以靠翻譯了解內容"}
+{"n": 50, "url": "https://news.pts.org.tw/article/839265", "quote": "語言不只是傳遞訊息，更承載價值與文化"}
+{"n": 51, "url": "https://focustaiwan.tw/sci-tech/202612090015", "quote": "currently provides responses only in Chinese"}
+{"n": 52, "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869208", "quote": "could eventually include voice output in Hoklo"}
+{"n": 52, "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/10/2003869208", "quote": "cross-language queries and translation"}
+{"n": 53, "url": "https://news.ltn.com.tw/news/life/breakingnews/5667682", "quote": "只要加入「臺鵠LINE小幫手」，就能在手機上隨時查詢地方文史"}
+{"n": 53, "url": "https://news.ltn.com.tw/news/life/breakingnews/5667682", "quote": "規劃把臺鵠的知識生成技術導入「國家文化記憶庫」網站，並朝向170萬筆開放素材的整合與應用"}
+{"n": 54, "url": "https://news.ltn.com.tw/news/life/breakingnews/5667682", "quote": "葉素玲表示，語言與文化承載社會的集體記憶，研發臺鵠是希望在AI時代建構專屬台灣的人文知識平台，讓長期累積的數位典藏透過科技被更多人看見與應用"}
+{"n": 55, "url": "https://www.cna.com.tw/news/ahel/202612090121.aspx", "quote": "預計於2028年台大百歲校慶時，由台大百歲紀念館接手營運"}
+{"n": 56, "url": "https://www.nstc.gov.tw/nstc/attachments/b2419473-3cae-480d-afc6-2ae47d0f0912", "quote": "如何避免過度依賴系統而弱化對原始資料的閱讀與詮釋"}
+{"n": 57, "url": "https://arxiv.org/pdf/2511.07445", "quote": "今天有一艘中國人的戎克船從漳州河來到此地"}
+{"n": 57, "url": "https://arxiv.org/pdf/2511.07445", "quote": "準備沒有軍門的通行證也要出航前往馬尼拉，被軍門下令逮捕，貨物全被沒收充公"}
