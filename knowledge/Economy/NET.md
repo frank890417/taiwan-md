@@ -2,6 +2,11 @@
 title: 'NET：從外銷庫存到國民衣櫃，這家最神祕的本土服飾品牌'
 description: '1960 年代末，雲林東勢農家出身的黃騰龍在基隆成立「主婦商場」，銷售外銷剩下的庫存貨。1991 年他創立自有品牌 NET，第一家店開在台北南京東路，1993 年將主婦商場全面更名。國際快時尚品牌進軍台灣後，它在 2019 年以每月 320 萬台幣租金接手熄燈的東區老牌餐廳永福樓，2024 年營收突破 80 億台幣。2009 年起每年春節前封館一小時，專門服務弱勢家庭的孩子，2024 年初則因基隆東岸廣場產權與基隆市政府展開法律戰。'
 date: 2026-07-22
+image: '/article-images/economy/net-bade-second-store-2019.webp'
+imageAlt: '台北市八德路的 NET 八德二店門口，招牌下是成排的衣架與展示桌'
+imageCredit: 'DuinaI woungheu / Wikimedia Commons'
+imageLicense: 'CC BY-SA 4.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:NET_Bade_2nd_Store_20190813.jpg'
 category: 'Economy'
 tags: ['NET', '台灣品牌', '服飾產業', '社會企業', '基隆東岸廣場']
 subcategory: '企業列傳'
@@ -87,6 +92,9 @@ NET 的優勢在於其供應鏈的靈活性與對台灣市場的深刻理解。�
 ## 基隆東岸廣場：溫柔巨人的反擊
 
 長期低調行善的 NET，在 2024 年初卻罕見地登上了新聞頭條，且是以一種極具張力的方式——與基隆市政府對抗。爭議的核心在於「基隆東岸廣場」的產權。NET 主張商場 2 樓至 4 樓是其投入近 **3 億元** 資金增建而成，擁有所有權。然而，基隆市政府在重新招標後，派員強行接管，引發了一場關於產權、契約與公權力界線的法律大戰。 [^3] [^14] 這場爭議讓更多台灣人看見了這家本土企業在面對不公義時的堅韌，也讓「主富服裝」這個名字第一次以如此強硬的姿態進入公眾視野。 [^15] [^16]
+
+![基隆東岸廣場的外觀](/article-images/economy/net-keelung-e-square-2019.webp)
+_2019 年 3 月的基隆東岸廣場。Photo: [Solomon203 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:E%5FSquare%5F20190324a.jpg), CC BY-SA 4.0_
 
 ---
 
