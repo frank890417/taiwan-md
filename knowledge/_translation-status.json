@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T14:46:25+08:00",
-    "zhCommitHead": "954f56de8f",
+    "lastUpdated": "2026-12-25T15:15:37+08:00",
+    "zhCommitHead": "668b1f0778",
     "totalZh": 1513,
     "activeLanguages": [
       "en",
@@ -20,16 +20,16 @@
     "summary": {
       "en": {
         "total_zh": 1513,
-        "fresh": 1016,
-        "stale": 271,
+        "fresh": 1017,
+        "stale": 270,
         "metadata_stale": 29,
         "missing": 197,
         "orphan": 0
       },
       "ja": {
         "total_zh": 1513,
-        "fresh": 1018,
-        "stale": 265,
+        "fresh": 1019,
+        "stale": 264,
         "metadata_stale": 33,
         "missing": 197,
         "orphan": 0
@@ -44,8 +44,8 @@
       },
       "es": {
         "total_zh": 1513,
-        "fresh": 1009,
-        "stale": 280,
+        "fresh": 1010,
+        "stale": 279,
         "metadata_stale": 26,
         "missing": 198,
         "orphan": 0
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1513,
-        "fresh": 1019,
-        "stale": 273,
+        "fresh": 1020,
+        "stale": 272,
         "metadata_stale": 23,
         "missing": 198,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1513,
-        "fresh": 968,
-        "stale": 291,
+        "fresh": 969,
+        "stale": 290,
         "metadata_stale": 58,
         "missing": 196,
         "orphan": 0
@@ -85153,19 +85153,19 @@
         "ja": {
           "path": "ja/Society/tainan-underground-railway.md",
           "translatedFrom": "Society/台南鐵路地下化.md",
-          "sourceCommitSha": "f024e87e7",
-          "sourceContentHash": "sha256:93a0d1a7fb599831",
-          "sourceBodyHash": "sha256:058b370cdd88ef4a",
-          "translatedAt": "2026-11-18T00:48:43+08:00",
+          "sourceCommitSha": "49e47021dd",
+          "sourceContentHash": "sha256:02da15efa1484755",
+          "sourceBodyHash": "sha256:883fefef8780b5dd",
+          "translatedAt": "2026-12-25T07:05:44.863763+00:00",
           "translationLastCommit": "a2a648e6",
           "translationLastModified": "2026-11-18T07:31:56+08:00",
           "inferred": false,
-          "footnoteDefs": 2,
-          "bytes": 14999,
+          "footnoteDefs": 42,
+          "bytes": 54915,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (42→2)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ko": {
           "path": "ko/Society/tainan-underground-railway.md",
@@ -123109,8 +123109,8 @@
           "sourceContentHash": "sha256:338accd4d79f2369",
           "sourceBodyHash": "sha256:267c9dd0d6b674ad",
           "translatedAt": "2026-12-25T06:08:01.281540+00:00",
-          "translationLastCommit": "4ff1c747",
-          "translationLastModified": "2026-11-25T11:36:05+08:00",
+          "translationLastCommit": "668b1f07",
+          "translationLastModified": "2026-12-25T14:46:26+08:00",
           "inferred": false,
           "footnoteDefs": 98,
           "bytes": 52869,
@@ -137537,8 +137537,8 @@
           "sourceContentHash": "sha256:33ff623fe49e8196",
           "sourceBodyHash": "sha256:59845f20a1234a84",
           "translatedAt": "2026-12-25T05:07:04.549024+00:00",
-          "translationLastCommit": "4ae37948",
-          "translationLastModified": "2026-11-27T10:42:01+08:00",
+          "translationLastCommit": "668b1f07",
+          "translationLastModified": "2026-12-25T14:46:26+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 12070,
@@ -153326,19 +153326,19 @@
         "en": {
           "path": "en/People/ximurong.md",
           "translatedFrom": "People/席慕蓉.md",
-          "sourceCommitSha": "4cc4218b72",
-          "sourceContentHash": "sha256:d991df46b210ff83",
-          "sourceBodyHash": "sha256:1f26407bb0738827",
-          "translatedAt": "2026-12-04T21:24:26.146415+00:00",
+          "sourceCommitSha": "9c49393587",
+          "sourceContentHash": "sha256:3b07386db92c5bb0",
+          "sourceBodyHash": "sha256:6365f55319f94f3c",
+          "translatedAt": "2026-12-25T06:56:55.891172+00:00",
           "translationLastCommit": "1b5f1bf5",
           "translationLastModified": "2026-12-05T05:33:33+08:00",
           "inferred": false,
-          "footnoteDefs": 7,
-          "bytes": 10901,
+          "footnoteDefs": 71,
+          "bytes": 48184,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (71→7)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/People/ximurong.md",
@@ -180389,19 +180389,19 @@
         "vi": {
           "path": "vi/People/tony-hsiao-inside-founder.md",
           "translatedFrom": "People/蕭上農.md",
-          "sourceCommitSha": "72ef874049",
-          "sourceContentHash": "sha256:cf3dd21873bec862",
-          "sourceBodyHash": "sha256:ba8d5bb97d38e74d",
-          "translatedAt": "2026-11-27T04:07:26.457336+00:00",
+          "sourceCommitSha": "83a4f75505",
+          "sourceContentHash": "sha256:c97b758901cd13c1",
+          "sourceBodyHash": "sha256:17af3355f2a28bdc",
+          "translatedAt": "2026-12-25T06:46:52.829629+00:00",
           "translationLastCommit": "1310cea8",
           "translationLastModified": "2026-11-27T12:46:48+08:00",
           "inferred": false,
-          "footnoteDefs": 9,
-          "bytes": 16548,
+          "footnoteDefs": 91,
+          "bytes": 63487,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (91→9)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/People/tony-hsiao-inside-founder.md",
@@ -181587,21 +181587,19 @@
         "de": {
           "path": "de/People/gwei-lun-mei-versatile-taiwanese-actress.md",
           "translatedFrom": "People/桂綸鎂.md",
-          "sourceCommitSha": "1553701c77",
-          "sourceContentHash": "sha256:e251e2c4f0adef8b",
-          "sourceBodyHash": "sha256:5d6fb52db605d429",
-          "translatedAt": "2026-12-16T09:37:21.004993+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:1d3d08efd859399a",
+          "sourceBodyHash": "sha256:9cb9b9384fb1e592",
+          "translatedAt": "2026-12-25T06:56:32.906109+00:00",
           "translationLastCommit": "e5279b4e",
           "translationLastModified": "2026-12-16T18:52:08+08:00",
           "inferred": false,
           "footnoteDefs": 1,
-          "bytes": 7233,
+          "bytes": 7755,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+7 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -269159,19 +269157,19 @@
         "es": {
           "path": "es/Culture/mid-autumn-festival.md",
           "translatedFrom": "Culture/中秋.md",
-          "sourceCommitSha": "5e15a7d9d",
-          "sourceContentHash": "sha256:7cd741adb82e8c2f",
-          "sourceBodyHash": "sha256:2e97e9085815c5e8",
-          "translatedAt": "2026-08-09T10:51:39+08:00",
+          "sourceCommitSha": "39abfe7e26",
+          "sourceContentHash": "sha256:eda76f93558997df",
+          "sourceBodyHash": "sha256:9e4e9d503842ea3f",
+          "translatedAt": "2026-12-25T06:36:50.097558+00:00",
           "translationLastCommit": "03d69ef6",
           "translationLastModified": "2026-08-09T18:41:15+08:00",
           "inferred": false,
-          "footnoteDefs": 4,
-          "bytes": 13691,
+          "footnoteDefs": 79,
+          "bytes": 62054,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (79→4)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "fr": {
           "path": "fr/Culture/mid-autumn-festival.md",
