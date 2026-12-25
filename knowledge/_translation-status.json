@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T01:41:52+08:00",
-    "zhCommitHead": "41b572f77e",
+    "lastUpdated": "2026-12-26T01:50:03+08:00",
+    "zhCommitHead": "b879aa71ac",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1526,
-        "fresh": 1029,
-        "stale": 256,
+        "fresh": 1030,
+        "stale": 255,
         "metadata_stale": 31,
         "missing": 210,
         "orphan": 0
@@ -153456,8 +153456,8 @@
           "sourceContentHash": "sha256:3b07386db92c5bb0",
           "sourceBodyHash": "sha256:6365f55319f94f3c",
           "translatedAt": "2026-12-25T16:46:48.164789+00:00",
-          "translationLastCommit": "4d86a545",
-          "translationLastModified": "2026-12-05T06:58:17+08:00",
+          "translationLastCommit": "b879aa71",
+          "translationLastModified": "2026-12-26T01:41:53+08:00",
           "inferred": false,
           "footnoteDefs": 71,
           "bytes": 50344,
@@ -181294,8 +181294,8 @@
           "sourceContentHash": "sha256:09508783c6cb88c7",
           "sourceBodyHash": "sha256:d6c334a05958a296",
           "translatedAt": "2026-12-25T09:04:09+08:00",
-          "translationLastCommit": "2abc0d61",
-          "translationLastModified": "2026-12-05T05:19:44+08:00",
+          "translationLastCommit": "b879aa71",
+          "translationLastModified": "2026-12-26T01:41:53+08:00",
           "inferred": false,
           "footnoteDefs": 3,
           "bytes": 19457,
@@ -199690,19 +199690,19 @@
         "en": {
           "path": "en/Food/taiwanese-popcorn-chicken-redux.md",
           "translatedFrom": "Food/台灣鹽酥雞.md",
-          "sourceCommitSha": "7112a42174",
-          "sourceContentHash": "sha256:40e60cfb383b6495",
-          "sourceBodyHash": "sha256:7163b90735590aea",
-          "translatedAt": "2026-12-23T17:53:20.305352+00:00",
+          "sourceCommitSha": "2e894067e9",
+          "sourceContentHash": "sha256:1f556649b7600e4a",
+          "sourceBodyHash": "sha256:ff34fa08e4657f51",
+          "translatedAt": "2026-12-25T17:42:14.172694+00:00",
           "translationLastCommit": "a0b385d4",
           "translationLastModified": "2026-12-24T02:39:34+08:00",
           "inferred": false,
-          "footnoteDefs": 10,
-          "bytes": 12065,
+          "footnoteDefs": 39,
+          "bytes": 41465,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (39→10)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Food/taiwanese-popcorn-chicken-redux.md",
@@ -276050,8 +276050,8 @@
           "sourceContentHash": "sha256:aa3ebe9eed7f5927",
           "sourceBodyHash": "sha256:229f8e32b35605b0",
           "translatedAt": "2026-12-25T09:04:09+08:00",
-          "translationLastCommit": "f572f300",
-          "translationLastModified": "2026-12-16T13:47:13+08:00",
+          "translationLastCommit": "b879aa71",
+          "translationLastModified": "2026-12-26T01:41:53+08:00",
           "inferred": false,
           "footnoteDefs": 9,
           "bytes": 21631,
