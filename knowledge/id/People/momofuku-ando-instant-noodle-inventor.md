@@ -177,7 +177,7 @@ Setelah peristiwa itu, pasar Cup Noodles terbuka. Gelas itu kemudian mengikuti p
 
 Mi instan kembali ke Taiwan dalam wujud "mi instan" pada 1968.
 
-International Food Company (國際食品) milik saudagar teh Taipei, Li Tuan-chu (李團居)[^15], mendatangkan seluruh peralatan dan teknologi dari Nissin dan membangun pabrik seluas 700 ping (sekitar 2.300 m²) di Guandu untuk memproduksi "Sheng Li Mien" (生力麵)[^29]. Harganya NT$3 per bungkus, dan produksinya mencapai satu juta bungkus per bulan[^30]. Menurut narablog Jepang tadi, produk itu sebenarnya adalah Chicken Ramen Nissin, tetapi orang Taiwan belum tentu menyukai rasanya[^15].
+International Food Company (國際食品) milik saudagar teh Taipei, Li Tuan-chu (李團居)[^15], mendatangkan seluruh peralatan dan teknologi dari Nissin dan membangun pabrik seluas 700 ping (坪) di Guandu untuk memproduksi "Sheng Li Mien" (生力麵)[^29]. Harganya NT$3 per bungkus, dan produksinya mencapai satu juta bungkus per bulan[^30]. Menurut narablog Jepang tadi, produk itu sebenarnya adalah Chicken Ramen Nissin, tetapi orang Taiwan belum tentu menyukai rasanya[^15].
 
 Yang berhasil memikat lidah orang Taiwan adalah mi saus daging cincang (肉燥麵) dari Uni-President (統一) yang diluncurkan pada 3 Agustus 1971. Mi ini punya satu tambahan, yaitu sebungkus minyak daging cincang. Didukung iklan televisi, penjualannya naik dari tahun ke tahun dan melampaui Sheng Li Mien, yang kemudian mundur dari pasar[^31]. Dari _ji si mian_ Yuanlin dan Chicken Ramen Osaka sampai bungkus minyak daging cincang Uni-President di Tainan, jalan ini ditempuh lebih dari dua puluh tahun, dan yang akhirnya memenangkan selera orang Taiwan adalah bungkus minyak daging cincang itu.
 

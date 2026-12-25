@@ -81,7 +81,7 @@ Chiến tranh kết thúc, ông mua đất, làm muối, rồi mở cả trườ
 
 Năm 1951, sau khi ra tù, ông được mời làm chủ tịch hội đồng quản trị một hợp tác xã tín dụng mới ở Osaka[^7]. Phiên bản chính thức chỉ nói hợp tác xã sụp đổ và ông vì thế mất hết tài sản[^4].
 
-Năm 2019, tuần báo _FLASH_ lật lại được nhiều hơn. Chiều tối ngày 27 tháng 9 năm 1957, gần một trăm người gửi tiền chen chúc trước cửa "Osaka Kagin" (大阪華銀) đòi rút tiền. Tháng 1 năm sau, ấn bản Osaka của báo _Asahi Shimbun_ đưa tin "cựu chủ tịch G" bị điều tra vì nghi biển thủ khoảng 60 triệu yên công quỹ, và _FLASH_ cho rằng đó chính là ông. Trong tự truyện _Kisotengai no hasso_ (奇想天外の発想) năm 1983, chính ông thừa nhận từng bị truy tố tội bội tín, tòa sơ thẩm tuyên có tội, cho hưởng án treo, và ông đành phải chấp nhận. Trả lời tuần báo này, Nissin Foods nói công ty có nắm được nội dung cuốn tự truyện, còn những nội dung khác trong bản câu hỏi thì không nắm được, cũng không ở vào vị trí để bình luận[^10].
+Năm 2019, tuần báo _FLASH_ lật lại được nhiều hơn. Chiều tối ngày 27 tháng 9 năm 1957, gần một trăm người gửi tiền chen chúc trước cửa "Osaka Kagin" (大阪華銀) đòi rút tiền. Tháng 1 năm sau, ấn bản Osaka của báo _Asahi Shimbun_ đưa tin "cựu chủ tịch G" bị điều tra vì nghi biển thủ khoảng 60 triệu yên tiền của tổ chức, và _FLASH_ cho rằng đó chính là ông. Trong tự truyện _Kisotengai no hasso_ (奇想天外の発想) năm 1983, chính ông thừa nhận từng bị truy tố tội bội tín, tòa sơ thẩm tuyên có tội, cho hưởng án treo, và ông đành phải chấp nhận. Trả lời tuần báo này, Nissin Foods nói công ty có nắm được nội dung cuốn tự truyện, còn những nội dung khác trong bản câu hỏi thì không nắm được, cũng không ở vào vị trí để bình luận[^10].
 
 Đoạn về bản án biến mất trong bản tự truyện mới năm 2002, chỉ còn lại một câu rằng ông bị truy cứu "trách nhiệm xã hội"[^10]. Điều mà trang chính thức để lại cho hậu thế là lời ông tự động viên mình sau đó: "Thứ mất đi chỉ là tài sản, còn kinh nghiệm thì đã hóa thành máu thịt hòa vào cơ thể"[^4][^8].
 
@@ -177,7 +177,7 @@ Sau vụ việc, đầu ra của Cup Noodles rộng mở. Chiếc cốc ấy v�
 
 Mì ăn liền trở về Đài Loan trong hình dáng "mì ăn liền" là chuyện của năm 1968.
 
-Công ty International Food (國際食品) của thương nhân trà Đài Bắc Lý Đoàn Cư (李團居)[^15] nhập trọn bộ thiết bị và kỹ thuật từ Nissin, xây ở Quan Độ một nhà máy 700 ping (khoảng 2.300 m²) để sản xuất "Sheng Li Mien" (生力麵)[^29]. Một gói bán 3 Đài tệ, sản lượng hằng tháng đạt tới một triệu gói[^30]. Theo blogger Nhật Bản kia, thực chất nó chính là Chicken Ramen của Nissin, nhưng người Đài Loan chưa hẳn thích vị ấy[^15].
+Công ty International Food (國際食品) của thương nhân trà Đài Bắc Lý Đoàn Cư (李團居)[^15] nhập trọn bộ thiết bị và kỹ thuật từ Nissin, xây ở Quan Độ một nhà máy 700 ping (坪) để sản xuất "Sheng Li Mien" (生力麵)[^29]. Một gói bán 3 Đài tệ, sản lượng hằng tháng đạt tới một triệu gói[^30]. Theo blogger Nhật Bản kia, thực chất nó chính là Chicken Ramen của Nissin, nhưng người Đài Loan chưa hẳn thích vị ấy[^15].
 
 Thứ giữ được đầu lưỡi người Đài Loan là mì thịt băm (肉燥麵) của Uni-President (統一), ra mắt ngày 3 tháng 8 năm 1971. Nó có thêm một gói dầu thịt băm, kết hợp quảng cáo truyền hình, doanh số tăng dần từng năm rồi vượt Sheng Li Mien, và Sheng Li Mien sau đó rút khỏi thị trường[^31]. Từ _ji si mian_ ở Viên Lâm, Chicken Ramen ở Osaka, đến gói dầu thịt băm của Uni-President ở Đài Nam, con đường này đi mất hơn hai mươi năm, và thứ cuối cùng giành được khẩu vị người Đài Loan chính là gói dầu thịt băm ấy.
 

@@ -177,7 +177,7 @@ Depois do episódio, as vendas do Cup Noodles deslancharam. Mais tarde, aquele c
 
 Foi em 1968 que o macarrão instantâneo voltou a Taiwan já com cara de macarrão instantâneo.
 
-A International Food Company (國際食品), de Li Tuan-chu (李團居), comerciante de chá de Taipé[^15], trouxe da Nissin o conjunto completo de equipamentos e tecnologia e construiu em Guandu uma fábrica de 700 ping (cerca de 2.300 m²) para produzir o "Sheng Li Mien" (生力麵)[^29]. Um pacote era vendido a NT$ 3, e a produção mensal chegou a um milhão de pacotes[^30]. Segundo aquele blog japonês, o produto era, na prática, o Chicken Ramen da Nissin, mas os taiwaneses não necessariamente gostavam do sabor[^15].
+A International Food Company (國際食品), de Li Tuan-chu (李團居), comerciante de chá de Taipé[^15], trouxe da Nissin o conjunto completo de equipamentos e tecnologia e construiu em Guandu uma fábrica de 700 ping (坪) para produzir o "Sheng Li Mien" (生力麵)[^29]. Um pacote era vendido a NT$ 3, e a produção mensal chegou a um milhão de pacotes[^30]. Segundo aquele blog japonês, o produto era, na prática, o Chicken Ramen da Nissin, mas os taiwaneses não necessariamente gostavam do sabor[^15].
 
 Quem conquistou o paladar dos taiwaneses foi o macarrão com molho de carne de porco (肉燥麵) da Uni-President (統一), lançado em 3 de agosto de 1971. Ele trazia um sachê a mais, de molho de carne com óleo, e, com o apoio de anúncios na TV, as vendas cresceram ano após ano até superar o Sheng Li Mien, que mais tarde saiu do mercado[^31]. Do _ji si mian_ de Yuanlin ao Chicken Ramen de Osaka e ao sachê de molho de carne da Uni-President, em Tainan, esse caminho levou mais de vinte anos; e o que no fim ganhou o apetite dos taiwaneses foi aquele sachê de molho de carne.
 
