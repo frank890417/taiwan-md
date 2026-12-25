@@ -72,7 +72,7 @@ Ngoài việc kiểm tra xuất cảnh của dân cư trong nước, chính ph�
 ### Ràng buộc hành chính trong thời kỳ phong trào quân sự: kiểm soát xuất cảnh nam sinh
 
 Ngoài việc kiểm tra lưỡng lự, một quy định lâu dài và phổ biến ảnh hưởng đến nam giới Đài Loan đi nước ngoài, là 'điểm băng nam sinh'. Đây là một ràng buộc **đặc biệt** (điều kiện 19–36 tuổi). Người ta có thể đi đi, ưa? ... (the rest of the paragraph truncated in original).  
-[^39] [^40] [^41]
+[^39] Khi mở cửa du lịch năm 1979, nam giới từ 16 đến 30 tuổi chưa thực hiện nghĩa vụ quân sự và quân nhân dự bị vẫn không được ra nước ngoài với tư cách du khách. [^41] Quy định phải xin phép trước vẫn còn đến nay: theo quy định hiện hành, nó áp dụng từ ngày 1 tháng 1 của năm sau khi đủ 18 tuổi đến ngày 31 tháng 12 của năm đủ 36 tuổi, và mỗi chuyến đi vì lý do thông thường không được quá bốn tháng. [^52]
 
 ## 'Đến Đài Loan, đi Mỹ': làn sóng du học và làn sóng bác sĩ trong thời kỳ Chiến tranh Lạnh
 
@@ -98,37 +98,19 @@ Ngày 1 tháng 1 năm 1979, Đài Loan chính thức mở cửa du lịch nướ
 
 Khi mở cửa du lịch năm 1979, chính phủ quy định rõ ràng 'không được đi tới các quốc gia cộng sản' [^22]. Tuy nhiên, với sự thay đổi mỏng manh của quan hệ hai bờ và tiếng vọng yêu cầu mở cửa thăm gia đình trong xã hội Đài Loan tăng lên, đặc biệt là nhiều cựu binh có cảm giác nhớ quê, mong muốn trở về trong thời gian còn lại của cuộc đời, quy định này bị phá vỡ vào ngày 2 tháng 11 năm 1987. Chính phủ công bố mở cửa cho cư dân Đài Loan đi Trung Quốc đại lục thăm gia đình, điều này không chỉ là một bước ngoặt quan trọng trong quan hệ hai bờ, mà còn là một cột mốc trong tiến trình 'tự do di chuyển' của Đài Loan. [^42] [^43]
 
-Chính sách này mở ra cho hàng trăm nghìn binh sĩ cựu có thể bước lên con đường trở về quê, cũng mở ra cánh cửa giao lưu dân thường hai bờ. Từ đó, đi Trung Quốc đại lục thăm gia đình, du lịch, kinh doanh trở thành một lựa chọn quan trọng trong việc đi nước ngoài của Đài Loan, và trong một thời gian dài chiếm phần lớn số lượt đi nước ngoài. Lịch sử này không chỉ thể hiện 'tự do di chuyển' trong quá trình dân chủ hóa, mà còn làm nổi bật tác động của yếu tố chính trị lên di chuyển cá nhân. [^44] [^45]
+Sau khi mở đăng ký, khoảng 30.000 người ghi tên chỉ trong vài ngày, và đến cuối năm con số lên tới hàng trăm nghìn. [^44] Năm 2017, Tổng thống Thái Anh Văn nhắc lại rằng việc mở cửa đã giúp hàng trăm nghìn cựu binh theo chính phủ Quốc Dân Đảng sang Đài Loan được về thăm thân nhân. [^45] Từ đó, sang Trung Quốc đại lục thăm thân, du lịch và làm ăn trở thành lựa chọn quan trọng: số lượt đi tăng từ 541 nghìn năm 1989 lên 5,73 triệu năm 2016. [^44]
 
-## Cảnh quan biến mất: chuỗi ngành thị thực Mỹ, vòng cổ ngoại tệ và tác động văn hoá
+## Cảnh quan biến mất: hàng người chờ thị thực Mỹ và đai giấu ngoại tệ
 
-### 6.1 Truyền thuyết áo lông của AIT và chiến lược tâm lý phỏng vấn
+### 6.1 "Phố áo lông vũ" trước cửa AIT
 
-Đăng ký thị thực Mỹ là bước đầu tiên cho nhiều người Đài Loan đi nước ngoài. Khi đó, tại địa chỉ cũ của AIT trên đường Xinyi 3rd, mỗi sáng thức dậy, hàng trăm người đợi hàng. Phỏng vấn viên đặt câu hỏi 'điều gì? làm gì? tại sao? tài sản?'. Các câu hỏi này khiến nhiều người ứng viên lo lắng. Vì phỏng vấn viên thường nói về thời tiết lạnh của Mỹ, nên người dân truyền thuyết 'phỏng vấn viên hỏi lắm?'. Để đáp ứng nhu cầu, AIT quanh quanh bán lò lông, bán rủi? ... [^21] [^32]
+Xin thị thực Mỹ là cửa ải đầu tiên của nhiều người Đài Loan khi ra nước ngoài. Khi đó phải nộp đơn trực tiếp tại quầy, nên trước trụ sở cũ của Viện Hoa Kỳ tại Đài Loan (AIT) trên đường Tín Nghĩa thường có hàng dài người chờ; vào mùa du lịch và du học, có người xếp hàng suốt đêm. [^32] Nhân viên AIT hay nhắc người xin thị thực rằng "nước Mỹ rất lạnh", khiến nhiều người vội đi mua áo lông vũ. Đoạn 3 đường Tín Nghĩa mọc lên nhiều cửa hàng đến mức được gọi là "phố áo lông vũ", và các hiệu ảnh gần đó cũng đắt khách nhờ chụp ảnh lấy ngay. [^51]
 
 ### 6.2 Vòng cổ ngoại tệ và kinh tế ngầm trao đổi ngoại tệ
 
 Trong thời kỳ kiểm soát ngoại tệ nghiêm ngặt, chính phủ đặt giới hạn cho mỗi lần đi nước ngoài (ví dụ: đầu năm 1980 khoảng 2.200 USD). Tuy nhiên, những người muốn mua sắm lớn hoặc tài trợ cho con du học, số tiền này không đủ. Vì vậy, một loại 'vòng cổ ngoại tệ' được tạo ra. Loại vòng này làm từ vải màu da, có nhiều ngăn kéo, có thể giấu tiền lớn, gắn sát cơ thể. Khi qua hải quan, người đi nước ngoài phải giữ yên lặng, sợ bị phát hiện. Ngoài vòng, còn có người dán tiền vào quần áo, hoặc qua cửa hàng ngân hàng ngầm để trao đổi ngoại tệ, tạo thành chuỗi kinh tế ngầm đặc biệt. [^21] [^26] [^33]
 
 Đến 15 tháng 7 năm 1987, Đài Loan chính thức hủy bỏ kiểm soát ngoại tệ cho các doanh nghiệp không ngân hàng, thời điểm này kết thúc thời kỳ 'vòng cổ ngoại tệ', đồng thời biểu tượng của sự tự do kinh tế. [^46]
-
-### 6.3 Hội thảo trước chuyến đi: 'giáo dục văn minh' và cú sốc văn hoá: từ 'người được giáo dục' đến 'du khách văn minh'
-
-Đối với nhiều người đầu tiên bước vào sân khấu quốc tế, đối mặt với văn hoá khác, là một thách thức lớn. Khi đó, Đài Loan xã hội đã chuyển từ đóng cửa vào mở, nhiều người dân thiếu hiểu biết về lễ nghi quốc tế, dẫn đến hành vi 'không phù hợp' như gầm gầm, không xếp hàng, thở? ... [^21] [^22]
-
-Để tránh những tác động tiêu cực của 'ngoại giao dân tộc', công ty du lịch tổ chức hội thảo trước chuyến đi, không chỉ là giới thiệu hành trình, mà còn là một buổi 'giáo dục văn minh' lớn. Hướng dẫn viên sẽ chỉ dạy các quy tắc 'đi quốc tế', ví dụ:
-
-- “Đừng ăn hộp bento trên phố châu Âu, đó là hành vi không lịch sự.”
-- “Đừng rửa giày trong bồn rửa tắm khách sạn, hãy sử dụng dịch vụ giặt.”
-- “Đừng lấy quá nhiều thực phẩm tại tiệc tự phục vụ, lấy theo nhu cầu để tránh lãng phí.”
-- “Đừng đi bộ trong hành lang khách sạn với dép, và đừng nói chuyện to tiếng, tránh làm phiền người khác.”
-- “Cách sử dụng bồn cầu kiểu phương Tây khác với Đài Loan, hãy chú ý nút bơm, đừng bỏ giấy vệ sinh vào bồn.”
-
-Những lời nhắc nhỏ này phản ánh sự chênh lệch lớn giữa Đài Loan và xã hội quốc tế trong thói quen và lễ nghi, nhưng qua việc tự sửa đổi, người Đài Loan dần học được quy tắc quốc tế, nâng cao chất lượng du lịch đến mức được các quốc gia chào đón. Quá trình chuyển từ 'người được giáo dục' sang 'du khách văn minh' không chỉ là thay đổi hành vi cá nhân, mà còn là sự học tập tập thể của xã hội Đài Loan, thích nghi với quy tắc quốc tế và cuối cùng đạt được sự công nhận quốc tế. [^34] [^36]
-
-### 6.4 Danh sách mua sắm bắt buộc và nỗi khổ của 'đại lý mua sắm'
-
-Trong thời kỳ thiếu hụt hàng hóa, người đi nước ngoài thường phải đảm nhận nhiệm vụ 'đại lý mua sắm' cho người thân. Danh sách mua sắm đa dạng, từ bình nước ấm, dây thun, thiết bị điện tiên tiến, đến hàng hóa nhập khẩu, thậm chí có người mang máy nấu ăn Da Tong trở về. Khi trở về, để tránh thuế cao, nhiều người sẽ mặc áo mới, hoặc tháo gói, trộn lẫn, để trốn tránh hải quan. Những trải nghiệm này tạo ra ký ức độc đáo của người Đài Loan đi nước ngoài. [^21] [^35]
 
 ## Phá vỡ sau giải nghi và di chuyển đa dạng (1990s - 2010s)
 
@@ -204,15 +186,9 @@ Hôm nay, hộ chiếu Đài Loan nằm trong Chỉ số Henley Passport Index �
 
 [^31]: [Henley Passport Index - Xếp hạng hộ chiếu Đài Loan](https://www.henleyglobal.com/passport-index) — Xem nội dung gốc: Xem nội dung gốc
 
-[^32]: [Kinh nghiệm phỏng vấn AIT: Những năm chúng ta cùng đợi hàng – Pixnet](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — Xem nội dung gốc: Xem nội dung gốc
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [Lịch sử kiểm soát ngoại tệ Đài Loan: từ nghiêm ngặt đến mở – Viện Nghiên cứu Kinh tế Đài Loan](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — Xem nội dung gốc: Xem nội dung gốc
-
-[^34]: [Những câu chuyện thú vị và tác động văn hoá của người Đài Loan đi nước ngoài đầu tiên – Tạp chí Đài Loan Guanghua](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Bài viết Tạp chí Đài Loan Guanghua: Bài viết Tạp chí Đài Loan Guanghua
-
-[^35]: [Đại lý mua sắm khi đi nước ngoài: từ lò nấu ăn Da Tong đến túi xách cao cấp – Tạp chí Vắng Giới](https://www.gvm.com.tw/article/12345) — Xem nội dung gốc: Xem nội dung gốc
-
-[^36]: [Sự tiến hóa văn minh của du khách Đài Loan: từ 'không văn minh' đến 'được công nhận quốc tế' – Tạp chí Quan Hệ](https://www.thenewslens.com/article/123456) — Xem nội dung gốc: Xem nội dung gốc
 
 [^37]: [Ngữ gia Hạ Đảo: từ Đài Loan ra thế giới – Tạp chí Địa lý Quốc gia](https://www.natgeomedia.com/history/article/content-8649.html) — Xem nội dung gốc: Xem nội dung gốc
 
@@ -220,17 +196,15 @@ Hôm nay, hộ chiếu Đài Loan nằm trong Chỉ số Henley Passport Index �
 
 [^39]: [Lịch sử kiểm soát xuất cảnh nam sinh: từ phong trào quân sự đến sau giải nghi – Bộ Quốc phòng](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — Xem nội dung gốc: Xem nội dung gốc
 
-[^40]: [Thông tin xin xuất cảnh nam sinh – Cục Quân sự Nội vụ](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — Xem nội dung gốc: Xem nội dung gốc
-
-[^41]: [Ràng buộc vô hình của nam giới Đài Loan khi đi nước ngoài: kiểm soát xuất cảnh nam sinh – Báo Đài](https://www.twreporter.org/a/00000000000000000000000000000000) — Xem nội dung gốc: Xem nội dung gốc
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [Mở cửa thăm gia đình hai bờ năm 1987: điểm chuyển mạch lịch sử – Kho tàng ký ức văn hoá quốc gia](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — Kho tàng ký ức văn hoá quốc gia: Kho tàng ký ức văn hoá quốc gia
 
 [^43]: [Cựu binh trở về quê: ý nghĩa thời đại của thăm gia đình hai bờ – Bảo tàng Lịch sử Quốc gia](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — Xem nội dung gốc: Xem nội dung gốc
 
-[^44]: [30 năm giao lưu hai bờ: từ thăm gia đình đến du lịch – Tạp chí Vắng Giới](https://www.gvm.com.tw/article/45678) — Xem nội dung gốc: Xem nội dung gốc
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30 năm mở cửa thăm gia đình: sự thay đổi và không thay đổi của quan hệ hai bờ – Tạp chí Quan Hệ](https://www.thenewslens.com/article/88888) — Xem nội dung gốc: Xem nội dung gốc
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 năm hủy bỏ kiểm soát ngoại tệ Đài Loan: từ kiểm soát đến tự do – Báo Kinh tế Nhật](https://money.udn.com/money/story/5613/2583808) — Báo Kinh tế Nhật: Báo Kinh tế Nhật
 
@@ -241,3 +215,7 @@ Hôm nay, hộ chiếu Đài Loan nằm trong Chỉ số Henley Passport Index �
 [^49]: [Nghiên cứu vấn đề danh sách đen sau chiến tranh – Trung tâm Giáo dục Lịch sử Nhân quyền Đài Loan](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — Xem nội dung gốc: Xem nội dung gốc
 
 [^50]: [Lịch sử vượt qua danh sách đen bị cấm: câu chuyện vượt qua rào cản – Hội đồng Công vụ Đài Loan](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — Xem nội dung gốc: Xem nội dung gốc
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits

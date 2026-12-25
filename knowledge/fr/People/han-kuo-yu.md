@@ -111,7 +111,7 @@ Les résultats présidentiels sont encore plus désastreux. Le 11 janvier 20
 - *Han Kuo-yu* / Zhang Shanzheng : **5 522 119 votes** (38,61 %)
 - James Soong / Yú Xiang : 1 050 600 votes (4,26 %)
 
-**Une défaite de 2 650 000 votes**, le troisième écart le plus important de l’histoire des élections présidentielles directes à Taïwan, derrière Ma Ying-jeou (2008) et Tsai Ing-wen (2016).
+**Une défaite de 2 650 000 votes**, le troisième écart le plus important de l’histoire des élections présidentielles directes à Taïwan, derrière Lee Teng-hui (1996, 3,54 millions) et Tsai Ing-wen (2016, 3,08 millions).[^10]
 
 Le « mythe Han‑liu » de 2018 s’effondre en janvier 2020, treize mois plus tard.
 
@@ -206,3 +206,5 @@ La vérité se situe sans doute entre les deux. Et Han Kuo-yu lui-même est peut
 [^8]: [韓國瑜罷免案 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C%E7%BD%B7%E5%85%8D%E6%A1%88) — Procédure légale, vitesse de collecte des signatures et taux de participation de 42 %.
 
 [^9]: [韓國瑜 - 維基百科](https://zh.wikipedia.org/zh-tw/%E9%9F%93%E5%9C%8B%E7%91%9C) — Décision de Wu Li-lun (novembre 2023) de placer _Han Kuo-yu_ en tête de la liste non élue du parti, et son élection le 1 février 2024 avec 54 votes.
+
+[^10]: [1996 presidential election, all Taiwan - NSYSU](https://ips.nsysu.edu.tw/en/explore/election/president/1996) — Central Election Commission data: Lee Teng-hui 5,813,699, Peng Ming-min 2,274,586; [2016](https://ips.nsysu.edu.tw/en/explore/election/president/2016): Tsai Ing-wen 6,894,744, Eric Chu 3,813,365

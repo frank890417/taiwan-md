@@ -65,15 +65,15 @@ Album đó mang tên _Hơi thở_. Phát hành tháng 12 năm 1999, chủ yếu 
 
 ### 2006 Ấn Độ, rồi Đài Bắc
 
-Năm 2005, cô giành giải đầu tiên tại Quả Cầu Vàng: Giải Nữ ca sĩ tiếng Trung xuất sắc nhất lần thứ 17, tác phẩm _Dual Life_.[^5] Đối với bất kỳ ca sĩ nào, giải đầu tiên tại Quả Cầu Vàng đều là dấu mốc quan trọng trong sự nghiệp. Nhưng đối với Thái Kiện Nghệ, năm đó cô cảm thấy thực sự bối rối.
+Năm 2006, cô giành giải đầu tiên tại Quả Cầu Vàng: Giải Nữ ca sĩ tiếng Trung xuất sắc nhất lần thứ 17, tác phẩm _Dual Life_.[^5] Đối với bất kỳ ca sĩ nào, giải đầu tiên tại Quả Cầu Vàng đều là dấu mốc quan trọng trong sự nghiệp. Nhưng đối với Thái Kiện Nghệ, năm đó cô cảm thấy thực sự bối rối.
 
 Hợp đồng của cô vẫn đang gắn với Warner Music và công ty quản lý Music & Movement (Singapore). Áp lực thương mại ngày càng lớn, công ty đòi cô hướng tới phía trướng ca khúc tình cảm chính thống, nhiều hơn MV, nhiều hơn hợp đồng quảng bá. Cô bắt đầu hoài nghi liệu con đường này có phải là con đường cô muốn không.
 
-Cuối năm 2005, cô đi Ấn Độ. Học yoga, khám phá bản thân. Rồi đưa ra một quyết định: "Nếu vẫn muốn tiến trên con đường âm nhạc, tôi phải tìm lại mục tiêu ban đầu của mình, trở thành một nhạc sĩ sáng tạo hoàn toàn."[^6]
+Năm 2005, trước khi nhận giải, cô đi Ấn Độ. Học yoga, khám phá bản thân. Ở đó cô quyết định: nếu muốn đi tiếp trên con đường âm nhạc, cô phải tìm lại tâm nguyện ban đầu và trở thành ca sĩ tự sáng tác toàn bộ.[^6]
 
 Tháng 10 năm 2006, cô chấm dứng hợp đồng với Warner và Music & Movement. Một mình, cô chuyển đến Đài Bắc. Thành lập "Thiên Nhiên Âm nhạc". Chuyển quyền phát hành album tiếng Trung cho Thần Trần âm nhạc: một công ty nhỏ hơn nhiều nhưng cho phép cô tự do sáng tạo.
 
-Đây chính là thời điểm quay đổi thực sự của sự nghiệp cô. Không phải là năm 1999 khi cô ra mắt, cũng không phải là năm 2005 khi cô giành giải đầu tiên, mà là năm 2006, khi cô quyết định chấm dứng hợp đồng công ty lớn, chuyển đến Đài Bắc, thành lập công ty.
+Đây chính là thời điểm quay đổi thực sự của sự nghiệp cô. Không phải là năm 1999 khi cô ra mắt, cũng không phải là tháng 6 năm 2006 khi cô giành giải đầu tiên, mà là tháng 10 năm 2006, khi cô quyết định chấm dứng hợp đồng công ty lớn, chuyển đến Đài Bắc, thành lập công ty.
 
 Từ năm đó, tất cả giải Quả Cầu Vàng mà cô giành đều là dưới danh nghĩa singer-songwriter, không phải chỉ là ca sĩ. Từ năm đó, cô có một nơi thực sự ở Đài Loan — không phải về pháp lý, mà về sáng tạo.
 
@@ -198,7 +198,7 @@ Và giải Album xuất sắc nhất năm năm 2022, chính là sự công nhậ
 
 [^5]: [Giải Nữ ca sĩ tiếng Trung xuất sắc nhất lần thứ 17 tại Quả Cầu Vàng — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC17%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — 2006 Thái Kiện Nghệ giành giải lần đầu với _Dual Life_
 
-[^6]: [Quyết định sau khi Thái Kiện Nghệ đến Ấn Độ năm 2006 — Wikipedia + nguồn khác](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — nguồn gốc trích dẫn "Nếu vẫn muốn tiến trên con đường âm nhạc, tôi phải tìm lại mục tiêu ban đầu của mình, trở thành một nhạc sĩ sáng tạo hoàn toàn"
+[^6]: [蔡健雅 — 維基百科](https://zh.wikipedia.org/zh-tw/%E8%94%A1%E5%81%A5%E9%9B%85) — Wikipedia (Chinese): the 2005 trip to India, the decision to write all her own material, and the 2006 move to Taipei
 
 [^7]: [Danh sách giải thưởng đầy đủ lần thứ 19 tại Quả Cầu Vàng — Wikipedia](https://zh.wikipedia.org/zh-tw/%E7%AC%AC19%E5%B1%86%E9%87%91%E6%9B%B2%E7%8D%8E) — 2008 Thái Kiện Nghệ đồng thời giành Giải Nữ ca sĩ tiếng Trung xuất sắc nhất + Nhà sản xuất album xuất sắc nhất, album _Goodbye & Hello_
 

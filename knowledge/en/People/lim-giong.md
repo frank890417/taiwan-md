@@ -66,7 +66,7 @@ This film about the millennial cusp generation, nightclubs, and Taipei's misty n
 After this, nearly all of [Hou Hsiao-hsien](/en/people/hou-hsiao-hsien/)'s films carried Lim Giong's name. In 2015 _The Assassin_ won Best Director at Cannes, and Lim Giong's score also received recognition in the "Cannes Soundtrack Award" outside the main competition — an international confirmation of Taiwanese electronic scoring.[^12]
 
 > **💡 Did You Know**
-> Lim Giong's first acting role was also for Hou Hsiao-hsien. In 1993's _Ah Fei_, he played a Taiwanese gangster fringe figure. That performance made Hou remember him; it also confirmed Lim Giong preferred being behind the camera.
+> Lim Giong's first film appearance was also connected to Hou Hsiao-hsien. In December 1991 he and Lo Ta-yu, neither of whom had acted in a film before, made cameo appearances as singers in _Dust of Angels_ (少年吔，安啦！), a single day's shoot.[^19] The film was directed by Hsu Hsiao-ming, produced by Hou Hsiao-hsien, and completed in 1992.[^20]
 
 ## From Taipei to Shanxi: Jia Zhangke's Fifteen Years in China
 
@@ -146,3 +146,7 @@ That train left Taipei Main Station's platform long ago. The watermelon-rind boy
 [^17]: [Storm Media — 10+ Years Behind Scenes, Lim Giong: Won't Come Out to Sing Again](https://www.storm.mg/lifestyle/325203) — 2017 interview. Lim Giong explicitly states reasons for not singing again, including attitude toward commercial scoring and work philosophy.
 
 [^18]: [Film Music Creator Lim Giong — National Culture and Arts Foundation 20th Award Page](https://www.ncafroc.org.tw/artsaward/winnerDetail@47263) — 2018 20th National Award for Arts winner, official citation: "Distinctive style in contemporary Asian film scoring, actively engaged in cross-disciplinary artistic creation."
+
+[^19]: [經典黑道電影《少年吔，安啦！》 林強和羅大佑的電影處女秀 — 報時光](https://udn.com/news/story/120910/6135149) — UDN archive of a December 1991 report: neither singer had acted in a film before; one day of shooting
+
+[^20]: [報導者 — 專訪導演徐小明](https://www.twreporter.org/a/saturday-features-film-interview-director-hsu-hsiao-ming) — The Reporter, interview with Hsu Hsiao-ming: directed by Hsu, produced by Hou Hsiao-hsien, completed in 1992

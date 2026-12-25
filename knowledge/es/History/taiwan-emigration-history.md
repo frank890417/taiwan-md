@@ -73,7 +73,7 @@ Además de la censura de salida del mando militar para los residentes en el terr
 
 ### El "grillete administrativo" bajo la ley marcial: el control de salida de los varones en edad militar
 
-Además de la censura ideológica del mando militar, otro factor que afectó de forma prolongada y generalizada la salida de hombres taiwaneses al extranjero fue el estricto "control de salida de los varones en edad militar". Durante el período de ley marcial, todos los hombres en edad de servicio (generalmente de 19 a 36 años) que aún no hubieran cumplido el servicio militar, si deseaban viajar al extranjero —ya fuera para estudiar, visitar a familiares o por negocios—, debían obtener la aprobación de la unidad militar correspondiente. Este control tenía como objetivo asegurar las fuentes de reclutamiento nacional y evitar que los jóvenes evadieran el servicio militar, pero también se convirtió en un enorme obstáculo para muchos hombres taiwaneses que buscaban desarrollarse en el extranjero o simplemente viajar por placer. [^39] Incluso después de la apertura turística de 1979, esta restricción siguió vigente e incluso continuó afectando a la sociedad taiwanesa durante mucho tiempo tras el fin de la ley marcial. Los varones en edad militar debían solicitar un "permiso de salida", un proceso de aprobación lento y con regulaciones engorrosas, como limitaciones en el número de viajes al extranjero o en la duración de la estancia, lo que obligaba a muchos hombres a tener en cuenta la cuestión del servicio militar al planificar estudios en el extranjero, programas de trabajo-vacaciones o empleos a largo plazo en el exterior, convirtiéndose así en un grillete especial sobre su "libertad de movimiento". [^40] [^41]
+Además de la censura ideológica del mando militar, otro factor que afectó de forma prolongada y generalizada la salida de hombres taiwaneses al extranjero fue el estricto "control de salida de los varones en edad militar". Durante el período de ley marcial, todos los hombres en edad de servicio (generalmente de 19 a 36 años) que aún no hubieran cumplido el servicio militar, si deseaban viajar al extranjero —ya fuera para estudiar, visitar a familiares o por negocios—, debían obtener la aprobación de la unidad militar correspondiente. Este control tenía como objetivo asegurar las fuentes de reclutamiento nacional y evitar que los jóvenes evadieran el servicio militar, pero también se convirtió en un enorme obstáculo para muchos hombres taiwaneses que buscaban desarrollarse en el extranjero o simplemente viajar por placer. [^39] Cuando se abrió el turismo en 1979, los varones de 16 a 30 años que no habían hecho el servicio militar y los reservistas seguían sin poder viajar como turistas. [^41] La autorización previa sigue siendo obligatoria: según el reglamento vigente, la necesitan los varones en edad militar desde el 1 de enero del año siguiente a cumplir 18 años hasta el 31 de diciembre del año en que cumplen 36, y los viajes por motivos generales no pueden superar los cuatro meses. [^52]
 
 ## "Ven a Taiwán, vete a Estados Unidos": la ola de estudiantes y médicos en el contexto de la Guerra Fría
 
@@ -99,39 +99,21 @@ El 1 de enero de 1979, Taiwán abrió oficialmente el turismo internacional. La 
 
 Cuando se abrió el turismo en 1979, el gobierno estipuló explícitamente la "prohibición de viajar a países comunistas" [^22]. Sin embargo, con los sutiles cambios en las relaciones a ambos lados del estrecho y la creciente demanda interna en la sociedad taiwana de abrir las visitas familiares —especialmente entre los veteranos de guerra, que anhelaban regresar a su tierra natal en vida para visitar a sus seres queridos—, esta prohibición se rompió el 2 de noviembre de 1987. El gobierno anunció la apertura de visitas familiares de residentes taiwaneses a China continental, lo que no solo fue un punto de inflexión importante en las relaciones a ambos lados del estrecho, sino también un hito en el proceso de "libertad de movimiento" de los taiwaneses. [^42] [^43]
 
-La apertura de esta política permitió a cientos de miles de veteranos emprender el camino de regreso a su tierra natal, abriendo también la puerta al intercambio civil a ambos lados del estrecho. Desde entonces, visitar a familiares, viajar o hacer negocios en China continental se convirtió en una de las opciones importantes para los taiwaneses que salían al extranjero (o al exterior), y durante un largo período representó una proporción significativa del total de viajes internacionales. Esta historia no solo demuestra la importancia de la "libertad de movimiento" en el proceso de democratización, sino que también pone de relieve la profunda influencia de los factores políticos en los desplazamientos transfronterizos individuales. [^44] [^45]
+Al abrirse el registro, unas 30.000 personas se inscribieron en pocos días, y a finales de año eran cientos de miles. [^44] En 2017, la presidenta Tsai Ing-wen recordó que la apertura permitió a cientos de miles de veteranos llegados a Taiwán con el gobierno del KMT volver a visitar a sus familias. [^45] Desde entonces, viajar a China continental por visitas familiares, turismo o negocios se convirtió en una opción importante: los viajes pasaron de 541.000 en 1989 a 5,73 millones en 2016. [^44]
 
-## Paisajes desaparecidos: la industria de visas estadounidenses, los cinturones de divisas y el choque cultural
+## Paisajes desaparecidos: las colas del visado estadounidense y los cinturones de divisas
 
 En aquella época, sin reservas de hotel en línea ni tarjetas de crédito, viajar al extranjero estaba lleno de rituales peculiares que conformaron la memoria transfronteriza única de los taiwaneses:
 
-### 6.1 La leyenda de la "chaqueta de plumas" en el AIT y la guerra psicológica de la entrevista
+### 6.1 La «calle de los plumíferos» frente al AIT
 
-Obtener la visa estadounidense era la primera barrera para muchos taiwaneses que viajaban al extranjero. En aquella época, la antigua sede del American Institute in Taiwan (AIT), ubicada en la sección 3 de la calle Xinyi, veía cómo cada mañana temprano se formaban largas colas. Las preguntas "capciosas" de los entrevistadores, como "¿Qué vas a hacer en Estados Unidos?", "¿Por qué quieres ir a Estados Unidos?" o "¿Qué bienes tienes en Taiwán?", ponían nerviosos a muchos solicitantes. Como los entrevistadores solían mencionar el frío del clima estadounidense, circulaba el rumor de que "el entrevistador te preguntará si hace frío en Estados Unidos", lo que impulsó los negocios de venta de chaquetas de plumas en los alrededores del AIT, e incluso el alquiler de trajes. Esto no era solo un acto comercial, sino que reflejaba la ansiedad y el anhelo del "sueño americano" de los taiwaneses de la época. [^21] [^32]
+Conseguir el visado de Estados Unidos era para muchos taiwaneses el primer obstáculo para viajar. Había que solicitarlo en persona, y ante la antigua sede del American Institute in Taiwan (AIT) en la calle Xinyi se formaban largas colas; en temporada alta de turismo y estudios había quien esperaba toda la noche. [^32] Los funcionarios del AIT solían advertir a los solicitantes de que «en Estados Unidos hace mucho frío», y muchos corrían a comprar plumíferos. En la sección 3 de la calle Xinyi abrieron tantas tiendas que se la conoció como la «calle de los plumíferos», y los estudios cercanos hicieron negocio con las fotos rápidas. [^51]
 
 ### 6.2 El "cinturón de divisas" y la economía sumergida del cambio en el mercado negro
 
 Bajo el estricto control de divisas, el gobierno fijaba un límite máximo de cambio de divisas por persona y viaje (por ejemplo, unos 2.200 dólares estadounidenses a principios de la década de 1980). Sin embargo, para quienes deseaban comprar a lo grande en el extranjero o financiar los estudios de sus hijos en el exterior, esta cantidad era muy insuficiente. Así surgió un "cinturón de divisas" especialmente diseñado: un cinturón de tela color carne con múltiples compartimentos con cremallera en su interior, donde se podían esconder billetes de dólar estadounidense en exceso, pegados al cuerpo. Al pasar por la aduana, los viajeros debían mantener la calma, temiendo ser descubiertos por los agentes de aduanas. Además del cinturón, algunos cosían dólares dentro de la ropa interior o recurrían a casas de cambio clandestinas para obtener divisas en el mercado negro, formando una cadena económica sumergida muy particular. [^21] [^26] [^33]
 
 No fue hasta el 15 de julio de 1987 que Taiwán levantó formalmente el control de divisas para entidades no bancarias. Esta importante flexibilización de la política no solo puso fin a la era del "cinturón de divisas", sino que también simbolizó un paso crucial hacia la liberalización económica de Taiwán, allanando el camino para un consumo y una inversión en el extranjero más libres por parte de la ciudadanía. [^46]
-
-### 6.3 Las "charlas de civilización" en las reuniones informativas previas al viaje y el choque cultural: de "educandos" a "viajeros civilizados"
-
-Para muchos taiwaneses que pisaban por primera vez un escenario internacional, enfrentarse a culturas extranjeras era un desafío enorme. En aquella época, la sociedad taiwanesa acababa de pasar de un estado de aislamiento a uno de apertura, y muchos ciudadanos carecían de conocimiento sobre la etiqueta internacional y las normas culturales, lo que provocaba que los primeros grupos turísticos taiwaneses en el extranjero exhibieran con frecuencia comportamientos "inapropiados", como hablar en voz alta en público, no hacer cola, escupir en cualquier lugar o comportarse sin pudor en los hoteles. Estos comportamientos, a ojos de la sociedad internacional de la época, presentaban efectivamente similitudes con la "diferencia horaria civilizatoria" que enfrentan algunos mercados turísticos emergentes (como los primeros turistas de China continental). [^21] [^22]
-
-Para evitar estos impactos negativos en la "diplomacia ciudadana", las reuniones informativas previas al viaje organizadas por las agencias de viajes no solo servían para presentar el itinerario, sino que constituían una verdadera "charla de civilización". Los guías turísticos enseñaban pacientemente a los miembros del grupo diversas "reglas de etiqueta internacional", como:
-
-- "No comas bentō (caja de comida preparada) en las calles de Europa; es una falta de decoro."
-- "No laves los calcetines en el lavabo del hotel; utiliza el servicio de lavandería."
-- "En el buffet, no sirvas más de lo que puedes comer; toma solo lo que necesites para no desperdiciar."
-- "No vayas en chanclas por los pasillos del hotel, y mucho menos hagas ruido, para no molestar a los demás."
-- "El uso del inodoro occidental es diferente al de Taiwán; presta atención al botón de descarta y no tires el papel higiénico al inodoro."
-
-Estos recordatorios, aparentemente triviales, reflejaban la enorme brecha entre Taiwán y la sociedad internacional en hábitos de vida y etiqueta cultural. Sin embargo, precisamente a través de esta constante "educación" y autocorrección, los taiwaneses aprendieron gradualmente las normas de comportamiento de la sociedad internacional, elevando la calidad turística hasta el nivel actual de bienvenida en numerosos países. Este proceso de transformación de "educandos" a "viajeros civilizados" no fue solo un cambio de comportamiento individual, sino también un microcosmos del aprendizaje colectivo de la sociedad taiwanesa, de su adaptación a las reglas internacionales y de su obtención final del reconocimiento internacional. [^34] [^36]
-
-### 6.4 La lista de compras obligatorias y las penalidades del "encargo"
-
-En una época de relativa escasez de bienes, los viajeros solían cargar con la importante misión de hacer "encargos" para familiares y amigos. La lista de compras obligatorias era muy variada: desde termos prácticos, medias resistentes y electrodomésticos avanzados (como reproductores de vídeo y equipos de sonido), hasta productos importados imposibles de encontrar en Taiwán, e incluso había quien llevaba de vuelta un arrocera Tatung (大同電鍋) para un familiar. Al regresar al país, para evitar los altos aranceles, muchos se ponían la ropa nueva directamente sobre el cuerpo o desempacaban los productos y los mezclaban con pertenencias antiguas, jugando al gato y el ratón con los agentes de aduanas en un acto de astucia. Las penalidades y las anécdotas de estos "encargos" se convirtieron en un recuerdo único de los viajes al extranjero de los taiwaneses de aquella época. [^21] [^35]
 
 ## El estallido y la diversificación del movimiento tras el fin de la ley marcial (décadas de 1990 a 2010)
 
@@ -207,15 +189,9 @@ El pasaporte taiwanés actual se encuentra entre los mejor clasificados del mund
 
 [^31]: [Henley Passport Index - Clasificación del pasaporte de Taiwán](https://www.henleyglobal.com/passport-index) — Ver contenido del enlace original
 
-[^32]: [Experiencias de entrevista en el AIT: aquellos días en que hacíamos cola juntos - 痞客邦](https://mypaper.pchome.com.tw/jasonla1996/post/1321111111) — Ver contenido del enlace original
+[^32]: [90 年代信義路為何大排長龍？美國在台協會 AIT 舊址回顧與變遷 - 報時光](https://time.udn.com/udntime/story/122835/8302250) — UDN archive: in-person visa applications and overnight queues outside the old AIT office
 
 [^33]: [Historia del control de divisas en Taiwán: de la rigidez a la apertura - Instituto de Investigación Económica de Taiwán](https://www.tier.org.tw/news/news_detail.aspx?id=20190101001) — Ver contenido del enlace original
-
-[^34]: [Anécdotas y choques culturales de los primeros viajes al extranjero de los taiwaneses - Taiwan Panorama](https://www.taiwan-panorama.com/Articles/Details?Guid=812ba646-2a23-4370-8f72-814188d2af94) — Artículo especial de Taiwan Panorama
-
-[^35]: [Encargos al extranjero: de la arrocera Tatung a los bolsos de diseñador - Global Views Monthly](https://www.gvm.com.tw/article/12345) — Ver contenido del enlace original
-
-[^36]: [La "evolución civilizatoria" de los turistas taiwaneses: de lo "incivilizado" al "reconocimiento internacional" - The News Lens](https://www.thenewslens.com/article/123456) — Ver contenido del enlace original
 
 [^37]: [Los austronesios: pueblo navegante que partió de Taiwán hacia el mundo - National Geographic](https://www.natgeomedia.com/history/article/content-8649.html) — Ver contenido del enlace original
 
@@ -223,17 +199,15 @@ El pasaporte taiwanés actual se encuentra entre los mejor clasificados del mund
 
 [^39]: [Historia del control de salida de varones en edad militar: de la ley marcial a la evolución tras su levantamiento - Ministerio de Defensa Nacional](https://www.mnd.gov.tw/Publish.aspx?cnid=1797&p=72606) — Ver contenido del enlace original
 
-[^40]: [Requisitos para solicitar la salida al extranjero de varones en edad militar - Agencia de Servicio Militar, Ministerio del Interior](https://www.nca.gov.tw/content_edit.aspx?sid=37&id=20) — Ver contenido del enlace original
-
-[^41]: El grillete invisible de los hombres taiwaneses para viajar al extranjero: el control de salida de varones en edad militar - The Reporter (https://www.twreporter.org/a/00000000000000000000000000000000) — Ver contenido del enlace original
+[^41]: [【歷史趣聞】開放出國觀光四十四年 - 人間福報](https://www.merit-times.com.tw/NewsPage.aspx?unid=836401) — Merit Times, March 2023: men of draft age and reservists were excluded when tourism opened in 1979
 
 [^42]: [1987: apertura de visitas familiares a través del estrecho, un punto de inflexión histórico - Base Nacional de Memoria Cultural](https://tcmb.culture.tw/zh-tw/detail?indexCode=Culture_Object&id=684651) — Base Nacional de Memoria Cultural
 
 [^43]: [El regreso de los veteranos: el significado histórico de las visitas familiares a través del estrecho - Archivo Nacional de Historia](https://www.drnh.gov.tw/Content_Display.aspx?MenuID=21&MenuType=1&ArticleID=111) — Ver contenido del enlace original
 
-[^44]: [30 años de intercambio a través del estrecho: de las visitas familiares al turismo - Global Views Monthly](https://www.gvm.com.tw/article/45678) — Ver contenido del enlace original
+[^44]: [開放探親30年 兩岸交流現在與未來 - 聯合新聞網](https://udn.com/upf/newmedia/2017_data/tw_visit30/) — UDN, 2017: registrations in 1987 and trips to China from 1989 to 2016, citing the Mainland Affairs Council
 
-[^45]: [30.º aniversario de la apertura de visitas familiares: cambios y permanencias en las relaciones a través del estrecho - The News Lens](https://www.thenewslens.com/article/88888) — Ver contenido del enlace original
+[^45]: [兩岸交流 30 週年蔡英文致詞全文 - 中時新聞網](https://www.chinatimes.com/realtimenews/20171026002213-260407) — China Times, 26 October 2017: full text of the speech
 
 [^46]: [30 años del levantamiento del control de divisas en Taiwán: del control a la libertad - Economic Daily News](https://money.udn.com/money/story/5613/2583808) — Reportaje de United Daily News
 
@@ -244,3 +218,7 @@ El pasaporte taiwanés actual se encuentra entre los mejor clasificados del mund
 [^49]: [Investigación sobre el problema de la "lista negra" tras la guerra - Museo de Historias de Derechos Humanos de Taiwán](https://humanrightstory.nhrm.gov.tw/home/zh-tw/museumreport/479393) — Ver contenido del enlace original
 
 [^50]: [Historia de los intentos de desafiar la lista negra - Asociación de Asuntos Públicos de los Taiwaneses](https://taiwan.ucsd.edu/gallery/TAA-50_Chapter-C_part2.pdf) — Ver contenido del enlace original
+
+[^51]: [AIT 信義路舊址 39 年 意外造就羽絨衣一條街 - 中時新聞網](https://www.chinatimes.com/realtimenews/20180612003553-260407) — China Times, June 2018: how “America is very cold” created the down jacket street
+
+[^52]: [役男出境處理辦法 - 全國法規資料庫](https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006) — Current regulations, Articles 2 and 4: ages covered, approval and time limits
