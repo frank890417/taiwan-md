@@ -19,6 +19,7 @@ import { defineGroup, depsProp, recordDep, untracked } from './build-deps';
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve, join, basename } from 'node:path';
 import matter from 'gray-matter';
+import { normalizeShortTitle } from './article-summary-core.mjs';
 import { CONTENT_CATEGORY_FOLDERS } from '../config/categories.mjs';
 
 // 分類總覽頁只有內容分類：about 沒有 /about/ 分類總覽頁，所以用不含 about 的那張（src/config/categories.mjs）
@@ -29,6 +30,8 @@ const CATEGORY_LIST = Object.keys(CATEGORY_MAPPING);
 interface ArticleSummary {
   slug: string;
   title: string;
+  /** 短標題（frontmatter shortTitle，選填）；排序與篩選仍看 title */
+  shortTitle?: string;
   description: string;
   status: string;
   readingTime: number | null;
@@ -327,6 +330,10 @@ export async function getCategoryHubStaticPaths(lang: string) {
         articles.push({
           slug,
           title: frontmatter.title || slug,
+          shortTitle: normalizeShortTitle(
+            frontmatter.shortTitle,
+            frontmatter.title,
+          ),
           description: frontmatter.description || '',
           status: frontmatter.status || '',
           readingTime: frontmatter.readingTime || null,

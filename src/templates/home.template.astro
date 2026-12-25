@@ -12,6 +12,7 @@
  * 然後請人走進去。十二個區塊的順序：
  *
  *    1 開場              hero                HeroSection（主視覺不動）
+ *      分類小標籤列      topic_strip         TopicStrip（12-25 新：地圖＋十三主題，手機可左右滑）
  *    2 引語時間軸        cover_story         CoverStory
  *    3 四扇門            reader_doors        ReaderDoors
  *    4 直接能用的        tools_band          ToolsBand（新）
@@ -59,6 +60,7 @@ import '../styles/home-bands.css';
 import Layout from '../layouts/Layout.astro';
 import HomeDefs from '../components/home/HomeDefs.astro';
 import HeroSection from '../components/home/HeroSection.astro';
+import TopicStrip from '../components/home/TopicStrip.astro';
 import CoverStory from '../components/home/CoverStory.astro';
 import ReaderDoors from '../components/home/ReaderDoors.astro';
 import ToolsBand from '../components/home/ToolsBand.astro';
@@ -118,7 +120,7 @@ const readingPathSteps = readingCandidates
   // 半句），改由 ReadingPathStep 的 CSS 收三行。
   .map((a) => ({
     href: a.href,
-    title: a.title,
+    title: a.shortTitle || a.title,
     description: a.description,
     minutes: a.readingTime,
     category: a.cat,
@@ -141,6 +143,8 @@ const totalTime = readingPathSteps.reduce((sum, s) => sum + s.minutes, 0);
     <HomeDefs />
 
     <div data-ga-view="hero"><HeroSection /></div>
+
+    <div data-ga-view="topic_strip"><TopicStrip /></div>
 
     <div id="cover-story" data-ga-view="cover_story">
       <CoverStory />

@@ -148,3 +148,95 @@ def test_source_sha_commit_before_zh_existed_fails():
     root = _git("rev-list", "--max-parents=0", "HEAD").split()[0]
     level, _ = VERIFY.source_sha_history_check(ZH, root[:9])
     assert level == "FAIL"
+
+
+# ── shortTitle：zh 選填、譯文刻意不帶（#615）──
+
+def _load(name):
+    import sys
+
+    lang_sync = ROOT / "scripts/tools/lang-sync"
+    if str(lang_sync) not in sys.path:
+        sys.path.insert(0, str(lang_sync))
+    spec = importlib.util.spec_from_file_location(name.replace("-", "_"), lang_sync / f"{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+ZH_SHORT = (
+    "---\ntitle: '賴清德：從礦工之子到總統'\nshortTitle: '賴清德'\n"
+    "description: '一段描述'\ndate: 2026-01-01\ncategory: 'People'\n{extra}---\n\n內文。\n"
+)
+
+
+def _fresh_translation_field_check(tmp_path, monkeypatch, capsys, extra="", drop=""):
+    """用真的 structured-translate 產出一篇全新譯文（沒有 git HEAD 版本可比），
+    再送進 verify-translation 的 main()，回傳缺欄位那一項。"""
+    import json
+    import sys
+
+    st = _load("structured-translate")
+    zh_text = ZH_SHORT.format(extra=extra)
+    kn = tmp_path / "knowledge"
+    (kn / "People").mkdir(parents=True)
+    (kn / "ja/People").mkdir(parents=True)
+    (kn / "People/x.md").write_text(zh_text, encoding="utf-8")
+
+    class Backend:
+        name = "stub"
+
+        def translate(self, _system, user, **_kwargs):
+            return json.dumps({k: f"ja {k}" for k in json.loads(user)})
+
+    zh_fm, _ = st.parse_zh_frontmatter(zh_text)
+    block = st.translate_frontmatter(zh_fm, zh_text, "People/x.md", "ja", Backend(), {})
+    if drop:
+        block = "\n".join(l for l in block.split("\n") if not l.startswith(drop))
+    (kn / "ja/People/x.md").write_text(f"---\n{block}\n---\n\n本文。\n", encoding="utf-8")
+
+    monkeypatch.setattr(VERIFY, "REPO", tmp_path)
+    monkeypatch.setattr(VERIFY, "KN", kn)
+    monkeypatch.setattr(sys, "argv", ["v", "People/x.md", "knowledge/ja/People/x.md", "--json"])
+    capsys.readouterr()
+    VERIFY.main()
+    checks = json.loads(capsys.readouterr().out)["checks"]
+    return next(c for c in checks if c["name"] == "frontmatter 欄位未遺漏")
+
+
+def test_fresh_translation_without_short_title_passes(tmp_path, monkeypatch, capsys):
+    check = _fresh_translation_field_check(tmp_path, monkeypatch, capsys)
+    assert check["level"] == "PASS", check
+
+
+def test_other_dropped_field_still_fails_and_is_named(tmp_path, monkeypatch, capsys):
+    check = _fresh_translation_field_check(
+        tmp_path, monkeypatch, capsys, extra="imageSource: 'x'\n", drop="imageSource")
+    assert check["level"] == "FAIL"
+    assert "imageSource" in check["detail"] and "shortTitle" not in check["detail"]
+
+
+def test_heal_missing_frontmatter_does_not_copy_zh_short_title(tmp_path):
+    heal = _load("heal-missing-frontmatter")
+    assert heal.ZH_OPTIONAL == VERIFY.ZH_OPTIONAL
+    zh, tr = tmp_path / "zh.md", tmp_path / "ja.md"
+    zh.write_text(ZH_SHORT.format(extra="imageSource: 'x'\n"), encoding="utf-8")
+    tr.write_text(
+        "---\ntitle: '頼清徳'\ndescription: 'd'\ndate: 2026-01-01\ncategory: 'People'\n"
+        "translatedFrom: 'People/x.md'\n---\n\n本文。\n", encoding="utf-8")
+    assert heal.heal(zh, tr, True) == ["imageSource"]
+    assert "shortTitle" not in tr.read_text(encoding="utf-8")
+
+
+def test_patch_rebuild_never_copies_zh_short_title():
+    pt = _load("patch-translate")
+    zh_fm = {"title": "賴清德：從礦工之子到總統", "shortTitle": "賴清德"}
+    zh_path = "People/林啟維.md"
+
+    def rebuild(**own):
+        return pt.rebuild_frontmatter_preserve_translation(
+            zh_fm, {"title": "頼清徳：物語", **own}, zh_path, "---\ntitle: x\n---\n\n內文\n")
+
+    assert "shortTitle" not in rebuild()
+    assert "shortTitle" not in rebuild(shortTitle="賴清德")
+    assert "shortTitle: '頼清徳'" in rebuild(shortTitle="頼清徳")

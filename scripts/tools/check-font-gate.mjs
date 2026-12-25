@@ -2,9 +2,9 @@
 /**
  * check-font-gate.mjs — 字型可見性閘門的行為驗證（#1666）
  *
- * Layout.astro 把整份 <html> 設成 `visibility: hidden`，等 `.fonts-loaded`
- * 才揭開。這支腳本問的是唯一重要的那個問題：**當字型來源拿不到時，讀者
- * 還看得到內容嗎？**
+ * Layout.astro 曾把整份 <html> 設成 `visibility: hidden`，等 `.fonts-loaded`
+ * 才揭開；2026-12-25（#615）拿掉了，文字改成先用備援字型出現。這支留著防它
+ * 被加回來，問的是唯一重要的那個問題：**當字型來源拿不到時，讀者還看得到內容嗎？**
  *
  * 它不看程式碼長什麼樣，它把字型主機整個擋掉，然後量瀏覽器實際算出來的
  * `visibility`。這是 #1666 的 ground truth——2026-09-04 之前，答案是「看不到，
@@ -29,7 +29,7 @@ const getArg = (name, fallback) => {
 
 const BASE = (getArg('url', 'http://localhost:4321') || '').replace(/\/$/, '');
 const PATHS = getArg('paths', '/').split(',').filter(Boolean);
-// 揭開的預算：站上 fallback 是 800ms，給 3 倍寬容度吸收慢機器與 CI 抖動。
+// 載入後等多久才量。站上已經沒有閘門，留這段只是吸收慢機器與 CI 抖動。
 const BUDGET_MS = Number(getArg('budget', '2500'));
 
 // ⚠️ 這裡要「掛住」不是「擋掉」，兩者是完全不同的失敗模式。
@@ -40,7 +40,9 @@ const BUDGET_MS = Number(getArg('budget', '2500'));
 // 通過（@font-face 要被解析出來），把字型檔本身掛住不回應。
 const HANG_HOSTS = ['**://fonts.gstatic.com/**', '**://*.justfont.com/**'];
 
-const browser = await chromium.launch();
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM_PATH,
+});
 const results = [];
 
 for (const path of PATHS) {
@@ -108,9 +110,8 @@ console.log('');
 if (failed) {
   console.log(
     `❌ ${failed}/${results.length} 條路徑在字型拿不到時是空白頁。\n` +
-      `   Layout.astro 的 \`html { visibility: hidden }\` 必須自己有出口：\n` +
-      `   逾時 setTimeout、promise 的 catch、以及 noscript 解除。缺任何一條，\n` +
-      `   字型慢一點讀者就看不到東西（#1666）。`,
+      `   有東西把整頁可見綁在字型事件上了。Layout.astro 與 global.css 不該再出現\n` +
+      `   等字型才解除的 visibility／opacity（#1666、#615）；字型慢一點讀者就看不到東西。`,
   );
   process.exit(1);
 }

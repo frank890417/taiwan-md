@@ -281,6 +281,7 @@ def build(lang: str) -> dict:
             "subcategory": "保留中文原值不翻 —— 它是分類頁的分群鍵，翻掉那篇就從所屬群裡掉出去，落進『其他』",
             "_why_these_two_are_listed_apart": "2026-09-09 同一天兩隻 agent 把這兩條混成一條，都把 tags 當成 subcategory 保留了中文。兩條規則相反，不能寫在相鄰的行。",
             "title_description_imageAlt": "翻成目標語言",
+            "shortTitle": "選填的列表短標題。譯文不用帶這一欄，不要照抄中文值；列表會顯示翻好的 title",
             "title_description_不能留漢字": (
                 "zh 標題常引用一個漢語詞當主題（〈原住民族正名：從「山胞」到憲法裡的集體主體〉、"
                 "〈原住民族姓名：從親名到「豆」「風」〉）。**把那個詞原樣搬進譯文的 title 或 description "

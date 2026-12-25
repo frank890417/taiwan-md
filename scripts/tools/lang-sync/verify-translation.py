@@ -116,6 +116,10 @@ EN_ONLY = [
     "translatedFrom", "sourceCommitSha", "sourceContentHash",
     "translatedAt", "translatedFromInferred",
 ]
+# zh 有、譯文可以沒有的欄位。shortTitle（列表用短標題，選填）：翻譯工具刻意不抄中文值，
+# 譯文沒有時列表顯示翻好的 title。判缺欄位的話，還沒翻過的語言會永遠過不了 §14b。
+# heal-missing-frontmatter.py 的 ZH_OPTIONAL 是同一份，改這邊要改那邊（有測試比對）。
+ZH_OPTIONAL = {"shortTitle"}
 
 
 def parse_fm(content: str) -> tuple[dict, str]:
@@ -730,6 +734,7 @@ def main():
         k for k in zh_fm
         if k not in en_fm
         and k not in KNOWN_TRANSLATION_ONLY
+        and k not in ZH_OPTIONAL
         and str(zh_fm.get(k, "")).strip()
     ]
     # 既有債不擋（2026-08-01 01:25 巡檢實撞）：本檢查上線後，`es/鄭愁予` 走

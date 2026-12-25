@@ -29,6 +29,8 @@ import {
 
 export interface ArticleSummary {
   title: string;
+  /** 列表與卡片優先顯示的短標題（frontmatter shortTitle，選填；沒填是 undefined） */
+  shortTitle?: string;
   slug: string;
   description: string;
   image: string;
@@ -134,6 +136,7 @@ async function buildIndex(
           };
           const summary: ArticleSummary = {
             title: card.title || articleSlug,
+            shortTitle: card.shortTitle,
             slug: articleSlug,
             description: card.description,
             image: card.image,

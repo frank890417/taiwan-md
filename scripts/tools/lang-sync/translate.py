@@ -823,6 +823,9 @@ def armor_post(raw_output: str, ctx: dict, article: dict) -> tuple[Optional[str]
                 lines.append("tags: []")
         elif key == "imageAlt" and alt_out:
             lines.append(f"imageAlt: {yaml_single_quote(alt_out)}")
+        elif key == "shortTitle":
+            # 列表用短標題：不抄中文值（同 structured-translate），列表退回翻好的 title。
+            continue
         else:
             # PASSTHROUGH_FIELDS（同源 verify-translation.py）+ subcategory +
             # 任何未明確歸類欄位——一律機械複製 zh 值，寧可過度保留也不靜默丟欄位。

@@ -216,6 +216,7 @@ function fmtDate(iso: string): string | undefined {
                 density="embed"
                 href={hrefOf(c)}
                 title={c.article.title}
+                shortTitle={c.article.shortTitle}
                 description={c.note ?? trimSummary(c.article.description)}
                 categoryLabel={cat?.name}
                 categoryColor={cat?.color}
@@ -244,6 +245,7 @@ function fmtDate(iso: string): string | undefined {
             density="premium"
             href={hrefOf(c)}
             title={c.article.title}
+            shortTitle={c.article.shortTitle}
             description={c.note ?? c.article.description}
             categoryLabel={cat?.name}
             categoryColor={cat?.color}
@@ -286,6 +288,7 @@ function fmtDate(iso: string): string | undefined {
                     density="row"
                     href={hrefOf(c)}
                     title={c.article.title}
+                    shortTitle={c.article.shortTitle}
                     description={c.note ?? c.article.description}
                     categoryLabel={cat?.name}
                     categoryColor={cat?.color}
@@ -306,6 +309,7 @@ function fmtDate(iso: string): string | undefined {
                   density="premium"
                   href={hrefOf(c)}
                   title={c.article.title}
+                  shortTitle={c.article.shortTitle}
                   description={c.note ?? c.article.description}
                   categoryLabel={cat?.name}
                   categoryColor={cat?.color}
