@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '2b6d78482c'
-sourceContentHash: 'sha256:3dd86d4390d8efbd'
-sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-12-05T02:16:55.228724+00:00'
+sourceCommitSha: '4329ed13f'
+sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceBodyHash: 'sha256:597ca1f126015d4d'
+translatedAt: '2026-12-25T06:01:29.966453+00:00'
 ---
 
 # Hóa đơn: Tờ giấy năm 1951 biến toàn dân thành kiểm soát viên thuế
@@ -161,12 +161,12 @@ _Hướng dẫn sử dụng ứng dụng đổi thưởng chính thức của C�
 
 Để có đủ tư cách bị chất vấn như vậy, bản thân hệ thống đã phải trụ vững đủ lâu. Đài Loan không phải nơi duy nhất nghĩ ra chiêu này, nhưng theo những gì tìm hiểu được, chưa thấy trường hợp thứ hai nào duy trì nó thành thói quen thường nhật suốt hơn 70 năm như vậy. Nhà kinh tế học hành vi Joana Naritomi đã nghiên cứu một cơ chế tương tự tại São Paulo, Brazil, và phát hiện doanh thu khai báo của các doanh nghiệp tăng ít nhất 21% trong vòng bốn năm: biến người tiêu dùng thành giám sát viên thuế thực sự có hiệu quả[^20]. Tuy nhiên, "có hiệu quả" và "sống lâu" là hai chuyện khác nhau.
 
-Georgia đã áp dụng ý tưởng tương tự vào năm 2012, lý do chấm dứt chính thức được công bố là "hiệu quả không đáng kể", nhưng chính viện nghiên cứu đề xuất nghiên cứu này cũng nói rằng câu nói đó chưa bao giờ có phân tích công khai để chứng minh — nguyên nhân thực sự có vẻ là tiền: lượng hóa đơn hợp lệ báo cáo hàng ngày giảm từ mức cao nhất hơn 2 triệu tờ xuống chỉ còn 300.000 tờ trước khi đóng cửa, chính phủ mới không đổ ngân sách vào để duy trì tỷ lệ trúng thưởng hấp dẫn nên đã dừng lại sau chưa đầy một năm[^21]; Hàn Quốc thực hiện từ năm 2005 đến 2011, cuối cùng cũng từ bỏ việc quay thưởng và chỉ để lại cơ chế tiền thưởng cho việc tố cáo cửa hàng không xuất hóa đơn[^22]; còn ở Tanzania xa xôi tại châu Phi, họ mới bắt đầu thử nghiệm vào năm 2022 và đang chuẩn bị triển khai phiên bản toàn quốc vào năm 2026[^23]. Những nơi khác thường không trụ được lâu, nhưng Đài Loan đã duy trì suốt 75 năm mà không đứt quãng một kỳ nào.
+Georgia đã áp dụng ý tưởng tương tự vào năm 2012, lý do chấm dứt chính thức được công bố là "hiệu quả không đáng kể", nhưng chính viện nghiên cứu đề xuất nghiên cứu này cũng nói rằng câu nói đó chưa bao giờ có phân tích công khai để chứng minh — nguyên nhân thực sự có vẻ là tiền: lượng hóa đơn hợp lệ báo cáo hàng ngày giảm từ mức cao nhất hơn 2 triệu tờ xuống chỉ còn 300.000 tờ trước khi đóng cửa, chính phủ mới không đổ ngân sách vào để duy trì tỷ lệ trúng thưởng hấp dẫn nên đã dừng lại sau chưa đầy một năm[^21]; Hàn Quốc bắt đầu quay thưởng cho hóa đơn thẻ tín dụng vào năm 2000 và bổ sung hình thức quay thưởng cho biên lai thanh toán bằng tiền mặt vào năm 2005. Hình thức đầu kết thúc năm 2006, hình thức sau kết thúc năm 2011. Người báo cáo cửa hàng không cấp biên lai khi khách trả tiền mặt vẫn được thưởng[^22]; còn ở Tanzania xa xôi tại châu Phi, họ mới bắt đầu thử nghiệm vào năm 2022 và đang chuẩn bị triển khai phiên bản toàn quốc vào năm 2026[^23]. Những nơi khác thường không trụ được lâu, nhưng Đài Loan đã duy trì suốt 75 năm mà không đứt quãng một kỳ nào.
 
 ```tw-bars
 Đài Loan duy trì liên tục 75 năm, không có trường hợp thứ hai trụ lâu như vậy
 *Đài Loan | 75 | Từ 1951 đến nay, chưa từng ngắt quãng
-Hàn Quốc | 6 | 2005–2011, dừng quay thưởng, chỉ để lại tiền thưởng tố cáo
+Hàn Quốc (biên lai tiền mặt) | 6 | 2005–2011
 Georgia | 1 | Bắt đầu năm 2012, chưa đầy một năm đã đóng cửa
 Nguồn: Bộ Tài chính, Viện Chính sách ISET, Tổng cục Thuế Hàn Quốc
 ```
@@ -246,7 +246,7 @@ Vì vậy, lần tới khi bạn thanh toán tại cửa hàng tiện lợi, nh�
 
 [^21]: [The Georgian Tax Lottery Experiment After Seven Years (Tiếng Anh)](https://iset-pi.ge/en/blog/110-the-georgian-tax-lottery-experiment-after-seven-years) — Viện Chính sách ISET (think tank của Georgia), ghi chép xổ số thuế của Georgia bắt đầu vào đầu năm 2012, dự kiến chạy đến tháng 1 năm 2013, nhưng đã bị chấm dứt sớm vào ngày 12-11-2012, chỉ duy trì chưa đầy một năm, tạo sự tương phản mạnh mẽ với Đài Loan vận hành hơn 70 năm. Lý do chấm dứt chính thức được ghi là: "on the grounds of inefficiency; although no analysis, at least public, exists to justify this statement" (với lý do hiệu quả không đáng kể; mặc dù chưa có phân tích công khai nào để chứng minh điều này); bài viết tự phân tích rằng: "the key reason the lottery was prematurely terminated was due to insufficient budget allocation" (nguyên nhân thực sự là do ngân sách không đủ), và ghi chép lượng hóa đơn hợp lệ báo cáo hàng ngày giảm "from around 2 mln...to only 300,000 by the end" (từ khoảng 2 triệu tờ xuống chỉ còn 300.000 tờ trước khi kết thúc).
 
-[^22]: [현금영수증 복권당첨금 제도 폐지 (Tiếng Hàn)](https://www.asiae.co.kr/article/2011012719254328325) — Asia Economy ngày 27-01-2011, nguyên văn: "Theo một quan chức của Cục Thuế Quốc gia vào ngày 27, người ta biết rằng các quy định về chi trả tiền thưởng hóa đơn tiền mặt đã bị bãi bỏ thông qua thông báo gần đây", và xác nhận chế độ này được thiết lập từ năm 2005; bản thân báo cáo không nêu rõ lý do cụ thể của việc bãi bỏ mà chỉ truy lại lịch sử chế độ. Sau khi bãi bỏ, họ giữ lại "신고보상금제도" (cơ chế tiền thưởng cho việc tố cáo cửa hàng không xuất hóa đơn), không còn cơ chế quay thưởng; khấu trừ thuế thu nhập là một ưu đãi thông thường khác tồn tại độc lập, không phải biện pháp thay thế cho quay thưởng được nhắc đến trong báo cáo này, nên so sánh Đài Loan - Hàn Quốc nên viết "Hàn Quốc từng có từ 2005-2011 và đã bãi bỏ".
+[^22]: [현금영수증 복권당첨금 제도 폐지 (Tiếng Hàn)](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 (2011-01-27) · Hàn Quốc (biên lai tiền mặt) 2005–2011 · [대한민국 정책브리핑 (2004)](https://www.korea.kr/news/policyNewsView.do?newsId=65084307) · [국세청 (2006-01-19)](https://www.korea.kr/news/policyNewsView.do?newsId=115084166)
 
 [^23]: [The power of receipts: Enhancing VAT compliance in Tanzania through customer incentives](https://www.cmi.no/publications/9608-the-power-of-receipts-enhancing-vat-compliance-in-tanzania-through-customer-incentives) — Tiếng Anh, Chr. Michelsen Institute (CMI), ghi nguyên văn: "The Tanzania Revenue Authority (TRA), in collaboration with CMI-researchers, launched a receipt lottery in Tegeta Tax Region from July to September in 2022". Ngân sách năm tài chính 2026/27 của chính phủ Tanzania (do Bộ trưởng Tài chính Khamis Mussa Omar đề xuất ngày 11-06-2026 và được Quốc hội thông qua lần ba vào 23-06-2026) tuyên bố sẽ triển khai phiên bản quốc gia cho xổ số hóa đơn "Tuzo ya Uzalendo" thông qua hệ thống quản lý hóa đơn điện tử, điều này đã được nhiều phương tiện truyền thông tài chính độc lập xác nhận ([FocusGN](https://focusgn.com/africa/tanzania-to-launch-tuzo-ya-uzalendo-receipt-lottery-to-boost-tax-compliance), [Streamline Feed](https://streamlinefeed.co.ke/news/inside-tanzanias-digital-tax-revolution-lotteries-ids-and-a-500m-revenue-target)), tuy nhiên cả hai trang web đều bị lỗi 403 khi HTTP, không thể đối chiếu trực tiếp nguyên văn, nên độ tin cậy được đánh dấu là nguồn thứ cấp uy tín thay vì nguồn sơ cấp.
 

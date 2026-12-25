@@ -31,10 +31,10 @@ relatedDiary: ['2026-07-18-105326-manual']
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Economy/發票.md'
-sourceCommitSha: '2b6d78482c'
-sourceContentHash: 'sha256:3dd86d4390d8efbd'
-sourceBodyHash: 'sha256:971a1a8aa9b5930a'
-translatedAt: '2026-12-07T12:53:17+08:00'
+sourceCommitSha: '4329ed13f'
+sourceContentHash: 'sha256:ad5417a38cc2f5eb'
+sourceBodyHash: 'sha256:597ca1f126015d4d'
+translatedAt: '2026-12-25T06:01:29.858950+00:00'
 ---
 
 # La factura: aquel papel de 1951 que convirtió a toda la ciudadanía en inspectores fiscales
@@ -161,12 +161,12 @@ Juntando todo, ves una cosa que no pasaba en setenta y cinco años. El sistema a
 
 Para tener derecho a que te hagan esa pregunta, primero hay que aguantar tanto. Taiwán no fue el único que lo pensó, pero según se puede verificar, no hay segundo caso que lo haya corrido como rutina setenta y pico años. La economista conductual Joana Naritomi estudió un mecanismo estructuralmente similar en São Paulo, Brasil, y halló que la facturación declarada por los negocios subió al menos un 21 % en cuatro años: volver al consumidor inspector fiscal funciona[^20]. Pero «funciona» y «aguanta» son cosas distintas.
 
-Georgia en 2012 llevó la idea a casa; el anuncio oficial de cierre dijo «eficacia no destacada», pero el propio _think tank_ que la propuso admite que esa frase nunca tuvo análisis público que la respaldara—la causa real parece el dinero: la declaración diaria de comprobantes válidos cayó de más de 2 millones al día a solo 300.000 antes de cerrar, el nuevo gobierno no puso presupuesto para mantener premios atractivos, y en menos de un año cerró[^21]; Corea del Sur lo tuvo de 2005 a 2011 y al final abandonó el sorteo, dejando solo el premio por denunciar negocios que no emiten recibo[^22]; y en la lejana Tanzania, 2022 empezó un piloto y 2026 prepara versión nacional[^23]. En los demás sitios rara vez aguantan mucho; Taiwán lleva setenta y cinco años, ni un sorteo fallado.
+Georgia en 2012 llevó la idea a casa; el anuncio oficial de cierre dijo «eficacia no destacada», pero el propio _think tank_ que la propuso admite que esa frase nunca tuvo análisis público que la respaldara—la causa real parece el dinero: la declaración diaria de comprobantes válidos cayó de más de 2 millones al día a solo 300.000 antes de cerrar, el nuevo gobierno no puso presupuesto para mantener premios atractivos, y en menos de un año cerró[^21]; Corea del Sur empezó a sortear premios entre los recibos de tarjeta de crédito en 2000 y añadió sorteos para los pagos en efectivo en 2005. Los primeros terminaron en 2006 y los segundos en 2011. Se mantuvo la recompensa por denunciar a comercios que no emitían recibos de pago en efectivo[^22]; y en la lejana Tanzania, 2022 empezó un piloto y 2026 prepara versión nacional[^23]. En los demás sitios rara vez aguantan mucho; Taiwán lleva setenta y cinco años, ni un sorteo fallado.
 
 ```tw-bars
 Taiwán setenta y cinco años sin fallar, no hay segundo caso que aguante tanto
 *Taiwán | 75 | 1951 a hoy, ni un sorteo fallado
-Corea del Sur | 6 | 2005–2011, cerró y dejó solo premio por denuncia
+Corea del Sur (recibos de pago en efectivo) | 6 | 2005–2011
 Georgia | 1 | 2012 arrancó, cerró en menos de un año
 Fuente: Ministerio de Hacienda, Instituto de Investigación Política ISET, Administración Nacional de Impuestos de Corea
 ```
@@ -246,7 +246,7 @@ Así que la próxima vez que en la tienda de conveniencia la dependiente te preg
 
 [^21]: [El experimento de lotería fiscal de Georgia tras siete años (inglés)](https://iset-pi.ge/en/blog/110-the-georgian-tax-lottery-experiment-after-seven-years) — Instituto de Investigación Política ISET (think tank de Georgia), recoge que la lotería fiscal georgiana arrancó principios 2012, prevista hasta enero 2013, cerró anticipado el 12-11-2012, apenas menos de un año, contraste fuerte con 70+ años de Taiwán. Motivo oficial textual: «on the grounds of inefficiency; although no analysis, at least public, exists to justify this statement» (por eficacia no destacada, pero nunca hubo análisis público que justifique esa frase); análisis propio del artículo textual: «the key reason the lottery was prematurely terminated was due to insufficient budget allocation» (causa clave: presupuesto insuficiente), y recoge declaraciones diarias de comprobantes válidos «from around 2 mln...to only 300,000 by the end» (de ~2 millones a solo 300.000 al final).
 
-[^22]: [Abolido el sistema de premios de recibo en efectivo (coreano)](https://www.asiae.co.kr/article/2011012719254328325) — Asia Economy 2011-01-27, textualmente: «27일 국세청 관계자에 따르면 최근 고시를 통해 현금영수증 당첨금 지급규정을 폐지한 것으로 알려졌다» (según fuente de la Administración Nacional de Impuestos, recientemente mediante notificación se abolió el reglamento de pago de premios de recibo en efectivo), y confirma que el sistema se creó en 2005; el reportaje no da motivo concreto de abolición, solo repasa historial. Tras abolición queda «신고보상금제도» (premio por denuncia de negocios que no emiten recibo), ya no hay sorteo; la deducción en declaración de impuestos es otra ventaja general independiente, no constada en este reportaje como sustituta del sorteo, el artículo evita mezclar ambas. Por tanto la comparación Taiwán-Corea debe escribir «Corea tuvo 2005-2011, ya abolido».
+[^22]: [Abolido el sistema de premios de recibo en efectivo (coreano)](https://www.asiae.co.kr/article/2011012719254328325) — 아시아경제 (2011-01-27) · Corea del Sur (recibos de pago en efectivo) 2005–2011 · [대한민국 정책브리핑 (2004)](https://www.korea.kr/news/policyNewsView.do?newsId=65084307) · [국세청 (2006-01-19)](https://www.korea.kr/news/policyNewsView.do?newsId=115084166)
 
 [^23]: [El poder de los recibos: mejorar el cumplimiento del IVA en Tanzania mediante incentivos al cliente](https://www.cmi.no/publications/9608-the-power-of-receipts-enhancing-vat-compliance-in-tanzania-through-customer-incentives) — En inglés, Chr. Michelsen Institute (CMI), textualmente: «The Tanzania Revenue Authority (TRA), in collaboration with CMI-researchers, launched a receipt lottery in Tegeta Tax Region from July to September in 2022». El gobierno de Tanzania en el presupuesto 2026/27 (ministro Khamis Mussa Omar presentó 2026-06-11, parlamento aprobó tercera lectura 2026-06-23) anuncia que lanzará versión nacional de sorteo de recibos «Tuzo ya Uzalendo» vía sistema electrónico de facturas, confirmado por varios medios financieros independientes cruzados ([FocusGN](https://focusgn.com/africa/tanzania-to-launch-tuzo-ya-uzalendo-receipt-lottery-to-boost-tax-compliance), [Streamline Feed](https://streamlinefeed.co.ke/news/inside-tanzanias-digital-tax-revolution-lotteries-ids-and-a-500m-revenue-target)), pero ambos dieron 403 al intentar HTTP, no se pudo verificar textual in situ, fiabilidad marcada como fuente secundaria autorizada cruzada, no primaria textual.
 
