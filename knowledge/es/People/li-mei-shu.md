@@ -28,7 +28,7 @@ translatedAt: '2026-12-04T21:28:22.342009+00:00'
 
 > **Resumen en 30 segundos:** Li Mei-shu no fue solo un pintor premiado en la Exposición de Arte de Taiwán, sino el único artista en Taiwán que lideró la reconstrucción de un templo tradicional bajo una estética académica. Desde 1947, dedicó 36 años a dirigir la reconstrucción del Templo Zushi de Sanxia, creando un espectáculo sin precedentes de "aplicación de lo occidental en Oriente", logrando que un templo rural sea aclamado como un "palacio del arte oriental".
 
-En un día de 1947, el pintor Li Mei-shu (李梅樹), quien había regresado a Taiwán desde Japón hacía apenas tres años, encontró por casualidad un oráculo mientras discutía los asuntos de restauración en el Templo Zushi de Sanxia: «Aparecerá un hombre verdadero, será el麒麟 (Qilin) de jade; el dragón celestial escupirá agua, y en la cima florecerá la primavera». Este pintor de 4<0xC2>esi años, formado íntegramente en una academia de bellas artes occidental, decidió tomar esto como una instrucción divina y aceptó el encargo de los lugareños para dirigir la reconstrucción del Templo Zushi.
+En un día de 1947, el pintor Li Mei-shu (李梅樹), quien había regresado a Taiwán desde Japón hacía apenas tres años, encontró por casualidad un oráculo mientras discutía los asuntos de restauración en el Templo Zushi de Sanxia: «Aparecerá un hombre verdadero, será el麒麟 (Qilin) de jade; el dragón celestial escupirá agua, y en la cima florecerá la primavera». Este pintor de 45 años, formado íntegramente en una academia de bellas artes occidental, decidió tomar esto como una instrucción divina y aceptó el encargo de los lugareños para dirigir la reconstrucción del Templo Zushi.
 
 Esta decisión reescribió la historia del arte en Taiwán.
 

@@ -115,7 +115,7 @@ TAIDE का अगला कदम अब मॉडल से आगे जा 
 
 ## आगे पढ़ें
 
-- [ताइवान में AI विकास और भविष्य की रणनीति: हार्डवेयर का टिकट मिल गया, अगली लड़ाई कहाँ है](/hi/technology/ai-development-in-taiwan) — ताइवान की समग्र AI रणनीति में TAIDE की जगह।
+- [ताइवान में AI विकास और भविष्य की रणनीति: हार्डवेयर का टिकट मिल गया, अगली लड़ाई कहाँ है](/hi/technology/artificial-intelligence-development-strategy) — ताइवान की समग्र AI रणनीति में TAIDE की जगह।
 - [Taiwan AI Labs](/hi/technology/taiwan-ai-labs) — वू ताई-यी (杜奕瑾) द्वारा स्थापित गैर-लाभकारी AI शोध संस्था, जो निजी स्तर पर पारंपरिक चीनी मॉडल बनाने का दूसरा रास्ता अपनाती है।
 - [ताइवान का सेमीकंडक्टर उद्योग](/hi/technology/taiwan-semiconductor-industry) — TAIDE के पीछे की कंप्यूटिंग शक्ति और चिप आधार।
 - [जनरेटिव AI और ताइवान का सूचना युद्ध](/hi/society/generative-ai-and-taiwan-information-warfare) — ताइवान के सूचना वातावरण में जनरेटिव AI का दूसरा पहलू।

@@ -236,7 +236,7 @@ AlphaFoldを生み出したデミス・ハサビス（Demis Hassabis）は、伝
 
 **参考文献**：
 
-- [AI 島國的崛起：台灣人工智慧的政策架構](/ja/technology/ai-development-in-taiwan) — 政策アーキテクチャの全体像：AI 行動計画の 2 段階、5 大戦略領域、および 2025 年末に三読を通過した人工知能基本法。
+- [AI島国の台頭：台湾における人工知能の政策枠組み](/ja/technology/ai-development-in-taiwan) — 政策アーキテクチャの全体像：AI 行動計画の 2 段階、5 大戦略領域、および 2025 年末に三読を通過した人工知能基本法。
 - [AI人工智慧產業](/ja/technology/artificial-intelligence-industry) — 企業側：医療、製造、金融などの産業がいかに AI を現場に導入しているか。
 - [台灣人工智慧實驗室](/ja/technology/taiwan-ai-labs) — 杜奕瑾（トー・イージン／ドゥ・イージン）が PTT から AI Labs に至るまでの全軌跡、および企業向け繁体字中国語モデル FedGPT。
 - [TAIDE：70 億參數對上 1750 億，台灣為什麼還要自己做語言模型](/ja/technology/taide) — 本稿の TAIDE 節の完全版：計画がどう始動したか、モデルのバージョン遍歴、そして演算能力とデータという二つの壁。

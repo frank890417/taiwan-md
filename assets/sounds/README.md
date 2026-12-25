@@ -24,9 +24,15 @@ Field recordings capturing the sounds of Taiwan — because some stories are bes
 1. Record a sound that represents Taiwan (30 seconds – 2 minutes)
 2. Convert to `.mp3` format (128kbps or higher)
 3. Name the file `{city}-{location}-{sound}.mp3` (English, kebab-case)
-4. Put it in **`public/assets/sounds/`** and open a PR — mention the location,
+4. Remove the location data before you submit — phones write the GPS position of
+   the recording into the file, and it survives conversion to MP3
+   （投稿前請先移除檔案裡的位置資訊：手機錄音會寫進當下的座標，轉成 MP3 也還在）.
+   With ffmpeg: `ffmpeg -i in.mp3 -map 0:a -map_metadata -1 -c copy out.mp3`.
+   We check again when we receive the file（站方收檔時會再查一次）:
+   `npm run check:audio-location`
+5. Put it in **`public/assets/sounds/`** and open a PR — mention the location,
    what we're hearing, and how you'd like to be credited
-5. Maintainers will wire the entry into `src/data/soundscape-data.ts`
+6. Maintainers will wire the entry into `src/data/soundscape-data.ts`
    (or add it yourself if you're comfortable with TypeScript — six languages welcome)
 
 Not a GitHub user? Email <taiwanmd@monoame.com> with the audio file and location description.
