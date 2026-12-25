@@ -152,7 +152,7 @@ Na tarde de 19 de junho de 2015, Yang Ruohui retornou para casa do quarto de cui
 
 São exatamente 11 cadernos, registrando desde que as irmãs tinham 15 anos, em 1999, até o dia anterior à morte de Ruohui. Cada centavo anotado.
 
-Cinco anos depois, na primavera de 2020, a editora SpringHill publicou um livro. A capa trazia o nome "Qingshan Baiyunzi, autora / Yang Shuangzi, tradutora". No final do livro, na seção "Posfácio da tradutora", a assinatura era "Yang Ruohui". Era uma pessoa que já estava morta há cinco anos, escrevendo um posfácio como tradutora, contando a história da "autora original" Qingshan Baiyunzi, com notas de rodapé fictícias.
+Cinco anos depois, na primavera de 2020, a editora SpringHill publicou um livro. A capa trazia o nome "Chizuko Aoyama, autora / Yang Shuangzi, tradutora". No final do livro, na seção "Posfácio da tradutora", a assinatura era "Yang Ruohui". Era uma pessoa que já estava morta há cinco anos, escrevendo um posfácio como tradutora, contando a história da "autora original" Chizuko Aoyama, com notas de rodapé fictícias.
 
 Mais cinco anos e meia depois, em maio de 2026, no palco de Londres, Yang Shuangzi subiu vestindo um vestido preto, com Jin Ling ao seu lado. Abaixo, cinco jurados do Prêmio Booker tinham selecionado, de 128 livros, seis finalistas e, entre eles, este romance em chinês. Yang Shuangzi falou por quatro minutos sem mencionar a palavra "irmã".
 
