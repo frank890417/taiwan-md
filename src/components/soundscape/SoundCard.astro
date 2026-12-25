@@ -1,0 +1,245 @@
+---
+/**
+ * SoundCard.astro — 一個聲音（清單裡的一張）。
+ *
+ * 播放、篩選、分組、地圖位置要用的資料都放在 data-*，soundscape-client.ts 從這裡讀，
+ * 不另外輸出一份 JSON。這裡沒有 <audio>：音檔網址只在 data-src，點了播放才會去抓。
+ * 沒有 JavaScript 時退回瀏覽器內建播放器（noscript，preload="none"）。
+ */
+import ArticleCard from '../ArticleCard.astro';
+import { iconSvg } from '../../icons/taiwan-icons.mjs';
+import { text, type SoundRecord } from '../../utils/soundscape/load';
+import {
+  editState,
+  hourOf,
+  isVerified,
+  licenseFamily,
+  licenseLabel,
+  PERMISSION,
+  wavePath,
+} from '../../utils/soundscape/core.mjs';
+import { locate } from '../../utils/soundscape/map';
+import { fmtDateFor } from '../../i18n/overlay';
+import { articleHref } from '../../utils/article-url.mjs';
+import type { ArticleSummary } from '../../utils/articles-index';
+import type { soundscapeText } from '../../i18n/soundscape';
+import type { Lang } from '../../types';
+
+interface Props {
+  sound: SoundRecord;
+  lang: Lang;
+  ui: ReturnType<typeof soundscapeText>;
+  countyLabel: string;
+  articles: ArticleSummary[];
+  categoryOf: (slug: string) => { name: string; color: string };
+}
+const { sound: s, lang, ui, countyLabel, articles, categoryOf } = Astro.props;
+
+const title = text(s.title, lang);
+const desc = text(s.description, lang);
+const place = text(s.place, lang);
+const changes = text(s.changes, lang);
+const source = text(s.sourceName, lang);
+const at = locate(s);
+const verified = isVerified(s);
+const license = !verified
+  ? ui.pending
+  : licenseFamily(s.license) === PERMISSION
+    ? ui.permission
+    : licenseLabel(s.license);
+// 「吳燦政（Wu, Tsan-Cheng）」這種雙寫的名字，非中文頁只留拉丁字那一份
+const author =
+  lang === 'zh-TW'
+    ? s.author
+    : (/^\p{Script=Han}+\s*[（(]([^（）()]+)[）)]$/u.exec(s.author)?.[1] ??
+      s.author);
+const edit = editState(s.changes);
+const hour = hourOf(s.recordedTime);
+
+const when = !s.recordedAt
+  ? ui.dateUnknown
+  : /^\d{4}$/.test(s.recordedAt)
+    ? s.recordedAt
+    : fmtDateFor(s.recordedAt, lang, {
+        year: 'numeric',
+        month: 'short',
+        ...(s.recordedAt.length > 7 ? { day: 'numeric' as const } : {}),
+      });
+const clock = (sec: number) =>
+  `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}`;
+const approx = s.locationPrecision === 'approx';
+const src = s.file
+  ? `/assets/sounds/${s.file.split('/').map(encodeURIComponent).join('/')}`
+  : undefined;
+const editLabel =
+  edit === 'edited'
+    ? ui.edited
+    : edit === 'original'
+      ? ui.original
+      : ui.editUnknown;
+---
+
+<li
+  class="ss-sound"
+  id={`sound-${s.id}`}
+  data-id={s.id}
+  data-src={src}
+  data-embed={src ? undefined : s.embedUrl}
+  data-file={s.file ?? undefined}
+  data-by={[author, license].filter(Boolean).join(' · ')}
+  data-cat={s.category}
+  data-county={s.county ?? ''}
+  data-hour={hour ?? ''}
+  data-time={hour === null ? undefined : s.recordedTime}
+  data-duration={s.duration ?? undefined}
+  data-x={at?.x}
+  data-y={at?.y}
+  data-pin={at && (at.kind === 'county' ? 'county' : s.locationPrecision)}
+>
+  <div class="ss-sound-top">
+    <button
+      type="button"
+      class="ss-play"
+      data-play
+      aria-label={ui.markerPlay.replace('{title}', title.text)}
+      aria-pressed="false"
+    >
+      <span class="ss-i-play" set:html={iconSvg('play')} />
+      <span class="ss-i-pause" set:html={iconSvg('pause')} />
+    </button>
+    <div class="ss-sound-head">
+      <h3 class="ss-sound-title" {...title.attrs}>{title.text}</h3>
+      <p class="ss-sound-meta">
+        {
+          place.text && (
+            <span {...place.attrs}>
+              {place.text}
+              {approx && ` (${ui.placeApprox})`}
+            </span>
+          )
+        }
+        {
+          countyLabel && !place.text.includes(countyLabel) && (
+            <span>{countyLabel}</span>
+          )
+        }
+        {!countyLabel && !place.text && <span>{ui.noPlace}</span>}
+        <span>
+          <span class="ss-vh">{ui.recorded} </span>{when}
+          {
+            hour !== null && (
+              <bdi dir="ltr" class="ss-time">
+                {s.recordedTime}
+              </bdi>
+            )
+          }
+        </span>
+        {s.duration ? <bdi dir="ltr">{clock(s.duration)}</bdi> : null}
+      </p>
+    </div>
+  </div>
+
+  {
+    src && (
+      <div class="ss-wave" data-wave dir="ltr">
+        <svg viewBox="0 0 96 40" preserveAspectRatio="none" aria-hidden="true">
+          <path d={wavePath(s.peaks)} />
+        </svg>
+      </div>
+    )
+  }
+  {!src && <p class="ss-sound-note">{ui.embedNote}</p>}
+  {
+    src && (
+      <noscript>
+        <audio controls preload="none" src={src} />
+      </noscript>
+    )
+  }
+
+  {
+    desc.text && (
+      <p class="ss-sound-desc" {...desc.attrs}>
+        {desc.text}
+      </p>
+    )
+  }
+
+  <div class="ss-credit">
+    <span>
+      {ui.author}
+      {
+        s.authorUrl ? (
+          <a href={s.authorUrl} target="_blank" rel="noopener">
+            <bdi>{author}</bdi>
+          </a>
+        ) : (
+          <bdi>{author}</bdi>
+        )
+      }
+    </span>
+    {
+      !verified ? (
+        <span class="ss-pending">{license}</span>
+      ) : s.licenseUrl ? (
+        <a
+          href={s.licenseUrl}
+          target="_blank"
+          rel="license noopener"
+          title={ui.license}
+        >
+          <bdi>{license}</bdi>
+        </a>
+      ) : (
+        <bdi>{license}</bdi>
+      )
+    }
+    {
+      s.sourceUrl && (
+        <a href={s.sourceUrl} target="_blank" rel="noopener">
+          {ui.source}
+          {source.text && (
+            <>
+              {lang === 'zh-TW' || lang === 'ja' ? '：' : ': '}
+              <bdi {...source.attrs}>{source.text}</bdi>
+            </>
+          )}
+        </a>
+      )
+    }
+    {
+      edit === 'edited' && changes.text ? (
+        <details class="ss-changes">
+          <summary>{editLabel}</summary>
+          <span {...changes.attrs}>{changes.text}</span>
+        </details>
+      ) : (
+        <span>{editLabel}</span>
+      )
+    }
+    <button type="button" class="ss-copy" data-copy>
+      <Fragment set:html={iconSvg('link')} />
+      <span data-copy-label>{ui.copyLink}</span>
+    </button>
+  </div>
+
+  {
+    articles.length > 0 && (
+      <details class="ss-read">
+        <summary>{ui.relatedArticle}</summary>
+        {articles.map((a) => {
+          const cat = categoryOf(a.category);
+          return (
+            <ArticleCard
+              href={articleHref(lang, a.category, a.slug)}
+              title={a.title}
+              categoryLabel={cat.name}
+              categoryColor={cat.color}
+              density="compact"
+            />
+          );
+        })}
+      </details>
+    )
+  }
+</li>
