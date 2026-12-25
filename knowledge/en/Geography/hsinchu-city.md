@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.821723+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.826430+00:00'
 ---
 
 # Hsinchu City: The Bamboo Fortress Planted in 1733, the Cradle That Grew TSMC in 1980
@@ -127,8 +127,9 @@ Seven years later, on February 21, 1987, TSMC was founded in Hsinchu Science Par
 
 From that day on, the story of Hsinchu Science Park was overshadowed by the three characters "TSMC."
 
-![TSMC Hsinchu wafer fab, Hsinchu Science Park. Among the first seven companies that moved in on December 15, 1980, when Chiang Ching-kuo cut the ribbon, UMC was the first; seven years later TSMC spun off from ITRI, binding this park into the global semiconductor supply chain.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_TSMC Hsinchu wafer fab. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![TSMC Hsinchu wafer fab, Hsinchu Science Park. Among the first seven companies that moved in on December 15, 1980, when Chiang Ching-kuo cut the ribbon, UMC was the first; seven years later TSMC spun off from ITRI, binding this park into the global semiconductor supply chain.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+TSMC Hsinchu wafer fab. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 In the fourth quarter of 2025, TSMC's 2-nanometer process (N2) began mass production at the Baoshan plant (Fab 20) in Hsinchu, with a monthly capacity target of 60,000 to 65,000 wafers by the end of 2026[^15]. Hsinchu Science Park's total revenue for 2025 was **NT$1.70 trillion**, a year-on-year increase of 12.25%, with 584 firms and 179,000 employees[^6]. A provincial city of 450,000 people supporting a semiconductor cluster with revenue greater than half of Vietnam's entire GDP.
 
@@ -170,8 +171,9 @@ The "Metropolitan City God" rank is equivalent to a provincial governor, **above
 
 The food at the temple entrance is more famous than the temple itself. Liu's Braised Pork Rice was founded in 1931; Acheng Hao is over 80 years old; Zheng's Fish Balls have been passed down for more than three generations: the temple-front stalls mostly formed as a market from the late Japanese colonial period through the post-war retrocession era, combining meatball soup, rice noodles, braised pork rice, and spring rolls into Hsinchu's most representative food map. Today, almost every tourist who visits Hsinchu goes to the temple entrance first, but the historical logic of the temple entrance is: **first there was the temple with its Metropolitan City God rank, then the stalls that formed around the temple, then the tourist night market that expanded in the second and third post-war generations.**
 
-![The plaza in front of the Hsinchu Metropolitan City God Temple. Completed in 1748, the 13th year of the Qianlong reign. In 1890, the Guangxu Emperor bestowed the imperial plaque "Jinmen Baozhang" and elevated the Hsinchu City God to the rank of "Weiling Gong, Metropolitan City God of Hsinchu," equivalent to a provincial governor—the only temple in Taiwan to receive the Metropolitan City God designation.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Hsinchu Metropolitan City God Temple. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![The plaza in front of the Hsinchu Metropolitan City God Temple. Completed in 1748, the 13th year of the Qianlong reign. In 1890, the Guangxu Emperor bestowed the imperial plaque "Jinmen Baozhang" and elevated the Hsinchu City God to the rank of "Weiling Gong, Metropolitan City God of Hsinchu," equivalent to a provincial governor—the only temple in Taiwan to receive the Metropolitan City God designation.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Hsinchu Metropolitan City God Temple. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: The Story of Two Universities Re-Established in Taiwan
 
@@ -224,10 +226,10 @@ Next time you visit Hsinchu, don't just look at the chip fabs inside the park. T
 The three images from Wikimedia Commons have the following sources and rights statements.
 
 - **Hero (frontmatter + §1733):** [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingximen (East Gate), the gate tower built in 1829 when the Daoguang-era brick-and-stone city was completed; the only surviving gate after the Japanese urban realignment of 1902.
-- **Scene §1980 Science City Triangle:** [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC Hsinchu wafer fab, binding this park into the global semiconductor supply chain.
-- **Scene §City God Temple 1748:** [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — The plaza in front of the Hsinchu Metropolitan City God Temple, the only temple in Taiwan to receive the Qing court's official "Metropolitan City God" designation.
+- **Scene §1980 Science City Triangle:** [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — TSMC Hsinchu wafer fab, binding this park into the global semiconductor supply chain.
+- **Scene §City God Temple 1748:** [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — The plaza in front of the Hsinchu Metropolitan City God Temple, the only temple in Taiwan to receive the Qing court's official "Metropolitan City God" designation.
 
-License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 For supplementary images of Hsinchu Science Park aerial views, the Black Bat Squadron Historical Exhibition Hall, the Glass Craft Museum, etc., authorization is recommended through the [Hsinchu City Bureau of Cultural Affairs](https://culture.hccg.gov.tw/), [Hsinchu City Tourism Website](https://tourism.hccg.gov.tw/), and [Hsinchu Science Park Administration](https://www.sipa.gov.tw/).
 

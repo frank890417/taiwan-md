@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.804932+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.806954+00:00'
 ---
 
 # 新竹市：1733年に竹を植えて築いた竹塹、1980年に台積電を生んだ揺籃
@@ -127,8 +127,9 @@ translatedAt: '2026-12-25T08:29:51.804932+00:00'
 
 その日から、新竹科学園区の物語は「台積電」という三文字によって、他のすべての層が覆い隠されることになった。
 
-![台積電新竹晶圓工場、新竹科学園区。1980年12月15日、蔣経国がテープカットを行った当日に入居した最初の7社のうち、聯電が第一号だった。7年後、台積電が工研院からのスピンオフとしてこの園区を世界の半導体サプライチェーンに組み込んだ。](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-\_台積電新竹晶圓工場。Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).\_
+![台積電新竹晶圓工場、新竹科学園区。1980年12月15日、蔣経国がテープカットを行った当日に入居した最初の7社のうち、聯電が第一号だった。7年後、台積電が工研院からのスピンオフとしてこの園区を世界の半導体サプライチェーンに組み込んだ。](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+台積電新竹晶圓工場。 Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 2025年第4四半期、台積電の2ナノメートルプロセス（N2）が新竹の宝山工場（Fab 20）で量産を開始し、月産能力の目標は2026年末までに6万〜6.5万枚に達するとされる[^15]。竹科の2025年通年の売上高は**1.70兆台湾ドル**、前年比12.25%増、企業数584社、就業者数17.9万人である[^6]。45万人の省轄市が、ベトナムの国全体のGDPの半分を上回る売上高を持つ半導体産業集積を支えているのだ。
 
@@ -170,8 +171,9 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 
 廟の前の食べ物は、廟そのものよりも有名だ。柳家肉燥飯は1931年創業、阿城號は80年以上、鄭家魚丸は三代以上続く老舗。城隍廟前の屋台の多くは日治末期から光復後にかけて形成された市場で、貢丸スープ、米粉、肉燥飯（そぼろご飯）、潤餅（台湾風春巻き）を組み合わせて、新竹を代表するグルメ地図を作り上げた。今日、観光客が新竹を訪れればほぼ真っ先に廟口へ向かうが、廟口の歴史的な論理はこうだ。**まず都城隍の位階を持つ廟があり、次にその廟を囲むように屋台が形成され、そして戦後の二世・三世の代に観光夜市へと拡大した**のである。
 
-![新竹都城隍廟の廟前広場。1748年（乾隆13年）落成。1890年、光緒帝が「金門保障」の御匾を欽賜し、新竹城隍を行省巡撫に相当する位階の「威霊公新竹都城隍」に晋封した、台湾唯一の都城隍位階を持つ廟。](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-\_新竹都城隍廟。Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).\_
+![新竹都城隍廟の廟前広場。1748年（乾隆13年）落成。1890年、光緒帝が「金門保障」の御匾を欽賜し、新竹城隍を行省巡撫に相当する位階の「威霊公新竹都城隍」に晋封した、台湾唯一の都城隍位階を持つ廟。](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+新竹都城隍廟。 KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956年＋1958年：二つの大学が台湾で復校した物語
 
@@ -224,10 +226,10 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 Wikimedia Commons の画像3点について、出典と権利表記を個別に記載します。
 
 - **Hero（frontmatter + §1733）**：[Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>)（Jiang、Public domain）— 迎曦門（東門城）。1829年、磚石城完成時に建てられた城楼で、1902年の日治時代の都市改正後に唯一残った城門。
-- **Scene §1980科学都市トライアングル**：[Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)（CC BY-SA）— 台積電新竹晶圓工場。この園区を世界の半導体サプライチェーンに組み込んだ。
-- **Scene §城隍廟1748**：[Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)（CC BY-SA）— 新竹都城隍廟の廟前広場。清廷から「都城隍」の位階を欽賜された台湾唯一の廟。
+- **Scene §1980科学都市トライアングル**：[Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)（Arusanov, Public domain）— 台積電新竹晶圓工場。この園区を世界の半導体サプライチェーンに組み込んだ。
+- **Scene §城隍廟1748**：[Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)（KOKUYO, CC BY-SA 3.0）— 新竹都城隍廟の廟前広場。清廷から「都城隍」の位階を欽賜された台湾唯一の廟。
 
-ライセンス条項：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 新竹科学園区の空撮、黒蝙蝠中隊文物陳列館、ガラス工芸博物館などの追加画像については、[新竹市文化局](https://culture.hccg.gov.tw/)、[新竹市観光旅遊網](https://tourism.hccg.gov.tw/)、[新竹科学園区管理局](https://www.sipa.gov.tw/)を通じて利用許可を申請することを勧める。
 

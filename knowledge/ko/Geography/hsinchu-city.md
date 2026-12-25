@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.815856+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.819454+00:00'
 ---
 
 # 신시 시: 1733년 대나무로 성을 쌓은 죽첩, 1980년 TSMC를 낳은 요람
@@ -127,8 +127,9 @@ translatedAt: '2026-12-25T08:29:51.815856+00:00'
 
 그날 이후, 신주 과학단지의 이야기는 'TSMC'라는 세 글자에 가려져 다른 모든 층위가 희미해졌다.
 
-![신주 과학단지에 위치한 TSMC 신주 웨이퍼 공장. 1980년 12월 15일 장징궈의 테이프 커팅식 당일 입주한 첫 7개 기업 중 유니맥스가 첫 번째였으며, 7년 후 공업기술연구원에서 분사한 TSMC는 이 단지를 글로벌 반도체 공급망에 결속시켰다.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_TSMC 신주 웨이퍼 공장. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![신주 과학단지에 위치한 TSMC 신주 웨이퍼 공장. 1980년 12월 15일 장징궈의 테이프 커팅식 당일 입주한 첫 7개 기업 중 유니맥스가 첫 번째였으며, 7년 후 공업기술연구원에서 분사한 TSMC는 이 단지를 글로벌 반도체 공급망에 결속시켰다.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+TSMC 신주 웨이퍼 공장. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 2025년 4분기, TSMC의 2나노 공정(N2)은 신주 바오산 공장(Fab 20)에서 양산을 시작하며, 2026년 말까지 월 생산량을 6만~6.5만 장으로 끌어올리는 것을 목표로 하고 있다[^15]. 신주 과학단지의 2025년 연간 매출액은 **NT$1.7조**로 전년 대비 12.25% 성장했으며, 입주 기업은 584개사, 고용 인원은 17.9만 명에 달한다[^6]. 인구 45만 명의 직할시가 베트남 전체 GDP의 절반을 넘어서는 규모의 반도체 클러스터를 지탱하고 있는 것이다.
 
@@ -170,8 +171,9 @@ _TSMC 신주 웨이퍼 공장. Photo: Wikimedia Commons contributor, [CC BY-SA](
 
 묘구의 음식이 묘보다 더 유명하다. 류가 육사반은 1931년에 창업, 아성호는 80년 이상, 정가 어묘는 삼대 이상 전해 내려왔다: 성황묘 묘구 노점상은 대부분 일제 말기에서 해광 이후에 형성된 시장으로, 공완국, 미분, 육사반, 윤병을 조합하여 신시에서 가장 대표적인 소식 지도를 이룬다. 오늘날 관광객이 신시에 오면 거의 모두 묘구에 먼저 가지만, 묘구의 역사적 논리는 이렇다: **먼저 도성황 지위의 묘가 있고, 묘를 둘러싸며 형성된 노점상이 있으며, 해광 후 2·3세대가 확장한 관광 야시장(夜市)이 생긴 것**이다.
 
-![신시도성황묘 묘전 광장. 1748년 건륭 13년 완공, 1890년 광서제가 「금문보장」 어패를 하사하고 신시 성황을 성도 순무에 해당하는 지위인 「위령공신시도성황」으로 봉작, 대만 유일의 도성황 지위 사당.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_신시도성황묘. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![신시도성황묘 묘전 광장. 1748년 건륭 13년 완공, 1890년 광서제가 「금문보장」 어패를 하사하고 신시 성황을 성도 순무에 해당하는 지위인 「위령공신시도성황」으로 봉작, 대만 유일의 도성황 지위 사당.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+신시도성황묘. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: 두 대학의 대만 복교 이야기
 
@@ -224,10 +226,10 @@ _신시도성황묘. Photo: Wikimedia Commons contributor, [CC BY-SA](https://co
 위키미디어 공용에서 가져온 사진 3장의 출처와 저작권 정보는 다음과 같다.
 
 - **히어로 (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — 영희문(東門城), 1829년 벽돌 성벽 완공 시 건설된 성루로, 1902년 일제강점기 도시 개정 후 유일하게 남아있는 성문이다.
-- **Scene §1980 과학단지 삼각 지대**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC 신시 실리콘 팹으로, 이 단지를 글로벌 반도체 공급망에 연결시킨다.
-- **Scene §성황묘 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — 신시 도성황묘 앞 광장으로, 대만 전체에서 청나라 조정으로부터 '도성황'이라는 작위를 받은 유일한 사당이다.
+- **Scene §1980 과학단지 삼각 지대**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — TSMC 신시 실리콘 팹으로, 이 단지를 글로벌 반도체 공급망에 연결시킨다.
+- **Scene §성황묘 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — 신시 도성황묘 앞 광장으로, 대만 전체에서 청나라 조정으로부터 '도성황'이라는 작위를 받은 유일한 사당이다.
 
-라이선스 조항: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)을 따른다.
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 신시 과학단지 전경, 흑박쥐중대 유물 전시관, 유리 공예 박물관 등의 보충 이미지는 [신시 시 문화국](https://culture.hccg.gov.tw/), [신시 시 관광여행망](https://tourism.hccg.gov.tw/), [신시 과학단지 관리국](https://www.sipa.gov.tw/)을 통해 사용 허가를 신청할 수 있다.
 

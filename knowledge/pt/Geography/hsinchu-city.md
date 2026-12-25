@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.808122+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.810938+00:00'
 ---
 
 # Hsinchu: a Chuchien de 1733 que plantou bambu para erguer muralhas, e o berço da TSMC em 1980
@@ -127,8 +127,9 @@ Sete anos depois, em 21 de fevereiro de 1987, a TSMC foi fundada no Parque Cient
 
 Daquele dia em diante, a história do Parque Científico de Hsinchu foi ofuscada pelas três letras "TSMC".
 
-![Fábrica da TSMC em Hsinchu, Parque Científico de Hsinchu. No dia da inauguração em 15 de dezembro de 1980, a UMC era a primeira das 7 empresas iniciais; 7 anos depois, a TSMC nasceu do ITRI, amarrando este parque à cadeia global de suprimentos de semicondutores.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Fábrica da TSMC em Hsinchu. Foto: Contribuidor Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Fábrica da TSMC em Hsinchu, Parque Científico de Hsinchu. No dia da inauguração em 15 de dezembro de 1980, a UMC era a primeira das 7 empresas iniciais; 7 anos depois, a TSMC nasceu do ITRI, amarrando este parque à cadeia global de suprimentos de semicondutores.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Fábrica da TSMC em Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 No 4º trimestre de 2025, o processo de 2 nm (N2) da TSMC iniciou produção em volume na Fábrica 20 (Fab 20) em Paoshan (寶山), Hsinchu, com meta de capacidade mensal de 60 a 65 mil wafers até o final de 2026[^15]. O Parque Científico de Hsinchu faturou **1,70 trilhão de TWD** em 2025, crescimento de 12,25%, 584 empresas, 179 mil empregados[^6]. Uma cidade provincial de 450 mil habitantes sustenta um cluster de semicondutores com faturamento superior a metade do PIB do Vietnã.
 
@@ -170,8 +171,9 @@ O posto de "Tu Ch'eng-huang" (都城隍, Deus da Cidade Capital) equivale a gove
 
 A comida na frente do templo é mais famosa que o templo. O Arroz com Carne da Família Liu (柳家肉燥飯) fundado em 1931, a marca A-cheng (阿城號) com mais de 80 anos, as Almôndegas de Peixe da Família Cheng (鄭家魚丸) três gerações: as bancas da frente do Templo do Deus da Cidade formaram-se no final da era japonesa até pós-Retrocesso, combinando sopa de almôndegas, macarrão de arroz, arroz com carne, crepes (潤餅) no mapa gastronômico mais representativo de Hsinchu. Hoje turistas vão quase todos primeiro à frente do templo, mas a lógica histórica é: **primeiro o templo com posto de Deus da Cidade Capital, depois as bancas ao redor, depois a expansão da 2ª e 3ª geração pós-guerra em mercado noturno turístico**.
 
-![Praça frontal do Templo do Deus da Cidade Capital de Hsinchu. Concluído em 1748 (13º ano de Qianlong), em 1890 o Imperador Guangxu concedeu a placa 'Chin-men pao-chang' e elevou o Deus da Cidade ao posto equivalente a governador de província 'Wei-ling Kung Hsin-chu Tu Ch'eng-huang', único templo com posto de Deus da Cidade Capital em Taiwan.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Templo do Deus da Cidade Capital de Hsinchu. Foto: Contribuidor Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Praça frontal do Templo do Deus da Cidade Capital de Hsinchu. Concluído em 1748 (13º ano de Qianlong), em 1890 o Imperador Guangxu concedeu a placa 'Chin-men pao-chang' e elevou o Deus da Cidade ao posto equivalente a governador de província 'Wei-ling Kung Hsin-chu Tu Ch'eng-huang', único templo com posto de Deus da Cidade Capital em Taiwan.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Templo do Deus da Cidade Capital de Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: a história das duas universidades que se restauraram em Taiwan
 
@@ -224,10 +226,10 @@ Na próxima ida a Hsinchu, não fique só no parque olhando fábricas de chips. 
 As fontes e os direitos das três imagens do Wikimedia Commons estão indicados abaixo.
 
 - **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Porta Yinghsi (Porta Leste), torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829, única porta remanescente após a reforma viária japonesa de 1902.
-- **Cena §1980 triângulo da cidade científica**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Fábrica da TSMC em Hsinchu, amarrando este parque à cadeia global de suprimentos de semicondutores.
-- **Cena §Templo do Deus da Cidade 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Praça frontal do Templo do Deus da Cidade Capital de Hsinchu, único templo em Taiwan com posto de Deus da Cidade Capital concedido pela corte Qing.
+- **Cena §1980 triângulo da cidade científica**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Fábrica da TSMC em Hsinchu, amarrando este parque à cadeia global de suprimentos de semicondutores.
+- **Cena §Templo do Deus da Cidade 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Praça frontal do Templo do Deus da Cidade Capital de Hsinchu, único templo em Taiwan com posto de Deus da Cidade Capital concedido pela corte Qing.
 
-Termos de licença: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Vista aérea do Parque Científico de Hsinchu, Museu de Artefatos do Esquadrão Morcego Negro, Museu de Artesanato em Vidro e outras imagens complementares sugerem-se solicitar autorização à [Bureau de Assuntos Culturais de Hsinchu](https://culture.hccg.gov.tw/), [Site de Turismo de Hsinchu](https://tourism.hccg.gov.tw/), [Administração do Parque Científico de Hsinchu](https://www.sipa.gov.tw/).
 

@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.810071+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.813067+00:00'
 ---
 
 # مدينة هسينتشو: من "جو تشيان" المحاطة بالخيزران عام 1733، إلى مهد شركة TSMC عام 1980
@@ -127,8 +127,9 @@ translatedAt: '2026-12-25T08:29:51.810071+00:00'
 
 ومنذ ذلك اليوم، طغت كلمة "TSMC" على جميع المستويات الأخرى من قصة منطقة هسينتشو للعلوم.
 
-![مبنى مصنع رقائق TSMC في هسينتشو، منطقة هسينتشو للعلوم. من بين أول 7 شركات استقرت هناك يوم قص الشريط بواسطة تشيانغ جينغ-غو في 15 ديسمبر 1980، كانت UMC هي الأولى؛ وبعد 7 سنوات، انبثقت TSMC من معهد ITRI، لتربط هذه المنطقة بسلسلة توريد أشباه الموصلات العالمية.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_مبنى مصنع رقائق TSMC في هسينتشو. تصوير: مساهم ويكيبيديا كومنز، [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![مبنى مصنع رقائق TSMC في هسينتشو، منطقة هسينتشو للعلوم. من بين أول 7 شركات استقرت هناك يوم قص الشريط بواسطة تشيانغ جينغ-غو في 15 ديسمبر 1980، كانت UMC هي الأولى؛ وبعد 7 سنوات، انبثقت TSMC من معهد ITRI، لتربط هذه المنطقة بسلسلة توريد أشباه الموصلات العالمية.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+مبنى مصنع رقائق TSMC في هسينتشو. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 في الربع الرابع من عام 2025، سيبدأ الإنتاج الضخم لتقنية 2 نانومتر (N2) لشركة TSMC في مصنع باوشان بهسينتشو (Fab 20)، مع استهداف قدرة إنتاجية شهرية تصل إلى 60,000 إلى 65,000 رقاقة بحلول نهاية عام 2026[^15]. بلغ إجمالي مبيعات منطقة هسينتشو للعلوم طوال عام 2025 نحو **1.70 تريليون نيوان**، بنمو سنوي قدره 12.25%، وتضم 584 شركة و179,000 موظف[^6]. مدينة تابعة للمحافظة يبلغ عدد سكانها 450,000 نسمة، تدعم تجمعًا لأشباه الموصلات يتجاوز حجم مبيعاته نصف الناتج المحلي الإجمالي لدولة فيتنام بأكملها.
 
@@ -170,8 +171,9 @@ _مبنى مصنع رقائق TSMC في هسينتشو. تصوير: مساهم �
 
 أطعمة مدخل المعبد تشتهر أكثر من المعبد نفسه. تأسس مطعم "ليو جيا رو تساو فان" عام 1931، ومطعم "آ تشنغ هاو" منذ أكثر من 80 عامًا، وعائلة "تشنغ جيا يو وان" لأكثر من ثلاثة أجيال: معظم الأكشاك عند مدخل المعبد تشكلت كأواق سوق في نهاية الحكم الياباني وبعد استعادة السلطة، حيث شكلت مزيجاً من حساء كُونغ وان، ونودلز الأرز، وأرز اللحم، ولفائف "رون بينغ" لتشكل الخريطة الأكثر تمثيلاً للأطعمة الخفيفة في هسينتشو. اليوم، يذهب السياح إلى مدخل المعبد أولاً، لكن المنطق التاريخي هو: **أولاً وجد المعبد ذو الرتبة العالية، ثم تشكلت الأكشاك حوله، ثم توسعت لتصبح أسواقًا ليلية سياحية من قبل الأجيال الثانية والثالثة بعد الحرب**.
 
-![ساحة أمام معبد هسينتشو دو تشنغ هوانغ. اكتمل بناؤه في عام 1748 (العام الثالث عشر من عهد تشيان لونغ)، وفي عام 1890 منح الإمبراطور قوانغ شو لوحة ملكية بعنوان 'حماية البوابة الذهبية' ورفع مكانة إله مدينة هسينتشو إلى رتبة 'وي لينغ غونغ هسينتشو دو تشنغ هوانغ'، وهو المعبد الوحيد في تايوان الذي نال هذه الرتبة.**](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_معبد هسينتشو دو تشنغ هوانغ. Photo: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![ساحة أمام معبد هسينتشو دو تشنغ هوانغ. اكتمل بناؤه في عام 1748 (العام الثالث عشر من عهد تشيان لونغ)، وفي عام 1890 منح الإمبراطور قوانغ شو لوحة ملكية بعنوان 'حماية البوابة الذهبية' ورفع مكانة إله مدينة هسينتشو إلى رتبة 'وي لينغ غونغ هسينتشو دو تشنغ هوانغ'، وهو المعبد الوحيد في تايوان الذي نال هذه الرتبة.**](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+معبد هسينتشو دو تشنغ هوانغ. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: قصة إعادة افتتاح جامعتين في تايوان
 
@@ -224,10 +226,10 @@ _معبد هسينتشو دو تشنغ هوانغ. Photo: Wikimedia Commons cont
 فيما يلي مصادر الصور الثلاث من ويكيميديا كومنز وبيانات حقوق كل صورة.
 
 - **الصورة الرئيسية (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — بوابة يينغ شي (البوابة الشرقية)، البرج الذي بُني عند اكتمال السور الحجري عام 1829، وهي البوابة الوحيدة المتبقية بعد الإصلاحات الحضرية في العهد الياباني.
-- **مشهد §1980 مثلث المدينة العلمية**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — مصنع رقائق TSMC في هسينتشو، الذي ربط هذه المنطقة بسلسلة توريد أشباه الموصلات العالمية.
-- **مشهد §معبد تشنغ هوانغ 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — الساحة أمام معبد هسينتشو دو تشنغ هوانغ، المعبد الوحيد في تايوان الذي نال رتبة "دو تشنغ هوانغ".
+- **مشهد §1980 مثلث المدينة العلمية**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — مصنع رقائق TSMC في هسينتشو، الذي ربط هذه المنطقة بسلسلة توريد أشباه الموصلات العالمية.
+- **مشهد §معبد تشنغ هوانغ 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — الساحة أمام معبد هسينتشو دو تشنغ هوانغ، المعبد الوحيد في تايوان الذي نال رتبة "دو تشنغ هوانغ".
 
-شروط الترخيص: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 للحصول على صور إضافية مثل إطلالة جوية لمنطقة هسينتشو للعلوم، أو متحف آثار سرب الخفافيش السود، أو متحف الحرف الزجاجية، يُرجى طلب ترخيص من [مديرية الثقافة بمدينة هسينتشو](https://culture.hccg.gov.tw/)، أو [موقع السياحة بمدينة هسينتشو](https://tourism.hccg.gov.tw/)، أو [إدارة منطقة هسينتشو للعلوم](https://www.sipa.gov.tw/).
 

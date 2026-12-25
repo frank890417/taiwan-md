@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.817079+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.820817+00:00'
 ---
 
 # Kota Hsinchu: Zhūqiàn yang Menanam Bambu untuk Membangun Kota pada 1733, dan Tempat Lahirnya TSMC pada 1980
@@ -127,8 +127,9 @@ Tujuh tahun kemudian, pada 21 Februari 1987, TSMC didirikan di Taman Sains Hsinc
 
 Sejak hari itu, kisah Taman Sains Hsinchu telah tertutup oleh tiga kata: "TSMC".
 
-![Gedung pabrik wafer TSMC di Hsinchu, Taman Sains Hsinchu. Dari 7 perusahaan pertama yang masuk pada saat peresmian oleh Chiang Ching-kuo pada 15 Desember 1980, UMC adalah yang pertama; 7 tahun kemudian TSMC muncul sebagai turunan dari ITRI, mengikat taman ini ke dalam rantai pasok semikonduktor global.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Gedung pabrik wafer TSMC di Hsinchu. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Gedung pabrik wafer TSMC di Hsinchu, Taman Sains Hsinchu. Dari 7 perusahaan pertama yang masuk pada saat peresmian oleh Chiang Ching-kuo pada 15 Desember 1980, UMC adalah yang pertama; 7 tahun kemudian TSMC muncul sebagai turunan dari ITRI, mengikat taman ini ke dalam rantai pasok semikonduktor global.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Gedung pabrik wafer TSMC di Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 Pada kuartal keempat tahun 2025, proses 2 nanometer TSMC (N2) akan memulai produksi massal di pabrik Baoshan, Hsinchu (Fab 20), dengan target kapasitas bulanan mencapai 60.000 hingga 65.000 wafer pada akhir 2026[^15]. Pendapatan tahunan Taman Sains Hsinchu pada 2025 diperkirungkan mencapai **NT$1,7 triliun**, tumbuh 12,25% per tahun, dengan 584 perusahaan dan 179.000 tenaga kerja[^6]. Sebuah kota tingkat provinsi berpenduduk 450.000 jiwa menopang klaster semikonduktor dengan pendapatan yang lebih besar dari setengah PDB nasional Vietnam.
 
@@ -170,8 +171,9 @@ Pangkat "Du Cheng Huang" setara dengan Gubernur Provinsi, **lebih tinggi daripad
 
 Makanan di mulut kuil bahkan lebih terkenal daripada kuil itu sendiri. Nasi dengan daging cincang Liu Jia didirikan pada 1931, A-Cheng Hao telah berdiri selama lebih dari 80 tahun, dan ikan bakso keluarga Zheng telah diwariskan selama tiga generasi atau lebih: sebagian besar pedagang di mulut Kuil Cheng Huang adalah pasar yang terbentuk dari akhir masa penjajahan Jepang hingga setelah pemulihan nasional, menggabungkan sup Gongwan, bihun, nasi daging cincang, dan lumpia menjadi peta jajanan paling representatif di Hsinchu. Saat ini, wisatawan yang datang ke Hsinchu hampir selalu pergi ke mulut kuil terlebih dahulu, namun logika sejarahnya adalah: **pertama ada kuil dengan pangkat Du Cheng Huang, lalu terbentuk pedagang di sekeliling kuil, baru kemudian berkembang menjadi pasar malam wisata oleh generasi kedua dan ketiga setelah perang**.
 
-![Alun-alun di depan Kuil Hsinchu Du Cheng Huang. Selesai dibangun pada tahun ke-13 Kaisar Qianlong (1748). Pada 1890, Kaisar Guangxu menganugerahkan plakat "Perlindungan Gerbang Emas" dan mengangkat Dewa Kota Hsinchu menjadi "Wei Ling Gong Hsinchu Du Cheng Huang" dengan pangkat setara Gubernur Provinsi; satu-satunya kuil di Taiwan dengan pangkat Du Cheng Huang.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Kuil Hsinchu Du Cheng Huang. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Alun-alun di depan Kuil Hsinchu Du Cheng Huang. Selesai dibangun pada tahun ke-13 Kaisar Qianlong (1748). Pada 1890, Kaisar Guangxu menganugerahkan plakat "Perlindungan Gerbang Emas" dan mengangkat Dewa Kota Hsinchu menjadi "Wei Ling Gong Hsinchu Du Cheng Huang" dengan pangkat setara Gubernur Provinsi; satu-satunya kuil di Taiwan dengan pangkat Du Cheng Huang.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Kuil Hsinchu Du Cheng Huang. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: Kisah Dua Universitas yang Pulih di Taiwan
 
@@ -224,10 +226,10 @@ Lain kali Anda ke Hsinchu, jangan hanya melihat pabrik chip di dalam taman sains
 Sumber dan status hak cipta ketiga gambar dari Wikimedia Commons tercantum di bawah ini.
 
 - **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Gerbang Yingxi (Gerbang Timur), menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada 1829, satu-satunya gerbang yang tersisa setelah reformasi kota masa penjajahan Jepang tahun 1902.
-- **Scene §1980 Kota Sains**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Pabrik wafer TSMC di Hsinchu, yang mengikat taman ini ke dalam rantai pasok semikonduktor global.
-- **Scene §Kuil Cheng Huang 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Alun-alun di depan Kuil Hsinchu Du Cheng Huang, satu-satunya kuil di Taiwan yang menerima gelar "Du Cheng Huang" dari istana Qing.
+- **Scene §1980 Kota Sains**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Pabrik wafer TSMC di Hsinchu, yang mengikat taman ini ke dalam rantai pasok semikonduktor global.
+- **Scene §Kuil Cheng Huang 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Alun-alun di depan Kuil Hsinchu Du Cheng Huang, satu-satunya kuil di Taiwan yang menerima gelar "Du Cheng Huang" dari istana Qing.
 
-Ketentuan lisensi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Untuk gambar tambahan seperti pemandangan udara Taman Sains Hsinchu, Museum Artefak Skuadron Black Bat, dan Museum Kerajinan Kaca, disarankan mengajukan izin melalui [Biro Kebudayaan Kota Hsinchu](https://culture.hccg.gov.tw/), [Situs Pariwisata Kota Hsinchu](https://tourism.hccg.gov.tw/), atau [Biro Manajemen Taman Sains Hsinchu](https://www.sipa.gov.tw/).
 

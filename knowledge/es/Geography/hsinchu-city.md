@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.820159+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.824490+00:00'
 ---
 
 # Hsinchu: de la ciudad amurallada con bambú en 1733 a la cuna de TSMC en 1980
@@ -127,8 +127,9 @@ Siete años después, el 21 de febrero de 1987, se fundó TSMC en el Parque Cien
 
 Desde ese día, la historia del Parque Científico de Hsinchu ha sido eclipsada por las tres letras "TSMC".
 
-![Planta de obleas de TSMC en Hsinchu, Parque Científico de Hsinchu. Entre las primeras siete empresas que se instalaron el 15 de diciembre de 1980, UMC fue la primera; siete años después, TSMC surgió de ITRI, vinculando este parque a la cadena de suministro global de semiconductores.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Planta de obleas de TSMC en Hsinchu. Foto: Contribuidor de Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Planta de obleas de TSMC en Hsinchu, Parque Científico de Hsinchu. Entre las primeras siete empresas que se instalaron el 15 de diciembre de 1980, UMC fue la primera; siete años después, TSMC surgió de ITRI, vinculando este parque a la cadena de suministro global de semiconductores.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Planta de obleas de TSMC en Hsinchu. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 En el cuarto trimestre de 2025, el proceso de 2 nanómetros (N2) de TSMC iniciará la producción en masa en la planta de Baoshan (Fab 20), con un objetivo de capacidad mensual de entre 60.000 y 65.000 obleas para finales de 2026[^15]. El volumen de negocios anual del Parque Científico en 2025 será de **NT$1,7 billones**, con un crecimiento anual del 12,25%, 584 empresas y 179.000 empleados[^6]. Una ciudad provincial de 450.000 habitantes sostiene un clúster de semiconductores cuyo volumen de negocios supera la mitad del PIB nacional de Vietnam.
 
@@ -170,8 +171,9 @@ El rango de "Du Chenghuang" es equivalente a un gobernador provincial, **superio
 
 La comida en la entrada del templo es incluso más famosa que el templo mismo. _Liǔ Jiā Ròu Zào Fàn_ se fundó en 1931, _Ā Chéng Hào_ lleva más de 80 años, y los _Zhèng Jiā Yú Wán_ tienen tres generaciones: la mayoría de los puestos frente al templo son mercados formados entre el final de la era japonesa y la posguerra, combinando bolas de carne, fideos de arroz, arroz con carne picada y rollos de tortilla para crear el mapa gastronómico representativo de Hsinchu. Hoy, los turistas suelen ir primero a la entrada del templo, pero la lógica histórica es: **primero el templo de alto rango, luego los puestos alrededor del templo, y finalmente el mercado nocturno turístico expandido por las generaciones posteriores**.
 
-![Plaza frente al Templo de la Ciudad de Hsinchu. Completado en 1748 (decimotercer año de Qianlong); en 1890 el emperador Guangxu otorgó la placa "Protección de la Puerta Dorada" y elevó al Dios de la Ciudad al rango de gobernador provincial, siendo el único templo con este estatus en Taiwán.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Templo de la Ciudad de Hsinchu. Foto: Contribuidor de Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Plaza frente al Templo de la Ciudad de Hsinchu. Completado en 1748 (decimotercer año de Qianlong); en 1890 el emperador Guangxu otorgó la placa "Protección de la Puerta Dorada" y elevó al Dios de la Ciudad al rango de gobernador provincial, siendo el único templo con este estatus en Taiwán.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Templo de la Ciudad de Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: La historia del restablecimiento de dos universidades en Taiwán
 
@@ -224,10 +226,10 @@ La próxima vez que visites Hsinchu, no te limites a ver las fábricas de chips 
 A continuación se indican la fuente y los derechos de cada una de las tres imágenes de Wikimedia Commons.
 
 - **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Puerta Yingxi (puerta este), torre construida con la muralla de piedra en 1829, la única puerta que sobrevivió a la reforma urbana japonesa de 1902.
-- **Escena §1980 Parque Científico**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Planta de obleas de TSMC en Hsinchu, vinculando el parque a la cadena global de semiconductores.
-- **Escena §Templo de la Ciudad 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Plaza frente al Templo de la Ciudad de Hsinchu, el único templo con rango imperial "Du Chenghuang".
+- **Escena §1980 Parque Científico**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Planta de obleas de TSMC en Hsinchu, vinculando el parque a la cadena global de semiconductores.
+- **Escena §Templo de la Ciudad 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Plaza frente al Templo de la Ciudad de Hsinchu, el único templo con rango imperial "Du Chenghuang".
 
-Términos de licencia: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Para imágenes adicionales del Parque Científico, el Museo de Vidrio o el museo del Escuadrón Black Bat, se recomienda solicitar autorización a través de la [Oficina de Cultura de la Ciudad de Hsinchu](https://culture.hccg.gov.tw/), el [Sitio de Turismo de Hsinchu](https://tourism.hccg.gov.tw/) o la [Administración del Parque Científico de Hsinchu](https://www.sipa.gov.tw/).
 

@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.802623+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.803999+00:00'
 ---
 
 # Thành Tân Trúc: Từ thành bằng tre năm 1733 đến cái nôi của TSMC năm 1980
@@ -127,8 +127,9 @@ Bảy năm sau, ngày 21 tháng 2 năm 1987, TSMC được thành lập tại Kh
 
 Kể từ ngày đó, câu chuyện khu công nghệ Tân Trúc đã bị che lấp bởi ba chữ "TSMC".
 
-![Nhà máy wafer TSMC Tân Trúc, Khu Công nghiệp Khoa học Tân Trúc. Trong số 7 doanh nghiệp đầu tiên tiến vào vào ngày Giám quốc họ Giang cắt băng vào ngày 15 tháng 12 năm 1980, Liên Điện là công ty đầu tiên; 7 năm sau, TSMC được tách ra từ Viện Nghiên cứu Công nghiệp và gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Nhà máy wafer TSMC Tân Trúc. Ảnh: Người đóng góp Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Nhà máy wafer TSMC Tân Trúc, Khu Công nghiệp Khoa học Tân Trúc. Trong số 7 doanh nghiệp đầu tiên tiến vào vào ngày Giám quốc họ Giang cắt băng vào ngày 15 tháng 12 năm 1980, Liên Điện là công ty đầu tiên; 7 năm sau, TSMC được tách ra từ Viện Nghiên cứu Công nghiệp và gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Nhà máy wafer TSMC Tân Trúc. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 Vào quý 4 năm 2025, TSMC bắt đầu sản xuất hàng loạt quy trình 2 nanomet (N2) tại nhà máy Bảo Sơn (Fab 20) ở Tân Trúc, với mục tiêu sản lượng hàng tháng đạt 6 đến 6.5 vạn tấm vào cuối năm 2026 [^15]. Doanh thu toàn năm của Chu Kho là **1.70 nghìn tỷ Đài tệ**, tăng trưởng 12.25% so với năm trước, với 584 nhà cung cấp và 179.000 người lao động [^6]. Một thành phố cấp tỉnh với 450.000 dân đã chống đỡ một cụm bán dẫn có doanh thu hơn một nửa GDP của Việt Nam.
 
@@ -170,8 +171,9 @@ Tước vị "Đô Thành Hoàng" ngang bằng Tuần phủ, **cao hơn tước 
 
 Các món ăn ở cổng miếu còn nổi tiếng hơn cả miếu. Cơm thịt khô họ Liễu được thành lập năm 1931; cửa hàng A Thành đã hơn 80 năm; và bánh viên họ Trịnh truyền thừa ba đời trở lên: các tiểu thương quanh Miếu Thành Hoàng phần lớn là chợ hình thành từ cuối thời Nhật đến sau khi giành lại độc lập, kết hợp bánh ngọc (Gongyuan), bánh mì gạo (Mifen), cơm thịt khô và bánh tráng để tạo nên bản đồ ẩm thực tiêu biểu của Tân Trúc. Ngày nay, du khách đến Tân Trúc hầu hết đều ghé qua cổng miếu trước, nhưng logic lịch sử của cổng miếu là: **trước có ngôi miếu với tước vị Đô Thành Hoàng, sau đó mới có các tiểu thương tụ tập quanh miếu, và cuối cùng là khu chợ đêm được mở rộng bởi thế hệ thứ hai và thứ ba sau chiến tranh**.
 
-![Quảng trường trước Miếu Thành Hoàng Tân Trúc. Hoàn thành vào năm thứ mười ba đời Càn Long (1748), nhận tấm biển 'Kim Môn Bảo Tràng' từ hoàng đế Quang Tự (Qing) và phong cho Thành Hoàng Tân Trúc với tước vị tương đương Tuần phủ hành tỉnh là 'Uy Linh Công Tân Trúc Đô Thành Hoàng', ngôi miếu duy nhất trên toàn đảo có tước vị Đô Thành Hoàng.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Miếu Thành Hoàng Tân Trúc. Ảnh: Người đóng góp Wikimedia Commons, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Quảng trường trước Miếu Thành Hoàng Tân Trúc. Hoàn thành vào năm thứ mười ba đời Càn Long (1748), nhận tấm biển 'Kim Môn Bảo Tràng' từ hoàng đế Quang Tự (Qing) và phong cho Thành Hoàng Tân Trúc với tước vị tương đương Tuần phủ hành tỉnh là 'Uy Linh Công Tân Trúc Đô Thành Hoàng', ngôi miếu duy nhất trên toàn đảo có tước vị Đô Thành Hoàng.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Miếu Thành Hoàng Tân Trúc. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## Năm 1956 + 1958: Câu chuyện hai trường đại học tái lập ở Đài Loan
 
@@ -224,10 +226,10 @@ Lần tới khi đến Tân Trúc, đừng chỉ nhìn vào các nhà máy bán 
 Dưới đây là nguồn và thông tin bản quyền của từng ảnh trong số ba ảnh lấy từ Wikimedia Commons.
 
 - **Ảnh chính (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Môn Nghênh Hy (Thành Đông), tháp thành được xây dựng khi thành gạch hoàn thành vào năm 1829, cổng duy nhất còn lại sau cải tạo đô thị thời Nhật năm 1902.
-- **Cảnh §1980 Thành công nghệ tam giác**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Nhà máy wafer TSMC Tân Trúc, gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.
-- **Cảnh §Miếu Thành Hoàng 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Quảng trường trước Miếu Thành Hoàng Tân Trúc, ngôi miếu duy nhất trên toàn đảo nhận được tước vị "Đô Thành Hoàng" từ triều đình nhà Thanh.
+- **Cảnh §1980 Thành công nghệ tam giác**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Nhà máy wafer TSMC Tân Trúc, gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.
+- **Cảnh §Miếu Thành Hoàng 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Quảng trường trước Miếu Thành Hoàng Tân Trúc, ngôi miếu duy nhất trên toàn đảo nhận được tước vị "Đô Thành Hoàng" từ triều đình nhà Thanh.
 
-Điều khoản cấp phép: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Để có thêm hình ảnh về khu công nghệ Tân Trúc, Bảo tàng Di tích Đội Chim Dơi Đen, hoặc Bảo tàng Thủ công mỹ nghệ thủy tinh, vui lòng xin cấp phép từ [Cục Văn hóa Thành phố Tân Trúc](https://culture.hccg.gov.tw/), [Trang du lịch Thành phố Tân Trúc](https://tourism.hccg.gov.tw/), hoặc [Cục Quản lý Khu Công nghệ Khoa học Tân Trúc](https://www.sipa.gov.tw/).
 

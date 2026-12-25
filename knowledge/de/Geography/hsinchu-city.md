@@ -37,10 +37,10 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).J
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Geography/新竹市.md'
-sourceCommitSha: 'cdd890751'
-sourceContentHash: 'sha256:e4f12e18e0b133c2'
-sourceBodyHash: 'sha256:a7438a55de38f355'
-translatedAt: '2026-12-25T08:29:51.813964+00:00'
+sourceCommitSha: '382e8dcee'
+sourceContentHash: 'sha256:7217562961fbd9a6'
+sourceBodyHash: 'sha256:d798bdc60008c251'
+translatedAt: '2026-12-25T08:31:29.817542+00:00'
 ---
 
 # Hsinchu: Die Bambusstadt von 1733, die Wiege von TSMC aus dem Jahr 1980
@@ -127,8 +127,9 @@ Sieben Jahre später, am 21. Februar 1987, wurde TSMC im Wissenschaftspark Hsinc
 
 Von diesem Tag an wurde die Geschichte des Hsinchu Science Parks durch das Wort „TSMC“ über alle anderen Ebenen überschattet.
 
-![Waferfabrik von TSMC in Hsinchu Science Park. Eines der ersten 7 Unternehmen, die am 15. Dezember 1980 bei der Zeremonie teilnahmen; sieben Jahre später entstand TSMC aus dem Industrial Research Institute und band diesen Park in die globale Halbleiterlieferkette ein.](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tsmc_factory_hsinchu.JPG/1280px-Tsmc_factory_hsinchu.JPG)
-_Waferfabrik von TSMC in Hsinchu Science Park. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)._
+![Waferfabrik von TSMC in Hsinchu Science Park. Eines der ersten 7 Unternehmen, die am 15. Dezember 1980 bei der Zeremonie teilnahmen; sieben Jahre später entstand TSMC aus dem Industrial Research Institute und band diesen Park in die globale Halbleiterlieferkette ein.](/article-images/economy/tsmc-factory-hsinchu-2009.webp)
+
+Waferfabrik von TSMC in Hsinchu Science Park. Arusanov / Wikimedia Commons, [Public domain](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG).
 
 Im vierten Quartal 2025 begann TSMC mit der Massenproduktion des 2-nm-Prozesses (N2) im Fab 20 in Baoshan, Hsinchu, mit einem monatlichen Produktionsziel von 6 bis 65.000 Wafern bis Ende 2026 [^15]. Der Jahresumsatz von Zhuxian im Jahr 2025 belief sich auf **1,7 Billionen NTD** mit einem jährlichen Wachstum von 12,25 %, und es gab 584 Unternehmen mit 179.000 Beschäftigten [^6]. Eine Kreisstadt mit 450.000 Einwohnern stützt ein Halbleiterzentrum mit einem Umsatz, der die Hälfte des BIP Vietnams übersteigt.
 
@@ -170,8 +171,9 @@ Der Rang „Stadtgods“ ist höher als der Kreisrang „Xianyou Bo“ oder der 
 
 Das Essen vor dem Tempel war berühmter als der Tempel selbst. Liu Family Rouzao Rice wurde 1931 gegründet; Acheng Hao existiert seit über 80 Jahren; die Zheng Family Gongyuan hat eine Tradition von drei Generationen oder mehr: Die Verkaufsstände vor dem Stadtgods-Tempel waren größtenteils Märkte, die am Ende der japanischen Herrschaft und nach der Wiedererlangung entstanden, und sie haben Gongyuan-Suppe, Mifen, Rouzao Rice und Runbing zu einer charakteristischen Essenskarte von Hsinchu zusammengestellt. Heute kommen Touristen in Hsinchu fast immer zuerst zum Tempelvorplatz, aber die historische Logik des Tempelvorplatzes ist: **Zuerst gab es den Tempel mit dem Rang „Stadtgods“, dann entstanden die Verkaufsstände um den Tempel herum, und erst danach entwickelte sich der Nachtmarkt durch die zweite und dritte Generation nach dem Krieg.**
 
-![Platz vor dem Stadtgods-Tempel von Hsinchu. Er wurde 1748 fertiggestellt; im Jahr 1890 erhielt er die königliche Plakette „Jinmen Garantie“ und der Stadtgods wurde zum Rang eines Provinzvorstehers erhoben, was ihn zum einzigen „Stadtgods“-Tempel auf Taiwan machte.](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hsinchu_City_God_Temple_30.JPG/1024px-Hsinchu_City_God_Temple_30.JPG)
-_Stadtgods-Tempel von Hsinchu. Foto: Wikimedia Commons contributor, [CC BY-SA](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)._
+![Platz vor dem Stadtgods-Tempel von Hsinchu. Er wurde 1748 fertiggestellt; im Jahr 1890 erhielt er die königliche Plakette „Jinmen Garantie“ und der Stadtgods wurde zum Rang eines Provinzvorstehers erhoben, was ihn zum einzigen „Stadtgods“-Tempel auf Taiwan machte.](/article-images/geography/hsinchu-city-god-temple-30.jpg)
+
+Stadtgods-Tempel von Hsinchu. KOKUYO / Wikimedia Commons, [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG).
 
 ## 1956 + 1958: Die Geschichte der Wiedereröffnung zweier Universitäten auf Taiwan
 
@@ -224,10 +226,10 @@ Wenn Sie das nächste Mal nach Hsinchu kommen, schauen Sie nicht nur in den Park
 Quellen und Rechte der drei Bilder aus Wikimedia Commons sind einzeln aufgeführt.
 
 - **Hero (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingxi-Men (Osttor der Ziegelstadt), das bei der Fertigstellung der Ziegelstadt im Jahr 1829 erbaut wurde und das einzige erhaltene Stadttor nach der japanischen Straßenreform von 1902 ist.
-- **Szene §1980 Wissenschaftsstadt Dreieck**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Waferfabrik von TSMC in Hsinchu Science Park, die diesen Park mit der globalen Halbleiterlieferkette verbindet.
-- **Szene §Stadtgods-Tempel 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Platz vor dem Stadtgods-Tempel von Hsinchu, der einzige Tempel auf Taiwan mit dem Titel „Stadtgods“, verliehen vom Qing-Hof.
+- **Szene §1980 Wissenschaftsstadt Dreieck**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (Arusanov, Public domain) — Waferfabrik von TSMC in Hsinchu Science Park, die diesen Park mit der globalen Halbleiterlieferkette verbindet.
+- **Szene §Stadtgods-Tempel 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (KOKUYO, CC BY-SA 3.0) — Platz vor dem Stadtgods-Tempel von Hsinchu, der einzige Tempel auf Taiwan mit dem Titel „Stadtgods“, verliehen vom Qing-Hof.
 
-Lizenzbedingungen: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+KOKUYO / Wikimedia Commons — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 
 Für zusätzliche Bilder wie den Überblick über den Hsinchu Science Park, das Museum der Schwarzen Fledermäuse oder das Glasmuseum wenden Sie sich bitte an die Kulturbehörde von Hsinchu City (https://culture.hccg.gov.tw/), die Tourismuswebsite von Hsinchu City (https://tourism.hccg.gov.tw/) oder die Hsinchu Science Park Authority (https://www.sipa.gov.tw/).
 
