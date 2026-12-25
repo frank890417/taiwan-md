@@ -96,7 +96,7 @@ Le chiffre le plus impressionnant de Delta n'est pas son chiffre d'affaires, mai
 
 **La clé est que Delta a transformé la durabilité d'un simple slogan en modèle économique.**
 
-En mars 2021, Delta a rejoint le groupe RE100, s'engageant à utiliser 100 % d'énergies renouvelables dans tous ses sites d'ici 2030, devenant la première entreprise taïwanaise dans le secteur de la fabrication hautement technologique à faire cet engagement[^14] (TSMC avait déjà rejoint en 2020, devenant la cinquième entreprise taïwanaise à le faire[^15]). La tarification interne du carbone a également été mise en place plus tôt : dès 2014, Delta a utilisé un « prix d'ombre » non facturé, puis à partir de 2021, il a commencé à percevoir des frais de carbone internes de 300 dollars par tonne auprès des unités opérationnelles ; l'année suivant la mise en œuvre, les émissions de carbone ont diminué de 13,5 %, puis de 39 % en 2023[^16].
+En mars 2021, Delta a rejoint le groupe RE100, s'engageant à utiliser 100 % d'énergies renouvelables dans tous ses sites d'ici 2030, devenant la première entreprise taïwanaise dans le secteur de la fabrication hautement technologique à faire cet engagement[^14] (TSMC avait déjà rejoint en 2020, devenant la cinquième entreprise taïwanaise à le faire[^15]). La tarification interne du carbone a également été mise en place plus tôt : dès 2014, Delta a utilisé un « prix d'ombre » non facturé, puis à partir de 2021, il a commencé à percevoir des frais de carbone internes de 300 dollars par tonne auprès des unités opérationnelles ; en 2022, première année complète, les émissions directes et indirectes étaient inférieures de 13,5 % à leur niveau de 2021, et en 2023 elles étaient inférieures de 39 % à ce même niveau de 2021[^16][^21].
 
 > **📊 Source des données**
 > Selon un rapport de CSR@天下, les frais de carbone perçus ont également aidé Delta à investir dans les énergies renouvelables.
@@ -190,7 +190,7 @@ Dans un monde qui a besoin d'être plus efficace, plus vert et plus intelligent,
 
 [^15]: [TSMC rejoint RE100 - Greenpeace](https://www.greenpeace.org/taiwan/press/19690/) — TSMC a officiellement rejoint RE100 le 27 juillet 2020, devenant la cinquième entreprise taïwanaise à participer
 
-[^16]: [Stratégie de durabilité de Delta : tarification interne du carbone pour accélérer RE100 - CSR@天下](https://csr.cw.com.tw/article/44044) — En 2014, Delta a introduit un « prix d'ombre » non facturé, puis à partir de 2021, il a commencé à percevoir des frais de carbone internes de 300 dollars par tonne auprès des unités opérationnelles ; l'année suivant la mise en œuvre, les émissions de carbone ont diminué de 13,5 %, puis de 39 % en 2023 ; une filiale a demandé plus de 20 millions de dollars pour investir dans des projets de réduction de carbone, et les émissions de carbone ont diminué de 38 % l'année suivante
+[^16]: [Stratégie de durabilité de Delta : tarification interne du carbone pour accélérer RE100 - CSR@天下](https://csr.cw.com.tw/article/44044) — En 2014, Delta a introduit un « prix d'ombre » non facturé, puis à partir de 2021, il a commencé à percevoir des frais de carbone internes de 300 dollars par tonne auprès des unités opérationnelles ; une filiale a demandé plus de 20 millions de dollars pour investir dans des projets de réduction de carbone, et les émissions de carbone ont diminué de 38 % l'année suivante
 
 [^17]: [Texas Instruments s'associe à Delta - Tech News](https://technews.tw/2021/09/23/texas-instruments-joins-hands-with-delta-to-attack-the-third-generation-semiconductor-market/) — Energy Innovation estime que chaque amélioration de 1 % de l'efficacité des alimentations de serveurs permet à chaque centre de données d'économiser 1 million de watts
 
@@ -199,6 +199,8 @@ Dans un monde qui a besoin d'être plus efficace, plus vert et plus intelligent,
 [^19]: [Salle principale des Jeux olympiques de Kaohsiung - Central News Agency](https://www.cna.com.tw/news/ahel/202607145002.aspx) — Conçue par Ito Toyoo, avec 8 844 panneaux solaires installés sur le toit, formant à l'époque le plus grand système solaire d'une seule construction au monde
 
 [^20]: [Cheng Ping prend le relais - Business Weekly](https://www.businesstoday.com.tw/article/category/80394/post/201207050008/) — En 2012, lors de l'assemblée générale, Cheng Chung-hua a annoncé sa retraite, Hai Ying-jun est devenu président du conseil d'administration, Cheng Ping est devenu PDG ; après avoir étudié en gestion aux États-Unis à 27 ans, Cheng Ping a commencé par travailler comme superviseur de base dans les usines de Delta en Chine continentale
+
+[^21]: [Rapport de Delta Electronics sur la tarification interne du carbone](https://filecenter.deltaww.com/about/download/esg/%E5%8F%B0%E9%81%94%E5%85%A7%E9%83%A8%E7%A2%B3%E5%AE%9A%E5%83%B9%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf) — Émissions directes et indirectes (fondées sur le marché) en baisse de 13,5 % en 2022 et de 39,0 % en 2023, dans les deux cas par rapport à 2021
 
 ### Références complémentaires
 

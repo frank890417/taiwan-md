@@ -1,6 +1,6 @@
 ---
 title: 'A Indústria Musical de Taiwan e a Era do Streaming: O Caminho da Transformação das Lojas de Discos para as Plataformas Digitais'
-description: 'Em 1997, o valor anual da produção musical de Taiwan atingiu NT$ 12,3 bilhões, mas devido à pirataria, encolheu para NT$ 4,5 bilhões em 2003; no início dos anos 2000, a internet e a pirataria P2P impactaram severamente as lojas de discos físicas. Em outubro de 2005, o KKBOX foi lançado em Taiwan, oferecendo streaming legal via assinatura mensal; em 2013, o Spotify entrou no mercado taiwanês e, em fevereiro de 2016, o Apple Music foi lançado. Na era do streaming, músicos independentes podem lançar seus trabalhos diretamente; o videoclipe de "Da Feng Chui" da banda No Party for Cao Dong acumulou cerca de 16 milhões de visualizações; em 31 de maio de 2020, o show online da banda Mayday alcançou um total acumulado de aproximadamente 42,44 milhões de visualizações em um único dia.'
+description: 'Em 1997, o valor anual da produção musical de Taiwan atingiu NT$ 12,3 bilhões, mas devido à pirataria, encolheu para NT$ 4,5 bilhões em 2003; no início dos anos 2000, a internet e a pirataria P2P impactaram severamente as lojas de discos físicas. Em outubro de 2004, o KKBOX foi lançado em Taiwan, oferecendo streaming legal via assinatura mensal; em 2013, o Spotify entrou no mercado taiwanês e, em fevereiro de 2016, o Apple Music foi lançado. Na era do streaming, músicos independentes podem lançar seus trabalhos diretamente; o videoclipe de "Da Feng Chui" da banda No Party for Cao Dong acumulou cerca de 16 milhões de visualizações; em 31 de maio de 2020, o show online da banda Mayday alcançou um total acumulado de aproximadamente 42,44 milhões de visualizações em um único dia.'
 date: 2026-03-19
 category: 'Music'
 tags:
@@ -31,7 +31,7 @@ translatedAt: '2026-12-17T02:28:47.401324+00:00'
 
 ## Visão geral em 30 segundos
 
-A indústria musical de Taiwan viveu a era de ouro das lojas de discos (anos 1990), sofreu o golpe da pirataria, até que em 2005 a KKBOX lançou em Taiwan o streaming legal por assinatura mensal, chegando aos dias de hoje com o Spotify, o Apple Music e outras plataformas internacionais instaladas. Esse processo de transformação mudou os hábitos de consumo do público e reconfigurou o ecossistema de criação dos músicos, que passaram a depender de dados de streaming e receitas de espetáculos ao vivo em vez de vendas de discos.
+A indústria musical de Taiwan viveu a era de ouro das lojas de discos (anos 1990), sofreu o golpe da pirataria, até que em 2004 a KKBOX lançou em Taiwan o streaming legal por assinatura mensal, chegando aos dias de hoje com o Spotify, o Apple Music e outras plataformas internacionais instaladas. Esse processo de transformação mudou os hábitos de consumo do público e reconfigurou o ecossistema de criação dos músicos, que passaram a depender de dados de streaming e receitas de espetáculos ao vivo em vez de vendas de discos.
 
 A experiência taiwanesa tem valor de referência nas histórias semelhantes de transformação digital noutros locais da Ásia. O artigo começa no auge dos discos nos anos 1990 e acompanha a evolução até ao ecossistema de streaming atual.
 
@@ -80,11 +80,11 @@ Perante a crise, a indústria fonográfica tentou várias contra-medidas:
 
 Contudo, nenhuma medida conseguiu travar a onda de pirataria. A indústria fonográfica tradicional precisava urgentemente de um novo modelo de negócio.
 
-## A criação taiwanesa do streaming musical (2005-2010)
+## A criação taiwanesa do streaming musical (2004-2010)
 
 ### KKBOX: o streaming por assinatura nascido em Taiwan
 
-Em outubro de 2005, a **KKBOX**, fundada por Chris Lin (簡民一), Lin Kuan-chun (林冠羣) e Hsu An-te (許安德), entrou em linha em Taiwan, oferecendo streaming musical legal por assinatura mensal, expandindo depois para Hong Kong, Macau, Singapura, Malásia e Japão. [^3] O primeiro serviço de streaming por assinatura a nível mundial foi o Rhapsody dos EUA (dezembro de 2001) [^4]; a KKBOX chegou quatro anos depois, mas três anos antes do Spotify.
+Em outubro de 2004, a **KKBOX**, fundada por Chris Lin (簡民一), Lin Kuan-chun (林冠羣) e Hsu An-te (許安德), entrou em linha em Taiwan, oferecendo streaming musical legal por assinatura mensal, expandindo depois para Hong Kong, Macau, Singapura, Malásia e Japão. [^3][^8] O primeiro serviço de streaming por assinatura a nível mundial foi o Rhapsody dos EUA (dezembro de 2001) [^4]; a KKBOX chegou quase três anos depois, mas quatro anos antes do Spotify.
 
 O conceito central da KKBOX era "ouvir música a qualquer hora, em qualquer lugar": paga-se uma mensalidade fixa e ouve-se o que se quiser, quando se quiser.
 
@@ -228,7 +228,7 @@ Para o público, a música disponível para escolha é mais vasta do que em qual
 
 [^2]: [Revista Global Views Monthly — Pirataria arrasa indústria fonográfica](https://www.gvm.com.tw/article/9602) — Valor anual da indústria musical nacional encolheu do pico de NT$12,3 mil milhões em 1997 para NT$4,5 mil milhões em 2003.
 
-[^3]: [KKBOX — Wikipédia](https://zh.wikipedia.org/zh-tw/KKBOX) — Lançado em Taiwan em outubro de 2005, fundado por Chris Lin, Lin Kuan-chun e Hsu An-te; criou os Music Awards em 2006; lançou qualidade sem perdas em Taiwan em julho de 2020, atualizou para Hi-Res em 2021.
+[^3]: [KKBOX — Wikipédia](https://zh.wikipedia.org/zh-tw/KKBOX) — Fundado por Chris Lin, Lin Kuan-chun e Hsu An-te; criou os Music Awards em 2006; lançou qualidade sem perdas em Taiwan em julho de 2020, atualizou para Hi-Res em 2021.
 
 [^4]: [Rhapsody (serviço de música online) — Wikipedia](<https://en.wikipedia.org/wiki/Rhapsody_(online_music_service)>) — Entrou em linha a 3 de dezembro de 2001, primeiro serviço a oferecer streaming por assinatura ilimitada.
 
@@ -237,3 +237,5 @@ Para o público, a música disponível para escolha é mais vasta do que em qual
 [^6]: [Videoclipe oficial de "Waves" dos No Party for Cao Dong — YouTube](https://www.youtube.com/watch?v=HqmpIQ9l-uA) — Carregado em fevereiro de 2018, cerca de 15,97 milhões de visualizações em outubro de 2026.
 
 [^7]: [Concerto online dos Mayday — TechNews, 2020-07-04](https://technews.tw/2020/07/04/online-concert-by-mayday/) — 31 de maio "Suddenly Want to See You", mais de dez plataformas, acumulou cerca de 42,44 milhões de visualizações num dia.
+
+[^8]: [Business Next: reportagem sobre o modelo da KKBOX (2005)](https://www.bnext.com.tw/article/3558/BN-ARTICLE-3558) — Reportagem de novembro de 2005: navegador de música testado em junho de 2004, lançamento oficial em outubro do mesmo ano

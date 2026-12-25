@@ -84,10 +84,10 @@ Sin embargo, con el retorno del servicio de un año, el gobierno ha reducido sig
 
 Taiwán cuenta con un estricto «estándar de clasificación física» para determinar la exención [^10]:
 
-1. **Índice IMC**: Aquellos con un IMC inferior a 15 o superior a 35 se consideran exentos [^11].
-2. **Estándares visuales**: Visión corregida en ambos ojos inferior a 0,1, miopía alta combinada con patologías de fondo de ojo, etc.
+1. **Índice IMC**: Según los estándares modificados el 28 de octubre de 2026, se consideran exentos quienes tienen un IMC inferior a 14 o superior a 45 [^11].
+2. **Estándares visuales**: Mejor visión corregida de 0,1 o menos en un ojo, o campo visual de 20 grados o menos en ambos ojos, etc. [^11].
 3. **Enfermedades específicas**: Como cardiopatías, trastornos neuropsiquiátricos, síndrome de Tourette, cáncer o enfermedades graves.
-4. **Limitaciones de estatura**: Personas con una estatura inferior a 155 cm también están exentas.
+4. **Limitaciones de estatura**: Las personas con una estatura de 144 cm o menos también están exentas [^11].
 
 ### Ejercicios modernos y convocatorias: Cuando incluso el supermercado es un campo de batalla
 
@@ -145,7 +145,7 @@ El sistema de servicio militar en Taiwán es un diálogo prolongado entre la «r
 
 [^10]: [Ministerio de Defensa, «Estándares de clasificación física», 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — Ver datos complementarios en el enlace original.
 
-[^11]: [Departamento de Administración del Servicio Militar del Ministerio de Asuntos Internos, «Calculadora de IMC y estándares de clasificación física», 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — Ver datos complementarios en el enlace original.
+[^11]: [Base de datos de leyes de la República de China (Taiwán), anexo de los «Estándares de clasificación física», versión del 28 de octubre de 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Tabla de estatura y peso (tabla anexa 1) y apartado 148 sobre la visión
 
 [^12]: [BBC News en chino, «Ejercicios Han Kuang en Taiwán: los supermercados se incluyen por primera vez en el simulacro», 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — Reporte de BBC News.
 

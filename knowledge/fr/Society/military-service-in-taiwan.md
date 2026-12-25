@@ -82,10 +82,10 @@ Cependant, avec le retour du service d'un an, le gouvernement a considérablemen
 
 Taïwan utilise une « norme de classification physique » rigoureuse pour déterminer l'exemption [^10] :
 
-1. **Indice IMC (BMI)** : Un IMC inférieur à 15 ou supérieur à 35 est considéré comme un critère d'exemption [^11].
-2. **Normes visuelles** : Acuité visuelle corrigée inférieure à 0,1 pour les deux yeux, myopie sévère avec pathologies rétiniennes, etc.
+1. **Indice IMC (BMI)** : Selon les normes révisées le 28 octobre 2026, un IMC inférieur à 14 ou supérieur à 45 est considéré comme un critère d'exemption [^11].
+2. **Normes visuelles** : Meilleure acuité visuelle corrigée de 0,1 ou moins pour un œil, ou champ visuel de 20 degrés ou moins pour les deux yeux, etc. [^11].
 3. **Maladies spécifiques** : Maladies cardiaques, troubles neuropsychiatriques, syndrome de Tourette, cancer ou maladies graves.
-4. **Limites de taille** : Une taille inférieure à 155 cm est également éligible à l'exemption.
+4. **Limites de taille** : Une taille de 144 cm ou moins est également éligible à l'exemption [^11].
 
 ### Exercices modernes et convocations : quand le supermarché devient un champ de bataille
 
@@ -143,7 +143,7 @@ Le système de service militaire à Taïwan est un dialogue de longue haleine en
 
 [^10]: [Ministère de la Défense, 《Normes de classification physique》, 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — Voir les compléments dans le lien original.
 
-[^11]: [Département du service militaire du Ministère de l'Intérieur, 《Calculateur d'IMC et normes de classification physique》, 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — Voir les compléments dans le lien original.
+[^11]: [Base de données juridique de la République de Chine (Taïwan), annexe des « Normes de classification physique », version du 28 octobre 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Tableau taille-poids (tableau annexe 1) et rubrique 148 sur la vue
 
 [^12]: [BBC Chinese, 《Exercices Han Kuang à Taïwan : les supermarchés intégrés pour la première fois aux simulations》, 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — Rapport BBC News en chinois.
 

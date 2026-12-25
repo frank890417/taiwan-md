@@ -82,10 +82,10 @@ Tuy nhiên, cùng với việc khôi phục thời hạn một năm, chính ph�
 
 Đài Loan có một bộ "Tiêu chuẩn phân loại thể trạng" nghiêm ngặt để xác định việc miễn nghĩa vụ [^10]:
 
-1. **Chỉ số BMI**: Người có BMI dưới 15 hoặc trên 35 được xác định là thể trạng miễn nghĩa vụ [^11].
-2. **Tiêu chuẩn thị lực**: Thị lực điều chỉnh của cả hai mắt đều dưới 0,1, hoặc cận thị nặng kèm theo bệnh lý đáy mắt, v.v.
+1. **Chỉ số BMI**: Theo tiêu chuẩn sửa đổi ngày 28 tháng 10 năm 2026, người có BMI dưới 14 hoặc trên 45 được xác định là thể trạng miễn nghĩa vụ [^11].
+2. **Tiêu chuẩn thị lực**: Thị lực điều chỉnh tốt nhất của một mắt từ 0,1 trở xuống, hoặc thị trường của cả hai mắt trong phạm vi 20 độ, v.v. [^11].
 3. **Bệnh lý đặc thù**: Như bệnh tim, rối loạn tâm thần, hội chứng Tourette, ung thư hoặc các bệnh trọng khác.
-4. **Hạn chế chiều cao**: Người có chiều cao dưới 155 cm cũng thuộc diện miễn nghĩa vụ.
+4. **Hạn chế chiều cao**: Người có chiều cao từ 144 cm trở xuống cũng thuộc diện miễn nghĩa vụ [^11].
 
 ### Diễn tập hiện đại và triệu tập huấn luyện: Khi siêu thị cũng trở thành chiến trường
 
@@ -143,7 +143,7 @@ Chế độ nghĩa vụ quân sự của Đài Loan là một cuộc đối tho�
 
 [^10]: [Bộ Quốc phòng, 《Tiêu chuẩn phân loại thể trạng》, 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — Xem thêm thông tin bổ sung trong liên kết gốc
 
-[^11]: [Cục Nghĩa vụ quân sự Bộ Nội vụ, 《Máy tính BMI và tiêu chuẩn phân loại thể trạng》, 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — Xem thêm thông tin bổ sung trong liên kết gốc
+[^11]: [Cơ sở dữ liệu pháp luật Trung Hoa Dân Quốc (Đài Loan), Phụ lục "Tiêu chuẩn phân loại thể trạng", sửa đổi ngày 28 tháng 10 năm 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Bảng chiều cao và cân nặng (Phụ biểu 1) và mục 148 về thị lực
 
 [^12]: [BBC tiếng Trung, 《Diễn tập Hán Quang Đài Loan: Siêu thị lần đầu được đưa vào diễn tập》, 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — Bản tin BBC News tiếng Trung
 

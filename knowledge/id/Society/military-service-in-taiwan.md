@@ -84,10 +84,10 @@ Namun, seiring dengan pemulihan masa dinas satu tahun, pemerintah telah memangka
 
 Taiwan memiliki "Standar Klasifikasi Kondisi Fisik" yang ketat untuk menentukan apakah seseorang bebas dari wajib militer [^10]:
 
-1. **Indeks BMI**: Mereka dengan BMI kurang dari 15 atau lebih dari 35 dinyatakan sebagai kondisi fisik bebas militer [^11].
-2. **Standar Penglihatan**: Penglihatan terkoreksi kedua mata di bawah 0,1, atau miopia tinggi yang disertai penyakit retina, dan lain-lain.
+1. **Indeks BMI**: Menurut standar yang direvisi pada 28 Oktober 2026, mereka dengan BMI di bawah 14 atau di atas 45 dinyatakan sebagai kondisi fisik bebas militer [^11].
+2. **Standar Penglihatan**: Penglihatan terkoreksi terbaik satu mata 0,1 atau kurang, atau lapang pandang kedua mata dalam 20 derajat, dan lain-lain [^11].
 3. **Penyakit Tertentu**: Seperti penyakit jantung, gangguan psikosomatik, sindrom Tourette, kanker, atau penyakit berat lainnya.
-4. **Batasan Tinggi Badan**: Mereka dengan tinggi badan di bawah 155 cm juga termasuk dalam kategori bebas militer.
+4. **Batasan Tinggi Badan**: Mereka dengan tinggi badan 144 cm atau kurang juga termasuk dalam kategori bebas militer [^11].
 
 ### Latihan Modern dan Pelatihan Pendidikan: Ketika Supermarket Menjadi Medan Perang
 
@@ -145,7 +145,7 @@ Sistem wajib militer Taiwan adalah sebuah dialog jangka panjang tentang "tanggun
 
 [^10]: [Kementerian Pertahanan, 《Standar Klasifikasi Kondisi Fisik》, 2024.](https://mab.mnd.gov.tw/page.aspx?path=2586) — Lihat informasi tambahan dalam tautan asli.
 
-[^11]: [Departemen Administrasi Wajib Militer Kementerian Dalam Negeri, 《Kalkulator BMI dan Standar Penentuan Kondisi Fisik》, 2024.](https://dca.moi.gov.tw/PhysicalStatus/AP/CalculatorDetail.aspx?p=1) — Lihat informasi tambahan dalam tautan asli.
+[^11]: [Basis Data Hukum Republik Tiongkok (Taiwan), Lampiran "Standar Klasifikasi Kondisi Fisik", revisi 28 Oktober 2026](https://law.moj.gov.tw/LawClass/LawGetFile.ashx?FileId=0000427369&lan=C) — Tabel tinggi dan berat badan (Tabel Lampiran 1) serta butir 148 tentang penglihatan
 
 [^12]: [BBC Chinese, 《Latihan Han Kuang Taiwan: Supermarket Pertama Kali Dimasukkan ke Dalam Simulasi》, 2025-07-09.](https://www.bbc.com/zhongwen/articles/c5y0jnxvvrzo/trad.amp) — Laporan BBC News Chinese.
 
