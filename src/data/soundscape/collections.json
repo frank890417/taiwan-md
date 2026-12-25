@@ -1,0 +1,634 @@
+[
+  {
+    "id": "one-day-in-taiwan",
+    "title": {
+      "zh-TW": "一天的台灣",
+      "en": "A day in Taiwan"
+    },
+    "intro": {
+      "zh-TW": "從午夜的墾丁森林，走到晚上十點的雲林田邊。十二段照錄音時刻排，每個時刻換一個地方。它們錄在不同年份，拼不成同一天，但聽得出誰先醒、誰接手：蟲、鳥、市場、火車，再回到鳥。",
+      "en": "From a forest in Kenting at midnight to the fields of Yunlin near ten at night. Twelve recordings, arranged by the time they were made, each in a different place. They come from different years, so this is not one real day, but you can hear who wakes first and who takes over: insects, birds, markets, trains, and birds again."
+    },
+    "sounds": [
+      {
+        "id": "forest-sheding-0000",
+        "note": {
+          "zh-TW": "午夜。蟲聲每隔兩三秒響一下，像有人在打拍子。底下偶爾有一聲往下滑的叫聲，原始頁面沒有寫是什麼動物。",
+          "en": "Midnight. An insect sounds every two or three seconds, like someone keeping time. Below it, now and then, a call slides downward; the source page does not say which animal it is."
+        }
+      },
+      {
+        "id": "wildlife-malayan-night-heron",
+        "note": {
+          "zh-TW": "清晨四點多的花蓮市。聲音很低，用手機喇叭可能聽不到，換耳機再數：十六秒裡大約七聲。",
+          "en": "Hualien City, after four in the morning. The call is very low and may vanish on a phone speaker. Put on headphones and count: about seven in sixteen seconds."
+        }
+      },
+      {
+        "id": "forest-sheding-0530",
+        "note": {
+          "zh-TW": "回到同一片森林，時間是五點半。午夜那種一下一下的拍子不見了，蟲聲連成一條線。",
+          "en": "The same forest at half past five. The spaced beats of midnight are gone, and the insects have merged into one continuous line."
+        }
+      },
+      {
+        "id": "magong-fish-market-dawn",
+        "note": {
+          "zh-TW": "六點零四分，馬公魚市已經開工。人聲最密的時候，天才剛亮。",
+          "en": "Four minutes past six, and the fish market in Magong is already at work. The voices crowd in while the day is only just beginning."
+        }
+      },
+      {
+        "id": "wildlife-eurasian-tree-sparrow",
+        "note": {
+          "zh-TW": "六點半的臺中市區。一整群麻雀，沒有哪一隻在等別隻講完。",
+          "en": "Half past six in Taichung. A whole flock of sparrows, and none of them waits for another to finish."
+        }
+      },
+      {
+        "id": "hualien-zhonghua-market",
+        "note": {
+          "zh-TW": "快八點的花蓮。前半段比較散，過了中段，說話聲突然靠近。",
+          "en": "Almost eight in Hualien. The first half is scattered; past the middle, voices suddenly come close."
+        }
+      },
+      {
+        "id": "wildlife-white-eared-sibia",
+        "note": {
+          "zh-TW": "十點的嘉義山區。白耳畫眉的哨音衝上去再掉下來，一句和一句之間留著空白。",
+          "en": "Ten o’clock in the hills of Chiayi. The white-eared sibia’s whistle shoots up and drops, with a gap left between phrases."
+        }
+      },
+      {
+        "id": "wildlife-takasago-bear-cicada",
+        "note": {
+          "zh-TW": "中午十二點三十九分。先聽拍子：前面很密，中間放慢，最後又趕起來。",
+          "en": "12:39 in the afternoon. Follow the beat: tight at first, slower in the middle, then hurrying again at the end."
+        }
+      },
+      {
+        "id": "shifen-station-train-arrives",
+        "note": {
+          "zh-TW": "下午快四點的十分車站。前面十幾秒有高亮的警示聲，接著火車的低音把它整個蓋過去。",
+          "en": "Shifen Station, just before four. A bright warning tone runs for the first dozen seconds, then the low rumble of the train covers it completely."
+        }
+      },
+      {
+        "id": "jiaoxi-level-crossing",
+        "note": {
+          "zh-TW": "傍晚六點二十八分。噹噹聲先響二十幾秒，所有人都在等，列車才到。",
+          "en": "6:28 in the evening. The crossing bell rings for more than twenty seconds while everyone waits, and only then does the train arrive."
+        }
+      },
+      {
+        "id": "new-taipei-banqiao-garbage-truck-melody-fur-elise",
+        "note": {
+          "zh-TW": "七點十五分，板橋。這首曲子一出現，很多人就知道該下樓了。",
+          "en": "7:15 in Banqiao. When this tune comes around, many people know it is time to head downstairs."
+        }
+      },
+      {
+        "id": "wildlife-savanna-nightjar",
+        "note": {
+          "zh-TW": "晚上快十點。南亞夜鷹每兩秒叫一聲，沒有要停的意思。一天到這裡，又交還給鳥。",
+          "en": "Close to ten at night. The savanna nightjar calls every two seconds and shows no sign of stopping. The day is handed back to the birds."
+        }
+      }
+    ],
+    "articles": ["Culture/台灣聲景", "Music/台灣聲音地景"]
+  },
+  {
+    "id": "garbage-trucks-and-loudspeakers",
+    "title": {
+      "zh-TW": "垃圾車與街頭的喇叭",
+      "en": "Garbage trucks and street loudspeakers"
+    },
+    "intro": {
+      "zh-TW": "在台灣，很多消息是用喇叭送到家門口的：倒垃圾、修紗窗、防空演習、山裡的公告。先聽兩首曲子怎麼被不同的街道吃掉一部分，再聽喇叭離開城市以後，要怎麼把話講慢。",
+      "en": "In Taiwan a lot of news reaches your door by loudspeaker: garbage pickup, screen repairs, air raid drills, notices in the mountains. First hear how different streets swallow parts of the same two tunes, then how a loudspeaker has to slow down once it leaves the city."
+    },
+    "sounds": [
+      {
+        "id": "taipei-nangang-garbage-truck-melody-maidens-prayer",
+        "note": {
+          "zh-TW": "〈少女的祈禱〉。旋律很完整，先記住它，後面會再遇到一次。",
+          "en": "“The Maiden’s Prayer.” The melody comes through whole. Remember it, because you will meet it again."
+        }
+      },
+      {
+        "id": "taichung-dali-street-and-automobile",
+        "note": {
+          "zh-TW": "同一首〈少女的祈禱〉，換到臺中大里的路口。大約第六秒，綠燈後起步的機車把旋律蓋掉一大半。",
+          "en": "The same “Maiden’s Prayer,” now at an intersection in Dali, Taichung. Around the sixth second, scooters pulling away on the green light bury most of the melody."
+        }
+      },
+      {
+        "id": "new-taipei-banqiao-garbage-truck-melody-fur-elise",
+        "note": {
+          "zh-TW": "〈給愛麗絲〉的板橋版。大約第二十秒有一聲非常尖的高音，蓋過音樂。",
+          "en": "“Für Elise” in Banqiao. Around the twentieth second, one very sharp high note cuts across the music."
+        }
+      },
+      {
+        "id": "taichung-dali-bin-lorry-melody-fur-elise",
+        "note": {
+          "zh-TW": "〈給愛麗絲〉的大里版。旋律越來越淡，最後只剩街道。",
+          "en": "“Für Elise” in Dali. The tune grows fainter until only the street is left."
+        }
+      },
+      {
+        "id": "wanhua-new-years-eve-garbage-truck",
+        "note": {
+          "zh-TW": "2009 年除夕，過年前最後一趟。附近公園放的炮比垃圾車大聲得多，音樂要在炮聲的空檔裡找。",
+          "en": "Lunar New Year’s Eve, 2009, the last pickup before the holiday. Fireworks in a nearby park are far louder than the truck, so listen for the music in the gaps."
+        }
+      },
+      {
+        "id": "yuanlin-garbage-truck-quarantine",
+        "note": {
+          "zh-TW": "從九樓往下聽。錄音的人剛從美國飛回台灣，在旅館房間裡隔離，垃圾車從窗外經過。",
+          "en": "Heard from nine floors up. The recordist had just flown back from the United States and was quarantined in a hotel room when the truck came by outside."
+        }
+      },
+      {
+        "id": "taipei-window-screen-repair-truck",
+        "note": {
+          "zh-TW": "「修理紗窗、紗門，換玻璃。」同一句話，國語和台語輪流，十七秒就講完一輪。",
+          "en": "“Repair screen windows, repair screen doors, change glass.” The same line in Mandarin and Taiwanese by turns, done in seventeen seconds."
+        }
+      },
+      {
+        "id": "taipei-air-raid-drill-siren",
+        "note": {
+          "zh-TW": "下午兩點的防空演習。這是全輯裡唯一沒有旋律也沒有話的喇叭，它只要你離開街道。",
+          "en": "An air raid drill at two in the afternoon. This is the only loudspeaker here with neither tune nor words. It just wants you off the street."
+        }
+      },
+      {
+        "id": "wulai-mountain-announcement",
+        "note": {
+          "zh-TW": "烏來山裡的廣播，一個字一個字拉得很開。錄音的人猜，這是要等回音散掉。",
+          "en": "A public announcement in the mountains of Wulai, every syllable set far apart. The recordist guessed it was waiting for the echo to clear."
+        }
+      }
+    ],
+    "articles": [
+      "Lifestyle/台灣垃圾車音樂",
+      "Culture/台灣聲景",
+      "Society/防空避難"
+    ]
+  },
+  {
+    "id": "from-market-to-counter",
+    "title": {
+      "zh-TW": "從叫賣到結帳",
+      "en": "From hawkers to checkout"
+    },
+    "intro": {
+      "zh-TW": "買東西的聲音，在市場裡是人喊出來的，在便利商店裡是機器響出來的。這輯從早上六點的市場開始，走過喊價、刮魚鱗、除夕的街，最後站到便利商店的櫃檯前。留意人聲在哪裡變少。",
+      "en": "In a market, shopping sounds like people calling. In a convenience store, it sounds like machines beeping. This collection starts at a market at six in the morning, passes prices being shouted, a fish being scaled and a street on Lunar New Year’s Eve, and ends at a convenience store counter. Notice where the voices thin out."
+    },
+    "sounds": [
+      {
+        "id": "beitou-traditional-market-6am",
+        "note": {
+          "zh-TW": "早上六點的北投。還沒有誰特別大聲，聲音是一整片的。",
+          "en": "Beitou at six in the morning. Nobody stands out yet; the sound is one wide surface."
+        }
+      },
+      {
+        "id": "hukou-minsheng-street-market",
+        "note": {
+          "zh-TW": "走進湖口的市場，每走幾步就換一個人喊價。聽喊聲怎麼從一邊換到另一邊。",
+          "en": "Walking through the market in Hukou, a new voice calls out prices every few steps. Listen to how the calls change hands."
+        }
+      },
+      {
+        "id": "shengang-fishmonger-scaling-fish",
+        "note": {
+          "zh-TW": "不用講話也聽得出在做什麼：刀子刮過魚鱗，沙沙的，旁邊還有鳥叫。",
+          "en": "No words are needed to know what is going on: a blade rasping over fish scales, with birds nearby."
+        }
+      },
+      {
+        "id": "guting-traditional-market",
+        "note": {
+          "zh-TW": "台北古亭附近的市場，2008 年上傳。講話聲貼得很近，像是跟著錄音的人一起擠過去。",
+          "en": "A market near Guting in Taipei, uploaded in 2008. The talk is so close that you seem to be squeezing through with the recordist."
+        }
+      },
+      {
+        "id": "dalin-lunar-new-year-market",
+        "note": {
+          "zh-TW": "除夕早上的嘉義大林。大約第十秒和第十八秒，叫賣的尾音拉得特別長。",
+          "en": "Dalin, Chiayi, on the morning of Lunar New Year’s Eve. Around the tenth and eighteenth seconds, the hawkers stretch the ends of their calls."
+        }
+      },
+      {
+        "id": "mrt-soundscape-dihua-street-lunar-new-year-shopping",
+        "note": {
+          "zh-TW": "一樣是辦年貨，換到台北迪化街，只有八秒。",
+          "en": "More New Year shopping, this time on Dihua Street in Taipei, and only eight seconds of it."
+        }
+      },
+      {
+        "id": "taipei-open-street-market-2012",
+        "note": {
+          "zh-TW": "一百秒走過一條台北的露天市場。前面比較鬆，越往後越擠，最後二十幾秒最吵。",
+          "en": "A hundred seconds along an open street market in Taipei. Loose at the start, tighter as it goes, and loudest in the last twenty seconds or so."
+        }
+      },
+      {
+        "id": "taichung-beiping-road-dusk-market",
+        "note": {
+          "zh-TW": "傍晚六點二十六分的黃昏市場。攤販還在招呼客人。",
+          "en": "An evening market at 6:26. The vendors are still calling to customers."
+        }
+      },
+      {
+        "id": "taichung-dadu-711-buying-drink",
+        "note": {
+          "zh-TW": "進了 7-ELEVEN，叫賣不見了。留下來的是嗶聲：從頭到尾，它一直在幫大家確認。",
+          "en": "Inside a 7-Eleven the hawking is gone. What remains is the beep, checking things off for everyone from start to finish."
+        }
+      },
+      {
+        "id": "taichung-north-familymart-buying-drink",
+        "note": {
+          "zh-TW": "全家便利商店，一百秒。大約第四十二秒有一小串提示音，結帳的嗶聲要等到第七十秒以後。",
+          "en": "A hundred seconds in a FamilyMart. A short run of chimes comes around the forty-second second; the checkout beeps wait until after the seventieth."
+        }
+      }
+    ],
+    "articles": [
+      "Lifestyle/台灣市場文化與傳統市場",
+      "Lifestyle/台灣便利商店文化"
+    ]
+  },
+  {
+    "id": "temple-forecourts",
+    "title": {
+      "zh-TW": "廟埕裡外",
+      "en": "In and around the temple forecourt"
+    },
+    "intro": {
+      "zh-TW": "說到廟，常常先想到鑼鼓和鞭炮。這六段多半不熱鬧：風吹過廟前的空地、筊落在地上、一口鐘慢慢安靜下來。先聽廟裡，再走到廟外的港口和海邊。",
+      "en": "Temples often bring drums and firecrackers to mind. Most of these six recordings are quiet: wind across an empty forecourt, divination blocks hitting the floor, a bell slowly falling silent. Start inside, then step out to a harbor and a beach."
+    },
+    "sounds": [
+      {
+        "id": "mrt-soundscape-xingtian-temple-worship",
+        "note": {
+          "zh-TW": "台北行天宮，八秒。筊落地的脆響，疊在誦經聲上。",
+          "en": "Xingtian Temple in Taipei, eight seconds. The crack of divination blocks landing, over chanting."
+        }
+      },
+      {
+        "id": "taipei-temple-bell",
+        "note": {
+          "zh-TW": "鈴聲又快又亮，一直敲到大約第三十七秒才停。停下來以後的那幾秒也要聽。",
+          "en": "A fast, bright ringing that keeps going until about the thirty-seventh second. Stay for the few seconds after it stops."
+        }
+      },
+      {
+        "id": "kinmen-weiji-temple-forecourt",
+        "note": {
+          "zh-TW": "金門威濟廟前。風一陣一陣，中間有幾聲鳥叫，車子從旁邊過去。這片廟埕沒有在表演給誰看。",
+          "en": "In front of Weiji Temple in Kinmen. Wind comes in waves, a few birds call, a car goes by. This forecourt is not performing for anyone."
+        }
+      },
+      {
+        "id": "liuqiu-harbour-whistle",
+        "note": {
+          "zh-TW": "小琉球，廟前廣場就在港口旁邊。大約第二十八秒，船的汽笛長長地響起來。",
+          "en": "Liuqiu, where the temple square sits beside the harbor. Around the twenty-eighth second, a ship’s horn sounds, long and low."
+        }
+      },
+      {
+        "id": "baishatun-harbour-beach-fireworks",
+        "note": {
+          "zh-TW": "白沙屯的沙灘。煙火在遠處，只剩幾下悶悶的點，前十秒最清楚，後面都是海浪。",
+          "en": "The beach at Baishatun. The fireworks are far away, just a few dull taps, clearest in the first ten seconds. The rest is surf."
+        }
+      },
+      {
+        "id": "lingjiu-mountain-big-bell",
+        "note": {
+          "zh-TW": "2022 年元旦，靈鷲山的大鐘只敲了一下。剩下四十幾秒，都在聽它變小。",
+          "en": "New Year’s Day 2022: the great bell on Lingjiu Mountain is struck, and the remaining forty-odd seconds are spent hearing it fade."
+        }
+      }
+    ],
+    "articles": [
+      "Culture/台灣宗教與寺廟文化",
+      "Culture/台灣廟會與陣頭文化",
+      "Culture/擲筊"
+    ]
+  },
+  {
+    "id": "who-calls-after-dark",
+    "title": {
+      "zh-TW": "天黑以後，誰在叫",
+      "en": "Who is calling after dark"
+    },
+    "intro": {
+      "zh-TW": "傍晚六點半到午夜，十種聲音照時刻接力，從花蓮到臺南，季節也不一樣。夜裡的蟲蛙常被當成一整片背景，這輯把它們拆開，一次只認一種。聽完再去聽窗外，會多分得出幾個。",
+      "en": "Ten voices in relay, ordered by the clock from half past six in the evening to midnight, from Hualien to Tainan and across different seasons. Night insects and frogs often blur into one background. Here they are taken apart, one at a time. Afterwards, listen at your own window and you may be able to pick out a few more."
+    },
+    "sounds": [
+      {
+        "id": "wildlife-brauers-treefrog",
+        "note": {
+          "zh-TW": "布氏樹蛙。像手指快速敲桌子，敲一串，停一下，再敲。",
+          "en": "Brauer’s treefrog. Like fingers drumming fast on a table: a run, a pause, another run."
+        }
+      },
+      {
+        "id": "wildlife-emerald-treefrog",
+        "note": {
+          "zh-TW": "翡翠樹蛙。高處那一整片是蟲，蛙在下面，聲音低而短。試著把上面那層忽略掉。",
+          "en": "Emerald treefrog. The wide layer on top is insects; the frog is below, low and short. Try to ignore the upper layer."
+        }
+      },
+      {
+        "id": "wildlife-formosan-giant-flying-squirrel",
+        "note": {
+          "zh-TW": "不是鳥也不是蛙。臺灣大赤鼯鼠每隔四秒左右叫一聲，二十秒裡叫了六次。",
+          "en": "Neither bird nor frog. The Formosan giant flying squirrel calls about every four seconds, six times in twenty seconds."
+        }
+      },
+      {
+        "id": "wildlife-paddy-frog",
+        "note": {
+          "zh-TW": "澤蛙。一群同時叫，聽不出是誰起的頭。",
+          "en": "Paddy frog. A group all calling at once, with no telling who began."
+        }
+      },
+      {
+        "id": "wildlife-ornate-ricefrog",
+        "note": {
+          "zh-TW": "小雨蛙，比前一段更滿。三十秒裡幾乎找不到空隙。",
+          "en": "Ornate rice frog, even denser than the last. In thirty seconds there is hardly a gap to be found."
+        }
+      },
+      {
+        "id": "wildlife-japanese-weaver-katydid",
+        "note": {
+          "zh-TW": "日本紡織娘。前十二秒拉長音，接著節拍越來越急，像紡車轉了起來。",
+          "en": "Japanese weaver katydid. A drawn-out tone for the first twelve seconds, then a beat that quickens like a spinning wheel getting up to speed."
+        }
+      },
+      {
+        "id": "wildlife-black-spined-toad",
+        "note": {
+          "zh-TW": "臺北大安森林公園，晚上十點多。黑眶蟾蜍叫了一長串，大約第四秒開始，到第二十三秒才停。",
+          "en": "Daan Forest Park in Taipei, after ten at night. The black-spined toad begins one long run around the fourth second and does not stop until the twenty-third."
+        }
+      },
+      {
+        "id": "wildlife-reevess-muntjac",
+        "note": {
+          "zh-TW": "東勢山邊，晚上十一點。像狗，其實是山羌。每一聲之間隔五六秒，四周很靜。",
+          "en": "The hills of Dongshi at eleven at night. It sounds like a dog, but it is a Reeves’s muntjac. Five or six seconds pass between barks, and it is quiet all around."
+        }
+      },
+      {
+        "id": "wildlife-common-house-gecko",
+        "note": {
+          "zh-TW": "只有三秒。牆上的壁虎連叫六下，越來越輕。",
+          "en": "Only three seconds long. A house gecko calls six times, each softer than the last."
+        }
+      },
+      {
+        "id": "wildlife-marbled-bush-cricket",
+        "note": {
+          "zh-TW": "剛過午夜的花蓮。雲斑金蟋每一句都是幾個短音加一個長音，記住這個句子，就認得牠了。",
+          "en": "Just past midnight in Hualien. Every phrase of the marbled bush cricket is a few short notes and one long one. Learn the phrase and you know the insect."
+        }
+      }
+    ],
+    "articles": ["Music/台灣聲音地景", "Nature/生態多樣性"]
+  },
+  {
+    "id": "under-the-sea",
+    "title": {
+      "zh-TW": "海面下的台灣",
+      "en": "Taiwan beneath the waves"
+    },
+    "intro": {
+      "zh-TW": "從岸上的浪開始，把頭伸進水裡。前面是桃園的藻礁，後面到花蓮外海。海面下的台灣沒有人聲，最響的常常是「喀噠」。這輯建議戴耳機，幾段的音量差很多，先從小聲開始。",
+      "en": "Start with waves on the shore, then put your head under. First the algal reefs of Taoyuan, then the open sea off Hualien. There are no human voices down here, and the most striking sound is often a click. Headphones help. Volume varies between recordings, so begin low."
+    },
+    "sounds": [
+      {
+        "id": "fugui-cape-ocean-waves",
+        "note": {
+          "zh-TW": "還在岸上。富貴角的浪打在岩石上，七十幾秒裡有幾次特別大。記住這種寬闊的聲音，下水之後就沒有了。",
+          "en": "Still on land. Waves break on the rocks at Fugui Cape, a few of them larger than the rest. Remember how wide this sounds; it disappears underwater."
+        }
+      },
+      {
+        "id": "reef-taoyuan-180612",
+        "note": {
+          "zh-TW": "桃園藻礁「白玉」測站，水下。一分鐘裡大約十次突然的重響，中間幾乎沒有聲音。資料頁沒有說明那是什麼。",
+          "en": "Underwater at the Baiyu station on the Taoyuan algal reef. About ten sudden thuds in a minute, with near silence between. The dataset does not say what they are."
+        }
+      },
+      {
+        "id": "reef-taoyuan-180613",
+        "note": {
+          "zh-TW": "隔天，另一個測站「大潭」。這裡的聲音細碎，擠成幾團，後半段慢慢安靜。",
+          "en": "The next day at another station, Datan. The sounds here are small and bunched together, and the second half gradually settles."
+        }
+      },
+      {
+        "id": "sea-sperm-whale-2",
+        "note": {
+          "zh-TW": "花蓮外海的抹香鯨。喀、喀、喀，像走得很穩的鐘。每隔四秒多還有一聲特別響。",
+          "en": "Sperm whale off Hualien. Click, click, click, steady as a clock, with one much louder click every four seconds or so."
+        }
+      },
+      {
+        "id": "sea-sperm-whale-rissos-1",
+        "note": {
+          "zh-TW": "同樣是喀噠聲，密了很多。這段除了抹香鯨，還有花紋海豚。",
+          "en": "Clicks again, but packed far closer. This time there are Risso’s dolphins as well as sperm whales."
+        }
+      },
+      {
+        "id": "sea-pantropical-spotted-dolphin-2",
+        "note": {
+          "zh-TW": "熱帶斑海豚。兩種聲音一起出現：直直的喀噠，和往上滑的哨音。哨音很高，要仔細找。",
+          "en": "Pantropical spotted dolphin. Two kinds of sound at once: dry clicks, and whistles that slide upward. The whistles are high, so listen closely."
+        }
+      },
+      {
+        "id": "sea-false-killer-whale-2",
+        "note": {
+          "zh-TW": "偽虎鯨。這輯最像在唱的一段：哨音從低往高彎上去，一句隔一句。",
+          "en": "False killer whale. The closest thing to singing in this collection: whistles that curve from low to high, one after another."
+        }
+      }
+    ],
+    "articles": [
+      "Nature/臺灣的鯨豚",
+      "Nature/台灣海洋生態",
+      "Nature/台灣氣候危機與淨零轉型"
+    ]
+  },
+  {
+    "id": "sounds-slipping-away",
+    "title": {
+      "zh-TW": "正在消失的聲音",
+      "en": "Sounds slipping away"
+    },
+    "intro": {
+      "zh-TW": "消失有很多種。有的船退役了，有的廣播因為路線改了不再播，有的地方換了用途，有的還在，只是越來越難碰到。這輯不保證哪個聲音已經絕跡，只留下錄音那一刻還聽得到什麼。",
+      "en": "Things disappear in different ways. A ship retires, an announcement stops because the line it served was redrawn, a building takes on another use, and some sounds remain but are harder to come across. This collection does not claim any of them is extinct. It keeps what could still be heard when each recording was made."
+    },
+    "sounds": [
+      {
+        "id": "taihwa-ferry-safety-announcement",
+        "note": {
+          "zh-TW": "台華輪上的安全廣播，2008 年上傳。這艘跑高雄和澎湖的客輪，2023 年 8 月除役了。",
+          "en": "The safety announcement aboard the Taihwa ferry, uploaded in 2008. The ship, which linked Kaohsiung and Penghu, was retired in August 2023."
+        }
+      },
+      {
+        "id": "tamsui-line-guandu-arrival",
+        "note": {
+          "zh-TW": "從忠義站到關渡站。廣播講完大約是第二十三秒，再過幾秒，關門前的四聲提示音才響。",
+          "en": "From Zhongyi to Guandu. The announcement ends around the twenty-third second; a few seconds later come four warning tones."
+        }
+      },
+      {
+        "id": "taipei-main-station-transfer-announcement-2011",
+        "note": {
+          "zh-TW": "2011 年的台北車站，提醒往淡水、新店的旅客換車。三年後松山線通車，淡水和新店就分成兩條線了。",
+          "en": "Taipei Main Station in 2011, telling passengers for Tamsui and Xindian where to change. Three years later the Songshan line opened, and Tamsui and Xindian were split into two lines."
+        }
+      },
+      {
+        "id": "huwei-sugar-cane-train",
+        "note": {
+          "zh-TW": "虎尾的運蔗小火車。警示鈴先響，大約第十六秒一聲汽笛，再過幾秒，車輪的聲音才壓上來。",
+          "en": "A sugar cane train in Huwei. The crossing bell comes first, a horn sounds around the sixteenth second, and a few seconds later the weight of the wheels arrives."
+        }
+      },
+      {
+        "id": "taipei-railway-workshop-birds",
+        "note": {
+          "zh-TW": "停用後的臺北機廠，2014 年。修火車的地方沒有機器聲，只有很遠的鳥。這段原本非常小聲，是調大以後才聽得清楚。",
+          "en": "The Taipei Railway Workshop in 2014, after it closed. Where trains were once repaired there are no machines, only distant birds. The original is very faint and was amplified so you can hear it."
+        }
+      },
+      {
+        "id": "kangding-road-flea-market-auction",
+        "note": {
+          "zh-TW": "萬華康定路，晚上七點多的跳蚤市場。喊價一句接一句，中間短短停一下，再喊。",
+          "en": "A flea market on Kangding Road in Wanhua, after seven in the evening. The bids are called line after line, with a short pause before each new one."
+        }
+      },
+      {
+        "id": "yancheng-dagong-arcade-rain",
+        "note": {
+          "zh-TW": "高雄鹽埕的老商場。雨打在巷子上，有兩陣特別大，人聲很少。",
+          "en": "An old arcade in Yancheng, Kaohsiung. Rain falls on the lane, twice much harder, and there are few voices."
+        }
+      },
+      {
+        "id": "taitung-railway-art-village-noon",
+        "note": {
+          "zh-TW": "臺東的舊鐵路機廠，現在是藝術村。最熱的正午，聽一個地方換了工作以後的安靜。",
+          "en": "The old railway yard in Taitung, now an art village. At the hottest hour, hear how quiet a place can be once its job has changed."
+        }
+      }
+    ],
+    "articles": [
+      "History/國家鐵道博物館",
+      "History/台灣糖業鐵路",
+      "Lifestyle/台灣捷運發展史"
+    ]
+  },
+  {
+    "id": "along-the-way",
+    "title": {
+      "zh-TW": "一路上的提示音",
+      "en": "Signals along the way"
+    },
+    "intro": {
+      "zh-TW": "搭車搭船的時候，耳朵比眼睛先知道該做什麼：刷卡過了沒、下一站是哪、哪一側開門、救生衣在哪裡。從高雄捷運出發，換機場捷運、高鐵、台鐵和林鐵，最後上船。聽哪些聲音是設計給你的，哪些只是機器自己發出來的。",
+      "en": "On the move, your ears often know what to do before your eyes: whether the card went through, which stop is next, which side the doors open, where the life jackets are. Set off on the Kaohsiung metro, change to the airport line, high-speed rail, the regular railway and a forest train, and finish aboard a boat. Listen for which sounds were designed for you and which the machines simply make."
+    },
+    "sounds": [
+      {
+        "id": "kaohsiung-red-line-arena-main-station",
+        "note": {
+          "zh-TW": "2009 年的高雄捷運。先不管廣播，聽車子本身：前半是飽滿的低鳴，大約第十五秒以後，音高一路往下滑。",
+          "en": "The Kaohsiung metro in 2009. Set the announcements aside and hear the train itself: a full, low hum in the first half, then from about the fifteenth second the pitch slides steadily down."
+        }
+      },
+      {
+        "id": "zhongxiao-dunhua-turnstiles",
+        "note": {
+          "zh-TW": "忠孝敦化站的下班時間。票卡的嗶聲沒有節奏，因為每一聲都是另一個人。",
+          "en": "Rush hour at Zhongxiao Dunhua Station. The card beeps have no rhythm, because each one is a different person."
+        }
+      },
+      {
+        "id": "taoyuan-airport-mrt-announcement",
+        "note": {
+          "zh-TW": "清晨六點半的機場捷運。廣播在前十幾秒，講完以後只剩車廂的低鳴。",
+          "en": "The airport metro at half past six in the morning. The announcement takes the first fifteen seconds or so, then only the hum of the car is left."
+        }
+      },
+      {
+        "id": "high-speed-rail-taipei-departure",
+        "note": {
+          "zh-TW": "高鐵從台北出發，用英語把沿途的站名唸一遍。",
+          "en": "High-speed rail leaving Taipei, reading out its stops in English."
+        }
+      },
+      {
+        "id": "taiwan-railway-announcement-chiayi",
+        "note": {
+          "zh-TW": "快到嘉義。等到大約第十五秒，廣播才開口：左側開門，留意月台間隙。",
+          "en": "Approaching Chiayi. The announcement waits until about the fifteenth second: doors open on the left, mind the gap."
+        }
+      },
+      {
+        "id": "taiwan-railway-ep727-squeaks",
+        "note": {
+          "zh-TW": "這個聲音沒有人設計。車廂不知道哪裡一直吱嘎，錄音的人去問了鐵路公司，得到的回答是：正常。",
+          "en": "Nobody designed this one. Something in the carriage keeps squeaking. The recordist asked the railway company, and the answer was that it is normal."
+        }
+      },
+      {
+        "id": "alishan-forest-railway-uphill",
+        "note": {
+          "zh-TW": "阿里山林鐵往上爬。沒有廣播，整節車廂都在震，你知道它在用力。",
+          "en": "The Alishan forest railway heading uphill. No announcement, just the whole carriage shaking. You can tell it is working hard."
+        }
+      },
+      {
+        "id": "cijin-ferry-engine",
+        "note": {
+          "zh-TW": "旗津渡輪，引擎的低音從頭到尾幾乎不變。",
+          "en": "The Cijin ferry. The engine’s low note hardly changes from beginning to end."
+        }
+      },
+      {
+        "id": "donggang-ferry-cabin",
+        "note": {
+          "zh-TW": "東港的船艙。廣播用英語說不要走動、禁菸、救生衣在哪裡。一路聽下來，這是交代最多的一段。",
+          "en": "A ferry cabin in Donggang. In English, the announcement covers staying seated, no smoking and where the life jackets are. Of the whole trip, this one has the most to tell you."
+        }
+      }
+    ],
+    "articles": [
+      "Lifestyle/台灣捷運發展史",
+      "Lifestyle/台灣高鐵",
+      "Geography/阿里山林業鐵路"
+    ]
+  }
+]

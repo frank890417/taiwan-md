@@ -564,3 +564,137 @@
 - iNaturalist：`place_id=7887`、`sounds=true`、`sound_license=cc0,cc-by,cc-by-sa`、`quality_grade=research`。觀察者人數用 `observations/observers`。
 - GBIF：`occurrence/search`，`country=TW`、`mediaType=Sound`，以 `license` 分組。
 - xeno-canto：查詢 `cnt:taiwan lic:BY` 與 `cnt:taiwan lic:BY-SA`。
+
+## 附錄：收尾驗收（2026-12-25）
+
+### A.1 數量與檔案
+
+| 項目                    | 數字 |
+| ----------------------- | ---- |
+| 站上有檔、授權合格      | 146  |
+| 外站嵌入                | 27   |
+| 授權確認中              | 0    |
+| 音檔總容量（MiB）       | 68.1 |
+| ffprobe 完整解碼有錯    | 0    |
+| 長度跟資料差 0.6 秒以上 | 0    |
+
+站上有檔的 146 個裡，19 個是錄音者同意本站使用、但沒有釋出開放授權的；扣掉還有 127 個是開放授權。
+
+### A.2 選輯
+
+| 選輯               | 聲音 | 外站嵌入 | 吳燦政的錄音 |
+| ------------------ | ---: | -------: | -----------: |
+| 一天的台灣         |   12 |        0 |            4 |
+| 垃圾車與街頭的喇叭 |    9 |        5 |            0 |
+| 從叫賣到結帳       |   10 |        1 |            4 |
+| 廟埕裡外           |    6 |        2 |            3 |
+| 天黑以後，誰在叫   |   10 |        0 |            0 |
+| 海面下的台灣       |    7 |        0 |            0 |
+| 正在消失的聲音     |    8 |        1 |            4 |
+| 一路上的提示音     |    9 |        2 |            4 |
+
+同一份裡，吳燦政的錄音都不超過一半。導聆只寫頻譜看得到、或原始頁面有寫的；這次沒有人用耳朵逐段聽過，語音辨識只拿來對照車廂廣播。
+
+有三段選舉宣傳車的錄音，內容是替具名候選人拉票，沒有放進選輯。要不要放由人決定。
+
+選輯裡有兩處用到錄音頁以外的事實：台華輪 2023 年 8 月 23 日除役（[中央社](https://www.cna.com.tw/news/aloc/202308230315.aspx)），以及捷運松山線 2014 年 11 月 15 日通車（[NOWnews](https://www.nownews.com/news/6774429)）。站內相關文章還沒有人審過，沒有拿來當出處。
+
+### A.3 隨機抽 20 筆，重開原始頁面
+
+抽籤種子 20261225。
+
+| 聲音                                                                          | 錄音者                         | 授權            | 結果                                             |
+| ----------------------------------------------------------------------------- | ------------------------------ | --------------- | ------------------------------------------------ |
+| [不載客的捷運列車](https://freesound.org/people/GaryBard/sounds/66013/)       | GaryBard                       | CC-BY-4.0       | 相符                                             |
+| [礁溪水圳旁的自行車道](https://freesound.org/people/madamdata/sounds/860187/) | madamdata                      | CC0-1.0         | 相符                                             |
+| [瓜頭鯨](https://doi.org/10.6084/m9.figshare.28245656)                        | 花蓮縣福爾摩沙協會、多羅滿賞鯨 | CC-BY-4.0       | 相符                                             |
+| [中正紀念堂](https://taipeisoundscape.com/playground)                         | 大禾音樂                       | site-permission | 頁面靠程式載入，讀不到內文，只確認是該計畫的官網 |
+| [沙鹿大同街，很吵的市場](https://archive.org/details/aporee_34723_39919)      | 吳燦政（Wu, Tsan-Cheng）       | CC-BY-3.0       | 相符                                             |
+| [臺灣噪眉（金翼白眉）](https://www.inaturalist.org/observations/187868443)    | Cheng-Tao Lin                  | CC-BY-4.0       | 相符                                             |
+| [虎尾運甘蔗的小火車](https://archive.org/details/aporee_35373_40632)          | 吳燦政（Wu, Tsan-Cheng）       | CC-BY-3.0       | 相符                                             |
+| [台中太平](https://github.com/frank890417/taiwan-md/pull/1441)                | iigmir                         | CC-BY-SA-4.0    | 相符，對照投稿紀錄                               |
+| [小雨蛙](https://www.inaturalist.org/observations/152128369)                  | Yung-Lun Lin                   | CC-BY-4.0       | 相符                                             |
+| [弗氏海豚](https://doi.org/10.6084/m9.figshare.35086477)                      | 花蓮縣福爾摩沙協會、多羅滿賞鯨 | CC-BY-4.0       | 相符                                             |
+| [臺灣紫嘯鶇](https://www.inaturalist.org/observations/236249595)              | vrxz                           | CC-BY-SA-4.0    | 相符                                             |
+| [阿里山小火車爬坡](https://freesound.org/people/BayTsai/sounds/860227/)       | BayTsai                        | CC0-1.0         | 地點錯：頁面座標在南投縣信義鄉。已改             |
+| [臺東中央市場的早晨](https://archive.org/details/aporee_21222_24649)          | 吳燦政（Wu, Tsan-Cheng）       | CC-BY-3.0       | 相符                                             |
+| [除夕最後一趟垃圾車](https://freesound.org/people/GaryBard/sounds/66600/)     | GaryBard                       | CC-BY-4.0       | 相符                                             |
+| [廟裡的鈴聲](https://freesound.org/people/mmiron/sounds/350659/)              | mmiron                         | CC-BY-4.0       | 地點錯：頁面沒寫在台北。已改                     |
+| [礁溪平交道](https://archive.org/details/aporee_24130_28105)                  | 吳燦政（Wu, Tsan-Cheng）       | CC-BY-3.0       | 相符                                             |
+| [偽虎鯨](https://doi.org/10.6084/m9.figshare.28377740)                        | 花蓮縣福爾摩沙協會、多羅滿賞鯨 | CC-BY-4.0       | 相符                                             |
+| [澤蛙](https://www.inaturalist.org/observations/151720806)                    | Yung-Lun Lin                   | CC-BY-4.0       | 相符                                             |
+| [淡水](https://taipeisoundscape.com/playground)                               | 大禾音樂                       | site-permission | 頁面靠程式載入，讀不到內文，只確認是該計畫的官網 |
+| [斯文豪氏赤蛙](https://www.inaturalist.org/observations/257886883)            | 黃美滿                         | CC-BY-4.0       | 相符                                             |
+
+抽到錯的，就把同來源全部重查：Freesound 27 筆、figshare 17 筆；Aporee 44 筆與 iNaturalist 46 筆也用公開介面逐筆比對，授權、作者、日期、時刻、座標都相符。總共改了七筆：
+
+- 台灣東部海域的四段鯨豚錄音，來源沒寫是哪一縣，原本寫成花蓮縣，改為不標縣市。
+- 廟裡的鈴聲，頁面沒寫地點，拿掉「台北」。
+- 五月的雷雨，頁面座標在新北市板橋區，作者文字寫台北，兩者都註明。
+- 阿里山小火車爬坡，頁面座標在南投縣信義鄉，改為南投縣並註明。
+
+另外，抹香鯨第一段比同批大聲二三十分貝，降了 18 dB，寫在該筆的剪輯說明裡。
+
+### A.4 來源連結
+
+用程式檢查 235 個連結（含導聆引用的兩則新聞），沒有 404：
+
+| 結果     | 數量 | 說明                                                                                |
+| -------- | ---: | ----------------------------------------------------------------------------------- |
+| 200      |  147 | 直接打得開                                                                          |
+| 403      |   69 | 全是 iNaturalist，擋程式讀取。46 筆觀察改用公開介面逐筆讀，授權、日期、署名都相符   |
+| 202      |   17 | 全是 figshare 的 DOI 頁。改查 DataCite 的 DOI 登記，17 筆都是 CC BY 4.0，作者也相符 |
+| 連線中斷 |    2 | depositar。公開介面讀得到，兩份資料集都是 CC BY                                     |
+
+figshare 自己的公開介面這次把授權欄回成空值，所以授權以 DOI 登記為準。
+
+### A.5 完整建置（2026-12-26）
+
+| 項目                | 數字   |
+| ------------------- | ------ |
+| 頁面                | 24,908 |
+| 檔案總數            | 40,417 |
+| 其中聲景 MP3        | 146    |
+| 聲景音檔容量（MiB） | 68.1   |
+| 單檔超過 25 MB      | 0      |
+
+在 mac 上建置時，網址檢查會報 3 個失效連結，都是〈Howhow〉的日文頁：`Howhow` 與 `howhow` 只差大小寫。推測是 mac 的檔案系統不分大小寫造成，跟聲景頁無關；分片建置也停在同一頁，所以這次用單一行程建。
+
+瀏覽器檢查（`npm run test:soundscape-page`，本機 Chrome）全部通過：390、768、1440 寬，深淺色，中、德、阿拉伯文，只用鍵盤走一遍，關掉 JavaScript 仍能播。中、英、日、阿拉伯文四種語言另外打開選輯看過，沒有漏翻的介面字。
+
+站上沒有指定阿拉伯文字型，由系統挑替代字。這次在 Chrome 裡看到同一頁的段落字型不一致，全站的阿拉伯文頁都可能遇到，另外處理。
+
+### A.6 語言
+
+標題、說明、地名、剪輯說明與選輯文字都有中英兩份，其他十一種語言用疊層補齊：749 個欄位逐一對過，每種語言少 0 句。
+
+這一批新增的譯文，日、韓、西、法各 563 句，德、葡、印尼、越、印地、阿拉伯、俄各 596 句。譯文由模型翻，物種俗名與「台灣」的寫法修過一輪；德文有八句把農曆新年寫成「中國新年」，已改成 Mondneujahr。沒有母語者看過。
+
+來源名稱（例如「Taiwan.md PR #138」）照原文顯示，沒有翻。
+
+### A.7 正式站試播清單
+
+上線後逐一打開，按播放，看進度有沒有往前。右欄是在建置成品上用瀏覽器播 3 秒的進度，有前進，但不代表有人聽過。
+
+| 聲音                 | 網址                                                                                    | 建置成品上的進度 |
+| -------------------- | --------------------------------------------------------------------------------------- | ---------------- |
+| 莫氏樹蛙             | <https://taiwan.md/soundscape/#sound-wildlife-moltrecht-treefrog>                       | 0.3 → 2.4 秒     |
+| 白耳畫眉             | <https://taiwan.md/soundscape/#sound-wildlife-white-eared-sibia>                        | 0.3 → 3.8 秒     |
+| 大湖公園             | <https://taiwan.md/soundscape/#sound-mrt-soundscape-dahu-park-lake-water>               | 0.3 → 3.2 秒     |
+| 埔里車站候車大廳     | <https://taiwan.md/soundscape/#sound-puli-bus-station-hall>                             | 0.3 → 3.4 秒     |
+| 抹香鯨               | <https://taiwan.md/soundscape/#sound-sea-sperm-whale-2>                                 | 0.3 → 3.3 秒     |
+| 小卷尾趕鳳頭蒼鷹     | <https://taiwan.md/soundscape/#sound-wildlife-bronzed-drongo-mobbing>                   | 0.3 → 3.1 秒     |
+| 台中南屯             | <https://taiwan.md/soundscape/#sound-taichung-west-changyiantong-truck>                 | 0.3 → 3.6 秒     |
+| 瓜頭鯨               | <https://taiwan.md/soundscape/#sound-sea-melon-headed-whale-1>                          | 0.3 → 3.6 秒     |
+| 臺灣葉鼻蝠           | <https://taiwan.md/soundscape/#sound-wildlife-formosan-leaf-nosed-bat>                  | 0.3 → 3.2 秒     |
+| 抹香鯨               | <https://taiwan.md/soundscape/#sound-sea-sperm-whale-1>                                 | 0.3 → 3.4 秒     |
+| 北門郵局             | <https://taiwan.md/soundscape/#sound-mrt-soundscape-beimen-post-office-mailing>         | 0.3 → 3.4 秒     |
+| 桃園藻礁水下（大潭） | <https://taiwan.md/soundscape/#sound-reef-taoyuan-180613>                               | 0.3 → 3.9 秒     |
+| 飛旋海豚             | <https://taiwan.md/soundscape/#sound-sea-spinner-dolphin-2>                             | 0.3 → 3.5 秒     |
+| 馬公港的製冰廠       | <https://taiwan.md/soundscape/#sound-magong-harbour-ice-factory>                        | 0.3 → 3.1 秒     |
+| 黑翅草蟬             | <https://taiwan.md/soundscape/#sound-wildlife-formosan-grass-cicada>                    | 0.3 → 3.7 秒     |
+| 花生大蟋             | <https://taiwan.md/soundscape/#sound-wildlife-giant-burrowing-cricket>                  | 0.3 → 2.5 秒     |
+| EP727 車廂的吱嘎聲   | <https://taiwan.md/soundscape/#sound-taiwan-railway-ep727-squeaks>                      | 0.3 → 3.3 秒     |
+| 長吻松鼠             | <https://taiwan.md/soundscape/#sound-wildlife-long-nosed-squirrel>                      | 0.3 → 3.3 秒     |
+| 新北板橋             | <https://taiwan.md/soundscape/#sound-new-taipei-banqiao-garbage-truck-melody-fur-elise> | 0.3 → 3.3 秒     |
+| 弗氏海豚             | <https://taiwan.md/soundscape/#sound-sea-frasers-dolphin-2>                             | 0.3 → 3.3 秒     |
