@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T03:27:10+08:00",
-    "zhCommitHead": "7862bff0d8",
+    "lastUpdated": "2026-12-26T03:37:39+08:00",
+    "zhCommitHead": "03d8ce59fa",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1526,
-        "fresh": 1016,
-        "stale": 269,
+        "fresh": 1017,
+        "stale": 268,
         "metadata_stale": 32,
         "missing": 209,
         "orphan": 0
@@ -18042,19 +18042,19 @@
         "ko": {
           "path": "ko/Economy/taiwanese-companies-quanta-computer.md",
           "translatedFrom": "Economy/台灣企業：廣達電腦.md",
-          "sourceCommitSha": "a14b69e3c2",
-          "sourceContentHash": "sha256:ad8cd6f372ac1b76",
-          "sourceBodyHash": "sha256:03ed3d94843d83f1",
-          "translatedAt": "2026-12-02T14:53:14+08:00",
+          "sourceCommitSha": "64e5fc639d",
+          "sourceContentHash": "sha256:7c907cb75fc74e01",
+          "sourceBodyHash": "sha256:ba7047524b6070cf",
+          "translatedAt": "2026-12-25T19:27:37.334854+00:00",
           "translationLastCommit": "2f4dbef7",
           "translationLastModified": "2026-12-02T18:54:30+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 14339,
+          "footnoteDefs": 50,
+          "bytes": 44130,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (50→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Economy/taiwanese-companies-quanta-computer.md",
@@ -199694,8 +199694,8 @@
           "sourceContentHash": "sha256:1f556649b7600e4a",
           "sourceBodyHash": "sha256:ff34fa08e4657f51",
           "translatedAt": "2026-12-25T17:42:14.172694+00:00",
-          "translationLastCommit": "a0b385d4",
-          "translationLastModified": "2026-12-24T02:39:34+08:00",
+          "translationLastCommit": "03d8ce59",
+          "translationLastModified": "2026-12-26T03:27:10+08:00",
           "inferred": false,
           "footnoteDefs": 39,
           "bytes": 41465,
