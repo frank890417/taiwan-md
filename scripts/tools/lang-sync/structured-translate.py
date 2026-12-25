@@ -67,6 +67,7 @@ from backends import (  # noqa: E402
     OpenRouterBackend,
 )
 from importlib import import_module as _import_module  # noqa: E402
+from model_tag import model_tag  # noqa: E402
 
 _or = _import_module("openrouter-translate")
 load_lang_guide_sections = _or.load_lang_guide_sections
@@ -673,6 +674,9 @@ def translate_frontmatter(zh_fm: dict, zh_content: str, zh_path: str, lang: str,
     lines.append(f"sourceContentHash: {yaml_single_quote(_status.body_hash(zh_content))}")
     lines.append(f"sourceBodyHash: {yaml_single_quote(_status.body_hash_pure(zh_content))}")
     lines.append(f"translatedAt: {yaml_single_quote(datetime.now(timezone.utc).isoformat())}")
+    # 哪個模型翻的（issue #2149／#2160）：之前只能從 commit 訊息的 worker= 猜到整批
+    if tag := model_tag(backend):
+        lines.append(f"translatedBy: {yaml_single_quote(tag)}")
 
     return "\n".join(lines)
 
