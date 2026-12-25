@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T05:05:06+08:00",
-    "zhCommitHead": "25d7a778f7",
+    "lastUpdated": "2026-12-26T05:14:58+08:00",
+    "zhCommitHead": "23fd5b0dc9",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -84,8 +84,8 @@
       },
       "hi": {
         "total_zh": 1526,
-        "fresh": 992,
-        "stale": 293,
+        "fresh": 993,
+        "stale": 292,
         "metadata_stale": 33,
         "missing": 208,
         "orphan": 0
@@ -113142,19 +113142,19 @@
         "hi": {
           "path": "hi/Nature/biodiversity.md",
           "translatedFrom": "Nature/生態多樣性.md",
-          "sourceCommitSha": "86c13b3fa6",
-          "sourceContentHash": "sha256:af5bd3cc5a11c549",
-          "sourceBodyHash": "sha256:7b55c8bf8318f623",
-          "translatedAt": "2026-12-04T21:20:50.869319+00:00",
+          "sourceCommitSha": "76c8e72640",
+          "sourceContentHash": "sha256:4842dbf38de55d96",
+          "sourceBodyHash": "sha256:44baf4b149553dac",
+          "translatedAt": "2026-12-25T21:05:34.496512+00:00",
           "translationLastCommit": "dd581b36",
           "translationLastModified": "2026-12-05T06:26:01+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 28196,
+          "footnoteDefs": 44,
+          "bytes": 88334,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ar": {
           "path": "ar/Nature/biodiversity.md",
@@ -170212,8 +170212,8 @@
           "sourceContentHash": "sha256:369095327381a209",
           "sourceBodyHash": "sha256:bc3373348b219853",
           "translatedAt": "2026-12-25T19:16:41.094983+00:00",
-          "translationLastCommit": "758c2605",
-          "translationLastModified": "2026-12-25T08:21:20+08:00",
+          "translationLastCommit": "23fd5b0d",
+          "translationLastModified": "2026-12-26T05:05:07+08:00",
           "inferred": false,
           "footnoteDefs": 40,
           "bytes": 76791,
