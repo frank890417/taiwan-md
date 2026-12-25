@@ -32,7 +32,7 @@ translatedAt: '2026-08-09T21:15:02+08:00'
 
 ## Una rebelión en una clase de probabilidad
 
-En 2012, durante una clase de probabilidad en el Departamento de Ingeniería Eléctrica de la Universidad Nacional de Taiwán, algo llevó a Yeh Bing-cheng a decidir actuar de forma diferente. Observaba a estudiantes con excelentes calificaciones sentados en el aula, pero con la mirada perdida hacia la ventana: recordaban las fórmulas, pero no comprendían realmente por<0xC2>qué era necesario aprenderlas. La educación memorística (conocida como «educación de llenado») entrenaba muy bien la capacidad de «dar la respuesta correcta», pero extinguía gradualmente el instinto de «querer saber».
+En 2012, durante una clase de probabilidad en el Departamento de Ingeniería Eléctrica de la Universidad Nacional de Taiwán, algo llevó a Yeh Bing-cheng a decidir actuar de forma diferente. Observaba a estudiantes con excelentes calificaciones sentados en el aula, pero con la mirada perdida hacia la ventana: recordaban las fórmulas, pero no comprendían realmente por qué era necesario aprenderlas. La educación memorística (conocida como «educación de llenado») entrenaba muy bien la capacidad de «dar la respuesta correcta», pero extinguía gradualmente el instinto de «querer saber».
 
 Decidió comenzar con el modelo de aula invertida (_Flipped Classroom_): los estudiantes veían vídeos preparatorios en casa para dedicar el tiempo de clase a debates y resolución de problemas. En aquel momento, esto era una práctica inusual en Taiwán, pero transformó notablemente la atmósfera de sus clases. Sin embargo, él quería ir más allá.
 

@@ -165,7 +165,7 @@ Le Zun de la vidéo de la nouvelle maison est le même que celui du streamer de 
 
 [^2]: [Taiwan Talent Show : Zun révèle sa « dark history » de débutant](https://www.ttshow.tw/article/49685) — Reportage de 2018 compilant les vidéos où Zun commente ses premières sessions de jeu et ses imitations, pour vérification des débuts.
 
-[^3]: [Newtalk : Zun s'excuse suite à la controverse du partenariat Pocket Troops](https://newtalk.tw/news/view/2023-11-03/895065) — Reportage de novembre 202<0xA0>3 citant les excuses publiques de Zun concernant l'acceptation négligente, le manque de vérification et le retrait de la publicité.
+[^3]: [Newtalk : Zun s'excuse suite à la controverse du partenariat Pocket Troops](https://newtalk.tw/news/view/2023-11-03/895065) — Reportage de novembre 2023 citant les excuses publiques de Zun concernant l'acceptation négligente, le manque de vérification et le retrait de la publicité.
 
 [^4]: [CNA : Le YouTubeur Xiaoyu condamné à 5 ans pour profit lié aux deepfakes pornographiques](https://www.cna.com.tw/news/asoc/202405090066.aspx) — Reportage judiciaire de mai 2024, documentant les 119 victimes, le profit criminel et la structure de la peine confirmée par la Cour suprême.
 

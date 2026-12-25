@@ -43,7 +43,7 @@ La **Blue Star Poetry Society** choisit une voie plus modérée. Des auteurs com
 
 _La nostalgie est un détroit peu profond / Je suis de ce côté / La Chine continentale est de l'autre côté_
 
-La **Genesis Poetry Society**, quant à elle, s'orienta vers une expérimentation extrême. Lo Fu, Yi Xian (<0xE7><0x98><0x82>弦) et Zhang Mo introduisirent audacieusement le surréalisme, créant des œuvres riches en symbolisme et en métaphores. Lo Fu, surnommé le « démon de la poésie », stupéfia le milieu littéraire avec _La Mort dans la chambre de pierre_, une œuvre de 416 vers explorant la mort et l'existence.
+La **Genesis Poetry Society**, quant à elle, s'orienta vers une expérimentation extrême. Lo Fu, Yi Xian (瘂弦) et Zhang Mo introduisirent audacieusement le surréalisme, créant des œuvres riches en symbolisme et en métaphores. Lo Fu, surnommé le « démon de la poésie », stupéfia le milieu littéraire avec _La Mort dans la chambre de pierre_, une œuvre de 416 vers explorant la mort et l'existence.
 
 ## Les graines de la rébellion : le tournant local des années 1970
 
@@ -83,7 +83,7 @@ De nouveaux poètes, tels que Chen Yu-hung (陳育虹) et Jing Xianghai (鯨向�
 > **⚠️ Point de controverse**
 > Les critiques estiment que la baisse de la barrière à l'entrée de la création poétique à l'ère numérique entraîne une qualité inégale. Les partisans y voient au contraire une démocratisation de la poésie, permettant à davantage de voix d'être entendues.
 
-**L'Association des poètes modernes de Taïwan a mis en place un site officiel en 202<0xC2>1, collaborant avec des institutions telles que la Bibliothèque nationale pour une promotion numérique**, montrant que les sociétés poétiques traditionnelles s'adaptent également aux modes de diffusion de l'ère numérique.
+**L'Association des poètes modernes de Taïwan a mis en place un site officiel en 2021, collaborant avec des institutions telles que la Bibliothèque nationale pour une promotion numérique**, montrant que les sociétés poétiques traditionnelles s'adaptent également aux modes de diffusion de l'ère numérique.
 
 ## La poésie de Taïwan dans une perspective internationale
 

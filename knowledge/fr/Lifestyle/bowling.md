@@ -34,7 +34,7 @@ translatedAt: '2026-08-04T12:41:09+08:00'
 
 En 1946, les forces américaines stationnées à Taïwan après la Seconde Guerre mondiale ont introduit le bowling dans la zone militaire de Zuoying et au « Club des Amis de la Chine » à Taipei.[^13] À l'époque, il s'agissait d'un sport aristocratique réservé aux hauts fonctionnaires et à l'élite. En 1963, l'ouverture du premier bowling privé taïwanais, le « Rongxing Bowling Alley », sur la rue Nanjing West à Taipei (aujourd'hui l'emplacement de l'Eslite Bookstore Nanxi) a marqué l'entrée du bowling dans la sphère civile.[^13]
 
-À cette époque, le caractère « coûteux » du bowling était concret : une partie coûtait 20 dollars, tandis qu'un bol de nouilles au bœuf ne coûtait que 3 dollars, et le salaire mensuel d'un jeune travailleur débutant était d'environ 1 200 dollars.[^13] En d'autres termes, jouer deux parties représentait une journée entière de salaire. Ce n'est qu'en 1966, avec l'ouverture du Bowling Alley Yuanshan, doté de 36 pistes entièrement automatisées et ayant nécessité un investissement de 70<0xC2>0 00 000 dollars, que le grand chapitre du bowling taïwanais s'est véritablement ouvert.[^12][^13]
+À cette époque, le caractère « coûteux » du bowling était concret : une partie coûtait 20 dollars, tandis qu'un bol de nouilles au bœuf ne coûtait que 3 dollars, et le salaire mensuel d'un jeune travailleur débutant était d'environ 1 200 dollars.[^13] En d'autres termes, jouer deux parties représentait une journée entière de salaire. Ce n'est qu'en 1966, avec l'ouverture du Bowling Alley Yuanshan, doté de 36 pistes entièrement automatisées et ayant nécessité un investissement de 70 000 000 dollars, que le grand chapitre du bowling taïwanais s'est véritablement ouvert.[^12][^13]
 
 ## L'arrivée des "soucoupes" : une stratégie de survie forgée sur des pistes dégradées
 
@@ -72,7 +72,7 @@ Bien que le bowling ne fasse plus la une de l'actualité sportive, il continue d
 
 [^2]: [UFO Ball... de l'invention originale à sa neutralisation](https://sports.ltn.com.tw/news/paper/29826) — Liberty Times, reportage spécial section sport (2005)
 
-[^3]: [Taïwan invente le UFO Ball et se fait un nom dans le monde](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — <0xE2><0x80><0xAF>— Human Benevolence, chronique de Li Yu-cheng (2009)
+[^3]: [Taïwan invente le UFO Ball et se fait un nom dans le monde](https://www.merit-times.com.tw/NewsPage.aspx?unid=113079) — Human Benevolence, chronique de Li Yu-cheng (2009)
 
 [^4]: [Quelles sont les caractéristiques et le charme du UFO Ball, originaire de Taïwan et qui a conquis le monde ?](https://www.facebook.com/bowlingmen/videos/1515557145839087/) — Facebook Gungung Zhugong, explication vidéo (2024)
 

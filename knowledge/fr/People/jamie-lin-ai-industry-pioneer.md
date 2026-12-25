@@ -61,7 +61,7 @@ Après son doctorat, il est entré à l'Academia Sinica, où il est devenu direc
 
 Lorsque Google a finalement décidé de s'implanter à Taïwan et cherchait quelqu'un comprenant à la fois la recherche et le milieu technique local, Lee-Feng Chien était déjà en place.
 
-> **Correction d'une idée reçue :** Certaines sources (y compris des versions antérieures de cet article) indiquent que Lee-Feng Chien aurait obtenu son doctorat à l'Université du Maryland. Après vérification croisée avec Wikipédia chinois et diverses données académiques, son parcours exact est : **licence au département d'informatique électronique de l'Université Tamkang, master et doctorat en ingénierie informatique de l'Université nationale de<0xC2><0xA0>Taïwan** ; il n'y a aucune trace de cursus à l'Université du Maryland.[^wiki][^career]
+> **Correction d'une idée reçue :** Certaines sources (y compris des versions antérieures de cet article) indiquent que Lee-Feng Chien aurait obtenu son doctorat à l'Université du Maryland. Après vérification croisée avec Wikipédia chinois et diverses données académiques, son parcours exact est : **licence au département d'informatique électronique de l'Université Tamkang, master et doctorat en ingénierie informatique de l'Université nationale de Taïwan** ; il n'y a aucune trace de cursus à l'Université du Maryland.[^wiki][^career]
 
 ## Matricule 001
 
@@ -98,7 +98,7 @@ Administrateur, mentor, conférencier : ces rôles, bien que disparates, converg
 
 À ce niveau de responsabilité, il a commencé à exprimer une inquiétude croissante : Taïwan est-elle prête pour l'IA ? Sa réponse est presque toujours « non ».
 
-<div class="video-embed" style="position:relative;padding<0xA0>padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
+<div class="video-embed" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.5rem 0;border-radius:8px;">
   <iframe src="https://www.youtube.com/embed/LZc6heAtXwo" title="Lee-Feng Chien : Les talents de demain à l'ère de l'IA (Conférence BoaYa, Université Jiao Tong de Yang-Ming)" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
@@ -110,7 +110,7 @@ Concernant la « souveraineté de l'IA » prônée par les nations, il souligne 
 
 ## Le talent de type π et les huit compétences douces
 
-Que doivent faire les jeunes ? Lee-Feng Chien propose le concept de « talent de type π ». Contra<0xC2>être un « talent de type I » (spécialiste unique) ou un « talent de type T » (polyvalent sur un domaine), il estime qu'à l'ère de l'IA, il faut se tenir sur deux jambes comme la lettre « π » : posséder une profondeur d'expertise et une large étendue de connaissances.[^pi][^cw] Il rappelle également que l'IA a considérablement relevé le niveau d'exigence. Si autrefois un 60/100 suffisait pour réussir, aujourd'hui, l'IA réalise la majeure partie du travail de base, poussant la barre de la réussite à 80/100.[^pi]
+Que doivent faire les jeunes ? Lee-Feng Chien propose le concept de « talent de type π ». Au lieu d'être un « talent de type I » (spécialiste unique) ou un « talent de type T » (polyvalent sur un domaine), il estime qu'à l'ère de l'IA, il faut se tenir sur deux jambes comme la lettre « π » : posséder une profondeur d'expertise et une large étendue de connaissances.[^pi][^cw] Il rappelle également que l'IA a considérablement relevé le niveau d'exigence. Si autrefois un 60/100 suffisait pour réussir, aujourd'hui, l'IA réalise la majeure partie du travail de base, poussant la barre de la réussite à 80/100.[^pi]
 
 Quelles sont les compétences que l'IA ne peut pas reproduire et où l'humain gagne encore ? Il en liste huit : « Questionnement, expression, empathie, pensée critique, bienveillance, collaboration, négociation et leadership ».[^pi] Il insiste particulièrement sur le questionnement. Selon lui : « Une bonne réponse provient d'une question intelligente ». Si vous ne maîtrisez pas les bases d'un domaine, vous ne pourrez pas poser la bonne question, et donc vous ne pourrez pas diriger l'IA pour accomplir la tâche.[^pi]
 
