@@ -38,7 +38,7 @@ curation: incubating
 
 ## 推、噓、→：一套獨特的評價系統
 
-PTT 最具辨識度的設計是「推噓文」系統。每個使用者可以對文章做三種回應：「推」（正面，顯示為紅色）、「噓」（負面，顯示為藍色）、「→」（中性，灰色箭頭）。推噓會直接顯示在文章下方，形成即時的群眾評價。
+PTT 最具辨識度的設計是「推噓文」系統。每個使用者可以對文章做三種回應：「推」（正面，顯示為白色）、「噓」（負面，顯示為紅色）、「→」（中性，紅色箭頭）[^9][^10]。推噓會直接顯示在文章下方，形成即時的群眾評價。
 
 ![PTT 黑底文字畫面，一整排推文依序列出「推」或箭頭、帳號、留言與時間](/article-images/technology/ptt-push-comments-example-2012.webp)
 _PTT 推文畫面，網友排隊接力留下同一句型。Photo: [Pingveno.huang / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PTT「推齊」.png), Public domain_
@@ -122,3 +122,7 @@ PTT 真正不可取代的，是它三十年累積的討論資料庫。想查五�
 [^7]: [PTT 批踢踢實業坊官方網站](https://www.ptt.cc/) — PTT官方站點，累積數萬個看板與三十年文章資料庫
 
 [^8]: [Taiwan AI Labs](https://ailabs.tw/) — 杜奕瑾2017年離開微軟回台後創立的AI研究機構官方網站
+
+[^9]: [紅的明顯 — ptt 鄉民百科（痞客邦）](https://pttpedia.pixnet.net/blog/post/13586555) — 說明推噓文系統中「推文是白色，噓文是紅色」
+
+[^10]: [pttbbs 原始碼 comments.c — GitHub](https://github.com/ptt/pttbbs/blob/master/mbbsd/comments.c) — PTT 站方公開的程式碼，「經典醒目」樣式把「推」設為亮白色、「→」設為亮紅色
