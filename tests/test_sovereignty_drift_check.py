@@ -79,3 +79,9 @@ def test_offset_even_if_total_decreases():
     new = "Taiwan\n## A\nChinese Taipei"
     notes = mod.compare(old, new, "台灣", "台灣")
     assert len(notes) == 1 and "## A" in notes[0] and "2→1" in notes[0]
+
+
+def test_duplicate_titles_in_both_versions_are_ambiguous():
+    old = "## A\nTaiwan\n## A\nChinese Taipei\n## B\nTaiwan"
+    new = "## A\nTaiwan\n## A\nTaiwan\n## B\nChinese Taipei"
+    assert mod.compare(old, new, "台灣", "台灣") == []
