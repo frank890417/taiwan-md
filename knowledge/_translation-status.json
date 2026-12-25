@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T22:25:10+08:00",
-    "zhCommitHead": "6be22be2c3",
+    "lastUpdated": "2026-12-25T22:40:29+08:00",
+    "zhCommitHead": "6a16fbc601",
     "totalZh": 1523,
     "activeLanguages": [
       "en",
@@ -36,8 +36,8 @@
       },
       "ko": {
         "total_zh": 1523,
-        "fresh": 1013,
-        "stale": 272,
+        "fresh": 1014,
+        "stale": 271,
         "metadata_stale": 32,
         "missing": 206,
         "orphan": 0
@@ -108,8 +108,8 @@
       },
       "de": {
         "total_zh": 1523,
-        "fresh": 976,
-        "stale": 281,
+        "fresh": 977,
+        "stale": 280,
         "metadata_stale": 60,
         "missing": 206,
         "orphan": 0
@@ -16014,8 +16014,8 @@
           "sourceContentHash": "sha256:4def8bcd64aa70f8",
           "sourceBodyHash": "sha256:99c33f5484aedc06",
           "translatedAt": "2026-12-25T13:43:40.045360+00:00",
-          "translationLastCommit": "9299fd89",
-          "translationLastModified": "2026-11-19T03:58:07+08:00",
+          "translationLastCommit": "6a16fbc6",
+          "translationLastModified": "2026-12-25T22:25:10+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 41188,
@@ -18413,19 +18413,19 @@
         "de": {
           "path": "de/Economy/taiwanese-companies-realtek-semiconductor.md",
           "translatedFrom": "Economy/台灣企業：瑞昱半導體.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:49009cebe0259785",
-          "sourceBodyHash": "sha256:dec8acb87bfd42a2",
-          "translatedAt": "2026-11-04T16:20:10.273275+00:00",
+          "sourceCommitSha": "52076ef1b4",
+          "sourceContentHash": "sha256:bac8824ddb23f367",
+          "sourceBodyHash": "sha256:5e7c82145cd46132",
+          "translatedAt": "2026-12-25T14:30:49.337916+00:00",
           "translationLastCommit": "9a3eeb3d",
           "translationLastModified": "2026-11-05T01:21:01+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 11567,
+          "footnoteDefs": 48,
+          "bytes": 45905,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (48→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -36358,8 +36358,8 @@
           "sourceContentHash": "sha256:a8e6a21132897072",
           "sourceBodyHash": "sha256:86c0dba6aefbe551",
           "translatedAt": "2026-12-25T13:20:57.265419+00:00",
-          "translationLastCommit": "1b5f1bf5",
-          "translationLastModified": "2026-12-05T05:33:33+08:00",
+          "translationLastCommit": "6a16fbc6",
+          "translationLastModified": "2026-12-25T22:25:10+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 40946,
@@ -113038,19 +113038,19 @@
         "ko": {
           "path": "ko/Nature/biodiversity.md",
           "translatedFrom": "Nature/生態多樣性.md",
-          "sourceCommitSha": "86c13b3fa6",
-          "sourceContentHash": "sha256:af5bd3cc5a11c549",
-          "sourceBodyHash": "sha256:7b55c8bf8318f623",
-          "translatedAt": "2026-12-04T21:15:24.459109+00:00",
+          "sourceCommitSha": "76c8e72640",
+          "sourceContentHash": "sha256:4842dbf38de55d96",
+          "sourceBodyHash": "sha256:44baf4b149553dac",
+          "translatedAt": "2026-12-25T14:22:12.320262+00:00",
           "translationLastCommit": "2abc0d61",
           "translationLastModified": "2026-12-05T05:19:44+08:00",
           "inferred": false,
-          "footnoteDefs": 0,
-          "bytes": 12145,
+          "footnoteDefs": 44,
+          "bytes": 42335,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (44→0)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "es": {
           "path": "es/Nature/biodiversity.md",
@@ -170520,8 +170520,8 @@
           "sourceContentHash": "sha256:3db99fea118172a5",
           "sourceBodyHash": "sha256:ebefc3407e33fb28",
           "translatedAt": "2026-12-25T12:45:15.709683+00:00",
-          "translationLastCommit": "b0337d93",
-          "translationLastModified": "2026-11-19T01:15:49+08:00",
+          "translationLastCommit": "6a16fbc6",
+          "translationLastModified": "2026-12-25T22:25:10+08:00",
           "inferred": false,
           "footnoteDefs": 48,
           "bytes": 39376,
