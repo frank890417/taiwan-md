@@ -10,28 +10,34 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-05-13
 lastHumanReview: true
-curation: 'incubating'
-curationReason: 'thin'
+image: '/article-images/art/ni-chiang-huai-tianliao-river-1926.webp'
+imageCredit: '倪蔣懷 / Wikimedia Commons'
+imageLicense: 'Public domain'
+imageSource: 'https://commons.wikimedia.org/wiki/File:%E7%94%B0%E5%AF%AE%E6%B2%B3%E7%95%94.jpg'
 translatedFrom: 'Art/台灣水彩畫的百年流變.md'
-sourceCommitSha: '22286539e'
-sourceContentHash: 'sha256:0b51fe43b7a1bf00'
-sourceBodyHash: 'sha256:de90bfe09eb0461c'
-translatedAt: '2026-11-04T17:23:40.130265+00:00'
+sourceCommitSha: '2c1ee273ee'
+sourceContentHash: 'sha256:34b9e944111a5291'
+sourceBodyHash: 'sha256:54490c087f50f46d'
+translatedAt: '2026-12-25T02:28:32.733609+00:00'
 ---
 
-# Một trăm năm biến đổi của tranh nước Đài Loan
+Mật độ người học tranh nước tại Đài Loan có thể coi là hàng đầu thế giới, với nhiều thành tích xuất sắc tại các cuộc thi tranh nước quốc tế trong những năm gần đây. Từ hộp màu do một giáo viên Nhật Bản mang đến vào thời kỳ Nhật thuộc, cho đến ngày nay khi ba hiệp hội tranh nước quy mô toàn quốc cùng tồn tại và tổ chức Triển lãm Tranh nước Quốc tế hàng năm, hành trình của tranh nước Đài Loan đã trải dài suốt một thế kỷ qua.
 
-Mật độ dân số học tranh nước ở Đài Loan xứng đáng được xem là hàng đầu thế giới, những năm gần đây liên tục giành được những thành tích xuất sắc trong các cuộc thi tranh nước quốc tế. Từ một chiếc hộp màu do một giáo viên người Nhật mang đến thời kỳ Nhật trị, đến ngày hôm nay ba hiệp hội tranh nước toàn quốc hoạt động song song, hàng năm tổ chức Triển lãm Tranh nước Quốc tế, tranh nước Đài Loan đã đi qua chính xác một trăm năm.
+## Gieo mầm: Ishikawa Kin'ichirō và thế hệ thứ nhất (1907–1945)
 
-## Gieo hạt: Ishikawa Kinichiro và thế hệ đầu tiên (1907–1945)
+Năm 1907, họa sĩ màu nước người Nhật [Ishikawa Kin'ichirō](https://zh.wikipedia.org/wiki/石川欽一郎) (1871–1945) lần đầu tiên đến Đài Loan và giảng dạy tại Trường Quốc ngữ thuộc Phủ Tổng đốc Đài Loan. Ông tiếp nhận cách nhìn của trường phái Ấn tượng phương Tây, xem việc ký họa là con đường để theo đuổi vẻ đẹp tự nhiên. Ishikawa không chỉ dạy kỹ thuật, ông còn dạy học sinh cách dùng đôi mắt của chính mình để quan sát Đài Loan — vào thời đại đó, giới nghệ thuật Đài Loan vẫn lấy thư pháp và trang trí đền miếu làm chủ đạo, nên việc sẵn lòng cầm bút vẽ màu nước đã được xem là một sự phản kháng.
 
-Năm 1907, họa sĩ tranh nước người Nhật [Ishikawa Kinichiro (石川欽一郎)](https://zh.wikipedia.org/wiki/石川欽一郎)（1871–1945）lần đầu tiên đến Đài Loan, giảng dạy tại Trường Quốc ngữ Tổng đốc Đài Loan. Ông tiếp nhận cách nhìn của trường phái Ấn tượng phương Tây, xem việc vẽ từ thiên nhiên như một con đường để theo đuổi vẻ đẹp tự nhiên. Ishikawa không chỉ dạy kỹ thuật, ông dạy học sinh dùng chính đôi mắt của họ để nhìn Đài Loan — thế giới nghệ thuật Đài Loan thời đó vẫn chủ yếu là thư pháp và trang trí đền miếu, những ai sẵn lòng cầm lên cây bút tranh nước đã là một hành động nổi loạn.
+![Tác phẩm 《洋畫印象錄》 (Ấn tượng về hội họa phương Tây) của Ishikawa Kin'ichirō](/article-images/art/ishikawa-yoga-inshoroku-book.webp)
+_《洋畫印象錄》 viết trong thời gian Ishikawa Kin'ichirō ở Đài Loan, hiện được lưu giữ tại thư viện Đạt Hiền thuộc Đại học Quốc lập Chính trị. Ảnh: [丘崈 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E3%80%8A%E6%B4%8B%E7%95%AB%E5%8D%B0%E8%B1%A1%E9%8C%84%E3%80%8B.jpg), CC0_
 
-Ishikawa đã đào tạo thế hệ các họa sĩ tranh phương Tây đầu tiên của Đài Loan: [Nể Tưởng Hoài (倪蔣懷)](https://en.wikipedia.org/wiki/Ni_Chiang-huai)（1894–1943）là một trong những họa sĩ tranh nước sớm nhất của Đài Loan, cũng là nhà sưu tập bản địa đầu tiên dùng tiền của riêng mình để tài trợ phong trào nghệ thuật; [Lý Tạc Phàn (李澤藩)](https://zh.wikipedia.org/wiki/李澤藩)（1907–1989）nổi tiếng với phong cảnh Tân Trúc, đã đưa tranh nước vào hệ thống giáo dục sư phạm Đài Loan; [Trần Trừng Ba (陳澄波)](https://zh.wikipedia.org/wiki/陳澄波)（1895–1947）mặc dù nổi tiếng vì tranh dầu được chọn vào Đế triển, tranh nước họa sinh của ông cũng vô cùng tuyệt vời, nhưng lại bị hy sinh trong sự kiện 228.
+Ishikawa đã bồi dưỡng nên thế hệ họa sĩ phương Tây đầu tiên của Đài Loan: [Nghê Tưởng Hoài](https://en.wikipedia.org/wiki/Ni_Chiang-huai) (1894–1943) là một trong những họa sĩ màu nước sớm nhất của Đài Loan, đồng thời cũng là nhà sưu tập bản địa đầu tiên dùng tài sản cá nhân để hỗ trợ các phong trào nghệ thuật; [Lý Trạch Phàm](https://zh.wikipedia.org/wiki/李澤藩) (1907–1989) nổi tiếng với các phong cảnh ở Tân Trúc, người đã đưa tranh màu nước vào hệ thống giáo dục sư phạm tại Đài Loan; [Trần Trừng Ba](https://zh.wikipedia.org/wiki/陳澄波) (1895–1947) tuy nổi danh nhờ tranh sơn dầu được chọn vào Triển lãm Đế quốc (Teiten), nhưng các tác phẩm ký họa màu nước của ông cũng vô cùng xuất sắc, đáng tiếc ông đã qua đời trong sự kiện 228.
 
-Năm 1927, Ishikawa cùng với [Yêm Nguyệt Đào Phủ (鹽月桃甫)](https://zh.wikipedia.org/wiki/鹽月桃甫)（1886–1954，giáo sư mỹ thuật Trường Cao đẳng Đài Bắc）, Hương Nguyên Cổ Thống, Mộc Hạ Tĩnh Nhai và những họa sĩ người Nhật khác cùng nhau thúc đẩy thành lập "[Triển lãm Mỹ thuật Đài Loan](https://zh.wikipedia.org/wiki/臺灣美術展覽會)" (臺展），tương đương với Đế triển ở Nhật Bản chính thể, trở thành sân khấu công bố quan trọng nhất cho các họa sĩ Đài Loan. [^1] Năm 1932 sau khi Ishikawa trở về Nhật Bản, những học sinh của ông thành lập "Nhất Lư Hội" dùng biệt hiệu của ông, liên tục tổ chức triển lãm hàng năm.
+![Bức tranh màu nước 〈Nhà tưởng niệm Lý Xuân Sinh ở Đài Bắc〉 năm 1929 của Nghê Tưởng Hoài](/article-images/art/ni-chiang-huai-li-chun-sheng-memorial-hall-1929.webp)
+_Nghê Tưởng Hoài, 〈Nhà tưởng niệm Lý Xuân Sinh ở Đài Bắc〉, 1929, màu nước, sưu tập của Bảo tàng Mỹ thuật Thành phố Đài Bắc. Ảnh: [倪蔣懷 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ni%5FChiang-huai%5F1929a%5FDadaocheng%5FTaipei.jpg), Public domain_
 
-Năm 1934, Liêu Tiếp Xuân, Trần Trừng Ba, Dương Tam Lang và bảy vị họa sĩ tranh phương Tây bản địa khác thành lập "[Hiệp hội Mỹ thuật Đài Dương](https://zh.wikipedia.org/zh-tw/臺陽美術協會)" (臺陽美協）tại Đài Bắc，đây là tổ chức mỹ thuật phi chính thức đầu tiên do hoàn toàn các họa sĩ bản địa thành lập. Hiệp hội Mỹ thuật Đài Dương hàng năm tổ chức Triển lãm Đài Dương, hình thành sự cạnh tranh song tracks với Triển lãm Mỹ thuật Đài Loan chính thức, cho các họa sĩ bản địa một không gian công bố độc lập không phụ thuộc vào hệ thống chính thức Nhật Bản. [^2]
+Năm 1927, Ishikawa cùng với các họa sĩ gốc Nhật như [Shiozuki Momofuku](https://zh.wikipedia.org/wiki/鹽月桃甫) (1886–1954, giáo viên mỹ thuật tại Trường Cao đẳng Đài Bắc), Gohara Kotō, và Kinoshita Seiga đã cùng thúc đẩy thành lập "[Triển lãm Mỹ thuật Đài Loan](https://zh.wikipedia.org/wiki/臺灣美術展覽會)" (Đài Triển), tương đương với Triển lãm Đế quốc tại chính quốc Nhật Bản, trở thành sân khấu công bố tác phẩm quan trọng nhất của các họa sĩ Đài Loan. [^1] Sau khi Ishikawa trở về Nhật vào năm 1932, các học trò đã lấy biệt hiệu của ông để thành lập hội "Nhất Lư Hội" (Ichiro-kai) và duy trì tổ chức triển lãm hàng năm.
+
+Năm 1934, tám họa sĩ phương Tây bản địa bao gồm Liêu Kế Xuân, Trần Trừng Ba, Dương Tam Lang đã thành lập "[Hiệp hội Mỹ thuật Đài Dương](https://zh.wikipedia.org/zh-tw/臺陽美術協會)" (Hiệp hội Mỹ thuật Đài Dương) tại Đài Bắc, đây là tổ chức nghệ thuật phi chính phủ đầu tiên tại Đài Loan do các họa sĩ bản địa tự thành lập. Hiệp hội Mỹ thuật Đài Dương tổ chức Triển lãm Đài Dương hàng năm, tạo nên sự cạnh tranh song hành với Triển lãm Đài Loan do chính quyền tổ chức, giúp các nghệ sĩ bản địa có không gian công bố tác phẩm độc lập mà không phải phụ thuộc vào hệ thống của chính quyền Nhật Bản. [^2]
 
 ## Nở hoa: Từ hậu chiến đến thức tỉnh bản địa (1945–1990)
 
