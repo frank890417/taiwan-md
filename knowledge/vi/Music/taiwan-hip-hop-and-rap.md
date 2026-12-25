@@ -390,7 +390,7 @@ Bài viết dùng 8 hình ảnh, toàn bộ bộ nhớ tạm tại `public/artic
 
 [^51]: [Báo Cáo Viên: Lão Mòa Nói Tap Real Nhất](https://www.twreporter.org/a/opinion-hiphop-and-gender-politics) — Lưu hành ?te（壞特）, Dương Thư Nha nguyên văn câu hỏi, cùng nhạc sĩ Lão Mòa "Thái độ chạm thẳng chính diện chính là real nhất, cũng là Tap nhất" tóm tắt.
 
-[^52]: [Yahoo Tin Tức: ?te（壞特） Dẫn Dắt She Vibes Nô Nô Hiphop Ngày, Danh Sách Tám Nhóm Nữ Tiếng Nói Kết Tiếp](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Báo cáo Văn Hóa Tổng Hội 2026-06-14 ở The Wall tổ chức, ?te（壞特） thiết kế của toàn nữ showcase, hàm tám nhóm danh sách cùng hợp tác quyền kinh nguyệt (sự kiện để Spore session 2026-06-09 WebSearch hiệu chỉnh: lúc trước nhầm 2025; Thông Tấn Trung Ương 2026-05-10 + iNDIEVOX bán vé xác minh 2026-06-14 sắp tới).
+[^52]: [Yahoo Tin Tức: ?te（壞特） Dẫn Dắt She Vibes Nô Nô Hiphop Ngày, Danh Sách Tám Nhóm Nữ Tiếng Nói Kết Tiếp](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Báo cáo Văn Hóa Tổng Hội 2026-06-14 ở The Wall tổ chức, ?te（壞特） thiết kế của toàn nữ showcase, hàm tám nhóm danh sách cùng hợp tác quyền kinh nguyệt.
 
 [^53]: [Yahoo Tin Tức: She Vibes Nô Nô Hiphop Ngày Danh Sách Công Khai](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Chính bài báo cáo, dẫn lại ?te（壞特） "Cuối cùng có cơ hội tự chủ sự kiện hoàn toàn nữ" cùng Majin "để lại hy vọng tương tự cho những cô gái nhỏ muốn làm âm nhạc" nguyên văn.
 

@@ -5,6 +5,7 @@
  * 九類超過 dataviz 序列梯的 7–8 槽，圖例是「識別通道」，直接標籤只補充；表格 fallback。
  * 顏色跟隨類別 slot 不跟隨排名。v2：寬 760／窄 400 兩套幾何，右邊界依最長標籤估寬（en 不再出框）。
  */
+import { tx } from '../../i18n/overlay';
 import {
   scaleLinear,
   niceTicks,
@@ -230,7 +231,10 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
   }
   {
     legend && (
-      <ul class="bg-legend-list" aria-label={zh ? '圖例' : 'Legend'}>
+      <ul
+        class="bg-legend-list"
+        aria-label={zh ? '圖例' : tx('Legend', lang, '圖例')}
+      >
         {cats.map((c, ci) => (
           <li>
             <span class={`bg-swatch ${c.cls}`} aria-hidden="true" />
@@ -249,18 +253,18 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
   {
     source && (
       <figcaption class="bg-chart-src">
-        {zh ? '來源：' : 'Source: '}
+        {zh ? '來源：' : tx('Source: ', lang, '來源：')}
         {source}
       </figcaption>
     )
   }
   <details class="bg-table">
-    <summary>{zh ? '資料表' : 'Data table'}</summary>
+    <summary>{zh ? '資料表' : tx('Data table', lang, '資料表')}</summary>
     <div class="bg-table-wrap">
       <table>
         <thead>
           <tr>
-            <th>{zh ? '類別' : 'Category'}</th>
+            <th>{zh ? '類別' : tx('Category', lang, '類別')}</th>
             {years.map((yr) => <th class="num">{yr}</th>)}
           </tr>
         </thead>
@@ -279,7 +283,7 @@ const variants = CHART_WIDTHS.map((c) => layout(c.W, c.key === 'narrow'));
             ))
           }
           <tr class="bg-total">
-            <td>{zh ? '合計' : 'Total'}</td>
+            <td>{zh ? '合計' : tx('Total', lang, '合計')}</td>
             {
               totals.map((t) => (
                 <td class="num">

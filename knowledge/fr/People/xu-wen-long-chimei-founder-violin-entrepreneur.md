@@ -30,7 +30,7 @@ translatedAt: '2026-11-27T02:24:49.918893+00:00'
 
 # Xu Wenlong : Tainan 1928, fondateur de Chi Mei Industry en 1959 et du musée abritant la plus grande collection de violons au monde
 
-> **En 30 secondes :** Xu Wenlong est né le 25 février 1928 à Tainan et est décédé le 18 novembre 2023, à l'âge de 95 ans.[^1] En octobre 1959, il fonde Chi Mei Industry avec un capital de 2 millions, produisant initialement des matières premières plastiques.[^2] À partir de 1990, il acquiert systématiquement des violons anciens, accumulant au total 1 362 instruments, un record mondial pour une collection privée.[^3] Le 1er janvier 2015, le musée Chi Mei ouvre officiellement ses portes dans le parc métropolitain de Tainan.[^4] Le musée avait initialement annoncé une entrée gratuite pour le public (politique actuelle P0⚠️ consulter le site officiel pour confirmation).
+> **En 30 secondes :** Xu Wenlong est né le 25 février 1928 à Tainan et est décédé le 18 novembre 2023, à l'âge de 95 ans.[^1] En octobre 1959, il fonde Chi Mei Industry avec un capital de 2 millions, produisant initialement des matières premières plastiques.[^2] À partir de 1990, il acquiert systématiquement des violons anciens, accumulant au total 1 362 instruments, un record mondial pour une collection privée.[^3] Le 1er janvier 2015, le musée Chi Mei ouvre officiellement ses portes dans le parc métropolitain de Tainan.[^4] Le musée avait initialement annoncé une entrée gratuite pour le public.
 
 ## L'enfance à Tainan et la croissance durant la période coloniale japonaise
 
@@ -72,7 +72,7 @@ Il insiste également sur le fait qu'en affaires, il faut « savoir partager les
 
 Le 1er janvier 2015, le musée Chi Mei ouvre officiellement ses portes dans le parc métropolitain de Tainan.[^4] Le bâtiment du musée, de style palais européen, s'étend sur trois hectares et abrite des collections de peintures occidentales (reproductions), de sculptures, d'armes anciennes et de violons.
 
-Le musée avait initialement annoncé une entrée gratuite pour le public (politique actuelle P0⚠️ consulter le [site officiel du musée Chi Mei](https://www.chimeimuseum.org) pour confirmation). La vision de Xu Wenlong en créant ce musée était de permettre aux enfants de tous les coins de Taïwan d'accéder à l'art occidental de haut niveau, et non d'en faire un lieu réservé aux riches.[^4]
+Le musée avait initialement annoncé une entrée gratuite pour le public. La vision de Xu Wenlong en créant ce musée était de permettre aux enfants de tous les coins de Taïwan d'accéder à l'art occidental de haut niveau, et non d'en faire un lieu réservé aux riches.[^4]
 
 ## Le décès à 95 ans et les deux héritages
 

@@ -243,7 +243,7 @@ Se você quer ver a cultura contemporânea de Nova Taipei, não vá para Banqiao
 
 A praia de Fuliong está no canto nordeste de Gongliao, em Nova Taipei, adjacente ao Oceano Pacífico. "O primeiro Festival Internacional de Música Oceânica foi realizado na Praia de Fuliong, no distrito de Gongliao, no antigo condado de Taipé, em 15 de julho de 2000, e durou apenas um dia, com cerca de 8.000 participantes" [^31]. Este foi o ponto de partida para o que se tornaria o "Festival Internacional de Música Oceânica de Gongliao", um dos eventos anuais mais importantes da música independente em Taiwan.
 
-⚠️ O ano correto de início deste festival é 2000 (o registro Stage 0 no Taiwan.md era 1999, e foi corrigido aqui).
+⚠️ O ano correto de início deste festival é 2000.
 
 "O Festival de Música Oceânica foi iniciado pela colaboração entre o governo do antigo condado de Taipé e a empresa independente de produção musical underground, Jiadou Music; os principais catalisadores dos eventos foram Zhang Sishisan, proprietário da Jiadou Music, e Liao Zhijian, diretor da redação do antigo condado de Taipé na época" [^31]. "Hohaiyan (吼海洋) vem da língua Amis, um dos povos indígenas de Taiwan, e é uma onomatopeia relacionada às ondas" [^31]. O nome do festival é, em si, um eixo indígena.
 

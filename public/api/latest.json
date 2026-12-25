@@ -1,280 +1,325 @@
 {
-  "_generated": "2026-12-23T22:04:53.197Z",
+  "_generated": "2026-12-24T22:06:58.842Z",
   "perLang": 30,
   "byLang": {
     "zh-TW": [
       {
-        "title": "金城武：警察 223、諸葛亮，和池上那棵跟了他名字的樹",
-        "desc": "金城武 1973 年在台灣出生長大，從汽水廣告和唱片起步，後來成了《重慶森林》的警察 223 和《赤壁》的諸葛亮。他說公司有人問能不能別叫他寫歌，王家衛一天只給他一張紙，做電玩《鬼武者》時他動手重做自己的部分，連池上農家種來拴牛的一棵茄苳，也被大家叫成他的名字。談起「金城武」這三個字，他說那是大家做出來的一個形象。",
+        "title": "影幕後的守門人：從「電影檢查」到「五級分流」的台灣分級演進",
+        "desc": "台灣分級制度是從戒嚴時期的「內容審查」轉向民主時代「兒少保護」的歷史縮影。從 1983 年廢除《電影檢查法》、1993 年《侏羅紀公園》催生保護級，到 2026 年全面接軌五級制，本文記錄這場關於觀影權利與社會責任的長期進化。",
+        "category": "society",
+        "href": "/society/%E5%8F%B0%E7%81%A3%E9%9B%BB%E8%A6%96%E5%88%86%E7%B4%9A%E5%88%B6%E5%BA%A6",
+        "date": "2026-12-25T05:40:13+08:00",
+        "readingTime": 15,
+        "image": "/article-images/society/ncc-jinan-road-office-2013.webp"
+      },
+      {
+        "title": "台灣音樂祭文化：一座島嶼為什麼需要這麼多場戶外派對",
+        "desc": "一年超過 50 場的集體儀式，台灣音樂祭始於 1995 年兩個美國人在墾丁辦的春天吶喊，2000 年政府接棒在福隆辦海洋音樂祭，2006 年閃靈主唱林昶佐在高雄創大港開唱。3.6 萬平方公里的島，這種密度全世界都算異常，靠解嚴後的文化能量、城市認同與獨立音樂生態。2019 年春吶謝幕、高中生辦的覺醒音樂祭破產、大港停辦，疫情後新祭反而更多：辦祭的衝動不是商業計算，而是年輕人在戶外確認自己活著。",
+        "category": "music",
+        "href": "/music/%E5%8F%B0%E7%81%A3%E9%9F%B3%E6%A8%82%E7%A5%AD%E6%96%87%E5%8C%96",
+        "date": "2026-12-25T05:37:28+08:00",
+        "readingTime": 10,
+        "image": "/article-images/music/megaport-festival-main-stage-2025.webp"
+      },
+      {
+        "title": "明華園：1929台南創立，四代陳家的歌仔戲帝國",
+        "desc": "台南廟埕出發的歌仔戲班，1929年由陳明吉創立，1962年遷至屏東潮州。第二代陳勝福在電視與電影的衝擊下反向操作，堅持現場演出，引進燈光、舞台機關、空中飛人與水幕投影，以《濟公活佛》系列創造萬人劇場規格，1982年首登國父紀念館，1990年進入國家劇院。旗下天、地、玄、黃、日、月、星、辰八個子團由家族四代共同經營，2024年《散戲》第四度巡演，迎接創團95周年。",
         "category": "people",
-        "href": "/people/%E9%87%91%E5%9F%8E%E6%AD%A6",
-        "date": "2026-12-23T19:02:08+08:00",
-        "readingTime": 14,
-        "image": "/article-images/people/takeshi-kaneshiro-busan-2011.webp"
+        "href": "/people/%E6%98%8E%E8%8F%AF%E5%9C%92",
+        "date": "2026-12-25T05:36:16+08:00",
+        "readingTime": 7,
+        "image": "/article-images/people/ming-hwa-yuan-xing-troupe-2018.webp"
       },
       {
-        "title": "聖嬰與台灣的冬天：魚怕那四天冷，荔枝等那一週冷",
-        "desc": "2026 年 12 月大雪節氣，台北量到 31.1 度，有網友問冬天是不是自動跳過了。攤開 1951 年以來九個強聖嬰冬天，扣掉長期暖化後平均只暖約 0.3 度，六個偏暖、三個偏冷。強聖嬰的冬天只比平常多暖一點點。養殖戶怕魚塭突然冷的那四天，果農等荔枝開花前連續冷的那一週，光看聖嬰有多強，這兩件事都答不出來。",
-        "category": "nature",
-        "href": "/nature/%E8%81%96%E5%AC%B0%E8%88%87%E5%8F%B0%E7%81%A3%E7%9A%84%E5%86%AC%E5%A4%A9",
-        "date": "2026-12-23T18:57:48+08:00",
+        "title": "竹筒飯：在火堆中與燃點博弈的獵人便當",
+        "desc": "竹筒飯並非單純的「容器料理」，而是一場精確的「水火博弈」。利用水在 100°C 沸騰的物理特性，讓易燃的竹管在火堆中支撐兩小時而不化為灰燼，這項源自狩獵文化的智慧，如今成為台灣原民食藝的代表。",
+        "category": "food",
+        "href": "/food/%E7%AB%B9%E7%AD%92%E9%A3%AF",
+        "date": "2026-12-25T05:35:40+08:00",
+        "readingTime": 8,
+        "image": "/article-images/food/bamboo-tube-rice-wulai-2023.webp"
+      },
+      {
+        "title": "台灣散文",
+        "desc": "1954 年琦君出版第一本散文集《琴心》，專寫母親做的菜、鄰居的閒談與童年的零食，證明小事也能承載深刻的情感與文化記憶。此後林海音、林文月、張曉風到簡媜，女性作家主導了這個最貼近日常生活的文學形式。生活書寫之外，還有劉克襄、吳明益的自然書寫與焦桐、蔡珠兒的飲食文學；書信日記般的親和性與副刊文化的提攜，是這場性別翻轉的深層原因。",
+        "category": "art",
+        "href": "/art/%E5%8F%B0%E7%81%A3%E6%95%A3%E6%96%87",
+        "date": "2026-12-25T05:33:57+08:00",
+        "readingTime": 8,
+        "image": "/article-images/art/chien-chen-taipei-book-exhibition-2008.webp"
+      },
+      {
+        "title": "國際移工：87 萬人的「大客廳」與跨越海洋的生存拉鋸",
+        "desc": "截至 2026 年 3 月，在台移工已達 87.3 萬人，加上失聯者總數接近百萬，佔台灣常住人口逾 5%。本文深度解析印尼、越南、菲律賓、泰國四國勞動力特色，探討移工大遊行對「廢除工作年限」的訴求，並平衡呈現 2026 年印度移工引進計畫背後的民意焦慮、在野黨監督與政府的「條件式」引進立場。",
+        "category": "society",
+        "href": "/society/%E7%A7%BB%E5%B7%A5",
+        "date": "2026-12-25T05:33:56+08:00",
+        "readingTime": 30,
+        "image": "/article-images/society/migrant-workers-taipei-station-hall-2014.webp"
+      },
+      {
+        "title": "飯糰：從晨間的「安眠藥」到歐美爆紅的「台灣版捲餅」",
+        "desc": "從清代糯米食文化到江南粢飯的跨海演變，台式飯糰以其獨特的「老油條」與「手捏工法」成為台灣早餐的靈魂。本文深度解析其歷史前傳、製作工藝、現代創新口味及引發國際熱議的「暈碳文化」。",
+        "category": "food",
+        "href": "/food/%E9%A3%AF%E7%B3%B0",
+        "date": "2026-12-25T05:31:59+08:00",
+        "readingTime": 15,
+        "image": "/article-images/food/taiwanese-fantuan-pork-floss-sydney-2009.webp"
+      },
+      {
+        "title": "徐巧芯：從早餐店女兒到「8000 億軍購」立委的流量年輕化",
+        "desc": "台北市第七選區立法委員徐巧芯，1989 年 11 月 18 日生於信義區一間全年無休的西式早餐店，原名徐美鳳，因璩美鳳光碟事件改名。2013 年 11 月 13 日，24 歲的她坐進國民黨第十九屆中常委最年輕的那張椅子；2024 年 1 月 13 日以 89,727 票擊敗許淑華當選立委。2025 年 7 月 26 日罷免案同意 62,633 票達門檻仍被否決；2026 年 4 月 27 日軍購協商拋出 8000 億版本，與黨中央的 3800 億加 N 對撞，季麟連點名不要做親痛仇快的事。共諜烏龍、IPEF 與援烏密件三案，逐一拆解這條流量年輕化的路徑。",
+        "category": "people",
+        "href": "/people/%E5%BE%90%E5%B7%A7%E8%8A%AF",
+        "date": "2026-12-25T05:28:38+08:00",
         "readingTime": 12,
-        "image": "/article-images/nature/el-nino-sea-level-20261012-nasa.webp"
+        "image": "/article-images/people/hsu-chiao-hsin-rally-2025-04-18.webp"
       },
       {
-        "title": "海底電纜：矽盾頂上看得到，命脈底下看不見",
-        "desc": "2023 年 2 月馬祖兩條海底電纜在六天內接連斷掉，連江縣陷入約 50 天的網路黑暗期，民進黨連江縣黨部主委李問形容「Line 上一則文字訊息，要 15 到 20 分鐘才傳得出去」。台灣 99% 對外網路流量靠海底電纜，國際海纜過去集中在淡水、八里、頭城、枋山登陸，近年多了台東大武。台積電的潔淨室是矽盾頂上的英雄鏡頭，海纜是底下沒人拍照的工程師敘事——它們可以在不開一槍的情況下，把 2,300 萬人從世界拔除。",
-        "category": "technology",
-        "href": "/technology/%E6%B5%B7%E5%BA%95%E9%9B%BB%E7%BA%9C",
-        "date": "2026-12-23T18:53:40+08:00",
+        "title": "楊傳廣：台東部落、羅馬銀牌，9121分世界紀錄的亞洲鐵人",
+        "desc": "台灣第一位奧運獎牌得主，1933 年生於台東馬蘭阿美族部落，就讀台東師專與台灣師範學院，1957 年赴美進入 UCLA 訓練。1960 年羅馬奧運十項全能以 8334 分拿下銀牌，與 Rafer Johnson 的金牌僅差 58 分；1963 年以 9121 分刷新世界紀錄，撐竿跳 4.83 米的成績迫使國際田聯修改計分標準。退役後返台投入體育教育，2007 年在美國加州中風過世，享壽 73 歲；2025 年文化部將羅馬銀牌指定為台灣第一個體育類國寶。",
+        "category": "people",
+        "href": "/people/%E6%A5%8A%E5%82%B3%E5%BB%A3",
+        "date": "2026-12-25T05:28:38+08:00",
+        "readingTime": 7,
+        "image": "/article-images/people/yang-chuan-kwang-ucla-1960.webp"
+      },
+      {
+        "title": "一個教師的誕生：台灣師資培育制度的四十年改革與塌縮",
+        "desc": "1994 年立法院通過《師資培育法》，把「師範體系一條龍」改成「開放多元師培」，當時被視為台灣教育史的進步里程碑。三十年後的數字很冷靜：原本 9 所教育大學被整併到只剩 3 所、109 學年全台師資培育機構招生不足額史上最高、112-113 年教師檢定通過率跌到 52%（近年新低）、近半師培生把師培課當備胎、42% 的人在拿到教師證前就放棄了。一個國家花了三十年改革師資制度，結果是：想當老師的人變少、能留下來的人被訓練得跟現場越來越遠。",
+        "category": "society",
+        "href": "/society/%E4%B8%80%E5%80%8B%E6%95%99%E5%B8%AB%E7%9A%84%E8%AA%95%E7%94%9F%EF%BC%9A%E5%8F%B0%E7%81%A3%E5%B8%AB%E8%B3%87%E5%9F%B9%E8%82%B2%E5%88%B6%E5%BA%A6",
+        "date": "2026-12-25T05:27:17+08:00",
+        "readingTime": 13,
+        "image": "/article-images/society/ntnu-main-gate-2024.webp"
+      },
+      {
+        "title": "交工樂隊",
+        "desc": "1998年秋天，林生祥關掉淡水帳戶只剩57元返鄉美濃，和詩人鍾永豐一起為反水庫運動寫歌。1999年到2003年，交工樂隊以客家八音融合現代搖滾，兩張專輯紀錄了農村在全球化中的生存掙扎——嗩吶第一次站上了台灣搖滾舞台的中心。",
+        "category": "music",
+        "href": "/music/%E4%BA%A4%E5%B7%A5%E6%A8%82%E9%9A%8A",
+        "date": "2026-12-25T05:26:40+08:00",
+        "readingTime": "8min",
+        "image": "/article-images/music/lin-sheng-xiang-media-monopoly-protest-2012.webp"
+      },
+      {
+        "title": "林宥嘉：從 25 分滿分的〈Creep〉，到承認自己不需要完美的 17 年",
+        "desc": "《超級星光大道》第一屆冠軍，2007 年 20 歲從敗部復活、以 Radiohead 的〈Creep〉拿下 25 分滿分，用〈說謊〉〈浪費〉定義了一整代華語苦情歌，卻三度叩關金曲歌王落空。2018 年起被腸躁症逼停，八年才出下一張專輯；2024 年他在《王 Love, Lord》親任四位製作人之一，承認「過去的我很刁鑽，總希望拿出最好的表現」，並把夥伴的睡眠健康放進決策——17 年才學會的事，是不追著完美跑。",
+        "category": "people",
+        "href": "/people/%E6%9E%97%E5%AE%A5%E5%98%89",
+        "date": "2026-12-25T05:23:30+08:00",
+        "readingTime": 10,
+        "image": "/article-images/people/yoga-lin-press-event-2012.webp"
+      },
+      {
+        "title": "戴資穎",
+        "desc": "台灣首位羽球世界球后，1994年生於高雄前鎮，7歲持拍、12歲成為台灣最年輕的羽球甲組選手，2016年首度登上世界第一，2022年球后週數累積至214週，創下女單史上最長紀錄；生涯奪得32座世界巡迴賽冠軍與全英公開賽三冠，2021年東京奧運摘下銀牌，以變化多端的球路與超過73%的生涯勝率，重新定義台灣在國際羽壇的位置。",
+        "category": "people",
+        "href": "/people/%E6%88%B4%E8%B3%87%E7%A9%8E",
+        "date": "2026-12-25T05:23:17+08:00",
         "readingTime": null,
-        "image": ""
+        "image": "/article-images/people/tai-tzu-ying-taipei-open-final-2022.webp"
       },
       {
-        "title": "藍綠之外的四把尺：從一塊田到一張健保卡，台灣那些活過自己政治的政策",
-        "desc": "一個讀者厭倦了藍綠飯桌上的互罵，想記得真正對台灣好的事。於是我們找了七十年裡的十一個政策，從威權強徵農地的土地改革、解嚴、全民健保，到還在吵的同婚與前瞻，刻意不用藍綠的尺量，改用民生、民主、民權、主權四把尺。結論有點反直覺：活過自己黨派出身的政策，出生那天往往是吵得最兇的那一個。",
-        "category": "history",
-        "href": "/history/%E8%B7%A8%E9%BB%A8%E6%B4%BE%E7%9A%84%E5%A5%BD%E6%94%BF%E7%AD%96",
-        "date": "2026-12-23T18:45:11+08:00",
-        "readingTime": null,
-        "image": "/article-images/history/cross-party-freeway-no1-2015.webp"
-      },
-      {
-        "title": "新竹市：1733 年種竹為城的竹塹，1980 年長出台積電的搖籃",
-        "desc": "1733 年雍正十一年，淡水同知徐治民在四週遍植莿竹，圍出 1408 公尺的圓形土城。1829 年磚石城落成，東門迎曦門至今還站在護城河旁。247 年後，1980 年 12 月 15 日，蔣經國在距離迎曦門 5 公里的地方剪下台灣第一座科學園區的紅綵。1953 到 1974 年之間，黑蝙蝠中隊 148 人從這座風城起飛去偵察中國大陸，再也沒回來。45 萬人住的省轄市，撐起冷戰前線、北部最早建城、兩所頂尖大學、跟全球半導體 90% 高階晶片的起點。風城這個綽號很文學，但這座城裡所有產業都跟風有關。",
-        "category": "geography",
-        "href": "/geography/%E6%96%B0%E7%AB%B9%E5%B8%82",
-        "date": "2026-12-23T18:45:11+08:00",
-        "readingTime": 17,
-        "image": "/article-images/geography/hsinchu-east-gate-2015.webp"
-      },
-      {
-        "title": "半導體產業：從 RCA 技轉到氮化鎵與量子封裝的 50 年材料革命",
-        "desc": "1973 年工研院花 450 萬美元向美國 RCA 買下積體電路技術，派 19 位工程師赴美受訓，這筆學費成了台灣半導體王國的第一塊基石。1987 年張忠謀創立台積電，開創前所未見的純代工模式，四十年後 2 奈米在高雄量產領先全球，氮化鎵縮小你的快充頭，CoWoS 封裝撐起 NVIDIA 的 AI 晶片，下一個戰場已延伸到量子晶片與材料科學，但量子時代的代工站位，台灣還沒拿下。",
+        "title": "台灣的 AI 政策：樂器先到，法律八年後才來",
+        "desc": "2017 年 8 月，面對 AI 計畫花 50 億買機器的質疑，科技部長陳良基說培養音樂家以前要先有樂器。那台機器排到世界第 20 名，不到六年掉到第 106 名。行動計畫換了兩期，人才目標從一年 5,000 人改成千萬人，《人工智慧基本法》2025 年底才三讀。2026 年 12 月，政府又在台南沙崙動土，喊出 2GW 算力。",
         "category": "technology",
-        "href": "/technology/%E5%8D%8A%E5%B0%8E%E9%AB%94%E7%94%A2%E6%A5%AD",
-        "date": "2026-12-23T18:45:11+08:00",
+        "href": "/technology/AI%E7%99%BC%E5%B1%95",
+        "date": "2026-12-25T05:23:11+08:00",
+        "readingTime": 15,
+        "image": "/article-images/technology/nchc-cloud-compute-center-opening-2025.webp"
+      },
+      {
+        "title": "台灣動漫文化",
+        "desc": "1979 年 10 月，華視首播國語配音版《無敵鐵金剛》，日本動畫從此成為幾個世代的成長背景，《灌籃高手》《美少女戰士》是放學後的共同記憶。1999 年一群同好在台大辦起開拓動漫祭，至今超過 40 屆、每場吸引十多萬人次。「宅」從帶貶意的詞變成中性甚至正面的文化身份，同人誌則是風險最低的練習舞台：《返校》《還願》的創作團隊不少成員有同人創作背景，看似非主流的宅文化養出了創意產業的下一代人才。",
+        "category": "culture",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%8B%95%E6%BC%AB%E6%96%87%E5%8C%96",
+        "date": "2026-12-25T05:22:58+08:00",
+        "readingTime": 9,
+        "image": "/article-images/culture/fancy-frontier-8-ntu-sports-center-2006.webp"
+      },
+      {
+        "title": "魏如萱：從自然捲主唱「娃娃」到兩座金曲歌后，只想被聽見的二十年",
+        "desc": "從自然捲主唱「娃娃」到兩座金曲最佳國語女歌手，這位台東出生、由花蓮客家阿嬤撫養長大的歌手，2006年聲帶受傷後以Waa Wei之名單飛，2019年在〈彼個所在〉用台語、國語、英語、粵語四種語言悼念故友盧凱彤，2020年以《藏著並不等於遺忘》首奪金曲歌后，2024年底發行以珍珠在疼痛中形成為核心隱喻的《珍珠刑》，2025年再拿下第36屆金曲最佳國語女歌手，二十年走出一條讓聲音比臉更有名、讓作品比人格活得更久的路。",
+        "category": "people",
+        "href": "/people/%E9%AD%8F%E5%A6%82%E8%90%B1",
+        "date": "2026-12-25T05:22:45+08:00",
         "readingTime": 22,
-        "image": "/article-images/technology/silicon-vs-gan-charger-2025.webp"
+        "image": "/article-images/people/waa-wei-hide-seek-tour-2013.webp"
       },
       {
-        "title": "台灣人工智慧發展與未來策略：硬體入場券拿到了，下一場仗在哪",
-        "desc": "2024 年 10 月 8 日諾貝爾物理頒給 Hopfield 與 Hinton，隔天化學頒給 AlphaFold 三人。同年 5 月 29 日，黃仁勳在台北寧夏夜市跟張忠謀吃蚵仔煎。台灣製造了全球 90% 的 AI 伺服器、72% 的先進晶圓，卻在 42 年神經網路與 50 年蛋白質摺疊難題的解答裡缺席。從 PTT 創辦人杜奕瑾的 Taiwan AI Labs 到國科會押注的繁中 LLM 模型 TAIDE，這座島只當代工廠還夠嗎？",
-        "category": "technology",
-        "href": "/technology/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E7%99%BC%E5%B1%95%E8%88%87%E6%9C%AA%E4%BE%86%E7%AD%96%E7%95%A5",
-        "date": "2026-12-23T18:45:11+08:00",
-        "readingTime": 18,
-        "image": "/article-images/technology/alphafold-cbln1-structure-2025.webp"
-      },
-      {
-        "title": "台灣彩虹路：從街頭抗爭到「崴孟星球」的愛與平權",
-        "desc": "1986 年祁家威向立法院請願要求同性婚姻合法化；2000 年葉永鋕事件促成 2004 年《性別平等教育法》通過；2017 年司法院釋字第 748 號解釋宣告民法未保障同婚違憲，2019 年立法院三讀通過專法，台灣成為亞洲第一個同婚合法化國家。截至 2024 年底，全國同性伴侶結婚登記共計 3 萬 2,126 人，其中女性約 2 萬 2,330 人；2025 年行政院再通過《人工生殖法》修正草案送立法院審議。",
-        "category": "society",
-        "href": "/society/LGBTQ",
-        "date": "2026-12-23T18:45:11+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "台灣企業：台積電",
-        "desc": "52 歲離開德州儀器、55 歲創立台積電的張忠謀，前十八年逃過三次難、住過六個城市。三十八年後 2025 年 3 月 3 日，美國總統川普在白宮指著張忠謀的接班人魏哲家說：「他是這個房間裡最重要的男人。」2026 年第一季台積電單季營收 359 億美元。一座颱風頻繁、缺水缺電的島，蓋出全人類數位文明的心臟——但這顆心臟越大，這座島能否承擔它的代價，反而越說不清楚。",
-        "category": "economy",
-        "href": "/economy/%E5%8F%B0%E7%81%A3%E4%BC%81%E6%A5%AD%EF%BC%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB",
-        "date": "2026-12-23T18:45:11+08:00",
-        "readingTime": 14,
-        "image": "/article-images/economy/tsmc-fabs-hsinchu-2020.webp"
-      },
-      {
-        "title": "張忠謀：想當作家的學生，54 歲接下工研院",
-        "desc": "張忠謀少年時想當作家，後來在德州儀器管過全球半導體，54 歲才接下工研院院長。這篇從他打給福特的一通講價電話寫起，走過兩次落榜、離開德儀、工研院的改革、台積電由誰出錢與誰先想到代工的不同說法，以及 2009 年員工抗爭後他重新兼任執行長，最後寫到 93 歲完成的自傳下冊。",
+        "title": "林青霞",
+        "desc": "1954年出生、成長於眷村的她，1972年在西門町被星探楊琦遇見，經介紹試鏡後獲選主演瓊瑤原著《窗外》，以清純面貌成為瓊瑤電影時代的女神，與秦漢、秦祥林組成風靡整個華人世界的經典螢幕情侶，髮型與服裝都成為時尚指標；1992年再以紅衣飛舞的東方不敗一角寫下武俠銀幕經典，橫跨文藝與武俠兩個時代。",
         "category": "people",
-        "href": "/people/%E5%BC%B5%E5%BF%A0%E8%AC%80",
-        "date": "2026-12-23T14:46:43+08:00",
+        "href": "/people/%E6%9E%97%E9%9D%92%E9%9C%9E",
+        "date": "2026-12-25T05:20:48+08:00",
         "readingTime": null,
-        "image": "/article-images/people/morris-chang-2018-apec-portrait.webp"
+        "image": ""
       },
       {
-        "title": "台灣同婚與性別平權：祁家威被拒絕三十年，最後在證人欄簽了名",
-        "desc": "1986 年，祁家威點了二十杯果汁，在台北一家麥當勞說出自己是同性戀，也說要爭取同性婚姻。立法院、法務部、法院公證處、戶政事務所陸續拒絕他。2017 年，大法官在釋字第 748 號理由書裡回顧這些請求，宣告民法沒有保障同性二人結婚的部分違憲。隔年公投，七成二的有效票支持民法婚姻限定一男一女，立法院最後另立專法。登記開放那天，他替別人簽名作證。",
+        "title": "台灣電視產業史：從老三台到植劇場的溫柔革命",
+        "desc": "台灣電視 54 年產業史，是「誰有權力說故事」的變遷史：1962 年台視開播，省營、黨營、國營的老三台壟斷市場 30 年；1998 年公視開播，台灣第一個非商業公共媒體在 18 年長跑後誕生；2016 年王小棣聯合八位導演發起植劇場，收視率僅約 0.5%，卻在 2017 年金鐘獎入圍 24 項、奪下 5 獎，讓台劇走出偶像劇與鄉土劇框架。產業則歷經 2012 年關閉類比訊號與 OTT 衝擊，2021 年總營業額 1,625 億元——說故事的人換了三輪，舞台卻越來越難經營。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E9%9B%BB%E8%A6%96%E7%94%A2%E6%A5%AD%E5%8F%B2",
+        "date": "2026-12-25T05:20:20+08:00",
+        "readingTime": null,
+        "image": "/article-images/technology/ttv-building-taipei-2017.webp"
+      },
+      {
+        "title": "連穎：「一個女團該有的舞蹈水平」到 solo EP 的六年",
+        "desc": "台灣女團出身的唱跳歌手，從小學二年級學芭蕾、民俗與中國舞，高中轉向街舞。2020 年在選秀節目《菱格世代 DD52》對導師潘瑋柏說出「我要讓所有人知道，一個女團該有的舞蹈水平」，其後以亞軍隊伍風暴黑桃成員身分組成 HUR+ 出道，擔任主舞者。2025 年在團體持續活動的同時發行個人 EP《EZ》，走嘻哈與 R&B 路線並融入台語元素，成為台灣第一個團體與 solo 並行的女團成員。",
+        "category": "people",
+        "href": "/people/%E9%80%A3%E7%A9%8E",
+        "date": "2026-12-25T05:20:02+08:00",
+        "readingTime": 10,
+        "image": "/article-images/people/lien-ying-hur-2022.webp"
+      },
+      {
+        "title": "台南鐵路地下化：最後一間被拆的房子，屋主把樓梯蓋了回來",
+        "desc": "2026 年 10 月 16 日深夜，最後一班地面列車離開台南車站。同一晚，開元路上被拆掉三分之二的黃春香家，三十多人正在看南鐵紀錄片。八點二三公里的鐵軌走進地下，沿線 340 戶成為拆遷戶。這篇寫方案怎麼從原軌改成東移、地底挖出了什麼、搬進安置宅的人過得如何，以及一座樓梯從被拆掉到重新蓋好的五年。",
         "category": "society",
-        "href": "/society/%E5%8F%B0%E7%81%A3%E5%90%8C%E5%A9%9A%E8%88%87%E6%80%A7%E5%88%A5%E5%B9%B3%E6%AC%8A",
-        "date": "2026-12-23T14:00:54+08:00",
+        "href": "/society/%E5%8F%B0%E5%8D%97%E9%90%B5%E8%B7%AF%E5%9C%B0%E4%B8%8B%E5%8C%96",
+        "date": "2026-12-25T05:16:41+08:00",
         "readingTime": 17,
-        "image": "/article-images/society/same-sex-marriage-bill-rainbow-flag-2019.webp"
+        "image": "/article-images/society/tainan-railway-underground-exit-2-2026.webp"
       },
       {
-        "title": "從金馬獎到漢光演習：台灣男人的集體成年禮與生存演練",
-        "desc": "1945年至今，台灣兵役從三年縮短至四個月，又在2024年回歸一年制。這場涉及數百萬人的集體記憶，不僅是「么兩三四五六拐八勾洞」的口令，更是這座島嶼在灰色地帶下的生存張力。2027 年起，選上教召的後備軍人也從原則上每兩年受訓一次，改為連續四年、每年 14 天。",
-        "category": "society",
-        "href": "/society/%E7%95%B6%E5%85%B5",
-        "date": "2026-12-23T13:59:29+08:00",
+        "title": "桂綸鎂",
+        "desc": "文藝片女演員，淡江大學法國語文學系畢業，2002 年以易智言的《藍色大門》出道，2007 年主演周杰倫的《不能說的秘密》廣為人知，2012 年以《女朋友·男朋友》拿下第 49 屆金馬獎與第 55 屆亞太影展最佳女主角，再以獲柏林影展金熊獎的《白日焰火》走進國際影展，連續三年入圍金馬最佳女主角平楊惠姍紀錄，2020 年又以《腿》第四度入圍；戲外從反核四到無家者人權活動也不缺席。",
+        "category": "people",
+        "href": "/people/%E6%A1%82%E7%B6%B8%E9%8E%82",
+        "date": "2026-12-25T05:15:56+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/gwei-lun-mei-2014.webp"
+      },
+      {
+        "title": "台灣出國史：從「警總核准」到「世界通行」的島民跨境敘事",
+        "desc": "1979 年元旦，台灣發出第一本觀光護照。這不只是一張紙的發放，而是從戒嚴鎖國到國民外交的轉折，記錄了台灣人如何從「浪費外匯」的罪人變成世界旅人的故事。",
+        "category": "history",
+        "href": "/history/%E5%8F%B0%E7%81%A3%E5%87%BA%E5%9C%8B%E5%8F%B2",
+        "date": "2026-12-25T05:15:19+08:00",
+        "readingTime": 25,
+        "image": "/article-images/history/taoyuan-airport-terminal-1-departure-hall-2020.webp"
+      },
+      {
+        "title": "鬍鬚張：一碗被名廚罵出來的滷肉飯，賣上了四萬英呎高空",
+        "desc": "1960 年，木匠張炎泉在台北雙連派出所對面擺起「雙連魯肉飯」路邊攤，因忙到沒空刮鬍子被顧客喚作「鬍鬚張」。六十六年後，這碗滷肉飯登上華航機上餐、中央廚房通過三重國際食安認證，招牌小碗魯肉飯卻凍漲八年。一個被罵出來的品牌，如何與便利商店打仗？",
+        "category": "food",
+        "href": "/food/%E9%AC%8D%E9%AC%9A%E5%BC%B5",
+        "date": "2026-12-25T05:15:15+08:00",
         "readingTime": 12,
-        "image": ""
+        "image": "/article-images/food/formosa-chang-gourmet-culture-hall-ningxia-2020.webp"
       },
       {
-        "title": "北投溫泉街：1697 採硫到 2026 浴博，同一片山泉換了四代住民",
-        "desc": "1697 年郁永河來這片山採硫、跟凱達格蘭族交換硫土；1896 年大阪人平田源吾在現在的光明路 234 號蓋下台灣第一家溫泉旅館「天狗庵」；1913 年森山松之助設計的紅磚公共浴場開幕；1923 年裕仁皇太子來泡了一次；1967 年《時代》雜誌一張照片讓蔣中正氣炸；1979 年李登輝市長廢娼後酒家熄燈；1998 年荒廢的紅磚浴場變博物館。同一片冒煙的山泉，被外人發現過三次，被四代住民適應過。",
-        "category": "geography",
-        "href": "/geography/%E5%8C%97%E6%8A%95%E6%BA%AB%E6%B3%89%E8%A1%97",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 25,
-        "image": "/article-images/geography/beitou-hot-spring-museum-2020.webp"
+        "title": "台灣綜藝節目",
+        "desc": "1962 年《群星會》把歌廳搬進客廳，台灣綜藝從此不只負責逗樂，還開始造星、製造流行語，替家庭客廳發明共同話題。它曾在有線電視年代膨脹成華語世界的樣板，也在串流與短影音時代被迫從棚內秀場改寫成分眾平台上的新語言。",
+        "category": "culture",
+        "href": "/culture/%E5%8F%B0%E7%81%A3%E7%B6%9C%E8%97%9D",
+        "date": "2026-12-25T05:14:54+08:00",
+        "readingTime": 9,
+        "image": "/article-images/culture/taiwan-variety-1960s-living-room-tv-exhibit.webp"
       },
       {
-        "title": "台北 101：從「看門狗」到「金色的蛇」，一座地標的政經與風水豪賭",
-        "desc": "2002 年 3 月 31 日強震中，已建到 56 樓的工地起重機斷裂，奪走五名工人生命。台北 101 是台灣首件大型 BOT 案，高 508 公尺，2004 年落成後蟬聯世界最高建築六年；87 至 92 樓懸掛 660 噸調諧質量阻尼器，直徑 5.5 公尺，可減少晃動 30 至 40%。2014 年頂新擬售股給馬來西亞 IOI 集團遭政府反對而告吹。地上權經營使用期 70 年；2025 年獲 LEED v5 與 WELL v2 雙白金認證。2026 年 1 月 Alex Honnold 以 92 分鐘徒手攻頂。",
-        "category": "geography",
-        "href": "/geography/%E5%8F%B0%E5%8C%97101",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 25,
-        "image": ""
+        "title": "林郁婷：背起教練的那一晚之後，她等了十九個月才重回國際賽",
+        "desc": "2024年8月，林郁婷拿下台灣拳擊史上第一面奧運金牌，照慣例背起教練曾自強。她十四歲剛進隊時瘦小得差點被淘汰，轉到成人組後有兩年毫無勝績，東京奧運首輪出局，2023年世錦賽銅牌又被取消。巴黎之後，她有十九個月沒打國際賽。2026年她以60公斤級重返國際賽，衛冕亞運金牌，年底再贏一場年終總決賽。",
+        "category": "people",
+        "href": "/people/%E6%9E%97%E9%83%81%E5%A9%B7",
+        "date": "2026-12-25T05:14:32+08:00",
+        "readingTime": 14,
+        "image": "/article-images/people/lin-yu-ting-portrait.webp"
       },
       {
-        "title": "台灣地圖怎麼讀：從番薯到衛星的四百年",
-        "desc": "1554 年，一個葡萄牙製圖師在八張羊皮上畫出了一座叫「I. Fremosa」的模糊島嶼。他從沒踏上過這座島。四百七十年後，Google Maps 顯示的台灣長什麼樣，取決於你人在哪個國家——這不是技術問題，是政治。",
+        "title": "豬哥亮",
+        "desc": "劇團出身的台語綜藝主持人，14 歲離開高雄左營加入新劇團，31 歲在藍寶石大歌廳代班主持出道，與張菲、邢峰並稱「南豬北張中邢峰」，1980 年代以《豬哥亮歌廳秀》錄影帶紅遍全台。1993 年因賭債跑路，沉潛十年，2009 年一句「出國深造」復出，隔年以《豬哥會社》拿下金鐘獎綜藝節目主持人獎，晚年春節賀歲片連年破億。從錄影帶、金鐘獎到春節電影，三個時代都有人看。",
+        "category": "people",
+        "href": "/people/%E8%B1%AC%E5%93%A5%E4%BA%AE",
+        "date": "2026-12-25T05:13:46+08:00",
+        "readingTime": null,
+        "image": "/article-images/people/chu-ko-liang-stage-costumes-2017.webp"
+      },
+      {
+        "title": "侯孝賢",
+        "desc": "以長鏡頭與「客觀凝視」顛覆電影語法的台灣新電影大師，生於廣東梅縣、一歲遷居高雄鳳山眷村的客家人，1989年以《悲情城市》奪下台灣首座威尼斯金獅獎，1993年《戲夢人生》獲坎城評審團獎，1998年《海上花》全片以上海話拍攝，2015年再以《刺客聶隱娘》獲坎城最佳導演；其美學影響賈樟柯、是枝裕和等名導，2023年因阿茲海默症退休，為華語電影留下獨一無二的影像語言。",
+        "category": "people",
+        "href": "/people/%E4%BE%AF%E5%AD%9D%E8%B3%A2",
+        "date": "2026-12-25T05:13:27+08:00",
+        "readingTime": 15,
+        "image": "/article-images/people/hou-hsiao-hsien-cinematheque-francaise-2016.webp"
+      },
+      {
+        "title": "台灣搖滾樂發展史：從地下到主流的三十年",
+        "desc": "從地下出發的台灣搖滾，三十年間靠獨立廠牌開路：1987 年任將達接手水晶唱片，以台北新音樂節為地下音樂搭台；1989 年黑名單工作室《抓狂歌》讓台語搖滾登上主舞台，掀起新台語歌運動；1999 年出道的五月天把搖滾推進主流市場，2016 年草東沒有派對未簽主流廠牌便奪下金曲最佳新人與最佳樂團。台灣搖滾把西方形式接上本土語言與社會關懷，聽它就是聽台灣社會轉型的聲音記憶。",
+        "category": "music",
+        "href": "/music/%E5%8F%B0%E7%81%A3%E6%90%96%E6%BB%BE%E6%A8%82%E7%99%BC%E5%B1%95%E5%8F%B2",
+        "date": "2026-12-25T05:13:13+08:00",
+        "readingTime": 12,
+        "image": "/article-images/music/spring-scream-main-stage-2009.webp"
+      },
+      {
+        "title": "台灣災難醫療體系：醫療隊擠進埔里操場，中寮一開始沒有隊伍",
+        "desc": "1999 年 921 地震後，台大急診醫師石富元趕到南投，看見醫療隊擠進埔里國中操場，災情嚴重的中寮、東勢一開始卻沒有醫療隊過去。隔年台灣成立國家級災難醫療救護隊，之後又設六個區域應變中心，隊伍從六十到八十人縮到二十人左右。2024 年花蓮強震，第一支先遣小組在震後六十四分鐘派出。隊伍有了之後，八仙塵爆的指揮權、龍目島出隊時的調班、光復鄉志工的調度，仍先後出了問題。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A3%E7%81%BD%E9%9B%A3%E9%86%AB%E7%99%82%E9%AB%94%E7%B3%BB",
+        "date": "2026-12-25T05:11:36+08:00",
+        "readingTime": 14,
+        "image": "/article-images/technology/hualien-2024-uranus-building-rescue.webp"
+      },
+      {
+        "title": "台灣5G網路建設與數位轉型：訊號先鋪滿，用處慢慢找",
+        "desc": "2020 年 6 月 30 日，蔡英文在中華電信的 5G 啟用典禮上看了一台機器手臂。業者為頻譜付出 1,421.91 億元，政府再補助基地台，2022 年第一季電波人口涵蓋率就到 94.36%。六年後 5G 用戶約 1,240 萬，NCC 調查裡升級的頭號理由是換約優惠。工廠與衛生所一處一處把它接上去用，手機到 2026 年底才用得到不靠 4G 的 5G。",
+        "category": "technology",
+        "href": "/technology/%E5%8F%B0%E7%81%A35G%E7%B6%B2%E8%B7%AF%E5%BB%BA%E8%A8%AD%E8%88%87%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B",
+        "date": "2026-12-25T05:11:03+08:00",
+        "readingTime": 18,
+        "image": "/article-images/technology/cht-5g-launch-briefing-2020.webp"
+      }
+    ],
+    "en": [
+      {
+        "title": "How to Read the Taiwan Map: Four Hundred Years from Sweet Potato to Satellite",
+        "desc": "In 1554, a Portuguese cartographer drew a blurry island called 'I. Fremosa' across eight sheets of sheepskin. He never set foot there. Four hundred and seventy years later, what Google Maps shows you for Taiwan depends on which country you are in — this is not a technical question, it is a political one.",
         "category": "geography",
-        "href": "/geography/%E5%8F%B0%E7%81%A3%E5%9C%B0%E5%9C%96%E6%80%8E%E9%BA%BC%E8%AE%80",
-        "date": "2026-12-23T13:50:16+08:00",
+        "href": "/en/geography/how-to-read-the-taiwan-map",
+        "date": "2026-12-24T15:41:41+08:00",
         "readingTime": 10,
         "image": ""
       },
       {
-        "title": "台灣宗教信仰：在恐懼裡長出的信仰帝國",
-        "desc": "全世界廟宇密度最高、宗教自由排名亞洲第二的島嶼，民間並稱的兩大信仰——王爺與媽祖——歷史起源都跟瘟疫和死亡有關。從 17 世紀軍事移民帶神像渡黑水溝，到 2025 年自由度報告的 94 分；從 1953 一貫道被查禁、1987 解嚴第一個合法化，到四大佛教山頭跟長老教會在政教關係上各走各的路——台灣的信仰不在經文裡，在轉角的香火中。",
-        "category": "culture",
-        "href": "/culture/%E5%8F%B0%E7%81%A3%E5%AE%97%E6%95%99%E8%88%87%E5%AF%BA%E5%BB%9F%E6%96%87%E5%8C%96",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 22,
-        "image": "/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp"
-      },
-      {
-        "title": "天燈：1820 報平安的信號，2019 三百二十六公斤的山林垃圾，同一群平溪人扛兩個身分",
-        "desc": "1820 年代，胡氏家族在十分寮放出第一盞報平安的天燈。200 年後 2019 年元宵節，美國志工兩小時在平溪鐵道周邊撿了 326 公斤的天燈殘骸。一邊賺、一邊賠、一邊清 — 天燈協會理事長姓胡，房子被燒毀的受害者也姓胡，老街攤商 88 歲的蔡媽媽跟基隆河守護聯盟陳建志喝同一條溪的水。2025 年自治條例三讀通過，平溪人正在試節慶轉型的第四條路。",
-        "category": "culture",
-        "href": "/culture/%E5%A4%A9%E7%87%88",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 18,
-        "image": "/article-images/culture/pingxi-lantern-festival-2014.webp"
-      },
-      {
-        "title": "無名小站是什麼？從交大宿舍 BBS 到台灣最大部落格，為什麼 2013 年關站",
-        "desc": "無名小站（Wretch）是 1999 年六名交大資工系所學生架起的 BBS，2003 年開放網誌後長成台灣最大的部落格與相簿平台，彎彎等創作者從這裡被看見。2006 年底 Yahoo 奇摩宣布收購，2008 年登上台灣第一大網站，2013 年 12 月 26 日關站。這篇整理它的創立、收購、關站原因，以及相簿照片現在還找不找得回來。",
-        "category": "culture",
-        "href": "/culture/%E7%84%A1%E5%90%8D%E5%B0%8F%E7%AB%99",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": null,
-        "image": "/article-images/culture/wretch-downtime-notice-2005.webp"
-      },
-      {
-        "title": "台灣滷肉飯",
-        "desc": "從街頭小吃走向國民美食的滷肉飯，是台灣庶民飲食記憶的核心載體：北部叫滷肉飯、南部叫肉燥飯，做法刀工調味各有不同，一場關於名字的南北戰爭背後是料理工藝的分流。2011年米其林指南英文版誤寫為源自中國山東，台北市政府隨後推動正名。",
-        "category": "food",
-        "href": "/food/%E5%8F%B0%E7%81%A3%E6%BB%B7%E8%82%89%E9%A3%AF",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 8,
-        "image": "/images/food/braised-pork-rice.jpg"
-      },
-      {
-        "title": "台灣鹽酥雞",
-        "desc": "1975 年，一個餐廳經營失敗的台南人陳廷智在西門町擺起推車，用祖傳醃料炸雞塊。五十年後，鹽酥雞成了台灣少數不需要夜市、不需要店面、只靠一台推車和一鍋油就能存活的小吃——CNN 兩度將它列入台灣必吃清單，但它最正宗的吃法，永遠是半夜在路邊等那個紙袋。",
-        "category": "food",
-        "href": "/food/%E5%8F%B0%E7%81%A3%E9%B9%BD%E9%85%A5%E9%9B%9E",
-        "date": "2026-12-23T13:50:16+08:00",
+        "title": "Taiwanese Architecture",
+        "desc": "The dry-stone slab houses of the Paiwan and Rukai peoples can sway during earthquakes without collapsing; the Dutch rebuilt Fort San Domingo using bastion systems; Moriyama Matsunosuke left behind over twenty red-brick government buildings; Wang Da-hong laid the foundation for modern architecture with his Harvard training; Taipei 101 stands firm in a seismic zone thanks to its 660-ton tuned mass damper; and Huang Sheng-yuan builds wall-less public structures amidst the rice fields of Yilan. Over four hundred years, the construction wisdom of Indigenous peoples, the Dutch, the Japanese, and Han Chinese has collided on this island—a hybrid character once described by the Venice Architecture Biennale as \"insisting on locality within globalization.\"",
+        "category": "art",
+        "href": "/en/art/taiwanese-architecture",
+        "date": "2026-12-24T15:41:41+08:00",
         "readingTime": null,
         "image": ""
       },
       {
-        "title": "台灣山岳與登山文化",
-        "desc": "高山密度全球之冠，台灣面積不到瑞士的九成，卻塞進 268 座超過三千公尺的高山，玉山 3,952 公尺是東北亞最高峰。測量技師林文安選出台灣百岳，1972 年百岳俱樂部成立，「完百」成為登山者的終極成就；1950 年代起的入山管制鎖了近七十年，2019 年「向山致敬」政策才開放山林，翌年山難卻暴增到 454 件。從森丑之助的踏查、張博崴案後的搜救改革，到嘉明湖的承載上限，這座島還在慢慢學著跟山共存。",
-        "category": "nature",
-        "href": "/nature/%E5%8F%B0%E7%81%A3%E5%B1%B1%E5%B2%B3%E8%88%87%E7%99%BB%E5%B1%B1%E6%96%87%E5%8C%96",
-        "date": "2026-12-23T13:50:16+08:00",
+        "title": "Taiwan's Education System: Exams Changed Repeatedly, What Changed NTU's Gates Was a Quota Rule",
+        "desc": "A taxi driver in Sanxia changed his daughter's high school preference to the school closest to home. Three years later, she got into National Tsing Hua University through a new system where \"every high school gets the same small quota.\" Taiwan has repeatedly reformed school admissions, from the four institutions that introduced a joint entrance exam in 1954 to high school admission and the three university pathways: Star Recommendation, Application, and Placement. In exam-free high school admissions, Comprehensive Assessment Program results can help rank applicants when applications exceed the available places. This article walks through the current system to see which reform actually changed who walks through the school gates, and why cram schools still exist.",
+        "category": "lifestyle",
+        "href": "/en/lifestyle/taiwan-education-system",
+        "date": "2026-12-24T15:41:41+08:00",
         "readingTime": null,
-        "image": ""
+        "image": "/article-images/lifestyle/edu-geography-class-taiwan-1950.webp"
       },
       {
-        "title": "曹興誠：從晶圓梟雄到抗共護台的「八不居士」",
-        "desc": "1984 年向張忠謀提議晶圓代工卻被冷落，1995 年以「合資模式」挑戰台積電。這位曾推動「統一公投」的聯電創辦人，在經歷西進挫敗與香港變局後，於 2022 年豪擲 30 億台幣協助國防，完成從科技霸主到反共大將的驚人轉身。",
-        "category": "people",
-        "href": "/people/%E6%9B%B9%E8%88%88%E8%AA%A0",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "黃信介：唯一黨外立委到民進黨主席，信介仙出錢出力的一生",
-        "desc": "1928年黃信介生於台北大龍峒富裕家庭，本名黃金龍，1958年因景仰岸信介改名。1961年當選台北市議員，1969年當選立法委員，郭國基逝世後成為唯一黨外中央民代。1979年創辦美麗島雜誌任發行人，事件後被判刑14年，1987年假釋，1988年當選民進黨主席連任兩屆。1992年花蓮立委驗票翻盤，1999年病逝。四十年出錢出力，他是黨外運動的資源與人情中心。",
-        "category": "people",
-        "href": "/people/%E9%BB%83%E4%BF%A1%E4%BB%8B",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 16,
-        "image": "/article-images/people/huang-hsin-chieh-grand-hotel-2013.webp"
-      },
-      {
-        "title": "台北橋機車瀑布：鋼鐵洪流中的庶民動能與城市美學",
-        "desc": "雙北跨河通勤地景，清晨尖峰時，數萬輛機車從三重沿台北橋高架引道湧向台北市大同區，形成「機車瀑布」。1990 年代車道與高架引道擴建後，匯集車流與坡道視角造就奇景；背後則是全台登記機車超過 1,400 萬輛、雙北房價落差，以及工作集中台北市中心的跨河日常。這道鋼鐵洪流既展現基層通勤的秩序與韌性，也留下難題：綠色轉型與人本交通推進時，如何守住勞動者低成本移動的權利。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E5%8C%97%E6%A9%8B%E6%A9%9F%E8%BB%8A%E7%80%91%E5%B8%83",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "台灣交通系統：一座島嶼怎麼把自己壓縮成 90 分鐘",
-        "desc": "1946 年台灣一夜之間從左駕變右駕。中央山脈縱貫南北，把 36,000 平方公里的島切成東西兩半。六十年後高鐵把 394 公里壓成 90 分鐘，雪山隧道把宜蘭從 2 小時車程縮成 40 分鐘。再十年後，一千四百萬輛機車塞滿了每一個路口。這座島嶼的交通故事，就是它的身份故事。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E4%BA%A4%E9%80%9A%E7%B3%BB%E7%B5%B1",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 16,
-        "image": "/article-images/lifestyle/thsr-700t-baguashan-2013.webp"
-      },
-      {
-        "title": "台灣垃圾車文化：當世界名曲變成公民社會的集體召喚",
-        "desc": "從貝多芬的《給愛麗絲》到巴達澤夫斯卡的《少女的祈禱》，台灣街頭響起的垃圾車旋律不只是清運信號，更是一場歷時半世紀、塑造全球罕見高回收率與獨特鄰里凝結力的社會行為實驗。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E5%9E%83%E5%9C%BE%E8%BB%8A%E9%9F%B3%E6%A8%82",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 18,
-        "image": ""
-      },
-      {
-        "title": "台灣騎樓文化與街景",
-        "desc": "台灣騎樓又叫亭仔腳，清代街屋就有，1900年日治時期寫進建築法規後普及全島：二樓突出、一樓開放的設計創造了半公共空間，容納攤販、機車停車與鄰里社交多重功能。下雨天躲雨、放學買雞排、夏夜在騎樓聊天——這條遮風避雨的廊道，承載台灣人共同的生活記憶。",
-        "category": "lifestyle",
-        "href": "/lifestyle/%E5%8F%B0%E7%81%A3%E9%A8%8E%E6%A8%93%E6%96%87%E5%8C%96%E8%88%87%E8%A1%97%E6%99%AF",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "2026 九合一選舉：在 AI 認知作戰時代的民主基礎建設壓力測試",
-        "desc": "2026 年 11 月 28 日，全台 22 縣市選出九種職位。民進黨拿下 10 縣市，較 2022 年多 5 席，翻轉宜蘭、新竹縣、台中、雲林、彰化與嘉義市；國民黨守住北北基桃，多拿下澎湖、金門，共 11 縣市；無黨籍高虹安連任新竹市。直轄市長投票率 65.04%，台北市 72.14% 全國最高，六都藍綠各 3 席。這篇記錄選前的制度壓力測試，並補上開票結果、政黨得票與選後版圖與議員席次。",
+        "title": "2026 Nine-in-One Elections: A Stress Test for Democratic Infrastructure in the Era of AI Cognitive Warfare",
+        "desc": "On November 28, 2026, all 22 counties and cities across Taiwan elected nine types of positions. The DPP won 10 counties and cities, 5 more than in 2022, flipping Yilan, Hsinchu County, Taichung, Yunlin, Changhua, and Chiayi City; the KMT held onto the \"Northern Four\" (Taipei, New Taipei, Keelung, Taoyuan) and additionally won Penghu and Kinmen, totaling 11 counties and cities; independent Kao Hung-an was re-elected as Hsinchu City mayor. Voter turnout for special municipality mayors was 65.04%, with Taipei City at 72.14% the highest nationwide; the six special municipalities were split 3-3 between the Blue and Green camps. This article records the pre-election institutional stress test and supplements the vote results, party votes, post-election map, and council seats.",
         "category": "politics",
-        "href": "/politics/2026%20%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89",
-        "date": "2026-12-23T13:50:16+08:00",
+        "href": "/en/politics/2026-local-elections-taiwan",
+        "date": "2026-12-24T09:23:42+08:00",
         "readingTime": 18,
         "image": ""
       },
       {
-        "title": "九合一選舉是什麼？九種職位、四次升格、三十年的地方自治演化史",
-        "desc": "九合一選舉是九種地方公職同一天投票：直轄市長、直轄市議員、縣市長、縣市議員、鄉鎮市長、鄉鎮市民代表、山地原住民區長、區民代表與村里長，任期都是四年。2026 年投票日是 11 月 28 日週六，上午八點開放，投票時間以中選會公告為準。這個格局 2014 年才成形，是北高、五都、桃園升格與直轄市長民選累積三十年的結果。",
-        "category": "politics",
-        "href": "/politics/%E4%B9%9D%E5%90%88%E4%B8%80%E9%81%B8%E8%88%89%E6%98%AF%E4%BB%80%E9%BA%BC",
-        "date": "2026-12-23T13:50:16+08:00",
-        "readingTime": 13,
-        "image": ""
+        "title": "Taiwanese Pattern Tiles: From Japanese Bathrooms to Taiwanese Roof Ridges",
+        "desc": "In 2025, workers rescued eight painted tile panels from an old house in Kaohsiung. In colonial-era Japan, glazed pattern tiles lined bathrooms and bathhouses. In the Taiwanese settlements Kenji Horigome surveyed, newly prosperous families set them high on their houses. As old houses come down, saving the tiles depends on the people who own them.",
+        "category": "culture",
+        "href": "/en/culture/taiwan-flower-tiles",
+        "date": "2026-12-23T11:27:39+08:00",
+        "readingTime": 14,
+        "image": "/article-images/culture/chiayi-old-house-roof-ridge-flower-tiles-2017.webp"
       },
-      {
-        "title": "台灣氣候危機與淨零轉型：核三公投沒過那天，物理上限的選擇才剛開始",
-        "desc": "2025 年 8 月 23 日核三延役公投：434 萬同意票、74% 贊成，投票率 29.53% 沒過門檻；隔天賴清德開出「核安無虞、核廢有解、社會共識」三原則，七個月後台電把延役申請送進核安會，最快 2028 年重啟。這座 98% 能源仰賴進口的島嶼許諾投入 9 兆台幣達成 2050 淨零，但地熱距 2030 目標差 27 倍，蘭嶼 97,672 桶核廢料遷場承諾跳票四次，台灣百年升溫 1.6°C。民主投票否決一件事、行政部門同時推進它，能源題是物理上限題。",
-        "category": "nature",
-        "href": "/nature/%E5%8F%B0%E7%81%A3%E6%B0%A3%E5%80%99%E5%8D%B1%E6%A9%9F%E8%88%87%E6%B7%A8%E9%9B%B6%E8%BD%89%E5%9E%8B",
-        "date": "2026-12-23T13:49:13+08:00",
-        "readingTime": 26,
-        "image": "/article-images/nature/maanshan-nuclear-plant-nan-wan-2014.webp"
-      }
-    ],
-    "en": [
       {
         "title": "Red Candle Games: A Taiwan Story That No Charm Could Stop",
         "desc": "In 2017, six Taiwanese people made a White Terror horror game that hit Steam's global bestseller list in its first week. In 2019, the follow-up Devotion was completely banned from China over a paper charm, vanishing from Steam to this day. In 2024, they released the Taoist-punk action game Nine Sols, sold 800,000 copies, and won Sony's indie game award. Red Candle's story: the banned come back through their work.",
@@ -499,51 +544,6 @@
         "date": "2026-12-12T14:44:21+08:00",
         "readingTime": 10,
         "image": ""
-      },
-      {
-        "title": "Indigo Dyeing: Two Centuries Later, Cultivating the Same Strobilanthes cusia",
-        "desc": "In August 1999, Chen Ching-lin guided the Sanxia Dye Workshop in producing the first blue scarf in over seventy years. From a major Qing-era export to just ten remaining households by 1940, this craft requiring patience for living bacteria now yields distinct answers in Sanxia, Miaoli, Taiping, and Chingliao: Is the goal of revival to restore a living vat of color, or to build a sellable brand?",
-        "category": "culture",
-        "href": "/en/culture/taiwan-indigo-dyeing",
-        "date": "2026-12-12T11:25:38+08:00",
-        "readingTime": null,
-        "image": "/article-images/culture/sanxia-indigo-tiedye-2020.webp"
-      },
-      {
-        "title": "Rat Infestations in Taipei: From the Governor-General's Plague Order of 1896 to the Hantavirus in Da'an District in 2026",
-        "desc": "On January 31, 2026, the CDC announced that a man in his 70s in Da'an District died from Hantavirus, the first case in Taiwan since 2001; two Norway rats captured near his residence tested positive for antibodies. Starting on the 1st of the same month, due to the first outbreak of African Swine Fever in Taichung in October 2025, pig farming using household food waste has been completely prohibited; Taipei's sanitation teams collect approximately 126 metric tons of household food waste daily, all of which is now diverted to composting or incineration. Meanwhile, the Ministry of Agriculture has gradually phased out the nationwide National Farmland Rat Control Week—a practice held for 40 years—since 2015 due to Black Kite poisoning.",
-        "category": "society",
-        "href": "/en/society/taipei-rat-problem",
-        "date": "2026-12-12T11:25:38+08:00",
-        "readingTime": 11,
-        "image": ""
-      },
-      {
-        "title": "Fort Zeelandia: A Castle with Four Names",
-        "desc": "In 1624, the Dutch rebuilt a fort at Dayuan in Tainan, first naming it Fort Oranje, then renaming it Fort Zeelandia two years later. In 1662, after a nine-month siege by Koxinga, Dutch Governor Coyett handed over the keys, and it became the Ming-Zheng royal capital. During the Qing era, walls were dismantled to build Eternal Golden Castle; in the Japanese era, the inner fortress was leveled; in 2022, the Ministry of Culture merged the remnants and renamed them the \"Fort Zeelandia Remains.\" Four names, four regimes.",
-        "category": "history",
-        "href": "/en/history/fort-zeelandia",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 9,
-        "image": "/article-images/history/fort-zeelandia-vingboons-1635.webp"
-      },
-      {
-        "title": "Sixteen Years of Spanish Rule in Northern Taiwan: Colonial Attempts from Heping Island to Tamsui",
-        "desc": "In May 1626, a Spanish fleet sailed north from Manila, landing at Keelung Harbor and establishing Fort San Salvador on Heping Island. Over sixteen years, they built Fort Santo Domingo in Tamsui, explored the Taipei Basin, and clashed with the Kavalan people, all while relying on Manila for supplies to maintain a garrison of 200–300 men. In August 1642, the Dutch captured Keelung, leading to the Spanish withdrawal from Taiwan, leaving behind only place names and fragments of castle walls.",
-        "category": "history",
-        "href": "/en/history/spanish-northern-taiwan-1626-1642",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 9,
-        "image": "/article-images/history/fort-santo-domingo-tamsui-2017.webp"
-      },
-      {
-        "title": "The Ten Major Construction Projects: A NT$200 Billion Gamble Backed by US$1 Billion in Foreign Reserves",
-        "desc": "In 1973, Taiwan held just US$1 billion in foreign exchange reserves, yet Chiang Ching-kuo announced an investment of approximately NT$300 billion in the Ten Major Construction Projects. This was not merely an economic pivot in response to the oil crisis and diplomatic isolation, but also a political narrative that repackaged blueprints inherited from Japanese colonial rule and transformed them into a source of national identity.",
-        "category": "history",
-        "href": "/en/history/ten-major-construction-projects",
-        "date": "2026-12-08T22:06:35+08:00",
-        "readingTime": 12,
-        "image": "/article-images/history/north-link-railway-opening-train-1980.webp"
       }
     ],
     "ja": [
@@ -820,6 +820,186 @@
     ],
     "ko": [
       {
+        "title": "타이완의 시장 인기 이름",
+        "desc": "내정부 전국 성명 통계 분석에 따르면 '숙분(淑芬)'이 31,879명으로 여성 시장 인기 이름 1위, '가호(家豪)'와 '숙분'이 10년 넘게 남녀 1위를 차지했으며, 1960~70년대 숙분·지명(志明), 1980~95년 아정(雅婷)·이군(怡君), 2010년 이후 승은(承恩)·영청(詠晴)·자청(子晴) 등 판타지 소설풍으로 변화, 2023년 첫 중복 글자 이름 통계에서 6만 명 이상, 2021년 3월 스시로 프로모션으로 331명이 '연어(鮭魚)'로 개명한 사건 등 수록.",
+        "category": "culture",
+        "href": "/ko/culture/common-taiwanese-names",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": 6,
+        "image": ""
+      },
+      {
+        "title": "어르신 인사 이미지: 연꽃과 부처님 뒤에 숨겨진 디지털 다정함과 정보 전장",
+        "desc": "어르신 인사 이미지는 대만 노년층이 디지털 격차를 넘어선 증거이자 소셜 플랫폼에서 정서를 교류하는 매개체이지만, 그 독특한 형식은 허위 정보 확산의 온상이 되기도 하며, 젊은 세대 사이에서는 고유한 밈(meme) 문화로 변모하기도 한다.",
+        "category": "culture",
+        "href": "/ko/culture/elder-greeting-images",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": 10,
+        "image": ""
+      },
+      {
+        "title": "중원절: 고독한 영혼을 위로하는 두려움에서 한 섬의 집단적 화해로",
+        "desc": "중원절은 대만에서 단순히 귀신에 대한 경외만이 아니라, 개척·갈등·민족 융합에 관한 생존 기록이기도 하다. 지룽의 피눈물 나는 화해에서 터우청의 극한의 창구까지, 이 제전은 대만인들이 어떻게 두려움을 사회의 평화 조약으로 전환시켰는지를 드러낸다.",
+        "category": "culture",
+        "href": "/ko/culture/ghost-festival-zhongyuan",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "자오베이 던지기(擲筊): 50%의 확률 뒤에 숨겨진 신의 목소리",
+        "desc": "인간과 신이 소통하는 민간 의식으로, 한 쌍의 반달 모양 자오베이(筊杯)가 성자오(聖筊)·샤오자오(笑筊)·인자오(陰筊)로 신도들에게 응답한다. 자이(嘉義)의 장인 황이쉰(黃奕薰)은 가시대나무(刺竹) 머리로 자오베이를 만드는 것을 고집하며, 채집·폭양(曝曬)·음건(陰乾)·재단까지 수년이 걸려 ‘유덕(留德)’의 뜻을 담는다. 자오베이의 무게 중심 때문에 평평한 면이 위로 향할 확률이 약간 높아 성자오가 나올 확률은 약 50%에서 52% 사이다. 핑둥(屏東) 구이라이 츠톈궁(歸來慈天宮) 2026년 자오베이 던지기 대회에서 연속 20번 성자오를 던져 NT$300만 상금에 도전했으나, 현재까지 최고 기록은 17개에 불과하다. 과학은 확률과 리자오(立筊)를 설명할 수 있지만, 신앙은 이사·결혼 등 선택의 순간에 느끼는 사람들의 불안을 받아 안으며, 맑고 깨끗한 맑게 떨어지는 소리가 앞으로 나아가도 된다는 긍정이 되게 한다.",
+        "category": "culture",
+        "href": "/ko/culture/jiaobei-divination-blocks",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "아기의 첫 한 달을 축하하는 만월(滿月) 풍습: '함리요'에서 만월 선물까지, 타이완 육아 문화의 백년 변천사",
+        "desc": "2026년 타이완의 만월 선물은 정교한 프랑스식 케이크와 공익 쿠키로 진화했으나, 그 이면에는 '독수리의 입에서 아이를 뺏어온다'는 긴박한 문화사가 숨겨져 있다. 삭발례, 조담(做膽), 친정의 두미례(頭尾禮)부터 신비로운 객가(客家)의 '함리요(喊利鷂)'를 거쳐 현대의 만월 선물 세트와 축의금 시세에 이르기까지, 만월은 타이완 사회가 새로운 생명에게 건네는 가장 부드러운 보호 계약이자 가족 중심에서 사교 중심으로 변화해 온 육아 문화의 백년 기록이다.",
+        "category": "culture",
+        "href": "/ko/culture/manyue-month-old-baby-celebration",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "대만의 과이과이(Guai Guai) 문화: 초록색 간식이 어떻게 IT 업계의 수호신이 되었나",
+        "desc": "전산실 안의 초록색 부적. 서버부터 ATM까지, 기기가 '말을 잘 듣도록' 초록색 과이과이 한 봉지가 놓여 있다. 이 풍습은 1998년 이전의 교통대학까지 거슬러 올라가며, 2003년 《중국시보》를 통해 공개적으로 기록되었다. 규칙은 엄격하다. 반드시 버터 코코넛 맛의 초록색 포장이어야 하며, 유통기한이 지나서는 안 되고, 절대 먹어서는 안 된다. 2009년 타오위안 공항의 출입국 관리 컴퓨터가 36시간 동안 다운되었을 때, 네티즌들은 업체 직원이 전산실의 과이과이를 먹어버렸기 때문이라고 비난하기도 했다. 2021년에는 BBC에서도 이를 전문적으로 보도했다. 엔지니어들의 신조는 \"만분의 일이라도 효과가 있다면 시도해 볼 가치가 있다\"이다. 컴퓨터의 원인 모를 고장이 해결되지 않는 한, 과이과이 신은 계속 존재할 것이다.",
+        "category": "culture",
+        "href": "/ko/culture/taiwan-kuaikuai-culture",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "대만의 해음(諧音) 금기 문화: 왜 '4'는 사회 전체가 층수를 건너뛰게 만드는가?",
+        "desc": "엘리베이터 버튼이 3층에서 바로 5층으로 넘어가는 현상, 웨이터가 손님 네 명을 '3+1명'이라고 부르는 것 등은 '4(sì)'와 '죽다(sǐ)'의 발음이 비슷하여 사회 전체가 이를 기피하기 때문입니다. 타오위안 구이산에 위치한 린커우 창겅 병원은 지명을 빌려 쓰고 있으며, 번호판 'AMG-8888'은 2017년 NT$889,000에 낙찰되었습니다. 결혼 축의금은 짝수를 선호하며 '4'와 '8'을 피하는 경향이 있습니다. 북부 사람들은 남부에 비해 '4'에 대한 민감도가 낮지만, 상업 시설에서는 공통적으로 이를 회피합니다. 층수부터 메뉴, 축의금 액수에 이르기까지 숫자는 단순한 수치를 넘어 희망과 두려움을 담는 매개체입니다.",
+        "category": "culture",
+        "href": "/ko/culture/taiwanese-homophone-taboos",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": null,
+        "image": ""
+      },
+      {
+        "title": "버블티",
+        "desc": "1987년 타이중 춘수당(Chun Shui Tang)의 점장 린슈후이가 아삼 밀크티에 타피오카 펄을 넣은 것이 버블티의 ‘탄생 신화’에 가장 가까운 이야기가 되었습니다. 반면 타이난 한림차관(Hanlin Tea Room)의 창업자 투종허는 1986년에 먼저 발명했다고 주장합니다. 두 업체는 10년 넘게 법적 분쟁을 벌였으나, 2019년 법원은 버블티가 특허 상품이 아니며 누구나 제조할 수 있다고 판결했습니다. 2022년 4월 기준 대만의 음료 전문점은 2만 6천 개에 달해 10년 사이 67.6% 성장했으며, 2024년 전 세계 버블티 시장 규모는 약 35억 달러(약 NT$1,120억)로 추산되며 2034년에는 60억~70억 달러까지 성장할 것으로 전망됩니다.",
+        "category": "food",
+        "href": "/ko/food/bubble-tea",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": null,
+        "image": "/article-images/food/classic-bubble-tea-2013.webp"
+      },
+      {
+        "title": "관재판: 꺼리는 이름에서 타이난의 일본식과 서양식이 섞인 진미로",
+        "desc": "1940년대 말, 타이난 사카리바에서 '계간판'이라는 간식이 등장했으며, 독특한 외형으로 인해 '관재판'이라 놀림받게 되었다. 쉬류이(許六一) 씨가 발명한 이 요리는 바삭하게 튀긴 토스트로 닭간과 크림 반죽을 감싸, 전후 물자 부족기의 영양 보급원이었을 뿐 아니라 CNN 보도를 타며 타이난 '일본식과 서양식이 섞인' 식문화의 국제적 명함이 되었다.",
+        "category": "food",
+        "href": "/ko/food/coffin-bread",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "차륜병(車輪餅) : 일제강점기 「이마가와야키(今川燒)」에서 만단(萬丹) 팥으로 이어진 대만 정체성의 궤적",
+        "desc": "2026년 일어난 「홍두병(紅豆餅) 논쟁」이 언어 정체성 갈등을 촉발했다. 에도시대에 기원을 두고 일제강점기에 전래된 고급 간식이 1960년대 핑둥(屏東) 만단에서 팥 재배에 성공한 후, 「이마가와야키」에서 대만 거리에서 가장 서민적인 동전 간식으로 거듭나기까지의 여정을 조명한다.",
+        "category": "food",
+        "href": "/ko/food/wheel-cakes-imagawayaki",
+        "date": "2026-12-24T09:23:24+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "어항은 출항지일 뿐: 대만 어업은 어떻게 시험선, 어시장, 그리고 기술 인력들에 의해 재구성되었는가",
+        "desc": "일제 식민지 시대의 수산 시험과 린하이완호, 바더즈이와 가오슝 어시장, 전후 기술 인력, 미원 원조의 원양 어업, 그리고 둥스이 어촌을 따라, 대만 어업이 항구, 냉장, 교육, 자금, 그리고 지역 생활 사이에서 어떻게 변형되었는지 추적한다.",
+        "category": "history",
+        "href": "/ko/history/taiwan-fishery-origins",
+        "date": "2026-12-23T23:37:01+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "타이완 여성운동: 계엄령 시대의 잡지에서 가정과 학교 법을改写한 역사로",
+        "desc": "1971년 루슈롄이 제시한 '새 여성주의', 1982년 리위안저 등이 창간한 《부성지식》, 1996년 펑완러 사건 이후의 야간 시위, 그리고 성평등교육법, 가정폭력방지법, 직장평등법으로 이어진 역사. 타이완 여성운동의 역사는 단순히 여성 할당제도를 확보하는 것을 넘어, 가사노동으로 치부되던 폭력, 돌봄, 노동을 하나하나 공공문제로 전환하고, 여성이 직장·가정·학교에서 제도적 구제 언어를 확보하도록 한 과정이다.",
+        "category": "history",
+        "href": "/ko/history/taiwan-womens-movement",
+        "date": "2026-12-23T23:37:01+08:00",
+        "readingTime": 12,
+        "image": "/article-images/history/taiwanese-female-student-japanese-era.webp"
+      },
+      {
+        "title": "지우펀: 광산이 사라진 후, 영화가 산촌의 이름을 다시 쓰다",
+        "desc": "90개의 장뇌 가마를 10개씩 한 단위로 부른 데서 유래한 지명. 1890년경 금맥 발견 후 수천 가구의 채굴 인구가 모였으나 1971년 채굴이 종료되었다. 543석 규모의 셩핑 극장은 광업 쇠퇴와 매체의 변화로 폐업했으나 2010년 기념 건축물로 지정되었다. 1989년 영화 <비정성시>가 계단, 안개, 찻집을 스크린에 담아내며 관광지로 변모했다.",
+        "category": "geography",
+        "href": "/ko/geography/jiufen",
+        "date": "2026-12-23T23:37:01+08:00",
+        "readingTime": 11,
+        "image": ""
+      },
+      {
+        "title": "두오미두오루오: '틀린 것 잡기'를 공공 퍼포먼스로, 웃음 뒤에는 누가 누구를 바로잡을 자격이 있는가",
+        "desc": "2024년 '일어 경찰'로 주목받은 8요화차(八曜和茶)日文 교정 영상, 2026년 황산료(黃山料) 작품 비평으로 확장. 도쿄의 언어·만화·사회문화 비평에서 성희롱 소송까지, 그의 노선은 단순한 독설이 아니라 '내가 어디가 틀렸는지 지적한다'는 것을 관객이 함께 참여하는 퍼포먼스로 전환하는 것이다.",
+        "category": "people",
+        "href": "/ko/people/domidoro",
+        "date": "2026-12-23T23:37:01+08:00",
+        "readingTime": 9,
+        "image": ""
+      },
+      {
+        "title": "전민건강보험: 대만 전역을 보호하는 의료의 기적",
+        "desc": "1995년 개시 이래 대만의 전민건강보험(NHI)은 높은 가입률, 낮은 행정 비용, 높은 의료 접근성으로 글로벌 공인 사회 복지 모범 사례가 되었다. 단일 보험자 제도와 디지털 기술의 통합을 통해 이 제도는 '병으로 인한 빈곤'이라는 사회적困境을 해소했을 뿐만 아니라, 디지털 의료와 공중보건 안전 분야에서 강력한 사회적 탄력성을 입증했다.",
+        "category": "lifestyle",
+        "href": "/ko/lifestyle/taiwan-national-health-insurance",
+        "date": "2026-12-23T23:37:01+08:00",
+        "readingTime": 25,
+        "image": ""
+      },
+      {
+        "title": "아니(亞泥) 신청산(新城山) 광산: 갱신 허가 취소 판결, 산 아래 마을은 여전히 안전 해답을 기다린다",
+        "desc": "1957년 광산권 획득, 1974년 채굴 개시, 2017년 20년 갱신 승인, 그러나 원주민 협의 동의 절차 미비로 2021년 최고행정법원이 갱신을 취소. 판결은 절차를 바꾸었으나 폭발을 즉시 멈추게 하지는 못했고, 2026년 환경영향평가(環評) 보완 시 안전, 토지 반환, 폐광 계획은 여전히 마을이 추적하는 과제이다.",
+        "category": "history",
+        "href": "/ko/history/asia-cement-xincheng-mine",
+        "date": "2026-12-23T19:32:25+08:00",
+        "readingTime": 12,
+        "image": ""
+      },
+      {
+        "title": "판난선: 두 도시를 지하에 봉합한 26.5km",
+        "desc": "1999년 12월 24일, 판난선은 먼저 시먼, 룽산사, 시정부를 연결했고, 이후 푼푸와 난강전람관까지 연장되었다. 23개 역, 26.5km 길이의 이 지하 노선은 판차오, 타이베이, 난강 간의 출퇴근 시간, 상업 흐름, 보행 경로 및 토지 상상을 바꾸었으며, 누가 인구를 수용하고 누가 변화를 감당하며, 마지막 500m가 어떻게 걸리는지에 대한 질문을 남겼다.",
+        "category": "geography",
+        "href": "/ko/geography/bannan-line",
+        "date": "2026-12-23T19:32:25+08:00",
+        "readingTime": 8,
+        "image": "/article-images/geography/taipei-mrt-c371-train.webp"
+      },
+      {
+        "title": "타이완 우표: 작은 종이 한 장이 어떻게 정권 교체의 섬 기억을 기록하는가",
+        "desc": "1888년 류명전(劉銘傳)이 타이베이에서 관영 우정 총국을 설립한 이후, 우표는 단순한 우편 요금 증명을 넘어 섬의 정권, 전쟁, 산업, 지역 생활의 이미지를 남겼다. 대룡표(大龍票)에서 타이완 역장봉(驛站封)까지, 동식물 및 원주민 문화 우표에 이르기까지, 이 작은 공간에 보존된 것은 완전한 진실이 아니라 각 시대가 사람들이 보도록 선택한 타이완의 모습이다.",
+        "category": "culture",
+        "href": "/ko/culture/taiwan-postage-stamps",
+        "date": "2026-12-23T19:32:25+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "맥도락: 타이베이역 앞에 먼저 등장했던 대만 햄버거 가게, 6년 뒤에야 원조를 만나다",
+        "desc": "1978년 7월 8일, 타이베이역 앞 힐튼 호텔 맞은편에 '맥도락(麥當樂)'이라는 이름의 미국식 패스트푸드점이 개업했다. 이곳은 햄버거, 감자튀김, 밀크셰이크를 판매했으며, 2층에는 좌석이 마련되어 있어 10여 분 만에 점심 식사를 해결할 수 있는 곳이었다. 이곳은 미국의 맥도날드가 아니라, 섬유업자 진딩딩(陳進丁)이 5개월간 연구하여 현지 인력으로 운영한 선구적인 실험 모델이었다. 6년 뒤 원조 브랜드가 들어오면서 점차 영업을 중단하게 되었다. 사라진 이 가게를 통해 1980년대 대만의 도시 생활과 브랜드 주권이 어떻게 교차했는지 살펴볼 수 있다.",
+        "category": "food",
+        "href": "/ko/food/mai-dang-le-burger",
+        "date": "2026-12-23T19:32:25+08:00",
+        "readingTime": 8,
+        "image": ""
+      },
+      {
+        "title": "천수이볜 (陳水扁)",
+        "desc": "타이완 제10·11대 대통령. 2000년 최초의 정당 교체를 실현한 인물. 타남의 소농 출신에서 민진당 소속 최초 대통령, 그리고 직임을 마치고 수감된 전직 수장까지 — 그의 궤적은 민주화 시기의 복합적 긴장을 압축한다: 역성, 입법 기초, 폭풍과 갈등.",
+        "category": "people",
+        "href": "/ko/people/chen-shui-bian-controversial-president",
+        "date": "2026-12-23T19:32:25+08:00",
+        "readingTime": 18,
+        "image": "/article-images/people/chen-shui-bian-228-memorial-speech-2008.webp"
+      },
+      {
         "title": "대만의 KTV 문화: 홀리데이(Holiday)와 캐시박스(錢櫃)를 통해 본 룸 소셜라이징 시대의 변천사",
         "desc": "대만 특유의 룸 소셜라이징 문화인 카라오케는 1980년대 일본에서 도입되었습니다. 캐시박스(錢櫃)는 1989년 린선베이루에서 시작되었고, 홀리데이는 1993년 체인형 룸과 시간제 요금 모델을 확립했습니다. 1990년대 말 대만 전역의 KTV 룸은 20만 개를 넘어섰으며 연간 매출액은 NT$500억을 상회했습니다. 당시 노래방 차트의 공신력은 음반 판매 순위를 넘어설 정도여서 레코드사의 제작 전략에도 영향을 미쳤습니다. 2019년 양대 강자가 합병을 발표했으나, 2020년 COVID-19 팬데믹으로 산업이 큰 타격을 입으면서 업체들은 복합 문화 공간 및 디지털화로 방향을 전환했습니다. 대만에서 KTV는 일종의 '사회적 완충제' 역할을 하며, 노래를 빌려 소통하고자 하는 욕구는 스트리밍 플랫폼에 의해 대체되지 않을 것입니다.",
         "category": "music",
@@ -907,186 +1087,6 @@
         "href": "/ko/economy/taiwan-sugar-industry",
         "date": "2026-12-22T23:36:01+08:00",
         "readingTime": 9,
-        "image": ""
-      },
-      {
-        "title": "타이중항: 한 돌멩이가 우치(梧棲)를 바다로 밀어내고 해안을 다시 쓰다",
-        "desc": "1973년 10월 31일, 천수이시가 우치 북제방에 첫 차분(車分)의 돌을 던졌다. 3년 후 타이중항은 상선, 군함, 30만 명의 관람객과 함께 개항하여 중부 지역이 세계로 나아가는 인공 국제항이 되었다. 그러나 항구 완성이 곧 시항(港市)의 꿈 완성을 의미하지는 않는다. 유사(漂沙), 노점 상가의 외곽 이동, 그리고 흰돌고래 서식지 논란은 이 '10대 건설'이 여전히 동일한 질문에 답하고 있음을 보여준다: 인간은 어떻게 바다를 문으로 삼되, 바다 자체를 잃지 않을 수 있는가.",
-        "category": "history",
-        "href": "/ko/history/port-of-taichung",
-        "date": "2026-12-22T20:08:44+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "라아루와족: '남추족'에서 자신의 이름으로, 성패제(聖貝祭)가 지켜낸 것은 무엇인가",
-        "desc": "2014년 6월 26일, 행정원 정명 승인에 따라 과거 추족(鄒族)의 일부로 분류되어 '남추족'이라 불렸던 라아루와족(Hla’alua)이 대만의 제15번째 원주민족이 되었다. 부족민들은 이를 '형제들이 모두 성인이 되어 분가할 때가 된 것'으로 이해해주길 바란다. 이들은 주로 가오슝시 타오위안구와 나마샤구에 거주하며 파이지엔, 메이루, 타자, 옌얼 네 개의 마을로 구성되어 있다. 성패제 기간에는 주례가 성스러운 조개(성패)를 술에 담그는데, 조개껍데기가 붉게 변하는 것은 조개신이 술을 충분히 마셨음을 상징한다. 부눈어와 국어 사이의 틈바구니 속에서 부족 언어는 점차 일상적인 사용 공간을 잃어가고 있다.",
-        "category": "culture",
-        "href": "/ko/culture/hla-alua-people",
-        "date": "2026-12-22T20:08:44+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "금문 고량주: 전선 보급품이 어떻게 지역의 공동 기억이 되었는가",
-        "desc": "1952년 후련이 전선 금문에서 주조를 설립해 내한성 고량으로 미주와 술을 대체했고, 1977년 대만 판매 정책으로 시장이 열렸으며, 1992년 전선 정무 종료 후 군사 공급품은 현정부의 재원이자 금문인의 일상이 되었다. 이 술의 역사는 맛뿐만 아니라 지역이 전선이 남긴 제도를 어떻게 자신의 일상으로 재해석해 마시는지에 관한 것이다.",
-        "category": "food",
-        "href": "/ko/food/kinmen-kaoliang-liquor",
-        "date": "2026-12-22T20:08:44+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "圓山大飯店：紅色 궁전 속의 비밀 터널과 권력 교체의 서사",
-        "desc": "일제 강점기 신사 유적지에서 장제스 부인 쑹메이링의 국빈 숙소로,圓山大飯店은 대만에서 가장 상징적인 궁전식 건축물일 뿐만 아니라, 비밀 터널과 붉은 벽 사이에서 권위주의의 정점에서 민주 정당 창당까지의 기묘함과 전설을 목격했다.",
-        "category": "history",
-        "href": "/ko/history/grand-hotel-taipei",
-        "date": "2026-12-22T18:15:56+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "Joeman: e스포츠 해설에서 100만 채널까지, 카메라 앞의 장기 크리에이터",
-        "desc": "본명은 옹쥔밍(翁雋明)으로, 낮에는 MSI 제품 매니저, 주말에는 e스포츠 해설가로 활동하다 우연히 화제가 된 3C 언박싱 영상 하나로 유튜브로 전향해 2018년 구독자 100만을 돌파했다. 《Joe是要對決》은 고가와 저가 제품 비교를 대표 포맷으로 삼아 여행, 부동산, 팀 예능 등으로 확장했으며, 2024년 주중상(走鐘獎) 올해의 개인 크리에이터상을 수상했다. 2023년 대마초 사건 이후 공개 사과하고 기소유예 처분을 받았으며, 자발적으로 마약 방지·사기 방지 공익 영상을 제작해 사회봉사를 이행했다. 대만 크리에이터가 트래픽, 신뢰, 공적 책임 사이에서 장기적으로 조정해 나가는 과정을 기록한다.",
-        "category": "people",
-        "href": "/ko/people/joeman",
-        "date": "2026-12-22T18:15:56+08:00",
-        "readingTime": 10,
-        "image": "/article-images/people/joeman-portrait-desk-2017.webp"
-      },
-      {
-        "title": "타이완 난초: 한 송이가 어떻게 글로벌 공급망의 수출 농업이 되었는가",
-        "desc": "1990년대, 한 송이 화분란이 타이완의 온실로부터 출발하여 꽃다발이 아닌 묘주 형태로 대양을 건넜다. 그 성공은 기후뿐만 아니라 리차오 등 연구진의 육종 연구, 타이완 당국이 구축한 표준화 온실, 타이난의 중소형 난원 분업 네트워크, 그리고 검역·운송·품종권 협상에서 비롯되었다. 한 송이처럼 연약해 보이는 이 꽃이 실제로 수출한 것은 복제·검증·국경 간接力가 가능한 생산 체계였다.",
-        "category": "economy",
-        "href": "/ko/economy/taiwan-orchid-industry",
-        "date": "2026-12-22T18:15:56+08:00",
-        "readingTime": 8,
-        "image": "/article-images/economy/phalaenopsis-tainan-orchid-show.webp"
-      },
-      {
-        "title": "대만 면 요리 문화",
-        "desc": "1895년, 어부 홍우토우(洪芋頭)가 타이난 수이시엔궁 앞 종이 등불의 은은한 불빛 아래에서 따뜻한 국수 한 그릇씩을 팔기 시작하며 '두샤오웨(度小月)' 담자면의 전설이 시작되었습니다. 1949년 국민정부가 대만으로 이전한 후, 가오슝 깡산 공군 기지에 주둔하던 사천 출신 요리사들이 현지의 매콤한 두반장, 미국의 원조 소고기 통조림과 밀가루를 사용하여 사천 본토와는 또 다른 맛의 사천식 홍소우육면을 만들어냈습니다. 1973년에는 웨이리(維力) 자장면이 '건식과 습식의 분리'라는 인스턴트 건면의 선례를 남겼습니다. 타향에서의 기억에서 섬의 정체성으로 이어지는 이 면 요리들은 이주 사회가 새로운 땅에서 어떻게 삶의 터전을 재건했는지를 보여줍니다.",
-        "category": "food",
-        "href": "/ko/food/taiwanese-noodle-culture",
-        "date": "2026-12-22T14:38:43+08:00",
-        "readingTime": 15,
-        "image": "/article-images/food/tu-hsiao-yue-danzai-noodle-2015.webp"
-      },
-      {
-        "title": "8·23 포격전: 44일간의 포화, 20년 금먼의 일상",
-        "desc": "1958년 8월 23일, 금먼은 85분간 3만 발이 넘는 포격을 받았다. 44일 후, 포화는 완전히 사라지지 않고 '단타쌍불타' 방식으로 1979년까지 이어졌다. 이 전쟁은 대만해 전략을 바꾸었을 뿐만 아니라 주민, 학생, 이주 가족을 전지 기억 속에 남겼다. 포탄과 이주 사이에서 금먼은 규칙성으로 불안을 견디는 섬이 되었으며, 전지 보존에서 가장 어려운 질문을 남겼다: 승리를 기억하는 것이 민간인의 대가를 함께 기억하는 것인가?",
-        "category": "history",
-        "href": "/ko/history/823-artillery-bombardment",
-        "date": "2026-12-21T18:44:07+08:00",
-        "readingTime": 12,
-        "image": "/article-images/history/august-23-artillery-battle-museum-2016.webp"
-      },
-      {
-        "title": "대시 두부건: 하항의 쇠퇴 이후, 검은 두부건이 대시인의 향수를 어떻게 싣고 나가는가",
-        "desc": "청말 민초 대한시 하운 퇴조 후, 대시인은 두부건을 광산, 도시, 외지 근무지로 가져갔다. 당오(糖烏) 착색, 우물 전설에서 2025년 두부건절의 디자인 전환까지, 검은 두부건이 보존하는 것은 하나의 색채뿐만 아니라 수운을 떠난 항구의 유동하는 지역 기억이다. 그것이 도시 브랜드가 되었을 때, 이 타향 생활은 한 입 한 입 천천히 먹어낼 수 있고, 공예를 볼 수 있게 할 수 있는가?",
-        "category": "food",
-        "href": "/ko/food/daxi-dried-tofu",
-        "date": "2026-12-21T18:44:07+08:00",
-        "readingTime": 10,
-        "image": ""
-      },
-      {
-        "title": "검은고양이 선생님: 한 대의 과열된 그래픽카드에서 독자들에게 트래픽을 돌려주는 20년까지",
-        "desc": "2015년 한 차례 방송 개시에 실패한 게임 실황에서 남은 팬페이지에서 출발한 대만 자매체 창작자가, 먼저 고양이 사진을 올리며 상호작용을 쌓고, 제2차 세계대전과 나치 독일 요약본으로 역사 스토리텔링으로 나아가 《역사, 바로 전쟁》을 출간했다. 안구건조증으로 라이브 방송을 떠나 팟캐스트로 전환했으며, 2024년부터 《검은고양이 창작보》를 통해 트래픽, 플랫폼, 수익화 경험을 공개하며 창작자가 독자를 섬기는지 알고리즘을 먹이는지 끊임없이 묻고, 복잡한 자료를 누군가가 기꺼이 이해하고 들을 수 있을 만큼 쉽게 풀어낸다.",
-        "category": "people",
-        "href": "/ko/people/black-cat-teacher",
-        "date": "2026-12-21T18:44:07+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "우체국: 1888년 먼저 문을 연 곳, 정권이 바뀌어도 카운터는 그대로",
-        "desc": "1888년 유명전(劉銘傳)이 타이베이 부성(臺北府城)에 타이완 우정 총국을 설립한 이후, 우체국은 청대, 일본 식민지, 전후 국영 체제를 거쳐 우편물 접수 카운터에서 저축, 보험, 지역 돌봄에 이르는 공공 네트워크로 성장했다. 가장 평범해 보이지만, 국가 제도가 일상으로 어떻게 스며들었는지 가장 잘 보여준다.",
-        "category": "lifestyle",
-        "href": "/ko/lifestyle/taiwan-post-office",
-        "date": "2026-12-21T18:44:07+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "아구이 애니메이션: 한 플래시 캐릭터가 어떻게 대만 사람들의 컴퓨터 수업, 음반, 방역 캠페인에 들어왔나",
-        "desc": "1999년, 장룽구이가 춘수당 과학기술 엔터테인먼트를 설립하고 플래시로 둥근 얼굴과 독특한 목소리를 가진 아구이를 만들었다. 몇 분 만에 볼 수 있는 짧은 애니메이션은 친구들에게 쉽게 전해졌다. 2001년 음반 《아구이의 낙원》이 '한 사람 한 표로 \"고기 티켓\" 구하기'라는 구호로 캐릭터의 존폐를 네티즌 투표에 맡겼고, 서버가 여러 번 과부하됐다. 아구이는 영화 《아구이가 너를 때려》에도 출연하고 일본과 중국 웹사이트를 선보였으며, 2003년에는 '아구이 항 SARS 비결'로 아이들에게 마스크 착용, 손 씻기, 귀 체온 측정을 가르쳤다. 현재 공식 웹사이트는 업데이트가 중단됐고, 많은 사람들이 목소리와 몇 개 클립만으로 알아본다.",
-        "category": "culture",
-        "href": "/ko/culture/a-kuei-flash-animation",
-        "date": "2026-12-20T14:35:59+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "타이완 경비: 모두의 기회를 위해 심판 없는 바람 속으로 어린 비둘기를 날려 보내다",
-        "desc": "타이완 경비는 어린 비둘기의 해상 날리기, 비둘기 우리 기술, 사설 비둘기회, 산업 체인과 베팅을 동일한 규칙 체계로 통합한다. 이 제도는 고위험을 통해 모두에게 기회가 있다는 평등한 상상을 만들어내지만, 미처 적응하지 못한 어린 비둘리가 방향 상실, 실종, 경기 후 유기 등의 대가를 치르도록 함으로써 동물 복지, 공공 거버넌스, 지역 사회 및 책임 추적의 난제를 남긴다.",
-        "category": "society",
-        "href": "/ko/society/taiwan-pigeon-racing",
-        "date": "2026-12-20T14:35:59+08:00",
-        "readingTime": 10,
-        "image": "/article-images/society/homing-pigeon-portrait.webp"
-      },
-      {
-        "title": "랴오충즈: '어린 배우 시절'에서 가자희의 기억을 남기는 방법까지",
-        "desc": "기륭 출신의 가자희(歌仔戲) 예술가로, 15세에 금산악사로 보내져 배우를 배웠습니다. '어린 배우' 시절부터 내대, 외대, 라디오, TV를 거치며 대만의 제1 고단(苦旦)이라 불리게 되었습니다. 인생의 후반기에는 몸으로 익힌 극종을 창법, 몸짓, 대본, 교재로 세분화하여 신전 가자희 극단과 문교 재단을 설립했습니다. 약 200여 곡의 중요한 곡조를 기록함으로써 학생들이 배울 수 있고, 대본을 읽을 수 있으며, 영상을 보존할 수 있도록 하여 가자희의 기억이 노인들의 기억에만 머물지 않도록 하는 방법을 남겼습니다.",
-        "category": "people",
-        "href": "/ko/people/liao-chiung-chih",
-        "date": "2026-12-19T11:16:49+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "두판팡거(杜潘芳格): 세 개의 언어, 한 편의 평안희",
-        "desc": "하카 시인 두판팡거는 일제 때 일본어를 배웠다. 전후 중국어 집필을 강요받다 계엄 해제 무렵 하카어로 돌아왔다. 2·28로 외척 장치랑과 두 아들을 잃은 기억은 1977년 〈평안희〉에 스며든다. 하카의 감사극으로 백색테러 속 생존을 그렸다. 유족은 세 언어 원고 340점을 기증했다.",
-        "category": "people",
-        "href": "/ko/people/tu-pan-fangke",
-        "date": "2026-12-17T19:55:39+08:00",
-        "readingTime": null,
-        "image": "/article-images/people/dupan-xinpu-pan-house.webp"
-      },
-      {
-        "title": "대만 종교 신앙: 공포 속에서 피어난 신앙 제국",
-        "desc": "전 세계에서 사찰 밀도가 가장 높고 종교 자유 순위가 아시아 2위인 이 섬의 민간 양대 신앙인 왕예(王爺)와 마조(媽祖)는 그 역사적 기원이 모두 전염병 및 죽음과 관련이 있다. 17세기 군사 이주민들이 신상을 모시고 흑수구(黑水溝)를 건너던 시절부터 2025년 자유도 보고서의 94점에 이르기까지, 그리고 1953년 이관도(一貫道) 금지령과 1987년 해금 후 첫 합법화, 네 가지 불교 종파와 장로교가 정교 관계에서 각기 다른 길을 걸어온 과정까지. 대만의 신앙은 경전 속에 있는 것이 아니라 골목 모퉁이의 향불 속에 있다.",
-        "category": "culture",
-        "href": "/ko/culture/taiwan-religion-and-temple-culture",
-        "date": "2026-12-17T16:47:42+08:00",
-        "readingTime": 22,
-        "image": "/article-images/culture/dalongdong-baoan-temple-sanchuan-hall-2017.webp"
-      },
-      {
-        "title": "삼도C: 찬물 샤워의 3도를 백만 구독자의 길로 편집하다",
-        "desc": "미용 전공 학생에서 백만 구독자를 보유한 전업 영상 크리에이터가 된 인물의 이야기입니다. 그의 활동명은 섭씨 3도의 겨울에 찬물로 샤워한다는 데서 유래했습니다. 그는 웃음 참기, 댄스, 밈(meme), 챌린지를 엔터테인먼트 콘텐츠로 편집하여, 먼저 시청자가 이름을 보고 멈춰 서게 만든 뒤 기획, 촬영, 편집을 통해 그 관심을 지속 가능한 직업으로 바꾸어 놓았습니다. 이후에는 감독, 촬영, 편집자로서 뮤직비디오 제작에 참여하며 개인적인 농담을 공적인 역할로 확장시켰고, 다시 그 공적인 역할을 기획, 촬영, 협업의 과정으로 분해하여 풀어냈습니다.",
-        "category": "people",
-        "href": "/ko/people/three-degrees-c-youtuber",
-        "date": "2026-12-14T18:38:24+08:00",
-        "readingTime": null,
-        "image": ""
-      },
-      {
-        "title": "딩리창(丁日昌): 전보선 뒤에 숨겨진 미완의 대만 해방 청사진",
-        "desc": "1876년 대만 건너가 통치를 시작한 딩리창(丁日昌)은 전보, 철도, 석탄 광산, 개간, 토착민 포용 및 해방을 하나의 청사진에 담았다. 전보선은 1877년 완공되었으나, 철도와 철갑선은 자금과 제도, 시간의 장벽에 막혔다. 이 글은 고문서, 공식 기록, 학술 연구 및 지역 유물을 교차 독해하며, 이 청말 관리가 대만의 체계적 문제를 어떻게 파악했는지, 그리고 왜 이 청사진이 일부만 실현될 수밖에 없었는지 설명한다.",
-        "category": "people",
-        "href": "/ko/people/ting-jih-chang",
-        "date": "2026-12-14T18:38:24+08:00",
-        "readingTime": 8,
-        "image": ""
-      },
-      {
-        "title": "차이퉁룽: 국민투표를 법으로 가져온 사람, 먼저 그 문턱에 둘러싸인 것을 보았다",
-        "desc": "1990년, 차이퉁룽은 상례로 인해 대만에 돌아와 20여 년간의 해외 정치 망명 경험을 바탕으로 국민투표 촉진회를 설립했다. 1997년에는 민간 지분 방식 민시(민영 TV)의 개국을 이끌었다. 2003년 국민투표법이 제정되었으나 높은 문턱과 정당 협상의 흔적이 남았다. 차이퉁룽의 이야기는 단순한 독립운동가의 전기가 아니라, 대만이 '국민의 결정'을 법으로 어떻게 기록했는지, 그리고 기록된 후 법을 다시 어떻게 물어야 하는지를 보여주는 사례다.",
-        "category": "people",
-        "href": "/ko/people/tsai-tung-jung",
-        "date": "2026-12-14T18:38:24+08:00",
-        "readingTime": 12,
-        "image": ""
-      },
-      {
-        "title": "대만 인공생식: 배아는 국경을 넘어도 가족은 법을 자동으로 넘지 못한다",
-        "desc": "2020년, 동성애 커플 모타와 시티는 IVF를 위해 캄보디아로 갔고, 4년 동안 약 200만 위안을 지출했다. 대만은 2007년 인공생식법을 제정했고 2021년에는 시험관 아기 보조를 확대했으며, 2025년 법 개정 초안에서야 미혼 여성과 기혼 동성애 커플을 포함시켰다. 기술은 이미 성숙했으나 법이 따라잡아야 할 것은 출생 방식뿐만 아니라 가족이 될 자격을 가진 사람이 누구인지이다.",
-        "category": "society",
-        "href": "/ko/society/assisted-reproduction-taiwan",
-        "date": "2026-12-14T18:38:24+08:00",
-        "readingTime": 10,
         "image": ""
       }
     ],

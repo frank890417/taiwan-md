@@ -72,7 +72,7 @@ Chu Tĩnh Vũ là thành viên Hội Học viện Khoa học Quốc gia Hoa Kỳ
 
 Chu Tĩnh Vũ thường xuyên được đề cập là ứng cử viên giải Nobel Vật lý, nhưng điều này chỉ là dự đoán từ bên ngoài, không có xác nhận chính thức. Giải Nobel Vật lý năm 1987 cuối cùng cũng được trao cho nhà vật lý người Thụy Sĩ Bednorz và Müller (là những người tiên phong trong việc phát hiện siêu dẫn hợp kim nitơ), và bước đột phá YBCO của Chu Tĩnh Vũ được coi là một bước tiến quan trọng ngay sau đó, nhưng chưa nhận được sự công nhận tương đương.
 
-Năm nhận giải thưởng Quốc gia Khoa học Hoa Kỳ cần được xác nhận thêm. Những giải thưỷng học thuật đã được xác nhận của ông bao gồm: thành viên Viện Nghiên cứu Trung Ương (1994), thành viên Hội Học viện Khoa học Quốc gia Hoa Kỳ, thành viên Hội Nghệ thuật và Khoa học Hoa Kễ.
+Những giải thưỷng học thuật đã được xác nhận của ông bao gồm: thành viên Viện Nghiên cứu Trung Ương (1994), thành viên Hội Học viện Khoa học Quốc gia Hoa Kỳ, thành viên Hội Nghệ thuật và Khoa học Hoa Kễ.
 
 **Cách gọi thường dùng → Cách đọc chính xác hơn:** Chu Tĩnh Vũ thường được gọi là "cha đẻ của siêu dẫn cao nhiệt độ", nhưng danh hiệu này cần được xác định rõ ràng: ông là người phát hiện chung của YBCO Tc=93K (cùng với Lý Hoạt Khôn), Bednorz và Müller là những người tiên phong trong siêu dẫn hợp kim nitơ trước đó. "Cha đẻ" trong ngữ cảnh này chỉ ra người "vượt qua ngưỡng nhiệt độ thực tế của nitơ lỏng", chứ không phải là người sáng nghĩa ra hướng nghiên cứu siêu dẫn cao nhiệt độ.
 

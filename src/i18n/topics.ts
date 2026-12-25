@@ -10,6 +10,7 @@
  *
  * 各專題自己的文案放 src/i18n/<topic>.ts，不要加在這裡。
  */
+import { hasTx, tx } from './overlay.ts';
 import type { Lang } from '../types';
 
 const en = {
@@ -285,7 +286,9 @@ export function topicsFallbackChain(lang: string): string[] {
  * 其餘回 'en'。總覽頁用它決定 noindex，uiDir() 用它決定要不要標 dir="ltr"。
  */
 export function topicsUiLang(lang: string): string {
-  return (topicsUI as Record<string, unknown>)[lang] ? lang : 'en';
+  if ((topicsUI as Record<string, unknown>)[lang]) return lang;
+  // 沒有自己的整張表，但譯文疊層補齊了也算有
+  return hasTx(en['topics.hero.subtitle'], lang) ? lang : 'en';
 }
 
 /**
@@ -306,7 +309,8 @@ export function useTopicsT(lang: Lang | string) {
     for (const code of chain) {
       const hit = tables[code]?.[key];
       if (hit) {
-        value = hit;
+        value =
+          code === 'en' ? tx(hit, String(lang), tables['zh-TW']?.[key]) : hit;
         break;
       }
     }

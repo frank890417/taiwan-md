@@ -243,7 +243,7 @@ Si vous souhaitez découvrir la culture contemporaine du comté de New Taipei, n
 
 La plage de Fuliong est située dans le district de Gongliao, au nord-est du comté de New Taipei, en bordure du Pacifique. « Le premier festival international de musique océanique s'est tenu sur la plage de Fuliong, dans le district de Gongliao, le comté de Taïpei, le 15 juillet 2000, et n'a duré qu'une journée, avec environ 8 000 participants »[^31]. C'est là que prend naissance ce qui deviendra le « Festival international de musique océanique de Gongliao », l'un des événements annuels les plus importants de la scène musicale indépendante de Taïwan.
 
-⚠️ L'année de début correcte de ce festival est 2000 (la base Stage 0 avant Taiwan.md indiquait 1999, ceci a été corrigé).
+⚠️ L'année de début correcte de ce festival est 2000.
 
 « Le festival de musique océanique a été initialement organisé en collaboration entre le gouvernement du comté de Taïpei et la société de production musicale underground indépendante Jiatao Music. Les figures principales derrière l'événement étaient Zhang Sisi-san, propriétaire de Jiatao Music, et Liao Zhijian, directeur de la salle de presse du comté de Taïpei à l'époque »[^31]. « Hohaiyan (吼海洋) est un mot dans la langue Amis, une des langues autochtones de Taïwan, qui est une interjection liée aux vagues »[^31]. Le nom même du festival représente un axe autochtone.
 

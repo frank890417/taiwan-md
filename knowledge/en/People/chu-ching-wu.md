@@ -72,7 +72,7 @@ Those 700 papers span from the 1987 superconductivity breakthrough to the latest
 
 Chu has long been nominated by outside observers as a candidate for the Nobel Prize in Physics, but this candidacy is external speculation, not official confirmation. The 1987 Nobel Prize for high-temperature superconductivity was ultimately awarded that same year to Swiss physicists Bednorz and Müller, whose pioneering work discovered cuprate superconductors. Chu's YBCO breakthrough is seen as the key advance immediately afterward, but it did not receive equivalent recognition.
 
-The year in which he received the U.S. National Medal of Science requires further confirmation. His confirmed academic honors include: Academician of Academia Sinica (1994), member of the U.S. National Academy of Sciences, and member of the American Academy of Arts and Sciences.
+The year in which he received the U.S. His confirmed academic honors include: Academician of Academia Sinica (1994), member of the U.S. National Academy of Sciences, and member of the American Academy of Arts and Sciences.
 
 **Common formulation -> more precise reading:** Chu is often called the "father of high-temperature superconductivity," but this title needs precise positioning. He is the co-discoverer of YBCO Tc=93K, in parallel with Maw-Kuen Wu; Bednorz and Müller were the earlier pioneers of cuprate superconductivity. In this context, "father" refers to someone who crossed the practical threshold of liquid-nitrogen temperature, not to the inventor of the research direction of high-temperature superconductivity itself.
 

@@ -54,7 +54,7 @@ Hubungan ODM Pegatron-Apple adalah salah satu hubungan bilateral terpenting di r
 
 ## Investasi Eslite: "Toko Buku Adalah Infrastruktur Dasar Kota"
 
-Eslite Bookstore lama menjadi landmark penting ruang budaya Taiwan, sekitar 2019 menghadapi tekanan transformasi model bisnis[^4]. Tung Tzu-hsien (童子賢) masuk saham memberikan dukungan (persentase pasti menunggu konfirmasi lanjutan), ia pernah publik menyatakan: "Satu masyarakat butuh toko buku, sama seperti butuh rumah sakit." Kalimat ini banyak dikutip, juga memantau komitmen nyatanya pada usaha budaya.
+Eslite Bookstore lama menjadi landmark penting ruang budaya Taiwan, sekitar 2019 menghadapi tekanan transformasi model bisnis[^4]. Tung Tzu-hsien (童子賢) masuk saham memberikan dukungan, ia pernah publik menyatakan: "Satu masyarakat butuh toko buku, sama seperti butuh rumah sakit." Kalimat ini banyak dikutip, juga memantau komitmen nyatanya pada usaha budaya.
 
 Keputusan investasi ini bagi seorang pengusaha industri ODM elektronik, **tidak sesuai** logika alokasi modal khas: toko buku bukan aset pulangan tinggi. Tung Tzu-hsien (童子賢) pilih masuk saham Eslite, lebih mirip penilaian pribadi terhadap infrastruktur budaya kota: ia percaya nilai beberapa hal tidak bisa diukur hanya pulangan keuangan, Eslite adalah salah satu hal yang ia rela gunakan modal untuk mempertahankannya.
 

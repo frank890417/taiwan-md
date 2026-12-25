@@ -1,91 +1,99 @@
 {
-  "total_zh": 15945,
-  "total_en": 1316,
-  "coverage_en": 8.3,
+  "total_zh": 15981,
+  "total_en": 1315,
+  "coverage_en": 8.2,
   "categories": {
-    "es": {
+    "ja": {
       "zh": 1316,
       "en": 0
     },
-    "id": {
-      "zh": 1315,
+    "ko": {
+      "zh": 1316,
       "en": 0
     },
-    "fr": {
-      "zh": 1317,
+    "pt": {
+      "zh": 1316,
       "en": 0
     },
     "vi": {
       "zh": 1315,
       "en": 0
     },
-    "hi": {
-      "zh": 1317,
-      "en": 0
-    },
-    "ru": {
-      "zh": 1317,
-      "en": 0
-    },
-    "ko": {
-      "zh": 1317,
-      "en": 0
-    },
-    "Lifestyle": {
-      "zh": 62,
-      "en": 61
-    },
-    "ja": {
-      "zh": 1317,
-      "en": 0
-    },
-    "de": {
-      "zh": 1318,
-      "en": 0
-    },
-    "ar": {
-      "zh": 1316,
-      "en": 0
-    },
     "History": {
       "zh": 182,
       "en": 130
     },
-    "Politics": {
-      "zh": 35,
-      "en": 31
+    "ar": {
+      "zh": 1315,
+      "en": 0
     },
-    "pt": {
+    "id": {
+      "zh": 1315,
+      "en": 0
+    },
+    "ru": {
+      "zh": 1316,
+      "en": 0
+    },
+    "fr": {
+      "zh": 1316,
+      "en": 0
+    },
+    "de": {
       "zh": 1317,
       "en": 0
+    },
+    "es": {
+      "zh": 1315,
+      "en": 0
+    },
+    "hi": {
+      "zh": 1316,
+      "en": 0
+    },
+    "Food": {
+      "zh": 111,
+      "en": 92
     },
     "People": {
       "zh": 389,
       "en": 319
     },
     "Economy": {
-      "zh": 100,
+      "zh": 108,
       "en": 96
     },
-    "Technology": {
-      "zh": 76,
-      "en": 75
-    },
     "Culture": {
-      "zh": 143,
+      "zh": 149,
       "en": 134
     },
     "Society": {
-      "zh": 142,
+      "zh": 145,
       "en": 140
+    },
+    "Art": {
+      "zh": 55,
+      "en": 52
+    },
+    "Technology": {
+      "zh": 84,
+      "en": 75
+    },
+    "Lifestyle": {
+      "zh": 62,
+      "en": 61
+    },
+    "Politics": {
+      "zh": 35,
+      "en": 31
     },
     "Nature": {
       "zh": 45,
       "en": 43
     },
-    "Art": {
-      "zh": 54,
-      "en": 53
+    "About": {
+      "zh": 9,
+      "en": 9
     },
     "Geography": {
       "zh": 92,
@@ -95,18 +103,10 @@
       "zh": 40,
       "en": 39
     },
-    "Food": {
-      "zh": 92,
-      "en": 92
-    },
     "resources": {
       "zh": 2,
       "en": 2
-    },
-    "About": {
-      "zh": 9,
-      "en": 9
     }
   },
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }

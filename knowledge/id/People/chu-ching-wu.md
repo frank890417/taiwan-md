@@ -72,7 +72,7 @@ Chu Ching-wu adalah anggota Akademi Ilmu Pengetahuan Nasional AS, anggota Akadem
 
 Chu Ching-wu lama dinominasikan oleh pihak luar sebagai calon Nobel Fisika, namun status calon ini merupakan spekulasi eksternal, bukan konfirmasi resmi. Nobel Fisika 1987 untuk superkonduktivitas suhu tinggi akhirnya diberikan pada tahun yang sama kepada fisikawan Swiss Bednorz dan Müller (para pelopor penemuan superkonduktor kuprat), terobosan YBCO Chu Ching-wu dianggap sebagai kemajuan kunci yang mengikuti segera setelahnya, namun tidak mendapat pengakuan setara.
 
-Tahun pemberian Medali Ilmu Pengetahuan Nasional AS masih menunggu konfirmasi lebih lanjut. Penghargaan akademiknya yang terkonfirmasi meliputi: anggota Akademia Sinica (1994), anggota Akademi Ilmu Pengetahuan Nasional AS, anggota Akademi Seni dan Ilmu Pengetahuan AS.
+Penghargaan akademiknya yang terkonfirmasi meliputi: anggota Akademia Sinica (1994), anggota Akademi Ilmu Pengetahuan Nasional AS, anggota Akademi Seni dan Ilmu Pengetahuan AS.
 
 **Kebiasaan penyebutan → Bacaan lebih presisi**: Chu Ching-wu sering disebut "Bapak Superkonduktivitas Suhu Tinggi", tapi gelar ini perlu penempatan yang presisi: ia adalah penemu bersama YBCO Tc=93K (bersama Wu Maokun), sedangkan Bednorz dan Müller adalah para pelopor superkonduktivitas kuprat yang lebih awal. "Bapak" dalam konteks ini merujuk pada "orang yang menembus ambang praktis suhu nitrogen cair", bukan penemu arah penelitian superkonduktivitas suhu tinggi itu sendiri.
 

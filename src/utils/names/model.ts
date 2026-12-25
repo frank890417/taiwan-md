@@ -38,7 +38,8 @@ export async function buildNamesModel(lang: Lang) {
   const topic = getTopic('names')!;
   const romTool = topic.tools.find((x) => x.slug === 'name-romanization')!;
   const L = nlang(lang);
-  const en = L === 'en';
+  // 除了中文與日文，人名地名都帶羅馬拼音
+  const en = L !== 'zh' && L !== 'ja';
   const m = moi as any;
 
   // ── 從資料檔取值（文案的 {變數} 全部來自這裡）───────────────────────

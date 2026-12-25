@@ -3,6 +3,7 @@
  * QinganScale：5.7 規模。scale 的累計撥貸、3.0 撥貸與受理、青安 2.0 期間（derived: true 標「本站計算」）、
  * 逾放比（來源用 scale.nplPct.source 指到的那一筆，不用 scale.source）。
  */
+import { tx } from '../../../i18n/overlay';
 import SrcLine from '../sections/SrcLine.astro';
 import { housingSub, EN_DATA } from '../../../i18n/housing-sub';
 import { fill } from '../../../utils/housing/format';
@@ -27,7 +28,9 @@ const sc = q.scale;
 const d = (x: string) => fmtPeriod(x, lang);
 const v3from = d(q.naming.find((n: any) => n.id === 'v3').from);
 const asOf = d(sc.asOf);
-const v2Note: string = isZh(lang) ? sc.v2Approx.note : EN_DATA.scaleNote;
+const v2Note: string = isZh(lang)
+  ? sc.v2Approx.note
+  : tx(EN_DATA.scaleNote, lang, sc.v2Approx.note);
 const cards = [
   {
     l: S.all,

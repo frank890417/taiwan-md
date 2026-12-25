@@ -1,0 +1,33 @@
+id: '資料集'
+category: tech
+subcategory: 人工智慧
+fork_type: B
+
+display:
+  taiwan: '資料集'
+  china: '數據集'
+
+english: 'dataset'
+
+etymology:
+  origin: '整理成一組、供分析或訓練模型使用的資料。'
+  taiwan_path: '樂詞網的統計學、電子工程、圖書館學與資訊科學、氣象學等名詞都收「資料集」。政府資料開放平臺的每一筆開放資料也稱為「資料集」。'
+  china_path: '中國國務院 2017 年的人工智慧規劃寫「標準測試數據集」。'
+  fork_cause: 'data 台灣譯「資料」、中國譯「數據」，複合詞跟著分開。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '樂詞網的計量學名詞收「數據組；數據集」。'
+
+status: 'stable'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：data set，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=data+set'
+  - '政府資料開放平臺（網站以「資料集」稱呼每一筆資料），https://data.gov.tw/dataset/10918'
+  - '中國國務院《新一代人工智能發展規劃》（2017，簡體原文），https://www.gov.cn/zhengce/content/2017-07/20/content_5211996.htm'
+
+added: '2026-12-24'
+updated: '2026-12-24'

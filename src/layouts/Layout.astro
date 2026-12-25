@@ -21,6 +21,7 @@ import {
   getLanguage,
 } from '../config/languages';
 import { useTranslations } from '../i18n/utils';
+import { tz } from '../i18n/localize-html';
 import { smartBannerContent } from '../config/ios-app';
 import { categoryList } from '../utils/categoryConfig';
 import {
@@ -1355,7 +1356,7 @@ const cfBeaconToken = import.meta.env.PUBLIC_CF_BEACON_TOKEN;
     <a
       id="md-btn"
       class="floating-md"
-      title="查看 Raw Markdown 版本"
+      title={tz('查看 Raw Markdown 版本', lang)}
       target="_blank"
     >
       .md

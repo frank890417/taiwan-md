@@ -5,8 +5,8 @@ type: 'cognitive-buffer'
 status: 'log'
 apoptosis: 'never'
 current_version: 'v1.5'
-last_updated: 2026-12-23
-last_session: '2026-12-23-semiont-mainline（第二波四篇歸檔）  # 前：2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
+last_updated: 2026-12-24
+last_session: '2026-12-24-semiont-mainline（34 篇投稿歸檔）  # 前：2026-12-23-semiont-mainline（第二波四篇歸檔）  # 前：2026-12-22-article-triage（幽靈條目回填 19 條）  # 前：2026-11-04-twmd-desk（全面進化歸檔）  # 前：2026-11-02-twmd-desk（中華職棒 PR #1948 歸檔；沈伯洋＋蔣萬安選舉年對稱 EVOLVE 歸檔）  # 前：2026-10-20-twmd-maintainer-manual（tboydar 三篇 PR #1877／#1878／#1879 merge 後歸檔＋補歸今早 #1874 支語誤判學）  # 前：2026-10-14-twmd-maintainer-daily（亞運 P0 由貢獻者 tboydar 以 PR #1826 交稿，merge 後歸檔：台灣與亞運）  # 前：2026-10-13-twmd-maintainer-daily（探測器登記的五條 NEW 全由貢獻者 tboydar 以 PR 交稿，merge 後歸檔：傅兆玄／王冠閎／勇鷹高教機／台灣拔河／李灝宇）  # 前：2026-09-18-semiont-heartbeat（inbox-audit 🟠 兩條貢獻者已交稿的 NEW 條目歸檔：鐵窗花／台灣行動支付）'
 sister_docs:
   - 'ARTICLE-INBOX.md'
   - 'MEMORY.md'
@@ -58,6 +58,37 @@ read_strategy: 'on-demand'
 ---
 
 ## 📜 Log（reverse chronological，最新在頂）
+
+### 2026-12-24 hansai-art 34 篇投稿 NEW＋EVOLVE batch — semiont-mainline 完成（22 篇成頁、11 篇併入）
+
+- **來源**：PR #2529、#2532、#2534、#2536–#2542（投稿者 hansai-art，commit 保留署名）
+- **新文章 22 篇**：
+  - [公部門社群媒體](../../knowledge/Society/公部門社群媒體.md)（#2529，`government-social-media-taiwan`）
+  - [中小企業導入AI](../../knowledge/Economy/中小企業導入AI.md)（#2529，`taiwan-sme-ai-adoption`）
+  - [公共美學與採購制度](../../knowledge/Society/公共美學與採購制度.md)（#2529，`public-aesthetics-and-procurement`）
+  - [iPAS與AI人才認證](../../knowledge/Technology/iPAS與AI人才認證.md)（#2532，`ipas-ai-talent-certification`）
+  - [台灣動態設計產業](../../knowledge/Economy/台灣動態設計產業.md)（#2532，`taiwan-motion-design-industry`）
+  - [沉浸式展覽與大型投影](../../knowledge/Art/沉浸式展覽與大型投影.md)（#2532，`immersive-exhibitions-and-projection`）
+  - [台灣的健康傳播](../../knowledge/Society/台灣的健康傳播.md)（#2534，`taiwan-health-communication`）
+  - [觀光行銷與國家品牌](../../knowledge/Economy/觀光行銷與國家品牌.md)（#2534，`tourism-marketing-and-nation-branding`）
+  - [第二大腦在台灣](../../knowledge/Technology/第二大腦在台灣.md)（#2534，`second-brain-in-taiwan`）
+  - [台灣燈會國際化](../../knowledge/Culture/台灣燈會國際化.md)（#2536，`taiwan-lantern-festival-goes-global`）
+  - [紐澳旅客眼中的台灣](../../knowledge/Economy/紐澳旅客眼中的台灣.md)（#2536，`australian-new-zealand-visitors-taiwan`）
+  - [SEMICON國際半導體展](../../knowledge/Technology/SEMICON國際半導體展.md)（#2537，`semicon-taiwan`）
+  - [外貿協會](../../knowledge/Economy/外貿協會.md)（#2537，`taitra`）
+  - [台灣科技展覽版圖](../../knowledge/Economy/台灣科技展覽版圖.md)（#2538，`taiwan-tech-trade-shows`）
+  - [台語AI](../../knowledge/Technology/台語AI.md)（#2539，`taiwanese-taigi-ai`）
+  - [AIPC供應鏈](../../knowledge/Technology/AIPC供應鏈.md)（#2540，`ai-pc-supply-chain`）
+  - [少子化的科技解方](../../knowledge/Technology/少子化的科技解方.md)（#2540，`robots-and-taiwan-low-birthrate`）
+  - [造山者之後](../../knowledge/Technology/造山者之後.md)（#2540，`after-the-chip-pioneers`）
+  - [台灣病](../../knowledge/Economy/台灣病.md)（#2539，`taiwan-disease-economy`）
+  - [便利商店作業系統](../../knowledge/Economy/便利商店作業系統.md)（#2541，`convenience-store-operating-system`）
+  - [珍珠奶茶全球化](../../knowledge/Food/珍珠奶茶全球化.md)（#2541，`bubble-tea-goes-global`）
+  - [健保資料](../../knowledge/Technology/健保資料.md)（#2542，`taiwan-health-insurance-data`）
+- **併進既有條目 11 篇**：台灣線上課程、Computex、觀光產業、黃仁勳、NVIDIA在台灣、台灣乖乖文化、LINE、夜市經濟學、護國神山、選舉造勢，另有 AI 詞彙表轉成十條用語
+- **沒有獨立成頁**：AI Expo，數字進〈台灣科技展覽版圖〉與〈AI硬體供應鏈〉
+- **品質**：腳註逐條重查、四席審稿、主線抽驗；33 個檔 pre-commit hard=0。新文約 1,500–2,500 字、沒有配圖，屬 `incubating`
+- **後續更新觸發點**：〈貢茶〉交易交割；〈政府採購法〉草案重新預告；〈台語語音語料庫〉完工；2027 年台灣燈會（2 月起）與苗栗行程
 
 ### 2026-12-23 聖嬰與台灣的冬天 NEW — write-elnino 完成（魚怕那四天冷，荔枝等那一週冷）
 

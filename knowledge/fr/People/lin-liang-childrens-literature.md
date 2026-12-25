@@ -186,7 +186,7 @@ Il a écrit jusqu'à la dernière semaine. Il a écrit pour que **la plus jeune 
 
 📝 **Note du curateur :** La raison de l'attribution du Prix national des arts en 16e édition par la _Guo Yi Hui_ est très juste [^37] : « Création continue pendant 60 ans, avec des réalisations exceptionnelles et accumulées ; contribution pionnière et originale à la littérature enfantine. Le langage de l'œuvre est libre et vif, tissant un style artistique au charme simple caractéristique, formant une esthétique harmonieuse et chaleureuse. » Ce passage semble avoir été écrit pour Lin Liang, mais aussi pour toute la période de naissance de la littérature enfantine post-guerre à Taïwan.
 
-🧬 _Ce texte a évolué à partir du brouillon initial d'idlccp du 27/03/2026, réécrit avec l'étude complète de l'Étape 1 (22 WebSearch + 11 WebFetch, [rapport de recherche](../../reports/research/2026-04/林良.md)). Le décor des rives du Jiang-Nuri, les citations verbatim de l'art *qiǎnyǔ*, la scène où la fille copie et le dernier ouvrage *« Le petit corbeau passe l'hiver »* ont été ajoutés lors de cette recherche._
+
 
 **Lectures complémentaires** :
 

@@ -1,4 +1,5 @@
 ---
+import { pickLoc, txTree } from '../i18n/overlay';
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl } from '../i18n/utils';
 import electionsData from '../data/elections-2026.json';
@@ -369,17 +370,18 @@ const copyAll: Record<string, Copy> = {
 
 const lang = getLangFromUrl(Astro.url);
 const langPrefix = lang === 'zh-TW' ? '' : `/${lang}`;
-const cl = lang in copyAll ? lang : 'en';
-const c = copyAll[cl];
+const cl = lang;
+const c = copyAll[lang] ?? txTree(copyAll.en, lang, copyAll['zh-TW']);
 const isZh = cl === 'zh-TW';
 const fill = (tpl: string, vars: Record<string, string | number>) =>
   tpl.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ''));
 
 const areaI18n = i18nData.areaI18n as Record<string, Record<string, string>>;
 const partyI18n = i18nData.partyI18n as Record<string, Record<string, string>>;
-const areaLabel = (a: string) => (isZh ? a : (areaI18n[a]?.[cl] ?? a));
+const areaLabel = (a: string) =>
+  isZh ? a : pickLoc({ zh: a, ...areaI18n[a] }, lang);
 const partyLabel = (p: string) =>
-  isZh ? p : (partyI18n[p]?.[cl] ?? partyI18n[p]?.en ?? p);
+  isZh ? p : pickLoc({ zh: p, ...partyI18n[p] }, lang);
 
 const races = electionsData.races;
 type Race = (typeof races)[number];

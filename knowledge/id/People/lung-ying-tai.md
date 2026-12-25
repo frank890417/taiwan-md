@@ -1,6 +1,6 @@
 ---
 title: "Lung Ying-tai: Daliao 1952, dari 'Wild Fire' hingga Menteri Budaya Pertama Taiwan, Seorang Intelektual Publik"
-description: "Lahir pada 13 Februari 1952 di Kecamatan Daliao, Kabupaten Kaohsiung. Magister Sastra Inggris-Amerika dari Universitas Negeri Kansas, ada perbedaan deskripsi mengenai gelar doktor (P0⚠️). Pada Desember 1985, 'Wild Fire' diterbitkan pertama kali, terbit ulang 24 kali dalam 21 hari, melebihi 100.000 eksemplar dalam 4 bulan. Menjadi Menteri Budaya pertama Taiwan pada 2012-2014 (dilantik oleh Ma Ying-jeou). 'Besar Sungai, Besar Laut 1949' diterbitkan pada 2009."
+description: "Lahir pada 13 Februari 1952 di Kecamatan Daliao, Kabupaten Kaohsiung. Magister Sastra Inggris-Amerika dari Universitas Negeri Kansas, ada perbedaan deskripsi mengenai gelar doktor. Pada Desember 1985, 'Wild Fire' diterbitkan pertama kali, terbit ulang 24 kali dalam 21 hari, melebihi 100.000 eksemplar dalam 4 bulan. Menjadi Menteri Budaya pertama Taiwan pada 2012-2014 (dilantik oleh Ma Ying-jeou). 'Besar Sungai, Besar Laut 1949' diterbitkan pada 2009."
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,7 +28,7 @@ translatedAt: '2026-08-04T02:33:39.449113+00:00'
 
 # Lung Ying-tai: Daliao 1952, dari "Yehuo Ji" ke Menteri Kebudayaan Pertama Taiwan, Seorang Intelektual Publik
 
-> **Ringkasan 30 Detik:** Lung Ying-tai lahir pada 13 Februari 1952 di Kecamatan Daliao, Kabupaten Kaohsiung (sekarang Distrik Daliao, Kota Kaohsiung), asal leluhur dari Hengshan, Hunan; ayahnya Lung Huai-sheng orang Hunan, ibunya Ying Mei-chun berasal dari Chun'an, Zhejiang.[^1] Magister Sastra Inggris dan Amerika dari Kansas State University; gelar doktor memiliki dua versi (Doktor Jurusan Bahasa Inggris Kansas State University, atau Doktor Sastra Jerman New York University), P0⚠️disarankan verifikasi lebih lanjut.[^1] Desember 1985 "Yehuo Ji" (《野火集》) pertama kali diterbitkan, dalam 21 hari dicetak ulang 24 kali, 4 bulan tembus 100.000 eksemplar.[^2] 2009 menerbitkan "Da Jiang Da Hai 1949" (《大江大海一九四九》).[^3] 2012 menerima tunjukan Presiden Ma Ying-jeou, menjabat sebagai Menteri Kebudayaan pertama Taiwan, hingga 2014 mengundurkan diri.[^4]
+> **Ringkasan 30 Detik:** Lung Ying-tai lahir pada 13 Februari 1952 di Kecamatan Daliao, Kabupaten Kaohsiung (sekarang Distrik Daliao, Kota Kaohsiung), asal leluhur dari Hengshan, Hunan; ayahnya Lung Huai-sheng orang Hunan, ibunya Ying Mei-chun berasal dari Chun'an, Zhejiang.[^1] Magister Sastra Inggris dan Amerika dari Kansas State University; Desember 1985 "Yehuo Ji" (《野火集》) pertama kali diterbitkan, dalam 21 hari dicetak ulang 24 kali, 4 bulan tembus 100.000 eksemplar.[^2] 2009 menerbitkan "Da Jiang Da Hai 1949" (《大江大海一九四九》).[^3] 2012 menerima tunjukan Presiden Ma Ying-jeou, menjabat sebagai Menteri Kebudayaan pertama Taiwan, hingga 2014 mengundurkan diri.[^4]
 
 ## Kelahiran di Kampung Militer Ta-liao: Titik Awal Refleksi di Bawah Rezim Otoriter
 
@@ -36,7 +36,7 @@ Lung Ying-tai lahir pada 13 Februari 1952 di Kecamatan Ta-liao, Kabupaten Kaohsi
 
 （Catatan: Beberapa sumber salah mencantumkan tempat lahir sebagai「Kaohsiung Tso-ying」，P0 mengonfirmasi tempat lahir yang benar adalah「Kabupaten Kaohsiung, Kecamatan Ta-liao (sekarang Kota Kaohsiung, Kecamatan Daliao)」。）
 
-Ia belajar di Jurusan Bahasa Asing Universitas Nasional Cheng Kung, kemudian melanjutkan studi ke AS, memperoleh gelar Master Sastra Inggris-Amerika di Kansas State University. Terdapat dua versi gelar doktor yang berdampingan: Doktor Sastra Inggris Kansas State University, atau Doktor Sastra Jerman New York University. P0⚠️ Saran memeriksa data alumni Cheng Kung/Kansas State untuk memastikan versi yang tepat.[^1]
+Ia belajar di Jurusan Bahasa Asing Universitas Nasional Cheng Kung, kemudian melanjutkan studi ke AS, memperoleh gelar Master Sastra Inggris-Amerika di Kansas State University. Terdapat dua versi gelar doktor yang berdampingan: Doktor Sastra Inggris Kansas State University, atau Doktor Sastra Jerman New York University.
 
 Pada 1982, Lung Ying-tai kembali ke Taiwan mengajar di Jurusan Bahasa Asing Universitas Nasional Central, memulai karier ganda akademik dan penulisan. Ia tumbuh besar di kampung militer di Taiwan, ayahnya adalah tentara waishengren, latar belakang ini memberinya hubungan yang kompleks—sekaligus intim dan asing—dengan konsep「Republik Tiongkok (Taiwan)」。 Ia adalah penerima manfaat rezim itu (pendidikan, identitas), namun kemudian menjadi orang yang paling mampu mengkritik rezim itu secara langsung.
 

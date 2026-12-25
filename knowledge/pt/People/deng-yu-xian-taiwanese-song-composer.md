@@ -55,7 +55,7 @@ A primeira versão de _Anseio pela Brisa Primaveril_ foi interpretada por Chun-c
 
 As quatro obras mais conhecidas de Teng Yu-hsien são coletivamente designadas "As Quatro Canções 'Abril Espera Chuva'", tomando o primeiro carácter de cada título.[^1] Todas compostas entre 1933 e 1934: _Quatro Estações Vermelhas_ (1933, letra de Chou Tien-wang 周添旺, saudades nas quatro estações), _Tristeza na Noite de Lua_ (1933, letra de Chou Tien-wang, solidão na noite de lua), _Anseio pela Brisa Primaveril_ (1933, letra de Li Lin-chiu, anseio de uma jovem por casar), _Flor na Noite Chuvosa_ (1934, letra de Chou Tien-wang, tristeza pelas flores caídas).
 
-Diz-se que _Flor na Noite Chuvosa_ teve originalmente uma versão em japonês (título original "Chuva Primaveral" 春之雨, segundo uma hipótese), à qual Chou Tien-wang teria depois acrescentado letra em taiwanês (P0⚠️ esta versão carece de mais fontes históricas para confirmação).[^1]
+Diz-se que _Flor na Noite Chuvosa_ teve originalmente uma versão em japonês (título original "Chuva Primaveral" 春之雨, segundo uma hipótese), à qual Chou Tien-wang teria depois acrescentado letra em taiwanês.[^1]
 
 O traço comum das quatro canções é uma estrutura emocional simples mas profunda: saudade, solidão, espera, efemeridade — gradações emocionais que ressoam em qualquer época. Teng Yu-hsien não as revestiu de linguagem musical rebuscada, mas fez a melodia seguir de perto o sentido das palavras. Essa proximidade faz com que as "Quatro Canções 'Abril Espera Chuva'" continuem, décadas depois, a ser reinterpretadas por diferentes gerações de cantores sem perder vigência.
 

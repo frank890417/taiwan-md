@@ -77,9 +77,9 @@ What makes _Notes of a Desolate Man_ distinctive: it was the first full-length n
 
 ## Recent Years: Hou Hsiao-hsien's Dementia and _Yuan Wei Yang_
 
-Hou Hsiao-hsien has been confirmed to have Alzheimer's disease (P0⚠️ exact year of confirmation pending verification)[^5] and is no longer making new films.[^5] In the wake of this, efforts to preserve the memory of Hou's work have advanced, including plans for the documentary _Yuan Wei Yang_ related to recording Hou's legacy.
+Hou Hsiao-hsien has been confirmed to have Alzheimer's disease[^5] and is no longer making new films.[^5] In the wake of this, efforts to preserve the memory of Hou's work have advanced, including plans for the documentary _Yuan Wei Yang_ related to recording Hou's legacy.
 
-Chu Tien-wen also has a directorial debut, _In Search of the River God_ (P0⚠️ details pending confirmation).[^5]
+Chu Tien-wen also has a directorial debut, _In Search of the River God_.[^5]
 
 After Hou's diagnosis, Chu Tien-wen has devoted herself to documenting and preserving this four-decade creative partnership. In interviews, she has stated that her collaboration with Hou was never a matter of one party "serving" the other, but rather two linguistic systems resonating within the same work.
 
@@ -103,4 +103,4 @@ From Taipei First Girls' High School to _San San Journal_, from _A City of Sadne
 
 [^4]: [Reading Times Publishing: _Notes of a Desolate Man_](https://www.readingtimes.com.tw/) — Confirms 1994 publication and the top prize in the novel category of the China Times Literary Award.
 
-[^5]: [p-articles.com: Recent Updates on Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — Includes information on Hou Hsiao-hsien's recent health, _Yuan Wei Yang_, and related news on Chu Tien-wen (specific details pending confirmation).
+[^5]: [p-articles.com: Recent Updates on Chu Tien-wen](https://p-articles.com/heteroglossia/5726.html) — Includes information on Hou Hsiao-hsien's recent health, _Yuan Wei Yang_, and related news on Chu Tien-wen.

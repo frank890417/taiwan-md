@@ -30,7 +30,7 @@ translatedAt: '2026-11-27T01:57:25.911833+00:00'
 
 # Hsu Wen-lung: Geboren in Tainan 1928, Gründer des Museums mit der weltweit größten Sammlung von Violinen seit 1959
 
-> **30-Sekunden-Zusammenfassung:** Hsu Wen-lung wurde am 25. Februar 1928 in Tainan geboren und starb am 18. November 2023 im Alter von 95 Jahren.[^1] Im Oktober 1959 gründete er die Chimei Industries mit einem Kapital von 2 Millionen Dollar, zunächst zur Produktion von Kunststoffrohstoffen.[^2] Ab 1990 sammelte er systematisch Antiquitäteninstrumente und akkumulierte insgesamt 1362 Stück – die größte private Sammlung weltweit.[^3] Am 1. Januar 2015 eröffnete das Chimei Museum im Tainan Metropolitan Park.[^4] Das Museum kündigte anfänglich eine kostenlose Öffnung an (aktuelle Richtlinie P0⚠️ bitte in der offiziellen Mitteilung überprüfen).
+> **30-Sekunden-Zusammenfassung:** Hsu Wen-lung wurde am 25. Februar 1928 in Tainan geboren und starb am 18. November 2023 im Alter von 95 Jahren.[^1] Im Oktober 1959 gründete er die Chimei Industries mit einem Kapital von 2 Millionen Dollar, zunächst zur Produktion von Kunststoffrohstoffen.[^2] Ab 1990 sammelte er systematisch Antiquitäteninstrumente und akkumulierte insgesamt 1362 Stück – die größte private Sammlung weltweit.[^3] Am 1. Januar 2015 eröffnete das Chimei Museum im Tainan Metropolitan Park.[^4] Das Museum kündigte anfänglich eine kostenlose Öffnung an.
 
 ## Kindheit in Tainan bis zur japanischen Kolonialzeit
 
@@ -72,7 +72,7 @@ Er betonte auch die Notwendigkeit der „Gewinnbeteiligung“ im Geschäftsleben
 
 Am 1. Januar 2015 eröffnete das Chimei Museum im Tainan Metropolitan Park.[^4] Der Bau des Museums ist im europäischen Palaststil gehalten und erstreckt sich über drei Hektar. Die Sammlung umfasst europäische Malerei (Kopien), Skulpturen, historische Waffen und die Instrumentensammlung.
 
-Die anfängliche Ankündigung einer kostenlosen Öffnung (aktuelle Richtlinie P0⚠️ bitte in der [offiziellen Website des Chimei Museums](https://www.chimeimuseum.org) überprüfen). Die Philosophie hinter der Gründung des Museums durch Hsu Wen-lung war es, dass Kinder aus jeder Ecke Taiwans Zugang zu erstklassiger westlicher Kunst haben sollten und nicht nur Reiche.
+Die anfängliche Ankündigung einer kostenlosen Öffnung. Die Philosophie hinter der Gründung des Museums durch Hsu Wen-lung war es, dass Kinder aus jeder Ecke Taiwans Zugang zu erstklassiger westlicher Kunst haben sollten und nicht nur Reiche.
 
 ## Tod im Alter von 95 Jahren und zwei Hinterlassenschaften
 

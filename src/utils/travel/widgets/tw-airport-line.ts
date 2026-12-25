@@ -3,6 +3,7 @@
  * 站點與出處讀 transit.json 的 airportMrtExpress（factId、timesFactId）；body 不用寫。
  * 站與站之間等距畫，不代表實際距離；中間沒畫出來的站不停靠這件事由事實句說明。
  */
+import { pickLoc } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 
 const widget: TravelWidget = {
@@ -16,7 +17,7 @@ const widget: TravelWidget = {
     ctx.use(t.factId);
     const li = (t.stations as Array<{ code: string; zh: string; en: string }>)
       .map((s) => {
-        const name = ctx.zh ? s.zh : s.en;
+        const name = pickLoc(s, ctx.lang);
         const term = /航廈|Terminal/.test(name);
         return (
           `<li class="tv-stn${term ? ' is-term' : ''}">` +

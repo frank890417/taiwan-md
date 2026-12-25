@@ -28,6 +28,7 @@ fixture 是 {"/me/threads": {...}, "/<id>/insights": {...}, "/<id>/conversation"
 
 import argparse
 import getpass
+import http.client
 import json
 import os
 import re
@@ -180,6 +181,10 @@ def api_get(path, params=None, token=None, versioned=True):
             raise ApiError(_scrub(f"HTTP {e.code}: {body[:200]}", token)) from None
     except urllib.error.URLError as e:
         raise ApiError(_scrub(f"連線失敗：{e.reason}", token)) from None
+    except (OSError, http.client.HTTPException) as e:
+        # 讀到一半逾時或斷線丟的是 TimeoutError／IncompleteRead，不會包成 URLError；
+        # 不接住的話，一則貼文逾時會讓整個 replies 掃描中斷（2026-12-25 收成班實例）
+        raise ApiError(_scrub(f"連線中斷：{type(e).__name__} {e}", token)) from None
 
 
 def api_pages(path, params, token, max_pages=30):

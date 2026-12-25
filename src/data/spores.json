@@ -1,10 +1,10 @@
 {
-  "_generated": "2026-12-24T06:42:47+08:00",
+  "_generated": "2026-12-25T06:43:44+08:00",
   "schemaVersion": 1,
   "counts": {
-    "spores": 176,
-    "articles": 78,
-    "withMetrics": 165
+    "spores": 177,
+    "articles": 79,
+    "withMetrics": 166
   },
   "spores": [
     {
@@ -10354,16 +10354,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/Dgb5ji0I3_v",
       "template": "站方公告（新功能上線，你知道嗎開場短版）",
       "metrics": {
-        "views": 1791,
+        "views": 1793,
         "likes": 74,
         "reposts": 16,
         "comments": 4,
         "shares": 9
       },
       "metricsAsOf": {
-        "dPlus": 22,
-        "harvestDate": "2026-12-24 06:42",
-        "batch": "batch-2026-12-24-6-spores",
+        "dPlus": 23,
+        "harvestDate": "2026-12-25 06:43",
+        "batch": "batch-2026-12-25-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10442,6 +10442,16 @@
           "harvestDate": "2026-12-24 06:42",
           "batch": "batch-2026-12-24-6-spores",
           "views": 1791,
+          "likes": 74,
+          "reposts": 16,
+          "comments": 4,
+          "shares": 9
+        },
+        {
+          "dPlus": 23,
+          "harvestDate": "2026-12-25 06:43",
+          "batch": "batch-2026-12-25-6-spores",
+          "views": 1793,
           "likes": 74,
           "reposts": 16,
           "comments": 4,
@@ -10536,16 +10546,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DghxS9mIw2F",
       "template": "站方公告（識別手冊整本改版＋演算花磚，你知道嗎開場，3:4 直式八張輪播）",
       "metrics": {
-        "views": 6441,
+        "views": 6446,
         "likes": 434,
         "reposts": 58,
         "comments": 20,
         "shares": 43
       },
       "metricsAsOf": {
-        "dPlus": 20,
-        "harvestDate": "2026-12-24 06:42",
-        "batch": "batch-2026-12-24-6-spores",
+        "dPlus": 21,
+        "harvestDate": "2026-12-25 06:43",
+        "batch": "batch-2026-12-25-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10644,6 +10654,16 @@
           "harvestDate": "2026-12-24 06:42",
           "batch": "batch-2026-12-24-6-spores",
           "views": 6441,
+          "likes": 434,
+          "reposts": 58,
+          "comments": 20,
+          "shares": 43
+        },
+        {
+          "dPlus": 21,
+          "harvestDate": "2026-12-25 06:43",
+          "batch": "batch-2026-12-25-6-spores",
+          "views": 6446,
           "likes": 434,
           "reposts": 58,
           "comments": 20,
@@ -10830,16 +10850,16 @@
       "url": "https://www.threads.com/@taiwandotmd/post/DhRxdldDY9K",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": 518,
+        "views": 541,
         "likes": 1,
         "reposts": 0,
         "comments": 1,
         "shares": 0
       },
       "metricsAsOf": {
-        "dPlus": 1,
-        "harvestDate": "2026-12-24 06:42",
-        "batch": "batch-2026-12-24-6-spores",
+        "dPlus": 2,
+        "harvestDate": "2026-12-25 06:43",
+        "batch": "batch-2026-12-25-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10862,6 +10882,16 @@
           "reposts": 0,
           "comments": 1,
           "shares": 0
+        },
+        {
+          "dPlus": 2,
+          "harvestDate": "2026-12-25 06:43",
+          "batch": "batch-2026-12-25-6-spores",
+          "views": 541,
+          "likes": 1,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
         }
       ]
     },
@@ -10876,16 +10906,16 @@
       "url": "https://x.com/taiwandotmd/status/2135596197620617393",
       "template": "B 場景開場＋鄉民共鳴點（國安糖漿）",
       "metrics": {
-        "views": 154,
+        "views": 195,
         "likes": 1,
         "reposts": 1,
         "comments": 0,
         "shares": 1
       },
       "metricsAsOf": {
-        "dPlus": 1,
-        "harvestDate": "2026-12-24 06:42",
-        "batch": "batch-2026-12-24-6-spores",
+        "dPlus": 2,
+        "harvestDate": "2026-12-25 06:43",
+        "batch": "batch-2026-12-25-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10894,6 +10924,16 @@
           "harvestDate": "2026-12-24 06:42",
           "batch": "batch-2026-12-24-6-spores",
           "views": 154,
+          "likes": 1,
+          "reposts": 1,
+          "comments": 0,
+          "shares": 1
+        },
+        {
+          "dPlus": 2,
+          "harvestDate": "2026-12-25 06:43",
+          "batch": "batch-2026-12-25-6-spores",
+          "views": 195,
           "likes": 1,
           "reposts": 1,
           "comments": 0,
@@ -10919,9 +10959,9 @@
         "shares": null
       },
       "metricsAsOf": {
-        "dPlus": 1,
-        "harvestDate": "2026-12-24 06:42",
-        "batch": "batch-2026-12-24-6-spores",
+        "dPlus": 2,
+        "harvestDate": "2026-12-25 06:43",
+        "batch": "batch-2026-12-25-6-spores",
         "source": "harvest"
       },
       "history": [
@@ -10929,6 +10969,16 @@
           "dPlus": 1,
           "harvestDate": "2026-12-24 06:42",
           "batch": "batch-2026-12-24-6-spores",
+          "views": null,
+          "likes": 0,
+          "reposts": null,
+          "comments": 0,
+          "shares": null
+        },
+        {
+          "dPlus": 2,
+          "harvestDate": "2026-12-25 06:43",
+          "batch": "batch-2026-12-25-6-spores",
           "views": null,
           "likes": 0,
           "reposts": null,
@@ -10956,6 +11006,42 @@
       },
       "metricsAsOf": null,
       "history": []
+    },
+    {
+      "id": 187,
+      "slug": "聖嬰與台灣的冬天",
+      "articlePath": "knowledge/Nature/聖嬰與台灣的冬天.md",
+      "articleUrl": "/nature/聖嬰與台灣的冬天/",
+      "lang": "zh",
+      "platform": "threads",
+      "date": "2026-12-24",
+      "url": "https://www.threads.com/@taiwandotmd/post/DhUNPF5CeeA",
+      "template": "B 冷知識型",
+      "metrics": {
+        "views": 209,
+        "likes": 1,
+        "reposts": 0,
+        "comments": 1,
+        "shares": 0
+      },
+      "metricsAsOf": {
+        "dPlus": 1,
+        "harvestDate": "2026-12-25 06:43",
+        "batch": "batch-2026-12-25-6-spores",
+        "source": "harvest"
+      },
+      "history": [
+        {
+          "dPlus": 1,
+          "harvestDate": "2026-12-25 06:43",
+          "batch": "batch-2026-12-25-6-spores",
+          "views": 209,
+          "likes": 1,
+          "reposts": 0,
+          "comments": 1,
+          "shares": 0
+        }
+      ]
     }
   ],
   "byArticle": {
@@ -11010,6 +11096,7 @@
     "科技園區發展": [109, 110],
     "端午節": [146, 147],
     "紀懷新": [152, 153],
+    "聖嬰與台灣的冬天": [187],
     "聶永真": [66, 67],
     "臺灣前途決議文": [76, 77],
     "臺灣漫遊錄": [84, 85],

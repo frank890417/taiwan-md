@@ -1,0 +1,32 @@
+id: '大型語言模型'
+category: tech
+subcategory: 人工智慧
+fork_type: C
+
+display:
+  taiwan: '大型語言模型'
+  china: '大語言模型'
+
+english: 'large language model (LLM)'
+
+etymology:
+  origin: 'large language model 的直譯，縮寫 LLM。'
+  taiwan_path: '樂詞網的視覺藝術、測量及圖學、海洋科技名詞都收「大型語言模型」，其中測量及圖學並列「大語言模型」。'
+  china_path: '中國信息通信研究院的報告寫「大語言模型」，也常簡稱「大模型」。'
+  fork_cause: 'large 一字的譯法不同，台灣用「大型」，中國用「大」。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣也有人寫「大語言模型」，樂詞網有一個領域並列。'
+
+status: 'stable'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：large language model，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=large+language+model'
+  - '中國信息通信研究院《大模型推理優化關鍵技術及應用實踐研究報告（2026 年）》（簡體原文），https://www.caict.ac.cn/kxyj/qwfb/ztbg/202604/P020260415615308750699.pdf'
+
+added: '2026-12-24'
+updated: '2026-12-24'

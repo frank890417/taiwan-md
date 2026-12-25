@@ -103,11 +103,11 @@
     "society/taiwan-nuclear-debate",
     "history/shihmen-reservoir",
     "nature/taiwan-climate-change-net-zero-transition",
-    "geography/taipei-101",
     "geography/yunlin-county",
     "history/orchid-island-nuclear-waste",
     "history/taiwan-heritage-preservation-movement",
-    "society/urban-renewal-controversy"
+    "society/urban-renewal-controversy",
+    "geography/taichung-metro"
   ],
   "history/awakening-taiwanese-identity-1920s": [
     "people/chiang-wei-shui",
@@ -175,9 +175,9 @@
     "art/weiwuying-arts-center",
     "culture/taiwan-iron-window-grilles",
     "culture/taiwan-religion-and-temple-culture",
-    "geography/taipei-101",
     "geography/urban-character-and-regional-culture",
-    "history/grand-hotel-taipei"
+    "history/grand-hotel-taipei",
+    "geography/linkou-new-town"
   ],
   "history/chiang-state-funerals": [
     "people/chiang-ching-kuo",
@@ -454,10 +454,10 @@
     "geography/taitung-county",
     "history/dominican-order-taiwan",
     "history/kalivan-incident",
+    "people/barclay",
     "history/228-incident",
     "culture/ethnic-groups",
-    "history/taiping-steamer-disaster",
-    "people/thomas-barclay"
+    "history/taiping-steamer-disaster"
   ],
   "history/lin-family-massacre": [
     "history/kaohsiung-incident-formosa-incident",
@@ -483,11 +483,11 @@
     "history/taiwan-migration-ban",
     "society/taiwan-yuelao-matchmaker-map",
     "society/taiwanese-in-china",
+    "society/lgbtq-in-taiwan",
     "music/golden-melodies-legacy-taiwan-pop-music",
     "history/lin-shuang-wen-rebellion",
     "lifestyle/taiwan-arcade-culture-and-streetscapes",
-    "culture/taiwan-religion-and-temple-culture",
-    "history/opening-ports-trade"
+    "culture/taiwan-religion-and-temple-culture"
   ],
   "history/march-19-shooting-incident": [
     "politics/first-direct-presidential-election",
@@ -733,11 +733,11 @@
     "art/indigenous-literature",
     "culture/mandarin-language-movement",
     "geography/tainan-city",
+    "people/barclay",
     "culture/pe-oe-ji",
     "culture/taiwan-mandarin-evolution",
     "culture/taiwan-church-news",
-    "history/qing-dynasty-rule",
-    "culture/zhuyin-phonetic-symbols"
+    "history/qing-dynasty-rule"
   ],
   "history/sino-french-war-in-taiwan": [
     "history/dominican-order-taiwan",
@@ -876,8 +876,8 @@
     "geography/taoyuan-city",
     "people/huang-yu-chiao-democracy-elder",
     "history/taiwan-democratization",
-    "politics/first-direct-presidential-election",
-    "politics/recall-system"
+    "people/barclay",
+    "politics/first-direct-presidential-election"
   ],
   "history/taiwan-emigration-history": [
     "history/taiwan-migration-ban",
@@ -1062,11 +1062,11 @@
   "history/taiwan-railway-history": [
     "geography/western-trunk-railway",
     "history/first-steam-locomotive-tengyun",
+    "lifestyle/transportation-system",
     "food/taiwan-railway-bento",
     "history/taiwan-sugar-railway",
     "lifestyle/taiwan-high-speed-rail",
     "history/opening-the-mountains-pacifying-indigenous",
-    "lifestyle/transportation-system",
     "culture/truku-people"
   ],
   "history/taiwan-salt-industry": [
@@ -1097,7 +1097,7 @@
     "geography/taiwan-rail-undergrounding",
     "food/taiwan-railway-bento",
     "geography/alishan-forest-railway",
-    "culture/port-of-kaohsiung"
+    "lifestyle/transportation-system"
   ],
   "history/taiwan-transitional-justice": [
     "history/national-human-rights-museum",
@@ -1126,8 +1126,8 @@
     "art/taiwanese-literature-during-japanese-rule",
     "history/social-movements-during-japanese-rule",
     "people/yin-haiguang-liberalism-philosopher",
-    "people/xie-xuehong",
-    "culture/walking-through-the-past-together"
+    "society/lgbtq-in-taiwan",
+    "people/xie-xuehong"
   ],
   "history/taiwanese-peoples-party-1927": [
     "history/social-movements-during-japanese-rule",
@@ -1367,7 +1367,7 @@
     "art/graffiti-and-street-art-in-taiwan",
     "geography/taoyuan-city",
     "geography/yilan-county",
-    "geography/linkou-new-town"
+    "geography/hsinchu-city"
   ],
   "geography/beitou-hot-spring-street": [
     "geography/taiwan-hot-springs-landscape",
@@ -1386,18 +1386,18 @@
     "geography/new-taipei-city",
     "history/lin-shuang-wen-rebellion",
     "culture/taiwan-historic-streets-and-commercial-districts",
-    "geography/taichung-city",
-    "geography/zhushan-township"
+    "geography/hsinchu-city",
+    "geography/taichung-city"
   ],
   "geography/chiayi-city": [
     "geography/chiayi-county",
     "geography/lienchiang-county",
     "geography/new-taipei-city",
+    "geography/hsinchu-city",
     "people/chen-yi",
     "geography/zhongshan-north-road-tiaotong",
     "geography/alishan-forest-railway",
-    "geography/kaohsiung-city",
-    "geography/yilan-county"
+    "geography/kaohsiung-city"
   ],
   "geography/chiayi-county": [
     "geography/alishan-forest-railway",
@@ -1416,8 +1416,8 @@
     "geography/taiwan-rail-undergrounding",
     "geography/tamsui-xinyi-line",
     "history/taipei-main-station",
-    "geography/zhonghe-xinlu-line",
-    "geography/sanying-line"
+    "lifestyle/transportation-system",
+    "geography/zhonghe-xinlu-line"
   ],
   "geography/climate": [
     "geography/taiwan-reservoirs-and-water-resource-management",
@@ -1540,14 +1540,14 @@
     "culture/taiwan-mandarin-evolution"
   ],
   "geography/hsinchu-city": [
-    "technology/science-park-development",
-    "geography/urban-character-and-regional-culture",
-    "economy/industrial-transformation-from-manufacturing-to-innovation",
-    "geography/zhushan-township",
-    "geography/taoyuan-city",
     "geography/taichung-city",
-    "geography/changhua-county",
-    "geography/hsinchu-county"
+    "technology/science-park-development",
+    "geography/taoyuan-city",
+    "geography/chiayi-city",
+    "culture/hsinchu-city-god-temple",
+    "geography/urban-character-and-regional-culture",
+    "geography/zhushan-township",
+    "geography/lienchiang-county"
   ],
   "geography/hsinchu-county": [
     "geography/miaoli-county",
@@ -1555,9 +1555,9 @@
     "geography/taiwan-urban-development-and-rural-urban-divide",
     "culture/sky-lanterns-pingxi",
     "economy/top-50-companies-taiwan",
+    "geography/hsinchu-city",
     "culture/jiaobei-divination-blocks",
-    "technology/science-park-development",
-    "food/night-market-culture"
+    "technology/science-park-development"
   ],
   "geography/hualien-county": [
     "history/kalivan-incident",
@@ -1637,7 +1637,7 @@
     "geography/taichung-city",
     "geography/wuqiu",
     "geography/chiayi-county",
-    "technology/submarine-cables-taiwan-lifeline"
+    "geography/data-taiwan-22-cities"
   ],
   "geography/lin-an-tai-historical-house": [
     "history/taiwan-heritage-preservation-movement",
@@ -1833,11 +1833,11 @@
     "history/taiwan-provincial-status",
     "geography/taoyuan-city",
     "geography/pingtung-county",
+    "geography/hsinchu-city",
     "geography/taipei-city",
     "people/shao-you-lian",
     "geography/lienchiang-county",
-    "geography/taichung-metro",
-    "geography/new-taipei-city"
+    "geography/taichung-metro"
   ],
   "geography/taichung-metro": [
     "geography/sanying-line",
@@ -1852,22 +1852,22 @@
   "geography/tainan-city": [
     "history/taiwan-maritime-trade-history",
     "history/dutch-spanish-and-koxinga-era",
+    "people/barclay",
     "culture/taiwan-historic-streets-and-commercial-districts",
     "history/fort-zeelandia",
     "history/tungning-kingdom",
     "people/koxinga",
-    "history/port-of-taichung",
-    "geography/kinmen-county"
+    "history/port-of-taichung"
   ],
   "geography/taipei-101": [
+    "society/taiwan-disaster-volunteer-culture",
+    "nature/daan-river-yitian-sword",
     "technology/hsuehshan-tunnel",
     "lifestyle/history-of-taiwan-mrt-development",
     "history/921-jiji-earthquake",
     "geography/tectonic-plates-and-seismic-activity",
-    "society/taiwan-disaster-volunteer-culture",
-    "nature/daan-river-yitian-sword",
-    "geography/taipei-city",
-    "society/earthquakes-in-taiwan"
+    "economy/taiwan-stock-market",
+    "geography/taipei-city"
   ],
   "geography/taipei-city": [
     "geography/bangka",
@@ -2091,11 +2091,11 @@
   ],
   "geography/wuqiu": [
     "geography/lienchiang-county",
-    "technology/submarine-cables-taiwan-lifeline",
     "geography/kinmen-county",
     "geography/taitung-county",
     "history/port-of-taichung",
     "geography/wuri",
+    "technology/submarine-cables-taiwan-lifeline",
     "history/green-island-prison",
     "history/hukou-camp-shengli-road-memory"
   ],
@@ -2145,9 +2145,9 @@
     "geography/taiwan-urban-development-and-rural-urban-divide",
     "geography/taoyuan-city",
     "geography/bannan-line",
-    "lifestyle/transportation-system",
     "geography/chiayi-city",
-    "geography/beida-special-district-sanxia"
+    "geography/beida-special-district-sanxia",
+    "lifestyle/transportation-system"
   ],
   "geography/yongkang-street": [
     "geography/gongguan",
@@ -2211,10 +2211,10 @@
   ],
   "geography/zhushan-township": [
     "geography/fengyuan",
+    "geography/hsinchu-city",
     "geography/yunlin-county",
     "geography/changhua-county",
     "history/taiwan-provincial-status",
-    "geography/hsinchu-city",
     "geography/dali-old-street",
     "geography/taichung-city",
     "geography/bangka"
@@ -2232,12 +2232,12 @@
   "culture/amis-age-set-system": [
     "economy/aama-taipei-cradle-program",
     "culture/schoolyard-rhymes",
-    "politics/nine-in-one-elections-explained",
     "culture/indigenous-weaving-taiwan",
     "society/taiwan-neighborhood-and-li-culture",
     "society/military-service-in-taiwan",
     "culture/elder-greeting-images",
-    "culture/puyuma"
+    "culture/puyuma",
+    "politics/village-chief-system"
   ],
   "culture/ancestral-spirits": [
     "culture/bunun-millet-rituals",
@@ -2360,9 +2360,9 @@
     "society/taiwan-asian-games"
   ],
   "culture/christianity-in-taiwan": [
+    "people/barclay",
     "people/chiang-wei-shui",
     "history/taiwan-white-terror",
-    "people/thomas-barclay",
     "history/awakening-taiwanese-identity-1920s",
     "history/indigenous-peoples-history-and-naming-movement",
     "culture/taiwan-church-news",
@@ -2533,11 +2533,11 @@
     "culture/mengjia-longshan-temple",
     "culture/guan-sheng-di-jun-belief",
     "geography/taipei-city",
+    "geography/hsinchu-city",
     "geography/taichung-city",
     "culture/taiwan-religion-and-temple-culture",
     "geography/bangka",
-    "geography/dalongdong",
-    "culture/national-theater-and-concert-hall"
+    "geography/dalongdong"
   ],
   "culture/indigenous-language-revitalization-movement": [
     "society/taiwan-indigenous-education-and-language-revival",
@@ -2617,7 +2617,7 @@
     "culture/national-palace-museum",
     "food/rice-ball",
     "food/chishang-bento",
-    "people/huang-shan-liao"
+    "lifestyle/taiwan-garbage-truck-music"
   ],
   "culture/kanakanavu": [
     "culture/hla-alua-people",
@@ -2726,8 +2726,8 @@
     "culture/dragon-boat-festival",
     "lifestyle/taiwan-traditional-markets-and-market-culture",
     "culture/manyue-month-old-baby-celebration",
-    "food/taiwanese-popcorn-chicken-redux",
-    "culture/taiwan-advertising-history"
+    "culture/taiwan-advertising-history",
+    "food/taiwan-food-overview"
   ],
   "culture/national-central-library-taiwan": [
     "technology/national-cultural-memory-bank",
@@ -2802,10 +2802,10 @@
   "culture/pe-oe-ji": [
     "society/history-of-taiwan-media",
     "culture/taiwan-church-news",
-    "people/thomas-barclay",
     "culture/zhuyin-phonetic-symbols",
     "culture/taiwan-letterpress-printing",
     "technology/east-asian-input-methods",
+    "people/barclay",
     "history/taiwan-minpao-newspaper",
     "people/william-campbell"
   ],
@@ -2911,13 +2911,13 @@
   ],
   "culture/si-siu-a-lunar-new-year-snacks": [
     "food/zongzi-rice-dumpling",
-    "food/taiwanese-popcorn-chicken-redux",
     "food/prison-visit-meals",
     "culture/manyue-month-old-baby-celebration",
     "culture/lunar-july-ghost-month",
     "food/gua-bao",
     "culture/loanwords-and-language-contact-in-taiwan",
-    "lifestyle/taiwan-mahjong-and-celebrity-shortage"
+    "lifestyle/taiwan-mahjong-and-celebrity-shortage",
+    "food/oil-rice"
   ],
   "culture/sky-lanterns-pingxi": [
     "geography/hsinchu-county",
@@ -2991,8 +2991,8 @@
   ],
   "culture/taiwan-church-news": [
     "society/history-of-taiwan-media",
-    "people/thomas-barclay",
     "culture/pe-oe-ji",
+    "people/barclay",
     "history/taiwan-minpao-newspaper",
     "lifestyle/taiwan-post-office",
     "technology/lifting-of-press-ban",
@@ -3294,10 +3294,10 @@
     "culture/taiwan-religion-and-temple-culture",
     "culture/traditional-festivals-and-celebrations",
     "culture/guan-sheng-di-jun-belief",
-    "technology/submarine-cables-taiwan-lifeline",
     "food/night-market-culture",
     "music/taiwan-music-festival-culture",
-    "society/taiwan-yuelao-matchmaker-map"
+    "society/taiwan-yuelao-matchmaker-map",
+    "nature/taiwan-mountains-and-hiking-culture"
   ],
   "culture/taiwan-tv-glove-puppetry": [
     "art/traditional-arts-of-taiwan",
@@ -3491,13 +3491,13 @@
   ],
   "culture/truku-people": [
     "geography/hualien-county",
+    "food/braised-pork-rice",
     "history/indigenous-peoples-history-and-naming-movement",
     "people/ximurong",
     "history/taiwan-railway-history",
     "culture/kavalan-people",
     "culture/ethnic-groups",
-    "nature/mikado-pheasant",
-    "culture/hla-alua-people"
+    "nature/mikado-pheasant"
   ],
   "culture/tsou-mayasvi-festival": [
     "culture/traditional-festivals-and-celebrations",
@@ -3620,10 +3620,10 @@
     "food/chishang-bento"
   ],
   "food/beef-noodle-soup": [
-    "food/braised-pork-rice",
     "food/military-dependents-village-cuisine",
     "food/tainan-danzai-noodles",
     "food/taiwanese-new-immigrant-culinary-fusion",
+    "food/braised-pork-rice",
     "food/taiwanese-noodle-culture",
     "food/ba-wan-meatball",
     "food/oil-rice",
@@ -3642,12 +3642,12 @@
   "food/braised-pork-rice": [
     "food/beef-noodle-soup",
     "food/ba-wan-meatball",
-    "food/chiayi-turkey-rice",
-    "food/oil-rice",
-    "food/rice-ball",
     "food/formosa-chang",
-    "food/taiwan-fermented-and-pickled-foods",
-    "food/taiwan-food-overview"
+    "food/taiwan-food-overview",
+    "food/military-dependents-village-cuisine",
+    "food/oil-rice",
+    "food/siu-mei-bento-taiwan",
+    "food/zongzi-rice-dumpling"
   ],
   "food/bubble-tea": [
     "food/hand-shaken-drink-culture",
@@ -3662,12 +3662,12 @@
   "food/chiayi-turkey-rice": [
     "food/taiwan-food-overview",
     "food/beef-noodle-soup",
-    "food/braised-pork-rice",
-    "food/taiwanese-popcorn-chicken-redux",
     "food/oil-rice",
     "food/tainan-danzai-noodles",
     "food/taiwanese-noodle-culture",
-    "food/prison-visit-meals"
+    "food/prison-visit-meals",
+    "nature/formosan-rock-macaque",
+    "food/taiwanese-turnip-cake"
   ],
   "food/chishang-bento": [
     "food/taiwan-railway-bento",
@@ -3691,13 +3691,13 @@
   ],
   "food/coffin-bread": [
     "food/taiwan-food-overview",
+    "food/taiwanese-popcorn-chicken-redux",
     "food/taiwan-tea-eggs",
     "food/oyster-omelet",
     "food/wheel-cakes-imagawayaki",
     "food/taiwan-apple-bread",
     "food/oil-rice",
-    "food/international-brand-localization-taiwan",
-    "food/rice-ball"
+    "food/international-brand-localization-taiwan"
   ],
   "food/da-chang-bao-xiao-chang": [
     "food/oil-rice",
@@ -3760,14 +3760,14 @@
     "nature/taiwanese-indigenous-ecological-wisdom-conservation"
   ],
   "food/formosa-chang": [
-    "food/taiwanese-popcorn-chicken-redux",
     "food/siu-mei-bento-taiwan",
+    "food/braised-pork-rice",
+    "food/taiwanese-popcorn-chicken-redux",
     "economy/bafang-dumpling",
     "food/mai-dang-le-burger",
     "food/tainan-danzai-noodles",
     "food/dandan-hamburger",
-    "food/taiwan-pastry-culture",
-    "food/taiwan-breakfast-culture"
+    "food/taiwan-pastry-culture"
   ],
   "food/golden-age-echoes-taiwan-tea-culture": [
     "culture/taiwanese-tea-culture-and-living-aesthetics",
@@ -3794,10 +3794,10 @@
     "food/pork-heart-vermicelli",
     "food/siu-mei-bento-taiwan",
     "food/tainan-central-west-district-street-food-culture",
+    "food/taiwanese-popcorn-chicken-redux",
     "food/mai-dang-le-burger",
     "culture/lunar-july-ghost-month",
-    "food/taiwan-specialty-home-cooking",
-    "culture/si-siu-a-lunar-new-year-snacks"
+    "food/taiwan-specialty-home-cooking"
   ],
   "food/hakka-food-culture": [
     "food/lei-cha-pounded-tea",
@@ -3891,13 +3891,13 @@
   ],
   "food/mai-dang-le-burger": [
     "food/dandan-hamburger",
+    "food/taiwanese-popcorn-chicken-redux",
     "food/taiwan-breakfast-culture",
     "economy/85c-bakery-cafe",
     "lifestyle/convenience-store-culture",
     "food/taiwan-railway-bento",
     "economy/taiwan-enterprise-uni-president",
-    "economy/bafang-dumpling",
-    "food/international-brand-localization-taiwan"
+    "economy/bafang-dumpling"
   ],
   "food/marble-soda": [
     "geography/suao-cold-spring",
@@ -3917,7 +3917,7 @@
     "food/taiwan-hotpot-culture",
     "lifestyle/taiwan-traditional-markets-and-market-culture",
     "food/tainan-danzai-noodles",
-    "food/dandan-hamburger"
+    "food/braised-pork-rice"
   ],
   "food/milkfish-congee": [
     "food/taiwan-seafood-culture",
@@ -3926,8 +3926,8 @@
     "food/tainan-central-west-district-street-food-culture",
     "history/yuan-xing-cattle-beef-soup-history",
     "food/siu-mei-bento-taiwan",
-    "food/taiwanese-popcorn-chicken-redux",
-    "food/stinky-tofu"
+    "food/stinky-tofu",
+    "food/taiwanese-noodle-culture"
   ],
   "food/mingjian-puchung-tea": [
     "culture/taiwanese-tea-culture-and-living-aesthetics",
@@ -3953,8 +3953,8 @@
     "food/beef-noodle-soup",
     "food/rice-ball",
     "food/chiayi-turkey-rice",
-    "food/braised-pork-rice",
     "food/da-chang-bao-xiao-chang",
+    "food/braised-pork-rice",
     "food/taiwan-tea-eggs",
     "food/taiwan-food-overview",
     "food/prison-visit-meals"
@@ -4015,9 +4015,9 @@
     "economy/taiwan-paper-industry",
     "food/heysong-soft-drinks",
     "food/kinmen-kaoliang-liquor",
+    "food/braised-pork-rice",
     "food/shulin-red-yeast-rice",
-    "technology/beverage-sealing-machine",
-    "food/beef-noodle-soup"
+    "technology/beverage-sealing-machine"
   ],
   "food/rice-ball": [
     "food/oil-rice",
@@ -4054,10 +4054,10 @@
     "food/puli-shaoxing-wine",
     "people/xu-wen-long-chimei-founder-violin-entrepreneur",
     "food/taiwan-soy-sauce",
+    "food/braised-pork-rice",
     "food/lei-cha-pounded-tea",
     "culture/traditional-festivals-and-celebrations",
-    "food/taiwan-food-overview",
-    "food/bubble-tea"
+    "food/taiwan-food-overview"
   ],
   "food/siu-mei-bento-taiwan": [
     "food/dandan-hamburger",
@@ -4065,9 +4065,9 @@
     "food/formosa-chang",
     "food/taiwan-breakfast-culture",
     "food/taiwan-railway-bento",
+    "food/braised-pork-rice",
     "food/taiwan-bread-and-baking",
-    "food/mai-dang-le-burger",
-    "lifestyle/taiwan-traditional-markets-and-market-culture"
+    "food/mai-dang-le-burger"
   ],
   "food/stinky-tofu": [
     "food/taiwan-fermented-and-pickled-foods",
@@ -4077,7 +4077,7 @@
     "lifestyle/taiwan-traditional-markets-and-market-culture",
     "food/ma-wai-soup",
     "food/taiwan-lu-wei-braised-snacks",
-    "food/taiwanese-popcorn-chicken-redux"
+    "food/taiwan-apple-bread"
   ],
   "food/sugar-onion-tang-tsung": [
     "food/hsinkang-taffy",
@@ -4113,10 +4113,10 @@
     "food/beef-soup",
     "food/pork-heart-vermicelli",
     "food/tainan-danzai-noodles",
+    "food/taiwanese-popcorn-chicken-redux",
     "food/taiwanese-noodle-culture",
     "food/taiwan-breakfast-culture",
     "food/milkfish-congee",
-    "food/taiwanese-popcorn-chicken-redux",
     "food/ba-wan-meatball"
   ],
   "food/tainan-danzai-noodles": [
@@ -4223,11 +4223,11 @@
     "food/chiayi-turkey-rice",
     "food/military-dependents-village-cuisine",
     "food/taiwan-rice-cuisine-culture",
+    "food/taiwanese-popcorn-chicken-redux",
     "food/taiwan-breakfast-culture",
     "food/taiwanese-new-immigrant-culinary-fusion",
     "food/beef-noodle-soup",
-    "food/ba-wan-meatball",
-    "food/coffin-bread"
+    "food/braised-pork-rice"
   ],
   "food/taiwan-fruit-kingdom": [
     "culture/taiwan-indigenous-mythology",
@@ -4420,14 +4420,14 @@
     "food/chiayi-turkey-rice"
   ],
   "food/taiwanese-popcorn-chicken-redux": [
+    "food/mai-dang-le-burger",
     "food/taiwanese-street-food",
     "food/taiwan-breakfast-culture",
-    "food/formosa-chang",
-    "food/taiwanese-tofu-pudding",
-    "lifestyle/taiwan-traditional-markets-and-market-culture",
-    "food/chiayi-turkey-rice",
+    "food/tainan-central-west-district-street-food-culture",
     "food/taiwan-food-overview",
-    "economy/night-market-economics"
+    "food/formosa-chang",
+    "food/coffin-bread",
+    "food/taiwanese-new-immigrant-culinary-fusion"
   ],
   "food/taiwanese-street-food": [
     "economy/night-market-economics",
@@ -4436,15 +4436,15 @@
     "lifestyle/xiaobei-department-store",
     "lifestyle/convenience-store-culture",
     "food/bubble-tea",
-    "food/taiwanese-popcorn-chicken-redux",
-    "economy/taiwan-foreign-trade-and-global-supply-chain"
+    "economy/taiwan-foreign-trade-and-global-supply-chain",
+    "food/taiwanese-popcorn-chicken-redux"
   ],
   "food/taiwanese-tofu-pudding": [
     "food/stinky-tofu",
-    "food/taiwanese-popcorn-chicken-redux",
     "people/muscle-mountain",
     "lifestyle/taiwan-traditional-markets-and-market-culture",
     "food/taiwan-food-overview",
+    "food/taiwanese-popcorn-chicken-redux",
     "food/taiwanese-noodle-culture",
     "food/taiwan-fermented-and-pickled-foods",
     "food/ba-wan-meatball"
@@ -4455,8 +4455,8 @@
     "food/chiayi-turkey-rice",
     "food/taiwan-food-overview",
     "food/taiwan-bread-and-baking",
-    "culture/taiwanese-life-ceremony-traditions",
     "food/braised-pork-rice",
+    "culture/taiwanese-life-ceremony-traditions",
     "food/taiwan-banquet-culture"
   ],
   "food/wheel-cakes-imagawayaki": [
@@ -4471,13 +4471,13 @@
   ],
   "food/zongzi-rice-dumpling": [
     "culture/traditional-festivals-and-celebrations",
+    "food/braised-pork-rice",
     "culture/si-siu-a-lunar-new-year-snacks",
     "culture/mid-autumn-festival",
     "food/oyster-omelet",
     "culture/taiwanese-tea-culture-and-living-aesthetics",
     "culture/dragon-boat-festival",
-    "food/taiwan-seafood-culture",
-    "food/taiwan-food-overview"
+    "food/taiwan-seafood-culture"
   ],
   "art/alien-art-centre": [
     "art/presidential-office-building-taipei",
@@ -4770,12 +4770,12 @@
     "art/taiwanese-photography"
   ],
   "art/postwar-taiwanese-literature": [
-    "people/thomas-barclay",
     "people/lin-liang-childrens-literature",
     "people/chiang-ching-kuo",
     "people/hu-shih",
     "art/contemporary-taiwanese-literature",
     "history/taiwan-transitional-justice",
+    "people/barclay",
     "culture/orphan-of-asia",
     "people/tzuyu"
   ],
@@ -5360,8 +5360,8 @@
     "music/contemporary-indigenous-singer-songwriters"
   ],
   "music/taiwan-soundscape": [
-    "lifestyle/taiwan-garbage-truck-music",
     "culture/taiwan-soundscape",
+    "lifestyle/taiwan-garbage-truck-music",
     "lifestyle/taiwan-parks-and-everyday-leisure",
     "politics/taiwan-campaign-rallies",
     "music/indigenous-music-traditions",
@@ -5504,10 +5504,10 @@
     "technology/taiwan-tech-storytelling",
     "technology/ai-hardware-supply-chain",
     "people/jensen-huang",
+    "economy/tsmc",
     "economy/top-50-companies-taiwan",
     "economy/asus-computer",
-    "people/stan-shih",
-    "economy/tsmc"
+    "people/stan-shih"
   ],
   "technology/digital-id-and-digital-government": [
     "technology/open-culture-foundation",
@@ -5554,10 +5554,10 @@
     "geography/yilan-county",
     "lifestyle/national-highway-system",
     "geography/bannan-line",
-    "lifestyle/taiwan-high-speed-rail",
     "lifestyle/transportation-system",
-    "geography/taipei-101",
-    "lifestyle/history-of-taiwan-mrt-development"
+    "lifestyle/taiwan-high-speed-rail",
+    "lifestyle/history-of-taiwan-mrt-development",
+    "geography/taipei-101"
   ],
   "technology/instagram-in-taiwan": [
     "technology/threads-in-taiwan",
@@ -5712,11 +5712,11 @@
   "technology/science-park-development": [
     "economy/industrial-transformation-from-manufacturing-to-innovation",
     "history/kaohsiung-export-processing-zone",
+    "economy/tsmc",
     "economy/foxconn-precision-industry",
     "technology/nvidia-in-taiwan",
     "economy/taiwan-machine-tool-industry",
     "economy/top-50-companies-taiwan",
-    "economy/tsmc",
     "geography/urban-character-and-regional-culture"
   ],
   "technology/semiconductor-water-use-and-taiwan-water-resources": [
@@ -5741,13 +5741,13 @@
   ],
   "technology/submarine-cables-taiwan-lifeline": [
     "technology/taiwan-online-community-migration",
-    "culture/taiwan-temple-festivals-and-performance-troupes",
-    "geography/taitung-county",
-    "lifestyle/utility-poles-and-transformer-boxes",
-    "geography/data-taiwan-22-cities",
-    "geography/lienchiang-county",
+    "lifestyle/line-app-in-taiwan",
+    "technology/hsuehshan-tunnel",
+    "economy/tsmc",
     "technology/taiwan-ai-in-daily-life",
-    "technology/e-commerce-and-digital-payment-ecosystem"
+    "society/sunflower-movement",
+    "society/taiwan-disaster-volunteer-culture",
+    "society/taiwan-grid-resilience"
   ],
   "technology/taide": [
     "society/encyclopedia-of-taiwan",
@@ -5781,13 +5781,13 @@
   ],
   "technology/taiwan-ai-academy": [
     "technology/ai-development-in-taiwan",
+    "economy/tsmc",
     "economy/delta-electronics-taiwan-power-giant",
     "people/shen-sheng-po",
     "economy/taiwan-self-media-creator-economy",
     "technology/taiwan-teachers-and-ai-education",
     "people/chi-huai-hsin",
-    "economy/acer-pc-industry-pioneer",
-    "society/kuma-academy-civil-defense-school"
+    "economy/acer-pc-industry-pioneer"
   ],
   "technology/taiwan-ai-in-daily-life": [
     "lifestyle/taiwan-healthcare-and-national-health-insurance",
@@ -6102,12 +6102,12 @@
   "technology/tamsui-river-bridge": [
     "geography/taiwan-rail-undergrounding",
     "technology/hsuehshan-tunnel",
-    "geography/taipei-101",
     "art/new-taipei-city-museum-of-art",
     "lifestyle/taiwan-high-speed-rail",
     "history/xiluo-bridge",
     "geography/sanying-line",
-    "geography/roc-aesthetics"
+    "geography/roc-aesthetics",
+    "geography/alishan-forest-railway"
   ],
   "technology/tasa-taiwan-space-agency": [
     "technology/taiwan-space-industry-development",
@@ -6194,9 +6194,9 @@
     "nature/taiwan-forest-ecosystems",
     "nature/taiwan-alpine-ecosystems-glacial-relicts",
     "geography/geography-and-geology",
+    "geography/taipei-101",
     "lifestyle/taiwan-street-trees",
     "nature/tawny-fish-owl",
-    "geography/taipei-101",
     "nature/endemic-species"
   ],
   "nature/endemic-species": [
@@ -6709,6 +6709,16 @@
     "art/yeh-ting-hao",
     "people/rainie-yang"
   ],
+  "people/barclay": [
+    "culture/taiwan-church-news",
+    "culture/christianity-in-taiwan",
+    "society/history-of-taiwan-media",
+    "geography/tainan-city",
+    "culture/pe-oe-ji",
+    "people/william-campbell",
+    "history/taiwan-elections-and-party-politics",
+    "history/taiwan-parliament-petition-movement"
+  ],
   "people/bernard-tseng": [
     "people/a-han",
     "culture/taiwan-bar",
@@ -6790,11 +6800,11 @@
     "people/tzuyu"
   ],
   "people/chang-chun": [
-    "politics/2027-legislative-by-elections",
     "people/ho-hsin-chun",
     "politics/2026-local-elections-taiwan",
     "politics/taiwan-election-recount",
     "people/lu-hsiu-yan",
+    "politics/2027-legislative-by-elections",
     "politics/party-alternation",
     "politics/lai-lai-lai-zenmeyang-chant",
     "people/ji-lin-lian"
@@ -6802,12 +6812,12 @@
   "people/chang-chung-jen-chung-i-twins": [
     "people/lin-yang-duo-taiwan-badminton-champions",
     "history/taiwan-white-terror",
+    "people/barclay",
     "culture/christianity-in-taiwan",
     "people/chi-cheng-flying-antelope",
     "people/su-wei-hsieh-wimbledon-champion",
     "people/tzuyu",
-    "geography/taipei-city",
-    "geography/taoyuan-city"
+    "geography/taipei-city"
   ],
   "people/chang-yu-sheng-singer": [
     "people/bobby-chen-indie-music-pioneer",
@@ -7122,10 +7132,10 @@
   "people/chi-huai-hsin": [
     "people/ethan-tu",
     "people/jamie-lin-ai-industry-pioneer",
+    "economy/tsmc",
     "technology/ai-development-in-taiwan",
     "technology/taiwan-ai-academy",
     "people/steve-chen-youtube-cofounder",
-    "economy/tsmc",
     "society/encyclopedia-of-taiwan",
     "people/puma-shen"
   ],
@@ -7144,10 +7154,10 @@
     "art/invisible-taiwan",
     "society/the-reporter-investigative-journalism",
     "art/invisible-nation",
+    "geography/taipei-101",
     "history/ten-major-construction-projects",
     "people/chen-wei-yin-mlb-pitcher",
-    "people/chen-yu-hsun-taiwan-comedy-film-magician",
-    "art/first-image-creative"
+    "people/chen-yu-hsun-taiwan-comedy-film-magician"
   ],
   "people/chia-yung-chieh": [
     "people/hsu-mei-hua-financial-commentator",
@@ -7286,8 +7296,8 @@
     "people/lee-yuan-tseh",
     "people/kuo-cheng-kuang",
     "people/tai-yu-wu",
-    "art/yeh-ting-hao",
-    "people/che-yu-wu"
+    "geography/hsinchu-city",
+    "art/yeh-ting-hao"
   ],
   "people/chu-tien-wen": [
     "people/tsai-ming-liang",
@@ -7460,10 +7470,10 @@
     "people/a-han"
   ],
   "people/frank-huang-psmc": [
-    "economy/tsmc",
     "people/tsmc-morris-chang",
     "technology/taiwan-tech-storytelling",
     "people/jensen-huang",
+    "economy/tsmc",
     "technology/nvidia-in-taiwan",
     "people/steve-chang",
     "people/chiu-chi-hung-physicist",
@@ -7524,10 +7534,10 @@
     "culture/christianity-in-taiwan",
     "people/yu-yong-he",
     "history/1895-taiwan-resistance-war",
-    "people/thomas-barclay",
     "people/robert-swinhoe-naturalist",
     "history/taiwan-railway-history",
-    "people/tsai-heipi"
+    "people/tsai-heipi",
+    "people/barclay"
   ],
   "people/gwei-lun-mei-versatile-taiwanese-actress": [
     "people/niu-cheng-ze-controversial-filmmaker-monga-director",
@@ -7544,10 +7554,10 @@
     "politics/recall-system",
     "politics/first-direct-presidential-election",
     "politics/party-alternation",
-    "politics/2027-legislative-by-elections",
     "politics/2026-local-elections-taiwan",
     "people/tsai-ing-wen",
-    "geography/kaohsiung-city"
+    "geography/kaohsiung-city",
+    "people/ho-hsin-chun"
   ],
   "people/hatta-yoichi": [
     "history/chianan-irrigation-canal",
@@ -7605,9 +7615,9 @@
     "people/hsu-chiao-hsin",
     "people/chang-chun",
     "politics/han-kuo-yu-wave",
-    "politics/2027-legislative-by-elections",
     "people/han-kuo-yu",
-    "politics/party-alternation"
+    "politics/party-alternation",
+    "politics/2026-taipei-mayoral-election"
   ],
   "people/hong-chih-kuo-taiwanese-left-handed-pitcher": [
     "people/chien-ming-wang-mlb-sinker-ace",
@@ -9006,8 +9016,8 @@
     "technology/computex",
     "people/che-yu-wu",
     "economy/taiwanese-companies-quanta-computer",
-    "economy/taiwanese-companies-realtek-semiconductor",
-    "people/steve-chang"
+    "economy/tsmc",
+    "economy/taiwanese-companies-realtek-semiconductor"
   ],
   "people/stanley-yen": [
     "society/za-share",
@@ -9040,14 +9050,14 @@
     "people/yeh-kuo-yi-electronics-manufacturing-pioneer"
   ],
   "people/steve-chen-youtube-cofounder": [
+    "economy/tsmc",
     "people/jerry-yang-yahoo-cofounder",
     "economy/delta-electronics-taiwan-power-giant",
     "people/jensen-huang",
     "economy/taiwan-self-media-creator-economy",
     "people/ceylan-youtuber",
     "culture/taiwan-youtuber-industry",
-    "people/zun",
-    "people/chi-huai-hsin"
+    "people/zun"
   ],
   "people/su-beng": [
     "people/momofuku-ando-instant-noodle-inventor",
@@ -9176,8 +9186,8 @@
     "technology/taiwan-semiconductor-industry",
     "economy/taiwan-enterprise-uni-president",
     "economy/delta-electronics-taiwan-power-giant",
-    "technology/taiwan-robotics-industry",
-    "technology/taiwan-ai-academy"
+    "economy/tsmc",
+    "technology/taiwan-robotics-industry"
   ],
   "people/tgop": [
     "culture/taiwan-youtuber-industry",
@@ -9188,16 +9198,6 @@
     "society/united-front-tour-groups",
     "people/huang-brothers-youtubers",
     "technology/instagram-in-taiwan"
-  ],
-  "people/thomas-barclay": [
-    "culture/taiwan-church-news",
-    "society/history-of-taiwan-media",
-    "culture/pe-oe-ji",
-    "people/william-campbell",
-    "culture/christianity-in-taiwan",
-    "art/postwar-taiwanese-literature",
-    "history/taiwan-democratization",
-    "history/taiwan-elections-and-party-politics"
   ],
   "people/three-degrees-c-youtuber": [
     "people/zun",
@@ -9312,16 +9312,16 @@
   "people/tsai-tung-jung": [
     "history/indigenous-peoples-history-and-naming-movement",
     "society/taiwanese-overseas-and-diaspora",
-    "society/lgbtq-in-taiwan",
     "politics/taiwan-referendum-system",
     "people/cho-jung-tai",
     "society/taiwan-community-colleges",
     "history/taiwan-parliament-petition-movement",
-    "people/tsai-pei-huo"
+    "people/tsai-pei-huo",
+    "people/lien-chan"
   ],
   "people/tsao-hsing-cheng-from-chip-tycoon-to-anti-china-defender": [
-    "economy/tsmc",
     "economy/united-microelectronics-corporation",
+    "economy/tsmc",
     "technology/taiwan-semiconductor-industry",
     "history/withdrawal-from-united-nations",
     "people/tsmc-morris-chang",
@@ -9460,7 +9460,7 @@
     "people/li-mei-shu"
   ],
   "people/william-campbell": [
-    "people/thomas-barclay",
+    "people/barclay",
     "culture/pe-oe-ji",
     "culture/taiwan-church-news",
     "society/history-of-taiwan-media",
@@ -9537,7 +9537,7 @@
     "people/chen-wen-yu-plant-breeder",
     "economy/taiwan-machine-tool-industry",
     "people/terry-gou",
-    "music/taiwan-folk-music-and-songs"
+    "economy/tsmc"
   ],
   "people/ya-hsien-poet": [
     "people/yin-haiguang-liberalism-philosopher",
@@ -9795,19 +9795,19 @@
     "politics/puma-shen-wave",
     "politics/party-alternation",
     "people/chiang-wan-an",
+    "politics/2027-legislative-by-elections",
     "politics/party-list-legislators-taiwan",
-    "people/ho-hsin-chun",
-    "people/tsai-ing-wen"
+    "people/ho-hsin-chun"
   ],
   "politics/2027-legislative-by-elections": [
     "politics/2026-local-elections-taiwan",
-    "politics/party-alternation",
-    "politics/taiwan-election-recount",
     "politics/party-list-legislators-taiwan",
+    "politics/party-alternation",
     "politics/city-councilor-system-taiwan",
+    "politics/taiwan-election-recount",
+    "politics/2026-taipei-mayoral-election",
     "people/chang-chun",
-    "politics/eternal-parliament",
-    "people/han-kuo-yu"
+    "politics/nine-in-one-elections-explained"
   ],
   "politics/absentee-voting-taiwan": [
     "politics/nine-in-one-elections-explained",
@@ -9823,10 +9823,10 @@
     "society/taiwan-political-landscape-and-electoral-system",
     "politics/village-chief-system",
     "politics/first-direct-presidential-election",
-    "politics/nine-in-one-elections-explained",
     "society/democratic-system",
     "society/taiwan-neighborhood-and-li-culture",
     "politics/eternal-parliament",
+    "politics/nine-in-one-elections-explained",
     "politics/recall-system"
   ],
   "politics/central-government-general-budget": [
@@ -9876,8 +9876,8 @@
     "history/kmt-government-relocation-and-postwar-reconstruction",
     "society/democratic-system",
     "politics/central-election-commission",
-    "politics/2027-legislative-by-elections",
-    "history/taiwan-parliament-petition-movement"
+    "history/taiwan-parliament-petition-movement",
+    "politics/recall-system"
   ],
   "politics/first-direct-presidential-election": [
     "politics/taiwan-election-process",
@@ -9911,11 +9911,11 @@
   ],
   "politics/indigenous-district-chief-system": [
     "politics/village-chief-system",
-    "politics/nine-in-one-elections-explained",
     "society/taiwan-neighborhood-and-li-culture",
     "society/taiwan-political-landscape-and-electoral-system",
     "geography/administrative-divisions-of-taiwan",
     "politics/recall-system",
+    "politics/nine-in-one-elections-explained",
     "politics/city-councilor-system-taiwan",
     "politics/2026-local-elections-taiwan"
   ],
@@ -9941,29 +9941,29 @@
   ],
   "politics/nine-in-one-elections-explained": [
     "politics/village-chief-system",
-    "politics/indigenous-district-chief-system",
-    "politics/absentee-voting-taiwan",
     "politics/city-councilor-system-taiwan",
+    "politics/absentee-voting-taiwan",
     "politics/2026-local-elections-taiwan",
+    "politics/indigenous-district-chief-system",
     "politics/central-election-commission",
-    "society/taiwan-neighborhood-and-li-culture",
-    "politics/eternal-parliament"
+    "politics/2027-legislative-by-elections",
+    "politics/taiwan-election-process"
   ],
   "politics/party-alternation": [
     "society/democratic-system",
     "people/chen-shui-bian-controversial-president",
     "politics/2026-local-elections-taiwan",
-    "politics/2027-legislative-by-elections",
     "people/tsai-ing-wen",
+    "politics/2027-legislative-by-elections",
     "politics/2026-taipei-mayoral-election",
     "politics/party-list-legislators-taiwan",
     "politics/first-direct-presidential-election"
   ],
   "politics/party-list-legislators-taiwan": [
+    "politics/2027-legislative-by-elections",
     "politics/voting-rights-threshold-history",
     "politics/recall-system",
     "politics/party-alternation",
-    "politics/2027-legislative-by-elections",
     "history/great-recall-movement-2024",
     "politics/2026-local-elections-taiwan",
     "politics/city-councilor-system-taiwan",
@@ -10140,8 +10140,8 @@
     "lifestyle/emergency-room-crowding"
   ],
   "society/assisted-reproduction-taiwan": [
-    "society/lgbtq-in-taiwan",
     "society/human-rights-and-gender-equality",
+    "society/lgbtq-in-taiwan",
     "lifestyle/organ-donation",
     "society/inclusive-travel-taiwan",
     "society/social-housing-and-housing-justice",
@@ -10154,10 +10154,10 @@
     "culture/renjian-magazine",
     "culture/magazine",
     "art/post-martial-law-taiwanese-literature",
+    "society/lgbtq-in-taiwan",
     "people/yin-haiguang-liberalism-philosopher",
     "society/commonwealth-magazine",
-    "society/volunteering-and-civic-charity-in-taiwan",
-    "culture/walking-through-the-past-together"
+    "society/volunteering-and-civic-charity-in-taiwan"
   ],
   "society/becoming-a-teacher-taiwan-teacher-training": [
     "society/taiwan-higher-education-expansion-and-decline",
@@ -10383,8 +10383,8 @@
     "culture/taiwan-church-news",
     "culture/pe-oe-ji",
     "history/taiwan-minpao-newspaper",
-    "people/thomas-barclay",
     "lifestyle/taiwan-post-office",
+    "people/barclay",
     "history/taiwan-radio-broadcasting-history",
     "culture/taiwan-letterpress-printing",
     "technology/lifting-of-press-ban"
@@ -10522,12 +10522,12 @@
   "society/lgbtq-in-taiwan": [
     "society/human-rights-and-gender-equality",
     "society/taiwan-marriage-equality-lgbtq-rights",
-    "society/social-movements-and-civic-participation",
     "society/democratic-system",
+    "society/social-movements-and-civic-participation",
+    "society/taiwan-higher-education-expansion-and-decline",
     "history/taiwan-parliament-petition-movement",
     "society/inclusive-travel-taiwan",
-    "history/indigenous-peoples-history-and-naming-movement",
-    "lifestyle/taiwan-street-trees"
+    "society/social-housing-and-housing-justice"
   ],
   "society/long-term-care-system-development": [
     "society/inclusive-travel-taiwan",
@@ -10922,12 +10922,12 @@
   "society/taiwan-disaster-volunteer-culture": [
     "history/921-jiji-earthquake",
     "history/1959-august-7-flood",
+    "geography/taipei-101",
     "technology/taiwan-disaster-medicine-system",
     "nature/typhoons-in-taiwan",
     "geography/terrain-and-geology",
     "geography/tectonic-plates-and-seismic-activity",
-    "geography/geography-and-geology",
-    "geography/taipei-101"
+    "geography/geography-and-geology"
   ],
   "society/taiwan-environmental-justice-nimby-conflicts": [
     "nature/taiwan-environmental-movement-history",
@@ -10945,9 +10945,9 @@
     "lifestyle/tour-bus",
     "lifestyle/taoyuan-airport",
     "people/lai-ching-te",
+    "geography/taipei-101",
     "society/taiwan-diplomatic-allies-and-international-relations",
-    "history/qing-dynasty-rule",
-    "society/democratic-system"
+    "history/qing-dynasty-rule"
   ],
   "society/taiwan-fact-checking-ecosystem": [
     "technology/miin-music-app",
@@ -11056,8 +11056,8 @@
     "society/taiwan-higher-education-expansion-and-decline",
     "society/social-housing-and-housing-justice",
     "geography/climate",
-    "society/remote-area-schools-education-act",
-    "lifestyle/organ-donation"
+    "society/lgbtq-in-taiwan",
+    "society/remote-area-schools-education-act"
   ],
   "society/taiwan-marriage-equality-lgbtq-rights": [
     "society/human-rights-and-gender-equality",
@@ -11512,12 +11512,12 @@
   "economy/acer-pc-industry-pioneer": [
     "people/stan-shih",
     "economy/wistron-global-manufacturing-transformation-pioneer",
+    "economy/tsmc",
     "technology/taiwan-ai-academy",
     "technology/taiwan-tech-storytelling",
     "technology/science-park-development",
     "economy/top-50-companies-taiwan",
-    "food/heysong-soft-drinks",
-    "economy/taiwan-self-media-creator-economy"
+    "food/heysong-soft-drinks"
   ],
   "economy/advantech-technology": [
     "economy/asus-computer",
@@ -11577,7 +11577,7 @@
     "music/golden-melodies-legacy-taiwan-pop-music",
     "society/taiwan-low-birth-rate-crisis",
     "technology/taiwan-space-industry-development",
-    "geography/taipei-101"
+    "technology/taiwan-open-source-spirit"
   ],
   "economy/buy123-life-market": [
     "economy/shopee",
@@ -11592,12 +11592,12 @@
   "economy/chimei-corporation-plastics-empire-and-museum-dreams": [
     "people/xu-wen-long-chimei-founder-violin-entrepreneur",
     "technology/taiwan-ai-academy",
+    "economy/tsmc",
     "economy/taiwan-enterprise-chang-chun-petrochemical",
     "economy/acer-pc-industry-pioneer",
     "economy/taiwan-paper-industry",
     "food/bubble-tea",
-    "economy/sanhua-cotton",
-    "people/terry-gou"
+    "economy/sanhua-cotton"
   ],
   "economy/china-motor-veryca": [
     "economy/taiwan-companies-china-steel",
@@ -11675,9 +11675,9 @@
     "economy/taiwanese-companies-far-eastern-group",
     "economy/taiwan-enterprise-chang-chun-petrochemical",
     "people/xu-wen-long-chimei-founder-violin-entrepreneur",
+    "economy/tsmc",
     "economy/formosa-plastics-group",
-    "economy/want-want-group",
-    "economy/taiwan-foreign-trade-and-global-supply-chain"
+    "economy/want-want-group"
   ],
   "economy/formosa-plastics-group": [
     "people/yung-ching-wang-formosa-plastics-founder",
@@ -12024,10 +12024,10 @@
     "economy/industrial-transformation-from-manufacturing-to-innovation",
     "technology/taiwan-television-industry-history",
     "economy/taiwanese-companies-far-eastern-group",
+    "economy/tsmc",
     "economy/united-microelectronics-corporation",
     "economy/taiwan-companies-china-steel",
-    "economy/taiwan-enterprise-chang-chun-petrochemical",
-    "economy/economic-miracle"
+    "economy/taiwan-enterprise-chang-chun-petrochemical"
   ],
   "economy/taiwan-companies-china-steel": [
     "economy/taiwan-shipbuilding-industry",
@@ -12037,7 +12037,7 @@
     "economy/taiwan-cement-taipower-green-transformation",
     "history/kaohsiung-export-processing-zone",
     "economy/china-motor-veryca",
-    "food/golden-age-echoes-taiwan-tea-culture"
+    "economy/tsmc"
   ],
   "economy/taiwan-companies-chunghwa-telecom": [
     "technology/taiwan-5g-digital-transformation",
@@ -12400,14 +12400,14 @@
     "economy/nhi-finances"
   ],
   "economy/tsmc": [
-    "people/tsmc-morris-chang",
     "people/mark-liu",
+    "people/tsmc-morris-chang",
     "economy/industrial-transformation-from-manufacturing-to-innovation",
-    "people/cc-wei",
+    "economy/top-50-companies-taiwan",
     "technology/science-park-development",
-    "economy/united-microelectronics-corporation",
-    "people/frank-huang-psmc",
-    "economy/top-50-companies-taiwan"
+    "people/cc-wei",
+    "people/steve-chen-youtube-cofounder",
+    "economy/united-microelectronics-corporation"
   ],
   "economy/united-microelectronics-corporation": [
     "economy/industrial-transformation-from-manufacturing-to-innovation",
@@ -12651,11 +12651,11 @@
   ],
   "lifestyle/line-app-in-taiwan": [
     "technology/taiwan-online-community-migration",
+    "technology/submarine-cables-taiwan-lifeline",
     "society/inclusive-travel-taiwan",
     "culture/elder-greeting-images",
     "technology/facebook-in-taiwan",
     "technology/taiwan-5g-digital-transformation",
-    "technology/submarine-cables-taiwan-lifeline",
     "technology/taiwan-ai-in-daily-life",
     "economy/shopee"
   ],
@@ -12684,8 +12684,8 @@
     "lifestyle/toll-station",
     "art/graffiti-and-street-art-in-taiwan",
     "lifestyle/taiwan-high-speed-rail",
-    "history/taiwan-sugar-railway",
     "lifestyle/transportation-system",
+    "history/taiwan-sugar-railway",
     "geography/yilan-county",
     "culture/taiwan-historic-streets-and-commercial-districts"
   ],
@@ -12803,11 +12803,11 @@
     "culture/taiwan-soundscape",
     "music/taiwan-soundscape",
     "lifestyle/taiwan-recycling-and-circular-living-culture",
-    "politics/taiwan-campaign-rallies",
+    "lifestyle/taiwan-youbike-and-micromobility-revolution",
     "music/taiwan-folk-music-and-songs",
-    "lifestyle/taiwan-parks-and-everyday-leisure",
+    "politics/taiwan-campaign-rallies",
     "culture/taiwan-meme-culture",
-    "culture/schoolyard-rhymes"
+    "lifestyle/taiwan-parks-and-everyday-leisure"
   ],
   "lifestyle/taiwan-hairstyles": [
     "culture/taiwan-meme-culture",
@@ -12833,8 +12833,8 @@
     "geography/taiwan-rail-undergrounding",
     "history/taiwan-sugar-railway",
     "geography/sanying-line",
-    "lifestyle/transportation-system",
     "geography/western-trunk-railway",
+    "lifestyle/transportation-system",
     "technology/hsuehshan-tunnel",
     "history/taipei-main-station",
     "food/taiwan-railway-bento"
@@ -12910,8 +12910,8 @@
     "lifestyle/taiwan-walking-green-man"
   ],
   "lifestyle/taiwan-recycling-and-circular-living-culture": [
-    "economy/circular-economy-and-resource-recycling",
     "lifestyle/taiwan-garbage-truck-music",
+    "economy/circular-economy-and-resource-recycling",
     "society/environmental-awakening-and-net-zero-transition",
     "culture/taiwan-soundscape",
     "geography/taiwan-urban-development-and-rural-urban-divide",
@@ -13032,12 +13032,12 @@
   "lifestyle/transportation-system": [
     "lifestyle/taiwan-high-speed-rail",
     "technology/hsuehshan-tunnel",
-    "geography/taiwan-rail-undergrounding",
     "geography/geography-and-geology",
+    "geography/taiwan-rail-undergrounding",
     "history/taiwan-sugar-railway",
-    "geography/taiwan-five-major-landforms-and-geographic-structure",
-    "geography/yilan-county",
-    "geography/western-trunk-railway"
+    "geography/circular-line",
+    "geography/western-trunk-railway",
+    "geography/taiwan-five-major-landforms-and-geographic-structure"
   ],
   "lifestyle/utility-poles-and-transformer-boxes": [
     "geography/taiwan-tap-water",
@@ -13046,8 +13046,8 @@
     "food/night-market-culture",
     "geography/sun-moon-lake",
     "technology/semiconductor-water-use-and-taiwan-water-resources",
-    "technology/submarine-cables-taiwan-lifeline",
-    "lifestyle/taiwan-scooter-culture"
+    "lifestyle/taiwan-scooter-culture",
+    "geography/taiwan-rail-undergrounding"
   ],
   "lifestyle/wang-a-piau-pog-cards": [
     "culture/schoolyard-rhymes",

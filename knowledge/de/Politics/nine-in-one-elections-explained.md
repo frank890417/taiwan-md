@@ -1,19 +1,18 @@
 ---
-title: 'Was sind die „Neun-in-Eins“-Wahlen? Neun Ämter, vier Aufstufungen und die 30-jährige Evolution der lokalen Selbstverwaltung'
-description: 'Die „Neun-in-Eins“-Wahlen beinhalten neun lokale Ämter am selben Tag: Bürgermeister von regierten Städten, Stadträte, Landrat/Bürgermeister von Kreisen/Städten, Kreistagsmitglieder, Gemeindevorsitzende, Gemeinderatsvertreter, Distriktvorsteher für Bergindigene, Distrikträte und Dorfvorsteher. Die Amtszeit beträgt vier Jahre. Der Wahltag 2026 ist Samstag, der 28. November; die genauen Zeiten werden von der Zentralen Wahlkommission bekannt gegeben. Dieses System entstand erst 2014 als Ergebnis jahrzehntelanger Entwicklungen.'
+title: 'Was ist die Neun-in-eins-Wahl? Neun Ämter, vier Aufwertungen, dreißig Jahre Entwicklung der lokalen Selbstverwaltung'
+description: 'Bei der Neun-in-eins-Wahl werden neun lokale öffentliche Ämter an einem Tag gewählt: Bürgermeister regierungsunmittelbarer Städte, Ratsmitglieder regierungsunmittelbarer Städte, Landräte und Bürgermeister von Landkreisen und Städten, Ratsmitglieder von Landkreisen und Städten, Bürgermeister von Gemeinden und Städten, Volksvertreter von Gemeinden und Städten, Bezirksvorsteher der Bergindigenenbezirke, Bezirksvertreter sowie Dorf- und Nachbarschaftsvorsteher. Alle Amtszeiten betragen vier Jahre. Der Wahltag 2026 ist Samstag, der 28. November, die Wahllokale öffnen um 8 Uhr morgens; die genaue Wahlzeit richtet sich nach der Bekanntmachung der Zentralen Wahlkommission. Dieses Format besteht erst seit 2014 und ist das Ergebnis von dreißig Jahren Aufwertung von Taipeh und Kaohsiung, der fünf regierungsunmittelbaren Städte und Taoyuans sowie der Direktwahl der Bürgermeister regierungsunmittelbarer Städte.'
 date: 2026-05-27
 category: 'Politics'
 tags:
   [
-    'Neun-in-Eins-Wahlen',
-    'lokale Amtsträger',
-    'Bürgermeister regierter Städte',
-    'Landrat',
-    'Bürgermeister',
-    'Stadtrat',
-    'Dorfvorsteher',
+    'Neun-in-eins-Wahl',
+    'lokale öffentliche Amtsträger',
+    'Bürgermeister einer regierungsunmittelbaren Stadt',
+    'Landräte und Bürgermeister',
+    'Ratsmitglieder',
+    'Dorf- und Nachbarschaftsvorsteher',
     'Gesetz über die lokale Selbstverwaltung',
-    'Wahlen 2026',
+    'Wahl 2026',
   ]
 subcategory: '選舉制度'
 author: 'Taiwan.md'
@@ -28,228 +27,225 @@ evolveHistory:
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Politics/九合一選舉是什麼.md'
-sourceCommitSha: '7112a42174'
-sourceContentHash: 'sha256:2e911b46052e2dff'
-sourceBodyHash: 'sha256:3a8a048ab165af3b'
-translatedAt: '2026-12-24T22:18:22+08:00'
+sourceCommitSha: 'be13f045'
+sourceContentHash: 'sha256:d01e4dc65a504478'
+sourceBodyHash: 'sha256:42ff4d82e10867fc'
+translatedAt: '2026-11-05T19:52:55.275571+00:00'
 ---
 
-# Was sind die „Neun-in-Eins“-Wahlen?
+# Was ist die „Neun-in-Eins“-Wahl?
 
-> **30-Sekunden-Überblick:** Der Begriff „Neun-in-Eins“ (九合一) wird erst seit 2014 weit verbreitet verwendet – es war das erste Mal in Taiwan, dass neun verschiedene lokale Ämter am selben Tag gewählt wurden. Dieses Gefüge entstand jedoch nicht plötzlich im Jahr 2014, sondern ist das Ergebnis von sechs entscheidenden Meilensteinen: der Aufstufung Taipehs 1967, Kaohsiungs 1979, der ersten Direktwahl der Bürgermeister regierter Städte 1994, der Aufstufung der fünf großen Metropolen 2010, der Aufstufung Taoyuanans 2014 und der Neuschaffung der Distrikte für Bergindigene 2014. Hinter einem Stimmzettel mit neun Ämtern steht die vollständige Evolution des Systems der lokalen Selbstverwaltung in Taiwan über drei Jahrzehnte. Bei dieser Einteilung geht es nicht darum, „wie man 2026 wählt“, sondern darum, „warum dieses Neun-in-Eins-System schützenswert ist“.
+> **30-Sekunden-Überblick:** Der Begriff „Neun-in-Eins“ wurde erst 2014 breit verwendet – es war das erste Mal in Taiwan, dass neun Arten von lokalen Beamten gleichzeitig gewählt wurden. Aber dieses System entstand nicht plötzlich im Jahr 2014; es ist das Ergebnis der sechs Meilensteine: die Aufwertung der Nordstadt (1967), die Aufwertung Kaohsiungs (1979), die erste direkte Wahl des Großstadtbürgermeisters (1994), die Aufwertung der Fünf Städte (2010), die Aufwertung Taoyuan (2014) und die Einführung des Amtes für indigene Gebiete (2014). Hinter dem Stimmzettel mit neun Ämtern steht die vollständige Entwicklung des lokalen Selbstverwaltungssystems Taiwans über dreißig Jahre. Diese Klassifizierung geht nicht darum, „wie man bei der Wahl 2026 stimmt“, sondern „warum dieses System Neun-in-Eins geschätzt werden muss“.
 
 ---
 
 ## Die Herkunft des Begriffs „Neun-in-Eins“
 
-Der 29. November 2014 war der Tag, an dem in Taiwan zum ersten Mal neun verschiedene lokale Ämter am selben Tag gewählt wurden. Die Medien begannen, den Begriff „Neun-in-Eins-Wahlen“ (九合一選舉) allgemein zu verwenden – obwohl es bei früheren Wahlen auch schon vorkam, dass mehrere Ämter am selben Tag gewählt wurden, war die Kombination jedoch eine andere [^1].
+Am 29. November 2014 fand in Taiwan das erste Mal eine gleichzeitige Wahl von neun Arten lokaler Beamter statt. Die Medien begannen, den Begriff „Neun-in-Eins-Wahl“ zu verwenden – obwohl es zuvor Wahlen gab, bei denen mehrere Ämter gleichzeitig gewählt wurden, war die Kombination anders [^1].
 
-Die Zusammensetzung des Begriffs ist sehr simpel: Neun Ämter werden an einem Tag gemeinsam gewählt. Doch hinter diesem einfachen Gefüge verbirgt sich die vollständigste Geschichte der lokalen Selbstverwaltung seit der Verfassungserklärung 1947. Vor 2014 waren die komplexesten Wahlen „Sieben-in-Eins“- oder „Fünf-in-Eins“-Wahlen, wobei die Anzahl der Ämter mit der Aufstufung der Städte sukzessive zunahm [^2].
+Die Konstruktion des Begriffs ist einfach: Neun Arten von Ämtern werden an einem Tag gewählt. Doch hinter dieser einfachen Struktur steht die vollständigste Geschichte der lokalen Selbstverwaltung Taiwans seit der Verfassung von 1947. Vor 2014 waren die komplexesten lokalen Wahlen „Sieben-in-Eins“ oder „Fünf-in-Eins“, und die Anzahl der Ämter nahm mit den städtischen Aufwertungen schrittweise zu [^2].
 
-| Jahr | Name der lokalen Wahl                               | Anzahl der Ämter am selben Tag | Wichtige institutionelle Meilensteine                                                                     |
-| ---- | --------------------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------- |
-| 1994 | Erste Direktwahl der Bürgermeister regierter Städte | Taipeh und Kaohsiung getrennt  | Erste Direktwahl der Bürgermeister regierter Städte                                                       |
-| 2002 | Fünf-in-Eins                                        | 5 Ämter                        | Landrat/Bürgermeister + Kreistags-/Stadtrat + Gemeindevorsitzende + Gemeinderatsvertreter + Dorfvorsteher |
-| 2009 | Fünf-in-Eins                                        | 5 Ämter                        | Fortführung des Gefüges vor der Aufstufung der fünf Metropolen                                            |
-| 2010 | Wahl der fünf Metropolen                            | 4 Ämter                        | Erste Wahl der Bürgermeister regierter Städte nach der Aufstufung der fünf Metropolen                     |
-| 2014 | **Neun-in-Eins**                                    | 9 Ämter                        | Aufstufung Taoyuanans + Neuschaffung der Distrikte für Bergindigene                                       |
-| 2018 | Neun-in-Eins                                        | 9 Ämter                        | Erste Kopplung von Referenden an die Wahlen (später durch Gesetzesänderung getrennt)                      |
-| 2022 | Neun-in-Eins                                        | 9 Ämter                        | Referenden sind nicht mehr an die Wahlen gekoppelt                                                        |
-| 2026 | Neun-in-Eins                                        | 9 Ämter                        | Wahltag 28.11. gemäß Zentraler Wahlkommission [^3]                                                        |
+| Jahr | Name der lokalen Wahl            | Anzahl der gleichzeitigen Ämter  | Wichtiger Systemmeilenstein                                                                     |
+| :--- | :------------------------------- | :------------------------------- | :---------------------------------------------------------------------------------------------- |
+| 1994 | Erste Großstadtbürgermeisterwahl | Nordstadt und Kaohsiung getrennt | Erste direkte Wahl des Großstadtbürgermeisters                                                  |
+| 2002 | Fünf-in-Eins                     | 5 Arten                          | Landkreisbürgermeister + Stadt-/Landkretsräte + Dorfvorsteher + Bürgervertreter + Dorfvorsteher |
+| 2009 | Fünf-in-Eins                     | 5 Arten                          | Fortsetzung des Systems vor der Aufwertung der Fünf Städte                                      |
+| 2010 | Fünf-Städte-Wahl                 | 4 Arten                          | Erste Großstadtbürgermeisterwahl nach der Aufwertung der Fünf Städte                            |
+| 2014 | **Neun-in-Eins**                 | 9 Arten                          | Taoyuan-Aufwertung + Einführung des Amtes für indigene Gebiete                                  |
+| 2018 | Neun-in-Eins                     | 9 Arten                          | Erste Volksabstimmung mit Wahlen (später getrennt)                                              |
+| 2022 | Neun-in-Eins                     | 9 Arten                          | Keine Volksabstimmung mehr gekoppelt zu Wahlen                                                  |
+| 2026 | Neun-in-Eins                     | 9 Arten                          | Wahltag des Zentralen Wahlausschusses am 11./28 [^3]                                            |
 
 ---
 
-## Welche neun Ämter sind es?
+## Welche neun Ämter sind das?
 
-Gemäß den Bestimmungen des Gesetzes über die Wahl und Absetzung von Amtsträgern sowie des Gesetzes über die lokale Selbstverwaltung sind die neun Ämter, die 2026 am selben Tag gewählt werden [^4]:
+Gemäß dem Gesetz über die Wahlen und Entlassungen von Beamten und dem lokalen Verwaltungssystem sind die neun gleichzeitigen Ämter der Wahl 2026: [^4]:
 
-### 1. Bürgermeister regierter Städte (6 Sitze)
+### 1. Großstadtbürgermeister (6 Sitze)
 
-Die Oberhäupter der sechs regierten Städte: Taipeh, Neu-Taipeh, Taoyuan, Taichung, Tainan und Kaohsiung. Die Amtszeit beträgt 4 Jahre; eine Wiederwahl ist einmal möglich. Sie sind verantwortlich für Verwaltung, Bildung, Sozialwesen, Polizei etc. in den regierten Städten.
+Die Bürgermeister der sechs Metropolen (Taipeh, 신베이, Taoyuan, Taichung, Tainan, Kaohsiung). Die Amtszeit beträgt 4 Jahre, mit der Möglichkeit einer einmaligen Wiederwahl. Sie sind für die Verwaltung, Bildung, Sozialfürsorge und Polizeiarbeit der Großstadt verantwortlich.
 
-Die Geschichte dieses Amtes lässt sich bis 1967 (Aufstufung Taipehs) und 1979 (Aufstufung Kaohsiungs) zurückverfolgen, jedoch wurden die Bürgermeister zwischen 1967 und 1994 von der Regierung ernannt; erst 1994 fand die erste Direktwahl statt. Detaillierte Informationen zur Geschichte und Entwicklung finden Sie unter [2026 九合一選舉](/de/politics/2026-local-elections-taiwan/).
+Die Geschichte des Amtes des Großstadtbürgermeisters reicht bis zu 1967 (Aufwertung Nordstadt) und 1979 (Aufwertung Kaohsiung) zurück; aber von 1967 bis 1994 waren sie ernannt, erst ab 1994 gab es die erste direkte Wahl. Die detaillierte Geschichte und Systementwicklung finden Sie unter [2026 Neun-in-Eins Wahlen](/de/politics/2026-local-elections-taiwan/).
 
-### 2. Stadträte regierter Städte (ca. 380 Sitze, je nach Parlamentsgröße)
+### 2. Großstadtratsmitglieder (ca. 380 Sitze, je nach Sitzzahl)
 
-Vertreter der sechs Stadtparlamente. Die Amtszeit beträgt 4 Jahre; es gibt keine Begrenzung für Wiederwahlen. Verantwortlich für Budgetprüfung, städtische Aufsicht und Gesetzgebung.
+Vertreter der sechs Stadtparlamente. Die Amtszeit beträgt 4 Jahre, ohne Wiederwahlbeschränkung. Sie sind für die Haushaltsprüfung, die Überwachung der Stadtverwaltung und die Gesetzgebung verantwortlich.
 
-Die Stadtratswahlen nutzen das in den 1980er Jahren entwickelte „Single Non-Transferable Vote (SNTV)“-System in Mehrpersonenwahlkreisen – ein völlig anderer Ansatz als das 2008 eingeführte Zwei-Stimmen-System in Einpersonenwahlkreisen für die Legislative. Details unter [議員制度](/de/politics/city-councilor-system-taiwan/).
+Die Wahl der Ratsmitglieder verwendet das im Jahrzehnt der 1980er Jahre entwickelte System „Mehrzahl-Wahlkreise mit einfacher Nicht-Übertragbarkeit (SNTV)“ – ein völlig anderer Ansatz als das Zwei-Kandidaten-System in Einzelwahlkreisen, das die Abgeordnetenänderung von 2008 verwendet. Details finden Sie unter dem Ratsmitglieder-System.
 
-### 3. Landräte / Bürgermeister von Kreisen und Städten (16 Sitze)
+### 3. Landkreis-/Stadtbürgermeister (16 Sitze)
 
-Die Oberhäupter der 16 Kreise und Städte, die keine regierten Städte sind – die drei kreisfreien Städte Keelung, Hsinchu und Chiayi sowie die 13 Kreise Yilan, Hsinchu, Miaoli, Changhua, Nantou, Yunlin, Chiayi, Pingtung, Hualien, Taitung, Penghu, Kinmen und Lienchiang [^5]. Die Amtszeit beträgt 4 Jahre; eine Wiederwahl ist einmal möglich.
+Die Bürgermeister der 16 Landkreise/Städte außerhalb der Großstädte – drei kreisfreie Städte (Keelung, Hsinchu, Chiayi), sowie die Landkreise Iilan, Hsinchu, Miaoli, Changhua, Nantou, Yunlin, Chiayi, Pingtung, Hualien, Taitung, Penghu, Kinmen und Lianjiang [^5]. Die Amtszeit beträgt 4 Jahre, mit der Möglichkeit einer einmaligen Wiederwahl.
 
-### 4. Kreistags- / Stadträte (ca. 532 Sitze)
+### 4. Landkreis-/Stadtratsmitglieder (ca. 532 Sitze)
 
-Vertreter der Parlamente in den Kreisen und Städten (außer regierten Städten). Die Amtszeit beträgt 4 Jahre; keine Begrenzung für Wiederwahlen. Ebenfalls Nutzung des SNTV-Systems.
+Die Ratsmitglieder der Landkreise/Städte außerhalb der Großstädte. Die Amtszeit beträgt 4 Jahre, ohne Wiederwahlbeschränkung. Auch sie verwenden das SNTV-System.
 
-### 5. Gemeindevorsitzende (ca. 198 Sitze)
+### 5. Dorfvorsteher (ca. 198 Sitze)
 
-Die Oberhäupter der Gemeinden (Towns/Townships) und kreisfreien Städte innerhalb der nicht regierten Gebiete. Die Amtszeit beträgt 4 Jahre; eine Wiederwahl ist einmal möglich. Gemeindevorsitzende sind die basisdemokratischen gewählten Amtsträger Taiwans – sie stehen den Bürgern näher als Landräte und besitzen mehr reale Verwaltungsmacht als Dorfvorsteher.
+Die Bürgermeister der Dörfer, Städte und Kreise innerhalb der Landkreise/Städte außerhalb der Großstädte. Die Amtszeit beträgt 4 Jahre, mit der Möglichkeit einer einmaligen Wiederwahl. Der Dorfvorsteher ist ein direkt gewählter lokaler Führer in Taiwan – er ist näher an der Gemeinschaft als der Landkreisbürgermeister und hat mehr tatsächliche Verwaltungsbefugnisse als der Dorfvorsitzende.
 
-### 6. Gemeinderatsvertreter (ca. 2.148 Sitze)
+### 6. Bürgervertreter (ca. 2.148 Sitze)
 
-Vertreter der Volksvertretungen in Gemeinden und Städten. Die Amtszeit beträgt 4 Jahre; keine Begrenzung für Wiederwahlen.
+Die Vertreter des lokalen Volksrates auf Dorf-, Stadt- und Kreisebene. Die Amtszeit beträgt 4 Jahre, ohne Wiederwahlbeschränkung.
 
-### 7. Distriktvorsteher für Bergindigene regierter Städte (6 Sitze)
+### 7. Großstadtbürgermeister für indigene Gebiete (6 Sitze)
 
-Wulai (Neu-Taipeh), Fuxing (Taoyuan), Heping (Taichung), Namasia, Taoyuan und Maolin (Kaohsiung). Die Amtszeit beträgt 4 Jahre.
+Wulai in 신베이, Fuxing in Taoyuan, Heping in Taichung, Namax in Kaohsiung, Taoyuan und Maolin. Die Amtszeit beträgt 4 Jahre.
 
-Die Rechtsgrundlage dieses Amtes ist die im Januar 2014 dreifach verabschiedete Änderung des Gesetzes über die lokale Selbstverwaltung. Nachdem die fünf Distrikte Wulai, Heping, Namasia, Taoyuan und Maolin im Jahr 2010 von Berg-Gemeinden zu Distrikten umgewandelt worden waren, wurden die Distriktvorsteher vom Bürgermeister ernannt; die Gesetzesänderung stellte die Direktwahl wieder her. Der Distrikt Fuxing wurde am 25. Dezember 2014 mit der Aufstufung Taoyuanans umstrukturiert und verfügte bereits an diesem Tag über einen direkt gewählten Distriktvorsteher [^9]. Details unter [直轄市山地原住民區長](/de/politics/indigenous-district-chief-system/).
+Dieses Amt wurde bei der Aufwertung von Taoyuan im Jahr 2014 eingeführt – um zu verhindern, dass die technische Maßnahme der „Aufwertung“ die Selbstverwaltungsrechte der indigenen Stämme entzieht. Details finden Sie unter dem Großstadtbürgermeister für indigene Gebiete.
 
-### 8. Distrikträte für Bergindigene regierter Städte (50 Sitze)
+### 8. Bürgervertreter für indigene Gebiete (ca. 50 Sitze)
 
-Die Volksvertretungen der sechs Distrikte für Bergindigene.
+Die Volksräte der sechs indigenen Gebiete.
 
-### 9. Dorfvorsteher (7.748 Sitze)
+### 9. Dorfvorsitzende (7.748 Sitze)
 
-Die basisdemokratischsten gewählten Amtsträger Taiwans. Ein „Li“ in einer regierten Stadt oder ein „Cun/Li“ in Gemeinden und Städten – insgesamt 7.748 Einheiten in ganz Taiwan. Die Amtszeit beträgt 4 Jahre; keine Begrenzung für Wiederwahlen.
+Der fundamentalste direkt gewählte Führer in Taiwan. Ein „Li“ (Stadtteil) einer Großstadt, ein „Village/Township“ außerhalb einer Großstadt – insgesamt 7.748 weltweit. Die Amtszeit beträgt 4 Jahre, ohne Wiederwahlbeschränkung.
 
-Dorfvorsteher sind die einzige Position in den taiwanesischen Wahlen, bei der parteilose Kandidaten dominieren – aufgrund des geringen Maßstabs (ein Dorf hat durchschnittlich 2.000–5.000 Einwohner) ist die persönliche Bekanntheit jeder Haushalt wichtiger als die Parteipolitik. Details unter [村里長制度](/de/politics/village-chief-system/).
+Der Dorfvorsitzende ist das einzige Amt bei den Wahlen in Taiwan, das „dominant unparteiisch“ ist – die Größe ist zu klein (ein Li hat durchschnittlich 2.000–5.000 Einwohner), und die Kenntnis jeder Haushaltung ist wichtiger als die Parteizugehörigkeit. Details finden Sie unter dem Dorfvorsteher-System.
 
 ---
 
 ## Warum „Neun“ und nicht „Acht“ oder „Zehn“?
 
-Jedes Amt hat seine eigene Geschichte. Die Zahl „Neun“ wurde jedoch nicht bei der Verfassungserklärung 1947 festgelegt, sondern ist das Ergebnis einer kontinuierlichen Entwicklung über 65 Jahre (1949–2014):
+Jedes Amt hat seine eigene Geschichte. Aber die Zahl „Neun“ wurde weder bei der Verfassung von 1947 festgelegt noch ist sie das Ergebnis eines einzigen Ereignisses, sondern ein kumulatives Ergebnis von 65 Jahren zwischen 1949 und 2014:
 
-**1967** — Aufstufung Taipehs zur regierten Stadt. Damit gab es in Taiwan erstmals das Amt des „Bürgermeisters einer regierten Stadt“ (obwohl dieser damals noch ernannt wurde). Die basisdemokratischen Ämter wie Gemeindevorsitzende oder Dorfvorsteher existierten jedoch bereits seit den 1950er Jahren.
+**1967** – Die Nordstadt wird zu einer Großstadt. Taiwan hat zum ersten Mal das Amt des „Großstadtbürgermeisters“ (obwohl es damals ernannt war). Aber die direkt gewählten Ämter wie Dorfvorsteher wurden bereits in den 1950er Jahren eingeführt.
 
-**1979** — Aufstufung Kaohsiungs zur regierten Stadt. Taipeh und Kaohsiung waren nun gleichrangige regierte Städte, aber beide Bürgermeister wurden weiterhin ernannt [^6].
+**1979** – Kaohsiung wird zu einer Großstadt. Die Nordstadt und Kaohsiung sind gleichrangige Großstädte, aber beide Bürgermeister waren noch ernannt [^6].
 
-**26. November 1994** — Nach der Verabschiedung des Gesetzes über die Selbstverwaltung der Provinzen und Kreise sowie des Gesetzes über die Selbstverwaltung der regierten Städte wurden die Bürgermeister von Taipeh und Kaohsiung erstmals direkt gewählt. Chen Shui-bian wurde Bürgermeister von Taipeh, Wu Den-yih Bürgermeister von Kaohsiung. Dies war ein entscheidender Wendepunkt in der Geschichte der lokalen Selbstverwaltung Taiwans [^7].
+**26. November 1994** – Nach der Verabschiedung des Gesetzes über die Selbstverwaltung von Provinzen/Landkreisen und dem Gesetz über die Selbstverwaltung von Großstädten wurden die Bürgermeister der Nordstadt und Kaohsiung zum ersten Mal direkt gewählt. Chen Shui-bian wurde zur Bürgermeisterin der Nordstadt, Wu Dun-yi wurde zum Bürgermeister von Kaohsiung. Dies war ein Wendepunkt in der lokalen Selbstverwaltung Taiwans [^7].
 
-**1999** — Das Gesetz über die lokale Selbstverwaltung ersetzte die getrennten Gesetze für Provinzen/Kreise und regierte Städte und integrierte die rechtliche Grundlage der lokalen Selbstverwaltung landesweit. Damit wurde das Fundament für die Neun-in-Eins-Struktur gelegt.
+**1999** – Das Gesetz über das lokale Verwaltungssystem ersetzte die getrennten Gesetze und integrierte die nationalen Grundlagen für die lokale Selbstverwaltung. Hier wurde die rechtliche Grundlage des Neun-in-Eins-Systems gelegt.
 
-**25. Dezember 2010** — Aufstufung der fünf Metropolen: Neu-Taipeh, Taichung, Tainan und Kaohsiung (inklusive des umliegenden Kreises) fungierten nun gleichzeitig als regierte Städte. Die Stadtgeografie Taiwans wurde neu geordnet [^8]. Gleichzeitig verloren die fünf Berg-Gemeinden unter den Kreisen Taipeh, Taichung und Kaohsiung (Wulai, Heping, Namasia, Taoyuan, Maolin) ihren Status als direkt gewählte Gemeinden und wurden zu Distrikten umgewandelt; der Status des Gemeindevorsitzenden entfiel (Distriktvorsteher wurden nun vom Bürgermeister ernannt), was zu Kontroversen über die Selbstverwaltungsrechte der indigenen Völker führte.
+**25. Dezember 2010** – Die Aufwertung der Fünf Städte: 신베이, Taichung, Tainan, Kaohsiung (vereinigte Landkreise) und Taipeh fungierten gleichzeitig als Großstädte. Die städtische Geographie Taiwans wurde zum „Fünf-Städte“-System [^8]. Gleichzeitig verschwand der direkt gewählte Status des „Dorfvorstehers“ in den drei indigenen Gebieten, die zuvor unter Landkreisen standen (nach der Aufwertung wurden sie zu Bezirksbürgermeistern ernannt), was zu Streitigkeiten über die Selbstverwaltungsrechte der indigenen Völker führte.
 
-**2014** — Im Januar verabschiedete das Legislativ-Yuan die Änderung des Gesetzes über die lokale Selbstverwaltung und schuf die Ämter „Distriktvorsteher für Bergindigene / Distrikträte regierter Städte“, um einen Teil der verlorenen autonomen Wahlrechte der indigenen Völker aus dem Jahr 2010 wiederherzustellen [^9]. Am 25. Dezember wurde Taoyuan zur regierten Stadt aufgestuft, womit Taiwan in die Ära der „sechs Metropolen“ eintrat; das Berg-Gemeinde Fuxing wurde am selben Tag zum Distrikt für Bergindigene umstrukturiert.
+**2014** – Taoyuan wird zur Großstadt und Taiwan tritt in das „Sechs-Städte“-Zeitalter ein. Gleichzeitig verabschiedete der Gesetzgeber eine Änderung des Gesetzes über das lokale Verwaltungssystem, die die Ämter „Großstadtbürgermeister für indigene Gebiete / Bürgervertreter für indigene Gebiete“ schuf – um einen Teil der direkt gewählten Selbstverwaltungsrechte der indigenen Völker wiederherzustellen, die bei der Aufwertung 2010 verloren gingen [^9].
 
-**29. November 2014** — Die erste Durchführung der „Neun-in-Eins-Wahlen“ am selben Tag. Damit festigte sich die Struktur der neun Ämter.
-
----
-
-## Spannungsfelder im Systemdesign
-
-Das Neun-in-Eins-Gefüge wirkt natürlich, birgt aber strukturelle Spannungen, die sich stetig weiterentwickeln:
-
-### Aufstufung vs. lokale Selbstverwaltung
-
-Die „Aufstufung“ (Upgrade) ist ein Kernkonzept der Stadtverwaltung in Taiwan – mit dem Wechsel von einer kreisfreien Stadt zu einer regierten Stadt ändern sich Budgetgröße, Personalstruktur und Verwaltungsebene. Die Aufstufung bringt jedoch den Nebeneffekt des „Verlusts gewählter Oberhäupter“ mit sich: Der Status eines direkt gewählten „Bürgermeisters“ einer Kreisstadt verschwindet nach der Aufstufung (und wird zu einem ernannten Distriktvorsteher).
-
-Dieser Effekt trat 2010 bei der Aufstufung der fünf Metropolen massiv auf, als die Wahlrechte der Gemeindevorsitzenden in den fünf Berg-Gemeinden entfielen. Das Legislativ-Yuan reagierte im Januar 2014 mit einer Gesetzesänderung zur Schaffung der Distriktvorsteher für Bergindigene. Bei der Aufstufung Taoyuanans im Dezember desselben Jahres wurde das neue System direkt angewendet, sodass Fuxing nicht die Phase der ernannten Distriktvorsteher durchlaufen musste.
-
-Allerdings verschwindet der Status gewählter Gemeindevorsitzender in flachen Gebieten bei einer Aufstufung bis heute oft noch – dieses strukturelle Problem wurde bisher nicht flächendeckend gelöst [^10].
-
-### Institutionelle Diskrepanz: Stadträte vs. Legislativ-Yuan-Mitglieder
-
-Während die Mitglieder des Legislativ-Yuans 2008 auf das „Zwei-Stimmen-System in Einpersonenwahlkreisen“ (Distrikt + Verhältniswahl) umstellten, nutzen Stadträte und Kreistagsmitglieder bis heute das SNTV-System der 1980er Jahre. Obwohl beide Gruppen gewählte Volksvertreter sind, unterscheidet sich ihr Wahlsystem grundlegend.
-
-Diese Diskrepanz besteht seit 18 Jahren. Dahinter steht die Bindung lokaler Fraktionen an Parteinteressen – allerdings hat das SNTV-System auf der Ebene der lokalen Räte einen weitaus tieferen Einfluss auf kleine Parteien, Drittparteien und die Diversität der Repräsentation als das System der nationalen Legislative. Details unter [議員制度](/de/politics/city-councilor-system-taiwan/).
-
-### Das Skalierungsparadoxon der Dorfvorsteher
-
-Es gibt 7.748 Dorfvorsteher in ganz Taiwan – mehr als die über 6.600 7-Eleven-Filialen. Alle vier Jahre finden gleichzeitig 7.748 Kleinstwahlen statt. Da ein Dorf jedoch nur durchschnittlich 2.000–5.000 Wähler hat, unterscheidet sich die politische Ökonomie dieses Amtes von allen anderen acht: Parteilosigkeit dominiert, die Wiederwahlrate liegt bei über 80 %, die monatlichen staatlichen Zuschüsse (ca. NT$54.000) gelten nicht als Gehalt, und lokale Fraktionen sowie persönliche Beziehungen sind wichtiger als Parteizugehörigkeit [^11].
-
-Detaillierte Diskussion unter [村里長制度](/de/politics/village-chief-system/).
-
-### Die Doppelrolle der indigenen Distrikte
-
-Die Distrikte für Bergindigene in regierten Städten entstanden aus Berg-Gemeinden. Sie sind sowohl Teil einer regierten Stadt als auch gemäß § 83-2 des Gesetzes über die lokale Selbstverwaltung eine „lokale Selbstverwaltungseinheit“ mit eigenem Distriktrat und Distriktbüro [^9]. Diese Doppelrolle erzeugt Spannungen in der Ressourcenverteilung, der Kulturpolitik und der Landverwaltung. Ein Distriktvorsteher muss zwischen der Stadtverwaltung der regierten Stadt, dem zentralen Rat für indigenen Angelegenheiten und den Stammesräten koordinieren – eine Aufgabe, die sich grundlegend von der eines gewöhnlichen „Distriktvorstehers“ unterscheidet.
-
-Details unter [直轄市山地原住民區長](/de/politics/indigenous-district-chief-system/).
+**29. November 2014** – Die erste „Neun-in-Eins“-Wahl findet statt. Das System mit neun Ämtern wurde ab diesem Zeitpunkt festgelegt.
 
 ---
 
-## Ein konkretes Szenario: Neun Ämter auf einem Stimmzettel
+## Strukturelle Spannungen im Systemdesign
 
-Am Samstag, den 28. November 2026, um acht Uhr morgens werden die Wahllokale in allen 22 Kreisen und Städten Taiwans gleichzeitig öffnen [^12]. Ein Wähler durchläuft folgenden Prozess:
+Das „Neun-in-Eins“-Gefüge wirkt auf den ersten Blick natürlich, doch dahinter verbergen sich zahlreiche strukturelle Spannungen, die sich alle noch immer fortentwickeln:
 
-1. **Registrierung** — Vorlage von Personalausweis und Stempel. Das Personal gleicht den Namen mit dem Wählerverzeichnis ab.
-2. **Erhalt der Stimmzettel** — Je nach Wohnort erhält man die entsprechenden Zettel. Wähler in regierten Städten erhalten: Bürgermeister der regierten Stadt / Stadtrat der regierten Stadt / Dorfvorsteher (3 Zettel). Wähler in anderen Gebieten erhalten: Landrat/Bürgermeister / Kreistags-/Stadtrat / Gemeindevorsitzende / Gemeinderatsvertreter / Dorfvorsteher (5 Zettel). Laut Statistiken der Zentralen Wahlkommission werden 2026 insgesamt 19.576.028 Personen für die Wahlen der Bürgermeister regierter Städte und Landräte/Bürgermeister wahlberechtigt sein [^17].
-3. **Stimmabgabe** — In der Wahlkabine wird auf jedem Stimmzettel ein Kandidat angekreuzt. Bei Dorfvorstehern können es 3–10 Kandidaten sein, bei Stadträten in Mehrpersonenwahlkreisen oft 30–50 – die Auszählung dauert im Schnitt 5–15 Minuten pro Zettel.
-4. **Einwurf** — Die Stimmzettel werden in die jeweils zugehörigen Wahlurnen geworfen.
+### Aufwertung versus lokale Selbstverwaltung
 
-Je nach Wohnort (regierte Stadt, indigener Distrikt, Außeninseln etc.) erhält ein Wähler tatsächlich zwischen 3 und 5 Stimmzettel. Indigene Wähler erhalten zusätzlich Stimmzettel für indigene Abgeordnete, Distriktvorsteher oder Distrikträte.
+„Aufwertung“ ist der Kernbegriff der städtischen Governance in Taiwan – der Wechsel von einer provinzverwalteten Stadt zu einer regierungsunmittelbaren Stadt verändert Haushaltsvolumen, Personalausstattung und Verwaltungsebene. Doch die Aufwertung hat auch den Nebeneffekt des „Verlusts gewählter Spitzenbeamter“: Ursprünglich gewählte „Bürgermeister“ kreisunterstellter Städte verlieren ihren gewählten Status nach der Aufwertung (sie werden zu ernannten Bezirksvorstehern).
 
-Farben der Stimmzettel 2026: Bürgermeister regierter Städte/Landräte (Hellgelb) / Regionaler Stadtrat (Weiß) / Indigener Regionalrat (Hellgrün) / Indigener Flachlandrat (Hellblau) / Gemeindevorsitzende & indigene Distriktvorsteher (Goldgelb) / Regionaler Gemeinderat (Hellrosa) / Indigene Gemeinderäte & Distrikträte (Hellorange) / Dorfvorsteher in regierten Städten (Rosa) / Dorfvorsteher in Kreisen (Weiß) — Die Farben dienen dazu, Fehlwürfe zu vermeiden [^13].
+Bei der Aufwertung der fünf Städte 2010 trat dieser Nebeneffekt erstmals grossflächig auf, besonders in den drei Berglandgemeinden des Landkreises Kaohsiung (Namasia / Taoyuan / Maolin), deren gewählte Gemeindevorsteher ihr Mandat verloren. 2014 löste die Aufwertung von Taoyuan dieselbe Kontroverse erneut aus (Gemeinde Fuxing). Der Legislativ-Yuan schuf 2014 durch eine Novelle des „Gesetzes über das lokale Verwaltungssystem“ die neue Position des „Bezirksvorstehers der Bergland-Ureinwohnerbezirke regierungsunmittelbarer Städte“ als Abhilfe.
+
+
+
+### Institutionelle Divergenz zwischen Stadträten regierungsunmittelbarer Städte und Legislativ-Yuan-Abgeordneten
+
+Die Legislativ-Yuan-Abgeordneten wurden 2008 auf ein „Einzelwahlkreis-Zweistimmen-System“ (Wahlkreis + Listenplätze) umgestellt, während Stadträte auf Kreis- und Stadtbene bis heute das in den 1980er Jahren entworfene „Mehrpersonenwahlkreis mit Einzelstimme und nicht übertragbarer Stimme (SNTV)“ beibehalten – obwohl es sich um dieselbe Art gewählter Volksvertreter handelt, ist das institutionelle Design grundlegend verschieden.
+
+Diese Divergenz besteht seit 18 Jahren. Dahinter steht die Verknüpfung lokaler Klüngel mit Parteinteressen – doch die Auswirkungen von SNTV auf Kleinparteien, dritte Kräfte und vielfältige Repräsentation sind auf der Ebene der Stadträte weit tiefer als auf der der Legislativ-Yuan-Abgeordneten. Details siehe [Stadtratssystem](/de/politics/city-councilor-system-taiwan/).
+
+### Das Skalenparadoxon der Dorf- und Nachbarschaftsvorsteher
+
+Taiwan zählt 7.748 Dorf- und Nachbarschaftsvorsteher – mehr als die 6.600 Filialen von 7-Eleven. Alle vier Jahre finden 7.748 Kleinstwahlen gleichzeitig statt. Doch jeder Wahlkreis zählt im Durchschnitt nur 2.000 bis 5.000 Wahlberechtigte; die politische Ökonomie dieses Amtes unterscheidet sich grundlegend von den anderen acht Ämtern – parteilose Kandidaten dominieren, die Wiederwahlquote liegt über 80 %, der monatliche Zuschuss von NT$54.000 gilt nicht als Gehalt, und Klüngel sowie persönliche Beziehungen wiegen schwerer als Parteizugehörigkeit [^11].
+
+Ausführliche Diskussion siehe [System der Dorf- und Nachbarschaftsvorsteher](/de/politics/village-chief-system/).
+
+### Doppelte Identität der Ureinwohnerbezirke
+
+Die Bergland-Ureinwohnerbezirke regierungsunmittelbarer Städte sind rechtlich sowohl „Bezirke einer regierungsunmittelbaren Stadt“ als auch „Selbstverwaltungseinheiten der Ureinwohner“ – diese doppelte Identität erzeugt mehrfache Spannungen bei Ressourcenverteilung, Kulturpolitik und Landverwaltung. Der Bezirksvorsteher muss zwischen der Stadtregierung, dem zentralen Rat der Ureinwohner (原民會) und den Stammesversammlungen vermitteln; seine Aufgabe unterscheidet sich völlig von der eines gewöhnlichen „Bezirksvorstehers“.
+
+Details siehe [Bezirksvorsteher der Bergland-Ureinwohnerbezirke regierungsunmittelbarer Städte](/de/politics/indigenous-district-chief-system/).
 
 ---
 
-## Internationaler Vergleich: Ist „Neun-in-Eins“ ein taiwanesisches Unikum?
+## Die konkrete Szenerie des Stimmzettels mit neun Ämtern
 
-Das Design von „gleichzeitigen Wahlen“ variiert weltweit. Das taiwanesische Modell ist relativ komplex, aber nicht einzigartig:
+Am Samstag, den 28. November 2026, um acht Uhr morgens, waren die Wahllokale in allen 22 Landkreisen und Städten gleichzeitig geöffnet [^12]. Ein Wähler betritt das Wahllokal und durchläuft folgenden Prozess:
 
-**USA**: Bundes-, Staats- und Lokalwahlen sind oft über verschiedene Jahre verteilt. An einem „Election Day“ (erster Dienstag im November) können jedoch Präsident, Kongress, Gouverneur, lokale Referenden, Stadträte und Richter gleichzeitig gewählt werden – in Texas können es an einem Tag über 20 Positionen sein [^14].
+1. **Anmeldung** – Vorlage des Ausweises und des Siegels. Die Mitarbeiter überprüfen die Wählerliste.
+2. **Abholung der Stimmzettel** – Der Wähler erhält den entsprechenden Stimmzettel basierend auf seinem Wohnsitz. Wähler aus Großstädten erhalten drei Zettel: Großstadtbürgermeister / Großstadtratsmitglieder / Dorfvorsitzende (die Bevölkerung der sechs Metropolen beträgt ca. 15 Millionen). Wähler außerhalb von Großstädten erhalten fünf Zettel: Landkreisbürgermeister / Landkreis-/Stadtratsmitglieder / Dorfvorsteher / Bürgervertreter / Dorfvorsitzender oder Li-Vorsitzender (andere Landkreise = ca. 8 Millionen Einwohner).
+3. **Eintragung in die Wahlkabine** – Auf jedem Stimmzettel wird ein Kandidat angekreuzt. Ein Kandidat für den Dorfvorsitzenden kann 3–10 Personen haben, während Ratsmitglieder (Mehrzahl-Wahlkreise) 30–50 Kandidaten haben können; die Zeit zum Lesen des Zettels beträgt durchschnittlich 5–15 Minuten.
+4. **Abgabe** – Die Stimmzettel werden jeweils in die Wahlurne für das entsprechende Amt geworfen.
 
-**Japan**: Die einheitlichen Lokalwahlen finden alle vier Jahre statt und beinhalten Gouverneure, Präfekturräte, Bürgermeister und Gemeinderäte. Diese Termine sind jedoch nicht landesweit synchronisiert – jede Präfektur kann unterschiedliche Wahltage festlegen. Der Grad der „Einheitlichkeit“ ist also geringer als in Taiwan [^15].
+Bei den neun Ämtern erhält jeder Wähler tatsächlich 3 bis 5 Stimmzettel (abhängig davon, ob er in einer Großstadt, einem indigenen Gebiet oder auf einer Insel wohnt). Indigene Wähler erhalten zusätzlich Zettel für indigene Ratsmitglieder / Bezirksbürgermeister / Bürgervertreter.
 
-**Südkorea**: Die „Nationalen Gleichzeitigen Lokalwahlen“ finden alle vier Jahre statt und beinhalten Gouverneure, Bildungsdirektoren, Stadträte, Bürgermeister, Distrikträte, Schulaufsichtskommissionen, Verhältniswahlrecht für Räte und Bildungsräte – die Logik ähnelt der taiwanesischen, jedoch mit einer unabhängigen Wahl des Bildungsdirektors [^16].
-
-**Großbritannien**: Lokalwahlen sind oft verteilt; Stadtrats-, Kreistags- oder Polizeikommissariatswahlen finden häufig an unterschiedlichen Terminen statt. Die Anzahl der gleichzeitig gewählten Ämter liegt meist unter drei.
-
-**Deutschland**: Im föderalen System bestimmen die Bundesländer ihre eigenen Termine für Kommunalwahlen. Die Anzahl der gleichzeitig gewählten Ämter variiert je nach Bundesland (meist 1–3).
-
-Im Vergleich zeigt sich, dass das taiwanesische Modell dem südkoreanischen ähnelt – viele Ämter an einem landesweit einheitlichen Tag. Der Unterschied liegt in den spezifischen Ämter für indigene Distrikte, was eine gezielte institutionelle Antwort Taiwans auf die Selbstverwaltungsrechte der indigenen Völker darstellt – ein Design, das in den meisten anderen Ländern fehlt.
+Die tatsächliche Farbe der Stimmzettel: Großstadtbürgermeister (Rot) / Landkreisbürgermeister (Rot) / Großstadtratsmitglieder (Gelb) / Landkreis-/Stadtratsmitglieder (Gelb) / Dorfvorsteher (Weiß) / Bürgervertreter (Weiß) / Dorfvorsitzende (Grün) / Großstadtbürgermeister für indigene Gebiete (Blau) / Bürgervertreter für indigene Gebiete (Blau) – die Farbkodierung verhindert, dass der Zettel in die falsche Urne fällt [^13].
 
 ---
 
-## Warum dieses Gefüge schützenswert ist
+## Internationaler Vergleich: Ist „Neun-in-Eins“ ein spezifisches taiwanesisches Produkt?
 
-Die Neun-in-Eins-Wahlen sind kein fertiges Design aus dem Jahr 1947, sondern das Ergebnis einer 65-jährigen Entwicklung von 1950 bis 2014. Jedes Amt hat seine eigene Geschichte, und jeder institutionelle Meilenstein spiegelt die Entscheidungen einer Ära wider.
+Die Systeme der „gleichzeitigen Wahlen“ unterscheiden sich zwischen den demokratischen Ländern der Welt. Das System Neun-in-Eins in Taiwan ist relativ komplex, aber nicht einzigartig:
 
-**Für die Wähler** bedeutet dieses System, dass hinter einem einzigen Stimmzettel ein vollständiges lokales Selbstverwaltungssystem steht – vom Dorfvorsteher bis zum Bürgermeister der regierten Stadt. Alle vier Jahre kann das Volk alle lokalen Amtsträger und Vertreter gleichzeitig neu bestimmen. Dies ist weltweit selten.
+**USA:** Bundes-, Staats- und lokale Wahlen sind oft auf verschiedene Jahre verteilt. Aber an bestimmten Wahltagen (z. B. Dienstags in der ersten Novemberwoche) können Präsidenten + Kongress + Gouverneure + lokale Volksabstimmungen + lokale Ratsmitglieder + Bürgermeister + Richter (in einigen Staaten direkt gewählt) gleichzeitig gewählt werden – in Texas kann dies über 20 Themen umfassen [^14].
 
-**Für die Kandidaten** bedeutet es eine vielfältige Wahlkampflogik – Bürgermeister regierter Städte überzeugen durch politische Debatten, Stadträte nutzen das SNTV-System zur Stimmenverteilung, Dorfvorsteher setzen auf lokale Präsenz und indigene Distriktvorsteher auf Stammesnetzwerke. Die politische Ökonomie ist völlig unterschiedlich, aber der gemeinsame Wahlzyklus verbindet alle.
+**Japan:** Die gleichzeitige Wahl der lokalen Regierung findet alle vier Jahre statt: Präfektur-/Metropolregierungen / Parlamentsmitglieder auf Präfektebene / Bürgermeister von Städten/Gemeinden / Ratsmitglieder von Städten/Gemeinden. Aber diese vier Ämter werden nicht an einem einheitlichen Datum gewählt – jede Präfektur kann einen anderen Wahltag haben. Der Grad der „Einheit“ ist geringer als in Taiwan [^15].
 
-**Für die demokratische Infrastruktur** bedeutet es, dass die Zentrale Wahlkommission, die lokalen Wahlausschüsse, das Standesamt, die Polizei, das Untersuchungsbüro, das Kontroll-Yuan, die Medien, zivilgesellschaftliche Gruppen und IT-Experten (wie g0v) in einem vierjährigen „Stresstest“ ihre Fähigkeiten unter Beweis stellen müssen.
+**Südkorea:** Die „Gesamtstaatliche gleichzeitige lokale Wahl“ findet alle vier Jahre statt und wählt verschiedene Ämter wie Stadt-/Provinzregierungen / Bildungsaufsichtsräte / Ratsmitglieder auf Präfektebene / Bürgermeister von Bezirken/Städten/Landkreisen / Ratsmitglieder dieser Ebenen / Schulinspektoren / proportionale Abgeordnete / Bildungskommissare – ähnlich der Logik von Neun-in-Eins in Taiwan, aber mit einer separaten Wahl des Bildungsaufsichtsrates (der unabhängig vom Verwaltungsführer ist) [^16].
 
-Die Wahl am 28. November 2026 wird die sechste Neun-in-Eins-Wahl in Taiwan sein. Jede einzelne ist ein Test für diese Infrastruktur. Detaillierte Analysen zum Kontext und zu externen Belastungen der Wahlen 2026 finden Sie unter [2026 九合一選舉](/de/politics/2026-local-elections-taiwan/).
+**Großbritannien:** Lokale Wahlen sind verteilt; Stadträte-, Bezirksrats- und Polizeikandidatenwahlen finden oft an verschiedenen Tagen statt. Die Anzahl der gleichzeitig gewählten Ämter beträgt normalerweise weniger als drei.
 
-Weitere Artikel zur institutionellen Ebene: [投票權門檻歷史](/de/politics/voting-rights-threshold-history/) · [政治獻金透明度](/de/politics/political-donation-transparency/) · [中選會制度](/de/politics/central-election-commission/) · [議員制度](/de/politics/city-councilor-system-taiwan/) · [村里長制度](/de/politics/village-chief-system/) · [直轄市山地原住民區長](/de/politics/indigenous-district-chief-system/) · [選舉公報](/de/politics/election-bulletin-system/)
+**Deutschland:** Im föderalen System bestimmen die einzelnen Bundesländer selbst das Datum ihrer lokalen Wahlen. Die Anzahl der gleichzeitigen Ämter variiert je nach Bundesland (normalerweise 1–3).
 
-Das Kurations-Portal für demokratische Infrastruktur: [政治 Hub](/politics)
+Aus internationaler Sicht nähert sich Taiwans Neun-in-Eins-System dem koreanischen Modell an – viele verschiedene Ämter an einem einheitlichen Tag gewählt. Der Unterschied ist, dass Taiwan die spezifische Position des „Großstadtbürgermeisters für indigene Gebiete“ hat – dies ist eine konkrete institutionelle Antwort Taiwans auf die Selbstverwaltungsrechte der indigenen Völker, was in den meisten anderen Ländern fehlt.
+
+---
+
+## Warum dieses System geschätzt werden muss
+
+Neun-in-Eins war nicht das Enddesign, das bei der Verfassung von 1947 geplant wurde; es ist das Ergebnis einer schrittweisen Akkumulation über 65 Jahre zwischen 1950 und 2014. Jedes Amt hat seine eigene Geschichte, und jeder Systemmeilenstein korrespondiert mit einer Wahl dieser Ära.
+
+**Für die Wähler bedeutet dieses System**, dass hinter einem Stimmzettel ein vollständiges lokales Selbstverwaltungssystem steht – vom Dorfvorsitzenden bis zum Großstadtbürgermeister, vom Bürgervertreter auf Landkreisebene bis zum Ratsmitglied der Stadt/des Landkreises; alle vier Jahre können die Menschen gemeinsam alle lokalen direkt gewählten Führer und Vertreter neu wählen. Dies ist weltweit selten.
+
+**Für die Kandidaten bedeutet dieses System**, dass die Wahllogik vielfältig ist – der Großstadtbürgermeister konkurriert durch politische Debatten, Ratsmitglieder durch SNTV-Wahlkreise, Dorfvorsitzende durch lokale Netzwerke, und Bezirksbürgermeister für indigene Gebiete durch Stammesnetzwerke. Die politische Ökonomie jedes Amtes ist völlig unterschiedlich, aber die gleichzeitige Wahl lässt alle Kandidaten denselben Wahlzyklus teilen.
+
+**Für die demokratische Infrastruktur bedeutet dieses System**, dass eine ganze Reihe von Institutionen – der Zentrale Wahlausschuss, die Wählerkommissionen der Landkreise/Städte, das Bevölkerungsamt, die Polizeibehörde, das Ermittlungsbüro, der Kontrollrat, Medien, zivilgesellschaftliche Gruppen, Regierungsingenieure und Prüfzentren – ihre Fähigkeiten in einem vierteljährlichen Belastungstest überprüfen.
+
+Die Wahl am 28. November 2026 ist die sechste Neun-in-Eins-Wahl Taiwans. Jede ist ein Belastungstest dieser Infrastruktur. Eine detaillierte Analyse des Kontextes und der externen Zwänge bei den Wahlen 2026 finden Sie unter [2026 Neun-in-Eins Wahlen](/de/politics/2026-local-elections-taiwan/).
+
+Verwandte Artikel zur gesamten Systemebene: [Geschichte des Wahlrechts](#), [Transparenz von politischen Spenden](#), Zentraler Wahlausschuss, Ratsmitglieder-System, [Dorfvorsteher-System](/de/politics/village-chief-system/), Großstadtbürgermeister für indigene Gebiete, [Wahlbekanntmachungssystem](/de/politics/election-bulletin-system/)
+
+Zentraler Hub der demokratischen Infrastruktur: [Politik Hub](/politics)
 
 🧬
 
 ---
 
-## Referenzen
-
-[^1]: [Republik China, 14. lokale Wahlen — Wikipedia](https://zh.wikipedia.org/wiki/2014年中華民國地方公職人員選舉) — Artikel zu den Neun-in-Eins-Wahlen 2014, erste vollständige Wahl von neun Ämtern am selben Tag.
-
-[^2]: [Lokale Wahlen in der Republik China — Wikipedia Übersicht](https://zh.wikipedia.org/wiki/中華民國地方公職人員選舉) — Offizielle Datenquelle zur Übersicht der lokalen Wahlen in der Republik China.
-
-[^3]: [Lokale Wahlen in der Republik China 2026 — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Zeitplan der Zentralen Wahlkommission für 2026.
-
-[^4]: [Gesetz über die Wahl und Absetzung von Amtsträgern — Nationale Datenbank für Rechtsvorschriften](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Offizielle Quelle des Gesetzes über die Wahl und Absetzung von Amtsträgern.
-
-[^5]: [Kreise und Städte der Republik China — Wikipedia](https://zh.wikipedia.org/wiki/中華民國縣市) — Offizielle Quelle zur Verwaltungsgliederung der Republik China.
-
-[^22]: [Verwaltungshistorie Taipehs — Büro für Zivilangelegenheiten der Stadtverwaltung Taipeh](https://ca.gov.taipei/) — Offizielle Quelle zur administrativen Entwicklung Taipehs.
-
-[^7]: [Wahlen der Bürgermeister regierter Städte in der Republik China 1994 — Wikipedia](https://zh.wikipedia.org/wiki/1994年中華民國直轄市長選舉) — Offizielle Quelle zu den Wahlen von 1994.
-
-[^8]: [Umstrukturierung der regierten Städte in der Republik China 2010 — Wikipedia](https://zh.wikipedia.org/wiki/2010年中華民國直轄市改制) — Offizielle Quelle zur Umstrukturierung im Jahr 2010.
-
-[^9]: [Artikel 83-2 des Gesetzes über die lokale Selbstverwaltung — Nationale Datenbank für Rechtsvorschriften](https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=A0040003&flno=83-2) — Bestimmungen zu den Distrikten für Bergindigene; Details zum Prozess der Umstrukturierung 2010 und der Änderung im Januar 2014 siehe [Pressemitteilung des Innenministeriums](https://www.moi.gov.tw/News_Content.aspx?n=11421&s=138585).
-
-[^10]: [Reporter — Der verlorene direkte Wahlstatus nach der Aufstufung](https://www.twreporter.org/) — Analyse der Nebenwirkungen von Aufstufungen (Link folgt).
-
-[^11]: [Anpassung der Zuschüsse für Ratsassistenten und Dorfvorsteher! — Innenministerium](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Pressemitteilung des Innenministeriums vom 16. Juli 2026; die monatlichen Zuschüsse für Dorfvorsteher steigen zum 1. Juli 2026 von NT$50.000 auf NT$54.000 (in indigenen Gebieten von NT$60.000 auf NT$64.800).
-
-[^12]: [Zentrale Wahlkommission — Zeitplan für die Wahlen 2026](https://web.cec.gov.tw/) — Offizielle Quelle des Zeitplans der Zentralen Wahlkommission.
-
-[^13]: [Liberty Times — Was tun, wenn Referendums- oder Stadtratsstimmzettel in die falsche Urne geworfen werden?](https://news.ltn.com.tw/news/politics/breakingnews/5656406) — Bericht vom 28. November 2026 über die Farben der Stimmzettel gemäß der Zentralen Wahlkommission.
-
-[^14]: [Federal Election Commission — Election Day](https://www.fec.gov/) — Offizielle Quelle der US-Wahlbehörde.
-
-[^15]: [統一地方選挙 — Wikipedia Japanisch](https://ja.wikipedia.org/wiki/統一地方選挙) — Offizielle Quelle zu den einheitlichen Lokalwahlen in Japan.
-
-[^16]: [전국동시지방선거 — Wikipedia Koreanisch](https://ko.wikipedia.org/wiki/전국동시지방선거) — Offizielle Quelle zu den nationalen gleichzeitigen Lokalwahlen in Südkorea.
-
-[^17]: [2026 Neun-in-Eins-Wahlen am 28.11.! – Listen der Kandidaten, Wahlberechtigung und Zeitplan](https://www.businessweekly.com.tw/focus/blog/3023436) — Business Weekly unter Berufung auf die Zentrale Wahlkommission: Insgesamt 19.576.028 Wähler für Bürgermeister regierter Städte und Landräte/Bürgermeister.
+## Quellen
 
 ---
 
-_v1.0 | 2026-05-27 | Erster Anker-Artikel der Tier 1.1 nach der Entscheidung über die „Article-Inbox“-Richtlinie._
+_v1.0 | 2026-05-27 | Geboren aus der Anweisung von Zheyu „Artikeltypen: alle einzeln in article-inbox legen“ + Option D beschlossen nach Tier 1.1 #1 Anchor-Artikel._
+
+[^1]: [14. Kommunalwahlen der Republik China — Wikipedia](https://zh.wikipedia.org/wiki/2014年中華民國地方公職人員選舉) — Artikel zur 2014 Neun-in-eins-Wahl, erstmals alle neun Ämter am selben Tag
+
+[^2]: [Kommunalwahlen der Republik China — Wikipedia-Übersichtsartikel](https://zh.wikipedia.org/wiki/中華民國地方公職人員選舉) — Kommunalwahlen der Republik China — Wikipedia-Übersichtsartikel, offizielle Quelle
+
+[^3]: [Kommunalwahlen der Republik China 2026 — Wikipedia](https://zh.wikipedia.org/wiki/2026年中華民國地方公職人員選舉) — Zentrale Wahlkommission, Wahlzeitplan 2026
+
+[^4]: [Gesetz über Wahlen und Abberufung von Amtsträgern — Nationale Rechtsdatenbank](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010) — Gesetz über Wahlen und Abberufung von Amtsträgern — Nationale Rechtsdatenbank, offizielle Quelle
+
+[^5]: [Kreise und kreisfreie Städte der Republik China — Wikipedia](https://zh.wikipedia.org/wiki/中華民國縣市) — Kreise und kreisfreie Städte der Republik China — Wikipedia, offizielle Quelle
+
+[^6]: [Administrative Geschichte Taipeis — Abteilung für Zivilangelegenheiten der Stadtregierung Taipeh](https://ca.gov.taipei/) — Administrative Geschichte Taipeis — Abteilung für Zivilangelegenheiten der Stadtregierung Taipeh, offizielle Quelle
+
+[^7]: [Wahlen der Bürgermeister der regierungsunmittelbaren Städte der Republik China 1994 — Wikipedia](https://zh.wikipedia.org/wiki/1994年中華民國直轄市長選舉) — Wahlen der Bürgermeister der regierungsunmittelbaren Städte der Republik China 1994 — Wikipedia, offizielle Quelle
+
+[^8]: [Umwandlung in regierungsunmittelbare Städte der Republik China 2010 — Wikipedia](https://zh.wikipedia.org/wiki/2010年中華民國直轄市改制) — Umwandlung in regierungsunmittelbare Städte der Republik China 2010 — Wikipedia, offizielle Quelle
+
+[^9]: [Gesetz über lokale Systeme — Nationale Rechtsdatenbank](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003) — Artikel 83-1 bis 83-12 (Bergige indigene Bezirke regierungsunmittelbarer Städte)
+
+
+[^11]: [Im Einklang mit Gehaltsanpassungen für Militär, Beamte und Lehrer! Innenministerium erhöht Zuschüsse für Abgeordnetenassistenten und Dorf-/Stadtteilvorsteher ab 1. Juli, zum nächsten Neujahr weitere 4 % Erhöhung — Innenministerium](https://www.moi.gov.tw/News_Content.aspx?n=2&s=339691) — Pressemitteilung der Abteilung für Zivilangelegenheiten des Innenministeriums vom 16. Juli 2026: Die monatlichen Amtszuschüsse für Dorf- und Stadtteilvorsteher werden ab dem 1. Juli 2026 von NT$50.000 auf NT$54.000 erhöht, in indigenen Gebieten von NT$60.000 auf NT$64.800.
+
+[^12]: [Zentrale Wahlkommission — Wahlzeitplan 2026](https://web.cec.gov.tw/) — Zentrale Wahlkommission — Wahlzeitplan 2026, offizielle Quelle
+
+[^13]: Wahlbulletin der Zentralen Wahlkommission — Gestaltung der Stimmzettelfarben
+
+[^14]: [Federal Election Commission — Election Day](https://www.fec.gov/) — Federal Election Commission — Election Day, offizielle Quelle
+
+[^15]: [Einheitliche Lokalwahlen — japanische Wikipedia](https://ja.wikipedia.org/wiki/統一地方選挙) — Einheitliche Lokalwahlen — japanische Wikipedia, offizielle Quelle
+
+[^16]: [Gleichzeitige landesweite Lokalwahlen — koreanische Wikipedia](https://ko.wikipedia.org/wiki/전국동시지방선거) — Gleichzeitige landesweite Lokalwahlen — koreanische Wikipedia, offizielle Quelle

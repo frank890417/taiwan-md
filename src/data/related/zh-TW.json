@@ -571,13 +571,13 @@
   ],
   "history/台灣眷村歷史": [
     "food/台灣眷村菜",
-    "food/龍岡米干",
     "geography/四四南村",
     "society/外省人",
     "history/納入清帝國",
     "society/移工",
     "history/國民政府遷台與戰後重建",
-    "history/渡臺禁令"
+    "history/渡臺禁令",
+    "geography/台東縣"
   ],
   "history/台灣糖業鐵路": [
     "economy/台灣糖業",
@@ -2175,9 +2175,9 @@
     "geography/龜山島",
     "geography/台北市",
     "history/南進",
-    "food/基隆乾麵早餐",
     "culture/高雄港",
-    "geography/嘉義市"
+    "geography/嘉義市",
+    "geography/連江縣"
   ],
   "geography/士林": [
     "geography/艋舺",
@@ -2623,11 +2623,11 @@
     "history/西螺大橋",
     "food/醬油",
     "art/西門紅樓",
-    "food/南北口味地圖",
     "food/台南中西區美食小吃文化",
     "culture/台灣老街文化與商業街區",
     "food/豆花",
-    "food/大溪豆乾"
+    "food/大溪豆乾",
+    "food/台灣滷味"
   ],
   "geography/西門町": [
     "art/西門紅樓",
@@ -2646,8 +2646,8 @@
     "food/蚵仔煎",
     "history/開山撫番",
     "food/車輪餅",
-    "food/南北口味地圖",
-    "history/郊商"
+    "history/郊商",
+    "food/台灣水果王國"
   ],
   "geography/連江縣": [
     "geography/澎湖縣",
@@ -2879,16 +2879,6 @@
     "culture/人間雜誌",
     "society/台灣媒體總史"
   ],
-  "culture/全民習慣音": [
-    "culture/台灣口語特色",
-    "culture/台灣聲景",
-    "food/台灣滷肉飯",
-    "culture/台灣華語的演化",
-    "music/台灣聲音地景",
-    "culture/注音符號",
-    "society/我是OO人",
-    "history/國語家庭"
-  ],
   "culture/兩廳院": [
     "art/衛武營",
     "history/中正紀念堂",
@@ -2908,16 +2898,6 @@
     "culture/台灣迷因",
     "art/台灣電影",
     "history/台灣民主轉型"
-  ],
-  "culture/冬至": [
-    "culture/四秀仔",
-    "food/南北口味地圖",
-    "culture/台灣婚喪喜慶與人生禮俗",
-    "food/台灣美食總覽",
-    "nature/聖嬰與台灣的冬天",
-    "lifestyle/台灣麻將與明星三缺一",
-    "culture/台灣茶文化",
-    "food/台灣鐵路便當"
   ],
   "culture/卑南": [
     "geography/台東縣",
@@ -3050,14 +3030,14 @@
     "music/台灣原住民音樂傳統"
   ],
   "culture/台灣口語特色": [
-    "culture/全民習慣音",
-    "culture/生活詞彙地圖",
     "culture/注音符號",
     "culture/校園順口溜",
     "culture/台灣諧音禁忌文化",
     "culture/台灣聲景",
     "culture/台灣華語的演化",
-    "lifestyle/台灣進屋脫鞋"
+    "lifestyle/台灣進屋脫鞋",
+    "culture/台灣迷因",
+    "culture/台灣手語"
   ],
   "culture/台灣吧": [
     "culture/台灣動漫文化",
@@ -3071,13 +3051,13 @@
   ],
   "culture/台灣外來語與語言接觸": [
     "culture/台灣華語的演化",
-    "culture/生活詞彙地圖",
     "culture/語言多樣性與母語文化",
     "culture/群島思維",
     "culture/台灣迷因",
     "music/台灣聲音地景",
     "culture/香蕉白話",
-    "history/台灣出國史"
+    "history/台灣出國史",
+    "society/台灣的詐騙與打詐"
   ],
   "culture/台灣婚喪喜慶與人生禮俗": [
     "culture/農曆七月",
@@ -3085,9 +3065,9 @@
     "society/台灣月老地圖",
     "food/台灣手路菜",
     "society/當兵",
-    "culture/冬至",
     "culture/台灣諧音禁忌文化",
-    "food/台灣辦桌文化"
+    "food/台灣辦桌文化",
+    "culture/東港迎王船"
   ],
   "culture/台灣宗教與寺廟文化": [
     "geography/大龍峒",
@@ -3273,11 +3253,11 @@
     "lifestyle/台灣垃圾車音樂",
     "music/台灣聲音地景",
     "lifestyle/台灣回收與資源循環文化",
-    "culture/全民習慣音",
     "music/電子花車",
     "culture/台灣口語特色",
     "society/台灣設計研究院",
-    "lifestyle/台灣公園與日常休閒"
+    "lifestyle/台灣公園與日常休閒",
+    "music/台灣國樂"
   ],
   "culture/台灣花布": [
     "economy/台灣蘭花",
@@ -3316,8 +3296,8 @@
     "culture/台灣茶文化",
     "geography/大稻埕",
     "people/李春生",
-    "food/台東紅烏龍",
-    "food/台灣咖啡文化"
+    "food/台灣咖啡文化",
+    "technology/飲料封膜機"
   ],
   "culture/台灣華語的演化": [
     "culture/台灣外來語與語言接觸",
@@ -3325,9 +3305,9 @@
     "food/台灣鐵路便當",
     "food/台灣美食總覽",
     "culture/語言多樣性與母語文化",
-    "culture/全民習慣音",
     "culture/香蕉白話",
-    "culture/飲食詞彙錯位"
+    "history/去日本化與再中國化",
+    "history/國語家庭"
   ],
   "culture/台灣街頭藝術與塗鴉文化": [
     "art/街頭塗鴉",
@@ -3351,13 +3331,13 @@
   ],
   "culture/台灣諧音禁忌文化": [
     "culture/台灣口語特色",
-    "culture/全民習慣音",
     "lifestyle/台灣教育制度",
     "society/台灣的詐騙與打詐",
     "society/台北吸菸室",
     "people/唐鳳",
     "culture/校園順口溜",
-    "geography/台北101"
+    "geography/台北101",
+    "society/鐵皮屋"
   ],
   "culture/台灣迷因": [
     "technology/迷音Miin",
@@ -3411,13 +3391,13 @@
   ],
   "culture/四秀仔": [
     "food/蘿蔔糕",
-    "culture/冬至",
-    "food/台灣番茄",
-    "food/南北口味地圖",
-    "culture/飲食詞彙錯位",
     "food/粽子",
     "food/鳳梨酥",
-    "food/麻芛湯"
+    "food/麻芛湯",
+    "culture/台灣華語的演化",
+    "food/台灣水果王國",
+    "food/新港飴",
+    "food/油飯"
   ],
   "culture/國家圖書館": [
     "technology/國家文化記憶庫",
@@ -3519,16 +3499,6 @@
     "art/原住民文學",
     "history/去日本化與再中國化"
   ],
-  "culture/屏東黑鮪魚季": [
-    "food/台灣海鮮文化",
-    "nature/台灣海洋生態",
-    "food/飛魚",
-    "history/源興牛與牛肉湯的歷史",
-    "lifestyle/台灣YouBike文化與城市微交通革命",
-    "geography/台灣生態多樣性熱點",
-    "nature/臺灣的鯨豚",
-    "nature/黑面琵鷺"
-  ],
   "culture/巧固球": [
     "people/翁明輝",
     "culture/台灣棒球文化",
@@ -3566,8 +3536,8 @@
     "culture/原住民織布",
     "food/台灣米食文化",
     "culture/鄒族戰祭",
-    "food/屏東飯湯",
-    "economy/台灣農業與農村再生"
+    "economy/台灣農業與農村再生",
+    "culture/原住民神話"
   ],
   "culture/廟宇建築與對場作": [
     "geography/大龍峒",
@@ -3630,14 +3600,14 @@
     "culture/端午節"
   ],
   "culture/支語誤判學": [
-    "culture/飲食詞彙錯位",
     "culture/台灣口語特色",
-    "culture/生活詞彙地圖",
     "culture/校園順口溜",
     "society/台灣民主實驗室",
     "society/2026年分科爭議",
     "culture/台灣華語的演化",
-    "society/學習貧窮"
+    "society/學習貧窮",
+    "culture/台灣外來語與語言接觸",
+    "society/泛科學"
   ],
   "culture/故宮南院": [
     "culture/國立故宮博物院",
@@ -3680,14 +3650,14 @@
     "culture/台灣原住民語言復振運動"
   ],
   "culture/東港迎王船": [
-    "food/屏東飯湯",
     "culture/農曆七月",
     "culture/高雄港",
     "food/飛魚",
     "culture/鹽水蜂炮",
     "history/東寧王國",
     "culture/拼板舟",
-    "history/台中港"
+    "history/台中港",
+    "nature/蘭嶼生態系"
   ],
   "culture/校園順口溜": [
     "culture/台灣口語特色",
@@ -3758,16 +3728,6 @@
     "culture/中元節",
     "culture/中秋",
     "society/法輪功在台灣"
-  ],
-  "culture/生活詞彙地圖": [
-    "culture/台灣外來語與語言接觸",
-    "culture/台灣口語特色",
-    "culture/飲食詞彙錯位",
-    "culture/台灣華語的演化",
-    "culture/全民習慣音",
-    "technology/Threads在台灣",
-    "lifestyle/尪仔標",
-    "culture/校園順口溜"
   ],
   "culture/痞客邦": [
     "technology/台灣網路社群遷徙史",
@@ -3932,12 +3892,12 @@
   "culture/菜市場名": [
     "culture/台灣人小時候的英文名字",
     "culture/台灣原住民族姓名",
-    "culture/生活詞彙地圖",
-    "culture/飲食詞彙錯位",
     "people/蔡依林",
-    "food/地瓜葉",
     "culture/台灣年度代表字",
-    "people/徐巧芯"
+    "people/徐巧芯",
+    "art/台灣散文",
+    "culture/台灣茶文化",
+    "culture/台灣華語的演化"
   ],
   "culture/藍染": [
     "culture/原住民織布",
@@ -4146,18 +4106,8 @@
     "technology/飲料封膜機",
     "economy/台灣企業：台達電子",
     "food/台灣火鍋",
-    "food/高雄鍋燒意麵",
-    "food/台灣鐵路便當"
-  ],
-  "culture/飲食詞彙錯位": [
-    "culture/台灣華語的演化",
-    "culture/生活詞彙地圖",
-    "culture/支語誤判學",
-    "culture/群島思維",
-    "culture/全民習慣音",
-    "food/地瓜葉",
-    "food/台灣番茄",
-    "culture/四秀仔"
+    "food/台灣鐵路便當",
+    "food/台灣滷味"
   ],
   "culture/香蕉白話": [
     "culture/台灣華語的演化",
@@ -4166,8 +4116,8 @@
     "culture/群島思維",
     "music/台灣民謠與歌謠",
     "culture/台灣外來語與語言接觸",
-    "food/嘉義白醋涼麵",
-    "people/小川尚義"
+    "people/小川尚義",
+    "music/八部合音"
   ],
   "culture/馬賽": [
     "history/凱達格蘭",
@@ -4220,14 +4170,14 @@
     "lifestyle/夜生活與KTV文化"
   ],
   "food/三峽茶": [
-    "food/台東紅烏龍",
     "culture/台灣茶道與生活美學",
     "culture/台灣茶文化",
     "people/新井耕吉郎",
     "food/茶文化",
     "food/麻芛湯",
     "food/台灣咖啡產業",
-    "food/擂茶"
+    "food/擂茶",
+    "economy/台灣農業現代化發展"
   ],
   "food/丹丹漢堡": [
     "food/麥當樂",
@@ -4245,29 +4195,9 @@
     "culture/農曆七月",
     "food/台灣美食總覽",
     "food/金牛角",
-    "food/地瓜葉",
     "food/鬍鬚張",
-    "culture/台灣口語特色"
-  ],
-  "food/北港麵線糊": [
-    "food/大麵羹",
-    "food/基隆乾麵早餐",
-    "food/蘿蔔糕",
-    "food/飯糰",
-    "food/屏東飯湯",
-    "food/高雄鍋燒意麵",
-    "food/花蓮炸彈蔥油餅",
-    "food/台南中西區美食小吃文化"
-  ],
-  "food/南北口味地圖": [
-    "food/嘉義白醋涼麵",
-    "food/台灣美食總覽",
-    "economy/台灣糖業",
-    "food/肉圓",
-    "food/台灣火鍋",
-    "food/粽子",
-    "history/台灣糖業鐵路",
-    "food/擔仔麵"
+    "culture/台灣口語特色",
+    "food/大腸包小腸"
   ],
   "food/叭噗冰": [
     "food/台灣冰品文化",
@@ -4277,27 +4207,17 @@
     "food/台灣鐵路便當",
     "food/新港飴",
     "economy/台灣啤酒",
-    "food/嘉義白醋涼麵"
+    "food/麥當樂"
   ],
   "food/台南中西區美食小吃文化": [
     "food/牛肉湯",
-    "food/高雄鍋燒意麵",
     "culture/台灣老街文化與商業街區",
     "food/虱目魚粥",
     "food/擔仔麵",
     "food/台灣麵食文化",
     "food/夜市文化",
-    "food/南北口味地圖"
-  ],
-  "food/台東紅烏龍": [
-    "food/三峽茶",
-    "culture/台灣茶文化",
-    "food/擂茶",
-    "culture/台灣茶道與生活美學",
-    "food/鳳梨酥",
-    "food/茶文化",
-    "food/台灣糕餅文化",
-    "food/台灣咖啡產業"
+    "food/台灣小吃",
+    "food/台灣美食總覽"
   ],
   "food/台灣冰品文化": [
     "food/台灣滷味",
@@ -4364,10 +4284,10 @@
     "food/台灣美食總覽",
     "food/擔仔麵",
     "food/台灣鹽酥雞",
-    "food/地瓜葉",
     "culture/台灣婚喪喜慶與人生禮俗",
     "lifestyle/外送平台",
-    "food/台灣鐵路便當"
+    "food/台灣鐵路便當",
+    "food/燒臘便當"
   ],
   "food/台灣新住民美食融合": [
     "food/台灣眷村菜",
@@ -4375,9 +4295,9 @@
     "food/台灣麵食文化",
     "food/台灣美食總覽",
     "food/台灣火鍋",
-    "food/南北口味地圖",
     "lifestyle/台灣市場文化與傳統市場",
-    "food/飯糰"
+    "food/飯糰",
+    "food/台灣滷味"
   ],
   "food/台灣早餐文化": [
     "society/早餐店阿姨與社區情報網",
@@ -4392,12 +4312,12 @@
   "food/台灣水果王國": [
     "culture/群島思維",
     "economy/台灣蘭花",
-    "food/台灣番茄",
     "culture/香蕉白話",
     "food/台灣糕餅文化",
     "food/香蕉王國",
     "food/台灣冰品文化",
-    "economy/台糖"
+    "economy/台糖",
+    "nature/特有種"
   ],
   "food/台灣海鮮文化": [
     "nature/臺灣的鯨豚",
@@ -4426,8 +4346,8 @@
     "food/臭豆腐",
     "food/粽子",
     "food/台灣眷村菜",
-    "culture/全民習慣音",
-    "food/飯糰"
+    "food/飯糰",
+    "food/肉圓"
   ],
   "food/台灣火鍋": [
     "food/台灣美食總覽",
@@ -4437,17 +4357,7 @@
     "food/臭豆腐",
     "food/鼎泰豐",
     "lifestyle/溫泉文化",
-    "food/高雄鍋燒意麵"
-  ],
-  "food/台灣番茄": [
-    "food/台灣水果王國",
-    "food/地瓜葉",
-    "culture/四秀仔",
-    "culture/飲食詞彙錯位",
-    "food/鳳梨罐頭",
-    "food/台灣美食總覽",
-    "food/台灣冰品文化",
-    "food/茶葉蛋"
+    "food/麻芛湯"
   ],
   "food/台灣發酵食品與醃製文化": [
     "food/台灣醬料與調味",
@@ -4532,12 +4442,12 @@
   "food/台灣醬料與調味": [
     "food/醬油",
     "food/台灣發酵食品與醃製文化",
-    "food/東泉辣椒醬",
     "food/臭豆腐",
     "food/台灣滷味",
     "food/台灣火鍋",
     "food/油飯",
-    "food/飯糰"
+    "food/飯糰",
+    "food/台灣美食總覽"
   ],
   "food/台灣鐵路便當": [
     "food/池上便當",
@@ -4551,13 +4461,13 @@
   ],
   "food/台灣鹽酥雞": [
     "food/台灣美食總覽",
-    "food/花蓮炸彈蔥油餅",
     "food/台灣鐵路便當",
     "food/臭豆腐",
     "food/夜市文化",
     "food/台灣滷味",
     "food/飯糰",
-    "food/醬油"
+    "food/醬油",
+    "food/擔仔麵"
   ],
   "food/台灣麵包與烘焙": [
     "people/吳寶春",
@@ -4577,27 +4487,17 @@
     "food/台灣火鍋",
     "food/飯糰",
     "food/台灣美食總覽",
-    "food/大麵羹"
-  ],
-  "food/吉古拉": [
-    "food/南北口味地圖",
-    "food/虱目魚粥",
-    "food/台灣美食總覽",
-    "food/台灣海鮮文化",
-    "economy/台灣造船業",
-    "food/鱔魚意麵",
-    "economy/台灣企業：瑞昱半導體",
-    "nature/臺灣的鯨豚"
+    "economy/台灣企業：統一企業"
   ],
   "food/名間埔中茶": [
     "society/名間焚化爐",
     "culture/台灣茶文化",
     "food/台灣手搖飲文化",
-    "food/台東紅烏龍",
     "food/客家飲食文化",
     "food/擂茶",
     "food/新竹米粉",
-    "food/台灣美食總覽"
+    "food/台灣美食總覽",
+    "food/台灣滷味"
   ],
   "food/嘉義火雞肉飯": [
     "food/台灣美食總覽",
@@ -4605,19 +4505,9 @@
     "food/台灣鐵路便當",
     "food/台灣鹽酥雞",
     "food/竹筒飯",
-    "food/高雄鍋燒意麵",
-    "food/彰化爌肉飯",
-    "food/屏東飯湯"
-  ],
-  "food/嘉義白醋涼麵": [
-    "food/南北口味地圖",
-    "food/大麵羹",
-    "food/台灣美食總覽",
-    "food/醬油",
-    "food/擂茶",
-    "food/新竹米粉",
-    "food/麻芛湯",
-    "food/東泉辣椒醬"
+    "geography/嘉義市",
+    "food/棺材板",
+    "food/麻芛湯"
   ],
   "food/國際品牌在地化": [
     "economy/萊爾富",
@@ -4632,22 +4522,12 @@
   "food/地瓜球": [
     "economy/經濟奇蹟",
     "food/台灣鹽酥雞",
-    "food/地瓜葉",
-    "food/花蓮炸彈蔥油餅",
     "food/麻芛湯",
     "food/豆花",
     "people/翁明輝",
-    "food/蘋果西打"
-  ],
-  "food/地瓜葉": [
-    "food/蘿蔔糕",
-    "food/麻芛湯",
-    "food/台灣手路菜",
-    "food/台灣番茄",
-    "culture/台灣華語的演化",
-    "food/鱔魚意麵",
-    "food/青草茶",
-    "culture/飲食詞彙錯位"
+    "food/蘋果西打",
+    "culture/台灣棒球文化",
+    "food/擂茶"
   ],
   "food/埔里紹興酒": [
     "food/金門高粱",
@@ -4657,17 +4537,7 @@
     "economy/台灣啤酒",
     "food/台灣眷村菜",
     "food/台灣滷味",
-    "food/東泉辣椒醬"
-  ],
-  "food/基隆乾麵早餐": [
-    "food/高雄鍋燒意麵",
-    "food/大麵羹",
-    "food/北港麵線糊",
-    "food/擔仔麵",
-    "food/燒臘便當",
-    "economy/台灣企業：統一企業",
-    "food/台南中西區美食小吃文化",
-    "geography/基隆市"
+    "food/台灣美食總覽"
   ],
   "food/夜市文化": [
     "food/台灣小吃",
@@ -4687,7 +4557,7 @@
     "culture/台灣漆器",
     "geography/西螺鎮",
     "economy/台灣糖業",
-    "food/南北口味地圖"
+    "food/埔里紹興酒"
   ],
   "food/大腸包小腸": [
     "food/台灣鐵路便當",
@@ -4695,19 +4565,9 @@
     "food/台灣滷味",
     "food/飯糰",
     "food/台灣鹽酥雞",
-    "food/宜蘭一串心",
     "food/燒臘便當",
-    "culture/彈珠檯"
-  ],
-  "food/大麵羹": [
-    "food/擔仔麵",
-    "food/台灣滷味",
-    "food/台灣麵食文化",
-    "food/北港麵線糊",
-    "food/牛肉麵",
-    "food/東泉辣椒醬",
-    "food/基隆乾麵早餐",
-    "food/新竹米粉"
+    "culture/彈珠檯",
+    "food/竹筒飯"
   ],
   "food/太陽餅": [
     "food/台灣糕餅文化",
@@ -4724,20 +4584,10 @@
     "food/粽子",
     "culture/祖靈",
     "food/擂茶",
-    "food/地瓜葉",
     "food/大腸包小腸",
     "people/阿爆",
-    "food/蘿蔔糕"
-  ],
-  "food/宜蘭一串心": [
-    "food/大腸包小腸",
-    "food/燒臘便當",
-    "culture/全民習慣音",
-    "food/車輪餅",
-    "food/豆花",
-    "food/大溪豆乾",
-    "food/東泉辣椒醬",
-    "food/台灣滷肉飯"
+    "food/蘿蔔糕",
+    "people/吳寶春"
   ],
   "food/客家飲食文化": [
     "food/擂茶",
@@ -4749,16 +4599,6 @@
     "food/麻芛湯",
     "food/油飯"
   ],
-  "food/屏東飯湯": [
-    "food/油飯",
-    "food/飯糰",
-    "food/台灣美食總覽",
-    "culture/東港迎王船",
-    "food/擔仔麵",
-    "food/萬丹紅豆",
-    "food/竹筒飯",
-    "food/擂茶"
-  ],
   "food/彈珠汽水": [
     "food/黑松",
     "technology/飲料封膜機",
@@ -4769,45 +4609,35 @@
     "food/台灣滷味",
     "history/第一輛蒸汽火車"
   ],
-  "food/彰化爌肉飯": [
-    "food/豬心冬粉",
-    "food/牛肉湯",
-    "food/嘉義火雞肉飯",
-    "food/基隆乾麵早餐",
-    "food/台灣滷肉飯",
-    "food/大麵羹",
-    "politics/韓流",
-    "food/台灣美食總覽"
-  ],
   "food/愛玉": [
-    "food/台灣番茄",
     "food/台灣冰品文化",
     "food/台灣水果王國",
     "culture/端午節",
     "food/豆花",
     "food/叭噗冰",
     "food/擂茶",
-    "technology/飲料封膜機"
+    "technology/飲料封膜機",
+    "people/陳文郁"
   ],
   "food/擂茶": [
     "food/客家飲食文化",
     "culture/台灣茶文化",
     "food/三峽茶",
-    "food/台東紅烏龍",
-    "food/屏東飯湯",
-    "food/嘉義白醋涼麵",
     "food/台灣咖啡文化",
-    "food/新竹米粉"
+    "food/新竹米粉",
+    "food/豆花",
+    "food/鳳梨酥",
+    "food/麻芛湯"
   ],
   "food/擔仔麵": [
     "food/台灣麵食文化",
-    "food/大麵羹",
     "food/蚵仔煎",
     "food/飯糰",
     "food/台南中西區美食小吃文化",
     "food/台灣鹽酥雞",
-    "food/屏東飯湯",
-    "food/夜市文化"
+    "food/夜市文化",
+    "food/台灣鐵路便當",
+    "economy/台灣企業：統一企業"
   ],
   "food/新港飴": [
     "food/台灣糕餅文化",
@@ -4816,18 +4646,18 @@
     "food/鳳梨酥",
     "food/肉圓",
     "food/彈珠汽水",
-    "food/南北口味地圖",
-    "food/台灣麵食文化"
+    "food/台灣麵食文化",
+    "food/金牛角"
   ],
   "food/新竹米粉": [
-    "food/大麵羹",
     "food/擔仔麵",
     "food/台灣米食文化",
     "history/蓬萊米",
     "food/台灣眷村菜",
     "food/台灣麵食文化",
     "food/擂茶",
-    "food/嘉義白醋涼麵"
+    "food/台灣滷肉飯",
+    "economy/麥寮填出來的地"
   ],
   "food/會客菜": [
     "food/油飯",
@@ -4839,35 +4669,15 @@
     "food/台灣鐵路便當",
     "food/台灣手路菜"
   ],
-  "food/東泉辣椒醬": [
-    "food/醬油",
-    "food/台灣醬料與調味",
-    "food/台灣麵食文化",
-    "food/大麵羹",
-    "food/金門高粱",
-    "food/麻芛湯",
-    "food/豆花",
-    "food/埔里紹興酒"
-  ],
   "food/棺材板": [
     "food/台灣鹽酥雞",
     "food/飯糰",
     "food/台灣滷肉飯",
     "food/台灣鐵路便當",
-    "food/高雄鍋燒意麵",
     "food/台灣美食總覽",
     "food/臭豆腐",
-    "culture/彈珠檯"
-  ],
-  "food/水潤餅": [
-    "food/擔仔麵",
-    "food/大麵羹",
-    "food/台灣麵食文化",
-    "food/屏東飯湯",
-    "food/蘿蔔糕",
-    "food/竹筒飯",
-    "food/台灣糕餅文化",
-    "food/肉圓"
+    "culture/彈珠檯",
+    "food/嘉義火雞肉飯"
   ],
   "food/池上便當": [
     "food/台灣鐵路便當",
@@ -4881,13 +4691,13 @@
   ],
   "food/油飯": [
     "food/飯糰",
-    "food/屏東飯湯",
     "food/台灣美食總覽",
     "food/台灣麵食文化",
     "food/醬油",
     "culture/滿月習俗",
     "food/台灣滷肉飯",
-    "food/臭豆腐"
+    "food/臭豆腐",
+    "food/蘿蔔糕"
   ],
   "food/烏魚子": [
     "food/飛魚",
@@ -4921,13 +4731,13 @@
   ],
   "food/牛肉湯": [
     "food/台南中西區美食小吃文化",
-    "food/彰化爌肉飯",
     "food/豬心冬粉",
     "food/牛肉麵",
     "history/源興牛與牛肉湯的歷史",
-    "food/高雄鍋燒意麵",
-    "food/大麵羹",
-    "food/台灣麵食文化"
+    "food/台灣麵食文化",
+    "food/擔仔麵",
+    "food/臭豆腐",
+    "food/麻芛湯"
   ],
   "food/牛肉麵": [
     "food/台灣麵食文化",
@@ -4951,53 +4761,53 @@
   ],
   "food/竹筒飯": [
     "food/台灣美食總覽",
-    "food/屏東飯湯",
     "food/臭豆腐",
     "food/嘉義火雞肉飯",
     "food/大腸包小腸",
     "food/台灣鐵路便當",
     "food/飯糰",
-    "nature/台灣獼猴"
+    "nature/台灣獼猴",
+    "culture/擲筊"
   ],
   "food/粽子": [
     "food/台灣滷肉飯",
     "culture/端午節",
     "food/客家飲食文化",
-    "food/南北口味地圖",
     "food/台灣米食文化",
     "food/台灣美食總覽",
     "food/擂茶",
-    "food/台灣眷村菜"
+    "food/台灣眷村菜",
+    "food/飯糰"
   ],
   "food/糖蔥": [
     "economy/台糖",
-    "food/南北口味地圖",
     "history/台灣糖業鐵路",
     "food/豆花",
     "economy/台灣糖業",
     "food/大溪豆乾",
     "economy/造紙",
-    "food/鳳梨酥"
+    "food/鳳梨酥",
+    "food/臭豆腐"
   ],
   "food/紅麴": [
     "food/金門高粱",
-    "food/東泉辣椒醬",
     "food/埔里紹興酒",
     "food/豆花",
     "culture/台灣老街文化與商業街區",
     "economy/台灣啤酒",
     "people/新井耕吉郎",
-    "culture/藍染"
+    "culture/藍染",
+    "food/麻芛湯"
   ],
   "food/肉圓": [
     "food/台灣麵食文化",
     "food/台灣滷肉飯",
     "food/臭豆腐",
-    "food/南北口味地圖",
     "food/台灣美食總覽",
     "food/蚵仔煎",
     "food/車輪餅",
-    "culture/傳統節慶與慶典"
+    "culture/傳統節慶與慶典",
+    "food/擔仔麵"
   ],
   "food/臭豆腐": [
     "food/台灣滷味",
@@ -5008,16 +4818,6 @@
     "food/台灣鹽酥雞",
     "food/台灣醬料與調味",
     "food/台灣火鍋"
-  ],
-  "food/花蓮炸彈蔥油餅": [
-    "food/台灣鹽酥雞",
-    "food/茶葉蛋",
-    "food/台灣鐵路便當",
-    "food/飯糰",
-    "food/鳳梨酥",
-    "food/大麵羹",
-    "food/臭豆腐",
-    "food/蛋撻"
   ],
   "food/茶文化": [
     "culture/台灣茶道與生活美學",
@@ -5032,22 +4832,12 @@
   "food/茶葉蛋": [
     "lifestyle/台灣便利商店文化",
     "food/燒臘便當",
-    "food/花蓮炸彈蔥油餅",
     "food/台灣小吃",
     "food/台灣鐵路便當",
     "culture/台灣茶文化",
-    "food/大麵羹",
-    "food/台灣美食總覽"
-  ],
-  "food/萬丹紅豆": [
-    "food/車輪餅",
-    "food/屏東飯湯",
-    "geography/台灣農業地景與產業分布",
-    "people/新井耕吉郎",
-    "food/台東紅烏龍",
-    "food/麻芛湯",
-    "food/台灣咖啡產業",
-    "food/香蕉王國"
+    "food/台灣美食總覽",
+    "food/彈珠汽水",
+    "economy/台灣企業：統一企業"
   ],
   "food/蘋果西打": [
     "technology/飲料封膜機",
@@ -5071,23 +4861,23 @@
   ],
   "food/蘿蔔糕": [
     "food/飯糰",
-    "food/地瓜葉",
     "food/油飯",
     "food/池上便當",
     "culture/四秀仔",
     "food/台灣滷肉飯",
     "food/擔仔麵",
-    "food/屏東飯湯"
+    "food/鳳梨酥",
+    "food/台灣發酵食品與醃製文化"
   ],
   "food/虱目魚粥": [
     "food/台南中西區美食小吃文化",
     "food/台灣海鮮文化",
     "food/蚵仔煎",
     "geography/離島與海洋文化",
-    "food/吉古拉",
     "nature/臺灣的鯨豚",
     "people/鄭成功",
-    "people/比目魚的眼睛"
+    "people/比目魚的眼睛",
+    "history/台灣鹽業"
   ],
   "food/蚵仔煎": [
     "food/擔仔麵",
@@ -5104,10 +4894,10 @@
     "food/蘋果西打",
     "food/台灣麵包與烘焙",
     "food/台灣小吃",
-    "food/花蓮炸彈蔥油餅",
     "food/鼎泰豐",
     "food/台灣鹽酥雞",
-    "culture/傳統節慶與慶典"
+    "culture/傳統節慶與慶典",
+    "economy/八方雲集"
   ],
   "food/豆花": [
     "food/台灣冰品文化",
@@ -5120,54 +4910,54 @@
     "food/燒臘便當"
   ],
   "food/豬心冬粉": [
-    "food/彰化爌肉飯",
     "food/牛肉湯",
-    "food/大麵羹",
-    "food/北港麵線糊",
-    "food/基隆乾麵早餐",
     "culture/台灣乖乖文化",
     "food/新竹米粉",
-    "food/水潤餅"
+    "society/自助餐阿姨的謎之目測精算能力",
+    "food/燒臘便當",
+    "food/大腸包小腸",
+    "food/台灣鹽酥雞",
+    "food/擔仔麵"
   ],
   "food/車輪餅": [
-    "food/萬丹紅豆",
     "food/鳳梨酥",
     "food/飯糰",
     "food/台灣眷村菜",
     "food/豆花",
     "food/肉圓",
     "culture/台灣華語的演化",
-    "food/台灣麵食文化"
+    "food/台灣麵食文化",
+    "food/台灣滷肉飯"
   ],
   "food/醬油": [
     "food/台灣醬料與調味",
-    "food/東泉辣椒醬",
     "geography/西螺鎮",
     "food/台灣滷味",
     "food/油飯",
     "food/麻芛湯",
     "food/台灣鹽酥雞",
-    "food/埔里紹興酒"
+    "food/埔里紹興酒",
+    "food/台灣發酵食品與醃製文化"
   ],
   "food/金牛角": [
     "food/燒臘便當",
     "food/鳳梨酥",
     "food/三峽茶",
-    "food/花蓮炸彈蔥油餅",
     "food/阿婆鐵蛋",
     "food/台灣鹽酥雞",
     "food/鼎泰豐",
-    "food/擂茶"
+    "food/擂茶",
+    "food/新港飴"
   ],
   "food/金門高粱": [
     "food/埔里紹興酒",
     "economy/台灣啤酒",
-    "food/東泉辣椒醬",
     "history/823砲戰",
     "food/紅麴",
     "history/台灣鹽業",
     "food/鳳梨罐頭",
-    "food/麻芛湯"
+    "food/麻芛湯",
+    "geography/金門縣"
   ],
   "food/阿婆鐵蛋": [
     "food/台灣美食總覽",
@@ -5176,18 +4966,18 @@
     "food/茶葉蛋",
     "food/擔仔麵",
     "food/醬油",
-    "food/大麵羹",
-    "food/台灣小吃"
+    "food/台灣小吃",
+    "food/台灣早餐文化"
   ],
   "food/青草茶": [
     "food/麻芛湯",
     "food/擂茶",
-    "food/地瓜葉",
     "food/茶葉蛋",
     "culture/台灣茶文化",
     "culture/台灣乖乖文化",
     "technology/台灣鎢供應鏈",
-    "food/台灣咖啡文化"
+    "food/台灣咖啡文化",
+    "food/臭豆腐"
   ],
   "food/飛魚": [
     "geography/離島與海洋文化",
@@ -5197,7 +4987,7 @@
     "nature/台灣海洋生態",
     "nature/臺灣的鯨豚",
     "food/烏魚子",
-    "culture/屏東黑鮪魚季"
+    "food/台灣原住民飲食文化"
   ],
   "food/飯糰": [
     "food/油飯",
@@ -5219,16 +5009,6 @@
     "culture/高雄港",
     "food/茶文化"
   ],
-  "food/高雄鍋燒意麵": [
-    "food/台南中西區美食小吃文化",
-    "food/台灣麵食文化",
-    "food/台灣美食總覽",
-    "food/台灣鐵路便當",
-    "food/台灣火鍋",
-    "food/基隆乾麵早餐",
-    "people/肌肉山山",
-    "food/台灣早餐文化"
-  ],
   "food/鬍鬚張": [
     "food/台灣滷肉飯",
     "food/鼎泰豐",
@@ -5242,12 +5022,12 @@
   "food/鱔魚意麵": [
     "food/台灣滷味",
     "food/台南中西區美食小吃文化",
-    "food/地瓜葉",
-    "food/大麵羹",
-    "food/南北口味地圖",
-    "food/高雄鍋燒意麵",
     "lifestyle/台灣麻將與明星三缺一",
-    "food/吉古拉"
+    "food/擔仔麵",
+    "food/台灣辦桌文化",
+    "music/拍謝少年",
+    "food/臭豆腐",
+    "food/台灣手路菜"
   ],
   "food/鳳梨罐頭": [
     "food/鳳梨酥",
@@ -5264,10 +5044,10 @@
     "food/鳳梨罐頭",
     "food/車輪餅",
     "food/台灣美食總覽",
-    "food/花蓮炸彈蔥油餅",
     "food/台灣小吃",
     "food/金牛角",
-    "food/飯糰"
+    "food/飯糰",
+    "economy/經濟奇蹟"
   ],
   "food/麥當樂": [
     "food/丹丹漢堡",
@@ -5308,16 +5088,6 @@
     "food/台灣麵食文化",
     "technology/飲料封膜機",
     "food/醬油"
-  ],
-  "food/龍岡米干": [
-    "history/台灣眷村歷史",
-    "food/擔仔麵",
-    "food/台灣眷村菜",
-    "food/池上便當",
-    "people/肌肉山山",
-    "food/台灣麵食文化",
-    "food/台灣美食總覽",
-    "history/蓬萊米"
   ],
   "art/EEWH綠建築標章": [
     "technology/台灣BIM與營建科技",
@@ -6024,10 +5794,10 @@
     "lifestyle/台灣垃圾車音樂",
     "music/台灣原住民音樂傳統",
     "music/八部合音",
-    "culture/全民習慣音",
     "music/台灣民謠與歌謠",
     "culture/台灣廟會與陣頭文化",
-    "culture/群島思維"
+    "culture/群島思維",
+    "culture/布農族小米歲時祭儀"
   ],
   "music/台灣電子音樂與派對文化": [
     "music/台灣搖滾樂發展史",
@@ -6844,10 +6614,10 @@
     "culture/白話字",
     "society/台灣在國際標準中的標示問題",
     "culture/台灣教會公報",
-    "culture/全民習慣音",
     "culture/台灣華語的演化",
     "history/臺灣印刷史",
-    "history/新港文字的誕生"
+    "history/新港文字的誕生",
+    "technology/justfont與台灣字體發展"
   ],
   "technology/活俠傳": [
     "technology/赤燭遊戲",
@@ -7372,12 +7142,12 @@
   "nature/聖嬰與台灣的冬天": [
     "geography/氣候",
     "nature/台灣海洋保育與挑戰",
-    "culture/冬至",
     "nature/台灣海洋生態",
     "society/台灣少子化危機",
     "food/烏魚子",
     "history/九二一集集地震",
-    "society/台灣的企鵝"
+    "society/台灣的企鵝",
+    "society/電網韌性"
   ],
   "nature/臺灣夜鷹": [
     "nature/黃魚鴞",
@@ -7806,8 +7576,8 @@
     "food/擔仔麵",
     "food/台灣手路菜",
     "food/台灣美食總覽",
-    "food/大麵羹",
-    "society/自助餐阿姨的謎之目測精算能力"
+    "society/自助餐阿姨的謎之目測精算能力",
+    "society/疊杯"
   ],
   "people/卓榮泰": [
     "people/謝長廷",
@@ -7927,7 +7697,7 @@
     "food/蘋果西打",
     "people/施振榮",
     "people/肌肉山山",
-    "food/嘉義白醋涼麵"
+    "food/台灣麵包與烘焙"
   ],
   "people/呂冠緯": [
     "technology/均一教育平台",
@@ -8505,9 +8275,9 @@
     "food/茶文化",
     "people/末永仁",
     "people/新渡戶稻造",
-    "food/台東紅烏龍",
     "food/台灣水果王國",
-    "food/萬丹紅豆"
+    "culture/台灣茶文化",
+    "food/金門高粱"
   ],
   "people/新渡戶稻造": [
     "people/金子昌太郎",
@@ -9584,10 +9354,10 @@
     "technology/迷音Miin",
     "society/TikTok",
     "society/為台灣而教TFT",
-    "culture/全民習慣音",
     "music/台灣民謠與歌謠",
     "art/看不見的台灣",
-    "people/尼克星"
+    "people/尼克星",
+    "art/紀柏豪"
   ],
   "people/盧廣仲": [
     "people/林宥嘉",
@@ -9740,14 +9510,14 @@
     "society/台灣在國際標準中的標示問題"
   ],
   "people/肌肉山山": [
-    "food/高雄鍋燒意麵",
     "food/台灣咖啡文化",
     "food/國際品牌在地化",
     "food/台灣新住民美食融合",
-    "food/龍岡米干",
     "economy/經濟奇蹟",
     "food/蘋果麵包",
-    "food/台灣鹽酥雞"
+    "food/台灣鹽酥雞",
+    "food/台灣眷村菜",
+    "food/豆花"
   ],
   "people/胡勝川": [
     "technology/台灣災難醫療體系",
@@ -10616,8 +10386,8 @@
     "people/末永仁",
     "food/台灣水果王國",
     "people/連日清",
-    "food/萬丹紅豆",
-    "economy/台灣蘭花"
+    "economy/台灣蘭花",
+    "economy/台糖"
   ],
   "people/金針菇": [
     "people/阿滴",
@@ -12650,14 +12420,14 @@
     "society/地震"
   ],
   "society/我是OO人": [
-    "culture/全民習慣音",
     "society/生成式AI與台灣的資訊戰",
     "culture/台灣口語特色",
     "technology/開放文化基金會",
     "history/心戰",
-    "culture/生活詞彙地圖",
     "culture/族群（閩南客家原住民外省新住民）",
-    "technology/台灣AI日常"
+    "technology/台灣AI日常",
+    "culture/台灣外來語與語言接觸",
+    "politics/本土化"
   ],
   "society/手語視訊轉譯": [
     "culture/台灣手語",
@@ -12751,13 +12521,13 @@
   ],
   "society/毒馬鈴薯認知作戰": [
     "society/苯駢芘食安事件",
-    "culture/飲食詞彙錯位",
     "technology/台灣科技說故事",
     "society/台灣動物用藥爭議",
     "society/台灣司法改革與預防性羈押制度",
     "nature/台灣環境運動史",
     "society/毒品",
-    "society/台灣新冠疫情與疫苗"
+    "society/台灣新冠疫情與疫苗",
+    "nature/台灣海洋生態"
   ],
   "society/民主制度": [
     "society/人權與性別平等",
@@ -13673,11 +13443,11 @@
     "food/金門高粱",
     "food/埔里紹興酒",
     "culture/台灣吧",
-    "food/東泉辣椒醬",
     "culture/台灣茶文化",
     "lifestyle/台灣市場文化與傳統市場",
     "food/台灣咖啡文化",
-    "economy/台灣企業：統一企業"
+    "economy/台灣企業：統一企業",
+    "food/蘋果西打"
   ],
   "economy/台灣國際貿易政策": [
     "economy/台灣外貿與全球供應鏈",
@@ -13723,11 +13493,11 @@
     "economy/台灣電價機制與台電",
     "lifestyle/收費站",
     "lifestyle/台灣交通系統",
-    "food/花蓮炸彈蔥油餅",
     "culture/八點檔",
     "economy/經濟奇蹟",
     "society/台灣的詐騙與打詐",
-    "technology/台灣的電力與半導體"
+    "technology/台灣的電力與半導體",
+    "lifestyle/台灣教育制度"
   ],
   "economy/台灣產業轉型升級": [
     "history/高雄加工出口區",
@@ -13752,12 +13522,12 @@
   "economy/台灣糖業": [
     "history/台灣糖業鐵路",
     "economy/台糖",
-    "food/南北口味地圖",
     "economy/造紙",
     "food/鳳梨罐頭",
     "food/糖蔥",
     "history/台北車站",
-    "economy/台灣造船業"
+    "economy/台灣造船業",
+    "food/豆花"
   ],
   "economy/台灣線上課程": [
     "economy/SLP台北創業領導計畫",
@@ -14347,7 +14117,7 @@
     "lifestyle/外送平台",
     "society/台灣的詐騙與打詐",
     "lifestyle/台灣醫療與全民健保",
-    "culture/生活詞彙地圖"
+    "economy/AAMA台北搖籃計畫"
   ],
   "lifestyle/台灣的公車系統": [
     "lifestyle/307taipeibus",
@@ -14533,11 +14303,11 @@
     "art/歌仔戲",
     "history/心戰",
     "culture/紙傘",
-    "culture/生活詞彙地圖",
     "lifestyle/台灣騎樓文化與街景",
     "culture/台灣迷因",
     "food/牛肉麵",
-    "lifestyle/戰鬥陀螺"
+    "lifestyle/戰鬥陀螺",
+    "people/尼克星"
   ],
   "lifestyle/平均住院天數": [
     "lifestyle/急診壅塞",

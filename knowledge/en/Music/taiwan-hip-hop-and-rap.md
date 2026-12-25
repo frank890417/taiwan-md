@@ -386,7 +386,7 @@ This article uses 8 images, all cached in `public/article-images/music/` to avoi
 
 [^51]: [The Reporter: Lao Mo Discusses Most Real Hip-Hop](https://www.twreporter.org/a/opinion-hiphop-and-gender-politics) — Records ?te, Yang Shu-ya's question original words, and musician Lao Mo "facing head-on attitude is most real, and most hip-hop" summary.
 
-[^52]: [Yahoo News: ?te Leads She Vibes Hip-Hop Music Day, 8 Rap Female Voices Relay](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Reports Cultural Foundation 2026-06-14 at The Wall host, ?te organize all-female showcase, including eight lineup and menstrual equity cooperation (event is spore session 2026-06-09 WebSearch correction: originally misprinted 2025; CNA 2026-05-10 + iNDIEVOX ticketing confirms 2026-06-14 upcoming).
+[^52]: [Yahoo News: ?te Leads She Vibes Hip-Hop Music Day, 8 Rap Female Voices Relay](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Reports Cultural Foundation 2026-06-14 at The Wall host, ?te organize all-female showcase, including eight lineup and menstrual equity cooperation.
 
 [^53]: [Yahoo News: She Vibes Hip-Hop Music Day Lineup Public](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Same report, quoting ?te "finally have opportunity to hold activity completely belonging to girls" and Majin "bring same hope to little girls who want to make music" original words.
 

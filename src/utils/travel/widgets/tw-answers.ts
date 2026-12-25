@@ -4,6 +4,7 @@
  * 圖示名寫 - 表示不放圖示；同一組裡重複出現的圖示只留第一次（同一圖示不當兩種東西）。
  * 大字＝事實 short（沒有 short 用 claim）；小標是人寫的 2–6 字標籤。不可渲染的 id 整列略過。
  */
+import { tx } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 import { rows } from '../widget-utils';
 
@@ -39,7 +40,7 @@ const widget: TravelWidget = {
           `<span class="tv-answer-label">${showIc ? `<span class="tv-answer-ic">${ctx.icon(icon)}</span>` : ''}${esc(label ?? '')}</span>` +
           `<span class="tv-answer-big">${wrapNumbers(text)}` +
           `<sup class="tv-ref"><a href="${esc(f.sourceUrl)}" target="_blank" rel="noopener" title="${esc(src)}" aria-label="${esc(src)}"></a></sup></span>` +
-          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span>` +
+          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : tx('May have changed', ctx.lang, '可能已變動')}</span>` +
           `</li>`,
       );
     }

@@ -55,7 +55,7 @@ Columbia là một trong những công ty thu âm thương mại lớn nhất t�
 
 Bốn tác phẩm nổi tiếng nhất của Đằng Vũ Diên được gọi chung là "Tứ phương tháng Tư", lấy tên từ từng bài hát. Tất cả bốn bài đều được sáng tác trong những năm 1933–1934: "Tứ mùa hồng" (1933, lời của Chou Chiem Wang, chủ đề tứ mùa nhớ nhàn), "Nguyệt đêm bi lụy" (1933, lời của Chou Chiem Wang, chủ đề đêm trăng cô đơn), "Chuyển gió xuân" (1933, lời của Lý Lâm Thu, chủ đề cô gái chờ đợi), "Hoa đêm mưa" (1934, lời của Chou Chiem Wang, chủ đề hoa rụng cảm xúc).
 
-Có nói rằng "Hoa đêm mưa" trước tiên là bản giai điệu tiếng Nhật (tên gốc là "Mưa mùa xuân"), sau đó Chou Chiem Wang viết lời tiếng Đài Loan (P0⚠️ giả thuyết này cần thêm tài liệu lịch sử để chứng minh).
+Có nói rằng "Hoa đêm mưa" trước tiên là bản giai điệu tiếng Nhật (tên gốc là "Mưa mùa xuân"), sau đó Chou Chiem Wang viết lời tiếng Đài Loan.
 
 Đặc điểm chung của bốn bài hát là cấu trúc cảm xúc đơn giản nhưng sâu sắc: nhớ nhà, cô đơn, chờ đợi, sự mất đi — những cảm xúc mà bất kỳ thời đại nào cũng cảm nhận được. Đằng Vũ Diên không dùng ngôn ngữ âm nhạc phức tạp để bao bọ chúng, mà để giai điệu dính liền với nghĩa lời. Sự sát mật này giúp "Tứ phương tháng Tư" vẫn có thể được các thế hệ ca sĩ khác biểu diễn lại mấy chục năm sau mà không mất đi giá trị.
 

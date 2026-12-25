@@ -1,0 +1,33 @@
+id: '轉移學習'
+category: tech
+subcategory: 人工智慧
+fork_type: E
+auto_convert: false
+
+display:
+  taiwan: '轉移學習'
+  china: '遷移學習'
+
+english: 'transfer learning'
+
+etymology:
+  origin: '把模型在一個任務上學到的東西，搬到另一個任務繼續用。'
+  taiwan_path: '樂詞網的電子工程與電機工程名詞收「轉移學習」，測量及圖學名詞並列「轉移學習；遷移學習」，視覺藝術名詞收「轉換學習」。'
+  china_path: '簡體教材《動手學深度學習》寫「遷移學習」。'
+  fork_cause: 'transfer 的譯法不同，台灣內部也還沒有統一。'
+
+usage:
+  taiwan_formal: true
+  taiwan_casual: true
+  exceptions: '台灣的測量及圖學名詞也收「遷移學習」，所以不做自動轉換。'
+
+status: 'shifting'
+
+notes: ''
+
+sources:
+  - '國家教育研究院樂詞網：transfer learning，https://terms.naer.edu.tw/search/?match_type=phrase&query_op=&query_field=title&query_term=transfer+learning'
+  - '《動手學深度學習》微調一節（簡體原文），https://zh.d2l.ai/chapter_computer-vision/fine-tuning.html'
+
+added: '2026-12-24'
+updated: '2026-12-24'

@@ -1,5 +1,6 @@
 ---
 /** §2 錢：健保收支、安全準備、醫療保健支出占 GDP。 */
+import { tx } from '../../../i18n/overlay';
 import LineChart from '../../budget/LineChart.astro';
 import TrendChart from '../charts/TrendChart.astro';
 import { healthCtx } from '../../../utils/health/pageContext';
@@ -27,7 +28,7 @@ const nhe = topic.nhe.rows;
         title={p('s2.c1.title')}
         subtitle={p('s2.c1.sub')}
         years={finA.map((x) => x.year)}
-        unit={zh ? '億元' : 'NT$100M'}
+        unit={zh ? '億元' : tx('NT$100M', lang, '億元')}
         decimals={0}
         height={320}
         series={[
@@ -46,7 +47,11 @@ const nhe = topic.nhe.rows;
         ]}
         source={zh
           ? '健保署《全民健康保險統計動向》2013、2023 年版（權責基礎審定決算數）'
-          : 'NHIA, NHI Statistical Trends, 2013 and 2023 editions (audited accrual accounts)'}
+          : tx(
+              'NHIA, NHI Statistical Trends, 2013 and 2023 editions (audited accrual accounts)',
+              lang,
+              '健保署《全民健康保險統計動向》2013、2023 年版（權責基礎審定決算數）',
+            )}
       />
       <LineChart
         id="c-reserve"
@@ -70,7 +75,11 @@ const nhe = topic.nhe.rows;
         ]}
         source={zh
           ? '同左；2024、2025 年為全民健康保險基金決算審定本。2010、2011 年餘額為負（-397、-55 億元），圖上以 0 表示，數字見資料表'
-          : 'As left; 2024 and 2025 from audited NHI fund accounts. The 2010 and 2011 balances were negative (-397 and -55) and are drawn as 0'}
+          : tx(
+              'As left; 2024 and 2025 from audited NHI fund accounts. The 2010 and 2011 balances were negative (-397 and -55) and are drawn as 0',
+              lang,
+              '同左；2024、2025 年為全民健康保險基金決算審定本。2010、2011 年餘額為負（-397、-55 億元），圖上以 0 表示，數字見資料表',
+            )}
       />
     </div>
     <div class="bp-prose">
@@ -96,7 +105,11 @@ const nhe = topic.nhe.rows;
       ]}
       source={zh
         ? '衛福部《中華民國 113 年國民醫療保健支出》表 1（2026 年 2 月）；2007 年起含長期照顧服務支出'
-        : 'MOHW, National Health Expenditure 2024, Table 1 (February 2026); includes long-term care spending from 2007'}
+        : tx(
+            'MOHW, National Health Expenditure 2024, Table 1 (February 2026); includes long-term care spending from 2007',
+            lang,
+            '衛福部《中華民國 113 年國民醫療保健支出》表 1（2026 年 2 月）；2007 年起含長期照顧服務支出',
+          )}
     />
     <div class="bp-prose">
       <p set:html={r('s2.p3')} />

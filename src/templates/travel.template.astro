@@ -52,6 +52,7 @@
  * 非中英語言顯示英文內容：main 標 lang="en"；文字容器各自標 dir="ltr"，外框保留頁面方向（ar 目錄在右）。
  * 頁面 noindex 依登記檔 languages。
  */
+import { hasTx } from '../i18n/overlay';
 import fs from 'node:fs';
 import path from 'node:path';
 import '../styles/budget.css';
@@ -77,16 +78,19 @@ import {
 } from '../utils/topics/registry';
 import { renderArticleHtml } from '../utils/article-render';
 import { renderTravelHtml } from '../utils/travel/facts';
+import { localizeChapterMd } from '../utils/travel/localize-md';
 import { getChapterMd, getChapterMeta } from '../utils/travel/chapters';
-import { useTravelT, TRAVEL_HELP_SECTION } from '../i18n/travel';
+import { travelUI, useTravelT, TRAVEL_HELP_SECTION } from '../i18n/travel';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTravelT(lang);
 const topic = getTopic('travel')!;
 const zhPage = lang === 'zh-TW';
-// 非 zh-TW 一律顯示英文內容（含 en 本身）：標 lang=en；RTL 語言的文字容器改回 ltr（外框不改，目錄才會在右邊）
-const fbLang = zhPage ? undefined : 'en';
-const fbDir: 'ltr' | undefined = !zhPage && lang !== 'en' ? 'ltr' : undefined;
+// 該語言的正文還沒翻（疊層沒有這一句）時，內容是英文：標 lang=en，RTL 頁的文字容器改回 ltr。
+const TRAVEL_PROBE = travelUI.en['home.subtitle'];
+const translated = zhPage || lang === 'en' || hasTx(TRAVEL_PROBE, lang);
+const fbLang = translated ? undefined : 'en';
+const fbDir: 'ltr' | undefined = translated ? undefined : 'ltr';
 
 // ── md 前處理：段落標記 ──
 interface SecMeta {
@@ -142,7 +146,7 @@ function prepare(md: string): { md: string; secs: SecMeta[] } {
   return { md: out.join('\n'), secs };
 }
 
-const raw = getChapterMd(lang, 'index');
+const raw = localizeChapterMd(getChapterMd(lang, 'index'), lang);
 const prepared = raw ? prepare(raw) : null;
 const rendered = prepared
   ? renderTravelHtml(
@@ -288,6 +292,7 @@ const jsonld = {
                       photo={s.photo}
                       flip={openers.indexOf(s.id) % 2 === 1}
                       zh={zhPage}
+                      lang={lang}
                     />
                   ) : (
                     <header class="tv-sec-head">

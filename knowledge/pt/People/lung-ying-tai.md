@@ -1,6 +1,6 @@
 ---
 title: 'Lung Ying-tai: Daliao 1952, de "Fogo Selvagem" à primeira Ministra da Cultura de Taiwan, intelectual público'
-description: 'Nasceu em 13/2/1952 em Daliao, Condado de Kaohsiung. Mestre em Literatura Inglesa e Americana pela Universidade Estadual do Kansas; discrepância na descrição do doutorado (P0⚠️). Em 12/1985, primeira edição de "Fogo Selvagem", 24 reimpressões em 21 dias, ultrapassou 100 mil exemplares em 4 meses. 2012-2014 primeira Ministra da Cultura de Taiwan (nomeada por Ma Ying-jeou). "Grande Rio, Grande Mar: 1949" publicado em 2009.'
+description: 'Nasceu em 13/2/1952 em Daliao, Condado de Kaohsiung. Mestre em Literatura Inglesa e Americana pela Universidade Estadual do Kansas; discrepância na descrição do doutorado. Em 12/1985, primeira edição de "Fogo Selvagem", 24 reimpressões em 21 dias, ultrapassou 100 mil exemplares em 4 meses. 2012-2014 primeira Ministra da Cultura de Taiwan (nomeada por Ma Ying-jeou). "Grande Rio, Grande Mar: 1949" publicado em 2009.'
 date: 2026-03-19
 category: 'People'
 tags:
@@ -28,15 +28,15 @@ translatedAt: '2026-07-26T12:49:16+08:00'
 
 # Lung Ying-tai: Daliao 1952, de "Fogo Selvagem" à primeira Ministra da Cultura de Taiwan, intelectual público
 
-> **Visão geral em 30 segundos:** Lung Ying-tai nasceu em 13 de fevereiro de 1952 em Daliao, Condado de Kaohsiung (hoje Distrito de Daliao, Kaohsiung), com ascendência em Hengshan, Hunan; o pai, Lung Huai-sheng, era de Hunan, a mãe, Ying Mei-chun, de Chun'an, Zhejiang. [^1] Mestre em Literatura Inglesa e Americana pela Universidade Estadual do Kansas; duas versões coexistem sobre o doutorado (doutorado em Inglês pela Universidade Estadual do Kansas, ou doutorado em Literatura Alemã pela Universidade de Nova York), P0⚠️ recomenda-se verificação adicional. [^1] Em dezembro de 1985, "Fogo Selvagem" publicado pela primeira vez, 21 dias depois já contava 24 reimpressões, 4 meses depois ultrapassava 100 mil exemplares. [^2] 2009 publica "Grande Rio, Grande Mar: 1949". [^3] 2012 aceita nomeação do Presidente Ma Ying-jeou, assume como primeira Ministra da Cultura de Taiwan, até renunciar em 2014. [^4]
+> **Visão geral em 30 segundos:** Lung Ying-tai nasceu em 13 de fevereiro de 1952 em Daliao, Condado de Kaohsiung (hoje Distrito de Daliao, Kaohsiung), com ascendência em Hengshan, Hunan; o pai, Lung Huai-sheng, era de Hunan, a mãe, Ying Mei-chun, de Chun'an, Zhejiang. [^1] Mestre em Literatura Inglesa e Americana pela Universidade Estadual do Kansas; [^1] Em dezembro de 1985, "Fogo Selvagem" publicado pela primeira vez, 21 dias depois já contava 24 reimpressões, 4 meses depois ultrapassava 100 mil exemplares. [^2] 2009 publica "Grande Rio, Grande Mar: 1949". [^3] 2012 aceita nomeação do Presidente Ma Ying-jeou, assume como primeira Ministra da Cultura de Taiwan, até renunciar em 2014. [^4]
 
 ## Origem na vila militar de Daliao: ponto de partida da reflexão sob o regime autoritário
 
 Lung Ying-tai nasceu em 13 de fevereiro de 1952 em Daliao, Condado de Kaohsiung (hoje Distrito de Daliao, Kaohsiung), filha de Lung Huai-sheng, de Hunan, e Ying Mei-chun, de Chun'an, Zhejiang, cresceu na vila de dependentes militares de Tso-ying. [^1]
 
-(Nota: algumas fontes indicam erroneamente o local de nascimento como "Tso-ying, Kaohsiung"; P0 confirma que o local correto é "Daliao, Condado de Kaohsiung (hoje Distrito de Daliao, Kaohsiung)".)
 
-Formou-se no Departamento de Línguas Estrangeiras da Universidade Nacional Cheng Kung, depois foi para os EUA aprofundar os estudos, obtendo o mestrado em Literatura Inglesa e Americana pela Universidade Estadual do Kansas. O doutorado tem duas versões: doutorado em Inglês pela Universidade Estadual do Kansas, ou doutorado em Literatura Alemã pela Universidade de Nova York. P0⚠️ sugere consultar registros de ex-alunos da Cheng Kung e da Kansas State para confirmar a versão exata. [^1]
+
+Formou-se no Departamento de Línguas Estrangeiras da Universidade Nacional Cheng Kung, depois foi para os EUA aprofundar os estudos, obtendo o mestrado em Literatura Inglesa e Americana pela Universidade Estadual do Kansas. O doutorado tem duas versões: doutorado em Inglês pela Universidade Estadual do Kansas, ou doutorado em Literatura Alemã pela Universidade de Nova York. [^1]
 
 Em 1982, Lung Ying-tai regressa a Taiwan e leciona no Departamento de Línguas Estrangeiras da Universidade Nacional Central, iniciando carreira dupla na academia e na escrita. Cresceu numa vila militar de Taiwan, o pai era militar _waishengren_ (外省籍), esse background deu-lhe uma relação complexa, simultaneamente íntima e distante, com o conceito de "República da China". Foi beneficiária desse regime (educação, identidade), mas tornou-se também sua crítica mais direta e incisiva.
 

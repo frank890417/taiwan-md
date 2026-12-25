@@ -7,6 +7,7 @@
  * 展開才是完整 claim（帶出處 ↗）。預設收合、不靠 JS，內容仍在 HTML 裡。
  * 狀態一律圖示＋文字，顏色只是輔助。沒有 short 的事實退回整句 claim。
  */
+import { tx, pickLoc } from '../../../i18n/overlay.ts';
 import { esc, type TravelWidget } from '../render-core';
 import { emphasizeNumber } from '../widget-utils';
 
@@ -42,7 +43,7 @@ const widget: TravelWidget = {
         pendingHead = '';
       }
       const short = ctx.pick(f.short) || ctx.pick(f.claim);
-      const label = ctx.zh ? st.zh : st.en;
+      const label = pickLoc(st, ctx.lang);
       n += 1;
       parts.push(
         `<li class="tv-ck-item"><details class="tv-ck tv-ck-${stateKey}" data-fact-id="${esc(id)}" ${ctx.staleAttrs(f)}>` +
@@ -52,7 +53,7 @@ const widget: TravelWidget = {
           `<span class="tv-ck-chev" aria-hidden="true">${ctx.icon('chevron-down')}</span>` +
           `</summary>` +
           `<div class="tv-ck-claim">${ctx.inline(id, 'claim')}` +
-          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : 'May have changed'}</span></div>` +
+          `<span class="tv-fact-stale" hidden>${ctx.zh ? '可能已變動' : tx('May have changed', ctx.lang, '可能已變動')}</span></div>` +
           `</details></li>`,
       );
     }

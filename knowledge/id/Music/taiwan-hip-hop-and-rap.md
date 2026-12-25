@@ -385,7 +385,7 @@ Artikel ini menggunakan 8 gambar, yang semuanya di-cache di `public/article-imag
 
 [^51]: [Reporter: Lao Mo Berbicara tentang Hip-Hop yang Paling Real](https://www.twreporter.org/a/opinion-hiphop-and-gender-politics) — Mengumpulkan kutipan balasan dari Huaitte dan Yang Shuya, serta kesimpulan musisi Lao Mo bahwa 'sikap menyerang secara positif adalah yang paling real dan paling hip-hop'.
 
-[^52]: [Yahoo News: She Vibes Music Day Dipimpin oleh Huaitte, 8 Penyanyi Wanita Beraksi Secara Estafet](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Melaporkan showcase all-female yang diselenggarakan oleh Huaitte pada 14 Juni 2026 di The Wall, termasuk delapan grup dan kolaborasi kesetaraan menstruasi (acara adalah spore session 9 Juni 2026 WebSearch: koreksi kesalahan cetak asli 2025; CNA 10 Mei 2026 + iNDIEVOX konfirmasi 14 Juni 2026 akan datang).
+[^52]: [Yahoo News: She Vibes Music Day Dipimpin oleh Huaitte, 8 Penyanyi Wanita Beraksi Secara Estafet](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Melaporkan showcase all-female yang diselenggarakan oleh Huaitte pada 14 Juni 2026 di The Wall, termasuk delapan grup dan kolaborasi kesetaraan menstruasi.
 
 [^53]: [Yahoo News: Daftar Peserta She Vibes Music Day Dirilis](https://tw.news.yahoo.com/金曲新人壞特領軍-she-vibes-嬉哈音樂日陣容驚喜公開-8組饒舌女聲接力開唱-220000066.html) — Laporan yang sama, mengutip pernyataan Huaitte 'akhirnya ada kesempatan untuk mengadakan acara yang sepenuhnya milik perempuan' dan Majin 'memberikan harapan yang sama kepada gadis-gadis muda yang ingin membuat musik'.
 

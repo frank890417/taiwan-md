@@ -54,7 +54,7 @@ Pegatron's manufacturing relationship with Apple is one of the most important bi
 
 ## Investing in Eslite: "Bookstores Are Urban Infrastructure"
 
-Eslite Bookstore has long been an important landmark in Taiwan's cultural landscape, and around 2019 it faced pressure to transform its business model[^4]. Tung took a stake to provide support (exact shareholding ratio pending further confirmation). He publicly stated: "A society needs bookstores the same way it needs hospitals." This quote was widely cited and reflects his tangible commitment to cultural enterprise.
+Eslite Bookstore has long been an important landmark in Taiwan's cultural landscape, and around 2019 it faced pressure to transform its business model[^4]. Tung took a stake to provide support. He publicly stated: "A society needs bookstores the same way it needs hospitals." This quote was widely cited and reflects his tangible commitment to cultural enterprise.
 
 For an electronics contract manufacturer, this investment decision does not conform to typical capital allocation logic: bookstores are not high-return assets. Tung's choice to invest in Eslite is closer to a personal judgment about urban cultural infrastructure: he believes the value of certain things cannot be measured solely by financial return, and Eslite is one of the things he is willing to sustain with capital.
 

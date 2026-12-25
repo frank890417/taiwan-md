@@ -28,7 +28,7 @@ translatedAt: '2026-12-12T12:13:45.502014+00:00'
 
 # Taiwan AI Labs
 
-> **Tóm tắt trong 30 giây:** Taiwan AI Labs được thành lập vào tháng 3 năm 2017 bởi "cha đẻ của PTT" Đỗ Dịch Cẩn (Tu Yi-chin) [^1], là tổ chức nghiên cứu AI hướng phi lợi nhuận đầu tiên tại châu Á. [^1] Về Đỗ Dịch Cẩn: Năm 1995, khi đang là sinh viên năm hai, ông đã sáng lập PTT trên máy tính 486 tại ký túc xá; năm 2006 gia nhập Microsoft và đến năm 2012 chuyển sang bộ phận trí tuệ nhân tạo của Microsoft (xem mô tả chức danh khu vực Châu Á - Thái Bình Dương tại P0⚠️). [^2] Mô hình ngôn ngữ: Hợp tác với đối tác chiến lược Arting Intelligence để phát triển **FedGPT** cấp doanh nghiệp, được huấn luyện trên hơn 60 tỷ token dữ liệu tiếng Trung phồn thể. [^3] Các lĩnh vực cốt lõi: Y tế thông minh, phòng chống chiến tranh nhận thức, và ứng dụng khoảng cách xã hội COVID-19 (sử dụng Bluetooth phi tập trung). [^4]
+> **Tóm tắt trong 30 giây:** Taiwan AI Labs được thành lập vào tháng 3 năm 2017 bởi "cha đẻ của PTT" Đỗ Dịch Cẩn (Tu Yi-chin) [^1], là tổ chức nghiên cứu AI hướng phi lợi nhuận đầu tiên tại châu Á. [^1] Về Đỗ Dịch Cẩn: Năm 1995, khi đang là sinh viên năm hai, ông đã sáng lập PTT trên máy tính 486 tại ký túc xá; năm 2006 gia nhập Microsoft và đến năm 2012 chuyển sang bộ phận trí tuệ nhân tạo của Microsoft. [^2] Mô hình ngôn ngữ: Hợp tác với đối tác chiến lược Arting Intelligence để phát triển **FedGPT** cấp doanh nghiệp, được huấn luyện trên hơn 60 tỷ token dữ liệu tiếng Trung phồn thể. [^3] Các lĩnh vực cốt lõi: Y tế thông minh, phòng chống chiến tranh nhận thức, và ứng dụng khoảng cách xã hội COVID-19 (sử dụng Bluetooth phi tập trung). [^4]
 
 ---
 
@@ -36,7 +36,7 @@ translatedAt: '2026-12-12T12:13:45.502014+00:00'
 
 Taiwan AI Labs được Đốc Dĩnh Cầm (Ethan Tu) thành lập vào tháng 3 năm 2017. [^1] Vào thời điểm đó, sự phát triển AI toàn cầu chủ yếu do các gã khổng lồ công nghệ đa quốc gia lớn dẫn dắt. Đốc Dĩnh Cầm nhận thấy những lợi thế độc đáo của Đài Loan trong phần cứng bán dẫn, nhân tài phần mềm và cơ sở dữ liệu Bảo hiểm Y tế Toàn dân, nên quyết định trở về Đài Loan để sáng lập phòng thí nghiệm.
 
-Chức danh của Đốc Dĩnh Cầm: Trong thông cáo báo chí của TSMC và một số phương tiện truyền thông được ghi nhận là "Giám đốc Nghiên cứu Khu vực châu Á-Thái Bình Dương trước đây của bộ phận AI Microsoft", nhưng Wikipedia ghi là "Bộ phận AI của Microsoft". Chức danh chính xác có sự khác biệt (xem P0⚠️), khuyến nghị tham khảo LinkedIn chính thức hoặc thông báo trên trang web Taiwan AI Labs. [^2]
+Chức danh của Đốc Dĩnh Cầm: Trong thông cáo báo chí của TSMC và một số phương tiện truyền thông được ghi nhận là "Giám đốc Nghiên cứu Khu vực châu Á-Thái Bình Dương trước đây của bộ phận AI Microsoft", nhưng Wikipedia ghi là "Bộ phận AI của Microsoft". Chức danh chính xác có sự khác biệt, khuyến nghị tham khảo LinkedIn chính thức hoặc thông báo trên trang web Taiwan AI Labs. [^2]
 
 Triết lý cốt lõi: "Công nghệ vì điều tốt (Tech for Good)" và "Tinh thần mã nguồn mở" — không lấy lợi ích thương mại làm mục tiêu duy nhất, mà tập trung vào các điểm đau xã hội, chia sẻ kết quả nghiên cứu với giới doanh nghiệp, chính phủ và học thuật thông qua mã nguồn mở hoặc hợp tác.
 
@@ -92,7 +92,7 @@ _Bài viết này được thực hiện bởi người đóng góp cộng đồ
 
 [^1]: [Taiwan AI Labs: Về chúng tôi](https://ailabs.tw/zh/關於我們/) — Xác nhận vị thế là tổ chức nghiên cứu AI phi lợi nhuận đầu tiên tại châu Á, được Đỗ Dịch Cẩn thành lập vào tháng 3 năm 2017.
 
-[^2]: [Wikipedia: Đỗ Dịch Cẩn](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Xác nhận việc thành lập PTT bằng máy tính 486 tại ký túc xá vào năm thứ hai đại học năm 1995; gia nhập Microsoft vào năm 2006; gia nhập bộ phận trí tuệ nhân tạo của Microsoft vào năm 2012 (có sự khác biệt so với mô tả P0⚠️ về chức danh chính xác là "Giám đốc Nghiên cứu khu vực Châu Á - Thái Bình Dương").
+[^2]: [Wikipedia: Đỗ Dịch Cẩn](https://zh.wikipedia.org/zh-tw/杜奕瑾) — Xác nhận việc thành lập PTT bằng máy tính 486 tại ký túc xá vào năm thứ hai đại học năm 1995; gia nhập Microsoft vào năm 2006; gia nhập bộ phận trí tuệ nhân tạo của Microsoft vào năm 2012.
 
 [^3]: [Taiwan AI Labs: Về chúng tôi](https://ailabs.tw/zh/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/) — Các cột mốc trên trang web chính thức ghi nhận FedGPT được huấn luyện với hơn 60 tỷ token dữ liệu tiếng Trung phồn thể, do đối tác chiến lược Arty Smart phát triển, cũng như việc Đỗ Dịch Cẩn chia sẻ về các mô hình ngôn ngữ nguồn mở tự xây dựng tại Đài Loan là TAIDE và TAME tại AI Expo Hoa Kỳ.
 
