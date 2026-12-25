@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T23:27:49+08:00",
-    "zhCommitHead": "3a1e2ea8bd",
+    "lastUpdated": "2026-12-25T23:34:07+08:00",
+    "zhCommitHead": "bf810e9059",
     "totalZh": 1523,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1523,
-        "fresh": 1029,
-        "stale": 256,
+        "fresh": 1030,
+        "stale": 255,
         "metadata_stale": 31,
         "missing": 207,
         "orphan": 0
@@ -100,8 +100,8 @@
       },
       "ru": {
         "total_zh": 1523,
-        "fresh": 1027,
-        "stale": 265,
+        "fresh": 1028,
+        "stale": 264,
         "metadata_stale": 28,
         "missing": 203,
         "orphan": 0
@@ -3236,21 +3236,19 @@
         "en": {
           "path": "en/Music/contemporary-indigenous-singer-songwriters.md",
           "translatedFrom": "Music/當代原住民創作歌手.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:3b3422dc3e5660c1",
-          "sourceBodyHash": "sha256:c40d04f82db2ee2c",
-          "translatedAt": "2026-11-18T12:04:19.055483+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:ba2b476a0fcc4167",
+          "sourceBodyHash": "sha256:5e9a426841f491a2",
+          "translatedAt": "2026-12-25T15:33:14.605500+00:00",
           "translationLastCommit": "743c6dbc",
           "translationLastModified": "2026-11-18T20:58:21+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 26612,
+          "bytes": 28512,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+12 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Music/contemporary-indigenous-singer-songwriters.md",
@@ -3426,21 +3424,19 @@
         "ru": {
           "path": "ru/Music/contemporary-indigenous-singer-songwriters.md",
           "translatedFrom": "Music/當代原住民創作歌手.md",
-          "sourceCommitSha": "b1a5fea00",
-          "sourceContentHash": "sha256:3b3422dc3e5660c1",
-          "sourceBodyHash": "sha256:c40d04f82db2ee2c",
-          "translatedAt": "2026-11-18T10:03:14.271525+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:ba2b476a0fcc4167",
+          "sourceBodyHash": "sha256:5e9a426841f491a2",
+          "translatedAt": "2026-12-25T15:31:18.445916+00:00",
           "translationLastCommit": "f60106af",
           "translationLastModified": "2026-11-18T19:06:21+08:00",
           "inferred": false,
           "footnoteDefs": 21,
-          "bytes": 47093,
+          "bytes": 50915,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+12 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Music/contemporary-indigenous-singer-songwriters.md",
@@ -16050,8 +16046,8 @@
           "sourceContentHash": "sha256:4def8bcd64aa70f8",
           "sourceBodyHash": "sha256:99c33f5484aedc06",
           "translatedAt": "2026-12-25T13:53:14.344563+00:00",
-          "translationLastCommit": "0ce3c830",
-          "translationLastModified": "2026-11-19T04:26:51+08:00",
+          "translationLastCommit": "bf810e90",
+          "translationLastModified": "2026-12-25T23:27:50+08:00",
           "inferred": false,
           "footnoteDefs": 31,
           "bytes": 40767,
@@ -113042,8 +113038,8 @@
           "sourceContentHash": "sha256:4842dbf38de55d96",
           "sourceBodyHash": "sha256:44baf4b149553dac",
           "translatedAt": "2026-12-25T14:22:12.320262+00:00",
-          "translationLastCommit": "2abc0d61",
-          "translationLastModified": "2026-12-05T05:19:44+08:00",
+          "translationLastCommit": "bf810e90",
+          "translationLastModified": "2026-12-25T23:27:50+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 42335,
