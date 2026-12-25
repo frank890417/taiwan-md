@@ -1,6 +1,6 @@
 ---
 title: "Diário de Viagem por Taiwan: Um Livro 'Traduzido pela Irmãzinha', do Campo de Flores a uma Mesa de Prêmio em Londres"
-description: "No dia em que a irmãzinha Yang Ruohui faleceu, em junho de 2015, Yang Ruoci abriu a caderneta que ela deixou e começou a anotar contas. Foram três dias até conseguir decifrar os símbolos e círculos que pareciam um código. Cinco anos depois, a editora SpringHill publicou o livro Diário de Viagem por Taiwan, com a indicação 'Autor: Qian Qishu; Tradutor: Yang Shuangzi' — mas a linha do tradutor continha o nome da irmã já falecida. Em 2024, no NBA de Nova York, e em 2026, no Prêmio Booker de Londres, ela traduziu um livro que não existia usando o nome da irmã."
+description: "No dia em que a irmãzinha Yang Ruohui faleceu, em junho de 2015, Yang Ruoci abriu a caderneta que ela deixou e começou a anotar contas. Foram três dias até conseguir decifrar os símbolos e círculos que pareciam um código. Cinco anos depois, a editora SpringHill publicou o livro Diário de Viagem por Taiwan, com a indicação 'Autora: Chizuko Aoyama; Tradução: Yang Shuangzi' — mas a linha do tradutor continha o nome da irmã já falecida. Em 2024, no NBA de Nova York, e em 2026, no Prêmio Booker de Londres, ela traduziu um livro que não existia usando o nome da irmã."
 date: 2026-05-23
 category: 'Art'
 tags:
@@ -45,7 +45,7 @@ translatedAt: '2026-12-24T08:17:13+00:00'
 ![Yang Shuangzi na cerimônia de entrega do Prêmio Nacional do Livro dos EUA em Nova York, em 20 de novembro de 2024, com um terno escuro ao lado da estátua do prêmio, com uma expressão calma](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
 _20 de novembro de 2024, Yang Shuangzi recebeu o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, na 75ª edição. Foto: Bea Phi (Phibeatrice), [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yang_Shuang-zi_at_the_2024_National_Book_Awards.jpg), CC BY-SA 4.0._
 
-> **Resumo em 30 segundos:** 《Taiwan Travelogue》 é uma novela de ficção publicada em 2020 pela SpringHill Publishing, apresentada como uma "tradução falsa": a capa indica "escrita por Qingshan Qian Ziji, traduzida por Yang Shuangzi", mas Qingshan Qian Ziji não existe, e Yang Shuangzi também é um pseudônimo compartilhado por duas pessoas — a irmã mais velha Yang Ruohui, que faleceu há cinco anos, e a irmã mais nova Yang Ruoci, que ainda vive. Em novembro de 2024, em Nova York, o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, e em maio de 2026, em Londres, o Prêmio Internacional Booker no Tate Modern — pela primeira vez, a literatura taiwanesa conquistou esses dois grandes prêmios internacionais. O prêmio de 50 mil libras esterlinas foi dividido entre Yang Ruohui e a tradutora Jin Ling. Mais importante do que isso: a autora traduziu um romance japonês inexistente usando o nome de sua irmã falecida, transformando a história colonial em uma narrativa de duas mulheres compartilhando 12 pratos de comida.
+> **Resumo em 30 segundos:** Publicado em 2020 pela SpringHill Publishing, 《Taiwan Travelogue》 é um romance que se apresenta como tradução. A capa atribui a autoria a Chizuko Aoyama e a tradução a Yang Shuangzi. Mas Aoyama é fictícia, e Yang Shuangzi é o pseudônimo compartilhado por Yang Ruoci e sua irmã mais nova, Yang Ruohui, que morreu cinco anos antes da publicação. Em novembro de 2024, o livro ganhou o National Book Award de Literatura Traduzida em Nova York. Em maio de 2026, recebeu o International Booker Prize na Tate Modern, em Londres. Foi a primeira vez que uma obra da literatura taiwanesa venceu cada um desses prêmios. Yang Ruoci e a tradutora Lin King dividiram igualmente as 50 mil libras do Booker. Usando o nome da irmã falecida, a autora traduziu um romance japonês inexistente e contou a história colonial por meio de doze pratos compartilhados por duas mulheres.
 
 ## Cinquenta mil libras e um nome não mencionado
 
@@ -81,7 +81,7 @@ Exatamente 11 cadernos de anotações, registrados desde os 15 anos em 1999 até
 
 《Taiwan Travelogue》 foi publicado pela primeira vez em março de 2020 pela SpringHill Publishing.[^12] A capa trazia o seguinte crédito:
 
-«**Qingshan Qianchuruco, autor · Yang Shuangzi, tradutor**»
+«**Autora: Chizuko Aoyama · Tradução: Yang Shuangzi**»
 
 Na faixa promocional do livro lia-se «um romance "traduzido"». Antes da publicação, um funcionário da livraria chegou a classificá-lo como «literatura japonesa traduzida». Segundo a Openbook, em 30 de março de 2020 Yang Shuangzi explicou no Facebook que a autora creditada era fictícia e que ela própria escrevera todo o livro. A SpringHill Publishing confirmou isso em comunicado de 10 de abril.[^11]
 

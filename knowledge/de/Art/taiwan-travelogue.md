@@ -1,6 +1,6 @@
 ---
 title: 'Taiwan-Reiseaufzeichnung: Ein Buch ‚übersetzt von der Schwester‘, von SpringHill Publishing bis zur Bühne in London'
-description: 'Am 6. Juni 2015 starb die junge Yang Ruohui. Yang Ruoci öffnete ihr hinterlassenes Tagebuch und begann, die Buchungen zu prüfen. Es dauerte drei Tage, bis sie die Kreise und Häkchen als Code verstand. Fünf Jahre später veröffentlichte SpringHill Publishing den Roman ‚Taiwan-Reiseaufzeichnung‘ unter dem Titel ‚Chishan Qianchunzi (Chunshan Qianchunzi) schrieb · Yang Shuangzi übersetzt‘ – in der Übersetzerangabe stand die verstorbene junge Schwester. Bei den New York NBA 2024 und dem London Book Award 2026 übersetzte sie ein Buch, das nicht existiert, mit dem Namen ihrer Schwester.'
+description: 'Als Yang Ruohui im Juni 2015 starb, begann ihre ältere Schwester Yang Ruoci, das Haushaltsbuch weiterzuführen. Drei Tage brauchte sie, um die Häkchen und Kreise zu entschlüsseln. Fünf Jahre später veröffentlichte SpringHill Publishing den Roman Taiwan Travelogue, angeblich von Chizuko Aoyama und übersetzt von Yang Shuangzi, dem gemeinsamen Pseudonym der Schwestern. Das Buch gewann 2024 den National Book Award für übersetzte Literatur und 2026 den International Booker Prize.'
 date: 2026-05-23
 category: 'Art'
 tags:
@@ -45,7 +45,7 @@ translatedAt: '2026-12-24T08:17:13+00:00'
 ![楊双子於 2024 年 11 月 20 日紐約美國國家圖書獎頒獎典禮上，身著深色外套站在獎座旁神情平靜](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
 _20. November 2024, Yang Shuangzi bei der Überreichung des 75. National Book Awards in New York. Foto: Bea Phi (Phibeatrice), [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yang_Shuang-zi_at_the_2024_National_Book_Awards.jpg), CC BY-SA 4.0._
 
-> **30-Sekunden-Überblick:** 《臺灣漫遊錄》 ist ein 2020 von SpringHill Publishing veröffentlichter Roman mit gefälschter Übersetzung: Der Einband trägt „Qingshan Qian Zǐ (Chunghwa)“ als Autorin und „Yang Shuangzi“ als Übersetzerin – doch Qingshan Qian Zǐ existiert nicht, und Yang Shuangzi ist ebenfalls ein Pseudonym, das von zwei Personen getragen wird: der verstorbenen Schwester Yang Ruohui († 2019) und der lebenden Schwester Yang Ruoci. Im November 2024 erhielt das Werk in New York den Übersetzungspreis beim 75. National Book Awards, und im Mai 2026 wurde es in London beim Tate Modern mit dem International Booker Prize ausgezeichnet – ein historischer erster Sieg für taiwanesische Literatur bei beiden renommierten Preisen. Der Preisgeldbetrag von 50.000 Pfund wird zwischen Yang Ruoci und die Übersetzerin Jin Ling geteilt. Noch bedeutender ist jedoch, dass die Autorin unter dem Namen ihrer verstorbenen Schwester eine nicht existierende japanische Originalgeschichte übersetzt hat, wobei die Kolonialgeschichte in die Geschichte zweier Frauen unter der Zahl von 12 Gerichten erzählt wird.
+> **30-Sekunden-Überblick:** Der 2020 bei SpringHill Publishing erschienene Roman 《臺灣漫遊錄》 gibt sich als Übersetzung aus. Auf dem Umschlag steht Chizuko Aoyama als Autorin und Yang Shuangzi als Übersetzerin. Doch Aoyama ist erfunden. Yang Shuangzi ist das gemeinsame Pseudonym von Yang Ruoci und ihrer fünf Jahre vor Erscheinen des Romans verstorbenen jüngeren Schwester Yang Ruohui. Im November 2024 gewann das Buch in New York den National Book Award für übersetzte Literatur, im Mai 2026 in der Londoner Tate Modern den International Booker Prize. Bei beiden Preisen war es der erste Sieg für die taiwanische Literatur. Yang Ruoci und die Übersetzerin Lin King teilten sich das Preisgeld von 50.000 Pfund zu gleichen Teilen. Unter dem Namen ihrer verstorbenen Schwester übersetzte die Autorin einen japanischen Roman, den es nie gab. Anhand von zwölf Gerichten, die zwei Frauen miteinander teilen, erzählt sie die Geschichte der Kolonialzeit.
 
 ## Fünfzig Pfund und ein nicht erwähnter Name
 
@@ -81,7 +81,7 @@ Insgesamt elf Zehlbücher, von 15 Jahren im Jahr 1999 bis zum Tag vor ihrem Tod.
 
 《Taiwan Travelogue》 erschien erstmals im März 2020 bei SpringHill Publishing.[^12] Auf dem Buchumschlag war die Autorenbezeichnung folgendermaßen gedruckt:
 
-„**Qing Shan Qian Chunzi · Autor / Yang Shuangzi · Übersetzer**“
+„**Von Chizuko Aoyama · Übersetzt von Yang Shuangzi**“
 
 Auch auf dem Buchrücken stand: „Ein Roman, der ‚übersetzt‘ wurde.“ Kurz vor der Veröffentlichung wurde das Buch von einem Buchhandlungsgeschäft versehentlich in die Kategorie ‚japanische Übersetzungsliteratur‘ eingeordnet. Laut Openbook erklärte Yang Shuangzi am 30. März 2020 auf Facebook, dass die auf dem Umschlag genannte Autorin erfunden war und sie das ganze Buch selbst geschrieben hatte. SpringHill Publishing bestätigte dies am 10. April in einer Stellungnahme.[^11]
 
@@ -154,7 +154,7 @@ Am 19. Juni 2015, gegen Abend, kehrte Yang Ruohui[^34] nach elf Tagen im Kranken
 
 Insgesamt zwölf Notizbücher, die vom 15. Lebensjahr der Schwestern im Jahr 1999 bis zum Tag vor dem Tod der jüngeren Schwester geführt wurden. Jedes einzelne Geldstück wurde aufgezeichnet.
 
-Fünf Jahre später, im Frühjahr 2020, veröffentlichte SpringHill Publishing ein Buch. Der Einband trug den Namen „Qingshan Qianhezi·Autor / Yang Shuangzi·Übersetzer“. Als man zum letzten Kapitel der „Übersetzeranmerkungen“ blätterte, stand dort die Unterschrift „Yang Ruohui“. Eine Person, die bereits fünf Jahre tot war, schrieb in diesem Nachwort im Stil eines Übersetzers und ergänzte die Anmerkungen des angeblichen Autors Chiang Ching-kuo mit fiktiven Fußnoten.
+Fünf Jahre später, im Frühjahr 2020, veröffentlichte SpringHill Publishing ein Buch. Auf dem Umschlag stand „Von Chizuko Aoyama · Übersetzt von Yang Shuangzi“. Das „Nachwort der Übersetzerin“ auf der letzten Seite war mit „Yang Ruohui“ unterzeichnet. Die seit fünf Jahren verstorbene Schwester schildert darin aus der Sicht einer Übersetzerin den Hintergrund der vermeintlichen Originalautorin und fügt fiktive Fußnoten hinzu.
 
 Ein weiteres fünf Jahre und ein halbes Jahre später, im Mai 2026, trat Yang Shuangzi auf der Bühne in London in einem schwarzen Abendkleid auf, begleitet von Goldfeder an ihrer Seite. Unten im Publikum hatten die sechs Booker-Jury-Mitglieder aus 128 eingereichten Büchern sechs finalistische Romane ausgewählt, von denen dann dieses eine chinesischsprachige Roman-Buch gewählt wurde. Yang Shuangzi sprach vier Minuten lang, ohne das Wort „Schwester“ zu erwähnen.
 
