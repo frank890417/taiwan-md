@@ -140,7 +140,11 @@ Taiwan.md 現在有 1,100 多篇文章，同一種投稿情境會一直重複出
 
 跑 `python3 scripts/tools/article-health.py <你的檔案> --profile=ci-deploy` 會告訴你缺了什麼。
 
-### 7. 圖片授權
+### 7. 封面圖片與授權
+
+文章標題區使用深色背景。未在 frontmatter 設定 `image` 時，頁面不會自動補上分類圖片。設定 `image` 後，封面會顯示在正文開頭。如果正文已引用同一張圖，頁面只保留正文中的圖片。
+
+設定封面時，請在 `image` 填入站內路徑（例如 `/article-images/food/example.webp`），並用 `imageAlt` 描述畫面、`imageCredit` 標明作者、`imageLicense` 註明授權、`imageSource` 附上原始來源網址。
 
 只能用你自己拍的照片，或 Creative Commons/Wikimedia Commons 這類明確授權的圖片，並在圖片下方標注來源與授權條款。不要用外部網域的圖片熱連結，請先下載存進 `public/article-images/`。AI 生成的圖片如果附了「File:...」這種來源連結，連結不一定正確，提交前請自己點開確認。
 
