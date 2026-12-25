@@ -1,6 +1,6 @@
 ---
-title: 'Taiwan Travelogue : un « livre traduit par la sœur », de Chanshan au podium de Londres'
-description: "Le jour où sa sœur Yang Ruohui est décédée en juin 2015, Yang Ruizi a ouvert le carnet de comptes qu'elle avait laissé et a commencé à tenir les comptes ; il lui a fallu trois jours pour déchiffrer le code des coches et des cercles. Cinq ans plus tard, Taiwan Travelogue, publié par Chanshan, portait la mention « par Chihako Aoyama, traduit par Yang Shuangzi » — le nom du traducteur était celui de la sœur disparue. NBA à New York en 2024, Booker Prize à Londres en 2026 : elle a traduit un livre inexistant sous le nom de sa sœur."
+title: 'Taiwan Travelogue : un « livre traduit par la sœur », de SpringHill au podium de Londres'
+description: "Le jour où sa sœur Yang Ruohui est décédée en juin 2015, Yang Ruizi a ouvert le carnet de comptes qu'elle avait laissé et a commencé à tenir les comptes ; il lui a fallu trois jours pour déchiffrer le code des coches et des cercles. Cinq ans plus tard, Taiwan Travelogue, publié par SpringHill, portait la mention « par Chihako Aoyama, traduit par Yang Shuangzi » — le nom du traducteur était celui de la sœur disparue. NBA à New York en 2024, Booker Prize à Londres en 2026 : elle a traduit un livre inexistant sous le nom de sa sœur."
 date: 2026-05-23
 category: 'Art'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Période coloniale japonaise',
     'Histoire coloniale',
     'Yuri',
-    'Chanshan Publishing',
+    'SpringHill Publishing',
   ]
 subcategory: '文學作品'
 author: 'Taiwan.md'
@@ -45,7 +45,7 @@ translatedAt: '2026-12-24T08:17:13+00:00'
 ![Yang Shuangzi le 20 novembre 2024, lors de la cérémonie de remise du National Book Award à New York, debout à côté du trophée, vêtue d'un manteau sombre, le visage serein](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
 _Le 20 novembre 2024, Yang Shuangzi reçoit le prix de littérature traduite du 75ᵉ National Book Award à New York. Photo : Bea Phi (Phibeatrice), [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yang_Shuang-zi_at_the_2024_National_Book_Awards.jpg), CC BY-SA 4.0._
 
-> **En 30 secondes :** Taiwan Travelogue est un roman à fausse traduction publié en 2020 par Chanshan Publishing : la couverture indique « par Chihako Aoyama, traduit par Yang Shuangzi », mais Chihako Aoyama n'a jamais existé, et Yang Shuangzi est elle-même un pseudonyme commun utilisé par deux sœurs — la sœur décédée Yang Ruohui et la sœur encore en vie Yang Ruizi. En novembre 2024, le National Book Award de littérature traduite à New York ; en mai 2026, le Booker Prize international à la Tate Modern de Londres — la littérature taïwanaise remporte pour la première fois ces deux scènes internationales. Le prix de 50 000 livres sterling est partagé entre Yang Ruizi et la traductrice Lin King. Plus lourd que cela : l'auteure a traduit un roman japonais inexistant sous le nom de sa sœur, transformant l'histoire coloniale en un récit de deux femmes partageant 12 plats.
+> **En 30 secondes :** Taiwan Travelogue est un roman à fausse traduction publié en 2020 par SpringHill Publishing : la couverture indique « par Chihako Aoyama, traduit par Yang Shuangzi », mais Chihako Aoyama n'a jamais existé, et Yang Shuangzi est elle-même un pseudonyme commun utilisé par deux sœurs — la sœur décédée Yang Ruohui et la sœur encore en vie Yang Ruizi. En novembre 2024, le National Book Award de littérature traduite à New York ; en mai 2026, le Booker Prize international à la Tate Modern de Londres — la littérature taïwanaise remporte pour la première fois ces deux scènes internationales. Le prix de 50 000 livres sterling est partagé entre Yang Ruizi et la traductrice Lin King. Plus lourd que cela : l'auteure a traduit un roman japonais inexistant sous le nom de sa sœur, transformant l'histoire coloniale en un récit de deux femmes partageant 12 plats.
 
 ## Cinquante mille livres sterling et un nom jamais prononcé
 
@@ -79,11 +79,11 @@ Onze carnets au total, tenus de 1999, quand les sœurs avaient 15 ans, jusqu'au 
 
 ## Une femme nommée « Chihako Aoyama » n'existe pas, mais elle a écrit un livre
 
-Taiwan Travelogue est publié en mars 2020 par Chanshan Publishing.[^12] La couverture porte la mention suivante :
+Taiwan Travelogue est publié en mars 2020 par SpringHill Publishing.[^12] La couverture porte la mention suivante :
 
 « **Chihako Aoyama, auteur / Yang Shuangzi, traductrice** »
 
-La bande publicitaire indique aussi « un roman "traduit" ». Avant la publication, un libraire l'a un temps classé dans la section « littérature traduite du japon ». Selon Openbook, Yang Shuangzi a expliqué sur Facebook le 30 mars 2020 que l’autrice indiquée sur la couverture était fictive et qu’elle avait écrit tout le livre. La maison d’édition Chanshan l’a confirmé dans un communiqué le 10 avril.[^11]
+La bande publicitaire indique aussi « un roman "traduit" ». Avant la publication, un libraire l'a un temps classé dans la section « littérature traduite du japon ». Selon Openbook, Yang Shuangzi a expliqué sur Facebook le 30 mars 2020 que l’autrice indiquée sur la couverture était fictive et qu’elle avait écrit tout le livre. La maison d’édition SpringHill l’a confirmé dans un communiqué le 10 avril.[^11]
 
 Le livre possède une structure de fausse attribution à quatre couches. La couche extérieure est la mention auteur/traducteur sur la couverture. La deuxième couche est la préface, signée par « Niichi Saekako », un personnage fictif apparaissant dans d'autres romans de Yang Shuangzi. La troisième couche est le corps du texte en 12 chapitres, raconté à la première personne par la fictive écrivaine aristocrate japonaise de Nagasaki, Chihako Aoyama, qui se souvient de son voyage en 1938, lorsqu'elle est invitée à donner une conférence à Taïwan et parcourt la ligne ferroviaire nord-sud de Taipei à Kaohsiung, accompagnée de la traductrice taïwanaise Wang Chien-ho. La quatrième couche est la postface, attribuée à « Yang Ruohui », sous le titre « Mot de la traductrice », imitant le ton d'une traductrice recherchant les sources de l'auteure, avec des notes de bas de page fictives[^13].
 
@@ -110,13 +110,13 @@ Le cadre temporel du livre se situe entre 1938 et 1939. Le parcours géographiqu
 
 La fin du livre est une séparation. Wang Chien-ho refuse la proposition de Chihako Aoyama d'être « amies pour toujours » et ne l'accompagne pas au Japon. Elle reste à Taïwan. Elle ne pardonne pas à Chihako Aoyama, car Chihako Aoyama reste une colonisatrice, même si elle est une colonisatrice bienveillante, littéraire et désireuse de sincèrement comprendre Taïwan[^20].
 
-> ⚠️ **Point de vue controversé** : Adopter le point de vue d'une écrivaine japonaise pour écrire l'histoire coloniale de Taïwan — cette structure elle-même peut-elle être critiquée comme une « reproduction du regard colonial » ? C'était un débat dès la publication du livre. Zhuang Ruilin, éditrice chez Chanshan, a posé directement la question lors d'une table ronde en 2020 : « Est-ce une contre-attaque anticoloniale, ou est-ce la preuve que nous sommes fortement contrôlés par l'empire ? »[^21] La réponse de Yang Shuangzi est contenue dans la postface. Elle fait en sorte que Chihako Aoyama soit rejetée par Wang Chien-ho au dernier moment du roman. Le regard colonial est refusé par la colonisée. La structure de fausse attribution du livre elle-même met en scène ce refus.
+> ⚠️ **Point de vue controversé** : Adopter le point de vue d'une écrivaine japonaise pour écrire l'histoire coloniale de Taïwan — cette structure elle-même peut-elle être critiquée comme une « reproduction du regard colonial » ? C'était un débat dès la publication du livre. Zhuang Ruilin, éditrice chez SpringHill, a posé directement la question lors d'une table ronde en 2020 : « Est-ce une contre-attaque anticoloniale, ou est-ce la preuve que nous sommes fortement contrôlés par l'empire ? »[^21] La réponse de Yang Shuangzi est contenue dans la postface. Elle fait en sorte que Chihako Aoyama soit rejetée par Wang Chien-ho au dernier moment du roman. Le regard colonial est refusé par la colonisée. La structure de fausse attribution du livre elle-même met en scène ce refus.
 
-## De la table d'édition de Chanshan au Bureau présidentiel de Taipei
+## De la table d'édition de SpringHill au Bureau présidentiel de Taipei
 
-Lors de sa première parution en mars 2020, Chanshan Publishing n'existait que depuis un an et trois mois. Sa fondatrice, Zhuang Ruilin, après avoir été rédactrice en chef chez Weicheng Publishing pendant 7 ans, a démissionné et fondé Chanshan en décembre 2018, avec une ligne éditoriale axée sur la profondeur locale, la société politique, la recherche historique et la littérature[^22].
+Lors de sa première parution en mars 2020, SpringHill Publishing n'existait que depuis un an et trois mois. Sa fondatrice, Zhuang Ruilin, après avoir été rédactrice en chef chez Weicheng Publishing pendant 7 ans, a démissionné et fondé SpringHill en décembre 2018, avec une ligne éditoriale axée sur la profondeur locale, la société politique, la recherche historique et la littérature[^22].
 
-D'août 2019 à mars 2020, le livre a été révisé 5 fois sur la table d'édition de Chanshan.
+D'août 2019 à mars 2020, le livre a été révisé 5 fois sur la table d'édition de SpringHill.
 
 Après sa parution, il a remporté le prix littéraire du Golden Tripod Award en 2021, et le marché des lecteurs taïwanais a accumulé un tirage d'environ 40 000 exemplaires. Un succès commercial mais pas un phénomène, jusqu'à la cérémonie américaine de novembre 2024[^23].
 
@@ -128,7 +128,7 @@ Graywolf Press publie l’édition américaine le 12 novembre 2024.[^35] Le 20 n
 
 Le 19 décembre 2024, le président Lai Ching-te reçoit Yang Shuangzi et Lin King au Bureau présidentiel. À partir de la même année, Lin King remporte successivement le Baifang Schell Translation Literary Award et l'ALTA First Translation Prize en 2025. La traduction japonaise de Yuko Miura remporte le 10ᵉ Grand Prix japonais de la traduction.[^36] Yang Shuangzi remporte personnellement le prix littéraire Wu Sanlian (catégorie littérature) en 2025[^27].
 
-En mars 2026, la version britannique est publiée par And Other Stories au Royaume-Uni. En avril, le livre est présélectionné pour le Booker Prize. Le 19 mai 2026, il remporte le prix à la Tate Modern de Londres. Zhuang Ruilin, dans une interview après le Booker Prize, décrit l'impact : « L'effet de ce prix pour Taiwan Travelogue a été plus puissant que lorsque Han Kang a reçu le prix Nobel de littérature. » Dans les trois jours suivant la cérémonie, Chanshan a procédé à trois réimpressions totalisant 70 000 exemplaires, qui, ajoutés aux 40 000 accumulés au cours des 5 années précédentes, portent le tirage total à Taïwan à 110 000 exemplaires. Les droits de publication internationaux ont été vendus dans 24 pays, dont 6 (États-Unis, Royaume-Uni, Australie, Japon, Corée du Sud, Finlande) ont déjà publié des éditions physiques[^28].
+En mars 2026, la version britannique est publiée par And Other Stories au Royaume-Uni. En avril, le livre est présélectionné pour le Booker Prize. Le 19 mai 2026, il remporte le prix à la Tate Modern de Londres. Zhuang Ruilin, dans une interview après le Booker Prize, décrit l'impact : « L'effet de ce prix pour Taiwan Travelogue a été plus puissant que lorsque Han Kang a reçu le prix Nobel de littérature. » Dans les trois jours suivant la cérémonie, SpringHill a procédé à trois réimpressions totalisant 70 000 exemplaires, qui, ajoutés aux 40 000 accumulés au cours des 5 années précédentes, portent le tirage total à Taïwan à 110 000 exemplaires. Les droits de publication internationaux ont été vendus dans 24 pays, dont 6 (États-Unis, Royaume-Uni, Australie, Japon, Corée du Sud, Finlande) ont déjà publié des éditions physiques[^28].
 
 > 💡 **Le saviez-vous ?** Lors d'une interview le jour de la remise du prix Booker, Lin King a été interrogée sur ce qu'elle avait retiré de plus précieux de Taiwan Travelogue. Elle n'a pas parlé de technique de traduction. Elle a parlé de la vision d'une « opportunité scintillante dans l'industrie de l'édition américaine : traduire un livre sur la traduction ». Un livre dont le contenu traite de la traduction et dont la forme est elle-même une traduction (fausse traduction) a tapé juste dans la curiosité et le doute des lecteurs américains envers la littérature traduite, et elle a saisi cette opportunité.[^29]
 
@@ -152,7 +152,7 @@ Le soir du 19 juin 2015, onze jours après son retour de l'hôpital Anning, Yang
 
 Au total, onze carnets, allant de l'âge de 15 ans des sœurs en 1999 jusqu'à la veille du décès de la cadette. Chaque centime était comptabilisé.
 
-Cinq ans plus tard, au printemps 2020, Chunshan a publié un livre. La couverture portait le nom « Aishan Qianhezi (écrit par) / Yang Shuangzi (traduction) ». À la dernière page, dans l'« Épilogue du traducteur », on trouvait la signature de « Yang Ruohui ». C'était une personne décédée depuis cinq ans, qui complétait le contexte d'Aishan Qianhezi, l'« auteure originale », avec le ton d'un traducteur et listait des notes de bas de page fictives.
+Cinq ans plus tard, au printemps 2020, SpringHill a publié un livre. La couverture portait le nom « Aishan Qianhezi (écrit par) / Yang Shuangzi (traduction) ». À la dernière page, dans l'« Épilogue du traducteur », on trouvait la signature de « Yang Ruohui ». C'était une personne décédée depuis cinq ans, qui complétait le contexte d'Aishan Qianhezi, l'« auteure originale », avec le ton d'un traducteur et listait des notes de bas de page fictives.
 
 Un peu plus de cinq ans après, lors de la cérémonie de remise du prix à Londres en 2026, Yang Shuangzi est montée sur scène vêtue d'une robe noire, Jin Ling à ses côtés. Les cinq membres du jury du Booker Prize avaient sélectionné six livres parmi les 128, et ce roman chinois parmi ces six. Yang Shuangzi a prononcé un discours de quatre minutes sans mentionner le mot « sœur ».
 
@@ -204,7 +204,7 @@ Cet article utilise 3 images sous licence CC BY-SA 4.0 de Wikimedia Commons, tou
 
 [^11]: [Openbook : entretien avec Yang Shuangzi](https://www.openbook.org.tw/article/p-63419) — Publié le 10 avril 2020, le portrait rend compte du message Facebook du 30 mars et du communiqué de l’éditeur du 10 avril. Yang y évoque aussi sa sœur.
 
-[^12]: [Librairie San Min : Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Notice bibliographique de la première édition publiée par Chanshan.
+[^12]: [Librairie San Min : Taiwan Travelogue](https://www.sanmin.com.tw/product/index/007659406) — Notice bibliographique de la première édition publiée par SpringHill.
 
 [^13]: [Wikipedia : Taiwan Travelogue — Structure de fausse attribution de la postface](https://zh.wikipedia.org/zh-tw/%E8%87%BA%E7%81%A3%E6%BC%AB%E9%81%8A%E9%8C%84) — Description détaillée de la structure de fausse attribution à quatre couches du livre (mention auteur/traducteur sur la couverture / préface par le personnage fictif Niichi Saekako / 12 chapitres du corps du texte / postface sous le nom de « Yang Ruohui »).
 
@@ -222,11 +222,11 @@ Cet article utilise 3 images sous licence CC BY-SA 4.0 de Wikimedia Commons, tou
 
 [^20]: [Openbook : Comment « traduire » Taïwan ? Les coulisses du National Book Award pour Taiwan Travelogue — Table ronde Yang Shuangzi × Lin King avec Zhuang Ruilin](https://www.openbook.org.tw/article/p-70181) — La table ronde contient le récit personnel de Yang Shuangzi sur l'arrangement final du roman, où Wang Chien-ho refuse la proposition de Chihako Aoyama d'être « amies pour toujours » — l'« irréductibilité » de la relation coloniale est le thème central de l'écriture.
 
-[^21]: [Openbook : Table ronde à trois](https://www.openbook.org.tw/article/p-70181) — Zhuang Ruilin, rédactrice en chef de Chanshan, pose une question incisive sur la structure de fausse traduction lors de la table ronde : « Est-ce une contre-attaque anticoloniale, ou est-ce la preuve que nous sommes fortement contrôlés par l'empire ? » — documentant le débat éthique durant le processus éditorial.
+[^21]: [Openbook : Table ronde à trois](https://www.openbook.org.tw/article/p-70181) — Zhuang Ruilin, rédactrice en chef de SpringHill, pose une question incisive sur la structure de fausse traduction lors de la table ronde : « Est-ce une contre-attaque anticoloniale, ou est-ce la preuve que nous sommes fortement contrôlés par l'empire ? » — documentant le débat éthique durant le processus éditorial.
 
-[^22]: [Openbook : Intervention éditoriale de Zhuang Ruilin lors de la table ronde](https://www.openbook.org.tw/article/p-70181) — Contexte de la fondation de Chanshan Publishing en décembre 2018 par Zhuang Ruilin après son départ de Weicheng Publishing, et la position de marque axée sur l'écriture de profondeur locale.
+[^22]: [Openbook : Intervention éditoriale de Zhuang Ruilin lors de la table ronde](https://www.openbook.org.tw/article/p-70181) — Contexte de la fondation de SpringHill Publishing en décembre 2018 par Zhuang Ruilin après son départ de Weicheng Publishing, et la position de marque axée sur l'écriture de profondeur locale.
 
-[^23]: [United Daily News : Taiwan Travelogue remporte le Booker Prize international — Zhuang Ruilin : plus puissant que le prix Nobel de Han Kang](https://udn.com/news/story/6885/9521210) — Zhuang Ruilin, rédactrice en chef de Chanshan, fournit les statistiques : avant le Booker, tirage cumulé d'environ 40 000 exemplaires en 5 ans ; dans les trois jours suivant le Booker, trois réimpressions totalisant 70 000 exemplaires, pour un tirage total de 110 000 exemplaires.
+[^23]: [United Daily News : Taiwan Travelogue remporte le Booker Prize international — Zhuang Ruilin : plus puissant que le prix Nobel de Han Kang](https://udn.com/news/story/6885/9521210) — Zhuang Ruilin, rédactrice en chef de SpringHill, fournit les statistiques : avant le Booker, tirage cumulé d'environ 40 000 exemplaires en 5 ans ; dans les trois jours suivant le Booker, trois réimpressions totalisant 70 000 exemplaires, pour un tirage total de 110 000 exemplaires.
 
 [^24]: [Wikipedia : Lin King](https://en.wikipedia.org/wiki/Lin_King) — Biographie complète de la traductrice Lin King : née le 6 décembre 1993 à New York, diplômée du Taipei American School en 2012, diplômée de Princeton en littérature anglaise et études est-asiatiques en 2016, diplômée de Columbia en traduction littéraire en 2022.
 

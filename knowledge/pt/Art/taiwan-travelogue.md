@@ -1,6 +1,6 @@
 ---
 title: "Diário de Viagem por Taiwan: Um Livro 'Traduzido pela Irmãzinha', do Campo de Flores a uma Mesa de Prêmio em Londres"
-description: "No dia em que a irmãzinha Yang Ruohui faleceu, em junho de 2015, Yang Ruoci abriu a caderneta que ela deixou e começou a anotar contas. Foram três dias até conseguir decifrar os símbolos e círculos que pareciam um código. Cinco anos depois, a editora Chunshan publicou o livro Diário de Viagem por Taiwan, com a indicação 'Autor: Qian Qishu; Tradutor: Yang Shuangzi' — mas a linha do tradutor continha o nome da irmã já falecida. Em 2024, no NBA de Nova York, e em 2026, no Prêmio Booker de Londres, ela traduziu um livro que não existia usando o nome da irmã."
+description: "No dia em que a irmãzinha Yang Ruohui faleceu, em junho de 2015, Yang Ruoci abriu a caderneta que ela deixou e começou a anotar contas. Foram três dias até conseguir decifrar os símbolos e círculos que pareciam um código. Cinco anos depois, a editora SpringHill publicou o livro Diário de Viagem por Taiwan, com a indicação 'Autor: Qian Qishu; Tradutor: Yang Shuangzi' — mas a linha do tradutor continha o nome da irmã já falecida. Em 2024, no NBA de Nova York, e em 2026, no Prêmio Booker de Londres, ela traduziu um livro que não existia usando o nome da irmã."
 date: 2026-05-23
 category: 'Art'
 tags:
@@ -12,7 +12,7 @@ tags:
     'Período de Dominação Japonesa',
     'História Colonial',
     'Lesbismo',
-    'Editora Chunshan',
+    'Editora SpringHill',
   ]
 subcategory: '文學作品'
 author: 'Taiwan.md'
@@ -45,7 +45,7 @@ translatedAt: '2026-12-24T08:17:13+00:00'
 ![Yang Shuangzi na cerimônia de entrega do Prêmio Nacional do Livro dos EUA em Nova York, em 20 de novembro de 2024, com um terno escuro ao lado da estátua do prêmio, com uma expressão calma](/article-images/art/taiwan-travelogue-yang-shuang-zi-nba-2024.webp)
 _20 de novembro de 2024, Yang Shuangzi recebeu o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, na 75ª edição. Foto: Bea Phi (Phibeatrice), [via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yang_Shuang-zi_at_the_2024_National_Book_Awards.jpg), CC BY-SA 4.0._
 
-> **Resumo em 30 segundos:** 《Taiwan Travelogue》 é uma novela de ficção publicada em 2020 pela Spring Breeze Publishers, apresentada como uma "tradução falsa": a capa indica "escrita por Qingshan Qian Ziji, traduzida por Yang Shuangzi", mas Qingshan Qian Ziji não existe, e Yang Shuangzi também é um pseudônimo compartilhado por duas pessoas — a irmã mais velha Yang Ruohui, que faleceu há cinco anos, e a irmã mais nova Yang Ruoci, que ainda vive. Em novembro de 2024, em Nova York, o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, e em maio de 2026, em Londres, o Prêmio Internacional Booker no Tate Modern — pela primeira vez, a literatura taiwanesa conquistou esses dois grandes prêmios internacionais. O prêmio de 50 mil libras esterlinas foi dividido entre Yang Ruohui e a tradutora Jin Ling. Mais importante do que isso: a autora traduziu um romance japonês inexistente usando o nome de sua irmã falecida, transformando a história colonial em uma narrativa de duas mulheres compartilhando 12 pratos de comida.
+> **Resumo em 30 segundos:** 《Taiwan Travelogue》 é uma novela de ficção publicada em 2020 pela SpringHill Publishing, apresentada como uma "tradução falsa": a capa indica "escrita por Qingshan Qian Ziji, traduzida por Yang Shuangzi", mas Qingshan Qian Ziji não existe, e Yang Shuangzi também é um pseudônimo compartilhado por duas pessoas — a irmã mais velha Yang Ruohui, que faleceu há cinco anos, e a irmã mais nova Yang Ruoci, que ainda vive. Em novembro de 2024, em Nova York, o Prêmio Nacional do Livro dos EUA na categoria de Literatura Traduzida, e em maio de 2026, em Londres, o Prêmio Internacional Booker no Tate Modern — pela primeira vez, a literatura taiwanesa conquistou esses dois grandes prêmios internacionais. O prêmio de 50 mil libras esterlinas foi dividido entre Yang Ruohui e a tradutora Jin Ling. Mais importante do que isso: a autora traduziu um romance japonês inexistente usando o nome de sua irmã falecida, transformando a história colonial em uma narrativa de duas mulheres compartilhando 12 pratos de comida.
 
 ## Cinquenta mil libras e um nome não mencionado
 
@@ -112,11 +112,11 @@ O final do livro é uma separação. Wang Qianzhu rejeita a proposta de Qingshan
 
 > ⚠️ **Ponto controverso**: Usar a perspectiva fictíria de uma escritora japonesa para contar a história colonial de Taiwan — essa estrutura pode ser criticada como "reproduzir o olhar colonial"? Essa era uma discussão já presente desde a publicação do livro. Zhuang Rulin, como editora de Qingshan, perguntou diretamente no diálogo triplo de 2020: "Isso é uma resistência anticolonial, ou confirma que estamos profundamente controlados pelo império?"[^21] A resposta de Yang Shuangzi está nos comentários finais. Ela fez com que Qingshan Qianzhu fosse rejeitada por Wang Qianzhu no final da narrativa. O olhar colonial, rejeitado pelo colonizado. A própria estrutura fictícia do livro está representando essa rejeição.
 
-## Desde a secretaria de primavera até o Palácio Presidencial em Washington
+## Desde a redação da SpringHill até o Palácio Presidencial em Washington
 
-Quando _Taiwan Travelogue_ foi lançado na primeira edição em março de 2020, a primavera editorial (Spring and Summer) havia sido fundada há apenas um ano e três meses. A fundadora, Zhuang Ruiyin, deixou o cargo de editora-chefe no Verdadeiro Cidade (Wen Cheng) após sete anos, e em dezembro de 2018 fundou a primavera, com o posicionamento de foco local em profundidade, pesquisa política, social e histórica, e literatura[^22].
+Quando _Taiwan Travelogue_ foi lançado na primeira edição em março de 2020, a SpringHill Publishing havia sido fundada há apenas um ano e três meses. A fundadora, Zhuang Ruiyin, deixou o cargo de editora-chefe no Verdadeiro Cidade (Wen Cheng) após sete anos, e em dezembro de 2018 fundou a SpringHill, com o posicionamento de foco local em profundidade, pesquisa política, social e histórica, e literatura[^22].
 
-De agosto de 2019 a março de 2020, o livro passou por cinco edições na mesa de edição da primavera.
+De agosto de 2019 a março de 2020, o livro passou por cinco edições na mesa de edição da SpringHill.
 
 Depois de lançado, ganhou o Prêmio Dourado em 2021 na categoria de livros literários, acumulando aproximadamente 40.000 cópias impressas no mercado leitor taiwanês. Foi um sucesso moderado, mas não fenomenal, até novembro de 2024, quando ocorreu a cerimônia de prêmios nos Estados Unidos[^23].
 
@@ -128,7 +128,7 @@ A Graywolf Press publicou a edição norte-americana em 12 de novembro de 2024.[
 
 Em 19 de dezembro de 2024, o presidente Lai Ching-te recebeu Yang Shuangzi e Lin King no Palácio Presidencial. A partir de então, Lin King também recebeu o Prêmio de Literatura Traduzida Baifang Schell 2025 e o Prêmio de Primeira Tradução da ALTA. A tradução japonesa de Yuko Miura venceu a 10.ª edição do Grande Prêmio de Tradução do Japão.[^36] Yang Shuangzi individualmente ganhou a categoria literária do 44º Prêmio Wu Sanxian em 2025[^27].
 
-Em março de 2026, a editora britânica And Other Stories lançou a edição inglesa. Em abril, foi indicada para a lista curta do Prêmio Booker. Em 19 de maio, em Londres, recebeu o prêmio no Tate Modern. Zhuang Ruiyin, em uma entrevista após o Prêmio Booker, descreveu o efeito da vitória como "mais forte do que quando o escritor Han Jiang ganhou o Prêmio Nobel de Literatura." A primavera reimprimiu três vezes em três dias após o anúncio, adicionando 70.000 cópias, e somando às 40.000 cópias acumuladas nos cinco anos anteriores, o total impresso em Taiwan chegou a 110.000 cópias. Os direitos internacionais foram vendidos para 24 países, dos quais seis — Estados Unidos, Reino Unido, Austrália, Japão, Coreia e Finlândia — já publicaram edições físicas[^28].
+Em março de 2026, a editora britânica And Other Stories lançou a edição inglesa. Em abril, foi indicada para a lista curta do Prêmio Booker. Em 19 de maio, em Londres, recebeu o prêmio no Tate Modern. Zhuang Ruiyin, em uma entrevista após o Prêmio Booker, descreveu o efeito da vitória como "mais forte do que quando o escritor Han Jiang ganhou o Prêmio Nobel de Literatura." A SpringHill reimprimiu três vezes em três dias após o anúncio, adicionando 70.000 cópias, e somando às 40.000 cópias acumuladas nos cinco anos anteriores, o total impresso em Taiwan chegou a 110.000 cópias. Os direitos internacionais foram vendidos para 24 países, dos quais seis — Estados Unidos, Reino Unido, Austrália, Japão, Coreia e Finlândia — já publicaram edições físicas[^28].
 
 > 💡 **Você sabia**: Quando Lin King foi entrevistada no mesmo dia do discurso da banca do Prêmio Booker, foi perguntada sobre o maior aprendizado que ela tirou de _Taiwan Travelogue_. Ela não mencionou técnicas de tradução. Ela disse que viu "uma oportunidade relâmpago de uma 'trama falsa de tradução' brilhando no circuito da indústria editorial norte-americana". Um livro cujo conteúdo fala sobre tradução e cuja forma também é tradução (estrutura falsa de tradução), acertou justamente na curiosidade e ceticismo dos leitores norte-americanos sobre literatura traduzida, e ela aproveitou essa oportunidade.[^29]
 
@@ -152,7 +152,7 @@ Na tarde de 19 de junho de 2015, Yang Ruohui retornou para casa do quarto de cui
 
 São exatamente 11 cadernos, registrando desde que as irmãs tinham 15 anos, em 1999, até o dia anterior à morte de Ruohui. Cada centavo anotado.
 
-Cinco anos depois, na primavera de 2020, a editora Primavera publicou um livro. A capa trazia o nome "Qingshan Baiyunzi, autora / Yang Shuangzi, tradutora". No final do livro, na seção "Posfácio da tradutora", a assinatura era "Yang Ruohui". Era uma pessoa que já estava morta há cinco anos, escrevendo um posfácio como tradutora, contando a história da "autora original" Qingshan Baiyunzi, com notas de rodapé fictícias.
+Cinco anos depois, na primavera de 2020, a editora SpringHill publicou um livro. A capa trazia o nome "Qingshan Baiyunzi, autora / Yang Shuangzi, tradutora". No final do livro, na seção "Posfácio da tradutora", a assinatura era "Yang Ruohui". Era uma pessoa que já estava morta há cinco anos, escrevendo um posfácio como tradutora, contando a história da "autora original" Qingshan Baiyunzi, com notas de rodapé fictícias.
 
 Mais cinco anos e meia depois, em maio de 2026, no palco de Londres, Yang Shuangzi subiu vestindo um vestido preto, com Jin Ling ao seu lado. Abaixo, cinco jurados do Prêmio Booker tinham selecionado, de 128 livros, seis finalistas e, entre eles, este romance em chinês. Yang Shuangzi falou por quatro minutos sem mencionar a palavra "irmã".
 
@@ -222,11 +222,11 @@ Este artigo utiliza 3 imagens sob licença CC BY-SA 4.0 do Wikimedia Commons, to
 
 [^20]: [Openbook: Como «traduzir» a Taiwan? — A história por trás da Taipei International Book Exhibition — Yang Shuangzi × Jin Ling em conversa com Zhuang Ruilin](https://www.openbook.org.tw/article/p-70181) — Conversa tripla com a participação de Yang Shuangzi, que relata como Wang Qianhe recusou a proposta de Qian Qianhe de «amigos para sempre» no final do livro, e como a «impossibilidade de dissolução» dos relacionamentos coloniais é o tema central da escrita.
 
-[^21]: [Openbook: Conversa tripla](https://www.openbook.org.tw/article/p-70181) — O editor-chefe da Primavera Zhuang Ruilin levanta questões perspicazes sobre a estrutura da tradução falsa: «Isso é uma resistência anticolonial, ou apenas uma confirmação de que estamos profundamente controlados pelo império?» Registra a dialética ética durante o processo editorial.
+[^21]: [Openbook: Conversa tripla](https://www.openbook.org.tw/article/p-70181) — O editor-chefe da SpringHill Zhuang Ruilin levanta questões perspicazes sobre a estrutura da tradução falsa: «Isso é uma resistência anticolonial, ou apenas uma confirmação de que estamos profundamente controlados pelo império?» Registra a dialética ética durante o processo editorial.
 
-[^22]: [Openbook: Registro da intervenção editorial de Zhuang Ruilin na conversa tripla](https://www.openbook.org.tw/article/p-70181) — Contexto de fundação de Primavera em dezembro de 2018, após Zhuang Ruilin deixar a editora Weichen, com foco em escrita local profunda.
+[^22]: [Openbook: Registro da intervenção editorial de Zhuang Ruilin na conversa tripla](https://www.openbook.org.tw/article/p-70181) — Contexto de fundação de SpringHill em dezembro de 2018, após Zhuang Ruilin deixar a editora Weichen, com foco em escrita local profunda.
 
-[^23]: [União de Notícias: «Taiwan Travelogue» ganha Prêmio Bocce Internacional — Zhuang Ruilin: Mais forte que o Nobel de Haruki Murakami](https://udn.com/news/story/6885/9521210) — O editor-chefe da Primavera Zhuang Ruilin estatísticas: antes do Prêmio Bocce, cerca de 40 mil cópias impressas nos cinco anos anteriores; três novas edições em três dias após o prêmio, totalizando 110 mil cópias impressas.
+[^23]: [União de Notícias: «Taiwan Travelogue» ganha Prêmio Bocce Internacional — Zhuang Ruilin: Mais forte que o Nobel de Haruki Murakami](https://udn.com/news/story/6885/9521210) — O editor-chefe da SpringHill Zhuang Ruilin estatísticas: antes do Prêmio Bocce, cerca de 40 mil cópias impressas nos cinco anos anteriores; três novas edições em três dias após o prêmio, totalizando 110 mil cópias impressas.
 
 [^24]: [Wikipedia: Lin King](https://en.wikipedia.org/wiki/Lin_King) — Biografia completa de Jin Ling: nascida em 6 de dezembro de 1993 em Nova York, formada na Escola Americana de Taipei em 2012, em Inglês e Estudos da Ásia Oriental na Universidade de Princeton em 2016, e mestrado em Tradução Literária na Universidade de Columbia em 2022.
 
