@@ -253,9 +253,7 @@
   "awesome": {
     "gloss": "Incrível, excelente ou legal",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b",
-    "notes": "O termo chinês 「贊」 é equivalente ao termo taiwanês 「讚」 (com o sentido de elogiar/ser excelente). Taiwan utiliza o caractere 「讚」, enquanto na China ele foi simplificado para 「赞」 e revertido para 「贊」 na versão tradicional.",
-    "textHash": "156fc8ba9723"
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "gíria para algo extremamente fofo ou impactante",
@@ -12056,6 +12054,13 @@
     "gloss": "variância",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "model": "gemma4:12b",
+    "notes": "O termo chinês 「贊」 é equivalente ao termo taiwanês 「讚」 (com o sentido de elogiar/ser excelente). Taiwan utiliza o caractere 「讚」, enquanto na China ele foi simplificado para 「赞」 e revertido para 「贊」 na versão tradicional.",
+    "textHash": "156fc8ba9723",
+    "gloss": "incrível / legal",
+    "glossHash": "e2dc6ff2b5a5"
   },
   "谷子": {
     "gloss": "mercadorias de personagens (merchandise)",

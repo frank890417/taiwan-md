@@ -253,9 +253,7 @@
   "awesome": {
     "gloss": "Awesome, great, or amazing",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b",
-    "notes": "China's 「贊」 = Taiwan's 「讚」 (meaning to praise/great). Taiwan uses the character 「讚」, while China simplified it to 「赞」; it reverts to 「贊」 in Traditional Chinese.",
-    "textHash": "156fc8ba9723"
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "I'm dying / Someone call an ambulance",
@@ -11893,6 +11891,13 @@
     "gloss": "variance",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "model": "gemma4:12b",
+    "notes": "China's 「贊」 = Taiwan's 「讚」 (meaning to praise/great). Taiwan uses the character 「讚」, while China simplified it to 「赞」; it reverts to 「贊」 in Traditional Chinese.",
+    "textHash": "156fc8ba9723",
+    "gloss": "awesome / great",
+    "glossHash": "e2dc6ff2b5a5"
   },
   "谷子": {
     "gloss": "merchandise",

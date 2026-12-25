@@ -244,11 +244,9 @@
     "model": "gemma4:12b"
   },
   "awesome": {
-    "gloss": "Ausdruck für „toll“ oder „super“",
-    "glossHash": "e2dc6ff2b5a5",
-    "model": "gemma4:12b",
-    "notes": "China 「贊」= Taiwan 「讚」 (bedeutet Lobpreisung/großartig). Taiwan verwendet das Schriftzeichen 「讚」, während China es zu 「赞」 vereinfacht hat; in der traditionellen Schrift wird es wieder zu 「贊」.",
-    "textHash": "156fc8ba9723"
+    "gloss": "Beeindruckend oder großartig",
+    "glossHash": "4a1fd9c58997",
+    "model": "gemma4:12b"
   },
   "awsl": {
     "gloss": "Slang für extreme Überwältigung oder Erschöpfung",
@@ -11944,6 +11942,13 @@
     "gloss": "Varianz",
     "glossHash": "9b0d5bc189cd",
     "model": "gemma4:12b"
+  },
+  "讚": {
+    "gloss": "Ausdruck für „toll“ oder „super“",
+    "glossHash": "e2dc6ff2b5a5",
+    "model": "gemma4:12b",
+    "notes": "China 「贊」= Taiwan 「讚」 (bedeutet Lobpreisung/großartig). Taiwan verwendet das Schriftzeichen 「讚」, während China es zu 「赞」 vereinfacht hat; in der traditionellen Schrift wird es wieder zu 「贊」.",
+    "textHash": "156fc8ba9723"
   },
   "谷子": {
     "gloss": "Merchandising-Produkte",
