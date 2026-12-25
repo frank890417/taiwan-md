@@ -776,7 +776,7 @@
     "glossHash": "0f003e33322e",
     "model": "claude-opus-5-6",
     "textHash": "1f6c9c4d54a1",
-    "notes": "「國小→國中→高中→大學」 est le système d'abréviations des niveaux scolaires de Taïwan. La Chine y répond par 「小學→初中→高中→大學」. C'est le vocabulaire de base pour comprendre le contexte éducatif de Taïwan et de la Chine, à commencer par 「國小」 et 「小學」 (école primaire).",
+    "notes": "「國小→國中→高中→大學」 est le système d'abréviations des niveaux scolaires de Taïwan. La Chine y répond par 「小學→初中→高中→大學」. C'est le vocabulaire de base (「國小」, 「小學」, etc.) pour comprendre le contexte éducatif de Taïwan et de la Chine.",
     "origin": "「國小」 est l'abréviation de 「國民小學」 (école primaire nationale, nom officiel à Taïwan) ; 「小學」 est l'usage chinois traditionnel",
     "taiwan_path": "Le nom officiel à Taïwan est 「國民小學」 (國小), une 「小學」 nationale ; le terme de l'enseignement obligatoire est fixé par la Constitution",
     "china_path": "La Chine emploie 「小學」, nom standard de son système d'enseignement obligatoire",

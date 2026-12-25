@@ -1666,7 +1666,7 @@
     "model": "claude-opus-5-6",
     "textHash": "7275265c3726",
     "notes": "Berlakunya sistem 「國民法官」 (hakim warga) adalah terobosan besar reformasi peradilan Taiwan, dan memicu pembahasan luas tentang literasi warga, efisiensi peradilan, dan keadilan perkara. Ini termasuk percabangan sistem yang sedang berlangsung di Taiwan.",
-    "origin": "Sistem 「陪審團」 (juri) lama dibahas di Taiwan; pada 2023 sistem 「國民法官」 mulai dijalankan. Ini salah satu percabangan masa kini terpenting dalam sistem hukum Taiwan dan Tiongkok; Tiongkok tidak punya sistem juri, melainkan sistem 「人民陪審員」 (asesor rakyat).",
+    "origin": "Sistem 「陪審團」 (juri) lama dibahas di Taiwan; pada 2023 sistem 「國民法官」 mulai diuji coba. Ini salah satu percabangan masa kini terpenting dalam sistem hukum Taiwan dan Tiongkok; Tiongkok tidak punya sistem juri, melainkan sistem 「人民陪審員」 (asesor rakyat).",
     "taiwan_path": "Sejak 2023 Taiwan menjalankan sistem 「國民法官」 (sebagian memakai semangat juri), yang melibatkan warga biasa dalam persidangan perkara pidana berat, tonggak besar reformasi peradilan Taiwan; perdebatan sistem antara 「陪審團」 dan 「國民法官」 masih berlanjut.",
     "china_path": "Tiongkok tidak punya sistem juri gaya Barat; sistem 「人民陪審員」 membuat warga biasa ikut dalam sebagian perkara sebagai asesor, tetapi keputusan tetap di tangan hakim profesional.",
     "fork_cause": "Penerapan sistem hakim warga di Taiwan adalah percabangan peradilan yang sedang berlangsung; Taiwan bergerak ke arah keikutsertaan sebagian warga dalam persidangan."

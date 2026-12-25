@@ -1666,7 +1666,7 @@
     "model": "claude-opus-5-6",
     "textHash": "7275265c3726",
     "notes": "A entrada em vigor do sistema de 「國民法官」 (juízes cidadãos) é um grande avanço da reforma judicial de Taiwan e suscitou amplo debate sobre a formação cívica, a eficiência da justiça e a imparcialidade dos casos. É uma divergência institucional ainda em curso em Taiwan.",
-    "origin": "O sistema de 「陪審團」 (júri) foi discutido por muito tempo em Taiwan, e em 2023 começou a aplicação do sistema de 「國民法官」. É uma das divergências contemporâneas mais importantes entre os sistemas jurídicos de Taiwan e da China; a China não tem júri, e sim o sistema de 「人民陪審員」 (assessores populares).",
+    "origin": "O sistema de 「陪審團」 (júri) foi discutido por muito tempo em Taiwan, e em 2023 começou, em caráter experimental, o sistema de 「國民法官」. É uma das divergências contemporâneas mais importantes entre os sistemas jurídicos de Taiwan e da China; a China não tem júri, e sim o sistema de 「人民陪審員」 (assessores populares).",
     "taiwan_path": "Desde 2023 Taiwan aplica o sistema de 「國民法官」 (que adota em parte o espírito do júri), com participação de cidadãos comuns no julgamento de crimes graves, grande marco da reforma judicial taiwanesa; o debate entre 「陪審團」 e 「國民法官」 continua em andamento.",
     "china_path": "A China não tem júri de tipo ocidental; o sistema de 「人民陪審員」 permite que cidadãos comuns participem de parte dos casos como assessores, mas a decisão continua nas mãos dos juízes de carreira.",
     "fork_cause": "A adoção dos juízes cidadãos em Taiwan é uma divergência judicial em andamento; Taiwan caminha para a participação parcial dos cidadãos nos julgamentos."

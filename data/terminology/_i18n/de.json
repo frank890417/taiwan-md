@@ -776,7 +776,7 @@
     "glossHash": "0f003e33322e",
     "model": "claude-opus-5-6",
     "textHash": "1f6c9c4d54a1",
-    "notes": "「國小→國中→高中→大學」 ist das System der Kurzformen für die Schulstufen in Taiwan. In China entspricht dem 「小學→初中→高中→大學」. Das ist der Grundwortschatz, um über Bildung in Taiwan und China zu lesen, angefangen bei 「國小」 und 「小學」 (Grundschule).",
+    "notes": "「國小→國中→高中→大學」 ist das System der Kurzformen für die Schulstufen in Taiwan. In China entspricht dem 「小學→初中→高中→大學」. Das ist der Grundwortschatz (「國小」, 「小學」 usw.), um über Bildung in Taiwan und China zu lesen.",
     "origin": "「國小」 ist die Kurzform von 「國民小學」 (Volksgrundschule, der offizielle Name in Taiwan); 「小學」 ist der traditionelle chinesische Gebrauch",
     "taiwan_path": "Der offizielle Name in Taiwan ist 「國民小學」 (國小), eine staatliche 「小學」; die Bezeichnung der Pflichtschule ist in der Verfassung festgelegt",
     "china_path": "China verwendet 「小學」, die Standardbezeichnung im dortigen Pflichtschulsystem",
