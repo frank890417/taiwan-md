@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T10:58:10+08:00",
-    "zhCommitHead": "977be02d16",
+    "lastUpdated": "2026-12-25T11:05:08+08:00",
+    "zhCommitHead": "510a80142f",
     "totalZh": 1512,
     "activeLanguages": [
       "en",
@@ -20,8 +20,8 @@
     "summary": {
       "en": {
         "total_zh": 1512,
-        "fresh": 1036,
-        "stale": 252,
+        "fresh": 1037,
+        "stale": 251,
         "metadata_stale": 28,
         "missing": 196,
         "orphan": 0
@@ -100,16 +100,16 @@
       },
       "ru": {
         "total_zh": 1512,
-        "fresh": 1041,
-        "stale": 252,
+        "fresh": 1042,
+        "stale": 251,
         "metadata_stale": 25,
         "missing": 194,
         "orphan": 0
       },
       "de": {
         "total_zh": 1512,
-        "fresh": 987,
-        "stale": 270,
+        "fresh": 988,
+        "stale": 269,
         "metadata_stale": 60,
         "missing": 195,
         "orphan": 0
@@ -26732,19 +26732,19 @@
         "ru": {
           "path": "ru/Economy/asus-computer.md",
           "translatedFrom": "Economy/台灣企業：華碩.md",
-          "sourceCommitSha": "be13f045",
-          "sourceContentHash": "sha256:ccde9abb3915fd43",
-          "sourceBodyHash": "sha256:a7817277d4b3bdbe",
-          "translatedAt": "2026-11-05T22:52:00.160429+00:00",
+          "sourceCommitSha": "269105f165",
+          "sourceContentHash": "sha256:030cee268c1ea15a",
+          "sourceBodyHash": "sha256:234ae272e17efb53",
+          "translatedAt": "2026-12-25T09:05:56+08:00",
           "translationLastCommit": "be84dc2a",
           "translationLastModified": "2026-11-19T01:23:30+08:00",
           "inferred": false,
-          "footnoteDefs": 5,
-          "bytes": 25994,
+          "footnoteDefs": 7,
+          "bytes": 27463,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (7→5)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "de": {
           "path": "de/Economy/asus-computer.md",
@@ -65822,21 +65822,19 @@
         "en": {
           "path": "en/Lifestyle/taiwan-recycling-and-circular-living-culture.md",
           "translatedFrom": "Lifestyle/台灣回收與資源循環文化.md",
-          "sourceCommitSha": "b9ce1cad5c",
-          "sourceContentHash": "sha256:692a1090832374e5",
-          "sourceBodyHash": "sha256:258baccfb653bebb",
-          "translatedAt": "2026-12-16T10:29:47+08:00",
+          "sourceCommitSha": "4c754912f1",
+          "sourceContentHash": "sha256:c39120889653b7e6",
+          "sourceBodyHash": "sha256:ea6e14d7513c08b0",
+          "translatedAt": "2026-12-25T09:03:40+08:00",
           "translationLastCommit": "1e719e3e",
           "translationLastModified": "2026-12-16T12:02:35+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 11971,
+          "bytes": 13713,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 3,
-          "diffSummary": "+12 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ja": {
           "path": "ja/Lifestyle/taiwan-recycling-and-circular-living-culture.md",
@@ -96125,21 +96123,19 @@
         "de": {
           "path": "de/Society/migrant-workers-in-taiwan.md",
           "translatedFrom": "Society/移工.md",
-          "sourceCommitSha": "22286539e",
-          "sourceContentHash": "sha256:097cf0d80bc1fd84",
-          "sourceBodyHash": "sha256:518e84b411e7ba80",
-          "translatedAt": "2026-11-04T18:14:36.448157+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:c4dac4357d8ae255",
+          "sourceBodyHash": "sha256:4957d610d10a8264",
+          "translatedAt": "2026-12-25T09:06:13+08:00",
           "translationLastCommit": "a421fc38",
           "translationLastModified": "2026-11-05T03:22:02+08:00",
           "inferred": false,
           "footnoteDefs": 15,
-          "bytes": 15587,
+          "bytes": 17163,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+10 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         }
       }
     },
@@ -112971,8 +112967,8 @@
           "sourceContentHash": "sha256:20b51c2f3398a6fd",
           "sourceBodyHash": "sha256:d7e6e8690116b483",
           "translatedAt": "2026-12-25T01:19:36.535994+00:00",
-          "translationLastCommit": "9584cc0a",
-          "translationLastModified": "2026-12-05T05:34:11+08:00",
+          "translationLastCommit": "510a8014",
+          "translationLastModified": "2026-12-25T10:58:10+08:00",
           "inferred": false,
           "footnoteDefs": 44,
           "bytes": 47631,
@@ -268383,8 +268379,8 @@
           "sourceContentHash": "sha256:19c05588d79606a5",
           "sourceBodyHash": "sha256:ae84cddab35581e9",
           "translatedAt": "2026-12-25T09:04:23+08:00",
-          "translationLastCommit": "c62eccab",
-          "translationLastModified": "2026-12-19T14:51:56+08:00",
+          "translationLastCommit": "510a8014",
+          "translationLastModified": "2026-12-25T10:58:10+08:00",
           "inferred": false,
           "footnoteDefs": 5,
           "bytes": 19584,
