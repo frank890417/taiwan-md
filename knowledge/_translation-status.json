@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-26T01:10:30+08:00",
-    "zhCommitHead": "5dbcaac6bd",
+    "lastUpdated": "2026-12-26T01:21:45+08:00",
+    "zhCommitHead": "3fab89397c",
     "totalZh": 1526,
     "activeLanguages": [
       "en",
@@ -92,8 +92,8 @@
       },
       "ar": {
         "total_zh": 1526,
-        "fresh": 1005,
-        "stale": 283,
+        "fresh": 1006,
+        "stale": 282,
         "metadata_stale": 29,
         "missing": 209,
         "orphan": 0
@@ -3240,8 +3240,8 @@
           "sourceContentHash": "sha256:ba2b476a0fcc4167",
           "sourceBodyHash": "sha256:5e9a426841f491a2",
           "translatedAt": "2026-12-25T15:33:14.605500+00:00",
-          "translationLastCommit": "743c6dbc",
-          "translationLastModified": "2026-11-18T20:58:21+08:00",
+          "translationLastCommit": "3fab8939",
+          "translationLastModified": "2026-12-26T01:10:30+08:00",
           "inferred": false,
           "footnoteDefs": 21,
           "bytes": 28512,
@@ -155595,19 +155595,19 @@
         "ar": {
           "path": "ar/People/a-mei.md",
           "translatedFrom": "People/張惠妹.md",
-          "sourceCommitSha": "fc0798f30d",
-          "sourceContentHash": "sha256:aebfe56ef8181ee0",
-          "sourceBodyHash": "sha256:2548692a01191648",
-          "translatedAt": "2026-11-27T05:14:36.934332+00:00",
+          "sourceCommitSha": "29ae86a3a9",
+          "sourceContentHash": "sha256:5a267f533bfab440",
+          "sourceBodyHash": "sha256:7ffdd70e857a9801",
+          "translatedAt": "2026-12-25T17:10:58.465517+00:00",
           "translationLastCommit": "8eb7a879",
           "translationLastModified": "2026-11-27T14:20:32+08:00",
           "inferred": false,
-          "footnoteDefs": 6,
-          "bytes": 14925,
+          "footnoteDefs": 57,
+          "bytes": 65256,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "footnote-loss (57→6)"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "ru": {
           "path": "ru/People/a-mei.md",
