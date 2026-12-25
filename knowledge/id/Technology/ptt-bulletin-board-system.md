@@ -1,7 +1,12 @@
 ---
 title: 'PTT PTT: Alun-alun Publik Taiwan yang Paling Gigih'
-description: 'Berawal dari alun-alun publik yang tumbuh di asrama, Du Yi-chin mendirikan PTT pada tahun 1995 menggunakan komputer 486 di asrama putra nomor delapan. Selama tiga puluh tahun, platform ini mempertahankan otonomi mahasiswa, bersifat nirlaba, dan tidak menjual iklan, serta telah mengakumulasi lebih dari 1,5 juta akun terdaftar dan dua puluh ribu papan buletin. PTT memperkenalkan sistem registrasi nama yang lebih awal daripada mekanisme pemungutan suara Reddit, dan pada tahun 2014 menjadi pusat informasi serta mobilisasi bagi Gerakan Sunflower. Istilah "Xiangmin" (warga net) dan "Dai Feng Xiang" (mengarahkan opini) telah meresap ke dalam bahasa sehari-hari di Taiwan, bahkan digunakan oleh jurnalis sebagai sumber berita. Pada tahun 2018, karena keterlibatan akun palsu dalam berita bohong, peninjauan akun baru sempat dihentikan, yang secara efektif menutup pintu bagi generasi muda; namun setelah bangkitnya Threads, reaksi pertama untuk "melihat arah opini" telah berubah.'
+description: 'Berawal dari alun-alun publik yang tumbuh di asrama, Du Yi-chin mendirikan PTT pada tahun 1995 menggunakan komputer 486 di asrama putra kedelapan. Selama tiga puluh tahun, platform ini mempertahankan otonomi mahasiswa, bersifat nirlaba, dan tidak menjual iklan, hingga mengakumulasi lebih dari 1,5 juta akun terdaftar dan dua puluh ribu papan buletin (kanban). PTT memperkenalkan sistem identifikasi nama yang lebih awal daripada mekanisme pemungutan suara Reddit, dan pada tahun 2014 menjadi pusat informasi serta mobilisasi gerakan Sunflower. Istilah "Xiangmin" (warga net) dan "Dai Feng Xiang" (mengarahkan opini) telah meresap ke dalam bahasa sehari-hari Taiwan, bahkan sering dijadikan sumber berita oleh jurnalis. Pada tahun 2018, karena keterlibatan akun palsu dalam penyebaran berita bohong, peninjauan akun baru sempat dihentikan, yang secara efektif menutup pintu bagi generasi muda; setelah bangkitnya Threads, reaksi pertama untuk "melihat arah opini" kini telah berubah.'
 date: 2026-03-21
+image: '/article-images/technology/ptt-taichung-service-desk-sunflower-2014.webp'
+imageCredit: '中岑 范姜 / Wikimedia Commons（裁切）'
+imageLicense: 'CC BY-SA 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:2014臺灣太陽花學運期間的批踢踢臺中鄉民服務台_Taichung_Service_Desk_of_BBS_Ptt.cc_during_the_Sunflower_Movement_of_TAIWAN.jpg'
+imageAlt: 'Selama gerakan Sunflower tahun 2014, sebuah papan kuning bertuliskan tulisan tangan "Ptt.cc Taichung Xiangmin Service Station" tergantung di tenda'
 category: 'Technology'
 tags:
   [
@@ -20,10 +25,10 @@ lastHumanReview: true
 readingTime: 8
 curation: 'incubating'
 translatedFrom: 'Technology/PTT批踢踢.md'
-sourceCommitSha: '2456494561'
-sourceContentHash: 'sha256:60611b82daa63ad0'
-sourceBodyHash: 'sha256:e00cdf61ff38750d'
-translatedAt: '2026-12-16T08:58:35.675407+00:00'
+sourceCommitSha: '4c754912f1'
+sourceContentHash: 'sha256:b2f73125db26b1fa'
+sourceBodyHash: 'sha256:a6ab79059ee4ef53'
+translatedAt: '2026-12-25T03:23:51.195884+00:00'
 ---
 
 # PTT PTT: Alun-alun Publik Paling Gigih di Taiwan
@@ -44,13 +49,14 @@ Pada Januari 1997, PTT hanya memiliki 581 pengguna terdaftar[^3]. Namun, seiring
 
 ---
 
-## 推 (Tui), 噓 (Xu), →: Sistem Evaluasi yang Unik
+## 推, 噓, →: Sebuah Sistem Penilaian yang Unik
 
-Desain PTT yang paling ikonik adalah sistem "tui-xu" (推噓文). Setiap pengguna dapat memberikan tiga jenis respons terhadap sebuah artikel: "推" (positif, ditampilkan dengan warna merah), "噓" (negatif, ditampilkan dengan warna biru), dan "→" (netral, panah abu-abu). Respons ini akan langsung ditampilkan di bawah artikel, membentuk evaluasi massa secara real-time.
+Desain PTT yang paling ikonik adalah sistem "tui-xu-wen" (postingan dengan dorongan/hujatan). Setiap pengguna dapat memberikan tiga jenis respons terhadap sebuah artikel: 「推」(tui - positif, ditampilkan dalam warna putih), 「噓」(xu - negatif, ditampilkan dalam warna merah), dan 「→」(netral, panah merah)[^9][^10]. Respons _tui_ dan _xu_ akan langsung ditampilkan di bawah artikel, membentuk penilaian massa secara real-time.
 
-Sistem ini adalah salah satu implementasi awal BBS berbahasa Mandarin, muncul lebih awal daripada sistem upvote/downvote di Reddit. Berbeda dengan Reddit, respons "tui" dan "xu" di PTT menyertakan ID pengguna; semua orang dapat melihat siapa yang memberikan respons negatif, dan jika Anda salah memberikan "xu", Anda akan terkena "anti-xu". Sistem anonimitas terbatas ini membuat proses evaluasi itu sendiri menjadi ruang diskusi tambahan—terkadang komentar dalam postingan lebih menarik daripada isi artikelnya sendiri.
+![Tampilan teks latar hitam PTT, deretan komentar yang menampilkan "tui" atau panah, ID akun, pesan, dan waktu secara berurutan](/article-images/technology/ptt-push-comments-example-2012.webp)
+_Tampilan komentar PTT, para netizen mengantre untuk meninggalkan kalimat dengan pola yang sama. Photo: [Pingveno.huang / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PTT「推齊」.png), Public domain_
 
----
+Sistem ini merupakan salah satu implementasi awal pada BBS berbahasa Mandarin, muncul lebih awal daripada sistem _upvote/downvote_ di Reddit. Berbeda dengan Reddit, sistem _tui-xu_ di PTT menyertakan ID pengguna; apa pun yang Anda hujat (_xu_) dapat dilihat oleh semua orang, dan jika Anda salah menghujat, Anda akan terkena "hujatan balik" (_fan-xu_). Sistem berbasis nama ini membuat tindakan memberikan _tui_ atau _xu_ itu sendiri menjadi ruang diskusi tambahan—terkadang, komentar-komentarnya jauh lebih menarik daripada isi artikel utamanya.
 
 ## Papan Gossiping: Termometer Opini Publik Taiwan Kontemporer
 
@@ -112,18 +118,22 @@ Ethan Tu meninggalkan Microsoft pada tahun 2017 untuk kembali ke Taiwan dan mend
 
 ## Referensi
 
-[^1]: [PTT — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — Ringkasan Wikipedia bahasa Mandarin mengenai latar belakang pendirian, sejarah perkembangan, dan sistem manajemen situs PTT.
+[^1]: [Ptttt — Wikipedia](https://zh.wikipedia.org/zh-tw/%E6%89%B9%E8%B8%A2%E8%B8%A2) — Ringkasan Wikipedia bahasa Mandarin mengenai latar belakang pendirian, sejarah perkembangan, dan sistem manajemen PTT
 
-[^2]: [Pendirian PTT — PTT Xiangmin Encyclopedia](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — Xiangmin Encyclopedia mencatat asal-usul pendirian PTT serta prinsip otonomi mahasiswa dan operasi nirlaba.
+[^2]: [Pendirian PTT — Ensiklopedia Warga PTT](https://pttpedia.fandom.com/zh/wiki/PTT%E7%9A%84%E6%88%90%E7%AB%8B) — Ensiklopedia Warga mencatat asal-usul pendirian PTT serta prinsip otonomi mahasiswa dan operasional nirlaba
 
-[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — Wikipedia bahasa Inggris memuat data manajemen situs seperti jumlah pengguna terdaftar awal PTT dan arsitektur teknisnya.
+[^3]: [PTT Bulletin Board System — Wikipedia](https://en.wikipedia.org/wiki/PTT_Bulletin_Board_System) — Wikipedia bahasa Inggris memuat data manajemen stasiun seperti jumlah pengguna terdaftar awal PTT dan arsitektur teknisnya
 
-[^4]: [Papan Gossiping (八卦板) — PTT Xiangmin Encyclopedia](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — Catatan Xiangmin Encyclopedia mengenai proses pendirian papan Gossiping dan budaya papannya.
+[^4]: [Papan Gossiping (Gossip) — Ensiklopedia Warga PTT](<https://pttpedia.fandom.com/zh/wiki/Gossiping%E6%9D%BF_(%E5%85%AB%E5%8D%A6%E6%9D%BF)>) — Entri dalam Ensiklopedia Warga mengenai proses pembentukan papan Gossip dan budaya papan tersebut
 
-[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — Artikel khusus dalam edisi bahasa Inggris Taiwan Panorama yang memperkenalkan pembentukan dan pengaruh budaya xiangmin PTT.
+[^5]: [PTT's Legendary "Villager Culture" — Taiwan Panorama](https://www.taiwan-panorama.com/en/Articles/Details?Guid=10c09fef-775f-4745-8971-4b1f8c7c726d&CatId=7) — Artikel khusus dalam edisi bahasa Inggris majalah Taiwan Panorama yang memperkenalkan pembentukan dan pengaruh budaya warga PTT
 
-[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — Laporan Taipei Times dalam bahasa Inggris mengenai keputusan PTT menangguhkan peninjauan akun baru akibat insiden berita palsu.
+[^6]: [PTT refuses new users after fake news incident — Taipei Times (2018)](https://www.taipeitimes.com/News/taiwan/archives/2018/09/17/2003700586) — Laporan Taipei Times dalam bahasa Inggris mengenai keputusan PTT untuk menangguhkan peninjauan akun baru akibat insiden berita palsu
 
-[^7]: [Situs Resmi PTT PTT Bulletin Board System](https://www.ptt.cc/) — Situs resmi PTT, mengakumulasi puluhan ribu papan dan basis data artikel selama tiga puluh tahun.
+[^7]: [Situs Resmi PTT Bulletin Board System](https://www.ptt.cc/) — Situs resmi PTT, yang mengumpulkan puluhan ribu papan diskusi dan basis data artikel selama tiga puluh tahun
 
-[^8]: [Taiwan AI Labs](https://ailabs.tw/) — Situs resmi lembaga penelitian AI yang didirikan oleh Ethan Tu setelah meninggalkan Microsoft dan kembali ke Taiwan pada tahun 2017.
+[^8]: [Taiwan AI Labs](https://ailabs.tw/) — Situs resmi lembaga penelitian AI yang didirikan oleh Du Yi-chin setelah meninggalkan Microsoft dan kembali ke Taiwan pada tahun 2017
+
+[^9]: [Merah itu Jelas — Ensiklopedia Warga PTT (Pikoblog)](https://pttpedia.pixnet.net/blog/post/13586555) — Menjelaskan bahwa dalam sistem komentar, "komentar positif berwarna putih, dan komentar negatif berwarna merah"
+
+[^10]: [Kode Sumber pttbbs comments.c — GitHub](https://github.com/ptt/pttbbs/blob/master/mbbsd/comments.c) — Kode program yang dibuka oleh pihak PTT, di mana gaya "klasik menonjol" mengatur "推" (positif) menjadi putih terang dan "→" (netral) menjadi merah terang
