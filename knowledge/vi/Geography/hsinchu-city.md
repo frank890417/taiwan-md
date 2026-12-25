@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ Cục Tam Thủy ban đầu không ở đây. Cục Tam Thủy được tách ra
 96 năm sau, vào năm thứ bảy đời Đạo Quang (1827), các sĩ tử như Trịnh Dụng Tích đã đề xuất cải tạo thành gạch. Sau khi được chấp thuận, công trình bắt đầu vào năm 1828 và hoàn thành vào mùa thu năm 1829. Thành có chu vi 860 trượng (khoảng 2.752 km), cao 1 trượng 5 xích (khoảng 4.8m) [^2]. Bốn cổng thành được đặt tên là "Nghênh Hy", "Dập Sảng", "Ca Huân" và "Củng Thần". Toàn bộ công trình tiêu tốn khoảng 147.498 lượng bạc.
 
 ![Môn Nghênh Hy, Thành Đông Tân Trúc, tháp thành được xây dựng khi thành gạch hoàn thành vào năm thứ chín đời Đạo Quang (1829), chỉ còn lại Môn Đông này sau khi người Nhật phá hủy ba cổng và tường thành khác trong quá trình cải tạo đường phố đô thị năm 1902. Hiện là di tích quốc gia.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Môn Nghênh Hy, Thành Đông Tân Trúc. Ảnh: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+_Môn Nghênh Hy, Thành Đông Tân Trúc. Ảnh: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 Vào năm thứ ba mười lăm đời Minh Trị (1902), người Nhật đã thực hiện cải tạo đường phố đô thị ở Tân Trúc và phá hủy toàn bộ tường thành gạch cùng ba tháp còn lại, "chỉ giữ lại Môn Đông Nghênh Hy" [^2]. Cánh cổng phía Đông này đã đứng vững suốt 197 năm cho đến ngày nay và được chỉ định là di tích quốc gia vào năm 1985. Trong quá trình cải tạo quảng trường Môn Đông vào năm 1999, các cấu trúc đá dưới hào nước đã được phát hiện, đây là tàn tích của một con hào cổ duy nhất trên toàn đảo được xây dựng bằng kỹ thuật truyền thống.
 
@@ -222,7 +223,7 @@ Lần tới khi đến Tân Trúc, đừng chỉ nhìn vào các nhà máy bán 
 
 Bài viết này sử dụng 3 hình ảnh được cấp phép CC BY-SA từ Wikimedia Commons, và hình ảnh chính đã được lưu vào `public/article-images/geography/` để tránh các liên kết nóng đến máy chủ nguồn:
 
-- **Ảnh chính (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Môn Nghênh Hy (Thành Đông), tháp thành được xây dựng khi thành gạch hoàn thành vào năm 1829, cổng duy nhất còn lại sau cải tạo đô thị thời Nhật năm 1902.
+- **Ảnh chính (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Môn Nghênh Hy (Thành Đông), tháp thành được xây dựng khi thành gạch hoàn thành vào năm 1829, cổng duy nhất còn lại sau cải tạo đô thị thời Nhật năm 1902.
 - **Cảnh §1980 Thành công nghệ tam giác**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Nhà máy wafer TSMC Tân Trúc, gắn khu công nghệ này vào chuỗi cung ứng bán dẫn toàn cầu.
 - **Cảnh §Miếu Thành Hoàng 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Quảng trường trước Miếu Thành Hoàng Tân Trúc, ngôi miếu duy nhất trên toàn đảo nhận được tước vị "Đô Thành Hoàng" từ triều đình nhà Thanh.
 

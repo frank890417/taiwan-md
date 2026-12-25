@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ A Intendência de Tamsui não ficava originalmente aqui. A Intendência foi sepa
 96 anos depois, em 1827 (7º ano de Daoguang), o graduado Cheng Yung-hsi (鄭用錫) e outros propuseram ao Governador-Geral de Min-Zhe Sun Erh-chun (孫爾準) a reconstrução em tijolos e pedra. Aprovada, a obra começou em 1828, e no outono de 1829 a muralha de tijolos e pedra foi concluída, com perímetro de 860 jang (cerca de 2752 metros), altura de 1 jang 5 chi (cerca de 4,8 metros)[^2]. As quatro portas chamavam-se respectivamente "Yinghsi" (迎曦), "Yishuang" (挹爽), "Kohsun" (歌薰) e "Kungchen" (拱辰). A cidade inteira custou cerca de 147.498 taéis de prata.
 
 ![Porta Yinghsi, Porta Leste de Chuchien, torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829 (9º ano de Daoguang); em 1902, os japoneses demoliram as outras três portas e a muralha durante a reforma viária urbana, deixando apenas esta porta leste. Hoje é Monumento Nacional.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Porta Yinghsi, Porta Leste de Chuchien. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).\_
+
+_Porta Yinghsi, Porta Leste de Chuchien. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 Em 1902 (35º ano de Meiji), os japoneses implementaram a reforma viária urbana em Hsinchu, demolindo toda a muralha de tijolos e pedra e as outras três torres de porta, "mantendo apenas a Porta Leste Yinghsi"[^2]. Esta porta leste restante resistiu por 197 anos até hoje; em 1985 foi designada Monumento Nacional. Em 1999, durante as obras de embelezamento da praça da Porta Leste, descobriram-se pilares de ponte de pedra da estrutura subterrânea do fosso, o único vestígio de fosso antigo construído com método tradicional em Taiwan.
 
@@ -222,7 +223,7 @@ Na próxima ida a Hsinchu, não fique só no parque olhando fábricas de chips. 
 
 Este artigo usa 3 imagens do Wikimedia Commons licenciadas CC BY-SA, imagem hero em cache em `public/article-images/geography/` para evitar hotlink:
 
-- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Porta Yinghsi (Porta Leste), torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829, única porta remanescente após a reforma viária japonesa de 1902.
+- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Porta Yinghsi (Porta Leste), torre da porta construída quando a cidade de tijolos e pedra foi concluída em 1829, única porta remanescente após a reforma viária japonesa de 1902.
 - **Cena §1980 triângulo da cidade científica**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Fábrica da TSMC em Hsinchu, amarrando este parque à cadeia global de suprimentos de semicondutores.
 - **Cena §Templo do Deus da Cidade 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Praça frontal do Templo do Deus da Cidade Capital de Hsinchu, único templo em Taiwan com posto de Deus da Cidade Capital concedido pela corte Qing.
 

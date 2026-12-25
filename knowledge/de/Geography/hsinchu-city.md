@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ Die Taiwan-Marineverwaltung war ursprünglich nicht hier. Die Taiwan-Marineverwa
 96 Jahre später, im Jahr Daojiang 7 (1827), schlug Zheng Yongxi (鄭用錫) und andere Befürworter vor, die Stadt mit Ziegeln zu erbauen. Nach Genehmigung begann der Bau im Jahr 1828, und im Herbst 1829 wurde die Ziegelstadt fertiggestellt, mit einem Umfang von 860 Zhang (ca. 2752 Meter) und einer Höhe von 1 Zhang 5 Chi (ca. 4,8 Meter) [^2]. Die vier Stadttore wurden „Yingxi“, „Yishuang“, „Gaochun“ und „Gongchen“ genannt. Der gesamte Bau kostete etwa 147.498 Silbertael.
 
 ![Eingangstor Yingxi von Zhuxian, Osttor der Ziegelstadt Hsinchu, Stadtmauer aus dem Jahr Daojiang 9 (1829), die nach Fertigstellung erbaut wurde; im Jahr 1902 durch japanische Straßenreformen wurden die anderen drei Tore und Mauern abgerissen, sodass nur dieses Osttor übrig blieb. Heute ist es ein staatliches Kulturerbe.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Eingangstor Yingxi, Osttor der Ziegelstadt Hsinchu. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).\_
+
+_Eingangstor Yingxi, Osttor der Ziegelstadt Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 Im Jahr Meiji 35 (1902) führten die Japaner in Zhuxian eine Straßenreform durch und rissen die Ziegelmauern und die anderen drei Stadttore ab; „nur das Osttor Yingxi-Men wurde erhalten“ [^2]. Dieses verbliebene Osttor stand 197 Jahre bis heute und wurde 1985 als staatliches Kulturerbe ausgewiesen. Bei der Verschönerung des Platzes am Osttor im Jahr 1999 wurden unter dem Wassergraben Steinpfeiler gefunden, die das einzige erhaltene antike Wassergrabensystem darstellen, das nach traditionellen Methoden gebaut wurde.
 
@@ -222,7 +223,7 @@ Wenn Sie das nächste Mal nach Hsinchu kommen, schauen Sie nicht nur in den Park
 
 Dieser Text verwendet 3 Bilder mit CC BY-SA Lizenz von Wikimedia Commons. Das Hero-Bild wird in `public/article-images/geography/` gecacht, um Hotlinking zu vermeiden:
 
-- **Hero (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Yingxi-Men (Osttor der Ziegelstadt), das bei der Fertigstellung der Ziegelstadt im Jahr 1829 erbaut wurde und das einzige erhaltene Stadttor nach der japanischen Straßenreform von 1902 ist.
+- **Hero (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingxi-Men (Osttor der Ziegelstadt), das bei der Fertigstellung der Ziegelstadt im Jahr 1829 erbaut wurde und das einzige erhaltene Stadttor nach der japanischen Straßenreform von 1902 ist.
 - **Szene §1980 Wissenschaftsstadt Dreieck**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Waferfabrik von TSMC in Hsinchu Science Park, die diesen Park mit der globalen Halbleiterlieferkette verbindet.
 - **Szene §Stadtgods-Tempel 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Platz vor dem Stadtgods-Tempel von Hsinchu, der einzige Tempel auf Taiwan mit dem Titel „Stadtgods“, verliehen vom Qing-Hof.
 

@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ Le bureau de Tamsui n'était pas initialement situé ici. Il fut détaché du co
 96 ans plus tard, en 1827, des érudits comme Zheng Yongxi proposèrent au gouverneur Sun Erzhun de reconstruire une citadelle en briques et pierres. Les travaux débutèrent en 1828 pour s'achever à l'automne 1829. La nouvelle enceinte mesurait environ 2 752 mètres de circonférence avec des murs de 4,8 mètres de haut[^2]. Les quatre portes furent nommées Yingxi, Yishuang, Jiaxun et Gongchen. La construction coûta environ 147 498 taels d'argent.
 
 ![La porte Yingxi de la citadelle de Zhùqiàn, porte est de Hsinchu. Cette tour fut construite lors de l'achèvement de la citadelle en briques et pierres en 1829. En 1902, les Japonais démolirent les trois autres portes et les remparts lors de la restructuration urbaine, ne laissant que cette porte est. Elle est aujourd'hui classée monument historique national.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_La porte Yingxi, porte est de Hsinchu. Photo : Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG.\_
+
+_La porte Yingxi, porte est de Hsinchu. Photo : Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 En 1902 (Meiji 35), les Japonais appliquèrent une réforme urbaine à Hsinchu, démolissant l'enceinte et les trois autres portes, « ne conservant que la porte est, Yingxi »[^2]. Cette porte a résisté pendant 197 ans jusqu'à aujourd'hui et fut classée monument historique en 1985. Lors de l'aménagement de la place de la porte est en 1999, des piliers en pierre du fossé ont été découverts, constituant les seules vestiges de fossé traditionnel encore visibles à Taïwan.
 
@@ -202,7 +203,7 @@ La prochaine fois que vous visiterez Hsinchu, ne regardez pas seulement les usin
 
 Cet article utilise 3 images sous licence CC BY-SA de Wikimedia Commons :
 
-- **Hero** : [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — La porte Yingxi, seule porte conservée après la réforme urbaine de 1902.
+- **Hero** : [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — La porte Yingxi, seule porte conservée après la réforme urbaine de 1902.
 - **Scène TSMC** : [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Usine de wafers de TSMC.
 - **Scène Temple** : [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Place devant le Temple de la Divinité de la Ville.
 

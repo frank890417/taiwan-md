@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ translatedAt: '2026-12-24T00:28:51.191064+00:00'
 بعد 96 عامًا، في عام 1827 (العام السابع من عهد دا قوانغ)، اقترح تشنغ يونغ شي (鄭用錫) وآخرون على الحاكم العام مين-تشي-تشو سون إير جون (孫爾準) إعادة بناء المدينة بسور من الطوب والحجر. وبعد الموافقة، بدأ العمل في عام 1828، واكتمل السور الحجري في خريف عام 1829، حيث بلغ محيطه 860 تشانغ (حوالي 2752 مترًا)، وارتفاع جدرانه تشانغ واحد و5 تشي (حوالي 4.8 متر) [^2]. سُميت البوابات الأربع بـ "يينغ شي"، و"يي شوانغ"، و"غي شون"، و"غونغ تشن". وقد كلف بناء المدينة حوالي 147,498 لِيانغ من الفضة.
 
 ![بوابة يينغ شي في مدينة جو تشيان، بوابة هسينتشو الشرقية؛ هذا هو البرج الذي بُني عند اكتمال السور الحجري في عام 1829 (العام التاسع من عهد دا قوانغ). في عام 1902، قام اليابانيون بهدم البوابات الثلاث الأخرى والأسوار أثناء إصلاح الشوارع الحضرية، ولم يتركوا سوى هذه البوابة الشرقية. وهي الآن معلم تاريخي وطني.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_بوابة يينغ شي، بوابة هسينتشو الشرقية. Photo: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+_بوابة يينغ شي، بوابة هسينتشو الشرقية. Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 في عام 1902 (العام الخامس والثلاثون من عصر ميجي)، نفذ اليابانيون إصلاحات حضرية في هسينتشو، حيث هدموا جميع الأسوار الحجرية وأبراج البوابات الثلاث الأخرى، "ولم يتبق سوى بوابة يينغ شي الشرقية" [^2]. صمدت هذه البوابة المتبقية لمدة 197 عامًا حتى يومنا هذا، وتم تحديدها كمعلم تاريخي وطني في عام 1985. وفي عام 1999، خلال مشروع تجميل ساحة البوابة الشرقية، تم اكتشاف دعامات حجرية تحت الخندق المائي، وهي الهياكل الوحيدة المتبقية من الخنادق القديمة المبنية وفقًا للطرق التقليدية في تايوان.
 
@@ -222,7 +223,7 @@ _معبد هسينتشو دو تشنغ هوانغ. Photo: Wikimedia Commons cont
 
 استخدم هذا المقال 3 صور مرخصة بموجب CC BY-SA من Wikimedia Commons، وتم تخزين الصورة الرئيسية (Hero) في `public/article-images/geography/` لتجنب الضغط على خوادم المصدر:
 
-- **الصورة الرئيسية (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — بوابة يينغ شي (البوابة الشرقية)، البرج الذي بُني عند اكتمال السور الحجري عام 1829، وهي البوابة الوحيدة المتبقية بعد الإصلاحات الحضرية في العهد الياباني.
+- **الصورة الرئيسية (Frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — بوابة يينغ شي (البوابة الشرقية)، البرج الذي بُني عند اكتمال السور الحجري عام 1829، وهي البوابة الوحيدة المتبقية بعد الإصلاحات الحضرية في العهد الياباني.
 - **مشهد §1980 مثلث المدينة العلمية**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — مصنع رقائق TSMC في هسينتشو، الذي ربط هذه المنطقة بسلسلة توريد أشباه الموصلات العالمية.
 - **مشهد §معبد تشنغ هوانغ 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — الساحة أمام معبد هسينتشو دو تشنغ هوانغ، المعبد الوحيد في تايوان الذي نال رتبة "دو تشنغ هوانغ".
 

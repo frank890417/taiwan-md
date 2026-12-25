@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ Kantor Tamsui sebenarnya tidak berada di sini sejak awal. Kantor Tamsui dipisahk
 96 tahun kemudian, pada tahun ke-7 Kaisar Daoguang (1827), cendekiawan Zheng Yongxi dan lainnya mengusulkan kepada Gubernur Fujian-Zhejiang, Sun Erzhun, untuk membangun kembali kota dengan bata dan batu. Setelah disetujui, pembangunan dimulai pada 1828, dan tembok bata-batu selesai pada musim gugur 1829 dengan keliling 860 zhang atau sekitar 2752 meter, serta tinggi tembok 1 zhang 5 chi atau sekitar 4,8 meter[^2]. Empat gerbang kota masing-masing bernama "Yingxi", "Yishuang", "Jiaoxun", dan "Gongchen". Seluruh pembangunan kota ini menghabiskan biaya sekitar 147.498 tael perak.
 
 ![Gerbang Yingxi, Benteng Timur Hsinchu. Menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada tahun ke-9 Kaisar Daoguang (1829). Pada tahun 1902, orang Jepang meruntuhkan tiga gerbang lainnya dan tembok kota karena reformasi jalan perkotaan, hanya menyisakan gerbang timur ini. Sekarang merupakan monumen nasional.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Gerbang Yingxi, Benteng Timur Hsinchu. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+_Gerbang Yingxi, Benteng Timur Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 Pada tahun 1902 (tahun ke-35 era Meiji), orang Jepang menerapkan reformasi jalan perkotaan di Hsinchu, meruntuhkan seluruh tembok bata-batu dan tiga menara gerbang lainnya, "hanya menyisakan Gerbang Yingxi di timur"[^2]. Sisa gerbang timur ini telah bertahan selama 197 tahun hingga hari ini, dan ditetapkan sebagai monumen nasional pada tahun 1985. Dalam proyek beautifikasi alun-alun gerbang timur pada tahun 1999, ditemukan pilar batu struktur bawah tanah parit pertahanan, yang merupakan satu-satunya sisa struktur parit kuno di Taiwan yang dibangun dengan metode tradisional.
 
@@ -222,7 +223,7 @@ Lain kali Anda ke Hsinchu, jangan hanya melihat pabrik chip di dalam taman sains
 
 Artikel ini menggunakan 3 gambar berlisensi Wikimedia Commons CC BY-SA, gambar utama disimpan di `public/article-images/geography/` untuk menghindari beban pada server sumber:
 
-- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Gerbang Yingxi (Gerbang Timur), menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada 1829, satu-satunya gerbang yang tersisa setelah reformasi kota masa penjajahan Jepang tahun 1902.
+- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Gerbang Yingxi (Gerbang Timur), menara gerbang yang dibangun saat penyelesaian benteng bata-batu pada 1829, satu-satunya gerbang yang tersisa setelah reformasi kota masa penjajahan Jepang tahun 1902.
 - **Scene §1980 Kota Sains**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Pabrik wafer TSMC di Hsinchu, yang mengikat taman ini ke dalam rantai pasok semikonduktor global.
 - **Scene §Kuil Cheng Huang 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Alun-alun di depan Kuil Hsinchu Du Cheng Huang, satu-satunya kuil di Taiwan yang menerima gelar "Du Cheng Huang" dari istana Qing.
 

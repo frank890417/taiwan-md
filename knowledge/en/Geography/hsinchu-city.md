@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ The Tamsui Hall was not originally located here. Established in 1723 (the first 
 96 years later, in 1827 (the 7th year of the Daoguang reign), Jinshi Zheng Yongxi and others proposed to Governor-General Sun Erzhun of Fujian and Zhejiang the construction of a brick-and-stone city. After approval, construction began in 1828, and the brick-and-stone walls were completed in the autumn of 1829, with a circumference of 860 zhang (approximately 2,752 meters) and a wall height of 1 zhang 5 chi (approximately 4.8 meters)[^2]. The four city gates were named "Yingxi" (Welcoming the Dawn), "Yishuang" (Embracing the Cool Breeze), "Gexun" (Singing of the Warm Breeze), and "Gongchen" (Arching to the Emperor). The entire city cost approximately 147,498 taels of silver.
 
 ![Zhujian City's Yingxi Gate, Hsinchu's East Gate. The gate tower was built in 1829 when the brick-and-stone city was completed. In 1902, the Japanese demolished the other three gates and the city walls due to urban street rectification, leaving only this East Gate. It is now a National Monument.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Yingxi Gate, Hsinchu East Gate. Photo: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+_Yingxi Gate, Hsinchu East Gate. Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 In 1902 (the 35th year of the Meiji era), the Japanese implemented urban street rectification in Hsinchu, demolishing the brick-and-stone walls and the other three gate towers, "leaving only the East Gate, Yingxi Gate"[^2]. This remaining East Gate stood for 197 years until today, being designated a National Monument in 1985. During the 1999 East Gate Square beautification project, stone piers of an underground moat structure were discovered, representing the only remaining ancient moat structure in Taiwan constructed using traditional methods.
 
@@ -222,7 +223,7 @@ Next time you visit Hsinchu, don't just look at the chip fabs inside the park. T
 
 This article uses 3 Wikimedia Commons CC BY-SA-licensed images:
 
-- **Hero (frontmatter + §1733):** [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (CC BY-SA 4.0) — Yingximen (East Gate), the gate tower built in 1829 when the Daoguang-era brick-and-stone city was completed; the only surviving gate after the Japanese urban realignment of 1902.
+- **Hero (frontmatter + §1733):** [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Yingximen (East Gate), the gate tower built in 1829 when the Daoguang-era brick-and-stone city was completed; the only surviving gate after the Japanese urban realignment of 1902.
 - **Scene §1980 Science City Triangle:** [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — TSMC Hsinchu wafer fab, binding this park into the global semiconductor supply chain.
 - **Scene §City God Temple 1748:** [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — The plaza in front of the Hsinchu Metropolitan City God Temple, the only temple in Taiwan to receive the Qing court's official "Metropolitan City God" designation.
 

@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ La oficina de Tamsui no pertenecía originalmente a este lugar. Se separó de la
 96 años después, en 1827 (séptimo año de Daoguang), el erudito Zheng Yongxi (鄭用錫) y otros propusieron al gobernador general de Min-Zhe, Sun Erzhun (孫爾準), la reconstrucción de una muralla de ladrillo y piedra. Tras la aprobación, las obras comenzaron en 1828 y la muralla se completó en el otoño de 1829, con una circunferencia de 860 zhang (aprox. 2752 metros) y una altura de 1 zhang y 5 chi (aprox. 4,8 metros)[^2]. Las cuatro puertas se llamaron Yingxi (迎曦), Yishuang (挹爽), Jiaoxun (歌薰) y Gongchen (拱辰). La construcción costó aproximadamente 147.498 taeles de plata.
 
 ![Puerta Yingxi de la ciudad de Zhūqiàn, puerta este de Hsinchu. Esta torre se construyó cuando se completó la muralla de ladrillo en 1829 (noveno año de Daoguang). En 1902, los japoneses demolieron las otras tres puertas y la muralla durante la reforma urbana, dejando solo esta puerta este. Hoy es un monumento nacional.](/article-images/geography/hsinchu-east-gate-2015.webp)
-_Puerta Yingxi, puerta este de Hsinchu. Foto: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+_Puerta Yingxi, puerta este de Hsinchu. Foto: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 En 1902 (año 35 de la era Meiji), los japoneses implementaron una reforma urbana en Hsinchu, demoliendo toda la muralla de ladrillo y las otras tres puertas, «dejando únicamente la puerta este, Yingxi»[^2]. Esta puerta sobrevivió 197 años hasta hoy y fue designada monumento nacional en 1985. Durante las obras de embellecimiento de la plaza de la puerta este en 1999, se descubrieron los pilares de piedra del foso subterráneo, siendo la única estructura de un antiguo foso construida con métodos tradicionales que se conserva en Taiwán.
 
@@ -222,7 +223,7 @@ La próxima vez que visites Hsinchu, no te limites a ver las fábricas de chips 
 
 Este artículo utiliza 3 imágenes con licencia CC BY-SA de Wikimedia Commons. Las imágenes principales se almacenan en `public/article-images/geography/` para evitar el hotlinking:
 
-- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, CC BY-SA 4.0) — Puerta Yingxi (puerta este), torre construida con la muralla de piedra en 1829, la única puerta que sobrevivió a la reforma urbana japonesa de 1902.
+- **Hero (frontmatter + §1733)**: [Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>) (Jiang, Public domain) — Puerta Yingxi (puerta este), torre construida con la muralla de piedra en 1829, la única puerta que sobrevivió a la reforma urbana japonesa de 1902.
 - **Escena §1980 Parque Científico**: [Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG) (CC BY-SA) — Planta de obleas de TSMC en Hsinchu, vinculando el parque a la cadena global de semiconductores.
 - **Escena §Templo de la Ciudad 1748**: [Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG) (CC BY-SA) — Plaza frente al Templo de la Ciudad de Hsinchu, el único templo con rango imperial "Du Chenghuang".
 

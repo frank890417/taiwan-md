@@ -32,7 +32,7 @@ researchReport: 'reports/research/2026-05/新竹市.md'
 series: '22 縣市系列（batch 4）'
 image: '/article-images/geography/hsinchu-east-gate-2015.webp'
 imageCredit: 'Jiang / Wikimedia Commons'
-imageLicense: 'CC BY-SA 4.0'
+imageLicense: 'Public domain'
 imageSource: 'https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG'
 curation: 'incubating'
 curationReason: 'unverified'
@@ -62,7 +62,8 @@ translatedAt: '2026-11-02T11:53:17.434094+00:00'
 96年後の1827年（道光7年）、進士の鄭用錫らが閩浙総督の孫爾準に磚石城への改築を建議した。許可を得て1828年に着工し、1829年秋に磚石城壁が完成した。周囲860丈（約2,752メートル）、壁の高さ1丈5尺（約4.8メートル）[^2]。四つの城門はそれぞれ「迎曦」「挹爽」「歌薫」「拱辰」と名づけられた。城全体に約14万7,498両の銀が費やされた。
 
 ![竹塹城迎曦門、新竹東門城。1829年（道光9年）に磚石城が完成した際に建てられた城楼。1902年、日本人が都市街道改正によって残る三つの門と城壁を取り壊し、この東門だけが残された。現在は国定古跡。](/article-images/geography/hsinchu-east-gate-2015.webp)
-_迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG).\_
+
+_迎曦門、新竹東門城。Photo: Jiang / Wikimedia Commons, [Public domain](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>).\_
 
 1902年（明治35年）、日本人は新竹で都市街道改正を実施し、磚石城壁と他の三つの城楼をすべて取り壊し、「東門の迎曦門だけが残された」[^2]。残ったこの東門は197年間持ちこたえて今日に至り、1985年に国定古跡に指定された。1999年の東門城広場美化工事では、護城河の地下構造物である石造りの橋脚が発見された。伝統工法で築かれた古い護城河の遺構としては、台湾で現在唯一確認されているものである。
 
@@ -222,7 +223,7 @@ StoryStudioの逐語記録。「**新竹は南東から北西に向かってラ�
 
 本記事ではWikimedia CommonsのCC BY-SAライセンス画像を3枚使用しており、hero画像は出典サーバーへのホットリンクを避けるため`public/article-images/geography/`にキャッシュしている。
 
-- **Hero（frontmatter + §1733）**：[Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>)（Jiang、CC BY-SA 4.0）— 迎曦門（東門城）。1829年、磚石城完成時に建てられた城楼で、1902年の日治時代の都市改正後に唯一残った城門。
+- **Hero（frontmatter + §1733）**：[Hsinchu East Gate (0421).JPG](<https://commons.wikimedia.org/wiki/File:Hsinchu_East_Gate_(0421).JPG>)（Jiang、Public domain）— 迎曦門（東門城）。1829年、磚石城完成時に建てられた城楼で、1902年の日治時代の都市改正後に唯一残った城門。
 - **Scene §1980科学都市トライアングル**：[Tsmc factory hsinchu.JPG](https://commons.wikimedia.org/wiki/File:Tsmc_factory_hsinchu.JPG)（CC BY-SA）— 台積電新竹晶圓工場。この園区を世界の半導体サプライチェーンに組み込んだ。
 - **Scene §城隍廟1748**：[Hsinchu City God Temple 30.JPG](https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple_30.JPG)（CC BY-SA）— 新竹都城隍廟の廟前広場。清廷から「都城隍」の位階を欽賜された台湾唯一の廟。
 
