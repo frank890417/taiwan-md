@@ -27,7 +27,7 @@ sourceBodyHash: 'sha256:c3fe90467aad669d'
 translatedAt: '2026-08-04T15:27:52+08:00'
 ---
 
-À 16h40, des personnes attendent déjà devant le 72, rue Bao'<0xC2>an. L'établissement n'ouvre qu'à 17h00, mais les habitués le savent : arriver tôt permet d'avoir une place ; arriver tard, c'est risquer d'attendre jusqu'au milieu de la nuit. La file s'étire lentement de l'entrée jusqu'au bout de l'allée. Les gens attendent, la tête penchée sur leur téléphone, levant parfois les yeux pour vérifier si la file a avancé — cette file se répète chaque soir, sans interruption depuis soixante-dix ans.
+À 16h40, des personnes attendent déjà devant le 72, rue Bao'an. L'établissement n'ouvre qu'à 17h00, mais les habitués le savent : arriver tôt permet d'avoir une place ; arriver tard, c'est risquer d'attendre jusqu'au milieu de la nuit. La file s'étire lentement de l'entrée jusqu'au bout de l'allée. Les gens attendent, la tête penchée sur leur téléphone, levant parfois les yeux pour vérifier si la file a avancé — cette file se répète chaque soir, sans interruption depuis soixante-dix ans.
 
 Un bol de _pig heart vermicelli_ (vermicelles au cœur de porc) vaut bien deux heures d'attente. Ceux qui y sont allés une fois savent pourquoi.
 

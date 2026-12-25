@@ -44,7 +44,7 @@ The **Blue Star Poetry Society** chose a moderate path. Figures such as Yu Kwang
 
 _Nostalgia is a shallow strait / I am on this side / The mainland is on that side_
 
-The **Genesis Poetry Society** moved toward extreme experimentation. Lo Fu (洛夫), Yi Hsien (<0xE7><0x98>ាង弦), and Zhang Mo (張默) boldly introduced Surrealism, creating works filled with symbolism and metaphor. Lo Fu, often hailed as the "Poetry Demon," shocked the literary world with _Death in the Stone Chamber_, an epic spanning 416 lines exploring death and existence.
+The **Genesis Poetry Society** moved toward extreme experimentation. Lo Fu (洛夫), Yi Hsien (瘂弦), and Zhang Mo (張默) boldly introduced Surrealism, creating works filled with symbolism and metaphor. Lo Fu, often hailed as the "Poetry Demon," shocked the literary world with _Death in the Stone Chamber_, an epic spanning 416 lines exploring death and existence.
 
 ## Seeds of Rebellion: The Nativist Turn of the 1970s
 

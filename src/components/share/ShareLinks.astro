@@ -50,7 +50,7 @@ const platforms: { key: SharePlatform; href: string; label: string }[] = [
   },
 ];
 const btn =
-  'no-external-icon inline-flex h-[34px] w-[34px] cursor-pointer items-center justify-center rounded-full border border-[#d4d4d8] bg-white text-[#1a1a2e] no-underline transition-colors duration-150 hover:border-[#1a1a2e] hover:bg-[#1a1a2e] hover:text-white';
+  'no-external-icon inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-[var(--id-line)] bg-transparent text-[var(--id-ink-1)] no-underline transition-colors duration-150 hover:border-[var(--id-brand)] hover:text-[var(--id-brand)]';
 ---
 
 <div
@@ -104,7 +104,7 @@ const btn =
     <Fragment set:html={iconSvg('share')} />
   </button>
   <span
-    class="share-links-status text-[0.78rem] text-[#006D77]"
+    class="share-links-status text-[0.78rem] text-[var(--id-brand)]"
     aria-live="polite"></span>
 </div>
 

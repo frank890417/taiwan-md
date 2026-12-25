@@ -55,7 +55,7 @@ En 2014, suite à un grave accident de la route dans le district de Huwei (Yunli
 
 ## L'étonnement des médias internationaux
 
-En 202<0xC2>1, la BBC britannique a publié un article sur la culture du Guai Guai à Taïwan, intitulé « Comment les Taïwanais utilisent des friandises vertes comme porte-bonheur ». Le reportage a attiré l'attention internationale, poussant les internautes taïwanais à plaisanter en disant : « Nos secrets d'État ont été découverts » ou « Le secret de notre taux de fiabilité élevé est exposé ».
+En 2021, la BBC britannique a publié un article sur la culture du Guai Guai à Taïwan, intitulé « Comment les Taïwanais utilisent des friandises vertes comme porte-bonheur ». Le reportage a attiré l'attention internationale, poussant les internautes taïwanais à plaisanter en disant : « Nos secrets d'État ont été découverts » ou « Le secret de notre taux de fiabilité élevé est exposé ».
 
 Ce phénomène s'est même étendu au secteur aérien. Chang Kuo-wei, président de la compagnie Starlux Airlines, a placé un paquet de Guai Guai vert dans une salle de réunion pour prier pour la réception sans encombre de nouveaux avions ; la photo est devenue virale sur Internet. Liao Yu-chi s'est même présentée personnellement avec des Guai Guai pour demander une dédicace à Chang Kuo-wei, espérant qu'un jour, un « avion décoré aux couleurs de Guai Guai » voie le jour.
 

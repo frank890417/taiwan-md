@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "wildlife-farmland-green-treefrog",
+    "file": "wildlife-farmland-green-treefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "諸羅樹蛙",
+      "en": "Farmland Green Treefrog"
+    },
+    "description": {
+      "zh-TW": "諸羅樹蛙（Zhangixalus arvalis）在五月夜裡的叫聲，一小串一小串短音接著來。牠是台灣特有種，也是保育類，所以地點只寫到縣市。",
+      "en": "Short bursts of calls from the farmland green treefrog (Zhangixalus arvalis) on a May night. It is endemic to Taiwan and legally protected, so the location is given only by county."
+    },
+    "category": "nature",
+    "tags": ["蛙", "特有種", "保育類"],
+    "county": "雲林縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2022-05-02",
+    "recordedTime": "20:59",
+    "duration": 15.4,
+    "peaks": [
+      11, 36, 25, 9, 29, 49, 41, 22, 8, 7, 8, 8, 52, 56, 55, 79, 75, 9, 11, 10,
+      8, 8, 10, 56, 84, 50, 74, 85, 22, 10, 9, 8, 10, 17, 27, 9, 72, 66, 15, 77,
+      82, 15, 52, 65, 61, 100, 54, 14, 27, 37, 10, 10, 18, 13, 10, 50, 74, 66,
+      39, 25, 10, 28, 32, 43, 58, 58, 17, 51, 48, 10, 15, 16, 30, 36, 33, 27,
+      32, 11, 79, 78, 59, 20, 10, 12, 12, 9, 10, 8, 65, 52, 14, 44, 36, 32, 43,
+      60
+    ],
+    "author": "Chen Jia Hong",
+    "authorUrl": "https://www.inaturalist.org/people/jiahong",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/114663153",
+    "changes": "全長保留；音量提高 16.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/諸羅樹蛙"]
+  },
+  {
+    "id": "wildlife-moltrecht-treefrog",
+    "file": "wildlife-moltrecht-treefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "莫氏樹蛙",
+      "en": "Moltrecht's Treefrog"
+    },
+    "description": {
+      "zh-TW": "莫氏樹蛙（Zhangixalus moltrechti）傍晚的一次完整鳴叫，先是一串細碎的短音，再接幾聲拉長的。台灣特有種。",
+      "en": "One complete call from Moltrecht's treefrog (Zhangixalus moltrechti) at dusk: a run of short notes, then several longer ones. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["蛙", "特有種"],
+    "county": "嘉義縣",
+    "place": "阿里山鄉頂湖",
+    "lat": 23.49,
+    "lng": 120.72,
+    "locationPrecision": "approx",
+    "recordedAt": "2024-07-01",
+    "recordedTime": "18:06",
+    "duration": 5.1,
+    "peaks": [
+      2, 2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 5, 14, 25, 31,
+      43, 52, 62, 79, 81, 84, 83, 90, 76, 62, 86, 94, 100, 13, 75, 96, 96, 56,
+      74, 87, 94, 67, 46, 44, 47, 58, 2, 49, 39, 42, 50, 4, 47, 43, 42, 46, 49,
+      2, 2, 1, 1, 1, 2, 3, 2, 2, 2, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1,
+      1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1
+    ],
+    "author": "Sus scrofa",
+    "authorUrl": "https://www.inaturalist.org/people/sus_scrofa",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/226402959",
+    "changes": "全長保留；音量降低 1.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/特有種"]
+  },
+  {
+    "id": "wildlife-taipei-treefrog",
+    "file": "wildlife-taipei-treefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺北樹蛙",
+      "en": "Taipei Treefrog"
+    },
+    "description": {
+      "zh-TW": "臺北樹蛙（Zhangixalus taipeianus）二月深夜的低鳴。錄音者註記，背景裡還有翡翠樹蛙。兩種都是台灣特有種，也都是保育類，地點只寫到縣市。",
+      "en": "Low calls from the Taipei treefrog (Zhangixalus taipeianus) late on a February night. The recordist notes that emerald treefrogs can be heard behind it. Both are endemic to Taiwan and protected, so only the county is given."
+    },
+    "category": "nature",
+    "tags": ["蛙", "特有種", "保育類"],
+    "county": "宜蘭縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2023-02-18",
+    "recordedTime": "22:58",
+    "duration": 17.3,
+    "peaks": [
+      12, 8, 8, 8, 10, 8, 10, 9, 13, 11, 14, 15, 14, 12, 12, 17, 26, 17, 17, 25,
+      16, 17, 23, 26, 34, 18, 16, 16, 14, 18, 24, 26, 45, 53, 48, 58, 52, 61,
+      48, 50, 37, 32, 13, 13, 16, 13, 9, 9, 16, 13, 16, 12, 10, 13, 11, 10, 14,
+      13, 10, 13, 20, 20, 19, 12, 11, 20, 31, 40, 100, 31, 25, 26, 19, 25, 14,
+      16, 17, 16, 16, 16, 16, 17, 20, 16, 15, 14, 14, 11, 23, 10, 12, 12, 10,
+      10, 11, 17
+    ],
+    "author": "呂一起(Lu i-chi)",
+    "authorUrl": "https://www.inaturalist.org/people/pchi45",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/149462870",
+    "changes": "全長保留；音量提高 22.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-emerald-treefrog",
+    "file": "wildlife-emerald-treefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "翡翠樹蛙",
+      "en": "Emerald Treefrog"
+    },
+    "description": {
+      "zh-TW": "翡翠樹蛙（Zhangixalus prasinatus）的短促叫聲，上方鋪著一整片蟲鳴。台灣特有種、保育類，地點只寫到縣市。",
+      "en": "Brief calls from the emerald treefrog (Zhangixalus prasinatus) under a steady layer of insects. Endemic to Taiwan and protected, so only the city is given."
+    },
+    "category": "nature",
+    "tags": ["蛙", "特有種", "保育類"],
+    "county": "新北市",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2023-10-23",
+    "recordedTime": "19:31",
+    "duration": 30.4,
+    "peaks": [
+      26, 25, 21, 20, 20, 16, 22, 19, 18, 45, 100, 17, 18, 31, 21, 21, 18, 24,
+      22, 20, 18, 53, 19, 29, 25, 19, 18, 29, 17, 38, 21, 25, 21, 29, 18, 19,
+      18, 20, 23, 55, 19, 24, 38, 19, 19, 25, 19, 19, 24, 20, 23, 20, 23, 22,
+      20, 16, 24, 20, 64, 18, 20, 20, 17, 24, 19, 32, 18, 17, 22, 24, 21, 23,
+      86, 18, 21, 23, 17, 26, 18, 19, 20, 27, 21, 21, 38, 70, 18, 17, 74, 21,
+      18, 23, 25, 24, 21, 22
+    ],
+    "author": "Cheng-Te Hsu",
+    "authorUrl": "https://www.inaturalist.org/people/chengte",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/188649484",
+    "changes": "全長保留；音量提高 14.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-guenthers-frog",
+    "file": "wildlife-guenthers-frog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "沼蛙（貢德氏赤蛙）",
+      "en": "Günther's Frog"
+    },
+    "description": {
+      "zh-TW": "沼蛙（Hylarana guentheri）又叫貢德氏赤蛙，叫聲像狗吠，一聲一聲隔得很開。這段錄在白天。",
+      "en": "Günther's frog (Hylarana guentheri) barks like a small dog, one well-spaced note at a time. This was recorded in the morning."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "彰化縣",
+    "place": "彰化市卦山里",
+    "lat": 24.08,
+    "lng": 120.55,
+    "locationPrecision": "approx",
+    "recordedAt": "2023-05-28",
+    "recordedTime": "09:32",
+    "duration": 16.1,
+    "peaks": [
+      4, 7, 13, 42, 11, 9, 9, 6, 9, 10, 9, 44, 15, 14, 12, 11, 9, 12, 12, 10,
+      16, 92, 19, 12, 8, 10, 9, 9, 100, 28, 8, 11, 9, 8, 9, 9, 70, 78, 12, 7, 8,
+      8, 9, 6, 9, 7, 7, 12, 64, 17, 32, 11, 9, 8, 7, 8, 13, 10, 6, 11, 9, 13,
+      11, 7, 8, 11, 7, 85, 34, 9, 8, 6, 9, 9, 78, 27, 10, 12, 10, 10, 22, 10,
+      10, 11, 11, 9, 12, 10, 11, 7, 10, 12, 11, 8, 28, 62
+    ],
+    "author": "曾唐鋒",
+    "authorUrl": "https://www.inaturalist.org/people/naturalist28001",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/164119679",
+    "changes": "全長保留；音量提高 7.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-ornate-ricefrog",
+    "file": "wildlife-ornate-ricefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "小雨蛙",
+      "en": "Ornate Narrow-mouthed Frog"
+    },
+    "description": {
+      "zh-TW": "小雨蛙（Microhyla fissipes）在三月夜裡合唱，聲音連成一片，幾乎沒有空隙。",
+      "en": "A March night chorus of ornate narrow-mouthed frogs (Microhyla fissipes), so dense it leaves almost no gaps."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "花蓮縣",
+    "place": "玉里鎮春日里",
+    "lat": 23.4504,
+    "lng": 121.4004,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-03-24",
+    "recordedTime": "20:24",
+    "duration": 31.9,
+    "peaks": [
+      91, 70, 71, 56, 69, 63, 61, 56, 86, 58, 61, 68, 80, 77, 66, 67, 62, 75,
+      68, 82, 83, 70, 56, 73, 45, 73, 66, 73, 61, 55, 69, 49, 72, 62, 63, 64,
+      52, 62, 60, 64, 74, 58, 64, 60, 67, 58, 64, 65, 67, 48, 65, 61, 57, 67,
+      55, 68, 62, 61, 72, 56, 63, 73, 59, 68, 55, 64, 43, 79, 71, 65, 49, 58,
+      63, 76, 56, 63, 60, 83, 73, 64, 52, 75, 61, 81, 78, 64, 72, 75, 80, 78,
+      86, 79, 100, 85, 76, 78
+    ],
+    "author": "Yung-Lun Lin",
+    "authorUrl": "https://www.inaturalist.org/people/yunglunlin",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/152128369",
+    "changes": "取原錄音第 0.4–32.3 秒；音量提高 7.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-banded-bullfrog",
+    "file": "wildlife-banded-bullfrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "花狹口蛙",
+      "en": "Banded Bullfrog"
+    },
+    "description": {
+      "zh-TW": "花狹口蛙（Kaloula pulchra）低沉拉長的叫聲。錄音者寫，牠在下水道裡。這是外來種。",
+      "en": "The long, low call of a banded bullfrog (Kaloula pulchra), an introduced species. The recordist found it in a sewer."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "嘉義市",
+    "place": "東區",
+    "lat": 23.4718,
+    "lng": 120.4873,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-04-20",
+    "recordedTime": "15:20",
+    "duration": 10.0,
+    "peaks": [
+      26, 45, 56, 82, 65, 14, 7, 7, 7, 7, 6, 7, 6, 7, 6, 5, 5, 22, 45, 67, 79,
+      92, 72, 94, 85, 69, 8, 5, 5, 5, 6, 5, 7, 7, 6, 7, 5, 5, 37, 76, 99, 98,
+      99, 99, 98, 100, 76, 58, 34, 8, 5, 6, 4, 5, 7, 5, 4, 25, 52, 84, 82, 85,
+      87, 92, 79, 66, 27, 9, 6, 6, 5, 6, 6, 6, 6, 8, 6, 7, 6, 6, 6, 27, 61, 89,
+      88, 85, 82, 83, 86, 70, 13, 6, 6, 7, 5, 7
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/155714693",
+    "changes": "全長保留；音量降低 4.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-paddy-frog",
+    "file": "wildlife-paddy-frog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "澤蛙",
+      "en": "Paddy Frog"
+    },
+    "description": {
+      "zh-TW": "澤蛙（Fejervarya limnocharis）三月晚上的連續鳴叫，水田與溝邊很常聽到。",
+      "en": "Continuous calling from paddy frogs (Fejervarya limnocharis) on a March evening, a familiar sound around rice fields and ditches."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "南投縣",
+    "place": "草屯鎮中原里",
+    "lat": 23.9869,
+    "lng": 120.7153,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-03-20",
+    "recordedTime": "20:11",
+    "duration": 15.6,
+    "peaks": [
+      24, 60, 60, 96, 52, 100, 71, 69, 56, 62, 90, 65, 92, 54, 69, 49, 66, 55,
+      65, 95, 70, 62, 74, 80, 68, 59, 61, 61, 86, 65, 89, 71, 66, 50, 65, 79,
+      59, 49, 45, 64, 92, 70, 77, 74, 65, 74, 56, 64, 59, 66, 57, 55, 54, 66,
+      53, 80, 58, 51, 48, 62, 50, 59, 49, 57, 54, 42, 49, 43, 55, 72, 59, 62,
+      62, 58, 57, 91, 64, 70, 68, 67, 58, 81, 62, 73, 60, 68, 78, 68, 48, 81,
+      65, 72, 69, 63, 43, 13
+    ],
+    "author": "Yung-Lun Lin",
+    "authorUrl": "https://www.inaturalist.org/people/yunglunlin",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/151720806",
+    "changes": "取原錄音第 0.4–16.0 秒；音量提高 18.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-olive-frog",
+    "file": "wildlife-olive-frog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "腹斑蛙",
+      "en": "Olive Frog"
+    },
+    "description": {
+      "zh-TW": "集集一處小水池，腹斑蛙（Nidirana adenopleura）連著幾聲一組地叫。錄音者註記，池裡同時有好幾種蛙。",
+      "en": "Olive frogs (Nidirana adenopleura) call in groups of quick notes from a small pond in Jiji. The recordist notes several frog species in the same pond."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "南投縣",
+    "place": "集集鎮，生物多樣性研究所",
+    "lat": 23.8282,
+    "lng": 120.8014,
+    "locationPrecision": "exact",
+    "recordedAt": "2018-05-14",
+    "recordedTime": null,
+    "duration": 41.5,
+    "peaks": [
+      2, 10, 2, 3, 17, 3, 89, 96, 69, 17, 28, 20, 41, 21, 2, 2, 3, 26, 11, 18,
+      16, 27, 6, 80, 85, 19, 28, 36, 32, 36, 48, 42, 1, 32, 25, 46, 44, 67, 96,
+      92, 47, 45, 47, 38, 48, 47, 87, 85, 53, 48, 45, 42, 36, 45, 51, 45, 36,
+      100, 88, 94, 29, 2, 3, 23, 13, 17, 21, 13, 13, 88, 84, 68, 48, 27, 3, 24,
+      28, 4, 18, 66, 98, 97, 62, 3, 19, 6, 12, 10, 42, 25, 2, 81, 91, 65, 21, 3
+    ],
+    "author": "Lin Scott",
+    "authorUrl": "https://www.inaturalist.org/people/linscott",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/12446449",
+    "changes": "取原錄音第 0–41.5 秒；音量提高 6.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-brauers-treefrog",
+    "file": "wildlife-brauers-treefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "布氏樹蛙",
+      "en": "Brauer's Treefrog"
+    },
+    "description": {
+      "zh-TW": "布氏樹蛙（Polypedates braueri）傍晚的叫聲，像快速敲擊的「答答答」。",
+      "en": "Brauer's treefrog (Polypedates braueri) at dusk, a rapid tapping sound."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "花蓮縣",
+    "place": "壽豐鄉，東華大學",
+    "lat": 23.9003,
+    "lng": 121.5414,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-04-04",
+    "recordedTime": "18:29",
+    "duration": 20.5,
+    "peaks": [
+      41, 56, 61, 50, 5, 88, 90, 91, 93, 88, 65, 69, 72, 73, 83, 67, 61, 52, 48,
+      90, 45, 89, 89, 100, 91, 89, 60, 11, 40, 81, 86, 85, 62, 44, 89, 87, 87,
+      89, 54, 63, 52, 49, 86, 83, 76, 43, 35, 34, 48, 59, 63, 92, 93, 86, 90,
+      55, 52, 62, 90, 90, 88, 66, 68, 68, 66, 92, 91, 87, 89, 89, 26, 91, 92,
+      88, 90, 88, 35, 23, 93, 90, 91, 90, 64, 67, 16, 31, 87, 90, 87, 88, 82,
+      85, 89, 59, 56, 26
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/154679716",
+    "changes": "全長保留；音量降低 5.8 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-latouches-frog",
+    "file": "wildlife-latouches-frog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "拉都希氏赤蛙",
+      "en": "Latouche's Frog"
+    },
+    "description": {
+      "zh-TW": "拉都希氏赤蛙（Hylarana latouchii）三月的叫聲，一聲短、一聲長，中間留著安靜。",
+      "en": "Latouche's frog (Hylarana latouchii) in March, with quiet pauses between its short and drawn-out notes."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "花蓮縣",
+    "place": "鳳林鎮森榮里",
+    "lat": 23.7176,
+    "lng": 121.3976,
+    "locationPrecision": "exact",
+    "recordedAt": "2021-03-20",
+    "recordedTime": null,
+    "duration": 29.6,
+    "peaks": [
+      3, 1, 1, 1, 4, 1, 32, 35, 1, 1, 1, 1, 1, 1, 1, 6, 23, 1, 1, 1, 3, 1, 1, 1,
+      34, 2, 1, 1, 1, 1, 1, 1, 1, 5, 1, 40, 37, 1, 28, 1, 1, 1, 1, 1, 24, 39, 1,
+      82, 1, 3, 4, 2, 100, 49, 2, 54, 32, 26, 1, 1, 1, 1, 1, 1, 85, 11, 1, 1,
+      23, 35, 1, 1, 3, 3, 2, 1, 30, 33, 1, 1, 1, 1, 1, 1, 38, 1, 1, 1, 1, 2, 1,
+      1, 22, 36, 1, 1
+    ],
+    "author": "Cheng-Te Hsu",
+    "authorUrl": "https://www.inaturalist.org/people/chengte",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/71614594",
+    "changes": "全長保留；音量提高 5.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-black-spined-toad",
+    "file": "wildlife-black-spined-toad.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "黑眶蟾蜍",
+      "en": "Asian Common Toad"
+    },
+    "description": {
+      "zh-TW": "臺北市中心的大安森林公園，黑眶蟾蜍（Duttaphrynus melanostictus）在三月晚上一口氣叫了二十多秒。",
+      "en": "In Daan Forest Park, central Taipei, an Asian common toad (Duttaphrynus melanostictus) keeps up one long trill for more than twenty seconds on a March night."
+    },
+    "category": "nature",
+    "tags": ["蛙"],
+    "county": "臺北市",
+    "place": "大安森林公園",
+    "lat": 25.031,
+    "lng": 121.5351,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-03-16",
+    "recordedTime": "22:24",
+    "duration": 25.1,
+    "peaks": [
+      98, 86, 98, 92, 74, 88, 48, 36, 36, 46, 39, 34, 39, 43, 42, 37, 42, 35,
+      41, 52, 62, 49, 54, 71, 74, 73, 75, 85, 85, 85, 68, 80, 76, 96, 84, 76,
+      88, 82, 88, 72, 76, 87, 72, 100, 87, 69, 81, 81, 93, 84, 77, 83, 92, 88,
+      92, 83, 89, 81, 83, 75, 72, 88, 74, 71, 65, 71, 66, 68, 68, 74, 75, 91,
+      77, 86, 84, 86, 74, 78, 76, 75, 77, 80, 71, 86, 68, 71, 76, 75, 100, 78,
+      66, 35, 42, 38, 33, 37
+    ],
+    "author": "Che Wei Liu",
+    "authorUrl": "https://www.inaturalist.org/people/cheweiliu",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/151299772",
+    "changes": "全長保留；音量提高 7.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-mientien-treefrog",
+    "file": "wildlife-mientien-treefrog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "面天樹蛙",
+      "en": "Mientien Treefrog"
+    },
+    "description": {
+      "zh-TW": "面天樹蛙（Kurixalus idiootocus）四月晚上的叫聲，一聲聲短音排成一列。台灣特有種。",
+      "en": "Rows of short notes from the Mientien treefrog (Kurixalus idiootocus) on an April night. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["蛙", "特有種"],
+    "county": "新北市",
+    "place": null,
+    "lat": 24.9826,
+    "lng": 121.4773,
+    "locationPrecision": "exact",
+    "recordedAt": "2025-04-22",
+    "recordedTime": "19:48",
+    "duration": 20.2,
+    "peaks": [
+      25, 47, 47, 82, 56, 47, 61, 54, 46, 65, 69, 81, 70, 69, 61, 86, 40, 41,
+      34, 37, 34, 39, 32, 40, 36, 55, 51, 36, 37, 37, 32, 65, 54, 38, 43, 37,
+      28, 34, 50, 58, 62, 54, 53, 45, 58, 52, 61, 71, 58, 36, 46, 38, 75, 42,
+      42, 44, 48, 54, 46, 60, 32, 34, 34, 31, 37, 57, 39, 40, 37, 40, 37, 30,
+      32, 40, 35, 46, 57, 52, 39, 82, 100, 85, 70, 96, 68, 62, 68, 98, 84, 97,
+      34, 80, 38, 34, 34, 29
+    ],
+    "author": "ncueeleo",
+    "authorUrl": "https://www.inaturalist.org/people/ncueeleo",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/272417643",
+    "changes": "全長保留；音量提高 18.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-swinhoes-frog",
+    "file": "wildlife-swinhoes-frog.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "斯文豪氏赤蛙",
+      "en": "Swinhoe's Frog"
+    },
+    "description": {
+      "zh-TW": "斯文豪氏赤蛙（Odorrana swinhoana）住在溪邊，單聲往下滑的「啾」常被當成鳥叫。台灣特有種，這段錄在一月的白天。",
+      "en": "Swinhoe's frog (Odorrana swinhoana) lives along streams, and its single falling chirp is often mistaken for a bird. Endemic to Taiwan; recorded on a January day."
+    },
+    "category": "nature",
+    "tags": ["蛙", "特有種"],
+    "county": "南投縣",
+    "place": "鹿谷鄉",
+    "lat": 23.726,
+    "lng": 120.7942,
+    "locationPrecision": "exact",
+    "recordedAt": "2025-01-09",
+    "recordedTime": "10:47",
+    "duration": 18.9,
+    "peaks": [
+      13, 18, 37, 35, 49, 100, 26, 33, 25, 31, 18, 18, 9, 11, 6, 5, 22, 14, 36,
+      22, 37, 33, 26, 23, 38, 63, 47, 23, 27, 40, 16, 20, 21, 21, 7, 20, 19, 22,
+      8, 5, 10, 21, 8, 9, 5, 6, 10, 14, 16, 21, 15, 11, 13, 10, 14, 11, 11, 25,
+      20, 14, 15, 13, 15, 16, 9, 17, 19, 17, 26, 30, 17, 18, 24, 18, 13, 17, 37,
+      13, 16, 17, 36, 6, 9, 23, 13, 22, 22, 13, 15, 23, 60, 12, 14, 24, 11, 12
+    ],
+    "author": "黃美滿",
+    "authorUrl": "https://www.inaturalist.org/people/oak123",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/257886883",
+    "changes": "全長保留；音量提高 7.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-hoppo-cicada",
+    "file": "wildlife-hoppo-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "北埔蟬",
+      "en": "Hoppo Cicada"
+    },
+    "description": {
+      "zh-TW": "北埔蟬（Taiwanosemia hoppoensis）八月傍晚七點的鳴聲，在清水的海岸防風林錄到。",
+      "en": "The hoppo cicada (Taiwanosemia hoppoensis) at seven on an August evening, in a coastal windbreak forest in Qingshui."
+    },
+    "category": "nature",
+    "tags": ["蟬"],
+    "county": "臺中市",
+    "place": "清水區高北番仔寮保安林",
+    "lat": 24.3235,
+    "lng": 120.5553,
+    "locationPrecision": "exact",
+    "recordedAt": "2026-08-03",
+    "recordedTime": "19:03",
+    "duration": 17.6,
+    "peaks": [
+      36, 51, 48, 32, 40, 32, 42, 38, 41, 42, 44, 50, 45, 38, 35, 33, 28, 35,
+      26, 33, 49, 100, 31, 44, 34, 38, 39, 32, 39, 42, 43, 36, 50, 41, 46, 38,
+      41, 33, 48, 34, 37, 32, 46, 38, 47, 41, 36, 37, 46, 38, 37, 30, 41, 35,
+      48, 46, 46, 40, 42, 35, 47, 54, 49, 42, 26, 45, 39, 41, 32, 39, 34, 42,
+      32, 42, 30, 41, 35, 40, 38, 36, 30, 26, 27, 23, 26, 26, 25, 25, 23, 25,
+      21, 28, 20, 18, 17, 23
+    ],
+    "author": "Licheng Shih",
+    "authorUrl": "https://www.inaturalist.org/people/papilioshih",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/388246285",
+    "changes": "全長保留；音量提高 11.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-takasago-bear-cicada",
+    "file": "wildlife-takasago-bear-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "高砂熊蟬",
+      "en": "Takasago Bear Cicada"
+    },
+    "description": {
+      "zh-TW": "六月中午的高砂熊蟬（Cryptotympana takasagona），一拍一拍很密，拍子會慢慢變。",
+      "en": "A Takasago bear cicada (Cryptotympana takasagona) at midday in June, with dense pulses whose pace slowly shifts."
+    },
+    "category": "nature",
+    "tags": ["蟬"],
+    "county": "臺中市",
+    "place": "霧峰區坑口里",
+    "lat": 24.0445,
+    "lng": 120.708,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-06-10",
+    "recordedTime": "12:39",
+    "duration": 20.6,
+    "peaks": [
+      8, 43, 50, 42, 43, 35, 34, 27, 39, 28, 33, 31, 35, 31, 30, 31, 32, 25, 24,
+      22, 25, 29, 27, 28, 27, 26, 32, 24, 27, 26, 20, 24, 30, 22, 32, 31, 42,
+      25, 43, 53, 45, 13, 66, 57, 72, 22, 71, 68, 64, 35, 80, 78, 85, 50, 63,
+      76, 71, 41, 75, 70, 71, 75, 59, 72, 83, 79, 88, 66, 85, 100, 70, 77, 84,
+      77, 63, 80, 67, 80, 86, 95, 82, 78, 90, 90, 75, 60, 67, 57, 42, 43, 45,
+      43, 37, 38, 36, 45
+    ],
+    "author": "jengru",
+    "authorUrl": "https://www.inaturalist.org/people/jengru",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/166532764",
+    "changes": "全長保留；音量提高 17.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Music/台灣聲音地景"]
+  },
+  {
+    "id": "wildlife-yaeyama-cicada",
+    "file": "wildlife-yaeyama-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣騷蟬",
+      "en": "Yaeyama Cicada"
+    },
+    "description": {
+      "zh-TW": "臺灣騷蟬（Trombonia yayeyamana）六月在日月潭慈恩塔步道的鳴聲，兩種節奏輪流出現。",
+      "en": "Trombonia yayeyamana on the Ci-en Pagoda trail by Sun Moon Lake in June, alternating between two patterns."
+    },
+    "category": "nature",
+    "tags": ["蟬"],
+    "county": "南投縣",
+    "place": "慈恩塔步道",
+    "lat": 23.84,
+    "lng": 120.92,
+    "locationPrecision": "approx",
+    "recordedAt": "2026-06-10",
+    "recordedTime": null,
+    "duration": 19.0,
+    "peaks": [
+      17, 20, 22, 23, 19, 28, 32, 31, 31, 38, 44, 49, 44, 53, 54, 73, 86, 92,
+      93, 90, 100, 72, 78, 65, 55, 54, 65, 78, 74, 69, 77, 77, 80, 81, 60, 54,
+      54, 49, 58, 71, 67, 75, 83, 92, 72, 65, 55, 59, 81, 86, 74, 67, 69, 70,
+      71, 73, 53, 54, 57, 70, 72, 79, 83, 80, 71, 68, 71, 74, 76, 74, 75, 74,
+      86, 62, 55, 52, 48, 52, 52, 50, 41, 41, 39, 30, 41, 41, 39, 45, 35, 30,
+      31, 30, 23, 26, 17, 8
+    ],
+    "author": "Peter Chen 2.0",
+    "authorUrl": "https://www.inaturalist.org/people/peterwchen",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/377958338",
+    "changes": "取原錄音第 0–19.0 秒；音量降低 3.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-kareisan-cicada",
+    "file": "wildlife-kareisan-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "可禮大蟬",
+      "en": "Kareisan Cicada"
+    },
+    "description": {
+      "zh-TW": "九月午後的玉山國家公園，可禮大蟬（Macrosemia kareisana）拉著長音，中途換到另一個音高，再回來。",
+      "en": "A September afternoon in Yushan National Park: a long drone from Macrosemia kareisana that shifts to another pitch and back again."
+    },
+    "category": "nature",
+    "tags": ["蟬"],
+    "county": "南投縣",
+    "place": "信義鄉，玉山國家公園",
+    "lat": 23.52,
+    "lng": 120.913,
+    "locationPrecision": "exact",
+    "recordedAt": "2024-09-17",
+    "recordedTime": "13:56",
+    "duration": 14.5,
+    "peaks": [
+      39, 42, 42, 49, 43, 67, 49, 42, 44, 45, 70, 78, 56, 65, 55, 62, 72, 59,
+      66, 61, 60, 65, 58, 55, 53, 50, 55, 51, 51, 48, 49, 49, 51, 58, 51, 54,
+      55, 53, 46, 48, 50, 54, 55, 50, 54, 49, 48, 49, 56, 53, 62, 48, 51, 85,
+      66, 51, 51, 51, 48, 54, 55, 47, 53, 48, 53, 54, 63, 60, 74, 62, 55, 57,
+      56, 70, 76, 78, 65, 71, 85, 84, 73, 90, 75, 93, 85, 85, 100, 73, 80, 75,
+      72, 65, 60, 61, 34, 15
+    ],
+    "author": "Min-Hsuan NI",
+    "authorUrl": "https://www.inaturalist.org/people/minhsuan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/242235718",
+    "changes": "取原錄音第 0–14.5 秒；音量提高 12.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-holsts-bear-cicada",
+    "file": "wildlife-holsts-bear-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "台灣熊蟬",
+      "en": "Holst's Bear Cicada"
+    },
+    "description": {
+      "zh-TW": "清晨七點多的東華大學校園，台灣熊蟬（Cryptotympana holsti）已經開始叫，結尾慢慢收掉。",
+      "en": "Just after seven in the morning on the Dong Hwa University campus, a Holst's bear cicada (Cryptotympana holsti) is already calling, then fades out."
+    },
+    "category": "nature",
+    "tags": ["蟬"],
+    "county": "花蓮縣",
+    "place": "壽豐鄉，東華大學",
+    "lat": 23.8962,
+    "lng": 121.5339,
+    "locationPrecision": "exact",
+    "recordedAt": "2022-06-17",
+    "recordedTime": "07:17",
+    "duration": 20.0,
+    "peaks": [
+      22, 44, 55, 60, 63, 72, 61, 57, 55, 63, 54, 54, 54, 53, 57, 55, 51, 59,
+      66, 55, 74, 55, 59, 51, 57, 52, 76, 71, 64, 55, 55, 59, 65, 74, 52, 50,
+      60, 59, 66, 52, 60, 57, 55, 48, 64, 68, 63, 62, 56, 55, 100, 53, 70, 63,
+      51, 69, 68, 59, 55, 79, 63, 48, 51, 47, 51, 60, 45, 58, 50, 51, 57, 61,
+      58, 53, 61, 66, 59, 57, 57, 72, 61, 55, 50, 59, 53, 57, 65, 63, 73, 61,
+      67, 68, 62, 56, 52, 54
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/122437271",
+    "changes": "全長保留；音量提高 17.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Music/台灣聲音地景"]
+  },
+  {
+    "id": "wildlife-alpine-cicada",
+    "file": "wildlife-alpine-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "高山姬春蟬",
+      "en": "Alpine Cicada"
+    },
+    "description": {
+      "zh-TW": "四月的新中橫石山一帶，高山姬春蟬（Euterpnosia alpina）又細又高的連續鳴聲。台灣特有種。",
+      "en": "The thin, high, continuous song of Euterpnosia alpina in April, near Shishan on the New Central Cross-Island Highway. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["蟬", "特有種"],
+    "county": "南投縣",
+    "place": "信義鄉石山服務區",
+    "lat": 23.48,
+    "lng": 120.87,
+    "locationPrecision": "approx",
+    "recordedAt": "2026-04-15",
+    "recordedTime": "10:28",
+    "duration": 8.6,
+    "peaks": [
+      81, 92, 88, 82, 82, 83, 72, 82, 98, 93, 88, 84, 85, 96, 82, 77, 83, 89,
+      98, 91, 89, 90, 85, 86, 86, 94, 85, 85, 76, 91, 88, 78, 85, 89, 99, 91,
+      87, 74, 89, 84, 80, 89, 85, 72, 96, 97, 82, 94, 86, 90, 92, 86, 86, 78,
+      99, 96, 83, 86, 87, 83, 87, 89, 87, 80, 92, 89, 89, 83, 79, 76, 90, 85,
+      78, 89, 96, 84, 91, 100, 88, 81, 86, 90, 87, 77, 95, 90, 86, 85, 81, 83,
+      76, 64, 58, 48, 28, 13
+    ],
+    "author": "Licheng Shih",
+    "authorUrl": "https://www.inaturalist.org/people/papilioshih",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/350529696",
+    "changes": "取原錄音第 0–8.6 秒；音量降低 14.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-yangmingshan-evening-cicada",
+    "file": "wildlife-yangmingshan-evening-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "陽明山暮蟬",
+      "en": "Yangmingshan Evening Cicada"
+    },
+    "description": {
+      "zh-TW": "陽明山暮蟬（Tanna sozanensis）六月的鳴聲，每一句都從高處起音，再慢慢往下掉。台灣特有種。",
+      "en": "Tanna sozanensis on Yangmingshan in June. Each phrase starts high and slowly falls away. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["蟬", "特有種"],
+    "county": "臺北市",
+    "place": "陽明山",
+    "lat": 25.1587,
+    "lng": 121.5647,
+    "locationPrecision": "exact",
+    "recordedAt": "2024-06-15",
+    "recordedTime": null,
+    "duration": 45.0,
+    "peaks": [
+      23, 39, 65, 75, 78, 73, 44, 29, 31, 19, 20, 21, 14, 15, 20, 18, 44, 45,
+      23, 15, 14, 14, 34, 33, 24, 39, 30, 16, 16, 40, 53, 28, 24, 24, 41, 10,
+      22, 44, 22, 4, 26, 17, 87, 49, 72, 100, 68, 40, 36, 33, 37, 30, 27, 18,
+      26, 23, 25, 20, 19, 15, 19, 18, 19, 16, 18, 14, 14, 13, 13, 12, 10, 10, 9,
+      10, 18, 78, 68, 80, 73, 36, 44, 58, 43, 38, 79, 32, 23, 93, 54, 24, 92,
+      15, 6, 13, 17, 11
+    ],
+    "author": "胡正恆(Jackson Hu)",
+    "authorUrl": "https://www.inaturalist.org/people/deerjacksonhu",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/223136291",
+    "changes": "取原錄音第 5–50.0 秒；濾掉 400 Hz 以下的風聲；音量提高 5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-giant-burrowing-cricket",
+    "file": "wildlife-giant-burrowing-cricket.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "花生大蟋",
+      "en": "Giant Burrowing Cricket"
+    },
+    "description": {
+      "zh-TW": "花生大蟋（Tarbinskiellus portentosus）九月晚上在臺南的公園裡叫，聲音又直又響，中間不換氣。",
+      "en": "A giant burrowing cricket (Tarbinskiellus portentosus) in a Tainan park on a September night: one loud, straight, unbroken tone."
+    },
+    "category": "nature",
+    "tags": ["蟋蟀"],
+    "county": "臺南市",
+    "place": "東區巴克禮紀念公園",
+    "lat": 22.97,
+    "lng": 120.22,
+    "locationPrecision": "approx",
+    "recordedAt": "2026-09-10",
+    "recordedTime": "21:27",
+    "duration": 5.5,
+    "peaks": [
+      53, 92, 95, 95, 97, 99, 99, 95, 100, 71, 62, 61, 61, 63, 61, 58, 56, 55,
+      52, 49, 51, 47, 47, 48, 47, 45, 46, 44, 43, 44, 43, 43, 43, 43, 44, 43,
+      42, 44, 44, 44, 43, 44, 44, 45, 44, 45, 44, 44, 45, 44, 44, 45, 46, 46,
+      44, 45, 45, 44, 45, 45, 44, 45, 44, 46, 47, 46, 45, 46, 46, 47, 46, 45,
+      46, 44, 44, 46, 46, 45, 46, 44, 45, 46, 48, 46, 45, 45, 45, 45, 46, 45,
+      46, 45, 44, 44, 43, 22
+    ],
+    "author": "MIMI",
+    "authorUrl": "https://www.inaturalist.org/people/mimi_0213",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/399175856",
+    "changes": "全長保留；音量降低 4.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-marbled-bush-cricket",
+    "file": "wildlife-marbled-bush-cricket.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "雲斑金蟋",
+      "en": "Marbled Bush Cricket"
+    },
+    "description": {
+      "zh-TW": "午夜剛過的花蓮志學村，雲斑金蟋（Xenogryllus marmoratus）一句接一句地鳴叫。",
+      "en": "Just past midnight in Zhixue, Hualien, a marbled bush cricket (Xenogryllus marmoratus) sings phrase after phrase."
+    },
+    "category": "nature",
+    "tags": ["蟋蟀"],
+    "county": "花蓮縣",
+    "place": "壽豐鄉志學村",
+    "lat": 23.9,
+    "lng": 121.55,
+    "locationPrecision": "approx",
+    "recordedAt": "2020-10-12",
+    "recordedTime": "00:05",
+    "duration": 11.9,
+    "peaks": [
+      11, 14, 35, 64, 74, 65, 74, 61, 81, 66, 100, 89, 55, 74, 89, 45, 42, 45,
+      36, 56, 43, 47, 54, 47, 62, 75, 70, 75, 73, 69, 35, 44, 50, 33, 46, 50,
+      53, 47, 50, 73, 48, 69, 63, 68, 62, 62, 71, 51, 57, 41, 39, 46, 39, 43,
+      59, 60, 47, 49, 58, 63, 74, 76, 78, 48, 47, 49, 59, 40, 36, 44, 44, 55,
+      42, 53, 41, 56, 59, 81, 84, 54, 39, 54, 48, 59, 45, 43, 66, 53, 57, 39,
+      57, 64, 85, 80, 84, 44
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/62308223",
+    "changes": "全長保留；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-japanese-weaver-katydid",
+    "file": "wildlife-japanese-weaver-katydid.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "日本紡織娘",
+      "en": "Japanese Weaver Katydid"
+    },
+    "description": {
+      "zh-TW": "八月晚上的烏來福山，日本紡織娘（Mecopoda niponensis）先拉長音，再轉成急促的節拍，像紡車越轉越快。",
+      "en": "At Fushan in Wulai on an August night, Mecopoda niponensis moves from a long drone into a rapid beat, like a spinning wheel picking up speed."
+    },
+    "category": "nature",
+    "tags": ["螽斯"],
+    "county": "新北市",
+    "place": "烏來區福山",
+    "lat": 24.76,
+    "lng": 121.58,
+    "locationPrecision": "approx",
+    "recordedAt": "2023-08-25",
+    "recordedTime": "20:59",
+    "duration": 25.7,
+    "peaks": [
+      44, 42, 46, 49, 44, 37, 31, 46, 35, 25, 26, 20, 22, 25, 21, 22, 24, 35,
+      29, 35, 51, 51, 44, 38, 39, 39, 46, 44, 44, 48, 44, 41, 57, 57, 59, 66,
+      57, 59, 32, 23, 23, 23, 28, 28, 27, 30, 27, 36, 37, 48, 52, 55, 55, 65,
+      76, 62, 67, 65, 66, 64, 71, 70, 78, 70, 66, 68, 63, 80, 73, 64, 63, 68,
+      65, 73, 71, 68, 78, 79, 84, 89, 85, 97, 97, 92, 88, 83, 98, 94, 95, 91,
+      92, 90, 100, 96, 85, 69
+    ],
+    "author": "Cheng-Te Hsu",
+    "authorUrl": "https://www.inaturalist.org/people/chengte",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/180109116",
+    "changes": "全長保留；音量降低 11.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-formosan-grass-cicada",
+    "file": "wildlife-formosan-grass-cicada.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "黑翅草蟬",
+      "en": "Formosan Grass Cicada"
+    },
+    "description": {
+      "zh-TW": "恆春半島五月的草地上，黑翅草蟬（Mogannia formosana）先一段一段地叫，後半接成長音。",
+      "en": "On the Hengchun Peninsula in May, a grass cicada (Mogannia formosana) begins in separate bursts, then runs them into one long note."
+    },
+    "category": "nature",
+    "tags": ["蟬"],
+    "county": "屏東縣",
+    "place": "滿州鄉",
+    "lat": 22.0844,
+    "lng": 120.8353,
+    "locationPrecision": "exact",
+    "recordedAt": "2025-05-29",
+    "recordedTime": "11:17",
+    "duration": 18.6,
+    "peaks": [
+      2, 8, 14, 31, 47, 44, 11, 19, 26, 33, 42, 21, 21, 24, 43, 47, 40, 16, 26,
+      45, 48, 43, 15, 24, 35, 47, 44, 24, 18, 32, 46, 100, 8, 20, 24, 36, 42,
+      22, 23, 36, 49, 56, 25, 15, 24, 37, 41, 51, 17, 27, 37, 36, 44, 10, 15,
+      21, 31, 32, 8, 19, 30, 34, 37, 31, 44, 32, 26, 25, 31, 45, 24, 29, 31, 37,
+      36, 37, 37, 31, 31, 35, 36, 32, 31, 38, 37, 40, 42, 35, 31, 31, 35, 30,
+      32, 35, 33, 40
+    ],
+    "author": "Min-Hsuan NI",
+    "authorUrl": "https://www.inaturalist.org/people/minhsuan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/284979602",
+    "changes": "取原錄音第 1–19.6 秒；濾掉 2000 Hz 以下的低頻雜音；音量提高 11.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-reevess-muntjac",
+    "file": "wildlife-reevess-muntjac.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "山羌",
+      "en": "Reeves's Muntjac"
+    },
+    "description": {
+      "zh-TW": "一月底晚上十一點的東勢山邊，山羌（Muntiacus reevesi）像狗吠一樣，一聲一聲隔幾秒叫一次。",
+      "en": "Eleven at night in late January, rural Dongshi: a Reeves's muntjac (Muntiacus reevesi) barks like a dog, once every few seconds."
+    },
+    "category": "nature",
+    "tags": ["哺乳類"],
+    "county": "臺中市",
+    "place": "東勢區",
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2021-01-31",
+    "recordedTime": "23:00",
+    "duration": 45.0,
+    "peaks": [
+      1, 1, 1, 1, 100, 75, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 81, 70, 1, 1, 1, 1,
+      1, 5, 3, 1, 1, 1, 1, 1, 1, 1, 84, 30, 1, 1, 1, 1, 1, 1, 1, 1, 1, 72, 84,
+      2, 1, 1, 1, 1, 1, 2, 16, 5, 1, 87, 17, 1, 11, 24, 19, 4, 1, 6, 2, 54, 44,
+      1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 30, 3, 1, 1, 16, 5, 8, 22, 13, 1, 1, 1,
+      1, 22, 5, 1, 0
+    ],
+    "author": "Jidanni",
+    "authorUrl": "https://commons.wikimedia.org/wiki/User:Jidanni",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceName": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dongshi_Taiwan_Muntjac.oga",
+    "changes": "取原錄音第 10–55.0 秒；音量提高 14.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Music/台灣聲音地景"]
+  },
+  {
+    "id": "wildlife-pallass-squirrel",
+    "file": "wildlife-pallass-squirrel.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "赤腹松鼠",
+      "en": "Pallas's Squirrel"
+    },
+    "description": {
+      "zh-TW": "赤腹松鼠（Callosciurus erythraeus）一聲一聲短促的叫，在尖石山區的林道旁錄到。",
+      "en": "Sharp single calls from a Pallas's squirrel (Callosciurus erythraeus) beside a mountain road in Jianshi."
+    },
+    "category": "nature",
+    "tags": ["哺乳類"],
+    "county": "新竹縣",
+    "place": "尖石鄉",
+    "lat": 24.6883,
+    "lng": 121.3029,
+    "locationPrecision": "exact",
+    "recordedAt": "2022-10-09",
+    "recordedTime": "16:25",
+    "duration": 25.5,
+    "peaks": [
+      8, 39, 9, 7, 8, 9, 8, 58, 13, 52, 19, 45, 18, 31, 9, 9, 16, 100, 19, 21,
+      80, 9, 12, 73, 20, 68, 23, 12, 11, 16, 46, 10, 11, 12, 10, 13, 45, 17, 16,
+      10, 23, 77, 34, 24, 16, 15, 7, 36, 9, 9, 37, 34, 14, 20, 16, 63, 21, 22,
+      44, 69, 30, 27, 21, 9, 20, 9, 12, 10, 9, 9, 53, 18, 8, 35, 33, 11, 9, 9,
+      45, 16, 13, 78, 12, 11, 15, 10, 8, 9, 18, 8, 8, 11, 22, 7, 45, 57
+    ],
+    "author": "呂一起(Lu i-chi)",
+    "authorUrl": "https://www.inaturalist.org/people/pchi45",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/138223970",
+    "changes": "取原錄音第 3.6–29.1 秒；音量提高 20.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-formosan-macaque",
+    "file": "wildlife-formosan-macaque.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣獼猴",
+      "en": "Formosan Macaque"
+    },
+    "description": {
+      "zh-TW": "臺灣獼猴（Macaca cyclopis）八月傍晚的短促叫聲，中間夾著高音的蟲鳴。台灣特有種，2019 年從保育類名錄移出。",
+      "en": "Short calls from a Formosan macaque (Macaca cyclopis) on an August evening, with high insect song in between. Endemic to Taiwan; removed from the protected list in 2019."
+    },
+    "category": "nature",
+    "tags": ["哺乳類", "特有種"],
+    "county": "嘉義縣",
+    "place": "玉山國家公園一帶",
+    "lat": 23.47,
+    "lng": 120.94,
+    "locationPrecision": "approx",
+    "recordedAt": "2018-08-31",
+    "recordedTime": "17:32",
+    "duration": 22.3,
+    "peaks": [
+      16, 26, 27, 22, 97, 22, 24, 34, 58, 24, 30, 24, 30, 24, 38, 67, 23, 25,
+      23, 24, 55, 61, 25, 29, 52, 27, 28, 31, 27, 35, 70, 24, 29, 34, 43, 28,
+      24, 30, 33, 30, 85, 26, 26, 30, 28, 29, 51, 72, 25, 27, 23, 24, 54, 47,
+      26, 28, 26, 24, 49, 59, 26, 25, 28, 46, 29, 32, 47, 58, 30, 32, 40, 32,
+      24, 71, 78, 57, 24, 24, 54, 100, 57, 69, 23, 25, 48, 84, 27, 23, 45, 51,
+      27, 34, 24, 43, 40, 23
+    ],
+    "author": "Cheng-Tao Lin",
+    "authorUrl": "https://www.inaturalist.org/people/mutolisp",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/16130751",
+    "changes": "取原錄音第 3.2–25.5 秒；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/台灣獼猴"]
+  },
+  {
+    "id": "wildlife-formosan-giant-flying-squirrel",
+    "file": "wildlife-formosan-giant-flying-squirrel.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣大赤鼯鼠",
+      "en": "Formosan Giant Flying Squirrel"
+    },
+    "description": {
+      "zh-TW": "晚上快八點的嘉義蘭潭，臺灣大赤鼯鼠（Petaurista grandis）每隔幾秒叫一聲。牠白天休息，夜裡在樹間滑翔。",
+      "en": "Almost eight in the evening near Lantan, Chiayi: a Formosan giant flying squirrel (Petaurista grandis) calls every few seconds. It rests by day and glides between trees at night."
+    },
+    "category": "nature",
+    "tags": ["哺乳類"],
+    "county": "嘉義市",
+    "place": "東區，蘭潭一帶",
+    "lat": 23.468,
+    "lng": 120.4828,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-10-18",
+    "recordedTime": "19:50",
+    "duration": 21.5,
+    "peaks": [
+      44, 42, 57, 86, 69, 44, 48, 48, 44, 42, 45, 44, 49, 53, 39, 42, 56, 41,
+      41, 58, 83, 63, 54, 46, 49, 42, 50, 46, 37, 47, 55, 45, 41, 47, 44, 39,
+      44, 52, 93, 49, 39, 39, 42, 41, 36, 40, 43, 43, 40, 45, 38, 39, 41, 38,
+      48, 49, 70, 88, 48, 47, 41, 45, 45, 38, 38, 39, 35, 43, 40, 50, 40, 40,
+      39, 72, 81, 48, 40, 46, 43, 39, 37, 50, 47, 50, 38, 42, 40, 41, 42, 46,
+      46, 57, 100, 40, 37, 43
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/188233515",
+    "changes": "全長保留；音量降低 5.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-formosan-leaf-nosed-bat",
+    "file": "wildlife-formosan-leaf-nosed-bat.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣葉鼻蝠",
+      "en": "Formosan Leaf-nosed Bat"
+    },
+    "description": {
+      "zh-TW": "臺灣葉鼻蝠（Hipposideros armiger terasensis）白天在棲所裡的吱喳聲，高而密。為了不打擾牠們，地點只寫到縣市。",
+      "en": "High, dense chatter from Formosan leaf-nosed bats (Hipposideros armiger terasensis) in their daytime roost. Only the city is given, to keep the roost undisturbed."
+    },
+    "category": "nature",
+    "tags": ["蝙蝠"],
+    "county": "新北市",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2020-05-10",
+    "recordedTime": "08:02",
+    "duration": 23.0,
+    "peaks": [
+      8, 15, 45, 38, 18, 3, 20, 17, 26, 1, 16, 15, 3, 31, 33, 16, 16, 52, 78, 2,
+      1, 26, 1, 50, 36, 5, 49, 45, 34, 22, 30, 44, 60, 15, 43, 30, 54, 10, 33,
+      26, 35, 85, 3, 36, 26, 2, 24, 1, 8, 9, 14, 11, 10, 37, 37, 16, 3, 2, 36,
+      47, 59, 45, 56, 7, 44, 48, 64, 49, 34, 41, 33, 11, 17, 21, 42, 59, 82, 73,
+      42, 55, 95, 88, 84, 78, 3, 75, 100, 2, 2, 53, 18, 79, 55, 1, 22, 14
+    ],
+    "author": "Lin Scott",
+    "authorUrl": "https://www.inaturalist.org/people/linscott",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/45546408",
+    "changes": "取原錄音第 3–26.0 秒；濾掉 3000 Hz 以下的低頻雜音；音量提高 0.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-long-nosed-squirrel",
+    "file": "wildlife-long-nosed-squirrel.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "長吻松鼠",
+      "en": "Perny's Long-nosed Squirrel"
+    },
+    "description": {
+      "zh-TW": "長吻松鼠（Dremomys pernyi）六月下午的急促叫聲，在高雄的山區錄到。",
+      "en": "Quick, sharp calls from a Perny's long-nosed squirrel (Dremomys pernyi) on a June afternoon in the mountains of Kaohsiung."
+    },
+    "category": "nature",
+    "tags": ["哺乳類"],
+    "county": "高雄市",
+    "place": null,
+    "lat": 23.29,
+    "lng": 120.88,
+    "locationPrecision": "approx",
+    "recordedAt": "2021-06-18",
+    "recordedTime": "14:39",
+    "duration": 28.1,
+    "peaks": [
+      14, 7, 54, 8, 7, 26, 7, 8, 99, 18, 6, 7, 7, 8, 53, 8, 62, 7, 7, 7, 7, 7,
+      64, 9, 91, 37, 7, 7, 7, 8, 7, 7, 7, 7, 59, 10, 7, 7, 7, 55, 33, 9, 9, 91,
+      73, 10, 7, 7, 10, 8, 7, 9, 11, 8, 92, 9, 8, 8, 7, 10, 74, 8, 7, 8, 73, 31,
+      100, 49, 23, 8, 8, 8, 59, 10, 10, 8, 9, 37, 50, 98, 54, 6, 43, 10, 9, 7,
+      9, 8, 8, 8, 9, 63, 13, 99, 37, 6
+    ],
+    "author": "Redbird Wu",
+    "authorUrl": "https://www.inaturalist.org/people/redbirdwu",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/83733657",
+    "changes": "全長保留；音量降低 3.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-yellow-throated-marten",
+    "file": "wildlife-yellow-throated-marten.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "黃喉貂",
+      "en": "Yellow-throated Marten"
+    },
+    "description": {
+      "zh-TW": "很少錄到的黃喉貂（Martes flavigula chrysospila）叫聲，開頭幾聲最清楚。保育類，地點只寫到縣市。",
+      "en": "A seldom-recorded sound: a yellow-throated marten (Martes flavigula chrysospila), clearest in the first few calls. Protected, so only the city is given."
+    },
+    "category": "nature",
+    "tags": ["哺乳類", "保育類"],
+    "county": "高雄市",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2020-04-14",
+    "recordedTime": "14:10",
+    "duration": 8.1,
+    "peaks": [
+      18, 31, 20, 23, 39, 44, 63, 100, 94, 81, 87, 81, 56, 28, 40, 29, 28, 61,
+      70, 67, 62, 68, 49, 37, 18, 26, 24, 20, 15, 18, 50, 75, 77, 74, 27, 24,
+      23, 18, 19, 40, 18, 33, 19, 17, 15, 14, 15, 22, 22, 18, 13, 13, 15, 17,
+      19, 17, 23, 27, 18, 20, 28, 32, 20, 15, 27, 14, 14, 15, 22, 29, 16, 13,
+      14, 12, 15, 15, 20, 36, 28, 16, 16, 15, 15, 15, 19, 15, 23, 19, 16, 16,
+      14, 11, 9, 8, 7, 3
+    ],
+    "author": "Redbird Wu",
+    "authorUrl": "https://www.inaturalist.org/people/redbirdwu",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/42376166",
+    "changes": "取原錄音第 0–8.1 秒；音量提高 9.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/黃喉貂"]
+  },
+  {
+    "id": "wildlife-formosan-serow",
+    "file": "wildlife-formosan-serow.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣野山羊（長鬃山羊）",
+      "en": "Formosan Serow"
+    },
+    "description": {
+      "zh-TW": "臺灣野山羊（Capricornis swinhoei）的單聲警叫，錄音者說聲音很大、帶點氣音，當時也看到了牠。台灣特有種、保育類，地點只寫到縣市。",
+      "en": "Single alarm calls from a Formosan serow (Capricornis swinhoei). The recordist, who also saw the animal, describes them as very loud and a little breathy. Endemic and protected, so only the county is given."
+    },
+    "category": "nature",
+    "tags": ["哺乳類", "特有種", "保育類"],
+    "county": "花蓮縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2023-12-10",
+    "recordedTime": "11:19",
+    "duration": 29.5,
+    "peaks": [
+      15, 12, 43, 44, 9, 10, 12, 11, 14, 15, 27, 36, 17, 11, 12, 15, 47, 13, 11,
+      12, 15, 16, 12, 14, 13, 13, 10, 13, 11, 13, 13, 9, 10, 25, 100, 14, 10,
+      16, 11, 11, 11, 14, 9, 11, 10, 12, 13, 11, 10, 13, 14, 17, 11, 11, 10, 12,
+      10, 13, 12, 14, 11, 13, 11, 14, 10, 48, 14, 10, 11, 9, 10, 13, 13, 11, 12,
+      12, 12, 11, 10, 10, 57, 11, 13, 10, 11, 11, 11, 12, 12, 11, 9, 9, 12, 16,
+      13, 9
+    ],
+    "author": "呂一起(Lu i-chi)",
+    "authorUrl": "https://www.inaturalist.org/people/pchi45",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/193679309",
+    "changes": "取原錄音第 0–29.5 秒；音量提高 16 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-house-shrew",
+    "file": "wildlife-house-shrew.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臭鼩（錢鼠）",
+      "en": "House Shrew"
+    },
+    "description": {
+      "zh-TW": "都市水溝邊常見的錢鼠，正式名稱是臭鼩（Suncus murinus），叫聲又尖又快。這筆在 iNaturalist 上還沒有其他人確認鑑定。",
+      "en": "The \"money mouse\" of Taiwan's city gutters is really a house shrew (Suncus murinus), with a thin, fast squeak. This record's identification has not yet been confirmed by others on iNaturalist."
+    },
+    "category": "nature",
+    "tags": ["哺乳類"],
+    "county": "臺南市",
+    "place": "南區，臺南市立體育公園",
+    "lat": 22.9773,
+    "lng": 120.2107,
+    "locationPrecision": "exact",
+    "recordedAt": "2026-02-22",
+    "recordedTime": "21:03",
+    "duration": 2.2,
+    "peaks": [
+      2, 5, 6, 6, 6, 7, 59, 48, 9, 5, 7, 8, 5, 6, 8, 6, 7, 42, 45, 34, 39, 34,
+      59, 41, 37, 27, 27, 36, 32, 28, 40, 39, 32, 26, 31, 20, 7, 7, 6, 8, 8, 3,
+      9, 10, 10, 8, 9, 16, 15, 8, 10, 7, 8, 25, 100, 8, 8, 7, 12, 10, 8, 9, 7,
+      5, 8, 7, 7, 8, 33, 48, 44, 9, 9, 9, 8, 9, 26, 17, 17, 18, 23, 24, 27, 22,
+      24, 21, 27, 17, 25, 13, 6, 6, 5, 4, 2, 1
+    ],
+    "author": "MIMI",
+    "authorUrl": "https://www.inaturalist.org/people/mimi_0213",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/339759564",
+    "changes": "全長保留；音量提高 8.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-common-house-gecko",
+    "file": "wildlife-common-house-gecko.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "疣尾蜥虎（壁虎）",
+      "en": "Common House Gecko"
+    },
+    "description": {
+      "zh-TW": "晚上牆上那串「嘖嘖嘖」，是疣尾蜥虎（Hemidactylus frenatus）。這段六聲，一聲比一聲輕。這筆在 iNaturalist 上還沒有其他人確認鑑定。",
+      "en": "The clicking on the wall at night is a common house gecko (Hemidactylus frenatus): six notes here, each softer than the last. This record's identification has not yet been confirmed by others on iNaturalist."
+    },
+    "category": "nature",
+    "tags": ["爬蟲類"],
+    "county": "臺南市",
+    "place": "東區",
+    "lat": 22.97,
+    "lng": 120.22,
+    "locationPrecision": "approx",
+    "recordedAt": "2026-06-05",
+    "recordedTime": "23:19",
+    "duration": 3.0,
+    "peaks": [
+      35, 49, 57, 40, 44, 50, 57, 54, 69, 60, 60, 62, 47, 45, 48, 47, 49, 51,
+      52, 60, 57, 58, 59, 61, 50, 43, 54, 57, 60, 46, 79, 57, 54, 100, 61, 51,
+      48, 56, 61, 43, 47, 50, 45, 67, 63, 48, 54, 50, 43, 51, 55, 51, 67, 74,
+      62, 54, 55, 49, 52, 65, 70, 58, 59, 63, 58, 51, 51, 52, 58, 56, 52, 57,
+      51, 52, 53, 56, 51, 43, 54, 65, 45, 56, 49, 52, 58, 52, 46, 53, 41, 49,
+      63, 55, 51, 38, 25, 12
+    ],
+    "author": "MIMI",
+    "authorUrl": "https://www.inaturalist.org/people/mimi_0213",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/368866144",
+    "changes": "全長保留；音量提高 23.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-taiwan-barbet",
+    "file": "wildlife-taiwan-barbet.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "五色鳥",
+      "en": "Taiwan Barbet"
+    },
+    "description": {
+      "zh-TW": "五色鳥（Psilopogon nuchalis）像敲木魚一樣的「郭郭郭」，一串接一串。台灣特有種，都市公園裡也常聽到。",
+      "en": "The Taiwan barbet (Psilopogon nuchalis) sounds like someone tapping a wooden temple block, run after run. Endemic to Taiwan and common even in city parks."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種"],
+    "county": "嘉義縣",
+    "place": "梅山鄉瑞里",
+    "lat": 23.5389,
+    "lng": 120.665,
+    "locationPrecision": "exact",
+    "recordedAt": "2022-04-11",
+    "recordedTime": "09:02",
+    "duration": 9.5,
+    "peaks": [
+      13, 25, 25, 72, 83, 68, 53, 51, 22, 13, 24, 25, 14, 16, 12, 34, 87, 44,
+      43, 32, 38, 45, 14, 13, 11, 28, 79, 84, 62, 38, 43, 25, 11, 11, 42, 46,
+      47, 40, 81, 74, 51, 47, 37, 35, 25, 26, 16, 31, 62, 70, 89, 70, 47, 40,
+      57, 13, 15, 20, 15, 21, 18, 100, 68, 47, 40, 65, 45, 17, 21, 24, 28, 75,
+      87, 65, 55, 48, 60, 39, 31, 27, 18, 35, 26, 72, 77, 51, 52, 55, 73, 58,
+      70, 39, 63, 79, 94, 80
+    ],
+    "author": "Sandy",
+    "authorUrl": "https://www.inaturalist.org/people/sandy550",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/111045389",
+    "changes": "全長保留；音量提高 17.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-taiwan-blue-magpie",
+    "file": "wildlife-taiwan-blue-magpie.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "台灣藍鵲",
+      "en": "Taiwan Blue Magpie"
+    },
+    "description": {
+      "zh-TW": "台灣藍鵲（Urocissa caerulea）粗啞急促的叫聲，在南投山區的林子裡。台灣特有種、保育類，地點只寫到縣市。",
+      "en": "Harsh, rapid calls from Taiwan blue magpies (Urocissa caerulea) in the Nantou hills. Endemic and protected, so only the county is given."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種", "保育類"],
+    "county": "南投縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2023-11-26",
+    "recordedTime": "14:38",
+    "duration": 12.9,
+    "peaks": [
+      3, 25, 54, 54, 31, 18, 68, 53, 29, 50, 66, 88, 100, 51, 32, 66, 24, 39,
+      30, 24, 30, 45, 29, 30, 25, 24, 21, 25, 26, 16, 26, 31, 38, 46, 54, 37,
+      42, 51, 29, 22, 60, 96, 70, 55, 57, 28, 25, 32, 26, 24, 28, 32, 31, 32,
+      30, 28, 28, 37, 26, 28, 24, 28, 28, 27, 22, 29, 34, 21, 21, 29, 29, 24,
+      25, 28, 27, 25, 23, 20, 19, 38, 35, 34, 25, 26, 20, 47, 44, 32, 27, 45,
+      28, 22, 25, 25, 27, 33
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/192453723",
+    "changes": "全長保留；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/台灣藍鵲"]
+  },
+  {
+    "id": "wildlife-savanna-nightjar",
+    "file": "wildlife-savanna-nightjar.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣夜鷹（南亞夜鷹）",
+      "en": "Savanna Nightjar"
+    },
+    "description": {
+      "zh-TW": "半夜讓人睡不著的「追、追、追」，就是南亞夜鷹（Caprimulgus affinis）。這段約每兩秒叫一聲。",
+      "en": "The \"chweep, chweep\" that keeps people awake is the savanna nightjar (Caprimulgus affinis). Here it calls about once every two seconds."
+    },
+    "category": "nature",
+    "tags": ["鳥"],
+    "county": "雲林縣",
+    "place": "林內鄉湖本村",
+    "lat": 23.7266,
+    "lng": 120.6212,
+    "locationPrecision": "exact",
+    "recordedAt": "2022-04-29",
+    "recordedTime": "21:51",
+    "duration": 20.2,
+    "peaks": [
+      6, 3, 8, 64, 27, 33, 4, 3, 5, 4, 3, 3, 47, 100, 80, 7, 5, 3, 3, 3, 3, 3,
+      3, 68, 16, 4, 25, 3, 4, 4, 4, 15, 15, 3, 49, 42, 6, 7, 3, 4, 4, 3, 4, 3,
+      73, 28, 4, 4, 5, 3, 3, 3, 3, 3, 41, 33, 4, 5, 4, 4, 3, 3, 3, 3, 50, 49, 5,
+      3, 4, 3, 3, 3, 3, 3, 3, 39, 26, 5, 4, 5, 4, 4, 3, 5, 7, 34, 43, 5, 3, 3,
+      3, 3, 4, 3, 3, 37
+    ],
+    "author": "Chen Jia Hong",
+    "authorUrl": "https://www.inaturalist.org/people/jiahong",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/113399678",
+    "changes": "全長保留；音量提高 12.9 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/臺灣夜鷹"]
+  },
+  {
+    "id": "wildlife-collared-scops-owl",
+    "file": "wildlife-collared-scops-owl.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "領角鴞",
+      "en": "Collared Scops-Owl"
+    },
+    "description": {
+      "zh-TW": "領角鴞（Otus lettia）低低的一聲「嗚」，隔好幾秒才有下一聲，四周全是蟲鳴。保育類，地點只寫到縣市。",
+      "en": "A single low hoot from a collared scops-owl (Otus lettia), then several seconds before the next, with insects all around. Protected, so only the city is given."
+    },
+    "category": "nature",
+    "tags": ["鳥", "保育類"],
+    "county": "臺中市",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2019-04-26",
+    "recordedTime": null,
+    "duration": 30.5,
+    "peaks": [
+      24, 22, 90, 17, 17, 15, 15, 15, 23, 20, 16, 17, 16, 17, 22, 17, 17, 18,
+      15, 15, 18, 20, 18, 22, 20, 15, 17, 15, 17, 15, 60, 94, 14, 16, 18, 30,
+      17, 17, 15, 14, 14, 19, 18, 15, 18, 21, 16, 17, 18, 19, 17, 21, 20, 16,
+      14, 17, 16, 100, 96, 23, 16, 16, 18, 20, 15, 18, 14, 18, 16, 17, 18, 16,
+      16, 17, 27, 25, 23, 16, 16, 18, 18, 17, 19, 17, 19, 18, 18, 19, 95, 28,
+      26, 15, 20, 18, 20, 16
+    ],
+    "author": "Thibaud Aronson",
+    "authorUrl": "https://www.inaturalist.org/people/thibaudaronson",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/24300802",
+    "changes": "全長保留；音量提高 18.3 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-crested-serpent-eagle",
+    "file": "wildlife-crested-serpent-eagle.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "大冠鷲",
+      "en": "Crested Serpent-Eagle"
+    },
+    "description": {
+      "zh-TW": "抬頭常先聽到聲音才看到鳥：大冠鷲（Spilornis cheela hoya）在接近中午時的哨音。保育類，地點只寫到縣市。",
+      "en": "You often hear it before you see it: the whistles of a crested serpent-eagle (Spilornis cheela hoya) close to noon. Protected, so only the city is given."
+    },
+    "category": "nature",
+    "tags": ["鳥", "保育類"],
+    "county": "新北市",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2026-02-21",
+    "recordedTime": "11:44",
+    "duration": 45.0,
+    "peaks": [
+      9, 10, 8, 21, 25, 13, 11, 40, 17, 20, 11, 20, 26, 34, 27, 11, 5, 5, 7, 7,
+      6, 5, 8, 9, 6, 7, 6, 5, 6, 58, 29, 7, 7, 5, 6, 7, 6, 9, 7, 7, 6, 5, 6, 6,
+      13, 9, 9, 13, 33, 27, 28, 5, 4, 6, 8, 11, 10, 6, 6, 26, 7, 39, 19, 6, 16,
+      22, 15, 43, 12, 100, 96, 50, 20, 25, 22, 9, 54, 9, 91, 26, 12, 18, 48, 18,
+      23, 5, 3, 15, 8, 3, 3, 4, 3, 21, 32, 53
+    ],
+    "author": "胡正恆(Jackson Hu)",
+    "authorUrl": "https://www.inaturalist.org/people/deerjacksonhu",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/339711933",
+    "changes": "取原錄音第 0–45.0 秒；音量提高 1.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-malayan-night-heron",
+    "file": "wildlife-malayan-night-heron.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "黑冠麻鷺",
+      "en": "Malayan Night-Heron"
+    },
+    "description": {
+      "zh-TW": "清晨四點多的花蓮市，黑冠麻鷺（Gorsachius melanolophus）一聲聲低沉的「嗚」從對面校園傳來。錄音者起初以為是貓頭鷹。建議戴耳機聽。",
+      "en": "Before five in the morning in Hualien City, the deep hoots of a Malayan night-heron (Gorsachius melanolophus) drift over from a school. The recordist first took it for an owl. Best with headphones."
+    },
+    "category": "nature",
+    "tags": ["鳥"],
+    "county": "花蓮縣",
+    "place": "花蓮市",
+    "lat": 23.98,
+    "lng": 121.6,
+    "locationPrecision": "approx",
+    "recordedAt": "2023-12-10",
+    "recordedTime": "04:45",
+    "duration": 16.2,
+    "peaks": [
+      16, 100, 82, 36, 27, 20, 28, 15, 17, 20, 22, 18, 79, 93, 42, 23, 22, 20,
+      22, 19, 16, 21, 18, 20, 98, 87, 28, 24, 23, 26, 17, 20, 20, 22, 21, 67,
+      91, 44, 33, 29, 20, 18, 17, 18, 16, 17, 18, 91, 53, 33, 22, 26, 27, 18,
+      25, 17, 24, 22, 86, 92, 44, 29, 20, 17, 22, 17, 16, 14, 22, 15, 15, 19,
+      17, 95, 81, 28, 21, 21, 19, 15, 19, 20, 18, 15, 19, 20, 17, 17, 16, 19,
+      23, 24, 19, 21, 12, 5
+    ],
+    "author": "呂一起(Lu i-chi)",
+    "authorUrl": "https://www.inaturalist.org/people/pchi45",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/193677967",
+    "changes": "取原錄音第 0–16.2 秒；音量提高 19.2 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/黑冠麻鷺"]
+  },
+  {
+    "id": "wildlife-taiwan-bamboo-partridge",
+    "file": "wildlife-taiwan-bamboo-partridge.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "台灣竹雞",
+      "en": "Taiwan Bamboo-Partridge"
+    },
+    "description": {
+      "zh-TW": "台灣竹雞（Bambusicola sonorivox）的「雞狗乖、雞狗乖」，背景有一個很規律的聲音，錄音者也沒認出來是什麼。台灣特有種。",
+      "en": "The Taiwan bamboo-partridge (Bambusicola sonorivox), whose call Taiwanese hear as \"ji-gou-guai\". The very regular sound behind it puzzled the recordist too. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種"],
+    "county": "高雄市",
+    "place": null,
+    "lat": 22.758,
+    "lng": 120.3676,
+    "locationPrecision": "exact",
+    "recordedAt": "2023-03-18",
+    "recordedTime": "08:57",
+    "duration": 9.9,
+    "peaks": [
+      27, 38, 47, 68, 66, 62, 66, 93, 83, 72, 69, 66, 99, 66, 92, 75, 57, 52,
+      53, 50, 54, 51, 67, 100, 52, 70, 79, 47, 59, 51, 64, 71, 50, 64, 64, 55,
+      59, 72, 58, 70, 58, 52, 54, 52, 40, 52, 49, 64, 49, 62, 39, 51, 67, 75,
+      70, 57, 55, 50, 74, 55, 48, 53, 49, 47, 48, 60, 43, 46, 48, 49, 51, 53,
+      67, 65, 70, 41, 79, 66, 47, 91, 58, 54, 85, 75, 59, 68, 79, 61, 63, 50,
+      59, 67, 56, 62, 85, 51
+    ],
+    "author": "林正文",
+    "authorUrl": "https://www.inaturalist.org/people/lin-chen-wen",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/151453797",
+    "changes": "取原錄音第 0.4–10.3 秒；音量提高 21.5 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-white-eared-sibia",
+    "file": "wildlife-white-eared-sibia.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "白耳畫眉",
+      "en": "White-eared Sibia"
+    },
+    "description": {
+      "zh-TW": "早上十點的嘉義山區，白耳畫眉（Heterophasia auricularis）清亮的哨音，一句接一句，音高起伏很大。台灣特有種、保育類，地點只寫到縣市。",
+      "en": "Ten in the morning in the Chiayi mountains: clear, ringing whistles that swing up and down in pitch, from a white-eared sibia (Heterophasia auricularis). Endemic and protected, so only the county is given."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種", "保育類"],
+    "county": "嘉義縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2022-04-12",
+    "recordedTime": "10:00",
+    "duration": 29.3,
+    "peaks": [
+      36, 32, 15, 9, 9, 10, 25, 13, 9, 11, 22, 31, 56, 48, 21, 26, 18, 18, 12,
+      17, 12, 19, 12, 10, 12, 15, 15, 18, 15, 24, 26, 26, 27, 26, 31, 44, 16,
+      29, 20, 17, 52, 28, 23, 22, 100, 67, 46, 36, 42, 45, 60, 27, 90, 66, 67,
+      53, 58, 53, 48, 67, 52, 34, 28, 39, 22, 56, 61, 35, 51, 21, 12, 26, 26,
+      20, 16, 17, 12, 39, 27, 13, 13, 15, 15, 27, 17, 13, 13, 15, 10, 15, 10,
+      21, 8, 24, 11, 17
+    ],
+    "author": "Sandy",
+    "authorUrl": "https://www.inaturalist.org/people/sandy550",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/111159865",
+    "changes": "全長保留；音量提高 16.6 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-taiwan-whistling-thrush",
+    "file": "wildlife-taiwan-whistling-thrush.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣紫嘯鶇",
+      "en": "Taiwan Whistling-Thrush"
+    },
+    "description": {
+      "zh-TW": "溪邊的臺灣紫嘯鶇（Myophonus insularis），一聲尖細的長音，很像緊急煞車。台灣特有種。",
+      "en": "A Taiwan whistling-thrush (Myophonus insularis), whose long, thin screech is often compared to a car braking hard. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種"],
+    "county": "臺中市",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2024-08-17",
+    "recordedTime": "13:23",
+    "duration": 23.1,
+    "peaks": [
+      36, 42, 43, 55, 54, 51, 49, 61, 56, 53, 60, 53, 54, 51, 53, 56, 56, 67,
+      62, 80, 56, 51, 45, 52, 51, 52, 47, 50, 50, 57, 63, 49, 53, 54, 54, 50,
+      54, 52, 51, 55, 51, 56, 51, 53, 51, 53, 59, 55, 53, 67, 78, 74, 74, 61,
+      50, 58, 50, 55, 58, 56, 53, 55, 57, 54, 72, 100, 76, 54, 54, 50, 51, 56,
+      49, 52, 49, 47, 52, 54, 66, 54, 53, 46, 61, 57, 61, 63, 54, 65, 75, 60,
+      65, 58, 46, 52, 43, 48
+    ],
+    "author": "vrxz",
+    "authorUrl": "https://www.inaturalist.org/people/vrxz",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/236249595",
+    "changes": "全長保留；音量提高 11.7 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-styans-bulbul",
+    "file": "wildlife-styans-bulbul.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "烏頭翁",
+      "en": "Styan's Bulbul"
+    },
+    "description": {
+      "zh-TW": "只住在東部與恆春半島的烏頭翁（Pycnonotus taivanus），一句一句地唱。台灣特有種、保育類，地點只寫到縣市。",
+      "en": "Styan's bulbul (Pycnonotus taivanus), found only in eastern Taiwan and the Hengchun Peninsula, sings phrase by phrase. Endemic and protected, so only the county is given."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種", "保育類"],
+    "county": "花蓮縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2021-05-28",
+    "recordedTime": null,
+    "duration": 30.4,
+    "peaks": [
+      19, 37, 29, 35, 41, 71, 77, 87, 62, 62, 55, 64, 82, 38, 38, 30, 36, 37,
+      32, 40, 38, 38, 41, 41, 59, 47, 50, 54, 90, 74, 68, 54, 40, 41, 40, 37,
+      32, 37, 41, 40, 42, 38, 36, 29, 69, 64, 85, 43, 79, 68, 60, 41, 38, 47,
+      44, 37, 37, 35, 48, 42, 30, 37, 31, 30, 32, 31, 40, 35, 45, 43, 67, 36,
+      61, 48, 41, 33, 39, 34, 42, 45, 43, 35, 34, 23, 27, 50, 55, 79, 52, 100,
+      74, 40, 37, 31, 39, 33
+    ],
+    "author": "chiuluan",
+    "authorUrl": "https://www.inaturalist.org/people/chiuluan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/80508946",
+    "changes": "全長保留；音量提高 14.1 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-brown-eared-bulbul",
+    "file": "wildlife-brown-eared-bulbul.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "棕耳鵯",
+      "en": "Brown-eared Bulbul"
+    },
+    "description": {
+      "zh-TW": "蘭嶼早上快九點的棕耳鵯（Hypsipetes amaurotis）。開頭有一串急促的短音，後面隔幾秒叫一聲。",
+      "en": "A brown-eared bulbul (Hypsipetes amaurotis) on Lanyu (Orchid Island) just before nine in the morning: a quick burst of short notes, then single calls every few seconds."
+    },
+    "category": "nature",
+    "tags": ["鳥"],
+    "county": "臺東縣",
+    "place": "蘭嶼鄉",
+    "lat": 22.02,
+    "lng": 121.5614,
+    "locationPrecision": "exact",
+    "recordedAt": "2026-11-11",
+    "recordedTime": "08:58",
+    "duration": 43.0,
+    "peaks": [
+      5, 3, 3, 27, 12, 13, 6, 8, 4, 4, 3, 3, 4, 3, 17, 19, 17, 19, 13, 3, 2, 2,
+      2, 2, 2, 3, 2, 3, 3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3,
+      2, 2, 5, 4, 5, 3, 5, 5, 15, 25, 20, 24, 22, 29, 11, 8, 8, 8, 13, 16, 10,
+      6, 6, 8, 12, 22, 31, 25, 10, 12, 9, 100, 14, 91, 61, 39, 21, 74, 62, 69,
+      30, 36, 25, 85, 54, 38, 24, 3, 5
+    ],
+    "author": "Min-Hsuan NI",
+    "authorUrl": "https://www.inaturalist.org/people/minhsuan",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/414078974",
+    "changes": "取原錄音第 2–45.0 秒；音量提高 4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/蘭嶼生態系"]
+  },
+  {
+    "id": "wildlife-white-whiskered-laughingthrush",
+    "file": "wildlife-white-whiskered-laughingthrush.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "臺灣噪眉（金翼白眉）",
+      "en": "White-whiskered Laughingthrush"
+    },
+    "description": {
+      "zh-TW": "高山步道上不太怕人的臺灣噪眉（Trochalopteron morrisonianum），清晨在南投高山上重複同一句。台灣特有種。",
+      "en": "The white-whiskered laughingthrush (Trochalopteron morrisonianum), a familiar and fairly bold bird of high mountain trails, repeats one phrase on a Nantou morning. Endemic to Taiwan."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種"],
+    "county": "南投縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2023-10-17",
+    "recordedTime": "07:23",
+    "duration": 13.1,
+    "peaks": [
+      6, 7, 3, 40, 75, 93, 98, 6, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 4, 4, 2, 5, 3,
+      2, 3, 3, 2, 2, 3, 18, 2, 45, 57, 80, 70, 14, 4, 3, 3, 2, 2, 2, 4, 2, 2, 2,
+      2, 4, 11, 6, 2, 2, 2, 3, 8, 3, 2, 2, 2, 2, 2, 16, 4, 30, 53, 100, 74, 29,
+      6, 2, 4, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 2, 1, 2, 22, 5, 4, 38,
+      86, 43, 31, 1
+    ],
+    "author": "Cheng-Tao Lin",
+    "authorUrl": "https://www.inaturalist.org/people/mutolisp",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "iNaturalist",
+    "sourceUrl": "https://www.inaturalist.org/observations/187868443",
+    "changes": "取原錄音第 1.7–14.8 秒；音量提高 8.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": ["Nature/福爾摩沙鳥類學"]
+  },
+  {
+    "id": "wildlife-black-necklaced-scimitar-babbler",
+    "file": "wildlife-black-necklaced-scimitar-babbler.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "大彎嘴",
+      "en": "Black-necklaced Scimitar-Babbler"
+    },
+    "description": {
+      "zh-TW": "五月下午的深坑，大彎嘴（Erythrogenys erythrocnemis）每隔三秒左右叫一聲。台灣特有種，錄音者當時看到了牠。",
+      "en": "An afternoon in May in Shenkeng: a black-necklaced scimitar-babbler (Erythrogenys erythrocnemis) calls about every three seconds. Endemic to Taiwan, and seen by the recordist."
+    },
+    "category": "nature",
+    "tags": ["鳥", "特有種"],
+    "county": "新北市",
+    "place": "深坑區",
+    "lat": 25.0202,
+    "lng": 121.6308,
+    "locationPrecision": "exact",
+    "recordedAt": "2025-05-01",
+    "recordedTime": "15:30",
+    "duration": 17.0,
+    "peaks": [
+      2, 3, 3, 3, 9, 98, 36, 11, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 6, 3, 39, 87, 42,
+      5, 5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 12, 90, 69, 42, 4, 3, 3, 3, 3, 3, 3,
+      6, 3, 3, 2, 3, 3, 92, 42, 7, 4, 2, 3, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 100,
+      96, 41, 4, 3, 3, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 86, 46, 7, 3, 3, 2, 3,
+      6, 6, 2, 3
+    ],
+    "author": "Khe-Lok Kua",
+    "authorUrl": "https://xeno-canto.org/contributor/KTRSWTCCTP",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "xeno-canto",
+    "sourceUrl": "https://xeno-canto.org/995388",
+    "changes": "取原錄音第 1.5–18.5 秒；音量提高 1.4 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-bronzed-drongo-mobbing",
+    "file": "wildlife-bronzed-drongo-mobbing.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "小卷尾趕鳳頭蒼鷹",
+      "en": "Bronzed Drongos Mobbing a Goshawk"
+    },
+    "description": {
+      "zh-TW": "三隻小卷尾（Dicrurus aeneus）圍攻巢裡的鳳頭蒼鷹，警戒聲又急又密。背景裡還有小彎嘴。鳳頭蒼鷹是保育類，地點只寫到縣市。",
+      "en": "Three bronzed drongos (Dicrurus aeneus) mob a crested goshawk at its nest, their alarm calls fast and dense. A Taiwan scimitar-babbler is in the background. The goshawk is protected, so only the county is given."
+    },
+    "category": "nature",
+    "tags": ["鳥", "保育類"],
+    "county": "雲林縣",
+    "place": null,
+    "lat": null,
+    "lng": null,
+    "locationPrecision": "county",
+    "recordedAt": "2014-05-14",
+    "recordedTime": "08:30",
+    "duration": 45.0,
+    "peaks": [
+      10, 13, 24, 40, 39, 25, 29, 7, 4, 4, 20, 5, 10, 27, 20, 24, 32, 52, 14,
+      17, 33, 60, 5, 69, 5, 37, 31, 43, 35, 27, 10, 10, 11, 17, 4, 16, 6, 9, 27,
+      32, 18, 15, 26, 34, 9, 29, 38, 23, 33, 54, 35, 29, 21, 20, 24, 28, 32, 7,
+      38, 44, 26, 40, 54, 16, 19, 16, 22, 16, 34, 23, 63, 100, 46, 32, 29, 26,
+      33, 11, 9, 12, 50, 37, 35, 41, 42, 37, 34, 43, 19, 22, 39, 28, 50, 31, 31,
+      16
+    ],
+    "author": "Scott Lin",
+    "authorUrl": "https://xeno-canto.org/contributor/WECOMLFPFX",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceName": "xeno-canto",
+    "sourceUrl": "https://xeno-canto.org/178198",
+    "changes": "取原錄音第 0–45.0 秒；音量降低 1.2 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  },
+  {
+    "id": "wildlife-eurasian-tree-sparrow",
+    "file": "wildlife-eurasian-tree-sparrow.mp3",
+    "embedUrl": null,
+    "title": {
+      "zh-TW": "麻雀",
+      "en": "Eurasian Tree Sparrow"
+    },
+    "description": {
+      "zh-TW": "早上六點半的臺中市南區，麻雀（Passer montanus）吵成一團。",
+      "en": "Half past six in the morning in South District, Taichung, and the tree sparrows (Passer montanus) are all talking at once."
+    },
+    "category": "nature",
+    "tags": ["鳥"],
+    "county": "臺中市",
+    "place": "南區",
+    "lat": 24.1232,
+    "lng": 120.6808,
+    "locationPrecision": "exact",
+    "recordedAt": "2024-11-13",
+    "recordedTime": "06:30",
+    "duration": 45.0,
+    "peaks": [
+      62, 54, 22, 46, 65, 74, 66, 57, 70, 48, 53, 23, 46, 36, 41, 60, 65, 52,
+      43, 46, 39, 51, 36, 29, 21, 19, 38, 56, 41, 51, 43, 59, 51, 53, 46, 33,
+      21, 58, 24, 39, 36, 63, 59, 41, 36, 35, 43, 34, 50, 51, 54, 56, 44, 40,
+      54, 58, 52, 49, 54, 64, 52, 64, 47, 47, 56, 65, 24, 64, 46, 64, 56, 45,
+      68, 74, 59, 50, 73, 78, 68, 40, 76, 84, 45, 81, 63, 51, 86, 100, 93, 87,
+      84, 85, 77, 61, 54, 57
+    ],
+    "author": "Yiting liao",
+    "authorUrl": "https://xeno-canto.org/contributor/UBWVVBTYFO",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceName": "xeno-canto",
+    "sourceUrl": "https://xeno-canto.org/948614",
+    "changes": "取原錄音第 10–55.0 秒；音量提高 24 dB；頭尾淡入淡出；轉成單聲道 MP3 96 kbps，清除檔內附帶資訊。",
+    "verifiedAt": "2026-12-25",
+    "articles": []
+  }
+]

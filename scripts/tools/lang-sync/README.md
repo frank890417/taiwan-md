@@ -37,6 +37,7 @@
 | `cross-lang-audit.py`        | 全站跨語系健檢（繁中 SSOT 為核心）                                                                                                    |
 | `audit-quality.py`           | Stage Z6 自動品質掃描                                                                                                                 |
 | `status.py`                  | SSOT × translation projection 狀態                                                                                                    |
+| `rewrite-drift-check.py`     | 中文整篇重寫後，譯文該整篇重譯（retrans）還是補譯（patch）；`--out` 寫清單，`--zh` 看單篇 |
 
 ## 🧮 批次準備 / 路由
 

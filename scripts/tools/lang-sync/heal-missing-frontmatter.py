@@ -44,7 +44,7 @@ KN = REPO / "knowledge"
 # 譯文本來就該多出來的欄位，不算「漏」
 TRANSLATION_ONLY = {
     "translatedFrom", "sourceCommitSha", "sourceContentHash",
-    "sourceBodyHash", "translatedAt", "translatedFromInferred",
+    "sourceBodyHash", "translatedAt", "translatedFromInferred", "translatedBy", "patchedBy",
 }
 
 

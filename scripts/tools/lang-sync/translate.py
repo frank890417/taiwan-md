@@ -74,6 +74,7 @@ PASSTHROUGH_FIELDS = _verify_mod.PASSTHROUGH  # frontmatter 卸甲的 passthroug
 _cjkleak_mod = _import_module("cjk-leak-check")
 LEGIT_ZH_SPANS = _cjkleak_mod.LEGIT_ZH_SPANS  # 保留區預標註同源（「」『』《》〈〉判準）
 _structured_mod = _import_module("structured-translate")
+from model_tag import model_tag  # noqa: E402
 parse_zh_frontmatter = _structured_mod.parse_zh_frontmatter  # zh frontmatter → (dict, body)
 yaml_single_quote = _structured_mod.yaml_single_quote        # 單引號＋撇號雙寫跳脫（129 檔教訓）
 render_scalar = _structured_mod.render_scalar                # bool/int/float/date 型別保真複製
@@ -237,6 +238,7 @@ class TranslationCascade:
 
     def __init__(self, backends: list[TranslationBackend]):
         self.backends = backends
+        self.last_backend: TranslationBackend | None = None   # 最近一次成功的那個（寫 translatedBy 用）
 
     def translate(self, system: str, user: str, **kw) -> tuple[str, str]:
         """Try each backend in order. Return (output, backend_name).
@@ -259,6 +261,7 @@ class TranslationCascade:
 
             try:
                 output = backend.translate(system, user, **kw)
+                self.last_backend = backend
                 return output, backend.name
             except BackendRateLimited as e:
                 errors.append(f"{backend.name}: rate-limited → {e}")
@@ -1070,6 +1073,11 @@ def translate_one(article: dict, lang: str, cascade: TranslationCascade,
                 )
                 continue
             return False, f"{last_partial_err} via {backend_used} — not saved", backend_used
+
+        # 哪個模型翻的（issue #2149／#2160）。placeholder 是派工前寫的，那時還不知道 cascade
+        # 會落到哪個 backend，所以在這裡補；上面的閘門量的是補之前的內容，多一行不影響。
+        if tag := model_tag(getattr(cascade, "last_backend", None)):
+            output = f"{output[:fm_end]}\ntranslatedBy: {yaml_single_quote(tag)}{output[fm_end:]}"
 
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(output + "\n", encoding="utf-8")

@@ -34,7 +34,7 @@ This decision rewrote the history of Taiwanese art.
 
 ## From Primary School Teacher to Taiwan Art Exhibition Laureate
 
-Li Mei-shu (1<0xA0>1902–1983) was born into a grain merchant family in Sanxia; at age 17, he launched a school-wide art exhibition at Taipei Normal School. In 1920, when the sculptor Huang Tu-shui became the first Taiwanese artist to be selected for the "Imperial Art Exhibition" (Teiten) with his work _Mountain Shepherd_, young artists including Li Mei-shu were deeply shaken.
+Li Mei-shu (1902–1983) was born into a grain merchant family in Sanxia; at age 17, he launched a school-wide art exhibition at Taipei Normal School. In 1920, when the sculptor Huang Tu-shui became the first Taiwanese artist to be selected for the "Imperial Art Exhibition" (Teiten) with his work _Mountain Shepherd_, young artists including Li Mei-shu were deeply shaken.
 
 After graduating from normal school in 1922, Li Mei-shu went to teach at Ruifang Public School. He originally intended to study art in Japan, but his father opposed the idea. In 1924, he joined the "Summer Art Workshop" organized by Ishikawa Kin'ichirō, where he met artists such as Ni Chiang-huai, Chen Chih-chi, Li Shih-chiao, and Chen Cheng-po.
 

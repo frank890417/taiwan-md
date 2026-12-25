@@ -193,7 +193,8 @@ stale 的改動比例**中位 2.8%**（7 行／204 行），78% 改動 <10%—�
    順序上排在 diff-patch 之前——最便宜的路徑先試。
 1. **章節級 diff-patch**（已上線 `patch-translate.py`）：只重翻被碰過的 H2 章節，
    未動章節保持 byte-identical。對齊單位選章節不選行——章節邊界清楚且譯文與 zh
-   一一對應，行級映射跨語言不可靠。章節數不等或改動 >50% 時 fallback 全文重翻。
+   一一對應，行級映射跨語言不可靠。改動 >50% 時 fallback 全文重翻。
+   章節數不等時先由 `chapter_align.py` 對齊，只補缺的章、改到的章與改到的腳註，算不出來才整篇重翻（2026-12-25，見下方「重翻時保住已譯對的內容」）。
    **實測 64.6% 的 stale 可 patch，但節省隨「被碰章節數」而非改動比例**（每章是
    獨立的模型往返）：1 章節省 95%，4 章節打平。所以 §0 的無呼叫路徑價值更高。
 2. **順稿層**（待設計）：patch 後的銜接處可能生硬（新譯章節與舊譯章節的語氣、
@@ -248,6 +249,20 @@ python3 scripts/tools/lang-sync/sovereignty-drift-check.py --since '7 days ago'
 中華台北名義參賽」）；印地文〈黨外〉把「全面改選」譯成「重新團聚」；西文〈蔣渭水〉
 把「福建省臺灣道」譯成「臺灣省福建府」；阿文〈施琅〉把「臺灣府」譯成省。其餘是闔家團聚、歷史機關名這類
 正常用法。
+
+### 重翻時保住已譯對的內容（2026-12-25，[issue #2160](https://github.com/frank890417/taiwan-md/issues/2160)）
+
+- **章節數不等不再直接整篇重翻**：`chapter_align.py` 拿舊中文、新中文、舊譯文三份對齊，沒改而且對得起來的章原樣沿用。
+  有三種「少一章」：整章不見就補翻，只有標題不見就把內容切回來、只補標題，`###` 被抬成 `##` 就降回去。
+  一章只要不確定就重翻，不猜。先看會怎麼判：`patch-translate.py <zh> --lang <lang> --dry-run`。
+- **章節鎖 `config/babel-locks.tsv`**：讀者或維護者改對的章，用 `chapter_locks.py add` 登記，不會過期。
+  中文那一章沒改，補丁與整篇重翻都原樣保留；中文改了就照常重翻並在 log 印 ⚠️。
+  委派給 agent 的批次不經過 dispatcher，交件後跑 `chapter_locks.py check`。
+- **成對檢查 `sovereignty-pair-check.py`**：原文出現「中國台灣」、譯文卻寫中華台北，這類條件綁在原文上的錯。
+  dispatcher 每收一份就寫進 log，只報告、不擋。要掃存量用 `--all`。
+- **frontmatter 的 `translatedBy`／`patchedBy`**：翻整篇的模型／最近一次補丁的模型。舊譯文沒有這兩欄，不回填。
+
+回放數字與限制：[reports/babel-chapter-align-2026-12-25.md](../../reports/babel-chapter-align-2026-12-25.md)。
 
 ## 重啟有成本——修完不要立刻重啟（2026-07-27 自我觀察）
 

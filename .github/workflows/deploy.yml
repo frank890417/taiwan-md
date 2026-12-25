@@ -63,6 +63,8 @@ jobs:
       OG_ENGINE: satori
     steps:
       - name: Checkout
+        # 2026-12-25 run 51757450668 在這一步停住 34 分鐘不動；平常一兩分鐘完成。
+        timeout-minutes: 10
         uses: actions/checkout@v5
         with:
           fetch-depth: 0

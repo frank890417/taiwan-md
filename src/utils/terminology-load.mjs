@@ -45,6 +45,22 @@ const flat = (s) =>
     .split('\n')
     .join(' ')
     .trim();
+/**
+ * 補充欄依空行分段，句子結束處的換行也算一段；段內折行接回去（兩側都是中日韓字就不留空白）。字一個不少。
+ * notes 那格維持單行（flat），結構化資料與嵌入小卡讀它。
+ */
+const CJK = '[\\u3000-\\u303f\\u4e00-\\u9fff\\uff00-\\uffef]';
+const CJK_BREAK = new RegExp(`(${CJK})\\s*\\n\\s*(?=${CJK})`, 'g');
+const blocks = (s) =>
+  String(s ?? '')
+    .split(/\n\s*\n|(?<=[。！？：])[ \t]*\n/)
+    .map((b) =>
+      b
+        .trim()
+        .replace(CJK_BREAK, '$1')
+        .replace(/\s*\n\s*/g, ' '),
+    )
+    .filter(Boolean);
 const str = (s) => (s == null ? '' : String(s)).trim();
 
 /**
@@ -54,7 +70,7 @@ const str = (s) => (s == null ? '' : String(s)).trim();
  *   hongkong: string, english: string, category: string, subcategory: string,
  *   forkKey: string, origin: string, taiwanPath: string, chinaPath: string,
  *   forkPoint: string, forkCause: string, usageExample: string, usageNote: string,
- *   notes: string, sources: string[], updated: string
+ *   notes: string, notesBlocks: string[], sources: string[], updated: string
  * }>>}
  */
 export async function loadTerminology(termDir) {
@@ -102,6 +118,7 @@ export async function loadTerminology(termDir) {
       usageExample: flat(d.usage?.example),
       usageNote: flat(d.usage?.note || d.usage?.exceptions),
       notes: flat(d.notes),
+      notesBlocks: blocks(d.notes),
       sources: (d.sources ?? []).filter(Boolean).map((s) => String(s)),
       updated: str(d.updated ?? d.added),
     });

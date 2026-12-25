@@ -32,7 +32,7 @@ import {
   recordPropDeps,
 } from '../../utils/build-deps';
 import Layout from '../../layouts/Layout.astro';
-import PageHero from '../../components/PageHero.astro';
+import Icon from '../../components/Icon.astro';
 import EmbedPopover from '../../components/embed/EmbedPopover.astro';
 import { termEmbedTrigger } from '../../utils/embed/triggers';
 import AliasGate from '../../components/AliasGate.astro';
@@ -47,7 +47,9 @@ import {
   termWording,
   termGloss,
   termSeo,
+  termSourceLabel,
   termSourceLink,
+  termInlineHtml,
 } from '../../utils/terminology-wording';
 // NB: fs/path/yaml are imported *inside* getStaticPaths (Astro runs it in an
 // isolated context). The page body works purely off Astro.props, so it needs
@@ -89,6 +91,11 @@ const forkTypeBlurbs: Record<string, string> = {
 
 // Props shape passed from getStaticPaths → body. Pre-flattened so the body does
 // no digging into nested/legacy shapes.
+interface TermRef {
+  id: string;
+  taiwan: string;
+  china: string;
+}
 interface TermProps {
   id: string;
   taiwan: string; // display.taiwan verbatim (may contain " / " alternatives)
@@ -107,9 +114,15 @@ interface TermProps {
   usageExample: string;
   usageNote: string;
   notes: string;
+  /** notes 依空行分段（同一份字，只是保留原本的段落） */
+  notesBlocks: string[];
   sources: string[];
   updated: string;
-  related: { id: string; taiwan: string; china: string }[];
+  /** data/terminology/ 底下的檔名；id 跟檔名不一定相同（video-conference ← 視訊會議.yaml） */
+  file: string;
+  related: TermRef[];
+  prev?: TermRef;
+  next?: TermRef;
   /** 有值＝這一頁是英文別名（值是別名 slug），渲染跳轉殼，p 是正本詞條的 props */
   aliasOf?: string;
   /** 逐詞分享圖（/og-term/{id}.png?v=指紋），沒有圖時是 ''，頁面退回全站預設圖 */
@@ -159,23 +172,75 @@ export async function getStaticPaths() {
     list.sort((a, b) => a.taiwan.localeCompare(b.taiwan, 'zh-TW'));
   }
 
-  const paths: any[] = entries.map((e) => {
-    // Related: same category, window of neighbours around this entry, 4–8 items.
-    const sibs = byCategory.get(e.category || '_uncategorized') || [];
-    const idx = sibs.findIndex((s) => s.id === e.id);
-    let related: { id: string; taiwan: string; china: string }[] = [];
-    if (sibs.length > 1) {
-      const others = sibs.filter((_, i) => i !== idx);
-      // take up to 8 nearest neighbours (4 before + 4 after, then trim)
-      const start = Math.max(0, idx - 4);
-      const window = others.slice(Math.max(0, start), Math.max(0, start) + 8);
-      const picked = (window.length >= 4 ? window : others).slice(0, 8);
-      related = picked.map((s) => ({
-        id: s.id,
-        taiwan: s.taiwan,
-        china: s.chinaClean,
-      }));
+  // 相關詞（2026-12-25 改版）：原本取同分類排序上的前後鄰居，「內耗」旁邊只會是筆畫
+  // 相近的詞。現在先挑跟它共用兩個字的（視頻會議 ↔ 視頻監視），再挑同子分類的，最後
+  // 依序用同一種分歧、鄰居補滿。候選只在同分類裡找，頁面輸入帳的群組（terminology-category）不變。
+  const bigrams = (s: string): string[] => {
+    const out = new Set<string>();
+    for (const run of s.match(/[\u4e00-\u9fff]+/g) || []) {
+      for (let i = 0; i + 2 <= run.length; i++) out.add(run.slice(i, i + 2));
     }
+    return [...out];
+  };
+  const grams = new Map<Parsed, string[]>(
+    entries.map((e) => [e, bigrams(`${e.chinaClean} ${e.taiwan}`)]),
+  );
+  const posOf = new Map<Parsed, number>();
+  const gramIndex = new Map<string, Map<string, Parsed[]>>();
+  for (const [key, list] of byCategory) {
+    const idx = new Map<string, Parsed[]>();
+    list.forEach((e, i) => {
+      posOf.set(e, i);
+      for (const g of grams.get(e)!) {
+        if (!idx.has(g)) idx.set(g, []);
+        idx.get(g)!.push(e);
+      }
+    });
+    gramIndex.set(key, idx);
+  }
+  const toRef = (e: Parsed): TermRef => ({
+    id: e.id,
+    taiwan: e.taiwan,
+    china: e.chinaClean,
+  });
+  const RELATED_MAX = 6;
+
+  const paths: any[] = entries.map((e) => {
+    const key = e.category || '_uncategorized';
+    const sibs = byCategory.get(key)!;
+    const pos = posOf.get(e)!;
+    const prev = sibs[pos - 1];
+    const next = sibs[pos + 1];
+    const near = (a: Parsed, b: Parsed) =>
+      Math.abs(posOf.get(a)! - pos) - Math.abs(posOf.get(b)! - pos) ||
+      posOf.get(a)! - posOf.get(b)!;
+
+    const shared = new Map<Parsed, number>();
+    for (const g of grams.get(e)!) {
+      for (const o of gramIndex.get(key)!.get(g)!) {
+        if (o !== e) shared.set(o, (shared.get(o) || 0) + 1);
+      }
+    }
+    const picked = new Set<Parsed>(
+      [...shared.keys()]
+        .sort((a, b) => shared.get(b)! - shared.get(a)! || near(a, b))
+        .slice(0, RELATED_MAX),
+    );
+    // 由近到遠往兩側補：同子分類 → 同一種分歧 → 同分類；上一個／下一個另有入口，不重複放
+    const tiers: ((o: Parsed) => boolean)[] = [
+      (o) => Boolean(e.subcategory) && o.subcategory === e.subcategory,
+      (o) => Boolean(e.forkKey) && o.forkKey === e.forkKey,
+      () => true,
+    ];
+    for (const ok of tiers) {
+      for (let d = 1; d < sibs.length && picked.size < RELATED_MAX; d++) {
+        for (const o of [sibs[pos - d], sibs[pos + d]]) {
+          if (!o || o === prev || o === next || !ok(o)) continue;
+          if (picked.size < RELATED_MAX) picked.add(o);
+        }
+      }
+    }
+    const related = [...picked].map(toRef);
 
     const props: TermProps = {
       id: e.id,
@@ -195,9 +260,13 @@ export async function getStaticPaths() {
       usageExample: e.usageExample,
       usageNote: e.usageNote,
       notes: e.notes,
+      notesBlocks: e.notesBlocks,
       sources: e.sources,
       updated: e.updated,
+      file: e.file,
       related,
+      prev: prev && toRef(prev),
+      next: next && toRef(next),
       ogImage: ogHashes[e.id]
         ? `/og-term/${encodeURIComponent(e.id)}.png?v=${ogHashes[e.id].slice(0, 8)}`
         : '',
@@ -356,16 +425,17 @@ const wording = termWording({
 // original「{china} 台灣怎麼說」title + description unchanged.
 // The fork blurb stays gated on showFork (never assert an unsupported 1949 claim
 // in the snippet); the「算不算中國用語」tail is kept when it fits in 160 chars.
+const gloss = termGloss({
+  origin,
+  china: p.china,
+  taiwanTerms: p.taiwan.split(/\s*\/\s*/),
+  forkKey: p.forkKey,
+  category: p.category,
+});
 const seo = termSeo({
   china: p.china,
   taiwanPrimary,
-  gloss: termGloss({
-    origin,
-    china: p.china,
-    taiwanTerms: p.taiwan.split(/\s*\/\s*/),
-    forkKey: p.forkKey,
-    category: p.category,
-  }),
+  gloss,
   seoLead: wording.seoLead,
   forkBlurb: showFork && forkBlurb ? forkBlurb : '',
   bucket: wording.bucket,
@@ -384,28 +454,52 @@ const aliasStub = p.aliasOf
     }
   : undefined;
 
-// Has any etymology sub-part to show? (uses scrubbed values — placeholders gone)
-const hasEtymology = hasRealEtymology;
-
-// Etymology rows — only non-empty parts (never an empty label / dangling colon).
-const etymologyRows: { label: string; value: string }[] = [];
-if (origin) etymologyRows.push({ label: '詞源', value: origin });
-if (taiwanPath) etymologyRows.push({ label: '台灣這邊', value: taiwanPath });
-if (chinaPath) etymologyRows.push({ label: '中國那邊', value: chinaPath });
-if (forkPoint) etymologyRows.push({ label: '分歧點', value: forkPoint });
-if (forkCause) etymologyRows.push({ label: '為什麼會分歧', value: forkCause });
-
 // Sources: http(s) lines become links (href stops at the first space or 全形括號,
 // so「網址（說明）」keeps a working link), everything else renders as a citation.
-const sourceRows = p.sources.map((s) => ({ raw: s, link: termSourceLink(s) }));
+const sourceRows = p.sources.map((raw) => {
+  const link = termSourceLink(raw);
+  return {
+    raw,
+    link,
+    ...(link ? termSourceLabel(link.href) : { host: '', path: '' }),
+    note: link ? link.label.slice(link.href.length) : '',
+  };
+});
 
-// Direct-answer lead: a prose answer high in the body gives Google a real snippet
-// (the thin pages had none) and answers both「{china}台灣用語」and the「是支語嗎」
-// intent in plain, non-judgmental language. Which sentence it is depends on the
-// bucket (E / F / evidenced / unverified), see terminology-wording.ts.
-const leadAnswer = wording.lead;
+// ── 版面用的字（2026-12-25 改版）────────────────────────────────────────────
+// 讀者到這頁的順序：台灣怎麼說 → 什麼意思、差在哪 → 例外與例句 → 來龍去脈 → 來源。
+// 同一句話只講一次：說法在頁首、差別在導言、分歧類型接在導言後面；常見問題收合在
+// 最後（FAQPage 結構化資料要求頁面上看得到同樣的字，所以留著）。
+const taiwanOthers = p.taiwan.split(/\s*\/\s*/).slice(1);
+// 「窩心（暖心義；南方固有用法）」：括號註記跟在大字後面、小一號，不拖小主詞
+const [, wordMain, wordNote] = taiwanPrimary.match(/^([^（(]+)([（(].*)$/) || [
+  ,
+  taiwanPrimary,
+  '',
+];
+// 頁首大字依字數分三級（拉丁字母算半個字），長說法不會把手機第一屏撐滿
+const wordLen = [...wordMain].reduce(
+  (n, ch) => n + (/[\u0000-\u024f]/.test(ch) ? 0.55 : 1),
+  0,
+);
+const wordSize = wordLen <= 5 ? 'lg' : wordLen <= 9 ? 'md' : 'sm';
+// 字義句是 origin 的原文；整段 origin 就只有那一句時，來龍去脈不再重印一次
+const bare = (v: string) => v.replace(/[\s。]/g, '');
+const originIsGloss = Boolean(
+  gloss.gloss && bare(gloss.gloss).endsWith(bare(origin)),
+);
+const originShown = originIsGloss ? '' : origin;
+const hasStory = Boolean(
+  originShown || taiwanPath || chinaPath || forkPoint || forkCause,
+);
+// 補充欄很長時（查證紀錄動輒上千字）先給第一段，其餘收合
+const notesBlocks = notesClean ? p.notesBlocks : [];
+const notesFold = notesBlocks.length > 1 && notesClean.length > 260;
+const notesOpen = notesFold ? notesBlocks.slice(0, 1) : notesBlocks;
+const notesRest = notesFold ? notesBlocks.slice(1) : [];
 const termTrigger = termEmbedTrigger(p.id);
-const leadExtra = showFork && forkBlurb ? forkBlurb : '';
+const termHref = (id: string) => `/terminology/${encodeURIComponent(id)}/`;
+const firstOf = (v: string) => v.split(/\s*\/\s*/)[0];
 
 // ── FAQ (2026-06-22) ────────────────────────────────────────────────────────
 // Visible Q&A that mirrors the FAQPage JSON-LD (schema must match visible text).
@@ -461,355 +555,295 @@ const faqLD = {
     image={p.ogImage || undefined}
     readerSettings={true}
   >
-    <main class="term-detail-page flex min-h-screen flex-col bg-[#f8f8f8]">
-      <!-- ── Hero: the {china} → {taiwan} answer, stated plainly ─────────────── -->
-      <PageHero
-        bgVariant="solid"
-        bgColor="#1a1a2e"
-        bgTone="dark"
-        titleVariant="inherit"
-        titleSize="md"
-        containerWidth="narrow"
-        padding="compact"
-      >
-        <Fragment slot="eyebrow">用語保存計畫 ・ 台灣與中國用語對照</Fragment>
-        <Fragment slot="title">
-          <span class="block text-[0.6em] font-normal opacity-70">
+    <main class="term-detail-page">
+      <!-- ── 頁首：台灣怎麼說 ─────────────────────────────────────────── -->
+      <header class="td-head">
+        <div class="td-wrap">
+          <nav class="td-crumb" aria-label="所在位置">
+            <a href="/terminology/">用語保存計畫</a>
             {
-              wording.bucket === 'same-word'
-                ? `「${p.chinaRaw}」台灣與中國都用，台灣比較常說`
-                : `中國說「${p.chinaRaw}」，台灣說`
+              p.subcategory && (
+                <Fragment>
+                  <span aria-hidden="true">／</span>
+                  <a
+                    href={`/terminology/?subcat=${encodeURIComponent(p.subcategory)}`}
+                  >
+                    {p.subcategory}
+                  </a>
+                </Fragment>
+              )
             }
-          </span>
-          {taiwanPrimary}
-        </Fragment>
-        <Fragment slot="subtitle">
-          {
-            p.taiwan !== taiwanPrimary
-              ? `台灣完整說法：${p.taiwan}`
-              : wording.heroSubtitle
-          }
-        </Fragment>
-
-        <div class="mt-6 flex flex-wrap justify-center gap-2">
-          {
-            showFork && forkLabel && (
-              <span
-                class="inline-flex items-center rounded-full border px-3 py-[0.3rem] text-[0.8rem] font-semibold"
-                style={`background:${forkColor}22;color:#fff;border-color:${forkColor}88`}
-              >
-                {forkLabel}
-              </span>
-            )
-          }
-          {
-            p.hongkong && (
-              <span class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-[0.3rem] text-[0.8rem] text-white/85">
-                香港：{p.hongkong}
-              </span>
-            )
-          }
-          {
-            p.english && (
-              <span class="inline-flex items-center rounded-full border border-white/25 bg-white/10 px-3 py-[0.3rem] text-[0.8rem] italic text-white/85">
-                {p.english}
-              </span>
-            )
-          }
-        </div>
-      </PageHero>
-
-      <!-- ── Body column ───────────────────────────────────────────────────── -->
-      <div
-        class="mx-auto box-border w-full max-w-[760px] flex-1 px-[var(--space-page-x,2rem)] py-10 max-[640px]:px-4 max-[640px]:py-6"
-      >
-        <!-- The mapping card: the literal answer, big and scannable -->
-        <div
-          class="mb-8 flex items-stretch gap-3 rounded-2xl border-[1.5px] border-[#e5e5e5] bg-white p-6 max-[520px]:flex-col"
-        >
-          <div
-            class="flex flex-1 flex-col items-center justify-center gap-1 text-center"
-          >
-            <span
-              class="text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#94a3b8]"
-              >中國用語</span
+          </nav>
+          <h1 class="td-title">
+            <span class="td-ask">
+              {
+                wording.bucket === 'same-word'
+                  ? `「${p.chinaRaw}」台灣與中國都用，台灣比較常說`
+                  : `中國說「${p.chinaRaw}」，台灣說`
+              }
+            </span>
+            <span class="td-word hero-title" data-size={wordSize}
+              >{wordMain}{wordNote && <small>{wordNote}</small>}</span
             >
-            <span
-              class="font-[var(--font-editorial,Georgia,serif)] text-[1.6rem] font-bold leading-tight text-[#64748b]"
-              >{p.chinaRaw}</span
-            >
-          </div>
-          <div
-            class="flex items-center justify-center text-[1.5rem] text-[#cbd5e1] max-[520px]:rotate-90"
-          >
-            →
-          </div>
-          <div
-            class="flex flex-1 flex-col items-center justify-center gap-1 text-center"
-          >
-            <span
-              class="text-[0.75rem] font-semibold uppercase tracking-[0.1em] text-[#27ae60]"
-              >台灣用語</span
-            >
-            <span
-              class="font-[var(--font-editorial,Georgia,serif)] text-[1.6rem] font-bold leading-tight text-[#1a1a2e]"
-              >{p.taiwan}</span
-            >
-          </div>
-        </div>
-
-        <!-- Direct answer — prose lead: SERP snippet + 台灣用語/算中國用語嗎 intent -->
-        <p class="mb-8 text-[1.05rem] leading-[1.9] text-[#333]">
-          <span class="font-semibold text-[#1a1a2e]">{leadAnswer}</span>
-          {leadExtra && <span class="text-[#555]">{leadExtra}</span>}
-        </p>
-
-        <!-- 分享與嵌入：平台分享鈕、複製連結、手機原生分享（reports/share-copy-ux-2026-12-10.md）；
-           在原地開嵌入面板（reports/design-embed-modules-2026-12-02.md §十一） -->
-        <div class="-mt-4 mb-8 flex flex-wrap items-center gap-x-3 gap-y-2">
-          <ShareLinks url={shareUrl} title={seoTitle} />
-          <a
-            {...termTrigger}
-            class="inline-flex items-center gap-1.5 rounded-full border border-[#1a1a2e] bg-[#1a1a2e] px-3.5 py-1.5 text-[0.82rem] font-medium text-white no-underline hover:bg-[#2d2d50] hover:no-underline"
-          >
-            ⧉ <span>把這張台灣說法小卡放進你的網站</span>
-          </a>
-        </div>
-
-        <!-- Scope / exception callout (issue #1286) — rendered high and loud so a
-           reader never walks away thinking the WHOLE word is a China-usage when
-           only part of it is (e.g. 陰陽怪氣: verb usage = China-internet, but the
-           adjective is MoE-dictionary standard Mandarin; 質量: physics "mass" is
-           legit everywhere). Source: usage.note / usage.exceptions in the YAML.
-           Placeholder values（「無」etc.）are scrubbed above. -->
-        {
-          usageNote && (
-            <aside class="mb-8 rounded-xl border-[1.5px] border-[#f0c36d] bg-[#fffaf0] p-4">
-              <h2 class="mb-1 text-[0.95rem] font-bold text-[#8a6d1a]">
-                ⚠️ 例外與適用範圍
-              </h2>
-              <p class="m-0 text-[0.92rem] leading-[1.8] text-[#5c4d1f]">
-                {usageNote}
+          </h1>
+          {
+            taiwanOthers.length > 0 && (
+              <p class="td-also">
+                <span class="td-tag">也說</span>
+                {taiwanOthers.map((w) => (
+                  <span class="td-alt">{w}</span>
+                ))}
               </p>
-            </aside>
-          )
-        }
+            )
+          }
+          {
+            (p.hongkong || p.english) && (
+              <dl class="td-other">
+                {p.hongkong && (
+                  <div>
+                    <dt>香港</dt>
+                    <dd>{p.hongkong}</dd>
+                  </div>
+                )}
+                {p.english && (
+                  <div>
+                    <dt>英文</dt>
+                    <dd lang="en">{p.english}</dd>
+                  </div>
+                )}
+              </dl>
+            )
+          }
+        </div>
+      </header>
 
-        <!-- fork_type explanation (gated: no unsupported historical claims) -->
-        {
-          showFork && forkLabel && forkBlurb && (
-            <section class="mb-8">
-              <h2 class="mb-2 flex items-center gap-2 text-[1.05rem] font-bold text-[#1a1a2e]">
-                <span
-                  class="inline-flex items-center rounded-md px-2 py-[0.15rem] text-[0.8rem] font-bold"
-                  style={`background:${forkColor}1f;color:${forkColor}`}
-                >
+      <div class="td-wrap td-grid">
+        <article class="td-main">
+          <!-- 導言：字義（origin 原文裡的定義句）＋差在哪＋分歧類型 -->
+          <div class="td-lead">
+            {gloss.gloss && <p>{gloss.gloss}</p>}
+            <p>{wording.lead}</p>
+          </div>
+          {
+            showFork && forkLabel && forkBlurb && (
+              <p class="td-fork">
+                <span class="td-fork-name" style={`--fork:${forkColor}`}>
                   {forkLabel}
                 </span>
-                這是哪一種分歧？
-              </h2>
-              <p class="m-0 text-[0.95rem] leading-[1.8] text-[#444]">
                 {forkBlurb}
               </p>
-            </section>
-          )
-        }
+            )
+          }
 
-        <!-- etymology — only non-empty parts -->
-        {
-          hasEtymology && (
-            <section class="mb-8">
-              <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">
-                詞源與來龍去脈
-              </h2>
-              <dl class="m-0 flex flex-col gap-3">
-                {etymologyRows.map((row) => (
-                  <div class="rounded-xl border border-[#eee] bg-white p-4">
-                    <dt class="mb-1 text-[0.75rem] font-bold uppercase tracking-[0.08em] text-[#94a3b8]">
-                      {row.label}
-                    </dt>
-                    <dd class="m-0 text-[0.92rem] leading-[1.75] text-[#444]">
-                      {row.value}
-                    </dd>
+          <!-- 例外與適用範圍（issue #1286）：排在最前面、比其他段醒目，讀者才不會以為
+             整個詞都是中國用語（陰陽怪氣只有動詞用法是；質量在物理學是正用）。 -->
+          {
+            usageNote && (
+              <aside class="td-note">
+                <h2>
+                  <Icon name="alert" />
+                  例外與適用範圍
+                </h2>
+                <p set:html={termInlineHtml(usageNote)} />
+              </aside>
+            )
+          }
+
+          {
+            usageExample && (
+              <section class="td-sec">
+                <h2>台灣人會這樣說</h2>
+                <blockquote class="td-example">{usageExample}</blockquote>
+              </section>
+            )
+          }
+
+          {
+            hasStory && (
+              <section class="td-sec">
+                <h2>詞源與來龍去脈</h2>
+                {originShown && <p>{originShown}</p>}
+                {(taiwanPath || chinaPath) && (
+                  <div class="td-paths">
+                    {taiwanPath && (
+                      <div class="td-path td-path-tw">
+                        <h3>台灣這邊</h3>
+                        <p>{taiwanPath}</p>
+                      </div>
+                    )}
+                    {chinaPath && (
+                      <div class="td-path">
+                        <h3>中國那邊</h3>
+                        <p>{chinaPath}</p>
+                      </div>
+                    )}
                   </div>
+                )}
+                {(forkPoint || forkCause) && (
+                  <dl class="td-facts">
+                    {forkPoint && (
+                      <div>
+                        <dt>分歧點</dt>
+                        <dd>{forkPoint}</dd>
+                      </div>
+                    )}
+                    {forkCause && (
+                      <div>
+                        <dt>為什麼會分歧</dt>
+                        <dd>{forkCause}</dd>
+                      </div>
+                    )}
+                  </dl>
+                )}
+              </section>
+            )
+          }
+
+          {
+            notesBlocks.length > 0 && (
+              <section class="td-sec">
+                <h2>補充</h2>
+                {notesOpen.map((b) => (
+                  <p set:html={termInlineHtml(b)} />
                 ))}
-              </dl>
-            </section>
-          )
-        }
-
-        <!-- usage example — how a Taiwanese actually says it -->
-        {
-          usageExample && (
-            <section class="mb-8">
-              <h2 class="mb-2 text-[1.05rem] font-bold text-[#1a1a2e]">
-                台灣人會這樣說
-              </h2>
-              <blockquote class="m-0 rounded-xl border-l-[3px] border-[#27ae60] bg-white px-5 py-4 text-[0.98rem] leading-[1.85] text-[#333]">
-                {usageExample}
-              </blockquote>
-              {/* usageNote moved to the ⚠️ 例外與適用範圍 callout above (issue
-                #1286) — it used to render here in small gray text, gated on
-                usageExample existing, which made it invisible on ~95% of the
-                entries that carry a real usage.exceptions value. */}
-            </section>
-          )
-        }
-
-        <!-- notes (only if real content — attribution-only notes scrubbed) -->
-        {
-          notesClean && (
-            <section class="mb-8">
-              <h2 class="mb-2 text-[1.05rem] font-bold text-[#1a1a2e]">補充</h2>
-              <p class="m-0 text-[0.92rem] leading-[1.8] text-[#444]">
-                {notesClean}
-              </p>
-            </section>
-          )
-        }
-
-        <!-- category / subcategory chips → /terminology (no URL-param filter exists) -->
-        <section class="mb-8 flex flex-wrap items-center gap-2">
-          <span class="text-[0.8rem] text-[#94a3b8]">分類：</span>
-          {
-            p.category && (
-              <a
-                href="/terminology"
-                class="rounded-full border border-[#ddd] bg-white px-3 py-[0.25rem] text-[0.8rem] font-semibold text-[#555] no-underline transition-colors hover:border-[#1a1a2e] hover:text-[#1a1a2e]"
-              >
-                {p.category}
-              </a>
+                {notesRest.length > 0 && (
+                  <details class="td-more">
+                    <summary>
+                      <span>看其餘 {notesRest.length} 段</span>
+                      <Icon name="chevron-down" />
+                    </summary>
+                    {notesRest.map((b) => (
+                      <p set:html={termInlineHtml(b)} />
+                    ))}
+                  </details>
+                )}
+              </section>
             )
           }
+
           {
-            p.subcategory && (
-              <a
-                href="/terminology"
-                class="rounded-full border border-[#ddd] bg-white px-3 py-[0.25rem] text-[0.8rem] text-[#666] no-underline transition-colors hover:border-[#1a1a2e] hover:text-[#1a1a2e]"
-              >
-                {p.subcategory}
-              </a>
+            sourceRows.length > 0 && (
+              <section class="td-sec">
+                <h2>來源</h2>
+                <ul class="td-src">
+                  {sourceRows.map((r) => (
+                    <li>
+                      {r.link ? (
+                        <Fragment>
+                          <a
+                            href={r.link.href}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            <span class="td-host">{r.host}</span>
+                            {r.path}
+                          </a>
+                          {r.note}
+                        </Fragment>
+                      ) : (
+                        r.raw
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </section>
             )
           }
-        </section>
 
-        <!-- FAQ — visible Q&A mirroring the FAQPage JSON-LD -->
-        <section class="mb-8">
-          <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">常見問題</h2>
-          <dl class="m-0 flex flex-col gap-3">
+          <!-- 常見問題：字跟 FAQPage 結構化資料逐字相同 -->
+          <section class="td-sec td-faq" aria-label="常見問題">
             {
               faqEntries.map((f) => (
-                <div class="rounded-xl border border-[#eee] bg-white p-4">
-                  <dt class="mb-1 text-[0.92rem] font-bold text-[#1a1a2e]">
-                    {f.q}
-                  </dt>
-                  <dd class="m-0 text-[0.92rem] leading-[1.75] text-[#444]">
-                    {f.a}
-                  </dd>
-                </div>
+                <details class="td-more">
+                  <summary>
+                    <span>{f.q}</span>
+                    <Icon name="chevron-down" />
+                  </summary>
+                  <p>{f.a}</p>
+                </details>
               ))
             }
-          </dl>
-        </section>
+          </section>
 
-        <!-- CTA: whole-paragraph converter -->
-        <a
-          href="/terminology/converter"
-          class="mb-10 flex items-center justify-between gap-4 rounded-2xl border-[1.5px] border-[#1a1a2e] bg-[#1a1a2e] p-5 text-white no-underline transition-colors hover:bg-[#2d2d50] hover:no-underline"
-        >
-          <div class="flex flex-col gap-1">
-            <span class="text-[1rem] font-bold">想轉換整段文字？</span>
-            <span class="text-[0.85rem] opacity-80"
-              >用台灣用語轉換器，一鍵把整篇中國用語換成台灣說法</span
+          <!-- 分享、嵌入、回報（reports/share-copy-ux-2026-12-10.md、
+             reports/design-embed-modules-2026-12-02.md §十一） -->
+          <div class="td-actions">
+            <ShareLinks url={shareUrl} title={seoTitle} />
+            <a {...termTrigger} class="td-link">放進你的網站</a>
+            <a
+              href={`https://github.com/frank890417/taiwan-md/blob/main/data/terminology/${encodeURIComponent(p.file)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="td-link">在 GitHub 看這個詞條</a
             >
+            {p.updated && <span class="td-date">更新於 {p.updated}</span>}
           </div>
-          <span class="whitespace-nowrap text-[1.4rem]">🔄</span>
-        </a>
+        </article>
 
-        <!-- 嵌入中心入口（reports/design-embed-modules-2026-12-02.md §5.4） -->
-        <p class="-mt-6 mb-10 text-[0.85rem] text-[#666]">
-          想把「{taiwanPrimary}」這張台灣說法小卡放進你的網站？
-          <a {...termTrigger} class="font-bold text-[#1a1a2e] underline"
-            >嵌入這個詞條 →</a
-          >
-        </p>
-
-        <!-- related terms (internal linking) -->
-        {
-          p.related.length > 0 && (
-            <section class="mb-6">
-              <h2 class="mb-3 text-[1.05rem] font-bold text-[#1a1a2e]">
-                相關用語
-              </h2>
-              <div class="grid grid-cols-2 gap-3 max-[480px]:grid-cols-1">
-                {p.related.map((r) => (
-                  <a
-                    href={`/terminology/${encodeURIComponent(r.id)}`}
-                    class="flex flex-col gap-[0.15rem] rounded-xl border border-[#eee] bg-white p-3 no-underline transition-all hover:border-[#ccc] hover:shadow-[0_2px_10px_rgba(0,0,0,0.06)] hover:no-underline"
-                  >
-                    <span class="font-[var(--font-editorial,Georgia,serif)] text-[1.05rem] font-bold text-[#1a1a2e]">
-                      {r.taiwan.split(/\s*\/\s*/)[0]}
-                    </span>
-                    <span class="text-[0.78rem] text-[#94a3b8]">
-                      中國：{r.china}
-                    </span>
-                  </a>
-                ))}
-              </div>
-            </section>
-          )
-        }
-
-        <!-- sources -->
-        {
-          p.sources.length > 0 && (
-            <section class="mb-6 border-t border-[#eee] pt-5">
-              <h2 class="mb-2 text-[0.85rem] font-bold uppercase tracking-[0.08em] text-[#94a3b8]">
-                來源
-              </h2>
-              <ul class="m-0 flex list-disc flex-col gap-1 pl-5">
-                {sourceRows.map(({ raw, link }) =>
-                  link ? (
-                    <li class="text-[0.82rem] text-[#666]">
-                      <a
-                        href={link.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="text-[#00695c] underline"
-                      >
-                        {link.href}
+        <div class="td-side">
+          {
+            p.related.length > 0 && (
+              <nav aria-labelledby="td-related">
+                <h2 id="td-related">相關用語</h2>
+                <ul class="td-rel">
+                  {p.related.map((r) => (
+                    <li>
+                      <a href={termHref(r.id)}>
+                        <span class="td-rel-tw">{firstOf(r.taiwan)}</span>
+                        <span class="td-rel-cn">中國：{r.china}</span>
                       </a>
-                      {link.label.slice(link.href.length)}
                     </li>
-                  ) : (
-                    <li class="text-[0.82rem] text-[#666]">{raw}</li>
-                  ),
-                )}
-              </ul>
-            </section>
-          )
-        }
-
-        <!-- back link + GitHub source -->
-        <div
-          class="flex flex-wrap items-center gap-4 border-t border-[#eee] pt-5 text-[0.85rem]"
-        >
-          <a
-            href="/terminology"
-            class="text-[#555] no-underline transition-colors hover:text-[#1a1a2e] hover:underline"
+                  ))}
+                </ul>
+              </nav>
+            )
+          }
+          <form
+            class="td-find"
+            action="/terminology/"
+            method="get"
+            role="search"
           >
-            ← 回到用語詞庫
-          </a>
-          <a
-            href={`https://github.com/frank890417/taiwan-md/blob/main/data/terminology/${encodeURIComponent(p.id)}.yaml`}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-[#555] no-underline transition-colors hover:text-[#1a1a2e] hover:underline"
+            <label for="td-q">查別的詞</label>
+            <div>
+              <input id="td-q" name="q" type="search" required />
+              <button type="submit" aria-label="搜尋用語詞庫">
+                <Icon name="search" />
+              </button>
+            </div>
+          </form>
+          <a class="td-link" href="/terminology/converter/"
+            >整段文字換成台灣說法</a
           >
-            📂 在 GitHub 看這個詞條
-          </a>
         </div>
       </div>
+
+      {
+        (p.prev || p.next) && (
+          <nav class="td-wrap td-pager" aria-label="上一個與下一個詞">
+            {p.prev && (
+              <a href={termHref(p.prev.id)} class="td-prev">
+                <span class="td-dir">
+                  <Icon name="chevron-left" />
+                  上一個
+                </span>
+                <span class="td-rel-tw">{firstOf(p.prev.taiwan)}</span>
+                <span class="td-rel-cn">中國：{p.prev.china}</span>
+              </a>
+            )}
+            {p.next && (
+              <a href={termHref(p.next.id)} class="td-next">
+                <span class="td-dir">
+                  下一個
+                  <Icon name="chevron" />
+                </span>
+                <span class="td-rel-tw">{firstOf(p.next.taiwan)}</span>
+                <span class="td-rel-cn">中國：{p.next.china}</span>
+              </a>
+            )}
+          </nav>
+        )
+      }
     </main>
 
     <!-- DefinedTerm JSON-LD — single-term definitional intent -->
@@ -825,3 +859,423 @@ const faqLD = {
     <EmbedPopover lang="zh-TW" />
   </Layout>
 </AliasGate>
+
+<style>
+  /* 顏色只讀 tokens.css 的識別色，深淺兩色共用一套規則。
+     這些規則不在 @layer 裡，蓋得過 global.css 的 main a 預設樣式。 */
+  .term-detail-page {
+    padding-bottom: 6rem; /* 讓開右下、左下的浮動鈕 */
+    line-height: 1.8;
+    color: var(--id-ink-1);
+    background: var(--id-paper);
+    overflow-wrap: anywhere;
+    text-spacing-trim: trim-start; /* 行首「不留半格空白，跟標題對齊 */
+  }
+  .td-wrap {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 62rem;
+    margin-inline: auto;
+    padding-inline: var(--space-page-x);
+  }
+  .term-detail-page a {
+    border-bottom: 0;
+    padding-bottom: 0;
+    color: inherit;
+    transition: color 0.15s; /* 只動顏色；全站預設 all 會讓鍵盤外框慢半拍 */
+  }
+
+  /* ── 頁首 ── */
+  .td-head {
+    padding-block: 1.25rem 2.5rem;
+    background: var(--id-brand-soft);
+  }
+  .td-crumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 0.35rem;
+    font-size: 0.85rem;
+    color: var(--id-ink-2);
+  }
+  .td-crumb a {
+    padding-block: 0.6rem;
+  }
+  .td-crumb a:hover,
+  .td-link:hover,
+  .td-src a:hover {
+    color: var(--id-brand-strong);
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+  .td-title {
+    margin: 1.25rem 0 0;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.2;
+  }
+  .td-ask {
+    display: block;
+    font-family: var(--font-interface);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--id-ink-2);
+    text-wrap: pretty;
+  }
+  .td-word {
+    display: block;
+    margin-top: 0.35rem;
+    font-weight: 900;
+    line-height: 1.15;
+    color: var(--id-brand-strong);
+    text-wrap: balance;
+  }
+  .td-word small {
+    display: block;
+    margin-top: 0.4rem;
+    font-size: max(0.36em, 1.1rem);
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  .td-word[data-size='lg'] {
+    font-size: clamp(2.6rem, 15vw, 5rem);
+  }
+  .td-word[data-size='md'] {
+    font-size: clamp(2rem, 9.5vw, 3.6rem);
+  }
+  .td-word[data-size='sm'] {
+    font-size: clamp(1.6rem, 6.5vw, 2.5rem);
+    line-height: 1.3;
+  }
+  .td-also {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 1.1rem;
+    margin: 1rem 0 0;
+  }
+  .td-alt {
+    font-family: var(--font-title);
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  .td-tag,
+  .td-other dt {
+    font-size: 0.85rem;
+    color: var(--id-ink-2);
+  }
+  .td-other {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 2rem;
+    margin: 1rem 0 0;
+  }
+  .td-other div {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  .td-other dt {
+    flex: none;
+  }
+  .td-other dd {
+    margin: 0;
+  }
+
+  /* ── 正文 ── */
+  .td-grid {
+    display: grid;
+    gap: 3rem;
+    padding-top: 2.25rem;
+  }
+  .td-main {
+    min-width: 0;
+    max-width: 38rem;
+  }
+  .td-main p,
+  .td-main dd {
+    margin: 0;
+  }
+  .td-main p + p {
+    margin-top: 0.9em;
+  }
+  .td-lead {
+    font-size: 1.12rem;
+    line-height: 1.85;
+  }
+  .td-fork {
+    padding-top: 1rem;
+    font-size: 0.92rem;
+    color: var(--id-ink-2);
+  }
+  .td-fork-name {
+    margin-inline-end: 0.5em;
+    font-weight: 700;
+    color: var(--id-ink-1);
+  }
+  .td-fork-name::before {
+    content: '';
+    display: inline-block;
+    width: 0.6em;
+    height: 0.6em;
+    margin-inline-end: 0.45em;
+    border-radius: 50%;
+    background: var(--fork);
+  }
+  .td-sec {
+    margin-top: 2.5rem;
+  }
+  .term-detail-page h2 {
+    margin: 0 0 0.6rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    line-height: 1.5;
+  }
+  .td-note {
+    margin-top: 2rem;
+    padding-block: 0.2rem;
+    padding-inline-start: 1.1rem;
+    border-inline-start: 4px solid var(--id-warn);
+  }
+  .td-note h2 {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.25rem;
+    color: var(--id-warn);
+  }
+  .td-example {
+    margin: 0;
+    font-family: var(--font-quote);
+    font-size: 1.3rem;
+    line-height: 1.75;
+  }
+  .td-paths {
+    display: grid;
+    gap: 1.5rem 2rem;
+    margin-top: 1.5rem;
+  }
+  .td-path {
+    padding-top: 0.6rem;
+    border-top: 3px solid var(--id-line-strong);
+  }
+  .td-path-tw {
+    border-color: var(--id-brand);
+  }
+  .td-path h3,
+  .td-facts dt {
+    margin: 0 0 0.2rem;
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--id-ink-2);
+  }
+  .td-path-tw h3 {
+    color: var(--id-brand);
+  }
+  .td-path p,
+  .td-facts dd {
+    font-size: 0.98rem;
+  }
+  .td-facts {
+    display: grid;
+    gap: 1rem;
+    margin: 1.5rem 0 0;
+  }
+
+  /* ── 收合 ── */
+  .td-more {
+    border-top: 1px solid var(--id-line);
+  }
+  .td-sec > p + .td-more {
+    margin-top: 1rem;
+  }
+  .td-faq .td-more:last-child {
+    border-bottom: 1px solid var(--id-line);
+  }
+  .td-more summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+  }
+  .td-more summary::-webkit-details-marker {
+    display: none;
+  }
+  .td-more summary:hover {
+    color: var(--id-brand);
+  }
+  .td-more[open] summary :global(svg) {
+    transform: rotate(180deg);
+  }
+  .td-more > p {
+    padding-bottom: 1rem;
+    color: var(--id-ink-2);
+  }
+  .td-more > p + p {
+    margin-top: 0;
+  }
+  .td-main p :global(a) {
+    color: var(--id-brand);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  /* ── 來源、分享 ── */
+  .td-src {
+    display: grid;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: var(--id-ink-2);
+  }
+  .td-src li {
+    padding-block: 0.55rem;
+  }
+  .td-src a {
+    padding-block: 0.55rem;
+  }
+  .td-host {
+    font-weight: 700;
+    color: var(--id-brand);
+  }
+  .td-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+    margin-top: 2rem;
+  }
+  .td-actions > :global(.share-links) {
+    flex-basis: 100%;
+  }
+  .term-detail-page .td-link {
+    display: inline-block;
+    padding-block: 0.5rem;
+    font-size: 0.92rem;
+    color: var(--id-brand);
+  }
+  .td-date {
+    font-size: 0.85rem;
+    color: var(--id-ink-3);
+  }
+
+  /* ── 相關詞、查詞、上一個下一個 ── */
+  .td-rel {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .td-rel a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0 1rem;
+    padding-block: 0.55rem;
+    border-bottom: 1px solid var(--id-line);
+  }
+  .td-rel-tw {
+    font-family: var(--font-title);
+    font-size: 1.08rem;
+    font-weight: 700;
+  }
+  .td-rel-cn {
+    font-size: 0.85rem;
+    color: var(--id-ink-3);
+  }
+  .td-rel a:hover .td-rel-tw,
+  .td-pager a:hover .td-rel-tw {
+    color: var(--id-brand);
+  }
+  .td-find {
+    margin-top: 2rem;
+  }
+  .td-find label {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-weight: 700;
+  }
+  .td-find div {
+    display: flex;
+    border: 1px solid var(--id-line-strong);
+    border-radius: 0.5rem;
+  }
+  .td-find div:focus-within {
+    outline: 2px solid var(--id-brand);
+    outline-offset: 1px;
+  }
+  .td-find input {
+    flex: 1;
+    min-width: 0;
+    height: 2.75rem;
+    padding-inline: 0.8rem;
+    border: 0;
+    outline: 0;
+    font: inherit;
+    font-size: 1rem;
+    color: inherit;
+    background: none;
+  }
+  .td-find button {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    border: 0;
+    color: var(--id-brand);
+    background: none;
+    cursor: pointer;
+  }
+  .td-find + .td-link {
+    margin-top: 0.75rem;
+  }
+  .td-pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+  .td-pager a {
+    display: flex;
+    flex-direction: column;
+    padding-top: 0.9rem;
+    border-top: 2px solid var(--id-ink-1);
+  }
+  .td-next {
+    grid-column: 2;
+    align-items: flex-end;
+    text-align: end;
+  }
+  .td-dir {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.85rem;
+    color: var(--id-ink-2);
+  }
+
+  @media (min-width: 640px) {
+    .td-paths {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  @media (min-width: 900px) {
+    .td-head {
+      padding-block: 1.75rem 3.25rem;
+    }
+    .td-grid {
+      grid-template-columns: minmax(0, 38rem) minmax(15rem, 1fr);
+      gap: 4.5rem;
+      padding-top: 3rem;
+    }
+  }
+</style>
