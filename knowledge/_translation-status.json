@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "lastUpdated": "2026-12-25T13:05:05+08:00",
-    "zhCommitHead": "d9d247ba18",
+    "lastUpdated": "2026-12-25T13:13:22+08:00",
+    "zhCommitHead": "528b6aa924",
     "totalZh": 1512,
     "activeLanguages": [
       "en",
@@ -60,8 +60,8 @@
       },
       "vi": {
         "total_zh": 1512,
-        "fresh": 1040,
-        "stale": 253,
+        "fresh": 1041,
+        "stale": 252,
         "metadata_stale": 22,
         "missing": 197,
         "orphan": 0
@@ -76,8 +76,8 @@
       },
       "pt": {
         "total_zh": 1512,
-        "fresh": 1043,
-        "stale": 249,
+        "fresh": 1044,
+        "stale": 248,
         "metadata_stale": 24,
         "missing": 196,
         "orphan": 0
@@ -17313,8 +17313,8 @@
           "sourceContentHash": "sha256:81c928d8c1ff6bef",
           "sourceBodyHash": "sha256:247f506e382071ba",
           "translatedAt": "2026-12-25T09:05:43+08:00",
-          "translationLastCommit": "affcd527",
-          "translationLastModified": "2026-11-05T00:09:31+08:00",
+          "translationLastCommit": "528b6aa9",
+          "translationLastModified": "2026-12-25T13:05:06+08:00",
           "inferred": false,
           "footnoteDefs": 15,
           "bytes": 20632,
@@ -50911,21 +50911,19 @@
         "vi": {
           "path": "vi/Art/taiwanese-modern-poetry.md",
           "translatedFrom": "Art/台灣現代詩.md",
-          "sourceCommitSha": "86c13b3fa6",
-          "sourceContentHash": "sha256:76772688d61c205f",
-          "sourceBodyHash": "sha256:444e69e75502ca5e",
-          "translatedAt": "2026-12-04T21:25:00.773787+00:00",
+          "sourceCommitSha": "2c1ee273ee",
+          "sourceContentHash": "sha256:6ab3de3001321c89",
+          "sourceBodyHash": "sha256:f59b699af343c138",
+          "translatedAt": "2026-12-25T05:06:36.089455+00:00",
           "translationLastCommit": "cc45d490",
           "translationLastModified": "2026-12-05T06:57:33+08:00",
           "inferred": false,
           "footnoteDefs": 0,
-          "bytes": 14392,
+          "bytes": 15907,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 2,
-          "diffSummary": "+10 -2"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "id": {
           "path": "id/Art/taiwanese-modern-poetry.md",
@@ -137463,21 +137461,19 @@
         "pt": {
           "path": "pt/People/fang-yi-sheu-body-storyteller.md",
           "translatedFrom": "People/許芳宜.md",
-          "sourceCommitSha": "630afb2b66",
-          "sourceContentHash": "sha256:a31b5339a894147e",
-          "sourceBodyHash": "sha256:e2e71f85bef4ed48",
-          "translatedAt": "2026-11-27T02:35:29.564379+00:00",
+          "sourceCommitSha": "758c26050b",
+          "sourceContentHash": "sha256:33ff623fe49e8196",
+          "sourceBodyHash": "sha256:59845f20a1234a84",
+          "translatedAt": "2026-12-25T05:07:04.549024+00:00",
           "translationLastCommit": "4ae37948",
           "translationLastModified": "2026-11-27T10:42:01+08:00",
           "inferred": false,
           "footnoteDefs": 5,
-          "bytes": 12129,
+          "bytes": 12070,
           "armorResidue": 0,
           "hexEscape": 0,
-          "status": "stale",
-          "reason": "body-drift",
-          "commitsBehind": 1,
-          "diffSummary": "+1 -1"
+          "status": "fresh",
+          "reason": "same-commit"
         },
         "hi": {
           "path": "hi/People/fang-yi-sheu-body-storyteller.md",
