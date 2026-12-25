@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.842203+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.597729+00:00'
 ---
 
 # Huevo de té: cómo una grieta en el huevo se convirtió en el aroma de las tiendas de conveniencia de Taiwán
@@ -79,7 +79,7 @@ Los alimentos cocidos a granel tienen una característica fácil de pasar por al
 
 ### La «localización» de un huevo
 
-Hsu Chung-jen recordó más tarde que las 7-ELEVEN de Taiwán no copiaron directamente los productos estadounidenses, sino que observaron qué es lo que realmente compraban los taiwaneses en las tiendas. Se lanzó el Hot Dog Hamburguesa en 1990 y se añadieron los _onigiri_ y la _oden_ en 1997. Esta ruta acercó gradualmente los artículos de alimentos de la tienda a los hábitos alimenticios de Taiwán, centrados en alimentos de arroz y calientes. [^1]
+Hsu Chung-jen recordó más tarde que las 7-ELEVEN de Taiwán no copiaron directamente los productos estadounidenses, sino que observaron qué es lo que realmente compraban los taiwaneses en las tiendas. Se lanzó el perrito caliente «大亨堡» en 1990 y se añadieron los _onigiri_ y la _oden_ en 1997. Esta ruta acercó gradualmente los artículos de alimentos de la tienda a los hábitos alimenticios de Taiwán, centrados en alimentos de arroz y calientes. [^1]
 
 [Imagen: Wikimedia Commons Huevo de té]
 
@@ -118,7 +118,7 @@ Para la seguridad alimentaria, los alimentos más comunes no pueden basarse solo
 
 [Imagen: Wikimedia Commons Huevo de té]
 
-_Leyenda de la imagen: El huevo de té cortado muestra el patrón formado por la cáscara agrietada y el caldo de cocción. Fotografía: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, ver [página del archivo](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Leyenda de la imagen: El huevo de té cortado muestra el patrón formado por la cáscara agrietada y el caldo de cocción. Fotografía: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, ver [página del archivo](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 El patrón en la cáscara del huevo tiene así un segundo significado. Originalmente era el resultado de la penetración del caldo, luego se convirtió en la identificabilidad del producto. Los clientes pueden juzgar por la apariencia si es un huevo de té, pero no pueden juzgar el origen del huevo, el proceso o la seguridad solo por el patrón. Las grietas bonitas son la entrada, no la respuesta completa.
 
@@ -171,6 +171,6 @@ Referencias
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — ver complementos de datos en el enlace original
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — ver complementos de datos en el enlace original
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Este artículo es una pieza curada por Taiwan.md; las narraciones fácticas están verificadas ítem por ítem con las referencias; las notas del curador son opiniones explícitas._

@@ -23,10 +23,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.899057+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.658610+00:00'
 ---
 
 # 차예단: 금 간 계란이 어떻게 타이완 편의점의 향기가 되었는가
@@ -111,7 +111,7 @@ _사진 설명: 편의점 전용 전기 밥솥은 차예단을 가정용 조림 
 
 [사진: 위키미디어 코먼즈 차예단]
 
-_사진 설명: 잘린 차예단은 금 간 껍질과 조림 국물이 함께 형성한 무늬를 보여준다. 촬영: NeoBatfreak, 위키미디어 코먼즈, CC BY-SA 4.0, [파일 페이지](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg)\_
+_사진 설명: 잘린 차예단은 금 간 껍질과 조림 국물이 함께 형성한 무늬를 보여준다. 촬영: NeoBatfreak, 위키미디어 코먼즈, CC BY-SA 4.0, [파일 페이지](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg)\_
 
 계란 껍질의 무늬는 따라서 두 번째 의미를 갖게 되었다. 그것은 원래 조림 국물이 스며든 결과였으나, 나중에는 상품 식별도가 되었다. 소비자는 외관을 통해 그것이 차예단인지 판단할 수 있지만, 무늬만으로 계란 원료, 제조 공정, 또는 안전성을 판단할 수는 없다. 아름다운 금은 입구의 시작일 뿐, 전체 답이 아니다.
 
@@ -164,6 +164,6 @@ _사진 설명: 잘린 차예단은 금 간 껍질과 조림 국물이 함께 �
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — 원본 링크 내용 자료 보충 참조
 
-[^15]: [File:Marble Tea Eggs (차예단).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — 원본 링크 내용 자료 보충 참조
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _본문은 Taiwan.md 큐레이션 기사이며, 사실적 서술은 모두 참고 자료를 통해 항목별로 검증되었으며, 큐레이터 노트는 명시된 견해입니다._

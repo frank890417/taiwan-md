@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: incubating
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.931434+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.696916+00:00'
 ---
 
 Trứng trà: Một quả trứng nứt, làm sao thành mùi của cửa hàng tiện lợi Đài Loan
@@ -79,7 +79,7 @@ Thực phẩm nấu nóng bán lẻ còn có một đặc tính dễ bị bỏ q
 
 \"Địa phương hóa\" của một quả trứng
 
-Từ Trọng Nhân sau này nhìn lại, 7-ELEVEN Đài Loan không phải là sao chép trực tiếp các hàng hóa của người Mỹ, mà là quan sát những gì người Đài thực sự sẽ mua tại cửa hàng. Năm 1990, đã ra mắt Hot Dog Big Burger, năm 1997 lại thêm cơm nắm và bánh hầm. Con đường này cho phép các mặt hàng ăn uống tại cửa hàng dần dần tiếp cận gần hơn với thói quen ăn uống của người Đài Loan tập trung vào cơm và thực phẩm nấu nóng. [^1]
+Từ Trọng Nhân sau này nhìn lại, 7-ELEVEN Đài Loan không phải là sao chép trực tiếp các hàng hóa của người Mỹ, mà là quan sát những gì người Đài thực sự sẽ mua tại cửa hàng. Năm 1990, đã ra mắt bánh mì hot dog “大亨堡”, năm 1997 lại thêm cơm nắm và bánh hầm. Con đường này cho phép các mặt hàng ăn uống tại cửa hàng dần dần tiếp cận gần hơn với thói quen ăn uống của người Đài Loan tập trung vào cơm và thực phẩm nấu nóng. [^1]
 
 [Hình ảnh: Wikimedia Commons Trứng trà]
 
@@ -118,7 +118,7 @@ Khi trứng trà được đóng gói thành quà lưu niệm, bán vượt biê
 
 [Hình ảnh: Wikimedia Commons Trứng trà]
 
-_Chú thích hình ảnh: Trứng trà cắt ngang hiển thị sơ đồ được tạo bởi vỏ nứt và nước dùng. Nhiếp ảnh: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, xem chi tiết tại [trang tệp](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Chú thích hình ảnh: Trứng trà cắt ngang hiển thị sơ đồ được tạo bởi vỏ nứt và nước dùng. Nhiếp ảnh: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, xem chi tiết tại [trang tệp](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Hoa văn trên vỏ trứng do đó có ý nghĩa lớp thứ hai. Ban đầu nó là kết quả của nước dùng thấm vào, sau đó trở thành độ nhận dạng hàng hóa. Khách hàng có thể từ ngoại hình đoán nó có phải là trứng trà hay không, nhưng không thể chỉ dựa vào hoa văn đoán được nguồn gốc trứng, quy trình sản xuất hoặc an toàn. Vết nứt đẹp là cửa vào, không phải toàn bộ câu trả lời.
 
@@ -171,6 +171,6 @@ Tài liệu tham khảo
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — Xem chi tiết dữ liệu bổ sung nội dung liên kết gốc
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — Xem chi tiết dữ liệu bổ sung nội dung liên kết gốc
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Bài viết này là một bài viết được quản lý bởi Taiwan.md, tất cả các tuyên bố thực tế đều được kiểm tra lại với tài liệu tham khảo từng mục, ghi chú của người quản lý là các quan điểm được chỉ rõ._

@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.822127+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.576318+00:00'
 ---
 
 Teebegg: Ein zerbrochenes Ei, das zum Aroma der taiwanesischen Convenience Stores gebacken wurde
@@ -79,7 +79,7 @@ Auch die Verkaufsform von Fertigessen wird oft übersehen. Die Kunden sehen norm
 
 Die „Lokalisierung“ eines Eis
 
-Xu Chongren (徐重仁) blickte später zurück: Die 7-ELEVEN in Taiwan kopierte nicht direkt amerikanische Produkte, sondern beobachtete, was die taiwanesischen Menschen tatsächlich im Laden kauften. Mit dem Hot Dog Monster Burger im Jahr 1990 und der Ergänzung von Onigiri und Kantōni im Jahr 1997 passte das Sortiment schrittweise an die Essgewohnheiten anz, die auf Reis- und warme Speisen ausgerichtet waren.[^1]
+Xu Chongren (徐重仁) blickte später zurück: Die 7-ELEVEN in Taiwan kopierte nicht direkt amerikanische Produkte, sondern beobachtete, was die taiwanesischen Menschen tatsächlich im Laden kauften. Mit dem Hotdog „大亨堡“ im Jahr 1990 und der Ergänzung von Onigiri und Kantōni im Jahr 1997 passte das Sortiment schrittweise an die Essgewohnheiten anz, die auf Reis- und warme Speisen ausgerichtet waren.[^1]
 
 [Bild: Teebegg von Wikimedia Commons]
 
@@ -118,7 +118,7 @@ Was die Lebensmittelsicherheit betrifft, so kann man sich bei alltäglichem Esse
 
 [Bild: Teebegg von Wikimedia Commons]
 
-_Bildunterschrift: Ein geschnittenes Teebegg zeigt das Muster, das durch den Sud und die zerbrochene Schale entsteht. Foto: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, siehe [Datei](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Bildunterschrift: Ein geschnittenes Teebegg zeigt das Muster, das durch den Sud und die zerbrochene Schale entsteht. Foto: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, siehe [Datei](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Auch das Muster auf der Schale hat eine zweite Bedeutung erlangt. Es entstand ursprünglich durch das Eindringen des Suds und wurde später zum Produktkennzeichen. Kunden können anhand des Aussehens feststellen, ob es Teebegg ist, aber sie können nicht allein anhand des Musters die Herkunft, den Prozess oder die Sicherheit beurteilen. Ein schönes Muster ist der Eingang, nicht die ganze Antwort.
 
@@ -171,6 +171,6 @@ Referenzen
 
 [^14]: [Datei: Teebeggs des FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — siehe Originalquellenhinweis für weitere Details
 
-[^15]: [Datei: Marmorierte Teebeggs (Teebegg).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — siehe Originalquellenhinweis für weitere Details
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Dieser Artikel ist ein kuratiertes Stück von Taiwan.md; alle faktischen Darstellungen wurden anhand der Referenzen überprüft, die Kuratorennotizen stellen eigene Ansichten dar._

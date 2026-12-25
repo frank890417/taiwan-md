@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.910843+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.675013+00:00'
 ---
 
 Ovo de chá: como um ovo rachado se tornou o cheiro das lojas de conveniência de Taiwan
@@ -79,7 +79,7 @@ A comida a granel tem ainda uma característica fácil de ignorar. O consumidor 
 
 A "localização" de um ovo
 
-Hsu Chung-jen recordou depois que o 7-ELEVEN de Taiwan não copiou diretamente os produtos americanos, mas observou o que os taiwaneses realmente comprariam na loja. Em 1990 lançou o hambúrguer de salsicha, em 1997 adicionou onigiri e oden. Essa trajetória fez os itens de alimentação da loja se aproximarem passo a passo dos hábitos alimentares de Taiwan, centrados em arroz e comida quente.[^1]
+Hsu Chung-jen recordou depois que o 7-ELEVEN de Taiwan não copiou diretamente os produtos americanos, mas observou o que os taiwaneses realmente comprariam na loja. Em 1990 lançou o cachorro-quente «大亨堡», em 1997 adicionou onigiri e oden. Essa trajetória fez os itens de alimentação da loja se aproximarem passo a passo dos hábitos alimentares de Taiwan, centrados em arroz e comida quente.[^1]
 
 [Imagem: Wikimedia Commons ovo de chá]
 
@@ -118,7 +118,7 @@ Para a segurança alimentar, quanto mais comum o alimento, menos se pode garanti
 
 [Imagem: Wikimedia Commons ovo de chá]
 
-_Legenda: Ovo de chá cortado mostra a textura formada em conjunto pela casca rachada e pelo caldo. Foto: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, ver [página do arquivo](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).\_
+_Legenda: Ovo de chá cortado mostra a textura formada em conjunto pela casca rachada e pelo caldo. Foto: NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, ver [página do arquivo](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 O desenho na casca ganhou assim um segundo sentido. Originalmente era resultado da penetração do caldo; depois virou elemento de identificação do produto. O cliente pode olhar a aparência e saber se é ovo de chá, mas não pode julgar só pelo desenho a origem do ovo, o processo ou a segurança. Bonita rachadura é a porta de entrada, não a resposta toda.
 
@@ -171,6 +171,6 @@ Referências
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — Ver conteúdo suplementar no link original
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — Ver conteúdo suplementar no link original
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Este é um artigo curado pelo Taiwan.md; as narrativas factuais foram verificadas item a item nas referências; as notas do curador indicam pontos de vista explícitos._

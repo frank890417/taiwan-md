@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.877006+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.633785+00:00'
 ---
 
 Telur Teh: Telur yang Retak, Bagaimana Ia Menjadi Aroma di Minimarket Taiwan
@@ -79,7 +79,7 @@ Makanan matang curah memiliki karakteristik lain yang mudah diabaikan. Konsumen 
 
 "Lokalisasi" Sebuah Telur
 
-Xu Chong-ren kemudian merefleksikan bahwa 7-ELEVEN Taiwan tidak secara langsung meniru produk Amerika, melainkan mengamati apa yang benar-benar dibeli oleh orang Taiwan di toko. Mereka memperkenalkan _hot dog_ sandwich pada tahun 1990 dan menambahkan _onigiri_ serta _kandōni_ pada tahun 1997. Jalur ini membuat item makanan di toko secara bertahap mendekati kebiasaan makan yang berpusat pada nasi dan makanan panas Taiwan.[^1]
+Xu Chong-ren kemudian merefleksikan bahwa 7-ELEVEN Taiwan tidak secara langsung meniru produk Amerika, melainkan mengamati apa yang benar-benar dibeli oleh orang Taiwan di toko. Mereka memperkenalkan _hot dog_ “大亨堡” pada tahun 1990 dan menambahkan _onigiri_ serta _kandōni_ pada tahun 1997. Jalur ini membuat item makanan di toko secara bertahap mendekati kebiasaan makan yang berpusat pada nasi dan makanan panas Taiwan.[^1]
 
 [Gambar: Telur Teh Wikimedia Commons]
 
@@ -118,7 +118,7 @@ Dari segi keamanan pangan, makanan yang paling biasa pun tidak boleh hanya dijam
 
 [Gambar: Telur Teh Wikimedia Commons]
 
-_Keterangan Gambar: Tekstur yang dibentuk oleh retakan cangkang dan kuah rebusan saat telur teh dipotong. Foto oleh NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, lihat [Halaman File](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Keterangan Gambar: Tekstur yang dibentuk oleh retakan cangkang dan kuah rebusan saat telur teh dipotong. Foto oleh NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0, lihat [Halaman File](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Pola pada kulit telur juga memiliki makna kedua. Awalnya itu adalah hasil dari rembesan kuah rebusan, kemudian menjadi daya pengenal produk. Konsumen dapat menentukan apakah itu telur teh hanya dari penampilan, tetapi mereka tidak bisa hanya mengandalkan pola untuk menentukan sumber, proses, atau keamanan. Retakan yang cantik adalah pintu masuk, bukan jawaban lengkap.
 
@@ -171,6 +171,6 @@ Referensi
 
 [^14]: [File:Telur Teh Toko FamilyMart Beijie 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — Lihat materi tambahan dalam tautan asli
 
-[^15]: [File:Telur Teh Marmer (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — Lihat materi tambahan dalam tautan asli
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Artikel ini adalah artikel kurasi Taiwan.md; semua narasi faktual diverifikasi berdasarkan sumber referensi, dan catatan kurator adalah pandangan editorial._

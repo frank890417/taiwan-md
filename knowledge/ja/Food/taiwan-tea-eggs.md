@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.888011+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.646339+00:00'
 ---
 
 茶葉蛋：一個裂開的蛋，是如何煮成台灣便利商店的氣味的
@@ -118,7 +118,7 @@ _圖片說明：コンビニエンスストア専用の電気鍋が茶葉蛋を�
 
 [圖片：Wikimedia Commons 茶葉蛋]
 
-_圖片說明：切り分けられた茶葉蛋に、ひび割れと滷汁が共に作り出した模様が見える。撮影：NeoBatfreak、Wikimedia Commons、CC BY-SA 4.0、詳細は [ファイルページ](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B) を参照。\_
+_圖片說明：切り分けられた茶葉蛋に、ひび割れと滷汁が共に作り出した模様が見える。撮影：NeoBatfreak、Wikimedia Commons、CC BY-SA 4.0、詳細は [ファイルページ](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) を参照。\_
 
 卵殻の花模様には、こうして第二の意味が生まれた。元々は滷汁が染み込んだ結果だったものが、後に商品識別の目印となった。客は見た目で茶葉蛋かどうかを判断できるが、花模様だけで卵の産地、製程、安全性を判断することはできない。美しいひび割れは入り口であって、すべての答えではない。
 
@@ -171,6 +171,6 @@ _圖片說明：切り分けられた茶葉蛋に、ひび割れと滷汁が共�
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — 詳細はリンク先の原文を参照
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — 詳細はリンク先の原文を参照
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _本文為 Taiwan.md 策展文章，事實性敘述均以參考資料逐項核對，策展人筆記為明示觀點。_

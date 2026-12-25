@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.853160+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.609472+00:00'
 ---
 
 # L'œuf au thé : comment une œuf fissuré est devenu l'odeur des dépanneurs taïwanais
@@ -79,7 +79,7 @@ Les plats cuisinés en vrac possèdent une caractéristique souvent négligée. 
 
 ### L'« localisation » d'un œuf
 
-Hsu Chung-jen a plus tard rappelé que les 7-ELEVEN de Taïwan n'ont pas simplement copié les produits américains, mais ont observé ce que les Taïwanais achetaient réellement dans les succursales. Le hot-dog _Big Mac_ a été lancé en 1990, et les _onigiri_ (御飯糰) et le _oden_ (關東煮) ont été ajoutés en 1997. Cette trajectoire a progressivement rapproché l'offre culinaire des succursales des habitudes alimentaires taïwanaises, centrées sur le riz et les plats chauds. [^1]
+Hsu Chung-jen a plus tard rappelé que les 7-ELEVEN de Taïwan n'ont pas simplement copié les produits américains, mais ont observé ce que les Taïwanais achetaient réellement dans les succursales. Le hot-dog « 大亨堡 » a été lancé en 1990, et les _onigiri_ (御飯糰) et le _oden_ (關東煮) ont été ajoutés en 1997. Cette trajectoire a progressivement rapproché l'offre culinaire des succursales des habitudes alimentaires taïwanaises, centrées sur le riz et les plats chauds. [^1]
 
 ![Image : Wikimedia Commons, œuf au thé]
 
@@ -118,7 +118,7 @@ Pour la sécurité alimentaire, les aliments les plus ordinaires ne peuvent pas 
 
 ![Image : Wikimedia Commons, œuf au thé]
 
-_Légende : L'œuf au thé coupé en deux montre les motifs formés conjointement par la coquille fissurée et la marinade. Photographie par NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0. Voir la [page du fichier](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).\_
+_Légende : L'œuf au thé coupé en deux montre les motifs formés conjointement par la coquille fissurée et la marinade. Photographie par NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0. Voir la [page du fichier](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 Les motifs sur la coquille acquièrent ainsi une seconde signification. Ils étaient à l'origine le résultat de l'infiltration de la marinade, devenant ensuite un élément d'identification du produit. Le client peut juger de l'extérieur s'il s'agit d'un œuf au thé, mais ne peut pas se fier uniquement aux motifs pour déterminer la source de l'œuf, le processus de fabrication ou la sécurité. De belles fissures sont une porte d'entrée, pas la réponse complète.
 
@@ -171,6 +171,6 @@ Références
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — Voir les compléments de données dans le lien original
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — Voir les compléments de données dans le lien original
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _Cet article est une publication curatoriale de Taiwan.md ; les descriptions factuelles sont vérifiées item par item par les références, et les notes du curateur expriment des points de vue explicites._

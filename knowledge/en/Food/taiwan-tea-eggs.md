@@ -30,10 +30,10 @@ rationale:
 readingTime: 10
 curation: 'incubating'
 translatedFrom: 'Food/茶葉蛋.md'
-sourceCommitSha: '7d429f6e7'
-sourceContentHash: 'sha256:e8401185af969ff9'
-sourceBodyHash: 'sha256:9407453991b9b0af'
-translatedAt: '2026-12-25T05:25:48.831739+00:00'
+sourceCommitSha: 'd91c76d18'
+sourceContentHash: 'sha256:e8d2cedce607c67d'
+sourceBodyHash: 'sha256:2df1c1026b682dd3'
+translatedAt: '2026-12-25T05:27:58.586433+00:00'
 ---
 
 # Tea Eggs: How a Cracked Egg Became the Scent of Taiwan’s Convenience Stores
@@ -79,7 +79,7 @@ Bulk cooked foods have another easily overlooked characteristic. Consumers usual
 
 ### The "Localization" of an Egg
 
-Hsu Chung-jen later reflected that Taiwan’s 7-ELEVEN did not directly copy American products but observed what Taiwanese people actually bought in stores. The Hot Dog King burger was launched in 1990, followed by rice balls and oden in 1997. This route gradually brought the store’s food items closer to Taiwan’s rice-centric and hot-food-centered eating habits. [^1]
+Hsu Chung-jen later reflected that Taiwan’s 7-ELEVEN did not directly copy American products but observed what Taiwanese people actually bought in stores. The “大亨堡” hot dog was launched in 1990, followed by rice balls and oden in 1997. This route gradually brought the store’s food items closer to Taiwan’s rice-centric and hot-food-centered eating habits. [^1]
 
 [Image: Wikimedia Commons Tea Egg]
 
@@ -118,7 +118,7 @@ For food safety, the more ordinary the food, the less it can rely on "everyone e
 
 [Image: Wikimedia Commons Tea Egg]
 
-_Caption: A cut tea egg shows the texture formed by cracked shells and braising liquid. Photo by NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0. See [File page](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%89%E8%9B%8B).jpg).\_
+_Caption: A cut tea egg shows the texture formed by cracked shells and braising liquid. Photo by NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0. See [File page](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg).\_
 
 The patterns on the eggshells thus gained a second layer of meaning. Originally the result of braising liquid seeping in, they later became product recognizability. Customers can judge from appearance whether it is a tea egg, but cannot judge egg source, process, or safety solely by patterns. Beautiful cracks are an entry point, not the whole answer.
 
@@ -171,6 +171,6 @@ References
 
 [^14]: [File:Tea eggs of FamilyMart Beijie Store 20190810.jpg](https://commons.wikimedia.org/wiki/File:Tea_eggs_of_FamilyMart_Beijie_Store_20190810.jpg) — See original link content for supplementary data
 
-[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File:Marble_Tea_Eggs_(%E8%8C%B6%E8%91%B6%E8%9B%8B) — .jpg) — See original link content for supplementary data
+[^15]: [File:Marble Tea Eggs (茶葉蛋).jpg](https://commons.wikimedia.org/wiki/File%3AMarble_Tea_Eggs_%28%E8%8C%B6%E8%91%89%E8%9B%8B%29.jpg) — NeoBatfreak, Wikimedia Commons, CC BY-SA 4.0.
 
 _This is a Taiwan.md curated article; factual narratives are verified item by item against references; curator notes express explicit viewpoints._
