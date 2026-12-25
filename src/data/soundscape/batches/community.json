@@ -22,7 +22,10 @@
     "category": "urban",
     "tags": ["垃圾車"],
     "county": "臺北市",
-    "place": "南港區",
+    "place": {
+      "zh-TW": "南港區",
+      "en": "Nangang District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -43,7 +46,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #138",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/138",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣垃圾車音樂", "Culture/台灣聲景"]
   },
@@ -70,7 +76,10 @@
     "category": "urban",
     "tags": ["垃圾車"],
     "county": "新北市",
-    "place": "板橋區",
+    "place": {
+      "zh-TW": "板橋區",
+      "en": "Banqiao District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -92,7 +101,10 @@
     "licenseUrl": null,
     "sourceName": "Taiwan.md PR #203",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/203",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Lifestyle/台灣垃圾車音樂", "Culture/台灣聲景"]
   },
@@ -119,7 +131,10 @@
     "category": "urban",
     "tags": ["垃圾車"],
     "county": "臺中市",
-    "place": "大里區",
+    "place": {
+      "zh-TW": "大里區",
+      "en": "Dali District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -140,7 +155,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #559",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/559",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣垃圾車音樂", "Lifestyle/台灣機車文化"]
   },
@@ -167,7 +185,10 @@
     "category": "urban",
     "tags": ["垃圾車"],
     "county": "臺中市",
-    "place": "大里區",
+    "place": {
+      "zh-TW": "大里區",
+      "en": "Dali District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -188,7 +209,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #1441",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/1441",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣垃圾車音樂", "Culture/台灣聲景"]
   },
@@ -215,7 +239,10 @@
     "category": "urban",
     "tags": ["選舉"],
     "county": "臺中市",
-    "place": "太平區",
+    "place": {
+      "zh-TW": "太平區",
+      "en": "Taiping District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -236,7 +263,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #1441",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/1441",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Politics/選舉造勢"]
   },
@@ -263,7 +293,10 @@
     "category": "urban",
     "tags": ["便利商店"],
     "county": "臺中市",
-    "place": "大肚區",
+    "place": {
+      "zh-TW": "大肚區",
+      "en": "Dadu District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -284,7 +317,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #1579",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/1579",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣便利商店文化"]
   },
@@ -303,7 +339,10 @@
     "category": "urban",
     "tags": ["便利商店"],
     "county": "臺中市",
-    "place": "北區",
+    "place": {
+      "zh-TW": "北區",
+      "en": "North District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -324,7 +363,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #2009",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/2009",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Lifestyle/台灣便利商店文化"]
   },
@@ -343,7 +385,10 @@
     "category": "urban",
     "tags": ["選舉"],
     "county": "臺中市",
-    "place": "南區",
+    "place": {
+      "zh-TW": "南區",
+      "en": "South District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -364,7 +409,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #2009",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/2009",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Politics/選舉造勢"]
   },
@@ -383,7 +431,10 @@
     "category": "urban",
     "tags": ["選舉"],
     "county": "臺中市",
-    "place": "南屯區",
+    "place": {
+      "zh-TW": "南屯區",
+      "en": "Nantun District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -404,7 +455,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #2009",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/2009",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": "2026-12-25",
     "articles": ["Politics/選舉造勢"]
   },
@@ -431,7 +485,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "中山區行天宮",
+    "place": {
+      "zh-TW": "中山區行天宮",
+      "en": "Xingtian Temple, Zhongshan District"
+    },
     "lat": 25.063,
     "lng": 121.534,
     "locationPrecision": "approx",
@@ -453,7 +510,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Culture/擲筊", "Culture/關聖帝君信仰"]
   },
@@ -480,7 +540,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "萬華區西門町",
+    "place": {
+      "zh-TW": "萬華區西門町",
+      "en": "Ximending, Wanhua District"
+    },
     "lat": 25.043,
     "lng": 121.506,
     "locationPrecision": "approx",
@@ -502,7 +565,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/西門町"]
   },
@@ -529,7 +595,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "大同區迪化街",
+    "place": {
+      "zh-TW": "大同區迪化街",
+      "en": "Dihua Street, Datong District"
+    },
     "lat": 25.056,
     "lng": 121.51,
     "locationPrecision": "approx",
@@ -551,7 +620,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/大稻埕"]
   },
@@ -578,7 +650,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "信義區台北 101",
+    "place": {
+      "zh-TW": "信義區台北 101",
+      "en": "Taipei 101, Xinyi District"
+    },
     "lat": 25.034,
     "lng": 121.5645,
     "locationPrecision": "approx",
@@ -600,7 +675,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/台北101"]
   },
@@ -627,7 +705,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "中正區中正紀念堂",
+    "place": {
+      "zh-TW": "中正區中正紀念堂",
+      "en": "Chiang Kai-shek Memorial Hall, Zhongzheng District"
+    },
     "lat": 25.035,
     "lng": 121.522,
     "locationPrecision": "approx",
@@ -649,7 +730,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["History/中正紀念堂"]
   },
@@ -676,7 +760,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "中正區中正紀念堂",
+    "place": {
+      "zh-TW": "中正區中正紀念堂",
+      "en": "Chiang Kai-shek Memorial Hall, Zhongzheng District"
+    },
     "lat": 25.035,
     "lng": 121.522,
     "locationPrecision": "approx",
@@ -697,7 +784,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["History/中正紀念堂"]
   },
@@ -724,7 +814,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "大安區大安森林公園",
+    "place": {
+      "zh-TW": "大安區大安森林公園",
+      "en": "Daan Forest Park, Daan District"
+    },
     "lat": 25.03,
     "lng": 121.536,
     "locationPrecision": "approx",
@@ -745,7 +838,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Lifestyle/台灣公園與日常休閒"]
   },
@@ -772,7 +868,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "內湖區大湖公園",
+    "place": {
+      "zh-TW": "內湖區大湖公園",
+      "en": "Dahu Park, Neihu District"
+    },
     "lat": 25.084,
     "lng": 121.602,
     "locationPrecision": "approx",
@@ -794,7 +893,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Lifestyle/台灣公園與日常休閒"]
   },
@@ -821,7 +923,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "新北市",
-    "place": "新店區小碧潭",
+    "place": {
+      "zh-TW": "新店區小碧潭",
+      "en": "Xiaobitan, Xindian District"
+    },
     "lat": 24.972,
     "lng": 121.53,
     "locationPrecision": "approx",
@@ -843,7 +948,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/松山新店線"]
   },
@@ -870,7 +978,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "新北市",
-    "place": "淡水區",
+    "place": {
+      "zh-TW": "淡水區",
+      "en": "Tamsui District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -892,7 +1003,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/淡水信義線"]
   },
@@ -919,7 +1033,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "中山區美麗華",
+    "place": {
+      "zh-TW": "中山區美麗華",
+      "en": "Miramar, Zhongshan District"
+    },
     "lat": 25.083,
     "lng": 121.557,
     "locationPrecision": "approx",
@@ -941,9 +1058,12 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
-    "articles": []
+    "articles": ["Music/台灣聲音地景"]
   },
   {
     "id": "mrt-soundscape-sanmin-bookstore-page-flipping",
@@ -968,7 +1088,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "三民書局（未註明門市）",
+    "place": {
+      "zh-TW": "三民書局（未註明門市）",
+      "en": "San Min Book Store (branch not given)"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -989,9 +1112,12 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
-    "articles": []
+    "articles": ["Music/台灣聲音地景"]
   },
   {
     "id": "mrt-soundscape-beimen-post-office-mailing",
@@ -1016,7 +1142,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "中正區北門郵局",
+    "place": {
+      "zh-TW": "中正區北門郵局",
+      "en": "Beimen Post Office, Zhongzheng District"
+    },
     "lat": 25.047,
     "lng": 121.512,
     "locationPrecision": "approx",
@@ -1038,7 +1167,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Lifestyle/台灣郵政"]
   },
@@ -1065,7 +1197,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "捷運中山站",
+    "place": {
+      "zh-TW": "捷運中山站",
+      "en": "Zhongshan MRT Station"
+    },
     "lat": 25.053,
     "lng": 121.52,
     "locationPrecision": "approx",
@@ -1086,7 +1221,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/淡水信義線"]
   },
@@ -1113,7 +1251,10 @@
     "category": "mrt-soundscape",
     "tags": ["捷運聲音地景計畫", "臺北捷運"],
     "county": "臺北市",
-    "place": "捷運中山國中站",
+    "place": {
+      "zh-TW": "捷運中山國中站",
+      "en": "Zhongshan Junior High School MRT Station"
+    },
     "lat": 25.061,
     "lng": 121.544,
     "locationPrecision": "approx",
@@ -1134,7 +1275,10 @@
     "licenseUrl": null,
     "sourceName": "臺北聲音地景計畫「捷運站體環境音樂－隱音」徵選官網（2018）",
     "sourceUrl": "https://taipeisoundscape.com/playground",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/文湖線"]
   },
@@ -1161,7 +1305,10 @@
     "category": "nature",
     "tags": ["蟋蟀", "夜晚"],
     "county": "臺中市",
-    "place": "台中綠美圖",
+    "place": {
+      "zh-TW": "台中綠美圖",
+      "en": "Taichung Green Museumbrary"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -1182,7 +1329,10 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "sourceName": "Taiwan.md PR #41",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/pull/41",
-    "changes": "沿用原檔，本次未轉檔；2026-03-24 曾由 M4A 轉成 MP3",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔；2026-03-24 曾由 M4A 轉成 MP3",
+      "en": "Original file, not re-encoded this time; converted from M4A to MP3 on 2026-03-24"
+    },
     "verifiedAt": "2026-12-25",
     "articles": []
   },
@@ -1209,7 +1359,10 @@
     "category": "nature",
     "tags": ["步道", "海浪"],
     "county": "新北市",
-    "place": "石門區富貴角公園步道",
+    "place": {
+      "zh-TW": "石門區富貴角公園步道",
+      "en": "Fugui Cape Park trail, Shimen District"
+    },
     "lat": 25.298,
     "lng": 121.537,
     "locationPrecision": "approx",
@@ -1231,7 +1384,10 @@
     "licenseUrl": null,
     "sourceName": "Taiwan.md commit b1ec970192",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/commit/b1ec970192",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": ["Geography/台灣海岸地形與海洋地景"]
   },
@@ -1258,7 +1414,10 @@
     "category": "nature",
     "tags": ["步道", "鳥鳴"],
     "county": "新北市",
-    "place": "石門區富貴角公園步道",
+    "place": {
+      "zh-TW": "石門區富貴角公園步道",
+      "en": "Fugui Cape Park trail, Shimen District"
+    },
     "lat": 25.298,
     "lng": 121.537,
     "locationPrecision": "approx",
@@ -1280,7 +1439,10 @@
     "licenseUrl": null,
     "sourceName": "Taiwan.md commit b1ec970192",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/commit/b1ec970192",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": []
   },
@@ -1307,7 +1469,10 @@
     "category": "nature",
     "tags": ["步道", "鳥鳴"],
     "county": "新北市",
-    "place": "石門區二坪頂登山步道",
+    "place": {
+      "zh-TW": "石門區二坪頂登山步道",
+      "en": "Erpingding hiking trail, Shimen District"
+    },
     "lat": null,
     "lng": null,
     "locationPrecision": "county",
@@ -1328,7 +1493,10 @@
     "licenseUrl": null,
     "sourceName": "Taiwan.md commit b1ec970192",
     "sourceUrl": "https://github.com/frank890417/taiwan-md/commit/b1ec970192",
-    "changes": "沿用原檔，本次未轉檔",
+    "changes": {
+      "zh-TW": "沿用原檔，本次未轉檔",
+      "en": "Original file, not re-encoded"
+    },
     "verifiedAt": null,
     "articles": []
   }

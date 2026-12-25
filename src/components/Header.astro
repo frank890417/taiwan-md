@@ -173,6 +173,7 @@ const mobileSubLinks: Record<
     { href: navHref('/latest'), label: `🆕 ${t('nav.latest')}` },
     { href: navHref('/timeline'), label: `⏳ ${t('nav.timeline')}` },
     { href: navHref('/topics'), label: `📰 ${t('nav.topics')}` },
+    { href: navHref('/gallery'), label: `🖼️ ${t('nav.gallery')}` },
     { href: navHref('/graph'), label: `🕸️ ${t('nav.graph-view')}` },
     { href: navHref('/terminology'), label: `📖 ${t('nav.terminology')}` },
     // nav.travel 的 i18n 字串已內含字首 🧳，不重複加
@@ -424,6 +425,12 @@ import { iconSvg } from '../icons/taiwan-icons.mjs';
                           class="dropdown-item dropdown-section-header"
                         >
                           📰 {t('nav.topics')}
+                        </a>
+                        <a
+                          href={navHref('/gallery')}
+                          class="dropdown-item dropdown-section-header"
+                        >
+                          🖼️ {t('nav.gallery')}
                         </a>
                         <div class="dropdown-divider" />
                         <a

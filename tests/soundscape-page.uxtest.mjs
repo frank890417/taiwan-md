@@ -208,6 +208,12 @@ try {
         })),
     );
     check('不自動播放', audio.length === 0, audio.join());
+    const y = () => page.evaluate(() => Math.round(scrollY));
+    await page.waitForTimeout(1500);
+    const stay = await y();
+    await page.mouse.wheel(0, -600);
+    await page.waitForTimeout(800);
+    check('到位之後，讀者捲得走', (await y()) < stay - 300);
     await context.close();
   });
 

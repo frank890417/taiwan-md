@@ -1,0 +1,263 @@
+---
+/**
+ * gallery.template.astro — /gallery 圖庫（13 語共用，issue #2164）。
+ *
+ * 把文章封面依 13 個主題排成一頁，每張標作者與授權，點圖回到那篇文章。
+ * 收哪些圖：src/utils/gallery-core.mjs（只收 CC、公有領域、政府開放資料；合理使用不收）。
+ * 圖片放在固定比例的框裡完整顯示、不裁切：人像不會被切到頭，也不算改作。
+ * 主題列是頁內錨點，沒有 JavaScript。
+ */
+import '../styles/topics-foundation.css';
+import Layout from '../layouts/Layout.astro';
+import PageHero from '../components/PageHero.astro';
+import { getGalleryGroups } from '../utils/gallery-data';
+import { getCategoryConfigs } from '../utils/categoryConfig';
+import { getLangFromUrl, useTranslations } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const cats = getCategoryConfigs(t);
+const prefix = lang === 'zh-TW' ? '' : `/${lang}`;
+const groups = await getGalleryGroups(lang);
+const num = new Intl.NumberFormat(lang, { numberingSystem: 'latn' });
+const fill = (text: string, n: number) => text.replace('{n}', num.format(n));
+const total = groups.reduce((n, g) => n + g.items.length, 0);
+const licenseText = {
+  cc: '',
+  pd: t('gallery.license.pd'),
+  gov: t('gallery.license.gov'),
+};
+---
+
+<Layout
+  lang={lang}
+  title={t('gallery.meta.title')}
+  description={fill(t('gallery.meta.description'), total)}
+  readerSettings
+>
+  <div class="tf-surface gallery">
+    <PageHero
+      title={t('nav.gallery')}
+      subtitle={fill(t('gallery.subtitle'), total)}
+      titleSize="clamp"
+      padding="compact"
+    />
+
+    <nav class="gallery-topics" aria-label={t('gallery.topicsLabel')}>
+      <ul>
+        {
+          groups.map((g) => (
+            <li>
+              <a href={`#${g.category}`}>
+                {cats[g.category].name}
+                <span class="gallery-n">{num.format(g.items.length)}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="gallery-wrap">
+      <p class="gallery-note">{t('gallery.note')}</p>
+      {
+        groups.map((g) => (
+          <section id={g.category} aria-labelledby={`${g.category}-title`}>
+            <h2 id={`${g.category}-title`}>
+              {cats[g.category].name}
+              <span class="gallery-n">
+                {fill(t('gallery.count'), g.items.length)}
+              </span>
+            </h2>
+            <ul class="gallery-grid">
+              {g.items.map((i) => (
+                <li>
+                  <a
+                    class="gallery-pic"
+                    href={`${prefix}/${i.category}/${encodeURIComponent(i.slug)}`}
+                  >
+                    <span class="gallery-frame">
+                      <img
+                        src={i.image}
+                        alt={i.imageAlt}
+                        width="600"
+                        height="400"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </span>
+                    <span class="gallery-title">{i.title}</span>
+                  </a>
+                  <p class="gallery-credit">
+                    <span>{t('gallery.creditPrefix')}</span>
+                    <a href={i.source} rel="noopener" dir="auto" translate="no">
+                      {i.credit}
+                    </a>
+                    <span class="gallery-license">
+                      {i.licenseUrl ? (
+                        <a href={i.licenseUrl} rel="license noopener">
+                          {i.licenseLabel ?? licenseText[i.kind]}
+                        </a>
+                      ) : (
+                        (i.licenseLabel ?? licenseText[i.kind])
+                      )}
+                    </span>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+  </div>
+</Layout>
+
+<style is:global>
+  /* 平滑捲動會一路經過中間幾百張圖，把它們全部載下來；這一頁直接跳 */
+  html:has(.gallery) {
+    scroll-behavior: auto;
+  }
+</style>
+
+<style>
+  .gallery a {
+    border-bottom: 0;
+  }
+  .gallery ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .gallery-topics {
+    position: sticky;
+    top: var(--header-h, 56px);
+    z-index: 20;
+    background: var(--color-bg);
+    border-block-end: 1px solid var(--color-border);
+  }
+  .gallery-topics ul,
+  .gallery-wrap {
+    box-sizing: border-box;
+    max-width: var(--container-article);
+    margin-inline: auto;
+    padding-inline: var(--space-page-x);
+  }
+  .gallery-topics ul {
+    display: flex;
+    gap: 0 1.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .gallery-topics a {
+    display: flex;
+    align-items: center;
+    gap: 0.35em;
+    min-height: 44px;
+    font-family: var(--font-interface);
+    font-size: 0.92rem;
+    white-space: nowrap;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .gallery-topics a:hover {
+    color: var(--color-accent);
+  }
+  .gallery-n {
+    font-size: 0.82rem;
+    font-weight: 400;
+    color: var(--color-ink-soft);
+  }
+  .gallery-note {
+    max-width: 44rem;
+    margin: var(--space-4) 0 0;
+    font-size: 0.92rem;
+    line-height: 1.75;
+    color: var(--color-ink-soft);
+  }
+  .gallery section {
+    padding-block-start: var(--space-6);
+    /* html 的 scroll-padding-top 已經讓開表頭，這裡只補主題列 */
+    scroll-margin-block-start: 20px;
+  }
+  .gallery h2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5em;
+    margin: 0 0 1rem;
+    font-size: var(--title-subsection-size);
+    line-height: 1.4;
+    color: var(--color-ink);
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: 2rem 1.25rem;
+  }
+  .gallery-grid > li {
+    min-width: 0;
+  }
+  .gallery-pic {
+    display: block;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  .gallery-frame {
+    display: block;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--id-paper-3);
+  }
+  .gallery-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .gallery-title {
+    display: block;
+    margin-block-start: 0.6rem;
+    font-family: var(--font-interface);
+    font-size: 0.98rem;
+    font-weight: 700;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .gallery-pic:hover .gallery-title {
+    color: var(--color-accent);
+  }
+  .gallery a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  .gallery-credit {
+    margin: 0.3rem 0 0;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: var(--color-ink-soft);
+    overflow-wrap: anywhere;
+  }
+  .gallery-credit a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--color-border);
+    text-underline-offset: 0.2em;
+  }
+  .gallery-credit a:hover {
+    color: var(--color-accent);
+  }
+  .gallery-license {
+    display: block;
+  }
+  @media (max-width: 640px) {
+    .gallery-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem 0.75rem;
+    }
+    .gallery-title {
+      font-size: 0.9rem;
+    }
+  }
+</style>

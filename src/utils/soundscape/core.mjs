@@ -140,7 +140,7 @@ export function editState(changes) {
   const s = typeof changes === 'string' ? changes : (changes['zh-TW'] ?? '');
   // 「沿用原檔，本次未轉檔」這類說明也算原檔
   if (
-    /^\s*$|^沿用原檔|^(無|沒有|未(裁切|剪輯|更動|修改)|原檔|none|unmodified|no changes?)[。.]?$/i.test(
+    /^\s*$|^沿用原檔|^未改動|^(無|沒有|未(裁切|剪輯|更動|修改)|原檔|none|unmodified|no changes?)[。.]?$/i.test(
       s,
     )
   )

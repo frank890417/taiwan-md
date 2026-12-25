@@ -818,6 +818,26 @@ function start(page: HTMLElement) {
   }
 
   // ── 單段連結 ──────────────────────────────────────────────────
+  /**
+   * 從連結打開時直接跳到那一段。沒捲到的卡片高度是估的（content-visibility），
+   * 邊捲邊撐開，只捲一次會停錯地方，所以對準到位置不再變為止。讀者一動手就放手。
+   */
+  function jumpTo(el: HTMLElement) {
+    const until = performance.now() + 2000;
+    const stop = new AbortController();
+    for (const type of ['wheel', 'touchstart', 'keydown', 'pointerdown'])
+      addEventListener(type, () => stop.abort(), {
+        signal: stop.signal,
+        passive: true,
+      });
+    const step = () => {
+      if (stop.signal.aborted) return;
+      el.scrollIntoView({ block: 'center', behavior: 'instant' });
+      if (performance.now() < until) requestAnimationFrame(step);
+      else stop.abort();
+    };
+    step();
+  }
   function reveal(id: string, focus = true) {
     const c = byId.get(id);
     if (!c) return;
@@ -828,10 +848,12 @@ function start(page: HTMLElement) {
     }
     $$('.is-target').forEach((x) => x.classList.remove('is-target'));
     c.el.classList.add('is-target');
-    c.el.scrollIntoView({
-      block: 'center',
-      behavior: reduced.matches ? 'auto' : 'smooth',
-    });
+    if (focus)
+      c.el.scrollIntoView({
+        block: 'center',
+        behavior: reduced.matches ? 'auto' : 'smooth',
+      });
+    else jumpTo(c.el);
     if (focus)
       c.el
         .querySelector<HTMLElement>('[data-play]')

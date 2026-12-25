@@ -99,6 +99,8 @@ test('時刻不詳就是不詳；剪輯說明分得出原檔', () => {
   for (const v of [null, '', '25:00', '5:30', '清晨'])
     assert.equal(hourOf(v), null);
   assert.equal(editState('沿用原檔，本次未轉檔'), 'original');
+  // 外站嵌入沒有動過檔案，不能標成已剪輯
+  assert.equal(editState('未改動，使用 Freesound 官方嵌入播放器'), 'original');
   assert.equal(editState(''), 'original');
   assert.equal(editState(null), 'unknown');
   assert.equal(editState('從原檔第 174 秒起裁切 40 秒'), 'edited');
