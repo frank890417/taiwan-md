@@ -260,7 +260,13 @@
   "awesome": {
     "gloss": "hebat atau luar biasa",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「給力」 (mantap) sempat muncul di internet Taiwan tetapi tidak bertahan; orang Taiwan yang mendengarnya merasa itu istilah Tiongkok.",
+    "origin": "Di Tiongkok 「給力」 berarti hebat atau bertenaga; Taiwan tidak memakainya.",
+    "taiwan_path": "Taiwan berkata 「厲害」 (hebat), 「讚」 (bagus), 「猛」 (dahsyat), 「屌」 (keren, kasar), atau 「強」 (kuat), bukan 「給力」 atau 「不給力」 (payah).",
+    "china_path": "Di Tiongkok 「給力」 meledak setelah 2010; 「太給力了」 (mantap sekali) dan 「不給力」 (payah) adalah seruan sehari-hari.",
+    "fork_cause": "Istilah populer internet Tiongkok (dari dialek timur laut), tidak dipakai di Taiwan.",
+    "textHash": "4263d9e532d0"
   },
   "awsl": {
     "gloss": "ekspresi sangat terkejut atau gemas",
@@ -611,7 +617,13 @@
   "confidence": {
     "gloss": "kepercayaan diri atau keyakinan",
     "glossHash": "627bc0327ce6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「底氣」 (rasa percaya diri karena punya sandaran) cenderung merembes ke Taiwan, terutama dalam bisnis dan media, tetapi kebanyakan orang Taiwan merasa itu gaya bahasa Tiongkok.",
+    "origin": "Di Tiongkok 「底氣」 berarti kepercayaan diri atau kartu yang dipegang; Taiwan secara tradisional jarang memakainya, tetapi belakangan mulai merembes.",
+    "taiwan_path": "Taiwan berkata 「信心」 (keyakinan), 「把握」 (kepastian), 「本錢」 (modal), atau 「膽量」 (nyali); 「底氣」 lebih jarang ditemui di Taiwan.",
+    "china_path": "Di Tiongkok 「底氣足」 (penuh percaya diri) dan 「沒底氣」 (kurang percaya diri) adalah percakapan sehari-hari dan juga sering muncul dalam konteks politik.",
+    "fork_cause": "Kata lisan yang sangat sering dipakai di Tiongkok, berasal dari dialek utara, belum luas dipakai di Taiwan.",
+    "textHash": "95b3d78da678"
   },
   "consultation": {
     "gloss": "konsultasi medis",
@@ -990,7 +1002,13 @@
   "heartfelt": {
     "gloss": "dengan sungguh-sungguh atau sepenuh hati",
     "glossHash": "6647e594c5a8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Di telinga orang Taiwan, 「走心了」 bisa dipahami sebagai 「分心了」 (perhatiannya buyar), kebalikan dari arti aslinya di Tiongkok, 「認真了」 (jadi serius); ini contoh klasik kata bermakna ganda.",
+    "origin": "Di Tiongkok 「走心」 (sepenuh hati) berarti sungguh-sungguh dan serius (atau melamun, tidak fokus, sehingga ambigu); Taiwan berkata 「用心」 (sepenuh hati) atau 「認真」 (serius).",
+    "taiwan_path": "Taiwan berkata 「用心」 (sepenuh hati), 「認真」 (serius), atau 「有誠意」 (tulus). 「走心」 tidak lazim di Taiwan.",
+    "china_path": "Di Tiongkok 「走心了」 berarti sudah serius atau sepenuh hati. Namun 「走心」 juga bisa berarti melamun (tidak fokus), tergantung konteksnya.",
+    "fork_cause": "Istilah populer internet Tiongkok, tidak dipakai di Taiwan.",
+    "textHash": "e40ca0b3c98a"
   },
   "high_probability": {
     "gloss": "kemungkinan besar",
@@ -1072,7 +1090,13 @@
   "instant_noodles": {
     "gloss": "mie instan",
     "glossHash": "0e618eddf4a0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「泡麵」 (mi seduh) di Taiwan mengambil gambaran dari bahasa Jepang 「インスタントラーメン」 (ramen instan), yang siap makan setelah diseduh air panas; 「方便麵」 (mi praktis) juga dipahami di Taiwan tetapi jarang dipakai.",
+    "origin": "泡麵 (mi yang dimakan setelah diseduh air) adalah sebutan Taiwan; 方便麵 (mi yang praktis dimakan) adalah sebutan Tiongkok.",
+    "taiwan_path": "Setelah mi instan Nissin masuk ke Taiwan pada 1960-an, 「泡麵」 menjadi nama umum (dipengaruhi bahasa Jepang).",
+    "china_path": "Tiongkok memakai 「方便麵」 sebagai nama baku, yang menekankan kepraktisan.",
+    "fork_cause": "Warisan bahasa Jepang (budaya mi instan Jepang) ditambah kaidah penamaan Tiongkok sendiri.",
+    "textHash": "1e6fd798f6b4"
   },
   "interface": {
     "gloss": "antarmuka",
@@ -2302,7 +2326,13 @@
   "xi-yi-ji": {
     "gloss": "mesin cuci",
     "glossHash": "2179e1ccac71",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Penyewa rumah di kota-kota Taiwan sangat bergantung pada mesin cuci koin; 「投幣洗衣房」 (binatu koin) adalah prasarana dasar kehidupan kota di Taiwan dan mencerminkan kenyataan sewa mahal serta hunian sempit.",
+    "origin": "Kata asli bahasa Tionghoa; istilah di Taiwan dan Tiongkok persis sama (hanya beda aksara tradisional dan sederhana).",
+    "taiwan_path": "Di Taiwan mesin cuci koin lazim di kalangan penyewa di kota; 「洗烘脫」 (cuci, kering, peras) adalah ungkapan yang sering dipakai iklan Taiwan.",
+    "china_path": "Tiongkok juga memakai 「洗衣機」 (mesin cuci), dan belakangan mesin cuci drum makin umum.",
+    "fork_cause": "Beda aksara tradisional dan sederhana; konsepnya persis sama.",
+    "textHash": "836eeaca6a1a"
   },
   "xiao-ye": {
     "gloss": "camilan malam atau makan malam",
@@ -3101,7 +3131,10 @@
   "人造皮": {
     "gloss": "kulit sintetis",
     "glossHash": "19a78fa731b3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Kalangan industri di Taiwan juga berkata 「人造皮革」 (kulit samak buatan); judul makalah National Taiwan University yang dikutip menyebut 「人造皮」 (kulit buatan) dan 「合成皮」 (kulit sintetis) berdampingan.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「人造革」 (kulit buatan) sebagai istilah Tiongkok, mendefinisikannya sebagai produk plastik yang tampak sangat mirip kulit, dan mencatat bahwa di Taiwan disebut 「人造皮」 (kulit buatan). Sebuah makalah di basis data akademik National Taiwan University berjudul 「人造皮(與合成皮)製造工人二甲基甲醯胺之暴露」 (paparan dimetilformamida pada pekerja pembuat kulit buatan dan sintetis), dan industri Taiwan juga memakai istilah 「合成皮」 (kulit sintetis).",
+    "textHash": "cad0ad99f575"
   },
   "付款": {
     "gloss": "pembayaran",
@@ -3609,7 +3642,10 @@
   "優養化": {
     "gloss": "eutrofikasi",
     "glossHash": "ad02f69e3f44",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Badan Sumber Daya Air dan Badan Perlindungan Lingkungan Taiwan memakai 「卡爾森優養指數」 (indeks status trofik Carlson) untuk menggolongkan waduk menjadi oligotrofik, mesotrofik, dan eutrofik.",
+    "origin": "Gejala ketika kadar nitrogen dan fosfor dalam air terlalu tinggi sehingga alga berkembang biak besar-besaran dan mutu air memburuk, yaitu eutrophication. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「富營養化」 (eutrofikasi) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「優養化」 (eutrofikasi); bunyi kedua definisi sama. Buletin statistik Badan Sumber Daya Air Taiwan, mengutip data Badan Perlindungan Lingkungan, memakai indeks Carlson untuk membedakan waduk oligotrofik, mesotrofik, dan eutrofik.",
+    "textHash": "192ecb73a334"
   },
   "儲存": {
     "gloss": "menyimpan data",
@@ -3767,7 +3803,10 @@
   "內線交易": {
     "gloss": "perdagangan orang dalam",
     "glossHash": "2088bc11caec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4388f578040c",
+    "notes": "Perbuatan yang dilarang oleh 《證券交易法》 (Undang-Undang Perdagangan Efek) Taiwan; berita maupun surat dakwaan menyebutnya 「內線交易」 (perdagangan orang dalam). Kata percakapan 「內幕消息」 (informasi orang dalam) adalah kata lain dan tidak termasuk pasangan ini.",
+    "origin": "Perbuatan melanggar hukum berupa jual beli saham untuk mencari untung dengan informasi penting yang belum diumumkan. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「內幕交易」 (perdagangan orang dalam) sebagai istilah Tiongkok, dan definisinya mencatat bahwa di Taiwan disebut 「內線交易」 (perdagangan orang dalam). Berita penyidikan dan surat dakwaan di Taiwan tetap memakai 「內線交易」 dan mengaitkannya dengan larangan dalam Undang-Undang Perdagangan Efek."
   },
   "內耗": {
     "gloss": "internal friction / mental exhaustion",
@@ -4054,7 +4093,9 @@
   "利索": {
     "gloss": "rapi, tegas, atau langsung",
     "glossHash": "41b88f8758f3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Berasal dari bahasa Mandarin kuno Tiongkok, digunakan untuk menggambarkan tindakan yang 「乾脆」 (tegas/tanpa ragu), cepat, dan 「俐落」 (rapi/tegas), terkadang digunakan bergantian dengan 「麻利」 (cekatan).",
+    "textHash": "14c2d2729766"
   },
   "刮鬍刀": {
     "gloss": "pisau cukur",
@@ -4132,7 +4173,10 @@
   "割韭菜": {
     "gloss": "menipu atau mengeksploitasi investor ritel",
     "glossHash": "020a4c2b1b57",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Kalangan investor Taiwan sudah sangat menyerap ungkapan ini; menyebut diri sendiri 「韭菜」 (kucai) sebagai olok-olok sangat umum.",
+    "origin": "Istilah pasar saham Tiongkok: kucai yang dipotong akan tumbuh lagi, kiasan untuk investor kecil yang berulang kali dikuras pemain besar tetapi terus berdatangan. Masuk ke Taiwan bersama mata uang kripto dan budaya komunitas investasi; kalangan keuangan Taiwan dulu berkata 「坑殺散戶」 (menjebak investor kecil) atau 「倒貨給散戶」 (membuang saham ke investor kecil). Budaya menyebut diri 「韭菜」 (menertawakan diri sebagai kucai yang menunggu dipotong) sudah sepenuhnya diambil komunitas investasi Taiwan.",
+    "textHash": "b313ea3d224d"
   },
   "創口貼": {
     "gloss": "plester luka",
@@ -4422,7 +4466,10 @@
   "去光水": {
     "gloss": "pembersih cat kuku",
     "glossHash": "78ca88c555f0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Berita konsumen di Taiwan memakai 「去光水」 (penghapus cat kuku); Yayasan Konsumen pernah menguji sampel produk yang dijual di pasaran.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「洗甲水」 (penghapus cat kuku) sebagai istilah Tiongkok, mendefinisikannya sebagai cairan pembersih cat kuku yang terutama berbahan aseton, asetat, dan metanol, serta mencatat bahwa di Taiwan disebut 「去光水」 (penghapus cat kuku). Yayasan Konsumen pernah menguji sampel produk di pasaran dan hasilnya diberitakan media.",
+    "textHash": "9692806e9076"
   },
   "參數列": {
     "gloss": "baris parameter",
@@ -4598,7 +4645,9 @@
   "吃瓜": {
     "gloss": "melihat gosip atau menonton drama",
     "glossHash": "d9039dd5fee7",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Berasal dari 「吃瓜群眾」 (kerumunan pemakan semangka), yang merupakan metafora untuk orang yang menonton keributan (seperti makan kuaci sambil menonton pertunjukan). Ini adalah istilah yang sering digunakan di internet di Tiongkok. Di Taiwan, orang menggunakan 「看八卦」 (melihat gosip), 「看戲」 (menonton pertunjukan), atau 「吃瓜」 (makan semangka) (sudah mulai masuk ke kalangan anak muda di Taiwan).",
+    "textHash": "81b0141f768b"
   },
   "合約": {
     "gloss": "kontrak",
@@ -4972,7 +5021,10 @@
   "噴射機": {
     "gloss": "pesawat jet",
     "glossHash": "61c39a6d6645",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Kalimat Central News Agency yang dikutip berasal dari berita luar negeri; 「噴射機」 (pesawat jet) adalah pilihan kata penerjemah di Taiwan.",
+    "origin": "Pesawat yang memakai mesin jet untuk menyemburkan aliran udara cepat ke belakang sehingga menghasilkan daya dorong. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「噴氣式飛機」 (pesawat jet) sebagai istilah Tiongkok, sedangkan Taiwan menyebutnya 「噴射機」 (pesawat jet). Definisinya sama; bedanya terletak pada 「噴氣式」 (tipe sembur udara) dan 「噴射」 (semburan jet).",
+    "textHash": "783491f5d35e"
   },
   "四元樹": {
     "gloss": "pohon kuarternari",
@@ -5008,7 +5060,9 @@
   "回滾": {
     "gloss": "mengembalikan ke versi sebelumnya",
     "glossHash": "d866d22f2cea",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Mengembalikan data komputer ke kondisi pada waktu tertentu.",
+    "textHash": "e55befdf39c2"
   },
   "回車": {
     "gloss": "tombol Enter",
@@ -5107,7 +5161,10 @@
   "園遊會": {
     "gloss": "pesta taman atau pasar malam",
     "glossHash": "c5d3799797ac",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "b71130ee8012",
+    "notes": "Kedua kata hanya berbeda urutan aksaranya; saat ulang tahun sekolah, sekolah di Taiwan sering mengadakan 園遊會 (bazar).",
+    "origin": "Pesta taman yang diadakan lembaga, sekolah, atau perusahaan untuk tujuan atau perayaan tertentu. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「遊園會」 (pesta taman) sebagai istilah Tiongkok; di Taiwan disebut 「園遊會」 (pesta taman). Artinya sama, hanya urutan aksara 「遊」 dan 「園」 yang terbalik. Contoh kalimat Taiwan dalam kamus itu adalah 「慶祝校慶，學校決定舉辦園遊會」 (untuk merayakan ulang tahunnya, sekolah memutuskan mengadakan bazar); United Daily News daring memberitakan 「小王子星願園遊會」 (Bazar Harapan Bintang Pangeran Cilik) di SMA Nanshan, New Taipei."
   },
   "圓珠筆": {
     "gloss": "Pulpen",
@@ -5168,7 +5225,10 @@
   "土石流": {
     "gloss": "aliran lumpur dan batu",
     "glossHash": "bcf0c6a6fa00",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4b93aeb9b116",
+    "notes": "Badan Pembangunan Pedesaan serta Konservasi Tanah dan Air di Kementerian Pertanian menetapkan sasaran pencegahan bencana dengan nama 「土石流潛勢溪流」 (sungai berpotensi aliran debris); inilah istilah resmi di Taiwan.",
+    "origin": "Bencana ketika tanah dan batu yang gembur di lereng terkena hujan deras, bercampur air, lalu meluncur ke bawah. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「泥石流」 (aliran debris) sebagai istilah Tiongkok, dan definisinya mencatat bahwa di Taiwan disebut 「土石流」 (aliran debris). Kamus Kementerian Pendidikan Taiwan dan situs pencegahan bencana badan konservasi itu sama-sama memakai 土石流, dan badan itu memakai 「土石流潛勢溪流」 (sungai berpotensi aliran debris) sebagai nama sasaran yang ditetapkan."
   },
   "在地化": {
     "gloss": "Lokalisasi",
@@ -5267,7 +5327,10 @@
   "報導文學": {
     "gloss": "sastra laporan",
     "glossHash": "a2b7f193b7b5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Keduanya merujuk pada genre yang sama; nama kategori di penghargaan sastra Taiwan selalu 「報導文學」 (sastra reportase).",
+    "origin": "Genre bercorak berita yang mengangkat orang dan kejadian nyata dengan teknik sastra. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「報告文學」 (sastra reportase) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「報導文學」 (sastra reportase). Artinya sama; bedanya apakah dua aksara pertamanya 「報告」 (laporan) atau 「報導」 (pemberitaan). Penghargaan Sastra China Times memiliki 「報導文學組」 (kategori reportase), dan hadiah pertama 2024 diberikan kepada karya Chang Yun-shu tentang masa muda ayahnya dalam Perang Vietnam.",
+    "textHash": "c5d3f321ed65"
   },
   "報酬率": {
     "gloss": "tingkat pengembalian",
@@ -5302,7 +5365,9 @@
   "塑料": {
     "gloss": "plastik",
     "glossHash": "b30a5a63aaf8",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Bahan plastik yang umum ditemui dalam kehidupan sehari-hari.",
+    "textHash": "b97714cab64a"
   },
   "塔吉克": {
     "gloss": "Tajikistan",
@@ -5342,7 +5407,10 @@
   "外匯存底": {
     "gloss": "cadangan devisa asing",
     "glossHash": "303cfdba446b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Angka yang diumumkan bank sentral Taiwan setiap bulan disebut 「外匯存底」 (cadangan devisa).",
+    "origin": "Total aset yang dipegang bank sentral suatu negara dan dapat ditukar dengan mata uang asing kapan saja, biasanya dinyatakan dalam dolar AS. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「外匯儲備」 (cadangan devisa) sebagai istilah Tiongkok; di Taiwan disebut 「外匯存底」 (cadangan devisa). Artinya sama, bedanya ada pada pembentukan kata dengan 「儲備」 (cadangan) dan 「存底」 (simpanan). Central News Agency menulis 「中央銀行今天公布1月外匯存底為6044.57億美元」 (bank sentral hari ini mengumumkan cadangan devisa Januari sebesar 604,457 miliar dolar AS).",
+    "textHash": "aeaa4bcd908c"
   },
   "外帶": {
     "gloss": "Bawa pulang",
@@ -5439,7 +5507,13 @@
   "大型語言模型": {
     "gloss": "model bahasa besar (LLM)",
     "glossHash": "852d197d7a2d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Terjemahan langsung dari large language model, disingkat LLM.",
+    "taiwan_path": "Dalam bank istilah Akademi Nasional Penelitian Pendidikan Taiwan, glosarium seni rupa, survei dan gambar teknik, serta ilmu dan teknologi kelautan memuat 「大型語言模型」 (model bahasa besar); glosarium survei juga mencantumkan 「大語言模型」.",
+    "china_path": "Laporan Akademi Teknologi Informasi dan Komunikasi Tiongkok menulis 「大語言模型」 (model bahasa besar), sering disingkat 「大模型」 (model besar).",
+    "fork_cause": "Kata large diterjemahkan berbeda: Taiwan memakai 「大型」 (berskala besar), Tiongkok 「大」 (besar).",
+    "exceptions": "Di Taiwan ada juga yang menulis 「大語言模型」, dan satu bidang di bank istilah mencantumkan keduanya.",
+    "textHash": "999ba2390012"
   },
   "大型電腦": {
     "gloss": "komputer mainframe",
@@ -5524,7 +5598,10 @@
   "太陽眼鏡": {
     "gloss": "kacamata hitam",
     "glossHash": "436a6e8e141b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) mencatat bahwa 「墨鏡」 (kacamata gelap) dipakai di Taiwan maupun Tiongkok, jadi yang dibandingkan di sini adalah 「太陽鏡」 dan 「太陽眼鏡」 (keduanya kacamata hitam).",
+    "origin": "Kacamata berlensa gelap yang melindungi mata dari sinar ultraviolet atau cahaya kuat. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「太陽鏡」 (kacamata hitam) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「太陽眼鏡」 (kacamata hitam) atau 「墨鏡」 (kacamata gelap), dan menyebut bahwa 「墨鏡」 ada di Taiwan maupun Tiongkok. Imbauan perlindungan matahari dari Badan Promosi Kesehatan Taiwan menulis 「寬邊帽、太陽眼鏡、涼爽透氣之衣物」 (topi lebar, kacamata hitam, pakaian sejuk dan berpori).",
+    "textHash": "161edb4e977e"
   },
   "失智症": {
     "gloss": "demensia atau kepikunan",
@@ -5638,7 +5715,10 @@
   "嬉皮": {
     "gloss": "hippie",
     "glossHash": "6714e7f88459",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Keduanya transliterasi dari hippie; tulisan di Taiwan kadang memuat 「嬉皮士」 (hippie), tetapi yang lazim adalah 「嬉皮」 (hippie).",
+    "origin": "「嬉皮」 adalah transliterasi dari hippie. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「嬉皮士」 (hippie) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「嬉皮」; artinya sama, bedanya hanya apakah di belakangnya ditambah 「士」 (orang). Laporan di Taiwan tentang festival musik dan gelombang antiperang tahun 1969 langsung menulis 「嬉皮文化」 (budaya hippie).",
+    "textHash": "556d9fcbbf10"
   },
   "子句": {
     "gloss": "klausa",
@@ -5784,12 +5864,18 @@
   "安親班": {
     "gloss": "pusat pengasuhan setelah sekolah",
     "glossHash": "12d7d9195a60",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Keduanya merujuk pada layanan pengasuhan sepulang sekolah yang sama; Central News Agency memakai 安親班 ketika memberitakan teguran Yuan Pengawas terhadap bimbingan belajar yang menjalankannya secara ilegal.",
+    "origin": "Lembaga yang mengasuh anak dan membantu pelajarannya dari sepulang sekolah sampai orang tua selesai bekerja. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「托管班」 (penitipan sepulang sekolah) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「安親班」 (penitipan sepulang sekolah); Tiongkok juga berkata 「托班」. Artinya sama, tetapi pembentukan katanya berbeda. Tentang teguran Yuan Pengawas, Central News Agency menulis 「短期補習班違法經營安親班、幼兒園嚴重」 (bimbingan belajar yang menjalankan penitipan dan taman kanak-kanak secara ilegal sudah parah).",
+    "textHash": "89e5e0291749"
   },
   "安非他命": {
     "gloss": "amfetamin",
     "glossHash": "2f777d5ad047",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) mencatat 「安公子」 (harfiahnya \"Tuan Muda An\") sebagai nama gaul di Taiwan.",
+    "origin": "Transliterasi dari kata Inggris amphetamine; aksara terakhirnya 「明」 di Tiongkok dan 「命」 di Taiwan. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「安非他明」 (amfetamin) sebagai istilah Tiongkok, mendefinisikannya sebagai obat yang merangsang sistem saraf pusat dan kini terlarang, serta mencatat bahwa di Taiwan disebut 「安非他命」 (amfetamin) atau 「安公子」. Pengumuman Badan Pangan dan Obat Taiwan memakai 「安非他命類」 (golongan amfetamin) dalam judul dan pasalnya.",
+    "textHash": "e65d68bed7bf"
   },
   "宏": {
     "gloss": "makro",
@@ -6088,7 +6174,9 @@
   "小號": {
     "gloss": "akun alternatif",
     "glossHash": "791d856afe75",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Akun tambahan yang dibuat di internet untuk menghindari orang lain mengenali identitas diri sendiri.",
+    "textHash": "2363d7232765"
   },
   "小費": {
     "gloss": "uang tip",
@@ -6182,7 +6270,9 @@
   "屏蔽": {
     "gloss": "sembunyi, blokir, atau halangi",
     "glossHash": "e076ba1c4656",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Menyembunyikan atau menghalangi konten atau pengguna tertentu. Tiongkok sering menggunakan 「屏蔽」 (menghalangi dengan tirai), sedangkan Taiwan menggunakan 「封鎖」, 「隱藏」, atau 「遮蔽」, tergantung pada konteksnya. Di Tiongkok, istilah ini juga sering merujuk pada sensor pemerintah terhadap konten internet.",
+    "textHash": "1d1dff25a3f1"
   },
   "展售": {
     "gloss": "pameran dan penjualan",
@@ -6279,7 +6369,10 @@
   "已開發國家": {
     "gloss": "negara maju",
     "glossHash": "c7396398741b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Dalam percakapan, orang Taiwan juga berkata 「發達國家」 (negara maju), tetapi laporan resmi dan formal lebih sering memakai 「已開發國家」 (negara maju) atau 「先進國家」 (negara terdepan). Keduanya dipakai, jadi pengubah istilah di situs ini tidak menggantinya secara otomatis.",
+    "origin": "Merujuk pada negara dengan ekonomi makmur, teknologi maju, dan infrastruktur yang baik. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「發達國家」 (negara maju) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「已開發國家」 (negara maju) atau 「先進國家」 (negara terdepan). Dalam pertemuan tinjauan kebijakan dagang Organisasi Perdagangan Dunia, Taiwan juga menyebut dirinya 「已開發國家」.",
+    "textHash": "4f5ecce441a1"
   },
   "巴塞隆納": {
     "gloss": "Barcelona",
@@ -6434,7 +6527,9 @@
   "平替": {
     "gloss": "Pengganti yang lebih murah",
     "glossHash": "87409f992841",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Produk pengganti untuk sesuatu, tetapi tidak selalu berupa barang tiruan. Terkadang lebih murah dan ekonomis daripada yang asli, dalam bahasa Inggris dapat diterjemahkan sebagai Alternative.",
+    "textHash": "5fb1b9a0f522"
   },
   "平行": {
     "gloss": "Paralel",
@@ -6885,7 +6980,9 @@
   "快進": {
     "gloss": "Putar maju (fast forward)",
     "glossHash": "67d226ebc64c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Mempercepat putaran konten yang diputar ke bagian yang ditentukan.",
+    "textHash": "70be599f8a16"
   },
   "快遞": {
     "gloss": "Pengiriman cepat",
@@ -7081,7 +7178,9 @@
   "懵逼": {
     "gloss": "Bingung atau tidak mengerti",
     "glossHash": "9e6e5aff7ec0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merasa bingung atau tidak mengerti sama sekali mengenai suatu situasi.",
+    "textHash": "32b4bee7e38c"
   },
   "成屋": {
     "gloss": "Rumah yang sudah jadi",
@@ -7119,7 +7218,10 @@
   "戴奧辛": {
     "gloss": "dioksin",
     "glossHash": "c9513d85b281",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ecb9efec5036",
+    "notes": "Dokumen resmi Taiwan kadang mencantumkan 「二噁英」 (dioksin) dalam kurung setelah 「戴奧辛」 (dioksin) agar mudah dibandingkan dengan literatur Tiongkok.",
+    "origin": "Senyawa organik sangat beracun yang timbul saat membakar rongsokan logam atau polivinil klorida; nama Inggrisnya dioxin. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「二噁英」 (dioksin) sebagai istilah Tiongkok, sedangkan Taiwan berkata 「戴奧辛」 (dioksin). Yang pertama menerjemahkan struktur kimianya, yang kedua mentransliterasi bunyi bahasa Inggrisnya. Penjelasan Badan Pangan dan Obat Taiwan menulis \"戴奧辛 adalah salah satu polutan organik persisten\"."
   },
   "房貸": {
     "gloss": "Pinjaman hipotek rumah",
@@ -7175,7 +7277,9 @@
   "手電": {
     "gloss": "senter",
     "glossHash": "70307b709789",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merujuk pada 「手電筒」 (senter genggam kecil) yang biasanya menggunakan baterai sebagai sumber daya dan memiliki bola lampu atau lampu LED sebagai sumber cahaya.",
+    "textHash": "f11fcb1c8fcb"
   },
   "打call": {
     "gloss": "dukungan atau sorakan semangat",
@@ -7234,7 +7338,10 @@
   "扮家家酒": {
     "gloss": "bermain peran rumah tangga",
     "glossHash": "d7b61f4ffc99",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Edisi revisi maupun edisi ringkas kamus Kementerian Pendidikan Taiwan sama-sama memuat 「扮家家酒」 (main rumah-rumahan), dengan contoh \"Xiaohua dan Xiaoming sedang main rumah-rumahan di halaman!\".",
+    "origin": "Permainan ketika anak-anak berperan sebagai anggota keluarga dan meniru kehidupan sehari-hari dengan alat sederhana. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「過家家」 (main rumah-rumahan) sebagai istilah Tiongkok, sedangkan Taiwan berkata 「扮家家酒」 atau 「家家酒」. Contoh dalam kamus Kementerian Pendidikan adalah \"Xiaohua dan Xiaoming sedang main rumah-rumahan di halaman!\". Kedua ungkapan dibentuk dengan cara yang sama sekali berbeda, dan versi Taiwan mempertahankan aksara 「酒」 (arak).",
+    "textHash": "7f00ccc7df8e"
   },
   "扯淡": {
     "gloss": "omong kosong atau bicara sembarangan",
@@ -7344,12 +7451,16 @@
   "拉滿": {
     "gloss": "maksimal atau sangat penuh",
     "glossHash": "7fd105599e07",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Menggambarkan kondisi yang sangat penuh hingga hampir meluap, mirip dengan kondisi di mana energi dalam permainan telah 「拉滿」 (penuh maksimal).",
+    "textHash": "c76f306a9bcf"
   },
   "拉胯": {
     "gloss": "buruk atau tidak ideal",
     "glossHash": "77aacd3a43b3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Menggambarkan sesuatu yang terhambat atau menjadi sangat buruk.",
+    "textHash": "8ea7f84399f4"
   },
   "拉黑": {
     "gloss": "memblokir kontak",
@@ -7612,7 +7723,9 @@
   "搞事": {
     "gloss": "membuat masalah atau kekacauan",
     "glossHash": "06f849982434",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Sengaja menimbulkan masalah atau memicu perselisihan, biasanya memiliki makna negatif.",
+    "textHash": "7b8be800961f"
   },
   "搭子": {
     "gloss": "teman makan atau teman bermain",
@@ -8219,7 +8332,9 @@
   "最頂": {
     "gloss": "terbaik atau puncak",
     "glossHash": "a482ffcea56b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merujuk pada yang terbaik, tingkat tertinggi, atau yang paling hebat.",
+    "textHash": "588967a40672"
   },
   "月付": {
     "gloss": "pembayaran bulanan",
@@ -8312,7 +8427,10 @@
   "東協": {
     "gloss": "ASEAN",
     "glossHash": "eec48a1e9114",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Siaran pers Kementerian Luar Negeri Taiwan memakai 「東協」 (ASEAN), misalnya 「東協十國」 (sepuluh negara ASEAN).",
+    "origin": "Singkatan nama Perhimpunan Bangsa-Bangsa Asia Tenggara, yang berdiri pada 8 Agustus 1967. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「東盟」 (ASEAN) sebagai istilah Tiongkok, sedangkan Taiwan berkata 「東協」 (ASEAN). Dalam nama lengkapnya, yang satu memakai 「聯盟」 (persekutuan) dan yang lain 「協會」 (perhimpunan), dan singkatannya mengambil satu huruf dari masing-masing kata itu. Siaran pers Kementerian Luar Negeri menyebut 「東協十國」 (sepuluh negara ASEAN).",
+    "textHash": "46a4d59e8ed5"
   },
   "果凍": {
     "gloss": "Agar-agar atau jeli",
@@ -8752,7 +8870,9 @@
   "沒可能": {
     "gloss": "Tidak mungkin",
     "glossHash": "cd42a474f442",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merujuk pada suatu hal yang tidak mungkin terjadi atau terwujud.",
+    "textHash": "5eecd30d9266"
   },
   "沒毛病": {
     "gloss": "Tidak ada masalah atau masuk akal",
@@ -9028,7 +9148,9 @@
   "炸魚": {
     "gloss": "pemain ahli yang mengganggu pemain pemula",
     "glossHash": "80d002722e49",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Melemparkan petasan ke dalam sungai untuk meledakkan kawanan ikan, merujuk pada tindakan menggunakan pengalaman bermain selama bertahun-tahun untuk menindas pemula, dalam bahasa Inggris disebut Smurf.",
+    "textHash": "a6f1b111de2d"
   },
   "烏茲別克": {
     "gloss": "Uzbekistan",
@@ -9650,7 +9772,9 @@
   "真香": {
     "gloss": "Sangat enak atau sangat bagus",
     "glossHash": "d6d6a73be162",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Berasal dari acara 《變形計》 (Pertukaran Hidup) tahun 2014, ketika Wang Jingze berkata \"biar mati kelaparan pun aku tidak akan makan makanan kalian\", lalu makan dengan lahap sambil berkata 「真香」 (harum sekali). Merujuk pada sikap yang berbalik total sehingga harus menjilat ludah sendiri. Di Taiwan padanannya adalah 「嘴巴說不要，身體很誠實」 (mulut bilang tidak, tetapi tubuh jujur).",
+    "textHash": "4fbaee1fc116"
   },
   "矢量": {
     "gloss": "Vektor",
@@ -9673,7 +9797,9 @@
   "短板": {
     "gloss": "Kelemahan atau titik lemah",
     "glossHash": "496eeddde09e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Menggambarkan kekurangan atau kelemahan seseorang atau sesuatu.",
+    "textHash": "fe6c70eca05e"
   },
   "矽晶片": {
     "gloss": "Chip silikon",
@@ -9688,7 +9814,9 @@
   "破防": {
     "gloss": "Terdampak emosi atau hancur pertahanan mental",
     "glossHash": "ea9c435ba866",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Pertahanan batinan ditembus dan mengalami 「深受打擊」 (terpukul sangat dalam), terkadang juga digunakan untuk mengejek 「玻璃心」 (hati yang rapuh).",
+    "textHash": "8d1c2b39b02d"
   },
   "硅藻土": {
     "gloss": "Diatom",
@@ -10013,7 +10141,9 @@
   "積攢": {
     "gloss": "akumulasi",
     "glossHash": "10b2a9d21a1b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Terakumulasi sedikit demi sedikit, dapat merujuk pada hal-hal yang menjadi banyak dari jumlah yang sedikit.",
+    "textHash": "69913673743f"
   },
   "積體電路": {
     "gloss": "sirkuit terpadu",
@@ -10193,7 +10323,9 @@
   "管飽": {
     "gloss": "porsi yang cukup atau memuaskan",
     "glossHash": "db3717524da0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ed8e579356c7",
+    "origin": "Menggambarkan sesuatu yang sangat melimpah dan porsinya besar; pemakaian yang umum adalah 「量大管飽」 (porsi besar, dijamin kenyang)."
   },
   "範例": {
     "gloss": "contoh",
@@ -10420,7 +10552,9 @@
   "絲滑": {
     "gloss": "halus atau lancar",
     "glossHash": "b796570c00fc",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Menggambarkan perasaan halus atau lembut, terkadang digunakan untuk menggambarkan tingkat kelancaran sesuatu.",
+    "textHash": "88b8fae50e72"
   },
   "綑綁": {
     "gloss": "penggabungan atau pengikatan",
@@ -10767,7 +10901,10 @@
   "考古題": {
     "gloss": "soal ujian tahun-tahun sebelumnya",
     "glossHash": "709330e01f58",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Kedua belah pihak merujuk pada soal-soal yang pernah keluar dalam ujian tahun-tahun sebelumnya.",
+    "origin": "Soal ujian yang pernah muncul pada ujian tahun-tahun sebelumnya. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「真題」 (soal asli) sebagai istilah yang digunakan di Tiongkok, dan penjelasan maknanya mencatat bahwa di Taiwan istilah yang digunakan adalah 「考古題」 (soal arsip). Situs web 「考古題」 (soal arsip) milik Perpustakaan Universitas Nasional Taiwan mengunggah soal-soal ujian tahun-tahun sebelumnya yang telah disusun.",
+    "textHash": "02fc73d3be85"
   },
   "考研究所": {
     "gloss": "Ujian masuk program pascasarjana.",
@@ -10988,7 +11125,10 @@
   "自動販賣機": {
     "gloss": "mesin penjual otomatis",
     "glossHash": "50012b2c8a8b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Badan Pangan dan Obat Taiwan memiliki 「自動販賣機販售食品之標示規定」 (aturan pelabelan makanan yang dijual lewat mesin penjual otomatis); di Taiwan pengusahanya disebut 「販賣機業者」 (pengusaha mesin penjual).",
+    "origin": "Mesin tanpa penjual; cukup memasukkan koin dan memilih untuk mendapat barang. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「自動售貨機」 (mesin penjual otomatis) sebagai istilah Tiongkok, sedangkan Taiwan berkata 「自動販賣機」 (mesin penjual otomatis). Pada 2017 Badan Pangan dan Obat mengumumkan 「自動販賣機販售食品之標示規定」 (aturan pelabelan); bedanya ada pada 「售貨」 (menjual barang) dan 「販賣」 (berjualan).",
+    "textHash": "1d5b868be14c"
   },
   "自取": {
     "gloss": "Ambil sendiri",
@@ -11041,7 +11181,10 @@
   "航廈": {
     "gloss": "terminal bandara",
     "glossHash": "9152cfff2deb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Terminal pertama, kedua, dan ketiga di Bandara Internasional Taoyuan disebut 航廈; inilah pemakaian yang paling sering dijumpai di Taiwan.",
+    "origin": "Bangunan utama bandara tempat penumpang naik pesawat dan menyerahkan bagasi. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「航站樓」 (terminal bandara) sebagai istilah Tiongkok, dan definisinya mencatat bahwa di Taiwan disebut 「航廈」 (terminal bandara). Siaran pers Eksekutif Yuan Taiwan tentang proyek Bandara Taoyuan menulis 「第三航廈」 (Terminal 3).",
+    "textHash": "dcdf1b5d85f7"
   },
   "艾特": {
     "gloss": "Tag atau mention",
@@ -11064,7 +11207,10 @@
   "芮氏": {
     "gloss": "skala Richter",
     "glossHash": "cd47741ed72d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Keduanya mentransliterasi nama keluarga ahli gempa Richter. Laporan gempa Badan Cuaca Pusat menulis 「芮氏規模」 (magnitudo Richter).",
+    "origin": "Keduanya mentransliterasi nama keluarga Richter: Taiwan menuliskannya 「芮氏」, Tiongkok 「里氏」. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「里氏」 sebagai istilah Tiongkok, mendefinisikannya sebagai singkatan skala Richter, dan mencatat bahwa di Taiwan disebut 「芮氏」 atau 「芮氏地震規模」 (magnitudo gempa Richter). Laporan gempa Badan Cuaca Pusat menulis 「芮氏規模」 (magnitudo Richter).",
+    "textHash": "19b27ae9a309"
   },
   "花生": {
     "gloss": "Kacang tanah",
@@ -11135,7 +11281,9 @@
   "萌新": {
     "gloss": "Pemula atau pemula yang lucu",
     "glossHash": "62582ae587a6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Pemula yang masih awam, digunakan sebagai sebutan hormat untuk merendahkan diri sendiri.",
+    "textHash": "250ebf6af34c"
   },
   "萌萌噠": {
     "gloss": "Sangat lucu",
@@ -11575,7 +11723,10 @@
   "行車執照": {
     "gloss": "STNK (surat tanda nomor kendaraan)",
     "glossHash": "8bc95f9ccda5",
-    "model": "manual"
+    "model": "claude-opus-5-6",
+    "notes": "Di Taiwan diterbitkan oleh kantor pengawasan jalan raya, dalam percakapan disingkat 「行照」 (STNK); dokumen ini berbeda dari 「駕照」 (SIM).",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「行駛證」 (surat kendaraan) sebagai istilah Tiongkok, mendefinisikannya sebagai bukti dari lembaga lalu lintas bahwa kendaraan yang lulus pemeriksaan boleh melaju, dan mencatat bahwa di Taiwan disebut 「行車執照」 (surat tanda kendaraan), disingkat 「行照」. Di Taiwan surat ini diterbitkan kantor pengawasan jalan raya di bawah Direktorat Jenderal Jalan Raya Kementerian Perhubungan, dan pengemudi wajib membawanya.",
+    "textHash": "11d4d253b2ff"
   },
   "行銷策略": {
     "gloss": "Strategi pemasaran",
@@ -11658,7 +11809,10 @@
   "西洋棋": {
     "gloss": "catur",
     "glossHash": "27b24d8ad0ea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Di Taiwan ada juga yang menulis 「國際象棋」 (catur), dan Central News Agency pernah menulis 「國際象棋（又稱西洋棋）」 (catur, disebut juga 西洋棋), tetapi yang lazim di Taiwan adalah 「西洋棋」 (catur). Keduanya dipakai, jadi pengubah istilah di situs ini tidak menggantinya secara otomatis.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「國際象棋」 (catur) sebagai istilah Tiongkok, mendefinisikannya sebagai permainan dengan papan 64 petak dan 16 buah di tiap pihak, dan mencatat bahwa di Taiwan disebut 「西洋棋」. Berita Central News Agency menulis 「國際象棋（又稱西洋棋）」, yang menunjukkan bahwa Taiwan tidak sepenuhnya menghindari istilah pertama.",
+    "textHash": "8e9c17d12fdd"
   },
   "西蘭花": {
     "gloss": "brokoli",
@@ -11933,7 +12087,13 @@
   "語音辨識": {
     "gloss": "pengenalan suara",
     "glossHash": "3bb6095af9f4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Teknologi yang membuat komputer mengubah suara manusia menjadi teks; recognition punya dua terjemahan, 「辨識」 dan 「識別」.",
+    "taiwan_path": "Dalam bank istilah Akademi Nasional Penelitian Pendidikan Taiwan, glosarium akustik, teknik listrik, serta ilmu perpustakaan dan informasi memuat 「語音辨識」 (pengenalan suara), glosarium komputer memuat 「話音辨識」, dan glosarium teknik mesin memuat 「語音識別」.",
+    "china_path": "Rencana kecerdasan buatan 2017 dari Dewan Negara Tiongkok menulis 「語音識別」 (pengenalan suara).",
+    "fork_cause": "Perbedaannya sejenis dengan 「辨識／識別」 (pengenalan); istilah untuk wajah, gambar, dan sidik jari juga berpasangan sama.",
+    "exceptions": "Glosarium teknik mesin Taiwan juga memuat 「語音識別」.",
+    "textHash": "87fac56598df"
   },
   "誤區": {
     "gloss": "kesalahpahaman atau konsep yang salah",
@@ -12127,7 +12287,10 @@
   "負成長": {
     "gloss": "pertumbuhan negatif",
     "glossHash": "8445aaf86e8a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Contoh kalimat di sisi Taiwan dalam 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) antara lain 「人口負成長」 (pertumbuhan penduduk negatif) dan 「產值負成長」 (pertumbuhan nilai produksi negatif).",
+    "origin": "Indeks atau indikator turun, lebih rendah daripada periode sebelumnya. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「負增長」 (pertumbuhan negatif) sebagai istilah Tiongkok, sedangkan Taiwan berkata 「負成長」 (pertumbuhan negatif), dengan contoh 「人口負成長」 (penduduk) dan 「產值負成長」 (nilai produksi). Ketika memberitakan angka pertumbuhan ekonomi triwulan kedua dari Direktorat Jenderal Anggaran, televisi publik PTS menulis 「是2016年第2季以來首度負成長」 (pertumbuhan negatif pertama sejak triwulan kedua 2016).",
+    "textHash": "b45200c25f45"
   },
   "負載平衡": {
     "gloss": "penyeimbangan beban (load balancing)",
@@ -12266,7 +12429,13 @@
   "資料集": {
     "gloss": "kumpulan data",
     "glossHash": "ba7b13a170f5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Data yang disusun menjadi satu himpunan untuk dianalisis atau dipakai melatih model.",
+    "taiwan_path": "Dalam bank istilah Akademi Nasional Penelitian Pendidikan Taiwan, glosarium statistika, teknik elektronika, ilmu perpustakaan dan informasi, meteorologi, dan lainnya memuat 「資料集」 (himpunan data). Setiap data terbuka di platform data terbuka pemerintah juga disebut 「資料集」.",
+    "china_path": "Rencana kecerdasan buatan 2017 dari Dewan Negara Tiongkok menulis 「標準測試數據集」 (himpunan data uji standar).",
+    "fork_cause": "Taiwan menerjemahkan data sebagai 「資料」 dan Tiongkok 「數據」, sehingga kata majemuknya ikut terpisah.",
+    "exceptions": "Glosarium metrologi di bank istilah yang sama memuat 「數據組；數據集」 (himpunan data).",
+    "textHash": "d6ed5ed94123"
   },
   "資本額": {
     "gloss": "capital amount",
@@ -12412,7 +12581,9 @@
   "走起": {
     "gloss": "mulai, berangkat, atau ayo jalan",
     "glossHash": "d1c9de0c77e0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merujuk pada keberangkatan dengan perasaan penuh harapan dan kegembiraan, mirip dengan penggunaan bahasa Inggris \"Let's Go!\". Tiongkok terkadang juga menyebutnya 「走你」 (ayo berangkat).",
+    "textHash": "1e3cab71e4a1"
   },
   "超常兒童": {
     "gloss": "anak berbakat atau anak jenius",
@@ -12547,7 +12718,10 @@
   "身分證": {
     "gloss": "kartu identitas",
     "glossHash": "03ca04a92eea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Dalam tulisan sehari-hari di Taiwan juga sering terlihat 「身份證」 (kartu identitas); Departemen Pendaftaran Rumah Tangga Kementerian Dalam Negeri menulis 「國民身分證」 (kartu identitas nasional). Bedanya hanya satu aksara, jadi penilaiannya boleh lebih longgar.",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「身份證」 (kartu identitas) sebagai istilah Tiongkok, sedangkan entri Taiwan menulis 「身分證」, singkatan dari kartu identitas nasional, dokumen yang membuktikan status warga negara. Bedanya pada aksara 「分」 dan 「份」; halaman layanan kantor pendaftaran rumah tangga Taiwan selalu menulis 「國民身分證」.",
+    "textHash": "0400cbb5d091"
   },
   "躺平": {
     "gloss": "Berhenti berusaha atau pasrah (擺爛 / 我就爛)",
@@ -12666,7 +12840,13 @@
   "轉移學習": {
     "gloss": "pembelajaran transfer",
     "glossHash": "5e846f24d1ac",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Memindahkan apa yang dipelajari model dalam satu tugas untuk dipakai lagi di tugas lain.",
+    "taiwan_path": "Dalam bank istilah Akademi Nasional Penelitian Pendidikan Taiwan, glosarium teknik elektronika dan teknik listrik memuat 「轉移學習」 (pembelajaran transfer), glosarium survei dan gambar teknik mencantumkan 「轉移學習；遷移學習」 berdampingan, dan glosarium seni rupa memuat 「轉換學習」.",
+    "china_path": "Buku ajar beraksara sederhana 《動手學深度學習》 (Praktik Pembelajaran Mendalam) menulis 「遷移學習」 (pembelajaran transfer).",
+    "fork_cause": "Kata transfer diterjemahkan secara berbeda, dan di dalam Taiwan pun belum seragam.",
+    "exceptions": "Glosarium survei dan gambar teknik Taiwan juga memuat 「遷移學習」, jadi tidak dikonversi secara otomatis.",
+    "textHash": "6ea6924e2392"
   },
   "辛巴威": {
     "gloss": "Zimbabwe",
@@ -12718,7 +12898,10 @@
   "追撞": {
     "gloss": "tabrakan dari belakang",
     "glossHash": "adc059084fee",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Dalam percakapan di Taiwan kadang juga dipakai 「追尾」 (menabrak dari belakang), tetapi istilah beritanya 「追撞」 (tabrak belakang).",
+    "origin": "《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「追尾」 (menabrak dari belakang) sebagai istilah Tiongkok, mendefinisikannya sebagai kendaraan di belakang yang menabrak buntut kendaraan di depannya saat melaju, dan mencatat bahwa di Taiwan disebut 「追撞」 (tabrak belakang). Entri Taiwan memberi contoh 「保持車距，嚴防追撞」 (jaga jarak, cegah tabrak belakang). Berita Central News Agency tentang kecelakaan di Yilan menulis bahwa truk trailer 「追撞前方10台車輛」 (menabrak 10 kendaraan di depannya).",
+    "textHash": "712bc9c8ced2"
   },
   "追高": {
     "gloss": "membeli saat harga naik",
@@ -12903,7 +13086,9 @@
   "運行": {
     "gloss": "eksekusi atau menjalankan",
     "glossHash": "069ce30a24a5",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Menjalankan program atau memulai prosedur tertentu.",
+    "textHash": "01f415fdfa7e"
   },
   "運送中": {
     "gloss": "sedang dalam pengiriman",
@@ -12913,7 +13098,10 @@
   "過動症": {
     "gloss": "ADHD",
     "glossHash": "5258932c5dde",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Nama resmi di dunia medis Taiwan adalah 「注意力不足過動症」 (gangguan pemusatan perhatian dan hiperaktivitas, ADHD), sehari-hari disingkat 「過動症」 (hiperaktif).",
+    "origin": "Gangguan mental yang ditandai perhatian mudah buyar, aktivitas berlebihan, dan kendali diri yang lemah. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「多動症」 (hiperaktif) sebagai istilah Tiongkok, dan definisinya mencatat bahwa di Taiwan disebut 「過動症」 (hiperaktif) atau 「注意力缺陷過動症」 (gangguan pemusatan perhatian dan hiperaktivitas). Berita Central News Agency memakai 「注意力不足過動症」 dan singkatannya 「過動症」.",
+    "textHash": "f6132ff3ccad"
   },
   "過度擬合": {
     "gloss": "overfitting",
@@ -13037,7 +13225,13 @@
   "邊緣運算": {
     "gloss": "komputasi tepi",
     "glossHash": "e621bf8f6965",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Menjalankan komputasi di perangkat yang dekat dengan tempat data dihasilkan, tanpa harus mengirim semuanya ke komputasi awan.",
+    "taiwan_path": "Dalam bank istilah Akademi Nasional Penelitian Pendidikan Taiwan, glosarium sistem informasi geografis memuat 「邊緣運算」 (komputasi tepi) dan glosarium teknik listrik memuat 「邊緣計算」 (komputasi tepi), sedangkan mobile edge computing di bidang yang sama ditulis 「行動邊緣運算」.",
+    "china_path": "Laporan Akademi Teknologi Informasi dan Komunikasi Tiongkok menulis 「邊緣計算系統」 (sistem komputasi tepi).",
+    "fork_cause": "Kata computing diterjemahkan berbeda; perbedaannya sejenis dengan 「雲端運算／雲計算」 (komputasi awan).",
+    "exceptions": "Glosarium teknik listrik Taiwan juga memuat 「邊緣計算」.",
+    "textHash": "04acdce7507f"
   },
   "邊際統計量": {
     "gloss": "statistik marjinal",
@@ -13138,7 +13332,10 @@
   "酪梨": {
     "gloss": "alpukat",
     "glossHash": "d056d80c1ea0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Siaran pers Badan Pertanian dan Pangan, Kementerian Pertanian Taiwan, menyebut 「國產酪梨」 (alpukat dalam negeri).",
+    "origin": "Buah tropis berkulit tebal kasar dengan daging lembut. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「鱷梨」 (alpukat) sebagai istilah Tiongkok, dan definisinya mencatat bahwa di Taiwan disebut 「酪梨」 (alpukat). Siaran pers Badan Pertanian dan Pangan Taiwan menyebut alpukat dalam negeri dengan kata itu dan membahas keunggulan panen segar setempat.",
+    "textHash": "e90fd07844d6"
   },
   "酸牛奶": {
     "gloss": "yogurt",
@@ -13336,7 +13533,9 @@
   "門店": {
     "gloss": "Toko fisik atau gerai",
     "glossHash": "e9e6d12f0b6a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Biasanya merujuk pada toko atau titik layanan yang punya tempat fisik, tetapi juga dipakai secara luas untuk istilah yang berkaitan dengan toko.",
+    "textHash": "6fcf2754c872"
   },
   "門檻值": {
     "gloss": "Nilai ambang",
@@ -13358,7 +13557,10 @@
   "開發中國家": {
     "gloss": "negara berkembang",
     "glossHash": "23324bbc7769",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Tulisan di Taiwan kadang juga memakai 「發展中國家」 (negara berkembang), tetapi laporan resmi dan formal lebih sering memakai 「開發中國家」 (negara berkembang). Keduanya dipakai, jadi pengubah istilah di situs ini tidak menggantinya secara otomatis.",
+    "origin": "Merujuk pada negara dengan pendapatan nasional dan tingkat industrialisasi yang relatif rendah. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「發展中國家」 (negara berkembang) sebagai istilah Tiongkok, dan definisinya mencatat bahwa di Taiwan disebut 「開發中國家」 (negara berkembang). Pengantar tentang negara di situs Eksekutif Yuan Taiwan memakai 「開發中國家」.",
+    "textHash": "944e6cb03619"
   },
   "開盒": {
     "gloss": "Pencarian informasi pribadi seseorang",
@@ -13649,7 +13851,9 @@
   "零幀起手": {
     "gloss": "Tiba-tiba tanpa peringatan",
     "glossHash": "f762ed2a7c27",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merujuk pada sesuatu yang, saat baru dimulai, sulit untuk diantisipasi. 「零幀」 (nol bingkai) merujuk pada bingkai pertama dalam sebuah video, yang arti aslinya adalah konten yang muncul secara tiba-tiba saat video baru mulai diputar.",
+    "textHash": "d82015a5a677"
   },
   "零部件": {
     "gloss": "Komponen atau suku cadang",
@@ -13784,7 +13988,10 @@
   "震央": {
     "gloss": "pusat gempa",
     "glossHash": "62d24420addf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "43696ccfecc2",
+    "notes": "「震中」 (episentrum) juga muncul dalam ungkapan biasa di Taiwan seperti 「地震中」 (selama gempa) dan 「餘震中」 (selama gempa susulan), jadi pengubah istilah di situs ini tidak menggantinya secara otomatis.",
+    "origin": "Titik di permukaan tanah yang paling dekat dengan sumber gempa, yaitu epicenter. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「震中」 (episentrum) sebagai istilah Tiongkok; di Taiwan disebut 「震央」 (episentrum). Artinya sama, bedanya pada pilihan aksara 「中」 dan 「央」. Penjelasan parameter dalam laporan gempa Badan Cuaca Pusat menulis 「地震震央緯度，以度為單位」 (garis lintang episentrum, dalam derajat)."
   },
   "青年活動中心": {
     "gloss": "youth activity center",
@@ -13915,7 +14122,9 @@
   "頂不住": {
     "gloss": "tidak tahan atau tidak sanggup",
     "glossHash": "0aeed7a51b27",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Merujuk pada ketahanan seseorang yang tidak cukup, sehingga tidak mampu menanggung atau menghadapi situasi tertentu. Terkadang juga memiliki makna tersirat yang bersifat erotis, merujuk pada ketidakmampuan untuk menahan konten tertentu yang terlalu ekstrem.",
+    "textHash": "dc098361e3d6"
   },
   "頂克族": {
     "gloss": "pasangan yang sengaja menunda memiliki anak",
@@ -14362,7 +14571,9 @@
   "麻利": {
     "gloss": "cepat atau sigap",
     "glossHash": "30fec080d1f9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Berasal dari dialek Tiongkok Utara, merujuk pada melakukan sesuatu dengan cepat dan lincah, menggambarkan gerakan seseorang yang gesit dan efisien.",
+    "textHash": "dd0b7f1d48ff"
   },
   "黃油": {
     "gloss": "mentega",
@@ -14398,7 +14609,10 @@
   "黑盒子": {
     "gloss": "perekam data penerbangan (kotak hitam)",
     "glossHash": "defb0a2902c1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Di Taiwan kadang terlihat tulisan 「黑匣子」 (kotak hitam), tetapi jarang; ketika memberitakan penyelidikan Dewan Keselamatan Penerbangan, Central News Agency menulis 「黑盒子」 (kotak hitam).",
+    "origin": "Nama umum perekam data penerbangan, yang dipakai untuk menyelidiki kecelakaan pesawat. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「黑匣子」 (kotak hitam) sebagai istilah Tiongkok dan mencatat bahwa di Taiwan disebut 「黑盒子」 (kotak hitam); entri Taiwan juga memuat arti kiasan, yaitu hal tersembunyi yang sulit diketahui. Central News Agency menulis 「黑盒子」 ketika memberitakan Dewan Keselamatan Penerbangan memperoleh perekam pesawat yang jatuh.",
+    "textHash": "eb49239bfd23"
   },
   "黑箱測試": {
     "gloss": "pengujian kotak hitam",
@@ -14456,7 +14670,10 @@
   "龐克": {
     "gloss": "gaya musik dan subkultur punk",
     "glossHash": "30840c8b097b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Keduanya transliterasi dari punk, hanya berbeda pilihan aksaranya.",
+    "origin": "Transliterasi dari punk, yaitu gaya rock dan budaya pemberontak yang muncul di New York dan London pada pertengahan 1970-an. 《兩岸常用詞典》 (Kamus Kata Umum Taiwan dan Tiongkok) menandai 「朋克」 (punk) sebagai istilah Tiongkok, sedangkan Taiwan menuliskannya 「龐克」 (punk). Keduanya transliterasi dengan aksara yang berbeda. Saat memperkenalkan kata ini, rubrik berita dunia Central News Agency langsung menulis \"musik dan budaya pop 「龐克」 yang mendunia\".",
+    "textHash": "116ca5effc4c"
   },
   "龐克族": {
     "gloss": "kelompok punk",

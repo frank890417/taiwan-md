@@ -253,7 +253,13 @@
   "awesome": {
     "gloss": "Incrível, excelente ou legal",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「給力」 (demais) apareceu por pouco tempo na internet de Taiwan, mas não pegou; para os taiwaneses, soa como palavra da China.",
+    "origin": "Na China, 「給力」 quer dizer incrível, com força; Taiwan não usa.",
+    "taiwan_path": "Em Taiwan se diz 「厲害」 (impressionante), 「讚」 (ótimo), 「猛」 (feroz), 「屌」 (foda, vulgar) ou 「強」 (forte), e não 「給力」 nem 「不給力」 (fraco).",
+    "china_path": "Na China, 「給力」 viralizou depois de 2010; 「太給力了」 (demais!) e 「不給力」 (que fraco) são exclamações do dia a dia.",
+    "fork_cause": "Gíria da internet da China (vinda do dialeto do nordeste), não adotada em Taiwan.",
+    "textHash": "4263d9e532d0"
   },
   "awsl": {
     "gloss": "gíria para algo extremamente fofo ou impactante",
@@ -598,7 +604,13 @@
   "confidence": {
     "gloss": "confiança, certeza ou segurança",
     "glossHash": "627bc0327ce6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「底氣」 (segurança de quem tem respaldo) vem se infiltrando em Taiwan, sobretudo nos negócios e na mídia, mas para a maioria dos taiwaneses soa como uso da China.",
+    "origin": "Na China, 「底氣」 se refere à confiança ou às cartas que se tem na mão; Taiwan tradicionalmente usava pouco, mas a palavra se infiltrou nos últimos anos.",
+    "taiwan_path": "Em Taiwan se diz 「信心」 (confiança), 「把握」 (certeza), 「本錢」 (cacife) ou 「膽量」 (coragem); 「底氣」 é menos comum em Taiwan.",
+    "china_path": "Na China, 「底氣足」 (cheio de confiança) e 「沒底氣」 (sem confiança) são fala do dia a dia e aparecem muito também em contextos políticos.",
+    "fork_cause": "Palavra coloquial muito frequente na China, vinda dos dialetos do norte, não adotada amplamente em Taiwan.",
+    "textHash": "95b3d78da678"
   },
   "consultation": {
     "gloss": "consulta médica",
@@ -976,7 +988,13 @@
   "heartfelt": {
     "gloss": "feito com sinceridade ou dedicação",
     "glossHash": "6647e594c5a8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Aos ouvidos de um taiwanês, 「走心了」 pode soar como 「分心了」 (distraiu-se), o contrário exato do sentido na China, 「認真了」 (levou a sério); é um caso clássico de ambiguidade.",
+    "origin": "Na China, 「走心」 (pôr o coração) quer dizer dedicar-se, levar a sério (ou estar distraído, daí a ambiguidade); em Taiwan se diz 「用心」 (com dedicação) ou 「認真」 (a sério).",
+    "taiwan_path": "Em Taiwan se diz 「用心」 (com dedicação), 「認真」 (a sério) ou 「有誠意」 (com sinceridade). 「走心」 não é comum em Taiwan.",
+    "china_path": "Na China, 「走心了」 quer dizer que a pessoa levou a sério, se dedicou. Mas 「走心」 também pode significar estar distraído (sem prestar atenção), conforme o contexto.",
+    "fork_cause": "Gíria da internet da China, não adotada em Taiwan.",
+    "textHash": "e40ca0b3c98a"
   },
   "high_probability": {
     "gloss": "provavelmente / alta probabilidade",
@@ -1070,7 +1088,13 @@
   "instant_noodles": {
     "gloss": "macarrão instantâneo",
     "glossHash": "0e618eddf4a0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「泡麵」 (macarrão de molho, instantâneo), de Taiwan, parte da imagem do japonês 「インスタントラーメン」 (lámen instantâneo), que fica pronto com água quente; 「方便麵」 (macarrão prático) também se entende em Taiwan, mas é pouco usado.",
+    "origin": "泡麵 (macarrão que se come depois de deixar na água) é o nome de Taiwan; 方便麵 (macarrão prático de comer) é o nome da China.",
+    "taiwan_path": "Depois que o macarrão instantâneo da Nissin chegou a Taiwan nos anos 1960, 「泡麵」 virou o nome geral (por influência do japonês).",
+    "china_path": "A China usa 「方便麵」 como nome padrão, destacando a praticidade.",
+    "fork_cause": "Herança japonesa (a cultura do macarrão instantâneo do Japão) mais a norma de nomes própria da China.",
+    "textHash": "1e6fd798f6b4"
   },
   "interface": {
     "gloss": "interface",
@@ -2314,7 +2338,13 @@
   "xi-yi-ji": {
     "gloss": "máquina de lavar",
     "glossHash": "2179e1ccac71",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Quem mora de aluguel nas cidades de Taiwan depende muito das lavadoras que funcionam com moedas; a 「投幣洗衣房」 (lavanderia automática) é infraestrutura básica da vida urbana em Taiwan e reflete a realidade de aluguéis altos e moradias pequenas.",
+    "origin": "Palavra própria do chinês; Taiwan e China usam exatamente o mesmo termo (só mudam os caracteres tradicionais e simplificados).",
+    "taiwan_path": "Em Taiwan, as lavadoras de moedas são comuns entre inquilinos urbanos; 「洗烘脫」 (lavar, secar e centrifugar) é expressão frequente na publicidade taiwanesa.",
+    "china_path": "A China também usa 「洗衣機」 (máquina de lavar), e nos últimos anos as de tambor têm se popularizado.",
+    "fork_cause": "Diferença entre caracteres tradicionais e simplificados; o conceito é exatamente o mesmo.",
+    "textHash": "836eeaca6a1a"
   },
   "xiao-ye": {
     "gloss": "lanche ou refeição noturna",
@@ -3131,7 +3161,10 @@
   "人造皮": {
     "gloss": "couro sintético",
     "glossHash": "19a78fa731b3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "O setor em Taiwan também diz 「人造皮革」 (couro artificial); o título do artigo da Universidade Nacional de Taiwan citado aqui traz lado a lado 「人造皮」 (couro artificial) e 「合成皮」 (couro sintético).",
+    "origin": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「人造革」 (couro artificial) como uso da China, define-o como produto de plástico de aparência muito parecida com couro e informa que em Taiwan se diz 「人造皮」 (couro artificial). Um artigo no repositório acadêmico da Universidade Nacional de Taiwan tem o título 「人造皮(與合成皮)製造工人二甲基甲醯胺之暴露」 (exposição à dimetilformamida de operários que fabricam couro artificial e sintético), e o setor em Taiwan também usa 「合成皮」 (couro sintético).",
+    "textHash": "cad0ad99f575"
   },
   "付款": {
     "gloss": "pagamento",
@@ -3639,7 +3672,10 @@
   "優養化": {
     "gloss": "eutrofização",
     "glossHash": "ad02f69e3f44",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "A Agência de Recursos Hídricos e a Administração de Proteção Ambiental de Taiwan usam o 「卡爾森優養指數」 (índice de estado trófico de Carlson) para classificar os reservatórios em oligotróficos, mesotróficos e eutróficos.",
+    "origin": "Fenômeno em que o excesso de nitrogênio e fósforo na água faz as algas proliferarem e piora a qualidade da água, ou seja, eutrophication. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「富營養化」 (eutrofização) como uso da China e informa que em Taiwan se diz 「優養化」 (eutrofização); o texto das duas definições é igual. Um boletim estatístico da Agência de Recursos Hídricos de Taiwan, com dados da Administração de Proteção Ambiental, usa o índice de Carlson para distinguir reservatórios oligotróficos, mesotróficos e eutróficos.",
+    "textHash": "192ecb73a334"
   },
   "儲存": {
     "gloss": "armazenar",
@@ -3797,7 +3833,10 @@
   "內線交易": {
     "gloss": "negociação com informações privilegiadas",
     "glossHash": "2088bc11caec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4388f578040c",
+    "notes": "Conduta proibida pela 《證券交易法》 (Lei do Mercado de Valores Mobiliários) de Taiwan; notícias e denúncias a chamam de 「內線交易」 (uso de informação privilegiada). O coloquial 「內幕消息」 (informação de bastidores) é outra palavra e não faz parte deste par.",
+    "origin": "Ato ilegal de negociar ações para lucrar com informações relevantes ainda não divulgadas. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「內幕交易」 (uso de informação privilegiada) como uso da China, e a definição informa que em Taiwan se diz 「內線交易」 (uso de informação privilegiada). As notícias sobre investigações e as denúncias em Taiwan mantêm 「內線交易」 e remetem à proibição da Lei do Mercado de Valores Mobiliários."
   },
   "內耗": {
     "gloss": "autoconsumo mental ou desgaste interno",
@@ -4084,7 +4123,9 @@
   "利索": {
     "gloss": "limpo, direto ou eficiente",
     "glossHash": "41b88f8758f3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Vem do chinês antigo, da China; descreve movimentos 「乾脆」 (decididos), rápidos e 「俐落」 (ágeis), e às vezes alterna com 「麻利」 (ligeiro).",
+    "textHash": "14c2d2729766"
   },
   "刮鬍刀": {
     "gloss": "aparelho de barbear",
@@ -4162,7 +4203,10 @@
   "割韭菜": {
     "gloss": "explorar ou enganar investidores inexperientes",
     "glossHash": "020a4c2b1b57",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "O meio investidor de Taiwan já absorveu muito a expressão, e chamar a si mesmo de 「韭菜」 (cebolinha-chinesa), em tom de autozombaria, é especialmente comum.",
+    "origin": "Expressão do mercado de ações da China: a cebolinha-chinesa cortada torna a crescer, metáfora dos pequenos investidores que os grandes depenam repetidas vezes e que, mesmo assim, continuam chegando. Entrou em Taiwan com as criptomoedas e a cultura das comunidades de investimento; antes, o meio financeiro de Taiwan dizia 「坑殺散戶」 (arruinar os pequenos investidores) ou 「倒貨給散戶」 (despejar ações nos pequenos investidores). A cultura de se chamar de 「韭菜」 (rir de si como cebolinha à espera do corte) foi adotada por completo pelas comunidades de investimento de Taiwan.",
+    "textHash": "b313ea3d224d"
   },
   "創口貼": {
     "gloss": "curativo adesivo",
@@ -4334,7 +4378,9 @@
   "匹配": {
     "gloss": "combinar, corresponder ou ajustar",
     "glossHash": "33cd697a13c2",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Corresponder a alguma coisa ou formar um par com ela.",
+    "textHash": "7fa13b4877b9"
   },
   "區域網路": {
     "gloss": "rede de área local (LAN)",
@@ -4449,7 +4495,10 @@
   "去光水": {
     "gloss": "removedor de esmalte",
     "glossHash": "78ca88c555f0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "O noticiário de consumo de Taiwan diz 「去光水」 (removedor de esmalte); a Fundação dos Consumidores já testou amostras dos vendidos no mercado.",
+    "origin": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「洗甲水」 (removedor de esmalte) como uso da China, define-o como líquido para remover esmalte de unhas à base de acetona, acetato e metanol, e informa que em Taiwan se diz 「去光水」 (removedor de esmalte). A Fundação dos Consumidores já testou amostras do produto vendido no mercado, e a imprensa noticiou os resultados.",
+    "textHash": "9692806e9076"
   },
   "參數列": {
     "gloss": "lista de parâmetros",
@@ -4625,7 +4674,9 @@
   "吃瓜": {
     "gloss": "observar fofocas ou eventos",
     "glossHash": "d9039dd5fee7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Vem de 「吃瓜群眾」 (a multidão que come melancia), metáfora para quem assiste de fora à confusão (como quem come sementes de melancia vendo um espetáculo). Expressão muito frequente na internet da China. Em Taiwan se diz 「看八卦」 (acompanhar fofocas), 「看戲」 (ver o espetáculo) ou 「吃瓜」 (que já chegou em parte aos jovens de Taiwan).",
+    "textHash": "81b0141f768b"
   },
   "合約": {
     "gloss": "contrato",
@@ -4999,7 +5050,10 @@
   "噴射機": {
     "gloss": "avião a jato",
     "glossHash": "61c39a6d6645",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "A frase citada da Central News Agency vem de um despacho estrangeiro; 「噴射機」 (avião a jato) é a escolha dos tradutores de Taiwan.",
+    "origin": "Avião que usa motores a jato para expelir para trás um fluxo de ar em alta velocidade e assim obter propulsão. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「噴氣式飛機」 (avião a jato) como uso da China, enquanto Taiwan diz 「噴射機」 (avião a jato). As definições são iguais; a diferença está entre 「噴氣式」 (do tipo que expele gás) e 「噴射」 (jato).",
+    "textHash": "783491f5d35e"
   },
   "四元樹": {
     "gloss": "árvore quaternária",
@@ -5035,7 +5089,9 @@
   "回滾": {
     "gloss": "rollback",
     "glossHash": "d866d22f2cea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Restaurar os dados do computador ao estado em que estavam em determinado momento.",
+    "textHash": "e55befdf39c2"
   },
   "回車": {
     "gloss": "tecla Enter",
@@ -5134,7 +5190,10 @@
   "園遊會": {
     "gloss": "feira ou festa de jardim",
     "glossHash": "c5d3799797ac",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "b71130ee8012",
+    "notes": "As duas palavras só diferem na ordem dos caracteres; nos aniversários das escolas de Taiwan costuma haver um 園遊會 (quermesse).",
+    "origin": "Festa ao ar livre organizada por instituição, escola ou empresa com algum objetivo ou para comemorar algo. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「遊園會」 (quermesse) como uso da China; em Taiwan se diz 「園遊會」 (quermesse). A definição é a mesma, só a ordem de 「遊」 e 「園」 se inverte. O exemplo de Taiwan no dicionário é 「慶祝校慶，學校決定舉辦園遊會」 (para comemorar o aniversário, a escola decidiu fazer uma quermesse); o site do United Daily News noticiou a 「小王子星願園遊會」 (quermesse \"Desejo às Estrelas do Pequeno Príncipe\") do Colégio Nanshan, em Nova Taipé."
   },
   "圓珠筆": {
     "gloss": "caneta esferográfica",
@@ -5195,7 +5254,10 @@
   "土石流": {
     "gloss": "fluxo de detritos",
     "glossHash": "bcf0c6a6fa00",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4b93aeb9b116",
+    "notes": "A Agência de Desenvolvimento Rural e Conservação do Solo e da Água, do Ministério da Agricultura, delimita as áreas de prevenção como 「土石流潛勢溪流」 (córregos com risco de fluxo de detritos); é o termo oficial em Taiwan.",
+    "origin": "Desastre em que a terra e as pedras soltas de uma encosta se misturam com a água de chuvas fortes e descem com violência. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「泥石流」 (fluxo de detritos) como uso da China, e a definição informa que em Taiwan se diz 「土石流」 (fluxo de detritos). O dicionário do Ministério da Educação de Taiwan e o site de prevenção da agência de conservação usam 土石流, e a agência dá às áreas delimitadas o nome de 「土石流潛勢溪流」 (córregos com risco de fluxo de detritos)."
   },
   "在地化": {
     "gloss": "localização",
@@ -5294,7 +5356,10 @@
   "報導文學": {
     "gloss": "literatura de reportagem",
     "glossHash": "a2b7f193b7b5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "As duas designam o mesmo gênero; nos prêmios literários de Taiwan, a categoria se chama sempre 「報導文學」 (literatura de reportagem).",
+    "origin": "Gênero com traços jornalísticos que trata de pessoas e fatos reais usando recursos literários. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「報告文學」 (literatura de reportagem) como uso da China e informa que em Taiwan se diz 「報導文學」 (literatura de reportagem). A definição é a mesma; muda se os dois primeiros caracteres são 「報告」 (relatório) ou 「報導」 (cobertura jornalística). Os prêmios literários do China Times têm uma 「報導文學組」 (categoria reportagem), cujo primeiro prêmio de 2024 foi para uma obra de Chang Yun-shu sobre a juventude do pai na Guerra do Vietnã.",
+    "textHash": "c5d3f321ed65"
   },
   "報酬率": {
     "gloss": "taxa de retorno",
@@ -5372,7 +5437,10 @@
   "外匯存底": {
     "gloss": "reservas de moeda estrangeira",
     "glossHash": "303cfdba446b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "O número que o banco central de Taiwan divulga todo mês se chama 「外匯存底」 (reservas cambiais).",
+    "origin": "Total de ativos que o banco central de um país detém e pode trocar por moeda estrangeira a qualquer momento, em geral expresso em dólares americanos. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「外匯儲備」 (reservas cambiais) como uso da China; em Taiwan se diz 「外匯存底」 (reservas cambiais). A definição é a mesma, e a diferença está na formação da palavra, com 「儲備」 (reserva) ou 「存底」 (fundo guardado). A Central News Agency escreveu 「中央銀行今天公布1月外匯存底為6044.57億美元」 (o banco central anunciou hoje reservas cambiais de 604,457 bilhões de dólares em janeiro).",
+    "textHash": "aeaa4bcd908c"
   },
   "外帶": {
     "gloss": "para viagem",
@@ -5472,7 +5540,13 @@
   "大型語言模型": {
     "gloss": "modelo de linguagem de grande escala (LLM)",
     "glossHash": "852d197d7a2d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Tradução literal de large language model, abreviado LLM.",
+    "taiwan_path": "No banco de termos da Academia Nacional de Pesquisa Educacional de Taiwan, os glossários de artes visuais, topografia e desenho, e ciência marinha trazem 「大型語言模型」 (grande modelo de linguagem); o de topografia e desenho põe ao lado 「大語言模型」.",
+    "china_path": "Um relatório da Academia Chinesa de Tecnologia da Informação e Comunicações escreve 「大語言模型」 (grande modelo de linguagem), muitas vezes abreviado como 「大模型」 (grande modelo).",
+    "fork_cause": "A palavra large é traduzida de formas diferentes: Taiwan usa 「大型」 (de grande porte) e a China, 「大」 (grande).",
+    "exceptions": "Em Taiwan também há quem escreva 「大語言模型」, e uma área do banco de termos traz as duas formas.",
+    "textHash": "999ba2390012"
   },
   "大型電腦": {
     "gloss": "computador de grande porte",
@@ -5557,7 +5631,10 @@
   "太陽眼鏡": {
     "gloss": "óculos de sol",
     "glossHash": "436a6e8e141b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) registra que 「墨鏡」 (óculos escuros) se diz tanto em Taiwan quanto na China, por isso o contraste aqui é entre 「太陽鏡」 e 「太陽眼鏡」 (ambos óculos de sol).",
+    "origin": "Óculos de lentes escuras que protegem os olhos dos raios ultravioleta ou da luz forte. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「太陽鏡」 (óculos de sol) como uso da China e informa que em Taiwan se diz 「太陽眼鏡」 (óculos de sol) ou 「墨鏡」 (óculos escuros), e acrescenta que 「墨鏡」 existe em Taiwan e na China. Um lembrete de proteção solar da Administração de Promoção da Saúde de Taiwan lista 「寬邊帽、太陽眼鏡、涼爽透氣之衣物」 (chapéu de aba larga, óculos de sol e roupas frescas e arejadas).",
+    "textHash": "161edb4e977e"
   },
   "失智症": {
     "gloss": "demência",
@@ -5671,7 +5748,10 @@
   "嬉皮": {
     "gloss": "hippie",
     "glossHash": "6714e7f88459",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Ambas são transliterações de hippie; em textos de Taiwan às vezes aparece 「嬉皮士」 (hippie), mas a forma comum é 「嬉皮」 (hippie).",
+    "origin": "「嬉皮」 é uma transliteração de hippie. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「嬉皮士」 (hippie) como uso da China e informa que em Taiwan se diz 「嬉皮」; a definição é a mesma, e só muda o acréscimo ou não de 「士」 (pessoa) no fim. As reportagens de Taiwan sobre o festival de música e a onda antiguerra de 1969 dizem simplesmente 「嬉皮文化」 (cultura hippie).",
+    "textHash": "556d9fcbbf10"
   },
   "子句": {
     "gloss": "oração subordinada",
@@ -5817,12 +5897,18 @@
   "安親班": {
     "gloss": "centro de cuidados após a escola",
     "glossHash": "12d7d9195a60",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "As duas designam o mesmo serviço de cuidado depois da escola; a Central News Agency usou 安親班 ao noticiar que o Yuan de Controle censurou cursinhos que operavam ilegalmente esses centros.",
+    "origin": "Instituição que cuida das crianças e as ajuda nos estudos da saída da escola até os pais saírem do trabalho. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「托管班」 (centro de contraturno) como uso da China e informa que em Taiwan se diz 「安親班」 (centro de contraturno); na China também se diz 「托班」. A definição é a mesma, mas as palavras se formam de outro jeito. Sobre a censura do Yuan de Controle, a Central News Agency escreveu 「短期補習班違法經營安親班、幼兒園嚴重」 (é grave a operação ilegal de centros de contraturno e jardins de infância por cursinhos).",
+    "textHash": "89e5e0291749"
   },
   "安非他命": {
     "gloss": "anfetamina",
     "glossHash": "2f777d5ad047",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) registra 「安公子」 (literalmente \"o jovem senhor An\") como nome popular em Taiwan.",
+    "origin": "Transliteração do inglês amphetamine; o último caractere é 「明」 na China e 「命」 em Taiwan. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「安非他明」 (anfetamina) como uso da China, define-a como droga que estimula o sistema nervoso central e hoje é proibida, e informa que em Taiwan se diz 「安非他命」 (anfetamina) ou 「安公子」. Os avisos da Agência de Alimentos e Medicamentos de Taiwan usam 「安非他命類」 (do tipo anfetamina) no título e no texto.",
+    "textHash": "e65d68bed7bf"
   },
   "宏": {
     "gloss": "macro",
@@ -6023,7 +6109,9 @@
   "尋思": {
     "gloss": "pensar ou refletir",
     "glossHash": "9160f54d780c",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Pensar com atenção, 「思索」 (refletir), ou aquilo que se pensa por dentro; vem da fala do Nordeste da China.",
+    "textHash": "2ebf713682f4"
   },
   "尋找": {
     "gloss": "buscar ou procurar",
@@ -6156,7 +6244,9 @@
   "尬黑": {
     "gloss": "difamar ou expor vergonhas",
     "glossHash": "97aca511a8cf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Difamar só por difamar, a ponto de às vezes causar constrangimento; também é expor de propósito os podres de alguém para fingir que o conhece muito bem.",
+    "textHash": "fffaaad895e0"
   },
   "尺寸": {
     "gloss": "tamanho",
@@ -6212,7 +6302,9 @@
   "屏蔽": {
     "gloss": "bloquear ou ocultar",
     "glossHash": "e076ba1c4656",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Ocultar ou bloquear certos conteúdos ou usuários. A China costuma usar 「屏蔽」 (tapar com um biombo), e Taiwan usa 「封鎖」 (bloquear), 「隱藏」 (ocultar) ou 「遮蔽」 (encobrir), conforme o contexto. Na China, muitas vezes também se refere à censura de conteúdo da internet pelo governo.",
+    "textHash": "1d1dff25a3f1"
   },
   "展售": {
     "gloss": "exposição e venda",
@@ -6309,7 +6401,10 @@
   "已開發國家": {
     "gloss": "país desenvolvido",
     "glossHash": "c7396398741b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Na fala, em Taiwan também se diz 「發達國家」 (país desenvolvido), mas os textos oficiais e formais usam mais 「已開發國家」 (país desenvolvido) ou 「先進國家」 (país avançado). As duas formas são usadas, por isso o conversor de termos do site não a substitui automaticamente.",
+    "origin": "País de economia próspera, tecnologia avançada e boa infraestrutura. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「發達國家」 (país desenvolvido) como uso da China e informa que em Taiwan se diz 「已開發國家」 (país desenvolvido) ou 「先進國家」 (país avançado). Nas reuniões de exame de políticas comerciais da Organização Mundial do Comércio, Taiwan também se define como 「已開發國家」.",
+    "textHash": "4f5ecce441a1"
   },
   "巴塞隆納": {
     "gloss": "Barcelona",
@@ -6918,7 +7013,9 @@
   "快進": {
     "gloss": "avançar rápido",
     "glossHash": "67d226ebc64c",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Avançar rapidamente a reprodução até o trecho desejado.",
+    "textHash": "70be599f8a16"
   },
   "快遞": {
     "gloss": "entrega rápida",
@@ -7114,7 +7211,9 @@
   "懵逼": {
     "gloss": "confuso ou sem entender nada",
     "glossHash": "9e6e5aff7ec0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Não entender nada de uma situação e, por isso, ficar confuso e perdido.",
+    "textHash": "32b4bee7e38c"
   },
   "成屋": {
     "gloss": "casa pronta para morar",
@@ -7155,7 +7254,10 @@
   "戴奧辛": {
     "gloss": "dioxina",
     "glossHash": "c9513d85b281",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ecb9efec5036",
+    "notes": "Documentos oficiais de Taiwan às vezes acrescentam 「二噁英」 (dioxina) entre parênteses depois de 「戴奧辛」 (dioxina), para facilitar a comparação com a literatura da China.",
+    "origin": "Composto orgânico altamente tóxico gerado na queima de sucata ou de policloreto de vinila; em inglês, dioxin. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「二噁英」 (dioxina) como uso da China, enquanto Taiwan diz 「戴奧辛」 (dioxina). O primeiro traduz a estrutura química, o segundo translitera a pronúncia inglesa. A Agência de Alimentos e Medicamentos de Taiwan explica que \"a dioxina é um dos poluentes orgânicos persistentes\", escrevendo 「戴奧辛」."
   },
   "房貸": {
     "gloss": "financiamento imobiliário",
@@ -7211,7 +7313,9 @@
   "手電": {
     "gloss": "lanterna",
     "glossHash": "70307b709789",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Lanterna pequena de mão, em geral alimentada por pilhas, com uma lâmpada ou luz LED como fonte de luz.",
+    "textHash": "f11fcb1c8fcb"
   },
   "打call": {
     "gloss": "torcida ou apoio a alguém",
@@ -7270,7 +7374,10 @@
   "扮家家酒": {
     "gloss": "brincar de casinha",
     "glossHash": "d7b61f4ffc99",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Tanto a edição revisada quanto a concisa do dicionário do Ministério da Educação de Taiwan trazem 「扮家家酒」 (brincar de casinha), com o exemplo \"Xiaohua e Xiaoming estão brincando de casinha no quintal!\".",
+    "origin": "Brincadeira em que as crianças representam membros de uma família e imitam a vida diária com objetos simples. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「過家家」 (brincar de casinha) como uso da China e informa que em Taiwan se diz 「扮家家酒」 ou 「家家酒」. O exemplo do dicionário do Ministério da Educação é \"Xiaohua e Xiaoming estão brincando de casinha no quintal!\". As duas expressões se formam de modo totalmente diferente, e a de Taiwan conserva o caractere 「酒」 (vinho).",
+    "textHash": "7f00ccc7df8e"
   },
   "扯淡": {
     "gloss": "falar bobagem ou falar besteira",
@@ -7387,7 +7494,9 @@
   "拉滿": {
     "gloss": "totalmente ou ao máximo",
     "glossHash": "7fd105599e07",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Descreve algo tão cheio que quase estoura o medidor, como a energia de um jogo que é 「拉滿」 (levada ao máximo).",
+    "textHash": "c76f306a9bcf"
   },
   "拉胯": {
     "gloss": "péssimo ou decepcionante",
@@ -7658,7 +7767,9 @@
   "搞事": {
     "gloss": "causar problemas ou confusão",
     "glossHash": "06f849982434",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Criar problemas ou provocar brigas de propósito; costuma ter sentido negativo.",
+    "textHash": "7b8be800961f"
   },
   "搭子": {
     "gloss": "parceiro de refeição ou de jogos",
@@ -8361,7 +8472,10 @@
   "東協": {
     "gloss": "ASEAN",
     "glossHash": "eec48a1e9114",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Os comunicados do Ministério das Relações Exteriores de Taiwan usam 「東協」 (ASEAN), por exemplo 「東協十國」 (os dez países da ASEAN).",
+    "origin": "Abreviação do nome da Associação de Nações do Sudeste Asiático, fundada em 8 de agosto de 1967. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「東盟」 (ASEAN) como uso da China, enquanto Taiwan diz 「東協」 (ASEAN). Nos nomes completos, um lado usa 「聯盟」 (aliança) e o outro 「協會」 (associação), e cada abreviação toma um caractere de sua palavra. Um comunicado do Ministério das Relações Exteriores menciona 「東協十國」 (os dez países da ASEAN).",
+    "textHash": "46a4d59e8ed5"
   },
   "果凍": {
     "gloss": "Gelatina",
@@ -8801,7 +8915,9 @@
   "沒可能": {
     "gloss": "impossível",
     "glossHash": "cd42a474f442",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Indica que é impossível algo acontecer ou se realizar.",
+    "textHash": "5eecd30d9266"
   },
   "沒毛病": {
     "gloss": "não tem problema ou é razoável",
@@ -9702,7 +9818,9 @@
   "真香": {
     "gloss": "expressão para algo que inicialmente era rejeitado, mas agora é apreciado",
     "glossHash": "d6d6a73be162",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Vem do programa 《變形計》 (Troca de vidas), de 2014, em que Wang Jingze disse \"nem que eu morra de fome vou comer a comida de vocês\" e depois comeu com gosto, dizendo 「真香」 (que cheiro bom). Refere-se a uma mudança total de atitude, a ter de engolir as próprias palavras. Em Taiwan pode corresponder a 「嘴巴說不要，身體很誠實」 (a boca diz que não, mas o corpo é sincero).",
+    "textHash": "4fbaee1fc116"
   },
   "矢量": {
     "gloss": "vetor",
@@ -10254,7 +10372,9 @@
   "管飽": {
     "gloss": "suficiente / satisfatório",
     "glossHash": "db3717524da0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Descreve algo muito farto, em grande quantidade; uso comum: 「量大管飽」 (muita quantidade, para encher a barriga).",
+    "textHash": "ed8e579356c7"
   },
   "範例": {
     "gloss": "exemplo",
@@ -10485,7 +10605,9 @@
   "絲滑": {
     "gloss": "suave ou fluido",
     "glossHash": "b796570c00fc",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Indica uma sensação lisa e macia; às vezes descreve a fluidez de alguma coisa.",
+    "textHash": "88b8fae50e72"
   },
   "綑綁": {
     "gloss": "agrupamento ou empacotamento",
@@ -10832,7 +10954,10 @@
   "考古題": {
     "gloss": "questões de exames anteriores",
     "glossHash": "709330e01f58",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Dos dois lados, a palavra designa questões que já caíram em provas de anos anteriores.",
+    "origin": "Questões que já apareceram em provas de anos passados. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「真題」 (questão real de prova) como uso da China, e a definição informa que em Taiwan se diz 「考古題」 (questões de provas antigas). O site de provas antigas da biblioteca da Universidade Nacional de Taiwan reúne e publica on-line as questões de cada ano.",
+    "textHash": "02fc73d3be85"
   },
   "考研究所": {
     "gloss": "Exame para ingresso em pós-graduação",
@@ -11060,7 +11185,10 @@
   "自動販賣機": {
     "gloss": "máquina de venda automática",
     "glossHash": "50012b2c8a8b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "A Agência de Alimentos e Medicamentos de Taiwan tem o 「自動販賣機販售食品之標示規定」 (regulamento de rotulagem de alimentos vendidos em máquinas automáticas); em Taiwan, os operadores são chamados de 「販賣機業者」 (operadores de máquinas de venda).",
+    "origin": "Máquina que dispensa vendedor: basta pôr moedas e escolher para receber o produto. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「自動售貨機」 (máquina de venda automática) como uso da China, enquanto Taiwan diz 「自動販賣機」 (máquina de venda automática). Em 2017, a Agência de Alimentos e Medicamentos publicou o 「自動販賣機販售食品之標示規定」 (regulamento de rotulagem); a diferença está em 「售貨」 (vender mercadorias) e 「販賣」 (vender).",
+    "textHash": "1d5b868be14c"
   },
   "自取": {
     "gloss": "retirada por conta própria",
@@ -11113,7 +11241,10 @@
   "航廈": {
     "gloss": "terminal de aeroporto",
     "glossHash": "9152cfff2deb",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Os terminais 1, 2 e 3 do Aeroporto Internacional de Taoyuan, chamados 航廈, são o uso mais comum em Taiwan.",
+    "origin": "Edifício principal do aeroporto, onde os passageiros embarcam e despacham bagagem. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「航站樓」 (terminal de aeroporto) como uso da China, e a definição informa que em Taiwan se diz 「航廈」 (terminal de aeroporto). O comunicado do Yuan Executivo de Taiwan sobre as obras do aeroporto de Taoyuan fala em 「第三航廈」 (Terminal 3).",
+    "textHash": "dcdf1b5d85f7"
   },
   "艾特": {
     "gloss": "mencionar (@)",
@@ -11136,7 +11267,10 @@
   "芮氏": {
     "gloss": "escala Richter",
     "glossHash": "cd47741ed72d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "As duas palavras transliteram o sobrenome do sismólogo Richter. Os relatórios sísmicos da Administração Central de Meteorologia escrevem 「芮氏規模」 (magnitude Richter).",
+    "origin": "Ambas transliteram o sobrenome Richter: Taiwan escreve 「芮氏」 e a China, 「里氏」. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「里氏」 como uso da China, define-o como abreviação da escala Richter e informa que em Taiwan se diz 「芮氏」 ou 「芮氏地震規模」 (magnitude sísmica Richter). Os relatórios da Administração Central de Meteorologia escrevem 「芮氏規模」 (magnitude Richter).",
+    "textHash": "19b27ae9a309"
   },
   "花生": {
     "gloss": "amendoim",
@@ -11207,7 +11341,9 @@
   "萌新": {
     "gloss": "iniciante ou novato",
     "glossHash": "62582ae587a6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Iniciante ainda ingênuo; tratamento que a pessoa usa para si mesma, por modéstia.",
+    "textHash": "250ebf6af34c"
   },
   "萌萌噠": {
     "gloss": "muito fofo",
@@ -11369,7 +11505,9 @@
   "虧賊": {
     "gloss": "louco, furioso ou irritante",
     "glossHash": "3ad625acd7af",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Diz-se de algo louco demais; é a transliteração do inglês Crazy.",
+    "textHash": "c2c2618e3261"
   },
   "蛋塔": {
     "gloss": "torta de ovo",
@@ -11644,7 +11782,10 @@
   "行車執照": {
     "gloss": "documento de registro do veículo",
     "glossHash": "8bc95f9ccda5",
-    "model": "manual"
+    "model": "claude-opus-5-6",
+    "notes": "Em Taiwan é emitido pelos órgãos de fiscalização rodoviária; na fala se abrevia como 「行照」 (documento do veículo) e é diferente da 「駕照」 (carteira de motorista).",
+    "origin": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「行駛證」 (licença de circulação) como uso da China, define-o como o comprovante, emitido pelo órgão de trânsito, de que um veículo aprovado na inspeção pode circular, e informa que em Taiwan se diz 「行車執照」 (documento do veículo), abreviado como 「行照」. Em Taiwan é emitido pelos órgãos de fiscalização da Direção-Geral de Rodovias do Ministério dos Transportes, e o motorista deve levá-lo consigo.",
+    "textHash": "11d4d253b2ff"
   },
   "行銷策略": {
     "gloss": "estratégia de marketing",
@@ -11727,7 +11868,10 @@
   "西洋棋": {
     "gloss": "xadrez",
     "glossHash": "27b24d8ad0ea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Em Taiwan também há quem escreva 「國際象棋」 (xadrez), e a Central News Agency já escreveu 「國際象棋（又稱西洋棋）」 (xadrez, também chamado 西洋棋), mas o usual em Taiwan é 「西洋棋」 (xadrez). As duas formas são usadas, por isso o conversor de termos do site não a substitui automaticamente.",
+    "origin": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「國際象棋」 (xadrez) como uso da China, define-o como jogo com tabuleiro de 64 casas e 16 peças de cada lado e informa que em Taiwan se diz 「西洋棋」. Uma notícia da Central News Agency traz 「國際象棋（又稱西洋棋）」, o que mostra que a primeira forma não é totalmente estranha a Taiwan.",
+    "textHash": "8e9c17d12fdd"
   },
   "西蘭花": {
     "gloss": "brócolis",
@@ -12002,7 +12146,13 @@
   "語音辨識": {
     "gloss": "Reconhecimento de fala.",
     "glossHash": "3bb6095af9f4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Tecnologia que faz o computador transformar a voz humana em texto; recognition tem duas traduções, 「辨識」 e 「識別」.",
+    "taiwan_path": "No banco de termos da Academia Nacional de Pesquisa Educacional de Taiwan, os glossários de acústica, engenharia elétrica e biblioteconomia e ciência da informação trazem 「語音辨識」 (reconhecimento de voz), o de computação, 「話音辨識」, e o de engenharia mecânica, 「語音識別」.",
+    "china_path": "O plano de inteligência artificial de 2017 do Conselho de Estado da China escreve 「語音識別」 (reconhecimento de voz).",
+    "fork_cause": "É a mesma divergência de 「辨識／識別」 (reconhecimento); ela aparece também nos termos para rosto, imagem e impressão digital.",
+    "exceptions": "O glossário de engenharia mecânica de Taiwan também traz 「語音識別」.",
+    "textHash": "87fac56598df"
   },
   "誤區": {
     "gloss": "conceito errado ou equívoco",
@@ -12200,7 +12350,10 @@
   "負成長": {
     "gloss": "crescimento negativo",
     "glossHash": "8445aaf86e8a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Entre os exemplos do lado de Taiwan, o 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) traz 「人口負成長」 (crescimento populacional negativo) e 「產值負成長」 (crescimento negativo do valor de produção).",
+    "origin": "Queda de um índice ou indicador em relação ao período anterior. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「負增長」 (crescimento negativo) como uso da China, enquanto Taiwan diz 「負成長」 (crescimento negativo), com exemplos como 「人口負成長」 (da população) e 「產值負成長」 (do valor de produção). Ao noticiar a taxa de crescimento do segundo trimestre divulgada pela Direção-Geral do Orçamento, a TV pública PTS escreveu 「是2016年第2季以來首度負成長」 (o primeiro crescimento negativo desde o segundo trimestre de 2016).",
+    "textHash": "b45200c25f45"
   },
   "負載平衡": {
     "gloss": "load balancing",
@@ -12339,7 +12492,13 @@
   "資料集": {
     "gloss": "Conjunto de dados.",
     "glossHash": "ba7b13a170f5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Dados organizados em um conjunto para análise ou para treinar modelos.",
+    "taiwan_path": "No banco de termos da Academia Nacional de Pesquisa Educacional de Taiwan, os glossários de estatística, engenharia eletrônica, biblioteconomia e ciência da informação, meteorologia e outros trazem 「資料集」 (conjunto de dados). Cada item da plataforma governamental de dados abertos também se chama 「資料集」.",
+    "china_path": "O plano de inteligência artificial de 2017 do Conselho de Estado da China escreve 「標準測試數據集」 (conjuntos de dados de teste padrão).",
+    "fork_cause": "Taiwan traduz data como 「資料」 e a China como 「數據」, e os compostos se separam do mesmo modo.",
+    "exceptions": "O glossário de metrologia do mesmo banco de termos traz 「數據組；數據集」 (conjunto de dados).",
+    "textHash": "d6ed5ed94123"
   },
   "資本額": {
     "gloss": "capital registrado",
@@ -12485,7 +12644,9 @@
   "走起": {
     "gloss": "vamos começar ou sair",
     "glossHash": "d1c9de0c77e0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Partir com expectativa e entusiasmo, em um uso parecido com o inglês \"Let's Go!\". Na China às vezes também se diz 「走你」 (lá vai).",
+    "textHash": "1e3cab71e4a1"
   },
   "超常兒童": {
     "gloss": "criança superdotada",
@@ -12620,7 +12781,10 @@
   "身分證": {
     "gloss": "carteira de identidade",
     "glossHash": "03ca04a92eea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Na escrita cotidiana de Taiwan também é comum 「身份證」 (carteira de identidade); o Departamento de Registro Domiciliar do Ministério do Interior escreve 「國民身分證」 (carteira de identidade nacional). Só um caractere é diferente, então dá para julgar com menos rigor.",
+    "origin": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「身份證」 (carteira de identidade) como uso da China, enquanto o verbete de Taiwan escreve 「身分證」, definido como abreviação da carteira de identidade nacional, documento que comprova a condição de cidadão. A diferença está nos caracteres 「分」 e 「份」; as páginas de serviços dos cartórios de registro de Taiwan escrevem sempre 「國民身分證」.",
+    "textHash": "0400cbb5d091"
   },
   "躺平": {
     "gloss": "Não fazer nada ou desistir de competir.",
@@ -12739,7 +12903,13 @@
   "轉移學習": {
     "gloss": "Aprendizado por transferência.",
     "glossHash": "5e846f24d1ac",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Levar o que um modelo aprendeu em uma tarefa para outra tarefa e continuar a usá-lo.",
+    "taiwan_path": "No banco de termos da Academia Nacional de Pesquisa Educacional de Taiwan, os glossários de engenharia eletrônica e elétrica trazem 「轉移學習」 (aprendizado por transferência), o de topografia e desenho põe lado a lado 「轉移學習；遷移學習」 e o de artes visuais traz 「轉換學習」.",
+    "china_path": "O livro didático em caracteres simplificados 《動手學深度學習》 (Aprendizado profundo na prática) escreve 「遷移學習」 (aprendizado por transferência).",
+    "fork_cause": "A palavra transfer é traduzida de formas diferentes, e nem dentro de Taiwan o uso está unificado.",
+    "exceptions": "O glossário de topografia e desenho de Taiwan também traz 「遷移學習」, por isso não há conversão automática.",
+    "textHash": "6ea6924e2392"
   },
   "辛巴威": {
     "gloss": "Zimbabwe",
@@ -12791,7 +12961,10 @@
   "追撞": {
     "gloss": "colisão traseira",
     "glossHash": "adc059084fee",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Na fala de Taiwan às vezes também se diz 「追尾」 (bater na traseira), mas o termo do noticiário é 「追撞」 (colisão traseira).",
+    "origin": "《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「追尾」 (bater na traseira) como uso da China, define-o como o veículo de trás bater na traseira do da frente em movimento e informa que em Taiwan se diz 「追撞」 (colisão traseira). O verbete de Taiwan dá o exemplo 「保持車距，嚴防追撞」 (mantenha distância, evite colisões traseiras). Ao noticiar um acidente em Yilan, a Central News Agency escreveu que a carreta 「追撞前方10台車輛」 (bateu em 10 veículos à frente).",
+    "textHash": "712bc9c8ced2"
   },
   "追高": {
     "gloss": "buying at a higher price",
@@ -12976,7 +13149,9 @@
   "運行": {
     "gloss": "execução",
     "glossHash": "069ce30a24a5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Executar um programa ou dar início a certos procedimentos.",
+    "textHash": "01f415fdfa7e"
   },
   "運送中": {
     "gloss": "em trânsito",
@@ -12986,7 +13161,10 @@
   "過動症": {
     "gloss": "TDAH",
     "glossHash": "5258932c5dde",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "O nome oficial na medicina de Taiwan é 「注意力不足過動症」 (transtorno do déficit de atenção com hiperatividade, ADHD), abreviado no dia a dia como 「過動症」 (hiperatividade).",
+    "origin": "Transtorno mental caracterizado por falta de atenção, excesso de atividade e pouco autocontrole. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「多動症」 (hiperatividade) como uso da China, e a definição informa que em Taiwan se diz 「過動症」 (hiperatividade) ou 「注意力缺陷過動症」 (transtorno do déficit de atenção com hiperatividade). As notícias da Central News Agency usam 「注意力不足過動症」 e a forma curta 「過動症」.",
+    "textHash": "f6132ff3ccad"
   },
   "過度擬合": {
     "gloss": "overfitting",
@@ -13110,7 +13288,13 @@
   "邊緣運算": {
     "gloss": "Computação de borda.",
     "glossHash": "e621bf8f6965",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Fazer o processamento em dispositivos próximos de onde os dados são gerados, sem precisar enviar tudo de volta à nuvem.",
+    "taiwan_path": "No banco de termos da Academia Nacional de Pesquisa Educacional de Taiwan, o glossário de sistemas de informação geográfica traz 「邊緣運算」 (computação de borda) e o de engenharia elétrica, 「邊緣計算」 (computação de borda); na mesma área, mobile edge computing se escreve 「行動邊緣運算」.",
+    "china_path": "Um relatório da Academia Chinesa de Tecnologia da Informação e Comunicações escreve 「邊緣計算系統」 (sistema de computação de borda).",
+    "fork_cause": "A palavra computing é traduzida de formas diferentes; é a mesma divergência de 「雲端運算／雲計算」 (computação em nuvem).",
+    "exceptions": "O glossário de engenharia elétrica de Taiwan também traz 「邊緣計算」.",
+    "textHash": "04acdce7507f"
   },
   "邊際統計量": {
     "gloss": "estatística marginal",
@@ -13211,7 +13395,10 @@
   "酪梨": {
     "gloss": "abacate",
     "glossHash": "d056d80c1ea0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Um comunicado da Agência de Agricultura e Alimentos do Ministério da Agricultura de Taiwan fala em 「國產酪梨」 (abacate nacional).",
+    "origin": "Fruta tropical de casca grossa e polpa cremosa. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「鱷梨」 (abacate) como uso da China, e a definição informa que em Taiwan se diz 「酪梨」 (abacate). O comunicado da Agência de Agricultura e Alimentos de Taiwan usa essa palavra para o abacate nacional e trata das vantagens da colheita local fresca.",
+    "textHash": "e90fd07844d6"
   },
   "酸牛奶": {
     "gloss": "leite fermentado",
@@ -13409,7 +13596,9 @@
   "門店": {
     "gloss": "loja física / ponto de venda",
     "glossHash": "e9e6d12f0b6a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Em geral se refere a lojas ou pontos de atendimento físicos, mas também abrange, de modo amplo, palavras ligadas a lojas.",
+    "textHash": "6fcf2754c872"
   },
   "門檻值": {
     "gloss": "valor de limiar",
@@ -13431,7 +13620,10 @@
   "開發中國家": {
     "gloss": "país em desenvolvimento",
     "glossHash": "23324bbc7769",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Textos de Taiwan às vezes também trazem 「發展中國家」 (país em desenvolvimento), mas os documentos oficiais e formais usam mais 「開發中國家」 (país em desenvolvimento). As duas formas são usadas, por isso o conversor de termos do site não a substitui automaticamente.",
+    "origin": "Refere-se a países com renda nacional e grau de industrialização mais baixos. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「發展中國家」 (país em desenvolvimento) como uso da China, e a definição informa que em Taiwan se diz 「開發中國家」 (país em desenvolvimento). A apresentação do país feita pelo Yuan Executivo de Taiwan usa 「開發中國家」.",
+    "textHash": "944e6cb03619"
   },
   "開盒": {
     "gloss": "busca de informações pessoais (doxing)",
@@ -13729,7 +13921,9 @@
   "零幀起手": {
     "gloss": "ataque repentino sem aviso prévio",
     "glossHash": "f762ed2a7c27",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Algo que já no começo é difícil de enfrentar. 「零幀」 (quadro zero) é o primeiro quadro de um vídeo; o sentido original é que o conteúdo inesperado aparece logo que o vídeo começa a tocar.",
+    "textHash": "d82015a5a677"
   },
   "零部件": {
     "gloss": "peças e componentes",
@@ -13864,7 +14058,10 @@
   "震央": {
     "gloss": "epicentro",
     "glossHash": "62d24420addf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "43696ccfecc2",
+    "notes": "「震中」 (epicentro) também aparece em expressões normais de Taiwan, como 「地震中」 (durante o terremoto) e 「餘震中」 (durante as réplicas), por isso o conversor de termos do site não a substitui automaticamente.",
+    "origin": "Ponto da superfície mais próximo do foco de um terremoto, ou seja, epicenter. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「震中」 (epicentro) como uso da China; em Taiwan se diz 「震央」 (epicentro). A definição é a mesma, e a diferença está na escolha entre 「中」 e 「央」, ambos com o sentido de \"centro\". As notas dos relatórios sísmicos da Administração Central de Meteorologia escrevem 「地震震央緯度，以度為單位」 (latitude do epicentro, em graus)."
   },
   "青年活動中心": {
     "gloss": "centro de atividades para jovens",
@@ -13995,7 +14192,9 @@
   "頂不住": {
     "gloss": "não aguentar / não suportar",
     "glossHash": "0aeed7a51b27",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Indica que alguém tem pouca resistência e não consegue suportar ou enfrentar uma situação. Às vezes tem um sentido erótico velado: não aguentar certos conteúdos picantes demais.",
+    "textHash": "dc098361e3d6"
   },
   "頂克族": {
     "gloss": "DINK (casal sem filhos)",
@@ -14448,7 +14647,9 @@
   "麻利": {
     "gloss": "rápido ou ágil",
     "glossHash": "30fec080d1f9",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Vem dos dialetos do norte da China; indica agir com rapidez e agilidade e descreve quem tem movimentos ágeis e grande eficiência.",
+    "textHash": "dd0b7f1d48ff"
   },
   "黃油": {
     "gloss": "manteiga",
@@ -14484,7 +14685,10 @@
   "黑盒子": {
     "gloss": "caixa-preta",
     "glossHash": "defb0a2902c1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Em Taiwan às vezes se vê a grafia 「黑匣子」 (caixa-preta), mas ela é minoritária; ao noticiar as investigações do Conselho de Segurança da Aviação, a Central News Agency escreve 「黑盒子」 (caixa-preta).",
+    "origin": "Nome popular do gravador de dados de voo, usado para investigar acidentes aéreos. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「黑匣子」 (caixa-preta) como uso da China e informa que em Taiwan se diz 「黑盒子」 (caixa-preta); o verbete de Taiwan tem ainda um sentido figurado, algo oculto e difícil de saber. A Central News Agency escreveu 「黑盒子」 ao noticiar que o Conselho de Segurança da Aviação recuperou os gravadores do avião acidentado.",
+    "textHash": "eb49239bfd23"
   },
   "黑箱測試": {
     "gloss": "teste de caixa preta",
@@ -14542,7 +14746,10 @@
   "龐克": {
     "gloss": "punk",
     "glossHash": "30840c8b097b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Ambas são transliterações de punk; só mudam os caracteres escolhidos.",
+    "origin": "Transliteração de punk, o estilo de rock e a cultura rebelde que surgiram em meados dos anos 1970 em Nova York e Londres. 《兩岸常用詞典》 (Dicionário de palavras comuns de Taiwan e da China) marca 「朋克」 (punk) como uso da China, enquanto em Taiwan se translitera como 「龐克」 (punk). Ambas são transliterações com caracteres diferentes. Ao apresentar a palavra, a seção de notícias internacionais da Central News Agency escreveu diretamente \"a música e a cultura pop 「龐克」 que conquistaram o mundo\".",
+    "textHash": "116ca5effc4c"
   },
   "龐克族": {
     "gloss": "estilo punk",

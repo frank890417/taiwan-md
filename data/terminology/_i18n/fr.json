@@ -253,7 +253,13 @@
   "awesome": {
     "gloss": "Impressionnant ou génial.",
     "glossHash": "4a1fd9c58997",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「給力」 (génial) est apparu brièvement sur l'internet taïwanais sans s'implanter ; les Taïwanais y entendent un mot de Chine.",
+    "origin": "En Chine, 「給力」 signifie génial, qui a du punch ; Taïwan ne l'emploie pas.",
+    "taiwan_path": "À Taïwan, on dit 「厲害」 (impressionnant), 「讚」 (super), 「猛」 (redoutable), 「屌」 (trop fort, vulgaire) ou 「強」 (fort), et non 「給力」 ou 「不給力」 (nul).",
+    "china_path": "En Chine, 「給力」 a explosé après 2010 ; 「太給力了」 (c'est trop génial) et 「不給力」 (c'est nul) sont des exclamations quotidiennes.",
+    "fork_cause": "Expression à la mode sur l'internet de Chine (issue du dialecte du nord-est), non adoptée à Taïwan.",
+    "textHash": "4263d9e532d0"
   },
   "awsl": {
     "gloss": "expression of extreme excitement or distress",
@@ -598,7 +604,13 @@
   "confidence": {
     "gloss": "Confiance ou assurance",
     "glossHash": "627bc0327ce6",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "「底氣」 (assurance que donne un appui solide) tend à s'infiltrer à Taïwan, surtout dans les affaires et les médias, mais la plupart des Taïwanais y entendent un usage de Chine.",
+    "origin": "En Chine, 「底氣」 désigne la confiance en soi ou les atouts dont on dispose ; Taïwan l'employait peu jusqu'ici, mais il s'y infiltre depuis quelques années.",
+    "taiwan_path": "À Taïwan, on dit 「信心」 (confiance), 「把握」 (certitude), 「本錢」 (atouts, capital) ou 「膽量」 (cran) ; 「底氣」 y est plus rare.",
+    "china_path": "En Chine, 「底氣足」 (plein d'assurance) et 「沒底氣」 (sans assurance) relèvent du parler quotidien et reviennent souvent dans un contexte politique.",
+    "fork_cause": "Mot familier très fréquent en Chine, issu des dialectes du nord, peu adopté à Taïwan.",
+    "textHash": "95b3d78da678"
   },
   "consultation": {
     "gloss": "consultation médicale",
@@ -906,7 +918,12 @@
   "grassroots": {
     "gloss": "populaire ou de base",
     "glossHash": "34344f1db5f6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "En Chine, 「草根」 (grassroots) désigne les masses populaires et les classes populaires ; à Taïwan, le terme 「草根」 est moins souvent utilisé comme adjectif.",
+    "taiwan_path": "À Taïwan, on utilise les termes 「基層」 (base), 「平民」 (citoyens ordinaires) et 「庶民」 (peuple) ; le terme 「草根」 n'apparaît que rarement dans un contexte politique (mouvement 「草根運動」).",
+    "china_path": "En Chine, le terme 「草根」 est extrêmement fréquent : 「草根明星」 (célébrité issue du peuple), 「草根文化」 (culture populaire) et 「草根創業」 (entreprise de base).",
+    "fork_cause": "Le terme anglais grassroots a été largement intégré dans le langage courant en Chine, alors qu'à Taïwan, il n'est utilisé que dans des contextes spécifiques.",
+    "textHash": "c0eacfd750f1"
   },
   "grind-practice": {
     "gloss": "Résoudre des exercices d'entraînement",
@@ -966,7 +983,13 @@
   "heartfelt": {
     "gloss": "sincère / avec cœur",
     "glossHash": "6647e594c5a8",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Pour une oreille taïwanaise, 「走心了」 peut se comprendre comme 「分心了」 (s'être laissé distraire), l'exact contraire du sens chinois 「認真了」 (l'avoir pris à cœur) ; c'est un cas d'ambiguïté classique.",
+    "origin": "En Chine, 「走心」 (y mettre du cœur) veut dire s'appliquer, être sérieux (ou bien être distrait, d'où l'ambiguïté) ; à Taïwan, on dit 「用心」 (avec soin) ou 「認真」 (sérieusement).",
+    "taiwan_path": "À Taïwan, on dit 「用心」 (avec soin), 「認真」 (sérieusement) ou 「有誠意」 (sincère). 「走心」 y est peu courant.",
+    "china_path": "En Chine, 「走心了」 signifie qu'on s'y est mis sérieusement, avec cœur. Mais 「走心」 peut aussi vouloir dire être distrait (ne pas être attentif), selon le contexte.",
+    "fork_cause": "Expression à la mode sur l'internet de Chine, non adoptée à Taïwan.",
+    "textHash": "e40ca0b3c98a"
   },
   "high_probability": {
     "gloss": "probabilité élevée",
@@ -2261,7 +2284,13 @@
   "xi-yi-ji": {
     "gloss": "Machine à laver",
     "glossHash": "2179e1ccac71",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les locataires des villes taïwanaises dépendent beaucoup des machines à laver à pièces ; la 「投幣洗衣房」 (laverie automatique) fait partie des équipements de base de la vie urbaine à Taïwan et reflète la réalité de loyers élevés et de petits logements.",
+    "origin": "Mot propre au chinois ; Taïwan et la Chine emploient exactement le même terme (seule différence : caractères traditionnels ou simplifiés).",
+    "taiwan_path": "À Taïwan, les machines à laver à pièces sont courantes chez les locataires urbains ; 「洗烘脫」 (laver, sécher, essorer) est une expression fréquente dans la publicité taïwanaise.",
+    "china_path": "La Chine emploie aussi 「洗衣機」 (machine à laver), et les machines à tambour s'y répandent depuis quelques années.",
+    "fork_cause": "Différence entre caractères traditionnels et simplifiés ; le concept est exactement le même.",
+    "textHash": "836eeaca6a1a"
   },
   "xiao-ye": {
     "gloss": "repas ou collation nocturne",
@@ -3048,7 +3077,10 @@
   "人造皮": {
     "gloss": "cuir synthétique",
     "glossHash": "19a78fa731b3",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les professionnels taïwanais disent aussi 「人造皮革」 (cuir artificiel) ; le titre de l'article de l'Université nationale de Taïwan cité ici met côte à côte 「人造皮」 (similicuir) et 「合成皮」 (cuir synthétique).",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「人造革」 (cuir artificiel) comme usage de Chine, le définit comme un produit en plastique d'aspect très proche du cuir et précise qu'à Taïwan on dit 「人造皮」 (similicuir). Un article de la base académique de l'Université nationale de Taïwan s'intitule 「人造皮(與合成皮)製造工人二甲基甲醯胺之暴露」 (exposition au diméthylformamide des ouvriers du similicuir et du cuir synthétique), et la profession taïwanaise emploie aussi 「合成皮」 (cuir synthétique).",
+    "textHash": "cad0ad99f575"
   },
   "付款": {
     "gloss": "payment",
@@ -3556,7 +3588,10 @@
   "優養化": {
     "gloss": "eutrophisation",
     "glossHash": "ad02f69e3f44",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "L'Agence des ressources en eau et l'Administration de la protection de l'environnement de Taïwan utilisent le 「卡爾森優養指數」 (indice trophique de Carlson) pour classer les réservoirs en oligotrophes, mésotrophes et eutrophes.",
+    "origin": "Phénomène où l'excès d'azote et de phosphore dans l'eau fait proliférer les algues et dégrade la qualité de l'eau, soit eutrophication. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「富營養化」 (eutrophisation) comme usage de Chine et précise qu'à Taïwan on dit 「優養化」 (eutrophisation) ; le texte des deux définitions est identique. Un bulletin statistique de l'Agence des ressources en eau de Taïwan, citant les données de l'Administration de la protection de l'environnement, distingue avec l'indice de Carlson les réservoirs oligotrophes, mésotrophes et eutrophes.",
+    "textHash": "192ecb73a334"
   },
   "儲存": {
     "gloss": "stockage",
@@ -3714,7 +3749,10 @@
   "內線交易": {
     "gloss": "initié de transaction",
     "glossHash": "2088bc11caec",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4388f578040c",
+    "notes": "Acte interdit par la 《證券交易法》 (loi sur les valeurs mobilières) de Taïwan ; la presse comme les actes d'accusation l'appellent 「內線交易」 (délit d'initié). Le terme familier 「內幕消息」 (information confidentielle) est un autre mot, qui n'entre pas dans cette paire.",
+    "origin": "Acte illégal consistant à acheter ou vendre des actions pour s'enrichir grâce à des informations importantes non publiées. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「內幕交易」 (délit d'initié) comme usage de Chine, et la définition précise qu'à Taïwan on dit 「內線交易」 (délit d'initié). Les nouvelles judiciaires et les actes d'accusation de Taïwan gardent 「內線交易」 et renvoient à l'interdiction de la loi sur les valeurs mobilières."
   },
   "內耗": {
     "gloss": "Épuisement mental ou auto-consommation émotionnelle.",
@@ -4001,7 +4039,9 @@
   "利索": {
     "gloss": "Net, précis ou direct",
     "glossHash": "41b88f8758f3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Provient du chinois classique de la Chine, il décrit une action 「乾脆」 (nette), rapide et 「俐落」 (efficace), et est parfois utilisé de manière interchangeable avec 「麻利」 (prompt).",
+    "textHash": "14c2d2729766"
   },
   "刮鬍刀": {
     "gloss": "Rasoir à barbe",
@@ -4079,7 +4119,10 @@
   "割韭菜": {
     "gloss": "exploiter des investisseurs novices",
     "glossHash": "020a4c2b1b57",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "b313ea3d224d",
+    "notes": "Les milieux de l'investissement à Taïwan ont pleinement adopté l'expression, et l'usage de 「韭菜」 (ciboule de Chine) pour se moquer de soi-même est particulièrement répandu.",
+    "origin": "Argot boursier chinois : la ciboule de Chine repousse après avoir été coupée, métaphore des petits porteurs que les gros investisseurs récoltent encore et encore et qui continuent pourtant d'affluer. L'expression est arrivée à Taïwan avec les cryptomonnaies et la culture des communautés d'investissement. Les milieux financiers taïwanais disaient auparavant 「坑殺散戶」 (plumer les petits porteurs) et 「倒貨給散戶」 (refiler ses titres aux petits porteurs). L'habitude de se qualifier soi-même de 「韭菜」 (plaisanter en disant qu'on attend d'être coupé) a été entièrement adoptée par les communautés d'investissement de Taïwan."
   },
   "創口貼": {
     "gloss": "pansement adhésif",
@@ -4251,7 +4294,9 @@
   "匹配": {
     "gloss": "correspondance ou adéquation",
     "glossHash": "33cd697a13c2",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Correspondre à quelque chose ou former une paire.",
+    "textHash": "7fa13b4877b9"
   },
   "區域網路": {
     "gloss": "réseau local",
@@ -4366,7 +4411,10 @@
   "去光水": {
     "gloss": "dissolvant pour vernis à ongles",
     "glossHash": "78ca88c555f0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, les informations sur la consommation disent 「去光水」 (dissolvant) ; la Fondation des consommateurs a déjà contrôlé des dissolvants vendus dans le commerce.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「洗甲水」 (dissolvant) comme usage de Chine, le définit comme un liquide servant à enlever le vernis à ongles, à base d'acétone, d'acétate et de méthanol, et précise qu'à Taïwan on dit 「去光水」 (dissolvant). La Fondation des consommateurs a contrôlé par échantillonnage des dissolvants du commerce, et les médias en ont publié les résultats.",
+    "textHash": "9692806e9076"
   },
   "參數列": {
     "gloss": "liste de paramètres",
@@ -4542,7 +4590,9 @@
   "吃瓜": {
     "gloss": "regarder les potins ou le spectacle",
     "glossHash": "d9039dd5fee7",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "81b0141f768b",
+    "origin": "Vient de 「吃瓜群眾」 (la foule qui mange de la pastèque), métaphore des badauds qui regardent le spectacle (comme on grignote des graines devant une pièce). Expression très fréquente sur l'internet chinois. À Taïwan, on dit 「看八卦」 (suivre les potins), 「看戲」 (regarder le spectacle) ou 「吃瓜」 (manger de la pastèque), cette dernière forme s'étant déjà en partie répandue chez les jeunes de Taïwan."
   },
   "合約": {
     "gloss": "contrat",
@@ -4916,7 +4966,10 @@
   "噴射機": {
     "gloss": "avion à réaction",
     "glossHash": "61c39a6d6645",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "La phrase de la 中央社 (Agence de presse centrale) citée est une dépêche étrangère, et 「噴射機」 (avion à réaction) est le terme utilisé par la rédaction de Taïwan.",
+    "origin": "Un avion qui utilise un moteur à réaction pour projeter un flux d'air à haute vitesse vers l'arrière afin de produire une force de propulsion. Le 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) indique que 「噴氣式飛機」 (avion à réaction) est le terme utilisé en Chine, tandis que Taïwan utilise 「噴射機」 (avion à réaction). Les définitions des deux côtés sont identiques, la différence résidant dans 「噴氣式」 (à réaction) et 「噴射」 (à réaction).",
+    "textHash": "783491f5d35e"
   },
   "四元樹": {
     "gloss": "arbre quaternaire",
@@ -5054,7 +5107,10 @@
   "園遊會": {
     "gloss": "fête foraine ou garden party",
     "glossHash": "c5d3799797ac",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "b71130ee8012",
+    "notes": "Les deux mots ne diffèrent que par l'ordre des caractères ; à Taïwan, les fêtes d'anniversaire des écoles comprennent souvent un 園遊會 (kermesse).",
+    "origin": "Fête en plein air organisée par une institution, une école ou une entreprise dans un but ou pour une célébration. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「遊園會」 (kermesse) comme usage de Chine ; à Taïwan, on dit 「園遊會」 (kermesse). La définition est la même, seul l'ordre de 「遊」 et 「園」 est inversé. L'exemple taïwanais du dictionnaire est 「慶祝校慶，學校決定舉辦園遊會」 (pour fêter son anniversaire, l'école a décidé d'organiser une kermesse) ; le site d'United Daily News a parlé de la 「小王子星願園遊會」 (kermesse « Vœu aux étoiles du Petit Prince ») du lycée Nanshan de New Taipei."
   },
   "圓珠筆": {
     "gloss": "Stylo à bille",
@@ -5115,7 +5171,10 @@
   "土石流": {
     "gloss": "coulée de boue et de débris",
     "glossHash": "bcf0c6a6fa00",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "4b93aeb9b116",
+    "notes": "L'Agence du développement rural et de la conservation des sols et des eaux du ministère de l'Agriculture délimite les zones à surveiller sous le nom de 「土石流潛勢溪流」 (torrents à risque de coulée de débris) ; c'est le terme officiel à Taïwan.",
+    "origin": "Catastrophe où la terre et les pierres meubles d'une pente, mêlées à l'eau de pluies torrentielles, dévalent vers le bas. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「泥石流」 (coulée de débris) comme usage de Chine, et la définition précise qu'à Taïwan on dit 「土石流」 (coulée de débris). Le dictionnaire du ministère taïwanais de l'Éducation et le site de prévention de l'agence de conservation emploient tous deux 土石流, et l'agence nomme les zones délimitées 「土石流潛勢溪流」 (torrents à risque)."
   },
   "在地化": {
     "gloss": "Localisation",
@@ -5214,7 +5273,10 @@
   "報導文學": {
     "gloss": "littérature de reportage",
     "glossHash": "a2b7f193b7b5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les deux désignent le même genre ; les prix littéraires taïwanais nomment toujours la catégorie 「報導文學」 (littérature de reportage).",
+    "origin": "Genre aux traits journalistiques, qui prend pour sujet des personnes et des faits réels et recourt aux procédés littéraires. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「報告文學」 (littérature de reportage) comme usage de Chine et précise qu'à Taïwan on dit 「報導文學」 (littérature de reportage). La définition est la même ; la différence est que les deux premiers caractères sont 「報告」 (rapport) ou 「報導」 (reportage). Le prix littéraire 時報文學獎 a une 「報導文學組」 (section reportage), dont le premier prix 2024 est allé à Chang Yun-shu pour un texte sur la jeunesse de son père pendant la guerre du Vietnam.",
+    "textHash": "c5d3f321ed65"
   },
   "報酬率": {
     "gloss": "taux de rendement",
@@ -5292,7 +5354,10 @@
   "外匯存底": {
     "gloss": "réserves de change",
     "glossHash": "303cfdba446b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le chiffre publié chaque mois par la banque centrale de Taïwan s'appelle 「外匯存底」 (réserves de change).",
+    "origin": "Total des actifs détenus par la banque centrale d'un pays et convertibles à tout moment en devises, généralement exprimé en dollars américains. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「外匯儲備」 (réserves de change) comme usage de Chine ; à Taïwan, on dit 「外匯存底」 (réserves de change). La définition est la même, la différence tient à la formation du mot, 「儲備」 (réserve) ou 「存底」 (fonds gardé). La Central News Agency a écrit 「中央銀行今天公布1月外匯存底為6044.57億美元」 (la banque centrale a annoncé aujourd'hui 604,457 milliards de dollars de réserves de change pour janvier).",
+    "textHash": "aeaa4bcd908c"
   },
   "外帶": {
     "gloss": "à emporter",
@@ -5389,7 +5454,13 @@
   "大型語言模型": {
     "gloss": "grand modèle de langage (LLM)",
     "glossHash": "852d197d7a2d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Traduction littérale de large language model, abrégé en LLM.",
+    "taiwan_path": "Dans la base terminologique de l'Académie nationale de recherche en éducation de Taïwan, les glossaires des arts visuels, de topographie et dessin et des sciences marines donnent 「大型語言模型」 (grand modèle de langage) ; celui de topographie et dessin y joint 「大語言模型」.",
+    "china_path": "Un rapport de l'Académie chinoise des technologies de l'information et des communications écrit 「大語言模型」 (grand modèle de langage), souvent abrégé en 「大模型」 (grand modèle).",
+    "fork_cause": "Le mot large est traduit différemment : 「大型」 (de grande taille) à Taïwan, 「大」 (grand) en Chine.",
+    "exceptions": "Certains écrivent aussi 「大語言模型」 à Taïwan, et un domaine de la base terminologique donne les deux.",
+    "textHash": "999ba2390012"
   },
   "大型電腦": {
     "gloss": "ordinateur de grande taille",
@@ -5474,7 +5545,10 @@
   "太陽眼鏡": {
     "gloss": "lunettes de soleil",
     "glossHash": "436a6e8e141b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) indique que 「墨鏡」 (lunettes noires) se dit à Taïwan comme en Chine ; la comparaison porte donc ici sur 「太陽鏡」 et 「太陽眼鏡」 (lunettes de soleil dans les deux cas).",
+    "origin": "Lunettes à verres foncés qui protègent les yeux des ultraviolets ou de la lumière forte. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「太陽鏡」 (lunettes de soleil) comme usage de Chine et précise qu'à Taïwan on dit 「太陽眼鏡」 (lunettes de soleil) ou 「墨鏡」 (lunettes noires), en ajoutant que 「墨鏡」 existe à Taïwan et en Chine. Un rappel de protection solaire de l'Administration de la promotion de la santé de Taïwan cite 「寬邊帽、太陽眼鏡、涼爽透氣之衣物」 (chapeau à large bord, lunettes de soleil, vêtements frais et respirants).",
+    "textHash": "161edb4e977e"
   },
   "失智症": {
     "gloss": "maladie d'Alzheimer",
@@ -5588,7 +5662,10 @@
   "嬉皮": {
     "gloss": "hippie",
     "glossHash": "6714e7f88459",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les deux sont des transcriptions de hippie ; les textes taïwanais ont parfois 「嬉皮士」 (hippie), mais la forme courante est 「嬉皮」 (hippie).",
+    "origin": "「嬉皮」 est une transcription phonétique de hippie. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「嬉皮士」 (hippie) comme usage de Chine et précise qu'à Taïwan on dit 「嬉皮」 ; la définition est la même, seul change l'ajout de 「士」 (personne) à la fin. Les articles taïwanais sur le festival de musique et le mouvement anti-guerre de 1969 disent simplement 「嬉皮文化」 (culture hippie).",
+    "textHash": "556d9fcbbf10"
   },
   "子句": {
     "gloss": "proposition",
@@ -5734,12 +5811,18 @@
   "安親班": {
     "gloss": "centre de garde après l'école",
     "glossHash": "12d7d9195a60",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les deux désignent le même service de garde après l'école ; la Central News Agency a employé 安親班 en rapportant que le Yuan de contrôle avait blâmé des écoles de soutien exploitant illégalement de tels centres.",
+    "origin": "Établissement qui garde les enfants et les aide dans leurs devoirs entre la sortie de l'école et la fin du travail des parents. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「托管班」 (garderie périscolaire) comme usage de Chine et précise qu'à Taïwan on dit 「安親班」 (garderie périscolaire) ; la Chine dit aussi 「托班」. La définition est la même, mais les mots sont construits différemment. À propos du blâme du Yuan de contrôle, la Central News Agency a écrit 「短期補習班違法經營安親班、幼兒園嚴重」 (l'exploitation illégale de garderies et de jardins d'enfants par des écoles de soutien est un problème grave).",
+    "textHash": "89e5e0291749"
   },
   "安非他命": {
     "gloss": "amphétamine",
     "glossHash": "2f777d5ad047",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) relève 「安公子」 (littéralement « le jeune maître An ») comme nom familier à Taïwan.",
+    "origin": "Transcription de l'anglais amphetamine ; le dernier caractère est 「明」 en Chine et 「命」 à Taïwan. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「安非他明」 (amphétamine) comme usage de Chine, la définit comme un médicament qui excite le système nerveux central, aujourd'hui interdit, et précise qu'à Taïwan on dit 「安非他命」 (amphétamine) ou 「安公子」. Les avis de l'Agence des aliments et des médicaments de Taïwan emploient 「安非他命類」 (de type amphétamine) dans le titre et le texte.",
+    "textHash": "e65d68bed7bf"
   },
   "宏": {
     "gloss": "macro",
@@ -5940,7 +6023,9 @@
   "尋思": {
     "gloss": "Réfléchir ou penser",
     "glossHash": "9160f54d780c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Réfléchir attentivement, 「思索」 (réfléchir), ou ce que l'on pense intérieurement, provient du dialecte du Nord-Est de la Chine.",
+    "textHash": "2ebf713682f4"
   },
   "尋找": {
     "gloss": "Rechercher",
@@ -6073,7 +6158,9 @@
   "尬黑": {
     "gloss": "décrédibiliser ou exposer des secrets honteux",
     "glossHash": "97aca511a8cf",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Cela désigne le fait de calomnier pour le simple plaisir de calomnier, ce qui est parfois embarrassant ; cela désigne aussi le fait d'exposer délibérément les secrets honteux de quelqu'un pour prétendre que l'on connaît bien cette personne.",
+    "textHash": "fffaaad895e0"
   },
   "尺寸": {
     "gloss": "taille ou dimensions",
@@ -6129,7 +6216,9 @@
   "屏蔽": {
     "gloss": "masquer, bloquer ou filtrer",
     "glossHash": "e076ba1c4656",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Cacher ou bloquer un contenu ou un utilisateur spécifique. En Chine, on utilise souvent 「屏蔽」 (bloquer derrière un écran), tandis qu'à Taïwan, on utilise 「封鎖」, 「隱藏」 ou 「遮蔽」 selon le contexte. En Chine, cela fait également souvent référence à la censure du contenu sur Internet par le gouvernement.",
+    "textHash": "1d1dff25a3f1"
   },
   "展售": {
     "gloss": "exposition et vente",
@@ -6226,7 +6315,10 @@
   "已開發國家": {
     "gloss": "pays développé",
     "glossHash": "c7396398741b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À l'oral, on dit aussi 「發達國家」 (pays développé) à Taïwan, mais les textes officiels et formels préfèrent 「已開發國家」 (pays développé) ou 「先進國家」 (pays avancé). Les deux s'emploient, si bien que le convertisseur de termes du site ne le remplace pas automatiquement.",
+    "origin": "Pays à l'économie prospère, à la technologie avancée et aux bonnes infrastructures. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「發達國家」 (pays développé) comme usage de Chine et précise qu'à Taïwan on dit 「已開發國家」 (pays développé) ou 「先進國家」 (pays avancé). Lors des examens des politiques commerciales de l'Organisation mondiale du commerce, Taïwan se définit aussi comme 「已開發國家」.",
+    "textHash": "4f5ecce441a1"
   },
   "巴塞隆納": {
     "gloss": "Barcelone",
@@ -6318,7 +6410,9 @@
   "帶感": {
     "gloss": "touchant, avec du feeling ou charismatique",
     "glossHash": "b307564330ad",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Indique qu'une certaine chose ou action peut susciter une résonance émotionnelle ou provoquer des émotions, et est généralement utilisé pour décrire quelque chose qui a beaucoup de charme.",
+    "textHash": "74a38de76d34"
   },
   "帶節奏": {
     "gloss": "orienter l'opinion ou donner une direction",
@@ -6832,7 +6926,9 @@
   "快進": {
     "gloss": "avance rapide",
     "glossHash": "67d226ebc64c",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Permettre de passer rapidement au contenu de la section spécifiée.",
+    "textHash": "70be599f8a16"
   },
   "快遞": {
     "gloss": "livraison express",
@@ -7028,7 +7124,9 @@
   "懵逼": {
     "gloss": "Confus ou déconcerté (不明所以 / 困惑)",
     "glossHash": "9e6e5aff7ec0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Être totalement confus ou désemparé face à une situation donnée.",
+    "textHash": "32b4bee7e38c"
   },
   "成屋": {
     "gloss": "Logement déjà construit (成屋)",
@@ -7066,7 +7164,10 @@
   "戴奧辛": {
     "gloss": "dioxine",
     "glossHash": "c9513d85b281",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ecb9efec5036",
+    "notes": "Les documents officiels taïwanais ajoutent parfois 「二噁英」 (dioxine) entre parenthèses après 「戴奧辛」 (dioxine), pour faciliter la comparaison avec les textes de Chine.",
+    "origin": "Composé organique très toxique produit par la combustion de déchets métalliques ou de polychlorure de vinyle ; en anglais, dioxin. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「二噁英」 (dioxine) comme usage de Chine, tandis que Taïwan dit 「戴奧辛」 (dioxine). Le premier traduit la structure chimique, le second transcrit la prononciation anglaise. L'Agence des aliments et des médicaments de Taïwan explique que « la dioxine fait partie des polluants organiques persistants », en écrivant 「戴奧辛」."
   },
   "房貸": {
     "gloss": "Prêt immobilier (房貸)",
@@ -7122,7 +7223,9 @@
   "手電": {
     "gloss": "lampe de poche",
     "glossHash": "70307b709789",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Se rapporte à une petite lampe de poche portable, généralement alimentée par des piles, et possédant une ampoule ou une lumière LED comme source de lumière.",
+    "textHash": "f11fcb1c8fcb"
   },
   "打call": {
     "gloss": "encourager ou soutenir",
@@ -7181,7 +7284,10 @@
   "扮家家酒": {
     "gloss": "jouer à la maison",
     "glossHash": "d7b61f4ffc99",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les éditions révisée et concise du dictionnaire du ministère de l'Éducation de Taïwan donnent toutes deux 「扮家家酒」 (jouer à la dînette), avec l'exemple « Xiaohua et Xiaoming jouent à la dînette dans la cour ! ».",
+    "origin": "Jeu où les enfants incarnent les membres d'une famille et imitent la vie quotidienne avec des accessoires simples. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「過家家」 (jouer à la dînette) comme usage de Chine et précise qu'à Taïwan on dit 「扮家家酒」 ou 「家家酒」. L'exemple du dictionnaire du ministère de l'Éducation est « Xiaohua et Xiaoming jouent à la dînette dans la cour ! ». Les deux expressions sont construites tout autrement, et celle de Taïwan garde le caractère 「酒」 (vin).",
+    "textHash": "7f00ccc7df8e"
   },
   "扯淡": {
     "gloss": "dire des bêtises ou des absurdités",
@@ -7298,12 +7404,16 @@
   "拉滿": {
     "gloss": "to the maximum / full",
     "glossHash": "7fd105599e07",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Décrit un état de saturation extrême, similaire à une barre d'énergie « 拉滿 » (remplie au maximum) dans un jeu vidéo.",
+    "textHash": "c76f306a9bcf"
   },
   "拉胯": {
     "gloss": "terrible / poor performance",
     "glossHash": "77aacd3a43b3",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Décrire quelque chose qui est entravé ou qui devient très mauvais.",
+    "textHash": "8ea7f84399f4"
   },
   "拉黑": {
     "gloss": "to block (on social media)",
@@ -7566,7 +7676,9 @@
   "搞事": {
     "gloss": "Causer des problèmes ou créer des ennuis.",
     "glossHash": "06f849982434",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Créer délibérément des problèmes ou provoquer des conflits, ce qui porte généralement une connotation négative.",
+    "textHash": "7b8be800961f"
   },
   "搭子": {
     "gloss": "Compagnon pour manger ou jouer aux cartes.",
@@ -8173,7 +8285,9 @@
   "最頂": {
     "gloss": "Le meilleur / Le sommet",
     "glossHash": "a482ffcea56b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Fait référence à ce qui est le meilleur, au superlatif, ou au plus excellent.",
+    "textHash": "588967a40672"
   },
   "月付": {
     "gloss": "Paiement mensuel",
@@ -8266,7 +8380,10 @@
   "東協": {
     "gloss": "ASEAN",
     "glossHash": "eec48a1e9114",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "46a4d59e8ed5",
+    "notes": "Les communiqués de presse du ministère des Affaires étrangères de Taïwan disent 「東協」 (ASEAN), par exemple 「東協十國」 (les dix pays de l'ASEAN).",
+    "origin": "Abréviation de l'Association des nations de l'Asie du Sud-Est (à Taïwan, 「東南亞國家協會」), fondée le 8 août 1967. Le 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「東盟」 (ASEAN) comme usage de Chine ; à Taïwan, on dit 「東協」 (ASEAN). Le nom complet emploie d'un côté 「聯盟」 (alliance) et de l'autre 「協會」 (association), et chaque abréviation reprend un caractère du sien. Un communiqué du ministère des Affaires étrangères mentionne 「東協十國」 (les dix pays de l'ASEAN)."
   },
   "果凍": {
     "gloss": "gelée",
@@ -8702,7 +8819,9 @@
   "沒可能": {
     "gloss": "Impossible",
     "glossHash": "cd42a474f442",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Indique qu'une chose ne peut pas se produire ou être réalisée.",
+    "textHash": "5eecd30d9266"
   },
   "沒毛病": {
     "gloss": "Pas de problème / Raisonnable",
@@ -9197,7 +9316,9 @@
   "狼性": {
     "gloss": "Ambition ou instinct de compétition",
     "glossHash": "1562ee010888",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "8cfbb540204c",
+    "origin": "Décrit une personne ou une chose très compétitive, agressive ou ambitieuse ; s'emploie en général dans le monde du travail."
   },
   "獅子山共和國": {
     "gloss": "République de Lion Mountain",
@@ -9600,7 +9721,9 @@
   "真香": {
     "gloss": "expression for something unexpectedly good",
     "glossHash": "d6d6a73be162",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Vient de l'émission 《變形計》 (Échange de vies) de 2014 : Wang Jingze y déclare « même si je meurs de faim, je ne mangerai pas votre nourriture », puis mange de bon cœur en disant 「真香」 (ça sent si bon). Désigne un revirement d'attitude, le fait de devoir ravaler ses paroles. À Taïwan, on peut dire 「嘴巴說不要，身體很誠實」 (la bouche dit non, mais le corps est honnête).",
+    "textHash": "4fbaee1fc116"
   },
   "矢量": {
     "gloss": "vector",
@@ -9623,7 +9746,9 @@
   "短板": {
     "gloss": "weak point",
     "glossHash": "496eeddde09e",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Désigne un défaut ou une insuffisance chez une personne ou dans une chose.",
+    "textHash": "fe6c70eca05e"
   },
   "矽晶片": {
     "gloss": "silicon wafer",
@@ -9966,7 +10091,9 @@
   "積攢": {
     "gloss": "accumulation",
     "glossHash": "10b2a9d21a1b",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "S'accumuler petit à petit, cela peut désigner des choses qui s'additionnent pour en devenir beaucoup.",
+    "textHash": "69913673743f"
   },
   "積體電路": {
     "gloss": "circuit intégré",
@@ -10146,7 +10273,9 @@
   "管飽": {
     "gloss": "Portion suffisante",
     "glossHash": "db3717524da0",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "ed8e579356c7",
+    "origin": "Décrit quelque chose de très abondant, en grande quantité ; un emploi courant est 「量大管飽」 (de grosses portions, satiété garantie)."
   },
   "範例": {
     "gloss": "Exemple",
@@ -10377,7 +10506,9 @@
   "絲滑": {
     "gloss": "fluide ou lisse",
     "glossHash": "b796570c00fc",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Indique une sensation de douceur ou de fluidité, et est parfois utilisé pour décrire le degré de fluidité de quelque chose.",
+    "textHash": "88b8fae50e72"
   },
   "綑綁": {
     "gloss": "regroupement ou liaison",
@@ -10720,7 +10851,10 @@
   "考古題": {
     "gloss": "questions d'examens précédents",
     "glossHash": "709330e01f58",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Les deux termes désignent des questions qui sont apparues lors d'examens des années précédentes.",
+    "origin": "Des questions d'examen apparues lors d'examens des années précédentes. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque 「真題」 (questions réelles) comme un terme utilisé en Chine, et la définition précise que Taïwan utilise 「考古題」 (questions d'archives). Le site web des questions d'archives de la bibliothèque de l'Université nationale de Taïwan met en ligne les questions des années précédentes.",
+    "textHash": "02fc73d3be85"
   },
   "考研究所": {
     "gloss": "Concours pour l'entrée en master.",
@@ -10941,7 +11075,10 @@
   "自動販賣機": {
     "gloss": "distributeur automatique",
     "glossHash": "50012b2c8a8b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "L'Agence des aliments et des médicaments de Taïwan a un 「自動販賣機販售食品之標示規定」 (règlement sur l'étiquetage des aliments vendus en distributeur automatique) ; à Taïwan, on appelle les exploitants 「販賣機業者」 (exploitants de distributeurs).",
+    "origin": "Machine sans vendeur où l'on obtient un article en mettant des pièces et en choisissant. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「自動售貨機」 (distributeur automatique) comme usage de Chine, tandis que Taïwan dit 「自動販賣機」 (distributeur automatique). En 2017, l'Agence des aliments et des médicaments a publié le 「自動販賣機販售食品之標示規定」 (règlement sur l'étiquetage) ; la différence tient à 「售貨」 (vendre des marchandises) et 「販賣」 (vendre).",
+    "textHash": "1d5b868be14c"
   },
   "自取": {
     "gloss": "retrait en personne",
@@ -10994,12 +11131,17 @@
   "航廈": {
     "gloss": "terminal d'aéroport",
     "glossHash": "9152cfff2deb",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Les terminaux 1, 2 et 3 de l'aéroport international de Taoyuan, 「第一、二、三航廈」 (premier, deuxième et troisième terminaux), sont les termes les plus couramment utilisés à Taïwan.",
+    "origin": "Le bâtiment principal à l'intérieur de l'aéroport pour l'embarquement des passagers et l'enregistrement des bagages. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque 「航站樓」 (terminal) comme un terme utilisé en Chine, et la note explicative précise que Taïwan utilise 「航廈」 (terminal). Le communiqué de presse du Conseil exécutif de Taïwan concernant les travaux de l'aéroport de Taoyuan mentionne le 「第三航廈」 (troisième terminal).",
+    "textHash": "dcdf1b5d85f7"
   },
   "艾特": {
     "gloss": "mention ou notification",
     "glossHash": "8507fff95729",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "94b69b4363fe",
+    "origin": "Mentionner quelqu'un en ligne à l'aide du 「@」 pour attirer son attention sur un message."
   },
   "艾菲爾鐵塔": {
     "gloss": "Tour Eiffel",
@@ -11014,7 +11156,10 @@
   "芮氏": {
     "gloss": "échelle de Richter",
     "glossHash": "cd47741ed72d",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Les deux mots transcrivent le nom du sismologue Richter. Les rapports sismiques de l'Administration centrale de la météorologie écrivent 「芮氏規模」 (magnitude de Richter).",
+    "origin": "Les deux transcrivent le nom de famille Richter : 「芮氏」 à Taïwan, 「里氏」 en Chine. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「里氏」 comme usage de Chine, le définit comme l'abréviation de l'échelle de Richter et précise qu'à Taïwan on dit 「芮氏」 ou 「芮氏地震規模」 (magnitude sismique de Richter). Les rapports sismiques de l'Administration centrale de la météorologie écrivent 「芮氏規模」 (magnitude de Richter).",
+    "textHash": "19b27ae9a309"
   },
   "花生": {
     "gloss": "pomme de terre",
@@ -11085,7 +11230,9 @@
   "萌新": {
     "gloss": "Débutant ou novice",
     "glossHash": "62582ae587a6",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Un débutant ignorant, utilisé comme un titre honorifique pour minimiser son propre statut.",
+    "textHash": "250ebf6af34c"
   },
   "萌萌噠": {
     "gloss": "Très mignon",
@@ -11247,7 +11394,9 @@
   "虧賊": {
     "gloss": "Fou, fou, faire du bruit, fou",
     "glossHash": "3ad625acd7af",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Indique qu'une chose est trop folle, il s'agit d'une transcription phonétique du mot anglais Crazy.",
+    "textHash": "c2c2618e3261"
   },
   "蛋塔": {
     "gloss": "Une tartelette à l'œuf",
@@ -11522,7 +11671,10 @@
   "行車執照": {
     "gloss": "certificat d'immatriculation (carte grise)",
     "glossHash": "8bc95f9ccda5",
-    "model": "manual"
+    "model": "claude-opus-5-6",
+    "textHash": "11d4d253b2ff",
+    "notes": "À Taïwan, il est délivré par les services de contrôle routier et abrégé à l'oral en 「行照」 (certificat d'immatriculation) ; c'est un document différent du 「駕照」 (permis de conduire).",
+    "origin": "Le 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「行駛證」 (titre de circulation) comme usage de Chine, le définit comme le document délivré par l'autorité de gestion du trafic attestant qu'un véhicule a passé le contrôle et peut circuler, et précise qu'à Taïwan on dit 「行車執照」 (certificat d'immatriculation), abrégé en 「行照」. À Taïwan, il est délivré par les services de contrôle routier de la Direction générale des routes du ministère des Transports, et le conducteur doit l'avoir dans le véhicule."
   },
   "行銷策略": {
     "gloss": "Stratégie de marketing",
@@ -11605,7 +11757,10 @@
   "西洋棋": {
     "gloss": "échecs",
     "glossHash": "27b24d8ad0ea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, certains écrivent aussi 「國際象棋」 (échecs), et la Central News Agency a écrit 「國際象棋（又稱西洋棋）」 (échecs, aussi appelés 西洋棋), mais la forme courante à Taïwan est 「西洋棋」 (échecs). Les deux s'emploient, si bien que le convertisseur de termes du site ne le remplace pas automatiquement.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「國際象棋」 (échecs) comme usage de Chine, le définit comme un jeu sur un plateau de 64 cases avec 16 pièces par camp et précise qu'à Taïwan on dit 「西洋棋」. Une dépêche de la Central News Agency écrit 「國際象棋（又稱西洋棋）」, ce qui montre que la première forme n'est pas totalement absente à Taïwan.",
+    "textHash": "8e9c17d12fdd"
   },
   "西蘭花": {
     "gloss": "brocoli",
@@ -11880,7 +12035,13 @@
   "語音辨識": {
     "gloss": "reconnaissance de la parole",
     "glossHash": "3bb6095af9f4",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Technique permettant à un ordinateur de convertir la voix humaine en texte ; recognition a deux traductions, 「辨識」 et 「識別」.",
+    "taiwan_path": "Dans la base terminologique de l'Académie nationale de recherche en éducation de Taïwan, les glossaires d'acoustique, de génie électrique et de bibliothéconomie et sciences de l'information donnent 「語音辨識」 (reconnaissance vocale), celui d'informatique 「話音辨識」 et celui de génie mécanique 「語音識別」.",
+    "china_path": "Le plan pour l'intelligence artificielle de 2017 du Conseil des affaires de l'État de Chine écrit 「語音識別」 (reconnaissance vocale).",
+    "fork_cause": "C'est la même divergence que 「辨識／識別」 (reconnaissance) ; on la retrouve pour le visage, l'image ou l'empreinte digitale.",
+    "exceptions": "Le glossaire taïwanais de génie mécanique donne aussi 「語音識別」.",
+    "textHash": "87fac56598df"
   },
   "誤區": {
     "gloss": "idée fausse / concept erroné",
@@ -12078,7 +12239,10 @@
   "負成長": {
     "gloss": "croissance négative",
     "glossHash": "8445aaf86e8a",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Parmi les exemples côté Taïwan, 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) donne 「人口負成長」 (croissance démographique négative) et 「產值負成長」 (croissance négative de la production).",
+    "origin": "Baisse d'un indice ou d'un indicateur par rapport à la période précédente. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「負增長」 (croissance négative) comme usage de Chine, tandis que Taïwan dit 「負成長」 (croissance négative), avec des exemples comme 「人口負成長」 (de la population) et 「產值負成長」 (de la production). En rapportant le taux de croissance du deuxième trimestre publié par la Direction générale du budget, la télévision publique PTS a écrit 「是2016年第2季以來首度負成長」 (première croissance négative depuis le 2e trimestre 2016).",
+    "textHash": "b45200c25f45"
   },
   "負載平衡": {
     "gloss": "équilibrage de charge",
@@ -12217,7 +12381,13 @@
   "資料集": {
     "gloss": "ensemble de données",
     "glossHash": "ba7b13a170f5",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Données organisées en un ensemble, destinées à l'analyse ou à l'entraînement de modèles.",
+    "taiwan_path": "Dans la base terminologique de l'Académie nationale de recherche en éducation de Taïwan, les glossaires de statistique, d'électronique, de bibliothéconomie et sciences de l'information, de météorologie, etc. donnent tous 「資料集」 (jeu de données). Chaque jeu publié sur la plateforme gouvernementale de données ouvertes s'appelle aussi 「資料集」.",
+    "china_path": "Le plan pour l'intelligence artificielle de 2017 du Conseil des affaires de l'État de Chine écrit 「標準測試數據集」 (jeux de données de test standard).",
+    "fork_cause": "Taïwan traduit data par 「資料」 et la Chine par 「數據」 ; les composés se séparent de la même façon.",
+    "exceptions": "Le glossaire de métrologie de la même base donne 「數據組；數據集」 (jeu de données).",
+    "textHash": "d6ed5ed94123"
   },
   "資本額": {
     "gloss": "Capital social",
@@ -12363,7 +12533,9 @@
   "走起": {
     "gloss": "commencer / partir / y aller",
     "glossHash": "d1c9de0c77e0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Cela désigne le fait de partir avec un sentiment d'attente et d'excitation, avec une utilisation similaire à l'anglais « Let's Go! ». En Chine, on utilise parfois aussi 「走你」 (partons/c'est parti).",
+    "textHash": "1e3cab71e4a1"
   },
   "超常兒童": {
     "gloss": "enfant surdoué",
@@ -12498,7 +12670,10 @@
   "身分證": {
     "gloss": "carte d'identité",
     "glossHash": "03ca04a92eea",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Dans les écrits courants à Taïwan, on voit souvent aussi 「身份證」 (carte d'identité) ; le service de l'état civil du ministère de l'Intérieur écrit 「國民身分證」 (carte nationale d'identité). Un seul caractère diffère, on peut donc juger ce cas avec moins de sévérité.",
+    "origin": "《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「身份證」 (carte d'identité) comme usage de Chine, tandis que l'entrée taïwanaise écrit 「身分證」, défini comme l'abréviation de la carte nationale d'identité, document qui atteste la qualité de citoyen. La différence tient aux caractères 「分」 et 「份」 ; les pages de démarches des bureaux d'état civil de Taïwan écrivent toujours 「國民身分證」.",
+    "textHash": "0400cbb5d091"
   },
   "躺平": {
     "gloss": "adopter une attitude passive ou de résignation",
@@ -12617,7 +12792,13 @@
   "轉移學習": {
     "gloss": "apprentissage par transfert",
     "glossHash": "5e846f24d1ac",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Reprendre ce qu'un modèle a appris sur une tâche et le réutiliser sur une autre.",
+    "taiwan_path": "Dans la base terminologique de l'Académie nationale de recherche en éducation de Taïwan, les glossaires d'électronique et de génie électrique donnent 「轉移學習」 (apprentissage par transfert), celui de topographie et dessin met côte à côte 「轉移學習；遷移學習」 et celui des arts visuels donne 「轉換學習」.",
+    "china_path": "Le manuel en caractères simplifiés 《動手學深度學習》 (L'apprentissage profond par la pratique) écrit 「遷移學習」 (apprentissage par transfert).",
+    "fork_cause": "Le mot transfer est traduit différemment, et l'usage n'est pas encore unifié à Taïwan même.",
+    "exceptions": "Le glossaire taïwanais de topographie et dessin donne aussi 「遷移學習」, il n'y a donc pas de conversion automatique.",
+    "textHash": "6ea6924e2392"
   },
   "辛巴威": {
     "gloss": "Zimbabwe",
@@ -12669,7 +12850,10 @@
   "追撞": {
     "gloss": "collision arrière",
     "glossHash": "adc059084fee",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "712bc9c8ced2",
+    "notes": "À Taïwan, on dit parfois aussi 「追尾」 (collision par l'arrière) à l'oral, mais le terme des médias est 「追撞」 (collision par l'arrière).",
+    "origin": "Le 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「追尾」 (collision par l'arrière) comme usage de Chine, le définit comme le fait qu'un véhicule en marche heurte l'arrière de celui qui le précède, et précise qu'à Taïwan on dit 「追撞」 (collision par l'arrière) ; l'entrée de Taïwan donne aussi l'exemple 「保持車距，嚴防追撞」 (gardez vos distances, évitez les collisions par l'arrière). En rapportant un accident à Yilan, l'agence CNA a écrit qu'un camion à plateau avait 「追撞前方10台車輛」 (percuté par l'arrière 10 véhicules devant lui)."
   },
   "追高": {
     "gloss": "Buying at a higher price",
@@ -12854,7 +13038,9 @@
   "運行": {
     "gloss": "exécution",
     "glossHash": "069ce30a24a5",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Exécuter un programme ou lancer certaines procédures.",
+    "textHash": "01f415fdfa7e"
   },
   "運送中": {
     "gloss": "en cours d'expédition",
@@ -12864,7 +13050,10 @@
   "過動症": {
     "gloss": "TDAH",
     "glossHash": "5258932c5dde",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "Le nom officiel dans le milieu médical taïwanais est 「注意力不足過動症」 (trouble du déficit de l'attention avec hyperactivité, ADHD), abrégé au quotidien en 「過動症」 (hyperactivité).",
+    "origin": "Trouble mental caractérisé par le manque d'attention, un excès d'activité et une faible maîtrise de soi. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「多動症」 (hyperactivité) comme usage de Chine, et précise qu'à Taïwan on dit 「過動症」 (hyperactivité) ou 「注意力缺陷過動症」 (trouble du déficit de l'attention avec hyperactivité). Les dépêches de la Central News Agency emploient 「注意力不足過動症」 et l'abréviation 「過動症」.",
+    "textHash": "f6132ff3ccad"
   },
   "過度擬合": {
     "gloss": "surapprentissage",
@@ -12988,7 +13177,13 @@
   "邊緣運算": {
     "gloss": "calcul en périphérie",
     "glossHash": "e621bf8f6965",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "origin": "Effectuer les calculs sur des appareils proches du lieu où naissent les données, sans tout renvoyer vers le cloud.",
+    "taiwan_path": "Dans la base terminologique de l'Académie nationale de recherche en éducation de Taïwan, le glossaire des systèmes d'information géographique donne 「邊緣運算」 (informatique en périphérie) et celui de génie électrique 「邊緣計算」 (informatique en périphérie) ; dans ce même domaine, mobile edge computing s'écrit 「行動邊緣運算」.",
+    "china_path": "Un rapport de l'Académie chinoise des technologies de l'information et des communications écrit 「邊緣計算系統」 (système d'informatique en périphérie).",
+    "fork_cause": "Le mot computing est traduit différemment ; c'est la même divergence que pour 「雲端運算／雲計算」 (informatique en nuage).",
+    "exceptions": "Le glossaire taïwanais de génie électrique donne aussi 「邊緣計算」.",
+    "textHash": "04acdce7507f"
   },
   "邊際統計量": {
     "gloss": "statistique marginale",
@@ -13089,7 +13284,10 @@
   "酪梨": {
     "gloss": "avocat",
     "glossHash": "d056d80c1ea0",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Le communiqué de presse de l'Agence des produits agricoles et alimentaires du ministère de l'Agriculture de Taïwan mentionne 「國產酪梨」 (avocats produits localement).",
+    "origin": "Un fruit tropical à la peau épaisse et à la chair dense. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) répertorie 「鱷梨」 comme un terme utilisé en Chine, et la définition précise que le terme à Taïwan est 「酪梨」. Le communiqué de presse de l'Agence des produits agricoles et alimentaires de Taïwan mentionne les 「國產酪梨」 et évoque les avantages de la cueillette locale fraîche.",
+    "textHash": "e90fd07844d6"
   },
   "酸牛奶": {
     "gloss": "lait fermenté",
@@ -13287,7 +13485,9 @@
   "門店": {
     "gloss": "Magasin ou point de vente",
     "glossHash": "e9e6d12f0b6a",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Il désigne généralement un magasin physique ou un point de service, mais il englobe également les termes liés aux magasins.",
+    "textHash": "6fcf2754c872"
   },
   "門檻值": {
     "gloss": "Valeur seuil",
@@ -13309,7 +13509,10 @@
   "開發中國家": {
     "gloss": "pays en développement",
     "glossHash": "23324bbc7769",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "À Taïwan, on écrit parfois 「發展中國家」 (pays en développement), mais les rapports officiels et formels utilisent plus souvent 「開發中國家」 (pays en développement). Les deux termes sont utilisés, c'est pourquoi ils ne sont pas automatiquement remplacés par le convertisseur.",
+    "origin": "Désigne les pays ayant un revenu national et un niveau d'industrialisation plus faibles. Le 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) marque 「發展中國家」 comme un terme utilisé en Chine, et la note explicative précise que Taïwan utilise 「開發中國家」. La présentation de la situation nationale du Conseil exécutif de Taïwan utilise 「開發中國家」.",
+    "textHash": "944e6cb03619"
   },
   "開盒": {
     "gloss": "Recherche d'informations personnelles",
@@ -13600,7 +13803,9 @@
   "零幀起手": {
     "gloss": "Attaque soudaine sans aucun avertissement",
     "glossHash": "f762ed2a7c27",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Cela désigne une situation où quelque chose est si soudain qu'il est difficile de s'y préparer. 「零幀」 (zéro image) fait référence à la première image d'une vidéo ; le sens original est qu'une vidéo contient un contenu inattendu dès le tout début.",
+    "textHash": "d82015a5a677"
   },
   "零部件": {
     "gloss": "Pièces détachées et composants",
@@ -13735,7 +13940,10 @@
   "震央": {
     "gloss": "épicentre",
     "glossHash": "62d24420addf",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "43696ccfecc2",
+    "notes": "「震中」 (épicentre) apparaît aussi dans des tournures ordinaires à Taïwan comme 「地震中」 (pendant le séisme) ou 「餘震中」 (pendant les répliques) ; le convertisseur de termes du site ne le remplace donc pas automatiquement.",
+    "origin": "Point de la surface le plus proche du foyer d'un séisme, c'est-à-dire epicenter. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「震中」 (épicentre) comme usage de Chine ; à Taïwan, on dit 「震央」 (épicentre). La définition est la même, la différence tient au choix entre 「中」 et 「央」, qui signifient tous deux « centre ». Les notes des rapports sismiques de l'Administration centrale de la météorologie écrivent 「地震震央緯度，以度為單位」 (latitude de l'épicentre, en degrés)."
   },
   "青年活動中心": {
     "gloss": "centre d'activités pour les jeunes",
@@ -13866,7 +14074,9 @@
   "頂不住": {
     "gloss": "Ne plus supporter (Taïwan : 「撐不住 / 受不了」)",
     "glossHash": "0aeed7a51b27",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Indique que la tolérance d'une personne est insuffisante et qu'elle ne peut pas supporter ou faire face à une situation donnée. Parfois, cela comporte une nuance érotique sous-entendue, désignant l'incapacité de supporter certains contenus trop explicites.",
+    "textHash": "dc098361e3d6"
   },
   "頂克族": {
     "gloss": "Couple sans enfant (Taïwan : 「頂客族」)",
@@ -14109,7 +14319,10 @@
   "駕駛執照": {
     "gloss": "permis de conduire",
     "glossHash": "308e142d87d7",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "notes": "Le document 「行車執照」 (titre de circulation) à Taïwan désigne le document d'immatriculation d'un véhicule et est différent du permis de conduire. Cet article ne fait référence qu'au permis de conduire.",
+    "origin": "Le document permettant de conduire un véhicule. Le nom officiel à Taïwan est 「駕駛執照」 (permis de conduire), et le terme oral est 「駕照」 (permis de conduire). En Chine, on utilise 「駕照」 (permis de conduire) ou 「車照」 (permis de conduire). Attention : le terme 「行車執照」 (titre de circulation) à Taïwan est un certificat d'immatriculation du véhicule, et non un permis de conduire.",
+    "textHash": "04e03c430439"
   },
   "駭客": {
     "gloss": "hacker",
@@ -14316,7 +14529,9 @@
   "麻利": {
     "gloss": "rapide ou efficace",
     "glossHash": "30fec080d1f9",
-    "model": "gemma4:12b"
+    "model": "gemma4:12b",
+    "origin": "Originaire des dialectes du nord de la Chine, il désigne le fait de faire quelque chose rapidement et avec souplesse, et décrit une personne ayant des mouvements agiles et une grande efficacité.",
+    "textHash": "dd0b7f1d48ff"
   },
   "黃油": {
     "gloss": "beurre",
@@ -14352,7 +14567,10 @@
   "黑盒子": {
     "gloss": "boîte noire",
     "glossHash": "defb0a2902c1",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "notes": "À Taïwan, on voit parfois la graphie 「黑匣子」 (boîte noire), mais elle est minoritaire ; à propos des enquêtes du Conseil de sécurité aérienne, la Central News Agency écrit 「黑盒子」 (boîte noire).",
+    "origin": "Nom courant de l'enregistreur de données de vol, utilisé pour enquêter sur les accidents aériens. 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「黑匣子」 (boîte noire) comme usage de Chine et précise qu'à Taïwan on dit 「黑盒子」 (boîte noire) ; l'entrée taïwanaise a aussi un sens figuré, une chose cachée et difficile à connaître. La Central News Agency a écrit 「黑盒子」 en annonçant que le Conseil de sécurité aérienne avait récupéré les enregistreurs de l'avion accidenté.",
+    "textHash": "eb49239bfd23"
   },
   "黑箱測試": {
     "gloss": "test boîte noire",
@@ -14410,7 +14628,10 @@
   "龐克": {
     "gloss": "punk",
     "glossHash": "30840c8b097b",
-    "model": "gemma4:12b"
+    "model": "claude-opus-5-6",
+    "textHash": "116ca5effc4c",
+    "notes": "Les deux formes sont des transcriptions phonétiques de punk ; seuls les caractères choisis diffèrent.",
+    "origin": "Transcription phonétique de punk, qui désigne le style rock et la culture rebelle apparus à New York et à Londres au milieu des années 1970. Le 《兩岸常用詞典》 (Dictionnaire des mots courants de Taïwan et de Chine) classe 「朋克」 (punk) comme usage de Chine ; à Taïwan, on écrit 「龐克」 (punk). Ce sont deux transcriptions phonétiques aux caractères différents. En présentant ce mot, l'agence CNA écrit 「風靡全球的「龐克」音樂與流行文化」 (la musique et la culture populaire punk qui ont conquis le monde)."
   },
   "龐克族": {
     "gloss": "Personnes appartenant au mouvement punk.",
